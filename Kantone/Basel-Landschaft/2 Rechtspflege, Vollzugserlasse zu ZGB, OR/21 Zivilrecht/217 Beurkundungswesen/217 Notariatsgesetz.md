@@ -3,34 +3,12 @@ canton: "BL"
 nr: "217"
 title: "Notariatsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/217"
-version_date: "2007-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2012-03-22"
 in_force_since: "2002-04-01"
 source_format: "pdf"
 ---
-
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Erlasstitel Notariatsgesetz
-
-SGS-Nr. 217
-
-GS-Nr. 33.98
-
-Erlassdatum 28. September 1997 (LRV 1996-178)
-
-In Kraft seit 1. Juli 1998
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 16.11.2006 | 36.211 | 01.08.2007 | LRV 2005-052 |
-| 22.02.2001 | 34.188 | 01.04.2002 | LRV 2000-090 |
-| 18.05.2000 | 33.1331 | 01.10.2000 | LRV 1999-241 |
 
 1
 
@@ -38,7 +16,7 @@ In Kraft seit 1. Juli 1998
 
 Vom 28. September 1997[^preamble-1]
 
-GS 33.0098
+GS 33.0098 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf Artikel 55 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 , beschliesst:
 
@@ -74,9 +52,9 @@ a. Schweizer Bürgerrecht; vorbehalten bleiben Gegenrechtsvereinbarungen;
 
 b. Geschäftssitz im Kanton Basel-Landschaft;
 
-c. Handlungsfähigkeit; d. Vertrauenswürdigkeit; zur Überprüfung der Vertrauenswürdigkeit ist ein Auszug aus dem Strafregister und dem Betreibungsregister einzureichen;
+c. Handlungsfähigkeit;
 
-e. zur Berufsausübung notwendige körperliche und geistige Eigenschaften;
+d. Vertrauenswürdigkeit; zur Überprüfung der Vertrauenswürdigkeit ist ein Auszug aus dem Strafregister und dem Betreibungsregister einzureichen; e. zur Berufsausübung notwendige körperliche und geistige Eigenschaften;
 
 f. keine mit dem Notariatsberuf unvereinbare Tätigkeit;
 
@@ -109,7 +87,7 @@ l.[^art_3-1] ein juristisches Studium mit dem Abschluss als lic.iur. oder Master
 
 <sup>2</sup> Der Notarenstand hat Anspruch auf Vertretung in der Prüfungskommission.
 
-<sup>3</sup> Der Regierungsrat wählt die Notariatsprüfungskommission. 3
+<sup>3</sup> Der Regierungsrat wählt die Notariatsprüfungskommission.
 
 [^art_5-1]: Fassung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
 
@@ -117,7 +95,7 @@ l.[^art_3-1] ein juristisches Studium mit dem Abschluss als lic.iur. oder Master
 
 ### § 6[^art_6-1] Pflichten nach Beurkundungsrecht <a id="art-6"></a>
 
-Für die Pflichten der Notarinnen und Notare nach Beurkundungsrecht gelten die Bestimmungen des EG ZGB[^art_6-2] .
+Für die Pflichten der Notarinnen und Notare nach Beurkundungsrecht gelten die Bestimmungen des EG ZGB[^art_6-2] . 3
 
 [^art_6-1]: Fassung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
 [^art_6-2]: GS 36.153, SGS 211
@@ -148,15 +126,15 @@ Die Notarinnen und Notare dürfen keine Tätigkeit ausüben, die mit einer unabh
 
 ### § 11 Praxiseröffnung <a id="art-11"></a>
 
-<sup>1</sup> Die Notarinnen und Notare zeigen der Justiz-, Polizei- und Militärdirektion die Eröffnung des Notariatsbüros an. 4
+<sup>1</sup> Die Notarinnen und Notare zeigen der Justiz-, Polizei- und Militärdirektion die Eröffnung des Notariatsbüros an.
 
-Die Justiz-, Polizei- und Militärdirektion händigt den Notarinnen und Notaren Amtssiegel und Amtsstempel aus.
+<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion händigt den Notarinnen und Notaren Amtssiegel und Amtsstempel aus.
 
 ### § 12 Gemeinsames Büro <a id="art-12"></a>
 
 <sup>1</sup> Mehrere Notarinnen und Notare können ein gemeinsames Büro führen.
 
-<sup>2</sup> Jede Notarin und jeder Notar übt das Notariat auf eigene Verantwortlichkeit aus und hat die eigenen Akten anzulegen und Protokolle zu führen.
+<sup>2</sup> Jede Notarin und jeder Notar übt das Notariat auf eigene Verantwortlichkeit aus und hat die eigenen Akten anzulegen und Protokolle zu führen. 4
 
 ### § 13 Anstellungsverhältnis <a id="art-13"></a>
 
@@ -188,13 +166,15 @@ c. die Klientendossiers.
 
 <sup>3</sup> Die Belegsammlung und die Urkundenprotokolle sind sorgfältig und sicher aufzubewahren.
 
-<sup>4</sup> Die Akten des Klientendossiers sind während 10 Jahren aufzubewahren und können danach vernichtet werden. Für die Gestaltung der Urkunden, die Jahresstatistik und die Protokollführung gilt das Dekret über die öffentliche Beurkundung.
+<sup>4</sup> Die Akten des Klientendossiers sind während 10 Jahren aufzubewahren und können danach vernichtet werden.
+
+<sup>5</sup> Für die Gestaltung der Urkunden, die Jahresstatistik und die Protokollführung gilt das Dekret über die öffentliche Beurkundung.
 
 ### § 17 Gebühren <a id="art-17"></a>
 
-<sup>1</sup> Die Notarinnen und Notare beziehen für die Beurkundungen und die damit verbundenen Beratungen Gebühren, die sich nach dem Aufwand und nach einem angemessenen Stundenansatz richten. Der Regierungsrat erlässt den Gebührentarif.[^art_17-1]
+<sup>1</sup> Die Notarinnen und Notare beziehen für die Beurkundungen und die damit verbundenen Beratungen Gebühren, die sich nach dem Aufwand und nach einem angemessenen Stundenansatz richten. Der Regierungsrat erlässt den Gebührentarif.[^art_17-1] 5
 
-<sup>2</sup> Gegen Gebührenrechnungen kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Die Gebührenrechnung ist mit einer Rechtsmittelbelehrung zu versehen.
+Gegen Gebührenrechnungen kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Die Gebührenrechnung ist mit einer Rechtsmittelbelehrung zu versehen.
 
 <sup>3</sup> Die Notarinnen und Notare entscheiden nach der Verordnung über die Gebühren zum Zivilrecht über den Gebührenerlass. Gegen diesen Entscheid kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
 
@@ -208,9 +188,13 @@ c. die Klientendossiers.
 
 <sup>2</sup> Wird der Kostenvorschuss nicht geleistet, können die Notarinnen und Notare die verlangte Beurkundung unter Vorbehalt von Absatz 3 und 4 ablehnen.
 
-<sup>3</sup> Fehlen der kostenvorschusspflichtigen Partei die nötigen Mittel und erscheint die verlangte Beurkundung nicht als unnötig, so kann der Kostenvorschuss den anderen Parteien überbunden werden. Für den Nachweis der Mittellosigkeit gilt das Gesetz betreffend die Zivilprozessordnung (ZPO).
+<sup>3</sup> Fehlen der kostenvorschusspflichtigen Partei die nötigen Mittel und erscheint die verlangte Beurkundung nicht als unnötig, so kann der Kostenvorschuss den anderen Parteien überbunden werden. Für die Darlegung der Mittellosigkeit gilt
+
+<sup>1</sup> [^art_18-1] die Schweizerische Zivilprozessordnung .
 
 <sup>4</sup> Fehlen allen Parteien die nötigen Mittel und erscheint die verlangte Beurkundung nicht als unnötig, so werden die Parteien von der Bezahlung des Kostenvorschusses, nicht hingegen der Gebühren befreit. Die Notarinnen und Notare entscheiden über die Bewilligung der unentgeltlichen Beurkundung. Wird diese bewilligt, so haben sie die verlangte Beurkundung ohne Leistung eines Kostenvorschusses vorzunehmen.
+
+[^art_18-1]: Fassung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011.
 
 ## E. Verantwortlichkeit, Disziplinarwesen, Aufsicht
 
@@ -218,7 +202,7 @@ c. die Klientendossiers.
 
 <sup>1</sup> Die Notarinnen und Notare haften für Schäden, die sie oder ihr Personal durch eine rechtswidrige Amtshandlung oder Unterlassung verursacht haben.
 
-<sup>2</sup> Streitigkeiten über Haftpflichtansprüche entscheiden die ordentlichen Gerichte nach den Bestimmungen des Zivilprozessrechts. 6
+<sup>2</sup> Streitigkeiten über Haftpflichtansprüche entscheiden die ordentlichen Gerichte nach den Bestimmungen des Zivilprozessrechts.
 
 ### § 20 Disziplinartatbestände, Disziplinarmassnahmen <a id="art-20"></a>
 
@@ -226,9 +210,9 @@ c. die Klientendossiers.
 
 a. grobe Verletzung der Berufspflichten;
 
-b. schuldhaftes, mit den Berufspflichten nicht zu vereinbarendes persönliches Verhalten.
+b. schuldhaftes, mit den Berufspflichten nicht zu vereinbarendes persönliches Verhalten. 6
 
-<sup>2</sup> Die Notariatsdisziplinarkommission verhängt je nach Massgabe des Verschuldens eine der folgenden Disziplinarmassnahmen:
+Die Notariatsdisziplinarkommission verhängt je nach Massgabe des Verschuldens eine der folgenden Disziplinarmassnahmen:
 
 a. schriftlicher Verweis;
 
@@ -262,13 +246,13 @@ d. Entzug der Notariatsbewilligung.
 
 ### § 24 Aufsichtsrechtliche Anzeige <a id="art-24"></a>
 
-Wer sich über die Berufsausübung oder ein mit den Berufspflichten nicht zu vereinbarendes persönliches Verhalten einer Notarin oder eines Notars zu beklagen hat, kann beim Regierungsrat aufsichtsrechtliche Anzeige einreichen. 7
+Wer sich über die Berufsausübung oder ein mit den Berufspflichten nicht zu vereinbarendes persönliches Verhalten einer Notarin oder eines Notars zu beklagen hat, kann beim Regierungsrat aufsichtsrechtliche Anzeige einreichen.
 
 ### § 25 Verfahren <a id="art-25"></a>
 
 <sup>1</sup> Die aufsichtsrechtliche Anzeige ist durch die Justiz-, Polizei- und Militärdirektion nach dem Verwaltungsverfahrensgesetz zu instruieren.
 
-<sup>2</sup> Nach Abschluss des Instruktionsverfahrens überweist die Justiz-, Polizei- und Militärdirektion den Fall
+<sup>2</sup> Nach Abschluss des Instruktionsverfahrens überweist die Justiz-, Polizei- und Militärdirektion den Fall 7
 
 a. dem Regierungsrat zum Entscheid, oder
 
@@ -306,7 +290,7 @@ Bisherige private Notarinnen und Notare, die Eigentumsübertragungen im Sinne vo
 
 ### § 28 Sistierung der Notariatsbewilligung <a id="art-28"></a>
 
-Die Notariatsbewilligung wird sistiert bei: 8
+Die Notariatsbewilligung wird sistiert bei:
 
 a. Aufgabe des Geschäftssitzes im Kanton Basel-Landschaft;
 
@@ -316,7 +300,7 @@ c. Vorübergehendem Wegfall der notwendigen körperlichen und geistigen Eigensch
 
 d. Wegfall einer Haftpflichtversicherung mit genügender Deckung;
 
-e. Vorübergehender Einstellung in der Berufsausübung.
+e. Vorübergehender Einstellung in der Berufsausübung. 8
 
 ### § 29 Verfahren <a id="art-29"></a>
 
@@ -345,9 +329,7 @@ Der Anspruch auf Vertretung des Notarenstands in der Prüfungskommission steht s
 
 <sup>2</sup> …[^art_32-2]
 
-<sup>3</sup> Inhaberinnen und Inhaber des basellandschaftlichen Fähigkeitsausweises zur 9
-
-Vornahme öffentlicher Beurkundungen als Notarinnen oder Notare der Bezirksschreibereien sind von der Notariatsprüfung befreit.[^art_32-3]
+<sup>3</sup> Inhaberinnen und Inhaber des basellandschaftlichen Fähigkeitsausweises zur Vornahme öffentlicher Beurkundungen als Notarinnen oder Notare der Bezirksschreibereien sind von der Notariatsprüfung befreit.[^art_32-3]
 
 [^art_32-1]: Fassung vom 18. Mai 2000 (GS 33.1331), in Kraft seit 1. Oktober 2000.
 [^art_32-2]: Aufgehoben am 18. Mai 2000 (GS 33.1331), mit Wirkung ab 1. Oktober 2000.
@@ -359,9 +341,11 @@ Vornahme öffentlicher Beurkundungen als Notarinnen oder Notare der Bezirksschre
 
 ## Notariatsprüfungskommission
 
-Die für die laufende Amtsperiode als Ersatzmitglieder gewählten Personen der Notariatsprüfungskommission erhalten von Gesetzes wegen die Rechtsstellung von ordentlichen Mitgliedern der Notariatsprüfungskommission.
+Die für die laufende Amtsperiode als Ersatzmitglieder gewählten Personen der 9
 
-### 3
+Notariatsprüfungskommission erhalten von Gesetzes wegen die Rechtsstellung von ordentlichen Mitgliedern der Notariatsprüfungskommission.
+
+### 1
 
 #### § 33 Inkrafttreten <a id="art-33"></a>
 
@@ -371,4 +355,31 @@ Die für die laufende Amtsperiode als Ersatzmitglieder gewählten Personen der N
 
 [^art_33-1]: Vom Bundesrat genehmigt am 3. Februar 1998.
 
+## Vademekum
+
+Erlasstitel Notariatsgesetz
+
+SGS-Nr. 217
+
+GS-Nr. 33.98
+
+Erlassdatum 28. September 1997 (LRV 1996-178)
+
+In Kraft seit 1. Juli 1998
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 23.09.2010 | 37.256 | 01.01.2011 | mit EG ZPO |
+| 16.11.2006 | 36.211 | 01.08.2007 | LRV 2005-052 |
+| 22.02.2001 | 34.188 | 01.04.2002 | LRV 2000-090 |
+| 18.05.2000 | 33.1331 | 01.10.2000 | LRV 1999-241 |
+
 <sup>2</sup> SR 210
+
+<sup>1</sup> SR 272

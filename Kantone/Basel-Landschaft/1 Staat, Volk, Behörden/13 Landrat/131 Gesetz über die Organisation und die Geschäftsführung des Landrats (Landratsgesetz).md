@@ -4,42 +4,18 @@ nr: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 short: "Landratsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/131"
-version_date: "2009-07-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1994-11-21"
 in_force_since: "2002-07-01"
 source_format: "pdf"
 ---
 
-Erlasstitel: Landratsgesetz
-
-SGS-Nr.
-
-GS-Nr. 32.131
-
-Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
-
-In Kraft seit 1. Juli 1995
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 10.12.2008 | 36.1117 | 01.07.2009 | LRV 2008-052 |
-| 07.02.2002 | 34.514 | 01.07.2002 | LRV 2001/295 |
-| 20.09.2001 | 34.328 | 01.01.2002 | LRV 2001/182 |
-| 22.02.2001 | 34.181 | 01.04.2002 | LRV 2000/090 |
-| 05.02.1998 | 33.207 | 01.07.1998 | LRV 1996/272 |
-
 # Gesetz über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz)
 
 Vom 21. November 1994[^preamble-1]
 
-GS 32.58
+GS 32.58 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 70 Absatz 1 der
 
@@ -289,9 +265,11 @@ c.[^art_20-2] unter Mitteilung an das Präsidium des Kantonsgerichts weitere Mit
 
 <sup>1</sup> Die Mitglieder des Regierungsrats haben den Kommissionen alle Auskünfte zu erteilen und die Akten herauszugeben, die sie für die Erfüllung ihrer Aufgaben benötigen.
 
-<sup>2</sup> Für Angelegenheiten im Bereich der Justizverwaltung obliegt diese Verpflichtung den Präsidentinnen und Präsidenten des Kantonsgerichts.[^art_21-1] 7
+<sup>2</sup> Für Angelegenheiten im Bereich der Justizverwaltung obliegt diese Verpflich- 7
 
-Bestehen Meinungsverschiedenheiten über die Pflicht zur Auskunftserteilung oder zur Herausgabe von Akten, so entscheidet das Büro nach Anhören des Regierungsrats beziehungsweise des zuständigen Gerichts. Die Anrufung des Büros steht auch den einzelnen Kommissionsmitgliedern zu.
+tung den Präsidentinnen und Präsidenten des Kantonsgerichts.[^art_21-1]
+
+<sup>3</sup> Bestehen Meinungsverschiedenheiten über die Pflicht zur Auskunftserteilung oder zur Herausgabe von Akten, so entscheidet das Büro nach Anhören des Regierungsrats beziehungsweise des zuständigen Gerichts. Die Anrufung des Büros steht auch den einzelnen Kommissionsmitgliedern zu.
 
 [^art_21-1]: Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 
@@ -790,13 +768,23 @@ c. dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekretariats geh
 
 ### § 66 Einvernahme von Zeugen und Zeuginnen <a id="art-66"></a>
 
-<sup>1</sup> Für die Einvernahme von Zeugen und Zeuginnen gelten die Bestimmungen der Strafprozessordnung (StPO) sinngemäss.
+<sup>1</sup> Für die Einvernahme von Zeugen und Zeuginnen gelten die Bestimmungen der Schweizerischen Strafprozessordnung (StPO ) sinngemäss.[^art_66-1]
+
+<sup>2</sup>
 
 <sup>2</sup> Behördemitglieder, Beamte, Beamtinnen und Angestellte können durch die zuständige Behörde von der Zeugnispflicht entbunden werden, wenn sie über Amtsgeheimnisse des Bundes auszusagen hätten, deren Bewahrung ihnen zur Pflicht gemacht worden ist.
 
-### § 67 Beizug von Sachverständigen und Durchführung des Augenscheins <a id="art-67"></a>
+[^art_66-1]: Fassung vom 12. März 2009 (GS 37.95), in Kraft seit 1. Januar 2011.
 
-Für Sachverständige und für die Durchführung des Augenscheins gelten die Bestimmungen der Strafprozessordnung (StPO) sinngemäss.
+### 5
+
+#### § 67[^art_67-1] Beizug von Sachverständigen und Durchführung des <a id="art-67"></a>
+
+[^art_67-1]: Fassung vom 12. März 2009 (GS 37.95), in Kraft seit 1. Januar 2011.
+
+## Augenscheins
+
+Für Sachverständige und für die Durchführung des Augenscheins gelten die Bestimmungen der Schweizerischen Strafprozessordnung (StPO ) sinngemäss.
 
 ### § 68 Schweigepflicht <a id="art-68"></a>
 
@@ -804,15 +792,13 @@ Für Sachverständige und für die Durchführung des Augenscheins gelten die Bes
 
 <sup>2</sup> Die Mitglieder des Regierungsrats können den Regierungsrat über die Kommissionssitzungen und die Befragungen informieren. Das selbe Informationsrecht steht den Mitgliedern des Kantonsgerichts gegenüber den Präsidenten und
 
-<sup>2</sup> Präsidentinnen ihres Gerichts zu .
+<sup>6</sup> Präsidentinnen ihres Gerichts zu . 20
 
 ## H. Akteneinsichtsrecht für die Bevölkerung
 
 ### § 69 Ausschluss des Akteneinsichtsrechts für die Öffentlichkeit <a id="art-69"></a>
 
-<sup>1</sup> Das in § 55 Absatz 2 der Kantonsverfassung vorgesehene Akteneinsichtsrecht 20
-
-für die Öffentlichkeit besteht nicht für Akten, die gemäss § 9 dieses Gesetzes vom Einsichtsrecht ausgeschlossen sind sowie für Kommissionsprotokolle.
+<sup>1</sup> Das in § 55 Absatz 2 der Kantonsverfassung vorgesehene Akteneinsichtsrecht für die Öffentlichkeit besteht nicht für Akten, die gemäss § 9 dieses Gesetzes vom Einsichtsrecht ausgeschlossen sind sowie für Kommissionsprotokolle.
 
 <sup>2</sup> Das Büro entscheidet in Zweifelsfällen.
 
@@ -848,20 +834,51 @@ Das Gesetz vom 6. Juni 1983[^art_71b-1] über die Organisation des Regierungsrat
 
 #### § 71c Änderung des EG StGB <a id="art-71c"></a>
 
-Das Gesetz vom 30. Oktober 1941[^art_71c-1] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...[^art_71c-2]
+Das Gesetz vom 30. Oktober 1941[^art_71c-1] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...[^art_71c-2] 21
 
 [^art_71c-1]: GS 18.592, SGS 241
 [^art_71c-2]: GS 32.75
 
 #### § 72 Inkrafttreten <a id="art-72"></a>
 
-Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1. Juli
+Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1. Juli in Kraft .
 
-<sup>9</sup> in Kraft .
+<sup>1</sup> 22
+
+## Vademekum
+
+Erlasstitel Landratsgesetz
+
+SGS-Nr. 131
+
+GS-Nr. 32.131
+
+Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
+
+In Kraft seit 1. Juli 1995
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
+| 10.12.2008 | 36.1117 | 01.07.2009 | LRV 2008-052 |
+| 07.02.2002 | 34.514 | 01.07.2002 | LRV 2001/295 |
+| 20.09.2001 | 34.328 | 01.01.2002 | LRV 2001/182 |
+| 22.02.2001 | 34.181 | 01.04.2002 | LRV 2000/090 |
+| 05.02.1998 | 33.207 | 01.07.1998 | LRV 1996/272 |
 
 <sup>2</sup> GS 29.276, SGS 100
 
 <sup>1</sup> Aufgehoben durch das Schweizerische Bundesgericht am 28. April 1999 (GS 33.682), mit Wirkung ab 28. April 1999.
+
+<sup>2</sup> SR 312.0
+
+<sup>5</sup> SR 312.0
 
 <sup>1</sup> GS 26.498, SGS 131.1
 

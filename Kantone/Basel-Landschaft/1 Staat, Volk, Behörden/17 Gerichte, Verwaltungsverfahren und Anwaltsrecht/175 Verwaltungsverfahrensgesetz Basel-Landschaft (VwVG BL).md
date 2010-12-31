@@ -4,7 +4,7 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2010-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
@@ -48,7 +48,9 @@ b. Feststellung des Bestehens, Nichtbestehens oder Umfanges von Rechten oder Pfl
 
 c. Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder Feststellung von Rechten oder Pflichten oder Nichteintreten auf solche Begehren.
 
-<sup>2</sup> Als Verfügungen gelten auch Vollzugsverfügungen (§ 45), Zwischenverfügungen (§ 28), Einspracheentscheide (§ 41), Beschwerdeentscheide (§ 37), Entscheide im Rahmen einer Wiedererwägung oder Revision (§ 39) und die Erläuterung (§ 44). Als Behörden im Sinne dieses Gesetzes gelten:
+<sup>2</sup> Als Verfügungen gelten auch Vollzugsverfügungen (§ 45), Zwischenverfügungen (§ 28), Einspracheentscheide (§ 41), Beschwerdeentscheide (§ 37), Entscheide im Rahmen einer Wiedererwägung oder Revision (§ 39) und die Erläuterung (§ 44).
+
+<sup>3</sup> Als Behörden im Sinne dieses Gesetzes gelten:
 
 a. der Regierungsrat, die Direktionen, die Landeskanzlei und die Dienststellen sowie die ihnen unterstellten Ämter der kantonalen Verwaltung;
 
@@ -90,15 +92,15 @@ a. Personen, deren Rechte oder Pflichten die Verfügung berühren soll;
 
 b. andere Personen, Organisationen oder Behörden, wenn sie von einem ihnen zustehenden Rechtsmittel Gebrauch gemacht haben oder wenn sie von der verfügenden Behörde auf Begehren oder von Amtes wegen zum Verfahren beigeladen worden sind.
 
-<sup>2</sup> Personen, Organisationen oder Behörden, von denen die verfügende Behörde weiss, dass ihnen ein Rechtsmittel gegen die Verfügung zusteht, werden beigeladen.[^art_4-1]
+<sup>2</sup> Personen, Organisationen oder Behörden, von denen die verfügende Behörde weiss, dass ihnen ein Rechtsmittel gegen die Verfügung zusteht, werden beigeladen.[^art_4-1] 3
 
 [^art_4-1]: Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-### 1
+### 1 2
 
 #### § 5 Fristen <a id="art-5"></a>
 
-<sup>1</sup> Für die Berechnung der Fristen gilt das Gesetz vom 22. Februar 2001 über die Organisation der Gerichte und der Strafverfolgungsbehörden.[^art_5-1]
+<sup>1</sup> Für die Berechnung der Fristen gilt das Gerichtsorganisationsgesetz (GOG) .
 
 <sup>2</sup> Gesetzliche Fristen können nicht erstreckt werden; im Versäumnisfall tritt die Behörde auf die Eingabe nicht ein.
 
@@ -107,8 +109,6 @@ b. andere Personen, Organisationen oder Behörden, wenn sie von einem ihnen zust
 <sup>4</sup> Gelangt eine Partei rechtzeitig an eine unzuständige Behörde, so gilt die Frist als gewahrt.
 
 <sup>5</sup> Ist eine Partei unverschuldet verhindert gewesen, fristgemäss zu handeln, kann sie innert 10 Tagen seit Wegfall des Hindernisses die Wiederherstellung der Frist verlangen.
-
-[^art_5-1]: Fassung vom 22. Februar 2001 (GS 34.186), in Kraft seit 1. April 2002.
 
 ## II. Pflichten der Behörden vor Erlass einer Verfügung
 
@@ -924,7 +924,7 @@ Das Gesetz vom 28. April 1958[^art_74-1] über das Verwaltungsverfahren wird auf
 
 ### § 75 Inkrafttreten <a id="art-75"></a>
 
-Der Regierungsrat beschliesst das Inkrafttreten[^art_75-1] dieses Gesetzes. 22
+Der Regierungsrat beschliesst das Inkrafttreten[^art_75-1] dieses Gesetzes.
 
 [^art_75-1]: Vom Regierungsrat am 4. Oktober 1988 auf den 1. Januar 1989 in Kraft gesetzt.
 
@@ -965,7 +965,9 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 <sup>3</sup> GS 29.276, SGS 100
 
-<sup>1</sup> SGS 170
+<sup>1</sup> GS 34.161, SGS 170
+
+<sup>2</sup> Fassung vom 12. März 2009 (GS 37.103), in Kraft seit 1. Januar 2011.
 
 <sup>5</sup> GS 22.627, SGS 844
 

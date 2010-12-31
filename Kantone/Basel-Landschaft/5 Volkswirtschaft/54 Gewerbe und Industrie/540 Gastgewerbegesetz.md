@@ -3,7 +3,7 @@ canton: "BL"
 nr: "540"
 title: "Gastgewerbegesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/540"
-version_date: "2010-07-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2003-06-05"
 in_force_since: "2004-01-01"
@@ -42,7 +42,9 @@ Die entgeltliche Abgabe von Speisen und Getränken zum Genuss an Ort und Stelle 
 
 Von der Bewilligungspflicht nach § 2 sind ausgenommen:
 
-a. Spitäler, Heil- und Pflegeanstalten sowie vom Bund, Kanton oder von der Gemeinde betriebene oder anerkannte Anstalten, Schulen und Heime in Bezug auf Patientinnen und Patienten, Schülerinnen und Schüler, Insassinnen und Insassen, Bewohnerinnen und Bewohner, Tagesaufenthalterinnen und Tagesaufenthalter, deren Besucherinnen und Besucher sowie das Personal; b. das Beherbergen von Gästen in Ferienwohnungen und -häusern sowie auf Campingplätzen;
+a. Spitäler, Heil- und Pflegeanstalten sowie vom Bund, Kanton oder von der Gemeinde betriebene oder anerkannte Anstalten, Schulen und Heime in Bezug auf Patientinnen und Patienten, Schülerinnen und Schüler, Insassinnen und Insassen, Bewohnerinnen und Bewohner, Tagesaufenthalterinnen und Tagesaufenthalter, deren Besucherinnen und Besucher sowie das Personal; 2
+
+b. das Beherbergen von Gästen in Ferienwohnungen und -häusern sowie auf Campingplätzen;
 
 c. Alkoholfreie Gastwirtschaftsbetriebe mit maximal 10 Plätzen sowie Privatpensionen mit maximal 5 Plätzen.
 
@@ -110,7 +112,7 @@ g. Inhaberinnen und Inhaber von Betrieben gemäss der altrechtlichen Patentart "
 
 <sup>2</sup> Jeder Betrieb oder Anlass muss die für einwandfreie Hygiene und Immissionsschutz erforderlichen Einrichtungen aufweisen.
 
-<sup>3</sup> Die für die Bewilligung zuständige Behörde nimmt die erforderlichen Erhebungen vor und kann die Erteilung der Bewilligung an Bedingungen knüpfen und/oder mit Auflagen versehen.
+<sup>3</sup> Die für die Bewilligung zuständige Behörde nimmt die erforderlichen Erhebungen vor und kann die Erteilung der Bewilligung an Bedingungen knüpfen und/oder mit Auflagen versehen. 4
 
 ### § 10[^art_10-1] Rauchverbot in Innenräumen <a id="art-10"></a>
 
@@ -187,11 +189,11 @@ Bei Betrieben oder Anlässen mit Alkoholabgabe müssen mindestens 2 alkoholfreie
 
 ### § 18a[^art_18a-1] Verbotene Alkoholabgabe (Ausschank und Verkauf) <a id="art-18a"></a>
 
-<sup>1</sup> Die Alkoholabgabe ist untersagt: 6
+<sup>1</sup> Die Alkoholabgabe ist untersagt:
 
 a. an Betrunkene;
 
-b. mittels Automaten;
+b. mittels Automaten; 6
 
 c. auf der Strasse, ausgenommen im Rahmen von Anlässen nach § 4 Absatz 1 Buchstabe c;
 
@@ -227,9 +229,9 @@ b. für Anlässe nach § 4 Absatz 1 Buchstabe c von der Gemeinde, in welcher der
 
 ### § 21 Mitwirkung der Gemeinden <a id="art-21"></a>
 
-<sup>1</sup> Vor Erteilung oder Abänderung einer Bewilligung nach den §§ 4 Absatz 1 Buchstaben a und b sowie 14 Absatz 1 erhält die Gemeinde, in welcher sich der Betrieb befindet, Gelegenheit zur Stellungnahme innert 10 Tagen. 7
+<sup>1</sup> Vor Erteilung oder Abänderung einer Bewilligung nach den §§ 4 Absatz 1 Buchstaben a und b sowie 14 Absatz 1 erhält die Gemeinde, in welcher sich der Betrieb befindet, Gelegenheit zur Stellungnahme innert 10 Tagen.
 
-Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde beim Regierungsrat erheben.
+<sup>2</sup> Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde beim Regierungsrat erheben. 7
 
 ## E. Gebühren
 
@@ -265,17 +267,19 @@ Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde beim Regi
 
 <sup>2</sup> Wo die Gemeinde für die Bewilligungserteilung zuständig ist, teilt sie ihre Entscheide auch den mitbefassten kantonalen Behörden mit und ist für den Vollzug besorgt.
 
-<sup>3</sup> Kontrollen in den Betrieben können jederzeit und ohne Vorankündigung erfolgen. Die Betriebsinhaberinnen bzw. Betriebsinhaber sind verpflichtet, den zuständigen Behörden jederzeit Zutritt zu allen Räumlichkeiten des Betriebs zu gewähren. 8
+<sup>3</sup> Kontrollen in den Betrieben können jederzeit und ohne Vorankündigung erfolgen. Die Betriebsinhaberinnen bzw. Betriebsinhaber sind verpflichtet, den zuständigen Behörden jederzeit Zutritt zu allen Räumlichkeiten des Betriebs zu gewähren.
 
-Die zuständigen Behörden können verdeckte Testkäufe vornehmen. Nach deren Durchführung werden die Betriebe über das Ergebnis informiert.
+<sup>4</sup> Die zuständigen Behörden können verdeckte Testkäufe vornehmen. Nach deren Durchführung werden die Betriebe über das Ergebnis informiert. 8
 
 ### § 27 Information <a id="art-27"></a>
 
-<sup>1</sup> Die Gerichte melden der Justiz-, Polizei- und Militärdirektion alle gegen Wirtspersonen gefällten Urteile. Auf Verlangen stellen sie ihr die Verfahrensakten zur Einsicht zur Verfügung.
+<sup>1</sup> Die Gerichte melden der Sicherheitsdirektion alle gegen Wirtspersonen gefällten Urteile sowie die Staatsanwaltschaft die entsprechenden Strafbefehle. Auf Verlangen stellen sie ihr die Verfahrensakten zur Einsicht zur Verfügung.[^art_27-1]
 
 <sup>2</sup> Die Direktionen informieren sich gegenseitig über alle ihre Entscheide, soweit sie bewilligungsrelevante Aspekte über Wirtspersonen oder gastgewerbliche Räumlichkeiten betreffen.
 
 <sup>3</sup> Die Gemeinden informieren die Justiz-, Polizei- und Militärdirektion über bewilligungsrelevante Vorkommnisse.
+
+[^art_27-1]: Fassung vom 12. März 2009 (GS 37.108), in Kraft seit 1. Januar 2011.
 
 ## G. Verwaltungsmassnahmen und Strafen
 
@@ -303,9 +307,9 @@ a. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im Be
 
 b. die Verpflichtungen nach diesem Gesetz nicht erfüllt;
 
-c. die in einer Bewilligung eingeräumten Rechte überschreitet; 9
+c. die in einer Bewilligung eingeräumten Rechte überschreitet;
 
-d. die gestützt auf § 26 Absatz 3 oder § 28 dieses Gesetzes getroffenen Anordnungen missachtet;
+d. die gestützt auf § 26 Absatz 3 oder § 28 dieses Gesetzes getroffenen Anordnungen missachtet; 9
 
 e. den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer gültigen Freinachtbewilligung zu sein;
 
@@ -338,7 +342,7 @@ Das Gesetz vom 26. Februar 1959 über das Gastgewerbe und den Klein- und Mittelh
 
 #### § 33 Inkrafttreten <a id="art-33"></a>
 
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes . 10
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
 
 ## Vademekum
 
@@ -360,6 +364,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
 | 09.12.2009 | 37.0116 | 01.07.2010 | Verbesserung Jugendschutz |
 | 17.05.2009 | 36.1163 | 01.05.2010 | Gesetzesinitiative (LRV 2008-179); in der Volksabstimmung vom 17. Mai 2009 angenommen. |
 | 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
