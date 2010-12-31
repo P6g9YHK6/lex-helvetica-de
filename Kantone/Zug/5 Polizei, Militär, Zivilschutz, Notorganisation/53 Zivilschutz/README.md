@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [531.1](531.1%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20den%20Zivilschutz%20und%20%C3%BCber%20die%20baulichen%E2%80%A6%20%28Zivilschutzgesetz%29.md) | Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz und über die baulichen Massnahmen im Zivilschutz | Zivilschutzgesetz | 2002-01-01 | 2009-01-01 |
+| [531.1](531.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20und%20den%20Zivilschutz%20%28EG%20BZG%29.md) | Einführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz | EG BZG | 2002-01-01 | 2011-01-01 ([ZG 30/182](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/651/pdf_file)) |
 | [531.11](531.11%20Vollziehungsverordnung%20zu%20den%20Vorschriften%20%C3%BCber%20den%20Zivilschutz.md) | Vollziehungsverordnung zu den Vorschriften über den Zivilschutz |  | 2003-01-01 | 2007-01-01 |
 | [531.14](531.14%20Verordnung%20%C3%BCber%20die%20Alarmorganisation%20in%20Friedenszeiten.md) | Verordnung über die Alarmorganisation in Friedenszeiten |  | 2003-10-01 | 2003-10-01 |
 | [531.16](531.16%20Vereinbarung%20zwischen%20den%20Kantonen%20%C3%BCber%20die%20interkantonale%20Hilfeleistung%20durch%20den%20Zivilschutz%20bei%E2%80%A6.md) | Vereinbarung zwischen den Kantonen über die interkantonale Hilfeleistung durch den Zivilschutz bei Katastrophen und in Notlagen |  | 2005-06-16 | 2005-06-16 ([ZG 28/137](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/142/pdf_file)) |
