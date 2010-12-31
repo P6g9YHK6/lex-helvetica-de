@@ -4,7 +4,7 @@ nr: "517"
 title: "Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz"
 short: "PHZ-Aufnahmereglement"
 link: "https://www.lexfind.ch/fe/de/tol/10000"
-version_date: "2009-06-07"
+version_date: "2011-01-01"
 type: "Interkantonale Vereinbarung"
 in_force_since: "2006-08-01"
 source_format: "pdf"
@@ -17,22 +17,22 @@ source_format: "pdf"
 | Datum | 16. Mai 2008 |
 | Inkrafttreten | 1. Juni 2008 |
 | Fundstelle | G 2008 213 |
-
-# Tabelle (42KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (120KB) |
-|---|---|---|
+| Änderungen | Tabelle (78KB) |
+| Rechtstext | HTML PDF (188KB) |
 
 Tabelle der Änderungen des Aufnahmereglements der Pädagogischen Hochschule Zentralschweiz (PHZ-Aufnahmereglement) vom 16. Mai 2008 (G 2008 213)
 
-| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
-|---|---|---|---|
-| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
-| 1. Änderung 2. 4. 09 | ― | G 2009 134 Art. 8, 9, 20 | geändert |
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Änderung | 2. 4. 09 | ― | G 2009 134 | Art. 8, 9, 20 | geändert |
+| 2.  Änderung | 16. 12. 10 | ― | G 2011 27 | Art. 2–5, 7, 10, 15, 16, 19 | geändert |
 
-## SRL Nr. 517
+## Art. 22 <a id="art-22"></a>
+
+eingefügt
+
+# SRL Nr. 517
 
 ## Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz (PHZ-Aufnahmereglement) 
 
@@ -55,39 +55,53 @@ beschliesst:
 
 <sup>2</sup> Ein Aufnahmeentscheid berechtigt grundsätzlich zum Studium an allen Teilschulen der PHZ.
 
-### Art. 2 Aufnahmekommission <a id="art-2"></a>
+### Art. 2[^art_2-1] <a id="art-2"></a>
 
-<sup>1</sup> Die Direktionskonferenz setzt eine Aufnahmekommission ein, die sich aus Dozierenden der Teilschulen der PHZ und einer angemessenen Vertretung der Abgeberschulen zusammensetzt. 2
+Aufnahmekommission
 
-<sup>2</sup> Die Aufnahmekommission a. ist zuständig für die gemeinsame Planung und Durchführung des Aufnahmeverfahrens an allen Teilschulen der PHZ, b. steht der Direktion PHZ in Fragen der Aufnahmepraxis beratend zur Seite und c. kann der Direktion PHZ bezüglich konkreter Aufnahmen Anträge stellen.
+Die Verantwortlichen für die Aufnahmeverfahren an den Teilschulen treffen sich mindestens einmal pro Jahr oder nach Bedarf mit dem Ziel der Koordination von Aufnahmeverfahren bezüglich Termine und Fristen sowie der Festlegung einer möglichst einheitlichen Aufnahmepraxis. 2
 
-<sup>3</sup> Die Direktionskonferenz regelt die Organisation und die Zusammensetzung der Aufnahmekommission in einem Geschäftsreglement.
+[^art_2-1]: Fassung gemäss Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
 
-### Art. 3 Termine und Fristen <a id="art-3"></a>
+### Art. 3[^art_3-1] <a id="art-3"></a>
 
-Die Direktion legt die Termine für die Anmeldung zum Studium, für die Anmeldung zur Eintrittsprüfung sowie für die Durchführung der Eintrittsprüfung fest und publiziert sie in allen Konkordatskantonen.
+Termine und Fristen
 
-### Art. 4 Information der Öffentlichkeit <a id="art-4"></a>
+Die Direktionskonferenz legt die Termine für die Anmeldung zum Studium, für die Anmeldung zur Eintrittsprüfung sowie für die Durchführung der Eintrittsprüfung fest und sorgt für die Publikation in allen Konkordatskantonen.
 
-<sup>1</sup> Die Direktion ist verantwortlich für die Information der Öffentlichkeit über die Aufnahmevoraussetzungen und das Aufnahmeverfahren.
+[^art_3-1]: Fassung gemäss Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
 
-<sup>2</sup> Sie sorgt für eine angemessene Information der Abgeberschulen.
+### Art. 4[^art_4-1] <a id="art-4"></a>
+
+Information der Öffentlichkeit
+
+<sup>1</sup> Die Teilschulen sind in koordinierender Absprache in der Direktionskonferenz verantwortlich für die Information der Öffentlichkeit über die Aufnahmevoraussetzungen und das Aufnahmeverfahren.
+
+<sup>2</sup> Sie sorgen für eine angemessene Information der Abgeberschulen.
+
+[^art_4-1]: Fassung gemäss Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
 
 ### Art. 5 Anmeldung <a id="art-5"></a>
 
-<sup>1</sup> Die Anmeldung zum PHZ-Studium ist an die Direktion zu richten.
+<sup>1</sup> Die Anmeldung zum PHZ-Studium ist an diejenige Teilschule zu richten, an welcher man das Studium zu absolvieren beabsichtigt.[^art_5-1]
 
 <sup>2</sup> Die Anmeldung erfolgt mit dem ordentlichen Anmeldeformular. Beizulegen sind: a. ein Lebenslauf mit vollständiger Darstellung des bisherigen Bildungsgangs und der beruflichen Tätigkeiten und b. ein Dossier mit den Nachweisen über erworbene Qualifikationen.
 
 <sup>3</sup> In begründeten Fällen kann ein ärztliches Zeugnis angefordert werden.
 
+[^art_5-1]: Fassung gemäss Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
+
 ### Art. 6 Aufnahme mit Karenzfrist <a id="art-6"></a>
 
 Wer an einer anderen Pädagogischen Hochschule oder vergleichbaren Lehrerbildungsinstitution infolge Nichtbestehens von Prüfungen endgültig vom Weiterstudium ausgeschlossen worden ist, wird erst nach einer zweijährigen Karenzfrist zu einem PHZ- Studium zugelassen.
 
-### Art. 7 Aufnahmeentscheid <a id="art-7"></a>
+### Art. 7[^art_7-1] <a id="art-7"></a>
 
-Die Direktorin oder der Direktor entscheidet über die Aufnahme in eine Grundausbildung an der PHZ. Die Aufnahmekommission kann der Direktion PHZ bezüglich konkreter Aufnahmen Anträge stellen. 3
+Aufnahmeentscheid
+
+Die Rektorin oder der Rektor der Teilschule entscheidet über die Aufnahme in eine Grundausbildung. 3
+
+[^art_7-1]: Fassung gemäss Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
 
 ## II. Aufnahmevoraussetzungen
 
@@ -130,9 +144,11 @@ werden zur Ausbildung zur Lehrperson für die Sekundarstufe I zugelassen, wenn s
 
 [^art_9-1]: Eingefügt durch Änderung vom 2. April 2009, in Kraft seit dem 7. Juni 2009 (G 2009 134).
 
-### Art. 10 Aufnahmevoraussetzungen Studiengang Schulische Heilpädagogik <a id="art-10"></a>
+### Art. 10[^art_10-1] Aufnahmevoraussetzungen Studiengang Schulische Heilpädagogik <a id="art-10"></a>
 
-Die Aufnahme in die Ausbildung zur Lehrperson in Schulischer Heilpädagogik setzt voraus: a. ein anerkanntes Diplom für den Unterricht an Regelklassen der Vor- oder Volksschulstufe, b. mindestens zwei Jahre unterrichtspraktische Erfahrung im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad an Regelklassen der Vor- oder Volksschulstufe, c. im Teilzeitstudium in der Regel ein bei Studienbeginn bestehendes Anstellungsverhältnis im heilpädagogischen Bereich und d. das erfolgreiche Durchlaufen eines von der Leiterin oder dem Leiter des Studiengangs durchgeführten Aufnahmeverfahrens, insbesondere bestehend aus einem Bewerbungsschreiben gemäss den Vorgaben der Studiengangleitung und einem Aufnahmegespräch.
+Die Aufnahme in die Ausbildung zur Lehrperson in Schulischer Heilpädagogik setzt voraus: a. ein anerkanntes Diplom für den Unterricht an Regelklassen der Vor- oder Volksschulstufe, b. mindestens zwei Jahre unterrichtspraktische Erfahrung im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad an Regelklassen der Vor- oder Volksschulstufe und c. im Teilzeitstudium in der Regel ein bei Studienbeginn bestehendes Anstellungsverhältnis im heilpädagogischen Bereich.
+
+[^art_10-1]: Fassung gemäss Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
 
 ### Art. 11 Arbeits- und Berufserfahrung <a id="art-11"></a>
 
@@ -156,9 +172,11 @@ Das erweiterte Aufnahmeverfahren beinhaltet a. ein Beratungs- und Zuweisungsgesp
 
 <sup>1</sup> Im Beratungs- und Zuweisungsgespräch werden die individuellen Voraussetzungen der Bewerberinnen und Bewerber an Hand der Anmeldeunterlagen und unter Berücksichtigung des Stufenentscheids besprochen sowie Massnahmen zur Ergänzung der Allgemeinbildung geklärt.
 
-<sup>2</sup> Aufgrund des Gesprächs wird den Bewerberinnen und Bewerbern ein Zuweisungsentscheid ausgestellt, der festhält, a. in welchen Fachbereichen die aufgrund der Vorbildung ausgewiesenen Kompetenzen für die Aufnahme anerkannt werden, b. in welchen Fachbereichen eine Eintrittsprüfung zu absolvieren ist und c. welcher Vorbereitungskurs zu besuchen ist.
+<sup>2</sup> Aufgrund des Gesprächs wird den Bewerberinnen und Bewerbern ein Zuweisungsentscheid ausgestellt, der festhält, a. in welchen Fachbereichen die aufgrund der Vorbildung ausgewiesenen Kompetenzen für die Aufnahme anerkannt werden, b. in welchen Fachbereichen eine Eintrittsprüfung zu absolvieren ist und c. welcher Vorbereitungskurs zu besuchen ist. 6
 
-<sup>3</sup> Der Direktor/die Direktorin erlässt unter Einbezug der Teilschulen und der Abgeberschulen verbindliche Richtlinien über die Anerkennung der Vorleistungen in einzelnen Fachbereichen. 6
+<sup>3</sup> Die Direktionskonferenz erlässt unter Einbezug der Abgeberschulen verbindliche Richtlinien über die Anerkennung der Vorleistungen in einzelnen Fachbereichen.[^art_15-1]
+
+[^art_15-1]: Fassung gemäss Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
 
 ### Art. 16 Vorbereitungskurse <a id="art-16"></a>
 
@@ -166,11 +184,14 @@ Das erweiterte Aufnahmeverfahren beinhaltet a. ein Beratungs- und Zuweisungsgesp
 
 <sup>2</sup> Der Besuch des Vorbereitungskurses und das Ablegen der im Kurs verlangten Leistungsnachweise ist in denjenigen Fachbereichen, in denen eine Eintrittsprüfung absolviert werden muss, zwingend.
 
-<sup>3</sup> Der Direktor/die Direktorin ist verantwortlich für die Durchführung der Vorbereitungskurse.
+<sup>3</sup> Die Teilschulen sind verantwortlich für die Durchführung der Vorbereitungskurse.[^art_16-1]
 
-<sup>4</sup> Ein Vorbereitungskurs, der bis zu einem Monat nach Beginn abgebrochen wird, gilt als nicht besucht und kann wiederholt werden. Wird ein Vorbereitungskurs zu einem späteren Zeitpunkt abgebrochen, gilt er als nicht bestanden und kann nicht mehr wiederholt werden. Bei wichtigen Gründen (z. B. Mutterschaft oder Krankheit) kann die Direktorin oder der Direktor Ausnahmen bewilligen. Die Kursgebühr wird in keinem Fall zurückerstattet.
+<sup>4</sup> Ein Vorbereitungskurs, der bis zu einem Monat nach Beginn abgebrochen wird, gilt als nicht besucht und kann wiederholt werden. Wird ein Vorbereitungskurs zu einem späteren Zeitpunkt abgebrochen, gilt er als nicht bestanden und kann nicht mehr wiederholt werden. Bei wichtigen Gründen (z.B. Mutterschaft oder Krankheit) kann die Rektorin oder der Rektor der Teilschule Ausnahmen bewilligen. Die Kursgebühr wird in keinem Fall zurückerstattet.[^art_16-2]
 
 <sup>5</sup> Ein nicht bestandener Vorbereitungskurs kann nicht wiederholt werden.
+
+[^art_16-1]: Fassung gemäss Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
+[^art_16-2]: Fassung gemäss Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
 
 ### Art. 17 Eintrittsprüfung <a id="art-17"></a>
 
@@ -186,11 +207,13 @@ Das erweiterte Aufnahmeverfahren beinhaltet a. ein Beratungs- und Zuweisungsgesp
 | b.c. | in zwei Fächern aus dem Fachbereich Gesellschaftswissenschaften sowie |
 | b.d. | in zwei Fächern aus den Fachbereichen Gestaltung, Musik, Bewegung und Sport. |
 
+7
+
 <sup>4</sup> Die Eintrittsprüfung ist innerhalb eines Jahres zu absolvieren. Vorbehalten bleibt die Wiederholung einer nicht bestandenen Teilprüfung.
 
 ### Art. 18 Bestehen des erweiterten Aufnahmeverfahrens <a id="art-18"></a>
 
-<sup>1</sup> Das erweiterte Aufnahmeverfahren ist bestanden, wenn die Eintrittsprüfung mit mindestens genügenden Ergebnissen absolviert wurde. 7
+<sup>1</sup> Das erweiterte Aufnahmeverfahren ist bestanden, wenn die Eintrittsprüfung mit mindestens genügenden Ergebnissen absolviert wurde.
 
 <sup>2</sup> Die Eintrittsprüfung kann wiederholen, wer in den Fächern gemäss Artikel 17 Absatz 3 litera a sowie literae ba und bb maximal zwei Fächer beziehungsweise von der Gesamtprüfung maximal drei Fächer nicht bestanden hat. Die Wiederholung muss spätestens im darauf folgenden Jahr absolviert werden. Eine zweite Wiederholung ist nicht möglich.
 
@@ -202,18 +225,22 @@ Das erweiterte Aufnahmeverfahren beinhaltet a. ein Beratungs- und Zuweisungsgesp
 
 <sup>1</sup> Der Aufnahmeentscheid berechtigt grundsätzlich zur Immatrikulation an allen Teilschulen der PHZ.
 
-<sup>2</sup> Mit der Anmeldung zum Studium an der PHZ geben die Studierenden an, an welcher Teilschule sie sich immatrikulieren wollen.
+<sup>2</sup> …[^art_19-1]
 
 <sup>3</sup> Melden sich an einer Teilschule mehr Studierende an, als dort Studienplätze zur Verfügung stehen, kann die Direktorin oder der Direktor auf Antrag der betroffenen Teilschule eine Zuweisung zu einer anderen Teilschule verfügen. Die Auswahl der umzuteilenden Studierenden erfolgt in einem zweistufigen Verfahren:
 
 - Alle neu eintretenden Studierenden der betroffenen Teilschule werden über die Notwendigkeit einer Umteilung informiert und zu einem freiwilligen Wechsel aufgefordert.
 - Melden sich nicht genügend Freiwillige, werden jene einer andern Teilschule zugeteilt, für die eine Umverteilung verkehrstechnisch zumutbar ist.
 
+8
+
+[^art_19-1]: Aufgehoben durch  Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
+
 ## V. Rechtsmittel
 
 ### Art. 20 Rechtsmittel <a id="art-20"></a>
 
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^art_20-1] (VRG) beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden. 8
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^art_20-1] (VRG) beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
 <sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.[^art_20-2]
 
@@ -228,8 +255,14 @@ Das erweiterte Aufnahmeverfahren beinhaltet a. ein Beratungs- und Zuweisungsgesp
 
 <sup>2</sup> Mit dem Inkrafttreten dieses Reglements wird das Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz vom 13. September 2002[^art_21-1] aufgehoben.
 
+[^art_21-1]: G 2002 299 (SRL Nr. 517)
+
+### Art. 22[^art_22-1] Übergangsbestimmung der Änderung vom 16. Dezember 2010 <a id="art-22-2"></a>
+
+Am 1. Januar 2011 bereits laufende Aufnahmeverfahren werden nach altem Recht durchgeführt.
+
 Sarnen, 16. Mai 2008
 
 Im Namen des Konkordatsrates Der Präsident: Hans Hofer Der Sekretär: Christoph Mylaeus-Renggli
 
-[^art_21-1]: G 2002 299 (SRL Nr. 517)
+[^art_22-1]: Eingefügt durch Änderung vom 16. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2011 27).
