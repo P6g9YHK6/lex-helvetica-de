@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [129.4.11](129.4.11%20Beschluss%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20Magistraten%20und%20Mitarbeiter%20des%20Staates.md) | Beschluss über die Ausweise für Magistraten und Mitarbeiter des Staates |  | 1987-01-01 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
+| [129.4.11](129.4.11%20Beschluss%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20Magistraten%20und%20Mitarbeiter%20des%20Staates.md) | Beschluss über die Ausweise für Magistraten und Mitarbeiter des Staates |  | 1987-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
