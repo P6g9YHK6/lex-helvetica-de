@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [134.1](134.1%20Gesetz%20%C3%BCber%20die%20Gerichtsorganisation%20%28GOG%29.md) | Gesetz über die Gerichtsorganisation | GOG | 2006-01-01 | 2010-07-01 |
 | [134.111](134.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Inkraftsetzung%20der%20Gerichtsorganisationsgesetzgebung.md) | Ausführungsbestimmungen über die Inkraftsetzung der Gerichtsorganisationsgesetzgebung |  | 1997-02-04 | 1997-02-15 ([OW OGS 1997, 064 - LB XXIV, 255](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1338/pdf_file)) |
+| [134.118](134.118%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Schlichtungsbeh%C3%B6rde.md) | Ausführungsbestimmungen über die Schlichtungsbehörde |  | 2011-01-01 | 2011-01-01 ([OW OGS 2010, 087 - ABl 2010, 2400](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/581/pdf_file)) |
 | [134.12](134.12%20Verordnung%20%C3%BCber%20die%20Aufgabenbereiche%20der%20Kantonsgerichtspr%C3%A4sidien.md) | Verordnung über die Aufgabenbereiche der Kantonsgerichtspräsidien |  | 2002-07-01 | 2002-07-01 |
 | [134.13](134.13%20Verordnung%20%C3%BCber%20die%20W%C3%A4hlbarkeitsvoraussetzungen%20f%C3%BCr%20Gerichtsbeh%C3%B6rden%20und%20die%20Staatsanwaltschaft%20%28VWG%29.md) | Verordnung über die Wählbarkeitsvoraussetzungen für Gerichtsbehörden und die Staatsanwaltschaft | VWG | 1997-02-15 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
 | [134.14](134.14%20Verordnung%20%C3%BCber%20das%20Verwaltungsgerichtsverfahren%20%28VGV%29.md) | Verordnung über das Verwaltungsgerichtsverfahren | VGV | 1997-02-15 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
