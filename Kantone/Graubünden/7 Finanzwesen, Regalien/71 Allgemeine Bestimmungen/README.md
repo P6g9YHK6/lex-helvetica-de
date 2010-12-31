@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [710.100](710.100%20Gesetz%20%C3%BCber%20den%20Finanzhaushalt%20und%20die%20Finanzaufsicht%20des%20Kantons%20Graub%C3%BCnden%20%28FFG%29.md) | Gesetz über den Finanzhaushalt und die Finanzaufsicht des Kantons Graubünden | FFG | 2005-01-01 | 2008-01-01 |
 | [710.110](710.110%20Verordnung%20%C3%BCber%20den%20kantonalen%20Finanzhaushalt%20%28FHVO%29.md) | Verordnung über den kantonalen Finanzhaushalt | FHVO | 2005-12-31 | 2010-12-01 ([GR 2010-039](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2251/pdf_file)) |
 | [710.300](710.300%20Verordnung%20%C3%BCber%20die%20Finanzkontrolle%20des%20Kantons%20Graub%C3%BCnden.md) | Verordnung über die Finanzkontrolle des Kantons Graubünden |  | 1997-01-01 | 2008-01-01 |
+| [710.400](710.400%20Verordnung%20zur%20Umsetzung%20der%20Public%20Corporate%20Governance%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden.md) | Verordnung zur Umsetzung der Public Corporate Governance für den Kanton Graubünden |  | 2011-01-01 | 2011-01-01 ([GR 2010-070](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2347/pdf_file)) |
 | [710.500](710.500%20Verordnung%20%C3%BCber%20den%20Sport-Fonds.md) | Verordnung über den Sport-Fonds |  | 2004-01-01 | 2009-01-01 |
 | [710.600](710.600%20Reglement%20f%C3%BCr%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20aus%E2%80%A6%20%28Landeslotteriefonds-Reglement%2C%20LFR%29.md) | Reglement für die Ausrichtung von Beiträgen aus dem Landeslotteriefonds | Landeslotteriefonds-Reglement, LFR | 1998-01-01 | 2009-01-01 |
