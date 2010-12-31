@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [261.1](261.1%20Gesetz%20%C3%BCber%20das%20Notariat%20%28NG%29.md) | Gesetz über das Notariat | NG | 1968-02-01 | 2007-01-01 ([FR 2006_058](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1533/pdf_file)) |
+| [261.1](261.1%20Gesetz%20%C3%BCber%20das%20Notariat%20%28NG%29.md) | Gesetz über das Notariat | NG | 1968-02-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [261.11](261.11%20Reglement%20zur%20Ausf%C3%BChrung%20des%20Gesetzes%20%C3%BCber%20das%20Notariat%20%28NR%29.md) | Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat | NR | 1986-11-01 | 2003-01-01 ([FR 2002_132](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1827/pdf_file)) |
 | [261.12](261.12%20Notariatspraktika%20und%20-examen.md) | Notariatspraktika und -examen |  | 2006-05-11 | 2006-05-11 |
 | [261.16](261.16%20Geb%C3%BChrentarif%20der%20Notare.md) | Gebührentarif der Notare |  | 1986-11-01 | 2007-01-01 ([FR 2006_140](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2079/pdf_file)) |
