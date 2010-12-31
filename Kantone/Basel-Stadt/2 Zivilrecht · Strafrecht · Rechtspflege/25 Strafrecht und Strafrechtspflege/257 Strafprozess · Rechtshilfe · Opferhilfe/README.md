@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [257.100](257.100%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Schweizerischen%20Strafprozessordnung%20%28EG%20StPO%29.md) | Gesetz über die Einführung der Schweizerischen Strafprozessordnung | EG StPO | 2003-06-29 | 2011-01-01 |
-| [257.110](257.110%20Verordnung%20%C3%BCber%20die%20Verfolgung%20von%20Straftaten%20im%20Verzeigungsverfahren.md) | Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren |  | 2005-07-01 | 2010-03-07 |
+| [257.110](257.110%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20polizeilichen%20Ermittlungsverfahrens%20bei%20Vergehen%E2%80%A6.md) | Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen |  | 2005-07-01 | 2011-01-01 |
 | [257.115](257.115%20Verordnung%20%C3%BCber%20die%20direkte%20Erhebung%20von%20Bussen%E2%80%A6%20%28Baselst%C3%A4dtische%20Ordnungsbussenverordnung%29.md) | Verordnung über die direkte Erhebung von Bussen für Übertretungen des baselstädtischen Rechts | Baselstädtische Ordnungsbussenverordnung | 2006-01-01 | 2007-07-01 |
 | [257.120](257.120%20Verordnung%20%C3%BCber%20die%20Befugnisse%20innerhalb%20der%20Staatsanwaltschaft.md) | Verordnung über die Befugnisse innerhalb der Staatsanwaltschaft |  | 1998-01-01 | 2009-01-01 |
 | [257.140](257.140%20Verordnung%20%C3%BCber%20das%20Informatiksystem%20der%20Staatsanwaltschaft.md) | Verordnung über das Informatiksystem der Staatsanwaltschaft |  | 2005-12-22 | 2006-12-10 |
