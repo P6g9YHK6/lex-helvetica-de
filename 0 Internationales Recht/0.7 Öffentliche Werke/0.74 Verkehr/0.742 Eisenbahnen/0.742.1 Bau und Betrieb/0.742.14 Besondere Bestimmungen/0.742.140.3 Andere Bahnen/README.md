@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -28,3 +28,4 @@
 | [0.742.140.345.41](0.742.140.345.41%20%C3%9Cbereinkommen%20mit%20Italien%20betreffend%20eine%20elektrische%20Schmalspurbahn%20von%20Locarno%20nach%E2%80%A6%20%281918%29.md) | Übereinkommen vom 12. November 1918 zwischen der Schweiz und Italien betreffend eine elektrische Schmalspurbahn von Locarno nach Domodossola |  | 1924-05-03 | 1924-05-03 ([AS 40 277](https://fedlex.data.admin.ch/eli/oc/40/277_267_271)) |
 | [0.742.140.345.42](0.742.140.345.42%20Abkommen%20mit%20der%20Italienischen%20Republik%20betreffend%20die%20Finanzierung%20des%20Ausbaues%E2%80%A6%20%281955%29.md) | Abkommen vom 23. Juli 1955 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik betreffend die Finanzierung des Ausbaues und der Elektrifikation gewisser Zufahrtslinien der Italienischen Staatsbahnen nach der Schweiz |  | 1957-03-05 | 1957-03-05 ([AS 1957 193](https://fedlex.data.admin.ch/eli/oc/1957/193_197_207)) |
 | [0.742.140.345.43](0.742.140.345.43%20Vereinbarung%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Departement%20f%C3%BCr%20Umwelt%E2%80%A6%20%28mit%20Beilagen%20und%20Notenaustausch%29.md) | Vereinbarung vom 2. November 1999 zwischen dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation und dem Ministerium für Verkehr und Schifffahrt der Republik Italien über die Gewährleistung der Kapazität der wichtigsten Anschlussstrecken der neuen schweizerischen Eisenbahn-Alpentransversale (NEAT) an das italienische Hochleistungsnetz (HLN) (mit Beilagen und Notenaustausch) |  | 2001-05-18 | 2001-05-18 ([AS 2003 1611](https://fedlex.data.admin.ch/eli/oc/2003/252)) |
+| [0.742.140.345.431](0.742.140.345.431%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Italien%20%C3%BCber%20den%20Bau%20der%20neuen%20Eisenbahnverbindung%E2%80%A6%20%282008%29.md) | Abkommen vom 20. Oktober 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Italien über den Bau der neuen Eisenbahnverbindung MendrisioVarese |  | 2011-01-01 | 2011-01-01 ([AS 2011 91](https://fedlex.data.admin.ch/eli/oc/2011/16)) |
