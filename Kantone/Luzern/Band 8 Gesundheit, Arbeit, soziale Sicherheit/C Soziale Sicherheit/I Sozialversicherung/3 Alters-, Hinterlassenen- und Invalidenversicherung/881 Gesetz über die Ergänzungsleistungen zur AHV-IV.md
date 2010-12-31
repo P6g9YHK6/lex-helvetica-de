@@ -3,7 +3,7 @@ canton: "LU"
 nr: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 link: "https://srl.lu.ch/app/de/texts_of_law/881"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2007-09-10"
 in_force_since: "2003-01-01"
@@ -12,21 +12,21 @@ source_format: "pdf"
 
 # Nr. 881 Gesetz über die Ergänzungsleistungen zur AHV/IV 
 
-## vom 10. September 2007* (Stand 1. Januar 2008)
+## vom 10. September 2007 * (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 13. März 2007[^vom_10_september_2007_stand_1_januar_200-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 13. März 2007[^vom_10_september_2007_stand_1_januar_201-1] ,
 
 beschliesst:
 
-[^vom_10_september_2007_stand_1_januar_200-1]: GR 2007 1155
+[^vom_10_september_2007_stand_1_januar_201-1]: GR 2007 1155
 
 ## I. Ergänzungsleistungen
 
 ### § 1 <a id="art-1"></a>
 
-Grundsatz Der Kanton gewährt Ergänzungsleistungen im Rahmen des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^art_1-1], soweit dieses Gesetz nicht etwas anderes bestimmt.
+Grundsatz Der Kanton gewährt Ergänzungsleistungen im Rahmen des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^art_1-1] , soweit dieses Gesetz nicht etwas anderes bestimmt.
 
 [^art_1-1]: SR 831.30. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -38,7 +38,9 @@ Bewertung von Grundstücken Grundstücke, welche nicht von anspruchsberechtigten
 
 <sup>1</sup> Der Regierungsrat legt die Höhe der anrechenbaren Tagestaxen für Personen, die dauernd oder längere Zeit in einem Heim oder in einem Spital leben, durch Verordnung fest. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen. 2
 
-<sup>2</sup> Der Regierungsrat berücksichtigt bei der Festlegung insbesondere den allgemeinen Lebensbedarf, die notwendigen Leistungen und deren Kosten sowie die Höhe der Tagestaxen anderer Kantone. Er stuft die anrechenbaren Tagestaxen nach dem Grad der Pflegebedürftigkeit ab.
+<sup>2</sup> Der Regierungsrat berücksichtigt bei der Festlegung insbesondere den allgemeinen Lebensbedarf, die notwendigen Leistungen und deren Kosten sowie die Höhe der Tagestaxen anderer Kantone.[^art_3-1]
+
+[^art_3-1]: Fassung gemäss Pflegefinanzierungsgesetz vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 276). 
 
 ### § 4 <a id="art-4"></a>
 
@@ -64,9 +66,9 @@ Vermögensverzehr Bei Altersrentnerinnen und -rentnern in Heimen und Spitälern 
 
 ### § 8 <a id="art-8"></a>
 
-Information Die Ausgleichskasse informiert mögliche anspruchsberechtigte Personen in angemessener Weise über die Ergänzungsleistungen. Kantonale und kommunale Amtsstellen, 3
+Information Die Ausgleichskasse informiert mögliche anspruchsberechtigte Personen in angemessener Weise über die Ergänzungsleistungen. Kantonale und kommunale Amtsstellen, So- 3
 
-Sozialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten auf Anfrage kostenlos zur Verfügung.
+zialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten auf Anfrage kostenlos zur Verfügung.
 
 ### § 9 <a id="art-9"></a>
 
@@ -74,7 +76,7 @@ Anmeldung Ergänzungsleistungen sind mit einem Anmeldeformular in der Regel bei 
 
 ### § 10 <a id="art-10"></a>
 
-Verfahren Soweit das ELG nichts anderes bestimmt, richtet sich das Verfahren nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^art_10-1].
+Verfahren Soweit das ELG nichts anderes bestimmt, richtet sich das Verfahren nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^art_10-1] .
 
 [^art_10-1]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -96,13 +98,13 @@ Rechtsschutz Das Recht zur Einsprache und Beschwerde richtet sich nach den Besti
 
 ### § 13 <a id="art-13"></a>
 
-Ergänzendes Recht Soweit sich aus der Gesetzgebung des Bundes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung nichts anderes ergibt, gilt subsidiär das Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^art_13-1]. 4
+Ergänzendes Recht Soweit sich aus der Gesetzgebung des Bundes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung nichts anderes ergibt, gilt subsidiär das Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^art_13-1] . 4
 
 [^art_13-1]: SR 831.10
 
 ### § 14 <a id="art-14"></a>
 
-Aufhebung bisherigen Rechts Das Gesetz über die Ergänzungsleistungen zur AHV/IV vom 27. Oktober 1987[^art_14-1] wird aufgehoben.
+Aufhebung bisherigen Rechts Das Gesetz über die Ergänzungsleistungen zur AHV/IV vom 27. Oktober 1987[^art_14-1]  wird aufgehoben.
 
 [^art_14-1]: G 1988 1 (SRL Nr. 881)
 
