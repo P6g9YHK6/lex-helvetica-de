@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.1](831.1%20Sozialgesetz%20%28SG%29.md) | Sozialgesetz | SG | 2008-01-01 | 2010-01-01 ([SO GS 104, 94](https://bgs.so.ch/api/de/change_documents/file_dictionaries/635/pdf_file)) |
+| [831.1](831.1%20Sozialgesetz%20%28SG%29.md) | Sozialgesetz | SG | 2008-01-01 | 2011-01-01 ([SO GS 105, 173](https://bgs.so.ch/api/de/change_documents/file_dictionaries/722/pdf_file)) |
 | [831.2](831.2%20Sozialverordnung%20%28SV%29.md) | Sozialverordnung | SV | 2008-01-01 | 2010-04-01 |
