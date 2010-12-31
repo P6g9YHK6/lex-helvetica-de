@@ -3,7 +3,7 @@ canton: "LU"
 nr: "206"
 title: "Verordnung über das Vormundschaftswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/206"
-version_date: "2004-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2012-12-04"
 in_force_since: "2004-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 206 Verordnung über das Vormundschaftswesen 
 
-## vom 25. September 2001* (Stand 1. Januar 2004)
+## vom 25. September 2001 * (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 8 Absatz 3 und 98 Absatz 2f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_200-1] , auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf die §§ 8 Absatz 3 und 98 Absatz 2f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_201-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_25_september_2001_stand_1_januar_200-1]: SRL Nr. 200
+[^vom_25_september_2001_stand_1_januar_201-1]: SRL Nr. 200
 
 ## I. Allgemeine Bestimmungen
 
@@ -32,7 +32,7 @@ beschliesst:
 
 ### § 2 Öffentliches Inventar <a id="art-2"></a>
 
-<sup>1</sup> Für die Aufnahme eines öffentlichen Inventars nach Artikel 398 Absatz 3 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^art_2-1] gelten die Vorschriften über das öffentliche Inventar im Erbrecht sinngemäss (Art. 581 ff. ZGB und §§ 74 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, EGZGB[^art_2-2] ). 2
+<sup>1</sup> Für die Aufnahme eines öffentlichen Inventars nach Artikel 398 Absatz 3 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^art_2-1] gelten die Vorschriften über das öffentliche Inventar im Erbrecht sinngemäss (Art. 581 ff. ZGB und §§ 74 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, EGZGB[^art_2-2]. 2
 
 <sup>2</sup> Anstelle der Teilungsbehörde oder der Erbschaftsverwalterin oder des Erbschaftsverwalters erstellt die Betreuungsperson zusammen mit einer Vertreterin oder einem Vertreter der Vormundschaftsbehörde das öffentliche Inventar.
 
@@ -63,7 +63,7 @@ b. trifft im Entscheid die notwendigen Verfügungen hinsichtlich der vormundscha
 
 <sup>1</sup> Die Vormundschaftsbehörde nimmt die Rechnung und den Bericht zu ihren Akten.
 
-<sup>2</sup> Die Aufbewahrung der Akten durch die Vormundschaftsbehörde richtet sich nach den . Bestimmungen über die Gemeindearchive[^art_6-1]
+<sup>2</sup> Die Aufbewahrung der Akten durch die Vormundschaftsbehörde richtet sich nach den Bestimmungen über die Gemeindearchive[^art_6-1].
 
 [^art_6-1]: §§ 32 und 33 Gemeindegesetz (SRL Nr. 150)
 
@@ -158,7 +158,7 @@ Schlussrechnung und Schlussbericht Bei der Übertragung oder Beendigung einer Ma
 
 ### § 18 <a id="art-18"></a>
 
-Geschäftsbetriebe Die Buchführung für Geschäftsbetriebe ist Sache der Betroffenen und richtet sich nach den Vorschriften der Artikel 957 ff. des Schweizerischen Obligationenrechts vom 30. März 1911 (OR)[^art_18-1] . Eigenkapital oder Bilanzfehlbeträge sind in die vormundschaftliche Bilanz aufzunehmen.
+Geschäftsbetriebe Die Buchführung für Geschäftsbetriebe ist Sache der Betroffenen und richtet sich nach den Vorschriften der Artikel 957 ff. des Schweizerischen Obligationenrechts vom 30. März 1911 (OR)[^art_18-1]. Eigenkapital oder Bilanzfehlbeträge sind in die vormundschaftliche Bilanz aufzunehmen.
 
 [^art_18-1]: SR 220
 
@@ -194,7 +194,7 @@ Bargeld Die Betreuungsperson behält Bargeld nur bei sich, wenn es für die Betr
 
 #### § 23 Sicherstellung des gewöhnlichen Lebensunterhalts <a id="art-23"></a>
 
-<sup>1</sup> Für Vermögenswerte, die der Sicherstellung des gewöhnlichen Lebensunterhalts dienen, sind folgende Anlagen zulässig: a. Kontokorrent- oder Sparguthaben bei Kantonalbanken oder bis zum Betrag von 30 000 Franken bei anderen Banken, die dem Bundesgesetz über die Banken und Sparkassen (Bankengesetz) vom 8. November 1934[^art_23-1]  unterstehen, b. Kassenobligationen von Kantonalbanken mit umfassender Staatsgarantie, c. Obligationen von Bund und Kantonen sowie Pfandbriefe, d. Grundstücke oder grundpfandlich sichergestellte Darlehen bis höchstens 75 Prozent des steuerrechtlichen Vermögenswerts des Pfandobjekts, welche bei Errichtung der Massnahme bestehen oder durch Erbschaft anfallen, e. selbstgenutzte Grundstücke.
+<sup>1</sup> Für Vermögenswerte, die der Sicherstellung des gewöhnlichen Lebensunterhalts dienen, sind folgende Anlagen zulässig: a. Kontokorrent- oder Sparguthaben bei Kantonalbanken oder bis zum Betrag von 30 000 Franken bei anderen Banken, die dem Bundesgesetz über die Banken und Sparkassen (Bankengesetz) vom 8. November 1934[^art_23-1] unterstehen, b. Kassenobligationen von Kantonalbanken mit umfassender Staatsgarantie, c. Obligationen von Bund und Kantonen sowie Pfandbriefe, d. Grundstücke oder grundpfandlich sichergestellte Darlehen bis höchstens 75 Prozent des steuerrechtlichen Vermögenswerts des Pfandobjekts, welche bei Errichtung der Massnahme bestehen oder durch Erbschaft anfallen, e. selbstgenutzte Grundstücke.
 
 <sup>2</sup> Sofern es die Verhältnisse erlauben, können mit Zustimmung der Vormundschaftsbehörde auch Anlagen gemäss § 24 vorgenommen werden. 8
 
@@ -204,7 +204,7 @@ Bargeld Die Betreuungsperson behält Bargeld nur bei sich, wenn es für die Betr
 
 <sup>1</sup> Für Vermögenswerte, die als Rücklagen für weiter gehende Bedürfnisse dienen, sind nach Beratung und auf Vorschlag von Fachleuten überdies folgende Anlagen zulässig: a. Kassenobligationen von Banken, die dem Bankengesetz unterstehen, b. Obligationen in Schweizer Franken von Gesellschaften mit guter Bonität (mindestens Rating A internationaler Agenturen), c. Anteile offener schweizerischer Immobilienfonds, d. Anteile gemischter offener Anlagefonds in Schweizer Franken, deren Vermögen zu höchstens 25 Prozent aus Aktien und zu höchstens 50 Prozent aus Titeln ausländischer Unternehmen besteht, ausgegeben von Fondsgesellschaften unter der Leitung von Kantonalbanken oder schweizerischen Grossbanken.
 
-<sup>2</sup> Das Justiz- und Sicherheitsdepartement[^art_24-1]  kann die Anlagen in Fonds von Fondsgesellschaften, die unter der Leitung anderer Schweizer Banken stehen und die Voraussetzungen nach Absatz 1d erfüllen, für zulässig erklären.
+<sup>2</sup> Das Justiz- und Sicherheitsdepartement[^art_24-1] kann die Anlagen in Fonds von Fondsgesellschaften, die unter der Leitung anderer Schweizer Banken stehen und die Voraussetzungen nach Absatz 1d erfüllen, für zulässig erklären.
 
 <sup>3</sup> Sofern es die Verhältnisse erlauben, können mit Zustimmung der Vormundschaftsbehörde auch Anlagen gemäss § 25 vorgenommen werden.
 
@@ -226,17 +226,18 @@ Anlage des übrigen Vermögens Für das übrige Vermögen sind nach Beratung und
 
 ### § 27[^art_27-1] Gebühren <a id="art-27"></a>
 
-<sup>1</sup> Für ihre Verrichtungen erhebt die Vormundschaftsbehörde Gebühren nach den §§ 3 . und 6 der Verordnung über den Gebührenbezug der Gemeinden vom 17. Juni 1994[^art_27-2]
+<sup>1</sup> Für ihre Verrichtungen erhebt die Vormundschaftsbehörde Gebühren nach den §§ 4 und 7 der Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010[^art_27-2].[^art_27-3]
 
-<sup>2</sup> Für die Zustimmungen, Genehmigungen und Entscheide erhebt die Regierungsstatthalterin oder der Regierungsstatthalter als vormundschaftliche Aufsichtsbehörde Gebühren nach § 4 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_27-3] .
+<sup>2</sup> Für die Zustimmungen, Genehmigungen und Entscheide erhebt die Regierungsstatthalterin oder der Regierungsstatthalter als vormundschaftliche Aufsichtsbehörde Gebühren nach § 4 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_27-4].
 
 [^art_27-1]: Fassung gemäss Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 352).
 [^art_27-2]: SRL Nr. 687
-[^art_27-3]: SRL Nr. 681
+[^art_27-3]: Fassung gemäss Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010, in Kraft seit dem 1. Januar 2011 (G 2010 296). 
+[^art_27-4]: SRL Nr. 681
 
 ### § 28[^art_28-1] Entschädigung der Betreuungspersonen <a id="art-28"></a>
 
-<sup>1</sup> Die Entschädigung der Betreuungspersonen (Art. 416 und 417 Abs. 2 ZGB), die das vormundschaftliche Amt nicht berufsmässig ausüben, bemisst sich in der Regel nach dem zeitlichen Aufwand. Der Stundenansatz beträgt zwischen 25 und 50 Franken. Fahrspesen und Auslagen werden separat nach der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_28-2]  entschädigt.
+<sup>1</sup> Die Entschädigung der Betreuungspersonen (Art. 416 und 417 Abs. 2 ZGB), die das vormundschaftliche Amt nicht berufsmässig ausüben, bemisst sich in der Regel nach dem zeitlichen Aufwand. Der Stundenansatz beträgt zwischen 25 und 50 Franken. Fahrspesen und Auslagen werden separat nach der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_28-2] entschädigt.
 
 <sup>2</sup> Die Vermögensverwaltung, einschliesslich Rechnungsführung und Buchhaltung, wird mit 2 Promille des Bruttovermögens entschädigt. Die Entschädigung beträgt mindestens 200 und höchstens 2000 Franken pro Jahr.
 
@@ -261,13 +262,13 @@ Anlage des übrigen Vermögens Für das übrige Vermögen sind nach Beratung und
 
 ### § 29 <a id="art-29"></a>
 
-Aufhebung eines Erlasses Die Verordnung über die Geschäftsführung sowie über die Anlage und Aufbewahrung von Vermögenswerten im Vormundschaftswesen (Vormundschaftsverordnung) vom 18. Oktober 1994[^art_29-1]  wird aufgehoben.
+Aufhebung eines Erlasses Die Verordnung über die Geschäftsführung sowie über die Anlage und Aufbewahrung von Vermögenswerten im Vormundschaftswesen (Vormundschaftsverordnung) vom 18. Oktober 1994[^art_29-1] wird aufgehoben.
 
 [^art_29-1]: G 1994 510 (SRL Nr. 207)
 
 ### § 30 <a id="art-30"></a>
 
-Inkrafttreten Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund[^art_30-1]  am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
+Inkrafttreten Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund[^art_30-1] am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 25. September 2001
 
