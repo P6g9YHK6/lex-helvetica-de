@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -24,4 +24,5 @@
 | [724b](724b%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2009-01-01 | 2009-01-01 |
 | [865a](865a%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%E2%80%A6%20%28Kantonale%20Zulassungsverordnung%29%20%282005%29.md) | Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung im Kanton Luzern | Kantonale Zulassungsverordnung | 2005-07-04 | 2010-02-01 |
 | [865c](865c%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20--%20865a%20%282007%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung --> 865a |  | 2007-01-01 | - |
-| [894c](894c%20Beschluss%20%C3%BCber%20die%20Beitragsans%C3%A4tze%20in%20sozialen%20Einrichtungen%20gem%C3%A4ss%20%C2%A7%202%E2%80%A6%20%28Beitragsbeschluss%29.md) | Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen | Beitragsbeschluss | 1996-11-01 | 2010-01-01 |
+| [867b](867b%20Beschluss%20%C3%BCber%20den%20kantonalen%20Anteil%20an%20der%20Verg%C3%BCtung%20der%20Kosten%20der%20Akut%20-%20und%20%C3%9Cbergangspflege%E2%80%A6.md) | Beschluss über den kantonalen Anteil an der Vergütung der Kosten der Akut - und Übergangspflege im Jahr 2011 |  | 2011-01-01 | 2011-01-01 |
+| [894c](894c%20Beschluss%20%C3%BCber%20die%20Beitragsans%C3%A4tze%20in%20sozialen%20Einrichtungen%20gem%C3%A4ss%20%C2%A7%202%E2%80%A6%20%28Beitragsbeschluss%29.md) | Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen | Beitragsbeschluss | 1996-11-01 | 2011-01-01 |
