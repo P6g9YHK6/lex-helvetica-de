@@ -3,466 +3,249 @@ canton: "GL"
 nr: "VI E/331/4"
 title: "Ausführungsbestimmungen über die Fischerei im Walensee"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.331.4"
-version_date: "1995-01-01"
+version_date: "2011-01-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2010-06-14"
 in_force_since: "1995-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# VI E/331/4
+# Ausführungsbestimmungen über die Fischerei im Walensee
 
-## Ausführungsbestimmungen über die Fischerei im Walensee
-
-(Vom 5. November 1994)
-
-(Genehmigt vom Bundesrat am 12. Dezember 1994)
+Vom 14.06.2010 (Stand 01.01.2011)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 
-gestützt auf die Uebereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee vom 10. September 1993[^ausführungsbestimmungen_über_die_fischer-1],
+gestützt auf die Übereinkunft vom 10. September 1993 zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee[^preamble-1],
 
 beschliesst:
 
-[^ausführungsbestimmungen_über_die_fischer-1]: GS VI E/331/1 1.7.1998–23
+[^preamble-1]: GS [VI E/331/1](https://gesetze.gl.ch/data/VI-E.331.1/de)
 
-## I. Allgemeine Bestimmungen
+## 1. Allgemeine Bestimmungen
 
-### Art. 1 <a id="art-1"></a>
-
-Geltungsbereich
+### Art. 1 Geltungsbereich <a id="art-1"></a>
 
 <sup>1</sup> Diese Ausführungsbestimmungen regeln die Fischerei im Walensee.
 
-<sup>2</sup> Die Fischereikommission ordnet die Signalisation der Grenzen des Sees bei den Fluss-Einmündungen sowie der Schongebiete an.
+<sup>2</sup> Die Kantone signalisieren die Grenzen des Sees bei den Flussmündungen.
 
-## II. Fanggeräte und Fangzeiten
+### Art. 2 Fischereiausübung <a id="art-2"></a>
 
-## 1. Für Berufsfischer
+<sup>1</sup> Fische dürfen nur mit Netzen, Garnen, Reusen und Angelgerät gefangen werden. Krebse dürfen nur mit besonderer Bewilligung der Kantone gefangen werden.
 
-### Art. 2 <a id="art-2"></a>
+<sup>2</sup> Angelgeräte sind dauernd zu beaufsichtigen.
 
-Allgemein
+<sup>3</sup> Mit Angelgeräten dürfen Fische nur in der Mundregion gefangen werden.
 
-Die Berufsfischerei darf mit folgenden, von der Fischereiaufsicht plombierten Fanggeräten ausgeübt werden: a. Grundnetze (Art. 3 und 4); b. Schwebnetze in Schweb- und Ankersätzen (Art. 5–7); c. Zuggarne (Art. 8).
+### Art. 3 Fischeinsatz <a id="art-3"></a>
 
-### Art. 3 <a id="art-3"></a>
+<sup>1</sup> Der Fischeinsatz ist der Fischereikommission und den Kantonen vorbehalten.
 
-Grundnetze a. Allgemein
+### Art. 4 Statistik <a id="art-4"></a>
 
-Es dürfen Grundnetze mit den Massen: a. Maximallänge 90 m b. Maximalhöhe 2,50 m wie folgt verwendet werden: siehe Tabelle 1 im Anhang.
+<sup>1</sup> Die Fischer führen gemäss Weisung der Kantone eine Fangstatistik.
 
-## VI E/331/4
+## 2. Schutzbestimmungen
 
-### Art. 4 <a id="art-4"></a>
+### Art. 5 Schonzeiten <a id="art-5"></a>
 
-b. Treibnetze
+<sup>1</sup> Es gelten folgende Schonzeiten:
 
-<sup>1</sup> Für den Treibnetzsatz dürfen vom 16. Mai bis 19. November und mit Spezialbewilligung bis 31. Dezember höchstens vier Einzelnetze mit folgenden Massen verwendet werden: a. Maximallänge 90 m; b. Maximalhöhe 2,50 m; c. Mindestmaschenweite 30 mm.
+- a. Forellen: 1. Oktober bis 25. Dezember;
+- b. Seesaibling: 1. Oktober bis 25. Dezember;
+- c. Äsche: 1. Februar bis 31. Mai;
+- d. Blalig (Grossfelchen): 20. November bis 31. Dezember;
+- e. Albeli (Kleinfelchen): 20. November bis 31. Dezember;
+- f. Hecht: 1. April bis 31. Mai.
 
-<sup>2</sup> Unmittelbar nach Setzen des Treibnetzes sind die Fische gegen das Netz zu treiben; hierauf ist das Netz zu heben.
+### Art. 6 Schonmasse <a id="art-6"></a>
 
-### Art. 5 <a id="art-5"></a>
+<sup>1</sup> Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der Schwanzflosse folgende Mindestlängen aufweisen:
 
-Schwebnetze
+- a. Forellen: 40 cm;
+- b. Äsche: 32 cm;
+- c. Blalig (Grossfelchen): 28 cm;
+- d. Hecht: 45 cm.
 
-a. Schwebsatz
+<sup>2</sup> Das Schonmass für Seesaibling und Albeli (Kleinfelchen) wird aufgehoben.
 
-Für den Schwebsatz dürfen in maximal zwei Teilsätzen höchstens insgesamt sieben freitreibende Schwebnetze mit den Massen a. Maximallänge 90 m b. Maximalhöhe  10 m wie folgt verwendet werden: siehe Tabelle 2 im Anhang.
+### Art. 7 Fischereizeiten <a id="art-7"></a>
 
-### Art. 6 <a id="art-6"></a>
+<sup>1</sup> Die Angelfischerei vom Ufer sowie das Heben und Setzen der Reusen und Netze ist erlaubt:
 
-b. Ankersatz
+- a. während der Sommerzeit von 4.00 bis 23.00 Uhr;
+- b. während der Winterzeit von 5.00 bis 22.00 Uhr.
 
-Die in Artikel 5 erlaubten Teilsätze dürfen auch verankert werden. Die Anker sind auf beiden Seiten anzubringen.
+<sup>2</sup> Der Trüschenfang (Grundfischerei) vom Ufer ist ohne zeitliche Einschränkung gestattet.
 
-### Art. 7 <a id="art-7"></a>
+<sup>3</sup> Die Bootsangelfischerei ist von einer halben Stunde vor Sonnenaufgang bis eine halbe Stunde nach Sonnenuntergang zugelassen.
 
-c. Albeli-Ankersatz
+### Art. 8 Köderfische <a id="art-8"></a>
 
-Zusätzlich zu den Schwebnetzen gemäss den Artikeln 5 und 6 dürfen in einer Mindesttiefe von 9 m (bezogen auf die Oberähre) insgesamt höchstens drei beidseitig verankerte Netze mit den Massen a. Maximallänge 90 m b. Maximalhöhe 7 m wie folgt verwendet werden: siehe Tabelle 3 im Anhang.
+<sup>1</sup> Die Verwendung lebender Köderfische ist verboten.
 
-### Art. 8 <a id="art-8"></a>
+<sup>2</sup> Als tote Köderfische dürfen nur Fische verwendet werden, die aus dem Walensee stammen.
 
-Zuggarn
+### Art. 9 Köderfischfang <a id="art-9"></a>
 
-Die Kantone können die Verwendung von Zuggarnen unter den von der Fischereikommission festzulegenden Bedingungen bewilligen.
+<sup>1</sup> Die Verwendung von Köderfischreuse oder Köderfischflasche sowie einem Senknetz mit einer maximalen Netzfläche von 1 m² ist nur Inhabern von Monats- und Jahrespatenten erlaubt.
 
-## VI E/331/4
+<sup>2</sup> Köderfische dürfen nur für den Eigenbedarf gefangen werden.
 
-## 2. Für Sportfischer
+### Art. 10 Schon- und Sperrgebiete <a id="art-10"></a>
 
-### Art. 9 <a id="art-9"></a>
+<sup>1</sup> Die Schon- und Sperrgebiete richten sich nach dem Anhang.
 
-Arten der Sportfischerei
+### Art. 11 Sonderfänge <a id="art-11"></a>
 
-Die Sportfischerei darf ausgeübt werden: a. als Freiangelfischerei gemäss Artikel 6 der Uebereinkunft; b. als patentpflichtige Fischerei: 1. als Angelfischerei vom Ufer aus (Art. 10),
+<sup>1</sup> Die Fischereikommission und die Kantone können für Laichfischfänge, Bestandesregulierungen oder Forschungszwecke von den Schutzbestimmungen abweichen sowie unter ihrer Aufsicht besondere Fanggeräte zulassen.
 
-- 2. als Fischerei vom stehenden Boot aus (Art. 11),
-- 3. als Schleppangelfischerei (Art. 12 und 13); c. als Köderfisch- und Futterfischfang (Art. 14 und 35).
+## 3. Angelfischerei
 
-### Art. 10 <a id="art-10"></a>
+### Art. 12 Freiangelfischerei <a id="art-12"></a>
 
-Patentpflichtige Fischerei
+<sup>1</sup> Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem einzigen Köder mit einfachem Haken ohne Widerhaken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische.
 
-a. Angelfischerei vom Ufer aus
+### Art. 13 Patente <a id="art-13"></a>
 
-<sup>1</sup> Für die Angelfischerei vom Ufer aus dürfen verwendet werden: a. eine Angelrute mit bis zu zehn einfachen Angeln ohne Köderfisch; b. eine Angelrute mit einem Köderfisch oder einem Spinner oder Löffel mit ausschliesslich einer Dreiangel.
+<sup>1</sup> Die Kantone Glarus und St. Gallen erteilen die Berechtigung zur Ausübung der Fischerei als Ufer- oder Bootspatent für den ganzen Walensee und bestimmen die Voraussetzungen dafür.
 
-<sup>2</sup> Die Verwendung eines mehrhakigen Angels mit Widerhaken ist verboten.
+<sup>2</sup> Personen vom vollendeten zehnten bis zum vollendeten 16. Altersjahr erhalten Patente aller Kategorien (exklusiv Gästepatente) zum halben Preis. Massgebend ist das Kalenderjahr in dem das Altersjahr erreicht wird.
 
-<sup>3</sup> Die Hegenenfischerei vom Ufer aus ist verboten.
+<sup>3</sup> Personen mit Wohnsitz in einem der Konkordatskantone (SG, GL, SZ, ZH) bezahlen die einfache, alle andern Personen die doppelte Taxe.
 
-### Art. 11 <a id="art-11"></a>
+### Art. 14 Fanggeräte und Hilfsmittel <a id="art-14"></a>
 
-b. Fischerei vom stehenden Boot aus
+<sup>1</sup> Für die patentpflichtige Fischerei sind folgende Fanggeräte und Hilfsmittel erlaubt:
 
-<sup>1</sup> Für die Fischerei vom stehenden Boot aus dürfen nebeneinander verwendet werden: a. höchstens drei Angelruten mit je einer Anbissstelle mit lebenden oder toten Ködern. Nur eine Angelrute darf für die Spinn- oder Löffelfischerei verwendet werden; b. die Hegene, bestehend aus einer Leitschnur (mit oder ohne Rute) mit bis zu fünf Seitenschnüren mit je einer einfachen mit Schlüchli, Insekten oder Insektenlarven beköderten Angel.
+- a. ein Köder pro Schnur/Zügel (Ausnahme: Hegene);
+- b. höchstens drei Einzel- oder Mehrfachhaken pro Köder;
+- c. die Hegene mit höchstens fünf Ködern mit Einfachhaken;
+- d. Feumer (Kescher) zum Anlanden gefangener Fische;
+- e. Fischortungsgeräte;
+- f. Fanggeräte für den Köderfischfang gemäss Artikel 9.
 
-<sup>2</sup> Die Verwendung von mehrhakigen Angeln mit Widerhaken ist verboten.
+### Art. 15 Widerhaken <a id="art-15"></a>
 
-### Art. 12 <a id="art-12"></a>
+<sup>1</sup> Das Verwenden von Widerhaken ist verboten.
 
-c. Schleppangelfischerei aa. Gerätschaften
+<sup>2</sup> Wer über einen Sachkundenachweis nach der eidgenössischen Verordnung zum Bundesgesetz über die Fischerei verfügt, darf Widerhaken für die Hegene und in der Schleppangelfischerei am Einerhaken verwenden.
 
-<sup>1</sup> Für die Schleppangelfischerei dürfen verwendet werden: a. die Schleike mit bis zu zwei seitlichen Hauptschnüren, für die gelten: 1. Maximallänge je 40 m,
+### Art. 16 Beschränkung der Fanggeräte <a id="art-16"></a>
 
-- 2. Anbissstellen insgesamt höchstens fünf;
+<sup>1</sup> Für die patentpflichtige Fischerei dürfen verwendet werden (pro Fischereiberechtigten):
 
-## VI E/331/4
+- a. für die Uferfischerei: zwei Ruten oder Schnüre (keine zusätzliche Freiangel);
+- b. vom stehenden Boot aus: drei Ruten oder Schnüre;
+- c. bei der Schleppangelfischerei: höchstens acht Anbissstellen. Der Abstand von seitlichen Auslegern (Seehunde u. ä.) zum Boot darf höchstens 40 m betragen.
 
-b. die Schlüchlifischerei mit einer einzigen einfachen Angel mit künstlichem oder natürlichem Wurm; c. die Tiefseeschleike mit einer Leitschnur mit höchstens fünf Anbissstellen.
+### Art. 17 Beschränkung der Schleppfischerei <a id="art-17"></a>
 
-<sup>2</sup> Der Fischereiberechtigte kann die Geräte bis höchstens fünf Anbissstellen kombinieren.
+<sup>1</sup> Die Schleppangelfischerei ist vom 1. Oktober bis 25. Dezember verboten.
 
-<sup>3</sup> Die Verwendung lebender Köderfische ist verboten.
+<sup>2</sup> Tiefseeschleike, Downrigger, Unterwasserseehunde und andere in der Wirkung vergleichbare Geräte sind nur ausserhalb der Sperrgebiete gemäss Anhang zugelassen. Zusätzlich ist mit diesen Fanggeräten im ganzen See ein Abstand von 50 Metern zum Ufer einzuhalten.
 
-<sup>4</sup> Die Verwendung von mehrhakigen Angeln mit Widerhaken ist verboten.
+### Art. 18 Rücksichtnahme <a id="art-18"></a>
 
-### Art. 13 <a id="art-13"></a>
+<sup>1</sup> Das Berufsfischergerät hat Platzvorrecht vor dem Angelfischergerät.
 
-bb. Zeitliche und örtliche Beschränkung
+<sup>2</sup> Angelfischer haben von ausgelegten Berufsfischernetzen einen Abstand von 50 Metern einzuhalten.
 
-Die Schleppangelfischerei ist vom 15. Oktober bis 25. Dezember verboten. Im übrigen gilt: a. Die Schleike und Schlüchlifischerei sind ausserhalb der Sperrgebiete gemäss Anhang zugelassen vom kalendarischen Sonnenaufgang bis zum kalendarischen Sonnenuntergang. b. Die Tiefseeschleike ist ausserhalb der Sperrgebiete gemäss Anhang zugelassen:
+### Art. 19 Fangzahlbeschränkung <a id="art-19"></a>
 
-- 1. vom 1. April bis 31. Mai an Samstagen, Sonntagen und öffentlichen Ruhetagen von 09.00 Uhr bis 17.00 Uhr in Wassertiefen von mindestens 50 m;
-- 2. vom 1. Juni bis 30. September an Samstagen, Sonntagen und öffentlichen Ruhetagen von 09.00 Uhr bis 17.00 Uhr;
-- 3. vom 1. Juni bis 31. August an Werktagen, ausgenommen Samstage, von 09.00 Uhr bis 17.00 Uhr in Wassertiefen von mindestens 50 m zwischen den Linien Horn bei Seemühlebach–Insel Bommerstein und Steinbruch Köppel–Mündung Escherkanal (vgl. Anhang).
+<sup>1</sup> Angelfischer dürfen pro Tag höchstens folgende Anzahl Fische fangen:
 
-### Art. 14 <a id="art-14"></a>
-
-Köderfisch- und Futterfischfang
-
-Es dürfen verwendet werden: a. eine Köderflasche; b. ein Senknetz mit einer Netzfläche von höchstens 1 m<sup>2</sup>.
-
-### Art. 15 <a id="art-15"></a>
-
-Jugendfischerei
-
-Die Kantone regeln die Jugendfischerei im Rahmen der Artikel 10, 11 und 14 dieser Bestimmungen.
-
-## 3. Allgemeines
-
-### Art. 16 <a id="art-16"></a>
-
-Feumer
-
-Der Feumer darf durch die Fischereiberechtigten nur als Unterfangnetz verwendet werden.
-
-## VI E/331/4
-
-### Art. 17 <a id="art-17"></a>
-
-Verbot der Nachtfischerei
-
-Die Sportfischerei sowie das Heben und Setzen der Netze ist verboten: a. während der Sommerzeit von 23.00 Uhr bis 04.00 Uhr; b. während der übrigen Zeit von 20.00 Uhr bis 05.00 Uhr.
-
-### Art. 18 <a id="art-18"></a>
-
-Schlechte Witterung
-
-<sup>1</sup> Netze, die wegen ungünstiger Witterung während der ordentlichen Fangzeit nicht gehoben werden können, sind baldmöglichst einzuholen.
-
-<sup>2</sup> Der zuständige Fischereiaufseher ist unverzüglich zu benachrichtigen.
-
-### Art. 19 <a id="art-19"></a>
-
-Einschränkungen
-
-Die Fischereikommission sowie die Kantone im Einvernehmen mit der Fischereikommission sind berechtigt, die Verwendung der Geräte einzuschränken: a. Fische dürfen nur mit Netzen, Garnen, Reusen und Angelgeräten gefangen werden. b. Es ist untersagt: 1. für den Fischfang betäubende, explodierende oder sonstwie schädliche Stoffe sowie elektrischen Strom zu verwenden;
-
-- 2. für den Fischfang Waffen, Harpunen, Fischgabeln, Schlingen, der Tauchfischerei dienende Geräte oder chemische und akustische Lockmittel zu verwenden;
-- 3. den Durchzug der Fische durch Anbringen von Gittern oder auf andere Weise zu erschweren oder zu verhindern;
-- 4. für den Fischfang die Abflussverhältnisse von Gewässern zu verändern. c. Des weiteren ist untersagt: 1. den Fisch mit einem Angelgerät absichtlich an einem anderen Körperteil als dem Maul zu fangen;
-- 2. mit der Hand zu fischen. d. Die Kantone können unter dem Vorbehalt der Genehmigung durch die Fischereikommission weitere Geräte und Fangmethoden anwenden oder mit schriftlicher Bewilligung und unter ihrer Aufsicht zulassen.
-
-## III. Schutzbestimmungen
-
-### Art. 20 <a id="art-20"></a>
-
-Schonzeiten
-
-Es gelten folgende Schonzeiten: a. Forelle 1. Oktober bis 25. Dezember b. Rötel (Seesaibling) 1. Oktober bis 31. Dezember
-
-## VI E/331/4
-
-c. Aesche 1. Januar bis 30. April d. Blalig/Sandfelchen 20. November bis 31. Dezember e. Albeli 16. Oktober bis 15. Dezember
-
-| f. | Hecht | 1. April bis 31. Mai |
-|---|---|---|
-| g. Egli (Barsch) | 1. April bis 31. Mai |
-
-### Art. 21 <a id="art-21"></a>
-
-Mindestmasse
-
-Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der natürlich ausgebreiteten Schwanzflosse folgende Mindestlängen aufweisen: a. Forelle 35 cm b. Rötel (Seesaibling) 22 cm c. Aesche 32 cm d. Blalig/Sandfelchen 28 cm e. Albeli 23 cm
-
-| f. | Hecht | 45 cm |
-|---|---|---|
-| g. Egli (Barsch) | 18 cm |
-| h. Schleie | 25 cm |
-| i. | Aal | 50 cm |
-
-### Art. 22 <a id="art-22"></a>
-
-Zurückversetzen geschonter Fische
-
-<sup>1</sup> Fische, die während ihrer Schonzeit gefangen werden oder die das festgesetzte Mindestmass nicht erreichen, sind sofort und mit aller Sorgfalt ins Gewässer zurückzuversetzen.
-
-<sup>2</sup> Mit Netzen gefangene Fische, die tot oder nicht mehr lebensfähig sind, dürfen nicht zurückversetzt werden.
-
-### Art. 23 <a id="art-23"></a>
-
-Schon- und Sperrgebiete
-
-<sup>1</sup> Die Umgrenzung der Schon- und Sperrgebiete ergibt sich aus dem Anhang.
-
-<sup>2</sup> Im Einvernehmen mit der Fischereikommission können die Kantone weitere Schon- und Sperrgebiete festlegen.
-
-## IV. Ausübung der Fischerei
-
-### Art. 24 <a id="art-24"></a>
-
-Berechtigung zur Fischerei
-
-Die Kantone Glarus und St. Gallen erteilen die Berechtigung zur Ausübung der Fischerei für den ganzen Walensee und bestimmen die Voraussetzungen dafür.
-
-## VI E/331/4
-
-### Art. 25 <a id="art-25"></a>
-
-Berufsfischerei a. Beschränkung
-
-<sup>1</sup> Im Walensee sind höchstens sechs Berufsfischer zugelassen.
-
-<sup>2</sup> Ein Berufsfischer darf für den ganzen See gleichzeitig nur eine Berechtigung gleicher Art besitzen.
-
-<sup>3</sup> Die Kantone Glarus und St. Gallen einigen sich über die von ihnen ausgegebenen Berufsfischereiberechtigungen.
-
-<sup>4</sup> Sie setzen das Sekretariat der Fischereikommission über die abgegebenen Berechtigungen in Kenntnis.
-
-### Art. 26 <a id="art-26"></a>
-
-b. Gehilfe
-
-<sup>1</sup> Die Kantone können Gehilfen des Berufsfischers die Berechtigung zur Mithilfe bei der Fischerei erteilen.
-
-<sup>2</sup> Der Gehilfe darf die Fischerei nur in Begleitung des Berufsfischers ausüben.
-
-<sup>3</sup> Zusätzliche Boote und Geräte sind nicht erlaubt.
-
-### Art. 27 <a id="art-27"></a>
-
-c. Stellvertretung
-
-<sup>1</sup> Die Kantone können bei längerer Arbeitsunfähigkeit des Berufsfischers die Stellvertretung bewilligen.
-
-<sup>2</sup> Bei unvorhergesehener Arbeitsunfähigkeit oder dringender Abwesenheit kann der zuständige Fischereiaufseher dem Gehilfen oder einem anderen Berufsfischer das Einholen der Geräte gestatten.
-
-### Art. 28 <a id="art-28"></a>
-
-Beschränkungen der Sportfischerei a. Berechtigungen
-
-Ein Sportfischer darf für den ganzen See gleichzeitig nur eine Berechtigung gleicher Art besitzen.
-
-### Art. 29 <a id="art-29"></a>
-
-b. Fangzahlbeschränkung
-
-<sup>1</sup> Sportfischer dürfen pro Tag höchstens folgende Anzahl Fische fangen: a. Forelle 4 Stück b. Blalig/Sandfelchen 5 Stück
-
-## VI E/331/4
-
-c. Albeli 20 Stück d. Rötel (Seesaibling) 10 Stück e. Hecht 4 Stück
-
-| f. | Egli (Barsch) | 30 Stück |
-|---|---|---|
+- a. Forellen: 4 Stück;
+- b. Blalig (Grossfelchen): 5 Stück
+- c. Hecht: 5 Stück.
 
 <sup>2</sup> Lebend oder tot mitgeführte Fische werden auf die Fangzahl angerechnet.
 
-### Art. 30 <a id="art-30"></a>
+### Art. 20 Behandlung geschonter Fische <a id="art-20"></a>
 
-Ausweispflicht
+<sup>1</sup> Geschonte und überzählige Fische sind sofort, sorgfältig und mit nassen Händen in das Gewässer zurückzusetzen.
 
-<sup>1</sup> Die Fischer sind verpflichtet, die Berechtigung beim Fischen auf sich zu tragen und sich gegenüber den Aufsichtsorganen und Grundeigentümern auszuweisen.
+### Art. 21 Ausweispflicht <a id="art-21"></a>
 
-<sup>2</sup> Die Kantone können ergänzende Ausweispflichten vorsehen.
+<sup>1</sup> Die Fischereiberechtigung sowie ein amtlicher Ausweis sind beim Fischen mitzuführen und den Aufsichtsorganen auf Verlangen vorzuweisen.
 
-### Art. 31 <a id="art-31"></a>
+## 4. Berufsfischerei
 
-Statistikpflicht
+### Art. 22 Zahl der Bewilligungen <a id="art-22"></a>
 
-Die Fischer sind verpflichtet, nach Weisung der Kantone eine Fangstatistik zu führen.
+<sup>1</sup> Im Walensee sind höchstens sechs Berufsfischer zugelassen.
 
-### Art. 32 <a id="art-32"></a>
+<sup>2</sup> Die Kantone Glarus und St. Gallen einigen sich über die von ihnen ausgegebenen Berufsfischereiberechtigungen.
 
-Gegenseitige Rücksichtnahme
+<sup>3</sup> Sie setzen die Anforderungen an die Berufsfischer fest und informieren das Sekretariat der Fischereikommission über die abgegebenen Berechtigungen.
 
-<sup>1</sup> Das Berufsfischergerät hat Platzvorrecht vor dem Sportfischergerät.
+### Art. 23 Gehilfen <a id="art-23"></a>
 
-<sup>2</sup> Berufsfischergeräte dürfen nur von den Berechtigten (Eigentümer, Gehilfen, Fischereiaufsichtsorgane) berührt werden.
+<sup>1</sup> Die Kantone können Gehilfen des Berufsfischers die Berechtigung zur Mithilfe bei der Fischerei erteilen.
 
-### Art. 33 <a id="art-33"></a>
+<sup>2</sup> Der Gehilfe darf die Fischerei nur in Begleitung des Berufsfischers ausüben. Für Auszubildende können die Kantone Ausnahmen von dieser Regelung gewähren.
 
-Geschonte Fische
+### Art. 24 Stellvertretung <a id="art-24"></a>
 
-Die Berufsfischer können verpflichtet werden, gefangene geschonte Fische zu melden oder zur Verfügung zu halten.
+<sup>1</sup> Die Kantone können in begründeten Fällen, insbesondere bei längerer Arbeitsunfähigkeit, die Stellvertretung des Berufsfischers bewilligen.
 
-### Art. 34 <a id="art-34"></a>
+<sup>2</sup> Bei unvorhergesehener Arbeitsunfähigkeit oder dringender Abwesenheit kann der zuständige Fischereiaufseher dem Gehilfen oder einem anderen Berufsfischer das Einholen der Geräte gestatten.
 
-Netzleerung
+### Art. 25 Zugelassene Fanggeräte <a id="art-25"></a>
 
-Die Netze sind mindestens alle zwei Tage zu leeren. In Tiefen von weniger als 50 m gesetzte Netze sind während der Sommerzeit jeden Tag zu leeren.
+<sup>1</sup> Die Berufsfischerei darf folgende von der Fischereiaufsicht plombierte Fanggeräte verwenden:
 
-### Art. 35 <a id="art-35"></a>
+- a. Grundnetze, höchstens 2,5 m hoch und 90 m lang (Treibnetze mit kantonaler Spezialbewilligung);
+- b. Schwebnetze, beidseitig verankert oder frei treibend, höchstens 10 m hoch und 90 m lang;
+- c. Albeli-Ankersatz, beidseitig verankert, höchstens 7 m hoch und 90 m lang;
+- d. Zuggarn, unter von den Kantonen festgelegten Bedingungen;
+- e. Reusen.
 
-Köderfische a. Fang
+<sup>2</sup> Andere Geräte (ausser Feumer, Fischortungsgeräten, GPS und Radar) dürfen nur mit besonderer Bewilligung der Kantone verwendet werden.
 
-<sup>1</sup> Ohne besondere Bewilligung dürfen nur Köderfische für den Eigenbedarf gefangen werden.
+<sup>3</sup> Anzahl und Einsatz der Geräte werden durch die Sachbearbeiter der Konkordatskantone besonders geregelt.
 
-<sup>2</sup> Die Kantone können den Fang von Köderfischen über den Eigenbedarf hinaus besonders bewilligen.
+<sup>4</sup> Berufsfischergeräte dürfen nur durch Berechtigte ausgelegt und gehoben werden.
 
-## VI E/331/4
+### Art. 26 Netz- und Reusenmarkierungen <a id="art-26"></a>
 
-### Art. 36 <a id="art-36"></a>
+<sup>1</sup> Die Gerätschaften sind deutlich, Netze an jedem Netzende zu markieren. Bei Grundnetzen müssen die Netzenden, die tiefer als 50 m liegen, nicht markiert werden.
 
-b. Verwendung
+<sup>2</sup> Markierungsbojen und Schwimmer müssen die Mindestdimensionen von 12 cm x 16 cm x 5 cm aufweisen. Sie sind mit den Initialen des Berufsfischers zu versehen.
 
-<sup>1</sup> Als Köderfische dürfen nur Fische verwendet werden, für die keine Schonbestimmungen gelten und die aus dem Walensee stammen.
+<sup>3</sup> Bei Schwebnetzen beträgt das Volumen der Markierboje mindestens 5 Liter. Die Markierbojen sind so zu bezeichnen, dass die eine Hälfte rot, die andere Hälfte weiss ist.
 
-<sup>2</sup> Lebende Köderfische dürfen nur an der Mundregion befestigt werden.
+### Art. 27 Netzleerung <a id="art-27"></a>
 
-### Art. 37 <a id="art-37"></a>
+<sup>1</sup> Die Netze sind mindestens alle zwei Tage zu leeren. In Tiefen von weniger als 50 m gesetzte Netze sind während der Sommerzeit jeden Tag zu leeren.
 
-Bauchen
+<sup>2</sup> Geräte, die wegen ungünstiger Witterung nicht während der erlaubten Fangzeiten gehoben werden können, sind so bald als möglich einzuholen. Der zuständige Fischereiaufseher ist unverzüglich zu benachrichtigen.
 
-<sup>1</sup> Markierungsbojen und Schwimmer haben Mindestdimensionen von 12 cm x 16 cm x 5 cm aufzuweisen.
+### Art. 28 Behandlung geschonter Fische <a id="art-28"></a>
 
-<sup>2</sup> Die Berufsfischer haben alle Netzmarkierungen mit ihren Initialen zu versehen.
+<sup>1</sup> Mit Netzen gefangene Fische, die nicht mehr lebensfähig sind, sind anzulanden und zu töten.
 
-### Art. 38 <a id="art-38"></a>
+### Art. 29 Beizug der Berufsfischer <a id="art-29"></a>
 
-Ueberwachung der Geräte
+<sup>1</sup> Die Berufsfischer können zur Mithilfe bei Bewirtschaftungsmassnahmen verpflichtet werden.
 
-Die Sportfischer haben ihre Angelgeräte dauernd zu beaufsichtigen.
+## 5. Schlussbestimmungen
 
-## V. Bewirtschaftung
+### Art. 30 Inkraftsetzung <a id="art-30"></a>
 
-### Art. 39 <a id="art-39"></a>
+<sup>1</sup> Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation am 1. Januar 2011 in Kraft.
 
-Besondere Bewirtschaftungsmassnahmen
+### Art. 31 Aufhebung <a id="art-31"></a>
 
-Die Kantone Glarus und St. Gallen können nach Absprache mit der Fischereikommission für besondere Zwecke spezielle Fang- und Erhebungsgeräte einsetzen, welche von den Schutzbestimmungen abweichen.
+<sup>1</sup> Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen vom 5. November 1994 über die Ausübung der Fischerei im Walensee aufgehoben.
 
-### Art. 40 <a id="art-40"></a>
+### Art. 32 Veröffentlichung <a id="art-32"></a>
 
-Laichfischfang
+<sup>1</sup> Diese Ausführungsbestimmungen sind in den Gesetzessammlungen der Kantone St. Gallen und Glarus zu veröffentlichen.
 
-Im Auftrag der Fischereikommission bewilligt das Sekretariat den Laichfischfang oder ordnet ihn an.
+SBE XI/8 502
 
-### Art. 41 <a id="art-41"></a>
+## Anhänge
 
-Beizug der Berufsfischer
-
-Die Berufsfischer können zur Mithilfe in Bewirtschaftungsmassnahmen verpflichtet werden.
-
-### Art. 42 <a id="art-42"></a>
-
-Einsatz von Fischen
-
-Der Einsatz von Fischen bleibt der Fischereikommission und den Kantonen vorbehalten.
-
-## VI E/331/4
-
-## VI. Schlussbestimmungen
-
-### Art. 43 <a id="art-43"></a>
-
-Inkraftsetzung
-
-Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement des Innern am 1. Januar 1995 in Kraft.
-
-### Art. 44 <a id="art-44"></a>
-
-Aufhebung
-
-Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen vom 14. Dezember 1989 über die Ausübung der Fischerei im Walensee samt den darauf beruhenden Beschlüssen aufgehoben.
-
-### Maximale Setztiefe Netzzahl (Seegrund) Verbotene Setzzeiten je Fischer m in Tiefen bis 50 m 30 – –
-
-### 15 mindestens 20 werktags 10.00 Uhr bis 16.00 Uhr Samstag 10.00 Uhr bis Sonntag 16.00 Uhr 30 – werktags 10.00 Uhr bis 16.00 Uhr Samstag 10.00 Uhr bis Sonntag 16.00 Uhr 15 maximal 20 Samstag 10.00 Uhr bis Sonntag 16.00 Uhr 15 – – – – nur mit spezieller Bewilligung
-
-### Maschenweite mm Verbotene Setzzeiten mindestens 45 – mindestens 45 Samstag 10.00 Uhr bis Sonntag 16.00 Uhr mindestens 45 Samstag 10.00 Uhr bis Sonntag 16.00 Uhr 45 bis 50 Samstag 10.00 Uhr bis Sonntag 16.00 Uhr mindestens 45 nur mit spezieller Bewilligung
-
-#### Art. 45 <a id="art-45"></a>
-
-Veröffentlichung
-
-Diese Ausführungsbestimmungen sind in den Gesetzessammlungen der Kantone St. Gallen und Glarus zu veröffentlichen.
-
-## Anhang
-
-## Schongebiete im Walensee
-
-A. Oertliche Bestimmung
-
-## VI E/331/4
-
-B. Zeitliche Bestimmung
-
-Die Fischerei ist in den Schon- und Sperrgebieten wie folgt gesperrt: – Einmündung Seez vom 1. September bis 31. Dezember Innerhalb eines Kreisbogens von 150 m Radius mit Mittelpunkt in der Seezmündung ist in der genannten Zeit jegliches Fischen verboten. – Einmündung Glarner Linth vom 1. September bis 31. Dezember Innerhalb der Grenzen: Im Nordwesten (Richtung Weesen) vom Signal beim Barackenhorn im Gäsi über das nordwestliche Haus im Höfli/Betlis Richtung freistehendes Haus auf Terrasse von Hinterbetlis. Im Osten (Richtung Mühlehorn) vom weissen Kreuz beim zweiten Fenster des Fusswegtunnels über das gelbe Haus «Flyhof» Richtung westliche Spitze Schänerberg/Plättlis ist in der genannten Zeit jegliches Fischen verboten. – Einmündung Seegraben vom 1. Oktober bis 31. Dezember Innerhalb eines Kreisbogens von 100 m Radius mit Mittelpunkt beim äusseren rechtsufrigen Sporrenkopf des Seegrabens ist die Netz- und Garnfischerei in der genannten Zeit verboten. – Abfluss des Linthkanals vom 1. Oktober bis 30. April Innerhalb einer Linie vom Wühresporn/Weesen zum östlichen Sporen des linksseitigen Linthkanaldammes ist im Walensee die Netz- und Garnfischerei verboten.
-
-## VI E/331/4
-
-Tabelle 1: Grundnetze
-
-Maschenweite Zeiten <sup>mm</sup>
-
-16\. Dezember <sup>mindestens 28</sup> bis 31. März
-
-1\. April bis <sup>mindestens 28</sup> 31. Mai
-
-1\. Juni bis <sup>mindestens 28</sup> 31. August
-
-1\. September <sup>mindestens 28</sup> bis 15. Oktober
-
-mindestens 30
-
-16\. Oktober bis <sup>–</sup> 15. Dezember
-
-Tabelle 2: Schwebnetz
-
-Zeiten
-
-1\. Januar bis 31. März
-
-1\. April bis 31. Mai
-
-1\. Juni bis 31. Juli
-
-1\. August bis 19. November
-
-20\. November bis 31. Dezember
-
-Tabelle 3: Albeli-Ankersatz
+- [Anhang 1: Schon- und Sperrgebiete](https://gesetze.gl.ch/api/annex_document_dictionaries/152)
