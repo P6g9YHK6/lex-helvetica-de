@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "101"
 title: "Verfassung des Kantons Zürich"
 link: "https://www.lexfind.ch/fe/de/tol/21736"
-version_date: "2006-01-01"
+version_date: "2011-01-01"
 type: "Verfassung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -806,11 +806,13 @@ g. äussert sich zu Vernehmlassungsvorlagen und im Hinblick auf aussenpolitische
 
 #### Grundsätze der Gerichtsorganisation
 
-##### Art. 74 <a id="art-74"></a>
+##### Art. 74[^art_74-1] <a id="art-74"></a>
 
 <sup>1</sup> Die Gerichtsorganisation und das Verfahren gewährleisten eine verlässliche und rasche Rechtsprechung.
 
-<sup>2</sup> Die obersten kantonalen Gerichte sind das Kassationsgericht, das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.
+<sup>2</sup> Die obersten kantonalen Gerichte sind das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.
+
+[^art_74-1]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
 
 #### Wahl
 
@@ -822,13 +824,15 @@ g. äussert sich zu Vernehmlassungsvorlagen und im Hinblick auf aussenpolitische
 
 #### Zivil- und Strafrechtspflege
 
-##### Art. 76 <a id="art-76"></a>
+##### Art. 76[^art_76-1] <a id="art-76"></a>
 
-<sup>1</sup> Für Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche Instanzen vor.
+<sup>1</sup> Für Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche Instanzen vor. Das Gesetz sieht in begründeten Fällen Ausnahmen vor, wenn das Bundesrecht die Beurteilung durch eine einzige kantonale Instanz zulässt.
 
 <sup>2</sup> Die zweite Instanz prüft umfassend, ob die Vorinstanz das Recht richtig angewandt hat. Sie muss bezüglich der Feststellung des Sachverhaltes mindestens offensichtliche Fehler richtig stellen können.
 
-<sup>3</sup> Ist der Weiterzug an ein eidgenössisches Gericht nicht möglich, so kann das Gesetz eine dritte Instanz vorsehen. Diese überprüft die Entscheide auf Willkür und schwere Verfahrensmängel.
+<sup>3</sup> . . .
+
+[^art_76-1]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
 
 #### Verwaltungsrechtspflege
 
