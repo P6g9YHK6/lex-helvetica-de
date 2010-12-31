@@ -3,75 +3,67 @@ canton: "LU"
 nr: "28d"
 title: "Verordnung über die Bevölkerungsstatistik"
 link: "https://srl.lu.ch/app/de/texts_of_law/28d"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2007-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-## Nr. 28d Verordnung über die Bevölkerungsstatistik 
+# Verordnung über die Bevölkerungsstatistik
 
-## vom 6. März 2007* (Stand 1. Januar 2008)
+vom 22.11.2011 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 13 Absatz 1, 16 und 27 Absatz 2 des Statistikgesetzes vom 13. Februar 2006,[^vom_6_märz_2007_stand_1_januar_2008-1] auf Antrag des Finanzdepartementes,
+gestützt auf § 13 Absatz 1 des Statistikgesetzes vom 13. Februar 2006[^preamble-1],
+
+auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_6_märz_2007_stand_1_januar_2008-1]: SRL Nr. 28a
+[^preamble-1]: SRL Nr. [28a](https://srl.lu.ch/data/28a/de)
 
-### § 1 <a id="art-1"></a>
+## § 1 Bestandteile der Bevölkerungsstatistik <a id="art-1"></a>
 
-2
+<sup>1</sup> Der Kanton führt eine Bevölkerungsstatistik, die folgende Bestandteile umfasst:
 
-i. Ausländerkategorie.
+- a. den Stand der ständigen Wohnbevölkerung,
+- b. den Stand der mittleren Wohnbevölkerung,
+- c. die Jahresbilanz der ständigen Wohnbevölkerung, die folgende Komponenten der Bevölkerungsentwicklung enthält:
+  - 1. die natürliche Bevölkerungsbewegung (Lebendgeborene, Gestorbene),
+  - 2. die räumliche Bevölkerungsbewegung (Wanderungen),
+  - 3. Zivilstandswechsel,
+  - 4. Bürgerrechtswechsel.
 
-<sup>3</sup> Folgende Hilfsmerkmale werden erhoben: a. Name und Vorname, b. Wohnadresse.
+## § 2 Begriffe <a id="art-2"></a>
 
-### Ständige und mittlere Wohnbevölkerung
+<sup>1</sup> Die ständige Wohnbevölkerung umfasst alle an ihrem Hauptwohnsitz gezählten
 
-### legt haben, ist und für die keine Abmeldung ins Ausland vorliegt, gung, einschliesslich Kurzaufenthaltsbewilligungen für mehr als ein Jahr.
+- a. schweizerischen Staatsangehörigen,
+- b. ausländischen Staatsangehörigen mit einer Aufenthalts- oder Niederlassungsbewilligung für mindestens zwölf Monate,
+- c. ausländischen Staatsangehörigen mit einer Kurzaufenthaltsbewilligung für eine kumulierte Aufenthaltsdauer von mindestens zwölf Monaten,
+- d. Personen im Asylprozess mit einer Gesamtaufenthaltsdauer von mindestens zwölf Monaten.
 
-#### § 2 <a id="art-2"></a>
+<sup>2</sup> Die mittlere Wohnbevölkerung entspricht dem arithmetischen Mittel der ständigen Wohnbevölkerung am 1. Januar und am 31. Dezember desselben Jahres.
 
-<sup>1</sup> Die ständige Wohnbevölkerung der Gemeinde umfasst folgende Personengruppen: a. Schweizer Bürgerinnen und Bürger, die in der Gemeinde einen Heimatschein hinter-
+## § 3 Führung der Bevölkerungsstatistik <a id="art-3"></a>
 
-b. Gemeindebürgerinnen und -bürger, für die kein Heimatschein ausgegeben worden
+<sup>1</sup> Die zentrale Statistikstelle des Kantons führt die Bevölkerungsstatistik. Sie stützt sich dabei auf
 
-c. Ausländerinnen und Ausländer mit Niederlassungs- oder Jahresaufenthaltsbewilli-
+- a. die eidgenössische Statistik der Bevölkerung und der Haushalte,
+- b. die kantonale Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^art_3-1].
 
-<sup>2</sup> Die mittlere Wohnbevölkerung umfasst die ständige Wohnbevölkerung und ausländische Personen mit einer Kurzaufenthaltsbewilligung unter einem Jahr, berechnet im Jahresmittel.
+[^art_3-1]: SRL Nr. [25](https://srl.lu.ch/data/25/de)
 
-### Durchführung der Bevölkerungsstatistik führt als zentrale Statistikstelle des Kantons Luzern die
+## § 4 Aufhebung bisherigen Rechts <a id="art-4"></a>
 
-#### § 3 <a id="art-3"></a>
+<sup>1</sup> Die Verordnung über die Bevölkerungsstatistik vom 6. März 2007[^art_4-1] wird aufgehoben.
 
-<sup>1</sup> Die Lustat Statistik Luzern[^art_3-1] Bevölkerungsstatistik. Sie stützt sich dabei auf a. die Einwohnerkontrollen der Gemeinden, b. die eidgenössischen Bevölkerungsstatistiken, c. das Zentrale Ausländerregister des Bundes.
+[^art_4-1]: G 2007 28 (SRL Nr. 28d)
 
-<sup>2</sup> Die Lustat Statistik Luzern ordnet die einzelnen Erhebungen an.
+## § 5 Inkrafttreten <a id="art-5"></a>
 
-<sup>3</sup> Die Gemeinden übermitteln der Lustat Statistik Luzern die angeforderten Daten. Die Übermittlung erfolgt elektronisch über die von der Lustat Statistik Luzern definierten Schnittstellen.
+<sup>1</sup> Die Verordnung tritt rückwirkend auf den 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
-[^art_3-1]: Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde in den §§ 3 und 4 die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt. 
-
-#### § 4 <a id="art-4"></a>
-
-3
-
-#### § 5 <a id="art-5"></a>
-
-Aufhebung bisherigen Rechts Das Gesetz über die Bevölkerungsstatistik vom 23. Juni 1986<sup>3</sup> wird gestützt auf § 27 Absatz 2 des Statistikgesetzes<sup>4</sup>  aufgehoben.
-
-#### § 6 <a id="art-6"></a>
-
-Inkrafttreten Die Verordnung tritt am 1. April 2007 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 6. März 2007
-
-Im Namen des Regierungsrates Schultheiss: Yvonne Schärli-Gerig Staatsschreiber: Viktor Baumeler
-
-<sup>3</sup> <sup>G 1986 117 (SRL Nr. 7a)</sup>
-
-<sup>4</sup> <sup>SRL Nr. 28a</sup>
+G 2011 314
