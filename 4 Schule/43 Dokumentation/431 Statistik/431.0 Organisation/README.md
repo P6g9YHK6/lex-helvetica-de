@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [431.012.1](431.012.1%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20statistischen%20Erhebungen%20des%20Bundes%20%28Statistikerhebungsverordnung%29.md) | Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung) |  | 1993-08-01 | 2011-01-01 ([AS 2010 1647](https://fedlex.data.admin.ch/eli/oc/2010/244)) |
 | [431.02](431.02%20Bundesgesetz%20%C3%BCber%20die%20Harmonisierung%20der%20Einwohnerregister%E2%80%A6%20%28Registerharmonisierungsgesetz%2C%20RHG%29.md) | Bundesgesetz vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) | RHG | 2006-11-01 | 2008-01-01 ([AS 2007 6717](https://fedlex.data.admin.ch/eli/oc/2007/867)) |
 | [431.021](431.021%20Registerharmonisierungsverordnung%20%28RHV%29.md) | Registerharmonisierungsverordnung vom 21. November 2007 (RHV) | RHV | 2008-01-01 | 2009-02-01 ([AS 2009 241](https://fedlex.data.admin.ch/eli/oc/2009/42)) |
+| [431.03](431.03%20Bundesgesetz%20%C3%BCber%20die%20Unternehmens-Identifikationsnummer%20%28UIDG%29.md) | Bundesgesetz vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer (UIDG) | UIDG | 2011-01-01 | 2011-01-01 ([AS 2010 4989](https://fedlex.data.admin.ch/eli/oc/2010/705)) |
 | [431.09](431.09%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20f%C3%BCr%20statistische%20Dienstleistungen%E2%80%A6%20%28GebVO%20St%29.md) | Verordnung vom 25. Juni 2003 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes | GebVO St | 2003-08-01 | 2008-01-01 ([AS 2007 6719](https://fedlex.data.admin.ch/eli/oc/2007/868)) |
