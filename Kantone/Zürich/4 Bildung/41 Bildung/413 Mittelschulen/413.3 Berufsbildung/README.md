@@ -2,22 +2,21 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.30](413.30%20Gesetz%20%C3%BCber%20die%20Tr%C3%A4gerschaft%20der%20Berufsschulen.md) | Gesetz über die Trägerschaft der Berufsschulen |  | 1999-07-01 | 2009-08-16 |
-| [413.301](413.301%20Verordnung%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20die%20Berufsbildung.md) | Verordnung über Staatsbeiträge an die Berufsbildung |  | 1999-10-01 | 1999-10-01 |
-| [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2005-05-01 | 2009-08-17 |
-| [413.311](413.311%20Verordnung%20zum%20EG%20BBG%20%28VEG%20BBG%29.md) | Verordnung zum EG BBG | VEG BBG | 1988-01-01 | 2009-08-17 |
+| [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2005-05-01 | 2011-01-01 |
+| [413.311](413.311%20Verordnung%20zum%20EG%20BBG%20%28VEG%20BBG%29.md) | Verordnung zum EG BBG | VEG BBG | 1988-01-01 | 2011-01-01 |
 | [413.311.9](413.311.9%20Verordnung%20%C3%BCber%20die%20Berufsvorbereitungsjahre%202009-2010%20und%202010-2011.md) | Verordnung über die Berufsvorbereitungsjahre 2009/2010 und 2010/2011 |  | 2009-04-01 | 2009-04-01 |
 | [413.311.91](413.311.91%20Verordnung%20%C3%BCber%20die%20Zulassung%20zu%20den%20Berufsvorbereitungsjahren%202009-2010%20und%202010-2011%E2%80%A6.md) | Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2009/2010 und 2010/2011 und die Anforderungen an die Lehrpersonen |  | 2009-04-01 | 2009-04-01 |
 | [413.311.95](413.311.95%20Reglement%20%C3%BCber%20die%20Abschlussbeurteilung%20der%20Berufsvorbereitungsjahre%202009-2010%20und%202010-2011.md) | Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2009/2010 und 2010/2011 |  | 2009-08-17 | 2009-08-17 |
-| [413.312](413.312%20Reglement%20%C3%BCber%20Kursgelder%20an%20kantonalen%20Berufsfachschulen%20sowie%20%C3%BCber%20Schulgelder%E2%80%A6%20%28Kursgeldreglement%29.md) | Reglement über Kursgelder an kantonalen Berufsfachschulen sowie über Schulgelder, Gebühren und Entschädigungen an kantonalen höheren Fachschulen mit Anbindung an Berufsfachschulen | Kursgeldreglement | 2004-08-16 | 2004-08-16 |
+| [413.312](413.312%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Leistungen%20der%20Berufsbildung%20%28VFin%20BBG%29.md) | Verordnung über die Finanzierung von Leistungen der Berufsbildung | VFin BBG | 2004-08-16 | 2011-01-01 |
+| [413.313](413.313%20Verordnung%20%C3%BCber%20den%20Berufsbildungsfonds%20%28VBBF%29.md) | Verordnung über den Berufsbildungsfonds | VBBF | 2011-01-01 | 2011-01-01 |
 | [413.319](413.319%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung%20%28V%20BSLB%29.md) | Verordnung über die Gebühren für die Berufs-, Studien- und Laufbahnberatung | V BSLB | 2005-05-01 | 2005-05-01 |
-| [413.322](413.322%20Reglement%20%C3%BCber%20das%20Absenzenwesen%20und%20die%20Disziplinarordnung%20an%20den%20Berufsfach%E2%80%A6%20%28Disziplinarreglement%29.md) | Reglement über das Absenzenwesen und die Disziplinarordnung an den Berufsfach- und Berufsmaturitätsschulen | Disziplinarreglement | 2004-10-04 | 2009-08-17 |
+| [413.322](413.322%20Reglement%20%C3%BCber%20das%20Absenzenwesen%20und%20die%20Disziplinarordnung%20an%20den%20Berufsfach%E2%80%A6%20%28Disziplinarreglement%29.md) | Reglement über das Absenzenwesen und die Disziplinarordnung an den Berufsfach- und Berufsmaturitätsschulen | Disziplinarreglement | 2004-10-04 | 2011-01-01 |
 | [413.325](413.325%20Weisungen%20f%C3%BCr%20die%20Lehrabschluss-%20und%20Zwischenpr%C3%BCfungen%20%28RQV%20BBG%29.md) | Weisungen für die Lehrabschluss- und Zwischenprüfungen | RQV BBG | 1990-01-01 | 2007-09-03 |
 | [413.326](413.326%20Reglement%20%C3%BCber%20die%20Aufnahme%20an%20die%20Berufsmittelschulen%E2%80%A6%20%28Berufsmaturit%C3%A4tsreglement%29.md) | Reglement über die Aufnahme an die Berufsmittelschulen und den Berufsmaturitätsabschluss | Berufsmaturitätsreglement | 2003-01-01 | 2009-08-17 |
 | [413.331](413.331%20Reglement%20%C3%BCber%20die%20Ausbildung%20von%20medizinischen%20Laboranten-Biologielaboranten%20im%20Kanton%20Z%C3%BCrich.md) | Reglement über die Ausbildung von medizinischen Laboranten/Biologielaboranten im Kanton Zürich |  | 1997-08-01 | 1997-08-01 |

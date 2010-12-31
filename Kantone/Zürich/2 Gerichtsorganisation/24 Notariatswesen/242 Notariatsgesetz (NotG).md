@@ -4,17 +4,17 @@ nr: "242"
 title: "Notariatsgesetz"
 short: "NotG"
 link: "https://www.lexfind.ch/fe/de/tol/22438"
-version_date: "2009-07-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
 ---
 
-# Notariatsgesetz (NotG)[^notariatsgesetz_notg_15-1]
+# Notariatsgesetz (NotG)[^notariatsgesetz_notg_14-1]
 
 (vom 9. Juni 1985)[^preamble-1]
 
-[^notariatsgesetz_notg_15-1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+[^notariatsgesetz_notg_14-1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 [^preamble-1]: OS 49, 423.
 
 ## I. Amt, Aufgaben und Zuständigkeit
@@ -248,7 +248,7 @@ Ordnungsstrafen gemäss Art. 14 Abs. 2 SchKG[^art_22-2] und Art. 957 Abs. 2 ZGB
 
 [^art_22-1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 [^art_22-2]: SR 281.1.
-[^art_22-3]: SR 210.0.
+[^art_22-3]: SR 210.
 
 ## III. Haftung
 
@@ -354,14 +354,15 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 ### Aufsicht
 
-#### § 33. <a id="art-33"></a>
+#### § 33.[^art_33-1] <a id="art-33"></a>
 
-<sup>1</sup> Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 218 Abs. 1 ZPO[^art_33-1].
+<sup>1</sup> Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 139 GOG[^art_33-2].
 
-<sup>2</sup> Gegen Verfügungen der Notariate, die sich nicht auf die Notariats- und Grundbuchgebühren beziehen, sowie wegen Verweigerung oder Verzögerung einer Amtshandlung oder wegen anderen Verletzungen von Amtspflichten kann beim Bezirksgericht Beschwerde erhoben werden. §§ 108 und 109 GVG[^art_33-2] sind sinngemäss anwendbar.
+<sup>2</sup> Gegen Verfügungen der Notariate, die sich nicht auf die Notariats- und Grundbuchgebühren beziehen, sowie wegen Verweigerung oder Verzögerung einer Amtshandlung oder wegen anderen Verletzungen von Amtspflichten kann beim Bezirksgericht Aufsichtsbeschwerde erhoben werden. §§ 82 und 83 GOG[^art_33-3] sind sinngemäss anwendbar.
 
-[^art_33-1]: LS 271.
+[^art_33-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^art_33-2]: LS 211.1.
+[^art_33-3]: LS 211.1.
 
 ### b. Obergericht
 
@@ -369,9 +370,10 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 <sup>1</sup> Obere Aufsichtsbehörde ist das Obergericht.
 
-<sup>2</sup> Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim Obergericht Rekurs erhoben werden. § 110 GVG[^art_34-1] ist anwendbar.
+<sup>2</sup> Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim Obergericht Beschwerde erhoben werden. § 84 GOG[^art_34-1] ist anwendbar.[^art_34-2]
 
 [^art_34-1]: LS 211.1.
+[^art_34-2]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 #### Notariatsinspektorat
 
@@ -452,4 +454,4 @@ c. das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vo
 
 [^art_40-1]: In Kraft seit 1. Januar 1989 (OS 50, 530).
 
-<sup>7</sup> LS 312.
+<sup>6</sup> LS 312.

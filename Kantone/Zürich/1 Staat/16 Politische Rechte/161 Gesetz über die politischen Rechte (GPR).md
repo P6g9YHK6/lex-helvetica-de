@@ -4,26 +4,21 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2010-07-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
 ---
 
-# Gesetz über die politischen Rechte (GPR)<sup>23</sup>
+# Gesetz über die politischen Rechte (GPR)[^n23]
 
-(vom 1. September 2003)[^preamble-1][^preamble-2]
+(vom 1. September 2003)[^n1][^n2]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in den Antrag des Regierungsrates vom 28. August 2002[^preamble-3] und in den Antrag der Kommission für Staat und Gemeinden vom 7. März 2003[^preamble-4],
+nach Einsichtnahme in den Antrag des Regierungsrates vom 28. August 2002[^n3] und in den Antrag der Kommission für Staat und Gemeinden vom 7. März 2003[^n4],
 
 beschliesst:
-
-[^preamble-1]: OS 58, 289.
-[^preamble-2]: In Kraft seit 1. Januar 2005 (OS 59, 194). Vom Bund genehmigt am 5. Dezember 2003.
-[^preamble-3]: ABl 2002, 1507.
-[^preamble-4]: ABl 2003, 517.
 
 ## I. Teil: Allgemeines
 
@@ -33,11 +28,9 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz regelt den Inhalt der politischen Rechte und Pflichten auf der Ebene des Kantons, der Bezirke und der Gemeinden sowie die Voraussetzungen und das Verfahren ihrer Ausübung.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Gemeindegesetzes[^art_1-1] über die politischen Rechte und Pflichten in der Gemeinde.
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Gemeindegesetzes[^n6] über die politischen Rechte und Pflichten in der Gemeinde.
 
 <sup>3</sup> Für die politischen Rechte des Bundes gilt dieses Gesetz, soweit das Bundesrecht keine Bestimmungen enthält.
-
-[^art_1-1]: LS 131.1.
 
 ### Politische Rechte und Pflichten
 
@@ -57,7 +50,7 @@ d. das Recht, an Gemeindeversammlungen teilzunehmen.
 
 ### b. Voraussetzungen
 
-#### § 3.<sup>21</sup> <a id="art-3"></a>
+#### § 3.[^n21] <a id="art-3"></a>
 
 <sup>1</sup> Über die politischen Rechte verfügt, wer
 
@@ -69,11 +62,9 @@ c. im betreffenden Gemeinwesen politischen Wohnsitz hat,
 
 d. von der Ausübung der politischen Rechte auf Bundesebene nicht ausgeschlossen ist.
 
-<sup>2</sup> Der politische Wohnsitz bestimmt sich nach den Bestimmungen des Bundesgesetzes über die politischen Rechte[^art_3-1].
+<sup>2</sup> Der politische Wohnsitz bestimmt sich nach den Bestimmungen des Bundesgesetzes über die politischen Rechte[^n10].
 
 <sup>3</sup> Abweichende Bestimmungen über die Wählbarkeit bleiben vorbehalten.
-
-[^art_3-1]: SR 161.1.
 
 ### c. Arten der Ausübung
 
@@ -123,7 +114,7 @@ Bei Urnenwahlen und Urnenabstimmungen sowie bei geheimen Wahlen und Abstimmungen
 
 <sup>1</sup> Das Stimmregister wird nach den Bestimmungen des Bundesrechts geführt.
 
-<sup>2</sup> Stimmberechtigten wird auf Verlangen Auskunft über die Stimmberechtigung einer Person erteilt.<sup>21</sup>
+<sup>2</sup> Stimmberechtigten wird auf Verlangen Auskunft über die Stimmberechtigung einer Person erteilt.[^n21]
 
 #### Begriffe
 
@@ -139,12 +130,9 @@ Bei Urnenwahlen und Urnenabstimmungen sowie bei geheimen Wahlen und Abstimmungen
 
 ##### § 11. <a id="art-11"></a>
 
-<sup>1</sup> Die Bestimmungen des Verwaltungsrechtspflegegesetzes[^art_11-1] über das Verwaltungsverfahren kommen zur Anwendung, soweit dieses Gesetz keine abweichenden Regelungen enthält.
+<sup>1</sup> Die Bestimmungen des Verwaltungsrechtspflegegesetzes[^n7] über das Verwaltungsverfahren kommen zur Anwendung, soweit dieses Gesetz keine abweichenden Regelungen enthält.
 
-<sup>2</sup> Die Ausstandsvorschriften des Verwaltungsrechtspflegegesetzes[^art_11-2] gelten nur im Rechtsmittelverfahren.
-
-[^art_11-1]: LS 175.2.
-[^art_11-2]: LS 175.2.
+<sup>2</sup> Die Ausstandsvorschriften des Verwaltungsrechtspflegegesetzes[^n7] gelten nur im Rechtsmittelverfahren.
 
 ## II. Teil: Wahlen und Abstimmungen
 
@@ -162,7 +150,7 @@ a. der Regierungsrat für kantonale Wahlen und Abstimmungen,
 
 b. der Bezirksrat für Wahlen im Bezirk,
 
-c.<sup>21</sup> der Gemeinderat der Sitzgemeinde eines Zweckverbandes, eines Notariatskreises oder eines Betreibungskreises bei Wahlen und Abstimmungen in dessen Gebiet,
+c.[^n21] der Gemeinderat der Sitzgemeinde eines Zweckverbandes, eines Notariatskreises oder eines Betreibungskreises bei Wahlen und Abstimmungen in dessen Gebiet,
 
 d. die Gemeindevorsteherschaft für Wahlen und Abstimmungen in der Gemeinde.
 
@@ -172,7 +160,7 @@ d. die Gemeindevorsteherschaft für Wahlen und Abstimmungen in der Gemeinde.
 
 ##### Kreiswahlvorsteherschaft
 
-###### § 13.<sup>18</sup> <a id="art-13"></a>
+###### § 13.[^n18] <a id="art-13"></a>
 
 Bei der Wahl des Kantonsrates unterstützen die Kreiswahlvorsteherschaften die wahlleitende Behörde.
 
@@ -226,9 +214,9 @@ d. Ruhe und Ordnung im und um das Stimmlokal sicherstellen.
 
 ###### Delegation von Aufgaben
 
-###### § 18.<sup>18</sup> <a id="art-18"></a>
+###### § 18.[^n18] <a id="art-18"></a>
 
-<sup>1</sup> Die Schul- und Kirchgemeinden können die Aufgaben der Wahlleitung ganz oder teilweise einer politischen Gemeinde übertragen, die in ihrem Gebiet liegt oder in deren Gebiet sie liegen.<sup>21</sup>
+<sup>1</sup> Die Schul- und Kirchgemeinden können die Aufgaben der Wahlleitung ganz oder teilweise einer politischen Gemeinde übertragen, die in ihrem Gebiet liegt oder in deren Gebiet sie liegen.[^n21]
 
 <sup>2</sup> Bei kantonalen kirchlichen Wahlen und Abstimmungen sowie bei Wahlen in die Behörden der kirchlichen Bezirke oder Regionen können die Aufgaben der wahlleitenden Behörde dem Kanton beziehungsweise dem entsprechenden Bezirk übertragen werden.
 
@@ -272,7 +260,7 @@ e. die erforderlichen statistischen Auswertungen vornimmt.
 
 <sup>2</sup> Das Programm wird den zuständigen Behörden kostenlos zur Verfügung gestellt. Sie sind verpflichtet, es bei allen Urnenwahlen und -abstimmungen auf der Ebene des Kantons und der Bezirke zu verwenden.
 
-<sup>3</sup> Die Gemeinden sind berechtigt, das Programm auch für kommunale Wahlen und Abstimmungen einzusetzen. Kostenlos steht es ihnen zur Verfügung:<sup>21</sup>
+<sup>3</sup> Die Gemeinden sind berechtigt, das Programm auch für kommunale Wahlen und Abstimmungen einzusetzen. Kostenlos steht es ihnen zur Verfügung:[^n21]
 
 a. an den vom Bund oder vom Kanton bezeichneten Wahl- oder Abstimmungsdaten,
 
@@ -286,9 +274,7 @@ b. in der Regel an fünf weiteren Daten pro Jahr, welche die Direktion festlegt.
 
 <sup>1</sup> Veröffentlichungen im Zusammenhang mit Wahlen und Abstimmungen des Kantons erfolgen im Amtsblatt, solche des Bezirks zusätzlich in den amtlichen Publikationsorganen des Bezirks. Abweichende Bestimmungen bleiben vorbehalten.
 
-<sup>2</sup> Veröffentlichungen im Zusammenhang mit kommunalen Wahlen und Abstimmungen richten sich nach dem Gemeindegesetz[^art_22-1].
-
-[^art_22-1]: LS 131.1.
+<sup>2</sup> Veröffentlichungen im Zusammenhang mit kommunalen Wahlen und Abstimmungen richten sich nach dem Gemeindegesetz[^n6].
 
 ### 2. Abschnitt: Wählbarkeit, Amtszwang und Amtsdauer
 
@@ -320,17 +306,17 @@ Gibt das Mitglied eines Organs der Gemeinde oder des Bezirks den erforderlichen 
 
 <sup>1</sup> Die Mitglieder des Regierungsrates, die Staatsschreiberin oder der Staatsschreiber dürfen nicht gleichzeitig ein weiteres Amt im Kanton, in einem Bezirk oder in einer Gemeinde besetzen. Die Unvereinbarkeit mit Ämtern des Bundes richtet sich nach der Kantonsverfassung.
 
-<sup>2</sup> Innerhalb der folgenden Gruppen sind unvereinbar: a.<sup>16</sup> Mitglied des Kantonsrates, der Oberstaatsanwaltschaft oder der Jugendstaatsanwaltschaft, voll- oder teilamtliches Mitglied eines obersten Gerichts, b.<sup>16</sup> Mitglied des Bezirksgerichts, der Staatsanwaltschaft, der Jugendanwaltschaft, des Bezirksrates beziehungsweise Statthalterin oder Statthalter innerhalb des gleichen Bezirks, ausgenommen Mitglied der Staatsanwaltschaft und Statthalterin oder Statthalter,
+<sup>2</sup> Innerhalb der folgenden Gruppen sind unvereinbar: a.[^n25] Mitglied des Kantonsrates, der Oberstaatsanwaltschaft oder der Oberjugendanwaltschaft, voll- oder teilamtliches Mitglied eines obersten Gerichts, b.[^n16] Mitglied des Bezirksgerichts, der Staatsanwaltschaft, der Jugendanwaltschaft, des Bezirksrates beziehungsweise Statthalterin oder Statthalter innerhalb des gleichen Bezirks, ausgenommen Mitglied der Staatsanwaltschaft und Statthalterin oder Statthalter,
 
 c. Mitglied des Grossen Gemeinderates und des Gemeinderates,
 
-d. Mitglied des Gemeinderates, Friedensrichterin oder Friedensrichter, Gemeindeammann und Betreibungsbeamter innerhalb derselben Gemeinde,
+d. Mitglied des Gemeinderates, Friedensrichterin oder Friedensrichter, Gemeindeammann und Betreibungsbeamter innerhalb derselben Gemeinde.
 
-e. Geschworene oder Geschworener einerseits und Mitglied eines Gerichts, einer Untersuchungs- und Anklagebehörde oder eines Polizeikorps anderseits.
+e. . . .[^n26]
 
 ##### b. Aufsichtsverhältnis
 
-###### § 26.<sup>21</sup> <a id="art-26"></a>
+###### § 26.[^n21] <a id="art-26"></a>
 
 <sup>1</sup> Ämter und Anstellungen, die in einem unmittelbaren Anstellungs- oder Aufsichtsverhältnis zueinander stehen, sind unvereinbar.
 
@@ -350,19 +336,17 @@ d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem Amt und jed
 
 ###### § 27. <a id="art-27"></a>
 
-<sup>1</sup> Innerhalb der folgenden Gruppen sind unvereinbar:
-
-a. Friedensrichterin oder Friedensrichter, vollamtliches oder teilamtliches Mitglied des Bezirksgerichts, des Obergerichts oder des Kassationsgerichts,
+<sup>1</sup> Innerhalb der folgenden Gruppen sind unvereinbar: a.[^n25] Friedensrichterin oder Friedensrichter, vollamtliches oder teilamtliches Mitglied des Bezirksgerichts oder des Obergerichts,
 
 b. Mitglied eines Gemeindeorgans, Statthalter beziehungsweise Mitglied des Bezirksrates, vollamtliches oder teilamtliches Mitglied des Verwaltungsgerichts,
 
-c. Mitglied des für Bausachen zuständigen Gemeindeorgans, Mitglied der Baurekurskommissionen, vollamtliches oder teilamtliches Mitglied des Verwaltungsgerichts.
+c.[^n28] für Bausachen zuständiges Mitglied eines Gemeindeorgans, Mitglied des Baurekursgerichts, vollamtliches oder teilamtliches Mitglied des Verwaltungsgerichts, d.[^n27] Finanzvorstand einer Gemeinde oder Mitglied der Grundsteuerkommission, Mitglied des Steuerrekursgerichts, vollamtliches oder teilamtliches Mitglied des Verwaltungsgerichts.
 
 <sup>2</sup> Für nebenamtliche Ersatzleute und Stellvertretungen gilt dieser Unvereinbarkeitsgrund nicht.
 
 ##### d. Verwandtschaft
 
-###### § 28.<sup>17</sup> <a id="art-28"></a>
+###### § 28.[^n17] <a id="art-28"></a>
 
 <sup>1</sup> Dem gleichen Exekutivorgan und der gleichen Gerichtsabteilung dürfen nicht angehören:
 
@@ -406,13 +390,11 @@ c. Entscheid durch das Los.
 
 <sup>1</sup> Für folgende Organe besteht Amtszwang:
 
-a. Gemeindevorsteherschaft, Rechnungsprüfungskommission, Kommissionen mit selbstständigen Verwaltungsbefugnissen und Wahlbüro,
-
-b. Geschworene, Arbeitsrichterinnen und Arbeitsrichter, Beisitzerinnen und Beisitzer des Mietgerichts sowie Handelsrichterinnen und Handelsrichter,
+a. Gemeindevorsteherschaft, Rechnungsprüfungskommission, Kommissionen mit selbstständigen Verwaltungsbefugnissen und Wahlbüro, b.[^n25] Beisitzende des Arbeitsgerichts und des Mietgerichts sowie Handelsrichterinnen und Handelsrichter,
 
 c. Organe von Zweckverbänden.
 
-<sup>2</sup> Kein Amtszwang besteht bei Vollämtern und bei kommunalen Ämtern, wenn die Amtsträgerin oder der Amtsträger nicht in der Gemeinde wohnt.<sup>18</sup>
+<sup>2</sup> Kein Amtszwang besteht bei Vollämtern und bei kommunalen Ämtern, wenn die Amtsträgerin oder der Amtsträger nicht in der Gemeinde wohnt.[^n18]
 
 <sup>3</sup> Vom Amtszwang ist ferner befreit,
 
@@ -430,7 +412,7 @@ d. wem die Ausübung des Amtes aus andern wichtigen Gründen nicht zumutbar ist.
 
 ###### § 32. <a id="art-32"></a>
 
-<sup>1</sup> Für die Richterinnen und Richter, die Friedensrichterinnen und Friedensrichter und die Geschworenen beträgt die Amtsdauer sechs Jahre, für die Mitglieder der übrigen Organe vier Jahre.<sup>18</sup>
+<sup>1</sup> Für die Richterinnen und Richter sowie die Friedensrichterinnen und Friedensrichter beträgt die Amtsdauer sechs Jahre, für die Mitglieder der übrigen Organe vier Jahre.[^n25]
 
 <sup>2</sup> Die Amtsdauer beginnt bei Organen mit mehreren Mitgliedern mit der Konstituierung des neu gewählten Organs, bei Organen mit einem Mitglied mit dem Amtsantritt.
 
@@ -456,7 +438,7 @@ b. bei anderen Organen, sobald die Mehrheit der Mitglieder rechtskräftig gewäh
 
 ###### § 34. <a id="art-34"></a>
 
-Hat sich das Organ bis zum 1. September des Wahljahres nicht konstituiert oder ist das Amt bis zu diesem Datum nicht angetreten, trifft die Aufsichtsbehörde die nötigen Vorkehrungen.
+Hat sich das Organ bis zum 1. September des Wahljahres nicht konstituiert oder ist das Amt bis zu diesem Datum nicht angetreten, trifft die Aufsichtsbehörde die nötigen Vorkehrungen.
 
 ###### Vorzeitige Entlassung
 
@@ -472,13 +454,11 @@ Hat sich das Organ bis zum 1. September des Wahljahres nicht konstituiert oder i
 
 ##### b. Entscheid
 
-###### § 36.<sup>18</sup> <a id="art-36"></a>
+###### § 36.[^n18] <a id="art-36"></a>
 
 <sup>1</sup> Über die vorzeitige Entlassung entscheidet:
 
-a. der Kantonsrat bei Mitgliedern des Ständerates, des Kantonsrates und des Regierungsrates sowie bei den durch ihn gewählten Organen,
-
-b. der Gemeinderat bei Mitgliedern des Wahlbüros und bei Geschworenen,
+a. der Kantonsrat bei Mitgliedern des Ständerates, des Kantonsrates und des Regierungsrates sowie bei den durch ihn gewählten Organen, b.[^n25] der Gemeinderat bei Mitgliedern des Wahlbüros,
 
 c. die zuständige Aufsichtsbehörde bei den Mitgliedern der übrigen Organe.
 
@@ -504,19 +484,17 @@ Die Mitglieder der Organe haben Anspruch auf Ersatz der Auslagen und auf eine an
 
 #### a. Organe des Kantons und des Bezirks
 
-##### § 39.<sup>21</sup> <a id="art-39"></a>
+##### § 39.[^n21] <a id="art-39"></a>
 
 Die Stimmberechtigten wählen an der Urne:
 
-a. die beiden Mitglieder des Ständerates, die Mitglieder des Kantonsrates und des Regierungsrates,
-
-b. den Statthalter oder die Statthalterin, die Mitglieder und Ersatzmitglieder des Bezirksrates, die Mitglieder und die Präsidentin oder den Präsidenten des Bezirksgerichts sowie die Staatsanwältinnen und Staatsanwälte,
+a. die beiden Mitglieder des Ständerates, die Mitglieder des Kantonsrates und des Regierungsrates, b.[^n25] die Statthalterin oder den Statthalter, die Mitglieder und Ersatzmitglieder des Bezirksrates, die Mitglieder und die Präsidentin oder den Präsidenten des Bezirksgerichts, die Beisitzenden des Arbeitsgerichts und des Mietgerichts sowie die Staatsanwältinnen und Staatsanwälte,
 
 c. die Notarinnen und Notare.
 
 #### b. Kommunale Organe in Versammlungsgemeinden
 
-##### § 40.<sup>21</sup> <a id="art-40"></a>
+##### § 40.[^n21] <a id="art-40"></a>
 
 <sup>1</sup> In Gemeinden ohne Grossen Gemeinderat werden folgende Organe, soweit vorhanden und nicht aus Mitgliedern des Gemeinderates bestehend, wie folgt gewählt:
 
@@ -536,8 +514,7 @@ b. an der Urne, sofern die Gemeindeordnung keine Wahl in der Gemeindeversammlung
 - 1. Vormundschaftsbehörde (Mitglieder),
 - 2. übrige Kommissionen mit selbstständigen Verwaltungsbefugnissen (Mitglieder),
 - 3. Wahlbüro (Mitglieder),
-- 4. Geschworene,
-- 5. die von den Stimmberechtigten zu wählenden Mitglieder der Organe eines Zweckverbandes, vorbehältlich abweichender Bestimmungen des Zweckverbandes.
+- 4.[^n25] die von den Stimmberechtigten zu wählenden Mitglieder der Organe eines Zweckverbandes, vorbehältlich abweichender Bestimmungen des Zweckverbandes.
 
 <sup>2</sup> Für folgende Organe kann die Gemeindeordnung die Wahl oder Ernennung durch die Gemeindevorsteherschaft vorsehen:
 
@@ -551,7 +528,7 @@ c. Gemeindeammänner und Betreibungsbeamte.
 
 ##### § 41. <a id="art-41"></a>
 
-<sup>1</sup> In Gemeinden mit Grossem Gemeinderat werden an der Urne gewählt:<sup>21</sup>
+<sup>1</sup> In Gemeinden mit Grossem Gemeinderat werden an der Urne gewählt:[^n21]
 
 a. die Mitglieder des Grossen Gemeinderates,
 
@@ -559,9 +536,9 @@ b. die Mitglieder und die Präsidentin oder der Präsident des Gemeinderates und
 
 c. die Friedensrichterinnen und Friedensrichter.
 
-<sup>2</sup> Soweit vorhanden und nicht aus Mitgliedern des Gemeinderates bestehend werden die in § 40 Abs. 1 lit. b und c genannten Organe durch den Grossen Gemeinderat gewählt. Die Gemeindeordnung kann die Urnenwahl vorschreiben.
+<sup>2</sup> Soweit vorhanden und nicht aus Mitgliedern des Gemeinderates bestehend werden die in § 40 Abs. 1 lit. b und c genannten Organe durch den Grossen Gemeinderat gewählt. Die Gemeindeordnung kann die Urnenwahl vorschreiben.
 
-<sup>3</sup> § 40 Abs. 2 ist auch in Gemeinden mit Grossem Gemeinderat anwendbar.
+<sup>3</sup> § 40 Abs. 2 ist auch in Gemeinden mit Grossem Gemeinderat anwendbar.
 
 ##### Wahlart
 
@@ -569,13 +546,13 @@ c. die Friedensrichterinnen und Friedensrichter.
 
 <sup>1</sup> Die Mitglieder des Kantonsrates und des Grossen Gemeinderates werden im Verhältniswahlverfahren gewählt.
 
-<sup>2</sup> Die Mitglieder der übrigen Organe werden im Mehrheitswahlverfahren gewählt.<sup>21</sup>
+<sup>2</sup> Die Mitglieder der übrigen Organe werden im Mehrheitswahlverfahren gewählt.[^n21]
 
 ##### Wahlkreise
 
 ###### § 43. <a id="art-43"></a>
 
-<sup>1</sup> Die Mitglieder der Organe werden im Gebiet des Gemeinwesens gewählt, für das sie zuständig sind. Vorbehalten bleiben abweichende Wahlkreiseinteilungen für die Wahl des Kantonsrates.<sup>18</sup>
+<sup>1</sup> Die Mitglieder der Organe werden im Gebiet des Gemeinwesens gewählt, für das sie zuständig sind. Vorbehalten bleiben abweichende Wahlkreiseinteilungen für die Wahl des Kantonsrates.[^n18]
 
 <sup>2</sup> Gemeinden mit Grossem Gemeinderat können in ihrer Gemeindeordnung das Gemeindegebiet in mehrere Wahlkreise aufteilen.
 
@@ -587,7 +564,7 @@ c. die Friedensrichterinnen und Friedensrichter.
 
 <sup>1</sup> Im Jahr, in dem die Amtsdauer abläuft, findet für das gesamte Organ eine Erneuerungswahl statt.
 
-<sup>2</sup> Der erste Wahlgang findet zwischen Januar und April, bei kommunalen Organen zwischen Januar und Juni statt.<sup>21</sup>
+<sup>2</sup> Der erste Wahlgang findet zwischen Januar und April, bei kommunalen Organen zwischen Januar und Juni statt.[^n21]
 
 #### b. Ersatzwahlen
 
@@ -695,9 +672,9 @@ b. die zunächst Vorgeschlagenen mit den definitiv Vorgeschlagenen übereinstimm
 
 ###### Gedruckte Wahlvorschläge
 
-##### a. Voraussetzungen<sup>20</sup>
+##### a. Voraussetzungen[^n20]
 
-###### § 55.<sup>21</sup> <a id="art-55"></a>
+###### § 55.[^n21] <a id="art-55"></a>
 
 <sup>1</sup> Sind die Voraussetzungen für die stille Wahl nicht erfüllt, werden in folgenden Fällen gedruckte Wahlvorschläge verwendet:
 
@@ -709,9 +686,9 @@ b. Es sind mindestens zehn Stellen zu besetzen und dabei mehr Personen vorgeschl
 
 ##### b. Verfahren
 
-###### § 55 a.<sup>20</sup> <a id="art-55a"></a>
+###### § 55 a.[^n20] <a id="art-55a"></a>
 
-<sup>1</sup> Im Fall von § 55 Abs. 1 lit. a werden die Namen aller vorgeschlagenen Personen in alphabetischer Reihenfolge auf einen amtlichen Wahlzettel gedruckt.
+<sup>1</sup> Im Fall von § 55 Abs. 1 lit. a werden die Namen aller vorgeschlagenen Personen in alphabetischer Reihenfolge auf einen amtlichen Wahlzettel gedruckt.
 
 <sup>2</sup> Im Fall von § 55 Abs. 1 lit. b wird jeder Wahlvorschlag als amtlicher Wahlzettel gedruckt.
 
@@ -755,7 +732,7 @@ b. von eidgenössischen oder kantonalen Abstimmungen einerseits und Erneuerungsw
 
 ##### c. Kantonale Abstimmungen
 
-###### § 59.<sup>21</sup> <a id="art-59"></a>
+###### § 59.[^n21] <a id="art-59"></a>
 
 <sup>1</sup> Der Regierungsrat legt das Datum einer Volksabstimmung so fest, dass sie innert sieben Monaten durchgeführt wird
 
@@ -765,13 +742,11 @@ b. ab Feststellung des Zustandekommens eines fakultativen Referendums,
 
 c. ab Stellungnahme des Kantonsrates zu einem Volksreferendum mit Gegenvorschlag von Stimmberechtigten.
 
-<sup>2</sup> Die Fristvorgaben der §§ 132 und 137 sowie von Art. 37 Abs. 2 KV[^art_59-1] bleiben vorbehalten.
+<sup>2</sup> Die Fristvorgaben der §§ 132 und 137 sowie von Art. 37 Abs. 2 KV[^n5] bleiben vorbehalten.
 
 <sup>3</sup> Liegen zwei einander ausschliessende Vorlagen vor, bringt sie der Regierungsrat gleichzeitig zur Abstimmung.
 
 <sup>4</sup> Liegen mehr als zwei einander ausschliessende Vorlagen vor, legt der Regierungsrat das Abstimmungsverfahren fest. Er stellt dabei sicher, dass die Stimmberechtigten ihren Willen eindeutig und unverfälscht ausdrücken können.
-
-[^art_59-1]: LS 101.
 
 ###### Wahl- und Abstimmungsunterlagen
 
@@ -799,7 +774,7 @@ g. das portofreie Antwortkuvert für die briefliche Stimmabgabe.
 
 ##### b. Stimmzettel
 
-###### § 60 a.<sup>20</sup> <a id="art-60a"></a>
+###### § 60 a.[^n20] <a id="art-60a"></a>
 
 <sup>1</sup> Bei der Abstimmung über eine Vorlage werden die Stimmberechtigten auf dem Stimmzettel gefragt, ob sie der Vorlage zustimmen.
 
@@ -809,15 +784,15 @@ a. ob sie den einzelnen Vorlagen zustimmen (Hauptfragen),
 
 b. welche der beiden Vorlagen in Kraft treten soll, falls beide Vorlagen mehr zustimmende als ablehnende Stimmen erhalten (Stichfrage).
 
-##### c. Beiblatt<sup>21</sup>
+##### c. Beiblatt[^n21]
 
 ###### § 61. <a id="art-61"></a>
 
 <sup>1</sup> Die wahlleitende Behörde kann den Wahl- und Abstimmungsunterlagen ein Beiblatt beilegen, auf dem die Personen aufgeführt sind, die öffentlich zur Wahl vorgeschlagen worden sind.
 
-<sup>2</sup> Für die Wahl eines kommunalen Organs kann die Gemeindeordnung die Abgabe eines Beiblatts vorschreiben, sofern keine gedruckten Wahlvorschläge zum Einsatz gelangen.<sup>20</sup>
+<sup>2</sup> Für die Wahl eines kommunalen Organs kann die Gemeindeordnung die Abgabe eines Beiblatts vorschreiben, sofern keine gedruckten Wahlvorschläge zum Einsatz gelangen.[^n20]
 
-##### d. Zustellung<sup>21</sup>
+##### d. Zustellung[^n21]
 
 ###### § 62. <a id="art-62"></a>
 
@@ -825,7 +800,7 @@ b. welche der beiden Vorlagen in Kraft treten soll, falls beide Vorlagen mehr zu
 
 <sup>2</sup> Die Wahl- und Stimmzettel und der Stimmrechtsausweis dürfen frühestens vier Wochen vor dem Abstimmungstag zugestellt werden.
 
-##### e. Veröffentlichung<sup>21</sup>
+##### e. Veröffentlichung[^n21]
 
 ###### § 63. <a id="art-63"></a>
 
@@ -847,9 +822,9 @@ c. bei Volksinitiativen oder fakultativen Volksreferenden die Stellungnahme des 
 
 d. das Ergebnis der Schlussabstimmung des Parlaments, eine allfällige Abstimmungsempfehlung des Parlaments und die Abstimmungsempfehlung des Exekutivorgans.
 
-<sup>2</sup> In Gemeinden ohne Grossen Gemeinderat werden neben den Angaben gemäss Abs. 1 lit. a und c die wesentlichen Vor- und Nachteile der Vorlage sowie die Anträge des Gemeinderates und der Rechnungsprüfungskommission in den Beleuchtenden Bericht aufgenommen.
+<sup>2</sup> In Gemeinden ohne Grossen Gemeinderat werden neben den Angaben gemäss Abs. 1 lit. a und c die wesentlichen Vor- und Nachteile der Vorlage sowie die Anträge des Gemeinderates und der Rechnungsprüfungskommission in den Beleuchtenden Bericht aufgenommen.
 
-<sup>3</sup> Der Beleuchtende Bericht wird in der Regel von der Exekutive verfasst. Das Parlament kann dies seiner Geschäftsleitung übertragen oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1 lit. b oder mit der Stellungnahme zu einem Referendum mit Gegenvorschlag von Stimmberechtigten beauftragen.<sup>21</sup>
+<sup>3</sup> Der Beleuchtende Bericht wird in der Regel von der Exekutive verfasst. Das Parlament kann dies seiner Geschäftsleitung übertragen oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1 lit. b oder mit der Stellungnahme zu einem Referendum mit Gegenvorschlag von Stimmberechtigten beauftragen.[^n21]
 
 <sup>4</sup> Ehrverletzende, offensichtlich wahrheitswidrige oder zu lange Äusserungen in der Stellungnahme gemäss Abs. 1 lit. c kann die wahlleitende Behörde ändern oder zurückweisen.
 
@@ -863,7 +838,7 @@ d. das Ergebnis der Schlussabstimmung des Parlaments, eine allfällige Abstimmun
 
 <sup>2</sup> Der Wahl- oder Stimmzettel muss durch die stimmberechtigte Person handschriftlich ausgefüllt oder geändert werden.
 
-<sup>3</sup> Bei einer Abstimmung über zwei einander ausschliessende Vorlagen nach § 60 a Abs. 2 können die Stimmberechtigten jede Abstimmungsfrage unabhängig von der Antwort auf die anderen Fragen beantworten.<sup>20</sup>
+<sup>3</sup> Bei einer Abstimmung über zwei einander ausschliessende Vorlagen nach § 60 a Abs. 2 können die Stimmberechtigten jede Abstimmungsfrage unabhängig von der Antwort auf die anderen Fragen beantworten.[^n20]
 
 ##### Bei Wahlen im Besonderen
 
@@ -887,7 +862,7 @@ Bei gedruckten Wahlvorschlägen können Namen gestrichen, durch andere Namen ers
 
 ###### § 68. <a id="art-68"></a>
 
-<sup>1</sup> Bei der Stimmabgabe an der Urne weist sich die stimmberechtigte Person durch den Stimmrechtsausweis aus, den sie unterschrieben hat.<sup>21</sup>
+<sup>1</sup> Bei der Stimmabgabe an der Urne weist sich die stimmberechtigte Person durch den Stimmrechtsausweis aus, den sie unterschrieben hat.[^n21]
 
 <sup>2</sup> Bestehen begründete Zweifel, ob die stimmende Person mit der auf dem Stimmrechtsausweis bezeichneten Person übereinstimmt, wird ein weitergehender Nachweis der Identität verlangt. Im Zweifelsfall entscheidet die Leiterin oder der Leiter des Urnendienstes.
 
@@ -923,11 +898,11 @@ b. das verschlossene Stimmzettelkuvert mit den Wahl- und Stimmzetteln.
 
 ###### § 71. <a id="art-71"></a>
 
-Das Wahlbüro ermittelt a.<sup>21</sup> die Zahl der Stimmenden, bestehend aus der Summe der an der Urne abgegebenen Stimmrechtsausweise und der brieflich eingereichten, unterzeichneten Stimmrechtsausweise,
+Das Wahlbüro ermittelt a.[^n21] die Zahl der Stimmenden, bestehend aus der Summe der an der Urne abgegebenen Stimmrechtsausweise und der brieflich eingereichten, unterzeichneten Stimmrechtsausweise,
 
 b. die Zahl der leeren, der ungültigen und, als Rest, der massgebenden Wahl- und Stimmzettel,
 
-c. unter den massgebenden Wahl- und Stimmzetteln: die Zahl der leeren, der ungültigen und, als Rest, der massgebenden Stimmen, d.<sup>21</sup> unter den massgebenden Stimmen bei Abstimmungen:
+c. unter den massgebenden Wahl- und Stimmzetteln: die Zahl der leeren, der ungültigen und, als Rest, der massgebenden Stimmen, d.[^n21] unter den massgebenden Stimmen bei Abstimmungen:
 
 - 1. die Zahl der Ja-Stimmen und der Nein-Stimmen pro Vorlage,
 - 2. das Ergebnis einer Stichfrage nach § 60 a Abs. 2 lit. b,
@@ -1002,7 +977,7 @@ d. die Person auf dem Wahlzettel bereits einmal aufgeführt ist.
 
 <sup>1</sup> Eine Abstimmungsvorlage ist angenommen, wenn die Zahl der Ja-Stimmen die Zahl der Nein-Stimmen übersteigt.
 
-<sup>2</sup> Erhalten bei einer Abstimmung über zwei einander ausschliessende Vorlagen beide Vorlagen mehr bejahende als verneinende Stimmen, so entscheidet das Ergebnis der Stichfrage gemäss § 60 a Abs. 2 lit. b.<sup>21</sup>
+<sup>2</sup> Erhalten bei einer Abstimmung über zwei einander ausschliessende Vorlagen beide Vorlagen mehr bejahende als verneinende Stimmen, so entscheidet das Ergebnis der Stichfrage gemäss § 60 a Abs. 2 lit. b.[^n21]
 
 ##### Wahlen
 
@@ -1052,7 +1027,7 @@ Die Ergebnisse der Wahl oder Abstimmung werden in einem Protokoll festgehalten, 
 
 ##### Nichtbesetzung eines Amtes
 
-###### § 82.<sup>21</sup> <a id="art-82"></a>
+###### § 82.[^n21] <a id="art-82"></a>
 
 Lehnt eine gewählte Person die Wahl ab oder kann das Amt aus anderen Gründen nicht besetzt werden, findet ein zweiter oder ein weiterer Wahlgang statt.
 
@@ -1066,7 +1041,7 @@ Lehnt eine gewählte Person die Wahl ab oder kann das Amt aus anderen Gründen n
 
 #### G. Zweiter Wahlgang
 
-##### § 84.<sup>21</sup> <a id="art-84"></a>
+##### § 84.[^n21] <a id="art-84"></a>
 
 Beim zweiten oder bei einem weiteren Wahlgang gelten die Vorschriften für den ersten Wahlgang mit folgenden Abweichungen und Besonderheiten:
 
@@ -1130,15 +1105,13 @@ d. in den übrigen Wahlkreisen das Wahlbüro des Bezirkshauptortes.
 
 #### c. Sitzzuteilung
 
-##### § 88.[^art_88-1] <a id="art-88"></a>
+##### § 88.[^n15] <a id="art-88"></a>
 
 <sup>1</sup> Die Zahl der Personen, die in einem Wahlkreis wohnhaft sind, wird durch den Zuteilungs-Divisor geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze, die im betreffenden Wahlkreis zu vergeben sind.
 
 <sup>2</sup> Der Zuteilungs-Divisor wird so festgelegt, dass beim Verfahren nach Abs. 1 genau 180 Sitze vergeben werden.
 
-<sup>3</sup> Die Direktion ermittelt die den Wahlkreisen zustehende Zahl von Sitzen und veröffentlicht das Ergebnis im Amtsblatt.<sup>21</sup>
-
-[^art_88-1]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
+<sup>3</sup> Die Direktion ermittelt die den Wahlkreisen zustehende Zahl von Sitzen und veröffentlicht das Ergebnis im Amtsblatt.[^n21]
 
 ##### Wahlvorschläge
 
@@ -1190,21 +1163,19 @@ d. in den übrigen Wahlkreisen das Wahlbüro des Bezirkshauptortes.
 
 #### b. Listenverbindung
 
-##### § 93.[^art_93-1] <a id="art-93"></a>
+##### § 93.[^n15] <a id="art-93"></a>
 
 Listenverbindungen sind ausgeschlossen.
 
-[^art_93-1]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
-
 #### c. Veröffentlichung
 
-##### § 94.<sup>21</sup> <a id="art-94"></a>
+##### § 94.[^n21] <a id="art-94"></a>
 
 Die Direktion veröffentlicht die Listen im Amtsblatt unter Angabe der Listennummern.
 
 ##### Wahlunterlagen
 
-###### § 95.<sup>21</sup> <a id="art-95"></a>
+###### § 95.[^n21] <a id="art-95"></a>
 
 Die Kreiswahlvorsteherschaft lässt die Listen unter Beachtung der Vorgaben der Direktion als Wahlzettel drucken. Sie stellt sie den Gemeinden zusammen mit der von der Direktion verfassten Wahlanleitung rechtzeitig zur Verfügung.
 
@@ -1264,17 +1235,17 @@ c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
 #### a. Zuständigkeit
 
-##### § 101.<sup>21</sup> <a id="art-101"></a>
+##### § 101.[^n21] <a id="art-101"></a>
 
 <sup>1</sup> Die Sitzverteilung erfolgt durch die Direktion.
 
 <sup>2</sup> Ergeben sich bei der Oberzuteilung oder der Unterzuteilung mehrere Lösungen, welche die in den §§ 103 und 104 genannten Bedingungen gleichermassen erfüllen, so zieht die Vorsteherin oder der Vorsteher der Direktion das Los.
 
-##### § 101 a.<sup>22</sup> <a id="art-101a"></a>
+##### § 101 a.[^n22] <a id="art-101a"></a>
 
 #### b. Listengruppen
 
-##### § 102.[^art_102-1] <a id="art-102"></a>
+##### § 102.[^n15] <a id="art-102"></a>
 
 <sup>1</sup> Die Listen mit gleicher Bezeichnung bilden im Kanton eine Listengruppe.
 
@@ -1282,11 +1253,9 @@ c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
 <sup>3</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn wenigstens eine ihrer Listen mindestens 5 Prozent aller Parteistimmen des betreffenden Wahlkreises erhalten hat.
 
-[^art_102-1]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
-
 #### c. Oberzuteilung auf die Listengruppen
 
-##### § 103.[^art_103-1] <a id="art-103"></a>
+##### § 103.[^n15] <a id="art-103"></a>
 
 <sup>1</sup> Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Wahlkreis zu vergebenden Sitze geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis heisst Wählerzahl der Liste.
 
@@ -1294,25 +1263,17 @@ c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
 <sup>3</sup> Die Direktion legt den Kantons-Wahlschlüssel so fest, dass 180 Sitze vergeben werden, wenn gemäss Abs. 2 vorgegangen wird.
 
-[^art_103-1]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
-
 #### d. Unterzuteilung auf die Listen
 
-##### § 104.[^art_104-1] <a id="art-104"></a>
+##### § 104.[^n15] <a id="art-104"></a>
 
 <sup>1</sup> Die Parteistimmenzahl einer Liste wird durch den Wahlkreis-Divisor und den Listengruppen-Divisor geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze dieser Liste.
 
-<sup>2</sup> Die Direktion legt für jeden Wahlkreis einen Wahlkreis-Divisor und für jede Listengruppe einen Listengruppen-Divisor so fest, dass bei einem Vorgehen nach Abs. 1
-
-a. jeder Wahlkreis die ihm vom Kantonsrat* zugewiesene Zahl von Sitzen erhält,
+<sup>2</sup> Die Direktion legt für jeden Wahlkreis einen Wahlkreis-Divisor und für jede Listengruppe einen Listengruppen-Divisor so fest, dass bei einem Vorgehen nach Abs. 1 a.[^n28] jeder Wahlkreis die ihm von der Direktion zugewiesene Zahl von Sitzen erhält,
 
 b. jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl von Sitzen erhält.
 
-[^art_104-1]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
-
-#### e. Sitzverteilung innerhalb der Listen[^e_sitzverteilung_innerhalb_der_listen-1]
-
-[^e_sitzverteilung_innerhalb_der_listen-1]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
+#### e. Sitzverteilung innerhalb der Listen[^n15]
 
 ##### § 105. <a id="art-105"></a>
 
@@ -1326,7 +1287,7 @@ b. jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl von Sitzen er
 
 #### a. Mitteilung und Veröffentlichung
 
-##### § 106.<sup>21</sup> <a id="art-106"></a>
+##### § 106.[^n21] <a id="art-106"></a>
 
 Die Direktion teilt den Gewählten die Wahl mit und veröffentlicht die Wahlergebnisse (§ 81).
 
@@ -1350,15 +1311,13 @@ Auf die konstituierende Sitzung des Kantonsrates hin stellt der Regierungsrat Be
 
 #### Ständerat
 
-##### § 109.<sup>21</sup> <a id="art-109"></a>
+##### § 109.[^n21] <a id="art-109"></a>
 
-<sup>1</sup> Für die Beteiligung von Auslandschweizerinnen und Auslandschweizern an den Ständeratswahlen gelten die Bestimmungen des Bundesgesetzes über die politischen Rechte der Auslandschweizer vom 19. Dezember 1975[^art_109-1] sinngemäss.
+<sup>1</sup> Für die Beteiligung von Auslandschweizerinnen und Auslandschweizern an den Ständeratswahlen gelten die Bestimmungen des Bundesgesetzes über die politischen Rechte der Auslandschweizer vom 19. Dezember 1975[^n11] sinngemäss.
 
 <sup>2</sup> Nach Erneuerungswahlen nehmen neu Gewählte erst dann Einsitz im Ständerat, wenn beide Mitglieder rechtskräftig gewählt sind.
 
 <sup>3</sup> Für die Mitglieder des Ständerates beginnt die Amtsdauer mit ihrer Vereidigung.
-
-[^art_109-1]: SR 161.5.
 
 #### Nationalrat
 
@@ -1378,33 +1337,27 @@ Auf die konstituierende Sitzung des Kantonsrates hin stellt der Regierungsrat Be
 
 <sup>2</sup> Die Bestimmungen über die Wahl des Kantonsrates kommen sinngemäss zur Anwendung.
 
-#### Geschworene
-
-##### § 112. <a id="art-112"></a>
-
-<sup>1</sup> Auf je 1000 und einen allfälligen Rest von mehr als 500 Einwohnerinnen und Einwohnern steht der Gemeinde eine Geschworene oder ein Geschworener zu. Jede Gemeinde stellt mindestens eine Geschworene oder einen Geschworenen.
-
-<sup>2</sup> Die Amtsdauer der Geschworenen beginnt am 1. Januar nach dem Wahljahr.
+##### § 112.[^n26] <a id="art-112"></a>
 
 #### Pfarrwahlen
 
 #### a. Wahlleitende Behörde
 
-##### § 113.<sup>18</sup> <a id="art-113"></a>
+##### § 113.[^n18] <a id="art-113"></a>
 
 Bei Neuwahlen und Bestätigungswahlen der Pfarrer beziehungsweise Pfarrerinnen ist die Kirchenpflege die wahlleitende Behörde.
 
-##### § 114.<sup>19</sup> <a id="art-114"></a>
+##### § 114.[^n19] <a id="art-114"></a>
 
 #### b. Unvereinbarkeit und vorzeitige Entlassung
 
-##### § 115.<sup>18</sup> <a id="art-115"></a>
+##### § 115.[^n18] <a id="art-115"></a>
 
 Die kantonalen kirchlichen Körperschaften regeln die Unvereinbarkeit und die vorzeitige Entlassung in ihren Kirchenordnungen.
 
 #### c. Neuwahl von Gemeindepfarrerinnen beziehungsweise Gemeindepfarrern
 
-##### § 116.<sup>18</sup> <a id="art-116"></a>
+##### § 116.[^n18] <a id="art-116"></a>
 
 <sup>1</sup> Die Kirchgemeinden wählen ihre Pfarrerinnen beziehungsweise Pfarrer auf eine Amtsdauer von höchstens sechs Jahren.
 
@@ -1418,7 +1371,7 @@ Die kantonalen kirchlichen Körperschaften regeln die Unvereinbarkeit und die vo
 
 ##### § 117. <a id="art-117"></a>
 
-<sup>1</sup> Schreibt die Kirchenordnung nicht zwingend die Bestätigungswahl an der Urne vor, beschliesst die Kirchenpflege vor Ablauf der Amtsdauer, welche Pfarrerinnen und Pfarrer sie den Stimmberechtigten zur Bestätigung vorschlagen will.<sup>21</sup>
+<sup>1</sup> Schreibt die Kirchenordnung nicht zwingend die Bestätigungswahl an der Urne vor, beschliesst die Kirchenpflege vor Ablauf der Amtsdauer, welche Pfarrerinnen und Pfarrer sie den Stimmberechtigten zur Bestätigung vorschlagen will.[^n21]
 
 <sup>2</sup> Die Vorschläge der Kirchenpflege werden veröffentlicht.
 
@@ -1426,7 +1379,7 @@ Die kantonalen kirchlichen Körperschaften regeln die Unvereinbarkeit und die vo
 
 #### e. Bestätigungswahl an der Urne
 
-##### § 118.<sup>21</sup> <a id="art-118"></a>
+##### § 118.[^n21] <a id="art-118"></a>
 
 <sup>1</sup> Die Kirchenpflege ordnet die Bestätigungswahl an der Urne an, wenn
 
@@ -1446,34 +1399,29 @@ c. die Kirchenordnung zwingend die Bestätigungswahl an der Urne vorschreibt.
 
 ### 1. Abschnitt: Allgemeine Bestimmungen
 
-#### § 119.<sup>22</sup> <a id="art-119"></a>
+#### § 119.[^n22] <a id="art-119"></a>
 
 #### Gegenstand, Urheberschaft und Form
 
 ##### § 120. <a id="art-120"></a>
 
-<sup>1</sup> Gegenstand, Urheberschaft und Form einer Initiative richten sich nach Art. 23–25 und 134 Abs. 1 KV[^art_120-1].<sup>21</sup>
+<sup>1</sup> Gegenstand, Urheberschaft und Form einer Initiative richten sich nach Art. 23–25 und 134 Abs. 1 KV[^n5].[^n21]
 
 <sup>2</sup> Eine Initiative in der Form des ausgearbeiteten Entwurfs ist ein in allen Teilen konkret formulierter Beschlussentwurf in seiner endgültigen, vollziehbaren Form.
 
-<sup>3</sup> Eine Initiative in der Form der allgemeinen Anregung umschreibt das Begehren, ohne den Konkretisierungsgrad gemäss Abs. 2 zu erreichen.
-
-[^art_120-1]: LS 101.
+<sup>3</sup> Eine Initiative in der Form der allgemeinen Anregung umschreibt das Begehren, ohne den Konkretisierungsgrad gemäss Abs. 2 zu erreichen.
 
 #### Gültigkeit
 
 ##### § 121. <a id="art-121"></a>
 
-<sup>1</sup> Die Gültigkeit von Initiativen richtet sich nach Art. 28 Abs. 1 KV[^art_121-1].<sup>21</sup>
+<sup>1</sup> Die Gültigkeit von Initiativen richtet sich nach Art. 28 Abs. 1 KV[^n5].[^n21]
 
-<sup>2</sup> Enthält eine Initiative Begehren verschiedener Art, müssen diese einen hinreichenden inneren Zusammenhang aufweisen. Vorbehalten bleiben Initiativen auf Gesamtrevision der Kantonsverfassung[^art_121-2].
-
-[^art_121-1]: LS 101.
-[^art_121-2]: LS 101.
+<sup>2</sup> Enthält eine Initiative Begehren verschiedener Art, müssen diese einen hinreichenden inneren Zusammenhang aufweisen. Vorbehalten bleiben Initiativen auf Gesamtrevision der Kantonsverfassung[^n5].
 
 ### 2. Abschnitt: Volksinitiativen
 
-#### A. Vorbereitung und Zustandekommen<sup>20</sup>
+#### A. Vorbereitung und Zustandekommen[^n20]
 
 ##### Initiativkomitee
 
@@ -1487,7 +1435,7 @@ c. die Kirchenordnung zwingend die Bestätigungswahl an der Urne vorschreibt.
 
 ##### a. Inhalt
 
-###### § 123.<sup>21</sup> <a id="art-123"></a>
+###### § 123.[^n21] <a id="art-123"></a>
 
 <sup>1</sup> Jede Unterschriftenliste enthält folgende Angaben:
 
@@ -1501,15 +1449,13 @@ d. eine vorbehaltlose Rückzugsklausel,
 
 e. die Namen und Adressen der Mitglieder des Initiativkomitees,
 
-f. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^art_123-1].
+f. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^n12].
 
 <sup>2</sup> Der Titel und die Begründung der Initiative dürfen nicht irreführend, ehrverletzend oder übermässig lang sein, keine kommerzielle oder persönliche Werbung enthalten und zu keinen Verwechslungen Anlass geben.
 
-[^art_123-1]: SR 311.0.
-
 ##### b. Vorprüfung
 
-###### § 124.<sup>21</sup> <a id="art-124"></a>
+###### § 124.[^n21] <a id="art-124"></a>
 
 <sup>1</sup> Vor Beginn der Unterschriftensammlung reicht das Initiativkomitee der Direktion eine Unterschriftenliste zur Vorprüfung ein.
 
@@ -1519,13 +1465,11 @@ f. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftens
 
 ##### c. Veröffentlichung
 
-###### § 125.<sup>21</sup> <a id="art-125"></a>
+###### § 125.[^n21] <a id="art-125"></a>
 
 <sup>1</sup> Die Direktion veröffentlicht den Titel und den Text der Initiative sowie die Namen der Mitglieder des Initiativkomitees im Amtsblatt.
 
-<sup>2</sup> Mit der Veröffentlichung beginnt die Frist zur Einreichung der Unterschriften gemäss Art. 27 KV[^art_125-1].
-
-[^art_125-1]: LS 101.
+<sup>2</sup> Mit der Veröffentlichung beginnt die Frist zur Einreichung der Unterschriften gemäss Art. 27 KV[^n5].
 
 ###### Unterschriftensammlung, Einreichung der Listen
 
@@ -1533,19 +1477,17 @@ f. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftens
 
 <sup>1</sup> Zur Unterzeichnung der Unterschriftenliste gibt die stimmberechtigte Person handschriftlich ihren Namen, Vornamen, ihr Geburtsjahr und ihre Adresse an und fügt ihre Unterschrift bei.
 
-<sup>2</sup> Die Unterschriftenlisten sind der Direktion gesamthaft und nach Gemeinden sortiert innert der Frist nach Art. 27 KV[^art_126-1] einzureichen.<sup>21</sup>
-
-[^art_126-1]: LS 101.
+<sup>2</sup> Die Unterschriftenlisten sind der Direktion gesamthaft und nach Gemeinden sortiert innert der Frist nach Art. 27 KV[^n5] einzureichen.[^n21]
 
 ###### Zustandekommen
 
-###### § 127.<sup>21</sup> <a id="art-127"></a>
+###### § 127.[^n21] <a id="art-127"></a>
 
 <sup>1</sup> Eine Initiative ist zustande gekommen, wenn
 
 a. die Unterschriftenlisten den gesetzlichen Anforderungen entsprechen und rechtzeitig eingereicht worden sind,
 
-b. die nach Art. 24 lit. a KV[^art_127-1] erforderliche Zahl gültiger Unterzeichnungen vorliegt.
+b. die nach Art. 24 lit. a KV[^n5] erforderliche Zahl gültiger Unterzeichnungen vorliegt.
 
 <sup>2</sup> Eine Unterzeichnung ist gültig, wenn die Person im Zeitpunkt der Prüfung ihrer Unterzeichnung in der Gemeinde, die auf der Liste angegeben ist, politischen Wohnsitz hat und wenn die Person die Initiative nicht bereits einmal unterzeichnet hat.
 
@@ -1553,33 +1495,29 @@ b. die nach Art. 24 lit. a KV[^art_127-1] erforderliche Zahl gültiger Unterzeic
 
 <sup>4</sup> Die Direktion stellt innert drei Monaten nach Einreichung der Initiative fest, ob sie zustande gekommen ist, und veröffentlicht dieses Ergebnis. Ist die Volksinitiative nicht zustande gekommen, wird sie dem Kantonsrat zur weiteren Behandlung als Einzelinitiative überwiesen.
 
-[^art_127-1]: LS 101.
-
 ###### Gültigkeit
 
-###### § 128.<sup>21</sup> <a id="art-128"></a>
+###### § 128.[^n21] <a id="art-128"></a>
 
-<sup>1</sup> Eine Initiative ist gültig, wenn sie die Voraussetzungen von Art. 28 Abs. 1 KV[^art_128-1] erfüllt.
+<sup>1</sup> Eine Initiative ist gültig, wenn sie die Voraussetzungen von Art. 28 Abs. 1 KV[^n5] erfüllt.
 
 <sup>2</sup> Verstösst nur ein Teil der Initiative gegen übergeordnetes Recht oder ist nur ein Teil der Initiative offensichtlich undurchführbar, wird nur dieser für ungültig erklärt, wenn der restliche Teil die wesentlichen Anliegen der Initiative enthält und noch ein sinnvolles Ganzes ergibt.
 
 <sup>3</sup> Weist eine Initiative keinen hinreichenden inneren Zusammenhang auf, wird sie in mehrere Teile getrennt, wenn jeder Teil ein sinnvolles Ganzes ergibt.
 
-[^art_128-1]: LS 101.
-
 ###### Bereinigung
 
-###### § 129.<sup>21</sup> <a id="art-129"></a>
+###### § 129.[^n21] <a id="art-129"></a>
 
 <sup>1</sup> Der Regierungsrat kann eine rechtsetzungstechnische Bereinigung des Initiativtextes beschliessen, sofern die Mehrheit der Mitglieder des Initiativkomitees den Änderungen zustimmt.
 
 <sup>2</sup> Der bereinigte Text wird dem Initiativkomitee zugestellt und veröffentlicht.
 
-#### B. Behandlung von Volksinitiativen in der Form des ausgearbeiteten Entwurfs<sup>20</sup>
+#### B. Behandlung von Volksinitiativen in der Form des ausgearbeiteten Entwurfs[^n20]
 
 ##### Antrag des Regierungsrates
 
-###### § 130.<sup>21</sup> <a id="art-130"></a>
+###### § 130.[^n21] <a id="art-130"></a>
 
 <sup>1</sup> Ist eine Volksinitiative in der Form des ausgearbeiteten Entwurfs zustande gekommen, beschliesst der Regierungsrat innert sechs Monaten nach ihrer Einreichung über ihre Gültigkeit. Gleichzeitig beschliesst er, ob die Direktion einen Gegenvorschlag ausarbeiten soll.
 
@@ -1591,7 +1529,7 @@ b. die nach Art. 24 lit. a KV[^art_127-1] erforderliche Zahl gültiger Unterzeic
 
 ##### Behandlung durch den Kantonsrat
 
-###### § 131.<sup>21</sup> <a id="art-131"></a>
+###### § 131.[^n21] <a id="art-131"></a>
 
 <sup>1</sup> Stimmt der Kantonsrat der Initiative ohne Gegenvorschlag zu, gilt das Initiativbegehren als sein eigener Beschluss, der nach Massgabe der Kantonsverfassung dem Referendum untersteht.
 
@@ -1603,7 +1541,7 @@ b. die nach Art. 24 lit. a KV[^art_127-1] erforderliche Zahl gültiger Unterzeic
 
 ##### Volksabstimmung
 
-###### § 132.<sup>21</sup> <a id="art-132"></a>
+###### § 132.[^n21] <a id="art-132"></a>
 
 Die Volksabstimmung findet statt:
 
@@ -1611,13 +1549,13 @@ a. innert 36 Monaten nach Einreichung der Initiative, wenn der Regierungsrat ein
 
 b. innert 30 Monaten nach Einreichung der Initiative in den übrigen Fällen.
 
-#### C. Behandlung von Volksinitiativen in der Form der allgemeinen Anregung<sup>20</sup>
+#### C. Behandlung von Volksinitiativen in der Form der allgemeinen Anregung[^n20]
 
 ##### Verfahrensentscheid
 
 ##### a. Antrag des Regierungsrates
 
-###### § 133.<sup>21</sup> <a id="art-133"></a>
+###### § 133.[^n21] <a id="art-133"></a>
 
 <sup>1</sup> Ist eine Volksinitiative in der Form der allgemeinen Anregung zustande gekommen, erstattet der Regierungsrat dem Kantonsrat innert vier Monaten nach ihrer Einreichung Bericht und Antrag über ihre Gültigkeit und ihren Inhalt.
 
@@ -1633,7 +1571,7 @@ d. Ausarbeitung einer ausformulierten Vorlage (Umsetzungsvorlage), die der Initi
 
 ##### b. Entscheid des Kantonsrates
 
-###### § 134.<sup>21</sup> <a id="art-134"></a>
+###### § 134.[^n21] <a id="art-134"></a>
 
 <sup>1</sup> Der Kantonsrat entscheidet über den Antrag des Regierungsrates innert neun Monaten nach Einreichung der Initiative.
 
@@ -1645,13 +1583,13 @@ d. Ausarbeitung einer ausformulierten Vorlage (Umsetzungsvorlage), die der Initi
 
 ##### a. Antrag des Regierungsrates
 
-###### § 135.<sup>21</sup> <a id="art-135"></a>
+###### § 135.[^n21] <a id="art-135"></a>
 
 Hat der Kantonsrat die Ausarbeitung einer Umsetzungsvorlage mit oder ohne Gegenvorschlag beschlossen, unterbreitet ihm der Regierungsrat die entsprechende Vorlage innert der in der Verordnung bezeichneten Frist.
 
 ##### b. Entscheid des Kantonsrates
 
-###### § 136.<sup>21</sup> <a id="art-136"></a>
+###### § 136.[^n21] <a id="art-136"></a>
 
 <sup>1</sup> Beschliesst der Kantonsrat keine Umsetzungsvorlage, findet eine Volksabstimmung über die Initiative statt. Der Kantonsrat beschliesst eine Abstimmungsempfehlung.
 
@@ -1663,7 +1601,7 @@ Hat der Kantonsrat die Ausarbeitung einer Umsetzungsvorlage mit oder ohne Gegenv
 
 ###### Volksabstimmung
 
-###### § 137.<sup>21</sup> <a id="art-137"></a>
+###### § 137.[^n21] <a id="art-137"></a>
 
 Die Volksabstimmung findet statt:
 
@@ -1677,17 +1615,17 @@ d. innert 36 Monaten nach Einreichung der Initiative, wenn der Kantonsrat beschl
 
 ###### Umsetzung nach der Volksabstimmung
 
-###### § 138.<sup>21</sup> <a id="art-138"></a>
+###### § 138.[^n21] <a id="art-138"></a>
 
 <sup>1</sup> Wird die Initiative oder der Gegenvorschlag in der Form der allgemeinen Anregung von den Stimmberechtigten angenommen, arbeitet der Regierungsrat innert eines Jahres nach der Volksabstimmung eine Umsetzungsvorlage aus.
 
 <sup>2</sup> Die Schlussabstimmung des Kantonsrates über die Umsetzungsvorlage erfolgt innert zwei Jahren nach der Volksabstimmung.
 
-#### D. Gemeinsame Bestimmungen<sup>20</sup>
+#### D. Gemeinsame Bestimmungen[^n20]
 
 ##### Gegenvorschlag
 
-###### § 138 a.<sup>20</sup> <a id="art-138a"></a>
+###### § 138 a.[^n20] <a id="art-138a"></a>
 
 Der Gegenvorschlag muss
 
@@ -1699,7 +1637,7 @@ c. eine selbstständige, von der Initiative unabhängige Vorlage bilden.
 
 ##### Begründung durch das Initiativkomitee
 
-###### § 138 b.<sup>20</sup> <a id="art-138b"></a>
+###### § 138 b.[^n20] <a id="art-138b"></a>
 
 <sup>1</sup> Das Initiativkomitee kann die Initiative zuhanden des Kantonsrates in schriftlicher Form begründen.
 
@@ -1709,41 +1647,37 @@ c. eine selbstständige, von der Initiative unabhängige Vorlage bilden.
 
 ##### a. Im
 
-###### § 138 c.<sup>20</sup> <a id="art-138c"></a>
+###### § 138 c.[^n20] <a id="art-138c"></a>
 
 <sup>1</sup> Die Mehrheit der Mitglieder des Initiativkomitees kann die Volksinitiative mit schriftlicher Erklärung an die Direktion zurückziehen.
 
-<sup>2</sup> Hat der Kantonsrat einen Gegenvorschlag zu einer ausformulierten Initiative beschlossen und wird die Initiative zurückgezogen, gilt der Gegenvorschlag als Beschluss des Kantonsrates, der nach Massgabe der Kantonsverfassung dem Referendum untersteht. Untersteht der Gegenvorschlag dem fakultativen Referendum, setzt die Direktion die Referendumsfristen nach Art. 33 Abs. 3 KV[^art_138c-1] an.
+<sup>2</sup> Hat der Kantonsrat einen Gegenvorschlag zu einer ausformulierten Initiative beschlossen und wird die Initiative zurückgezogen, gilt der Gegenvorschlag als Beschluss des Kantonsrates, der nach Massgabe der Kantonsverfassung dem Referendum untersteht. Untersteht der Gegenvorschlag dem fakultativen Referendum, setzt die Direktion die Referendumsfristen nach Art. 33 Abs. 3 KV[^n5] an.
 
 <sup>3</sup> Hat der Kantonsrat einen Gegenvorschlag zu einer Initiative in der Form der allgemeinen Anregung beschlossen und wird die Initiative zurückgezogen, so arbeitet der Regierungsrat eine Vorlage aus, die dem Gegenvorschlag entspricht. § 138 gilt sinngemäss.
 
 <sup>4</sup> Der Rückzug ist nicht mehr möglich, nachdem der Regierungsrat die Volksabstimmung angeordnet hat.
 
-[^art_138c-1]: LS 101.
-
 ##### b. Bedingter Rückzug
 
-###### § 138 d.<sup>20</sup> <a id="art-138d"></a>
+###### § 138 d.[^n20] <a id="art-138d"></a>
 
 Liegt eine ausformulierte Initiative vor und hat der Kantonsrat dazu einen dem fakultativen Referendum unterstehenden Gegenvorschlag beschlossen, kann das Komitee die Initiative unter der Bedingung zurückziehen, dass gegen den Gegenvorschlag kein Referendum zustande kommt.
 
 ### 3. Abschnitt: Einzel- und Behördeninitiativen
 
-#### Vorläufige Unterstützung<sup>20</sup>
+#### Vorläufige Unterstützung[^n20]
 
-##### § 139.<sup>21</sup> <a id="art-139"></a>
+##### § 139.[^n21] <a id="art-139"></a>
 
 <sup>1</sup> Einzel- und Behördeninitiativen werden der Geschäftsleitung des Kantonsrates eingereicht.
 
-<sup>2</sup> Der Kantonsrat entscheidet innert sechs Monaten nach Einreichung der Initiative über die vorläufige Unterstützung nach Art. 31 Abs. 1 KV[^art_139-1].
+<sup>2</sup> Der Kantonsrat entscheidet innert sechs Monaten nach Einreichung der Initiative über die vorläufige Unterstützung nach Art. 31 Abs. 1 KV[^n5].
 
 <sup>3</sup> Unterstützt er die Initiative vorläufig, überweist er sie dem Regierungsrat zu Bericht und Antrag. Andernfalls ist sie erledigt.
 
-[^art_139-1]: LS 101.
-
 #### Bericht und Antrag
 
-##### § 139 a.<sup>20</sup> <a id="art-139a"></a>
+##### § 139 a.[^n20] <a id="art-139a"></a>
 
 <sup>1</sup> Der Regierungsrat erstattet Bericht und Antrag über die Gültigkeit und den Inhalt der Initiative. § 128 Abs. 1–3 gelten sinngemäss.
 
@@ -1753,7 +1687,7 @@ Liegt eine ausformulierte Initiative vor und hat der Kantonsrat dazu einen dem f
 
 #### Entscheid des Kantonsrates
 
-##### § 139 b.<sup>20</sup> <a id="art-139b"></a>
+##### § 139 b.[^n20] <a id="art-139b"></a>
 
 <sup>1</sup> Der Kantonsrat beschliesst wie folgt:
 
@@ -1769,25 +1703,21 @@ a. bei Initiativen in der Form des ausgearbeiteten Entwurfs: Zustimmung oder Abl
 
 ### Gegenstand, Urheberschaft, Fristen
 
-#### § 140.<sup>21</sup> <a id="art-140"></a>
+#### § 140.[^n21] <a id="art-140"></a>
 
-Gegenstand, Urheberschaft und Fristen des Referendums bestimmen sich nach Art. 32, 33 und 35 KV[^art_140-1].
-
-[^art_140-1]: LS 101.
+Gegenstand, Urheberschaft und Fristen des Referendums bestimmen sich nach Art. 32, 33 und 35 KV[^n5].
 
 ### Dringliche Inkraftsetzung
 
-#### § 141.<sup>21</sup> <a id="art-141"></a>
+#### § 141.[^n21] <a id="art-141"></a>
 
-Unter den Voraussetzungen von Art. 37 Abs. 1 KV[^art_141-1] kann der Kantonsrat ein Gesetz sofort oder auf ein späteres Datum in Kraft setzen.
+Unter den Voraussetzungen von Art. 37 Abs. 1 KV[^n5] kann der Kantonsrat ein Gesetz sofort oder auf ein späteres Datum in Kraft setzen.
 
-[^art_141-1]: LS 101.
-
-### Einfaches Volksreferendum<sup>21</sup>
+### Einfaches Volksreferendum[^n21]
 
 ### a. Unterschriften
 
-#### § 142.<sup>21</sup> <a id="art-142"></a>
+#### § 142.[^n21] <a id="art-142"></a>
 
 <sup>1</sup> Die Unterschriftenlisten für ein einfaches Volksreferendum enthalten folgende Angaben:
 
@@ -1795,7 +1725,7 @@ a. die Gemeinde, in der die unterzeichnenden Personen ihren politischen Wohnsitz
 
 b. die Bezeichnung und das Datum des Beschlusses, über den die Volksabstimmung verlangt wird,
 
-c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^art_142-1].
+c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^n12].
 
 <sup>2</sup> Die Unterzeichnung der Unterschriftenliste richtet sich nach den entsprechenden Bestimmungen über die Volksinitiative.
 
@@ -1803,11 +1733,9 @@ c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftens
 
 <sup>4</sup> Das Referendumskomitee bezeichnet eine Vertreterin oder einen Vertreter.
 
-[^art_142-1]: SR 311.0.
-
 ### b. Zustandekommen
 
-#### § 143.<sup>21</sup> <a id="art-143"></a>
+#### § 143.[^n21] <a id="art-143"></a>
 
 <sup>1</sup> Die Prüfung der Unterzeichnungen und das Zustandekommen eines einfachen Volksreferendums richten sich nach den entsprechenden Bestimmungen über die Volksinitiative.
 
@@ -1819,19 +1747,17 @@ c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftens
 
 ### a. Allgemeines
 
-#### § 143 a.<sup>20</sup> <a id="art-143a"></a>
+#### § 143 a.[^n20] <a id="art-143a"></a>
 
-<sup>1</sup> Das Referendum mit Gegenvorschlag von Stimmberechtigten gemäss Art. 35 KV[^art_143a-1] kann gegen Vorlagen des Kantonsrates ergriffen werden, die dem fakultativen Referendum unterstehen. Es ist ausgeschlossen bei Gegenvorschlägen des Kantonsrates zu Volksinitiativen, wenn diese nur bedingt zurückgezogen worden sind.
+<sup>1</sup> Das Referendum mit Gegenvorschlag von Stimmberechtigten gemäss Art. 35 KV[^n5] kann gegen Vorlagen des Kantonsrates ergriffen werden, die dem fakultativen Referendum unterstehen. Es ist ausgeschlossen bei Gegenvorschlägen des Kantonsrates zu Volksinitiativen, wenn diese nur bedingt zurückgezogen worden sind.
 
 <sup>2</sup> Die Bestimmungen über das einfache Volksreferendum gelten auch für das Referendum mit Gegenvorschlag, soweit nichts Abweichendes geregelt ist.
 
 <sup>3</sup> Für die rechtsetzungstechnische Bereinigung des Gegenvorschlags gilt § 129 sinngemäss.
 
-[^art_143a-1]: LS 101.
-
 ### b. Listen
 
-#### § 143 b.<sup>20</sup> <a id="art-143b"></a>
+#### § 143 b.[^n20] <a id="art-143b"></a>
 
 <sup>1</sup> Die Unterschriftenlisten enthalten die Angaben gemäss § 142 Abs. 1, ferner
 
@@ -1847,7 +1773,7 @@ c. eine kurze Begründung.
 
 ### c. Zustandekommen und Gültigkeit
 
-#### § 143 c.<sup>20</sup> <a id="art-143c"></a>
+#### § 143 c.[^n20] <a id="art-143c"></a>
 
 <sup>1</sup> Eine stimmberechtigte Person kann verschiedene Referenden mit Gegenvorschlag wie auch ein einfaches Referendum unterzeichnen.
 
@@ -1857,7 +1783,7 @@ c. eine kurze Begründung.
 
 ### d. Stellungnahme
 
-#### § 143 d.<sup>20</sup> <a id="art-143d"></a>
+#### § 143 d.[^n20] <a id="art-143d"></a>
 
 <sup>1</sup> Der Regierungsrat erstattet dem Kantonsrat innert vier Monaten nach Einreichung des Referendums mit Gegenvorschlag Bericht und Antrag über dessen Gültigkeit und Inhalt.
 
@@ -1869,13 +1795,13 @@ c. eine kurze Begründung.
 
 #### Gemeindereferendum
 
-##### § 143 e.<sup>20</sup> <a id="art-143e"></a>
+##### § 143 e.[^n20] <a id="art-143e"></a>
 
 Die Direktion stellt innert einem Monat nach Einreichung eines Gemeindereferendums fest, ob es zustande gekommen ist, und veröffentlicht den Entscheid.
 
 #### Kantonsratsreferendum
 
-##### § 144.<sup>21</sup> <a id="art-144"></a>
+##### § 144.[^n21] <a id="art-144"></a>
 
 <sup>1</sup> Die Unterschriftenliste für das Kantonsratsreferendum nennt die Bezeichnung und das Datum des Beschlusses, über den die Volksabstimmung verlangt wird.
 
@@ -1885,9 +1811,9 @@ Die Direktion stellt innert einem Monat nach Einreichung eines Gemeindereferendu
 
 #### Teil- und Variantenabstimmung
 
-##### § 144 a.<sup>20</sup> <a id="art-144a"></a>
+##### § 144 a.[^n20] <a id="art-144a"></a>
 
-Hat der Kantonsrat eine Teil- oder eine Variantenabstimmung nach Art. 34 Abs. 1 KV[^art_144a-1] beschlossen, wird den Stimmberechtigten im Fall einer Volksabstimmung unterbreitet:
+Hat der Kantonsrat eine Teil- oder eine Variantenabstimmung nach Art. 34 Abs. 1 KV[^n5] beschlossen, wird den Stimmberechtigten im Fall einer Volksabstimmung unterbreitet:
 
 a. die Hauptvorlage,
 
@@ -1895,11 +1821,9 @@ b. die Hauptvorlage ohne die umstrittenen Bestimmungen (Teilabstimmung) bzw. mit
 
 c. die Stichfrage.
 
-[^art_144a-1]: LS 101.
-
 #### Rechtskraft
 
-##### § 145.<sup>21</sup> <a id="art-145"></a>
+##### § 145.[^n21] <a id="art-145"></a>
 
 Ist das Referendum nicht ergriffen worden oder nicht zustande gekommen, stellt die Direktion die Rechtskraft des Kantonsratsbeschlusses fest und veröffentlicht dies.
 
@@ -1909,11 +1833,9 @@ Ist das Referendum nicht ergriffen worden oder nicht zustande gekommen, stellt d
 
 #### § 146. <a id="art-146"></a>
 
-<sup>1</sup> Der Schutz der politischen Rechte des kantonalen und kommunalen Rechts richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^art_146-1].<sup>23</sup>
+<sup>1</sup> Der Schutz der politischen Rechte des kantonalen und kommunalen Rechts richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^n7].[^n23]
 
-<sup>2</sup> Der Schutz der politischen Rechte des Bundes richtet sich nach Bundesrecht. §§ 147–152.<sup>24</sup>
-
-[^art_146-1]: LS 175.2.
+<sup>2</sup> Der Schutz der politischen Rechte des Bundes richtet sich nach Bundesrecht. §§ 147–152.[^n24]
 
 ### Strafbestimmungen
 
@@ -1973,61 +1895,64 @@ Mit Inkrafttreten dieses Gesetzes werden das Wahlgesetz vom 4. September 1983 un
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-a. Das Gemeindegesetz vom 6. Juni 1926: . . .[^art_157-1]
+a. Das Gemeindegesetz vom 6. Juni 1926: . . .[^n13]
 
-b. Das Kantonsratsgesetz vom 5. April 1981: . . .[^art_157-2]
-
-[^art_157-1]: Text siehe OS 58, 289.
-[^art_157-2]: Text siehe OS 58, 289.
+b. Das Kantonsratsgesetz vom 5. April 1981: . . .[^n13]
 
 ### c. Das Gesetz betreffend die Organisation und Geschäftsordnung des
 
-Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^c_das_gesetz_betreffend_die_organisation-1]
+Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^n13]
 
-d. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^c_das_gesetz_betreffend_die_organisation-2]
+d. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^n13]
 
-e. Das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963: . . .[^c_das_gesetz_betreffend_die_organisation-3]
+e. Das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963: . . .[^n13]
 
-f. Das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^c_das_gesetz_betreffend_die_organisation-4]
+f. Das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^n13]
 
-g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .[^c_das_gesetz_betreffend_die_organisation-5]
-
-[^c_das_gesetz_betreffend_die_organisation-1]: Text siehe OS 58, 289.
-[^c_das_gesetz_betreffend_die_organisation-2]: Text siehe OS 58, 289.
-[^c_das_gesetz_betreffend_die_organisation-3]: Text siehe OS 58, 289.
-[^c_das_gesetz_betreffend_die_organisation-4]: Text siehe OS 58, 289.
-[^c_das_gesetz_betreffend_die_organisation-5]: Text siehe OS 58, 289.
+g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .[^n13]
 
 ### Übergangsbestimmung zur Änderung vom 9. Juli 2007 (OS 62, 429)
 
 Üben Personen am Datum des Inkrafttretens dieser Gesetzesänderung Ämter aus, die aufgrund dieser Gesetzesänderung unvereinbar sind, so dürfen sie diese weiterhin bekleiden, längstens bis zum Ablauf der ordentlichen Amtsdauer eines der beiden Ämter.
 
-<sup>16</sup> Fassung gemäss G vom 25. Oktober 2004 (OS 60, 68). In Kraft seit 1. April 2005 (OS 60, 70).
+[^n1]: OS 58, 289.
+[^n2]: In Kraft seit 1. Januar 2005 (OS 59, 194). Vom Bund genehmigt am 5. Dezember 2003.
+[^n3]: ABl 2002, 1507.
+[^n4]: ABl 2003, 517.
+[^n5]: LS 101.
+[^n6]: LS 131.1.
+[^n7]: LS 175.2.
+[^n8]: LS 182.1.
+[^n9]: SR 101.
+[^n10]: SR 161.1.
+[^n11]: SR 161.5.
+[^n12]: SR 311.0.
+[^n13]: Text siehe OS 58, 289.
+[^n14]: Eingefügt durch G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^n15]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
 
-<sup>17</sup> Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+[^n16]: Fassung gemäss G vom 25. Oktober 2004 (OS 60, 68). In Kraft seit 1. April 2005 (OS 60, 70).
 
-<sup>18</sup> Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^n17]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 
-<sup>19</sup> Aufgehoben durch Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^n18]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
 
-<sup>20</sup> Eingefügt durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^n19]: Aufgehoben durch Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
 
-<sup>21</sup> Fassung gemäss G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^n20]: Eingefügt durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 
-<sup>22</sup> Aufgehoben durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^n21]: Fassung gemäss G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 
-<sup>23</sup> Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+[^n22]: Aufgehoben durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 
-- 2010.
+[^n23]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 
-<sup>24</sup> Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+[^n24]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 
-- 2010.
+[^n25]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 568; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
-\* Heute: Direktion der Justiz und des Innern, § 88 Abs. 3.
+[^n26]: Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 568; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
-<sup>8</sup> LS 182.1.
+[^n27]: Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 
-<sup>9</sup> SR 101.
-
-<sup>14</sup> Eingefügt durch G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^n28]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.

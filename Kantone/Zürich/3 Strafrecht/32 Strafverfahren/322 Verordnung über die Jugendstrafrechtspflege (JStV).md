@@ -4,7 +4,7 @@ nr: "322"
 title: "Verordnung über die Jugendstrafrechtspflege"
 short: "JStV"
 link: "https://www.lexfind.ch/fe/de/tol/22826"
-version_date: "2008-04-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -16,30 +16,32 @@ source_format: "pdf"
 
 Der Regierungsrat,
 
-gestützt auf §§ 92 und 93 GVG[^preamble-2] sowie § 38 des Straf- und Justizvollzugsgesetzes vom 19. Juni 2006 (StJVG)[^preamble-3],
+gestützt auf § 86 Abs. 3 GOG[^preamble-2] und § 38 des Straf- und Justizvollzugsgesetzes (StJVG) vom 19. Juni 2006[^preamble-3],[^preamble-4]
 
 beschliesst:
 
 [^preamble-1]: OS 61, 468; Begründung siehe ABl 2006, 1761.
 [^preamble-2]: LS 211.1.
 [^preamble-3]: LS 331.
+[^preamble-4]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 ## 1. Abschnitt: Allgemeines
 
 ### Gegenstand
 
-#### § 1. <a id="art-1"></a>
+#### § 1.[^art_1-1] <a id="art-1"></a>
 
-Diese Verordnung regelt Organisation und Aufgaben der Jugendstaatsanwaltschaft und der Jugendanwaltschaften
+Diese Verordnung regelt Organisation und Geschäftsführung der Oberjugendanwaltschaft und der Jugendanwaltschaften
 
 a. bei der Untersuchung und Beurteilung von Straftaten Jugendlicher,
 
-b. bei der Untersuchung und Beurteilung von Straftaten nach vollendetem 18. Altersjahr im Sinne von § 367 Abs. 2 StPO[^art_1-1],
+b. bei der Untersuchung und Beurteilung von Straftaten nach vollendetem 18. Altersjahr im Sinne von Art. 3 Abs. 2 des Bundesgesetzes vom 20. Juni 2003 über das Jugendstrafrecht (JStG)[^art_1-2],
 
-c. beim Vollzug von Schutzmassnahmen und Strafen gemäss § 33 StJVG[^art_1-2].
+c. beim Vollzug von Schutzmassnahmen und Strafen gemäss § 33 StJVG[^art_1-3].
 
-[^art_1-1]: LS 321.
-[^art_1-2]: LS 331.
+[^art_1-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_1-2]: SR 311.1.
+[^art_1-3]: LS 331.
 
 ### Zuständige Direktion
 
@@ -47,33 +49,35 @@ c. beim Vollzug von Schutzmassnahmen und Strafen gemäss § 33 StJVG[^art_1-2].
 
 Direktion im Sinne dieser Verordnung ist die Direktion der Justiz und des Innern.
 
-## 2. Abschnitt: Organisation
+## 2. Abschnitt:[^2_abschnitt_10-1]
 
-### A. Aufsicht
+[^2_abschnitt_10-1]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
-#### Aufsicht
+### § 3.[^art_3-1] <a id="art-3"></a>
 
-##### § 3. <a id="art-3"></a>
+[^art_3-1]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
-Die Jugendstaatsanwaltschaft und die Jugendanwaltschaften stehen unter der Aufsicht der Direktion.
+### A. Oberjugendanwaltschaft[^a_oberjugendanwaltschaft9-1]
 
-### B. Jugendstaatsanwaltschaft
+[^a_oberjugendanwaltschaft9-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Zusammensetzung
 
-##### § 4. <a id="art-4"></a>
+##### § 4.[^art_4-1] <a id="art-4"></a>
 
-<sup>1</sup> Die Jugendstaatsanwaltschaft besteht aus
+<sup>1</sup> Die Oberjugendanwaltschaft besteht aus
 
-a. der Leitenden Jugendstaatsanwältin oder dem Leitenden Jugendstaatsanwalt,
+a. der Leitenden Oberjugendanwältin oder dem Leitenden Oberjugendanwalt,
 
-b. der Jugendstaatsanwältin oder dem Jugendstaatsanwalt, c. den zentralen Diensten,
+b. der Oberjugendanwältin oder dem Oberjugendanwalt,
+
+c. den zentralen Diensten,
 
 d. dem administrativen Sekretariat.
 
-<sup>2</sup> Die Direktion kann ausserordentliche Jugendstaatsanwältinnen oder Jugendstaatsanwälte bezeichnen.
+<sup>2</sup> Die Direktion kann ausserordentliche Oberjugendanwältinnen oder Oberjugendanwälte bezeichnen.
 
-<sup>3</sup> Zu den zentralen Diensten der Jugendstaatsanwaltschaft gehören namentlich
+<sup>3</sup> Zu den zentralen Diensten der Oberjugendanwaltschaft gehören namentlich
 
 a. die Fachleitung für Sozialarbeit,
 
@@ -85,67 +89,78 @@ d. die Geschäftskontrolle,
 
 e. das Rechnungswesen.
 
-<sup>4</sup> Die Jugendstaatsanwaltschaft kann sich Jugendanwältinnen oder Jugendanwälte sowie weiteres Personal direkt unterstellen.
+<sup>4</sup> Die Oberjugendanwaltschaft kann sich Jugendanwältinnen oder Jugendanwälte sowie weiteres Personal direkt unterstellen.
+
+[^art_4-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Leitung
 
-##### § 5. <a id="art-5"></a>
+##### § 5.[^art_5-1] <a id="art-5"></a>
 
-<sup>1</sup> Die Leitende Jugendstaatsanwältin oder der Leitende Jugendstaatsanwalt leitet die Jugendstaatsanwaltschaft und vertritt die Jugendstrafrechtspflege nach aussen.
+<sup>1</sup> Die Leitende Oberjugendanwältin oder der Leitende Oberjugendanwalt leitet die Oberjugendanwaltschaft und vertritt die Jugendstrafrechtspflege nach aussen.
 
-<sup>2</sup> Die Leitende Jugendstaatsanwältin oder der Leitende Jugendstaatsanwalt ist für die Auftrags- und Aufgabenerfüllung der Jugendstaatsanwaltschaft verantwortlich und regelt die interne Verteilung der Aufgaben und die Entscheidbefugnisse.
+<sup>2</sup> Die Leitende Oberjugendanwältin oder der Leitende Oberjugendanwalt ist für die Auftrags- und Aufgabenerfüllung der Oberjugendanwaltschaft verantwortlich und regelt die interne Verteilung der Aufgaben und die Entscheidbefugnisse.
+
+[^art_5-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Auftrag
 
 ##### § 6. <a id="art-6"></a>
 
-<sup>1</sup> Die Jugendstaatsanwaltschaft plant, führt und steuert
-
-a. die Strafverfolgung Jugendlicher,
-
-b. die Strafverfolgung bei Straftaten nach vollendetem 18. Altersjahr im Sinne von § 367 Abs. 2 StPO[^art_6-1],
-
-c. den Vollzug von Schutzmassnahmen und Strafen.
+<sup>1</sup> Die Oberjugendanwaltschaft erfüllt die Aufgaben gemäss § 114 GOG[^art_6-1].[^art_6-2]
 
 <sup>2</sup> Sie sorgt für eine einheitliche Rechtsanwendung und sichert die Qualität der Leistungen im Bereich der Jugendstrafrechtspflege.
 
 <sup>3</sup> Sie fördert Bestrebungen zur Erforschung und Bekämpfung der Jugendkriminalität und kann eigene Projekte dazu sowie zu Gesetzgebung, Rechtsanwendung, Sozialarbeit und Organisation im Bereich der Jugendstrafrechtspflege durchführen.
 
-[^art_6-1]: LS 321.
+[^art_6-1]: LS 211.1.
+[^art_6-2]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Aufgaben
 
-##### § 7. Die Jugendstaatsanwaltschaft <a id="art-7"></a>
+##### § 7.[^art_7-1] <a id="art-7"></a>
+
+<sup>1</sup> Die Oberjugendanwaltschaft
 
 a. bestimmt über den Einsatz der finanziellen und personellen Ressourcen,
 
-b. legt die Grundsätze für die Organisation der Jugendanwaltschaften und den Einsatz der Jugendanwältinnen und Jugendanwälte, der Sozialarbeiterinnen und Sozialarbeiter sowie des übrigen Personals fest, c. erlässt allgemeine und einzelfallbezogene Weisungen,
+b. legt die Grundsätze für die Organisation der Jugendanwaltschaften und den Einsatz der Jugendanwältinnen und Jugendanwälte, der Sozialarbeiterinnen und Sozialarbeiter sowie des übrigen Personals fest,
+
+c. erlässt allgemeine und einzelfallbezogene Weisungen,
 
 d. fördert die Personalentwicklung,
 
-e. arbeitet mit den an der Jugendstrafrechtspflege beteiligten Behörden im Kanton sowie mit anderen Amtsstellen der Kantone und des Bundes zusammen,
-
-f. gewährleistet die öffentliche und interne Information,
+e. arbeitet mit den an der Jugendstrafrechtspflege beteiligten Behörden im Kanton sowie mit anderen Amtsstellen der Kantone und des Bundes zusammen, f. gewährleistet die öffentliche und interne Information,
 
 g. erfüllt weitere ihr zugewiesene Aufgaben.
 
+<sup>2</sup> Die Oberjugendanwaltschaft kann bestimmte Untersuchungen und Vollzugsgeschäfte aus dem ganzen Kantonsgebiet einer Jugendanwaltschaft zuteilen.
+
+[^art_7-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+
 #### Delegation
 
-##### § 8. <a id="art-8"></a>
+##### § 8.[^art_8-1] <a id="art-8"></a>
 
-Die Jugendstaatsanwaltschaft kann Leitende Jugendanwältinnen und Jugendanwälte zur Erledigung einzelner Aufgaben der Jugendstaatsanwaltschaft beiziehen oder ihnen diese ganz oder teilweise übertragen.
+Die Oberjugendanwaltschaft kann Leitende Jugendanwältinnen und Jugendanwälte sowie Jugendanwältinnen und Jugendanwälte zur Erledigung einzelner Aufgaben der Oberjugendanwaltschaft beiziehen oder ihnen diese ganz oder teilweise übertragen.
+
+[^art_8-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Orientierung
 
-##### § 9. <a id="art-9"></a>
+##### § 9.[^art_9-1] <a id="art-9"></a>
 
-Die Jugendstaatsanwaltschaft orientiert die Direktion über Strafverfahren von besonderem öffentlichem Interesse und wichtige Entwicklungen im Bereich der Jugendkriminalität.
+Die Oberjugendanwaltschaft orientiert die Direktion über Strafverfahren von besonderem öffentlichem Interesse und wichtige Entwicklungen im Bereich der Jugendkriminalität.
 
-### C. Jugendanwaltschaften
+[^art_9-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+
+### B. Jugendanwaltschaften[^b_jugendanwaltschaften9-1]
+
+[^b_jugendanwaltschaften9-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Zusammensetzung
 
-##### § 10. <a id="art-10"></a>
+##### § 10.[^art_10-1] <a id="art-10"></a>
 
 <sup>1</sup> Die Jugendanwaltschaften bestehen aus
 
@@ -157,41 +172,43 @@ c. den Sozialarbeiterinnen und Sozialarbeitern,
 
 d. dem Kanzleipersonal.
 
-<sup>2</sup> Die Jugendstaatsanwaltschaft kann den Jugendanwaltschaften juristische Sekretärinnen und Sekretäre, juristische Auditorinnen und Auditoren, Praktikantinnen und Praktikanten der Sozialarbeit sowie weiteres Personal zuteilen.
+<sup>2</sup> Die Oberjugendanwaltschaft bestimmt eine Stellvertreterin oder einen Stellvertreter der Leitenden Jugendanwältin oder des Leitenden Jugendanwalts.
 
-#### Ernennung
+<sup>3</sup> Sie kann den Jugendanwaltschaften stellvertretende Jugendanwältinnen und Jugendanwälte, juristische Auditorinnen und Auditoren, Praktikantinnen und Praktikanten der Sozialarbeit sowie weiteres Personal zuteilen.
 
-##### § 11. <a id="art-11"></a>
+[^art_10-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
-<sup>1</sup> Die Direktion ernennt
+##### § 11.[^art_11-1] <a id="art-11"></a>
 
-a. die Leitenden Jugendanwältinnen und Jugendanwälte sowie deren Stellvertreterinnen und Stellvertreter,
+[^art_11-1]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
-b. die Jugendanwältinnen und Jugendanwälte.
+#### Einsatz
 
-<sup>2</sup> Die Jugendanwältinnen und Jugendanwälte haben Amtsbefugnis im ganzen Kanton.
+##### § 12.[^art_12-1] <a id="art-12"></a>
 
-#### Einsatzort
+<sup>1</sup> Die Leitende Oberjugendanwältin oder der Leitende Oberjugendanwalt bestimmt den Einsatzort der Jugendanwältinnen und Jugendanwälte sowie der weiteren Mitarbeitenden der Jugendanwaltschaften.
 
-##### § 12. <a id="art-12"></a>
+<sup>2</sup> Die Jugendanwältinnen und Jugendanwälte sowie die stellvertretenden Jugendanwältinnen und Jugendanwälte haben Amtsbefugnis im ganzen Kanton.
 
-Die Leitende Jugendstaatsanwältin oder der Leitende Jugendstaatsanwalt bestimmt den Einsatzort der Jugendanwältinnen und Jugendanwälte sowie der weiteren Mitarbeitenden der Jugendanwaltschaften.
+[^art_12-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Auftrag
 
-##### § 13. <a id="art-13"></a>
+##### § 13.[^art_13-1] <a id="art-13"></a>
 
-Die Jugendanwaltschaften erfüllen die in ihre Zuständigkeit fallenden Untersuchungs- und Vollzugsaufgaben. Sie beachten dabei Schutz und Erziehung der Jugendlichen im Sinne von Art. 2 Abs. 1 des Jugendstrafgesetzes vom 20. Juni 2003 (JStG)[^art_13-1] sowie die Vollzugsziele gemäss § 32 und wahren die öffentliche Sicherheit.
+Die Jugendanwaltschaften erfüllen die in ihre Zuständigkeit fallenden sowie die ihnen von der Oberjugendanwaltschaft zugeteilten Untersuchungs- und Vollzugsaufgaben. Sie beachten dabei den Schutz und die Erziehung der Jugendlichen im Sinne von Art. 2 Abs. 1 JStG[^art_13-2], die Grundsätze von Art. 4 der Jugendstrafprozessordnung vom 20. März 2009 (JStPO)[^art_13-3] sowie die Vollzugsziele gemäss § 32 und wahren die öffentliche Sicherheit.
 
-[^art_13-1]: SR 311.1.
+[^art_13-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_13-2]: SR 311.1.
+[^art_13-3]: SR 312.1.
 
 #### Aufgaben
 
 #### a. Leitung
 
-##### § 14. <a id="art-14"></a>
+##### § 14.[^art_14-1] <a id="art-14"></a>
 
-<sup>1</sup> Die Leitenden Jugendanwältinnen und Jugendanwälte leiten neben der Tätigkeit als Jugendanwältin oder Jugendanwalt ihre Jugendanwaltschaft und legen der Jugendstaatsanwaltschaft hierüber periodisch Rechenschaft ab.
+<sup>1</sup> Die Leitenden Jugendanwältinnen und Jugendanwälte leiten neben der Tätigkeit als Jugendanwältin oder Jugendanwalt ihre Jugendanwaltschaft und legen der Oberjugendanwaltschaft hierüber periodisch Rechenschaft ab.
 
 <sup>2</sup> Sie:
 
@@ -199,17 +216,19 @@ a. gewährleisten die Auftragserfüllung der Jugendanwaltschaft,
 
 b. organisieren die Jugendanwaltschaft,
 
-c. teilen die Untersuchungs- und Vollzugsgeschäfte den Jugendanwältinnen und Jugendanwälten sowie den Sozialarbeiterinnen und Sozialarbeitern zu,
+c. teilen die Untersuchungs- und Vollzugsgeschäfte den Jugendanwältinnen und Jugendanwälten, den stellvertretenden Jugendanwältinnen und Jugendanwälten sowie den Sozialarbeiterinnen und Sozialarbeitern zu,
 
 d. erlassen allgemeine und einzelfallbezogene Weisungen,
 
-e. führen das Personal, soweit nicht die Jugendstaatsanwaltschaft diese Aufgabe wahrnimmt,
+e. führen das Personal, soweit nicht die Oberjugendanwaltschaft diese Aufgabe wahrnimmt,
 
-f. erfüllen die von der Jugendstaatsanwaltschaft delegierten Aufgaben.
+f. erfüllen die von der Oberjugendanwaltschaft delegierten Aufgaben.
+
+[^art_14-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### b. Jugendanwältinnen und Jugendanwälte
 
-##### § 15. <a id="art-15"></a>
+##### § 15.[^art_15-1] <a id="art-15"></a>
 
 <sup>1</sup> Die Jugendanwältinnen und Jugendanwälte
 
@@ -219,9 +238,9 @@ b. vertreten die Anklage vor Jugendgericht,
 
 c. vollziehen die Urteile und die Entscheide.
 
-<sup>2</sup> Sie erfüllen die weiteren ihnen von der Leitenden Jugendanwältin oder dem Leitenden Jugendanwalt oder der Jugendstaatsanwaltschaft übertragenen Geschäfte und Aufgaben.
+<sup>2</sup> Sie erfüllen die weiteren ihnen von der Leitenden Jugendanwältin oder dem Leitenden Jugendanwalt oder der Oberjugendanwaltschaft übertragenen Geschäfte und Aufgaben.
 
-<sup>3</sup> Sie sind beim Erlass einer Erziehungs- oder Strafverfügung unabhängig.
+[^art_15-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### c. Sozialarbeiterinnen und Sozialarbeiter
 
@@ -237,7 +256,7 @@ c. führen Interventionen zur Senkung des Rückfallrisikos bei jugendlichen Stra
 
 d. führen die Aufsicht im Sinne von Art. 12 JStG[^art_16-2], die persönliche Betreuung im Sinne von Art. 13 JStG[^art_16-3] und die Bewährungshilfe im Sinne von Art. 29 Abs. 3  und Art. 35 Abs. 2 JStG[^art_16-4], e. planen den Vollzug der Schutzmassnahmen sowie der vorsorglichen Schutzmassnahmen im Sinne von Art. 5 JStG[^art_16-5] und überwachen ihn, soweit nicht die Jugendanwältinnen oder die Jugendanwälte zuständig sind.
 
-<sup>2</sup> Sie erfüllen die weiteren ihnen von der Leitenden Jugendanwältin oder dem Leitenden Jugendanwalt oder der Jugendstaatsanwaltschaft übertragenen Aufgaben.
+<sup>2</sup> Sie erfüllen die weiteren ihnen von der Leitenden Jugendanwältin oder dem Leitenden Jugendanwalt oder der Oberjugendanwaltschaft übertragenen Aufgaben.[^art_16-6]
 
 <sup>3</sup> Die Leitende Jugendanwältin oder der Leitende Jugendanwalt weist die Sozialarbeiterinnen und Sozialarbeiter den Jugendanwältinnen oder den Jugendanwälten allgemein oder geschäftsbezogen zur Zusammenarbeit zu. Sie unterstehen der fachlichen Aufsicht der Fachleiterin oder des Fachleiters für Sozialarbeit.
 
@@ -246,14 +265,18 @@ d. führen die Aufsicht im Sinne von Art. 12 JStG[^art_16-2], die persönliche B
 [^art_16-3]: SR 311.1.
 [^art_16-4]: SR 311.1.
 [^art_16-5]: SR 311.1.
+[^art_16-6]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
-#### d. Juristische Sekretärinnen und Sekretäre
+#### d. Stellvertretende Jugendanwältinnen und Jugendanwälte
 
-##### § 17. <a id="art-17"></a>
+##### § 17.[^art_17-1] <a id="art-17"></a>
 
-<sup>1</sup> Die juristischen Sekretärinnen und Sekretäre bearbeiten die ihnen zugeteilten Geschäfte selbstständig, soweit das Gesetz hierfür keine Einschränkungen vorsieht. Die Jugendstaatsanwaltschaft erlässt dazu Weisungen.
+<sup>1</sup> Die stellvertretenden Jugendanwältinnen und Jugendanwälte führen und erledigen die Strafuntersuchungen in ihrem Zuständigkeitsbereich und vollziehen ihre Entscheide (§ 110 Abs. 1 und 3 GOG[^art_17-2].
 
-<sup>2</sup> Die Leitende Jugendanwältin oder der Leitende Jugendanwalt kann die juristischen Sekretärinnen und Sekretäre den Jugendanwältinnen oder den Jugendanwälten allgemein oder geschäftsbezogen zur Zusammenarbeit zuweisen.
+<sup>2</sup> Sie erfüllen die weiteren ihnen von der Leitenden Jugendanwältin oder dem Leitenden Jugendanwalt oder der Oberjugendanwaltschaft übertragenen Geschäfte und Aufgaben.
+
+[^art_17-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_17-2]: LS 211.1.
 
 #### e. Kanzleipersonal
 
@@ -271,11 +294,14 @@ d. besorgt das Kassa- und Rechnungswesen,
 
 e. führt das Protokoll bei Einvernahmen.
 
-<sup>2</sup> Das Kanzleipersonal erfüllt die weiteren ihm von der Leitenden Jugendanwältin oder dem Leitenden Jugendanwalt oder der Jugendstaatsanwaltschaft übertragenen Aufgaben.
+<sup>2</sup> Das Kanzleipersonal erfüllt die weiteren ihm von der Leitenden Jugendanwältin oder dem Leitenden Jugendanwalt oder der Oberjugendanwaltschaft übertragenen Aufgaben.[^art_18-1]
 
 <sup>3</sup> Die Leitende Jugendanwältin oder der Leitende Jugendanwalt kann das Kanzleipersonal den Jugendanwältinnen oder Jugendanwälten sowie den Sozialarbeiterinnen oder Sozialarbeitern zur Zusammenarbeit zuweisen.
 
-<sup>4</sup> Die Jugendstaatsanwaltschaft kann Kanzleiaufgaben der Jugendanwaltschaften ganz oder teilweise bei sich oder bei einer Jugendanwaltschaft zusammenlegen.
+<sup>4</sup> Die Oberjugendanwaltschaft kann Kanzleiaufgaben der Jugendanwaltschaften ganz oder teilweise bei sich oder bei einer Jugendanwaltschaft zusammenlegen.[^art_18-2]
+
+[^art_18-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_18-2]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### f. Auditorate
 
@@ -295,7 +321,9 @@ e. führt das Protokoll bei Einvernahmen.
 
 <sup>2</sup> Praktikantinnen und Praktikanten sind der Leitenden Jugendanwältin oder dem Leitenden Jugendanwalt unterstellt und erfüllen die ihnen übertragenen Aufgaben unter Aufsicht und Verantwortung der für das Praktikum zuständigen Sozialarbeiterinnen oder Sozialarbeiter.
 
-### D. Fachkommission der Jugendstrafrechtspflege
+### C. Fachkommission der Jugendstrafrechtspflege[^c_fachkommission_der_jugendstrafrechtspf-1]
+
+[^c_fachkommission_der_jugendstrafrechtspf-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Ernennung
 
@@ -305,21 +333,26 @@ Die Direktion ernennt die Mitglieder der Fachkommission der Jugendstrafrechtspfl
 
 #### Aufgaben
 
-##### § 22. <a id="art-22"></a>
+##### § 22.[^art_22-1] <a id="art-22"></a>
 
-<sup>1</sup> Bei schweren Straftaten nimmt die Fachkommission zu den ihr vorgelegten, für die öffentliche Sicherheit wesentlichen Entscheiden der Jugendanwaltschaften in Untersuchungs- und Vollzugsverfahren Stellung.
+<sup>1</sup> Die Fachkommission erfüllt die Aufgaben als Kommission im Sinne von Art. 28 Abs. 3 JStG[^art_22-2].
 
-<sup>2</sup> Die Fachkommission erfüllt zudem die Aufgaben als Kommission im Sinne von Art. 28 Abs. 3 JStG[^art_22-1].
+<sup>2</sup> Bei schweren Straftaten nimmt die Fachkommission zu den ihr vorgelegten, für die öffentliche Sicherheit wesentlichen Entscheiden der Jugendanwaltschaften in Untersuchungs- und Vollzugsverfahren Stellung.
 
-[^art_22-1]: SR 311.1.
+[^art_22-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_22-2]: SR 311.1.
 
 #### Ergänzende Bestimmungen
 
-##### § 23. <a id="art-23"></a>
+##### § 23.[^art_23-1] <a id="art-23"></a>
 
-Die Jugendstaatsanwaltschaft regelt die Organisation sowie die Vorlagepflicht und das Verfahren in einer Weisung.
+Die Oberjugendanwaltschaft regelt die Organisation sowie die Vorlagepflicht und das Verfahren in einer Weisung.
 
-### E. Externe Zusammenarbeit
+[^art_23-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+
+### D. Externe Zusammenarbeit[^d_externe_zusammenarbeit9-1]
+
+[^d_externe_zusammenarbeit9-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Behörden des Zivilrechts
 
@@ -337,19 +370,20 @@ Behörden des Zivilrechts im Sinne von Art. 20 JStG[^art_24-1] sind die Vormunds
 
 <sup>2</sup> Die Jugendanwaltschaft kann die Organe der öffentlichen und privaten Jugendhilfe mit der Abklärung der persönlichen Verhältnisse von Jugendlichen beauftragen und sie beim Vollzug von Schutzmassnahmen und Strafen beiziehen.
 
-#### Privatpersonen
+#### Aufgabenübertragung an Private
 
-##### § 26. <a id="art-26"></a>
+##### § 26.[^art_26-1] <a id="art-26"></a>
 
-<sup>1</sup> Die Jugendanwaltschaften können geeignete Privatpersonen für die Abklärung der persönlichen Verhältnisse von Jugendlichen sowie für den Vollzug von Schutzmassnahmen und Strafen beiziehen.
+<sup>1</sup> Die Oberjugendanwaltschaft legt die nötigen Anforderungen gemäss § 17 Abs. 2 StJVG[^art_26-2] für die Aufgabenübertragung an Private im Rahmen der Untersuchung und des Vollzugs von Schutzmassnahmen und Strafen fest.
 
-<sup>2</sup> Die Jugendanwaltschaften führen die beauftragten Privatpersonen in ihre Aufgaben ein, regeln die Zusammenarbeit und lassen sich von ihnen regelmässig Bericht erstatten.
+<sup>2</sup> Sie erlässt Richtlinien über die Grundsätze der Zusammenarbeit und kann Leistungsvereinbarungen abschliessen.
 
-#### Ergänzende Bestimmungen
+[^art_26-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_26-2]: LS 331.
 
-##### § 27. <a id="art-27"></a>
+##### § 27.[^art_27-1] <a id="art-27"></a>
 
-Die Jugendstaatsanwaltschaft legt die notwendigen Anforderungen für die Aufgabenerfüllung Dritter fest. Sie erlässt Grundsätze der Zusammenarbeit und kann Leistungsvereinbarungen abschliessen.
+[^art_27-1]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 ## 3. Abschnitt: Untersuchung
 
@@ -369,29 +403,30 @@ Liegen bei Taten vor dem vollendeten 10. Altersjahr im Sinne von Art. 4 JStG[^ar
 
 #### § 29. <a id="art-29"></a>
 
-<sup>1</sup> Die Jugendstaatsanwaltschaft bezeichnet jene Übertretungen im Strassenverkehr von Jugendlichen vor dem vollendeten 15. Altersjahr, bei denen auf das ordentliche Verfahren verzichtet werden kann und die Jugendlichen stattdessen von der Polizei belehrt und ermahnt werden können.
+<sup>1</sup> Die Oberjugendanwaltschaft bezeichnet jene Übertretungen im Strassenverkehr von Jugendlichen vor dem vollendeten 15. Altersjahr, bei denen auf das ordentliche Verfahren verzichtet werden kann und die Jugendlichen stattdessen von der Polizei belehrt und ermahnt werden können.[^art_29-1]
 
 <sup>2</sup> Die Jugendanwältin oder der Jugendanwalt kann die Untersuchung im ordentlichen Verfahren durchführen.
 
-#### Schriftliches Verfahren
+[^art_29-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
-##### § 30. <a id="art-30"></a>
+#### § 30.[^art_30-1] <a id="art-30"></a>
 
-Die Jugendstaatsanwaltschaft bezeichnet jene Untersuchungen, die gestützt auf  Art. 39 Abs. 3 JStG[^art_30-1] im schriftlichen Verfahren durchgeführt werden können.
-
-[^art_30-1]: SR 311.1.
+[^art_30-1]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Mediationsverfahren
 
-##### § 31. <a id="art-31"></a>
+##### § 31.[^art_31-1] <a id="art-31"></a>
 
-<sup>1</sup> Die Jugendstaatsanwaltschaft bezeichnet die Organisationen und Personen nach § 1 Abs. 2 Satz 2 der Verordnung über die Strafmediation[^art_31-1], denen Aufträge für Mediationsverfahren im Sinne von Art. 8 JStG[^art_31-2] erteilt werden können.[^art_31-3]
+<sup>1</sup> Die Oberjugendanwaltschaft führt und beaufsichtigt die Stelle für Mediation im Jugendstrafverfahren nach § 156 GOG[^art_31-2].
 
-<sup>2</sup> Sie erlässt die nötigen Weisungen.
+<sup>2</sup> Sie bezeichnet die Organisationen und Personen nach § 156 GOG[^art_31-3], denen die Jugendanwaltschaften ausnahmsweise Aufträge für Mediationsverfahren nach Art. 17 JStPO[^art_31-4] erteilen können.
 
-[^art_31-1]: LS 321.6.
-[^art_31-2]: SR 311.1.
-[^art_31-3]: Fassung gemäss RRB vom 5. März 2008 (OS 63, 106; ABl 2008, 410). In Kraft seit 1. April 2008.
+<sup>3</sup> Sie erlässt die nötigen Weisungen.
+
+[^art_31-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_31-2]: LS 211.1.
+[^art_31-3]: LS 211.1.
+[^art_31-4]: SR 312.1.
 
 ## 4. Abschnitt: Vollzug
 
@@ -403,11 +438,13 @@ Ziele des Vollzugs von Schutzmassnahmen und Strafen sind die Vermeidung von Rüc
 
 ### Bezug und Umwandlung von Bussen
 
-#### § 33. <a id="art-33"></a>
+#### § 33.[^art_33-1] <a id="art-33"></a>
 
-<sup>1</sup> Die Jugendanwaltschaften können die rechtskräftigen Erziehungsverfügungen zum Bezug von Bussen an die Gerichtskasse der ersten Instanz überweisen.
+<sup>1</sup> Die Jugendanwaltschaften überweisen rechtskräftige Strafbefehle zum Bezug von Bussen und Geldstrafen der zentralen Inkassostelle der Gerichte.
 
-<sup>2</sup> Der Vollzug des durch Umwandlung einer Busse angeordneten Freiheitsentzugs unterbleibt, wenn die Busse vor Antritt der Strafe bezahlt wird.
+<sup>2</sup> Der Vollzug des anstelle einer Busse angeordneten Freiheitsentzugs oder der anstelle einer Busse angeordneten persönlichen Leistung unterbleibt, wenn die Busse vor Antritt der Strafe bezahlt wird. Die nachträglich bezahlte Busse fällt der Jugendanwaltschaft zu.
+
+[^art_33-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 ### Begleitperson bei Freiheitsentzug
 
@@ -419,102 +456,172 @@ Ziele des Vollzugs von Schutzmassnahmen und Strafen sind die Vermeidung von Rüc
 
 [^art_34-1]: SR 311.1.
 
-## 5. Abschnitt: Kosten
+## 5. Abschnitt: Disziplinarrecht[^5_abschnitt_disziplinarrecht8-1]
 
-### A. Untersuchungskosten
+[^5_abschnitt_disziplinarrecht8-1]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+
+### Zweck
+
+#### § 34 a.[^art_34a-1] <a id="art-34a"></a>
+
+Das Disziplinarrecht gemäss §§ 35b ff. StJVG[^art_34a-2] dient der Aufrechterhaltung von Ordnung und Sicherheit in den Vollzugseinrichtungen und Jugendheimen.
+
+[^art_34a-1]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_34a-2]: LS 331.
+
+### Anwendungsbereich
+
+#### § 34 b.[^art_34b-1] <a id="art-34b"></a>
+
+<sup>1</sup> Unter Vorbehalt der nachfolgenden Bestimmungen gelten die Bestimmungen der Justizvollzugsverordnung vom 6. Dezember 2006[^art_34b-2] zum Disziplinarwesen sinngemäss.
+
+<sup>2</sup> Pädagogische Massnahmen gemäss § 35 b Abs. 3 StJVG[^art_34b-3] knüpfen nicht an ein Disziplinarvergehen gemäss § 23 b Abs. 2 StJVG[^art_34b-4] an und können ohne Disziplinarverfahren angeordnet werden.
+
+[^art_34b-1]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_34b-2]: LS 331.1.
+[^art_34b-3]: LS 331.
+[^art_34b-4]: LS 331.
+
+### Disziplinarverfahren
+
+#### § 34 c.[^art_34c-1] <a id="art-34c"></a>
+
+<sup>1</sup> Nach Abklärung des Sachverhalts wird der oder dem Jugendlichen Gelegenheit zur Stellungnahme gegeben. Sachverhalt und Stellungnahme werden schriftlich festgehalten.
+
+<sup>2</sup> Der Disziplinarentscheid erfolgt aufgrund einer umfassenden Würdigung, insbesondere der Schwere des Disziplinarvergehens, des bisherigen Verhaltens im Vollzug und der Beweggründe.
+
+<sup>3</sup> Der Disziplinarentscheid wird mit kurzer Begründung und Rechtsmittelbelehrung schriftlich mitgeteilt. Bei zeitlicher Dringlichkeit wird der Entscheid zuerst mündlich eröffnet und so bald wie möglich schriftlich bestätigt.
+
+<sup>4</sup> Die einweisende Behörde wird über Disziplinarvergehen informiert. Sie erhält unverzüglich eine Kopie des Disziplinarentscheids.
+
+[^art_34c-1]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+
+### Verjährung
+
+#### § 34 d.[^art_34d-1] <a id="art-34d"></a>
+
+<sup>1</sup> Die Verfolgung eines Disziplinarvergehens verjährt sechs Monate nach dessen Begehung. Die Verjährung ruht während einer Abwesenheit von der Vollzugseinrichtung oder dem Jugendheim.
+
+<sup>2</sup> Das Disziplinarvergehen kann nicht mehr geahndet werden, wenn seit der Begehung ein Jahr verstrichen ist.
+
+<sup>3</sup> Der Vollzug einer Disziplinarmassnahme verjährt nach sechs Monaten.
+
+[^art_34d-1]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+
+## 6. Abschnitt: Kosten[^6_abschnitt_kosten9-1]
+
+[^6_abschnitt_kosten9-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+
+### A. Verfahrenskosten[^a_verfahrenskosten9-1]
+
+[^a_verfahrenskosten9-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Bemessung und Auflage
 
-##### § 35. <a id="art-35"></a>
+##### § 35.[^art_35-1] <a id="art-35"></a>
 
-<sup>1</sup> Die Bemessung der Kosten und Gebühren erfolgt auf Grund von § 388 StPO[^art_35-1] und der Verordnung über die Gebühren- und Kostenansätze im Jugendstrafverfahren vom 1. Dezember 1993[^art_35-2].
+Die Oberjugendanwaltschaft erlässt Weisungen zur einheitlichen Bemessung der Gebühren im Jugendstrafverfahren.
 
-<sup>2</sup> Bei Anordnungen nach § 380 StPO[^art_35-3] werden Auslagen, die keine Vollzugskosten sind, insbesondere die Kosten der amtlichen Verteidigung und der Gutachten, als Untersuchungskosten behandelt.
-
-<sup>3</sup> Sieht die Jugendanwältin oder der Jugendanwalt in einer Verfügung von der Auflage der ganzen, bestimmter oder eines Teils der Kosten vorläufig oder endgültig ab, so ist dies zu begründen.
-
-[^art_35-1]: LS 321.
-[^art_35-2]: LS 322.1.
-[^art_35-3]: LS 321.
+[^art_35-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 #### Bezug
 
-##### § 36. <a id="art-36"></a>
+##### § 36.[^art_36-1] <a id="art-36"></a>
 
-Die Jugendanwaltschaften und die Jugendstaatsanwaltschaft können rechtskräftige Verfügungen zum Bezug der Kosten und der Ordnungsbussen an die Gerichtskasse der ersten Instanz überweisen.
+Die Jugendanwaltschaften und die Oberjugendanwaltschaft überweisen rechtskräftige Strafbefehle und Verfügungen zum Bezug der Kosten und der Ordnungsbussen an die zentrale Inkassostelle der Gerichte.
 
-#### Entschädigung
+[^art_36-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
-##### § 37. <a id="art-37"></a>
+#### Entschädigungen und Genugtuungen
 
-Eine den Angeschuldigten nach § 43 Abs. 3 StPO[^art_37-1] zugesprochene Entschädigung ist durch die Jugendanwaltschaften zu entrichten.
+##### § 37.[^art_37-1] <a id="art-37"></a>
 
-[^art_37-1]: LS 321.
+Die Jugendanwaltschaften entrichten Entschädigungen und Genugtuungen, die sie der beschuldigten Person gestützt auf Art. 429 StPO[^art_37-2] zusprechen.
+
+[^art_37-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_37-2]: SR 312.0.
 
 ### B. Vollzugskosten
 
 #### Strafvollzugskosten
 
-##### § 38. <a id="art-38"></a>
+##### § 38.[^art_38-1] <a id="art-38"></a>
 
-Der Kanton trägt die Strafvollzugskosten, vorbehältlich des Beitrags von Verurteilten im Sinne von § 36 StJVG[^art_38-1]. Die Verurteilten oder die Eltern tragen alle anderen Kosten während des Strafvollzugs.
+<sup>1</sup> Der Kanton trägt die Strafvollzugskosten, vorbehältlich des Beitrags von Verurteilten im Sinne von Art. 45 Abs. 6 JStPO[^art_38-2] und § 36 StJVG[^art_38-3].
 
-[^art_38-1]: LS 331.
+<sup>2</sup> Die Verurteilten oder ihre Eltern tragen alle anderen Kosten während des Strafvollzugs.
+
+[^art_38-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_38-2]: SR 312.1.
+[^art_38-3]: LS 331.
 
 #### Massnahmevollzugskosten
 
-##### § 39. <a id="art-39"></a>
+##### § 39.[^art_39-1] <a id="art-39"></a>
 
-<sup>1</sup> Als Massnahmevollzugskosten gelten alle Aufwendungen, die beim Vollzug von Schutzmassnahmen sowie ihrer vorsorglichen Anordnung anfallen, namentlich
+<sup>1</sup> Als Massnahmevollzugskosten gelten die Aufwendungen, die beim Vollzug von Schutzmassnahmen sowie bei ihrer vorsorglichen Anordnung und der Beobachtung anfallen, namentlich
 
 a. das Kostgeld in Erziehungs-, Behandlungs- und Beobachtungseinrichtungen, in Kliniken, Haftanstalten und bei Privatpersonen,
 
-b. die Ausbildungskosten,
+b. die Kosten der Erst- oder Grundausbildung,
 
 c. die Kosten notwendiger erzieherischer und therapeutischer Begleitung, Betreuung und Behandlung,
 
-d. die Kosten ärztlicher und dringender zahnärztlicher Behandlung.
+d. die Kosten dringender ärztlicher und zahnärztlicher Behandlung, soweit dafür nicht die Krankenkasse, die Unfallversicherung, die Jugendlichen oder ihre Eltern aufzukommen haben.
 
-<sup>2</sup> Der Kanton trägt die Massnahmevollzugskosten, vorbehältlich der Ersatzleistungen von Verurteilten und ihrer Eltern im Sinne von § 37 StJVG[^art_39-1]. Die Verurteilten oder die Eltern tragen alle anderen Kosten während des Massnahmevollzugs.
+<sup>2</sup> Der Kanton trägt die Massnahmevollzugskosten, vorbehältlich der Beiträge der Jugendlichen und ihrer Eltern im Sinne von Art. 45 Abs. 5 und 6 JStPO[^art_39-2] und § 37 StJVG[^art_39-3] sowie weiterer Kostenträger gemäss § 37 StJVG[^art_39-4].
 
-[^art_39-1]: LS 331.
+<sup>3</sup> Die Kosten einer Sonderschulung trägt die Schulgemeinde gemäss Volksschulgesetzgebung.
+
+<sup>4</sup> Die Jugendlichen oder ihre Eltern tragen alle anderen Kosten während des Massnahmevollzugs.
+
+[^art_39-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_39-2]: SR 312.1.
+[^art_39-3]: LS 331.
+[^art_39-4]: LS 331.
 
 ### C. Gemeinsame Bestimmungen
 
 #### Abklärung der finanziellen Verhältnisse
 
-##### § 40. <a id="art-40"></a>
+##### § 40.[^art_40-1] <a id="art-40"></a>
 
-<sup>1</sup> Die Jugendanwaltschaft klärt die finanziellen Verhältnisse der Angeschuldigten oder Verurteilten und ihrer Eltern ab, soweit sie massgebend sind für
+<sup>1</sup> Die Jugendanwaltschaft klärt die finanziellen Verhältnisse der Jugendlichen und ihrer Eltern ab, soweit sie massgebend sind für
 
-a. die Bemessung, die Auflage und den Bezug der Verfahrenskosten nach § 388 StPO[^art_40-1],
+a. die Bemessung, die Auflage und den Bezug der Verfahrenskosten nach Art. 44 JStPO[^art_40-2],
 
 b. die Bemessung der Busse oder der Geldstrafe,
 
 c. den Beitrag an die Strafvollzugskosten,
 
-d. den Antrag auf Ersatzleistungen an die Massnahmevollzugskosten.
+d. die Bemessung, die Auflage und den Bezug des Beitrags an die Massnahmevollzugskosten.
 
-<sup>2</sup> Ferner klärt die Jugendanwaltschaft bei Anordnungen nach § 380 StPO[^art_40-2] und beim Vollzug von Schutzmassnahmen ab, ob Versicherungsleistungen, Schulbeiträge, Stipendien und weitere Beiträge, auf welche die Verurteilten einen Rechtsanspruch haben, zur Kostendeckung verwendet werden können.
+<sup>2</sup> Die Jugendanwaltschaft klärt ferner bei Anordnungen nach Art. 29 JStPO[^art_40-3] und beim Vollzug von Schutzmassnahmen ab, ob weitere Kostenträger gemäss § 37 StJVG[^art_40-4] zur Kostendeckung herangezogen werden können.
 
-[^art_40-1]: LS 321.
-[^art_40-2]: LS 321.
+<sup>3</sup> Die Jugendanwaltschaft beantragt der Schulgemeinde die Übernahme der Kosten einer Sonderschulung.
 
-#### Ersatzleistungen und Beiträge
+[^art_40-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^art_40-2]: SR 312.1.
+[^art_40-3]: SR 312.1.
+[^art_40-4]: LS 331.
 
-##### § 41. <a id="art-41"></a>
+#### Beiträge an die Vollzugskosten
 
-<sup>1</sup> Die Jugendstaatsanwaltschaft erlässt Richtlinien über die Bemessung, die Auflage und den Bezug von Ersatzleistungen der Verurteilten und ihrer Eltern an die Kosten des Massnahmevollzugs sowie der vorsorglichen Anordnung von Schutzmassnahmen. Diese Richtlinien bedürfen der Genehmigung der Direktion.
+##### § 41.[^art_41-1] <a id="art-41"></a>
 
-<sup>2</sup> Die Jugendstaatsanwaltschaft verpflichtet die Verurteilten und ihre Eltern auf Antrag der Jugendanwaltschaft ganz oder teilweise zu angemessenen Ersatzleistungen an die Massnahmevollzugskosten und entscheidet über den Beitrag von Verurteilten an die Strafvollzugskosten.
+<sup>1</sup> Die Oberjugendanwaltschaft erlässt Richtlinien über die Bemessung, die Auflage und den Bezug der Beiträge der Verurteilten und ihrer Eltern an die Kosten des Massnahmevollzugs sowie der vorsorglichen Anordnung von Schutzmassnahmen und der Beobachtung. Diese Richtlinien bedürfen der Genehmigung der Direktion.
 
-#### Prüfung der Rechnungen
+<sup>2</sup> Die Oberjugendanwaltschaft verpflichtet die Verurteilten und ihre Eltern auf Antrag der Jugendanwaltschaft zu angemessenen Beiträgen an die Massnahmevollzugskosten und entscheidet über den Beitrag der Verurteilten an die Strafvollzugskosten.
 
-##### § 42. <a id="art-42"></a>
+[^art_41-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
-Die Kostenrechnungen für Haft, Freiheitsentzug und persönliche Leistung sowie die Massnahmevollzugsrechnungen werden von den Jugendanwaltschaften geprüft und durch die Jugendstaatsanwaltschaft zur Zahlung angewiesen.
+##### § 42.[^art_42-1] <a id="art-42"></a>
 
-## 6. Abschnitt: Inkrafttreten; Aufhebung bisherigen Rechts
+[^art_42-1]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+
+## 7. Abschnitt: Inkrafttreten; Aufhebung bisherigen Rechts[^7_abschnitt_inkrafttreten_aufhebung_bish-1]
+
+[^7_abschnitt_inkrafttreten_aufhebung_bish-1]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 780; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 
 ### § 43. <a id="art-43"></a>
 
