@@ -4,7 +4,7 @@ nr: "101"
 title: "Verfassung des Kantons Thurgau"
 short: "KV"
 link: "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/101"
-version_date: "2009-06-01"
+version_date: "2011-01-01"
 type: "Verfassung"
 adopted: "1987-03-16"
 in_force_since: "2004-06-01"
@@ -13,7 +13,9 @@ source_format: "pdf"
 
 # Verfassung des Kantons Thurgau
 
-vom 16. März 1987<sup>1)</sup>
+vom 16. März 1987[^preamble-1]
+
+[^preamble-1]: Fassung gemäss G vom 7. März 1991; gewährleistet durch BB am 26. November 1992, in Kraft gesetzt auf den 1. August 1991. 
 
 ## I. Stellung des Kantons
 
@@ -53,7 +55,7 @@ Rückwirkende Erlasse dürfen den Einzelnen nicht zusätzlich belasten.
 
 1\) Vom Volk angenommen am 4. Dezember 1988; gewährleistet durch BB vom 4. Dezember 1989, in Kraft gesetzt auf den 1. Januar 1990.
 
-2/2009 1
+1
 
 ## B. Grundrechte
 
@@ -69,13 +71,19 @@ Der Staat achtet und schützt Würde und Freiheit des Einzelnen.
 
 Die Freiheitsrechte sind gewährleistet, insbesondere:
 
-- 1. die persönliche Freiheit; 2 die Freiheit und der Schutz des Privat- und Geheimbereiches;
-- 3. die Glaubens- und Gewissensfreiheit;
-- 4. die Informations-, Meinungs- und Pressefreiheit;
-- 5. die Vereinigungs- und Versammlungsfreiheit;
-- 6. die Freiheit der wissenschaftlichen Lehre und Forschung sowie der künstlerischen Betätigung;
-- 7. die Freiheit der Berufswahl und der wirtschaftlichen Betätigung;
-- 8. die Niederlassungsfreiheit.
+<sup>1.</sup> die persönliche Freiheit; 2 die Freiheit und der Schutz des Privat- und Geheimbereiches;
+
+<sup>3.</sup> die Glaubens- und Gewissensfreiheit;
+
+<sup>4.</sup> die Informations-, Meinungs- und Pressefreiheit;
+
+<sup>5.</sup> die Vereinigungs- und Versammlungsfreiheit;
+
+<sup>6.</sup> die Freiheit der wissenschaftlichen Lehre und Forschung sowie der künstlerischen Betätigung;
+
+<sup>7.</sup> die Freiheit der Berufswahl und der wirtschaftlichen Betätigung;
+
+<sup>8.</sup> die Niederlassungsfreiheit.
 
 ### Eigentumsgarantie
 
@@ -93,15 +101,9 @@ Die Freiheitsrechte sind gewährleistet, insbesondere:
 
 <sup>2</sup> Die Grundrechte von Personen, die in einem besonderen Abhängigkeitsverhältnis zum Staat stehen, dürfen nur soweit zusätzlich eingeschränkt werden, als es der besondere Zweck des Abhängigkeitsverhältnisses erfordert.
 
-### Drittwirkung
-
-### 2/2009
-
 #### § 9 <a id="art-9"></a>
 
 Die Grundrechte gelten sinngemäss auch unter Privaten.
-
-2
 
 ## C. Kontrolle staatlicher Macht
 
@@ -151,7 +153,7 @@ Im Verhältnis zu Privaten sowie bei der Verwendung personenbezogener Daten sind
 
 Der Staat haftet nach dem Gesetz für den Schaden, der durch seine Organe verursacht wird.
 
-2/2009 3
+3
 
 ## III. Volk und Staatsgewalt
 
@@ -165,9 +167,11 @@ Alle Staatsgewalt geht vom Volk aus.
 
 #### § 18 <a id="art-18"></a>
 
-<sup>1</sup> Jeder im Kanton wohnhafte Schweizer Bürger ist stimm- und wahlberechtigt, wenn er mindestens 18 Jahre alt ist und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt ist<sup>1)</sup>. Das Gesetz regelt die Ausübung des Stimm- und Wahlrechtes.
+<sup>1</sup> Jeder im Kanton wohnhafte Schweizer Bürger ist stimm- und wahlberechtigt, wenn er mindestens 18 Jahre alt ist und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt ist[^art_18-1]. Das Gesetz regelt die Ausübung des Stimm- und Wahlrechtes.
 
 <sup>2</sup> Jeder Stimm- und Wahlberechtigte ist in die Behörden wählbar. Das Gesetz kann fachliche Voraussetzungen für die Wählbarkeit vorsehen.
+
+[^art_18-1]: Fassung gemäss G vom 7. März 1991; gewährleistet durch BB am 26. November 1992, in Kraft gesetzt auf den 1. August 1991. 
 
 ### Mitwirkung von Ausländern
 
@@ -177,32 +181,35 @@ Ausländer können nach dem Gesetz in Gemeindeangelegenheiten beratend mitwirken
 
 ### Volkswahlen
 
-### 2/2009
-
 #### § 20 <a id="art-20"></a>
 
 <sup>1</sup> Das Volk wählt:
 
-- 1. die Mitglieder des Grossen Rates;
-- 2. die Mitglieder des Regierungsrates;
-- 3. die Ständeräte;
-- 4. die Präsidenten, Mitglieder und Ersatzmitglieder der Bezirksgerichte;
-- 5. die Bezirksstatthalter und Vizestatthalter;
-- 6. die Friedensrichter, Grundbuchverwalter und Notare.
+<sup>1.</sup> die Mitglieder des Grossen Rates;
+
+<sup>2.</sup> die Mitglieder des Regierungsrates;
+
+<sup>3.</sup> die Ständeräte;
+
+<sup>4.</sup> die Präsidenten, Mitglieder und Ersatzmitglieder der Bezirksgerichte;
+
+<sup>5.[^art_20-1]</sup> ...
+
+<sup>6.</sup> die Friedensrichter, Grundbuchverwalter und Notare.
 
 <sup>2</sup> Das Gesetz kann weitere Wahlen durch das Volk vorsehen.
 
 <sup>3</sup> Wahlkreis ist:
 
-- 1. der Bezirk für die Mitglieder des Grossen Rates;
-- 2. der Kanton für die Mitglieder des Regierungsrates und des Ständerates;
-- 3. das Amtsgebiet in den übrigen Fällen.
+<sup>1.</sup> der Bezirk für die Mitglieder des Grossen Rates;
+
+<sup>2.</sup> der Kanton für die Mitglieder des Regierungsrates und des Ständerates;
+
+<sup>3.</sup> das Amtsgebiet in den übrigen Fällen.
 
 <sup>4</sup> Der Grosse Rat wird nach dem Verhältnisverfahren gewählt. Bei allen anderen Wahlen gilt das Mehrheitsverfahren.
 
-- 1) Fassung gemäss G vom 7. März 1991; gewährleistet durch BB am 26. November 1992, in Kraft gesetzt auf den 1. August 1991.
-
-4
+[^art_20-1]: Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011. 
 
 ### Mehrheitsprinzip
 
@@ -244,7 +251,7 @@ Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate
 
 <sup>3</sup> Entscheidet sich das Volk für die Abberufung, finden innert drei Monaten Neuwahlen statt.
 
-2/2009 5
+5
 
 ### Volksinitiative
 
@@ -274,13 +281,9 @@ Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate
 
 ### Vorschlagsrecht an den Bund
 
-### 2/2009
-
 #### § 28 <a id="art-28"></a>
 
 Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die Bundesversammlung ausgeübt werden.
-
-6
 
 ## IV. Behörden
 
@@ -290,7 +293,7 @@ Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die Bundesversammlun
 
 #### § 29 <a id="art-29"></a>
 
-<sup>1</sup> Niemand darf seiner unmittelbaren Aufsichtsbehörde angehören. 1)<sup>2</sup> Die Mitglieder des Regierungsrates, der Staatsschreiber, die Mitglieder und Ersatzmitglieder des Obergerichtes, des Verwaltungsgerichtes, der Anklagekammer und der Rekurskommissionen sowie die nicht vom Volk gewählten Mitarbeiter der Bezirksgerichte und der Gerichte und Verwaltungen des Kantons und seiner öffentlich-rechtlichen Anstalten dürfen nicht dem Grossen Rat angehören.
+<sup>1</sup> Niemand darf seiner unmittelbaren Aufsichtsbehörde angehören. 1)<sup>2</sup> Die Mitglieder des Regierungsrates, der Staatsschreiber, die Mitglieder und Ersatzmitglieder des Obergerichtes, des Verwaltungsgerichtes, des Zwangsmassnahmengerichtes und der Rekurskommissionen sowie die nicht vom Volk gewählten Mitarbeiter der Bezirksgerichte und der Gerichte und Verwaltungen des Kantons und seiner öffentlich-rechtlichen Anstalten dürfen nicht dem Grossen Rat angehören.
 
 <sup>3</sup> Mitglieder und Ersatzmitglieder eines Gerichtes oder einer Gemeindebehörde dürfen nicht dem Regierungsrat angehören.
 
@@ -298,7 +301,7 @@ Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die Bundesversammlun
 
 ### Verwandtenausschluss
 
-#### § 30<sup>2)</sup> <a id="art-30"></a>
+#### § 30[^art_30-1] <a id="art-30"></a>
 
 <sup>1</sup> Der gleichen Behörde dürfen nicht gleichzeitig angehören:
 
@@ -314,21 +317,25 @@ Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die Bundesversammlun
 
 <sup>4</sup> Weitere Ausnahmen vom Verwandtenausschluss regelt das Gesetz.
 
+[^art_30-1]: Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am 27. September 2000, in Kraft gesetzt auf den 1. November 2000. 
+
 ### Ausstand
 
 #### § 31 <a id="art-31"></a>
 
 Mitglieder einer Behörde haben den Ausstand zu wahren, wenn sie in einer Angelegenheit ein unmittelbares oder ein erhebliches mittelbares Interesse haben.
 
-1\) Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am 27. September 2000, in Kraft gesetzt auf den 1. November 2000. 2) Fassung gemäss G vom 13. August 2008, in Kraft gesetzt auf den 1. Juni 2009.
+1\) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011. 2) Fassung gemäss G vom 13. August 2008, gewährleistet durch BB am 18. Januar 2010, in Kraft gesetzt auf den 1. Juni 2009.
 
-2/2009 7
+7
 
 ### Amtsdauer
 
-#### § 32<sup>1)</sup> <a id="art-32"></a>
+#### § 32[^art_32-1] <a id="art-32"></a>
 
 Die Amtsdauer der Personen und Behördenmitglieder, die vom Volk oder vom Grossen Rat gewählt werden oder für die das Gesetz die Wahl auf Amtsdauer vorsieht, beträgt vier Jahre.
+
+[^art_32-1]: Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004. 
 
 ### Hauptort, Tagungsort, Sitz
 
@@ -362,8 +369,6 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 ### Rechtssetzung
 
-### 2/2009
-
 #### § 36 <a id="art-36"></a>
 
 <sup>1</sup> Der Grosse Rat erlässt in Form des Gesetzes alle grundlegenden und wichtigen Rechtssätze, namentlich über Rechte und Pflichten des Einzelnen, über die Organisation des Kantons, dessen Anstalten und Körperschaften sowie über das Verfahren vor den Behörden. Gesetze sind zweimal zu beraten.
@@ -371,10 +376,6 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 <sup>2</sup> Er beschliesst über Staatsverträge und Konkordate, soweit nicht der Regierungsrat zuständig ist. Staatsverträge und Konkordate sind in ihrer Wirkung Gesetzen gleichgestellt.
 
 <sup>3</sup> Er kann Verordnungen erlassen, soweit ihn die Verfassung dazu ermächtigt.
-
-- 1) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
-
-8
 
 ### Aufsicht
 
@@ -390,7 +391,7 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 <sup>1</sup> Der Grosse Rat wählt für die Dauer eines Jahres den Präsidenten und den Vizepräsidenten des Regierungsrates. Der Präsident ist für das folgende Jahr nicht wiederwählbar.
 
-1)<sup>2</sup> Er wählt den Staatsschreiber, die Präsidenten, die Mitglieder und die Ersatzmitglieder der kantonalen Gerichte und der Anklagekammer sowie die Jugendanwälte.
+1)<sup>2</sup> Er wählt den Staatsschreiber, die Präsidenten, die Mitglieder und die Ersatzmitglieder der kantonalen Gerichte sowie den Generalstaatsanwalt.
 
 ### Finanzbefugnisse
 
@@ -420,9 +421,9 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 <sup>7</sup> Das Gesetz kann ihm weitere Befugnisse übertragen.
 
-1\) Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am 27. September 2000, in Kraft gesetzt auf den 1. November 2000.
+1\) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011.
 
-2/2009 9
+9
 
 ## C. Regierungsrat
 
@@ -468,13 +469,9 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 ### Finanzbefugnisse
 
-### 2/2009
-
 #### § 45 <a id="art-45"></a>
 
 <sup>1</sup> Der Regierungsrat unterbreitet den Voranschlag und führt die Staatsrechnung. Er verwaltet die Staatsfinanzen.
-
-10
 
 <sup>2</sup> Er beschliesst über die Aufnahme von Krediten oder Darlehen und über Erwerb oder Veräusserung von dinglichen Rechten an Grundstücken bis zu 500 000 Franken.
 
@@ -512,13 +509,15 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 ### Personal
 
-#### § 49<sup>1)</sup> <a id="art-49"></a>
+#### § 49[^art_49-1] <a id="art-49"></a>
 
 Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der Lehrkräfte, soweit die Verfassung nichts anderes vorsieht.
 
 1\) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
 
-2/2009 11
+11
+
+[^art_49-1]: Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004. 
 
 ### Kommissionen
 
@@ -528,7 +527,7 @@ Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der Lehrk
 
 <sup>2</sup> Diese Kommissionen haben keine Entscheidungsbefugnisse.
 
-- 1)<sup>3</sup> Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt werden.
+1)<sup>3</sup> Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt werden.
 
 ## D. Richterliche Behörden
 
@@ -538,7 +537,7 @@ Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der Lehrk
 
 <sup>1</sup> Die richterlichen Behörden sind nur an das Recht gebunden und in ihrem Urteil unabhängig.
 
-- 1)<sup>2</sup> Das Gesetz regelt Organisation und Verfahren. Es legt die Wahl-, Anstellungs- und Rechtssetzungsbefugnisse der Gerichte fest.
+1)<sup>2</sup> Das Gesetz regelt Organisation und Verfahren. Es legt die Wahl-, Anstellungs- und Rechtssetzungsbefugnisse der Gerichte fest.
 
 ### Zivilrechtspflege
 
@@ -546,38 +545,42 @@ Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der Lehrk
 
 <sup>1</sup> Die Zivilrechtspflege üben aus:
 
-- 1.<sup>2)</sup> das Obergericht;
-- 2. die Bezirksgerichte, die Bezirksgerichtlichen Kommissionen und die Bezirksgerichtspräsidenten;
-- 3. die Friedensrichter.
+<sup>1.[^art_52-1]</sup> das Obergericht;
 
-<sup>2</sup> Das Gesetz kann besondere Gerichte vorsehen und die Schiedsgerichtsbarkeit anerkennen.
+<sup>2.[^art_52-2]</sup> die Bezirksgerichte;
+
+<sup>3.</sup> die Friedensrichter.
+
+3)<sup>2</sup> Das Gesetz kann besondere Gerichte vorsehen.
+
+[^art_52-1]: Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am 27. September 2000, in Kraft gesetzt auf den 1. November 2000. 
+[^art_52-2]: Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011. 
 
 ### Strafrechtspflege
 
-### 2/2009
+#### § 53[^art_53-1] <a id="art-53"></a>
 
-#### § 53 <a id="art-53"></a>
+<sup>1</sup> Gerichtliche Befugnisse im Strafverfahren haben:
 
-- 3)<sup>1</sup> Die Strafgerichtsbarkeit üben aus:
-- 1.<sup>2)</sup> das Obergericht;
-- 2. die Bezirksgerichte und die Bezirksgerichtlichen Kommissionen;
-- 3. die Jugendanwaltschaft;
-- 4. die Bezirksämter.
-- 1) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
-- 2) Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am 27. September 2000, in Kraft gesetzt auf den 1. November 2000.
-- 3) Fassung gemäss G vom 5. November 1991; gewährleistet durch BB am 22. Dezember 1992, in Kraft gesetzt auf den 1. September 1994.
+<sup>1.</sup> das Obergericht;
 
-12
+<sup>2.</sup> die Bezirksgerichte;
+
+<sup>3.</sup> das Zwangsmassnahmengericht;
+
+<sup>4.</sup> die Generalstaatsanwaltschaft und die Staatsanwaltschaften;
+
+<sup>5.</sup> die Jugendanwaltschaft.
 
 <sup>2</sup> Die Strafverfolgung üben aus:
 
-<sup>1.</sup> die Anklagekammer;
+<sup>1.</sup> die Polizei;
 
-<sup>2.</sup> die Staatsanwaltschaft;
+<sup>2.</sup> die Generalstaatsanwaltschaft und die Staatsanwaltschaften;
 
-<sup>3.</sup> die Jugendanwaltschaft;
+<sup>3.</sup> die Jugendanwaltschaft.
 
-<sup>4.</sup> die Untersuchungsrichter.
+[^art_53-1]: Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011. 
 
 ### Verwaltungsrechtspflege
 
@@ -591,19 +594,21 @@ Das Verwaltungsgericht übt letztinstanzlich die Verwaltungsrechtspflege aus, so
 
 <sup>1</sup> Das Obergericht übt die Aufsicht über die Zivilrechtspflege und die Strafgerichtsbarkeit aus, das Verwaltungsgericht diejenige über die Verwaltungsrechtspflege ausserhalb der Verwaltung.
 
-<sup>2</sup> Die Anklagekammer übt die Aufsicht über die Strafverfolgung aus.
+1)<sup>2</sup>  ...
 
 ## V. Kantonsgebiet
 
-## A. Bezirke und Kreise
+## A. Bezirke[^a_bezirke_1-1]
+
+[^a_bezirke_1-1]: Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004. 
 
 ### Einteilung des Kantons
 
-#### § 56 <a id="art-56"></a>
+#### § 56[^art_56-1] <a id="art-56"></a>
 
-<sup>1</sup> Das Kantonsgebiet ist in acht Bezirke eingeteilt. Das Gesetz bestimmt deren Umfang und die Aufgaben der Behörden.
+Das Kantonsgebiet ist in fünf Bezirke eingeteilt. Das Gesetz bestimmt deren Umfang und die Aufgaben der Behörden.
 
-<sup>2</sup> Das Gesetz sieht für bestimmte Aufgaben die Einteilung in Kreise vor.
+[^art_56-1]: Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004. 
 
 ## B. Gemeinden
 
@@ -615,7 +620,9 @@ Das Verwaltungsgericht übt letztinstanzlich die Verwaltungsrechtspflege aus, so
 
 <sup>2</sup> Die politischen Gemeinden erfüllen die örtlichen Aufgaben, soweit nicht das Gesetz die Zuständigkeit anderen Gemeinwesen überträgt. Sie sind Träger des Bürgerrechtes.
 
-2/2009 13
+1\) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011.
+
+13
 
 <sup>3</sup> Die Schulgemeinden erfüllen die Aufgaben des Schul- und Bildungswesens. Das Gesetz regelt Stellung, Organisation und Einzugsgebiet.
 
@@ -641,7 +648,7 @@ Das Verwaltungsgericht übt letztinstanzlich die Verwaltungsrechtspflege aus, so
 
 <sup>2</sup> Die Gemeindeordnung unterliegt der Volksabstimmung und bedarf der Genehmigung durch den Regierungsrat.
 
-- 1)<sup>3</sup> Die Gemeinden wählen ihre Behörden, regeln das Dienstverhältnis ihres Personals, führen ihren Finanzhaushalt und erfüllen die Aufgaben im eigenen Bereich selbständig.
+1)<sup>3</sup> Die Gemeinden wählen ihre Behörden, regeln das Dienstverhältnis ihres Personals, führen ihren Finanzhaushalt und erfüllen die Aufgaben im eigenen Bereich selbständig.
 
 ### Zusammenarbeit
 
@@ -651,8 +658,6 @@ Der Kanton fördert die Zusammenarbeit der Gemeinden.
 
 ### Zweckverbände
 
-### 2/2009
-
 #### § 61 <a id="art-61"></a>
 
 <sup>1</sup> Gemeinden und andere Körperschaften des öffentlichen Rechtes können zur Erfüllung bestimmter Aufgaben Zweckverbände bilden.
@@ -660,10 +665,6 @@ Der Kanton fördert die Zusammenarbeit der Gemeinden.
 <sup>2</sup> Aus triftigen Gründen kann der Grosse Rat Gemeinden verpflichten, Zweckverbände zu bilden oder solchen beizutreten.
 
 <sup>3</sup> Das Gesetz bestimmt den notwendigen Inhalt der Verbandssatzungen. Es gewährleistet den Stimmberechtigten ausreichende Mitwirkungsrechte. Die Verbandssatzungen bedürfen der Genehmigung durch den Regierungsrat.
-
-- 1) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
-
-14
 
 ## VI. Staatsaufgaben
 
@@ -707,7 +708,7 @@ Kanton und Gemeinden fördern die soziale Sicherheit. Sie können Vorsorge-, Fü
 
 Kanton und Gemeinden können innerhalb und ausserhalb des Kantons humanitäre Hilfe leisten.
 
-2/2009 15
+15
 
 #### Arbeit, sozialer Friede
 
@@ -749,30 +750,31 @@ Kanton und Gemeinden führen oder fördern Einrichtungen zur Pflege von Kranken,
 
 #### Schulen
 
-#### 2/2009
-
 ##### § 71 <a id="art-71"></a>
 
 <sup>1</sup> Kanton und Schulgemeinden führen:
 
-- 1. Kindergärten;
-- 2. Volksschulen;
-- 3. Berufsschulen;
-- 4. Mittelschulen.
+<sup>1.</sup> Kindergärten;
+
+<sup>2.</sup> Volksschulen;
+
+<sup>3.</sup> Berufsschulen;
+
+<sup>4.</sup> Mittelschulen.
 
 <sup>2</sup> Der Besuch öffentlicher Schulen ist für Kantonseinwohner unentgeltlich.
 
 <sup>3</sup> Der Kanton kann Privatschulen oder Erziehungsheime unterstützen. Grundsatz und Bestand der öffentlichen Schule müssen gewahrt bleiben.
 
-16
-
 #### Hochschulen, Fachschulen
 
-##### § 72<sup>1)</sup> <a id="art-72"></a>
+##### § 72[^art_72-1] <a id="art-72"></a>
 
 <sup>1</sup> Der Kanton sorgt für den Zugang zu Universitäten, Fachhochschulen, weiteren Hochschulen, höheren Fachschulen und Fachschulen.
 
 <sup>2</sup> Er kann solche Schulen führen oder unterstützen.
+
+[^art_72-1]: Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011. 
 
 #### Stipendien
 
@@ -816,7 +818,7 @@ Kanton und Gemeinden fördern die Erwachsenenbildung.
 
 1\) Fassung gemäss G vom 10. Februar 1999, gewährleistet durch BB am 28. Juni 2000, in Kraft gesetzt auf den 1. Oktober 2001.
 
-2/2009 17
+17
 
 #### Öffentliche Sachen, Wasserbau, Strassen
 
@@ -858,15 +860,11 @@ Kanton und Gemeinden regeln Gebrauch und Nutzung der öffentlichen Sachen, Unter
 
 <sup>2</sup> Sie können Versorgungs- oder Kraftwerke führen.
 
-#### Kantonalbank, Gebäudeversicherung
-
-#### 2/2009
+#### Kantonalbank, Gebäude-
 
 ##### § 83 <a id="art-83"></a>
 
 Der Kanton unterhält eine Kantonalbank und eine Anstalt zur obligatorischen Versicherung der Gebäude.
-
-18
 
 ### 6. Regalien
 
@@ -928,7 +926,7 @@ Kanton und Gemeinden können für Leistungen, die sie unmittelbar dem Einzelnen 
 
 <sup>2</sup> Für Voranschlag und Rechnung gilt der Grundsatz der Öffentlichkeit.
 
-2/2009 19
+19
 
 ### Finanzausgleich
 
@@ -966,15 +964,11 @@ Die evangelisch-reformierte und die römisch-katholische Religionsgemeinschaft s
 
 ### Teilrevision, Totalrevision
 
-### 2/2009
-
 #### § 94 <a id="art-94"></a>
 
 <sup>1</sup> Die Verfassung kann jederzeit in Teilen oder als Ganzes revidiert werden.
 
 <sup>2</sup> Eine Teilrevision kann eine einzelne Bestimmung oder mehrere zusammenhängende Bestimmungen betreffen.
-
-20
 
 ### Verfahren
 
@@ -1012,20 +1006,23 @@ Die bei Inkrafttreten dieser Verfassung vom Grossen Rat verabschiedeten Vorlagen
 
 <sup>3</sup> Die Neuordnungen gemäss den Absätzen 1 und 2 haben innert 15 Jahren nach Inkrafttreten dieser Verfassung zu erfolgen.
 
-#### § 99<sup>1)</sup> <a id="art-99"></a>
+21
 
-1\) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
+### Ende der laufenden Amtsdauern
 
-2/2009 21
+#### § 99[^art_99-1] <a id="art-99"></a>
+
+Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsdauern der Friedensrichter, der Betreibungsbeamten, der Bezirksstatthalter, der Vizestatthalter, der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitglieder und Ersatzmitglieder der Bezirksgerichte, der Anklagekammer und des Obergerichtes enden mit dem Inkrafttreten der Schweizerischen Zivilprozessordnung[^art_99-2], der Schweizerischen Strafprozessordnung[^art_99-3] und der Schweizerischen Jugendstrafprozessordnung[^art_99-4].
+
+[^art_99-1]: Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011. 
+[^art_99-2]: SR 272
+[^art_99-3]: SR 312.0
+[^art_99-4]: SR 312.1
 
 ### Inkrafttreten
-
-### 2/2009
 
 #### § 100 <a id="art-100"></a>
 
 <sup>1</sup> Diese Verfassung ersetzt die Verfassung des eidgenössischen Standes Thurgau vom 28. Februar 1869.
 
 <sup>2</sup> Sie tritt nach Annahme durch das Volk und nach Gewährleistung durch die Eidgenössischen Räte auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
-
-22
