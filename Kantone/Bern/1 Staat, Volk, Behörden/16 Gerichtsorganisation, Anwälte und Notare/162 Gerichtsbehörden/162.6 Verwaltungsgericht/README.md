@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [162.622](162.622%20Aufsichtsreglement%20des%20Verwaltungsgerichts%20%28AufsR%20VG%29.md) | Aufsichtsreglement des Verwaltungsgerichts | AufsR VG | 2011-01-01 | 2011-01-01 |
 | [162.624](162.624%20Gesch%C3%A4ftsreglement%20der%20Steuerrekurskommission%20%28GeschR%20StRK%29.md) | Geschäftsreglement der Steuerrekurskommission | GeschR StRK | 2011-01-01 | 2011-01-01 |
 | [162.625](162.625%20Gesch%C3%A4ftsreglement%20der%20Rekurskommission%20f%C3%BCr%20Massnahmen%20gegen%C3%BCber%20Fahrzeugf%C3%BChrerinnen%E2%80%A6%20%28GeschR%20RKMF%29.md) | Geschäftsreglement der Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern | GeschR RKMF | 2011-01-01 | 2011-01-01 |
+| [162.626](162.626%20Gesch%C3%A4ftsreglement%20der%20Enteignungssch%C3%A4tzungskommission%20%28GeschR%20ESchK%29.md) | Geschäftsreglement der Enteignungsschätzungskommission | GeschR ESchK | 2011-01-01 | 2011-01-01 |
