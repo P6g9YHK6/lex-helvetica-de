@@ -4,24 +4,24 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 645 Gesetz über die Handänderungssteuer 
+## Nr. 645 Gesetz über die Handänderungssteuer 
 
-## vom 28. Juni 1983* (Stand 1. August 2008)
+## vom 28. Juni 1983* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 15. Oktober 1982[^vom_28_juni_1983_stand_1_august_2008-1]
+nach Einsicht in die Botschaft des Regierungsrates vom 15. Oktober 1982[^vom_28_juni_1983_stand_1_januar_2011-1]
 
 beschliesst:
 
-[^vom_28_juni_1983_stand_1_august_2008-1]: GR 1982 905
+[^vom_28_juni_1983_stand_1_januar_2011-1]: GR 1982 905
 
 ## I. Steuerhoheit, Steuerobjekt und Steuerpflicht
 
@@ -48,9 +48,9 @@ Steuerfreie Handänderungen Steuerfreie Handänderungen sind:
 
 <sup>4</sup> <sup>SRL Nr. 735</sup>
 
-<sup>5</sup> <sup>SRL Nr. 920</sup>
+<sup>5</sup> <sup>Aufgehoben durch das Kantonale Landwirtschaftsgesetz vom 12. September 1995 (SRL Nr. 902).</sup>
 
-<sup>6</sup> <sup>SRL Nr. 922</sup>
+<sup>6</sup> <sup>Aufgehoben durch das Kantonale Landwirtschaftsgesetz vom 12. September 1995 (SRL Nr. 902).</sup>
 
 <sup>7</sup> <sup>SRL Nr. 945</sup>
 
@@ -90,17 +90,17 @@ Steuermass Die Handänderungssteuer beträgt 1½ Prozent des Handänderungswerts
 
 4
 
-diese Werte nicht erreicht. Liegt das Grundstück, das eine landwirtschaftliche Ertragswertschatzung aufweist, in der Bauzone, ist die Steuer vom Verkehrswert zu ermitteln.[^art_7-1]
+stück, das eine landwirtschaftliche Ertragswertschatzung aufweist, in der Bauzone, ist die Steuer vom Verkehrswert zu ermitteln.[^art_7-1]
 
-<sup>3</sup> Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB , so ist die Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu
+<sup>3</sup> Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB , so ist die Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu be-
 
 <sup>14</sup>
 
-berechnen. Vorbehalten bleibt § 3 Ziffer 2.
+rechnen. Vorbehalten bleibt § 3 Ziffer 2.
 
 <sup>4</sup> Neben dem Erwerbspreis zu erbringende Sachleistungen sind zum Verkehrswert, wiederkehrende Leistungen zum Barwert anzurechnen.
 
-[^art_7-1]: Fassung gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125). 
+[^art_7-1]: Fassung gemäss Änderung des Steuergesetzes vom 9. März 2009, in Kraft seit dem 1. Januar 2011 (G 2009 321). 
 
 ### § 8 <a id="art-8"></a>
 
@@ -120,20 +120,19 @@ Sonderfälle Bei Handänderungen gemäss § 2 Ziffer 3b ist die Steuer vom verei
 
 ### 5
 
-### 18
-
-### 19 sinngemäss.
+### sinngemäss. 19
 
 #### § 10[^art_10-1] <a id="art-10"></a>
 
 <sup>3</sup> Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.[^art_10-2]
 
-<sup>4</sup> Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Handänderungssteuer zuständige Stelle der Gemeinde der Gemeinderat.
+<sup>4</sup> Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Handänderungssteuer zuständige Stelle der Gemeinde der Gemeinderat. [^art_10-3]
 
 <sup>5</sup> Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des Steuergesetzes
 
 [^art_10-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 [^art_10-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_10-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ### Melde- und Mitwirkungspflichten
 
