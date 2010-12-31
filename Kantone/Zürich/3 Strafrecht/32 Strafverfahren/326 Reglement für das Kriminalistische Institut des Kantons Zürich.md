@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "326"
 title: "Reglement für das Kriminalistische Institut des Kantons Zürich"
 link: "https://www.lexfind.ch/fe/de/tol/22142"
-version_date: "2008-10-01"
+version_date: "2011-01-01"
 type: "Reglement"
 in_force_since: "2006-05-01"
 source_format: "pdf"
@@ -84,28 +84,29 @@ Kommission. Er verfügt über die dem Institut bewilligten Kredite.
 
 - 9.    Zur Teilnahme an den Kursen des Institutes sind berechtigt:
 
-a.[^c_teilnahme_an_den_kursen-1] die zürcherischen Staats-, Jugend-, Oberstaats- und Jugendstaatsanwälte sowie die von der Direktion der Justiz und des Innern bezeichneten Funktionäre des Strafvollzuges, b.[^c_teilnahme_an_den_kursen-2] die von der Sicherheitsdirektion und den Polizeidepartementen der Städte Zürich und Winterthur bezeichneten Funktionäre ihrer Polizeikorps,
+a.[^c_teilnahme_an_den_kursen-1] die zürcherischen Staats-, Jugend-, Oberstaats- und Oberjugendanwälte[^c_teilnahme_an_den_kursen-2] sowie die von der Direktion der Justiz und des Innern bezeichneten Funktionäre des Strafvollzuges, b.[^c_teilnahme_an_den_kursen-3] die von der Sicherheitsdirektion und den Polizeidepartementen der Städte Zürich und Winterthur bezeichneten Funktionäre ihrer Polizeikorps,
 
 c. die zürcherischen Bezirks- und Oberrichter.
 
-- 10.    [^c_teilnahme_an_den_kursen-3] Überdies kann der Institutsleiter als Teilnehmer zulassen:
+- 10.    [^c_teilnahme_an_den_kursen-4] Überdies kann der Institutsleiter als Teilnehmer zulassen:
 
 a. Funktionäre der übrigen Gemeinden und anderer Kantone, welche im Sinne von Ziffer 9 lit. a–c tätig sind,
 
 b. Rechtsanwälte, Personen mit einem abgeschlossenen juristischen Studium und Studenten der Rechtswissenschaft, die sich über ein fachliches Interesse am Besuche der Kurse ausweisen.
 
-<sup>2</sup> . . .[^c_teilnahme_an_den_kursen-4]
+<sup>2</sup> . . .[^c_teilnahme_an_den_kursen-5]
 
 - 11.    Für den Besuch der Kurse und Referate können Gebühren
 
-erhoben werden, deren Höhe die Direktion der Justiz und des Innern[^c_teilnahme_an_den_kursen-5] festsetzt. Keine Gebühren bezahlen die zürcherischen kantonalen Amtsstellen für die von ihnen angemeldeten Funktionäre.
+erhoben werden, deren Höhe die Direktion der Justiz und des Innern[^c_teilnahme_an_den_kursen-6] festsetzt. Keine Gebühren bezahlen die zürcherischen kantonalen Amtsstellen für die von ihnen angemeldeten Funktionäre.
 
 - 12.    Das Reglement tritt mit seiner Veröffentlichung im Amtsblatt
 
 in Kraft. Der Regierungsrat bestimmt den Zeitpunkt der Betriebsaufnahme des Instituts.
 
 [^c_teilnahme_an_den_kursen-1]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 465). In Kraft seit 1. Januar 2005.
-[^c_teilnahme_an_den_kursen-2]: Fassung gemäss RRB vom 13. August 2008 (OS 63, 476; ABl 2008, 1419). In Kraft seit 1. Oktober 2008.
-[^c_teilnahme_an_den_kursen-3]: OS 41, 14 und GS II, 679. Vom Regierungsrat erlassen.
-[^c_teilnahme_an_den_kursen-4]: Aufgehoben durch RRB vom 13. August 2008 (OS 63, 476; ABl 2008, 1419). In Kraft seit 1. Oktober 2008.
-[^c_teilnahme_an_den_kursen-5]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 465). In Kraft seit 1. Januar 2005.
+[^c_teilnahme_an_den_kursen-2]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 788; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^c_teilnahme_an_den_kursen-3]: Fassung gemäss RRB vom 13. August 2008 (OS 63, 476; ABl 2008, 1419). In Kraft seit 1. Oktober 2008.
+[^c_teilnahme_an_den_kursen-4]: OS 41, 14 und GS II, 679. Vom Regierungsrat erlassen.
+[^c_teilnahme_an_den_kursen-5]: Aufgehoben durch RRB vom 13. August 2008 (OS 63, 476; ABl 2008, 1419). In Kraft seit 1. Oktober 2008.
+[^c_teilnahme_an_den_kursen-6]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 465). In Kraft seit 1. Januar 2005.
