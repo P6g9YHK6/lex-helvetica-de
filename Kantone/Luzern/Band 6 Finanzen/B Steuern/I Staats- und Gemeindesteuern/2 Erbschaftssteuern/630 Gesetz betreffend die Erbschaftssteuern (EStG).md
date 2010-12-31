@@ -4,26 +4,26 @@ nr: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 short: "EStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/630"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1908-05-27"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 630 Gesetz betreffend die Erbschaftssteuern 
+## Nr. 630 Gesetz betreffend die Erbschaftssteuern 
 
-## vom 27. Mai 1908* (Stand 1. Januar 2008)
+## vom 27. Mai 1908* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-in teilweiser Abänderung des Finanzgesetzes vom 9. März 1859[^vom_27_mai_1908_stand_1_januar_2008-1], des Armengesetzes vom 21. November 1889[^vom_27_mai_1908_stand_1_januar_2008-2] und der Erziehungsgesetze vom 26. September 1879 und 29. November 1898[^vom_27_mai_1908_stand_1_januar_2008-3] ,
+in teilweiser Abänderung des Finanzgesetzes vom 9. März 1859[^vom_27_mai_1908_stand_1_januar_2011-1], des Armengesetzes vom 21. November 1889[^vom_27_mai_1908_stand_1_januar_2011-2] und der Erziehungsgesetze vom 26. September 1879 und 29. November 1898[^vom_27_mai_1908_stand_1_januar_2011-3] ,
 
 beschliesst:
 
-[^vom_27_mai_1908_stand_1_januar_2008-1]: G III 231 und Z II 341
-[^vom_27_mai_1908_stand_1_januar_2008-2]: G VII 102
-[^vom_27_mai_1908_stand_1_januar_2008-3]: G VI 314. Änderung: G VIII 26.
+[^vom_27_mai_1908_stand_1_januar_2011-1]: G III 231 und Z II 341
+[^vom_27_mai_1908_stand_1_januar_2011-2]: G VII 102
+[^vom_27_mai_1908_stand_1_januar_2011-3]: G VI 314. Änderung: G VIII 26.
 
 ### § 1 <a id="art-1"></a>
 
@@ -110,13 +110,13 @@ Der Erbschaftssteuer unterliegen auch Fideikommisse, Familienstiftungen und ähn
 
 <sup>1</sup> Von der Entrichtung der Erbschaftssteuer sind befreit: a. Vermächtnisse und Schenkungen zu öffentlichen, gemeinnützigen, kirchlichen und Armenzwecken; b. Vermächtnisse, Schenkungen, Nutzniessungen und Leibrenten von Dienstherrschaften zugunsten ihrer Dienstboten und von Arbeitgebern zugunsten ihrer Arbeitnehmer, soweit sie den Kapitalwert von Fr. 2000.– nicht übersteigen. Der diese Summe übersteigende Betrag ist mit 6% erbschaftssteuerpflichtig; c. Vermächtnisse und Schenkungen an Unfall-, Kranken- und Pensionskassen; d. Erbteile, Vermächtnisse und Schenkungen, welche den Betrag von Fr. 1000.– nicht übersteigen, sofern der Bedachte nicht ein Vermögen von über Fr. 10 000.– oder einen Erwerb von über Fr. 4000.– versteuert, e. Erbteile, Vermächtnisse und Schenkungen an den Ehegatten sowie an den eingetragenen Partner<sup>9</sup> .
 
-<sup>2</sup> Vermächtnisse und Schenkungen seitens eines Vaters an sein uneheliches Kind, das ihm gegenüber kein gesetzliches Erbrecht besitzt, sowie Vermächtnisse und Schenkungen der Grosseltern an einen unehelichen Enkel, welcher ihnen gegenüber kein Erbrecht besitzt, unterliegen, soweit sie Fr. 1000.– übersteigen, einer Erbschaftssteuer von 2%.
+<sup>2</sup> ... <sup>10</sup>
 
 ### 5
 
 #### § 12 <a id="art-12"></a>
 
-<sup>1</sup> Die Erbschaftssteuern fallen zur einen Hälfte an die Einwohnergemeinde des letzten Wohnsitzes der Erblasserin oder des Erblassers und zur andern Hälfte an den Kanton.<sup>10</sup>
+<sup>1</sup> Die Erbschaftssteuern fallen zur einen Hälfte an die Einwohnergemeinde des letzten Wohnsitzes der Erblasserin oder des Erblassers und zur andern Hälfte an den Kanton.<sup>11</sup>
 
 <sup>2</sup> Es ist den Gemeinden freigestellt, von dem ihnen zufallenden Anteile einen Teil dem Schulfonds zuzuwenden.
 
@@ -126,7 +126,9 @@ Der Erbschaftssteuer unterliegen auch Fideikommisse, Familienstiftungen und ähn
 
 <sup>9</sup> <sup>Eingefügt durch Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem</sup> 1. Januar 2007 (G 2007 9).
 
-<sup>10</sup> <sup>Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008</sup> (G 2007 342).
+<sup>10</sup> <sup>Aufgehoben durch Änderung des Steuergesetzes vom 9. März 2009, in Kraft seit dem 1. Januar 2011</sup> (G 2009 321).
+
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008</sup> (G 2007 342).
 
 #### § 13[^art_13-1] <a id="art-13"></a>
 
@@ -159,38 +161,36 @@ Jede Umgehung der Erbschaftssteuerpflicht hat den doppelten Bezug des entfallene
 
 6
 
-<sup>3</sup> Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.<sup>15</sup>
+<sup>3</sup> Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.<sup>16</sup>
 
-<sup>4</sup> Erlässt sie einen Vorbescheid, ist dieser für die Veranlagungsbehörde verbindlich. <sup>16</sup>
+<sup>4</sup> Erlässt sie einen Vorbescheid, ist dieser für die Veranlagungsbehörde verbindlich. <sup>17</sup>
 
 #### § 17 <a id="art-17"></a>
 
-Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 1859<sup>17</sup>, § 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 1879<sup>18</sup> und § 99 des Erziehungsgesetzes vom 29. November 1898<sup>19</sup> sowie die einschlägigen Bestimmungen des § 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 1889<sup>20</sup>  aufgehoben.
+Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 1859<sup>18</sup>, § 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 1879<sup>19</sup> und § 99 des Erziehungsgesetzes vom 29. November 1898<sup>20</sup> sowie die einschlägigen Bestimmungen des § 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 1889<sup>21</sup>  aufgehoben.
 
 #### § 18 <a id="art-18"></a>
 
-<sup>1</sup> Dieses Gesetz ist urschriftlich ins Staatsarchiv niederzulegen und – vorbehältlich einer allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung<sup>21</sup>  und Vollziehung mitzuteilen.
+<sup>1</sup> Dieses Gesetz ist urschriftlich ins Staatsarchiv niederzulegen und – vorbehältlich einer allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung<sup>22</sup>  und Vollziehung mitzuteilen.
 
-<sup>2</sup> Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt. <sup>22</sup>
+<sup>2</sup> Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt. <sup>23</sup>
 
 Luzern, 27. Mai 1908
 
 Im Namen des Grossen Rates Der Präsident: Dr. Jost Grüter Die Sekretäre: C. Fischer, Frz. Jos. Lang
 
-<sup>14</sup> <sup>Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden</sup> die Absätze 2–4 eingefügt.
-
-<sup>15</sup> <sup>Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden</sup> die Absätze 2–4 eingefügt.
-
 <sup>16</sup> <sup>Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden</sup> die Absätze 2–4 eingefügt.
 
-<sup>17</sup> <sup>G III 231 und Z II 341</sup>
+<sup>17</sup> <sup>Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden</sup> die Absätze 2–4 eingefügt.
 
-<sup>18</sup> <sup>G VI 314</sup>
+<sup>18</sup> <sup>G III 231 und Z II 341</sup>
 
-<sup>19</sup> <sup>G VIII 26</sup>
+<sup>19</sup> <sup>G VI 314</sup>
 
-<sup>20</sup> <sup>G VII 102</sup>
+<sup>20</sup> <sup>G VIII 26</sup>
 
-<sup>21</sup> <sup>Dieses Gesetz wurde am 4. Juni 1908 im Kantonsblatt veröffentlicht (K 1908 557). Die Referendums-</sup> frist lief am 14. Juli 1908 unbenützt ab (K 1908 715).
+<sup>21</sup> <sup>G VII 102</sup>
 
-<sup>22</sup> <sup>Das Gesetz wurde auf den 1. Oktober 1908 in Kraft erklärt (K 1908 715).</sup>
+<sup>22</sup> <sup>Dieses Gesetz wurde am 4. Juni 1908 im Kantonsblatt veröffentlicht (K 1908 557). Die Referendums-</sup> frist lief am 14. Juli 1908 unbenützt ab (K 1908 715).
+
+<sup>23</sup> <sup>Das Gesetz wurde auf den 1. Oktober 1908 in Kraft erklärt (K 1908 715).</sup>
