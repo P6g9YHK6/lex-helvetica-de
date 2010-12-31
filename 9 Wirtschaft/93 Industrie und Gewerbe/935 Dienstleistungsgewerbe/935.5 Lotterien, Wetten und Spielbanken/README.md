@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [935.51](935.51%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten%20%28LG%29.md) | Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten | LG | 1924-07-01 | 2008-08-01 ([AS 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
+| [935.51](935.51%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten%20%28LG%29.md) | Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten | LG | 1924-07-01 | 2011-01-01 ([AS 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
 | [935.511](935.511%20Verordnung%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten%20%28LV%29.md) | Verordnung vom 27. Mai 1924 zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten (LV) | LV | 1924-07-01 | 2008-08-01 ([AS 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
 | [935.52](935.52%20Bundesgesetz%20%C3%BCber%20Gl%C3%BCcksspiele%20und%20Spielbanken%20%28Spielbankengesetz%2C%20SBG%29.md) | Bundesgesetz vom 18. Dezember 1998 über Glücksspiele und Spielbanken (Spielbankengesetz, SBG) | SBG | 2000-04-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [935.521](935.521%20Verordnung%20%C3%BCber%20Gl%C3%BCcksspiele%20und%20Spielbanken%20%28Spielbankenverordnung%2C%20VSBG%29.md) | Verordnung vom 24. September 2004 über Glücksspiele und Spielbanken (Spielbankenverordnung, VSBG) | VSBG | 2004-11-01 | 2010-01-01 ([AS 2009 5037](https://fedlex.data.admin.ch/eli/oc/2009/584)) |
