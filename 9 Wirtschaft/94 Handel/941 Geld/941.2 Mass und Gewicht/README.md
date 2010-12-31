@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [941.20](941.20%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Bundesgesetz vom 9. Juni 1977 über das Messwesen |  | 1978-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [941.201](941.201%20Verordnung%20des%20EJPD%20%C3%BCber%20L%C3%A4ngenmessmittel%20%28LMmV%29.md) | Verordnung des EJPD vom 19. März 2006 über Längenmessmittel (LMmV) | LMmV | 2006-10-30 | 2006-10-30 ([AS 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.210](941.210%20Messmittelverordnung%20%28MessMV%29.md) | Messmittelverordnung vom 15. Februar 2006 (MessMV) | MessMV | 2006-10-30 | 2011-01-01 ([AS 2010 4489](https://fedlex.data.admin.ch/eli/oc/2010/635)) |
+| [941.210.1](941.210.1%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20f%C3%BCr%20die%20Schallmessung.md) | Verordnung des EJPD vom 24. September 2010 über Messmittel für die Schallmessung |  | 2011-01-01 | 2011-01-01 ([AS 2010 4501](https://fedlex.data.admin.ch/eli/oc/2010/639)) |
 | [941.211](941.211%20Verordnung%20des%20EJPD%20%C3%BCber%20Raummasse.md) | Verordnung des EJPD vom 19. März 2006 über Raummasse |  | 2006-10-30 | 2006-10-30 ([AS 2006 1525](https://fedlex.data.admin.ch/eli/oc/2006/246)) |
 | [941.212](941.212%20Verordnung%20des%20EJPD%20%C3%BCber%20Messanlagen%20f%C3%BCr%20Fl%C3%BCssigkeiten%20ausser%20Wasser.md) | Verordnung des EJPD über Messanlagen für Flüssigkeiten ausser Wasser |  | 2006-10-30 | 2006-10-30 ([AS 2006 1533](https://fedlex.data.admin.ch/eli/oc/2006/247)) |
 | [941.213](941.213%20Verordnung%20des%20EJPD%20%C3%BCber%20nichtselbstt%C3%A4tige%20Waagen%20%28NSWV%29.md) | Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (NSWV) |  | 2004-05-01 | 2006-10-30 ([AS 2006 4189](https://fedlex.data.admin.ch/eli/oc/2006/625)) |
