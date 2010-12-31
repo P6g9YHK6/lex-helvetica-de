@@ -4,7 +4,7 @@ nr: "50"
 title: "Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden"
 short: "Behördengesetz, BehG"
 link: "https://srl.lu.ch/app/de/texts_of_law/50"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1970-11-17"
 in_force_since: "2003-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 50 Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) 
 
-## vom 17. November 1970* (Stand 1. Januar 2009)
+## vom 17. November 1970* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 13. Juli 1970[^vom_17_november_1970_stand_1_januar_2009-1],[^vom_17_november_1970_stand_1_januar_2009-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 13. Juli 1970[^vom_17_november_1970_stand_1_januar_2011-1],[^vom_17_november_1970_stand_1_januar_2011-2]
 
 beschliesst:
 
-[^vom_17_november_1970_stand_1_januar_2009-1]: GR 1970 326
-[^vom_17_november_1970_stand_1_januar_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_17_november_1970_stand_1_januar_2011-1]: GR 1970 326
+[^vom_17_november_1970_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ### § 1[^art_1-1] Geltungsbereich <a id="art-1"></a>
 
@@ -53,12 +53,12 @@ Vollamt, Beschäftigungsgrad
 
 <sup>1</sup> Die Behördenmitglieder dürfen keine andere Erwerbstätigkeit ausüben.
 
-<sup>2</sup> Vorbehalten bleiben die Unvereinbarkeitsgründe gemäss der Verfassung sowie § 2<sup>bis</sup> des Gesetzes über die Gerichtsorganisation[^art_3-2] und § 5 des Gesetzes über die Organisation des Verwaltungsgerichts[^art_3-3].[^art_3-4]
+<sup>2</sup> Vorbehalten bleiben die Unvereinbarkeitsgründe gemäss der Verfassung sowie die Bestimmungen von § 10 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren[^art_3-2] und § 5 des Gesetzes über die Organisation des Verwaltungsgerichts[^art_3-3].[^art_3-4]
 
 [^art_3-1]: Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173). 
-[^art_3-2]: SRL Nr. 260. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-2]: G 2010 129 (SRL Nr. 260). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_3-3]: SRL Nr. 41. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_3-4]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 270).
+[^art_3-4]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ### § 4 <a id="art-4"></a>
 
@@ -71,17 +71,16 @@ Vollamt, Beschäftigungsgrad
 [^art_4-1]: Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkommission» ersetzt. 
 [^art_4-2]: Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173). 
 
-### § 5 <a id="art-5"></a>
+### § 5 [^art_5-1] <a id="art-5"></a>
 
 - c. Bundesversammlung
 
-<sup>14</sup>
-
-<sup>1</sup> Der Schweizerischen Bundesversammlung dürfen nicht mehr als zwei Regierungsräte, zwei Oberrichter und zwei Verwaltungsrichter angehören. [^art_5-1]
+<sup>1</sup> Der Schweizerischen Bundesversammlung dürfen nicht mehr als zwei Regierungsräte, zwei Oberrichter und zwei Verwaltungsrichter angehören. [^art_5-2]
 
 <sup>2</sup> Werden gleichzeitig mehr als zwei Regierungsräte, zwei Oberrichter oder zwei Verwaltungsrichter in die Bundesversammlung gewählt, entscheidet nötigenfalls das Los, wer die Wahl annehmen und gleichzeitig im Regierungsrat, im Obergericht oder im Verwaltungsgericht verbleiben kann.
 
-[^art_5-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 270).
+[^art_5-1]: Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173). 
+[^art_5-2]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 270).
 
 ### § 6[^art_6-1] <a id="art-6"></a>
 
@@ -89,21 +88,21 @@ Vollamt, Beschäftigungsgrad
 
 <sup>1</sup> Der Kantonsrat ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Mitgliedern des Regierungsrates. 3
 
-<sup>2</sup> Das betroffene Gesamtgericht ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Oberrichtern und Verwaltungsrichtern. § 2<sup>bis</sup> des Gesetzes über die Gerichtsorganisation und § 5 des Gesetzes über die Organisation des Verwaltungsgerichts sind anwendbar.
+<sup>2</sup> Das betroffene Gericht ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Oberrichtern und Verwaltungsrichtern. § 10 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren und § 5 des Gesetzes über die Organisation des Verwaltungsgerichtes sind anwendbar.[^art_6-2]
 
-<sup>3</sup> Die Vorschriften des Stimmrechtsgesetzes vom 25. Oktober 1988[^art_6-2]  über die Behandlung von Unvereinbarkeitsfällen sind sinngemäss anwendbar.
+<sup>3</sup> Die Vorschriften des Stimmrechtsgesetzes vom 25. Oktober 1988 [^art_6-3]  über die Behandlung von Unvereinbarkeitsfällen sind sinngemäss anwendbar.
 
 [^art_6-1]: Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173). 
-[^art_6-2]: SRL Nr. 10
+[^art_6-2]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^art_6-3]: SRL Nr. 10
 
-### § 7 Amtseid, Amtsgelübde <a id="art-7"></a>
+### § 7 Eid und Gelübde <a id="art-7"></a>
 
-<sup>1</sup> Die Behördenmitglieder leisten vor dem Kantonsrat spätestens an der ersten Session nach ihrem Amtsantritt den Amtseid oder das Amtsgelübde.
+<sup>19</sup>
 
-<sup>2</sup> Wer den Amtseid oder das Amtsgelübde nicht leistet, verzichtet auf das Amt (§ 32 Abs. 2 der Kantonsverfassung[^art_7-1].[^art_7-2]
+<sup>1</sup> Die Behördenmitglieder leisten vor Amtsantritt den Eid oder das Gelübde vor dem Kantonsrat.
 
-[^art_7-1]: SRL Nr. 1
-[^art_7-2]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 270).
+<sup>2</sup> Nach Wiederwahlen ist kein neuer Eid und kein neues Gelübde abzulegen.
 
 ### § 8 Ausübung des Amtes <a id="art-8"></a>
 
@@ -123,7 +122,7 @@ Vollamt, Beschäftigungsgrad
 
 §§ 10 und 11[^art_9-1]
 
-[^art_9-1]: (Aufgehoben durch Haftungsgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 157). 
+[^art_9-1]: Aufgehoben durch Haftungsgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 157). 
 
 ### § 12 Rechtsschutz <a id="art-12"></a>
 
@@ -155,11 +154,11 @@ Vollamt, Beschäftigungsgrad
 
 <sup>2</sup> ... [^art_14-2]
 
-<sup>3</sup> Die Behördenmitglieder leisten dem Staat Beiträge. Ihre Ansprüche aus der Pensionsordnung gelten als wohlerworbene Rechte. 5
+<sup>3</sup> Die Behördenmitglieder leisten dem Staat Beiträge. Ihre Ansprüche aus der Pensionsordnung gelten als wohlerworbene Rechte.
 
-<sup>4</sup> Für alle Ansprüche aus der Pensionsordnung gilt sinngemäss § 13 Absatz 2.[^art_14-3]
+<sup>4</sup> Für alle Ansprüche aus der Pensionsordnung gilt sinngemäss § 13 Absatz 2.[^art_14-3] 5
 
-<sup>5</sup> Alles Weitere ordnet der Kantonsrat durch Kantonsratsbeschluss. [^art_14-4]
+<sup>5</sup> Alles Weitere ordnet der Kantonsrat durch Kantonsratsbeschluss.[^art_14-4]
 
 [^art_14-1]: Letzter Satz von Absatz 1 in der Fassung gemäss Änderung vom 1. Februar 1982, in Kraft seit dem 1. Mai 1982 (G 1982 109). 
 [^art_14-2]: Aufgehoben durch Änderung vom 11. März 1991, in Kraft seit dem 1. Juli 1991 (G 1991 123).

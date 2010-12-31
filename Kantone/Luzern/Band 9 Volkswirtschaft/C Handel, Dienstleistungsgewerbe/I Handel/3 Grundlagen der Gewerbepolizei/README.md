@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [955](955%20Gewerbepolizeigesetz%20%28GPG%29.md) | Gewerbepolizeigesetz | GPG | 2005-04-01 | 2010-01-01 |
+| [955](955%20Gewerbepolizeigesetz%20%28GPG%29.md) | Gewerbepolizeigesetz | GPG | 2005-04-01 | 2011-01-01 ([LU 2010-39](https://srl.lu.ch/api/de/change_documents/file_dictionaries/430/pdf_file)) |
