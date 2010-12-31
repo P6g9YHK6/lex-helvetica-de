@@ -4,516 +4,465 @@ nr: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/600"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 600 Finanzhaushaltgesetz 
+## Nr. 600 Gesetz über die Steuerung der Finanzen und Leistungen 
 
-## vom 13. September 1977* (Stand 1. Januar 2010)
+## vom 13. September 2010* (Stand 1. Januar 2011)
 
-Der Grosse Rat des Kantons Luzern,
+Der Kantonsrat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Dezember 1976[^vom_13_september_1977_stand_1_januar_201-1],[^vom_13_september_1977_stand_1_januar_201-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 2010[^vom_13_september_2010_stand_1_januar_201-1]
 
 beschliesst:
 
-[^vom_13_september_1977_stand_1_januar_201-1]: GR 1977 34
-[^vom_13_september_1977_stand_1_januar_201-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_13_september_2010_stand_1_januar_201-1]: Erscheint in den Verhandlungen des Kantonsrates 2010.
 
 ## I. Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+## 1. Gegenstand
 
-Geltungsbereich
+### ,
 
-<sup>1</sup> Das Gesetz gilt für den Finanzhaushalt des Kantons.
+#### § 1 <a id="art-1"></a>
 
-<sup>2</sup> Für den Finanzhaushalt der vermögensfähigen Verwaltungseinheiten des Kantons gilt das Gesetz sinngemäss unter Vorbehalt abweichender Vorschriften.
+Dieses Gesetz regelt a. die Steuerung der Finanzen und der Leistungen, b. die Ausgaben und deren Bewilligung und c. die Rechnungslegung.
 
-<sup>3</sup> Das Luzerner Kantonsspital, die Luzerner Psychiatrie, die Ausgleichskasse Luzern, die Familienausgleichskasse des Kantons Luzern, die Gebäudeversicherung, die Arbeitslosenkasse des Kantons Luzern und der Verkehrsverbund Luzern sind dem Gesetz nicht unterstellt.[^art_1-1]
-
-[^art_1-1]: Fassung gemäss Gesetz über den öffentlichen Verkehr vom 22. Juni 2009, in Kraft seit dem 1. Januar 2010 (G 2009 295). 
+## 2. Geltungsbereich
 
 ### § 2 <a id="art-2"></a>
 
 2
 
-ten Buchführungsprinzipien und nach dem Grundsatz des Haushaltausgleichs im Sinn von § 76 Absatz 2 der Kantonsverfassung.[^art_2-1]
+## 3. Grundsätze
 
-<sup>2</sup> Unter Beachtung von Artikel 100 der Bundesverfassung [^art_2-2] ist bei der Einnahmen- und Ausgabenpolitik die Konjunkturlage zu berücksichtigen.<sup>6</sup>
+### § 3 <a id="art-3"></a>
 
-<sup>3</sup> Die Verschuldung ist zu begrenzen, damit deren Verzinsung und Abschreibung eine tragbare Belastung des Staatshaushaltes nicht übersteigen. In das Legislaturprogramm und den Integrierten Finanz- und Aufgabenplan sind jeweils entsprechende Richtlinien aufzunehmen. <sup>7</sup>
+<sup>1</sup> Der Kantonsrat, der Regierungsrat, die Gerichte und die Verwaltung führen den Haushalt nach den Grundsätzen der Gesetzmässigkeit, der Wirksamkeit, der Wirtschaftlichkeit und der Sparsamkeit.
 
-<sup>4</sup> Rechnungsjahr ist das Kalenderjahr. <sup>8</sup>
+<sup>2</sup> Diese Grundsätze sind auch für die Steuerung der Finanzen und der Leistungen massgebend.
 
-[^art_2-1]: Nicht beanspruchte Kredite verfallen. Vorbehalten bleibt § 11 letzter Satz.
-[^art_2-2]: Kredite werden als Voranschlags-, Nachtrags-, Sonder- oder Zusatzkredite gesprochen.
+<sup>3</sup> Die Verursacherinnen und Verursacher und die Nutzniessenden besonderer Leistungen des Staates haben in der Regel die zumutbaren Kosten zu tragen (Verursacherprinzip).
 
-### § 3 <sup>9</sup> <a id="art-3"></a>
+## II. Steuerung
 
-Gliederung der Staatsrechnung
-
-<sup>1</sup> Die Staatsrechnung ist wie folgt gegliedert: a. Verwaltungsrechnung, b. Bestandesrechnung, c. Rechenschaftsablage über die Erfüllung der Leistungsvorgaben gemäss Voranschlag (Jahresbericht)<sup>10</sup> .
-
-<sup>2</sup> Die Verwaltungsrechnung ist unterteilt in eine Laufende Rechnung und eine Investitionsrechnung.
-
-<sup>3</sup> Spezialfinanzierungen betreffen besondere Aufgabenbereiche, deren Aufwand und Ausgaben vollständig durch zweckgebundene Erträge und Einnahmen finanziert werden.
-
-<sup>4</sup> Spezialfinanzierungen sind Bestandteile der Verwaltungsrechnung und der Bestandesrechnung. Vorschüsse oder Verpflichtungen für Spezialfinanzierungen sind in der Regel zu verzinsen.
+## 1. Controlling
 
 ### 3
 
 #### § 4 <a id="art-4"></a>
 
-Verwaltungs- und Finanzvermögen
+## 2. Finanzpolitische Steuerung
 
-<sup>1</sup> Zum Verwaltungsvermögen gehören jene Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die, ohne diese zu beeinträchtigen, nicht veräussert werden können.
+### § 5 <a id="art-5"></a>
 
-<sup>4</sup> <sup>Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).</sup>
+Ziel und Gegenstand
 
-<sup>5</sup> <sup>SR 101</sup>
+<sup>1</sup> Die finanzpolitische Steuerung dient dem Erhalt des Eigenkapitals und der Vermeidung neuer Schulden.
 
-<sup>6</sup> <sup>Fassung gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).</sup>
+<sup>2</sup> Gegenstand der finanzpolitischen Steuerung sind die Erfolgsrechnung und die Geldflussrechnung. Das ausserordentliche Ergebnis nach § 37 Absatz 4 ist ausgenommen.
 
-<sup>7</sup> <sup>Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar</sup> 2002 (G 2001 125).
+<sup>3</sup> Der Kantonsrat kann beschliessen, dass Investitionen für Infrastrukturprojekte, die mindestens [^art_5-1]⁄[^art_5-2] einer Einheit der Staatssteuern beanspruchen, den §§ 6 und 7 nicht unterliegen. Er fasst diesen Beschluss im Rahmen der Ausgabenbewilligung.
 
-<sup>8</sup> <sup>Gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205), wurden die</sup> Absätze 1 und 3 neu gefasst sowie Absatz 4 eingefügt.
+[^art_5-1]: Kreditüberschreitungen sind dem Kantonsrat mit dem Jahresbericht zur Genehmigung zu unterbreiten. 
+[^art_5-2]: SRL Nr. 601
 
-<sup>9</sup> <sup>Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).</sup>
+### § 6 <a id="art-6"></a>
 
-<sup>10</sup> <sup>Eingefügt durch Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar</sup> 2002 (G 2001 125).
+Mittelfristiger Ausgleich
 
-<sup>2</sup> Zum Finanzvermögen gehören jene Vermögenswerte, die nicht unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die, ohne diese zu beeinträchtigen, veräussert werden können.
+<sup>1</sup> Innert fünf Jahren sind auszugleichen: a. die Erfolgsrechnung, b. der Geldzufluss aus der betrieblichen Tätigkeit und der Geldabfluss aus der Investitionstätigkeit in das Verwaltungsvermögen.
 
-### Laufende Rechnung und Investitionsrechnung
+<sup>2</sup> Wird eine der Vorgaben zum mittelfristigen Ausgleich verletzt, leitet der Regierungsrat Massnahmen ein und integriert sie in den Aufgaben- und Finanzplan. Reichen diese nicht aus, um beide Vorgaben zum mittelfristigen Ausgleich zu erfüllen, beantragt der Regierungsrat für das Voranschlagsjahr eine Erhöhung des Steuerfusses.
 
-#### § 5[^art_5-1] <a id="art-5"></a>
+### § 7 <a id="art-7"></a>
 
-<sup>1</sup> Die Laufende Rechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode, welche das Vermögen verändern. Der Aufwand der Laufenden Rechnung setzt sich zusammen aus der Verwendung von Finanzvermögen für die öffentliche Aufgabenerfüllung (Ausgaben) sowie sonstigen Vermögensverminderungen. Der Ertrag der Laufenden Rechnung setzt sich zusammen aus der Vermehrung des Finanzvermögens durch von Dritten zu leistende Zahlungen (Einnahmen) sowie sonstigen Vermögensvermehrungen.
+Jährliche Vorgaben
 
-<sup>2</sup> Die Investitionsrechnung enthält die Ausgaben und Einnahmen einer Rechnungsperiode für jene Finanzvorfälle, mit denen bedeutende eigene oder subventionierte fremde Werte des Verwaltungsvermögens mit mehrjähriger Nutzungsdauer geschaffen werden.
+<sup>1</sup> Der Voranschlag darf in der Erfolgsrechnung einen Aufwandüberschuss von höchstens 4 Prozent des Bruttoertrags einer Einheit der Staatssteuern aufweisen.
 
-[^art_5-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
+<sup>2</sup> Der budgetierte Geldzufluss aus der betrieblichen Tätigkeit muss mindestens 80 Prozent des budgetierten Geldabflusses aus der Investitionstätigkeit in das Verwaltungsvermögen betragen.
 
-### Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgaben
+## 3. Aufgaben- und Finanzplan
 
-#### § 6[^art_6-1] <a id="art-6"></a>
-
-<sup>1</sup> Ein Aufwand und eine Ausgabe sind freibestimmbar, wenn der entscheidenden Behörde für den Umfang des Aufwandes oder der Ausgabe, den Zeitpunkt ihrer Vornahme oder andere Modalitäten eine verhältnismässig grosse Handlungsfreiheit zusteht.
-
-<sup>2</sup> Ein Aufwand und eine Ausgabe sind gebunden, wenn sie nicht freibestimmbar im Sinn von Absatz 1 sind.
-
-[^art_6-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
-
-#### § 7[^art_7-1] <a id="art-7"></a>
+### § 8 <a id="art-8"></a>
 
 4
 
-[^art_7-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
+### § 9 <a id="art-9"></a>
 
-## II. Finanzordnung
+Inhalt
 
-## 1. Voranschlag und Nachtragskredite
+<sup>1</sup> Der Regierungsrat gliedert die öffentliche Staatstätigkeit im Aufgaben- und Finanzplan in Hauptaufgaben und diese in Aufgabenbereiche.
 
-### § 7a[^art_7a-1] <a id="art-7a"></a>
+<sup>2</sup> Der Aufgaben- und Finanzplan zeigt pro Aufgabenbereich die erwartete Entwicklung der Finanzen und Leistungen im Voranschlagsjahr und in drei weiteren Planjahren auf.
 
-Bestandteile des Voranschlags
+<sup>3</sup> Der Aufgaben- und Finanzplan enthält insbesondere a. die Analyse der Ausgangslage, b. die Veränderungen gegenüber dem Aufgaben- und Finanzplan des Vorjahres, c. die Planung der Aufgaben und Finanzen mit einem Bericht zu den Hauptaufgaben und den politischen Leistungsaufträgen in den Aufgabenbereichen, d. die Planrechnungen und die konsolidierten Planrechnungen und e. Erläuterungen.
 
-<sup>1</sup> Der Voranschlag umfasst a. für jede Dienststelle und jedes Gericht die Globalbudgets je Leistungsgruppe, die Staatsbeiträge und die Investitionen,[^art_7a-2] b. den Grundauftrag (politischer Leistungsauftrag) der Dienststelle und die übergeordneten Ziele sowie den Grundauftrag der Gerichte und der ihrer Aufsicht unterstehenden Dienststellen, [^art_7a-3] c. Informationen zur Finanzierung, d. Informationen zu den gewerblichen Leistungen und e. eine zusammengefasste Aufstellung des Aufwands und des Ertrags der Laufenden Rechnung sowie der Investitionsrechnung der Verwaltung und der gerichtlichen Behörden.
+### zu verbinden.
 
-<sup>2</sup> Für Gerichte und die ihrer Aufsicht unterstehenden Dienststellen sowie für die Strafverfolgungsbehörden kann der Voranschlag gerichts- und dienststellenübergreifend erstellt werden.[^art_7a-4]
+#### § 10 <a id="art-10"></a>
 
-[^art_7a-1]: Eingefügt durch Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
-[^art_7a-2]: Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Unterabsätze a und b neu gefasst und Absatz 2 wurde eingefügt. 
-[^art_7a-3]: Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Unterabsätze a und b neu gefasst und Absatz 2 wurde eingefügt. 
-[^art_7a-4]: Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Unterabsätze a und b neu gefasst und Absatz 2 wurde eingefügt. 
+Nichtgenehmigung Eine Nichtgenehmigung des Aufgaben- und Finanzplans ist mit konkreten Aufträgen im Sinn von § 79 Absatz 4 des Kantonsratsgesetzes vom 28. Juni 1976[^art_10-1]
+
+[^art_10-1]: SRL Nr. 30
+
+## 4. Voranschlag
+
+a. Festsetzung
+
+### § 11 <a id="art-11"></a>
+
+Allgemeines
+
+<sup>1</sup> Der Kantonsrat beschliesst mit dem Voranschlag (Budget) die Leistungen des Kantons und deren Finanzierung für ein Kalenderjahr.
+
+<sup>2</sup> Der Entwurf des Voranschlags ist Bestandteil des Aufgaben- und Finanzplans und entspricht dessen erstem Planjahr. Der Regierungsrat übernimmt darin die vom Obergericht, vom Verwaltungsgericht und von der Finanzkontrolle zuhanden des Kantonsrates beantragten Globalbudgets.
 
 ### 5
 
-#### § 8 <a id="art-8"></a>
+#### § 12 <a id="art-12"></a>
 
-<sup>3</sup> Der Voranschlag wird nach dem organisatorischen Aufbau der Verwaltung eingeteilt. Für die Gerichte und die ihrer Aufsicht unterstehenden Dienststellen sowie für die Strafverfolgungsbehörden kann er nach Leistungsgruppen gegliedert werden. Der Regierungsrat legt den Kontenplan fest.[^art_8-1]
+<sup>3</sup> Die Voranschlagskredite der Investitionsrechnung umfassen die Investitionsausgaben. Die Investitionseinnahmen werden separat ausgewiesen.
 
-[^art_8-1]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+### Verbindlichkeit der Voranschlagskredite
 
-### Globalbudget
+#### § 13 <a id="art-13"></a>
 
-#### § 8a [^art_8a-1] <a id="art-8a"></a>
+<sup>1</sup> Voranschlagskredite dürfen nicht überschritten werden. Vorbehalten bleiben Nachtragskredite, bewilligte Kreditüberschreitungen und Kreditübertragungen.
 
-<sup>1</sup> Das Globalbudget ist der ausgewiesene Saldo zwischen Aufwand und Ertrag je Leistungsgruppe und muss verbindlich eingehalten werden.
+<sup>2</sup> Voranschlagskredite verfallen, wenn sie nicht bis zum Jahresende beansprucht werden.
 
-<sup>2</sup> Die Globalbudgets sind Teil des Leistungsauftrags der Dienststellen, der Gerichte so- wie der gerichts- und dienststellenübergreifenden Leistungsgruppen.[^art_8a-2]
+<sup>3</sup> Sie dürfen nur verwendet werden, um die Leistungen des jeweiligen Aufgabenbereichs zu erbringen.
 
-<sup>3</sup> In besonderen Fällen können auch bewilligte Investitionen im Sinn eines Globalbudgets behandelt werden.
+### Verfahren
 
-[^art_8a-1]: Eingefügt durch Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
-[^art_8a-2]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+#### § 14 <a id="art-14"></a>
 
-### Haushaltziele[^haushaltziele-1]
+<sup>1</sup> Der Kantonsrat beschliesst über die Festsetzung des Voranschlags vor Beginn des Rechnungsjahres.
 
-[^haushaltziele-1]: Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die Sachüberschrift neu gefasst und Absatz 1 aufgehoben. 
+<sup>2</sup> Hat der Kantonsrat am 1. Januar noch keinen Voranschlag festgesetzt, ist der Regierungsrat ermächtigt, die für die ordentliche und wirtschaftliche Staatstätigkeit unerlässlichen Ausgaben zu tätigen.
 
-### 27
+b. Nachtragskredit, Kreditüberschreitung und Kreditübertragung
 
-#### § 9[^art_9-1] <a id="art-9"></a>
+### Nachtragskredit
 
-<sup>1</sup> … [^art_9-2]
+#### § 15 <a id="art-15"></a>
 
-<sup>2</sup> Der Aufwandüberschuss im Voranschlag der Laufenden Rechnung darf höchstens 4 Prozent des Bruttoertrags einer Einheit der Staatssteuern betragen.
+Enthält der Voranschlag für ein Vorhaben keinen ausreichenden Kredit, ist beim Kantonsrat rechtzeitig ein Nachtragskredit zu beantragen.
 
-<sup>3</sup> Der Voranschlag der Investitionsrechnung ist so festzusetzen, dass sich für die Laufende Rechnung aus der Verzinsung und Abschreibung der Nettoinvestitionen eine tragbare Belastung ergibt.
-
-[^art_9-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
-[^art_9-2]: Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die Sachüberschrift neu gefasst und Absatz 1 aufgehoben. 
-
-#### § 9a[^art_9a-1] <a id="art-9a"></a>
+#### § 16 <a id="art-16"></a>
 
 6
 
-anschlag für das übernächste Rechnungsjahr um die fehlenden Prozentpunkte zu erhöhen.
+#### § 17 <a id="art-17"></a>
 
-<sup>3</sup> Der Selbstfinanzierungsgrad entspricht der Selbstfinanzierung in Prozenten der Nettoinvestitionen ohne Darlehen des Verwaltungsvermögens. Die Selbstfinanzierung setzt sich zusammen aus: a. dem Saldo der Laufenden Rechnung, b. dem Saldo der Einlagen in und Entnahmen aus Spezialfinanzierungen sowie c. den Abschreibungen auf dem Verwaltungsvermögen und auf dem Bilanzfehlbetrag.
+Kreditübertragung
 
-[^art_9a-1]: Eingefügt durch Änderung vom 23. Oktober 1995, in Kraft seit dem 1. Januar 1996 (G 1996 1).
+<sup>1</sup> Kann ein im Voranschlag ausgewiesenes Vorhaben innerhalb der Rechnungsperiode nicht abgeschlossen werden, können die im Voranschlagskredit dafür eingestellten, noch nicht beanspruchten Mittel auf die neue Rechnung übertragen werden.
 
-### Interne Verrechnungen
+<sup>2</sup> Bestand und Veränderungen von Kreditübertragungen werden dem Kantonsrat im Jahresbericht zur Kenntnis gebracht.
 
-### 30
+<sup>3</sup> Übertragene Kredite dürfen nur für das ursprünglich vorgesehene Vorhaben verwendet werden. Wird dieses mit anderen Mitteln finanziert oder nicht weiterverfolgt, verfallen sie.
 
-### 31
+## 5. Berichterstattung
 
-### 32
+### § 18 <a id="art-18"></a>
 
-#### § 10[^art_10-1] <a id="art-10"></a>
+Jahresbericht
 
-<sup>1</sup> Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen, Gerichten und Anstalten.
+<sup>1</sup> Der Regierungsrat legt im Jahresbericht Rechenschaft ab über die Umsetzung der strategischen Ziele und Massnahmen sowie über die Leistungen und Finanzen des Kantons im vergangenen Jahr.
 
-<sup>2</sup> Interne Verrechnungen sind vorzunehmen, wenn sie für die Kostentransparenz, für die genaue Rechnungsstellung gegenüber Dritten, für Spezialfinanzierungen, für die Sicherstellung einer wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit von Rechnungen erforderlich sind.
+<sup>2</sup> Der Jahresbericht enthält insbesondere a. den Bericht über die Umsetzung der Kantonsstrategie und des Legislaturprogramms, b. die Berichte zu den Hauptaufgaben und den Aufgabenbereichen, c. die Jahresrechnung, d. die konsolidierte Rechnung, e.  den Bericht über die Behandlung der überwiesenen Motionen und Postulate.
 
-<sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung. Er kann insbesondere zur Vermeidung von unverhältnismässigem Aufwand Pauschalbeträge festlegen, die zu verrechnen sind.
+<sup>3</sup> Der Regierungsrat unterbreitet dem Kantonsrat den Jahresbericht zur Genehmigung.
 
-[^art_10-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
+## 6. Steuerung auf Verwaltungsebene
 
-### Voranschlagskredite
+### 7
 
-#### § 11 [^art_11-1] <a id="art-11"></a>
+#### § 19 <a id="art-19"></a>
 
-Voranschlagskredite sind die beschlossenen Globalbudgets je Leistungsgruppe, die Staatsbeiträge und die Investitionen der Dienststellen, der Gerichte sowie der gerichts- und dienststellenübergreifenden Leistungsgruppen gemäss Voranschlag. Sie sind verbindlich. Sie verfallen, wenn sie nicht bis zum Jahresende beansprucht werden. Für Verpflichtungen, die zulasten eines Voranschlagskredits eingegangen worden sind, können Rückstellungen und für Vorfinanzierungen von geplanten Investitionen Kreditübertragungen gemacht werden.
+<sup>4</sup> Die Departemente, die Gerichte und die Staatskanzlei sorgen für ein stufengerechtes Qualitätsmanagement.
 
-[^art_11-1]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+#### § 20 <a id="art-20"></a>
 
-#### § 11a[^art_11a-1] <a id="art-11a"></a>
+Internes Kontrollsystem
 
-7
+<sup>1</sup> Die Departemente, die Gerichte und die Staatskanzlei sorgen für ein internes Kontrollsystem, das auf die Risikobewirtschaftung des Regierungsrates abgestimmt ist, um a. das Vermögen des Kantons zu schützen, b. die zweckmässige Verwendung der Mittel sicherzustellen, c. Fehler und Unregelmässigkeiten bei der Rechnungsführung zu verhindern oder aufzudecken, d. die ordnungsgemässe Rechnungslegung und die verlässliche Berichterstattung zu gewährleisten.
 
-<sup>2</sup> Sie bleiben gesperrt bis zum Erlass der erforderlichen Rechtsgrundlage.<sup>35</sup>
+<sup>2</sup> Das interne Kontrollsystem umfasst regulatorische, organisatorische und technische Massnahmen.
 
-<sup>3</sup> Rechtsgrundlage sind Gesetze und Dekrete.
+<sup>3</sup> Das Finanzdepartement erlässt nach Rücksprache mit der Finanzkontrolle die erforderlichen Weisungen.
 
-[^art_11a-1]: Eingefügt durch Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
+## III. Ausgaben
 
-#### § 12<sup>36</sup> <a id="art-1236"></a>
-
-Nachtragskredite
-
-<sup>1</sup> Reichen die Voranschlagskredite gemäss § 11 nicht aus, ist dem Kantonsrat unter Vorbehalt von § 13 rechtzeitig ein Nachtragskredit zu beantragen.
-
-<sup>2</sup> Bei Nachtragskrediten für Globalbudgets ist der Antrag zu begründen und wenn notwendig der Leistungsauftrag pro Leistungsgruppe anzupassen.
-
-#### § 13<sup>37</sup> <a id="art-1337"></a>
-
-Ausnahmen
-
-<sup>1</sup> Nachtragskredite brauchen nicht verlangt zu werden: a. für teuerungsbedingten Mehraufwand und teuerungsbedingte Mehrausgaben, b. für gebundenen Aufwand und gebundene Ausgaben, c. für freibestimmbaren nicht voraussehbaren Aufwand und freibestimmbare nicht voraussehbare Ausgaben im Einzelfall je für einen Betrag bis zu 1 Promille des Ertrages einer Einheit der Staatssteuern; im Maximum darf der Gesamtbetrag dieses zusätzlichen Aufwandes und dieser zusätzlichen Ausgaben im Rechnungsjahr 1 Prozent des Ertrages einer Einheit der Staatssteuer nicht übersteigen, d. für freibestimmbaren Aufwand und freibestimmbare Ausgaben, denen im Rechnungsjahr für denselben Zweck bestimmte Einnahmen in mindestens gleicher Höhe gegenüberstehen.
-
-<sup>2</sup> Der im Voranschlag für das laufende Rechnungsjahr eingesetzte Steuerertrag dient als Grundlage für die Bestimmung der Zuständigkeit nach Absatz 1c.
-
-<sup>3</sup> Für Aufwand und Ausgaben gemäss Absatz 1 haben der Regierungsrat, das Obergericht und das Verwaltungsgericht den Kantonsrat bei der Rechnungsablage um Entlastung zu ersuchen.<sup>38</sup>
-
-<sup>4</sup> Der Regierungsrat kann Ausgabenbefugnisse, für die er gemäss § 13 Absatz 1c keine Nachtragskredite einholen muss, in bestimmtem Ausmass an die Departemente übertragen. <sup>39</sup>
-
-<sup>35</sup> <sup>Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem</sup> 1. Januar 2002 (G 2001 125).
-
-<sup>36</sup> <sup>Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem</sup> 1. Januar 2002 (G 2001 125).
-
-<sup>37</sup> <sup>Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).</sup>
-
-<sup>38</sup> <sup>Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).</sup>
-
-<sup>39</sup> <sup>Eingefügt durch Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995</sup> (G 1995 263). 8
-
-## 2. Staatsrechnung
-
-### 9
-
-#### § 14<sup>40</sup> <a id="art-1440"></a>
-
-Rechnungsablage
-
-<sup>1</sup> Der Regierungsrat legt dem Kantonsrat jährlich die Staatsrechnung zur Genehmigung vor. Die Laufende Rechnung und die Investitionsrechnung sind gleich darzustellen wie im Voranschlag.
-
-<sup>2</sup> Die Staatsrechnung enthält namentlich: a. für jede Dienststelle und jedes Gericht die Globalrechnung je Leistungsgruppe, die Staatsbeiträge und die Investitionen,<sup>41</sup> b. Informationen über die Erfüllung des Grundauftrags und die Erreichung der übergeordneten Ziele der Dienststelle sowie über die Erfüllung der Leistungsaufträge der Gerichte, <sup>42</sup> c. Informationen zur Finanzierung, d. Informationen zu den gewerblichen Leistungen, e. eine zusammengefasste Aufstellung des Aufwands und des Ertrags der Laufenden Rechnung sowie der Investitionsrechnung der Verwaltung und der gerichtlichen Behörden, f. die Aktiven und Passiven der Bestandesrechnung, g. einen Ausweis der Bestände von verwalteten Fonds, Stiftungen und Legaten, h. eine Übersicht über Bürgschafts- und andere Eventual-Verpflichtungen, i. eine Übersicht über die zugesicherten Staatsbeiträge, j. eine Übersicht über die mit dem Bund abgeschlossenen Programmvereinbarungen,<sup>43</sup> k. finanzstatistische Angaben. <sup>44</sup>
-
-<sup>3</sup> Die Aktiven und Passiven, insbesondere die Grundstücke, die Wertschriften, das Fremdkapital und die Rückstellungen, sind in Form besonderer Übersichten zu belegen, soweit sich deren Zusammensetzung nicht bereits aus der Bestandesrechnung ergibt.
-
-<sup>4</sup> Für Gerichte und die ihrer Aufsicht unterstehenden Dienststellen sowie für die Strafverfolgungsbehörden kann die Staatsrechnung gerichts- und dienststellenübergreifend erstellt werden.<sup>45</sup>
-
-<sup>40</sup> <sup>Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).</sup>
-
-<sup>41</sup> <sup>Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Un-</sup> terabsätze a und b neu gefasst und Absatz 4 wurde eingefügt.
-
-<sup>42</sup> <sup>Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Un-</sup> terabsätze a und b neu gefasst und Absatz 4 wurde eingefügt.
-
-<sup>43</sup> <sup>Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).</sup>
-
-<sup>44</sup> <sup>Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002</sup> (G 2001 125), wurde Absatz 2 neu gefasst und Absatz 4 aufgehoben.
-
-<sup>45</sup> <sup>Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Un-</sup> terabsätze a und b neu gefasst und Absatz 4 wurde eingefügt.
-
-### Aktiven
-
-#### § 15[^art_15-1] <a id="art-15"></a>
-
-Die Aktiven der Bestandesrechnung setzen sich zusammen aus dem Finanzvermögen, dem Verwaltungsvermögen, den Vorschüssen für Spezialfinanzierungen und einem allfälligen Bilanzfehlbetrag.
-
-[^art_15-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
-
-### Passiven
-
-#### § 16[^art_16-1] <a id="art-16"></a>
-
-Die Passiven der Bestandesrechnung setzen sich zusammen aus dem Fremdkapital, den Verpflichtungen für Spezialfinanzierungen und einem allfälligen Eigenkapital.
-
-[^art_16-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
-
-### Bewertung und Abschreibung der Aktiven
-
-#### § 17[^art_17-1] <a id="art-17"></a>
-
-<sup>1</sup> Das Finanzvermögen ist höchstens zum Beschaffungs- oder Herstellungswert zu bilanzieren, zum Verkehrswert dann, wenn er tiefer ist. Buchmässige Aufwertungen von Finanzvermögen sind unzulässig.
-
-<sup>2</sup> Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben. Ausgenommen sind Darlehen und Beteiligungen, die nach Massgabe der Vorschriften über das Finanzvermögen zu bewerten sind. Es ist eine Anlagebuchhaltung zu führen. Der Regierungsrat regelt das Nähere.[^art_17-2]
-
-<sup>3</sup> Verwaltungsvermögen von Anstalten und eigenwirtschaftlich geführten Dienststellen sowie spezialfinanziertes Verwaltungsvermögen können in Abweichung von Absatz 2 abgeschrieben werden, wenn es bundesrechtliche Regelungen oder Bestimmungen in Spezialgesetzen vorsehen oder wenn es sachlich angezeigt ist.
-
-[^art_17-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
-[^art_17-2]: Fassung gemäss Änderung vom 3. November 2008, in Kraft seit dem 1. Januar 2009 (G 2009 1).
-
-#### § 18[^art_18-1] <a id="art-18"></a>
-
-10
-
-<sup>3</sup> Ertragsüberschüsse sind zur Abtragung des Bilanzfehlbetrages zu verwenden. Ist kein solcher vorhanden, ist Verwaltungsvermögen zusätzlich abzuschreiben oder freiverfügbares Eigenkapital zu bilden. Für eine anderweitige Verwendung von Ertragsüberschüssen gelten sinngemäss die Vorschriften über den Sonderkredit.
-
-<sup>4</sup> Die Beschlussfassung über die Deckung von Aufwandüberschüssen gemäss den Absätzen 1 und 2 und über die Verwendung von Ertragsüberschüssen gemäss Absatz 3 obliegt dem Kantonsrat. Der Regierungsrat stellt Antrag.
-
-[^art_18-1]: Fassung gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).
-
-## 3. Integrierter Finanz- und Aufgabenplan[^3_integrierter_finanz_und_aufgabenplan51-1]
-
-[^3_integrierter_finanz_und_aufgabenplan51-1]: Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
-
-### § 19 [^art_19-1] <a id="art-19"></a>
-
-Auftrag Der Regierungsrat unterbreitet dem Kantonsrat gleichzeitig mit dem Voranschlag den Integrierten Finanz- und Aufgabenplan.
-
-[^art_19-1]: Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
-
-### 11
-
-#### § 20[^art_20-1] <a id="art-20"></a>
-
-[^art_20-1]: Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
-
-## 4. Sonderkredite
+## 1. Allgemeines
 
 ### § 21 <a id="art-21"></a>
 
-Form und Voraussetzung
+Begriff
 
-<sup>1</sup> Sonderkredite werden durch Dekrete oder durch Kantonsratsbeschlüsse[^art_21-1] erteilt.[^art_21-2]
+<sup>1</sup> Als Ausgabe gilt die Bindung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben.
 
-<sup>2</sup> Sie sind erforderlich für freibestimmbaren Aufwand und freibestimmbare Ausgaben, die a. den Betrag von 3 Millionen Franken übersteigen, b. weniger als 3 Millionen Franken betragen, nicht im Voranschlag oder als Nachtragskredit bewilligt sind und für die der Regierungsrat von der Ausgabenbefugnis nach § 13 Absatz 1c nicht Gebrauch gemacht hat.[^art_21-3]
-
-<sup>3</sup> Der Zahlungsbedarf ist jeweils in den jährlichen Voranschlag einzustellen.
-
-<sup>4</sup> Bei Vorhaben von erheblicher finanzieller Bedeutung sind, gestützt auf Wirtschaftlichkeitsuntersuchungen, in der Botschaft an den Kantonsrat die Folgekosten und deren Finanzierung auszuweisen.
-
-[^art_21-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 21 und 31 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt. 
-[^art_21-2]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
-[^art_21-3]: Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
+<sup>2</sup> Eine Ausgabe führt entweder zur Verminderung von Mitteln (Erfolgsrechnung) oder zur Vermehrung des Verwaltungsvermögens (Investitionsrechnung).
 
 ### § 22 <a id="art-22"></a>
 
-Zusatzkredit Reicht ein Sonderkredit nicht aus, so ist unter Vorbehalt von § 23 beim Kantonsrat ein Zusatzkredit anzufordern.
+8
 
-### § 23[^art_23-1] <a id="art-23"></a>
+### Ausgabenbewilligung
 
-12
+#### § 23 <a id="art-23"></a>
 
-[^art_23-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
+<sup>1</sup> Die Ausgabenbewilligung erfolgt a. bei freibestimmbaren Ausgaben ab 3 Millionen Franken durch Bewilligung eines Sonderkredites durch den Kantonsrat, b. bei freibestimmbaren Ausgaben unter 3 Millionen Franken und bei gebundenen Ausgaben durch Beschluss des Regierungsrates, des Ober- oder des Verwaltungsgerichtes.
 
-### § 24 <a id="art-24"></a>
+<sup>2</sup> Der Regierungsrat, das Obergericht und das Verwaltungsgericht können ihre Ausgabenbefugnisse in bestimmtem Ausmass an die ihnen unterstellten Organisationseinheiten übertragen.
 
-Kontrolle, Abrechnung und Verfall
+### Einheit der Materie
 
-<sup>1</sup> Über die Beanspruchung der Sonder- und Zusatzkredite hat die mit der Durchführung des Vorhabens betraute Dienststelle eine Kontrolle zu führen, aus welcher der Stand der eingegangenen und zur Vollendung des Vorhabens voraussichtlich noch erforderlichen Verpflichtungen sowie die geleisteten Zahlungen jederzeit ersichtlich sind.
+#### § 24 <a id="art-24"></a>
 
-<sup>2</sup> Die Abrechnung über die Beanspruchung von Sonder- und Zusatzkrediten ist dem Kantonsrat innert drei Jahren nach Inbetriebnahme des Werkes zur Genehmigung vorzulegen. Wird der Kredit bei der Bewilligung in seiner Höhe definitiv und abschliessend festgelegt, ist keine Abrechnung vorzulegen.[^art_24-1]
+<sup>1</sup> Die Ausgabenbefugnis bestimmt sich nach der Gesamtausgabe für den gleichen Gegenstand.
+
+<sup>2</sup> Ausgaben, die in einem sachlichen Zusammenhang zueinander stehen, dürfen nicht künstlich aufgeteilt werden.
+
+<sup>3</sup> Die Ausgabenbewilligung darf sich nur dann auf mehrere Gegenstände beziehen, wenn die Ausgaben sich gegenseitig bedingen oder einem gemeinsamen Zweck dienen, der zwischen ihnen eine enge sachliche Verbindung schafft.
+
+<sup>4</sup> Die Aufteilung einer Ausgabe in einen freibestimmbaren und einen gebundenen Anteil ist zulässig.
+
+### Wiederkehrende Ausgaben
+
+#### § 25 <a id="art-25"></a>
+
+Bei wiederkehrenden Ausgaben ist vom Gesamtbetrag der einzelnen Betreffnisse auszugehen. Ist dieser nicht feststellbar, ist der zehnfache Betrag einer Jahresausgabe massgebend.
+
+### 9
+
+#### § 26 <a id="art-26"></a>
+
+## 2. Sonder- und Zusatzkredit
+
+### § 27 <a id="art-27"></a>
+
+Sonderkredit
+
+<sup>1</sup> Der Sonderkredit ist die Ermächtigung des Kantonsrates, für ein bestimmtes Vorhaben bis zu einem bestimmten Betrag finanzielle Verpflichtungen einzugehen.
+
+<sup>2</sup> Ein Sonderkredit ist vor dem Eingehen von Verpflichtungen einzuholen.
+
+<sup>3</sup> Der Mittelbedarf für Sonderkredite ist in den jeweiligen Voranschlag einzustellen.
+
+### § 28 <a id="art-28"></a>
+
+Zusatzkredit
+
+<sup>1</sup> Reicht ein Sonderkredit nicht aus, ist beim Kantonsrat unter Vorbehalt von Absatz 2 rechtzeitig ein Zusatzkredit einzuholen.
+
+<sup>2</sup> Zusatzkredite brauchen nicht verlangt zu werden: a. für teuerungsbedingte Mehrausgaben, b.  für gebundene Ausgaben, c.  für nicht voraussehbare freibestimmbare Ausgaben, mit denen eine mit Sonderkredit bewilligte Kreditsumme bis zu 10 Prozent, aber höchstens um 1 Million Franken überschritten wird.
+
+<sup>3</sup> Ausgaben gemäss Absatz 2 sind dem Kantonsrat mit der Jahresrechnung zur Genehmigung zu unterbreiten.
+
+### § 29 <a id="art-29"></a>
+
+Kontrolle
+
+<sup>1</sup> Über die Beanspruchung der Sonder- und Zusatzkredite hat die mit der Durchführung des Vorhabens betraute Dienststelle eine Kontrolle zu führen.
+
+<sup>2</sup> In der Kontrolle werden der Stand der eingegangenen und der zur Vollendung des Vorhabens voraussichtlich noch erforderlichen Verpflichtungen sowie die geleisteten Zahlungen ausgewiesen.
+
+<sup>3</sup> Die Kontrolle über die Sonder- und Zusatzkredite ist in den Anhang der Jahresrechnung aufzunehmen.
+
+### § 30 <a id="art-30"></a>
+
+10
 
 <sup>3</sup> Ein nicht beanspruchter Sonderkredit verfällt.
 
-[^art_24-1]: Gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205), wurde in Absatz 2 ein zweiter Satz eingefügt. 
+## IV. Rechnungslegung
 
-## 5. Finanz-, Grundstück- und Raumbeschaffungsgeschäfte[^5_finanz_grundstück_und_raumbeschaffungs-1]
-
-[^5_finanz_grundstück_und_raumbeschaffungs-1]: Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
-
-### § 25 <a id="art-25"></a>
-
-Anleihen und Darlehen
-
-<sup>63</sup>
-
-Der Regierungsrat beschliesst die Aufnahme von Anleihen und Darlehen durch den Staat.
-
-### § 26 <a id="art-26"></a>
-
-Bürgschaftsverpflichtungen
-
-<sup>1</sup> Über Bürgschaftsverpflichtungen des Staates beschliesst der Regierungsrat.
-
-<sup>2</sup> Wenn die vom Staat zu übernehmenden Verpflichtungen den Betrag von einer Million Franken übersteigen, ist die Genehmigung des Kantonsrates erforderlich.
-
-### § 27[^art_27-1] <a id="art-27"></a>
-
-[^art_27-1]: Aufgehoben durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).
-
-### 13
-
-#### § 28 <a id="art-28"></a>
-
-<sup>2</sup> Aufgrund dieser Ermächtigung getätigte Rechtsgeschäfte bedürfen keiner Genehmigung des Kantonsrates. Der Regierungsrat hat jedoch Rechtsgeschäfte über den Erwerb von Grundstücken der Aufsichts- und Kontrollkommission zu melden.[^art_28-1]
-
-[^art_28-1]: Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
-
-#### § 29 <a id="art-29"></a>
-
-Übrige Finanzgeschäfte
-
-<sup>1</sup> Der Regierungsrat beschliesst über die Anlage des Finanzvermögens.[^art_29-1]
-
-<sup>2</sup> Die kreditrechtliche Befugnis zum Abschluss von Rechtsgeschäften über die Beteiligungen an Unternehmungen mit öffentlichen Aufgaben richtet sich unter Vorbehalt von Absatz 3 nach den Vorschriften über den Sonderkredit.
-
-<sup>3</sup> Über die Erhöhung bestehender Beteiligungen durch Ausübung von Bezugsrechten entscheidet der Regierungsrat.
-
-[^art_29-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).
-
-## 6. Staatsbeiträge und Programmvereinbarungen[^6_staatsbeiträge_und_programmvereinbarun-1]
-
-[^6_staatsbeiträge_und_programmvereinbarun-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
-
-### § 30 [^art_30-1] <a id="art-30"></a>
-
-Bewilligung und Ausrichtung von Staatsbeiträgen
-
-<sup>1</sup> Der Kantonsrat stellt im Voranschlag jährlich Mittel für die Staatsbeiträge bereit. Er kann diese Mittel für einzelne Sachbereiche in Sammelrubriken bewilligen. Die Zusicherung von Staatsbeiträgen ab 3 Millionen Franken bedarf nach Massgabe der Kantonsverfassung [^art_30-2]  eines Dekrets.
-
-<sup>2</sup> Für die Ausrichtung der Staatsbeiträge sind die Vorschriften des Staatsbeitragsgesetzes vom 17. September 1996 massgeblich, soweit nicht besondere eidgenössische, inter-
-
-<sup>71</sup>
-
-kantonale oder kantonale Vorschriften bestehen.
-
-[^art_30-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
-[^art_30-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt. 
+## 1. Zweck und Grundsätze
 
 ### § 31 <a id="art-31"></a>
 
-14
+Zweck Die Rechnungslegung vermittelt ein umfassendes, die tatsächlichen Verhältnisse wiedergebendes Bild der Vermögens-, Finanz- und Ertragslage des Kantons.
 
-§§ 32 und 33[^art_31-1]
+### § 32 <a id="art-32"></a>
 
-[^art_31-1]: Aufgehoben durch Staatsbeitragsgesetz vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275). 
+Grundsätze Die Rechnungslegung folgt den Grundsätzen der Verständlichkeit, der Wesentlichkeit, der Zuverlässigkeit, der Vergleichbarkeit, der Fortführung, der Bruttodarstellung und der Periodengerechtigkeit.
 
-## III. Organisation und Verfahren
+### § 33 <a id="art-33"></a>
 
-## 1. Finanzverwaltung
+Anwendbare Normen
 
-### 75
+<sup>1</sup> Die Rechnungslegung erfolgt nach allgemein anerkannten Normen der Rechnungslegung.
 
-#### § 34 <a id="art-34"></a>
+<sup>2</sup> Der Regierungsrat bezeichnet das anzuwendende Regelwerk und die Abweichungen davon in einer Verordnung.
 
-Finanzdepartement
+## 2. Jahresrechnung
 
-<sup>1</sup> Das Finanzdepartement leitet unter Aufsicht des Regierungsrates den Finanzhaushalt des Staates.
+### § 34 <a id="art-34"></a>
 
-<sup>2</sup> Es hat namentlich folgende Aufgaben und Befugnisse: a. Erlass von Weisungen an die Dienststellen über die Finanzverwaltung, b. Entwurf von Voranschlag und Nachtragskreditbegehren, Staatsrechnung und Integriertem Finanz- und Aufgabenplan zuhanden des Regierungsrates,[^art_34-1] c. Mitbericht an den Regierungsrat zu Vorlagen mit finanziellen Auswirkungen, d. periodische Überprüfung aller wiederkehrenden Ausgaben auf Notwendigkeit und Zweckmässigkeit, e. Bereitstellung der zur Erfüllung der Staatsaufgaben erforderlichen finanziellen Mittel, f. kurzfristige Anlage verfügbarer Mittel unter besonderer Berücksichtigung der Sicherheit.
+Allgemeines
 
-[^art_34-1]: Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
+<sup>1</sup> Die Jahresrechnung umfasst den Finanzhaushalt des Kantons.
 
-#### § 35[^art_35-1] <a id="art-35"></a>
+<sup>2</sup> Rechnungsjahr ist das Kalenderjahr.
 
-[^art_35-1]: Aufgehoben durch Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
+### 11
 
-### 15
+#### § 35 <a id="art-35"></a>
 
-### 80
+### Bilanz
 
 #### § 36 <a id="art-36"></a>
 
-<sup>2</sup> Die Kredite dürfen nur für die bewilligten Zwecke und im Rahmen des unerlässlichen Bedarfs verwendet werden.
+<sup>1</sup> Die Bilanz enthält auf der Aktivseite das Umlauf- und das Anlagevermögen, auf der Passivseite das Fremd- und das Eigenkapital.
 
-<sup>3</sup> Verwaltet eine Dienststelle Kredite, die den Bedürfnissen anderer Dienststellen dienen, so prüft sie deren Begehren auf ihre Notwendigkeit. Die den Kredit anfordernde Dienststelle trägt die Verantwortung für die Krediteinhaltung.
+<sup>2</sup> Das Umlaufvermögen umfasst das kurzfristig realisierbare Finanzvermögen. Das Anlagevermögen ist in das nicht kurzfristig realisierbare Finanzvermögen und das Verwaltungsvermögen gegliedert.
 
-<sup>4</sup> Der Regierungsrat bestimmt, bis zu welchem Betrag Dienststellen über Kredite verfügen können.[^art_36-1]
+<sup>3</sup> Das Verwaltungsvermögen umfasst die Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen.
 
-<sup>5</sup> … [^art_36-2]
+<sup>4</sup> Das Finanzvermögen umfasst alle übrigen Vermögenswerte.
 
-<sup>6</sup> Diese Vorschriften gelten auch für die Gerichte.
+<sup>5</sup> Das Fremdkapital umfasst laufende Verbindlichkeiten, kurz- und langfristige Finanzverbindlichkeiten, kurz- und langfristige Rückstellungen, passive Rechnungsabgrenzungen und Fonds, die nicht dem eigenen Recht unterstehen.
 
-… [^art_36-3]
+<sup>6</sup> Das Eigenkapital umfasst den Bilanzüberschuss oder -fehlbetrag, die Fonds des kantonalen Rechts und das übrige Eigenkapital.
 
-[^art_36-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
-[^art_36-2]: Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde Absatz 1 neu gefasst und Absatz 5 aufgehoben. 
-[^art_36-3]: Der Zwischentitel «2. Finanzkontrolle» und die §§ 37–42 wurden durch das Finanzkontrollgesetz vom 8. März 2004, in Kraft seit dem 1. Juni 2004 (G 2004 308), aufgehoben. 
+### Erfolgsrechnung
 
-## §§ 37–42 [^37_42_82-1]
+#### § 37 <a id="art-37"></a>
 
-[^37_42_82-1]: Der Zwischentitel «2. Finanzkontrolle» und die §§ 37–42 wurden durch das Finanzkontrollgesetz vom 8. März 2004, in Kraft seit dem 1. Juni 2004 (G 2004 308), aufgehoben. 
+<sup>1</sup> Die Erfolgsrechnung enthält den Aufwand und den Ertrag.
 
-## IV. Schlussbestimmungen
+<sup>2</sup> Die Erfolgsrechnung gliedert sich in a. das Ergebnis aus betrieblicher Tätigkeit, b. das Finanzergebnis, c. das ausserordentliche Ergebnis.
 
-### 84 85 86 .
+<sup>3</sup> Das Ergebnis aus betrieblicher Tätigkeit und das Finanzergebnis ergeben das ordentliche Ergebnis, welches dem Bilanzüberschuss oder -fehlbetrag gutgeschrieben oder belastet wird.
+
+<sup>4</sup> Aufwand und Ertrag gelten als ausserordentlich, wenn nicht mit ihnen gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen. Das ausserordentliche Ergebnis wird dem übrigen Eigenkapital gutgeschrieben oder belastet.
+
+### Investitionsrechnung
+
+#### § 38 <a id="art-38"></a>
+
+<sup>1</sup> Die Investitionsrechnung umfasst die Anlagen mit einer mehrjährigen Nutzungsdauer, die als Verwaltungsvermögen aktiviert werden.
+
+<sup>2</sup> Sie stellt die Investitionsausgaben den Investitionseinnahmen gegenüber.
+
+#### § 39 <a id="art-39"></a>
+
+12
+
+#### § 40 <a id="art-40"></a>
+
+Geldflussrechnung Die Geldflussrechnung informiert über die Herkunft und die Verwendung der finanziellen Mittel. Sie ist nach betrieblicher Tätigkeit, Investitions- und Finanzierungstätigkeit unterteilt.
+
+#### § 41 <a id="art-41"></a>
+
+Anhang Der Anhang der Jahresrechnung a. führt das für die Rechnungslegung angewandte Regelwerk samt Abweichungen auf, b. fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze, zusammen, c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten, d. enthält einen Beteiligungsspiegel und einen Bericht über die Eventualverpflichtungen, e. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage des Kantons von Bedeutung sind.
+
+## 3. Konsolidierte Rechnung
+
+### § 42 <a id="art-42"></a>
+
+Konsolidierungskreis
+
+<sup>1</sup> Die Konsolidierung orientiert sich an der Beherrschung sowie der Wesentlichkeit von Aufwand, Ertrag, Vermögen oder Schulden. Die konsolidierte Rechnung umfasst nebst dem kantonalen Finanzhaushalt a. die Universität Luzern, b. die Lustat Statistik Luzern, c. das Luzerner Kantonsspital, d. die Luzerner Psychiatrie, e. den Verkehrsverbund Luzern.
+
+<sup>2</sup> Auf die Konsolidierung einer Organisation kann verzichtet werden, wenn durch deren Besonderheiten die Transparenz, Übersichtlichkeit oder Aussagekraft der konsolidierten Rechnung beeinträchtigt würde.
+
+### 13
 
 #### § 43 <a id="art-43"></a>
 
-Aufhebung bisherigen Rechts Durch dieses Gesetz werden aufgehoben: a. das Finanzgesetz vom 9. März 1859,[^art_43-1] b. das Dekret über die Einführung der Finanzkontrolle vom 4. Februar 1947, c. das Reglement über die Finanzkontrolle des Kantons Luzern vom 13. Juni 1947, d. die §§ 90, 91 und 92 des Grossratsgesetzes vom 28. Juni 1976
-
-[^art_43-1]: G III 231 und Z II 341
-
 #### § 44 <a id="art-44"></a>
+
+Konsolidierungsmethode
+
+<sup>1</sup> Die Konsolidierung wird nach der Methode der Vollkonsolidierung durchgeführt.
+
+<sup>2</sup> Der Regierungsrat kann für konsolidierte Organisationen Vorschriften über die Rechnungslegung erlassen.
+
+<sup>3</sup> Die konsolidierte Rechnung wird nach den gleichen Rechnungslegungsgrundsätzen erstellt wie die Jahresrechnung.
+
+<sup>4</sup> Für die Bewertung von Anteilen an Organisationen, auf die ein massgeblicher Einfluss besteht, die gemeinschaftlich geführt werden oder die gemäss § 42 Absatz 2 von der Konsolidierung ausgenommen sind, kann der Regierungsrat vorschreiben, dass das anteilige Eigenkapital und der anteilige Erfolg von Beteiligungen in der konsolidierten Rechnung abzubilden sind.
+
+## 4. Bilanzierung und Bewertung
+
+### § 45 <a id="art-45"></a>
+
+Bilanzierungsgrundsätze
+
+<sup>1</sup> Vermögensteile werden aktiviert, wenn a. sie einen künftigen wirtschaftlichen Nutzen hervorbringen oder ihre Nutzung zur Erfüllung öffentlicher Aufgaben vorgesehen ist und b.  ihr Wert zuverlässig ermittelt werden kann.
+
+<sup>2</sup> Verpflichtungen werden passiviert, wenn ihr Ursprung in einem Ereignis der Vergangenheit liegt, ein Mittelabfluss zu ihrer Erfüllung sicher oder wahrscheinlich ist und dessen Höhe geschätzt werden kann.
+
+### § 46 <a id="art-46"></a>
+
+Bewertungsgrundsätze
+
+<sup>1</sup> Positionen des Finanzvermögens werden zum Verkehrswert bilanziert.
+
+<sup>2</sup> Positionen des Verwaltungsvermögens werden zum Anschaffungswert abzüglich der Abschreibung oder, wenn tiefer liegend, zum Verkehrswert bilanziert.
+
+### § 47 <a id="art-47"></a>
+
+14
+
+## V. Zuständigkeiten
+
+### § 48 <a id="art-48"></a>
+
+Regierungsrat
+
+<sup>1</sup> Der Regierungsrat ist insbesondere zuständig für a. den Aufgaben- und Finanzplan mit dem Entwurf des Voranschlags, b. den Jahresbericht mit der Jahresrechnung, c. die Bewirtschaftung der Anlagen des Finanzvermögens, einschliesslich des Erwerbs und der Veräusserung von Grundstücken, d. die Zweckänderung von Verwaltungsvermögen, e. die Umwandlung von nicht mehr benötigtem Verwaltungsvermögen in Finanzvermögen; vorbehalten bleibt die Entwidmung durch Aufhebung eines Beschlusses im Kompetenzbereich des Kantonsrates, f. den Abschluss von Programmvereinbarungen mit dem Bund.
+
+<sup>2</sup> Er erlässt eine Vollzugsverordnung zu diesem Gesetz.
+
+### § 49 <a id="art-49"></a>
+
+Departemente, Gerichte und Staatskanzlei Die Departemente, die Gerichte und die Staatskanzlei sind insbesondere zuständig für a. die bestimmungsgemässe Verwendung der Kredite, b. die Geltendmachung finanzieller Ansprüche gegenüber Dritten, c. die vorschriftsgemässe Belegerstellung, Belegarchivierung und Inventarführung, soweit keine andere Stelle damit beauftragt ist, d. die Bereitstellung der Unterlagen und Abrechnungen für die Rechnungslegung.
+
+### 15
+
+#### § 50 <a id="art-50"></a>
+
+## VI. Schlussbestimmungen
+
+### wird aufgehoben.
+
+#### § 51 <a id="art-51"></a>
+
+Aufhebung bisherigen Rechts Das Finanzhaushaltgesetz vom 13. September 1977[^art_51-1]
+
+[^art_51-1]: G 1977 138 und G 1978 34 (SRL Nr. 600). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 
+
+### geändert: 5 , 6 ,
+
+### 8 , 9 , , 10 11 , 12 , . 13
+
+#### § 52 <a id="art-52"></a>
+
+Änderung von Erlassen Die folgenden Erlasse werden gemäss Anhang[^art_52-1] a. Organisationsgesetz vom 13. März 1995 b. Kantonsratsgesetz vom 28. Juni 1976 c. Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 [^art_52-2] , d. Kulturförderungsgesetz vom 13. September 1994 e. Universitätsgesetz vom 17. Januar 2000 f. Staatsbeitragsgesetz vom 17. September 1996 g. Finanzkontrollgesetz vom 8. März 2004 h. Umwandlungsgesetz vom 8. Mai 2000 i. Spitalgesetz vom 11. September 2006
+
+[^art_52-1]: Die Erlassänderungen, die der Kantonsrat am 13. September 2010 zusammen mit dem Gesetz über die Steuerung der Finanzen und Leistungen beschlossen hat, bilden gemäss § 52 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 27. November 2010 in der Gesetzessammlung veröffentlicht wurde (G 2010 268). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
+[^art_52-2]: SRL Nr. 260 (G 2010 129)
+
+#### § 53 <a id="art-53"></a>
 
 16
 
-#### § 44a<sup>87</sup> <a id="art-44a"></a>
+#### § 54 <a id="art-54"></a>
 
-Altrechtlich aktivierte Bilanzfehlbeträge Die vor dem Inkrafttreten der Gesetzesänderung vom 3. Juli 2000 <sup>88</sup>  aktivierten Bilanzfehlbeträge werden bis zu ihrer vollständigen Tilgung weiterhin mit mindestens 10 Prozent vom Restbuchwert abgeschrieben.
+Inkrafttreten Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum<sup>14</sup> .
 
-#### § 45 <a id="art-45"></a>
+Luzern, 13. September 2010
 
-Inkrafttreten Dieses Gesetz tritt am 1. Januar 1978 in Kraft. Es unterliegt dem fakultativen Referendum<sup>89</sup> .
+Im Namen des Kantonsrates Der Präsident: Hans Luternauer Der Staatsschreiber: Markus Hodel
 
-Luzern, 13. September 1977
-
-Im Namen des Grossen Rates Der Präsident: Manfred Aregger Der Staatsschreiber: Franz Schwegler
-
-<sup>87</sup> <sup>Eingefügt durch Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).</sup>
-
-<sup>88</sup> <sup>K 2000 1738 und G 2000 359</sup>
-
-<sup>89</sup> <sup>Dieses Gesetz wurde am 17. September 1977 im Kantonsblatt veröffentlicht (K 1977 1043). Die Refe-</sup> rendumsfrist lief am 16. November 1977 unbenützt ab.
+<sup>14</sup> <sup>Die Referendumsfrist lief am 17. November 2010 unbenützt ab (K 2010 3367).</sup>
