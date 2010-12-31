@@ -3,119 +3,113 @@ canton: "LU"
 nr: "283"
 title: "Richtlinie über die in der «Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen» vorgesehenen Examen"
 link: "https://srl.lu.ch/app/de/texts_of_law/283"
-version_date: "2007-01-25"
+version_date: "2011-01-01"
 type: "Anderes"
 adopted: "2010-11-24"
 in_force_since: "2003-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 283 Richtlinie über die in der «Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen» vorgesehenen Examen 
+# Richtlinie über die in der «Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen» vorgesehenen Examen
 
-## vom 15. Juli 2002* (Stand 25. Januar 2007)
+vom 24.11.2010 (Stand 01.01.2011)
 
 Die Anwaltsprüfungskommission des Kantons Luzern,
 
-gestützt auf § 18 Absatz 2 der Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen (APV) vom 16. Mai 2002[^vom_15_juli_2002_stand_25_januar_2007-1]
+gestützt auf § 18 Absatz 2 der Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen (APV) vom 16. Mai 2002[^preamble-1],
 
 beschliesst:
 
-[^vom_15_juli_2002_stand_25_januar_2007-1]: SRL Nr. 282
+[^preamble-1]: SRL Nr. [282](https://srl.lu.ch/data/282/de)
 
-## I. Anwaltsprüfung
+## 1 Anwaltsprüfung
 
-### ,
-
-#### § 1 <a id="art-1"></a>
-
-Grundsatz
+### § 1 Grundsatz <a id="art-1"></a>
 
 <sup>1</sup> Den Kandidatinnen und Kandidaten können grundsätzlich Aufgaben und Fragen aus allen Rechtsbereichen gestellt werden.
 
 <sup>2</sup> Bei den in den §§ 2 ff. genannten Rechtsbereichen und Erlassen müssen die Kandidatinnen und Kandidaten die wichtigsten Grundsätze und Regelungen darlegen können. In diesen Bereichen müssen sie die grundlegenden Entscheide sowohl des Bundesgerichts als auch des Obergerichts und des Verwaltungsgerichts des Kantons Luzern kennen.
 
-#### § 2 <a id="art-2"></a>
+### § 2 Prüfungsfach «eidgenössisches und kantonales Privatrecht» <a id="art-2"></a>
 
-2
+<sup>1</sup> Das Schwergewicht im Prüfungsfach «eidgenössisches und kantonales Privatrecht» liegt bei folgenden Erlassen: ZGB[^art_2-1], OR[^art_2-2], IPRG[^art_2-3] (materiellrechtliche Vorschriften), SVG[^art_2-4] (haftpflicht- und versicherungsrechtliche Bestimmungen), EGZGB[^art_2-5].
 
-### Prüfungsfach «eidgenössisches und kantonales Zivilprozess- und Schuldbetreibungs- und Konkursrecht» [^prüfungsfach_eidgenössisches_und_kantona-1], BGG[^prüfungsfach_eidgenössisches_und_kantona-2]
+[^art_2-1]: SR 210
+[^art_2-2]: SR 220
+[^art_2-3]: SR 291
+[^art_2-4]: SR 741.01
+[^art_2-5]: SRL Nr. 200
 
-[^prüfungsfach_eidgenössisches_und_kantona-1]: SR 281.1
-[^prüfungsfach_eidgenössisches_und_kantona-2]: SR 173.110
+### § 3 Prüfungsfach «eidgenössisches und kantonales Zivilprozess- und Schuldbetreibungs- und Konkursrecht» <a id="art-3"></a>
 
-### .
+<sup>1</sup> Das Schwergewicht im Prüfungsfach «eidgenössisches und kantonales Zivilprozess- und Schuldbetreibungs- und Konkursrecht» liegt bei folgenden Erlassen: ZPO[^art_3-1], SchKG[^art_3-2], BGG[^art_3-3] (Rechtsmittel gegen Entscheide in Zivil- und Schuldbetreibungs- und Konkurssachen), IPRG[^art_3-4] (verfahrensrechtliche Vorschriften), LugÜ[^art_3-5], OGB[^art_3-6] (Organisation in Zivil- und Betreibungs- und Konkurssachen), EGSchKG[^art_3-7], KoV[^art_3-8].
 
-#### § 3[^art_3-1] <a id="art-3"></a>
-
-Das Schwergewicht im Prüfungsfach «eidgenössisches und kantonales Zivilprozess- und Schuldbetreibungs- und Konkursrecht» liegt bei folgenden Erlassen: SchKG (Rechtsmittel gegen Entscheide in Zivilsachen und Schuldbetreibungs- und Konkurssachen), GestG[^art_3-2], IPRG[^art_3-3] (verfahrensrechtliche Vorschriften), LugÜ[^art_3-4], GOG[^art_3-5], ZPO[^art_3-6], EGSchKG[^art_3-7], GSMP[^art_3-8], AGG[^art_3-9], KoG[^art_3-10], KoV[^art_3-11]
-
-[^art_3-1]: Fassung gemäss Änderung vom 25. Januar 2007, in Kraft seit dem 25. Januar 2007 (G 2007 3).
-[^art_3-2]: SR 272
-[^art_3-3]: SR 291
-[^art_3-4]: SR 0.275.11
-[^art_3-5]: SRL Nr. 260
-[^art_3-6]: SRL Nr. 260a
+[^art_3-1]: SR 272
+[^art_3-2]: SR 281.1
+[^art_3-3]: SR 173.110
+[^art_3-4]: SR 291
+[^art_3-5]: SR 0.275.12
+[^art_3-6]: SRL Nr. 260
 [^art_3-7]: SRL Nr. 290
-[^art_3-8]: SRL Nr. 263
-[^art_3-9]: SRL Nr. 275
-[^art_3-10]: SRL Nr. 264
-[^art_3-11]: SRL Nr. 265
+[^art_3-8]: SRL Nr. 265
 
-### Prüfungsfach «eidgenössisches und kantonales Straf- und Strafprozessrecht» [^prüfungsfach_eidgenössisches_und_kantona-3], SVG[^prüfungsfach_eidgenössisches_und_kantona-4] (strafrechtliche Bestimmun- .
+### § 4 Prüfungsfach «eidgenössisches und kantonales Straf- und Strafprozessrecht» <a id="art-4"></a>
 
-[^prüfungsfach_eidgenössisches_und_kantona-3]: SR 311.0
-[^prüfungsfach_eidgenössisches_und_kantona-4]: SR 741.01
+<sup>1</sup> Das Schwergewicht im Prüfungsfach «eidgenössisches und kantonales Straf- und Strafprozessrecht» liegt bei folgenden Erlassen: StGB[^art_4-1], JStG[^art_4-2], SVG[^art_4-3] (strafrechtliche Bestimmungen), StPO[^art_4-4], JStPO[^art_4-5], BGG[^art_4-6] (Rechtsmittel gegen Entscheide in Strafsachen), OHG[^art_4-7], EMRK[^art_4-8] (für das Strafverfahren relevante Vorschriften), OGB[^art_4-9] (Organisation in Strafsachen), SMG[^art_4-10], Justizvollzugsverordnung[^art_4-11].
 
-#### § 4 [^art_4-1] <a id="art-4"></a>
+[^art_4-1]: SR 311.0
+[^art_4-2]: SR 311.1
+[^art_4-3]: SR 741.01
+[^art_4-4]: SR 312.0
+[^art_4-5]: SR 312.1
+[^art_4-6]: SR 173.110
+[^art_4-7]: SR 312.5
+[^art_4-8]: SR 0.101
+[^art_4-9]: SRL Nr. 260
+[^art_4-10]: SRL Nr. 305
+[^art_4-11]: SRL Nr. 327
 
-Das Schwergewicht im Prüfungsfach «eidgenössisches und kantonales Straf- und Strafprozessrecht» liegt bei folgenden Erlassen: StGB gen), BGG[^art_4-2] (Rechtsmittel gegen Entscheide in Strafsachen), OHG[^art_4-3], EMRK[^art_4-4] (für das Strafverfahren relevante Vorschriften), StPO[^art_4-5]
+### § 5 Prüfungsfach «eidgenössisches und kantonales Staats- und Verwaltungsrecht» <a id="art-5"></a>
 
-[^art_4-1]: Fassung gemäss Änderung vom 25. Januar 2007, in Kraft seit dem 25. Januar 2007 (G 2007 3).
-[^art_4-2]: SR 173.110
-[^art_4-3]: SR 312.5
-[^art_4-4]: SR 0.101
-[^art_4-5]: SRL Nr. 305
+<sup>1</sup> Das Schwergewicht im Prüfungsfach «eidgenössisches und kantonales Staats- und Verwaltungsrecht» liegt bei folgenden Rechtsbereichen:
 
-### 3
-
-### (siehe § 9 [Inkrafttreten]). 31
-
-#### § 5 <a id="art-5"></a>
-
-Kantons und der Gemeinden; dabei werden die Kenntnisse der verfassungsrechtlichen Grundlagen (Grundrechte) und der Grundprinzipien des materiellen Verwaltungsrechts vorausgesetzt, b. eidgenössisches und kantonales Verfahrensrecht, Prinzipien des Verwaltungsverfahrens und der Verwaltungsrechtspflege; im Vordergrund stehen die folgenden Erlasse: BGG[^art_5-1] (Rechtsmittel gegen Entscheide in Angelegenheiten des öffentlichen Rechts), VwVG[^art_5-2], VRG[^art_5-3],[^art_5-4] c. allgemeiner Teil des Sozialversicherungsrechts/ATSG
+- a. eidgenössisches und kantonales Planungs- und Baurecht, eidgenössisches und kantonales Enteignungsrecht, kantonales Steuer- und Abgaberecht, Umweltschutzrecht, Staatshaftungsrecht, öffentliche Sachen und deren Nutzung, Organisationsrecht des Kantons und der Gemeinden; dabei werden die Kenntnisse der verfassungsrechtlichen Grundlagen (Grundrechte) und der Grundprinzipien des materiellen Verwaltungsrechts vorausgesetzt,
+- b. eidgenössisches und kantonales Verfahrensrecht, Prinzipien des Verwaltungsverfahrens und der Verwaltungsrechtspflege; im Vordergrund stehen die folgenden Erlasse: BGG[^art_5-1] (Rechtsmittel gegen Entscheide in Verwaltungssachen), VwVG[^art_5-2], VRG[^art_5-3],
+- c. allgemeiner Teil des Sozialversicherungsrechts/ATSG[^art_5-4].
 
 [^art_5-1]: SR 173.110
 [^art_5-2]: SR 172.021
 [^art_5-3]: SRL Nr. 40
-[^art_5-4]: Fassung gemäss Änderung vom 25. Januar 2007, in Kraft seit dem 25. Januar 2007 (G 2007 3).
+[^art_5-4]: SR 830.1
 
-#### § 6 <a id="art-6"></a>
+### § 6 Prüfungsfach «Anwaltsrecht» <a id="art-6"></a>
 
-Prüfungsfach «Anwaltsrecht» Das Schwergewicht im Prüfungsfach «Anwaltsrecht» liegt bei folgenden Rechtsbereichen: vertragliche Beziehungen zwischen Anwalt und Klient (inkl. Honorarfragen und Parteientschädigungen), eidgenössisches und kantonales Anwaltsgesetz (samt Verordnungen), Standesregeln, Berufsgeheimnis, unentgeltliche Rechtspflege und Pflichtverteidigung.
+<sup>1</sup> Das Schwergewicht im Prüfungsfach «Anwaltsrecht» liegt bei folgenden Rechtsbereichen: vertragliche Beziehungen zwischen Anwalt und Klient (inkl. Honorarfragen und Parteientschädigungen), eidgenössisches und kantonales Anwaltsgesetz (samt Verordnungen), Standesregeln, Berufsgeheimnis, unentgeltliche Rechtspflege sowie notwendige und amtliche Verteidigung.
 
-## II. Andere Prüfungen
+## 2 Andere Prüfungen
 
-### § 7 <a id="art-7"></a>
+### § 7 Eignungsprüfung (Art. 31 BGFA[^2_andere_prüfungen-1]) <a id="art-7"></a>
 
-Eignungsprüfung (Art. 31 BGFA[^art_7-1])[^art_7-2] Es gelten für diese Prüfung die gleichen Schwergewichte wie für die Anwaltsprüfung, wobei allerdings besonderes Gewicht auf das kantonale Recht gelegt wird.
+<sup>1</sup> Es gelten für diese Prüfung die gleichen Schwergewichte wie für die Anwaltsprüfung, wobei allerdings besonderes Gewicht auf das kantonale Recht gelegt wird.
 
-[^art_7-1]: SR 935.61
-[^art_7-2]: Fassung gemäss Änderung vom 25. Januar 2007, in Kraft seit dem 25. Januar 2007 (G 2007 3).
+[^2_andere_prüfungen-1]: SR [935.61](https://db.clex.ch/link/Bund/935.61/de)
 
-### § 8 <a id="art-8"></a>
+### § 8 Prüfungsgespräch (Art. 32 BGFA[^art_7-1]) <a id="art-8"></a>
 
-4
+<sup>1</sup> Das Prüfungsgespräch erstreckt sich im Wesentlichen auf das kantonale Recht, wobei in diesem Rahmen besonderes Gewicht auf die Gesetze und Rechtsbereiche gelegt wird, die das Schwergewicht der Anwaltsprüfung bilden.
 
-## III. Schlussbestimmungen
+[^art_7-1]: SR [935.61](https://db.clex.ch/link/Bund/935.61/de)
 
-### § 9 <a id="art-9"></a>
+## 3 Schlussbestimmungen
 
-Inkrafttreten
+### § 9 Aufhebung eines Erlasses <a id="art-9"></a>
 
-<sup>1</sup> Diese Richtlinie tritt – mit Ausnahme von § 5 Unterabsatz c – am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Richtlinie über die in der «Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen» vorgesehenen Examen vom 15. Juli 2002[^art_9-1] wird aufgehoben.
 
-<sup>2</sup> § 5 Unterabsatz c dieser Richtlinie tritt am 1. Januar 2004 in Kraft.
+[^art_9-1]: G 2002 207 (SRL Nr. 283)
 
-Luzern, 15. Juli 2002
+### § 10 Inkrafttreten <a id="art-10"></a>
 
-Im Namen der Anwaltsprüfungskommission Der Präsident: Heiner Eiholzer Der Aktuar: Beat Huser
+<sup>1</sup> Diese Richtlinie tritt am 1. Januar 2011 in Kraft.
+
+G 2010 302
