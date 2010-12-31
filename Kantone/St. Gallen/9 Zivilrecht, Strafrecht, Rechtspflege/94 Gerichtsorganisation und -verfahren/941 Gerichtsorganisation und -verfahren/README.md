@@ -2,20 +2,19 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [941.1](941.1%20Gerichtsgesetz%20%28GerG%29.md) | Gerichtsgesetz | GerG | 2006-01-24 | 2009-06-01 |
+| [941.1](941.1%20Gerichtsgesetz%20%28GerG%29.md) | Gerichtsgesetz | GerG | 2006-01-24 | 2011-01-01 |
 | [941.10](941.10%20Kantonsratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20Richter.md) | Kantonsratsbeschluss über die Zahl der Richter |  | 2005-06-01 | 2008-06-01 |
 | [941.112](941.112%20Verordnung%20%C3%BCber%20die%20Schlichtungsbeh%C3%B6rden.md) | Verordnung über die Schlichtungsbehörden |  | 2003-07-01 | 2009-06-01 |
-| [941.113](941.113%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Verwaltungsrekurskommission.md) | Verordnung über die Organisation der Verwaltungsrekurskommission |  | 2004-10-01 | 2010-10-01 |
+| [941.113](941.113%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Verwaltungsrekurskommission.md) | Verordnung über die Organisation der Verwaltungsrekurskommission |  | 2004-10-01 | 2011-01-01 |
 | [941.114](941.114%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Versicherungsgerichtes.md) | Verordnung über die Organisation des Versicherungsgerichtes |  | 2005-06-01 | 2005-06-01 |
-| [941.12](941.12%20Gerichtskostentarif%20%28GKV%29.md) | Gerichtskostentarif | GKV | 2003-07-01 | 2009-06-01 |
+| [941.12](941.12%20Gerichtskostenverordnung%20%28GKV%29.md) | Gerichtskostenverordnung | GKV | 2003-07-01 | 2011-01-01 |
 | [941.13](941.13%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nicht%20fest%20angestellten%20Richterinnen%E2%80%A6%20%28Entsch%C3%A4digungsverordnung%29.md) | Verordnung über die Entschädigung der nicht fest angestellten Richterinnen und Richter sowie der Mitglieder der Schlichtungsbehörden (Entschädigungsverordnung) |  | 2003-07-01 | 2009-06-01 |
 | [941.21](941.21%20Gerichtsordnung%20%28GO%29.md) | Gerichtsordnung | GO | 2003-07-01 | 2009-06-01 |
 | [941.22](941.22%20Reglement%20%C3%BCber%20Organisation%20und%20Gesch%C3%A4ftsgang%20des%20Verwaltungsgerichtes%20sowie%20%C3%BCber%20die%20Aufsicht%E2%80%A6.md) | Reglement über Organisation und Geschäftsgang des Verwaltungsgerichtes sowie über die Aufsicht über das Versicherungsgericht und die Verwaltungsrekurskommission |  | 1988-04-27 | 1988-04-27 |
 | [941.223](941.223%20Reglement%20%C3%BCber%20den%20Gesch%C3%A4ftsgang%20der%20Verwaltungsrekurskommission.md) | Reglement über den Geschäftsgang der Verwaltungsrekurskommission |  | 2001-03-01 | 2010-12-02 |
-| [941.224](941.224%20Reglement%20%C3%BCber%20den%20Gesch%C3%A4ftsgang%20des%20Versicherungsgerichtes.md) | Reglement über den Geschäftsgang des Versicherungsgerichtes |  | 2004-11-01 | 2004-11-01 |
