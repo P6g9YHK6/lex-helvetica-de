@@ -2,9 +2,9 @@
 canton: "LU"
 nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
-short: "Personalgesetz, PG"
+short: "Personalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2010-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 51 Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) 
 
-## vom 26. Juni 2001* (Stand 1. August 2010)
+## vom 26. Juni 2001* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000[^vom_26_juni_2001_stand_1_august_2010-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000[^vom_26_juni_2001_stand_1_januar_2011-1] ,
 
 beschliesst:
 
-[^vom_26_juni_2001_stand_1_august_2010-1]: GR 2001 429
+[^vom_26_juni_2001_stand_1_januar_2011-1]: GR 2001 429
 
 ## I. Allgemeine Bestimmungen
 
@@ -31,9 +31,11 @@ beschliesst:
 
 <sup>2</sup> Nicht angewendet wird dieses Gesetz auf a. die Mitglieder der parlamentarischen Vertretungen der Stimmberechtigten, b. die Mitglieder des Regierungsrates, c. die vollamtlichen und die hauptamtlichen Richterinnen und Richter des Ober- und des Verwaltungsgerichts.
 
-<sup>3</sup> Der Regierungsrat kann durch Verordnung die Dienstverhältnisse für besondere Funktionen, insbesondere für Mitglieder von Kommissionen, für Angestellte im Nebenamt und für Arbeitsverhältnisse mit Ausbildungscharakter, abweichend von diesem Gesetz regeln. 2
+<sup>3</sup> Der Regierungsrat kann durch Verordnung die Dienstverhältnisse für besondere Funktionen, insbesondere für Mitglieder von Kommissionen, für Angestellte im Nebenamt und für Arbeitsverhältnisse mit Ausbildungscharakter, abweichend von diesem Gesetz regeln.
 
-<sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen und die Fachpersonen der schulischen Dienste; sie gilt jedoch für die an den Musikschulen tätigen Angestellten unter Vorbehalt der anstellungsrechtlichen Minimalbestimmungen zur Lohneinreihung und zur Arbeitszeit. Die §§ 65, 68 und 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden.[^art_1-1]
+<sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht 2
+
+für die Lehrpersonen und die Fachpersonen der schulischen Dienste; sie gilt jedoch für die an den Musikschulen tätigen Angestellten unter Vorbehalt der anstellungsrechtlichen Minimalbestimmungen zur Lohneinreihung und zur Arbeitszeit. Die §§ 65, 68 und 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden.[^art_1-1]
 
 <sup>5</sup> Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–36 und 60 sind sinngemäss anzuwenden. § 22 gilt nicht für die Mitglieder der obersten Verwaltungsbehörden der übrigen Gemeinwesen und der ihnen gleichgestellten Behörden und Kommissionen.[^art_1-2]
 
@@ -308,7 +310,7 @@ Nicht lohnrelevante Anerkennungen Der Regierungsrat kann die Ausrichtung von nic
 
 #### § 37 <a id="art-37"></a>
 
-<sup>1</sup> Die Angestellten haben Anspruch auf Geburts-, Kinder- und Ausbildungszulagen . gemäss dem Gesetz über die Familienzulagen[^art_37-1]
+<sup>1</sup> Die Angestellten haben Anspruch auf Geburts-, Kinder- und Ausbildungszulagen gemäss dem Gesetz über die Familienzulagen[^art_37-1] .
 
 <sup>2</sup> Der Regierungsrat regelt eine besondere Sozialzulage. 13
 
@@ -544,9 +546,10 @@ Der Kanton stellt im Rahmen der verfügbaren Kredite eine beschränkte Anzahl Ar
 
 #### § 66 <a id="art-66"></a>
 
-Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung Zuständig für die Wahl sowie für die Beendigung und die Umgestaltung des Arbeitsverhältnisses ist unter Vorbehalt abweichender Bestimmungen: a. der Regierungsrat für die durch Verordnung bezeichneten Angestellten, die Vorsteherin oder der Vorsteher der Dienststellen für die übrigen Angestellten, b. die obersten Gerichtsbehörden für ihre Angestellten und für die Angestellten der erstinstanzlichen Zivil- und Strafgerichte, das Obergericht kann durch Verordnung festlegen, welche Wahlen die erstinstanzlichen Zivil- und Strafgerichte selber vornehmen, c. die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften, d. die Schulpflege oder ein anderes von der Gemeinde bestimmtes Organ für die Lehrpersonen und die Fachpersonen der schulischen Dienste an den öffentlichen Schulen der Gemeinden, die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons[^art_66-1] .
+Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung Zuständig für die Wahl sowie für die Beendigung und die Umgestaltung des Arbeitsverhältnisses ist unter Vorbehalt abweichender Bestimmungen: a. der Regierungsrat für die durch Verordnung bezeichneten Angestellten, die Vorsteherin oder der Vorsteher der Dienststellen für die übrigen Angestellten, b. die obersten Gerichtsbehörden für ihre Angestellten und für die Angestellten der ihnen unterstellten Gerichte und Organisationseinheiten. Das Obergericht legt durch Verordnung fest, welche personalrechtlichen Entscheide die ihm unterstellten Gerichte und Organisationseinheiten selber vornehmen,[^art_66-1] c. die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften, d. die Schulpflege oder ein anderes von der Gemeinde bestimmtes Organ für die Lehrpersonen und die Fachpersonen der schulischen Dienste an den öffentlichen Schulen der Gemeinden, die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons[^art_66-2] .
 
-[^art_66-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_66-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^art_66-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 #### § 67 Zuständige Behörde für die übrigen personalrechtlichen Entscheide <a id="art-67"></a>
 
@@ -554,7 +557,9 @@ Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung Zuständ
 
 <sup>2</sup> Wurde die oder der Angestellte durch den Regierungsrat gewählt, ist die Vorsteherin oder der Vorsteher des Departementes, dessen Dienstaufsicht die oder der Angestellte untersteht, für die übrigen personalrechtlichen Entscheide zuständig. Personalrechtliche Entscheide im Sinn von § 70 Absatz 1 erlässt der Regierungsrat.
 
-<sup>3</sup> Wurde die oder der Angestellte von einem gesetzgebenden Organ gewählt, ist die oberste Dienstaufsichtsbehörde für die übrigen personalrechtlichen Entscheide zuständig. Ist der Regierungsrat oberste Dienstaufsichtsbehörde, gilt Absatz 2.
+<sup>3</sup> Wurde die oder der Angestellte von einem gesetzgebenden Organ gewählt, ist die oberste Dienstaufsichtsbehörde für die übrigen personalrechtlichen Entscheide zuständig. Ist der Regierungsrat oberste Dienstaufsichtsbehörde, gilt Absatz 2. Für die dem Obergericht unterstellten Gerichte und Organisationseinheiten gilt die Verordnung des Obergerichts.[^art_67-1]
+
+[^art_67-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ### 3. Rechtsschutz
 
@@ -584,9 +589,11 @@ Beschwerde gegen personalrechtliche Entscheide der Verwaltungsbehörden
 
 [^art_70-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
-#### § 71 <a id="art-71"></a>
+#### § 71[^art_71-1] <a id="art-71"></a>
 
-Beschwerde gegen personalrechtliche Entscheide der Gerichtsbehörden Personalrechtliche Entscheide des Obergerichts können beim Verwaltungsgericht, jene der anderen Gerichte beim Obergericht mit Verwaltungsgerichtsbeschwerde angefochten werden. Das zuständige Gericht überprüft auch das Ermessen.
+Beschwerde gegen personalrechtliche Entscheide der Gerichtsbehörden Personalrechtliche Entscheide des Obergerichts können beim Verwaltungsgericht, jene der anderen Gerichte und der dem Obergericht unterstellten Organisationseinheiten beim Obergericht mit Verwaltungsgerichtsbeschwerde angefochten werden. Das zuständige Gericht überprüft auch das Ermessen.
+
+[^art_71-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 #### § 72 <a id="art-72"></a>
 
