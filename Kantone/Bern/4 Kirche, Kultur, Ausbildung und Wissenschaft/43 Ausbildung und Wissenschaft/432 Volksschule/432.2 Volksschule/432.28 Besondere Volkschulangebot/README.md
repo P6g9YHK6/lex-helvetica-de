@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [432.281](432.281%20Verordnung%20%C3%BCber%20die%20Sonderschulung%20von%20invaliden%20Kindern%20und%20Jugendlichen%20%28SSV%29.md) | Verordnung über die Sonderschulung von invaliden Kindern und Jugendlichen | SSV | 2008-01-01 | 2008-01-01 |
-| [432.281.3](432.281.3%20Direktionsverordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Transporte%20von%20invaliden%20Kindern%E2%80%A6%20%28ETS%20DV%29.md) | Direktionsverordnung über die Entschädigung der Transporte von invaliden Kindern und Jugendlichen im Bereich Sonderschulung | ETS DV | 2008-01-01 | 2008-01-01 |
+| [432.281.3](432.281.3%20Direktionsverordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Transporte%20von%20invaliden%20Kindern%E2%80%A6%20%28ETS%20DV%29.md) | Direktionsverordnung über die Entschädigung der Transporte von invaliden Kindern und Jugendlichen im Bereich Sonderschulung | ETS DV | 2008-01-01 | 2011-01-01 |

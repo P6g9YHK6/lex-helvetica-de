@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -14,9 +14,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [620.0](620.0%20Gesetz%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLG%29.md) | Gesetz über die Steuerung von Finanzen und Leistungen | FLG | 2005-01-01 | 2010-06-01 |
-| [620.01](620.01%20Dekret%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20Gerichtsbeh%C3%B6rden.md) | Dekret über die Besondere Rechnung der Gerichtsbehörden |  | 2005-01-01 | 2005-01-01 |
-| [621.1](621.1%20Verordnung%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLV%29.md) | Verordnung über die Steuerung von Finanzen und Leistungen | FLV | 2006-01-01 | 2009-08-01 |
+| [620.0](620.0%20Gesetz%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLG%29.md) | Gesetz über die Steuerung von Finanzen und Leistungen | FLG | 2005-01-01 | 2011-01-01 |
+| [621.1](621.1%20Verordnung%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLV%29.md) | Verordnung über die Steuerung von Finanzen und Leistungen | FLV | 2006-01-01 | 2011-01-01 |
 | [621.11](621.11%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20des%20Regierungsrates.md) | Verordnung über die Besondere Rechnung des Regierungsrates |  | 2005-01-01 | 2005-01-01 |
 | [621.13](621.13%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20Berner%20Fachhochschule.md) | Verordnung über die Besondere Rechnung der Berner Fachhochschule |  | 2006-01-01 | 2009-01-01 |
 | [621.14](621.14%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20Universit%C3%A4t.md) | Verordnung über die Besondere Rechnung der Universität |  | 2006-01-01 | 2009-01-01 |
