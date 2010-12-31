@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [942.21](942.21%20Verordnung%20des%20Regierungsrates%20betreffend%20die%20Anschrift%20der%20Detailpreise.md) | Verordnung des Regierungsrates betreffend die Anschrift der Detailpreise |  | 1979-02-27 | 1979-02-27 |
+| [942.21](942.21%20Verordnung%20des%20Regierungsrates%20betreffend%20die%20Anschrift%20der%20Detailpreise.md) | Verordnung des Regierungsrates betreffend die Anschrift der Detailpreise |  | 1979-02-27 | 2011-01-01 |
