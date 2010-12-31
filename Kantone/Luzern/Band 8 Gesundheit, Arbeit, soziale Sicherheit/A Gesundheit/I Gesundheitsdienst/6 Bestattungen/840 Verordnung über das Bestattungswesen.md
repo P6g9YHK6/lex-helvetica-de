@@ -3,28 +3,30 @@ canton: "LU"
 nr: "840"
 title: "Verordnung über das Bestattungswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/840"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2008-12-09"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 840 Verordnung über das Bestattungswesen 
+## Nr. 840 Verordnung über das Bestattungswesen 
 
-## vom 9. Dezember 2008* (Stand 1. Januar 2009)
+## vom 9. Dezember 2008 * (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 59 Absatz 2 des Gesundheitsgesetzes vom 13. September 2005[^vom_9_dezember_2008_stand_1_januar_2009-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf § 59 Absatz 2 des Gesundheitsgesetzes vom 13. September 2005[^vom_9_dezember_2008_stand_1_januar_2011-1] auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_9_dezember_2008_stand_1_januar_2009-1]: SRL Nr. 800
+[^vom_9_dezember_2008_stand_1_januar_2011-1]: SRL Nr. 800
 
 ## I. Leichenschau und Leichenpass
 
-### § 1 <a id="art-1"></a>
+### ,
+
+#### § 1 <a id="art-1"></a>
 
 2
 
@@ -66,9 +68,11 @@ Würdige Bestattung
 
 <sup>3</sup> Die Einwohnergemeinde kann Vorschriften über die Erd- und die Feuerbestattung erlassen.
 
-#### § 7 <a id="art-7"></a>
+#### § 7[^art_7-1] <a id="art-7"></a>
 
-Bestattungsbewilligung Die Bestattung darf erst vorgenommen werden, wenn der Zivilstandsbeamte oder die Zivilstandsbeamtin aufgrund einer ärztlichen Todesbescheinigung die Bestattungsbewilligung ausgestellt oder wenn der Amtsstatthalter oder die Amtsstatthalterin die Bestattung bewilligt hat.
+Bestattungsbewilligung Die Bestattung darf erst vorgenommen werden, wenn der Zivilstandsbeamte oder die Zivilstandsbeamtin aufgrund einer ärztlichen Todesbescheinigung die Bestattungsbewilligung ausgestellt oder wenn die Staatsanwaltschaft die Bestattung bewilligt hat.
+
+[^art_7-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 #### § 8 <a id="art-8"></a>
 
@@ -126,50 +130,44 @@ Die Beisetzung in Gemeinschaftsgräbern erfolgt nach den besonderen Vorschriften
 
 #### § 15 <a id="art-15"></a>
 
-#### § 16 <a id="art-16"></a>
+### Exhumation
 
-Exhumation Die Ausgrabung einer Leiche (Exhumation) ist nur mit Bewilligung des Kantonsarztes oder der Kantonsärztin, in der Stadt Luzern mit Bewilligung der für das Friedhofswesen zuständigen Direktion, oder auf Verfügung des Untersuchungsrichters oder der Untersuchungsrichterin gestattet.
+#### § 16[^art_16-1] <a id="art-16"></a>
 
-### mindestens 20 Jahre, mindestens 12 Jahre, mindestens 8 Jahre.
+Die Ausgrabung einer Leiche (Exhumation) ist nur mit Bewilligung des Kantonsarztes oder der Kantonsärztin, in der Stadt Luzern mit Bewilligung der für das Friedhofswesen zuständigen Direktion, oder auf Verfügung der Staatsanwaltschaft gestattet.
+
+[^art_16-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+
+### Grabesruhe mindestens 20 Jahre, mindestens 12 Jahre, mindestens 8 Jahre.
 
 #### § 17 <a id="art-17"></a>
-
-Grabesruhe
 
 <sup>1</sup> Die Grabesruhe dauert für a. Erwachsene und Kinder über 12 Jahre b. Kinder unter 12 Jahren c. Kinder unter 6 Jahren
 
 <sup>2</sup> Für die Urnengräber bleiben die besonderen Vorschriften der Einwohnergemeinde vorbehalten.
 
+### Räumung von Grabstätten
+
 #### § 18 <a id="art-18"></a>
 
-Räumung von Grabstätten Kommen bei der Räumung von Grabstätten Überreste von Leichen zum Vorschein, werden diese auf würdige Weise entweder am Fusse des neuen Sarges beigesetzt, im gleichen Grab tiefer eingegraben oder in einer besondern Grube beigesetzt.
+Kommen bei der Räumung von Grabstätten Überreste von Leichen zum Vorschein, werden diese auf würdige Weise entweder am Fusse des neuen Sarges beigesetzt, im gleichen Grab tiefer eingegraben oder in einer besondern Grube beigesetzt.
 
 #### § 19 <a id="art-19"></a>
 
-Beteiligung mehrerer Einwohnergemeinden
-
-<sup>1</sup> Werden auf einem Friedhof die Toten aus mehr als einer Einwohnergemeinde bestattet, so liegen Verwaltung, Rechnungsführung und Aufsicht bei der Gemeinde, auf deren Gebiet der Friedhof ganz oder zum grösseren Teil liegt. Diese Gemeinde erlässt nach Rücksprache mit den andern beteiligten Einwohnergemeinden die in § 9 Absatz 3 vorgesehenen Vorschriften.
-
-<sup>2</sup> Die Kostenanteile der an einem Friedhof beteiligten Einwohnergemeinden werden nach dem Verhältnis der zum Friedhofkreis gehörenden Einwohnerinnen und Einwohner berechnet.
-
-<sup>3</sup> Ausserordentliche Aufwendungen, wie Neuanlage oder Erweiterung des Friedhofs, Erstellung einer Leichenhalle und Ähnliches, bedürfen der Zustimmung der beteiligten Gemeinden.
+6
 
 ## V. Schlussbestimmungen
 
 ### § 20 <a id="art-20"></a>
 
-6
+Streitigkeiten Streitigkeiten über die Kostentragung gemäss § 19 Absätze 2 und 3 beurteilt das Verwaltungsgericht im Klageverfahren.
 
-### § 21 <a id="art-21"></a>
+### wird aufgehoben.
 
-Aufhebung eines Erlasses Die Verordnung über das Bestattungswesen vom 1. Oktober 1965<sup>2</sup> wird aufgehoben.
+#### § 21 <a id="art-21"></a>
 
-### § 22 <a id="art-22"></a>
+Aufhebung eines Erlasses Die Verordnung über das Bestattungswesen vom 1. Oktober 1965[^art_21-1]
 
-Inkrafttreten Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
+[^art_21-1]: V XVI 1173 (SRL Nr. 840)
 
-Luzern, 9. Dezember 2008
-
-Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Markus Hodel
-
-<sup>2</sup> <sup>V XVI 1173 (SRL Nr. 840)</sup>
+#### § 22 <a id="art-22"></a>
