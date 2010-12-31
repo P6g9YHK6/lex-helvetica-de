@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.10](412.10%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%2C%20BBG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) | BBG | 2004-01-01 | 2008-01-01 ([AS 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
+| [412.10](412.10%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%2C%20BBG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) | BBG | 2004-01-01 | 2011-01-01 ([AS 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
 | [412.101](412.101%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsverordnung%2C%20BBV%29.md) | Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV) | BBV | 2004-01-01 | 2009-08-01 ([AS 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
 | [412.101.220.01](412.101.220.01%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fotofachfrau-Fotofachmann.md) | Verordnung über die berufliche Grundbildung Fotofachfrau / Fotofachmann |  | 2005-01-01 | 2005-01-01 ([AS 2005 13](https://fedlex.data.admin.ch/eli/oc/2005/5)) |
 | [412.101.220.02](412.101.220.02%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Detailhandelsassistentin-Detailhandelsassistent%E2%80%A6%20%28EBA%29.md) | Verordnung über die berufliche Grundbildung Detailhandelsassistentin/Detailhandelsassistent mit eidgenössischem Berufsattest (EBA) | EBA | 2005-01-01 | 2010-04-20 ([AS 2010 1451](https://fedlex.data.admin.ch/eli/oc/2010/195)) |
