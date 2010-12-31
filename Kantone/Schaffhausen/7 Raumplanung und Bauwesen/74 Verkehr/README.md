@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.011](741.011%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28Kantonale%20Strassenverkehrsverordnung%29.md) | Verordnung zum Bundesgesetz über den Strassenverkehr | Kantonale Strassenverkehrsverordnung | 2001-01-01 | 2001-01-01 |
+| [741.011](741.011%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28Kantonale%20Strassenverkehrsverordnung%29.md) | Verordnung zum Bundesgesetz über den Strassenverkehr | Kantonale Strassenverkehrsverordnung | 2001-01-01 | 2011-01-01 |
 | [741.012](741.012%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Strassenverkehr.md) | Verordnung über die Gebühren im Strassenverkehr |  | 2006-01-01 | 2006-01-01 |
 | [741.013](741.013%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Schaffhausen%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Polizeidienste%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und Schaffhausen über die Ausübung der Polizeidienste auf der Nationalstrasse 4 (N4), Schaffhausen-Winterthur, Abschnitt Flurlingen |  | 1996-08-15 | 2001-01-01 |
 | [741.031](741.031%20Verordnung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Verordnung über Ordnungsbussen im Strassenverkehr |  | 2001-01-01 | 2001-01-01 |
