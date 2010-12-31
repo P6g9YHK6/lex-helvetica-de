@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 145](https://img.shields.io/badge/Erlasse-145-A3261F)
+![Erlasse: 146](https://img.shields.io/badge/Erlasse-146-A3261F)
 
 ## Erlasse
 
@@ -138,6 +138,7 @@
 | [412.101.221.32](412.101.221.32%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Wohntextilgestalterin-Wohntextilgestalter%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Wohntextilgestalterin/Wohntextilgestalter mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 3825](https://fedlex.data.admin.ch/eli/oc/2010/544)) |
 | [412.101.221.33](412.101.221.33%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Holzbearbeiterin-Holzbearbeiter%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EBA%29.md) | Verordnung über die berufliche Grundbildung Holzbearbeiterin/Holzbearbeiter mit eidgenössischem Berufsattest (EBA) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5173](https://fedlex.data.admin.ch/eli/oc/2010/743)) |
 | [412.101.221.34](412.101.221.34%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Maurerin-Maurer%20mit%20eidgen%C3%B6ssischem%20F%C3%A4higkeitszeugnis%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Maurerin/Maurer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5175](https://fedlex.data.admin.ch/eli/oc/2010/744)) |
+| [412.101.221.35](412.101.221.35%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Kaminfegerin-Kaminfeger%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Kaminfegerin/Kaminfeger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5449](https://fedlex.data.admin.ch/eli/oc/2010/778)) |
 | [412.101.221.36](412.101.221.36%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Drogistin-Drogist%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Drogistin/Drogist mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5377](https://fedlex.data.admin.ch/eli/oc/2010/758)) |
 | [412.101.221.37](412.101.221.37%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Baupraktikerin-Baupraktiker%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EBA%29.md) | Verordnung über die berufliche Grundbildung Baupraktikerin/Baupraktiker mit eidgenössischem Berufsattest (EBA) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5379](https://fedlex.data.admin.ch/eli/oc/2010/759)) |
 | [412.101.221.38](412.101.221.38%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Ofenbauerin-Ofenbauer%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Ofenbauerin/Ofenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5381](https://fedlex.data.admin.ch/eli/oc/2010/760)) |
