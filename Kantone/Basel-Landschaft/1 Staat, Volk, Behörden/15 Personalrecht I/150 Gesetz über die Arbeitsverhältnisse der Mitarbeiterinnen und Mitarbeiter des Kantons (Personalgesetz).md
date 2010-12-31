@@ -4,52 +4,24 @@ nr: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 short: "Personalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/150"
-version_date: "2009-09-24"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1997-09-25"
 in_force_since: "2005-07-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-# Erlasstitel Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz)
-
-SGS-Nr. 150
-
-GS-Nr. 32.1008
-
-Erlassdatum 25. September 1997 (LRV 1996/177)
-
-In Kraft seit 1. April 1998
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 24.09.2009 | 36.1192 | 24.09.2009 |
-| 12.12.2007 | 36.709 | 01.07.2008 | LRV 2007/173 |
-| 16.11.2006 | 36.203 | 01.08.2007 | LRV 2005/052 |
-| 23.06.2005 | 35.648 | 01.07.2005 | LRV 2005/077 |
-| 10.06.2004 | 35.302 | 01.01.2005 | LRV 2004/001 |
-| 17.10.2002 | 34.1065 | 01/04/2002 | LRV 2002/107 |
-| 06.06.2002 | 34.666 | 01.08.2003 | LRV 2001/105 |
-| 22.02.2001 | 34.183 | 01.04.2002 | LRV 2000/090 |
-| 24.02.2000 | 33.1280 | 01.07.2000 | LRV 1999/275 |
-
 1
 
-## Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz)
+# Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz)
 
-Vom 25. September 1997[^gesetz-1]
+Vom 25. September 1997[^preamble-1]
 
-GS 32.1008
+GS 32.1008 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 81 Absatz 1 Buchstabe b der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
-[^gesetz-1]: In der Volksabstimmung vom 23. November 1997 angenommen
+[^preamble-1]: In der Volksabstimmung vom 23. November 1997 angenommen
 
 ## A. Allgemeine Bestimmungen
 
@@ -99,9 +71,9 @@ b. die Inhaberinnen und Inhaber anderer Nebenämter des Kantons.
 
 ### § 5[^art_5-1] Anstellungsbehörden <a id="art-5"></a>
 
-Die Verordnung bezeichnet die zur Anstellung berechtigten Behörden und Instanzen, soweit sie nicht durch besondere gesetzliche Bestimmungen gegeben sind oder die Wahl durch das Volk, den Landrat oder das Kantonsgericht vorgesehen ist.
+Die Verordnung bezeichnet die zur Anstellung berechtigten Behörden und Instanzen, soweit sie nicht durch besondere gesetzliche Bestimmungen gegeben sind oder die Wahl durch das Volk, den Landrat oder den Regierungsrat vorgesehen ist.
 
-[^art_5-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
+[^art_5-1]: Fassung vom 12. März 2009 (GS 37.96), in Kraft seit 1. Januar 2011.
 
 ## III. Personalpolitik
 
@@ -163,11 +135,11 @@ Die Verordnung bezeichnet die hoheitlichen Funktionen und regelt die Ausnahmen v
 
 ### § 13 Entstehung des Arbeitsverhältnisses <a id="art-13"></a>
 
-<sup>1</sup> Das Arbeitsverhältnis entsteht durch schriftlichen Vertrag, sofern Verfassung oder Gesetz nicht die Wahl durch das Volk, den Landrat oder das Kantonsgericht vorsehen.[^art_13-1]
+<sup>1</sup> Das Arbeitsverhältnis entsteht durch schriftlichen Vertrag, sofern Verfassung oder Gesetz nicht die Wahl durch das Volk, den Landrat oder den Regierungsrat vorsehen.[^art_13-1]
 
 <sup>2</sup> Die Verordnung regelt das Verfahren der Anstellung.
 
-[^art_13-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
+[^art_13-1]: Fassung vom 12. März 2009 (GS 37.96), in Kraft seit 1. Januar 2011.
 
 ### § 14 Dauer <a id="art-14"></a>
 
@@ -183,9 +155,9 @@ Das Arbeitsverhältnis ist in der Regel unbefristet. Es kann beidseitig gekündi
 
 <sup>3</sup> Während der ersten zwei Monate kann das Arbeitsverhältnis beidseitig jederzeit mit einer Kündigungsfrist von sieben Tagen gekündigt werden, danach mit einer Kündigungsfrist von 30 Tagen.
 
-<sup>4</sup> Für vom Volk, vom Landrat oder vom Kantonsgericht gewählte Mitarbeiterinnen und Mitarbeiter gilt keine Probezeit.[^art_15-1]
+<sup>4</sup> Für vom Volk, vom Landrat oder vom Regierungsrat gewählte Mitarbeiterinnen und Mitarbeiter gilt keine Probezeit.[^art_15-1]
 
-[^art_15-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
+[^art_15-1]: Fassung vom 12. März 2009 (GS 37.96), in Kraft seit 1. Januar 2011.
 
 ## III. Beendigung
 
@@ -576,11 +548,11 @@ Bestimmungen der Kantonsverfassung[^art_55-2] und des Haftungsgesetzes vom 24. A
 
 ### § 56 Dauer des Arbeitsverhältnisses <a id="art-56"></a>
 
-<sup>1</sup> Für vom Volk, vom Landrat, vom Regierungsrat oder vom Kantonsgericht gewählte Mitarbeiterinnen und Mitarbeiter entspricht die Dauer des Arbeitsverhältnisses der Dauer der jeweiligen Amtsperiode.[^art_56-1]
+<sup>1</sup> Für vom Volk, vom Landrat oder vom Regierungsrat gewählte Mitarbeiterinnen und Mitarbeiter entspricht die Dauer des Arbeitsverhältnisses der Dauer der jeweiligen Amtsperiode.[^art_56-1]
 
 <sup>2</sup> Das Arbeitsverhältnis der auf Amtsperiode Gewählten endet mit dem Tage des Ablaufes der Amtsperiode.
 
-[^art_56-1]: Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
+[^art_56-1]: Fassung vom 12. März 2009 (GS 37.96), in Kraft seit 1. Januar 2011.
 
 ### § 57 Auflösung des Arbeitsverhältnisses <a id="art-57"></a>
 
@@ -618,19 +590,17 @@ b. wenn die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an de
 
 <sup>1</sup> [^art_60-1] Disziplinarbehörden sind:
 
-a.[^art_60-2] der Landrat gegenüber den Präsidentinnen und Präsidenten, Richterinnen und Richtern des Kantonsgerichts sowie gegenüber dem Ombudsman, der Landschreiberin oder dem Landschreiber, der Vorsteherin oder dem Vorsteher der Finanzkontrolle und der oder dem Datenschutzbeauftragten.
+a. der Landrat gegenüber den Präsidentinnen und Präsidenten sowie Richterinnen und Richtern des Kantonsgerichts, den Mitgliedern der Fachkommission zur Beaufsichtigung der Staatsanwaltschaft, der Ersten Staatsanwältin oder dem Ersten Staatsanwalt, den Leitenden Staatsanwältinnen und Staatsanwälten, dem Ombudsman, der Landschreiberin oder dem Landschreiber, der Vorsteherin oder dem Vorsteher der Finanzkontrolle und der oder dem Datenschutzbeauftragten;
 
-b. die Geschäftsleitung des Kantonsgerichts gegenüber den Präsidentinnen und Präsidenten, Richterinnen und Richtern der erstinstanzlichen Gerichte und den Friedensrichterinnen und Friedensrichtern sowie gegenüber den Leiterinnen und Leitern der Statthalterämter und des Besonderen Untersuchungsrichteramtes;
+b. die Geschäftsleitung des Kantonsgerichts gegenüber den Präsidentinnen und Präsidenten, Richterinnen und Richtern der erstinstanzlichen Gerichte und den Friedensrichterinnen und Friedensrichtern;
 
-c. der Regierungsrat gegenüber den Notarinnen und Notaren der Gemeinden sowie gegenüber allen anderen nicht in den Buchstaben a - c genannten Inhaberinnen und Inhabern von Nebenämtern des Kantons.[^art_60-3]
+c. der Regierungsrat gegenüber den Notarinnen und Notaren der Gemeinden sowie gegenüber allen anderen nicht in den Buchstaben a - c genannten Inhaberinnen und Inhabern von Nebenämtern des Kantons.
 
 <sup>2</sup> Ersatzpersonen der in Absatz 1 genannten Amtsinhaberinnen und Amtsinhaber sind diesen gleichgestellt.
 
 <sup>3</sup> Die Disziplinarbehörde kann eine spezielle Untersuchungskommission mit der Untersuchung beauftragen.
 
-[^art_60-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
-[^art_60-2]: Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-[^art_60-3]: Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
+[^art_60-1]: Fassung vom 12. März 2009 (GS 37.96), in Kraft seit 1. Januar 2011.
 
 ### § 61 Disziplinartatbestände <a id="art-61"></a>
 
@@ -782,7 +752,7 @@ IX. Spitalgesetz vom 24. Juni 1976 Das Spitalgesetz vom 24. Juni 1976[^art_75-17
 
 X. Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) Das Gesetz vom 30. Oktober 1941[^art_75-19] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^art_75-20]
 
-Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) Das Gesetz vom 7. März 1991[^art_75-21] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^art_75-22]
+Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) Das Gesetz vom 7. März 1991[^art_75-21] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^art_75-22] 20
 
 [^art_75-1]: GS 16.104, SGS 211
 [^art_75-2]: GS 32.1024
@@ -811,7 +781,7 @@ Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) Das Gesetz vom
 
 ### § 76 Aufhebung bisherigen Rechts <a id="art-76"></a>
 
-Das Gesetz über den öffentlichen Dienst (Beamtengesetz) vom 5. Juni 1978[^art_76-1] wird aufgehoben. 20
+Das Gesetz über den öffentlichen Dienst (Beamtengesetz) vom 5. Juni 1978[^art_76-1] wird aufgehoben.
 
 [^art_76-1]: GS 26.784, SGS 150
 
@@ -829,12 +799,41 @@ Das Gesetz über den öffentlichen Dienst (Beamtengesetz) vom 5. Juni 1978[^art_
 
 Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Regie-
 
-<sup>2</sup> rungsrates in Kraft . 21
+<sup>3</sup> rungsrates in Kraft . 21
 
-www.bl.ch/lex
+## Vademekum
+
+## Erlasstitel Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz)
+
+SGS-Nr. 150
+
+GS-Nr. 32.1008
+
+Erlassdatum 25. September 1997 (LRV 1996/177)
+
+In Kraft seit 1. April 1998
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
+| 24.09.2009 | 36.1192 | 24.09.2009 |
+| 12.12.2007 | 36.709 | 01.07.2008 | LRV 2007/173 |
+| 16.11.2006 | 36.203 | 01.08.2007 | LRV 2005/052 |
+| 23.06.2005 | 35.648 | 01.07.2005 | LRV 2005/077 |
+| 10.06.2004 | 35.302 | 01.01.2005 | LRV 2004/001 |
+| 17.10.2002 | 34.1065 | 01/04/2002 | LRV 2002/107 |
+| 06.06.2002 | 34.666 | 01.08.2003 | LRV 2001/105 |
+| 22.03.2001 | 34.183 | 01.04.2002 | LRV 2000/090 |
+| 24.02.2000 | 33.1280 | 01.07.2000 | LRV 1999/275 |
 
 <sup>2</sup> GS 29.276, SGS 100
 
 <sup>2</sup> GS 36.732, SGS 105
 
-<sup>2</sup> Vom Regierungsrat am 9. Dezember 1997 auf den 1. April 1998 in Kraft gesetzt.
+<sup>3</sup> Vom Regierungsrat am 9. Dezember 1997 auf den 1. April 1998 in Kraft gesetzt.
