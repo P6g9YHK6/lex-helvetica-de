@@ -4,7 +4,7 @@ nr: "IX A/5"
 title: "Gesetz über Investitionshilfe für Berggebiete"
 short: "Investitionshilfegesetz"
 link: "https://www.lexfind.ch/fe/de/tol/7007"
-version_date: "2006-05-07"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "1998-05-03"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Kanton Glarus
 
 ### Art. 1 Zweck Der Kanton unterstützt die Bestrebungen des Bundes: a. die wirtschaftlichen Entwicklungsvoraussetzungen und die Wettbewerbsfähigkeit im Berggebiet zu verbessern; b. die Ausnützung regionaler Potentiale zu fördern; c. zur Erhaltung der dezentralen Besiedlung und der sozio-kulturellen Eigenständigkeit und Vielfalt unseres Landes beizutragen; d. eine nachhaltige Entwicklung im Berggebiet zu gewährleisten; e. die Zusammenarbeit der Gemeinden, Teilregionen und Regionen zu fördern; und so zur Verkleinerung der wirtschaftlichen und sozialen Disparitäten beizutragen. <a id="art-1"></a>
 
-### Art. 2 Koordination Die Massnahmen nach diesem Gesetz sind mit den Bestrebungen der Wirtschaftsförderung und mit den Zielen und Massnahmen der kantonalen Richtplanung, der regionalen Entwicklungskonzepte sowie der örtlichen Nutzungsplanungen zu koordinieren. <a id="art-2"></a>
+### Art. 2* Koordination 1 Die Massnahmen nach diesem Gesetz sind mit den Bestrebungen der Wirtschaftsförderung und mit den Zielen und Massnahmen der Richtplanung, der regionalen Entwicklungskonzepte sowie der Zonenplanung zu koordinieren. 2 Nimmt der Entscheid über eine Investitionshilfe unmittelbar auf die raumwirksame Ausgestaltung eines Vorhabens Einfluss, so ist er mit anderen raumwirksamen Verfügungen betreffend dieses Vorhabens zu koordinieren.  <a id="art-2"></a>
 
 ## II. Investitionshilfe
 
@@ -34,7 +34,7 @@ Kanton Glarus
 
 ## IX A/5
 
-## 3 Der Regierungsrat entscheidet als einzige kantonale Instanz über die Investitionshilfedarlehen des Bundes sowie des Kantons und sichert sie dem Gesuchsteller zu. 4 Einzelheiten des Verfahrens regelt der Regierungsrat.
+## 3 Der Regierungsrat entscheidet über die Investitionshilfedarlehen des Bundes sowie des Kantons und sichert sie dem Gesuchsteller zu. Seine Entscheide sind endgültig; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens (Art. 2 Abs. 2) sowie Verfügungen betreffend die Rückforderung gewährter Investitionshilfen. 4 Einzelheiten des Verfahrens regelt der Regierungsrat.
 
 ### Art. 4* Baubeginn und Anschaffungen 1 Der Gesuchsteller darf erst mit dem Bau beginnen oder grössere Anschaffungen tätigen, wenn ihm das Investitionshilfedarlehen endgültig oder dem Grundsatz nach zugesichert worden ist oder wenn ihm das Departement dafür die Bewilligung erteilt hat. 2 Das Departement kann die Bewilligung erteilen, wenn es mit schwerwiegenden Nachteilen verbunden wäre, das Ergebnis der Prüfung der Gesuchsunterlagen abzuwarten. Die Bewilligung gibt keinen Anspruch auf ein Investitionshilfedarlehen. 3 Beginnt der Gesuchsteller ohne Bewilligung mit dem Bau oder tätigt er grössere Anschaffungen, so wird ihm kein Investitionshilfedarlehen gewährt. <a id="art-4"></a>
 
@@ -42,11 +42,9 @@ Kanton Glarus
 
 ### Art. 6 Bedingungen und Auflagen 1 Die Bedingungen und Auflagen für die Investitionshilfedarlehen des Bundes gelten sinngemäss auch für kantonale Leistungen. 2 Der Regierungsrat kann weitere Bedingungen und Auflagen erlassen. <a id="art-6"></a>
 
-### Art. 7* Auszahlung der Investitionshilfedarlehen 1 Die Schlussauszahlung erfolgt nach Einreichung der Bauabrechnung und richtet sich nach den Weisungen der zuständigen Bundesstelle. <a id="art-7"></a>
-
 ## IX A/5
 
-## 2 Die Investitionshilfedarlehen des Bundes und des Kantons müssen durch Sicherheiten ausreichend abgedeckt sein.
+### Art. 7* Auszahlung der Investitionshilfedarlehen 1 Die Schlussauszahlung erfolgt nach Einreichung der Bauabrechnung und richtet sich nach den Weisungen der zuständigen Bundesstelle. 2 Die Investitionshilfedarlehen des Bundes und des Kantons müssen durch Sicherheiten ausreichend abgedeckt sein. <a id="art-7"></a>
 
 ### Art. 8 Kündigung von Investitionshilfedarlehen Wird ein Investitionshilfedarlehen nicht zweckmässig verwendet oder werden die Auflagen und Bedingungen nicht eingehalten, so kann der Regierungsrat das Investitionshilfedarlehen kündigen. <a id="art-8"></a>
 

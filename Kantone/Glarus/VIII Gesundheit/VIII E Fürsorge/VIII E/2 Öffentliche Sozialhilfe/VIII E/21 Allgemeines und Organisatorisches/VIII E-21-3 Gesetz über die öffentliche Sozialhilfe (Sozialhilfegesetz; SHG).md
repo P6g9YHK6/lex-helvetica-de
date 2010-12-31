@@ -4,7 +4,7 @@ nr: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 short: "Sozialhilfegesetz; SHG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-06-01"
@@ -25,7 +25,7 @@ Kanton Glarus
 
 ## Die Landsgemeinde, gestützt auf Artikel 29 der Kantonsverfassung[^die_landsgemeinde-1],
 
-[^die_landsgemeinde-1]: GS I A/1/1 1.7.2007–32
+[^die_landsgemeinde-1]: GS I A/1/1 3.5.2009–33
 
 ## beschliesst:
 
@@ -45,7 +45,7 @@ Kanton Glarus
 
 [^art_5-1]: GS III G/1
 
-## und Tatbestände weitergegeben werden, deren Kenntnis für die Aufgabenerfüllung der anderen Verwaltungsstelle oder Behörde erforderlich ist. 2a Der Vorbehalt in Absatz 2 über Auskünfte von Behörden gilt auch für Gemeindebehörden, die gemäss Artikel 29 Absatz 1 der Kantonsverfassung die zuständigen Behörden des Kantons in der Wahrnehmung der öffentlichen Sozialhilfe zu unterstützen haben. 3 Das Departement für Volkswirtschaft und Inneres (Departement) ist in den übrigen Fällen befugt, gegenüber in- und ausländischen Gerichts- und Ver-
+## und Tatbestände weitergegeben werden, deren Kenntnis für die Aufgabenerfüllung der anderen Verwaltungsstelle oder Behörde erforderlich ist. 2a Der Vorbehalt in Absatz 2 über Auskünfte von Behörden gilt auch für Gemeindebehörden, die gemäss Artikel 29 Absatz 1 der Kantonsverfassung die zuständigen Behörden des Kantons in der Wahrnehmung der öffentlichen Sozialhilfe zu unterstützen haben sowie für die kantonalen Steuerbehörden in Bezug auf die zentral verwalteten, von den Gemeindebehörden bezogenen Personendaten. 3 Das Departement für Volkswirtschaft und Inneres (Departement) ist in den übrigen Fällen befugt, gegenüber in- und ausländischen Gerichts- und Ver-
 
 ## VIII E/21/3
 
@@ -117,41 +117,41 @@ Kanton Glarus
 
 ## c. die Begleichung von Rechnungen; d. die Geltendmachung von Forderungen gegenüber Dritten; e. das Ausstellen von Kostengutsprachen; f. die Gewährung zinsloser Darlehen in Ausnahmefällen.
 
+### Art. 24<sup>a</sup> Sozialhilfe im Asylbereich und Nothilfe 1 Die Höhe und Art der Sozialhilfe für Asylsuchende (inkl. vorläufig Aufgenommene, Schutzbedürftige ohne Aufenthaltsbewilligung) und der Nothilfe für Personen ohne ausländerrechtliche Bewilligung werden vom Status und Verhalten einer Person bestimmt. 2 Art und Dauer der Unterbringung, Betreuung und Zugang zum Arbeitsmarkt bestimmen sich aufgrund des Verfahrensstands, des Status sowie des Verhaltens der betreffenden Person. 3 Die um Sozial- und Nothilfe ansuchenden ausländischen Personen haben insbesondere ihren Mitwirkungspflichten im Asylverfahren nachzukommen und die Anordnungen der zuständigen Behörden zu befolgen. 4 Der Regierungsrat erlässt die nötigen Ausführungsvorschriften, namentlich über die Zuständigkeiten, die Platzierung, die Unterbringung und Betreuung, die Gesundheitsversorgung, die Ausbildung und Beschäftigung sowie den Zugang zum Arbeitsmarkt. <a id="art-24a"></a>
+
 ### Art. 25 Verpfändung, Pfändung, Abtretung und Verrechnung 1 Die materielle Hilfe darf weder gepfändet, verpfändet noch abgetreten werden. 2 Sie darf nicht mit geschuldeten Steuern verrechnet werden. <a id="art-25"></a>
 
 ### Art. 26 Übergang von Ansprüchen gegenüber Dritten 1 Bestehen Ansprüche von hilfesuchenden Personen gegenüber Dritten, so kann die Gewährung materieller Hilfe davon abhängig gemacht werden, dass sie im Umfang der Unterstützungsleistungen an die Sozialbehörde abgetreten werden. 2 Werden Versicherungsleistungen bevorschusst, so gehen die betreffenden Ansprüche im Umfang der ausgerichteten Zahlungen an die Sozialbehörde über. 3 Bei periodischen Leistungen beschränkt sich der Forderungsübergang auf die bis zur Beendigung der Bevorschussung angefallenen Leistungen. 4 Eine Bevorschussung ist den Hilfesuchenden und den Leistungserbringern unter Verweis auf diese Bestimmung anzuzeigen. <a id="art-26"></a>
 
-### Art. 27 Übernahme von Schulden 1 Materielle Hilfe wird in der Regel nur für die laufenden Bedürfnisse gewährt. 2 Verbindlichkeiten, die ohne Zustimmung der Sozialbehörde eingegangen werden, können ganz oder teilweise nur übernommen werden, wenn damit eine noch höhere Verschuldung oder höhere Kosten verhindert werden können oder bei Kenntnis aller Umstände Kostengutsprache erteilt worden wäre. 3 Dritte können aus dieser Bestimmung keinen Rechtsanspruch ableiten. <a id="art-27"></a>
-
-### Art. 28 Auflagen 1 Die materielle Hilfe kann mit Auflagen und Weisungen verbunden werden, die sich auf die richtige Verwendung der Beiträge beziehen oder geeignet sind, die Lage der unterstützten Person oder ihrer Angehörigen zu verbessern. <a id="art-28"></a>
-
 ## VIII E/21/3
 
-## 2 Mögliche Auflagen sind: a. die Beratung und Betreuung durch geeignete Personen oder Stellen; b. die ärztliche oder therapeutische Untersuchung oder Behandlung; c. die Einkommens- und Vermögensverwaltung durch eine geeignete Stelle oder Person; d. Weisungen über die richtige Verwendung der wirtschaftlichen Hilfe oder über die Aufnahme einer Arbeit; e. andere Verhaltensregeln, die durch die Umstände geboten sind. 3 Bei Missachtung von Auflagen oder Weisungen können unter vorhergehender schriftlicher Androhung Unterstützungsleistungen gekürzt werden.
+### Art. 27 Übernahme von Schulden 1 Materielle Hilfe wird in der Regel nur für die laufenden Bedürfnisse gewährt. 2 Verbindlichkeiten, die ohne Zustimmung der Sozialbehörde eingegangen werden, können ganz oder teilweise nur übernommen werden, wenn damit eine noch höhere Verschuldung oder höhere Kosten verhindert werden können oder bei Kenntnis aller Umstände Kostengutsprache erteilt worden wäre. 3 Dritte können aus dieser Bestimmung keinen Rechtsanspruch ableiten. <a id="art-27"></a>
+
+### Art. 28 Auflagen 1 Die materielle Hilfe kann mit Auflagen und Weisungen verbunden werden, die sich auf die richtige Verwendung der Beiträge beziehen oder geeignet sind, die Lage der unterstützten Person oder ihrer Angehörigen zu verbessern. 2 Mögliche Auflagen sind: a. die Beratung und Betreuung durch geeignete Personen oder Stellen; b. die ärztliche oder therapeutische Untersuchung oder Behandlung; c. die Einkommens- und Vermögensverwaltung durch eine geeignete Stelle oder Person; d. Weisungen über die richtige Verwendung der wirtschaftlichen Hilfe oder über die Aufnahme einer Arbeit; e. andere Verhaltensregeln, die durch die Umstände geboten sind. 3 Bei Missachtung von Auflagen oder Weisungen können unter vorhergehender schriftlicher Androhung Unterstützungsleistungen gekürzt werden. <a id="art-28"></a>
 
 ### Art. 29 Nicht realisierbare Vermögenswerte 1 Besitzen Hilfesuchende Grundeigentum oder andere Vermögenswerte, deren Realisierung nicht möglich oder zumutbar ist, wird die Gewährung von wirtschaftlicher Hilfe von der Unterzeichnung einer Rückerstattungsverpflichtung abhängig gemacht. 2 Die der Rückerstattungsverpflichtung zugrundeliegende Forderung kann pfandrechtlich sichergestellt werden. <a id="art-29"></a>
 
-### Art. 30 Mitwirkungspflichten 1 Personen, die um materielle Hilfe nachsuchen, haben den mit dem Vollzug dieses Gesetzes betrauten Instanzen alle zur Bemessung der Hilfe notwendigen Auskünfte zu erteilen und Einsicht in ihre Unterlagen, insbesondere in ihre Steuerakten, zu gewähren. 2 Änderungen der wirtschaftlichen oder sich auf die materielle Hilfeleistung auswirkenden persönlichen Verhältnisse sind der unterstützenden Stelle unverzüglich mitzuteilen. 3 Hilfesuchenden, die ihre Mitwirkungspflichten verletzen, kann nach erfolgloser Mahnung die wirtschaftliche Hilfe gekürzt oder verweigert werden. <a id="art-30"></a>
-
-### Art. 31* Verwandtenunterstützungspflicht 1 Die Unterstützungspflicht von Verwandten unterstützter Personen richtet sich nach den Bestimmungen des ZGB. 2 Das kantonale Sozialamt kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. In Bezug auf die ungedeckten Kosten der stationären Altersbetreuung steht diese Befugnis der pflichtigen Gemeinde (Art. 6<sup>a</sup>) zu; die Gemeinden können dem kantonalen Sozialamt entspre- <a id="art-31"></a>
+### Art. 30 Mitwirkungspflichten 1 Personen, die um materielle Hilfe nachsuchen, haben den mit dem Vollzug dieses Gesetzes betrauten Instanzen alle zur Bemessung der Hilfe notwen- <a id="art-30"></a>
 
 ## VIII E/21/3
 
-## chende Mandate erteilen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen. 3 In Streitfällen reicht es Klage beim nach Artikel 329 ZGB zuständigen Gericht ein.
+## digen Auskünfte zu erteilen und Einsicht in ihre Unterlagen, insbesondere in ihre Steuerakten, zu gewähren. 2 Änderungen der wirtschaftlichen oder sich auf die materielle Hilfeleistung auswirkenden persönlichen Verhältnisse sind der unterstützenden Stelle unverzüglich mitzuteilen. 3 Hilfesuchenden, die ihre Mitwirkungspflichten verletzen, kann nach erfolgloser Mahnung die wirtschaftliche Hilfe gekürzt oder verweigert werden.
+
+### Art. 31* Verwandtenunterstützungspflicht 1 Die Unterstützungspflicht von Verwandten unterstützter Personen richtet sich nach den Bestimmungen des ZGB. 2 Das kantonale Sozialamt kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. In Bezug auf die ungedeckten Kosten der stationären Altersbetreuung steht diese Befugnis der pflichtigen Gemeinde (Art. 6<sup>a</sup>) zu; die Gemeinden können dem kantonalen Sozialamt entsprechende Mandate erteilen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen. 3 In Streitfällen reicht es Klage beim nach Artikel 329 ZGB zuständigen Gericht ein. <a id="art-31"></a>
 
 ### Art. 32* Rückerstattung 1 Wer unter unrichtigen oder unvollständigen Angaben materielle Hilfe erwirkt hat, ist zu deren Rückerstattung verpflichtet. 2 Rechtmässig bezogene wirtschaftliche Hilfe ist zurückzuerstatten, wenn sich die finanziellen Verhältnisse der Empfänger so gebessert haben, dass ihnen Rückerstattung zugemutet werden kann, oder wenn sie beim Tode Vermögen hinterlassen. 3 Wirtschaftliche Hilfe, die jemand für sich selbst während der Unmündigkeit oder bis zum Abschluss einer ordentlichen Erstausbildung bezogen hat, unterliegt keiner Rückerstattungspflicht. 4 Stirbt eine unterstützte Person, entsteht ein Anspruch auf Rückerstattung gegenüber dem Nachlass. Dieser Anspruch richtet sich gegen die Erben, unabhängig davon, ob diese gleichzeitig der Verwandtenunterstützungspflicht nach Artikel 328 ZGB unterliegen oder nicht. Die Erben haften solidarisch. <a id="art-32"></a>
 
-### Art. 33 Geltendmachung des Anspruchs, Verjährung 1 Rückerstattungen sind durch die Sozialbehörde mittels anfechtbarer Verfügung geltend zu machen. 2 Rückerstattungsforderungen unterliegen keiner Zinspflicht, ausgenommen bei unrechtmässigem Bezug. 3 Der Rückerstattungsanspruch erlischt gegenüber der unterstützten Person innert 15 Jahren, gegenüber den Erben innert 20 Jahren seit dem letzten Bezug der Hilfe. 4 Pfandrechtlich gesicherte Rückerstattungsansprüche unterliegen keiner Verjährung. <a id="art-33"></a>
+### Art. 33 Geltendmachung des Anspruchs, Verjährung 1 Rückerstattungen sind durch die Sozialbehörde mittels anfechtbarer Verfügung geltend zu machen. <a id="art-33"></a>
+
+## VIII E/21/3
+
+## 2 Rückerstattungsforderungen unterliegen keiner Zinspflicht, ausgenommen bei unrechtmässigem Bezug. 3 Der Rückerstattungsanspruch erlischt gegenüber der unterstützten Person innert 15 Jahren, gegenüber den Erben innert 20 Jahren seit dem letzten Bezug der Hilfe. 4 Pfandrechtlich gesicherte Rückerstattungsansprüche unterliegen keiner Verjährung.
 
 ## IV. Spezielle Hilfsangebote
 
 ## A. Jugend- und Familienhilfe
 
-### Art. 34* Grundsatz 1 Der Kanton fördert und koordiniert die Jugend- und Familienhilfe. 2 Das kantonale Sozialamt hat Kindern und Jugendlichen, für deren Unterhalt weder Eltern noch unterstützungspflichtige Verwandte aufzukommen <a id="art-34"></a>
-
-## VIII E/21/3
-
-## vermögen, eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende Förderung und Ausbildung zu ermöglichen.
+### Art. 34* Grundsatz 1 Der Kanton fördert und koordiniert die Jugend- und Familienhilfe. 2 Das kantonale Sozialamt hat Kindern und Jugendlichen, für deren Unterhalt weder Eltern noch unterstützungspflichtige Verwandte aufzukommen vermögen, eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende Förderung und Ausbildung zu ermöglichen. <a id="art-34"></a>
 
 ### Art. 35* Beratung 1 Das kantonale Sozialamt informiert und berät Behörden und Privatpersonen in Fragen der Jugend- und Familienhilfe. 2 Es arbeitet dabei mit den öffentlichen und privaten Institutionen der Jugend- und Familienhilfe zusammen. 3 Es ist berechtigt und verpflichtet, bei Feststellung von Gefährdungen des Kindswohles bei der zuständigen Amtsstelle Anzeige zu erstatten. <a id="art-35"></a>
 
@@ -161,15 +161,23 @@ Kanton Glarus
 
 ## fang, Voraussetzungen, Verfahren, Kostentragung und Gebührenerhebung.
 
-### Art. 37 Ausserschulische Jugendarbeit, ergänzende Jugend- und Familienhilfe 1 Der Kanton kann die ausserschulische Jugendarbeit sowie die ergänzende Jugend- und Familienhilfe gemeinnütziger, privater oder öffentlicher Organisationen unterstützen. 2 Eine Beitragsgewährung setzt voraus, dass die betreffenden Organisationen angemessene Eigenleistungen erbringen und nicht wesentliche anderweitige Unterstützungen erhalten. <a id="art-37"></a>
-
 ## VIII E/21/3
+
+### Art. 37 Ausserschulische Jugendarbeit, ergänzende Jugend- und Familienhilfe 1 Der Kanton kann die ausserschulische Jugendarbeit sowie die ergänzende Jugend- und Familienhilfe gemeinnütziger, privater oder öffentlicher Organisationen unterstützen. 2 Eine Beitragsgewährung setzt voraus, dass die betreffenden Organisationen angemessene Eigenleistungen erbringen und nicht wesentliche anderweitige Unterstützungen erhalten. <a id="art-37"></a>
 
 ## B. Betagten- und Behindertenhilfe
 
 ### Art. 38 Aufgaben der Gemeinden 1 Die Gemeinden sorgen für ein genügendes Angebot an Einrichtungen der ambulanten und stationären Betagtenhilfe mit dem Ziel, die Selbstständigkeit und Eigenverantwortung so lange als möglich zu erhalten. Sie koordinieren die Angebote innerhalb der Gemeinde. Sie können mit anderen Gemeinden zur Erfüllung dieser Aufgaben zusammenarbeiten und Aufgaben der Betagtenhilfe anderen öffentlichen oder privaten gemeinnützigen Institutionen übertragen. 2 Sie können Baubeiträge an die Einrichtungen der Betagtenhilfe gewähren. <a id="art-38"></a>
 
 ### Art. 39* Aufgaben des Kantons; Kantonsbeiträge an Behinderteneinrichtungen 1 Der Kanton koordiniert die kommunale Aufgabenerfüllung in der Betagten- und in der Behindertenhilfe. 2 Der Regierungsrat gewährt anerkannten öffentlichen oder privaten Institutionen mit gemeinnützigem Charakter an Neubauten, wesentliche Erweiterungsbauten und Umbauten von Behinderteneinrichtungen, die nach früherem Recht von der eidgenössischen Invalidenversicherung als beitragsberechtigt anerkannt waren, Beiträge oder zinslose Darlehen. Sie betragen 30 Prozent der anerkannten Kosten, die nach Abzug der vom Kanton zu übernehmenden bisherigen Bundessubventionen (Art. 59 Abs. 4) und allfälligen anderen kantonalen Subventionen verbleiben. 3 Der Regierungsrat gewährt im Weiteren an wesentliche Betriebseinrichtungen, die nicht im Rahmen von grösseren Neubau-, Erweiterungs- oder Umbauprojekten gemäss Absatz 2 dieses Artikels beschafft werden, Beiträge von 20 Prozent der anerkannten Kosten. 4 Der Regierungsrat kann Beiträge gemäss den Absätzen 2 und 3 auch ausserkantonalen gemeinnützigen Institutionen gewähren. 5 Die Beitragszusicherungen können mit Auflagen und Bedingungen verbunden werden. Die Einzelheiten regelt eine regierungsrätliche Verordnung. <a id="art-39"></a>
+
+## VIII E/21/3
+
+### Art. 39<sup>a</sup> Konzept zur Förderung der Eingliederung von erwachsenen Menschen mit Behinderung 1 Der Regierungsrat erlässt ein Konzept zur Förderung der Eingliederung von erwachsenen Menschen mit Behinderung nach Artikel 10 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen. 2 Dieses definiert zudem den Begriff der Invalidität und der Behinderung, legt die Grundsätze der Behindertenpolitik fest, gilt für Wohn- und Tagesstrukturen sowie die ambulanten Dienstleistungen und regelt Verfahren und Zuständigkeiten. <a id="art-39a"></a>
+
+### Art. 39<sup>b</sup> Beiträge 1 Eine kantonale Betriebsbewilligung nach Artikel 44 bildet Voraussetzung der Beitragsgewährung. 2 Soweit nicht die erwachsenen Menschen mit Behinderung oder Dritte die Kosten tragen, leistet der Kanton Beiträge im Rahmen der Vereinbarungen mit anerkannten Einrichtungen und ambulanten Dienstleistungserbringern und trägt die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen.  <a id="art-39b"></a>
+
+### Art. 39<sup>c</sup> Leistungsvereinbarungen 1 Der Regierungsrat wird ermächtigt Leistungsvereinbarungen abzuschliessen. 2 Er kann die Voraussetzungen für den Abschluss solcher Verträge regeln und namentlich Vorschriften über die Rechnungslegung erlassen.  <a id="art-39c"></a>
 
 ## C. Suchthilfe
 
@@ -187,11 +195,9 @@ Kanton Glarus
 
 ### Art. 43 Grundsatz 1 Der Kanton ist für die Aufsicht über Alters- und Pflegeheime, über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche und weitere stationäre Einrichtungen für Erwachsene zuständig. 2 Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption, der kantonalen Gesundheitsgesetzgebung und Artikel 45. <a id="art-43"></a>
 
-### Art. 44 Betriebsbewilligung 1 Der Betrieb eines Heimes oder einer Einrichtung, die mehr als drei Kinder, Jugendliche oder Erwachsene ganztägig betreut, bedarf einer Bewilligung. 2 Der Regierungsrat regelt das Bewilligungsverfahren. 3 Das Departement erteilt und entzieht Betriebsbewilligungen und übt die Aufsicht aus, sofern keine andere Stelle dafür zuständig ist. <a id="art-44"></a>
+### Art. 44 Betriebsbewilligung 1 Der Betrieb eines Heimes oder einer Einrichtung, die mehr als drei Kinder, Jugendliche oder Erwachsene ganztägig betreut, bedarf einer Bewilligung. 2 Der Regierungsrat regelt das Bewilligungsverfahren. 3 Das Departement erteilt und entzieht Betriebsbewilligungen und übt die Aufsicht aus, sofern keine andere Stelle dafür zuständig ist. 4 Die Erteilung der Bewilligung kann mit Auflagen und Weisungen verbunden werden. <a id="art-44"></a>
 
 ## VIII E/21/3
-
-## 4 Die Erteilung der Bewilligung kann mit Auflagen und Weisungen verbunden werden.
 
 ### Art. 45 Kontrollen 1 Die der Heimaufsicht unterstellten Heime und Einrichtungen können durch die vom Departement bezeichneten Stellen einer Inspektion unterzogen werden. 2 Bei groben Missständen ist das Departement nach vorgängiger erfolgloser Mahnung und Fristansetzung befugt, gegenüber der Trägerschaft des Heimes oder der Einrichtung Weisungen zu erteilen oder die Betriebsschliessung anzuordnen. In schwerwiegenden Fällen kann eine sofortige Betriebsschliessung angeordnet werden. <a id="art-45"></a>
 
@@ -227,7 +233,7 @@ Kanton Glarus
 
 ### Art. 56 Aufhebung bisherigen Rechts 1 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle damit im Widerspruch stehenden Bestimmungen des kantonalen Rechts aufgehoben, insbesondere das Gesetz vom 1. Mai 1966 über die öffentliche Fürsorge. 2 Die folgenden Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch[^art_56-1] werden aufgehoben: Artikel 50 Absatz 3, Artikel 50<sup>a</sup> und Artikel 53<sup>b</sup>. <a id="art-56"></a>
 
-[^art_56-1]: GS III B/1/1 1.7.2007–32
+[^art_56-1]: GS III B/1/1
 
 ### Art. 57 Änderung bisherigen Rechts In allen Erlassen des Kantons ist die Bezeichnung «Gesetz über die öffentliche Fürsorge» durch «Gesetz über die öffentliche Sozialhilfe» zu ersetzen. <a id="art-57"></a>
 
@@ -241,7 +247,7 @@ Kanton Glarus
 
 ### Art. 60 Übergang von Rechten und Pflichten 1 Auf den 1. Januar 2008 fallen die Fürsorgevermögen der Fürsorgegemeinden nach Massgabe von Artikel 151 Kantonsverfassung im Sinne einer Universalrechtsnachfolge an den Kanton. Für die Überschreibung von Grundstücken im Grundbuch werden lediglich Schreibgebühren erhoben. Der Regierungsrat regelt die Einzelheiten. 2 Der Kanton tritt auf den 1. Januar 2008 anstelle der Fürsorgegemeinden in alle Rechte und Pflichten ein, soweit diese nicht einem Dritten zustehen oder von einem Dritten zu erfüllen sind. Insbesondere bleiben die Verpflichtungen der Orts- und Schulgemeinden aus der gegenseitigen Unterstützungspflicht und aus der Pflicht zur teilweisen Übernahme eines Defizits der Fürsorgegemeinde für das Amtsjahr 2007 vorbehalten. 3 Die Bestimmungen des Gemeindegesetzes[^art_60-1] über die Vereinigung von <a id="art-60"></a>
 
-[^art_60-1]: GS II E/2
+[^art_60-1]: GS II E/2 1.7. 2010–35
 
 ## Gemeinden sind sinngemäss anwendbar.
 
@@ -269,9 +275,9 @@ Kanton Glarus
 
 LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 294)
 
-### Art. 5 Abs. 2 und 2<sup>a</sup> (n), 6, 7 (+), 8 (+), Untertitel A (+), 9 (+), 10 (+), 11, <a id="art-5"></a>
+### Art. 5 Abs. 2 und (2<sup>a</sup> [n]), 6, 7 (+), 8 (+), Untertitel A (+), 9 (+), 10 (+), <a id="art-5"></a>
 
-12, 13, 15  Abs. 2, 16 Abs. 3 (+), 19 Abs.1 und 2, 31 Abs. (2) und 3, 32 Abs. 4, 34, 35, 36, (39 Abs. 6), 40, 41 Sachüberschrift, Abs. 1 und 3, 46 (+), 47 Abs. 2 (+), 48 (+), 50 (+), Titel VIII, 53 Abs. 1, 54, 60 (n), 61 (n), 62 (n), 63 (n), 64 (n), 65 (n), 66 (n), 67 (n) in Kraft ab 1. Januar 2008; Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 321f. (Kantonalisierung Sozial- und Vormundschaftswesen)
+11, 12, 13, 15  Abs. 2, 16 Abs. 3 (+), 19 Abs. 1 und 2, 31 Abs. (2) und 3, 32 Abs. 4, 34, 35, 36, (39 Abs. 6), 40, 41 Sachüberschrift, Abs. 1 und 3, 46 (+), 47 Abs. 2 (+), 48 (+), 50 (+), Titel VIII, 53 Abs. 1, 54, 60 (n), 61 (n), 62 (n), 63 (n), 64 (n), 65 (n), 66 (n), 67 (n) in Kraft ab 1. Januar 2008; Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 321f. (Kantonalisierung Sozial- und Vormundschaftswesen)
 
 LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 332)
 
@@ -279,4 +285,16 @@ LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 332)
 
 2008; Beiträge oder zinslose Darlehen gemäss Artikel 39 Absatz 2 in der Fassung vom 7. Mai 1995 bzw. vom 2. Mai 2004 werden ausgerichtet, wenn das den fachlichen Anforderungen genügende Gesuch mit allen notwendigen Unterlagen vor dem 1. Januar 2008 eingerichtet worden ist.
 
-1.7.2007–32
+LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 478)
+
+### Art. 24<sup>a</sup> (n) in Kraft ab 1. Juli 2008 (EG zum BG über die Auslände- <a id="art-24a"></a>
+
+rinnen und Ausländer und zum Asylgesetz)
+
+LG 3. Mai 2009 (SBE 11. Bd. Heft 3 S. 210)
+
+### Art. 5 Abs. 2<sup>a</sup> in Kraft ab 1. Januar 2011 <a id="art-5"></a>
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 326)
+
+### Art. 39<sup>a</sup> (n), 39<sup>b</sup> (n), 39<sup>c</sup> (n) in Kraft ab sofort <a id="art-39a"></a>

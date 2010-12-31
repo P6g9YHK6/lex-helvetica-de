@@ -4,7 +4,7 @@ nr: "VII C/11/8"
 title: "Kantonales Veloweggesetz"
 short: "KVWG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.8"
-version_date: "2006-05-07"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2024-05-05"
 in_force_since: "1999-05-02"
@@ -23,7 +23,7 @@ Kanton Glarus
 
 ### Art. 1 Radrouten 1 Für die Radfahrer werden vorwiegend auf dem Netz der bestehenden Strassen und Wege gemäss Artikel 2 des Strassengesetzes[^art_1-1] sichere Rad- <a id="art-1"></a>
 
-[^art_1-1]: GS VII C/11/1 7.5.2006–30/31
+[^art_1-1]: GS VII C/11/1 1.7. 2010–35
 
 ## routen signalisiert und während der schneefreien Zeit offengehalten. Die Radrouten stehen auch dem Fussgänger offen. 2 Die Radrouten bestehen aus einer durchgehenden, für Radfahrer geeigneten Verbindung von Linthal bis Bilten sowie aus Verbindungen innerhalb und zwischen den Gemeinden. Das Befahren der Radrouten mit Motorfahrrädern kann ganz oder auf bestimmten Teilstrecken verboten werden.
 
@@ -39,9 +39,13 @@ Kanton Glarus
 
 ### Art. 6* Finanzierung 1 Zur Finanzierung der Ausbaukosten stehen die Nettoeinnahmen aus den Fahrradtaxen zur Verfügung. Reichen sie nicht aus, kann der Landrat weitere Mittel aus der laufenden Rechnung beschliessen. 2 Die jährlichen Bauprogramme sind dem Landrat zur Genehmigung vorzulegen. <a id="art-6"></a>
 
-### Art. 7* Rechtsschutz Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz.[^art_7-1] <a id="art-7"></a>
+### Art. 7* Rechtsschutz Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_7-1] und bei Verfügungen, die in koordinierten Verfahren zu erlassen <a id="art-7"></a>
 
 [^art_7-1]: GS III G/1
+
+## sind, nach dem Raumentwicklungs- und Baugesetz[^sind_nach_dem_raumentwicklungs_und_bauge-1].
+
+[^sind_nach_dem_raumentwicklungs_und_bauge-1]: GS VII B/1/1
 
 ### Art. 8 Inkrafttreten Dieses Gesetz tritt am 1. Januar 1984 in Kraft. <a id="art-8"></a>
 

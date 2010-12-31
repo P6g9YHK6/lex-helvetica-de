@@ -4,7 +4,7 @@ nr: "V F/1"
 title: "Gesetz über den Zivilschutz"
 short: "Kantonales Zivilschutzgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-F.1"
-version_date: "2005-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2013-05-05"
 in_force_since: "2005-01-01"
@@ -73,7 +73,7 @@ Kanton Glarus
 
 ### Art. 14 Schutzräume 1 Die zuständige kantonale Verwaltungsbehörde vollzieht die Gesetzgebung über die Erstellung, die Ausrüstung und den Unterhalt von Schutzräumen. 2 Zur Gewährleistung eines ausgewogenen Schutzplatzangebotes steuert das zuständige Departement nach den Vorgaben des Bundes den Schutzraumbau. Es legt fest, in welchen Gebieten Schutzräume zu erstellen oder Ersatzbeiträge zu leisten sind. 3 Der Regierungsrat legt die Höhe der Ersatzbeiträge fest. Er bestimmt über deren Verwendung zu Gunsten kantonaler Zivilschutzmassnahmen, soweit sie nicht für die Finanzierung öffentlicher Schutzräume benötigt werden (Art. 16). <a id="art-14"></a>
 
-### Art. 15 Baubewilligungsverfahren Die zuständige kantonale Verwaltungsbehörde verfügt gestützt auf Artikel 48 BZG vor der Erteilung der Baubewilligung über die Pflicht der Hauseigentümerinnen und Hauseigentümer zur Erstellung von Schutzräumen oder die Leistung von Ersatzbeiträgen. <a id="art-15"></a>
+### Art. 15* Verfahren Die zuständige kantonale Verwaltungsbehörde verfügt gestützt auf Artikel 48 BZG in Koordination mit dem Baubewilligungsverfahren über die Pflicht der Hauseigentümerinnen und Hauseigentümer zur Erstellung von Schutzräumen oder die Leistung von Ersatzbeiträgen. <a id="art-15"></a>
 
 ### Art. 16 Bau öffentlicher Schutzräume 1 Der Bau erforderlicher öffentlicher Schutzräume ist Sache der Gemeinden. 2 Die Ersatzbeiträge gemäss Artikel 14 dienen in erster Linie der Finanzierung öffentlicher Schutzräume. <a id="art-16"></a>
 
@@ -97,11 +97,13 @@ Kanton Glarus
 
 ## VI. Rechtsschutz und Strafbestimmungen
 
-### Art. 22 Rechtsschutz 1 Gegen Verfügungen der Fachstelle für Zivilschutz und anderer kantonaler Verwaltungsbehörden kann binnen 30 Tagen Beschwerde beim zuständigen Departement erhoben werden. 2 Gegen Verfügungen des zuständigen Departementes können binnen 30 Tagen Beschwerden beim Regierungsrat erhoben werden. 3 Beschwerdeentscheide des zuständigen Departementes sowie Verfügungen und Beschwerdeentscheide des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^art_22-1] der Beschwerde an das <a id="art-22"></a>
+### Art. 22* Rechtsschutz 1 Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich unter Vorbehalt des nachfolgenden Absatzes nach dem Verwaltungsrechtspflegegesetz[^art_22-1]. <a id="art-22"></a>
 
 [^art_22-1]: GS III G/1
 
-## Verwaltungsgericht.
+## 2 Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz [^2_die_beschwerdeinstanz_gegenüber_raumwi-1].
+
+[^2_die_beschwerdeinstanz_gegenüber_raumwi-1]: GS VII B/1/1
 
 ### Art. 23 Vermögensrechtliche Ansprüche Die Zuständigkeit für die Beurteilung von Ansprüchen bei entstandenen Schäden, die während kantonaler oder kommunaler Schutzdienstleistungen entstanden sind, richtet sich nach dem Staatshaftungsgesetz[^art_23-1]. <a id="art-23"></a>
 

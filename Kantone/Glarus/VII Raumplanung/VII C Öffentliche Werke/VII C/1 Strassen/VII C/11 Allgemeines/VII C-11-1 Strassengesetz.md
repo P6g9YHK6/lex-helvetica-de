@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII C/11/1"
 title: "Strassengesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.1"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1971-05-02"
 in_force_since: "2001-05-06"
@@ -232,7 +232,7 @@ Kanton Glarus
 
 ##### 2. Gemeindebeiträge an die Erstellungskosten
 
-###### Art. 36* 1 Gemeinden, durch deren Gebiet die Kantonsstrasse sich zieht, oder welche in der Umgebung des Strassenzuges liegen und ein besonderes Interesse an der Strasse haben, sind zu einer angemessenen Beitragsleistung an die Neubau-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Strassenstrecken innerhalb der geschlossenen Ortslage verpflichtet. 2 Diese Beiträge werden vom zuständigen Departement festgesetzt und betragen 10–40 Prozent der nach Abzug einer allfälligen Bundessubvention verbleibenden Nettoanlagekosten. 3 Bei Festsetzung des Beitrages sind insbesondere zu berücksichtigen: a. die Grösse und Bevölkerungsdichte der Gemeinde; b. die Finanzkraft der Gemeinde; c. die bisherigen Leistungen der Gemeinde im Strassenwesen; d. die Vorteile, welche die Strasse der Gemeinde bringt; e. die Entfernung der Gemeinde von der Strasse. <a id="art-36"></a>
+###### Art. 36* 1 Gemeinden, durch deren Gebiet die Kantonsstrasse sich zieht, oder welche in der Umgebung des Strassenzuges liegen und ein besonderes Interesse an der Strasse haben, sind zu einer angemessenen Beitragsleistung an die Neubau-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Strassenstrecken innerhalb der geschlossenen Ortslage verpflichtet. 2 Diese Beiträge werden vom zuständigen Departement festgesetzt und betragen 10–40 Prozent der nach Abzug einer allfälligen Bundessubvention verbleibenden Nettoanlagekosten. 3 Bei Festsetzung des Beitrages sind insbesondere zu berücksichtigen: a. die Grösse und Bevölkerungsdichte der Gemeinde; b. . . . . . .** c. die bisherigen Leistungen der Gemeinde im Strassenwesen; d. die Vorteile, welche die Strasse der Gemeinde bringt; e. die Entfernung der Gemeinde von der Strasse. <a id="art-36"></a>
 
 #### IV. Ortsumfahrungen und andere Strassenverlegungen
 
@@ -268,7 +268,7 @@ Kanton Glarus
 
 #### 5. Kantonsbeitrag an die Unterhaltskosten
 
-##### Art. 43* 1 Bei Gemeindeverbindungsstrassen mit besonders beschwerlichem Unterhalt kann der Kanton finanzschwachen Gemeinden einen Beitrag an die Unterhaltskosten ausrichten. 2 Beiträge bis zu 100 000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat. <a id="art-43"></a>
+##### Art. 43* 1 Bei Gemeindeverbindungsstrassen mit besonders beschwerlichem Unterhalt kann der Kanton einen Beitrag an die Unterhaltskosten ausrichten. 2 Beiträge bis zu 100 000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat. <a id="art-43"></a>
 
 ### D. Gemeindestrassen
 
@@ -284,7 +284,7 @@ Kanton Glarus
 
 ##### 2. Kantonsbeitrag an die Erstellungskosten
 
-###### Art. 46* 1 Der Kanton kann an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Gemeindestrassen von besonderer Bedeutung Beiträge bis zu höchstens 30 Prozent ausrichten. 2 Die Höhe der Beiträge wird nach Massgabe der Finanzkraft der Gemeinde und der Bedeutung der Strasse festgesetzt. 3 Beiträge bis zu 100 000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat. <a id="art-46"></a>
+###### Art. 46* 1 Der Kanton kann an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Gemeindestrassen von besonderer Bedeutung Beiträge bis zu höchstens 30 Prozent ausrichten. 2 Die Höhe der Beiträge wird nach der Bedeutung der Strasse festgesetzt. 3 Beiträge bis zu 100 000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat. <a id="art-46"></a>
 
 ##### 3. Anstösser und Interessentenbeiträge an die Erstellungskosten
 
@@ -312,7 +312,7 @@ Kanton Glarus
 
 ##### 2. Kantonsbeitrag an die Erstellungskosten
 
-###### Art. 51* 1 Der Kanton kann an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Korporationsstrassen von besonderer Bedeutung Beiträge bis zu höchstens 20 Prozent ausrichten, sofern aufgrund anderer Bestimmungen keine Beiträge ausgerichtet werden können. 2 Wenn Korporationsstrassen die Funktion von Gemeindestrassen mit besonderer Bedeutung erfüllen, können Beiträge gemäss Artikel 46 ausgerichtet werden. 3 Die Höhe der Beiträge wird nach Massgabe der ökonomischen Verhältnisse der Korporation und der Bedeutung der Strasse festgesetzt. 4 Beiträge bis zu 100 000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat. <a id="art-51"></a>
+###### Art. 51* 1 Der Kanton kann an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Korporationsstrassen von besonderer Bedeutung Beiträge bis zu höchstens 20 Prozent ausrichten, sofern aufgrund anderer Bestimmungen keine Beiträge ausgerichtet werden können. 2 Wenn Korporationsstrassen die Funktion von Gemeindestrassen mit besonderer Bedeutung erfüllen, können Beiträge gemäss Artikel 46 ausgerichtet werden. 3 Die Höhe der Beiträge wird nach den ökonomischen Verhältnissen privater Korporationsmitglieder und nach der Bedeutung der Strasse festgesetzt. 4 Beiträge bis zu 100 000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat. <a id="art-51"></a>
 
 ### F. Landesfusswege, Gebirgspässe, Fahrtsweg und Wanderwege
 
@@ -450,15 +450,7 @@ Kanton Glarus
 
 ### 3 Ausnahmen für Garage-Einbauten in bestehende Gebäude dürfen nur bewilligt werden, wenn der Abstand zur Strasse wenigstens dem Innenmass der Garage entspricht. Bei besondern Verhältnissen kann die Strassenbaubehörde einen geringeren Abstand bewilligen. In Fällen, wo die Verkehrssicherheit oder andere Umstände es erfordern, kann die Strassenbaubehörde Garage-Einbauten verbieten. 4 Der durch solche bauliche Erweiterungen entstehende Mehrwert darf bei einem spätern Erwerb der Baute für öffentliche Zwecke nicht mitberechnet werden. Die Strassenbaubehörde ist befugt, auf Kosten des Grundeigentümers im Grundbuch einen Mehrwertrevers anmerken zu lassen.
 
-#### III. Abstellflächen für Motorfahrzeuge
-
-##### Art. 73 1 Bei Neubauten und grössern Umbauten sowie bei der Erstellung einer baulichen Anlage, die nach ihrer Zweckbestimmung eine erhebliche Belastung des öffentlichen Verkehrs erwarten lässt, hat der Bauherr auf privatem Grund die erforderliche Abstellfläche für Motorfahrzeuge zu schaffen, sofern die örtlichen Verhältnisse es zulassen. 2 Verhindern die örtlichen Verhältnisse die Erfüllung dieser Pflicht, so hat der Bauherr eine durch den Gemeinderat festzusetzende, den Verhältnissen angemessene Ablösungssumme zu leisten. Diese Beträge sind zur Erstellung öffentlichen Parkraumes zu verwenden. 3 Soweit die öffentlichen Verhältnisse es gestatten, kann auch der Eigentümer einer bestehenden Anlage zur Schaffung der für seine Liegenschaft nötigen Abstellplätze verhalten werden. 4 Die Baubewilligung kann verweigert werden, wenn der Bauherr nicht bereit ist, auf privatem Grund einen der Art und dem Verwendungszweck des Gebäudes sowie den Verkehrsverhältnissen auf der Strasse angemessenen Abstellplatz zu errichten, und wenn die erforderliche Parkierungsfläche nicht auf andere geeignete Weise geschaffen oder die Ablösungssumme nicht geleistet oder sichergestellt wird. 5 Die Baubewilligungsbehörde setzt das Ausmass der zu schaffenden Abstellfläche fest. 6 Bestehende Abstellflächen müssen ihrer Zweckbestimmung erhalten bleiben, soweit und solange ein Bedürfnis mit Rücksicht auf den öffentlichen Verkehr besteht. <a id="art-73"></a>
-
-### VII C/11/1
-
-#### IV. Beteiligung des Grundeigentums an den Erstellungskosten öffentlicher Abstellflächen
-
-##### Art. 74 1 Eigentümer, deren Liegenschaft durch Erstellung einer öffentlichen Abstellfläche für Motorfahrzeuge einen Sondervorteil erfährt, können durch die Strassenbaubehörde im Perimeterverfahren zur Deckung der Erstellungskosten herangezogen werden. 2 Die Gesamtbelastung des herangezogenen Grundbesitzers darf 50 Prozent der Erstellungskosten nicht übersteigen. Die Belastung der einzelnen Liegenschaften ist vor allem entsprechend ihrem Bedürfnis nach Abstellfläche für Motorfahrzeuge und unter Berücksichtigung der vom Liegenschaftseigentümer für private Abstellflächen gemachten Aufwendungen festzusetzen. <a id="art-74"></a>
+#### Art. 73 und 74** . . . . . . <a id="art-73"></a>
 
 #### V. Freihaltung von Sichtdreiecken
 
@@ -470,9 +462,11 @@ Kanton Glarus
 
 #### VII. Fried- und Abschrankungspflicht
 
-##### Art. 77 1 Mit Ausnahme der Kantonsstrassen ausserorts besteht keine gesetzliche Friedpflicht des Strasseneigentümers gegenüber den Anstössern. 2 Einfriedungen, Zäune usw., die ausschliesslich der Sicherheit des Strassenverkehrs dienen, müssen durch den Strasseneigentümer erstellt und unterhalten werden. 3 Entlang von Kantons-, Gemeindeverbindungs- und Gemeindestrassen ausserhalb des eigentlichen Alpgebietes besteht bei freiem Weidgang für den Anstösser Abschrankungspflicht. <a id="art-77"></a>
+##### Art. 77 1 Mit Ausnahme der Kantonsstrassen ausserorts besteht keine gesetzliche Friedpflicht des Strasseneigentümers gegenüber den Anstössern. 2 Einfriedungen, Zäune usw., die ausschliesslich der Sicherheit des Strassenverkehrs dienen, müssen durch den Strasseneigentümer erstellt und unterhalten werden. <a id="art-77"></a>
 
 ### VII C/11/1
+
+### 3 Entlang von Kantons-, Gemeindeverbindungs- und Gemeindestrassen ausserhalb des eigentlichen Alpgebietes besteht bei freiem Weidgang für den Anstösser Abschrankungspflicht.
 
 #### VIII. Kostentragung bei Änderungen bestehender Anlagen
 
@@ -488,13 +482,11 @@ Kanton Glarus
 
 ###### Art. 80 1 Für Wälder längs öffentlicher Strassen ist von der Strassengrenze bei Kantonsstrassen ein Abstand von 3 bis 6 m, bei Gemeindeverbindungsstrassen von 3 bis 4 m und bei Gemeindestrassen ein solcher von 2 bis 3 m einzuhalten. 2 Wo bei Inkrafttreten dieses Gesetzes die Abstandsvorschriften nicht erfüllt sind, ist durch den natürlichen Abgang und die normale Waldnutzung die Einhaltung der Abstände anzustreben. <a id="art-80"></a>
 
-#### X. Massnahmen zum Schutze der Strassen und
-
-##### Art. 81 1 Zum Schutze der Strassen und des Verkehrs vor nachteiligen Einwirkungen der Natur, insbesondere vor Schneeverwehungen, Steinschlag, Erdrutschen, Überführungen und Überschwem- <a id="art-81"></a>
-
 ### VII C/11/1
 
-### mungen, haben die Eigentümer und Besitzer von benachbarten Grundstücken (Anstösser und Hinterlieger) die notwendigen Einrichtungen zu dulden. 2 Die Strassenbaubehörde hat den Betroffenen die Ausführung solcher Massnahmen mindestens zehn Tage vor Beginn der Arbeiten schriftlich bekanntzugeben, es sei denn, es liege Gefahr im Verzuge. Die Betroffenen können diese Massnahmen im Einvernehmen mit der Strassenbaubehörde selbst durchführen. 3 Dauernde bauliche Schutzmassnahmen zur Sicherung der Strasse und des Verkehrs können im Planfeststellungsverfahren (Art. 58ff.) durchgeführt werden. 4 Der Träger der Strassenbaulast kann von der Aufsichtsbehörde zu den erforderlichen Schutzvorkehrungen verpflichtet werden. 5 Die Kosten für Schutzmassnahmen, die infolge Veränderungen an benachbarten Grundstücken notwendig geworden sind, haben die Eigentümer dieser Grundstücke zu tragen, soweit die Veränderungen nicht auf Naturereignisse oder höhere Gewalt zurückzuführen sind.
+#### X. Massnahmen zum Schutze der Strassen und des Verkehrs
+
+##### Art. 81 1 Zum Schutze der Strassen und des Verkehrs vor nachteiligen Einwirkungen der Natur, insbesondere vor Schneeverwehungen, Steinschlag, Erdrutschen, Überführungen und Überschwemmungen, haben die Eigentümer und Besitzer von benachbarten Grundstücken (Anstösser und Hinterlieger) die notwendigen Einrichtungen zu dulden. 2 Die Strassenbaubehörde hat den Betroffenen die Ausführung solcher Massnahmen mindestens zehn Tage vor Beginn der Arbeiten schriftlich bekanntzugeben, es sei denn, es liege Gefahr im Verzuge. Die Betroffenen können diese Massnahmen im Einvernehmen mit der Strassenbaubehörde selbst durchführen. 3 Dauernde bauliche Schutzmassnahmen zur Sicherung der Strasse und des Verkehrs können im Planfeststellungsverfahren (Art. 58ff.) durchgeführt werden. 4 Der Träger der Strassenbaulast kann von der Aufsichtsbehörde zu den erforderlichen Schutzvorkehrungen verpflichtet werden. 5 Die Kosten für Schutzmassnahmen, die infolge Veränderungen an benachbarten Grundstücken notwendig geworden sind, haben die Eigentümer dieser Grundstücke zu tragen, soweit die Veränderungen nicht auf Naturereignisse oder höhere Gewalt zurückzuführen sind. <a id="art-81"></a>
 
 ## Sechster Abschnitt: Aufsicht, Vollzug und Rechtsmittel
 
@@ -504,9 +496,11 @@ Kanton Glarus
 
 ### II. Strassenbaubehörden
 
-#### Art. 83* 1 Oberste Strassenbaubehörde ist der Regierungsrat. 2 Strassenbaubehörden sind: a. für Kantonsstrassen das zuständige Departement; b. für Gemeindeverbindungsstrassen und Gemeindestrassen die Gemeinderäte; c. für Korporationsstrassen der Vorstand der Strassengenossenschaft; d. für alle übrigen öffentlichen und privaten Strassen bezüglich Wahrnehmung der hoheitlichen Befugnisse der Gemeinderat. 3 Der Regierungsrat kann in der Vollzugsverordnung Befugnisse der Strassenbaubehörde für die Kantonsstrassen einer dem zuständigen Departement nachgeordneten Verwaltungsbehörde übertragen. <a id="art-83"></a>
+#### Art. 83* 1 Oberste Strassenbaubehörde ist der Regierungsrat. 2 Strassenbaubehörden sind: a. für Kantonsstrassen das zuständige Departement; b. für Gemeindeverbindungsstrassen und Gemeindestrassen die Gemeinderäte; c. für Korporationsstrassen der Vorstand der Strassengenossenschaft; d. für alle übrigen öffentlichen und privaten Strassen bezüglich Wahrnehmung der hoheitlichen Befugnisse der Gemeinderat. <a id="art-83"></a>
 
 ### VII C/11/1
+
+### 3 Der Regierungsrat kann in der Vollzugsverordnung Befugnisse der Strassenbaubehörde für die Kantonsstrassen einer dem zuständigen Departement nachgeordneten Verwaltungsbehörde übertragen.
 
 #### III. Kompetenz der Strassenaufsichtsbehörde
 
@@ -522,13 +516,19 @@ Kanton Glarus
 
 #### VI. Rechtsschutz
 
-##### Art. 87* 1 Gegen Verfügungen der Gemeindebehörden betreffend die Erhebung von Gebühren für das Dauerparkieren auf öffentlichem Grund (Art. 21) kann binnen 30 Tagen beim Gemeinderat Einsprache erhoben werden. 2 Gegen Einspracheentscheide der Gemeinderäte betreffend Strassenpläne und Ausführungsprojekte (Art. 60 Abs. 1 und 67 Abs. 4) kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden. <a id="art-87"></a>
+##### Art. 87* 1 Gegen Verfügungen der Gemeindebehörden betreffend die Erhebung von Gebühren für das Dauerparkieren auf öffentlichem Grund (Art. 21) kann binnen 30 Tagen beim Gemeinderat Einsprache erhoben werden. <a id="art-87"></a>
 
 ### VII C/11/1
 
-### 3 Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen, die gestützt auf dieses Gesetz oder dessen Ausführungserlasse ergehen, nach dem Verwaltungsrechtspflegegesetz[^3_im_übrigen_richtet_sich_der_rechtsschu-1].
+### 2 Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz[^2_im_übrigen_richtet_sich_der_rechtsschu-1] und bei Verfü-
 
-[^3_im_übrigen_richtet_sich_der_rechtsschu-1]: GS III G/1 1.7.2007–32
+[^2_im_übrigen_richtet_sich_der_rechtsschu-1]: GS III G/1
+
+### gungen, die in koordinierten Verfahren zu erlassen sind, nach dem Raumentwicklungs- und Baugesetz[^gungen_die_in_koordinierten_verfahren_zu-1].
+
+[^gungen_die_in_koordinierten_verfahren_zu-1]: GS VII B/1/1 ** Aufgehoben LG 2010 per 1. Januar 2011
+
+### 3 . . . . . .**
 
 ## Siebenter Abschnitt: Finanzierung
 
@@ -584,9 +584,7 @@ Kanton Glarus
 
 #### VII. Beseitigung widerrechtlich erstellter Bauten
 
-##### Art. 95* Die Beseitigung widerrechtlich erstellter Bauten richtet sich nach den entsprechenden Bestimmungen des Baugesetzes[^art_95-1]. <a id="art-95"></a>
-
-[^art_95-1]: GS VII B/1/1
+##### Art. 95* Die Beseitigung widerrechtlich erstellter Bauten richtet sich nach den entsprechenden Bestimmungen des Baugesetzes. <a id="art-95"></a>
 
 #### VIII. Vollstreckbarkeit
 
@@ -602,20 +600,60 @@ Kanton Glarus
 
 [^2_die_vollziehungsverordnung_zum_strasse-1]: LB 2 251
 
-### 3. die Artikel 12 (mit Ausnahme von Abs. 2, Abs. 3 erster Satz und Abs. 5) bis 15 des Baugesetzes für den Kanton Glarus vom 4. Mai 1952[^3_die_artikel_12_mit_ausnahme_von_abs_2_-1];
+### 3. die Artikel 12 (mit Ausnahme von Abs. 2, Abs. 3 erster Satz und Abs. 5) bis 15 des Baugesetzes für den Kanton Glarus vom 4. Mai 1952; 4. der Beschluss des Landrates vom 10. März 1954 betreffend Ausrichtung von Landesbeiträgen an den Unterhalt und die Korrektion der Schwändi- und Soolstrasse[^3_die_artikel_12_mit_ausnahme_von_abs_2_-1].
 
-[^3_die_artikel_12_mit_ausnahme_von_abs_2_-1]: GS VII B/1/1
-
-### 4. der Beschluss des Landrates vom 10. März 1954 betreffend Ausrichtung von Landesbeiträgen an den Unterhalt und die Korrektion der Schwändi- und Soolstrasse[^4_der_beschluss_des_landrates_vom_10_mär-1].
-
-[^4_der_beschluss_des_landrates_vom_10_mär-1]: Nicht veröffentlicht 1.7.2007–32
+[^3_die_artikel_12_mit_ausnahme_von_abs_2_-1]: Nicht veröffentlicht
 
 #### X. Inkrafttreten und Vollzug
 
-##### Art. 98 1 Dieses Gesetz tritt nach der Annahme durch die Landsgemeinde am 1. Januar 1972 in Kraft. 2 Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt. <a id="art-98"></a>
+##### Art. 98 1 Dieses Gesetz tritt nach der Annahme durch die Landsgemeinde am 1. Januar 1972 in Kraft. 2 Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt. 3 Artikel 48 tritt gleichzeitig mit dem neuen Gesetz über die Motorfahrzeugsteuern in Kraft[^art_98-1]. <a id="art-98"></a>
+
+[^art_98-1]: 1. Januar 1974
 
 ### VII C/11/1
 
-### 3 Artikel 48 tritt gleichzeitig mit dem neuen Gesetz über die Motorfahrzeugsteuern in Kraft[^3_artikel_48_tritt_gleichzeitig_mit_dem_-1].
+Änderungen des Gesetzes:
 
-[^3_artikel_48_tritt_gleichzeitig_mit_dem_-1]: 1. Januar 1974
+LG 1. Mai 1983 (SBE 2. Bd. Heft 5 S. 253) (Art. 22 [+])
+
+LG 3. Mai 1987 (SBE 3. Bd. Heft 3 S. 174)
+
+#### Art. 28 Abs. 3, 34 in Kraft ab sofort <a id="art-28"></a>
+
+LG 3. Mai 1987 (SBE 3. Bd. Heft 3 S. 219)
+
+#### Art. 59 Abs. 3, (87), 95 in Kraft ab 1. Oktober 1987 <a id="art-59"></a>
+
+LG 7. Mai 1995 (SBE 6. Bd. Heft 1 S. 97)
+
+#### Art. 12 Abs. 3 (n), 24 Abs. 2, 59 Abs. 4 (n) in Kraft ab <a id="art-12"></a>
+
+- 1. Juli 1995
+
+LG 6. Mai 2001 (SBE 7. Bd. Heft 9 S. 481)
+
+#### Art. 20 neue Marginalie a., 21 (n), 21 bisher zu 22, <a id="art-20"></a>
+
+(87) in Kraft ab sofort
+
+LG 7. Mai 2006 (SBE 10. Bd. Heft 1 S. 55)
+
+#### Art. 17 Abs. 3, 19 Abs. 1, 21 Abs. 3, 31 Abs. 3, 36 <a id="art-17"></a>
+
+Abs. 2, 40 Abs. 3, 41 Abs. 2 und 3 (n), 42, (43), 46 Abs. (2) und 3 (n), 51 Abs. (3) und 4 (n), 52 Abs. 1, 53, 63 Abs. 2, 71 Abs. (3) und 4, 83 Abs. 2 Bst. a und Abs. 3 (n), 85 Abs. 2, (87 Abs. 2 [n], Abs. 2 bisher zu 3), 89 in Kraft ab sofort (RVO)
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 324) Titel 8. Abschnitt (n), Art. 88<sup>a</sup>(n), 8. Abschnitt bisher zu 9. in Kraft ab 1. Januar 2008 (NFA)
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 340)
+
+#### Art. 36 Abs. 3 Bst. b (+), 43 Abs. 1, 46 Abs. 2, <a id="art-36"></a>
+
+51 Abs. 3 in Kraft ab 1. Januar 2011 (Finanzausgleich)
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 379)
+
+#### Art. 73 (+), 74 (+), 87 Abs. 2 und 3 (+) in Kraft ab <a id="art-73"></a>
+
+- 1. Januar 2011 (Raumentwicklungs- und Baugesetz)
+
+1.7. 2010–35

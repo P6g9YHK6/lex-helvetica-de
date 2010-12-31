@@ -4,7 +4,7 @@ nr: "IX C/1/1"
 title: "Gesetz zur Entwicklung des Tourismus"
 short: "Tourismusentwicklungsgesetz, TEG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-C.1.1"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1992-01-01"
@@ -149,74 +149,36 @@ Abgabepflicht und Bezug
 
 ## IX C/1/1
 
-haben gegenüber den zuständigen Gemeindestellen eine Meldepflicht bezüglich aller abgabepflichtigen Personen.
+## haben gegenüber den zuständigen Gemeindestellen eine Meldepflicht bezüglich aller abgabepflichtigen Personen. 3 Die Tourismusförderungsabgabe ist von juristischen Personen mit Sitz oder Betriebsstätte in der Gemeinde und selbstständig erwerbstätigen natürlichen Personen mit Geschäftsbetrieb oder Betriebsstätte in der Gemeinde zu entrichten. Territoriale Abstufungen und solche nach Branchen sind zulässig.
 
-<sup>3</sup> Die Tourismusförderungsabgabe ist von juristischen Personen mit Sitz oder Betriebsstätte in der Gemeinde und selbstständig erwerbstätigen natürlichen Personen mit Geschäftsbetrieb oder Betriebsstätte in der Gemeinde zu entrichten. Territoriale Abstufungen und solche nach Branchen sind zulässig.
+### Art. 14 Ausnahmen 1 Keine Abgaben sind zu entrichten für die Beherbergung von a. Personen mit steuerlichem Wohnsitz oder steuerrechtlichem Aufenthalt am Abgabeort; b. Militärpersonen und Zivilschutzpflichtigen bei dienstlicher Einquartierung; c. Patienten in Heil- und Kuranstalten sowie Invaliden, die der permanenten Betreuung bedürfen; d. Kindern unter sechs Jahren. 2 Kinder und Jugendliche zwischen sechs und 16 Jahren haben die hälftigen Abgaben zu entrichten. <a id="art-14"></a>
 
-### Art. 14 <a id="art-14"></a>
+### Art. 15 Ansätze 1 Der Regierungsrat setzt die Höchstbeträge und die Höchstpauschalen für Kurtaxen und Tourismusförderungsabgaben fest. 2 Die Kurtaxe wird grundsätzlich pro Übernachtung des Gastes erhoben. 3 Eigentümer oder Dauermieter von Ferienhäusern und Ferienwohnungen, Wohnzelten, Mobilhomes und dergleichen leisten die Kurtaxe im Rahmen einer Jahrespauschale pro Bett, Liegestelle oder nach Anzahl Zimmern. Die Pauschale gilt für die Beherbergenden und ihre Familienangehörigen sowie allfälliges Dienstpersonal; für Gäste sind die ordentlichen Kurtaxen zu entrichten. 4 Der Regierungsrat kann für weitere Fälle einen Pauschalbetrag festlegen, wenn der Aufwand für die Erhebung gemäss Absatz 2 unverhältnismässig ist. <a id="art-15"></a>
 
-Ausnahmen
-
-<sup>1</sup> Keine Abgaben sind zu entrichten für die Beherbergung von a. Personen mit steuerlichem Wohnsitz oder steuerrechtlichem Aufenthalt am Abgabeort; b. Militärpersonen und Zivilschutzpflichtigen bei dienstlicher Einquartierung; c. Patienten in Heil- und Kuranstalten sowie Invaliden, die der permanenten Betreuung bedürfen; d. Kindern unter sechs Jahren.
-
-<sup>2</sup> Kinder und Jugendliche zwischen sechs und 16 Jahren haben die hälftigen Abgaben zu entrichten.
-
-### Art. 15 <a id="art-15"></a>
-
-Ansätze
-
-<sup>1</sup> Der Regierungsrat setzt die Höchstbeträge und die Höchstpauschalen für Kurtaxen und Tourismusförderungsabgaben fest.
-
-<sup>2</sup> Die Kurtaxe wird grundsätzlich pro Übernachtung des Gastes erhoben.
-
-<sup>3</sup> Eigentümer oder Dauermieter von Ferienhäusern und Ferienwohnungen, Wohnzelten, Mobilhomes und dergleichen leisten die Kurtaxe im Rahmen einer Jahrespauschale pro Bett, Liegestelle oder nach Anzahl Zimmern. Die Pauschale gilt für die Beherbergenden und ihre Familienangehörigen sowie allfälliges Dienstpersonal; für Gäste sind die ordentlichen Kurtaxen zu entrichten.
-
-<sup>4</sup> Der Regierungsrat kann für weitere Fälle einen Pauschalbetrag festlegen, wenn der Aufwand für die Erhebung gemäss Absatz 2 unverhältnismässig ist.
-
-### Art. 16 <a id="art-16"></a>
-
-Verwendung der Mittel
-
-<sup>1</sup> Die Kurtaxen und die Tourismusförderungsabgabe sind zur Förderung und Entwicklung des Tourismus vor Ort sowie zur Unterstützung der Marktbearbeitung im Tourismus einzusetzen.
-
-<sup>2</sup> Die Gemeinden können die Erhebung und Verwendung dieser Abgaben Tourismusorganisationen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben.
+### Art. 16 Verwendung der Mittel 1 Die Kurtaxen und die Tourismusförderungsabgabe sind zur Förderung und Entwicklung des Tourismus vor Ort sowie zur Unterstützung der Marktbearbeitung im Tourismus einzusetzen. 2 Die Gemeinden können die Erhebung und Verwendung dieser Abgaben Tourismusorganisationen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben. <a id="art-16"></a>
 
 ## IX C/1/1
 
 ## 6. Vollzug und Rechtspflege
 
-### Art. 17* <a id="art-17"></a>
-
-Rechtspflege und Vollstreckung
-
-<sup>1</sup> Gegen Verfügungen der Gemeinden kann binnen 30 Tagen beim zuständigen Departement und gegen dessen Entscheide beim Verwaltungsgericht Beschwerde geführt werden.
-
-<sup>2</sup> Rechtskräftige Entscheide über die Entrichtung von Kurtaxen und Tourismusförderungsabgaben sowie über die Rückforderung von Beiträgen sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
-
-<sup>3</sup> Gegen Entscheide über Finanzhilfen ist die Beschwerde an das Verwaltungsgericht ausgeschlossen; vorbehalten bleiben Entscheide betreffend die Rückforderung gewährter Finanzhilfen.
-
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege[^art_17-1].
+### Art. 17* Rechtspflege und Vollstreckung 1 Gegen Verfügungen der Gemeinden kann binnen 30 Tagen beim zuständigen Departement und gegen dessen Entscheide beim Verwaltungsgericht Beschwerde geführt werden. 2 Rechtskräftige Entscheide über die Entrichtung von Kurtaxen und Tourismusförderungsabgaben sowie über die Rückforderung von Beiträgen sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt. 3 Gegen Entscheide über Finanzhilfen ist die Beschwerde an das Verwaltungsgericht ausgeschlossen; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen des Regierungsrates mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens sowie Verfügungen betreffend die Rückforderung gewährter Finanzhilfen. 4 Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege[^art_17-1]. <a id="art-17"></a>
 
 [^art_17-1]: GS III G/1
 
-### Art. 18 <a id="art-18"></a>
-
-Strafbestimmung
-
-<sup>1</sup> Wer die Meldepflichten nach diesem Gesetz und seinen Ausführungsbestimmungen nicht erfüllt oder falsche Angaben macht, wird mit Busse bis 1000 Franken bestraft.
-
-<sup>2</sup> Unabhängig von der Busse sind in jedem Falle nicht bezahlte Beträge nachzuzahlen.
+### Art. 18 Strafbestimmung 1 Wer die Meldepflichten nach diesem Gesetz und seinen Ausführungsbestimmungen nicht erfüllt oder falsche Angaben macht, wird mit Busse bis 1000 Franken bestraft. 2 Unabhängig von der Busse sind in jedem Falle nicht bezahlte Beträge nachzuzahlen. <a id="art-18"></a>
 
 ## 7. Schlussbestimmungen
 
-### Art. 19 <a id="art-19"></a>
+### Art. 19 Aufhebung bisherigen Rechts Das Gesetz vom 5. Mai 1991 zur Förderung des Tourismus wird aufgehoben. <a id="art-19"></a>
 
-Aufhebung bisherigen Rechts
+### Art. 20 Inkrafttreten Dieses Gesetz tritt auf den 1. Januar 2008 in Kraft. <a id="art-20"></a>
 
-Das Gesetz vom 5. Mai 1991 zur Förderung des Tourismus wird aufgehoben.
+## IX C/1/1
 
-### Art. 20 <a id="art-20"></a>
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 382)
 
-Inkrafttreten
+### Art. 17 Abs. 3 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und <a id="art-17"></a>
 
-Dieses Gesetz tritt auf den 1. Januar 2008 in Kraft.
+Baugesetz)
+
+1.7. 2010–35
