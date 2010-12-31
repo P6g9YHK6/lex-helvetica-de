@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [30](30%20Gesetz%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%20des%20Kantonsrates%20%28KRG%29.md) | Gesetz über die Organisation und Geschäftsführung des Kantonsrates | KRG | 2006-01-01 | 2009-01-01 ([LU 2008-80](https://srl.lu.ch/api/de/change_documents/file_dictionaries/684/pdf_file)) |
+| [30](30%20Gesetz%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%20des%20Kantonsrates%20%28KRG%29.md) | Gesetz über die Organisation und Geschäftsführung des Kantonsrates | KRG | 2006-01-01 | 2011-01-01 ([LU 2010-39](https://srl.lu.ch/api/de/change_documents/file_dictionaries/430/pdf_file)) |
 | [31](31%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20den%20Kantonsrat%20%28GOKR%29.md) | Geschäftsordnung für den Kantonsrat | GOKR | 2006-01-01 | 2008-08-01 ([LU 2008-52](https://srl.lu.ch/api/de/change_documents/file_dictionaries/696/pdf_file)) |
