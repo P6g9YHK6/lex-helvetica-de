@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [165.173](165.173%20Verordnung%20%C3%BCber%20Pr%C3%BCfungsentsch%C3%A4digungen.md) | Verordnung über Prüfungsentschädigungen |  | 2004-01-01 | 2008-01-01 |
 | [165.175](165.175%20Verordnung%20%C3%BCber%20die%20L%C3%B6hne%20besonderer%20Personalkategorien.md) | Verordnung über die Löhne besonderer Personalkategorien |  | 2005-09-01 | 2009-09-01 |
 | [165.320](165.320%20Dekret%20%C3%BCber%20die%20vorzeitige%20Pensionierung%20%28DvP%29.md) | Dekret über die vorzeitige Pensionierung | DvP | 2011-01-01 | 2011-01-01 |
+| [165.321](165.321%20Verordnung%20%C3%BCber%20die%20vorzeitige%20Pensionierung%20%28VvP%29.md) | Verordnung über die vorzeitige Pensionierung | VvP | 2011-01-01 | 2011-01-01 |
