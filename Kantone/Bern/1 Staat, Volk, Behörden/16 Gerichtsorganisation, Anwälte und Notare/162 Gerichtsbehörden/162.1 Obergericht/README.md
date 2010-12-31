@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [162.13](162.13%20Informationsreglement%20der%20Zivil-%2C%20Straf-%20und%20Jugendgerichtsbeh%C3%B6rden%20%28IR%20ZSJ%29.md) | Informationsreglement der Zivil-, Straf- und Jugendgerichtsbehörden | IR ZSJ | 1997-02-24 | 2011-01-01 |
 | [162.14](162.14%20Reglement%20%C3%BCber%20die%20Aufgaben%20und%20Kompetenzen%20der%20als%20Gerichtsschreiberinnen%20und%20Gerichtsschreiber%E2%80%A6.md) | Reglement über die Aufgaben und Kompetenzen der als Gerichtsschreiberinnen und Gerichtsschreiber tätigen Personen der Zivil-, Straf- und Jugendgerichtsbehörden |  | 2011-01-01 | 2011-01-01 |
 | [162.15](162.15%20Reglement%20%C3%BCber%20die%20Zuweisung%20der%20Laienrichterinnen%20und%20Laienrichter%20und%20der%20Fachrichterinnen%E2%80%A6%20%28ZuwR%20OG%29.md) | Reglement über die Zuweisung der Laienrichterinnen und Laienrichter und der Fachrichterinnen und Fachrichter auf die Regionalgerichte und die regionalen Schlichtungsbehörden | ZuwR OG | 2011-01-01 | 2011-01-01 |
+| [162.16](162.16%20Reglement%20%C3%BCber%20die%20Archivf%C3%BChrung%20der%20erst-%20und%20oberinstanzlichen%20Zivil-%2C%20Straf%E2%80%A6%20%28ArchR%20ZSJ%29.md) | Reglement über die Archivführung der erst- und oberinstanzlichen Zivil-, Straf und Jugendgerichtsbehörden | ArchR ZSJ | 2011-01-01 | 2011-01-01 |
