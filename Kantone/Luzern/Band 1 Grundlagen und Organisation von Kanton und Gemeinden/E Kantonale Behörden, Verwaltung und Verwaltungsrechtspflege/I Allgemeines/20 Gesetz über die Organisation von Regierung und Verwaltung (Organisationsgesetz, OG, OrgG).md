@@ -4,7 +4,7 @@ nr: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 short: "Organisationsgesetz, OG, OrgG"
 link: "https://srl.lu.ch/app/de/texts_of_law/20"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1995-03-13"
 in_force_since: "2003-07-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 20 Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) 
 
-## vom 13. März 1995* (Stand 1. August 2008)
+## vom 13. März 1995* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994[^vom_13_märz_1995_stand_1_august_2008-1],[^vom_13_märz_1995_stand_1_august_2008-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994[^vom_13_märz_1995_stand_1_januar_2011-1],[^vom_13_märz_1995_stand_1_januar_2011-2]
 
 beschliesst:
 
-[^vom_13_märz_1995_stand_1_august_2008-1]: ( GR 1994 855
-[^vom_13_märz_1995_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_13_märz_1995_stand_1_januar_2011-1]: GR 1994 855
+[^vom_13_märz_1995_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Regierung
 
@@ -320,39 +320,13 @@ Mitberichtsverfahren Das federführende Departement holt vor dem Entscheid oder 
 
 <sup>3</sup> Es können Sachverständige in Projektorganisationen berufen werden, die der Verwaltung nicht angehören. 11
 
-### 6. Leistungsauftrag, Controlling und Beteiligung am Abschluss[^6_leistungsauftrag_controlling_und_betei-1]
+…[^art_38-1]
 
-[^6_leistungsauftrag_controlling_und_betei-1]: Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
+[^art_38-1]: Gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252), wurde der Zwischentitel «6. Leistungsauftrag, Controlling und Beteiligung am Abschluss» aufgehoben. 
 
-#### § 39[^art_39-1] Leistungsauftrag <a id="art-39"></a>
+#### §§ 39–40a[^art_39-1] <a id="art-39"></a>
 
-<sup>1</sup> Die Departemente und die Staatskanzlei geben ihren nachgeordneten Verwaltungseinheiten im Rahmen ihrer rechtlichen Zuständigkeiten einen Leistungsauftrag. Sie legen darin auch die Art und Weise der Auftragserfüllung fest.
-
-<sup>2</sup> Der Leistungsauftrag umfasst insbesondere a. die zu erbringenden Leistungen, gegliedert in Leistungsgruppen, b. die geplanten gewerblichen Leistungen, c. die bei jeder Leistung oder Leistungsgruppe zu erreichenden Ziele und Leistungszahlen, d. das zur Verfügung stehende Globalbudget je Leistungsgruppe, e. die allgemeinen Rahmenbedingungen.
-
-<sup>3</sup> Die Leistungsaufträge bedürfen der Genehmigung des Regierungsrates.
-
-[^art_39-1]: Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
-
-#### § 40[^art_40-1] Verwaltungscontrolling <a id="art-40"></a>
-
-<sup>1</sup> Verwaltungscontrolling ist der Prozess von Planung, Zielfestlegung, Berichterstattung, Steuerung und Kontrolle in den Bereichen Personal, Finanzen und Leistungen.
-
-<sup>2</sup> Der Regierungsrat, die Departementsvorsteher und -vorsteherinnen sowie die Leiter und Leiterinnen von Verwaltungseinheiten nehmen im Rahmen ihrer Führungsverantwortung das Controlling wahr und sorgen für die ordnungsgemässe und wirksame Erfüllung der Leistungsaufträge.
-
-[^art_40-1]: Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
-
-#### § 40a[^art_40a-1] Beteiligung am Abschluss <a id="art-40a"></a>
-
-<sup>1</sup> Übertrifft der Abschluss einzelner Dienststellen die Vorgaben in ihrem Leistungsauftrag, kann der Regierungsrat eine angemessene Erfolgsbeteiligung vorsehen. Maximal steht dem Regierungsrat dafür pro Jahr eine Summe von einem Prozent des Ertrags einer Einheit der Staatssteuer zur Verfügung. Der Regierungsrat kann zusammen mit der Staatsrechnung dem Kantonsrat Antrag auf die Erhöhung dieser Summe auf maximal zwei Prozent stellen.
-
-<sup>2</sup> Am Erfolg beteiligt werden Dienststellen mit einem verbesserten Abschluss sowie Dienststellen mit besonderen Leistungen ohne direkten finanziellen Bezug zum Leistungsauftrag.
-
-<sup>3</sup> Eine Beteiligung entfällt, wenn der Erfolg auf äussere, nicht beeinflussbare Faktoren zurückzuführen ist. 12
-
-<sup>4</sup> Die Dienststellen verwenden die ihnen zustehende Erfolgsbeteiligung im Folgejahr für Arbeitsplatzverbesserungen, für die Weiterbildung der Mitarbeiter und Mitarbeiterinnen, für die Team- und Organisationsentwicklung oder für einmalige Ausgaben zur Betriebsoptimierung, die nicht der Investitionsrechnung belastet werden.
-
-[^art_40a-1]: Eingefügt durch Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
+[^art_39-1]: Aufgehoben durch Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
 
 ### 7. Neue Formen der Verwaltungsführung
 
@@ -372,9 +346,9 @@ Bestand und Wahl Der Regierungsrat wählt für jedes Amt einen Regierungsstattha
 
 ### § 43 <a id="art-43"></a>
 
-Aufgaben Die Regierungsstatthalter und die Regierungsstatthalterinnen erfüllen insbesondere folgende Aufgaben: a. Sie üben die unmittelbare Aufsicht über die Gemeinden und Gemeindeverbände aus, b. sie prüfen deren Organisation, die Geschäftsführung, den Voranschlag und die Gemeinderechnung auf Rechtmässigkeit, c. sie entscheiden über den Ausstand von Mitgliedern der Gemeindebehörden, soweit nicht diese selber dazu befugt sind, und treffen bei Beschlussunfähigkeit an ihrer Stelle den Sachentscheid, d. sie sind Aufsichtsbehörde über die Teilungsbehörde und die kommunalen öffentlichen Alters- und Pflegeheime,[^art_43-1] 13
+Aufgaben Die Regierungsstatthalter und die Regierungsstatthalterinnen erfüllen insbesondere folgende Aufgaben: a. Sie üben die unmittelbare Aufsicht über die Gemeinden und Gemeindeverbände aus, b. sie prüfen deren Organisation, die Geschäftsführung, den Voranschlag und die Gemeinderechnung auf Rechtmässigkeit, c. sie entscheiden über den Ausstand von Mitgliedern der Gemeindebehörden, soweit nicht diese selber dazu befugt sind, und treffen bei Beschlussunfähigkeit an ihrer Stelle den Sachentscheid, 12
 
-e. sie amten als Aufsichtsbehörde im Kindesschutz- und im Vormundschaftswesen und sie nehmen im Rahmen der Rechtsordnung einzelne Aufgaben der Aufsicht im Zivilstandswesen wahr,[^art_43-2] f. sie entscheiden über Adoptionen, den Entzug und die Wiederherstellung der elterlichen Sorge gemäss den Artikeln 311 und 313 des Schweizerischen Zivilgesetzbuches (ZGB) [^art_43-3], die fürsorgerische Freiheitsentziehung bei Mündigen und Entmündigten sowie über Gesuche betreffend den Grundstückerwerb durch Personen im Ausland,[^art_43-4] g. sie beurteilen Aufsichtsbeschwerden gegen die Mitglieder der Gemeindebehörden,[^art_43-5] h. sie entscheiden über Verwaltungsbeschwerden gegen Entscheide der Vormundschaftsbehörden im Zusammenhang mit der Vormundschaft, dem Kindesrecht, der Pflegekinderaufsicht und der Betreuung Erwachsener, i. sie sorgen für die Vollstreckung in Verwaltungssachen durch unmittelbaren Zwang und Ersatzvornahme und leisten nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege (VRG)[^art_43-6]  Rechtshilfe, j. …[^art_43-7] k. sie sind Anlaufstelle für die Gemeinden und die Bevölkerung bei Fragen in allgemeinen Verwaltungsangelegenheiten.
+d. sie sind Aufsichtsbehörde über die Teilungsbehörde und die kommunalen öffentlichen Alters- und Pflegeheime,[^art_43-1] e. sie amten als Aufsichtsbehörde im Kindesschutz- und im Vormundschaftswesen und sie nehmen im Rahmen der Rechtsordnung einzelne Aufgaben der Aufsicht im Zivilstandswesen wahr,[^art_43-2] f. sie entscheiden über Adoptionen, den Entzug und die Wiederherstellung der elterlichen Sorge gemäss den Artikeln 311 und 313 des Schweizerischen Zivilgesetzbuches (ZGB) [^art_43-3], die fürsorgerische Freiheitsentziehung bei Mündigen und Entmündigten sowie über Gesuche betreffend den Grundstückerwerb durch Personen im Ausland,[^art_43-4] g. sie beurteilen Aufsichtsbeschwerden gegen die Mitglieder der Gemeindebehörden,[^art_43-5] h. sie entscheiden über Verwaltungsbeschwerden gegen Entscheide der Vormundschaftsbehörden im Zusammenhang mit der Vormundschaft, dem Kindesrecht, der Pflegekinderaufsicht und der Betreuung Erwachsener, i. sie sorgen für die Vollstreckung in Verwaltungssachen durch unmittelbaren Zwang und Ersatzvornahme und leisten nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege (VRG)[^art_43-6]  Rechtshilfe, j. …[^art_43-7] k. sie sind Anlaufstelle für die Gemeinden und die Bevölkerung bei Fragen in allgemeinen Verwaltungsangelegenheiten.
 
 [^art_43-1]: Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1). 
 [^art_43-2]: Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1). 
@@ -390,186 +364,18 @@ e. sie amten als Aufsichtsbehörde im Kindesschutz- und im Vormundschaftswesen u
 
 <sup>2</sup> Die Dienstaufsicht führt das Justiz- und Sicherheitsdepartement[^art_44-1].[^art_44-2]
 
-<sup>3</sup> Das Departement, dem die Fachaufsicht zukommt, ist auch für die Behandlung von Aufsichtsbeschwerden zuständig. 14
+<sup>3</sup> Das Departement, dem die Fachaufsicht zukommt, ist auch für die Behandlung von Aufsichtsbeschwerden zuständig. 13
 
 [^art_44-1]: Gemäss Änderung vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
 [^art_44-2]: Fassung gemäss Änderung vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
 
-## IV. Strafverfolgungsbehörden
+## ...[^30-1]
 
-### 1. Stellung
+[^30-1]: Gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129), wurde der Zwischentitel «IV. Strafverfolgungsbehörden» aufgehoben. 
 
-#### § 45 <a id="art-45"></a>
+### §§ 45–68[^art_45-1] <a id="art-45"></a> <a id="art-46"></a> <a id="art-47"></a> <a id="art-48"></a> <a id="art-49"></a> <a id="art-50"></a> <a id="art-51"></a> <a id="art-52"></a> <a id="art-53"></a> <a id="art-54"></a> <a id="art-55"></a> <a id="art-56"></a> <a id="art-57"></a> <a id="art-58"></a> <a id="art-59"></a> <a id="art-60"></a> <a id="art-61"></a> <a id="art-62"></a> <a id="art-63"></a> <a id="art-64"></a> <a id="art-65"></a> <a id="art-66"></a> <a id="art-67"></a> <a id="art-68"></a>
 
-Die Strafverfolgungsbehörden gelten organisations- und personalrechtlich als Dienststellen, soweit nichts anderes geregelt ist.
-
-### 2. Behörden
-
-a. Staatsanwaltschaft
-
-#### § 46 Funktion, Bestand und Wahl <a id="art-46"></a>
-
-<sup>1</sup> Die Staatsanwaltschaft ist die oberste Strafverfolgungsbehörde für den ganzen Kanton.
-
-<sup>2</sup> Der Kantonsrat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Staatsanwälte und Staatsanwältinnen durch Kantonsratsbeschluss.
-
-<sup>3</sup> Er wählt die Staatsanwälte und Staatsanwältinnen auf eine Amtsdauer von vier Jahren.
-
-#### § 47 <a id="art-47"></a>
-
-Aufsicht Die Staatsanwaltschaft übt die Aufsicht über die Amtsstatthalterämter, das kantonale Untersuchungsrichteramt und die Jugendanwaltschaft aus.
-
-#### § 48 <a id="art-48"></a>
-
-Geschäftsleiter, Geschäftsleiterin Das Obergericht wählt aus den Reihen der Staatsanwälte und Staatsanwältinnen den Geschäftsleiter oder die Geschäftsleiterin.
-
-#### § 49 Unterstellung <a id="art-49"></a>
-
-<sup>1</sup> Die Staatsanwaltschaft ist der Dienstaufsicht des Justiz- und Sicherheitsdepartementes[^art_49-1] unterstellt. Sie orientiert das Departement regelmässig über den Geschäftsgang bei den Strafverfolgungsbehörden.[^art_49-2]
-
-<sup>2</sup> Die Fachaufsicht übt das Obergericht aus. 15
-
-<sup>3</sup> Das Obergericht und das Justiz- und Sicherheitsdepartement[^art_49-3] arbeiten bei der Wahrnehmung der Aufsichtsfunktionen zusammen.[^art_49-4]
-
-[^art_49-1]: Gemäss Änderung vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
-[^art_49-2]: Fassung gemäss Änderung vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
-[^art_49-3]: Gemäss Änderung vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
-[^art_49-4]: Fassung gemäss Änderung vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
-
-#### § 50 <a id="art-50"></a>
-
-Organisation Das Obergericht erlässt ein Reglement über die interne Organisation der Staatsanwaltschaft.
-
-b. Amtsstatthalterämter
-
-#### § 51 Funktion und Bestand <a id="art-51"></a>
-
-<sup>1</sup> Die Amtsstatthalterämter sind Strafverfolgungsbehörden in allen Strafsachen mit Ausnahme derjenigen von Kindern und Jugendlichen.
-
-<sup>2</sup> In jedem Amt besteht ein Amtsstatthalteramt.
-
-<sup>3</sup> Das Amtsstatthalteramt des Amtes Luzern besteht aus den Abteilungen Luzern-Stadt und Luzern-Land.
-
-#### § 52 Wahl <a id="art-52"></a>
-
-<sup>1</sup> Die in kantonalen Angelegenheiten Stimmberechtigten wählen in jedem Amtsgerichtskreis jeweils am gleichen Tag, an dem die Neuwahl der Amtsgerichte erfolgt, die Amtsstatthalter und Amtsstatthalterinnen sowie ihre Stellvertreter und Stellvertreterinnen.
-
-<sup>2</sup> Der Kantonsrat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Amtsstatthalter und Amtsstatthalterinnen sowie, mit Ausnahme der Amtsgerichtskreise Luzern-Stadt und Luzern-Land, die Zahl der Stellvertreter und Stellvertreterinnen durch Kantonsratsbeschluss. Die Amtsstatthalter und Amtsstatthalterinnen von Luzern-Stadt und Luzern- Land vertreten sich gegenseitig.
-
-#### § 53 <a id="art-53"></a>
-
-Geschäftsleiter, Geschäftsleiterin Die Staatsanwaltschaft wählt für jedes Amtsstatthalteramt aus den Reihen der Amtsstatthalter und Amtsstatthalterinnen einen Geschäftsleiter oder eine Geschäftsleiterin. 16
-
-#### § 54 <a id="art-54"></a>
-
-Unterstellung Die Amtsstatthalterämter sind der Staatsanwaltschaft unterstellt.
-
-#### § 55 Organisation <a id="art-55"></a>
-
-<sup>1</sup> Das Obergericht erlässt auf Antrag der Staatsanwaltschaft ein Reglement über die interne Organisation und den Pikettdienst der Amtsstatthalterämter.
-
-<sup>2</sup> Der Pikettdienst kann auch Amtsstatthaltern oder Amtsstatthalterinnen anderer Ämter sowie ihren Stellvertretern oder Stellvertreterinnen übertragen werden.
-
-#### § 56 Amtsschreiber, Amtsschreiberinnen <a id="art-56"></a>
-
-<sup>1</sup> Die Staatsanwaltschaft wählt für die Amtsstatthalterämter die Amtsschreiber oder Amtsschreiberinnen.[^art_56-1]
-
-<sup>2</sup> Als Amtsschreiber oder Amtsschreiberin ist wählbar, wer das Anwaltspatent oder das Fähigkeitszeugnis für Amtsschreiber oder Amtsschreiberinnen (Amtsschreiberpatent) hat.
-
-<sup>3</sup> Das Amtsschreiberpatent wird in der Regel aufgrund einer Prüfung ausgestellt.
-
-<sup>4</sup> Der Regierungsrat wählt zur Abnahme der Prüfung eine Prüfungskommission auf eine Amtsdauer von vier Jahren. Sie besteht aus einem Mitglied der Staatsanwaltschaft als Präsident oder als Präsidentin, einem Amtsstatthalter oder einer Amtsstatthalterin sowie einem Amtsschreiber oder einer Amtsschreiberin.[^art_56-2]
-
-<sup>5</sup> Der Regierungsrat regelt das Nähere über die Erteilung des Fähigkeitszeugnisses in einem Reglement.
-
-c. Kantonales Untersuchungsrichteramt
-
-[^art_56-1]: Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
-[^art_56-2]: Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 323). 
-
-#### § 57 Funktion, Bestand und Wahl <a id="art-57"></a>
-
-<sup>1</sup> Der Kantonsrat kann zur Verfolgung besonderer Straffälle im Kanton Luzern durch Kantonsratsbeschluss ein kantonales Untersuchungsrichteramt errichten. Das kantonale Untersuchungsrichteramt kann in Abteilungen gegliedert werden.
-
-<sup>2</sup> Der Kantonsrat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Untersuchungsrichter und Untersuchungsrichterinnen durch Kantonsratsbeschluss.
-
-<sup>3</sup> Er wählt die Untersuchungsrichter und die Untersuchungsrichterinnen auf eine Amtsdauer von vier Jahren. 17
-
-#### § 58 <a id="art-58"></a>
-
-Geschäftsleiter, Geschäftsleiterin Die Staatsanwaltschaft wählt aus den Reihen der Untersuchungsrichter und Untersuchungsrichterinnen den Geschäftsleiter oder die Geschäftsleiterin.
-
-#### § 59 <a id="art-59"></a>
-
-Unterstellung Das kantonale Untersuchungsrichteramt ist der Staatsanwaltschaft unterstellt.
-
-#### § 60[^art_60-1] <a id="art-60"></a>
-
-Organisation Das Obergericht erlässt auf Antrag der Staatsanwaltschaft ein Reglement über die inter-ne Organisation und den Pikettdienst des kantonalen Untersuchungsrichteramtes.
-
-[^art_60-1]: Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 323). 
-
-#### § 61 Untersuchungsbeamte, Untersuchungsbeamtinnen <a id="art-61"></a>
-
-<sup>1</sup> Die Staatsanwaltschaft wählt für das kantonale Untersuchungsrichteramt die Untersuchungsbeamten und -beamtinnen.[^art_61-1]
-
-<sup>2</sup> Für die Wahlvoraussetzungen und die Ablegung der Prüfung gelten § 56 Absätze 2–5 dieses Gesetzes sinngemäss.
-
-d. Jugendanwaltschaft
-
-[^art_61-1]: Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
-
-#### § 62 Funktion, Bestand und Wahl <a id="art-62"></a>
-
-<sup>1</sup> Die Jugendanwaltschaft ist die Strafverfolgungsbehörde in Strafsachen von Kindern und Jugendlichen für den ganzen Kanton.
-
-<sup>2</sup> Der Kantonsrat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Jugendanwälte und Jugendanwältinnen durch Kantonsratsbeschluss.
-
-<sup>3</sup> Er wählt die Jugendanwälte und Jugendanwältinnen auf eine Amtsdauer von vier Jahren.
-
-#### § 63 <a id="art-63"></a>
-
-Geschäftsleiter, Geschäftsleiterin Die Staatsanwaltschaft wählt aus den Reihen der Jugendanwälte und -anwältinnen den Geschäftsleiter oder die Geschäftsleiterin.
-
-#### § 64 <a id="art-64"></a>
-
-Unterstellung Die Jugendanwaltschaft ist der Staatsanwaltschaft unterstellt. 18
-
-#### § 65 Organisation <a id="art-65"></a>
-
-<sup>1</sup> Das Obergericht erlässt auf Antrag der Staatsanwaltschaft ein Reglement über die interne Organisation und den Pikettdienst der Jugendanwaltschaft.
-
-<sup>2</sup> Der Pikettdienst kann auch Amtsstatthaltern oder Amtsstatthalterinnen sowie ihren Stellvertretern oder Stellvertreterinnen übertragen werden.
-
-### 3. Aufgaben und Befugnisse
-
-#### § 66 <a id="art-66"></a>
-
-Die Aufgaben und Befugnisse der Strafverfolgungsbehörden bestimmt das Gesetz über die Strafprozessordnung[^art_66-1] .
-
-[^art_66-1]: SRL Nr. 305
-
-### 4. Amtsdauer
-
-#### § 67 <a id="art-67"></a>
-
-Grundsatz[^art_67-1] Die Amtsdauer der Strafverfolgungsbehörden und der Geschäftsleiter oder Geschäftsleiterinnen fällt mit derjenigen der Amtsgerichte zusammen.
-
-[^art_67-1]: Eingefügt durch Änderung des Gesetzes über die Gerichtsorganisation vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106). 
-
-#### § 67a[^art_67a-1] <a id="art-67a"></a>
-
-Erneuerungswahlen im Jahr 2008 Die Strafverfolgungsbehörden und die Geschäftsleiterinnen und -leiter werden bei den Erneuerungswahlen im Jahr 2008 für die Zeit bis zum Inkrafttreten der Schweizerischen Strafprozessordnung gewählt, längstens aber für eine Amtsdauer von vier Jahren.
-
-[^art_67a-1]: Eingefügt durch Änderung des Gesetzes über die Gerichtsorganisation vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106). 
-
-### 5. Ausserordentliche Bestellung
-
-#### § 68 <a id="art-68"></a>
-
-<sup>1</sup> Das Obergericht kann auf bestimmte Zeit oder für bestimmte Fälle ausserordentliche Staatsanwälte und -anwältinnen, Amtsstatthalter und -statthalterinnen, Untersuchungsrichter und -richterinnen, Jugendanwälte und -anwältinnen, Amtsschreiber und -schreiberinnen sowie Untersuchungsbeamte und -beamtinnen bestellen. 19
-
-<sup>2</sup> Die Bestimmungen über die Unterstellung (§§ 49, 54, 59 und 64) gelten sinngemäss.
+[^art_45-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ## V. Übergangs- und Schlussbestimmungen
 
@@ -589,11 +395,13 @@ Organisationsverordnung Der Regierungsrat regelt die Einzelheiten der Organisati
 - in den Erlassen über das Vermessungswesen die Bezeichnung Justiz-, Gemeinde- und Kulturdepartement durch Bau-, Umwelt- und Wirtschaftsdepartement,
 - in den Erlassen über die Niederlassung und den Aufenthalt sowie die Zwangsmassnahmen im Ausländerrecht, über das Handelsregisterwesen und das Gastgewerbewesen die Bezeichnung Wirtschaftsdepartement durch Justiz- und Sicherheitsdepartement.
 
+14
+
 [^art_70-1]: Fassung gemäss Änderung vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
 ### § 71 <a id="art-71"></a>
 
-Gesetzesänderungen Das Grossratsgesetz[^art_71-1], das Behördengesetz[^art_71-2], das Personalgesetz[^art_71-3], das Gemeindegesetz[^art_71-4], das Gesetz über die Gerichtsorganisation[^art_71-5], das Gesetz über die Strafprozessordnung[^art_71-6] und das Finanzhaushaltgesetz[^art_71-7] werden gemäss Anhang[^art_71-8]  geändert. 20
+Gesetzesänderungen Das Grossratsgesetz[^art_71-1], das Behördengesetz[^art_71-2], das Personalgesetz[^art_71-3], das Gemeindegesetz[^art_71-4], das Gesetz über die Gerichtsorganisation[^art_71-5], das Gesetz über die Strafprozessordnung[^art_71-6] und das Finanzhaushaltgesetz[^art_71-7] werden gemäss Anhang[^art_71-8]  geändert.
 
 [^art_71-1]: SRL Nr. 30
 [^art_71-2]: SRL Nr. 50
