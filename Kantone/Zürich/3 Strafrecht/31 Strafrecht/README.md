@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [312](312%20Gesetz%20betreffend%20die%20Ordnungsstrafen.md) | Gesetz betreffend die Ordnungsstrafen |  | 1999-07-01 | 1999-07-01 |
+| [312](312%20Gesetz%20betreffend%20die%20Ordnungsstrafen.md) | Gesetz betreffend die Ordnungsstrafen |  | 1999-07-01 | 2011-01-01 |

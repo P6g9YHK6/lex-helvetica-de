@@ -4,7 +4,7 @@ nr: "341"
 title: "Einführungsgesetz zum Opferhilfegesetz"
 short: "EG OHG"
 link: "https://www.lexfind.ch/fe/de/tol/22570"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "1996-01-01"
 source_format: "pdf"
@@ -39,7 +39,7 @@ Der Regierungsrat anerkennt Beratungsstellen der Gemeinden und privater Organisa
 
 <sup>1</sup> Der Staat leistet den anerkannten Beratungsstellen angemessene Kostenanteile an die für die Erfüllung ihrer Aufgaben gemäss Opferhilfegesetz notwendigen Aufwendungen jeweils nach Genehmigung der Jahresrechnung und des Tätigkeitsberichts.
 
-<sup>2</sup> Die zuständige Direktion setzt die Höhe der Kostenanteile im einzelnen fest. Sie kann Kostenvorschüsse gewähren, erstmals nach Genehmigung der ersten Jahresrechnung.
+<sup>2</sup> Die zuständige Direktion setzt die Höhe der Kostenanteile im Einzelnen fest. Sie kann Kostenvorschüsse gewähren, erstmals nach Genehmigung der ersten Jahresrechnung.
 
 ### Aufsicht
 
@@ -63,7 +63,9 @@ Der Regierungsrat anerkennt Beratungsstellen der Gemeinden und privater Organisa
 
 #### § 6. <a id="art-6"></a>
 
-Polizei, Strafuntersuchungsbehörden und Gerichte gewähren den anerkannten Beratungsstellen Einsicht in die Akten des Verfahrens, in dem das Opfer einer Straftat, das ihre Hilfe in Anspruch nimmt, als geschädigte Person auftritt. Das Akteneinsichtsrecht darf nur insoweit verweigert werden, als dies gemäss Strafprozessordnung auch gegenüber der geschädigten Person selbst zulässig wäre.
+Polizei, Strafuntersuchungsbehörden und Gerichte gewähren den anerkannten Beratungsstellen Einsicht in die Akten des Verfahrens, in dem das Opfer einer Straftat, das ihre Hilfe in Anspruch nimmt, als geschädigte Person auftritt. Das Akteneinsichtsrecht darf nur insoweit verweigert werden, als dies gemäss Strafprozessordnung[^art_6-1] auch gegenüber der geschädigten Person selbst zulässig wäre.
+
+[^art_6-1]: SR 312.0.
 
 ### Ausbildung des Personals der Beratungsstellen
 
@@ -81,11 +83,12 @@ Der Regierungsrat kann die Anforderungen an die Ausbildung des Personals, welche
 
 <sup>2</sup> Die Opferhilfestelle setzt auf Gesuch des Opfers einer Straftat die Höhe von Entschädigung und Genugtuung im Sinne des Opferhilfegesetzes fest und richtet diese aus. Sie richtet sich dabei nach der Gerichtspraxis.
 
-<sup>3</sup> Das Personal der kantonalen Opferhilfestelle unterliegt nicht der Anzeigepflicht gemäss § 21 StPO[^art_8-1].
+<sup>3</sup> Das Personal der kantonalen Opferhilfestelle unterliegt nicht der Anzeigepflicht gemäss § 167 GOG[^art_8-1].[^art_8-2]
 
 <sup>4</sup> Der Regierungsrat erlässt eine Verordnung über Unterstellung und Verfahren der Opferhilfestelle.
 
-[^art_8-1]: LS 321.
+[^art_8-1]: LS 211.1.
+[^art_8-2]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ### Verfahren
 
@@ -167,9 +170,7 @@ Der Regierungsrat ist berechtigt, das Gesetz durch Verordnung an übergeordnetes
 
 #### § 19. <a id="art-19"></a>
 
-Die Bestimmungen über die Beschwerde an das Sozialversicherungsgericht (§ 16) sowie über den Rekurs an eine gerichtliche Instanz bei Einstellung oder Nichtanhandnahme von Strafuntersuchungen (§ 402 StPO)[^art_19-1] finden auch auf Rechtsmittelverfahren Anwendung, die bei Inkrafttreten bereits hängig sind.
-
-[^art_19-1]: LS 321.
+Die Bestimmungen über die Beschwerde an das Sozialversicherungsgericht (§ 16) sowie über den Rekurs an eine gerichtliche Instanz bei Einstellung oder Nichtanhandnahme von Strafuntersuchungen (§ 402 StPO) finden auch auf Rechtsmittelverfahren Anwendung, die bei Inkrafttreten bereits hängig sind.
 
 ### Inkrafttreten
 

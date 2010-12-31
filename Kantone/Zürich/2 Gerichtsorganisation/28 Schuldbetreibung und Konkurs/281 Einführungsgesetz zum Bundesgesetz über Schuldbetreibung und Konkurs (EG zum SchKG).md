@@ -4,7 +4,7 @@ nr: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EG zum SchKG"
 link: "https://www.lexfind.ch/fe/de/tol/22220"
-version_date: "2010-07-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -219,11 +219,12 @@ Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämt
 
 <sup>1</sup> Die Bezirksgerichte sind untere Aufsichtsbehörden über die Betreibungs- und Konkursämter. Obere Aufsichtsbehörde ist das Obergericht.
 
-<sup>2</sup> Die Bezirksgerichte und das Obergericht üben die Aufsicht nach Massgabe des SchKG[^art_17-2] und des GVG[^art_17-3] aus.
+<sup>2</sup> Die Bezirksgerichte und das Obergericht üben die Aufsicht nach Massgabe des SchKG[^art_17-2] und §§ 80 f. GOG[^art_17-3] aus.[^art_17-4]
 
 [^art_17-1]: Inkrafttreten: 1. Juli 2010.
 [^art_17-2]: SR 281.1.
 [^art_17-3]: LS 211.1.
+[^art_17-4]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ### Beschwerdeverfahren nach
 
@@ -231,9 +232,9 @@ Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämt
 
 #### § 18.[^art_18-1] <a id="art-18-2"></a>
 
-Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 109 und 110 GVG[^art_18-2].
+Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 83 f. GOG[^art_18-2].
 
-[^art_18-1]: Inkrafttreten: 1. Juli 2010.
+[^art_18-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^art_18-2]: LS 211.1.
 
 ### Disziplinarverfahren
@@ -242,10 +243,11 @@ Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfa
 
 <sup>1</sup> Die Einleitung eines Disziplinarverfahrens erfolgt auf Anzeige hin oder von Amtes wegen, wenn objektive Anhaltspunkte für eine Dienstpflichtverletzung vorliegen. Es kann eine vorsorgliche Einstellung im Amt angeordnet werden. Anzeigeerstattenden kommen keine Verfahrensrechte zu.
 
-<sup>2</sup> Im Übrigen richten sich das Verfahren und der Weiterzug nach §§ 109 und 110 GVG[^art_19-2].
+<sup>2</sup> Im Übrigen richten sich das Verfahren und der Weiterzug nach §§ 83 f. GOG[^art_19-2].[^art_19-3]
 
 [^art_19-1]: Inkrafttreten: 1. Juli 2010.
 [^art_19-2]: LS 211.1.
+[^art_19-3]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ## 4. Abschnitt: Richterliche Behörden
 
@@ -253,11 +255,9 @@ Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfa
 
 #### § 20.[^art_20-1] <a id="art-20"></a>
 
-<sup>1</sup> Nachlassrichter ist die Einzelrichterin oder der Einzelrichter am Bezirksgericht. Oberes Nachlassgericht ist das Obergericht.
+Die Zuständigkeit für Entscheide, die das SchKG[^art_20-2] richterlichen Behörden zuweist, richtet sich nach dem GOG[^art_20-3].
 
-<sup>2</sup> Die Zuständigkeit für weitere Entscheide, die das SchKG[^art_20-2] richterlichen Behörden zuweist, richtet sich nach dem GVG[^art_20-3].
-
-[^art_20-1]: Inkrafttreten: 1. Juli 2010.
+[^art_20-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^art_20-2]: SR 281.1.
 [^art_20-3]: LS 211.1.
 
@@ -265,10 +265,10 @@ Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfa
 
 #### § 21.[^art_21-1] <a id="art-21"></a>
 
-Das ordentliche, das beschleunigte und das summarische Verfahren sowie der Weiterzug richten sich nach den Bestimmungen der ZPO[^art_21-2], soweit das SchKG[^art_21-3] keine abweichenden Vorschriften enthält.
+Verfahren und Weiterzug richten sich nach den Bestimmungen der ZPO[^art_21-2], soweit das SchKG[^art_21-3] keine abweichenden Vorschriften enthält.
 
-[^art_21-1]: Inkrafttreten: 1. Juli 2010.
-[^art_21-2]: LS 271.
+[^art_21-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^art_21-2]: SR 272.
 [^art_21-3]: SR 281.1.
 
 ## 5. Abschnitt: Weitere Zuständigkeiten
