@@ -1,4 +1,4 @@
-# 📂 BE 222.10: Miete und Pacht
+# 📂 BE 162.5: Jugendgericht
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [222.131.1](222.131.1%20Dekret%20%C3%BCber%20die%20Miet%C3%A4mter.md) | Dekret über die Mietämter |  | 1997-01-01 | 1997-01-01 |
+| [162.511](162.511%20Gesch%C3%A4ftsreglement%20des%20Jugendgerichts%20%28GeschR%20JG%29.md) | Geschäftsreglement des Jugendgerichts | GeschR JG | 2011-01-01 | 2011-01-01 |
