@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [821.5.11](821.5.11%20Beschluss%20%C3%BCber%20die%20Bestattungen.md) | Beschluss über die Bestattungen |  | 2001-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [821.5.11](821.5.11%20Beschluss%20%C3%BCber%20die%20Bestattungen.md) | Beschluss über die Bestattungen |  | 2001-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
