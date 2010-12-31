@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IX D/7/1](IX%20D-7-1%20Normalarbeitsvertrag%20Landwirtschaft.md) | Normalarbeitsvertrag Landwirtschaft |  | 1980-01-01 | 2006-05-07 |
+| [IX D/7/1](IX%20D-7-1%20Normalarbeitsvertrag%20Landwirtschaft.md) | Normalarbeitsvertrag Landwirtschaft |  | 1980-01-01 | 2011-01-01 |
