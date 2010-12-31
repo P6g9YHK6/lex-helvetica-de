@@ -3,71 +3,73 @@ canton: "LU"
 nr: "28d"
 title: "Verordnung über die Bevölkerungsstatistik"
 link: "https://srl.lu.ch/app/de/texts_of_law/28d"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2007-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 28d Verordnung über die Bevölkerungsstatistik 
+# Verordnung über die Bevölkerungsstatistik
 
-## vom 6. März 2007* (Stand 1. Januar 2008)
+vom 22.11.2011 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 13 Absatz 1, 16 und 27 Absatz 2 des Statistikgesetzes vom 13. Februar 2006,[^vom_6_märz_2007_stand_1_januar_2008-1] auf Antrag des Finanzdepartementes,
+gestützt auf § 13 Absatz 1 des Statistikgesetzes vom 13. Februar 2006[^preamble-1],
+
+auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_6_märz_2007_stand_1_januar_2008-1]: SRL Nr. 28a
+[^preamble-1]: SRL Nr. [28a](https://srl.lu.ch/data/28a/de)
 
-### § 1 Gegenstand <a id="art-1"></a>
+## § 1 Bestandteile der Bevölkerungsstatistik <a id="art-1"></a>
 
-<sup>1</sup> Der Kanton führt laufend eine Bevölkerungsstatistik, die folgende Teile umfasst: a. die Jahresbilanz der ständigen Wohnbevölkerung, b. den Stand der ständigen Wohnbevölkerung am 1. Januar und bei Bedarf an weiteren Stichtagen, c. die mittlere Wohnbevölkerung (Jahresmittel), d. die Komponenten der Bevölkerungsentwicklung, nämlich
+<sup>1</sup> Der Kanton führt eine Bevölkerungsstatistik, die folgende Bestandteile umfasst:
 
-- die natürliche Bevölkerungsbewegung (Lebendgeborene, Gestorbene),
-- die räumliche Bevölkerungsbewegung (Wanderungen),
-- Zivilstandswechsel,
-- Bürgerrechtswechsel.
+- a. den Stand der ständigen Wohnbevölkerung,
+- b. den Stand der mittleren Wohnbevölkerung,
+- c. die Jahresbilanz der ständigen Wohnbevölkerung, die folgende Komponenten der Bevölkerungsentwicklung enthält:
+  - 1. die natürliche Bevölkerungsbewegung (Lebendgeborene, Gestorbene),
+  - 2. die räumliche Bevölkerungsbewegung (Wanderungen),
+  - 3. Zivilstandswechsel,
+  - 4. Bürgerrechtswechsel.
 
-<sup>2</sup> Folgende Merkmale sind zu berücksichtigen: a. Wohngemeinde, b. Staatsangehörigkeit, c. Geschlecht, d. Geburtsdatum, e. Zivilstand, f. Vorname bei Lebendgeborenen, g. Herkunfts- beziehungsweise Zuzugsregion bei Wanderungen, h. Ereignisdatum (Geburtsdatum, Todesdatum, Zuzugsdatum, Wegzugsdatum), 2
+## § 2 Begriffe <a id="art-2"></a>
 
-i. Ausländerkategorie.
+<sup>1</sup> Die ständige Wohnbevölkerung umfasst alle an ihrem Hauptwohnsitz gezählten
 
-<sup>3</sup> Folgende Hilfsmerkmale werden erhoben: a. Name und Vorname, b. Wohnadresse.
+- a. schweizerischen Staatsangehörigen,
+- b. ausländischen Staatsangehörigen mit einer Aufenthalts- oder Niederlassungsbewilligung für mindestens zwölf Monate,
+- c. ausländischen Staatsangehörigen mit einer Kurzaufenthaltsbewilligung für eine kumulierte Aufenthaltsdauer von mindestens zwölf Monaten,
+- d. Personen im Asylprozess mit einer Gesamtaufenthaltsdauer von mindestens zwölf Monaten.
 
-### § 2 Ständige und mittlere Wohnbevölkerung <a id="art-2"></a>
+<sup>2</sup> Die mittlere Wohnbevölkerung entspricht dem arithmetischen Mittel der ständigen Wohnbevölkerung am 1. Januar und am 31. Dezember desselben Jahres.
 
-<sup>1</sup> Die ständige Wohnbevölkerung der Gemeinde umfasst folgende Personengruppen: a. Schweizer Bürgerinnen und Bürger, die in der Gemeinde einen Heimatschein hinterlegt haben, b. Gemeindebürgerinnen und -bürger, für die kein Heimatschein ausgegeben worden ist und für die keine Abmeldung ins Ausland vorliegt, c. Ausländerinnen und Ausländer mit Niederlassungs- oder Jahresaufenthaltsbewilligung, einschliesslich Kurzaufenthaltsbewilligungen für mehr als ein Jahr.
+## § 3 Führung der Bevölkerungsstatistik <a id="art-3"></a>
 
-<sup>2</sup> Die mittlere Wohnbevölkerung umfasst die ständige Wohnbevölkerung und ausländische Personen mit einer Kurzaufenthaltsbewilligung unter einem Jahr, berechnet im Jahresmittel.
+<sup>1</sup> Die zentrale Statistikstelle des Kantons führt die Bevölkerungsstatistik. Sie stützt sich dabei auf
 
-### § 3 Durchführung der Bevölkerungsstatistik <a id="art-3"></a>
+- a. die eidgenössische Statistik der Bevölkerung und der Haushalte,
+- b. die kantonale Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^art_3-1].
 
-<sup>1</sup> Die Lustat Statistik Luzern[^art_3-1]  führt als zentrale Statistikstelle des Kantons Luzern die Bevölkerungsstatistik. Sie stützt sich dabei auf a. die Einwohnerkontrollen der Gemeinden, b. die eidgenössischen Bevölkerungsstatistiken, c. das Zentrale Ausländerregister des Bundes.
+[^art_3-1]: SRL Nr. [25](https://srl.lu.ch/data/25/de)
 
-<sup>2</sup> Die Lustat Statistik Luzern ordnet die einzelnen Erhebungen an.
+## § 4 Aufhebung bisherigen Rechts <a id="art-4"></a>
 
-<sup>3</sup> Die Gemeinden übermitteln der Lustat Statistik Luzern die angeforderten Daten. Die Übermittlung erfolgt elektronisch über die von der Lustat Statistik Luzern definierten Schnittstellen.
+<sup>1</sup> Die Verordnung über die Bevölkerungsstatistik vom 6. März 2007[^art_4-1] wird aufgehoben.
 
-[^art_3-1]: Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde in den §§ 3 und 4 die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt. 
+[^art_4-1]: G 2007 28 (SRL Nr. 28d)
 
-### § 4 <a id="art-4"></a>
+## § 5 Inkrafttreten <a id="art-5"></a>
 
-Kosten Die Gemeinden tragen die bei ihnen entstehenden Kosten für die Durchführung der angeordneten Erhebungen und für die Datenübermittlungen an die Lustat Statistik Luzern. 3
+<sup>1</sup> Die Verordnung tritt rückwirkend auf den 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
-### § 5 <a id="art-5"></a>
+G 2011 314
 
-Aufhebung bisherigen Rechts Das Gesetz über die Bevölkerungsstatistik vom 23. Juni 1986[^art_5-1] wird gestützt auf § 27 Absatz 2 des Statistikgesetzes[^art_5-2]  aufgehoben.
+## Änderungstabelle - nach Beschlussdatum
 
-[^art_5-1]: G 1986 117 (SRL Nr. 7a)
-[^art_5-2]: SRL Nr. 28a
-
-### § 6 <a id="art-6"></a>
-
-Inkrafttreten Die Verordnung tritt am 1. April 2007 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 6. März 2007
-
-Im Namen des Regierungsrates Schultheiss: Yvonne Schärli-Gerig Staatsschreiber: Viktor Baumeler
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 22.11.2011 | 01.01.2011 | Erlass | Erstfassung | G 2011 314 |
