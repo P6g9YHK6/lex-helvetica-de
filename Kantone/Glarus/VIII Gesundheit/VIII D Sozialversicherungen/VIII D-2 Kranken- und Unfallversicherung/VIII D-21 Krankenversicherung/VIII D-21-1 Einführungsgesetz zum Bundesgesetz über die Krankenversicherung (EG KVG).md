@@ -4,7 +4,7 @@ nr: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.1"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2015-05-03"
 in_force_since: "2003-01-01"
@@ -135,7 +135,7 @@ Kanton Glarus
 
 ### 1 Das anrechenbare Einkommen entspricht dem Bruttoeinkommen, erhöht um einen vom Landrat festgelegten Anteil des steuerbaren Vermögens[^1_das_anrechenbare_einkommen_entspricht_-1]
 
-[^1_das_anrechenbare_einkommen_entspricht_-1]: GS VIII D/21/5 ** Aufgehoben LG 6. Mai 2007 1.7. 2007–32
+[^1_das_anrechenbare_einkommen_entspricht_-1]: GS VIII D/21/5 ** Aufgehoben LG 6. Mai 2007 1.7. 2010–35
 
 ## (Art. 12 Abs. 1). Der Regierungsrat kann weitere Abzüge und Zuschläge zum Bruttoeinkommen bestimmen.
 
@@ -161,7 +161,7 @@ Kanton Glarus
 
 #### Art. 21 Personen, die wirtschaftliche Hilfe beziehen Personen, die nicht nur einmalig oder über wenige Monate wirtschaftliche Hilfe gestützt auf das Sozialhilfegesetz beziehen, erhalten die vollen Richtprämien. <a id="art-21"></a>
 
-#### Art. 22 Personen, die Ergänzungsleistungen zur AHV/IV beziehen Personen, die Ergänzungsleistungen zur AHV/IV beziehen, werden die vollen Richtprämien der obligatorischen Krankenpflege-Grundversicherung mit diesen Leistungen ausgerichtet. <a id="art-22"></a>
+#### Art. 22* Personen, die Ergänzungsleistungen zur AHV/IV beziehen Personen, die Ergänzungsleistungen zur AHV/IV beziehen, werden die vollen kantonalen Durchschnittsprämien der obligatorischen Krankenpflege-Grundversicherung gemäss der jährlichen Verordnung des EDI über die Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen ausgerichtet. <a id="art-22"></a>
 
 ## VIII D/21/1
 
@@ -199,13 +199,13 @@ Kanton Glarus
 
 #### Art. 31* Auszahlung; Gutschrift <a id="art-31"></a>
 
-### 1 Die anspruchsberechtigte Person kann die Auszahlung der vollen Prämienverbilligung an sich verlangen, wenn sie nachweist, dass sie der Zahlung der Prämien bis zum Zeitpunkt des Antrages auf Auszahlung der Prämienverbilligung lückenlos nachgekommen ist. Ein entsprechendes Gesuch ist mit den nötigen Belegen bei der zuständigen kantonalen Verwaltungsbehörde einzureichen. Im Regelungsbereich der Artikel 21 und 25 erfolgt keine Auszahlung an die anspruchsberechtigten Personen. Der Regierungsrat regelt die Einzelheiten, namentlich bis zu welchem Zeitpunkt die Auszahlung der vollen Prämienverbilligung verlangt werden kann.
+### 1 Dem Anspruch auf Prämienverbilligung kann durch Verrechnung mit den Kantons- und Gemeindesteuern, durch Auszahlung an den Versicherer oder durch Zahlung an den Versicherten entsprochen werden. Der Regierungsrat bestimmt das Verfahren. 
 
-### 2 Wird die Auszahlung der vollen Prämienverbilligung nicht verlangt oder sind die Voraussetzungen dafür gemäss Absatz 1 nicht erfüllt, so wird die
+### 2 Im Falle der Verrechnung kann die anspruchsberechtigte Person die Auszahlung der vollen Prämienverbilligung an sich verlangen, wenn sie nachweist, dass sie der Zahlung der Prämien bis zum Zeitpunkt des Antrages auf Auszahlung der Prämienverbilligung lückenlos nachgekommen ist. Ein entsprechendes Gesuch ist mit den nötigen Belegen bei der zuständigen kantonalen Verwaltungsbehörde bis Ende Februar des Bezugsjahres einzureichen. Im Regelungsbereich der Artikel 21 und 25 erfolgt keine Auszahlung an die anspruchsberechtigten Personen. Der Regierungsrat regelt die Ein-
 
 ## VIII D/21/1
 
-## Prämienverbilligung mit den geschuldeten Kantons- und Gemeindesteuern verrechnet.
+## zelheiten, namentlich bis zu welchem Zeitpunkt die Auszahlung der vollen Prämienverbilligung verlangt werden kann.
 
 ### 3 Die Auszahlung eines allfälligen Überschusses erfolgt bargeldlos und an eine schweizerische Zahladresse. Der Regierungsrat kann bestimmen, dass allfällige Überschüsse unter festgelegten Bedingungen an die Versicherer ausbezahlt werden. In diesem Fall bestehen keine direkten Ansprüche der anspruchsberechtigten Person gegenüber dem Kanton.
 
@@ -221,7 +221,63 @@ Kanton Glarus
 
 ### 2 Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, besteht kein Anspruch auf Vergütungs- oder Verzugszinsen.
 
-## IV. Datenerhebung und Datenschutz
+## IV. Pflegefinanzierung
+
+### 1. Pflegeleistungen gemäss Artikel 25a Absatz 1 KVG
+
+#### Art. 33<sup>a</sup> Pflegetaxen  <a id="art-33a"></a>
+
+### 1 Die Gemeinden können die anrechenbaren Pflegekosten (Pflegetaxen) zur Berechnung der Restfinanzierung für die ambulanten oder stationären Pflegeleistungen gemäss Artikel 7 der Verordnung über Leistungen der Krankenpflegeversicherung (KLV) festlegen oder vertraglich regeln. Sie hören die betroffenen Leistungserbringer vorher an.
+
+## VIII D/21/1
+
+### 2 Als Pflegetaxen sind im stationären Bereich Tagestarife und für den ambulanten Bereich Stundentarife zu verwenden.
+
+### 3 Die Pflegetaxen werden periodisch überprüft und bei Bedarf den veränderten Verhältnissen angepasst.
+
+#### Art. 33<sup>b</sup> Finanzierung der stationären Pflegeleistungen <a id="art-33b"></a>
+
+### 1 Die Kosten für die stationären Pflegeleistungen gemäss Artikel 7 KLV, die auf ärztliche Anordnung hin von Leistungserbringern gemäss Artikel 39 Absatz 3 KVG erbracht werden, werden finanziert durch: a. den, nach dem Pflegebedarf abgestuften Beitrag der Krankenversicherung pro Tag (Art. 7a Abs. 3 KLV); b. die Kostenbeteiligung der versicherten Person; c. die Wohngemeinde durch die Übernahme der Restkosten.
+
+### 2 Die versicherte Person trägt im Rahmen der Kostenbeteiligung gemäss
+
+#### Artikel 25a Absatz 5 KVG die Pflegekosten mit. <a id="art-25a"></a>
+
+### 3 Die verbleibenden Restkosten errechnen sich aus der Pflegetaxe gemäss
+
+#### Artikel 33<sup>a</sup>, von der die Beiträge gemäss Absatz 1 Buchstaben a und b abzuziehen sind. Sie sind dem Pflegeheim von der Wohngemeinde direkt zu vergüten. <a id="art-33a-2"></a>
+
+### 4 Die Kostenbeteiligung der versicherten Person ist dem Pflegeheim direkt geschuldet.
+
+### 5 Bei stationärer Pflege in Pflegeheimen, mit denen die Gemeinde einen Vertrag abgeschlossen hat, gelten die Bestimmungen der Absätze 1–3 sinngemäss. 
+
+### 6 Bei stationärer Pflege in einem ausserkantonalen Pflegeheim gemäss Artikel 39 Absatz 3 KVG sind grundsätzlich die Tarif- respektive Finanzierungsvorgaben des Standortkantons massgebend. Verbleibt die versicherte Person auf eigenen Wunsch im ausserkantonalen Pflegeheim, obwohl ihr ein geeigneter Platz in einer innerkantonalen Institution angeboten wurde, kann die Wohngemeinde den Gemeindebeitrag an die Pflegeleistungen auf den Ansatz gemäss Absatz 3 begrenzen.
+
+#### Art. 33<sup>c</sup> Finanzierung der ambulanten Pflegeleistungen <a id="art-33c"></a>
+
+### 1 Die Kosten für die ambulanten Pflegeleistungen gemäss Artikel 7 KLV, die auf ärztliche Anordnung hin von Leistungserbringern gemäss Artikel 51 der Verordnung über die Krankenversicherung (KVV) mit Leistungsauftrag erbracht werden, werden finanziert durch: a. den Beitrag der Krankenversicherung pro Stunde (Art. 7a Abs. 1 KLV); b. Kostenbeteiligung der versicherten Person; c. die Wohngemeinde mit Übernahme allfälliger Restkosten.
+
+## VIII D/21/1
+
+### 2 Die Kostenbeteiligung der Patienten entspricht dem Maximum gemäss
+
+#### Artikel 25a Absatz 5 KVG. Die Gemeinde kann für ambulante Pflegeleistungen tiefere Kostenbeteiligungen festlegen. <a id="art-25a-2"></a>
+
+### 3 Allfällige Restkosten errechnen sich aus der ambulanten Pflegetaxe gemäss Artikel 33<sup>a</sup>, von der die Beiträge gemäss Absatz 1 Buchstaben a und b abzuziehen sind. Sie sind dem ambulanten Leistungserbringer von der Wohngemeinde direkt zu vergüten.
+
+### 4 Für ambulante Leistungserbringer gemäss den Artikeln 49 oder 51 KVV, die über eine Bewilligung gemäss den Artikeln 23 oder 25 des Gesetzes über das Gesundheitswesen verfügen und mit denen die Gemeinde einen Vertrag abgeschlossen hat, gelten die Bestimmungen von Absatz 1 sinngemäss.
+
+### 2. Pflegeleistungen der Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 KVG
+
+#### Art. 33<sup>d</sup> Kostenanteil Kanton, Verfahren und Kostenermittlung <a id="art-33d"></a>
+
+### 1 Der Anteil des Kantons an die anrechenbaren Kosten der Pflegeleistungen der Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 KVG beträgt
+
+### 55 Prozent.
+
+### 2 Der Regierungsrat regelt die Einzelheiten des Verfahrens der Vergütung, der Ermittlung von Kosten und Leistungen und erteilt gestützt auf Artikel 2 Absatz 2 Buchstabe b Leistungsaufträge an ambulante und stationäre Leistungserbringer, die er von einem nachgewiesenen Bedarf abhängig macht.
+
+## V. Datenerhebung und Datenschutz
 
 ### Art. 34 <a id="art-34"></a>
 
@@ -231,11 +287,11 @@ Kanton Glarus
 
 ## VIII D/21/1
 
-## V. Rechtspflege
+## VI. Rechtspflege
 
 ### Art. 35 Im Allgemeinen Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz richtet sich unter Vorbehalt der nachfolgenden Ausnahmen nach dem Verwaltungsrechtspflegegesetz[^art_35-1]. <a id="art-35"></a>
 
-[^art_35-1]: GS III G/1
+[^art_35-1]: GS III G/1 ** Aufgehoben LG 2. Mai 2010 per 1. Januar 2011
 
 ### Art. 36 Rechtsmittel gegen Prämienverbilligungsentscheide <a id="art-36"></a>
 
@@ -249,13 +305,13 @@ Kanton Glarus
 
 ### 2 Das Verfahren richtet sich in erster Linie nach den besonderen Verfahrensbestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (Art. 56ff. ATSG). Subsidiär sind die Bestimmungen des Verwaltungsrechtspflegegesetzes anwendbar.
 
-#### Art. 37<sup>a</sup> Zivilrichter Streitigkeiten aus Zusatzversicherung zur Krankenversicherung beurteilen die nach der Zivilprozessordnung des Kantons Glarus vom 6. Mai 2001 zuständigen Instanzen unter Ausschluss des Vermittlungsverfahrens und im Übrigen nach Massgabe von Artikel 85 des Bundesgesetzes betreffend die Aufsicht über die privaten Versicherungseinrichtungen (Versicherungsaufsichtsgesetz) vom 23. Juni 1978. <a id="art-37a"></a>
+#### Art. 37 <sup>a</sup>** . . . . . . <a id="art-37-2"></a>
 
-## VIII D/21/1
-
-### Art. 38 Kantonales Schiedsgericht <a id="art-38"></a>
+#### Art. 38 Kantonales Schiedsgericht <a id="art-38"></a>
 
 ### 1 Das Schiedsgericht beurteilt Streitigkeiten zwischen Versicherern und Leistungserbringern sowie über die Ablehnung von Vertrauensärzten (Art. 89 KVG).
+
+## VIII D/21/1
 
 ### 2 Das Schiedsgericht besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzenden und je zwei Vertretern der Versicherer und der betroffenen Leistungserbringer als Schiedsrichter, die im Kanton nicht stimmberechtigt sein müssen.
 
@@ -265,36 +321,50 @@ Kanton Glarus
 
 ### 4 Das Verfahren vor dem Schiedsgericht richtet sich, unter Vorbehalt der besonderen Bestimmungen des Krankenversicherungsgesetzes (Art. 89 Abs. 4 und 5 KVG), nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
 
-#### Art. 39 Strafverfolgung Die Strafverfolgung der nach Bundesgesetz mit Strafe bedachten Handlungen (Art. 92–94 KVG) ist unter Vorbehalt abweichender Bundesvorschriften Sache der ordentlichen Untersuchungs- und Strafbehörden nach Massgabe der Bestimmungen der Strafprozessordnung[^art_39-1]. <a id="art-39"></a>
+#### Art. 39** . . . . . . <a id="art-39"></a>
 
-[^art_39-1]: GS III F/1
+## VII. Schlussbestimmungen
 
-#### Art. 40 VI. Schlussbestimmungen Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Einführungsgesetzes wird dasjenige vom 5. Mai <a id="art-40"></a>
+### Art. 40 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Einführungsgesetzes wird dasjenige vom 5. Mai <a id="art-40"></a>
 
 ### 1996 aufgehoben.
 
-#### Art. 41 Inkrafttreten Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er kann es gestaffelt in Kraft setzen. <a id="art-41"></a>
+#### LG 4. Mai 2008
+
+##### Art. 41 Inkrafttreten Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er kann es gestaffelt in Kraft setzen. <a id="art-41"></a>
 
 ## Datum des Inkrafttretens: 1. Januar 2007 (Art. 27, 31 und 40 per 1. Januar 2008)[^datum_des_inkrafttretens_1_januar_2007_a-1]
 
-[^datum_des_inkrafttretens_1_januar_2007_a-1]: B RR vom 19. Dezember 2006 und 27. November 2007 1.7. 2008–33
-
-## VIII D/21/1
+[^datum_des_inkrafttretens_1_januar_2007_a-1]: B RR vom 19. Dezember 2006 und 27. November 2007 ** Aufgehoben LG 2. Mai 2010 per 1. Januar 2011 1.7. 2010–35
 
 ## Änderungen des Einführungsgesetzes
 
-LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 320)
+## VIII D/21/1
 
-### Art. 5 Abs. 2 und 3, 9 Abs. 3, 30 Abs. 2 in Kraft ab 1. Januar 2008; <a id="art-5-2"></a>
+(SBE 10. Bd. Heft 7 S. 519)
 
-Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 322 (Kantonalisierung Sozial- und Vormundschaftswesen)
+### LG 2. Mai 2010
 
-LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 325)
-
-### Art. 15 Abs. 3 (+), Art. 31 in Kraft ab 1. Januar 2008 (NFA) <a id="art-15-2"></a>
-
-LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 519)
-
-### Art. 37 Abs. 2, 37<sup>a</sup> (n) in Kraft ab 1. Januar 2009 (Rechtsweggarantie; <a id="art-37-2"></a>
+#### Art. 37 Abs. 2, 37<sup>a</sup> (n) in Kraft ab 1. Januar 2009 (Rechtsweggarantie; <a id="art-37-3"></a>
 
 B über das Inkrafttreten: RR 16. Dezember 2008); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
+
+(SBE 11. Bd. Heft 5 S. 350)
+
+#### Art. 22, 31 Abs. 1 und 2, Titel IV. (n), Titel IV. bis VI. zu V. bis VII., <a id="art-22-2"></a> <a id="art-31-2"></a>
+
+#### Art. 33<sup>a</sup> (n), 33<sup>b</sup> (n), 33<sup>c</sup> (n), 33<sup>d</sup> (n) in Kraft ab 1. Januar 2011; <a id="art-33a-3"></a>
+
+## ergeben sich nachträglich zwingende Bedürfnisse zur Anpassung kantonaler Gesetze an die Neuordnung der Pflegefinanzierung, die in dieser Vorlage nicht berücksichtigt sind, so wird der Landrat ermächtigt, die Anpassungen vorläufig vorzunehmen; solche vorläufigen Anpassungen sind der Landsgemeinde zur definitiven Beschlussfassung vorzulegen.
+
+Art. 5 Abs. 2 und 3, 9 Abs. 3, 30 Abs. 2 in Kraft ab 1. Januar 2008;
+
+Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 322 (Kantona-
+
+lisierung Sozial- und Vormundschaftswesen)
+
+Art. 15 Abs. 3 (+), (31) in Kraft ab 1. Januar 2008 (NFA)
+
+Art. 39 (+) in Kraft ab 1. Januar 2011 (EG StPO)
+
+Art. 37a (+) in Kraft ab 1. Januar 2011 (EG ZPO)
