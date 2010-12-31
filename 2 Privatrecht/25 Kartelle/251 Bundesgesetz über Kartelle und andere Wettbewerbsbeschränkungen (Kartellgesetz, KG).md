@@ -3,8 +3,8 @@ sr: "251"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20090101/de"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20110101/de"
+version_date: "2011-01-01"
 type: "Bundesgesetz"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Kartellgesetz, KG)
 
-vom 6. Oktober 1995 (Stand am 1. Januar 2009)
+vom 6. Oktober 1995 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -26,7 +26,7 @@ beschliesst:
 [^kartellgesetz_kg-1]: Dieser Bestimmung entspricht Art. 31bis der BV vom 29. Mai 1874 [BS 1 3]. 
 [^kartellgesetz_kg-2]: Dieser Bestimmung entspricht Art. 64 der BV vom 29. Mai 1874 [BS 1 3]. 
 [^kartellgesetz_kg-3]: SR 101 
-[^kartellgesetz_kg-4]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^kartellgesetz_kg-4]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 [^kartellgesetz_kg-5]: BBl 1995 I 468 
 
 ## 1. Kapitel: Allgemeine Bestimmungen
@@ -43,7 +43,7 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 
 <sup>2</sup> Das Gesetz ist auf Sachverhalte anwendbar, die sich in der Schweiz auswirken, auch wenn sie im Ausland veranlasst werden.
 
-[^art_2-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_2-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 ### Art. 3 Verhältnis zu anderen Rechtsvorschriften <a id="art-3"></a>
 
@@ -56,7 +56,7 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 
 <sup>3</sup> Verfahren zur Beurteilung von Wettbewerbsbeschränkungen nach diesem Gesetz gehen Verfahren nach dem Preisüberwachungsgesetz vom 20. Dezember 1985[^art_3-2] vor, es sei denn die Wettbewerbskommission und der Preisüberwacher treffen gemeinsam eine gegenteilige Regelung.
 
-[^art_3-1]: Satz eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_3-1]: Satz eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 [^art_3-2]: SR 942.20 
 
 ### Art. 4 Begriffe <a id="art-4"></a>
@@ -70,7 +70,7 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 - a. die Fusion von zwei oder mehr bisher voneinander unabhängigen Unternehmen;
 - b. jeder Vorgang, wie namentlich der Erwerb einer Beteiligung oder der Abschluss eines Vertrages, durch den ein oder mehrere Unternehmen unmittelbar oder mittelbar die Kontrolle über ein oder mehrere bisher unabhängige Unternehmen oder Teile von solchen erlangen.
 
-[^art_4-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_4-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 ## 2. Kapitel: Materiellrechtliche Bestimmungen
 
@@ -93,7 +93,7 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 
 <sup>4</sup> Die Beseitigung wirksamen Wettbewerbs wird auch vermutet bei Abreden zwischen Unternehmen verschiedener Marktstufen über Mindest- oder Festpreise sowie bei Abreden in Vertriebsverträgen über die Zuweisung von Gebieten, soweit Verkäufe in diese durch gebietsfremde Vertriebspartner ausgeschlossen werden.[^art_5-1]
 
-[^art_5-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_5-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 #### Art. 6 Gerechtfertigte Arten von Wettbewerbsabreden <a id="art-6"></a>
 
@@ -109,7 +109,7 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 
 <sup>3</sup> Allgemeine Bekanntmachungen werden von der Wettbewerbskommission im Bundesblatt veröffentlicht. Verordnungen im Sinne der Absätze 1 und 2 werden vom Bundesrat erlassen.
 
-[^art_6-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_6-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 #### Art. 7 Unzulässige Verhaltensweisen marktbeherrschender Unternehmen <a id="art-7"></a>
 
@@ -148,9 +148,9 @@ Wettbewerbsabreden und Verhaltensweisen marktbeherrschender Unternehmen, die von
 - a. die Grenzbeträge in den Absätzen 1–3 den veränderten Verhältnissen anpassen;
 - b. für die Meldepflicht von Unternehmenszusammenschlüssen in einzelnen Wirtschaftszweigen besondere Voraussetzungen schaffen.
 
-[^art_9-1]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_9-1]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 [^art_9-2]: SR 952.0 
-[^art_9-3]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_9-3]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 #### Art. 10 Beurteilung von Zusammenschlüssen <a id="art-10"></a>
 
@@ -166,7 +166,7 @@ Wettbewerbsabreden und Verhaltensweisen marktbeherrschender Unternehmen, die von
 <sup>4</sup> Bei der Beurteilung der Auswirkungen eines Zusammenschlusses auf die Wirksamkeit des Wettbewerbs berücksichtigt die Wettbewerbskommission auch die Marktentwicklung sowie die Stellung der Unternehmen im internationalen Wettbewerb.
 
 [^art_10-1]: SR 952.0 
-[^art_10-2]: Fassung gemäss Anhang Ziff. 8 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (SR 956.1). 
+[^art_10-2]: Fassung gemäss Anhang Ziff. 8 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829). 
 
 #### Art. 11 Ausnahmsweise Zulassung aus überwiegenden öffentlichen Interessen <a id="art-11"></a>
 
@@ -178,8 +178,8 @@ Unternehmenszusammenschlüsse, die nach Artikel 10 untersagt wurden, können vom
 
 <sup>1</sup> Wer durch eine unzulässige Wettbewerbsbeschränkung in der Aufnahme oder Ausübung des Wettbewerbs behindert wird, hat Anspruch auf:
 
-- a. Beseitigung oder Unterlassung der Behinderung;
-- b. Schadenersatz und Genugtuung nach Massgabe des Obligationenrechts[^art_12-1]; c. Herausgabe eines unrechtmässig erzielten Gewinns nach Massgabe der Bestimmungen über die Geschäftsführung ohne Auftrag.
+- a. Beseitigung oder Unterlassung der Behinderung; b. Schadenersatz und Genugtuung nach Massgabe des Obligationenrechts[^art_12-1];
+- c. Herausgabe eines unrechtmässig erzielten Gewinns nach Massgabe der Bestimmungen über die Geschäftsführung ohne Auftrag.
 
 <sup>2</sup> Als Wettbewerbsbehinderung fallen insbesondere die Verweigerung von Geschäftsbeziehungen sowie Diskriminierungsmassnahmen in Betracht.
 
@@ -194,13 +194,9 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 - a. Verträge ganz oder teilweise ungültig sind;
 - b. der oder die Verursacher der Wettbewerbsbehinderung mit dem Behinderten marktgerechte oder branchenübliche Verträge abzuschliessen haben.
 
-### Art. 14 Gerichtsstand <a id="art-14"></a>
+### Art. 14[^art_14-1] <a id="art-14"></a>
 
-<sup>1</sup> Die Kantone bezeichnen für Klagen aufgrund einer Wettbewerbsbeschränkung ein Gericht, welches für das Kantonsgebiet als einzige kantonale Instanz entscheidet. Es beurteilt auch andere zivilrechtliche Ansprüche, wenn sie gleichzeitig mit der Klage geltend gemacht werden und mit ihr sachlich zusammenhängen.
-
-<sup>2</sup> …[^art_14-1]
-
-[^art_14-1]: Aufgehoben durch Anhang Ziff. 15 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
+[^art_14-1]: Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
 ### Art. 15 Beurteilung der Zulässigkeit einer Wettbewerbsbeschränkung <a id="art-15"></a>
 
@@ -208,19 +204,9 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 <sup>2</sup> Wird geltend gemacht, eine an sich unzulässige Wettbewerbsbeschränkung sei zur Verwirklichung überwiegender öffentlicher Interessen notwendig, so entscheidet der Bundesrat.
 
-### Art. 16 Wahrung von Geschäftsgeheimnissen <a id="art-16"></a>
+### Art. 16 und 17[^art_16-1] <a id="art-16"></a> <a id="art-17"></a>
 
-<sup>1</sup> In Streitigkeiten über Wettbewerbsbeschränkungen sind die Fabrikations- und Geschäftsgeheimnisse der Parteien zu wahren.
-
-<sup>2</sup> Beweismittel, durch die solche Geheimnisse offenbart werden können, dürfen der Gegenpartei nur so weit zugänglich gemacht werden, als dies mit der Wahrung der Geheimnisse vereinbar ist.
-
-### Art. 17 Vorsorgliche Massnahmen <a id="art-17"></a>
-
-<sup>1</sup> Zum Schutze von Ansprüchen, die aufgrund einer Wettbewerbsbeschränkung entstehen, kann das Gericht auf Antrag einer Partei die notwendigen vorsorglichen Massnahmen anordnen.
-
-<sup>2</sup> Auf vorsorgliche Massnahmen sind die Artikel 28c–28f des Schweizerischen Zivilgesetzbuches[^art_17-1] sinngemäss anwendbar.
-
-[^art_17-1]: SR 210 
+[^art_16-1]: Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
 ## 4. Kapitel: Verwaltungsrechtliches Verfahren
 
@@ -236,8 +222,8 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 <sup>3</sup> Die Wettbewerbskommission trifft die Entscheide und erlässt die Verfügungen, die nicht ausdrücklich einer anderen Behörde vorbehalten sind. Sie gibt Empfehlungen (Art. 45 Abs. 2) und Stellungnahmen (Art. 46 Abs. 2) an die politischen Behörden ab und erstattet Gutachten (Art. 47 Abs. 1).
 
-[^art_18-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
-[^art_18-2]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_18-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^art_18-2]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 #### Art. 19 Organisation <a id="art-19"></a>
 
@@ -305,7 +291,7 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 <sup>2</sup> Die Wettbewerbskommission entscheidet, welche der eröffneten Untersuchungen vorrangig zu behandeln sind.
 
-[^art_27-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_27-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 #### Art. 28 Bekanntgabe <a id="art-28"></a>
 
@@ -339,8 +325,8 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 <sup>4</sup> Der Bundesrat kann eine Zulassung auf Gesuch hin verlängern, wenn die Voraussetzungen dafür weiterhin erfüllt sind.
 
-[^art_31-1]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
-[^art_31-2]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_31-1]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
+[^art_31-2]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
 ### 3. Abschnitt: Prüfung von Unternehmenszusammenschlüssen
 
@@ -374,8 +360,8 @@ Wurde ein meldepflichtiger Unternehmenszusammenschluss ohne Meldung vollzogen, s
 
 <sup>3</sup> Der Bundesrat entscheidet über den Antrag möglichst innerhalb von vier Monaten seit Eingang des Antrages.
 
-[^art_36-1]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
-[^art_36-2]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_36-1]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
+[^art_36-2]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
 #### Art. 37 Wiederherstellung wirksamen Wettbewerbs <a id="art-37"></a>
 
@@ -405,7 +391,7 @@ Wurde ein meldepflichtiger Unternehmenszusammenschluss ohne Meldung vollzogen, s
 
 #### Art. 39 Grundsatz <a id="art-39"></a>
 
-Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes[^art_39-1] vom 20. Dezember 1968 anwendbar, soweit dieses Gesetz nicht davon abweicht.
+Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_39-1] anwendbar, soweit dieses Gesetz nicht davon abweicht.
 
 [^art_39-1]: SR 172.021 
 
@@ -427,7 +413,7 @@ Untersuchungsmassnahmen
 
 <sup>2</sup> Die Wettbewerbsbehörden können Hausdurchsuchungen anordnen und Beweisgegenstände sicherstellen. Für diese Zwangsmassnahmen sind die Artikel 45–50 des Bundesgesetzes vom 22. März 1974[^art_42-3] über das Verwaltungsstrafrecht sinngemäss anwendbar. Hausdurchsuchungen und Beschlagnahmen werden auf Grund eines Antrages des Sekretariats von einem Mitglied des Präsidiums angeordnet.
 
-[^art_42-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_42-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 [^art_42-2]: SR 273 
 [^art_42-3]: SR 313.0 
 
@@ -439,7 +425,7 @@ Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 
 <sup>2</sup> Widersetzt sich ein Unternehmen in einem auf Artikel 11 des Abkommens gestützten Verfahren der Nachprüfung, so können auf Ersuchen der Kommission der Europäischen Gemeinschaft Untersuchungsmassnahmen nach Artikel 42 vorgenommen werden; Artikel 44 ist anwendbar.
 
-[^art_42a-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_42a-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 [^art_42a-2]: SR 0.748.127.192.68 
 
 #### Art. 43 Beteiligung Dritter an der Untersuchung <a id="art-43"></a>
@@ -460,7 +446,7 @@ Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 
 #### Art. 44[^art_44-1] <a id="art-44"></a>
 
-[^art_44-1]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
+[^art_44-1]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
 ### 5. Abschnitt: Übrige Aufgaben und Befugnisse der Wettbewerbsbehörden 
 
@@ -482,7 +468,7 @@ Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 
 <sup>2</sup> …[^art_47-1]
 
-[^art_47-1]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_47-1]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 #### Art. 48 Veröffentlichung von Entscheiden und Urteilen <a id="art-48"></a>
 
@@ -514,7 +500,7 @@ Sanktion bei unzulässigen Wettbewerbsbeschränkungen
 - b. die Wettbewerbsbeschränkung bei Eröffnung der Untersuchung länger als fünf Jahre nicht mehr ausgeübt worden ist;
 - c. der Bundesrat eine Wettbewerbsbeschränkung nach Artikel 8 zugelassen hat.
 
-[^art_49a-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). Siehe auch die SchlB am Ende dieses Erlasses. 
+[^art_49a-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). Siehe auch die SchlB am Ende dieses Erlasses. 
 
 #### Art. 50[^art_50-1] <a id="art-50"></a>
 
@@ -522,7 +508,7 @@ Verstösse gegen einvernehmliche Regelungen und behördliche Anordnungen
 
 Verstösst ein Unternehmen zu seinem Vorteil gegen eine einvernehmliche Regelung, eine rechtskräftige Verfügung der Wettbewerbsbehörden oder einen Entscheid der Rechtsmittelinstanzen, so wird es mit einem Betrag bis zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten Umsatzes belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar. Bei der Bemessung des Betrages ist der mutmassliche Gewinn, den das Unternehmen durch das unzulässige Verhalten erzielt hat, angemessen zu berücksichtigen.
 
-[^art_50-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_50-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 #### Art. 51 Verstösse im Zusammenhang mit Unternehmenszusammenschlüssen <a id="art-51"></a>
 
@@ -540,12 +526,12 @@ Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von Urk
 
 <sup>2</sup> …[^art_53-2]
 
-[^art_53-1]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
-[^art_53-2]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
+[^art_53-1]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
+[^art_53-2]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
 ### 7. Abschnitt:[^7_abschnitt_43_gebühren-1] Gebühren
 
-[^7_abschnitt_43_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^7_abschnitt_43_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 #### Art. 53a <a id="art-53a"></a>
 
@@ -601,7 +587,7 @@ Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftsp
 
 ## 6a. Kapitel:[^6a_kapitel_45_evaluation-1] Evaluation
 
-[^6a_kapitel_45_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^6a_kapitel_45_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -645,64 +631,14 @@ Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttr
 
 ### Änderung von Bundesgesetzen
 
-#### 1. Verwaltungsorganisationsgesetz vom 19. September 1978[^1_verwaltungsorganisationsgesetz_vom_19_-1]
+…<sup>51</sup>
 
-[^1_verwaltungsorganisationsgesetz_vom_19_-1]: [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362 Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63] 
-
-##### Art. 58 Abs. 1 Bst. D <a id="art-58-2"></a>
-
-D. Administrativ zugeordnete Ämter und Dienste
-
-Der Bundeskanzlei und den Departementen sind folgende Ämter und Dienste administrativ zugeordnet:
-
-Einfügen:
-
-…
-
-#### 2. Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^2_verwaltungsverfahrensgesetz_vom_20_dez-1]
-
-[^2_verwaltungsverfahrensgesetz_vom_20_dez-1]: SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
-
-##### Art. 14 Abs. 1 Bst. d und Abs. 2 <a id="art-14-2"></a>
-
-…
-
-#### 3. Preisüberwachungsgesetz vom 20. Dezember 1985[^3_preisüberwachungsgesetz_vom_20_dezembe-1]
-
-In den Art. 5 Abs. 2, 3 und 4 und 16 Abs. 1 sowie im Gliederungstitel zum 7. Abschnitt wird der Begriff «Kartellkommission» durch den Begriff … ersetzt.
-
-[^3_preisüberwachungsgesetz_vom_20_dezembe-1]: SR 942.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
-
-##### Art. 2 <a id="art-2-2"></a>
-
-…
-
-##### Art. 6 erster Satz <a id="art-6-2"></a>
-
-…
-
-##### Art. 14 Abs. 1 erster Satz <a id="art-14-3"></a>
-
-… Art. 15 Abs. 1
-
-…
-
-##### Art. 16 <a id="art-16-2"></a>
-
-…
-
-##### Art. 17 erster Satz <a id="art-17-2"></a>
-
-…
-
-##### Art. 20 erster Halbsatz <a id="art-20-2"></a>
-
-…
+<sup>51</sup> Die Änderungen können unter AS 1996 546 konsultiert werden.
 
 Datum des Inkrafttretens:
 
 alle übrigen Bestimmungen am 1. Juli 199650
 
-<sup>49</sup> BRB vom 24. Jan. 1996 (AS 1996 562) 
+<sup>49</sup> BRB vom 24. Jan. 1996 
 
 <sup>50</sup> V vom 17. Juni 1996 (AS 1996 1805) 
