@@ -3,49 +3,47 @@ canton: "GL"
 nr: "III B/2/4"
 title: "Verordnung zum Einführungsgesetz zum Obligationenrecht und zum Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.2.4"
-version_date: "2006-05-07"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2011-06-14"
 in_force_since: "2006-05-07"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung zum Einführungsgesetz zum Obligationenrecht und zum Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
-# III B/2/4
+Vom 14.06.2011 (Stand 01.01.2011)
 
-1997
+Der Regierungsrat,
 
-## Verordnung zum Einführungsgesetz zum Obligationenrecht und zum Einführungsgesetz zu den bundesrechtlichen Bestimmungen über die Miete und die nichtlandwirtschaftliche Pacht
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1], das Einführungsgesetz vom 6. Mai 1923 zum Obligationenrecht (EG OR)[^preamble-2] und das Einführungsgesetz vom 2. Mai 2010 zur Schweizerischen Zivilprozessordnung (EG ZPO)[^preamble-3],
 
-(Vom 21. März 2006)
+verordnet:
 
-## Der Regierungsrat, gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^der_regierungsrat-1], das Einfüh-
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-2]: GS [III B/2/1](https://gesetze.gl.ch/data/III-B.2.1/de)
+[^preamble-3]: GS [III C/1](https://gesetze.gl.ch/data/III-C.1/de)
 
-[^der_regierungsrat-1]: GS I A/1/1
+## Art. 1 Ehe- und Partnerschaftsvermittlung mit Auslandbeziehung <a id="art-1"></a>
 
-## rungsgesetz vom 6. Mai 1923 zum Obligationenrecht (EG OR)[^rungsgesetz_vom_6_mai_1923_zum_obligatio-1] und das Ein-
+<sup>1</sup> Bewilligungsinstanz für die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland gemäss Artikel 10a EG OR ist die Abteilung Verwaltungspolizei.
 
-[^rungsgesetz_vom_6_mai_1923_zum_obligatio-1]: GS III B/2/1
+## Art. 2 Pfrundanstalten <a id="art-2"></a>
 
-## führungsgesetz vom 5. Mai 1991 zu den bundsrechtlichen Bestimmungen über die Miete und die nichtlandwirtschaftliche Pacht[^führungsgesetz_vom_5_mai_1991_zu_den_bun-1],
+<sup>1</sup> Zuständiges Departement für die staatliche Anerkennung einer Pfrundanstalt und die Genehmigung der Leistungen einer Pfrundanstalt gemäss Artikel 10b EG OR ist das Departement Volkswirtschaft und Inneres.
 
-[^führungsgesetz_vom_5_mai_1991_zu_den_bun-1]: GS III B/2/3 7.5.2006–30/31
+## Art. 3 Handelsregister <a id="art-3"></a>
 
-## verordnet:
+<sup>1</sup> Dem Departement Volkswirtschaft und Inneres obliegt die Aufsicht über das Handelsregister gemäss Artikel 37 Absatz 2 EG OR.
 
-### Art. 1 Ehe- und Partnerschaftsvermittlung mit Auslandbeziehung Bewilligungsinstanz für die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland gemäss Artikel 10<sup>a</sup> EG OR ist die Abteilung Verwaltungspolizei. <a id="art-1"></a>
+## Art. 4 Miete und nichtlandwirtschaftliche Pacht <a id="art-4"></a>
 
-### Art. 2 Pfrundanstalten Zuständiges Departement für die staatliche Anerkennung einer Pfrundanstalt und die Genehmigung der Leistungen einer Pfrundanstalt gemäss <a id="art-2"></a>
+<sup>1</sup> Zuständiges Departement für den Vollzug der Gesetzgebung über die Miete und die nichtlandwirtschaftliche Pacht gemäss Artikel 23 Absatz 1 EG OR und Artikel 8 Absatz 4 EG ZPO ist das Departement Volkswirtschaft und Inneres.
 
-### Artikel 10<sup>b</sup> EG OR ist das Departement für Volkswirtschaft und Inneres. <a id="art-10b"></a>
+## Art. 5 Inkrafttreten, Aufhebung bisherigen Rechts <a id="art-5"></a>
 
-### Art. 3 Handelsregister Dem Departement für Volkswirtschaft und Inneres obliegt die Aufsicht über das Handelsregister gemäss Artikel 37 Absatz 2 EG OR. <a id="art-3"></a>
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2011 in Kraft.
 
-### Art. 4 Miete und nichtlandwirtschaftliche Pacht Zuständiges Departement für den Vollzug der Gesetzgebung über die Miete und die nichtlandwirtschaftliche Pacht gemäss Artikel 4 Absatz 1 des betreffenden Einführungsgesetzes ist das Departement für Volkswirtschaft und Inneres. <a id="art-4"></a>
+<sup>2</sup> Die Verordnung zum Einführungsgesetz zum Obligationenrecht und zum Einführungsgesetz zu den bundesrechtlichen Bestimmungen über die Miete und die nichtlandwirtschaftliche Pacht vom 21. März 2006 wird aufgehoben.
 
-## III B/2/4
-
-EG OR/EG Miete, nicht landwirtschaftliche Pacht – V
-
-### Art. 5 Inkrafttreten Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft. <a id="art-5"></a>
+SBE XII/2 145
