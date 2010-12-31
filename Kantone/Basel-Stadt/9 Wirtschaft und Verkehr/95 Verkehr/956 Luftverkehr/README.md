@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,3 @@
 | [956.500](956.500%20Grossratsbeschluss%20betreffend%20Ausbau%20des%20Flughafens%20Basel-M%C3%BClhausen%20%28II.%20Etappe%20des%20Erstausbaus%29.md) | Grossratsbeschluss betreffend Ausbau des Flughafens Basel-Mülhausen (II. Etappe des Erstausbaus) |  | 1962-04-12 | 1962-04-12 |
 | [956.520](956.520%20Grossratsbeschluss%20betreffend%20Verl%C3%A4ngerung%20der%20Hauptpiste%20des%20Flughafens%20Basel-M%C3%BClhausen%20sowie%E2%80%A6.md) | Grossratsbeschluss betreffend Verlängerung der Hauptpiste des Flughafens Basel-Mülhausen sowie Richtlinien über Massnahmen betreffend den Fluglärm aus dem Betrieb des Flughafens Basel-Mülhausen |  | 1976-04-22 | 1976-04-22 |
 | [956.550](956.550%20Vereinbarung%20%C3%BCber%20die%20Flugl%C3%A4rmkommission%20und%20die%20Ombudsstelle%20f%C3%BCr%20Flugl%C3%A4rmklagen.md) | Vereinbarung über die Fluglärmkommission und die Ombudsstelle für Fluglärmklagen |  | 2001-07-01 | 2001-07-01 |
-| [956.800](956.800%20Verordnung%20betreffend%20Aufhebung%20der%20Sicherheitsbeschlagnahme%20von%20Luftfahrzeugen.md) | Verordnung betreffend Aufhebung der Sicherheitsbeschlagnahme von Luftfahrzeugen |  | 1951-02-19 | 1951-02-19 |
