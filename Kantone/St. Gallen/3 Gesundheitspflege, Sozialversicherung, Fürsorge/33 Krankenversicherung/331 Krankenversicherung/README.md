@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
+![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [331.2](331.2%20Gesetz%20%C3%BCber%20die%20Pflegefinanzierung%20%28PFG%29.md) | Gesetz über die Pflegefinanzierung | PFG | 2011-01-01 | 2011-01-01 |
 | [331.20](331.20%20Regierungsbeschluss%20%C3%BCber%20den%20Kantonsanteil%20f%C3%BCr%20Leistungen%20der%20Akut-%20und%20%C3%9Cbergangspflege.md) | Regierungsbeschluss über den Kantonsanteil für Leistungen der Akut- und Übergangspflege |  | 2011-01-01 | 2011-01-01 |
 | [331.200](331.200%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Gesetzes%20%C3%BCber%20die%20Pflegefinanzierung.md) | Verordnung über den Vollzug des Gesetzes über die Pflegefinanzierung |  | 2011-01-01 | 2011-01-01 |
+| [331.21](331.21%20Verordnung%20%C3%BCber%20die%20Pflegefinanzierung.md) | Verordnung über die Pflegefinanzierung |  | 2011-01-01 | 2011-01-01 |
 | [331.22](331.22%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Tages-%20und%20Nachtstrukturen.md) | Verordnung über die Zulassung von Tages- und Nachtstrukturen |  | 2011-01-01 | 2011-01-01 |
 | [331.30](331.30%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20%C3%B6ffentlichen%20Krankenkassen%20durch%20private%20Krankenkassen.md) | Grossratsbeschluss über die Übernahme der öffentlichen Krankenkassen durch private Krankenkassen |  | 1989-01-01 | 1989-01-01 |
 | [331.42](331.42%20Regierungsbeschluss%20%C3%BCber%20die%20Spitalliste%20f%C3%BCr%20Kinder-%20und%20Jugendpsychiatrie.md) | Regierungsbeschluss über die Spitalliste für Kinder- und Jugendpsychiatrie |  | 2003-01-01 | 2003-01-01 |
