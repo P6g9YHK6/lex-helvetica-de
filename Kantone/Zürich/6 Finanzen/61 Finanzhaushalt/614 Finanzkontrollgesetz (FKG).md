@@ -4,17 +4,17 @@ nr: "614"
 title: "Finanzkontrollgesetz"
 short: "FKG"
 link: "https://www.lexfind.ch/fe/de/tol/22023"
-version_date: "2010-07-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
 ---
 
-# Finanzkontrollgesetz (FKG)[^finanzkontrollgesetz_fkg_11-1]
+# Finanzkontrollgesetz (FKG)[^finanzkontrollgesetz_fkg_12-1]
 
 (vom 30. Oktober 2000)[^preamble-1][^preamble-2]
 
-[^finanzkontrollgesetz_fkg_11-1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^finanzkontrollgesetz_fkg_12-1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^preamble-1]: OS 56, 465.
 [^preamble-2]: In Kraft seit 1. Juli 2001 (OS 56, 500).
 
@@ -93,13 +93,14 @@ d. einer Vertretung der obersten kantonalen Gerichte,
 
 e. zwei von den übrigen Mitgliedern gewählten Fachpersonen.
 
-<sup>2</sup> Die Geschäftsleitung, die Finanzkommission und der Regierungsrat bezeichnen ihre Vertreterin oder ihren Vertreter, die Vertretung der obersten kantonalen Gerichte wird durch den Plenarausschuss der obersten kantonalen Gerichte gemäss § 212 GVG[^art_4-1] gewählt.
+<sup>2</sup> Die Geschäftsleitung, die Finanzkommission und der Regierungsrat bezeichnen ihre Vertreterin oder ihren Vertreter. Die Vertretung der obersten kantonalen Gerichte wird durch den Plenarausschuss der obersten kantonalen Gerichte gemäss § 70 GOG[^art_4-1] gewählt.[^art_4-2]
 
 <sup>3</sup> Der Ausschuss konstituiert sich selbst; er überträgt einer der beiden Fachpersonen den Vorsitz. Bei Abstimmungen stimmt die oder der Vorsitzende mit. Bei gleichgeteilten Stimmen gilt derjenige Antrag als angenommen, für den die oder der Vorsitzende gestimmt hat.
 
 <sup>4</sup> Die Geschäftsleitung des Kantonsrates regelt die Entschädigung der Mitglieder des Ausschusses und bezeichnet dessen Sekretariat.
 
 [^art_4-1]: LS 211.1.
+[^art_4-2]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ### Leitung
 
@@ -281,7 +282,7 @@ b. kann die Finanzkontrolle bei Beanstandungen, welche die Ordnungsmässigkeit o
 
 <sup>6</sup> Beschwerdeentscheide werden den am Verfahren Beteiligten und der Finanzkommission schriftlich und begründet mitgeteilt.
 
-[^art_21-1]: LS 211.1.
+[^art_21-1]: Heute: §§ 69 f. GOG.
 
 ### Tätigkeitsbericht
 

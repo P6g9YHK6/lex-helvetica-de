@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.31](916.31%20Gesetz%20%C3%BCber%20den%20gewerbsm%C3%A4ssigen%20Viehhandel.md) | Gesetz über den gewerbsmässigen Viehhandel |  | 1922-07-01 | 1922-07-01 |
+| [916.31](916.31%20Gesetz%20%C3%BCber%20den%20gewerbsm%C3%A4ssigen%20Viehhandel.md) | Gesetz über den gewerbsmässigen Viehhandel |  | 1922-07-01 | 2011-01-01 |
 | [916.32](916.32%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1944-01-01 | 1944-01-01 |
-| [916.33](916.33%20Verordnung%20%C3%BCber%20den%20gewerbsm%C3%A4ssigen%20Viehhandel%20%28VgVH%29.md) | Verordnung über den gewerbsmässigen Viehhandel | VgVH | 1999-01-01 | 1999-01-01 |
+| [916.33](916.33%20Verordnung%20%C3%BCber%20den%20gewerbsm%C3%A4ssigen%20Viehhandel%20%28VgVH%29.md) | Verordnung über den gewerbsmässigen Viehhandel | VgVH | 1999-01-01 | 2011-01-01 |
 | [916.331](916.331%20Reglement%20%C3%BCber%20die%20Kautionen%20im%20Viehhandel.md) | Reglement über die Kautionen im Viehhandel |  | 1945-01-01 | 1945-01-01 |
