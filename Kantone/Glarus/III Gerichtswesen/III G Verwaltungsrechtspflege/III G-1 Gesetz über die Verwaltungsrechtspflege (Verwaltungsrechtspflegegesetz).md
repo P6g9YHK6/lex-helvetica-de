@@ -4,7 +4,7 @@ nr: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "Verwaltungsrechtspflegegesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-G.1"
-version_date: "2009-05-03"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1986-05-04"
 in_force_since: "2004-07-01"
@@ -43,13 +43,13 @@ Dieses Gesetz regelt das Verfahren und den Rechtsschutz bei Entscheiden und Vert
 
 #### Art. 2 <a id="art-2"></a>
 
-Dieses Gesetz gilt für folgende Behörden: a. den Regierungsrat und die übrigen kantonalen Verwaltungsbehörden; b. die Vorsteherschaften und Verwaltungsbehörden der Gemeinden und der weitern öffentlich-rechtlichen Körperschaften sowie die Organe der öffentlich-rechtlichen Anstalten; c. private Personen und Organisationen, soweit ihnen öffentliche Aufgaben übertragen sind, und d. das Verwaltungsgericht und die unabhängigen Rekurskommissionen (verwaltungsgerichtliche Behörden).
+Dieses Gesetz gilt für folgende Behörden: a. den Regierungsrat und die übrigen kantonalen Verwaltungsbehörden; b. die Vorsteherschaften und Verwaltungsbehörden der Gemeinden und der weitern öffentlich-rechtlichen Körperschaften sowie die Organe der öffentlich-rechtlichen Anstalten; c. private Personen und Organisationen, soweit ihnen öffent - liche Aufgaben übertragen sind, und d. das Verwaltungsgericht und die unabhängigen Rekurskommissionen (verwaltungsgerichtliche Behörden).
 
 ### Entscheide
 
 #### Art. 3 <a id="art-3"></a>
 
-<sup>1</sup> Entscheide im Sinne von Artikel 1, nämlich Verfügungen erster Instanz sowie Entscheide und Urteile in Rechtsprechungsverfahren, sind rechtsverbindliche Anordnungen einer Behörde im Einzelfall, die sich auf öffentliches Recht stützen und mit denen: a. Rechte und Pflichten begründet, geändert oder aufgehoben werden; b. das Bestehen, Nichtbestehen oder der Inhalt von Rechten und Pflichten festgestellt werden; c. Begehren auf Begründung, Änderung, Aufhebung oder Feststellung von Rechten und Pflichten abgewiesen oder durch Nichteintreten erledigt werden;
+<sup>1</sup> Entscheide im Sinne von Artikel 1, nämlich Verfügungen erster Instanz sowie Entscheide und Urteile in Rechtsprechungsverfahren, sind rechtsverbindliche Anordnungen einer Behörde im Ein - zelfall, die sich auf öffentliches Recht stützen und mit  denen: a. Rechte und Pflichten begründet, geändert oder aufgehoben werden; b. das Bestehen, Nichtbestehen oder der Inhalt von Rechten und Pflichten festgestellt werden; c. Begehren auf Begründung, Änderung, Aufhebung oder Feststellung von Rechten und Pflichten abgewiesen oder durch Nichteintreten erledigt werden;
 
 ### III G/1
 
@@ -57,7 +57,7 @@ d. verfahrensleitende oder andere Zwischenentscheide getroffen werden, oder e. d
 
 <sup>2</sup> Den Entscheiden sind hoheitliche Anordnungen im Einzelfall gleichgestellt, die eine Behörde in Anwendung privatrechtlicher Vorschriften trifft.
 
-<sup>3</sup> Als Entscheide gelten ausserdem Allgemeinverfügungen, die rechtsverbindliche Anordnungen im Einzelfall an eine unbestimmte Zahl von Personen enthalten.
+<sup>3</sup> Als Entscheide gelten ausserdem Allgemeinverfügungen, die rechtsverbindliche Anordnungen im Einzelfall an eine un - bestimmte Zahl von Personen enthalten.
 
 #### Art. 4** . . . . . . <a id="art-4"></a>
 
@@ -71,7 +71,7 @@ Auf Verfahren der öffentlich-rechtlich anerkannten Landeskirchen und ihrer Kirc
 
 ##### Art. 6 <a id="art-6"></a>
 
-Dieses Gesetz gilt nicht für: a. rein interne Verwaltungshandlungen, namentlich Dienstanweisungen, sofern sie den Bürger nicht in schutzwürdigen Interessen treffen; b. die Glarner Kantonalbank in ihrer Geschäftstätigkeit, und c. die kantonale Sachversicherung und andere Anstalten oder Unternehmen der öffentlichen Hand, wenn sie privatrechtlich und nicht hoheitlich handeln.
+Dieses Gesetz gilt nicht für: a. rein interne Verwaltungshandlungen, namentlich Dienst - anweisungen, sofern sie den Bürger nicht in schutzwürdigen Interessen treffen; b. die Glarner Kantonalbank in ihrer Geschäftstätigkeit, und c. die kantonale Sachversicherung und andere Anstalten oder Unternehmen der öffentlichen Hand, wenn sie privatrechtlich und nicht hoheitlich handeln.
 
 #### Ergänzende und abweichende Bestim-
 
@@ -93,7 +93,7 @@ Dieses Gesetz gilt nicht für: a. rein interne Verwaltungshandlungen, namentlich
 
 <sup>1</sup> Jede Behörde handelt aufgrund der geltenden Rechtsordnung und wahrt in diesem Rahmen sowohl die Rechte der Bürger wie das öffentliche Wohl.
 
-<sup>2</sup> Sie beachtet insbesondere folgende allgemeine Rechtsgrundsätze: a. die Gesetzmässigkeit; b. die Rechtsgleichheit und das Verbot von Willkür; c. die Verhältnismässigkeit der vorgesehenen Massnahmen; d. Treu und Glauben und das Verbot von offenbarem Rechtsmissbrauch; e. die Vermeidung einer belastenden Rückwirkung des Entscheides, und f. das Verbot eines überspitzten Formalismus.
+<sup>2</sup> Sie beachtet insbesondere folgende allgemeine Rechtsgrund - sätze: a. die Gesetzmässigkeit; b. die Rechtsgleichheit und das Verbot von Willkür; c. die Verhältnismässigkeit der vorgesehenen Massnahmen; d. Treu und Glauben und das Verbot von offenbarem Rechtsmissbrauch; e. die Vermeidung einer belastenden Rückwirkung des Entscheides, und f. das Verbot eines überspitzten Formalismus.
 
 ### Anwendung des Rechts
 
@@ -119,13 +119,13 @@ Dieses Gesetz gilt nicht für: a. rein interne Verwaltungshandlungen, namentlich
 
 <sup>2</sup> Entgegenstehende Vereinbarungen oder Zugeständnisse der Parteien sind nichtig.
 
-##### Prüfung; Ueberweisung
+##### Prüfung; Überweisung
 
 ###### Art. 11 <a id="art-11"></a>
 
 <sup>1</sup> Jede Behörde prüft ihre Zuständigkeit von Amtes wegen.
 
-<sup>2</sup> Erachtet sie eine andere Behörde für zuständig, so überweist sie ihr die Sache unverzüglich, unter Mitteilung an die Beteiligten.
+<sup>2</sup> Erachtet sie eine andere Behörde für zuständig, so überweist sie ihr die Sache unverzüglich, unter Mitteilung an die Betei - ligten.
 
 ##### Bestrittene Zuständigkeiten
 
@@ -133,7 +133,7 @@ Dieses Gesetz gilt nicht für: a. rein interne Verwaltungshandlungen, namentlich
 
 <sup>1</sup> Eine Behörde kann ihre Zuständigkeit oder Unzuständigkeit, wenn diese von einer Partei bestritten wird, durch einen Zwischenentscheid festhalten, den die Parteien mit Beschwerde anfechten können.
 
-<sup>2</sup> Zuständigkeitskonflikte zwischen den Behörden sind nach einem Meinungsaustausch in gegenseitigem Einvernehmen zu lösen. Kommt innert nützlicher Frist keine Einigung zustande, so entscheidet: a. Zuständigkeitskonflikte zwischen den Verwaltungsbehörden des Kantons, der Regierungsrat; b. Zuständigkeitskonflikte unter Behörden von Gemeinden, weiteren öffentlich-rechtlichen Körperschaften und öffentlich-rechtlichen Anstalten oder Zuständigkeitskonflikte zwischen diesen Behörden und kantonalen Verwaltungsbehörden, das Verwaltungsgericht; c. Zuständigkeitskonflikte zwischen einer Zivil- oder Strafgerichtsbehörde und einer verwaltungsgerichtlichen Behörde sowie zwischen dem Regierungsrat und einer Gerichtsbehörde, der Landrat.
+<sup>2</sup> Zuständigkeitskonflikte zwischen den Behörden sind nach einem Meinungsaustausch in gegenseitigem Einvernehmen zu lösen. Kommt innert nützlicher Frist keine Einigung zustande, so entscheidet: a. Zuständigkeitskonflikte zwischen den Verwaltungsbehörden des Kantons, der Regierungsrat; b. Zuständigkeitskonflikte unter Behörden von Gemeinden, wei teren öffentlich-rechtlichen Körperschaften und öffentlich-rechtlichen Anstalten oder Zuständigkeitskonflikte zwischen diesen Behörden und kantonalen Verwaltungsbehörden, das Verwaltungsgericht; c. Zuständigkeitskonflikte zwischen einer Zivil- oder Straf - gerichtsbehörde und einer verwaltungsgerichtlichen Behörde sowie zwischen dem Regierungsrat und einer Gerichtsbehörde, der Landrat.
 
 #### III G/1
 
@@ -149,11 +149,17 @@ Dieses Gesetz gilt nicht für: a. rein interne Verwaltungshandlungen, namentlich
 
 ##### Entscheid über einen Ausstand
 
-###### Art. 14 <a id="art-14"></a>
+###### Art. 14* <a id="art-14"></a>
 
 <sup>1</sup> Ist ein Grund für einen Ausstand entstanden oder bekannt geworden, so muss über den Ausstand umgehend die in der Sache zuständige Behörde entscheiden.
 
 <sup>2</sup> Ist der Ausstand streitig, so entscheidet darüber die vorgesetzte oder die aufsichtsführende Behörde oder, wenn es sich um den Ausstand eines Mitgliedes einer Kollegialbehörde handelt, dieses Kollegium unter Ausschluss des betroffenen Mitgliedes von der Beratung und Beschlussfassung.
+
+<sup>3</sup> Für das Verwaltungsgericht gilt Artikel 22 des Gerichtsorganisationsgesetzes[^art_14-1].
+
+[^art_14-1]: GS III A/2 1.7. 2010–35
+
+#### III G/1
 
 ### Zweiter Abschnitt: Parteien und Parteistellung
 
@@ -161,9 +167,7 @@ Dieses Gesetz gilt nicht für: a. rein interne Verwaltungshandlungen, namentlich
 
 ##### Art. 15 <a id="art-15"></a>
 
-<sup>1</sup> Partei ist, wer in einer öffentlich-rechtlichen Sache ein schutzwürdiges Interesse hat.
-
-#### III G/1
+<sup>1</sup> Partei ist, wer in einer öffentlich-rechtlichen Sache ein schutz - würdiges Interesse hat.
 
 <sup>2</sup> Partei ist auch eine Behörde oder sonst eine Person oder Organisation, soweit sie durch Gesetz zur Beschwerde oder Klage berechtigt ist.
 
@@ -187,6 +191,8 @@ Dieses Gesetz gilt nicht für: a. rein interne Verwaltungshandlungen, namentlich
 
 <sup>2</sup> Ausser in steuerrechtlichen und sozialversicherungsrechtlichen Streitigkeiten können sich die Parteien vor Verwaltungsgericht nur durch eine Person vertreten lassen, die nach dem kantonalen Anwaltsgesetz zur Parteivertretung vor glarnerischen Gerichten berechtigt ist.
 
+#### III G/1
+
 ##### Verkehr mit dem Vertreter
 
 ###### Art. 18* <a id="art-18"></a>
@@ -194,8 +200,6 @@ Dieses Gesetz gilt nicht für: a. rein interne Verwaltungshandlungen, namentlich
 <sup>1</sup> Eine Behörde kann den Vertreter auffordern, sich durch schriftliche Vollmacht auszuweisen. Zur Parteivertretung zugelassene Anwälte gelten als Bevollmächtigte der Parteien, für die sie handeln.
 
 <sup>2</sup> Solange die Partei die Vollmacht nicht widerruft, macht die Behörde ihre Mitteilungen an den Vertreter.
-
-#### III G/1
 
 ### Dritter Abschnitt: Ablauf des Verfahrens
 
@@ -215,7 +219,7 @@ Die Behörde handelt von Amtes wegen, ausgenommen, wenn nach einer Vorschrift ei
 
 <sup>2</sup> Eine Kollegialbehörde kann die Vorbereitung dem Vorsitzenden, einem Ausschuss, einem Mitglied, einer unterstellten Amtsstelle oder einem einzelnen Angestellten übertragen. Ein Departementsvorsteher kann damit eine unterstellte Amtsstelle oder einen einzelnen Angestellten betrauen.
 
-<sup>3</sup> Die mit der Vorbereitung beauftragte Person oder Amtsstelle darf den Sachverhalt und die Rechtslage abklären und das Verfahren bis zum Entscheid leiten. Sie ist befugt, stellvertretend verfahrensleitende Verfügungen zu treffen sowie Beweise abzunehmen und zu sichern.
+<sup>3</sup> Die mit der Vorbereitung beauftragte Person oder Amtsstelle darf den Sachverhalt und die Rechtslage abklären und das Verfahren bis zum Entscheid leiten. Sie ist befugt, stellvertretend verfahrensleitende Verfügungen zu treffen sowie Beweise abzunehmen und zu  sichern.
 
 ##### Vertrauliche und öffentliche Verhandlungen
 
@@ -225,15 +229,13 @@ Die Behörde handelt von Amtes wegen, ausgenommen, wenn nach einer Vorschrift ei
 
 <sup>2</sup> Die Parteiverhandlungen vor Verwaltungsgericht sind öffentlich, ausgenommen: a. wenn das Gericht die Öffentlichkeit aus wichtigen Gründen, namentlich zum Schutze der öffentlichen Ordnung und Sittlichkeit oder der Persönlichkeitsrechte der Beteiligten, ausschliesst, oder b. in Vormundschafts- und Fürsorgesachen sowie in steuer- und in dienstrechtlichen Sachen.
 
-#### II. Verfahrensleitende Entscheide
+#### III G/1
 
 ##### Vorsorgliche Massnahmen
 
-###### Art. 22 <a id="art-22"></a>
+###### Art. 22 II. Verfahrensleitende Entscheide <a id="art-22"></a>
 
-<sup>1</sup> Die den Entscheid vorbereitende Person oder Amtsstelle oder die entscheidende Behörde kann durch Zwischenentscheid vorsorgliche Massnahmen treffen, um den bestehenden Zustand zu erhalten oder bedrohte rechtliche Interessen einstweilen zu schützen.
-
-#### III G/1
+<sup>1</sup> Die den Entscheid vorbereitende Person oder Amtsstelle oder die entscheidende Behörde kann durch Zwischenentscheid vorsorgliche Massnahmen treffen, um den bestehenden Zustand zu erhalten oder bedrohte rechtliche Interessen einst - weilen zu schützen.
 
 <sup>2</sup> Die allgemeinen Verfahrensbestimmungen, insbesondere diejenigen über das Anhören der Parteien und über die Eröffnung des Entscheides, kommen entsprechend zur Anwendung.
 
@@ -263,25 +265,23 @@ Die Behörde handelt von Amtes wegen, ausgenommen, wenn nach einer Vorschrift ei
 
 Amts- und Rechtshilfe darf weder beansprucht noch geleistet werden, wenn schutzwürdige öffentliche oder private Interessen oder besondere Rechtsvorschriften entgegenstehen.
 
-#### IV. Verfahrensdisziplin
-
-##### Massnahmen
-
-###### Art. 26 <a id="art-26"></a>
-
-<sup>1</sup> Die Behörde kann Parteien, ihren Vertretern oder Dritten einen Verweis erteilen oder ihnen eine Ordnungsbusse bis zu 100 Franken, im Wiederholungsfall bis zu 500 Franken, auferlegen, wenn sie in einem Verfahren: a. den Anstand gröblich verletzen; b. den Geschäftsgang stören oder das Verfahren mutwillig oder böswillig führen;
-
 #### III G/1
 
-c. trotz gehöriger Vorladung ohne ausreichende Entschuldigung zu einer Verhandlung nicht oder verspätet erscheinen.
+#### IV. Verfahrensdisziplin
 
-<sup>2</sup> Vorbehalten bleibt die Anordnung einer Strafe wegen Ungehorsams nach Artikel 292 des Strafgesetzbuches.
+##### Disziplinar - massnahmen
+
+###### Art. 26* <a id="art-26"></a>
+
+<sup>1</sup> Die Behörde kann Parteien, ihren Vertretern oder Dritten einen Verweis  erteilen oder ihnen eine Ordnungsbusse bis zu 1000 Franken auferlegen, wenn sie in einem Verfahren: a. den Anstand verletzen; b. den Geschäftsgang stören oder verfahrensleitende Anordnungen miss achten; c. trotz gehöriger Vorladung ohne ausreichende Entschuldigung zu einer Verhandlung nicht oder verspätet erscheinen.
+
+<sup>2</sup> Vorbehalten bleibt die Anordnung einer Strafe wegen Ungehor - sams nach Artikel 292 des Strafgesetzbuches.
 
 ##### Polizeiliche Zuführung
 
 ###### Art. 27* <a id="art-27"></a>
 
-Der Regierungsrat, die Departementsvorsteher, der Ratsschreiber  oder dessen Stellvertreter, die Gemeindevorsteherschaften oder die verwaltungsgerichtlichen Behörden können, auch auf Ersuchen einer anderen Behörde, eine Partei oder einen Zeugen durch die Kantonspolizei zuführen lassen, wenn die persönliche Anwesenheit dieser Person notwendig ist und sie trotz Vorladung und Androhung der Zuführung ohne genügende Entschuldigung nicht zur Verhandlung erscheint.
+Der Regierungsrat, die Departementsvorsteher, der Ratsschreiber  oder dessen Stellvertreter, die Gemeindevorsteherschaften oder die verwaltungsgerichtlichen Behörden können, auch auf Er suchen einer anderen Behörde, eine Partei oder einen Zeugen durch die Kantonspolizei zuführen lassen, wenn die persönliche Anwesenheit dieser Person notwendig ist und sie trotz Vorladung und Androhung der Zuführung ohne genügende Entschuldigung nicht zur Verhandlung erscheint.
 
 ### Vierter Abschnitt: Formvorschriften, Fristen
 
@@ -299,17 +299,17 @@ Der Regierungsrat, die Departementsvorsteher, der Ratsschreiber  oder dessen Ste
 
 <sup>4</sup> Die Behörde kann unter Fristansetzung eine Begründung, Verdeutlichung, Berichtigung oder Ergänzung der Eingabe verlangen.
 
+#### III G/1
+
 ##### Vorladungen
 
 ###### Art. 29 <a id="art-29"></a>
 
-<sup>1</sup> Die Vorladung muss schriftlich und, dringliche Fälle ausgenommen, spätestens 14 Tage vor dem angesetzten Termin erfolgen.
+<sup>1</sup> Die Vorladung muss schriftlich und, dringliche Fälle aus ge nom - men, spätestens 14 Tage vor dem angesetzten Termin erfolgen.
 
 <sup>2</sup> Die Vorladung enthält Angaben über: a. Ort und Zeit des Erscheinens; b. die Parteien, den Gegenstand der Verhandlung und die Stellung des Vorgeladenen im Verfahren, und c. die Säumnisfolgen.
 
 <sup>3</sup> Die Vorladungen sind den Parteien und ihren Vertretern zur Kenntnis zu bringen.
-
-#### III G/1
 
 ##### Zustellungen
 
@@ -337,6 +337,8 @@ Der Regierungsrat, die Departementsvorsteher, der Ratsschreiber  oder dessen Ste
 
 <sup>1</sup> Eine Frist, die durch eine Mitteilung oder Veröffentlichung oder den Eintritt eines Ereignisses ausgelöst wird, beginnt am folgenden Tag zu laufen.
 
+#### III G/1
+
 <sup>2</sup> Fällt der letzte Tag einer Frist auf einen Samstag, Sonntag oder staatlich anerkannten Feiertag, so endigt sie am nächsten Werktag.
 
 ##### Erstreckung von Fristen
@@ -346,8 +348,6 @@ Der Regierungsrat, die Departementsvorsteher, der Ratsschreiber  oder dessen Ste
 <sup>1</sup> Gesetzliche Fristen können nicht erstreckt werden.
 
 <sup>2</sup> Behördlich angesetzte Fristen können ein erstes Mal erstreckt werden, wenn die Partei vor Ablauf der Frist darum ersucht. Eine weitere Erstreckung ist nur möglich, wenn die Partei unvorhergesehene und von ihr nicht verschuldete Gründe geltend machen kann oder wenn die Gegenpartei zustimmt.
-
-#### III G/1
 
 ##### Einhaltung der Frist
 
@@ -375,6 +375,8 @@ Der Regierungsrat, die Departementsvorsteher, der Ratsschreiber  oder dessen Ste
 
 <sup>3</sup> Wird die Wiederherstellung gewährt, so läuft die Frist für die versäumte Rechtshandlung von der Zustellung dieser Entscheidung an.
 
+#### III G/1
+
 ### Fünfter Abschnitt: Feststellung des Sachverhalts
 
 #### I. Allgemeine Beweisregeln
@@ -385,11 +387,9 @@ Der Regierungsrat, die Departementsvorsteher, der Ratsschreiber  oder dessen Ste
 
 <sup>1</sup> Die Behörde stellt den Sachverhalt von Amtes wegen fest.
 
-<sup>2</sup> Sie entscheidet nach pflichtgemässem Ermessen, ob und wieweit eine Tatsache, die von einer Partei zugestanden wurde, noch beweisbedürftig ist.
+<sup>2</sup> Sie entscheidet nach pflichtgemässem Ermessen, ob und wie - weit eine Tatsache, die von einer Partei zugestanden wurde, noch beweisbedürftig ist.
 
-<sup>3</sup> Niemandem darf wegen Unbeholfenheit ein Nachteil erwachsen.
-
-#### III G/1
+<sup>3</sup> Niemandem darf wegen Unbeholfenheit ein Nachteil er - wachsen.
 
 ##### Beweismittel
 
@@ -415,6 +415,8 @@ Der Regierungsrat, die Departementsvorsteher, der Ratsschreiber  oder dessen Ste
 
 <sup>2</sup> Für ein künftiges Verfahren kann sie von Amtes wegen oder auf Begehren einer Partei vorsorglich Beweise erheben oder sichern, soweit diese bei längerem Zuwarten als gefährdet erscheinen.
 
+#### III G/1
+
 ##### Beweiswürdigung
 
 ###### Art. 41 <a id="art-41"></a>
@@ -429,9 +431,7 @@ Die entscheidende Behörde würdigt die Beweismittel und den Wert der Beweise na
 
 <sup>1</sup> Urkunden sind Schriften, bildliche Darstellungen, Pläne oder sonstige Aufzeichnungen, die dazu bestimmt oder geeignet sind, eine Tatsache von rechtlicher Bedeutung zu beweisen.
 
-#### III G/1
-
-<sup>2</sup> Öffentliche Urkunden sind Urkunden, die von Behördenmitgliedern oder Angestellten kraft ihres Amtes oder von Urkundspersonen in einem gesetzlichen Verfahren zum Nachweis einer Tatsache ausgestellt worden sind.
+<sup>2</sup> Öffentliche Urkunden sind Urkunden, die von Behördenmitgliedern oder Angestellten kraft ihres Amtes oder von Urkunds - personen in einem gesetzlichen Verfahren zum Nachweis einer Tatsache ausgestellt worden sind.
 
 ##### Vorlagepflicht
 
@@ -459,6 +459,8 @@ Die entscheidende Behörde würdigt die Beweismittel und den Wert der Beweise na
 
 <sup>2</sup> Wenn es wegen der Beschaffenheit einer Urkunde nicht tunlich oder nicht möglich ist, sie einzureichen, oder wenn durch das Einreichen berechtigte Interessen verletzt würden, kann die
 
+#### III G/1
+
 Behörde beim Besitzer einen Augenschein (Art. 58 und 59) nehmen.
 
 ##### Beweiswert
@@ -468,8 +470,6 @@ Behörde beim Besitzer einen Augenschein (Art. 58 und 59) nehmen.
 <sup>1</sup> Öffentliche Urkunden erbringen für die durch sie bezeugten Tatsachen den vollen Beweis, solange nicht ihre Unechtheit oder die Unrichtigkeit ihres Inhaltes nachgewiesen ist.
 
 <sup>2</sup> Im Übrigen würdigt die Behörde den Beweiswert von Urkunden nach eigenem, pflichtgemässem Ermessen; das gilt auch, wenn eine öffentliche oder private Urkunde Einschaltungen, Durchstreichungen oder andere Veränderungen aufweist.
-
-#### III G/1
 
 #### III. Befragung der Parteien
 
@@ -499,17 +499,15 @@ Behörde beim Besitzer einen Augenschein (Art. 58 und 59) nehmen.
 
 <sup>1</sup> Eine gesetzlich vertretene Partei muss selbst befragt werden, wenn sie über eigene Wahrnehmungen aussagen soll und urteilsfähig ist. Andernfalls wird ihr gesetzlicher Vertreter einvernommen.
 
+#### III G/1
+
 <sup>2</sup> Ist eine juristische Person oder eine Kollektiv- oder Kommanditgesellschaft Partei, so bestimmt die Behörde, wer von den Organmitgliedern, Geschäftsführern oder Gesellschaftern als Partei einvernommen wird.
 
 #### IV. Auskünfte anderer Behörden
 
 ##### Art. 50 <a id="art-50"></a>
 
-Die Behörde kann von anderen Behörden, die aufgrund ihrer amtlichen Tätigkeit Auskunft geben können, nach den Bestim-
-
-#### III G/1
-
-mungen über die Amts- und Rechtshilfe (Art. 24–25) einen schriftlichen Bericht zum Nachweis von Tatsachen einholen.
+Die Behörde kann von anderen Behörden, die aufgrund ihrer amtlichen Tätigkeit Auskunft geben können, nach den Bestimmungen über die Amts- und Rechtshilfe (Art. 24–25) einen schriftlichen Bericht zum Nachweis von Tatsachen einholen.
 
 #### V. Auskünfte von Drittpersonen
 
@@ -527,7 +525,7 @@ mungen über die Amts- und Rechtshilfe (Art. 24–25) einen schriftlichen Berich
 
 ###### Art. 52* <a id="art-52"></a>
 
-Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklären, so können der Regierungsrat, ein Departementsvorsteher zusammen mit dem Ratsschreiber oder dessen Stellvertreter oder eine verwaltungsgerichtliche Behörde einen Zeugen einvernehmen.
+Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklären, so können der Regierungsrat, ein Departements - vorsteher zusammen mit dem Ratsschreiber oder dessen Stellvertreter oder eine verwaltungsgerichtliche Behörde einen Zeugen einvernehmen.
 
 ##### Zeugnispflicht
 
@@ -536,6 +534,8 @@ Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklären, so kö
 <sup>1</sup> Jedermann ist grundsätzlich zur Ablegung des Zeugnisses verpflichtet.
 
 <sup>2</sup> Wer als Zeuge einvernommen werden kann, hat auch an der Erhebung anderer Beweise mitzuwirken; er muss insbesondere die in seinen Händen befindlichen Urkunden vorlegen (Art. 43 Abs. 1).
+
+#### III G/1
 
 ##### Unfähigkeit
 
@@ -547,23 +547,21 @@ Kinder, die das 14. Altersjahr noch nicht zurückgelegt haben, oder Personen, de
 
 ###### Art. 55* <a id="art-55"></a>
 
-Unzulässig als Zeugen sind Personen, a. die vom Ausgang des Verfahrens einen Vor- oder Nachteil zu gewärtigen haben;
-
-#### III G/1
-
-b. die mit einer Partei in gerader Linie oder in der Seitenlinie bis zum zweiten Grad verwandt oder verschwägert oder die durch Ehe, eingetragene Partnerschaft oder Pflegekindschaft verbunden sind, oder c. die sich der Parteilichkeit schuldig machen.
+Unzulässig als Zeugen sind Personen, a. die vom Ausgang des Verfahrens einen Vor- oder Nachteil zu gewärtigen haben; b. die mit einer Partei in gerader Linie oder in der Seitenlinie bis zum zweiten Grad verwandt oder verschwägert oder die durch Ehe, eingetragene Partnerschaft oder Pflegekindschaft verbunden sind, oder c. die sich der Parteilichkeit schuldig machen.
 
 ##### Recht zur Verweigerung der Aussage
 
 ###### Art. 56* <a id="art-56"></a>
 
-<sup>1</sup> Ein Zeuge kann die Aussage verweigern, soweit er glaubhaft macht, dass die Beantwortung von Fragen ihn, seinen Ehegatten, die Person in eingetragener Partnerschaft, die Verwandten oder Verschwägerten in gerader Linie und im zweiten Grad der Seitenlinie, die Pflegeeltern oder das Pflegekind in Gefahr bringt, einen schweren Nachteil zu erleiden.
+<sup>1</sup> Ein Zeuge kann die Aussage verweigern, soweit er glaubhaft macht, dass die Beantwortung von Fragen ihn, seinen Ehegatten, die Person in eingetragener Partnerschaft, die Verwandten oder Verschwägerten in gerader Linie und im zweiten Grad der Seitenlinie, die Pflegeeltern oder das  Pflege kind in Gefahr bringt, einen schweren Nachteil zu erleiden.
 
-<sup>2</sup> Geistliche, Anwälte, Verteidiger, Urkundspersonen, nach Obligationenrecht zur Verschwiegenheit verpflichtete Revisoren, Ärzte, Zahnärzte, Apotheker, Hebammen, Psychologen, Psychotherapeuten, anerkannte Familien- und Eheberater sowie deren Hilfspersonen sind von der Pflicht zur Aussage über Berufsgeheimnisse befreit.
+<sup>2</sup> Geistliche, Anwälte, Verteidiger, Urkundspersonen, nach Obligationenrecht zur Verschwiegenheit verpflichtete Revisoren, Ärzte, Zahnärzte, Apotheker, Hebammen, Psychologen, Psycho therapeuten, anerkannte Familien- und Eheberater sowie deren Hilfspersonen sind von der Pflicht zur Aussage über Berufsgeheimnisse befreit.
 
 <sup>3</sup> Behördenmitglieder, öffentliche Angestellte und andere zur Amtsverschwiegenheit verpflichtete Personen dürfen nur aussagen, sofern es der Regierungsrat, die Verwaltungskommission der Gerichte oder die Vorsteherschaft der Gemeinde als ihre vorgesetzte Behörde nach den Grundsätzen von Artikel 24 und 25 bewilligt hat. Vorbehalten bleibt die Auskunftspflicht gegenüber einer Untersuchungskommission des Landrates.
 
-<sup>4</sup> Redaktoren, Reporter, Verantwortliche für ein Radio- oder Fernsehprogramm, Verleger, Drucker oder Techniker von periodisch erscheinenden Medien sowie deren Hilfspersonen können die Aussage über Inhalt und Herkunft von Informationen verweigern, ausgenommen, wenn ein Sachverhalt in einem Verfahren zum Schutze der inneren und äusseren Sicherheit des Landes abgeklärt werden muss.
+<sup>4</sup> Redaktoren, Reporter, Verantwortliche für ein Radio- oder Fernsehprogramm, Verleger, Drucker oder Techniker von perio - disch erscheinenden Medien sowie deren Hilfspersonen können die Aussage über Inhalt und Herkunft von Informationen verweigern, ausgenommen, wenn ein Sachverhalt in einem Verfahren zum Schutze der inneren und äusseren Sicherheit des Landes abgeklärt werden muss.
+
+#### III G/1
 
 ##### Verfahren
 
@@ -571,19 +569,15 @@ b. die mit einer Partei in gerader Linie oder in der Seitenlinie bis zum zweiten
 
 <sup>1</sup> Zu Beginn des Verfahrens muss der Einvernehmende: a. die Personalien des Zeugen feststellen; b. ihn zur Wahrheit ermahnen und auf die strafrechtlichen Folgen einer falschen Aussage (Art. 307–309 StGB) aufmerksam machen; c. ihn auf das Recht zur Verweigerung der Aussage hinweisen, und d. die Beziehungen des Zeugen zu den Parteien und zur Sache abklären, soweit dies für die Beweiswürdigung nötig ist.
 
-#### III G/1
-
 <sup>2</sup> Der Einvernehmende befragt darauf den Zeugen. Er kann Parteien und Zeugen, deren Aussagen sich widersprechen, einander gegenüberstellen oder von neuem einvernehmen.
 
 <sup>3</sup> Es wird ein Protokoll geführt, worin die Einleitung der Einvernahme (Abs. 1) sowie das Ergebnis der Befragung in Berichtsform oder nach Fragen und Antworten festgehalten werden.
 
 <sup>4</sup> Das Protokoll wird den Zeugen zum Lesen gegeben, und seine Richtigkeit muss von den beteiligten Personen mit ihrer Unterschrift bestätigt werden. Wenn der Zeuge die Unterschrift verweigert, wird dies im Protokoll vermerkt.
 
-#### VII. Augenschein
-
 ##### Duldung des Augenscheins
 
-###### Art. 58 <a id="art-58"></a>
+###### Art. 58 VII. Augenschein <a id="art-58"></a>
 
 <sup>1</sup> Parteien oder Dritte müssen an den Sachen, die sich in ihrem Gewahrsam befinden, einen Augenschein durch die entscheidende Behörde dulden.
 
@@ -599,6 +593,8 @@ b. die mit einer Partei in gerader Linie oder in der Seitenlinie bis zum zweiten
 
 <sup>3</sup> Die wesentlichen Beweisergebnisse des Augenscheins werden in einem Protokoll festgehalten; dafür können bildliche Darstellungen verwendet werden.
 
+#### III G/1
+
 #### VIII. Beizug von Sachverständigen
 
 ##### Ernennung
@@ -609,11 +605,9 @@ b. die mit einer Partei in gerader Linie oder in der Seitenlinie bis zum zweiten
 
 <sup>2</sup> Die Behörde gibt den Parteien Gelegenheit, allfällige Einwendungen gegen den Sachverständigen zu erheben.
 
-#### III G/1
-
 <sup>3</sup> Sie berücksichtigt bei der Ernennung des Sachverständigen die Ausstandsgründe nach Artikel 13 sinngemäss.
 
-<sup>4</sup> Sie macht den Sachverständigen auf die strafrechtlichen Folgen eines falschen Gutachtens (Art. 307–309 StGB) aufmerksam.
+<sup>4</sup> Sie macht den Sachverständigen auf die strafrechtlichen Folgen eines falschen Gutachtens (Art. 307–309 StGB) auf - merksam.
 
 ##### Gutachten
 
@@ -633,7 +627,7 @@ b. die mit einer Partei in gerader Linie oder in der Seitenlinie bis zum zweiten
 
 <sup>2</sup> Die Partei hat dem Sachverständigen sachdienliche Fragen zu beantworten, soweit sie nicht bei einer Parteieinvernahme die Aussage verweigern dürfte (Art. 48 Abs. 3).
 
-<sup>3</sup> Wenn besondere Gründe, wie namentlich der Schutz der untersuchten Partei, dies rechtfertigen, eröffnet die Behörde nur die Ergebnisse des Gutachtens, nötigenfalls in zweckdienlicher Umschreibung.
+<sup>3</sup> Wenn besondere Gründe, wie namentlich der Schutz der unter suchten Partei, dies rechtfertigen, eröffnet die Behörde nur die Ergebnisse des Gutachtens, nötigenfalls in zweckdien - licher Umschreibung.
 
 ##### Anhören der Parteien
 
@@ -643,11 +637,11 @@ b. die mit einer Partei in gerader Linie oder in der Seitenlinie bis zum zweiten
 
 <sup>2</sup> Die Behörde muss die Parteien vor Erlass einer Verfügung oder vor einem sonstigen Entscheid zum Sachverhalt und zur Rechtslage persönlich oder schriftlich anhören.
 
-<sup>3</sup> Sind in einer Sache mehrere Parteien mit unterschiedlichen Interessen beteiligt, so hört die Behörde jede Partei zu den Vorbringen der andern an. Eine Anhörung entfällt, wenn die Vorbringen einer Partei unerheblich erscheinen oder ausschliesslich zugunsten einer andern Partei lauten.
+#### III G/1
+
+<sup>3</sup> Sind in einer Sache mehrere Parteien mit unterschiedlichen Interessen beteiligt, so hört die Behörde jede Partei zu den Vorbringen der andern an. Eine Anhörung entfällt, wenn die Vorbringen einer Partei unerheblich erscheinen oder aus - schliesslich zugunsten einer andern Partei lauten.
 
 <sup>4</sup> Eine nichtamtliche Besprechung oder ein Telefongespräch genügt nicht, um das rechtliche Gehör der Parteien zu wahren.
-
-#### III G/1
 
 ##### Ausnahmen von der Pflicht zur Anhörung
 
@@ -671,13 +665,15 @@ b. die mit einer Partei in gerader Linie oder in der Seitenlinie bis zum zweiten
 
 ###### Art. 66 <a id="art-66"></a>
 
-<sup>1</sup> Die Parteien haben grundsätzlich Anspruch darauf, der Einvernahme anderer Parteien oder von Zeugen, einer mündlichen Beweisauskunft oder einem Augenschein beizuwohnen und Fragen zur Erläuterung oder zur Ergänzung zu stellen. Sie können Fragen an Sachverständige stellen, wenn es nach der Art der Begutachtung zweckmässig ist.
+<sup>1</sup> Die Parteien haben grundsätzlich Anspruch darauf, der Einvernahme anderer Parteien oder von Zeugen, einer mündlichen Beweisauskunft oder einem Augenschein beizuwohnen und Fra-
+
+#### III G/1
+
+gen zur Erläuterung oder zur Ergänzung zu stellen. Sie können Fragen an Sachverständige stellen, wenn es nach der Art der Begutachtung zweckmässig ist.
 
 <sup>2</sup> Die Behörde kann die Parteien ausnahmsweise von der Teilnahme an der Beweiserhebung ausschliessen, sofern es die Abklärung des Sachverhalts oder die Dringlichkeit des Entscheides erfordert.
 
 <sup>3</sup> Sie kann die Parteien auch ausschliessen, wenn wesentliche öffentliche oder schutzwürdige private Interessen eine Geheim-
-
-#### III G/1
 
 haltung erfordern; in diesem Fall sind die geheimgehaltenen Ergebnisse der Beweiserhebung aber für die Parteien nur nach Artikel 69 massgeblich.
 
@@ -699,51 +695,57 @@ haltung erfordern; in diesem Fall sind die geheimgehaltenen Ergebnisse der Bewei
 
 <sup>1</sup> Die Behörde darf die Einsicht in die Akten nur verweigern, wenn wesentliche öffentliche oder schutzwürdige private Inter-essen oder das Interesse an einer noch nicht abgeschlossenen amtlichen Untersuchung die Geheimhaltung erfordern.
 
-<sup>2</sup> Die Verweigerung darf sich nur auf die Aktenstücke erstrecken, für die Geheimhaltungsgründe bestehen.
+<sup>2</sup> Die Verweigerung darf sich nur auf die Aktenstücke erstre - cken, für die Geheimhaltungsgründe bestehen.
 
-<sup>3</sup> Die Einsicht in die eigenen Eingaben der Partei, in die von ihr eingereichten Urkunden und in die ihr eröffneten Entscheide darf nie verweigert werden, die Einsicht in Protokolle über die Aussage der Partei nur bis zum Abschluss der Untersuchungen.
+<sup>3</sup> Die Einsicht in die eigenen Eingaben der Partei, in die von ihr eingereichten Urkunden und in die ihr eröffneten Entscheide darf nie verweigert werden, die Einsicht in Protokolle über die Aus sage der Partei nur bis zum Abschluss der Untersuchungen.
 
 <sup>4</sup> Die Verweigerung der Akteneinsicht ist zu begründen und in den Akten zu vermerken.
 
-##### Massgeblichkeit von geheimgehaltenen Akten
+##### Massgeblichkeit von geheimgehalte-
 
 ###### Art. 69 <a id="art-69"></a>
 
-Wird einer Partei die Einsicht in ein Aktenstück verweigert, so darf die Behörde auf dieses zum Nachteil der Partei nur abstellen, wenn sie ihr von dem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis gegeben hat und die Partei ausserdem Gelegenheit hat, sich zu äussern und Gegenbeweismittel zu bezeichnen.
+Wird einer Partei die Einsicht in ein Aktenstück verweigert, so darf die Behörde auf dieses zum Nachteil der Partei nur abstellen, wenn sie ihr von dem für die Sache wesentlichen Inhalt
 
 #### III G/1
 
+mündlich oder schriftlich Kenntnis gegeben hat und die Partei ausserdem Gelegenheit hat, sich zu äussern und Gegen - beweismittel zu bezeichnen.
+
 ### Siebenter Abschnitt: Entscheid
 
-#### Prüfung der Voraussetzungen zum Eintreten
+#### I. Inhalt
 
-##### Art. 70 I. Inhalt <a id="art-70"></a>
+##### Prüfung der Voraussetzungen zum Eintreten
+
+###### Art. 70 <a id="art-70"></a>
 
 <sup>1</sup> Die Behörde prüft zuerst die Voraussetzungen zum Eintreten, insbesondere, ob: a. sie zuständig ist; b. die Parteien fähig sind, Partei zu sein und am Verfahren teilzunehmen; c. die Parteivertreter zur Vertretung befugt sind; d. die Parteien die Fristen und Formen zur Geltendmachung ihrer Ansprüche eingehalten haben, und ob gegebenenfalls e. die Parteien zur Einsprache oder Beschwerde befugt sind und ob diese zulässig sind.
 
 <sup>2</sup> Ist eine dieser Voraussetzungen nicht erfüllt, entscheidet die Behörde auf Nichteintreten.
 
-#### Sachentscheid
+##### Sachentscheid
 
-##### Art. 71 <a id="art-71"></a>
+###### Art. 71 <a id="art-71"></a>
 
 Sind alle Voraussetzungen zum Eintreten erfüllt, entscheidet die Behörde in der Sache selbst.
 
-#### Abschreibung
+##### Abschreibung
 
-##### Art. 72 <a id="art-72"></a>
+###### Art. 72 <a id="art-72"></a>
 
 Die Behörde schreibt das Verfahren mit Kosten- und Entschädigungsfolge ab, wenn der Entscheid gegenstandslos wird oder das rechtliche Interesse daran untergeht. Das ist namentlich der Fall, wenn: a. die Partei ihr Begehren zurückzieht oder davon Abstand nimmt; b. die Behörde den angefochtenen Entscheid widerruft, oder c. ein Vergleich abgeschlossen wird.
 
-#### Feststellungsentscheid
+##### Feststellungsentscheid
 
-##### Art. 73* <a id="art-73"></a>
+###### Art. 73* <a id="art-73"></a>
 
 <sup>1</sup> Die in der Sache zuständige Behörde kann über den Bestand, den Nichtbestand oder denUmfang öffentlich-rechtlicher Rechte oder Pflichten auf Antrag einer Partei oder von Amtes wegen einen Feststellungsentscheid treffen.
 
-<sup>2</sup> Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die im Rahmen ihrer Zuständigkeit und gestützt auf öffentliches Recht Handlungen vornimmt, welche Rechte und Pflichten begründen oder aufheben, eine Verfügung verlangen, wonach a. die Widerrechtlichkeit der Handlungen festzustellen, b. die widerrechtlichen Handlungen zu unterlassen bzw. einzustellen oder c. die Folgen widerrechtlicher Handlungen zu beseitigen seien.
+<sup>2</sup> Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die im Rahmen ihrer Zuständigkeit und gestützt auf öffentliches Recht Handlungen vornimmt, welche Rechte und Pflichten begründen oder aufheben, eine  Verfügung verlangen, wonach
 
 #### III G/1
+
+a. die Widerrechtlichkeit der Handlungen festzustellen, b. die widerrechtlichen Handlungen zu unterlassen bzw. einzustellen oder c. die Folgen widerrechtlicher Handlungen zu beseitigen seien.
 
 ##### Inhalt des Entscheides
 
@@ -759,7 +761,7 @@ Die Behörde schreibt das Verfahren mit Kosten- und Entschädigungsfolge ab, wen
 
 ###### Art. 75 <a id="art-75"></a>
 
-Die Behörde kann auf die Begründung und die Rechtsmittelbelehrung verzichten: a. wenn den Begehren der Parteien vollständig entsprochen wird und keine Partei eine Begründung verlangt, oder b. wenn die Parteien ausdrücklich auf eine Begründung und auf die Ergreifung eines Rechtsmittels verzichten.
+Die Behörde kann auf die Begründung und die Rechtsmittel - belehrung verzichten: a. wenn den Begehren der Parteien vollständig entsprochen wird und keine Partei eine Begründung verlangt, oder b. wenn die Parteien ausdrücklich auf eine Begründung und auf die Ergreifung eines Rechtsmittels verzichten.
 
 #### II. Eröffnung des Entscheides
 
@@ -769,9 +771,9 @@ Die Behörde kann auf die Begründung und die Rechtsmittelbelehrung verzichten: 
 
 <sup>1</sup> Die Behörde eröffnet den Parteien den Entscheid schriftlich; notfalls macht sie ihn nach Artikel 31 öffentlich bekannt.
 
-<sup>2</sup> Sie kann anwesenden Parteien verfahrensleitende und andere Zwischenentscheide mündlich eröffnen; sie muss diese aber schriftlich bestätigen, wenn eine Partei dies unverzüglich verlangt.
-
 #### III G/1
+
+<sup>2</sup> Sie kann anwesenden Parteien verfahrensleitende und andere Zwischenentscheide mündlich eröffnen; sie muss diese aber schriftlich bestätigen, wenn eine Partei dies unverzüglich verlangt.
 
 <sup>3</sup> Die Parteien sind in diesem Fall darauf aufmerksam zu machen, dass die Rechtsmittelfrist erst von der schriftlichen Bestätigung an zu laufen beginnt.
 
@@ -797,23 +799,23 @@ Die Behörde kann auf die Begründung und die Rechtsmittelbelehrung verzichten: 
 
 ##### Art. 79 <a id="art-79"></a>
 
-<sup>1</sup> Die entscheidende oder die ihr vorgesetzte Behörde kann einen nicht mehr anfechtbaren Entscheid von Amtes wegen oder auf einen Wiedererwägungsantrag (Art. 83) hin ändern oder aufheben, sofern: a. wichtige öffentliche Interessen es erfordern, oder b. die rechtlichen oder tatsächlichen Voraussetzungen, welche die Grundlage des Entscheides gebildet haben, nicht mehr erfüllt sind oder sich nachträglich erheblich gewandelt haben.
+<sup>1</sup> Die entscheidende oder die ihr vorgesetzte Behörde kann einen nicht mehr anfechtbaren Entscheid von Amtes wegen oder auf einen Wiedererwägungsantrag (Art. 83) hin ändern oder aufheben, sofern: a. wichtige öffentliche Interessen es erfordern, oder b. die rechtlichen oder tatsächlichen Voraussetzungen, welche die Grundlage des Entscheides gebildet haben, nicht mehr er füllt sind oder sich nachträglich erheblich gewandelt haben.
 
 <sup>2</sup> In jedem Fall ist zu prüfen, ob nicht Treu und Glauben, die Rechtssicherheit oder andere allgemeine Rechtsgrundsätze die Änderung oder Aufhebung verbieten oder nur eingeschränkt gestatten. Die Änderung oder Aufhebung ist unmöglich, wenn der Entscheid gemäss ausdrücklicher Vorschrift oder nach der Natur der Sache nicht zurückgenommen werden kann.
 
 <sup>3</sup> Vorbehalten bleibt die Revision (Art. 117ff.).
 
-#### Entschädigung
-
-##### Art. 80 <a id="art-80"></a>
-
-<sup>1</sup> Erleidet eine Partei, die im Vertrauen auf einen Entscheid gutgläubig Aufwendungen oder Vorkehren getroffen hat, durch die Nichtigkeit oder durch eine Änderung oder Aufhebung einen
-
 #### III G/1
+
+##### Entschädigung
+
+###### Art. 80 <a id="art-80"></a>
+
+<sup>1</sup> Erleidet eine Partei, die im Vertrauen auf einen Entscheid  gut - gläubig Aufwendungen oder Vorkehren getroffen hat, durch die Nichtigkeit oder durch eine Änderung oder Aufhebung einen
 
 Schaden, so hat sie Anspruch auf eine angemessene Entschädigung, ausser sie habe die Änderung oder die Aufhebung verschuldet. Kein Entschädigungsanspruch besteht für entgangenen Gewinn.
 
-<sup>2</sup> Der Anspruch auf Entschädigung richtet sich gegen das Gemeinwesen, dessen Behörde die Entscheidung getroffen hat; er ist mit öffentlich-rechtlicher Klage beim Verwaltungsgericht geltend zu machen (Art. 109ff.).
+<sup>2</sup> Der Anspruch auf Entschädigung richtet sich gegen das Gemeinwesen, dessen Behörde die Entscheidung getroffen hat; er ist mit öffentlich-rechtlicher Klage beim Verwaltungs - gericht geltend zu machen (Art. 109ff.).
 
 ### Neunter Abschnitt: Überprüfung durch die entscheidende Behörde
 
@@ -843,13 +845,11 @@ Schaden, so hat sie Anspruch auf eine angemessene Entschädigung, ausser sie hab
 
 <sup>1</sup> Eine Partei kann jederzeit die Behörde um Wiedererwägung des erlassenen Entscheides ersuchen.
 
-<sup>2</sup> Verpflichtet zur Wiedererwägung ihres Entscheides ist die Behörde nur, wenn die Partei Gründe nach Artikel 79 Absatz 1 geltend macht.
-
 #### III G/1
 
-### Zehnter Abschnitt: Anzeige an die Aufsichtsbehörde
+<sup>2</sup> Verpflichtet zur Wiedererwägung ihres Entscheides ist die Behörde nur, wenn die Partei Gründe nach Artikel 79 Absatz 1 geltend macht.
 
-#### Art. 84 <a id="art-84"></a>
+##### Art. 84 Zehnter Abschnitt: Anzeige an die Aufsichtsbehörde <a id="art-84"></a>
 
 <sup>1</sup> Jedermann kann Tatsachen, die im öffentlichen Interesse ein Einschreiten gegen eine Behörde von Amtes wegen erfordern, der Aufsichtsbehörde anzeigen.
 
@@ -863,19 +863,21 @@ Schaden, so hat sie Anspruch auf eine angemessene Entschädigung, ausser sie hab
 
 ##### Art. 85 <a id="art-85"></a>
 
-<sup>1</sup> Die folgenden Bestimmungen sind auf die Verwaltungsbeschwerde und die Verwaltungsgerichtsbeschwerde anwendbar.
+<sup>1</sup> Die folgenden Bestimmungen sind auf die Verwaltungs - beschwerde und die Verwaltungsgerichtsbeschwerde anwendbar.
 
 <sup>2</sup> Für die Beschwerden in staatsrechtlichen Streitigkeiten, für die Revision und für die öffentlich-rechtliche Klage gelten diese Bestimmungen sinngemäss.
 
-#### Anfechtung von End- und Zwischenentscheiden
+#### Anfechtung von End- und Zwischen - entscheiden
 
 ##### Art. 86 <a id="art-86"></a>
 
-<sup>1</sup> Mit einer Verwaltungsbeschwerde oder einer Verwaltungsgerichtsbeschwerde können grundsätzlich nur Endentscheide angefochten werden.
+<sup>1</sup> Mit einer Verwaltungsbeschwerde oder einer Verwaltungs - gerichtsbeschwerde können grundsätzlich nur Endentscheide angefochten werden.
 
-<sup>2</sup> Verfahrensleitende und andere Zwischenentscheide sind selbstständig nur anfechtbar, wenn sie einen nicht wieder gutzumachenden Nachteil bewirken können. Unter dieser Voraussetzung anfechtbar sind namentlich Zwischenentscheide über: a. die Ablehnung einer Beiladung (Art. 16); b. eine vorsorgliche Massnahme (Art. 22); c. das Aussetzen von Verfahren (Art. 23); d. die Pflicht zur Herausgabe von Urkunden und die Aussagepflicht bei Partei- und Zeugeneinvernahmen (vgl. Art. 43, 47, 48, 53ff.); e. die Ablehnung von Beweisangeboten der Parteien (Art. 65) und ihrer Teilnahme an der Beweiserhebung (Art. 66) sowie die Verweigerung der Akteneinsicht (Art. 68), oder f. den Entzug der aufschiebenden Wirkung (Art. 93).
+<sup>2</sup> Verfahrensleitende und andere Zwischenentscheide sind selbst ständig nur anfechtbar, wenn sie einen nicht wieder gutzumachenden Nachteil bewirken können. Unter dieser Voraussetzung anfechtbar sind namentlich Zwischenentscheide über: a. die Ablehnung einer Beiladung (Art. 16); b. eine vorsorgliche Massnahme (Art. 22); c. das Aussetzen von Verfahren (Art. 23); d. die Pflicht zur Herausgabe von Urkunden und die Aussagepflicht bei Partei- und Zeugeneinvernahmen (vgl. Art. 43, 47, 48, 53ff.);
 
 #### III G/1
+
+e. die Ablehnung von Beweisangeboten der Parteien (Art. 65) und ihrer Teilnahme an der Beweiserhebung (Art. 66) sowie die Verweigerung der Akteneinsicht (Art. 68), oder f. den Entzug der aufschiebenden Wirkung (Art. 93).
 
 <sup>3</sup> Anfechtbar sind in jedem Falle Zwischenentscheide über: a. die Zuständigkeit (Art. 1ff.); b. den Ausstand (Art. 13 und 14), und c. die Verweigerung der unentgeltlichen Rechtspflege (Art.139).
 
@@ -889,13 +891,13 @@ Eine Partei kann auch gegen eine Behörde, die einen Entscheid unrechtmässig ve
 
 ###### Art. 88* <a id="art-88"></a>
 
-Zur Beschwerde sind berechtigt: a. wer ein eigenes schutzwürdiges Interesse an der Aenderung oder Aufhebung des angefochtenen Entscheides hat; b. eine Gemeinde, andere Körperschaft oder Anstalt des öffentlichen Rechts zur Wahrung der von ihr vertretenen öffentlichen Interessen; c. der Regierungsrat oder das zuständige Departement gegen Entscheide von Rekurskommissionen oder selbstständigen kantonalen Anstalten, und d. andere Personen, Organisationen oder Behörden, sofern sie durch Gesetz hiezu ermächtigt sind.
+Zur Beschwerde sind berechtigt: a. wer ein eigenes schutzwürdiges Interesse an der Aenderung oder Aufhebung des angefochtenen Entscheides hat; b. eine Gemeinde, andere Körperschaft oder Anstalt des öffent lichen Rechts zur Wahrung der von ihr vertretenen öffent li chen Interessen; c. der Regierungsrat oder das zuständige Departement gegen Entscheide von Rekurskommissionen oder selbstständigen kantonalen Anstalten, und d. andere Personen, Organisationen oder Behörden, sofern sie durch Gesetz hiezu ermächtigt sind.
 
 ##### Beschwerdefrist
 
 ###### Art. 89* <a id="art-89"></a>
 
-<sup>1</sup> Die Beschwerde ist binnen 30 Tagen, gegen einen Zwischenentscheid binnen zehn Tagen, seit Eröffnung des Entscheides einzureichen.
+<sup>1</sup> Die Beschwerde ist binnen 30 Tagen, gegen einen Zwischen - entscheid binnen zehn Tagen, seit Eröffnung des Entscheides einzureichen.
 
 <sup>2</sup> Bei besonderer Dringlichkeit kann die Behörde die Frist bis auf zwei Tage verkürzen.
 
@@ -905,9 +907,11 @@ Zur Beschwerde sind berechtigt: a. wer ein eigenes schutzwürdiges Interesse an 
 
 ###### Art. 90* <a id="art-90"></a>
 
-<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten oder durch die Behörden angesetzten Fristen still: a. vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern; b. vom 15. Juli bis und mit 15. August; c. vom 18. Dezember bis und mit 2. Januar.
+<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhän gigen Rekurskommissionen ste - hen die durch Gesetz bestimmten oder durch die Behörden angesetzten Fristen still:
 
 #### III G/1
+
+a. vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern; b. vom 15. Juli bis und mit 15. August; c. vom 18. Dezember bis und mit 2. Januar.
 
 <sup>2</sup> In diese Zeit dürfen keine Termine angesetzt werden.
 
@@ -929,7 +933,7 @@ Zur Beschwerde sind berechtigt: a. wer ein eigenes schutzwürdiges Interesse an 
 
 <sup>1</sup> Der Beschwerdeführer kann innert der Beschwerdefrist und innert einer allfälligen Nachfrist neue Tatsachen, Beweisanträge und rechtliche Begründungen vorbringen.
 
-<sup>2</sup> Neue Rechtsbegehren sind nur in der Verwaltungsbeschwerde, nicht in der Verwaltungsgerichtsbeschwerde zulässig. Vorbehalten bleiben Änderungen des Begehrens, die durch den Entscheid der Vorinstanz bedingt sind, und Begehren zum Verfahren.
+<sup>2</sup> Neue Rechtsbegehren sind nur in der Verwaltungsbeschwerde, nicht in der Verwaltungsgerichtsbeschwerde zulässig. Vorbehalten bleiben Änderungen des Begehrens, die durch den Entscheid der Vorinstanz bedingt sind, und Begehren zum Ver - fahren.
 
 ##### Aufschiebende Wirkung
 
@@ -945,13 +949,13 @@ Zur Beschwerde sind berechtigt: a. wer ein eigenes schutzwürdiges Interesse an 
 
 <sup>4</sup> Die Beschwerdeinstanz kann von Amtes wegen oder auf Antrag hin die aufschiebende Wirkung wiederherstellen oder sie ihrerseits auch aufheben.
 
-##### Übergang der Verfahrensleitung
+##### Übergang der Verfahrens - leitung
 
 ###### Art. 94 <a id="art-94"></a>
 
-<sup>1</sup> Mit der Einreichung der Beschwerde wird die Beschwerdeinstanz für die Behandlung der Angelegenheit, die Gegenstand des angefochtenen Entscheides bildet, zuständig.
+<sup>1</sup> Mit der Einreichung der Beschwerde wird die Beschwerde - instanz für die Behandlung der Angelegenheit, die Gegenstand des angefochtenen Entscheides bildet, zuständig.
 
-<sup>2</sup> Die Vorinstanz kann den Entscheid aber bis zu ihrer Vernehmlassung zur Beschwerde (Art. 96) in Wiedererwägung ziehen, widerrufen oder abändern. Sie eröffnet den neuen Entscheid unverzüglich den Parteien und bringt ihn der Beschwerdeinstanz zur Kenntnis.
+<sup>2</sup> Die Vorinstanz kann den Entscheid aber bis zu ihrer Vernehmlassung zur Beschwerde (Art. 96) in Wiedererwägung ziehen, widerrufen oder abändern. Sie eröffnet den neuen Entscheid unverzüglich den Parteien und bringt ihn der Beschwerde - instanz zur Kenntnis.
 
 <sup>3</sup> Die Beschwerdeinstanz behandelt in diesem Fall das Rechtsmittel noch so weit, als es durch den neuen Entscheid nicht gegenstandslos geworden ist.
 
@@ -965,13 +969,13 @@ Zur Beschwerde sind berechtigt: a. wer ein eigenes schutzwürdiges Interesse an 
 
 <sup>3</sup> Eine Beiladung muss auch erfolgen, wenn der Regierungsrat oder das zuständige Departement den Entscheid einer Rekurskommission oder einer selbstständigen kantonalen Anstalt anficht.
 
-##### Schriftenwechsel; mündliche Verhandlung
+##### Schriften - wechsel; mündliche Verhandlung
 
 ###### Art. 96 <a id="art-96"></a>
 
 <sup>1</sup> Die Beschwerdeinstanz bringt die Beschwerde, die sich nicht offensichtlich als unzulässig oder unbegründet erweist, den anderen Parteien und der Vorinstanz zur Kenntnis und setzt ihnen eine Frist zur Beschwerdeantwort.
 
-<sup>2</sup> Ein Doppel der Beschwerdeantwort muss dem Beschwerdeführer zugestellt werden. Die Vorinstanz reicht mit ihrer Stellungnahme die Akten ein.
+<sup>2</sup> Ein Doppel der Beschwerdeantwort muss dem Beschwerdeführer zugestellt werden. Die Vorinstanz reicht mit ihrer Stellung nahme die Akten ein.
 
 #### III G/1
 
@@ -995,7 +999,7 @@ Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die tatsä
 
 <sup>1</sup> Die Beschwerdeinstanz prüft den Sachverhalt frei.
 
-<sup>2</sup> Wenn neue Beweisergebnisse vorliegen, die erheblich erscheinen, erhalten die Parteien und die Vorinstanz Gelegenheit zur Stellungnahme.
+<sup>2</sup> Wenn neue Beweisergebnisse vorliegen, die erheblich erschei - nen, erhalten die Parteien und die Vorinstanz Gelegenheit zur Stellungnahme.
 
 ##### Prüfung und Massgeblichkeit der Parteibegehren
 
@@ -1003,11 +1007,11 @@ Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die tatsä
 
 <sup>1</sup> Die Beschwerdeinstanz ist bei ihrem Entscheid grundsätzlich nicht an die Anträge der Parteien gebunden.
 
-<sup>2</sup> Eine Verwaltungsbehörde oder eine Rekurskommission kann als Beschwerdeinstanz den angefochtenen Entscheid zugunsten einer Partei ändern. Sie kann dies aber auch zu deren Ungunsten, wenn der Entscheid rechtswidrig war oder auf einer ungenauen oder unvollständigen Feststellung des Sachverhaltes beruhte; wegen Unangemessenheit darf der Entscheid nicht zuungunsten einer Partei geändert werden, ausser, er müsse zugunsten einer Gegenpartei geändert werden.
+<sup>2</sup> Eine Verwaltungsbehörde oder eine Rekurskommission kann als Beschwerdeinstanz den angefochtenen Entscheid zuguns - ten einer Partei ändern. Sie kann dies aber auch zu deren Ungunsten, wenn der Entscheid rechtswidrig war oder auf einer ungenauen oder unvollständigen Feststellung des Sachverhaltes beruhte; wegen Unangemessenheit darf der Entscheid nicht zuungunsten einer Partei geändert werden, ausser, er müsse zugunsten einer Gegenpartei geändert werden.
 
-<sup>3</sup> Das Verwaltungsgericht darf bei seinem Entscheid weder zugunsten noch zuungunsten einer Partei über die gestellten Parteianträge hinausgehen, ausser: a. in sozialversicherungsrechtlichen Streitigkeiten; b. in Abgabestreitigkeiten, und c. in Streitigkeiten über die Auflösung eines öffentlichen Dienstverhältnisses, wo das Gericht auch zu Lasten des Gemeinwesens eine beantragte Entschädigung erhöhen kann.
+<sup>3</sup> Das Verwaltungsgericht darf bei seinem Entscheid weder zugunsten noch zuungunsten einer Partei über die gestellten Parteianträge hinausgehen, ausser: a. in sozialversicherungsrechtlichen Streitigkeiten; b. in Abgabestreitigkeiten, und c. in Streitigkeiten über die Auflösung eines öffentlichen Dienst - verhältnisses, wo das Gericht auch zu Lasten des  Gemein - wesens eine beantragte Entschädigung erhöhen kann.
 
-<sup>4</sup> Beabsichtigt eine Beschwerdeinstanz, den angefochtenen Entscheid zuungunsten einer Partei zu ändern, so muss sie ihr Gelegenheit zur Stellungnahme geben.
+<sup>4</sup> Beabsichtigt eine Beschwerdeinstanz, den angefochtenen Ent scheid zuungunsten einer Partei zu ändern, so muss sie ihr Gelegenheit zur Stellungnahme geben.
 
 #### III G/1
 
@@ -1027,19 +1031,19 @@ Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die tatsä
 
 ##### Art. 102* <a id="art-102"></a>
 
-<sup>1</sup> Ein Entscheid einer unteren Verwaltungsbehörde kann grundsätzlich mit der Verwaltungsbeschwerde bei einer oberen Verwaltungsbehörde (vgl. Art. 103) angefochten werden.
+<sup>1</sup> Ein Entscheid einer unteren Verwaltungsbehörde kann grund - sätzlich mit der Verwaltungsbeschwerde bei einer oberen Verwaltungsbehörde (vgl. Art. 103) angefochten werden.
 
 <sup>2</sup> Die Beschwerde ist unzulässig, sofern: a. der Weiterzug durch besondere gesetzliche Vorschrift ausgeschlossen ist; b. gegen den Entscheid zuerst eine Einsprache zulässig ist (Art. 81), oder c. der Entscheid nach besonderer Vorschrift in Gesetz oder landrätlicher Verordnung bei einer unabhängigen Rekurskommission, beim Verwaltungsgericht oder unmittelbar mit einem ordentlichen Rechtsmittel bei einer Bundesbehörde angefochten werden kann.
 
-#### Beschwerdeinstanzen
+#### Beschwerde - instanzen
 
 ##### Art. 103* <a id="art-103"></a>
 
 <sup>1</sup> Gegen Entscheide von Behörden, die einer Gemeindevorsteherschaft unterstellt sind, ist die Verwaltungsbeschwerde an die Vorsteherschaft zu richten.
 
-<sup>2</sup> Gegen Entscheide der Vorsteherschaften der Gemeinden und der weiteren öffentlich-rechtlichen Körperschaften und gegen Entscheide der Organe der selbstständigen öffentlich-rechtlichen Anstalten ist die Verwaltungsbeschwerde an das zuständige Departement zu richten.
+<sup>2</sup> Gegen Entscheide der Vorsteherschaften der Gemeinden und der weiteren öffentlich-rechtlichen Körperschaften und gegen Entscheide der Organe der selbstständigen öffentlich-recht - lichen Anstalten ist die Verwaltungsbeschwerde an das zuständige Departement zu richten.
 
-<sup>3</sup> Gegen erstinstanzliche Entscheide der Departemente ist die Beschwerde an den Regierungsrat zu richten, gegen erstinstanzliche Entscheide der übrigen unter der Leitung des Regierungsrates stehenden kantonalen Behörden an das zuständige Departement.
+<sup>3</sup> Gegen erstinstanzliche Entscheide der Departemente ist die Beschwerde an den Regierungsrat zu richten, gegen erst - instanzliche Entscheide der übrigen unter der Leitung des Regierungs rates stehenden kantonalen Behörden an das zuständige Departement.
 
 <sup>4</sup> Vorbehalten bleiben Spezialvorschriften in Gesetz oder landrätlicher Verordnung, die einen abweichenden Instanzenzug vorsehen.
 
@@ -1049,9 +1053,9 @@ Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die tatsä
 
 ###### Art. 104 <a id="art-104"></a>
 
-<sup>1</sup> Mit der Verwaltungsbeschwerde kann der Beschwerdebefugte folgende Mängel des angefochtenen Entscheides oder des strittigen Verfahrens rügen: a. die unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes; b. die unrichtige Rechtsanwendung, und c. die Unangemessenheit.
+<sup>1</sup> Mit der Verwaltungsbeschwerde kann der Beschwerdebefugte folgende Mängel des angefochtenen Entscheides oder des strit tigen Verfahrens rügen: a. die unrichtige oder unvollständige Feststellung des rechts - erheblichen Sachverhaltes; b. die unrichtige Rechtsanwendung, und c. die Unangemessenheit.
 
-<sup>2</sup> In Bereichen, in denen die Gemeinden, die weiteren öffentlichrechtlichenKörperschaften und die öffentlich-rechtlichen Anstalten autonom sind, kann vor der kantonalen Beschwerdeinstanz nur die unrichtige und unvollständige Feststellung des rechtserheblichen Sachverhaltes und die unrichtige Rechtsanwendung gerügt werden. Vorbehalten bleiben aber besondere gesetzliche Vorschriften.
+<sup>2</sup> In Bereichen, in denen die Gemeinden, die weiteren öffentlichrechtlichenKörperschaften und die öffentlich-rechtlichen Anstal - ten autonom sind, kann vor der kantonalen Beschwerdeinstanz nur die unrichtige und unvollständige Feststellung des rechts - erheblichen Sachverhaltes und die unrichtige Rechtsanwendung gerügt werden. Vorbehalten bleiben aber besondere gesetz liche Vorschriften.
 
 ### Dritter Abschnitt: Verwaltungsgerichtsbeschwerde
 
@@ -1059,7 +1063,7 @@ Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die tatsä
 
 ##### Art. 105* <a id="art-105"></a>
 
-<sup>1</sup> Mit der Verwaltungsgerichtsbeschwerde können beim Verwaltungsgericht, unter Vorbehalt von Artikel 106, angefochten werden: a. erstinstanzliche Entscheide und Beschwerdeentscheide des Regierungsrates; b. Beschwerdeentscheide der Departemente; c. erstinstanzliche Entscheide und Beschwerdeentscheide von Gemeinden, weiteren öffentlich-rechtlichen Körperschaften und von öffentlich-rechtlichen Anstalten, wenn Spezialvorschriften in Gesetz oder landrätlicher Verordnung unmittelbar die Verwaltungsgerichtsbeschwerde vorsehen; d. erstinstanzliche Entscheide und Einspracheentscheide von kantonalen Behörden, wenn Spezialvorschriften in Gesetz oder landrätlicher Verordnung unmittelbar die Verwaltungsgerichtsbeschwerde vorsehen; e. Beschwerdeentscheide unabhängiger Rekurskommissionen, soweit diese nicht gemäss besonderer gesetzlicher Vorschrift als letzte kantonale Instanz entscheiden.
+<sup>1</sup> Mit der Verwaltungsgerichtsbeschwerde können beim Verwaltungsgericht, unter Vorbehalt von Artikel 106, angefochten werden: a. erstinstanzliche Entscheide und Beschwerdeentscheide des Regierungsrates; b. Be schwerde entscheide der Departemente; c. erstinstanzliche Entscheide und Beschwerdeentscheide von Gemeinden, weiteren öffentlich-rechtlichen Körperschaften und von öffentlich-rechtlichen Anstalten, wenn Spezialvorschriften in Gesetz oder landrätlicher Verordnung unmittelbar die Verwaltungsgerichtsbeschwerde vorsehen; d. erstinstanzliche Entscheide und Einspracheentscheide von kantonalen Behörden, wenn Spezialvorschriften in Gesetz oder landrätlicher Verordnung unmittelbar die Verwaltungsgerichtsbeschwerde vorsehen; e. Beschwerdeentscheide unabhängiger Rekurskommissionen, soweit diese nicht gemäss besonderer gesetzlicher Vorschrift als letzte kantonale Instanz entscheiden.
 
 <sup>2</sup> Mit Zustimmung des Beschwerdeführers kann eine Vorinstanz des Verwaltungsgerichts eine Verwaltungsstreitsache unter Verzicht auf einen Entscheid zur direkten Beurteilung an das Verwaltungsgericht überweisen; die Vorinstanz kann zur Beschwerde Stellung nehmen und Anträge einreichen.
 
@@ -1067,19 +1071,19 @@ Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die tatsä
 
 #### III G/1
 
-scheid direkt an das Verwaltungsgericht weiterziehen. Der Beschwerdeführer muss von der angewiesenen Behörde in der Rechtsmittelbelehrung darauf aufmerksam gemacht werden. Das Verwaltungsgericht überprüft die Rüge der Unangemessenheit, wenn die verwaltungsinterne Beschwerdeinstanz sie hätte überprüfen können.
+scheid direkt an das Ver wal tungs gericht weiterziehen. Der Beschwerdeführer muss von der ange wiesenen Behörde in der Rechtsmittelbelehrung darauf aufmerk sam gemacht werden. Das Verwaltungsgericht über prüft die Rüge der Unangemessenheit, wenn die verwaltungsinterne Beschwerdeinstanz sie hätte überprüfen können.
 
 ##### Unzulässigkeit
 
 ###### Art. 106* <a id="art-106"></a>
 
-Die Verwaltungsgerichtsbeschwerde ist unzulässig, wenn sie durch besondere Vorschrift ausgeschlossen ist oder die Bundesgesetzgebung ein unmittelbares Beschwerderecht an eine Bundesbehörde oder an das Bundesverwaltungsgericht vorsieht.
+Die Verwaltungsgerichtsbeschwerde ist unzulässig, wenn sie durch besondere Vorschrift ausgeschlossen ist oder die Bundesgesetzgebung ein unmittelbares Beschwerderecht an eine Bundesbehörde oder an das Bundes verwaltungsgericht vorsieht.
 
 ##### Beschwerdegründe
 
 ###### Art. 107* <a id="art-107"></a>
 
-<sup>1</sup> Mit der Verwaltungsgerichtsbeschwerde können Mängel des angefochtenen Entscheides oder des Verfahrens geltend gemacht werden: a. die unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes, und b. die unrichtige Rechtsanwendung einschliesslich eines Missbrauchs des Ermessens.
+<sup>1</sup> Mit der Verwaltungsgerichtsbeschwerde können Mängel des angefochtenen Entscheides oder des Verfahrens geltend gemacht werden: a. die unrichtige oder unvollständige Feststellung des rechts - erheblichen Sachverhaltes, und b. die unrichtige Rechtsanwendung einschliesslich eines Miss - brauchs des Ermessens.
 
 <sup>2</sup> Die Unangemessenheit des Entscheides kann ausnahmsweise geltend gemacht werden: a. in Streitigkeiten über die Veranlagung oder Rückerstattung einer öffentlich-rechtlichen Abgabe oder über die Leistung einer öffentlich-rechtlichen Entschädigung; b. bei disziplinarischen Massnahmen über die Entlassung oder Einstellung im Amt während der Amtsdauer, die Versetzung ins Provisorium oder die Kürzung der Besoldung; c. in Streitigkeiten über die Pension oder eine andere Vorsorge von Behördenmitgliedern oder öffentlichen Bediensteten; d. in sozialversicherungsrechtlichen Streitigkeiten; e. in anderen, bei einer Bundesinstanz anfechtbaren Streitigkeiten, wenn dieser eine unbeschränkte Prüfungsbefugnis zusteht, oder f. wenn es besondere Vorschriften in einem Gesetz oder, im Zusammenhang mit Abweichungen von der Regelung dieses Gesetzes über die Beschwerdeinstanzen, besondere Vorschriften in einer landrätlichen Verordnung vorsehen.
 
@@ -1097,13 +1101,13 @@ Der Präsident des Verwaltungsgerichts erledigt als Einzelrichter Beschwerden: a
 
 ##### Art. 109* <a id="art-109"></a>
 
-Das Verwaltungsgericht beurteilt auf Klage als einzige Instanz insbesondere öffentlich-rechtliche Streitigkeiten: a. zwischen Kantons- und Gemeindebehörden oder zwischen einer von diesen und einer anderen selbstständigen öffentlich-rechtlichen Behörde; b. aus öffentlich-rechtlichen Verträgen; c. . . . . . .** d. über die Zuständigkeit von Gemeindebehörden und kantonalen Verwaltungsbehörden nach Artikel 12 Absatz 2 Buchstabe b, und e. soweit das Sozialversicherungsrecht eine Klage an eine kantonale Gerichtsinstanz vorsieht.
+Das Verwaltungsgericht beurteilt auf Klage als einzige Instanz insbesondere öffentlich-rechtliche Streitigkeiten: a. zwischen Kantons- und Gemeindebehörden oder zwischen einer von diesen und einer anderen selbstständigen öffentlich -rechtlichen Behörde; b. aus öffentlich-rechtlichen Verträgen; c. . . . . . .** d. über die Zuständigkeit von Gemeindebehörden und kantona len Verwaltungsbehörden nach Artikel 12 Absatz 2 Buchstabe b, und e. soweit das Sozialversicherungsrecht eine Klage an eine kantonale Gerichtsinstanz vorsieht.
 
 #### Unzulässigkeit
 
 ##### Art. 110 <a id="art-110"></a>
 
-Die Klage ist unzulässig: a. wenn die zuständige Behörde einen Entscheid trifft, der der Verwaltungs- oder der Verwaltungsgerichtsbeschwerde unterliegt, oder b. wenn sonst eine Beschwerde nach diesem Gesetz erhoben werden kann.
+Die Klage ist unzulässig: a. wenn die zuständige Behörde einen Entscheid trifft, der der Verwaltungs- oder der Verwaltungsgerichtsbeschwerde unter liegt, oder b. wenn sonst eine Beschwerde nach diesem Gesetz erhoben werden kann.
 
 #### Klagebefugnis
 
@@ -1111,7 +1115,7 @@ Die Klage ist unzulässig: a. wenn die zuständige Behörde einen Entscheid trif
 
 <sup>1</sup> Zur Klage ist befugt, wer einen Rechtsanspruch im eigenen Namen geltend machen kann.
 
-<sup>2</sup> Zu einer Widerklage ist zudem befugt, wer einen Rechtsanspruch geltend macht, der mit einem eingeklagten Anspruch rechtlich zusammenhängt oder sich verrechnen lässt.
+<sup>2</sup> Zu einer Widerklage ist zudem befugt, wer einen Rechts - anspruch geltend macht, der mit einem eingeklagten Anspruch rechtlich zusammenhängt oder sich verrechnen lässt.
 
 #### III G/1
 
@@ -1121,7 +1125,7 @@ Die Klage ist unzulässig: a. wenn die zuständige Behörde einen Entscheid trif
 
 <sup>1</sup> Das Verwaltungsgericht würdigt die Vorbringen der Parteien in tatsächlicher und rechtlicher Hinsicht nach eigenem, pflichtgemässem Ermessen.
 
-<sup>2</sup> Es darf über die zur Sache gestellten Anträge der Parteien weder zugunsten noch zuungunsten einer Partei hinausgehen. Das gilt nicht in sozialversicherungsrechtlichen Streitigkeiten, doch ist der betroffenen Partei vorgängig Gelegenheit zur Klageänderung zu geben.
+<sup>2</sup> Es darf über die zur Sache gestellten Anträge der Parteien weder zugunsten noch zuungunsten einer Partei hinausgehen. Das gilt nicht in sozialversicherungsrechtlichen Streitigkeiten, doch ist der betroffenen Partei vorgängig Gelegenheit zur Klage änderung zu geben.
 
 ### Fünfter Abschnitt: Besondere staatsrechtliche Streitigkeiten
 
@@ -1129,11 +1133,11 @@ Die Klage ist unzulässig: a. wenn die zuständige Behörde einen Entscheid trif
 
 ##### Art. 113 <a id="art-113"></a>
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt Beschwerden von Gemeinden, weiteren öffentlich-rechtlichen Körperschaften und öffentlich-rechtlichen Anstalten, die geltend machen, ihre Autonomie sei verletzt durch: a. Aufsichtsmassnahmen und andere Entscheide des Regierungsrates; b. nicht mehr mit Verwaltungsbeschwerde anfechtbare Entscheide einer anderen kantonalen Verwaltungsbehörde, oder c. Entscheide einer unabhängigen Rekurskommission.
+<sup>1</sup> Das Verwaltungsgericht beurteilt Beschwerden von Gemeinden, weiteren öffentlich-rechtlichen Körperschaften und öffent - lich - rechtlichen Anstalten, die geltend machen, ihre Autonomie sei verletzt durch: a. Aufsichtsmassnahmen und andere Entscheide des Regierungsrates; b. nicht mehr mit Verwaltungsbeschwerde anfechtbare Entscheide einer anderen kantonalen Verwaltungsbehörde, oder c. Entscheide einer unabhängigen Rekurskommission.
 
-<sup>2</sup> Mit dem gleichen Beschwerdegrund können auch Kirchgemeinden im Rahmen von Artikel 5 gegen Entscheide der anerkannten Landeskirchen Beschwerde erheben.
+<sup>2</sup> Mit dem gleichen Beschwerdegrund können auch Kirch - gemein den im Rahmen von Artikel 5 gegen Entscheide der anerkannten Landeskirchen Beschwerde erheben.
 
-<sup>3</sup> Das Verwaltungsgericht beurteilt die Verletzung der Auto-nomie entsprechend dem Rahmen, in dem Verfassung und Gesetzgebung die Autonomie festlegen.
+<sup>3</sup> Das Verwaltungsgericht beurteilt die Verletzung der Auto - nomie entsprechend dem Rahmen, in dem Verfassung und Gesetzgebung die Autonomie festlegen.
 
 #### II. Schutz der politischen Rechte der Bürger
 
@@ -1141,17 +1145,15 @@ Die Klage ist unzulässig: a. wenn die zuständige Behörde einen Entscheid trif
 
 ###### Art. 114 <a id="art-114"></a>
 
-<sup>1</sup> Wegen der Verletzung des Stimmrechts sowie wegen Unregelmässigkeiten bei der Vorbereitung und der Durchführung von Abstimmungen und Wahlen kann gegen Entscheide der Vorsteherschaften und Verwaltungsbehörden von Gemeinden und weiteren öffentlich-rechtlichen Körperschaften beim Regierungsrat Beschwerde erhoben werden.
+<sup>1</sup> Wegen der Verletzung des Stimmrechts sowie wegen Unregelmässigkeiten bei der Vorbereitung und der Durchführung von Abstimmungen und Wahlen kann gegen Entscheide der Vorsteherschaften und Verwaltungsbehörden von Gemeinden und wei teren öffentlich-rechtlichen Körperschaften beim Regierungsrat Beschwerde erhoben werden.
 
-<sup>2</sup> Aus demselben Beschwerdegrund kann gegen Entscheide des Regierungsrates Beschwerde beim Verwaltungsgericht erhoben werden. Gegen Entscheide in eidgenössischen Wahlen
+<sup>2</sup> Aus demselben Beschwerdegrund kann gegen Entscheide des Regierungsrates Beschwerde beim Verwaltungsgericht erho ben werden. Gegen Entscheide in eidgenössischen Wahlen
 
 #### III G/1
 
-und Abstimmungen ist aber nach den Artikeln 80–82[^iii_g_1-1] des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte vor Bundesbehörden Beschwerde zu erheben.
+und Abstimmungen ist aber nach den Artikeln 80–82 des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte vor Bundesbehörden Beschwerde zu erheben.
 
-<sup>3</sup> Nicht angefochten werden können die Entscheide des Landammanns bei der Ermittlung der Mehrheit an der Landsgemeinde.
-
-[^iii_g_1-1]: Art. 81 und 82 per 1. Januar 2007 aufgehoben 1.7.2008–33
+<sup>3</sup> Nicht angefochten werden können die Entscheide des Land - ammanns bei der Ermittlung der Mehrheit an der Lands - gemeinde.
 
 ##### Beschwerdefrist und -schrift
 
@@ -1159,7 +1161,7 @@ und Abstimmungen ist aber nach den Artikeln 80–82[^iii_g_1-1] des Bundesgesetz
 
 <sup>1</sup> Die Beschwerde ist in kantonalen Angelegenheiten binnen drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tag nach der Veröffentlichung der Ergebnisse, einzureichen. In kommunalen Angelegenheiten ist die Beschwerde binnen zehn Tagen seit der Versammlung einzureichen, bzw. bei Urnengängen binnen zehn Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am zehnten Tag nach der Veröffentlichung der Ergebnisse.
 
-<sup>2</sup> Die Frist für den Weiterzug regierungsrätlicher Beschwerdeentscheide beträgt in kantonalen Angelegenheiten fünf und in kommunalen Angelegenheiten zehn Tage.
+<sup>2</sup> Die Frist für den Weiterzug regierungsrätlicher Beschwerde - entscheide beträgt in kantonalen Angelegenheiten fünf und in kommunalen Angelegenheiten zehn Tage.
 
 <sup>3</sup> Die Beschwerdeschrift muss zur Begründung eine kurze Darstellung des Sachverhaltes enthalten. Werden Unregelmässigkeiten gerügt, muss glaubhaft gemacht werden, dass diese nach Art und Umfang dazu geeignet waren, das Resultat der Abstimmung wesentlich zu beeinflussen.
 
@@ -1169,21 +1171,21 @@ und Abstimmungen ist aber nach den Artikeln 80–82[^iii_g_1-1] des Bundesgesetz
 
 <sup>1</sup> Der Regierungsrat entscheidet binnen zehn Tagen nach Eingang der Beschwerdeantworten.
 
-<sup>2</sup> Werden Unregelmässigkeiten festgestellt, so sind, wenn möglich vor Schluss des Abstimmungs- oder Wahlverfahrens, die notwendigen Anordnungen zur Behebung der Mängel zu treffen.
+<sup>2</sup> Werden Unregelmässigkeiten festgestellt, so sind, wenn mög - lich vor Schluss des Abstimmungs- oder Wahlverfahrens, die notwendigen Anordnungen zur Behebung der Mängel zu treffen.
 
 ##### Zulässigkeit
 
 ###### Art. 117 Sechster Abschnitt: Revision und Erläuterung I. Revision von rechtskräftigen Entscheiden <a id="art-117"></a>
 
-<sup>1</sup> Die Behörde zieht ihren rechtskräftigen Entscheid von Amtes wegen oder auf Antrag hin in Revision, wenn wesentliche Verfahrensvorschriften verletzt worden sind, namentlich wenn: a. Bestimmungen über die Besetzung der Behörde oder über den Ausstand der Behördenmitglieder verletzt worden sind;
+<sup>1</sup> Die Behörde zieht ihren rechtskräftigen Entscheid von Amtes wegen oder auf Antrag hin in Revision, wenn wesentliche Verfahrensvorschriften verletzt worden sind, namentlich wenn: a. Bestimmungen über die Besetzung der Behörde oder über den Ausstand der Behördenmitglieder verletzt worden sind; b. die Behörde die gesetzliche Bindung an die Parteibegehren nicht beachtet hat;
 
 #### III G/1
 
-b. die Behörde die gesetzliche Bindung an die Parteibegehren nicht beachtet hat; c. einzelne Anträge der Parteien unbeurteilt geblieben sind, oder d. in den Akten liegende erhebliche Tatsachen nicht berücksichtigt worden sind.
+c. einzelne Anträge der Parteien unbeurteilt geblieben sind, oder d. in den Akten liegende erhebliche Tatsachen nicht berücksichtigt worden sind.
 
-<sup>2</sup> Die Revision ist auch zulässig, wenn der Antragsteller nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die er im vorhergehenden Verfahren nicht geltend machen konnte; ausgenommen sind Tatsachen oder Beweismittel, die nach dem angefochtenen Entscheid entstanden sind.
+<sup>2</sup> Die Revision ist auch zulässig, wenn der Antragsteller nach - träglich erhebliche Tatsachen erfährt oder entscheidende Be - weis mittel findet, die er im vorhergehenden Verfahren nicht geltend machen konnte; ausgenommen sind Tatsachen oder Beweismittel, die nach dem angefochtenen Entscheid entstanden sind.
 
-<sup>3</sup> Die Revision ist schliesslich zulässig, wenn auf dem Wege eines Strafverfahrens erwiesen wird, dass durch ein Verbrechen oder Vergehen zum Nachteil des Antragstellers auf den Entscheid eingewirkt wurde. Die Verurteilung durch das Strafgericht ist nicht erforderlich. Ist das Strafverfahren nicht durchführbar, kann der Beweis auf andere Weise erbracht werden.
+<sup>3</sup> Die Revision ist schliesslich zulässig, wenn auf dem Wege eines Strafverfahrens erwiesen wird, dass durch ein Verbrechen oder Vergehen zum Nachteil des Antragstellers auf den Entscheid eingewirkt wurde. Die Verurteilung durch das Straf - gericht ist nicht erforderlich. Ist das Strafverfahren nicht durchführbar, kann der Beweis auf andere Weise erbracht werden.
 
 <sup>4</sup> Die Behörde nimmt im Übrigen die Änderungen eines Entscheides vor, die durch den Entscheid einer Bundesbehörde oder einer internationalen Behörde gefordert werden.
 
@@ -1207,7 +1209,7 @@ b. die Behörde die gesetzliche Bindung an die Parteibegehren nicht beachtet hat
 
 ###### Art. 120 <a id="art-120"></a>
 
-Die Revisionsbehörde kann den Vollzug des angefochtenen Entscheides einstellen oder aufschieben oder weitere vorsorgliche Massnahmen treffen. Das kann von einer Sicherheitsleistung des Antragstellers abhängig gemacht werden.
+Die Revisionsbehörde kann den Vollzug des angefochtenen Entscheides einstellen oder aufschieben oder weitere vorsorg - liche Massnahmen treffen. Das kann von einer Sicherheits - leistung des Antragstellers abhängig gemacht werden.
 
 #### III G/1
 
@@ -1217,7 +1219,7 @@ Die Revisionsbehörde kann den Vollzug des angefochtenen Entscheides einstellen 
 
 <sup>1</sup> Findet die Revisionsbehörde, dass der Revisionsgrund zutrifft, so hebt sie den früheren Entscheid auf und entscheidet neu. Sie entscheidet gleichzeitig über die Wirkungen der Revision bezüglich der Hauptsache wie der Kosten.
 
-<sup>2</sup> Hebt die Revisionsbehörde einen Rechtsmittelentscheid auf, kann sie die Angelegenheit zum neuen Entscheid an die Vorinstanz zurückweisen.
+<sup>2</sup> Hebt die Revisionsbehörde einen Rechtsmittelentscheid auf, kann sie die Angelegenheit zum neuen Entscheid an die Vor - instanz zurückweisen.
 
 ###### Art. 122 II. Erläuterung und Berichtigung <a id="art-122"></a>
 
@@ -1257,7 +1259,7 @@ b. eine private Person berechtigt werden, eine öffentliche Dienstleistung wahrz
 
 <sup>1</sup> Ein öffentlich-rechtlicher Vertrag, der in die Rechte eines Dritten eingreift, wird erst wirksam, wenn der Dritte schriftlich zugestimmt hat.
 
-<sup>2</sup> Wird ein öffentlich-rechtlicher Vertrag anstelle eines Entscheides abgeschlossen, der der Genehmigung oder der Zustimmung einer anderen Behörde bedürfte, so wird der Vertrag erst wirksam, wenn die andere Behörde vorschriftsgemäss mitgewirkt hat.
+<sup>2</sup> Wird ein öffentlich-rechtlicher Vertrag anstelle eines Entscheides abgeschlossen, der der Genehmigung oder der Zustimmung einer anderen Behörde bedürfte, so wird der Vertrag erst wirksam, wenn die andere Behörde vorschriftsgemäss mit - gewirkt hat.
 
 #### Nichtigkeit eines Vertrages
 
@@ -1291,7 +1293,7 @@ Die zuständige Behörde kann einen Entscheid vollstrecken, wenn: a. dieser nich
 
 ##### Art. 129 <a id="art-129"></a>
 
-<sup>1</sup> Entscheide, die zu Geldzahlungen oder zur Sicherheitsleistung verpflichten, sind auf dem Wege der Schuldbetreibung zu vollstrecken; Entscheide von Verwaltungsbehörden stehen vollstreckbaren Urteilen gleich, sobald sie nach unbenütztem Ablaufen der Einsprache- oder Beschwerdefrist in Rechtskraft erwachsen sind.
+<sup>1</sup> Entscheide, die zu Geldzahlungen oder zur Sicherheitsleis - tung verpflichten, sind auf dem Wege der Schuldbetreibung zu vollstrecken; Entscheide von Verwaltungsbehörden stehen vollstreckbaren Urteilen gleich, sobald sie nach unbenütztem Ablaufen der Einsprache- oder Beschwerdefrist in Rechtskraft erwachsen sind.
 
 <sup>2</sup> Das Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche gilt für die Zwangsvollstreckung eines Entscheides in einem anderen Kanton.
 
@@ -1299,7 +1301,7 @@ Die zuständige Behörde kann einen Entscheid vollstrecken, wenn: a. dieser nich
 
 ##### Art. 130 <a id="art-130"></a>
 
-<sup>1</sup> Um Entscheide zu vollstrecken, die zu einem Handeln oder zu einem Dulden oder Unterlassen verpflichten, kann die zuständige Behörde folgende Massnahmen ergreifen: a. sie kann selbst oder durch einen beauftragten Dritten auf Kosten des Verpflichteten eine Ersatzvornahme treffen; b. sie kann gegen die Person des Verpflichteten oder gegen seine Sachen unmittelbaren Zwang einsetzen; c. sie kann in Fällen, in denen ein Gesetz es vorsieht, administrative Vorteile widerrufen oder administrative Nachteile oder Sanktionen anordnen; d. sie kann, soweit es ein Gesetz vorsieht, ein Zwangsgeld auferlegen;
+<sup>1</sup> Um Entscheide zu vollstrecken, die zu einem Handeln oder zu einem Dulden oder Unterlassen verpflichten, kann die zuständige Behörde folgende Massnahmen ergreifen: a. sie kann selbst oder durch einen beauftragten Dritten auf Kosten des Verpflichteten eine Ersatzvornahme treffen; b. sie kann gegen die Person des Verpflichteten oder gegen seine Sachen unmittelbaren Zwang einsetzen; c. sie kann in Fällen, in denen ein Gesetz es vorsieht, administ - rative Vorteile widerrufen oder administrative Nachteile oder Sanktionen anordnen; d. sie kann, soweit es ein Gesetz vorsieht, ein Zwangsgeld auferlegen;
 
 ### III G/1
 
@@ -1343,7 +1345,7 @@ e. sie kann, soweit ein Gesetz eine Strafe vorsieht, eine Strafverfolgung durchf
 
 <sup>2</sup> Überdies kann jede Behörde von einer Partei, die ein Verfahren einleitet, einen Vorschuss für die ihr möglicherweise aufzuerlegenden amtlichen Kosten erheben, wenn: a. die Partei mit der Bezahlung von Gebühren aus einem vorhergehenden Verfahren in Verzug ist, oder b. besondere Umstände, wie der Aufwand für die Abnahme von Beweisen, einen Vorschuss rechtfertigen.
 
-<sup>3</sup> Für die Leistung des Kostenvorschusses wird eine nicht erstreckbare Frist angesetzt. Leistet die Partei den Kostenvorschuss nicht, wird ihr eine nicht erstreckbare Nachfrist eingeräumt. Bleibt die Leistung des Kostenvorschusses auch während der Nachfrist aus, wird auf das Begehren nicht eingetreten. Soll der Kostenvorschuss nur für die Vornahme eines bestimmten Verfahrensschrittes geleistet werden, hat die Nichtbezahlung dessen Unterlassung zur Folge.
+<sup>3</sup> Für die Leistung des Kostenvorschusses wird eine nicht erstreckbare Frist angesetzt. Leistet die Partei den Kosten - vorschuss nicht, wird ihr eine nicht erstreckbare Nachfrist eingeräumt. Bleibt die Leistung des Kostenvorschusses auch während der Nachfrist aus, wird auf das Begehren nicht eingetreten. Soll der Kostenvorschuss nur für die Vornahme eines bestimmten Verfahrensschrittes geleistet werden, hat die Nichtbezahlung dessen Unterlassung zur Folge.
 
 ##### Kostenpflicht der privaten Parteien
 
@@ -1367,13 +1369,13 @@ e. sie kann, soweit ein Gesetz eine Strafe vorsieht, eine Strafverfolgung durchf
 
 <sup>2</sup> Gemeinden und weitere öffentlich-rechtliche Körperschaften sowie Anstalten der Gemeinden sind gegenüber den kantonalen Behörden dann kostenpflichtig, wenn sie im Verfahren als Partei beteiligt und an der Angelegenheit wirtschaftlich interessiert sind.
 
-<sup>3</sup> Im Übrigen können die Rechtsmittelinstanzen den Gemeinden und anderen dem Kanton nachgeordneten Behörden amtliche Kosten auferlegen, wenn diesen grobe Verfahrensfehler und offensichtliche Rechtsverletzungen unterlaufen sind.
+<sup>3</sup> Im Übrigen können die Rechtsmittelinstanzen den Gemeinden und anderen dem Kanton nachgeordneten Behörden amt liche Kosten auferlegen, wenn diesen grobe Verfahrensfehler und offensichtliche Rechtsverletzungen unterlaufen sind.
 
 ###### Art. 135<sup>a</sup> <a id="art-135a"></a>
 
 Kostenlose Verfahren
 
-<sup>1</sup> Kostenlos sind die Verfahren betreffend a. staatsrechtliche Streitigkeiten; b. Streitigkeiten aus öffentlich-rechtlichem Arbeitsverhältnis bis zu einem Streitwert von 30 000 Franken; c. Sozialversicherungssachen, soweit die Bundesgesetzgebung nichts anderes vorsieht; d. Sozialhilfe und Gewährung der unentgeltlichen Rechtspflege und Rechtsvertretung; e. Erläuterung oder Berichtigung von Entscheiden.
+<sup>1</sup> Kostenlos sind die Verfahren betreffend a. staatsrechtliche Streitigkeiten; b. Streitigkeiten aus öffentlich-rechtlichem Arbeitsverhältnis bis zu einem Streitwert von 30 000 Franken; c. Sozialversicherungssachen, soweit die Bundesgesetz ge bung nichts  anderes vorsieht; d. Sozialhilfe und Gewährung der unentgeltlichen Rechtspflege und Rechtsvertretung; e. Erläuterung oder Berichtigung von Entscheiden.
 
 <sup>2</sup> Vorbehalten bleibt, dass ein solches Verfahren von der Partei mutwillig und missbräuchlich eingeleitet wurde oder dass eine Beweiserhebung einen ausserordentlichen Aufwand verursacht.
 
@@ -1383,13 +1385,13 @@ Kostenlose Verfahren
 
 <sup>1</sup> Die Behörde kann die amtlichen Kosten ermässigen oder auf die Kostenauflage verzichten, wenn: a. die Einforderung der Kosten eine aussergewöhnliche Härte bedeuten würde; b. besondere Gründe, wie das öffentliche Interesse an der Abklärung der Angelegenheit, dies rechtfertigen, oder c. ein Vergleich zustande kommt, eine Eingabe oder ein Antrag zurückgezogen wird oder eine Partei vom Verfahren Abstand nimmt.
 
-<sup>2</sup> Wenn eine kostenpflichtige Partei nur teilweise unterliegt, werden die amtlichen Kosten angemessen herabgesetzt.
+<sup>2</sup> Wenn eine kostenpflichtige Partei nur teilweise unterliegt, wer den die amtlichen Kosten angemessen herabgesetzt.
 
 ##### Aufteilung unter den Parteien
 
 ###### Art. 137 <a id="art-137"></a>
 
-<sup>1</sup> Sind mehrere Parteien am Verfahren beteiligt, werden die Kosten in der Regel unter denjenigen angemessen aufgeteilt, die ganz oder teilweise unterliegen, unter Berücksichtigung ihrer
+<sup>1</sup> Sind mehrere Parteien am Verfahren beteiligt, werden die Kosten in der Regel unter denjenigen angemessen aufgeteilt, die ganz oder teilweise unterliegen, unter Berücksichtigung  ihrer
 
 #### III G/1
 
@@ -1401,7 +1403,7 @@ jeweiligen Interessen am Verfahren und dem Entscheid über ihre Vorbringen. Vorh
 
 <sup>1</sup> Die Parteientschädigung ist eine Vergütung für die Kosten der berufsmässigen Parteivertretung und für ein notwendiges Erscheinen der Parteien vor Behörden oder Sachverständigen in einem Beschwerde-, Klage- oder Revisionsverfahren.
 
-<sup>2</sup> Soweit an einem solchen Verfahren Parteien mit gegensätzlichen Interessen beteiligt sind, kann der obsiegenden Partei zulasten jener, die unterliegt oder ihr Begehren zurückzieht, eine angemessene Parteientschädigung zugesprochen werden. Die Aufteilung unter mehreren entschädigungspflichtigen Parteien geschieht entsprechend Artikel 137.
+<sup>2</sup> Soweit an einem solchen Verfahren Parteien mit gegensätz - lichen Interessen beteiligt sind, kann der obsiegenden Partei zulasten jener, die unterliegt oder ihr Begehren zurückzieht, eine angemessene Parteientschädigung zugesprochen werden. Die Aufteilung unter mehreren entschädigungspflichtigen Parteien geschieht entsprechend Artikel 137.
 
 <sup>3</sup> Die Parteien erhalten zulasten der Vorinstanz eine angemessene Parteientschädigung, wenn: a. sie im Verwaltungsgerichtsbeschwerde-, Revisions- oder Klageverfahren obsiegen, oder b. der Vorinstanz grobe Verfahrensfehler oder offensichtliche Rechtsverletzungen unterlaufen sind.
 
@@ -1415,21 +1417,21 @@ jeweiligen Interessen am Verfahren und dem Entscheid über ihre Vorbringen. Vorh
 
 <sup>1</sup> Die Behörde befreit eine Partei, der die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die Verfahrenskosten aufzubringen, auf Gesuch hin ganz oder teilweise von der Kosten- und Vorschusspflicht, sofern das Verfahren nicht aussichtslos ist.
 
-<sup>2</sup> Unter den Voraussetzungen gemäss Absatz 1 weisen die kantonalen Behörden der Partei auf Gesuch hin oder von Amtes wegen einen Anwalt als Rechtsbeistand zu, sofern ein solcher für die gehörige Interessenwahrung erforderlich ist. In diesem Fall legt die Behörde oder stellvertretend der Vorsitzende oder das mit der Vorbereitung des Entscheides beauftragte Behördenmitglied nach Abschluss des Verfahrens die Entschädigung
+<sup>2</sup> Unter den Voraussetzungen gemäss Absatz 1 weisen die kantonalen Behörden der Partei auf Gesuch hin oder von Amtes wegen einen Anwalt als Rechtsbeistand zu, sofern ein solcher für die gehörige Interessenwahrung erforderlich ist. In diesem Fall legt die Behörde oder stellvertretend der Vorsitzende oder das mit der Vorbereitung des Entscheides beauftragte Behör - den mitglied nach Abschluss des Verfahrens die Entschädigung
 
 #### III G/1
 
-des Rechtsbeistandes unter Berücksichtigung seiner Angaben fest. Die Entschädigung geht zu Lasten des Staates, soweit keine Gegenpartei oder Vorinstanz dafür aufkommen muss.
+des Rechtsbeistandes unter Berücksichtigung seiner Angaben fest. Die Entschädigung geht zu Lasten des Staates, soweit keine Gegenpartei oder Vor instanz dafür aufkommen muss.
 
 <sup>3</sup> Der Nachweis der Bedürftigkeit im Sinne von Absatz 1 obliegt der Partei, die ein Gesuch um unentgeltliche Rechtspflege stellt.
 
-<sup>4</sup> Auf Verlangen fällt die Behörde oder stellvertretend das mit der Vorbereitung des Entscheides beauftragte Behördenmitglied über Gesuche um unentgeltliche Rechtspflege einen Zwischenentscheid, wenn daran ein schützenswertes Interesse besteht; andernfalls wird über das Gesuch im Rahmen des Endentscheides befunden.
+<sup>4</sup> Auf Verlangen fällt die Behörde oder stellvertretend das mit der Vorbereitung des Entscheides beauftragte Behördenmitglied über Gesuche um unentgeltliche Rechtspflege einen Zwischen entscheid, wenn daran ein schützenswertes Interesse besteht; andernfalls wird über das Gesuch im Rahmen des End entscheides befunden.
 
-##### Rückforderung
+##### Nachzahlung
 
 ###### Art. 139 <sup>a</sup>* <a id="art-139-2"></a>
 
-Kommt eine Partei, der unentgeltliche Rechtspflege bewilligt worden ist, durch den Ausgang des Verfahrens oder auf anderen Wegen in günstige wirtschaftliche Verhältnisse, so kann sie zur Nachzahlung der Verfahrenskosten und zur Rückzahlung der Auslagen für den Rechtsbeistand verpflichtet werden. Entsprechende Verfügungen erlässt das für die kantonalen Finanzen zuständige Departement.
+Eine Partei, der die unentgeltliche Rechtspflege bewilligt wurde, ist zur Nachzahlung verpflichtet, sobald sie dazu in der Lage ist. Entsprechende Verfügungen erlässt diejenige Behörde, welche die unentgeltliche Rechtspflege bewilligt hat, für die Verwaltungsbehörden das vom Regierungsrat bezeichnete Departe ment. Die Verwaltungsbehörden des Kantons erteilen der zuständigen Instanz alle für die Rückforderung  erforderli - chen Auskünfte zu Einkommen und Vermögen der  kosten - pflichtigen Partei.
 
 ## Achter Teil: Schlussbestimmungen
 
@@ -1455,39 +1457,33 @@ Kommt eine Partei, der unentgeltliche Rechtspflege bewilligt worden ist, durch d
 
 ##### Art. 142 <a id="art-142"></a>
 
-#### 1 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. Er kann es gestaffelt in Kraft setzen.[^1_der_regierungsrat_bestimmt_das_inkraft-1]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. Er kann es gestaffelt in Kraft setzen.[^art_142-1]
 
-[^1_der_regierungsrat_bestimmt_das_inkraft-1]: Der Regierungsrat hat mit Beschluss vom 25. August 1987 das Verwaltungsrechtspflegegesetz auf den 1. Oktober 1987 in Kraft gesetzt. 1.7. 2009–34
+[^art_142-1]: Der Regierungsrat hat mit Beschluss vom 25. August 1987 das Verwaltungsrechtspflegegesetz auf den 1. Oktober 1987 in Kraft gesetzt. 1.7. 2010–35
 
 ### III G/1
 
 | LG 7. Mai 2006 | (SBE 10. Bd. Heft 1 S. 4)9. Bd. | Heft | 2 | S. | 126 |
 |---|---|---|---|---|---|
 
-#### Art. 13 Abs. 1 Bst. b, 48 Abs. 3, 55 Bst. b, 56 Abs. 1 <a id="art-13-2"></a>
-
-(Partnerschaftsgesetz), RR bestimmt Inkrafttreten
+Art. 13 Abs. 1 Bst. b, 48 Abs. 3, 55 Bst. b, 56 Abs. 1 (Partnerschaftsgesetz), RR bestimmt Inkrafttreten (1. 1. 2007; B RR 12. 12. 2006)
 
 | LG 7. Mai 2006 | (SBE 10. Bd. Heft 1 S. 40)9. Bd. H | eft 2 S. 126 |
 |---|---|---|
 
-#### Art. 13 Abs. 2, 27, 42 Abs. 2, 48 Abs. 1, 52, 88 Bst. c, <a id="art-13-3"></a>
-
-90 Abs. 1, 95 Abs. 3, 127 Abs. 3, 139<sup>a</sup> in Kraft ab sofort (RVO) (Genehm. Bundeskanzlei 3. November
+Art. 13 Abs. 2, 27, 42 Abs. 2, 48 Abs. 1, 52, 88 Bst. c, 90 Abs. 1, 95 Abs. 3, 127 Abs. 3, (139<sup>a</sup>) in Kraft ab sofort (RVO) (Genehm. Bundeskanzlei 3. November
 
 - 2006)
 
-LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 511)
-
-#### Art. 4 (+), 73 Abs. 2 (n), 74 Abs. 2 und 3 (n), 99 Abs. 1, <a id="art-4-2"></a>
-
-106, 108 Ingress und Bst. c (n), 133 Abs. 3, 134 Abs. 2 und 4 (+), 135<sup>a</sup> (n) in Kraft ab 1. Januar 2009; (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
+LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 511) Art. 4 (+), 73 Abs. 2 (n), 74 Abs. 2 und 3 (n), 99 Abs. 1, 106, 108 Ingress und Bst. c (n), 133 Abs. 3, 134 Abs. 2 und 4 (+), 135<sup>a</sup> (n) in Kraft ab 1. Januar 2009; (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
 
 LG 3. Mai 2009 (SBE 11. Bd. Heft 3 S. 181)
 
-#### Art. 89 Abs. 3 (+), 107 Abs. 2 Bst. d in Kraft ab sofort <a id="art-89-2"></a>
+Art. 89 Abs. 3 (+), 107 Abs. 2 Bst. d in Kraft ab sofort (Anpassung an ATSG)
 
-(Anpassung an ATSG)
+LG 2. Mai 2010 (SBE 11. Bd. Heft 6 S. 403) Art. 26 Marginalie und Abs. 1 Ingress und Bst. a und b in Kraft ab 1. Januar 2011 (EG StPO)
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 6 S. 421) Art. 14 Abs. 3, 139<sup>a</sup>in Kraft ab 1. Januar 2011 (EG ZPO)
 
 ** Aufgehoben LG 4. Mai 2008 per 1. Januar 2009
 
@@ -1519,9 +1515,9 @@ ab 1. Juli 1996 (Kantonales Gleichstellungsgesetz,
 
 Art. (90) in Kraft ab 1. Juli 1998
 
-Art. 106 Abs. 1 Bst. e in Kraft ab 1. August 2002 (Bil-
+Art. 106 Abs. 1 Bst. e in Kraft ab 1. August 2002 (Bil -
 
-dungsgesetz, GS IV B/1/3, Art. 117 Bst. b)
+dungs gesetz, GS IV B/1/3, Art. 117 Bst. b)
 
 Art. (133), 139, 139a (n) in Kraft ab sofort
 
