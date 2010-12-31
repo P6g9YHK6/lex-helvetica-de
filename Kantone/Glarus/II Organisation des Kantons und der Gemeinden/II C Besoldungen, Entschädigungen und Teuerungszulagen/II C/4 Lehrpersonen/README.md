@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [II C/4/3](II%20C-4-3%20Verordnung%20%C3%BCber%20die%20Einreihung%20der%20Lehrpersonen%E2%80%A6%20%28Lehrpersoneneinreihungsverordnung%2C%20LPEV%29.md) | Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder | Lehrpersoneneinreihungsverordnung, LPEV | 2005-08-01 | 2005-08-01 |
+| [II C/4/3](II%20C-4-3%20Verordnung%20%C3%BCber%20die%20Einreihung%20der%20Lehrpersonen%E2%80%A6%20%28Lehrpersoneneinreihungsverordnung%2C%20LPEV%29.md) | Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder | Lehrpersoneneinreihungsverordnung, LPEV | 2005-08-01 | 2011-01-01 |
