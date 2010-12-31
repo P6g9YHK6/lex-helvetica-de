@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
+![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
 
 ## Erlasse
 
@@ -92,5 +92,6 @@
 | [790.485](790.485%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABGipsgrube%20Zeglingen%C2%BB%2C%20Zeglingen.md) | Verordnung über das Naturschutzgebiet «Gipsgrube Zeglingen», Zeglingen |  | 2010-07-01 | 2010-07-01 |
 | [790.486](790.486%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABZinggibrunn%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Zinggibrunn», Muttenz |  | 2011-01-01 | 2011-01-01 |
 | [790.487](790.487%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABStrickrain%C2%BB%2C%20Sissach.md) | Verordnung über das Naturschutzgebiet «Strickrain», Sissach |  | 2011-01-01 | 2011-01-01 |
+| [790.488](790.488%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBitzenhalde%C2%BB%2C%20L%C3%A4ufelfingen.md) | Verordnung über das Naturschutzgebiet «Bitzenhalde», Läufelfingen |  | 2011-01-01 | 2011-01-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
