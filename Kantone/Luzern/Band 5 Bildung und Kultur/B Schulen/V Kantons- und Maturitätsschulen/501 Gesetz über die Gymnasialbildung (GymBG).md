@@ -4,24 +4,24 @@ nr: "501"
 title: "Gesetz über die Gymnasialbildung"
 short: "GymBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/501"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2001-02-12"
 in_force_since: "2001-08-01"
 source_format: "pdf"
 ---
 
-# Nr. 501 Gesetz über die Gymnasialbildung 
+## Nr. 501 Gesetz über die Gymnasialbildung 
 
-## vom 12. Februar 2001* (Stand 1. August 2008)
+## vom 12. Februar 2001 * (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_12_februar_2001_stand_1_august_2008-1]
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_12_februar_2001_stand_1_januar_2011-1]
 
 beschliesst:
 
-[^vom_12_februar_2001_stand_1_august_2008-1]: GR 1997 1383
+[^vom_12_februar_2001_stand_1_januar_2011-1]: GR 1997 1383
 
 ## I. Allgemeines
 
@@ -207,13 +207,10 @@ Trägerschaft des Kantons
 
 <sup>1</sup> Das Angebot des Kantons in der Gymnasialbildung umfasst die Kantonsschulen und eine Maturitätsschule für Erwachsene sowie die Schulberatung und die Berufs-, Studien- und Laufbahnberatung.[^art_21-1]
 
-<sup>2</sup> Der Kantonsrat  errichtet durch Dekret neue Kantonsschulen und Maturitätsschulen für
-
-<sup>8</sup>
-
-Erwachsene und hebt bestehende durch Dekret auf.
+<sup>2</sup> Der Kantonsrat [^art_21-2]  errichtet durch Dekret neue Kantonsschulen und Maturitätsschulen für Erwachsene und hebt bestehende durch Dekret auf.
 
 [^art_21-1]: Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+[^art_21-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
 ### § 22 <a id="art-22"></a>
 
@@ -261,7 +258,9 @@ Zuständige Dienststelle
 
 <sup>2</sup> Sie arbeitet mit den Schulleitungen und den Schulkommissionen zusammen.
 
-### § 27 <a id="art-27"></a>
+### 11
+
+#### § 27 <a id="art-27"></a>
 
 Schulkommission
 
@@ -277,29 +276,23 @@ Schulkommission
 
 <sup>15</sup> <sup>Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes</sup> vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-<sup>16</sup> <sup>Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes</sup> vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 11
+<sup>16</sup> <sup>Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes</sup> vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-### § 28 <a id="art-28"></a>
+#### § 28 <a id="art-28"></a>
 
 Schulleitung
 
 <sup>1</sup> Jede Kantonsschule hat eine Schulleitung, die für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule im Rahmen der Gesetzgebung, des Leitbilds und des Leistungsauftrags verantwortlich ist.
 
-<sup>2</sup> Die Schulleitung a. legt die Angebote und die Organisation der Schule im Rahmen der kantonalen Vorgaben fest und fördert deren Entwicklung, b. fördert die Zusammenarbeit und koordiniert die Tätigkeiten in der Schule, c. unterstützt im Rahmen ihrer Möglichkeiten die Lernenden und die Lehrpersonen in schulischen und persönlichen Belangen und stellt die Beratung der Erziehungsberechtigten in Fragen der Ausbildung und Erziehung sicher, d. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit, e. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen, f. ist verantwortlich für die Beurteilung der Lehrpersonen, g. berät die Schulkommission in sämtlichen Belangen der Schule,<sup>17</sup> h. vertritt die Schule gegen aussen, i. bildet sich aus und weiter, k. erstattet der Schulkommission periodisch Bericht.
+<sup>2</sup> Die Schulleitung a. legt die Angebote und die Organisation der Schule im Rahmen der kantonalen Vorgaben fest und fördert deren Entwicklung, b. fördert die Zusammenarbeit und koordiniert die Tätigkeiten in der Schule, c. unterstützt im Rahmen ihrer Möglichkeiten die Lernenden und die Lehrpersonen in schulischen und persönlichen Belangen und stellt die Beratung der Erziehungsberechtigten in Fragen der Ausbildung und Erziehung sicher, d. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit, e. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen, f. ist verantwortlich für die Beurteilung der Lehrpersonen, g. berät die Schulkommission in sämtlichen Belangen der Schule,[^art_28-1] h. vertritt die Schule gegen aussen, i. bildet sich aus und weiter, k. erstattet der Schulkommission periodisch Bericht.
 
 <sup>3</sup> Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Schule beteiligten Personen, Gremien und Behörden angemessen mit ein.
 
-### § 29 <a id="art-29"></a>
+[^art_28-1]: Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
 
-Kommission für Erziehungs- und Bildungsfragen
+#### § 29[^art_29-1] <a id="art-29"></a>
 
-<sup>1</sup> Der Regierungsrat wählt eine Kommission für Erziehungs- und Bildungsfragen, die den Regierungsrat und das Bildungs- und Kulturdepartement im gesamten Bereich des Erziehungs- und Bildungswesens berät.
-
-<sup>2</sup> Der Kommission gehören mindestens neun Mitglieder aller Bildungsstufen aus den Bereichen Unterrichtspraxis und Erziehungswissenschaften sowie aus den Kreisen der Aufsichtsorgane, der Erziehungsberechtigten und der abnehmenden Schulen und Institutionen an.
-
-<sup>3</sup> Der Regierungsrat regelt die einzelnen Aufgaben in einer Verordnung und durch Beschlüsse.
-
-<sup>17</sup> <sup>Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).</sup> 12
+[^art_29-1]: Aufgehoben durch Gesetz über die Aufhebung der Kommission für Erziehungs- und Bildungsfragen vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 188). 
 
 ## IX. Private Anbieterinnen
 
@@ -309,11 +302,7 @@ Begriff Private Anbieterinnen sind Schulen und Institutionen mit einer privaten 
 
 ### § 31 <a id="art-31"></a>
 
-Grundsätze
-
-<sup>1</sup> Der Kanton kann im Rahmen der finanziellen Möglichkeiten private Anbieterinnen unterstützen, sich an privaten Trägerschaften beteiligen oder privaten Anbieterinnen Aufgaben übertragen.
-
-<sup>2</sup> Der Kanton kann Maturitätsdiplome von Schulen privater Anbieterinnen anerkennen.
+12
 
 ### § 32 <a id="art-32"></a>
 
@@ -333,11 +322,19 @@ Kostentragung
 
 <sup>2</sup> Die Betriebskosten werden unter Einbezug der Investitionskosten nach einer einheitlichen Betriebsrechnung ermittelt.
 
-### 13
+### § 34 <a id="art-34"></a>
 
-#### § 34 <a id="art-34"></a>
+Schulgelder
 
-#### § 35 <a id="art-35"></a>
+<sup>1</sup> Lernende an Kantonsschulen mit Wohnsitz im Kanton Luzern entrichten nach Erfüllen der obligatorischen Schulzeit Schulgelder für den Regelunterricht.
+
+<sup>2</sup> Lernende an Kantonsschulen mit Wohnsitz ausserhalb des Kantons Luzern und Lernende an der Maturitätsschule für Erwachsene entrichten Schulgelder.
+
+<sup>3</sup> Für fakultative Unterrichtsangebote können Schulgelder erhoben werden.
+
+<sup>4</sup> Der Regierungsrat legt die Schulgelder in einer Verordnung fest.
+
+### § 35 <a id="art-35"></a>
 
 Gebühren
 
@@ -345,13 +342,9 @@ Gebühren
 
 <sup>2</sup> Der Regierungsrat legt die Arten und die Höhe der Gebühren in einer Verordnung fest.
 
+### 13
+
 #### § 36 <a id="art-36"></a>
-
-Gemeindebeiträge
-
-<sup>1</sup> Die Gemeinden leisten an die Betriebskosten der Kantonsschulen und der privaten Gymnasien einen Beitrag pro Lernende und Lernenden während der obligatorischen Schulzeit.
-
-<sup>2</sup> Der Regierungsrat legt die Höhe in einer Verordnung fest.
 
 #### § 37 <a id="art-37"></a>
 
@@ -375,24 +368,40 @@ Disziplinarbestimmungen
 
 ### § 39 <a id="art-39"></a>
 
-14
+Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide der Lehrpersonen, der Schulleitung und der Schulkommission kann innert 20 Tagen Verwaltungsbeschwerde beim Bildungs- und Kulturdepartement geführt werden.
+
+<sup>2</sup> Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege[^art_39-1] nicht ausschliesst.
+
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege .
+
+<sup>20</sup>
+
+[^art_39-1]: SRL Nr. 40
 
 ## XII. Schlussbestimmungen
 
 ### § 40 <a id="art-40"></a>
 
-Aufhebung des Erziehungsgesetzes
-
-<sup>1</sup> Die §§ 48–54, 55, 121 und 141 Absatz 2 des Erziehungsgesetzes vom 28. Oktober werden aufgehoben. 1953[^art_40-1]
-
-<sup>2</sup> Die §§ 1–5, 64–66, 126, 127, 146, 147, 147<sup>bis</sup>, 149, 150<sup>bis</sup>, 151, 152, 154 und 155 des Erziehungsgesetzes werden aufgehoben, soweit sie die gymnasiale Bildung betreffen.
-
-<sup>3</sup> Besondere Bestimmungen in den übrigen Bereichsgesetzen bleiben vorbehalten.
-
-[^art_40-1]: G XIV 361 (SRL Nr. 400)
+14
 
 ### § 41 <a id="art-41"></a>
 
 Übergangsbestimmungen Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz nicht widersprechen.
 
 ### § 42 <a id="art-42"></a>
+
+Inkrafttreten
+
+<sup>1</sup> Das Gesetz unterliegt dem fakultativen Referendum.<sup>22</sup>
+
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten. <sup>23</sup>
+
+Luzern, 12. Februar 2001
+
+Im Namen des Grossen Rates Der Präsident: Hans Walthert Der Staatsschreiber: Viktor Baumeler
+
+<sup>22</sup> <sup>Die Referendumsfrist lief am 18. April 2001 unbenützt ab (K 2001 1031).</sup>
+
+<sup>23</sup> <sup>Der Regierungsrat setzte das Gesetz am 19. Juni 2001 auf den 1. August 2001 in Kraft</sup> (K 2001 1649).
