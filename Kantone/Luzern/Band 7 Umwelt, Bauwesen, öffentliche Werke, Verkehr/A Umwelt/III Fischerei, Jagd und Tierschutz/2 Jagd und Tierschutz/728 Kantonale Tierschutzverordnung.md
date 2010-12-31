@@ -3,7 +3,7 @@ canton: "LU"
 nr: "728"
 title: "Kantonale Tierschutzverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/728"
-version_date: "2010-06-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2010-05-18"
 in_force_since: "2010-06-01"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 728 Kantonale Tierschutzverordnung 
 
-## vom 18. Mai 2010* (Stand 1. Juni 2010)
+## vom 18. Mai 2010* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 33, 34, 41 und 42 Absatz 1 des eidgenössischen Tierschutzgesetzes vom 16. Dezember 2005[^vom_18_mai_2010_stand_1_juni_2010-1] und § 12 Absatz 3 des Übertretungsstrafgesetzes vom 14. September 1976[^vom_18_mai_2010_stand_1_juni_2010-2], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die Artikel 33, 34, 41 und 42 Absatz 1 des eidgenössischen Tierschutzgesetzes vom 16. Dezember 2005[^vom_18_mai_2010_stand_1_januar_2011-1] und § 12 Absatz 3 des Übertretungsstrafgesetzes vom 14. September 1976[^vom_18_mai_2010_stand_1_januar_2011-2], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_18_mai_2010_stand_1_juni_2010-1]: SR 455
-[^vom_18_mai_2010_stand_1_juni_2010-2]: SRL Nr. 300
+[^vom_18_mai_2010_stand_1_januar_2011-1]: SR 455
+[^vom_18_mai_2010_stand_1_januar_2011-2]: SRL Nr. 300
 
 ## I. Organe und ihre Aufgaben
 
@@ -110,9 +110,11 @@ Handel und Werbung mit Tieren Wer eine Bewilligung zum Handel und zur Werbung mi
 
 <sup>2</sup> Der Bereichsleiter oder die Bereichsleiterin hat den Abschluss des Versuchs oder der Versuchsreihe sowie Zwischenberichte dem Veterinärdienst über «E-Tierversuche» zu melden beziehungsweise zu übermitteln (Art. 145 Abs. 2 TSchV).
 
-#### § 17 <a id="art-17"></a>
+#### § 17[^art_17-1] <a id="art-17"></a>
 
-Strafurteile Die Amtsstatthalterinnen und Amtsstatthalter und die kantonalen Gerichte melden dem Veterinärdienst Strafurteile und Einstellungsbeschlüsse betreffend Widerhandlungen gegen das eidgenössische Tierschutzrecht. 5
+Strafurteile Die Staatsanwaltschaft und die kantonalen Gerichte melden dem Veterinärdienst Strafurteile und Einstellungsbeschlüsse betreffend Widerhandlungen gegen das eidgenössische Tierschutzrecht. 5
+
+[^art_17-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### 2. Tierbestandeskontrollen
 
