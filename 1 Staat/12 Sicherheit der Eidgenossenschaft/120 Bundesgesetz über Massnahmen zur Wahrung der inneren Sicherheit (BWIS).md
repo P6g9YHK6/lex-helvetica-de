@@ -3,8 +3,8 @@ sr: "120"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20100101/de"
-version_date: "2010-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20110101/de"
+version_date: "2011-01-01"
 type: "Bundesgesetz"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (BWIS)
 
-vom 21. März 1997 (Stand am 1. Januar 2010)
+vom 21. März 1997 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 [^preamble-1]: SR 101
 [^preamble-2]: BBl 1994 II 1127
-[^preamble-3]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703 3709; BBl 2005 5613).
+[^preamble-3]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703; BBl 2005 5613).
 
 ## 1. Abschnitt: Zweck, Aufgaben und Schranken
 
@@ -50,9 +50,9 @@ Dieses Gesetz dient der Sicherung der demokratischen und rechtsstaatlichen Grund
 - e. [^art_2aufgaben-2] die Sicherstellung, Beschlagnahme und Einziehung von Propagandamaterial mit zu Gewalt aufrufendem Inhalt;
 - f. [^art_2aufgaben-3] Massnahmen zur Verhinderung von Gewalt anlässlich von Sportveranstaltungen nach den Artikeln 24*a* und 24*c*.
 
-[^art_2aufgaben-1]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703 3709; BBl 2005 5613).
-[^art_2aufgaben-2]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703 3709; BBl 2005 5613).
-[^art_2aufgaben-3]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2006 3703; BBl 2005 5613). Fassung gemäss Ziff. I des BG vom 3. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5091 5092; BBl 2007 6465).
+[^art_2aufgaben-1]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703; BBl 2005 5613).
+[^art_2aufgaben-2]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703; BBl 2005 5613).
+[^art_2aufgaben-3]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2006 3703; BBl 2005 5613). Fassung gemäss Ziff. I des BG vom 3. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
 
 ### Art. 3 Schranken <a id="art-3"></a>
 
@@ -84,7 +84,7 @@ Dieses Gesetz dient der Sicherung der demokratischen und rechtsstaatlichen Grund
 
 <sup>3</sup> Der NDB und fedpol erfüllen die Aufgaben des Bundes nach diesem Gesetz, welche nicht einem andern Organ übertragen sind*.*[^art_5aufgabenerfüllung_durch_den_bund-5]
 
-[^art_5aufgabenerfüllung_durch_den_bund-1]: Fassung gemäss Anhang Ziff. II 1 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (SR 192.12).
+[^art_5aufgabenerfüllung_durch_den_bund-1]: Fassung gemäss Anhang Ziff. II 1 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
 [^art_5aufgabenerfüllung_durch_den_bund-2]: SR 192.12
 [^art_5aufgabenerfüllung_durch_den_bund-3]: Ausdruck gemäss Ziff. I 1 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestimmungen infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6921). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^art_5aufgabenerfüllung_durch_den_bund-4]: Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
@@ -122,7 +122,7 @@ Dieses Gesetz dient der Sicherung der demokratischen und rechtsstaatlichen Grund
 
 ### Art. 9[^art_9-1] <a id="art-9"></a>
 
-[^art_9-1]: Aufgehoben durch Anhang Ziff. II 1 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
+[^art_9-1]: Aufgehoben durch Anhang Ziff. II 1 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941; BBl 2007 6641).
 
 ### Art. 10[^art_10informationspflichten-1] Informationspflichten des NDB und von fedpol <a id="art-10"></a>
 
@@ -165,7 +165,7 @@ Die Kantone erstatten dem NDB unaufgefordert Meldung, wenn sie konkrete Gefährd
 
 <sup>4</sup> Anstände innerhalb der Bundesverwaltung entscheidet das zuständige Departement oder der Bundesrat, Anstände zwischen Organen des Bundes und der Kantone die Beschwerdekammer des Bundesstrafgerichts.[^art_13meldungen-1]
 
-[^art_13meldungen-1]: Fassung gemäss Anhang Ziff. 1 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (SR 173.71).
+[^art_13meldungen-1]: Fassung gemäss Anhang Ziff. 1 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133; BBl 2001 4202).
 
 ### Art. 13*a*[^art_13asicherstellung-1] Sicherstellung, Beschlagnahme und Einziehung von Propagandamaterial <a id="art-13a"></a>
 
@@ -182,7 +182,7 @@ Die Kantone erstatten dem NDB unaufgefordert Meldung, wenn sie konkrete Gefährd
 - a. die Löschung der betroffenen Website verfügen, wenn das Propagandamaterial auf einem schweizerischen Rechner liegt;
 - b. eine Sperrempfehlung an die schweizerischen Provider erlassen, wenn das Propagandamaterial nicht auf einem schweizerischen Rechner liegt.[^art_13asicherstellung-5]
 
-[^art_13asicherstellung-1]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703 3709; BBl 2005 5613).
+[^art_13asicherstellung-1]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703; BBl 2005 5613).
 [^art_13asicherstellung-2]: SR 172.021
 [^art_13asicherstellung-3]: Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 [^art_13asicherstellung-4]: Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
@@ -223,7 +223,7 @@ Die Kantone erstatten dem NDB unaufgefordert Meldung, wenn sie konkrete Gefährd
 - c. Daten, die für betroffene Personen in erkennbarer Weise erhoben worden sind.[^art_15bearbeiten-4]
 
 [^art_15bearbeiten-1]: Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-[^art_15bearbeiten-2]: Fassung gemäss Anhang 1 Ziff. 1 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
+[^art_15bearbeiten-2]: Fassung gemäss Anhang 1 Ziff. II 1 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^art_15bearbeiten-3]: SR 311.0
 [^art_15bearbeiten-4]: Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 
@@ -261,7 +261,7 @@ Die Kantone erstatten dem NDB unaufgefordert Meldung, wenn sie konkrete Gefährd
 <sup>7</sup> …[^art_17weitergabe-2]
 
 [^art_17weitergabe-1]: SR 0.101
-[^art_17weitergabe-2]: Aufgehoben durch Anhang Ziff. 1 des BG vom 3. Okt. 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes, mit Wirkung seit 1. Jan. 2010 (SR 121).
+[^art_17weitergabe-2]: Aufgehoben durch Anhang Ziff. 1 des BG vom 3. Okt. 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes, mit Wirkung seit 1. Jan. 2010 (AS 2009 6565; BBl 2008 4015 4035).
 
 ### Art. 18 Auskunftsrecht <a id="art-18"></a>
 
@@ -277,12 +277,12 @@ Die Kantone erstatten dem NDB unaufgefordert Meldung, wenn sie konkrete Gefährd
 
 <sup>6</sup> Registrierten Personen, die ein Auskunftsgesuch gestellt haben, wird beim Dahinfallen der Geheimhaltungsinteressen zur Wahrung der inneren Sicherheit, spätestens bei Ablauf der Aufbewahrungsdauer, nach Massgabe des DSG Auskunft erteilt, sofern dies nicht mit unverhältnismässigem Aufwand verbunden ist.
 
-[^art_18auskunftsrecht-1]: Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004, in Kraft seit 1. Juli 2006 (SR 152.3).
+[^art_18auskunftsrecht-1]: Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dez. 2004, in Kraft seit 1. Juli 2006 (AS 2006 2319; BBl 2003 1963).
 [^art_18auskunftsrecht-2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-[^art_18auskunftsrecht-3]: Fassung des zweiten und dritten Satzes gemäss Anhang Ziff. 1 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+[^art_18auskunftsrecht-3]: Fassung des zweiten und dritten Satzes gemäss Anhang Ziff. 1 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 [^art_18auskunftsrecht-4]: SR 235.1
-[^art_18auskunftsrecht-5]: Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004, in Kraft seit 1. Juli 2006 (SR 152.3).
-[^art_18auskunftsrecht-6]: Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004, in Kraft seit 1. Juli 2006 (SR 152.3).
+[^art_18auskunftsrecht-5]: Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dez. 2004, in Kraft seit 1. Juli 2006 (AS 2006 2319; BBl 2003 1963).
+[^art_18auskunftsrecht-6]: Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dez. 2004, in Kraft seit 1. Juli 2006 (AS 2006 2319; BBl 2003 1963).
 
 ## 4. Abschnitt: Personensicherheitsprüfungen
 
@@ -298,9 +298,12 @@ Die Kantone erstatten dem NDB unaufgefordert Meldung, wenn sie konkrete Gefährd
 
 <sup>2</sup> Die Kantone können für ihre Bediensteten, die unmittelbar bei Aufgaben des Bundes nach diesem Gesetz mitwirken, ebenfalls eine Sicherheitsprüfung durchführen. Sie können die Mitwirkung des NDB beanspruchen.
 
-<sup>3</sup> Die Sicherheitsprüfung wird durchgeführt, bevor das Amt oder die Funktion übertragen oder der Auftrag erteilt wird. Die zu prüfende Person muss der Durchführung der Prüfung zustimmen. In besonderen Fällen kann der Bundesrat die periodische Wiederholung vorsehen.
+<sup>3</sup> Die Sicherheitsprüfung wird durchgeführt, bevor das Amt oder die Funktion übertragen oder der Auftrag erteilt wird. Die zu prüfende Person muss der Durchführung der Prüfung zustimmen; vorbehalten bleibt Artikel 113 Absatz 1 Buchstabe d des Militärgesetzes vom 3. Februar 1995[^art_19personenkreis-1]. In besonderen Fällen kann der Bundesrat die periodische Wiederholung vorsehen.[^art_19personenkreis-2]
 
 <sup>4</sup> Der Bundesrat erlässt eine Liste der Ämter in der Bundesverwaltung und der Funktionen der Armee, für die eine Sicherheitsprüfung durchgeführt werden muss. Die Departementsvorsteher und der Bundeskanzler können in Ausnahmefällen Personen prüfen lassen, deren Amt oder Funktion noch nicht in der Liste aufgenommen ist, jedoch die Voraussetzungen nach Absatz 1 erfüllt.
+
+[^art_19personenkreis-1]: SR 510.10
+[^art_19personenkreis-2]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
 
 ### Art. 20 Prüfungsinhalt <a id="art-20"></a>
 
@@ -328,8 +331,8 @@ Die Kantone erstatten dem NDB unaufgefordert Meldung, wenn sie konkrete Gefährd
 <sup>5</sup> Der Bundesrat regelt die Einzelheiten der Sicherheitsprüfung, insbesondere die Einsichtsrechte der Betroffenen und der ernennenden Behörde, sowie Aufbewahrung, weitere Verwendung und Löschung der Daten.[^art_2-3]
 
 [^art_2-1]: SR 235.1
-[^art_2-2]: Fassung gemäss Ziff. II 1 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-[^art_2-3]: Zweiter Satz aufgehoben durch Ziff. II 1 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+[^art_2-2]: Fassung gemäss Ziff. II 1 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^art_2-3]: Zweiter Satz aufgehoben durch Ziff. II 1 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
 ## 5. Abschnitt: Aufgaben zum Schutz von Personen und Gebäuden
 
@@ -345,7 +348,7 @@ Die Kantone erstatten dem NDB unaufgefordert Meldung, wenn sie konkrete Gefährd
 
 [^art_2-4]: Ausdruck gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261). Diese Änderung wurde im ganzen Erlass berücksichtigt.
 [^art_2-5]: SR 364
-[^art_2-6]: Eingefügt durch Anhang Ziff. 1 des Zwangsanwendungsgesetzes vom 20. März 2008, in Kraft seit 1. Jan. 2009 (SR 364).
+[^art_2-6]: Eingefügt durch Anhang Ziff. 1 des Zwangsanwendungsgesetzes vom 20. März 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5463; BBl 2006 2489).
 
 ### Art. 23 Schutz der Bundesbehörden <a id="art-23"></a>
 
@@ -372,7 +375,7 @@ Die Kantone treffen in Absprache mit fedpol die Massnahmen auf ihrem Gebiet, die
 
 ## Abschnitt 5*a*:[^abschnitt_5a_massnahmen_gegen_gewalt_anl-1] Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-[^abschnitt_5a_massnahmen_gegen_gewalt_anl-1]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703 3709; BBl 2005 5613).
+[^abschnitt_5a_massnahmen_gegen_gewalt_anl-1]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703; BBl 2005 5613).
 
 ### Art. 24*a* Informationen über Gewalttätigkeiten anlässlich von Sportveranstaltungen <a id="art-24a"></a>
 
@@ -400,12 +403,12 @@ Die Kantone treffen in Absprache mit fedpol die Massnahmen auf ihrem Gebiet, die
 
 <sup>10</sup> Das Recht, Auskünfte über die Daten im Informationssystem zu bekommen, und das Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8 des Bundesgesetzes vom 19. Juni 1992[^art_24ainformationen-2] über den Datenschutz. Fedpol teilt der betroffenen Person die Erfassung und Löschung ihrer Daten im Informationssystem mit.
 
-[^art_24ainformationen-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5091 5092; BBl 2007 6465).
+[^art_24ainformationen-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
 [^art_24ainformationen-2]: SR 235.1
 
 ### Art. 24*b*[^art_24b-1] <a id="art-24b"></a>
 
-[^art_24b-1]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091 5092; BBl 2007 6465).
+[^art_24b-1]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
 
 ### Art. 24*c* Ausreisebeschränkung <a id="art-24c"></a>
 
@@ -423,31 +426,31 @@ Die Kantone treffen in Absprache mit fedpol die Massnahmen auf ihrem Gebiet, die
 
 <sup>6</sup> Die Ausreisebeschränkung wird im automatisierten Polizeifahndungssystem (RIPOL; Art. 15 des BG vom 13. Juni 2008[^art_2-8] über die polizeilichen Informationssysteme des Bundes) ausgeschrieben.[^art_2-9]
 
-[^art_2-7]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5091 5092; BBl 2007 6465).
+[^art_2-7]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
 [^art_2-8]: SR 361
-[^art_2-9]: Fassung gemäss Anhang 1 Ziff. 1 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
+[^art_2-9]: Fassung gemäss Anhang 1 Ziff. 1 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
 
 ### Art. 24*d* und 24*e*[^art_24d-1] <a id="art-24d"></a> <a id="art-24e"></a>
 
-[^art_24d-1]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091 5092; BBl 2007 6465).
+[^art_24d-1]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
 
 ### Art. 24*f*[^art_24funtere-1] Untere Altersgrenze <a id="art-24f"></a>
 
 Massnahmen nach Artikel 24*c* können nur gegen Personen verfügt werden, die das 12. Altersjahr vollendet haben.
 
-[^art_24funtere-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5091 5092; BBl 2007 6465).
+[^art_24funtere-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
 
 ### Art. 24*g*[^art_24gaufschiebende-1] Aufschiebende Wirkung <a id="art-24g"></a>
 
 Einer Beschwerde gegen eine Verfügung über Massnahmen nach Artikel 24*c* kommt aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn die Beschwerdeinstanz oder das Gericht diese in einem Zwischenentscheid ausdrücklich gewährt.
 
-[^art_24gaufschiebende-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5091 5092; BBl 2007 6465).
+[^art_24gaufschiebende-1]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
 
 ## 6. Abschnitt: Organisatorische Bestimmungen
 
 ### Art. 24*h*[^art_24h-1] <a id="art-24h"></a>
 
-[^art_24h-1]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091 5092; BBl 2007 6465).
+[^art_24h-1]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
 
 ### Art. 25 Parlamentarische Kontrolle <a id="art-25"></a>
 
@@ -491,13 +494,9 @@ Der Bundesrat vollzieht dieses Gesetz. Er erlässt die Ausführungsbestimmungen.
 
 ### Art. 31 Änderung bisherigen Rechts <a id="art-31"></a>
 
-Das Bundesgesetz vom 19. Juni 1992[^art_3-1] über den Datenschutz wird wie folgt geändert:
+…[^art_3-1]
 
-Art. 24
-
-Aufgehoben
-
-[^art_3-1]: SR 235.1
+[^art_3-1]: Die Änderung kann unter AS 1998 1546 konsultiert werden.
 
 ### Art. 32 Referendum und Inkrafttreten <a id="art-32"></a>
 
@@ -507,4 +506,4 @@ Aufgehoben
 
 Datum des Inkrafttretens:[^art_32referendum-1] 4. Abschnitt: 1. Januar 1999 alle übrigen Bestimmungen: 1. Juli 1998
 
-[^art_32referendum-1]: BRB vom 15. Juni 1998 (AS 1998 1558).
+[^art_32referendum-1]: BRB vom 15. Juni 1998
