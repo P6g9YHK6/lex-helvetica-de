@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [162.625](162.625%20Gesch%C3%A4ftsreglement%20der%20Rekurskommission%20f%C3%BCr%20Massnahmen%20gegen%C3%BCber%20Fahrzeugf%C3%BChrerinnen%E2%80%A6%20%28GeschR%20RKMF%29.md) | Geschäftsreglement der Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern | GeschR RKMF | 2011-01-01 | 2011-01-01 |
 | [162.626](162.626%20Gesch%C3%A4ftsreglement%20der%20Enteignungssch%C3%A4tzungskommission%20%28GeschR%20ESchK%29.md) | Geschäftsreglement der Enteignungsschätzungskommission | GeschR ESchK | 2011-01-01 | 2011-01-01 |
 | [162.627](162.627%20Gesch%C3%A4ftsreglement%20der%20Bodenverbesserungskommission%20%28GeschR%20BVK%29.md) | Geschäftsreglement der Bodenverbesserungskommission | GeschR BVK | 2011-01-01 | 2011-01-01 |
+| [162.628](162.628%20Reglement%20%C3%BCber%20die%20Archivf%C3%BChrung%20des%20Verwaltungsgerichts%20und%20der%20%C3%BCbrigen%E2%80%A6%20%28ArchR%20VG%29.md) | Reglement über die Archivführung des Verwaltungsgerichts und der übrigen verwaltungsunabhängigen Justizbehörden | ArchR VG | 2011-01-01 | 2011-01-01 |
