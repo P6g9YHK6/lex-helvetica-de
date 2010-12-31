@@ -4,26 +4,26 @@ nr: "894b"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 short: "SEV"
 link: "https://srl.lu.ch/app/de/texts_of_law/894b"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2020-01-07"
 in_force_since: "1995-07-01"
 source_format: "pdf"
 ---
 
-# Nr. 894b Verordnung zum Gesetz über soziale Einrichtungen 
+## Nr. 894b Verordnung zum Gesetz über soziale Einrichtungen 
 
-## vom 11. Dezember 2007* (Stand 1. Januar 2010)
+## vom 11. Dezember 2007 * (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 4 Absatz 1a, 5 Absatz 2c und d, 9 Absatz 2, 12 Absatz 2, 13 Absatz 3, 14, 16, 17 Absatz 1, 18 Absatz 2, 19 Absatz 2, 20 Absatz 2, 22 Absatz 2, 23 Absatz 1, 26 Absatz 1, 30 und 35 Absatz 4 des Gesetzes über soziale Einrichtungen vom 19. März 2007[^vom_11_dezember_2007_stand_1_januar_2010-1] und Artikel 10 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002 / 14. September 2007[^vom_11_dezember_2007_stand_1_januar_2010-2],[^vom_11_dezember_2007_stand_1_januar_2010-3] auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 4 Absatz 1a, 5 Absatz 2c und d, 9 Absatz 2, 12 Absatz 2, 13 Absatz 3, 14, 16, 17 Absatz 1, 18 Absatz 2, 19 Absatz 2, 20 Absatz 2, 22 Absatz 2, 23 Absatz 1, 26 Absatz 1, 30 und 35 Absatz 4 des Gesetzes über soziale Einrichtungen vom 19. März 2007[^vom_11_dezember_2007_stand_1_januar_2011-1] und Artikel 10 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002 / 14. September 2007[^vom_11_dezember_2007_stand_1_januar_2011-2],[^vom_11_dezember_2007_stand_1_januar_2011-3] auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_januar_2010-1]: SRL Nr. 894
-[^vom_11_dezember_2007_stand_1_januar_2010-2]: SRL Nr. 896
-[^vom_11_dezember_2007_stand_1_januar_2010-3]: Fassung des Ingresses gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 468). 
+[^vom_11_dezember_2007_stand_1_januar_2011-1]: SRL Nr. 894
+[^vom_11_dezember_2007_stand_1_januar_2011-2]: SRL Nr. 896
+[^vom_11_dezember_2007_stand_1_januar_2011-3]: Fassung des Ingresses gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 468). 
 
 ## I. Organisation und Zuständigkeiten
 
@@ -35,7 +35,7 @@ beschliesst:
 
 Dienststelle Soziales und Gesellschaft
 
-<sup>1</sup> Die Dienststelle Soziales und Gesellschaft a. ist Geschäftsstelle der Kommission für soziale Einrichtungen und bereitet deren Geschäfte vor, b. ist kantonale Verbindungsstelle gemäss Artikel 10 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002<sup>6</sup> und der Strafgesetzgebung des Bundes, c. führt die Liste der anerkannten sozialen Einrichtungen gemäss Artikel 2 IVSE und § 2 des Gesetzes über soziale Einrichtungen vom 19. März 2007<sup>7</sup> (im Folgenden Gesetz), d. erteilt Kostenübernahmegarantien für Aufenthalte betreuungsbedürftiger Personen in ausserkantonalen sozialen Einrichtungen, prüft und begleicht die Rechnungen und fordert die geschuldeten Beiträge von den jeweiligen Gemeinden und kantonalen Stellen ein, e. ist zuständige kantonale Stelle für die Erteilung von Kostenübernahmegarantien beim freiwilligen Eintritt und für die Abgabe von Empfehlungen bei der Einweisung von betreuungsbedürftigen Personen in anerkannte soziale Einrichtungen, f. prüft, ob die anerkannte soziale Einrichtung zu einer Aufnahme zu verpflichten ist, wenn keine Einigung mit der betreuungsbedürftigen Person erzielt werden kann, g. ist zuständige kantonale Stelle für den Erlass einer Verfügung bei Streitigkeiten über den Bestand von Beitragsforderungen sowie die Höhe, die Bevorschussung und die Zahlung von Beiträgen gemäss den §§ 28 und 31–33 des Gesetzes, h. ist zuständige kantonale Stelle für die Verfügung der sofortigen Schliessung einer anerkannten sozialen Einrichtung, wenn für die betreuten Personen eine ernsthafte Gefahr besteht, i. führt das Sekretariat der Schlichtungsstelle.
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft a. ist Geschäftsstelle der Kommission für soziale Einrichtungen und bereitet deren Geschäfte vor, b. ist kantonale Verbindungsstelle gemäss Artikel 10 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002<sup>6</sup>  und der Strafgesetzgebung des Bundes, c. führt die Liste der anerkannten sozialen Einrichtungen gemäss Artikel 2 IVSE und § 2 des Gesetzes über soziale Einrichtungen vom 19. März 2007 <sup>7</sup>  (im Folgenden Gesetz), d. erteilt Kostenübernahmegarantien für Aufenthalte betreuungsbedürftiger Personen in ausserkantonalen sozialen Einrichtungen, prüft und begleicht die Rechnungen und fordert die geschuldeten Beiträge von den jeweiligen Gemeinden und kantonalen Stellen ein, e. ist zuständige kantonale Stelle für die Erteilung von Kostenübernahmegarantien beim freiwilligen Eintritt und für die Abgabe von Empfehlungen bei der Einweisung von betreuungsbedürftigen Personen in anerkannte soziale Einrichtungen, f. prüft, ob die anerkannte soziale Einrichtung zu einer Aufnahme zu verpflichten ist, wenn keine Einigung mit der betreuungsbedürftigen Person erzielt werden kann, g. ist zuständige kantonale Stelle für den Erlass einer Verfügung bei Streitigkeiten über den Bestand von Beitragsforderungen sowie die Höhe, die Bevorschussung und die Zahlung von Beiträgen gemäss den §§ 28 und 31–33 des Gesetzes, h. ist zuständige kantonale Stelle für die Verfügung der sofortigen Schliessung einer anerkannten sozialen Einrichtung, wenn für die betreuten Personen eine ernsthafte Gefahr besteht, i. führt das Sekretariat der Schlichtungsstelle.
 
 <sup>2</sup> Die Kosten der Dienststelle Soziales und Gesellschaft werden nach § 28 Absatz 1c des Gesetzes von Kanton und Gemeinden gemeinsam je hälftig getragen.
 
@@ -107,9 +107,11 @@ Befristung Die Anerkennung ist auf vier Jahre befristet.
 
 #### § 10 <a id="art-10"></a>
 
+### sinngemäss zur Anwendung.
+
 #### § 11 <a id="art-11"></a>
 
-Rückerstattung des Vermögens beim Wegfall der Anerkennung Für die Rückforderung des Vermögens beim Wegfall der Anerkennung kommt § 26 des Staatsbeitragsgesetzes vom 17. September 1996[^art_11-1] sinngemäss zur Anwendung.
+Rückerstattung des Vermögens beim Wegfall der Anerkennung Für die Rückforderung des Vermögens beim Wegfall der Anerkennung kommt § 26 des Staatsbeitragsgesetzes vom 17. September 1996[^art_11-1]
 
 [^art_11-1]: SRL Nr. 601
 
@@ -189,9 +191,11 @@ c. Kosten für individuelle ärztliche und zahnärztliche Behandlung sowie für 
 
 ## 3. Anrechenbarer Betriebsertrag
 
-### § 22 <a id="art-22"></a>
+### (Kontengruppe 62),
 
-<sup>1</sup> Als anrechenbarer Ertrag gelten die betriebseigenen Erträge. Dies sind insbesondere a.  Kostgelder, Selbstbehalte der Gemeinden und Kostenbeteiligungen der erwachsenen Personen mit Behinderungen (Kontengruppen 60 und 61), b. Erträge aus anderen Leistungen, insbesondere Ausbildungsbeiträge und Leistungen nach dem Bundesgesetz über die Krankenversicherung[^art_22-1] (Kontengruppe 62), c. Erträge aus Dienstleistungen, Handel und Produktion (Kontengruppe 63), d. übrige Erträge aus Leistungen an Betreute (Kontengruppe 65), e. Miet- und Kapitalzinsertrag (Kontengruppe 66), f. Erträge aus Nebenbetrieben (Kontengruppe 67), g. Erträge aus Leistungen an Personal und Dritte (Kontengruppe 68), h. Betriebsbeiträge und Spenden (Kontengruppe 69).
+#### § 22 <a id="art-22"></a>
+
+<sup>1</sup> Als anrechenbarer Ertrag gelten die betriebseigenen Erträge. Dies sind insbesondere a.  Kostgelder, Selbstbehalte der Gemeinden und Kostenbeteiligungen der erwachsenen Personen mit Behinderungen (Kontengruppen 60 und 61), b. Erträge aus anderen Leistungen, insbesondere Ausbildungsbeiträge und Leistungen nach dem Bundesgesetz über die Krankenversicherung[^art_22-1] c. Erträge aus Dienstleistungen, Handel und Produktion (Kontengruppe 63), d. übrige Erträge aus Leistungen an Betreute (Kontengruppe 65), e. Miet- und Kapitalzinsertrag (Kontengruppe 66), f. Erträge aus Nebenbetrieben (Kontengruppe 67), g. Erträge aus Leistungen an Personal und Dritte (Kontengruppe 68), h. Betriebsbeiträge und Spenden (Kontengruppe 69).
 
 <sup>2</sup> Zu erwartende Beiträge sind am Jahresende abzugrenzen. Differenzen zu den abgegrenzten Beiträgen sind im Zeitpunkt der Zahlung der laufenden Rechnung zu belasten oder gutzuschreiben.
 
@@ -229,7 +233,7 @@ Verluste
 
 10
 
-sozialen Einrichtungen sind bei gleicher Indikation einheitliche Leistungspauschalen anzustreben.
+<sup>3</sup> Innerhalb einer anerkannten sozialen Einrichtung sind die Leistungspauschalen bei gleicher Indikation der betreuungsbedürftigen Personen einheitlich. In allen anerkannten sozialen Einrichtungen sind bei gleicher Indikation einheitliche Leistungspauschalen anzustreben.
 
 <sup>4</sup> Bei der Festlegung der Leistungspauschale für anerkannte Sonderschulinternate ist die Abgrenzung der Leistungen des Internatsbereichs von jenen des Schulbereichs zwischen der Dienststelle Soziales und Gesellschaft und der Dienststelle Volksschulbildung zu klären.
 
@@ -303,7 +307,7 @@ Freie Plätze
 
 ### § 34 <a id="art-34"></a>
 
-Höhe der Beiträge Die Höhe des Kostgeldes, des Selbstbehaltes der Gemeinde und der Kostenbeteiligung der erwachsenen Personen mit Behinderungen richtet sich nach dem Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen (Beitragsbeschluss) vom 11. Dezember 2007[^art_34-1].
+Höhe der Beiträge Die Höhe des Kostgeldes, des Selbstbehaltes der Gemeinde und der Kostenbeteiligung der erwachsenen Personen mit Behinderungen richtet sich nach dem Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen (Beitragsbeschluss) vom 11. Dezember 2007[^art_34-1] .
 
 [^art_34-1]: G 2007 558 (SRL Nr. 894c)
 
@@ -347,6 +351,10 @@ Zuständigkeit Die Schlichtungsstelle kann bei Streitigkeiten aus einem Betreuun
 
 14
 
+<sup>4</sup> Über die Verhandlung wird ein Protokoll geführt. Das Protokoll enthält a. das Datum der Anrufung der Schlichtungsstelle sowie Ort und Zeit der Verhandlung, b. die Zusammensetzung der Schlichtungsstelle, c. die Bezeichnung der Parteien und ihrer Vertretungen sowie die Namen der erschienenen Personen, d. die Begehren der Parteien, e. das Ergebnis der Schlichtungsverhandlung und eine allfällige Empfehlung der Schlichtungsstelle, f. die Unterschriften der Parteien und der protokollführenden Person.[^art_40-1]
+
+[^art_40-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+
 #### § 41 <a id="art-41"></a>
 
 Abschluss des Verfahrens
@@ -371,8 +379,12 @@ Entschädigung der Schlichtungsstelle
 
 ### § 44 <a id="art-44"></a>
 
-Aufhebung der Verordnung zum Heimfinanzierungsgesetz Die Verordnung zum Heimfinanzierungsgesetz vom 19. Dezember 1989[^art_44-1] wird aufgehoben.
-
-[^art_44-1]: G 1990 267 (SRL Nr. 894c)
+15
 
 ### § 45 <a id="art-45"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. Januar 2008 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 11. Dezember 2007
+
+Im Namen des Regierungsrates Schultheiss: Yvonne Schärli-Gerig Staatsschreiber: Viktor Baumeler

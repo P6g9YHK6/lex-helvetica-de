@@ -4,25 +4,25 @@ nr: "721"
 title: "Fischereiverordnung"
 short: "FiV"
 link: "https://srl.lu.ch/app/de/texts_of_law/721"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "1997-11-21"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Nr. 721 Fischereiverordnung 
+## Nr. 721 Fischereiverordnung 
 
-## vom 21. November 1997* (Stand 1. Januar 2009)
+## vom 21. November 1997* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 5a Absätze 1 und 2, 5b Absatz 4, 10 Absatz 5, 12 Absatz 4, 17 Absatz 3, 20 Absatz 1, 22, 29, 31 und 38 Absatz 1 des Fischereigesetzes vom 30. Juni 1997[^vom_21_november_1997_stand_1_januar_2009-1],[^vom_21_november_1997_stand_1_januar_2009-2] auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf die §§ 5a Absätze 1 und 2, 5b Absatz 4, 10 Absatz 5, 12 Absatz 4, 17 Absatz 3, 20 Absatz 1, 22, 29, 31 und 38 Absatz 1 des Fischereigesetzes vom 30. Juni 1997[^vom_21_november_1997_stand_1_januar_2011-1],[^vom_21_november_1997_stand_1_januar_2011-2] auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_21_november_1997_stand_1_januar_2009-1]: SRL Nr. 720
-[^vom_21_november_1997_stand_1_januar_2009-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202). 
+[^vom_21_november_1997_stand_1_januar_2011-1]: SRL Nr. 720
+[^vom_21_november_1997_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -32,19 +32,18 @@ Geltungsbereich
 
 <sup>1</sup> Diese Verordnung gilt für den im Fischereigesetz vom 30. Juni 1997[^art_1-1] umschriebenen Geltungsbereich.[^art_1-2]
 
-<sup>2</sup> Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen in den interkantonalen Vereinbarungen über die Fischerei im Vierwaldstättersee, im Zugersee und im Hallwilersee[^art_1-3].
+<sup>2</sup> Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen in den interkantonalen Vereinbarungen über die Fischerei im Vierwaldstättersee, im Zugersee und im Hallwilersee .
+
+<sup>5</sup>
 
 [^art_1-1]: SRL Nr. 720. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
-[^art_1-3]: SRL Nrn. 722, 723, 724 und 724a
 
-### § 1a[^art_1a-1] <a id="art-1a"></a>
+### § 1a <a id="art-1a"></a>
 
 2
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald nimmt die im Fischereigesetz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr.
-
-[^art_1a-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
 
 ### § 2[^art_2-1] <a id="art-2"></a>
 
@@ -78,25 +77,26 @@ Freihändige Verpachtung Bewirbt sich nur eine Bewerbergruppe um die Pacht eines
 
 [^art_5-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
 
-## III. Anforderungen an Personen im Umgang mit Fischen und Krebsen[^iii_anforderungen_an_personen_im_umgang-1] 
+## III. Anforderungen an Personen im Umgang mit Fischen und Krebsen[^iii_anforderungen_an_personen_im_umgang-1]
 
 [^iii_anforderungen_an_personen_im_umgang-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442).
 
-### § 6[^art_6-1] <a id="art-6"></a>
+### . 14
+
+#### § 6 [^art_6-1] <a id="art-6"></a>
 
 Sachkundenachweis
 
-<sup>1</sup> Die Anforderungen an Personen im Umgang mit Fischen und Krebsen richten sich nach Artikel 97 der Tierschutzverordnung vom 23. April 2008[^art_6-2].
+<sup>1</sup> Die Anforderungen an Personen im Umgang mit Fischen und Krebsen richten sich nach Artikel 97 der Tierschutzverordnung vom 23. April 2008
 
-<sup>2</sup> Als Sachkundenachweis im Sinn von Artikel 5a der Verordnung zum Bundesgesetz über die Fischerei vom 24. November 1993[^art_6-3] gilt das Schweizer Sportfischerbrevet.
+<sup>2</sup> Als Sachkundenachweis im Sinn von Artikel 5a der Verordnung zum Bundesgesetz über die Fischerei vom 24. November 1993 [^art_6-2]  gilt das Schweizer Sportfischerbrevet.
 
 <sup>3</sup> Die Dienststelle Landwirtschaft und Wald entscheidet über die Gleichwertigkeit anderer Ausweise von Sportfischerinnen und -fischern sowie der Ausweise von anerkannten Fischereischulen für die Berufsfischerei.
 
 [^art_6-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442).
-[^art_6-2]: SR 455.1
-[^art_6-3]: SR 923.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_6-2]: SR 923.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-### § 7[^art_7-1] <a id="art-7"></a>
+#### § 7[^art_7-1] <a id="art-7"></a>
 
 [^art_7-1]: Aufgehoben durch Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442). 
 
@@ -112,9 +112,9 @@ Sachkundenachweis
 
 <sup>4</sup> Für die Ausstellung von Ausweisen über die Fischereiberechtigung werden folgende Bearbeitungsgebühren erhoben: a. 25 Franken bei der erstmaligen Abgabe, b. 15 Franken für die jährliche Erneuerung.<sup>17</sup>
 
-### § 9<sup>18</sup> <a id="art-918"></a>
+### § 9 <sup>18</sup> <a id="art-9"></a>
 
-Ausweise für Pachtgewässer Es werden folgende Ausweise ausgestellt: a. Pachtkarte: wird an Pächterinnen und Pächter abgegeben, b. Gastkarte: wird an Gäste abgegeben und berechtigt diese während eines Jahres zur Ausübung der Fischerei nach den Anordnungen der Pächterinnen und Pächter, c. Inhaberkarte: wird an Pächterinnen und Pächter abgegeben und berechtigt diese dazu, während eines Jahres einen Begleiter oder eine Begleiterin fischen zu lassen<sup>19</sup>.
+Ausweise für Pachtgewässer Es werden folgende Ausweise ausgestellt: a. Pachtkarte: wird an Pächterinnen und Pächter abgegeben, b. Gastkarte: wird an Gäste abgegeben und berechtigt diese während eines Jahres zur Ausübung der Fischerei nach den Anordnungen der Pächterinnen und Pächter, c. Inhaberkarte: wird an Pächterinnen und Pächter abgegeben und berechtigt diese dazu, während eines Jahres einen Begleiter oder eine Begleiterin fischen zu lassen<sup>19</sup> .
 
 ### 5
 
@@ -265,11 +265,17 @@ Erlaubte Hilfsgeräte Als Hilfsgeräte dürfen eingesetzt werden: a. der Feumer 
 
 8
 
+<sup>2</sup> …[^art_20-1]
+
+[^art_20-1]: Aufgehoben durch Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442). 
+
 ### Vierwaldstätter-, Zuger- und Hallwilersee
+
+### .
 
 #### § 21 <a id="art-21"></a>
 
-<sup>1</sup> Für die Berufs- und die Sportfischerei im Vierwaldstätter-, im Zuger- und im Hallwilersee gelten für den Einsatz von Fang- und Hilfsgeräten sowie für die Anwendung von Fangmethoden die Bestimmungen der betreffenden interkantonalen Vereinbarungen[^art_21-1].
+<sup>1</sup> Für die Berufs- und die Sportfischerei im Vierwaldstätter-, im Zuger- und im Hallwilersee gelten für den Einsatz von Fang- und Hilfsgeräten sowie für die Anwendung von Fangmethoden die Bestimmungen der betreffenden interkantonalen Vereinbarungen[^art_21-1]
 
 <sup>2</sup> In der Horwerbucht des Vierwaldstättersees ist die Schleppfischerei verboten.
 
@@ -296,7 +302,7 @@ Erlaubte Hilfsgeräte Als Hilfsgeräte dürfen eingesetzt werden: a. der Feumer 
 <sup>4</sup> Der Handel mit Köderfischen ist verboten.
 
 [^art_23-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442).
-[^art_23-2]: Die Höhe der Bewirtschaftungsbeiträge wird bei jeder Verpachtung, mindestens aber alle acht Jahre, durch die Dienststelle Landwirtschaft und Wald festgelegt.36 
+[^art_23-2]: Die Höhe der Bewirtschaftungsbeiträge wird bei jeder Verpachtung, mindestens aber alle acht Jahre, durch die Dienststelle Landwirtschaft und Wald festgelegt.36
 
 ### Fischen mit Köderfischen
 
@@ -360,15 +366,23 @@ Kantonale Fischereiaufseherinnen und -aufseher
 
 <sup>1</sup> Die kantonalen Fischereiaufseherinnen und -aufseher überwachen die Einhaltung der eidgenössischen und der kantonalen Vorschriften über die Fischerei.
 
-<sup>2</sup> Bei begründetem Verdacht der Widerhandlung gegen fischereirechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und alle ihnen bekannten Vergehen und Übertretungen dem Amtsstatthalteramt anzuzeigen.
+<sup>2</sup> Bei begründetem Verdacht der Widerhandlung gegen fischereirechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und alle ihnen bekannten Vergehen und Übertretungen den Strafverfolgungsbehörden anzuzeigen.[^art_31-1]
 
 <sup>3</sup> Sie weisen sich über ihre Berechtigung aus.
 
 <sup>4</sup> Die weiteren Befugnisse und Pflichten sind in den Stellenbeschreibungen festgehalten.
 
+[^art_31-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+
 ### 11
 
 #### § 32 <a id="art-32"></a>
+
+<sup>3</sup> Bei begründetem Verdacht der Widerhandlung gegen fischereirechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und alle ihnen bekannten Vergehen und Übertretungen den Strafverfolgungsbehörden anzuzeigen.[^art_32-1]
+
+<sup>4</sup> Sie weisen sich über ihre Berechtigung aus.
+
+[^art_32-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 #### § 33[^art_33-1] <a id="art-33"></a>
 
@@ -388,7 +402,7 @@ Die Dienststelle Landwirtschaft und Wald sorgt für die Information und Beratung
 
 ### § 35 <a id="art-35"></a>
 
-Übertretungen Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Busse[^art_35-1] bestraft.
+Übertretungen Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Busse[^art_35-1]  bestraft.
 
 [^art_35-1]: Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
 
@@ -400,10 +414,10 @@ Die Dienststelle Landwirtschaft und Wald sorgt für die Information und Beratung
 
 ### § 37 <a id="art-37"></a>
 
-Inkrafttreten Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes<sup>43</sup> am 1. Januar 1998 in Kraft. Sie ist zu veröffentlichen.
+Inkrafttreten Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes<sup>45</sup>  am 1. Januar 1998 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 21. November 1997
 
 Im Namen des Regierungsrates Schultheiss: Brigitte Mürner Staatsschreiber: Viktor Baumeler
 
-<sup>43</sup> <sup>Vom Bund am 22. Januar 1998 genehmigt.</sup>
+<sup>45</sup> <sup>Vom Bund am 22. Januar 1998 genehmigt.</sup>
