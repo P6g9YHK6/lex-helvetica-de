@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 156](https://img.shields.io/badge/Erlasse-156-A3261F)
+![Erlasse: 157](https://img.shields.io/badge/Erlasse-157-A3261F)
 
 ## Erlasse
 
@@ -155,6 +155,7 @@
 | [412.101.221.49](412.101.221.49%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Industriekeramikerin-Industriekeramiker%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Industriekeramikerin/Industriekeramiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5829](https://fedlex.data.admin.ch/eli/oc/2010/828)) |
 | [412.101.221.50](412.101.221.50%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Mediamatikerin-Mediamatiker%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Mediamatikerin/Mediamatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 6009](https://fedlex.data.admin.ch/eli/oc/2010/866)) |
 | [412.101.221.51](412.101.221.51%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 27. Oktober 2010 über die berufliche Grundbildung Bäckerin-Konditorin-Confiseurin/Bäcker-Konditor-Confiseur mit eidgenössischem Berufsattest (EBA) |  | 2011-01-01 | 2011-01-01 ([AS 2010 6011](https://fedlex.data.admin.ch/eli/oc/2010/867)) |
+| [412.101.221.52](412.101.221.52%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Industriepolsterin-Industriepolsterer%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Industriepolsterin/Industriepolsterer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 6013](https://fedlex.data.admin.ch/eli/oc/2010/868)) |
 | [412.101.221.57](412.101.221.57%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Assistentin%20Gesundheit%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 20. Dezember 2010 über die berufliche Grundbildung Assistentin Gesundheit und Soziales/Assistent Gesundheit und Soziales mit eidgenössischem Berufsattest (EBA) |  | 2010-08-01 | 2010-08-01 ([AS 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20BBT%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%20Grundbildung.md) | Verordnung des BBT über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20EVD%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des EVD über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2010-11-01 ([AS 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
