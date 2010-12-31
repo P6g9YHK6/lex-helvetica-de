@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [350](350%20Gesetz%20%C3%BCber%20die%20Versicherung%20von%20Geb%C3%A4uden%20und%20Grundst%C3%BCcken%20%28Sachversicherungsgesetz%29.md) | Gesetz über die Versicherung von Gebäuden und Grundstücken | Sachversicherungsgesetz | 2003-01-01 | 2003-01-01 |
+| [350](350%20Gesetz%20%C3%BCber%20die%20Versicherung%20von%20Geb%C3%A4uden%20und%20Grundst%C3%BCcken%20%28Sachversicherungsgesetz%29.md) | Gesetz über die Versicherung von Gebäuden und Grundstücken | Sachversicherungsgesetz | 2003-01-01 | 2011-01-01 |
 | [350.11](350.11%20Verordnung%20zum%20Sachversicherungsgesetz%20%28GVV%20BL%29.md) | Verordnung zum Sachversicherungsgesetz | GVV BL | 2002-01-01 | 2007-01-01 |
 | [350.111](350.111%20Reglement%20zum%20Sachversicherungsgesetz%20%28Geb%C3%A4udeversicherungsreglement%2C%20GebVR%29.md) | Reglement zum Sachversicherungsgesetz | Gebäudeversicherungsreglement, GebVR | 2002-01-01 | 2010-01-01 |
 | [350.112](350.112%20Reglement%20%C3%BCber%20den%20Pr%C3%A4mienzuschlags-Tarif%20%28Grundst%C3%BCckversicherungsreglement%2C%20GstVR%29.md) | Reglement über den Prämienzuschlags-Tarif | Grundstückversicherungsreglement, GstVR | 1999-01-01 | 2010-01-01 |
