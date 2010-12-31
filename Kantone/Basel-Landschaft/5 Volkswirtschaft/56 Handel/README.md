@@ -12,6 +12,6 @@
 | [562.2](562.2%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1970-01-01 | 1970-01-01 |
 | [562.21](562.21%20Regierungsratsbeschluss%20zur%20Interkantonalen%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Regierungsratsbeschluss zur Interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) |  | 1998-01-01 | 1998-01-01 |
 | [562.3](562.3%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md) | Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse | IVTH | 2003-02-04 | 2003-02-04 |
-| [563.1](563.1%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Verordnung zum Bundesgesetz über das Messwesen |  | 1985-07-01 | 1985-07-01 |
+| [563.1](563.1%20Dekret%20zum%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Dekret zum Bundesgesetz über das Messwesen |  | 1985-07-01 | 2011-01-01 |
 | [564.1](564.1%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20eidgen%C3%B6ssischen%20Preisvorschriften.md) | Verordnung über den Vollzug der eidgenössischen Preisvorschriften |  | 1987-05-01 | 1987-05-01 |
 | [566.1](566.1%20Verordnung%20%C3%BCber%20explosionsgef%C3%A4hrliche%20Stoffe.md) | Verordnung über explosionsgefährliche Stoffe |  | 1982-01-01 | 1982-01-01 |
