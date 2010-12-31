@@ -3,12 +3,14 @@ canton: "BL"
 nr: "540"
 title: "Gastgewerbegesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/540"
-version_date: "2010-07-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2003-06-05"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
+
+2
 
 # Gastgewerbegesetz b. das Beherbergen von Gästen in Ferienwohnungen und -häusern sowie auf
 
@@ -75,7 +77,7 @@ das Personal;
 
 <sup>1</sup> Die Erteilung einer Bewilligung nach § 4 Absatz 1 Buchstabe a setzt das Bestehen einer Fachprüfung voraus (Fähigkeitsausweis). In der Volksabstimmung vom 30. November 2003 angenommen. Die Prüfungsbedingungen, die Prüfungsfächer und die Organisation der Prüfun- GS 29.276, SGS 100
 
-85 - 1.9.2010
+86 - 1.1.2011 4
 
 | gen werden in der Verordnung geregelt. Der Regierungsrat erlässt die Ver- | § 10 | Rauchverbot in Innenräumen |
 |---|---|---|
@@ -135,103 +137,108 @@ gewesen sind und diesen oder einen gleichartigen Betrieb den gesetzlichen
 
 Fassung vom 17. Mai 2009 (GS 36.1163), in Kraft seit 1. Mai 2010 (Gesetzesinitiative).
 
-85 - 1.9.2010 5 6
+86 - 1.1.2011 5 6
 
-Bei besonderen, auf die Gemeinde bezogenen Ereignissen kann der Gemeinde- a. an Betrunkene; rat längere Öffnungszeiten für alle Betriebe in der Gemeinde bewilligen. Die b. mittels Automaten; Justiz-, Polizei- und Militärdirektion ist umgehend zu orientieren. c. auf der Strasse, ausgenommen im Rahmen von Anlässen nach § 4 Absatz 1 Buchstabe c;
+| Bei besonderen, auf die Gemeinde bezogenen Ereignissen kann der Gemeinde- | c. | auf der Strasse, ausgenommen im Rahmen von Anlässen nach § 4 Absatz 1 |
+|---|---|---|
+| rat längere Öffnungszeiten für alle Betriebe in der Gemeinde bewilligen. Die | Buchstabe c; |
+
+Justiz-, Polizei- und Militärdirektion ist umgehend zu orientieren. d. in Jugendclubwirtschaften;
+
+- e. in öffentlichen Badeanlagen, ausgenommen im Rahmen von Anlässen nach
 
 ### § 15<sup>1</sup> <a id="art-151"></a>
 
-- d. in Jugendclubwirtschaften;
-- e. in öffentlichen Badeanlagen, ausgenommen im Rahmen von Anlässen nach
+§ 4 Absatz 1 Buchstabe c und unter Wahrung der erforderlichen Sicherheitsvorkehren.
 
-### § 16 <a id="art-16"></a>
+### § 16 Preise alkoholfreier Getränke <a id="art-16"></a>
 
-Preise alkoholfreier Getränke § 4 Absatz 1 Buchstabe c und unter Wahrung der erforderlichen Sicherheitsvorkehren. Bei Betrieben oder Anlässen mit Alkoholabgabe müssen mindestens 2 alkoholfreie Kaltgetränke preisgünstiger angeboten werden als das billigste alkoholhalti- <sup>2</sup>  Gemäss Bundesrecht dürfen gebrannte Wasser nicht an Personen unter 18 ge Getränk gleicher Menge. Jahren und gegorene Getränke nicht an Personen unter 16 Jahren abgegeben werden. In Zweifelsfällen haben sich die verantwortliche Person beziehungsweise ihre Mitarbeiterinnen und Mitarbeiter anhand eines amtlichen Ausweises über das
+<sup>2</sup> Gemäss Bundesrecht dürfen gebrannte Wasser nicht an Personen unter 18 Bei Betrieben oder Anlässen mit Alkoholabgabe müssen mindestens 2 alkohol- Jahren und gegorene Getränke nicht an Personen unter 16 Jahren abgegeben freie Kaltgetränke preisgünstiger angeboten werden als das billigste alkoholhaltiwerden. In Zweifelsfällen haben sich die verantwortliche Person beziehungsweise ge Getränk gleicher Menge. ihre Mitarbeiterinnen und Mitarbeiter anhand eines amtlichen Ausweises über das Alter zu vergewissern.
 
-### § 17 Meldescheine <a id="art-17"></a>
+### § 17 <a id="art-17"></a>
 
-Alter zu vergewissern.
+Meldescheine <sup>3</sup>  Die Bestimmungen dieses Paragraphen gelten auch für Betriebe mit Alkohol-
 
-<sup>1</sup> Die Beherbergungsbetriebe sind verpflichtet, von jedem der bei ihnen logieren-
+<sup>1</sup> verkauf ohne Ausschank. Die Beherbergungsbetriebe sind verpflichtet, von jedem der bei ihnen logierenden Gäste einen Meldeschein ausfüllen zu lassen und diesen innert 24 Stunden der Polizei Basel-Landschaft zuzuleiten.
 
-<sup>3</sup> Die Bestimmungen dieses Paragraphen gelten auch für Betriebe mit Alkoholden Gäste einen Meldeschein ausfüllen zu lassen und diesen innert 24 Stunden verkauf ohne Ausschank. der Polizei Basel-Landschaft zuzuleiten.
+| 2 | D. | Verfahren |
+|---|---|---|
 
-<sup>2</sup> Die Gäste sind verpflichtet, die Meldescheine vollständig und wahrheitsgetreu
-
-## D. Verfahren
-
-auszufüllen.
+Die Gäste sind verpflichtet, die Meldescheine vollständig und wahrheitsgetreu auszufüllen.
 
 ### § 19 Zuständige Gemeinwesen und Behörden <a id="art-19"></a>
 
 Die Bewilligung wird erteilt:
 
-## Abgabe alkoholischer Getränke<sup>2</sup> C.
+| Abgabe alkoholischer Getränke2 | a. | für Betriebe nach den §§ 4 Absatz 1 Buchstaben a und b sowie 18 von der |
+|---|---|---|
 
-- a. für Betriebe nach den §§ 4 Absatz 1 Buchstaben a und b sowie 18 von der Justiz-, Polizei- und Militärdirektion.
+## C.
+
+Justiz-, Polizei- und Militärdirektion.
+
+- b. für Anlässe nach § 4 Absatz 1 Buchstabe c von der Gemeinde, in welcher
 
 ## Bewilligungspflicht<sup>3</sup>
 
 ### § 18 <a id="art-18"></a>
 
-- b. für Anlässe nach § 4 Absatz 1 Buchstabe c von der Gemeinde, in welcher
+der Anlass stattfinden soll.
 
-<sup>1</sup> Die gewerbsmässige Abgabe von alkoholischen Getränken ist bewilligungsder Anlass stattfinden soll. pflichtig.<sup>4</sup>
+<sup>1</sup> Die gewerbsmässige Abgabe von alkoholischen Getränken ist bewilligungspflichtig.<sup>4</sup>
 
-<sup>2</sup> Die Bewilligung bezeichnet einen bestimmten Betrieb und eine bestimmte, für
-
-| die Betriebsführung verantwortliche natürliche und handlungsfähige Person. Die | § 20 | Publikation der Gesuche, Einsprachefrist; Vorentscheid |
+| 2 | § 20 | Publikation der Gesuche, Einsprachefrist; Vorentscheid |
 |---|---|---|
 
-übrigen im Betrieb arbeitenden Personen sind nach Massgabe ihres Aufgaben-
+Die Bewilligung bezeichnet einen bestimmten Betrieb und eine bestimmte, für
 
-<sup>1</sup> Gesuche um Bewilligungen nach § 4 Absatz 1 Buchstaben a und b werden im bereichs ebenfalls für die Einhaltung der Vorschriften verantwortlich. kantonalen Amtsblatt veröffentlicht. Wechselt nur die verantwortliche Person,
+<sup>1</sup> die Betriebsführung verantwortliche natürliche und handlungsfähige Person. Die Gesuche um Bewilligungen nach § 4 Absatz 1 Buchstaben a und b werden im übrigen im Betrieb arbeitenden Personen sind nach Massgabe ihres Aufgaben- kantonalen Amtsblatt veröffentlicht. Wechselt nur die verantwortliche Person, bereichs ebenfalls für die Einhaltung der Vorschriften verantwortlich. erfolgt keine Publikation.
 
-<sup>3</sup> Inhaberinnen und Inhaber einer Bewilligung nach § 4 benötigen für die Abgabe erfolgt keine Publikation. alkoholischer Getränke keine zusätzliche Bewilligung.<sup>5</sup>
+<sup>3</sup> Inhaberinnen und Inhaber einer Bewilligung nach § 4 benötigen für die Abgabe <sup>2</sup>  Einsprachen sind schriftlich und begründet innert 10 Tagen seit der Publikation alkoholischer Getränke keine zusätzliche Bewilligung.<sup>5</sup> bei der Justiz-, Polizei- und Militärdirektion einzureichen.
 
-<sup>2</sup> Einsprachen sind schriftlich und begründet innert 10 Tagen seit der Publikation
+<sup>4</sup> An Kiosken und Tankstellen ist die Abgabe (Ausschank und Verkauf) gebrann- <sup>3</sup>  Über die Einsprachen wird in der Verfügung betreffend Erteilung der Bewilligung ter Wasser untersagt. entschieden.
 
-<sup>4</sup> An Kiosken und Tankstellen ist die Abgabe (Ausschank und Verkauf) gebrann- bei der Justiz-, Polizei- und Militärdirektion einzureichen. ter Wasser untersagt.
-
-<sup>3</sup> Über die Einsprachen wird in der Verfügung betreffend Erteilung der Bewilligung entschieden.
+<sup>4</sup> Über die Erteilung oder Verweigerung der Bewilligung kann unter Vorbehalt der baulichen, betrieblichen oder persönlichen Voraussetzungen ein Vorentscheid
 
 <sup>6</sup>
 
-### § 18a <a id="art-18a"></a>
+### § 18a Verbotene Alkoholabgabe (Ausschank und Verkauf) <a id="art-18a"></a>
 
-Verbotene Alkoholabgabe (Ausschank und Verkauf) <sup>4</sup>  Über die Erteilung oder Verweigerung der Bewilligung kann unter Vorbehalt der baulichen, betrieblichen oder persönlichen Voraussetzungen ein Vorentscheid
+gefällt werden.
 
-<sup>1</sup> Die Alkoholabgabe ist untersagt: gefällt werden.
+<sup>1</sup> Die Alkoholabgabe ist untersagt:
+
+a. an Betrunkene;
 
 ### § 21 Mitwirkung der Gemeinden <a id="art-21"></a>
 
-<sup>1</sup> <sup>Aufgehoben am 9. Dezember 2009 (GS 37.116), mit Wirkung ab 1. Juli 2010.</sup>
+b. mittels Automaten;
 
-<sup>1</sup> Vor Erteilung oder Abänderung einer Bewilligung nach den §§ 4 Absatz 1
+<sup>1</sup> Vor Erteilung oder Abänderung einer Bewilligung nach den §§ 4 Absatz 1 Buchstaben a und b sowie 14 Absatz 1 erhält die Gemeinde, in welcher sich der
+
+<sup>1</sup> <sup>Aufgehoben am 9. Dezember 2009 (GS 37.116), mit Wirkung ab 1. Juli 2010.</sup> Betrieb befindet, Gelegenheit zur Stellungnahme innert 10 Tagen.
 
 <sup>2</sup> <sup>Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.</sup>
 
-| 3 | Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010. | Buchstaben a und b sowie 14 Absatz 1 erhält die Gemeinde, in welcher sich der |
-|---|---|---|
-| 4 | Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010. |
+<sup>3</sup> <sup>Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.</sup>
 
-Betrieb befindet, Gelegenheit zur Stellungnahme innert 10 Tagen. Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010. Ergänzung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
+<sup>2</sup> Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde
 
-85 - 1.9.2010 7 8
+<sup>4</sup> <sup>Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.</sup> Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010. beim Regierungsrat erheben. Ergänzung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
 
-Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde Die zuständigen Behörden können verdeckte Testkäufe vornehmen. Nach beim Regierungsrat erheben. deren Durchführung werden die Betriebe über das Ergebnis informiert.
+86 - 1.1.2011 7 8
 
-### § 27 Information E. Gebühren <a id="art-27"></a>
+## E. Gebühren § 27 Information
 
-<sup>1</sup> Die Gerichte melden der Justiz-, Polizei- und Militärdirektion alle gegen Wirt-
+<sup>1</sup> Die Gerichte melden der Sicherheitsdirektion alle gegen Wirtspersonen gefällten Urteile sowie die Staatsanwaltschaft die entsprechenden Strafbefehle. Auf
 
-### § 22 <a id="art-22"></a>
+### § 22 Grundsatz <a id="art-22"></a>
 
-Grundsatz spersonen gefällten Urteile. Auf Verlangen stellen sie ihr die Verfahrensakten zur Einsicht zur Verfügung.
+Verlangen stellen sie ihr die Verfahrensakten zur Einsicht zur Verfügung.<sup>1</sup>
 
 <sup>1</sup> Die Bewilligungs- und Kontrollbehörden erheben für sämtliche Verrichtungen
 
-<sup>2</sup> Die Direktionen informieren sich gegenseitig über alle ihre Entscheide, soweit kostendeckende Gebühren. sie bewilligungsrelevante Aspekte über Wirtspersonen oder gastgewerbliche
+<sup>2</sup> kostendeckende Gebühren. Die Direktionen informieren sich gegenseitig über alle ihre Entscheide, soweit sie bewilligungsrelevante Aspekte über Wirtspersonen oder gastgewerbliche
 
 <sup>2</sup> Gebührenpflichtig ist, wer die Amtshandlung verursacht. Räumlichkeiten betreffen.
 
@@ -263,7 +270,9 @@ Dienstleistungen aller Art werden Gebühren von 20 Fr. bis 5'000 Fr. erhoben.
 
 ### § 25 Kurtaxe <a id="art-25"></a>
 
-- c. <sup>1</sup> Einzug und Vernichtung der im Betrieb vorhandenen oder im Besitz von
+<sup>2</sup>
+
+- c. Einzug und Vernichtung der im Betrieb vorhandenen oder im Besitz von
 
 <sup>1</sup> Gemeinden mit Saison- oder Kurbetrieb können mittels Reglement die Erhe- Jugendlichen befindlichen alkoholischen Getränke; bung einer Kurtaxe beschliessen, die zu ihren Aufwendungen für den Saisond. Entzug der Bewilligung sowie die vorübergehende oder dauernde Schlies- oder Kurbetrieb in angemessenem Verhältnis steht. sung des Betriebs.
 
@@ -284,66 +293,71 @@ wenn dies zum Schutz der Jugend unabdingbar ist.
 
 Zusammenarbeit mit den Gemeinden.
 
-<sup>1</sup> <sup>2</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
+<sup>1</sup> <sup>3</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
 <sup>2</sup> Wo die Gemeinde für die Bewilligungserteilung zuständig ist, teilt sie ihre a. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im Entscheide auch den mitbefassten kantonalen Behörden mit und ist für den Besitz der entsprechenden Bewilligung zu sein; Vollzug besorgt. b. die Verpflichtungen nach diesem Gesetz nicht erfüllt;
 
-<sup>3</sup> Kontrollen in den Betrieben können jederzeit und ohne Vorankündigung erfolc. die in einer Bewilligung eingeräumten Rechte überschreitet; gen. Die Betriebsinhaberinnen bzw. Betriebsinhaber sind verpflichtet, den zuständigen Behörden jederzeit Zutritt zu allen Räumlichkeiten des Betriebs zu Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010. gewähren. Fassung vom 21. April 2005 (GS 35.1087), in Kraft seit 1. Januar 2007.
+<sup>3</sup> Kontrollen in den Betrieben können jederzeit und ohne Vorankündigung erfolc. die in einer Bewilligung eingeräumten Rechte überschreitet; gen. Die Betriebsinhaberinnen bzw. Betriebsinhaber sind verpflichtet, den zud. die gestützt auf § 26 Absatz 3 oder § 28 dieses Gesetzes getroffenen Anständigen Behörden jederzeit Zutritt zu allen Räumlichkeiten des Betriebs zu ordnungen missachtet; gewähren.
 
-85 - 1.9.2010 9 10
+<sup>4</sup> Die zuständigen Behörden können verdeckte Testkäufe vornehmen. Nach deren Durchführung werden die Betriebe über das Ergebnis informiert.
 
-| d. | die gestützt auf § 26 Absatz 3 oder § 28 dieses Gesetzes getroffenen An- | Vademekum |
-|---|---|---|
+<sup>1</sup> <sup>Fassung vom 12. März 2009 (GS 37.108), in Kraft seit 1. Januar 2011.</sup> Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010. Fassung vom 21. April 2005 (GS 35.1087), in Kraft seit 1. Januar 2007.
 
-ordnungen missachtet;
+86 - 1.1.2011 9
 
-e. den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer
+## Vademekum
+
+e. den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer gültigen Freinachtbewilligung zu sein;
+
+f. sich den Anordnungen der Betriebsinhaberin bzw. des Betriebsinhabers oder
 
 ## Erlasstitel Gastgewerbegesetz
 
-gültigen Freinachtbewilligung zu sein;
+der Polizei widersetzt oder andere Gäste belästigt und dadurch die Aufrecht- SGS-Nr. 540 erhaltung der Ordnung in der Gaststätte erschwert.
 
-SGS-Nr. 540 f. sich den Anordnungen der Betriebsinhaberin bzw. des Betriebsinhabers oder der Polizei widersetzt oder andere Gäste belästigt und dadurch die Aufrecht- GS-Nr. 34.1331 erhaltung der Ordnung in der Gaststätte erschwert. Erlassdatum 5. Juni 2003 (LRV 2003-037)
+| 2  Ist die Widerhandlung im Geschäftsbetrieb einer juristischen Person oder einer | GS-Nr. | 34.1331 |
+|---|---|---|
 
-<sup>2</sup> Ist die Widerhandlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch In Kraft seit 1. Januar 2004 für Bussen, Kosten und Abgaben. Im Strafverfahren stehen ihr die Rechte einer > Übersicht Systematische Gesetzessammlung des Kantons BL Partei zu.
+Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch Erlassdatum 5. Juni 2003 (LRV 2003-037) für Bussen, Kosten und Abgaben. Im Strafverfahren stehen ihr die Rechte einer Partei zu. In Kraft seit 1. Januar 2004
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommis-
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
 
 ## H. Schlussbestimmungen
 
-sionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommis-
 
 ### § 30 Hängige Verfahren <a id="art-30"></a>
 
-Ab Inkrafttreten dieses Gesetzes werden alle hängigen Verfahren nach neuem Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend) Recht behandelt.
+sionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden Ab Inkrafttreten dieses Gesetzes werden alle hängigen Verfahren nach neuem sind. > Mehr Recht behandelt.
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+### § 31 Altrechtliche Bewilligungen und Patente <a id="art-31"></a>
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
 
-### § 31 Altrechtliche Bewilligungen und Patente <a id="art-31"></a>
+<sup>1</sup> Bisherige Bewilligungen und Patente werden innert 2 Jahren ab Inkrafttreten kostenlos in die nach diesem Gesetz zutreffende Form umgewandelt.
+
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
+|---|---|---|---|
+
+<sup>2</sup> Die betriebsinhabenden Personen werden vor der Umwandlung angehört.
 
 | 09.12.2009 | 37.0116 | 01.07.2010 | Verbesserung Jugendschutz |
 |---|---|---|---|
-
-<sup>1</sup> Bisherige Bewilligungen und Patente werden innert 2 Jahren ab Inkrafttreten
-
 | 17.05.2009 | 36.1163 | 01.05.2010 | Gesetzesinitiative (LRV 2008-179); in |
-|---|---|---|---|
-
-kostenlos in die nach diesem Gesetz zutreffende Form umgewandelt. der Volksabstimmung vom 17. Mai
-
-<sup>2</sup> Die betriebsinhabenden Personen werden vor der Umwandlung angehört. 2009 angenommen.
-
-| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
-|---|---|---|---|
 
 ### § 32 Aufhebung bisherigen Rechts <a id="art-32"></a>
 
-Das Gesetz vom 26. Februar 1959 über das Gastgewerbe und den Klein- und
+der Volksabstimmung vom 17. Mai Das Gesetz vom 26. Februar 1959 über das Gastgewerbe und den Klein- und 2009 angenommen.
 
 <sup>1</sup> Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) und das Dekret
 
 <sup>2</sup> vom 30. April 1959 zum Wirtschaftsgesetz werden aufgehoben.
+
+| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
+|---|---|---|---|
 
 ### § 33 Inkrafttreten <a id="art-33"></a>
 
@@ -351,4 +365,4 @@ Das Gesetz vom 26. Februar 1959 über das Gastgewerbe und den Klein- und
 
 <sup>1</sup> <sup>GS 21.425, SGS 540</sup> GS 21.454, SGS 540.1 Vom Regierungsrat am 16. Dezember 2003 auf den 1. Januar 2004 in Kraft gesetzt.
 
-85 - 1.9.2010
+86 - 1.1.2011

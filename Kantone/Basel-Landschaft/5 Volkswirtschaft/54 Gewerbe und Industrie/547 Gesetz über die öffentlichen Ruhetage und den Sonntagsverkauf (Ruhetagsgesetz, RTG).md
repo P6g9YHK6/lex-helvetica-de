@@ -4,148 +4,221 @@ nr: "547"
 title: "Gesetz über die öffentlichen Ruhetage und den Sonntagsverkauf"
 short: "Ruhetagsgesetz, RTG"
 link: "https://bl.clex.ch/app/de/texts_of_law/547"
-version_date: "2007-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2010-06-10"
 in_force_since: "2005-01-31"
 source_format: "pdf"
 ---
 
-1
+1 2
 
-## Erlasstitel Gesetz über die öffentlichen Ruhetage
+# Gesetz gen zur Wahrung der öffentlichen Ruhe erlassen, soweit sie nicht zwingendem
 
-SGS-Nr.
+Recht des Bundes oder des Kantons widersprechen.
 
-## Gesetz
+## über die öffentlichen Ruhetage und den Sonntagsverkauf (Ruhetagsgesetz, RTG)
 
-GS-Nr. 24.111
+### § 4 Ruhegebot an Sonn- und allgemeinen Feiertagen <a id="art-4"></a>
 
-## über die öffentlichen Ruhetage
+<sup>1</sup> An Sonn- und allgemeinen Feiertagen sind untersagt:
 
-Erlassdatum 26. September 1968
+- a. Tätigkeiten und Veranstaltungen, die durch Lärm oder auf andere Weise die Vom 10. Juni 2010<sup>1</sup> öffentliche Ruhe stören;
+- b. jede Störung des Gottesdienstes; GS 37.0198 – Vademekum dieses Erlasses c. das unaufgeforderte gewerbsmässige Anbieten von Waren oder Dienstleistungen an private Haushalte.
 
-In Kraft seit 1. Juli 1969 Vom 26. September 1968 > Übersicht Systematische Gesetzessammlung des Kantons BL
+<sup>2</sup> Absatz 1 Buchstabe a gilt nicht für den 1. Mai und den 1. August. Der Landrat des Kantons Basel-Landschaft, gestützt auf Artikel 19 Absatz 6 und
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), GS 24.111 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr Der Landrat des Kantons Basel-Landschaft, in Erwägung, dass die bestehenden gesetzlichen Bestimmungen über die öffentlichen Ruhetage überholt sind, be- Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend) schliesst, gestützt auf § 18 der Staatsverfassung, als Gesetz:
+<sup>3</sup> Erlaubt sind alle unaufschiebbaren Verrichtungen zur Vermeidung von un-
+
+<sup>2</sup> Artikel 20a Absatz 1 des Bundesgesetzes vom 13. März 1964 über die Arbeit in zumutbaren Schäden, wobei sie unter Vermeidung unnötigen Lärms vorzuneh- Industrie, Gewerbe und Handel (Arbeitsgesetz) sowie § 63 der Verfassung des men sind. Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
+
+<sup>3</sup>
+
+<sup>4</sup> Unter Vermeidung unnötiger Ruhestörung, insbesondere während des Gottesdienstes, sind weiter erlaubt:
+
+## A. Allgemeine Bestimmungen
+
+- a. die tägliche Arbeit in Haus und Hof sowie in Einrichtungen, die ihrer Natur nach einen ununterbrochenen Betrieb erfordern;
+
+### § 1 Gegenstand und Zweck <a id="art-1"></a>
+
+- b. Arbeiten in Landwirtschafts- und Gärtnereibetrieben, soweit sie witterungs-
+
+<sup>1</sup> Dieses Gesetz soll an öffentlichen Ruhetagen die Ruhe, die Besinnung und die abhängig und unbedingt erforderlich sind; Erholung der Menschen schützen und Rahmenbedingungen schaffen für gec. Sport- und Kulturveranstaltungen sowie Arbeiten, die unmittelbar mit diesen meinsame kulturelle und soziale Betätigungen. zusammenhängen;
+
+<sup>2</sup> Im Weiteren regelt es die bewilligungsfreie Beschäftigung von Arbeitnehmend. das Schiessen. den an Sonntagen in Verkaufsgeschäften.
+
+### § 5 Ausnahmebewilligungen B. Bestimmungen über die öffentlichen Ruhetage <a id="art-5"></a>
+
+<sup>1</sup> Aus wichtigen Gründen kann die zuständige Behörde Ausnahmen von den Bestimmungen des § 4 Absatz 1 bewilligen.
+
+### § 2 Öffentliche Ruhetage <a id="art-2"></a>
+
+<sup>2</sup> Die Ausnahmebewilligung kann an besondere Bedingungen geknüpft werden. Als öffentliche Ruhetage gelten:
+
+<sup>3</sup> Je nach Aufwand wird eine Gebühr zwischen 50 und 1000 Franken erhoben. a. die Sonntage;
+
+<sup>4</sup> In Ausnahmefällen kann von der Gebühr abgesehen werden. b. die allgemeinen Feiertage: Neujahrstag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, 1. August, eidgenössischer Dank-, Buss- und Bettag sowie
+
+## Stephanstag; § 6 Ruhegebot an hohen Feiertagen
+
+| c. | die hohen Feiertage: Karfreitag, Ostersonntag, Pfingstsonntag und Weih- | 1  An den hohen Feiertagen sind zusätzlich zu den in § 4 Absatz 1 umschriebenen |
+|---|---|---|
+| nachtstag. | Tätigkeiten untersagt: |
+
+- a. öffentliche Versammlungen und Umzüge nicht religiöser Art;
+
+### § 3 <a id="art-3"></a>
+
+Kommunale Feiertage b. Sportveranstaltungen;
+
+- c. Kino-, Theater- und Musikveranstaltungen im Freien; Die Gemeinden können weitere Feiertage bezeichnen und für diese Bestimmun-
+- d. Zirkusaufführungen und andere Schaustellungen;
+
+| 1 | Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 12. August 2010. | e. das Offenhalten von Ausstellungen mit kommerziellem Charakter; |
+|---|---|---|
+| 2 | SR 822.11 |
+
+GS 29.276, SGS 100
+
+86 - 1.1.2011 3 4
+
+## f. das Schiessen; D. Vollzugs- und Strafbestimmungen
+
+g. das Abbrennen von Feuerwerk;
+
+### § 10 Verhältnis zur eidgenössischen Arbeitsgesetzgebung <a id="art-10"></a>
+
+h. der Betrieb von Autowaschanlagen. Öffentliche Ruhetage gemäss § 2, welche nicht auf einen Sonntag fallen, sind im
+
+<sup>2</sup> Veranstaltungen gemäss Absatz 1, welche einen konkreten Bezug zum ent- Sinne der eidgenössischen Arbeitsgesetzgebung den Sonntagen gleichgestellt. sprechenden Feiertag haben, sind erlaubt.
+
+### § 11 Vorbehalt kommunaler Bestimmungen <a id="art-11"></a>
+
+Weitergehende Bestimmungen der Gemeinden über die Mittags- und Nachtruhe
+
+## C. Bestimmungen über den Sonntagsverkauf
+
+gehen diesem Gesetz vor.
+
+### § 7 Grundsatz <a id="art-7"></a>
+
+### § 12 Vorbehalt anderer Bestimmungen <a id="art-12"></a>
+
+<sup>1</sup> Pro Kalenderjahr werden vier Sonntage bezeichnet, an welchen Arbeitnehmen- Vorbehalten bleiben die Vorschriften des Bundes sowie die kantonalen und de in Verkaufsgeschäften bewilligungsfrei beschäftigt werden dürfen. kommunalen Erlasse über das Gastgewerbe, das Filmwesen, die öffentlichen
+
+<sup>2</sup> Zwei der bewilligungsfreien Sonntage dienen dem Saisonverkauf und zwei dem Dienste und das Schiessen am Banntag. Adventsverkauf.
+
+<sup>3</sup> Die vier bewilligungsfreien Sonntage dürfen nicht auf einen Feiertag gemäss §
+
+### § 13 Vorbehalt bundesrechtlicher Bewilligungen <a id="art-13"></a>
+
+2 fallen. Vorbehalten bleibt § 9 Absatz 3.
+
+Die Bewilligungen zur Sonntagsarbeit von Arbeitnehmenden in Anwendung der eidgenössischen Arbeitsgesetzgebung sowie die Sonntagsfahrbewilligungen, die gestützt auf die einschlägigen Bestimmungen des Bundes erteilt werden, bleiben
+
+### § 8 Saisonverkäufe <a id="art-8"></a>
+
+vorbehalten.
+
+<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion bestimmt jährlich zwei bewilligungsfreie Sonntage für die Saisonverkäufe; diese können nach Regionen
+
+### § 14 Zuständigkeit <a id="art-14"></a>
+
+unterschiedlich festgelegt werden. Der Regierungsrat bestimmt die Zuständigkeit für den Vollzug dieses Gesetzes.
+
+<sup>2</sup> Den massgebenden Dachorganisationen der Arbeitgebenden- und der Arbeitnehmendenverbände steht ein gemeinsames Vorschlagsrecht zu.
+
+| 3 | § 15 | Strafbestimmungen |
+|---|---|---|
+
+Die festgelegten Daten werden zu Jahresbeginn im Amtsblatt des Kantons Basel-Landschaft publiziert. Wer dieses Gesetz verletzt, wird durch die zuständige Behörde verwarnt oder mit Busse bestraft.
+
+<sup>4</sup> Der Regierungsrat regelt das Nötige.
+
+### § 16 Änderung bisherigen Rechts <a id="art-16"></a>
+
+<sup>1</sup> Das Gesetz vom 7. Juni 2007 über die Jagd und den Schutz wildlebender Säu-
+
+### 3 4 5
+
+#### § 9 Adventsverkäufe <a id="art-9"></a>
+
+getiere und Vögel (Jagdgesetz) wird wie folgt geändert: ...<sup>2</sup>
+
+<sup>1</sup> Am zweiten und vierten Adventssonntag dürfen Arbeitnehmende bewilligungsfrei beschäftigt werden.
+
+| 2 | § 17 | Aufhebung bisherigen Rechts |
+|---|---|---|
+
+Die Gemeinden können durch Beschluss des Gemeinderates einen oder zwei andere Adventssonntage bestimmen. Durch dieses Gesetz werden das Gesetz vom 26. September 1968 über die öffentlichen Ruhetage, die Verordnung vom 26. September 1968 zum Gesetz über
+
+<sup>3</sup> Die Gemeinde Laufen kann durch Beschluss des Gemeinderates anstelle eines die öffentlichen Ruhetage sowie die Verordnung vom 26. August 2008 über die zweiten Adventssonntages den 1. Mai als bewilligungsfreien Sonntag bestimmen.
+
+<sup>4</sup> Die abweichenden Beschlüsse sind der zuständigen Behörde mittels Einrei-
+
+<sup>1</sup> <sup>GS 36.345, SGS 520</sup>
+
+<sup>2</sup> <sup>GS 37.201</sup> chung der entsprechenden Protokollauszüge zur Kenntnis zu bringen.
+
+<sup>3</sup> <sup>GS 24.111, SGS 547</sup>
+
+<sup>4</sup> <sup>GS 24.115, SGS 547.1</sup> GS 36.745, SGS 547.21
+
+86 - 1.1.2011 5 6
+
+bewilligungsfreie Beschäftigung von Arbeitnehmenden an Sonntagen in Ver- Vademekum kaufsgeschäften aufgehoben.
+
+## Erlasstitel: Gesetz über die öffentlichen Ruhetage und den Sonntags-
+
+### § 18 Inkrafttreten verkauf (Ruhetagsgesetz, RTG) <a id="art-18"></a>
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten . SGS-Nr. 547
+
+GS-Nr. 37.198
+
+Erlassdatum 10. Juni 2010 (LRV 2010-061)
+
+In Kraft seit 1. Januar 2011
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+www.bl.ch
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
-| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 | I. | Geltungsbereich |
+
+## Mit diesem Gesetz aufgehoben wurde:
+
+Erlasstitel Gesetz über die öffentlichen Ruhetage
+
+SGS-Nr. 547
+
+GS-Nr. 24.111
+
+Erlassdatum 26. September 1968
+
+Dauer In Kraft ab 1. Juli 1969;
+
+aufgehoben mit Wirkung ab 1. Januar 2011
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend):
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
 | 23.09.2004 | 35.440 | 31.01.2005 | LRV 2004-096 |
 
-### § 1 Geltungsbereich im allgemeinen <a id="art-1"></a>
+Vom Regierungsrat am 24. August 2010 auf den 1. Januar 2011 in Kraft gesetzt.
 
-| 23.06.1982 | 28.167 | 01.01.1983 | 1 |
-|---|---|---|---|
+86 - 1.1.2011 7
 
-Die Vorschriften dieses Gesetzes finden auf alle Berufs- und Nichtberufstätigen sowie auf alle öffentlichen und privaten Betriebe im Kanton Anwendung.
-
+| 23.06.1982 | 28.167 | 01.01.1983 |
+|---|---|---|
 | 05.12.1977 | 26.709 | 01.01.1979 |
-|---|---|---|
 
-<sup>2</sup> Vorbehalten bleiben die Vorschriften des Bundes sowie die kantonalen und kommunalen Erlasse über den Ladenschluss, das Hausierwesen, das Wirtschaftswesen, das Kinematographenwesen und die öffentlichen Dienste.
-
-## II. Die öffentlichen Ruhetage
-
-### § 2 Begriff <a id="art-2"></a>
-
-Öffentliche Ruhetage sind die Sonntage und die staatlich anerkannten Feiertage.
-
-<sup>1</sup>
-
-### § 3 Staatlich anerkannte Feiertage <a id="art-3"></a>
-
-<sup>1</sup> Staatlich anerkannte Feiertage im ganzen Kantonsgebiet sind: Neujahrstag, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag.
-
-<sup>2</sup> Für Ostermontag, 1. Mai, Pfingstmontag, 1. August und Stephanstag bleibt § 5 Absatz 3 vorbehalten.
-
-### § 4 Hohe Feiertage <a id="art-4"></a>
-
-Hohe Feiertage sind folgende Sonn- und anerkannte Feiertage: Karfreitag, Ostersonntag, Pfingstsonntag, Bettag und Weihnachtstag.
-
-Fassung vom 23. September 2004 (GS 35.440), in Kraft seit 31. Januar 2005.
-
-78 - 1.1.2007 2 3
-
-| III. | Die öffentliche Ruhe | Feiertage bezeichnen und für diese Bestimmungen zur Währung der öffentlichen |
-|---|---|---|
-
-Ruhe erlassen, soweit sie nicht zwingendem Recht des Bundes und des Kantons widersprechen.
-
-### § 5 Öffentliche Ruhe – a. im allgemeinen <a id="art-5"></a>
-
-<sup>1</sup> An den öffentlichen Ruhetagen sind untersagt:
-
-### § 8 Verhältnis zu Bundesvorschriften <a id="art-8"></a>
-
-a. jede Arbeit, Betätigung oder Veranstaltung, die durch Lärm oder auf andere
-
-<sup>1</sup> Weise die öffentliche Ruhe stört oder öffentliches Ärgernis verursacht; Die in § 3 staatlich anerkannten Feiertage sind im Sinne von Artikel 18 Absatz 2 des eidgenössischen Arbeitsgesetzes den Sonntagen gleichgestellt.
-
-<sup>1</sup> b. jede Störung des Gottesdienstes, namentlich durch geräuschvolle Veranstal-
-
-<sup>2</sup> Sind auf Grund anderer Bundesvorschriften kantonale Feiertage festzulegen, so tungen in der Nähe der Kirchen; ist hiefür der Regierungsrat zuständig. Er hat hiebei nach Möglichkeit den Bestimc. Übungen und Inspektionen der Feuerwehren; mungen des § 3 Rechnung zu tragen. d. die Jagd;
-
-e. der Warentransport, sofern dies die öffentliche Ruhe stört.
-
-<sup>2</sup> <sup>1</sup> ...
-
-## IV. Vollzugs- und Schlussbestimmungen
-
-<sup>3</sup> Absatz 1 Buchstaben a und d gelten nicht für den 1. Mai, den 1. August, den Oster- und den Pfingstmontag sowie den Stephanstag.<sup>2</sup>
-
-### § 9 Kontrolle <a id="art-9"></a>
-
-<sup>4</sup> Die Vollziehungsverordnung bestimmt, in welchen Fällen Ausnahmen bewilligt Der Gemeinderat überwacht in seiner Eigenschaft als Ortspolizeibehörde die Einwerden können. haltung der öffentlichen Ruhe an Sonn- und Feiertagen im Sinne dieses Gesetzes. Um Übelständen abzuhelfen, kann die Mithilfe der Kantonspolizei ange-
-
-### § 5a <sup>3</sup> b. Schiessen <a id="art-5a"></a>
-
-fordert werden.
-
-<sup>1</sup> Gottesdienste oder andere kirchliche Handlungen dürfen durch Schiesslärm nicht gestört werden.
-
-<sup>2</sup>
-
-### § 10 Strafbestimmungen <a id="art-10"></a>
-
-<sup>2</sup> Das Schiessen an öffentlichen Ruhetagen wird eingeschränkt, wenn das Ruhe- Wer dieses Gesetz oder die dazugehörigen Erlasse übertritt, wird durch den bedürfnis in Wohngebieten es erfordert. Der Landrat erlässt nähere Vorschriften. Gemeinderat verwarnt oder mit einer Busse bestraft.
-
-### § 6 c. an hohen Feiertagen <a id="art-6"></a>
-
-### 4
-
-### 5
-
-#### § 11 Inkrafttreten, Vollzug <a id="art-11"></a>
-
-<sup>1</sup> An den hohen Feiertagen sind ausser den in § 5 Absatz 1 lit. a bis e genannten
-
-<sup>1</sup> Das Gesetz tritt nach Annahme durch das Volk auf Beschluss des Landrates in Betätigungen verboten: Kraft.<sup>3</sup> a. Schiessübungen, turnerischer Vorunterricht, Geländeübungen sowie Turn-
-
-<sup>2</sup> Der Landrat erlässt die Vollziehungsverordnung . Der Regierungsrat ist mit dem und Sportveranstaltungen jeglicher Art; Vollzug beauftragt. b. öffentliche Versammlungen und Umzüge nicht religiöser Art;
-
-<sup>3</sup> Alle mit dem vorstehenden Gesetz in Widerspruch stehenden kantonalen und c. das Offenhalten von Ausstellungen; kommunalen Bestimmungen werden aufgehoben. Aufgehoben ist insbesondere
-
-| d. | Schaustellungen sowie öffentliche Konzert- und Theateraufführungen; | das Gesetz über die öffentlichen Ruhetage vom 20. März 1905 . |
-|---|---|---|
-
-öffentliches Tanzen, Kegeln und Preisjassen.<sup>4</sup> e.
-
-<sup>2</sup> Die öffentliche Darbietung von Musikwerken ernsten Charakters sowie Ausstellungen kultureller Art sind gestattet.
-
-#### § 7 Befugnisse der Gemeinden <a id="art-7"></a>
-
-Die Gemeinden können andere als die staatlich anerkannten Feiertage als lokale
-
-<sup>1</sup> <sup>SR 822.11</sup>
-
-| 1 | Aufgehoben am 5. Dezember 1977 (GS 26.709), mit Wirkung ab 1. Januar 1979. | 2 | Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007. |
-|---|---|---|---|
-| 2 | Fassung vom 23. September 2004 (GS 35.440), in Kraft seit 31. Januar 2005. | 3 | In der Volksabstimmung vom 1. Juni 1969 angenommen und auf den 1. Juli 1969 in Kraft gesetzt. |
-| Ergänzung vom 5. Dezember 1977 (GS 26.709), in Kraft seit 1. Januar 1979. | SGS 547.1 |
-| Ergänzung vom 23. Juni 1982 (GS 28.167), in Kraft seit 1. Januar 1983. | GS 15.332 |
-
-78 - 1.1.2007 4
-
-www.bl.ch/lex
+86 - 1.1.2011

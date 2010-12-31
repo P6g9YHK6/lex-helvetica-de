@@ -4,62 +4,79 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2010-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Verwaltungsverfahrensgesetz Basel-Landschaft Als Behörden im Sinne dieses Gesetzes gelten: (VwVG BL)<sup>1</sup> a. der Regierungsrat, die Direktionen, die Landeskanzlei und die Dienststellen
+# Verwaltungsverfahrensgesetz Basel-Landschaft scheide im Rahmen einer Wiedererwägung oder Revision (§ 39) und die Erläu-
 
-sowie die ihnen unterstellten Ämter der kantonalen Verwaltung;
+terung (§ 44).
 
-- b. die vollziehenden Behörden der Bezirke;
-- c. die kantonalen Kommissionen; Vom 13. Juni 1988<sup>2</sup> d. die kantonalen Anstalten und Betriebe, soweit sie in Erfüllung ihnen übertragener öffentlich-rechtlicher Aufgaben verfügen;
-- e. Private und privatrechtliche Organisationen, soweit sie in Erfüllung ihnen GS 29.677 – Vademekum dieses Erlasses übertragener öffentlich-rechtlicher Aufgaben verfügen.
-- f. <sup>1</sup> Gemeindebehörden und die ihnen unterstellten Amtsstellen,
+## (VwVG BL)<sup>1</sup>
+
+<sup>3</sup> Als Behörden im Sinne dieses Gesetzes gelten:
+
+- a. der Regierungsrat, die Direktionen, die Landeskanzlei und die Dienststellen sowie die ihnen unterstellten Ämter der kantonalen Verwaltung; Vom 13. Juni 1988<sup>2</sup> b. die vollziehenden Behörden der Bezirke;
+- c. die kantonalen Kommissionen;
+- d. die kantonalen Anstalten und Betriebe, soweit sie in Erfüllung ihnen übertra- GS 29.677 – Vademekum dieses Erlasses gener öffentlich-rechtlicher Aufgaben verfügen;
+- e. Private und privatrechtliche Organisationen, soweit sie in Erfüllung ihnen übertragener öffentlich-rechtlicher Aufgaben verfügen. Der Landrat des Kantons Basel-Landschaft, gestützt auf § 81 Absatz 1 Buchsta-
+
+<sup>1</sup>
+
+- f. Gemeindebehörden und die ihnen unterstellten Amtsstellen,
+
+<sup>3</sup> be c der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , be-
 
 <sup>2</sup>
 
-- g. Zweckverbandsorgane, Der Landrat des Kantons Basel-Landschaft, gestützt auf § 81 Absatz 1 Buchsta-
+- g. Zweckverbandsorgane, schliesst:
 
 <sup>3</sup>
 
 - h. Burgerkorporationsorgane.
 
-<sup>3</sup> be c der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
-
 ## A. Geltungsbereich B. Verfahrensgrundsätze
 
 <sup>4</sup>
 
+### § 1 Grundsatz I. Allgemeine Bestimmungen <a id="art-1"></a>
+
+<sup>1</sup> Dieses Gesetz ordnet das Verfahren für den Erlass, die Änderung oder die Aufhebung von Verfügungen durch Verwaltungsbehörden (im Folgenden: Behör-
+
 ### 4
 
-#### § 1 Grundsatz <a id="art-1"></a>
+#### § 3 Eingaben <a id="art-3"></a>
 
-| 1 | I. | Allgemeine Bestimmungen |
+den).
+
+<sup>1</sup> Jedermann kann einer Behörde in einer Eingabe Anregungen unterbreiten, sie
+
+<sup>2</sup> Unter Vorbehalt der Vorschriften über die aufsichtsrechtliche Anzeige ist das um die Erteilung einer Auskunft ersuchen oder ihr ein rechtliches Begehren stel- Gesetz nicht anwendbar auf das Verfahren in Verwaltungssachen, sofern zum len. Schutz polizeilicher Güter eine sofort vollziehbare Verfügung erforderlich ist.
+
+<sup>2</sup> Die Behörde beantwortet Eingaben innert angemessener Frist.
+
+<sup>3</sup> Abweichende oder ergänzende Vorschriften in anderen Erlassen bleiben vorbehalten.
+
+#### § 4 Parteien <a id="art-4"></a>
+
+<sup>1</sup>
+
+#### § 2 <a id="art-2"></a>
+
+Begriffe Als Parteien gelten:
+
+| 1  Als Verfügung gelten Anordnungen der Behörden im Einzelfall, die sich auf öf- | a. | Personen, deren Rechte oder Pflichten die Verfügung berühren soll; |
 |---|---|---|
+| fentliches Recht stützen und zum Gegenstand haben: | b. | andere Personen, Organisationen oder Behörden, wenn sie von einem ihnen |
 
-Dieses Gesetz ordnet das Verfahren für den Erlass, die Änderung oder die Aufhebung von Verfügungen durch Verwaltungsbehörden (im Folgenden: Behör-
+zustehenden Rechtsmittel Gebrauch gemacht haben oder wenn sie von der a. Begründung, Änderung oder Aufhebung von Rechten oder Pflichten; verfügenden Behörde auf Begehren oder von Amtes wegen zum Verfahren b. Feststellung des Bestehens, Nichtbestehens oder Umfanges von Rechten beigeladen worden sind. oder Pflichten;
 
-## den). § 3 Eingaben
+<sup>2</sup> Personen, Organisationen oder Behörden, von denen die verfügende Behörde c. Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder Festweiss, dass ihnen ein Rechtsmittel gegen die Verfügung zusteht, werden beistellung von Rechten oder Pflichten oder Nichteintreten auf solche Begehren. geladen.<sup>5</sup>
 
-<sup>2</sup> Unter Vorbehalt der Vorschriften über die aufsichtsrechtliche Anzeige ist das <sup>1</sup> Jedermann kann einer Behörde in einer Eingabe Anregungen unterbreiten, sie Gesetz nicht anwendbar auf das Verfahren in Verwaltungssachen, sofern zum um die Erteilung einer Auskunft ersuchen oder ihr ein rechtliches Begehren stel- Schutz polizeilicher Güter eine sofort vollziehbare Verfügung erforderlich ist. len.
-
-<sup>3</sup> Abweichende oder ergänzende Vorschriften in anderen Erlassen bleiben vor- <sup>2</sup> Die Behörde beantwortet Eingaben innert angemessener Frist. behalten.
-
-### § 4 Parteien <a id="art-4"></a>
-
-### § 2 Begriffe <a id="art-2"></a>
-
-<sup>1</sup> Als Parteien gelten:
-
-<sup>1</sup> Als Verfügung gelten Anordnungen der Behörden im Einzelfall, die sich auf öfa. Personen, deren Rechte oder Pflichten die Verfügung berühren soll; fentliches Recht stützen und zum Gegenstand haben: b. andere Personen, Organisationen oder Behörden, wenn sie von einem ihnen a. Begründung, Änderung oder Aufhebung von Rechten oder Pflichten; zustehenden Rechtsmittel Gebrauch gemacht haben oder wenn sie von der b. Feststellung des Bestehens, Nichtbestehens oder Umfanges von Rechten verfügenden Behörde auf Begehren oder von Amtes wegen zum Verfahren oder Pflichten; beigeladen worden sind. c. Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder Fest-
-
-<sup>2</sup> Personen, Organisationen oder Behörden, von denen die verfügende Behörde stellung von Rechten oder Pflichten oder Nichteintreten auf solche Begehren. weiss, dass ihnen ein Rechtsmittel gegen die Verfügung zusteht, werden bei-
-
-<sup>2</sup> Als Verfügungen gelten auch Vollzugsverfügungen (§ 45), Zwischenverfügun- geladen.<sup>5</sup> gen (§ 28), Einspracheentscheide (§ 41), Beschwerdeentscheide (§ 37), Entscheide im Rahmen einer Wiedererwägung oder Revision (§ 39) und die Erläuterung (§ 44).
+<sup>2</sup> Als Verfügungen gelten auch Vollzugsverfügungen (§ 45), Zwischenverfügungen (§ 28), Einspracheentscheide (§ 41), Beschwerdeentscheide (§ 37), Ent-
 
 <sup>1</sup> <sup>Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.</sup>
 
@@ -69,100 +86,89 @@ Dieses Gesetz ordnet das Verfahren für den Erlass, die Änderung oder die Aufhe
 | GS 29.276, SGS 100 | Fassung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996. |
 | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. |
 
-85 - 1.9.2010 4
+86 - 1.1.2011 3 4
 
-### § 5 <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
 | Fristen | a. | in der Sache ein persönliches Interesse hat; |
 |---|---|---|
-| 1 | 1 | 1 |
-| Für die Berechnung der Fristen gilt das Gesetz vom 22. Februar 2001 über die | b. | mit einer Partei in gerader Linie oder in der Seitenlinie bis zum dritten Grade |
-| Organisation der Gerichte und der Strafverfolgungsbehörden.2 | verwandt oder verschwägert oder durch Ehe, Verlobung, eingetragene |
+| 1 | 1 2 | 1 |
+| Für die Berechnung der Fristen gilt das Gerichtsorganisationsgesetz (GOG) . | b. | mit einer Partei in gerader Linie oder in der Seitenlinie bis zum dritten Grade |
 
-Partnerschaft oder faktische Lebensgemeinschaft verbunden ist; die Auflö-
+verwandt oder verschwägert oder durch Ehe, Verlobung, eingetragene
 
-<sup>2</sup> Gesetzliche Fristen können nicht erstreckt werden; im Versäumnisfall tritt die sung einer Ehe, einer Verlobung, einer eingetragenen Partnerschaft oder Behörde auf die Eingabe nicht ein. einer faktischen Lebensgemeinschaft hebt den Ausstandsgrund nicht auf;
+<sup>2</sup> Gesetzliche Fristen können nicht erstreckt werden; im Versäumnisfall tritt die Partnerschaft oder faktische Lebensgemeinschaft verbunden ist; die Auflö- Behörde auf die Eingabe nicht ein. sung einer Ehe, einer Verlobung, einer eingetragenen Partnerschaft oder
 
-<sup>3</sup> Behördlich angesetzte Fristen können bei ausreichenden Gründen erstreckt c. Vertreter einer Partei ist oder für eine Partei in der gleichen Sache tätig war; werden, wenn die Partei vor Ablauf der Frist darum nachsucht. Mit der Fristan-
+<sup>3</sup> Behördlich angesetzte Fristen können bei ausreichenden Gründen erstreckt einer faktischen Lebensgemeinschaft hebt den Ausstandsgrund nicht auf; werden, wenn die Partei vor Ablauf der Frist darum nachsucht. Mit der Fristanc. Vertreter einer Partei ist oder für eine Partei in der gleichen Sache tätig war; setzung droht die Behörde die Folgen des Versäumnisses an; im Versäumnisfall
 
-| setzung droht die Behörde die Folgen des Versäumnisses an; im Versäumnisfall | d. | aus anderen Gründen in der Sache befangen sein könnte. |
+| treten nur die angedrohten Folgen ein. | d. | aus anderen Gründen in der Sache befangen sein könnte. |
 |---|---|---|
+| 4  Gelangt eine Partei rechtzeitig an eine unzuständige Behörde, so gilt die Frist | 2 |
 
-treten nur die angedrohten Folgen ein.
+Ist der Ausstand streitig, so entscheidet darüber die Aufsichtsbehörde. Wenn es als gewahrt. sich um den Ausstand eines Mitglieds einer Kollegialbehörde handelt, entschei-
 
-<sup>2</sup> Ist der Ausstand streitig, so entscheidet darüber die Aufsichtsbehörde. Wenn es
-
-<sup>4</sup> Gelangt eine Partei rechtzeitig an eine unzuständige Behörde, so gilt die Frist sich um den Ausstand eines Mitglieds einer Kollegialbehörde handelt, entschei- als gewahrt. det diese Behörde unter Ausschluss des betreffenden Mitglieds.
-
-<sup>5</sup> Ist eine Partei unverschuldet verhindert gewesen, fristgemäss zu handeln, kann sie innert 10 Tagen seit Wegfall des Hindernisses die Wiederherstellung der Frist
+<sup>5</sup> det diese Behörde unter Ausschluss des betreffenden Mitglieds. Ist eine Partei unverschuldet verhindert gewesen, fristgemäss zu handeln, kann sie innert 10 Tagen seit Wegfall des Hindernisses die Wiederherstellung der Frist verlangen.
 
 <sup>2</sup>
 
-### § 8a Trennung und Vereinigung von Verfahren <a id="art-8a"></a>
-
-verlangen.
+#### § 8a Trennung und Vereinigung von Verfahren <a id="art-8a"></a>
 
 <sup>1</sup> Betreffen getrennt eingereichte Eingaben den gleichen Gegenstand, so kann die verfahrensleitende Instanz die Verfahren vereinigen.
 
-<sup>2</sup> Die verfahrensleitende Instanz kann gemeinsam eingereichte Beschwerden und
-
-| II. | Pflichten der Behörden vor Erlass einer Verfügung | Klagen trennen, wenn sich aus der gemeinsamen Durchführung des Verfahrens |
+| II. | Pflichten der Behörden vor Erlass einer Verfügung | 2  Die verfahrensleitende Instanz kann gemeinsam eingereichte Beschwerden und |
 |---|---|---|
 
-Schwierigkeiten ergeben.
+Klagen trennen, wenn sich aus der gemeinsamen Durchführung des Verfahrens
 
-## 1. Grundlagen
+| 1. | Grundlagen | Schwierigkeiten ergeben. |
+|---|---|---|
 
-### § 6 Zuständigkeit 2. Feststellung des Sachverhalts und der Rechtslage <a id="art-6"></a>
+#### § 6 Zuständigkeit <a id="art-6"></a>
 
 <sup>1</sup> Die Behörde prüft ihre Zuständigkeit von Amtes wegen.
 
+## 2. Feststellung des Sachverhalts und der Rechtslage
+
 <sup>2</sup> Erachtet sich eine Behörde zur Behandlung einer Eingabe als unzuständig, so
 
-### § 9 Feststellung des Sachverhalts <a id="art-9"></a>
+| leitet sie diese an die zuständige Instanz weiter. Sie teilt dies den Parteien mit. | § 9 | Feststellung des Sachverhalts |
+|---|---|---|
+| 3  Teilt eine Partei der weiterleitenden Behörde schriftlich mit, dass sie mit der | 1 |
 
-leitet sie diese an die zuständige Instanz weiter. Sie teilt dies den Parteien mit.
+Die Behörde ermittelt den Sachverhalt von Amtes wegen. Weiterleitung ihrer Eingabe nicht einverstanden ist, so erlässt diese Behörde eine
 
-<sup>1</sup> Die Behörde ermittelt den Sachverhalt von Amtes wegen.
+<sup>2</sup> Sie nimmt die ihr angebotenen Beweise entgegen, wenn diese zur Ermittlung Nichteintretensverfügung.<sup>3</sup> des Sachverhalts tauglich erscheinen.
 
-<sup>3</sup> Teilt eine Partei der weiterleitenden Behörde schriftlich mit, dass sie mit der
-
-<sup>2</sup> Sie nimmt die ihr angebotenen Beweise entgegen, wenn diese zur Ermittlung Weiterleitung ihrer Eingabe nicht einverstanden ist, so erlässt diese Behörde eine des Sachverhalts tauglich erscheinen. Nichteintretensverfügung.<sup>3</sup>
+<sup>4</sup> Zuständigkeitskonflikte zwischen Behörden entscheidet der Regierungsrat.
 
 <sup>3</sup> <sup>3</sup> Sie kann sich insbesondere folgender Beweismittel bedienen:
 
-<sup>4</sup> Zuständigkeitskonflikte zwischen Behörden entscheidet der Regierungsrat. a. Urkunden,
-
-- b. Auskünfte der Parteien oder von Drittpersonen,
+- a. Urkunden,
 
 ### § 7 Vorsorgliche Massnahmen <a id="art-7"></a>
 
-- c. Auskünfte anderer Behörden im Rahmen der Rechtshilfe, Kann die Behörde nicht sofort verfügen, weil das Verfahren voraussichtlich länd. Augenschein, gere Zeit dauert, so kann sie vorsorgliche Massnahmen ergreifen, um einen bee. Gutachten. stimmten tatsächlichen oder rechtlichen Zustand für die Dauer des Verfahrens
-
-zu schaffen oder zu erhalten.
+- b. Auskünfte der Parteien oder von Drittpersonen, Kann die Behörde nicht sofort verfügen, weil das Verfahren voraussichtlich länc. Auskünfte anderer Behörden im Rahmen der Rechtshilfe, gere Zeit dauert, so kann sie vorsorgliche Massnahmen ergreifen, um einen bed. Augenschein, stimmten tatsächlichen oder rechtlichen Zustand für die Dauer des Verfahrens e. Gutachten. zu schaffen oder zu erhalten.
 
 ## Herausgabe von Akten, Auskunfterteilung<sup>4</sup>
 
 ### § 10 <a id="art-10"></a>
 
-<sup>1</sup> Die Behörden sind im Rahmen der Datenschutzvorschriften zur gegen-
-
 ### § 8 Ausstand <a id="art-8"></a>
 
-seitigen Rechtshilfe (Herausgabe von Akten, Auskunfterteilung) verpflichtet.
+<sup>1</sup> Die Behörden sind im Rahmen der Datenschutzvorschriften zur gegenseitigen
 
-<sup>1</sup> Wer eine Verfügung zu treffen oder diese vorzubereiten hat, tritt in den Aus-
+<sup>1</sup> Wer eine Verfügung zu treffen oder diese vorzubereiten hat, tritt in den Aus- Rechtshilfe (Herausgabe von Akten, Auskunfterteilung) verpflichtet. stand, wenn er:
 
-<sup>2</sup> In Verfahren betreffend Diskriminierungsstreitigkeiten dürfen der verfahrensstand, wenn er:
+<sup>2</sup> In Verfahren betreffend Diskriminierungsstreitigkeiten dürfen der verfahrens-
 
 <sup>1</sup> <sup>Fassung vom 2. November 2006 (GS 36.5), in Kraft seit 1. Januar 2007.</sup>
 
-| 1 | SGS 170 | 2 | Ergänzung vom 24. Januar 2008 (GS 36.682), in Kraft seit 1. August 2008. |
+| 1 | GS 34.161, SGS 170 | 2 | Ergänzung vom 24. Januar 2008 (GS 36.682), in Kraft seit 1. August 2008. |
 |---|---|---|---|
-| Fassung vom 22. Februar 2001 (GS 34.186), in Kraft seit 1. April 2002. | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. |
+| Fassung vom 12. März 2009 (GS 37.103), in Kraft seit 1. Januar 2011. | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. |
 | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | Fassung vom 27. November 1997 (GS 33.96), in Kraft seit 1. Juli 1998. |
 
-85 - 1.9.2010 6
+86 - 1.1.2011 6
 
 leitenden Behörde Personendaten von nicht am Verfahren beteiligten Arbeitneh- Die Behörde weist unklare oder unvollständige Eingaben zur Verbesserung merinnen und Arbeitnehmern bekanntgegeben werden, soweit dies zum Beweis zurück. Sie setzt eine kurze Nachfrist und verbindet diese mit der Androhung, der Diskriminierung oder Nichtdiskriminierung erforderlich ist.<sup>1</sup> nach unbenütztem Fristablauf aufgrund der Akten zu entscheiden oder, falls Begehren, Begründung, Unterschrift oder Vollmacht fehlen, auf die Eingabe nicht einzutreten.<sup>1</sup>
 
@@ -229,7 +235,7 @@ jedoch soweit bekanntgegeben werden, als dies ohne Verletzung der zu schüt-
 
 <sup>1</sup> <sup>Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.</sup> Fassung vom 27. November 1997 (GS 33.96), in Kraft seit 1. Juli 1998. <sup>Ergänzung vom 24. Januar 2008 (GS 36.579), in Kraft seit 1. Mai 2008.</sup> Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. <sup>Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.</sup>
 
-85 - 1.9.2010 7 8
+86 - 1.1.2011 7 8
 
 | V. | Kosten | f. | Beschwerden gegen den Umlegungsperimeter gemäss § 59 Absatz 3 des |
 |---|---|---|---|
@@ -325,7 +331,7 @@ gerechtfertigt war. e. Einsprachen gegen kommunale und kantonale Nutzungspläne 
 | GS 32.1008, SGS 150 | Ergänzung vom 24. Januar 2008 (GS 36.579), in Kraft seit 1. Mai 2008. |
 | GS 33.289, SGS 400 | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. |
 
-85 - 1.9.2010 9 10
+86 - 1.1.2011 9 10
 
 | Der Anspruch auf Parteientschädigung entfällt, wenn die Partei die Fehlerhaftig- | C. | Erstinstanzliches Verfahren |
 |---|---|---|
@@ -373,80 +379,87 @@ einen Anspruch auf vorherige Anhörung einräumen;
 
 <sup>2</sup> Ist der Regierungsrat aufgrund der Kantonsverfassung ermächtigt, ausführende Bestimmungen zum Bundesrecht zu erlassen, ist er auch zum Erlass von Gebührentarifen zuständig.
 
-<sup>3</sup> Die Gebührenhöhe bemisst sich grundsätzlich nach dem Verwaltungsaufwand, der nach dem Grundsatz der Gesamtkostendeckung zu berechnen ist.
+| 3  Die Gebührenhöhe bemisst sich grundsätzlich nach dem Verwaltungsaufwand, | D. | Beschwerdeverfahren |
+|---|---|---|
 
-## D. Beschwerdeverfahren
+der nach dem Grundsatz der Gesamtkostendeckung zu berechnen ist.
 
-<sup>4</sup> Die nach dem Kostendeckungsprinzip berechnete Gebührenhöhe kann innerhalb des Gebührenrahmens, unter Berücksichtigung des privaten sowie des öf-
+| 4  Die nach dem Kostendeckungsprinzip berechnete Gebührenhöhe kann inner- | I. | Beschwerdevoraussetzungen |
+|---|---|---|
 
-## I. Beschwerdevoraussetzungen
+halb des Gebührenrahmens, unter Berücksichtigung des privaten sowie des öffentlichen Interesses an der Verwaltungshandlung, erhöht oder ermässigt wer-
 
-fentlichen Interesses an der Verwaltungshandlung, erhöht oder ermässigt werden. In ausserordentlichen Fällen kann eine Gebühr erhoben werden, die den
+#### § 27 Beschwerdegegenstand im allgemeinen <a id="art-27"></a>
 
-### § 27 Beschwerdegegenstand im allgemeinen <a id="art-27"></a>
+den. In ausserordentlichen Fällen kann eine Gebühr erhoben werden, die den
 
-Gebührenrahmen um höchstens die Hälfte überschreitet.
+<sup>1</sup> Der Verwaltungsbeschwerde unterliegen: Gebührenrahmen um höchstens die Hälfte überschreitet. a. erstinstanzliche Verfügungen;
 
-<sup>1</sup> Der Verwaltungsbeschwerde unterliegen:
-
-<sup>5</sup> Aufwandgebühren und Auslagen über 500 Fr. können bis maximal auf diesen a. erstinstanzliche Verfügungen; Betrag erlassen werden, wenn ein finanzieller Härtefall vorliegt oder wenn diese b. Verfügungen letztinstanzlicher Gemeindebehörden; unter Würdigung der gesamten Umstände als zu hoch erscheinen.<sup>2</sup>
+<sup>5</sup> Aufwandgebühren und Auslagen über 500 Fr. können bis maximal auf diesen b. Verfügungen letztinstanzlicher Gemeindebehörden; Betrag erlassen werden, wenn ein finanzieller Härtefall vorliegt oder wenn diese
 
 <sup>1</sup>
 
-- c. Verfügungen der Schulräte des Kantons und der Einwohnergemeinden;
+- c. Verfügungen der Schulräte des Kantons und der Einwohnergemeinden; unter Würdigung der gesamten Umstände als zu hoch erscheinen.<sup>2</sup> ...<sup>2</sup>
+- d.
 
-<sup>6</sup> Das Gesuch muss innert 60 Tagen seit Erlass der Verfügung, bei Weiterzug innert 30 Tagen seit Rechtskraft der Verfügung gestellt werden.<sup>3</sup> ...<sup>2</sup> d.
-
-<sup>2</sup> Ist eine Verfügung durch Einsprache anfechtbar, unterliegt erst der Einspracheentscheid der Beschwerde.
+<sup>6</sup> Das Gesuch muss innert 60 Tagen seit Erlass der Verfügung, bei Weiterzug innert 30 Tagen seit Rechtskraft der Verfügung gestellt werden.<sup>3</sup> <sup>2</sup> Ist eine Verfügung durch Einsprache anfechtbar, unterliegt erst der Einspracheentscheid der Beschwerde.
 
 <sup>1</sup> <sup>Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.</sup> Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007. <sup>Fassung vom 6. Juni 2002 (GS 34.666), in Kraft seit 1. August 2003.</sup> Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007. <sup>Aufgehoben am 16. Dezember 1993 (GS 31.868), mit Wirkung ab 1. Januar 1995.</sup>
 
-85 - 1.9.2010 11 12
+86 - 1.1.2011 11 12
 
-### § 28 Beschwerde gegen Zwischenverfügungen § 30 Sprungbeschwerde an das Kantonsgericht <a id="art-28"></a>
+#### § 28 Beschwerde gegen Zwischenverfügungen § 30 Sprungbeschwerde an das Kantonsgericht <a id="art-28"></a>
 
 <sup>1</sup> Zwischenverfügungen können selbständig angefochten werden, wenn sie zum Der Regierungsrat ist befugt, eine Verwaltungsbeschwerde dem Kantonsgericht Gegenstand haben: (Abteilung Verfassungs- und Verwaltungsrecht) zum Entscheid zu überweisen, sofern dieses zuständig ist, und die beschwerdeführende Person nur die vor a. die Zuständigkeit, Kantonsgericht zulässigen Rügen erhebt. b. den Ausstand,
 
 c. die Auskunfts- oder Editionspflicht,
 
-### § 31 Beschwerdebefugnis <a id="art-31"></a>
+#### § 31 Beschwerdebefugnis <a id="art-31"></a>
 
 d. die Verweigerung der Akteneinsicht, Zur Beschwerde ist berechtigt: e. die Nichtabnahme gefährdeter Beweise, a. wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges f. vorsorgliche Massnahmen und den Entzug der aufschiebenden Wirkung, Interesse an deren Änderung oder Aufhebung hat; g. die Verweigerung der unentgeltlichen Rechtspflege. b. jede andere Person, Organisation oder Behörde, die durch besondere Vor-
 
 <sup>2</sup> Andere Zwischenverfügungen können nur selbständig angefochten werden, schrift zur Beschwerde ermächtigt ist. wenn sie einen nichtwiedergutzumachenden Nachteil bewirken können.
 
-### § 29 Beschwerdeinstanz II. Beschwerdeerhebung <a id="art-29"></a>
+## II. Beschwerdeerhebung
+
+### § 29 Beschwerdeinstanz <a id="art-29"></a>
 
 <sup>1</sup> Beschwerdeinstanz ist der Regierungsrat. Er beurteilt Beschwerden gegen:
 
-a. Verfügungen letztinstanzlicher Gemeindebehörden,
-
 ### § 32 Beschwerdegründe <a id="art-32"></a>
 
-bis <sup>1</sup>
+a. Verfügungen letztinstanzlicher Gemeindebehörden,
+
+<sup>1</sup> <sup>2</sup> Die beschwerdeführende Person kann mit der Beschwerde rügen: bis <sup>1</sup>
 
 | a | . | Verfügungen letztinstanzlicher Zweckverbandsorgane, |
 |---|---|---|
+| a. | Rechtsverletzung einschliesslich Überschreitung, Unterschreitung oder |
 
-<sup>1</sup> <sup>2</sup> Die beschwerdeführende Person kann mit der Beschwerde rügen: ter <sup>2</sup> a . Verfügungen letztinstanzlicher Burgerkorporationsorgane a. Rechtsverletzung einschliesslich Überschreitung, Unterschreitung oder b. Verfügungen der Bezirksbehörden, Missbrauch des Ermessens; c. Verfügungen kantonaler Kommissionen, b. unrichtige oder unvollständige Feststellung des Sachverhalts; d. Verfügungen der Direktionen, c. Unangemessenheit. e. Verfügungen kantonaler Dienststellen und ihrer Ämter,
+ter <sup>2</sup> a . Verfügungen letztinstanzlicher Burgerkorporationsorgane Missbrauch des Ermessens; b. Verfügungen der Bezirksbehörden, b. unrichtige oder unvollständige Feststellung des Sachverhalts; c. Verfügungen kantonaler Kommissionen, c. Unangemessenheit. d. Verfügungen der Direktionen,
 
-<sup>2</sup> Mit der Beschwerde gegen eine Vollzugsverfügung kann der Beschwerdeführer f. Verfügungen der übrigen Verwaltungsbehörden. nur die Rechtswidrigkeit oder Unangemessenheit des Vollzugs rügen.
+<sup>2</sup> Mit der Beschwerde gegen eine Vollzugsverfügung kann der Beschwerdeführer e. Verfügungen kantonaler Dienststellen und ihrer Ämter, nur die Rechtswidrigkeit oder Unangemessenheit des Vollzugs rügen.
 
-<sup>2</sup> Unter Vorbehalt von Absatz 3 sind abweichende Vorschriften in anderen Erlas- <sup>3</sup> Die Rüge der Unangemessenheit ist unzulässig, wenn die Angelegenheit in den sen, welche die Direktionen als Beschwerdeinstanz vorsehen, unbeachtlich. autonomen Bereich einer Gemeinde fällt.
+| f. | Verfügungen der übrigen Verwaltungsbehörden. | 3 |
+|---|---|---|
 
-<sup>3</sup> Der Regierungsrat kann durch Verordnung seine Entscheidkompetenz für bestimmte Sachgebiete, in denen der Weiterzug an das Kantonsgericht möglich
+Die Rüge der Unangemessenheit ist unzulässig, wenn die Angelegenheit in den autonomen Bereich einer Gemeinde fällt.
+
+<sup>2</sup> Unter Vorbehalt von Absatz 3 sind abweichende Vorschriften in anderen Erlassen, welche die Direktionen als Beschwerdeinstanz vorsehen, unbeachtlich.
+
+<sup>3</sup> Der Regierungsrat kann durch Verordnung seine Entscheidkompetenz für
 
 ### § 33 Frist und Form <a id="art-33"></a>
 
-ist, an eine Direktion delegieren, sofern diese nicht erstinstanzlich verfügt hat.<sup>3</sup>
+bestimmte Sachgebiete, in denen der Weiterzug an das Kantonsgericht möglich
 
-<sup>1</sup> Die Beschwerde ist innert 10 Tagen seit Eröffnung der Verfügung schriftlich bei
+<sup>1</sup> Die Beschwerde ist innert 10 Tagen seit Eröffnung der Verfügung schriftlich bei ist, an eine Direktion delegieren, sofern diese nicht erstinstanzlich verfügt hat.<sup>3</sup> der Beschwerdeinstanz einzureichen.
 
-<sup>4</sup> Untere Beschwerdeinstanzen sind die Schulräte des Kantons und der Einder Beschwerdeinstanz einzureichen. wohnergemeinden. Ihre Verfügungen können an den Regierungsrat weitergezo-
+<sup>4</sup> Untere Beschwerdeinstanzen sind die Schulräte des Kantons und der Ein-
 
-<sup>2</sup> Beschwerdeberechtigte Dritte, die der Behörde nicht bekannt sind, haben die gen werden.<sup>4</sup> Beschwerde innert 10 Tagen seit Kenntnis der Verfügung oder Entdeckung des
+<sup>2</sup> Beschwerdeberechtigte Dritte, die der Behörde nicht bekannt sind, haben die wohnergemeinden. Ihre Verfügungen können an den Regierungsrat weitergezo- Beschwerde innert 10 Tagen seit Kenntnis der Verfügung oder Entdeckung des gen werden.<sup>4</sup> durch die Verfügung geregelten Sachverhalts schriftlich bei der Beschwerde-
 
-<sup>5</sup> Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen, die Rekursdurch die Verfügung geregelten Sachverhalts schriftlich bei der Beschwerdekommissionen oder Verwaltungsbehörden als besondere Beschwerdeinstanzen instanz einzureichen. Nach Ablauf von 6 Monaten seit Eröffnung der Verfügung oder Gerichte als einzige Beschwerdeinstanz vorsehen.<sup>5</sup> gegenüber den Parteien kann keine Beschwerde mehr erhoben werden.
+<sup>5</sup> Vorbehalten bleiben abweichende Vorschriften in anderen Erlassen, die Rekursinstanz einzureichen. Nach Ablauf von 6 Monaten seit Eröffnung der Verfügung kommissionen oder Verwaltungsbehörden als besondere Beschwerdeinstanzen gegenüber den Parteien kann keine Beschwerde mehr erhoben werden. oder Gerichte als einzige Beschwerdeinstanz vorsehen.<sup>5</sup>
 
 <sup>3</sup> Auf Gesuch der beschwerdeführenden Person kann die verfahrensleitende Instanz eine Frist für die nachträgliche Begründung der Beschwerde gewähren.<sup>3</sup>
 
@@ -459,7 +472,7 @@ ist, an eine Direktion delegieren, sofern diese nicht erstinstanzlich verfügt h
 | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. |
 | Fassung vom 7. Februar 2002 (GS 34.511), in Kraft seit 1. Januar 2003. | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. |
 
-85 - 1.9.2010 13 14
+86 - 1.1.2011 13 14
 
 ### § 34 Aufschiebende Wirkung § 36 Vernehmlassung <a id="art-34"></a>
 
@@ -543,7 +556,7 @@ einem Beschwerdeentscheid aus einem anderen Grund dahinfällt.
 
 <sup>2</sup> <sup>Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.</sup> Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. <sup>Aufgehoben am 10. Juni 2004 (GS 35.295), mit Wirkung ab 1. Januar 2004.</sup> Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. <sup>Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.</sup>
 
-85 - 1.9.2010 15 16
+86 - 1.1.2011 15 16
 
 kann auf Begehren einer Partei oder von Amtes wegen, das Revisionsverfahren Zur Beschwerde ist berechtigt, wer durch die Untätigkeit der Behörde berührt ist vor der Beschwerdeinstanz nur auf Begehren einer Partei durchgeführt werden. und ein schutzwürdiges Interesse am Erlass der Verfügung hat.
 
@@ -615,7 +628,7 @@ durch die Justiz-, Polizei- und Militärdirektion herstellen.
 
 <sup>1</sup> <sup>Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.</sup> Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. SR 281.1
 
-85 - 1.9.2010 17 18
+86 - 1.1.2011 17 18
 
 ### § 46a Verjährung öffentlich-rechtlicher Geldforderungen des Kantons G. Schlussbestimmungen <a id="art-46a"></a>
 
@@ -719,7 +732,7 @@ Gerichten vorhanden sind, durch. Die einzelnen Dienststellen und Gerichte Das ka
 | Ergänzung vom 11. Februar 2010 (GS 37.172), in Kraft seit 1. August 2010. | 12 GS 20.507, SGS 512 |
 | Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005. | 13 GS 29.696 |
 
-85 - 1.9.2010 19 20
+86 - 1.1.2011 19 20
 
 ### § 55 Änderung des Jagdgesetzes § 63 Änderung des Gesetzes über Wohnbaubeiträge <a id="art-55"></a>
 
@@ -809,9 +822,11 @@ Sozialversicherungssachen wird wie folgt geändert: ...<sup>12</sup>
 | 15 GS 23.164, SGS 852 | 13 GS 29.124, SGS 681 |
 | 16 GS 29.699 | 14 GS 29.701 |
 
-85 - 1.9.2010 21 22
+86 - 1.1.2011 21
 
-### § 70 Änderung des Abwasserbeseitigungsgesetzes Vademekum <a id="art-70"></a>
+## Vademekum
+
+### § 70 Änderung des Abwasserbeseitigungsgesetzes <a id="art-70"></a>
 
 <sup>1</sup> Das Gesetz vom 22. April 1971 über die Abwasserbeseitigung wird wie folgt geändert: ...<sup>2</sup>
 
@@ -821,28 +836,30 @@ SGS-Nr. 175
 
 ### § 71 Änderung des Abfallgesetzes <a id="art-71"></a>
 
-<sup>3</sup>
+GS-Nr. 29.677
 
-| Das Gesetz vom 5. Dezember 1974 über die Verwertung und Beseitigung von | GS-Nr. | 29.677 |
-|---|---|---|
-
-Abfällen (Abfallgesetz) wird wie folgt geändert: ...<sup>4</sup> Erlassdatum 13. Juni 1988 (LRV 1986-119)
+<sup>3</sup> Das Gesetz vom 5. Dezember 1974 über die Verwertung und Beseitigung von Abfällen (Abfallgesetz) wird wie folgt geändert: ...<sup>4</sup> Erlassdatum 13. Juni 1988 (LRV 1986-119)
 
 In Kraft seit 1. Januar 1989
 
 ### § 72 Änderung des Ladenschlussgesetzes <a id="art-72"></a>
 
-<sup>5</sup> <sup>6</sup> Das Ladenschlussgesetz vom 6. September 1976 wird wie folgt geändert: ... > Übersicht Systematische Gesetzessammlung des Kantons BL
+| 5 | 6 | > Übersicht Systematische Gesetzessammlung des Kantons BL |
+|---|---|---|
+
+Das Ladenschlussgesetz vom 6. September 1976 wird wie folgt geändert: ...
 
 ### § 73 Änderung des Einführungsgesetzes zum StGB <a id="art-73"></a>
 
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 
-<sup>7</sup> Das Gesetz vom 30. Oktober 1941 betreffend die Einführung des Schweizeriwoselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommisschen Strafgesetzbuches wird wie folgt geändert: ...<sup>8</sup> sionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+<sup>7</sup> Das Gesetz vom 30. Oktober 1941 betreffend die Einführung des Schweizeri- woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommisschen Strafgesetzbuches wird wie folgt geändert: ...<sup>8</sup> sionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 
 ### § 74 Aufhebung bisherigen Rechts <a id="art-74"></a>
 
-<sup>9</sup> Das Gesetz vom 28. April 1958 über das Verwaltungsverfahren wird aufgeho- Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend) ben.
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+<sup>9</sup> Das Gesetz vom 28. April 1958 über das Verwaltungsverfahren wird aufgehoben.
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
@@ -850,11 +867,13 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 
 ### § 75 Inkrafttreten <a id="art-75"></a>
 
-<sup>10</sup>
+| 26.11.2009 | 37.62 | 01.07.2010 | mit Sozialhilfegesetz |
+|---|---|---|---|
 
-| Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes. | 26.11.2009 | 37.62 | 01.07.2010 | mit Sozialhilfegesetz |
-|---|---|---|---|---|
+<sup>10</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.
+
 | 24.01.2008 | 36.682 | 01.08.2008 | LRV 2007-129 |
+|---|---|---|---|
 | 16.11.2006 | 36.203 | 01.08.2007 | LRV 2005-052 |
 | 02.11.2006 | 36.5 | 01.01.2007 | LRV 2006-163 |
 | 10.06.2004 | 35.295 | 01.01.2005 | LRV 2004-001 |
@@ -866,10 +885,10 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 | 27.11.1997 | 33.96 | 01.07.1998 | LRV 1997-089 |
 | 1 | GS 24.577, SGS 782 |
 | 2 | GS 29.701 |
-| 3 | GS 25.771, SGS 784 | 12.06.1995 | 32.266 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
+| 12.06.1995 | 32.266 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
+| 3 | GS 25.771, SGS 784 |
 | 4 | GS 29.701 |
-| 5 | GS 26.235, SGS 541 |
-| 16.12.1993 | 31.868 | 01.01.1995 | Landratsprotokoll nicht elektronisch |
+| 5 | GS 26.235, SGS 541 | 16.12.1993 | 31.868 | 01.01.1995 | Landratsprotokoll nicht elektronisch |
 | 6 | GS 29.702 |
 | 7 | GS 18.592, SGS 241 |
 | 8 | GS 29.702 |
@@ -878,4 +897,4 @@ GS 21.303
 
 <sup>10</sup> <sup>Vom Regierungsrat am 4. Oktober 1988 auf den 1. Januar 1989 in Kraft gesetzt.</sup>
 
-85 - 1.9.2010
+86 - 1.1.2011
