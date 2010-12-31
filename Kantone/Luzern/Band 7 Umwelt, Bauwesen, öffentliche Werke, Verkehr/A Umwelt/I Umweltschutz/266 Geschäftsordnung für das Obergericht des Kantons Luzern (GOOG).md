@@ -4,508 +4,268 @@ nr: "266"
 title: "Geschäftsordnung für das Obergericht des Kantons Luzern"
 short: "GOOG"
 link: "https://www.lexfind.ch/fe/de/tol/10456"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Anderes"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-SRL-Nummer 266
+# Nr. 266 Geschäftsordnung für das Obergericht des Kantons Luzern 
 
-Titel Geschäftsordnung für das Obergericht des Kantons Luzern
+## vom 24. Juni 2010 * (Stand 1. Januar 2011)
 
-Abkürzung GOOG
+Das Obergericht des Kantons Luzern,
 
-Datum 7. Dezember 1970
-
-Inkrafttreten 1. Januar 1971
-
-Fundstelle G XVII 781
-
-# Tabelle (20KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (167KB) |
-|---|---|---|
-
-Tabelle der Änderungen der Geschäftsordnung für das Obergericht des Kantons Luzern vom 7. Dezember 1970 (G XVII 781)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
-| 1.  Änderung | 12. 9. 94 | K 1995 315 | G 1995 53 | § 29 | aufgehoben |
-| §§ 1, 3–7, 9, 10, 14–17, | geändert |
-
-20, 23, 28, 30, 33
-
-### § 11a <a id="art-11a"></a>
-
-|  |  |  |  |  | eingefügt |
-|---|---|---|---|---|---|
-| 2.  Änderung | 4. 4. 00 | K 2000 2294 | G 2000 303 | § 14 | geändert |
-| 3.  Änderung | 22. 8.00 15. 12. 00 | K 2001 361 | G 2001 85 | §§ 10, 11, 11a, 32 §§ 1–3, 5–7, 9, 16, 17, 31, 33, 34 | aufgehoben geändert |
-| §§ 14a, 18a; Titel nach | eingefügt |
-
-§ 18a; § 18b
-
-| 4.  Änderung | 2. 7. 02 | K 2002 2873 | G 2002 545 | §§ 3–6, 9, 14a | geändert |
-|---|---|---|---|---|---|
-| 5.  Änderung | 23. 3. 04 und 1. 4. 05 | K 2005 1174 | G 2005 191 | §§ 3, 4, 9, 14a, 18a, 22 | geändert |
-| 6.  Änderung | 28. 4. 08 | K 2008 1145 | G 2008 256 | Ingress | geändert |
-
-## SRL Nr. 266
-
-## Geschäftsordnung für das Obergericht des Kantons Luzern 
-
-## vom 7. Dezember 1970*
-
-Der Grosse Rat des Kantons Luzern,
-
-auf den Vorschlag des Obergerichtes und nach Einsicht in die Botschaft des Regierungsrates vom 6. November 1970[^vom_7_dezember_1970-1],[^vom_7_dezember_1970-2]
+gestützt auf § 20 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_24_juni_2010_stand_1_januar_2011-1],
 
 beschliesst:
 
-[^vom_7_dezember_1970-1]: GR 1970 694
-[^vom_7_dezember_1970-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_24_juni_2010_stand_1_januar_2011-1]: SRL Nr. 260 (G 2010 129)
 
-## I. Organisation
+## I. Organisation und Führung
 
-### § 1 Abteilungen und Kommissionen[^art_1-1] <a id="art-1"></a>
+### § 1 Gesamtgericht <a id="art-1"></a>
 
-<sup>1</sup> Das Obergericht bestellt für die Ausübung der Rechtspflege aus seiner Mitte folgende Abteilungen: a. die erste Kammer (5 Richter); b. die zweite Kammer (5 Richter); c. die Justizkommission (3 Richter); d. die Schuldbetreibungs- und Konkurskommission (3 Richter); e. die Kriminal- und Anklagekommission (3 Richter).
+<sup>1</sup> Das aus allen Richterinnen und Richtern des Obergerichtes bestehende Gesamtgericht ist zuständig für a. die Organisationsstruktur und die Konstituierung des Gerichtes (Bestellung der Kammern sowie Wahl der Abteilungspräsidentinnen und Abteilungspräsidenten, die nicht schon von Amtes wegen bestimmt sind), b. die Änderung des Beschäftigungsgrades der Richterinnen und Richter nach § 14 Absatz 4 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^art_1-1] (OGB), c. die Wahl und die Entlassung des Generalsekretärs oder der Generalsekretärin, d. die Wahl und die Entlassung der Präsidentinnen und Präsidenten bzw. der Leiterinnen und Leiter der unterstellten Gruppen, des Leiters oder der Leiterin Grundbuch, der Grundbuchverwalterinnen und Grundbuchverwalter und ihrer Stellvertreterinnen und Stellvertreter, der Konkursbeamtinnen und Konkursbeamten und ihrer Stellvertreterinnen und Stellvertreter sowie der Präsidentinnen und Präsidenten und Mitglieder der Aufsichtsbehörden, 2
 
-<sup>2</sup> Es bestellt die Verwaltungskommission (Obergerichtspräsident, Obergerichtsvizepräsident, ein weiterer Richter).[^art_1-2]
+e. die Beurlaubung von Richterinnen und Richtern und des Generalsekretärs oder der Generalsekretärin, f. die Bewilligung von Nebenbeschäftigungen von Richterinnen und Richtern, g. den Erlass der Geschäftsordnung des Obergerichtes, h. den Erlass von Verordnungen.
 
-<sup>3</sup> Bestimmte Aufgaben aus der Gerichtsverwaltung können Kommissionen oder Einzelpersonen übertragen werden.[^art_1-3] 2
+<sup>2</sup> Die Geschäftsleitung legt dem Gesamtgericht die Geschäfte nach Absatz 1 vor.
 
-[^art_1-1]: Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
-[^art_1-2]: Fassung gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
-[^art_1-3]: Fassung gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
+<sup>3</sup> Auf Antrag von mindestens drei Richterinnen und Richtern ist ein Geschäft nach Absatz 1 dem Gesamtgericht zu unterbreiten.
 
-### § 2 Konstituierung <a id="art-2"></a>
+<sup>4</sup> Die Geschäftsleitung legt jeweils fest, ob das Gesamtgericht an einer Sitzung oder auf dem Zirkularweg entscheidet. Eine Sitzung muss stattfinden, wenn es mindestens drei Richterinnen oder Richter verlangen.
 
-<sup>1</sup> In der Regel findet die Bestellung der Abteilungen und der Verwaltungskommission nach der Gesamterneuerungswahl des Obergerichts und nach Ergänzungswahlen für den Rest der Amtsdauer statt.[^art_2-1]
+<sup>5</sup> Ein gültiger Entscheid erfordert die Mitwirkung von mindestens sieben Richterinnen und Richtern. Er kommt mit dem einfachen Mehr der anwesenden Richterinnen und Richter zustande. Bei Stimmengleichheit wird die Abstimmung wiederholt. Bei erneuter Stimmengleichheit steht dem Präsidenten oder der Präsidentin der Stichentscheid zu. Auf Antrag von mindestens drei Richterinnen oder Richtern erfolgen Abstimmungen und Wahlen geheim.
 
-<sup>2</sup> Jeder Richter ist zur Aushilfe in andern Abteilungen verpflichtet.
+[^art_1-1]: SRL Nr. 260 (G 2010 129). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-[^art_2-1]: Fassung gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
+### § 2 Kammern und Abteilungen <a id="art-2"></a>
 
-### § 3 Gesamtgericht <a id="art-3"></a>
+<sup>1</sup> Für die Ausübung der Rechtspflege gliedert sich das Obergericht in zwei Kammern mit je zwei Abteilungen.
 
-<sup>1</sup> In den Geschäftskreis des Gesamtgerichts fallen: a. die Aufbauorganisation und Konstituierung des Gerichts (Bestellung der Abteilungen und der Verwaltungskommission sowie Wahl ihrer Präsidenten, soweit der Vorsitz nicht von Amtes wegen bestimmt ist); b. Wahlen der Rechtspflegeorgane, soweit nicht eine Abteilung zuständig ist; c. …[^art_3-1] d. der Erlass von Verordnungen und Reglementen sowie, soweit nicht eine Abteilung zuständig ist, der Erlass von Weisungen; e. die Stellungnahme zu Rechtsfragen, die von einer Abteilung dem Gesamtgericht unterbreitet werden; f. …[^art_3-2] g. die Behandlung von Aufsichtsbeschwerden gemäss §§ 286 ff. ZPO[^art_3-3] gegen einzelne Mitglieder oder Abteilungen des Obergerichts;[^art_3-4] h. die Beurlaubung von Mitgliedern des Gerichts; i. Wahl, Beförderung und Entlassung der Gerichtsschreiber und des Kanzleichefs; k. der Beschluss über den Leistungsauftrag des Obergerichts; l. die Ernennung ausserordentlicher Staatsanwälte, Amtsstatthalter, Untersuchungsrichter, Jugendanwälte, Amtsschreiber und Untersuchungsbeamter gemäss § 68 Absatz 1 des Organisationsgesetzes[^art_3-5];[^art_3-6] m. Verwaltungsgerichtsbeschwerden gegen Entscheide der Aufsichtsbehörde über die Anwältinnen und Anwälte gemäss Artikel 17 Absatz 1d und e BGFA[^art_3-7];[^art_3-8] 3
+<sup>2</sup> Der Kammerpräsident oder die Kammerpräsidentin leitet die Kammer und eine Abteilung. Der andere Abteilungspräsident oder die andere Abteilungspräsidentin ist dessen oder deren Stellvertreter oder Stellvertreterin.
 
-n. Verwaltungsgerichtsbeschwerden gegen Entscheide der Aufsichtsbehörde über die Urkundspersonen gemäss § 58 Absatz 2c und d des Beurkundungsgesetzes (BeurkG)[^art_3-9],[^art_3-10].
+<sup>3</sup> Die Richterinnen und Richter und die Gerichtsschreiberinnen und Gerichtsschreiber sind einer Kammer zugeteilt.
 
-<sup>2</sup> Damit das Gesamtgericht gültig verhandeln und beschliessen kann, müssen mindestens sieben Richter mitwirken.[^art_3-11]
+### § 3 Geschäftsleitung <a id="art-3"></a>
 
-<sup>3</sup> Die dem Gesamtgericht obliegenden Geschäfte werden in der Regel von der Verwaltungskommission vorbereitet. Diese hat das Recht zur Antragsstellung.[^art_3-12]
+<sup>1</sup> Die Geschäftsleitung besteht aus dem Präsidenten oder der Präsidentin, dem Vizepräsidenten oder der Vizepräsidentin sowie dem Generalsekretär oder der Generalsekretärin des Obergerichtes.
 
-<sup>4</sup> Auf Verlangen von wenigstens drei Mitgliedern des Obergerichts findet zu einem Geschäft nach Absatz 1 eine Gesamtgerichtssitzung statt.[^art_3-13]
+<sup>2</sup> Sie ist zuständig für a. die Wahl, die Beförderung und die Entlassung der Gerichtsschreiberinnen und Gerichtsschreiber unter Einbezug der betreffenden Kammer, b. die Zuteilung der Gerichtsschreiberinnen und Gerichtsschreiber zu den Kammern, c. die Ausgleichung der Geschäftslast zwischen den Kammern, d. die Wahl und die Entlassung der Präsidentinnen und Präsidenten und der Mitglieder der Prüfungskommissionen, 3
 
-[^art_3-1]: Gemäss Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191), wurde Unterabsatz c aufgehoben und Unterabsatz g neu gefasst. 
-[^art_3-2]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurde Unterabsatz f aufgehoben und die Unterabsätze m und n wurden eingefügt. 
-[^art_3-3]: SRL Nr. 260a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_3-4]: Gemäss Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191), wurde Unterabsatz c aufgehoben und Unterabsatz g neu gefasst. 
-[^art_3-5]: SRL Nr. 20
-[^art_3-6]: ( Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurde Absatz 1 neu gefasst und Absatz 4 eingefügt. 
-[^art_3-7]: SR 935.61. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_3-8]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurde Unterabsatz f aufgehoben und die Unterabsätze m und n wurden eingefügt. 
-[^art_3-9]: SRL Nr. 255. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_3-10]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurde Unterabsatz f aufgehoben und die Unterabsätze m und n wurden eingefügt. 
-[^art_3-11]: Fassung gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53). 
-[^art_3-12]: Fassung gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53). 
-[^art_3-13]: ( Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurde Absatz 1 neu gefasst und Absatz 4 eingefügt. 
+e. die Wahl und die Entlassung von ausserordentlichen Staatsanwältinnen und Staatsanwälten sowie ausserordentlichen Jugendanwältinnen und Jugendanwälten nach § 62 Absatz 2 OGB und ausserordentlichen Mitgliedern der dem Obergericht unterstellten Gerichte und Behörden, f. die Urlaubserteilung an Richterinnen und Richter, den Generalsekretär oder die Generalsekretärin und Gerichtsschreiberinnen und Gerichtsschreiber, g. die Festlegung des Leistungsauftrages des Obergerichtes, h. die Genehmigung der Leistungsaufträge der dem Obergericht unterstellten Gruppen und Dienststellen, i. das Globalbudget des Obergerichtes, j. die Globalbudgets der ihm unterstellten Gruppen und Dienststellen, k. die Finanzplanung des Obergerichtes und der ihm unterstellten Gruppen und Dienststellen, l. die Berichterstattung gegenüber dem Kantonsrat, m. die Verfügung über Kredite, soweit diese Geschäftsordnung nicht eine andere Zuständigkeit vorsieht, n. das Qualitätsmanagement im Obergericht, o. die Bewirtschaftung des Projektportfolios, p. die Ausübung der dem Obergericht obliegenden Aufsicht über die Rechtspflege, soweit das Gesetz oder diese Geschäftsordnung nicht eine andere Zuständigkeit vorsehen; im Bereich der Fachaufsicht zieht die Geschäftsleitung die sachlich zuständige Abteilung oder deren Präsident oder Präsidentin bei, q. die Genehmigung von Geschäftsordnungen und Reglementen der dem Obergericht unterstellten Gerichte und Behörden, r. die Festsetzung der Besoldungen der vom Kantonsrat gewählten erstinstanzlichen Richterinnen und Richter, s. die Festsetzung der Besoldungen der Friedensrichterinnen und Friedensrichter, des Präsidenten oder der Präsidentin sowie der nicht paritätischen Mitglieder der Schlichtungsbehörde Miete und Pacht, soweit sie nicht im Stundenlohn entschädigt werden, des Leiters oder der Leiterin Grundbuch, der Grundbuchverwalterinnen und Grundbuchverwalter, der stellvertretenden Grundbuchverwalterinnen und Grundbuchverwalter und der vom Staat angestellten Konkursbeamtinnen und Konkursbeamten, t. andere personalrechtliche Entscheide über die dem Obergericht unterstellten Gerichte und Behörden, soweit sie nicht delegiert wurden oder soweit das Gesetz oder diese Geschäftsordnung nicht eine andere Zuständigkeit vorsehen, u. die Nichtzulassung zum Rechtspraktikum und zu Prüfungen, v. Vernehmlassungen.
 
-### § 4 Erste Kammer <a id="art-4"></a>
+<sup>3</sup> Sie entscheidet in Dreierbesetzung nach dem Mehrheitsprinzip. Ein verhindertes Mitglied wird durch einen anderen Abteilungspräsidenten oder eine andere Abteilungspräsidentin oder einen anderen Richter oder eine andere Richterin bzw. den Stellvertreter oder die Stellvertreterin des Generalsekretärs oder der Generalsekretärin ersetzt. 4
 
-In den Geschäftskreis der ersten Kammer fallen: a. die Rechtsmittelverfahren in Zivilsachen, soweit nicht die zweite Kammer zuständig ist; b. die Prozesse in Zivilsachen, in denen das Obergericht einzige kantonale Instanz ist;[^art_4-1] c. …[^art_4-2] d. …[^art_4-3] e. Entscheide und Verfügungen gemäss Artikel 3 des Konkordats über die Schiedsgerichtsbarkeit[^art_4-4] und Artikel 179 ff. des Bundesgesetzes über das Internationale Privatrecht[^art_4-5];[^art_4-6] f. Verwaltungsgerichtsbeschwerden gegen Entscheide der Aufsichtsbehörde über die Anwältinnen und Anwälte gemäss Artikel 17 Absatz 1a–c BGFA, der Anwaltsprüfungskommission gemäss § 5 Absatz 4 des Anwaltsgesetzes[^art_4-7] und der Verwaltungs- 4
+### § 4 Präsident oder Präsidentin des Obergerichtes <a id="art-4"></a>
 
-kommission gemäss § 2 Absatz 1 der Verordnung betreffend die Aufsicht über die Anwältinnen und Anwälte[^art_4-8];[^art_4-9] g. Verwaltungsgerichtsbeschwerden gegen Entscheide der Aufsichtsbehörde über die Urkundspersonen gemäss den §§ 14, 53, 54 und 58 Absatz 2a und b BeurkG, der Notariatsprüfungskommission gemäss § 6 der Verordnung über die Prüfung der Notare[^art_4-10] und der Verwaltungskommission gemäss den §§ 5 und 6 Absatz 2 BeurkG;[^art_4-11] h. Verwaltungsgerichtsbeschwerden nach Personalgesetz[^art_4-12],[^art_4-13].
+<sup>1</sup> Dem Präsidenten oder der Präsidentin des Obergerichtes obliegen a. der Vorsitz im Gesamtgericht, b. der Vorsitz in der Geschäftsleitung, c. der Vorsitz in einer Kammer und in einer Abteilung, d. die Vertretung der Gerichte und unterstellten Dienststellen nach aussen, insbesondere gegenüber dem Kantonsrat und dem Regierungsrat, e. die Vereidigungen, f. die Stundung und der Erlass von Kosten, g. der Entscheid über die Akteneinsicht, wenn keine andere Zuständigkeit besteht, h. alle Aufgaben, die nicht in eine andere Zuständigkeit nach dieser Geschäftsordnung fallen.
 
-[^art_4-1]: Gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53), wurden die Unterabsätze b–e neu gefasst. 
-[^art_4-2]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurden die Unterabsätze c und d aufgehoben und die Unterabsätze f und g eingefügt. 
-[^art_4-3]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurden die Unterabsätze c und d aufgehoben und die Unterabsätze f und g eingefügt. 
-[^art_4-4]: SR 279
-[^art_4-5]: SR 291
-[^art_4-6]: Gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53), wurden die Unterabsätze b–e neu gefasst. 
-[^art_4-7]: SRL Nr. 280
-[^art_4-8]: SRL Nr. 281
-[^art_4-9]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurden die Unterabsätze c und d aufgehoben und die Unterabsätze f und g eingefügt. 
-[^art_4-10]: SRL Nr. 257
-[^art_4-11]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurden die Unterabsätze c und d aufgehoben und die Unterabsätze f und g eingefügt. 
-[^art_4-12]: SRL Nr. 51
-[^art_4-13]: Eingefügt durch Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191). 
+<sup>2</sup> Er oder sie kann einzelne Geschäfte der Geschäftsleitung zur Entscheidung unterbreiten.
 
-### § 5[^art_5-1] Zweite Kammer <a id="art-5"></a>
+<sup>3</sup> Er oder sie kann einzelne Geschäfte dem Vizepräsidenten oder der Vizepräsidentin des Obergerichtes delegieren.
 
-In den Geschäftskreis der zweiten Kammer fallen: a. die Rechtsmittelverfahren aus dem Gebiete des Familienrechts, namentlich des Eherechts und des Kindesrechts; b. …[^art_5-2] c. die Prozesse in Strafsachen, in denen das Obergericht einzige kantonale Instanz ist; d. die Rechtsmittelverfahren in Strafsachen, soweit nicht die Kriminal- und Anklagekommission zuständig ist; e. die Aufsicht über die gesamte Strafrechtspflege, soweit nicht die Kriminal- und Anklagekommission zuständig ist (§ 322 StPO)[^art_5-3]; f. die übrigen Aufgaben gemäss Strafprozessordnung, soweit nicht die Kriminal- und Anklagekommission zuständig ist. g. …[^art_5-4]
+### § 5 <a id="art-5"></a>
 
-[^art_5-1]: Fassung gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53). 
-[^art_5-2]: Aufgehoben durch Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545).
-[^art_5-3]: SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_5-4]: Aufgehoben durch Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
+Vizepräsident oder Vizepräsidentin des Obergerichtes Dem Vizepräsidenten oder der Vizepräsidentin des Obergerichtes obliegen a. der Vorsitz in einer Kammer und in einer Abteilung, b. die Vertretung des Präsidenten oder der Präsidentin des Obergerichtes.
 
-### § 6[^art_6-1] Justizkommission <a id="art-6"></a>
+### § 6 <a id="art-6"></a>
 
-In den Geschäftskreis der Justizkommission fallen folgende Verrichtungen: a. nach der Zivilprozessordnung: 1. Entscheide betreffend Ausstandsgründe gemäss § 41 ZPO und betreffend Ersatzrichter gemäss § 42 ZPO;
+Generalsekretär oder Generalsekretärin Der Generalsekretär oder die Generalsekretärin a. leitet die zentralen Dienste, b. bereitet die der Geschäftsleitung obliegenden Geschäfte vor, c. setzt die vom Gesamtgericht oder der Geschäftsleitung gefassten Beschlüsse um, d. ist verantwortlich für das Controlling im Obergericht, e. trifft alle Personalentscheidungen, die nicht in die Kompetenz des Gesamtgerichtes, der Geschäftsleitung und des Präsidenten oder der Präsidentin des Obergerichtes fallen, f. nimmt die individuellen Besoldungsanpassungen vor, g. verfügt über die Kredite in seinem oder ihrem Zuständigkeitsbereich, h. administriert die Veröffentlichung von Entscheidungen, Weisungen und Publikationen, i. ist verantwortlich für den Internetauftritt der Gerichte, j. genehmigt Codes und Formulare, k. ist verantwortlich für die Administration des Rechtspraktikums, l. bewilligt die Zulassung zum Rechtspraktikum und zu Prüfungen, m. vertritt unter Vorbehalt von § 4 Absatz 1d das Obergericht in seinem oder ihrem Zuständigkeitsbereich, 5
 
-- 2. ...[^art_6-2] 5
-- 3. Rekursinstanz gemäss § 134 Absatz 3 und § 138 Absatz 4 ZPO;
+n. bewilligt die Prozessführung nach § 96 Absatz 2 OGB.
 
-b. im Grundbuchwesen: 1. die Aufsicht über die Grundbuchorgane;
+### § 7 Zentrale Dienste <a id="art-7"></a>
 
-- 2. der Entscheid über streitige Gebühren und Auslagen;
-- 3. die weitern dem Obergericht im Grundbuchwesen zugewiesenen Verrichtungen.
+<sup>1</sup> Zu den zentralen Diensten gehören: a. das Personalwesen, b. die Organisation und Informatik Gerichtswesen (ORIG), c. die kantonale Gerichtskasse, d. die Kanzleien, e. der Weibeldienst, f. die Bibliothek, g. das Archiv, h. der Bereich Gebäude, Mobiliar und Material, i. die Sicherheit.
 
-c. …[^art_6-3]
+<sup>2</sup> Die ORIG a. führt Organisations- und Informatikprojekte über alle dem Obergericht unterstellten Gerichte und Dienststellen entsprechend der kantonalen Informatikstrategie nach Vorgaben der Geschäftsleitung des Obergerichtes und, soweit das Verwaltungsgericht betroffen ist, dessen Verwaltungskommission, b. stellt entsprechend der kantonalen Informatikstrategie eine funktionierende Informatikinfrastruktur für das ganze Gerichtswesen sicher, c. stellt die Unterstützung der Anwenderinnen und Anwender am Obergericht sicher, d. regelt die Aufgabenaufteilung zwischen dem oder der Organisations- und Informatikbeauftragten (OIB) und dem stellvertretenden oder der stellvertretenden OIB so- wie die Aufgaben ihrer Mitarbeiterinnen und Mitarbeiter und der übrigen Informatikorgane der Justizbehörden in einem besonderen Reglement.
 
-[^art_6-1]: Fassung gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53). 
-[^art_6-2]: Aufgehoben durch Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545).
-[^art_6-3]: Aufgehoben durch Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
+<sup>3</sup> Die kantonale Gerichtskasse a. besorgt das Rechnungswesen des Obergerichtes und des Verwaltungsgerichtes, b. ist zentrale Administration im Finanzbereich für das Gerichtswesen, c. erlässt fachtechnische Weisungen zum Rechnungswesen an die dem Obergericht unterstellten Gerichte und Dienststellen.
 
-### § 7 Schuldbetreibungs- und Konkurskommission <a id="art-7"></a>
+## II. Rechtspflege
 
-<sup>1</sup> Die Schuldbetreibungs- und Konkurskommission amtet als a. obere kantonale Aufsichtsbehörde im Schuldbetreibungs- und Konkurswesen; b. kantonale Aufsichtsbehörde in der Betreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechtes; c. Rechtsmittelinstanz in Fällen gemäss IV. Titel des Grossratsbeschlusses über die Summar-Streitsachen[^art_7-1];[^art_7-2] d. Stundungsgericht, Konkursgericht und Nachlassbehörde gemäss Bankengesetz[^art_7-3].
+### § 8 Erste Kammer <a id="art-8"></a>
 
-<sup>2</sup> In den Geschäftskreis der Schuldbetreibungs- und Konkurskommission fallen ausserdem: a. die Erteilung des Fähigkeitsausweises für Betreibungs- und Konkursbeamte (§ 13 Abs. 1 EG SchKG[^art_7-4];[^art_7-5] b. …[^art_7-6] c. die Regelung der Stellvertretung der Konkursbeamten (§ 12 Abs. 2 EG SchKG);[^art_7-7] d. die Aufsicht über das Sachwalterwesen[^art_7-8].
+<sup>1</sup> Die erste Kammer gliedert sich in die 1. Abteilung und die 2. Abteilung.
 
-[^art_7-1]: SRL Nr. 260c
-[^art_7-2]: Gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53), wurden die Unterabsätze 1c und 2c neu gefasst. 
-[^art_7-3]: SR 952.0
-[^art_7-4]: SRL Nr. 290. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_7-5]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurden die Unterabsätze 2a und c neu gefasst, Unterabsatz b aufgehoben und Unterabsatz d eingefügt. 
-[^art_7-6]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurden die Unterabsätze 2a und c neu gefasst, Unterabsatz b aufgehoben und Unterabsatz d eingefügt. 
-[^art_7-7]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurden die Unterabsätze 2a und c neu gefasst, Unterabsatz b aufgehoben und Unterabsatz d eingefügt. 
-[^art_7-8]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurden die Unterabsätze 2a und c neu gefasst, Unterabsatz b aufgehoben und Unterabsatz d eingefügt. 
+<sup>2</sup> Die 1. Abteilung erledigt a. die Rechtsmittelverfahren im Zivilrecht, mit Ausnahme des Familienrechts, b. die Prozesse im Zivilrecht als einzige kantonale Instanz, c. die Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich, 6
 
-### § 8 Kriminal- und Anklagekommission <a id="art-8"></a>
+d. die Entscheide als Aufsichtsbehörde über das Grundbuch, e. die Verfahren als oberes Gericht in Schiedsgerichtssachen (Art. 356 Abs. 1 ZPO[^art_8-1].
 
-In den Geschäftskreis der Kriminal- und Anklagekommission fallen: a. die Aufsicht über die ganze Untersuchungsführung in Strafsachen (§ 322 Abs. 2 StPO); b. alle Entscheide, für welche nach der Strafprozessordnung die Kriminal- und Anklagekommission zuständig ist. 6
+<sup>3</sup> Die 2. Abteilung erledigt a. die Beschwerdeverfahren im Strafrecht, b. die Revisionen im Strafrecht gegen Entscheide der II. Kammer, c. die Rechtsmittelverfahren im Schuldbetreibungs- und Konkursrecht, d. die Entscheide als obere kantonale Aufsichtsbehörde im Schuldbetreibungs- und Konkursrecht, e. die übrigen Entscheide im Schuldbetreibungs- und Konkursrecht, f. die Verwaltungsgerichtsbeschwerden, mit Ausnahme des Familienrechts, g. die Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich.
 
-### § 9[^art_9-1] Verwaltungskommission <a id="art-9"></a>
+[^art_8-1]: SR 272. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-<sup>1</sup> Die Verwaltungskommission ist die Geschäftsleitung des Gerichts. Sie nimmt die damit zusammenhängenden Aufgaben wahr, soweit sie nicht dem Gesamtgericht, dem Obergerichtspräsidenten und den Abteilungspräsidenten vorbehalten oder an diese delegiert worden sind.
+### § 9 Zweite Kammer <a id="art-9"></a>
 
-<sup>2</sup> Sie ist insbesondere zuständig für: a. das Globalbudget des Obergerichts und der ihm unterstellten Gerichte und Dienststellen, das in Koordination mit dem Regierungsrat dem Kantonsrat[^art_9-2] unterbreitet wird;[^art_9-3] b. die Ausübung der dem Obergericht übertragenen Aufsicht über die Rechtspflege, soweit sie nicht einer andern Abteilung oder den Aufsichtsbehörden über die Anwältinnen und Anwälte sowie die Urkundspersonen zugewiesen ist;[^art_9-4] c. die Festsetzung der Besoldung der vom Volk gewählten Angehörigen der unterstellten Gerichte; d. andere personalrechtliche Entscheide über die der Aufsicht des Obergerichts unterstellten Rechtspflegeorgane, soweit nicht das Gesamtgericht oder eine andere Abteilung zuständig ist; e. Wahl des Obergerichtspersonals, soweit nicht das Gesamtgericht zuständig ist; f. Wahlen und Entlassungen von Mitgliedern der Prüfungskommissionen (Anwalt, Notar, Grundbuchverwalter, Betreibungs- und Konkursbeamte, Sachwalter, Amtsgerichtsschreiber); g. …[^art_9-5] h. die Ernennung der Notare; i. Entscheide gemäss § 18b Absatz 4; k. die Veröffentlichung von Entscheidungen und Weisungen; l. die einheitliche Gestaltung der Entscheide; m. die Regelung des Rechtspraktikantenwesens; n. die Erstattung des Jahresberichts;[^art_9-6] o. das Controlling im Bereich des Obergerichts[^art_9-7].
+<sup>1</sup> Die zweite Kammer gliedert sich in die 3. Abteilung und die 4. Abteilung.
 
-<sup>3</sup> Sie kann bestimmte Aufgaben allgemein oder im Einzelfall delegieren. 7
+<sup>2</sup> Die 3. Abteilung erledigt a. die Rechtsmittelverfahren im Familienrecht, b. alle Entscheide, die nicht einer anderen Kammer oder Abteilung zugewiesen sind, c. die Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich.
 
-<sup>4</sup> In Angelegenheiten, welche die Justizkommission, die Schuldbetreibungs- und Konkurskommission oder die Kriminal- und Anklagekommission betreffen, wirken deren Vorsitzende mit, wenn sie nicht ohnehin der Verwaltungskommission angehören.
+<sup>3</sup> Die 4. Abteilung erledigt a. die Berufungsverfahren im Strafrecht, b. die übrigen Revisionen im Strafrecht, c. die Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich.
 
-[^art_9-1]: Fassung gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
-[^art_9-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
-[^art_9-3]: Gemäss Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191), wurden die Unterabsätze a und n neu gefasst und Unterabsatz o eingefügt. 
-[^art_9-4]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurde Unterabsatz b neu gefasst und Unterabsatz g aufgehoben. 
-[^art_9-5]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurde Unterabsatz b neu gefasst und Unterabsatz g aufgehoben. 
-[^art_9-6]: Gemäss Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191), wurden die Unterabsätze a und n neu gefasst und Unterabsatz o eingefügt. 
-[^art_9-7]: Gemäss Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191), wurden die Unterabsätze a und n neu gefasst und Unterabsatz o eingefügt. 
+### § 10 Kammer, Abteilung und Einzelrichter oder Einzelrichterin <a id="art-10"></a>
 
-### §§ 10, 11 und 11a[^art_10-1] <a id="art-10"></a> <a id="art-11"></a> <a id="art-11a-2"></a>
+<sup>1</sup> Entscheide werden von einer Abteilung oder einem Einzelrichter oder einer Einzelrichterin gefällt. Das Gesamtgericht hat keine Rechtsprechungsfunktion.
 
-[^art_10-1]: Aufgehoben durch Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
+<sup>2</sup> Einzelrichter oder Einzelrichterin ist der Abteilungspräsident oder die Abteilungspräsidentin oder ein anderer Richter oder eine andere Richterin.
 
-### § 12 Zuteilung eines Geschäftes <a id="art-12"></a>
+<sup>3</sup> Der Kammerpräsident oder die Kammerpräsidentin leitet den Einsatz der Richterinnen und Richter, Ersatzrichterinnen und Ersatzrichter und Gerichtsschreiberinnen und Gerichtsschreiber in seiner oder ihrer Kammer.
 
-Bestehen Meinungsverschiedenheiten über die Zuteilung eines Geschäftes und können sich die Vorsitzenden der beteiligten Abteilungen nicht einigen, so entscheidet der Obergerichtspräsident.
+### § 11 Besetzung der Abteilung <a id="art-11"></a>
 
-### § 13 Ausgleichung der Geschäftslast <a id="art-13"></a>
+<sup>1</sup> Die Abteilung entscheidet in Dreierbesetzung.
 
-<sup>1</sup> Soweit es zur Ausgleichung der Geschäftslast der Abteilungen erforderlich ist, können Verschiebungen in der Geschäftsverteilung vorgenommen werden.
+<sup>2</sup> In besonderen Fällen wird die Abteilung auf fünf Mitglieder ergänzt: a. auf Anordnung des Abteilungspräsidenten oder der Abteilungspräsidentin, b. auf Verlangen eines mitwirkenden Richters oder einer mitwirkenden Richterin. 7
 
-<sup>2</sup> Können sich die Abteilungen über solche Verschiebungen nicht einigen, so entscheidet darüber das Gesamtgericht.
+<sup>3</sup> Als besondere Fälle gelten insbesondere a. die Beurteilung von grundlegenden Rechtsfragen, b. die Beurteilung von Fällen mit grosser Tragweite, c. bedeutsame Praxisänderungen.
 
-<sup>3</sup> Vorbehalten bleiben die Fälle, in denen Gesetze oder Dekrete ein Geschäft einer bestimmten Abteilung zuweisen.
+<sup>4</sup> Ob ein besonderer Fall vorliegt, entscheidet im Streitfall die Abteilung in Dreierbesetzung.
 
-### § 14 Besetzung der Abteilungen <a id="art-14"></a>
+### § 12 Leitung der Abteilung <a id="art-12"></a>
 
-<sup>1</sup> Die Kammern amten grundsätzlich in Dreierbesetzung.[^art_14-1]
+<sup>1</sup> Der Abteilungspräsident oder die Abteilungspräsidentin leitet die Abteilung.
 
-<sup>2</sup> Die Streitsachen werden in Fünferbesetzung behandelt, wenn der Präsident es anordnet oder es die mitwirkenden Richter verlangen.[^art_14-2]
+<sup>2</sup> Er oder sie bezeichnet den Referenten oder die Referentin. Er oder sie übernimmt in einer beschränkten Zahl von Fällen die Aufgabe des Referenten oder der Referentin.
 
-<sup>3</sup> Die Justizkommission, die Schuldbetreibungs- und Konkurskommission sowie die Kriminal- und Anklagekommission amten in Dreierbesetzung.
+<sup>3</sup> Er oder sie ist bis zur Bestimmung des Referenten oder der Referentin Verfahrensleiter oder Verfahrensleiterin. Danach geht die Verfahrensleitung, mit Ausnahme der Leitung der Verhandlungen vor der Abteilung, mit allen Befugnissen des Präsidenten oder der Präsidentin auf den Referenten oder die Referentin über.
 
-[^art_14-1]: Fassung gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53). 
-[^art_14-2]: Fassung gemäss Änderung vom 4. April 2000, in Kraft seit dem 11. September 2000 (G 2000 303).
+<sup>4</sup> Der Verfahrensleiter oder die Verfahrensleiterin erlässt die prozessleitenden Verfügungen.
 
-### § 14a[^art_14a-1] Zuständigkeit des Einzelrichters <a id="art-14a"></a>
+<sup>5</sup> Im Zivilverfahren ist der Verfahrensleiter oder die Verfahrensleiterin zudem zuständig für Entscheide betreffend a. Intervention, b. Streitverkündungsklage, c. Sicherheitsleistung, d. unentgeltliche Rechtspflege, e. vorsorgliche Massnahmen nach Rechtshängigkeit des Hauptverfahrens.
 
-<sup>1</sup> In die Zuständigkeit der Kammer- und Kommissionspräsidenten oder des von ihnen bezeichneten Oberrichters als Einzelrichter fallen: a. Erledigungsentscheide (inkl. Kostenspruch); b. Entscheide betreffend Teilrechtskraft (§ 114 Abs. 2 ZPO); c. …[^art_14a-2] 8
+<sup>6</sup> Der Abteilungspräsident oder die Abteilungspräsidentin ist zuständig für die Erläuterung oder Berichtigung eines Urteils oder Entscheides.
 
-d. Entscheide in provisorischen Rechtsöffnungsverfahren bis zu einem Streitwert von 8000 Franken; e. Genehmigung von technischen Überwachungsmassnahmen (§§ 117 ff. StPO); f. nichtstreitige Löschungen nach Artikel 41 Ziffer 4 StGB[^art_14a-3];[^art_14a-4] g. Entscheide nach §§ 125 ff. ZPO, nach §§ 130 ff. ZPO, nach §§ 225 ff. ZPO und § 231 ZPO, soweit sie nicht Gegenstand eines Rechtsmittelverfahrens bilden;[^art_14a-5] h. Scheidungsurteile mit umfassender Einigung der Parteien;[^art_14a-6] i. Vollstreckungsentscheide, soweit sie nicht Gegenstand eines Rechtsmittelverfahrens bilden[^art_14a-7].
+<sup>7</sup> Er oder sie bestimmt, wie Urteile und Entscheide zu veröffentlichen sind.
 
-<sup>2</sup> Der Kammer- oder Kommissionspräsident und der Einzelrichter können die Streitsache der Kammer oder Kommission zur Beurteilung unterbreiten.
+<sup>8</sup> In besonderen Fällen kann die Abteilung anstelle des Verfahrensleiters oder der Verfahrensleiterin entscheiden.
 
-[^art_14a-1]: Eingefügt durch Änderung vom 22. August 2000 und neu gefasst durch Änderung vom 15. Dezember 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85). 
-[^art_14a-2]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurde Unterabsatz c aufgehoben und Unterabsatz f eingefügt. 
-[^art_14a-3]: SR 311.0
-[^art_14a-4]: Gemäss Änderung vom 2. Juli 2002, in Kraft seit dem 1. Dezember 2002 (G 2002 545), wurde Unterabsatz c aufgehoben und Unterabsatz f eingefügt. 
-[^art_14a-5]: Eingefügt durch Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191). 
-[^art_14a-6]: Eingefügt durch Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191). 
-[^art_14a-7]: Eingefügt durch Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191). 
+### § 13 <a id="art-13"></a>
 
-### § 15 Kanzlei <a id="art-15"></a>
+Zuständigkeit der Abteilung in Zivilsachen Die Abteilung ist zuständig für a. materielle End- und Zwischenurteile und materielle End- und Zwischenentscheide über Rechtsmittel, ausgenommen bei Berufungen gegen Scheidungsurteile mit umfassender Einigung der Parteien über die Nebenfolgen der Scheidung vor zweiter Instanz, b. materielle End- und Zwischenurteile und materielle End- und Zwischenentscheide in Verfahren als einziger kantonaler Instanz, 8
 
-<sup>1</sup> Die Kanzlei wird von dem als Kanzleichef gewählten Gerichtsschreiber geleitet.
+c. Nichteintretensentscheide wegen Fehlens einer Prozessvoraussetzung nach Artikel 59 Absatz 2a–e ZPO.
 
-<sup>2</sup> …[^art_15-1]
+### § 14 <a id="art-14"></a>
 
-[^art_15-1]: Aufgehoben durch Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53). 
+Zuständigkeit der Abteilung in Strafsachen Die Abteilung ist zuständig für alle Urteile und Entscheide, die nicht dem Einzelrichter oder der Einzelrichterin vorbehalten sind.
 
-## II. Präsidium
+### § 15 <a id="art-15"></a>
 
-### § 16 Obergerichtspräsident <a id="art-16"></a>
+Zuständigkeit des Einzelrichters oder der Einzelrichterin in Zivilsachen
 
-Dem Obergerichtspräsidenten obliegen: a. der Vorsitz im Gesamtgericht; b. der Vorsitz in einer Kammer; c. der Vorsitz in der Verwaltungskommission; d. die allgemeine Geschäftsleitung; e. der Entscheid über die Zuteilung eines Geschäftes nach § 12; f. …[^art_16-1] 9
+<sup>1</sup> Der Einzelrichter oder die Einzelrichterin ist zuständig für alle Urteile und Entscheide, die nicht der Abteilung zugewiesen sind.
 
-g. die Vertretung des Gerichtes nach aussen; h. die Durchführung der Beeidigungen, soweit das Obergericht zuständig ist;[^art_16-2] i. die Bestellung von Delegationen;[^art_16-3] k. der Nachlass gerichtlicher Kosten, soweit nicht gemäss Strafprozessordnung eine andere Behörde zuständig ist;[^art_16-4] l. der Entscheid betreffend Akteneinsicht, wenn keine andere Zuständigkeit besteht;[^art_16-5] m. Verfügung über Kredite, soweit nicht die Verwaltungskommission zuständig ist;[^art_16-6] n. alle übrigen ihm durch Beschluss der Verwaltungskommission übertragenen Aufgaben[^art_16-7].
+<sup>2</sup> In besonderen Fällen kann die Abteilung anstelle des Einzelrichters oder der Einzelrichterin entscheiden. § 11 gilt sinngemäss.
 
-[^art_16-1]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurde Unterabsatz f aufgehoben und die Unterabsätze h–n wurden eingefügt. 
-[^art_16-2]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurde Unterabsatz f aufgehoben und die Unterabsätze h–n wurden eingefügt. 
-[^art_16-3]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurde Unterabsatz f aufgehoben und die Unterabsätze h–n wurden eingefügt. 
-[^art_16-4]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurde Unterabsatz f aufgehoben und die Unterabsätze h–n wurden eingefügt. 
-[^art_16-5]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurde Unterabsatz f aufgehoben und die Unterabsätze h–n wurden eingefügt. 
-[^art_16-6]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurde Unterabsatz f aufgehoben und die Unterabsätze h–n wurden eingefügt. 
-[^art_16-7]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurde Unterabsatz f aufgehoben und die Unterabsätze h–n wurden eingefügt. 
+### § 16 <a id="art-16"></a>
 
-### § 17 Obergerichtsvizepräsident <a id="art-17"></a>
+Zuständigkeit des Einzelrichters oder der Einzelrichterin in Strafsachen Der Einzelrichter oder die Einzelrichterin ist zuständig a. in den Fällen nach Artikel 395 StPO[^art_16-1], b. für den Nichteintretensentscheid bei einem verspäteten, offensichtlich unbegründeten oder unzulässigen Rechtsmittel sowie bei nicht fristgerechter Sicherheitsleistung nach Artikel 383 StPO, c. für den Erledigungsentscheid bei Rückzug eines Rechtsmittels.
 
-<sup>1</sup> Der Obergerichtsvizepräsident ist Präsident einer Kammer und gehört der Verwaltungskommission an.
+[^art_16-1]: SR 312.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-<sup>2</sup> Er vertritt den Obergerichtspräsidenten bei allen Aufgaben nach § 16 ausser beim Vorsitz der Kammer (Unterabs. b).[^art_17-1]
+### § 17 <a id="art-17"></a>
 
-[^art_17-1]: Fassung gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
+Zuständigkeit der Abteilung und des Einzelrichters oder der Einzelrichterin in Verfahren nach dem Gesetz über die Verwaltungsrechtspflege[^art_17-1] (VRG)
 
-### § 18 Stellvertretung <a id="art-18"></a>
+<sup>1</sup> Die §§ 12 Absatz 5, 13 und 15 sind sinngemäss anwendbar.
 
-<sup>1</sup> Der Präsident einer Abteilung oder Kommission wird bei Verhinderung durch das amtsälteste, unter gleichzeitig gewählten durch das der Geburt nach älteste Mitglied vertreten. Vorbehalten bleibt für den Vorsitz in der Verwaltungskommission die Regelung nach § 17 Absatz 2.
+<sup>2</sup> Über die Gewährung der aufschiebenden Wirkung von Verwaltungsgerichtsbeschwerden in familienrechtlichen Fällen entscheidet die Abteilung.
 
-<sup>2</sup> Dieselbe Ordnung gilt, wenn der Obergerichtsvizepräsident an der Vertretung des Obergerichtspräsidenten verhindert ist.
+[^art_17-1]: SRL Nr. 40
 
-### § 18a[^art_18a-1] Abteilungspräsidenten <a id="art-18a"></a>
+### § 18 <a id="art-18"></a>
 
-<sup>1</sup> Die Abteilungspräsidenten führen ihre Abteilung in personeller und organisatorischer Hinsicht. Sie treffen Massnahmen zur effizienten Geschäftserledigung. 10
-
-<sup>2</sup> Sie entscheiden in hängigen Fällen über die Akteneinsicht Dritter.
-
-[^art_18a-1]: Fassung gemäss Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191). 
-
-## III. Kanzleichef[^iii_kanzleichef75-1]
-
-[^iii_kanzleichef75-1]: Eingefügt durch Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
-
-### § 18b[^art_18b-1] Kanzleichef <a id="art-18b"></a>
-
-<sup>1</sup> Der Kanzleichef ist Sekretär des Gesamtgerichts, der Verwaltungskommission und des Gerichtspräsidenten. Er hat beratende Stimme.
-
-<sup>2</sup> Er steht dem Personal der Kanzlei und der Gerichtskasse, dem Informatikpersonal so- wie dem Weibel vor.
-
-<sup>3</sup> Er ist insbesondere zuständig für: a. den effizienten Personal- und Mitteleinsatz; b. die Zulassung zum Rechtspraktikum; c. die Zulassung zu Prüfungen, soweit nicht eine Abteilung zuständig ist.
-
-<sup>4</sup> Im Verweigerungsfall (Abs. 3b und 3c) entscheidet die Verwaltungskommission.
-
-<sup>5</sup> Der Kanzleichef kann mit Zustimmung der Verwaltungskommission bestimmte Aufgaben delegieren.
-
-[^art_18b-1]: Eingefügt durch Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
-
-## IV. Geschäftsgang
+Geschäftseingang Jedes neue Geschäft wird von der Kanzlei in der Geschäftskontrolle eingetragen und ohne Verzug dem zuständigen Abteilungspräsidenten oder der zuständigen Abteilungspräsidentin vorgelegt.
 
 ### § 19 <a id="art-19"></a>
 
-- 1. Allgemeines
-- a. Geschäftseingang
+Referat Das Referat wird in der Regel schriftlich abgefasst und enthält: a. in wesentlichen Zügen den Sachverhalt und den Verfahrensablauf, b. soweit notwendig die Beweiswürdigung, 9
 
-Jedes neue Geschäft wird von der Kanzlei in eine Kontrolle eingetragen und ohne Verzug dem zuständigen Präsidenten vorgelegt.
+c. die rechtliche Würdigung, d. den Antrag.
 
-### § 20[^art_20-1] <a id="art-20"></a>
+### § 20 Verhandlungen <a id="art-20"></a>
 
-- b. Vorbereitung
+<sup>1</sup> Der Abteilungspräsident oder die Abteilungspräsidentin beziehungsweise der Referent oder die Referentin leitet die Verhandlungen und handhabt die Sitzungspolizei.
 
-<sup>1</sup> Der Präsident trifft die erforderlichen Anordnungen. In der Regel erlässt er die Verfügungen betreffend Kostenvorschuss, Anordnung oder Entzug der aufschiebenden Wirkung und Rechtsschriftenwechsel.
+<sup>2</sup> Er oder sie ordnet die Ausübung des Rechtes der Parteien auf Akteneinsicht.
 
-<sup>2</sup> Er bezeichnet die mitwirkenden Richter und bestimmt den Referenten.
+<sup>3</sup> Die Akten mit dem Referat sind mindestens zehn Tage vor der Verhandlung zuhanden der Richterinnen und Richter bereitzustellen. Bei umfangreichen Geschäften kann der Abteilungspräsident oder die Abteilungspräsidentin eine frühere Auflegung anordnen.
 
-<sup>3</sup> Der Präsident übernimmt die Berichterstattung in einer beschränkten Zahl von Fällen. 11
+<sup>4</sup> Die Richterinnen und Richter und Gerichtsschreiberinnen und Gerichtsschreiber tragen dunkle Kleidung. Ausgenommen sind Verhandlungen vor dem Referenten oder der Referentin sowie Augenscheine.
 
-<sup>4</sup> Bei der Bestellung der Referenten ist eine gleichmässige Belastung anzustreben.
+### § 21 Entscheidungsarten <a id="art-21"></a>
 
-<sup>5</sup> Der Referent hat in Zivilfällen die Stellung eines Instruktionsrichters gemäss § 16 ZPO.
+<sup>1</sup> Die Geschäfte werden mit Ausnahme der strafrechtlichen Berufungen in der Regel auf dem Zirkulationsweg entschieden.
 
-[^art_20-1]: Fassung gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53). 
+<sup>2</sup> Das Geschäft ist an einer Sitzung zu beraten, a. wenn Meinungsverschiedenheiten nicht auf dem Zirkulationsweg behoben werden können, b. wenn es der Abteilungspräsident oder die Abteilungspräsidentin anordnet, c. wenn es ein Richter oder eine Richterin verlangt.
 
-### § 21 <a id="art-21"></a>
+### § 22 Beratung <a id="art-22"></a>
 
-- c. Bericht des Referenten
+<sup>1</sup> Zuerst erstattet der Referent oder die Referentin seinen oder ihren Bericht und stellt Antrag. Wer einen Gegenantrag stellen will, kann dies sofort tun. In der anschliessenden Diskussion äussern die Richterinnen und Richter ihre Ansicht. Der Abteilungspräsident oder die Abteilungspräsidentin kann in jedem Stadium der Diskussion das Wort ergreifen.
 
-Der Bericht des Referenten soll in der Regel schriftlich abgefasst werden und enthalten: a. die tatsächlichen Verhältnisse, soweit sie erheblich sind; b. eine gedrängte Darstellung des bisherigen Verfahrens; c. die rechtliche Würdigung; d. den Antrag.
+<sup>2</sup> Aus triftigen Gründen kann der Abteilungspräsident oder die Abteilungspräsidentin die Beratung jederzeit abbrechen und deren Fortsetzung in einer späteren Sitzung anordnen.
 
-### § 22 <a id="art-22"></a>
+<sup>3</sup> Verlangt kein Richter und keine Richterin mehr das Wort, schreitet der Abteilungspräsident oder die Abteilungspräsidentin zur Abstimmung.
 
-- 2. Verhandlungen
-- a. Vorladung, Akteneinsicht und Aktenauflage
+<sup>4</sup> Vorerst ist über Vorfragen zu entscheiden (z.B. Prozessvoraussetzungen, Zulässigkeit von neuen Vorbringen, Beweisergänzungen, Rückweisung der Sache an die Vorinstanz).
 
-<sup>1</sup> Der Präsident bestimmt Zeit und Ort der Verhandlung und verfügt die Vorladungen.
+<sup>5</sup> Sodann wird in Straffällen zuerst über den milderen Antrag abgestimmt und stufenweise zu den strengeren Anträgen fortgeschritten. Massgebend ist die einfache Stimmenmehrheit. 10
 
-<sup>2</sup> Er ordnet die Ausübung des Rechtes der Parteien auf Akteneinsicht.
+<sup>6</sup> In andern Fällen wird nach der Erledigung von Vorfragen wie folgt vorgegangen: a. Zunächst wird über Abänderungs- und Zusatzanträge zu den Hauptanträgen abgestimmt. b. Danach wird über die bereinigten Hauptanträge abgestimmt, und zwar zuerst über denjenigen des Referenten oder der Referentin. c. Sind mehr als zwei sich gegenseitig ausschliessende Hauptanträge vorhanden und wird keiner angenommen, fällt der Antrag mit den wenigsten Stimmen ausser Betracht. d. Über die verbleibenden Hauptanträge wird in gleicher Weise abgestimmt.
 
-<sup>3</sup> Die Akten sind mindestens zehn Tage vor der Verhandlung zuhanden der Richter und Parteien auf der Obergerichtskanzlei aufzulegen. Bei umfangreichen Geschäften soll eine frühere Auflegung angeordnet werden.[^art_22-1]
+<sup>7</sup> Alle Richterinnen und Richter mit Einschluss des Abteilungspräsidenten oder der Abteilungspräsidentin sind zur Stimmabgabe verpflichtet.
 
-[^art_22-1]: Fassung gemäss Änderungen vom 23. März 2004 und 1. April 2005, in Kraft seit dem 1. Januar 2006 (G 2005 191). 
+### § 23 Abfassung der Urteile und Entscheide <a id="art-23"></a>
 
-### § 23[^art_23-1] <a id="art-23"></a>
+<sup>1</sup> Der Abteilungspräsident oder die Abteilungspräsidentin trägt die Verantwortung für die Abfassung und Ausfertigung der Urteile und Entscheide.
 
-- b. Kleidung
+<sup>2</sup> Der Entwurf des Gerichtsschreibers oder der Gerichtsschreiberin ist in der Regel vorgängig dem Referenten oder der Referentin zur Prüfung vorzulegen. Darüber hinaus können die mitwirkenden Richterinnen und Richter in jedem Fall beschliessen, dass ihnen die Begründung zur Genehmigung vorzulegen ist.
 
-Die Richter und Gerichtsschreiber erscheinen zu den öffentlichen Sitzungen in dunkler Kleidung. Ausgenommen sind Verhandlungen vor dem Referenten sowie Augenscheine.
+<sup>3</sup> Auf der Titelseite der Urteile und Entscheide sind die Namen der mitwirkenden Richterinnen und Richter und des Gerichtsschreibers oder der Gerichtsschreiberin anzugeben.
 
-[^art_23-1]: Fassung gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53). 
+<sup>4</sup> Im Übrigen ist für die Form der Urteile und Entscheide das Gerichtsschreiberhandbuch zu beachten.
 
-### § 24 <a id="art-24"></a>
+## III. Allgemeine Bestimmungen
 
-- c. Verhandlungsleitung
+### § 24 Unterschriftsberechtigung <a id="art-24"></a>
 
-Der Präsident leitet die Verhandlungen und handhabt die Sitzungspolizei.
+<sup>1</sup> Der Präsident oder die Präsidentin des Obergerichtes, der Generalsekretär oder die Generalsekretärin, der oder die OIB, der Leiter oder die Leiterin der kantonalen Gerichtskasse und ihre Stellvertreterinnen und Stellvertreter zeichnen in ihrem Zuständigkeitsbereich einzeln; sie können die Zeichnungsberechtigung im Einzelfall oder für bestimmte Geschäfte delegieren.
 
-### § 25 <a id="art-25"></a>
+<sup>2</sup> Für das Gesamtgericht zeichnen der Präsident oder die Präsidentin des Obergerichtes und der Generalsekretär oder die Generalsekretärin gemeinsam.
 
-- d. Parteivorträge
+<sup>3</sup> Für die Geschäftsleitung zeichnet jedes Mitglied einzeln. 11
 
-Die Parteien bzw. ihre Vertreter sprechen in der Regel stehend.
+<sup>4</sup> Verfahrensleitende Verfügungen werden vom Abteilungspräsidenten oder von der Abteilungspräsidentin beziehungsweise vom Referenten oder von der Referentin oder in deren Auftrag von einem Gerichtsschreiber oder einer Gerichtsschreiberin oder einer Kanzleiperson unterzeichnet.
 
-### § 26 <a id="art-26"></a>
+<sup>5</sup> Der Abteilungspräsident oder die Abteilungspräsidentin und der Gerichtsschreiber oder die Gerichtsschreiberin unterzeichnen die Urteile und Entscheide.
 
-- 3. Beurteilung
-- a. Beratung
+<sup>6</sup> Für Finanzgeschäfte bleiben abweichende Bestimmungen des Konzeptes über das interne Kontrollsystem (IKS) vorbehalten.
 
-<sup>1</sup> Bei der Beratung erstattet der Referent seinen Bericht und stellt Antrag. Wer einen Gegenantrag stellen will, kann dies sofort tun. In der anschliessenden Diskussion äussern 12
-
-die Richter ihre Ansicht. Der Präsident kann in jedem Stadium der Diskussion das Wort ergreifen.
-
-<sup>2</sup> Aus triftigen Gründen kann die Beratung jederzeit abgebrochen und an einer späteren Sitzung fortgesetzt werden.
-
-<sup>3</sup> Verlangt kein Richter mehr das Wort, so schreitet der Präsident zur Abstimmung.
-
-### § 27 <a id="art-27"></a>
-
-- b. Abstimmungsordnung
-
-<sup>1</sup> In erster Linie ist über Vorfragen zu entscheiden (Verschiebung der Beratung, Rückweisung der Sache an die Vorinstanz, Beweisergänzungen usw.).
-
-<sup>2</sup> Sodann wird in Straffällen zuerst über den milderen Antrag abgestimmt und stufenweise zu den strengeren Anträgen fortgeschritten. Massgebend ist die einfache Stimmenmehrheit.
-
-<sup>3</sup> In andern Fällen wird nach der Erledigung von Vorfragen wie folgt vorgegangen: a. Zunächst wird in eventueller Abstimmung über Abänderungs- und Zusatzanträge zu den Hauptanträgen abgestimmt. b. Hernach wird über die derart bereinigten Hauptanträge abgestimmt, und zwar zuerst über denjenigen des Referenten. c. Sind mehr als zwei sich gegenseitig ausschliessende Hauptanträge vorhanden und wird keiner angenommen, so fällt derjenige Antrag, der am wenigsten Stimmen erhalten hat, ausser Betracht. d. Über die verbleibenden Hauptanträge wird in gleicher Weise abgestimmt.
-
-<sup>4</sup> Alle Richter mit Einschluss des Präsidenten sind zur Stimmabgabe verpflichtet.
-
-### § 28 <a id="art-28"></a>
-
-- c. Zirkulationsbeschlüsse
-
-<sup>1</sup> Alle Geschäfte werden in der Regel auf dem Zirkulationswege erledigt.[^art_28-1]
-
-<sup>2</sup> Bei Meinungsverschiedenheiten ist das Geschäft an einer Sitzung zu behandeln.
-
-[^art_28-1]: Fassung gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53). 
-
-### § 29[^art_29-1] <a id="art-29"></a>
-
-[^art_29-1]: Aufgehoben durch Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53). 
-
-### § 30 <a id="art-30"></a>
-
-- 4. Form der Entscheidung Schriftliche Ausfertigung[^art_30-1]
-
-<sup>1</sup> Der Präsident trägt die Verantwortung für die Abfassung und Ausfertigung der Entscheidungen. Der Entwurf des Gerichtsschreibers ist in der Regel vorgängig dem Refe- 13
-
-renten zur Prüfung vorzulegen. Darüber hinaus können die mitwirkenden Richter in jedem Fall beschliessen, dass ihnen die Begründung zur Genehmigung vorzulegen ist.[^art_30-2]
-
-<sup>2</sup> Im Ingress der Entscheidungen sind die Namen der mitwirkenden Richter und des Gerichtsschreibers anzugeben.
-
-<sup>3</sup> Präsident und Gerichtsschreiber unterzeichnen die Entscheidungen.
-
-<sup>4</sup> Im übrigen sind für die Form der Entscheidungen die Richtlinien der Verwaltungskommission beziehungsweise das Handbuch der Gerichtsschreiber zu beachten.[^art_30-3]
-
-[^art_30-1]: Gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53), wurden die Sachüberschrift und Absatz 1 neu gefasst sowie Absatz 4 eingefügt. 
-[^art_30-2]: Gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53), wurden die Sachüberschrift und Absatz 1 neu gefasst sowie Absatz 4 eingefügt. 
-[^art_30-3]: Gemäss Änderung vom 12. September 1994, in Kraft seit dem 30. Januar 1995 (G 1995 53), wurden die Sachüberschrift und Absatz 1 neu gefasst sowie Absatz 4 eingefügt. 
-
-### § 31[^art_31-1] <a id="art-31"></a>
-
-- 5. Verwaltungsangelegenheiten des Gesamtgerichts
-
-<sup>1</sup> Das Gesamtgericht fasst seine Beschlüsse in der Regel auf dem Zirkulationsweg.
-
-<sup>2</sup> An den Sitzungen des Gesamtgerichts sind auf Verlangen von mindestens drei Mitgliedern Abstimmungen über Verwaltungsgeschäfte und Wahlen geheim durchzuführen.
-
-<sup>3</sup> Liegen bei Wahlen mehrere Vorschläge vor, ist über die zu wählenden Personen in der Reihenfolge der Vorschläge abzustimmen. Ergibt sich bei der ersten und zweiten Abstimmung kein absolutes Mehr der Stimmenden, entscheidet bei der dritten das relative Mehr und bei gleicher Stimmenzahl das Los.
-
-<sup>4</sup> Kommt bei Abstimmungen über Verwaltungsgeschäfte wegen Stimmengleichheit kein Beschluss zustande, ist die Abstimmung zu wiederholen. Bei erneuter Stimmengleichheit gibt die Stimme des Präsidenten den Ausschlag.
-
-[^art_31-1]: Fassung gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
-
-### § 32[^art_32-1] <a id="art-32"></a>
-
-[^art_32-1]: Aufgehoben durch Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
-
-## V. Allgemeine Bestimmungen
-
-### § 33 Beeidigung <a id="art-33"></a>
-
-<sup>1</sup> …[^art_33-1]
-
-<sup>2</sup> Vor dem Obergerichtspräsidenten werden vereidigt: 14
-
-a. die Präsidenten der untern Gerichte, die amtlichen Verteidiger, der Grundbuchinspektor, die Grundbuchverwalter sowie die Anwälte und Gemeindeschreiber und - substitute, denen die Beurkundungsbefugnis erteilt wird; b. die Ersatzrichter des Obergerichts und die Obergerichtsschreiber.[^art_33-2]
-
-<sup>3</sup> …[^art_33-3]
-
-<sup>4</sup> Alle Beeidigungen sind in das Protokoll aufzunehmen.[^art_33-4]
-
-[^art_33-1]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurden die Absätze 1 und 3 aufgehoben und die Absätze 2 und 4 neu gefasst. 
-[^art_33-2]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurden die Absätze 1 und 3 aufgehoben und die Absätze 2 und 4 neu gefasst. 
-[^art_33-3]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurden die Absätze 1 und 3 aufgehoben und die Absätze 2 und 4 neu gefasst. 
-[^art_33-4]: Gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85), wurden die Absätze 1 und 3 aufgehoben und die Absätze 2 und 4 neu gefasst. 
-
-### § 34 Ausstand, Erkrankung oder Verhinderung aus andern Gründen <a id="art-34"></a>
-
-<sup>1</sup> Ist ein Richter infolge Ausstandes, Erkrankung oder aus andern Gründen verhindert, so hat er dies dem Abteilungspräsidenten mitzuteilen. Bei längerer Krankheit ist der Verwaltungskommission ein Arztzeugnis einzureichen.[^art_34-1]
-
-<sup>2</sup> Der Abteilungspräsident ersetzt den betreffenden Richter durch einen der übrigen Richter oder einen Ersatzmann.
-
-<sup>3</sup> Richter, die sich im Ausstand befinden, dürfen bei der Verhandlung nicht anwesend sein.
-
-[^art_34-1]: Fassung gemäss Änderung vom 22. August 2000, in Kraft seit dem 1. Juni 2001 (G 2001 85).
-
-### § 35 Einladungen und Sitzungsordnung <a id="art-35"></a>
-
-<sup>1</sup> Die Richter sind zu den Sitzungen in der Regel mindestens sechs Tage vorher unter Angabe der zu behandelnden Geschäfte einzuladen.
-
-<sup>2</sup> Bei den Sitzungen nehmen die Richter ihre Plätze rechts und links vom Präsidenten ein in der Reihenfolge ihrer Wahl in das Obergericht, gleichzeitig gewählte nach ihrem Alter.
-
-### § 36 Gerichtsferien <a id="art-36"></a>
-
-<sup>1</sup> In den Gerichtsferien finden in der Regel keine öffentlichen Verhandlungen statt, andere Sitzungen nur, soweit die Erledigung unaufschiebbarer Geschäfte dies erfordert.
-
-<sup>2</sup> Die Präsidenten treffen für die Zeit der Gerichtsferien Vorsorge für die Erledigung unaufschiebbarer Geschäfte. 15
-
-### § 37 Bild- und Tonaufnahmen <a id="art-37"></a>
+### § 25 Bild- und Tonaufnahmen <a id="art-25"></a>
 
 <sup>1</sup> Bild- und Tonaufnahmen von Gerichtsverhandlungen durch Parteien oder Dritte sind untersagt.
 
-<sup>2</sup> Die Verwaltungskommission kann Bild- und Tonaufnahmen im Gerichtsgebäude ausserhalb der Gerichtsverhandlungen gestatten, wenn keine Gefahr der Verletzung von Persönlichkeitsrechten besteht.
+<sup>2</sup> Der Generalsekretär oder die Generalsekretärin kann Bild- und Tonaufnahmen im Gerichtsgebäude ausserhalb der Gerichtsverhandlungen gestatten, wenn keine Gefahr der Verletzung von Persönlichkeitsrechten besteht.
 
-## VI. Schlussbestimmungen
+## IV. Schlussbestimmungen
 
-### § 38 Inkrafttreten <a id="art-38"></a>
+### § 26 <a id="art-26"></a>
 
-<sup>1</sup> Die Geschäftsordnung tritt am 1. Januar 1971 in Kraft.
+Aufhebung eines Erlasses Die Geschäftsordnung für das Obergericht des Kantons Luzern vom 7. Dezember 1970[^art_26-1] wird aufgehoben.
 
-<sup>2</sup> Mit ihrem Inkrafttreten wird die Geschäftsordnung vom 15. Mai 1913 mit Abänderung vom 27. Januar 1937[^art_38-1] aufgehoben.
+[^art_26-1]: G XVII 781 (SRL Nr. 266)
 
-<sup>3</sup> Die Geschäftsordnung ist zu veröffentlichen.
+### § 27 Inkrafttreten <a id="art-27"></a>
 
-Luzern, 7. Dezember 1970
+<sup>1</sup> Die Geschäftsordnung tritt am 1. Januar 2011 in Kraft.
 
-Im Namen des Grossen Rates Der Präsident: Josef Egli Die Sekretäre: Peter Schäli, Josef Frei
+<sup>2</sup> Sie ist zu veröffentlichen.
 
-[^art_38-1]: G IX 455. Änderung: G XII 93.
+Luzern, 24. Juni 2010
+
+Im Namen des Obergerichtes Der Präsident: Kurt Boesch Der Kanzleichef: Marco Meier
+
+\* K 2010 3585 und G 2010 317; Abkürzung GOOG. Vom Kantonsrat genehmigt am 6. Dezember

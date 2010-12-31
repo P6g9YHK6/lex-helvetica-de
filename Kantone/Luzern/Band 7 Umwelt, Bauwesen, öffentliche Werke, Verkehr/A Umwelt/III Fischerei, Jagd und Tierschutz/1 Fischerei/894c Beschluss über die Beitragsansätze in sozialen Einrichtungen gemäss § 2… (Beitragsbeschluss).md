@@ -4,54 +4,35 @@ nr: "894c"
 title: "Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen"
 short: "Beitragsbeschluss"
 link: "https://www.lexfind.ch/fe/de/tol/32112"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Anderes"
 in_force_since: "1996-11-01"
 source_format: "pdf"
 ---
 
-| SRL-Nummer | 894c Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des |
-|---|---|
-| Titel | Gesetzes über soziale Einrichtungen (Beitragsbeschluss) |
-| Abkürzung |  |
-| Datum | 11. Dezember 2007 |
-| Inkrafttreten | 1. Januar 2008 |
-| Fundstelle | G 2007 558 |
+# Nr. 894c Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen (Beitragsbeschluss) 
 
-# Tabelle (36KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (103KB) |
-|---|---|---|
-
-Tabelle der Änderungen des Beschlusses über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen (Beitragsbeschluss) vom 11. Dezember 2007 (G 2007 558)
-
-## SRL Nr. 894c
-
-## Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen (Beitragsbeschluss) 
-
-## vom 11. Dezember 2007*
+## vom 11. Dezember 2007 * (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 5 Absatz 2b des Gesetzes über soziale Einrichtungen vom 19. März 2007[^vom_11_dezember_2007-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf § 5 Absatz 2b des Gesetzes über soziale Einrichtungen vom 19. März 2007[^vom_11_dezember_2007_stand_1_januar_2011-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007-1]: G 2007 297 (SRL Nr. 894). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_11_dezember_2007_stand_1_januar_2011-1]: G 2007 297 (SRL Nr. 894). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Allgemeines
 
-### § 1 Inhalt <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
-Der Beschluss regelt a. das Kostgeld und den Selbstbehalt der Gemeinden in anerkannten stationären und heimähnlichen Einrichtungen für Kinder und Jugendliche, in anerkannten stationären Therapie- und Rehabilitationsangeboten im Suchtbereich und in anerkannten Sonderschulinternaten (§ 2 Abs. 1a, c und d des Gesetzes über soziale Einrichtungen), b. die Kostenbeteiligung in anerkannten stationären Einrichtungen sowie in anerkannten Werk-, Beschäftigungs- und Tagesstätten für erwachsene Personen mit Behinderungen (§ 2 Abs. 1b des Gesetzes über soziale Einrichtungen). 2
+Inhalt Der Beschluss regelt a. das Kostgeld und den Selbstbehalt der Gemeinden in anerkannten stationären und heimähnlichen Einrichtungen für Kinder und Jugendliche, in anerkannten stationären Therapie- und Rehabilitationsangeboten im Suchtbereich und in anerkannten Sonderschulinternaten (§ 2 Abs. 1a, c und d des Gesetzes über soziale Einrichtungen), b. die Kostenbeteiligung in anerkannten stationären Einrichtungen sowie in anerkannten Werk-, Beschäftigungs- und Tagesstätten für erwachsene Personen mit Behinderungen (§ 2 Abs. 1b des Gesetzes über soziale Einrichtungen).
 
 ### § 2 Geltungsbereich <a id="art-2"></a>
 
-<sup>1</sup> Die Beiträge gelten für betreuungsbedürftige Personen mit Wohnsitz im Kanton Luzern.
+<sup>1</sup> Die Beiträge gelten für betreuungsbedürftige Personen mit Wohnsitz im Kanton Luzern. 2
 
-<sup>2</sup> Für betreuungsbedürftige Personen aus anderen Kantonen ist die Interkantonale Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002[^art_2-1] massgebend.
+<sup>2</sup> Für betreuungsbedürftige Personen aus anderen Kantonen ist die Interkantonale Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002[^art_2-1]  massgebend.
 
 [^art_2-1]: SRL Nr. 896
 
@@ -85,7 +66,7 @@ Der Beschluss regelt a. das Kostgeld und den Selbstbehalt der Gemeinden in anerk
 
 <sup>2</sup> Treten Kinder und Jugendliche während des Schuljahres in ein anerkanntes Sonderschulinternat ein oder aus einem solchen aus, wird der Ein- oder Austrittsmonat anteilsmässig in Rechnung gestellt.
 
-<sup>3</sup> Der Kostgeld- und Betreuungsbeitrag für die Sonderschulung richtet sich nach der Schulgeldverordnung vom 11. Dezember 2007[^art_3b-2]. 3
+<sup>3</sup> Der Kostgeld- und Betreuungsbeitrag für die Sonderschulung richtet sich nach der Schulgeldverordnung vom 11. Dezember 2007[^art_3b-2] . 3
 
 [^art_3b-1]: Eingefügt durch Änderung vom 2. März 2010, in Kraft seit dem 1. Januar 2010 (G 2010 41).
 [^art_3b-2]: SRL Nr. 544
@@ -98,23 +79,23 @@ Der Beschluss regelt a. das Kostgeld und den Selbstbehalt der Gemeinden in anerk
 
 [^art_3c-1]: Eingefügt durch Änderung vom 2. März 2010, in Kraft seit dem 1. Januar 2010 (G 2010 41).
 
-### § 4 Selbstbehalt der Gemeinde <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
-Der Selbstbehalt der Wohnsitzgemeinde von Kindern und Jugendlichen sowie von erwachsenen Personen ohne Behinderungen in anerkannten stationären und heimähnlichen Einrichtungen für Kinder und Jugendliche, in stationären Therapie- und Rehabilitationsangeboten im Suchtbereich und in Sonderschulinternaten beträgt 20 Franken pro Person und Kalendertag.
+Selbstbehalt der Gemeinde Der Selbstbehalt der Wohnsitzgemeinde von Kindern und Jugendlichen sowie von erwachsenen Personen ohne Behinderungen in anerkannten stationären und heimähnlichen Einrichtungen für Kinder und Jugendliche, in stationären Therapie- und Rehabilitationsangeboten im Suchtbereich und in Sonderschulinternaten beträgt 20 Franken pro Person und Kalendertag.
 
 ## III. Erwachsene Personen mit Behinderungen
 
-### § 5[^art_5-1] Kostenbeteiligung <a id="art-5"></a>
+### § 5[^art_5-1] <a id="art-5"></a>
 
-Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in anerkannten stationären Einrichtungen sowie in Werk-, Beschäftigungs- und Tagesstätten, die keinen Lohn ausrichten, beträgt pro Person und Tag ohne besonderen Pflegebedarf
+Kostenbeteiligung Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in anerkannten stationären Einrichtungen sowie in Werk-, Beschäftigungs- und Tagesstätten, die keinen Lohn ausrichten, beträgt pro Person und Tag ohne besonderen Pflegebedarf
 
-| (keine Hilflosenentschädigung) mit geringem Pflegebedarf | Fr. 110.– |
+| (keine Hilflosenentschädigung) mit geringem Pflegebedarf | Fr. 112.– |
 |---|---|
-| (Entschädigung für Hilflosigkeit leichten Grades) mit mittlerem Pflegebedarf | Fr. 122.– |
-| (Entschädigung für Hilflosigkeit mittleren Grades) mit hohem Pflegebedarf | Fr. 139.– |
-| (Entschädigung für Hilflosigkeit schweren Grades) | Fr. 156.– |
+| (Entschädigung für Hilflosigkeit leichten Grades) mit mittlerem Pflegebedarf | Fr. 124.– |
+| (Entschädigung für Hilflosigkeit mittleren Grades) mit hohem Pflegebedarf | Fr. 141.– |
+| (Entschädigung für Hilflosigkeit schweren Grades) | Fr. 159.– |
 
-[^art_5-1]: Fassung gemäss Änderung vom 25. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 423).
+[^art_5-1]: Fassung gemäss Änderung vom 30. November 2010, in Kraft seit dem 1. Januar 2011 (G 2010 313).
 
 ### § 6 Ermässigung <a id="art-6"></a>
 
@@ -132,15 +113,15 @@ Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in an
 
 ## IV. Schlussbestimmungen
 
-### § 8 Aufhebung bisherigen Rechts <a id="art-8"></a>
+### § 8 <a id="art-8"></a>
 
-Der Beschluss über die Kostgeldansätze in Heimen nach § 2 des Heimfinanzierungsgesetzes vom 1. Dezember 1989[^art_8-1] wird aufgehoben.
+Aufhebung bisherigen Rechts Der Beschluss über die Kostgeldansätze in Heimen nach § 2 des Heimfinanzierungsgesetzes vom 1. Dezember 1989[^art_8-1]  wird aufgehoben.
 
 [^art_8-1]: G 1989 383 (SRL Nr. 894b)
 
-### § 9 Inkrafttreten <a id="art-9"></a>
+### § 9 <a id="art-9"></a>
 
-Der Beschluss tritt am 1. Januar 2008 in Kraft. Er ist zu veröffentlichen.
+Inkrafttreten Der Beschluss tritt am 1. Januar 2008 in Kraft. Er ist zu veröffentlichen.
 
 Luzern, 11. Dezember 2007
 

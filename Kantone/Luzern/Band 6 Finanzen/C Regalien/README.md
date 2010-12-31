@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [295](295%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Greppen%20und%20Weggis%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Betreibungskreise Greppen und Weggis zu einem Betreibungskreis |  | 1991-06-30 | 1991-06-30 |
 | [298](298%20Beschluss%20%C3%BCber%20die%20Aufteilung%20des%20Betreibungskreises%20Gettnau-Ohmstal%20in%20die%20Betreibungskreise%E2%80%A6.md) | Beschluss über die Aufteilung des Betreibungskreises Gettnau-Ohmstal in die Betreibungskreise Gettnau und Ohmstal |  | 1997-09-23 | 2008-09-07 |
-| [299](299%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlich-rechtlicher%E2%80%A6.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche |  | 1972-07-16 | 1972-07-16 |
 | [670](670%20Gesetz%20betreffend%20das%20Berg-Regal.md) | Gesetz betreffend das Berg-Regal |  | 2002-01-01 | 2008-08-01 |
 | [676](676%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md) | Interkantonale Vereinbarung über den Salzverkauf in der Schweiz |  | 1975-10-01 | 1975-10-01 |
 | [677](677%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Gesetz über das Salzregal |  | 1975-12-01 | 1975-12-01 |
