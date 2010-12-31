@@ -4,7 +4,7 @@ nr: "IX D/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft"
 short: "Kantonales Landwirtschaftsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.1.1"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2014-05-04"
 in_force_since: "2005-01-01"
@@ -153,7 +153,7 @@ Kanton Glarus
 
 #### Art. 19 Ausführungsbestimmungen Der Regierungsrat erlässt Bestimmungen[^art_19-1] namentlich über die nachhaltige <a id="art-19"></a>
 
-[^art_19-1]: GS IX D/7/1 1.7. 2008–33
+[^art_19-1]: GS IX D/7/1 1.7. 2010–35
 
 ## Bewirtschaftung und die Bestossung der Alpen, die Alpauf- und Alpabfahrt, die Alpordnung, das Verfahren zur Durchsetzung des Vorrechtes zur Sömmerung und über die Alpinspektionen.
 
@@ -195,7 +195,7 @@ Kanton Glarus
 
 #### Art. 25* Bemessung der kantonalen Leistung; nicht verwirklichte Projekte <a id="art-25"></a>
 
-### 1 Bei der Bemessung der kantonalen Leistung ist insbesondere das öffentliche Interesse an der Durchführung der Massnahme und die wirtschaftliche Situation der Bauherrschaft zu berücksichtigen.
+### 1 Bei der Bemessung der kantonalen Leistung sind insbesondere das öffentliche Interesse an der Durchführung der Massnahme sowie die wirtschaftliche Situation privater Bauherrschaften und privater Mitglieder von Strukturverbesserungskorporationen zu berücksichtigen.
 
 ### 2 Der Regierungsrat legt für die Beiträge und die Investitionskredite Mindestbeträge fest, unter denen keine Investitionshilfe gewährt wird.
 
@@ -219,9 +219,9 @@ Kanton Glarus
 
 #### Art. 27* Öffentliche Auflage von Projekten <a id="art-27"></a>
 
-### 1 Projekte, die mit Beiträgen unterstützt werden, sind im kantonalen Amtsblatt im Rahmen des baurechtlichen Verfahrens gemäss kantonalem Raumplanungs- und Baugesetz[^1_projekte_die_mit_beiträgen_unterstützt-1] zu publizieren.
+### 1 Projekte, die mit Beiträgen unterstützt werden, sind im kantonalen Amtsblatt im Rahmen des baurechtlichen Verfahrens bzw. des Leitverfahrens gemäss der Raumentwicklungs- und Baugesetzgebung[^1_projekte_die_mit_beiträgen_unterstützt-1] zu publizieren.
 
-[^1_projekte_die_mit_beiträgen_unterstützt-1]: GS VII B/1/1 1.7.2007–32
+[^1_projekte_die_mit_beiträgen_unterstützt-1]: GS VII B/1 1.7. 2010–35
 
 ## IX D/1/1
 
@@ -249,91 +249,89 @@ Kanton Glarus
 
 ## V. Landwirtschaftliche Grundausbildung, Weiterbildung und Beratung
 
-### Art. 32 Grundausbildung und Weiterbildung <a id="art-32"></a>
-
-Die landwirtschaftliche Grundausbildung und Weiterbildung werden im Einführungsgesetz zum Bundesgesetz über die Berufsbildung[^art_32-1] geregelt.
+### Art. 32 Grundausbildung und Weiterbildung Die landwirtschaftliche Grundausbildung und Weiterbildung werden im Einführungsgesetz zum Bundesgesetz über die Berufsbildung[^art_32-1] geregelt. <a id="art-32"></a>
 
 [^art_32-1]: GS IV B/51/1
 
-### Art. 33* <a id="art-33"></a>
+### Art. 33* Beratung <a id="art-33"></a>
 
-Beratung
+### 1 Das zuständige Departement sorgt für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung: a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft; b. zur Umsetzung der Bundesmassnahmen in der Landwirtschaft.
 
-<sup>1</sup> Das zuständige Departement sorgt für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung: a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft; b. zur Umsetzung der Bundesmassnahmen in der Landwirtschaft.
-
-<sup>2</sup> Die Beratung erfolgt durch eigene Beratungsangebote und durch Leistungsvereinbarungen mit Dritten.
+### 2 Die Beratung erfolgt durch eigene Beratungsangebote und durch Leistungsvereinbarungen mit Dritten.
 
 ## VI. Normalarbeitsvertrag nach Artikel 359 OR
 
-### Art. 34 <a id="art-34"></a>
+### Art. 34 Der Regierungsrat regelt das landwirtschaftliche Arbeitsverhältnis durch einen Normalarbeitsvertrag[^art_34-1] gemäss Artikel 359 OR. <a id="art-34"></a>
 
-Der Regierungsrat regelt das landwirtschaftliche Arbeitsverhältnis durch einen Normalarbeitsvertrag[^art_34-1] gemäss Artikel 359 OR.
-
-[^art_34-1]: GS IX D/7/1 1.7. 2008–33
+[^art_34-1]: GS IX D/7/1 1.7. 2010–35
 
 ## VII. Verwaltungsmassnahmen, Gebühren, Rechtsschutz und Strafbestimmungen
 
-### Art. 35 Kürzung, Verweigerung und Rückerstattung von Beiträgen <a id="art-35"></a>
-
-Die Artikel 170 und 171 LwG betreffend die Kürzung, Verweigerung und Rückerstattung von Beiträgen gelten für kantonale Leistungen entsprechend.
+### Art. 35 Kürzung, Verweigerung und Rückerstattung von Beiträgen Die Artikel 170 und 171 LwG betreffend die Kürzung, Verweigerung und Rückerstattung von Beiträgen gelten für kantonale Leistungen entsprechend. <a id="art-35"></a>
 
 ### Art. 36 Gebühren <a id="art-36"></a>
 
-<sup>1</sup> Der Kanton kann für umfangreichere Beratungstätigkeiten nach Artikel 33 Absatz 2 sowie für besondere technische Abklärungen und Beratungen im Zusammenhang mit Strukturverbesserungen nach den Artikeln 24ff. Gebühren verlangen.
+### 1 Der Kanton kann für umfangreichere Beratungstätigkeiten nach Artikel 33 Absatz 2 sowie für besondere technische Abklärungen und Beratungen im Zusammenhang mit Strukturverbesserungen nach den Artikeln 24ff. Gebühren verlangen.
 
 ## IX D/1/1
 
-<sup>2</sup> Die Gebühr wird nach Aufwand zu höchstens branchenüblichen Ansätzen festgelegt.
+### 2 Die Gebühr wird nach Aufwand zu höchstens branchenüblichen Ansätzen festgelegt.
 
-### Art. 37* <a id="art-37"></a>
+#### Art. 37* Rechtsschutz <a id="art-37"></a>
 
-Rechtsschutz
+### 1 Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz[^1_der_rechtsschutz_richtet_sich_unter_vo-1].
 
-<sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Abweichung nach dem Verwaltungsrechtspflegegesetz[^art_37-1].
+[^1_der_rechtsschutz_richtet_sich_unter_vo-1]: GS III G/1
 
-<sup>2</sup> Die Entscheide der Kommission für Strukturverbesserungen und Betriebshilfe unterliegen der Beschwerde an den Regierungsrat.
+### 2 Die Entscheide der Kommission für Strukturverbesserungen und Betriebshilfe unterliegen der Beschwerde an den Regierungsrat.
 
-[^art_37-1]: GS III G/1
+### 3 Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz[^3_die_beschwerdeinstanz_gegenüber_raumwi-1].
 
-### Art. 38* <a id="art-38"></a>
+[^3_die_beschwerdeinstanz_gegenüber_raumwi-1]: GS VII B/1/1
 
-Strafbestimmungen
+#### Art. 38* Strafbestimmungen <a id="art-38"></a>
 
-<sup>1</sup> Mit Haft oder Busse wird bestraft, wer vorsätzlich a. in einem Verfahren betreffend die Gewährung von kantonalen Leistungen unwahre oder täuschende Angaben macht; b. unbewilligt alpfremden Dünger auf Alpen einsetzt (Art. 12 Abs. 2 und 3); c. Raufutter und Dünger von Alpen wegführt (Art. 12 Abs. 4); d. eine unbewilligte Überstossung einer Alp vornimmt (Art. 13 Abs. 1 und 2); e. mit seinem Vieh verspätet von der Alp abfährt (Art. 14 Abs. 1).
+### 1 Mit Haft oder Busse wird bestraft, wer vorsätzlich a. in einem Verfahren betreffend die Gewährung von kantonalen Leistungen unwahre oder täuschende Angaben macht; b. unbewilligt alpfremden Dünger auf Alpen einsetzt (Art. 12 Abs. 2 und 3); c. Raufutter und Dünger von Alpen wegführt (Art. 12 Abs. 4); d. eine unbewilligte Überstossung einer Alp vornimmt (Art. 13 Abs. 1 und 2); e. mit seinem Vieh verspätet von der Alp abfährt (Art. 14 Abs. 1).
 
-<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
+### 2 Versuch und Gehilfenschaft sind strafbar.
 
-<sup>3</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
+### 3 Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
-### Art. 39 VIII. Schlussbestimmungen <a id="art-39"></a>
+#### Art. 39 VIII. Schlussbestimmungen Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere: a. der Beschluss der Landsgemeinde vom 1. Mai 1955 betreffend den Vollzug des Bundesgesetzes vom 3. Oktober 1951 über die Förderung der Landwirtschaft und Erhaltung des Bauernstandes (Landwirtschaftsgesetz); b. das Vollziehungsgesetz vom 5. Mai 1963 zum Bundesgesetz vom 23. März <a id="art-39"></a>
 
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere: a. der Beschluss der Landsgemeinde vom 1. Mai 1955 betreffend den Vollzug des  Bundesgesetzes vom 3. Oktober 1951 über die Förderung der Landwirtschaft und Erhaltung des Bauernstandes (Landwirtschaftsgesetz); b. das Vollziehungsgesetz vom 5. Mai 1963 zum Bundesgesetz vom 23. März 1962 über Investitionskredite und Betriebshilfe in der Landwirtschaft; c. das Gesetz vom 6. Mai 1990 über die Bewirtschaftung der Alpen; d. das Gesetz von 1865 über den Wildheuet; e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom Wildheuet; f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung; g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
+### 1962 über Investitionskredite und Betriebshilfe in der Landwirtschaft; c. das Gesetz vom 6. Mai 1990 über die Bewirtschaftung der Alpen; d. das Gesetz von 1865 über den Wildheuet;
 
 ## IX D/1/1
 
-### Art. 40 Übergangsbestimmung <a id="art-40"></a>
+## e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom Wildheuet; f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung; g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
 
-Solange die landwirtschaftliche Grundausbildung und Weiterbildung im Einführungsgesetz zum Bundesgesetz über die Berufsbildung noch nicht geregelt sind, gelten die Bestimmungen der Verordnung über die landwirtschaftliche Ausbildung und Beratung weiter.
+### Art. 40 Übergangsbestimmung Solange die landwirtschaftliche Grundausbildung und Weiterbildung im Einführungsgesetz zum Bundesgesetz über die Berufsbildung noch nicht geregelt sind, gelten die Bestimmungen der Verordnung über die landwirtschaftliche Ausbildung und Beratung weiter. <a id="art-40"></a>
 
-### Art. 40 <sup>a</sup> <a id="art-40-2"></a>
+### Art. 40 <sup>a</sup> Übergangsbestimmung zur Aufhebung von Artikel 7 vom 2. Mai 2004 Die gestützt auf Artikel 7 dieses Gesetzes oder eine Vorläuferbestimmung gebildeten Viehversicherungsgesellschaften müssen per 1. Januar 2005 aufgelöst werden. Das verbleibende Vermögen ist auf die Mitglieder nach Massgabe der Durchschnittszahl der von ihnen in den Jahren 2001–2003 versicherten Tiere zu verteilen. <a id="art-40-2"></a>
 
-Übergangsbestimmung zur Aufhebung von Artikel 7 vom 2. Mai 2004
+### Art. 41 Inkrafttreten Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. <a id="art-41"></a>
 
-Die gestützt auf Artikel 7 dieses Gesetzes oder eine Vorläuferbestimmung gebildeten Viehversicherungsgesellschaften müssen per 1. Januar 2005 aufgelöst werden. Das verbleibende Vermögen ist auf die Mitglieder nach Massgabe der Durchschnittszahl der von ihnen in den Jahren 2001–2003 versicherten Tiere zu verteilen.
+## Datum des Inkrafttretens: 1. Oktober 2000[^datum_des_inkrafttretens_1_oktober_20001-1]
 
-### Art. 41 Inkrafttreten <a id="art-41"></a>
+[^datum_des_inkrafttretens_1_oktober_20001-1]: B des RR vom 12. September 2000 1.7. 2010–35
 
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
+## IX D/1/1
 
-Datum des Inkrafttretens: 1. Oktober 2000[^art_41-1]
+LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 521) (Art. 37) in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
 
-[^art_41-1]: B des RR vom 12. September 2000 1.7. 2008–33
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 341)
+
+### Art. 25 in Kraft ab 1. Januar 2011 <a id="art-25-2"></a>
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5. S. 382)
+
+### Art. 27 Abs. 1, 37 Abs. 1 und 3 (n) in Kraft ab 1. Januar 2011 (Raum- <a id="art-27-2"></a>
+
+entwicklungs- und Baugesetz)
 
 ** Art. 7–9 aufgehoben LG 2. Mai 2004
 
-<sup>1</sup> GS IX D/1/2 1.7.2007–32
+<sup>1</sup> GS IX D/1/2 1.7. 2010–35
 
 Änderungen des Einführungsgesetzes:
 
@@ -349,8 +347,4 @@ Art. 2, 3 Sachüberschrift, 4 Abs. 3 (n), 5 Abs. 2, (6 Abs. 3 [n]),10 Abs.1,
 
 (n), 21 Abs. 3 (n), 26 Abs. 3, 30 Abs. 2, 33 Abs. 1, (37) in Kraft ab sofort
 
-Art. 6, 24, 25, 25a (n), 26 Abs. 2 Bst. a, 27 Abs. 1 in Kraft ab 1. Januar
-
-Art. 37 in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangs-
-
-bestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521
+Art. 6, 24, (25), 25a (n), 26 Abs. 2 Bst. a, (27 Abs. 1) in Kraft ab 1. Ja-

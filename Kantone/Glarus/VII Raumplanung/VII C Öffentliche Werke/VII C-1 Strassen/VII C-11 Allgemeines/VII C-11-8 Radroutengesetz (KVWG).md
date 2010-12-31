@@ -4,7 +4,7 @@ nr: "VII C/11/8"
 title: "Radroutengesetz"
 short: "KVWG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.8"
-version_date: "2006-05-07"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2024-05-05"
 in_force_since: "1999-05-02"
@@ -25,7 +25,7 @@ Kanton Glarus
 
 ### 1 Für die Radfahrer werden vorwiegend auf dem Netz der bestehenden Strassen und Wege gemäss Artikel 2 des Strassengesetzes[^1_für_die_radfahrer_werden_vorwiegend_au-1] sichere Rad-
 
-[^1_für_die_radfahrer_werden_vorwiegend_au-1]: GS VII C/11/1 7.5.2006–30/31
+[^1_für_die_radfahrer_werden_vorwiegend_au-1]: GS VII C/11/1 1.7. 2010–35
 
 ## routen signalisiert und während der schneefreien Zeit offengehalten. Die Radrouten stehen auch dem Fussgänger offen.
 
@@ -57,11 +57,15 @@ Kanton Glarus
 
 ### 2 Die jährlichen Bauprogramme sind dem Landrat zur Genehmigung vorzulegen.
 
-#### Art. 7* Rechtsschutz Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz.[^art_7-1] <a id="art-7"></a>
+#### Art. 7* Rechtsschutz Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_7-1] und bei Verfügungen, die in koordinierten Verfahren zu erlassen <a id="art-7"></a>
 
 [^art_7-1]: GS III G/1
 
-#### Art. 8 Inkrafttreten Dieses Gesetz tritt am 1. Januar 1984 in Kraft. <a id="art-8"></a>
+## sind, nach dem Raumentwicklungs- und Baugesetz[^sind_nach_dem_raumentwicklungs_und_bauge-1].
+
+[^sind_nach_dem_raumentwicklungs_und_bauge-1]: GS VII B/1/1
+
+### Art. 8 Inkrafttreten Dieses Gesetz tritt am 1. Januar 1984 in Kraft. <a id="art-8"></a>
 
 ## VII C/11/8
 
@@ -101,4 +105,6 @@ Art. 6 in Kraft ab 1. Januar 1988
 
 (Art. 7) in Kraft ab 1. Oktober 1987
 
-Art. 7 in Kraft ab sofort (RVO)
+(Art. 7) in Kraft ab sofort (RVO)
+
+Art. 7 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und Bau-

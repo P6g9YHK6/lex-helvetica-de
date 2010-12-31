@@ -4,7 +4,7 @@ nr: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 short: "Sozialhilfegesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-06-01"
@@ -25,7 +25,7 @@ Kanton Glarus
 
 ## Die Landsgemeinde, gestützt auf Artikel 29 der Kantonsverfassung[^die_landsgemeinde-1],
 
-[^die_landsgemeinde-1]: GS I A/1/1 1.7.2007–32
+[^die_landsgemeinde-1]: GS I A/1/1 3.5.2009–33
 
 ## beschliesst:
 
@@ -79,7 +79,7 @@ Kanton Glarus
 
 [^2_keine_schweigepflicht_im_einzelfall_be-1]: GS III G/1
 
-## und Tatbestände weitergegeben werden, deren Kenntnis für die Aufgabenerfüllung der anderen Verwaltungsstelle oder Behörde erforderlich ist. 2a Der Vorbehalt in Absatz 2 über Auskünfte von Behörden gilt auch für Gemeindebehörden, die gemäss Artikel 29 Absatz 1 der Kantonsverfassung die zuständigen Behörden des Kantons in der Wahrnehmung der öffentlichen Sozialhilfe zu unterstützen haben.
+## und Tatbestände weitergegeben werden, deren Kenntnis für die Aufgabenerfüllung der anderen Verwaltungsstelle oder Behörde erforderlich ist. 2a Der Vorbehalt in Absatz 2 über Auskünfte von Behörden gilt auch für Gemeindebehörden, die gemäss Artikel 29 Absatz 1 der Kantonsverfassung die zuständigen Behörden des Kantons in der Wahrnehmung der öffentlichen Sozialhilfe zu unterstützen haben sowie für die kantonalen Steuerbehörden in Bezug auf die zentral verwalteten, von den Gemeindebehörden bezogenen Personendaten.
 
 ### 3 Das Departement für Volkswirtschaft und Inneres (Departement) ist in den übrigen Fällen befugt, gegenüber in- und ausländischen Gerichts- und Ver-
 
@@ -209,7 +209,17 @@ Kanton Glarus
 
 ## c. die Begleichung von Rechnungen; d. die Geltendmachung von Forderungen gegenüber Dritten; e. das Ausstellen von Kostengutsprachen; f. die Gewährung zinsloser Darlehen in Ausnahmefällen.
 
-### Art. 25 Verpfändung, Pfändung, Abtretung und Verrechnung <a id="art-25"></a>
+### Art. 24<sup>a</sup> Sozialhilfe im Asylbereich und Nothilfe <a id="art-24a"></a>
+
+### 1 Die Höhe und Art der Sozialhilfe für Asylsuchende (inkl. vorläufig Aufgenommene, Schutzbedürftige ohne Aufenthaltsbewilligung) und der Nothilfe für Personen ohne ausländerrechtliche Bewilligung werden vom Status und Verhalten einer Person bestimmt.
+
+### 2 Art und Dauer der Unterbringung, Betreuung und Zugang zum Arbeitsmarkt bestimmen sich aufgrund des Verfahrensstands, des Status sowie des Verhaltens der betreffenden Person.
+
+### 3 Die um Sozial- und Nothilfe ansuchenden ausländischen Personen haben insbesondere ihren Mitwirkungspflichten im Asylverfahren nachzukommen und die Anordnungen der zuständigen Behörden zu befolgen.
+
+### 4 Der Regierungsrat erlässt die nötigen Ausführungsvorschriften, namentlich über die Zuständigkeiten, die Platzierung, die Unterbringung und Betreuung, die Gesundheitsversorgung, die Ausbildung und Beschäftigung sowie den Zugang zum Arbeitsmarkt.
+
+#### Art. 25 Verpfändung, Pfändung, Abtretung und Verrechnung <a id="art-25"></a>
 
 ### 1 Die materielle Hilfe darf weder gepfändet, verpfändet noch abgetreten werden.
 
@@ -225,7 +235,9 @@ Kanton Glarus
 
 ### 4 Eine Bevorschussung ist den Hilfesuchenden und den Leistungserbringern unter Verweis auf diese Bestimmung anzuzeigen.
 
-#### Art. 27 Übernahme von Schulden <a id="art-27"></a>
+## VIII E/21/3
+
+### Art. 27 Übernahme von Schulden <a id="art-27"></a>
 
 ### 1 Materielle Hilfe wird in der Regel nur für die laufenden Bedürfnisse gewährt.
 
@@ -236,8 +248,6 @@ Kanton Glarus
 #### Art. 28 Auflagen <a id="art-28"></a>
 
 ### 1 Die materielle Hilfe kann mit Auflagen und Weisungen verbunden werden, die sich auf die richtige Verwendung der Beiträge beziehen oder geeignet sind, die Lage der unterstützten Person oder ihrer Angehörigen zu verbessern.
-
-## VIII E/21/3
 
 ### 2 Mögliche Auflagen sind: a. die Beratung und Betreuung durch geeignete Personen oder Stellen; b. die ärztliche oder therapeutische Untersuchung oder Behandlung; c. die Einkommens- und Vermögensverwaltung durch eine geeignete Stelle oder Person; d. Weisungen über die richtige Verwendung der wirtschaftlichen Hilfe oder über die Aufnahme einer Arbeit; e. andere Verhaltensregeln, die durch die Umstände geboten sind.
 
@@ -251,7 +261,11 @@ Kanton Glarus
 
 #### Art. 30 Mitwirkungspflichten <a id="art-30"></a>
 
-### 1 Personen, die um materielle Hilfe nachsuchen, haben den mit dem Vollzug dieses Gesetzes betrauten Instanzen alle zur Bemessung der Hilfe notwendigen Auskünfte zu erteilen und Einsicht in ihre Unterlagen, insbesondere in ihre Steuerakten, zu gewähren.
+### 1 Personen, die um materielle Hilfe nachsuchen, haben den mit dem Vollzug dieses Gesetzes betrauten Instanzen alle zur Bemessung der Hilfe notwen-
+
+## VIII E/21/3
+
+## digen Auskünfte zu erteilen und Einsicht in ihre Unterlagen, insbesondere in ihre Steuerakten, zu gewähren.
 
 ### 2 Änderungen der wirtschaftlichen oder sich auf die materielle Hilfeleistung auswirkenden persönlichen Verhältnisse sind der unterstützenden Stelle unverzüglich mitzuteilen.
 
@@ -261,11 +275,7 @@ Kanton Glarus
 
 ### 1 Die Unterstützungspflicht von Verwandten unterstützter Personen richtet sich nach den Bestimmungen des ZGB.
 
-### 2 Das kantonale Sozialamt kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. In Bezug auf die ungedeckten Kosten der stationären Altersbetreuung steht diese Befugnis der pflichtigen Gemeinde (Art. 6<sup>a</sup>) zu; die Gemeinden können dem kantonalen Sozialamt entspre-
-
-## VIII E/21/3
-
-## chende Mandate erteilen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen.
+### 2 Das kantonale Sozialamt kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. In Bezug auf die ungedeckten Kosten der stationären Altersbetreuung steht diese Befugnis der pflichtigen Gemeinde (Art. 6<sup>a</sup>) zu; die Gemeinden können dem kantonalen Sozialamt entsprechende Mandate erteilen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen.
 
 ### 3 In Streitfällen reicht es Klage beim nach Artikel 329 ZGB zuständigen Gericht ein.
 
@@ -283,6 +293,8 @@ Kanton Glarus
 
 ### 1 Rückerstattungen sind durch die Sozialbehörde mittels anfechtbarer Verfügung geltend zu machen.
 
+## VIII E/21/3
+
 ### 2 Rückerstattungsforderungen unterliegen keiner Zinspflicht, ausgenommen bei unrechtmässigem Bezug.
 
 ### 3 Der Rückerstattungsanspruch erlischt gegenüber der unterstützten Person innert 15 Jahren, gegenüber den Erben innert 20 Jahren seit dem letzten Bezug der Hilfe.
@@ -297,13 +309,9 @@ Kanton Glarus
 
 ### 1 Der Kanton fördert und koordiniert die Jugend- und Familienhilfe.
 
-### 2 Das kantonale Sozialamt hat Kindern und Jugendlichen, für deren Unterhalt weder Eltern noch unterstützungspflichtige Verwandte aufzukommen
+### 2 Das kantonale Sozialamt hat Kindern und Jugendlichen, für deren Unterhalt weder Eltern noch unterstützungspflichtige Verwandte aufzukommen vermögen, eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende Förderung und Ausbildung zu ermöglichen.
 
-## VIII E/21/3
-
-## vermögen, eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende Förderung und Ausbildung zu ermöglichen.
-
-### Art. 35* Beratung <a id="art-35"></a>
+#### Art. 35* Beratung <a id="art-35"></a>
 
 ### 1 Das kantonale Sozialamt informiert und berät Behörden und Privatpersonen in Fragen der Jugend- und Familienhilfe.
 
@@ -325,13 +333,13 @@ Kanton Glarus
 
 ## fang, Voraussetzungen, Verfahren, Kostentragung und Gebührenerhebung.
 
+## VIII E/21/3
+
 ### Art. 37 Ausserschulische Jugendarbeit, ergänzende Jugend- und Familienhilfe <a id="art-37"></a>
 
 ### 1 Der Kanton kann die ausserschulische Jugendarbeit sowie die ergänzende Jugend- und Familienhilfe gemeinnütziger, privater oder öffentlicher Organisationen unterstützen.
 
 ### 2 Eine Beitragsgewährung setzt voraus, dass die betreffenden Organisationen angemessene Eigenleistungen erbringen und nicht wesentliche anderweitige Unterstützungen erhalten.
-
-## VIII E/21/3
 
 ## B. Betagten- und Behindertenhilfe
 
@@ -353,6 +361,26 @@ Kanton Glarus
 
 ### 5 Die Beitragszusicherungen können mit Auflagen und Bedingungen verbunden werden. Die Einzelheiten regelt eine regierungsrätliche Verordnung.
 
+## VIII E/21/3
+
+### Art. 39<sup>a</sup> Konzept zur Förderung der Eingliederung von erwachsenen Menschen mit Behinderung <a id="art-39a"></a>
+
+### 1 Der Regierungsrat erlässt ein Konzept zur Förderung der Eingliederung von erwachsenen Menschen mit Behinderung nach Artikel 10 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen. 
+
+### 2 Dieses definiert zudem den Begriff der Invalidität und der Behinderung, legt die Grundsätze der Behindertenpolitik fest, gilt für Wohn- und Tagesstrukturen sowie die ambulanten Dienstleistungen und regelt Verfahren und Zuständigkeiten.
+
+#### Art. 39<sup>b</sup> Beiträge <a id="art-39b"></a>
+
+### 1 Eine kantonale Betriebsbewilligung nach Artikel 44 bildet Voraussetzung der Beitragsgewährung.
+
+### 2 Soweit nicht die erwachsenen Menschen mit Behinderung oder Dritte die Kosten tragen, leistet der Kanton Beiträge im Rahmen der Vereinbarungen mit anerkannten Einrichtungen und ambulanten Dienstleistungserbringern und trägt die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen. 
+
+#### Art. 39<sup>c</sup> Leistungsvereinbarungen <a id="art-39c"></a>
+
+### 1 Der Regierungsrat wird ermächtigt Leistungsvereinbarungen abzuschliessen.
+
+### 2 Er kann die Voraussetzungen für den Abschluss solcher Verträge regeln und namentlich Vorschriften über die Rechnungslegung erlassen. 
+
 ## C. Suchthilfe
 
 ### Art. 40* Wirtschaftliche Hilfe <a id="art-40"></a>
@@ -373,17 +401,13 @@ Kanton Glarus
 
 ### 4 Beiträge an Heime und heimähnliche Einrichtungen richten sich nach den Artikeln 50 und 51. Die Beiträge können mit Auflagen und Bedingungen verbunden werden.
 
-## V. Aus- und Weiterbildung
-
-### Art. 42 <a id="art-42"></a>
+#### Art. 42 V. Aus- und Weiterbildung <a id="art-42"></a>
 
 ### 1 Der Regierungsrat fördert die Aus- und Weiterbildung der im Bereich der Sozialhilfe Tätigen. Er kann dafür Beiträge gewähren.
 
 ### 2 Der Regierungsrat erstellt eine Liste der als beitragsberechtigt anerkannten Ausbildungen. Er kann mit ausserkantonalen Ausbildungsinstitutionen Vereinbarungen über Aufnahme und Kostenbeteiligung von Glarner Schülerinnen und Schülern treffen.
 
-## VI. Heimaufsicht
-
-### Art. 43 Grundsatz <a id="art-43"></a>
+#### Art. 43 VI. Heimaufsicht Grundsatz <a id="art-43"></a>
 
 ### 1 Der Kanton ist für die Aufsicht über Alters- und Pflegeheime, über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche und weitere stationäre Einrichtungen für Erwachsene zuständig.
 
@@ -397,11 +421,11 @@ Kanton Glarus
 
 ### 3 Das Departement erteilt und entzieht Betriebsbewilligungen und übt die Aufsicht aus, sofern keine andere Stelle dafür zuständig ist.
 
-## VIII E/21/3
-
 ### 4 Die Erteilung der Bewilligung kann mit Auflagen und Weisungen verbunden werden.
 
-#### Art. 45 Kontrollen <a id="art-45"></a>
+## VIII E/21/3
+
+### Art. 45 Kontrollen <a id="art-45"></a>
 
 ### 1 Die der Heimaufsicht unterstellten Heime und Einrichtungen können durch die vom Departement bezeichneten Stellen einer Inspektion unterzogen werden.
 
@@ -431,11 +455,9 @@ Kanton Glarus
 
 ### 2 Der Regierungsrat kann diese Beitragsgewährungen von Bedingungen und Auflagen, wie insbesondere der Einräumung eines angemessenen Mitspracherechts, abhängig machen.
 
-## VIII. Verfahren und Rechtsschutz*
+#### Art. 52 VIII. Verfahren und Rechtsschutz* Grundsatz Soweit dieses Gesetz keine abweichenden Bestimmungen enthält, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz. <a id="art-52"></a>
 
-### Art. 52 Grundsatz Soweit dieses Gesetz keine abweichenden Bestimmungen enthält, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz. <a id="art-52"></a>
-
-### Art. 53* Gesuch <a id="art-53"></a>
+#### Art. 53* Gesuch <a id="art-53"></a>
 
 ### 1 Ein Gesuch ist beim örtlich zuständigen Stützpunkt gemäss Artikel 13 einzureichen.
 
@@ -461,7 +483,7 @@ Kanton Glarus
 
 ### 2 Die folgenden Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch[^2_die_folgenden_bestimmungen_des_einführ-1] werden aufgehoben: Artikel 50 Absatz 3, Artikel 50<sup>a</sup> und Artikel 53<sup>b</sup>.
 
-[^2_die_folgenden_bestimmungen_des_einführ-1]: GS III B/1/1 1.7.2007–32
+[^2_die_folgenden_bestimmungen_des_einführ-1]: GS III B/1/1
 
 #### Art. 57 Änderung bisherigen Rechts In allen Erlassen des Kantons ist die Bezeichnung «Gesetz über die öffentliche Fürsorge» durch «Gesetz über die öffentliche Sozialhilfe» zu ersetzen. <a id="art-57"></a>
 
@@ -489,7 +511,7 @@ Kanton Glarus
 
 ### 3 Die Bestimmungen des Gemeindegesetzes[^3_die_bestimmungen_des_gemeindegesetzes1-1] über die Vereinigung von
 
-[^3_die_bestimmungen_des_gemeindegesetzes1-1]: GS II E/2
+[^3_die_bestimmungen_des_gemeindegesetzes1-1]: GS II E/2 1.7. 2010–35
 
 ## Gemeinden sind sinngemäss anwendbar.
 
@@ -539,9 +561,9 @@ Kanton Glarus
 
 LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 294)
 
-### Art. 5 Abs. 2 und 2<sup>a</sup> (n), 6, 7 (+), 8 (+), Untertitel A (+), 9 (+), 10 (+), 11, <a id="art-5-2"></a>
+### Art. 5 Abs. 2 und (2<sup>a</sup> [n]), 6, 7 (+), 8 (+), Untertitel A (+), 9 (+), 10 (+), <a id="art-5-2"></a>
 
-12, 13, 15  Abs. 2, 16 Abs. 3 (+), 19 Abs.1 und 2, 31 Abs. (2) und 3, 32 Abs. 4, 34, 35, 36, (39 Abs. 6), 40, 41 Sachüberschrift, Abs. 1 und 3, 46 (+), 47 Abs. 2 (+), 48 (+), 50 (+), Titel VIII, 53 Abs. 1, 54, 60 (n), 61 (n), 62 (n), 63 (n), 64 (n), 65 (n), 66 (n), 67 (n) in Kraft ab 1. Januar 2008; Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 321f. (Kantonalisierung Sozial- und Vormundschaftswesen)
+11, 12, 13, 15  Abs. 2, 16 Abs. 3 (+), 19 Abs. 1 und 2, 31 Abs. (2) und 3, 32 Abs. 4, 34, 35, 36, (39 Abs. 6), 40, 41 Sachüberschrift, Abs. 1 und 3, 46 (+), 47 Abs. 2 (+), 48 (+), 50 (+), Titel VIII, 53 Abs. 1, 54, 60 (n), 61 (n), 62 (n), 63 (n), 64 (n), 65 (n), 66 (n), 67 (n) in Kraft ab 1. Januar 2008; Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 321f. (Kantonalisierung Sozial- und Vormundschaftswesen)
 
 LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 332)
 
@@ -549,7 +571,19 @@ LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 332)
 
 2008; Beiträge oder zinslose Darlehen gemäss Artikel 39 Absatz 2 in der Fassung vom 7. Mai 1995 bzw. vom 2. Mai 2004 werden ausgerichtet, wenn das den fachlichen Anforderungen genügende Gesuch mit allen notwendigen Unterlagen vor dem 1. Januar 2008 eingerichtet worden ist.
 
-1.7.2007–32
+LG 4. Mai 2008 (SBE 10. Bd. Heft 7 S. 478)
+
+### Art. 24<sup>a</sup> (n) in Kraft ab 1. Juli 2008 (EG zum BG über die Auslände- <a id="art-24a-2"></a>
+
+rinnen und Ausländer und zum Asylgesetz)
+
+LG 3. Mai 2009 (SBE 11. Bd. Heft 3 S. 210)
+
+### Art. 5 Abs. 2<sup>a</sup> in Kraft ab 1. Januar 2011 <a id="art-5-3"></a>
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 326)
+
+### Art. 39<sup>a</sup> (n), 39<sup>b</sup> (n), 39<sup>c</sup> (n) in Kraft ab sofort <a id="art-39a-2"></a>
 
 Änderungen des Gesetzes:
 

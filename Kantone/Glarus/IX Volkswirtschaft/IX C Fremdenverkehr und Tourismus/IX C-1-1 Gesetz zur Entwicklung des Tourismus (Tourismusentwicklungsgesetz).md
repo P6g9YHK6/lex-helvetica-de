@@ -4,7 +4,7 @@ nr: "IX C/1/1"
 title: "Gesetz zur Entwicklung des Tourismus"
 short: "Tourismusentwicklungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-C.1.1"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1992-01-01"
@@ -127,69 +127,75 @@ Hat die Umsetzung des Vorhabens zum Zeitpunkt der Gesuchseinreichung schon begon
 
 ## IX C/1/1
 
-haben gegenüber den zuständigen Gemeindestellen eine Meldepflicht bezüglich aller abgabepflichtigen Personen.
+## haben gegenüber den zuständigen Gemeindestellen eine Meldepflicht bezüglich aller abgabepflichtigen Personen.
 
-<sup>3</sup> Die Tourismusförderungsabgabe ist von juristischen Personen mit Sitz oder Betriebsstätte in der Gemeinde und selbstständig erwerbstätigen natürlichen Personen mit Geschäftsbetrieb oder Betriebsstätte in der Gemeinde zu entrichten. Territoriale Abstufungen und solche nach Branchen sind zulässig.
+### 3 Die Tourismusförderungsabgabe ist von juristischen Personen mit Sitz oder Betriebsstätte in der Gemeinde und selbstständig erwerbstätigen natürlichen Personen mit Geschäftsbetrieb oder Betriebsstätte in der Gemeinde zu entrichten. Territoriale Abstufungen und solche nach Branchen sind zulässig.
 
-### Art. 14 Ausnahmen <a id="art-14"></a>
+#### Art. 14 Ausnahmen <a id="art-14"></a>
 
-<sup>1</sup> Keine Abgaben sind zu entrichten für die Beherbergung von a. Personen mit steuerlichem Wohnsitz oder steuerrechtlichem Aufenthalt am Abgabeort; b. Militärpersonen und Zivilschutzpflichtigen bei dienstlicher Einquartierung; c. Patienten in Heil- und Kuranstalten sowie Invaliden, die der permanenten Betreuung bedürfen; d. Kindern unter sechs Jahren.
+### 1 Keine Abgaben sind zu entrichten für die Beherbergung von a. Personen mit steuerlichem Wohnsitz oder steuerrechtlichem Aufenthalt am Abgabeort; b. Militärpersonen und Zivilschutzpflichtigen bei dienstlicher Einquartierung; c. Patienten in Heil- und Kuranstalten sowie Invaliden, die der permanenten Betreuung bedürfen; d. Kindern unter sechs Jahren.
 
-<sup>2</sup> Kinder und Jugendliche zwischen sechs und 16 Jahren haben die hälftigen Abgaben zu entrichten.
+### 2 Kinder und Jugendliche zwischen sechs und 16 Jahren haben die hälftigen Abgaben zu entrichten.
 
-### Art. 15 Ansätze <a id="art-15"></a>
+#### Art. 15 Ansätze <a id="art-15"></a>
 
-<sup>1</sup> Der Regierungsrat setzt die Höchstbeträge und die Höchstpauschalen für Kurtaxen und Tourismusförderungsabgaben fest.
+### 1 Der Regierungsrat setzt die Höchstbeträge und die Höchstpauschalen für Kurtaxen und Tourismusförderungsabgaben fest.
 
-<sup>2</sup> Die Kurtaxe wird grundsätzlich pro Übernachtung des Gastes erhoben.
+### 2 Die Kurtaxe wird grundsätzlich pro Übernachtung des Gastes erhoben.
 
-<sup>3</sup> Eigentümer oder Dauermieter von Ferienhäusern und Ferienwohnungen, Wohnzelten, Mobilhomes und dergleichen leisten die Kurtaxe im Rahmen einer Jahrespauschale pro Bett, Liegestelle oder nach Anzahl Zimmern. Die Pauschale gilt für die Beherbergenden und ihre Familienangehörigen sowie allfälliges Dienstpersonal; für Gäste sind die ordentlichen Kurtaxen zu entrichten.
+### 3 Eigentümer oder Dauermieter von Ferienhäusern und Ferienwohnungen, Wohnzelten, Mobilhomes und dergleichen leisten die Kurtaxe im Rahmen einer Jahrespauschale pro Bett, Liegestelle oder nach Anzahl Zimmern. Die Pauschale gilt für die Beherbergenden und ihre Familienangehörigen sowie allfälliges Dienstpersonal; für Gäste sind die ordentlichen Kurtaxen zu entrichten.
 
-<sup>4</sup> Der Regierungsrat kann für weitere Fälle einen Pauschalbetrag festlegen, wenn der Aufwand für die Erhebung gemäss Absatz 2 unverhältnismässig ist.
+### 4 Der Regierungsrat kann für weitere Fälle einen Pauschalbetrag festlegen, wenn der Aufwand für die Erhebung gemäss Absatz 2 unverhältnismässig ist.
 
-### Art. 16 Verwendung der Mittel <a id="art-16"></a>
+#### Art. 16 Verwendung der Mittel <a id="art-16"></a>
 
-<sup>1</sup> Die Kurtaxen und die Tourismusförderungsabgabe sind zur Förderung und Entwicklung des Tourismus vor Ort sowie zur Unterstützung der Marktbearbeitung im Tourismus einzusetzen.
+### 1 Die Kurtaxen und die Tourismusförderungsabgabe sind zur Förderung und Entwicklung des Tourismus vor Ort sowie zur Unterstützung der Marktbearbeitung im Tourismus einzusetzen.
 
-<sup>2</sup> Die Gemeinden können die Erhebung und Verwendung dieser Abgaben Tourismusorganisationen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben.
+### 2 Die Gemeinden können die Erhebung und Verwendung dieser Abgaben Tourismusorganisationen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben.
 
 ## IX C/1/1
 
 ### 6. Vollzug und Rechtspflege
 
-#### Art. 17* <a id="art-17"></a>
+#### Art. 17* Rechtspflege und Vollstreckung <a id="art-17"></a>
 
-Rechtspflege und Vollstreckung
+### 1 Gegen Verfügungen der Gemeinden kann binnen 30 Tagen beim zuständigen Departement und gegen dessen Entscheide beim Verwaltungsgericht Beschwerde geführt werden.
 
-<sup>1</sup> Gegen Verfügungen der Gemeinden kann binnen 30 Tagen beim zuständigen Departement und gegen dessen Entscheide beim Verwaltungsgericht Beschwerde geführt werden.
+### 2 Rechtskräftige Entscheide über die Entrichtung von Kurtaxen und Tourismusförderungsabgaben sowie über die Rückforderung von Beiträgen sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
 
-<sup>2</sup> Rechtskräftige Entscheide über die Entrichtung von Kurtaxen und Tourismusförderungsabgaben sowie über die Rückforderung von Beiträgen sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
+### 3 Gegen Entscheide über Finanzhilfen ist die Beschwerde an das Verwaltungsgericht ausgeschlossen; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen des Regierungsrates mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens sowie Verfügungen betreffend die Rückforderung gewährter Finanzhilfen.
 
-<sup>3</sup> Gegen Entscheide über Finanzhilfen ist die Beschwerde an das Verwaltungsgericht ausgeschlossen; vorbehalten bleiben Entscheide betreffend die Rückforderung gewährter Finanzhilfen.
+### 4 Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege[^4_im_übrigen_richtet_sich_der_rechtsschu-1].
 
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege[^art_17-1].
-
-[^art_17-1]: GS III G/1
+[^4_im_übrigen_richtet_sich_der_rechtsschu-1]: GS III G/1
 
 #### Art. 18 Strafbestimmung <a id="art-18"></a>
 
-<sup>1</sup> Wer die Meldepflichten nach diesem Gesetz und seinen Ausführungsbestimmungen nicht erfüllt oder falsche Angaben macht, wird mit Busse bis 1000 Franken bestraft.
+### 1 Wer die Meldepflichten nach diesem Gesetz und seinen Ausführungsbestimmungen nicht erfüllt oder falsche Angaben macht, wird mit Busse bis
 
-<sup>2</sup> Unabhängig von der Busse sind in jedem Falle nicht bezahlte Beträge nachzuzahlen.
+### 1000 Franken bestraft.
+
+### 2 Unabhängig von der Busse sind in jedem Falle nicht bezahlte Beträge nachzuzahlen.
 
 ### 7. Schlussbestimmungen
 
-#### Art. 19 Aufhebung bisherigen Rechts <a id="art-19"></a>
+#### Art. 19 Aufhebung bisherigen Rechts Das Gesetz vom 5. Mai 1991 zur Förderung des Tourismus wird aufgehoben. <a id="art-19"></a>
 
-Das Gesetz vom 5. Mai 1991 zur Förderung des Tourismus wird aufgehoben.
+#### Art. 20 Inkrafttreten Dieses Gesetz tritt auf den 1. Januar 2008 in Kraft. <a id="art-20"></a>
 
-#### Art. 20 Inkrafttreten <a id="art-20"></a>
+## IX C/1/1
 
-Dieses Gesetz tritt auf den 1. Januar 2008 in Kraft.
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 382)
 
-Änderung des Gesetzes:
+### Art. 17 Abs. 3 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und <a id="art-17-2"></a>
 
-Art. 17 Abs. 3 (n), Abs. 3 bisher zu Abs. 4 in Kraft ab 1. Januar 2009
+Baugesetz)
+
+1.7. 2010–35
+
+Änderungen des Gesetzes:
+
+Art. 17 (Abs. 3 [n]), Abs. 3 bisher zu Abs. 4 in Kraft ab 1. Januar 2009
 
 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfah-
 

@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IX B/22/7"
 title: "Verordnung über Spiel- und Musikautomaten, Spielsalons und Diskotheken"
 link: "https://www.lexfind.ch/fe/de/tol/7401"
-version_date: "2006-05-07"
+version_date: "2011-01-01"
 type: "Verordnung"
 in_force_since: "2003-04-01"
 source_format: "pdf"
@@ -81,117 +81,131 @@ Kanton Glarus
 
 ## III. Geldspiel- und Unterhaltungsautomaten in Spielsalons und Diskotheken
 
-### Art. 8* Anzahl Automaten In Spielsalons sind höchstens 18 Spielautomaten zugelassen. Die Anzahl Geldspielautomaten darf nicht mehr als ein Drittel aller im Betrieb stehenden Automaten, höchstens jedoch drei, betragen. <a id="art-8"></a>
+### Art. 8* <a id="art-8"></a>
+
+Anzahl Automaten
+
+In Spielsalons sind höchstens 18 Spielautomaten zugelassen. Die Anzahl Geldspielautomaten darf nicht mehr als ein Drittel aller im Betrieb stehenden Automaten, höchstens jedoch drei, betragen.
 
 ### Art. 9 Meldepflicht <a id="art-9"></a>
 
-### 1 Anzahl, Art und Typenbezeichnung der vorgesehenen Automaten sind im Bewilligungsgesuch anzugeben.
+<sup>1</sup> Anzahl, Art und Typenbezeichnung der vorgesehenen Automaten sind im Bewilligungsgesuch anzugeben.
 
-### 2 Jegliche Änderungen sind dem Departement innerhalb von 14 Tagen schriftlich zu melden.
+<sup>2</sup> Jegliche Änderungen sind dem Departement innerhalb von 14 Tagen schriftlich zu melden.
 
-#### Art. 10 Abstand zwischen den Automaten Der seitliche Abstand zwischen den einzelnen Automaten muss mindestens <a id="art-10"></a>
+### Art. 10 Abstand zwischen den Automaten <a id="art-10"></a>
 
-### 1 m und der Abstand zwischen den einzelnen Automatenreihen mindestens
-
-### 2 m betragen.
+Der seitliche Abstand zwischen den einzelnen Automaten muss mindestens 1 m und der Abstand zwischen den einzelnen Automatenreihen mindestens 2 m betragen.
 
 ## IV. Besondere Bestimmungen für Spielsalons und Diskotheken
 
-### Art. 11 Betriebsführung Spielsalons und Diskotheken sind durch den Bewilligungsinhaber persönlich zu führen. <a id="art-11"></a>
+### Art. 11 Betriebsführung <a id="art-11"></a>
+
+Spielsalons und Diskotheken sind durch den Bewilligungsinhaber persönlich zu führen.
 
 ### Art. 12 Ruhe und Ordnung <a id="art-12"></a>
 
-### 1 Bewilligungsinhaber sind zur Aufrechterhaltung guter Ordnung und Sitte in ihren Lokalen verpflichtet und in dieser Hinsicht für ihre Angestellten und Hausgenossen verantwortlich.
+<sup>1</sup> Bewilligungsinhaber sind zur Aufrechterhaltung guter Ordnung und Sitte in ihren Lokalen verpflichtet und in dieser Hinsicht für ihre Angestellten und Hausgenossen verantwortlich.
 
-### 2 Es ist verboten, Lärm zu verursachen, durch den die Nachbarschaft belästigt oder in der Nachtruhe gestört wird.
+<sup>2</sup> Es ist verboten, Lärm zu verursachen, durch den die Nachbarschaft beläs - tigt oder in der Nachtruhe gestört wird.
 
-### 3 Besucher, die sich ungebührlich benehmen, sind wegzuweisen.
+<sup>3</sup> Besucher, die sich ungebührlich benehmen, sind wegzuweisen.
 
-### 4 Werden Ruhe und Ordnung in den betreffenden Lokalen oder in deren näheren Umgebung erheblich gestört, kann das Departement den Spielbetrieb einschränken oder untersagen. Es ordnet die sofortige Schliessung an und verfügt den Entzug der Bewilligung, wenn in schwerer Weise oder
+<sup>4</sup> Werden Ruhe und Ordnung in den betreffenden Lokalen oder in deren näheren Umgebung erheblich gestört, kann das Departement den Spiel - betrieb einschränken oder untersagen. Es ordnet die sofortige Schliessung an und verfügt den Entzug der Bewilligung, wenn in schwerer Weise oder
 
 ## IX B/22/7
 
-## wiederholt gegen die Vorschriften des Wirtschaftsgesetzes, des Arbeitsrechtes oder die Auflagen der Bewilligung verstossen wird.
+wiederholt gegen die Vorschriften des Wirtschaftsgesetzes, des Arbeitsrechtes oder die Auflagen der Bewilligung verstossen wird.
 
-### Art. 13* Öffnungszeiten <a id="art-13"></a>
+### Art. 13* <a id="art-13"></a>
 
-### 1 Spielsalons und Diskotheken dürfen von 15.00 bis 23.00 Uhr, am Freitag und Samstag bis 24.00 Uhr geöffnet sein, vorbehältlich allfällige Einschränkungen nach Artikel 12 Absatz 4. Für Ausnahmen und Verlängerungen gelten die Artikel 38 und 39 des Wirtschaftsgesetzes sinngemäss. Eine Viertelstunde nach der Schliessungszeit (Polizeistunde) müssen die Besucher das Lokal verlassen haben.
+Öffnungszeiten
 
-### 2 Besucher, die nach Ablauf der Karenzzeit in Spielsalons oder Diskotheken angetroffen werden, verfallen einer Busse, welche durch die Polizei erhoben wird. Die Höhe der Busse entspricht derjenigen, welche für die Übertretungen der Polizeistunde vom Landrat festgesetzt ist.[^2_besucher_die_nach_ablauf_der_karenzzei-1] Wer die Busse nicht
+<sup>1</sup> Spielsalons und Diskotheken dürfen von 15.00 bis 23.00 Uhr, am Freitag und Samstag bis 24.00 Uhr geöffnet sein, vorbehältlich allfällige Einschränkungen nach Artikel 12 Absatz 4. Für Ausnahmen und Verlängerungen gelten die Artikel 38 und 39 des Wirtschaftsgesetzes sinngemäss. Eine Viertelstunde nach der Schliessungszeit (Polizeistunde) müssen die Besucher das Lokal verlassen haben.
 
-[^2_besucher_die_nach_ablauf_der_karenzzei-1]: Nun Gastgewerbegesetz Art. 24
+<sup>2</sup> Besucher, die nach Ablauf der Karenzzeit in Spielsalons oder Diskotheken angetroffen werden, verfallen einer Busse, welche durch die Polizei erhoben wird. Die Höhe der Busse entspricht derjenigen, welche für die Übertretungen der Polizeistunde vom Landrat festgesetzt ist.[^art_13-1] Wer die Busse nicht sofort bezahlt, wird bei der Staats- und Jugendanwaltschaft verzeigt. Die Bezahlung der Busse berechtigt nicht zu weiterem Verweilen im Lokal.
 
-## sofort bezahlt, wird beim Einzelrichter für Strafsachen verzeigt. Die Bezahlung der Busse berechtigt nicht zu weiterem Verweilen im Lokal.
+<sup>3</sup> Bewilligungsinhaber, die ihre Verpflichtung zur rechtzeitigen Schliessung des Lokals, die Einhaltung der Schliessungszeit und die gut sichtbare Bekanntmachung des Verbots für Jugendliche unter 16 Jahren missachten, werden bei der Staats- und Jugendanwaltschaft verzeigt.
 
-### 3 Bewilligungsinhaber, die ihre Verpflichtung zur rechtzeitigen Schliessung des Lokals, die Einhaltung der Schliessungszeit und die gut sichtbare Bekanntmachung des Verbots für Jugendliche unter 16 Jahren missachten, werden beim Einzelrichter für Strafsachen verzeigt.
+<sup>4</sup> Am Palmsonntag, Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischen Bettag, 1. November (Allerheiligen/Totengedenktag) und an Weihnachten müssen Spielsalons und Diskotheken geschlossen bleiben.
 
-### 4 Am Palmsonntag, Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischen Bettag, 1. November (Allerheiligen/Totengedenktag) und an Weihnachten müssen Spielsalons und Diskotheken geschlossen bleiben.
+[^art_13-1]: Gastgewerbegesetz Art. 24
 
-#### Art. 14 Standorte Spielsalons und Diskotheken werden nicht bewilligt in der Nähe von Schulhäusern, Kirchen, Spitälern, Heimen, Kultusstätten und in reinen Wohnquartieren. <a id="art-14"></a>
+### Art. 14 Standorte <a id="art-14"></a>
 
-#### Art. 15 Bauliche Voraussetzungen <a id="art-15"></a>
+Spielsalons und Diskotheken werden nicht bewilligt in der Nähe von Schulhäusern, Kirchen, Spitälern, Heimen, Kultusstätten und in reinen Wohnquartieren.
 
-### 1 Die Räumlichkeiten für Spielsalons und Diskotheken haben in Bezug auf sanitäre Anlagen, Hygiene, Belüftung und in feuerpolizeilicher Hinsicht den Vorschriften des Wirtschaftsgesetzes zu entsprechen. Bei Spielsalons muss ausserdem natürlicher Lichteinfall vorhanden sein. Die kommunalen Bauvorschriften bleiben vorbehalten.
+### Art. 15 Bauliche Voraussetzungen <a id="art-15"></a>
 
-### 2 Bei Diskotheken ist der Schallisolation besondere Beachtung zu schenken. Mündet ein Disko-Lokal direkt ins Freie, muss eine wirksame Schallschleuse vorhanden sein.
+<sup>1</sup> Die Räumlichkeiten für Spielsalons und Diskotheken haben in Bezug auf sanitäre Anlagen, Hygiene, Belüftung und in feuerpolizeilicher Hinsicht den Vorschriften des Wirtschaftsgesetzes zu entsprechen. Bei Spielsalons muss ausserdem natürlicher Lichteinfall vorhanden sein. Die kommunalen Bauvorschriften bleiben vorbehalten.
 
-### 3 Laserstrahlen oder ähnliche Lichtquellen dürfen nicht verwendet werden.
+<sup>2</sup> Bei Diskotheken ist der Schallisolation besondere Beachtung zu schenken. Mündet ein Disko-Lokal direkt ins Freie, muss eine wirksame Schallschleuse vorhanden sein.
+
+<sup>3</sup> Laserstrahlen oder ähnliche Lichtquellen dürfen nicht verwendet werden.
 
 ## IX B/22/7
 
 ### Art. 16 Konsumationsverbot <a id="art-16"></a>
 
-### 1 Getränke- und Warenautomaten sowie der Verkauf und Genuss von Getränken und Speisen sind in Spielsalons verboten.
+<sup>1</sup> Getränke- und Warenautomaten sowie der Verkauf und Genuss von Getränken und Speisen sind in Spielsalons verboten.
 
-### 2 Für die Bewirtung von Gästen in Diskotheken gelten die Bestimmungen des Wirtschaftsgesetzes.
+<sup>2</sup> Für die Bewirtung von Gästen in Diskotheken gelten die Bestimmungen des Wirtschaftsgesetzes.
 
-#### Art. 17 Bewilligungspflicht <a id="art-17"></a>
+### Art. 17 Bewilligungspflicht <a id="art-17"></a>
 
-### 1 Errichtung und Betrieb eines Spielsalons oder einer Diskothek sind der Bewilligungspflicht unterstellt.
+<sup>1</sup> Errichtung und Betrieb eines Spielsalons oder einer Diskothek sind der Bewilligungspflicht unterstellt.
 
-### 2 Für die Behandlung von Bewilligungsgesuchen, Verweigerung, Entzug oder Erlöschen von Bewilligungen kommen sinngemäss die Bestimmungen des Wirtschaftsgesetzes, Abschnitte III und IV, zur Anwendung.
+<sup>2</sup> Für die Behandlung von Bewilligungsgesuchen, Verweigerung, Entzug oder Erlöschen von Bewilligungen kommen sinngemäss die Bestimmungen des Wirtschaftsgesetzes, Abschnitte III und IV, zur Anwendung.
 
 ## V. Jugendschutz
 
 ### Art. 18 Zutritt für Jugendliche <a id="art-18"></a>
 
-### 1 Jugendlichen, die im laufenden Kalenderjahr das 16. Altersjahr noch nicht erfüllen, ist der Zutritt zu Spielsalons und Diskotheken sowie die Benützung von Geldspiel- und Unterhaltungsautomaten in Gaststätten untersagt. Davon ausgenommen sind Musik-Boxen, Fussball- und Billardspiel in Gaststätten.
+<sup>1</sup> Jugendlichen, die im laufenden Kalenderjahr das 16. Altersjahr noch nicht erfüllen, ist der Zutritt zu Spielsalons und Diskotheken sowie die Benützung von Geldspiel- und Unterhaltungsautomaten in Gaststätten untersagt. Davon ausgenommen sind Musik-Boxen, Fussball- und Billardspiel in Gaststätten.
 
-### 2 Das Verbot muss in den betreffenden Lokalen gut sichtbar angeschlagen sein, bei Spielsalons und Diskotheken überdies beim Eingang.
+<sup>2</sup> Das Verbot muss in den betreffenden Lokalen gut sichtbar angeschlagen sein, bei Spielsalons und Diskotheken überdies beim Eingang.
 
-#### Art. 19 Kontrollen <a id="art-19"></a>
+### Art. 19 Kontrollen <a id="art-19"></a>
 
-### 1 Der Bewilligungsinhaber oder seine Mitarbeiter haben festzustellen, ob die Besucher (Spieler) das vorgeschriebene Mindestalter erreicht haben.
+<sup>1</sup> Der Bewilligungsinhaber oder seine Mitarbeiter haben festzustellen, ob die Besucher (Spieler) das vorgeschriebene Mindestalter erreicht haben.
 
-### 2 Personen, bei denen Zweifel über die Erfüllung des Zutrittsalters bestehen können, haben einen amtlichen Ausweis mit Foto und Geburtsdatum auf sich zu tragen und auf Verlangen vorzuweisen. Besucher, die sich nicht entsprechend ausweisen können, sind wegzuweisen.
+<sup>2</sup> Personen, bei denen Zweifel über die Erfüllung des Zutrittsalters bestehen können, haben einen amtlichen Ausweis mit Foto und Geburtsdatum auf sich zu tragen und auf Verlangen vorzuweisen. Besucher, die sich nicht entsprechend ausweisen können, sind wegzuweisen.
 
 ## VI. Gebühren
 
 ### Art. 20* <a id="art-20"></a>
 
-### 1 Die Gebühren für Geldspiel- und Unterhaltungsautomaten werden vom Departement festgesetzt.[^1_die_gebühren_für_geldspiel_und_unterha-1]
+<sup>1</sup> Die Gebühren für Geldspiel- und Unterhaltungsautomaten werden vom Departement  festgesetzt.[^art_20-1]
 
-[^1_die_gebühren_für_geldspiel_und_unterha-1]: GS IX B/22/8 7.5.2006–30/31
+[^art_20-1]: GS IX B/22/8 1.5.2011–35
 
 ## IX B/22/7
 
-### 2 Werden Geldspiel- und Unterhaltungsautomaten, Spielsalons oder Diskotheken nach dem 30. Juni in Betrieb genommen, so ist für das betreffende Jahr die Hälfte der Gebühr zu entrichten.
+<sup>2</sup> Werden Geldspiel- und Unterhaltungsautomaten, Spielsalons oder Diskotheken nach dem 30. Juni in Betrieb genommen, so ist für das betreffende Jahr die Hälfte der Gebühr zu entrichten.
 
-### 3 Die Gebühren sind jeweils für ein Jahr im Voraus zu bezahlen.
+<sup>3</sup> Die Gebühren sind jeweils für ein Jahr im Voraus zu bezahlen.
 
-### 4 Für die Erteilung von Betriebsbewilligungen für Spielsalons und Diskotheken ist eine einmalige Gebühr von 300 Franken zu entrichten.
+<sup>4</sup> Für die Erteilung von Betriebsbewilligungen für Spielsalons und Diskotheken ist eine einmalige Gebühr von 300 Franken zu entrichten.
 
-#### Art. 21 VII. Straf- und Schlussbestimmungen Übertretungen Übertretungen dieser Verordnung werden vom Richter mit Haft oder Busse bestraft. <a id="art-21"></a>
+### Art. 21 VII. Straf- und Schlussbestimmungen <a id="art-21"></a>
 
-#### Art. 22 Vollzug Das Departement wird mit dem Vollzug beauftragt. <a id="art-22"></a>
+Übertretungen
 
-#### Art. 23 Inkrafttreten Diese Verordnung tritt am 1. Januar 1982 in Kraft. <a id="art-23"></a>
+Übertretungen dieser Verordnung werden vom Richter mit Haft oder Busse bestraft.
+
+### Art. 22 Vollzug <a id="art-22"></a>
+
+Das Departement wird mit dem Vollzug beauftragt.
+
+### Art. 23 Inkrafttreten <a id="art-23"></a>
+
+Diese Verordnung tritt am 1. Januar 1982 in Kraft.
 
 Änderungen der Verordnung:
 
 RR 12. März 1984 (SBE 2. Bd. Heft 7 S. 312)
 
-Art. 3 Abs. 3 (n), 4 Abs. 1 und 2 (n), 8, 13 Abs. 2 und 3 (n), Abs. 4 (n)
+Art. 3 Abs. 3 (n), 4 Abs. 1 und 2 (n), 8, 13 Abs. (2 und 3 [n]), Abs. 4 (n)
 
 (bisher Abs. 3). Diese Änderungen treten auf den 1. Mai 1984 in
 
@@ -206,3 +220,5 @@ Art. 20 Abs. 4 in Kraft ab 1. April 2003
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 
 (GS II A/3/2): Art. 6, 9 Abs. 2, 12 Abs. 4, 20 Abs. 1, 22 in Kraft ab LG 2005
+
+Art. 13 Abs. 2 und 3 in Kraft ab 1. Januar 2011
