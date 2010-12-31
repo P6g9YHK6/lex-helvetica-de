@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [9.4222](9.4222%20Reglement%20zum%20Miet-%20und%20Pachtrecht%20im%20Obligationenrecht.md) | Reglement zum Miet- und Pachtrecht im Obligationenrecht |  | 2001-01-01 | 2007-01-01 |
+| [9.4222](9.4222%20Reglement%20zum%20Miet-%20und%20Pachtrecht%20im%20Obligationenrecht.md) | Reglement zum Miet- und Pachtrecht im Obligationenrecht |  | 2001-01-01 | 2011-01-01 |
