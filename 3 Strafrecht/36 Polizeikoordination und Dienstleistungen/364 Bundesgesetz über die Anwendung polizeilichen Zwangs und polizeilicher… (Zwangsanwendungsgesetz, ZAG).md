@@ -3,8 +3,8 @@ sr: "364"
 title: "Bundesgesetz vom 20. März 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG)"
 short: "ZAG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20090101/de"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20110101/de"
+version_date: "2011-01-01"
 type: "Bundesgesetz"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Zwangsanwendungsgesetz, ZAG)
 
-vom 20. März 2008 (Stand am 1. Januar 2009)
+vom 20. März 2008 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -38,11 +38,13 @@ Dieses Gesetz regelt die Grundsätze der Anwendung polizeilichen Zwangs und poli
 
 - a. für alle Bundesbehörden, die bei der Erfüllung ihrer Aufgaben polizeilichen Zwang oder polizeiliche Massnahmen anwenden müssen;
 - b. für alle kantonalen Behörden, die im Bereich der Ausländer- und der Asylgesetzgebung polizeilichen Zwang oder polizeiliche Massnahmen anwenden müssen;
-- c. für alle kantonalen Behörden, die im Zusammenwirken mit Polizeiorganen des Bundes Aufgaben der gerichtlichen Polizei des Bundes wahrnehmen;
+- c.[^art_2-1] für alle kantonalen Behörden, die im Zusammenwirken mit den Strafbehörden des Bundes polizeiliche Aufgaben im Bereich der Bundesgerichtsbarkeit wahrnehmen;
 - d. für alle kantonalen Behörden, die im Auftrag einer Bundesbehörde Personen mit Freiheitsbeschränkungen transportieren;
 - e. für Private, die von diesen Behörden für die Erfüllung ihrer Aufgaben beigezogen werden.
 
 <sup>2</sup> Für die Armee gilt das Gesetz nur, soweit sie im Inland Assistenzdienst für zivile Behörden des Bundes leistet.
+
+[^art_2-1]: Fassung gemäss Anhang Ziff. II 11 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125). 
 
 ### Art. 3 Verhältnis zum Verfahrensrecht des Bundes <a id="art-3"></a>
 
@@ -83,8 +85,9 @@ Personen, die zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen ei
 
 ### Art. 9 Grundsätze <a id="art-9"></a>
 
-<sup>1</sup> Polizeilicher Zwang und polizeiliche Massnahmen dürfen nur zur Aufrechterhaltung oder Herstellung eines rechtmässigen Zustandes  angewendet werden, insbesondere: a. zur Abwehr einer Gefahr;
+<sup>1</sup> Polizeilicher Zwang und polizeiliche Massnahmen dürfen nur zur Aufrechterhaltung oder Herstellung eines rechtmässigen Zustandes  angewendet werden, insbesondere:
 
+- a. zur Abwehr einer Gefahr;
 - b. zum Schutz von Behörden, Gebäuden und Einrichtungen des Bundes;
 - c. zur Durchführung des Transportes von Personen, die Freiheitsbeschränkungen unterstehen;
 - d. zur Verhinderung der Flucht von Personen, die Freiheitsbeschränkungen unterstehen;
@@ -298,54 +301,6 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 Die nachstehenden Bundesgesetze werden wir folgt geändert:
 
-### 1. Bundesgesetz vom 21. März 1997[^1_bundesgesetz_vom_21_märz_19976_über_ma-1] über Massnahmen zur Wahrung
+…[^änderung_bisherigen_rechts-1]
 
-[^1_bundesgesetz_vom_21_märz_19976_über_ma-1]: SR 120. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
-
-### der inneren Sicherheit
-
-Art. 22 Abs. 4
-
-…
-
-### 2. Bundesgesetz vom 16. Dezember 2005[^2_bundesgesetz_vom_16_dezember_20057_übe-1] über die Ausländerinnen und
-
-[^2_bundesgesetz_vom_16_dezember_20057_übe-1]: SR 142.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
-
-### Ausländer
-
-Art. 98a
-
-…
-
-### 3. Bundesgesetz vom 15. Juni 1934[^3_bundesgesetz_vom_15_juni_19348_über_di-1] über die Bundesstrafrechtspflege
-
-Art. 103 Abs. 3
-
-…
-
-[^3_bundesgesetz_vom_15_juni_19348_über_di-1]: SR 312.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
-
-### 4. Militärgesetz vom 3. Februar 1995[^4_militärgesetz_vom_3_februar_19959-1]
-
-Art. 92 Abs. 3<sup>bis</sup>
-
-…
-
-[^4_militärgesetz_vom_3_februar_19959-1]: SR 510.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
-
-### 5. Zollgesetz vom 18. März 2005[^5_zollgesetz_vom_18_märz_200510-1]
-
-Art. 100 Abs. 1<sup>bis</sup> und 2
-
-…
-
-[^5_zollgesetz_vom_18_märz_200510-1]: SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
-
-### 6. Luftfahrtgesetz vom 21. Dezember 1948[^6_luftfahrtgesetz_vom_21_dezember_194811-1]
-
-Art. 21 Abs. 1<sup>bis</sup>
-
-…
-
-[^6_luftfahrtgesetz_vom_21_dezember_194811-1]: SR 748.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^änderung_bisherigen_rechts-1]: Die Änderungen können unter AS 2008 5463 konsultiert werden. 
