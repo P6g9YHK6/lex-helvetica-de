@@ -3,8 +3,8 @@ sr: "531"
 title: "Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931/20110101/de"
+version_date: "2011-01-01"
 type: "Bundesgesetz"
 adopted: "1982-10-08"
 in_force_since: "1983-09-01"
@@ -13,9 +13,9 @@ source_format: "pdf-a"
 
 # Bundesgesetz über die wirtschaftliche Landesversorgung 
 
-## (Landesversorgungsgesetz [LVG])
+## (Landesversorgungsgesetz, LVG)
 
-vom 8. Oktober 1982 (Stand am 13. Juni 2006)
+vom 8. Oktober 1982 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -24,7 +24,7 @@ gestützt auf die Artikel 31<sup>bis</sup> Absatz 3 Buchstabe e und 32 der Bunde
 beschliesst:
 
 [^landesversorgungsgesetz_lvg-1]: [BS 1 3; AS 1980 380, 1996 2502]. Den genannten Bestimmungen entsprechen heute die Art. 45, 46 Abs. 1, 102 und 147 der BV vom 18. April 1999 (SR 101). 
-[^landesversorgungsgesetz_lvg-2]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^landesversorgungsgesetz_lvg-2]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 [^landesversorgungsgesetz_lvg-3]: BBl 1981 III 405 
 
 ## 1. Titel: Einleitung
@@ -53,7 +53,7 @@ Dieses Gesetz regelt die vorsorglichen Massnahmen der wirtschaftlichen Landesver
 
 <sup>2</sup> Die Bereitschaft des Bundes ist nach Art, Schwere und Umfang der Bedrohung so zu erstellen, dass die Massnahmen der wirtschaftlichen Landesverteidigung wenn nötig unverzüglich in Kraft gesetzt werden können.
 
-[^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ### 2. Kapitel: Ständige Bereitschaft
 
@@ -115,13 +115,13 @@ Betriebe, die an der Versorgung mit lebenswichtigen Gütern mitwirken, können u
 
 <sup>7</sup> Im Pflichtlagervertrag kann vereinbart werden, dass ein Teil der Lagerpflicht von Dritten übernommen wird. In diesem Fall schliesst der Bund mit einem Dritten einen separaten Pflichtlagervertrag über die entsprechenden Lagermengen ab.[^art_8-7]
 
-[^art_8-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_8-2]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_8-3]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_8-4]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_8-5]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_8-6]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_8-7]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_8-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_8-2]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_8-3]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_8-4]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_8-5]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_8-6]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_8-7]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ##### Art. 9 Verfügbarer Pflichtlageranteil <a id="art-9"></a>
 
@@ -135,7 +135,7 @@ Im Rahmen von Bewirtschaftungs- und Verwendungsvorschriften nach den Artikeln 23
 
 <sup>3</sup> Wenn die öffentlichen Interessen es erfordern, dürfen die Statuten von den Vorschriften des Privatrechts über Erwerb und Verlust der Mitgliedschaft sowie über die Beschaffung und Verwendung der Mittel abweichen.
 
-[^art_10-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_10-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ##### Art. 10a[^art_10a-1] <a id="art-10a"></a>
 
@@ -145,7 +145,7 @@ Einhaltung internationaler Verpflichtungen
 
 <sup>2</sup> Wird die maximal zulässige Höhe der Garantiefondsbeiträge aufgrund internationaler Abkommen reduziert, so erfolgt der Abbau dieser Beiträge im selben Verhältnis wie die Zölle. In begründeten Fällen kann von dieser Regel abgewichen werden.
 
-[^art_10a-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995 (AS 1995 1794 1795; BBl 1994 IV 950). 
+[^art_10a-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995 (AS 1995 1794; BBl 1994 IV 950). 
 
 ##### Art. 11 Finanzierung. Deckung unversicherbarer Risiken <a id="art-11"></a>
 
@@ -159,7 +159,7 @@ Einhaltung internationaler Verpflichtungen
 
 Können Lagerkosten und Preisverluste auf Pflichtlagern von Grundnahrungsmitteln, die sowohl eingeführt als auch im Inland hergestellt oder verarbeitet werden, aus Mitteln des Garantiefonds oder ähnlichen Einrichtungen nicht mehr aufgebracht werden, so kann der Bund die ungedeckten Kosten ganz oder teilweise übernehmen. Der Bundesrat bestimmt, für welche Pflichtlager entsprechende Beiträge ausgerichtet werden.
 
-[^art_11a-1]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_11a-1]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ##### Art. 12 Sicherheiten des Bundes <a id="art-12"></a>
 
@@ -286,7 +286,7 @@ Verwendung von Pflichtlagern
 
 Die im Rahmen der Massnahmen der wirtschaftlichen Landesverteidigung angelegten Pflichtlager (Art. 6–17) können auch bei Massnahmen gegen schwere Mangellagen infolge von Marktstörungen (Art. 28 Abs. 1 Bst. a) verwendet werden.
 
-[^art_27-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_27-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ### Art. 28 Weitere Massnahmen <a id="art-28"></a>
 
@@ -306,8 +306,8 @@ Die im Rahmen der Massnahmen der wirtschaftlichen Landesverteidigung angelegten 
 
 <sup>4</sup> Der Bundesrat kann zur Behebung von Mangellagen vorsorglich bereits im Rahmen der ständigen Bereitschaft die Kompetenz zur Freigabe von Pflichtlagern dem EVD übertragen.[^art_28-2]
 
-[^art_28-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_28-2]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_28-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_28-2]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ### Art. 29 Massnahmen des Bundes <a id="art-29"></a>
 
@@ -351,7 +351,7 @@ Die zuständigen Organe des Bundes können vorsorgliche Beschlagnahmen anordnen,
 - k. Beschaffung von Gütern;
 - l. Dienstleistungen.
 
-[^art_33-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_33-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ### Art. 34 Konventionalstrafen <a id="art-34"></a>
 
@@ -361,7 +361,7 @@ Die zuständigen Organe des Bundes können vorsorgliche Beschlagnahmen anordnen,
 
 <sup>3</sup> Die Verhängung einer Konventionalstrafe entbindet nicht von der Vertragserfüllung.
 
-[^art_34-1]: Fassung des Satzes gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_34-1]: Fassung des Satzes gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
 ### Art. 35 Verfügung von Verwaltungsmassnahmen <a id="art-35"></a>
 
@@ -389,7 +389,7 @@ Einsprache
 
 Für Verfügungen, die das Bundesamt für wirtschaftliche Landesversorgung (Bundesamt) bei zunehmender Bedrohung oder schweren Mangellagen (Art. 23–28) trifft, kann der Bundesrat ein Einspracheverfahren vorsehen.
 
-[^art_37a-1]: Eingefügt durch Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_37a-1]: Eingefügt durch Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
 ## 5. Titel: Rechtsschutz
 
@@ -403,7 +403,7 @@ Beschwerde
 
 <sup>3</sup> Im Übrigen richtet sich das Beschwerdeverfahren nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-[^art_38-1]: Fassung gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_38-1]: Fassung gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
 ### Art. 39[^art_39-1] <a id="art-39"></a>
 
@@ -416,11 +416,11 @@ Das Bundesverwaltungsgericht entscheidet auf Klage Streitigkeiten zwischen:[^art
 - c. Bund und Pflichtlagerorganisationen.
 
 [^art_39-1]: Fassung gemäss Anhang Ziff. 24 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465). 
-[^art_39-2]: Fassung gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_39-2]: Fassung gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
 ### Art. 40[^art_40-1] <a id="art-40"></a>
 
-[^art_40-1]: Aufgehoben durch Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
+[^art_40-1]: Aufgehoben durch Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
 ### Art. 41 Zivilgerichte <a id="art-41"></a>
 
@@ -428,7 +428,7 @@ Die Zivilgerichte beurteilen Streitigkeiten über das Aussonderungsrecht, das Pf
 
 ## 6. Titel: Strafbestimmungen[^6_titel_strafbestimmungen31-1]
 
-[^6_titel_strafbestimmungen31-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
+[^6_titel_strafbestimmungen31-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen. 
 
 ### Art. 42 Verletzung der Vorratshaltungspflicht <a id="art-42"></a>
 
@@ -442,7 +442,7 @@ Die Zivilgerichte beurteilen Streitigkeiten über das Aussonderungsrecht, das Pf
 
 <sup>5</sup> Die Verfolgung der Übertretungen nach den Absätzen 3 und 4 und die ausgefällten Strafen verjähren in fünf Jahren, bei Ruhen oder Unterbrechung jedoch spätestens, wenn diese Frist um die Hälfte überschritten wird.
 
-[^art_42-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_42-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ### Art. 43 Verletzung der Auskunftspflicht <a id="art-43"></a>
 
@@ -478,7 +478,7 @@ Hehlerei
 
 <sup>2</sup> Der Hehler wird nach der Strafandrohung der Vortat bestraft, wenn sie milder ist.
 
-[^art_45a-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 1018 1019; BBl 1991 II 969). 
+[^art_45a-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 1018; BBl 1991 II 969). 
 
 ### Art. 45b[^art_45b-1] <a id="art-45b"></a>
 
@@ -494,7 +494,7 @@ wird nach der Strafandrohung bestraft, die auf den Täter anwendbar ist.
 
 <sup>3.</sup> Steht ein Täter in nahen Beziehungen zum Begünstigten, so kann der Richter die Strafe nach freiem Ermessen mildern oder von einer Bestrafung Umgang nehmen.
 
-[^art_45b-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 1018 1019; BBl 1991 II 969). 
+[^art_45b-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 1018; BBl 1991 II 969). 
 
 ### Art. 46 Gerüchtemacherei <a id="art-46"></a>
 
@@ -534,8 +534,8 @@ die sich auf die Artikel 23–25 oder auf eine aufgrund dieser Bestimmungen erla
 
 <sup>4</sup> Die Verfolgung der Übertretungen nach Absatz 3 und die ausgefällten Strafen verjähren in fünf Jahren, bei Ruhen oder Unterbrechung jedoch spätestens, wenn diese Frist um die Hälfte überschritten wird.
 
-[^art_48-1]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 1018 1019; BBl 1991 II 969). 
-[^art_48-2]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 1018 1019; BBl 1991 II 969). 
+[^art_48-1]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 1018; BBl 1991 II 969). 
+[^art_48-2]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 1018; BBl 1991 II 969). 
 
 ### Art. 49 Anwendbarkeit des Strafgesetzbuches und des Verwaltungsstrafrechts <a id="art-49"></a>
 
@@ -572,7 +572,7 @@ Widerhandlungen gegen die Vorschriften dieses Gesetzes über die Einfuhrbewillig
 
 <sup>4</sup> Der Bundesrat hat der Bundesversammlung Bericht zu erstatten, falls Massnahmen nach den Artikeln 23–25 und 28–29 getroffen worden sind. Die Bundesversammlung kann verlangen, dass die Massnahmen aufgehoben, geändert oder ergänzt werden.
 
-[^art_52-1]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_52-1]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ### Art. 52a[^art_52a-1] <a id="art-52a"></a>
 
@@ -580,7 +580,7 @@ Beteiligung an internationalen Massnahmen zur Versorgungssicherung
 
 Der Bundesrat kann Massnahmen nach Artikel 23, 24 und 26–28 auch ergreifen, um internationalen Verpflichtungen zur Sicherstellung der Versorgung mit lebenswichtigen Gütern und Dienstleistungen nachzukommen.
 
-[^art_52a-1]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_52a-1]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ### Art. 53 Organe des Bundes <a id="art-53"></a>
 
@@ -601,11 +601,11 @@ Der Bundesrat kann Massnahmen nach Artikel 23, 24 und 26–28 auch ergreifen, um
 
 <sup>6</sup> Der Bundesrat regelt die Einzelheiten.
 
-[^art_53-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_53-2]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_53-3]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_53-4]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
-[^art_53-5]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_53-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_53-2]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_53-3]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_53-4]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_53-5]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ### Art. 54 Kantone <a id="art-54"></a>
 
@@ -627,12 +627,13 @@ Der Bundesrat kann die für die Sicherstellung der Landesversorgung erforderlich
 
 <sup>1</sup> Jedermann muss den zuständigen Behörden und den herangezogenen Organisationen der Wirtschaft alle für den Vollzug des Gesetzes erforderlichen Auskünfte erteilen, die notwendigen Unterlagen, insbesondere Bücher, Briefe und Rechnungen, zur Verfügung stellen und den Zugang zu den Räumlichkeiten gestatten.
 
-<sup>2</sup> Artikel 79 des Bundesgesetzes vom 15. Juni 1934[^art_57-1] über die Bundesstrafrechtspflege gilt sinngemäss.
+<sup>2</sup> Artikel 169 der Strafprozessordnung vom 5. Oktober 2007[^art_57-1] gilt sinngemäss.[^art_57-2]
 
-<sup>3</sup> Ungeachtet der Geheimhaltungspflicht stellt die Eidgenössische Zollverwaltung dem Bundesamt und den herangezogenen Organisationen der Wirtschaft Belege und Daten zur Verfügung, soweit dies für den Vollzug des Gesetzes unerlässlich ist.[^art_57-2]
+<sup>3</sup> Ungeachtet der Geheimhaltungspflicht stellt die Eidgenössische Zollverwaltung dem Bundesamt und den herangezogenen Organisationen der Wirtschaft Belege und Daten zur Verfügung, soweit dies für den Vollzug des Gesetzes unerlässlich ist.[^art_57-3]
 
 [^art_57-1]: SR 312.0 
-[^art_57-2]: Fassung gemäss Anhang 2 des Mineralölsteuergesetzes vom 21. Juni 1996, in Kraft seit 1. Jan. 1997 (SR 641.61). 
+[^art_57-2]: Fassung gemäss Anhang 1 Ziff. II 18 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085). 
+[^art_57-3]: Fassung gemäss Anhang 2 des Mineralölsteuergesetzes vom 21. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3371; BBl 1995 III 137). 
 
 ### Art. 58[^art_58-1] <a id="art-58"></a>
 
@@ -640,26 +641,11 @@ Geheimhaltungspflicht
 
 Wer beim Vollzug des Gesetzes in einem Bereich oder einer Organisation der Wirtschaft mitwirkt, ist zur Amtsverschwiegenheit verpflichtet.
 
-[^art_58-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261). 
+[^art_58-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 
 ## 8. Titel: Schlussbestimmungen
 
 ### Art. 59 Änderung bisherigen Rechts <a id="art-59"></a>
-
-1\. Das Zollgesetz vom 1. Oktober 1925[^art_59-1] wird wie folgt geändert:
-
-Art. 42 Abs. 3
-
-…
-
-<sup>2.</sup> Das Verwaltungsorganisationsgesetz vom 19. September 1978[^art_59-2] wird wie folgt geändert:
-
-Art. 58 Abs. 1 Bst. C
-
-…
-
-[^art_59-1]: SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
-[^art_59-2]: [AS 1979 114, 1983 170, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362 Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63] 
 
 ### Art. 60 Aufhebung bisherigen Rechts <a id="art-60"></a>
 
@@ -669,7 +655,7 @@ Art. 58 Abs. 1 Bst. C
 
 [^art_60-1]: [AS 1956 85. AS 1983 949 Art. 1, 1986 811 Art. 1 Abs. 2] 
 [^art_60-2]: Siehe SR 531.02 
-[^art_60-3]: AS 1981 1801 
+[^art_60-3]: [AS 1981 1801] 
 
 ### Art. 61 Schutz von Vermögenswerten <a id="art-61"></a>
 
@@ -684,10 +670,12 @@ Bis zum Inkrafttreten einer besonderen Gesetzgebung über den Schutz von Vermög
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten; er kann es zeitlich staffeln.
 
+<sup>55</sup> Die Änderungen können unter AS 1983 931 konsultiert werden. 
+
 Datum des Inkrafttretens: 1. September 198361
 
 Art. 22 Abs. 2: 1. Juni 198662
 
-<sup>61</sup> Art. 2 der V vom 6. Juli 1983 (SR 531.02). 
+<sup>61</sup> Art. 2 der V vom 6. Juli 1983 (AS 1983 949). 
 
-<sup>62</sup> Art. 1 Abs. 1 der V vom 7. Mai 1986 (SR 531.03). 
+<sup>62</sup> Art. 1 Abs. 1 der V vom 7. Mai 1986 (AS 1986 811). 

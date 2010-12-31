@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -22,5 +22,6 @@
 | [742.143.6](742.143.6%20Verordnung%20%C3%BCber%20die%20Kontrolle%20der%20Kessel%20von%20Dampflokomotiven%20konzessionierter%20Bahnunternehmen.md) | Verordnung vom 7. August 1974 über die Kontrolle der Kessel von Dampflokomotiven konzessionierter Bahnunternehmen |  | 1974-09-15 | 1974-09-15 ([AS 1974 1381](https://fedlex.data.admin.ch/eli/oc/1974/1381_1381_1381)) |
 | [742.144](742.144%20Bundesgesetz%20%C3%BCber%20die%20L%C3%A4rmsanierung%20der%20Eisenbahnen%20%28BGLE%29.md) | Bundesgesetz vom 24. März 2000 über die Lärmsanierung der Eisenbahnen (BGLE) | BGLE | 2000-10-01 | 2000-10-01 ([AS 2000 2206](https://fedlex.data.admin.ch/eli/oc/2000/342)) |
 | [742.144.1](742.144.1%20Verordnung%20%C3%BCber%20die%20L%C3%A4rmsanierung%20der%20Eisenbahnen%20%28VLE%29.md) | Verordnung vom 14. November 2001 über die Lärmsanierung der Eisenbahnen (VLE) | VLE | 2001-12-15 | 2005-03-01 ([AS 2005 1053](https://fedlex.data.admin.ch/eli/oc/2005/134)) |
+| [742.147.1](742.147.1%20Bundesgesetz%20betreffend%20Handhabung%20der%20Bahnpolizei.md) | Bundesgesetz vom 18. Februar 1878 betreffend Handhabung der Bahnpolizei |  | 1878-06-15 | 2011-01-01 ([AS 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
 | [742.147.2](742.147.2%20Verordnung%20%C3%BCber%20die%20Video%C3%BCberwachung%20im%20%C3%B6ffentlichen%20Verkehr%20%28Video%C3%BCberwachungsverordnung%20%C3%96V%2C%20V%C3%BCV-%C3%96V%29.md) | Verordnung vom 4. November 2009 über die Videoüberwachung im öffentlichen Verkehr (Videoüberwachungsverordnung ÖV, VüV-ÖV) | VüV-ÖV | 2010-01-01 | 2010-01-01 ([AS 2009 6017](https://fedlex.data.admin.ch/eli/oc/2009/736)) |
 | [742.149.1](742.149.1%20Vereinbarung%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20einerseits%20und%20dem%20Kanton%20Genf%E2%80%A6.md) | Vereinbarung vom 26. April 2002 zwischen der Schweizerischen Eidgenossenschaft einerseits und dem Kanton Genf und den Schweizerischen Bundesbahnen andererseits zur Auslegung und Durchführung des Vertrags vom 7. Mai 1912 betreffend den Bau und den Betrieb einer Verbindungsbahn zwischen den Bahnhöfen Cornavin und Eaux-Vives und die Abtretung der Eisenbahn von Eaux-Vives nach der Landesgrenze bei Annemasse an die Schweizerischen Bundesbahnen |  | 2002-08-14 | 2002-08-14 ([AS 2012 7](https://fedlex.data.admin.ch/eli/oc/2012/3)) |
