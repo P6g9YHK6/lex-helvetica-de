@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -33,4 +33,5 @@
 | [0.732.933.62](0.732.933.62%20Abkommen%20%C3%BCber%20die%20Zusammenarbeit%20mit%20der%20Regierung%20der%20Vereinigten%20Staaten%E2%80%A6%20%28mit%20Prot.%20und%20Anh%C3%A4ngen%29.md) | Abkommen über die Zusammenarbeit vom 31. Oktober 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Vereinigten Staaten von Amerika zur friedlichen Nutzung der Kernenergie (mit Prot. und Anhängen) |  | 1998-06-23 | 1998-06-23 ([AS 2003 3203](https://fedlex.data.admin.ch/eli/oc/2003/434)) |
 | [0.732.934.9](0.732.934.9%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%E2%80%A6%20%28mit%20Beilagen%20und%20Briefwechsel%29.md) | Abkommen vom 5. Dezember 1988 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Zusammenarbeit bei der friedlichen Verwendung der Kernenergie (mit Beilagen und Briefwechsel) |  | 1990-12-01 | 1990-12-01 ([AS 1990 1814](https://fedlex.data.admin.ch/eli/oc/1990/1814_1814_1814)) |
 | [0.732.934.93](0.732.934.93%20Briefwechsel%20mit%20Frankreich%20%C3%BCber%20die%20Schaffung%20einer%20%C2%ABGemischten%20schweizerisch-franz%C3%B6sischen%E2%80%A6%20%281989%29.md) | Briefwechsel vom 30. November 1989 zwischen der Schweiz und Frankreich über die Schaffung einer «Gemischten schweizerisch-französischen Kommission für nukleare Sicherheit» |  | 1989-11-30 | 1989-11-30 ([AS 1990 246](https://fedlex.data.admin.ch/eli/oc/1990/246_246_246)) |
+| [0.732.971.4](0.732.971.4%20Abkommen%20mit%20der%20schwedischen%20Regierung%20%C3%BCber%20die%20Zusammenarbeit%20bei%20der%20friedlichen%20Nutzung%E2%80%A6%20%282010%29.md) | Abkommen vom 6. Dezember 2010 zwischen dem Schweizerischen Bundesrat und der schwedischen Regierung über die Zusammenarbeit bei der friedlichen Nutzung der Kernenergie |  | 2011-01-01 | 2011-01-01 ([AS 2011 85](https://fedlex.data.admin.ch/eli/oc/2011/15)) |
 | [0.732.977.2](0.732.977.2%20Abkommen%20mit%20der%20Regierung%20der%20Union%20der%20Sozialistischen%20Sowjetrepubliken%E2%80%A6%20%281990%29.md) | Abkommen vom 6. April 1990 zwischen dem Schweizerischen Bundesrat und der Regierung der Union der Sozialistischen Sowjetrepubliken über die Zusammenarbeit bei der friedlichen Verwendung der Kernenergie |  | 1990-04-18 | 1990-04-18 ([AS 1990 1761](https://fedlex.data.admin.ch/eli/oc/1990/1761_1761_1761)) |
