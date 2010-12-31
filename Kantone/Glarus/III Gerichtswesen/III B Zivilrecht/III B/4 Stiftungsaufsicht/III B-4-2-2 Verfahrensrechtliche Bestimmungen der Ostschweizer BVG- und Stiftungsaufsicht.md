@@ -3,159 +3,150 @@ canton: "GL"
 nr: "III B/4/2/2"
 title: "Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.4.2.2"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2010-11-26"
 in_force_since: "2008-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht
 
-# III B/4/2/2
-
-1995
-
-## Verfahrensrechtliche Bestimmungen betreffend die Aufsicht über Vorsorgeeinrichtungen und Stiftungen 
-
-(Vom 19. April 2007)
+Vom 26.11.2010 (Stand 01.01.2011)
 
 Die Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht,
 
-in Ausführung der Artikel 97 Absatz 2 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG), Artikel 80 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) und Artikel 11 Buchstabe h der Interkantonalen Vereinbarung vom 26. September 2005 über die Ostschweizer BVG- und Stiftungsaufsicht[^verfahrensrechtliche_bestimmungen_betref-1],
+in Ausführung von Artikel 97 Absatz 2 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge und Artikel 80 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 sowie in Anwendung von Artikel 11 Buchstabe h der Interkantonalen Vereinbarung vom 26. September 2005 über die Ostschweizer BVG- und Stiftungsaufsicht[^preamble-1],
 
-beschliesst:
+erlässt folgende Bestimmungen:
 
-[^verfahrensrechtliche_bestimmungen_betref-1]: GS III B/4/2 1.7. 2008–33
+[^preamble-1]: GS [III B/4/2](https://gesetze.gl.ch/data/III-B.4.2/de)
 
-## I. Allgemeine Bestimmungen
+## 1. Allgemeine Bestimmungen
 
-### Art. 1 <a id="art-1"></a>
+### Art. 1 Geltungsbereich <a id="art-1"></a>
 
-Geltungsbereich
+<sup>1</sup> Dieser Erlass gilt für:
 
-<sup>1</sup> Diese Bestimmungen gelten für: a. Vorsorgeeinrichtungen mit Sitz in den Kantonen Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden und Thurgau; b. Stiftungen im Sinne der Artikel 80–89 ZGB (klassische Stiftungen) mit Sitz in den Kantonen St. Gallen und Thurgau.
+- a. Vorsorgeeinrichtungen mit Sitz in den Kantonen Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden und Thurgau;
+- b. Stiftungen im Sinn der Artikel 80–89 ZGB (klassische Stiftungen) mit Sitz in den Kantonen St. Gallen und Thurgau.
 
-<sup>2</sup> Sie sind nicht anwendbar auf Vorsorgeeinrichtungen und klassische Stiftungen, die der Aufsicht des Bundes unterstehen, sowie auf kirchliche Stiftungen und Familienstiftungen.
+<sup>2</sup> Er ist nicht anwendbar auf Vorsorgeeinrichtungen und klassische Stiftungen, die der Aufsicht des Bundes oder einer Gemeinde des Kantons Thurgau unterstehen, sowie auf kirchliche Stiftungen und Familienstiftungen.
 
-### Art. 2 <a id="art-2"></a>
-
-Zuständigkeit
+### Art. 2 Zuständigkeit <a id="art-2"></a>
 
 <sup>1</sup> Die Ostschweizer BVG- und Stiftungsaufsicht ist Aufsichtsbehörde.
 
-<sup>2</sup> Für die ihrer Aufsicht unterstellten klassischen Stiftungen ist sie zudem Änderungs- und Umwandlungsbehörde gemäss der Artikel 80 ff. ZGB. Das gilt auch für die einer Gemeinde- bzw. Bezirksaufsicht unterstehenden klassischen Stiftung.
+<sup>2</sup> Für die ihrer Aufsicht unterstellten klassischen Stiftungen ist sie zudem Änderungs- und Umwandlungsbehörde. Das gilt auch für die einer Gemeindeaufsicht unterstehenden klassischen Stiftung.
 
-## II. Aufgaben der Vorsorgeeinrichtung und der klassischen Stiftung
+## 2. Aufgaben der Vorsorgeeinrichtung und der klassischen Stiftung
 
-### Art. 3 <a id="art-3"></a>
+### 2.1. Einreichung von Unterlagen
 
-Grundsatz
+#### Art. 3 Reglemente <a id="art-3"></a>
 
-Die Vorsorgeeinrichtung oder klassische Stiftung erfüllt die ihr durch Gesetzgebung, Stiftungsurkunde und weitere Bestimmungen zugewiesenen Aufgaben.
+<sup>1</sup> Die Vorsorgeeinrichtung oder die klassische Stiftung reicht der Aufsichtsbehörde unaufgefordert neue oder geänderte Reglemente ein.
 
-## III B/4/2/2
+#### Art. 4 Berichte von Vorsorgeeinrichtungen <a id="art-4"></a>
 
-### Art. 4 <a id="art-4"></a>
+<sup>1</sup> Die Vorsorgeeinrichtung reicht der Aufsichtsbehörde die jährlichen Berichte unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres ein.
 
-Reglemente
+<sup>2</sup> Sie stellt zu:
 
-Die Vorsorgeeinrichtung oder klassische Stiftung reicht der Aufsichtsbehörde unaufgefordert neue oder geänderte Reglemente ein.
+- a. die genehmigte und rechtsgültig unterzeichnete Jahresrechnung;
+- b. den Bericht über die Geschäftstätigkeit;
+- c. den Bericht der Revisionsstelle;
+- d. den Bericht des Experten für berufliche Vorsorge über die periodische Überprüfung.
 
-### Art. 5 <a id="art-5"></a>
+#### Art. 5 Berichte von klassischen Stiftungen <a id="art-5"></a>
 
-Jährliche Berichterstattung Vorsorgeeinrichtungen
+<sup>1</sup> Die klassische Stiftung reicht der Aufsichtsbehörde die jährlichen Berichte unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres ein.
 
-Die Vorsorgeeinrichtung unterbreitet der Aufsichtsbehörde unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres: a. die genehmigte und rechtsgültig unterzeichnete Jahresrechnung sowie das dazugehörige Wertschriftenverzeichnis; b. den Bericht über die Geschäftstätigkeit; c. den Bericht der Kontrollstelle; d. den Bericht des Experten für berufliche Vorsorge über die periodische Überprüfung; e. den Bericht über die Einhaltung der Bestimmungen über die Sicherheit und Risikoverteilung, wenn von den Erweiterungen der Anlagemöglichkeiten Gebrauch gemacht wird; f. den Bericht über die Erfüllung der Informationspflicht gegenüber den Destinatären.
+<sup>2</sup> Sie stellt zu:
 
-### Art. 6 <a id="art-6"></a>
+- a. die genehmigte und rechtsgültig unterzeichnete Jahresrechnung;
+- b. den Bericht über die Geschäftstätigkeit;
+- c. den Bericht der Revisionsstelle, wenn nicht eine Befreiung nach Artikel 83b Absatz 2 ZGB vorliegt.
 
-Jährliche Berichterstattung klassische Stiftungen
+#### Art. 6 Weitere Unterlagen <a id="art-6"></a>
 
-Die klassische Stiftung unterbreitet der Aufsichtsbehörde unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres: a. die genehmigte und rechtsgültig unterzeichnete Jahresrechnung sowie das dazugehörige Wertschriftenverzeichnis; b. den Bericht über die Geschäftstätigkeit; c. den Bericht der Kontrollstelle.
+<sup>1</sup> Die Vorsorgeeinrichtung oder die klassische Stiftung reicht auf Verlangen weitere Unterlagen ein.
 
-### Art. 7 <a id="art-7"></a>
+### 2.2. Informationspflichten
 
-Weitere Unterlagen
+#### Art. 7 Informationspflicht gegenüber den Versicherten <a id="art-7"></a>
 
-Die Vorsorgeeinrichtung oder klassische Stiftung reicht auf Verlangen weitere Unterlagen ein.
+<sup>1</sup> Die Vorsorgeeinrichtung:
 
-### Art. 8 <a id="art-8"></a>
+- a. stellt den Destinatären die das Vorsorgeverhältnis regelnden Erlasse in geeigneter Form zur Verfügung und informiert sie in gleicher Weise über deren Änderung und Aufhebung;
+- b. erteilt den Destinatären jährlich die sie betreffenden Auskünfte über Beiträge und Ansprüche auf Vorsorge- und Freizügigkeitsleistungen;
+- c. informiert die Destinatäre jährlich in geeigneter Form über den Geschäftsgang;
+- d. gewährt Destinatären auf Anfrage Einblick in die Jahresrechnung und in den Bericht der Revisionsstelle.
 
-Informationspflicht gegenüber den Destinatären
+#### Art. 8 Informationspflichten gegenüber der Aufsichtsbehörde <a id="art-8"></a>
 
-Die Vorsorgeeinrichtung: a. stellt den Destinatären die das Vorsorgeverhältnis regelnden Erlasse zu und informiert sie über deren Änderung und Aufhebung; b. erteilt den Destinatären jährlich die sie betreffenden Auskünfte über Beiträge und Ansprüche auf Vorsorge- und Freizügigkeitsleistungen;
+<sup>1</sup> Die Vorsorgeeinrichtung oder die klassische Stiftung benachrichtigt die Aufsichtsbehörde unverzüglich über Vorgänge, die auf ihr Vermögen oder auf ihre weitere Tätigkeit wesentlichen Einfluss haben.
 
-## III B/4/2/2
+## 3. Aufgaben der Aufsichtsbehörde
 
-c. informiert die Destinatäre jährlich in geeigneter Form über den Geschäftsgang im Sinne der Artikel 65a und 86b Absatz 2 BVG; d. gewährt ihnen auf Anfrage Einblick in die Jahresrechnung und in den Bericht der Kontrollstelle.
+### Art. 9 Grundsatz <a id="art-9"></a>
 
-### Art. 9 <a id="art-9"></a>
+<sup>1</sup> Die Aufsichtsbehörde:
 
-Informationspflicht gegenüber der Aufsichtsbehörde
+- a. erfüllt die ihr von der Gesetzgebung übertragenen Aufgaben;
+- b. führt das Register über die berufliche Vorsorge;
+- c. trifft die zur Erfüllung ihrer Aufgaben erforderlichen Anordnungen.
 
-<sup>1</sup> Die Vorsorgeeinrichtung oder klassische Stiftung benachrichtigt die Aufsichtsbehörde unverzüglich über Vorgänge, die rasches Einschreiten erfordern und auf ihr Vermögen oder auf ihre weitere Tätigkeit wesentlichen Einfluss haben.
-
-<sup>2</sup> Sie meldet insbesondere die Gefährdung von massgeblichen Vermögensteilen, Umstrukturierungen von Arbeitgeberfirmen sowie Personalentlassungen.
-
-### Art. 10 <a id="art-10"></a>
-
-Beiträge
-
-Die Vorsorgeeinrichtung sorgt dafür, dass der Arbeitgeber die Beiträge vorschüssig oder mit angemessenen monatlichen Teilzahlungen entrichtet, wenn die Reglemente nichts anderes vorsehen.
-
-## III. Aufgaben der Aufsichtsbehörde
-
-### Art. 11 <a id="art-11"></a>
-
-Grundsatz
-
-Die Aufsichtsbehörde: a. erfüllt die ihr von der Gesetzgebung übertragenen Aufgaben; b. führt das Register über die berufliche Vorsorge; c. trifft die zur Erfüllung ihrer Aufgaben erforderlichen Anordnungen.
-
-### Art. 12 <a id="art-12"></a>
-
-Einsichtnahme
+### Art. 10 Einsichtnahme <a id="art-10"></a>
 
 <sup>1</sup> Die Aufsichtsbehörde nimmt Einsicht in die eingereichten Unterlagen.
 
-<sup>2</sup> Diese Einsichtnahme bewirkt keine Entlastung der verantwortlichen Organe der Vorsorgeeinrichtung oder klassischen Stiftung.
+<sup>2</sup> Die Einsichtnahme bewirkt keine Entlastung der verantwortlichen Organe der Vorsorgeeinrichtung oder der klassischen Stiftung.
+
+### Art. 11 Gegenstände <a id="art-11"></a>
+
+<sup>1</sup> Die Aufsichtsbehörde erlässt Verfügungen insbesondere über:
+
+- a. Unterstellung der Vorsorgeeinrichtung oder der klassischen Stiftung unter ihre Aufsicht;
+- b. Registrierung der Vorsorgeeinrichtung;
+- c. Änderung oder Löschung im Register für die berufliche Vorsorge;
+- d. Änderung oder Neuschrift der Stiftungsurkunde oder anderer Rechtsgrundlagen einer Vorsorgeeinrichtung oder klassischen Stiftung;
+- e. Genehmigung von Vermögensübertragungen oder -aufteilungen zwischen Vorsorgeeinrichtungen;
+- f. Zusammenschluss oder Aufhebung von Vorsorgeeinrichtungen;
+- g. Genehmigung der Gesamt- und Teilliquidationsreglemente von Vorsorgeeinrichtungen.
+
+### Art. 12 Massnahmen zur Behebung von Mängeln <a id="art-12"></a>
+
+<sup>1</sup> Die Aufsichtsbehörde verfügt die zur Behebung von Mängeln geeigneten Massnahmen, indem sie insbesondere:
+
+- a. der Vorsorgeeinrichtung, der klassischen Stiftung, der Kontrollstelle, der Revisionsstelle oder dem Experten für die berufliche Vorsorge Weisungen erteilt;
+- b. Organe der Vorsorgeeinrichtung oder der klassischen Stiftung abberuft und interimistische Verwaltungen einsetzt;
+- c. Beschlüsse der Vorsorgeeinrichtung oder der klassischen Stiftung ändert oder aufhebt;
+- d. Expertisen einholt;
+- e. die Geschäftsführung und das Rechnungswesen am Sitz der Vorsorgeeinrichtung oder der klassischen Stiftung prüft;
+- f. Ersatzvornahmen anordnet;
+- g. Ordnungsbussen verhängt.
+
+## 4. Rechtsschutz
 
 ### Art. 13 <a id="art-13"></a>
 
-Verfügungen
+<sup>1</sup> Verfügungen der Aufsichtsbehörde, welche die berufliche Vorsorge betreffen, können angefochten werden.
 
-<sup>1</sup> Die Aufsichtsbehörde erlässt Verfügungen insbesondere über: a. Unterstellung der Vorsorgeeinrichtung oder klassischen Stiftung unter ihre Aufsicht; b. Registrierung der Vorsorgeeinrichtung;
+<sup>2</sup> Das zuständige kantonale Gericht beurteilt im Klageverfahren Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Destinatären.
 
-## III B/4/2/2
+<sup>3</sup> Gegen Verfügungen der Aufsichtsbehörde, die klassische Stiftungen betreffen, kann bei Stiftungen mit Sitz im Kanton St. Gallen Rekurs beim Finanzdepartement des Kantons St. Gallen, bei Stiftungen mit Sitz im Kanton Thurgau Beschwerde beim Verwaltungsgericht des Kantons Thurgau erhoben werden.
 
-c. Änderung oder Löschung im Register für die berufliche Vorsorge; d. Änderung oder Neuschrift der Stiftungsurkunde oder anderer Rechtsgrundlagen einer Vorsorgeeinrichtung oder klassischen Stiftung; e. Genehmigung von Vermögensübertragungen oder -aufteilungen unter Vorsorgeeinrichtungen; f. Zusammenschluss oder Aufhebung von Vorsorgeeinrichtungen; g. Genehmigung der Gesamt- und Teilliquidationsreglemente von Vorsorgeeinrichtungen.
+## 5. Schlussbestimmungen
 
-<sup>2</sup> Die Gebühren gemäss dem Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht können bis auf das Doppelte des einfachen oder des Höchstansatzes festgesetzt werden: – für besonders schwierige und umfangreiche Amtsgeschäfte; – wenn die Amtshandlung ausserhalb der üblichen Arbeitszeit oder des Amtssitzes vorgenommen wird; – wenn die Ausfertigung in einer fremden Sprache erfolgt oder eine Übersetzung fremdsprachiger Texte vorgenommen wird (Amtssprachen der Vertragskantone sind hiervon ausgenommen).
+### Art. 14 Aufhebung bisherigen Rechts <a id="art-14"></a>
 
-### Art. 14 <a id="art-14"></a>
+<sup>1</sup> Die Verfahrensrechtlichen Bestimmungen vom 19. April 2007 betreffend die Aufsicht über Vorsorgeeinrichtungen und Stiftungen werden aufgehoben.
 
-Aufsichtsmittel
+### Art. 15 Vollzugsbeginn <a id="art-15"></a>
 
-Die Aufsichtsbehörde trifft zur Behebung von Mängeln geeignete Massnahmen, indem sie insbesondere: a. der Vorsorgeeinrichtung oder klassischen Stiftung, der Kontrollstelle und den Experten für die berufliche Vorsorge Weisungen erteilt; b. Organe der Vorsorgeeinrichtung oder klassischen Stiftung abberuft und interimistische Verwaltungen einsetzt; c. Beschlüsse der Vorsorgeeinrichtung oder klassischen Stiftung ändert oder aufhebt; d. Expertisen einholt; e. Geschäftsführung und Rechnungswesen am Sitz der Vorsorgeeinrichtung oder klassischen Stiftung prüft; f. Ersatzvornahmen anordnet; g. Ordnungsbussen verhängt.
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2011 angewendet.
 
-## IV. Rechtsschutz
+<sup>2</sup> Er wird nach Artikel 7 der Interkantonalen Vereinbarung vom 26. September 2005 über die Ostschweizer BVG- und Stiftungsaufsicht in den Vereinbarungskantonen publiziert.
 
-### Art. 15 <a id="art-15"></a>
-
-Zuständigkeit und Verfahren
-
-<sup>1</sup> Verfügungen der Aufsichtsbehörde, welche die berufliche Vorsorge betreffen, können nach Artikel 74 BVG angefochten werden.
-
-<sup>2</sup> Das Versicherungsgericht beurteilt im Klageverfahren Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Destinatären.
-
-<sup>3</sup> Im Übrigen richtet sich der Rechtsschutz nach Artikel 6 der Interkantonalen Vereinbarung vom 26. September 2005 über die Ostschweizer BVG- und Stiftungsaufsicht.
-
-## III B/4/2/2
-
-## V. Schlussbestimmungen
-
-### Art. 16 <a id="art-16"></a>
-
-Vollzugsbeginn
-
-Diese verfahrensrechtlichen Bestimmungen werden ab 1. Januar 2008 angewendet. Sie werden gemäss Artikel 7 der Interkantonalen Vereinbarung vom 26. September 2005 über die Ostschweizer BVG- und Stiftungsaufsicht in allen Vertragskantonen amtlich publiziert.
+SBE XII/1 3
