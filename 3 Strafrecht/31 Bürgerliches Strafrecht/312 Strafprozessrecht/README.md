@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [312.0](312.0%20Schweizerische%20Strafprozessordnung%20%28Strafprozessordnung%2C%20StPO%29.md) | Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) | StPO | 2011-01-01 | 2011-01-01 ([AS 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
 | [312.057](312.057%20Verordnung%20%C3%BCber%20die%20Anlage%20beschlagnahmter%20Verm%C3%B6genswerte.md) | Verordnung vom 3. Dezember 2010 über die Anlage beschlagnahmter Vermögenswerte |  | 2011-01-01 | 2011-01-01 ([AS 2010 6003](https://fedlex.data.admin.ch/eli/oc/2010/863)) |
 | [312.1](312.1%20Schweizerische%20Jugendstrafprozessordnung%20%28Jugendstrafprozessordnung%2C%20JStPO%29.md) | Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO) | JStPO | 2011-01-01 | 2011-01-01 ([AS 2010 1573](https://fedlex.data.admin.ch/eli/oc/2010/226)) |
 | [312.3](312.3%20Verordnung%20%C3%BCber%20die%20Mitteilung%20kantonaler%20Strafentscheide.md) | Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide |  | 2005-01-01 | 2011-01-01 ([AS 2010 5999](https://fedlex.data.admin.ch/eli/oc/2010/862)) |
