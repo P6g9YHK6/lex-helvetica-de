@@ -20,7 +20,7 @@
 | [772.350](772.350%20Verordnung%20betreffend%20die%20von%20den%20IWB%20Industrielle%20Werke%20Basel%20zu%20entrichtende%20Konzessionsgeb%C3%BChr.md) | Verordnung betreffend die von den IWB Industrielle Werke Basel zu entrichtende Konzessionsgebühr |  | 2010-12-30 | 2010-12-30 |
 | [772.400](772.400%20Verordnung%20betreffend%20die%20Abgabe%20von%20Elektrizit%C3%A4t.md) | Verordnung betreffend die Abgabe von Elektrizität |  | 2001-11-01 | 2010-01-01 |
 | [772.420](772.420%20Verordnung%20betreffend%20Netznutzungsentgelte.md) | Verordnung betreffend Netznutzungsentgelte |  | 2007-01-01 | 2010-01-01 |
-| [772.430](772.430%20Verordnung%20betreffend%20Tarife%20der%20elektrischen%20Energie.md) | Verordnung betreffend Tarife der elektrischen Energie |  | 2004-02-22 | 2009-01-01 |
+| [772.430](772.430%20Geb%C3%BChrentarif%20der%20Industriellen%20Werke%20Basel%20f%C3%BCr%20die%20Elektrische%20Energie.md) | Gebührentarif der Industriellen Werke Basel für die Elektrische Energie |  | 2004-02-22 | 2011-01-01 |
 | [772.500](772.500%20Verordnung%20betreffend%20die%20Abgabe%20von%20Gas.md) | Verordnung betreffend die Abgabe von Gas |  | 1994-10-27 | 2010-01-01 |
 | [772.530](772.530%20Geb%C3%BChrentarif%20der%20IWB%20IndustrielleWerke%20Basel%20betreffend%20Gas.md) | Gebührentarif der IWB IndustrielleWerke Basel betreffend Gas |  | 2005-10-01 | 2010-10-01 |
 | [772.580](772.580%20Verordnung%20betreffend%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Rohrleitungsanlagen.md) | Verordnung betreffend Ausführung des Bundesgesetzes über Rohrleitungsanlagen |  | 2005-01-23 | 2009-01-01 |
