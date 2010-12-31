@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
+![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [331.11](331.11%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung%20%28EG-KVG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung | EG-KVG | 1996-01-01 | 2010-04-20 |
 | [331.111](331.111%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung.md) | Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung |  | 2006-01-01 | 2011-01-01 |
 | [331.112](331.112%20Regierungsbeschluss%20zur%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%E2%80%A6.md) | Regierungsbeschluss zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung |  | 2005-07-04 | 2005-07-04 |
+| [331.2](331.2%20Gesetz%20%C3%BCber%20die%20Pflegefinanzierung%20%28PFG%29.md) | Gesetz über die Pflegefinanzierung | PFG | 2011-01-01 | 2011-01-01 |
 | [331.20](331.20%20Regierungsbeschluss%20%C3%BCber%20den%20Kantonsanteil%20f%C3%BCr%20Leistungen%20der%20Akut-%20und%20%C3%9Cbergangspflege.md) | Regierungsbeschluss über den Kantonsanteil für Leistungen der Akut- und Übergangspflege |  | 2011-01-01 | 2011-01-01 |
 | [331.200](331.200%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Gesetzes%20%C3%BCber%20die%20Pflegefinanzierung.md) | Verordnung über den Vollzug des Gesetzes über die Pflegefinanzierung |  | 2011-01-01 | 2011-01-01 |
 | [331.22](331.22%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Tages-%20und%20Nachtstrukturen.md) | Verordnung über die Zulassung von Tages- und Nachtstrukturen |  | 2011-01-01 | 2011-01-01 |
