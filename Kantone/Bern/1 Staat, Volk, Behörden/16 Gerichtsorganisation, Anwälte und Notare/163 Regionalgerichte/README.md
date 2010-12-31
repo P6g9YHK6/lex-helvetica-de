@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [163.21](163.21%20Gesch%C3%A4ftsreglement%20des%20Regionalgerichts%20Berner%20Jura-Seeland%20%28GeschR%20RG%20BJS%29.md) | Geschäftsreglement des Regionalgerichts Berner Jura-Seeland | GeschR RG BJS | 1997-02-24 | 2011-01-01 |
 | [163.22](163.22%20Gesch%C3%A4ftsreglement%20des%20Regionalgerichts%20Emmental-Oberaargau%20%28GeschR%20RG%20EO%29.md) | Geschäftsreglement des Regionalgerichts Emmental-Oberaargau | GeschR RG EO | 1997-02-24 | 2011-01-01 |
-| [163.23](163.23%20Reglement%20%C3%BCber%20die%20Obliegenheiten%20und%20Verrichtungen%20des%20regionalen%E2%80%A6%20%28GeschR%20RG%20BM%29.md) | Reglement über die Obliegenheiten und Verrichtungen des regionalen Untersuchungsrichteramtes III Bern – Mittelland | GeschR RG BM | 1997-02-24 | 1997-02-24 |
+| [163.23](163.23%20Gesch%C3%A4ftsreglement%20des%20Regionalgerichts%20Bern-Mittelland%20%28GeschR%20RG%20BM%29.md) | Geschäftsreglement des Regionalgerichts Bern-Mittelland | GeschR RG BM | 1997-02-24 | 2011-01-01 |
 | [163.24](163.24%20Gesch%C3%A4ftsreglement%20des%20Regionalgerichts%20Oberland%20%28GeschR%20RG%20OL%29.md) | Geschäftsreglement des Regionalgerichts Oberland | GeschR RG OL | 1997-02-24 | 2011-01-01 |
