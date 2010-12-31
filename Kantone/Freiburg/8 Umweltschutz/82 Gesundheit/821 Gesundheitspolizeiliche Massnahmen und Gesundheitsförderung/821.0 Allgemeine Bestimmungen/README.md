@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [821.0.14](821.0.14%20Verordnung%20%C3%BCber%20das%20Verfahren%20bei%20straflosem%20Schwangerschaftsabbruch.md) | Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch |  | 2002-10-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
 | [821.0.142](821.0.142%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Arzneimittels%20Mifegyne%20%28RU%20486%29.md) | Verordnung über die Verwendung des Arzneimittels Mifegyne (RU 486) |  | 2004-05-01 | 2004-05-01 |
 | [821.0.15](821.0.15%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20dem%20Passivrauchen.md) | Verordnung über den Schutz vor dem Passivrauchen |  | 2009-07-01 | 2010-01-01 ([FR 2009_131](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/677/pdf_file)) |
+| [821.0.16](821.0.16%20Verordnung%20%C3%BCber%20die%20Kommission%20f%C3%BCr%20die%20Aufsicht%20%C3%BCber%20die%20Berufe%20des%20Gesundheitswesens%E2%80%A6.md) | Verordnung über die Kommission für die Aufsicht über die Berufe des Gesundheitswesens und die Wahrung der Patientenrechte |  | 2011-01-01 | 2011-01-01 ([FR 2011_003](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5/pdf_file)) |
 | [821.0.17](821.0.17%20Reglement%20%C3%BCber%20die%20Ambulanzdienste%20und%20Patiententransporte.md) | Reglement über die Ambulanzdienste und Patiententransporte |  | 2001-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.18](821.0.18%20Verordnung%20%C3%BCber%20die%20in%20den%20Spit%C3%A4lern%20des%20Kantons%20Freiburg%20anzuwendenden%20sanit%C3%A4tsdienstlichen%E2%80%A6%20%28ORKAF%20B%29.md) | Verordnung über die in den Spitälern des Kantons Freiburg anzuwendenden sanitätsdienstlichen Notmassnahmen im begrenzten Katastrophenfall (ORKAF B) |  | 2002-06-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.21](821.0.21%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Personendaten%20an%20das%20Freiburger%20Krebsregister.md) | Verordnung über die Bekanntgabe von Personendaten an das Freiburger Krebsregister |  | 2007-11-01 | 2007-11-01 |
