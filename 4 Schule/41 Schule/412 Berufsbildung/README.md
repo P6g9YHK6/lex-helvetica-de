@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 135](https://img.shields.io/badge/Erlasse-135-A3261F)
+![Erlasse: 136](https://img.shields.io/badge/Erlasse-136-A3261F)
 
 ## Erlasse
 
@@ -133,6 +133,7 @@
 | [412.101.221.27](412.101.221.27%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Augenoptikerin-Augenoptiker%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Augenoptikerin/Augenoptiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 2651](https://fedlex.data.admin.ch/eli/oc/2010/354)) |
 | [412.101.221.28](412.101.221.28%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gewebegestalterin-Gewebegestalter%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Gewebegestalterin/Gewebegestalter mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 3441](https://fedlex.data.admin.ch/eli/oc/2010/481)) |
 | [412.101.221.29](412.101.221.29%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Keramikerin-Keramiker%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Keramikerin/Keramiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 2953](https://fedlex.data.admin.ch/eli/oc/2010/391)) |
+| [412.101.221.30](412.101.221.30%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Kundendialog-Fachmann%20Kundendialog%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Fachfrau Kundendialog/Fachmann Kundendialog mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 3823](https://fedlex.data.admin.ch/eli/oc/2010/543)) |
 | [412.101.221.31](412.101.221.31%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Dekorationsn%C3%A4herin-Dekorationsn%C3%A4her%E2%80%A6%20%28EBA%29.md) | Verordnung über die berufliche Grundbildung Dekorationsnäherin/Dekorationsnäher mit eidgenössischem Berufsattest (EBA) |  | 2011-01-01 | 2011-01-01 ([AS 2010 3625](https://fedlex.data.admin.ch/eli/oc/2010/527)) |
 | [412.101.221.57](412.101.221.57%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Assistentin%20Gesundheit%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 20. Dezember 2010 über die berufliche Grundbildung Assistentin Gesundheit und Soziales/Assistent Gesundheit und Soziales mit eidgenössischem Berufsattest (EBA) |  | 2010-08-01 | 2010-08-01 ([AS 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20BBT%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%20Grundbildung.md) | Verordnung des BBT über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
