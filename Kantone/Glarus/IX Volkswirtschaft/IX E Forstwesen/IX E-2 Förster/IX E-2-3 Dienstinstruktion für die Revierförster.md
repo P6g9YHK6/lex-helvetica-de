@@ -3,167 +3,155 @@ canton: "GL"
 nr: "IX E/2/3"
 title: "Dienstinstruktion für die Revierförster"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-E.2.3"
-version_date: "2006-05-07"
+version_date: "2011-01-01"
 type: "Anderes"
 adopted: "2010-11-30"
 in_force_since: "1997-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Dienstinstruktion für die Revierförster
 
-# IX E/2/3
+Vom 30.11.2010 (Stand 01.01.2011)
 
-1998
+Der Regierungsrat,
 
-## Dienstinstruktion für die Revierförster
+gestützt auf Artikel 40 des Kantonalen Waldgesetzes (EG WaG) vom 7. Mai 1995,[^preamble-1]
 
-(Vom 28. April 1997)
+beschliesst:
 
-## Der Regierungsrat, gestützt auf Artikel 40 des Kantonalen Waldgesetzes (EG WaG) vom 7. Mai 1995[^der_regierungsrat-1],
+[^preamble-1]: GS [IX E/1/1](https://gesetze.gl.ch/data/IX-E.1.1/de)
 
-[^der_regierungsrat-1]: GS IX E/1/1
+## 1. Allgemeine Bestimmungen
 
-## beschliesst:
+### Art. 1 Zweck <a id="art-1"></a>
 
-## 1. Kapitel: Allgemeine Bestimmungen
+<sup>1</sup> Diese Dienstinstruktion umschreibt jene Pflichten und hoheitlichen Aufgaben der Revierförster des Kantons Glarus, die im Zusammenhang mit der Durchsetzung der Waldgesetzgebung stehen und die unter der Aufsicht der Abteilung Wald (Departement Bau und Umwelt) ausgeführt werden.
 
-### Art. 1 Zweck Diese Dienstinstruktion umschreibt jene Pflichten und Hoheitsfunktionen der Revierförster des Kantons Glarus, die im Zusammenhang mit der Durchsetzung der Waldgesetzgebung stehen und die unter der Aufsicht der Abteilung Wald (Departement für Bau und Umwelt) ausgeführt werden. <a id="art-1"></a>
+### Art. 2 Funktionsbezeichnung <a id="art-2"></a>
 
-### Art. 2 Funktionsbezeichnung Die in dieser Dienstinstruktion genannten Funktionen beziehen sich stets auf beide Geschlechter. <a id="art-2"></a>
+<sup>1</sup> Die in dieser Dienstinstruktion genannten Funktionen beziehen sich stets auf beide Geschlechter.
 
-## 2. Kapitel: Dienstverhältnis und Organisation
+## 2. Dienstverhältnis und Organisation
 
-### Art. 3 Stellung Gemäss Artikel 40 Absatz 4 EG WaG untersteht der Revierförster in administrativer und betrieblicher Hinsicht der Revierbehörde und in fachtechnischer Hinsicht dem Kreisforstingenieur bzw. der Abteilung Wald. Gemäss Artikel 19 Absatz 2 des Gesetzes über die Behörden und Beamten des Kantons Glarus[^art_3-1] wird er vom Regierungsrat vereidigt. <a id="art-3"></a>
+### Art. 3 Stellung <a id="art-3"></a>
 
-[^art_3-1]: GS II A/1/2; nun Art. 12 Abs. 2 Personalgesetz (GS II A/6/1) 7.5.2006–30/31
+<sup>1</sup> Gemäss Artikel 40 Absatz 4 EG WaG untersteht der Revierförster in administrativer und betrieblicher Hinsicht der Gemeindebehörde und in fachtechnischer Hinsicht dem Kreisforstingenieur bzw. der Abteilung Wald. Für die Ausübung der hoheitlichen Funktionen wird er gemäss Artikel 12 Absatz 2 des Gesetzes über das Personalwesen[^art_3-1] vereidigt.
+
+[^art_3-1]: GS [II A/6/1](https://gesetze.gl.ch/data/II-A.6.1/de)
 
 ### Art. 4 Anstellungsbedingungen und Pflichtenheft <a id="art-4"></a>
 
-### 1 Anstellungsbedingungen und Pflichtenheft des Revierförsters müssen von der Abteilung Wald genehmigt werden. Eine Verweigerung der Genehmigung ist nur dann möglich, wenn Anstellungsbedingungen und Pflichtenheft
+<sup>1</sup> Anstellungsbedingungen und Pflichtenheft des Revierförsters müssen von der Abteilung Wald genehmigt werden. Eine Verweigerung der Genehmigung ist nur dann möglich, wenn Anstellungsbedingungen und Pflichtenheft die Erfüllung der vom Kanton geforderten Pflichten und hoheitlichen Aufgaben verunmöglichen.
 
-### IX E/2/3
+<sup>2</sup> Die vorliegende Dienstinstruktion samt Anhang ist integrierender Bestandteil des Pflichtenhefts.
 
-### die Erfüllung der vom Kanton geforderten Pflichten und Hoheitsfunktionen verunmöglichen.
+## 3. Dienstpflichten und Abgeltung
 
-#### 2 Die vorliegende Dienstinstruktion ist integrierender Bestandteil des Pflichtenheftes.
+### Art. 5 Liste der Pflichten und hoheitlichen Aufgaben <a id="art-5"></a>
 
-## 3. Kapitel: Dienstpflichten
+<sup>1</sup> Die Pflichten und die hoheitlichen Aufgaben, mit denen die Revierförster beauftragt werden können, sind im Anhang zu dieser Dienstinstruktion enthalten.
 
-### Art. 5 Rodung und Waldfeststellung <a id="art-5"></a>
+### Art. 6 Abgeltung <a id="art-6"></a>
 
-### 1 Der Revierförster überwacht die Einhaltung der Bedingungen bei Rodungsverfahren und meldet unbewilligte Rodungen bzw. Zweckentfremdungen im Waldareal der Abteilung Wald.
+<sup>1</sup> Der Kanton entschädigt den Gemeinden die von den Revierförstern in seinem Auftrag geleisteten Pflichten und hoheitlichen Aufgaben nach Massgabe von Artikel 7.
 
-### 2 Er wirkt bei Waldfeststellungen mit.
+### Art. 7 Art und Umfang der Abgeltung <a id="art-7"></a>
 
-#### Art. 6 Wald und Raumplanung Der Revierförster stellt die Einhaltung der Bestimmungen betreffend Bauten und Anlagen im oder am Wald sicher. <a id="art-6"></a>
+<sup>1</sup> Die Erfüllung hoheitlicher Aufgaben durch die Revierförster wird grundsätzlich pauschal über den neuen Finanzausgleich abgegolten.
 
-#### Art. 7 Betreten und Befahren des Waldes <a id="art-7"></a>
+<sup>2</sup> Andere Pflichten werden nach Absprache mit der Abteilung Wald und aufgrund der Rapportführung der Revierförster nach Aufwand abgerechnet.
 
-### 1 Der Revierförster stellt die Zugänglichkeit des Waldes sicher.
+## 4. Inkrafttreten
 
-### 2 Er meldet bewilligungspflichtige Veranstaltungen der Abteilung Wald und überwacht die Einhaltung der Auflagen erteilter Bewilligungen.
+### Art. 8 Inkrafttreten <a id="art-8"></a>
 
-### 3 Er überwacht die Einhaltung der Bestimmungen über das Fahrverbot auf Waldstrassen.
+<sup>1</sup> Die vorliegende Dienstinstruktion tritt am 1. Januar 2011 in Kraft.
 
-#### Art. 8 Schutz vor anderen Beeinträchtigungen Der Revierförster sorgt für die Einhaltung der Bestimmungen über nachteilige Nutzungen und umweltgefährdende Stoffe. <a id="art-8"></a>
+<sup>2</sup> Sie ersetzt die Dienstinstruktion für die Revierförster vom 28. April 1997.
 
-#### Art. 9 Naturgefahren <a id="art-9"></a>
+## A1. Dienstpflichten der Revierförster und deren Abgeltungsform
 
-### 1 Der Revierförster meldet dem Waldeigentümer, den Gemeindebehörden und der Abteilung Wald alle erheblichen natürlichen Schadenereignisse wie Lawinenniedergänge, Rutschungen, Erosionen, Steinschläge, Felsstürze, Murgänge und Überflutungen.
+### Art. A1-1 Schutz des Waldes vor Eingriffen
 
-### 2 Er sorgt für die notwendige Spurensicherung zur Erstellung und Nachführung des Gefahrenkatasters.
+<sup>1</sup>
 
-### IX E/2/3
+- a. Überwachung der Einhaltung von Bedingungen im Rodungsverfahren und Meldung unbewilligter Rodungen bzw. Zweckentfremdungen im Waldareal an die Abteilung Wald: Finanzausgleich[^art_a1_1_schutz_des_waldes_vor_eingriffe-1]
+- b. Mitwirken bei Waldfeststellungen: andere Pflicht[^art_a1_1_schutz_des_waldes_vor_eingriffe-2]
+- c. Überwachung der Einhaltung der Bestimmungen über Bauten und Anlagen im oder am Wald: Finanzausgleich
+- d. Sicherstellen der Zugänglichkeit zum Wald: Finanzausgleich
+- e. Meldung bewilligungspflichtiger Veranstaltungen an Abteilung Wald und Überwachung Einhaltung der Auflagen erteilter Bewilligungen: Finanzausgleich
+- f. Kontrolle der Einhaltung des Fahrverbots auf Waldstrassen: Finanzausgleich
+- g. Überwachung der Einhaltung der Bestimmungen über nachteilige Nutzungen und umweltgefährdende Stoffe: Finanzausgleich
 
-#### 3 Er überwacht Flussufer, Tobel, Bäche und Rinnen, Geländeveränderungen wie Risse, Spalten, Senkungen und Klüfte, welche auf die Möglichkeit von Rutschungen, Rüfen, Fels- oder Bergstürzen hinweisen, und meldet die Beobachtungen dem Waldeigentümer, den Gemeindebehörden und der Abteilung Wald.
+[^art_a1_1_schutz_des_waldes_vor_eingriffe-1]: Hoheitliche Aufgabe
+[^art_a1_1_schutz_des_waldes_vor_eingriffe-2]: Aufwand
 
-##### Art. 10 Planung <a id="art-10"></a>
+### Art. A1-2 Schutz vor Naturgefahren
 
-#### 1 Der Revierförster wirkt bei der forstlichen Planung mit, insbesondere bei den Grundlagenerhebungen im Wald, bei der waldbaulichen Planung und bei der Verfassung der Betriebs- und Grundlagenpläne.
+<sup>1</sup>
 
-#### 2 Er sorgt für die Auffrischung der Grenzzeichen der Waldungen der Gemeinden, Tagwen und Korporationen, informiert die Eigentümer und sorgt für die Meldung an den Geometer.
+- a. Mitwirken bei Gefahrenbeurteilungen (Intensitäts- und Gefahrenkarte): andere Pflicht
+- b. Meldung von Schadenereignissen verursacht durch Naturgefahren wie Lawinenniedergänge, Rutschungen, Erosionen, Steinschläge, Felsstürze, Murgänge und Überflutungen an den Waldeigentümer, die Gemeindebehörden und die Abteilung Wald: Finanzausgleich
+- c. Spurensicherung bei Schadenereignissen: andere Pflicht
+- d. Meldung von Beobachtungen, die zu Schadenereignissen durch Naturgefahren führen können (z.B. Geländeveränderungen, Risse, Spalten, Senkungen) an den Waldeigentümer, die Gemeindebehörden und die Abteilung Wald: Finanzausgleich
 
-#### 3 Er plant, leitet und überwacht alle im Wald auszuführenden Arbeiten und hält die Waldeigentümer und die Abteilung Wald über den Stand dieser Arbeiten auf dem Laufenden.
+### Art. A1-3 Bewirtschaftung des Waldes unter Leitung der Abteilung Wald
 
-#### 4 Er liefert fristgerecht die von der Abteilung Wald geforderten Jahresberichte und Stellungnahmen, beantwortet die Umfragen und erstellt unter Beizug der Abteilung Wald die betriebliche Jahresplanung.
+<sup>1</sup>
 
-##### Art. 11 Waldbauliche Massnahmen <a id="art-11"></a>
+- a. Mitwirken bei der überbetrieblichen forstlichen Planung (Kantonaler Waldplan, Waldinventuren): andere Pflicht
+- b. Mitwirken bzw. Erstellen von Betriebsplanungen: Finanzausgleich
+- c. Anzeichnen von waldbaulichen Massnahmen wie Holzschläge und Nutzungen: Finanzausgleich
+- d. Nachhaltigkeits- und Erfolgskontrolle: Finanzausgleich
+- e. Nachführung von Betriebs-, Pflegeplänen und Statistiken: Finanzausgleich
+- f. Gewinnung von Saatgut: andere Pflicht
+- g. Mitwirken bei der Bewirtschaftung des Staatswaldes: andere Pflicht
 
-#### 1 Der Revierförster veranlasst die gemäss Planung auszuführenden waldbaulichen Massnahmen.
+### Art. A1-4 Verhütung und Behebung von Waldschäden
 
-#### 2 Er macht die Privatwaldeigentümer auf notwendige waldbauliche Massnahmen aufmerksam und meldet entsprechende Versäumnisse der Abteilung Wald.
+<sup>1</sup>
 
-#### 3 Er zeichnet die Nutzungen zusammen mit dem Kreisforstingenieur oder mit dessen Zustimmung selbstständig an. Ebenfalls zeichnet er alle in seiner Kompetenz liegenden Nutzungen (Art. 21 Abs. 1 Satz 2 EG WaG) selbstständig an.
+- a. Kontrollen, Meldungen und Erhebungen im Zusammenhang mit Waldschutz wie Schäden durch Wind, Schneedruck, Insekten (Borkenkäfer), Wild, Pilze, Immissionen gemäss Anordnung der Abteilung Wald: andere Pflicht
+- b. Durchführung von Sofortmassnahmen im Zusammenhang mit Waldschäden: andere Pflicht
+- c. Erstellen und Aktualisieren eines Waldbrandbekämpfungskonzepts: andere Pflicht
+- d. Überwachung des Feuerungsverbots im Wald: andere Pflicht
 
-#### 4 Er ist verantwortlich für die Messung und Sortierung des Verkaufsholzes. Diese hat gemäss den gültigen schweizerischen Holzhandelsgebräuchen oder gemäss separater Abmachung der Parteien zu erfolgen.
+### Art. A1-5 Information und Ausbildung
 
-##### Art. 12 Kontrolle <a id="art-12"></a>
+<sup>1</sup>
 
-#### 1 Der Revierförster sorgt für die fachgerechte Ausführung aller angeordneten oder in Auftrag gegebenen Arbeiten.
+- a. Überwachung der Vorschriften betreffend obligatorische forstliche Grundausbildung der Waldarbeiter und Meldung von Verstössen an die Abteilung Wald: Finanzausgleich
+- b. Teilnahme an den von der Abteilung Wald angeordneten obligatorischen Rapporten und Weiterbildungsanlässen: Finanzausgleich
+- c. Unterstützung der Abteilung Wald bei der Beratung und Information der öffentlichen und privaten Waldeigentümer: Finanzausgleich
+- d. Mitwirken bei der Information der Öffentlichkeit über die Belange der Wald- und Holzwirtschaft: Finanzausgleich
+- e. Verfassen von Jahresberichten, Stellungnahmen und Umfragen: Finanzausgleich
 
-### IX E/2/3
+### Art. A1-6 Kontrolle und Aufsicht
 
-#### 2 Er führt Kontrolle über die Nutzungen, die erfolgten Pflegeeingriffe und macht die entsprechenden Aufzeichnungen im Betriebsplan, im Pflegeplan und in den Statistiken.
+<sup>1</sup>
 
-##### Art. 13 Forstliches Vermehrungsgut Der Revierförster hilft mit, geeignetes Saatgut zu gewinnen. <a id="art-13"></a>
+- a. Beizug und Mitarbeit bei der Projektierung, Projektleitung, Ausführung und Kontrolle von Subventionsprojekten: andere Pflicht
+- b. Kontrolle des Zustands und Unterhalts von forstlichen Bauwerken und Meldung festgestellter Mängel oder Schäden an den Werkeigentümer und die Abteilung Wald: Finanzausgleich
+- c. Mitwirken bei der Erstellung und Nachführung des Schutzbautenkatasters: andere Pflicht
+- d. Meldung von Verstössen gegen die Waldgesetzgebung oder gegen einschlägige amtliche Verfügungen an die Abteilung Wald und den Waldeigentümer: Finanzausgleich
 
-##### Art. 14 Verhütung und Behebung von Waldschäden <a id="art-14"></a>
+### Art. A1-7 Aufgaben gestützt auf andere Erlasse
 
-#### 1 Der Revierförster kontrolliert die Waldungen hinsichtlich Forstschutz wie Zwangsnutzungen, Auftreten von Schadinsekten, Wildschäden, Pilzbefall, Immissionsschäden und führt die von der Abteilung Wald angeordneten Erhebungen durch.
+<sup>1</sup>
 
-#### 2 Er meldet festgestellte Schäden oder mögliche Schadenherde dem Waldeigentümer, der Revierbehörde und der Abteilung Wald. In dringenden Fällen leitet er sofort erste Massnahmen ein.
+- a. Ausübung der Jagdpolizei nach Massgabe der kantonalen Jagdgesetzgebung:[^art_a1_7_aufgaben_gestützt_auf_andere_er-1] Finanzausgleich
+- b. Melden und Anzeigen von Verstössen gegen die Bestimmungen über den Arten- und Biotopschutz:[^art_a1_7_aufgaben_gestützt_auf_andere_er-2] Finanzausgleich
+- c. Melden und Anzeigen von Verstössen gegen die Bestimmungen über den Schutz der Pilze im Kanton Glarus:[^art_a1_7_aufgaben_gestützt_auf_andere_er-3] Finanzausgleich
 
-#### 3 Er erstellt in Zusammenarbeit mit der zuständigen Feuerwehr einen Einsatzplan zur Waldbrandbekämpfung und hält diesen aktuell.
+[^art_a1_7_aufgaben_gestützt_auf_andere_er-1]: GS [VI E/2](https://gesetze.gl.ch/data/VI-E.2/de)
+[^art_a1_7_aufgaben_gestützt_auf_andere_er-2]: GS [IV G/3/1](https://gesetze.gl.ch/data/IV-G.3.1/de)
+[^art_a1_7_aufgaben_gestützt_auf_andere_er-3]: GS [IV G/3/3](https://gesetze.gl.ch/data/IV-G.3.3/de)
 
-#### 4 Er wacht über das Feuerungsverbot im Wald.
+SBE XI/8 493
 
-##### Art. 15 Aus- und Weiterbildung, Expertentätigkeit <a id="art-15"></a>
+## Änderungstabelle - Nach Beschluss
 
-#### 1 Der Revierförster ist befugt, Forstwartlehrlinge und Försterpraktikanten auszubilden, sofern er und der Betrieb die Anforderungen der einschlägigen Reglemente erfüllen.
-
-#### 2 Jeder Revierförster ist verpflichtet, an den von der Abteilung Wald angeordneten obligatorischen Weiterbildungsanlässen teilzunehmen.
-
-#### 3 Der Revierförster wirkt bei Lehrlingskursen mit und stellt sich als Experte für Prüfungskommissionen zur Verfügung oder sorgt dafür, dass geeignete Forstwart-Vorarbeiter oder Forstwarte diese Funktionen ausüben.
-
-#### 4 Der Revierförster wacht über die Vorschriften betreffend obligatorischer Grundausbildung für Personen, die gewerbsmässig Holzernte- und Motorsägearbeiten ausführen, und meldet entsprechende Verstösse der Abteilung Wald.
-
-##### Art. 16 Beratung und Information Der Revierförster unterstützt die Abteilung Wald bei dessen Beratungs- und Informationspflicht. <a id="art-16"></a>
-
-### IX E/2/3
-
-#### Art. 17 Aufsicht über Subventionsprojekte Im Rahmen der Subventionsprojekte kann der Revierförster zur Mitarbeit bei der Projektierung, Projektleitung und Ausführung sowie zur Kontrolle beigezogen werden. <a id="art-17"></a>
-
-#### Art. 18 Unterhalt von forstlichen Bauwerken Der Revierförster kontrolliert den Zustand der forstlichen Bauwerke und meldet festgestellte Mängel oder Schäden der Abteilung Wald und dem Werkeigentümer. <a id="art-18"></a>
-
-#### Art. 19 Verstösse Der Revierförster ist verpflichtet, alle Missachtungen von Bestimmungen der Waldgesetzgebung, forstlichen Betriebsplänen, einschlägigen Verfügungen usw. der Abteilung Wald und dem Waldeigentümer zu melden. <a id="art-19"></a>
-
-#### Art. 20 Staatswald Der Revierförster bewirtschaftet unter der Leitung der Abteilung Wald den Staatswald. <a id="art-20"></a>
-
-#### Art. 21 Jagd Der Revierförster ist nach Massgabe der kantonalen Jagdgesetzgebung zur Ausübung der Jagdpolizei verpflichtet. <a id="art-21"></a>
-
-#### Art. 22 Arten- und Biotopschutz Der Revierförster ist verpflichtet, Übertretungen der Bestimmungen über den Arten- und Biotopschutz[^art_22-1]anzuzeigen. <a id="art-22"></a>
-
-[^art_22-1]: GS IV G/3; nun Verordnung über den Arten- und Biotopschutz, GS IV G/3/1
-
-#### Art. 23 Pilzschutz Der Revierförster ist verpflichtet, Übertretungen der Bestimmungen über den Schutz der Pilze im Kanton Glarus[^art_23-1] anzuzeigen. <a id="art-23"></a>
-
-[^art_23-1]: GS IV G/7; nun Verordnung über den Schutz der Pilze, GS IV G/3/3 7.5.2006–30/31
-
-### IX E/2/3
-
-## 4. Kapitel: Inkrafttreten
-
-### Art. 24 <a id="art-24"></a>
-
-### 1 Die vorliegende Dienstinstruktion tritt auf den 1. Juli 1997 in Kraft.
-
-### 2 Sie ersetzt die Dienstinstruktion vom 7. März 1957 für die Förster im Kanton Glarus.
-
-Änderung der Dienstinstruktion:
-
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-
-(GS II A/3/2): Art. 1, 3, 4 Abs. 1, 5 Abs. 1, 7 Abs. 2, 9 Abs. 1 und 3, 10 Abs. 3 und 4,
-
-11 Abs. 2, 14 Abs. 1 und 2, 15 Abs. 2 und 4, 16, 18, 19, 20 in Kraft ab LG 2006
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 30.11.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/8 493 |
