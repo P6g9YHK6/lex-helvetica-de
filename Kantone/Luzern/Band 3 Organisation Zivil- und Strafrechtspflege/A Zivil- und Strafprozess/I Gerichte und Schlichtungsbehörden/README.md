@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [263](263%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20das%20Kantonsgericht%20des%20Kantons%20Luzern%20%28GOKG%29.md) | Geschäftsordnung für das Kantonsgericht des Kantons Luzern | GOKG | 2008-08-01 | 2008-08-01 ([LU 2010-39](https://srl.lu.ch/api/de/change_documents/file_dictionaries/430/pdf_file)) |
 | [265](265%20Verordnung%20%C3%BCber%20die%20Kosten%20in%20Zivil-%2C%20Straf%E2%80%A6%20%28Justiz-Kostenverordnung%2C%20JusKV%29.md) | Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren | Justiz-Kostenverordnung, JusKV | 2004-01-01 | 2007-01-01 ([LU 2006-55](https://srl.lu.ch/api/de/change_documents/file_dictionaries/940/pdf_file)) |
 | [267](267%20Kantonsratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20den%20Besch%C3%A4ftigungsgrad%20der%20Mitglieder%20des%20Kantonsgerichtes.md) | Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Mitglieder des Kantonsgerichtes |  | 2004-11-29 | 2008-08-01 |
+| [271](271%20Verordnung%20%C3%BCber%20die%20Mediation%20im%20Jugendstrafverfahren.md) | Verordnung über die Mediation im Jugendstrafverfahren |  | 2011-01-01 | 2011-01-01 ([LU 2010-81](https://srl.lu.ch/api/de/change_documents/file_dictionaries/472/pdf_file)) |
