@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [510.1](510.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 2002-01-01 | 2007-08-01 |
 | [510.11](510.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kantonspolizei.md) | Verordnung zum Gesetz über die Kantonspolizei |  | 2002-01-01 | 2007-08-01 |
-| [510.111](510.111%20Dienstreglement%20f%C3%BCr%20das%20Polizeikorps%20%28AB%20PolG%29.md) | Dienstreglement für das Polizeikorps | AB PolG | 2005-01-01 | 2007-08-01 |
+| [510.111](510.111%20Ausf%C3%BChrungsbestimmungen%20zum%20Polizeigesetz%20%28AB%20PolG%29.md) | Ausführungsbestimmungen zum Polizeigesetz | AB PolG | 2005-01-01 | 2011-01-01 ([OW OGS 2010, 054 - ABl 2010, 1699](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/548/pdf_file)) |
 | [510.112](510.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Kosten%20f%C3%BCr%20Polizeidienste%20%28AB%20KfP%29.md) | Ausführungsbestimmungen über Kosten für Polizeidienste | AB KfP | 2006-01-01 | 2007-08-01 |
 | [510.114](510.114%20Verwaltungsvereinbarung%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Polizeiaufgaben%20im%20Gebiet%20der%20Luftseilbahn%E2%80%A6.md) | Verwaltungsvereinbarung über die Übernahme der Polizeiaufgaben im Gebiet der Luftseilbahn Sörenberg–Brienzer Rothorn AG |  | 1994-03-01 | 1994-03-01 ([OW OGS 1995, 008 - LB XXIII, 034](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1405/pdf_file)) |
 | [510.115](510.115%20Vereinbarung%20betreffend%20die%20%C3%9Cbernahme%20der%20Seepolizeikontrollen%20auf%20dem%20Alpnachersee.md) | Vereinbarung betreffend die Übernahme der Seepolizeikontrollen auf dem Alpnachersee |  | 2002-01-01 | 2002-01-01 |
