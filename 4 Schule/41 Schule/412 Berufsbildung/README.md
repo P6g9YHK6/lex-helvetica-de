@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 149](https://img.shields.io/badge/Erlasse-149-A3261F)
+![Erlasse: 150](https://img.shields.io/badge/Erlasse-150-A3261F)
 
 ## Erlasse
 
@@ -148,6 +148,7 @@
 | [412.101.221.42](412.101.221.42%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Geb%C3%A4udereinigerin-Geb%C3%A4udereiniger%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Gebäudereinigerin/Gebäudereiniger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5453](https://fedlex.data.admin.ch/eli/oc/2010/780)) |
 | [412.101.221.43](412.101.221.43%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Plattenlegerin-Plattenleger%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Plattenlegerin/Plattenleger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5387](https://fedlex.data.admin.ch/eli/oc/2010/763)) |
 | [412.101.221.44](412.101.221.44%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Orthop%C3%A4dieschuhmacherin-Orthop%C3%A4dieschuhmacher%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Orthopädieschuhmacherin/Orthopädieschuhmacher mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5455](https://fedlex.data.admin.ch/eli/oc/2010/781)) |
+| [412.101.221.45](412.101.221.45%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Schuhmacherin-Schuhmacher%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Schuhmacherin/Schuhmacher mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5457](https://fedlex.data.admin.ch/eli/oc/2010/782)) |
 | [412.101.221.57](412.101.221.57%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Assistentin%20Gesundheit%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 20. Dezember 2010 über die berufliche Grundbildung Assistentin Gesundheit und Soziales/Assistent Gesundheit und Soziales mit eidgenössischem Berufsattest (EBA) |  | 2010-08-01 | 2010-08-01 ([AS 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20BBT%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%20Grundbildung.md) | Verordnung des BBT über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20EVD%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des EVD über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2010-11-01 ([AS 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
