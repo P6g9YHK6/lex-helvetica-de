@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [215.11](215.11%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 1999-01-01 | 2011-01-01 ([ZG 30/162](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/631/pdf_file)) |
 | [215.14](215.14%20Verordnung%20%C3%BCber%20die%20amtliche%20Sch%C3%A4tzung.md) | Verordnung über die amtliche Schätzung |  | 2003-01-01 | 2007-01-01 ([ZG 28/201](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/206/pdf_file)) |
 | [215.142](215.142%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Liegenschaftssch%C3%A4tzungen.md) | Verordnung über die Gebühren für Liegenschaftsschätzungen |  | 2003-01-01 | 2003-01-01 |
-| [215.21](215.21%20Gesetz%20betreffend%20Abl%C3%B6sung%20von%20Dienstbarkeiten.md) | Gesetz betreffend Ablösung von Dienstbarkeiten |  | 1900-06-21 | 2007-01-01 |
 | [215.23](215.23%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Verordnung betreffend die Viehverpfändung |  | 1912-01-03 | 1912-01-03 |
 | [215.31](215.31%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Verordnung über die amtliche Vermessung |  | 2005-02-26 | 2009-01-01 |
 | [215.313](215.313%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Grundbuchs%20mit%20elektronischer%20Datenverarbeitung%20%28EDV-Grundbuch%29.md) | Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung | EDV-Grundbuch | 1999-01-01 | 2008-01-01 |
