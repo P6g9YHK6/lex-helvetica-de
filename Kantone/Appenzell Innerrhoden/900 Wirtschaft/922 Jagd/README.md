@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [922.000](922.000%20Jagdgesetz.md) | Jagdgesetz | JaG | 2004-04-25 | 2004-04-25 |
+| [922.000](922.000%20Jagdgesetz.md) | Jagdgesetz | JaG | 2004-04-25 | 2011-01-01 |
 | [922.010](922.010%20Verordnung%20zum%20Jagdgesetz%20%28JaV%29.md) | Verordnung zum Jagdgesetz | JaV | 2004-10-25 | 2004-10-25 |
 | [922.011](922.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Hege%20des%20Wildes%20%28Hegereglement%29.md) | Standeskommissionsbeschluss über die Hege des Wildes | Hegereglement | 2004-08-16 | 2004-08-16 |
 | [922.101](922.101%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Jagdpr%C3%BCfung.md) | Standeskommissionsbeschluss über die Jagdprüfung |  | 2004-08-16 | 2008-06-01 |
