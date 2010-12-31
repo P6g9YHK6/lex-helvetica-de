@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [851.1](851.1%20Einf%C3%BChrungsgesetz%20zum%20Krankenversicherungsgesetz%20%28EG%20KVG%29.md) | Einführungsgesetz zum Krankenversicherungsgesetz | EG KVG | 2005-01-01 | 2009-01-01 |
+| [851.1](851.1%20Einf%C3%BChrungsgesetz%20zum%20Krankenversicherungsgesetz%20%28EG%20KVG%29.md) | Einführungsgesetz zum Krankenversicherungsgesetz | EG KVG | 2005-01-01 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
 | [851.11](851.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Krankenversicherungsgesetz%20%28EV%20KVG%29.md) | Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz | EV KVG | 2006-01-01 | 2011-01-01 |
 | [851.12](851.12%20Kantonsratsbeschluss%20%C3%BCber%20den%20Selbstbehalt%20bei%20der%20Individuellen%20Pr%C3%A4mienverbilligung%E2%80%A6.md) | Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2009 |  | 2009-03-13 | 2011-01-01 |
 | [851.211](851.211%20Regierungsratsbeschluss%20%C3%BCber%20die%20nach%20Krankenversicherungsgesetz%20zugelassenen%20Pflegeheime.md) | Regierungsratsbeschluss über die nach Krankenversicherungsgesetz zugelassenen Pflegeheime |  | 2006-03-21 | 2006-03-21 ([OW OGS 2006, 025 - ABl 2006, 451](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/863/pdf_file)) |
