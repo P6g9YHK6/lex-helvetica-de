@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [642.118.1](642.118.1%20Verordnung%20des%20EFD%20%C3%BCber%20den%20Abzug%20von%20Berufskosten%20der%20unselbst%C3%A4ndigen%E2%80%A6%20%28Berufskostenverordnung%29.md) | Verordnung des EFD über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer (Berufskostenverordnung) |  | 1995-01-01 | 2009-01-01 ([AS 2008 4077](https://fedlex.data.admin.ch/eli/oc/2008/567)) |
 | [642.118.2](642.118.2%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20bei%20der%20direkten%20Bundessteuer%20%28Quellensteuerverordnung%2C%20QStV%29.md) | Verordnung über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV) | QStV | 1995-01-01 | 2008-08-01 ([AS 2008 3163](https://fedlex.data.admin.ch/eli/oc/2008/420)) |
 | [642.118.3](642.118.3%20Verordnung%20des%20EFD%20%C3%BCber%20den%20Abzug%20besonderer%20Berufskosten%E2%80%A6%20%28Expatriates-Verordnung%2C%20ExpaV%29.md) | Verordnung des EFD vom 3. Oktober 2000 über den Abzug besonderer Berufskosten von Expatriates bei der direkten Bundessteuer (Expatriates-Verordnung, ExpaV) | ExpaV | 2001-01-01 | 2001-01-01 ([AS 2000 2792](https://fedlex.data.admin.ch/eli/oc/2000/471)) |
-| [642.119.2](642.119.2%20Verordnung%20%C3%BCber%20den%20Ausgleich%20der%20Folgen%20der%20kalten%20Progression%20f%C3%BCr%20die%20nat%C3%BCrlichen%20Personen%20bei%E2%80%A6.md) | Verordnung vom 4. März 1996 über den Ausgleich der Folgen der kalten Progression für die natürlichen Personen bei der direkten Bundessteuer (Verordnung über die kalte Progression, VKP) | VKP | 1996-01-01 | 2007-01-01 ([AS 2006 1791](https://fedlex.data.admin.ch/eli/oc/2006/280)) |
 | [642.121](642.121%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Behandlung%20von%20Erlassgesuchen%20f%C3%BCr%20die%20direkte%E2%80%A6%20%28Steuererlassverordnung%29.md) | Verordnung des EFD vom 19. Dezember 1994 über die Behandlung von Erlassgesuchen für die direkte Bundessteuer (Steuererlassverordnung) |  | 1995-01-01 | 2009-07-01 ([AS 2009 2621](https://fedlex.data.admin.ch/eli/oc/2009/351)) |
 | [642.124](642.124%20Verordnung%20%C3%BCber%20F%C3%A4lligkeit%20und%20Verzinsung%20der%20direkten%20Bundessteuer.md) | Verordnung über Fälligkeit und Verzinsung der direkten Bundessteuer |  | 1995-01-01 | 2010-01-01 ([AS 2009 5397](https://fedlex.data.admin.ch/eli/oc/2009/653)) |
 | [642.132](642.132%20Verordnung%20%C3%BCber%20besondere%20Untersuchungsmassnahmen%20der%20Eidgen%C3%B6ssischen%20Steuerverwaltung.md) | Verordnung vom 31. August 1992 über besondere Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung |  | 1995-01-01 | 1995-01-01 ([AS 1992 1799](https://fedlex.data.admin.ch/eli/oc/1992/1799_1799_1799)) |
