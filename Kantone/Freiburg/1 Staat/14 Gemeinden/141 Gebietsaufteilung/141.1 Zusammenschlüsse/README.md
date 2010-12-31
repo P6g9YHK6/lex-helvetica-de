@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Erlasse
 
@@ -86,3 +86,4 @@
 | [141.1.84](141.1.84%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Autavaux%2C%20Forel%20und%20Montbrelloz.md) | Dekret über den Zusammenschluss der Gemeinden Autavaux, Forel und Montbrelloz |  | 2006-01-01 | 2006-01-01 |
 | [141.1.85](141.1.85%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Agriswil%20und%20Ried%20bei%20Kerzers.md) | Dekret über den Zusammenschluss der Gemeinden Agriswil und Ried bei Kerzers |  | 2006-01-01 | 2006-01-01 |
 | [141.1.86](141.1.86%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Bollion%2C%20Lully%20und%20Seiry.md) | Dekret über den Zusammenschluss der Gemeinden Bollion, Lully und Seiry |  | 2006-01-01 | 2006-01-01 |
+| [141.1.87](141.1.87%20Gesetz%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Corbi%C3%A8res%20und%20Villarvolard.md) | Gesetz über den Zusammenschluss der Gemeinden Corbières und Villarvolard |  | 2011-01-01 | 2011-01-01 |
