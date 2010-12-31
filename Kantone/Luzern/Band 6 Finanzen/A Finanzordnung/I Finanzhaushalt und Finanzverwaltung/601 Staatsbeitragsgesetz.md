@@ -3,7 +3,7 @@ canton: "LU"
 nr: "601"
 title: "Staatsbeitragsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/601"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1996-09-17"
 in_force_since: "1997-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 601 Staatsbeitragsgesetz 
 
-## vom 17. September 1996* (Stand 1. Januar 2009)
+## vom 17. September 1996* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996[^vom_17_september_1996_stand_1_januar_200-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996[^vom_17_september_1996_stand_1_januar_201-1] ,
 
 beschliesst:
 
-[^vom_17_september_1996_stand_1_januar_200-1]: GR 1996 466
+[^vom_17_september_1996_stand_1_januar_201-1]: GR 1996 466
 
 ## I. Zweck, Geltungsbereich und Begriffe
 
@@ -34,11 +34,13 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz gilt für die Staatsbeiträge, die der Kanton Luzern gewährt.
 
-<sup>2</sup> Es wird nur so weit angewendet, als nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften bestehen. 2
+<sup>2</sup> Es wird nur so weit angewendet, als nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften bestehen.
 
 ### § 3 Begriffe <a id="art-3"></a>
 
-<sup>1</sup> Staatsbeiträge sind zweckgebundene geldwerte Vorteile und Leistungen, die Empfängerinnen und Empfängern ausserhalb der Kantonsverwaltung für die Erfüllung von Aufgaben im öffentlichen Interesse gewährt werden. Sie werden als Abgeltungen oder Finanzhilfen ausgerichtet.
+<sup>1</sup> Staatsbeiträge sind zweckgebundene geldwerte Vorteile und Leistungen, die Empfängerinnen und Empfängern ausserhalb der Kantonsverwaltung für die Erfüllung von Auf- 2
+
+gaben im öffentlichen Interesse gewährt werden. Sie werden als Abgeltungen oder Finanzhilfen ausgerichtet.
 
 <sup>2</sup> Geldwerte Vorteile und Leistungen sind insbesondere nichtrückzahlbare Geldleistungen, Vorzugsbedingungen bei Darlehen und Beteiligungen, Bürgschaften sowie unentgeltliche oder verbilligte Dienst- oder Sachleistungen.
 
@@ -58,9 +60,9 @@ Bedeutung für die Rechtsetzung Der Regierungsrat und die Verwaltung beachten be
 
 <sup>2</sup> Regelungen über Staatsbeiträge setzen voraus, dass vorher geprüft wurde, a. ob die Staatsbeiträge notwendig sind und welche Auswirkungen sie haben und b. ob nicht auch andere staatliche Förderungsmassnahmen den Zweck erfüllen können.
 
-<sup>3</sup> Recht, das Abgeltungen vorsieht, darf nur erlassen werden, wenn a. die Empfängerinnen und Empfänger nicht ein überwiegendes Eigeninteresse an der Erfüllung der Aufgabe haben, b. sie unzumutbare finanzielle Belastungen zu tragen haben und c. die mit der Aufgabenerfüllung verbundenen Vorteile die finanziellen Belastungen nicht ausgleichen. 3
+<sup>3</sup> Recht, das Abgeltungen vorsieht, darf nur erlassen werden, wenn a. die Empfängerinnen und Empfänger nicht ein überwiegendes Eigeninteresse an der Erfüllung der Aufgabe haben, b. sie unzumutbare finanzielle Belastungen zu tragen haben und c. die mit der Aufgabenerfüllung verbundenen Vorteile die finanziellen Belastungen nicht ausgleichen.
 
-<sup>4</sup> Recht, das Finanzhilfen vorsieht, darf nur erlassen werden, wenn die Empfängerinnen und Empfänger a. die Aufgabe ohne Finanzhilfe nicht hinreichend erfüllen können, b. die zumutbaren Eigenleistungen erbringen und eigene Finanzierungsmöglichkeiten nutzen und c. die zweckentsprechende Verwendung der Finanzhilfe gewährleisten, namentlich ihre Aufgabe sachgerecht und wirtschaftlich erfüllen.
+<sup>4</sup> Recht, das Finanzhilfen vorsieht, darf nur erlassen werden, wenn die Empfängerinnen und Empfänger a. die Aufgabe ohne Finanzhilfe nicht hinreichend erfüllen können, b. die zumutbaren Eigenleistungen erbringen und eigene Finanzierungsmöglichkeiten nutzen und c. die zweckentsprechende Verwendung der Finanzhilfe gewährleisten, namentlich ihre Aufgabe sachgerecht und wirtschaftlich erfüllen. 3
 
 ### § 6 Weitere Grundsätze <a id="art-6"></a>
 
@@ -84,13 +86,13 @@ Bedeutung für die Rechtsetzung Der Regierungsrat und die Verwaltung beachten be
 
 <sup>4</sup> Gesuche um weitere Staatsbeiträge sind in der Regel mindestens ein halbes Jahr vor Ablauf der Frist einzureichen.
 
-<sup>5</sup> Verträge über Staatsbeiträge haben eine Kündigungs- und eine Rücktrittsklausel zu enthalten. 4
+<sup>5</sup> Verträge über Staatsbeiträge haben eine Kündigungs- und eine Rücktrittsklausel zu enthalten.
 
 <sup>6</sup> Der Zeitpunkt der Auszahlung der Staatsbeiträge ist im Rahmen von § 19 Absatz 1 im Entscheid oder im Vertrag festzulegen.
 
 #### § 8 Voraussetzungen <a id="art-8"></a>
 
-<sup>1</sup> Staatsbeiträge setzen voraus, dass a. eine genügende Rechtsgrundlage besteht, b. ein schriftliches Gesuch eingereicht und c. die Gewähr für eine sachgerechte und wirtschaftliche Erfüllung der Aufgaben und allfälliger Bedingungen und Auflagen geboten wird.
+<sup>1</sup> Staatsbeiträge setzen voraus, dass a. eine genügende Rechtsgrundlage besteht, b. ein schriftliches Gesuch eingereicht und c. die Gewähr für eine sachgerechte und wirtschaftliche Erfüllung der Aufgaben und allfälliger Bedingungen und Auflagen geboten wird. 4
 
 <sup>2</sup> Finanzhilfen werden gewährt, wenn die Gesuchstellerin oder der Gesuchsteller zusätzlich a. das Bedürfnis für den erforderlichen Staatsbeitrag hinreichend begründet, b. die zumutbaren Eigenleistungen erbringt und die Nutzung eigener Finanzierungsmöglichkeiten aufzeigt, c. in der Regel die wirkungsorientierte Bemessung des Staatsbeitrages nachweist und d. die Aufgabe ohne die Finanzhilfe nicht hinreichend erfüllen kann.
 
@@ -110,7 +112,7 @@ Vergabe öffentlicher Aufgaben Der Staat kann öffentliche Aufgaben, für deren 
 
 #### § 11 Rechtsform <a id="art-11"></a>
 
-<sup>1</sup> Staatsbeiträge werden in der Regel durch Entscheid gewährt. 5
+<sup>1</sup> Staatsbeiträge werden in der Regel durch Entscheid gewährt.
 
 <sup>2</sup> Sie können auch durch öffentlich-rechtlichen Vertrag gewährt werden, wenn das Gesetz dies zulässt oder nicht ausschliesst und damit die Aufgabenerfüllung sichergestellt wird.
 
@@ -120,7 +122,7 @@ Vergabe öffentlicher Aufgaben Der Staat kann öffentliche Aufgaben, für deren 
 
 <sup>1</sup> Gesuche um Staatsbeiträge sind nach dem Recht zu beurteilen, das im Zeitpunkt des Beschlusses der zuständigen Behörde gilt.
 
-<sup>2</sup> Werden Staatsbeiträge gewährt, die etappenweise auszurichten sind, bemessen sie sich nach dem im Zeitpunkt der Zusicherung für den ersten Staatsbeitrag gültigen Beitragssatz, sofern ein Grundsatzbeschluss über die gesamten Aufwendungen vorliegt.
+<sup>2</sup> Werden Staatsbeiträge gewährt, die etappenweise auszurichten sind, bemessen sie sich nach dem im Zeitpunkt der Zusicherung für den ersten Staatsbeitrag gültigen Beitragssatz, sofern ein Grundsatzbeschluss über die gesamten Aufwendungen vorliegt. 5
 
 <sup>3</sup> Gesuche um Abgeltungen, die gemäss § 31 Absatz 2 nur dem Grundsatz nach zugesprochen werden können, sind nach dem im Zeitpunkt der Zusicherung geltenden Recht zu beurteilen.
 
@@ -136,7 +138,7 @@ Mitwirkung in den Organen Die zuständige Behörde hat sich von privaten Institu
 
 <sup>2</sup> Baukreditzinsen sind nicht anrechenbar. Sonderregelungen bleiben vorbehalten.
 
-<sup>3</sup> Bei Staatsbeiträgen an Defizite gilt für die Ermittlung des massgebenden Geschäftsergebnisses folgendes: a. Abschreibungen werden nur im gesetzlich vorgeschriebenen oder branchenüblichen Ausmass berücksichtigt, b. Abschreibungen auf Investitionen werden nicht berücksichtigt, soweit diese mit nichtrückzahlbaren Beiträgen finanziert worden sind. 6
+<sup>3</sup> Bei Staatsbeiträgen an Defizite gilt für die Ermittlung des massgebenden Geschäftsergebnisses folgendes: a. Abschreibungen werden nur im gesetzlich vorgeschriebenen oder branchenüblichen Ausmass berücksichtigt, b. Abschreibungen auf Investitionen werden nicht berücksichtigt, soweit diese mit nichtrückzahlbaren Beiträgen finanziert worden sind.
 
 #### § 15 Mehrfache Ansprüche <a id="art-15"></a>
 
@@ -146,7 +148,7 @@ Mitwirkung in den Organen Die zuständige Behörde hat sich von privaten Institu
 
 <sup>3</sup> Sprechen mehrere Behörden Staatsbeiträge zu, koordiniert in der Regel jene Behörde das Vorgehen, die voraussichtlich den höchsten Staatsbeitrag zuspricht.
 
-<sup>4</sup> Wer aufgrund verschiedener Vorschriften für dieselben Aufwendungen um Staatsbeiträge bei mehreren Behörden nachsucht, hat dies allen beteiligten Behörden mitzuteilen. Wird die Mitteilung unterlassen, können Staatsbeiträge, die nicht rechtmässig sind, im Sinn von § 26 zurückgefordert werden.
+<sup>4</sup> Wer aufgrund verschiedener Vorschriften für dieselben Aufwendungen um Staatsbeiträge bei mehreren Behörden nachsucht, hat dies allen beteiligten Behörden mitzuteilen. Wird die Mitteilung unterlassen, können Staatsbeiträge, die nicht rechtmässig sind, im Sinn von § 26 zurückgefordert werden. 6
 
 #### § 16 <a id="art-16"></a>
 
@@ -162,13 +164,25 @@ Submissionsrecht Investitionen, die mit Staatsbeiträgen gefördert werden, kön
 
 ### 3. Zahlung von Staatsbeiträgen
 
+#### § 18a[^art_18a-1] Zusicherungen <a id="art-18a"></a>
+
+<sup>1</sup> Die Regierung sichert Staatsbeiträge im Rahmen des Aufgaben- und Finanzplans und unter Vorbehalt der vorhandenen Voranschlagskredite zu.
+
+<sup>2</sup> Die Departemente führen eine Liste der Zusicherungen in ihrem Zuständigkeitsbereich.
+
+<sup>3</sup> Eine Zusammenfassung der Zusicherungen wird dem Kantonsrat im Jahresbericht zur Kenntnis gebracht.
+
+[^art_18a-1]: Eingefügt durch Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
+
 #### § 19 Zahlungen <a id="art-19"></a>
 
 <sup>1</sup> Staatsbeiträge dürfen frühestens dann ausbezahlt werden, wenn und soweit Aufwendungen unmittelbar bevorstehen.
 
-<sup>2</sup> Teil- und Vorschusszahlungen können nach dem Stand der Aufgabenerfüllung ausgerichtet werden. 7
+<sup>2</sup> Teil- und Vorschusszahlungen können nach dem Stand der Aufgabenerfüllung ausgerichtet werden.
 
-<sup>3</sup> Vor der Festsetzung des endgültigen Betrags dürfen in der Regel höchstens 80 Prozent der Staatsbeiträge ausbezahlt werden.
+<sup>3</sup> Vor der Festsetzung des endgültigen Betrags dürfen in der Regel höchstens 80 Prozent der Staatsbeiträge ausbezahlt werden. Bei Bauvorhaben wird der endgültige Betrag mit der Genehmigung der Bauabrechnung festgesetzt.[^art_19-1] 7
+
+[^art_19-1]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
 
 #### § 20 Staatsbeiträge an Bauvorhaben <a id="art-20"></a>
 
@@ -250,7 +264,9 @@ Projektänderungen Wesentliche oder zu Mehrkosten führende Projektänderungen b
 
 <sup>2</sup> Die Verjährung beginnt neu a. mit jeder Zahlungsaufforderung oder jeder im Zusammenhang mit dem Staatsbeitrag erfolgten Amtshandlung, die der zahlungspflichtigen Person zur Kenntnis gebracht wird, b. mit jeder Anerkennung der Staatsbeitragsforderung, c. mit der Einleitung eines Strafverfahrens. 10
 
-## IV. Steuerung der Staatsbeiträge und Erfolgskontrollen 
+## IV. Steuerung der Staatsbeiträge[^iv_steuerung_der_staatsbeiträge6-1]
+
+[^iv_steuerung_der_staatsbeiträge6-1]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
 
 ### § 30 Prioritätenordnungen <a id="art-30"></a>
 
@@ -264,45 +280,43 @@ Projektänderungen Wesentliche oder zu Mehrkosten führende Projektänderungen b
 
 <sup>2</sup> Gesuche um Abgeltungen, die aufgrund der Prioritätenordnung einstweilen nicht berücksichtigt werden können, werden von der zuständigen Behörde dem Grundsatz nach gutgeheissen, sofern die Voraussetzungen gegeben sind. Gleichzeitig legt sie fest, zu welchem Zeitpunkt die Abgeltung im Rahmen von § 19 Absatz 1 ausbezahlt wird.
 
-### § 32 Erfolgskontrollen <a id="art-32"></a>
+### § 32[^art_32-1] <a id="art-32"></a>
 
-<sup>1</sup> Die Departemente unterziehen das Staatsbeitragsrecht auf Anordnung des Regierungsrates regelmässig einer Erfolgskontrolle.
+Controlling Staatsbeiträge unterliegen der allgemeinen Steuerung gemäss § 4 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^art_32-2] .
 
-<sup>2</sup> Sie unterziehen die einzelnen Staatsbeitragsverhältnisse regelmässig einer Erfolgskontrolle.
-
-<sup>3</sup> Sie unterbreiten die Ergebnisse der Erfolgskontrollen mit ihren Anträgen dem Regierungsrat. Dieser trifft die notwendigen Massnahmen und erstattet dem Kantonsrat[^art_32-1]  periodisch Bericht über das Ergebnis der Prüfung.
-
-[^art_32-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 32 und 33 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+[^art_32-1]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
+[^art_32-2]: SRL Nr. 600 (G 2010 252)
 
 ### § 33 Kürzung von Staatsbeiträgen <a id="art-33"></a>
 
-<sup>1</sup> Damit sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben, kann der Kantonsrat in Gesetzen oder Dekreten festgelegte Beitragssätze mit Dekret bis zu 20 Prozent kürzen.
+<sup>1</sup> Damit sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben, kann der Kantonsrat[^art_33-1]  in Gesetzen oder Dekreten festgelegte Beitragssätze mit Dekret bis zu 20 Prozent kürzen.
 
 <sup>2</sup> Den Kürzungen gehen in der Regel Erfolgskontrollen voraus.
 
-<sup>3</sup> Im Dekret sind die davon betroffenen Tatbestände einzeln oder nach Bereichen anzugeben. 11
+<sup>3</sup> Im Dekret sind die davon betroffenen Tatbestände einzeln oder nach Bereichen anzugeben.
 
 <sup>4</sup> Ist mit der Ausrichtung eines Staatsbeitrags ein Leistungsauftrag verbunden, so ist dieser bei Kürzung des Staatsbeitrags zu überprüfen.
 
-<sup>5</sup> Das Dekret gilt für zwei Jahre. Es kann verlängert werden.
+<sup>5</sup> Das Dekret gilt für zwei Jahre. Es kann verlängert werden. 11
 
-<sup>6</sup> Der Regierungsrat kann die im Rahmen einer Programmvereinbarung zugesicherten Beiträge maximal im gleichen Umfang kürzen, wie der Bund seine Beiträge an den Kanton kürzt.[^art_33-1]
+<sup>6</sup> Der Regierungsrat kann die im Rahmen einer Programmvereinbarung zugesicherten Beiträge maximal im gleichen Umfang kürzen, wie der Bund seine Beiträge an den Kanton kürzt.[^art_33-2]
 
-[^art_33-1]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+[^art_33-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+[^art_33-2]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 ## V. Zuständigkeit, Rechtsschutz und Strafen
 
-### § 34 <a id="art-34"></a>
+### § 34[^art_34-1] <a id="art-34"></a>
 
-Zuständigkeit Über Gesuche um Staatsbeiträge entscheidet der Regierungsrat, soweit nicht aufgrund von § 36 Absatz 4 des Finanzhaushaltgesetzes vom 13. September 1977[^art_34-1]  eine andere Zuständigkeit festgelegt ist.
+Zuständigkeit Über Gesuche um Staatsbeiträge entscheidet der Regierungsrat, soweit nicht eine andere Zuständigkeit festgelegt ist.
 
-[^art_34-1]: SRL Nr. 600
+[^art_34-1]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
 
 ### § 35 Rechtsschutz <a id="art-35"></a>
 
 <sup>1</sup> Entscheide können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_35-1]  angefochten werden.
 
-<sup>2</sup> Für Streitigkeiten aus Verträgen ist die verwaltungsgerichtliche Klage nach den gegeben. Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_35-2]
+<sup>2</sup> Für Streitigkeiten aus Verträgen ist die verwaltungsgerichtliche Klage nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_35-2]  gegeben.
 
 [^art_35-1]: SRL Nr. 40
 [^art_35-2]: SRL Nr. 40
@@ -321,9 +335,7 @@ Zuständigkeit Über Gesuche um Staatsbeiträge entscheidet der Regierungsrat, s
 
 ### § 37 <a id="art-37"></a>
 
-Änderung von Erlassen Folgende Erlasse werden geändert:
-
-a. Finanzhaushaltgesetz vom 13. September 1977[^art_37-1]
+Änderung von Erlassen Folgende Erlasse werden geändert: a. Finanzhaushaltgesetz vom 13. September 1977[^art_37-1]
 
 § 14 Absatz 2f (neu)
 
