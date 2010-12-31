@@ -4,7 +4,7 @@ nr: "31"
 title: "Geschäftsordnung für den Kantonsrat"
 short: "GOKR"
 link: "https://srl.lu.ch/app/de/texts_of_law/31"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Dekret"
 adopted: "2015-03-16"
 in_force_since: "2006-01-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 31 Geschäftsordnung für den Kantonsrat 
 
-## vom 28. Juni 1976* (Stand 1. August 2008)
+## vom 28. Juni 1976* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 11 Absatz 2 und 88a des Kantonsratsgesetzes vom 28. Juni 1976[^vom_28_juni_1976_stand_1_august_2008-1],[^vom_28_juni_1976_stand_1_august_2008-2] nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975 [^vom_28_juni_1976_stand_1_august_2008-3] ,
+gestützt auf die §§ 11 Absatz 2 und 88a des Kantonsratsgesetzes vom 28. Juni 1976[^vom_28_juni_1976_stand_1_januar_2011-1],[^vom_28_juni_1976_stand_1_januar_2011-2] nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975 [^vom_28_juni_1976_stand_1_januar_2011-3] ,
 
 beschliesst:
 
-[^vom_28_juni_1976_stand_1_august_2008-1]: SRL Nr. 30
-[^vom_28_juni_1976_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264). 
-[^vom_28_juni_1976_stand_1_august_2008-3]: GR 1975 323
+[^vom_28_juni_1976_stand_1_januar_2011-1]: SRL Nr. 30
+[^vom_28_juni_1976_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264). 
+[^vom_28_juni_1976_stand_1_januar_2011-3]: GR 1975 323
 
 ## I. Vereidigungen
 
@@ -31,13 +31,13 @@ beschliesst:
 
 <sup>1</sup> Wer vom Kantonsrat[^art_1-1]  zu vereidigen ist, leistet vor dem versammelten Rat den Amtseid oder das Amtsgelübde.
 
-<sup>2</sup> Während der Vereidigung stehen alle Anwesenden. 2
+<sup>2</sup> Während der Vereidigung stehen alle Anwesenden.
 
 [^art_1-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1, 5–7, 9, 10d, 14, 16–18, 20, 22, 23, 30, 32–34, 36, 38, 54, 55, 59, 61, 62, 64, 66–68, 70–72, 74–76 und 78 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
 ### § 2 Amtseid <a id="art-2"></a>
 
-<sup>1</sup> Der Präsident verliest die folgende Eidesformel: «Sie schwören, die Rechte und Freiheiten des Volkes zu achten, die Verfassung und die Gesetze zu befolgen und die Pflichten Ihres Amtes gewissenhaft zu erfüllen.»[^art_2-1]
+<sup>1</sup> Der Präsident verliest die folgende Eidesformel: «Sie schwören, die Rechte und Freiheiten des Volkes zu achten, die Verfassung und die Gesetze zu befolgen und die Pflichten Ihres Amtes gewissenhaft zu erfüllen.»[^art_2-1] 2
 
 <sup>2</sup> Wer den Amtseid ablegt, spricht nach dem Verlesen der Eidesformel mit den erhobenen Schwörfingern der rechten Hand: «Das alles schwöre ich, so wahr mir Gott helfe.»
 
@@ -125,11 +125,12 @@ Beschränkung der Kommissionszugehörigkeit Der Aufsichts- und Kontrollkommissio
 
 #### § 10[^art_10-1] Aufgaben der Planungs- und Finanzkommission <a id="art-10"></a>
 
-<sup>1</sup> Die Planungs- und Finanzkommission hat insbesondere den Voranschlag, den Integrierten Finanz- und Aufgabenplan, die Nachtragskredite, die Staatsrechnung und den Jahresbericht sowie die weiteren Rechnungen vorzuberaten.
+<sup>1</sup> Die Planungs- und Finanzkommission hat insbesondere den Aufgaben- und Finanzplan, den Voranschlag, die Nachtragskredite, den Jahresbericht mit der Jahresrechnung und die weiteren Rechnungen vorzuberaten. [^art_10-2]
 
 <sup>2</sup> Sie kann für Abklärungen die Finanzkontrolle oder aussenstehende Sachverständige beiziehen. 5
 
 [^art_10-1]: Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
+[^art_10-2]: Fassung gemäss Änderung vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 274). 
 
 #### § 10a[^art_10a-1] Aufgaben der anderen ständigen Kommissionen[^art_10a-2] <a id="art-10a"></a>
 
@@ -143,9 +144,11 @@ Beschränkung der Kommissionszugehörigkeit Der Aufsichts- und Kontrollkommissio
 [^art_10a-2]: Gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137), wurden die Sachüberschrift und Absatz 1 neu gefasst. 
 [^art_10a-3]: Gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137), wurden die Sachüberschrift und Absatz 1 neu gefasst. 
 
-#### § 10b[^art_10b-1] Mitberichte und Zusammenarbeit <a id="art-10b"></a>
+#### 28
 
-<sup>1</sup> Die Kommissionen nehmen zuhanden der Planungs- und Finanzkommission zum Voranschlag, zum Integrierten Finanz- und Aufgabenplan, zur Staatsrechnung und zum Jahresbericht Stellung, soweit es ihren Sachbereich betrifft. Zudem können sie Mitberichte abgeben zu Vorlagen, die anderen Kommissionen zur Vorberatung zugewiesen wurden.
+##### § 10b[^art_10b-1] Mitberichte und Zusammenarbeit <a id="art-10b"></a>
+
+<sup>1</sup> Die Kommissionen nehmen zuhanden der Planungs- und Finanzkommission zum Aufgaben- und Finanzplan, zum Voranschlag und zum Jahresbericht mit der Jahresrechnung Stellung, soweit es ihren Sachbereich betrifft. Zudem können sie Mitberichte abgeben zu Vorlagen, die anderen Kommissionen zur Vorberatung zugewiesen wurden.
 
 <sup>2</sup> Die Kommissionen können zu Vorlagen, die ihnen zur Vorberatung zugewiesen wurden, bei anderen Kommissionen Mitberichte einholen.
 
@@ -155,7 +158,7 @@ Beschränkung der Kommissionszugehörigkeit Der Aufsichts- und Kontrollkommissio
 
 [^art_10b-1]: Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
 
-#### § 10c[^art_10c-1] Organisation und Konstituierung <a id="art-10c"></a>
+##### § 10c[^art_10c-1] Organisation und Konstituierung <a id="art-10c"></a>
 
 <sup>1</sup> Die ständigen Kommissionen konstituieren sich selbst.
 
@@ -163,7 +166,7 @@ Beschränkung der Kommissionszugehörigkeit Der Aufsichts- und Kontrollkommissio
 
 [^art_10c-1]: Eingefügt durch Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
 
-#### § 10d[^art_10d-1] Information im Kantonsrat <a id="art-10d"></a>
+##### § 10d[^art_10d-1] Information im Kantonsrat <a id="art-10d"></a>
 
 <sup>1</sup> Die Kommissionen können den Kantonsrat über kommissionsinterne Angelegenheiten informieren.
 
@@ -171,19 +174,19 @@ Beschränkung der Kommissionszugehörigkeit Der Aufsichts- und Kontrollkommissio
 
 [^art_10d-1]: Eingefügt durch Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
 
-#### § 10e[^art_10e-1] <a id="art-10e"></a>
+##### § 10e[^art_10e-1] <a id="art-10e"></a>
 
 Öffentliche Kommissionssitzungen Die Kommissionen können Anhörungen öffentlich abhalten.
 
 [^art_10e-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264).
 
-#### § 11[^art_11-1] <a id="art-11"></a>
+##### § 11[^art_11-1] <a id="art-11"></a>
 
 [^art_11-1]: Aufgehoben durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
 
-## §§ 12–13a [^12_13a_31-1]
+## §§ 12–13a [^12_13a_33-1]
 
-[^12_13a_31-1]: Aufgehoben durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
+[^12_13a_33-1]: Aufgehoben durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
 
 ### 3. Spezialkommissionen
 
@@ -197,11 +200,11 @@ Bestellung Der Kantonsrat kann für die Vorberatung von Sachgeschäften ausnahms
 
 [^art_15-1]: Aufgehoben durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
 
-### 4. Sekretariat [^4_sekretariat_34-1]
+### 4. Sekretariat [^4_sekretariat_36-1]
 
-[^4_sekretariat_34-1]: Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
+[^4_sekretariat_36-1]: Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
 
-#### 36
+#### 38
 
 ##### § 15a [^art_15a-1] <a id="art-15a"></a>
 
@@ -281,7 +284,7 @@ Ort der Sitzungen Der Kantonsrat tagt in der Regel im Kantonsratssaal in Luzern.
 
 #### § 24 Nicht traktandierte Geschäfte <a id="art-24"></a>
 
-<sup>44</sup>
+<sup>46</sup>
 
 Geschäfte, die auf der Traktandenliste nicht angekündigt wurden, dürfen nur behandelt werden, wenn zwei Drittel der stimmenden Ratsmitglieder der Behandlung zustimmen. 9
 
