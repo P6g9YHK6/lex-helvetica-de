@@ -3,91 +3,165 @@ canton: "GL"
 nr: "IV B/51/8"
 title: "Reglement über die Berufsmaturität"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.51.8"
-version_date: "2009-03-01"
+version_date: "2011-01-01"
 type: "Reglement"
 adopted: "2015-03-09"
 in_force_since: "2000-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Reglement über die Berufsmaturität
 
-# IV B/51/8
+Vom 03.03.2009 (Stand 01.01.2011)
 
-1995
+Die Berufsbildungskommission,
 
-## Reglement über die Berufsmaturität
+gestützt auf Artikel 15 Absatz 2 der Verordnung vom 2. Oktober 2007 über die Berufsfachschulen und den Vollzug in der Berufsbildung,[^preamble-1]
 
-(Vom 3. März 2009)
+verordnet:
 
-## Die Berufsbildungskommission, gestützt auf Artikel 15 Absatz 2 der Verordnung vom 2. Oktober 2007 über die Berufsfachschulen und den Vollzug in der Berufsbildung,[^die_berufsbildungskommission-1]
+[^preamble-1]: GS [IV B/51/3](https://gesetze.gl.ch/data/IV-B.51.3/de)
 
-[^die_berufsbildungskommission-1]: GS IV B/51/3 1.7. 2009–34
+## Art. 1 Zuständigkeiten <a id="art-1"></a>
 
-## verordnet:
+<sup>1</sup> Die Berufsbildungskommission des Kantons Glarus beaufsichtigt die Aufnahme- und Schlussprüfungen der Berufsmaturitätsschulen sowohl in den lehrbegleitenden Bildungsgängen (BM) wie auch im einjährigen Bildungsgang für Kaufleute nach Abschluss der Berufslehre (BM2).
 
-### Art. 1 Zuständigkeiten 1 Die Berufsbildungskommission des Kantons Glarus beaufsichtigt die Aufnahme- und Schlussprüfungen der Berufsmaturitätsschulen. 2 Sie ernennt die Prüfungsleitungen, welche die Aufnahme- und Abschlussprüfungen organisieren sowie Entscheide im Rahmen der Aufnahme, der Promotion und des Abschlusses gemäss dem vorliegenden Reglement fällen. 3 Für Aufnahme-, Promotions- und Abschlussentscheide können die Prüfungsleitungen die unterrichtenden und bewertenden Fachlehrpersonen beiziehen. <a id="art-1"></a>
+<sup>2</sup> Sie ernennt die Prüfungsleitungen, welche die Aufnahme- und Abschlussprüfungen organisieren sowie Entscheide im Rahmen der Aufnahme, der Promotion und des Abschlusses gemäss dem vorliegenden Reglement fällen.
 
-## I. Aufnahmeprüfung
+<sup>3</sup> Für Aufnahme-, Promotions- und Abschlussentscheide können die Prüfungsleitungen die unterrichtenden und bewertenden Fachlehrpersonen beiziehen.
 
-### Art. 2 Zeitpunkt Der Zeitpunkt für die Aufnahmeprüfung wird von den Berufsfachschulen festgelegt. <a id="art-2"></a>
+## 1. Aufnahmeprüfung
 
-### Art. 3 Umfang 1 Die Aufnahmeprüfung umfasst die Fächer Deutsch, Französisch und Mathematik. 2 Die Fächer werden schriftlich geprüft und umfassen den Schulstoff bis und mit dritter Klasse der Sekundarschule des Kantons Glarus. <a id="art-3"></a>
+### Art. 2 Zeitpunkt <a id="art-2"></a>
 
-### Art. 4 Bedingungen für die Aufnahme 1 Die Prüfung ist bestanden, wenn der Durchschnitt aus den drei Prüfungsnoten mindestens 4,0 beträgt und nicht mehr als eine der drei Prüfungsnoten unter 4,0 liegt. <a id="art-4"></a>
+<sup>1</sup> Der Zeitpunkt für die Aufnahmeprüfung wird von den Berufsfachschulen festgelegt.
 
-## IV B/51/8
+### Art. 3 Umfang <a id="art-3"></a>
 
-## 2 Bei Prüfungsdurchschnitten von 3,8 und 3,9 können die Prüfungsleitungen unter Berücksichtigung der Zeugnisnoten und der Empfehlungen der abgebenden Lehrpersonen über eine Aufnahme entscheiden. 3 Prüfungsfrei in die Berufsmaturitätsschule eintreten kann, wer am Ende des ersten Semesters der dritten oder einer höheren Klasse des Gymnasiums die Bedingungen für eine definitive Promotion erfüllt. Die Prüfungsleitungen können bei gleichwertiger Vorbildung die Prüfung erlassen oder deren Umfang reduzieren.
+<sup>1</sup> Die Aufnahmeprüfung umfasst bei der BM1 die Fächer Deutsch, Französisch und Mathematik, bei der BM2 Deutsch, Französisch, Englisch und Wirtschaft.
 
-### Art. 5 Ergebnisse Die Ergebnisse werden den Kandidatinnen und Kandidaten schriftlich mitgeteilt. <a id="art-5"></a>
+<sup>2</sup> Die Fächer werden schriftlich geprüft und umfassen bei der BM1 den Schulstoff bis und mit dritter Klasse der Sekundarschule des Kantons Glarus, beim Bildungsgang nach Abschluss der Berufslehre entsprechen die Anforderungen dem Niveau der Lehrabschlussprüfung in der kaufmännischen erweiterten Grundbildung (E-Profil).
 
-## II. Promotion
+### Art. 4 Bedingungen für die Aufnahme <a id="art-4"></a>
 
-### Art. 6 Zeitpunkt Am Ende jedes Semesters wird aufgrund der Zeugnisnoten über die Promotion entschieden. <a id="art-6"></a>
+<sup>1</sup> Die Prüfung ist bestanden, wenn der Durchschnitt aus den drei Prüfungsnoten mindestens 4,0 beträgt und nicht mehr als eine der drei Prüfungsnoten unter 4,0 liegt.
 
-### Art. 7 Bedingungen für die Promotion 1 Entscheidend für die Promotion sind alle Noten des Berufsmaturitätszeugnisses. 2 Die Promotion in das nächste Semester erfolgt, wenn: a. der Durchschnitt der Fachnoten mindestens 4,0 beträgt; b. höchstens zwei Fachnoten ungenügend sind; c. die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert 2,0 nicht übersteigt. 3 Wer diese Voraussetzungen nicht erfüllt, wird provisorisch promoviert, jedoch nur ein Mal während der gesamten Ausbildung. 4 Wenn die Promotion definitiv nicht erreicht wird, erfolgt der Wechsel in die Grundbildung oder das Schuljahr wird wiederholt. <a id="art-7"></a>
+<sup>2</sup> Bei Prüfungsdurchschnitten von 3,8 und 3,9 bei der BM1 können die Prüfungsleitungen unter Berücksichtigung der Zeugnisnoten und der Empfehlungen der abgebenden Lehrpersonen über eine Aufnahme entscheiden.
 
-## III. Abschluss
+<sup>3</sup> Prüfungsfrei in die BM1 eintreten kann, wer am Ende des ersten Semesters der dritten oder einer höheren Klasse des Gymnasiums die Bedingungen für eine definitive Promotion erfüllt. Die Prüfungsleitungen können bei gleichwertiger Vorbildung die Prüfung erlassen oder deren Umfang reduzieren.
 
-### Art. 8 Zeitpunkt 1 Die Berufsmaturitätsprüfungen in den einzelnen Fächern finden in der Regel am Ende desjenigen Semesters statt, in dem das betreffende Fach zum letzten Mal unterrichtet wird, oder zu Beginn des folgenden Semesters. <a id="art-8"></a>
+<sup>4</sup> Prüfungsfrei in die BM2 eintreten können:
 
-## IV B/51/8
+- a. Inhaber eines Eidgenössischen Fähigkeitszeugnisses (EFZ) Kaufleute erweiterte Grundbildung (E-Profil), wenn die Gesamtnote mindestens 4,8 ist;
+- b. Inhaber eines EFZ für Detailhandelsfachleute oder Kaufleute B-Profil, wenn die Gesamtnote mindestens 5,0 beträgt und ein Nachweis oder eine Prüfung über genügend Kenntnisse in Französisch und Rechnungswesen erbracht wird.
 
-## 2 Ein Prüfungsfach kann vor dem Ende der Ausbildung geprüft werden, sofern es ein oder zwei Jahre vor der Beendigung der Berufsmaturitätsschule abgeschlossen wird. Die Prüfung findet gegen Ende des Semesters, in dem das Fach unterrichtet wird, oder zu Beginn des Folgesemesters statt.
+### Art. 5 Ergebnisse <a id="art-5"></a>
 
-### Art. 9 Prüfungsablauf 1 Die Abschlussprüfungen werden von den Fachlehrkräften erstellt und durchgeführt. Sie bewerten die Prüfungen gemäss den schulspezifischen Wegleitungen. 2 Externe Experten kontrollieren die Rechtmässigkeit der Durchführung und der Bewertungen der mündlichen und schriftlichen Prüfungen. 3 Als Experten amten Lehrpersonen von der Sekundarstufe II, von höheren Fachschulen oder von Fachhochschulen. Sie werden auf Vorschlag der Prüfungsleitungen von der Berufsbildungskommission gewählt. <a id="art-9"></a>
+<sup>1</sup> Die Ergebnisse werden den Kandidatinnen und Kandidaten schriftlich mitgeteilt.
 
-### Art. 10 Zulassung Zugelassen zu den Prüfungen wird, wer den Unterricht regelmässig besucht hat. <a id="art-10"></a>
+## 2. Promotion
 
-### Art. 11 Aufgebot Die Prüfungsleitungen bieten die Kandidatinnen und Kandidaten mindestens einen Monat vor den Abschlussprüfungen schriftlich auf. <a id="art-11"></a>
+### Art. 6 Zeitpunkt <a id="art-6"></a>
 
-### Art. 12 Verhinderung 1 Ist eine Kandidatin oder ein Kandidat an der Teilnahme an einer Berufsmaturitätsprüfung verhindert, so muss die Prüfungsleitung unverzüglich informiert werden. Bei Krankheit oder Unfällen ist der Prüfungsleitung so bald als möglich ein Arztzeugnis einzureichen. Bei dienstlichen Verpflichtungen hat die Kandidatin oder der Kandidat rechtzeitig ein entsprechendes Urlaubsgesuch an die militärische Vorgesetztenstelle einzureichen. 2 Kandidatinnen und Kandidaten, die aus entschuldbaren Gründen die Prüfung oder einen Teil davon nicht ablegen, erhalten von der Prüfungsleitung die Gelegenheit, die Prüfung zum nächstmöglichen Zeitpunkt abzulegen bzw. zu ergänzen. Andernfalls wird die Note 1,0 gesetzt. <a id="art-12"></a>
+<sup>1</sup> Am Ende jedes Semesters wird aufgrund der Zeugnisnoten über die Promotion entschieden.
 
-### Art. 13 Ausschluss Die Prüfungsaufgaben sind von den Kandidatinnen und Kandidaten selbstständig unter Aufsicht zu lösen. Wer unerlaubte Hilfsmittel benützt oder sich <a id="art-13"></a>
+<sup>2</sup> Die Aufnahme in das erste Semester der BM2 erfolgt provisorisch.
 
-## IV B/51/8
+### Art. 7 Bedingungen für die Promotion <a id="art-7"></a>
 
-## andere Unredlichkeiten zuschulden kommen lässt, wird von den Prüfungen ausgeschlossen. Die Prüfungsleitung entscheidet über den Ausschluss.
+<sup>1</sup> Entscheidend für die Promotion sind alle Noten des Berufsmaturitätszeugnisses.
 
-### Art. 14 Prüfungsstoff Der Prüfungsstoff richtet sich nach den Lehrplänen und den eidgenössischen Vorschriften und ist in den Wegleitungen beschrieben. <a id="art-14"></a>
+<sup>2</sup> Die Promotion in das nächste Semester erfolgt, wenn:
 
-### Art. 15 Noten 1 Die Erfahrungsnote ist der Durchschnitt aus den letzten zwei Semesterzeugnissen. 2 Die Fachnote in den Prüfungsfächern ist der Durchschnitt des Prüfungsergebnisses und der Erfahrungsnote, auf eine Dezimalstelle gerundet. 3 In den Fächern, die nicht geprüft werden, gilt die Erfahrungsnote als Fachnote, auf eine Dezimalstelle gerundet. 4 Die Gesamtnote der Abschlussprüfung ist der Durchschnitt aus allen Fachnoten, auf eine Dezimalstelle gerundet. <a id="art-15"></a>
+- a. der Unterricht regelmässig besucht wurde;
+- b. der Durchschnitt der Fachnoten mindestens 4,0 beträgt;
+- c. höchstens zwei Fachnoten unter 4,0 liegen;
+- d. die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert 2,0 nicht über steigt.
 
-### Art. 16 Bedingungen für das Bestehen Die Prüfung gilt als bestanden, wenn die Gesamtnote 4,0 nicht unterschritten wird, nicht mehr als zwei Noten unter 4,0 liegen und die Differenz der ungenügenden Noten von der Note 4,0 nicht mehr als 2,0 beträgt. <a id="art-16"></a>
+<sup>3</sup> Wer diese Voraussetzungen nicht erfüllt, wird provisorisch promoviert, jedoch nur ein Mal während der gesamten Ausbildung.
 
-### Art. 17 Ergebnisse 1 Die ermittelten Fachnoten sowie die Gesamtnote werden den Kandidatinnen und Kandidaten durch die Prüfungsleitungen eröffnet. 2 Die Bildungsdirektorin oder der Bildungsdirektor und die Rektorin oder der Rektor unterschreiben das Berufsmaturitätszeugnis. <a id="art-17"></a>
+<sup>4</sup> Wird die Promotion definitiv nicht erreicht, so kann das Schuljahr wiederholt werden. Bei der BM1 kann stattdessen in die Grundbildung gewechselt werden.
 
-### Art. 18 Erteilung des Fähigkeitszeugnisses Bei nicht bestandener Berufsmaturität wird das Eidgenössische Fähigkeitszeugnis erteilt, wenn die Bedingungen für dessen Erwerb erfüllt sind. <a id="art-18"></a>
+## 3. Abschluss
 
-### Art. 19 Wiederholung 1 Die Berufsmaturitätsprüfung kann einmal wiederholt werden. Dabei werden nur die Fächer geprüft, in denen beim ersten Versuch eine ungenü- <a id="art-19"></a>
+### Art. 8 Zeitpunkt <a id="art-8"></a>
 
-## IV B/51/8
+<sup>1</sup> Die Berufsmaturitätsprüfungen in den einzelnen Fächern finden in der Regel am Ende desjenigen Semesters statt, in dem das betreffende Fach zum letzten Mal unterrichtet wird, oder zu Beginn des folgenden Semesters.
 
-## gende Fachnote erreicht wurde. Die Wiederholung findet frühestens nach einem und spätestens nach drei Jahren statt. 2 Falls der Unterricht zur Vorbereitung der Wiederholungsprüfungen noch einmal besucht wird, können die entsprechenden Erfahrungsnoten auf Wunsch der Kandidatinnen und Kandidaten mitgezählt werden. Andernfalls zählt nur die Prüfungsnote.
+<sup>2</sup> Ein Prüfungsfach kann vor dem Ende der Ausbildung geprüft werden, sofern es ein oder zwei Jahre vor der Beendigung der Berufsmaturitätsschule ab geschlossen wird. Die Prüfung findet gegen Ende des Semesters, in dem das Fach unterrichtet wird, oder zu Beginn des Folgesemesters statt.
 
-### Art. 20 Prüfungsbericht Die Prüfungsleitung erstellt zuhanden der Berufsbildungskommission einen Prüfungsbericht. <a id="art-20"></a>
+<sup>3</sup> Die Berufsmaturitätsprüfungen der BM2 finden in allen Fächern am Ende des zweiten Semesters statt.
 
-### Art. 21 Rechtsmittel Entscheide aufgrund dieses Reglements können innert zehn Tagen mit Beschwerde beim Departement Bildung und Kultur angefochten werden. <a id="art-21"></a>
+### Art. 9 Prüfungsablauf <a id="art-9"></a>
 
-### Art. 22 Inkrafttreten Dieses Reglement tritt am 1. März 2009 in Kraft und ersetzt das Reglement vom 13. März 2001 über die Durchführung der Abschlussprüfungen der Berufsmaturitätsschulen. <a id="art-22"></a>
+<sup>1</sup> Die Abschlussprüfungen werden von den Fachlehrkräften erstellt und durchgeführt. Sie bewerten die Prüfungen gemäss den schulspezifischen Wegleitungen.
+
+<sup>2</sup> Externe Experten kontrollieren die Rechtmässigkeit der Durchführung und der Bewertungen der mündlichen und schriftlichen Prüfungen.
+
+<sup>3</sup> Als Experten amten Lehrpersonen von der Sekundarstufe II, von höheren Fachschulen oder von Fachhochschulen. Sie werden auf Vorschlag der Prüfungsleitungen von der Berufsbildungskommission gewählt.
+
+### Art. 10 Zulassung <a id="art-10"></a>
+
+<sup>1</sup> Zugelassen zu den Prüfungen wird, wer den Unterricht regelmässig besucht hat.
+
+### Art. 11 Aufgebot <a id="art-11"></a>
+
+<sup>1</sup> Die Prüfungsleitungen bieten die Kandidatinnen und Kandidaten mindestens einen Monat vor den Abschlussprüfungen schriftlich auf.
+
+### Art. 12 Verhinderung <a id="art-12"></a>
+
+<sup>1</sup> Ist eine Kandidatin oder ein Kandidat an der Teilnahme an einer Berufsmaturitätsprüfung verhindert, so muss die Prüfungsleitung unverzüglich informiert werden. Bei Krankheit oder Unfällen ist der Prüfungsleitung so bald als möglich ein Arztzeugnis einzureichen. Bei dienstlichen Verpflichtungen hat die Kandidatin oder der Kandidat rechtzeitig ein entsprechendes Urlaubsgesuch an die militärische Vorgesetztenstelle einzureichen.
+
+<sup>2</sup> Kandidatinnen und Kandidaten, die aus entschuldbaren Gründen die Prüfung oder einen Teil davon nicht ablegen, erhalten von der Prüfungsleitung die Gelegenheit, die Prüfung zum nächstmöglichen Zeitpunkt abzulegen bzw. zu ergänzen. Andernfalls wird die Note 1,0 gesetzt.
+
+### Art. 13 Ausschluss <a id="art-13"></a>
+
+<sup>1</sup> Die Prüfungsaufgaben sind von den Kandidatinnen und Kandidaten selbstständig unter Aufsicht zu lösen. Wer unerlaubte Hilfsmittel benützt oder sich andere Unredlichkeiten zuschulden kommen lässt, wird von den Prüfungen ausgeschlossen. Die Prüfungsleitung entscheidet über den Ausschluss.
+
+### Art. 14 Prüfungsstoff <a id="art-14"></a>
+
+<sup>1</sup> Der Prüfungsstoff richtet sich nach den Lehrplänen und den eidgenössischen Vorschriften und ist in den Wegleitungen beschrieben.
+
+### Art. 15 Noten <a id="art-15"></a>
+
+<sup>1</sup> Die Erfahrungsnote ist der Durchschnitt aus den letzten zwei Semesterzeugnissen.
+
+<sup>2</sup> Die Fachnote in den Prüfungsfächern ist der Durchschnitt des Prüfungsergebnisses und der Erfahrungsnote, auf eine Dezimalstelle gerundet.
+
+<sup>3</sup> In den Fächern, die nicht geprüft werden, gilt die Erfahrungsnote als Fachnote, auf eine Dezimalstelle gerundet.
+
+<sup>4</sup> Die Gesamtnote der Abschlussprüfung ist der Durchschnitt aus allen Fachnoten, auf eine Dezimalstelle gerundet.
+
+### Art. 16 Bedingungen für das Bestehen <a id="art-16"></a>
+
+<sup>1</sup> Die Prüfung gilt als bestanden, wenn die Gesamtnote 4,0 nicht unterschritten wird, nicht mehr als zwei Noten unter 4,0 liegen und die Differenz der ungenügenden Noten von der Note 4,0 nicht mehr als 2,0 beträgt.
+
+### Art. 17 Ergebnisse <a id="art-17"></a>
+
+<sup>1</sup> Die ermittelten Fachnoten sowie die Gesamtnote werden den Kandidatinnen und Kandidaten durch die Prüfungsleitungen eröffnet.
+
+<sup>2</sup> Die Bildungsdirektorin oder der Bildungsdirektor und die Rektorin oder der Rektor unterschreiben das Berufsmaturitätszeugnis.
+
+### Art. 18 Erteilung des Fähigkeitszeugnisses <a id="art-18"></a>
+
+<sup>1</sup> Bei nicht bestandener Berufsmaturität wird das Eidgenössische Fähigkeitszeugnis erteilt, wenn die Bedingungen für dessen Erwerb erfüllt sind.
+
+### Art. 19 Wiederholung <a id="art-19"></a>
+
+<sup>1</sup> Die Berufsmaturitätsprüfung kann einmal wiederholt werden. Dabei werden nur die Fächer geprüft, in denen beim ersten Versuch eine ungenügende Fachnote erreicht wurde. Die Wiederholung findet frühestens nach einem und spätestens nach drei Jahren statt.
+
+<sup>2</sup> Falls der Unterricht zur Vorbereitung der Wiederholungsprüfungen noch einmal besucht wird, können die entsprechenden Erfahrungsnoten auf Wunsch der Kandidatinnen und Kandidaten mitgezählt werden. Andernfalls zählt nur die Prüfungsnote.
+
+### Art. 20 Prüfungsbericht <a id="art-20"></a>
+
+<sup>1</sup> Die Prüfungsleitung erstellt zuhanden der Berufsbildungskommission einen Prüfungsbericht.
+
+### Art. 21 Rechtsmittel <a id="art-21"></a>
+
+<sup>1</sup> Entscheide aufgrund dieses Reglements können innert zehn Tagen mit Beschwerde beim Departement Bildung und Kultur angefochten werden.
+
+### Art. 22 Inkrafttreten <a id="art-22"></a>
+
+<sup>1</sup> Dieses Reglement tritt am 1. März 2009 in Kraft und ersetzt das Reglement vom 13. März 2001 über die Durchführung der Abschlussprüfungen der Berufsmaturitätsschulen.
+
+SBE XI/2 105
