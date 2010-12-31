@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -39,6 +39,7 @@
 | [817.064](817.064%20Verordnung%20des%20EDI%20%C3%BCber%20kombinierte%20Warnhinweise%20auf%20Tabakprodukten.md) | Verordnung des EDI vom 10. Dezember 2007 über kombinierte Warnhinweise auf Tabakprodukten |  | 2008-01-01 | 2008-01-01 ([AS 2007 7111](https://fedlex.data.admin.ch/eli/oc/2007/930)) |
 | [817.190](817.190%20Verordnung%20%C3%BCber%20das%20Schlachten%20und%20die%20Fleischkontrolle%20%28VSFK%29.md) | Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK) | VSFK | 2006-01-01 | 2011-01-01 ([AS 2010 2313](https://fedlex.data.admin.ch/eli/oc/2010/333)) |
 | [817.190.1](817.190.1%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Hygiene%20beim%20Schlachten%20%28VHyS%29.md) | Verordnung des EVD über die Hygiene beim Schlachten (VHyS) | VHyS | 2006-01-01 | 2009-01-01 ([AS 2008 5173](https://fedlex.data.admin.ch/eli/oc/2008/724)) |
+| [817.190.4](817.190.4%20Schlachtgewichtsverordnung%20des%20EVD%20%28SGV%29.md) | Schlachtgewichtsverordnung des EVD (SGV) | SGV | 1995-07-01 | 2011-01-01 ([AS 2010 5511](https://fedlex.data.admin.ch/eli/oc/2010/788)) |
 | [817.45](817.45%20Verordnung%20%C3%BCber%20die%20Lebensmittelkontrolle%20in%20der%20Armee%20%28VLKA%29.md) | Verordnung vom 8. Dezember 1997 über die Lebensmittelkontrolle in der Armee (VLKA) | VLKA | 1998-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [817.451](817.451%20Verordnung%20%C3%BCber%20die%20Lebensmittel-Selbstkontrolle%20in%20der%20Armee%20und%20ihre%20%C3%9Cberpr%C3%BCfung.md) | Verordnung vom 22. Januar 1998 über die Lebensmittel-Selbstkontrolle in der Armee und ihre Überprüfung |  | 1998-02-01 | 1998-02-01 ([AS 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
 | [817.49](817.49%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Anforderungen%20an%20ausgewiesene%20Pilzfachleute%20%28Pilzfachleute-Verordnung%29.md) | Verordnung des EDI vom 26. Juni 1995 über die Anforderungen an ausgewiesene Pilzfachleute (Pilzfachleute-Verordnung) |  | 1995-07-01 | 2006-01-01 ([AS 2005 6641](https://fedlex.data.admin.ch/eli/oc/2005/817)) |
