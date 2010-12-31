@@ -30,5 +30,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [800.000](800.000%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2005-04-25 | 2007-01-01 |
+| [800.000](800.000%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2005-04-25 | 2011-01-01 |
 | [800.010](800.010%20Verordnung%20zum%20Gesundheitsgesetz%20%28V%20GesG%29.md) | Verordnung zum Gesundheitsgesetz | V GesG | 2004-10-25 | 2010-06-14 |
