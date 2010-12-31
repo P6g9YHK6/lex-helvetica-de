@@ -4,7 +4,7 @@ nr: "31"
 title: "Geschäftsordnung des Kantonsrates"
 short: "GOKR"
 link: "https://srl.lu.ch/app/de/texts_of_law/31"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Dekret"
 adopted: "2015-03-16"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 31 Geschäftsordnung für den Kantonsrat 
 
-## vom 28. Juni 1976* (Stand 1. August 2008)
+## vom 28. Juni 1976* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 11 Absatz 2 und 88a des Kantonsratsgesetzes vom 28. Juni 1976[^vom_28_juni_1976_stand_1_august_2008-1],[^vom_28_juni_1976_stand_1_august_2008-2] nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975
+gestützt auf die §§ 11 Absatz 2 und 88a des Kantonsratsgesetzes vom 28. Juni 1976[^vom_28_juni_1976_stand_1_januar_2011-1],[^vom_28_juni_1976_stand_1_januar_2011-2] nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975
 
 beschliesst:
 
-[^vom_28_juni_1976_stand_1_august_2008-1]: SRL Nr. 30
-[^vom_28_juni_1976_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264). 
+[^vom_28_juni_1976_stand_1_januar_2011-1]: SRL Nr. 30
+[^vom_28_juni_1976_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264). 
 
 ## I. Vereidigungen
 
@@ -30,17 +30,19 @@ beschliesst:
 
 #### § 1 <a id="art-1"></a>
 
-2
+Gemeinsame Vorschriften
+
+<sup>1</sup> Wer vom Kantonsrat[^art_1-1]  zu vereidigen ist, leistet vor dem versammelten Rat den Amtseid oder das Amtsgelübde.
+
+<sup>2</sup> Während der Vereidigung stehen alle Anwesenden.
+
+[^art_1-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1, 5–7, 9, 10d, 14, 16–18, 20, 22, 23, 30, 32–34, 36, 38, 54, 55, 59, 61, 62, 64, 66–68, 70–72, 74–76 und 78 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
 #### § 2 <a id="art-2"></a>
 
-Amtseid
-
-<sup>1</sup> Der Präsident verliest die folgende Eidesformel: «Sie schwören, die Rechte und Freiheiten des Volkes zu achten, die Verfassung und die Gesetze zu befolgen und die Pflichten Ihres Amtes gewissenhaft zu erfüllen.»[^art_2-1]
+2
 
 <sup>2</sup> Wer den Amtseid ablegt, spricht nach dem Verlesen der Eidesformel mit den erhobenen Schwörfingern der rechten Hand: «Das alles schwöre ich, so wahr mir Gott helfe.»
-
-[^art_2-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264).
 
 #### § 3 <a id="art-3"></a>
 
@@ -134,7 +136,7 @@ Der Aufsichts- und Kontrollkommission sowie der Planungs- und Finanzkommission k
 
 [^aufgaben_der_anderen_ständigen_kommissio-1]: Gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137), wurden die Sachüberschrift und Absatz 1 neu gefasst. 
 
-### 25
+### 26
 
 #### § 10a[^art_10a-1] <a id="art-10a"></a>
 
@@ -148,9 +150,11 @@ Der Aufsichts- und Kontrollkommission sowie der Planungs- und Finanzkommission k
 
 ### Mitberichte und Zusammenarbeit
 
+### 28
+
 #### § 10b[^art_10b-1] <a id="art-10b"></a>
 
-<sup>1</sup> Die Kommissionen nehmen zuhanden der Planungs- und Finanzkommission zum Voranschlag, zum Integrierten Finanz- und Aufgabenplan, zur Staatsrechnung und zum Jahresbericht Stellung, soweit es ihren Sachbereich betrifft. Zudem können sie Mitberichte abgeben zu Vorlagen, die anderen Kommissionen zur Vorberatung zugewiesen wurden.
+<sup>1</sup> Die Kommissionen nehmen zuhanden der Planungs- und Finanzkommission zum Aufgaben- und Finanzplan, zum Voranschlag und zum Jahresbericht mit der Jahresrechnung Stellung, soweit es ihren Sachbereich betrifft. Zudem können sie Mitberichte abgeben zu Vorlagen, die anderen Kommissionen zur Vorberatung zugewiesen wurden.
 
 <sup>2</sup> Die Kommissionen können zu Vorlagen, die ihnen zur Vorberatung zugewiesen wurden, bei anderen Kommissionen Mitberichte einholen.
 
@@ -186,9 +190,9 @@ Der Aufsichts- und Kontrollkommission sowie der Planungs- und Finanzkommission k
 
 [^art_11-1]: Aufgehoben durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
 
-## §§ 12–13a [^12_13a_31-1]
+## §§ 12–13a [^12_13a_33-1]
 
-[^12_13a_31-1]: Aufgehoben durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
+[^12_13a_33-1]: Aufgehoben durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
 
 ## 3. Spezialkommissionen
 
@@ -202,9 +206,9 @@ Bestellung Der Kantonsrat kann für die Vorberatung von Sachgeschäften ausnahms
 
 [^art_15-1]: Aufgehoben durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
 
-## 4. Sekretariat [^4_sekretariat_34-1]
+## 4. Sekretariat [^4_sekretariat_36-1]
 
-[^4_sekretariat_34-1]: Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
+[^4_sekretariat_36-1]: Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
 
 ### 7
 
@@ -268,7 +272,7 @@ Gottesdienste
 
 ## 2. Traktandenliste
 
-### 43
+### 45
 
 #### § 23 <a id="art-23"></a>
 
@@ -562,11 +566,11 @@ Gliederung des Ratsprotokolls, Sachregister
 
 16
 
-b. die folgenden Beratungsunterlagen im Wortlaut: Entwürfe zu Verfassungsänderungen, Gesetzen, Dekreten und Kantonsratsbeschlüssen<sup>50</sup> Botschaften des Regierungsrates Planungsberichte besondere Rechenschaftsberichte parlamentarische Vorstösse c. die Handhabung der Geschäftsordnung: Ordnungsanträge und ihre Erledigung durch Abstimmung oder Rückzug Ordnungsrufe d. die Behandlung der Sachgeschäfte: Bezeichnung des Geschäftes alle Anträge Verlauf der Beratung und Beschlussfassung: Redner, Inhalt der Voten nach Absatz 2, Erledigung der Anträge durch Abstimmung oder Rückzug bei offenen Abstimmungen die Stimmenzahlen, sofern diese ermittelt werden bei geheimen Abstimmungen: die Zahl der ausgeteilten, eingegangenen, leeren, ungültigen und gültigen Stimmzettel; das massgebende Mehr; Inhalt der Stimmzettel; Abstimmungsergebnis Beschlüsse, die nicht in der Gesetzessammlung oder im Kantonsblatt veröffentlicht werden, im endgültigen, bereinigten Wortlaut e. die Behandlung der Wahlgeschäfte: Bezeichnung des Geschäftes alle Vorschläge Verlauf der Beratung: Redner und Inhalt der Voten nach Absatz 2 für jeden Wahlgang: die Zahl der ausgeteilten, eingegangenen, leeren, ungültigen und gültigen Stimmzettel; das massgebende Mehr; die Stimmenzahlen der Kandidaten die Gewählten f. die Kommissionsbestellungen g. die Vereidigungen h. Protokollerklärungen und Gegenerklärungen, persönliche Erklärungen und Richtigstellungen i. weitere Angaben, die von Bedeutung sind.
+b. die folgenden Beratungsunterlagen im Wortlaut: Entwürfe zu Verfassungsänderungen, Gesetzen, Dekreten und Kantonsratsbeschlüssen<sup>52</sup> Botschaften des Regierungsrates Planungsberichte besondere Rechenschaftsberichte parlamentarische Vorstösse c. die Handhabung der Geschäftsordnung: Ordnungsanträge und ihre Erledigung durch Abstimmung oder Rückzug Ordnungsrufe d. die Behandlung der Sachgeschäfte: Bezeichnung des Geschäftes alle Anträge Verlauf der Beratung und Beschlussfassung: Redner, Inhalt der Voten nach Absatz 2, Erledigung der Anträge durch Abstimmung oder Rückzug bei offenen Abstimmungen die Stimmenzahlen, sofern diese ermittelt werden bei geheimen Abstimmungen: die Zahl der ausgeteilten, eingegangenen, leeren, ungültigen und gültigen Stimmzettel; das massgebende Mehr; Inhalt der Stimmzettel; Abstimmungsergebnis Beschlüsse, die nicht in der Gesetzessammlung oder im Kantonsblatt veröffentlicht werden, im endgültigen, bereinigten Wortlaut e. die Behandlung der Wahlgeschäfte: Bezeichnung des Geschäftes alle Vorschläge Verlauf der Beratung: Redner und Inhalt der Voten nach Absatz 2 für jeden Wahlgang: die Zahl der ausgeteilten, eingegangenen, leeren, ungültigen und gültigen Stimmzettel; das massgebende Mehr; die Stimmenzahlen der Kandidaten die Gewählten f. die Kommissionsbestellungen g. die Vereidigungen h. Protokollerklärungen und Gegenerklärungen, persönliche Erklärungen und Richtigstellungen i. weitere Angaben, die von Bedeutung sind.
 
 <sup>2</sup> Vom Inhalt der Voten sind ausser den Anträgen festzuhalten: a. Empfehlungen wie Ablehnung oder Gutheissung von gestellten Anträgen b. die Begründung, soweit sie zum Verständnis der Anträge und Empfehlungen notwendig ist.
 
-<sup>50</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den</sup> §§ 56, 61, 62, 64 und 65 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
+<sup>52</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den</sup> §§ 56, 61, 62, 64 und 65 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
 
 <sup>3</sup> Vom Inhalt der Voten zu parlamentarischen Vorstössen sind nur die Anträge sowie die Empfehlungen zu gestellten Anträgen festzuhalten.[^art_56-1]
 
