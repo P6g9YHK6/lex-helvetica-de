@@ -3,52 +3,56 @@ canton: "LU"
 nr: "800a"
 title: "Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800a"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2006-09-11"
 in_force_since: "2007-07-01"
 source_format: "pdf"
 ---
 
-# Nr. 800a Spitalgesetz 
+## Nr. 800a Spitalgesetz 
 
-## vom 11. September 2006* (Stand 1. August 2008)
+## vom 11. September 2006 * (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 27. September 2005[^vom_11_september_2006_stand_1_august_200-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 27. September 2005[^vom_11_september_2006_stand_1_januar_201-1]
 
 beschliesst:
 
-[^vom_11_september_2006_stand_1_august_200-1]: GR 2006 968
+[^vom_11_september_2006_stand_1_januar_201-1]: GR 2006 968
 
 ## A. Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### ,
+
+#### § 1 <a id="art-1"></a>
 
 Zweck Dieses Gesetz bezweckt, a. die Gewährleistung einer wirksamen, zweckmässigen und wirtschaftlichen Spitalversorgung für die Kantonseinwohnerinnen und -einwohner, b. die Verselbständigung der kantonalen Spitäler.
 
-### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
 Spitalversorgung Die Spitalversorgung umfasst a. ambulante und stationäre Leistungen, b. weitere Leistungen, die den Spitälern durch Gesetz, Verträge, Leistungsaufträge und Leistungsvereinbarungen übertragen werden, wie die Sicherstellung der Notfallversorgung, die Aus- und Weiterbildung, Lehre und Forschung sowie Nebenleistungen.
 
-### § 3 <a id="art-3"></a>
+#### § 3 <a id="art-3"></a>
 
 2
 
-### § 4 <a id="art-4"></a>
+### die Spitalplanung (§ 2 Unterabs. a EGKVG).
 
-Spitalplanung und Spitalliste Für die Spitalplanung und die Spitalliste gelten die Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_4-1] und des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_4-2] (EGKVG). Insbesondere genehmigt der Kantonsrat[^art_4-3] die Spitalplanung (§ 2 Unterabs. a EGKVG).
+#### § 4 <a id="art-4"></a>
+
+Spitalplanung und Spitalliste Für die Spitalplanung und die Spitalliste gelten die Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_4-1] und des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_4-2] (EGKVG). Insbesondere genehmigt der Kantonsrat[^art_4-3]
 
 [^art_4-1]: SR 832.10
 [^art_4-2]: SRL Nr. 865
 [^art_4-3]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 4, 7, 12, 13, 21, 24 und 28 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
-### § 5 <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
-Vereinbarungen mit nichtkantonalen Spitälern Der Regierungsrat kann mit nichtkantonalen Spitälern im Sinn der §§ 7 ff. Vereinbarungen abschliessen und ihnen darin Leistungsaufträge erteilen, sofern sie in die Spitalliste aufgenommen wurden. Die §§ 9, 10, 11 Absatz 1, 12 Unterabsatz b, 13 Unterabsätze a– c, 14, 20, 23, 24, 27 und 35 sind sinngemäss anwendbar.
+Vereinbarungen mit nichtkantonalen Spitälern Der Regierungsrat kann mit nichtkantonalen Spitälern im Sinn der §§ 7 ff. Vereinbarungen abschliessen und ihnen darin Leistungsaufträge erteilen, sofern sie in die Spitalliste aufgenommen wurden. Die §§ 9, 10, 11 Absatz 1, 12 Unterabsatz b, 13 Unterabsätze a-c, 14, 20, 23, 24, 27 und 35 sind sinngemäss anwendbar.
 
-### § 6 <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
 Aufnahmepflicht
 
@@ -98,13 +102,15 @@ Der Regierungsrat erteilt jedem Unternehmen in Übereinstimmung mit den §§ 1 U
 
 ## 1. Kantonale Behörden
 
-### § 12 <a id="art-12"></a>
+### das Dotationskapital der Unternehmen fest,
 
-Kantonsrat Der Kantonsrat a. setzt durch Kantonsratsbeschluss[^art_12-1] das Dotationskapital der Unternehmen fest, b. beschliesst die Globalbudgets für die Unternehmen, c. genehmigt die Eigentumsübertragung der Spitalbauten an die Unternehmen, d. nimmt die Geschäftsberichte der Unternehmen zur Kenntnis.
+#### § 12 <a id="art-12"></a>
+
+Kantonsrat Der Kantonsrat a. setzt durch Kantonsratsbeschluss[^art_12-1] b. beschliesst die Globalbudgets für die Unternehmen, c. genehmigt die Eigentumsübertragung der Spitalbauten an die Unternehmen, d. nimmt die Geschäftsberichte der Unternehmen zur Kenntnis.
 
 [^art_12-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt. 
 
-### § 13 <a id="art-13"></a>
+#### § 13 <a id="art-13"></a>
 
 Regierungsrat Der Regierungsrat a. erteilt den Unternehmen die Leistungsaufträge und entscheidet über allfällige Abänderungen der Leistungsaufträge, b. setzt bei Fehlen einer Leistungsvereinbarung die Leistungen und die Einzelheiten der Leistungserfüllung fest, c. stellt dem Kantonsrat Antrag zur Festsetzung des Dotationskapitals und zu den Globalbudgets, d. schliesst mit den Unternehmen die Verträge zur Eigentumsübertragung der Spitalbauten ab, e. genehmigt die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen, f. genehmigt die Jahresrechnungen der Unternehmen, g. wählt den Präsidenten oder die Präsidentin sowie die weiteren Mitglieder der Spitalräte und legt deren Entschädigung fest, h. spricht die Entlastung der Spitalräte aus, i. wählt die Revisionsstelle, j. genehmigt Tarifverträge im Sinn des KVG und setzt bei Fehlen eines Tarifvertrages die Tarife fest.
 
@@ -226,7 +232,9 @@ Finanz- und Entwicklungsplan
 
 <sup>1</sup> Jedes Unternehmen erstellt einen Finanz- und Entwicklungsplan. Dieser umfasst alle Bereiche, die in die Jahresrechnung aufgenommen werden, und gibt Auskunft über die mittelfristige Entwicklung der Leistungen und Ressourcen. Der Finanz- und Entwicklungsplan ist jährlich zu aktualisieren.
 
-<sup>2</sup> Die Unternehmen bringen dem Gesundheits- und Sozialdepartement ihre Finanz- und Entwicklungspläne rechtzeitig zur Kenntnis. Diese dienen als Grundlage für den Integrierten Finanz- und Aufgabenplan des Kantons.
+<sup>2</sup> Die Unternehmen bringen dem Gesundheits- und Sozialdepartement ihre Finanz- und Entwicklungspläne rechtzeitig zur Kenntnis. Diese dienen als Grundlage für den Aufgaben- und Finanzplan des Kantons.[^art_26-1]
+
+[^art_26-1]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
 
 ### 9
 
@@ -260,7 +268,7 @@ Betriebseinrichtungen
 
 10
 
-<sup>2</sup> Soweit das Personalgesetz[^art_30-1] gilt, kann der Spitalrat in einem Personalreglement aus betrieblichen Gründen hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses davon abweichen. Er kann in besonderen Fällen die Begründung des Arbeitsverhältnisses mit zivilrechtlichem Vertrag vorsehen.
+<sup>2</sup> Soweit das Personalgesetz[^art_30-1]  gilt, kann der Spitalrat in einem Personalreglement aus betrieblichen Gründen hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses davon abweichen. Er kann in besonderen Fällen die Begründung des Arbeitsverhältnisses mit zivilrechtlichem Vertrag vorsehen.
 
 <sup>3</sup> Das zuständige Organ kann den Kaderärztinnen und -ärzten bewilligen, in angemessenem Umfang im Namen und auf Rechnung des Unternehmens privatärztlich tätig zu sein.
 
@@ -276,22 +284,29 @@ Allgemeines
 
 <sup>2</sup> Kann der Gesundheits- und Spitalgesetzgebung keine Regelung entnommen werden, sind die Bestimmungen des Privatrechts anzuwenden.
 
-### 11
+### § 32 <a id="art-32"></a>
 
-#### § 32 <a id="art-32"></a>
+Rechtsstellung der Patientinnen und Patienten
+
+<sup>1</sup> Das Rechtsverhältnis zwischen den Patientinnen und Patienten und den Unternehmen ist öffentlich-rechtlich.
+
+<sup>2</sup> Die Unternehmen sorgen für einen hinreichenden Schutz der Patientenrechte. Namentlich sind die Aufklärungspflicht, das Selbstbestimmungsrecht und das Einsichtsrecht in die eigene Krankengeschichte zu beachten. Die Unternehmen regeln die Rechte und Pflichten ihrer Patientinnen und Patienten in ihren Patientenreglementen.
+
+<sup>3</sup> Unheilbar kranke und sterbende Patientinnen und Patienten haben Anspruch auf eine angepasste Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach den Grundsätzen der Palliativmedizin und -pflege.
+
+<sup>4</sup> Die Patientinnen und Patienten tragen im Rahmen ihrer Möglichkeiten zum guten Verlauf ihrer Behandlung bei. Insbesondere erteilen sie dem Spitalarzt oder der Spitalärztin möglichst vollständige Auskunft über ihren Gesundheitszustand und befolgen die Anordnungen, in die sie eingewilligt haben.
+
+### 11
 
 #### § 33 <a id="art-33"></a>
 
-Haftung
-
-<sup>1</sup> Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 1988[^art_33-1]. Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren geltend zu machen.
+griff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren geltend zu machen.
 
 <sup>2</sup> Die Unternehmen haften für ihre Verbindlichkeiten ausschliesslich mit dem eigenen Vermögen. Sie schliessen entsprechend der Art und des Umfangs der Risiken eine Haftpflichtversicherung ab.
 
-<sup>3</sup> Die Mitglieder des Spitalrates haften dem Unternehmen für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche sind vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_33-2] geltend zu machen.
+<sup>3</sup> Die Mitglieder des Spitalrates haften dem Unternehmen für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche sind vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_33-1]  geltend zu machen.
 
-[^art_33-1]: SRL Nr. 23
-[^art_33-2]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_33-1]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 #### § 34 <a id="art-34"></a>
 
@@ -305,37 +320,33 @@ Rechtsschutz
 
 ## C. Schlussbestimmungen
 
-### § 35 <a id="art-35"></a>
+### sinn-
 
-Ergänzendes Recht Soweit dieses Gesetz keine Bestimmungen über das Globalbudget enthält, gelten die §§ 1, 3, 7–10, 12 und 14–33 des Staatsbeitragsgesetzes vom 17. September 1996[^art_35-1] sinngemäss.
+#### § 35 <a id="art-35"></a>
+
+Ergänzendes Recht Soweit dieses Gesetz keine Bestimmungen über das Globalbudget enthält, gelten die §§ 1, 3, 7–10, 12 und 14–33 des Staatsbeitragsgesetzes vom 17. September 1996[^art_35-1] gemäss.
 
 [^art_35-1]: SRL Nr. 601
 
-### § 36 <a id="art-36"></a>
+#### § 36 <a id="art-36"></a>
 
 12
 
-<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes legt der Regierungsrat für jedes Unternehmen eine Eröffnungsbilanz fest und wählt die Spitalräte.
-
-<sup>3</sup> Über Verwaltungsbeschwerden, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, entscheidet der jeweils zuständige Spitalrat.
-
-### Aufhebung von Bestimmungen
+### Aufhebung von Bestimmungen werden aufgeho-
 
 #### § 37 <a id="art-37"></a>
 
-Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^art_37-1] werden aufgehoben.
+Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^art_37-1] ben.
 
 [^art_37-1]: SRL Nr. 800
 
-### Änderung von Erlassen
+### Änderung von Erlassen geändert: 15 , . 16
 
 #### § 38 <a id="art-38"></a>
 
-Folgende Erlasse werden gemäss Anhang[^art_38-1] geändert: a. Personalgesetz vom 26. Juni 2001[^art_38-2], b. Finanzhaushaltgesetz vom 13. September 1977[^art_38-3].
+Folgende Erlasse werden gemäss Anhang[^art_38-1] a. Personalgesetz vom 26. Juni 2001 b. Finanzhaushaltgesetz vom 13. September 1977
 
 [^art_38-1]: Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
-[^art_38-2]: SRL Nr. 51
-[^art_38-3]: SRL Nr. 600
 
 ### Weitergeltendes Recht
 
