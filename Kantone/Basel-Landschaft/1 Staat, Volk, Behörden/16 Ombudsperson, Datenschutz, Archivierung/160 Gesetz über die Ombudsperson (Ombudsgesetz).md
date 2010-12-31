@@ -4,224 +4,202 @@ nr: "160"
 title: "Gesetz über die Ombudsperson"
 short: "Ombudsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/160"
-version_date: "2009-07-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1988-06-23"
 in_force_since: "2002-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+# Gesetz über den Ombudsman
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+Vom 23.06.1988 (Stand 01.01.2011)
 
-Erlasstitel Gesetz
+Der Landrat des Kantons Basel-Landschaft,
 
-über den Ombudsman
+gestützt auf die §§ 88 und 89 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
-SGS-Nr. 160
+beschliesst:[^preamble-2]
 
-GS-Nr. 29.704
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art88)
+[^preamble-2]: In der Volksabstimmung vom 25. September 1988 angenommen.
 
-Erlass-Datum 23. Juni 1988 (Landratsgeschäft 1987/221)
+## 1 Aufgabe und Wirkungsbereich
 
-In Kraft seit 1. Januar 1989
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 29.01.2009 | 36.1129 | 01.07.2009 |
-| 22.02.2001 | 34.185 | 01.04.2002 | Traktandum 3 |
-
-Geändert durch das Gerichtsorganisationsgesetz. 1 2
-
-# Gesetz a. der Landrat, die Einwohnerräte sowie die Einwohner- und Bürgergemein-
-
-deversammlungen;
-
-## über den Ombudsman
-
-- b. alle Behörden hinsichtlich ihrer Rechtssetzungstätigkeit;
-- c. alle Behörden hinsichtlich Rechtsmittelverfahren;
-- d. die Landeskirchen und die vom Kanton anerkannten Religionsgemeinschaf- Vom 23. Juni 1988<sup>1</sup> ten.
-
-## B. Wahl und Dienstverhältnis
-
-GS 29.704
-
-### § 3 Wahl <a id="art-3"></a>
-
-<sup>1</sup> Der Landrat wählt den Ombudsman und dessen Stellvertretung mit dem absolu- Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 88 und 89 der ten Mehr seiner Mitglieder.<sup>1</sup> Eine landrätliche Spezialkommission von 13 Mit- Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984<sup>2</sup>, beschliesst: gliedern bereitet die Wahl vor und stellt Antrag.
-
-<sup>2</sup> Wählbar sind alle mündigen und stimmberechtigten Personen mit Schweizer-
-
-## A. Aufgabe und Wirkungsbereich
-
-bürgerrecht und Wohnsitz im Kanton Basel-Landschaft.
-
-<sup>3</sup> Die Stellvertreterin oder der Stellvertreter wird bei längerer Abwesenheit und in
-
-### § 1 <a id="art-1"></a>
-
-Aufgabe Fällen von Befangenheit des Ombudsman tätig und hat die gleichen Aufgaben und Befugnisse.<sup>2</sup>
+### § 1 Aufgabe <a id="art-1"></a>
 
 <sup>1</sup> Der Ombudsman ist jedem im Verkehr mit der Verwaltung und der Justiz behilflich. Er wirkt in erster Linie auf ein gütliches Einvernehmen hin.
 
-| 2 Er erfüllt diese Aufgabe, indem er: | § 4 | Unvereinbarkeit |
-|---|---|---|
+<sup>2</sup> Er erfüllt diese Aufgabe, indem er:
 
-<sup>1</sup> Der Ombudsman darf kein anderes öffentliches Amt, keine andere Erwerbstäa. über die Rechtmässigkeit, Korrektheit und Zweckmässigkeit der Verwaltung tigkeit und kein Verwaltungsratsmandat ausüben. Er darf auch keine leitende in Kanton und Gemeinden sowie der Justizverfahren wacht und dabei Stellung in einer politischen Partei einnehmen. b. die Verwaltung und die Justiz zu bürgerfreundlichem Verhalten anregt und
-
-<sup>2</sup> Der Landrat kann Ausnahmen bewilligen. sie vor ungerechtfertigten Vorwürfen schützt.
-
-### § 5 Dienstverhältnis <a id="art-5"></a>
+- a. über die Rechtmässigkeit, Korrektheit und Zweckmässigkeit der Verwaltung in Kanton und Gemeinden sowie der Justizverfahren wacht und dabei
+- b. die Verwaltung und die Justiz zu bürgerfreundlichem Verhalten anregt und sie vor ungerechtfertigten Vorwürfen schützt.
 
 ### § 2 Wirkungsbereich <a id="art-2"></a>
 
-<sup>1</sup> Der Landrat legt die Besoldung des Ombudsman und der Stellvertreterin oder
+<sup>1</sup> Der Wirkungsbereich des Ombudsman umfasst:
 
-<sup>1</sup> Der Wirkungsbereich des Ombudsman umfasst: des Stellvertreters fest.<sup>3</sup> a. die Verwaltung des Kantons, einschliesslich den Regierungsrat; 1 bis Die Stellvertreterin oder der Stellvertreter wird nach effektivem Aufwand b. die Verwaltungen der Einwohner- und Bürgergemeinden, einschliesslich die entschädigt.<sup>4</sup> Gemeindebehörden gemäss § 6 Absatz 1 des Gesetzes vom 28. Mai 1970<sup>3</sup>
+- a. die Verwaltung des Kantons, einschliesslich den Regierungsrat;
+- b. die Verwaltungen der Einwohner- und Bürgergemeinden, einschliesslich die Gemeindebehörden gemäss § 6 Absatz 1 des Gesetzes vom 28. Mai 1970[^art_2-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz);
+- c. die kantonalen und kommunalen Anstalten und Betriebe sowie Private und privatrechtliche Organisationen, soweit sie in Erfüllung öffentlich-rechtlicher Aufgaben hoheitlich handeln;
+- d. die richterlichen Behörden, soweit es die Justizverwaltung oder den zeitlichen Ablauf der Justizverfahren betrifft.
 
-<sup>2</sup> Amtssitz ist Liestal. über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz); c. die kantonalen und kommunalen Anstalten und Betriebe sowie Private und
+<sup>2</sup> Dem Wirkungsbereich des Ombudsman sind entzogen:
 
-| privatrechtliche Organisationen, soweit sie in Erfüllung öffentlich-rechtlicher | C. | Organisation |
-|---|---|---|
+- a. der Landrat, die Einwohnerräte sowie die Einwohner- und Bürgergemeindeversammlungen;
+- b. alle Behörden hinsichtlich ihrer Rechtssetzungstätigkeit;
+- c. alle Behörden hinsichtlich Rechtsmittelverfahren;
+- d. die Landeskirchen und die vom Kanton anerkannten Religionsgemeinschaften.
 
-Aufgaben hoheitlich handeln;
+[^art_2-1]: GS 24.293, SGS [180](https://bl.clex.ch/data/180/de/art6)
 
-| d. | die richterlichen Behörden, soweit es die Justizverwaltung oder den zeitlichen | § 6 | Mitarbeiter |
-|---|---|---|---|
+## 2 Wahl und Dienstverhältnis
 
-Ablauf der Justizverfahren betrifft. Der Ombudsman wählt seine Mitarbeiter im Rahmen des vom Landrat bewilligten
+### § 3 Wahl <a id="art-3"></a>
 
-<sup>2</sup> Dem Wirkungsbereich des Ombudsman sind entzogen: Voranschlages. Sie arbeiten ausschliesslich nach seinen Weisungen.
+<sup>1</sup> Der Landrat wählt den Ombudsman und dessen Stellvertretung mit dem absoluten Mehr seiner Mitglieder. Eine landrätliche Spezialkommission von 13 Mitgliedern bereitet die Wahl vor und stellt Antrag.
 
-<sup>1</sup> <sup>Fassung vom 29. Januar 2009 (GS 36.1129), in Kraft seit 1. Juli 2009.</sup>
+<sup>2</sup> Wählbar sind alle mündigen und stimmberechtigten Personen mit Schweizerbürgerrecht und Wohnsitz im Kanton Basel-Landschaft.
 
-| 1 | In der Volksabstimmung vom 25. September 1988 angenommen. | 2 | Ergänzung vom 29. Januar 2009 (GS 36.1129), in Kraft seit 1. Juli 2009. |
-|---|---|---|---|
-| GS 29.276, SGS 100 | Fassung vom 29. Januar 2009 (GS 36.1129), in Kraft seit 1. Juli 2009. |
-| GS 24.293, SGS 180 | Ergänzung vom 29. Januar 2009 (GS 36.1129), in Kraft seit 1. Juli 2009. |
+<sup>3</sup> Die Stellvertreterin oder der Stellvertreter wird bei längerer Abwesenheit und in Fällen von Befangenheit des Ombudsman tätig und hat die gleichen Aufgaben und Befugnisse.
 
-83 - 1.9.2009 3 4
+### § 4 Unvereinbarkeit <a id="art-4"></a>
 
-<sup>3</sup> Die Behörden haben das Recht auf Stellungnahme.
+<sup>1</sup> Der Ombudsman darf kein anderes öffentliches Amt, keine andere Erwerbstätigkeit und kein Verwaltungsratsmandat ausüben. Er darf auch keine leitende Stellung in einer politischen Partei einnehmen.
+
+<sup>2</sup> Der Landrat kann Ausnahmen bewilligen.
+
+### § 5 Dienstverhältnis <a id="art-5"></a>
+
+<sup>1</sup> Der Landrat legt die Besoldung des Ombudsman und der Stellvertreterin oder des Stellvertreters fest.
+
+<sup>1 <sup>bis</sup></sup> Die Stellvertreterin oder der Stellvertreter wird nach effektivem Aufwand entschädigt.
+
+<sup>2</sup> Amtssitz ist Liestal.
+
+## 3 Organisation
+
+### § 6 Mitarbeiter <a id="art-6"></a>
+
+<sup>1</sup> Der Ombudsman wählt seine Mitarbeiter im Rahmen des vom Landrat bewilligten Voranschlages. Sie arbeiten ausschliesslich nach seinen Weisungen.
 
 ### § 7 Ausstand und Stellvertretung <a id="art-7"></a>
 
-<sup>1</sup> Für den Ausstand des Ombudsman gelten sinngemäss die entsprechenden
+<sup>1</sup> Für den Ausstand des Ombudsman gelten sinngemäss die entsprechenden Bestimmungen des Gerichtsorganisationsgesetzes (GOG)[^art_7-1]. Der Ombudsman entscheidet selbst über seinen Ausstand.
 
-| Bestimmungen des Gesetzes vom 22. Februar 20011 über die Organisation der | § 10 | Erledigung |
-|---|---|---|
+<sup>2</sup> Treten der Ombudsman und dessen Stellvertretung in Ausstand, wählt der Landrat auf Antrag des Büros eine Stellvertreterin oder einen Stellvertreter. Für die Wahl ist das einfache Mehr der Stimmenden erforderlich.
 
-Gerichte und der Strafverfolgungsbehörden.<sup>2</sup> Der Ombudsman entscheidet selbst
+[^art_7-1]: GS 34.0161, SGS [170](https://bl.clex.ch/data/170/de)
 
-<sup>1</sup> Der Ombudsman kann: über seinen Ausstand. a. dem Gesuchsteller für sein weiteres Verhalten Rat erteilen;
+## 4 Verfahren
 
-<sup>2</sup> Treten der Ombudsman und dessen Stellvertretung in Ausstand, wählt der b.<sup>1</sup> die Angelegenheit mit den Behörden besprechen und allenfalls Dritte zu Landrat auf Antrag des Büros eine Stellvertreterin oder einen Stellvertreter.<sup>3</sup> Für Besprechungen beiladen; die Wahl ist das einfache Mehr der Stimmenden erforderlich. c. eine schriftliche Empfehlung zuhanden der beteiligten Behörden abgeben. Er stellt diese Empfehlung auch der vorgesetzten Behörde, dem Gesuchsteller und nach seinem Ermessen weiteren Behörden und Beteiligten zu.
+### § 8 Einleitung des Verfahrens <a id="art-8"></a>
 
-## D. Verfahren
+<sup>1</sup> Der Ombudsman wird auf Ersuchen eines Interessierten tätig. Er kann von sich aus tätig werden, wenn er bei seinen Abklärungen feststellt, dass auch Untersuchungen in anderen Bereichen notwendig sind.
 
-1 bis Gibt der Ombudsman einer Behörde eine Empfehlung ab, informiert diese den Ombudsman und allenfalls die Gesuchstellenden in der Regel innert vier Wo-
+<sup>2</sup> Er kann eine laufende oder eine abgeschlossene Angelegenheit untersuchen.
 
-### § 8 <a id="art-8"></a>
+### § 8a Koordination <a id="art-8a"></a>
 
-Einleitung des Verfahrens chen, welche Schlüsse sie daraus zieht.<sup>2</sup>
+<sup>1</sup> Gelangt eine Person mit einem Anliegen, das auch den Zuständigkeitsbereich des Ombudsman berührt, an den Landrat oder eine Kommission des Landrats, erkundigt sich das Büro des Landrats oder die Kommission beim Ombudsman, ob die Angelegenheit bei ihm hängig ist.
 
-<sup>1</sup> Der Ombudsman wird auf Ersuchen eines Interessierten tätig. Er kann von sich <sup>2</sup> Der Ombudsman hat kein Weisungsrecht gegenüber anderen Behörden.<sup>3</sup> aus tätig werden, wenn er bei seinen Abklärungen feststellt, dass auch Untersuchungen in anderen Bereichen notwendig sind.
+<sup>2</sup> Ist die Angelegenheit auch beim Ombudsman hängig, koordinieren das Büro des Landrats oder die Kommission und der Ombudsman das weitere Vorgehen.
 
-### § 11 Unentgeltlichkeit <a id="art-11"></a>
+<sup>3</sup> Mit der Angelegenheit befasst sich in der Regel zuerst:
 
-<sup>2</sup> Er kann eine laufende oder eine abgeschlossene Angelegenheit untersuchen. Die Inanspruchnahme des Ombudsman ist unentgeltlich.
-
-### § 8a<sup>4</sup> Koordination <a id="art-8a"></a>
-
-<sup>1</sup> Gelangt eine Person mit einem Anliegen, das auch den Zuständigkeitsbereich
-
-## E. Berichterstattung
-
-des Ombudsman berührt, an den Landrat oder eine Kommission des Landrats, erkundigt sich das Büro des Landrats oder die Kommission beim Ombudsman,
-
-### § 12 Amts- und Einzelberichte <a id="art-12"></a>
-
-ob die Angelegenheit bei ihm hängig ist.
-
-<sup>1</sup> Der Ombudsman legt dem Landrat jährlich einen schriftlichen Bericht über seine
-
-<sup>2</sup> Ist die Angelegenheit auch beim Ombudsman hängig, koordinieren das Büro Amtstätigkeit vor. Er stellt diesen auch den Gemeinde- und Bürgerräten zu. des Landrats oder die Kommission und der Ombudsman das weitere Vorgehen.
-
-<sup>2</sup> Er weist unter anderem auf Mängel im geltenden Recht und in der Verwal-
-
-<sup>3</sup> Mit der Angelegenheit befasst sich in der Regel zuerst: tungstätigkeit hin und schlägt Verbesserungen vor. a. der Ombudsman bei Einzelfallanliegen;
-
-<sup>3</sup> Der Amtsbericht bedarf der Genehmigung durch den Landrat. b. der Landrat oder seine Kommission bei Anliegen genereller Art.
-
-<sup>4</sup> Der Ombudsman kann jederzeit dem Landrat, dem Regierungsrat, dem Kantonsgericht und den Gemeindebehörden Einzelberichte vorlegen.<sup>4</sup>
+- a. der Ombudsman bei Einzelfallanliegen;
+- b. der Landrat oder seine Kommission bei Anliegen genereller Art.
 
 ### § 9 Untersuchung <a id="art-9"></a>
 
-<sup>1</sup> Die Behörden sind dem Ombudsman ohne Rücksicht auf das Amtsgeheimnis
+<sup>1</sup> Die Behörden sind dem Ombudsman ohne Rücksicht auf das Amtsgeheimnis zur Auskunft und zur Vorlage der Akten verpflichtet. Vorbehalten bleiben einschränkende Bestimmungen des Bundes, das Berufsgeheimnis und ein Aussageverweigerungsrecht analog der Schweizerischen Strafprozessordnung (StPO[^art_9-1]).
 
-### § 13<sup>5</sup> Anhörung <a id="art-135"></a>
+<sup>2</sup> Der Ombudsman und seine Mitarbeiter unterliegen derselben Geheimhaltungspflicht wie die Auskunft erteilenden Behörden.
 
-zur Auskunft und zur Vorlage der Akten verpflichtet. Vorbehalten bleiben ein- Der Ombudsman kann seine Anliegen dem Landrat, dem Regierungsrat, dem schränkende Bestimmungen des Bundes, das Berufsgeheimnis und ein Aussage- Kantonsgericht und den Gemeindebehörden mündlich vortragen. verweigerungsrecht analog zum Gesetz vom 3. Juni 1999 <sup>5</sup> betreffend die Strafprozessordnung (StPO)<sup>6</sup>.
+<sup>3</sup> Die Behörden haben das Recht auf Stellungnahme.
+
+[^art_9-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+
+### § 10 Erledigung <a id="art-10"></a>
+
+<sup>1</sup> Der Ombudsman kann:
+
+- a. dem Gesuchsteller für sein weiteres Verhalten Rat erteilen;
+- b. die Angelegenheit mit den Behörden besprechen und allenfalls Dritte zu Besprechungen beiladen;
+- c. eine schriftliche Empfehlung zuhanden der beteiligten Behörden abgeben. Er stellt diese Empfehlung auch der vorgesetzten Behörde, dem Gesuchsteller und nach seinem Ermessen weiteren Behörden und Beteiligten zu.
+
+<sup>1 <sup>bis</sup></sup> Gibt der Ombudsman einer Behörde eine Empfehlung ab, informiert diese den Ombudsman und allenfalls die Gesuchstellenden in der Regel innert 4 Wochen, welche Schlüsse sie daraus zieht.
+
+<sup>2</sup> Der Ombudsman hat kein Weisungsrecht gegenüber anderen Behörden.
+
+### § 11 Unentgeltlichkeit <a id="art-11"></a>
+
+<sup>1</sup> Die Inanspruchnahme des Ombudsman ist unentgeltlich.
+
+## 5 Berichterstattung
+
+### § 12 Amts- und Einzelberichte <a id="art-12"></a>
+
+<sup>1</sup> Der Ombudsman legt dem Landrat jährlich einen schriftlichen Bericht über seine Amtstätigkeit vor. Er stellt diesen auch den Gemeinde- und Bürgerräten zu.
+
+<sup>2</sup> Er weist unter anderem auf Mängel im geltenden Recht und in der Verwaltungstätigkeit hin und schlägt Verbesserungen vor.
+
+<sup>3</sup> Der Amtsbericht bedarf der Genehmigung durch den Landrat.
+
+<sup>4</sup> Der Ombudsman kann jederzeit dem Landrat, dem Regierungsrat, dem Kantonsgericht und den Gemeindebehörden Einzelberichte vorlegen.
+
+### § 13 Anhörung <a id="art-13"></a>
+
+<sup>1</sup> Der Ombudsman kann seine Anliegen dem Landrat, dem Regierungsrat, dem Kantonsgericht und den Gemeindebehörden mündlich vortragen.
 
 ### § 14 Beschränkte Auskunftspflicht <a id="art-14"></a>
 
-<sup>2</sup> Der Ombudsman und seine Mitarbeiter unterliegen derselben Geheimhaltungspflicht wie die Auskunft erteilenden Behörden. Der Ombudsman gibt bei der Prüfung seiner Berichte keine Auskunft über Tatsachen, die ihn zur Verschwiegenheit verpflichten.
+<sup>1</sup> Der Ombudsman gibt bei der Prüfung seiner Berichte keine Auskunft über Tatsachen, die ihn zur Verschwiegenheit verpflichten.
 
-<sup>1</sup> <sup>SGS 170</sup>
-
-| 2 | Fassung vom 22. Februar 2001 (GS 34.185), in Kraft seit 1. April 2002. | 1 | Fassung vom 29. Januar 2009 (GS 36.1129), in Kraft seit 1. Juli 2009. |
-|---|---|---|---|
-| 3 | Fassung vom 29. Januar 2009 (GS 36.1129), in Kraft seit 1. Juli 2009. | 2 | Ergänzung vom 29. Januar 2009 (GS 36.1129), in Kraft seit 1. Juli 2009. |
-| 4 | Ergänzung vom 29. Januar 2009 (GS 36.1129), in Kraft seit 1. Juli 2009. | 3 | Fassung vom 29. Januar 2009 (GS 36.1129), in Kraft seit 1. Juli 2009. |
-| GS 33.825, SGS 251 | Fassung vom 22. Februar 2001 (GS 34.185), in Kraft seit 1. April 2002. |
-| Fassung vom 22. Februar 2001 (GS 34.185), in Kraft seit 1. April 2002. | Fassung vom 22. Februar 2001 (GS 34.185), in Kraft seit 1. April 2002. |
-
-83 - 1.9.2009 5
-
-## F. Schlussbestimmungen
+## 6 Schlussbestimmungen
 
 ### § 15 Änderung des Gerichtsverfassungsgesetzes <a id="art-15"></a>
 
-Das Gesetz vom 30. Oktober 1941<sup>1</sup> betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...<sup>2</sup>
+<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^art_15-1] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^art_15-2]
+
+[^art_15-1]: SGS 170, GS 18.672
+[^art_15-2]: GS 29.707
 
 ### § 16 Änderung der ZPO <a id="art-16"></a>
 
-Das Gesetz vom 21. September 1961<sup>3</sup> betreffend die Zivilprozessordnung (ZPO) wird wie folgt geändert: ...<sup>4</sup>
+<sup>1</sup> Das Gesetz vom 21. September 1961[^art_16-1] betreffend die Zivilprozessordnung (ZPO) wird wie folgt geändert: ...[^art_16-2]
+
+[^art_16-1]: SGS 221, GS 22.34
+[^art_16-2]: GS 29.707
 
 ### § 17 Änderung der StPO <a id="art-17"></a>
 
-Das Gesetz vom 30. Oktober 1941<sup>5</sup> betreffend die Strafprozessordnung (StPO) wird wie folgt geändert: ...<sup>6</sup>
+<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^art_17-1] betreffend die Strafprozessordnung (StPO) wird wie folgt geändert: ...[^art_17-2]
+
+[^art_17-1]: SGS 251, GS 18.609
+[^art_17-2]: GS 29.707
 
 ### § 18 Änderung des Beamtengesetzes <a id="art-18"></a>
 
-Das Gesetz vom 5. Juni 1978<sup>7</sup> über den öffentlichen Dienst (Beamtengesetz) wird wie folgt geändert: ...<sup>8</sup>
+<sup>1</sup> Das Gesetz vom 5. Juni 1978[^art_18-1] über den öffentlichen Dienst (Beamtengesetz) wird wie folgt geändert: ...[^art_18-2]
+
+[^art_18-1]: SGS 150, GS 26.784
+[^art_18-2]: GS 29.708
 
 ## G. Übergangsbestimmung
 
 ### § 19 Erste Amtsperiode <a id="art-19"></a>
 
-Die erste Amtsperiode des Ombudsman dauert bis zum 31. März 1990.
+<sup>1</sup> Die erste Amtsperiode des Ombudsman dauert bis zum 31. März 1990.
 
 ## H. Inkrafttreten
 
 ### § 20 Inkrafttreten <a id="art-20"></a>
 
-Dieses Gesetz tritt am 1. Januar 1989 in Kraft.
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1989 in Kraft.
 
-<sup>1</sup> <sup>GS 18.672, SGS 170</sup>
+GS 29.704
 
-<sup>2</sup> <sup>GS 29.707</sup>
+## Anhänge
 
-<sup>3</sup> <sup>GS 22.34, SGS 221</sup>
-
-<sup>4</sup> <sup>GS 29.707</sup>
-
-<sup>5</sup> <sup>GS 18.609, SGS 251</sup>
-
-<sup>6</sup> <sup>GS 29.707</sup> GS 26.784, SGS 150 GS 29.708
-
-83 - 1.9.2009
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/2507)
