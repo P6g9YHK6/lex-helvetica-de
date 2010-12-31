@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [162.121](162.121%20Gesch%C3%A4ftsreglement%20des%20kantonalen%20Zwangsmassnahmengerichts%20%28GeschR%20KZMG%29.md) | Geschäftsreglement des kantonalen Zwangsmassnahmengerichts | GeschR KZMG | 2011-01-01 | 2011-01-01 |
 | [162.122](162.122%20Gesch%C3%A4ftsreglement%20des%20Wirtschaftsstrafgerichts%20%28GeschR%20WSG%29.md) | Geschäftsreglement des Wirtschaftsstrafgerichts | GeschR WSG | 2011-01-01 | 2011-01-01 |
 | [162.13](162.13%20Informationsreglement%20der%20Zivil-%20und%20Strafgerichtsbarkeit%20%28IR%20ZSG%29.md) | Informationsreglement der Zivil- und Strafgerichtsbarkeit | IR ZSG | 1997-02-24 | 2011-01-01 |
+| [162.14](162.14%20Reglement%20%C3%BCber%20die%20Aufgaben%20und%20Kompetenzen%20der%20als%20Gerichtsschreiberinnen%20und%20Gerichtsschreiber%E2%80%A6.md) | Reglement über die Aufgaben und Kompetenzen der als Gerichtsschreiberinnen und Gerichtsschreiber tätigen Personen der Zivil- und Strafgerichtsbarkeit |  | 2011-01-01 | 2011-01-01 |
 | [162.15](162.15%20Reglement%20%C3%BCber%20die%20Zuweisung%20der%20Laienrichterinnen%20und%20Laienrichter%E2%80%A6%20%28Zuweisungsreglement%2C%20ZuwR%20OG%29.md) | Reglement über die Zuweisung der Laienrichterinnen und Laienrichter und Fachrichterinnen und Fachrichter auf die Regionalgerichte und die regionalen Schlichtungsbehörden | Zuweisungsreglement, ZuwR OG | 2011-01-01 | 2011-01-01 |
