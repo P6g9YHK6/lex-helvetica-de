@@ -3,75 +3,143 @@ canton: "GL"
 nr: "VI E/31/2"
 title: "Verordnung über die Fischerei"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.2"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Dekret"
 adopted: "1997-11-12"
 in_force_since: "2003-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung über die Fischerei
 
-# VI E/31/2
+Vom 12.11.1997 (Stand 01.01.2011)
 
-2003
+Der Landrat,
 
-## Verordnung über die Fischerei
+gestützt auf das kantonale Fischereigesetz vom 4. Mai 1997[^preamble-1],
 
-(Erlassen vom Landrat am 12. November 1997) (Genehmigt vom Eidgenössischen Departement des Innern am 11. Februar 1998)[^verordnung_über_die_fischerei-1]
+beschliesst:
 
-[^verordnung_über_die_fischerei-1]: Die Genehmigung bezieht sich auf: Art. 1, 2, 3 Abs. 1, 5 Abs. 2, 6, 15.
+[^preamble-1]: GS [VI E/31/1](https://gesetze.gl.ch/data/VI-E.31.1/de)
 
-## Der Landrat, gestützt auf das kantonale Fischereigesetz vom 4. Mai 1997[^der_landrat-1],
+## Art. 1 Freiangelrecht <a id="art-1"></a>
 
-[^der_landrat-1]: GS VI E/31/1 1.7. 2009–34
+<sup>1</sup> Das Freiangelrecht im Walensee und im Klöntalersee darf vom Ufer aus durch jedermann ohne Patent ausgeübt werden.
 
-## beschliesst:
+<sup>2</sup> Die Ausübung ist gestattet mit einer Angelrute und einer einfachen Angel ohne Widerhaken mit natürlichem Köder oder einer künstlichen Fliege. Die Verwendung von Köderfischen ist nicht gestattet.
 
-### Art. 1 Freiangelrecht 1 Das Freiangelrecht im Walensee und im Klöntalersee darf vom Ufer aus durch jedermann ohne Patent ausgeübt werden. 2 Die Ausübung ist gestattet mit einer Angelrute und einer einfachen Angel ohne Widerhaken mit natürlichem Köder oder einer künstlichen Fliege. Die Verwendung von Köderfischen ist nicht gestattet. <a id="art-1"></a>
+## Art. 2 Patentfischerei und Patenttaxen <a id="art-2"></a>
 
-### Art. 2* Patentfischerei und Patenttaxen Für die Ausübung der Fischerei im Gebiete des Kantons Glarus werden folgende Patente abgegeben: 1. Jahrespatent: Taxe 160 Franken; es berechtigt zur Ausübung der Fischerei in sämtlichen für die Fischerei offenen Gewässern vom Ufer aus, im Klöntalersee auch vom Boot aus. 2. Jugendpatent: Taxe 80 Franken; es berechtigt zur Ausübung der Fischerei in sämtlichen für die Fischerei offenen Gewässern vom Ufer aus, im Klöntalersee in Begleitung einer zur Fischerei berechtigten erwachsenen Person auch vom Boot aus. 3. Ferienpatente: a. Tageskarte 30 Franken; b. Wochenkarte 120 Franken; c. Monatskarte 200 Franken; sie berechtigen zur Ausübung der Fischerei in sämtlichen für die Fischerei offenen Gewässern vom Ufer aus, im Klöntalersee auch vom Boot aus. Die Laufzeit der Ferienpatente beginnt an einem beliebigen, auf dem Patent vermerkten Datum, ohne Rücksicht auf den Tag der Ausstellung. Personen, welche im Bezugsjahr höchstens das 15. Lebensjahr vollenden, bezahlen die Hälfte der Taxen.  <a id="art-2"></a>
+<sup>1</sup> Für die Ausübung der Fischerei im Gebiete des Kantons Glarus werden folgende Patente abgegeben:
 
-## VI E/31/2
+- 1. Jahrespatent: Taxe 160 Franken; es berechtigt zur Ausübung der Fischerei in sämtlichen für die Fischerei offenen Gewässern vom Ufer aus, im Klöntalersee auch vom Boot aus.
+- 2. Jugendpatent: Taxe 80 Franken; es berechtigt zur Ausübung der Fischerei in sämtlichen für die Fischerei offenen Gewässern vom Ufer aus, im Klöntalersee in Begleitung einer zur Fischerei berechtigten erwachsenen Person auch vom Boot aus.
+- 3. Ferienpatente (sie berechtigen zur Ausübung der Fischerei in sämtlichen für die Fischerei offenen Gewässern vom Ufer aus, im Klöntalersee auch vom Boot aus. Die Laufzeit der Ferienpatente beginnt an einem beliebigen, auf dem Patent vermerkten Datum, ohne Rücksicht auf den Tag der Ausstellung. Personen, welche im Bezugsjahr höchstens das 15. Lebensjahr vollenden, bezahlen die Hälfte der Taxen):
+  - a. Tageskarte 30 Franken;
+  - b. Wochenkarte 120 Franken;
+  - c. Monatskarte 200 Franken;
+- 4. Motorkraft: Die Taxe beträgt 35 Franken pro Boot; sie berechtigt zur Ausübung der Fischerei mit einem motorisierten Boot.
 
-## 4. Motorkraft: Die Taxe beträgt 35 Franken pro Boot; sie berechtigt zur Ausübung der Fischerei mit einem motorisierten Boot.
+## Art. 3 Walensee <a id="art-3"></a>
 
-### Art. 3 Walensee 1 Für den Walensee richten sich die Patentarten nach den einschlägigen interkantonalen Vereinbarungen. Die Patenttaxen werden durch den Regierungsrat festgelegt. 2 Die Artikel 4 –13 finden entsprechend Anwendung. <a id="art-3"></a>
+<sup>1</sup> Für den Walensee richten sich die Patentarten nach den einschlägigen interkantonalen Vereinbarungen. Die Patenttaxen werden durch den Regierungsrat festgelegt.
 
-### Art. 4 Zuschlag zum Angelrutenpatent 1 Die in Artikel 2 Ziffern 1 und 2 vorgesehenen Patenttaxen für das Angelrutenpatent gelten für Personen mit Wohnsitz im Kanton Glarus. 2 Personen ohne Wohnsitz im Kanton Glarus entrichten die zweieinhalbfache Taxe. <a id="art-4"></a>
+<sup>2</sup> Die Artikel 4–13 finden entsprechend Anwendung.
 
-### Art. 5 Patentdauer und Gültigkeit 1 Alle Patente laufen jeweils am 31. Dezember ab. Für ein im Laufe des Jahres gelöstes Patent ist die volle Taxe zu bezahlen. 2 Die Patente gelten nur für diejenige Person, auf welche sie ausgestellt sind; vorbehalten bleibt das Zusatzpatent für die Motorkraft gemäss Artikel 2 Ziffer 4. <a id="art-5"></a>
+## Art. 4 Zuschlag zum Angelrutenpatent <a id="art-4"></a>
 
-### Art. 6* Patentvoraussetzungen 1 Patente für die Ausübung der Fischerei im Kanton Glarus können Personen beziehen, gegen die keine Ausschlussgründe vorliegen und die folgende Voraussetzungen erfüllen: a. für Jahrespatent und Ferienpatent: Personen, welche im Bezugsjahr mindestens das 16. Altersjahr vollenden; b. für Jugendpatent: Personen, welche im Bezugsjahr mindestens das 12. bis höchstens das 15. Altersjahr vollenden; c. Ferienpatent: Personen, welche im Bezugsjahr mindestens das 16. Altersjahr vollenden. Personen, welche im Bezugsjahr mindestens das 12. bis höchstens das 15. Altersjahr vollenden, können ein Ferienpatent beziehen, wenn sie in Begleitung einer Person angeln, welche ebenfalls ein gültiges Patent <a id="art-6"></a>
+<sup>1</sup> Die in Artikel 2 Ziffern 1 und 2 vorgesehenen Patenttaxen für das Angelrutenpatent gelten für Personen mit Wohnsitz im Kanton Glarus.
 
-## VI E/31/2
+<sup>2</sup> Personen ohne Wohnsitz im Kanton Glarus entrichten die zweieinhalbfache Taxe.
 
-## besitzt sowie im Bezugsjahr mindestens das 16. Altersjahr vollendet hat oder im Besitze des Sachkundenachweises ist. 2 Bewerber für eine Monatskarte oder eines Jugend- oder Jahrespatents müssen nachweisen, dass sie einen Fischereikurs besucht und sich die nötigen Kenntnisse über Fische und Krebse und den tierschutzgerechten Umgang mit diesen Tieren erworben haben (Sachkundenachweis). Im Ausland wohnhafte Personen müssen eine vergleichbare Ausbildung nachweisen.
+## Art. 5 Patentdauer und Gültigkeit <a id="art-5"></a>
 
-### Art. 7* Verweigerungsgründe 1 Kein Fischereipatent erhalten Personen, welche gemäss Artikel 12 durch den Richter oder durch administrativen Entscheid von der Fischereiausübung ausgeschlossen sind. 2 Tritt ein Verweigerungsgrund erst nach der Patenterteilung ein oder wird er erst nachträglich bekannt oder ist ein Verfahren hängig, das zum Entzug oder zu einer Verweigerung führen könnte, ist das Patent vor der richterlichen Erledigung der Strafsache zu verweigern oder sofort zu entziehen. <a id="art-7"></a>
+<sup>1</sup> Alle Patente laufen jeweils am 31. Dezember ab. Für ein im Laufe des Jahres gelöstes Patent ist die volle Taxe zu bezahlen.
 
-### Art. 8* Ausbildung Die Aufsicht über die Ausbildung der Bewerber für den Sachkundenachweis obliegt dem zuständigen Departement. Es bestimmt die ausbildenden Organe. <a id="art-8"></a>
+<sup>2</sup> Die Patente gelten nur für diejenige Person, auf welche sie ausgestellt sind; vorbehalten bleibt das Zusatzpatent für die Motorkraft gemäss Artikel 2 Ziffer 4.
 
-### Art. 9* Bezug der Patente 1 Die Fischereipatente sind von den im Kanton Glarus wohnhaften Bewerbern bei der Einwohnerkontrolle ihres Wohnortes zu beziehen. 2 Ausserhalb des Kantons wohnhafte Bewerber haben die Patente bei der kantonalen Fischereibehörde zu beziehen. 3 Mit der Abgabe von Ferienpatenten können auch andere Verwaltungsstellen oder Privatpersonen betraut werden. <a id="art-9"></a>
+## Art. 6 Patentvoraussetzungen <a id="art-6"></a>
 
-### Art. 10 Mittragen der Ausweise, Abgabe der gesetzlichen Erlasse 1 Die Fischer haben die Patente beim Fischen stets auf sich zu tragen und den mit der Aufsicht über die Fischerei betrauten Personen und den Eigentümern der betretenen Grundstücke auf Verlangen vorzuweisen. 2 Jedem Fischer werden Gesetze und Vorschriften beim erstmaligen Patentbezug abgegeben. <a id="art-10"></a>
+<sup>1</sup> Patente für die Ausübung der Fischerei im Kanton Glarus können Personen beziehen, gegen die keine Ausschlussgründe vorliegen und die folgende Voraussetzungen erfüllen:
 
-## VI E/31/2
+- a. für Jahrespatent und Ferienpatent: Personen, welche im Bezugsjahr mindestens das 16. Altersjahr vollenden;
+- b. für Jugendpatent: Personen, welche im Bezugsjahr mindestens das 12. bis höchstens das 15. Altersjahr vollenden;
+- c. Ferienpatent: Personen, welche im Bezugsjahr mindestens das 16. Altersjahr vollenden. Personen, welche im Bezugsjahr mindestens das 12. bis höchstens das 15. Altersjahr vollenden, können ein Ferienpatent beziehen, wenn sie in Begleitung einer Person angeln, welche ebenfalls ein gültiges Patent besitzt sowie im Bezugsjahr mindestens das 16. Altersjahr vollendet hat oder im Besitze des Sachkundenachweises ist.
 
-### Art. 11* Fangstatistik Die Patentinhaber sind zur Führung der Fangstatistik gemäss den Vorschriften des Regierungsrates[^art_11-1] verpflichtet. <a id="art-11"></a>
+<sup>2</sup> Bewerber für eine Monatskarte oder eines Jugend- oder Jahrespatents müssen nachweisen, dass sie einen Fischereikurs besucht und sich die nötigen Kenntnisse über Fische und Krebse und den tierschutzgerechten Umgang mit diesen Tieren erworben haben (Sachkundenachweis). Im Ausland wohnhafte Personen müssen eine vergleichbare Ausbildung nachweisen.
 
-[^art_11-1]: GS VI E/31/3
+<sup>3</sup> Fischereiberechtigte, die einen Sachkundenachweis besitzen oder eine vergleichbare Ausbildung nachweisen, können Kinder und Jugendliche bis zum vollendeten 12. Altersjahr (Kalenderjahr) an ihrer Stelle mit ihren Gerätschaften und unter ihrer Aufsicht fischen lassen. Gefangene Fische werden der Fangzahl der fischereiberechtigten Person zugerechnet und müssen in deren Fangstatistik eingetragen werden.
 
-### Art. 12* Patententzug 1 Bei Fischereivergehen und bei schweren oder wiederholten Fällen von Übertretung fischereirechtlicher Bestimmungen kann der Richter dem Täter die Ausübung der Fischerei für eine Dauer bis zu fünf Jahren im Sinne einer Nebenstrafe verbieten. 2 Unter den gleichen Voraussetzungen kann die kantonale Fischereibehörde für das laufende Jahr den Patententzug verfügen. <a id="art-12"></a>
+## Art. 7 Verweigerungsgründe <a id="art-7"></a>
 
-### Art. 13* Vorsorglicher Entzug des Patentes 1 Bei groben Verstössen gegen die fischereirechtlichen Bestimmungen können durch die Fischereiaufsichtsorgane Patente vorsorglich ohne Anhörung entzogen werden. 2 Das Patent ist insbesondere auf der Stelle zu entziehen bei a. Vergehen gemäss Bundesgesetz über die Fischerei; b. vorsätzlichen Verstössen gegen fischereirechtliche Bestimmungen; c. Überschreitung der festgelegten Fangzahlbeschränkung; d. Unterschreitung des festgelegten Schonmasses um 2 cm oder mehr; e. bei wiederholten Verstössen gegen fischereirechtliche Bestimmungen. 3 Der Entzug des Patentes ist vom Fischereiaufsichtsorgan schriftlich zu bestätigen unter Hinweis auf die gesetzliche Wirkung dieser Massnahme. 4 Vorsorglich entzogene Patente sind innert zehn Tagen mit einem entsprechenden Rapport der kantonalen Fischereibehörde zu übermitteln. Diese entscheidet über den Patententzug. <a id="art-13"></a>
+<sup>1</sup> Kein Fischereipatent erhalten Personen, welche gemäss Artikel 12 durch den Richter oder durch administrativen Entscheid von der Fischereiausübung ausgeschlossen sind.
 
-### Art. 14 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 29. Juni 1977 über die Fischerei aufgehoben. <a id="art-14"></a>
+<sup>2</sup> Tritt ein Verweigerungsgrund erst nach der Patenterteilung ein oder wird er erst nachträglich bekannt oder ist ein Verfahren hängig, das zum Entzug oder zu einer Verweigerung führen könnte, ist das Patent vor der richterlichen Erledigung der Strafsache zu verweigern oder sofort zu entziehen.
 
-## VI E/31/2
+## Art. 8 Ausbildung <a id="art-8"></a>
 
-### Art. 14<sup>a</sup> Übergangsbestimmung 1 Personen, die in den Jahren 2004–2008 ein Jahrespatent bezogen haben, sind vom Sachkundenachweis nach Artikel 6 Absatz 2 dieser Verordnung befreit. 2 Alle anderen Personen müssen ab dem 1. Januar 2009 für den Erwerb einer Monatskarte oder des Jugend- oder Jahrespatents einen Sachkundenachweis erbringen. <a id="art-14a"></a>
+<sup>1</sup> Die Aufsicht über die Ausbildung der Bewerber für den Sachkundenachweis obliegt dem zuständigen Departement. Es bestimmt die ausbildenden Organe.
 
-### Art. 15 Inkrafttreten Der Regierungsrat bestimmt nach Genehmigung des Bundes das Inkrafttreten dieser Verordnung. Datum des Inkrafttretens: 1. April 1998[^art_15-1] <a id="art-15"></a>
+## Art. 9 Bezug der Patente <a id="art-9"></a>
 
-[^art_15-1]: B des RR vom 24. Februar 1998 1.7. 2009–34
+<sup>1</sup> …
+
+<sup>2</sup> Alle Bewerber haben die Patente bei der kantonalen Fischereibehörde zu beziehen.
+
+<sup>3</sup> Mit der Abgabe von Ferienpatenten können auch andere Verwaltungsstellen oder Privatpersonen betraut werden.
+
+## Art. 10 Mittragen der Ausweise, Abgabe der gesetzlichen Erlasse <a id="art-10"></a>
+
+<sup>1</sup> Die Fischer haben die Patente beim Fischen stets auf sich zu tragen und den mit der Aufsicht über die Fischerei betrauten Personen und den Eigentümern der betretenen Grundstücke auf Verlangen vorzuweisen.
+
+<sup>2</sup> Jedem Fischer werden Gesetze und Vorschriften beim erstmaligen Patentbezug abgegeben.
+
+## Art. 11 Fangstatistik <a id="art-11"></a>
+
+<sup>1</sup> Die Patentinhaber sind zur Führung der Fangstatistik gemäss den Vorschriften des Regierungsrates[^art_11-1] verpflichtet.
+
+[^art_11-1]: GS [VI E/31/3](https://gesetze.gl.ch/data/VI-E.31.3/de)
+
+## Art. 12 Patententzug <a id="art-12"></a>
+
+<sup>1</sup> Bei Fischereivergehen und bei schweren oder wiederholten Fällen von Übertretung fischereirechtlicher Bestimmungen kann der Richter dem Täter die Ausübung der Fischerei für eine Dauer bis zu fünf Jahren im Sinne einer Nebenstrafe verbieten.
+
+<sup>2</sup> Unter den gleichen Voraussetzungen kann die kantonale Fischereibehörde für das laufende Jahr den Patententzug verfügen.
+
+## Art. 13 Vorsorglicher Entzug des Patentes <a id="art-13"></a>
+
+<sup>1</sup> Bei groben Verstössen gegen die fischereirechtlichen Bestimmungen können durch die Fischereiaufsichtsorgane Patente vorsorglich ohne Anhörung entzogen werden.
+
+<sup>2</sup> Das Patent ist insbesondere auf der Stelle zu entziehen bei
+
+- a. Vergehen gemäss Bundesgesetz über die Fischerei;
+- b. vorsätzlichen Verstössen gegen fischereirechtliche Bestimmungen;
+- c. Überschreitung der festgelegten Fangzahlbeschränkung;
+- d. Unterschreitung des festgelegten Schonmasses um 2 cm oder mehr;
+- e. bei wiederholten Verstössen gegen fischereirechtliche Bestimmungen.
+
+<sup>3</sup> Der Entzug des Patentes ist vom Fischereiaufsichtsorgan schriftlich zu bestätigen unter Hinweis auf die gesetzliche Wirkung dieser Massnahme.
+
+<sup>4</sup> Vorsorglich entzogene Patente sind innert zehn Tagen mit einem entsprechenden Rapport der kantonalen Fischereibehörde zu übermitteln. Diese entscheidet über den Patententzug.
+
+## Art. 14 Aufhebung bisherigen Rechts <a id="art-14"></a>
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 29. Juni 1977 über die Fischerei aufgehoben.
+
+## Art. 14a Übergangsbestimmung <a id="art-14a"></a>
+
+<sup>1</sup> Personen, die in den Jahren 2004–2008 ein Jahrespatent bezogen haben, sind vom Sachkundenachweis nach Artikel 6 Absatz 2 dieser Verordnung befreit.
+
+<sup>2</sup> Alle anderen Personen müssen ab dem 1. Januar 2009 für den Erwerb einer Monatskarte oder des Jugend- oder Jahrespatents einen Sachkundenachweis erbringen.
+
+## Art. 15 Inkrafttreten <a id="art-15"></a>
+
+<sup>1</sup> Der Regierungsrat bestimmt nach Genehmigung des Bundes[^art_15-1] das Inkrafttreten dieser Verordnung.
+
+[^art_15-1]: Genehmigt vom Eidgenössischen Departement des Innern am 11. Februar 1998 (bezieht sich auf Art. 1, 2, 3 Abs. 1, 5 Abs. 2, 6, 15)
+
+Datum des Inkrafttretens: 1. April 1998[^footer-1]
+
+SBE VI/6 471
+
+[^footer-1]: B des RR vom 24. Februar 1998
