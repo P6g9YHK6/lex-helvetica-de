@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [60.4111](60.4111%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20landwirtschaftliche%20Pacht%20%28LPV%29.md) | Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht | LPV | 2001-01-01 | 2001-01-01 |
+| [60.4111](60.4111%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20landwirtschaftliche%20Pacht%20%28LPV%29.md) | Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht | LPV | 2001-01-01 | 2011-01-01 |
