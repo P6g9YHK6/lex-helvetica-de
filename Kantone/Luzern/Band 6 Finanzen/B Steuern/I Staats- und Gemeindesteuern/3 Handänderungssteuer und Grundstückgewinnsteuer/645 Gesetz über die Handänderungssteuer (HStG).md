@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 645 Gesetz über die Handänderungssteuer 
 
-## vom 28. Juni 1983* (Stand 1. August 2008)
+## vom 28. Juni 1983* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 15. Oktober 1982[^vom_28_juni_1983_stand_1_august_2008-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 15. Oktober 1982[^vom_28_juni_1983_stand_1_januar_2011-1] ,
 
 beschliesst:
 
-[^vom_28_juni_1983_stand_1_august_2008-1]: GR 1982 905
+[^vom_28_juni_1983_stand_1_januar_2011-1]: GR 1982 905
 
 ## I. Steuerhoheit, Steuerobjekt und Steuerpflicht
 
@@ -49,8 +49,8 @@ Steuerfreie Handänderungen Steuerfreie Handänderungen sind:
 <sup>1.</sup> der Übergang eines Grundstücks im Zusammenhang mit Landumlegungen und Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes[^art_3-1] und im Zusammenhang mit Güterzusammenlegungen nach den Bestimmungen des Gesetzes über die Unterstützung der Bodenverbesserungen[^art_3-2], des Gesetzes betreffend Güterzusammenlegungen und Siedlungen[^art_3-3] und des Forstgesetzes[^art_3-4],[^art_3-5] 2. Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern sowie zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder durch Erbschaft erworben wird, [^art_3-6] 3. der Übergang eines Grundstücks vom Erblasser an die Erbengemeinschaft, ausgenommen bei Veräusserung eines Grundstücks durch die Erbengemeinschaft an einen Dritten sowie bei Übergang eines Grundstücks an einen Alleinerben. Vorbehalten bleibt die Steuerbefreiung nach Ziffer 2, [^art_3-7] 4. die Umwandlung von Gesamteigentum in Miteigentum und umgekehrt, soweit die Beteiligungsverhältnisse nicht ändern, sowie die Realteilung von Gemeinschaftsgut, soweit die zugeteilten Grundstücke den bisherigen Anteilen entsprechen. Vorbehalten bleiben die Fälle, wo die Umwandlung oder Realteilung im Rahmen einer Erbteilung erfolgt, 5. der Übergang eines Grundstücks bei Umstrukturierungen im Sinn der §§ 26 und 75 des Steuergesetzes,[^art_3-8] 6. Rechtsgeschäfte mit einem Handänderungswert von weniger als Fr. 20 000.–. 3
 
 [^art_3-1]: SRL Nr. 735
-[^art_3-2]: SRL Nr. 920
-[^art_3-3]: SRL Nr. 922
+[^art_3-2]: Aufgehoben durch das Kantonale Landwirtschaftsgesetz vom 12. September 1995 (SRL Nr. 902).
+[^art_3-3]: Aufgehoben durch das Kantonale Landwirtschaftsgesetz vom 12. September 1995 (SRL Nr. 902).
 [^art_3-4]: SRL Nr. 945
 [^art_3-5]: Fassung von Ziffer 1 gemäss Planungs- und Baugesetz vom 7. März 1989, in Kraft seit dem 1. Januar 1990 (G 1989 97). 
 [^art_3-6]: Fassung gemäss Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9). 
@@ -81,19 +81,19 @@ Steuermass Die Handänderungssteuer beträgt 1½ Prozent des Handänderungswerts
 
 <sup>1</sup> Der Handänderungswert besteht aus sämtlichen Leistungen des Erwerbers.
 
-<sup>2</sup> Ist der Erwerbspreis nicht feststellbar, z.B. bei Tausch, Schenkung oder Erbgang, ist die Steuer bei Grundstücken mit einer land- oder forstwirtschaftlichen Ertragswertschatzung von dem um 200 Prozent erhöhten Katasterwert, bei den übrigen Grundstücken vom Katasterwert zu berechnen. Das gleiche gilt, wenn der vereinbarte Erwerbspreis 4
+<sup>2</sup> Ist der Erwerbspreis nicht feststellbar, zum Beispiel bei Tausch, Schenkung oder Erbgang, ist die Steuer bei Grundstücken mit einer land- oder forstwirtschaftlichen Ertragswertschatzung von dem um 200 Prozent erhöhten Katasterwert, bei den übrigen Grundstücken vom Katasterwert zu berechnen. Das gleiche gilt, wenn der unter nahestehenden Personen vereinbarte Erwerbspreis diese Werte nicht erreicht. Liegt das Grund- 4
 
-diese Werte nicht erreicht. Liegt das Grundstück, das eine landwirtschaftliche Ertragswertschatzung aufweist, in der Bauzone, ist die Steuer vom Verkehrswert zu ermitteln.[^art_7-1]
+stück, das eine landwirtschaftliche Ertragswertschatzung aufweist, in der Bauzone, ist die Steuer vom Verkehrswert zu ermitteln.[^art_7-1]
 
-<sup>3</sup> Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB , so ist die Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu
+<sup>3</sup> Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB , so ist die Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu be-
 
 <sup>14</sup>
 
-berechnen. Vorbehalten bleibt § 3 Ziffer 2.
+rechnen. Vorbehalten bleibt § 3 Ziffer 2.
 
 <sup>4</sup> Neben dem Erwerbspreis zu erbringende Sachleistungen sind zum Verkehrswert, wiederkehrende Leistungen zum Barwert anzurechnen.
 
-[^art_7-1]: Fassung gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125). 
+[^art_7-1]: Fassung gemäss Änderung des Steuergesetzes vom 9. März 2009, in Kraft seit dem 1. Januar 2011 (G 2009 321). 
 
 ### § 8 Tauschverträge <a id="art-8"></a>
 
@@ -121,12 +121,13 @@ Sonderfälle Bei Handänderungen gemäss § 2 Ziffer 3b ist die Steuer vom verei
 
 <sup>4</sup> Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Handänderungssteuer zuständige Stelle der Gemeinde der Gemeinderat. [^art_10-3]
 
-<sup>5</sup> Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des Steuergesetzes [^art_10-4]  sinngemäss.
+<sup>5</sup> Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des Steuergesetzes sinngemäss.
+
+<sup>19</sup>
 
 [^art_10-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 [^art_10-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 [^art_10-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-[^art_10-4]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 #### § 11 Melde- und Mitwirkungspflichten <a id="art-11"></a>
 
@@ -260,7 +261,7 @@ Anteile am Steuerertrag Der Steuerertrag, einschliesslich der Bussen, wird wie f
 
 <sup>1</sup> /<sup>2</sup> an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.[^art_22-1] 9
 
-[^art_22-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
+[^art_22-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 ### § 23[^art_23-1] <a id="art-23"></a>
 
