@@ -2,20 +2,19 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [134.1](134.1%20Gesetz%20%C3%BCber%20die%20Gerichtsorganisation%20%28GOG%29.md) | Gesetz über die Gerichtsorganisation | GOG | 2006-01-01 | 2010-07-01 |
+| [134.1](134.1%20Gesetz%20%C3%BCber%20die%20Gerichtsorganisation%20%28GOG%29.md) | Gesetz über die Gerichtsorganisation | GOG | 2006-01-01 | 2011-01-01 |
 | [134.111](134.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Inkraftsetzung%20der%20Gerichtsorganisationsgesetzgebung.md) | Ausführungsbestimmungen über die Inkraftsetzung der Gerichtsorganisationsgesetzgebung |  | 1997-02-04 | 1997-02-15 ([OW OGS 1997, 064 - LB XXIV, 255](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1338/pdf_file)) |
 | [134.112](134.112%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20das%20Kantonsgericht%20%28GRK%29.md) | Geschäftsreglement für das Kantonsgericht | GRK | 2011-01-01 | 2011-01-01 ([OW OGS 2010, 098 - ABl 2010, 2502](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/493/pdf_file)) |
 | [134.113](134.113%20Reglement%20%C3%BCber%20die%20Besetzung%20des%20Obergerichts%20%28RBOG%29.md) | Reglement über die Besetzung des Obergerichts | RBOG | 2011-01-01 | 2011-01-01 ([OW OGS 2010, 098 - ABl 2010, 2502](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/493/pdf_file)) |
 | [134.114](134.114%20Reglement%20%C3%BCber%20die%20Besetzung%20des%20Verwaltungsgerichts%20%28RBVG%29.md) | Reglement über die Besetzung des Verwaltungsgerichts | RBVG | 2011-01-01 | 2011-01-01 ([OW OGS 2010, 098 - ABl 2010, 2502](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/493/pdf_file)) |
 | [134.115](134.115%20Reglement%20%C3%BCber%20den%20elektronischen%20Rechtsverkehr%20%28RER%29.md) | Reglement über den elektronischen Rechtsverkehr | RER | 2011-01-01 | 2011-01-01 ([OW OGS 2010, 098 - ABl 2010, 2502](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/493/pdf_file)) |
 | [134.118](134.118%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Schlichtungsbeh%C3%B6rde.md) | Ausführungsbestimmungen über die Schlichtungsbehörde |  | 2011-01-01 | 2011-01-01 ([OW OGS 2010, 087 - ABl 2010, 2400](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/581/pdf_file)) |
-| [134.12](134.12%20Verordnung%20%C3%BCber%20die%20Aufgabenbereiche%20der%20Kantonsgerichtspr%C3%A4sidien.md) | Verordnung über die Aufgabenbereiche der Kantonsgerichtspräsidien |  | 2002-07-01 | 2002-07-01 |
 | [134.13](134.13%20Verordnung%20%C3%BCber%20die%20W%C3%A4hlbarkeitsvoraussetzungen%20f%C3%BCr%20Gerichtsbeh%C3%B6rden%20und%20die%20Staatsanwaltschaft%20%28VWG%29.md) | Verordnung über die Wählbarkeitsvoraussetzungen für Gerichtsbehörden und die Staatsanwaltschaft | VWG | 1997-02-15 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
 | [134.14](134.14%20Verordnung%20%C3%BCber%20das%20Verwaltungsgerichtsverfahren%20%28VGV%29.md) | Verordnung über das Verwaltungsgerichtsverfahren | VGV | 1997-02-15 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
 | [134.15](134.15%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Rechtspflege%20%28GebOR%29.md) | Gebührenordnung für die Rechtspflege | GebOR | 2005-06-01 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
