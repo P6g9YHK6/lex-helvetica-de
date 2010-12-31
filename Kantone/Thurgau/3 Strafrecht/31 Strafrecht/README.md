@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [313](313%20Verwaltungsstrafrecht/) | Verwaltungsstrafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="313%20Verwaltungsstrafrecht/313.11%20Verordnung%20betreffend%20die%20Zust%C3%A4ndigkeiten%20der%20kantonalen%20Beh%C3%B6rden%20gem%C3%A4ss%20Bundesgesetz%E2%80%A6%20%28VStrR%29.md">313.11</a> Verordnung betreffend die Zuständigkeiten der kantonalen Behörden gemäss Bundesgesetz über das Verwaltungsstrafrecht (VStrR)</details> |
 
 ## Erlasse
 
