@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [500.200](500.200%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%E2%80%A6.md) | Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970 und zu den dazu erlassenen eidgenössischen Verordnungen |  | 1995-02-28 | 2007-01-01 |
 | [500.400](500.400%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Schutzimpfungen%20gegen%20%C3%BCbertragbare%20Krankheiten%20%28Impfgesetz%29.md) | Gesetz über öffentliche Schutzimpfungen gegen übertragbare Krankheiten | Impfgesetz | 1958-01-01 | 1958-01-01 |
 | [500.500](500.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Arzneimittel%20und%20Medizinprodukte.md) | Einführungsgesetz zum Bundesgesetz über Arzneimittel und Medizinprodukte | Einführungsgesetz zum Heilmittelgesetz; EGzHMG | 2011-01-01 | 2011-01-01 ([GR 2010-051](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2290/pdf_file)) |
+| [500.510](500.510%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Arzneimittel%20und%20Medizinprodukte.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über Arzneimittel und Medizinprodukte | Verordnung zum Einführungsgesetz zum Heilmittelgesetz; VOzEGzHMG | 2011-01-01 | 2011-01-01 ([GR 2010-066](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2335/pdf_file)) |
 | [500.700](500.700%20Erh%C3%B6hung%20des%20Beitrages%20des%20Kantons%20Graub%C3%BCnden%20an%20die%20Stiftung%20Schweizerisches%20Forschungsinstitut%E2%80%A6.md) | Erhöhung des Beitrages des Kantons Graubünden an die Stiftung Schweizerisches Forschungsinstitut für Hochgebirgsklima und Medizin in Davos |  | 1988-03-14 | 1988-03-14 |
 | [500.800](500.800%20Gesetz%20%C3%BCber%20die%20Suchthilfe%20im%20Kanton%20Graub%C3%BCnden%20%28Suchthilfegesetz%29.md) | Gesetz über die Suchthilfe im Kanton Graubünden | Suchthilfegesetz | 2003-11-15 | 2007-01-01 |
 | [500.810](500.810%20Ausf%C3%BChrungsbestimmungen%20zum%20Suchthilfegesetz.md) | Ausführungsbestimmungen zum Suchthilfegesetz |  | 1997-07-01 | 2007-01-01 |
