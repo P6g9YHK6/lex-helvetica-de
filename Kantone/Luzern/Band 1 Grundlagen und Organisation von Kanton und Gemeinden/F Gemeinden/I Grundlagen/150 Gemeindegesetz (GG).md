@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2009-02-08"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 150 Gemeindegesetz 
 
-## vom 4. Mai 2004* (Stand 8. Februar 2009)
+## vom 4. Mai 2004* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003[^vom_4_mai_2004_stand_8_februar_2009-1],[^vom_4_mai_2004_stand_8_februar_2009-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003[^vom_4_mai_2004_stand_1_januar_2011-1],[^vom_4_mai_2004_stand_1_januar_2011-2]
 
 beschliesst:
 
-[^vom_4_mai_2004_stand_8_februar_2009-1]: GR 2004 403
-[^vom_4_mai_2004_stand_8_februar_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_4_mai_2004_stand_1_januar_2011-1]: GR 2004 403
+[^vom_4_mai_2004_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -127,7 +127,7 @@ Wahlen und Sachgeschäfte Die Stimmberechtigten haben bei Wahlen und Sachgeschä
 - 3. Genehmigung der Rechnung sowie der Abrechnungen über Sonder- und Zusatzkredite,
 - 4. Genehmigung folgender Geschäfte, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt: – Erwerb, Veräusserung und Belastung von Grundstücken, – Leistung von Eventualverpflichtungen, – Abschluss von Konzessionsverträgen, – Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften; der im Voranschlag für das laufende Rechnungsjahr eingesetzte Steuerertrag dient als Grundlage bei der Bestimmung der Zuständigkeitsgrenze. d. Veränderungen im Gemeindebestand und im Gemeindegebiet: Beschluss über Veränderungen im Gemeindebestand oder im Gemeindegebiet und Mitwirkung bei der Ausgestaltung der Nebenfolgen.
 
-<sup>5</sup> <sup>SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
+<sup>5</sup> <sup>SRL Nr. 10</sup><sup>. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
 
 ### Kontrolle und Steuerung
 
@@ -151,7 +151,7 @@ c. Gemeinde mit Gemeindeparlament
 
 6
 
-d. Genehmigung folgender Finanzgeschäfte, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt: – Erwerb, Veräusserung und Belastung von Grundstücken, – Leistung von Eventualverpflichtungen, – Abschluss von Konzessionsverträgen, – Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften.
+– Erwerb, Veräusserung und Belastung von Grundstücken, – Leistung von Eventualverpflichtungen, – Abschluss von Konzessionsverträgen, – Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften.
 
 ## 3. Gemeinderat
 
@@ -165,15 +165,21 @@ Allgemeine Aufgaben
 
 <sup>3</sup> Er erfüllt alle Aufgaben, die ihm entweder durch die Rechtsordnung zugewiesen werden oder keinem andern Organ der Gemeinde übertragen sind.
 
+### § 15 <a id="art-15"></a>
+
+Organisation
+
+<sup>1</sup> Der Gemeinderat ist eine Kollegialbehörde mit mindestens drei Mitgliedern.
+
+<sup>2</sup> Die Gemeinde bestimmt in der Gemeindeordnung die Mitgliederzahl. Diese hält fest, ob für ein bestimmtes Amt im Gemeinderat eine zusätzliche Wahl notwendig ist. Im Übrigen weist der Gemeinderat seinen Mitgliedern die Ämter selbst zu.
+
+<sup>3</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Organisation des Gemeinderates und legt insbesondere fest: a. die Aufgaben der einzelnen Ämter des Gemeinderates, b. die Geschäfte oder Geschäftsbereiche, für die der Gemeinderat einzelnen Mitgliedern, Ausschüssen des Gemeinderates oder Verwaltungseinheiten der Gemeindeverwaltung selbständige Entscheidungsbefugnisse übertragen kann, c. die Amtsträgerinnen und Amtsträger, die berechtigt sind, in dringenden Fällen die erforderlichen Anordnungen zu erlassen; diese haben dem Gemeinderat umgehend Bericht zu erstatten.
+
+<sup>4</sup> Die Sitzungen des Gemeinderates sind nicht öffentlich.
+
 ### 7
 
-#### § 15 <a id="art-15"></a>
-
-### Wahl
-
 #### § 16 <a id="art-16"></a>
-
-<sup>1</sup> Die Stimmberechtigten wählen den Gemeinderat nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre. Der neu gewählte Gemeinderat tritt sein Amt am 1. September nach der Wahl an. Vorbehalten bleibt § 63.
 
 <sup>2</sup> Die Gemeinde kann in der Gemeindeordnung eine Amtszeitbeschränkung und das Verhältniswahlverfahren vorsehen.
 
@@ -215,7 +221,7 @@ Aufgaben, Mitgliederzahl
 
 <sup>2</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Mitgliederzahl der Schulpflege.
 
-[^art_21-1]: SRL Nr. 400a
+[^art_21-1]: SRL Nr. 400a 
 
 #### § 22 <a id="art-22"></a>
 
@@ -297,7 +303,7 @@ Wahl und Voraussetzungen
 
 <sup>2</sup> Als Gemeindeschreiber oder -schreiberin ist wählbar, wer das Fähigkeitszeugnis als Gemeindeschreiber oder -schreiberin des Kantons Luzern erworben oder eine vergleichbare Ausbildung abgeschlossen hat.
 
-<sup>3</sup> Der Regierungsrat regelt das Nähere zur Ausbildung als Gemeindeschreiber oder -schreiberin und zur Erteilung des Fähigkeitszeugnisses.
+<sup>3</sup> Der Regierungsrat regelt das Nähere zur Ausbildung als Gemeindeschreiber oder - schreiberin und zur Erteilung des Fähigkeitszeugnisses.
 
 c. Gemeindearchiv
 
@@ -1013,7 +1019,7 @@ Gemeindebeschwerde
 
 #### § 110 <a id="art-110"></a>
 
-bildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
+gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
 
 ### Landeskirchen
 
@@ -1053,54 +1059,54 @@ Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Verein
 
 36
 
-b. Stimmrechtsgesetz vom 25. Oktober 1988<sup>29</sup> , c. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>30</sup> , d. Gemeindegesetz vom 9. Oktober 1962 ,
+b. Stimmrechtsgesetz vom 25. Oktober 1988<sup>30</sup> , c. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>31</sup> , d. Gemeindegesetz vom 9. Oktober 1962 ,
 
-<sup>31</sup>
+<sup>32</sup>
 
-e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>32</sup> , f. Beurkundungsgesetz vom 18. September 1973 ,
+e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>33</sup> , f. Beurkundungsgesetz vom 18. September 1973 ,
 
-<sup>33</sup>
+<sup>34</sup>
 
-g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>34</sup> , h. Gesetz über die Volksschulbildung vom 22. März 1999 ,
+g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>35</sup> , h. Gesetz über die Volksschulbildung vom 22. März 1999 ,
 
-<sup>35</sup>
+<sup>36</sup>
 
-i. Gesetz über die Schulzahnpflege vom 15. Mai 1946 <sup>36</sup> , j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 <sup>37</sup> , k. Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996 <sup>38</sup> , l. Sozialhilfegesetz vom 24. Oktober 1989 <sup>39</sup> .
+i. Gesetz über die Schulzahnpflege vom 15. Mai 1946 <sup>37</sup> , j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 <sup>38</sup> , k. Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996 <sup>39</sup> , l. Sozialhilfegesetz vom 24. Oktober 1989 <sup>40</sup> .
 
 #### § 117 <a id="art-117"></a>
 
 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>40</sup>
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>41</sup>
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>41</sup>
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>42</sup>
 
 Luzern, 4. Mai 2004
 
 Im Namen des Grossen Rates Der Präsident: Hans Lustenberger Der Staatsschreiber: Viktor Baumeler
 
-<sup>29</sup> <sup>SRL Nr. 10</sup>
+<sup>30</sup> <sup>SRL Nr. 10</sup>
 
-<sup>30</sup> <sup>SRL Nr. 40</sup>
+<sup>31</sup> <sup>SRL Nr. 40</sup>
 
-<sup>31</sup> <sup>G XVI 273 (SRL Nr. 150)</sup>
+<sup>32</sup> <sup>G XVI 273 (SRL Nr. 150)</sup>
 
-<sup>32</sup> <sup>SRL Nr. 187</sup>
+<sup>33</sup> <sup>SRL Nr. 187</sup>
 
-<sup>33</sup> <sup>SRL Nr. 255</sup>
+<sup>34</sup> <sup>SRL Nr. 255</sup>
 
-<sup>34</sup> <sup>SRL Nr. 260</sup>
+<sup>35</sup> <sup>SRL Nr. 260</sup>
 
-<sup>35</sup> <sup>SRL Nr. 400a</sup>
+<sup>36</sup> <sup>SRL Nr. 400a</sup>
 
-<sup>36</sup> <sup>SRL Nr. 546</sup>
+<sup>37</sup> <sup>SRL Nr. 546</sup>
 
-<sup>37</sup> <sup>SRL Nr. 770</sup>
+<sup>38</sup> <sup>SRL Nr. 770</sup>
 
-<sup>38</sup> <sup>SRL Nr. 775</sup>
+<sup>39</sup> <sup>SRL Nr. 775</sup>
 
-<sup>39</sup> <sup>SRL Nr. 892</sup>
+<sup>40</sup> <sup>SRL Nr. 892</sup>
 
-<sup>40</sup> <sup>Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft</sup> (K 2004 2202).
+<sup>41</sup> <sup>Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft</sup> (K 2004 2202).
 
-<sup>41</sup> <sup>Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).</sup>
+<sup>42</sup> <sup>Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).</sup>

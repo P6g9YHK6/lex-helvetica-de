@@ -4,25 +4,25 @@ nr: "280"
 title: "Gesetz über das Anwaltspatent und die Parteivertretung"
 short: "Anwaltsgesetz, AnwG"
 link: "https://srl.lu.ch/app/de/texts_of_law/280"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2002-03-04"
 in_force_since: "2002-06-01"
 source_format: "pdf"
 ---
 
-# Nr. 280 Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) 
+## Nr. 280 Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) 
 
-## vom 4. März 2002 * (Stand 1. August 2008)
+## vom 4. März 2002 * (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 18. September 2001[^vom_4_märz_2002_stand_1_august_2008-1],[^vom_4_märz_2002_stand_1_august_2008-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 18. September 2001[^vom_4_märz_2002_stand_1_januar_2011-1],[^vom_4_märz_2002_stand_1_januar_2011-2]
 
 beschliesst:
 
-[^vom_4_märz_2002_stand_1_august_2008-1]: GR 2002 272
-[^vom_4_märz_2002_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_4_märz_2002_stand_1_januar_2011-1]: GR 2002 272
+[^vom_4_märz_2002_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Anwaltspatent
 
@@ -40,7 +40,7 @@ Erteilung des Anwaltspatents Das Anwaltspatent wird Bewerberinnen und Bewerbern 
 
 2
 
-<sup>2</sup> Das Obergericht bestimmt, welche Dienststellen und Gerichte neben den im kantonalen Anwaltsregister eingetragenen Anwältinnen und Anwälte Anwaltspraktikantinnen und - praktikanten ausbilden dürfen. Wer Anwaltspraktikantinnen oder -praktikanten beschäftigt, übernimmt die Verpflichtung, sie in die berufliche Tätigkeit einzuführen.
+<sup>2</sup> Das Obergericht bestimmt, welche Dienststellen und Gerichte neben den im kantonalen Anwaltsregister eingetragenen Anwältinnen und Anwälte Anwaltspraktikantinnen und -praktikanten ausbilden dürfen. Wer Anwaltspraktikantinnen oder -praktikanten beschäftigt, übernimmt die Verpflichtung, sie in die berufliche Tätigkeit einzuführen.
 
 <sup>3</sup> Anwaltspraktikantinnen und -praktikanten, welche bei Anwältinnen und Anwälten tätig sind, können deren Klientschaft vor den in § 6 genannten Behörden vertreten. Sie unterstehen der Aufsicht der Aufsichtsbehörde über die Anwältinnen und Anwälte.
 
@@ -60,29 +60,29 @@ Prüfungen
 
 Prüfungskommission
 
-<sup>1</sup> Das Obergericht wählt für eine Amtsdauer von vier Jahren eine Prüfungskommission, bestehend aus mindestens fünf Mitgliedern und aus Ersatzmitgliedern. Den Vorsitz führt ein vom Obergericht bezeichnetes Mitglied.[^art_5-1]
+<sup>1</sup> Das Obergericht wählt für eine Amtsdauer von vier Jahren eine Prüfungskommission, bestehend aus mindestens fünf Mitgliedern und aus Ersatzmitgliedern. Den Vorsitz führt ein vom Obergericht bezeichnetes Mitglied.<sup>4</sup>
 
 <sup>2</sup> Als Mitglieder der Prüfungskommission können Anwältinnen und Anwälte nur gewählt werden, wenn sie im kantonalen Anwaltsregister eingetragen sind. Dem Luzernischen Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorschlagsrecht zu.
 
 <sup>3</sup> Das Obergericht bezeichnet aus der Mitte seiner Gerichtsschreiberinnen und Gerichtsschreiber die Aktuarin oder den Aktuar der Prüfungskommission.
 
-<sup>4</sup> Bei der Abnahme der Prüfungen wirken in der Regel zwei Anwältinnen oder Anwälte mit.[^art_5-2]
+<sup>4</sup> Bei der Abnahme der Prüfungen wirken in der Regel zwei Anwältinnen oder Anwälte mit.<sup>5</sup>
 
-<sup>5</sup> Die Prüfungskommission entscheidet über die Erteilung des Anwaltspatents sowie über das Bestehen der Eignungsprüfung nach Artikel 31 BGFA und des Prüfungsgesprächs nach Artikel 32 BGFA. [^art_5-3]
+<sup>5</sup> Die Prüfungskommission entscheidet über die Erteilung des Anwaltspatents sowie über das Bestehen der Eignungsprüfung nach Artikel 31 BGFA und des Prüfungsgesprächs nach Artikel 32 BGFA. [^art_5-1]
 
 <sup>4</sup> <sup>Gemäss Änderung vom 6. November 2007, in Kraft seit dem 1. Februar 2008 (G 2008 1), wurde der</sup> Absatz 1 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
 
 <sup>5</sup> <sup>Gemäss Änderung vom 6. November 2007, in Kraft seit dem 1. Februar 2008 (G 2008 1), wurde der</sup> Absatz 1 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
 
-[^art_5-1]: Wer sich auf eine blosse Anzeige beschränkt, ist am Verfahren nicht als Partei beteiligt. Auf Verlangen kann ihm oder ihr mitgeteilt werden, wie das Verfahren erledigt wurde. 
-[^art_5-2]: Das Verfahren richtet sich nach den Artikeln 15 ff. BGFA. Im Übrigen gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.  
-[^art_5-3]: Gemäss Änderung vom 6. November 2007, in Kraft seit dem 1. Februar 2008 (G 2008 1), wurde der Absatz 1 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5. 
+[^art_5-1]: Gemäss Änderung vom 6. November 2007, in Kraft seit dem 1. Februar 2008 (G 2008 1), wurde der Absatz 1 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5. 
 
 ## II. Parteivertretung
 
-### § 6 <a id="art-6"></a>
+### § 6[^art_6-1] <a id="art-6"></a>
 
-Zulassung Soweit die Rechtsordnung nichts anderes vorsieht, ist zur Parteivertretung vor den Gerichtsbehörden, den Strafverfolgungs- und Anklagebehörden sowie den Aufsichtsbehörden über Schuldbetreibung und Konkurs nur zugelassen, wer im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach dem BGFA geniesst.
+Zulassung Soweit die Rechtsordnung nichts anderes vorsieht, ist zur Parteivertretung vor den Gerichtsbehörden, den Strafverfolgungsbehörden sowie den Aufsichtsbehörden über Schuldbetreibung und Konkurs nur zugelassen, wer im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach dem BGFA geniesst.
+
+[^art_6-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ### § 7 <a id="art-7"></a>
 
@@ -96,21 +96,31 @@ Anwaltsregister und öffentliche Liste
 
 [^art_7-1]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
+### § 7a [^art_7a-1] <a id="art-7a"></a>
+
+Amtliche Verteidigung
+
+<sup>1</sup> Der Regierungsrat wählt aus den zugelassenen Anwältinnen und Anwälten mehrere amtliche Verteidigerinnen und Verteidiger.
+
+<sup>2</sup> Die amtlichen Verteidigerinnen und Verteidiger werden auf vier Jahre gewählt. Die Neuwahlen finden im gleichen Jahr wie die Neuwahlen der erstinstanzlichen Richterinnen und Richter statt.
+
+[^art_7a-1]: Eingefügt durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+
 ## III. Aufsichts- und Disziplinarwesen
 
 ### § 8 <a id="art-8"></a>
 
-Aufsicht
-
-<sup>1</sup> Die Anwältinnen und Anwälte unterstehen der Aufsicht der Aufsichtsbehörde über die Anwältinnen und Anwälte.
-
-<sup>2</sup> Auf die nicht zur Parteivertretung zugelassenen Anwältinnen und Anwälte sind als kantonales Recht Artikel 12 BGFA über die Berufsregeln, Artikel 13 BGFA über das Berufsgeheimnis sowie die Artikel 14–20 BGFA über das Disziplinarwesen sinngemäss anwendbar.
-
-### § 9 <a id="art-9"></a>
-
 4
 
-Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorschlagsrecht zu.
+Berufsgeheimnis sowie die Artikel 14–20 BGFA über das Disziplinarwesen sinngemäss anwendbar.
+
+### Aufsichtsbehörde
+
+#### § 9 <a id="art-9"></a>
+
+<sup>1</sup> Aufsichtsbehörde ist eine vom Obergericht für eine Amtsdauer von vier Jahren gewählte Kommission. Sie besteht aus fünf Mitgliedern, darunter wenigstens zwei Anwältinnen oder Anwälte und je ein Mitglied des Obergerichts und des Verwaltungsgerichts, sowie Ersatzmitgliedern. Den Vorsitz führt ein vom Obergericht bezeichnetes Mitglied.
+
+<sup>2</sup> Als Mitglieder der Aufsichtsbehörde können Anwältinnen und Anwälte nur gewählt werden, wenn sie im kantonalen Anwaltsregister eingetragen sind. Dem Luzernischen Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorschlagsrecht zu.
 
 <sup>3</sup> Das Obergericht bezeichnet aus der Mitte seiner Gerichtsschreiberinnen und Gerichtsschreiber die Aktuarin oder den Aktuar der Aufsichtsbehörde.
 
@@ -136,6 +146,10 @@ Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorsch
 
 #### § 12 <a id="art-12"></a>
 
+<sup>4</sup> Wer sich auf eine blosse Anzeige beschränkt, ist am Verfahren nicht als Partei beteiligt. Auf Verlangen kann ihm oder ihr mitgeteilt werden, wie das Verfahren erledigt wurde.
+
+<sup>5</sup> Das Verfahren richtet sich nach den Artikeln 15 ff. BGFA. Im Übrigen gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
+
 ## IV. Rechtsschutz
 
 ### § 13 <a id="art-13"></a>
@@ -144,28 +158,12 @@ Anwaltsverband steht für die zu wählenden Anwältinnen und Anwälte das Vorsch
 
 <sup>2</sup> Soweit das Bundesrecht keine besonderen Vorschriften enthält, richtet sich das Verfahren nach den Bestimmungen über die Verwaltungsgerichtsbeschwerde des Gesetzes über die Verwaltungsrechtspflege (§§ 148 ff.).
 
-## V. Kosten
+## ...[^10-1]
 
-### § 14 <a id="art-14"></a>
+§§ 14 und 15 [^10-2]
 
-Kostenbemessung
-
-<sup>1</sup> Die Behörden erheben Kosten für die Amtshandlungen, die sie aufgrund dieses Gesetzes vornehmen. Die Kosten bestehen aus den Gebühren für die amtliche Tätigkeit, allfälligen Beweiskosten und anderen Barauslagen.
-
-<sup>2</sup> Das Obergericht legt die Höhe der Gebühren für die einzelnen Amtshandlungen in der Kostenverordnung fest.
-
-### sinnge-
-
-#### § 15 <a id="art-15"></a>
-
-Kostentragung
-
-<sup>1</sup> Wer Anlass zu einem Verfahren gibt, trägt in der Regel die Kosten.
-
-<sup>2</sup> In Disziplinarverfahren finden die Bestimmungen des Gesetzes über die Strafprozessordnung[^art_15-1] über die Kostentragung (§§ 270 ff.) und des Gerichtskostengesetzes[^art_15-2] mäss Anwendung.
-
-[^art_15-1]: SRL Nr. 305
-[^art_15-2]: SRL Nr. 264
+[^10-1]: Der Zwischentitel «V. Kosten» wurde aufgehoben durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^10-2]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ## VI. Weitere Vorschriften
 
@@ -213,11 +211,11 @@ Aufhebung bisherigen Rechts Das Gesetz über den Beruf des Rechtsanwaltes (Anwal
 
 7
 
-a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972<sup>12</sup> , b. Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973 ,
+a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972<sup>14</sup> , b. Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973 ,
 
-<sup>13</sup>
+<sup>15</sup>
 
-c. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>14</sup> , d. Gesetz über die Zivilprozessordnung vom 27. Juni 1994 <sup>15</sup> , e. Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskostengesetz) vom 8. März 1966 <sup>16</sup> , f. Gesetz über das Arbeitsgericht vom 8. März 1977 <sup>17</sup> , g. Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996 <sup>18</sup> , h. Gesetz über die Strafprozessordnung vom 3. Juni 1957 <sup>19</sup> .
+c. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>16</sup> , d. Gesetz über die Zivilprozessordnung vom 27. Juni 1994 <sup>17</sup> , e. Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskostengesetz) vom 8. März 1966 <sup>18</sup> , f. Gesetz über das Arbeitsgericht vom 8. März 1977 <sup>19</sup> , g. Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996 <sup>20</sup> , h. Gesetz über die Strafprozessordnung vom 3. Juni 1957 <sup>21</sup> .
 
 ### § 23 <a id="art-23"></a>
 
@@ -227,40 +225,40 @@ c. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>14</sup> , d. 
 
 <sup>2</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Disziplinarverfahren werden nach dem bisherigen Recht behandelt. Sofern für Betroffene die Bestimmungen dieses Gesetzes günstiger sind, sind diese anwendbar.
 
-<sup>3</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes vor der Aufsichtsbehörde als Schiedsgericht oder dem Obergericht als Rechtsmittelinstanz hängigen zivilrechtlichen Streitigkeiten zwischen Anwältinnen und Anwälten und ihren Auftraggeberinnen und - gebern werden nach bisherigem Recht zu Ende geführt.
+<sup>3</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes vor der Aufsichtsbehörde als Schiedsgericht oder dem Obergericht als Rechtsmittelinstanz hängigen zivilrechtlichen Streitigkeiten zwischen Anwältinnen und Anwälten und ihren Auftraggeberinnen und -gebern werden nach bisherigem Recht zu Ende geführt.
 
 <sup>4</sup> Die im Zeitpunkt des Inkrafttretens mit Geschäftsadresse im Kanton Luzern zur Berufsausübung zugelassenen Anwältinnen und Anwälte werden in einem vereinfachten Verfahren kostenlos in das Register aufgenommen.
 
-<sup>11</sup> <sup>Die Erlassänderungen, die der Grosse Rat am 4. März 2002 zusammen mit dem Gesetz über das An-</sup> waltspatent und die Parteivertretung (Anwaltsgesetz) beschlossen hat, bilden gemäss § 22 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 25. Mai 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 137). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+<sup>13</sup> <sup>Die Erlassänderungen, die der Grosse Rat am 4. März 2002 zusammen mit dem Gesetz über das An-</sup> waltspatent und die Parteivertretung (Anwaltsgesetz) beschlossen hat, bilden gemäss § 22 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 25. Mai 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 137). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
 
-<sup>12</sup> <sup>SRL Nr. 40</sup>
+<sup>14</sup> <sup>SRL Nr. 40</sup>
 
-<sup>13</sup> <sup>SRL Nr. 255</sup>
+<sup>15</sup> <sup>SRL Nr. 255</sup>
 
-<sup>14</sup> <sup>SRL Nr. 260</sup>
+<sup>16</sup> <sup>SRL Nr. 260</sup>
 
-<sup>15</sup> <sup>SRL Nr. 260a</sup>
+<sup>17</sup> <sup>SRL Nr. 260a</sup>
 
-<sup>16</sup> <sup>SRL Nr. 264</sup>
+<sup>18</sup> <sup>SRL Nr. 264</sup>
 
-<sup>17</sup> <sup>SRL Nr. 275</sup>
+<sup>19</sup> <sup>SRL Nr. 275</sup>
 
-<sup>18</sup> <sup>SRL Nr. 290</sup>
+<sup>20</sup> <sup>SRL Nr. 290</sup>
 
-<sup>19</sup> <sup>SRL Nr. 305</sup> 8
+<sup>21</sup> <sup>SRL Nr. 305</sup> 8
 
 ### § 24 <a id="art-24"></a>
 
 Inkrafttreten
 
-<sup>1</sup> Das Gesetz unterliegt dem fakultativen Referendum.<sup>20</sup>
+<sup>1</sup> Das Gesetz unterliegt dem fakultativen Referendum.<sup>22</sup>
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten. <sup>21</sup>
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten. <sup>23</sup>
 
 Luzern, 4. März 2002
 
 Im Namen des Grossen Rates Die Präsidentin: Yvonne Schärli-Gerig Der Staatsschreiber: Viktor Baumeler
 
-<sup>20</sup> <sup>Die Referendumsfrist lief am 8. Mai 2002 unbenützt ab (K 2002 1187).</sup>
+<sup>22</sup> <sup>Die Referendumsfrist lief am 8. Mai 2002 unbenützt ab (K 2002 1187).</sup>
 
-<sup>21</sup> <sup>Der Regierungsrat setzte das Gesetz am 14. Mai 2002 auf den 1. Juni 2002 in Kraft (K 2002 1244).</sup>
+<sup>23</sup> <sup>Der Regierungsrat setzte das Gesetz am 14. Mai 2002 auf den 1. Juni 2002 in Kraft (K 2002 1244).</sup>
