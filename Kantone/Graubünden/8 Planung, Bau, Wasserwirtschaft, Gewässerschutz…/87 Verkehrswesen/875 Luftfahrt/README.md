@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [875.100](875.100%20Ausf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%29.md) | Ausführungsverordnung zum Bundesgesetz über die Luftfahrt vom 21. Dezember 1948 | Luftfahrtgesetz | 2001-01-01 | 2001-01-01 |
+| [875.100](875.100%20Kantonale%20Luftfahrtverordnung%20%28KLFV%29.md) | Kantonale Luftfahrtverordnung | KLFV | 2001-01-01 | 2011-01-01 ([GR 2010-036](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2242/pdf_file)) |
