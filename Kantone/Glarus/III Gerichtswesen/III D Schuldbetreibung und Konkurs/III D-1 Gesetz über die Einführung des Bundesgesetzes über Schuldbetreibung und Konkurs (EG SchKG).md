@@ -4,89 +4,128 @@ nr: "III D/1"
 title: "Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 short: "EG SchKG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-D.1"
-version_date: "2006-05-07"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1997-05-04"
 in_force_since: "2002-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs
 
-# III D/1
+(EG SchKG)
 
-1997
-
-## Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs
-
-## (EG SchKG)
+Vom 04.05.1997 (Stand 01.01.2011)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1997)
 
-## A. Organisatorische Bestimmungen
+## 1. Organisatorische Bestimmungen
 
-### Art. 1 Betreibungs- und Konkurskreis Der Kanton Glarus bildet für die Durchführung der Schuldbetreibungen und Konkurse einen einzigen Betreibungs- und Konkurskreis. <a id="art-1"></a>
+### Art. 1 Betreibungs- und Konkurskreis <a id="art-1"></a>
 
-### Art. 2* Betreibungsamt, Konkursamt 1 Betreibungs- und Konkursamt sind zusammengelegt. 2 . . . . . .** 3 Der Amtsvorsteher bzw. die Amtsvorsteherin ist berechtigt, für einzelne Obliegenheiten Private beizuziehen, deren Kosten im erlaubten Rahmen zulasten der betreffenden Konkursmasse bzw. Betreibung gehen. <a id="art-2"></a>
+<sup>1</sup> Der Kanton Glarus bildet für die Durchführung der Schuldbetreibungen und Konkurse einen einzigen Betreibungs- und Konkurskreis.
 
-### Art. 3* Unvereinbarkeit und Ausstand 1 Die Personen, welche Funktionen der Aufsichtsbehörde wahrnehmen, sowie die Angestellten des Betreibungs- und Konkursamtes dürfen nicht Mitglieder der Verwaltungsorgane von Kreditinstituten oder ähnlichen Erwerbsgesellschaften sein. 2 Befindet sich eine Person des Betreibungs- und Konkursamtes im Ausstand, so weist der Amtsvorsteher oder die Amtsvorsteherin dieses Verfahren einer anderen Person zu. Nötigenfalls bestimmt die Aufsichtsbehörde ausserordentliche Betreibungs- oder Konkursbeamte, die auch Private sein können (Art. 5). 3 Über streitige Ausstandsbegehren entscheidet die Aufsichtsbehörde. <a id="art-3"></a>
+### Art. 2 Betreibungsamt, Konkursamt <a id="art-2"></a>
 
-### Art. 4* Organisation, Unterschriftenregelung 1 Das Betreibungs- und Konkursamt bildet einen Teil der kantonalen Verwaltung und ist in das vom Regierungsrat bezeichnete Departement eingegliedert. <a id="art-4"></a>
+<sup>1</sup> Betreibungs- und Konkursamt sind zusammengelegt.
 
-## III D/1
+<sup>2</sup> …
 
-## 2 Der Regierungsrat erlässt über die Organisation und die Geschäftsführung des Betreibungs- und Konkursamtes eine Verordnung, in welcher namentlich auch die Unterschriftsberechtigung geregelt ist.
+<sup>3</sup> Der Amtsvorsteher bzw. die Amtsvorsteherin ist berechtigt, für einzelne Obliegenheiten Private beizuziehen, deren Kosten im erlaubten Rahmen zulasten der betreffenden Konkursmasse bzw. Betreibung gehen.
 
-### Art. 5 Bearbeitung durch Private 1 Soweit es das Bundesrecht zulässt, können bei besonderen Umständen Private als ausserordentliche Konkursverwalter, Sachwalter, Liquidatoren oder als Hilfspersonal hinzugezogen werden. 2 Private oder private Firmen unterstehen insbesondere dem Amtsgeheimnis und der behördlichen Aufsicht. 3 Das ernennende Organ hat in der Regel den Nachweis einer Berufshaftpflichtversicherung mit genügender Deckung zu verlangen. 4 Wird der Kanton für Schäden, welche Private oder private Firmen verursacht haben, haftbar gemacht, so kann er nach Massgabe des Staatshaftungsgesetzes[^art_5-1] auf jene Rückgriff nehmen. <a id="art-5"></a>
+### Art. 3 Unvereinbarkeit und Ausstand <a id="art-3"></a>
 
-[^art_5-1]: GS II F/2 ** Aufgehoben LG 2006 per sofort
+<sup>1</sup> Die Personen, welche Funktionen der Aufsichtsbehörde wahrnehmen, sowie die Angestellten des Betreibungs- und Konkursamtes dürfen nicht Mitglieder der Verwaltungsorgane von Kreditinstituten oder ähnlichen Erwerbsgesellschaften sein.
 
-### Art. 6* Rechnungswesen 1 Die nach Massgabe des Bundesrechtes zu beziehenden Gebühren fallen an den Kanton. 2 und <sup>3</sup> . . . . . .** <a id="art-6"></a>
+<sup>2</sup> Befindet sich eine Person des Betreibungs- und Konkursamtes im Ausstand, so weist der Amtsvorsteher oder die Amtsvorsteherin dieses Verfahren einer anderen Person zu. Nötigenfalls bestimmt die Aufsichtsbehörde ausserordentliche Betreibungs- oder Konkursbeamte, die auch Private sein können (Art. 5).
 
-### Art. 7 Depositenanstalt Als Depositenanstalt (Art. 24 SchKG) wird die Glarner Kantonalbank bezeichnet. <a id="art-7"></a>
+<sup>3</sup> Über streitige Ausstandsbegehren entscheidet die Aufsichtsbehörde.
 
-### Art. 8* Zustellung der Urkunden 1 Die Urkunden des Betreibungs- und Konkursamtes werden in der Regel durch die Post zugestellt. 2 Scheitert die Zustellung durch die Post, werden die Urkunden soweit möglich durch das Betreibungs- und Konkursamt direkt zugestellt. Ist dies nicht möglich, so erfolgt die Zustellung durch die Kantonspolizei. <a id="art-8"></a>
+### Art. 4 Organisation, Unterschriftenregelung <a id="art-4"></a>
 
-## III D/1
+<sup>1</sup> Das Betreibungs- und Konkursamt bildet einen Teil der kantonalen Verwaltung und ist in das vom Regierungsrat bezeichnete Departement eingegliedert.
 
-## B. Aufsichtsbehörden und Verfahren
+<sup>2</sup> Der Regierungsrat erlässt über die Organisation und die Geschäftsführung des Betreibungs- und Konkursamtes eine Verordnung, in welcher namentlich auch die Unterschriftsberechtigung geregelt ist.
 
-### Art. 9* Aufsichtsbehörde Einzige kantonale Aufsichtsbehörde ist das vom Regierungsrat bezeichnete Departement. <a id="art-9"></a>
+### Art. 5 Bearbeitung durch Private <a id="art-5"></a>
 
-### Art. 10 Verfahren 1 Soweit das Bundesrecht und dieses Gesetz keine Regelung enthalten, gilt für die Verfahren vor der Aufsichtsbehörde und den Rechtsschutz das Verwaltungsrechtspflegegesetz (VRG)[^art_10-1]. <a id="art-10"></a>
+<sup>1</sup> Soweit es das Bundesrecht zulässt, können bei besonderen Umständen Private als ausserordentliche Konkursverwalter, Sachwalter, Liquidatoren oder als Hilfspersonal hinzugezogen werden.
 
-[^art_10-1]: GS III G/1
+<sup>2</sup> Private oder private Firmen unterstehen insbesondere dem Amtsgeheimnis und der behördlichen Aufsicht.
 
-## 2 Gegen die Entscheide der Aufsichtsbehörde über SchKG-Beschwerden besteht kein kantonales Rechtsmittel. 3 Die von der Aufsichtsbehörde angeordneten Disziplinarmassnahmen unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht.
+<sup>3</sup> Das ernennende Organ hat in der Regel den Nachweis einer Berufshaftpflichtversicherung mit genügender Deckung zu verlangen.
 
-## C. Weitere Bestimmungen
+<sup>4</sup> Wird der Kanton für Schäden, welche Private oder private Firmen verursacht haben, haftbar gemacht, so kann er nach Massgabe des Staatshaftungsgesetzes[^art_5-1] auf jene Rückgriff nehmen.
 
-### Art. 11 Verwaltungsverfügungen als Rechtsöffnungstitel Verfügungen über öffentlichrechtliche Forderungen sind nach Massgabe von Artikel 129 VRG auf dem Wege der Betreibung vollstreckbar. <a id="art-11"></a>
+[^art_5-1]: GS [II F/2](https://gesetze.gl.ch/data/II-F.2/de)
 
-### Art. 12 Gebühren Soweit die eidgenössische Gebührenverordnung zum SchKG keine Regelung enthält, ist die Verordnung über die amtlichen Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege[^art_12-1] bzw. die Verordnung über die <a id="art-12"></a>
+### Art. 6 Rechnungswesen <a id="art-6"></a>
 
-[^art_12-1]: GS III G/2
+<sup>1</sup> Die nach Massgabe des Bundesrechtes zu beziehenden Gebühren fallen an den Kanton.
 
-## amtlichen Kosten im Zivil- und Strafprozess[^amtlichen_kosten_im_zivil_und_strafproze-1] anwendbar.
+<sup>2–3</sup> …
 
-[^amtlichen_kosten_im_zivil_und_strafproze-1]: GS III A/5
+### Art. 7 Depositenanstalt <a id="art-7"></a>
 
-## D. Richterliche Zuständigkeiten und gerichtliche Verfahren
+<sup>1</sup> Als Depositenanstalt (Art. 24 SchKG) wird die Glarner Kantonalbank bezeichnet.
 
-### Art. 13* Richterliche Zuständigkeit und gerichtliches Verfahren richten sich nach den Bestimmungen der Zivilprozessordnung[^art_13-1]. <a id="art-13"></a>
+### Art. 8 Zustellung der Urkunden <a id="art-8"></a>
 
-[^art_13-1]: GS III C/1 7.5.2006–30/31
+<sup>1</sup> Die Urkunden des Betreibungs- und Konkursamtes werden in der Regel durch die Post zugestellt.
 
-## III D/1
+<sup>2</sup> Scheitert die Zustellung durch die Post, werden die Urkunden soweit möglich durch das Betreibungs- und Konkursamt direkt zugestellt. Ist dies nicht möglich, so erfolgt die Zustellung durch die Kantonspolizei.
 
-### Art. 14–23** . . . . . . <a id="art-14"></a>
+## 2. Aufsichtsbehörden und Verfahren
 
-## E. Schluss- und Übergangsbestimmungen
+### Art. 9 Aufsichtsbehörde <a id="art-9"></a>
 
-### Art. 24 Aufhebung bisherigen Rechts 1 Das kantonale Einführungsgesetz vom 6. Mai 1906 zum Bundesgesetz vom 11. April 1899 über Schuldbetreibung und Konkurs wird aufgehoben. 2 Alle dem vorliegenden Gesetz widersprechenden Bestimmungen, insbesondere diejenigen in der Zivilprozessordnung, sind aufgehoben. <a id="art-24"></a>
+<sup>1</sup> Einzige kantonale Aufsichtsbehörde ist das zuständige Departement. Es hat die administrative, fachliche und organisatorische Aufsicht über das Betreibungs- und Konkursamt und führt die Disziplinarverfahren.
 
-### Art. 25 Übergangsbestimmung Für Beschwerdeverfahren, aufsichts- und disziplinarrechtliche Verfahren sowie gerichtliche Verfahren, die vor Inkrafttreten dieses Gesetzes hängig geworden sind, gilt für die sachlichen Zuständigkeiten das bisherige kantonale Recht. <a id="art-25"></a>
+<sup>2</sup> Über Beschwerden im Sinne von Artikel 17 SchKG entscheidet in erster Instanz das Kantonsgerichtspräsidium. Über Beschwerden gemäss Artikel 18 SchKG entscheidet in zweiter Instanz das Obergericht.
 
-### Art. 26 Inkrafttreten Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde und der Genehmigung durch den Bund in Kraft[^art_26-1]. <a id="art-26"></a>
+### Art. 10 Verfahren <a id="art-10"></a>
+
+<sup>1</sup> Soweit das Bundesrecht und dieses Gesetz keine Regelung enthalten, gilt für die Verfahren vor der Aufsichtsbehörde und den Rechtsschutz das Verwaltungsrechtspflegegesetz (VRG)[^art_10-1].
+
+<sup>2</sup> Für die Beschwerdeverfahren nach den Artikeln 17 und 18 SchKG gelten sinngemäss die Artikel 319 ff. und ergänzend das summarische Verfahren der ZPO.
+
+<sup>3</sup> Die von der Aufsichtsbehörde angeordneten Disziplinarmassnahmen unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht.
+
+[^art_10-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+
+## 3. Weitere Bestimmungen
+
+### Art. 11 Verwaltungsverfügungen als Rechtsöffnungstitel <a id="art-11"></a>
+
+<sup>1</sup> Verfügungen über öffentlichrechtliche Forderungen sind nach Massgabe von Artikel 129 VRG auf dem Wege der Betreibung vollstreckbar.
+
+### Art. 12 Gebühren <a id="art-12"></a>
+
+<sup>1</sup> Soweit die eidgenössische Gebührenverordnung zum SchKG keine Regelung enthält, ist die Verordnung über die amtlichen Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege[^art_12-1] bzw. die Verordnung über die amtlichen Kosten im Zivil- und Strafprozess[^art_12-2] anwendbar.
+
+[^art_12-1]: GS [III G/2](https://gesetze.gl.ch/data/III-G.2/de)
+[^art_12-2]: GS [III A/5](https://gesetze.gl.ch/data/III-A.5/de)
+
+## 4.
+
+### Art. 13–23 … <a id="art-13"></a>
+
+## 5. Schluss- und Übergangsbestimmungen
+
+### Art. 24 Aufhebung bisherigen Rechts <a id="art-24"></a>
+
+<sup>1</sup> Das kantonale Einführungsgesetz vom 6. Mai 1906 zum Bundesgesetz vom 11. April 1899 über Schuldbetreibung und Konkurs wird aufgehoben.
+
+<sup>2</sup> Alle dem vorliegenden Gesetz widersprechenden Bestimmungen, ins besondere diejenigen in der Zivilprozessordnung, sind aufgehoben.
+
+### Art. 25 Übergangsbestimmung <a id="art-25"></a>
+
+<sup>1</sup> Für Beschwerdeverfahren, aufsichts- und disziplinarrechtliche Verfahren sowie gerichtliche Verfahren, die vor Inkrafttreten dieses Gesetzes hängig geworden sind, gilt für die sachlichen Zuständigkeiten das bisherige kantonale Recht.
+
+### Art. 26 Inkrafttreten <a id="art-26"></a>
+
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde und der Genehmigung durch den Bund in Kraft[^art_26-1].
 
 [^art_26-1]: Genehmigt vom Eidgenössischen Justiz- und Polizeidepartement am 8. Juli 1997
+
+SBE VI/5 413
