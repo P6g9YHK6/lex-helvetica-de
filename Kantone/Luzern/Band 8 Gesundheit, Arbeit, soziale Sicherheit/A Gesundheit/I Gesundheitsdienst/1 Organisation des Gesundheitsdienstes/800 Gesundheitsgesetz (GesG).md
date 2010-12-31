@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2010-06-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 800 Gesundheitsgesetz 
 
-## vom 13. September 2005* (Stand 1. Juni 2010)
+## vom 13. September 2005* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004[^vom_13_september_2005_stand_1_juni_2010-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004[^vom_13_september_2005_stand_1_januar_201-1],
 
 beschliesst:
 
-[^vom_13_september_2005_stand_1_juni_2010-1]: GR 2005 1069
+[^vom_13_september_2005_stand_1_januar_201-1]: GR 2005 1069
 
 ## I. Geltungsbereich, Ziel und Zweck
 
@@ -339,10 +339,12 @@ b. Obduktion und Organentnahme
 
 <sup>2</sup> Sie können diese Aufgaben privaten oder öffentlich-rechtlichen Institutionen übertragen. 13
 
-<sup>3</sup> Die Gemeinden regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere nicht durch Vergütungen der betreuten Personen und der Versicherer gedeckt sind.[^art_44-2]
+<sup>3</sup> Die Gemeinden regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere nicht durch Vergütungen der betreuten Personen und der Versicherer gedeckt sind. Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a des Bundesgesetzes über die Krankenversicherung[^art_44-2] gilt das Pflegefinanzierungsgesetz vom 13. September 2010[^art_44-3].[^art_44-4]
 
 [^art_44-1]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 1 neu gefasst sowie Absatz 3 eingefügt. 
-[^art_44-2]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 1 neu gefasst sowie Absatz 3 eingefügt. 
+[^art_44-2]: SR 832.10
+[^art_44-3]: SRL Nr. 867 (G 2010 276)
+[^art_44-4]: Fassung gemäss Pflegefinanzierungsgesetz vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 276). 
 
 ## V. Prävention und Gesundheitsförderung
 
@@ -360,7 +362,7 @@ b. Obduktion und Organentnahme
 
 <sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes vom 24. Oktober 1989[^art_46-2].[^art_46-3]
 
-<sup>4</sup> Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen.[^art_46-4]
+<sup>4</sup> Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen.[^art_46-4] 14
 
 [^art_46-1]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4. 
 [^art_46-2]: SRL Nr. 892
@@ -369,7 +371,7 @@ b. Obduktion und Organentnahme
 
 ### § 47 <a id="art-47"></a>
 
-Rauchverbot Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgebäuden und Spitälern. Die Betreiber können Ausnahmebewilligungen für speziell bestimmte Zonen oder Räume erteilen. 14
+Rauchverbot Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgebäuden und Spitälern. Die Betreiber können Ausnahmebewilligungen für speziell bestimmte Zonen oder Räume erteilen.
 
 ### § 48 Verkauf von Tabakwaren <a id="art-48"></a>
 
@@ -401,11 +403,11 @@ Rauchverbot Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgeb
 
 <sup>4</sup> Die Gemeinden tragen die Kosten der Untersuchung der Kinder durch die Schulärztin oder den Schularzt.
 
-<sup>5</sup> In den Kantonsschulen, den Privatschulen sowie den kantonalen Sonderschulen oder Sonderschulheimen sorgt der Kanton für die notwendige schulärztliche Betreuung der vorschulpflichtigen und der schulpflichtigen Kinder.
+<sup>5</sup> In den Kantonsschulen, den Privatschulen sowie den kantonalen Sonderschulen oder Sonderschulheimen sorgt der Kanton für die notwendige schulärztliche Betreuung der vorschulpflichtigen und der schulpflichtigen Kinder. 15
 
 ### § 52 Schulzahnpflege <a id="art-52"></a>
 
-<sup>1</sup> Die Gemeinden sorgen für die regelmässige zahnmedizinische Prophylaxe und Untersuchung sowie für die Möglichkeit der Behandlung aller Kinder in der Kindergartenstufe sowie im primar- und sekundarschulpflichtigen Alter. 15
+<sup>1</sup> Die Gemeinden sorgen für die regelmässige zahnmedizinische Prophylaxe und Untersuchung sowie für die Möglichkeit der Behandlung aller Kinder in der Kindergartenstufe sowie im primar- und sekundarschulpflichtigen Alter.
 
 <sup>2</sup> Die zahnmedizinische Prophylaxe und der Untersuch sind obligatorisch. Die gesetzliche Vertreterin oder der gesetzliche Vertreter des Kindes kann den Untersuch durch die Schulzahnärztin oder den Schulzahnarzt oder auf eigene Kosten durch eine andere Zahnärztin oder einen andern Zahnarzt durchführen lassen. Die Behandlung ist freiwillig. Sie kann von der Schulzahnärztin beziehungsweise vom Schulzahnarzt oder von einer andern Zahnärztin oder einem andern Zahnarzt durchgeführt werden.
 
@@ -421,13 +423,15 @@ Rauchverbot Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgeb
 
 [^vi_kantonales_krebsregister_und_e_health-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
-### 1. Krebsregister[^1_krebsregister18-1]
+### 1. Krebsregister[^1_krebsregister20-1]
 
-[^1_krebsregister18-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+[^1_krebsregister20-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
 #### § 53a[^art_53a-1] <a id="art-53a"></a>
 
-Zweck Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton ein kantonales Krebsregister. Darin werden alle erforderlichen Daten über Krebserkrankungen, das heisst maligne und semi-maligne Tumoren, im Kanton Luzern systematisch erfasst, insbesondere alle Neuerkrankungen, die Stadien und Verläufe der Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqualität. 16
+Zweck Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton ein kantonales Krebsregister. Darin werden alle erforderlichen Daten über Krebserkrankungen, das heisst maligne und semi-maligne Tumoren, im Kanton Luzern systematisch erfasst, insbesondere alle Neuerkrankungen, die Stadien und Verläufe der 16
+
+Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqualität.
 
 [^art_53a-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
@@ -482,9 +486,9 @@ Datenübermittlung an das kantonale Krebsregister Ärztinnen und Ärzte, Spital�
 
 [^art_53g-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
-### 2. E-Health-Modellversuche[^2_e_health_modellversuche29-1]
+### 2. E-Health-Modellversuche[^2_e_health_modellversuche31-1]
 
-[^2_e_health_modellversuche29-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+[^2_e_health_modellversuche31-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
 #### § 53h[^art_53h-1] <a id="art-53h"></a>
 
