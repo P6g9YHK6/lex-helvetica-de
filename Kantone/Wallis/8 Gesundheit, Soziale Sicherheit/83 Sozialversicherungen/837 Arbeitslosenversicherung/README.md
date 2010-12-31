@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [837.102](837.102%20Reglement%20betreffend%20die%20Aufgaben%2C%20die%20Kompetenzen%20und%20die%20Organisation%20der%20tripartiten%20Kommissionen.md) | Reglement betreffend die Aufgaben, die Kompetenzen und die Organisation der tripartiten Kommissionen |  | 1996-05-01 | 1996-05-01 |
 | [837.103](837.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Rekurskommission%20in%20Sachen%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Rekurskommission in Sachen Arbeitslosigkeit |  | 1998-01-01 | 1998-01-01 |
 | [837.106](837.106%20Reglement%20%C3%BCber%20die%20zus%C3%A4tzlichen%20kantonalen%20Massnahmen%20zur%20beruflichen%20Wiedereingliederung.md) | Reglement über die zusätzlichen kantonalen Massnahmen zur beruflichen Wiedereingliederung |  | 2000-09-13 | 2000-09-13 |
+| [837.107](837.107%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20betreffend%20das%20Bundesgesetz%20%C3%BCber%20die%20Arbeitsvermittlung%E2%80%A6.md) | Reglement über die Gebühren betreffend das Bundesgesetz über die Arbeitsvermittlung und den Personalverleih |  | 2011-01-01 | 2011-01-01 |
