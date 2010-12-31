@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 153](https://img.shields.io/badge/Erlasse-153-A3261F)
+![Erlasse: 154](https://img.shields.io/badge/Erlasse-154-A3261F)
 
 ## Erlasse
 
@@ -150,6 +150,7 @@
 | [412.101.221.44](412.101.221.44%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Orthop%C3%A4dieschuhmacherin-Orthop%C3%A4dieschuhmacher%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Orthopädieschuhmacherin/Orthopädieschuhmacher mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5455](https://fedlex.data.admin.ch/eli/oc/2010/781)) |
 | [412.101.221.45](412.101.221.45%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Schuhmacherin-Schuhmacher%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Schuhmacherin/Schuhmacher mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5457](https://fedlex.data.admin.ch/eli/oc/2010/782)) |
 | [412.101.221.46](412.101.221.46%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Schuhreparateurin-Schuhreparateur%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EBA%29.md) | Verordnung über die berufliche Grundbildung Schuhreparateurin/Schuhreparateur mit eidgenössischem Berufsattest (EBA) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5459](https://fedlex.data.admin.ch/eli/oc/2010/783)) |
+| [412.101.221.47](412.101.221.47%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 27. Oktober 2010 über die berufliche Grundbildung Bäckerin-Konditorin-Confiseurin/Bäcker-Konditor-Confiseur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 6007](https://fedlex.data.admin.ch/eli/oc/2010/865)) |
 | [412.101.221.48](412.101.221.48%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Recyclistin-Recyclist%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Recyclistin/Recyclist mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5827](https://fedlex.data.admin.ch/eli/oc/2010/827)) |
 | [412.101.221.49](412.101.221.49%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Industriekeramikerin-Industriekeramiker%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Industriekeramikerin/Industriekeramiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2011-01-01 ([AS 2010 5829](https://fedlex.data.admin.ch/eli/oc/2010/828)) |
 | [412.101.221.57](412.101.221.57%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Assistentin%20Gesundheit%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 20. Dezember 2010 über die berufliche Grundbildung Assistentin Gesundheit und Soziales/Assistent Gesundheit und Soziales mit eidgenössischem Berufsattest (EBA) |  | 2010-08-01 | 2010-08-01 ([AS 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
