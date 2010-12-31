@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [270.000](270.000%20Gesetz%20%C3%BCber%20die%20Zivilprozessordnung%20%28ZPO%29.md) | Gesetz über die Zivilprozessordnung | ZPO | 2005-04-24 | 2008-04-27 |
+| [270.000](270.000%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Zivilprozessordnung%20%28EG%20ZPO%29.md) | Einführungsgesetz zur Schweizerischen Zivilprozessordnung | EG ZPO | 2005-04-24 | 2011-01-01 |
