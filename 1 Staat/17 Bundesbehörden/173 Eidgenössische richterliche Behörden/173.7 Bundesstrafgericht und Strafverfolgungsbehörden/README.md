@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [173.71](173.71%20Bundesgesetz%20%C3%BCber%20die%20Organisation%20der%20Strafbeh%C3%B6rden%E2%80%A6%20%28Strafbeh%C3%B6rdenorganisationsgesetz%2C%20StBOG%29.md) | Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG) | StBOG | 2011-01-01 | 2011-01-01 ([AS 2010 3267](https://fedlex.data.admin.ch/eli/oc/2010/444)) |
-| [173.710](173.710%20Reglement%20f%C3%BCr%20das%20Bundesstrafgericht.md) | Reglement vom 20. Juni 2006 für das Bundesstrafgericht |  | 2007-01-01 | 2008-01-01 ([AS 2008 2115](https://fedlex.data.admin.ch/eli/oc/2008/304)) |
 | [173.711.2](173.711.2%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20und%20die%20Besoldung%E2%80%A6%20%28Richterverordnung%29.md) | Verordnung der Bundesversammlung über das Arbeitsverhältnis und die Besoldung der Richter und Richterinnen des Bundesstrafgerichts (Richterverordnung) |  | 2003-08-01 | 2010-04-01 ([AS 2010 1213](https://fedlex.data.admin.ch/eli/oc/2010/169)) |
 | [173.711.31](173.711.31%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digungen%20in%20Verfahren%20vor%20dem%20Bundesstrafgericht.md) | Reglement vom 26. September 2006 über die Entschädigungen in Verfahren vor dem Bundesstrafgericht |  | 2007-01-01 | 2009-01-01 ([AS 2008 5959](https://fedlex.data.admin.ch/eli/oc/2008/822)) |
 | [173.711.32](173.711.32%20Reglement%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren%20vor%20dem%20Bundesstrafgericht.md) | Reglement vom 11. Februar 2004 über die Gerichtsgebühren vor dem Bundesstrafgericht |  | 2004-04-01 | 2004-04-01 ([AS 2004 1585](https://fedlex.data.admin.ch/eli/oc/2004/189)) |
