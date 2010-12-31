@@ -4,66 +4,28 @@ nr: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 short: "Gemeindegesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/180"
-version_date: "2008-09-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1970-05-28"
 in_force_since: "2006-08-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+1
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+# Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)[^preamble-1]
 
-# Erlasstitel Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)
+Vom 28. Mai 1970[^preamble-2]
 
-SGS-Nr. 180
-
-GS-Nr. 24.293
-
-Erlassdatum 28. Mai 1970
-
-In Kraft seit 1. Januar 1972
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 24.04.2008 | 36.737 | 01.09.2008 |
-| 23.03.2006 | 35.937 | 01.08.2006 | LRV 2005-312 |
-| 21.04.2005 | 35.1085 | 01.01.2007 | LRV 2004-236 |
-| 10.06.2004 | 35.302 | 01.01.2005 | LRV 2004-001 |
-| 06.06.2002 | 34.666 | 01.08.2003 | LRV 2001-105 |
-| 07.02.2002 | 34.511 | 01.01.2003 | LRV 1999-182 |
-| 21.06.2001 | 34.155 | 01.01.2002 | LRV 2000-092 |
-| 22.02.2001 | 34.186 | 01.04.2002 | LRV 2000-090 |
-| 19.06.2003 | 34.1211 | 01.01.2004 | LRV 2003-084 |
-| 05.06.2003 | 34.1133 | 01.08.2003 | LRV 2002-223 |
-| 03.06.1999 | 33.897 | 01.01.2000 |
-| 08.01.1998 | 33.336 | 01.01.1999 | LRV 1993-308 |
-| 28.11.1996 | 32.793 | 01.01.1998 |
-| 12.06.1995 | 32.266 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
-| 16.12.1993 | 31.867 | 01.01.1995 | Landratsprotokoll nicht elektronisch |
-| 13.06.1988 | 29.690 | 01.01.1989 | LRV 1986-119 |
-| 06.06.1983 | 31.470 | 01.01.1994 | Landratsprotokoll nicht elektronisch |
-| 23.06.1982 | 28.153 | 01.01.1983 |
-| 07.09.1981 | 27.840 | 01.07.1982 | LRV 1980-026 |
-| 26.04.1979 | 27.202 | 14.04.1980 |
-| 27.10.1977 | 26.717 | 01.01.1979 |
-
-## Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)[^gesetz-1]
-
-Vom 28. Mai 1970[^gesetz-2]
-
-GS 24.293
+GS 24.293 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 45 Absatz 1 der
 
-<sup>3</sup> Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:*[^gesetz-3]
+<sup>3</sup> Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:*[^preamble-3]
 
-[^gesetz-1]: Ein Stern (*) weist hin auf die Fassung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
-[^gesetz-2]: In der Volksabstimmung vom 27. September 1970 angenommen.
-[^gesetz-3]: Ein Stern (*) weist hin auf die Fassung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
+[^preamble-1]: Ein Stern (*) weist hin auf die Fassung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
+[^preamble-2]: In der Volksabstimmung vom 27. September 1970 angenommen.
+[^preamble-3]: Ein Stern (*) weist hin auf die Fassung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
 
 ## Erster Abschnitt: Grundlegende Bestimmungen
 
@@ -201,7 +163,9 @@ Tritt ein Mitglied einer Behörde, welche nicht durch Urnenwahl bestellt wird, v
 
 <sup>2</sup> Die Aufsichtsinstanz überprüft die Amtsführung einzelner Behördemitglieder oder des Gesamtkollegiums, wenn diese Gegenstand einer Beschwerde bildet oder wenn auf Grund eigener Wahrnehmungen Zweifel an der ordnungsgemässen Amtsführung entstehen.
 
-<sup>3</sup> Liegt eine Pflichtverletzung vor, so verhängt die Aufsichtsinstanz je nach dem Verschulden die gebotenen Disziplinarmassnahmen. Ein Disziplinarverfahren kann auch angehoben werden, wenn das Behördemitglied wegen eines Verbrechens oder schweren Vergehens des Amtes unwürdig geworden ist.
+<sup>3</sup> Liegt eine Pflichtverletzung vor, so verhängt die Aufsichtsinstanz je nach dem 5
+
+Verschulden die gebotenen Disziplinarmassnahmen. Ein Disziplinarverfahren kann auch angehoben werden, wenn das Behördemitglied wegen eines Verbrechens oder schweren Vergehens des Amtes unwürdig geworden ist.
 
 <sup>4</sup> Disziplinarmassnahmen sind
 
@@ -249,7 +213,7 @@ Tritt ein Mitglied einer Behörde, welche nicht durch Urnenwahl bestellt wird, v
 
 und[^art_19-1]  ...[^art_19-2]
 
-[^art_19-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
+[^art_19-1]: GS 36.732, SGS 105
 [^art_19-2]: Aufgehoben am 19. Juni 2003 (GS 34.1211), mit Wirkung ab 1. Januar 2004.
 
 #### § 19a[^art_19a-1] Abstimmungen <a id="art-19a"></a>
@@ -320,9 +284,9 @@ Der Regierungsrat kann im Einzelfall oder durch allgemeine Verordnung Ausnahmen 
 
 <sup>2</sup> Die Gemeinde kann ihre Angestellten auf Amtsdauer wählen, öffentlich-rechtlich anstellen oder in besonderen Fällen mit ihnen einen privatrechtlichen Arbeitsvertrag abschliessen.
 
-<sup>3</sup> Für die Lehrerinnen und Lehrer gelten die Bestimmungen des Bildungs- 8
+<sup>3</sup> Für die Lehrerinnen und Lehrer gelten die Bestimmungen des Bildungs-
 
-gesetzes , des Personalgesetzes[^art_26-1] und der sich auf diese Gesetze stützenden Erlasse.[^art_26-2]
+<sup>1</sup> gesetzes , des Personalgesetzes[^art_26-1] und der sich auf diese Gesetze stützenden Erlasse.[^art_26-2] 8
 
 [^art_26-1]: GS 32.1008, SGS 150
 [^art_26-2]: Fassung vom 6. Juni 2002 (GS 34.666), in Kraft seit 1. August 2003.
@@ -341,7 +305,7 @@ Die Gemeinden erlassen ein Personalreglement.
 
 Die Haftung der Gemeindeangestellten richtet sich nach dem Haftungsgesetz
 
-<sup>7</sup> vom 24. April 2008 .
+<sup>4</sup> vom 24. April 2008 .
 
 [^art_30-1]: Fassung vom 24. April 2008 (GS 36.737), in Kraft seit 1. September 2008.
 
@@ -365,22 +329,26 @@ Die Haftung der Gemeindeangestellten richtet sich nach dem Haftungsgesetz
 
 <sup>2</sup> Personen gemäss Absatz 1, die die Schweigepflicht verletzen, werden mit Haft oder Busse bis zu 10'000 Fr. bestraft.
 
-<sup>3</sup> [^art_32a-2] Das Strafverfahren richtet sich nach der Strafprozessordnung . 9
+<sup>3</sup> Das Strafverfahren richtet sich nach der Schweizerischen Strafprozessord-
+
+<sup>7</sup> [^art_32a-2] nung .
 
 [^art_32a-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
-[^art_32a-2]: GS 33.825, SGS 251
+[^art_32a-2]: Fassung vom 12. März 2009 (GS 37.103), in Kraft seit 1. Januar 2011.
 
-### C.[^c_1-1]
+### C.[^c_9-1]
 
-[^c_1-1]: Aufgehoben am 19. Juni 2003 (GS 34.1211), mit Wirkung ab 1. Januar 2004.
+[^c_9-1]: Aufgehoben am 19. Juni 2003 (GS 34.1211), mit Wirkung ab 1. Januar 2004.
 
 #### § 33[^art_33-1] <a id="art-33"></a>
 
+9
+
 [^art_33-1]: Aufgehoben am 19. Juni 2003 (GS 34.1211), mit Wirkung ab 1. Januar 2004.
 
-### D.[^d_3_zusammenwirken_von_gemeinden-1] Zusammenwirken von Gemeinden
+### D.[^d_1_zusammenwirken_von_gemeinden-1] Zusammenwirken von Gemeinden
 
-[^d_3_zusammenwirken_von_gemeinden-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
+[^d_1_zusammenwirken_von_gemeinden-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
 #### § 34[^art_34-1] Arten <a id="art-34"></a>
 
@@ -396,9 +364,9 @@ c. Zweckverbände oder Anstalten gründen.
 
 [^art_34-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
-### I.[^i_5_gemeinsame_organe-1] Gemeinsame Organe
+### I.[^i_3_gemeinsame_organe-1] Gemeinsame Organe
 
-[^i_5_gemeinsame_organe-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
+[^i_3_gemeinsame_organe-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
 #### § 34a[^art_34a-1] Gemeinsame Kommissionen <a id="art-34a"></a>
 
@@ -416,21 +384,21 @@ b. durch die Gemeinderäte eine gemeinsame, nichtständige, beratende Kommission
 
 <sup>2</sup> Eine gemeinsame Behörde kann nur mit basellandschaftlichen Gemeinden eingesetzt werden.
 
-<sup>3</sup> Die gemeinsame Behörde übt dieselben Aufgaben und Befugnisse aus wie die vormals gemeindegeigenen und untersteht denselben Bestimmungen. 10
+<sup>3</sup> Die gemeinsame Behörde übt dieselben Aufgaben und Befugnisse aus wie die vormals gemeindegeigenen und untersteht denselben Bestimmungen.
 
 [^art_34b-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
-### II.[^ii_1_zweckverbände-1] Zweckverbände
+### II.[^ii_6_zweckverbände-1] Zweckverbände
 
-[^ii_1_zweckverbände-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
+[^ii_6_zweckverbände-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
 #### § 34c[^art_34c-1] Zweckverbände mit ausserkantonalen Gemeinden <a id="art-34c"></a>
 
 <sup>1</sup> Basellandschaftliche Gemeinden dürfen Zweckverbänden beitreten, die unter ausserkantonalem Recht stehen.
 
-<sup>2</sup> Ausserkantonale Gemeinden dürfen Zweckverbänden beitreten, die unter basellandschaftlichem Recht stehen.
+<sup>2</sup> Ausserkantonale Gemeinden dürfen Zweckverbänden beitreten, die unter basellandschaftlichem Recht stehen. 10
 
-<sup>3</sup> Der Regierungsrat kann im Falle von Absatz 1 den Beitritt aus übergeordneten kantonalen Interessen ausnahmsweise untersagen.
+Der Regierungsrat kann im Falle von Absatz 1 den Beitritt aus übergeordneten kantonalen Interessen ausnahmsweise untersagen.
 
 [^art_34c-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -458,7 +426,7 @@ b. durch die Gemeinderäte eine gemeinsame, nichtständige, beratende Kommission
 
 <sup>1</sup> In den Statuten kann der Zweckverband ermächtigt werden, ausführende Verordnungen zu bestimmten Sachgebieten zu erlassen.
 
-<sup>2</sup> Im Falle von Gebührenverordnungen bezeichnen die Statuten die gebührenpflichtigen Leistungen, den Kreis der gebührenpflichtigen Personen sowie den Gebührenrahmen. 11
+<sup>2</sup> Im Falle von Gebührenverordnungen bezeichnen die Statuten die gebührenpflichtigen Leistungen, den Kreis der gebührenpflichtigen Personen sowie den Gebührenrahmen.
 
 [^art_34f-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -472,9 +440,9 @@ b. durch die Gemeinderäte eine gemeinsame, nichtständige, beratende Kommission
 
 #### § 34h[^art_34h-1] Zweckverbandsangestellte <a id="art-34h"></a>
 
-<sup>1</sup> Der Zweckverband kann seine Angestellten öffentlich-rechtlich anstellen oder mit ihnen einen privatrechtlichen Arbeitsvertrag abschliessen.
+<sup>1</sup> Der Zweckverband kann seine Angestellten öffentlich-rechtlich anstellen oder mit ihnen einen privatrechtlichen Arbeitsvertrag abschliessen. 11
 
-<sup>2</sup> Die Zweckverbandsangestellten unterstehen derselben Haftung sowie derselben Schweige- und Ausstandspflicht wie die Gemeindeangestellten.[^art_34h-2]
+Die Zweckverbandsangestellten unterstehen derselben Haftung sowie derselben Schweige- und Ausstandspflicht wie die Gemeindeangestellten.[^art_34h-2]
 
 [^art_34h-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 [^art_34h-2]: Fassung vom 24. April 2008 (GS 36.737), in Kraft seit 1. September 2008.
@@ -499,7 +467,7 @@ b. durch die Gemeinderäte eine gemeinsame, nichtständige, beratende Kommission
 
 #### § 34l[^art_34l-1] Geltung für Anstalten <a id="art-34l"></a>
 
-Für die Anstalten gelten die Bestimmungen über die Zweckverbände sinngemäss. 12
+Für die Anstalten gelten die Bestimmungen über die Zweckverbände sinngemäss.
 
 [^art_34l-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -522,8 +490,13 @@ a. Verwaltungsbezirk Arlesheim *
 | 6. | Birsfelden | 14. | Schönenbuch |
 | 7. | Bottmingen | 15. | Therwil |
 | 8. | Ettingen |
-| b. | Verwaltungsbezirk Laufen * |
+
+12
+
+b. Verwaltungsbezirk Laufen *
+
 | 1. | Blauen | 8. | Liesberg |
+|---|---|---|---|
 | 2. | Brislach | 9. | Nenzlingen |
 | 3. | Burg im Leimental | 10. | Roggenburg |
 | 4. | Dittingen | 11. | Röschenz |
@@ -545,11 +518,7 @@ a. Verwaltungsbezirk Arlesheim *
 | 4. | Buus | 11. | Kilchberg |
 | 5. | Diepflingen | 12. | Läufelfingen |
 | 6. | Gelterkinden | 13. | Maisprach |
-
-13
-
 | 7. | Häfelfingen | 14. | Nusshof |
-|---|---|---|---|
 | 15. Oltingen | 23. | Tenniken |
 | 16. Ormalingen | 24. | Thürnen |
 | 17. Rickenbach | 25. | Wenslingen |
@@ -572,6 +541,8 @@ e. Verwaltungsbezirk Waldenburg*
 | 7. | Lampenberg | 15. | Waldenburg |
 | 8. | Langenbruck |
 
+13
+
 [^art_35-1]: Fassung vom 6. Juni 1983 (GS 31.470), in Kraft seit 1. Januar 1994.
 
 #### § 36[^art_36-1] <a id="art-36"></a>
@@ -592,7 +563,7 @@ e. Verwaltungsbezirk Waldenburg*
 
 <sup>3</sup> Grenzbereinigungen sind flächengleiche oder -ungleiche Gebietsabtausche bis zu insgesamt 10 Hektaren.
 
-<sup>4</sup> Der Landrat kann eine flächengleiche Grenzbereinigung bis zu insgesamt 10 Hektaren anordnen, sofern sie sich aufgrund der für die Vermessung und die Planung geltenden Vorschriften aufdrängt und sich die beteiligten Gemeinden nicht einigen können. 14
+<sup>4</sup> Der Landrat kann eine flächengleiche Grenzbereinigung bis zu insgesamt 10 Hektaren anordnen, sofern sie sich aufgrund der für die Vermessung und die Planung geltenden Vorschriften aufdrängt und sich die beteiligten Gemeinden nicht einigen können.
 
 #### § 39 Angehörige der Einwohnergemeinde <a id="art-39"></a>
 
@@ -606,7 +577,7 @@ Angehörige der Einwohnergemeinde sind sämtliche Personen, die in ihr zivilrech
 
 <sup>1.</sup> Sie dient der allgemeinen Wohlfahrt.
 
-<sup>1</sup> 2. Sie handhabt die Gemeindepolizei .
+<sup>2</sup> 2. Sie handhabt die Gemeindepolizei .
 
 <sup>3.</sup> Sie gibt sich im Rahmen der Gesetzgebung die zweckdienliche Organisation und bestellt die Behörden, die Kontroll- und die Hilfsorgane.
 
@@ -614,7 +585,7 @@ Angehörige der Einwohnergemeinde sind sämtliche Personen, die in ihr zivilrech
 
 <sup>2</sup> Die Einwohnergemeinde erfüllt ferner alle Aufgaben, die ihr durch den Bund oder den Kanton übertragen werden.
 
-<sup>3</sup> Hat sich eine Bürgergemeinde gemäss § 134 aufgelöst, so übernimmt die Einwohnergemeinde die Aufgaben der Bürgergemeinde.
+<sup>3</sup> Hat sich eine Bürgergemeinde gemäss § 134 aufgelöst, so übernimmt die Einwohnergemeinde die Aufgaben der Bürgergemeinde. 14
 
 #### § 41 Wohlfahrtspflege <a id="art-41"></a>
 
@@ -634,15 +605,15 @@ Die Wohlfahrtspflege umfasst die Erstellung und den Unterhalt der dem Gemeinwohl
 
 7\. die Abwasserbeseitigung.
 
-### Gemeindepolizei[^gemeindepolizei2-1]
+### Gemeindepolizei[^gemeindepolizei1-1]
 
-[^gemeindepolizei2-1]: Fassung vom 28. November 1996 (GS 32.793), in Kraft seit 1. Januar 1998.
+[^gemeindepolizei1-1]: Fassung vom 28. November 1996 (GS 32.793), in Kraft seit 1. Januar 1998.
 
 #### § 42 <a id="art-42"></a>
 
-<sup>1</sup> Unter Vorbehalt des Bundesrechts und des kantonalen Rechts umfasst die Gemeindepolizei[^art_42-1] namentlich die folgenden Zweige: 15
+<sup>1</sup> Unter Vorbehalt des Bundesrechts und des kantonalen Rechts umfasst die Gemeindepolizei[^art_42-1] namentlich die folgenden Zweige:
 
-1\. die Ordnungs- und Sittenpolizei;
+<sup>1.</sup> die Ordnungs- und Sittenpolizei;
 
 <sup>2.</sup> die Gesundheitspolizei;
 
@@ -674,7 +645,9 @@ Die Wohlfahrtspflege umfasst die Erstellung und den Unterhalt der dem Gemeinwohl
 
 #### § 44 <a id="art-44"></a>
 
-<sup>1</sup> Die Ordnungs- und Sittenpolizei bezweckt die Verhinderung, Beseitigung und Ahndung ordnungs- und sittenwidriger Zustände und Verhaltensweisen, sofern die Öffentlichkeit davon in Mitleidenschaft gezogen wird. Insbesondere obliegen ihr
+<sup>1</sup> Die Ordnungs- und Sittenpolizei bezweckt die Verhinderung, Beseitigung und 15
+
+Ahndung ordnungs- und sittenwidriger Zustände und Verhaltensweisen, sofern die Öffentlichkeit davon in Mitleidenschaft gezogen wird. Insbesondere obliegen ihr
 
 1\. der Schutz der Bevölkerung vor Unfug, Lärm und anderen nachteiligen Einwirkungen
 
@@ -688,7 +661,7 @@ Die Wohlfahrtspflege umfasst die Erstellung und den Unterhalt der dem Gemeinwohl
 
 <sup>3</sup> Für die Handhabung der Gesundheits- und der Feuerpolizei sind die Bestimmungen der einschlägigen Gesetze und Verordnungen massgebend.
 
-<sup>4</sup> Der Flurpolizei obliegen die Bekämpfung des Feld- und Gartenfrevels sowie die Anordnung und gegebenenfalls die Durchführung von Massnahmen zur Bekämpfung pflanzlicher und tierischer Schädlinge im Kulturland. 16
+<sup>4</sup> Der Flurpolizei obliegen die Bekämpfung des Feld- und Gartenfrevels sowie die Anordnung und gegebenenfalls die Durchführung von Massnahmen zur Bekämpfung pflanzlicher und tierischer Schädlinge im Kulturland.
 
 #### § 45 Gemeindeordnung <a id="art-45"></a>
 
@@ -708,7 +681,7 @@ Die Wohlfahrtspflege umfasst die Erstellung und den Unterhalt der dem Gemeinwohl
 
 <sup>1</sup> Die Einwohnergemeinde erlässt die für die Erfüllung ihrer Aufgaben notwendigen oder zweckdienlichen Reglemente.
 
-<sup>2</sup> Die Reglemente enthalten alle grundlegenden und wichtigen Bestimmungen.[^art_46-1]
+<sup>2</sup> Die Reglemente enthalten alle grundlegenden und wichtigen Bestimmungen.[^art_46-1] 16
 
 [^art_46-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -722,13 +695,16 @@ b. in Verordnungen bis 2'500 Fr.
 
 <sup>2</sup> Die Höhe der gestützt auf dieses Gesetz ausgesprochenen Ordnungsbussen beträgt höchstens 1'000 Fr.
 
+<sup>3</sup> Für Strafen gegen Jugendliche sind die Art. 21 - 24 JStG sinngemäss anwendbar. Die maximale Bussenhöhe beträgt 1'000 Fr.[^art_46a-2]
+
 [^art_46a-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
+[^art_46a-2]: Ergänzung vom 23. September 2010 (GS 37.270), in Kraft seit 1. Januar 2011.
 
 #### § 46b[^art_46b-1] Publikation der Gemeindeerlasse <a id="art-46b"></a>
 
 <sup>1</sup> Die Gemeinden und die Zweckverbände publizieren ihre Erlasse in geeigneter Weise.
 
-<sup>2</sup> Das Gemeindereglement bzw. die Statuten regeln die Einzelheiten. 17
+<sup>2</sup> Das Gemeindereglement bzw. die Statuten regeln die Einzelheiten.
 
 [^art_46b-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -740,7 +716,7 @@ b. in Verordnungen bis 2'500 Fr.
 
 a. Grundsätzliches
 
-##### 5
+##### 11
 
 ###### § 47 Befugnisse der Gemeindeversammlung <a id="art-47"></a>
 
@@ -760,15 +736,15 @@ bis 4. Kenntnisnahme des Finanzplanes;[^art_47-1]
 
 <sup>6.</sup> Festsetzung des Steuerfusses;
 
-<sup>7.</sup> Beschlussfassung über Sondervorlagen;*
+<sup>7.</sup> Beschlussfassung über Sondervorlagen;* 17
 
 bis 7. Genehmigung von Erschliessungsprojekten;[^art_47-2]
 
 8\. Beschlussfassung über Erwerb und Veräusserung von Grundstücken;
 
-...[^art_47-3] 9.
+<sup>9.</sup> ...[^art_47-3]
 
-<sup>10.</sup> Beschlussfassung über die Errichtung oder Aufhebung von Baurechten zugunsten oder zulasten der Gemeinde;*
+10\. Beschlussfassung über die Errichtung oder Aufhebung von Baurechten zugunsten oder zulasten der Gemeinde;*
 
 11\. Genehmigung von Nachtragskrediten
 
@@ -776,22 +752,16 @@ bis 7. Genehmigung von Erschliessungsprojekten;[^art_47-2]
 |---|---|
 | 12. |  |
 | 13.[^art_47-5] | Beschlussfassung über die Beteiligung der Gemeinde an privaten, öffentlichen oder gemischten Unternehmungen; |
-| 14.[^art_47-6] | unter Vorbehalt besonderer Bestimmungen die Genehmigung von Verträgen, die für die Gemeinde neue Ausgaben zur Folge haben; |
-| 14 bis [^art_47-7] . | Genehmigung von Verträgen mit reglementswesentlichem Inhalt; |
+| 14.[^art_47-6] bis [^art_47-7] | unter Vorbehalt besonderer Bestimmungen die Genehmigung von Verträgen, die für die Gemeinde neue Ausgaben zur Folge haben; |
+| 14 . | Genehmigung von Verträgen mit reglementswesentlichem Inhalt; |
+| 14 . ter [^art_47-8] quater[^art_47-9] | Genehmigung von Verträgen mit anderen Gemeinden über die Einsetzung gemeinsamer Amtsstellen, gemeinsamer, ständiger, beratender Kommissionen oder gemeinsamer Behörden; |
+| 14 | . Genehmigung der Statuten von Zweckverbänden und Anstalten; |
+| 15.[^art_47-10] | Genehmigung der Jahresrechnung; |
+| 16.[^art_47-11] | Oberaufsicht über alle Gemeindebehörden und Verwaltungszweige; |
+| 17. | Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung ;* |
+| 18. | Beschlussfassung über den Zusammenschluss mit einer anderen Ein- |
 
-18
-
-ter [^art_47-8] 14 . Genehmigung von Verträgen mit anderen Gemeinden über die Einsetzung gemeinsamer Amtsstellen, gemeinsamer, ständiger, beratender Kommissionen oder gemeinsamer Behörden;
-
-quater[^art_47-9] 14 . Genehmigung der Statuten von Zweckverbänden und Anstalten;
-
-15.[^art_47-10] Genehmigung der Jahresrechnung;
-
-16.[^art_47-11] Oberaufsicht über alle Gemeindebehörden und Verwaltungszweige;
-
-<sup>17.</sup> Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung ;*
-
-18\. Beschlussfassung über den Zusammenschluss mit einer anderen Einwohnergemeinde;[^art_47-12]
+wohnergemeinde;[^art_47-12]
 
 19\. Beschlussfassung über die Aufteilung oder die Erweiterung der Einwohnergemeinde;[^art_47-13]
 
@@ -799,7 +769,7 @@ quater[^art_47-9] 14 . Genehmigung der Statuten von Zweckverbänden und Anstalte
 
 Beschlussfassung über die Änderung des Gemeindenamens.[^art_47-15] 21.
 
-<sup>2</sup> Durch Gemeindereglement können der Gemeindeversammlung weitere Befugnisse eingeräumt werden, soweit sie nicht aufgrund der Gesetzgebung ausdrücklich einem anderen Gemeindeorgan zustehen.*
+<sup>2</sup> Durch Gemeindereglement können der Gemeindeversammlung weitere Befugnisse eingeräumt werden, soweit sie nicht aufgrund der Gesetzgebung ausdrücklich einem anderen Gemeindeorgan zustehen.* 18
 
 [^art_47-1]: Ergänzung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
 [^art_47-2]: Fassung vom 8. Januar 1998 (GS 33.336), in Kraft seit 1. Januar 1999.
@@ -808,7 +778,7 @@ Beschlussfassung über die Änderung des Gemeindenamens.[^art_47-15] 21.
 [^art_47-5]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 [^art_47-6]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 [^art_47-7]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
-[^art_47-8]: Ergänzung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
+[^art_47-8]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 [^art_47-9]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 [^art_47-10]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 [^art_47-11]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
@@ -835,13 +805,13 @@ bis [^art_48-1]
 
 [^art_48-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
-##### 1
+##### 2
 
 ###### § 49* Fakultatives Referendum <a id="art-49"></a>
 
-<sup>1</sup> Ein Beschluss der Gemeindeversammlung wird der Urnenabstimmung unterstellt, wenn dies zehn Prozent der Stimmberechtigten verlangen. Bei mehr als 5000 Stimmberechtigten genügen 500 Unterschriften. 19
+<sup>1</sup> Ein Beschluss der Gemeindeversammlung wird der Urnenabstimmung unterstellt, wenn dies zehn Prozent der Stimmberechtigten verlangen. Bei mehr als 5000 Stimmberechtigten genügen 500 Unterschriften.
 
-Das Begehren ist innert 30 Tagen seit der Beschlussfassung einzureichen.
+<sup>2</sup> Das Begehren ist innert 30 Tagen seit der Beschlussfassung einzureichen.
 
 <sup>3</sup> Vom Referendum sind ausgenommen:
 
@@ -855,7 +825,7 @@ d. Ablehnungsbeschlüsse;
 
 e. Verfahrensbeschlüsse (Protokollgenehmigung, Behandlungsreihenfolge, Eintreten, Rückweisung, Kenntnisnahme, Erheblicherklärung und dgl.).
 
-###### § 49a[^art_49a-1] Initiative auf Einführung der ausserordentlichen <a id="art-49a"></a>
+###### § 49a [^art_49a-1] Initiative auf Einführung der ausserordentlichen <a id="art-49a"></a>
 
 [^art_49a-1]: Ergänzung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
 
@@ -869,7 +839,9 @@ e. Verfahrensbeschlüsse (Protokollgenehmigung, Behandlungsreihenfolge, Eintrete
 
 #### § 49b [^art_49b-1] Initiative auf Gründung einer Bürgergemeinde <a id="art-49b"></a>
 
-<sup>1</sup> Fünfzig mündige Bürger und Bürgerinnen oder hundert Stimmberechtigte der Einwohnergemeinde können dem Gemeinderat das Begehren stellen, die Urnenabstimmung über die Gründung einer Bürgergemeinde durchzuführen.
+<sup>1</sup> Fünfzig mündige Bürger und Bürgerinnen oder hundert Stimmberechtigte der 19
+
+Einwohnergemeinde können dem Gemeinderat das Begehren stellen, die Urnenabstimmung über die Gründung einer Bürgergemeinde durchzuführen.
 
 <sup>2</sup> Der Gemeinderat kann die Urnenabstimmung auch von sich aus durchführen.
 
@@ -883,9 +855,9 @@ e. Verfahrensbeschlüsse (Protokollgenehmigung, Behandlungsreihenfolge, Eintrete
 
 #### § 51 Verfahren bei Urnenwahl <a id="art-51"></a>
 
-<sup>1</sup> Ist eine Behörde der Einwohnergemeinde an der Urne zu wählen, so bestimmt die Gemeindeordnung, ob das Mehrheits- oder das Verhältniswahlverfahren anzuwenden ist.[^art_51-1] 20
+<sup>1</sup> Ist eine Behörde der Einwohnergemeinde an der Urne zu wählen, so bestimmt die Gemeindeordnung, ob das Mehrheits- oder das Verhältniswahlverfahren anzuwenden ist.[^art_51-1]
 
-Muss ein Behördemitglied einer anderen Gemeindebehörde angehören, so ist es durch die abordnende Behörde zu bestimmen.
+<sup>2</sup> Muss ein Behördemitglied einer anderen Gemeindebehörde angehören, so ist es durch die abordnende Behörde zu bestimmen.
 
 <sup>3</sup> Erstreckt sich die Zuständigkeit einer Behörde auf mehrere Gemeinden (Sekundarschulpflegen), so kann die einzelne beteiligte Gemeinde nach dem Pro-porzverfahren wählen, wenn ihr mindestens drei Sitze zustehen.[^art_51-2]
 
@@ -915,7 +887,7 @@ b. Die Durchführung der Gemeindeversammlung
 
 <sup>2</sup> Nichtstimmberechtigte haben sich an die für sie bestimmten Plätze zu begeben. Sie dürfen unter Vorbehalt von § 62 Absatz 1 das Wort nicht ergreifen.
 
-<sup>3</sup> Bild- und Tonaufnahmen bedürfen der Zustimmung der Gemeindeversammlung. Die Zustimmung kann mit Bedingungen und Auflagen verbunden werden.[^art_53-1]
+<sup>3</sup> Bild- und Tonaufnahmen bedürfen der Zustimmung der Gemeindeversammlung. Die Zustimmung kann mit Bedingungen und Auflagen verbunden werden.[^art_53-1] 20
 
 [^art_53-1]: Ergänzung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
 
@@ -931,7 +903,7 @@ Ausser in den vom Gesetz vorgesehenen Fällen haben die Stimmberechtigten ihre M
 
 <sup>2</sup> Er hat die Gemeindeversammlung zudem einzuberufen, wenn dies fünf Prozent der Stimmberechtigten unter Angabe des zu behandelnden Geschäfts verlangen.
 
-<sup>3</sup> Die verlangte Gemeindeversammlung ist innerhalb eines halben Jahres durchzuführen. Sie ist so anzusetzen, dass der Zweck des Geschäfts nicht vereitelt wird. 21
+<sup>3</sup> Die verlangte Gemeindeversammlung ist innerhalb eines halben Jahres durchzuführen. Sie ist so anzusetzen, dass der Zweck des Geschäfts nicht vereitelt wird.
 
 #### § 55 * Öffentliche Bekanntmachung <a id="art-55"></a>
 
@@ -953,9 +925,9 @@ Der Gemeinderat bereitet die Geschäfte der Gemeindeversammlung vor und stellt z
 
 <sup>1</sup> Der Versammlungsleiter oder die Versammlungsleiterin eröffnet und leitet die Versammlung.*
 
-<sup>2</sup> Zu Beginn der Versammlung bestimmt er bzw. sie eine oder mehrere Personen für das Stimmenzählen.*
+<sup>2</sup> Zu Beginn der Versammlung bestimmt er bzw. sie eine oder mehrere Personen für das Stimmenzählen.* 21
 
-<sup>3</sup> Er bzw. sie sorgt für Ruhe und Ordnung. Zu diesem Zweck kann er bzw. sie Personen, die die Verhandlungen stören, wegweisen und eine Versammlung, in der die Ordnung nicht wiederhergestellt werden kann, als aufgelöst erklären. Fehlbaren kann er bzw. sie eine Ordnungsbusse auferlegen.*
+Er bzw. sie sorgt für Ruhe und Ordnung. Zu diesem Zweck kann er bzw. sie Personen, die die Verhandlungen stören, wegweisen und eine Versammlung, in der die Ordnung nicht wiederhergestellt werden kann, als aufgelöst erklären. Fehlbaren kann er bzw. sie eine Ordnungsbusse auferlegen.*
 
 #### § 59 * Protokoll <a id="art-59"></a>
 
@@ -963,7 +935,7 @@ Der Gemeinderat bereitet die Geschäfte der Gemeindeversammlung vor und stellt z
 
 <sup>2</sup> Das Protokoll ist von der versammlungsleitenden und von der protokollierenden Person zu unterzeichnen.[^art_59-1]
 
-<sup>3</sup> Es steht allen Stimmberechtigten spätestens 10 Tage vor der nächsten Gemeindeversammlung zur Einsicht offen.[^art_59-2] 22
+<sup>3</sup> Es steht allen Stimmberechtigten spätestens 10 Tage vor der nächsten Gemeindeversammlung zur Einsicht offen.[^art_59-2]
 
 [^art_59-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 [^art_59-2]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
@@ -988,9 +960,9 @@ Der Gemeinderat bereitet die Geschäfte der Gemeindeversammlung vor und stellt z
 
 #### § 62 Erläuterungen des zu behandelnden Geschäftes <a id="art-62"></a>
 
-<sup>1</sup> Die zur Beratung stehende Vorlage wird zunächst vom Gemeinderat erläutert und begründet. Das Wort kann zu diesem Zwecke und zu späteren ergänzenden Auskünften auch Sachbearbeitern bzw. Sachbearbeiterinnen ohne Stimmrecht erteilt werden.*
+<sup>1</sup> Die zur Beratung stehende Vorlage wird zunächst vom Gemeinderat erläutert und begründet. Das Wort kann zu diesem Zwecke und zu späteren ergänzenden Auskünften auch Sachbearbeitern bzw. Sachbearbeiterinnen ohne Stimmrecht erteilt werden.* 22
 
-<sup>2</sup> Ist die Vorlage auch von einer Kommission beraten worden, so kann anschliessend deren Präsident bzw. Präsidentin oder ein anderes Mitglied den Kommissionsantrag vertreten. Liegt ein Minderheitsantrag vor, so soll dieser unmittelbar nach dem Mehrheitsantrag begründet werden.*
+Ist die Vorlage auch von einer Kommission beraten worden, so kann anschliessend deren Präsident bzw. Präsidentin oder ein anderes Mitglied den Kommissionsantrag vertreten. Liegt ein Minderheitsantrag vor, so soll dieser unmittelbar nach dem Mehrheitsantrag begründet werden.*
 
 #### § 63 Eintretensdebatte <a id="art-63"></a>
 
@@ -1000,9 +972,7 @@ Der Gemeinderat bereitet die Geschäfte der Gemeindeversammlung vor und stellt z
 
 #### § 64 Beratung der Vorlage <a id="art-64"></a>
 
-<sup>1</sup> Beschliesst die Versammlung Eintreten auf die Vorlage oder ist das Eintreten unbestritten, so eröffnet der Versammlungsleiter oder die Versammlungsleiterin die freie Beratung. Diese ist unter Vorbehalt von Absatz 2 fortzusetzen, bis niemand mehr das Wort verlangt. Liegt kein weiteres Wortbegehren vor, so erklärt 23
-
-der Versammlungsleiter oder die Versammlungsleiterin die Diskussion für geschlossen.*
+<sup>1</sup> Beschliesst die Versammlung Eintreten auf die Vorlage oder ist das Eintreten unbestritten, so eröffnet der Versammlungsleiter oder die Versammlungsleiterin die freie Beratung. Diese ist unter Vorbehalt von Absatz 2 fortzusetzen, bis niemand mehr das Wort verlangt. Liegt kein weiteres Wortbegehren vor, so erklärt der Versammlungsleiter oder die Versammlungsleiterin die Diskussion für geschlossen.*
 
 <sup>2</sup> Über einen Antrag auf Schluss der Diskussion ist ohne weitere Beratung abzustimmen, nachdem der Versammlungsleiter oder die Versammlungsleiterin noch einmal Gelegenheit gegeben hat, sich zum Wort zu melden. Wer das Wort vor der Abstimmung verlangt hat, darf in jedem Fall noch reden. Wird dabei ein Änderungsantrag gestellt, darf jeder oder jede Stimmberechtigte das Wort wieder verlangen.*
 
@@ -1016,7 +986,7 @@ der Versammlungsleiter oder die Versammlungsleiterin die Diskussion für geschlo
 
 <sup>3</sup> Wird während der Beratung ein Ordnungsantrag gestellt, z.B. ein Antrag auf Verschiebung, Rückweisung oder Überweisung an eine Kommission, so wird die Beratung bis zur Erledigung des Ordnungsantrages unterbrochen.
 
-<sup>4</sup> Der Gemeinderat kann die weitere Behandlung einer Vorlage während der Beratung oder die Abstimmung verschieben, wenn die Auswirkung von Änderungsanträgen noch näher abgeklärt werden muss. Das Geschäft ist in diesem Fall an einer der nächsten Gemeindeversammlungen nochmals vorzulegen.
+<sup>4</sup> Der Gemeinderat kann die weitere Behandlung einer Vorlage während der Beratung oder die Abstimmung verschieben, wenn die Auswirkung von Änderungsanträgen noch näher abgeklärt werden muss. Das Geschäft ist in diesem Fall an einer der nächsten Gemeindeversammlungen nochmals vorzulegen. 23
 
 [^art_65-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 [^art_65-2]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
@@ -1035,9 +1005,7 @@ der Versammlungsleiter oder die Versammlungsleiterin die Diskussion für geschlo
 
 <sup>1</sup> Stehen sich mehrere Änderungsanträge gegenüber, so bestimmt der Versammlungsleiter oder die Versammlungsleiterin die Abstimmungsfolge. Wird die Anordnung bestritten, so entscheidet die Gemeindeversammlung.*
 
-<sup>2</sup> Die Änderungsanträge sind vor dem bereinigten Hauptantrag ins Mehr zu set- 24
-
-zen. Als Hauptantrag gilt der Antrag des Gemeinderates oder, sofern der Anstoss von den Stimmberechtigten kommt, derjenige der Antragsteller und Antragstellerinnen.*
+<sup>2</sup> Die Änderungsanträge sind vor dem bereinigten Hauptantrag ins Mehr zu setzen. Als Hauptantrag gilt der Antrag des Gemeinderates oder, sofern der Anstoss von den Stimmberechtigten kommt, derjenige der Antragsteller und Antragstellerinnen.*
 
 #### § 67a[^art_67a-1] Wahlen <a id="art-67a"></a>
 
@@ -1053,7 +1021,7 @@ zen. Als Hauptantrag gilt der Antrag des Gemeinderates oder, sofern der Anstoss 
 
 <sup>1</sup> Wahlen sind nach dem Mehrheitswahlverfahren durchzuführen. Für die Ermittlung des Ergebnisses, die Nachwahl und die Ersatzwahl gelten die §§ 28, 29
 
-<sup>3</sup> bzw. 31 des Gesetzes über die politischen Rechte . Eine Nachwahl findet sofort statt.
+<sup>4</sup> bzw. 31 des Gesetzes über die politischen Rechte . Eine Nachwahl findet sofort statt.
 
 <sup>2</sup> Bei Stimmengleichheit wird die Wahl durch das Los entschieden. Dieses wird durch den Versammlungsleiter oder die Versammlungsleiterin gezogen.
 
@@ -1061,7 +1029,9 @@ zen. Als Hauptantrag gilt der Antrag des Gemeinderates oder, sofern der Anstoss 
 
 #### § 68 Selbständige Anträge von Stimmberechtigten* <a id="art-68"></a>
 
-<sup>1</sup> Nach der Behandlung der angekündigten Geschäfte kann der oder die Stimmberechtigte zu Gegenständen, die nicht im Geschäftsverzeichnis stehen, Anträge stellen, sofern diese in die Befugnis der Gemeindeversammlung fallen.*
+<sup>1</sup> Nach der Behandlung der angekündigten Geschäfte kann der oder die Stimm- 24
+
+berechtigte zu Gegenständen, die nicht im Geschäftsverzeichnis stehen, Anträge stellen, sofern diese in die Befugnis der Gemeindeversammlung fallen.*
 
 <sup>2</sup> Solche Anträge können auch vor der Versammlung schriftlich dem Gemeinderat eingereicht werden. Ist dies geschehen, so setzt der Versammlungsleiter oder die Versammlungsleiterin die Versammlung hievon in Kenntnis.*
 
@@ -1071,7 +1041,7 @@ zen. Als Hauptantrag gilt der Antrag des Gemeinderates oder, sofern der Anstoss 
 
 <sup>5</sup> Er unterbreitet die Vorlage über die Anträge oder über die erheblich erklärten Anträge innerhalb eines halben Jahres der Gemeindeversammlung zur Beschlussfassung. Die Vorlage ist so rechtzeitig zu unterbreiten, dass ihr Zweck nicht vereitelt wird.*
 
-<sup>6</sup> Er kann zu jedem Antrag einen Gegenvorschlag unterbreiten.* 25
+<sup>6</sup> Er kann zu jedem Antrag einen Gegenvorschlag unterbreiten.*
 
 [^art_68-1]: Aufgehoben am 12. Juni 1995 (GS 32.266), mit Wirkung ab 1. Januar 1996.
 
@@ -1093,7 +1063,7 @@ bis [^art_69-1]
 
 <sup>2</sup> Die Mitglieder des Gemeinderates sind nicht in das Amt und seine Stellvertretung wählbar.
 
-<sup>3</sup> Der Gemeindeversammlungspräsident oder die Gemeindeversammlungspräsidentin leitet die Gemeindeversammlung.
+<sup>3</sup> Der Gemeindeversammlungspräsident oder die Gemeindeversammlungspräsidentin leitet die Gemeindeversammlung. 25
 
 [^art_69a-1]: Ergänzung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
 
@@ -1111,9 +1081,7 @@ a. Die Gesamtbehörde
 
 <sup>2.</sup> Benützungs- und Gebührenverordnungen für Gebäude, Anlagen und Einrichtungen der Einwohnergemeinde.
 
-<sup>3</sup> Unter Vorbehalt von § 81 Absatz 4 beurteilt der Gemeinderat Verstösse gegen 26
-
-die Reglemente und Verordnungen der Gemeinde und verhängt die dort angedrohten Sanktionen. Er kann Urteilsgebühren bis 200 Fr. auferlegen sowie auf Kosten der verurteilten Person die Herstellung des rechtmässigen Zustandes oder die Ersatzvornahme anordnen.[^art_70-2]
+<sup>3</sup> Unter Vorbehalt von § 81 Absatz 4 beurteilt der Gemeinderat Verstösse gegen die Reglemente und Verordnungen der Gemeinde und verhängt die dort angedrohten Sanktionen. Er kann Urteilsgebühren bis 200 Fr. auferlegen sowie auf Kosten der verurteilten Person die Herstellung des rechtmässigen Zustandes oder die Ersatzvornahme anordnen.[^art_70-2]
 
 <sup>4</sup> Der Gemeinderat vertritt die Einwohnergemeinde.
 
@@ -1134,17 +1102,17 @@ die Reglemente und Verordnungen der Gemeinde und verhängt die dort angedrohten 
 
 1\. der Vollzug der Gemeindereglemente und der Gemeindeversammlungsbeschlüsse
 
-die Handhabung der Gemeindepolizei[^art_72-1] 2.
+2\. die Handhabung der Gemeindepolizei[^art_72-1]
 
-<sup>3.</sup> die Aufsicht über das gesamte Gemeindepersonal.
+3\. die Aufsicht über das gesamte Gemeindepersonal.
 
-<sup>2</sup> Im übertragenen Wirkungskreis vollzieht der Gemeinderat die eidgenössischen und die kantonalen Erlasse, soweit deren Vollzug den Einwohnergemeinden übertragen ist.
+<sup>2</sup> Im übertragenen Wirkungskreis vollzieht der Gemeinderat die eidgenössischen und die kantonalen Erlasse, soweit deren Vollzug den Einwohnergemeinden übertragen ist. 26
 
 [^art_72-1]: Fassung vom 28. November 1996 (GS 32.793), in Kraft seit 1. Januar 1998.
 
-### Handhabung der Gemeindepolizei[^handhabung_der_gemeindepolizei4-1]
+### Handhabung der Gemeindepolizei[^handhabung_der_gemeindepolizei1-1]
 
-[^handhabung_der_gemeindepolizei4-1]: Fassung vom 28. November 1996 (GS 32.793), in Kraft seit 1. Januar 1998.
+[^handhabung_der_gemeindepolizei1-1]: Fassung vom 28. November 1996 (GS 32.793), in Kraft seit 1. Januar 1998.
 
 #### § 73 <a id="art-73"></a>
 
@@ -1160,7 +1128,7 @@ die Handhabung der Gemeindepolizei[^art_72-1] 2.
 
 #### § 75 * Mitgliederzahl <a id="art-75"></a>
 
-Die Gemeindeordnung bestimmt die Zahl der Gemeinderatsmitglieder. 27
+Die Gemeindeordnung bestimmt die Zahl der Gemeinderatsmitglieder.
 
 #### § 76 * Geschäftsgang <a id="art-76"></a>
 
@@ -1182,7 +1150,7 @@ Die Gemeindeordnung bestimmt die Zahl der Gemeinderatsmitglieder. 27
 
 <sup>2</sup> Der Erlass von Verfügungen kann nicht an Dritte übertragen werden. Vorbehalten bleibt Absatz 3.
 
-<sup>3</sup> Der Erlass von Verfügungen über Gebühren kann an Dritte übertragen werden, sofern durch Reglement die Übertragung sowie die Beschwerdemöglichkeit an den Gemeinderat vorgesehen sind.
+<sup>3</sup> Der Erlass von Verfügungen über Gebühren kann an Dritte übertragen werden, sofern durch Reglement die Übertragung sowie die Beschwerdemöglichkeit an den Gemeinderat vorgesehen sind. 27
 
 [^art_77a-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -1202,24 +1170,30 @@ Aufsichtsinstanz über den Gemeinderat ist der Regierungsrat.
 
 <sup>3</sup> Die Busse wird in der Regel vom oder von der Vorsitzenden an der Sitzung mündlich eröffnet. Abwesenden wird die schriftliche Bussenverfügung entweder durch einen oder eine Gemeindeangestellte oder durch eingeschriebenen Brief zugestellt. In jedem Falle ist eine Rechtsmittelbelehrung erforderlich.*
 
-<sup>4</sup> Durch Reglement kann vorgesehen werden, dass anstelle des Gemeinderates ein Ausschuss von mindestens zwei Behördemitgliedern zusammen mit einem 28
-
-Protokollführer oder einer Protokollführerin die Einvernahme des oder der Verzeigten durchführt und die Beurteilung gemäss § 70 Absatz 3 vornimmt. Für den Ausschuss gelten die gleichen Verfahrensbestimmungen wie für den Gemeinderat.[^art_81-1]
+<sup>4</sup> Durch Reglement kann vorgesehen werden, dass anstelle des Gemeinderates ein Ausschuss von mindestens zwei Behördemitgliedern zusammen mit einem Protokollführer oder einer Protokollführerin die Einvernahme des oder der Verzeigten durchführt und die Beurteilung gemäss § 70 Absatz 3 vornimmt. Für den Ausschuss gelten die gleichen Verfahrensbestimmungen wie für den Gemeinderat.[^art_81-1]
 
 <sup>5</sup> Durch Reglement[^art_81-2] kann auch ein Bussenanerkennungsverfahren vorgesehen werden.
 
+<sup>6</sup> Bei Strafverfahren gegen Jugendliche sind die Grundsätze von Art. 4 JStPO zu beachten.[^art_81-3]
+
 [^art_81-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 [^art_81-2]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
+[^art_81-3]: Ergänzung vom 23. September 2010 (GS 37.270), in Kraft seit 1. Januar 2011.
 
 #### § 82[^art_82-1] Rechtsmittel <a id="art-82"></a>
 
-Gegen Bussenverfügungen des Gemeinderates oder des hiefür bestimmten Ausschusses kann der oder die Betroffene innert 10 Tagen beim Strafgerichtspräsidium die Appellation erklären. Dieses entscheidet endgültig.
+<sup>1</sup> Gegen Bussenverfügungen des Gemeinderates oder des hiefür bestimmten Ausschusses kann der oder die Betroffene innert 10 Tagen beim Strafgerichtspräsidium die Appellation erklären. Dieses entscheidet endgültig.
+
+<sup>2</sup> Berufungsinstanz bei Strafverfügungen gegen Jugendliche ist das Jugendgerichtspräsidium.[^art_82-2]
 
 [^art_82-1]: Fassung vom 3. Juni 1999 (GS 33.897), in Kraft seit 1. Januar 2000.
+[^art_82-2]: Ergänzung vom 23. September 2010 (GS 37.270), in Kraft seit 1. Januar 2011.
 
 #### § 83[^art_83-1] Wirkung rechtskräftiger Urteile <a id="art-83"></a>
 
-<sup>1</sup> Zuständiges Gericht für die Umwandlung von Bussen in Ersatzfreiheitsstrafen gemäss Artikel 36 Absatz 2 StGB[^art_83-2] ist das Strafgerichtspräsidium.
+<sup>1</sup> Zuständiges Gericht für die Umwandlung von Bussen in Ersatzfreiheitsstrafen gemäss Artikel 36 Absatz 2 StGB[^art_83-2] ist das Strafgerichtspräsidium. 28
+
+<sup>1bis</sup> Zuständig für die Umwandlung von Bussen in Ersatzfreiheitsstrafen bei Jugendlichen ist das Jugendgerichtspräsidium.[^art_83-3]
 
 <sup>2</sup> Ordnungsbussen werden nicht in Haft oder gemeinnützige Arbeit umgewandelt.
 
@@ -1227,6 +1201,7 @@ b. Der Gemeindepräsident bzw. die Gemeindepräsidentin*
 
 [^art_83-1]: Fassung vom 21. April 2005 (GS 35.1085), in Kraft seit 1. Januar 2007.
 [^art_83-2]: SR 311.0
+[^art_83-3]: Ergänzung vom 23. September 2010 (GS 37.270), in Kraft seit 1. Januar 2011.
 
 #### § 84 Wahl <a id="art-84"></a>
 
@@ -1244,9 +1219,9 @@ b. Der Gemeindepräsident bzw. die Gemeindepräsidentin*
 
 #### § 86 Aufgaben des Gemeindepräsidenten oder der Gemeindepräsidentin* <a id="art-86"></a>
 
-<sup>1</sup> * Als Vorsteher oder Vorsteherin der Gemeinde hat der Gemeindepräsident bzw. die Gemeindepräsidentin vor allem die folgenden Aufgaben: 29
+<sup>1</sup> * Als Vorsteher oder Vorsteherin der Gemeinde hat der Gemeindepräsident bzw. die Gemeindepräsidentin vor allem die folgenden Aufgaben:
 
-1\. Leiten der Gemeindeversammlungen, sofern nicht das Amt eines separaten Gemeindeversammlungspräsidiums eingeführt ist, sowie Leiten der Gemeinderatssitzungen;
+<sup>1.</sup> Leiten der Gemeindeversammlungen, sofern nicht das Amt eines separaten Gemeindeversammlungspräsidiums eingeführt ist, sowie Leiten der Gemeinderatssitzungen;
 
 <sup>2.</sup> Sicherstellen, dass die Zuschriften an die Gemeinde unverzüglich an das zuständige Gemeindeorgan weitergeleitet werden;
 
@@ -1254,9 +1229,9 @@ b. Der Gemeindepräsident bzw. die Gemeindepräsidentin*
 
 <sup>4.</sup> Wahrnehmen der obersten Vorgesetztenfunktion gegenüber den Gemeindeangestellten und überwachen ihrer Amtsführung, soweit die Gemeindeangestellten nicht einem einzelnen Gemeinderatsmitglied oder einer Spezialbehörde unterstellt sind.
 
-<sup>2</sup> Der Gemeindepräsident oder die Gemeindepräsidentin handelt für den Gemeinderat, wenn unverzüglich Massnahmen zu treffen sind. Wird dadurch der Geschäftskreis eines anderen Gemeinderatsmitgliedes betroffen, so hat er bzw. sie nach Möglichkeit die Massnahmen mit diesem zu besprechen. Er bzw. sie hat dem Gemeinderat in der folgenden Sitzung von den getroffenen Verfügungen Kenntnis zu geben. Der Gemeinderat kann die Präsidialverfügungen aufheben, sofern dies für die davon Betroffenen keine erheblichen Nachteile zur Folge hat.*
+<sup>2</sup> Der Gemeindepräsident oder die Gemeindepräsidentin handelt für den Gemeinderat, wenn unverzüglich Massnahmen zu treffen sind. Wird dadurch der Geschäftskreis eines anderen Gemeinderatsmitgliedes betroffen, so hat er bzw. sie nach Möglichkeit die Massnahmen mit diesem zu besprechen. Er bzw. sie hat dem Gemeinderat in der folgenden Sitzung von den getroffenen Verfügungen Kenntnis zu geben. Der Gemeinderat kann die Präsidialverfügungen aufheben, sofern dies für die davon Betroffenen keine erheblichen Nachteile zur Folge hat.* 29
 
-<sup>3</sup> …[^art_86-1]
+…[^art_86-1]
 
 [^art_86-1]: Aufgehoben am 27. Oktober 1977 (GS 26.717) mit Wirkung ab 1. Januar 1979.
 
@@ -1274,9 +1249,9 @@ Der Gemeinderat wählt aus seiner Mitte für jede Amtsperiode einen Vizepräside
 
 <sup>3</sup> Die Gemeindekommission kann entweder für sich allein oder in Verbindung mit dem Gemeinderat oder anderen Gemeindebehörden als Wahlbehörde für die nicht durch das Volk zu wählenden Behörden sowie für die Gemeindeangestellten eingesetzt werden.*
 
-<sup>4</sup> Die Gemeindeordnung kann der Gemeindekommission eine weitergehende Finanzkompetenz als dem Gemeinderat übertragen. Von dieser darf jedoch die Kommission nur bei Geschäften Gebrauch machen, die ihr vom Gemeinderat vorgelegt werden. 30
+<sup>4</sup> Die Gemeindeordnung kann der Gemeindekommission eine weitergehende Finanzkompetenz als dem Gemeinderat übertragen. Von dieser darf jedoch die Kommission nur bei Geschäften Gebrauch machen, die ihr vom Gemeinderat vorgelegt werden.
 
-…[^art_88-1]
+<sup>5</sup> …[^art_88-1]
 
 [^art_88-1]: Aufgehoben am 12. Juni 1995 (GS 32.266), mit Wirkung ab 1. Januar 1996.
 
@@ -1294,7 +1269,7 @@ Aufsichtsinstanz über die Gemeindekommission ist die Gemeindeversammlung.
 
 ##### § 91[^art_91-1] Schulräte <a id="art-91"></a>
 
-<sup>1</sup> Die Gemeinde legt in der Gemeindeordnung fest:
+<sup>1</sup> Die Gemeinde legt in der Gemeindeordnung fest: 30
 
 a. die Anzahl ihrer Schulräte für Kindergarten, Primarschule und Musikschule;
 
@@ -1310,7 +1285,7 @@ c. das Wahlorgan für die Mitglieder des Schulrates für die Sekundarschule.
 
 Hinsichtlich der Zusammensetzung und der Aufgaben der Sozialhilfebehörde
 
-<sup>4</sup> gelten die Bestimmungen des Sozialhilfegesetzes .
+<sup>2</sup> gelten die Bestimmungen des Sozialhilfegesetzes .
 
 [^art_92-1]: Fassung vom 21. Juni 2001 (GS 34.155), in Kraft seit 1. Januar 2002.
 
@@ -1326,9 +1301,9 @@ Hinsichtlich der Zusammensetzung und der Aufgaben der Sozialhilfebehörde
 
 ##### § 95 Baubewilligungsbehörde <a id="art-95"></a>
 
-<sup>1</sup> Der Gemeinderat ist die Bewilligungsbehörde, wenn der Einwohnergemeinde das Baubewilligungswesen übertragen ist.* 31
+<sup>1</sup> Der Gemeinderat ist die Bewilligungsbehörde, wenn der Einwohnergemeinde das Baubewilligungswesen übertragen ist.*
 
-Durch die Gemeindeordnung können die Einwohnergemeinden eine besondere Baubewilligungsbehörde einsetzen. Die Gemeindeordnung bestimmt die Zahl der Mitglieder. Ein Mitglied muss dem Gemeinderat angehören.*
+<sup>2</sup> Durch die Gemeindeordnung können die Einwohnergemeinden eine besondere Baubewilligungsbehörde einsetzen. Die Gemeindeordnung bestimmt die Zahl der Mitglieder. Ein Mitglied muss dem Gemeinderat angehören.*
 
 <sup>3</sup> Aufsichtsinstanz über die Bewilligungsbehörde ist der Regierungsrat.
 
@@ -1342,9 +1317,9 @@ Durch die Gemeindeordnung können die Einwohnergemeinden eine besondere Baubewil
 
 <sup>2</sup> Bei Geschäften, die von der Gemeindeversammlung behandelt werden müssen, stellen Kommissionen mit behördlichen Befugnissen zunächst dem Gemeinderat Antrag, welcher darüber zuhanden der Gemeindeversammlung beschliesst.
 
-<sup>3</sup> Aufsichtsinstanz über diese Behörden ist der Gemeinderat.
+<sup>3</sup> Aufsichtsinstanz über diese Behörden ist der Gemeinderat. 31
 
-<sup>4</sup> Gegen Entscheide und Verfügungen von Kommissionen mit behördlichen Befugnissen kann innert 10 Tagen beim Gemeinderat Beschwerde erhoben werden; besondere Rechtsmittelverfahren bleiben vorbehalten.[^art_97-1]
+Gegen Entscheide und Verfügungen von Kommissionen mit behördlichen Befugnissen kann innert 10 Tagen beim Gemeinderat Beschwerde erhoben werden; besondere Rechtsmittelverfahren bleiben vorbehalten.[^art_97-1]
 
 [^art_97-1]: Ergänzung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
 
@@ -1369,7 +1344,7 @@ a. Die Rechnungsprüfungskommission
 
 <sup>1</sup> [^art_99-1] Die Rechnungsprüfungskommission
 
-a. prüft das Rechnungswesen der Einwohnergemeinde; 32
+a. prüft das Rechnungswesen der Einwohnergemeinde;
 
 b. prüft das Rechnungswesen der interkommunalen Amtsstellen, Kommissionen und Behörden, an denen die Gemeinde beteiligt ist;
 
@@ -1388,7 +1363,9 @@ c. kann das Rechnungswesen der basellandschaftlichen und der ausserkantonalen Zw
 
 <sup>1</sup> Die Rechnungsprüfungskommission kann ein im Revisionswesen tätiges Unternehmen mit einzelnen Prüfungsarbeiten beauftragen.*
 
-<sup>2</sup> Die Rechnungsprüfungskommission kann in die das Rechnungswesen betreffenden Akten sämtlicher Organe und Verwaltungszweige Einsicht nehmen, soweit sie diese zur Erfüllung des gesetzlichen Auftrags benötigt. Sie kann auch jederzeit und unangemeldet Zwischenprüfungen vornehmen. Dieselben Befugnisse stehen dem gemäss Absatz 1 beauftragten Revisionsunternehmen zu. Soweit es zur Wahrung schutzwürdiger privater Interessen, zum Schutz der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren unerlässlich ist, können die Organe und Verwaltungsstellen anstelle der Herausgabe von Amtsakten einen besonderen Bericht erstatten.[^art_100-1]
+<sup>2</sup> Die Rechnungsprüfungskommission kann in die das Rechnungswesen betreffenden Akten sämtlicher Organe und Verwaltungszweige Einsicht nehmen, soweit sie diese zur Erfüllung des gesetzlichen Auftrags benötigt. Sie kann auch 32
+
+jederzeit und unangemeldet Zwischenprüfungen vornehmen. Dieselben Befugnisse stehen dem gemäss Absatz 1 beauftragten Revisionsunternehmen zu. Soweit es zur Wahrung schutzwürdiger privater Interessen, zum Schutz der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren unerlässlich ist, können die Organe und Verwaltungsstellen anstelle der Herausgabe von Amtsakten einen besonderen Bericht erstatten.[^art_100-1]
 
 <sup>3</sup> Die Mitglieder der Organe und der Verwaltungszweige sind verpflichtet, der Rechnungsprüfungskommission bzw. dem beauftragten Revisionsunternehmen jede sich auf das Rechnungswesen beziehende Auskunft zu erteilen.[^art_100-2]
 
@@ -1405,9 +1382,9 @@ b. Die Geschäftsprüfungskommission
 
 <sup>2</sup> Die Gemeindeordnung kann vorsehen, dass ein Ausschuss der Gemeindekommission oder die Rechnungsprüfungskommission die Aufgaben der Geschäftsprüfungskommission übernimmt.*
 
-<sup>3</sup> Die Mitglieder des Gemeinderates sind nicht in die Geschäftsprüfungskommission wählbar. 33
+<sup>3</sup> Die Mitglieder des Gemeinderates sind nicht in die Geschäftsprüfungskommission wählbar.
 
-Aufsichtsinstanz über die Geschäftsprüfungskommission ist der Regierungsrat.[^art_101-1]
+<sup>4</sup> Aufsichtsinstanz über die Geschäftsprüfungskommission ist der Regierungsrat.[^art_101-1]
 
 [^art_101-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -1423,7 +1400,7 @@ b. prüft die Tätigkeit der interkommunalen Amtsstellen, Kommissionen und Behö
 
 c. kann die Tätigkeit der basellandschaftlichen und ausserkantonalen Zweckverbände und Anstalten prüfen, an denen die Gemeinde beteiligt ist, sowie die Tätigkeit derer Angestellten.
 
-<sup>3</sup> Sie prüft, ob die Rechtsnormen generell richtig angewendet und die Gemeindeversammlungsbeschlüsse ordnungsgemäss vollzogen worden sind. Sie prüft nicht die individuelle Richtigkeit.
+<sup>3</sup> Sie prüft, ob die Rechtsnormen generell richtig angewendet und die Gemeindeversammlungsbeschlüsse ordnungsgemäss vollzogen worden sind. Sie prüft nicht die individuelle Richtigkeit. 33
 
 [^art_102-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -1439,7 +1416,7 @@ c. kann die Tätigkeit der basellandschaftlichen und ausserkantonalen Zweckverb�
 
 <sup>1</sup> Die Geschäftsprüfungskommission kann in die Akten sämtlicher Organe und Verwaltungszweige Einsicht nehmen, soweit sie diese zur Erfüllung des gesetzlichen Auftrags benötigt. Soweit es zur Wahrung schutzwürdiger privater Inter-essen, zum Schutz der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren unerlässlich ist, können die Organe und Verwaltungsstellen anstelle der Herausgabe von Amtsakten einen besonderen Bericht erstatten.
 
-<sup>2</sup> Die Mitglieder der Organe und der Verwaltungsstellen sind verpflichtet, der Geschäftsprüfungskommission Auskunft zu erteilen. 34
+<sup>2</sup> Die Mitglieder der Organe und der Verwaltungsstellen sind verpflichtet, der Geschäftsprüfungskommission Auskunft zu erteilen.
 
 [^art_103-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -1461,9 +1438,9 @@ a. Die kollegial zusammengesetzten Hilfsorgane
 
 ##### § 105 Besondere Baukommissionen <a id="art-105"></a>
 
-<sup>1</sup> Die Gemeindeversammlung oder der Gemeinderat kann für die Ausführung bestimmter Gemeindebauten Baukommissionen bestellen und diesen die Befugnis einräumen, über die bei der Projektgenehmigung noch nicht festgelegten Einzelheiten der Bauausführung zu entscheiden und die Unternehmer zu bestimmen, denen die Bauaufträge zu vergeben sind.
+<sup>1</sup> Die Gemeindeversammlung oder der Gemeinderat kann für die Ausführung bestimmter Gemeindebauten Baukommissionen bestellen und diesen die Befugnis einräumen, über die bei der Projektgenehmigung noch nicht festgelegten Einzelheiten der Bauausführung zu entscheiden und die Unternehmer zu bestimmen, denen die Bauaufträge zu vergeben sind. 34
 
-<sup>2</sup> Mit Bezug auf die Aufsichtsinstanz gilt § 104 Absatz 3.
+Mit Bezug auf die Aufsichtsinstanz gilt § 104 Absatz 3.
 
 ##### § 106 Wahlbüros <a id="art-106"></a>
 
@@ -1476,7 +1453,7 @@ a. Die kollegial zusammengesetzten Hilfsorgane
 b. die Amtsstellen und das Personal der Einwohnergemeinde
 
 [^art_106-1]: Fassung vom 7. September 1981 (GS 27.841), in Kraft seit 1. Juli 1982.
-[^art_106-2]: Aufgehoben am 7. September 1981 (GS 27.840) mit Wirkung ab 1. Juli 1982.
+[^art_106-2]: Fassung vom 23. März 2006 (GS 35.937), in Kraft seit 1. August 2006.
 [^art_106-3]: Aufgehoben am 7. September 1981 (GS 27.840) mit Wirkung ab 1. Juli 1982.
 [^art_106-4]: Fassung vom 23. März 2006 (GS 35.937), in Kraft seit 1. August 2006.
 
@@ -1484,9 +1461,7 @@ b. die Amtsstellen und das Personal der Einwohnergemeinde
 
 <sup>1</sup> Die Einwohnergemeinden geben sich ein Verwaltungs- und Organisationsreglement.*
 
-<sup>2</sup> Jede Einwohnergemeinde wählt einen Gemeindeschreiber oder eine Gemeindeschreiberin und einen Gemeindekassier oder eine Gemeindekassierin. Die 35
-
-beiden Funktionen können in derjenigen des Gemeindeverwalters oder der Gemeindeverwalterin zusammengefasst werden.*
+<sup>2</sup> Jede Einwohnergemeinde wählt einen Gemeindeschreiber oder eine Gemeindeschreiberin und einen Gemeindekassier oder eine Gemeindekassierin. Die beiden Funktionen können in derjenigen des Gemeindeverwalters oder der Gemeindeverwalterin zusammengefasst werden.*
 
 <sup>3</sup> …[^art_107-1]
 
@@ -1498,15 +1473,15 @@ beiden Funktionen können in derjenigen des Gemeindeverwalters oder der Gemeinde
 
 <sup>2</sup> Der Regierungsrat kann mit Bezug auf die Besorgung des Kanzleiwesens nä-
 
-<sup>2</sup> here Vorschriften erlassen .
+<sup>5</sup> here Vorschriften erlassen .
 
 <sup>3</sup> Durch Vereinbarung mit der Bürgergemeinde kann der Gemeindeschreiber bzw. die Gemeindeschreiberin mit der Schriftführung für die Bürgergemeinde beauftragt werden.*
 
 ##### § 109 Aufgaben des Gemeindekassiers bzw. der Gemeindekassierin* <a id="art-109"></a>
 
-<sup>1</sup> Der Gemeindekassier bzw. die Gemeindekassierin besorgt im Rahmen der gesetzlichen und reglementarischen Vorschriften das Kassenwesen der Einwohnergemeinde. Er bzw. sie ist für den rechtzeitigen Eingang der der Einwohnergemeinde zustehenden Steuern und anderen Forderungen besorgt. Er bzw. sie ist überdies für die ordnungsgemässe Verwahrung der ihm bzw. ihr anvertrauten Barschaften und Wertpapiere verantwortlich.*
+<sup>1</sup> Der Gemeindekassier bzw. die Gemeindekassierin besorgt im Rahmen der gesetzlichen und reglementarischen Vorschriften das Kassenwesen der Einwohnergemeinde. Er bzw. sie ist für den rechtzeitigen Eingang der der Einwohnergemeinde zustehenden Steuern und anderen Forderungen besorgt. Er bzw. sie ist überdies für die ordnungsgemässe Verwahrung der ihm bzw. ihr anvertrauten Barschaften und Wertpapiere verantwortlich.* 35
 
-<sup>2</sup> Der Gemeindekassier bzw. die Gemeindekassierin ist Rechnungsführer bzw. Rechnungsführerin der Einwohnergemeinde.*
+Der Gemeindekassier bzw. die Gemeindekassierin ist Rechnungsführer bzw. Rechnungsführerin der Einwohnergemeinde.*
 
 <sup>3</sup> Durch Vereinbarung mit der Bürgergemeinde und mit den Kirchgemeinden kann der Gemeindekassier bzw. die Gemeindekassiererin mit der Kassen- und Rechnungsführung dieser Körperschaften und ihrer Anstalten betraut werden.*
 
@@ -1522,7 +1497,7 @@ beiden Funktionen können in derjenigen des Gemeindeverwalters oder der Gemeinde
 
 #### § 112 * Einführung <a id="art-112"></a>
 
-Durch die Gemeindeordnung können die Einwohnergemeinden die ausserordentliche Gemeindeorganisation einführen. 36
+Durch die Gemeindeordnung können die Einwohnergemeinden die ausserordentliche Gemeindeorganisation einführen.
 
 #### § 113 * Einwohnerrat <a id="art-113"></a>
 
@@ -1550,9 +1525,9 @@ Der Einwohnerrat gibt sich ein Geschäftsreglement.*
 
 #### § 118 Abstimmungen und Wahlen <a id="art-118"></a>
 
-<sup>1</sup> Im Einzelfall kann namentliche Abstimmung beschlossen werden.
+<sup>1</sup> Im Einzelfall kann namentliche Abstimmung beschlossen werden. 36
 
-<sup>2</sup> Wahlen sind in der Regel geheim. Das Geschäftsreglement kann offene Wahlen vorsehen.[^art_118-1]
+Wahlen sind in der Regel geheim. Das Geschäftsreglement kann offene Wahlen vorsehen.[^art_118-1]
 
 [^art_118-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -1566,13 +1541,13 @@ Die Beschlüsse des Einwohnerrates sind gemäss Gemeindereglement öffentlich be
 
 <sup>2</sup> Die Gemeindeordnung kann weitere Beschlüsse des Einwohnerrates dem obligatorischen Referendum unterstellen.
 
-#### 3
+#### 4
 
 ##### § 121 * Fakultatives Referendum <a id="art-121"></a>
 
 <sup>1</sup> Ein Beschluss des Einwohnerrates wird der Urnenabstimmung unterstellt, wenn dies verlangt wird von:
 
-a. einem Drittel der anwesenden Mitglieder des Einwohnerrates (Behördenreferendum); 37
+a. einem Drittel der anwesenden Mitglieder des Einwohnerrates (Behördenreferendum);
 
 b. zehn Prozent der Stimmberechtigten; bei mehr als 5000 Stimmberechtigten genügen 500 Unterschriften.
 
@@ -1594,7 +1569,7 @@ d. Beschlüsse, die sich aus der Oberaufsicht über die Verwaltung ergeben;
 
 e. dringliche Beschlüsse, sofern mindestens zwei Drittel der anwesenden, jedenfalls aber die Hälfte sämtlicher Mitglieder des Einwohnerrates dem Referendumsausschluss zustimmen;
 
-f. Ablehnungsbeschlüsse;
+f. Ablehnungsbeschlüsse; 37
 
 g. Verfahrensbeschlüsse (Protokollgenehmigung, Traktandenliste, Eintreten, Überweisung, Rückweisung, Kenntnisnahme, Erheblicherklärung und dgl.).
 
@@ -1615,7 +1590,7 @@ b. das nichtformulierte Begehren auf einen Beschluss des Einwohnerrates stellen,
 
 <sup>3</sup> Das formulierte Begehren enthält einen ausgearbeiteten Vorschlag. Dieser unterliegt in Form und Inhalt unverändert der Beschlussfassung.
 
-<sup>4</sup> Mit dem nichtformulierten Begehren wird dem Einwohnerrat beantragt, im Sinne des Begehrens zu beschliessen. 38
+<sup>4</sup> Mit dem nichtformulierten Begehren wird dem Einwohnerrat beantragt, im Sinne des Begehrens zu beschliessen.
 
 [^art_122-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -1635,7 +1610,7 @@ b. das nichtformulierte Begehren auf einen Beschluss des Einwohnerrates stellen,
 
 <sup>3</sup> Das unerheblich erklärte Initiativbegehren ist nicht weiter zu behandeln.
 
-<sup>4</sup> Das erheblich erklärte Initiativbegehren ist gemäss § 123 zu behandeln. Im Falle von § 123 Absatz 2 ist das Begehren innert eines Jahres seit der Erheblicherklärung der Urnenabstimmung zu unterstellen.
+<sup>4</sup> Das erheblich erklärte Initiativbegehren ist gemäss § 123 zu behandeln. Im Falle von § 123 Absatz 2 ist das Begehren innert eines Jahres seit der Erheblicherklärung der Urnenabstimmung zu unterstellen. 38
 
 ##### § 125 Rechnungsprüfungs- und Geschäftsprüfungskommission <a id="art-125"></a>
 
@@ -1653,9 +1628,7 @@ Der Einwohnerrat kann für die Vorbereitung einzelner Geschäfte weitere Kommiss
 
 <sup>1</sup> Die Mitglieder des Gemeinderates nehmen an den Sitzungen des Einwohnerrates von Amtes wegen teil. Sie haben beratende Stimme und das Recht, Anträge zu stellen.
 
-<sup>2</sup> Der Einwohnerrat kann zur Erläuterung bestimmter Geschäfte auch Mitglieder anderer Behörden der Einwohnergemeinde und mit Zustimmung des Gemeinde- 39
-
-rates Sachbearbeiter bzw. Sachbearbeiterinnen einladen. Behördemitglieder haben beratende Stimme.*
+<sup>2</sup> Der Einwohnerrat kann zur Erläuterung bestimmter Geschäfte auch Mitglieder anderer Behörden der Einwohnergemeinde und mit Zustimmung des Gemeinderates Sachbearbeiter bzw. Sachbearbeiterinnen einladen. Behördemitglieder haben beratende Stimme.*
 
 ##### § 128 Anordnungen des Gemeinderates <a id="art-128"></a>
 
@@ -1669,9 +1642,9 @@ rates Sachbearbeiter bzw. Sachbearbeiterinnen einladen. Behördemitglieder haben
 
 <sup>1</sup> Dem Gemeinderat steht die Vorbereitung der in die Zuständigkeit des Einwohnerrates fallenden Geschäfte zu, soweit sich diese nicht auf die Oberaufsicht über die Gemeindeverwaltung oder auf interne Angelegenheiten des Einwohnerrates beziehen. Er stellt Antrag.
 
-<sup>2</sup> Der Gemeinderat ist verpflichtet, Aufträge des Einwohnerrates, die sich auf die Vorbereitung von Geschäften beziehen, auszuführen und Fragen aus der Mitte des Rates über die Amtstätigkeit zu beantworten.
+<sup>2</sup> Der Gemeinderat ist verpflichtet, Aufträge des Einwohnerrates, die sich auf die Vorbereitung von Geschäften beziehen, auszuführen und Fragen aus der Mitte des Rates über die Amtstätigkeit zu beantworten. 39
 
-<sup>3</sup> Als Gesamtbehörde steht einzig dem Gemeinderat das Recht zu, dem Einwohnerrat unmittelbar Anträge zu stellen.
+Als Gesamtbehörde steht einzig dem Gemeinderat das Recht zu, dem Einwohnerrat unmittelbar Anträge zu stellen.
 
 ##### § 130 Disziplinarrecht <a id="art-130"></a>
 
@@ -1687,9 +1660,9 @@ Als Disziplinarmassnahme über seine Mitglieder steht dem Einwohnerrat als Gesam
 
 ##### § 132 Anwendbarkeit der Bestimmungen über die ordentliche Gemeindeorganisation <a id="art-132"></a>
 
-<sup>1</sup> Bei der ausserordentlichen Gemeindeorganisation gelten für die Behörden und die Hilfsorgane der Einwohnergemeinde sinngemäss die Bestimmungen über die ordentliche Gemeindeorganisation, soweit sich aus dem Gesetz nicht Abweichungen ergeben. 40
+<sup>1</sup> Bei der ausserordentlichen Gemeindeorganisation gelten für die Behörden und die Hilfsorgane der Einwohnergemeinde sinngemäss die Bestimmungen über die ordentliche Gemeindeorganisation, soweit sich aus dem Gesetz nicht Abweichungen ergeben.
 
-Gemeinden mit ausserordentlicher Gemeindeorganisation können keine Gemeindekommission bestellen.
+<sup>2</sup> Gemeinden mit ausserordentlicher Gemeindeorganisation können keine Gemeindekommission bestellen.
 
 ## Vierter Abschnitt: Die Bürgergemeinden, die Burgergemeinden und die Burgerkorporationen[^vierter_abschnitt_die_bürgergemeinden_di-1]
 
@@ -1703,7 +1676,7 @@ Gemeinden mit ausserordentlicher Gemeindeorganisation können keine Gemeindekomm
 
 <sup>2</sup> Im weiteren besteht die Bürgergemeinde Basel-Olsberg. Sie ist der Einwohnergemeinde Arisdorf zugeordnet, solange sie sich nicht mit einer anderen als der Bürgergemeinde Arisdorf zusammenschliesst.[^art_133-1]
 
-<sup>3</sup> Der Bürgergemeinde kommt keine Gebietshoheit zu.
+<sup>3</sup> Der Bürgergemeinde kommt keine Gebietshoheit zu. 40
 
 [^art_133-1]: Fassung vom 7. Februar 2002 (GS 34.511), in Kraft seit 1. Januar 2003.
 
@@ -1727,9 +1700,9 @@ Gemeinden mit ausserordentlicher Gemeindeorganisation können keine Gemeindekomm
 
 <sup>1</sup> Im Verwaltungsbezirk Laufen bestehen neben den Bürgergemeinden die Burgergemeinden Laufen-Stadt, Laufen-Vorstadt und Grellingen.
 
-<sup>2</sup> Sie haben die Befugnis, Bürger und Bürgerinnen des Ortes in das Burgerrecht aufzunehmen.* 41
+<sup>2</sup> Sie haben die Befugnis, Bürger und Bürgerinnen des Ortes in das Burgerrecht aufzunehmen.*
 
-Im Falle der Auflösung einer Burgergemeinde geht ihr Eigentum in das Vermögen der Bürgergemeinde über. Besteht keine Bürgergemeinde, geht ihr Eigentum in das Vermögen der Einwohnergemeinde über.*
+<sup>3</sup> Im Falle der Auflösung einer Burgergemeinde geht ihr Eigentum in das Vermögen der Bürgergemeinde über. Besteht keine Bürgergemeinde, geht ihr Eigentum in das Vermögen der Einwohnergemeinde über.*
 
 <sup>4</sup> Die Bestimmungen über die Bürgergemeinden gelten sinngemäss.
 
@@ -1751,9 +1724,9 @@ Im Verwaltungsbezirk Laufen können in den Gemeinden ohne Burgergemeinden die be
 
 <sup>2.</sup> Sie fördert die Heimatverbundenheit und unterstützt kulturelle Bestrebungen.
 
-<sup>3.</sup> Sie bewirtschaftet ihren Wald nach fachmännischen Grundsätzen.
+<sup>3.</sup> Sie bewirtschaftet ihren Wald nach fachmännischen Grundsätzen. 41
 
-<sup>4.</sup> Sie hält ihren Grundbesitz gegen angemessene Entschädigung für öffentliche Zwecke zur Verfügung.
+4\. Sie hält ihren Grundbesitz gegen angemessene Entschädigung für öffentliche Zwecke zur Verfügung.
 
 <sup>5.</sup> Sie gibt sich im Rahmen der Gesetzgebung die zweckdienliche Organisation und bestellt die Behörden, die Kontroll- und die Hilfsorgane.
 
@@ -1773,7 +1746,7 @@ Im Verwaltungsbezirk Laufen können in den Gemeinden ohne Burgergemeinden die be
 
 <sup>1</sup> Die Reglemente der Bürgergemeinde können Übertretungen ihrer Vorschriften unter Strafe stellen. Darin können Bussen bis 1000 Fr. angedroht werden.*
 
-<sup>2</sup> Die Ahndung der Übertretungen obliegt dem Gemeinderat derjenigen Einwohnergemeinde, in deren Gebiet die Tat begangen worden ist. Hierbei sind die §§ 81 bis 83 anwendbar. 42
+<sup>2</sup> Die Ahndung der Übertretungen obliegt dem Gemeinderat derjenigen Einwohnergemeinde, in deren Gebiet die Tat begangen worden ist. Hierbei sind die §§ 81 bis 83 anwendbar.
 
 ### C. Die Organisation der Bürgergemeinde
 
@@ -1793,7 +1766,7 @@ In bezug auf die Befugnisse der Bürgergemeindeversammlung gilt § 47 sinngemäs
 
 <sup>2</sup> In den Fällen von § 49 Absatz 1 und § 54 Absatz 2 ist zur Berechnung der notwendigen Unterschriften die Anzahl der in der Heimatgemeinde wohnenden Stimmberechtigten massgebend.[^art_141-1]
 
-<sup>3</sup> Einbürgerungsbeschlüsse sind vom Referendum ausgenommen.
+<sup>3</sup> Einbürgerungsbeschlüsse sind vom Referendum ausgenommen. 42
 
 [^art_141-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -1817,9 +1790,9 @@ Für die Durchführung der Bürgergemeindeversammlung gelten sinngemäss die §�
 
 <sup>1</sup> Verwaltende und vollziehende Behörde der Bürgergemeinde ist der Bürgerrat.*
 
-<sup>2</sup> Aufsichtsinstanz über den Bürgerrat ist der Regierungsrat. 43
+<sup>2</sup> Aufsichtsinstanz über den Bürgerrat ist der Regierungsrat.
 
-Im Einverständnis mit der Einwohnergemeinde kann die Bürgergemeinde den Gemeinderat als verwaltende und vollziehende Behörde einsetzen.
+<sup>3</sup> Im Einverständnis mit der Einwohnergemeinde kann die Bürgergemeinde den Gemeinderat als verwaltende und vollziehende Behörde einsetzen.
 
 ##### § 145 Befugnisse und Aufgaben des Bürgerrates <a id="art-145"></a>
 
@@ -1837,9 +1810,9 @@ Im Einverständnis mit der Einwohnergemeinde kann die Bürgergemeinde den Gemein
 
 <sup>2</sup> Wo kein besonderer Bürgerrat besteht, werden die Aufgaben des Bürgergemeindepräsidenten bzw. der Bürgergemeindepräsidentin vom Gemeindepräsidenten bzw. von der Gemeindepräsidentin übernommen.*
 
-<sup>3</sup> In bezug auf die Aufgaben des Bürgergemeindepräsidiums ist § 86 Absätze 1 und 2 sinngemäss anwendbar.*
+<sup>3</sup> In bezug auf die Aufgaben des Bürgergemeindepräsidiums ist § 86 Absätze 1 und 2 sinngemäss anwendbar.* 43
 
-<sup>4</sup> Die Stellvertretung des Bürgergemeindepräsidenten bzw. der Bürgergemeindepräsidentin richtet sich nach § 87.
+Die Stellvertretung des Bürgergemeindepräsidenten bzw. der Bürgergemeindepräsidentin richtet sich nach § 87.
 
 #### 2. Die übrigen Organe der Bürgergemeinde
 
@@ -1853,7 +1826,7 @@ Die Bürgergemeinden können eine Bürgerkommission bestellen. Für diese gelten
 
 <sup>2</sup> Die Bürgergemeinde kann eine Geschäftsprüfungskommission wählen. Sie kann auch einen Ausschuss der Bürgerkommission oder die Rechnungsprüfungskommission mit den Aufgaben der Geschäftsprüfungskommission beauftragen.*
 
-<sup>3</sup> Die §§ 98–103 gelten sinngemäss.[^art_148-1] 44
+<sup>3</sup> Die §§ 98–103 gelten sinngemäss.[^art_148-1]
 
 [^art_148-1]: Ergänzung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
 
@@ -1867,7 +1840,7 @@ Die Bürgergemeinden können eine Bürgerkommission bestellen. Für diese gelten
 
 <sup>1</sup> Die Bürgergemeinde hat, soweit ihre Verwaltung nicht von den entsprechenden Amtsstellen der Einwohnergemeinde geführt wird, eigene Amtsstellen.
 
-<sup>2</sup> Mit Bezug auf den Aufgabenbereich, die Verantwortlichkeit und die Unvereinbarkeit mit anderen Ämtern gelten sinngemäss die Bestimmungen über die Einwohnergemeinde (§§ 107–110).
+<sup>2</sup> Mit Bezug auf den Aufgabenbereich, die Verantwortlichkeit und die Unvereinbarkeit mit anderen Ämtern gelten sinngemäss die Bestimmungen über die Einwohnergemeinde (§§ 107–110). 44
 
 ## Fünfter Abschnitt: Gemeindehaushalt und Rechnungswesen
 
@@ -1893,9 +1866,7 @@ Aufwendungen für Einrichtungen und Vorkehrungen, die einem wesentlichen Teil de
 
 #### § 154 Übrige Gemeindemittel <a id="art-154"></a>
 
-Den Gemeinden stehen alle weiteren Mittel zur Verfügung, die ihnen auf Grund 45
-
-der Gesetzgebung zustehen oder durch wirtschaftliche Tätigkeit zufliessen.
+Den Gemeinden stehen alle weiteren Mittel zur Verfügung, die ihnen auf Grund der Gesetzgebung zustehen oder durch wirtschaftliche Tätigkeit zufliessen.
 
 #### § 155 Finanzausgleich und Staatsbeiträge <a id="art-155"></a>
 
@@ -1909,13 +1880,13 @@ der Gesetzgebung zustehen oder durch wirtschaftliche Tätigkeit zufliessen.
 
 <sup>1</sup> Die Gemeinden können für die Befriedigung ihrer Finanzbedürfnisse Darlehen aufnehmen.
 
-<sup>2</sup> …[^art_156-1]
+<sup>2</sup> ...[^art_156-1] 45
 
 [^art_156-1]: Aufgehoben am 12. Juni 1995 (GS 32.266), mit Wirkung ab 1. Januar 1996.
 
-### B. [^b_2_mittelverwendung-1] Mittelverwendung
+### B. [^b_1_mittelverwendung-1] Mittelverwendung
 
-[^b_2_mittelverwendung-1]: Ergänzung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
+[^b_1_mittelverwendung-1]: Ergänzung vom 12. Juni 1995 (GS 32.266), in Kraft seit 1. Januar 1996.
 
 #### § 157 Gemeindeaufgaben* <a id="art-157"></a>
 
@@ -1937,9 +1908,9 @@ c. mittelfristiges Haushaltsgleichgewicht.
 
 #### § 157b[^art_157b-1] Rechtsgrundlage <a id="art-157b"></a>
 
-<sup>1</sup> Alle Ausgaben bedürfen einer rechtlichen Grundlage. 46
+<sup>1</sup> Alle Ausgaben bedürfen einer rechtlichen Grundlage.
 
-Rechtliche Grundlagen sind insbesondere:
+<sup>2</sup> Rechtliche Grundlagen sind insbesondere:
 
 a. Ausgabenbeschlüsse der zuständigen Organe,
 
@@ -1963,7 +1934,9 @@ Der Gemeinderat erstellt periodisch einen Finanzplan.
 
 <sup>2</sup> An derselben Versammlung oder Sitzung ist auch der Steuerfuss der Gemeinde für das kommende Rechnungsjahr zu beschliessen.
 
-<sup>3</sup> Der Voranschlag mit dem Antrag zum Steuerfuss ist zusammen mit den Erläuterungen des Gemeinderates und dem Bericht der Rechnungsprüfungskommission spätestens zehn Tage vor der Beratung den Stimmberechtigten zuzustellen oder für sie zur Abholung bereitzuhalten. Auch bei der ausserordentlichen Gemeindeorganisation ist er allen Stimmberechtigten, die es verlangen, auszuhändigen. In Einwohnergemeinden mit weniger als tausend Einwohnern und Einwohnerinnen und in den Bürgergemeinden kann an die Stelle der Zustellung die öffentliche Auflage treten.*
+<sup>3</sup> Der Voranschlag mit dem Antrag zum Steuerfuss ist zusammen mit den Erläu- 46
+
+terungen des Gemeinderates und dem Bericht der Rechnungsprüfungskommission spätestens zehn Tage vor der Beratung den Stimmberechtigten zuzustellen oder für sie zur Abholung bereitzuhalten. Auch bei der ausserordentlichen Gemeindeorganisation ist er allen Stimmberechtigten, die es verlangen, auszuhändigen. In Einwohnergemeinden mit weniger als tausend Einwohnern und Einwohnerinnen und in den Bürgergemeinden kann an die Stelle der Zustellung die öffentliche Auflage treten.*
 
 <sup>4</sup> …[^art_158-1]
 
@@ -1975,7 +1948,7 @@ Der Gemeinderat erstellt periodisch einen Finanzplan.
 
 <sup>2</sup> Die Gemeindeordnung legt fest, bis zu welcher Höhe neue einmalige und neue jährlich wiederkehrende Ausgaben im Voranschlag beschlossen werden dürfen. Zudem kann die Gemeindeordnung für neue einmalige Ausgaben Abstufungen je nach Ausgabenzweck vorsehen.
 
-<sup>3</sup> Neue einmalige Ausgaben im Sinne dieses Gesetzes sind diejenigen Ausgaben, die in die Investitionsrechnung aufzunehmen sind.[^art_159-1] 47
+<sup>3</sup> Neue einmalige Ausgaben im Sinne dieses Gesetzes sind diejenigen Ausgaben, die in die Investitionsrechnung aufzunehmen sind.[^art_159-1]
 
 [^art_159-1]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 
@@ -1999,9 +1972,9 @@ c. Errichtung oder Aufhebung von Baurechten zugunsten oder zulasten der Gemeinde
 
 #### § 161 * Ausgabenzuständigkeit <a id="art-161"></a>
 
-<sup>1</sup> Soweit der Voranschlag die Verwendung der Mittel nicht im einzelnen festlegt, entscheidet darüber unter Vorbehalt abweichender gesetzlicher Bestimmungen der Gemeinderat.
+<sup>1</sup> Soweit der Voranschlag die Verwendung der Mittel nicht im einzelnen festlegt, entscheidet darüber unter Vorbehalt abweichender gesetzlicher Bestimmungen der Gemeinderat. 47
 
-<sup>2</sup> Die Sozialhilfebehörde[^art_161-1] und die Vormundschaftsbehörde beschliessen im Rahmen ihrer Zuständigkeit über die Verwendung der Mittel.
+Die Sozialhilfebehörde[^art_161-1] und die Vormundschaftsbehörde beschliessen im Rahmen ihrer Zuständigkeit über die Verwendung der Mittel.
 
 <sup>3</sup> Durch Gemeindereglement kann weiteren Gemeindebehörden die Kompetenz eingeräumt werden, über die Verwendung der Mittel zu beschliessen, die im Rahmen des Voranschlags für ihr Fachgebiet zur Verfügung stehen.
 
@@ -2019,9 +1992,9 @@ c. eine Sondervorlage einen ungenügenden Ausgabenbetrag aufweist.
 
 <sup>2</sup> Nachtragskredite, die in die Finanzkompetenz der Gemeindekommission fallen, dürfen von dieser beschlossen werden.
 
-<sup>3</sup> Bei Dringlichkeit darf der Gemeinderat die Ausgabe vor der Nachtragskreditbewilligung tätigen. 48
+<sup>3</sup> Bei Dringlichkeit darf der Gemeinderat die Ausgabe vor der Nachtragskreditbewilligung tätigen.
 
-Nachtragskredite gemäss Absatz 1 Buchstabe b sind bei der Vorlage der Jahresrechnung einzuholen.[^art_162-2]
+<sup>4</sup> Nachtragskredite gemäss Absatz 1 Buchstabe b sind bei der Vorlage der Jahresrechnung einzuholen.[^art_162-2]
 
 [^art_162-1]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
 [^art_162-2]: Ergänzung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
@@ -2040,7 +2013,7 @@ Nachtragskredite gemäss Absatz 1 Buchstabe b sind bei der Vorlage der Jahresrec
 
 <sup>2</sup> In der Folge ist sie vom Gemeinderat und der Rechnungsprüfungskommission zu prüfen und mit allfälligen Bemerkungen zu versehen.*
 
-<sup>3</sup> Die Jahresrechnung ist innerhalb von sechs Monaten nach Ablauf des Rechnungsjahres dem für die Genehmigung zuständigen Gemeindeorgan vorzulegen. Sie ist in gleicher Weise wie der Voranschlag mit Erläuterungen zu versehen und den Stimmberechtigten zur Kenntnis zu bringen.
+<sup>3</sup> Die Jahresrechnung ist innerhalb von sechs Monaten nach Ablauf des Rechnungsjahres dem für die Genehmigung zuständigen Gemeindeorgan vorzulegen. Sie ist in gleicher Weise wie der Voranschlag mit Erläuterungen zu versehen und den Stimmberechtigten zur Kenntnis zu bringen. 48
 
 #### § 165 * Ausführungsvorschriften zum Rechnungswesen <a id="art-165"></a>
 
@@ -2056,7 +2029,7 @@ Nachtragskredite gemäss Absatz 1 Buchstabe b sind bei der Vorlage der Jahresrec
 
 1\. Nichtgenehmigung bzw. Aufhebung von Beschlüssen und Verfügungen
 
-2\. Erteilung verbindlicher Weisungen 49
+2\. Erteilung verbindlicher Weisungen
 
 3\. Beschränkung oder Aufhebung der Selbstverwaltung gemäss den gesetzlichen Bestimmungen.
 
@@ -2079,7 +2052,7 @@ Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporation
 
 ### § 168 * Rechtsetzungsaufsicht <a id="art-168"></a>
 
-Dem Aufsichtsorgan sind zur Genehmigung vorzulegen:
+Dem Aufsichtsorgan sind zur Genehmigung vorzulegen: 49
 
 a. die Gemeindeordnung,
 
@@ -2109,9 +2082,9 @@ a. die Voranschläge,
 
 b. die Jahresrechnungen,
 
-c. die Finanzpläne. 50
+c. die Finanzpläne.
 
-Die zuständige Direktion kann den Gemeinden über ihre Kenntnisnahme Bericht erstatten.
+<sup>2</sup> Die zuständige Direktion kann den Gemeinden über ihre Kenntnisnahme Bericht erstatten.
 
 <sup>3</sup> Der Regierungsrat ist zu Aufsichtsmassnahmen gemäss § 166 befugt, wenn
 
@@ -2132,9 +2105,9 @@ Den mit der Aufsicht über die Gemeinden betrauten Beamten und Beamtinnen des Ka
 
 ### § 171 Beschränkung und Entzug der Selbstverwaltung <a id="art-171"></a>
 
-<sup>1</sup> Gegenüber Gemeinden, die sich beharrlich weigern, den Anordnungen des Regierungsrates Folge zu leisten, oder bei denen aus anderen Gründen, insbesondere wegen der Unmöglichkeit, die Behörden zu bestellen oder die finanziellen Verpflichtungen zu erfüllen, eine gesetzmässige und geordnete Verwaltung nicht gewährleistet ist, kann der Regierungsrat die folgenden Massnahmen verfügen:
+<sup>1</sup> Gegenüber Gemeinden, die sich beharrlich weigern, den Anordnungen des Regierungsrates Folge zu leisten, oder bei denen aus anderen Gründen, insbesondere wegen der Unmöglichkeit, die Behörden zu bestellen oder die finanziellen Verpflichtungen zu erfüllen, eine gesetzmässige und geordnete Verwaltung nicht gewährleistet ist, kann der Regierungsrat die folgenden Massnahmen verfügen: 50
 
-<sup>1.</sup> Ersatzvornahme durch Dritte auf Kosten der Gemeinde, soweit sich die auszuführenden Handlungen dafür eignen
+1\. Ersatzvornahme durch Dritte auf Kosten der Gemeinde, soweit sich die auszuführenden Handlungen dafür eignen
 
 2\. teilweisen Entzug der Selbstverwaltung
 
@@ -2152,7 +2125,7 @@ bis
 
 ### § 171a[^art_171a-1] Anwendbare Bestimmungen <a id="art-171a"></a>
 
-<sup>1</sup> Die Bestimmungen des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_171a-2] gelten sinngemäss wie folgt: 51
+<sup>1</sup> Die Bestimmungen des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_171a-2] gelten sinngemäss wie folgt:
 
 a. für den Erlass von Verfügungen durch Behörden und Organe der Gemeinde: § 2 Absätze 1 und 2, §§ 3 - 19, §§ 21 - 23, sowie §§ 25 und 26;
 
@@ -2177,7 +2150,7 @@ c. für besondere innerkommunale Verwaltungsverfahren: §§ 39 - 44.
 
 a. die gesetzliche Mitwirkungspflicht verletzt hat;
 
-b. ein offensichtlich unzulässiges oder unbegründetes Begehren gestellt hat;
+b. ein offensichtlich unzulässiges oder unbegründetes Begehren gestellt hat; 51
 
 c. in einem Verfahren mit zwei oder mehr Beteiligten unterlegen ist, welches vor allem dem Schutz seiner privaten Interessen dient.
 
@@ -2195,8 +2168,6 @@ c. in einem Verfahren mit zwei oder mehr Beteiligten unterlegen ist, welches vor
 
 ### §§ 171l - 171n[^art_171l-1] <a id="art-171l"></a> <a id="art-171m"></a> <a id="art-171n"></a>
 
-52
-
 [^art_171l-1]: Aufgehoben am 19. Juni 2003 (GS 34.1211), mit Wirkung ab 1. Januar 2004.
 
 ### § 171o[^art_171o-1] Einsprache <a id="art-171o"></a>
@@ -2213,7 +2184,7 @@ Sofern ein Reglement es vorsieht, kann die erstinstanzliche Verfügung mit einer
 
 <sup>3</sup> Für den Vollzug gelten § 45 Absatz 1 sowie § 46 Absätze 1 und 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_171p-5] sinngemäss.[^art_171p-6]
 
-<sup>4</sup> Bei Verfügungen, die nicht zur Geldzahlung oder Sicherheitsleistung verpflichten, lässt die Behörde bei Verzug des oder der Pflichtigen den durch die Verfügung angeordneten Zustand durch einen Dritten auf Kosten des Pflichtigen herstellen (Ersatzvornahme).[^art_171p-7]
+<sup>4</sup> Bei Verfügungen, die nicht zur Geldzahlung oder Sicherheitsleistung verpflichten, lässt die Behörde bei Verzug des oder der Pflichtigen den durch die Verfügung angeordneten Zustand durch einen Dritten auf Kosten des Pflichtigen herstellen (Ersatzvornahme).[^art_171p-7] 52
 
 [^art_171p-1]: Ergänzung vom 13. Juni 1988 (GS 29.690), in Kraft seit 1. Januar 1989.
 [^art_171p-2]: Fassung vom 19. Juni 2003 (GS 34.1211), in Kraft seit 1. Januar 2004.
@@ -2242,9 +2213,7 @@ Sofern ein Reglement es vorsieht, kann die erstinstanzliche Verfügung mit einer
 
 ### § 172a[^art_172a-1] Kosten der Beschwerdeverfahren <a id="art-172a"></a>
 
-<sup>1</sup> Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Ver- 53
-
-waltungsverfahrensgesetzes vom 13. Juni 1988[^art_172a-2] kostenlos bei:
+<sup>1</sup> Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_172a-2] kostenlos bei:
 
 a. Beschwerden gegen Erlasse und Entscheide der Gemeindeversammlung oder des Einwohnerrates,
 
@@ -2273,7 +2242,7 @@ b. Beschwerden gemäss § 172 Absatz 2.
 
 <sup>1</sup> Beschwerdeinstanz ist
 
-1\. bei Beschwerden gegen Entscheide der Stimmberechtigten und des Einwohnerrates der Regierungsrat
+1\. bei Beschwerden gegen Entscheide der Stimmberechtigten und des Einwohnerrates der Regierungsrat 53
 
 2\. bei Beschwerden wegen Missachtung der Rechte der Stimmberechtigten der Regierungsrat
 
@@ -2289,7 +2258,7 @@ b. Beschwerden gemäss § 172 Absatz 2.
 
 <sup>1</sup> Die Beschwerde ist innert zehn Tagen seit Eröffnung des Beschlusses bei der Beschwerdeinstanz schriftlich einzureichen.
 
-<sup>2</sup> Abweichende Fristen, insbesondere diejenigen des Gesetzes vom 7. September 1981[^art_175-2] über die politischen Rechte, bleiben vorbehalten (§ 176 Absatz 2). 54
+<sup>2</sup> Abweichende Fristen, insbesondere diejenigen des Gesetzes vom 7. September 1981[^art_175-2] über die politischen Rechte, bleiben vorbehalten (§ 176 Absatz 2).
 
 [^art_175-1]: Fassung vom 13. Juni 1988 (GS 29.690), in Kraft seit 1. Januar 1989.
 [^art_175-2]: GS 27.820, SGS 120
@@ -2318,7 +2287,9 @@ b. die betroffene Person ernsthaft gefährdet erscheint.
 
 ### § 178 Erlass der Gemeindeordnung und vorläufige Gemeindeordnung <a id="art-178"></a>
 
-<sup>1</sup> Die Gemeindeordnung ist in Einwohnergemeinden mit der ordentlichen Gemeindeorganisation bis zum 30. April 1971, in Einwohnergemeinden mit der ausserordentlichen Gemeindeorganisation bis zum 30. Juni 1971 zu erlassen. Andernfalls setzt der Regierungsrat eine vorläufige Gemeindeordnung in Kraft.
+<sup>1</sup> Die Gemeindeordnung ist in Einwohnergemeinden mit der ordentlichen Ge- 54
+
+meindeorganisation bis zum 30. April 1971, in Einwohnergemeinden mit der ausserordentlichen Gemeindeorganisation bis zum 30. Juni 1971 zu erlassen. Andernfalls setzt der Regierungsrat eine vorläufige Gemeindeordnung in Kraft.
 
 <sup>2</sup> Die vorläufige Gemeindeordnung bleibt bis zum Ablauf derjenigen Amtsperiode des Gemeinderates in Kraft, in welcher die Gemeinde ihre Gemeindeordnung bis zum 30. Juni des letzten Jahres der Amtsperiode erlassen hat.
 
@@ -2326,7 +2297,7 @@ b. die betroffene Person ernsthaft gefährdet erscheint.
 
 ### § 179 Änderung des EG zum ZGB <a id="art-179"></a>
 
-Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. Mai 1911[^art_179-1] wird wie folgt geändert: ...[^art_179-2] 55
+Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. Mai 1911[^art_179-1] wird wie folgt geändert: ...[^art_179-2]
 
 [^art_179-1]: SGS 211: §§ 19, 20 und 133
 [^art_179-2]: SGS 211: §§ 19, 20 und 133
@@ -2359,22 +2330,26 @@ Das Gesetz vom 7. September 1981[^art_182a-1] über die politischen Rechte wird 
 
 ### § 182b * Änderung des Verwaltungsorganisationsgesetzes <a id="art-182b"></a>
 
-Das Gesetz vom 6. Juni 1983[^art_182b-1] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...[^art_182b-2]
+Das Gesetz vom 6. Juni 1983[^art_182b-1] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt 55
+
+geändert: ...[^art_182b-2]
 
 [^art_182b-1]: GS 28.436, SGS 140
 [^art_182b-2]: GS 32.285
 
 ### § 182c * Änderung des Verwaltungsverfahrensgesetzes <a id="art-182c"></a>
 
-<sup>9</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 wird wie folgt geändert: ...[^art_182c-1]
+Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^art_182c-1] wird wie folgt geändert: ...[^art_182c-2]
 
-[^art_182c-1]: GS 32.285
+[^art_182c-1]: GS 29.677, SGS 175
+[^art_182c-2]: GS 32.285
 
 ### § 182d * Änderung des EG ZGB <a id="art-182d"></a>
 
-<sup>11</sup> Das Gesetz vom 30. Mai 1911 über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^art_182d-1] 56
+Das Gesetz vom 30. Mai 1911[^art_182d-1] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^art_182d-2]
 
-[^art_182d-1]: GS 32.285
+[^art_182d-1]: GS 16.104, SGS 211
+[^art_182d-2]: GS 32.285
 
 ### § 182e * Änderung des Schulgesetzes <a id="art-182e"></a>
 
@@ -2413,7 +2388,9 @@ Das Gesetz vom 7. März 1991[^art_182i-1] über den Schutz von Personendaten (Da
 
 ### § 183 Stimm- und Wahlrecht der Frauen <a id="art-183"></a>
 
-<sup>1</sup> § 2 des Gesetzes über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 1959[^art_183-1] erhält folgenden zweiten Absatz: ...[^art_183-2]
+<sup>1</sup> § 2 des Gesetzes über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. 56
+
+November 1959[^art_183-1] erhält folgenden zweiten Absatz: ...[^art_183-2]
 
 <sup>2</sup> § 3 des Gesetzes über die Wählbarkeit in Behörden und Beamtungen vom 4. April 1968[^art_183-3] wird aufgehoben.
 
@@ -2425,7 +2402,7 @@ Das Gesetz vom 7. März 1991[^art_182i-1] über den Schutz von Personendaten (Da
 
 <sup>1</sup> Bis zum Inkrafttreten neuer gesetzlicher Bestimmungen über die Gemeindesteuern können die Gemeinden in bisheriger Weise auf Grund ihrer Steuerreglemente Gemeindesteuern erheben.
 
-<sup>2</sup> Die Bestimmungen des Gesetzes über die kantonalen Steuern bleiben vorbehalten. 57
+<sup>2</sup> Die Bestimmungen des Gesetzes über die kantonalen Steuern bleiben vorbehalten.
 
 ### § 185 Besondere Übergangsverhältnisse im Gemeindebestand <a id="art-185"></a>
 
@@ -2433,7 +2410,7 @@ Das Gesetz vom 7. März 1991[^art_182i-1] über den Schutz von Personendaten (Da
 
 <sup>2</sup> Die Einwohnergemeinden Benken und Biel können sich durch zustimmenden Urnenentscheid in beiden Gemeinden jederzeit zu einer einzigen Einwohnerge-
 
-<sup>1</sup> meinde vereinigen , ohne dass hiefür eine kantonale Volksabstimmung erforderlich ist. Solange sie getrennt sind, bilden sie nur eine Bürgergemeinde.
+<sup>4</sup> meinde vereinigen , ohne dass hiefür eine kantonale Volksabstimmung erforderlich ist. Solange sie getrennt sind, bilden sie nur eine Bürgergemeinde.
 
 <sup>3</sup> Die Bürgergemeinde Basel-Olsberg kann sich mit einer anderen basellandschaftlichen Bürgergemeinde zusammenschliessen, wenn dies je zwei Drittel der Stimmenden an der Urne beschliessen.*
 
@@ -2445,11 +2422,11 @@ Das Gesetz vom 7. März 1991[^art_182i-1] über den Schutz von Personendaten (Da
 
 1\. das Gesetz betreffend die Organisation und Verwaltung der Gemeinden vom
 
-<sup>2</sup>
+<sup>5</sup>
 
 - 14. März 1881 , mit Ausnahme der §§ 92–112[^art_186-1]
 
-2\. §§ 74 und 75 Absatz 4 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941[^art_186-2]
+2\. §§ 74 und 75 Absatz 4 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941[^art_186-2] 57
 
 3\. § 82 des Gesetzes über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und der Bezirke vom 28. April 1958[^art_186-3]
 
@@ -2457,9 +2434,9 @@ Das Gesetz vom 7. März 1991[^art_182i-1] über den Schutz von Personendaten (Da
 
 5\. der Regierungsratsbeschluss betreffend die Verwaltung der Bürgergemeinde
 
-<sup>7</sup> Olsberg vom 17. Februar 1883 .
+<sup>3</sup> Olsberg vom 17. Februar 1883 .
 
-<sup>2</sup> Wird in anderen Erlassen auf Bestimmungen hingewiesen, die durch dieses Gesetz aufgehoben werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen. 58
+<sup>2</sup> Wird in anderen Erlassen auf Bestimmungen hingewiesen, die durch dieses Gesetz aufgehoben werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
 [^art_186-1]: Aufgehoben (GS 24.748) mit Wirkung ab 1. Juli 1972.
 [^art_186-2]: GS 18.592; SGS 241
@@ -2468,38 +2445,78 @@ Das Gesetz vom 7. März 1991[^art_182i-1] über den Schutz von Personendaten (Da
 
 ### § 187 Inkrafttreten <a id="art-187"></a>
 
-Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Landrates in Kraft .
+Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Land-
 
-<sup>1</sup>
+<sup>4</sup> rates in Kraft .
+
+### Vademekum
+
+### Erlasstitel Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)
+
+SGS-Nr. 180
+
+GS-Nr. 24.293
+
+Erlassdatum 28. Mai 1970
+
+In Kraft seit 1. Januar 1972
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 23.09.2010 | 37.266 | 01.01.2011 | mit EG JStPO |
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
+| 24.04.2008 | 36.737 | 01.09.2008 |
+| 23.03.2006 | 35.937 | 01.08.2006 | LRV 2005-312 |
+| 21.04.2005 | 35.1085 | 01.01.2007 | LRV 2004-236 |
+| 10.06.2004 | 35.302 | 01.01.2005 | LRV 2004-001 |
+| 06.06.2002 | 34.666 | 01.08.2003 | LRV 2001-105 |
+| 07.02.2002 | 34.511 | 01.01.2003 | LRV 1999-182 |
+| 21.06.2001 | 34.155 | 01.01.2002 | LRV 2000-092 |
+| 22.02.2001 | 34.186 | 01.04.2002 | LRV 2000-090 |
+| 19.06.2003 | 34.1211 | 01.01.2004 | LRV 2003-084 |
+| 05.06.2003 | 34.1133 | 01.08.2003 | LRV 2002-223 |
+| 03.06.1999 | 33.897 | 01.01.2000 |
+| 08.01.1998 | 33.336 | 01.01.1999 | LRV 1993-308 |
+| 28.11.1996 | 32.793 | 01.01.1998 |
+| 12.06.1995 | 32.266 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
+| 16.12.1993 | 31.867 | 01.01.1995 | Landratsprotokoll nicht elektronisch |
+| 13.06.1988 | 29.690 | 01.01.1989 | LRV 1986-119 |
+| 06.06.1983 | 31.470 | 01.01.1994 | Landratsprotokoll nicht elektronisch |
+| 23.06.1982 | 28.153 | 01.01.1983 |
+| 07.09.1981 | 27.840 | 01.07.1982 | LRV 1980-026 |
+| 26.04.1979 | 27.202 | 14.04.1980 |
+| 27.10.1977 | 26.717 | 01.01.1979 |
 
 <sup>3</sup> GS 29.276, SGS 100
 
 <sup>1</sup> Fassung vom 22. Februar 2001 (GS 34.186), in Kraft seit 1. April 2002.
-
-<sup>3</sup> GS 36.732, SGS 105
 
 <sup>1</sup> Fassung vom 22. Februar 2001 (GS 34.186), in Kraft seit 1. April 2002.
 
 <sup>1</sup> GS 34.637, SGS 640
 
-<sup>7</sup> GS 36.732, SGS 105
+<sup>7</sup> SR 312.0
 
-<sup>5</sup> GS 29.276, SGS 100
+<sup>11</sup> GS 29.276, SGS 100
 
-<sup>1</sup> GS 29.276, SGS 100
+<sup>2</sup> GS 29.276, SGS 100
 
-<sup>4</sup> GS 34.143, SGS 850
+<sup>2</sup> GS 34.143, SGS 850
 
-<sup>2</sup> Instruktion vom 10. Dezember 1884 (SGS 180.10).
+<sup>5</sup> Instruktion vom 10. Dezember 1884 (SGS 180.10).
 
-<sup>3</sup> GS 29.276, SGS 100
+<sup>4</sup> GS 29.276, SGS 100
 
-<sup>11</sup> GS 16.104, SGS 211
+<sup>4</sup> Die Vereinigung zur Einwohnergemeinde Biel-Benken erfolgte durch Volksabstimmungen am 15. November 1970 mit Wirkung ab 1. Januar 1972.
 
-<sup>1</sup> Die Vereinigung zur Einwohnergemeinde Biel-Benken erfolgte durch Volksabstimmungen am 15. November 1970 mit Wirkung ab 1. Januar 1972.
+<sup>5</sup> GS 11.535
 
-<sup>2</sup> GS 11.535
+<sup>3</sup> GS 12.296
 
-<sup>7</sup> GS 12.296
-
-<sup>1</sup> Durch LRB vom 19. Oktober 1970 wie folgt in Kraft gesetzt: 1. Die Bestimmung über die Einführung des Frauenstimmrechts, die Übergangsbestimmung betreffend die Gemeinden Benken und Biel sowie die Bestimmungen über die Gemeindeordnung, soweit sie sich auf den Inhalt, die Ausarbeitung, die Beschlussfassung und die Genehmigung beziehen, treten am 1. November 1970 in Kraft. 2. Die Neuwahlen für die Amtsperiode 1972–1975 erfolgen nach den Bestimmungen des neuen Gemeindegesetzes. 3. Im übrigen tritt das Gesetz am 1. Januar 1972 in Kraft.
+<sup>4</sup> Durch LRB vom 19. Oktober 1970 wie folgt in Kraft gesetzt: 1. Die Bestimmung über die Einführung des Frauenstimmrechts, die Übergangsbestimmung betreffend die Gemeinden Benken und Biel sowie die Bestimmungen über die Gemeindeordnung, soweit sie sich auf den Inhalt, die Ausarbeitung, die Beschlussfassung und die Genehmigung beziehen, treten am 1. November 1970 in Kraft. 2. Die Neuwahlen für die Amtsperiode 1972–1975 erfolgen nach den Bestimmungen des neuen Gemeindegesetzes. 3. Im übrigen tritt das Gesetz am 1. Januar 1972 in Kraft.

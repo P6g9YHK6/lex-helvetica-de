@@ -4,39 +4,20 @@ nr: "212"
 title: "Gesetz über die Einführung des Obligationenrechts"
 short: "EG OR"
 link: "https://bl.clex.ch/app/de/texts_of_law/212"
-version_date: "2003-04-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2002-10-17"
 in_force_since: "2003-04-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-# Erlasstitel Gesetz über die Einführung des Obligationenrechts (EG OR)
-
-SGS-Nr. 212
-
-GS-Nr. 34.809
-
-Erlassdatum 17. Oktober 2002 (LRV 2002-092)
-
-In Kraft seit 1. April 2003
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-
 1
 
-## Gesetz über die Einführung des Obligationenrechts (EG OR)
+# Gesetz über die Einführung des Obligationenrechts (EG OR)
 
 Vom 17. Oktober 2002
 
-GS 34.0809
+GS 34.0809 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:
 
@@ -66,7 +47,7 @@ d. Versteigerungsbedingungen.
 
 <sup>1</sup> Wer vorsätzlich oder fahrlässig ohne Bewilligung eine öffentliche Fahrnisversteigerung durchführt, wird mit Busse bis zu 10'000 Fr. bestraft.
 
-<sup>2</sup> In besonders leichten Fällen kann von der Strafe abgesehen werden.
+<sup>2</sup> In besonders leichten Fällen kann von der Strafe abgesehen werden. 2
 
 ### § 3 Fundversteigerung <a id="art-3"></a>
 
@@ -154,9 +135,7 @@ b. die Justiz-, Polizei- und Militärdirektion für Auflagen, welche einen Bezir
 
 ### § 11 Miete, ortsübliche Kündigungstermine <a id="art-11"></a>
 
-Wohnungen und Geschäftsräume, andere unbewegliche Sachen sowie Fahr- 4
-
-nisbauten können jedes Monatsende ausser Ende Dezember gekündigt werden, sofern nichts anderes vereinbart ist.
+Wohnungen und Geschäftsräume, andere unbewegliche Sachen sowie Fahrnisbauten können jedes Monatsende ausser Ende Dezember gekündigt werden, sofern nichts anderes vereinbart ist. 4
 
 ### § 12 Ehe- und Partnerschaftsvermittlung <a id="art-12"></a>
 
@@ -182,19 +161,15 @@ c. den Nachweis über den Abschluss einer Haftpflichtversicherung mit genügende
 
 <sup>3</sup> Die Justiz-, Polizei- und Militärdirektion kann Bestimmungen über Ausgabe und Gestaltung von Warenpapieren erlassen.
 
-### § 15 Bürgschaft, richterliche Zuständigkeit <a id="art-15"></a>
+### § 15[^art_15-1] <a id="art-15"></a>
 
-<sup>1</sup> Zuständig gemäss Artikel 496 Absatz 2 und Artikel 501 Absatz 2 OR ist der Rechtsöffnungsrichter oder die Rechtsöffnungsrichterin. Er oder sie entscheidet in dem hiefür geltenden Verfahren (§ 263 in Verbindung mit § 262 des Gesetzes vom 21. September 1961[^art_15-1] betreffend die Zivilprozessordnung, ZPO). Die in der ZPO vorgesehenen Beweismittel sind zulässig.
-
-<sup>2</sup> Gegen den Entscheid des Rechtsöffnungsrichters oder der Rechtsöffnungsrichterin kann unter den Voraussetzungen des § 9 ZPO innert 3 Tagen appelliert werden. Im Übrigen gelten für die Appellation und Anschlussappellation die Vorschriften der §§ 216 ff. ZPO.
-
-[^art_15-1]: GS 22.34, SGS 221
+[^art_15-1]: Aufgehoben am 23. September 2010 (GS 37.261), mit Wirkung ab 1. Januar 2011.
 
 ### § 16 Handelsregister <a id="art-16"></a>
 
-<sup>1</sup> Für die Führung des Handelsregisters gemäss Artikel 927 OR ist das kantonale Handelsregisteramt zuständig. 5
+<sup>1</sup> Für die Führung des Handelsregisters gemäss Artikel 927 OR ist das kantonale Handelsregisteramt zuständig.
 
-Zuständig zum Erlass der Bussen gemäss Artikel 943 OR ist die Leitung des Handelsregisteramtes.
+<sup>2</sup> Zuständig zum Erlass der Bussen gemäss Artikel 943 OR ist die Leitung des Handelsregisteramtes.
 
 <sup>3</sup> Aufsichtsbehörde über das Handelsregisteramt ist:
 
@@ -204,7 +179,7 @@ b. das Kantonsgericht bei Beschwerden gegen Verfügungen des Handelsregisteramte
 
 ### § 17 Veröffentlichung der Eintragungen im Handelsregister <a id="art-17"></a>
 
-Die Eintragungen im Handelsregister sind im Amtsblatt oder auf andere angemessene Weise zu veröffentlichen.
+Die Eintragungen im Handelsregister sind im Amtsblatt oder auf andere angemessene Weise zu veröffentlichen. 5
 
 ### § 18 Gebühren <a id="art-18"></a>
 
@@ -212,11 +187,10 @@ Die Eintragungen im Handelsregister sind im Amtsblatt oder auf andere angemessen
 
 <sup>2</sup> [^art_18-1] Der Regierungsrat erlässt einen Gebührentarif .
 
-<sup>3</sup> Vorbehalten bleibt die Verordnung über die Gebühren der Gerichte und der
-
-<sup>2</sup> Strafverfolgungsbehörden .
+<sup>3</sup> …[^art_18-2]
 
 [^art_18-1]: SGS 211.71
+[^art_18-2]: Aufgehoben am 12. März 2009 (GS 37.104), mit Wirkung ab 1. Januar 2011.
 
 ## D. Schlussbestimmungen
 
@@ -237,7 +211,28 @@ Das Gesetz vom 30. Mai 1911[^art_20-1] über die Einführung des Zivilgesetzbuch
 
 Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes . Es bedarf der Genehmigung durch den Bundesrat.
 
-<sup>2</sup> SGS 170.31
+## Vademekum
+
+## Erlasstitel Gesetz über die Einführung des Obligationenrechts (EG OR)
+
+SGS-Nr. 212
+
+GS-Nr. 34.809
+
+Erlassdatum 17. Oktober 2002 (LRV 2002-092)
+
+In Kraft seit 1. April 2003
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 23.09.2010 | 37.256 | 01.01.2011 | mit EG ZPO |
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
 
 <sup>3</sup> GS 28.87, SGS 212
 
