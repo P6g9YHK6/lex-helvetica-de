@@ -4,7 +4,7 @@ nr: "IX A/5"
 title: "Gesetz über Investitionshilfe für Berggebiete"
 short: "Investitionshilfegesetz"
 link: "https://www.lexfind.ch/fe/de/tol/7007"
-version_date: "2006-05-07"
+version_date: "2011-01-01"
 type: "Gesetz"
 in_force_since: "1998-05-03"
 source_format: "pdf"
@@ -24,7 +24,11 @@ Kanton Glarus
 
 ### Art. 1 I. Allgemeine Bestimmungen Zweck Der Kanton unterstützt die Bestrebungen des Bundes: a. die wirtschaftlichen Entwicklungsvoraussetzungen und die Wettbewerbsfähigkeit im Berggebiet zu verbessern; b. die Ausnützung regionaler Potentiale zu fördern; c. zur Erhaltung der dezentralen Besiedlung und der sozio-kulturellen Eigenständigkeit und Vielfalt unseres Landes beizutragen; d. eine nachhaltige Entwicklung im Berggebiet zu gewährleisten; e. die Zusammenarbeit der Gemeinden, Teilregionen und Regionen zu fördern; und so zur Verkleinerung der wirtschaftlichen und sozialen Disparitäten beizutragen. <a id="art-1"></a>
 
-### Art. 2 Koordination Die Massnahmen nach diesem Gesetz sind mit den Bestrebungen der Wirtschaftsförderung und mit den Zielen und Massnahmen der kantonalen Richtplanung, der regionalen Entwicklungskonzepte sowie der örtlichen Nutzungsplanungen zu koordinieren. <a id="art-2"></a>
+### Art. 2* Koordination <a id="art-2"></a>
+
+### 1 Die Massnahmen nach diesem Gesetz sind mit den Bestrebungen der Wirtschaftsförderung und mit den Zielen und Massnahmen der Richtplanung, der regionalen Entwicklungskonzepte sowie der Zonenplanung zu koordinieren.
+
+### 2 Nimmt der Entscheid über eine Investitionshilfe unmittelbar auf die raumwirksame Ausgestaltung eines Vorhabens Einfluss, so ist er mit anderen raumwirksamen Verfügungen betreffend dieses Vorhabens zu koordinieren. 
 
 ## II. Investitionshilfe
 
@@ -36,7 +40,7 @@ Kanton Glarus
 
 ## IX A/5
 
-### 3 Der Regierungsrat entscheidet als einzige kantonale Instanz über die Investitionshilfedarlehen des Bundes sowie des Kantons und sichert sie dem Gesuchsteller zu.
+### 3 Der Regierungsrat entscheidet über die Investitionshilfedarlehen des Bundes sowie des Kantons und sichert sie dem Gesuchsteller zu. Seine Entscheide sind endgültig; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens (Art. 2 Abs. 2) sowie Verfügungen betreffend die Rückforderung gewährter Investitionshilfen.
 
 ### 4 Einzelheiten des Verfahrens regelt der Regierungsrat.
 
@@ -62,11 +66,11 @@ Kanton Glarus
 
 ### 2 Der Regierungsrat kann weitere Bedingungen und Auflagen erlassen.
 
-#### Art. 7* Auszahlung der Investitionshilfedarlehen <a id="art-7"></a>
+## IX A/5
+
+### Art. 7* Auszahlung der Investitionshilfedarlehen <a id="art-7"></a>
 
 ### 1 Die Schlussauszahlung erfolgt nach Einreichung der Bauabrechnung und richtet sich nach den Weisungen der zuständigen Bundesstelle.
-
-## IX A/5
 
 ### 2 Die Investitionshilfedarlehen des Bundes und des Kantons müssen durch Sicherheiten ausreichend abgedeckt sein.
 
@@ -116,6 +120,8 @@ Kanton Glarus
 
 ### 2 Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-Änderung des Gesetzes:
+Änderungen des Gesetzes:
 
 Art. 3 Abs. 2, 4 Abs. 1 und 2, 7 Abs. 1, 13 in Kraft ab sofort (RVO)
+
+Art 2, 3 Abs. 3 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und

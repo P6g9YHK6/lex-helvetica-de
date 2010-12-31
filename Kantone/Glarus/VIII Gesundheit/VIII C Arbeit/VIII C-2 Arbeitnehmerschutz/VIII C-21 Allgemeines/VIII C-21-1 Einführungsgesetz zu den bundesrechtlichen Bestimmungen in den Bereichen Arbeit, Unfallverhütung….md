@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII C/21/1"
 title: "Einführungsgesetz zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-C.21.1"
-version_date: "2006-05-07"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1992-05-03"
 in_force_since: "1993-01-01"
@@ -36,15 +36,17 @@ source_format: "pdf"
 
 ### Art. 12* Rechtsschutz nach Arbeitsgesetz <a id="art-12"></a>
 
-### 1 Der Rechtsschutz gegen Verfügungen der kantonalen Vollzugsorgane richtet sich unter Vorbehalt von Absatz 2 nach dem Verwaltungsrechtspflegegesetz[^1_der_rechtsschutz_gegen_verfügungen_der-1].
+### 1 Der Rechtsschutz gegen Verfügungen der kantonalen Vollzugsorgane richtet sich unter Vorbehalt der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz[^1_der_rechtsschutz_gegen_verfügungen_der-1].
 
-[^1_der_rechtsschutz_gegen_verfügungen_der-1]: GS III G/1 7.5.2006–30/31
+[^1_der_rechtsschutz_gegen_verfügungen_der-1]: GS III G/1 1.7. 2010–35
 
 ## VIII C/21/1
 
-Arbeit, Unfallverhütung, Sicherheit techn. Einrichtungen und Geräte –  EG
-
 ### 2 Gegen Verfügungen gestützt auf das Bundesgesetz über die Unfallversicherung kann binnen 30 Tagen bei der verfügenden Verwaltungsbehörde Einsprache erhoben werden. Vorbehalten bleibt der Ausschluss der Einsprache gemäss Artikel 105<sup>a</sup> dieses Bundesgesetzes. Das weitere Rechtsmittelverfahren richtet sich nach Artikel 109 des Bundesgesetzes über die Unfallversicherung.
+
+### 3 Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz[^3_die_beschwerdeinstanz_gegenüber_raumwi-1].
+
+[^3_die_beschwerdeinstanz_gegenüber_raumwi-1]: GS VII B/1/1
 
 #### Art. 13** . . . . . . <a id="art-13"></a>
 
@@ -54,13 +56,7 @@ Arbeit, Unfallverhütung, Sicherheit techn. Einrichtungen und Geräte –  EG
 
 ### 2 Der Regierungsrat erlässt einen Gebührentarif.
 
-#### Art. 15 Strafverfahren Das Strafverfahren im Rahmen der Artikel 59, 60 und 61 des Arbeitsgesetzes, <a id="art-15"></a>
-
-#### Artikel 112 und 113 des Bundesgesetzes über die Unfallversicherung sowie <a id="art-112"></a> <a id="art-113"></a>
-
-#### Artikel 13 und 14 des Bundesgesetzes über die Sicherheit von technischen Einrichtungen und Geräten richtet sich nach der Strafprozessordnung des Kantons Glarus[^art_13-1]. <a id="art-13-2"></a> <a id="art-14-2"></a>
-
-[^art_13-1]: GS III F/1
+#### Art. 15** . . . . . . <a id="art-15"></a>
 
 #### Art. 16 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Einführungsgesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das Einführungsgesetz vom 1. Mai 1966 zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel. <a id="art-16"></a>
 
@@ -68,10 +64,24 @@ Arbeit, Unfallverhütung, Sicherheit techn. Einrichtungen und Geräte –  EG
 
 ## Datum des Inkrafttretens: 1. Januar 1993[^datum_des_inkrafttretens_1_januar_19932-1]
 
-[^datum_des_inkrafttretens_1_januar_19932-1]: B des RR vom 7. Dezember 1992
+[^datum_des_inkrafttretens_1_januar_19932-1]: B des RR vom 7. Dezember 1992 ** Aufgehoben LG 2. Mai 2010 per 1. Januar 2011
 
-** Aufgehoben LG 7. Mai 2006 persofort
+## VIII C/21/1
 
-Änderung des Einführungsgesetzes:
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 381)
 
-Art. 2, B. Artikel 3–11 (+), 12, 13 (+) in Kraft ab sofort (RVO)
+### Art. 12 Abs. 1 und 3 (n) in Kraft ab 1. Januar 2011 (Raumentwick- <a id="art-12-2"></a>
+
+lungs- und Baugesetz)
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 6 S. 407)
+
+### Art. 15 (+) in Kraft ab 1. Januar 2011 (EG StPO) <a id="art-15-2"></a>
+
+1.7. 2010–35
+
+** Aufgehoben LG 7. Mai 2006 per sofort
+
+Änderungen des Einführungsgesetzes:
+
+Art. 2, B. Artikel 3–11 (+), (12), 13 (+) in Kraft ab sofort (RVO)
