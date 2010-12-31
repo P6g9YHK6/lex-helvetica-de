@@ -4,7 +4,7 @@ nr: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EGKVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/865"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1998-03-23"
 in_force_since: "1998-08-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 865 Einführungsgesetz zum Bundesgesetz über die Krankenversicherung 
 
-## vom 23. März 1998* (Stand 1. August 2008)
+## vom 23. März 1998 * (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Mai 1997[^vom_23_märz_1998_stand_1_august_2008-1],[^vom_23_märz_1998_stand_1_august_2008-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 27. Mai 1997[^vom_23_märz_1998_stand_1_januar_2011-1],[^vom_23_märz_1998_stand_1_januar_2011-2]
 
 beschliesst:
 
-[^vom_23_märz_1998_stand_1_august_2008-1]: GR 1997 703
-[^vom_23_märz_1998_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_23_märz_1998_stand_1_januar_2011-1]: GR 1997 703
+[^vom_23_märz_1998_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines
 
@@ -30,9 +30,11 @@ beschliesst:
 
 <sup>1</sup> Das Gesetz regelt den Vollzug der obligatorischen Krankenpflegeversicherung und die Rechtspflege bei Streitigkeiten aus der sozialen Krankenversicherung und den Zusatzversicherungen.
 
-<sup>2</sup> Für die Kontrolle der obligatorischen Krankenpflegeversicherung im Sinn von Artikel 6 KVG[^art_1-1] und für die Prämienverbilligung im Sinn der Artikel 65 f. KVG gilt das Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^art_1-2].
+<sup>2</sup> Für die Kontrolle der obligatorischen Krankenpflegeversicherung im Sinn von Artikel 6 KVG[^art_1-1] und für die Prämienverbilligung im Sinn der Artikel 65 f. KVG gilt das Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^art_1-2] .
 
-<sup>3</sup> Die Voraussetzungen für die Gleichstellung der Ärzte und Ärztinnen mit einer kantonalen Bewilligung zur Führung einer Apotheke mit den zugelassenen Apothekern und Apothekerinnen (Art. 37 Abs. 3 KVG) sind im Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981[^art_1-3] geregelt. 2
+<sup>3</sup> Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a KVG gilt das Pflegefinanzierungsgesetz vom 13. September 2010 2
+
+<sup>4</sup> Die Voraussetzungen für die Gleichstellung der Ärzte und Ärztinnen mit einer kantonalen Bewilligung zur Führung einer Apotheke mit den zugelassenen Apothekern und Apothekerinnen (Art. 37 Abs. 3 KVG) sind im Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981[^art_1-3]  geregelt.
 
 [^art_1-1]: SR 832.10, Bundesgesetz über die Krankenversicherung vom 18. März 1994. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 
 [^art_1-2]: SRL Nr. 866
@@ -50,7 +52,9 @@ Aufgaben des Kantonsrates[^art_2-1] Der Kantonsrat ist zuständig für a. die Ge
 
 <sup>1</sup> Der Regierungsrat ist zuständig für alle Aufgaben, die das KVG und die sich darauf stützenden Erlasse der Kantonsregierung oder dem Kanton zuweisen. Weist das Bundesrecht eine Aufgabe dem Kanton zu, bleibt die Zuständigkeit anderer Vollzugsorgane aufgrund besonderer Bestimmungen vorbehalten.
 
-<sup>2</sup> Der Regierungsrat ist insbesondere zuständig für a. die Erarbeitung einer bedarfsgerechten Spital- und Pflegeheimversorgung (Art. 39 Abs. 1d und 3 KVG), b. die Erstellung einer Spital- und Pflegeheimliste (Art. 39 Abs. 1e und 3 KVG), c. die Bezeichnung einer Meldestelle für Leistungserbringer, die es ablehnen, Leistungen nach dem KVG zu erbringen (Art. 44 Abs. 2 KVG), d. die Sicherstellung der medizinischen Versorgung im Fall des Ausstandes von Leistungserbringern (Art. 45 KVG), e. die Genehmigung von Tarifverträgen zwischen Leistungserbringern oder deren Verbänden und Versicherern oder deren Verbänden (Art. 46 Abs. 4 KVG), f. die Festsetzung von Tarifen bei Fehlen eines Tarifvertrages zwischen Leistungserbringern oder deren Verbänden und Versicherern oder deren Verbänden (Art. 47 Abs. 1 und 2 KVG), g. die Verlängerung eines bestehenden Tarifvertrages zwischen Leistungserbringern oder deren Verbänden und Versicherern oder deren Verbänden (Art. 47 Abs. 3 KVG), h. die Festsetzung eines Rahmentarifs (Art. 48 Abs. 1–3 KVG), i. die Anordnung von Betriebsvergleichen zwischen Spitälern bzw. Pflegeheimen (Art. 49 Abs. 7 und Art. 50 KVG), k. die Anordnung ausserordentlicher Massnahmen zur Eindämmung der Kostenentwicklung (Art. 54 und 55 KVG). 3
+<sup>2</sup> Der Regierungsrat ist insbesondere zuständig für a. die Erarbeitung einer bedarfsgerechten Spital- und Pflegeheimversorgung (Art. 39 Abs. 1d und 3 KVG), b. die Erstellung einer Spital- und Pflegeheimliste (Art. 39 Abs. 1e und 3 KVG), c. die Bezeichnung einer Meldestelle für Leistungserbringer, die es ablehnen, Leistungen nach dem KVG zu erbringen (Art. 44 Abs. 2 KVG), d. die Sicherstellung der medizinischen Versorgung im Fall des Ausstandes von Leistungserbringern (Art. 45 KVG), e. die Genehmigung von Tarifverträgen zwischen Leistungserbringern oder deren Verbänden und Versicherern oder deren Verbänden (Art. 46 Abs. 4 KVG), f. die Festsetzung von Tarifen bei Fehlen eines Tarifvertrages zwischen Leistungserbringern oder deren Verbänden und Versicherern oder deren Verbänden (Art. 47 Abs. 1 und 2 KVG), g. die Verlängerung eines bestehenden Tarifvertrages zwischen Leistungserbringern oder deren Verbänden und Versicherern oder deren Verbänden (Art. 47 Abs. 3 KVG), 3
+
+h. die Festsetzung eines Rahmentarifs (Art. 48 Abs. 1–3 KVG), i. die Anordnung von Betriebsvergleichen zwischen Spitälern bzw. Pflegeheimen (Art. 49 Abs. 7 und Art. 50 KVG), k. die Anordnung ausserordentlicher Massnahmen zur Eindämmung der Kostenentwicklung (Art. 54 und 55 KVG).
 
 ### § 4 <a id="art-4"></a>
 
@@ -62,7 +66,7 @@ Aufgaben des Kantonsarztes oder der Kantonsärztin Der Kantonsarzt oder die Kant
 
 <sup>2</sup> Die zuständige Gemeinde übernimmt ausstehende Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung, Verzugszinse und Betreibungskosten, sofern deren Uneinbringlichkeit nachgewiesen ist. Der Regierungsrat regelt das Nähere in einer Verordnung. Er hört die Gemeinden vorher in geeigneter Weise an.
 
-<sup>3</sup> Die zuständige Gemeinde macht für übernommene Prämien den Anspruch auf Prämienverbilligung gemäss den §§ 8 Absatz 3 und 16 des Prämienverbilligungsgesetzes[^art_5-2] geltend. Für nicht durch Prämienverbilligung gedeckte, vom Gemeinwesen bezahlte Prämienausstände und Kosten gelten die Bestimmungen des Sozialhilfegesetzes vom 24. Oktober 1989[^art_5-3].
+<sup>3</sup> Die zuständige Gemeinde macht für übernommene Prämien den Anspruch auf Prämienverbilligung gemäss den §§ 8 Absatz 3 und 16 des Prämienverbilligungsgesetzes[^art_5-2] geltend. Für nicht durch Prämienverbilligung gedeckte, vom Gemeinwesen bezahlte Prämienausstände und Kosten gelten die Bestimmungen des Sozialhilfegesetzes vom 24. Oktober 1989[^art_5-3] .
 
 [^art_5-1]: Fassung gemäss Änderung des Prämienverbilligungsgesetzes vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201). 
 [^art_5-2]: SRL Nr. 866
@@ -72,9 +76,9 @@ Aufgaben des Kantonsarztes oder der Kantonsärztin Der Kantonsarzt oder die Kant
 
 ### § 6 Kantonales Versicherungsgericht <a id="art-6"></a>
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt als kantonales Versicherungsgericht Streitigkeiten der Versicherer unter sich oder mit Versicherten oder mit Dritten, welche die obligatorische Krankenpflegeversicherung und die freiwillige Taggeldversicherung betreffen (Art. 86 Abs. 1 KVG). Es beurteilt ferner Entscheide des Kantonsarztes oder der Kantonsärztin im Sinn von § 4 dieses Gesetzes.
+<sup>1</sup> Das Verwaltungsgericht beurteilt als kantonales Versicherungsgericht Streitigkeiten der Versicherer unter sich oder mit Versicherten oder mit Dritten, welche die obligatorische Krankenpflegeversicherung und die freiwillige Taggeldversicherung betreffen (Art. 86 Abs. 1 KVG). Es beurteilt ferner Entscheide des Kantonsarztes oder der Kantonsärztin im Sinn von § 4 dieses Gesetzes. 4
 
-<sup>2</sup> Es regelt das Verfahren im Rahmen von Artikel 87 KVG durch Verordnung. 4
+<sup>2</sup> Es regelt das Verfahren im Rahmen von Artikel 87 KVG durch Verordnung.
 
 ### § 7 Kantonales Schiedsgericht <a id="art-7"></a>
 
@@ -84,20 +88,17 @@ Aufgaben des Kantonsarztes oder der Kantonsärztin Der Kantonsarzt oder die Kant
 
 <sup>3</sup> Das Verwaltungsgericht regelt das Verfahren im Rahmen von Artikel 89 Absätze 5 und 6 KVG durch Verordnung.
 
-### § 8 Zivilgerichte <a id="art-8"></a>
+### § 8[^art_8-1] <a id="art-8"></a>
 
-<sup>1</sup> Die Zivilgerichte beurteilen Streitigkeiten zwischen Versicherern und Versicherten aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 12 Absatz 2 KVG.
+Zivilgerichte Die Bezirksgerichte beurteilen Streitigkeiten zwischen Versicherern und Versicherten aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 12 Absatz 2 KVG.
 
-<sup>2</sup> Soweit Artikel 47 Absätze 2 und 3 des Versicherungsaufsichtsgesetzes vom 23. Juni 1978[^art_8-1] keine Bestimmungen enthält, gelten diejenigen des Gesetzes über die Zivilprozessordnung (ZPO) vom 27. Juni 1994[^art_8-2]. Der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin und das Amtsgericht erledigen die Streitigkeiten nach den Vorschriften über den einfachen Prozess (§§ 220 ff. ZPO). 5
-
-[^art_8-1]: SR 961.01
-[^art_8-2]: SRL Nr. 260a
+[^art_8-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ## IV. Schlussbestimmungen
 
 ### § 9 <a id="art-9"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Gesetz über die Einführung des Bundesgesetzes über die Kranken- und Unfallversicherung vom 2. Juli 1968[^art_9-1], b. Gesetz über die obligatorische Krankenversicherung ausländischer Arbeitnehmer vom 14. Mai 1957[^art_9-2], c. Gesetz über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft vom 4. Oktober 1955[^art_9-3].
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Gesetz über die Einführung des Bundesgesetzes über die Kranken- und Unfallversicherung vom 2. Juli 1968[^art_9-1] , b. Gesetz über die obligatorische Krankenversicherung ausländischer Arbeitnehmer vom 14. Mai 1957[^art_9-2] , c. Gesetz über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft vom 4. Oktober 1955[^art_9-3] . 5
 
 [^art_9-1]: G XVII 351 (SRL Nr. 865)
 [^art_9-2]: G XV 218 (SRL Nr. 867)
@@ -105,10 +106,14 @@ Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Gesetz über die E
 
 ### § 10 <a id="art-10"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. August 1998 in Kraft. Es unterliegt dem fakultativen Referendum[^art_10-1].
+Inkrafttreten Das Gesetz tritt am 1. August 1998 in Kraft. Es unterliegt dem fakultativen Referendum[^art_10-1] .
 
 Luzern, 23. März 1998
 
 Im Namen des Grossen Rates Die Präsidentin: Rosie Bitterli Mucha Der Staatsschreiber: Viktor Baumeler
 
 [^art_10-1]: Die Referendumsfrist lief am 27. Mai 1998 unbenützt ab (K 1998 1410).
+
+<sup>5</sup> SRL Nr. 867 (G 2010 276)
+
+<sup>6</sup> Eingefügt durch Pflegefinanzierungsgesetz vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 276). Der bisherige Absatz 3 wurde neu zu Absatz 4. 
