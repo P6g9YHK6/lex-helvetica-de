@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [941.20](941.20%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Bundesgesetz vom 9. Juni 1977 über das Messwesen |  | 1978-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [941.20](941.20%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Bundesgesetz vom 9. Juni 1977 über das Messwesen |  | 1978-01-01 | 2011-01-01 ([AS 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
 | [941.201](941.201%20Verordnung%20des%20EJPD%20%C3%BCber%20L%C3%A4ngenmessmittel%20%28LMmV%29.md) | Verordnung des EJPD vom 19. März 2006 über Längenmessmittel (LMmV) | LMmV | 2006-10-30 | 2006-10-30 ([AS 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.210](941.210%20Messmittelverordnung%20%28MessMV%29.md) | Messmittelverordnung vom 15. Februar 2006 (MessMV) | MessMV | 2006-10-30 | 2011-01-01 ([AS 2010 4489](https://fedlex.data.admin.ch/eli/oc/2010/635)) |
 | [941.210.1](941.210.1%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20f%C3%BCr%20die%20Schallmessung.md) | Verordnung des EJPD vom 24. September 2010 über Messmittel für die Schallmessung |  | 2011-01-01 | 2011-01-01 ([AS 2010 4501](https://fedlex.data.admin.ch/eli/oc/2010/639)) |
