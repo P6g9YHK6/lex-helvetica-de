@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [166.1](166.1%20Dekret%20betreffend%20die%20Taggelder%20und%20Reiseentsch%C3%A4digungen%20in%20der%20Gerichts-%20und%20Justizverwaltung%20%28EnRD%29.md) | Dekret betreffend die Taggelder und Reiseentschädigungen in der Gerichts- und Justizverwaltung | EnRD | 2005-09-01 | 2009-01-01 |
+| [166.1](166.1%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Richterinnen%20und%20Richter%20%28EnRD%29.md) | Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter | EnRD | 2005-09-01 | 2011-01-01 |
 | [166.21](166.21%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Mitglieder%20der%20Anwalts-%20und%20Notariatspr%C3%BCfungskommission%20%28EMPV%29.md) | Verordnung über die Entschädigung der Mitglieder der Anwalts- und Notariatsprüfungskommission | EMPV | 1995-03-01 | 2007-01-01 |
