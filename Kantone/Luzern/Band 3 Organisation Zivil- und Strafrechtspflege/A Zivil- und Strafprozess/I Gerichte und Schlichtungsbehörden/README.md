@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [260](260%20Gesetz%20%C3%BCber%20die%20Gerichtsorganisation%20%28GOG%29.md) | Gesetz über die Gerichtsorganisation | GOG | 2006-01-01 | 2010-01-01 |
+| [260](260%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichte%20und%20Beh%C3%B6rden%20in%20Zivil-%20und%20Strafverfahren%20%28OGB%29.md) | Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren | OGB | 2006-01-01 | 2011-01-01 ([LU 2010-39](https://srl.lu.ch/api/de/change_documents/file_dictionaries/430/pdf_file)) |
 | [261](261%20Kantonsratsbeschluss%20%C3%BCber%20die%20Sitze%20der%20Gerichte%20und%20Schlichtungsbeh%C3%B6rden%20und%20die%20Einteilung%E2%80%A6.md) | Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke |  | 2011-01-01 | 2011-01-01 ([LU 2010-41](https://srl.lu.ch/api/de/change_documents/file_dictionaries/432/pdf_file)) |
 | [262](262%20Verordnung%20%C3%BCber%20die%20Verwaltung%20und%20Aufbewahrung%20von%20gerichtlichen%20Akten%20%28Justizverordnung%2C%20JusV%29.md) | Verordnung über die Verwaltung und Aufbewahrung von gerichtlichen Akten | Justizverordnung, JusV | 2004-01-01 | 2004-01-01 ([LU 2004-2](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1104/pdf_file)) |
 | [263](263%20Gesetz%20%C3%BCber%20die%20Schlichtungsbeh%C3%B6rde%20f%C3%BCr%20Miete%20und%20Pacht%20%28GSMP%29.md) | Gesetz über die Schlichtungsbehörde für Miete und Pacht | GSMP | 2008-08-01 | 2008-08-01 ([LU 2010-39](https://srl.lu.ch/api/de/change_documents/file_dictionaries/430/pdf_file)) |
