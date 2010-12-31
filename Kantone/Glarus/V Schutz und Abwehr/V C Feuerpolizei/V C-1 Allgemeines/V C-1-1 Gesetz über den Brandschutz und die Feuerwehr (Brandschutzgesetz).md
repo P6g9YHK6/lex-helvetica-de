@@ -4,7 +4,7 @@ nr: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 short: "Brandschutzgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.1"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-01-01"
@@ -19,51 +19,67 @@ Kanton Glarus
 
 ## Gesetz über den Brandschutz und die Feuerwehr
 
-## (Brandschutzgesetz)
+(Brandschutzgesetz)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
-### Art. 1 I. Allgemeines Zweck Dieses Gesetz bezweckt, Menschen, Tiere und Sachen sowie die Umwelt vor Feuer-, Elementar- und andern Schadenereignissen zu schützen. <a id="art-1"></a>
+### Art. 1 I. Allgemeines <a id="art-1"></a>
 
-### Art. 2 Funktionsbezeichnung Die in diesem Gesetz genannten Funktionen (Eigentümer, Vertreter, Verursacher, Kaminfeger, Feuerwehrinspektor, Feuerwehrinstruktor, Einsatzleiter usw.) beziehen sich stets auf beide Geschlechter. <a id="art-2"></a>
+Zweck
 
-### Art. 3* Fachstelle für Brandschutz und Feuerwehr <a id="art-3"></a>
+Dieses Gesetz bezweckt, Menschen, Tiere und Sachen sowie die Umwelt vor Feuer-, Elementar- und andern Schadenereignissen zu schützen.
 
-### 1 Der Kanton führt eine Fachstelle für Brandschutz und Feuerwehr, die mit dem Vollzug der Massnahmen gemäss diesem Gesetz betraut ist.
+### Art. 2 Funktionsbezeichnung <a id="art-2"></a>
 
-### 2 Der Regierungsrat bestimmt die organisatorische Zuordnung der Fachstelle und die Aufsicht. Er kann die Führung der Fachstelle der Kantonalen Sachversicherung übertragen.
+Die in diesem Gesetz genannten Funktionen (Eigentümer, Vertreter, Ver - ursacher, Kaminfeger, Feuerwehrinspektor, Feuerwehrinstruktor, Einsatz - leiter usw.) beziehen sich stets auf beide Geschlechter.
 
-#### Art. 4 Grundsatz <a id="art-4"></a>
+### Art. 3* <a id="art-3"></a>
 
-### 1 Die Fachstelle sorgt zusammen mit den Gemeinden dafür, dass eine wirksame Schadenverhütung und -bekämpfung gewährleistet ist.
+Fachstelle für Brandschutz und Feuerwehr
 
-### 2 Sie sorgt für die entsprechende Ausbildung der zuständigen Organe.
+<sup>1</sup> Der Kanton führt eine Fachstelle für Brandschutz und Feuerwehr, die mit dem Vollzug der Massnahmen gemäss diesem Gesetz betraut ist.
 
-#### Art. 5** . . . . . . <a id="art-5"></a>
+<sup>2</sup> Die Fachstelle Brandschutz und Feuerwehr wird von der Kantonalen  Sach - versicherung geführt.
 
-#### Art. 6 Zuständigkeit der Gemeinden Im Rahmen dieses Gesetzes obliegen den Gemeinden alle Massnahmen, die nicht vom Kanton wahrgenommen werden. <a id="art-6"></a>
+### Art. 4 Grundsatz <a id="art-4"></a>
+
+<sup>1</sup> Die Fachstelle sorgt zusammen mit den Gemeinden dafür, dass eine wirksame Schadenverhütung und -bekämpfung gewährleistet ist.
+
+<sup>2</sup> Sie sorgt für die entsprechende Ausbildung der zuständigen Organe.
+
+### Art. 5** <a id="art-5"></a>
+
+. . . . . .
+
+### Art. 6 Zuständigkeit der Gemeinden <a id="art-6"></a>
+
+Im Rahmen dieses Gesetzes obliegen den Gemeinden alle Massnahmen, die nicht vom Kanton wahrgenommen werden.
 
 ## V C/1/1
 
 ### Art. 7 Sorgfaltspflicht <a id="art-7"></a>
 
-### 1 Jedermann hat im Umgang mit Wärme, Licht und anderen Energiearten, ganz besonders im Umgang mit Feuer, offenen Flammen und Raucherwaren sowie mit feuergefährlichen Stoffen und Waren und deren Lagerung die notwendige Sorgfalt walten zu lassen. Die Sorgfaltspflicht umfasst auch den Unterhalt von Gebäuden, Anlagen und Geräten, um sie vor Schaden zu bewahren.
+<sup>1</sup> Jedermann hat im Umgang mit Wärme, Licht und anderen Energiearten, ganz besonders im Umgang mit Feuer, offenen Flammen und Raucherwaren sowie mit feuergefährlichen Stoffen und Waren und deren Lagerung die notwendige Sorgfalt walten zu lassen. Die Sorgfaltspflicht umfasst auch den Unterhalt von Gebäuden, Anlagen und Geräten, um sie vor Schaden zu bewahren.
 
-### 2 Allen kantonalen und kommunalen Organen der Schadenverhütung und -bekämpfung ist die Ausübung ihrer Tätigkeiten zu ermöglichen.
+<sup>2</sup> Allen kantonalen und kommunalen Organen der Schadenverhütung und -bekämp fung ist die Ausübung ihrer Tätigkeiten zu ermöglichen.
 
 ## II. Schadenverhütung
 
 ### 1. Schutzmassnahmen
 
-#### Art. 8 Grundsatz Gebäude, Anlagen und Betriebseinrichtungen sind so zu erstellen, zu betreiben und zu unterhalten, dass Feuerschäden bestmöglich verhütet werden. Die Sicherheit von Mensch und Tier ist in erster Linie zu gewährleisten. <a id="art-8"></a>
+#### Art. 8 Grundsatz <a id="art-8"></a>
 
-#### Art. 9 Aufgaben der Fachstelle Im Rahmen der Schadenverhütung nimmt die Fachstelle insbesondere folgende Aufgaben wahr: a. Festlegung brandschutztechnischer Auflagen im Rahmen von Baubewilligungs-, Plangenehmigungs- sowie Betriebs- und Gewerbebewilligungsverfahren unter Berücksichtigung der wirtschaftlichen Verhältnismässigkeit; b. Brandschutzkontrollen von Gebäuden, Anlagen und Einrichtungen; c. Ausbildung der Vollzugsorgane; d. Beratung von Bauherrschaft und Baufachleuten in brandschutztechnischen Belangen; e. Information der Öffentlichkeit über die Schadenverhütung. <a id="art-9"></a>
+Gebäude, Anlagen und Betriebseinrichtungen sind so zu erstellen, zu betreiben und zu unterhalten, dass Feuerschäden bestmöglich verhütet werden. Die Sicherheit von Mensch und Tier ist in erster Linie zu gewährleisten.
+
+#### Art. 9 Aufgaben der Fachstelle <a id="art-9"></a>
+
+Im Rahmen der Schadenverhütung nimmt die Fachstelle insbesondere folgende Aufgaben wahr: a. Festlegung brandschutztechnischer Auflagen im Rahmen von Baubewilligungs-, Plangenehmigungs- sowie Betriebs- und Gewerbebewilligungsverfahren unter Berücksichtigung der wirtschaftlichen Verhältnismässigkeit; b. Brandschutzkontrollen von Gebäuden, Anlagen und Einrichtungen; c. Ausbildung der Vollzugsorgane; d. Beratung von Bauherrschaft und Bau fachleuten in brandschutztechnischen Belangen; e. Information der Öffentlichkeit über die Schadenverhütung.
 
 #### Art. 10 Schutzmassnahmen <a id="art-10"></a>
 
-### 1 Die Schutzmassnahmen umfassen bauliche, technische, betriebliche und organisatorische Massnahmen.
+<sup>1</sup> Die Schutzmassnahmen umfassen bauliche, technische, betriebliche und organisatorische Massnahmen.
 
-### 2 Für Art und Umfang der zu treffenden Schutzmassnahmen sind insbesondere massgebend: a. Zweckbestimmung und Bauart des Gebäudes, seine Lage und Zugänglichkeit für die Schadenbekämpfung;
+<sup>2</sup> Für Art und Umfang der zu treffenden Schutzmassnahmen sind insbesondere massgebend: a. Zweckbestimmung und Bauart des Gebäudes, seine Lage und Zugänglichkeit für die Schadenbekämpfung;
 
 ## V C/1/1
 
@@ -303,7 +319,7 @@ Mittelverwendung durch die Fachstelle
 
 <sup>1</sup> Die Fachstelle verwendet ihre Mittel für: a. Personal- und Verwaltungskosten; b. Anschaffung von kantonalen Feuerwehrmitteln; c. die zentrale Aus- und Weiterbildung von Feuerwehrdienstleistenden; d. den Solidaritätsausgleich; e. besondere Aufwendungen, die der Schadenverhütung und -bekämpfung dienen.
 
-<sup>2</sup> Betriebs- und Unterhaltskosten von kantonalen Feuerwehrmitteln können den Feuerwehren nach Verursacherprinzip in Rechnung gestellt werden. Verbleibende Betriebsdefizite werden durch die Fachstelle ausgeglichen. Die Fachstelle erlässt ein Reglement.
+<sup>2</sup> Betriebs- und Unterhaltskosten von kantonalen Feuerwehrmitteln können den Feuerwehren nach Verursacherprinzip in Rechnung gestellt werden. Ver bleibende Betriebsdefizite werden durch die Fachstelle ausgeglichen. Die Fachstelle erlässt ein Reglement.
 
 <sup>3</sup> Die Fachstelle richtet Beiträge aus an: a. die Anschaffung von Feuerwehrausrüstungen, -geräten und -fahrzeugen; b. den Bau von Feuerwehrmagazinen; c. den Ausbau und die Verbesserung von Löschwasserversorgungen; d. die freiwillige Verbesserung des Brandschutzes in Gebäuden; e. Institutionen und Personen, die auf dem Gebiet der Schadenverhütung und -bekämpfung tätig sind.
 
@@ -315,7 +331,7 @@ Mittelverwendung durch die Feuerwehr
 
 <sup>1</sup> Die Gemeinden betreiben mit ihren Mitteln die Feuerwehren. Sie führen dazu eine Spezialfinanzierung.
 
-<sup>2</sup> Finanzierungsüberschüsse sind für die Verzinsung und Rückzahlung von getätigten Investitionen zu verwenden oder der Reserve Verpflichtung Spezialfinanzierung Feuerwehr zuzuführen.
+<sup>2</sup> Finanzierungsüberschüsse sind für die Verzinsung und Rückzahlung von getätigten Investitionen zu verwenden oder der Reserve Verpflichtung Spezial finanzierung Feuerwehr zuzuführen.
 
 <sup>3</sup> Finanzierungsdefizite werden gemäss folgender Reihenfolge ausgeglichen: a. durch die Reserve Verpflichtung Spezialfinanzierung Feuerwehr; b. durch den Solidaritätsausgleich; c. durch die Laufende Rechnung der Gemeinden.
 
@@ -323,7 +339,7 @@ Mittelverwendung durch die Feuerwehr
 
 <sup>5</sup> Die Gemeinden erstellen Budget und Rechnung für die Feuerwehr nach Massgabe der Vorschriften des Gemeindehaushaltgesetzes[^art_46-1] sowie nach den Vorgaben des Feuerwehrinspektorates.
 
-[^art_46-1]: GS VI A/1/3 1.7. 2008–33
+[^art_46-1]: GS VI A/1/3 1.7. 2010–35
 
 ## V C/1/1
 
@@ -333,9 +349,11 @@ Mittelverwendung durch die Feuerwehr
 
 Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz.
+<sup>1</sup> Gegen Verfügungen der Kantonalen Sachversicherung bzw. der Fachstelle oder des Feuerwehrinspektorates, die gestützt auf dieses Gesetz ergehen, kann bei dieser innert 30 Tagen nach Zustellung Einsprache erhoben werden. Die Einsprache muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige Beweismittel sind beizulegen oder zu bezeichnen. Im Übrigen richtet sich das Verfahren nach Artikel 82 des  Ver - waltungsrechtspflegegesetzes.
 
-<sup>2</sup> Ist die Führung der Fachstelle oder der Einzug der Brandschutzabgabe der Kantonalen Sachversicherung übertragen, so ist deren Verwaltungskommission die Beschwerdeinstanz gegen die Verfügungen der Fachstelle, des Feuerwehrinspektorates und der Geschäftsleitung der Kantonalen Sachversicherung im übertragenen Bereich. Die Beschwerdeentscheide der Verwaltungskommission unterliegen der Beschwerde an das Verwaltungsgericht.
+<sup>2</sup> Gegen den Einspracheentscheid kann innert 30 Tagen nach Zustellung Beschwerde beim Verwaltungsgericht geführt werden.
+
+<sup>3</sup> Die Einspracheentscheide betreffend Beiträge gemäss Artikel 45 Absatz 3 sind nicht an das Verwaltungsgericht weiterziehbar.
 
 ### Art. 48* <a id="art-48"></a>
 
@@ -345,9 +363,9 @@ Strafbestimmungen
 
 <sup>2</sup> Disziplinarische Massnahmen der zuständigen Behörde bleiben vorbehalten.
 
-## Vl. Übergangs- und Schlussbestimmungen
+### Art. 49 Vl. Übergangs- und Schlussbestimmungen <a id="art-49"></a>
 
-### Art. 49 Übergangsbestimmung <a id="art-49"></a>
+Übergangsbestimmung
 
 <sup>1</sup> Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder einem neuen Zweck zugeführt, müssen sie, soweit zumutbar, den neuen Vorschriften angepasst werden.
 
@@ -355,13 +373,13 @@ Strafbestimmungen
 
 <sup>3</sup> Von der Feuerwehrpflicht befreit sind diejenigen Personen, die aufgrund des bisherigen Rechtes aus der Feuerwehrpflicht entlassen wurden.
 
+## V C/1/1
+
 ### Art. 50* <a id="art-50"></a>
 
 Aufhebung bisherigen Rechts
 
 Das Gesetz vom 6. Mai 1979 über den Brandschutz und die Feuerwehr wird aufgehoben.
-
-## V C/1/1
 
 ### Art. 51* <a id="art-51"></a>
 
@@ -371,6 +389,8 @@ Dieses Gesetz tritt auf den 1. Januar 1996 in Kraft.
 
 ** Aufgehoben LG 7. Mai 2006 per sofort
 
+<sup>1</sup> GS VII B/1/1
+
 Änderungen des Gesetzes:
 
 Art. (16), 17, 18 Abs.1 und 2, 19 Abs.1, 21, 22, 25 bisher zu 23, 24, 25,
@@ -379,10 +399,16 @@ Art. (16), 17, 18 Abs.1 und 2, 19 Abs.1, 21, 22, 25 bisher zu 23, 24, 25,
 
 zu (47), 41 bisher zu 48, 42 bisher zu 49, 43 bisher zu 50, 44 bisher
 
-Art. 3, 5 (+), 16 Abs. 1 und 3, 20, 22 Abs. 3, 32, 33, 40 Abs. 2, 45
+Art. (3), 5 (+), 16 Abs. 1 und 3, 20, 22 Abs. 3, 32, 33, 40 Abs. 2, 45
 
 Abs.4, (47) in Kraft ab sofort (RVO)
 
-Art. 47 in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangs-
+Art. (47) in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangs-
 
 bestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521
+
+Art. (47 Abs. 1 und 3 [n]) in Kraft ab 1. Juli 2011 (Raumentwicklungs-
+
+und Bau gesetz)
+
+Art. 3 Abs. 2, 47 in Kraft ab 1. Januar 2011 (Sachversicherungs -
