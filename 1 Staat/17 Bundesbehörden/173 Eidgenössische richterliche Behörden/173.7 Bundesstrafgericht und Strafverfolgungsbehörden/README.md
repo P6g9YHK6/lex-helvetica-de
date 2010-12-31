@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [173.712.24](173.712.24%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20Aufsichtsbeh%C3%B6rde%E2%80%A6.md) | Verordnung der Bundesversammlung vom 1. Oktober 2010 über die Organisation und die Aufgaben der Aufsichtsbehörde über die Bundesanwaltschaft |  | 2011-01-01 | 2011-01-01 ([AS 2010 4549](https://fedlex.data.admin.ch/eli/oc/2010/652)) |
 | [173.712.243](173.712.243%20Reglement%20der%20Aufsichtsbeh%C3%B6rde%20%C3%BCber%20die%20Bundesanwaltschaft.md) | Reglement vom 4. November 2010 der Aufsichtsbehörde über die Bundesanwaltschaft |  | 2011-01-01 | 2011-01-01 ([AS 2010 5801](https://fedlex.data.admin.ch/eli/oc/2010/823)) |
 | [173.713.1](173.713.1%20Reglement%20f%C3%BCr%20die%20eidgen%C3%B6ssischen%20Untersuchungsrichter%20und%20Untersuchungsrichterinnen.md) | Reglement vom 25. Mai 2004 für die eidgenössischen Untersuchungsrichter und Untersuchungsrichterinnen |  | 2004-08-01 | 2004-08-01 ([AS 2004 3305](https://fedlex.data.admin.ch/eli/oc/2004/428)) |
+| [173.713.151](173.713.151%20Reglement%20des%20Bundesstrafgerichts%20%C3%BCber%20die%20Nebenbesch%C3%A4ftigungen%20und%20%C3%B6ffentlichen%20%C3%84mter%20seiner%E2%80%A6.md) | Reglement des Bundesstrafgerichts vom 28. September 2010 über die Nebenbeschäftigungen und öffentlichen Ämter seiner Mitglieder (Nebenbeschäftigungsreglement Bundesstrafgericht, BStGerNR) | BStGerNR | 2011-01-01 | 2011-01-01 ([AS 2010 5805](https://fedlex.data.admin.ch/eli/oc/2010/824)) |
