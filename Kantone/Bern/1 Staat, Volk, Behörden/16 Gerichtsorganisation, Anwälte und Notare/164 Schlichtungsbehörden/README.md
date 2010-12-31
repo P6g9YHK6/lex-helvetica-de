@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [164.211](164.211%20Gesch%C3%A4ftsreglement%20der%20regionalen%20Schlichtungsbeh%C3%B6rde%20Berner%20Jura-Seeland%20%28GeschR%20SB%20BJS%29.md) | Geschäftsreglement der regionalen Schlichtungsbehörde Berner Jura-Seeland | GeschR SB BJS | 2011-01-01 | 2011-01-01 |
+| [164.212](164.212%20Gesch%C3%A4ftsreglement%20der%20regionalen%20Schlichtungsbeh%C3%B6rde%20Emmental-Oberaargau%20%28GeschR%20SB%20EO%29.md) | Geschäftsreglement der regionalen Schlichtungsbehörde Emmental-Oberaargau | GeschR SB EO | 2011-01-01 | 2011-01-01 |
