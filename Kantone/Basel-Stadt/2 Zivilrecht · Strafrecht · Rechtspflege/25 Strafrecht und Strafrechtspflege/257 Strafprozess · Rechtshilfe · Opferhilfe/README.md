@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [257.110](257.110%20Verordnung%20%C3%BCber%20die%20Verfolgung%20von%20Straftaten%20im%20Verzeigungsverfahren.md) | Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren |  | 2005-07-01 | 2010-03-07 |
 | [257.115](257.115%20Verordnung%20%C3%BCber%20die%20direkte%20Erhebung%20von%20Bussen%E2%80%A6%20%28Baselst%C3%A4dtische%20Ordnungsbussenverordnung%29.md) | Verordnung über die direkte Erhebung von Bussen für Übertretungen des baselstädtischen Rechts | Baselstädtische Ordnungsbussenverordnung | 2006-01-01 | 2007-07-01 |
 | [257.120](257.120%20Verordnung%20%C3%BCber%20die%20Befugnisse%20innerhalb%20der%20Staatsanwaltschaft.md) | Verordnung über die Befugnisse innerhalb der Staatsanwaltschaft |  | 1998-01-01 | 2009-01-01 |
-| [257.130](257.130%20Verordnung%20%C3%BCber%20die%20erkennungsdienstliche%20Behandlung%20gem%C3%A4ss%20%C2%A7%2076%20der%20Strafprozessordnung.md) | Verordnung über die erkennungsdienstliche Behandlung gemäss § 76 der Strafprozessordnung |  | 1998-01-01 | 2005-12-22 |
 | [257.140](257.140%20Verordnung%20%C3%BCber%20das%20Informatiksystem%20der%20Staatsanwaltschaft.md) | Verordnung über das Informatiksystem der Staatsanwaltschaft |  | 2005-12-22 | 2006-12-10 |
 | [257.500](257.500%20Jugendstrafprozessordnung%20%28EG%20JStPO%29.md) | Jugendstrafprozessordnung | EG JStPO | 1999-10-01 | 2007-01-01 |
 | [257.800](257.800%20Grossratsbeschluss%20betreffend%20Beitritt%20des%20Kantons%20Basel-Stadt%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%E2%80%A6.md) | Grossratsbeschluss betreffend Beitritt des Kantons Basel-Stadt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1993-11-28 | 1993-11-28 |
