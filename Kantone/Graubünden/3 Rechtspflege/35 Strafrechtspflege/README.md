@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [350.140](350.140%20Verordnung%20%C3%BCber%20das%20Strafregister%20und%20die%20Leumundszeugnisse.md) | Verordnung über das Strafregister und die Leumundszeugnisse |  | 1992-09-01 | 2007-04-01 |
 | [350.150](350.150%20Verordnung%20zur%20DNA-Profil-Gesetzgebung%20des%20Bundes.md) | Verordnung zur DNA-Profil-Gesetzgebung des Bundes |  | 2008-01-01 | 2010-01-01 |
 | [350.200](350.200%20Verordnung%20%C3%BCber%20die%20Kosten%20im%20Strafverfahren.md) | Verordnung über die Kosten im Strafverfahren |  | 2001-01-01 | 2001-01-01 |
+| [350.210](350.210%20Verordnung%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren%20in%20Strafverfahren%20%28VGS%29.md) | Verordnung über die Gerichtsgebühren in Strafverfahren | VGS | 2011-01-01 | 2011-01-01 ([GR 2010-062](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2323/pdf_file)) |
 | [350.230](350.230%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20und%20Entsch%C3%A4digung%20der%20im%20Strafverfahren%20mitwirkenden%20Personen%20sowie%E2%80%A6.md) | Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen |  | 2002-08-13 | 2009-04-01 |
 | [350.250](350.250%20Verordnung%20%C3%BCber%20die%20schriftliche%20Mitteilung%20von%20Strafentscheiden.md) | Verordnung über die schriftliche Mitteilung von Strafentscheiden |  | 2004-02-15 | 2010-01-01 |
 | [350.320](350.320%20Vollziehungsverordnung%20zum%20Bundesgesetz%E2%80%A6%20%28Sprengstoffgesetz%2C%20GVV%20zum%20Sprengstoffgesetz%29.md) | Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977 | GVV zum Sprengstoffgesetz | 1995-02-28 | 2007-01-01 |
