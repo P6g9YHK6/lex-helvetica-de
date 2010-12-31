@@ -4,141 +4,275 @@ nr: "IX D/4/1"
 title: "Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen"
 short: "Strukturverbesserungsverordnung; kant. SVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.4.1"
-version_date: "2006-05-07"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2014-12-16"
 in_force_since: "2003-02-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen
 
-# IX D/4/1
+Vom 28.01.2003 (Stand 01.01.2011)
 
-2003
+Der Regierungsrat,
 
-## Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1] sowie die Artikel 25 Absatz 4 und 29 Absatz 2 des Einführungsgesetzes vom 7. Mai 2000 zum Bundesgesetz über die Landwirtschaft (Kantonales Landwirtschaftsgesetz; Einführungsgesetz; EG)[^preamble-2],
 
-(Erlassen vom Regierungsrat am 28. Januar 2003)
+verordnet:
 
-## Der Regierungsrat, gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^der_regierungsrat-1] sowie die Arti-
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-2]: GS [IX D/1/1](https://gesetze.gl.ch/data/IX-D.1.1/de)
 
-[^der_regierungsrat-1]: GS I A/1/1
+## 1. Gegenstand und Geltungsbereich
 
-## kel 25 Absatz 4 und 29 Absatz 2 des Einführungsgesetzes vom 7. Mai 2000 zum Bundesgesetz über die Landwirtschaft (Kantonales Landwirtschaftsgesetz; Einführungsgesetz; EG)[^kel_25_absatz_4_und_29_absatz_2_des_einf-1],
+### Art. 1 Gegenstand <a id="art-1"></a>
 
-[^kel_25_absatz_4_und_29_absatz_2_des_einf-1]: GS IX D/1/1 7.5.2006–30/31
+<sup>1</sup> Die Verordnung regelt die Förderung von landwirtschaftlichen Strukturverbesserungen im Sinne der Artikel 87ff. des Landwirtschaftsgesetzes (LwG) und der Artikel 24ff. des Einführungsgesetzes durch Investitionshilfen sowie die sozialen Begleitmassnahmen im Sinne der Artikel 78ff. LwG und der Artikel 22f. des Einführungsgesetzes.
 
-## verordnet:
+<sup>2</sup> Die nachfolgenden Bestimmungen beziehen sich ausschliesslich auf Massnahmen, für die um eine Investitionshilfe oder um eine Betriebshilfe nachgesucht wird.
 
-## 1. Abschnitt: Gegenstand und Geltungsbereich
+### Art. 2 Förderungsbereiche <a id="art-2"></a>
 
-### Art. 1 Gegenstand 1 Die Verordnung regelt die Förderung von landwirtschaftlichen Strukturverbesserungen im Sinne der Artikel 87ff. des Landwirtschaftsgesetzes (LwG) und der Artikel 24ff. des Einführungsgesetzes durch Investitionshilfen sowie die sozialen Begleitmassnahmen im Sinne der Artikel 78ff. LwG und der Artikel 22f. des Einführungsgesetzes. 2 Die nachfolgenden Bestimmungen beziehen sich ausschliesslich auf Massnahmen, für die um eine Investitionshilfe oder um eine Betriebshilfe nachgesucht wird. <a id="art-1"></a>
+<sup>1</sup> Der Kanton unterstützt Strukturverbesserungsmassnahmen, soweit sie die Voraussetzungen für eine Förderung nach den entsprechenden Bestimmungen des Bundes erfüllen (Art. 24 EG), sowie freiwillige Massnahmen zur Behebung von nicht versicherbaren Elementarschäden an Kulturland oder an landwirtschaftlichen Anlagen, falls sie nicht angemessen durch Leistungen Dritter mitfinanziert werden (Art. 26 Abs. 2 Bst. b EG).
 
-### Art. 2 Förderungsbereiche 1 Der Kanton unterstützt Strukturverbesserungsmassnahmen, soweit sie die Voraussetzungen für eine Förderung nach den entsprechenden Bestimmungen des Bundes erfüllen (Art. 24 EG), sowie freiwillige Massnahmen zur Behebung von nicht versicherbaren Elementarschäden an Kulturland oder an landwirtschaftlichen Anlagen, falls sie nicht angemessen durch Leistungen Dritter mitfinanziert werden (Art. 26 Abs. 2 Bst. b EG). 2 Die Förderung der Strukturverbesserungen bezieht sich auf Massnahmen innerhalb des Kantons Glarus. 3 Erstreckt sich ein Strukturverbesserungsunternehmen über das Kantonsgebiet hinaus, erfordert dies die Koordination mit dem betreffenden Nachbarkanton und die Abgrenzung des Unterstützungsperimeters im Sinne von Absatz 2. <a id="art-2"></a>
+<sup>2</sup> Die Förderung der Strukturverbesserungen bezieht sich auf Massnahmen innerhalb des Kantons Glarus.
 
-### IX D/4/1
+<sup>3</sup> Erstreckt sich ein Strukturverbesserungsunternehmen über das Kantonsgebiet hinaus, erfordert dies die Koordination mit dem betreffenden Nachbarkanton und die Abgrenzung des Unterstützungsperimeters im Sinne von Absatz 2.
 
-### 4 Die Förderung der sozialen Begleitmassnahmen erfolgt durch die Gewährung von zinslosen Betriebshilfedarlehen, für die der Bund finanzielle Mittel einsetzt und eine angemessene finanzielle Beteiligung des Kantons voraussetzt. 5 Die Förderung der sozialen Begleitmassnahmen bezieht sich auf Gesuchsteller oder Gesuchstellerinnen mit Wohnsitz im Kanton Glarus.
+<sup>4</sup> Die Förderung der sozialen Begleitmassnahmen erfolgt durch die Gewährung von zinslosen Betriebshilfedarlehen, für die der Bund finanzielle Mittel einsetzt und eine angemessene finanzielle Beteiligung des Kantons voraussetzt.
 
-## 2. Abschnitt: Zuständigkeiten
+<sup>5</sup> Die Förderung der sozialen Begleitmassnahmen bezieht sich auf Gesuchsteller oder Gesuchstellerinnen mit Wohnsitz im Kanton Glarus.
 
-### Art. 3* Departement für Volkswirtschaft und Inneres 1 Das Departement für Volkswirtschaft und Inneres bezeichnet den Sekretär oder die Sekretärin der Kommission für Strukturverbesserungen und Betriebshilfe. 2 Es kann mit dem Zahlungsverkehr und der Rechnungsführung bei den Investitionskrediten und der Betriebshilfe Dritte beauftragen. <a id="art-3"></a>
+## 2. Zuständigkeiten
 
-### Art. 4* Kommission für Strukturverbesserungen und Betriebshilfe 1 Die Kommission für Strukturverbesserungen und Betriebshilfe (nachfolgend als Kommission bezeichnet) ist zuständig für: a. den Erlass von ergänzenden Verfahrensbestimmungen wie bezüglich Gesuchseinreichung, Projektierung, Bauausführung, Abrechnung und Sicherung der Werke; b. die Genehmigung von Strukturverbesserungsprojekten sowie wesentlichen nachträglichen Projektänderungen; c. die Genehmigung von Neuzuteilungen bei Landumlegungen und Pachtlandarrondierungen; d. Vorbescheide und Entscheide über die Zusicherung von kantonalen Strukturverbesserungsbeiträgen und die Festsetzung von entsprechenden Auflagen und Bedingungen; e. Vorbescheide und Entscheide über die Zusicherung von Investitionskrediten und Betriebshilfedarlehen mit zugehörigen Rückzahlungsfristen, Auflagen und Bedingungen. Vorbehalten bleibt die Genehmigung von Zusicherungen von Investitionskrediten und Betriebshilfedarlehen über dem Grenzbetrag durch das zuständige Bundesamt (Art. 81 und 108 LwG); f. die Bewilligung von Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot (Art. 102 Abs. 3 LwG); g. die Regelung der Organisation für die Kontrolle des Verbots der Zweckentfremdung und der Zerstückelung (Art. 102 LwG) sowie der Überwachung des Unterhalts und der Bewirtschaftung (Art. 103 LwG); h. Entscheide über die Rückerstattung von Beiträgen des Bundes und des Kantons bei Zweckentfremdung oder Zerstückelung (Art.102 Abs. 2 und 3 <a id="art-4"></a>
+### Art. 3 Departement Volkswirtschaft und Inneres <a id="art-3"></a>
 
-### LwG), bei grober Vernachlässigung der Bewirtschaftung oder des Unterhalts oder der sachgemässen Pflege (Art.103 Abs. 2 LwG), bei gewinnbringender Veräusserung (Art. 91 Abs. 1 Bst. a LwG) oder aus andern Gründen (Art. 39 Strukturverbesserungsverordnung); i. die Rückforderung mit Verzinsung (Art. 82 LwG) und den Widerruf (Art. 83 LwG) von Betriebshilfedarlehen; k. die Rückforderung mit Verzinsung von Investitionskrediten (Art. 91 Abs. 1 Bst. b LwG) und den Widerruf von Investitionskrediten (Art. 109 Abs. 1 LwG) oder die Festsetzung der Verzinsung (Art. 109 Abs. 2 LwG). 2 Der Vollzug der Kommissionsbeschlüsse obliegt dem Sekretär oder der Sekretärin der Kommission. 3 Verfügungen, Grundpfandverschreibungen, Anmeldungen von Grundbuchanmerkungen sowie Zahlungsaufträge sind vom Vorsitzenden oder der Vorsitzenden und vom Sekretär oder der Sekretärin der Kommission, bei längerer Abwesenheit von deren Stellvertreter oder Stellvertreterin zu unterschreiben. Die weitere Unterschriftsberechtigung regelt die Kommission. 4 Der Sekretär oder die Sekretärin der Kommission ist zuständig für: a. die Geschäftskontrolle; b. die Vorbereitung der Geschäfte der Kommission; c. den administrativen Vollzug der Beschlüsse der Kommission; d. die Koordination mit der für Strukturverbesserungen zuständigen Bundesstelle; e. den übrigen Vollzug der Förderung der Strukturverbesserungen und der Betriebshilfe, soweit keine anderen Zuständigkeiten vorgesehen sind.
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres bezeichnet den Sekretär oder die Sekretärin der Kommission für Strukturverbesserungen und Betriebshilfe.
 
-#### Art. 5* Abteilung Landwirtschaft Die Abteilung Landwirtschaft ist zuständig für: a. die Unterbreitung der Gesuche um die Zuteilung von Bundesmitteln für die Gewährung von Investitionshilfen und Betriebshilfe bei der zuständigen Bundesstelle; b. die materielle und rechtliche Prüfung von Gesuchen um Investitionshilfen und Betriebshilfe zuhanden der Kommission; c. die technische und wirtschaftliche Prüfung von Konzepten, Vorprojekten und Projekten für Strukturverbesserungsmassnahmen sowie die Wahrnehmung der öffentlichen Interessen wie der Raumplanung, des Natur- und Landschaftsschutzes, des Umweltschutzes und der Forstwirtschaft durch eine entsprechende Koordination mit den zuständigen Verwaltungsstellen des Kantons; d. die Abnahmekontrolle und die Aufsicht über die mit Beiträgen unterstützten Werke; e. die materielle Prüfung von Abrechnungen über die mit Beiträgen unterstützten Werke; <a id="art-5"></a>
+<sup>2</sup> Es kann mit dem Zahlungsverkehr und der Rechnungsführung bei den Investitionskrediten und der Betriebshilfe Dritte beauftragen.
 
-### IX D/4/1
+### Art. 4 Kommission für Strukturverbesserungen und Betriebshilfe <a id="art-4"></a>
 
-### f. die Gebührenerhebung für besondere technische Abklärungen und Beratung (Art. 36 EG).
+<sup>1</sup> Die Kommission für Strukturverbesserungen und Betriebshilfe (nachfolgend als Kommission bezeichnet) ist zuständig für:
 
-## 3. Abschnitt: Allgemeine Bestimmungen
+- a. den Erlass von ergänzenden Verfahrensbestimmungen wie bezüglich Gesuchseinreichung, Projektierung, Bauausführung, Abrechnung und Sicherung der Werke;
+- b. die Genehmigung von Strukturverbesserungsprojekten sowie wesentlichen nachträglichen Projektänderungen;
+- c. die Genehmigung von Neuzuteilungen bei Landumlegungen und Pachtlandarrondierungen;
+- d. Vorbescheide und Entscheide über die Zusicherung von kantonalen Strukturverbesserungsbeiträgen und die Festsetzung von entsprechenden Auflagen und Bedingungen;
+- e. Vorbescheide und Entscheide über die Zusicherung von Investitionskrediten und Betriebshilfedarlehen mit zugehörigen Rückzahlungsfristen, Auflagen und Bedingungen. Vorbehalten bleibt die Genehmigung von Zusicherungen von Investitionskrediten und Betriebshilfedarlehen über dem Grenzbetrag durch das zuständige Bundesamt (Art. 81 und 108 LwG);
+- f. die Bewilligung von Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot (Art. 102 Abs. 3 LwG);
+- g. die Regelung der Organisation für die Kontrolle des Verbots der Zweckentfremdung und der Zerstückelung (Art. 102 LwG) sowie der Überwachung des Unterhalts und der Bewirtschaftung (Art. 103 LwG);
+- h. Entscheide über die Rückerstattung von Beiträgen des Bundes und des Kantons bei Zweckentfremdung oder Zerstückelung (Art. 102 Abs. 2 und 3 LwG), bei grober Vernachlässigung der Bewirtschaftung oder des Unterhalts oder der sachgemässen Pflege (Art. 103 Abs. 2 LwG), bei gewinnbringender Veräusserung (Art. 91 Abs. 1 Bst. a LwG) oder aus andern Gründen (Art. 39 Strukturverbesserungsverordnung);
+- i. die Rückforderung mit Verzinsung (Art. 82 LwG) und den Widerruf (Art. 83 LwG) von Betriebshilfedarlehen;
+- k. die Rückforderung mit Verzinsung von Investitionskrediten (Art. 91 Abs. 1 Bst. b LwG) und den Widerruf von Investitionskrediten (Art. 109 Abs. 1 LwG) oder die Festsetzung der Verzinsung ([Art. 109 Abs. 2 LwG).
 
-### Art. 6 Einreichung des Gesuchs 1 Gesuche um Investitionshilfen oder um Betriebshilfe sind in schriftlicher Form der Kommission einzureichen. 2 Die Kommission hält in Weisungen fest, welche für die Gesuchsbearbeitung notwendigen Unterlagen dem Gesuch beizulegen sind. <a id="art-6"></a>
+<sup>2</sup> Der Vollzug der Kommissionsbeschlüsse obliegt dem Sekretär oder der Sekretärin der Kommission.
 
-### Art. 7* Bearbeitung des Gesuchs 1 Für die materielle Bearbeitung des Gesuches ist die Abteilung Landwirtschaft zuständig. 2 Die Kommission regelt den generellen Ablauf der Gesuchsbearbeitung. <a id="art-7"></a>
+<sup>3</sup> Verfügungen, Grundpfandverschreibungen, Anmeldungen von Grundbuchanmerkungen sowie Zahlungsaufträge sind vom Vorsitzenden oder der Vorsitzenden und vom Sekretär oder der Sekretärin der Kommission, bei längerer Abwesenheit von deren Stellvertreter oder Stellvertreterin zu unterschreiben. Die weitere Unterschriftsberechtigung regelt die Kommission.
 
-### Art. 8 Auskunftspflicht Der Gesuchsteller oder die Gesuchstellerin ist verpflichtet, alle für die Gesuchsbearbeitung nötigen Auskünfte zu erteilen und Unterlagen einzureichen. <a id="art-8"></a>
+<sup>4</sup> Der Sekretär oder die Sekretärin der Kommission ist zuständig für:
 
-### Art. 9 Vorbescheid und Entscheid zu Gesuch Vorbescheide und Entscheide der Kommission sind dem Gesuchsteller oder der Gesuchstellerin in schriftlicher Form mitzuteilen. <a id="art-9"></a>
+- a. die Geschäftskontrolle;
+- b. die Vorbereitung der Geschäfte der Kommission;
+- c. den administrativen Vollzug der Beschlüsse der Kommission;
+- d. die Koordination mit der für Strukturverbesserungen zuständigen Bundesstelle;
+- e. den übrigen Vollzug der Förderung der Strukturverbesserungen und der Betriebshilfe, soweit keine anderen Zuständigkeiten vorgesehen sind.
 
-### Art. 10* Projektierung und Bauleitung von Bauten und Anlagen 1 Die Bauherrschaft hat mit der Projektierung von Hoch- und Tiefbauvorhaben und mit der Bauleitung eine entsprechende Fachperson zu beauftragen. 2 Vorgängig der Projektierung ist der Abteilung Landwirtschaft in der Regel ein Vorprojekt zur Prüfung einzureichen. Wenn es die Situation in technischer, wirtschaftlicher oder ökologischer Hinsicht erfordert, kann die Abteilung Landwirtschaft vom Gesuchsteller oder von der Gesuchstellerin je nach Bedarf eine umfassende Vorplanung oder spezielle Abklärungen verlangen. 3 Wenn für die Bauleitung keine besonderen Fachkenntnisse erforderlich sind, kann diese mit Zustimmung der Kommission von der Bauherrschaft selbst wahrgenommen werden. <a id="art-10"></a>
+### Art. 5 Abteilung Landwirtschaft <a id="art-5"></a>
 
-## 4. Abschnitt: Betriebshilfedarlehen
+<sup>1</sup> Die Abteilung Landwirtschaft ist zuständig für:
 
-### Art. 11 Voraussetzungen, Auflagen und Bedingungen 1 Voraussetzungen, Auflagen und Bedingungen für die Gewährung von Betriebshilfedarlehen richten sich nach dem einschlägigen Bundesrecht. 2 Wenn es die Situation erfordert, kann die Kommission die Zusicherung eines Betriebshilfedarlehens von speziellen Auflagen und Bedingungen abhängig machen. Dies ist namentlich dann der Fall, wenn die Nachhaltigkeit der Betriebshilfe ohne solche Auflagen oder Bedingungen in Frage gestellt wäre. <a id="art-11"></a>
+- a. die Unterbreitung der Gesuche um die Zuteilung von Bundesmitteln für die Gewährung von Investitionshilfen und Betriebshilfe bei der zuständigen Bundesstelle;
+- b. die materielle und rechtliche Prüfung von Gesuchen um Investitionshilfen und Betriebshilfe zuhanden der Kommission;
+- c. die technische und wirtschaftliche Prüfung von Konzepten, Vorprojekten und Projekten für Strukturverbesserungsmassnahmen sowie die Wahrnehmung der öffentlichen Interessen wie der Raumplanung, des Natur- und Landschaftsschutzes, des Umweltschutzes und der Forstwirtschaft durch eine entsprechende Koordination mit den zuständigen Verwaltungsstellen des Kantons;
+- d. die Abnahmekontrolle und die Aufsicht über die mit Beiträgen unterstützten Werke;
+- e. die materielle Prüfung von Abrechnungen über die mit Beiträgen unterstützten Werke;
+- f. die Gebührenerhebung für besondere technische Abklärungen und Beratung (Art. 36 EG).
 
-### Art. 12 Grundbuchgebühren Für die Errichtung und die Löschung von Grundpfandrechten zur Sicherung von Betriebshilfedarlehen werden keine Grundbuchgebühren erhoben. <a id="art-12"></a>
+## 3. Allgemeine Bestimmungen
 
-## 5. Abschnitt: Strukturverbesserungsbeiträge
+### Art. 6 Einreichung des Gesuchs <a id="art-6"></a>
 
-### I. Allgemeine Bestimmungen
+<sup>1</sup> Gesuche um Investitionshilfen oder um Betriebshilfe sind in schriftlicher Form der Kommission einzureichen.
 
-#### Art. 13 Mindestbeträge der Kantonsbeiträge Die Beträge, unter den keine Kantonsbeiträge gewährt werden (Art. 25 Abs. 4 EG), werden für natürliche Personen auf 8000 Franken und für juristische Personen auf 12 000 Franken festgesetzt. <a id="art-13"></a>
+<sup>2</sup> Die Kommission hält in Weisungen fest, welche für die Gesuchsbearbeitung notwendigen Unterlagen dem Gesuch beizulegen sind.
 
-#### Art. 14 Anrechenbare Kosten Die anrechenbaren Kosten, welche für die Festsetzung des Kantonsbeitrages massgebend sind, entsprechen denjenigen des Bundes. <a id="art-14"></a>
+### Art. 7 Bearbeitung des Gesuchs <a id="art-7"></a>
 
-#### Art. 15 Beitragsbemessung 1 Bei der Bemessung der kantonalen Leistung sind insbesondere das öffentliche Interesse an der Durchführung der Massnahme und die wirtschaftliche Situation der Bauherrschaft zu berücksichtigen (Art. 25 Abs. 1 EG). 2 Das öffentliche Interesse an der Durchführung einer Massnahme ist dann besonders gross, wenn die Massnahme wesentlich zur Sicherung einer naturnahen Bewirtschaftung der Kulturlandschaft oder zur Festigung des <a id="art-15"></a>
+<sup>1</sup> Für die materielle Bearbeitung des Gesuches ist die Abteilung Landwirtschaft zuständig.
 
-### IX D/4/1
+<sup>2</sup> Die Kommission regelt den generellen Ablauf der Gesuchsbearbeitung.
 
-### wirtschaftlichen und sozialen Gefüges einer Gemeinde oder eines Weilers beiträgt. 3 Bei der Beurteilung der wirtschaftlichen Situation der Bauherrschaft ist auch der Investitionsbedarf zu berücksichtigen. Es werden nur angemessene Kosten für bevorstehende, betriebsnotwendige und zweckmässige Investitionen anerkannt. 4 Für die Beurteilung der wirtschaftlichen Situation einer Gemeinde gilt das Kriterium der Finanzkraft.
+### Art. 8 Auskunftspflicht <a id="art-8"></a>
 
-#### Art. 16 Angemessene Kostenbeteiligung bei erhöhter kantonaler Leistung Die angemessene Kostenbeteiligung der Bauherrschaft als Bedingung für eine erhöhte kantonale Leistung (Art. 25 Abs. 2 Bst. d EG) muss in Form von zumutbarer Eigenfinanzierung, Fremdfinanzierung, Materiallieferung und Arbeitsleistung erbracht werden. <a id="art-16"></a>
+<sup>1</sup> Der Gesuchsteller oder die Gesuchstellerin ist verpflichtet, alle für die Gesuchsbearbeitung nötigen Auskünfte zu erteilen und Unterlagen einzureichen.
 
-#### Art. 17 Massnahmen innerhalb einer Bauzone 1 Massnahmen innerhalb einer rechtskäftigen Bauzone gemäss kommunalem Nutzungsplan oder einem Baugebiet gemäss kantonalem Richtplan sind von einer Beitragsleistung grundsätzlich ausgeschlossen. 2 Ausnahmen von Absatz 1 sind zulässig, wenn eine Massnahme nur dann zweckmässig verwirklicht werden kann, wenn sie teilweise eine Bauzone oder ein Baugebiet beansprucht, eine Änderung der raumplanerischen Vorgaben unangemessen ist und die Interessen der Raumplanung gewahrt werden. <a id="art-17"></a>
+### Art. 9 Vorbescheid und Entscheid zu Gesuch <a id="art-9"></a>
 
-#### Art. 18 Auflagen und Bedingungen 1 Auflagen und Bedingungen des Bundes im Zusammenhang mit der Gewährung von Beiträgen gelten sinngemäss auch für kantonale Beiträge (Art. 29 Abs. 1 EG). 2 Die im baurechtlichen Bewilligungsverfahren rechtskräftig gewordenen Auflagen und Bedingungen sind in die Beitragszusicherung aufzunehmen. Würden solche Auflagen oder Bedingungen den Zweck einer Massnahme gefährden, muss der Beitrag verweigert oder gekürzt werden. 3 Wenn es die Situation erfordert, hat die Kommission die Gewährung von Beiträgen von speziellen Auflagen und Bedingungen abhängig zu machen. Dies ist namentlich dann der Fall, wenn die Nachhaltigkeit der Investitionshilfe ohne Auflagen oder Bedingungen in Frage gestellt wäre. <a id="art-18"></a>
+<sup>1</sup> Vorbescheide und Entscheide der Kommission sind dem Gesuchsteller oder der Gesuchstellerin in schriftlicher Form mitzuteilen.
 
-#### Art. 19* Voraussetzungen für die Zusicherung und die Auszahlung von Beiträgen 1 Die Eröffnung der Zusicherung eines Kantonsbeitrages setzt voraus, dass sämtliche erforderlichen Bewilligungen des öffentlichen Rechts, ausgenommen die Zusicherung eines entsprechenden Bundesbeitrages, rechtskräftig vorliegen. Sie setzt zudem die Einhaltung der Bestimmungen der kantonalen Submissionsgesetzgebung[^art_19-1] voraus, soweit diese auf die Gesuchsteller <a id="art-19"></a>
+### Art. 10 Projektierung und Bauleitung von Bauten und Anlagen <a id="art-10"></a>
 
-[^art_19-1]: GS II G 7.5.2006–30/31
+<sup>1</sup> Die Bauherrschaft hat mit der Projektierung von Hoch- und Tiefbauvorhaben und mit der Bauleitung eine entsprechende Fachperson zu beauftragen.
 
-### anwendbar ist. 2 Die Bauherrschaft hat vor Baubeginn die schriftliche Erklärung beizubringen, wonach die mit den Beitragszusicherungen des Bundes und des Kantons zusammenhängenden Bedingungen und Auflagen angenommen werden. 3 Die Auszahlung eines zugesicherten Kantonsbeitrages hat gleichzeitig mit der Auszahlung des entsprechenden Bundesbeitrages zu erfolgen. 4 Die Schlusszahlung setzt voraus, dass das von der Abteilung Landwirtschaft kontrollierte Werk ordnungsgemäss vollendet ist, sämtliche Auflagen und Bedingungen gemäss Beitragszusicherung erfüllt und alle werkbezogenen Rechnungen beglichen sind. 5 Entsprechend dem Baufortschritt können Teilzahlungen bis zu 80 Prozent des zugesicherten Betrages geleistet werden, sofern die bis zu diesem Zeitpunkt verlangten Auflagen und Bedingungen erfüllt sind.
+<sup>2</sup> Vorgängig der Projektierung ist der Abteilung Landwirtschaft in der Regel ein Vorprojekt zur Prüfung einzureichen. Wenn es die Situation in technischer, wirtschaftlicher oder ökologischer Hinsicht erfordert, kann die Abteilung Landwirtschaft vom Gesuchsteller oder von der Gesuchstellerin je nach Bedarf eine umfassende Vorplanung oder spezielle Abklärungen verlangen.
 
-#### Art. 20 Widerruf und Rückforderungen von Beiträgen 1 Zu Unrecht zugesicherte oder bereits bezogene Beiträge sind unabhängig von der Anwendung der Strafbestimmungen zu widerrufen oder zurückzuerstatten. 2 Beiträge sind sinngemäss nach den Bestimmungen des Bundes ganz oder teilweise zurückzufordern, wenn die an die Zusicherung gebundenen Auflagen, Bedingungen oder Voraussetzungen, unter denen ein Beitrag gewährt wurde, nicht oder nicht mehr erfüllt werden. <a id="art-20"></a>
+<sup>3</sup> Wenn für die Bauleitung keine besonderen Fachkenntnisse erforderlich sind, kann diese mit Zustimmung der Kommission von der Bauherrschaft selbst wahrgenommen werden.
 
-#### Art. 21 Grundbuchgebühren Für den Eintrag und die Löschung von Grundbuchanmerkungen zur Sicherung von Strukturverbesserungen (Art. 102ff. LwG) werden keine Grundbuchgebühren erhoben. <a id="art-21"></a>
+## 4. Betriebshilfedarlehen
 
-### IX D/4/1
+### Art. 11 Voraussetzungen, Auflagen und Bedingungen <a id="art-11"></a>
 
-### II. Gemeinschaftliche Durchführung von Massnahmen nach Artikel 703 Zivilgesetzbuch (ZGB)
+<sup>1</sup> Voraussetzungen, Auflagen und Bedingungen für die Gewährung von Betriebshilfedarlehen richten sich nach dem einschlägigen Bundesrecht.
 
-#### Art. 22 1 Für die Durchführung von Bodenverbesserungen nach Artikel 703 ZGB gelten die Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch[^art_22-1]. <a id="art-22"></a>
+<sup>2</sup> Wenn es die Situation erfordert, kann die Kommission die Zusicherung eines Betriebshilfedarlehens von speziellen Auflagen und Bedingungen abhängig machen. Dies ist namentlich dann der Fall, wenn die Nachhaltigkeit der Betriebshilfe ohne solche Auflagen oder Bedingungen in Frage gestellt wäre.
 
-[^art_22-1]: GS III B/1/1
+### Art. 12 Grundbuchgebühren <a id="art-12"></a>
 
-### 2 Mit den Statuten der Bodenverbesserungskörperschaft ist die rechtliche Grundlage für die Organisation und ordnungsgemässe Durchführung des Unternehmens sowie die Sicherstellung der bestimmungsgemässen Nutzung und des Unterhalts des Werks zu schaffen. 3 Die Zusicherung einer Investitionshilfe setzt voraus, dass die Kommission den Statuten zugestimmt hat und diese vom Regierungsrat genehmigt worden sind. 4 Der Regierungsrat regelt bei Bedarf im Rahmen des Einführungsgesetzes zum Zivilgesetzbuch das Verfahren zur Durchführung von Güterzusammenlegungen und Gesamtmeliorationen.
+<sup>1</sup> Für die Errichtung und die Löschung von Grundpfandrechten zur Sicherung von Betriebshilfedarlehen werden keine Grundbuchgebühren erhoben.
 
-### III. Gemeinschaftliche Durchführung von Massnahmen auf vertraglicher Basis A. Bauten und Anlagen
+## 5. Strukturverbesserungsbeiträge
 
-#### Art. 23 Voraussetzungen Die Zusicherung einer Beitragsleistung für eine Verbesserungsmassnahme, welche die Grundeigentümer eines bestimmten Beizugsgebiets auf vertraglicher Basis durchführen, setzt voraus, dass a. der schriftliche Vertrag den voraussetzungslosen Rücktritt einzelner Grundeigentümer ausschliesst und den dauernden Unterhalt sowie die Kostentragung für den Bau und den Unterhalt der Anlage regelt; b. der schriftliche Vertrag, das Projekt und der Kostenvoranschlag allseitig unterzeichnet sind; c. der Vertrag für den Fall, dass sich die vertraglich zusammengeschlossenen Grundeigentümer während der Durchführung des Unternehmens über eine Vorkehr nicht einigen können, vorsieht, dass die Mehrheit der Beteiligten entscheidet. Grundeigentümer, welche nicht zugestimmt haben, können innert 30 Tagen seit der Mitteilung bei einem im Vertrag bestimmten Schiedsgericht Klage einreichen. <a id="art-23"></a>
+### 5.1. Allgemeine Bestimmungen
 
-#### Art. 24 Vertreter Die vertraglich zusammengeschlossenen Grundeigentümer bezeichnen im Vertrag einen Vertreter und regeln dessen Aufgaben und Befugnisse. <a id="art-24"></a>
+#### Art. 13 Mindestbeträge der Kantonsbeiträge <a id="art-13"></a>
 
-### B. Landumlegungen nach Artikel 101 Landwirtschaftsgesetz
+<sup>1</sup> Die Beträge, unter den keine Kantonsbeiträge gewährt werden (Art. 25 Abs. 4 EG), werden für natürliche Personen auf 8000 Franken und für juristische Personen auf 12'000 Franken festgesetzt.
 
-#### Art. 25 Förderung der vertraglichen Landumlegungen Der Kanton fördert die vertraglichen Landumlegungen durch Beratung und Beiträge. Die Beitragshöhe bemisst sich nach den Kriterien von Artikel 15 und nach dem Arrondierungserfolg. <a id="art-25"></a>
+#### Art. 14 Anrechenbare Kosten <a id="art-14"></a>
 
-#### Art. 26 Durchführung von vertraglichen Landumlegungen 1 Zu einer vertraglichen Landumlegung gehören mindestens folgende Verfahrensschritte: a. die Regelung der Organisation und der Verfahren; b. die Festlegung des Umlegungsperimeters; c. die Vermessung und Bereinigung des alten Besitzstandes eingeschlossen die dinglichen Rechte; d. die Boden- und Bestandesbewertung (Bonitierung); e. die Erstellung des Neuzuteilungsentwurfs mit Angabe der Flächen, der Werte und der dinglichen Rechte; f. die Erstellung des Kostenverteilers. 2 Für die Beitragszusicherung wird vorausgesetzt, dass die Verfahrensschritte nach Absatz 1 abgeschlossen und die Ergebnisse von allen Beteiligten verbindlich anerkannt sind. 3 Der Eigentumsübergang gemäss Neuzuteilungsplan erfolgt durch Eintrag im Grundbuch aufgrund einer Geometer-Mutationsurkunde und des durch den Kanton (Art. 4 Abs. 1 Bst. d) genehmigten schriftlichen Vertrags über die Neuzuteilung. <a id="art-26"></a>
+<sup>1</sup> Die anrechenbaren Kosten, welche für die Festsetzung des Kantonsbeitrages massgebend sind, entsprechen denjenigen des Bundes.
 
-## 6. Abschnitt: Investitionskredite
+#### Art. 15 Beitragsbemessung <a id="art-15"></a>
 
-### Art. 27 Voraussetzungen, Auflagen und Bedingungen 1 Voraussetzungen, Auflagen und Bedingungen für die Gewährung von Investitionskrediten richten sich nach dem einschlägigen Bundesrecht. 2 Wenn es die Situation erfordert, kann die Kommission die Zusicherung eines Investitionskredites von speziellen Auflagen und Bedingungen abhängig machen. Dies ist namentlich dann der Fall, wenn die Nachhaltigkeit der Investitionshilfe ohne solche Auflagen oder Bedingungen in Frage gestellt wäre. <a id="art-27"></a>
+<sup>1</sup> Bei der Bemessung der kantonalen Leistung sind insbesondere das öffentliche Interesse an der Durchführung der Massnahme und die wirtschaftliche Situation der Bauherrschaft zu berücksichtigen (Art. 25 Abs. 1 EG).
 
-### Art. 28 Mindestbeträge der Investitionskredite Die Beträge, unter denen keine Investitionskredite gewährt werden (Art. 25 Abs. 4 EG), werden für einzelbetriebliche Massnahmen (Art. 43ff. Struktur- <a id="art-28"></a>
+<sup>2</sup> Das öffentliche Interesse an der Durchführung einer Massnahme ist dann besonders gross, wenn die Massnahme wesentlich zur Sicherung einer naturnahen Bewirtschaftung der Kulturlandschaft oder zur Festigung des wirtschaftlichen und sozialen Gefüges einer Gemeinde oder eines Weilers beiträgt.
 
-### IX D/4/1
+<sup>3</sup> Bei der Beurteilung der wirtschaftlichen Situation der Bauherrschaft ist auch der Investitionsbedarf zu berücksichtigen. Es werden nur angemessene Kosten für bevorstehende, betriebsnotwendige und zweckmässige Investitionen anerkannt.
 
-### verbesserungsverordnung) auf 20 000 Franken und für gemeinschaftliche Massnahmen (Art. 49ff. Strukturverbesserungsverordnung) auf 30 000 Franken festgesetzt.
+<sup>4</sup> …
 
-## 7. Abschnitt: Übergangs- und Schlussbestimmungen
+#### Art. 16 Angemessene Kostenbeteiligung bei erhöhter kantonaler Leistung <a id="art-16"></a>
 
-### Art. 29 Übergangsbestimmung 1 Die Verordnung findet grundsätzlich auch auf Gesuche Anwendung, die vor dem Inkrafttreten dieses Erlasses eingereicht worden sind. 2 Artikel 13 findet keine Anwendung auf Beitragsgesuche, die vor dem Inkrafttreten dieser Verordnung eingereicht worden sind. <a id="art-29"></a>
+<sup>1</sup> Die angemessene Kostenbeteiligung der Bauherrschaft als Bedingung für eine erhöhte kantonale Leistung (Art. 25 Abs. 2 Bst. d EG) muss in Form von zumutbarer Eigenfinanzierung, Fremdfinanzierung, Materiallieferung und Arbeitsleistung erbracht werden.
 
-### Art. 30 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen aufgehoben, namentlich die Bodenverbesserungs-Verordnung vom 3. Oktober 1960. <a id="art-30"></a>
+#### Art. 17 Massnahmen innerhalb einer Bauzone <a id="art-17"></a>
 
-### Art. 31 Inkrafttreten Diese Verordnung tritt am 1. Februar 2003 in Kraft. <a id="art-31"></a>
+<sup>1</sup> Massnahmen innerhalb einer rechtskäftigen Bauzone gemäss kommunalem Nutzungsplan oder einem Baugebiet gemäss kantonalem Richtplan sind von einer Beitragsleistung grundsätzlich ausgeschlossen.
+
+<sup>2</sup> Ausnahmen von Absatz 1 sind zulässig, wenn eine Massnahme nur dann zweckmässig verwirklicht werden kann, wenn sie teilweise eine Bauzone oder ein Baugebiet beansprucht, eine Änderung der raumplanerischen Vorgaben unangemessen ist und die Interessen der Raumplanung gewahrt werden.
+
+#### Art. 18 Auflagen und Bedingungen <a id="art-18"></a>
+
+<sup>1</sup> Auflagen und Bedingungen des Bundes im Zusammenhang mit der Gewährung von Beiträgen gelten sinngemäss auch für kantonale Beiträge (Art. 29 Abs. 1 EG).
+
+<sup>2</sup> Die im baurechtlichen Bewilligungsverfahren rechtskräftig gewordenen Auflagen und Bedingungen sind in die Beitragszusicherung aufzunehmen. Würden solche Auflagen oder Bedingungen den Zweck einer Massnahme gefährden, muss der Beitrag verweigert oder gekürzt werden.
+
+<sup>3</sup> Wenn es die Situation erfordert, hat die Kommission die Gewährung von Beiträgen von speziellen Auflagen und Bedingungen abhängig zu machen. Dies ist namentlich dann der Fall, wenn die Nachhaltigkeit der Investitionshilfe ohne Auflagen oder Bedingungen in Frage gestellt wäre.
+
+#### Art. 19 Voraussetzungen für die Zusicherung und die Auszahlung von Beiträgen <a id="art-19"></a>
+
+<sup>1</sup> Die Eröffnung der Zusicherung eines Kantonsbeitrages setzt voraus, dass sämtliche erforderlichen Bewilligungen des öffentlichen Rechts, ausgenommen die Zusicherung eines entsprechenden Bundesbeitrages, rechtskräftig vorliegen. Sie setzt zudem die Einhaltung der Bestimmungen der kantonalen Submissionsgesetzgebung[^art_19-1] voraus, soweit diese auf die Gesuchsteller anwendbar ist.
+
+<sup>2</sup> Die Bauherrschaft hat vor Baubeginn die schriftliche Erklärung beizubringen, wonach die mit den Beitragszusicherungen des Bundes und des Kantons zusammenhängenden Bedingungen und Auflagen angenommen werden.
+
+<sup>3</sup> Die Auszahlung eines zugesicherten Kantonsbeitrages hat gleichzeitig mit der Auszahlung des entsprechenden Bundesbeitrages zu erfolgen.
+
+<sup>4</sup> Die Schlusszahlung setzt voraus, dass das von der Abteilung Landwirtschaft kontrollierte Werk ordnungsgemäss vollendet ist, sämtliche Auflagen und Bedingungen gemäss Beitragszusicherung erfüllt und alle werkbezogenen Rechnungen beglichen sind.
+
+<sup>5</sup> Entsprechend dem Baufortschritt können Teilzahlungen bis zu 80 Prozent des zugesicherten Betrages geleistet werden, sofern die bis zu diesem Zeitpunkt verlangten Auflagen und Bedingungen erfüllt sind.
+
+[^art_19-1]: GS II G
+
+#### Art. 20 Widerruf und Rückforderungen von Beiträgen <a id="art-20"></a>
+
+<sup>1</sup> Zu Unrecht zugesicherte oder bereits bezogene Beiträge sind unabhängig von der Anwendung der Strafbestimmungen zu widerrufen oder zurückzuerstatten.
+
+<sup>2</sup> Beiträge sind sinngemäss nach den Bestimmungen des Bundes ganz oder teilweise zurückzufordern, wenn die an die Zusicherung gebundenen Auflagen, Bedingungen oder Voraussetzungen, unter denen ein Beitrag gewährt wurde, nicht oder nicht mehr erfüllt werden.
+
+#### Art. 21 Grundbuchgebühren <a id="art-21"></a>
+
+<sup>1</sup> Für den Eintrag und die Löschung von Grundbuchanmerkungen zur Sicherung von Strukturverbesserungen (Art. 102ff. LwG) werden keine Grundbuchgebühren erhoben.
+
+### 5.2. Gemeinschaftliche Durchführung von Massnahmen nach Artikel 703 Zivilgesetzbuch (ZGB)
+
+#### Art. 22 <a id="art-22"></a>
+
+<sup>1</sup> Für die Durchführung von Bodenverbesserungen nach Artikel 703 ZGB gelten die Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch[^art_22-1].
+
+<sup>2</sup> Mit den Statuten der Bodenverbesserungskörperschaft ist die rechtliche Grundlage für die Organisation und ordnungsgemässe Durchführung des Unternehmens sowie die Sicherstellung der bestimmungsgemässen Nutzung und des Unterhalts des Werks zu schaffen.
+
+<sup>3</sup> Die Zusicherung einer Investitionshilfe setzt voraus, dass die Kommission den Statuten zugestimmt hat und diese vom Regierungsrat genehmigt worden sind.
+
+<sup>4</sup> Der Regierungsrat regelt bei Bedarf im Rahmen des Einführungsgesetzes zum Zivilgesetzbuch das Verfahren zur Durchführung von Güterzusammenlegungen und Gesamtmeliorationen.
+
+[^art_22-1]: GS [III B/1/1](https://gesetze.gl.ch/data/III-B.1.1/de)
+
+### 5.3. Gemeinschaftliche Durchführung von Massnahmen auf vertraglicher Basis
+
+#### 5.3.1. Bauten und Anlagen
+
+##### Art. 23 Voraussetzungen <a id="art-23"></a>
+
+<sup>1</sup> Die Zusicherung einer Beitragsleistung für eine Verbesserungsmassnahme, welche die Grundeigentümer eines bestimmten Beizugsgebiets auf vertraglicher Basis durchführen, setzt voraus, dass
+
+- a. der schriftliche Vertrag den voraussetzungslosen Rücktritt einzelner Grundeigentümer ausschliesst und den dauernden Unterhalt sowie die Kostentragung für den Bau und den Unterhalt der Anlage regelt;
+- b. der schriftliche Vertrag, das Projekt und der Kostenvoranschlag allseitig unterzeichnet sind;
+- c. der Vertrag für den Fall, dass sich die vertraglich zusammengeschlossenen Grundeigentümer während der Durchführung des Unternehmens über eine Vorkehr nicht einigen können, vorsieht, dass die Mehrheit der Beteiligten entscheidet. Grundeigentümer, welche nicht zugestimmt haben, können innert 30 Tagen seit der Mitteilung bei einem im Vertrag bestimmten Schiedsgericht Klage einreichen.
+
+##### Art. 24 Vertreter <a id="art-24"></a>
+
+<sup>1</sup> Die vertraglich zusammengeschlossenen Grundeigentümer bezeichnen im Vertrag einen Vertreter und regeln dessen Aufgaben und Befugnisse.
+
+#### 5.3.2. Landumlegungen nach Artikel 101 Landwirtschaftsgesetz
+
+##### Art. 25 Förderung der vertraglichen Landumlegungen <a id="art-25"></a>
+
+<sup>1</sup> Der Kanton fördert die vertraglichen Landumlegungen durch Beratung und Beiträge. Die Beitragshöhe bemisst sich nach den Kriterien von Artikel 15 und nach dem Arrondierungserfolg.
+
+##### Art. 26 Durchführung von vertraglichen Landumlegungen <a id="art-26"></a>
+
+<sup>1</sup> Zu einer vertraglichen Landumlegung gehören mindestens folgende Verfahrensschritte:
+
+- a. die Regelung der Organisation und der Verfahren;
+- b. die Festlegung des Umlegungsperimeters;
+- c. die Vermessung und Bereinigung des alten Besitzstandes eingeschlossen die dinglichen Rechte;
+- d. die Boden- und Bestandesbewertung (Bonitierung);
+- e. die Erstellung des Neuzuteilungsentwurfs mit Angabe der Flächen, der Werte und der dinglichen Rechte;
+- f. die Erstellung des Kostenverteilers.
+
+<sup>2</sup> Für die Beitragszusicherung wird vorausgesetzt, dass die Verfahrensschritte nach Absatz 1 abgeschlossen und die Ergebnisse von allen Beteiligten verbindlich anerkannt sind.
+
+<sup>3</sup> Der Eigentumsübergang gemäss Neuzuteilungsplan erfolgt durch Eintrag im Grundbuch aufgrund einer Geometer-Mutationsurkunde und des durch den Kanton (Art. 4 Abs. 1 Bst. d) genehmigten schriftlichen Vertrags über die Neuzuteilung.
+
+## 6. Investitionskredite
+
+### Art. 27 Voraussetzungen, Auflagen und Bedingungen <a id="art-27"></a>
+
+<sup>1</sup> Voraussetzungen, Auflagen und Bedingungen für die Gewährung von Investitionskrediten richten sich nach dem einschlägigen Bundesrecht.
+
+<sup>2</sup> Wenn es die Situation erfordert, kann die Kommission die Zusicherung eines Investitionskredites von speziellen Auflagen und Bedingungen abhängig machen. Dies ist namentlich dann der Fall, wenn die Nachhaltigkeit der Investitionshilfe ohne solche Auflagen oder Bedingungen in Frage gestellt wäre.
+
+### Art. 28 Mindestbeträge der Investitionskredite <a id="art-28"></a>
+
+<sup>1</sup> Die Beträge, unter denen keine Investitionskredite gewährt werden (Art. 25 Abs. 4 EG), werden für einzelbetriebliche Massnahmen (Art. 43ff. Strukturverbesserungsverordnung) auf 20'000 Franken und für gemeinschaftliche Massnahmen (Art. 49ff. Strukturverbesserungsverordnung) auf 30'000 Franken festgesetzt.
+
+## 7. Übergangs- und Schlussbestimmungen
+
+### Art. 29 Übergangsbestimmung <a id="art-29"></a>
+
+<sup>1</sup> Die Verordnung findet grundsätzlich auch auf Gesuche Anwendung, die vor dem Inkrafttreten dieses Erlasses eingereicht worden sind.
+
+<sup>2</sup> Artikel 13 findet keine Anwendung auf Beitragsgesuche, die vor dem Inkrafttreten dieser Verordnung eingereicht worden sind.
+
+### Art. 30 Aufhebung bisherigen Rechts <a id="art-30"></a>
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen aufgehoben, namentlich die Bodenverbesserungs-Verordnung vom 3. Oktober 1960.
+
+### Art. 31 Inkrafttreten <a id="art-31"></a>
+
+<sup>1</sup> Diese Verordnung tritt am 1. Februar 2003 in Kraft.
+
+SBE VIII/7 368
