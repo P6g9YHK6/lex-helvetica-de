@@ -17,6 +17,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [531](531%20Bundesgesetz%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28Landesversorgungsgesetz%2C%20LVG%29.md) | Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG) | LVG | 1983-09-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [531](531%20Bundesgesetz%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28Landesversorgungsgesetz%2C%20LVG%29.md) | Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG) | LVG | 1983-09-01 | 2011-01-01 ([AS 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
 | [531.54](531.54%20Bundesratsbeschluss%20betreffend%20vorsorgliche%20Schutzmassnahmen%20f%C3%BCr%20juristische%20Personen%E2%80%A6.md) | Bundesratsbeschluss vom 12. April 1957 betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen |  | 1957-05-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [531.711](531.711%20Verordnung%20%C3%BCber%20die%20Bundeskriegstransportversicherung%20%28VBKV%29.md) | Verordnung vom 7. Mai 1986 über die Bundeskriegstransportversicherung (VBKV) | VBKV | 1986-06-01 | 2003-08-01 ([AS 2003 2167](https://fedlex.data.admin.ch/eli/oc/2003/318)) |
