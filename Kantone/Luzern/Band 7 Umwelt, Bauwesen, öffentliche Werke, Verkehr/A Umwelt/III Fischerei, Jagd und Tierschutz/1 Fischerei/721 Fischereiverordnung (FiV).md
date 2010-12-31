@@ -4,7 +4,7 @@ nr: "721"
 title: "Fischereiverordnung"
 short: "FiV"
 link: "https://srl.lu.ch/app/de/texts_of_law/721"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "1997-11-21"
 in_force_since: "2004-04-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 721 Fischereiverordnung 
 
-## vom 21. November 1997* (Stand 1. Januar 2009)
+## vom 21. November 1997* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 5a Absätze 1 und 2, 5b Absatz 4, 10 Absatz 5, 12 Absatz 4, 17 Absatz 3, 20 Absatz 1, 22, 29, 31 und 38 Absatz 1 des Fischereigesetzes vom 30. Juni 1997[^vom_21_november_1997_stand_1_januar_2009-1],[^vom_21_november_1997_stand_1_januar_2009-2] auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf die §§ 5a Absätze 1 und 2, 5b Absatz 4, 10 Absatz 5, 12 Absatz 4, 17 Absatz 3, 20 Absatz 1, 22, 29, 31 und 38 Absatz 1 des Fischereigesetzes vom 30. Juni 1997[^vom_21_november_1997_stand_1_januar_2011-1],[^vom_21_november_1997_stand_1_januar_2011-2] auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_21_november_1997_stand_1_januar_2009-1]: SRL Nr. 720
-[^vom_21_november_1997_stand_1_januar_2009-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202). 
+[^vom_21_november_1997_stand_1_januar_2011-1]: SRL Nr. 720
+[^vom_21_november_1997_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -30,7 +30,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung gilt für den im Fischereigesetz vom 30. Juni 1997[^art_1-1] umschriebenen Geltungsbereich.[^art_1-2]
 
-<sup>2</sup> Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen in den inter-kantonalen Vereinbarungen über die Fischerei im Vierwaldstättersee, im Zugersee und im Hallwilersee[^art_1-3].
+<sup>2</sup> Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen in den inter-kantonalen Vereinbarungen über die Fischerei im Vierwaldstättersee, im Zugersee und im Hallwilersee[^art_1-3] .
 
 [^art_1-1]: SRL Nr. 720. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
@@ -85,21 +85,21 @@ Freihändige Verpachtung Bewirbt sich nur eine Bewerbergruppe um die Pacht eines
 
 [^art_5-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
 
-## III. Anforderungen an Personen im Umgang mit Fischen und Krebsen[^iii_anforderungen_an_personen_im_umgang-1] 
+## III. Anforderungen an Personen im Umgang mit Fischen und Krebsen[^iii_anforderungen_an_personen_im_umgang-1]
 
 [^iii_anforderungen_an_personen_im_umgang-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442).
 
 ### § 6[^art_6-1] Sachkundenachweis <a id="art-6"></a>
 
-<sup>1</sup> Die Anforderungen an Personen im Umgang mit Fischen und Krebsen richten sich nach Artikel 97 der Tierschutzverordnung vom 23. April 2008[^art_6-2].
+<sup>1</sup> Die Anforderungen an Personen im Umgang mit Fischen und Krebsen richten sich nach Artikel 97 der Tierschutzverordnung vom 23. April 2008[^art_6-2] .
 
-<sup>2</sup> Als Sachkundenachweis im Sinn von Artikel 5a der Verordnung zum Bundesgesetz über die Fischerei vom 24. November 1993[^art_6-3] gilt das Schweizer Sportfischerbrevet.
+<sup>2</sup> Als Sachkundenachweis im Sinn von Artikel 5a der Verordnung zum Bundesgesetz über die Fischerei vom 24. November 1993[^art_6-3]  gilt das Schweizer Sportfischerbrevet.
 
 <sup>3</sup> Die Dienststelle Landwirtschaft und Wald entscheidet über die Gleichwertigkeit anderer Ausweise von Sportfischerinnen und -fischern sowie der Ausweise von anerkannten Fischereischulen für die Berufsfischerei.
 
 [^art_6-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442).
 [^art_6-2]: SR 455.1
-[^art_6-3]: SR 923.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_6-3]: SR 923.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 ### § 7[^art_7-1] <a id="art-7"></a>
 
@@ -123,7 +123,7 @@ Freihändige Verpachtung Bewirbt sich nur eine Bewerbergruppe um die Pacht eines
 
 #### § 9[^art_9-1] <a id="art-9"></a>
 
-Ausweise für Pachtgewässer Es werden folgende Ausweise ausgestellt: a. Pachtkarte: wird an Pächterinnen und Pächter abgegeben, b. Gastkarte: wird an Gäste abgegeben und berechtigt diese während eines Jahres zur Ausübung der Fischerei nach den Anordnungen der Pächterinnen und Pächter, c. Inhaberkarte: wird an Pächterinnen und Pächter abgegeben und berechtigt diese dazu, während eines Jahres einen Begleiter oder eine Begleiterin fischen zu lassen[^art_9-2].
+Ausweise für Pachtgewässer Es werden folgende Ausweise ausgestellt: a. Pachtkarte: wird an Pächterinnen und Pächter abgegeben, b. Gastkarte: wird an Gäste abgegeben und berechtigt diese während eines Jahres zur Ausübung der Fischerei nach den Anordnungen der Pächterinnen und Pächter, c. Inhaberkarte: wird an Pächterinnen und Pächter abgegeben und berechtigt diese dazu, während eines Jahres einen Begleiter oder eine Begleiterin fischen zu lassen[^art_9-2] .
 
 [^art_9-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
 [^art_9-2]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442).
@@ -134,9 +134,9 @@ Ausweise für Pachtgewässer Es werden folgende Ausweise ausgestellt: a. Pachtka
 
 <sup>2</sup> Es werden folgende Ausweise ausgestellt: a. Ausweise für den Sempachersee:
 
-- Patent für die Flug-, Spinn-, Grundangel- und
+- Patent für die Flug-, Spinn-, Grundangel- und He-
 
-| Hegenenfischerei: – Jahrespatent/Inhaberkarte – Monatspatent – Wochenpatent – Tagespatent | Gebühr Fr.   90.– / Fr.   90.– Fr.   40.– Fr.   30.– Fr.   25.– |
+| genenfischerei: – Jahrespatent/Inhaberkarte – Monatspatent – Wochenpatent – Tagespatent | Gebühr Fr.   90.– / Fr.   90.– Fr.   40.– Fr.   30.– Fr.   25.– |
 |---|---|
 | – Jahrespatent für die Schleppfischerei/Inhaberkarte | Fr. 150.– / Fr. 150.–[^art_10-1] |
 | b. Ausweise für den Vierwaldstättersee: – Jahrespatent für die Flug-, Spinn-, Grundangel-, Hegenen- und Schleppfischerei (ohne Horwerbucht)/Inhaberkarte – Jahrespatent für die Flug-, Spinn-, Grundangel- und Hegenenfischerei für die Horwerbucht/Inhaberkarte | Fr. 130.– / Fr. 130.– Fr.   50.– / Fr.   50.– |
@@ -238,9 +238,13 @@ Erlaubte Hilfsgeräte Als Hilfsgeräte dürfen eingesetzt werden: a. der Feumer 
 
 <sup>1</sup> In den §§ 17–19 nicht genannte Fang- und Hilfsgeräte und Fangmethoden dürfen nicht eingesetzt beziehungsweise angewendet werden. 8
 
+<sup>2</sup> …[^art_20-1]
+
+[^art_20-1]: Aufgehoben durch Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442). 
+
 #### § 21 Vierwaldstätter-, Zuger- und Hallwilersee <a id="art-21"></a>
 
-<sup>1</sup> Für die Berufs- und die Sportfischerei im Vierwaldstätter-, im Zuger- und im Hallwilersee gelten für den Einsatz von Fang- und Hilfsgeräten sowie für die Anwendung von Fangmethoden die Bestimmungen der betreffenden interkantonalen Vereinbarungen[^art_21-1].
+<sup>1</sup> Für die Berufs- und die Sportfischerei im Vierwaldstätter-, im Zuger- und im Hallwilersee gelten für den Einsatz von Fang- und Hilfsgeräten sowie für die Anwendung von Fangmethoden die Bestimmungen der betreffenden interkantonalen Vereinbarungen[^art_21-1] .
 
 <sup>2</sup> In der Horwerbucht des Vierwaldstättersees ist die Schleppfischerei verboten.
 
@@ -324,23 +328,26 @@ Fisch- und Krebseinsätze Fisch- und Krebseinsätze sind der Dienststelle Landwi
 
 <sup>1</sup> Die kantonalen Fischereiaufseherinnen und -aufseher überwachen die Einhaltung der eidgenössischen und der kantonalen Vorschriften über die Fischerei.
 
-<sup>2</sup> Bei begründetem Verdacht der Widerhandlung gegen fischereirechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und alle ihnen bekannten Vergehen und Übertretungen dem Amtsstatthalteramt anzuzeigen.
+<sup>2</sup> Bei begründetem Verdacht der Widerhandlung gegen fischereirechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und alle ihnen bekannten Vergehen und Übertretungen den Strafverfolgungsbehörden anzuzeigen.[^art_31-1]
 
 <sup>3</sup> Sie weisen sich über ihre Berechtigung aus.
 
 <sup>4</sup> Die weiteren Befugnisse und Pflichten sind in den Stellenbeschreibungen festgehalten.
 
+[^art_31-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+
 ### § 32 Private Fischereiaufseherinnen und -aufseher <a id="art-32"></a>
 
 <sup>1</sup> Die Dienststelle Landwirtschaft und Wald genehmigt den Einsatz der privaten Fischereiaufseherinnen und -aufseher mit der Abgabe eines Ausweises. Pro Fischereirevier oder Sonderecht wird in der Regel der Einsatz von höchstens zwei Fischereiaufseherinnen oder -aufsehern genehmigt.[^art_32-1]
 
-<sup>2</sup> Die privaten Fischereiaufseherinnen und -aufseher überwachen im betreffenden Fischereirevier oder in bezug auf das betreffende Sonderrecht die Einhaltung der eidgenössischen und der kantonalen Vorschriften über die Fischerei.
+<sup>2</sup> Die privaten Fischereiaufseherinnen und -aufseher überwachen im betreffenden Fischereirevier oder in bezug auf das betreffende Sonderrecht die Einhaltung der eidgenössischen und der kantonalen Vorschriften über die Fischerei. 11
 
-<sup>3</sup> Bei begründetem Verdacht der Widerhandlung gegen fischereirechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und alle ihnen bekannten Vergehen und Übertretungen dem Amtsstatthalteramt anzuzeigen.
+<sup>3</sup> Bei begründetem Verdacht der Widerhandlung gegen fischereirechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und alle ihnen bekannten Vergehen und Übertretungen den Strafverfolgungsbehörden anzuzeigen.[^art_32-2]
 
-<sup>4</sup> Sie weisen sich über ihre Berechtigung aus. 11
+<sup>4</sup> Sie weisen sich über ihre Berechtigung aus.
 
 [^art_32-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442).
+[^art_32-2]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### § 33[^art_33-1] <a id="art-33"></a>
 
@@ -360,7 +367,7 @@ Die Dienststelle Landwirtschaft und Wald sorgt für die Information und Beratung
 
 ### § 35 <a id="art-35"></a>
 
-Übertretungen Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Busse[^art_35-1] bestraft.
+Übertretungen Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Busse[^art_35-1]  bestraft.
 
 [^art_35-1]: Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
 
@@ -368,13 +375,13 @@ Die Dienststelle Landwirtschaft und Wald sorgt für die Information und Beratung
 
 ### § 36 <a id="art-36"></a>
 
-Aufhebung eines Erlasses Die Fischereiverordnung vom 10. Dezember 1979[^art_36-1] wird aufgehoben. 12
+Aufhebung eines Erlasses Die Fischereiverordnung vom 10. Dezember 1979[^art_36-1]  wird aufgehoben. 12
 
 [^art_36-1]: G 1980 2 (SRL Nr. 721)
 
 ### § 37 <a id="art-37"></a>
 
-Inkrafttreten Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes[^art_37-1] am 1. Januar 1998 in Kraft. Sie ist zu veröffentlichen.
+Inkrafttreten Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes[^art_37-1]  am 1. Januar 1998 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 21. November 1997
 

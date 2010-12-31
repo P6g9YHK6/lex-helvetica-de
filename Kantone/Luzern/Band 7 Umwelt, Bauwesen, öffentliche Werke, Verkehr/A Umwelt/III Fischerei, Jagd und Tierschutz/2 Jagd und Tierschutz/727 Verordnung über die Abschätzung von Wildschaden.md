@@ -3,7 +3,7 @@ canton: "LU"
 nr: "727"
 title: "Verordnung über die Abschätzung von Wildschaden"
 link: "https://srl.lu.ch/app/de/texts_of_law/727"
-version_date: "2009-03-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "1976-03-22"
 in_force_since: "1976-04-01"
@@ -12,21 +12,23 @@ source_format: "pdf"
 
 # Nr. 727 Verordnung über die Abschätzung von Wildschaden 
 
-## vom 22. März 1976* (Stand 1. März 2009)
+## vom 22. März 1976* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 63 des Gesetzes über Jagd und Vogelschutz vom 21. März 1960[^vom_22_märz_1976_stand_1_märz_2009-1], auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf § 63 des Gesetzes über Jagd und Vogelschutz vom 21. März 1960[^vom_22_märz_1976_stand_1_januar_2011-1] , auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_22_märz_1976_stand_1_märz_2009-1]: SRL Nr. 725
+[^vom_22_märz_1976_stand_1_januar_2011-1]: SRL Nr. 725
 
 ## I. Verfahren
 
-### § 1 <a id="art-1"></a>
+### § 1[^art_1-1] <a id="art-1"></a>
 
-Örtliche Zuständigkeit Zuständig zur erstinstanzlichen Abschätzung von Wildschaden ist die Schätzungskommission des Amtsgerichtskreises, in dem das betroffene Grundstück liegt.
+Örtliche Zuständigkeit Zuständig zur erstinstanzlichen Abschätzung von Wildschaden ist die Schätzungskommission des Bezirksgerichtskreises, in dem das betroffene Grundstück liegt.
+
+[^art_1-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### § 2 <a id="art-2"></a>
 
@@ -34,9 +36,9 @@ Einleitung des Verfahrens Das Schätzungsverfahren wird eingeleitet, indem der G
 
 ### § 3 <a id="art-3"></a>
 
-Inhalt der Schadenanmeldung Bei der Anmeldung des Schadens sind anzugeben: a. der Name des Geschädigten, b. der Name des Jagdpächters, bei einer Mehrzahl von Jagdpächtern (Jagdgesellschaft) der Name desjenigen, der ins Recht gefasst werden soll, c. der Schadenort, d. der Forderungsbetrag, 2
+Inhalt der Schadenanmeldung Bei der Anmeldung des Schadens sind anzugeben: a. der Name des Geschädigten, b. der Name des Jagdpächters, bei einer Mehrzahl von Jagdpächtern (Jagdgesellschaft) der Name desjenigen, der ins Recht gefasst werden soll, c. der Schadenort, 2
 
-e. sofern der Streitwert mehr als Fr. 100.– beträgt, der Name des vom Geschädigten zu ernennenden Kommissionsmitgliedes.
+d. der Forderungsbetrag, e. sofern der Streitwert mehr als Fr. 100.– beträgt, der Name des vom Geschädigten zu ernennenden Kommissionsmitgliedes.
 
 ### § 4 Bestellung der Schätzungskommission <a id="art-4"></a>
 
@@ -44,7 +46,7 @@ e. sofern der Streitwert mehr als Fr. 100.– beträgt, der Name des vom Geschä
 
 <sup>2</sup> Kommt der Jagdpächter der Aufforderung nicht nach, so ernennt der Obmann selber das Mitglied.
 
-<sup>3</sup> Wird ein nichtständiges Mitglied gestützt auf die §§ 14 und 15 des Verwaltungsrechtspflegegesetzes[^art_4-1] mit Erfolg abgelehnt, so ist der Partei, die es ernannt hat, Gelegenheit zu geben, ein anderes Mitglied zu ernennen.
+<sup>3</sup> Wird ein nichtständiges Mitglied gestützt auf die §§ 14 und 15 des Verwaltungsrechtspflegegesetzes[^art_4-1]  mit Erfolg abgelehnt, so ist der Partei, die es ernannt hat, Gelegenheit zu geben, ein anderes Mitglied zu ernennen.
 
 [^art_4-1]: SRL Nr. 40
 
@@ -68,7 +70,7 @@ Vorladung der Parteien Die Parteien sind zum persönlichen Erscheinen vorzuladen
 
 ### § 8 Entscheid <a id="art-8"></a>
 
-<sup>1</sup> Der Entscheid über den geschuldeten Schadenersatz wird gestützt auf die Schadenmeldung, die mündlichen Parteianbringen an der Verhandlung und die Ergebnisse des Augenscheins gefällt. 3
+<sup>1</sup> Der Entscheid über den geschuldeten Schadenersatz wird gestützt auf die Schadenmeldung, die mündlichen Parteianbringen an der Verhandlung und die Ergebnisse des Au-genscheins gefällt. 3
 
 <sup>2</sup> Über allfällige Gegenforderungen des Jagdpächters gegen den Geschädigten ist nicht zu befinden.
 
@@ -114,7 +116,7 @@ Schaden an Waldbäumen Können die beschädigten Bäume, Jungwüchse oder andere
 
 ### § 15 <a id="art-15"></a>
 
-Milderung der Ersatzpflicht Die Unterlassung der Meldung von besonders schutzwürdigen Pflanzungen und Jungwald durch den Grundbesitzer ist bei der Bemessung des Schadenersatzes zugunsten des Jagdpächters angemessen zu berücksichtigen (§ 38 des Jagdgesetzes[^art_15-1].
+Milderung der Ersatzpflicht Die Unterlassung der Meldung von besonders schutzwürdigen Pflanzungen und Jungwald durch den Grundbesitzer ist bei der Bemessung des Schadenersatzes zugunsten des Jagdpächters angemessen zu berücksichtigen (§ 38 des Jagdgesetzes[^art_15-1] ).
 
 [^art_15-1]: SRL Nr. 725
 
@@ -122,7 +124,7 @@ Milderung der Ersatzpflicht Die Unterlassung der Meldung von besonders schutzwü
 
 ### § 16 <a id="art-16"></a>
 
-Die Verordnung tritt am 1. April 1976 in Kraft und ersetzt die Verordnung des Obergerichtes über die Abschätzung von Wildschaden vom 20. Dezember 1961[^art_16-1]. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. April 1976 in Kraft und ersetzt die Verordnung des Obergerichtes über die Abschätzung von Wildschaden vom 20. Dezember 1961[^art_16-1] . Sie ist zu veröffentlichen.
 
 Luzern, 22. März 1976
 

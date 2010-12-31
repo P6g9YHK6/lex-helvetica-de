@@ -1,30 +1,31 @@
 ---
 canton: "LU"
 nr: "351"
-title: "Verordnung zum Gesetz über die Luzerner Polizei"
+title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 351 Verordnung zum Gesetz über die Luzerner Polizei 
+# Nr. 351 Verordnung über die Luzerner Polizei 
 
-## vom 6. April 2004* (Stand 1. Januar 2010)
+## vom 6. April 2004* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^vom_6_april_2004_stand_1_januar_2010-1], auf § 81 des Personalgesetzes vom 26. Juni 2001[^vom_6_april_2004_stand_1_januar_2010-2] und auf Artikel 3 des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^vom_6_april_2004_stand_1_januar_2010-3],[^vom_6_april_2004_stand_1_januar_2010-4] auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei[^vom_6_april_2004_stand_1_januar_2011-1] vom 27. Januar 1998[^vom_6_april_2004_stand_1_januar_2011-2], auf § 81 des Personalgesetzes vom 26. Juni 2001[^vom_6_april_2004_stand_1_januar_2011-3] und auf Artikel 3 des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^vom_6_april_2004_stand_1_januar_2011-4],[^vom_6_april_2004_stand_1_januar_2011-5] auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_6_april_2004_stand_1_januar_2010-1]: SRL Nr. 350
-[^vom_6_april_2004_stand_1_januar_2010-2]: SRL Nr. 51
-[^vom_6_april_2004_stand_1_januar_2010-3]: SRL Nr. 357
-[^vom_6_april_2004_stand_1_januar_2010-4]: Fassung des Ingresses gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 404). 
+[^vom_6_april_2004_stand_1_januar_2011-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Ingress und in den §§ 1–4, 8, 10 und 14 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
+[^vom_6_april_2004_stand_1_januar_2011-2]: SRL Nr. 350
+[^vom_6_april_2004_stand_1_januar_2011-3]: SRL Nr. 51
+[^vom_6_april_2004_stand_1_januar_2011-4]: SRL Nr. 357
+[^vom_6_april_2004_stand_1_januar_2011-5]: Fassung des Ingresses gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 404). 
 
 ## I. Allgemeines
 
@@ -32,7 +33,9 @@ beschliesst:
 
 <sup>1</sup> Zuständiges Departement gemäss dem Gesetz über die Luzerner Polizei vom 27. Januar 1998[^art_1-2]  ist das Justiz- und Sicherheitsdepartement.
 
-<sup>2</sup> Dieses ist auch für Begehren im Rahmen von Hilfeleistungen im Gebiet des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^art_1-3] zuständig. Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen. 2
+<sup>2</sup> Dieses ist auch für Begehren im Rahmen von Hilfeleistungen im Gebiet des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^art_1-3] 2
+
+zuständig. Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen.
 
 [^art_1-1]: Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 378).
 [^art_1-2]: SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -61,9 +64,9 @@ Information Der Regierungsrat kann Weisungen über die Informationsbefugnisse de
 
 ### § 4 Aufnahmebedingungen Polizeikorps <a id="art-4"></a>
 
-<sup>1</sup> In das Korps der Luzerner Polizei kann aufgenommen werden, wer a. das Schweizer Bürgerrecht besitzt und b. in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat[^art_4-1] .
+<sup>1</sup> In das Korps der Luzerner Polizei kann aufgenommen werden, wer a. das Schweizer Bürgerrecht besitzt und b. in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat[^art_4-1] . 3
 
-<sup>2</sup> Wer keine polizeiliche Ausbildung absolviert hat, ist nicht befugt, polizeiliche Vollzugsmassnahmen anzuordnen oder auszuführen. 3
+<sup>2</sup> Wer keine polizeiliche Ausbildung absolviert hat, ist nicht befugt, polizeiliche Vollzugsmassnahmen anzuordnen oder auszuführen.
 
 [^art_4-1]: Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 378).
 
@@ -174,13 +177,13 @@ h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden
 
 ### § 10 Grundsätze <a id="art-10"></a>
 
-<sup>1</sup> Den Angestellten, welche die in § 11 aufgeführten Funktionen bei der Luzerner Polizei ausüben, können bestimmte Dienstgrade zugewiesen werden.
+<sup>1</sup> Den Angestellten, welche die in § 11 aufgeführten Funktionen bei der Luzerner Polizei ausüben, können bestimmte Dienstgrade zugewiesen werden. 7
 
 <sup>2</sup> Bei der Luzerner Polizei gibt es folgende Grade:
 
 - Anwärter
 - Polizist
-- Gefreiter 7
+- Gefreiter
 - Korporal
 - Wachtmeister
 - Wachtmeister mit besonderer Verantwortung (mbV)
@@ -214,17 +217,26 @@ h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden
 
 ### § 12 Dienstgrade bei einer Funktionsänderung <a id="art-12"></a>
 
-<sup>1</sup> Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
+<sup>1</sup> Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad. 8
 
-<sup>2</sup> Werden Angestellte wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens der Leistungserwartung in eine tiefere Funktion eingereiht, kann deren Dienstgrad der neuen Funktion angepasst werden. 8
+<sup>2</sup> Werden Angestellte wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens der Leistungserwartung in eine tiefere Funktion eingereiht, kann deren Dienstgrad der neuen Funktion angepasst werden.
 
-## ...[^27-1]
+## V. Besondere Zuständigkeiten[^v_besondere_zuständigkeiten28-1]
 
-[^27-1]: Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 404), wurden der Zwischentitel «V. Vergütungen der Gemeinden» sowie § 13 aufgehoben. 
+[^v_besondere_zuständigkeiten28-1]: Eingefügt durch Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### § 13[^art_13-1] <a id="art-13"></a>
 
-[^art_13-1]: Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 404), wurden der Zwischentitel «V. Vergütungen der Gemeinden» sowie § 13 aufgehoben. 
+Einvernahme von Zeuginnen und Zeugen Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2 Schweizerische Strafprozessordnung vom 5. Oktober 2007[^art_13-2] ; StPO).
+
+[^art_13-1]: Eingefügt durch Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^art_13-2]: SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+### § 13a[^art_13a-1] <a id="art-13a"></a>
+
+Längere vorläufige Festnahme wegen Übertretung Soll eine Person wegen einer Übertretung länger als 3 Stunden vorläufig festgenommen werden, ist dies von einem Offizier oder einer Offizierin anzuordnen (Art. 219 Abs. 5 StPO).
+
+[^art_13a-1]: Eingefügt durch Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ## VI. Gewerbsmässige Gefahrenabwehr
 
@@ -232,7 +244,7 @@ h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden
 
 <sup>1</sup> Ist die Gesuchstellerin eine juristische Person, hat deren Vertreterin oder Vertreter die Bewilligungsvoraussetzungen nach § 30 des Gesetzes über die Luzerner Polizei zu erfüllen.
 
-<sup>2</sup> Juristische Personen haben Änderungen ihres Personalbestands der Luzerner Polizei unaufgefordert innert zehn Tagen zu melden.
+<sup>2</sup> Juristische Personen haben Änderungen ihres Personalbestands der Luzerner Polizei unaufgefordert innert zehn Tagen zu melden. 9
 
 ## VII. Schlussbestimmungen
 
@@ -251,8 +263,4 @@ Luzern, 6. April 2004
 
 Im Namen des Regierungsrates Der Schultheiss: Kurt Meyer Der Staatsschreiber: Viktor Baumeler
 
-\* G 2004 293. Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010
-
-(G 2009 369), wurde im Titel, im Ingress sowie in den §§ 1–4, 8, 10 und 14 die Bezeichnung «Kantons-
-
-polizei» durch «Luzerner Polizei» ersetzt.
+\* G 2004 293; Abkürzung PolV. Fassung des Titels gemäss Änderung vom 14. Dezember 2010, in Kraft

@@ -4,7 +4,7 @@ nr: "845"
 title: "Kantonale Tierseuchenverordnung"
 short: "Kantonale Tierseuchenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/845"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2004-04-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 845 Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale Tierseuchenverordnung) 
 
-## vom 14. Dezember 1999* (Stand 1. Januar 2010)
+## vom 14. Dezember 1999* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966[^vom_14_dezember_1999_stand_1_januar_2010-1], § 32 des Viehhandelskonkordats vom 13. September 1943[^vom_14_dezember_1999_stand_1_januar_2010-2] und auf die §§ 4–6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_14_dezember_1999_stand_1_januar_2010-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966[^vom_14_dezember_1999_stand_1_januar_2011-1], § 32 des Viehhandelskonkordats vom 13. September 1943[^vom_14_dezember_1999_stand_1_januar_2011-2] und auf die §§ 4–6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_14_dezember_1999_stand_1_januar_2011-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_14_dezember_1999_stand_1_januar_2010-1]: SR 916.40
-[^vom_14_dezember_1999_stand_1_januar_2010-2]: SRL Nr. 933. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^vom_14_dezember_1999_stand_1_januar_2010-3]: SRL Nr. 847
+[^vom_14_dezember_1999_stand_1_januar_2011-1]: SR 916.40
+[^vom_14_dezember_1999_stand_1_januar_2011-2]: SRL Nr. 933. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^vom_14_dezember_1999_stand_1_januar_2011-3]: SRL Nr. 847
 
 ## I. Organisation
 
@@ -282,9 +282,11 @@ Kosten für Reinigung und Desinfektion An den Kosten für Reinigungen und Desinf
 
 Strafbarkeit Die Strafbarkeit richtet sich nach den Artikeln 47–52 des Tierseuchengesetzes.
 
-### § 32 <a id="art-32"></a>
+### § 32[^art_32-1] <a id="art-32"></a>
 
-Meldung an den Veterinärdienst Die Amtsstatthalterämter und die Gerichte melden dem Veterinärdienst die Strafurteile in Sachen Tierseuchenpolizei, Viehhandel und Fleischkontrolle.
+Meldung an den Veterinärdienst Die Staatsanwaltschaft und die Gerichte melden dem Veterinärdienst die Strafurteile in Sachen Tierseuchenpolizei, Viehhandel und Fleischkontrolle.
+
+[^art_32-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### § 33 <a id="art-33"></a>
 
