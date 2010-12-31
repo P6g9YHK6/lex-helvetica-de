@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO, BVOS"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 # Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. Januar 2010)
+## vom 24. September 2002* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -34,9 +34,9 @@ beschliesst:
 
 [^art_1-1]: Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 
-### § 2 Anpassung der Löhne zur Erhaltung der Kaufkraft <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
-<sup>1</sup> Der Regierungsrat beschliesst gemäss § 32 Absatz 5 des Personalgesetzes über die allgemeine Anpassung der Löhne zur Erhaltung der Kaufkraft mit Wirkung auf den 2
+Anpassung der Löhne zur Erhaltung der Kaufkraft 1 Der Regierungsrat beschliesst gemäss § 32 Absatz 5 des Personalgesetzes über die allgemeine Anpassung der Löhne zur Erhaltung der Kaufkraft mit Wirkung auf den 2
 
 1\. Januar. Die Anpassung erfolgt unter Berücksichtigung des Landesindexes der Konsumentenpreise, Stand Ende des Monats November.
 
@@ -227,8 +227,8 @@ Vergütung für besondere Arbeitsleistungen und Kommissionstätigkeit Die Vergü
 
 <sup>4</sup> Muss das Privatfahrzeug regelmässig für Dienstreisen mitgebracht werden, kann die zuständige Behörde in begründeten Fällen für die Kosten des Arbeitsweges und die Parkkosten eine pauschale Entschädigung zusprechen.
 
-[^art_24-1]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
-[^art_24-2]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
+[^art_24-1]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
+[^art_24-2]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
 
 ### § 25 Ersatz der Kosten für auswärtige Verpflegung <a id="art-25"></a>
 
@@ -250,9 +250,11 @@ Anspruch auf Büro- oder Kanzleientschädigung Stellt das Gemeinwesen den Angest
 
 ### § 29 Büroentschädigung <a id="art-29"></a>
 
-<sup>1</sup> Die Angestellten haben Anspruch auf eine Büroentschädigung von 200 bis 2000 Franken pro Jahr, wenn ihnen keine zusätzlichen Kosten entstehen, obschon das Gemeinwesen für die Erfüllung der Dienstpflichten keinen Arbeitsraum zur Verfügung stellt. 10
+<sup>1</sup> Die Angestellten haben Anspruch auf eine Büroentschädigung von 200 bis 2000 Franken pro Jahr, wenn ihnen keine zusätzlichen Kosten entstehen, obschon das Gemeinwesen für die Erfüllung der Dienstpflichten keinen Arbeitsraum zur Verfügung stellt.
 
-<sup>2</sup> Bei der Festsetzung der Höhe der Büroentschädigung sind insbesondere zu berücksichtigen: a. die zeitliche Dauer und Häufigkeit der Benützung, b. die Nachteile für die Angestellten und ihre Familie, wie Publikumsverkehr in der eigenen Wohnung.
+<sup>2</sup> Bei der Festsetzung der Höhe der Büroentschädigung sind insbesondere zu berücksichtigen: 10
+
+a. die zeitliche Dauer und Häufigkeit der Benützung, b. die Nachteile für die Angestellten und ihre Familie, wie Publikumsverkehr in der eigenen Wohnung.
 
 <sup>3</sup> Der Ansatz von Absatz 1 kann angemessen erhöht werden, wenn die Angestellten technische Hilfsmittel oder zusätzliches Hilfspersonal im Sinn von § 30 Absatz 2c oder d zur Verfügung stellen.
 
@@ -352,11 +354,11 @@ Anhang 1
 
 ## Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen
 
-### 1. Funktionskategorien
+1\. Funktionskategorien
 
 a. Allgemeine und Führungsfunktionen b. Betreuung und Beratung c. Gesundheit d. Infrastruktur, Handwerk und Technik e. Öffentliche Sicherheit
 
-### 2. Umschreibung der Funktionen
+2\. Umschreibung der Funktionen
 
 | Funktionsraster: Übersicht über alle Funktionskategorien | 16 |
 |---|---|
@@ -369,29 +371,29 @@ a. Allgemeine und Führungsfunktionen b. Betreuung und Beratung c. Gesundheit d.
 
 16
 
-| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-1] | [^2_umschreibung_der_funktionen-2] | [^2_umschreibung_der_funktionen-3] | [^2_umschreibung_der_funktionen-4] | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
+| FG | Funktion | Klassen | [^zuordnung_der_beruflichen_tätigkeiten-1] | [^zuordnung_der_beruflichen_tätigkeiten-2] | [^zuordnung_der_beruflichen_tätigkeiten-3] | [^zuordnung_der_beruflichen_tätigkeiten-4] | [^zuordnung_der_beruflichen_tätigkeiten-5] | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | III | Assistenzfunktionen Hauswirtschaft und Restauration | 1-4 |
 | III | Assistenzfunktionen Handwerk und Technik | 1-4 |
 | III | Pflege- und Betreuungsassistenz | 2-4 |
-| III | Büroassistenz | 2-5 |
-| III | Betreuungsassistenz | 4-5 |
+| III | Büroassistenz | 2-5 4-5 |
+| III | Betreuungsassistenz |  |
 | III | Hauswirtschaft und Restauration | 4-7 |
 | III | Gruppenleitung Hauswirtschaft | 4-7 |
 | III | Handwerk und Technik | 4-7 |
-| III | Pflege und Betreuung mit Fähigkeitszeugnis | 5-6 5-8 |
-| III | Allgemeiner Polizeidienst | 5-8 |
+| III | Pflege und Betreuung mit Fähigkeitszeugnis | 5-6 |
+| III | Allgemeiner Polizeidienst | 5-8 5-8 |
 | III | Medizinische Therapie und Beratung | 5-8 |
-| III | Medizinische Technik |  |
-| III | Mitarbeit Betreuung und Beratung | 5-8 5-8 |
+| III | Medizinische Technik | 5-8 |
+| III | Mitarbeit Betreuung und Beratung | 5-8 |
 | III | Sachbearbeitung |  |
 | III | Pflege und Betreuung mit Diplom | 6-8 |
 | III | Leitung Hauswirtschaft und Küche | 7-10 |
 | III | Leitung Handwerk und Technik | 7-10 |
 | III | Technische Sachbearbeitung | 7-10 |
 | III | Leitung Sachbereich | 7-10 8-10 |
-| III | Leitung Dienst- oder Fachgruppe Polizei | 8-10 |
-| III | Spezialisierter Polizeidienst |  |
+| III | Leitung Dienst- oder Fachgruppe Polizei |  |
+| III | Spezialisierter Polizeidienst | 8-10 |
 | III | Spezialisierte Pflege und Betreuung | 8-10 |
 | III | Leitung eines Pflege- und Betreuungsbereichs | 8-10 |
 | III | Praktische Lehrtätigkeit in der Pflege und Betreuung | 8-10 |
@@ -412,9 +414,9 @@ FG I
 
 Legende
 
-FG Funktionsgruppe Funktionsraster: a. Allgemeine und Führungsfunktionen Funktionsraster:  a. Allgemeine und Führungsfunktionen
+FG Funktionsgruppe Funktionsraster: a. Allgemeine und Führungsfunktionen Funktionsraster: a. Allgemeine und Führungsfunktionen
 
-| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-5] | [^2_umschreibung_der_funktionen-6] | [^2_umschreibung_der_funktionen-7] | [^2_umschreibung_der_funktionen-8] | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
+| FG | Funktion | Klassen | [^zuordnung_der_beruflichen_tätigkeiten-6] | [^zuordnung_der_beruflichen_tätigkeiten-7] | [^zuordnung_der_beruflichen_tätigkeiten-8] | [^zuordnung_der_beruflichen_tätigkeiten-9] | [^zuordnung_der_beruflichen_tätigkeiten-10] | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | III | Büroassistenz | 2-5 |
 | III | Sachbearbeitung | 5-8 |
@@ -441,14 +443,18 @@ Ausführung einfacher administrativer Wie LK 2, jedoch zusätzlich:
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
 | – Ausbildung und Einarbeitung, | Wie LK 2, jedoch zusätzlich: |
-| 1⁄[^2_umschreibung_der_funktionen-9] Jahr | – Ausbildung und Einarbeitung, |
-| – gewisse Praxiskenntnisse | 1[^2_umschreibung_der_funktionen-10]⁄[^2_umschreibung_der_funktionen-11] Jahre – gewisse Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Abteilung |
-| Besonderes: | Besonderes: |
-| – gewisse psychische Beanspruchung | Wie LK 2, jedoch zusätzlich: |
-| – gewisse physische Beanspruchung | – gewisse Beanspruchung der Sinnes- |
-| – teilweise leicht erschwerende | organe |
+| 1⁄[^zuordnung_der_beruflichen_tätigkeiten-11] Jahr | – Ausbildung und Einarbeitung, |
 
-Umgebungseinflüsse 19
+1[^zuordnung_der_beruflichen_tätigkeiten-12]⁄[^zuordnung_der_beruflichen_tätigkeiten-13] Jahre
+
+- gewisse Praxiskenntnisse
+- gewisse Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Abteilung
+
+Besonderes: Besonderes:
+
+- gewisse psychische Beanspruchung Wie LK 2, jedoch zusätzlich:
+- gewisse physische Beanspruchung – gewisse Beanspruchung der Sinnes-
+- teilweise leicht erschwerende organe Umgebungseinflüsse 19
 
 Lohnklasse 4 Lohnklasse 5
 
@@ -592,7 +598,7 @@ Wahrnehmung dispositiver und teil- Wie LK 10, jedoch zusätzlich:
 | weise konzeptioneller Aufgaben unter | – Erarbeitung anspruchsvoller |
 |---|---|
 | Vorgabe von generellen Richtlinien bzw. klar definierten Zielen in einem | Berichte oder Grundlagen (z.B. im Rechtsetzungsbereich) |
-| Fachbereich mit mehreren Sachbereichen: – Bearbeitung eines Fachbereichs mit anspruchsvoller Beratung,Auskunftserteilung und Verhandlungen mit sehr anspruchsvollen Fragestellungen – Erstellen von anspruchsvollen Berichten (z.B. Mitberichte, Vernehmlassungen, Stellungnahmen,Analysen,Weisungen) – Erstellen von Sachvorlagen (Regierungsrat, Grosser Rat) – Mitarbeit in Fachprojekten – hohe Führungsunterstützung für die Leitung einer Abteilung oder Dienststelle – fachliche Weisungsbefugnis | – anspruchsvolle Beratung,Auskunftserteilung und Verhandlung im Fachbereich mit komplexen Fragestellungen – Mitarbeit bei Expertisen – Mitarbeit in komplexen Fachprojekten |
+| Fachbereich mit mehreren Sachbereichen: – Bearbeitung eines Fachbereichs mit anspruchsvoller Beratung,Auskunftserteilung und Verhandlungen mit sehr anspruchsvollen Fragestellungen – Erstellen von anspruchsvollen Berichten (z.B. Mitberichte, Vernehmlassungen, Stellungnahmen, Analysen,Weisungen) – Erstellen von Sachvorlagen (Regierungsrat, Grosser Rat) – Mitarbeit in Fachprojekten – hohe Führungsunterstützung für die Leitung einer Abteilung oder Dienststelle – fachliche Weisungsbefugnis | – anspruchsvolle Beratung,Auskunftserteilung und Verhandlung im Fachbereich mit komplexen Fragestellungen – Mitarbeit bei Expertisen – Mitarbeit in komplexen Fachprojekten |
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
 | – Hochschul-, Fachhochschulaus- | Wie LK 10, jedoch zusätzlich: |
@@ -616,7 +622,7 @@ Wahrnehmung mehrheitlich konzep- Wie LK 12, jedoch zusätzlich:
 | Fertigkeiten: | Fertigkeiten: |
 | – Hochschul-, Fachhochschulaus- | Wie LK 12, jedoch zusätzlich: |
 | bildung oder Höherer Fachprüfungsabschluss mit Zusatzwissen | – sehr hohe Praxiskenntnisse – sehr gute Kenntnisse der Prozesse |
-| – hohe  Praxiskenntnisse | und Abläufe innerhalb des Departe- |
+| – hohe Praxiskenntnisse | und Abläufe innerhalb des Departe- |
 | – gute Kenntnisse der Prozesse und | ments sowie z.T. verwaltungsweit |
 | Abläufe innerhalb des Departements |  |
 | – hohe Wissensaktualisierung notwendig (Informatikfunktionen) |  |
@@ -861,11 +867,11 @@ Leitung mehrerer Fachbereiche mit Wie LK 17, jedoch:
 | – sehr gute Kenntnisse der Prozesse und Abläufe verwaltungsweit |  |
 | Besonderes: | Besonderes: |
 |  | 36 |
-| FG | Funktion Klassen [^2_umschreibung_der_funktionen-12] [^2_umschreibung_der_funktionen-13] [^2_umschreibung_der_funktionen-14] [^2_umschreibung_der_funktionen-15] 5 6 7 8 9 10 11 12 13 14 15 16 17 18 4-5 |
+| FG | Funktion Klassen [^zuordnung_der_beruflichen_tätigkeiten-14] [^zuordnung_der_beruflichen_tätigkeiten-15] [^zuordnung_der_beruflichen_tätigkeiten-16] [^zuordnung_der_beruflichen_tätigkeiten-17] [^zuordnung_der_beruflichen_tätigkeiten-18] 6 7 8 9 10 11 12 13 14 15 16 17 18 4-5 |
 | III | Betreuungsassistenz 5-8 |
-| III | Mitarbeit Betreuung und Beratung |
-| III | Sozialpädagogik 8-10 8-10 |
-| III | Sozialarbeit |
+| III | Mitarbeit Betreuung und Beratung 8-10 |
+| III | Sozialpädagogik |
+| III | Sozialarbeit 8-10 |
 
 37
 
@@ -1039,9 +1045,9 @@ Besonderes:
 
 - hohe psychische Beanspruchung
 - teilweise unregelmässige Arbeitszeiten
-- teilweise leicht erschwerende Umgebungseinflüsse 44 Funktionsraster: c. Gesundheit Funktionsraster:  c. Gesundheit
+- teilweise leicht erschwerende Umgebungseinflüsse Funktionsraster: c. Gesundheit Funktionsraster: c. Gesundheit
 
-| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-16] | [^2_umschreibung_der_funktionen-17] | [^2_umschreibung_der_funktionen-18] | [^2_umschreibung_der_funktionen-19] | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
+| FG | Funktion | Klassen | [^zuordnung_der_beruflichen_tätigkeiten-19] | [^zuordnung_der_beruflichen_tätigkeiten-20] | [^zuordnung_der_beruflichen_tätigkeiten-21] | [^zuordnung_der_beruflichen_tätigkeiten-22] | [^zuordnung_der_beruflichen_tätigkeiten-23] | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | III | Pflege- und Betreuungsassistenz | 2-4 |
 | III | Pflege und Betreuung mit Fähigkeitszeugnis | 5-6 |
@@ -1069,7 +1075,7 @@ Erledigung einfacher Tätigkeiten im Mithilfe bei der Pflege und Betreuung Berei
 
 Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
 
-- Einführung am Arbeitsplatz, [^2_umschreibung_der_funktionen-20]⁄[^2_umschreibung_der_funktionen-21] Jahr – Grundkurs Pflege
+- Einführung am Arbeitsplatz, [^zuordnung_der_beruflichen_tätigkeiten-24]⁄[^zuordnung_der_beruflichen_tätigkeiten-25] Jahr – Grundkurs Pflege
 - gewisse Praxiskenntnisse – erweiterte Praxiskenntnisse
 - gewisse Körpergewandtheit und – erhebliche Körpergewandtheit und Handfertigkeit Handfertigkeit
 
@@ -1126,7 +1132,7 @@ Besonderes: Besonderes:
 
 - erhebliche physische und psychische wie LK 5 Beanspruchung
 - teilweise leicht erschwerende Umgebungseinflüsse
-- unregelmässige und beschränkt planbare Arbeitszeit 49 50
+- unregelmässige und beschränkt planbare Arbeitszeit 50
 
 Funktionskette Pflege und Betreuung mit Diplom
 
@@ -1510,9 +1516,9 @@ Wie LK 9, jedoch zusätzlich:
 
 Besonderes:
 
-- erhebliche psychische und physische Beanspruchung 66 Funktionsraster: d. Infrastruktur, Handwerk und Technik Funktionsraster:  d. Infrastruktur, Handwerk und Technik
+- erhebliche psychische und physische Beanspruchung Funktionsraster: d. Infrastruktur, Handwerk und Technik Funktionsraster: d. Infrastruktur, Handwerk und Technik
 
-| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-22] | [^2_umschreibung_der_funktionen-23] | [^2_umschreibung_der_funktionen-24] | [^2_umschreibung_der_funktionen-25] | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
+| FG | Funktion | Klassen | [^zuordnung_der_beruflichen_tätigkeiten-26] | [^zuordnung_der_beruflichen_tätigkeiten-27] | [^zuordnung_der_beruflichen_tätigkeiten-28] | [^zuordnung_der_beruflichen_tätigkeiten-29] | [^zuordnung_der_beruflichen_tätigkeiten-30] | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | III | Assistenzfunktionen Hauswirtschaft und Restauration | 1-4 |
 | III | Hauswirtschaft und Restauration | 4-7 |
@@ -1541,8 +1547,8 @@ Ausführung einfacher, ablaufmässig Wie LK 1, jedoch zusätzlich: genau vorgesc
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
 | – Ausbildung und Einarbeitung, | Wie LK 1, jedoch zusätzlich: |
-| 1⁄[^2_umschreibung_der_funktionen-26] Jahr | – Ausbildung und Einarbeitung, |
-| – gewisse Praxiskenntnisse | [^2_umschreibung_der_funktionen-27]⁄[^2_umschreibung_der_funktionen-28] Jahr |
+| 1⁄[^zuordnung_der_beruflichen_tätigkeiten-31] Jahr | – Ausbildung und Einarbeitung, |
+| – gewisse Praxiskenntnisse | [^zuordnung_der_beruflichen_tätigkeiten-32]⁄[^zuordnung_der_beruflichen_tätigkeiten-33] Jahr |
 | – gewisse Körpergewandtheit, | – erweiterte Praxiskenntnisse |
 
 Hand- und Fingerfertigkeit
@@ -1571,7 +1577,7 @@ Ausführung vielseitiger einfacher Tätig- Wie LK 3, jedoch zusätzlich: keiten 
 | Fertigkeiten: | Fertigkeiten: |
 | – Ausbildung und Einarbeitung, 1 Jahr | Wie LK 3, jedoch zusätzlich: |
 | – erweiterte Praxiskenntnisse | – Ausbildung und Einarbeitung, |
-| – gewisse bzw. erhebliche (Bereich | 1[^2_umschreibung_der_funktionen-29]⁄[^2_umschreibung_der_funktionen-30] Jahre |
+| – gewisse bzw. erhebliche (Bereich | 1[^zuordnung_der_beruflichen_tätigkeiten-34]⁄[^zuordnung_der_beruflichen_tätigkeiten-35] Jahre |
 | Textilpflege) Hand- und Fingerfertigkeit | – erhebliche Praxiskenntnisse |
 | Besonderes: | Besonderes: |
 | – erhebliche physische Beanspru- | wie LK 3 |
@@ -1745,13 +1751,13 @@ Aufgaben: Aufgaben:
 
 Ausführung von sehr einfachen manu- Wie LK 1, jedoch zusätzlich:
 
-| ellen Tätigkeiten im Bereich Gartenbau, Landwirtschaft,Tiefbau,Waldbewirtschaftung,Werkstätten usw. nach konkreten Anweisungen: – Reinigungsarbeiten aller Art – Erledigung einfacher Unterhalts- und Pflegearbeiten an Geräten, Anlagen, Kulturen und im Wald | – sehr schmutzige Reinigungsarbeiten – Ausführung von einfachen manuellen Tätigkeiten – Erledigung einfacher Unterhaltsarbeiten an Fahrzeugen, Maschinen, Geräten usw. – Erledigung einfacher Lager- und Speditionsaufgaben |
+| ellen Tätigkeiten im Bereich Gartenbau, Landwirtschaft,Tiefbau,Waldbewirtschaftung, Werkstätten usw. nach konkreten Anweisungen: – Reinigungsarbeiten aller Art – Erledigung einfacher Unterhalts- und Pflegearbeiten an Geräten, Anlagen, Kulturen und im Wald | – sehr schmutzige Reinigungsarbeiten – Ausführung von einfachen manuellen Tätigkeiten – Erledigung einfacher Unterhaltsarbeiten an Fahrzeugen, Maschinen, Geräten usw. – Erledigung einfacher Lager- und Speditionsaufgaben |
 |---|---|
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
 | – Ausbildung und Einarbeitung, | Wie LK 1, jedoch zusätzlich: |
-| 1⁄[^2_umschreibung_der_funktionen-31] Jahr | – Ausbildung und Einarbeitung, |
-| – erhebliche Körpergewandtheit und | [^2_umschreibung_der_funktionen-32]⁄[^2_umschreibung_der_funktionen-33] Jahr |
+| 1⁄[^zuordnung_der_beruflichen_tätigkeiten-36] Jahr | – Ausbildung und Einarbeitung, [^zuordnung_der_beruflichen_tätigkeiten-37]⁄[^zuordnung_der_beruflichen_tätigkeiten-38] Jahr |
+| – erhebliche Körpergewandtheit und |  |
 | Handfertigkeit | – gewisse Praxiskenntnisse |
 | Besonderes: | Besonderes: |
 | – hohe physische Beanspruchung | wie LK 1 |
@@ -1774,15 +1780,14 @@ Ausführung von vielseitigen einfachen Wie LK 3, jedoch zusätzlich:
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
 | – Ausbildung und Einführung am | Wie LK 3, jedoch zusätzlich: |
-| Arbeitsplatz, 1 Jahr | – Ausbildung und Einführung am |
-| – erweiterte Praxiskenntnisse | Arbeitsplatz, 1[^2_umschreibung_der_funktionen-34]⁄[^2_umschreibung_der_funktionen-35] Jahre |
+| Arbeitsplatz, 1 Jahr | – Ausbildung und Einführung am Arbeitsplatz, 1[^zuordnung_der_beruflichen_tätigkeiten-39]⁄[^zuordnung_der_beruflichen_tätigkeiten-40] Jahre |
+| – erweiterte Praxiskenntnisse |  |
 | – erhebliche Körpergewandtheit und | – erhebliche Praxiskenntnisse |
+| Handfertigkeit bzw. Fingerfertigkeit |  |
+| (Bereich Labor) |  |
+| Besonderes: | Besonderes: |
+| – hohe physische Beanspruchung | wie LK 3 |
 
-Handfertigkeit bzw. Fingerfertigkeit (Bereich Labor)
-
-Besonderes: Besonderes:
-
-- hohe physische Beanspruchung wie LK 3
 - oft erschwerende Umgebungseinflüsse
 - teilweise unregelmässige Arbeitszeit
 
@@ -1798,7 +1803,7 @@ Ausführung vielseitiger handwerklicher Wie LK 4, jedoch zusätzlich:
 
 | oder technischer Tätigkeiten im Bereich | – Erledigung von Reparaturen an |
 |---|---|
-| Gartenbau, Landwirtschaft, Labor,Tiefbau,Waldbewirtschaftung,Werkstätten, | Fahrzeugen, Geräten oder Unterhaltsaufgaben an technischen |
+| Gartenbau, Landwirtschaft, Labor,Tiefbau, Waldbewirtschaftung,Werkstätten, | Fahrzeugen, Geräten oder Unterhaltsaufgaben an technischen |
 | Gebäudeunterhalt usw. nach konkreten | Anlagen |
 | Anweisungen: – Erledigung verschiedener Arbeiten an oder in Anlagen, Gebäuden, Kulturen, im Wald und auf den Strassen – Erledigung einfacher Reparaturen an Fahrzeugen oder Maschinen – Bedienung verschiedener Holz- oder Metallbearbeitungsmaschinen – selbständige Durchführung von Routineanalysen | – Bedienung und Wartung von Spezialfahrzeugen und -maschinen – Ausführen des Unterhaltsdienstes an Gebäuden und Liegenschaften – Durchführung vielseitiger Laborarbeiten |
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
@@ -1822,7 +1827,7 @@ Ausführung vielseitiger handwerklicher Wie LK 6, jedoch zusätzlich:
 
 | oder technischer Tätigkeiten im Bereich | – Erledigung sehr schwieriger Repa- |
 |---|---|
-| Gartenbau, Landwirtschaft, Labor,Tiefbau,Waldbewirtschaftung,Werkstätten, | raturen bzw.Wartung technisch sehr komplizierter Anlagen |
+| Gartenbau, Landwirtschaft, Labor,Tiefbau, Waldbewirtschaftung,Werkstätten, | raturen bzw.Wartung technisch sehr komplizierter Anlagen |
 | Gebäudeunterhalt usw. aufgrund von klaren Richtlinien: – Erledigung schwieriger Arbeiten an oder in Anlagen, Gebäuden, Kulturen, im Wald und auf Strassen – Ausführung schwieriger Reparaturen – Überwachung und Wartung von technischen Betriebsanlagen – Durchführung relativ schwieriger Laborarbeiten – Ausführung einfacher Konstruktionsarbeiten – fachliche Weisungsbefugnis | – Verantwortung für einen spezialisierten technischen Ablauf |
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
@@ -1953,14 +1958,14 @@ prüfung mit entsprechenden Kenntnissen
 - erhebliche Praxiskenntnisse
 - erhebliche Kenntnisse der Prozesse und Abläufe
 
-Besonderes: Besonderes: 84 Funktionsraster: e. Öffentliche Sicherheit Funktionsraster:  e. Öffentliche Sicherheit
+Besonderes: Besonderes: Funktionsraster: e. Öffentliche Sicherheit Funktionsraster: e. Öffentliche Sicherheit
 
-| FG | Funktion Klassen [^2_umschreibung_der_funktionen-36] [^2_umschreibung_der_funktionen-37] [^2_umschreibung_der_funktionen-38] [^2_umschreibung_der_funktionen-39] 5 6 7 8 9 10 11 12 13 14 15 16 17 18 5-8 |
+| FG | Funktion Klassen [^zuordnung_der_beruflichen_tätigkeiten-41] [^zuordnung_der_beruflichen_tätigkeiten-42] [^zuordnung_der_beruflichen_tätigkeiten-43] [^zuordnung_der_beruflichen_tätigkeiten-44] [^zuordnung_der_beruflichen_tätigkeiten-45] 6 7 8 9 10 11 12 13 14 15 16 17 18 5-8 |
 |---|---|
 | III | Allgemeiner Polizeidienst 8-10 |
 | III | Leitung Dienst- oder Fachgruppe Polizei 8-10 |
-| III | Spezialisierter Polizeidienst 10-13 |
-| II | Leitung Teilbereich Polizei |
+| III | Spezialisierter Polizeidienst |
+| II | Leitung Teilbereich Polizei 10-13 |
 
 86
 
@@ -1980,7 +1985,7 @@ Absolvieren einer einjährigen theore- Erstinterventionen in einfacheren tischen
 | – abgeschlossene Berufslehre als | – Berufslehre und abgeschlossene |
 | Vorbildung oder gleichwertige | Polizeiausbildung |
 | Ausbildung | – erweiterte Praxiskenntnisse |
-| (Aufnahmebedingungen gemäss Richtlinien der Luzerner Polizei[^2_umschreibung_der_funktionen-40] | – gewisse Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle – erhebliche Körpergewandtheit und Handfertigkeit |
+| (Aufnahmebedingungen gemäss Richtlinien der Luzerner Polizei[^zuordnung_der_beruflichen_tätigkeiten-46] | – gewisse Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle – erhebliche Körpergewandtheit und Handfertigkeit |
 | Besonderes: | Besonderes: |
 
 - erhebliche psychische Beanspruchung
@@ -2172,74 +2177,89 @@ Leitung eines grossen, homogenen bzw. Wie LK 12, jedoch zusätzlich: grösseren,
 
 Besonderes: Besonderes:
 
-- teilweise unregelmässige Arbeitszeit wie LK 12 Anhang 2[^2_umschreibung_der_funktionen-41]
+- teilweise unregelmässige Arbeitszeit wie LK 12 Anhang 2[^zuordnung_der_beruflichen_tätigkeiten-47]
 
-[^2_umschreibung_der_funktionen-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-2]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-3]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
-[^2_umschreibung_der_funktionen-4]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-5]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-6]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-7]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
-[^2_umschreibung_der_funktionen-8]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-9]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-10]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-11]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-12]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-13]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-14]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
-[^2_umschreibung_der_funktionen-15]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-16]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-17]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-18]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
-[^2_umschreibung_der_funktionen-19]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-20]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-21]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-22]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-23]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-24]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
-[^2_umschreibung_der_funktionen-25]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-26]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-27]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-28]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-29]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-30]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-31]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-32]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-33]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-34]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-35]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-36]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-37]: SRL Nr. 73
-[^2_umschreibung_der_funktionen-38]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
-[^2_umschreibung_der_funktionen-39]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-[^2_umschreibung_der_funktionen-40]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-41]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^zuordnung_der_beruflichen_tätigkeiten-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-2]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-3]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
+[^zuordnung_der_beruflichen_tätigkeiten-4]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-5]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-6]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-7]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-8]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
+[^zuordnung_der_beruflichen_tätigkeiten-9]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-10]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-11]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-12]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-13]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-14]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-15]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-16]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
+[^zuordnung_der_beruflichen_tätigkeiten-17]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-18]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-19]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-20]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-21]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
+[^zuordnung_der_beruflichen_tätigkeiten-22]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-23]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-24]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-25]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-26]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-27]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-28]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
+[^zuordnung_der_beruflichen_tätigkeiten-29]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-30]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-31]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-32]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-33]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-34]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-35]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-36]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-37]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-38]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-39]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-40]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-41]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-42]: SRL Nr. 73
+[^zuordnung_der_beruflichen_tätigkeiten-43]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
+[^zuordnung_der_beruflichen_tätigkeiten-44]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-45]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+[^zuordnung_der_beruflichen_tätigkeiten-46]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^zuordnung_der_beruflichen_tätigkeiten-47]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
 
 ## Einreihung der Funktionsgruppe I in die Lohnklassen 
 
-### 1. Berufliche Tätigkeiten der Funktionsgruppe I (vom Regierungsrat gewählt; oberstes Kader gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 23. Juni 2002[^1_berufliche_tätigkeiten_der_funktionsgr-1] ) 
+### 1. Berufliche Tätigkeiten der Funktionsgruppe I (vom Regierungsrat gewählt; oberstes Kader gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 23. Juni 2002[^1_berufliche_tätigkeiten_der_funktionsgr-1][^1_berufliche_tätigkeiten_der_funktionsgr-2]
 
-- Vorsteherinnen und Vorsteher von Dienststellen
+- Leiterinnen und Leiter von Dienststellen
 - Departementssekretärinnen und Departementssekretäre
 - Rechtskonsulent oder Rechtskonsulentin des Regierungsrates
 - Beauftragter oder Beauftragte für Datenschutz
-- Informatikgesamtverantwortlicher oder Informatikgesamtverantwortliche
 
 [^1_berufliche_tätigkeiten_der_funktionsgr-1]: SRL Nr. 73
+[^1_berufliche_tätigkeiten_der_funktionsgr-2]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
 
-### 2. Berufliche Tätigkeiten der Funktionsgruppe I (nicht vom Regierungsrat gewählt) 
+### 2. Berufliche Tätigkeiten der Funktionsgruppe I (nicht vom Regierungsrat gewählt)[^2_berufliche_tätigkeiten_der_funktionsgr-1]
 
-- Staatsanwältinnen und Staatsanwälte LK 16
-- Gerichtspräsidentinnen und Gerichtspräsidenten 1. Instanz LK 16
-- Grundbuchinspektor oder Grundbuchinspektorin LK 16
-- Grundbuchverwalterinnen und Grundbuchverwalter LK 16
-- Richterinnen und Richter 1. Instanz (Instruktionstätigkeit) LK 15
-- Leitung Konkursamt (Konkursbeamtinnen und Konkursbeamte) LK 15
-- Amtsstatthalterinnen und Amtsstatthalter LK 15
-- kantonale Untersuchungsrichterinnen und Untersuchungsrichter LK 15
-- Jugendanwältinnen und Jugendanwälte LK 15
-- Richterinnen und Richter 1. Instanz (Beisitzerinnen und Beisitzer) LK 14
+| – Oberstaatsanwalt oder Oberstaatsanwältin | LK 18 |
+|---|---|
+| – Generalsekretärin oder Generalsekretär der Gerichte 2. Instanz | LK 17 |
+| – Präsidentin oder Präsident der Gruppe erstinstanzliche Gerichte | LK 17 |
+| – Stellvertretende Oberstaatsanwältinnen und Oberstaatsanwälte | LK 17 |
+| – Leitende Staatsanwältinnen und Staatsanwälte | LK 16 |
+| – Leitender Jugendanwalt oder leitende Jugendanwältin | LK 16 |
+| – Besondere Staatsanwältinnen und Staatsanwälte | LK 16 |
+| – Gerichtspräsidentinnen und Gerichtspräsidenten 1. Instanz | LK 16 |
+| – Abteilungspräsidentinnen und Abteilungspräsidenten der Gerichte 1. Instanz | LK 16 |
+| – Leiterin oder Leiter Grundbuch | LK 16 |
+| – Grundbuchverwalterinnen und Grundbuchverwalter | LK 16 |
+| – Staatsanwältinnen und Staatsanwälte | LK 15 |
+| – Jugendanwältinnen und Jugendanwälte | LK 15 |
+| – Richterinnen und Richter 1. Instanz | LK 15 |
+| – Konkursbeamtinnen und Konkursbeamte | LK 15 |
+| – Übertretungsstrafrichterinnen und Übertretungsstrafrichter | LK 14 |
+
+[^2_berufliche_tätigkeiten_der_funktionsgr-1]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
 
 ### 3. Bewertungskriterien für die Einreihung in Besoldungsklassen
 
@@ -2273,8 +2293,7 @@ Finanzdepartement
 | – Präsident oder Präsidentin der Steuerkommission für die | Fr.   80.–/Stunde |
 |---|---|
 | Veranlagung der juristischen Personen und der Kollektiv- und Kommanditgesellschafter/-gesellschafterinnen |  |
-| – Mitglieder der Steuerkommission für die Veranlagung der juristischen Personen und der Kollektiv- und | Fr.   60.–/Stunde |
-| Kommanditgesellschafter/-gesellschafterinnen |  |
+| – Mitglieder der Steuerkommission für die Veranlagung der juristischen Personen und der Kollektiv- und Kommanditgesellschafter/-gesellschafterinnen | Fr.   60.–/Stunde |
 | – Präsident oder Präsidentin der Steuerkommission für die | Fr.   80.–/Stunde |
 | Veranlagung der Selbständigerwerbenden (ohne Landwirtschaft) |  |
 | – Mitglieder der Steuerkommission für die Veranlagung der Selbständigerwerbenden (ohne Landwirtschaft) | Fr.   60.–/Stunde |
@@ -2287,9 +2306,6 @@ Finanzdepartement
 | – Vizepräsident oder Vizepräsidentin der Schlichtungsstelle | Fr.   70.–/Stunde |
 | – Mitglieder der Schlichtungsstelle | Fr.   60.–/Stunde |
 | Justiz- und Sicherheitsdepartement[^stundenlöhne_gemäss_3_der_besoldungsordn-1] |  |
-| – Präsident oder Präsidentin der Schlichtungsbehörde | Fr.   80.–/Stunde |
-| – Vizepräsident oder Vizepräsidentin der Schlichtungsbehörde | Fr.   70.–/Stunde |
-| – Mitglieder der Schlichtungsbehörde | Fr.   60.–/Stunde |
 | – Präsident oder Präsidentin des Einigungsamtes | Fr.   80.–/Stunde |
 | – Vizepräsident oder Vizepräsidentin und Mitglieder des | Fr.   60.–/Stunde |
 | Einigungsamtes |  |
@@ -2298,8 +2314,7 @@ Gesundheits- und Sozialdepartement
 
 | – Amtsarzt oder Amtsärztin sowie deren Stellvertretung für das Erstellen des Jahresberichts und die Teilnahme an Sitzungen | Fr.   90.–/Stunde |
 |---|---|
-| – Mitglieder der Fachkommission gemäss Psychotherapeutenverordnung, die nebst der Kommissionstätigkeit nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere | Fr.   70.–/Stunde |
-| Arbeiten ausserhalb der Sitzungen) |  |
+| – Mitglieder der Fachkommission gemäss Psychotherapeutenverordnung, die nebst der Kommissionstätigkeit nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) | Fr.   70.–/Stunde |
 | – Präsident oder Präsidentin und Mitglieder des Sanitätsrates, die nebst dieser Tätigkeit nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der | Fr.   75.–/Stunde |
 | Sitzungen) |  |
 | – Amtstierarzt oder Amtstierärztin und deren Stellvertretung für amtliche Tätigkeiten und Sitzungen | Fr.   90.–/Stunde |
@@ -2318,38 +2333,33 @@ Gesundheits- und Sozialdepartement
 | – Sekretär oder Sekretärin der Kostenverteilerkommission für Landzusammenlegungen | Fr.   55.–/Stunde |
 | – Sekretär oder Sekretärin der Schätzungskommission für die Zusammenlegung von Land und Wald | Fr.   55.–/Stunde |
 
-Gerichte
+Gerichte[^stundenlöhne_gemäss_3_der_besoldungsordn-5]
 
 | – Ersatzrichter oder Ersatzrichterin des Obergerichts | Fr. 100.–/Stunde |
 |---|---|
-| – Mitglieder der Aufsichtsbehörde über die Rechtsanwälte | Fr. 100.–/Stunde |
-| – Ersatzmitglieder der Aufsichtsbehörde über die Rechtsanwälte | Fr. 100.–/Stunde |
-| – Mitglieder der Aufsichtsbehörde über die Urkundspersonen | Fr. 100.–/Stunde |
-| – Ersatzmitglieder der Aufsichtsbehörde über die | Fr. 100.–/Stunde |
-| Urkundspersonen |  |
+| – Mitglieder und Ersatzmitglieder der Aufsichtsbehörde über die Anwältinnen und Anwälte | Fr. 100.–/Stunde |
+| – Mitglieder und Ersatzmitglieder der Aufsichtsbehörde über die Urkundspersonen | Fr. 100.–/Stunde |
 | – nebenamtlicher Fachrichter oder nebenamtliche Fachrichterin des Verwaltungsgerichts | Fr. 100.–/Stunde |
 | – Ersatzrichter oder Ersatzrichterin des Verwaltungsgerichts | Fr. 100.–/Stunde |
-| – Ersatzrichter oder Ersatzrichterin des Kriminalgerichts | Fr.   65.–/Stunde |
-| – Ersatzrichter oder Ersatzrichterin der Amtsgerichte | Fr.   65.–/Stunde |
-| – Mitglieder des Ausschusses für Kündigungsschutz, die nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören | Fr.   65.–/Stunde |
-| – Ersatzmitglieder des Ausschusses für Kündigungsschutz, die nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören | Fr.   65.–/Stunde |
-| – Mitglieder der Jugendgerichte, die nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem | Fr.   65.–/Stunde |
-| Amtsgericht angehören |  |
-| – Ersatzmitglieder der Jugendgerichte, die nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören | Fr.   65.–/Stunde |
-| – Vizepräsident oder Vizepräsidentin des Arbeitsgerichts | Fr.   75.–/Stunde |
-| – Fachrichter oder Fachrichterin des Arbeitsgerichts | Fr.   65.–/Stunde |
-| – Mitglieder der kantonalen Schätzungskommission nach | Fr. 100.–/Stunde |
+| – Präsident oder Präsidentin der Schlichtungsbehörde | Fr.   80.–/Stunde |
+| Miete und Pacht |  |
+| – nichtparitätische Mitglieder der Schlichtungsbehörde | Fr.   70.–/Stunde |
+| Miete und Pacht |  |
+| – paritätische Mitglieder der Schlichtungsbehörde Miete und Pacht | Fr.   60.–/Stunde |
+| – paritätische Mitglieder der Schlichtungsbehörde Arbeit | Fr.   60.–/Stunde |
+| – paritätische Mitglieder der Schlichtungsbehörde | Fr.   60.–/Stunde |
+| Gleichstellung |  |
+| – Mitglieder der kantonalen Schätzungskommission nach | Fr.  100.–/Stunde |
 | Enteignungsgesetz |  |
 | – Sekretär oder Sekretärin der kantonalen Schätzungskommission nach Enteignungsgesetz | Fr.   65.–/Stunde |
-| – Präsident oder Präsidentin der Kommission für bäuerliches Erbrecht | Fr.   60.–/Stunde |
-| – Mitglieder der Kommission für bäuerliches Erbrecht | Fr.   50.–/Stunde |
 
 Die Erhaltung der Kaufkraft dieser Lohnansätze wird aufgrund des Indexstandes November 2002 gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100) berechnet. Anhang 4
 
-[^stundenlöhne_gemäss_3_der_besoldungsordn-1]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
+[^stundenlöhne_gemäss_3_der_besoldungsordn-1]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
 [^stundenlöhne_gemäss_3_der_besoldungsordn-2]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
 [^stundenlöhne_gemäss_3_der_besoldungsordn-3]: Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008 (G 2008 375). 
 [^stundenlöhne_gemäss_3_der_besoldungsordn-4]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
+[^stundenlöhne_gemäss_3_der_besoldungsordn-5]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
 
 ## Vergütungen für besondere Arbeitsleistungen gemäss § 21 der Besoldungsverordnung 
 
@@ -2360,30 +2370,22 @@ Die Stelleninhaberinnen und -inhaber mit folgenden beruflichen Tätigkeiten habe
 | – Arzt oder Ärztin für die Strafanstalt Wauwilermoos | Vergütung gemäss geltendem Krankenkassentarif |
 | – Fürsorgearzt oder Fürsorgeärztin der Sozialberatungszentren | Vergütung gemäss geltendem Krankenkassentarif |
 
-Anhang 5
+Anhang 5[^vergütungen_für_besondere_arbeitsleistun-1]
+
+[^vergütungen_für_besondere_arbeitsleistun-1]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
 
 ## Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung 
 
 Funktionszulagen für die Geschäftsleitung Die folgenden Angestellten haben Anspruch auf die nachstehenden Funktionszulagen:
 
-| – Geschäftsleitung Staatsanwaltschaft | Fr. 9000.–/Jahr[^funktionszulagen_gemäss_13_absatz_4-1] |
+| – Gerichtspräsidentinnen und Gerichtspräsidenten der Bezirksgerichte, wobei der Präsident oder die Präsidentin der Gruppe erstinstanzliche Gerichte keine Funktionszulage erhält | Fr. 6000.–/Jahr |
 |---|---|
-| – Geschäftsleitung Amtsstatthalteramt Luzern-Stadt und Luzern-Land | Fr. 8100.–/Jahr |
-| – Geschäftsleitung Amtsstatthalteramt Hochdorf, Sursee und | Fr. 3000.–/Jahr |
-| Willisau |  |
-| – Geschäftsleitung Jugendanwaltschaft | Fr. 3600.–/Jahr |
-| – Geschäftsleitung der Amtsgerichte Luzern-Stadt und Luzern- | Fr. 6000.–/Jahr |
-| Land |  |
-| – Geschäftsleitung der Amtsgerichte Hochdorf, Sursee und Willisau | Fr. 3000.–/Jahr |
-| – Obmann oder Obfrau der Regierungsstatthalter/- statthalterinnen | Fr. 2100.–/Jahr |
-| – Präsident oder Präsidentin der Amtsstatthalter-Konferenz | Fr. 2100.–/Jahr |
+| – Gerichtspräsident oder Gerichtspräsidentin des Kriminalgerichts | Fr. 3000.–/Jahr |
+| – Obmann oder Obfrau der Regierungsstatthalterinnen und | Fr. 2100.–/Jahr |
+| -statthalter |  |
 
 Die Erhaltung der Kaufkraft dieser Funktionszulagen wird aufgrund des Indexstandes November 2002 gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100 Punkte) berechnet. Die mit diesen Arbeiten allenfalls verbundenen Überstunden sind mit der Funktionszulage abgegolten. Anhang 6
 
-[^funktionszulagen_gemäss_13_absatz_4-1]: Fassung gemäss Änderung vom 5. Juli 2005, in Kraft seit dem 1. Juli 2005 (G 2005 221).
-
 ## Vergütungen für Kommissionstätigkeit gemäss § 21 der Besoldungsverordnung 
 
-Gemäss § 5 der Personalverordnung haben Kommissionsmitglieder Anspruch auf die nachfolgenden Vergütungen sowie auf Spesenersatz. Weitere Ansprüche bestehen nicht. Gehört die Kommissionstätigkeit gemäss § 2 Unterabsatz f des Personalgesetzes zum Aufgabenbereich der oder des Angestellten, gilt die Teilnahme als Arbeitszeit und es besteht kein Anspruch auf eine Vergütung. Die Höhe des Stundenansatzes richtet sich nach der Art der Kommissionstätigkeit, welche durch die Wahlbehörde bei der Kommissionsbestellung festzulegen ist. Es können pauschale Entschädigungen festgelegt werden.
-
-Kommissionen mit beratender Tätigkeit Fr. 40.–/Stunde Kommissionen mit Entscheidungskompetenzen Fr. 50.–/Stunde Aufsichtskommissionen, Prüfungskommissionen Fr. 40.–/Stunde
+Gemäss § 5 der Personalverordnung haben Kommissionsmitglieder Anspruch auf die nachfolgenden Vergütungen sowie auf Spesenersatz. Weitere Ansprüche bestehen nicht. Gehört die Kommissionstätigkeit gemäss § 2 Unterabsatz f des Personalgesetzes zum Aufgabenbereich der oder des Angestellten, gilt die Teilnahme als Arbeitszeit und es besteht kein Anspruch auf eine Vergütung. Die Höhe des Stundenansatzes richtet sich nach der Art der Kommissionstätigkeit, welche durch die Wahlbehörde bei der Kommissionsbestellung festzulegen ist. Es können pauschale Entschädigungen festgelegt werden. Kommissionen mit beratender Tätigkeit Fr. 40.–/Stunde Kommissionen mit Entscheidungskompetenzen Fr. 50.–/Stunde Aufsichtskommissionen, Prüfungskommissionen Fr. 40.–/Stunde
