@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800a"
 title: "Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800a"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2006-09-11"
 in_force_since: "2007-07-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 800a Spitalgesetz 
 
-## vom 11. September 2006* (Stand 1. August 2008)
+## vom 11. September 2006 * (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 27. September 2005[^vom_11_september_2006_stand_1_august_200-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 27. September 2005[^vom_11_september_2006_stand_1_januar_201-1] ,
 
 beschliesst:
 
-[^vom_11_september_2006_stand_1_august_200-1]: GR 2006 968
+[^vom_11_september_2006_stand_1_januar_201-1]: GR 2006 968
 
 ## A. Allgemeine Bestimmungen
 
@@ -34,13 +34,13 @@ Spitalversorgung Die Spitalversorgung umfasst a. ambulante und stationäre Leist
 
 ### § 3 <a id="art-3"></a>
 
-Betriebsbewilligung und Aufsicht Die Betriebsbewilligung für Spitäler und die Aufsicht über die Spitäler richten sich nach den Bestimmungen des Gesundheitsgesetzes vom 13. September 2005[^art_3-1]. 2
+Betriebsbewilligung und Aufsicht Die Betriebsbewilligung für Spitäler und die Aufsicht über die Spitäler richten sich nach den Bestimmungen des Gesundheitsgesetzes vom 13. September 2005[^art_3-1] . 2
 
 [^art_3-1]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 4 <a id="art-4"></a>
 
-Spitalplanung und Spitalliste Für die Spitalplanung und die Spitalliste gelten die Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_4-1] und des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_4-2] (EGKVG). Insbesondere genehmigt der Kantonsrat[^art_4-3] die Spitalplanung (§ 2 Unterabs. a EGKVG).
+Spitalplanung und Spitalliste Für die Spitalplanung und die Spitalliste gelten die Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_4-1] und des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_4-2] (EGKVG). Insbesondere genehmigt der Kantonsrat[^art_4-3]  die Spitalplanung (§ 2 Unterabs. a EGKVG).
 
 [^art_4-1]: SR 832.10
 [^art_4-2]: SRL Nr. 865
@@ -48,7 +48,7 @@ Spitalplanung und Spitalliste Für die Spitalplanung und die Spitalliste gelten 
 
 ### § 5 <a id="art-5"></a>
 
-Vereinbarungen mit nichtkantonalen Spitälern Der Regierungsrat kann mit nichtkantonalen Spitälern im Sinn der §§ 7 ff. Vereinbarungen abschliessen und ihnen darin Leistungsaufträge erteilen, sofern sie in die Spitalliste aufgenommen wurden. Die §§ 9, 10, 11 Absatz 1, 12 Unterabsatz b, 13 Unterabsätze a– c, 14, 20, 23, 24, 27 und 35 sind sinngemäss anwendbar.
+Vereinbarungen mit nichtkantonalen Spitälern Der Regierungsrat kann mit nichtkantonalen Spitälern im Sinn der §§ 7 ff. Vereinbarungen abschliessen und ihnen darin Leistungsaufträge erteilen, sofern sie in die Spitalliste aufgenommen wurden. Die §§ 9, 10, 11 Absatz 1, 12 Unterabsatz b, 13 Unterabsätze a-c, 14, 20, 23, 24, 27 und 35 sind sinngemäss anwendbar.
 
 ### § 6 Aufnahmepflicht <a id="art-6"></a>
 
@@ -100,7 +100,7 @@ Leistungsaufträge Der Regierungsrat erteilt jedem Unternehmen in Übereinstimmu
 
 #### § 12 <a id="art-12"></a>
 
-Kantonsrat Der Kantonsrat a. setzt durch Kantonsratsbeschluss[^art_12-1] das Dotationskapital der Unternehmen fest, b. beschliesst die Globalbudgets für die Unternehmen, c. genehmigt die Eigentumsübertragung der Spitalbauten an die Unternehmen, d. nimmt die Geschäftsberichte der Unternehmen zur Kenntnis.
+Kantonsrat Der Kantonsrat a. setzt durch Kantonsratsbeschluss[^art_12-1]  das Dotationskapital der Unternehmen fest, b. beschliesst die Globalbudgets für die Unternehmen, c. genehmigt die Eigentumsübertragung der Spitalbauten an die Unternehmen, d. nimmt die Geschäftsberichte der Unternehmen zur Kenntnis.
 
 [^art_12-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt. 
 
@@ -116,7 +116,7 @@ d. erfüllt alle Aufgaben im Zusammenhang mit den Leistungen, die der Kanton bei
 
 #### § 15 Revisionsstelle <a id="art-15"></a>
 
-<sup>1</sup> Die Revisionsstelle kann aus einer oder mehreren Personen bestehen. Es kann eine externe Revisionsstelle oder die Finanzkontrolle gewählt werden.
+<sup>1</sup> Die Revisionsstelle kann aus einer oder mehreren Personen bestehen. Es kann eine ex-terne Revisionsstelle oder die Finanzkontrolle gewählt werden.
 
 <sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnungen den gesetzlichen Anforderungen entsprechen. Die Spitalräte übergeben der Revisionsstelle alle erforderlichen Unterlagen und erteilen die benötigten Auskünfte, auf Verlangen auch schriftlich.
 
@@ -130,7 +130,7 @@ a. Spitalrat
 
 <sup>1</sup> Jedes Unternehmen verfügt über einen Spitalrat.
 
-<sup>2</sup> Der Spitalrat ist das oberste Organ des Unternehmens und verantwortlich für die strategische Unternehmensführung. Der Spitalrat a. wirkt bei der Erarbeitung der Leistungsaufträge mit, b. schliesst mit dem Kanton die Leistungsvereinbarungen ab, c. gibt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis, d. unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit der mittelfristigen Planung des Kantons, e. stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals sowie zur Höhe des Globalbudgets, f. erstellt den Geschäftsbericht, g. erlässt die notwendigen Reglemente, wie das Spitalreglement, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement, h. wählt den Direktor oder die Direktorin und übt die Aufsicht über diese aus, i. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin, j. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin, 6
+<sup>2</sup> Der Spitalrat ist das oberste Organ des Unternehmens und verantwortlich für die strategische Unternehmensführung. Der Spitalrat a. wirkt bei der Erarbeitung der Leistungsaufträge mit, b. schliesst mit dem Kanton die Leistungsvereinbarungen ab, c. gibt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis, d. unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit der mittelfristigen Planung des Kantons, e. stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals so- wie zur Höhe des Globalbudgets, f. erstellt den Geschäftsbericht, g. erlässt die notwendigen Reglemente, wie das Spitalreglement, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement, h. wählt den Direktor oder die Direktorin und übt die Aufsicht über diese aus, i. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin, j. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin, 6
 
 k. regelt die erstinstanzlichen Entscheidbefugnisse der Organe und Organisationseinheiten des Unternehmens, l. erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Controllings Bericht.
 
@@ -208,7 +208,9 @@ Finanzhaushalt Der Finanzhaushalt ist nach anerkannten Grundsätzen zu führen. 
 
 <sup>1</sup> Jedes Unternehmen erstellt einen Finanz- und Entwicklungsplan. Dieser umfasst alle Bereiche, die in die Jahresrechnung aufgenommen werden, und gibt Auskunft über die mittelfristige Entwicklung der Leistungen und Ressourcen. Der Finanz- und Entwicklungsplan ist jährlich zu aktualisieren.
 
-<sup>2</sup> Die Unternehmen bringen dem Gesundheits- und Sozialdepartement ihre Finanz- und Entwicklungspläne rechtzeitig zur Kenntnis. Diese dienen als Grundlage für den Integrierten Finanz- und Aufgabenplan des Kantons.
+<sup>2</sup> Die Unternehmen bringen dem Gesundheits- und Sozialdepartement ihre Finanz- und Entwicklungspläne rechtzeitig zur Kenntnis. Diese dienen als Grundlage für den Aufgaben- und Finanzplan des Kantons.[^art_26-1]
+
+[^art_26-1]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
 
 ### § 27 Geschäftsbericht <a id="art-27"></a>
 
@@ -236,9 +238,9 @@ Finanzhaushalt Der Finanzhaushalt ist nach anerkannten Grundsätzen zu führen. 
 
 ### § 30 <a id="art-30"></a>
 
-<sup>1</sup> Für das Personal der Unternehmen gilt das Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 2001[^art_30-1] mit Ausnahme der §§ 3, 42, 43 und 69. Die §§ 31–36 und 60 sind sinngemäss anwendbar. 10
+<sup>1</sup> Für das Personal der Unternehmen gilt das Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 2001[^art_30-1]  mit Ausnahme der §§ 3, 42, 43 und 69. Die §§ 31–36 und 60 sind sinngemäss anwendbar. 10
 
-<sup>2</sup> Soweit das Personalgesetz[^art_30-2] gilt, kann der Spitalrat in einem Personalreglement aus betrieblichen Gründen hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses davon abweichen. Er kann in besonderen Fällen die Begründung des Arbeitsverhältnisses mit zivilrechtlichem Vertrag vorsehen.
+<sup>2</sup> Soweit das Personalgesetz[^art_30-2]  gilt, kann der Spitalrat in einem Personalreglement aus betrieblichen Gründen hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses davon abweichen. Er kann in besonderen Fällen die Begründung des Arbeitsverhältnisses mit zivilrechtlichem Vertrag vorsehen.
 
 <sup>3</sup> Das zuständige Organ kann den Kaderärztinnen und -ärzten bewilligen, in angemessenem Umfang im Namen und auf Rechnung des Unternehmens privatärztlich tätig zu sein.
 
@@ -261,15 +263,17 @@ Finanzhaushalt Der Finanzhaushalt ist nach anerkannten Grundsätzen zu führen. 
 
 <sup>3</sup> Unheilbar kranke und sterbende Patientinnen und Patienten haben Anspruch auf eine angepasste Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach den Grundsätzen der Palliativmedizin und -pflege.
 
-<sup>4</sup> Die Patientinnen und Patienten tragen im Rahmen ihrer Möglichkeiten zum guten Verlauf ihrer Behandlung bei. Insbesondere erteilen sie dem Spitalarzt oder der Spitalärztin möglichst vollständige Auskunft über ihren Gesundheitszustand und befolgen die Anordnungen, in die sie eingewilligt haben. 11
+<sup>4</sup> Die Patientinnen und Patienten tragen im Rahmen ihrer Möglichkeiten zum guten Verlauf ihrer Behandlung bei. Insbesondere erteilen sie dem Spitalarzt oder der Spitalärztin möglichst vollständige Auskunft über ihren Gesundheitszustand und befolgen die Anordnungen, in die sie eingewilligt haben.
 
 ### § 33 Haftung <a id="art-33"></a>
 
-<sup>1</sup> Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 1988[^art_33-1]. Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren geltend zu machen.
+<sup>1</sup> Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 1988[^art_33-1] . Dabei sind Forderungen nach Schadenersatz und Rück- 11
+
+griff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren geltend zu machen.
 
 <sup>2</sup> Die Unternehmen haften für ihre Verbindlichkeiten ausschliesslich mit dem eigenen Vermögen. Sie schliessen entsprechend der Art und des Umfangs der Risiken eine Haftpflichtversicherung ab.
 
-<sup>3</sup> Die Mitglieder des Spitalrates haften dem Unternehmen für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche sind vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_33-2] geltend zu machen.
+<sup>3</sup> Die Mitglieder des Spitalrates haften dem Unternehmen für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche sind vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_33-2]  geltend zu machen.
 
 [^art_33-1]: SRL Nr. 23
 [^art_33-2]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -286,27 +290,27 @@ Finanzhaushalt Der Finanzhaushalt ist nach anerkannten Grundsätzen zu führen. 
 
 ### § 35 <a id="art-35"></a>
 
-Ergänzendes Recht Soweit dieses Gesetz keine Bestimmungen über das Globalbudget enthält, gelten die §§ 1, 3, 7–10, 12 und 14–33 des Staatsbeitragsgesetzes vom 17. September 1996[^art_35-1] sinngemäss.
+Ergänzendes Recht Soweit dieses Gesetz keine Bestimmungen über das Globalbudget enthält, gelten die §§ 1, 3, 7–10, 12 und 14–33 des Staatsbeitragsgesetzes vom 17. September 1996[^art_35-1]  sinngemäss.
 
 [^art_35-1]: SRL Nr. 601
 
 ### § 36 Übergangsregelungen <a id="art-36"></a>
 
-<sup>1</sup> Mit Inkrafttreten dieses Gesetzes a. führen die Unternehmen die Betriebe weiter, b. gehen die Rechte und Pflichten des Kantons in Bezug auf die kantonalen Spitäler auf die jeweiligen Unternehmen über; vorbehalten bleibt das Eigentum an den Spitalbauten gemäss § 28 Absatz 1. 12
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes a. führen die Unternehmen die Betriebe weiter, b. gehen die Rechte und Pflichten des Kantons in Bezug auf die kantonalen Spitäler auf die jeweiligen Unternehmen über; vorbehalten bleibt das Eigentum an den Spitalbauten gemäss § 28 Absatz 1.
 
 <sup>2</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes legt der Regierungsrat für jedes Unternehmen eine Eröffnungsbilanz fest und wählt die Spitalräte.
 
-<sup>3</sup> Über Verwaltungsbeschwerden, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, entscheidet der jeweils zuständige Spitalrat.
+<sup>3</sup> Über Verwaltungsbeschwerden, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, entscheidet der jeweils zuständige Spitalrat. 12
 
 ### § 37 <a id="art-37"></a>
 
-Aufhebung von Bestimmungen Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^art_37-1] werden aufgehoben.
+Aufhebung von Bestimmungen Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^art_37-1]  werden aufgehoben.
 
 [^art_37-1]: SRL Nr. 800
 
 ### § 38 <a id="art-38"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_38-1] geändert: a. Personalgesetz vom 26. Juni 2001[^art_38-2], b. Finanzhaushaltgesetz vom 13. September 1977[^art_38-3].
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_38-1]  geändert: a. Personalgesetz vom 26. Juni 2001[^art_38-2] , b. Finanzhaushaltgesetz vom 13. September 1977[^art_38-3] .
 
 [^art_38-1]: Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
 [^art_38-2]: SRL Nr. 51
