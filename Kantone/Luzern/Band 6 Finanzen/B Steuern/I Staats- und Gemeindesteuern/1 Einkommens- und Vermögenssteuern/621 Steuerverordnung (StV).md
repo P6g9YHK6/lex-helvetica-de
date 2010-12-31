@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2009-07-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 621 Steuerverordnung 
 
-## vom 12. Dezember 2000* (Stand 1. Juli 2009)
+## vom 12. Dezember 2000* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_1_juli_2009-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_1_juli_2009-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_1_juli_2009-3],[^vom_12_dezember_2000_stand_1_juli_2009-4] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_1_januar_2011-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_1_januar_2011-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_1_januar_2011-3],[^vom_12_dezember_2000_stand_1_januar_2011-4] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2000_stand_1_juli_2009-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_dezember_2000_stand_1_juli_2009-2]: SRL Nr. 645
-[^vom_12_dezember_2000_stand_1_juli_2009-3]: SRL Nr. 647
-[^vom_12_dezember_2000_stand_1_juli_2009-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
+[^vom_12_dezember_2000_stand_1_januar_2011-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_dezember_2000_stand_1_januar_2011-2]: SRL Nr. 645
+[^vom_12_dezember_2000_stand_1_januar_2011-3]: SRL Nr. 647
+[^vom_12_dezember_2000_stand_1_januar_2011-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
 
 ## A. Staatssteuern
 
@@ -34,7 +34,9 @@ beschliesst:
 
 2
 
-<sup>3</sup> Für die Zurechnung von Grundstücken bei Handänderungen im Rahmen von Umstrukturierungen (§§ 26 und 75 StG) gelten die Vollzugsbestimmungen der direkten Bundessteuer sinngemäss.<sup>5</sup>
+<sup>3</sup> Für die Zurechnung von Grundstücken bei Handänderungen im Rahmen von Umstrukturierungen (§§ 26 und 75 StG) gelten die Vollzugsbestimmungen der direkten Bundessteuer sinngemäss.[^art_1-1]
+
+[^art_1-1]: Wollen sich mehrere Einwohnergemeinden zu einem Veranlagungskreis zusammenschliessen, gelten die Bestimmungen der Absätze 1–4 sinngemäss. 
 
 ### § 2 <a id="art-2"></a>
 
@@ -150,7 +152,7 @@ Pauschale für Liegenschaftsunterhaltskosten
 
 6
 
-ger Erwerbstätigkeit gilt als Erwerbseinkommen der Saldo der Gewinn- und Verlustrechnung nach Vornahme allfälliger steuerlicher Berichtigungen.
+Erwerbstätigkeit gilt als Erwerbseinkommen der Saldo der Gewinn- und Verlustrechnung nach Vornahme allfälliger steuerlicher Berichtigungen.
 
 <sup>2</sup> Bei der Berechnung des Abzugs sind Ersatzeinkünfte wie zum Beispiel Taggelder der Erwerbsersatzordnung, Invaliden-, Kranken-, Unfall- und Arbeitslosenversicherung dem Erwerbseinkommen gleichgestellt.
 
@@ -158,15 +160,31 @@ ger Erwerbstätigkeit gilt als Erwerbseinkommen der Saldo der Gewinn- und Verlus
 
 [^art_13-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
+### Stichtag
+
 #### § 14 <a id="art-14"></a>
 
-Stichtag Die Abzüge nach § 40 Absätze 1g und k StG werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.
+Die Abzüge nach § 40 Absätze 1g und k StG werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.
+
+### Teilung des Versicherungsabzugs für Kinder, des Kinderabzugs und des Steuerfreibetrages für Kinder
+
+#### § 14a[^art_14a-1] <a id="art-14a"></a>
+
+Bei getrennter Besteuerung der Eltern werden der Versicherungsabzug für Kinder nach § 40 Absatz 1g StG, der Kinderabzug nach § 42 Absatz 1a StG und der steuerfreie Betrag nach § 52 Absatz 1c StG hälftig geteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach § 40 Absatz 1c StG für das Kind geltend gemacht werden.
+
+[^art_14a-1]: Eingefügt durch Änderung vom 8. Juni 2010, in Kraft seit dem 1. Januar 2011 (G 2010 101).
+
+### Kinderbetreuungskosten
+
+#### § 14b[^art_14b-1] <a id="art-14b"></a>
+
+Erfüllen beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der Abzug erhöht sich auf höchstens 3350 Franken für Fremdbetreuungskosten, die infolge Berufstätigkeit der steuerpflichtigen Person entstehen. Eine andere Aufteilung der Fremdbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Fremdbetreuungskosten beider Elternteile zusammen mehr als 4700 Franken, werden die Abzüge im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
+
+[^art_14b-1]: Eingefügt durch Änderung vom 8. Juni 2010, in Kraft seit dem 1. Januar 2011 (G 2010 101).
+
+### 7
 
 #### § 15 <a id="art-15"></a>
-
-Geschäftsjahr
-
-<sup>1</sup> Das Geschäftsjahr umfasst bei Selbständigerwerbenden in der Regel 12 Monate.
 
 <sup>2</sup> Der Geschäftsabschluss kann ausnahmsweise aus sachlichen, wirtschaftlich vertretbaren Gründen verschoben werden.
 
@@ -182,13 +200,17 @@ Steuerfreies Vermögen
 
 <sup>3</sup> Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen namentlich Motorfahrzeuge, Boote, Flugzeuge, Reitpferde und wertvolle Sammlungen.
 
-### 7
+### § 17 <a id="art-17"></a>
 
-#### § 17 <a id="art-17"></a>
+Schuldenabzug
+
+<sup>1</sup> Zum Nachweis einer Schuld bedarf es der Bekanntgabe des Gläubigers oder der Gläubigerin und, sofern sie verzinslich ist, der Vorlage der Zinsquittung.
 
 <sup>2</sup> Der Abzug wird verweigert, wenn eine Inkassostelle den wirklichen Gläubiger oder die wirkliche Gläubigerin nicht bekannt gibt.
 
 <sup>3</sup> Der Abzug von Schulden ist ohne Rücksicht auf deren Fälligkeit zulässig.
+
+### 18
 
 #### § 18 <a id="art-18"></a>
 
@@ -198,15 +220,13 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit Bei A
 
 [^art_18-1]: Aufgehoben durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42).
 
-## 4. Steuerberechnung [^4_steuerberechnung_16-1]
+## 4. Steuerberechnung
 
-[^4_steuerberechnung_16-1]: Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+### § 20a <a id="art-20a"></a>
 
-### § 20a [^art_20a-1] <a id="art-20a"></a>
+8
 
-[^art_20a-1]: Aufgehoben durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. Januar 2009 (G 2009 339).
-
-### § 20b [^art_20b-1] <a id="art-20b"></a>
+### § 20b[^art_20b-1] <a id="art-20b"></a>
 
 Ermässigung der Vermögenssteuer für Beteiligungen
 
@@ -221,7 +241,7 @@ Ermässigung der Vermögenssteuer für Beteiligungen
 
 ### § 21 <a id="art-21"></a>
 
-8
+Voraussetzungen der Steuerbefreiung Ein Anspruch auf Steuerbefreiung besteht nur unter der Voraussetzung, dass Gewinn und Kapital, das den in § 70 Absatz 1e–i StG umschriebenen Zwecken gewidmet ist, auch tatsächlich bereitgestellt und bestimmungsgemäss verwendet wird.
 
 ### § 22 <a id="art-22"></a>
 
@@ -229,7 +249,9 @@ Beteiligungs- und Holdinggesellschaften
 
 <sup>1</sup> Für die Bewertung der Beteiligungen nach § 82 Absatz 1 und § 85 Absatz 1 StG gilt § 47 StG sinngemäss.
 
-<sup>2</sup> Für die Ermittlung der Quote von 20 Prozent gemäss § 83 Absatz 2b StG können mehrere Verkäufe in einem Geschäftsjahr zusammengerechnet werden.
+<sup>2</sup> …[^art_22-1]
+
+[^art_22-1]: Aufgehoben durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. Januar 2011 (G 2009 339).
 
 ### § 23 <a id="art-23"></a>
 
@@ -239,16 +261,11 @@ Verlegung des Geschäftsabschlusses
 
 <sup>2</sup> Die Kapitalsteuer ist bei Verlegung des Geschäftsabschlusses anteilsmässig geschuldet.
 
-### § 24[^art_24-1] <a id="art-24"></a>
+### 9
 
-Bemessung des Eigenkapitals
-
-<sup>1</sup> Für die Bemessung des Eigenkapitals ist das Eigenkapital am Bilanzstichtag des Geschäftsabschlusses nach Gewinnverwendung massgebend.
-
-<sup>2</sup> …[^art_24-2]
+#### § 24[^art_24-1] <a id="art-24"></a>
 
 [^art_24-1]: Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
-[^art_24-2]: Aufgehoben durch Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
 
 ## IV. Verfahren
 
@@ -256,17 +273,11 @@ Bemessung des Eigenkapitals
 
 ### § 25 <a id="art-25"></a>
 
-9
+10
 
-b. Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen tätig sein. Kann eine Einwohnergemeinde keine Person hauptamtlich im Steuerwesen beschäftigen, reicht ein kleineres Pensum aus, sofern die als Veranlagungsbehörde zu wählende Person erhöhten fachlichen Anforderungen genügt. Die Dienststelle Steuern des Kantons ist vor der Anstellung anzuhören. c. Die Stellvertretung ist gewährleistet. d. Für den Datenaustausch und die Datenbearbeitung werden die von der Dienststelle Steuern des Kantons definierten Anforderungen erfüllt.<sup>22</sup>
+<sup>6</sup> Für kleinere Gemeinden und für Stellvertretungen besteht ein Personalpool aus Personen, die durch die Dienststelle Steuern des Kantons als Veranlagungsbehörde gewählt werden.[^art_25-1]
 
-<sup>3</sup> Wird dem Gesuch der Einwohnergemeinde entsprochen, bezeichnet die Dienststelle Steuern des Kantons die Einwohnergemeinde als Veranlagungskreis und wählt mindestens eine Person zur Veranlagungsbehörde. <sup>23</sup>
-
-<sup>4</sup> Die Dienststelle Steuern des Kantons bestimmt, inwieweit bestimmte Personenkategorien (Pauschalierte usw.) nicht von der Einwohnergemeinde veranlagt werden. Für die Einkünfte aus Land- und Forstwirtschaft ist ein Einschätzungsvorschlag gemäss § 125 Absatz 1 StG zuhanden der Dienststelle Steuern des Kantons auszuarbeiten.
-
-<sup>5</sup> Wollen sich mehrere Einwohnergemeinden zu einem Veranlagungskreis zusammenschliessen, gelten die Bestimmungen der Absätze 1–4 sinngemäss.
-
-<sup>6</sup> Für kleinere Gemeinden und für Stellvertretungen besteht ein Personalpool aus Personen, die durch die Dienststelle Steuern des Kantons als Veranlagungsbehörde gewählt werden.<sup>24</sup>
+[^art_25-1]: Gemäss Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), wurden die Absätze 2 und 3 neu gefasst und Absatz 6 eingefügt. 
 
 ### § 26 <a id="art-26"></a>
 
@@ -277,12 +288,6 @@ Steuerkommission
 <sup>2</sup> Die Steuerkommission trifft ihren Entscheid mit einfacher Stimmenmehrheit. Ergibt sich bei Abstimmungen keine Stimmenmehrheit, zählt die Stimme des Präsidiums doppelt.
 
 <sup>3</sup> Die Sekretariatsarbeiten der Steuerkommissionen werden durch die Einwohnergemeinden oder die Dienststelle Steuern des Kantons besorgt.
-
-<sup>22</sup> <sup>Gemäss Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), wurden die</sup> Absätze 2 und 3 neu gefasst und Absatz 6 eingefügt.
-
-<sup>23</sup> <sup>Gemäss Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), wurden die</sup> Absätze 2 und 3 neu gefasst und Absatz 6 eingefügt.
-
-<sup>24</sup> <sup>Gemäss Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), wurden die</sup> Absätze 2 und 3 neu gefasst und Absatz 6 eingefügt. 10
 
 ## 2. Steuerveranlagung
 
@@ -296,17 +301,13 @@ Fristen
 
 <sup>3</sup> Kommen Steuer- oder Auskunftspflichtige einer Verfahrenspflicht nicht nach, sind sie unter Ansetzung einer Nachfrist von mindestens 10 Tagen zu mahnen.
 
-### § 28 <a id="art-28"></a>
+### 11
 
-Einsprache
-
-<sup>1</sup> Jede schriftliche Einwendung gegen die Veranlagung innerhalb der Einsprachefrist ist als Einsprache zu behandeln. Auf mündliche Einsprachen ist nicht einzutreten. Werden solche bei einer Steuerbehörde angebracht, hat diese den Einsprecher oder die Einsprecherin auf das Formerfordernis der Schriftlichkeit ausdrücklich aufmerksam zu machen.
-
-<sup>2</sup> Einsprachen ohne einen bestimmten Antrag sind unter Ansetzung einer Frist von mindestens 10 Tagen zur Verbesserung zurückzuweisen, unter Androhung des Nichteintretens bei Unterlassung.
+#### § 28 <a id="art-28"></a>
 
 <sup>3</sup> Kann den in der Einsprache gestellten Anträgen schon aufgrund der Einspracheschrift entsprochen werden, findet keine mündliche Einspracheverhandlung statt.
 
-### § 29 <a id="art-29"></a>
+#### § 29 <a id="art-29"></a>
 
 Einigung
 
@@ -316,13 +317,9 @@ Einigung
 
 <sup>3</sup> Die Veranlagung wird mit der Unterzeichnung rechtskräftig. Das Einspracherecht nach § 161 Absatz 2 StG bleibt vorbehalten.
 
-### 11
+#### § 30[^art_30-1] <a id="art-30"></a>
 
-#### § 30 <a id="art-30"></a>
-
-<sup>3</sup> Die Gebühr für eine Auskunft aus dem Steuerregister im Sinn von § 160 Absatz 3 StG beträgt 10 Franken pro steuerpflichtige Person, mindestens aber 20 Franken für jede Auskunft.
-
-<sup>4</sup> Die Bekanntgabe von Steuerfaktoren an Medien und deren Veröffentlichung sind untersagt.
+[^art_30-1]: Aufgehoben durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. Januar 2011 (G 2009 339).
 
 #### § 31 <a id="art-31"></a>
 
@@ -342,17 +339,17 @@ Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung 
 
 ### § 33 <a id="art-33"></a>
 
-Verzinsung von Vorauszahlungen
+12
 
-<sup>1</sup> Vorauszahlungen sind entsprechend ihrem Zahlungseingang, frühestens ab 1. Januar der Steuerperiode, bis zur Fälligkeit der Abgabeforderung zu verzinsen.
-
-<sup>2</sup> Die provisorische oder definitive Verrechnungssteuergutschrift wird ab 1. Juni der Veranlagungsperiode bis zur Fälligkeit der Abgabeforderung verzinst, wenn die steuerpflichtige Person das Wertschriftenverzeichnis bis zum 31. März der Veranlagungsperiode einreicht.
+pflichtige Person das Wertschriftenverzeichnis bis zum 31. März der Veranlagungsperiode einreicht.
 
 <sup>3</sup> Wird das Wertschriftenverzeichnis nach dem 31. März der Veranlagungsperiode eingereicht, gilt die provisorische oder definitive Verrechnungssteuergutschrift ab Datum der Gutschrift bei der Einwohnergemeinde, frühestens ab 1. Juni der Veranlagungsperiode, als Vorauszahlung, die bis zur Fälligkeit der Abgabeforderung zu verzinsen ist.
 
-### § 34 <a id="art-34"></a>
+### Verzinsung zu viel bezahlter Beträge
 
-12
+#### § 34 <a id="art-34"></a>
+
+Bezahlte Beträge, die den definitiven Rechnungsbetrag übersteigen, sind ab Fälligkeit oder späterem Zahlungseingang bis zur Rückzahlung zu verzinsen.
 
 ### Verzinsung zu wenig bezahlter Beträge
 
@@ -368,15 +365,11 @@ Soweit der definitive Rechnungsbetrag bei Fälligkeit der Abgabeforderung oder 3
 
 <sup>2</sup> Die Schlussabrechnung der Verrechnungssteuergutschrift  für die laufende Steuerperiode erfolgt mit der Schlussrechnung der folgenden Steuerperiode.
 
-### Rückerstattung bezahlter Beträge
+### 13
 
 #### § 37 <a id="art-37"></a>
 
-<sup>1</sup> Die Bezugsbehörde kann Vorauszahlungen, soweit sie die aufgrund der Steuererklärung, der letzten Veranlagung oder des mutmasslich geschuldeten Betrags berechneten Abgabebeträge übersteigen, sowie zu viel bezahlte Beträge ohne Antrag der steuerpflichtigen Person zurückerstatten. Vorauszahlungen werden auf Antrag der steuerpflichtigen Person so weit zurückerstattet, als eine Steuerrechnung vorliegt, die tiefer ist als die geleisteten Vorauszahlungen.
-
-<sup>2</sup> Verlegt die steuerpflichtige Person ihren Wohnsitz während der Steuerperiode in eine andere luzernische Gemeinde oder einen anderen Kanton mit Gegenwartsbesteuerung, werden ihr Vorauszahlungen, die der Wegzugsgemeinde entrichtet und der laufenden Steuerperiode gutgeschrieben worden sind, samt Zins zurückerstattet. Die Bezugsbehörde kann diese stattdessen direkt der Zuzugsgemeinde überweisen.
-
-<sup>3</sup> Ergibt eine aufgrund des Todes eines Ehegatten oder eines eingetragenen Partners erstellte Schlussrechnung einen Saldo zugunsten der Ehegatten oder zugunsten der eingetragenen Partner, kann die Bezugsbehörde diesen auf das Kontokorrent des überlebenden Ehegatten oder des überlebenden eingetragenen Partners übertragen.[^art_37-1]
+tragenen Partner, kann die Bezugsbehörde diesen auf das Kontokorrent des überlebenden Ehegatten oder des überlebenden eingetragenen Partners übertragen.[^art_37-1]
 
 [^art_37-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
@@ -386,9 +379,11 @@ Soweit der definitive Rechnungsbetrag bei Fälligkeit der Abgabeforderung oder 3
 
 Die Bezugsbehörde kann die für eine bestimmte Steuerperiode eingegangene Zahlung mit offenen Forderungen aus anderen Steuerperioden verrechnen.
 
-### 13
+### Mahngebühren
 
 #### § 39 <a id="art-39"></a>
+
+<sup>1</sup> Die Mahngebühr nach den §§ 145 Absatz 4 und 192 Absatz 4 StG beträgt 40 Franken. Für die erste Mahnung wird keine Gebühr erhoben.
 
 <sup>2</sup> Mahngebühren werden zusammen mit den Staats- und Gemeindesteuern in Rechnung gestellt und bezogen. Sie fallen der Bezugsbehörde zu.
 
@@ -398,23 +393,19 @@ Die Bezugsbehörde kann die für eine bestimmte Steuerperiode eingegangene Zahlu
 
 Nur teilweise eingebrachte Steuerbeträge sind auf den Staat und die anspruchsberechtigten Gemeinden im Verhältnis der bezogenen Steuereinheiten zu verteilen.
 
-### Erlassbehörde
-
-### 28
-
 #### § 41 <a id="art-41"></a>
 
-<sup>1</sup> Die Zuständigkeit der Erlassbehörde richtet sich nach dem Betrag des anbegehrten Erlasses, welcher sich aus Staats- und Gemeindesteuern, Bussen, Mahngebühren und Verfahrenskosten ohne Zinsen summiert. Über Erlassgesuche entscheidet a. bis 5000 Franken die Einwohnergemeinde, b. bei mehr als 5000 Franken die Dienststelle Steuern des Kantons, c. bei mehr als 25000 Franken das Finanzdepartement.[^art_41-1]
-
-<sup>2</sup> Wird ein Erlassgesuch für mehrere Steuerperioden gestellt, richtet sich die Zuständigkeit nach den auf die einzelnen Steuerperioden entfallenden Beträgen ohne Zinsen. Sind nach Absatz 1 verschiedene Erlassbehörden zuständig, entscheidet die nach dem höchsten Betrag einer Steuerperiode zuständige Behörde über das Gesuch.
-
-<sup>3</sup> Die Dienststelle Steuern des Kantons entscheidet abweichend von Absatz 1a über Erlassgesuche von juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft sowie über Gesuche um Erlass der Quellensteuer mit Ausnahme der Quellensteuer nach § 110 StG.
-
-[^art_41-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. Juli 2009 (G 2009 201).
+14
 
 #### § 42 <a id="art-42"></a>
 
-14
+Erlassentscheid
+
+<sup>1</sup> Bei Behandlung von Erlassgesuchen ist die Verordnung über die Behandlung von Erlassgesuchen für die direkte Bundessteuer sinngemäss anzuwenden.
+
+<sup>2</sup> Ein Erlass ist für alle beteiligten Gemeinwesen im gleichen Verhältnis auszusprechen.
+
+<sup>3</sup> Der Entscheid über den Erlass kann an Bedingungen (Abschlagszahlungen, Sicherheitsleistungen usw.) geknüpft werden.
 
 ## B. Gemeindesteuern
 
@@ -434,21 +425,19 @@ Natürliche Personen
 
 <sup>4</sup> Im Übrigen richtet sich die Ausscheidung der Gemeindesteueranteile, soweit diese Verordnung nichts anderes bestimmt, nach dem interkantonalen Doppelbesteuerungsrecht.
 
-### § 44 <a id="art-44"></a>
+### 15
 
-Juristische Personen
+#### § 44 <a id="art-44"></a>
 
-<sup>1</sup> Hat eine juristische Person ausserhalb der Gemeinde, in der sich am Ende der Steuerperiode oder der Steuerpflicht ihr Sitz befindet, Grundstücke, Betriebe oder Betriebsstätten, steht der Gemeinde, in deren Gebiet diese liegen, ein entsprechender Anteil am Steuerbetrag zu.
-
-<sup>2</sup> Im Übrigen gelten die Bestimmungen von § 43 sinngemäss.
-
-### § 45 <a id="art-45"></a>
+#### § 45 <a id="art-45"></a>
 
 Land- oder forstwirtschaftliche Grundstücke Das Einkommen aus land- oder forstwirtschaftlichen Grundstücken, die sich in mehreren Gemeinden befinden, ist im Verhältnis der Steuerwerte zu verteilen, sofern diese auf Ertragswertschatzungen beruhen.
 
-### 15
-
 #### § 46 <a id="art-46"></a>
+
+Einzelfirmen
+
+<sup>1</sup> Führt eine natürliche Person ausserhalb ihrer Wohnsitzgemeinde einen Geschäftsbetrieb, sind vom Einkommen aus dem Geschäftsbetrieb 25 Prozent der Wohnsitzgemeinde zuzuteilen.
 
 <sup>2</sup> Übersteigt der nach den Grundsätzen des interkantonalen Doppelbesteuerungsrechts ermittelte Anteil einer Betriebsstätte, die sich am Wohnsitz der steuerpflichtigen Person befindet, 25 Prozent am Gesamteinkommen des Geschäftsbetriebes, ist der Wohnsitzgemeinde anstelle des pauschalen Anteils von 25 Prozent der höhere Anteil zuzuweisen.
 
@@ -468,11 +457,7 @@ Personengesellschaften
 
 ### § 48 <a id="art-48"></a>
 
-Geltendmachung des Anspruchs
-
-<sup>1</sup> Erhebt eine Gemeinde Anspruch auf einen Steueranteil, hat sie dies der Gemeinde des Veranlagungsorts bis zum Ende der Steuerperiode, bei Erbfällen innerhalb von sechs Monaten seit Kenntnis der Ausscheidungsvoraussetzungen, mitzuteilen.
-
-<sup>2</sup> Erfolgt die Mitteilung nicht fristgerecht, unterbleibt die Ausscheidung, sofern die Veranlagungsgemeinde vom Ausscheidungsanspruch nicht sonst wie Kenntnis hat.
+16
 
 ### § 49 <a id="art-49"></a>
 
@@ -484,87 +469,59 @@ Zuständigkeit
 
 ### § 50 <a id="art-50"></a>
 
-16
+Eröffnung
+
+<sup>1</sup> Der Entscheid über die Steuerausscheidung ist der steuerpflichtigen Person sowie den anteilsberechtigten Gemeinden unter Hinweis auf das Einspracherecht schriftlich zu eröffnen.
 
 <sup>2</sup> Eine Einsprache ist den übrigen Einspracheberechtigten unter Ansetzung einer Frist von 30 Tagen zur Vernehmlassung zuzustellen.
 
 ## II. Liegenschaftssteuer
 
-### § 51 <a id="art-51"></a>
+### 17
 
-<sup>1</sup> Die Liegenschaftssteuer ist für das ganze Jahr geschuldet. Änderungen in den Eigentums- oder Nutzniessungsverhältnissen am Grundstück, die nach dem 1. Januar eintreten, sind für Personen, die bis Ende Jahr aufgrund persönlicher Zugehörigkeit im Kanton steuerpflichtig sind, ohne Einfluss auf die Steuerpflicht.
-
-<sup>2</sup> Für Grundstücke, die mit einer Nutzniessung belastet sind, hat die Nutzniesserin oder der Nutzniesser die Liegenschaftssteuer zu entrichten.
-
-<sup>3</sup> Für Personengesamtheiten ohne juristische Persönlichkeit, die das Eigentum oder die Nutzniessung an einem Grundstück haben, ist eine Gesamtveranlagung der Liegenschaftssteuer zulässig. Personengesamtheiten haben auf Verlangen der Veranlagungsbehörde eine Vertretung zu bezeichnen. Unterlassen sie dies, gelten amtliche Mitteilungen an Personengesamtheiten als rechtsgültig eröffnet, wenn sie einem handlungsfähigen Mitglied der Personengesamtheit zugestellt wurden.
-
-<sup>4</sup> Als wesentliche Änderung des Steuerwertes gemäss § 246 Absatz 1 StG gilt eine Änderung um mehr als 400000 Franken.
+#### § 51 <a id="art-51"></a>
 
 ## C. Schlussbestimmungen
 
 ## I. Aufhebung und Änderung von Erlassen
 
-### § 52 <a id="art-52"></a>
+### , 36
 
-17
+### 39 .
 
-d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975<sup>32</sup> , e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961 <sup>33</sup> , f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
+#### § 52 <a id="art-52"></a>
 
-- 9. September 1986 <sup>34</sup> , g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953 .
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986[^art_52-1] , b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990 ,
 
-<sup>35</sup>
+<sup>34</sup>
 
-### § 53 <a id="art-53"></a>
+c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom ,
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang<sup>36</sup>  geändert: a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965 ,
+- 22. September 1992 [^art_52-2] d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975 e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961 ,
 
 <sup>37</sup>
 
-b. Verordnung zum Stipendiengesetz vom 4. September 1992 <sup>38</sup> , c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967 <sup>39</sup> , d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908 ,
+f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
 
-<sup>40</sup>
+- 9. September 1986 [^art_52-3] , g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953
 
-e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994 ,
+[^art_52-1]: G 1986 161 (SRL Nr. 620a)
+[^art_52-2]: G 1992 298 (SRL Nr. 620c)
+[^art_52-3]: G 1986 154 (SRL Nr. 647a)
 
-<sup>41</sup>
+### 46 , , 47 48 , 49 .
 
-f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995 <sup>42</sup> , g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 ,
+#### § 53 <a id="art-53"></a>
 
-<sup>43</sup>
+18
 
-h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996 <sup>44</sup> , i. Sozialhilfeverordnung vom 13. Juli 1990 <sup>45</sup> .
+e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994[^art_53-1] , f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995 g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996 i. Sozialhilfeverordnung vom 13. Juli 1990
 
-<sup>32</sup> <sup>G 1975 58 (SRL Nr. 621)</sup>
+[^art_53-1]: SRL Nr. 665
 
-<sup>33</sup> <sup>V XVI 140 (SRL Nr. 623)</sup>
+## ...
 
-<sup>34</sup> <sup>G 1986 154 (SRL Nr. 647a)</sup>
-
-<sup>35</sup> <sup>V XIV 900 (SRL Nr. 661)</sup>
-
-<sup>36</sup> <sup>Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerver-</sup> ordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
-
-<sup>37</sup> <sup>SRL Nr. 210</sup>
-
-<sup>38</sup> <sup>SRL Nr. 575a</sup>
-
-<sup>39</sup> <sup>SRL Nr. 627</sup>
-
-<sup>40</sup> <sup>SRL Nr. 631</sup>
-
-<sup>41</sup> <sup>SRL Nr. 665</sup>
-
-<sup>42</sup> <sup>SRL Nr. 688</sup>
-
-<sup>43</sup> <sup>SRL Nr. 866a</sup>
-
-<sup>44</sup> <sup>SRL Nr. 875</sup>
-
-<sup>45</sup> <sup>SRL Nr. 892a</sup> 18
-
-## ...[^46-1]
-
-[^46-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
+<sup>50</sup>
 
 ### § 54 [^art_54-1] <a id="art-54"></a>
 
