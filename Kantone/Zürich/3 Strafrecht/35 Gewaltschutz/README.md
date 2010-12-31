@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [351](351%20Gewaltschutzgesetz%20%28GSG%29.md) | Gewaltschutzgesetz | GSG | 2007-04-01 | 2010-07-01 |
+| [351](351%20Gewaltschutzgesetz%20%28GSG%29.md) | Gewaltschutzgesetz | GSG | 2007-04-01 | 2011-01-01 |
