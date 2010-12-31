@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/1/1"
 title: "Gesetz über den Natur- und Heimatschutz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.1"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1971-05-02"
 in_force_since: "2006-05-07"
@@ -136,17 +136,17 @@ Kanton Glarus
 
 ### 1 Der Kanton und die Standortgemeinde leisten Beiträge an die Kosten der Erhaltung und Pflege von schützenswerten Ortsbildern, Kultur- und Baudenkmälern. Diese werden aufgrund der Bedeutung des Objektes unter Festsetzung eines Höchstbeitrages in Prozenten der beitragsberechtigten Kosten festgelegt.
 
-### 2 Für Objekte, die in einem Inventar gemäss Artikel 9 enthalten sind, werden die Beiträge aufgrund der Finanzkraft sowie der Belastung der betreffenden Gemeinde durch Aufgaben auf dem Gebiete des Natur- und Heimatschutzes aufgeteilt.
+### 2 Für Objekte, die in einem Inventar gemäss Artikel 9 enthalten sind, werden die Beiträge aufgrund der Belastung der betreffenden Gemeinde durch Aufgaben auf dem Gebiete des Natur- und Heimatschutzes aufgeteilt.
 
 ### 3 Für schutzwürdige Objekte, die nicht in einem Inventar, aber in einem Verzeichnis gemäss Artikel 9 enthalten sind, können Kantonsbeiträge zugesichert werden. Diese können von angemessenen Leistungen der Gemeinde oder Dritter abhängig gemacht werden.
 
 #### Beiträge für geschichtliche Stätten, an Ausgrabungen und historische Funde
 
-##### Art. 14 <a id="art-14"></a>
+##### Art. 14* <a id="art-14"></a>
 
 ### 1 Der Kanton und die Standortgemeinde leisten Beiträge an die Kosten der Erhaltung und Pflege von geschichtlichen Stätten, an die Sicherung historischer Funde sowie an Ausgrabungen und die damit verbundenen Arbeiten. Die Beiträge werden aufgrund der Bedeutung des Objektes unter Festsetzung eines Höchstbeitrages in Prozenten der beitragsberechtigten Kosten festgelegt.
 
-### 2 Für Objekte, die in einem Inventar gemäss Artikel 9 enthalten sind, werden die Beiträge aufgrund der Finanzkraft sowie der Belastung der betreffenden Gemeinde durch Aufgaben auf dem Gebiete des Natur- und Heimatschutzes aufgeteilt.
+### 2 Für Objekte, die in einem Inventar gemäss Artikel 9 enthalten sind, werden die Beiträge aufgrund der Belastung der betreffenden Gemeinde durch Aufgaben auf dem Gebiete des Natur- und Heimatschutzes aufgeteilt.
 
 ### 3 Für schutzwürdige Objekte, die nicht in einem Inventar, aber in einem Verzeichnis gemäss Artikel 9 enthalten sind, können Kantonsbeiträge zugesichert werden.
 
@@ -224,37 +224,59 @@ Kanton Glarus
 
 ### Verfahrenskoordination
 
-#### Art. 24* <a id="art-24"></a>
+#### Art. 24* Die Verfahrenskoordination richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung[^art_24-1]. <a id="art-24"></a>
 
-### 1 Bewilligungen aufgrund dieses Gesetzes oder der Bundesgesetzgebung über den Natur- und Heimatschutz sollen soweit möglich mit anderen notwendigen Bewilligungen koordiniert werden.
+[^art_24-1]: GS VII B 1.7. 2010–35
 
-### 2 Bedarf es im Zusammenhang mit einem Bauvorhaben einer Bewilligung aufgrund der Gesetzgebung über den Natur- und Heimatschutz, so übermittelt die zuständige Behörde ihren Entscheid samt Auflagen im Rahmen des Vorprüfungsverfahrens gemäss Artikel 37 Absatz 3 des Raumplanungs- und Baugesetzes[^2_bedarf_es_im_zusammenhang_mit_einem_ba-1] der Bewilligungsbehörde. Diese eröffnet mit
+### Rechtsschutz
 
-[^2_bedarf_es_im_zusammenhang_mit_einem_ba-1]: GS VII B/1/1 1.7.2008–33
+#### Art. 25* <a id="art-25"></a>
 
-## ihrem Baubewilligungsentscheid auch die natur- und heimatschutzrechtlichen Entscheide.
+### 1 Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen sowie der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz.
 
-### 3 Der Regierungsrat ist befugt, weitere für die Koordination der Verfahren notwendige Bestimmungen zu erlassen.
+### 2 Ist bei einem erstinstanzlichen Entscheid aufgrund der Natur und Heimatschutzgesetzgebung die direkte Information der Betroffenen mit unverhältnismässigem Aufwand verbunden oder können die Betroffenen nicht abschliessend bezeichnet werden, so wird der Entscheid im Amtsblatt ausgeschrieben und mit einer Einsprachefrist von 30 Tagen öffentlich aufgelegt. Vorbehalten bleiben spezielle Verfahrensregelungen.
 
-#### Rechtsschutz
-
-##### Art. 25 <a id="art-25"></a>
-
-### 1 Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Verwaltungsrechtspflegegesetz.
-
-### 2 Ist bei einem erstinstanzlichen Entscheid aufgrund der Natur- und Heimatschutzgesetzgebung die direkte Information der Betroffenen mit unverhältnismässigem Aufwand verbunden oder können die Betroffenen nicht abschliessend bezeichnet werden, so wird der Entscheid im Amtsblatt publiziert und mit einer Einsprachefrist von 30 Tagen öffentlich aufgelegt. Vorbehalten bleiben spezielle Verfahrensregelungen.
+### 3 Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz.
 
 #### Sparmassnahme zu Artikel 13
 
-##### Art. 25 <sup>a</sup> Bis Ende des Jahres 2007 werden keine Gesuche für Beiträge an Ortsbildschutz und Denkmalpflege gemäss Artikel 13 behandelt, die nach dem 31. Dezember 2004 eingereicht worden sind. Bis am 31. Dezember 2004 eingereichte Gesuche werden behandelt, wenn sie die formellen Anforderungen erfüllen. <a id="art-25-2"></a>
+##### Art. 25<sup>a</sup> Bis Ende des Jahres 2007 werden keine Gesuche für Beiträge an Ortsbildschutz und Denkmalpflege gemäss Artikel 13 behandelt, die nach dem 31. Dezember 2004 eingereicht worden sind. Bis am 31. Dezember 2004 eingereichte Gesuche werden behandelt, wenn sie die formellen Anforderungen erfüllen. <a id="art-25a"></a>
+
+##### Art. 26 Dieses Gesetz tritt auf den 1. Januar 1972 in Kraft. <a id="art-26"></a>
 
 ## IV G/1/1
 
-### Art. 26 Dieses Gesetz tritt auf den 1. Januar 1972 in Kraft. <a id="art-26"></a>
+LG 5. Mai 2002 (SBE 8. Bd. Heft 4 S. 214) Art. (3), (8), 9 Abs.1,(3) und 4, 9<sup>a</sup> (n), 11,(11<sup>a</sup> [n]),11<sup>b</sup> (n), 11<sup>c</sup> (n), 12, (14), (16 Abs. 2), 19, 19<sup>a</sup> (n), 19<sup>b</sup> (n) in Kraft ab 1. Januar 2003. Die Artikel sind neu durchnummeriert: 9<sup>a</sup>–11 zu 10–12, 11<sup>a</sup> zu 13, 11<sup>b</sup> zu 14, 11<sup>c</sup> zu 15, 12–19 zu 16–23, 19<sup>a</sup> zu (24), 19<sup>b</sup> zu 25, 20 zu 26.
+
+LG 1. Mai 2005 (SBE 9. Bd. Heft 4 S. 227)
+
+### Art. 25<sup>a</sup> (n) in Kraft ab 1. Januar 2005 (rückwirkend) <a id="art-25a-2"></a>
+
+LG 7. Mai 2006 (SBE 10. Bd. Heft 1 S. 42)
+
+### Art. 3, 8 Abs. 2, 9 Abs. 3, 15 Abs. 3, 16 Abs. 2, 17, 18, <a id="art-3-2"></a> <a id="art-8-2"></a>
+
+19 Abs. 2 (genehm. Bundeskanzlei 3. November 2006), 22, 23 (+), (24 Abs. 2) in Kraft ab sofort (RVO)
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 323)
+
+### Art. 13 Abs. 1, 16 Abs. 1 Bst. c (n), Bst. c und d <a id="art-13-2"></a>
+
+bisher zu d und e in Kraft ab 1. Januar 2008 (NFA)
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 340)
+
+### Art. 13 Abs. 2, 14 Abs. 2 in Kraft ab 1. Januar 2011 <a id="art-13-3"></a>
+
+(Finanzausgleich)
+
+LG 2. Mai 2010 (SBE 11. Bd. Heft 5 S. 378)
+
+### Art. 24, 25 in Kraft ab 1. Januar 2011 (Raumentwick- <a id="art-24-2"></a> <a id="art-25-2"></a>
+
+lungs- und Baugesetz)
 
 ** Art. 6 aufgehoben LG 3. Mai 1987
-
-** Aufgehoben LG 7. Mai 2006 per sofort
 
 Änderungen des Gesetzes:
 
@@ -268,18 +290,4 @@ punkt des Inkrafttretens dieser Änderung noch nicht
 
 erledigten Geschäfte erfolgt nach bisherigem Recht.
 
-Art. (3), (8), 9 Abs.1,(3) und 4, 9a (n), 11,11a (n),11b (n),
-
-1\. Januar 2003. Die Artikel sind neu durchnumme-
-
-Art. 25a (n) in Kraft ab 1. Januar 2005 (rückwirkend)
-
-Art. 3, 8 Abs. 2, 9 Abs. 3, 15 Abs. 3, 16 Abs. 2, 17, 18,
-
-19 Abs. 2 (genehm. Bundeskanzlei 3. November
-
-2006), 22, 23 (+), 24 Abs. 2 in Kraft ab sofort (RVO)
-
-Art. 13 Abs. 1, 16 Abs. 1 Bst. c (n), Bst. c und d
-
-bisher zu d und e in Kraft ab 1. Januar 2008 (NFA)
+** Aufgehoben LG 7. Mai 2006 per sofort
