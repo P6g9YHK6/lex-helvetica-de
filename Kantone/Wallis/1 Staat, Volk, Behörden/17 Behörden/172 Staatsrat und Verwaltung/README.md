@@ -12,7 +12,7 @@
 | [172.011](172.011%20Reglement%20des%20Staatsrates.md) | Reglement des Staatsrates |  | 1997-05-01 | 1997-05-01 |
 | [172.050](172.050%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Kantonsverwaltung.md) | Reglement über die Organisation der Kantonsverwaltung |  | 2004-01-01 | 2010-01-01 |
 | [172.12](172.12%20Gesetz%20betreffend%20die%20Bez%C3%BCge%20der%20Magistraten%20der%20vollziehenden%20Beh%C3%B6rde.md) | Gesetz betreffend die Bezüge der Magistraten der vollziehenden Behörde |  | 1996-01-01 | 2009-01-01 |
-| [172.13](172.13%20Gesetz%20%C3%BCber%20die%20berufliche%20Vorsorge%20der%20Magistraten.md) | Gesetz über die berufliche Vorsorge der Magistraten |  | 2000-01-01 | 2010-01-01 |
+| [172.13](172.13%20Gesetz%20%C3%BCber%20die%20berufliche%20Vorsorge%20der%20Magistraten.md) | Gesetz über die berufliche Vorsorge der Magistraten |  | 2000-01-01 | 2011-01-01 |
 | [172.130](172.130%20Verordnung%20%C3%BCber%20die%20berufliche%20Vorsorge%20der%20Magistraten.md) | Verordnung über die berufliche Vorsorge der Magistraten |  | 2000-01-01 | 2008-01-01 |
 | [172.132](172.132%20Reglement%20%C3%BCber%20die%20Ruhegehaltsordnung%20der%20Magistraten.md) | Reglement über die Ruhegehaltsordnung der Magistraten |  | 2000-01-01 | 2008-01-01 |
 | [172.15](172.15%20Gesetz%20betreffend%20die%20Organisation%20und%20die%20Befugnisse%20der%20Bezirksr%C3%A4te.md) | Gesetz betreffend die Organisation und die Befugnisse der Bezirksräte |  | 1855-11-20 | 1855-12-23 |
@@ -25,13 +25,13 @@
 | [172.216](172.216%20Reglement%20betreffend%20die%20Personen%20in%20der%20beruflichen%20Grundbildung%20der%20Kantonsverwaltung.md) | Reglement betreffend die Personen in der beruflichen Grundbildung der Kantonsverwaltung |  | 1982-05-19 | 2007-08-01 |
 | [172.218](172.218%20Reglement%20zur%20Festlegung%20der%20Entsch%C3%A4digungen%20und%20Honorare%20im%20Bereich%20Landwirtschaft%20%28REHBL%29.md) | Reglement zur Festlegung der Entschädigungen und Honorare im Bereich Landwirtschaft | REHBL | 2007-05-01 | 2007-05-01 |
 | [172.4](172.4%20Gesetz%20betreffend%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis.md) | Gesetz betreffend die Besoldung der Angestellten des Staates Wallis |  | 1999-01-01 | 2009-01-01 |
-| [172.410](172.410%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis%20%28VBes%29.md) | Verordnung über die Besoldung der Angestellten des Staates Wallis | VBes | 2005-08-01 | 2008-07-01 |
+| [172.410](172.410%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis%20%28VBes%29.md) | Verordnung über die Besoldung der Angestellten des Staates Wallis | VBes | 2005-08-01 | 2011-01-01 |
 | [172.415](172.415%20Ausf%C3%BChrungsreglement%20betreffend%20die%20Einf%C3%BChrung%20und%20Anwendung%20des%20dreizehnten%20Monatslohnes.md) | Ausführungsreglement betreffend die Einführung und Anwendung des dreizehnten Monatslohnes |  | 1990-01-01 | 1990-01-01 |
 | [172.431](172.431%20Spesenreglement.md) | Spesenreglement |  | 2005-08-01 | 2005-08-01 |
 | [172.432](172.432%20Reglement%20welches%20die%20verschiedenen%20Spesen-%20und%20Reiseentsch%C3%A4digungen%20f%C3%BCr%20die%20Arbeiter%E2%80%A6.md) | Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt |  | 2005-01-01 | 2008-07-01 |
 | [172.433](172.433%20Beschluss%20%C3%BCber%20die%20Kommissionsentsch%C3%A4digungen.md) | Beschluss über die Kommissionsentschädigungen |  | 1999-07-01 | 2008-01-01 |
-| [172.5](172.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Vorsorgeeinrichtungen.md) | Gesetz über die staatlichen Vorsorgeeinrichtungen |  | 2007-01-01 | 2010-01-01 |
+| [172.5](172.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Vorsorgeeinrichtungen.md) | Gesetz über die staatlichen Vorsorgeeinrichtungen |  | 2007-01-01 | 2011-01-01 |
 | [172.500](172.500%20Grundreglement%20PKWAL.md) | Grundreglement PKWAL |  | 2010-01-01 | 2010-01-01 |
 | [172.510](172.510%20Reglement%20%C3%BCber%20die%20Delegiertenversammlung%20der%20PKWAL.md) | Reglement über die Delegiertenversammlung der PKWAL |  | 2010-01-01 | 2010-01-01 |
-| [172.6](172.6%20Gesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20und%20die%20Verwaltungsrechtspflege%20%28VVRG%29.md) | Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege | VVRG | 2001-01-01 | 2008-10-01 |
+| [172.6](172.6%20Gesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20und%20die%20Verwaltungsrechtspflege%20%28VVRG%29.md) | Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege | VVRG | 2001-01-01 | 2011-01-01 |
 | [172.61](172.61%20Gesetz%20zur%20Aufhebung%20einer%20verwaltungsinternen%20Beschwerdeinstanz.md) | Gesetz zur Aufhebung einer verwaltungsinternen Beschwerdeinstanz |  | 1996-03-15 | 1996-03-15 |
