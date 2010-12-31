@@ -4,7 +4,7 @@ nr: "750a"
 title: "Gebäudeversicherungsverordnung"
 short: "GVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/750a"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "1976-09-10"
 in_force_since: "1998-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 750a Gebäudeversicherungsverordnung 
 
-## vom 10. September 1976* (Stand 1. Januar 2008)
+## vom 10. September 1976* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 1976[^vom_10_september_1976_stand_1_januar_200-1], auf den Antrag des Finanzdepartementes,
+gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 1976[^vom_10_september_1976_stand_1_januar_201-1] , auf den Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_10_september_1976_stand_1_januar_200-1]: SRL Nr. 750
+[^vom_10_september_1976_stand_1_januar_201-1]: SRL Nr. 750
 
 ## I. Rechtsstellung und Organisation
 
@@ -31,14 +31,15 @@ beschliesst:
 
 <sup>2</sup> Die Grundbuchämter und die Hypothekarkanzleien haben der Gebäudeversicherung die erforderlichen Grundbuchauszüge zu liefern.
 
-<sup>3</sup> Der Amtsstatthalter, die Polizei oder die Feuerwehr haben Schäden unverzüglich der Gebäudeversicherung telefonisch zu melden.
+<sup>3</sup> Die Polizei oder die Feuerwehr haben Schäden unverzüglich der Gebäudeversicherung telefonisch zu melden.[^art_1-2]
 
-<sup>4</sup> Die amtliche Untersuchung über die Schadenursache erfolgt nach den Vorschriften des Gesetzes über die Strafprozessordnung[^art_1-2].
+<sup>4</sup> Die amtliche Untersuchung über die Schadenursache erfolgt nach den strafprozessualen Vorschriften.[^art_1-3]
 
 <sup>5</sup> Die Gebäudeversicherung hat dem Kanton und den Gemeinden eine der Inanspruchnahme entsprechende Entschädigung auszurichten. 2
 
 [^art_1-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-[^art_1-2]: SRL Nr. 305
+[^art_1-2]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^art_1-3]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ## II. Umfang der Versicherung
 
@@ -128,15 +129,19 @@ Kosten Der Eigentümer hat die Kosten der Schätzung zu tragen, wenn er eine bes
 
 ## IV. Finanzierung
 
-### § 17 Prämien <a id="art-17"></a>
+### § 17 Prämien und Prämienrückerstattung[^art_17-1] <a id="art-17"></a>
 
 <sup>1</sup> Die Gebäude werden nach der Bauart eingeteilt in massive und nichtmassive. 5
 
 <sup>2</sup> Als massiv gelten Gebäude, deren Umfassungswände, Bedachung und Decken als Ganzes zu 80 % aus nichtbrennbaren Bauelementen bestehen. Alle andern Gebäude gelten als nichtmassiv.
 
-<sup>3</sup> Die Prämie beträgt für massive Gebäude 0,65 ‰ des Versicherungswertes, für nichtmassive 0,80 ‰.[^art_17-1]
+<sup>3</sup> Die Prämie beträgt für massive Gebäude 0,59‰ des Versicherungswertes, für nichtmassive 0,72‰.[^art_17-2]
 
-[^art_17-1]: Fassung gemäss Änderung vom 11. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 395).
+<sup>4</sup> Wenn die finanzielle Lage der Gebäudeversicherung und das Jahresergebnis es erlauben, kann die Verwaltungskommission Prämienrückerstattungen anordnen.[^art_17-3]
+
+[^art_17-1]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 228).
+[^art_17-2]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 228).
+[^art_17-3]: Eingefügt durch Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 228).
 
 ### § 18 Erhöhte Schadengefahr – Prämienzuschläge <a id="art-18"></a>
 
@@ -230,7 +235,7 @@ Behebung des Schadens Ein Schaden gilt als behoben, wenn das Gebäude oder besch
 
 ### § 33 <a id="art-33"></a>
 
-Aufhebung bisherigen Rechts Durch diese Verordnung werden aufgehoben: a. die Vollziehungsverordnung zum Gesetze über die Brandversicherungsanstalt (Brandversicherungsgesetz) vom 17. Juli 1922, vom 8. November 1922[^art_33-1]; b. die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die Zusatz- Neuwertversicherung vom 6. März 1963[^art_33-2]; c. die Verordnung über die Bauversicherung vom 12. Juli 1926[^art_33-3]; d. der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober 1934[^art_33-4]; e. das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar 1924[^art_33-5].
+Aufhebung bisherigen Rechts Durch diese Verordnung werden aufgehoben: a. die Vollziehungsverordnung zum Gesetze über die Brandversicherungsanstalt (Brandversicherungsgesetz) vom 17. Juli 1922, vom 8. November 1922[^art_33-1] ; b. die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die Zusatz- Neuwertversicherung vom 6. März 1963[^art_33-2] ; c. die Verordnung über die Bauversicherung vom 12. Juli 1926[^art_33-3] ; d. der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober 1934[^art_33-4] ; e. das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar 1924[^art_33-5] .
 
 [^art_33-1]: G X 415. Änderung: V XIII 530.
 [^art_33-2]: V XVI 630
