@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [50.4111](50.4111%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt.md) | Ausführungsbestimmungen zum Bundesgesetz über die Luftfahrt |  | 2000-10-01 | 2000-10-01 |
+| [50.4111](50.4111%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt.md) | Ausführungsbestimmungen zum Bundesgesetz über die Luftfahrt |  | 2000-10-01 | 2011-01-01 |
