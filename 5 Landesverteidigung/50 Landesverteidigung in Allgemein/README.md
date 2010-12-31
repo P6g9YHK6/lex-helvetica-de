@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [501.31](501.31%20Verordnung%20%C3%BCber%20den%20Koordinierten%20Sanit%C3%A4tsdienst%20%28VKSD%29.md) | Verordnung vom 27. April 2005 über den Koordinierten Sanitätsdienst (VKSD) | VKSD | 2005-06-01 | 2005-06-01 ([AS 2005 2119](https://fedlex.data.admin.ch/eli/oc/2005/345)) |
+| [501.31](501.31%20Verordnung%20%C3%BCber%20den%20Koordinierten%20Sanit%C3%A4tsdienst%20%28VKSD%29.md) | Verordnung vom 27. April 2005 über den Koordinierten Sanitätsdienst (VKSD) | VKSD | 2005-06-01 | 2011-01-01 ([AS 2010 5971](https://fedlex.data.admin.ch/eli/oc/2010/858)) |
