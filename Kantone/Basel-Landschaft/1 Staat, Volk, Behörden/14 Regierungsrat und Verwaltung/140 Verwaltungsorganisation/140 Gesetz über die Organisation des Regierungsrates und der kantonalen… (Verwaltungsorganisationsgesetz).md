@@ -4,49 +4,24 @@ nr: "140"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 short: "Verwaltungsorganisationsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/140"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2017-09-28"
 in_force_since: "2002-04-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-# Erlasstitel Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz)
-
-SGS-Nr. 140
-
-GS-Nr. 28.436
-
-Erlassdatum 6. Juni 1983 (LRV 1981/083)
-
-In Kraft seit 1. Januar 1984
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 25.09.2008 | 36.874 | 01.01.2009 |
-| 22.02.2001 | 34.183 | 01.04.2002 | LRV 2000/090 |
-| 26.06.1997 | 32.929 | 01.01.1998 | LRV 1997/090 |
-| 12.06.1995 | 32.285 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
-| 21.11.1994 | 32.75 | 01.07.1995 | Landratsprotokoll nicht elektronisch |
-| 19.10.1989 | 31.485 | 01.01.1994 | LRV 1989/139 |
-
 1
 
-## Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz)
+# Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz)
 
-Vom 6. Juni 1983[^gesetz-1]
+Vom 6. Juni 1983[^preamble-1]
 
-GS 28.436
+GS 28.436 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:
 
-[^gesetz-1]: In der Volksabstimmung vom 4. Dezember 1983 angenommen.
+[^preamble-1]: In der Volksabstimmung vom 4. Dezember 1983 angenommen.
 
 ## A. Der Regierungsrat
 
@@ -124,7 +99,7 @@ d. die Vernehmlassungen an den Bund verfasst.
 
 ### § 7a[^art_7a-1] Anhörung der Gemeinden <a id="art-7a"></a>
 
-Der Regierungsrat sorgt für die rechtzeitige und geeignete Anhörung der Gemeinden, wenn sie durch beabsichtigte Erlasse und Beschlüsse betroffen sind.
+Der Regierungsrat sorgt für die rechtzeitige und geeignete Anhörung der Gemeinden, wenn sie durch beabsichtigte Erlasse und Beschlüsse betroffen sind. 3
 
 [^art_7a-1]: Ergänzung vom 12. Juni 1995 (GS 32.285), in Kraft seit 1. Januar 1996.
 
@@ -240,11 +215,11 @@ Der Regierungsrat erlässt zur Regelung der Einzelheiten des Geschäftsganges ei
 
 ### § 26 Aufgaben <a id="art-26"></a>
 
-Die Landeskanzlei ist die allgemeine Stabsstelle des Regierungsrates und des Landrates, die für ihre Bereiche die Aufgaben festlegen. 6
+Die Landeskanzlei ist die allgemeine Stabsstelle des Regierungsrates und des Landrates, die für ihre Bereiche die Aufgaben festlegen.
 
 ### § 27 Leitung <a id="art-27"></a>
 
-Die Landeskanzlei wird vom Landschreiber geleitet. Sein Stellvertreter ist der zweite Landschreiber.
+Die Landeskanzlei wird vom Landschreiber geleitet. Sein Stellvertreter ist der zweite Landschreiber. 6
 
 ## II. Weitere Stabsstellen des Regierungsrates
 
@@ -276,9 +251,9 @@ Der Regierungsrat kann Sachkundige beiziehen, die nicht der kantonalen Verwaltun
 
 <sup>1</sup> Die Direktionen werden in Dienststellen gegliedert.
 
-<sup>2</sup> Jede Direktion umfasst ein Generalsekretariat und in der Regel nicht mehr als zehn weitere Dienststellen. 7
+<sup>2</sup> Jede Direktion umfasst ein Generalsekretariat und in der Regel nicht mehr als zehn weitere Dienststellen.
 
-Dienststellen innerhalb einer Direktion können bestimmten Bereichen zugeordnet werden.
+<sup>3</sup> Dienststellen innerhalb einer Direktion können bestimmten Bereichen zugeordnet werden. 7
 
 [^art_31-1]: Fassung vom 25. September 2008 (GS 36.874), in Kraft seit 1. Januar 2009.
 
@@ -366,29 +341,20 @@ Das Kantonsgebiet ist in 5 Verwaltungsbezirke eingeteilt, nämlich in die nach i
 
 ### § 41[^art_41-1] Organisation im Einzelnen <a id="art-41"></a>
 
-<sup>1</sup> Die Geschäftsleitung des Kantonsgerichts regelt die Organisation der Statthalterämter.
+<sup>1</sup> …[^art_41-2]
 
 <sup>2</sup> Der Regierungsrat regelt die Organisation der Bezirksschreibereien.
 
 [^art_41-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
+[^art_41-2]: Aufgehoben am 12. März 2009 (GS 37.96), mit Wirkung ab 1. Januar 2011.
 
-## II. Die Statthalterämter
+## II.[^ii_3-1]
 
-### § 42 Organisation <a id="art-42"></a>
+[^ii_3-1]: Aufgehoben am 12. März 2009 (GS 37.96), mit Wirkung ab 1. Januar 2011.
 
-<sup>1</sup> Jeder Bezirk hat ein Statthalteramt.
+### §§ 42 - 44[^art_42-1] <a id="art-42"></a> <a id="art-43"></a> <a id="art-44"></a>
 
-<sup>2</sup> Die Stellvertretung des Statthalters wird durch die Geschäftsleitung des Kantonsgerichts geregelt.[^art_42-1]
-
-[^art_42-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
-
-### § 43 Unvereinbarkeiten <a id="art-43"></a>
-
-Der Statthalter und sein Stellvertreter können nicht Mitglied des Gemeinderates, des Bürgerrates, der Fürsorgebehörde, der Vormundschaftsbehörde und der Geschäftsprüfungskommission einer Gemeinde sein und dürfen keine Gerichtsstellen bekleiden.
-
-### § 44 Zuständigkeiten <a id="art-44"></a>
-
-Der Statthalter ist Untersuchungsrichter; er nimmt zudem alle Aufgaben wahr, die ihm die Gesetzgebung überträgt. Für die Erfüllung seiner Aufgaben kann er die Kantonspolizei und die Ortspolizei der Gemeinden des Bezirks in Anspruch nehmen.
+[^art_42-1]: Aufgehoben am 12. März 2009 (GS 37.96), mit Wirkung ab 1. Januar 2011.
 
 ## III. Die Bezirksschreibereien
 
@@ -396,9 +362,9 @@ Der Statthalter ist Untersuchungsrichter; er nimmt zudem alle Aufgaben wahr, die
 
 <sup>1</sup> Der Kanton ist in die 6 Bezirksschreibereibezirke Arlesheim, Binningen, Laufen, Liestal, Sissach und Waldenburg eingeteilt.[^art_45-1]
 
-<sup>2</sup> ...[^art_45-2] 10
+<sup>2</sup> …[^art_45-2]
 
-Der Landrat bestimmt über die Zuteilung der Gemeinden zu den einzelnen Bezirken.
+<sup>3</sup> Der Landrat bestimmt über die Zuteilung der Gemeinden zu den einzelnen Bezirken.
 
 [^art_45-1]: Fassung vom 19. Oktober 1989 (GS 31.486), in Kraft seit 1. Januar 1994.
 [^art_45-2]: Aufgehoben am 26. Juni 1997 (GS 32.929), mit Wirkung ab 1. Januar 1998.
@@ -411,7 +377,7 @@ Wahlvoraussetzung für den Bezirksschreiber, den Bezirksschreiber-Stellvertreter
 
 <sup>1</sup> Die Bezirksschreibereien besorgen die Notariatsgeschäfte, die Grundbuchführung und die von der Gesetzgebung der kantonalen Verwaltung übertragenen Amtshandlungen im Erbschaftswesen. Jede Bezirksschreiberei ist ferner Betreibungs- und Konkursamt.
 
-<sup>2</sup> Die Zuständigkeit der Bezirksschreiberei erstreckt sich nur auf die im betreffenden Bezirk zu besorgenden Geschäfte.
+<sup>2</sup> Die Zuständigkeit der Bezirksschreiberei erstreckt sich nur auf die im betreffenden Bezirk zu besorgenden Geschäfte. 10
 
 ## E. Schlussbestimmungen
 
@@ -432,7 +398,7 @@ Das Gesetz vom 28. April 1958[^art_50-1] über die Organisation der Staats- und 
 
 ### § 51 Änderung des Bürgerrechtsgesetzes <a id="art-51"></a>
 
-Das Gesetz vom 3. Juni 1965[^art_51-1] betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts (Bürgerrechtsgesetz) wird wie folgt geändert: ...[^art_51-2] 11
+Das Gesetz vom 3. Juni 1965[^art_51-1] betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts (Bürgerrechtsgesetz) wird wie folgt geändert: ...[^art_51-2]
 
 [^art_51-1]: GS 23.174
 [^art_51-2]: GS 28.444
@@ -453,14 +419,13 @@ Das Gesetz vom 5. Juni 1978[^art_53-1] über den öffentlichen Dienst (Beamtenge
 
 ### § 54 Änderung des Ladenschlussgesetzes <a id="art-54"></a>
 
-Das Ladenschlussgesetz vom 6. September 1976[^art_54-1] wird wie folgt geändert: ...[^art_54-2]
+<sup>10</sup> Das Ladenschlussgesetz vom 6. September 1976 wird wie folgt geändert: ...[^art_54-1]
 
-[^art_54-1]: GS 26.235
-[^art_54-2]: GS 28.445
+[^art_54-1]: GS 28.445
 
 ### § 55 Änderung des Gesundheitsgesetzes <a id="art-55"></a>
 
-Das Gesetz vom 10. Dezember 1973[^art_55-1] über das Gesundheitswesen wird wie folgt geändert: ...[^art_55-2]
+Das Gesetz vom 10. Dezember 1973[^art_55-1] über das Gesundheitswesen wird wie folgt geändert: ...[^art_55-2] 11
 
 [^art_55-1]: GS 25.379
 [^art_55-2]: GS 28.445
@@ -487,7 +452,7 @@ Im Gesetz vom 30. Oktober 1941[^art_58-1] betreffend die Einführung des Schweiz
 
 ### § 59 Änderung der Strafprozessordnung <a id="art-59"></a>
 
-Im Gesetz vom 30. Oktober 1941[^art_59-1] betreffend die Strafprozessordnung (StPO) wird das Wort "Untersuchungsbeamter" durch "Statthalter" ersetzt. 12
+Im Gesetz vom 30. Oktober 1941[^art_59-1] betreffend die Strafprozessordnung (StPO) wird das Wort "Untersuchungsbeamter" durch "Statthalter" ersetzt.
 
 [^art_59-1]: GS 18.609
 
@@ -499,6 +464,36 @@ Das Gesetz vom 2. März 1865[^art_60-1] über die Militärorganisation des Kanto
 
 ### § 61 Inkrafttreten <a id="art-61"></a>
 
-Der Regierungsrat beschliesst das Inkrafttreten[^art_61-1] dieses Gesetzes.
+Der Regierungsrat beschliesst das Inkrafttreten[^art_61-1] dieses Gesetzes. 12
 
 [^art_61-1]: Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
+
+## Vademekum
+
+## Erlasstitel Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz)
+
+SGS-Nr. 140
+
+GS-Nr. 28.436
+
+Erlassdatum 6. Juni 1983 (LRV 1981/083)
+
+In Kraft seit 1. Januar 1984
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
+| 25.09.2008 | 36.874 | 01.01.2009 |
+| 22.02.2001 | 34.183 | 01.04.2002 | LRV 2000/090 |
+| 26.06.1997 | 32.929 | 01.01.1998 | LRV 1997/090 |
+| 12.06.1995 | 32.285 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
+| 21.11.1994 | 32.75 | 01.07.1995 | Landratsprotokoll nicht elektronisch |
+| 19.10.1989 | 31.485 | 01.01.1994 | LRV 1989/139 |
+
+<sup>10</sup> GS 26.235
