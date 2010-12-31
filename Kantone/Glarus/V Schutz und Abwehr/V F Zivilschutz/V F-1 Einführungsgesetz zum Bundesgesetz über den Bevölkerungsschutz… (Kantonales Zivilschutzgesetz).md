@@ -4,7 +4,7 @@ nr: "V F/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz"
 short: "Kantonales Zivilschutzgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-F.1"
-version_date: "2005-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2013-05-05"
 in_force_since: "2005-01-01"
@@ -119,9 +119,7 @@ Kanton Glarus
 
 ### 3 Das zuständige Departement kann die Zivilschutzorganisation für Einsätze zu Gunsten der Gemeinschaft aufbieten. Die Einzelheiten regelt der Regierungsrat.
 
-## IV. Schutzbauten, Ersatzbeiträge
-
-### Art. 14 Schutzräume <a id="art-14"></a>
+#### Art. 14 IV. Schutzbauten, Ersatzbeiträge Schutzräume <a id="art-14"></a>
 
 ### 1 Die zuständige kantonale Verwaltungsbehörde vollzieht die Gesetzgebung über die Erstellung, die Ausrüstung und den Unterhalt von Schutzräumen.
 
@@ -129,7 +127,7 @@ Kanton Glarus
 
 ### 3 Der Regierungsrat legt die Höhe der Ersatzbeiträge fest. Er bestimmt über deren Verwendung zu Gunsten kantonaler Zivilschutzmassnahmen, soweit sie nicht für die Finanzierung öffentlicher Schutzräume benötigt werden (Art. 16).
 
-#### Art. 15 Baubewilligungsverfahren Die zuständige kantonale Verwaltungsbehörde verfügt gestützt auf Artikel 48 BZG vor der Erteilung der Baubewilligung über die Pflicht der Hauseigentümerinnen und Hauseigentümer zur Erstellung von Schutzräumen oder die Leistung von Ersatzbeiträgen. <a id="art-15"></a>
+#### Art. 15* Verfahren Die zuständige kantonale Verwaltungsbehörde verfügt gestützt auf Artikel 48 BZG in Koordination mit dem Baubewilligungsverfahren über die Pflicht der Hauseigentümerinnen und Hauseigentümer zur Erstellung von Schutzräumen oder die Leistung von Ersatzbeiträgen. <a id="art-15"></a>
 
 #### Art. 16 Bau öffentlicher Schutzräume <a id="art-16"></a>
 
@@ -173,23 +171,21 @@ Kanton Glarus
 
 ## VI. Rechtsschutz und Strafbestimmungen
 
-### Art. 22 Rechtsschutz <a id="art-22"></a>
+### Art. 22* Rechtsschutz <a id="art-22"></a>
 
-### 1 Gegen Verfügungen der Fachstelle für Zivilschutz und anderer kantonaler Verwaltungsbehörden kann binnen 30 Tagen Beschwerde beim zuständigen Departement erhoben werden.
+### 1 Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich unter Vorbehalt des nachfolgenden Absatzes nach dem Verwaltungsrechtspflegegesetz[^1_der_rechtsschutz_gegen_verfügungen_ges-1].
 
-### 2 Gegen Verfügungen des zuständigen Departementes können binnen 30 Tagen Beschwerden beim Regierungsrat erhoben werden.
+[^1_der_rechtsschutz_gegen_verfügungen_ges-1]: GS III G/1
 
-### 3 Beschwerdeentscheide des zuständigen Departementes sowie Verfügungen und Beschwerdeentscheide des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^3_beschwerdeentscheide_des_zuständigen_d-1] der Beschwerde an das
+### 2 Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz [^2_die_beschwerdeinstanz_gegenüber_raumwi-1].
 
-[^3_beschwerdeentscheide_des_zuständigen_d-1]: GS III G/1
+[^2_die_beschwerdeinstanz_gegenüber_raumwi-1]: GS VII B/1/1
 
-## Verwaltungsgericht.
-
-### Art. 23 Vermögensrechtliche Ansprüche Die Zuständigkeit für die Beurteilung von Ansprüchen bei entstandenen Schäden, die während kantonaler oder kommunaler Schutzdienstleistungen entstanden sind, richtet sich nach dem Staatshaftungsgesetz[^art_23-1]. <a id="art-23"></a>
+#### Art. 23 Vermögensrechtliche Ansprüche Die Zuständigkeit für die Beurteilung von Ansprüchen bei entstandenen Schäden, die während kantonaler oder kommunaler Schutzdienstleistungen entstanden sind, richtet sich nach dem Staatshaftungsgesetz[^art_23-1]. <a id="art-23"></a>
 
 [^art_23-1]: GS II F/2
 
-### Art. 24 Strafbestimmungen <a id="art-24"></a>
+#### Art. 24 Strafbestimmungen <a id="art-24"></a>
 
 ### 1 Die Strafverfolgung von Widerhandlungen gegen Vorschriften des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz richtet sich nach den Artikeln 68 und 69 BZG.
 
@@ -218,3 +214,7 @@ Kanton Glarus
 #### Art. 28 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das kantonale Einführungsgesetz vom 5. Mai 1996 zur Zivilschutzgesetzgebung des Bundes. <a id="art-28"></a>
 
 #### Art. 29 Inkrafttreten Dieses Gesetz tritt auf den 1. Januar 2005 in Kraft. <a id="art-29"></a>
+
+Änderung des Gesetzes:
+
+Art. 15, 22 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und Bau-
