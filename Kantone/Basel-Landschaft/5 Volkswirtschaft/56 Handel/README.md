@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [562.1](562.1%20Landratsbeschluss%20betreffend%20das%20Verfahren%20bei%20Gew%C3%A4hrleistung%20im%20Viehhandel.md) | Landratsbeschluss betreffend das Verfahren bei Gewährleistung im Viehhandel |  | 1912-01-01 | 1912-01-01 |
+| [562.1](562.1%20Dekret%20betreffend%20das%20Verfahren%20bei%20Gew%C3%A4hrleistung%20im%20Viehhandel.md) | Dekret betreffend das Verfahren bei Gewährleistung im Viehhandel |  | 1912-01-01 | 2011-01-01 |
 | [562.2](562.2%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1970-01-01 | 1970-01-01 |
 | [562.21](562.21%20Regierungsratsbeschluss%20zur%20Interkantonalen%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Regierungsratsbeschluss zur Interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) |  | 1998-01-01 | 1998-01-01 |
 | [562.3](562.3%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md) | Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse | IVTH | 2003-02-04 | 2003-02-04 |
