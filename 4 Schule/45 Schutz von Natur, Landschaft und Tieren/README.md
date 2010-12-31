@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,4 @@
 | [455.110.1](455.110.1%20Verordnung%20des%20BVET%20%C3%BCber%20die%20Haltung%20von%20Nutztieren%20und%20Haustieren.md) | Verordnung des BVET über die Haltung von Nutztieren und Haustieren |  | 2008-10-01 | 2008-10-01 ([AS 2008 4325](https://fedlex.data.admin.ch/eli/oc/2008/610)) |
 | [455.110.2](455.110.2%20Verordnung%20des%20BVET%20%C3%BCber%20den%20Tierschutz%20beim%20Schlachten%20%28VTSchS%29.md) | Verordnung des BVET über den Tierschutz beim Schlachten (VTSchS) | VTSchS | 2010-12-01 | 2010-12-01 ([AS 2010 4245](https://fedlex.data.admin.ch/eli/oc/2010/615)) |
 | [455.163](455.163%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Haltung%20von%20Versuchstieren%20und%20die%20Erzeugung%E2%80%A6%20%28Tierversuchsverordnung%29.md) | Verordnung des BLV vom 12. April 2010 über die Haltung von Versuchstieren und die Erzeugung gentechnisch veränderter Tiere sowie über die Verfahren bei Tierversuchen (Tierversuchsverordnung) |  | 2010-05-01 | 2010-05-01 ([AS 2010 1479](https://fedlex.data.admin.ch/eli/oc/2010/207)) |
+| [455.61](455.61%20Verordnung%20%C3%BCber%20das%20elektronische%20Informationssystem%20zur%20Verwaltung%20der%20Tierversuche%20%28VerTi-V%29.md) | Verordnung über das elektronische Informationssystem zur Verwaltung der Tierversuche (VerTi-V) | VerTi-V | 2011-01-01 | 2011-01-01 ([AS 2010 3953](https://fedlex.data.admin.ch/eli/oc/2010/563)) |
