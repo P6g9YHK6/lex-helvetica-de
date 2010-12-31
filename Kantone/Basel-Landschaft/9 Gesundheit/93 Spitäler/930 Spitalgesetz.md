@@ -3,249 +3,440 @@ canton: "BL"
 nr: "930"
 title: "Spitalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/930"
-version_date: "2009-04-21"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2011-11-17"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Erlasstitel Spitalgesetz
-
-SGS-Nr. 930
-
-GS-Nr. 26.187
-
-Erlassdatum 24. Juni 1976
-
-In Kraft seit 1. Januar 1977
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 21.04.2009 | 36.1101 | 21.04.2009 | § 19a aufgehoben durch Entscheid des Bundesgerichts |
-| 21.02.2008 | 36.831 | 01.01.2009 | LRV 2007-151 |
-| 12.12.2007 | 36.530 | 01.01.2008 |  |
-| 20.10.2005 | 35.840 | 01.01.2006 | LRV 2004-164 |
-| 11.12.2002 | 34.1057 | 01.07.2003 | LRV 2002-136 |
-| 07.02.2002 | 34.512 | 01.01.2003 | LRV 1999-182 |
-| 22.11.2001 | 34.445 | 01.04.2002 | LRV 2000-193 |
-| 22.02.2001 | 34.214 | 01.04.2002 | LRV 2000-090 |
-| 11.06.1998 | 33.268 | 01.01.1999 | LRV 1998-035 |
-| 25.09.1997 | 32.1029 | 01.04.1998 | LRV 1996-177 |
-| 25.03.1996 | 32.477 | 01.01.1996 | Traktandum 5; LRV 1995-192 |
-
 1
 
-# Spitalgesetz[^spitalgesetz1-1]
+# Spitalgesetz
 
-Vom 24. Juni 1976
+Vom 17. November 2011[^preamble-1]
 
-GS 26.187
+GS 37.0867 – Vademekum dieses Erlasses
 
-Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 80 Absatz 3, § 110 Absatz 3 und § 111 Absätze 2 und 4 der Kantonsverfassung
 
-[^spitalgesetz1-1]: In der Volksabstimmung vom 26. September 1976 angenommen.
+<sup>2</sup> vom 17. Mai 1984 , beschliesst:
 
-## I. Allgemeines
+[^preamble-1]: in der Volksabstimmung vom 11. März 2012 angenommen.
 
-### § 1[^art_1-1] Aufgabe <a id="art-1"></a>
+## A. Allgemeine Bestimmungen
 
-Der Kanton ermöglicht die Behandlung und Pflege seiner Einwohnerinnen und Einwohner, die spitalbedürftig sind.
+### § 1 Zweck <a id="art-1"></a>
 
-[^art_1-1]: Fassung vom 20. Oktober 2005 (GS 35.840), in Kraft seit 1. Januar 2006.
+<sup>1</sup> Dieses Gesetz bezweckt:
+
+a. die Gewährleistung einer bedarfsgerechten, zweckmässigen und wirtschaftlichen Spitalversorgung für die Kantonseinwohnerinnen und Kantonseinwohner;
+
+b. den Betrieb der kantonalen Spitäler und der Kantonalen Psychiatrischen Dienste als öffentlich-rechtliche Anstalten mit eigener Rechtspersönlichkeit.
+
+<sup>2</sup> Die Spitalversorgung umfasst:
+
+a. stationäre Leistungen;
+
+b. gemeinwirtschaftliche und andere besondere Leistungen, die den Spitälern durch Gesetz, Verträge, Leistungsaufträge und Leistungsvereinbarungen übertragen werden.
 
 ### § 2 Massnahmen <a id="art-2"></a>
 
-<sup>1</sup> Der Kanton erfüllt seine Aufgabe durch: a. Bau und Betrieb kantonaler Spitäler, Kliniken, Heime und Institute; ...[^art_2-1] b. c.[^art_2-2] Abschluss von Verträgen mit anderen Kantonen, mit Spitälern, Kliniken, Heimen, Instituten und Anstalten der Gesundheitsvor- und -fürsorge, der Eingliederung und Rehabilitierung über Patientenaufnahme, medizinische Dienste und über Beitragsleistungen; d.[^art_2-3] Förderung des Nachwuchses für die Berufe im Gesundheitswesen.
+<sup>1</sup> Der Kanton erfüllt seine Aufgabe durch:
 
-<sup>2</sup> Er kann Beiträge leisten an Grundlagenbeschaffung, Lehre und Forschung auf dem Gebiet der Gesundheitsvor- und -fürsorge.
+a. die Durchführung einer Spitalplanung im Sinne des Bundesgesetzes vom 18. März 1994[^art_2-1] über die Krankenversicherung (KVG),
 
-<sup>3</sup> Er beteiligt sich an der Regionalen Spitalplanung. Der Regierungsrat beschliesst die nach dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung in Art. 39 geforderte bedarfsgerechte Spitalplanung und die Spitalliste.[^art_2-4] 2
+b. den Erlass einer nach Leistungsaufträgen in Kategorien gegliederten Spitalliste im Sinne des KVG und deren Ausführungsbestimmungen,
 
-[^art_2-1]: Aufgehoben am 20. Oktober 2005 (GS 35.840), mit Wirkung ab 1. Januar 2006.
-[^art_2-2]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
-[^art_2-3]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
-[^art_2-4]: Fassung vom 25. März 1996 (GS 32.477),rückwirkend  in Kraft seit 1. Januar 1996.
+c. den Betrieb kantonaler Spitäler der Akutmedizin und der Psychiatrie sowie des Universitäts-Kinderspitals beider Basel, 2
 
-## II.[^ii_1_kantonsspitäler_und_kantonale_psych-1] Kantonsspitäler und Kantonale Psychiatrische Dienste
+d. den Abschluss von Verträgen mit privaten Spitälern und ausserkantonalen Spitälern,
 
-[^ii_1_kantonsspitäler_und_kantonale_psych-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
+e. die Förderung des Nachwuchses für die Berufe im Gesundheitswesen.
 
-### § 3[^art_3-1] Bestand <a id="art-3"></a>
+<sup>2</sup> Der Regierungsrat bezeichnet eine Stelle, bei der sich Patientinnen und Patienten beschweren können, denen die Aufnahme in ein Listenspital oder Geburtshaus im Sinne von Art. 41a, Absätze 1 und 2 KVG verweigert wurde.
 
-Der Kanton führt: a. das Kantonsspital Liestal, b. das Kantonsspital Bruderholz, c. das Kantonsspital Laufen d. die Kantonalen Psychiatrischen Dienste mit der Kantonalen Psychiatrischen Klinik Liestal und dem Kantonalen Altersheim Liestal.
+[^art_2-1]: SR 832.10
 
-[^art_3-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
+## B. Spitalplanung und Spitalfinanzierung
 
-### § 3a[^art_3a-1] Unterstellung <a id="art-3a"></a>
+### § 3 Spitalplanung <a id="art-3"></a>
 
-Die Kantonsspitäler und die Kantonalen Psychiatrischen Dienste sind der Volkswirtschafts- und Sanitätsdirektion unterstellt.
+<sup>1</sup> Die zuständige Direktion plant die bedarfsgerechte Spitalversorgung nach den Vorgaben des KVG.
 
-[^art_3a-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
+<sup>2</sup> Der Bedarf wird ausgehend von der bisherigen Nachfrage auf der Grundlage medizinischer Leistungseinheiten insbesondere unter Berücksichtigung der prognostizierten medizinischen und demographischen Entwicklung ermittelt.
 
-### § 3b[^art_3b-1] Gliederung <a id="art-3b"></a>
+<sup>3</sup> Die Spitalplanung bezweckt insbesondere:
 
-Der Landrat bestimmt: a. die Kliniken, Abteilungen und zentralen Dienste und Institute, die an den Kantonsspitälern geführt werden, sowie die zentralen Dienste für den Kanton und deren organisatorische Zuordnung, b. die zentralen Aufgabenträger der Kantonalen Psychiatrischen Dienste.
+a. die Gewährleistung einer zweckmässigen, qualitativ hochstehenden und wirtschaftlichen Versorgung der Bevölkerung entsprechend dem gemäss Absatz 2 ermittelten Bedarf;
 
-[^art_3b-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
+b. die Zusammenfassung von Leistungen zu zweckmässigen Angeboten und die Nutzung von Synergien;
 
-### § 3c[^art_3c-1] Aufgaben <a id="art-3c"></a>
+c. die Gewährleistung einer zeitgerecht zugänglichen Notfallversorgung für die Patientinnen und Patienten aus dem gesamten Kantonsgebiet;
 
-1 Die Aufgaben der Kantonsspitäler ergeben sich aus der Gliederung in Kliniken und Abteilungen sowie aus den vom Regierungsrat in den Leistungsaufträgen zugewiesenen Fachgebieten. 2 Die Aufgaben der Kantonalen Psychiatrischen Dienste und der zentralen Dienste für den Kanton werden vom Landrat generell umschrieben.
+d. die Koordination mit den Nachbarkantonen.
 
-[^art_3c-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
+### § 4 Spitalliste <a id="art-4"></a>
 
-### § 4[^art_4-1] Klinikum <a id="art-4"></a>
+<sup>1</sup> Der Regierungsrat legt in der Spitalliste die aufgrund der Spitalplanung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (OKP) zugelassenen Spitäler und Geburtshäuser sowie deren Leistungsauftrag fest.
 
-In den Kantonsspitälern und den Kantonalen Psychiatrischen Diensten wird klinischer Unterricht für Studierende erteilt.
+<sup>2</sup> Ein Spital kann auch für einzelne Leistungseinheiten seines stationären Angebotes auf die Spitalliste aufgenommen werden.
 
-[^art_4-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
+<sup>3</sup> Der Regierungsrat überprüft die Spitalliste periodisch und passt sie bei Bedarf nach Anhörung der Betroffenen an.
 
-### § 5 Kostendeckung <a id="art-5"></a>
+<sup>4</sup> Bei schweren oder wiederholten Verstössen gegen den Leistungsauftrag kann der Regierungsrat diesen ganz oder teilweise entziehen.
 
-<sup>1</sup> Die Betriebskosten werden gedeckt durch: a. Patienten und/oder deren Garanten; 3
+<sup>5</sup> Der Regierungsrat bringt die Spitalliste im Sinne einer Orientierung dem Landrat zur Kenntnis.
 
-b. den Kanton; c. zweckgebundene Schenkungen, Vermächtnisse und Fonds.
+### § 5 Anforderungen an die Leistungserbringer <a id="art-5"></a>
 
-<sup>2</sup> Der Regierungsrat kann Langzeitgeriatriebetten in Pflegeabteilungen zusammenfassen, für die bezüglich der Kostendeckung die Bestimmungen für subventionierte Alters- und Pflegeheime gelten.[^art_5-1]
+Die Aufnahme eines Spitals oder eines Geburtshauses auf die Spitalliste kann von der Erfüllung von Auflagen betreffend Qualität und Wirtschaftlichkeit abhängig gemacht werden, insbesondere von:
 
-[^art_5-1]: Fassung vom 25. März 1996 (GS 32.477),rückwirkend  in Kraft seit 1. Januar 1996.
+a. der Einhaltung der Aufnahmepflicht im Sinne des KVG,
 
-### § 6 Tarife <a id="art-6"></a>
+b. der Einhaltung von Qualitätsstandards sowie der Durchführung von Qualitätsmessungen,
 
-<sup>1</sup> Der Regierungsrat setzt alle Tarife fest.
+c. der Beteiligung am Notfalldienst,
 
-<sup>2</sup> Die Grundtarife für die Betten der kantonalen Krankenhäuser und der Kantonalen Psychiatrischen Klinik, die ausnahmsweise von nicht oder von nicht mehr spitalbedürftigen Personen, die im AHV-Alter stehen, beansprucht werden, sind kostendeckend festzulegen.[^art_6-1]
+d. dem Nachweis eines Nachversorgungskonzeptes,
 
-[^art_6-1]: Ergänzung vom 20. Oktober 2005 (GS 35.840), in Kraft seit 1. Januar 2006.
+e. dem Nachweis der Aus- und Weiterbildung einer angemessenen Zahl von Angehörigen der Berufe im Gesundheitswesen.
 
-### § 7[^art_7-1] <a id="art-7"></a>
+### § 6 Abgeltungssystem <a id="art-6"></a>
 
-[^art_7-1]: Aufgehoben am 22. November 2001 (GS 34.445), mit Wirkung ab 1. April 2002.
+<sup>1</sup> Der Regierungsrat legt den für alle Kantonseinwohnerinnen und -einwohner geltenden Anteil des Kantons an den Pauschalen gemäss KVG fest.
 
-### § 8[^art_8-1] Führungsstruktur <a id="art-8"></a>
+<sup>2</sup> Die Volkswirtschafts- und Gesundheitsdirektion richtet den Anteil des Kantons an den Pauschalen gemäss Absatz 1 aus.
 
-Die Führungsstruktur der einzelnen Kantonsspitäler und der Kantonalen Psychiatrischen Dienste wird auf deren Antrag durch den Regierungsrat in der Dienstordnung festgelegt.
+<sup>3</sup> Sie regelt in Absprache mit den Versicherern die Kontrolle der in Rechnung gestellten Pauschalen.
 
-[^art_8-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
+<sup>4</sup> Sie kann insbesondere jährliche Codierrevisionen durchführen.
 
-### § 9[^art_9-1] Chefarztsystem <a id="art-9"></a>
+<sup>5</sup> Sie richtet den Spitälern und Geburtshäusern die Abgeltungen für die vom Kanton in Auftrag gegebenen gemeinwirtschaftlichen oder anderen besonderen Leistungen aus.
 
-<sup>1</sup> In der Regel gilt das Chefarztsystem, wobei die Krankenhäuser die Möglichkeit haben, spitalexterne Ärztinnen oder Ärzte konsiliarisch oder im Belegarztsystem beizuziehen.
+### § 7 Leistungsvereinbarungen <a id="art-7"></a>
 
-<sup>2</sup> Bei kleinen Abteilungen, Kliniken, Diensten und Instituten ist ein anderes System als das Chefarztsystem möglich.
+<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion schliesst mit den auf der Spitalliste aufgeführten Spitälern und Geburtshäusern Leistungsvereinbarungen ab.
 
-[^art_9-1]: Fassung vom 22. November 2001 (GS 34.445), in Kraft seit 1. April 2002.
+<sup>2</sup> Darin werden insbesondere geregelt:
 
-### § 10[^art_10-1] Ärztinnen und Ärzte <a id="art-10"></a>
+a. die im Auftrag des Kantons zu übernehmenden gemeinwirtschaftlichen und anderen besonderen Leistungen;
 
-<sup>1</sup> Als Chefärztinnen oder Chefärzte und Leitende Ärztinnen oder Leitende Ärzte werden in der Regel Ärztinnen oder Ärzte mit eidgenössischem Diplom angestellt.[^art_10-2]
+b. die Modalitäten der Rechnungsstellung und Abgeltung.
 
-<sup>2</sup> …[^art_10-3]
+<sup>3</sup> Kommt keine Einigung zustande, kann die Direktion den Inhalt der Leistungsvereinbarung verfügen.
 
-<sup>3</sup> Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte müssen in der Regel das eidgenössische Diplom besitzen. 4
+## C. Kantonale Spitäler
 
-[^art_10-1]: Fassung vom 25. September 1997 (GS 32.1029), in Kraft seit 1. April 1998.
-[^art_10-2]: Fassung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
-[^art_10-3]: Aufgehoben am 12. Dezember 2007 (GS 36.530), mit Wirkung ab 1. Januar 2008.
+## I. Allgemeines
 
-### § 10a[^art_10a-1] Privatärztliche Leistungserbringung <a id="art-10a"></a>
+### § 8 Rechtsform <a id="art-8"></a>
 
-<sup>1</sup> Die Anstellungsbehörde kann Chefärztinnen und Chefärzten sowie Leitenden Ärztinnen und Leitenden Ärzten die privatärztliche Leistungserbringung als vergütungsberechtigte Nebentätigkeit gestatten.
+<sup>1</sup> Die kantonalen Spitäler "Kantonsspital Bruderholz", "Kantonsspital Liestal" und "Kantonsspital Laufen" werden in einer öffentlich-rechtlichen Anstalt mit Namen 4
 
-<sup>2</sup> Die vergütungsberechtigte Nebentätigkeit wird im Arbeitsvertrag vereinbart.
+"Kantonsspital Baselland" (im Folgenden Unternehmen genannt) mit eigener Rechtspersönlichkeit und Sitz in Liestal zusammengefasst.
 
-<sup>3</sup> Die vergütungsberechtigte Nebentätigkeit wird im Namen der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste erbracht und von diesen abgerechnet.
+<sup>2</sup> Die Kantonalen Psychiatrischen Dienste sind eine öffentlich-rechtliche Anstalt mit Namen "Psychiatrie Baselland" (im Folgenden Unternehmen genannt) mit eigener Rechtspersönlichkeit und Sitz in Liestal.
 
-<sup>4</sup> Die Einnahmen aus der privatärztlichen Leistungerbringung werden wie folgt verwendet: a. zur Mitfinanzierung der Betriebskosten der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste; b. zur Finanzierung der vergütungsberechtigten Nebentätigkeit der Chefärztinnen und Chefärzte sowie der Leitenden Ärztinnen und Leitenden Ärzte; c. zur Speisung der Kaderarztfonds der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste.
+### § 9 Aufgaben <a id="art-9"></a>
 
-[^art_10a-1]: Ergänzung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
+<sup>1</sup> Die Unternehmen erfüllen den ihnen in der Spitalliste zugewiesenen Leistungsauftrag.
 
-### § 10b[^art_10b-1] Kaderarztfonds <a id="art-10b"></a>
+<sup>2</sup> Sie erbringen unter dem Vorbehalt einer entsprechenden Auftragserteilung gemeinwirtschaftliche Leistungen und andere besondere Leistungen.
 
-<sup>1</sup> Die Kantonsspitäler und die Kantonalen Psychiatrischen Dienste führen Kaderarztfonds.
+<sup>3</sup> Sie tragen im Rahmen von Leistungsvereinbarungen mit Hochschulen zur universitären Lehre und Forschung bei.
 
-<sup>2</sup> Die Kaderarztfonds sind zweckbestimmt und dienen a. zur Finanzierung der fachlichen Fort- und Weiterbildung der Chefärztinnen und Chefärzte und der Leitenden Ärztinnen und Leitenden Ärzte sowie der fachlichen Fort- und Weiterbildung der übrigen ärztlichen Mitarbeiterinnen und Mitarbeiter; b. zur Finanzierung von besonderen Leistungen von Ärztinnen und Ärzten sowie Psychologinnen und Psychologen; c. zur Finanzierung von Personalanlässen der Kliniken, Abteilungen, Institute und Dienste.
+### § 10 Unternehmerische Tätigkeit <a id="art-10"></a>
 
-<sup>3</sup> Die Chefärztinnen und Chefärzte entscheiden über die Verwendung der Mittel.
+<sup>1</sup> Die Unternehmen sind in ihrer unternehmerischen Tätigkeit frei, soweit damit die Bestimmungen dieses Gesetzes, insbesondere die Erfüllung der Aufgaben gemäss § 9, Absätze 1 und 2, nicht beeinträchtigt werden.
 
-<sup>4</sup> Bei Abteilungen, die von Leitenden Ärztinnen oder Leitenden Ärzten geführt werden, entscheiden die Leitenden Ärztinnen oder Leitenden Ärzte über die Verwendung der Mittel.
+<sup>2</sup> Sie können Leistungen für Dritte erbringen, mit Dritten zusammenarbeiten und gemeinsame Dienstleistungsbetriebe führen, einzelne Betriebsbereiche in rechtlich eigenständige Einheiten überführen sowie sich an anderen Unternehmen beteiligen.
 
-<sup>5</sup> Die Kaderarztfonds können als Ganzes auf Stufe Kantonsspitäler oder Kantonale Psychiatrische Dienste oder einzeln auf Stufe Klinik, Abteilung, Institut oder Dienst geführt werden.
+<sup>3</sup> Die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen bedürfen der Genehmigung des Regierungsrates.
 
-<sup>6</sup> Der Regierungsrat regelt die Bewirtschaftung der Fonds. 5
+## II. Personal
 
-[^art_10b-1]: Ergänzung vom 12. Dezember 2007 (GS 36.530), in Kraft seit 1. Januar 2008.
+### § 11 Anstellungsverhältnisse <a id="art-11"></a>
 
-## III.[^iii_1_rechte_und_pflichten_der_patientin-1] Rechte und Pflichten der Patientinnen und Patienten
+Die Verwaltungsräte der beiden Unternehmen schliessen im gegenseitigen Einvernehmen und im Einvernehmen mit der Arbeitsgemeinschaft Basellandschaftlicher Personalverbände einen gemeinsamen Gesamtarbeitsvertrag (GAV) ab.
 
-[^iii_1_rechte_und_pflichten_der_patientin-1]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+### § 12 Berufliche Vorsorge <a id="art-12"></a>
 
-### § 11 Aufnahme <a id="art-11"></a>
+<sup>1</sup> Zur Gewährleistung der beruflichen Vorsorge ihres Personals schliessen sich die Unternehmen der Basellandschaftlichen Pensionskasse (BLPK) an. Die Vorsorgeordnung für das Personal entspricht derjenigen, die für das basellandschaftliche Staatspersonal gilt.
 
-<sup>1</sup> In erster Linie sind Kantonseinwohner aufzunehmen.
+<sup>2</sup> Die Einzelheiten sind in den Anschlussverträgen zwischen den Unternehmen und der BLPK geregelt. 5
 
-<sup>2</sup> Für auswärtige Patienten, mit deren Wohnsitzkanton ein Abkommen besteht, gelten die Regeln des Abkommens.
+Die Unterzeichnung der Anschlussverträge durch die Unternehmen bedarf der Bewilligung durch den Regierungsrat.
 
-<sup>3</sup> Gestatten es die räumlichen und personellen Verhältnisse, so können weitere Patienten aufgenommen werden.
+<sup>4</sup> Die bestehenden Rentnerinnen und Rentner der Unternehmen werden ebenfalls in die Anschlussverträge übernommen;
 
-### § 12 Notfälle <a id="art-12"></a>
+<sup>5</sup> Bis zum Inkrafttreten des revidierten Dekretes über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (BLPK Dekret[^art_12-1] bleibt der Kanton für die Ausfinanzierung der auf die Mitarbeitenden entfallenden Deckungslücke verantwortlich. Das Verhandlungsmandat im Rahmen der Sanierung der Basellandschaftlichen Pensionskasse liegt beim Kanton.
 
-Notfälle dürfen nicht abgewiesen werden.
+[^art_12-1]: SGS 834.2
 
-### § 12a[^art_12a-1] <a id="art-12a"></a>
+## III. Eigentumsverhältnisse
 
-[^art_12a-1]: Aufgehoben am 7. Februar 2002 (GS 34.512), mit Wirkung ab 1. Januar 2003
+### § 13 Eigentumsverhältnisse <a id="art-13"></a>
 
-### § 12b[^art_12b-1] Information <a id="art-12b"></a>
+<sup>1</sup> Der Kanton errichtet zugunsten der Unternehmen selbständige und dauernde Baurechte an allen Grundstücken, auf welchen Spitalbauten und dem Betrieb der Unternehmen dienende Bauten und Infrastruktureinrichtungen, wie Wege, Parkplätze, Ver- und Entsorgungsanlagen, Heizzentralen und ähnliches, bestehen.
 
-Die kantonalen Krankenhäuser informieren die Patientinnen und Patienten bzw. ihre gesetzlichen Vertreter und die Angehörigen in geeigneter und verständlicher Weise über ihre Recht und Pflichten, den Spitalbetrieb und die Hausordnung.
+<sup>2</sup> Die Baurechte sind zu verzinsen.
 
-[^art_12b-1]: Ergänzung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+<sup>3</sup> Der Kanton überträgt den Unternehmen das Eigentum an den Spitalbauten und an den dem Betrieb der Unternehmen dienenden Bauten und Infrastruktureinrichtungen gemäss Absatz 1.
 
-### § 13[^art_13-1] Lehre und Forschung <a id="art-13"></a>
+<sup>4</sup> Die Eigentumsübertragung erfolgt mit Inkrafttreten dieses Gesetzes.
 
-<sup>1</sup> Für den Einbezug in Lehrveranstaltungen bedarf es der ausdrücklichen Zustimmung der Patientin oder des Patienten
+## IV. Finanzen
 
-<sup>2</sup> Die Zustimmung zum ordentlichen klinischen Unterricht am Krankenbett wird vermutet.
+### § 14 Kapitalausstattung <a id="art-14"></a>
 
-<sup>3</sup> Für Forschungsvorhaben an Menschen und an Verstorbenen ist die Zustimmung der Ethikkommission einzuholen.
+<sup>1</sup> Der Kanton überträgt den Unternehmen das Eigentum an sämtlichen Betriebseinrichtungen und den restlichen Bilanzpositionen (Aktiven abzüglich Passiven) als Sacheinlage.
 
-[^art_13-1]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+<sup>2</sup> Der Kanton überträgt den Unternehmen das Eigentum an den Spitalbauten und an den dem Betrieb der Unternehmen dienenden Bauten und Infrastruktureinrichtungen zum Bilanzwert der Staatsbilanz per Ende 2011 gegen Gewährung von rückzahlbaren Darlehen.
 
-### § 14[^art_14-1] Obduktionen <a id="art-14"></a>
+<sup>3</sup> Der Kanton kann den Unternehmen verzinsliche und rückzahlbare Darlehen gewähren.
 
-<sup>1</sup> Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person vor ihrem Tod im Zustand der Urteilsfähigkeit oder nach ihrem Tod die nächsten Angehörigen ausdrücklich eingewilligt haben.
+### § 15 Finanzierung <a id="art-15"></a>
 
-<sup>2</sup> Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden zur Aufdeckung strafbarer Handlungen und durch die Direktion zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine Krankheit, die eine Gefahr für die Allgemeinheit darstellt. 6
+<sup>1</sup> Die Unternehmen finanzieren ihre Aufwendungen insbesondere durch: 6
 
-[^art_14-1]: Fassung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+a. Einnahmen aus der Leistungserstellung,
 
-### § 14a[^art_14a-1] Besuch <a id="art-14a"></a>
+b. Eigenleistungen,
 
-<sup>1</sup> Jede Patientin und jeder Patient hat das Recht, Besuch zu empfangen oder sich Besuche zu verbitten.
+c. Zinserträge,
 
-<sup>2</sup> Die Besucher haben den Willen des Patienten zu beachten und auf den Spitalbetrieb Rücksicht zu nehmen.
+d. Eigenkapital,
 
-<sup>3</sup> Das Besuchsrecht kann aus medizinischen oder betrieblichen Gründen eingeschränkt werden.
+e. Fremdkapital.
 
-[^art_14a-1]: Ergänzung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+<sup>2</sup> Die Unternehmen können Fremdkapital aufnehmen.
 
-### § 14b[^art_14b-1] Ausführungsbestimmungen <a id="art-14b"></a>
+### § 16 Verwendung des Jahresergebnisses <a id="art-16"></a>
 
-Der Regierungsrat erlässt Ausführungsbestimmungen über die Rechte und Pflichten der Patientinnen und Patienten.
+<sup>1</sup> Jahresgewinne werden zur Bildung von Eigenkapital verwendet.
 
-[^art_14b-1]: Ergänzung vom 21. Februar 2008 (GS 36.831), in Kraft seit 1. Januar 2009.
+<sup>2</sup> Jahresverluste sind durch Eigenkapital zu decken.
 
-## III.<sup>bis</sup> Universitäts-Kinderspital beider Basel[^iii_bis_universitäts_kinderspital_beider-1]
+<sup>3</sup> Sofern Jahresverluste nicht durch Eigenkapital gedeckt werden können, sind sie durch Vortrag auf die neue Rechnung auszugleichen.
 
-[^iii_bis_universitäts_kinderspital_beider-1]: Ergänzung vom 11. Juni 1998 (GS 33.268), in Kraft seit 1. Januar 1999.
+### 1
+
+#### § 17 Rechnungswesen und Controlling <a id="art-17"></a>
+
+<sup>1</sup> Die Unternehmen führen die Rechnung nach einem allgemein anerkannten Rechnungslegungsstandard, der ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögens-, Finanz- und Ertragslage vermittelt.
+
+<sup>2</sup> Die Unternehmen führen die Betriebsrechnung nach den Vorgaben des KVG und dessen Ausführungsbestimmungen.
+
+<sup>3</sup> Das Controlling richtet sich nach der Verordnung vom 2. Juni 2009 über das Controlling der Beteiligungen.
+
+## V. Steuern
+
+### § 18 Steuerbefreiung <a id="art-18"></a>
+
+Die Unternehmen sind von allen kantonalen und kommunalen Steuern befreit.
+
+## D. Organisation
+
+## I. Kantonale Behörden
+
+### § 19 Landrat <a id="art-19"></a>
+
+<sup>1</sup> Der Landrat übt die Oberaufsicht über die Unternehmen aus.
+
+<sup>2</sup> Er beschliesst: 7
+
+a. Änderungen im Grundkapital,
+
+b. die Betriebsstandorte,
+
+c. die Kredite für gemeinwirtschaftliche Leistungen,
+
+d. die Kredite für andere besondere Leistungen.
+
+<sup>3</sup> Er genehmigt die Jahresrechnung und den Geschäftsbericht.
+
+<sup>4</sup> Er nimmt die Spitalliste zur Kenntnis.
+
+### § 20 Regierungsrat <a id="art-20"></a>
+
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Unternehmen aus.
+
+<sup>2</sup> Der Regierungsrat hat insbesondere folgende Aufgaben:
+
+a. er legt den Rechnungsstandard fest,
+
+b. er beantragt dem Landrat das Grundkapital,
+
+c. er beantragt dem Landrat die Bewilligung von Krediten für gemeinwirtschaftliche und andere besondere Leistungen, die die Unternehmen im Auftrag des Kantons erfüllen,
+
+d. er beantragt dem Landrat die Genehmigung der Jahresrechnung und des Geschäftsberichtes,
+
+e. er wählt die Verwaltungsräte der Unternehmen und deren Präsidien,
+
+f. er bestimmt die Eigentümerstrategie der Unternehmen,
+
+g. er genehmigt die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen.
+
+### § 21 Revisionsstelle <a id="art-21"></a>
+
+<sup>1</sup> Revisionsstelle ist die Kantonale Finanzkontrolle Basel-Landschaft.
+
+<sup>2</sup> Die Revisionsstelle prüft, ob
+
+a. die Jahresrechnung der Unternehmen den gesetzlichen Vorschriften, den Statuten und dem gewählten Regelwerk der Unternehmen entspricht;
+
+b. der Antrag des Verwaltungsrates über die Verwendung des Bilanzgewinnes den gesetzlichen Vorschriften und den Statuten entspricht;
+
+c. ein internes Kontrollsystem existiert.
+
+<sup>3</sup> Die Revisionsstelle berücksichtigt bei der Durchführung und bei der Festlegung des Umfangs der Prüfung das interne Kontrollsystem.
+
+<sup>4</sup> Die Geschäftsführung des Verwaltungsrates ist nicht Gegenstand der Prüfung durch die Revisionsstelle.
+
+<sup>5</sup> Die Revisionsstelle erstattet den Verwaltungsräten sowie dem Regierungsrat Bericht. 8
+
+## II. Organe der Unternehmen
+
+### § 22 Verwaltungsrat <a id="art-22"></a>
+
+<sup>1</sup> Der Verwaltungsrat ist das oberste Führungsorgan.
+
+<sup>2</sup> Er hat insbesondere folgende Aufgaben:
+
+a. Er legt die Unternehmensstrategie im Rahmen der vom Regierungsrat bestimmten Eigentümerstrategie und der Leistungsaufträge fest.
+
+b. Er beschliesst den Finanzplan und das Unternehmensbudget.
+
+c. Er erlässt die notwendigen Reglemente, insbesondere das Patientenreglement, das Finanzreglement und das Tarifreglement.
+
+d. Er erlässt ein Statut, das insbesondere die Leitungsstrukturen des Unternehmens festlegt.
+
+e. Er ernennt den Vorsitzenden der Geschäftsleitung und übt die Aufsicht über diesen aus.
+
+f. Er unterbreitet dem Regierungsrat die Jahresrechnung und den Geschäftsbericht zuhanden des Landrates,
+
+g. Er beantragt dem Regierungsrat die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen.
+
+h. Er sorgt für ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement.
+
+i. Er erstattet der Volkswirtschafts- und Gesundheitsdirektion im Rahmen des Controllings Bericht.
+
+### § 23 Zusammensetzung <a id="art-23"></a>
+
+<sup>1</sup> Der Verwaltungsrat eines Unternehmens besteht aus sieben bis neun Mitgliedern.
+
+<sup>2</sup> Die Mitglieder des Verwaltungsrates sollen wirtschaftliche Zusammenhänge kennen, unternehmerisch denken und über spezifische Kenntnisse des Gesundheitswesens oder andere für die Unternehmen wichtige Kompetenzen verfügen.
+
+<sup>3</sup> Die Amtsperiode dauert vier Jahre. Die Wiederwahl ist möglich.
+
+<sup>4</sup> Die Mitglieder können während der Amtsperiode abberufen werden.
+
+<sup>5</sup> Die Vorsitzenden der Geschäftsleitungen der Unternehmen sind in den Sitzungen des Verwaltungsrates mit beratender Stimme und Antragsrecht vertreten.
+
+### § 24 Vorsitz der Geschäftsleitung <a id="art-24"></a>
+
+<sup>1</sup> Jedes Unternehmen verfügt über eine Vorsitzende oder einen Vorsitzenden der Geschäftsleitung.
+
+<sup>2</sup> Er oder sie besorgt die Geschäftsführung nach Massgabe des Statuts und nimmt alle Aufgaben wahr, die ihm oder ihr der Verwaltungsrat überträgt. 9
+
+### § 25 Rechtspflege <a id="art-25"></a>
+
+Letztinstanzliche Verfügungen und Entscheide der Organe der Unternehmen können nach den allgemeinen Bestimmungen über die Verwaltungsrechtspflege beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) angefochten werden.
+
+## E. Übergangsbestimmungen
+
+## I. Personal
+
+### § 26 Anstellungsverhältnisse <a id="art-26"></a>
+
+<sup>1</sup> Die Unternehmen übernehmen das bisherige Personal der Kantonsspitäler Bruderholz, Laufen und Liestal sowie der Kantonalen Psychiatrischen Dienste.
+
+<sup>2</sup> Die Unternehmen treten in die bestehenden Arbeitsverträge ein;
+
+<sup>3</sup> Solange kein Gesamtarbeitsvertrag im Sinne von § 11 dieses Gesetzes abgeschlossen ist, jedoch längstens bis vier Jahre ab Inkrafttreten dieses Gesetzes, richten sich die Anstellungsbedingungen inhaltlich nach der basellandschaftlichen Personalgesetzgebung.
+
+### § 27 Privatärztliche Leistungserbringung <a id="art-27"></a>
+
+<sup>1</sup> Für die privatärztliche Leistungserbringung gelten bis 12 Monate ab Inkrafttreten dieses Gesetzes die §§ 10a und 10b des Spitalgesetzes vom 24. Juni 1976[^art_27-1] weiter.
+
+<sup>2</sup> Nach Ablauf dieser Frist beschliessen die Verwaltungsräte über die privatärztliche Leistungserbringung sowie deren Vergütung.
+
+[^art_27-1]: GS 26.187, SGS 930
+
+## II. Transferorganisation
+
+### § 28 Übergang der Rechtsverhältnisse <a id="art-28"></a>
+
+Mit Inkrafttreten dieses Gesetzes
+
+a. gehen die Rechte und Pflichten und die Rechtsverhältnisse der Kantonsspitäler Bruderholz, Laufen und Liestal an die öffentlich-rechtliche Anstalt "Kantonsspital Baselland" über;
+
+b. gehen die Rechte und Pflichten und die Rechtsverhältnisse der Kantonalen Psychiatrischen Dienste an die öffentlich-rechtliche Anstalt "Psychiatrie Baselland" über; 10
+
+c. gehen die zweckbestimmten Fonds und Legate der bisherigen Dienststellen der Kantonsspitäler Bruderholz, Laufen und Liestal sowie der Kantonalen Psychiatrischen Dienste an die öffentlich-rechtliche Anstalt "Kantonsspital Baselland" und die öffentlich-rechtliche Anstalt "Psychiatrie Baselland" über.
+
+## III. Universitäts-Kinderspital beider Basel
+
+### § 29 Universitäts-Kinderspital beider Basel (UKBB) <a id="art-29"></a>
+
+Die bisherigen §§ 15a bis 15f des Spitalgesetzes vom 24. Juni 1976[^art_29-1] finden
+
+<sup>2</sup> weiterhin Anwendung .
+
+[^art_29-1]: GS 26.187, SGS 930
+
+## F. Schlussbestimmungen
+
+### § 30 Änderung des Gesundheitsgesetzes <a id="art-30"></a>
+
+Das Gesundheitsgesetz vom 21. Februar 2008[^art_30-1] wird wie folgt geändert: ...[^art_30-2]
+
+[^art_30-1]: GS 36.808, SGS 901
+[^art_30-2]: GS 37.876
+
+### § 31 Änderung des Finanzhaushaltsgesetzes <a id="art-31"></a>
+
+Das Finanzhaushaltsgesetz vom 18. Juni 1987[^art_31-1] wird wie folgt geändert: ...[^art_31-2]
+
+[^art_31-1]: GS 29.492, SGS 310
+[^art_31-2]: GS 37.877
+
+### § 32 Änderung des Gesetzes über die Einführung des Zivilgesetzbuches (EG ZGB) <a id="art-32"></a>
+
+<sup>7</sup> Das Gesetz vom 16. November 2006 über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^art_32-1]
+
+[^art_32-1]: GS 37.877
+
+### § 33 Aufhebung bisherigen Rechts <a id="art-33"></a>
+
+Aufgehoben werden:
+
+a. Das Spitalgesetz vom 24. Juni 1976[^art_33-1] mit Ausnahme der Paragraphen 15a bis 15f,
+
+<sup>10</sup> b. Das Spitaldekret vom 22. November 2001 . 11
+
+[^art_33-1]: GS 26.187, SGS 930
+
+### 1
+
+### 2
+
+#### § 34 Inkrafttreten <a id="art-34"></a>
+
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes . 12
+
+## Anhang
+
+Die folgenden Bestimmungen des Spitalgesetzes vom 24. Juni 1976[^anhang-1] wurden mit dem Spitalgesetz vom 17. November 2011 (vgl. § 29) nicht aufgehoben .
+
+bis
+
+[^anhang-1]: GS 26.187
+
+## III. Universitäts-Kinderspital beider Basel[^iii_universitäts_kinderspital_beider_bas-1]
+
+[^iii_universitäts_kinderspital_beider_bas-1]: Ergänzung vom 11. Juni 1998 (GS 33.268), in Kraft seit 1. Januar 1999.
 
 ### § 15a[^art_15a-1] Trägerschaft <a id="art-15a"></a>
 
@@ -269,7 +460,7 @@ Der Regierungsrat erlässt Ausführungsbestimmungen über die Rechte und Pflicht
 
 <sup>2</sup> Grundlagen sind Leistungsaufträge der Regierungen der Trägerkantone sowie Budget, Finanz- und Investitionsplan des Universitäts-Kinderspitals.
 
-<sup>3</sup> An grössere Investitionsvorhaben kann der Kanton zusätzliche Beiträge entrichten. 7
+<sup>3</sup> An grössere Investitionsvorhaben kann der Kanton zusätzliche Beiträge entrichten.
 
 [^art_15b-1]: Ergänzung vom 11. Juni 1998 (GS 33.268), in Kraft seit 1. Januar 1999.
 
@@ -277,9 +468,9 @@ Der Regierungsrat erlässt Ausführungsbestimmungen über die Rechte und Pflicht
 
 <sup>1</sup> Die Regierungen der Trägerkantone wählen als Führungsorgan einen Kinderspitalrat. Die Amtsperiode dauert vier Jahre.
 
-<sup>2</sup> Die Mitglieder des Kinderspitalrates können während der Amtsdauer abberufen und neu gewählt werden.
+<sup>2</sup> Die Mitglieder des Kinderspitalrates können während der Amtsdauer abberufen und neu gewählt werden. 13
 
-<sup>3</sup> Der Kinderspitalrat erlässt ein Spitalstatut, das insbesondere die Leitungsstrukturen des Universitäts-Kinderspitals festlegt.
+Der Kinderspitalrat erlässt ein Spitalstatut, das insbesondere die Leitungsstrukturen des Universitäts-Kinderspitals festlegt.
 
 <sup>4</sup> Er unterbreitet den Regierungen der Trägerkantone jährlich einen Geschäftsbericht mit Jahresrechnung zur Genehmigung. Der Bericht enthält Ausführungen über die Erfüllung der Leistungsaufträge.
 
@@ -289,7 +480,19 @@ Der Regierungsrat erlässt Ausführungsbestimmungen über die Rechte und Pflicht
 
 ### § 15d[^art_15d-1] Staatsvertrag <a id="art-15d"></a>
 
-Das Nähere bestimmt ein Staatsvertrag (Kinderspitalvertrag). Dieser regelt insbesondere: a. Die Finanzierungs- und Tarifgrundsätze; b. Die Modalitäten von Leistungsauftrag, Globalbeiträgen, Controlling und Berichtswesen; c. die Rechnungsrevision; d. die Nutzung von staatlichen Liegenschaften durch das Universitäts-Kinderspital; e. die Grundzüge der Spitalorganisation, einschliesslich der öffentlich-rechtlichen Arbeitsverhältnisse für das Personal; f. das Rechtsschutzverfahren für Patientinnen und Patienten und ihre Angehörigen sowie für das Personal.
+Das Nähere bestimmt ein Staatsvertrag (Kinderspitalvertrag). Dieser regelt insbesondere:
+
+a. Die Finanzierungs- und Tarifgrundsätze;
+
+b. Die Modalitäten von Leistungsauftrag, Globalbeiträgen, Controlling und Berichtswesen;
+
+c. die Rechnungsrevision;
+
+d. die Nutzung von staatlichen Liegenschaften durch das Universitäts-Kinderspital;
+
+e. die Grundzüge der Spitalorganisation, einschliesslich der öffentlich-rechtlichen Arbeitsverhältnisse für das Personal;
+
+f. das Rechtsschutzverfahren für Patientinnen und Patienten und ihre Angehörigen sowie für das Personal.
 
 [^art_15d-1]: Ergänzung vom 11. Juni 1998 (GS 33.268), in Kraft seit 1. Januar 1999.
 
@@ -301,43 +504,89 @@ Das Universitäts-Kinderspital ist von allen kantonalen und kommunalen Steuern b
 
 ### § 15f[^art_15f-1] Rechtspflege <a id="art-15f"></a>
 
-Letztinstanzliche Verfügungen und Entscheide der Organe des Universitäts- Kinderspitals können nach den allgemeinen Bestimmungen über die Verwaltungsrechtspflege beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) angefochten werden. 8
+Letztinstanzliche Verfügungen und Entscheide der Organe des Universitäts- Kinderspitals können nach den allgemeinen Bestimmungen über die Verwaltungsrechtspflege beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) angefochten werden.
 
 [^art_15f-1]: Fassung vom 22. Februar 2001 (GS 34.214), in Kraft seit 1. April 2002.
 
-## IV. Beitragsleistungen
+## Vademekum
 
-### §§ 16 und 16a[^art_16-1] <a id="art-16"></a> <a id="art-16a"></a>
+| Erlasstitel | Spitalgesetz |
+|---|---|
+| SGS-Nr. | 930 |
+| GS-Nr. | 37.867 |
+| Erlassdatum in Kraft seit | 17.November 2011 1. Januar 2012 |
 
-[^art_16-1]: Aufgehoben am 20. Oktober 2005 (GS 35.840), mit Wirkung ab 1. Januar 2006.
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
 
-## V. Schlussbestimmungen
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 
-### § 17 Aufhebung bisherigen Rechts <a id="art-17"></a>
+## Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 
-Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen, insbesondere das Gesetz vom 24. Januar 1957[^art_17-1] über das Spitalwesen, aufgehoben.
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
 
-[^art_17-1]: GS 21.185
+15
 
-### § 18 Ergänzung und Änderung bisherigen Rechts <a id="art-18"></a>
+## Mit diesem Gesetz aufgehoben wurden:
 
-<sup>1</sup> Das Gesetz vom 10. Dezember 1973 über das Gesundheitswesen wird wie folgt ergänzt: ...[^art_18-1]
+## 1.
 
-<sup>2</sup> Im Gesetz vom 12. Dezember 1955 über den gesundheitlichen Dienst in den Schulen lautet § 6 Absatz 1 neu: ...[^art_18-2]
+Erlasstitel Spitalgesetz
 
-[^art_18-1]: SGS 901: § 5 Absatz 1 Ziffer 2, § 8
-[^art_18-2]: SGS 902
+SGS-Nr. 930
 
-### § 19 Verhältnis zu anderen Erlassen <a id="art-19"></a>
+GS-Nr. 26.187
 
-Wird in anderen Erlassen auf Bestimmungen hingewiesen, welche durch dieses Gesetz aufgehoben werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
+Erlassdatum 24. Juni 1976
 
-### § 19a[^art_19a-1] <a id="art-19a"></a>
+Dauer In Kraft ab 1. Januar 1977;
 
-[^art_19a-1]: Mit Urteil Nr. 1C_168/2008 des Bundesgerichts vom 21. April 2009 aufgehoben.
+aufgehoben rückwirkend auf 1. Januar 2012
 
-### § 20 Inkrafttreten <a id="art-20"></a>
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 
-Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_20-1]
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
+| 21.04.2009 | 36.1101 | 21.04.2009 | § 19a aufgehoben durch Entscheid des Bundesgerichts |
+| 21.02.2008 | 36.831 | 01.01.2009 | LRV 2007-151 |
+| 12.12.2007 | 36.530 | 01.01.2008 |  |
+| 20.10.2005 | 35.840 | 01.01.2006 | LRV 2004-164 |
+| 11.12.2002 | 34.1057 | 01.07.2003 | LRV 2002-136 |
+| 07.02.2002 | 34.512 | 01.01.2003 | LRV 1999-182 |
+| 22.11.2001 | 34.445 | 01.04.2002 | LRV 2000-193 |
+| 22.02.2001 | 34.214 | 01.04.2002 | LRV 2000-090 |
+| 11.06.1998 | 33.268 | 01.01.1999 | LRV 1998-035 |
+| 25.09.1997 | 32.1029 | 01.04.1998 | LRV 1996-177 |
+| 25.03.1996 | 32.477 | 01.01.1996 | Traktandum 5; LRV 1995-192 |
 
-[^art_20-1]: Durch LRB vom 28. Oktober 1976 auf den 1. Januar 1977 in Kraft gesetzt.
+16
+
+## 2.
+
+| Erlasstitel | Spitaldekret |
+|---|---|
+| SGS-Nr. | 930.1 |
+| GS-Nr. | 34.449 |
+| Erlassdatum | 22. November 2001 (LRV 2000-193) |
+| In Kraft seit | 1. April 2002; aufgehoben rückwirkend auf 1. Januar 2012 |
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
+
+<sup>2</sup> GS 29.276, SGS 100
+
+<sup>1</sup> GS 36.1108, SGS 314.51
+
+<sup>2</sup> Vgl. Anhang
+
+<sup>7</sup> GS 36.153, SGS 211
+
+<sup>10</sup> GS 34.449, SGS 930.1
+
+<sup>1</sup> Vom Regierungsrat am 20. März 2012 rückwirkend auf den 1. Januar 2012 in Kraft gesetzt.
+
+<sup>2</sup> Vgl. GS 37.$

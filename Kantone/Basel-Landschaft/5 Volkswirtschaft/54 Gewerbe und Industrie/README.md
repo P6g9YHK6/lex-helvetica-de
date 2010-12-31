@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [540](540%20Gastgewerbegesetz.md) | Gastgewerbegesetz |  | 2004-01-01 | 2010-07-01 |
+| [540](540%20Gastgewerbegesetz.md) | Gastgewerbegesetz |  | 2004-01-01 | 2011-01-01 |
 | [540.11](540.11%20Verordnung%20zum%20Gastgewerbegesetz.md) | Verordnung zum Gastgewerbegesetz |  | 2004-01-01 | 2010-07-01 |
 | [540.12](540.12%20Verordnung%20%C3%BCber%20den%20F%C3%A4higkeitsausweis%20und%20gleichwertige%20Nachweise%20zur%20F%C3%BChrung%20eines%E2%80%A6.md) | Verordnung über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes |  | 2006-05-01 | 2007-01-01 |
 | [541](541%20Gesetz%20%C3%BCber%20die%20Reduktion%20der%20Regelungsdichte%20und%20den%20Abbau%E2%80%A6%20%28KMU%2C%20KMU-Entlastungsgesetz%29.md) | Gesetz über die Reduktion der Regelungsdichte und den Abbau der administrativen Belastung für die kleinen und mittleren Unternehmen (KMU) | KMU-Entlastungsgesetz | 2005-06-06 | 2005-06-06 |
@@ -27,6 +27,5 @@
 | [546.1](546.1%20Verordnung%20%C3%BCber%20den%20Betrieb%20von%20Taxis%20im%20Kanton%20Basel-Landschaft.md) | Verordnung über den Betrieb von Taxis im Kanton Basel-Landschaft |  | 1978-01-01 | 1978-01-01 |
 | [546.111](546.111%20Reglement%20%C3%BCber%20die%20Kennzeichnung%20der%20Taxis.md) | Reglement über die Kennzeichnung der Taxis |  | 1976-04-01 | 1976-04-01 |
 | [546.112](546.112%20Taxi-Tarifordnung.md) | Taxi-Tarifordnung |  | 2001-09-01 | 2009-01-01 |
-| [547](547%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20%28Ruhetagsgesetz%2C%20RTG%29.md) | Gesetz über die öffentlichen Ruhetage | Ruhetagsgesetz, RTG | 2005-01-31 | 2007-01-01 |
-| [547.1](547.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage.md) | Verordnung zum Gesetz über die öffentlichen Ruhetage |  | 1979-01-01 | 1979-01-01 |
-| [547.21](547.21%20Verordnung%20%C3%BCber%20die%20bewilligungsfreie%20Besch%C3%A4ftigung%20von%20Arbeitnehmenden%20an%20Sonntagen%E2%80%A6.md) | Verordnung über die bewilligungsfreie Beschäftigung von Arbeitnehmenden an Sonntagen in Verkaufsgeschäften |  | 2008-09-01 | 2008-09-01 |
+| [547](547%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20und%20den%20Sonntagsverkauf%20%28Ruhetagsgesetz%2C%20RTG%29.md) | Gesetz über die öffentlichen Ruhetage und den Sonntagsverkauf | Ruhetagsgesetz, RTG | 2005-01-31 | 2011-01-01 |
+| [547.11](547.11%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20und%20den%20Sonntagsverkauf%20%28Ruhetagsverordnung%2C%20RTV%29.md) | Verordnung über die öffentlichen Ruhetage und den Sonntagsverkauf | Ruhetagsverordnung, RTV | 2011-01-01 | 2011-01-01 |

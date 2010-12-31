@@ -4,44 +4,25 @@ nr: "520"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Jagdgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/520"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2020-11-05"
 in_force_since: "2005-01-31"
 source_format: "pdf"
 ---
 
-# Erlasstitel Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz)
-
-SGS-Nr. 520
-
-GS-Nr. 36.345
-
-Erlassdatum 7. Juni 2007
-
-In Kraft seit 1. Januar 2008
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-
 1
 
-## Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz)
+# Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz)
 
-Vom 7. Juni 2007[^gesetz-1]
+Vom 7. Juni 2007[^preamble-1]
 
-GS 36.0345
+GS 36.0345 – Vademekum dieses Erlasses
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf §§ 63 und 126 der Verfassung vom 17. Mai 1984[^gesetz-2] des Kantons Basel-Landschaft, beschliesst:
+Der Landrat des Kantons Basel-Landschaft, gestützt auf §§ 63 und 126 der Verfassung vom 17. Mai 1984[^preamble-2] des Kantons Basel-Landschaft, beschliesst:
 
-[^gesetz-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 9. August 2007.
-[^gesetz-2]: GS 29.276, SGS 100
+[^preamble-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 9. August 2007.
+[^preamble-2]: GS 29.276, SGS 100
 
 ## A. Allgemeine Bestimmungen
 
@@ -111,9 +92,9 @@ c. einzelne Gebietsteile zur Abrundung der Reviere mit solchen benachbarter Geme
 
 ### § 6 Jagdgesellschaft <a id="art-6"></a>
 
-<sup>1</sup> Reviere dürfen nur an Jagdgesellschaften verpachtet werden.
+<sup>1</sup> Reviere dürfen nur an Jagdgesellschaften verpachtet werden. Die Jagdgesellschaft muss sich aus Jagdberechtigten zusammensetzen, die sich in der Rechtsform eines Vereins zusammengeschlossen haben.
 
-<sup>2</sup> Die Jagdgesellschaft muss sich aus Jagdberechtigten zusammensetzen, die sich in der Rechtsform eines Vereins zusammengeschlossen haben. Die Jagdgesellschaften stellen dem Gemeinderat und der Fachstelle eine Mitgliederliste zu und melden Mutationen laufend.
+<sup>3</sup> Die Jagdgesellschaften stellen dem Gemeinderat und der Fachstelle eine Mitgliederliste zu und melden Mutationen laufend.
 
 <sup>4</sup> Unterpacht ist nicht gestattet.
 
@@ -151,11 +132,11 @@ Die Jagdgesellschaft macht der Fachstelle die für die Jagdstatistik verlangten 
 
 ### § 10 Jagd- und Revierschätzungskommission <a id="art-10"></a>
 
-<sup>1</sup> Der Regierungsrat wählt die Jagd- und Revierschätzungskommission und bestimmt deren Präsidentin oder Präsidenten.
+<sup>1</sup> Der Regierungsrat wählt die Jagd- und Revierschätzungskommission und bestimmt deren Präsidentin oder Präsidenten. 4
 
-<sup>2</sup> Die Einwohnergemeinden und die interessierten Kreise müssen angemessen vertreten sein. 4
+Die Einwohnergemeinden und die interessierten Kreise müssen angemessen vertreten sein.
 
-Die Kommission schätzt die Reviere ein und ist beratendes Organ, insbesondere bei Fragen des Artenschutzes und der Regulierung der Wildtierbestände.
+<sup>3</sup> Die Kommission schätzt die Reviere ein und ist beratendes Organ, insbesondere bei Fragen des Artenschutzes und der Regulierung der Wildtierbestände.
 
 ## C. Jagdberechtigung
 
@@ -203,11 +184,11 @@ a. vorsätzlichen Vergehen oder Übertretungen gemäss bundesrechtlichem Jagdges
 
 b. wiederholten vorsätzlichen Widerhandlungen gegen das kantonale Jagdrecht;
 
-c. Gewaltdelikten;
+c. Gewaltdelikten; d. Delikten, die mit der Ausübung der Jagd unvereinbar sind.
 
-d. Delikten, die mit der Ausübung der Jagd unvereinbar sind.
+<sup>2</sup> Von der Jagdberechtigung im Kanton kann ausgeschlossen werden, wer bestraft worden ist wegen
 
-<sup>2</sup> Von der Jagdberechtigung im Kanton kann ausgeschlossen werden, wer bestraft worden ist wegen a. fahrlässigen Vergehen oder Übertretungen gemäss bundesrechtlichem Jagdgesetz;
+a. fahrlässigen Vergehen oder Übertretungen gemäss bundesrechtlichem Jagdgesetz;
 
 b. wiederholt fahrlässiger Widerhandlung gegen das kantonale Jagdrecht;
 
@@ -387,17 +368,19 @@ c. die Art der Kennzeichnung.
 
 <sup>3</sup> Im Rahmen der Waldentwicklungsplanung werden in den Jagdrevieren Wildruhegebiete ausgeschieden. Dabei werden Zonen des Wildaustrittes angemessen berücksichtigt.
 
-### § 33 Sonntags- und Nachtjagd <a id="art-33"></a>
+### § 33[^art_33-1] Sonntags- und Nachtjagd <a id="art-33"></a>
 
-An Sonntagen und an staatlich anerkannten Feiertagen sowie zur Nachtzeit, das heisst von Einbruch der Dunkelheit bis zum Tagesanbruch, ist das Jagen verboten. Der Regierungsrat regelt die Ausnahmen.
+An öffentlichen Ruhetagen sowie zur Nachtzeit, das heisst von Einbruch der Dunkelheit bis zum Tagesanbruch, ist das Jagen verboten. Der Regierungsrat regelt die Ausnahmen.
+
+[^art_33-1]: Fassung vom 10. Juni 2010 (GS 37.201), in Kraft seit 1. Januar 2011.
 
 ### § 34 Laute Jagd <a id="art-34"></a>
 
-Bei der Festlegung der Tage, an denen die laute Jagd ausgeübt wird, berücksichtigen die Jagdgesellschaften die örtlichen Verhältnisse sowie den Wildbestand. Die Fachstelle kann die angemessene Anzahl Tage festlegen.
+Bei der Festlegung der Tage, an denen die laute Jagd ausgeübt wird, berücksichtigen die Jagdgesellschaften die örtlichen Verhältnisse sowie den Wildbestand. Die Fachstelle kann die angemessene Anzahl Tage festlegen. 10
 
 ### § 35 Jagdmethoden und Hilfsmittel <a id="art-35"></a>
 
-Der Regierungsrat kann bestimmte jagdliche Hilfsmittel verbieten. Er regelt die Ausnahmebewilligungen für die Verwendung verbotener Hilfsmittel. 10
+Der Regierungsrat kann bestimmte jagdliche Hilfsmittel verbieten. Er regelt die Ausnahmebewilligungen für die Verwendung verbotener Hilfsmittel.
 
 ### § 36 Einfangen und Haltung jagdbarer Tiere <a id="art-36"></a>
 
@@ -431,11 +414,11 @@ Der Kanton kann Massnahmen zur Verhinderung von Fallwild ergreifen.
 
 ### § 40 Beiträge an Massnahmen zur Wildschadenverhütung <a id="art-40"></a>
 
-<sup>1</sup> Der Kanton, die Gemeinde, die Jagdgesellschaft und die Waldeigentümerin oder der Waldeigentümer tragen je einen Viertel der Kosten der angemessenen Massnahmen zur Wildschadenverhütung im Wald und in Aufforstungen.
+<sup>1</sup> Der Kanton, die Gemeinde, die Jagdgesellschaft und die Waldeigentümerin oder der Waldeigentümer tragen je einen Viertel der Kosten der angemessenen Massnahmen zur Wildschadenverhütung im Wald und in Aufforstungen. 11
 
-<sup>2</sup> Der Kanton leistet Beiträge an angemessene Massnahmen zur Wildschadenverhütung in vom Regierungsrat bezeichneten landwirtschaftlichen Kulturen.
+Der Kanton leistet Beiträge an angemessene Massnahmen zur Wildschadenverhütung in vom Regierungsrat bezeichneten landwirtschaftlichen Kulturen.
 
-<sup>3</sup> Der Regierungsrat bestimmt die Beiträge und regelt das Verfahren. 11
+<sup>3</sup> Der Regierungsrat bestimmt die Beiträge und regelt das Verfahren.
 
 ### § 41 Selbsthilfemassnahmen <a id="art-41"></a>
 
@@ -475,13 +458,13 @@ b. die Anlage nicht unterhalten worden ist.
 
 ### § 44 Gemeindebeiträge für Wildschäden und für deren Verhütung <a id="art-44"></a>
 
-20% der Pachtzinserträge der Gemeinde fliessen für die Entschädigung der Jagdaufsicht, der Wildschäden und deren Verhütung an den Kanton.
+20% der Pachtzinserträge der Gemeinde fliessen für die Entschädigung der Jagdaufsicht, der Wildschäden und deren Verhütung an den Kanton. 12
 
 ### § 45 Rückgriff <a id="art-45"></a>
 
-<sup>1</sup> Für Schäden, die durch Hirsche, Gämsen oder Rehe verursacht wurden, kann der Kanton im Einzelfall bis zur gesamten Schadenhöhe auf die Jagdgesellschaft Rückgriff nehmen, wenn diese ihre Abschussplanung nicht erfüllt hat. 12
+<sup>1</sup> Für Schäden, die durch Hirsche, Gämsen oder Rehe verursacht wurden, kann der Kanton im Einzelfall bis zur gesamten Schadenhöhe auf die Jagdgesellschaft Rückgriff nehmen, wenn diese ihre Abschussplanung nicht erfüllt hat.
 
-Der Regierungsrat kann die Rückgriffsmöglichkeit auf weitere jagdbare Tiere ausdehnen, jedoch nicht auf Schwarzwild.
+<sup>2</sup> Der Regierungsrat kann die Rückgriffsmöglichkeit auf weitere jagdbare Tiere ausdehnen, jedoch nicht auf Schwarzwild.
 
 ### § 46 Ermittlung der Entschädigung <a id="art-46"></a>
 
@@ -515,7 +498,9 @@ Gerichtliche Entscheide, die Widerhandlungen gegen jagdrechtliche Vorschriften b
 
 <sup>1</sup> Kompetenzen der gerichtlichen Polizei haben die Leiterin bzw. der Leiter der Fachstelle, jagdberechtigte Mitarbeitende der Fachstelle sowie die gewählten Jagdaufseherinnen und Jagdaufseher.
 
-<sup>2</sup> Sie sind verpflichtet, Widerhandlungen gegen das Jagdrecht nachzugehen, Verdächtige anzuhalten, allenfalls Einrichtungen und Fahrzeuge zu untersuchen und gegebenenfalls Strafanzeige einzureichen. 13
+<sup>2</sup> Sie sind verpflichtet, Widerhandlungen gegen das Jagdrecht nachzugehen, 13
+
+Verdächtige anzuhalten, allenfalls Einrichtungen und Fahrzeuge zu untersuchen und gegebenenfalls Strafanzeige einzureichen.
 
 ## H. Schlussbestimmungen
 
@@ -532,8 +517,28 @@ Gerichtliche Entscheide, die Widerhandlungen gegen jagdrechtliche Vorschriften b
 
 #### § 52 Inkrafttreten <a id="art-52"></a>
 
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes . 14
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
 
-www.bl.ch/lex
+## Vademekum
+
+## Erlasstitel Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz)
+
+SGS-Nr. 520
+
+GS-Nr. 36.345
+
+Erlassdatum 7. Juni 2007
+
+In Kraft seit 1. Januar 2008
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 10.06.2010 | 37.198 | 01.01.2011 | wg. Ruhetagsgesetz (SGS 547) |
 
 <sup>3</sup> Vom Regierungsrat am 30. Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.

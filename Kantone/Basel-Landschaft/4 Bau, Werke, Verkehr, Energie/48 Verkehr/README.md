@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [480](480%20Gesetz%20zur%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs.md) | Gesetz zur Förderung des öffentlichen Verkehrs |  | 1998-01-01 | 2010-01-01 |
 | [480.1](480.1%20Vereinbarung%20%C3%BCber%20die%20Basler%20Verkehrs-Betriebe%20und%20die%20BLT%20Baselland%20Transport%20AG.md) | Vereinbarung über die Basler Verkehrs-Betriebe und die BLT Baselland Transport AG |  | 1995-01-01 | 1995-01-01 |
-| [480.111](480.111%20Vereinbarung%20%C3%BCber%20die%20Beitragsleistung%20an%20Fahrten%20von%20Behinderten.md) | Vereinbarung über die Beitragsleistung an Fahrten von Behinderten |  | 2001-01-01 | 2009-01-01 |
+| [480.111](480.111%20Vereinbarung%20%C3%BCber%20die%20Beitragsleistung%20an%20Fahrten%20von%20Behinderten.md) | Vereinbarung über die Beitragsleistung an Fahrten von Behinderten |  | 2001-01-01 | 2011-01-01 |
 | [481.1](481.1%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr.md) | Verordnung zum Bundesgesetz über den Strassenverkehr |  | 1999-03-01 | 1999-03-01 |
 | [481.11](481.11%20Verordnung%20%C3%BCber%20die%20Fahrradkennzeichen%20%28Vignetten%29.md) | Verordnung über die Fahrradkennzeichen (Vignetten) |  | 1990-01-01 | 1990-01-01 |
 | [481.12](481.12%20Verordnung%20%C3%BCber%20Reklamen.md) | Verordnung über Reklamen |  | 1997-01-01 | 1997-01-01 |
@@ -23,7 +23,6 @@
 | [483.1](483.1%20Dekret%20%C3%BCber%20das%20Angebot%20im%20%C3%B6ffentlichen%20Personennahverkehr%20%28Angebotsdekret%29.md) | Dekret über das Angebot im öffentlichen Personennahverkehr | Angebotsdekret | 1998-01-01 | 1998-01-01 |
 | [485](485%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md) | Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte |  | 1973-06-18 | 1973-06-18 |
 | [486.1](486.1%20Verordnung%20betreffend%20die%20kantonale%20Zust%C3%A4ndigkeitsordnung%20zum%20Eidg.%20Luftfahrtgesetz.md) | Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtgesetz |  | 1952-11-20 | 2007-01-01 |
-| [486.11](486.11%20Verordnung%20betreffend%20die%20Verfahrensbestimmungen%20bei%20der%20Aufhebung%20der%20Sicherungsbeschlagnahme%E2%80%A6.md) | Verordnung betreffend die Verfahrensbestimmungen bei der Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen |  | 1952-03-14 | 1952-03-14 |
 | [486.21](486.21%20Vereinbarung%20betreffend%20Zusammenarbeit%20bei%20der%20Wahrung%E2%80%A6%20%28Zusammenarbeits-Vereinbarung%29.md) | Vereinbarung betreffend Zusammenarbeit bei der Wahrung der schweizerischen Interessen auf dem binationalen Flughafen Basel-Mülhausen | Zusammenarbeits-Vereinbarung | 1998-06-11 | 1998-06-11 |
 | [486.31](486.31%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Flugl%C3%A4rmkommission%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Fluglärmkommission und die Ombudsstelle für Fluglärmklagen |  | 2001-07-01 | 2001-07-01 |
 | [487](487%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%2C%20Basel-Landschaft%20und%20Aargau%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau in Rheinschiffahrts- und Hafenangelegenheiten |  | 1997-01-01 | 1997-01-01 |

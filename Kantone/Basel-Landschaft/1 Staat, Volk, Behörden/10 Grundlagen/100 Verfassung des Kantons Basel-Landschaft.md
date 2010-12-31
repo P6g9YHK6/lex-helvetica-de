@@ -3,55 +3,20 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2007-06-01"
+version_date: "2011-01-01"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-# Erlasstitel Verfassung des Kantons Basel-Landschaft
-
-SGS-Nr. 100
-
-GS-Nr. 29.276
-
-Erlassdatum 17. Mai 1984
-
-In Kraft seit 1. Januar 1987
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 02.11.2006 | 36.107 | 01.06.2007 |
-| 05.06.2005 | 35.892 | 06.06.2005 | LRV 2004-178 (Verfassungsinitiative) |
-| 22.05.2003 | 34.1237 | 01.11.2003 | LRV 2003-075 |
-| 21.06.2001 | 34.404 | 01.01.2002 | LRV 2000-194 |
-| 22.02.2001 | 34.158 | 01.04.2002 | LRV 2000-090 |
-| 18.05.2000 | 33.1371 | 01.01.2001 | LRV 2000-017 |
-| 03.06.1999 | 33.898 | 01.01.2000 | LRV 1998-143 |
-| 12.11.1998 | 33.1308 | 01.09.2000 | LRV 1998-103 |
-| 05.12.1988 | 30.102 | 01.07.1989 | LRV 1988-156 |
-| 11.06.1998 | 33.498 | 01.01.1999 | LRV 1997-045 |
-| 02.04.1998 | 33.681 | 15.06.1999 | LRV 1997-223 |
-| 21.03.1988 | 30.92 | 01.11.1989 |
-| 12.03.1998 | 33.749 | 01.01.2000 | LRV 1997-088 |
-| 25.09.1997 | 32.1032 | 01.04.1998 | LRV 1997-078 |
-| 30.03.1992 | 31.322 | 06.12.1992 | Landratsprotokoll nicht elektronisch |
-| 19.10.1989 | 31.488 | 01.01.1994 | LRV 1989-039 |
-
 1
 
-## Verfassung des Kantons Basel-Landschaft
+# Verfassung des Kantons Basel-Landschaft
 
-Vom 17. Mai 1984[^verfassung-1]
+Vom 17. Mai 1984[^preamble-1]
 
-GS 29.276
+GS 29.276 – Vademekum dieses Erlasses
 
 Das Baselbieter Volk,
 
@@ -63,7 +28,7 @@ gewiss, dass die Stärke des Volkes sich misst am Wohle der Schwachen, in der Ab
 
 entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festigen und ihn in seiner Vielfalt zu erhalten, gibt sich folgende Verfassung:
 
-[^verfassung-1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24 der Bundesverfassung und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
+[^preamble-1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24 der Bundesverfassung und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 
 ## Erster Abschnitt: Allgemeine Bestimmungen
 
@@ -85,7 +50,9 @@ entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festi
 
 ### § 3 Interkantonale und regionale Zusammenarbeit <a id="art-3"></a>
 
-<sup>1</sup> Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Inter-esse liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
+<sup>1</sup> Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Inter- 2
+
+esse liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
 
 <sup>2</sup> Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
 
@@ -161,15 +128,17 @@ i. die Niederlassungsfreiheit, k. das Recht auf freie Wahl und Ausübung eines B
 
 a. auf unverzügliche und verständliche Unterrichtung über die Gründe dieser Massnahme und über seine Rechte,
 
-b. auf rechtliches Gehör vor einer gesetzlich bestimmten, unabhängigen Instanz innert 24 Stunden seit der Festnahme,
+b.[^art_9-1] auf rechtliches Gehör vor einer gesetzlich bestimmten Instanz innert der vom Gesetz bezeichneten Frist seit der Festnahme,
 
 c. auf Überprüfung des Freiheitsentzuges durch ein Gericht.
+
+[^art_9-1]: Fassung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
 
 #### § 10 Eingaben an Behörden <a id="art-10"></a>
 
 <sup>1</sup> Jeder kann ohne Nachteil Petitionen und andere Eingaben an die Behörden richten. Diese antworten innert angemessener Frist.
 
-<sup>2</sup> Jeder kann an den Ombudsman gelangen.
+<sup>2</sup> Jeder kann an den Ombudsman gelangen. 4
 
 #### § 11 Rückwirkungsverbot <a id="art-11"></a>
 
@@ -337,9 +306,11 @@ c. den Gemeindepräsidenten.
 
 <sup>3</sup> Mit dem nichtformulierten Begehren wird dem Landrat beantragt, eine Vorlage im Sinne des Begehrens auszuarbeiten.
 
-<sup>4</sup> Das Begehren auf Totalrevision der Verfassung darf weder Richtlinien noch einen Entwurf enthalten. 8
+<sup>4</sup> Das Begehren auf Totalrevision der Verfassung darf weder Richtlinien noch einen Entwurf enthalten.
 
-Das Recht der Stimmberechtigten, Initiativbegehren in den Gemeinden einzureichen, richtet sich nach den Bestimmungen des Gesetzes und der Gemeindeordnung.
+<sup>5</sup> Das Recht der Stimmberechtigten, Initiativbegehren in den Gemeinden einzu- 8
+
+reichen, richtet sich nach den Bestimmungen des Gesetzes und der Gemeindeordnung.
 
 #### § 29 Verfahren <a id="art-29"></a>
 
@@ -373,9 +344,9 @@ e. Beschlüsse der Gemeindeversammlung und des Einwohnerrates nach den Bestimmun
 
 #### § 31 Fakultative Abstimmungen <a id="art-31"></a>
 
-<sup>1</sup> Auf Begehren von 1500 Stimmberechtigten werden der Volksabstimmung unterbreitet: 9
+<sup>1</sup> Auf Begehren von 1500 Stimmberechtigten werden der Volksabstimmung unterbreitet:
 
-a. durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte verbindliche Planungsbeschlüsse des Landrates von grundsätzlicher Bedeutung,
+a. durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte verbindliche Planungsbeschlüsse des Landrates von grundsätzlicher Bedeutung, 9
 
 b. Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als 500'000 Franken oder über neue jährlich wiederkehrende Ausgaben von mehr als 50'000 Franken.
 
@@ -411,13 +382,11 @@ b. Mit der Stimmabgabe soll der Stimmberechtigte zum Ausdruck bringen können, w
 
 #### § 34 Anhörung <a id="art-34"></a>
 
-<sup>1</sup> Bei der Vorbereitung von Erlassen und Beschlüssen des Landrates wird die Öffentlichkeit rechtzeitig informiert. Die Betroffenen sind in geeigneter Form an- 10
+<sup>1</sup> Bei der Vorbereitung von Erlassen und Beschlüssen des Landrates wird die Öffentlichkeit rechtzeitig informiert. Die Betroffenen sind in geeigneter Form anzuhören. Jeder kann Vorschläge unterbreiten.
 
-zuhören. Jeder kann Vorschläge unterbreiten.
+<sup>2</sup> Bei Vorlagen, die der Volksabstimmung offenstehen, werden die politischen Parteien und interessierte Organisationen zur Vernehmlassung eingeladen. 10
 
-<sup>2</sup> Bei Vorlagen, die der Volksabstimmung offenstehen, werden die politischen Parteien und interessierte Organisationen zur Vernehmlassung eingeladen.
-
-<sup>3</sup> Der Regierungsrat stellt die ausgewogene Information der Stimmberechtigten sicher.
+Der Regierungsrat stellt die ausgewogene Information der Stimmberechtigten sicher.
 
 #### § 35 Politische Parteien und Organisationen <a id="art-35"></a>
 
@@ -709,11 +678,11 @@ Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und Gese
 
 a. Staatsverträge, die der Volksabstimmung unterliegen,
 
-b. alle übrigen Staatsverträge, soweit nicht der Regierungsrat durch Gesetz zum endgültigen Abschluss ermächtigt ist. 17
+b. alle übrigen Staatsverträge, soweit nicht der Regierungsrat durch Gesetz zum endgültigen Abschluss ermächtigt ist.
 
-Erfordern Staatsverträge Verfassungs- oder Gesetzesänderungen, so nimmt der Landrat diese gleichzeitig mit der Genehmigung vor.
+<sup>2</sup> Erfordern Staatsverträge Verfassungs- oder Gesetzesänderungen, so nimmt der Landrat diese gleichzeitig mit der Genehmigung vor. 17
 
-<sup>3</sup> Er kann bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmigung unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den Vertragsverhandlungen begleitend beraten.
+Er kann bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmigung unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den Vertragsverhandlungen begleitend beraten.
 
 #### § 65 Planung <a id="art-65"></a>
 
@@ -751,11 +720,11 @@ f. verleiht das Kantonsbürgerrecht an Ausländer,
 
 g. übt das Recht der Begnadigung und der Amnestieerteilung aus.
 
-<sup>2</sup> Weitere Zuständigkeiten können dem Landrat durch Gesetz eingeräumt werden. 18
+<sup>2</sup> Weitere Zuständigkeiten können dem Landrat durch Gesetz eingeräumt werden.
 
 #### § 68 Konstituierung <a id="art-68"></a>
 
-Der Landrat wählt aus seiner Mitte den Präsidenten und den Vizepräsidenten für ein Jahr.
+Der Landrat wählt aus seiner Mitte den Präsidenten und den Vizepräsidenten für ein Jahr. 18
 
 #### § 69 Kommissionen und Fraktionen <a id="art-69"></a>
 
@@ -791,9 +760,9 @@ Der Landrat wählt aus seiner Mitte den Präsidenten und den Vizepräsidenten f�
 
 <sup>2</sup> Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und einen Finanzplan und berichtet am Ende der Amtsperiode über die Ausführung.
 
-<sup>3</sup> Er hält die jährlichen Ziele und Hauptaufgaben von Regierungsrat und Verwaltung im Jahresprogramm fest und legt es dem Landrat gleichzeitig mit dem Voranschlag zur Kenntnisnahme vor. 19
+<sup>3</sup> Er hält die jährlichen Ziele und Hauptaufgaben von Regierungsrat und Verwaltung im Jahresprogramm fest und legt es dem Landrat gleichzeitig mit dem Voranschlag zur Kenntnisnahme vor.
 
-Vorbehalten bleiben die Befugnisse der Stimmberechtigten und des Landrates.
+<sup>4</sup> Vorbehalten bleiben die Befugnisse der Stimmberechtigten und des Landrates. 19
 
 #### § 74 Rechtsetzung <a id="art-74"></a>
 
@@ -835,9 +804,9 @@ d. schliesst im Rahmen seiner Zuständigkeit endgültig Staatsverträge sowie Ve
 
 e. nimmt Wahlen vor, soweit diese nicht anderen Organen übertragen sind,
 
-f. verleiht das Kantonsbürgerrecht an Schweizer. 20
+f. verleiht das Kantonsbürgerrecht an Schweizer.
 
-Weitere Zuständigkeiten können dem Regierungsrat durch Gesetz eingeräumt werden.
+<sup>2</sup> Weitere Zuständigkeiten können dem Regierungsrat durch Gesetz eingeräumt werden. 20
 
 #### § 78 Kollegialbehörde <a id="art-78"></a>
 
@@ -849,13 +818,15 @@ Weitere Zuständigkeiten können dem Regierungsrat durch Gesetz eingeräumt werd
 
 #### § 79 Kantonale Verwaltung <a id="art-79"></a>
 
-<sup>1</sup> Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei. Bezirksorgane sind die Bezirksstatthalterämter und die Bezirksschreibereien.
+<sup>1</sup> Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei. Bezirksorgane sind die Bezirksschreibereien.[^art_79-1]
 
 <sup>2</sup> Jedes Mitglied des Regierungsrates steht einer Direktion vor.
 
 <sup>3</sup> Die Landeskanzlei steht dem Landrat und dem Regierungsrat als allgemeine Stabsstelle zur Verfügung. Sie wird vom Landschreiber geleitet.
 
 <sup>4</sup> Das Gesetz bezeichnet diejenigen Verwaltungsorgane, in welche alle Stimmberechtigten im Nebenamt wählbar sind.
+
+[^art_79-1]: Fassung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
 
 #### § 80 Andere Träger öffentlicher Aufgaben <a id="art-80"></a>
 
@@ -911,48 +882,46 @@ c.[^art_83-1] das Kantonsgericht.
 
 [^art_83-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 
-#### § 84 Strafrechtspflege <a id="art-84"></a>
+#### § 84[^art_84-1] Strafrechtspflege <a id="art-84"></a>
 
-<sup>1</sup> Die Strafgerichtsbarkeit wird insbesondere ausgeübt durch:
+<sup>1</sup> Die Strafgerichtsbarkeit wird ausgeübt durch:
 
-a.[^art_84-1] die Bezirksstatthalterämter und das Besondere Untersuchungsrichteramt,
+a. das Strafgericht,
 
-b.[^art_84-2] das Verfahrensgericht in Strafsachen,
+b. das Jugendgericht,
 
-c. das Strafgericht,
+c. das Zwangsmassnahmengericht,
 
-d.[^art_84-3] das Kantonsgericht.
+d. das Kantonsgericht.
 
-<sup>2</sup> Strafverfolgungsbehörden sind die Staatsanwaltschaft, die Bezirksstatthalterämter und das Besondere Untersuchungsrichteramt.[^art_84-4]
+<sup>2</sup> Strafverfolgungsbehörden sind die Polizei, die Staatsanwaltschaft und die Jugendanwaltschaft.
 
-<sup>3</sup> Das Gesetz regelt die richterlichen Funktionen der Strafverfolgungsbehörden sowie die Befugnis von Verwaltungsstellen und Gemeindebehörden, Bussen auszusprechen.
+<sup>3</sup> Das Gesetz regelt die Befugnis von Verwaltungsstellen und Gemeindebehörden, Bussen auszusprechen.
 
-<sup>4</sup> Die Jugendstrafrechtspflege wird durch ein besonderes Gesetz geregelt.
-
-[^art_84-1]: Fassung vom 3. Juni 1999 (GS 33.898), in Kraft seit 1. Januar 2000.
-[^art_84-2]: Fassung vom 3. Juni 1999 (GS 33.898), in Kraft seit 1. Januar 2000.
-[^art_84-3]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
-[^art_84-4]: Fassung vom 2. April 1998 (GS 33.681), in Kraft seit 15. Juni 1999.
+[^art_84-1]: Fassung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
 
 #### § 85 Verwaltungsgerichtsbarkeit <a id="art-85"></a>
 
-<sup>1</sup> Die Verwaltungsgerichtsbarkeit wird ausgeübt durch: 22
+<sup>1</sup> Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
 a.[^art_85-1] das Steuer- und Enteignungsgericht,
 
-...[^art_85-2] b.
+b. ...[^art_85-2] 22
 
-c. ...[^art_85-3]
+...[^art_85-3] c.
 
-d.[^art_85-4] das Kantonsgericht.
+d.[^art_85-4] das Kantonsgericht;
 
-<sup>2</sup> Über Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Kantonsgericht entscheidet das Kantonsgericht.[^art_85-5]
+e.[^art_85-5] das Zwangsmassnahmengericht.
+
+<sup>2</sup> Über Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Kantonsgericht entscheidet das Kantonsgericht.[^art_85-6]
 
 [^art_85-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 [^art_85-2]: Aufgehoben am 22. Februar 2001 (GS 34.158), mit Wirkung ab 1. April 2002.
-[^art_85-3]: Aufgehoben am 22. Februar 2001 (GS 34.158), mit Wirkung ab 1. April 2002.
+[^art_85-3]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 [^art_85-4]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
-[^art_85-5]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
+[^art_85-5]: Ergänzung vom 23. September 2010 (GS 37.278), in Kraft seit 1. Januar 2011.
+[^art_85-6]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 
 #### § 86 Verfassungsgerichtsbarkeit <a id="art-86"></a>
 
@@ -1307,11 +1276,11 @@ f. die Kreditbeschaffung und das Versicherungswesen.
 
 #### § 124[^art_124-1] Wald <a id="art-124"></a>
 
-<sup>1</sup> Der Kanton sorgt für die Erhaltung des Waldes in seiner Fläche und in seiner räumlichen Verteilung. Er stellt sicher, dass der Wald seine Funktionen dauerhaft erfüllen kann. 31
+<sup>1</sup> Der Kanton sorgt für die Erhaltung des Waldes in seiner Fläche und in seiner räumlichen Verteilung. Er stellt sicher, dass der Wald seine Funktionen dauerhaft erfüllen kann.
 
-Der Kanton unterstützt zusammen mit den Einwohnergemeinden die Waldwirtschaft. Sie sorgen dafür, dass die Waldbewirtschaftung das Gemeinwohl berücksichtigt.
+<sup>2</sup> Der Kanton unterstützt zusammen mit den Einwohnergemeinden die Waldwirtschaft. Sie sorgen dafür, dass die Waldbewirtschaftung das Gemeinwohl berücksichtigt. 31
 
-<sup>3</sup> Die Einwohnergemeinden üben die Aufsicht über den Wald im Rahmen ihrer Gebietshoheit aus.
+Die Einwohnergemeinden üben die Aufsicht über den Wald im Rahmen ihrer Gebietshoheit aus.
 
 [^art_124-1]: Fassung vom 11. Juni 1998 (GS 33.498), in Kraft seit 1. Januar 1999.
 
@@ -1347,11 +1316,11 @@ Der Kanton unterhält Rheinhäfen. Das Gesetz bestimmt das Hafengebiet und desse
 
 ### § 129 Finanzhaushalt und Finanzplanung <a id="art-129"></a>
 
-<sup>1</sup> Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen. Auf die Dauer soll er ausgeglichen sein. 32
+<sup>1</sup> Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen. Auf die Dauer soll er ausgeglichen sein.
 
-Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte Finanzplanung.
+<sup>2</sup> Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte Finanzplanung. 32
 
-<sup>3</sup> Alle Aufgaben und Ausgaben sind vor der entsprechenden Beschlussfassung und in der Folge periodisch auf ihre Notwendigkeit und Zweckmässigkeit sowie auf ihre finanziellen Auswirkungen und deren Tragbarkeit hin zu prüfen.
+Alle Aufgaben und Ausgaben sind vor der entsprechenden Beschlussfassung und in der Folge periodisch auf ihre Notwendigkeit und Zweckmässigkeit sowie auf ihre finanziellen Auswirkungen und deren Tragbarkeit hin zu prüfen.
 
 ### § 130 Einnahmen <a id="art-130"></a>
 
@@ -1401,9 +1370,9 @@ a. Einkommens- und Vermögenssteuern von den natürlichen Personen,
 
 b. Ertrags- und Kapitalsteuern von den juristischen Personen.
 
-<sup>2</sup> Sie erheben diese Steuern nach kantonalem Recht. Sie setzen den Steuerfuss innerhalb eines gesetzlich begrenzten Rahmens fest. 33
+<sup>2</sup> Sie erheben diese Steuern nach kantonalem Recht. Sie setzen den Steuerfuss innerhalb eines gesetzlich begrenzten Rahmens fest.
 
-Weitere Steuern der Gemeinden bedürfen einer Grundlage in der kantonalen Gesetzgebung.
+<sup>3</sup> Weitere Steuern der Gemeinden bedürfen einer Grundlage in der kantonalen Gesetzgebung. 33
 
 ### § 133 Grundsätze der Steuererhebung <a id="art-133"></a>
 
@@ -1485,11 +1454,9 @@ Das Gesetz regelt die Grundzüge des Finanzhaushaltes, der Abgabenerhebung und d
 
 <sup>1</sup> Die Landeskirchen richten eine Instanz zur Beurteilung streitiger Rechtsverhältnisse und Erlasse ein. Diese kann von Kirchengliedern und Kirchgemeinden angerufen werden.
 
-<sup>2</sup> Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz gestatten oder vorschreiben.
+Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz gestatten oder vorschreiben. 35
 
-<sup>3</sup> Erlasse und letztinstanzliche Entscheide der Landeskirchen können durch Kir- 35
-
-chenglieder und Kirchgemeinden beim Verwaltungsgericht angefochten werden.
+Erlasse und letztinstanzliche Entscheide der Landeskirchen können durch Kirchenglieder und Kirchgemeinden beim Verwaltungsgericht angefochten werden.
 
 <sup>4</sup> Das Verwaltungsgericht überprüft die Übereinstimmung des angefochtenen Akts mit Bundesrecht, kantonalem Recht und, sofern es die Kirchenverfassung vorsieht, mit dem landeskirchlichen Recht.
 
@@ -1527,9 +1494,10 @@ Die römisch-katholische Bevölkerung des Kantons gehört dem Bistum Basel an. D
 
 #### § 146 Inkrafttreten <a id="art-146"></a>
 
-<sup>1</sup> Diese Verfassung tritt nach der Annahme durch das Volk und der Gewährleistung durch die Bundesversammlung[^art_146-1] am darauffolgenden 1. Januar in Kraft .
+Diese Verfassung tritt nach der Annahme durch das Volk[^art_146-1] und der Gewährleistung durch die Bundesversammlung[^art_146-2] am darauffolgenden 1. Januar in Kraft .
 
-[^art_146-1]: Mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter dem Vorbehalt von Artikel
+[^art_146-1]: In der Volksabstimmung vom 4. November 1984 angenommen.
+[^art_146-2]: Mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter dem Vorbehalt von Artikel
 
 #### § 147 Aufhebung bisherigen Rechts <a id="art-147"></a>
 
@@ -1584,5 +1552,67 @@ Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsm
 Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit dem Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig bewilligt.
 
 [^art_155-1]: Ergänzung vom 19. Oktober 1989 (GS 31.488), in Kraft seit 1. Januar 1994.
+
+#### § 156[^art_156-1] Verkürzung der Amtsperiode infolge Umstellung auf das <a id="art-156"></a>
+
+[^art_156-1]: Ergänzung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
+
+### Staatsanwaltschaftsmodell
+
+Die Amtsperiode 2010-2014 folgender Behördenmitglieder endet am 31. Dezember 2010:
+
+a. Leiterinnen und Leiter der Statthalterämter;
+
+b. Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
+
+#### § 157[^art_157-1] Amtsperiode des Verfahrensgerichts in Strafsachen <a id="art-157"></a>
+
+Die Amtsperiode 2010-2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung[^art_157-2] abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
+
+[^art_157-1]: Ergänzung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
+[^art_157-2]: SR 312.0
+
+### Vademekum
+
+### Erlasstitel Verfassung des Kantons Basel-Landschaft
+
+SGS-Nr. 100
+
+GS-Nr. 29.276
+
+Erlassdatum 17. Mai 1984
+
+In Kraft seit 1. Januar 1987
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 23.09.2010 | 37.278 | 01.01.2011 | wg. G Polizei (Gewalt und Sport) |
+| 12.03.2009 | 37.112 | 01.01.2011 | wg. EG StPO |
+| 02.11.2006 | 36.107 | 01.06.2007 |
+| 05.06.2005 | 35.892 | 06.06.2005 | LRV 2004-178 (Verfassungsinitiative) |
+| 22.05.2003 | 34.1237 | 01.11.2003 | LRV 2003-075 |
+| 21.06.2001 | 34.404 | 01.01.2002 | LRV 2000-194 |
+| 22.02.2001 | 34.158 | 01.04.2002 | LRV 2000-090 |
+| 18.05.2000 | 33.1371 | 01.01.2001 | LRV 2000-017 |
+| 03.06.1999 | 33.898 | 01.01.2000 | LRV 1998-143 |
+| 12.11.1998 | 33.1308 | 01.09.2000 | LRV 1998-103 |
+| 11.06.1998 | 33.498 | 01.01.1999 | LRV 1997-045 |
+| 02.04.1998 | 33.681 | 15.06.1999 | LRV 1997-223 |
+| 12.03.1998 | 33.749 | 01.01.2000 | LRV 1997-088 |
+| 25.09.1997 | 32.1032 | 01.04.1998 | LRV 1997-078 |
+| 30.03.1992 | 31.322 | 06.12.1992 | Landratsprotokoll nicht elektronisch |
+| 19.10.1989 | 31.488 | 01.01.1994 | LRV 1989-039 |
+
+39
+
+| 05.12.1988 | 30.102 | 01.07.1989 | LRV 1988-156 |
+|---|---|---|---|
+| 21.03.1988 | 30.92 | 01.11.1989 |
 
 <sup>1</sup> GS 21.470, SGS 271

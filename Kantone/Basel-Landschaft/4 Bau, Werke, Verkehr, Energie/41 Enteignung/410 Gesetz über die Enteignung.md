@@ -3,44 +3,20 @@ canton: "BL"
 nr: "410"
 title: "Gesetz über die Enteignung"
 link: "https://bl.clex.ch/app/de/texts_of_law/410"
-version_date: "2008-05-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1950-06-19"
 in_force_since: "2002-04-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-# Erlasstitel Gesetz über die Enteignung
-
-SGS-Nr. 410
-
-GS-Nr. 20.169
-
-Erlassdatum 19. Juni 1950
-
-In Kraft seit 1. Januar 1951
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 24.01.2008 | 36.579 | 01.05.2008 |
-| 22.03.2007 | 36.131 | 01.07.2007 |
-| 22.01.2001 | 34.208 | 01.04.2002 | LRV 2000-090 |
-| 08.01.1998 | 33.333 | 01.01.1999 | LRV 1993-308 |
-| 08.05.1967 | 23.505 | 01.01.1968 |
-
 1
 
-## Gesetz über die Enteignung
+# Gesetz über die Enteignung
 
 Vom 19. Juni 1950
 
-GS 20.169
+GS 20.169 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, in Ausführung von § 9 der Staatsverfassung, in Erwägung,
 
@@ -104,7 +80,9 @@ auf Verlangen des Enteigneten, wenn sie für das Unternehmen des Enteigners nich
 
 auf Verlangen des Enteigners, wenn sie vom Enteigneten auch ohne die Hauptsache nutzbringend verwendet werden können.
 
-Den Pfandgläubigern, deren Rechte durch die Trennung gefährdet werden, stehen die Sicherungsbefugnisse der Art. 808 und 809 des Zivilgesetzbuches zu, auch wenn keine verschuldete Wertverminderung vorliegt.
+Den Pfandgläubigern, deren Rechte durch die Trennung gefährdet werden, 3
+
+stehen die Sicherungsbefugnisse der Art. 808 und 809 des Zivilgesetzbuches zu, auch wenn keine verschuldete Wertverminderung vorliegt.
 
 ### § 8 d. Zeitliche Beschränkungen <a id="art-8d"></a>
 
@@ -427,9 +405,9 @@ Streitigkeiten über das Rückforderungsrecht oder über die Höhe der vom Entei
 
 ### § 41 c. Abgekürztes Verfahren <a id="art-41c"></a>
 
-<sup>1</sup> Die Baudirektion kann, sofern die von der Enteignung Betroffenen genau bestimmt werden können, und wenn es ihr tunlich erscheint, vor allem bei verhältnismässig kleiner Zahl der Enteigneten, bei nachträglichen Planänderungen und 13
+<sup>1</sup> Die Baudirektion kann, sofern die von der Enteignung Betroffenen genau bestimmt werden können, und wenn es ihr tunlich erscheint, vor allem bei verhält- 13
 
-bei der Erneuerung befristeter Rechte, an Stelle der Planauflage das abgekürzte Plangenehmigungsverfahren anordnen.
+nismässig kleiner Zahl der Enteigneten, bei nachträglichen Planänderungen und bei der Erneuerung befristeter Rechte, an Stelle der Planauflage das abgekürzte Plangenehmigungsverfahren anordnen.
 
 <sup>2</sup> Bei diesem Verfahren wird die persönliche Anzeige an den Enteigneten ergänzt durch eine Kopie des ihn betreffenden Ausschnittes des Werkplanes. Sie wird durch die kantonale Baudirektion direkt zugestellt. Die zehntägige Frist für die Einreichung von Einsprachen und für die Anmeldung der Entschädigungsforderungen und Angebote beginnt mit dem Erhalt der Anzeige. Diese Erklärungen sind bei der Baudirektion einzureichen.
 
@@ -461,9 +439,11 @@ bei der Erneuerung befristeter Rechte, an Stelle der Planauflage das abgekürzte
 
 #### § 44 3. Verträge <a id="art-44"></a>
 
-<sup>1</sup> Erklärungen, in welchen die Pflicht zur Duldung der Enteignung freiwillig und vorbehaltlos anerkannt wird, bedürfen zu ihrer Gültigkeit der schriftlichen Form. 14
+<sup>1</sup> Erklärungen, in welchen die Pflicht zur Duldung der Enteignung freiwillig und 14
 
-Streitigkeiten, welche aus solchen Erklärungen entstehen, entscheidet das Enteignungsgericht[^art_44-1] endgültig.
+vorbehaltlos anerkannt wird, bedürfen zu ihrer Gültigkeit der schriftlichen Form.
+
+<sup>2</sup> Streitigkeiten, welche aus solchen Erklärungen entstehen, entscheidet das Enteignungsgericht[^art_44-1] endgültig.
 
 [^art_44-1]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
 
@@ -564,9 +544,11 @@ a. wenn ein Berechtigter den Nachweis leistet, dass ihm oder seinem Vertreter di
 
 b. wenn der Bestand eines Rechtes dem Berechtigten nachweislich erst später zur Kenntnis gelangt oder wenn vom Enteigner entgegen dem aufgelegten Plan und Verzeichnis ein Recht in Anspruch genommen oder geschmälert wird;
 
-c. wenn eine vorher nicht oder nicht nach ihrem Umfang vorherzusehende Schädigung des Enteigneten sich erst beim Bau oder nach Erstellung des Werkes oder als Folge seines Gebrauches einstellt. 17
+c. wenn eine vorher nicht oder nicht nach ihrem Umfang vorherzusehende Schädigung des Enteigneten sich erst beim Bau oder nach Erstellung des Werkes oder als Folge seines Gebrauches einstellt.
 
-Die Entschädigungsforderungen gemäss Absatz 2 sind jedoch, bei Folge der Verwirkung, innert dreissig Tagen, nachdem der Forderungsberechtigte vom Bestande oder von der Inanspruchnahme des Rechtes oder von der Schädigung Kenntnis erhalten hat, beim Präsidenten des Enteignungsgerichts[^art_54-1] geltend zu machen. Im Falle der lit. a. beginnt die Frist mit dem Wegfall des Hindernisses zu laufen (Art. 41 Bundesgesetz).
+<sup>3</sup> Die Entschädigungsforderungen gemäss Absatz 2 sind jedoch, bei Folge der Verwirkung, innert dreissig Tagen, nachdem der Forderungsberechtigte vom Be- 17
+
+stande oder von der Inanspruchnahme des Rechtes oder von der Schädigung Kenntnis erhalten hat, beim Präsidenten des Enteignungsgerichts[^art_54-1] geltend zu machen. Im Falle der lit. a. beginnt die Frist mit dem Wegfall des Hindernisses zu laufen (Art. 41 Bundesgesetz).
 
 [^art_54-1]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
 
@@ -596,13 +578,13 @@ c. wenn ihm die Gefahr zu bestehen scheint, dass ein Enteigneter aus Unerfahrenh
 
 <sup>1</sup> Dem Enteigner oder dem Enteigneten, der zur Vorverhandlung nicht erscheint, kann durch den Präsidenten ein Teil der Kosten dieses Verfahrens auferlegt werden.
 
-<sup>2</sup> Erscheinen von mehreren Enteigneten nicht alle zur Verhandlung, so kann diese unter den Anwesenden trotzdem durchgeführt werden. 18
+<sup>2</sup> Erscheinen von mehreren Enteigneten nicht alle zur Verhandlung, so kann diese unter den Anwesenden trotzdem durchgeführt werden.
 
 ### § 58 cc. Verhandlungsprotokoll <a id="art-58"></a>
 
-<sup>1</sup> Der Vorverhandlung des Präsidenten wohnt der Gerichtsschreiber[^art_58-1] des Enteignungsgerichtes[^art_58-2] bei.
+<sup>1</sup> Der Vorverhandlung des Präsidenten wohnt der Gerichtsschreiber[^art_58-1] des Enteignungsgerichtes[^art_58-2] bei. 18
 
-<sup>2</sup> Dieser führt über die Verhandlung ein Protokoll, das enthalten muss:
+Dieser führt über die Verhandlung ein Protokoll, das enthalten muss:
 
 a. die Namen der erschienenen Beteiligten;
 
@@ -612,7 +594,7 @@ c. die Vereinbarungen und die Erklärungen der Parteien über Anerkennungen, Ver
 
 d. die Unterschriften des Präsidenten und des Gerichtsschreibers[^art_58-3] des Enteig-
 
-<sup>4</sup> nungsgerichts .
+<sup>2</sup> nungsgerichts .
 
 <sup>3</sup> Die Vorverhandlung soll, sofern es als zweckmässig erscheint, auf dem zu enteignenden Grundstücke oder in dessen Nähe stattfinden.
 
@@ -636,9 +618,9 @@ Soweit das Verfahren zu einer Einigung der Parteien über die Entschädigungsans
 
 <sup>1</sup> Bleiben gehörig geladene Grundpfand-, Grundlast- und Nutzniessungsberechtigte an der Verhandlung aus, so ist der Eigentümer berechtigt, über die Entschädigung eine auch für sie verbindliche Vereinbarung abzuschliessen. Das Protokoll hat darüber Aufschluss zu geben, wenn ein Grundpfand-, Grundlastoder Nutzniessungsberechtigter zur Vorverhandlung geladen worden, jedoch nicht erschienen ist.
 
-<sup>2</sup> Eine im schriftlichen Verfahren vom Eigentümer abgeschlossene Vereinbarung, die zu einem Verluste eines der genannten Nebenberechtigten führt, ist fürdiesen nur verbindlich, wenn er sie durch schriftliche Erklärung anerkannt oder nicht innert zehn Tagen, nachdem ihm die Vereinbarung durch den Präsidenten des Enteignungsgerichts[^art_61-1] bekanntgegeben worden ist, die Durchführung des Schätzungsverfahrens verlangt hat. 19
+<sup>2</sup> Eine im schriftlichen Verfahren vom Eigentümer abgeschlossene Vereinbarung, die zu einem Verluste eines der genannten Nebenberechtigten führt, ist fürdiesen nur verbindlich, wenn er sie durch schriftliche Erklärung anerkannt oder nicht innert zehn Tagen, nachdem ihm die Vereinbarung durch den Präsidenten des Enteignungsgerichts[^art_61-1] bekanntgegeben worden ist, die Durchführung des Schätzungsverfahrens verlangt hat.
 
-Für die ausserhalb des Verfahrens, aber nach Einleitung des Enteignungsverfahrens zustandegekommenen Verständigungen gilt § 79.
+<sup>3</sup> Für die ausserhalb des Verfahrens, aber nach Einleitung des Enteignungsverfahrens zustandegekommenen Verständigungen gilt § 79. 19
 
 [^art_61-1]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
 
@@ -658,23 +640,24 @@ Die Grundpfand-, Grundlast- und Nutzniessungsberechtigten werden nur dann vorgel
 
 <sup>1</sup> Das Gericht[^art_64-1] lässt sich von den Parteien die nötigen Aufschlüsse über den Wert der abzutretenden Rechte geben.
 
-<sup>2</sup> Es[^art_64-2] hat sich darüber auch selbst durch Auszüge aus den öffentlichen Büchern oder durch Einsichtnahme in dieselben, durch Augenschein und durch andere geeignete Nachforschungen Gewissheit zu verschaffen. Es[^art_64-3] kann Sachverständige und Zeugen einvernehmen; es gelten dafür sinngemäss die einschlägigen
+<sup>2</sup> Es hat sich darüber durch Auszüge aus den öffentlichen Büchern oder durch Einsichtnahme in dieselben, durch Augenschein und durch andere geeignete Nachforschungen auch selbst Gewissheit zu verschaffen. Es kann Sachverständige und Zeugen einvernehmen; es gelten dafür sinngemäss die Bestimmun-
 
-<sup>5</sup> Bestimmungen der Zivilprozessordnung .
+<sup>3</sup> [^art_64-2] gen der Schweizerischen Zivilprozessordnung .
 
 [^art_64-1]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
-[^art_64-2]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
-[^art_64-3]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
+[^art_64-2]: Fassung vom 23. September 2010 (GS 37.264), in Kraft seit 1. Januar 2011.
 
-### 2
+### 1
 
 #### § 65 d. Zuständigkeit für Vorfragen <a id="art-65d"></a>
 
 Art. 69 Bundesgesetz
 
-<sup>1</sup> Wird der Bestand des Rechtes, für das eine Entschädigung verlangt wird, bestritten, so wird das Verfahren ausgesetzt und dem Enteigner eine Frist zur Klageerhebung beim örtlich zuständigen Bezirksgericht, unter Umgehung des Friedensrichters, angesetzt, mit der Androhung, dass bei Nichtbeachtung der Frist das Recht als bestehend betrachtet wird. Der Richter hat in diesem Falle im beschleunigten Verfahren zu entscheiden. Auf Begehren einer Partei kann eine vorsorgliche Schätzung stattfinden. 20
+<sup>1</sup> Wird der Bestand des Rechtes, für das eine Entschädigung verlangt wird, bestritten, so wird das Verfahren ausgesetzt und dem Enteigner eine Frist zur Klageerhebung beim örtlich zuständigen Bezirksgericht, unter Umgehung des Friedensrichters, angesetzt, mit der Androhung, dass bei Nichtbeachtung der Frist das Recht als bestehend betrachtet wird. Der Richter hat in diesem Falle im beschleunigten Verfahren zu entscheiden. Auf Begehren einer Partei kann eine vorsorgliche Schätzung stattfinden.
 
-Die Parteien können jedoch durch ausdrückliche Erklärung den Entscheid auch über den Bestand des Rechtes dem Enteignungsgericht[^art_65-1] anheimstellen. In diesem Falle untersteht der Entscheid auch in dieser Beziehung dem Weiterzug an das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) .
+<sup>2</sup> Die Parteien können jedoch durch ausdrückliche Erklärung den Entscheid auch über den Bestand des Rechtes dem Enteignungsgericht[^art_65-1] anheimstellen. In 20
+
+diesem Falle untersteht der Entscheid auch in dieser Beziehung dem Weiterzug an das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) .
 
 [^art_65-1]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
 
@@ -700,9 +683,9 @@ Absatz 1 = Art. 71 Bundesgesetz
 
 [^art_67-1]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
 
-## f. Entscheid des Enteigungsgerichts[^f_entscheid_des_enteigungsgerichts5-1]
+## f. Entscheid des Enteigungsgerichts[^f_entscheid_des_enteigungsgerichts4-1]
 
-[^f_entscheid_des_enteigungsgerichts5-1]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
+[^f_entscheid_des_enteigungsgerichts4-1]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
 
 ### § 68 aa. Verhandlungsgrundsatz <a id="art-68"></a>
 
@@ -849,9 +832,9 @@ Absätze 1 und 2 = Art. 88 Absätze 2 und 3 Bundesgesetz
 
 <sup>2</sup> Das Enteignungsgericht[^art_84-3] setzt im Streitfall die Vergütung fest für Arbeiten, die der Berechtigte selbst ausgeführt hat, und für den Schaden aus dem Verzug.
 
-<sup>3</sup> Streitigkeiten darüber, ob die angebotene Leistung dem Entscheid des Enteignungsgerichts oder des Kantonsgerichts entspricht, entscheidet endgültig das Enteignungsgericht, in denjenigen Fällen, in welchen das Kantonsgericht die 25
+<sup>3</sup> Streitigkeiten darüber, ob die angebotene Leistung dem Entscheid des Enteignungsgerichts oder des Kantonsgerichts entspricht, entscheidet endgültig das 25
 
-Entschädigungsfrage materiell behandelt hat, das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht).[^art_84-4]
+Enteignungsgericht, in denjenigen Fällen, in welchen das Kantonsgericht die Entschädigungsfrage materiell behandelt hat, das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht).[^art_84-4]
 
 [^art_84-1]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
 [^art_84-2]: Fassung vom 8. Mai 1967 (GS 23.505), in Kraft seit 1. Januar 1968.
@@ -1037,10 +1020,11 @@ bis [^art_98-4]
 
 ### § 99[^art_99-1] Berechnung der Fristen <a id="art-99"></a>
 
-Für die Berechnung der Fristen dieses Gesetzes gilt das Gesetz vom 22. Februar 2001[^art_99-2] über die Organisation der Gerichte und der Strafverfolgungsbehörden.
+Für die Berechnung der Fristen dieses Gesetzes gilt das Gerichtsorganisations-
 
-[^art_99-1]: Fassung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
-[^art_99-2]: SGS 170
+<sup>8</sup> gesetz (GOG) .
+
+[^art_99-1]: Fassung vom 12. März 2009 (GS 37.107), in Kraft seit 1. Januar 2011.
 
 ### § 100 Zeitliche Geltung <a id="art-100"></a>
 
@@ -1068,16 +1052,48 @@ Dieses Gesetz unterliegt der Volksabstimmung. Im Falle seiner Annahme durch das 
 
 [^art_103-1]: In Kraft seit 1. Januar 1951.
 
+## Vademekum
+
+## Erlasstitel Gesetz über die Enteignung
+
+SGS-Nr. 410
+
+GS-Nr. 20.169
+
+Erlassdatum 19. Juni 1950
+
+In Kraft seit 1. Januar 1951
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 23.09.2010 | 37.256 | 01.01.2011 | mit EG ZPO |
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
+| 24.01.2008 | 36.579 | 01.05.2008 |
+| 22.03.2007 | 36.131 | 01.07.2007 |
+| 22.01.2001 | 34.208 | 01.04.2002 | LRV 2000-090 |
+| 08.01.1998 | 33.333 | 01.01.1999 | LRV 1993-308 |
+| 08.05.1967 | 23.505 | 01.01.1968 |
+
 <sup>2</sup> Bei Bestimmungen, die Endgültigkeit von Entscheidungen des Regierungsrates vorsehen, namentlich wenn sie älter sind als das Gesetz über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen vom 22. Juni 1959 /25. September 1972, befindet das Verwaltungsgericht in Würdigung aller Umstände, ob sie durch die Generalklausel des genannten Gesetzes überholt sind.
 
 <sup>3</sup> Bei Bestimmungen, die Endgültigkeit von Entscheidungen des Regierungsrates vorsehen, namentlich wenn sie älter sind als das Gesetz über die Rechtspfiege in Verwaltungs- und Sozialversicherungssachen vom 22. Juni 1959/25. September 1972, befindet das Verwaltungsgericht in Würdigung aller Umstände, ob sie durch die Generalklausel des genannten Gesetzes überholt sind.
 
 <sup>5</sup> GS 31.847, SGS 271
 
+<sup>3</sup> SR 272
+
 <sup>4</sup> GS 31.847, SGS 271
 
 <sup>2</sup> GS 31.847, SGS 271
 
 <sup>5</sup> GS 31.847, SGS 271
+
+<sup>8</sup> GS 34.161, SGS 170
 
 <sup>1</sup> GS 18.515, aufgehoben. Heute Baugesetz vom 15. Juni 1967 (SGS 400).

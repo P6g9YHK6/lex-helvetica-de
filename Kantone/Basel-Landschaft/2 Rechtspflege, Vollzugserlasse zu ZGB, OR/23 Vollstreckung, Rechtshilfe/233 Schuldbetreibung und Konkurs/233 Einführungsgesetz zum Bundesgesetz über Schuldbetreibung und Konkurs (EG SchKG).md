@@ -4,47 +4,23 @@ nr: "233"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EG SchKG"
 link: "https://bl.clex.ch/app/de/texts_of_law/233"
-version_date: "2007-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1996-09-19"
 in_force_since: "2005-08-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+# Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)[^preamble-1]
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+Vom 19. September 1996[^preamble-2]
 
-# Erlasstitel Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)
-
-SGS-Nr. 233
-
-GS-Nr. 32.753
-
-Erlassdatum 19. September 1996 (LRV 1996-092)
-
-In Kraft seit 1. Februar 1997
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 16.11.2006 | 36.213 | 01.08.2007 | LRV 2005-052 |
-| 11.11.2004 | 35.614 | 01.08.2005 | LRV 2004-126 |
-| 22.02.2001 | 34.193 | 01.04.2002 | LRV 2000-090 |
-
-1
-
-## Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)[^einführungsgesetz-1]
-
-Vom 19. September 1996[^einführungsgesetz-2]
-
-GS 32.753
+GS 32.753 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:
 
-[^einführungsgesetz-1]: Fassung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-[^einführungsgesetz-2]: In der Volksabstimmung vom 1. Dezember 1996 angenommen.
+[^preamble-1]: Fassung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
+[^preamble-2]: In der Volksabstimmung vom 1. Dezember 1996 angenommen.
 
 ## A. Organisatorische Bestimmungen
 
@@ -72,7 +48,7 @@ f. Waldenburg
 
 <sup>2</sup> Der Regierungsrat kann innerhalb des Bezirksschreiberei-Bezirkes das Betreibungs- und das Konkursamt zusammenlegen.
 
-<sup>3</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Verwahrung, Versteigerung und Verwertung von Fahrnisgegenständen aus Pfändungs- und Konkursmassen, soweit diese nicht durch die Betreibungs- und Konkursämter durchgeführt werden. Das Nähere regelt der Regierungsrat.[^art_2-1] 2
+<sup>3</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Verwahrung, Versteigerung und Verwertung von Fahrnisgegenständen aus Pfändungs- und Konkursmassen, soweit diese nicht durch die Betreibungs- und Konkursämter durchgeführt werden. Das Nähere regelt der Regierungsrat.[^art_2-1]
 
 [^art_2-1]: Ergänzung vom 16. November 2006 (GS 36.213), in Kraft seit 1. August 2007.
 
@@ -116,11 +92,11 @@ Die administrative Aufsichtsbehörde kann auf Gesuch des örtlich zuständigen A
 
 ### § 6 Aufsichtsbehörde <a id="art-6"></a>
 
-<sup>1</sup> Die Aufsicht über die Betreibungs- und Konkursämter nach Artikel 13 SchKG üben aus:
+<sup>1</sup> Die Aufsicht über die Betreibungs- und Konkursämter nach Artikel 13 SchKG[^art_6-1] üben aus:
 
 a. der Regierungsrat als administrative Aufsichtsbehörde;
 
-b. die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts als Rechtsmittelbehörde.[^art_6-1]
+b.[^art_6-2] die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts als Rechtsmittelbehörde.
 
 <sup>2</sup> Der Regierungsrat ist als administrative Aufsichtsbehörde zuständig für:
 
@@ -134,18 +110,19 @@ d. Erlass von Weisungen;
 
 e. Durchführung von Inspektionen.
 
-<sup>3</sup> Die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts ist als Rechtsmittelbehörde zuständig für:[^art_6-2]
+<sup>3</sup> Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts ist als Rechtsmittelbehörde zuständig für:[^art_6-3]
 
 a. Beurteilung von Beschwerden nach Artikel 17 SchKG;
 
-b.[^art_6-3] Beurteilung von Beschwerden gegen Entscheide des Regierungsrates als administrative Aufsichtsbehörde gemäss § 6 Absatz 2 Buchstaben a und b dieses Gesetzes sowie gegen solche gemäss § 6 Buchstabe c dieses Gesetzes, die eine Disziplinarmassnahme aussprechen. Gegen die übrigen Entscheide des Regierungsrates gemäss § 6 Absatz 2 Buchstabe c ist die Beschwerde an das Kantonsgericht, Abteilung Zivil- und Strafrecht, nicht zulässig.
+b.[^art_6-4] Beurteilung von Beschwerden gegen Entscheide des Regierungsrates als administrative Aufsichtsbehörde gemäss § 6 Absatz 2 Buchstaben a und b dieses Gesetzes sowie gegen solche gemäss § 6 Buchstabe c dieses Gesetzes, die eine Disziplinarmassnahme aussprechen. Gegen die übrigen Entscheide des Regierungsrates gemäss § 6 Absatz 2 Buchstabe c ist die Beschwerde an das Kantonsgericht, Abteilung Zivilrecht, nicht zulässig.
 
-<sup>4</sup> Kantonsgericht und Regierungsrat übermitteln einander ihre Entscheide.[^art_6-4]
+<sup>4</sup> Kantonsgericht und Regierungsrat übermitteln einander ihre Entscheide.[^art_6-5]
 
-[^art_6-1]: Fassung vom 22. Februar 2001 (GS 34.193), in Kraft seit 1. April 2002.
-[^art_6-2]: Fassung vom 22. Februar 2001 (GS 34.193), in Kraft seit 1. April 2002.
-[^art_6-3]: Fassung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-[^art_6-4]: Ergänzung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
+[^art_6-1]: SR 281.1
+[^art_6-2]: Fassung vom 12. März 2009 (GS 37.104), in Kraft seit 1. Januar 2011.
+[^art_6-3]: Fassung vom 12. März 2009 (GS 37.104), in Kraft seit 1. Januar 2011.
+[^art_6-4]: Fassung vom 12. März 2009 (GS 37.104), in Kraft seit 1. Januar 2011.
+[^art_6-5]: Ergänzung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
 
 ### § 7[^art_7-1] Depositenanstalten <a id="art-7"></a>
 
@@ -195,9 +172,10 @@ Das Betreibungsamt führt kein eigenes Handelsregisterverzeichnis nach Artikel 1
 
 <sup>4</sup> 13. Juni 1988 .
 
-<sup>2</sup> Die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts kann die Beschwerdeentscheide im Zirkulationsverfahren treffen.
+<sup>2</sup> Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts kann die Beschwerdeentscheide im Zirkulationsverfahren treffen.[^art_11-2]
 
 [^art_11-1]: Fassung vom 22. Februar 2001 (GS 34.193), in Kraft seit 1. April 2002.
+[^art_11-2]: Fassung vom 12. März 2009 (GS 37.104), in Kraft seit 1. Januar 2011.
 
 ### § 12 Verwaltungsverfügungen als Rechtsöffnungstitel <a id="art-12"></a>
 
@@ -229,11 +207,14 @@ d. Verfügungen ausserkantonaler Behörden, soweit interkantonale Abkommen dies 
 
 [^personen_bei_konkurseinstellung-1]: SR 281.1
 
-### 3
+### § 14[^art_14-1] Richterliche Zuständigkeiten und Verfahren <a id="art-14"></a>
 
-#### § 14 Richterliche Zuständigkeiten und Verfahren <a id="art-14"></a>
+Für die richterlichen Zuständigkeiten und das Verfahren gelten das Einführungsgesetz zur Schweizerischen Zivilprozessordnung[^art_14-2] und die Schweizerische Zivilprozessordnung .
 
-Für die richterlichen Zuständigkeiten und Verfahren gilt die Zivilprozessordnung .
+<sup>5</sup>
+
+[^art_14-1]: Fassung vom 23. September 2010 (GS 37.263), in Kraft seit 1. Januar 2011.
+[^art_14-2]: GS 37.256, SGS 221
 
 ## C. Schlussbestimmungen
 
@@ -250,16 +231,44 @@ Das Gesetz vom 31. August 1891[^art_16-1] betreffend Einführung des Bundesgeset
 
 [^art_16-1]: GS 14.139, SGS 233
 
-### 7
+### 9
 
 #### § 17 Inkrafttreten <a id="art-17"></a>
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes . 6
 
-<sup>2</sup> [^art_17-1] Das Gesetz bedarf der Genehmigung des Bundes .
+Das Gesetz bedarf der Genehmigung des Bundes .
 
-[^art_17-1]: Vom Bund genehmigt am 21. Januar 1997
+<sup>1</sup> Vom Bund genehmigt am 21. Januar 1997
+
+## Vademekum
+
+## Erlasstitel Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)
+
+SGS-Nr. 233
+
+GS-Nr. 32.753
+
+Erlassdatum 19. September 1996 (LRV 1996-092)
+
+In Kraft seit 1. Februar 1997
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 23.09.2010 | 37.256 | 01.01.2011 | mit EG ZPO |
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
+| 16.11.2006 | 36.213 | 01.08.2007 | LRV 2005-052 |
+| 11.11.2004 | 35.614 | 01.08.2005 | LRV 2004-126 |
+| 22.02.2001 | 34.193 | 01.04.2002 | LRV 2000-090 |
 
 <sup>4</sup> GS 29.677, SGS 175
 
-<sup>7</sup> Vom Regierungsrat am 28. Januar 1997 auf den 1. Februar 1997 in Kraft gesetzt.
+<sup>5</sup> SR 272
+
+<sup>9</sup> Vom Regierungsrat am 28. Januar 1997 auf den 1. Februar 1997 in Kraft gesetzt.

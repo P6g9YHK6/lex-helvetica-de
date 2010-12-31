@@ -4,32 +4,24 @@ nr: "814"
 title: "Gesetz über die Bekämpfung der Schwarzarbeit"
 short: "GSA"
 link: "https://bl.clex.ch/app/de/texts_of_law/814"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2020-11-05"
 in_force_since: "2008-01-01"
 source_format: "pdf"
 ---
 
-| Erlasstitel | Gesetz über die Bekämpfung der Schwarzarbeit (GSA) |
-|---|---|
-| SGS-Nr. | 814 |
-| GS-Nr. | 36.0562 |
-| Erlass-Datum | 24. Januar 2008 |
-| In Kraft seit | 1. Januar 2008 (rückwirkend) |
-| Inkrafttreten der letzten Änderung | -- |
-
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft 1
+1
 
 # Gesetz über die Bekämpfung der Schwarzarbeit (GSA)
 
 Vom 24. Januar 2008[^preamble-1]
 
-GS 36.0562
+GS 36.0562 – Vademekum dieses Erlasses
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 104 Absatz 1 und § 125 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 104 Absatz 1 und § 125 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
 
-<sup>2</sup>
+<sup>2</sup> 1984 , beschliesst:
 
 [^preamble-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am27. März 2008.
 
@@ -126,11 +118,13 @@ b. erstatten der TPK mindestens einmal jährlich Bericht über ihre Tätigkeit g
 
 ## § 9 Verfahrensabschliessende Entscheide <a id="art-9"></a>
 
-<sup>1</sup> Die kantonalen und kommunalen Behörden, die öffentlich-rechtlichen und privaten Institutionen sowie die Gerichte stellen der kantonalen Fachstelle alle 4
+<sup>1</sup> Die kantonalen und kommunalen Verwaltungsstellen, die öffentlich-rechtlichen und privaten Institutionen sowie die Gerichte und die Staatsanwaltschaft stellen der kantonalen Fachstelle alle wegen Schwarzarbeit ausgesprochenen verfah- 4
 
-wegen Schwarzarbeit ausgesprochenen verfahrensabschliessenden Entscheide zu, sobald diese rechtskräftig sind.
+rensabschliessenden Entscheide zu, sobald diese rechtskräftig sind.[^art_9-1]
 
 <sup>2</sup> Dritte, die gemäss § 7 Absatz 1 zur Durchführung von Kontrollen ermächtigt sind, erhalten von der kantonalen Fachstelle Kopien der rechtskräftigen verfahrensabschliessenden Entscheide, die ihren Zuständigkeitsbereich betreffen.
+
+[^art_9-1]: Fassung vom 12. März 2009 (GS 37.110), in Kraft seit 1. Januar 2011.
 
 ## § 10 Gebühren <a id="art-10"></a>
 
@@ -152,5 +146,27 @@ Das Gesetz vom 7. Februar 1974[^art_11-1] über die Staats- und Gemeindesteuern 
 ## § 12 Inkrafttreten <a id="art-12"></a>
 
 Dieses Gesetz tritt rückwirkend auf den 1. Januar 2008 in Kraft.
+
+## Vademekum
+
+## Erlasstitel Gesetz über die Bekämpfung der Schwarzarbeit (GSA)
+
+SGS-Nr. 814
+
+GS-Nr. 36.562
+
+Erlassdatum 24. Januar 2008
+
+In Kraft seit 1. Januar 2008
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
 
 <sup>2</sup> GS 29.276, SGS 100

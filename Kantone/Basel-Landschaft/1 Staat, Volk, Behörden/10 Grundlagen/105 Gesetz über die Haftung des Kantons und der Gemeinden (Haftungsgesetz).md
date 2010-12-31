@@ -4,45 +4,26 @@ nr: "105"
 title: "Gesetz über die Haftung des Kantons und der Gemeinden"
 short: "Haftungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/105"
-version_date: "2008-09-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2008-04-24"
 in_force_since: "1995-01-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-# Erlasstitel Gesetz über die Haftung des Kantons und der Gemeinden (Haftungsgesetz)
-
-SGS-Nr. 105
-
-GS-Nr. 36.732
-
-Erlassdatum 24. April 2008 (Landratsgeschäft 2007-082)
-
-In Kraft seit 1. September 2008
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-
 1
 
-## Gesetz über die Haftung des Kantons und der Gemeinden (Haftungsgesetz)
+# Gesetz über die Haftung des Kantons und der Gemeinden (Haftungsgesetz)
 
-Vom 24. April 2008[^gesetz-1]
+Vom 24. April 2008[^preamble-1]
 
-GS 36.0732
+GS 36.0732 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 13, § 60 und § 63
 
 <sup>2</sup> Absatz 1 der Kantonsverfassung , beschliesst:
 
-[^gesetz-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.
+[^preamble-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.
 
 ## A. Allgemeines
 
@@ -116,13 +97,13 @@ b. die geschädigte Person durch eigenes Handeln Anlass zur Schädigung gegeben 
 
 <sup>2</sup> Für Forderungen von Mitarbeitenden gegen den Staat aus dem Arbeitsverhältnis ist das Verfahren gemäss Personalgesetz[^art_7-1] anwendbar.
 
-<sup>3</sup> Forderungen gegen den Staat können für Einigungsverhandlungen bei der zuständigen Instanz angemeldet werden. Zuständig ist:
+<sup>3</sup> Forderungen gegen den Staat können für Einigungsverhandlungen bei der zuständigen Instanz angemeldet werden. Zuständig ist:[^art_7-2]
 
 a. die sachlich zuständige Direktion für die Kantonsverwaltung;
 
 b. die jeweilige Spitaldirektion für die Belange ihres Spitalbetriebs;
 
-c. die Geschäftsleitung des Kantonsgerichts für die Gerichte und die Untersuchungsrichterämter;
+c.[^art_7-3] die Geschäftsleitung des Kantonsgerichts für die Gerichte;
 
 d. der Ombudsman für die Ombudsstelle;
 
@@ -131,6 +112,8 @@ e. die jeweilige Gemeindeverwaltung für kommunale Angelegenheiten;
 f. die jeweilige juristische Person des öffentlichen Rechts für ihre Angelegenheiten.
 
 [^art_7-1]: SGS 150
+[^art_7-2]: Fassung vom 12. März 2009 (GS 37.94), in Kraft seit 1. Januar 2011.
+[^art_7-3]: Fassung vom 12. März 2009 (GS 37.94), in Kraft seit 1. Januar 2011.
 
 ### § 8 Mehrere Gemeinwesen <a id="art-8"></a>
 
@@ -257,7 +240,29 @@ Das Polizeigesetz (PolG) vom 28. November 1996[^art_26-1] wird wie folgt geände
 
 ### § 28 Inkrafttreten <a id="art-28"></a>
 
-<sup>12</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes .
+<sup>12</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes . 7
+
+## Vademekum
+
+## Erlasstitel Gesetz über die Haftung des Kantons und der Gemeinden (Haftungsgesetz)
+
+SGS-Nr. 105
+
+GS-Nr. 36.732
+
+Erlassdatum 24. April 2008 (Landratsgeschäft 2007-082)
+
+In Kraft seit 1. September 2008
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
 
 <sup>2</sup> GS 29.276, SGS 100
 
