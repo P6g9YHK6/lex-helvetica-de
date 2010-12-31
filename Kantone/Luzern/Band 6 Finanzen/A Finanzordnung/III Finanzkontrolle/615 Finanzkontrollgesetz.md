@@ -3,7 +3,7 @@ canton: "LU"
 nr: "615"
 title: "Finanzkontrollgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/615"
-version_date: "2009-05-18"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2004-03-08"
 in_force_since: "2004-06-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 615 Finanzkontrollgesetz 
 
-## vom 8. März 2004* (Stand 18. Mai 2009)
+## vom 8. März 2004* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 10. Juni 2003[^vom_8_märz_2004_stand_18_mai_2009-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 10. Juni 2003[^vom_8_märz_2004_stand_1_januar_2011-1] ,
 
 beschliesst:
 
-[^vom_8_märz_2004_stand_18_mai_2009-1]: GR 2004 93
+[^vom_8_märz_2004_stand_1_januar_2011-1]: GR 2004 93
 
 ## I. Stellung und Organisation der Finanzkontrolle
 
@@ -36,7 +36,7 @@ beschliesst:
 
 ### § 2 Aufsichtsbereich <a id="art-2"></a>
 
-<sup>1</sup> Der Finanzaufsicht durch die Finanzkontrolle unterliegt, unter Vorbehalt spezieller gesetzlicher Regelungen, wer staatliche Finanzmittel einnimmt, verwaltet oder ausgibt. Insbesondere sind dies a. die Verwaltungseinheiten der kantonalen Verwaltung, b. die Organe der Rechtspflege, 2
+<sup>1</sup> Der Finanzaufsicht durch die Finanzkontrolle unterliegt, unter Vorbehalt spezieller gesetzlicher Regelungen, wer staatliche Finanzmittel einnimmt, verwaltet oder ausgibt. Insbesondere sind dies a. die Verwaltungseinheiten der kantonalen Verwaltung, b. die Organe der Rechtspflege, einschliesslich der Konkurs- und Betreibungsämter,[^art_2-1] 2
 
 c. Organisationen und Personen ausserhalb der kantonalen Verwaltung, denen der Kanton öffentliche Aufgaben überträgt, d. Organisationen und Personen, die Staatsbeiträge erhalten.
 
@@ -44,9 +44,10 @@ c. Organisationen und Personen ausserhalb der kantonalen Verwaltung, denen der K
 
 <sup>3</sup> Prüfungen bei Organisationen und Personen, die Staatsbeiträge erhalten, werden in Absprache mit dem für die Erfolgskontrolle zuständigen Departement vorgenommen.
 
-<sup>4</sup> Die Finanzaufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz[^art_2-1] .
+<sup>4</sup> Die Finanzaufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz[^art_2-2] .
 
-[^art_2-1]: SRL Nr. 150
+[^art_2-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^art_2-2]: SRL Nr. 150
 
 ### § 3 Leitung <a id="art-3"></a>
 
@@ -112,9 +113,11 @@ Inhalt der Finanzaufsicht Die Finanzaufsicht der Finanzkontrolle umfasst die Pr�
 
 ### § 12 Allgemeine Aufgaben <a id="art-12"></a>
 
-<sup>1</sup> Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushalts, insbesondere für a. die Prüfung der Staatsrechnung und der ihr zugrunde liegenden separaten Rechnungen der einzelnen Verwaltungseinheiten und Gerichte, b. die Prüfung der internen Kontrollsysteme (IKS), c. Systemprüfungen, Projektprüfungen, Objektprüfungen und Prüfungen der Methode bei Wirtschaftlichkeits- und Wirkungsrechnungen sowie beim Controlling, d. Prüfungen im Auftrag des Bundes, e. Prüfungen als Revisionsstelle bei Organisationen und Personen, soweit ein öffentliches Interesse besteht.
+<sup>1</sup> Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushalts, insbesondere für a. die Prüfung der Jahresrechnung und der ihr zugrunde liegenden separaten Rechnungen der einzelnen Verwaltungseinheiten und Gerichte,[^art_12-1] b. die Prüfung der internen Kontrollsysteme (IKS), c. Systemprüfungen, Projektprüfungen, Objektprüfungen und Prüfungen der Methode bei Wirtschaftlichkeits- und Wirkungsrechnungen sowie beim Controlling, d. Prüfungen im Auftrag des Bundes, e. Prüfungen als Revisionsstelle bei Organisationen und Personen, soweit ein öffentliches Interesse besteht.
 
 <sup>2</sup> Die Finanzkontrolle ist bei der Erarbeitung von Vorschriften über die Haushaltführung und den Zahlungsdienst sowie bei der Entwicklung und Abnahme von Systemen des Rechnungswesens beizuziehen.
+
+[^art_12-1]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
 
 ### § 13 Besondere Aufträge und Beratung <a id="art-13"></a>
 
