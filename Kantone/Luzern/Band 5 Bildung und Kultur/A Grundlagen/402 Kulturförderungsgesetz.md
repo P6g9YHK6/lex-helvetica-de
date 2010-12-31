@@ -3,7 +3,7 @@ canton: "LU"
 nr: "402"
 title: "Kulturförderungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/402"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1994-09-13"
 in_force_since: "2003-07-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 402 Kulturförderungsgesetz 
 
-## vom 13. September 1994* (Stand 1. Januar 2008)
+## vom 13. September 1994 * (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 4. Februar 1994[^vom_13_september_1994_stand_1_januar_200-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 4. Februar 1994[^vom_13_september_1994_stand_1_januar_201-1] ,
 
 beschliesst:
 
-[^vom_13_september_1994_stand_1_januar_200-1]: GR 1994 384
+[^vom_13_september_1994_stand_1_januar_201-1]: GR 1994 384
 
 ### § 1 Grundsätze <a id="art-1"></a>
 
@@ -90,19 +90,20 @@ Subsidiarität Die kantonale Kulturförderung ist gegenüber Leistungen von Priv
 
 <sup>4</sup> Die Ausgaben des Zweckverbands werden von den Mitgliedern im Verhältnis ihrer Beteiligungen getragen. Beitragserhöhungen, die über eine Anpassung an die Teuerung hinausgehen, bedürfen der Genehmigung des Kantonsrates und der Stadt Luzern.
 
-<sup>5</sup> Die festen Finanzierungsanteile gemäss Absatz 4 binden die Ausgaben im Sinn von § 6 des Finanzhaushaltgesetzes vom 13. September 1977[^art_7a-3] . Die Verbandsmitglieder sind zur Bezahlung der von der Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet.
+<sup>5</sup> Die festen Finanzierungsanteile gemäss Absatz 4 binden die Ausgaben im Sinn von § 26 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^art_7a-3]. Die Verbandsmitglieder sind zur Bezahlung der von der Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet.[^art_7a-4]
 
 <sup>6</sup> Das Nähere wird nach den Vorgaben des Gemeindegesetzes vom 4. Mai 2004 in den Statuten geregelt. 4
 
 [^art_7a-1]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 [^art_7a-2]: SRL Nr. 150
-[^art_7a-3]: SRL Nr. 600
+[^art_7a-3]: SRL Nr. 600 (G 2010 252)
+[^art_7a-4]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
 
 ### § 8[^art_8-1] <a id="art-8"></a>
 
 Ausschluss eines Rechtsanspruchs Mit Ausnahme der Leistungen nach § 7a besteht kein Rechtsanspruch auf Leistungen des Kantons und der Gemeinden.
 
-[^art_8-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+[^art_8-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 
 ### § 9[^art_9-1] Übergangsbestimmung zur Änderung vom 10. September 2007 <a id="art-9"></a>
 
