@@ -3,52 +3,56 @@ canton: "LU"
 nr: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 link: "https://srl.lu.ch/app/de/texts_of_law/881"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2007-09-10"
 in_force_since: "2003-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 881 Gesetz über die Ergänzungsleistungen zur AHV/IV 
+## Nr. 881 Gesetz über die Ergänzungsleistungen zur AHV/IV 
 
-## vom 10. September 2007* (Stand 1. Januar 2008)
+## vom 10. September 2007 * (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 13. März 2007[^vom_10_september_2007_stand_1_januar_200-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 13. März 2007[^vom_10_september_2007_stand_1_januar_201-1]
 
 beschliesst:
 
-[^vom_10_september_2007_stand_1_januar_200-1]: GR 2007 1155
+[^vom_10_september_2007_stand_1_januar_201-1]: GR 2007 1155
 
 ## I. Ergänzungsleistungen
 
-### § 1 <a id="art-1"></a>
+### ,
 
-Grundsatz Der Kanton gewährt Ergänzungsleistungen im Rahmen des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^art_1-1], soweit dieses Gesetz nicht etwas anderes bestimmt.
+#### § 1 <a id="art-1"></a>
+
+Grundsatz Der Kanton gewährt Ergänzungsleistungen im Rahmen des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^art_1-1] , soweit dieses Gesetz nicht etwas anderes bestimmt.
 
 [^art_1-1]: SR 831.30. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
 Bewertung von Grundstücken Grundstücke, welche nicht von anspruchsberechtigten Personen oder von Personen, die in die Berechnung der Ergänzungsleistungen einbezogen sind, bewohnt werden, werden nach dem Repartitionswert angerechnet, der für die interkantonale Steuerausscheidung massgebend ist.
 
-### § 3 <a id="art-3"></a>
+#### § 3 <a id="art-3"></a>
 
 2
 
-<sup>2</sup> Der Regierungsrat berücksichtigt bei der Festlegung insbesondere den allgemeinen Lebensbedarf, die notwendigen Leistungen und deren Kosten sowie die Höhe der Tagestaxen anderer Kantone. Er stuft die anrechenbaren Tagestaxen nach dem Grad der Pflegebedürftigkeit ab.
+<sup>2</sup> Der Regierungsrat berücksichtigt bei der Festlegung insbesondere den allgemeinen Lebensbedarf, die notwendigen Leistungen und deren Kosten sowie die Höhe der Tagestaxen anderer Kantone.[^art_3-1]
 
-### § 4 <a id="art-4"></a>
+[^art_3-1]: Fassung gemäss Pflegefinanzierungsgesetz vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 276). 
+
+#### § 4 <a id="art-4"></a>
 
 Betrag für persönliche Auslagen Der Regierungsrat legt für Personen, die dauernd oder längere Zeit in einem Heim oder in einem Spital leben, den anrechenbaren Betrag für persönliche Auslagen durch Verordnung fest. Er kann ihn nach dem Grad der Pflegebedürftigkeit abstufen. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen.
 
-### § 5 <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
 Vermögensverzehr Bei Altersrentnerinnen und -rentnern in Heimen und Spitälern beträgt der Vermögensverzehr ein Fünftel des bundesrechtlich vorgeschriebenen Reinvermögens.
 
-### § 6 <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
 Vergütung von Krankheits- und Behinderungskosten
 
@@ -70,7 +74,7 @@ Organisation
 
 #### § 8 <a id="art-8"></a>
 
-Sozialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten auf Anfrage kostenlos zur Verfügung.
+zialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten auf Anfrage kostenlos zur Verfügung.
 
 #### § 9 <a id="art-9"></a>
 
@@ -78,7 +82,7 @@ Anmeldung Ergänzungsleistungen sind mit einem Anmeldeformular in der Regel bei 
 
 #### § 10 <a id="art-10"></a>
 
-Verfahren Soweit das ELG nichts anderes bestimmt, richtet sich das Verfahren nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^art_10-1].
+Verfahren Soweit das ELG nichts anderes bestimmt, richtet sich das Verfahren nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^art_10-1] .
 
 [^art_10-1]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -104,18 +108,18 @@ Rechtsschutz Das Recht zur Einsprache und Beschwerde richtet sich nach den Besti
 
 ### § 14 <a id="art-14"></a>
 
-Aufhebung bisherigen Rechts Das Gesetz über die Ergänzungsleistungen zur AHV/IV vom 27. Oktober 1987<sup>5</sup> wird aufgehoben.
+Aufhebung bisherigen Rechts Das Gesetz über die Ergänzungsleistungen zur AHV/IV vom 27. Oktober 1987<sup>6</sup>  wird aufgehoben.
 
 ### § 15 <a id="art-15"></a>
 
-Inkrafttreten Das Gesetz tritt unter dem Vorbehalt der Genehmigung des Bundes<sup>6</sup> als Teil des Mantelerlasses zur Finanzreform 08 vom 10. September 2007 zu dem vom Regierungsrat bestimmten Zeitpunkt in Kraft.<sup>7</sup>
+Inkrafttreten Das Gesetz tritt unter dem Vorbehalt der Genehmigung des Bundes<sup>7</sup> als Teil des Mantelerlasses zur Finanzreform 08 vom 10. September 2007 zu dem vom Regierungsrat bestimmten Zeitpunkt in Kraft.<sup>8</sup>
 
 Luzern, 10. September 2007
 
 Im Namen des Grossen Rates Die Präsidentin: Heidy Lang-Iten Der Staatsschreiber: Viktor Baumeler
 
-<sup>5</sup> <sup>G 1988 1 (SRL Nr. 881)</sup>
+<sup>6</sup> <sup>G 1988 1 (SRL Nr. 881)</sup>
 
-<sup>6</sup> <sup>Vom Bund am 27. November 2007 genehmigt.</sup>
+<sup>7</sup> <sup>Vom Bund am 27. November 2007 genehmigt.</sup>
 
-<sup>7</sup> <sup>Der Regierungsrat setzte den Mantelerlass auf den 1. Januar 2008 in Kraft (K 2007 3425).</sup>
+<sup>8</sup> <sup>Der Regierungsrat setzte den Mantelerlass auf den 1. Januar 2008 in Kraft (K 2007 3425).</sup>
