@@ -3,8 +3,8 @@ sr: "455"
 title: "Tierschutzgesetz vom 16. Dezember 2005 (TSchG)"
 short: "TSchG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20080901/de"
-version_date: "2008-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20110101/de"
+version_date: "2011-01-01"
 type: "Bundesgesetz"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (TSchG)
 
-vom 16. Dezember 2005 (Stand am 1. September 2008)
+vom 16. Dezember 2005 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -245,7 +245,7 @@ Tierversuche, die dem Tier Schmerzen, Leiden oder Schäden zufügen, es in Angst
 
 ## 5. Kapitel: Strafbestimmungen[^5_kapitel_strafbestimmungen9-1]
 
-[^5_kapitel_strafbestimmungen9-1]: Die angedrohten Strafen sind in Anwendung von Art. 333 Abs. 2–5 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren. 
+[^5_kapitel_strafbestimmungen9-1]: Die angedrohten Strafen sind in Anwendung von Art. 333 Abs. 2–5 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren. 
 
 ### Art. 26 Tierquälerei <a id="art-26"></a>
 
@@ -295,13 +295,13 @@ Artikel 6 des Bundesgesetzes vom 22. März 1974[^art_30-1] über das Verwaltungs
 
 ### Art. 31 Strafverfolgung <a id="art-31"></a>
 
-<sup>1</sup> Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone. Die zuständige Bundesbehörde kann im Sinne von Artikel 258 des Bundesgesetzes vom 15. Juni 1934[^art_31-1] über die Bundesstrafrechtspflege Amtsklage erheben.
+<sup>1</sup> Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone. …[^art_31-1]
 
 <sup>2</sup> Die zuständige Bundesbehörde untersucht und beurteilt Widerhandlungen nach Artikel 27. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_31-2] vor, so führt die Eidgenössische Zollverwaltung die Untersuchung durch und trifft den Strafbescheid.
 
 <sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die Bundesbehörde zu verfolgende Widerhandlung gegen das Zollgesetz vom 18. März 2005, das Lebensmittelgesetz vom 9. Oktober 1992[^art_31-3], das Tierseuchengesetz vom 1. Juli 1966[^art_31-4], das Jagdgesetz vom 20. Juni 1986[^art_31-5] oder das Bundesgesetz vom 21. Juni 1991[^art_31-6] über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
 
-[^art_31-1]: SR 312.0 
+[^art_31-1]: Aufgehoben durch Anhang Ziff. II 12 des Strafbehördenorganisationsgesetzes vom 19. März 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125). 
 [^art_31-2]: SR 631.0 
 [^art_31-3]: SR 817.0 
 [^art_31-4]: SR 916.40 
@@ -414,4 +414,4 @@ Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^art_45-
 
 Datum des Inkrafttretens: 1. September 200821
 
-<sup>21</sup> BRB vom 23. April 2008 (AS 2008 2977) 
+<sup>21</sup> BRB vom 23. April 2008 
