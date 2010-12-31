@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [258.100](258.100%20Gesetz%20%C3%BCber%20die%20Begnadigung%20%28Begnadigungsgesetz%29.md) | Gesetz über die Begnadigung | Begnadigungsgesetz | 2005-01-01 | 2008-03-01 |
-| [258.200](258.200%20Gesetz%20%C3%BCber%20den%20Vollzug%20der%20Strafurteile%20%28Strafvollzugsgesetz%29.md) | Gesetz über den Vollzug der Strafurteile | Strafvollzugsgesetz | 2008-03-01 | 2009-11-29 |
+| [258.200](258.200%20Gesetz%20%C3%BCber%20den%20Vollzug%20der%20Strafurteile%20%28Strafvollzugsgesetz%29.md) | Gesetz über den Vollzug der Strafurteile | Strafvollzugsgesetz | 2008-03-01 | 2011-01-01 |
 | [258.210](258.210%20Verordnung%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen%20%28Strafvollzugsverordnung%2C%20StVV%29.md) | Verordnung über den Vollzug von Strafen und Massnahmen | Strafvollzugsverordnung, StVV | 2010-01-24 | 2010-01-24 |
 | [258.300](258.300%20Konkordat%20der%20Kantone%20der%20Nordwest-%20und%20Innerschweiz%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen |  | 1960-07-01 | 2008-01-01 |
 | [258.500](258.500%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Zug%20zur%20Errichtung%20und%20zum%20Betrieb%20einer%E2%80%A6%20%28Kanton%20Zug%29.md) | Vertrag zwischen den Kantonen Basel-Stadt und Zug zur Errichtung und zum Betrieb einer gemeinsamen Strafanstalt im Bostadel (Kanton Zug) |  | 1990-12-01 | 1990-12-01 |
