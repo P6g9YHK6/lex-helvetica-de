@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [152.256](152.256%20Verordnung%20%C3%BCber%20die%20Taggelder%20und%20Reiseentsch%C3%A4digungen%20der%20Mitglieder%20staatlicher%20Kommissionen.md) | Verordnung über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen |  | 1999-09-01 | 1999-09-01 |
+| [152.256](152.256%20Verordnung%20%C3%BCber%20die%20Taggelder%20und%20Reiseentsch%C3%A4digungen%20der%20Mitglieder%20staatlicher%20Kommissionen.md) | Verordnung über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen |  | 1999-09-01 | 2011-01-01 |
