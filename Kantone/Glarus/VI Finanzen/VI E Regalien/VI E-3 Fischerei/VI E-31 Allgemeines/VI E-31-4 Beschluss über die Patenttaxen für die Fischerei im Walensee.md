@@ -3,49 +3,61 @@ canton: "GL"
 nr: "VI E/31/4"
 title: "Beschluss über die Patenttaxen für die Fischerei im Walensee"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.4"
-version_date: "1992-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2010-11-30"
 in_force_since: "1992-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# VI E/31/4
+# Beschluss über die Patenttaxen für die Fischerei im Walensee
 
-## Beschluss über die Patenttaxen für die Fischerei im Walensee
+Vom 30.11.2010 (Stand 01.01.2011)
 
-(Vom 10. Januar 1984)
+Der Regierungsrat,
 
-## Der Regierungsrat, gestützt auf Artikel 1<sup>a</sup> der Verordnung vom 29. Juni 1977 über die Fischerei[^der_regierungsrat-1],
+gestützt auf Artikel 3 Absatz 1 der Verordnung vom 12. November 1997 über die Fischerei,[^preamble-1]
 
-[^der_regierungsrat-1]: GS VI E/31/2; ab 1. April 1998 Art. 3 V vom 12. Nov. 1997
+beschliesst:
 
-## beschliesst:
+[^preamble-1]: GS [VI E/31/2](https://gesetze.gl.ch/data/VI-E.31.2/de)
 
-### Art. 1* Für die Fischerei im Walensee werden folgende Patente abgegeben: <a id="art-1"></a>
+## Art. 1 <a id="art-1"></a>
 
-Franken
+<sup>1</sup> Für die Angelfischerei im Walensee werden folgende Patente abgegeben:
 
-### 1. Jugendpatent 10.– je Kalenderjahr gemäss Artikel 15 der Ausführungsbestimmungen vom 14. Dezember 1989 über die Fischerei im Walensee[^1_jugendpatent_10_je_kalenderjahr-1]
+- a. Jugendpatent: Personen vom vollendeten 10. bis zum vollendeten 16. Altersjahr erhalten Patente aller Kategorien (exkl. Gästepatent) zum halben Preis. Massgebend ist das Kalenderjahr, in dem das Altersjahr erreicht wird.
+- b. Uferpatent: 90 Fr. je Kalenderjahr
+- c. Bootspatent (Ufer sowie stehendes und fahrendes Boot): 180 Fr. je Kalenderjahr; 40 Fr. für 7 aufeinander folgende Tage
+- d. grosses Bootspatent (Ufer sowie stehendes und fahrendes Boot): 220 Fr. je Kalenderjahr
+- e. Gästepatent: 50 Fr. je Kalenderjahr. Das Gästepatent berechtigt den Inhaber eines Jahresbootspatentes unter seiner Aufsicht einen Gast vom stehenden oder fahrenden Boot aus, ohne zusätzliches Gerät und bei gleich bleibenden Tagesfangzahlen mitfischen zu lassen.
 
-[^1_jugendpatent_10_je_kalenderjahr-1]: GS VI E/331/4 7.5.2006–30/31
+<sup>2</sup> Für die Berufsfischerei im Walensee werden folgende Patente abgegeben:
 
-### 2. Patentfischerei vom Ufer aus 50.– je Kalenderjahr gemäss Artikel 10 der Ausführungsbestimmungen 25.– für 30 Tage e
+- a. Berufsfischerpatent: 580 Fr. je Kalenderjahr
+- b. Gehilfentaxe zum Berufsfischerpatent: 50 Fr. je Kalenderjahr
+- c. Zusatzpatent für Land- und Klusgarn: 260 Fr. je Kalenderjahr
 
-### 3. Patent zur Angel- und Hegenefischerei 120.– je Kalenderjahr vom stehenden Boot aus 60.– für 30 Tage e gemäss Artikel 11 der Ausführungsbestimmungen
+## Art. 2 <a id="art-2"></a>
 
-### 4. Patent (grosses Patent) zur Angel-, Hegene- und 220.– je Kalenderjahr Schleppangelfischerei (Schleike), Verwendung 110.– für 30 Tage e eines Bootes oder (ausgenommen Hegene) vom Ufer aus gemäss Artikel 12 und 13 der Ausführungsbestimmungen
+<sup>1</sup> Im Kanton Glarus wohnhafte Inhaber des grossen Bootspatentes gemäss Artikel 1 Absatz 1 Buchstabe d sind zur Ausübung der Fischerei auf dem ganzen Gebiet des Kantons Glarus berechtigt.
 
-#### Art. 2 Im Kanton Glarus wohnhafte Inhaber des grossen Patentes gemäss Artikel 1 Ziffer 4 sind zur Ausübung der Fischerei auf dem ganzen Gebiet des Kantons Glarus berechtigt. <a id="art-2"></a>
+<sup>2</sup> Personen mit Wohnsitz in einem der Konkordatskantone St. Gallen, Zürich, Schwyz oder Glarus bezahlen die einfache Taxe; alle anderen Personen bezahlen die doppelte Taxe.
 
-#### Art. 3 <a id="art-3"></a>
+## Art. 3 <a id="art-3"></a>
 
-#### Artikel 2–4 der Verordnung über die Fischerei finden entsprechend Anwendung. <a id="art-2-2"></a> <a id="art-3-2"></a> <a id="art-4"></a>
+<sup>1</sup> Artikel 2 und 3 der Verordnung über die Fischerei finden entsprechend Anwendung.
 
-## VI E/31/4
+## Art. 4 <a id="art-4"></a>
 
-Patenttaxen für die Fischerei im Walensee – B
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2011 in Kraft.
 
-### Art. 4 Dieser Beschluss tritt auf den 1. Januar 1984 in Kraft; der gleichlautende Beschluss vom 23. Dezember 1980 wird damit aufgehoben. <a id="art-4-2"></a>
+<sup>2</sup> Der gleichlautende Beschluss vom 10. Januar 1984 wird damit aufgehoben.
 
-Änderung des Beschlusses:
+SBE XI/8 510
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 30.11.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/8 510 |
