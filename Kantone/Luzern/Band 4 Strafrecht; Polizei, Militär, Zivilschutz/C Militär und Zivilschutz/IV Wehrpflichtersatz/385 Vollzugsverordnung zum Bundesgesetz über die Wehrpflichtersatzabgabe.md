@@ -3,7 +3,7 @@ canton: "LU"
 nr: "385"
 title: "Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 link: "https://srl.lu.ch/app/de/texts_of_law/385"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2007-10-30"
 in_force_since: "2003-07-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 385 Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe 
 
-## vom 30. Oktober 2007* (Stand 1. Januar 2009)
+## vom 30. Oktober 2007* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 22 Absatz 4 des Bundesgesetzes über die Wehrpflichtersatzabgabe vom 12. Juni 1959[^vom_30_oktober_2007_stand_1_januar_2009-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf Artikel 22 Absatz 4 des Bundesgesetzes über die Wehrpflichtersatzabgabe vom 12. Juni 1959[^vom_30_oktober_2007_stand_1_januar_2011-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_30_oktober_2007_stand_1_januar_2009-1]: SR 661. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_30_oktober_2007_stand_1_januar_2011-1]: SR 661. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Zuständigkeiten
 
@@ -40,23 +40,25 @@ Verwaltungsgericht Rekurskommission im Sinn von Artikel 22 Absatz 3 WPEG ist das
 
 <sup>3</sup> Im Übrigen richtet sich die Amtshilfe der mit dem Vollzug des Bundesgesetzes über die Wehrpflichtersatzabgabe betrauten Behörden nach Artikel 24 WPEG.
 
-### § 4 Amtsstatthalteramt <a id="art-4"></a>
+### § 4[^art_4-1] Strafverfolgung und gerichtliche Beurteilung <a id="art-4"></a>
 
-<sup>1</sup> Ordentliche Strafverfolgungsbehörde im Sinn von Artikel 44 Absatz 2 WPEG ist das örtlich zuständige Amtsstatthalteramt.
+<sup>1</sup> Ordentliche Strafverfolgungsbehörde im Sinn von Artikel 44 Absatz 2 WPEG ist die Staatsanwaltschaft.
 
-<sup>2</sup> Strafverfügungen der Dienststelle Militär, Zivilschutz und Justizvollzug im Sinn von Artikel 44 Absatz 4 WPEG werden durch das örtlich zuständige Amtsgericht gerichtlich beurteilt.
+<sup>2</sup> Strafverfügungen der Dienststelle Militär, Zivilschutz und Justizvollzug im Sinn von Artikel 44 Absatz 4 WPEG werden durch das örtlich zuständige Bezirksgericht gerichtlich beurteilt.
 
-## II. Mahnung und Erlass[^ii_mahnung_und_erlass2-1]
+[^art_4-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
-[^ii_mahnung_und_erlass2-1]: Fassung gemäss Änderung vom 28. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 425).
+## II. Mahnung und Erlass[^ii_mahnung_und_erlass3-1]
+
+[^ii_mahnung_und_erlass3-1]: Fassung gemäss Änderung vom 28. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 425).
 
 ### § 5 <a id="art-5"></a>
 
-Gebühr für die zweite Mahnung Für die zweite Mahnung zur Bezahlung der rechtskräftig festgesetzten Ersatzabgabe wird eine Gebühr von 40 Franken erhoben.
+Gebühr für die zweite Mahnung Für die zweite Mahnung zur Bezahlung der rechtskräftig festgesetzten Ersatzabgabe wird eine Gebühr von 40 Franken erhoben. 3
 
 ### § 5a[^art_5a-1] Erlass <a id="art-5a"></a>
 
-<sup>1</sup> Gegen Entscheide in Anwendung von Artikel 37 Absatz 2 WPEG  kann innert 30 Tagen seit Zustellung schriftlich bei der Dienststelle Militär, Zivilschutz und Justizvollzug Einsprache erhoben werden. 3
+<sup>1</sup> Gegen Entscheide in Anwendung von Artikel 37 Absatz 2 WPEG  kann innert 30 Tagen seit Zustellung schriftlich bei der Dienststelle Militär, Zivilschutz und Justizvollzug Einsprache erhoben werden.
 
 <sup>2</sup> Gegen Einspracheentscheide ist die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht die Ermessenskontrolle zu.
 

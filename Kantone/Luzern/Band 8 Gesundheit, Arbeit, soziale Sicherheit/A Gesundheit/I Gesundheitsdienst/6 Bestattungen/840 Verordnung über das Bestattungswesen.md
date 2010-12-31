@@ -3,7 +3,7 @@ canton: "LU"
 nr: "840"
 title: "Verordnung über das Bestattungswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/840"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2008-12-09"
 in_force_since: "2005-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 840 Verordnung über das Bestattungswesen 
 
-## vom 9. Dezember 2008* (Stand 1. Januar 2009)
+## vom 9. Dezember 2008 * (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 59 Absatz 2 des Gesundheitsgesetzes vom 13. September 2005[^vom_9_dezember_2008_stand_1_januar_2009-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf § 59 Absatz 2 des Gesundheitsgesetzes vom 13. September 2005[^vom_9_dezember_2008_stand_1_januar_2011-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_9_dezember_2008_stand_1_januar_2009-1]: SRL Nr. 800
+[^vom_9_dezember_2008_stand_1_januar_2011-1]: SRL Nr. 800
 
 ## I. Leichenschau und Leichenpass
 
@@ -30,7 +30,9 @@ beschliesst:
 
 <sup>2</sup> Ist der Tod gewaltsam herbeigeführt worden, besteht Verdacht auf einen gewaltsamen Tod oder ist der Tod plötzlich und ohne sicher erkennbare Ursache erfolgt, meldet der Arzt oder die Ärztin den Fall der Strafverfolgungsbehörde.
 
-<sup>3</sup> Der Amtsstatthalter oder die Amtsstatthalterin ist zuständig für die Ausstellung des Leichenpasses für den Transport von Leichen ins Ausland. 2
+<sup>3</sup> Die Staatsanwaltschaft ist zuständig für die Ausstellung des Leichenpasses für den Transport von Leichen ins Ausland.[^art_1-1] 2
+
+[^art_1-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ## II. Einsargung
 
@@ -70,9 +72,11 @@ Bestattungsarten Bestattungsarten sind die Erdbestattung (Beerdigung) und die Fe
 
 <sup>3</sup> Die Einwohnergemeinde kann Vorschriften über die Erd- und die Feuerbestattung erlassen.
 
-### § 7 <a id="art-7"></a>
+### § 7[^art_7-1] <a id="art-7"></a>
 
-Bestattungsbewilligung Die Bestattung darf erst vorgenommen werden, wenn der Zivilstandsbeamte oder die Zivilstandsbeamtin aufgrund einer ärztlichen Todesbescheinigung die Bestattungsbewilligung ausgestellt oder wenn der Amtsstatthalter oder die Amtsstatthalterin die Bestattung bewilligt hat.
+Bestattungsbewilligung Die Bestattung darf erst vorgenommen werden, wenn der Zivilstandsbeamte oder die Zivilstandsbeamtin aufgrund einer ärztlichen Todesbescheinigung die Bestattungsbewilligung ausgestellt oder wenn die Staatsanwaltschaft die Bestattung bewilligt hat.
+
+[^art_7-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### § 8 <a id="art-8"></a>
 
@@ -124,9 +128,11 @@ Gemeinschaftsgräber Die Beisetzung in Gemeinschaftsgräbern erfolgt nach den be
 
 ### § 15 Einzelgrab In einem Einzelgrab darf nur ein Sarg beigesetzt werden. 5 <a id="art-15"></a>
 
-### § 16 <a id="art-16"></a>
+### § 16[^art_16-1] <a id="art-16"></a>
 
-Exhumation Die Ausgrabung einer Leiche (Exhumation) ist nur mit Bewilligung des Kantonsarztes oder der Kantonsärztin, in der Stadt Luzern mit Bewilligung der für das Friedhofswesen zuständigen Direktion, oder auf Verfügung des Untersuchungsrichters oder der Untersuchungsrichterin gestattet.
+Exhumation Die Ausgrabung einer Leiche (Exhumation) ist nur mit Bewilligung des Kantonsarztes oder der Kantonsärztin, in der Stadt Luzern mit Bewilligung der für das Friedhofswesen zuständigen Direktion, oder auf Verfügung der Staatsanwaltschaft gestattet.
+
+[^art_16-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### § 17 Grabesruhe <a id="art-17"></a>
 
@@ -144,17 +150,17 @@ Räumung von Grabstätten Kommen bei der Räumung von Grabstätten Überreste vo
 
 <sup>2</sup> Die Kostenanteile der an einem Friedhof beteiligten Einwohnergemeinden werden nach dem Verhältnis der zum Friedhofkreis gehörenden Einwohnerinnen und Einwohner berechnet.
 
-<sup>3</sup> Ausserordentliche Aufwendungen, wie Neuanlage oder Erweiterung des Friedhofs, Erstellung einer Leichenhalle und Ähnliches, bedürfen der Zustimmung der beteiligten Gemeinden.
+<sup>3</sup> Ausserordentliche Aufwendungen, wie Neuanlage oder Erweiterung des Friedhofs, Erstellung einer Leichenhalle und Ähnliches, bedürfen der Zustimmung der beteiligten Gemeinden. 6
 
 ## V. Schlussbestimmungen
 
 ### § 20 <a id="art-20"></a>
 
-Streitigkeiten Streitigkeiten über die Kostentragung gemäss § 19 Absätze 2 und 3 beurteilt das Verwaltungsgericht im Klageverfahren. 6
+Streitigkeiten Streitigkeiten über die Kostentragung gemäss § 19 Absätze 2 und 3 beurteilt das Verwaltungsgericht im Klageverfahren.
 
 ### § 21 <a id="art-21"></a>
 
-Aufhebung eines Erlasses Die Verordnung über das Bestattungswesen vom 1. Oktober 1965[^art_21-1] wird aufgehoben.
+Aufhebung eines Erlasses Die Verordnung über das Bestattungswesen vom 1. Oktober 1965[^art_21-1]  wird aufgehoben.
 
 [^art_21-1]: V XVI 1173 (SRL Nr. 840)
 

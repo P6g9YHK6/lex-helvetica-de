@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 37 Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen 
 
-## vom 6. Mai 2003* (Stand 1. Januar 2010)
+## vom 6. Mai 2003* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_januar_2010-1] , auf Antrag der Staatskanzlei,
+gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_januar_2011-1] , auf Antrag der Staatskanzlei,
 
 beschliesst:
 
-[^vom_6_mai_2003_stand_1_januar_2010-1]: SRL Nr. 20
+[^vom_6_mai_2003_stand_1_januar_2011-1]: SRL Nr. 20
 
 ## I. Allgemeine Aufgaben
 
@@ -129,10 +129,7 @@ Dienstaufsicht:
 - 12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin[^art_8-14]
 - 13. Regierungsstatthalter und -statthalterinnen
 - 14. Schlichtungsbehörde für Miete und Pacht
-- 15. Staatsanwaltschaft unterstellt:
-- Amtsstatthalterämter
-- Jugendanwaltschaft
-- Kantonales Untersuchungsrichteramt[^art_8-15]
+- 15. Staatsanwaltschaft[^art_8-15]
 
 f. Staatskanzlei administrativ zugeordnet:
 
@@ -153,7 +150,7 @@ f. Staatskanzlei administrativ zugeordnet:
 [^art_8-12]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
 [^art_8-13]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
 [^art_8-14]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
-[^art_8-15]: Gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde Unterabsatz e neu gefasst. 
+[^art_8-15]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 [^art_8-16]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
 
 ## IV. Schlussbestimmungen
