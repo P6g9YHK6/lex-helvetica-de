@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VI A/1/2](VI%20A-1-2%20Gesetz%20%C3%BCber%20den%20Finanzhaushalt%20des%20Kantons%20Glarus%20und%20seiner%20Gemeinden%20%28Finanzhaushaltgesetz%29.md) | Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden | Finanzhaushaltgesetz | 1994-01-01 | 2011-01-01 |
+| [VI A/1/2/1](VI%20A-1-2-1%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20des%20Kantons%20Glarus%20und%20seiner%E2%80%A6%20%28Finanzhaushaltverordnung%3B%20FHV%29.md) | Verordnung über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden | Finanzhaushaltverordnung; FHV | 2011-01-01 | 2011-01-01 |
