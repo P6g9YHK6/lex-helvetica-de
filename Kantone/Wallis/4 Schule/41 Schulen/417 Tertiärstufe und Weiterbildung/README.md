@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [417.104](417.104%20Beschluss%20%C3%BCber%20die%20Schulgelder%2C%20welche%20von%20Studenten%20der%20h%C3%B6heren%20Berufsfachschulen%20erhoben%20werden.md) | Beschluss über die Schulgelder, welche von Studenten der höheren Berufsfachschulen erhoben werden |  | 2003-09-01 | 2010-10-01 |
 | [417.22](417.22%20Gesetz%20%C3%BCber%20die%20Schaffung%20eines%20sozialp%C3%A4dagogischen%20Ausbildungszentrums.md) | Gesetz über die Schaffung eines sozialpädagogischen Ausbildungszentrums |  | 1989-02-01 | 1989-02-01 |
 | [417.4](417.4%20Weiterbildungsgesetz%20%28WBG%29.md) | Weiterbildungsgesetz | WBG | 2001-07-01 | 2001-07-01 |
+| [417.400](417.400%20Beschluss%20%C3%BCber%20die%20Modalit%C3%A4ten%20der%20Finanzierung%20f%C3%BCr%20den%20Erhalt%20eines%20Titels%20der%20beruflichen%E2%80%A6.md) | Beschluss über die Modalitäten der Finanzierung für den Erhalt eines Titels der beruflichen Grundbildung für Erwachsene |  | 2011-01-01 | 2011-01-01 |
 | [417.401](417.401%20Reglement%20%C3%BCber%20die%20Anerkennung%20und%20die%20Unterst%C3%BCtzung%20der%20Weiterbildung%20Erwachsener.md) | Reglement über die Anerkennung und die Unterstützung der Weiterbildung Erwachsener |  | 2002-10-25 | 2002-10-25 |
 | [417.403](417.403%20Reglement%20%C3%BCber%20die%20institutionelle%20Anerkennung%20und%20die%20Validierung%20erworbener%20F%C3%A4higkeiten%20%28RIA%29.md) | Reglement über die institutionelle Anerkennung und die Validierung erworbener Fähigkeiten | RIA | 2007-01-01 | 2007-01-01 |
 | [417.405](417.405%20Reglement%20%C3%BCber%20Finanzhilfen%20im%20Rahmen%20des%20Verfahrens%20zur%20Validierung%20der%20erworbenen%20Kenntnisse.md) | Reglement über Finanzhilfen im Rahmen des Verfahrens zur Validierung der erworbenen Kenntnisse |  | 2007-01-01 | 2007-01-01 |
