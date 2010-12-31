@@ -3,7 +3,7 @@ canton: "LU"
 nr: "833"
 title: "Vollzugsverordnung zum Bundesgesetz über die Betäubungsmittel"
 link: "https://srl.lu.ch/app/de/texts_of_law/833"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "2013-12-03"
 in_force_since: "2003-04-30"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 833 Vollzugsverordnung zum Bundesgesetz über die Betäubungsmittel 
 
-## vom 27. Dezember 1976* (Stand 1. Januar 2010)
+## vom 27. Dezember 1976* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-in Vollziehung des Bundesgesetzes über die Betäubungsmittel vom 3. Oktober 1951[^vom_27_dezember_1976_stand_1_januar_2010-1] (BetMG) und der eidgenössischen Vollziehungsverordnung vom 4. März 1952[^vom_27_dezember_1976_stand_1_januar_2010-2] (eidg. VV), gestützt auf § 2 des Gesetzes über das Gesundheitswesen vom 25. Juni 1923[^vom_27_dezember_1976_stand_1_januar_2010-3], auf Antrag des Sanitätsdepartementes,
+in Vollziehung des Bundesgesetzes über die Betäubungsmittel vom 3. Oktober 1951[^vom_27_dezember_1976_stand_1_januar_2011-1] (BetMG) und der eidgenössischen Vollziehungsverordnung vom 4. März 1952[^vom_27_dezember_1976_stand_1_januar_2011-2] (eidg. VV), gestützt auf § 2 des Gesetzes über das Gesundheitswesen vom 25. Juni 1923[^vom_27_dezember_1976_stand_1_januar_2011-3], auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
 
-[^vom_27_dezember_1976_stand_1_januar_2010-1]: SR 812.121
-[^vom_27_dezember_1976_stand_1_januar_2010-2]: SR 812.121.1
-[^vom_27_dezember_1976_stand_1_januar_2010-3]: G X 532
+[^vom_27_dezember_1976_stand_1_januar_2011-1]: SR 812.121. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_27_dezember_1976_stand_1_januar_2011-2]: SR 812.121.1
+[^vom_27_dezember_1976_stand_1_januar_2011-3]: G X 532
 
 ## I. Zuständigkeit
 
@@ -117,9 +117,12 @@ Gebühren Die Höhe der Gebühren für kantonale Bewilligungen, besondere Verfü
 
 <sup>1</sup> Übertretungen der §§ 4 Abs. 1 und 3, 5 und 6 dieser Verordnung werden mit Busse bestraft. Vorbehalten bleiben die Strafbestimmungen des Bundesgesetzes über die Betäubungsmittel.[^art_9-1]
 
-<sup>2</sup> Die Strafverfolgung richtet sich nach den Bestimmungen des Gesetzes über die Strafprozessordnung (Art. 28 und 34 Abs. 1d BetMG).
+<sup>2</sup> Die Strafverfolgung richtet sich nach den Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^art_9-2] und des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^art_9-3] (Art. 28 und 34 Abs. 1d BetMG).[^art_9-4]
 
 [^art_9-1]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+[^art_9-2]: SR 312.0 (AS 2010 1881)
+[^art_9-3]: SRL Nr. 260 (G 2010 129)
+[^art_9-4]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### § 10[^art_10-1] <a id="art-10"></a>
 
