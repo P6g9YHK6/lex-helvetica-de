@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [781.200](781.200%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Schutz%20von%20Umwelt%E2%80%A6%20%28EG%20Umweltrecht%2C%20EG%20UWR%29.md) | Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer | EG Umweltrecht, EG UWR | 2008-09-01 | 2008-09-01 |
+| [781.200](781.200%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Schutz%20von%20Umwelt%E2%80%A6%20%28EG%20Umweltrecht%2C%20EG%20UWR%29.md) | Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer | EG Umweltrecht, EG UWR | 2008-09-01 | 2011-01-01 ([AG 2019/7-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1391/pdf_file)) |
 | [781.211](781.211%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Schutz%20von%20Umwelt%E2%80%A6%20%28V%20EG%20UWR%29.md) | Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer | V EG UWR | 2008-09-01 | 2011-01-01 |
 | [781.313](781.313%20Verordnung%20%C3%BCber%20Massnahmen%20bei%20ausserordentlich%20hohen%20Luftbelastungen%20durch%E2%80%A6%20%28Feinstaubverordnung%29.md) | Verordnung über Massnahmen bei ausserordentlich hohen Luftbelastungen durch Feinstaub | Feinstaubverordnung | 2007-01-15 | 2010-03-31 |
