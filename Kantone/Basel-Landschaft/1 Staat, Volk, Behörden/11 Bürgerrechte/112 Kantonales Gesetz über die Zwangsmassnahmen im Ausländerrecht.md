@@ -3,229 +3,190 @@ canton: "BL"
 nr: "112"
 title: "Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht"
 link: "https://bl.clex.ch/app/de/texts_of_law/112"
-version_date: "2006-01-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "1996-05-20"
 in_force_since: "2006-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+# Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+Vom 20.05.1996 (Stand 01.01.2011)
 
-# Erlasstitel Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht
+Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
-SGS-Nr. 112
+[^preamble-1]: In der Volksabstimmung vom 22. September 1996 angenommen.
 
-GS-Nr. 32.581
+## 1 Geltungsbereich und zuständige Behörden
 
-Erlassdatum 20. Mai 1996 (Landratsgeschäft 1996/032, Traktandum 3)
+### § 1 Geltungsbereich <a id="art-1"></a>
 
-In Kraft seit 1. Februar 1997
+<sup>1</sup> Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über die Zwangsmassnahmen im Ausländerrecht (Bundesgesetzgebung).
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+### § 2 Zuständige kantonale Behörde <a id="art-2"></a>
 
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 03.11.2005 | 35.878 | 01.01.2006 |
-| 22.02.2001 | 34.179 | 01.04.2002 | LRV 2000/090, Traktandum 3 |
+<sup>1</sup> Das Amt für Migration, Integration und Bürgerrecht ist die zuständige kantonale Behörde im Sinne der Bundesgesetzgebung.
 
-1
-
-## Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht
-
-Vom 20. Mai 1996[^kantonales_gesetz-1]
-
-GS 32.581
-
-Der Landrat des Kantons Basel-Landschaft beschliesst:
-
-[^kantonales_gesetz-1]: In der Volksabstimmung vom 22. September 1996 angenommen
-
-### 1. Geltungsbereich und zuständige Behörden
-
-#### § 1 Geltungsbereich <a id="art-1"></a>
-
-Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über die Zwangsmassnahmen im Ausländerrecht (Bundesgesetzgebung).
-
-#### § 2[^art_2-1] Zuständige kantonale Behörde <a id="art-2"></a>
-
-Das Amt für Migration ist die zuständige kantonale Behörde im Sinne der Bundesgesetzgebung.
-
-[^art_2-1]: Fassung vom 3. November 2005 (GS 35.878), in Kraft seit 1. Januar 2006.
-
-#### § 3[^art_3-1] Zuständige kantonale richterliche Behörde <a id="art-3"></a>
+### § 3 Zuständige kantonale richterliche Behörde <a id="art-3"></a>
 
 <sup>1</sup> Das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts ist die zuständige kantonale richterliche Behörde im Sinne der Bundesgesetzgebung.
 
-<sup>2</sup> Das Präsidium kann diese Funktion auch auf andere Abteilungsmitglieder sowie auf jene Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts übertragen, die vom Landrat als Einzelrichterin oder Einzelrichter für Zwangsmassnahmen im Ausländerrecht gewählt wurden.[^art_3-2]
+<sup>2</sup> Das Präsidium kann diese Funktion auch auf andere Abteilungsmitglieder sowie auf jene Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts übertragen, die vom Landrat als Einzelrichterin oder Einzelrichter für Zwangsmassnahmen im Ausländerrecht gewählt wurden.
 
-[^art_3-1]: Fassung vom 22. Februar 2001 (GS 34.179), in Kraft seit 1. April 2002.
-[^art_3-2]: Fassung vom 3. November 2005 (GS 35.878), in Kraft seit 1. Januar 2006.
+## 2 Verfahren
 
-### 2. Verfahren
+### § 4 Verfahren beim Amt für Migration, Integration und Bürgerrecht <a id="art-4"></a>
 
-#### § 4[^art_4-1] Verfahren beim Amt für Migration <a id="art-4"></a>
+<sup>1</sup> Liegt ein Haftgrund im Sinne der Bundesgesetzgebung vor, kann das Amt für Migration, Integration und Bürgerrecht die Polizei Basel-Landschaft beauftragen, die betreffende Person vorläufig festzunehmen und sie zur Befragung dem Amt für Migration, Integration und Bürgerrecht zuzuführen.
 
-<sup>1</sup> Liegt ein Haftgrund im Sinne der Bundesgesetzgebung vor, kann das Amt für 2
+<sup>2</sup> Befindet sich die vorläufig festzunehmende Person bereits auf dem Amt für Migration, Integration und Bürgerrecht, kann sie vom Amt für Migration, Integration und Bürgerrecht bis zum Eintreffen der Polizei festgehalten werden.
 
-Migration die Polizei Basel-Landschaft beauftragen, die betreffende Person vorläufig festzunehmen und sie zur Befragung dem Amt für Migration zuzuführen.
-
-<sup>2</sup> Befindet sich die vorläufig festzunehmende Person bereits auf dem Amt für Migration, kann sie vom Amt für Migration bis zum Eintreffen der Polizei festgehalten werden.
-
-<sup>3</sup> Das Amt für Migration ordnet nach erfolgter Befragung der vorläufig festgenommenen Person die Vorbereitungs- oder Ausschaffungshaft in Form des Haftbefehls an.
+<sup>3</sup> Das Amt für Migration, Integration und Bürgerrecht ordnet nach erfolgter Befragung der vorläufig festgenommenen Person die Vorbereitungs- oder Ausschaffungshaft in Form des Haftbefehls an.
 
 <sup>4</sup> Der Haftbefehl enthält:
 
-a. den Namen und soweit möglich den Wohnort oder Aufenthaltsort der zu verhaftenden Person;
+- a. den Namen und, soweit möglich, den Wohnort oder Aufenthaltsort der zu verhaftenden Person;
+- b. den Haftgrund;
+- c. die ausführliche Begründung für die Verhaftung;
+- d. die Rechte der verhafteten Person, insbesondere das Recht, einen Rechtsbeistand beizuziehen.
 
-b. den Haftgrund;
+<sup>5</sup> Das Amt für Migration, Integration und Bürgerrecht kann gegenüber der betroffenen Person erkennungsdienstliche Massnahmen gemäss den Voraussetzungen des Polizeigesetzes anordnen.
 
-c. die ausführliche Begründung für die Verhaftung;
+### § 5 Benachrichtigung <a id="art-5"></a>
 
-d. die Rechte der verhafteten Person, insbesondere das Recht, einen Rechtsbeistand beizuziehen.
+<sup>1</sup> Das Amt für Migration, Integration und Bürgerrecht sorgt dafür, dass eine von dem oder der Verhafteten bezeichnete Person in der Schweiz umgehend benachrichtigt wird.
 
-<sup>5</sup> Das Amt für Migration kann gegenüber der betroffenen Person erkennungsdienstliche Massnahmen gemäss den Voraussetzungen des Polizeigesetzes anordnen.
+### § 6 … <a id="art-6"></a>
 
-[^art_4-1]: Fassung vom 3. November 2005 (GS 35.878), in Kraft seit 1. Januar 2006.
+### § 7 Haftüberprüfung <a id="art-7"></a>
 
-#### § 5[^art_5-1] Benachrichtigung <a id="art-5"></a>
+<sup>1</sup> Das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts überprüft die Haftanordnung.
 
-Das Amt für Migration sorgt dafür, dass eine von dem oder der Verhafteten bezeichnete Person in der Schweiz umgehend benachrichtigt wird.
+<sup>2</sup> Die Akten des Amts für Migration, Integration und Bürgerrecht dienen als Grundlage für die Überprüfung der Haftanordnung.
 
-[^art_5-1]: Fassung vom 3. November 2005 (GS 35.878), in Kraft seit 1. Januar 2006.
+<sup>3</sup> Kommt das Präsidium zum Schluss, dass die Voraussetzungen der Haft nicht erfüllt sind, ordnet es unverzüglich die Freilassung der inhaftierten Person an.
 
-#### § 6 Verfahren beim Statthalteramt <a id="art-6"></a>
+### § 8 Verlängerung der Ausschaffungshaft <a id="art-8"></a>
 
-<sup>1</sup> Personen, die sich in Vorbereitungs- oder Ausschaffungshaft befinden, haben Anspruch, innert 24 Stunden seit der Verhaftung persönlich vom Statthalteramt angehört zu werden.
+<sup>1</sup> Sind die Voraussetzungen der Ausschaffungshaft nach Ablauf von längstens 3 Monaten weiterhin erfüllt, entscheidet das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts auf Antrag des Amts für Migration, Integration und Bürgerrecht über eine Verlängerung.
 
-<sup>2</sup> Zuständig für die Anhörung ist das Statthalteramt am Wohnsitz, oder bei nicht sofort feststellbarem Wohnsitz, am Aufenthaltsort der verhafteten Person.
+<sup>2</sup> Der Antrag des Amts für Migration, Integration und Bürgerrecht muss mindestens 4 Arbeitstage vor Ablauf der bewilligten Haft beim Präsidium eingereicht werden.
 
-<sup>3</sup> Über die Anhörung wird ein Protokoll geführt.
+### § 9 Haftentlassungsgesuche <a id="art-9"></a>
 
-<sup>4</sup> Das Statthalteramt ist für die Durchführung des rechtlichen Gehörs nicht an Weisungen der vorgesetzten Behörden gebunden.
+<sup>1</sup> Die inhaftierte Person kann beim Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts gemäss den Bestimmungen der Bundesgesetzgebung Haftentlassungsgesuche einreichen.
 
-#### § 7 Haftüberprüfung <a id="art-7"></a>
-
-<sup>1</sup> Das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts überprüft die Haftanordnung.[^art_7-1]
-
-<sup>2</sup> Die Akten des Amts für Migration und das Anhörungsprotokoll des Statthalteramts dienen als Grundlage für die Überprüfung der Haftanordnung.[^art_7-2] Kommt das Präsidium zum Schluss, dass die Voraussetzungen der Haft nicht erfüllt sind, ordnet es unverzüglich die Freilassung der inhaftierten Person an.[^art_7-3]
-
-[^art_7-1]: Fassung vom 22. Februar 2001 (GS 34.179), in Kraft seit 1. April 2002.
-[^art_7-2]: Fassung vom 3. November 2005 (GS 35.878), in Kraft seit 1. Januar 2006.
-[^art_7-3]: Fassung vom 22. Februar 2001 (GS 34.179), in Kraft seit 1. April 2002.
-
-#### § 8[^art_8-1] Verlängerung der Ausschaffungshaft <a id="art-8"></a>
-
-<sup>1</sup> Sind die Voraussetzungen der Ausschaffungshaft nach Ablauf von längstens drei Monaten weiterhin erfüllt, entscheidet das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts auf Antrag des Amts für Migration über eine Verlängerung.
-
-<sup>2</sup> Der Antrag des Amts für Migration muss mindestens vier Arbeitstage vor Ablauf der bewilligten Haft beim Präsidium eingereicht werden.
-
-[^art_8-1]: Fassung vom 3. November 2005 (GS 35.878), in Kraft seit 1. Januar 2006.
-
-#### § 9[^art_9-1] Haftentlassungsgesuche <a id="art-9"></a>
-
-Die inhaftierte Person kann beim Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts gemäss den Bestimmungen der Bundesgesetzgebung Haftentlassungsgesuche einreichen.
-
-[^art_9-1]: Fassung vom 22. Februar 2001 (GS 34.179), in Kraft seit 1. April 2002.
-
-#### § 10 Gemeinsame Bestimmungen <a id="art-10"></a>
+### § 10 Gemeinsame Bestimmungen <a id="art-10"></a>
 
 <sup>1</sup> Soweit es die sprachliche Verständigung erfordert, zieht die zuständige Behörde einen Übersetzer oder eine Übersetzerin bei.
 
-<sup>2</sup> Das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts führt vor jedem Entscheid in Anwesenheit der verhafteten Person, des allfälligen Rechtsvertreters oder der allfälligen Rechtsvertreterin sowie eines Vertreters oder einer Vertreterin des Amts für Migration eine mündliche Verhandlung durch.[^art_10-1]
+<sup>2</sup> Das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts führt vor jedem Entscheid in Anwesenheit der verhafteten Person, des allfälligen Rechtsvertreters oder der allfälligen Rechtsvertreterin sowie eines Vertreters oder einer Vertreterin des Amts für Migration, Integration und Bürgerrecht eine mündliche Verhandlung durch.
 
-<sup>3</sup> Der Entscheid des Präsidiums ist, unter Vorbehalt der Rechtsmittel des Bundes, endgültig.[^art_10-2]
+<sup>3</sup> Der Entscheid des Präsidiums ist, unter Vorbehalt der Rechtsmittel des Bundes, endgültig.
 
-[^art_10-1]: Fassung vom 3. November 2005 (GS 35.878), in Kraft seit 1. Januar 2006.
-[^art_10-2]: Fassung vom 22. Februar 2001 (GS 34.179), in Kraft seit 1. April 2002.
+### § 11 Kosten, unentgeltlicher Rechtsbeistand <a id="art-11"></a>
 
-#### § 11 Kosten, unentgeltlicher Rechtsbeistand <a id="art-11"></a>
+<sup>1</sup> Das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts ordnet von Amts wegen einen Rechtsbeistand an, soweit dies zur Wahrung der Rechte der betroffenen Person erforderlich ist.
 
-<sup>1</sup> Das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts ordnet von Amtes wegen einen Rechtsbeistand an, soweit dies zur Wahrung der Rechte der betroffenen Person erforderlich ist.[^art_11-1]
-
-<sup>2</sup> Sofern der betroffenen Partei die nötigen Mittel fehlen, werden für das Verfahren vor dem Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts keine Kosten erhoben, und der Rechtsbeistand ist für die betreffende Partei unentgeltlich.[^art_11-2]
+<sup>2</sup> Sofern der betroffenen Partei die nötigen Mittel fehlen, werden für das Verfahren vor dem Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts keine Kosten erhoben, und der Rechtsbeistand ist für die betreffende Partei unentgeltlich.
 
 <sup>3</sup> Verfügt ein Rechtsbeistand über kein Anwaltspatent, kann ihm eine Umtriebsentschädigung zugesprochen werden.
 
-[^art_11-1]: Fassung vom 22. Februar 2001 (GS 34.179), in Kraft seit 1. April 2002.
-[^art_11-2]: Fassung vom 22. Februar 2001 (GS 34.179), in Kraft seit 1. April 2002.
+## 3 Vollzug der Vorbereitungs- und Ausschaffungshaft, Rechtsschutz
 
-### 3. Vollzug der Vorbereitungs- und Ausschaffungshaft, Rechtsschutz
-
-#### § 12 Grundsatz <a id="art-12"></a>
+### § 12 Grundsatz <a id="art-12"></a>
 
 <sup>1</sup> Beim Vollzug der Vorbereitungs- und Ausschaffungshaft ist die Menschenwürde der inhaftierten Person zu wahren.
 
-<sup>2</sup> Ihre Persönlichkeitsrechte dürfen nur soweit beschränkt werden, als es der Zweck der Haft und die Aufrechterhaltung des Betriebs der Haftanstalt erfordern.
+<sup>2</sup> Ihre Persönlichkeitsrechte dürfen nur so weit beschränkt werden, als es der Zweck der Haft und die Aufrechterhaltung des Betriebs der Haftanstalt erfordern.
 
 <sup>3</sup> Für Personen in Vorbereitungs- und Ausschaffungshaft gilt ein freieres Haftregime als für Personen in Untersuchungshaft oder im Strafvollzug.
 
-#### § 13 Rechte der inhaftierten Person <a id="art-13"></a>
+### § 13 Rechte der inhaftierten Person <a id="art-13"></a>
 
 <sup>1</sup> Die inhaftierte Person kann im Rahmen der Anstaltsordnung insbesondere:
 
-a. unbewacht Besuche empfangen,
-
-b. unbewacht telephonieren,
-
-c. unbeschränkt Briefe empfangen und Briefe versenden,
-
-d. soziale Kontakte zu anderen Häftlingen unter gleichem Haftregime pflegen.
+- a. unbewacht Besuche empfangen;
+- b. unbewacht telephonieren;
+- c. unbeschränkt Briefe empfangen und Briefe versenden;
+- d. soziale Kontakte zu anderen Häftlingen unter gleichem Haftregime pflegen.
 
 <sup>2</sup> Die inhaftierte Person ist nicht zu Arbeit verpflichtet.
 
-#### § 14 Rechtsschutz <a id="art-14"></a>
+### § 14 Rechtsschutz <a id="art-14"></a>
 
-<sup>1</sup> Die inhaftierte Person kann innert zehn Tagen gegen Handlungen der Vollzugsorgane beim Regierungsrat Beschwerde erheben.
+<sup>1</sup> Die inhaftierte Person kann innert 10 Tagen gegen Handlungen der Vollzugsorgane beim Regierungsrat Beschwerde erheben.
 
 <sup>2</sup> Der Lauf der Beschwerdefrist und die Beschwerdeerhebung haben keine aufschiebende Wirkung.
 
 <sup>3</sup> Die Bestimmungen des Verwaltungsverfahrensgesetzes gelten sinngemäss.
 
-### 4. Ein- und Ausgrenzung, Durchsuchung
+## 4 Ein- und Ausgrenzung, Durchsuchung
 
-#### § 15 Ein- und Ausgrenzung <a id="art-15"></a>
+### § 15 Ein- und Ausgrenzung <a id="art-15"></a>
 
-<sup>1</sup> Soweit die Voraussetzungen der Bundesgesetzgebung erfüllt sind, kann das Amt für Migration gegenüber einer ausländischen Person die Ein- oder die Ausgrenzung anordnen.[^art_15-1]
+<sup>1</sup> Soweit die Voraussetzungen der Bundesgesetzgebung erfüllt sind, kann das Amt für Migration, Integration und Bürgerrecht gegenüber einer ausländischen Person die Ein- oder die Ausgrenzung anordnen.
 
-<sup>2</sup> Die ausländische Person kann gegen die Verfügung des Amts für Migration innert zehn Tagen beim Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts Beschwerde erheben.[^art_15-2]
+<sup>2</sup> Die ausländische Person kann gegen die Verfügung des Amts für Migration, Integration und Bürgerrecht innert 10 Tagen beim Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts Beschwerde erheben.
 
-<sup>3</sup> § 10 Absätze 1 und 3 sowie § 11 dieses Gesetzes gelten auch für das Verfahren der Ein- und Ausgrenzung. 5
+<sup>3</sup> § 10 Abs. 1 und 3 sowie § 11 dieses Gesetzes gelten auch für das Verfahren der Ein- und Ausgrenzung.
 
-Der Entscheid des Präsidiums der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts ist, unter Vorbehalt der Rechtsmittel des Bundes, endgültig.[^art_15-3]
+<sup>4</sup> Der Entscheid des Präsidiums der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts ist, unter Vorbehalt der Rechtsmittel des Bundes, endgültig.
 
-[^art_15-1]: Fassung vom 3. November 2005 (GS 35.878), in Kraft seit 1. Januar 2006.
-[^art_15-2]: Fassung vom 3. November 2005 (GS 35.878), in Kraft seit 1. Januar 2006.
-[^art_15-3]: Fassung vom 22. Februar 2001 (GS 34.179), in Kraft seit 1. April 2002.
+### § 16 Durchsuchung <a id="art-16"></a>
 
-#### § 16 Durchsuchung <a id="art-16"></a>
-
-<sup>1</sup> Die Durchsuchung einer ausländischen Person sowie ihrer Sachen während eines Aus- oder Wegweisungsverfahrens erfolgt im Auftrag des Amts für Migration durch die Polizei Basel-Landschaft. Das Amt für Migration kann die Durchsuchung der Sachen selbst durchführen, wenn diese Massnahme zum Schutze der Mitarbeitenden geboten erscheint.[^art_16-1]
+<sup>1</sup> Die Durchsuchung einer ausländischen Person sowie ihrer Sachen während eines Aus- oder Wegweisungsverfahrens erfolgt im Auftrag des Amts für Migration, Integration und Bürgerrecht durch die Polizei Basel-Landschaft. Das Amt für Migration, Integration und Bürgerrecht kann die Durchsuchung der Sachen selbst durchführen, wenn diese Massnahme zum Schutze der Mitarbeitenden geboten erscheint.
 
 <sup>2</sup> Der Lauf der Beschwerdefrist und die Beschwerdeeinreichung haben keine aufschiebende Wirkung.
 
-<sup>3</sup> Das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts kann die Polizei Basel-Landschaft mit der Durchsuchung einer Wohnung oder anderer Räume beauftragen.[^art_16-2]
+<sup>3</sup> Das Präsidium der Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts kann die Polizei Basel-Landschaft mit der Durchsuchung einer Wohnung oder anderer Räume beauftragen.
 
-<sup>4</sup> Die Durchsuchungsanordnung des Präsidiums ist, unter Vorbehalt der Rechtsmittel des Bundes, endgültig.[^art_16-3]
+<sup>4</sup> Die Durchsuchungsanordnung des Präsidiums ist, unter Vorbehalt der Rechtsmittel des Bundes, endgültig.
 
-[^art_16-1]: Fassung vom 3. November 2005 (GS 35.878), in Kraft seit 1. Januar 2006.
-[^art_16-2]: Fassung vom 22. Februar 2001 (GS 34.179), in Kraft seit 1. April 2002.
-[^art_16-3]: Fassung vom 22. Februar 2001 (GS 34.179), in Kraft seit 1. April 2002.
+## 5 Schlussbestimmungen
 
-### 5. Schlussbestimmungen
+### § 17 Aufhebung bisherigen Rechts <a id="art-17"></a>
 
-#### § 17 Aufhebung bisherigen Rechts <a id="art-17"></a>
+<sup>1</sup> Die Verordnung zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht vom 13. Juni 1995[^art_17-1] wird aufgehoben.
 
-Die Verordnung vom 13. Juni 1995[^art_17-1] zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht wird aufgehoben.
+[^art_17-1]: GS 32.191, SGS 112.12
 
-[^art_17-1]: GS 32.191, SGS 112,12
+### § 18 Inkrafttreten <a id="art-18"></a>
 
-#### 6
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_18-1]
 
-##### § 18 Inkrafttreten <a id="art-18"></a>
+[^art_18-1]: Vom Regierungsrat am 15. Oktober 1996 auf 1. Februar 1997 in Kraft gesetzt.
 
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
+Fundstelle: GS 32.581
 
-<sup>6</sup> Vom Regierungsrat am 15. Oktober 1996 auf 1. Februar 1997 in Kraft gesetzt.
+## Anhänge
+
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/23385)
+
+## Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 20.05.1996 | 01.02.1997 | Erlass | Erstfassung | GS 32.581 |
+| 22.02.2001 | 01.04.2002 | § 3 | totalrevidiert | GS 34.179 |
+| 22.02.2001 | 01.04.2002 | § 7 Abs. 1 | geändert | GS 34.179 |
+| 22.02.2001 | 01.04.2002 | § 7 Abs. 3 | geändert | GS 34.179 |
+| 22.02.2001 | 01.04.2002 | § 9 | totalrevidiert | GS 34.179 |
+| 22.02.2001 | 01.04.2002 | § 10 Abs. 3 | geändert | GS 34.179 |
+| 22.02.2001 | 01.04.2002 | § 11 Abs. 1 | geändert | GS 34.179 |
+| 22.02.2001 | 01.04.2002 | § 11 Abs. 2 | geändert | GS 34.179 |
+| 22.02.2001 | 01.04.2002 | § 15 Abs. 4 | geändert | GS 34.179 |
+| 22.02.2001 | 01.04.2002 | § 16 Abs. 3 | geändert | GS 34.179 |
+| 22.02.2001 | 01.04.2002 | § 16 Abs. 4 | geändert | GS 34.179 |
+| 03.11.2005 | 01.01.2006 | § 2 | totalrevidiert | GS 35.878 |
+| 03.11.2005 | 01.01.2006 | § 3 Abs. 2 | geändert | GS 35.878 |
+| 03.11.2005 | 01.01.2006 | § 4 | totalrevidiert | GS 35.878 |
+| 03.11.2005 | 01.01.2006 | § 5 | totalrevidiert | GS 35.878 |
+| 03.11.2005 | 01.01.2006 | § 8 | totalrevidiert | GS 35.878 |
+| 03.11.2005 | 01.01.2006 | § 10 Abs. 2 | geändert | GS 35.878 |
+| 03.11.2005 | 01.01.2006 | § 15 Abs. 1 | geändert | GS 35.878 |
+| 03.11.2005 | 01.01.2006 | § 15 Abs. 2 | geändert | GS 35.878 |
+| 03.11.2005 | 01.01.2006 | § 16 Abs. 1 | geändert | GS 35.878 |
+| 12.03.2009 | 01.01.2011 | § 6 | aufgehoben | GS 37.94 |
+| 12.03.2009 | 01.01.2011 | § 7 Abs. 2 | geändert | GS 37.94 |
