@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [V D/1](V%20D-1%20Sachversicherungsgesetz%20%28Sachversicherungsgesetz%2C%20SachVG%29.md) | Sachversicherungsgesetz | Sachversicherungsgesetz, SachVG | 2002-07-01 | 2009-01-01 |
+| [V D/1](V%20D-1%20Gesetz%20%C3%BCber%20die%20Kantonale%20Sachversicherung%20Glarus%20--%20V%20D-1-1%20%28Sachversicherungsgesetz%2C%20SachVG%29.md) | Gesetz über die Kantonale Sachversicherung Glarus --> V D/1/1 | Sachversicherungsgesetz, SachVG | 2002-07-01 | 2011-01-01 |
 | [V D/1/2](V%20D-1-2%20Verordnung%20zum%20Sachversicherungsgesetz.md) | Verordnung zum Sachversicherungsgesetz |  | 1995-01-01 | 2006-05-07 |
 | [V D/1/3](V%20D-1-3%20Pr%C3%A4mientarif%20f%C3%BCr%20die%20Geb%C3%A4udeversicherung.md) | Prämientarif für die Gebäudeversicherung |  | 1997-01-01 | 1997-01-01 |
 | [V D/1/4](V%20D-1-4%20Gesch%C3%A4ftsreglement%20der%20kantonalen%20Sachversicherung%20%28Gesch%C3%A4ftsreglement%20KSV%29.md) | Geschäftsreglement der kantonalen Sachversicherung | Geschäftsreglement KSV | 1989-03-28 | 2006-05-07 |
