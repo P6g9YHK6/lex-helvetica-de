@@ -4,7 +4,7 @@ nr: "501"
 title: "Gesetz über die Gymnasialbildung"
 short: "GymBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/501"
-version_date: "2008-08-01"
+version_date: "2011-01-01"
 type: "Gesetz"
 adopted: "2001-02-12"
 in_force_since: "2001-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 501 Gesetz über die Gymnasialbildung 
 
-## vom 12. Februar 2001* (Stand 1. August 2008)
+## vom 12. Februar 2001 * (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_12_februar_2001_stand_1_august_2008-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_12_februar_2001_stand_1_januar_2011-1] ,
 
 beschliesst:
 
-[^vom_12_februar_2001_stand_1_august_2008-1]: GR 1997 1383
+[^vom_12_februar_2001_stand_1_januar_2011-1]: GR 1997 1383
 
 ## I. Allgemeines
 
@@ -276,13 +276,9 @@ Bildungs- und Kulturdepartement Das Bildungs- und Kulturdepartement a. ist dafü
 
 [^art_28-1]: Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
 
-### § 29 Kommission für Erziehungs- und Bildungsfragen <a id="art-29"></a>
+### § 29[^art_29-1] <a id="art-29"></a>
 
-<sup>1</sup> Der Regierungsrat wählt eine Kommission für Erziehungs- und Bildungsfragen, die den Regierungsrat und das Bildungs- und Kulturdepartement im gesamten Bereich des Erziehungs- und Bildungswesens berät.
-
-<sup>2</sup> Der Kommission gehören mindestens neun Mitglieder aller Bildungsstufen aus den Bereichen Unterrichtspraxis und Erziehungswissenschaften sowie aus den Kreisen der Aufsichtsorgane, der Erziehungsberechtigten und der abnehmenden Schulen und Institutionen an.
-
-<sup>3</sup> Der Regierungsrat regelt die einzelnen Aufgaben in einer Verordnung und durch Beschlüsse. 12
+[^art_29-1]: Aufgehoben durch Gesetz über die Aufhebung der Kommission für Erziehungs- und Bildungsfragen vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 188). 
 
 ## IX. Private Anbieterinnen
 
@@ -294,7 +290,7 @@ Begriff Private Anbieterinnen sind Schulen und Institutionen mit einer privaten 
 
 <sup>1</sup> Der Kanton kann im Rahmen der finanziellen Möglichkeiten private Anbieterinnen unterstützen, sich an privaten Trägerschaften beteiligen oder privaten Anbieterinnen Aufgaben übertragen.
 
-<sup>2</sup> Der Kanton kann Maturitätsdiplome von Schulen privater Anbieterinnen anerkennen.
+<sup>2</sup> Der Kanton kann Maturitätsdiplome von Schulen privater Anbieterinnen anerkennen. 12
 
 ### § 32 Pflichten <a id="art-32"></a>
 
@@ -318,7 +314,7 @@ Begriff Private Anbieterinnen sind Schulen und Institutionen mit einer privaten 
 
 <sup>3</sup> Für fakultative Unterrichtsangebote können Schulgelder erhoben werden.
 
-<sup>4</sup> Der Regierungsrat legt die Schulgelder in einer Verordnung fest. 13
+<sup>4</sup> Der Regierungsrat legt die Schulgelder in einer Verordnung fest.
 
 ### § 35 Gebühren <a id="art-35"></a>
 
@@ -330,7 +326,7 @@ Begriff Private Anbieterinnen sind Schulen und Institutionen mit einer privaten 
 
 <sup>1</sup> Die Gemeinden leisten an die Betriebskosten der Kantonsschulen und der privaten Gymnasien einen Beitrag pro Lernende und Lernenden während der obligatorischen Schulzeit.
 
-<sup>2</sup> Der Regierungsrat legt die Höhe in einer Verordnung fest.
+<sup>2</sup> Der Regierungsrat legt die Höhe in einer Verordnung fest. 13
 
 ### § 37 Kantonsbeiträge <a id="art-37"></a>
 
@@ -354,7 +350,7 @@ Begriff Private Anbieterinnen sind Schulen und Institutionen mit einer privaten 
 
 <sup>2</sup> Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege[^art_39-1] nicht ausschliesst.
 
-<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_39-2] . 14
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_39-2] .
 
 [^art_39-1]: SRL Nr. 40
 [^art_39-2]: SRL Nr. 40
@@ -363,11 +359,11 @@ Begriff Private Anbieterinnen sind Schulen und Institutionen mit einer privaten 
 
 ### § 40 Aufhebung des Erziehungsgesetzes <a id="art-40"></a>
 
-<sup>1</sup> Die §§ 48–54, 55, 121 und 141 Absatz 2 des Erziehungsgesetzes vom 28. Oktober werden aufgehoben. 1953[^art_40-1]
+<sup>1</sup> Die §§ 48–54, 55, 121 und 141 Absatz 2 des Erziehungsgesetzes vom 28. Oktober 1953[^art_40-1]  werden aufgehoben.
 
 <sup>2</sup> Die §§ 1–5, 64–66, 126, 127, 146, 147, 147<sup>bis</sup>, 149, 150<sup>bis</sup>, 151, 152, 154 und 155 des Erziehungsgesetzes werden aufgehoben, soweit sie die gymnasiale Bildung betreffen.
 
-<sup>3</sup> Besondere Bestimmungen in den übrigen Bereichsgesetzen bleiben vorbehalten.
+<sup>3</sup> Besondere Bestimmungen in den übrigen Bereichsgesetzen bleiben vorbehalten. 14
 
 [^art_40-1]: G XIV 361 (SRL Nr. 400)
 
