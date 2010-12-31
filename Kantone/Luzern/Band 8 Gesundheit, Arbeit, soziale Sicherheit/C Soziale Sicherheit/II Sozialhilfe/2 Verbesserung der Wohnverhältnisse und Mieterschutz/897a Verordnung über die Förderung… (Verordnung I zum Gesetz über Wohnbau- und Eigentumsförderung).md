@@ -4,7 +4,7 @@ nr: "897a"
 title: "Verordnung über die Förderung des preisgünstigen Wohnungsbaus, der Erneuerung bestehender Wohnungen und des Erwerbs von Wohnungs- und Hauseigentum"
 short: "Verordnung I zum Gesetz über Wohnbau- und Eigentumsförderung"
 link: "https://srl.lu.ch/app/de/texts_of_law/897a"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Verordnung"
 adopted: "1993-06-15"
 in_force_since: "2003-10-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 897a Verordnung über die Förderung des preisgünstigen Wohnungsbaus, der Erneuerung bestehender Wohnungen und des Erwerbs von Wohnungs- und Hauseigentum (Verordnung I zum Gesetz über Wohnbau- und Eigentumsförderung) 
 
-## vom 15. Juni 1993* (Stand 1. Januar 2008)
+## vom 15. Juni 1993* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 7 Absatz 2 des Gesetzes über Wohnbau- und Eigentumsförderung vom 28. Juni 1983[^vom_15_juni_1993_stand_1_januar_2008-1], auf Antrag des Baudepartementes,
+gestützt auf § 7 Absatz 2 des Gesetzes über Wohnbau- und Eigentumsförderung vom 28. Juni 1983[^vom_15_juni_1993_stand_1_januar_2011-1], auf Antrag des Baudepartementes,
 
 beschliesst:
 
-[^vom_15_juni_1993_stand_1_januar_2008-1]: SRL Nr. 897
+[^vom_15_juni_1993_stand_1_januar_2011-1]: SRL Nr. 897
 
 ## I. Inhalt, Geltungsbereich und Begriffsbestimmungen 
 
@@ -129,21 +129,21 @@ Die Kapitalzinsbeiträge werden erbracht durch Sozialzuschüsse von Kanton und G
 
 <sup>2</sup> Die Vorschüsse zur Grundverbilligung setzen voraus, dass das Fremdkapital der zweiten Hypothek in Form von Annuitäten zurückbezahlt wird.
 
-### Sozialzuschüsse
-
 #### § 14 <a id="art-14"></a>
 
-<sup>1</sup> Soweit für ein Objekt vom Bund Zusatzverbilligungen (ZV) gemäss WEG zugesichert sind, werden als Ergänzung dazu Sozialzuschüsse gewährt, wenn das Einkommen und das Vermögen der Bewohner die in § 18 Absatz 1 und § 19 festgelegten reduzierten Einkommens- und Vermögensgrenzen nicht überschreiten und die Belegungsvorschriften gemäss § 20 eingehalten werden, und zwar für a. Normal- und Grosswohnungen, b. Alters- und Invalidenwohnungen.
-
-<sup>2</sup> Die Sozialzuschüsse werden abgestuft während längstens 25 Jahren ausgerichtet für Normal- und Grosswohnungen und während längstens 16 Jahren für Alters- und Invalidenwohnungen.
+6
 
 #### § 15 <a id="art-15"></a>
 
-6
+Beteiligung der Gemeinden
+
+<sup>1</sup> Sozialzuschüsse durch den Kanton setzen voraus, dass die Standortgemeinde Sozialzuschüsse in gleicher Höhe zusichert.
 
 <sup>2</sup> Beim Bau von preisgünstigen Wohnungen durch gemeinnützige Bauträger ist die Standortgemeinde zur Leistung der Sozialzuschüsse verpflichtet.
 
 <sup>3</sup> Die Sozialzuschüsse der Gemeinde können während der Dauer der kantonalen Leistung von andern öffentlich-rechtlichen Körperschaften oder von Arbeitgebern, Stiftungen und gemeinnützigen Organisationen bis zu höchstens vier Fünfteln übernommen werden.
+
+### 7
 
 #### § 16 <a id="art-16"></a>
 
@@ -176,23 +176,20 @@ lidenwohnungen
 
 <sup>2</sup> Für Wohnungen im Berggebiet sowie Grosswohnungen kann der Sozialzuschuss des Kantons auf die Dauer der ersten zehn Jahre um höchstens 0,3 Prozent erhöht werden, sofern trotz der vorgesehenen Verbilligung nachweisbar eine tragbare Belastung nicht erreicht wird.
 
-### 7
+### Berechnungsgrundlagen der Einkommens- und Vermögensgrenzen
 
 #### § 17 <a id="art-17"></a>
 
-Berechnungsgrundlagen der Einkommens- und Vermögensgrenzen
+<sup>1</sup> Massgebend ist das steuerbare Einkommen gemäss Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt)[^art_17-1].
 
-<sup>1</sup> Massgebend ist das steuerbare Einkommen gemäss Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt)<sup>4</sup>.
-
-<sup>2</sup> Bei Familien werden das steuerbare Einkommen der Ehegatten oder der eingetragenen Partner voll und das steuerbare Einkommen der über 25-jährigen Kinder, die im gemeinsamen Haushalt leben, zur Hälfte angerechnet.<sup>5</sup>
-
-<sup>4</sup> <sup>SR 642.1</sup>
-
-<sup>5</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).</sup>
+<sup>2</sup> Bei Familien werden das steuerbare Einkommen der Ehegatten oder der eingetragenen Partner voll und das steuerbare Einkommen der über 25-jährigen Kinder, die im gemeinsamen Haushalt leben, zur Hälfte angerechnet.[^art_17-2]
 
 <sup>3</sup> Die Zuschläge zu den Einkommens- und Vermögensgrenzen für jedes minderjährige oder in Ausbildung befindliche Kind, für dessen Unterhalt die Familie aufkommt, richten sich nach den Ansätzen des WEG.
 
 <sup>4</sup> Bei Betagten in Alters- und Invalidenwohnungen wird ein Zwanzigstel des Vermögens, welches die massgebenden Ansätze für die Mietzinsverbilligung überschreitet, als Einkommen angerechnet. Bei Ausrichtung erhöhter Zusatzverbilligungen mit Sozialzuschüssen wird ein Zehntel dieses Vermögens angerechnet.
+
+[^art_17-1]: SR 642.1
+[^art_17-2]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
 ### Auswirkungen der Einkommens- und Vermögensgrenzen
 
@@ -204,15 +201,19 @@ Berechnungsgrundlagen der Einkommens- und Vermögensgrenzen
 
 [^art_18-1]: SR 843.1
 
-### Leistungen nach Wegfall der Grund- und Zusatzverbilligungen
-
 #### § 19 <a id="art-19"></a>
 
-Bei Normal- und Grosswohnungen können nach Ablauf von elf Jahren, wenn die Zusatzverbilligungen des Bundes wegfallen, Sozialzuschüsse zur Hälfte ausgerichtet werden. Die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligung müssen eingehalten sein. Das massgebende Einkommen darf den vierfachen Betrag des verbilligten Mietzinses oder den dreifachen Betrag der Eigentümerlasten nicht überschreiten.
+8
 
 #### § 20 <a id="art-20"></a>
 
-8
+Belegungsvorschriften
+
+<sup>1</sup> Normal- und Grosswohnungen, die mit Sozialzuschüssen unter Einbezug der erhöhten Zusatzverbilligungen verbilligt werden, dürfen in der Regel nur von Familien oder Alleinerziehenden belegt werden.
+
+<sup>2</sup> Normal- und Grosswohnungen, die mit Sozialzuschüssen unter Einbezug der erhöhten Zusatzverbilligungen verbilligt werden, müssen von so vielen Personen, die im gemeinsamen Haushalt leben, belegt werden, dass deren Zahl mindestens der Zimmerzahl der Wohnung entspricht.
+
+<sup>3</sup> Normal- und Grosswohnungen, die mit Sozialzuschüssen nach § 19 verbilligt werden, dürfen im Vergleich mit der Zimmerzahl um höchstens eine Person unterbelegt sein.
 
 <sup>4</sup> Alterswohnungen, die mit Sozialzuschüssen und erhöhten Zusatzverbilligungen verbilligt werden, dürfen von alleinstehenden Altersrentnern oder Invaliden nur belegt werden, wenn die Wohnungen nicht mehr als zweieinhalb Zimmer haben.
 
@@ -224,21 +225,11 @@ Bei Normal- und Grosswohnungen können nach Ablauf von elf Jahren, wenn die Zusa
 
 ## 2. Unterstützung der Erneuerung bestehender Wohnungen
 
-### § 21 <a id="art-21"></a>
+### 9
 
-Grundsatz
+#### § 21 <a id="art-21"></a>
 
-<sup>1</sup> Der Kanton fördert unter Berücksichtigung der Prioritäten die Erneuerung bestehender Wohnungen durch Kapitalzinsbeiträge.
-
-<sup>2</sup> Die Gesamtkosten dürfen die Kosten vergleichbarer neuer Wohnungen nicht erreichen.
-
-<sup>3</sup> Beiträge werden nur als Ergänzung zu zugesicherten Leistungen des Bundes in Form von Grundverbilligungsvorschüssen und Zusatzverbilligungen ausgerichtet.
-
-<sup>4</sup> Kantonale Unterstützungsleistungen können zugesichert werden, sofern das Objekt seit mindestens fünf Jahren im Eigentum des Leistungsempfängers ist.
-
-<sup>5</sup> Die Mietzinsbelastung darf nach der Erneuerung nicht tiefer sein als vorher.
-
-### § 22 <a id="art-22"></a>
+#### § 22 <a id="art-22"></a>
 
 Art der Leistungen
 
@@ -246,9 +237,13 @@ Art der Leistungen
 
 <sup>2</sup> Die Sozialzuschüsse werden nur erbracht, soweit das Einkommen und das Vermögen der Bewohner die Einkommens- und Vermögensgrenzen gemäss § 18 Absatz 1 und § 19 nicht überschreiten und die Belegungsvorschriften gemäss § 20 eingehalten werden.
 
-### 9
-
 #### § 23 <a id="art-23"></a>
+
+Beteiligung der Gemeinden
+
+<sup>1</sup> Die Ausrichtung von Sozialzuschüssen durch den Kanton setzt voraus, dass die Standortgemeinde Sozialzuschüsse in gleicher Höhe leistet.
+
+<sup>2</sup> Bei der Erneuerung von preisgünstigen Wohnungen durch gemeinnützige Bauträger ist die Standortgemeinde zur Leistung der Sozialzuschüsse verpflichtet.
 
 ## 3. Förderung des Erwerbs von Wohnungs- und Hauseigentum
 
@@ -272,7 +267,7 @@ Art der Leistungen
 
 ### § 26 <a id="art-26"></a>
 
-Beteiligung der Gemeinden Die Ausrichtung von Sozialzuschüssen durch den Kanton setzt voraus, dass die Standortgemeinde Sozialzuschüsse in gleicher Höhe leistet.
+10
 
 ## III. Rechtsverhältnisse, die zwischen dem 1. April 1991 und dem 31. Dezember 1993 begründet wurden 
 
@@ -280,11 +275,11 @@ Beteiligung der Gemeinden Die Ausrichtung von Sozialzuschüssen durch den Kanton
 
 ### § 27 <a id="art-27"></a>
 
-10
+Massnahmen Die kostendeckenden Mietzinse oder Eigentümerlasten werden durch die Festlegung eines Basiszinssatzes und durch die Ausrichtung von Kapitalzinsbeiträgen gesenkt.
 
 ### § 28 <a id="art-28"></a>
 
-Die Kapitalzinsbeiträge werden erbracht durch a. Beiträge des Kantons für die vom Bund als Vorschuss gemäss WEG berechnete Grundverbilligung, b. Sozialzuschüsse von Kanton und Gemeinden zur Ergänzung der Zusatzverbilligungen gemäss WEG.
+Art der Leistungen Die Kapitalzinsbeiträge werden erbracht durch a. Beiträge des Kantons für die vom Bund als Vorschuss gemäss WEG berechnete Grundverbilligung, b. Sozialzuschüsse von Kanton und Gemeinden zur Ergänzung der Zusatzverbilligungen gemäss WEG.
 
 ### § 29 <a id="art-29"></a>
 
@@ -294,11 +289,9 @@ Basiszinssatz Der Basiszinssatz entspricht grundsätzlich, bis auf 1 Prozent abg
 
 Wohnungskategorie Als Alterswohnungen gelten Kleinwohnungen mit höchstens zweieinhalb Zimmern, die den besonderen Bedürfnissen der Betagten entsprechen.
 
-### § 31 <a id="art-31"></a>
+### 11
 
-Mietzinsreduktion
-
-<sup>1</sup> Der zusatzverbilligte Mietzins wird durch ergänzende Leistungen des Bundes wie folgt reduziert: a. Zusatzverbilligung ZV I für Normal- und Grosswohnungen auf die Dauer von höchstens zehn Jahren, b. Zusatzverbilligung ZV II für Alters- und Invalidenwohnungen auf die Dauer von höchstens 25 Jahren, c. erhöhte Zusatzverbilligungen ZV III und ZV IV als Ergänzung der ZV I und der ZV II während höchstens gleicher Dauer und unter der Voraussetzung insgesamt gleich hoher Leistungen von Kanton und Gemeinde.
+#### § 31 <a id="art-31"></a>
 
 <sup>2</sup> Der Sozialmietzins wird durch Sozialzuschüsse des Kantons und der Gemeinde verbilligt. Die Sozialzuschüsse werden für alle Wohnungskategorien während maximal 20 Jahren ausgerichtet.
 
@@ -306,7 +299,9 @@ Mietzinsreduktion
 
 ### § 32 <a id="art-32"></a>
 
-11
+Übernahme der Grundverbilligung nach dem System des WEG
+
+<sup>1</sup> Soweit für Objekte die Grundverbilligung durch den Bund gemäss WEG möglich ist, wird diese im Rahmen von Absatz 2 vom Kanton als Kapitalzinsbeitrag übernommen, wenn die Bewohner die Einkommens- und Vermögensgrenzen gemäss § 36 Absatz 3 und § 37 nicht überschreiten und die Belegungsvorschriften gemäss § 38 eingehalten werden.
 
 <sup>2</sup> Die Grundverbilligung wird während maximal zehn Jahren in der vom Bund gemäss WEG berechneten Höhe übernommen. Sie berechnet sich aufgrund des Basiszinssatzes gemäss § 29. Die prozentual zugesicherte Grundverbilligung darf auch bei Änderungen der Berechnungsgrundlagen des WEG nicht überschritten werden. Vorbehalten bleibt § 54 Absatz 2.
 
@@ -316,15 +311,9 @@ Mietzinsreduktion
 
 ### § 33 <a id="art-33"></a>
 
-Sozialzuschüsse
-
-<sup>1</sup> Soweit für ein Objekt vom Bund Zusatzverbilligungen (ZV) gemäss WEG zugesichert sind, werden als Ergänzung dazu Sozialzuschüsse gewährt, wenn die Bewohner die in § 36 Absatz 5 und § 37 festgelegten reduzierten Einkommens- und Vermögensgrenzen nicht überschreiten und die Belegungsvorschriften gemäss § 38 eingehalten werden, und zwar für a. Normalwohnungen, b. Grosswohnungen, c. Alters- und Invalidenwohnungen.
-
-<sup>2</sup> Die Sozialzuschüsse werden abgestuft während längstens 20 Jahren ausgerichtet.
+12
 
 ### § 34 <a id="art-34"></a>
-
-Höhe der Sozialzuschüsse
 
 <sup>1</sup> Die Sozialzuschüsse werden in Prozenten der beitragsberechtigten Anlagekosten gemäss WEG festgelegt. Sie setzen sich wie folgt zusammen:
 
@@ -343,10 +332,9 @@ Kanton Gemeinde
 | 1.–10. Jahr | 0,6% | 0,6% | (1,2%) | (2,4%) |
 | 11.–15. Jahr | 1,0% | 1,0% | (—) | (2,0%) |
 | 16.–20. Jahr | 0,5% | 0,5% | (—) | (1,0%) |
+| c. | Alters- und Inva- |
 
-12
-
-- c. Alters- und Invalidenwohnungen
+lidenwohnungen
 
 | 1.–10. Jahr | 0,3% | 0,3% | (1,8%) | (2,4%) |
 |---|---|---|---|---|
@@ -358,7 +346,9 @@ Kanton Gemeinde
 
 <sup>2</sup> Für Wohnungen im Berggebiet kann der Sozialzuschuss des Kantons auf die Dauer der ersten zehn Jahre um höchstens 0,3 Prozent erhöht werden, sofern trotz der vorgesehenen Verbilligung nachweisbar eine tragbare Belastung nicht erreicht wird.
 
-### § 35 <a id="art-35"></a>
+### 13
+
+#### § 35 <a id="art-35"></a>
 
 Berechnungsgrundlagen der Einkommens- und Vermögensgrenzen
 
@@ -368,39 +358,35 @@ Berechnungsgrundlagen der Einkommens- und Vermögensgrenzen
 
 <sup>3</sup> Die Zuschläge zu den Einkommens- und Vermögensgrenzen für jedes minderjährige oder in Ausbildung befindliche Kind, für dessen Unterhalt die Familie aufkommt, richten sich nach den Ansätzen des WEG.
 
+<sup>8</sup> <sup>SR 642.1</sup>
+
+<sup>9</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).</sup>
+
 <sup>4</sup> Bei Betagten in Alters- und Invalidenwohnungen wird ein Zehntel des Vermögens, welches die massgebenden Ansätze für die Mietzinsverbilligung überschreitet, als Einkommen angerechnet.
 
-### § 36 <a id="art-36"></a>
+### Auswirkungen der Einkommens- und Vermögensgrenzen
 
-Auswirkungen der Einkommens- und Vermögensgrenzen
+#### § 36 <a id="art-36"></a>
 
 <sup>1</sup> Der Kostenmietzins ist massgebend, sofern die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligungen I und II um mehr als 40 Prozent überschritten werden. Die Mietzinsdifferenz zum Basismietzins ist mit dem Zinsausgleichskonto zu verrechnen.
 
 <sup>2</sup> Der Basismietzins ist massgebend, sofern die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligungen I und II um nicht mehr als 40 Prozent überschritten werden.
 
-<sup>3</sup> Der grundverbilligte Mietzins kann gewährt werden, sofern die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligungen I und II um nicht mehr als 15 Prozent überschritten werden und das massgebende Einkommen den vierfachen
-
-<sup>8</sup> <sup>SR 642.1</sup>
-
-<sup>9</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).</sup> 13
-
-Betrag des verbilligten Mietzinses oder den dreifachen Betrag der Eigentümerlasten nicht überschreitet.
+<sup>3</sup> Der grundverbilligte Mietzins kann gewährt werden, sofern die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligungen I und II um nicht mehr als 15 Prozent überschritten werden und das massgebende Einkommen den vierfachen Betrag des verbilligten Mietzinses oder den dreifachen Betrag der Eigentümerlasten nicht überschreitet.
 
 <sup>4</sup> Der erhöht zusatzverbilligte Mietzins kann gewährt werden, sofern die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligungen I und II um mindestens 15 Prozent unterschritten werden und das massgebende Einkommen den vierfachen Betrag des verbilligten Mietzinses oder den dreifachen Betrag der Eigentümerlasten nicht überschreitet.
 
 <sup>5</sup> Der Sozialmietzins kann gewährt werden, sofern die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligungen I und II um mindestens 20 Prozent unterschritten werden und das massgebende Einkommen den vierfachen Betrag des verbilligten Mietzinses oder den dreifachen Betrag der Eigentümerlasten nicht überschreitet.
 
-### § 37 <a id="art-37"></a>
+### Leistungen nach Wegfall der Grund- und Zusatzverbilligungen
 
-Leistungen nach Wegfall der Grund- und Zusatzverbilligungen Bei Normal- und Grosswohnungen können nach Wegfall der Grund- und Zusatzverbilligungen die Sozialzuschüsse zur Hälfte ausgerichtet werden. Die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligungen sind einzuhalten. Das massgebende Einkommen darf den vierfachen Betrag des verbilligten Mietzinses oder den dreifachen Betrag der Eigentümerlasten nicht überschreiten.
+#### § 37 <a id="art-37"></a>
 
-### § 38 <a id="art-38"></a>
+Bei Normal- und Grosswohnungen können nach Wegfall der Grund- und Zusatzverbilligungen die Sozialzuschüsse zur Hälfte ausgerichtet werden. Die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligungen sind einzuhalten. Das massgebende Einkommen darf den vierfachen Betrag des verbilligten Mietzinses oder den dreifachen Betrag der Eigentümerlasten nicht überschreiten.
 
-Belegungsvorschriften
+#### § 38 <a id="art-38"></a>
 
-<sup>1</sup> Die durch Beiträge aufgrund dieses III. Teils verbilligten Normal- und Grosswohnungen dürfen in der Regel nur von Familien oder Alleinerziehenden bewohnt werden.
-
-<sup>2</sup> Alleinstehende Alters- und IV-Rentner sowie verwitwete Personen dürfen Kleinwohnungen mit höchstens zweieinhalb Zimmern bewohnen.
+14
 
 <sup>3</sup> Der Sozialzuschuss für Normalwohnungen wird ausgerichtet, sofern die Zahl der im gemeinsamen Haushalt lebenden Personen mindestens der Zimmerzahl der Wohnung entspricht.
 
@@ -410,7 +396,7 @@ Belegungsvorschriften
 
 <sup>6</sup> Der Anspruch auf den Basismietzins und den grundverbilligten Mietzins setzt voraus, dass die Wohnung um nicht mehr als zwei Personen unterbelegt ist.
 
-<sup>7</sup> Die Dienststelle Immobilien kann in Härtefällen Ausnahmen von diesen Belegungsvorschriften bewilligen. 14
+<sup>7</sup> Die Dienststelle Immobilien kann in Härtefällen Ausnahmen von diesen Belegungsvorschriften bewilligen.
 
 ## 3. Unterstützung der Erneuerung bestehender Wohnungen
 
@@ -424,13 +410,9 @@ Art der Leistungen
 
 ## 4. Förderung des Erwerbs von Wohnungs- und Hauseigentum
 
-### § 40 <a id="art-40"></a>
+### 15
 
-Art der Leistungen
-
-<sup>1</sup> Die Kapitalzinszuschüsse werden in Form von Sozialzuschüssen im Sinn der §§ 33 ff. erbracht.
-
-<sup>2</sup> Die Voraussetzungen gemäss den §§ 33–38 müssen sinngemäss erfüllt sein.
+#### § 40 <a id="art-40"></a>
 
 ## IV. Rechtsverhältnisse, die zwischen dem 1. Januar 1984 und dem 31. März 1991 begründet wurden 
 
@@ -440,37 +422,47 @@ Art der Leistungen
 
 Anwendbarkeit der Bestimmungen des III. Teils Für Leistungsverhältnisse, die in der Zeitspanne vom 1. Januar 1984 bis 31. März 1991 begründet wurden, gelten die Bestimmungen des III. Teils mit Ausnahme der §§ 29, 31 Absatz 1c und 37. Vorbehalten bleiben die abweichenden Bestimmungen dieses Teils.
 
-### 15
+### § 42 <a id="art-42"></a>
 
-#### § 42 <a id="art-42"></a>
+Massnahmen Die kostendeckenden Mietzinse oder Eigentümerlasten werden durch Kapitalzinsbeiträge gesenkt.
 
-#### § 43 <a id="art-43"></a>
+### § 43 <a id="art-43"></a>
 
-Die Kapitalzinsbeiträge werden erbracht durch a. Beiträge des Kantons anstelle und in der Höhe der vom Bund als Vorschuss gemäss WEG zugesicherten Grundverbilligung, b. Sozialzuschüsse von Kanton und Gemeinden zur Ergänzung der Zusatzverbilligungen gemäss WEG.
+Art der Leistungen Die Kapitalzinsbeiträge werden erbracht durch a. Beiträge des Kantons anstelle und in der Höhe der vom Bund als Vorschuss gemäss WEG zugesicherten Grundverbilligung, b. Sozialzuschüsse von Kanton und Gemeinden zur Ergänzung der Zusatzverbilligungen gemäss WEG.
 
 ## 2. Förderung des Baus von preisgünstigen Wohnungen
 
 ### § 44 <a id="art-44"></a>
 
-Übernahme der Grundverbilligung gemäss WEG Die Grundverbilligung wird während maximal zehn Jahren in der vom Bund gemäss WEG zugesicherten, ab einem Hypothekarzinssatz von höchstens 5 Prozent berechneten Höhe übernommen.
-
-### § 45 <a id="art-45"></a>
-
 16
 
-### § 46 <a id="art-46"></a>
+### Wohnungskategorien Anteil Anteil *(ZV Bund) **(total) Kanton Gemeinde Normalwohnungen 1.–10. Jahr 0,45% 0,45% (0,6%) (1,5%) 11.–15. Jahr 0,5% 0,5% (—) (1,0%) 16.–20. Jahr 0,25% 0,25% (—) (0,5%) Grosswohnungen 1.–10. Jahr 0,75% 0,75% (0,6%) (2,1%) 11.–15. Jahr 0,7% 0,7% (—) (1,4%) 16.–20. Jahr 0,35% 0,35% (—) (0,7%) Alters- und Invalidenwohnungen 1.–10. Jahr 0,45% 0,45% (1,2%) (2,1%) 11.–15. Jahr 0,3% 0,3% (1,2%) (1,8%) 16.–20. Jahr 0,15% 0,15% (1,2%) (1,5%) 21.–25. Jahr — — (1,2%) (1,2%)
 
-Einkommens- und Vermögensgrenzen
+#### § 45 <a id="art-45"></a>
+
+<sup>1</sup> Die Sozialzuschüsse werden in Prozenten der beitragsberechtigten Anlagekosten gemäss WEG festgelegt. Sie setzen sich wie folgt zusammen:
+
+- a.
+- b.
+- c.
+
+*Zusatzverbilligungen des Bundes gemäss WEG **Sozialzuschüsse von Kanton und Gemeinde, plus Zusatzverbilligungen des Bundes gemäss WEG
+
+<sup>2</sup> Für Wohnungen im Berggebiet kann der Sozialzuschuss auf die Dauer der ersten zehn Jahre um höchstens 0,3 Prozent erhöht werden, sofern trotz der vorgesehenen Verbilligung nachweisbar eine tragbare Belastung nicht erreicht wird.
+
+### Einkommens- und Vermögensgrenzen
+
+#### § 46 <a id="art-46"></a>
 
 <sup>1</sup> Die Grundverbilligung wird übernommen, sofern die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligungen um nicht mehr als 15 % überschritten werden und das Einkommen den vierfachen Betrag des verbilligten Mietzinses oder der Eigentümerlasten nicht überschreitet.
 
 <sup>2</sup> Sozialzuschüsse werden gewährt, sofern die Einkommens- und Vermögensgrenzen des WEG für die Zusatzverbilligungen um mindestens 15 Prozent unterschritten werden und das Einkommen den vierfachen Betrag des verbilligten Mietzinses oder der Eigentümerlasten nicht überschreitet.
 
-### § 47 <a id="art-47"></a>
+### 17
 
-Belegungsvorschriften Die Grundverbilligung wird ausgerichtet, sofern die Wohnung um nicht mehr als zwei Personen unterbelegt ist.
+#### § 47 <a id="art-47"></a>
 
-### § 48 <a id="art-48"></a>
+#### § 48 <a id="art-48"></a>
 
 Mietzinsfestlegung Bei der Mietzinsfestlegung sind die Verzinsung des Fremd- und des Eigenkapitals und die Kosten für Unterhalt, Verwaltung, Abgaben und Amortisation angemessen zu berücksichtigen. In den ersten zehn Jahren ist die Verzinsung des Eigenkapitals mit höchstens 5 Prozent anzurechnen.
 
@@ -488,30 +480,21 @@ Technische Vorabklärungen
 
 [^art_49-1]: Vor allem SRL Nr. 681
 
-### 17
+### § 50[^art_50-1] <a id="art-50"></a>
 
-#### § 50[^art_50-1] <a id="art-50"></a>
-
-einzureichen. Nach erfolgter Prüfung werden die erforderlichen Gesuchsunterlagen dem Bundesamt für Wohnungswesen und der Gemeinde zur Mitbeurteilung und Zusicherung der Beitragsleistungen überwiesen.
+Gesuchseingaben Wer für ein Bauvorhaben oder den Erwerb von Wohneigentum Beiträge nach diesen Bestimmungen beansprucht, hat das entsprechende Gesuch zusammen mit dem Gesuch um Bundesleistungen gemäss WEG der Dienststelle Immobilien des Kantons Luzern einzureichen. Nach erfolgter Prüfung werden die erforderlichen Gesuchsunterlagen dem Bundesamt für Wohnungswesen und der Gemeinde zur Mitbeurteilung und Zusicherung der Beitragsleistungen überwiesen.
 
 [^art_50-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-### Beitragszusicherung und Annahmeerklärung
+### § 51 <a id="art-51"></a>
 
-#### § 51 <a id="art-51"></a>
-
-<sup>1</sup> Liegen die Zusicherungen der Bundesleistungen und, soweit erforderlich, der Gemeindeleistungen vor, entscheidet der Regierungsrat beziehungsweise das Finanzdepartement[^art_51-1] nach Massgabe der Verordnung über die Berechtigung zur Verfügung über Kredite vom 24. Februar 1989[^art_51-2].
-
-<sup>2</sup> Gesuche um kantonale Hilfe, die aufgrund der Prioritätenordnung nicht innert einer angemessenen Frist berücksichtigt werden können, weist die zuständige Behörde zurück.
+18
 
 <sup>3</sup> Der Gesuchsteller hat innerhalb von 30 Tagen seit Erhalt der Beitragszusicherung der Dienststelle Immobilien schriftlich mitzuteilen, ob er den an die Zusicherung geknüpften Verpflichtungen zustimmt. Die Zustimmung hat vorbehaltlos zu erfolgen.
 
 <sup>4</sup> Stimmt der Gesuchsteller den an die Beitragszusicherung geknüpften Verpflichtungen zu, so wird dadurch ein öffentlich-rechtliches Vertragsverhältnis begründet.
 
 <sup>5</sup> Stimmt der Gesuchsteller den an die Beitragszusicherung geknüpften Verpflichtungen nicht fristgerecht zu, so fällt die Beitragszusicherung dahin. Die Dienststelle Immobilien kann diese Frist nach Absatz 3 erstrecken.
-
-[^art_51-1]: Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 51, 54 und 56 die Bezeichnung «Baudepartement» durch «Finanzdepartement» ersetzt. 
-[^art_51-2]: SRL Nr. 603
 
 ### Vorzeitiger Baubeginn
 
@@ -521,33 +504,39 @@ einzureichen. Nach erfolgter Prüfung werden die erforderlichen Gesuchsunterlage
 
 <sup>2</sup> Der Regierungsrat kann in begründeten Fällen den Beginn der Bauarbeiten vor der Beitragszusicherung gestatten. Mit der Bewilligung des vorzeitigen Baubeginns entsteht kein Rechtsanspruch auf kantonale Hilfe.
 
+### Mietzinsfestlegung und Überprüfung
+
 #### § 53 <a id="art-53"></a>
 
-18
+<sup>1</sup> Die aufgrund dieser Bestimmungen erstellten, erworbenen oder erneuerten Wohnungen unterliegen während mindestens 25 Jahren der amtlichen Mietzinsfestlegung durch die Dienststelle Immobilien des Kantons Luzern.
 
 <sup>2</sup> Bei der Mietzinsfestlegung sind die Verzinsung des Fremd- und des Eigenkapitals und die Kosten für Unterhalt, Verwaltung, Abgaben und Amortisation angemessen zu berücksichtigen.
 
 <sup>3</sup> Die Beitragsberechtigung aufgrund der finanziellen und persönlichen Verhältnisse der Bewohner der durch Kapitalzinsbeiträge begünstigten Wohnbauten ist periodisch zu überprüfen. Diese Überprüfung obliegt der Dienststelle Immobilien des Kantons Luzern.
 
-### Änderung der Leistungen
+### 19
 
 #### § 54 <a id="art-54"></a>
 
-<sup>1</sup> Sind die für die Zusicherung der Kapitalzinsbeiträge massgebenden Voraussetzungen und Bedingungen nicht mehr erfüllt, so ist die weitere Ausrichtung von Kapitalzinsbeiträgen ganz oder teilweise einzustellen. Zu Unrecht bezogene Kapitalzinsbeiträge sind mit 5 Prozent Zins zurückzuerstatten.
+<sup>3</sup> Über die Herabsetzung der Beitragsleistungen beschliesst der Regierungsrat. Für die Anordnung der übrigen Massnahmen ist das Finanzdepartement[^art_54-1] zuständig.
 
-<sup>2</sup> Zugesicherte Beiträge können herabgesetzt werden, wenn dies wegen einer Senkung des Hypothekarzinssatzes oder aufgrund der Preisverhältnisse auf dem Wohnungsmarkt gerechtfertigt ist. In die Subventionszusicherung ist ein entsprechender Vorbehalt aufzunehmen.
-
-<sup>3</sup> Über die Herabsetzung der Beitragsleistungen beschliesst der Regierungsrat. Für die Anordnung der übrigen Massnahmen ist das Finanzdepartement zuständig.
-
-### Mitwirkung der Gemeinden beim Vollzug
+[^art_54-1]: Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 54 und 56 die Bezeichnung «Baudepartement» durch «Finanzdepartement» ersetzt. 
 
 #### § 55 <a id="art-55"></a>
 
-Die Gemeinden sind zur Mitwirkung beim Vollzug verpflichtet.
-
-### 19
+Mitwirkung der Gemeinden beim Vollzug Die Gemeinden sind zur Mitwirkung beim Vollzug verpflichtet.
 
 #### § 56 <a id="art-56"></a>
+
+Wohnbaukommission
+
+<sup>1</sup> Der Wohnbaukommission gehören 5 bis 9 vom Regierungsrat gewählte Mitglieder aus Kreisen der Organisationen der Mieterschaft und der Vermieterschaft an.[^art_56-1]
+
+<sup>2</sup> Die Kommission überwacht die Auswirkungen der Wohnbauförderung, beobachtet die Entwicklung des Wohnungsmarktes und unterbreitet dem Regierungsrat und dem Finanzdepartement Vorschläge für rechtliche Änderungen.
+
+<sup>3</sup> Das Sekretariat der Kommission wird durch die Dienststelle Immobilien geführt.
+
+[^art_56-1]: Fassung gemäss Änderung vom 19. Januar 1999, in Kraft seit dem 1. Juli 1999 (G 1999 13).
 
 ## VI. Schlussbestimmungen
 
@@ -559,12 +548,12 @@ Aufhebung der bisherigen Verordnung Die Verordnung über die Förderung des prei
 
 ### § 58 <a id="art-58"></a>
 
-Übergangsbestimmungen
-
-<sup>1</sup> Hängige Gesuche, über die der Bund bei Inkrafttreten dieser Verordnung noch nicht rechtskräftig entschieden hat, werden nach dem neuen Recht behandelt.
-
-<sup>2</sup> Für die Einkommens- und Vermögensgrenzen sowie die Belegungsvorschriften werden im Zusammenhang mit der Mietzinsgestaltung bei allen Leistungsverhältnissen seit dem 1. Januar 1984 die jeweils geänderten Vorgaben des Bundes berücksichtigt.
-
-<sup>3</sup> Die seit dem 1. Januar 1984 zugesprochenen Beitragszusicherungen der Gemeinden bleiben, vorbehältlich § 54 dieser Verordnung, rechtswirksam.
+20
 
 ### § 59 <a id="art-59"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. Januar 1994 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 15. Juni 1993
+
+Im Namen des Regierungsrates Der Schultheiss: Huber Der Staatsschreiber: Baumeler
