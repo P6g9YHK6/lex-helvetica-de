@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [320.100](320.100%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Zivilprozessordnung%20%28EGzZPO%29.md) | Einführungsgesetz zur Schweizerischen Zivilprozessordnung | EGzZPO | 2008-01-01 | 2011-01-01 ([GR 2010-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2272/pdf_file)) |
 | [320.100](320.100%20Vollziehungsverordnung%20zum%20Bundesgesetz%20gegen%20den%20unlauteren%20Wettbewerb%20%28UWG%29%20%281999%29.md) | Vollziehungsverordnung zum Bundesgesetz gegen den unlauteren Wettbewerb | UWG | 1999-10-05 | - |
 | [320.110](320.110%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Zivilprozessordnung%20%28RVzEGzZPO%29.md) | Verordnung zum Einführungsgesetz zur Schweizerischen Zivilprozessordnung | RVzEGzZPO | 2011-01-01 | 2011-01-01 ([GR 2010-056](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2305/pdf_file)) |
+| [320.210](320.210%20Verordnung%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren%20in%20Zivilverfahren%20%28VGZ%29.md) | Verordnung über die Gerichtsgebühren in Zivilverfahren | VGZ | 2011-01-01 | 2011-01-01 ([GR 2010-061](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2320/pdf_file)) |
 | [320.400](320.400%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1904-03-23 | 1904-03-23 |
