@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 157](https://img.shields.io/badge/Erlasse-157-A3261F)
+![Erlasse: 156](https://img.shields.io/badge/Erlasse-156-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [412.101.220.08](412.101.220.08%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Restaurationsangestellte-Restaurationsangestellter.md) | Verordnung über die berufliche Grundbildung Restaurationsangestellte/Restaurationsangestellter |  | 2005-01-01 | 2005-01-01 ([AS 2005 1039](https://fedlex.data.admin.ch/eli/oc/2005/129)) |
 | [412.101.220.09](412.101.220.09%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau-Fachmann%20Hauswirtschaft.md) | Verordnung über die berufliche Grundbildung Fachfrau/Fachmann Hauswirtschaft |  | 2005-01-01 | 2005-01-01 ([AS 2005 1097](https://fedlex.data.admin.ch/eli/oc/2005/144)) |
 | [412.101.220.10](412.101.220.10%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Informatiker-Informatikerin.md) | Verordnung über die berufliche Grundbildung Informatiker/Informatikerin |  | 2005-01-01 | 2005-01-01 ([AS 2005 1589](https://fedlex.data.admin.ch/eli/oc/2005/242)) |
-| [412.101.220.11](412.101.220.11%20Verordnung%20des%20BBT%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des BBT vom 30. März 2005 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Portefeuiller und des Lehrplans für den beruflichen Unterricht |  | 2006-01-01 | 2006-01-01 ([AS 2005 2249](https://fedlex.data.admin.ch/eli/oc/2005/381)) |
 | [412.101.220.12](412.101.220.12%20Verordnung%20des%20BBT%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des BBT vom 30. März 2005 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Schuhtechnologen und des Lehrplans für den beruflichen Unterricht |  | 2007-01-01 | 2007-01-01 ([AS 2005 2251](https://fedlex.data.admin.ch/eli/oc/2005/382)) |
 | [412.101.220.13](412.101.220.13%20Verordnung%20des%20BBT%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des BBT vom 30. März 2005 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Schuhmodelleure und des Lehrplans für den beruflichen Unterricht |  | 2007-01-01 | 2007-01-01 ([AS 2005 2253](https://fedlex.data.admin.ch/eli/oc/2005/383)) |
 | [412.101.220.14](412.101.220.14%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Betreuung-Fachmann%20Betreuung.md) | Verordnung über die berufliche Grundbildung Fachfrau Betreuung/Fachmann Betreuung |  | 2005-07-01 | 2005-07-01 ([AS 2005 2913](https://fedlex.data.admin.ch/eli/oc/2005/476)) |
