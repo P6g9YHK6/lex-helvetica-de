@@ -13,4 +13,4 @@
 | [253.111](253.111%20Verordnung%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen%20%28Strafvollzugsverordnung%2C%20SMV%29.md) | Verordnung über den Vollzug von Strafen und Massnahmen | Strafvollzugsverordnung, SMV | 2005-09-01 | 2011-01-01 |
 | [253.331](253.331%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Strafanstalt%20Lenzburg.md) | Verordnung über die Organisation der Strafanstalt Lenzburg |  | 2005-09-01 | 2009-01-01 |
 | [253.371](253.371%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Jugendheims%20Aarburg.md) | Verordnung über die Organisation des Jugendheims Aarburg |  | 2005-09-01 | 2011-01-01 |
-| [253.710](253.710%20Dekret%20%C3%BCber%20die%20Begnadigung.md) | Dekret über die Begnadigung |  | 1982-01-01 | 2007-01-01 |
+| [253.710](253.710%20Dekret%20%C3%BCber%20die%20Begnadigung.md) | Dekret über die Begnadigung |  | 1982-01-01 | 2011-01-01 |
