@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [381.1](381.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2006-01-01 | 2011-01-01 |
-| [381.12](381.12%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Asylsuchenden.md) | Verordnung über die Aufnahme von Asylsuchenden |  | 2005-06-01 | 2005-06-01 |
+| [381.12](381.12%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Asylsuchenden.md) | Verordnung über die Aufnahme von Asylsuchenden |  | 2005-06-01 | 2011-01-11 |
 | [381.18](381.18%20Verordnung%20%C3%BCber%20private%20Betagten-%20und%20Pflegeheime.md) | Verordnung über private Betagten- und Pflegeheime |  | 2004-04-01 | 2004-04-01 |
 | [381.181](381.181%20Regierungsbeschluss%20%C3%BCber%20die%20Pflegeheimliste.md) | Regierungsbeschluss über die Pflegeheimliste |  | 2005-09-01 | 2011-01-01 |
 | [381.182](381.182%20Regierungsbeschluss%20%C3%BCber%20die%20Harmonisierungstabelle%20und%20die%20Pauschalen%20der%20Mittel%E2%80%A6.md) | Regierungsbeschluss über die Harmonisierungstabelle und die Pauschalen der Mittel- und Gegenstände-Liste für Leistungen von Betagten- und Pflegeheimen |  | 2011-01-01 | 2011-01-01 |
