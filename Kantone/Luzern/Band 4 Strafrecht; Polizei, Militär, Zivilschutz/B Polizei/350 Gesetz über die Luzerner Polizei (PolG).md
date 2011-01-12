@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2011-01-01"
+version_date: "2011-01-13"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 350 Gesetz über die Luzerner Polizei 
 
-## vom 27. Januar 1998* (Stand 1. Januar 2011)
+## vom 27. Januar 1998* (Stand 13. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_1_januar_2011-1],[^vom_27_januar_1998_stand_1_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_13_januar_2011-1],[^vom_27_januar_1998_stand_13_januar_2011-2]
 
 beschliesst:
 
-[^vom_27_januar_1998_stand_1_januar_2011-1]: GR 1997 876
-[^vom_27_januar_1998_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_27_januar_1998_stand_13_januar_2011-1]: GR 1997 876
+[^vom_27_januar_1998_stand_13_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines
 
@@ -51,12 +51,13 @@ Vorbehalt der Strafprozessordnungen Für die Tätigkeit der Polizei in der Straf
 
 <sup>1</sup> Die Luzerner Polizei arbeitet mit den Gemeinden sowie den Polizeiorganen der andern Kantone, des Bundes und des Auslands zusammen.
 
-<sup>2</sup> Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^art_2-1] , soweit keine besonderen Regelungen bestehen.
+<sup>2</sup> Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 2009[^art_2-1], soweit keine besonderen Regelungen bestehen.[^art_2-2]
 
-<sup>3</sup> Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Kantonsrates[^art_2-2]  und der Stimmberechtigten –, mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein gemeinsames Polizeikorps zu schaffen.
+<sup>3</sup> Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Kantonsrates[^art_2-3]  und der Stimmberechtigten –, mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein gemeinsames Polizeikorps zu schaffen.
 
-[^art_2-1]: SRL Nr. 357
-[^art_2-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+[^art_2-1]: SRL Nr. 352
+[^art_2-2]: Fassung gemäss Änderung vom 8. November 2010, in Kraft seit dem 13. Januar 2011 (G 2011 21).
+[^art_2-3]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
 ### § 3[^art_3-1] <a id="art-3"></a>
 
@@ -340,8 +341,8 @@ Im Namen des Grossen Rates Die Präsidentin: Rosie Bitterli Mucha Der Staatsschr
 [^art_35-1]: Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und 23 und der §§ 29–31, die er auf den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August 1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden. 
 [^art_35-2]: Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).
 
-\* K 1998 262 und G 1998 233. Gemäss Änderung vom 10. November 2009, in Kraft seit dem
+\* K 1998 262 und G 1998 233; Abkürzung PolG. Gemäss Änderung vom 10. November 2009, in Kraft
 
-1\. Januar 2010 (G 2009 369), wurde im Titel sowie in den §§ 1-5, 8-11, 15-17, 19-21, 23-28, 31 und
+seit dem 1. Januar 2010 (G 2009 369), wurde im Titel sowie in den §§ 1–5, 8–11, 15–17, 19–21,
 
-32 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+23-28, 31 und 32 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
