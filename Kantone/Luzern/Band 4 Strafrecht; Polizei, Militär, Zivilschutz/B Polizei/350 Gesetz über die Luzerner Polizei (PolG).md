@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2011-01-01"
+version_date: "2011-01-13"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 350 Gesetz über die Luzerner Polizei 
 
-## vom 27. Januar 1998* (Stand 1. Januar 2011)
+## vom 27. Januar 1998* (Stand 13. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_1_januar_2011-1],[^vom_27_januar_1998_stand_1_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_13_januar_2011-1],[^vom_27_januar_1998_stand_13_januar_2011-2]
 
 beschliesst:
 
-[^vom_27_januar_1998_stand_1_januar_2011-1]: GR 1997 876
-[^vom_27_januar_1998_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_27_januar_1998_stand_13_januar_2011-1]: GR 1997 876
+[^vom_27_januar_1998_stand_13_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines
 
@@ -47,17 +47,18 @@ Für die Tätigkeit der Polizei in der Strafverfolgung und der Strafuntersuchung
 
 ### Zusammenarbeit
 
-### , soweit keine besonderen Regelungen bestehen. und der 8
+### 9 und der
 
 #### § 2 <a id="art-2"></a>
 
 <sup>1</sup> Die Luzerner Polizei arbeitet mit den Gemeinden sowie den Polizeiorganen der andern Kantone, des Bundes und des Auslands zusammen.
 
-<sup>2</sup> Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^art_2-1]
+<sup>2</sup> Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 2009[^art_2-1], soweit keine besonderen Regelungen bestehen.[^art_2-2]
 
 <sup>3</sup> Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Kantonsrates Stimmberechtigten –, mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein gemeinsames Polizeikorps zu schaffen.
 
-[^art_2-1]: SRL Nr. 357
+[^art_2-1]: SRL Nr. 352
+[^art_2-2]: Fassung gemäss Änderung vom 8. November 2010, in Kraft seit dem 13. Januar 2011 (G 2011 21).
 
 ### Information
 
@@ -73,21 +74,21 @@ Die Luzerner Polizei informiert die Öffentlichkeit über ihre Tätigkeit, sowei
 
 <sup>2</sup> Sie kann Daten im Rahmen der Zusammenarbeit mit Polizeiorganen anderer Gemeinwesen und mit staatlichen Institutionen erheben, bearbeiten und weitergeben. Daten dürfen nur weitergegeben werden, wenn dies zur Erfüllung der gesetzlichen Aufgaben der Informationsempfängerinnen und -empfänger erforderlich ist.
 
-#### § 4a<sup>10</sup> <a id="art-4a"></a>
+#### § 4a<sup>11</sup> <a id="art-4a"></a>
 
 Abrufverfahren
 
 <sup>1</sup> Die Gemeinden können der Luzerner Polizei mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für die Erfüllung ihrer Aufgaben erforderlichen Daten bei der Einwohnerkontrolle elektronisch abzurufen.
 
-<sup>2</sup> Der Zugriff kann auf folgende Daten eingeräumt werden: a. Name, b. Vorname, c. Geschlecht, d. Beruf, e. Adresse, f. Zivilstand, g. Staatsangehörigkeit, h. Heimat- und Geburtsort, i. Angaben zum Zuzug und Wegzug (Datum, Ort), j. Geburtsdatum, k. zivilrechtliche Handlungsfähigkeit, l. Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder,<sup>11</sup> m. Name des Arbeitgebers oder der Arbeitgeberin.
+<sup>2</sup> Der Zugriff kann auf folgende Daten eingeräumt werden: a. Name, b. Vorname, c. Geschlecht, d. Beruf, e. Adresse, f. Zivilstand, g. Staatsangehörigkeit, h. Heimat- und Geburtsort, i. Angaben zum Zuzug und Wegzug (Datum, Ort), j. Geburtsdatum, k. zivilrechtliche Handlungsfähigkeit, l. Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder,<sup>12</sup> m. Name des Arbeitgebers oder der Arbeitgeberin.
 
 <sup>3</sup> Folgende Suchkriterien sind zulässig: a. Name, b. Name und Vorname, c. Name und Geburtsdatum, d. Adresse, e. Haushaltsübersicht, f. Suche nach Strassenzügen.
 
 <sup>4</sup> Die Abrufung von Daten wird unter Angabe des Zweckes protokolliert.
 
-<sup>10</sup> <sup>Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).</sup>
+<sup>11</sup> <sup>Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).</sup>
 
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007</sup> (G 2006 316). 4
+<sup>12</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007</sup> (G 2006 316). 4
 
 ## II. Polizeiliches Handeln
 
@@ -137,7 +138,7 @@ Polizeiliche Befugnisse Die Luzerner Polizei trifft zur Erfüllung ihres Auftrag
 
 ### Vermisstensuche
 
-### 13 ).
+### 14 ).
 
 #### § 10a[^art_10a-1] <a id="art-10a"></a>
 
@@ -161,7 +162,7 @@ Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht b
 
 ### Erkennungsdienstliche Behandlung
 
-### 17
+### 18
 
 ### .
 
@@ -222,7 +223,7 @@ e. sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zus
 
 ### verfügen.
 
-### 22 . Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wir-
+### 23 . Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wir-
 
 #### § 19[^art_19-1] <a id="art-19"></a>
 
@@ -328,7 +329,7 @@ Bewilligungsvoraussetzungen
 
 <sup>3</sup> Die Bewilligung kann unter Auflagen erteilt werden und ist zu entziehen, wenn die Voraussetzungen nicht länger erfüllt sind oder gegen die Auflagen verstossen wird.
 
-### 28
+### 29
 
 #### § 31 <a id="art-31"></a>
 
@@ -361,22 +362,22 @@ Bewilligungsvoraussetzungen
 
 ### § 34 <a id="art-34"></a>
 
-Aufhebung eines Erlasses Das Gesetz über die Kantonspolizei vom 1. Dezember 1969<sup>30</sup>  wird aufgehoben.
+Aufhebung eines Erlasses Das Gesetz über die Kantonspolizei vom 1. Dezember 1969<sup>31</sup>  wird aufgehoben.
 
 ### § 35 <a id="art-35"></a>
 
 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>31</sup>
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>32</sup>
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>32</sup>
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>33</sup>
 
 Luzern, 27. Januar 1998
 
 Im Namen des Grossen Rates Die Präsidentin: Rosie Bitterli Mucha Der Staatsschreiber: Viktor Baumeler
 
-<sup>30</sup> <sup>G XVII 553 (SRL Nr. 350)</sup>
+<sup>31</sup> <sup>G XVII 553 (SRL Nr. 350)</sup>
 
-<sup>31</sup> <sup>Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und</sup> 23 und der §§ 29–31, die er auf den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August 1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden.
+<sup>32</sup> <sup>Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und</sup> 23 und der §§ 29–31, die er auf den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August 1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden.
 
-<sup>32</sup> <sup>Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).</sup>
+<sup>33</sup> <sup>Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).</sup>
