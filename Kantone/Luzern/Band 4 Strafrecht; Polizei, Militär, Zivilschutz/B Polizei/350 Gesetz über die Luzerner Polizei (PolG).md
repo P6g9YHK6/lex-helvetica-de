@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2011-01-01"
+version_date: "2011-01-13"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 350 Gesetz über die Luzerner Polizei 
 
-## vom 27. Januar 1998* (Stand 1. Januar 2011)
+## vom 27. Januar 1998* (Stand 13. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_1_januar_2011-1],[^vom_27_januar_1998_stand_1_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_13_januar_2011-1],[^vom_27_januar_1998_stand_13_januar_2011-2]
 
 beschliesst:
 
-[^vom_27_januar_1998_stand_1_januar_2011-1]: GR 1997 876
-[^vom_27_januar_1998_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_27_januar_1998_stand_13_januar_2011-1]: GR 1997 876
+[^vom_27_januar_1998_stand_13_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines
 
@@ -47,23 +47,24 @@ Vorbehalt der Strafprozessordnungen Für die Tätigkeit der Polizei in der Straf
 [^art_1a-1]: Eingefügt durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 [^art_1a-2]: SR 312.1
 
-### 8
+### 9
 
 #### § 2 Zusammenarbeit <a id="art-2"></a>
 
 <sup>1</sup> Die Luzerner Polizei arbeitet mit den Gemeinden sowie den Polizeiorganen der andern Kantone, des Bundes und des Auslands zusammen.
 
-<sup>2</sup> Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^art_2-1] , soweit keine besonderen Regelungen bestehen.
+<sup>2</sup> Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 2009[^art_2-1], soweit keine besonderen Regelungen bestehen.[^art_2-2]
 
 <sup>3</sup> Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Kantonsrates  und der Stimmberechtigten –, mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein gemeinsames Polizeikorps zu schaffen.
 
-[^art_2-1]: SRL Nr. 357
+[^art_2-1]: SRL Nr. 352
+[^art_2-2]: Fassung gemäss Änderung vom 8. November 2010, in Kraft seit dem 13. Januar 2011 (G 2011 21).
 
-#### § 3 Information <a id="art-3"></a>
+#### § 3 [^art_3-1] <a id="art-3"></a>
 
-<sup>9</sup>
+Information Die Luzerner Polizei informiert die Öffentlichkeit über ihre Tätigkeit, soweit keine schützenswerten übergeordneten Interessen entgegenstehen.
 
-Die Luzerner Polizei informiert die Öffentlichkeit über ihre Tätigkeit, soweit keine schützenswerten übergeordneten Interessen entgegenstehen.
+[^art_3-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 #### § 4 Polizeiliche Daten <a id="art-4"></a>
 
