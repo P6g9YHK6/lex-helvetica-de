@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
@@ -30,6 +30,4 @@
 | [832.106](832.106%20Beschluss%20betreffend%20die%20obligatorische%20Aufnahme%20in%20die%20Krankenversicherung%20gewisser%20Kategorien%E2%80%A6.md) | Beschluss betreffend die obligatorische Aufnahme in die Krankenversicherung gewisser Kategorien von Ausländern |  | 1994-03-02 | 1994-03-02 |
 | [832.107](832.107%20Beschluss%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20zur%20%C3%84nderung%20des%20ersten%20Titels%20des%20Gesetzes%E2%80%A6.md) | Beschluss über den Vollzug des Bundesgesetzes zur Änderung des ersten Titels des Gesetzes über die Kranken- und Unfallversicherung |  | 1986-12-17 | 1986-12-17 |
 | [832.108](832.108%20Ausf%C3%BChrungsverordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%E2%80%A6.md) | Ausführungsverordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung |  | 2005-07-04 | 2010-01-01 |
-| [832.201](832.201%20Beschluss%20betreffend%20die%20Festsetzung%20des%20Beitrages%20der%20obligatorischen%20Krankenpflegeversicherung%E2%80%A6.md) | Beschluss betreffend die Festsetzung des Beitrages der obligatorischen Krankenpflegeversicherung für die Einführung der Neuordnung der Pflegefinanzierung |  | 2011-01-01 | 2011-01-01 |
-| [832.202](832.202%20Beschluss%20betreffend%20die%20Festsetzung%20der%20fakturierbaren%20Kosten%20und%20der%20Restbeitr%C3%A4ge%20der%20%C3%B6ffentlichen%E2%80%A6.md) | Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern, die Tages- und Nachtpflegestrukturen, die Sozialmedizinischen Zentren und die selbständigen Pflegefachpersonen |  | 2011-01-01 | 2011-01-01 |
 | [832.310](832.310%20Beschluss%20betreffend%20Durchf%C3%BChrung%20der%20Bundesvorschriften%20%C3%BCber%20die%20Gewichtsbezeichnung%20an%20schweren%E2%80%A6.md) | Beschluss betreffend Durchführung der Bundesvorschriften über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken |  | 1936-08-25 | 1936-08-25 |
