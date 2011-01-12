@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [510.115](510.115%20Vereinbarung%20betreffend%20die%20%C3%9Cbernahme%20der%20Seepolizeikontrollen%20auf%20dem%20Alpnachersee.md) | Vereinbarung betreffend die Übernahme der Seepolizeikontrollen auf dem Alpnachersee |  | 2002-01-01 | 2002-01-01 |
 | [510.2](510.2%20Konkordat%20%C3%BCber%20die%20Grundlagen%20der%20Polizei-Zusammenarbeit%E2%80%A6%20%28Polizeikonkordat%20Zentralschweiz%29.md) | Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz | Polizeikonkordat Zentralschweiz | 1980-02-27 | 2011-01-13 ([OW OGS 2010, 030 - ABl 2010, 1013](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/524/pdf_file)) |
 | [510.21](510.21%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%E2%80%A6%20%28Polizeikonkordat%20Zentralschweiz%29.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) |  | 1979-03-01 | 2010-05-21 |
-| [510.211](510.211%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Zentralschweiz.md) | Ausführungsbestimmungen zum Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1982-05-11 | 2007-08-01 |
 | [510.3](510.3%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2005-01-01 | 2005-01-01 ([OW OGS 2004, 026 - ABl 2004, 310](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/676/pdf_file)) |
 | [510.31](510.31%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-03-12 | 2004-03-12 |
 | [510.4](510.4%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2006-11-09 | 2006-11-09 ([OW OGS 2006, 074 - ABl 2006, 1761](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/912/pdf_file)) |
