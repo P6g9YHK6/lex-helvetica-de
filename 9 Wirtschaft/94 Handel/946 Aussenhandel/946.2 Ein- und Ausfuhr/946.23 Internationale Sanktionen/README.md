@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [946.231.116.9](946.231.116.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Belarus.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Belarus |  | 2006-06-29 | 2008-11-25 ([AS 2008 5275](https://fedlex.data.admin.ch/eli/oc/2008/744)) |
 | [946.231.12](946.231.12%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Republik%20Kongo.md) | Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo |  | 2005-06-23 | 2010-10-18 ([AS 2010 4505](https://fedlex.data.admin.ch/eli/oc/2010/640)) |
 | [946.231.127.6](946.231.127.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Volksrepublik%20Korea.md) | Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea |  | 2006-10-26 | 2009-07-30 ([AS 2009 3857](https://fedlex.data.admin.ch/eli/oc/2009/479)) |
+| [946.231.128.9](946.231.128.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20gewisse%20Personen%20aus%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Côte d'Ivoire |  | 2011-01-19 | 2011-01-19 ([AS 2011 367](https://fedlex.data.admin.ch/eli/oc/2011/60)) |
 | [946.231.13](946.231.13%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire |  | 2005-01-20 | 2007-01-30 ([AS 2007 233](https://fedlex.data.admin.ch/eli/oc/2007/47)) |
 | [946.231.132.9](946.231.132.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Eritrea.md) | Verordnung vom 3. Februar 2010 über Massnahmen gegenüber Eritrea |  | 2010-02-04 | 2010-02-04 ([AS 2010 559](https://fedlex.data.admin.ch/eli/oc/2010/79)) |
 | [946.231.138.1](946.231.138.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Guinea.md) | Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea |  | 2010-02-25 | 2010-04-22 ([AS 2010 1611](https://fedlex.data.admin.ch/eli/oc/2010/232)) |
