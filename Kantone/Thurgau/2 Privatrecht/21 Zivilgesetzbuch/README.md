@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -18,5 +18,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [210](210%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20--%20210.1.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch --> 210.1 |  | 2005-06-01 | 2008-01-01 |
 | [210.1](210.1%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%5B1%5D%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch [1] | EG ZGB | 2011-01-01 | 2011-01-01 |
