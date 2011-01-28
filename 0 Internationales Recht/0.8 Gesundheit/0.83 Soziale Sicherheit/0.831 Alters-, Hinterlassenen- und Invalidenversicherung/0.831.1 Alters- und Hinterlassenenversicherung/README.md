@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 98](https://img.shields.io/badge/Erlasse-98-A3261F)
+![Erlasse: 99](https://img.shields.io/badge/Erlasse-99-A3261F)
 
 ## Erlasse
 
@@ -58,6 +58,7 @@
 | [0.831.109.372.11](0.831.109.372.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Griechenland%20%281980%29.md) | Verwaltungsvereinbarung vom 24. Oktober 1980 zur Durchführung des Abkommens vom 1. Juni 1973 zwischen der Schweiz und Griechenland (mit Anlagen) |  | 1974-12-01 | 1974-12-01 ([AS 1981 184](https://fedlex.data.admin.ch/eli/oc/1981/184_184_184)) |
 | [0.831.109.418.1](0.831.109.418.1%20Abkommen%20mit%20der%20Republik%20Ungarn%20%C3%BCber%20Soziale%20Sicherheit%20%281996%29.md) | Abkommen vom 4. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ungarn über Soziale Sicherheit |  | 1998-01-01 | 1998-01-01 ([AS 2000 1207](https://fedlex.data.admin.ch/eli/oc/2000/195)) |
 | [0.831.109.418.11](0.831.109.418.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Ungarn%20%C3%BCber%20Soziale%E2%80%A6%20%281998%29.md) | Verwaltungsvereinbarung vom 20. Februar 1998 zur Durchführung des Abkommens vom 4. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ungarn über Soziale Sicherheit |  | 1998-01-01 | 1998-01-01 ([AS 2000 1221](https://fedlex.data.admin.ch/eli/oc/2000/197)) |
+| [0.831.109.423.1](0.831.109.423.1%20Abkommen%20mit%20der%20Republik%20Indien%20%C3%BCber%20soziale%20Sicherheit%20%282009%29.md) | Abkommen vom 3. September 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Indien über soziale Sicherheit |  | 2011-01-29 | 2011-01-29 ([AS 2011 1559](https://fedlex.data.admin.ch/eli/oc/2011/226)) |
 | [0.831.109.441.1](0.831.109.441.1%20Abkommen%20mit%20Irland%20%C3%BCber%20Soziale%20Sicherheit%20%281997%29.md) | Abkommen vom 11. Dezember 1997 zwischen der Schweizerischen Eidgenossenschaft und Irland über Soziale Sicherheit |  | 1999-07-01 | 1999-07-01 ([AS 2000 2337](https://fedlex.data.admin.ch/eli/oc/2000/371)) |
 | [0.831.109.441.11](0.831.109.441.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Irland%20%C3%BCber%20Soziale%20Sicherheit%20%282000%29.md) | Verwaltungsvereinbarung vom 12. Mai 2000 zur Durchführung des Abkommens vom 11. Dezember 1997 zwischen der Schweizerischen Eidgenossenschaft und Irland über Soziale Sicherheit |  | 1999-07-01 | 1999-07-01 ([AS 2001 2698](https://fedlex.data.admin.ch/eli/oc/2001/400)) |
 | [0.831.109.449.1](0.831.109.449.1%20Abkommen%20mit%20dem%20Staat%20Israel%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Briefwechsel%29.md) | Abkommen vom 23. März 1984 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Israel über Soziale Sicherheit (mit Briefwechsel) |  | 1985-10-01 | 1985-10-01 ([AS 1985 1350](https://fedlex.data.admin.ch/eli/oc/1985/1350_1350_1350)) |
