@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [540b](540b%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20III%20f%C3%BCr%20Rechtswissenschaft%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern |  | 2006-10-01 | 2010-01-01 ([LU 2009-102](https://srl.lu.ch/api/de/change_documents/file_dictionaries/589/pdf_file)) |
 | [540c](540c%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%C2%ABHaftpflicht-%20und%20Versicherungsrecht%C2%BB%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatsstudiengang «Haftpflicht- und Versicherungsrecht» an der Universität Luzern |  | 2008-04-15 | 2008-04-15 |
 | [540d](540d%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABJudikative%C2%BB.md) | Reglement über den Zertifikatslehrgang «Judikative» |  | 2009-01-01 | 2009-01-01 ([LU 2008-119](https://srl.lu.ch/api/de/change_documents/file_dictionaries/668/pdf_file)) |
+| [540e](540e%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABAgrarrecht%C2%BB.md) | Reglement über den Zertifikatslehrgang «Agrarrecht» |  | 2011-02-01 | 2011-02-01 ([LU 2010-95](https://srl.lu.ch/api/de/change_documents/file_dictionaries/486/pdf_file)) |
 | [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2004-10-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
