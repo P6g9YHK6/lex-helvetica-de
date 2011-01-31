@@ -3,7 +3,7 @@ canton: "LU"
 nr: "917"
 title: "Verordnung über die kontrollierte Ursprungsbezeichnung für Weine"
 link: "https://srl.lu.ch/app/de/texts_of_law/917"
-version_date: "2010-10-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "2009-07-07"
 in_force_since: "2005-01-01"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 917 Verordnung über die kontrollierte Ursprungsbezeichnung für Weine 
 
-## vom 7. Juli 2009* (Stand 1. Oktober 2010)
+## vom 7. Juli 2009* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 178 Absatz 2 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^vom_7_juli_2009_stand_1_oktober_2010-1], die Artikel 19 und 21 der Verordnung über den Rebbau und die Einfuhr von Wein vom 14. November 2007[^vom_7_juli_2009_stand_1_oktober_2010-2] und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998[^vom_7_juli_2009_stand_1_oktober_2010-3], auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+gestützt auf Artikel 178 Absatz 2 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^vom_7_juli_2009_stand_1_februar_2011-1], die Artikel 19 und 21 der Verordnung über den Rebbau und die Einfuhr von Wein vom 14. November 2007[^vom_7_juli_2009_stand_1_februar_2011-2] und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998[^vom_7_juli_2009_stand_1_februar_2011-3] , auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_7_juli_2009_stand_1_oktober_2010-1]: SR 910.1
-[^vom_7_juli_2009_stand_1_oktober_2010-2]: SR 916.140
-[^vom_7_juli_2009_stand_1_oktober_2010-3]: SRL Nr. 903
+[^vom_7_juli_2009_stand_1_februar_2011-1]: SR 910.1
+[^vom_7_juli_2009_stand_1_februar_2011-2]: SR 916.140
+[^vom_7_juli_2009_stand_1_februar_2011-3]: SRL Nr. 903
 
 ### § 1 <a id="art-1"></a>
 
@@ -80,12 +80,13 @@ Methoden der Weinbereitung KUB-/AOC-Weine müssen nach den im Anhang 3 aufgefüh
 
 <sup>3</sup> Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch, Geschmack und Gesamteindruck.
 
-<sup>4</sup> Für die Durchführung der analytischen und der sensorischen Prüfung zieht die Dienststelle Landwirtschaft und Wald Fachleute sowie die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bei und erlässt die nötigen Weisungen.[^art_9-1]
+<sup>4</sup> Für die Durchführung der analytischen und der sensorischen Prüfung zieht die Dienststelle Landwirtschaft und Wald Fachleute sowie die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_9-1] bei und erlässt die nötigen Weisungen.[^art_9-2]
 
-<sup>5</sup> Die Dienststelle Landwirtschaft und Wald teilt den Entscheid über das Ergebnis der analytischen und der sensorischen Prüfung der Dienststelle Lebensmittelkontrolle und Verbraucherschutz mit.[^art_9-2]
+<sup>5</sup> Die Dienststelle Landwirtschaft und Wald teilt den Entscheid über das Ergebnis der analytischen und der sensorischen Prüfung der Dienststelle Lebensmittelkontrolle und Veterinärwesen mit.[^art_9-3]
 
-[^art_9-1]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010 (G 2010 230). 
-[^art_9-2]: Eingefügt durch Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010 (G 2010 230).
+[^art_9-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
+[^art_9-2]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010 (G 2010 230). 
+[^art_9-3]: Eingefügt durch Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010 (G 2010 230).
 
 ### § 10 <a id="art-10"></a>
 
@@ -103,25 +104,29 @@ b. Schloss/Château/Castello: repräsentatives Gebäude im Anbaugebiet, das trad
 
 ### § 12 <a id="art-12"></a>
 
-Rechtsschutz Die Entscheide der Dienststelle Landwirtschaft und Wald können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_12-1] angefochten werden. 4
+Rechtsschutz Die Entscheide der Dienststelle Landwirtschaft und Wald können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_12-1]  angefochten werden. 4
 
 [^art_12-1]: SRL Nr. 40
 
 ### § 13 <a id="art-13"></a>
 
-Aufhebung eines Erlasses Die Verordnung über die kontrollierte Ursprungsbezeichnung für Weine vom 19. Oktober 2004[^art_13-1] wird aufgehoben.
+Aufhebung eines Erlasses Die Verordnung über die kontrollierte Ursprungsbezeichnung für Weine vom 19. Oktober 2004[^art_13-1]  wird aufgehoben.
 
 [^art_13-1]: G 2004 453 (SRL Nr. 917)
 
-### § 14 <a id="art-14"></a>
+### Anhang 1
+
+### Anhang 2
+
+### Anhang 3
+
+#### § 14 <a id="art-14"></a>
 
 Inkrafttreten Die Verordnung tritt am 1. August 2009 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 7. Juli 2009
 
 Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel 5
-
-Anhang 1
 
 ## Verzeichnis der zugelassenen Rebsorten (§ 4 Absatz 1) 
 
@@ -133,21 +138,13 @@ Für die Produktion von Weinen mit kontrollierter Ursprungsbezeichnung (KUB/AOC)
 
 ### 2. Rotwein-Sorten
 
-- 18. Muscat bleu
-
-1\. Blaufränkisch 19. Léon Millot 2. Cabernet cortis 20. Millot-Foch 3. Cabernet dorsa 21. Galotta 4. Cabernet franc 5. Cabernet Jura 6. Cabernet-Sauvignon 7. Diolinoir 8. Dornfelder 9. Gamaret 10. Garanoir 11. Malbec
-
-12\. Maréchal Foch 13. Merlot 14. Pinot noir / Blauburgunder / Clevner 15. Regent 16. St. Laurent 17. Zweigelt 6
-
-Anhang 2
+1\. Blaufränkisch 12. Maréchal Foch 2. Cabernet cortis 13. Merlot 3. Cabernet dorsa 14. Pinot noir / Blauburgunder /Clevner 4. Cabernet franc 15. Regent 5. Cabernet Jura 16. St. Laurent 6. Cabernet-Sauvignon 17. Zweigelt 7. Diolinoir 18. Muscat bleu 8. Dornfelder 19. Léon Millot 9. Gamaret 20. Millot-Foch 10. Garanoir 21. Galotta 11. Malbec 6
 
 ## Verzeichnis der zugelassenen Anbaumethoden (§ 5) 
 
 Für die Produktion von Weinen mit kontrollierter Ursprungsbezeichnung (KUB/AOC) sind folgende Anbaumethoden zugelassen:
 
 1\. Stickelbau 2. Drahtbau im Direktzug 3. Drahtbau in Querterrassenlagen 7
-
-Anhang 3
 
 ## Verzeichnis der zugelassenen Methoden der Weinbereitung (§ 8) 
 
