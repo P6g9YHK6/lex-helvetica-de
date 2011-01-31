@@ -4,28 +4,30 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2011-01-01"
+version_date: "2011-02-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 800 Gesundheitsgesetz 
+## Nr. 800 Gesundheitsgesetz 
 
-## vom 13. September 2005* (Stand 1. Januar 2011)
+## vom 13. September 2005 * (Stand 1. Februar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004[^vom_13_september_2005_stand_1_januar_201-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004[^vom_13_september_2005_stand_1_februar_20-1]
 
 beschliesst:
 
-[^vom_13_september_2005_stand_1_januar_201-1]: GR 2005 1069
+[^vom_13_september_2005_stand_1_februar_20-1]: GR 2005 1069
 
 ## I. Geltungsbereich, Ziel und Zweck
 
-### § 1 <a id="art-1"></a>
+### ,
+
+#### § 1 <a id="art-1"></a>
 
 2
 
@@ -65,23 +67,19 @@ Fachkommissionen Der Regierungsrat kann für die fachliche Beratung oder für be
 
 ### Kantonstierarzt oder -tierärztin
 
-#### § 7 <a id="art-7"></a>
+#### § 7[^art_7-1] <a id="art-7"></a>
 
-<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin leitet den Veterinärdienst[^art_7-1].
+Der Kantonstierarzt oder die Kantonstierärztin erfüllt die Aufgaben, die ihm oder ihr durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder sie berät das Gesundheits- und Sozialdepartement.
 
-<sup>2</sup> Er oder sie erfüllt die Aufgaben, die ihm oder ihr durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder sie berät das Gesundheits- und Sozialdepartement.
-
-[^art_7-1]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Veterinäramt» durch «Veterinärdienst» ersetzt. 
+[^art_7-1]: Fassung gemäss Änderung vom 8. November 2010, in Kraft seit dem 1. Februar 2011 (G 2011 25).
 
 ### Kantonschemiker oder -chemikerin
 
-#### § 8 <a id="art-8"></a>
+#### § 8[^art_8-1] <a id="art-8"></a>
 
-<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin leitet die Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^art_8-1].
+Der Kantonschemiker oder die Kantonschemikerin erfüllt die Aufgaben, die ihm oder ihr durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder sie berät das Gesundheits- und Sozialdepartement.
 
-<sup>2</sup> Er oder sie erfüllt die Aufgaben, die ihm oder ihr durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder sie berät das Gesundheits- und Sozialdepartement.
-
-[^art_8-1]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt. 
+[^art_8-1]: Fassung gemäss Änderung vom 8. November 2010, in Kraft seit dem 1. Februar 2011 (G 2011 25).
 
 ### Kantonsapotheker oder -apothekerin
 
@@ -106,8 +104,6 @@ Der Kantonszahnarzt oder die Kantonszahnärztin erfüllt die Aufgaben, die ihm o
 #### § 12 <a id="art-12"></a>
 
 4
-
-<sup>2</sup> Sie erfüllen die Aufgaben, die ihnen durch die kantonale Gesetzgebung übertragen sind.
 
 ## 2. Gesundheitsbehörden der Gemeinden
 
@@ -137,20 +133,22 @@ Gemeindearzt oder -ärztin
 
 a. Allgemeines
 
-### § 16 <a id="art-16"></a>
+### benötigt,
+
+#### § 16 <a id="art-16"></a>
 
 Bewilligungspflicht und Aufsicht
 
-<sup>1</sup> Eine Berufsausübungsbewilligung (Bewilligung) der zuständigen Behörde[^art_16-1] benötigt, wer unter eigener fachlicher Verantwortung und gewerbsmässig a. Krankheiten, Verletzungen oder sonstige Störungen der psychischen und physischen Gesundheit von Menschen und Tieren nach den Erkenntnissen der anerkannten Wissenschaften oder im Rahmen der wissenschaftlichen Forschung feststellt und behandelt, b. in einem Beruf tätig ist, der im Krankenversicherungsrecht als Leistungserbringer genannt ist, c. Gelenksmanipulationen mit Impulsen vornimmt, Sehhilfen und Zahnersatz herstellt oder kranke, verletzte oder sonst gesundheitlich beeinträchtigte Menschen mit instrumentellen Eingriffen behandelt, welche die Haut verletzen, d. Arzneimittel anwendet, abgibt und herstellt; davon ausgenommen ist die Anwendung und Abgabe komplementärmedizinischer Arzneimittel.
+<sup>1</sup> Eine Berufsausübungsbewilligung (Bewilligung) der zuständigen Behörde[^art_16-1] wer unter eigener fachlicher Verantwortung und gewerbsmässig a. Krankheiten, Verletzungen oder sonstige Störungen der psychischen und physischen Gesundheit von Menschen und Tieren nach den Erkenntnissen der anerkannten Wissenschaften oder im Rahmen der wissenschaftlichen Forschung feststellt und behandelt, b. in einem Beruf tätig ist, der im Krankenversicherungsrecht als Leistungserbringer genannt ist, c. Gelenksmanipulationen mit Impulsen vornimmt, Sehhilfen und Zahnersatz herstellt oder kranke, verletzte oder sonst gesundheitlich beeinträchtigte Menschen mit instrumentellen Eingriffen behandelt, welche die Haut verletzen, d. Arzneimittel anwendet, abgibt und herstellt; davon ausgenommen ist die Anwendung und Abgabe komplementärmedizinischer Arzneimittel.
 
 <sup>2</sup> Unter die Bewilligungspflicht fallen die universitären Medizinalberufe gemäss § 30 und die andern Berufe im Gesundheitswesen gemäss § 36.
 
-<sup>3</sup> Die zuständige Behörde[^art_16-2] kann die Ausübung nicht bewilligungspflichtiger Tätigkeiten verbieten, wenn diese Leib und Leben gefährden. Der Regierungsrat regelt die Rechte und Pflichten bei der Berufsausübung nicht bewilligungspflichtiger Tätigkeiten, insbesondere den Tätigkeitsbereich, durch Verordnung. Für ungefährliche Eingriffe kann er die Bewilligungspflicht nach Absatz 1c aufheben.
+<sup>3</sup> Die zuständige Behörde[^art_16-2]  kann die Ausübung nicht bewilligungspflichtiger Tätigkeiten verbieten, wenn diese Leib und Leben gefährden. Der Regierungsrat regelt die Rechte und Pflichten bei der Berufsausübung nicht bewilligungspflichtiger Tätigkeiten, insbesondere den Tätigkeitsbereich, durch Verordnung. Für ungefährliche Eingriffe kann er die Bewilligungspflicht nach Absatz 1c aufheben.
 
 [^art_16-1]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde in den §§ 16, 17, 20, 21, 31, 33, 34 und 57 die Bezeichnung «Gesundheits- und Sozialdepartement» durch «zuständige Behörde» ersetzt. 
 [^art_16-2]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde in den §§ 16, 17, 20, 21, 31, 33, 34 und 57 die Bezeichnung «Gesundheits- und Sozialdepartement» durch «zuständige Behörde» ersetzt. 
 
-### § 17 <a id="art-17"></a>
+#### § 17 <a id="art-17"></a>
 
 6
 
@@ -313,7 +311,7 @@ Der Regierungsrat regelt die besonderen Rechte und Pflichten der Personen, die e
 
 Betriebsbewilligung
 
-<sup>1</sup> Eine Betriebsbewilligung benötigen a. Spitäler, b. Betriebe wie Spitäler, welche Blut und Blutprodukte nur lagern, c. öffentliche Apotheken und Spitalapotheken, d. andere Organisationen und Einrichtungen, die nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^art_37-1] eine kantonale Zulassung benötigen, wie zum Beispiel Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex), e. Drogerien.
+<sup>1</sup> Eine Betriebsbewilligung benötigen a. Spitäler, b. Betriebe wie Spitäler, welche Blut und Blutprodukte nur lagern, c. öffentliche Apotheken und Spitalapotheken, d. andere Organisationen und Einrichtungen, die nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^art_37-1]  eine kantonale Zulassung benötigen, wie zum Beispiel Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex), e. Drogerien.
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen dieses Gesetzes über die Privatapotheke und Betriebsbewilligungen aufgrund anderer Erlasse.
 
@@ -449,34 +447,33 @@ Schulzahnpflege
 
 Öffentliche Bäder Der Regierungsrat erlässt zur Verhütung von Gesundheitsgefährdungen die erforderlichen Vorschriften über Bau, Unterhalt und Benützung öffentlicher Bäder.
 
-## VI. Kantonales Krebsregister und E-Health- Modellversuche[^vi_kantonales_krebsregister_und_e_health-1] 
+## VI. Kantonales Krebsregister und E-Health- Modellversuche[^vi_kantonales_krebsregister_und_e_health-1]
 
 [^vi_kantonales_krebsregister_und_e_health-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
-## 1. Krebsregister[^1_krebsregister20-1]
+## 1. Krebsregister [^1_krebsregister_20-1]
 
-[^1_krebsregister20-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+[^1_krebsregister_20-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
-### § 53a[^art_53a-1] <a id="art-53a"></a>
+### § 53a <a id="art-53a"></a>
 
 16
 
 Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqualität.
 
-[^art_53a-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-
 ### Betreiber
+
+### 23 sind zu beachten.
 
 #### § 53b[^art_53b-1] <a id="art-53b"></a>
 
-<sup>1</sup> Der Regierungsrat bezeichnet den Betreiber des kantonalen Krebsregisters. Er kann diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 2005[^art_53b-2] sind zu beachten.
+<sup>1</sup> Der Regierungsrat bezeichnet den Betreiber des kantonalen Krebsregisters. Er kann diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 2005
 
 <sup>2</sup> Der Betreiber des kantonalen Krebsregisters muss über die generelle Bewilligung der Sachverständigenkommission zur Offenbarung des Berufsgeheimnisses für die Forschung im Bereich der Medizin oder des Gesundheitswesens im Sinn von Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches verfügen.
 
 <sup>3</sup> Er kann das Krebsregister mit Genehmigung des Regierungsrates auch für andere Kantone führen.
 
 [^art_53b-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-[^art_53b-2]: SRL Nr. 26
 
 ### Datenschutz
 
@@ -490,7 +487,7 @@ Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthäl
 
 17
 
-<sup>2</sup> Zur Sicherung der Qualität der im kantonalen Krebsregister gesammelten Personendaten kann der Betreiber diese mit folgenden nicht anonymisierten Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009<sup>26</sup> abgleichen: a. Name und Vorname, b. Geburtsdatum, c. Adresse, d. Adressmutation (Neuzuzüger und Abmeldungen), e. BFS-Gemeindenummer, f. Geschlecht, g. AHV-Versichertennummer, h. Vitalstatus.
+<sup>2</sup> Zur Sicherung der Qualität der im kantonalen Krebsregister gesammelten Personendaten kann der Betreiber diese mit folgenden nicht anonymisierten Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009<sup>26</sup>  abgleichen: a. Name und Vorname, b. Geburtsdatum, c. Adresse, d. Adressmutation (Neuzuzüger und Abmeldungen), e. BFS-Gemeindenummer, f. Geschlecht, g. AHV-Versichertennummer, h. Vitalstatus.
 
 [^art_53d-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
@@ -506,7 +503,7 @@ Datenweitergabe und Publikationen
 
 <sup>2</sup> Er hat sicherzustellen, dass in den auf den gesammelten Personendaten basierenden Publikationen keine Identifizierung der betroffenen Personen möglich ist.
 
-<sup>3</sup> Die Weitergabe von anonymisierten Personendaten an öffentliche Statistikstellen und Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 2006<sup>29</sup>.
+<sup>3</sup> Die Weitergabe von anonymisierten Personendaten an öffentliche Statistikstellen und Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 2006<sup>29</sup> .
 
 <sup>26</sup> <sup>SRL Nr. 25</sup>
 
@@ -532,9 +529,7 @@ Datensicherheit
 
 ### 19
 
-#### § 53h[^art_53h-1] <a id="art-53h"></a>
-
-[^art_53h-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+#### § 53h <a id="art-53h"></a>
 
 ## VII. Massnahmen gegen übertragbare Krankheiten
 
@@ -616,15 +611,15 @@ b. Erziehungsgesetz vom 28. Oktober 1953<sup>41</sup> § 142 wird aufgehoben.
 
 c. Gesetz über die Volksschulbildung vom 22. März 1999<sup>42</sup> § 9 Absatz 2
 
-<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005<sup>43</sup>. Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
+<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005<sup>43</sup> . Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
 
-d. Gesetz über die Gymnasialbildung vom 12. Februar 2001<sup>44</sup> § 7 Absätze 1b und 2
+d. Gesetz über die Gymnasialbildung vom 12. Februar 2001 <sup>44</sup> § 7 Absätze 1b und 2
 
 <sup>1</sup> Die folgenden schulischen Dienste stehen den Lernenden bei Bedarf zur Verfügung:
 
 - b. schulärztliche und schulzahnärztliche Dienste (mit Prophylaxe),
 
-<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005<sup>45</sup>. Der Regierungsrat regelt soweit nötig die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
+<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005<sup>45</sup> . Der Regierungsrat regelt soweit nötig die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
 
 ### § 64 <a id="art-64"></a>
 
@@ -652,7 +647,7 @@ Inkrafttreten
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>46</sup>
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.<sup>47</sup>
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>47</sup>
 
 Luzern, 13. September 2005
 
