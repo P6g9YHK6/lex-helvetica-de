@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2011-01-13"
+version_date: "2011-02-01"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 350 Gesetz über die Luzerner Polizei 
 
-## vom 27. Januar 1998* (Stand 13. Januar 2011)
+## vom 27. Januar 1998 * (Stand 1. Februar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_13_januar_2011-1],[^vom_27_januar_1998_stand_13_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_1_februar_2011-1],[^vom_27_januar_1998_stand_1_februar_2011-2]
 
 beschliesst:
 
-[^vom_27_januar_1998_stand_13_januar_2011-1]: GR 1997 876
-[^vom_27_januar_1998_stand_13_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_27_januar_1998_stand_1_februar_2011-1]: GR 1997 876
+[^vom_27_januar_1998_stand_1_februar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines
 
@@ -40,12 +40,11 @@ d. sie leistet den Verwaltungs- und Justizbehörden Amts- und Vollzugshilfe, sow
 
 ### § 1a[^art_1a-1] <a id="art-1a"></a>
 
-Vorbehalt der Strafprozessordnungen Für die Tätigkeit der Polizei in der Strafverfolgung und der Strafuntersuchung gelten die
-
-<sup>5</sup> und die Schweizerische Schweizerische Strafprozessordnung vom 5. Oktober 2007 Jugendstrafprozessordnung vom 20. März 2009[^art_1a-2] .
+Vorbehalt der Strafprozessordnungen Für die Tätigkeit der Polizei in der Strafverfolgung und der Strafuntersuchung gelten die Schweizerische Strafprozessordnung vom 5. Oktober 2007 [^art_1a-2] und die Schweizerische Jugendstrafprozessordnung vom 20. März 2009[^art_1a-3] .
 
 [^art_1a-1]: Eingefügt durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
-[^art_1a-2]: SR 312.1
+[^art_1a-2]: SR 312.0
+[^art_1a-3]: SR 312.1
 
 ### § 2 Zusammenarbeit <a id="art-2"></a>
 
@@ -70,6 +69,11 @@ Information Die Luzerner Polizei informiert die Öffentlichkeit über ihre Täti
 <sup>1</sup> Die Luzerner Polizei führt im Rahmen der geltenden Datenschutzgesetzgebung die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben notwendigen Datensammlungen. 3
 
 <sup>2</sup> Sie kann Daten im Rahmen der Zusammenarbeit mit Polizeiorganen anderer Gemeinwesen und mit staatlichen Institutionen erheben, bearbeiten und weitergeben. Daten dürfen nur weitergegeben werden, wenn dies zur Erfüllung der gesetzlichen Aufgaben der Informationsempfängerinnen und -empfänger erforderlich ist.
+
+<sup>3</sup> Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist gemäss Artikel 13 Absatz 1 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS- Konkordat) vom 2. April 2009[^art_4-1].[^art_4-2]
+
+[^art_4-1]: SRL Nr. 354
+[^art_4-2]: Eingefügt durch Änderung vom 8. November 2010, in Kraft seit dem 1. Februar 2011 (G 2011 23).
 
 ### § 4a[^art_4a-1] Abrufverfahren <a id="art-4a"></a>
 
@@ -110,9 +114,9 @@ Polizeiliche Befugnisse Die Luzerner Polizei trifft zur Erfüllung ihres Auftrag
 
 ### § 9 Anhaltung und Identitätsfeststellung <a id="art-9"></a>
 
-<sup>1</sup> Die Luzerner Polizei kann im Rahmen einer Fahndung, zur Gefahrenabwehr sowie zur Durchsetzung der Rechtsordnung Personen zur Feststellung ihrer Personalien anhalten und abklären, ob nach ihnen oder nach Fahrzeugen oder andern Sachen, die sich in ihrem Gewahrsam befinden, gefahndet wird oder ob sie die Rechtsordnung verletzt haben. 5
+<sup>1</sup> Die Luzerner Polizei kann im Rahmen einer Fahndung, zur Gefahrenabwehr sowie zur Durchsetzung der Rechtsordnung Personen zur Feststellung ihrer Personalien anhalten und abklären, ob nach ihnen oder nach Fahrzeugen oder andern Sachen, die sich in ihrem Gewahrsam befinden, gefahndet wird oder ob sie die Rechtsordnung verletzt haben.
 
-<sup>2</sup> Angehaltene Personen sind verpflichtet, auf Verlangen ihre Personalien anzugeben, mitgeführte Ausweise vorzulegen, Sachen in ihrem Gewahrsam vorzuzeigen und zu diesem Zweck Behältnisse und Fahrzeuge zu öffnen.
+<sup>2</sup> Angehaltene Personen sind verpflichtet, auf Verlangen ihre Personalien anzugeben, mitgeführte Ausweise vorzulegen, Sachen in ihrem Gewahrsam vorzuzeigen und zu diesem Zweck Behältnisse und Fahrzeuge zu öffnen. 5
 
 <sup>3</sup> Die Luzerner Polizei kann angehaltene Personen auf den Polizeiposten führen, wenn ihre Identität an Ort nicht sicher oder nur mit erheblichen Schwierigkeiten feststellbar ist oder wenn sie diese Personen verdächtigt, unrichtige Angaben zu machen.
 
