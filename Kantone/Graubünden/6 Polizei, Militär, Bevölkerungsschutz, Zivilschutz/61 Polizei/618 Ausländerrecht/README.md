@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [618.120](618.120%20Verordnung%20%C3%BCber%20den%20Finanzbedarf%20bei%20Familiennachz%C3%BCgen%20von%20Personen%20aus%20Drittstaaten%20%28ABzGVVzAAG%29.md) | Verordnung über den Finanzbedarf bei Familiennachzügen von Personen aus Drittstaaten | ABzGVVzAAG | 2007-06-01 | 2009-08-01 |
 | [618.150](618.150%20Geb%C3%BChrentarif%20zur%20Ausl%C3%A4nder-%20und%20Asylgesetzgebung.md) | Gebührentarif zur Ausländer- und Asylgesetzgebung |  | 2002-06-04 | 2011-01-24 ([GR 2011-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2362/pdf_file)) |
 | [618.170](618.170%20Geb%C3%BChrentarif%20f%C3%BCr%20arbeitsmarktliche%20%C3%9Cberpr%C3%BCfung%20von%20Ausl%C3%A4ndergesuchen.md) | Gebührentarif für arbeitsmarktliche Überprüfung von Ausländergesuchen |  | 1995-02-01 | 1995-02-01 |
+| [618.200](618.200%20Reglement%20f%C3%BCr%20die%20Integrationskommission.md) | Reglement für die Integrationskommission |  | 2011-02-01 | 2011-02-01 |
