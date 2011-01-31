@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2008-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
 
-## vom 23. September 1997* (Stand 1. Januar 2008)
+## vom 23. September 1997* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_januar_200-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_februar_20-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_23_september_1997_stand_1_januar_200-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_23_september_1997_stand_1_februar_20-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Aufgaben kantonaler Behörden
 
@@ -64,13 +64,11 @@ beschliesst:
 
 ### 3
 
-### die Untersuchungs-
-
 #### § 6 <a id="art-6"></a>
 
-<sup>2</sup> Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für den Vollzug des Gewässerschutzrechtes braucht; insbesondere a. die Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^art_6-1] ergebnisse von Wasser- und Abwasserproben, b. die Gebäudeversicherung des Kantons Luzern die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten, c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus dem landwirtschaftlichen Datenpool.
+<sup>2</sup> Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für den Vollzug des Gewässerschutzrechtes braucht; insbesondere a. die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_6-1]  die Untersuchungsergebnisse von Wasser- und Abwasserproben, b. die Gebäudeversicherung des Kantons Luzern die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten, c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus dem landwirtschaftlichen Datenpool.
 
-[^art_6-1]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt. 
+[^art_6-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung « Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
 
 #### § 7 <a id="art-7"></a>
 
@@ -86,7 +84,7 @@ Delegation von Aufgaben an die Gemeinden
 
 4
 
-d. das Inventar der Wassernutzungen aus ober- und unterirdischen Gewässern für Trinkwasser- und Brauchwasserzwecke, e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
+e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
 
 <sup>3</sup> Die Inventare sind laufend nachzuführen.
 
@@ -215,7 +213,7 @@ Bauen und Graben in gefährdeten Bereichen
 
 ### Projektgenehmigungen und Sanierungsverfügungen
 
-### finden in diesem Fall sinngemäss
+### finden in diesem Fall sinngemäss An-
 
 #### § 31[^art_31-1] <a id="art-31"></a>
 
@@ -225,7 +223,7 @@ Bauen und Graben in gefährdeten Bereichen
 
 <sup>3</sup> Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig sind, sorgen bei Bedarf für die Sanierung der Anlagen.
 
-<sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5 des Planungs- und Baugesetzes vom 7. März 1989[^art_31-2] und § 64 Absatz 3 der Planungs- und Bauverordnung vom 27. November 2001[^art_31-3] Anwendung.
+<sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5 des Planungs- und Baugesetzes vom 7. März 1989[^art_31-2] und § 64 Absatz 3 der Planungs- und Bauverordnung vom 27. November 2001[^art_31-3] wendung.
 
 [^art_31-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 [^art_31-2]: SRL Nr. 735
