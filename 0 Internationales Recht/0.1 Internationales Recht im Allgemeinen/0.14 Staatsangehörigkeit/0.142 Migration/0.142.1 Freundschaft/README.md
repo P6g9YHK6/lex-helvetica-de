@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 189](https://img.shields.io/badge/Erlasse-189-A3261F)
+![Erlasse: 190](https://img.shields.io/badge/Erlasse-190-A3261F)
 
 ## Bereiche
 
@@ -174,6 +174,7 @@
 | [0.142.116.632.1](0.142.116.632.1%20Abkommen%20mit%20der%20Regierung%20von%20Rum%C3%A4nien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%282003%29.md) | Abkommen vom 15. Dezember 2003 zwischen dem Schweizerischen Bundesrat und der Regierung von Rumänien über die gegenseitige Aufhebung der Visumpflicht (mit Anhang) |  | 2004-02-22 | 2004-02-22 ([AS 2004 3653](https://fedlex.data.admin.ch/eli/oc/2004/498)) |
 | [0.142.116.637](0.142.116.637%20Abkommen%20mit%20der%20Regierung%20von%20Rum%C3%A4nien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281999%29.md) | Abkommen vom 25. November 1999 zwischen dem Schweizerischen Bundesrat und der Regierung von Rumänien über den Austausch von Stagiaires |  | 2000-07-25 | 2000-07-25 ([AS 2004 571](https://fedlex.data.admin.ch/eli/oc/2004/41)) |
 | [0.142.116.639](0.142.116.639%20Abkommen%20mit%20der%20Regierung%20von%20Rum%C3%A4nien%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%E2%80%A6%20%28mit%20Durchf%C3%BChrungsprotokoll%29.md) | Abkommen vom 13. Juni 2008 zwischen dem Schweizerischen Bundesrat und der Regierung von Rumänien über die Rückübernahme von Personen (mit Durchführungsprotokoll) |  | 2009-01-18 | 2009-01-18 ([AS 2009 1771](https://fedlex.data.admin.ch/eli/oc/2009/264)) |
+| [0.142.116.652](0.142.116.652%20Abkommen%20zwischen%20dem%20Bundesrat%20der%20Schweizerischen%20Eidgenossenschaft%20und%20der%20Regierung%E2%80%A6%20%282009%29.md) | Abkommen vom 21. September 2009 zwischen dem Bundesrat der Schweizerischen Eidgenossenschaft und der Regierung der Russischen Föderation über die Erleichterung der Visaerteilung für Staatsangehörige der Russischen Föderation und der Schweizerischen Eidgenossenschaft |  | 2011-02-01 | 2011-02-01 ([AS 2011 513](https://fedlex.data.admin.ch/eli/oc/2011/75)) |
 | [0.142.116.657](0.142.116.657%20Abkommen%20mit%20der%20Regierung%20der%20Russischen%20F%C3%B6deration%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281993%29.md) | Abkommen vom 2. September 1993 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Russischen Föderation über den Austausch von Stagiaires |  | 1993-09-02 | 1993-09-02 ([AS 1993 2900](https://fedlex.data.admin.ch/eli/oc/1993/2900_2900_2900)) |
 | [0.142.116.822](0.142.116.822%20Abkommen%20mit%20der%20Republik%20Serbien%20%C3%BCber%20die%20Erleichterung%20der%20Visaerteilung%20%282009%29.md) | Abkommen vom 30. Juni 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien über die Erleichterung der Visaerteilung |  | 2010-07-01 | 2010-07-01 ([AS 2010 3007](https://fedlex.data.admin.ch/eli/oc/2010/401)) |
 | [0.142.116.829](0.142.116.829%20Abkommen%20mit%20der%20Republik%20Serbien%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%E2%80%A6%20%28mit%20Durchf%C3%BChrungsprot.%20und%20Anh%C3%A4ngen%29.md) | Abkommen vom 30. Juni 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Durchführungsprot. und Anhängen) |  | 2010-05-01 | 2010-05-01 ([AS 2010 1685](https://fedlex.data.admin.ch/eli/oc/2010/254)) |
