@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2010-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 701 Umweltschutzverordnung 
 
-## vom 15. Dezember 1998* (Stand 1. Januar 2010)
+## vom 15. Dezember 1998* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_januar_2010-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_februar_201-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_15_dezember_1998_stand_1_januar_2010-1]: SRL Nr. 700
+[^vom_15_dezember_1998_stand_1_februar_201-1]: SRL Nr. 700
 
 ## I. Allgemeine Zuständigkeitsordnung
 
@@ -55,13 +55,13 @@ Umweltbeobachtung
 
 <sup>3</sup> Die Ergebnisse der Beobachtungen sind öffentlich.
 
-### sind der Dienststelle
+### sind der Dienststelle Um-
 
 #### § 5 <a id="art-5"></a>
 
 Förderung
 
-<sup>1</sup> Die Gesuche um Unterstützung gemäss § 7 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)[^art_5-1] Umwelt und Energie einzureichen.
+<sup>1</sup> Die Gesuche um Unterstützung gemäss § 7 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)[^art_5-1] welt und Energie einzureichen.
 
 <sup>2</sup> Die Höhe der Unterstützung bemisst sich nach dem Ausmass des öffentlichen Interesses und der mutmasslichen Reduktion der Umweltbelastung und beträgt maximal 30 Prozent der Kosten.
 
@@ -202,13 +202,13 @@ Lärmsanierung der Eisenbahnen Die Dienststelle Verkehr und Infrastruktur vollzi
 
 ### § 20 <a id="art-20"></a>
 
-### [^vollzieht_die_bestim-1] vollzieht die Bestim-
+### [^vollzieht_die_bestimmun-1] vollzieht die Bestimmun-
 
-[^vollzieht_die_bestim-1]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt. 
+[^vollzieht_die_bestimmun-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung « Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
 
 #### § 21[^art_21-1] <a id="art-21"></a>
 
-Getränkeverpackungen Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz mungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000[^art_21-2] .
+Getränkeverpackungen Die Dienststelle Lebensmittelkontrolle und Veterinärwesen gen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000[^art_21-2] .
 
 [^art_21-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 [^art_21-2]: SR 814.621
@@ -244,11 +244,15 @@ Deponienachsorge Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetze
 
 ## 2. Sonderabfälle
 
-### § 25 <a id="art-25"></a>
+### bezeichnet Annahmestel-
+
+#### § 25 <a id="art-25"></a>
 
 <sup>2</sup> Es entsorgt insbesondere a. die Sonderabfälle, bei denen weder der Abgeber noch der Empfänger ermittelt werden kann, b. die Sonderabfälle, deren Abgeber oder Empfänger seine Entsorgungspflicht wegen Zahlungsunfähigkeit nicht erfüllen kann und seinen Wohn- oder Geschäftssitz im Kanton hat.
 
-<sup>3</sup> Die Kantonsapothekerin oder der Kantonsapotheker bezeichnet Annahmestellen für Kleinmengen von Haushaltchemikalien und sammelt und entsorgt die übergebenen Abfälle.
+<sup>3</sup> Die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_25-1] len für Kleinmengen von Haushaltchemikalien und sammelt und entsorgt die übergebenen Abfälle.
+
+[^art_25-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 25, 35, 38 und 41a die Bezeichnung «Kantonsapotheker oder Kantonsapothekerin» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
 
 ## 3. Spezielle Abfallanlagen
 
@@ -264,21 +268,15 @@ Lagerung und Verschrottung ausgedienter Strassenfahrzeuge und Baumaschinen
 
 [^art_26-1]: SR 814.600
 
-#### § 27 <a id="art-27"></a>
-
-Gestaltung der Sammelplätze für ausgediente Strassenfahrzeuge und Baumaschinen
-
-<sup>1</sup> Der Annahme- und der Verladeplatz für ausgediente Strassenfahrzeuge und Baumaschinen sind mit einem dichten und widerstandsfähigen Belag zu versehen und über einen Schlammsammler und Mineralölabscheider zu entwässern.
-
-<sup>2</sup> Die Vorbereitungs- und Demontagearbeiten sind auf einem dichten, abflusslosen und überdeckten Platz durchzuführen, der für die gefahrlose Entnahme von Treibstoff, Schmierölen, Säuren und dergleichen eingerichtet ist.
-
-<sup>3</sup> Die bautechnische Ausführung der Verkehrswege und des Betriebsareals ist den örtlichen Grund- und Quellwasserverhältnissen anzupassen.
-
-<sup>4</sup> Die zur weiteren Verwendung vorgesehenen Karosserien und Bestandteile sind in einem Gebäude zu lagern.
-
 ### 9
 
+#### § 27 <a id="art-27"></a>
+
 #### § 28 <a id="art-28"></a>
+
+Metallhaltige Abfallsperrgüter
+
+<sup>1</sup> Metallhaltige Abfallsperrgüter dürfen im Freien nur auf bewilligten Lagerplätzen, in Aufbereitungsanlagen des Altmetallhandels oder in den Sammelstellen der Gemeinden gelagert werden.
 
 <sup>2</sup> Die Gemeinden richten Sammelstellen ein oder organisieren Sonderabfuhren für metallhaltige Abfallsperrgüter.
 
@@ -310,6 +308,8 @@ Sanierungsprojekt
 
 10
 
+<sup>5</sup> Deponien und Standorte müssen zur Ablagerung von Siedlungsabfällen geschaffen und betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG geleistet werden können. Diese betragen maximal 20 Prozent der anrechenbaren Sanierungskosten.
+
 ## VI. Bodenschutz
 
 ### entscheidet über weiter gehende
@@ -340,6 +340,8 @@ Umgang mit dem Boden
 
 #### § 35 <a id="art-35"></a>
 
+<sup>3</sup> Sie erteilt die Bewilligung zur Anwendung von Mitteln zum Schutz von Pflanzen vor Nagetieren (Rodentizide).
+
 #### § 36 <a id="art-36"></a>
 
 Besondere Zuständigkeiten
@@ -362,28 +364,35 @@ Aufgaben der Dienststelle Umwelt und Energie
 
 <sup>2</sup> Es unterhält einen Pikettdienst für Öl- und Chemieunfälle.
 
-### § 38 <a id="art-38"></a>
+### sowie die Dienststel-
+
+#### § 38 <a id="art-38"></a>
 
 12
 
-### § 39 <a id="art-39"></a>
+<sup>2</sup> In der Arbeitsgruppe sind die Gebäudeversicherung, die Dienststelle Lebensmittelkontrolle und Veterinärwesen, die Dienststelle Wirtschaft und Arbeit[^art_38-1] le Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und Energie.
+
+[^art_38-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt. 
+
+#### § 39 <a id="art-39"></a>
 
 Meldestelle Die Einsatzzentrale der Luzerner Polizei ist die Meldestelle gemäss Bundesrecht.
 
-### § 40 <a id="art-40"></a>
+#### § 40 <a id="art-40"></a>
 
 Aufgebot und Koordination der Dienste für den Katastrophenschutz Die Einsatzzentrale bietet die Dienste gemäss den Alarmplänen auf, die Einsatzleitzentrale ergreift die nötigen Sofortmassnahmen und koordiniert den Einsatz.
 
-### § 41 <a id="art-41"></a>
+#### § 41 <a id="art-41"></a>
 
 Alarmierung und Information der Bevölkerung Die Alarmierung und die Information der Bevölkerung werden in einer Weisung des Bau-, Umwelt- und Wirtschaftsdepartementes geregelt.
 
-### § 41a[^art_41a-1] <a id="art-41a"></a>
+#### § 41a[^art_41a-1] <a id="art-41a"></a>
 
-Gefahrengutbeauftragtenverordnung Die Kantonsapothekerin oder der Kantonsapotheker vollzieht im Bereich der Strasse die Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) vom 15. Juni 2001 [^art_41a-2] .
+Gefahrengutbeauftragtenverordnung Die Dienststelle Lebensmittelkontrolle und Veterinärwesen vollzieht im Bereich der Strasse die Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) vom 15. Juni 2001 .
+
+<sup>30</sup>
 
 [^art_41a-1]: Fassung gemäss Änderung vom 28. Januar 2003, in Kraft seit dem 1. Februar 2003 (G 2003 8).
-[^art_41a-2]: SR 741.622
 
 ## 2. Öl-, Chemie- und Strahlenwehr
 
@@ -391,9 +400,14 @@ Gefahrengutbeauftragtenverordnung Die Kantonsapothekerin oder der Kantonsapothek
 
 #### § 42 <a id="art-42"></a>
 
-#### § 43 <a id="art-43"></a>
+<sup>4</sup> Das Justiz- und Sicherheitsdepartement[^art_42-1] kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen.[^art_42-2]
 
-Kantonsexpertinnen und -experten
+[^art_42-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 42–44 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
+[^art_42-2]: Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
+
+### Kantonsexpertinnen und -experten
+
+#### § 43 <a id="art-43"></a>
 
 <sup>1</sup> Der Regierungsrat ernennt Kantonsexpertinnen und -experten für die Öl-, die Chemie- und die Strahlenwehr. Sie sind dem kantonalen Feuerwehrinspektorat unterstellt.
 
@@ -403,9 +417,9 @@ Kantonsexpertinnen und -experten
 
 [^art_43-1]: Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
 
-#### § 44 <a id="art-44"></a>
+### Aufgaben des Feuerwehrinspektorats
 
-Aufgaben des Feuerwehrinspektorats
+#### § 44 <a id="art-44"></a>
 
 <sup>1</sup> Das kantonale Feuerwehrinspektorat leitet in Zusammenarbeit mit den Kantonsexpertinnen und -experten die Ausbildung und sorgt für die nötige Ausrüstung.
 
@@ -413,9 +427,9 @@ Aufgaben des Feuerwehrinspektorats
 
 [^art_44-1]: Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
 
-#### § 45 <a id="art-45"></a>
+### Einsatz
 
-Einsatz
+#### § 45 <a id="art-45"></a>
 
 <sup>1</sup> Die Orts- und die Betriebsfeuerwehren sind zuständig für die Sofortmassnahmen und für Bagatellfälle.
 
@@ -423,21 +437,19 @@ Einsatz
 
 #### § 46 <a id="art-46"></a>
 
-Rechnungsführung
-
-<sup>1</sup> Die Kosten für einen Einsatz der Orts- oder der Betriebsfeuerwehr stellen die Gemeinden direkt der Verursacherin oder dem Verursacher in Rechnung.
-
-<sup>2</sup> Die Kosten für einen Einsatz des Stützpunkts stellt die Dienststelle Umwelt und Energie der Verursacherin oder dem Verursacher in Rechnung.
-
-<sup>3</sup> Die Rechnung für die Stützpunkte führt die Dienststelle Umwelt und Energie.
+14
 
 ## IX. Umweltverträglichkeitsprüfung
 
 ### § 47 <a id="art-47"></a>
 
-14
+Zuständige Behörde; massgebliches Verfahren
+
+<sup>1</sup> Die Prüfung der Umweltverträglichkeit nach Artikel 10a des Umweltschutzgesetzes wird von der Behörde durchgeführt, die im Rahmen des massgeblichen Verfahrens über das Projekt entscheidet.[^art_47-1]
 
 <sup>2</sup> Das für die Prüfung massgebliche Verfahren wird im Anhang dieser Verordnung festgelegt, soweit es nicht durch Bundesrecht geordnet ist.
+
+[^art_47-1]: Fassung gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Dezember 2008 (G 2008 411). 
 
 ### § 48 <a id="art-48"></a>
 
@@ -458,6 +470,8 @@ Verfahrensvorschriften
 
 #### § 49[^art_49-1] <a id="art-49"></a>
 
+<sup>4</sup> Werden die in Absatz 1 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen.
+
 [^art_49-1]: Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385). 
 
 ## XI. Übergangs- und Schlussbestimmungen
@@ -466,7 +480,7 @@ Verfahrensvorschriften
 
 Übergangsbestimmung
 
-<sup>1</sup> Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung 1989[^art_50-1] von Ausrüstungen für die Ölwehr weiterverwendet.
+<sup>1</sup> Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September 1989[^art_50-1]  werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung von Ausrüstungen für die Ölwehr weiterverwendet.
 
 <sup>2</sup> Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbleibenden Stützpunkte aufgeteilt.
 
@@ -478,13 +492,11 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 [^art_51-1]: K 1989 1865 und G 1990 1 (SRL Nr. 701)
 
-### 3
+### 1
 
 #### § 52 <a id="art-52"></a>
 
-## Anhang[^anhang1-1]
-
-[^anhang1-1]: Fassung gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Dezember 2008 (G 2008 411).
+## Anhang
 
 ## Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren
 
@@ -494,11 +506,15 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
-## 11.2 **Hauptstrassen, die mit Bundeshilfe Projektbewilligungsverfahren (§§ 69 ff. ausgebaut werden (Art. 12 Treibstoff- Strassengesetz vom 21. März 1995 ) zollgesetz vom 22. März 1985[^11_2_hauptstrassen_die_mit_bundeshilfe_p-1] ) 
+## 11.2 **Hauptstrassen, die mit Bundeshilfe Projektbewilligungsverfahren (§§ 69 ff. Strassengesetz vom 21. März 1995[^11_2_hauptstrassen_die_mit_bundeshilfe_p-1]) 
 
-[^11_2_hauptstrassen_die_mit_bundeshilfe_p-1]: SR 725.116.2
+[^11_2_hauptstrassen_die_mit_bundeshilfe_p-1]: SRL Nr. 755
 
-## 11.3 Andere Hochleistungs- und Hauptverkehrsstrassen (HLS und HVS) 11.4 Parkhäuser und -plätze für mehr als Baubewilligungsverfahren (§ 196 Pla- 500 Motorwagen nungs- und Baugesetz vom 7. März 1989 [PBG][^11_3_andere_hochleistungs_und_hauptver-1] ) 
+## ausgebaut werden (Art. 12 Treibstoffzollgesetz vom 22. März 1985[^ausgebaut_werden_art_12_treibstoff-1]) 
+
+[^ausgebaut_werden_art_12_treibstoff-1]: SR 725.116.2
+
+## 11.3 Andere Hochleistungs- und Hauptverkehrsstrassen (HLS und HVS) 11.4 Parkhäuser und -plätze für mehr als Baubewilligungsverfahren (§ 196 Pla- 500 Motorwagen nungs- und Baugesetz vom 7. März 1989 [PBG][^11_3_andere_hochleistungs_und_hauptver-1]) 
 
 [^11_3_andere_hochleistungs_und_hauptver-1]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -510,11 +526,11 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ## 21 Erzeugung von Energie
 
-## 21.2 **Anlagen zur thermischen Energieer- Plangenehmigungsverfahren (Art. 7 zeugung mit einer Feuerungswärme- BG über die Arbeit in Industrie, Geleistung oder einer pyrolytischen Leis- werbe und Handel [Arbeitsgesetz] vom 13. März 1964[^21_2_anlagen_zur_thermischen_energieer_p-1]
+## 21.2 **Anlagen zur thermischen Energieer- Plangenehmigungsverfahren (Art. 7 BG zeugung mit einer Feuerungswärme- über die Arbeit in Industrie, Gewerbe leistung oder einer pyrolytischen Leis- und Handel [Arbeitsgesetz] vom 13. März 1964[^21_2_anlagen_zur_thermischen_energieer_p-1]); falls kein Plangeneh-
 
 [^21_2_anlagen_zur_thermischen_energieer_p-1]: SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## tung von ); falls kein Plange- - mehr als 100 MWth bei fossilen nehmigungsverfahren durchgeführt Energieträgern werden muss: Baubewilligungsverfah- - mehr als 20 MWth bei erneuerbaren ren (§ 196 PBG) Energieträgern - mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) 21.2a Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t Substrat (Frischsubstrat) pro Jahr 
+## tung von - mehr als 100 MWth bei fossilen migungsverfahren durchgeführt werden Energieträgern muss: Baubewilligungsverfahren (§ 196 - mehr als 20 MWth bei erneuerbaren PBG) Energieträgern - mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) 21.2a Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t Substrat (Frischsubstrat) pro Jahr 
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
@@ -522,33 +538,33 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 [^21_3_speicher_und_laufkraftwerke_sowie_m-1]: SR 814.011
 
-## 2. Stufe: Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 21.4 Anlagen zur Nutzung der Erdwärme Konzessionsverfahren (§§ 10 ff. Was- (einschliesslich der Wärme von Grund- sernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003[^2_stufe-1]
+## 2. Stufe: Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 21.4 Anlagen zur Nutzung der Erdwärme Konzessionsverfahren (§§ 10 ff. Was- (einschliesslich der Wärme von Grund- sernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003[^2_stufe-1]) 
 
 [^2_stufe-1]: SRL Nr. 770
 
-## wasser) mit mehr als 5 MWth ) 21.6 **Erdölraffinerien Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 21.7 Anlagen zur Gewinnung von Erdöl, Plangenehmigungsverfahren (Art. 7 Erdgas oder Kohle Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 21.8 Anlagen zur Nutzung der Windenergie Nutzungsplanungsverfahren (§§ 61 ff. mit einer installierten Leistung von mehr PBG) als 5 MW 21.9 Fotovoltaikanlagen mit einer installierten Leistung von mehr als 5 MW, die nicht an Gebäuden angebracht sind 
+## wasser) mit mehr als 5 MWth 21.6 **Erdölraffinerien Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 21.7 Anlagen zur Gewinnung von Erdöl, Erd- Plangenehmigungsverfahren (Art. 7 gas oder Kohle Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 21.8 Anlagen zur Nutzung der Windenergie Nutzungsplanungsverfahren (§§ 61 ff. mit einer installierten Leistung von mehr PBG) als 5 MW 21.9 Fotovoltaikanlagen mit einer installierten Leistung von mehr als 5 MW, die nicht an Gebäuden angebracht sind 
 
 ## 22 Übertragung und Lagerung von Energie
 
-## 22.3 Lager für Gas-, Brenn- und Treibstoff, Baubewilligungsverfahren (§ 196 die bei Normalbedingungen mehr als PBG) 50000 m<sup>3</sup> Gas bzw. 5000 m<sup>3</sup> Flüssigkeit enthalten 
+## 22.3 Lager für Gas-, Brenn- und Treibstoff, Baubewilligungsverfahren (§ 196 PBG) die bei Normalbedingungen mehr als 50000 m<sup>3</sup> Gas bzw. 5000 m<sup>3</sup> Flüssigkeit enthalten 
 
 ## Wasserbau
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
-## 30.1 Werke zur Regulierung des Wasser- Projektbewilligungsverfahren (§§ 22 ff. standes oder des Abflusses von na- Wasserbaugesetz vom 30. Januar türlichen Seen von mehr als 3 km<sup>2</sup> 1979[^30_1_werke_zur_regulierung_des_wasser_pr-1] ) 
+## 30.1 Werke zur Regulierung des Wasser- Projektbewilligungsverfahren (§§ 22 ff. standes oder des Abflusses von natürli- Wasserbaugesetz vom 30. Januar chen Seen von mehr als 3 km<sup>2</sup> mittlerer 1979[^30_1_werke_zur_regulierung_des_wasser_pr-1]) 
 
 [^30_1_werke_zur_regulierung_des_wasser_pr-1]: SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## mittlerer Seeoberfläche einschliesslich Betriebsvorschriften 30.2 Wasserbauliche Massnahmen wie: Verbauungen, Eindämmungen, Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen im Kostenvoranschlag von mehr als 10 Mio. Franken 30.3 Schüttungen in Seen von mehr als Bewilligungsverfahren (§§ 34 ff. Was- 10000 m<sup>3</sup> serbaugesetz) 30.4 Ausbeutung von Kies, Sand und anderem Material aus Gewässern von mehr als 50000 m<sup>3</sup> pro Jahr (ohne einmalige Entnahme aus Gründen der Hochwassersicherheit) 
+## Seeoberfläche einschliesslich Betriebsvorschriften 30.2 Wasserbauliche Massnahmen wie: Verbauungen, Eindämmungen, Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen im Kostenvoranschlag von mehr als 10 Mio. Franken 30.3 Schüttungen in Seen von mehr als Bewilligungsverfahren (§§ 34 ff. Was- 10000 m<sup>3</sup> serbaugesetz) 30.4 Ausbeutung von Kies, Sand und anderem Material aus Gewässern von mehr als 50000 m<sup>3</sup> pro Jahr (ohne einmalige Entnahme aus Gründen der Hochwassersicherheit) 
 
 ## 4 Entsorgung
 
-## 40.4 Inertstoffdeponien mit einem Depo- Projektbewilligungsverfahren (§ 25 nievolumen von mehr als 500000 m<sup>3</sup> Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998 [EGUSG][^40_4_inertstoffdeponien_mit_einem_depo_p-1] ) 
+## 40.4 Inertstoffdeponien mit einem Deponie- Projektbewilligungsverfahren (§ 25 Einvolumen von mehr als 500000 m<sup>3</sup> führungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998 [EGUSG][^40_4_inertstoffdeponien_mit_einem_deponi-1]) 
 
-[^40_4_inertstoffdeponien_mit_einem_depo_p-1]: SRL Nr. 700
+[^40_4_inertstoffdeponien_mit_einem_deponi-1]: SRL Nr. 700
 
-## 40.5 Reaktordeponien 40.6 Reststoffdeponien 40.7 Abfallanlagen: Projektbewilligungsverfahren (§ 25 a. Anlagen für die Trennung oder EGUSG) mechanische Behandlung von mehr als 10000 t Abfällen pro Jahr b. Anlagen für die biologische Behandlung von mehr als 5000 t Abfällen pro Jahr c. Anlagen für die thermische oder chemische Behandlung von mehr als 1000 t Abfällen pro Jahr 40.8 Zwischenlager für mehr als 5000 t Sonderabfälle 40.9 Abwasserreinigungsanlagen für eine Projektgenehmigungsverfahren (§ 20 Kapazität von mehr als 20000 Ein- Einführungsgesetz zum Bundesgesetz wohnergleichwerten über den Schutz der Gewässer vom 27. Januar 1997[^40_5_reaktordeponien-1] ) 
+## 40.5 Reaktordeponien 40.6 Reststoffdeponien 40.7 Abfallanlagen: Projektbewilligungsverfahren (§ 25 a. Anlagen für die Trennung oder EGUSG) mechanische Behandlung von mehr als 10000 t Abfällen pro Jahr b. Anlagen für die biologische Behandlung von mehr als 5000 t Abfällen pro Jahr c. Anlagen für die thermische oder chemische Behandlung von mehr als 1000 t Abfällen pro Jahr 40.8 Zwischenlager für mehr als 5000 t Sonderabfälle 40.9 Abwasserreinigungsanlagen für eine Projektgenehmigungsverfahren (§ 20 Kapazität von mehr als 20000 Einwoh- Einführungsgesetz zum Bundesgesetz nergleichwerten über den Schutz der Gewässer vom 27. Januar 1997[^40_5_reaktordeponien-1]) 
 
 [^40_5_reaktordeponien-1]: SRL Nr. 702
 
@@ -556,7 +572,7 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
-## 60.2 Skilifte zur Erschliessung neuer Gelän- Baubewilligungsverfahren (§ 196 dekammern oder für den Zusammen- PBG) schluss von Schneesportgebieten 60.3 Terrainveränderungen von mehr als 5000 m<sup>2</sup> für Schneesportanlagen 60.4 Beschneiungsanlagen, sofern die Nutzungsplanungsverfahren (§§ 61 ff. beschneibare Fläche über 50000 m<sup>2</sup> PBG) beträgt 60.5 Sportstadien mit ortsfesten Tribünenanlagen für mehr als 20000 Zuschauer 60.6 Vergnügungsparks mit einer Fläche von mehr als 75000 m<sup>2</sup> oder für eine Kapazität von mehr als 4000 Besuchern pro Tag 60.7 Golfplätze mit neun und mehr Löchern 60.8 Pistenanlagen für motorsportliche Ver- Baubewilligungsverfahren (§ 196 anstaltungen PBG) 
+## 60.2 Skilifte zur Erschliessung neuer Gelän- Baubewilligungsverfahren (§ 196 PBG) dekammern oder für den Zusammenschluss von Schneesportgebieten 60.3 Terrainveränderungen von mehr als 5000 m<sup>2</sup> für Schneesportanlagen 60.4 Beschneiungsanlagen, sofern die Nutzungsplanungsverfahren (§§ 61 ff. beschneibare Fläche über 50000 m<sup>2</sup> PBG) beträgt 60.5 Sportstadien mit ortsfesten Tribünenanlagen für mehr als 20000 Zuschauer 60.6 Vergnügungsparks mit einer Fläche von mehr als 75000 m<sup>2</sup> oder für eine Kapazität von mehr als 4000 Besuchern pro Tag 60.7 Golfplätze mit neun und mehr Löchern 60.8 Pistenanlagen für motorsportliche Ver- Baubewilligungsverfahren (§ 196 PBG) anstaltungen 
 
 ## Industrielle Betriebe
 
@@ -566,7 +582,7 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 [^70_1_aluminiumhütten_plangenehmigungsver-1]: Fassung gemäss Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
 
-## fläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a 70.6a[^fläche_oder_einer_produktionskapazität-1]
+## fläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a 70.6a[^fläche_oder_einer_produktionskapazität-1] 
 
 [^fläche_oder_einer_produktionskapazität-1]: Aufgehoben durch Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
 
@@ -576,15 +592,15 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
-## 80.1 Gesamtmeliorationen: Verfahren der Genehmigung des Vora. Gesamtmeliorationen von mehr als projekts (§ 75 Kantonale Landwirt- 400 ha schaftsverordnung vom 3. November b. Gesamtmeliorationen mit Bewäs- 1998[^80_1_gesamtmeliorationen_verfahren_der_g-1] ) 
+## 80.1 Gesamtmeliorationen: Verfahren der Genehmigung des Vora. Gesamtmeliorationen von mehr als projekts (§ 75 Kantonale Landwirt- 400 ha schaftsverordnung vom 3. November 1998[^80_1_gesamtmeliorationen_verfahren_der_g-1]) 
 
 [^80_1_gesamtmeliorationen_verfahren_der_g-1]: SRL Nr. 903
 
-## serungen oder Entwässerungen von Kulturland von mehr als 20 ha oder Terrainveränderungen von mehr als 5 ha c. Landwirtschaftliche Gesamterschliessungsprojekte von mehr 400 ha 80.2 Forstliche Erschliessungsprojekte von mehr als 400 ha 80.3 Kies- und Sandgruben, Steinbrüche Baubewilligungsverfahren (§ 196 und andere nicht der Energiegewin- PBG) nung dienende Materialentnahmen aus dem Boden mit einem abbaubaren Gesamtvolumen von mehr als 300000 m<sup>3</sup> 80.4 Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die Gesamtkapazität des Betriebs 125 Grossvieheinheiten (GVE) übersteigt. Ausgenommen sind Alpställe. Raufutter verzehrende Tiere zählen nur mit dem halben GVE- Faktor gemäss der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^serungen_oder_entwässerungen-1]
+## b. Gesamtmeliorationen mit Bewässerungen oder Entwässerungen von Kulturland von mehr als 20 ha oder Terrainveränderungen von mehr als 5 ha c. Landwirtschaftliche Gesamterschliessungsprojekte von mehr 400 ha 80.2 Forstliche Erschliessungsprojekte von mehr als 400 ha 80.3 Kies- und Sandgruben, Steinbrüche und Baubewilligungsverfahren (§ 196 PBG) andere nicht der Energiegewinnung dienende Materialentnahmen aus dem Boden mit einem abbaubaren Gesamtvolumen von mehr als 300000 m<sup>3</sup> 80.4 Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die Gesamtkapazität des Betriebs 125 Grossvieheinheiten (GVE) übersteigt. Ausgenommen sind Alpställe. Raufutter verzehrende Tiere zählen nur mit dem halben GVE-Faktor gemäss der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^b_gesamtmeliorationen_mit_bewäs-1] 
 
-[^serungen_oder_entwässerungen-1]: SR 910.91
+[^b_gesamtmeliorationen_mit_bewäs-1]: SR 910.91
 
-## 80.5 Einkaufszentren und Fachmärkte mit Bebauungsplanverfahren (§ 170 PBG) einer Verkaufsfläche von mehr als 7500 m<sup>2</sup> 80.6 Güterumschlagsplätze und Verteilzent- Baubewilligungsverfahren (§ 196 ren mit einer Lagerfläche von mehr als PBG) 20000 m<sup>2</sup> oder einem Lagervolumen von mehr als 120000 m<sup>3</sup> 80.7 Ortsfeste Funkanlagen (nur Sendereinrichtungen) mit 500 kW oder mehr Senderleistung 80.8 Betriebe, in denen mit gentechnisch Plangenehmigungsverfahren (Art. 7 veränderten oder pathogenen Orga- Arbeitsgesetz); falls kein Plangenehnismen eine Tätigkeit der Klasse 3 oder migungsverfahren durchgeführt wer- 4 nach der Einschliessungsverordnung den muss: Baubewilligungsverfahren vom 25. August 1999[^80_5_einkaufszentren_und_fachmärkte_mit_-1] durchgeführt (§ 196 PBG) 
+## 80.5 Einkaufszentren und Fachmärkte mit Bebauungsplanverfahren (§ 170 PBG) einer Verkaufsfläche von mehr als 7500 m<sup>2</sup> 80.6 Güterumschlagsplätze und Verteilzent- Baubewilligungsverfahren (§ 196 PBG) ren mit einer Lagerfläche von mehr als 20000 m<sup>2</sup> oder einem Lagervolumen von mehr als 120000 m<sup>3</sup> 80.7 Ortsfeste Funkanlagen (nur Sendereinrichtungen) mit 500 kW oder mehr Senderleistung 80.8 Betriebe, in denen mit gentechnisch Plangenehmigungsverfahren (Art. 7 veränderten oder pathogenen Organis- Arbeitsgesetz); falls kein Plangenehmimen eine Tätigkeit der Klasse 3 oder 4 gungsverfahren durchgeführt werden nach der Einschliessungsverordnung muss: Baubewilligungsverfahren (§ 196 vom 25. August 1999[^80_5_einkaufszentren_und_fachmärkte_mit_-1] durchgeführt PBG) 
 
 [^80_5_einkaufszentren_und_fachmärkte_mit_-1]: SR 814.912
 
