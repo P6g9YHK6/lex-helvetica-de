@@ -4,25 +4,25 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2011-01-13"
+version_date: "2011-02-01"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
 source_format: "pdf"
 ---
 
-# Nr. 350 Gesetz über die Luzerner Polizei 
+## Nr. 350 Gesetz über die Luzerner Polizei 
 
-## vom 27. Januar 1998* (Stand 13. Januar 2011)
+## vom 27. Januar 1998 * (Stand 1. Februar 2011)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_13_januar_2011-1],[^vom_27_januar_1998_stand_13_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_1_februar_2011-1],[^vom_27_januar_1998_stand_1_februar_2011-2]
 
 beschliesst:
 
-[^vom_27_januar_1998_stand_13_januar_2011-1]: GR 1997 876
-[^vom_27_januar_1998_stand_13_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_27_januar_1998_stand_1_februar_2011-1]: GR 1997 876
+[^vom_27_januar_1998_stand_1_februar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines
 
@@ -34,13 +34,13 @@ d. sie leistet den Verwaltungs- und Justizbehörden Amts- und Vollzugshilfe, sow
 
 <sup>3</sup> Der Regierungsrat kann der Luzerner Polizei durch Verordnung weitere Aufgaben zuweisen.
 
-### Vorbehalt der Strafprozessordnungen [^vorbehalt_der_strafprozessordnungen_und_-1] und die Schweizerische .
+### Vorbehalt der Strafprozessordnungen [^vorbehalt_der_strafprozessordnungen_und_-1] und die Schweizerische Ju- .
 
 [^vorbehalt_der_strafprozessordnungen_und_-1]: SR 312.0
 
 #### § 1a[^art_1a-1] <a id="art-1a"></a>
 
-Für die Tätigkeit der Polizei in der Strafverfolgung und der Strafuntersuchung gelten die Schweizerische Strafprozessordnung vom 5. Oktober 2007 Jugendstrafprozessordnung vom 20. März 2009[^art_1a-2]
+Für die Tätigkeit der Polizei in der Strafverfolgung und der Strafuntersuchung gelten die Schweizerische Strafprozessordnung vom 5. Oktober 2007 gendstrafprozessordnung vom 20. März 2009[^art_1a-2]
 
 [^art_1a-1]: Eingefügt durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 [^art_1a-2]: SR 312.1
@@ -74,21 +74,29 @@ Die Luzerner Polizei informiert die Öffentlichkeit über ihre Tätigkeit, sowei
 
 <sup>2</sup> Sie kann Daten im Rahmen der Zusammenarbeit mit Polizeiorganen anderer Gemeinwesen und mit staatlichen Institutionen erheben, bearbeiten und weitergeben. Daten dürfen nur weitergegeben werden, wenn dies zur Erfüllung der gesetzlichen Aufgaben der Informationsempfängerinnen und -empfänger erforderlich ist.
 
-#### § 4a<sup>11</sup> <a id="art-4a"></a>
+<sup>3</sup> Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist gemäss Artikel 13 Absatz 1 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS- Konkordat) vom 2. April 2009<sup>11</sup>.<sup>12</sup>
+
+#### § 4a <a id="art-4a"></a>
 
 Abrufverfahren
 
+<sup>13</sup>
+
 <sup>1</sup> Die Gemeinden können der Luzerner Polizei mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für die Erfüllung ihrer Aufgaben erforderlichen Daten bei der Einwohnerkontrolle elektronisch abzurufen.
 
-<sup>2</sup> Der Zugriff kann auf folgende Daten eingeräumt werden: a. Name, b. Vorname, c. Geschlecht, d. Beruf, e. Adresse, f. Zivilstand, g. Staatsangehörigkeit, h. Heimat- und Geburtsort, i. Angaben zum Zuzug und Wegzug (Datum, Ort), j. Geburtsdatum, k. zivilrechtliche Handlungsfähigkeit, l. Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder,<sup>12</sup> m. Name des Arbeitgebers oder der Arbeitgeberin.
+<sup>2</sup> Der Zugriff kann auf folgende Daten eingeräumt werden: a. Name, b. Vorname, c. Geschlecht, d. Beruf, e. Adresse, f. Zivilstand, g. Staatsangehörigkeit, h. Heimat- und Geburtsort, i. Angaben zum Zuzug und Wegzug (Datum, Ort), j. Geburtsdatum, k. zivilrechtliche Handlungsfähigkeit, l. Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder,<sup>14</sup> m. Name des Arbeitgebers oder der Arbeitgeberin.
 
 <sup>3</sup> Folgende Suchkriterien sind zulässig: a. Name, b. Name und Vorname, c. Name und Geburtsdatum, d. Adresse, e. Haushaltsübersicht, f. Suche nach Strassenzügen.
 
 <sup>4</sup> Die Abrufung von Daten wird unter Angabe des Zweckes protokolliert.
 
-<sup>11</sup> <sup>Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).</sup>
+<sup>11</sup> <sup>SRL Nr. 354</sup>
 
-<sup>12</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007</sup> (G 2006 316). 4
+<sup>12</sup> <sup>Eingefügt durch Änderung vom 8. November 2010, in Kraft seit dem 1. Februar 2011 (G 2011 23).</sup>
+
+<sup>13</sup> <sup>Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).</sup>
+
+<sup>14</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006</sup> 316). 4
 
 ## II. Polizeiliches Handeln
 
@@ -122,8 +130,6 @@ Polizeiliche Befugnisse Die Luzerner Polizei trifft zur Erfüllung ihres Auftrag
 
 #### § 9 <a id="art-9"></a>
 
-<sup>2</sup> Angehaltene Personen sind verpflichtet, auf Verlangen ihre Personalien anzugeben, mitgeführte Ausweise vorzulegen, Sachen in ihrem Gewahrsam vorzuzeigen und zu diesem Zweck Behältnisse und Fahrzeuge zu öffnen.
-
 <sup>3</sup> Die Luzerner Polizei kann angehaltene Personen auf den Polizeiposten führen, wenn ihre Identität an Ort nicht sicher oder nur mit erheblichen Schwierigkeiten feststellbar ist oder wenn sie diese Personen verdächtigt, unrichtige Angaben zu machen.
 
 ### Befragung, Vorladung und Vorführung
@@ -138,7 +144,7 @@ Polizeiliche Befugnisse Die Luzerner Polizei trifft zur Erfüllung ihres Auftrag
 
 ### Vermisstensuche
 
-### 14 ).
+### ). 16
 
 #### § 10a[^art_10a-1] <a id="art-10a"></a>
 
@@ -162,7 +168,7 @@ Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht b
 
 ### Erkennungsdienstliche Behandlung
 
-### 18
+### 20
 
 ### .
 
@@ -223,7 +229,7 @@ e. sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zus
 
 ### verfügen.
 
-### 23 . Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wir-
+### 25 . Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wir-
 
 #### § 19[^art_19-1] <a id="art-19"></a>
 
@@ -329,7 +335,7 @@ Bewilligungsvoraussetzungen
 
 <sup>3</sup> Die Bewilligung kann unter Auflagen erteilt werden und ist zu entziehen, wenn die Voraussetzungen nicht länger erfüllt sind oder gegen die Auflagen verstossen wird.
 
-### 29
+### 31
 
 #### § 31 <a id="art-31"></a>
 
@@ -362,22 +368,22 @@ Bewilligungsvoraussetzungen
 
 ### § 34 <a id="art-34"></a>
 
-Aufhebung eines Erlasses Das Gesetz über die Kantonspolizei vom 1. Dezember 1969<sup>31</sup>  wird aufgehoben.
+Aufhebung eines Erlasses Das Gesetz über die Kantonspolizei vom 1. Dezember 1969<sup>33</sup>  wird aufgehoben.
 
 ### § 35 <a id="art-35"></a>
 
 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>32</sup>
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>34</sup>
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>33</sup>
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>35</sup>
 
 Luzern, 27. Januar 1998
 
 Im Namen des Grossen Rates Die Präsidentin: Rosie Bitterli Mucha Der Staatsschreiber: Viktor Baumeler
 
-<sup>31</sup> <sup>G XVII 553 (SRL Nr. 350)</sup>
+<sup>33</sup> <sup>G XVII 553 (SRL Nr. 350)</sup>
 
-<sup>32</sup> <sup>Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und</sup> 23 und der §§ 29–31, die er auf den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August 1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden.
+<sup>34</sup> <sup>Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und</sup> 23 und der §§ 29–31, die er auf den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August 1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden.
 
-<sup>33</sup> <sup>Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).</sup>
+<sup>35</sup> <sup>Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).</sup>
