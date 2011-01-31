@@ -4,51 +4,23 @@ nr: "207"
 title: "Verordnung über die fürsorgerische Freiheitsentziehung"
 short: "VoFFE"
 link: "https://www.lexfind.ch/fe/de/tol/10558"
-version_date: "2011-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-SRL-Nummer 207
+# Nr. 207 Verordnung über die fürsorgerische Freiheitsentziehung 
 
-Titel Verordnung über die fürsorgerische Freiheitsentziehung
-
-Abkürzung
-
-Datum 25. September 2001
-
-Inkrafttreten 1. Januar 2002
-
-Fundstelle G 2001 461
-
-Änderungen Tabelle (76KB)
-
-| Rechtstext | HTML | PDF (138KB) |
-|---|---|---|
-
-Tabelle der Änderungen der Verordnung über die fürsorgerische Freiheitsentziehung vom 25. September 2001 (G 2001 461)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 14. 12. 04 | — | G 2004 608 | § 3 | geändert |
-| 2. | Änderung | 14. 12. 10 | — | G 2010 358 | § 5 | geändert |
-
-# SRL Nr. 207
-
-## Verordnung über die fürsorgerische Freiheitsentziehung 
-
-## vom 25. September 2001*
+## vom 25. September 2001* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 98 Absatz 2g des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf § 98 Absatz 2g des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 [^vom_25_september_2001_stand_1_februar_20-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_25_september_2001-1]: SRL Nr. 200
+[^vom_25_september_2001_stand_1_februar_20-1]: SRL Nr. 200
 
 ## I. Ordentliches Verfahren
 
@@ -72,9 +44,10 @@ Verfahren
 
 <sup>1</sup> Die für das ordentliche Verfahren zuständige Behörde, die Ärztin oder der Arzt, die Vormundin oder der Vormund oder das zuständige Mitglied des Gemeinderates hört die betroffene Person bei einer vorsorglichen Einweisung an, eröffnet ihr den schriftlichen Entscheid mit Rechtsmittelbelehrung und erläutert ihn.[^art_3-1]
 
-<sup>2</sup> Für den Entscheid kann das amtliche Formular verwendet werden. Dieses kann beim kantonsärztlichen Dienst bezogen werden.
+<sup>2</sup> Für den Entscheid kann das amtliche Formular verwendet werden. Dieses kann bei der Dienststelle Gesundheit des Kantons[^art_3-2] bezogen werden.
 
 [^art_3-1]: Fassung gemäss Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608).
+[^art_3-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung «Kantonsärztliche Dienste» durch «Dienststelle Gesundheit des Kantons» ersetzt. 
 
 ### § 4 <a id="art-4"></a>
 
@@ -102,9 +75,7 @@ Weiterführung der Massnahme
 
 ### § 7 <a id="art-7"></a>
 
-Aufhebung eines Erlasses
-
-Die Verordnung über die fürsorgerische Freiheitsentziehung vom 28. August 2001[^art_7-1] wird aufgehoben.
+Aufhebung eines Erlasses Die Verordnung über die fürsorgerische Freiheitsentziehung vom 28. August 2001[^art_7-1] wird aufgehoben.
 
 [^art_7-1]: G 2001 268 (SRL Nr. 209a)
 
