@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2011-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -13,19 +13,18 @@ source_format: "pdf"
 
 # Nr. 351 Verordnung über die Luzerner Polizei 
 
-## vom 6. April 2004* (Stand 1. Januar 2011)
+## vom 6. April 2004 * (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei[^vom_6_april_2004_stand_1_januar_2011-1] vom 27. Januar 1998[^vom_6_april_2004_stand_1_januar_2011-2], auf § 81 des Personalgesetzes vom 26. Juni 2001[^vom_6_april_2004_stand_1_januar_2011-3] und auf Artikel 3 des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^vom_6_april_2004_stand_1_januar_2011-4],[^vom_6_april_2004_stand_1_januar_2011-5] auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^vom_6_april_2004_stand_1_februar_2011-1], auf § 81 des Personalgesetzes vom 26. Juni 2001[^vom_6_april_2004_stand_1_februar_2011-2] und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009[^vom_6_april_2004_stand_1_februar_2011-3],[^vom_6_april_2004_stand_1_februar_2011-4] auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_6_april_2004_stand_1_januar_2011-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Ingress und in den §§ 1–4, 8, 10 und 14 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
-[^vom_6_april_2004_stand_1_januar_2011-2]: SRL Nr. 350
-[^vom_6_april_2004_stand_1_januar_2011-3]: SRL Nr. 51
-[^vom_6_april_2004_stand_1_januar_2011-4]: SRL Nr. 357
-[^vom_6_april_2004_stand_1_januar_2011-5]: Fassung des Ingresses gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 404). 
+[^vom_6_april_2004_stand_1_februar_2011-1]: SRL Nr. 350
+[^vom_6_april_2004_stand_1_februar_2011-2]: SRL Nr. 51
+[^vom_6_april_2004_stand_1_februar_2011-3]: SRL Nr. 352
+[^vom_6_april_2004_stand_1_februar_2011-4]: Fassung des Ingresses gemäss Änderung vom 21. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 47). 
 
 ## I. Allgemeines
 
@@ -33,13 +32,12 @@ beschliesst:
 
 <sup>1</sup> Zuständiges Departement gemäss dem Gesetz über die Luzerner Polizei vom 27. Januar 1998[^art_1-2]  ist das Justiz- und Sicherheitsdepartement.
 
-<sup>2</sup> Dieses ist auch für Begehren im Rahmen von Hilfeleistungen im Gebiet des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^art_1-3] 2
-
-zuständig. Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen.
+<sup>2</sup> Dieses ist auch für Begehren im Rahmen von Unterstützungseinsätzen gemäss den Artikeln 4 ff. des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 2009 [^art_1-3] zuständig. Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen.[^art_1-4] 2
 
 [^art_1-1]: Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 378).
 [^art_1-2]: SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_1-3]: SRL Nr. 357
+[^art_1-3]: SRL Nr. 352
+[^art_1-4]: Fassung gemäss Änderung vom 21. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 47).
 
 ### § 2[^art_2-1] Zusätzliche Aufgaben <a id="art-2"></a>
 
@@ -47,14 +45,18 @@ zuständig. Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren M
 
 <sup>2</sup> Die Luzerner Polizei ist zuständig für Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997[^art_2-2] (BWIS) und dem Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^art_2-3]. Sie erstattet dem Bundesamt die verlangten Meldungen. Die in Anwendung des BWIS und des Konkordats erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-4] angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS oder im Konkordat.[^art_2-5]
 
-<sup>3</sup> Die Luzerner Polizei führt in der Stadt Luzern gegen entsprechende Entschädigung die Aufgabe des Polizei-Löschpiketts aus.[^art_2-6]
+<sup>3</sup> Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009 [^art_2-6] wahr, soweit diese Aufgaben nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS- Aussenstelle Zentralschweiz.[^art_2-7]
+
+<sup>4</sup> Die Luzerner Polizei führt in der Stadt Luzern gegen entsprechende Entschädigung die Aufgabe des Polizei-Löschpiketts aus.[^art_2-8]
 
 [^art_2-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331). 
 [^art_2-2]: SR 120
 [^art_2-3]: G 2009 161 (SRL Nr. 353)
 [^art_2-4]: SRL Nr. 40
 [^art_2-5]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-[^art_2-6]: Eingefügt durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
+[^art_2-6]: SRL Nr. 354
+[^art_2-7]: Eingefügt durch Änderung vom 21. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 47). Der bisherige Absatz 3 wurde neu zu Absatz 4. 
+[^art_2-8]: Eingefügt durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 
 ### § 3 <a id="art-3"></a>
 
@@ -64,7 +66,9 @@ Information Der Regierungsrat kann Weisungen über die Informationsbefugnisse de
 
 ### § 4 Aufnahmebedingungen Polizeikorps <a id="art-4"></a>
 
-<sup>1</sup> In das Korps der Luzerner Polizei kann aufgenommen werden, wer a. das Schweizer Bürgerrecht besitzt und b. in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat[^art_4-1] . 3
+<sup>1</sup> In das Korps der Luzerner Polizei kann aufgenommen werden, wer 3
+
+a. das Schweizer Bürgerrecht besitzt und b. in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat[^art_4-1] .
 
 <sup>2</sup> Wer keine polizeiliche Ausbildung absolviert hat, ist nicht befugt, polizeiliche Vollzugsmassnahmen anzuordnen oder auszuführen.
 
@@ -91,9 +95,9 @@ Besoldung Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordn
 
 ### § 8 Abteilungen und Kompetenzzentren <a id="art-8"></a>
 
-<sup>1</sup> Das Korps der Luzerner Polizei besteht aus den Frontabteilungen[^art_8-1] a. Bereitschafts- und Verkehrspolizei, b. Kriminalpolizei, c. Sicherheitspolizei Land,[^art_8-2] d. Sicherheitspolizei Stadt[^art_8-3] .
+<sup>1</sup> Das Korps der Luzerner Polizei besteht aus den Frontabteilungen[^art_8-1] a. Bereitschafts- und Verkehrspolizei, b. Kriminalpolizei, c. Sicherheitspolizei Land,[^art_8-2] d. Sicherheitspolizei Stadt[^art_8-3] . 4
 
-<sup>2</sup> Daneben umfasst die Luzerner Polizei die Abteilung Gastgewerbe und Gewerbepolizei sowie verschiedene Stabsstellen und Kompetenzzentren.[^art_8-4] 4
+<sup>2</sup> Daneben umfasst die Luzerner Polizei die Abteilung Gastgewerbe und Gewerbepolizei sowie verschiedene Stabsstellen und Kompetenzzentren.[^art_8-4]
 
 [^art_8-1]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 [^art_8-2]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
@@ -127,13 +131,12 @@ d. Polizeiregion Luzern West mit folgenden Postenkreisen und zugeteilten Gemeind
 
 e. Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
-| – Hochdorf | Hochdorf Hohenrain Römerswil |
+- Hochdorf Hochdorf Hohenrain Römerswil
+
+|  | 5 |
 |---|---|
 | – Eschenbach | Eschenbach Ballwil Inwil |
-
-5
-
-- Hitzkirch Hitzkirch Aesch Altwis Ermensee Schongau[^art_9-3]
+| – Hitzkirch | Hitzkirch Aesch Altwis Ermensee Schongau[^art_9-3] |
 
 f. Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
@@ -150,10 +153,11 @@ g. Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 | – Willisau | Willisau Gettnau Hergiswil Menznau |
 |---|---|
 | – Pfaffnau | Pfaffnau Roggliswil |
+| – Schötz | Schötz Alberswil Ebersecken |
 
 6
 
-| – Schötz | Schötz Alberswil Ebersecken Egolzwil Ettiswil Nebikon Ohmstal Wauwil |
+|  | Egolzwil Ettiswil Nebikon Ohmstal Wauwil |
 |---|---|
 | – Zell | Zell Altbüron Fischbach Grossdietwil Luthern Ufhusen |
 | – Ruswil | Ruswil Buttisholz Grosswangen |
@@ -177,7 +181,7 @@ h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden
 
 ### § 10 Grundsätze <a id="art-10"></a>
 
-<sup>1</sup> Den Angestellten, welche die in § 11 aufgeführten Funktionen bei der Luzerner Polizei ausüben, können bestimmte Dienstgrade zugewiesen werden. 7
+<sup>1</sup> Den Angestellten, welche die in § 11 aufgeführten Funktionen bei der Luzerner Polizei ausüben, können bestimmte Dienstgrade zugewiesen werden.
 
 <sup>2</sup> Bei der Luzerner Polizei gibt es folgende Grade:
 
@@ -186,7 +190,7 @@ h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden
 - Gefreiter
 - Korporal
 - Wachtmeister
-- Wachtmeister mit besonderer Verantwortung (mbV)
+- Wachtmeister mit besonderer Verantwortung (mbV) 7
 - Feldweibel
 - Feldweibel mit besonderer Verantwortung (mbV)
 - Adjutant
@@ -217,13 +221,13 @@ h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden
 
 ### § 12 Dienstgrade bei einer Funktionsänderung <a id="art-12"></a>
 
-<sup>1</sup> Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad. 8
+<sup>1</sup> Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
 
-<sup>2</sup> Werden Angestellte wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens der Leistungserwartung in eine tiefere Funktion eingereiht, kann deren Dienstgrad der neuen Funktion angepasst werden.
+<sup>2</sup> Werden Angestellte wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens der Leistungserwartung in eine tiefere Funktion eingereiht, kann deren Dienstgrad der neuen Funktion angepasst werden. 8
 
-## V. Besondere Zuständigkeiten[^v_besondere_zuständigkeiten28-1]
+## V. Besondere Zuständigkeiten[^v_besondere_zuständigkeiten30-1]
 
-[^v_besondere_zuständigkeiten28-1]: Eingefügt durch Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^v_besondere_zuständigkeiten30-1]: Eingefügt durch Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### § 13[^art_13-1] <a id="art-13"></a>
 
@@ -244,13 +248,13 @@ Längere vorläufige Festnahme wegen Übertretung Soll eine Person wegen einer �
 
 <sup>1</sup> Ist die Gesuchstellerin eine juristische Person, hat deren Vertreterin oder Vertreter die Bewilligungsvoraussetzungen nach § 30 des Gesetzes über die Luzerner Polizei zu erfüllen.
 
-<sup>2</sup> Juristische Personen haben Änderungen ihres Personalbestands der Luzerner Polizei unaufgefordert innert zehn Tagen zu melden. 9
+<sup>2</sup> Juristische Personen haben Änderungen ihres Personalbestands der Luzerner Polizei unaufgefordert innert zehn Tagen zu melden.
 
 ## VII. Schlussbestimmungen
 
 ### § 15 <a id="art-15"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998[^art_15-1] , b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003[^art_15-2] .
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998[^art_15-1] , b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003[^art_15-2] . 9
 
 [^art_15-1]: G 1998 244 (SRL Nr. 351)
 [^art_15-2]: G 2003 410 (SRL Nr. 352)
