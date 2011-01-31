@@ -3,44 +3,49 @@ canton: "LU"
 nr: "801a"
 title: "Vollzugsverordnung zur Durchführung des straflosen Schwangerschaftsabbruchs"
 link: "https://srl.lu.ch/app/de/texts_of_law/801a"
-version_date: "2009-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "2002-10-25"
 in_force_since: "2002-10-01"
 source_format: "pdf"
 ---
 
-# Nr. 801a Vollzugsverordnung zur Durchführung des straflosen Schwangerschaftsabbruchs 
+## Nr. 801a Vollzugsverordnung zur Durchführung des straflosen Schwangerschaftsabbruchs 
 
-## vom 25. Oktober 2002* (Stand 1. Januar 2009)
+## vom 25. Oktober 2002 * (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 119 Absätze 4 und 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^vom_25_oktober_2002_stand_1_januar_2009-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 119 Absätze 4 und 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^vom_25_oktober_2002_stand_1_februar_2011-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_25_oktober_2002_stand_1_januar_2009-1]: SR 311.0
+[^vom_25_oktober_2002_stand_1_februar_2011-1]: SR 311.0
 
 ### § 1 <a id="art-1"></a>
 
 Bewilligung
 
-<sup>1</sup> Der Kantonsarzt oder die Kantonsärztin bezeichnet die Praxen und Spitäler, welche berechtigt sind, den straflosen Schwangerschaftsabbruch durchzuführen.[^art_1-1]
+<sup>1</sup> Die Dienststelle Gesundheit[^art_1-1] bezeichnet die Praxen und Spitäler, welche berechtigt sind, den straflosen Schwangerschaftsabbruch durchzuführen.[^art_1-2]
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn a. die dort tätigen Ärztinnen und Ärzte, welche den Schwangerschaftsabbruch vornehmen, im Kanton Luzern zur Berufsausübung zugelassen sind, b. eine fachgerechte Durchführung von Schwangerschaftsabbrüchen und eine eingehende Beratung der Schwangeren sichergestellt sind.
 
 <sup>3</sup> Die Bewilligung kann befristet und mit Auflagen versehen werden.
 
-[^art_1-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 455).
+[^art_1-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 1 und 2 die Bezeichnung «Kantonsarzt oder Kantonsärztin» durch «Dienststelle Gesundheit» ersetzt. 
+[^art_1-2]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 455).
 
 ### § 2 <a id="art-2"></a>
 
 2
 
-### § 3<sup>3</sup> <a id="art-33"></a>
+<sup>2</sup> Bei der Meldung sind die Anonymität der betroffenen Frau und das Arztgeheimnis zu wahren.
 
-Entzug und Erlöschen Für den Entzug und das Erlöschen der Bewilligung gemäss § 1 gelten die §§ 19 und 20 des Gesundheitsgesetzes vom 13. September 2005<sup>4</sup> sinngemäss.
+### § 3<sup>4</sup> <a id="art-34"></a>
+
+Entzug und Erlöschen Für den Entzug und das Erlöschen der Bewilligung gemäss § 1 gelten die §§ 19 und 20 des Gesundheitsgesetzes vom 13. September 2005  sinngemäss.
+
+<sup>5</sup>
 
 ### § 4 <a id="art-4"></a>
 
@@ -50,6 +55,6 @@ Luzern, 25. Oktober 2002
 
 Im Namen des Regierungsrates Der Schultheiss: Ulrich Fässler Der Staatsschreiber: Viktor Baumeler
 
-<sup>3</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 455).</sup>
+<sup>4</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 455).</sup>
 
-<sup>4</sup> <sup>SRL Nr. 800</sup>
+<sup>5</sup> <sup>SRL Nr. 800</sup>

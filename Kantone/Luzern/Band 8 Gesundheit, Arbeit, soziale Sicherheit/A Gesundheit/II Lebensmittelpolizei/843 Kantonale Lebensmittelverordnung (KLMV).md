@@ -4,30 +4,30 @@ nr: "843"
 title: "Kantonale Lebensmittelverordnung"
 short: "KLMV"
 link: "https://srl.lu.ch/app/de/texts_of_law/843"
-version_date: "2008-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "1995-12-05"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 843 Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (kantonale Lebensmittelverordnung) 
+## Nr. 843 Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (kantonale Lebensmittelverordnung) 
 
-## vom 5. Dezember 1995* (Stand 1. Januar 2008)
+## vom 5. Dezember 1995 * (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 39 des Lebensmittelgesetzes vom 9. Oktober 1992[^vom_5_dezember_1995_stand_1_januar_2008-1], Artikel 21 Absatz 2 der GUB/GGA-Verordnung vom 28. Mai 1997[^vom_5_dezember_1995_stand_1_januar_2008-2], Artikel 34 Absatz 1 der Bio- Verordnung vom 22. September 1997[^vom_5_dezember_1995_stand_1_januar_2008-3], Artikel 13 der Berg- und Alp-Verordnung vom 8. November 2006[^vom_5_dezember_1995_stand_1_januar_2008-4], Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^vom_5_dezember_1995_stand_1_januar_2008-5] und Artikel 14 der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^vom_5_dezember_1995_stand_1_januar_2008-6],[^vom_5_dezember_1995_stand_1_januar_2008-7] auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 39 des Lebensmittelgesetzes vom 9. Oktober 1992[^vom_5_dezember_1995_stand_1_februar_2011-1], Artikel 21 Absatz 2 der GUB/GGA-Verordnung vom 28. Mai 1997[^vom_5_dezember_1995_stand_1_februar_2011-2], Artikel 34 Absatz 1 der Bio- Verordnung vom 22. September 1997[^vom_5_dezember_1995_stand_1_februar_2011-3], Artikel 13 der Berg- und Alp-Verordnung vom 8. November 2006[^vom_5_dezember_1995_stand_1_februar_2011-4], Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^vom_5_dezember_1995_stand_1_februar_2011-5] und Artikel 14 der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^vom_5_dezember_1995_stand_1_februar_2011-6],[^vom_5_dezember_1995_stand_1_februar_2011-7] auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_5_dezember_1995_stand_1_januar_2008-1]: SR 817.0
-[^vom_5_dezember_1995_stand_1_januar_2008-2]: SR 910.12
-[^vom_5_dezember_1995_stand_1_januar_2008-3]: SR 910.18
-[^vom_5_dezember_1995_stand_1_januar_2008-4]: SR 910.19
-[^vom_5_dezember_1995_stand_1_januar_2008-5]: SR 916.020
-[^vom_5_dezember_1995_stand_1_januar_2008-6]: SR 916.51. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^vom_5_dezember_1995_stand_1_januar_2008-7]: Fassung des Ingresses gemäss Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48). 
+[^vom_5_dezember_1995_stand_1_februar_2011-1]: SR 817.0
+[^vom_5_dezember_1995_stand_1_februar_2011-2]: SR 910.12
+[^vom_5_dezember_1995_stand_1_februar_2011-3]: SR 910.18
+[^vom_5_dezember_1995_stand_1_februar_2011-4]: SR 910.19
+[^vom_5_dezember_1995_stand_1_februar_2011-5]: SR 916.020
+[^vom_5_dezember_1995_stand_1_februar_2011-6]: SR 916.51. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^vom_5_dezember_1995_stand_1_februar_2011-7]: Fassung des Ingresses gemäss Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48). 
 
 ## I. Geltungsbereich
 
@@ -67,23 +67,23 @@ Kontrollorgane
 
 #### § 5 <a id="art-5"></a>
 
-<sup>2</sup> Für spezielle Untersuchungen kann der Kantonschemiker oder die Kantonschemikerin auch andere Laboratorien beauftragen.
+<sup>3</sup> Soweit es Kapazität und Infrastruktur zulassen, kann die Dienststelle Lebensmittelkontrolle und Veterinärwesen auch Untersuchungen für andere Amtsstellen und Private durchführen. Sie erhebt dafür kostendeckende Gebühren.
 
-<sup>3</sup> Soweit es Kapazität und Infrastruktur zulassen, kann die Dienststelle Lebensmittelkontrolle und Verbraucherschutz auch Untersuchungen für andere Amtsstellen und Private durchführen. Sie erhebt dafür kostendeckende Gebühren.
-
-<sup>4</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz ist die zuständige kantonale Vollzugsbehörde im Sinn von Artikel 7 der Landwirtschaftlichen Deklarationsverordnung.[^art_5-1]
+<sup>4</sup> Die Dienststelle Lebensmittelkontrolle und Veterinärwesen ist die zuständige kantonale Vollzugsbehörde im Sinn von Artikel 7 der Landwirtschaftlichen Deklarationsverordnung.[^art_5-1]
 
 [^art_5-1]: Eingefügt durch Änderung vom 21. März 2000, in Kraft seit dem 1. April 2000 (G 2000 166).
 
 ### Kantonschemiker/Kantonschemikerin
 
+### 15
+
 #### § 6 <a id="art-6"></a>
 
-<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin steht der Dienststelle Lebensmittelkontrolle und Verbraucherschutz vor. Er oder sie leitet die Lebensmittelkontrolle in seinem oder ihrem Bereich, koordiniert die Tätigkeit der übrigen Kontrollorgane und sorgt für deren Aus- und Weiterbildung.
+<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin leitet die Lebensmittelkontrolle in seinem oder ihrem Bereich, koordiniert die Tätigkeit der übrigen Kontrollorgane und sorgt für deren Aus- und Weiterbildung.[^art_6-1]
 
-<sup>2</sup> Er oder sie leitet die Prüfungskommission für Lebensmittelkontrolleure und - kontrolleurinnen gemäss Artikel 50 der Verordnung über den Vollzug der Lebensmittelgesetzgebung und bestimmt deren Mitglieder.[^art_6-1]
+<sup>2</sup> Er oder sie leitet die Prüfungskommission für Lebensmittelkontrolleure und -kontrolleurinnen gemäss Artikel 50 der Verordnung über den Vollzug der Lebensmittelgesetzgebung und bestimmt deren Mitglieder.
 
-[^art_6-1]: Eingefügt durch Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48).
+[^art_6-1]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 
 ### Lebensmittelinspektoren und -inspektorinnen
 
@@ -97,7 +97,7 @@ Kontrollorgane
 
 #### § 8 <a id="art-8"></a>
 
-<sup>1</sup> Die Lebensmittelkontrolleure und -kontrolleurinnen kontrollieren in der Regel einmal pro Jahr alle gewerblichen Betriebe in ihrem Zuständigkeitsbereich gemäss den eidgenössischen Vorschriften und den Weisungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz.
+<sup>1</sup> Die Lebensmittelkontrolleure und -kontrolleurinnen kontrollieren in der Regel einmal pro Jahr alle gewerblichen Betriebe in ihrem Zuständigkeitsbereich gemäss den eidgenössischen Vorschriften und den Weisungen der Dienststelle Lebensmittelkontrolle und Veterinärwesen.
 
 2–5 ...[^art_8-1]
 
@@ -115,13 +115,13 @@ Untersuchungshandlungen Die Kontrollorgane haben bei der Erfüllung ihrer Aufgab
 
 ### § 11 <a id="art-11"></a>
 
-Vergütung von Proben Wird eine amtlich erhobene Probe nicht beanstandet, kann der Eigentümer bei der Dienststelle Lebensmittelkontrolle und Verbraucherschutz die Vergütung ihres Ankaufswerts verlangen, sofern die Probe den vom Bundesrat festgesetzten Mindestwert besitzt.
+Vergütung von Proben Wird eine amtlich erhobene Probe nicht beanstandet, kann der Eigentümer bei der Dienststelle Lebensmittelkontrolle und Veterinärwesen die Vergütung ihres Ankaufswerts verlangen, sofern die Probe den vom Bundesrat festgesetzten Mindestwert besitzt.
 
 ### 5
 
 #### § 12[^art_12-1] <a id="art-12"></a>
 
-<sup>6</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_12-2].
+<sup>6</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_12-2] .
 
 [^art_12-1]: Fassung gemäss Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48).
 [^art_12-2]: SRL Nr. 681
@@ -130,24 +130,29 @@ Vergütung von Proben Wird eine amtlich erhobene Probe nicht beanstandet, kann d
 
 ### § 13[^art_13-1] <a id="art-13"></a>
 
-Rechtsmittel Gegen Verfügungen der Kontrollorgane der Lebensmittelkontrolle sowie der Prüfungskommission für Lebensmittelkontrolleure und -kontrolleurinnen kann innerhalb von fünf Tagen schriftlich und begründet Einsprache bei der Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhoben werden. Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_13-2], soweit das eidgenössische Recht nichts anderes vorsieht.
+Rechtsmittel Gegen Verfügungen der Kontrollorgane der Lebensmittelkontrolle sowie der Prüfungskommission für Lebensmittelkontrolleure und -kontrolleurinnen kann innerhalb von fünf Tagen schriftlich und begründet Einsprache bei der Dienststelle Lebensmittelkontrolle und Veterinärwesen erhoben werden. Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 , soweit das eidgenössische Recht nichts anderes vorsieht.
+
+<sup>22</sup>
 
 [^art_13-1]: Fassung gemäss Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 48).
-[^art_13-2]: SRL Nr. 40
 
 ### § 14 <a id="art-14"></a>
 
 Aufschiebende Wirkung Die verfügende Behörde und die Beschwerdeinstanz können einer Einsprache oder Beschwerde die aufschiebende Wirkung entziehen.
 
-### § 15 <a id="art-15"></a>
+### .
 
-Verfahren Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_15-1].
+#### § 15 <a id="art-15"></a>
+
+Verfahren Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_15-1]
 
 [^art_15-1]: SRL Nr. 40
 
-### § 16 <a id="art-16"></a>
+### .
 
-Haftung Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988[^art_16-1].
+#### § 16 <a id="art-16"></a>
+
+Haftung Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988[^art_16-1]
 
 [^art_16-1]: SRL Nr. 23
 

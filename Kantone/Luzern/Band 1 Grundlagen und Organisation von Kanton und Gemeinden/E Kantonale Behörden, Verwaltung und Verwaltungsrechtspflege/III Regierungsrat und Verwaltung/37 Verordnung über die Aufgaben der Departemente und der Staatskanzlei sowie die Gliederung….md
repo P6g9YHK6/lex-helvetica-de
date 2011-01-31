@@ -3,24 +3,24 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2011-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
 source_format: "pdf"
 ---
 
-# Nr. 37 Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen 
+## Nr. 37 Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen 
 
-## vom 6. Mai 2003* (Stand 1. Januar 2011)
+## vom 6. Mai 2003* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_januar_2011-1] , auf Antrag der Staatskanzlei,
+gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_februar_2011-1] , auf Antrag der Staatskanzlei,
 
 beschliesst:
 
-[^vom_6_mai_2003_stand_1_januar_2011-1]: SRL Nr. 20
+[^vom_6_mai_2003_stand_1_februar_2011-1]: SRL Nr. 20
 
 ## I. Allgemeine Aufgaben
 
@@ -92,17 +92,17 @@ c. Finanzdepartement 1. Departementssekretariat<sup>18</sup>
 - 4. Dienststelle Immobilien
 - 5. Dienststelle Steuern
 - 6. Dienststelle Informatik<sup>19</sup>
-- 7. … <sup>20</sup><sup>,</sup><sup>21</sup>
+
+<sup>20</sup> <sup>,</sup><sup>21</sup>
+
+- 7. …
 
 d. Gesundheits- und Sozialdepartement 1. Departementssekretariat
 
-- 2. Dienststelle Spitäler
-- 3. Kantonsärztliche Dienste
-- 4. Kantonsapotheker oder -apothekerin
-- 5. Dienststelle Lebensmittelkontrolle und Verbraucherschutz
-- 6. Veterinärdienst
-- 7. Dienststelle Soziales und Gesellschaft
-- 8. Dienststelle Wirtschaft und Arbeit<sup>22</sup>
+- 2. Dienststelle Gesundheit
+- 3. Dienststelle Lebensmittelkontrolle und Veterinärwesen
+- 4. Dienststelle Soziales und Gesellschaft
+- 5. Dienststelle Wirtschaft und Arbeit<sup>22</sup>
 
 e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat<sup>23</sup>
 
@@ -114,6 +114,11 @@ e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat<sup>23</sup>
 - 7. Strassenverkehrsamt
 - 8. Dienststelle Militär, Zivilschutz und Justizvollzug<sup>26</sup> 9.–11. … <sup>27</sup>
 
+Dienstaufsicht:
+
+- 12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin<sup>28</sup>
+- 13. Regierungsstatthalter und -statthalterinnen
+
 <sup>18</sup> <sup>Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).</sup>
 
 <sup>19</sup> <sup>Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).</sup>
@@ -122,7 +127,7 @@ e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat<sup>23</sup>
 
 <sup>21</sup> <sup>Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007</sup> (G 2007 33).
 
-<sup>22</sup> <sup>Fassung gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).</sup>
+<sup>22</sup> <sup>Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).</sup>
 
 <sup>23</sup> <sup>Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde</sup> Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
 
@@ -132,18 +137,16 @@ e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat<sup>23</sup>
 
 <sup>26</sup> <sup>Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8</sup> neu gefasst und die Ziffern 9–11 wurden aufgehoben.
 
-<sup>27</sup> <sup>Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8</sup> neu gefasst und die Ziffern 9–11 wurden aufgehoben. Dienstaufsicht:
+<sup>27</sup> <sup>Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8</sup> neu gefasst und die Ziffern 9–11 wurden aufgehoben.
 
-- 12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin[^art_8-1]
-- 13. Regierungsstatthalter und -statthalterinnen
-- 14. Schlichtungsbehörde für Miete und Pacht
-- 15. Staatsanwaltschaft[^art_8-2]
+<sup>28</sup> <sup>Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde</sup> Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 14. Schlichtungsbehörde für Miete und Pacht
 
-f. Staatskanzlei administrativ zugeordnet: – Finanzkontrolle – kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-3]
+- 15. Staatsanwaltschaft[^art_8-1]
 
-[^art_8-1]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
-[^art_8-2]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-[^art_8-3]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+f. Staatskanzlei administrativ zugeordnet: – Finanzkontrolle – kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-2]
+
+[^art_8-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^art_8-2]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
 
 ## IV. Schlussbestimmungen
 
