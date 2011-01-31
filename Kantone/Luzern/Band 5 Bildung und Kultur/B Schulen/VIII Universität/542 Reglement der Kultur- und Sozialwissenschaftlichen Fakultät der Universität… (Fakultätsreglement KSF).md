@@ -4,43 +4,42 @@ nr: "542"
 title: "Reglement der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 short: "Fakultätsreglement KSF"
 link: "https://srl.lu.ch/app/de/texts_of_law/542"
-version_date: "2010-04-19"
+version_date: "2011-02-01"
 type: "Reglement"
 adopted: "2024-06-26"
 in_force_since: "2002-11-01"
 source_format: "pdf"
 ---
 
-# Nr. 542 Reglement der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (Fakultätsreglement) 
+## Nr. 542 Reglement der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (Fakultätsreglement) 
 
-## vom 19. März 2007* (Stand 19. April 2010)
+## vom 19. März 2007 * (Stand 1. Februar 2011)
 
-Die Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern[^vom_19_märz_2007_stand_19_april_2010-1],
+Die Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern
 
-gestützt auf § 18 Absatz 2a des Statuts der Universität Luzern vom 12. Dezember 2001[^vom_19_märz_2007_stand_19_april_2010-2],
+gestützt auf § 18 Absatz 2a des Statuts der Universität Luzern vom 12. Dezember 2001
 
 beschliesst:
 
-[^vom_19_märz_2007_stand_19_april_2010-1]: Der Universitätsrat beschloss am 9. Mai 2007, die bisherige Fakultät II für Geisteswissenschaften in Fakultät II für Kultur- und Sozialwissenschaften umzubenennen. 
-[^vom_19_märz_2007_stand_19_april_2010-2]: SRL Nr. 539c
-
 ## I. Allgemeines
 
-### § 1 <a id="art-1"></a>
+### 1 , , 2
+
+#### § 1 <a id="art-1"></a>
 
 Grundsatz Die Fakultät II für Kultur- und Sozialwissenschaften ist Teil der Universität Luzern.
 
-### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
 Zweck und Gegenstand
 
 <sup>1</sup> Dieses Reglement ordnet Aufgaben und Organisation der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (nachfolgend Fakultät).
 
-<sup>2</sup> Die Fakultät verfolgt ihre Ziele im Rahmen der Vorgaben des Universitätsgesetzes vom 17. Januar 2003[^art_2-1], des Leitbildes der Universität sowie des Leitbildes der Fakultät.
+<sup>2</sup> Die Fakultät verfolgt ihre Ziele im Rahmen der Vorgaben des Universitätsgesetzes vom 17. Januar 2003[^art_2-1] , des Leitbildes der Universität sowie des Leitbildes der Fakultät.
 
 [^art_2-1]: SRL Nr. 539
 
-### § 3 <a id="art-3"></a>
+#### § 3 <a id="art-3"></a>
 
 2
 
@@ -110,7 +109,7 @@ Schlichtung
 
 4
 
-<sup>2</sup> Der Fakultätsversammlung obliegt die Antragstellung zuhanden der Universitätsleitung, insbesondere in folgenden Bereichen: – Entwicklungs- und Finanzplanung der Fakultät, – Schaffung, Umwandlung, Aufhebung und Umbenennung von Instituten, Seminaren und anderen Organisationseinheiten, – Berufung, Beförderung und Entlassung von Professorinnen und Professoren, – Erteilung und Entzug der Lehrbefugnis (Venia Legendi), – Änderung dieses Reglements, – Erlass und Änderung der Studien- und Prüfungsordnung sowie der Promotionsordnung, – Verleihung von Honorar- und Titularprofessuren.
+– Entwicklungs- und Finanzplanung der Fakultät, – Schaffung, Umwandlung, Aufhebung und Umbenennung von Instituten, Seminaren und anderen Organisationseinheiten, – Berufung, Beförderung und Entlassung von Professorinnen und Professoren, – Erteilung und Entzug der Lehrbefugnis (Venia Legendi), – Änderung dieses Reglements, – Erlass und Änderung der Studien- und Prüfungsordnung sowie der Promotionsordnung, – Verleihung von Honorar- und Titularprofessuren.
 
 <sup>3</sup> Die Fakultätsversammlung ist abschliessend zuständig für: – Formulierung und Anpassung des Leitbilds der Fakultät, – Genehmigung des vom Dekan oder der Dekanin erstellten Budgets, der Jahresrechnung und des Tätigkeitsberichts, – Formulierung und Anpassung der Wegleitungen zur Studien- und Prüfungsordnung, – Regelung der universitären Weiterbildungsangebote der Fakultät, – Einsetzung von ständigen oder nichtständigen Kommissionen sowie Wahl ihrer Mitglieder und Festlegung ihrer Aufgaben, – Wahl der Mitglieder von Berufungskommissionen sowie deren Präsidentinnen und Präsidenten, – Wahl der Fakultätsvertretung in universitäre Kommissionen, – Wahl der Dekanin oder des Dekans sowie der Prodekaninnen und Prodekane, – Zuteilung der Aufgaben und Zuständigkeiten der Prodekaninnen und Prodekane, – Bestätigung der vom Dekan oder der Dekanin ernannten Delegierten und Beauftragten der Fakultät, – Durchführung von Promotions- und Habilitationsverfahren, – Verleihung von Ehrendoktoraten.
 
@@ -138,13 +137,13 @@ Zusammensetzung
 
 Stimmrechte
 
-<sup>1</sup> In der Fakultätsversammlung sind folgende Gruppierungen und Vertretungen stimmberechtigt: a. alle hauptamtlichen, das heisst ordentlichen und ausserordentlichen Professorinnen und Professoren, b. vier Vertreterinnen oder Vertreter der Assistenzprofessorinnen und -professoren sowie der SNF-Förderprofessorinnen und -professoren, c. zwei Vertreterinnen oder Vertreter der Assistierenden und Oberassistierenden,<sup>4</sup> d. zwei Vertreterinnen oder Vertreter der Studierenden,<sup>5</sup> e. eine Vertreterin oder ein Vertreter des administrativen und des technischen Personals.
+<sup>1</sup> In der Fakultätsversammlung sind folgende Gruppierungen und Vertretungen stimmberechtigt: a. alle hauptamtlichen, das heisst ordentlichen und ausserordentlichen Professorinnen und Professoren, b. alle Assistenzprofessorinnen und -professoren sowie SNF-Förderprofessorinnen und -professoren,<sup>4</sup> c. zwei Vertreterinnen oder Vertreter der Assistierenden und Oberassistierenden, <sup>5</sup> d. zwei Vertreterinnen oder Vertreter der Studierenden, <sup>6</sup> e. eine Vertreterin oder ein Vertreter des administrativen und des technischen Personals.
 
 <sup>2</sup> Die Stimmen der in Absatz 1c bis e genannten Gruppierungen sowie weiterer Stimmberechtigter gemäss Absatz 6 dürfen die Stimmen der in Absatz 1a und b genannten Gruppierung nicht übersteigen.
 
 <sup>3</sup> Das Stimmrecht kann nur durch persönliche Teilnahme an der Abstimmung ausgeübt werden und ist nicht delegierbar. Für Verhinderungsfälle können die Gruppierungen Stellvertretungen wählen.
 
-<sup>4</sup> An der Fakultätsversammlung können mit beratender Stimme teilnehmen: die ständigen Gastprofessorinnen und -professoren, die Titular- und Honorarprofessorinnen und -professoren, Vertreterinnen und Vertreter einer Professur, die Fakultätsmanagerin oder der Fakultätsmanager sowie die Dekanatsassistentin oder der Dekanatsassistent.
+<sup>4</sup> An der Fakultätsversammlung können mit beratender Stimme teilnehmen: die ständigen Gastprofessorinnen und -professoren, die Titular- und Honorarprofessorinnen und - professoren, Vertreterinnen und Vertreter einer Professur, die Fakultätsmanagerin oder der Fakultätsmanager sowie die Dekanatsassistentin oder der Dekanatsassistent.
 
 <sup>5</sup> Die Gruppierungen organisieren sich selbst und führen die Wahlen in die Fakultätsversammlung durch. Die Wahlperiode beginnt jeweils zu Beginn des Herbstsemesters und dauert ein Jahr. Wiederwahl ist möglich.
 
@@ -152,9 +151,11 @@ Stimmrechte
 
 <sup>7</sup> Die Fakultätsversammlung kann weitere Personen zu den Sitzungen oder zu einzelnen Traktanden beiziehen. Diese geniessen kein Stimmrecht.
 
-<sup>4</sup> <sup>Fassung gemäss Änderung vom 19. April 2010, in Kraft seit dem 19. April 2010 (G 2010 123).</sup>
+<sup>4</sup> <sup>Fassung gemäss Änderung vom 6. Dezember 2010, in Kraft seit dem 1. Februar 2011 (G 2010 469).</sup>
 
-<sup>5</sup> <sup>Fassung gemäss Änderung vom 19. April 2010, in Kraft seit dem 19. April 2010 (G 2010 123).</sup> 6
+<sup>5</sup> <sup>Fassung gemäss Änderung vom 19. April 2010, in Kraft seit dem 19. April 2010 (G 2010 123).</sup>
+
+<sup>6</sup> <sup>Fassung gemäss Änderung vom 19. April 2010, in Kraft seit dem 19. April 2010 (G 2010 123).</sup> 6
 
 ### § 14 <a id="art-14"></a>
 
@@ -210,15 +211,15 @@ Dekanin oder Dekan
 
 Prodekaninnen und Prodekane
 
-<sup>1</sup> Die Fakultätsversammlung wählt auf Vorschlag der Dekanin oder des Dekans aus der Gruppe der ordentlichen und ausserordentlichen Professorinnen und Professoren Prodekaninnen und Prodekane. Die Amtsperiode beträgt in der Regel zwei Jahre. Wiederwahl ist möglich. Die Gesamtamtsdauer beträgt maximal sechs Jahre. 8
+<sup>1</sup> Die Fakultätsversammlung wählt auf Vorschlag der Dekanin oder des Dekans aus der Gruppe der ordentlichen und ausserordentlichen Professorinnen und Professoren Prodekaninnen und Prodekane. Die Amtsperiode beträgt in der Regel zwei Jahre. Wiederwahl ist möglich. Die Gesamtamtsdauer beträgt maximal sechs Jahre.
 
-<sup>2</sup> Prodekaninnen oder Prodekane können die Dekanin oder den Dekan im Falle einer Verhinderung oder in ihrem oder seinem Auftrag in allen Angelegenheiten vertreten.
+<sup>2</sup> Prodekaninnen oder Prodekane können die Dekanin oder den Dekan im Falle einer Verhinderung oder in ihrem oder seinem Auftrag in allen Angelegenheiten vertreten. 8
 
 <sup>3</sup> Den Prodekaninnen und Prodekanen können spezifische Zuständigkeiten zugewiesen werden.
 
 ### § 19 <a id="art-19"></a>
 
-Fakultätsmanagerin oder -manager, Dekanatsassistentin oder -assistent sowie Dekanatssekretariat
+Fakultätsmanagerin oder -manager, Dekanatsassistentin oder -assistent so- wie Dekanatssekretariat
 
 <sup>1</sup> Die Fakultätsmanagerin oder der Fakultätsmanager ist der Dekanin oder dem Dekan direkt unterstellt. Die Dekanatsassistentin oder der Dekanatsassistent sowie weitere Mitarbeiterinnen und Mitarbeiter des Dekanats unterstehen der Fakultätsmanagerin oder dem Fakultätsmanager. Sie beraten und unterstützen die Dekanin oder den Dekan in organisatorischen, personellen, strategischen und operativen Angelegenheiten.
 
@@ -248,14 +249,16 @@ Ständige und nichtständige Kommissionen
 
 Wegleitung Die Fakultätsversammlung kann eine Wegleitung zu diesem Reglement formulieren.
 
-### § 23 <a id="art-23"></a>
+### wird aufgehoben.
 
-Aufhebung bisherigen Rechts Das Reglement der Fakultät II für Geisteswissenschaften der Universität Luzern (Fakultätsreglement) vom 21. Oktober 2002[^art_23-1] wird aufgehoben.
+#### § 23 <a id="art-23"></a>
+
+Aufhebung bisherigen Rechts Das Reglement der Fakultät II für Geisteswissenschaften der Universität Luzern (Fakultätsreglement) vom 21. Oktober 2002[^art_23-1]
 
 [^art_23-1]: G 2002 585 (SRL Nr. 542)
 
-### § 24 <a id="art-24"></a>
+#### § 24 <a id="art-24"></a>
 
 Übergangsbestimmungen Die bis zum Inkrafttreten dieses Reglements erteilten Stimmrechte bleiben bis zum Austritt der Personen erhalten.
 
-### § 25 <a id="art-25"></a>
+#### § 25 <a id="art-25"></a>
