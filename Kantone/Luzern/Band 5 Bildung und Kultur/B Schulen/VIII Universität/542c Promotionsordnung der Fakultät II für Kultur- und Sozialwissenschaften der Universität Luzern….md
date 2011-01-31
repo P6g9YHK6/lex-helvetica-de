@@ -3,7 +3,7 @@ canton: "LU"
 nr: "542c"
 title: "Promotionsordnung der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne"
 link: "https://srl.lu.ch/app/de/texts_of_law/542c"
-version_date: "2010-02-01"
+version_date: "2011-02-01"
 type: "Anderes"
 adopted: "2010-01-27"
 in_force_since: "2005-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 542c Promotionsordnung der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne 
 
-## vom 27. Januar 2010* (Stand 1. Februar 2010)
+## vom 27. Januar 2010 * (Stand 1. Februar 2011)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_27_januar_2010_stand_1_februar_2010-1], auf Antrag des Senats,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_27_januar_2010_stand_1_februar_2011-1] , auf Antrag des Senats,
 
 beschliesst:
 
-[^vom_27_januar_2010_stand_1_februar_2010-1]: SRL Nr. 539
+[^vom_27_januar_2010_stand_1_februar_2011-1]: SRL Nr. 539
 
 ## I. Allgemeine Bestimmungen
 
@@ -50,17 +50,17 @@ beschliesst:
 
 <sup>1</sup> Zum Promotionsstudiengang in einem Fach der Fakultät wird zugelassen, wer die folgenden Voraussetzungen erfüllt: mindestens mit der Gesamtnote 5,0 bestandener universitärer Masterabschluss oder äquivalenter Abschluss.
 
-<sup>2</sup> Über die Zulassung zum Promotionsstudiengang entscheidet der Vorstand. Dem Antrag auf Zulassung ist beizufügen: a. ein Exposé der geplanten Dissertation, b. Kopien der erlangten Hochschulabschlüsse, c. ein tabellarischer Lebenslauf sowie d. eine Betreuungszusage eines habilitierten Mitglieds der Fakultät.
+<sup>2</sup> Über die Zulassung zum Promotionsstudiengang und Abweichungen von der vorausgesetzten Gesamtnote entscheidet der Vorstand. Dem Antrag auf Zulassung ist beizufügen: a. ein Exposé der geplanten Dissertation, b. Kopien der erlangten Hochschulabschlüsse, c. ein tabellarischer Lebenslauf sowie d. eine Betreuungszusage eines habilitierten Mitglieds der Fakultät.[^art_3-1]
 
 <sup>3</sup> Der Vorstand kann mit schriftlicher Darlegung der Gründe die Überarbeitung des Exposés verlangen. Bei Wiedervorlegung des Exposés entscheidet er erneut über die Zulassung.
 
-<sup>4</sup> Nach erfolgreicher Zulassung erfolgt eine Immatrikulation an der Universität Luzern für die Dauer des Promotionsstudiums.
+<sup>4</sup> Nach erfolgreicher Zulassung erfolgt eine Immatrikulation an der Universität Luzern für die Dauer des Promotionsstudiums. 3
+
+[^art_3-1]: Fassung gemäss Änderung vom 26. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 108).
 
 ### § 4 Betreuerinnen und Betreuer <a id="art-4"></a>
 
-<sup>1</sup> Der Vorstand bestimmt bei Zulassung der Kandidatin oder des Kandidaten auf ihren beziehungsweise seinen Vorschlag eine Betreuerin oder einen Betreuer aus dem Kreis der habilitierten Mitglieder der Fakultät, der oder die die Erstbetreuung übernimmt. Die 3
-
-Erstbetreuerin oder der Erstbetreuer ist während der sechs Semester, die die Kandidatinnen oder Kandidaten dem Promotionsstudiengang angehören, kontinuierlich für die Betreuung zuständig.
+<sup>1</sup> Der Vorstand bestimmt bei Zulassung der Kandidatin oder des Kandidaten auf ihren beziehungsweise seinen Vorschlag eine Betreuerin oder einen Betreuer aus dem Kreis der habilitierten Mitglieder der Fakultät, der oder die die Erstbetreuung übernimmt. Die Erstbetreuerin oder der Erstbetreuer ist während der sechs Semester, die die Kandidatinnen oder Kandidaten dem Promotionsstudiengang angehören, kontinuierlich für die Betreuung zuständig.
 
 <sup>2</sup> Spätestens im dritten Studienjahr bestimmt der Vorstand auf Vorschlag der Kandidatin oder des Kandidaten eine zweite Betreuerin oder einen zweiten Betreuer. Mit der Zweitbetreuung kann auch ein habilitiertes Mitglied einer anderen Fakultät oder Universität beauftragt werden.
 
@@ -80,10 +80,8 @@ Erstbetreuerin oder der Erstbetreuer ist während der sechs Semester, die die Ka
 
 <sup>1</sup> Jeweils am Ende des ersten und zweiten Studienjahres informieren Kandidatinnen und Kandidaten sowie Betreuerinnen und Betreuer den Vorstand schriftlich über den Fortschritt der Promotion. Im Einzelnen zu erbringen sind:
 
-- am Ende des ersten Jahres: kurzer Bericht zum Fortschritt der Promotion sowie einer Zeitplanung; hierzu verfasst die Erstbetreuerin oder der Erstbetreuer eine Kurzstellungnahme,
+- am Ende des ersten Jahres: kurzer Bericht zum Fortschritt der Promotion sowie einer Zeitplanung; hierzu verfasst die Erstbetreuerin oder der Erstbetreuer eine Kurzstellungnahme, 4
 - am Ende des zweiten Jahres: kurzer Bericht zum Fortschritt der Promotion mit Kurzstellungnahmen der Betreuungsperson/en sowie Präsentation der Zwischenergebnisse des Dissertationsprojektes in einem Kolloquium der Fakultät und nach Möglichkeit auf einer international ausgerichteten Tagung.
-
-4
 
 <sup>2</sup> Die Dissertation ist am Ende des dritten Studienjahres, im Falle von wissenschaftlichen Mitarbeiterinnen und Mitarbeitern an der Universität Luzern am Ende des vierten Anstellungsjahres einzureichen.
 
@@ -99,9 +97,9 @@ Erstbetreuerin oder der Erstbetreuer ist während der sechs Semester, die die Ka
 
 <sup>3</sup> Über die Eröffnung des Promotionsverfahrens entscheidet der Vorstand mit einfacher Mehrheit. Bei Stimmengleichheit gibt die Stimme der Vorsitzenden oder des Vorsitzenden den Ausschlag. Wird die Eröffnung abgelehnt, ist dies der Kandidatin oder dem Kandidaten unverzüglich schriftlich unter Angabe der Ablehnungsgründe zusammen mit einer Rechtsmittelbelehrung mitzuteilen.
 
-<sup>4</sup> Der Antrag auf Eröffnung des Promotionsverfahrens kann zurückgezogen werden, solange kein Gutachten vorliegt.
+<sup>4</sup> Der Antrag auf Eröffnung des Promotionsverfahrens kann zurückgezogen werden, solange kein Gutachten vorliegt. 5
 
-<sup>5</sup> Ein gescheiterter Promotionsversuch kann nur einmal wiederholt werden. Gescheiterte Versuche an anderen Universitäten werden angerechnet. 5
+<sup>5</sup> Ein gescheiterter Promotionsversuch kann nur einmal wiederholt werden. Gescheiterte Versuche an anderen Universitäten werden angerechnet.
 
 ## V. Promotionsleistungen
 
@@ -121,13 +119,13 @@ Erstbetreuerin oder der Erstbetreuer ist während der sechs Semester, die die Ka
 
 <sup>7</sup> Liegen alle Gutachten vor, so werden sie zusammen mit der Dissertation für die Dauer von vier Wochen im Dekanat der Fakultät zur Einsichtnahme für die hauptamtlich in Forschung und Lehre tätigen promovierten Mitglieder und Angehörigen der Fakultät aufgelegt. Bis drei Tage nach Ablauf der Auflagefrist können diese beim Prüfungsausschuss zusätzliche Stellungnahmen zu der Dissertation und den vorgelegten Gutachten einreichen.
 
-<sup>8</sup> Der Prüfungsausschuss entscheidet auf Antrag der Erstgutachterin oder des Erstgutachters und unter Berücksichtigung des oder der weiteren Gutachten sowie allfälliger Stellungnahmen habilitierter Fakultätsmitglieder über Annahme und Benotung der Dissertation.
+<sup>8</sup> Der Prüfungsausschuss entscheidet auf Antrag der Erstgutachterin oder des Erstgutachters und unter Berücksichtigung des oder der weiteren Gutachten sowie allfälliger Stellungnahmen habilitierter Fakultätsmitglieder über Annahme und Benotung der Dissertation. 6
 
-### § 9 <a id="art-9"></a>
+### § 9[^art_9-1] <a id="art-9"></a>
 
-Kumulative Dissertation An Stelle einer Einzelarbeit kann auf Antrag beim Prüfungsausschuss eine unter einer gemeinsamen wissenschaftlichen Fragestellung entstandene Mehrzahl von wissenschaftlichen Abhandlungen eingereicht werden, auch wenn sie schon veröffentlicht sind. Bei dieser (kumulativen) Promotion sind mindestens fünf Aufsätze einzureichen, von denen mindestens drei Artikel in begutachteten Fachzeitschriften erschienen sind oder die nachweisbar zur Publikation angenommen sind. Der Zusammenhang der Abhandlungen 6
+Diejenigen Seminare, in denen kumulative Dissertationen möglich sind, legen ihre Anforderungen in spezifischen Wegleitungen fest.
 
-ergibt sich aus einer bestimmten wissenschaftlichen Frage und ist in einer wissenschaftlichen Abhandlung, die zugleich als Summarium dient, hinreichend zu begründen. Insgesamt muss diese Form der Dissertation den wissenschaftlichen Rang einer Einzelarbeit haben. Dem Antrag muss ein Gesuch der Erstbetreuerin oder des Erstbetreuers beigefügt sein, in dem diese Form der Einreichung begründet wird.
+[^art_9-1]: Fassung gemäss Änderung vom 26. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 108).
 
 ### § 10 Disputation <a id="art-10"></a>
 
@@ -141,13 +139,13 @@ ergibt sich aus einer bestimmten wissenschaftlichen Frage und ist in einer wisse
 
 <sup>5</sup> Über die Noten der Dissertation und der Disputation sowie über das Gesamtergebnis der Promotion stellt die Dekanin oder der Dekan der oder dem Promovierenden eine vorläufige Bescheinigung aus.
 
-<sup>6</sup> Ein Ablehnungsentscheid ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen. 7
+<sup>6</sup> Ein Ablehnungsentscheid ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen.
 
 ## VI. Promotion
 
 ### § 11 Bewertungen <a id="art-11"></a>
 
-<sup>1</sup> Die Dissertation und die Disputation werden mit Noten von 6 bis 1 in ganzen oder halben Noten bewertet.
+<sup>1</sup> Die Dissertation und die Disputation werden mit Noten von 6 bis 1 in ganzen oder halben Noten bewertet. 7
 
 <sup>2</sup> Den einzelnen Noten entsprechen die folgenden Wertungen: 6 ausgezeichnet 5,5 sehr gut 5 gut 4 genügend 3 ungenügend 2 schwach 1 sehr schwach
 
@@ -169,11 +167,11 @@ ergibt sich aus einer bestimmten wissenschaftlichen Frage und ist in einer wisse
 
 ### § 14 <a id="art-14"></a>
 
-Unkorrektheiten Wird die Dissertation nicht in allen Teilen selbständig von der oder dem Promovierenden verfasst, wird sie endgültig abgelehnt. Wird die Täuschung erst nach Beendigung des Promotionsverfahrens entdeckt, kann der verliehene Titel wieder entzogen werden. 8
+Unkorrektheiten Wird die Dissertation nicht in allen Teilen selbständig von der oder dem Promovierenden verfasst, wird sie endgültig abgelehnt. Wird die Täuschung erst nach Beendigung des Promotionsverfahrens entdeckt, kann der verliehene Titel wieder entzogen werden.
 
 ### § 15 Publikation <a id="art-15"></a>
 
-<sup>1</sup> Die Dissertation ist innert zwei Jahren nach erfolgreichem Bestehen der Disputation zu publizieren. Wichtige Abweichungen der publizierten Fassung gegenüber dem eingereichten Manuskript sind von der Dekanin oder dem Dekan im Einvernehmen mit den Gutachterinnen und Gutachtern der Arbeit zu genehmigen.
+<sup>1</sup> Die Dissertation ist innert zwei Jahren nach erfolgreichem Bestehen der Disputation zu publizieren. Wichtige Abweichungen der publizierten Fassung gegenüber dem eingereichten Manuskript sind von der Dekanin oder dem Dekan im Einvernehmen mit den Gutachterinnen und Gutachtern der Arbeit zu genehmigen. 8
 
 <sup>2</sup> Auf begründeten Antrag kann die Dekanin oder der Dekan die Publikationsfrist der Dissertation höchstens drei Mal um jeweils ein Jahr verlängern. Ist die Dissertation fünf Jahre nach Bestehen der Disputation noch nicht publiziert, gilt die Promotion als erfolglos beendet und die vorläufige Bescheinigung für das Bestehen des Promotionsverfahrens ist dem Dekanat zurückzugeben.
 
@@ -207,13 +205,13 @@ Unkorrektheiten Wird die Dissertation nicht in allen Teilen selbständig von der
 
 ### § 19 <a id="art-19"></a>
 
-Gebühren Die Prüfungsgebühren sowie die Gebühren für Diplome und Abschlusszeugnisse richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen und Berufsschulen (Schulgeldverordnung)[^art_19-1].
+Gebühren Die Prüfungsgebühren sowie die Gebühren für Diplome und Abschlusszeugnisse richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen und Berufsschulen (Schulgeldverordnung)[^art_19-1] .
 
 [^art_19-1]: SRL Nr. 544
 
 ### § 20 Rechtsmittel <a id="art-20"></a>
 
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Promotionsordnung kann nach den Bestimmungen des Universitätsgesetzes[^art_20-1] und des Gesetzes über die Verwaltungsrechtspflege[^art_20-2] beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Promotionsordnung kann nach den Bestimmungen des Universitätsgesetzes[^art_20-1] und des Gesetzes über die Verwaltungsrechtspflege[^art_20-2]  beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
 
 <sup>2</sup> Beschwerden sind schriftlich einzureichen. Sie müssen einen bestimmten Antrag und dessen Begründung enthalten. Die Beschwerdefrist beträgt 30 Tage.
 
@@ -222,7 +220,7 @@ Gebühren Die Prüfungsgebühren sowie die Gebühren für Diplome und Abschlussz
 
 ### § 21 <a id="art-21"></a>
 
-Aufhebung bisherigen Rechts Die Promotionsordnung der Fakultät II für Geisteswissenschaften der Universität Luzern vom 25. Juni 2003[^art_21-1] wird aufgehoben.
+Aufhebung bisherigen Rechts Die Promotionsordnung der Fakultät II für Geisteswissenschaften der Universität Luzern vom 25. Juni 2003[^art_21-1]  wird aufgehoben.
 
 [^art_21-1]: G 2003 252 (SRL Nr. 542c)
 
