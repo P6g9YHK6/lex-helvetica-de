@@ -4,23 +4,23 @@ nr: "327"
 title: "Verordnung über den Justizvollzug"
 short: "JVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/327"
-version_date: "2011-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "2016-03-24"
 in_force_since: "1975-05-01"
 source_format: "pdf"
 ---
 
-# Nr. 327 Verordnung über den Justizvollzug 
+## Nr. 327 Verordnung über den Justizvollzug 
 
-## vom 12. Dezember 2006* (Stand 1. Januar 2011)
+## vom 12. Dezember 2006 * (Stand 1. Februar 2011)
 
-Der Regierungsrat des Kantons Luzern, gestützt auf die §§ 287<sup>ter</sup> Absatz 2, 287<sup>quater</sup> Absatz 1 und 287<sup>quinquies</sup> des Gesetzes über den Straf- und Massnahmenvollzug vom 3. Juni 1957[^vom_12_dezember_2006_stand_1_januar_2011-1],[^vom_12_dezember_2006_stand_1_januar_2011-2] auf Antrag des Justiz- und Sicherheitsdepartementes,
+Der Regierungsrat des Kantons Luzern, gestützt auf die §§ 287<sup>ter</sup> Absatz 2, 287<sup>quater</sup> Absatz 1 und 287<sup>quinquies</sup> des Gesetzes über den Straf- und Massnahmenvollzug vom 3. Juni 1957[^vom_12_dezember_2006_stand_1_februar_201-1],[^vom_12_dezember_2006_stand_1_februar_201-2] auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2006_stand_1_januar_2011-1]: SRL Nr. 305
-[^vom_12_dezember_2006_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358). 
+[^vom_12_dezember_2006_stand_1_februar_201-1]: SRL Nr. 305
+[^vom_12_dezember_2006_stand_1_februar_201-2]: Fassung des Ingresses gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358). 
 
 ## I. Allgemeines
 
@@ -60,23 +60,15 @@ Die Dienststelle Militär, Zivilschutz und Justizvollzug ist mit ihren Abteilung
 
 [^art_3a-1]: Eingefügt durch Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
 
-### Vollzugs- und Bewährungsdienste
-
-### 11 Strafver-
+### 3
 
 #### § 4 <a id="art-4"></a>
 
-<sup>1</sup> Die Vollzugs- und Bewährungsdienste vollziehen die Strafentscheide und -urteile der Staatsanwaltschaft und der kantonalen Gerichte, soweit diese Verordnung die Zuständigkeit nicht einer anderen Dienststelle beziehungsweise das Bundesrecht einer richterlichen Behörde überträgt.[^art_4-1]
-
-<sup>2</sup> Sie vollziehen auf dem Rechtshilfeweg im Rahmen der Verordnung zum Schweizerischen Strafgesetzbuch und zum Militärstrafgesetz vom 19. September 2006 fügungen und -urteile von Strafbehörden und Strafgerichten aus anderen Kantonen so- wie Urteile und Entscheide des schweizerischen Bundesstrafgerichtes und der Militärgerichte.
-
-<sup>3</sup> Sie prüfen die gesetzlichen Voraussetzungen zum Vollzug von Amtes wegen.
-
-[^art_4-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-
-### 3
+### Jugendanwaltschaft
 
 #### § 5[^art_5-1] <a id="art-5"></a>
+
+Strafbefehle des Jugendanwalts oder der Jugendanwältin sowie Urteile des Jugendgerichtes und des Obergerichtes im Bereich des Jugendstrafrechts werden von der Jugendanwaltschaft vollzogen.
 
 [^art_5-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
@@ -92,21 +84,11 @@ Die Dienststelle Militär, Zivilschutz und Justizvollzug ist mit ihren Abteilung
 
 ### Haft- und Untersuchungsgefängnis Grosshof
 
-### den Artikeln 77b und 79 StGB, Artikel 79 StGB,
-
-### 20. Juni 2003[^20_juni_2003-1] ,
-
-[^20_juni_2003-1]: SR 311.1
+### ,
 
 #### § 7 <a id="art-7"></a>
 
-<sup>1</sup> Das Haft- und Untersuchungsgefängnis Grosshof dient dem Vollzug von a. Untersuchungs- und Sicherheitshaft, b. Freiheits- oder Ersatzfreiheitsstrafen im Normalvollzug, c. Freiheits- oder Ersatzfreiheitsstrafen in der Form der Halbgefangenschaft gemäss
-
-d. Freiheits- oder Ersatzfreiheitsstrafen in der Form des tageweisen Vollzuges gemäss
-
-e. Einschliessungsstrafen gemäss dem Bundesgesetz über das Jugendstrafrecht vom
-
-f. polizeilichem Gewahrsam.
+<sup>1</sup> Das Haft- und Untersuchungsgefängnis Grosshof dient dem Vollzug von a. Untersuchungs- und Sicherheitshaft, b. Freiheits- oder Ersatzfreiheitsstrafen im Normalvollzug, c. Freiheits- oder Ersatzfreiheitsstrafen in der Form der Halbgefangenschaft gemäss den Artikeln 77b und 79 StGB, d. Freiheits- oder Ersatzfreiheitsstrafen in der Form des tageweisen Vollzuges gemäss Artikel 79 StGB, e. Einschliessungsstrafen gemäss dem Bundesgesetz über das Jugendstrafrecht vom 20. Juni 2003[^art_7-1] f. polizeilichem Gewahrsam.
 
 <sup>2</sup> Es führt eine besondere Abteilung für Frauen (Art. 377 Abs. 2 StGB).
 
@@ -114,47 +96,41 @@ f. polizeilichem Gewahrsam.
 
 <sup>4</sup> Das Haft- und Untersuchungsgefängnis Grosshof führt und verwaltet die Aussenstationen Willisau und Sursee.
 
-#### Strafanstalt Wauwilermoos
+[^art_7-1]: SR 311.1
 
-##### § 8 <a id="art-8"></a>
-
-Die Strafanstalt Wauwilermoos dient als offene Anstalt dem Vollzug von Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug von männlichen Straftätern, die nicht gemeingefährlich sind und bei denen keine Fluchtgefahr besteht.
-
-##### § 9 <a id="art-9"></a>
+#### § 8 <a id="art-8"></a>
 
 4
 
-##### § 10[^art_10-1] <a id="art-10"></a>
+#### § 9 <a id="art-9"></a>
+
+Aufnahme in eine Einrichtung des Straf- und Massnahmenvollzuges Die Aufnahme in eine Einrichtung des Straf- und Massnahmenvollzuges erfolgt auf Grund eines Vollzugsauftrages a. der Vollzugs- und Bewährungsdienste, b. der zuständigen Behörde des Bundes oder eines anderen Kantons.
+
+#### § 10[^art_10-1] <a id="art-10"></a>
 
 Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof Die Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof erfolgt aufgrund a. einer Anordnung des Zwangsmassnahmengerichts nach Artikel 226 StPO, b. eines Arrestationsrapportes der Polizei, c. einer Verfügung der Vollzugs- und Bewährungsdienste, der Staatsanwaltschaft, eines Gerichtes oder einer Regierungsstatthalterin oder eines Regierungsstatthalters, d. einer Verhaftungsverfügung einer militärischen Strafbehörde, e. einer Verfügung der zuständigen Behörde des Bundes oder eines andern Kantons.
 
 [^art_10-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
-##### § 11 <a id="art-11"></a>
+#### § 11 <a id="art-11"></a>
 
 Kontrolle Die Leitung der Vollzugseinrichtung führt eine Kontrolle über die Ein- und Austritte und informiert die zuständige Einweisungsbehörde darüber.
 
-##### § 12 <a id="art-12"></a>
+#### § 12 <a id="art-12"></a>
 
 Aufenthaltsnachforschung und polizeiliche Zuführung Ist eine verurteilte Person unbekannten Aufenthaltes oder leistet sie einer Aufforderung der Vollzugs- und Bewährungsdienste zu einem Strafantritt, zu einem Massnahmenantritt, zu einer Besprechung oder zu einer angeordneten Betreuung keine Folge, so können diese Dienste die gesuchte Person zur Aufenthaltsnachforschung oder zur Verhaftung und polizeilichen Vorführung ausschreiben lassen.
 
 ## II. Bussen, Geldstrafen und Ersatzforderungen
 
-### § 13[^art_13-1] <a id="art-13"></a>
+### 5
 
-Vollzugsbehörde
-
-<sup>1</sup> Bussen, Geldstrafen und Ersatzforderungen werden von jener Behörde eingezogen, die sie kantonal letztinstanzlich verfügt hat.
-
-<sup>2</sup> Die Vollzugs- und Bewährungsdienste ziehen Bussen, Geldstrafen und Ersatzforderungen ein, die im Auftrag einer Behörde oder eines Gerichtes des Bundes einzuziehen sind.
+#### § 13[^art_13-1] <a id="art-13"></a>
 
 [^art_13-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
-### 5
-
 #### § 14 <a id="art-14"></a>
 
-d. leitet bei nicht fristgemässer Bezahlung die Betreibung ein, wenn davon ein Ergebnis zu erwarten ist.
+Zahlungsbedingungen und Einleitung der Betreibung Die Inkassostelle a. legt die Zahlungsfristen im Rahmen von 1 bis 12 Monaten fest, b. gestattet Ratenzahlungen, c. kann im Sinn von Artikel 35 Absatz 2 StGB die sofortige Bezahlung oder eine Sicherheitsleistung anordnen, d. leitet bei nicht fristgemässer Bezahlung die Betreibung ein, wenn davon ein Ergebnis zu erwarten ist.
 
 #### § 15 <a id="art-15"></a>
 
@@ -188,6 +164,10 @@ Zuständigkeit
 
 6
 
+Einsatzbetriebes für die Leitung und Überwachung der gemeinnützigen Arbeit verantwortlich ist.
+
+<sup>2</sup> Der Einsatzbetrieb meldet den Vollzugs- und Bewährungsdiensten Unregelmässigkeiten in der gemeinnützigen Arbeit unverzüglich und erstattet Bericht über die geleisteten Arbeitsstunden sowie über Leistung und Verhalten der verurteilten Person.
+
 ### Pflichten der verurteilten Person
 
 #### § 19 <a id="art-19"></a>
@@ -210,15 +190,13 @@ Zuständigkeit
 
 <sup>4</sup> Sie stellen der richterlichen Behörde Antrag, wenn die gemeinnützige Arbeit nicht vollzogen werden kann.
 
-### Neue Untersuchungshaft während der gemeinnützigen Arbeit
+### 7
 
 #### § 21 <a id="art-21"></a>
 
-Wird die verurteilte Person während des Vollzuges der gemeinnützigen Arbeit in Untersuchungshaft versetzt, teilen die Vollzugs- und Bewährungsdienste der zuständigen richterlichen Behörde mit, wie viele Stunden gemeinnützige Arbeit geleistet wurden.
-
-### 7
-
 #### § 22 <a id="art-22"></a>
+
+Abschluss der gemeinnützigen Arbeit Der Abschluss des Arbeitseinsatzes ist der verurteilten Person zu bestätigen.
 
 #### § 23 <a id="art-23"></a>
 
@@ -244,17 +222,11 @@ Zuständigkeit Die Vollzugs- und Bewährungsdienste sind zuständig für alle En
 
 ### § 26 <a id="art-26"></a>
 
-Vollzugsformen von Freiheitsstrafen
-
-<sup>1</sup> Als Vollzugsformen von Freiheitsstrafen und Ersatzfreiheitsstrafen gelten a. der tageweise Vollzug, b. die Halbgefangenschaft, c. der Normalvollzug.
-
-<sup>2</sup> Bei längeren Freiheitsstrafen kann im progressiven Vollzug ein Teil der Strafe in der Form des Arbeits- oder des Arbeits- und Wohnexternats vollzogen werden.
+8
 
 ### § 27 <a id="art-27"></a>
 
-8
-
-eines Berichtes der Leitung der Vollzugseinrichtung auf Gesuch hin oder von Amtes wegen bedingt oder probeweise entlassen werden.
+Bedingte Entlassung Sind die Voraussetzungen nach den Bestimmungen des Strafgesetzbuches erfüllt, können eingewiesene Personen durch die Vollzugs- und Bewährungsdienste nach Einholung eines Berichtes der Leitung der Vollzugseinrichtung auf Gesuch hin oder von Amtes wegen bedingt oder probeweise entlassen werden.
 
 ### § 28 <a id="art-28"></a>
 
@@ -286,6 +258,8 @@ Durchführung
 
 #### § 31 <a id="art-31"></a>
 
+b. die verurteilte Person die Vollzugsbedingungen, insbesondere die verfügten Antrittszeiten, nicht einhält oder c. die inhaftierte Person gegen die Hausordnung der Vollzugseinrichtung verstossen hat.
+
 #### § 32 <a id="art-32"></a>
 
 Kostentragung
@@ -314,11 +288,13 @@ Durchführung
 
 ### § 35 <a id="art-35"></a>
 
-Widerruf und Vollzug der Strafe Die Vollzugs- und Bewährungsdienste widerrufen die Bewilligung für den Vollzug der Halbgefangenschaft und ordnen die Verbüssung der Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an, wenn a. die Voraussetzungen für den besonderen Vollzug nicht mehr erfüllt sind, b. die verurteilte Person die Vollzugsbedingungen, insbesondere die verfügten Antrittszeiten, nicht einhält oder c. die inhaftierte Person gegen die Hausordnung der Vollzugseinrichtung verstossen hat.
+10
 
 ### § 36 <a id="art-36"></a>
 
-10
+Kostentragung
+
+<sup>1</sup> Erzielt die verurteilte Person während des Vollzuges der Freiheitsstrafe in der Form der Halbgefangenschaft mit ihrer Arbeit einen Lohn, hat sie für den Vollzug einen Kostenbeitrag von 30 Franken zu leisten.
 
 <sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Obergerichtes zum Existenzminimum.
 
@@ -340,23 +316,21 @@ Voraussetzungen und Vollzugseinrichtungen
 
 <sup>2</sup> Der Normalvollzug findet in einer offenen Vollzugseinrichtung statt, wenn deren beschränkte Aufsichts- und Kontrollmöglichkeiten zur Vermeidung der Flucht, zur Verhinderung neuer Straftaten und zum Schutz der Öffentlichkeit ausreichen und keine Gemeingefährlichkeit vorliegt. In den übrigen Fällen findet der Vollzug in einer geschlossenen Vollzugseinrichtung oder in der geschlossenen Abteilung einer offenen Einrichtung statt.
 
-### § 39 <a id="art-39"></a>
-
-Vollzugsort und Einweisung
-
-<sup>1</sup> Die Vollzugs- und Bewährungsdienste prüfen den Vollzugsfall anhand der zur Verfügung stehenden Akten.
-
-<sup>2</sup> Sie weisen die verurteilte Person mittels Vollzugsauftrag in den Strafvollzug ein und bestimmen dabei den Vollzugsort.
-
 ### 11
+
+#### § 39 <a id="art-39"></a>
+
+### Strafaufschub
 
 #### § 40[^art_40-1] <a id="art-40"></a>
 
+Die Vollzugs- und Bewährungsdienste sind zuständig zur Bewilligung eines Strafaufschubs im Sinn von § 289 des Gesetzes über den Straf- und Massnahmenvollzug.
+
 [^art_40-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
-#### § 41 <a id="art-41"></a>
+### Versetzung und Verlegung
 
-Versetzung und Verlegung
+#### § 41 <a id="art-41"></a>
 
 <sup>1</sup> Die Vollzugs- und Bewährungsdienste können eingewiesene Personen im Verlauf des Vollzuges in eine andere Vollzugseinrichtung, in eine psychiatrische Klinik oder in eine anerkannte private Vollzugseinrichtung verlegen, wenn ihr Zustand, ihr Verhalten oder die Sicherheit dies notwendig macht, ihre Behandlung dies erfordert oder ihre Eingliederung dadurch begünstigt wird.
 
@@ -364,9 +338,9 @@ Versetzung und Verlegung
 
 <sup>3</sup> Bei grosser Dringlichkeit kann die Vollzugseinrichtung die Versetzung oder die Verlegung in ein Spital selber vornehmen. Die Vollzugsbehörde ist hierüber umgehend zu informieren.
 
-#### § 42 <a id="art-42"></a>
+### Vollzugsunterbrechung
 
-Vollzugsunterbrechung
+#### § 42 <a id="art-42"></a>
 
 <sup>1</sup> Die Vollzugs- und Bewährungsdienste können im Sinn von Artikel 92 StGB eine Unterbrechung des Vollzuges aus wichtigen Gründen bewilligen.
 
@@ -374,13 +348,15 @@ Vollzugsunterbrechung
 
 #### § 43 <a id="art-43"></a>
 
-Kostentragung Soweit dies möglich und zumutbar ist, gehen zu Lasten der verurteilten Person namentlich a. persönliche Anschaffungen, b. die Urlaubskosten, c. die Gebühren für die Benützung von Radio, Fernsehen und anderen Kommunikationsmitteln, d. die Sozialversicherungsbeiträge, e. durch die Krankenkasse nicht gedeckte Gesundheitskosten, f. die Kosten besonderer Weiterbildungsmassnahmen, g. die Kosten der Rückkehr ins Heimatland.
+12
 
 ## 5. Arbeits- und Wohnexternat
 
 ### § 44 <a id="art-44"></a>
 
-12
+Bewilligung
+
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste entscheiden über die Zulassung zum Arbeits- oder zum Arbeits- und Wohnexternat im Sinn der Artikel 77a und 90 Absatz 2<sup>bis</sup> StGB.
 
 <sup>2</sup> Sie ordnen dabei an, wer die verurteilte Person im Wohnexternat betreut und überwacht.
 
@@ -394,23 +370,27 @@ Widerruf des Arbeits- oder Wohnexternates
 
 <sup>2</sup> Die Vollzugseinrichtung meldet den Vollzugs- und Bewährungsdiensten, wenn Widerrufsgründe vorliegen.
 
-### § 46 <a id="art-46"></a>
+### 13
 
-Kostentragung
-
-<sup>1</sup> Die verurteilte Person beteiligt sich an den Kosten des Arbeits- oder des Arbeits- und Wohnexternates mit einem Beitrag von 30 Franken pro Vollzugstag.
-
-<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Obergerichtes zum Existenzminimum.
+#### § 46 <a id="art-46"></a>
 
 ## V. Massnahmenvollzug, Verwahrung und Fachkommission 
 
 ## 1. Vollzugsbehörde
 
-### 13
+### .
 
 #### § 47 <a id="art-47"></a>
 
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste vollziehen die strafrechtlichen Massnahmen nach den Artikeln 59 ff. und 63 ff. StGB sowie die Verwahrung nach den Artikeln 64 ff. StGB und nach Artikel 123a der Bundesverfassung vom 18. April 1999[^art_47-1]
+
+<sup>2</sup> Sie erfüllen alle Aufgaben, die das Bundesrecht der Vollzugsbehörde überträgt und das kantonale Recht nicht ausdrücklich einer anderen Dienststelle zuweist.
+
+<sup>3</sup> Als zuständige Behörde im Sinn des Strafgesetzbuches gilt die Vollzugsbehörde.
+
 <sup>4</sup> Die Vollzugs- und Bewährungsdienste machen der Vormundschaftsbehörde gemäss Artikel 62c Absatz 5 StGB Mitteilung, wenn sie bei der Aufhebung der Massnahme eine vormundschaftliche Massnahme für angezeigt halten.
+
+[^art_47-1]: SR 101. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
 ## 2. Fachkommission
 
@@ -426,7 +406,7 @@ Kostentragung
 
 ### § 49 <a id="art-49"></a>
 
-<sup>1</sup> Die Vollzugs- und Bewährungsdienste prüfen, ob die Voraussetzungen für eine bedingte Entlassung aus der Verwahrung erfüllt sind, und erlassen den betreffenden Entscheid (Art. 64b Abs. 1 StGB).
+14
 
 <sup>2</sup> Sie erstatten bei Erfüllung der in Artikel 64a Absatz 3 StGB genannten Voraussetzungen dem Staatsanwalt oder der Staatsanwältin Bericht. Dieser oder diese stellt dem Gericht Antrag auf Rückversetzung in den Verwahrungsvollzug.
 
@@ -434,9 +414,9 @@ Kostentragung
 
 ### § 50 <a id="art-50"></a>
 
-14
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste treffen alle Anordnungen und Verfügungen im Zusammenhang mit der Massnahme, welche nach Bundesrecht nicht einer richterlichen Behörde vorbehalten sind.
 
-steht, dass dies entscheidend dazu beiträgt, den Zweck der Massnahme zu erreichen, und wenn keine Gefahr besteht, dass die eingewiesene Person flieht oder weitere Straftaten begeht.
+<sup>2</sup> Therapeutische Massnahmen können im Rahmen des progressiven Vollzuges in der Form des Arbeits- oder des Arbeits- und Wohnexternates im Sinn des Artikels 90 Absatz 2<sup>bis</sup> StGB und der §§ 44 ff. vollzogen werden, wenn die begründete Aussicht besteht, dass dies entscheidend dazu beiträgt, den Zweck der Massnahme zu erreichen, und wenn keine Gefahr besteht, dass die eingewiesene Person flieht oder weitere Straftaten begeht.
 
 <sup>3</sup> Ist ein Entscheid nach Bundesrecht einer richterlichen Behörde vorbehalten, erstatten die Vollzugs- und Bewährungsdienste dem Staatsanwalt oder der Staatsanwältin Bericht. Dieser oder diese stellt dem zuständigen Gericht Antrag.
 
@@ -444,19 +424,11 @@ steht, dass dies entscheidend dazu beiträgt, den Zweck der Massnahme zu erreich
 
 ## 5. Ambulante Behandlung
 
-### § 51 <a id="art-51"></a>
+### 15
 
-Zuständigkeit
+#### § 51 <a id="art-51"></a>
 
-<sup>1</sup> Die Vollzugs- und Bewährungsdienste vollziehen ambulante Behandlungen mit Strafaufschub nach Artikel 63 ff. StGB und ambulante Behandlungen während des Freiheitsentzuges in Zusammenarbeit mit der Vollzugseinrichtung.
-
-<sup>2</sup> Sie können zur Einleitung einer Behandlung nach Artikel 63 Absatz 3 StGB verfügen, dass die verurteilte Person vorübergehend stationär behandelt wird.
-
-<sup>3</sup> Sie überprüfen periodisch die Therapieziele.
-
-<sup>4</sup> Sie erstatten bei Erfüllung der Voraussetzungen gemäss Artikel 63b StGB dem Staatsanwalt oder der Staatsanwältin Bericht. Dieser oder diese stellt dem zuständigen Gericht Antrag.
-
-### § 52 <a id="art-52"></a>
+#### § 52 <a id="art-52"></a>
 
 Vollzug unter Aufschub der Freiheitsstrafe
 
@@ -466,9 +438,11 @@ Vollzug unter Aufschub der Freiheitsstrafe
 
 <sup>3</sup> Sie hat den Vollzugs- und Bewährungsdiensten jeden Wohnortswechsel unverzüglich mitzuteilen.
 
-### 15
-
 #### § 53 <a id="art-53"></a>
+
+Vollzug während des Freiheitsentzuges
+
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste regeln mit der Vollzugseinrichtung den Vollzug einer ambulanten Behandlung während des Freiheitsentzuges einer verurteilten Person.
 
 <sup>2</sup> Sie sorgen dafür, dass der Vollzug der ambulanten Behandlung in die Vollzugsplanung der verurteilten Person aufgenommen wird.
 
@@ -490,11 +464,11 @@ Pflichten der therapeutischen Fachperson Die therapeutische Fachperson ist verpf
 
 ### § 56 <a id="art-56"></a>
 
-Entbindung der therapeutischen Fachperson von der Schweigepflicht Mit der Aufnahme der Therapie entbindet die verurteilte Person die therapeutische Fachperson von der Schweigepflicht gegenüber den Vollzugs- und Bewährungsdiensten.
+16
 
-### § 57 <a id="art-57"></a>
+### Berichterstattung
 
-Berichterstattung
+#### § 57 <a id="art-57"></a>
 
 <sup>1</sup> Die therapeutische Fachperson erstattet den Vollzugs- und Bewährungsdiensten auf Verlangen oder zu vorgängig vereinbarten Terminen Bericht.
 
@@ -502,27 +476,23 @@ Berichterstattung
 
 <sup>3</sup> Sie kann Änderungen der Vollzugsmodalitäten beantragen.
 
-### § 58 <a id="art-58"></a>
+### Inhalt der Berichte
 
-16
+#### § 58 <a id="art-58"></a>
 
-b. Erreichen oder Nichterreichen von Therapiezielen, c. in der Therapie festgestellte Veränderungen, d. Notwendigkeit der Fortsetzung der Therapie.
+Die Berichte der therapeutischen Fachpersonen sollen in der Regel Folgendes umfassen: a. Auskunft über die angewendete Therapie, b. Erreichen oder Nichterreichen von Therapiezielen, c. in der Therapie festgestellte Veränderungen, d. Notwendigkeit der Fortsetzung der Therapie.
 
-### § 59 <a id="art-59"></a>
+### Massnahmenunterbruch
 
-Massnahmenunterbruch
+#### § 59 <a id="art-59"></a>
 
 <sup>1</sup> Die Vollzugs- und Bewährungsdienste können im Sinn von Artikel 92 StGB eine Unterbrechung des Vollzuges der Massnahme aus wichtigen Gründen bewilligen.
 
 <sup>2</sup> Die Bewilligung eines Massnahmenunterbruchs kann mit Auflagen über das Verhalten, die Beschäftigung, den Aufenthaltsort oder die Meldepflicht sowie mit der Anordnung einer Beaufsichtigung oder Betreuung verbunden werden.
 
-### § 60 <a id="art-60"></a>
+### 17
 
-Undurchführbarkeit der Massnahme
-
-<sup>1</sup> Die therapeutische Fachperson erstattet den Vollzugs- und Bewährungsdiensten Bericht, wenn die Behandlung a. wegen Aussichtslosigkeit, b. nach der Methode der therapeutischen Fachperson oder nach dem Konzept der Vollzugseinrichtung nicht vollzogen werden kann.
-
-<sup>2</sup> Die Vollzugs- und Bewährungsdienste überprüfen im Fall von Absatz 1b die weiteren Vollzugsmöglichkeiten. Andernfalls heben sie die Massnahme im Sinn von Artikel 62c Absatz 1 oder 63a Absatz 2 StGB auf.
+#### § 60 <a id="art-60"></a>
 
 ## 7. Andere Massnahmen
 
@@ -530,9 +500,9 @@ Undurchführbarkeit der Massnahme
 
 Berufsverbot Die Vollzugs- und Bewährungsdienste vollziehen das Berufsverbot gemäss Artikel 67 StGB.
 
-### 17
+### § 62 <a id="art-62"></a>
 
-#### § 62 <a id="art-62"></a>
+Fahrverbot Das Strassenverkehrsamt vollzieht die gerichtlich verfügten Fahrverbote gemäss Artikel 67b StGB.
 
 ## VI. Bewährungshilfe und freiwillige soziale Betreuung 
 
@@ -548,17 +518,15 @@ Allgemein
 
 ### § 64 <a id="art-64"></a>
 
-Bewährungshilfe
-
-<sup>1</sup> Mit der Bewährungshilfe soll die Rückfälligkeit vermindert und die dafür erforderliche Sozial- und Fachhilfe vermittelt werden. Die Eigenständigkeit und Eigenverantwortung der verurteilten Person sowie die Eingliederung in die Gesellschaft werden gefördert. Die Vollzugs- und Bewährungsdienste helfen insbesondere bei der Suche von Unterkunft und Arbeit sowie bei der Sanierung der finanziellen Verhältnisse. Sie stimmen die Entlassungsvorbereitungen mit den Vollzugseinrichtungen des Straf- und Massnahmenvollzuges ab.
-
-<sup>2</sup> Die Betreuung kann nach Ablauf der Probezeit ausnahmsweise fortgesetzt werden, wenn die verurteilte Person es wünscht und die Leitung der Vollzugs- und Bewährungsdienste zustimmt.
-
-<sup>3</sup> Die soziale Betreuung auf freiwilliger Basis ist während des Strafverfahrens und des Strafvollzuges zu gewährleisten. Bei Personen, die in Vollzugseinrichtungen eingewiesen sind, wird die soziale Betreuung von deren Sozialdienst wahrgenommen, in den übrigen Fällen von den Vollzugs- und Bewährungsdiensten.
+18
 
 ### § 65 <a id="art-65"></a>
 
-18
+Meldepflicht der verurteilten Person
+
+<sup>1</sup> Die verurteilten Personen sind verpflichtet, den ihnen im Urteil oder in einer Verfügung auferlegten Weisungen sowie den Absprachen mit den zuständigen Organen der Bewährungshilfe gewissenhaft nachzukommen und sich um ein geordnetes und deliktfreies Leben zu bemühen.
+
+<sup>2</sup> Sie sind verpflichtet, den Vollzugs- und Bewährungsdiensten den Wechsel ihres Wohnortes oder ihrer Arbeitsstelle unverzüglich und unaufgefordert zu melden.
 
 ### § 66 <a id="art-66"></a>
 
@@ -584,17 +552,17 @@ Unterkunft
 
 <sup>3</sup> Nach Möglichkeit sind auch Straf- und Untersuchungsgefangene voneinander zu trennen.
 
-### § 68 <a id="art-68"></a>
+### 19
 
-Verpflegung
-
-<sup>1</sup> Die eingewiesenen Personen erhalten eine einfache, nahrhafte und ausreichende Verpflegung.
+#### § 68 <a id="art-68"></a>
 
 <sup>2</sup> Abweichungen von der Kost der Vollzugseinrichtung werden aus Gründen religiöser Überzeugung, bei konsequenten Vegetarierinnen und Vegetariern oder auf Weisung des Arztes oder der Ärztin der Vollzugseinrichtung (insbesondere bei Diät) gestattet.
 
-### 19
+### Audienzen
 
 #### § 69 <a id="art-69"></a>
+
+Jede eingewiesene Person kann sich zu Audienzen beim Direktor oder bei der Direktorin, bei den Seelsorgerinnen und Seelsorgern und den Mitgliedern der Aufsichtskommission anmelden.
 
 ### Aufenthalt im Freien
 
@@ -620,13 +588,9 @@ Verpflegung
 
 Die Vollzugseinrichtung ist dafür besorgt, dass der verurteilten Person bei Eignung nach Möglichkeit Gelegenheit zu einer ihren Fähigkeiten entsprechenden Aus- oder Weiterbildung gegeben wird (Art. 82 StGB).
 
-### Vollzugsplan
-
 #### § 73 <a id="art-73"></a>
 
-<sup>1</sup> Die Vollzugseinrichtung erstellt unter Berücksichtigung der Richtlinien des Konkordates zusammen mit der eingewiesenen Person einen Vollzugsplan (Art. 75 Abs. 3 und 90 Abs. 2 StGB).
-
-<sup>2</sup> In den Vollzugsplan werden die gefangenen- und die vollzugsspezifischen Angaben aufgenommen.
+20
 
 ### Versicherung
 
@@ -634,9 +598,11 @@ Die Vollzugseinrichtung ist dafür besorgt, dass der verurteilten Person bei Eig
 
 Die Vollzugseinrichtung versichert die eingewiesenen Personen gemäss den Richtlinien des Konkordates.
 
+### Ärztlicher Dienst
+
 #### § 75 <a id="art-75"></a>
 
-20
+Der Direktor oder die Direktorin der Vollzugseinrichtung wählt für die ärztliche Betreuung der eingewiesenen Personen einen Arzt oder eine Ärztin.
 
 ### Seelsorge
 
@@ -672,6 +638,10 @@ Die Vollzugseinrichtung versichert die eingewiesenen Personen gemäss den Richtl
 
 #### § 79 <a id="art-79"></a>
 
+<sup>2</sup> Die Besuche finden in der Regel unter Aufsicht statt. Besuche von schweizerischen Amtspersonen, Anwältinnen und Anwälten, Ärztinnen und Ärzten, Seelsorgerinnen und Seelsorgern sowie Fürsorgerinnen und Fürsorgern in amtlicher oder beruflicher Funktion werden in der Regel nicht beaufsichtigt.
+
+<sup>3</sup> Bei jedem Missbrauch des Besuchsrechtes, insbesondere durch unerlaubtes Überreichen oder Entgegennehmen von Briefen, Geld oder Waren aller Art, wird der Besuch abgebrochen. Die Leitung der Vollzugseinrichtung kann Besucherinnen oder Besucher einer Kontrolle unterziehen. Sie kann bestimmte Besucherinnen oder Besucher von Besuchen ausschliessen.
+
 ### Urlaub
 
 #### § 80 <a id="art-80"></a>
@@ -696,11 +666,9 @@ Das Rauchen ist grundsätzlich nicht gestattet, ausser in den von der Hausordnun
 
 Handel, Besitz und Konsum von Alkohol sind während des Straf- und Massnahmenvollzuges in den Vollzugseinrichtungen untersagt.
 
-### Drogen und unerlaubte Medikamente
-
 #### § 83 <a id="art-83"></a>
 
-<sup>1</sup> Handel, Besitz und Konsum von illegalen Drogen sowie von unerlaubten Medikamenten sind während des Straf- und Massnahmenvollzuges in den Vollzugseinrichtungen verboten.
+22
 
 <sup>2</sup> Erlaubt sind Medikamente, die von einem Arzt oder einer Ärztin verschrieben, vom Arzt oder der Ärztin der Vollzugseinrichtung geprüft und vom Gesundheitsdienst der Vollzugseinrichtung abgegeben worden sind.
 
@@ -710,9 +678,11 @@ Handel, Besitz und Konsum von Alkohol sind während des Straf- und Massnahmenvol
 
 Die Leitung der Vollzugseinrichtung kann bei eingewiesenen Personen Alkoholtests und Urinproben anordnen.
 
+### Schmuggelgut
+
 #### § 85 <a id="art-85"></a>
 
-22
+<sup>1</sup> Sachen, deren Besitz in der Vollzugseinrichtung verboten ist, sind von der Leitung der Vollzugseinrichtung zu beschlagnahmen.
 
 <sup>2</sup> Die Leitung der Vollzugseinrichtung hat Schmuggelgut je nach Art der Sache in der Regel zu vernichten oder zu verwerten.
 
@@ -736,19 +706,23 @@ Das Justiz- und Sicherheitsdepartement bestimmt die Erleichterungen, welche die 
 
 #### § 88 <a id="art-88"></a>
 
+f. den Empfang von Besuchen, den Besuchs- und den Kulturausgang sowie die Freizeitaktivitäten, g. den Sach-, den Beziehungs- und den Sonderurlaub, h. die Gesundheits- und Sozialbetreuung, Drogen, Alkohol und Medikamente, i. das Versicherungswesen (Krankheit, Unfall sowie AHV/IV), j. Arbeit, Aus- und Weiterbildung sowie Entgelt, Frei- und Sperrkonto, k. die Disziplinarmassnahmen, l. das Austrittsverfahren.
+
+<sup>2</sup> Die Hausordnung bedarf der Genehmigung des Justiz- und Sicherheitsdepartementes.
+
 ## VIII. Besondere Vorschriften zur Untersuchungs- und Sicherheitshaft im Haft- und Untersuchungsgefängnis Grosshof[^viii_besondere_vorschriften_zur-1]
 
 [^viii_besondere_vorschriften_zur-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
-### § 89 [^art_89-1] <a id="art-89"></a>
+### § 89 <a id="art-89"></a>
 
 Grundsatz
+
+<sup>24</sup>
 
 <sup>1</sup> Für Personen in Untersuchungs- oder Sicherheitshaft finden die besonderen Vorschriften im Teil VII mit den Abweichungen und Ergänzungen gemäss Teil VIII Anwendung.
 
 <sup>2</sup> Soweit dies durch den Zweck des Untersuchungsverfahrens bedingt ist, kann die Staatsanwaltschaft oder das Gericht abweichende Anordnungen treffen.
-
-[^art_89-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### § 90[^art_90-1] <a id="art-90"></a>
 
@@ -764,13 +738,17 @@ Besuche, Telefongespräche und Kommunikations- und Datenübermittlungsgeräte
 
 ### § 91[^art_91-1] <a id="art-91"></a>
 
-Spaziergang Die Staatsanwaltschaft oder das Gericht kann für den täglichen Spaziergang bei Personen in Untersuchungs- oder Sicherheitshaft besondere Auflagen anordnen.
+24
 
 [^art_91-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ### § 92[^art_92-1] <a id="art-92"></a>
 
-24
+Beschäftigung und Lesestoff
+
+<sup>1</sup> Personen in Untersuchungs- oder Sicherheitshaft können nicht zur Arbeit verhalten werden.
+
+<sup>2</sup> Die Beschäftigung und der Bezug von Lesestoff von ausserhalb des Haft- und Untersuchungsgefängnisses Grosshof bedürfen der Zustimmung der Staatsanwaltschaft oder des Gerichtes.
 
 [^art_92-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
@@ -782,33 +760,29 @@ Spaziergang Die Staatsanwaltschaft oder das Gericht kann für den täglichen Spa
 
 Urlaub und Erleichterungen
 
-<sup>27</sup>
+<sup>29</sup>
 
 Über die Gewährung von Urlaub und Erleichterungen für Personen in Untersuchungs- oder Sicherheitshaft entscheidet die Staatsanwaltschaft oder das Gericht.
 
 ## IX. Disziplinar- und Beschwerdeordnung
 
-### § 95 <a id="art-95"></a>
-
-Disziplinarvergehen
-
-<sup>1</sup> Wer pflichtwidrig gegen Vorschriften der Hausordnung der Vollzugseinrichtung oder gegen Anordnungen der Leitung oder des Personals der Vollzugseinrichtung verstösst oder wer den Betrieb der Vollzugseinrichtung in anderer Weise beeinträchtigt, wird disziplinarisch bestraft.
-
-<sup>2</sup> Eine Strafverfolgung bleibt in allen Fällen vorbehalten.
-
-<sup>3</sup> Schwerwiegende Disziplinarvergehen sind vor allem a. Ausbruch, Entweichung oder Versuch dazu, b. Nichtrückkehr von einer externen Beschäftigung, vom Ausgang oder Urlaub, c. Drohungen und Angriffe auf die körperliche Integrität gegenüber dem Personal, mitinhaftierten Personen oder Besucherinnen und Besuchern, d. Widersetzlichkeit, e. Sachbeschädigung an Mobiliar und Einrichtungen, f. Ein- und Ausführen, Vermitteln und Besitz von verbotenen Gegenständen, Alkohol und Drogen, g. schwere Störung von Ruhe und Ordnung, h. mehrfache Wiederholung von einfachen Disziplinarvergehen.
-
 ### 25
 
+#### § 95 <a id="art-95"></a>
+
+### Disziplinarstrafen
+
 #### § 96 <a id="art-96"></a>
+
+<sup>1</sup> Der Leitung der Vollzugseinrichtung steht die Befugnis zu, folgende Disziplinarstrafen auszufällen: a. Verweis, b. Entzug von Erleichterungen, c. Rückversetzung in eine tiefere Stufe gemäss Vollzugsplan, d. Busse, e. einfacher Arrest bis zu 15 Tagen, f. scharfer Arrest bis zu 10 Tagen.
 
 <sup>2</sup> Die Strafen werden einzeln oder in Verbindung miteinander ausgesprochen, wobei das Verschulden und die allgemeine Führung der zu Bestrafenden massgebend sind.
 
 <sup>3</sup> Mit Arrest dürfen nur schwerwiegende Disziplinarfehler bestraft werden.
 
-#### § 97 <a id="art-97"></a>
+### Disziplinarstrafverfahren
 
-Disziplinarstrafverfahren
+#### § 97 <a id="art-97"></a>
 
 <sup>1</sup> Vor Verhängung der Disziplinarstrafe ist der inhaftierten Person Gelegenheit zu geben, zur Sache Stellung zu nehmen und allfällige Rechtfertigungsgründe geltend zu machen.
 
@@ -816,9 +790,9 @@ Disziplinarstrafverfahren
 
 <sup>3</sup> Die Disziplinarverfügung ist der inhaftierten Person gegen Unterzeichnung auszuhändigen; eine Kopie ist zu den Akten zu legen, und in jedem Fall ist eine Kopie der Einweisungsbehörde zuzustellen.
 
-#### § 98 <a id="art-98"></a>
+### Disziplinarbeschwerde
 
-Disziplinarbeschwerde
+#### § 98 <a id="art-98"></a>
 
 <sup>1</sup> Beschwerden gegen den Disziplinarentscheid können innert 24 Stunden nach Erhalt der schriftlichen Disziplinarverfügung schriftlich bei der Leitung der Vollzugseinrichtung zuhanden des Justiz- und Sicherheitsdepartementes eingereicht werden.
 
@@ -828,15 +802,15 @@ Disziplinarbeschwerde
 
 #### § 99 <a id="art-99"></a>
 
-Aufsichtsbeschwerde Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_99-1] .
-
-[^art_99-1]: SRL Nr. 40
+26
 
 ## X. Aufsichtskommissionen
 
 ### § 100 <a id="art-100"></a>
 
-26
+Einsetzung und Aufgabe
+
+<sup>1</sup> Der Regierungsrat wählt für das Haft- und Untersuchungsgefängnis Grosshof und für die Strafanstalt Wauwilermoos je eine Aufsichtskommission.
 
 <sup>2</sup> Die Aufsichtskommissionen sind Beratungsgremien für das Justiz- und Sicherheitsdepartement und die Direktionen der Vollzugseinrichtungen.
 
@@ -908,13 +882,11 @@ Einstellung und Beendigung der gemeinnützigen Arbeit
 
 29
 
-g. Verordnung über den Vollzug kurzer Freiheitsstrafen durch gemeinnützige Arbeit vom 24. September 1991<sup>35</sup> , h. Verordnung über den Strafvollzug in Halbfreiheit vom 5. Februar 1979 ,
+g. Verordnung über den Vollzug kurzer Freiheitsstrafen durch gemeinnützige Arbeit vom 24. September 1991<sup>37</sup> , h. Verordnung über den Strafvollzug in Halbfreiheit vom 5. Februar 1979 ,
 
-<sup>36</sup>
+<sup>38</sup>
 
-i. Reglement für das Haft- und Untersuchungsgefängnis Grosshof in Kriens vom 8. November 1968 <sup>37</sup> , j. Beschluss über die Aufsichtskommission Haft- und Untersuchungsgefängnis Grosshof vom 18. Juni 1999 <sup>38</sup> , k. Verordnung über die Schutzaufsicht für Erwachsene vom 7. April 1975 .
-
-<sup>39</sup>
+i. Reglement für das Haft- und Untersuchungsgefängnis Grosshof in Kriens vom 8. November 1968 <sup>39</sup> , j. Beschluss über die Aufsichtskommission Haft- und Untersuchungsgefängnis Grosshof vom 18. Juni 1999 <sup>40</sup> , k. Verordnung über die Schutzaufsicht für Erwachsene vom 7. April 1975 <sup>41</sup> .
 
 ### § 109 <a id="art-109"></a>
 
@@ -924,14 +896,14 @@ Luzern, 12. Dezember 2006
 
 Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler
 
-<sup>34</sup> <sup>G 1975 87 (SRL Nr. 327)</sup>
+<sup>36</sup> <sup>G 1975 87 (SRL Nr. 327)</sup>
 
-<sup>35</sup> <sup>G 1991 278 (SRL Nr. 327a)</sup>
+<sup>37</sup> <sup>G 1991 278 (SRL Nr. 327a)</sup>
 
-<sup>36</sup> <sup>G 1979 10 (SRL Nr. 328)</sup>
+<sup>38</sup> <sup>G 1979 10 (SRL Nr. 328)</sup>
 
-<sup>37</sup> <sup>V XVII 590 (SRL Nr. 330)</sup>
+<sup>39</sup> <sup>V XVII 590 (SRL Nr. 330)</sup>
 
-<sup>38</sup> <sup>G 1999 203 (SRL Nr. 331)</sup>
+<sup>40</sup> <sup>G 1999 203 (SRL Nr. 331)</sup>
 
-<sup>39</sup> <sup>G 1975 91 (SRL Nr. 333)</sup>
+<sup>41</sup> <sup>G 1975 91 (SRL Nr. 333)</sup>

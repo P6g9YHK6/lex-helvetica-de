@@ -4,28 +4,27 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2011-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 351 Verordnung über die Luzerner Polizei 
+## Nr. 351 Verordnung über die Luzerner Polizei 
 
-## vom 6. April 2004* (Stand 1. Januar 2011)
+## vom 6. April 2004 * (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei[^vom_6_april_2004_stand_1_januar_2011-1] vom 27. Januar 1998[^vom_6_april_2004_stand_1_januar_2011-2], auf § 81 des Personalgesetzes vom 26. Juni 2001[^vom_6_april_2004_stand_1_januar_2011-3] und auf Artikel 3 des Konkordats über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^vom_6_april_2004_stand_1_januar_2011-4],[^vom_6_april_2004_stand_1_januar_2011-5] auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^vom_6_april_2004_stand_1_februar_2011-1], auf § 81 des Personalgesetzes vom 26. Juni 2001[^vom_6_april_2004_stand_1_februar_2011-2] und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009[^vom_6_april_2004_stand_1_februar_2011-3],[^vom_6_april_2004_stand_1_februar_2011-4] auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_6_april_2004_stand_1_januar_2011-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Ingress und in den §§ 1–4, 8, 10 und 14 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
-[^vom_6_april_2004_stand_1_januar_2011-2]: SRL Nr. 350
-[^vom_6_april_2004_stand_1_januar_2011-3]: SRL Nr. 51
-[^vom_6_april_2004_stand_1_januar_2011-4]: SRL Nr. 357
-[^vom_6_april_2004_stand_1_januar_2011-5]: Fassung des Ingresses gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 404). 
+[^vom_6_april_2004_stand_1_februar_2011-1]: SRL Nr. 350
+[^vom_6_april_2004_stand_1_februar_2011-2]: SRL Nr. 51
+[^vom_6_april_2004_stand_1_februar_2011-3]: SRL Nr. 352
+[^vom_6_april_2004_stand_1_februar_2011-4]: Fassung des Ingresses gemäss Änderung vom 21. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 47). 
 
 ## I. Allgemeines
 
@@ -33,11 +32,13 @@ beschliesst:
 
 2
 
-zuständig. Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen.
-
 [^art_1-1]: Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 378).
 
-### § 2[^art_2-1] <a id="art-2"></a>
+### [^wahr_soweit_diese_aufgaben-1] wahr, soweit diese Aufgaben
+
+[^wahr_soweit_diese_aufgaben-1]: SRL Nr. 354
+
+#### § 2[^art_2-1] <a id="art-2"></a>
 
 Zusätzliche Aufgaben
 
@@ -45,16 +46,19 @@ Zusätzliche Aufgaben
 
 <sup>2</sup> Die Luzerner Polizei ist zuständig für Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997[^art_2-2] (BWIS) und dem Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^art_2-3]. Sie erstattet dem Bundesamt die verlangten Meldungen. Die in Anwendung des BWIS und des Konkordats erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-4] angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS oder im Konkordat.[^art_2-5]
 
-<sup>3</sup> Die Luzerner Polizei führt in der Stadt Luzern gegen entsprechende Entschädigung die Aufgabe des Polizei-Löschpiketts aus. [^art_2-6]
+<sup>3</sup> Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009 nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS- Aussenstelle Zentralschweiz.[^art_2-6]
+
+<sup>4</sup> Die Luzerner Polizei führt in der Stadt Luzern gegen entsprechende Entschädigung die Aufgabe des Polizei-Löschpiketts aus. [^art_2-7]
 
 [^art_2-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331). 
 [^art_2-2]: SR 120
 [^art_2-3]: G 2009 161 (SRL Nr. 353)
 [^art_2-4]: SRL Nr. 40
 [^art_2-5]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-[^art_2-6]: Eingefügt durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
+[^art_2-6]: Eingefügt durch Änderung vom 21. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 47). Der bisherige Absatz 3 wurde neu zu Absatz 4. 
+[^art_2-7]: Eingefügt durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 
-### § 3 <a id="art-3"></a>
+#### § 3 <a id="art-3"></a>
 
 Information Der Regierungsrat kann Weisungen über die Informationsbefugnisse der Luzerner Polizei erlassen.
 
@@ -62,9 +66,15 @@ Information Der Regierungsrat kann Weisungen über die Informationsbefugnisse de
 
 ### 3
 
+### .
+
 #### § 4 <a id="art-4"></a>
 
+a. das Schweizer Bürgerrecht besitzt und b. in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat[^art_4-1]
+
 <sup>2</sup> Wer keine polizeiliche Ausbildung absolviert hat, ist nicht befugt, polizeiliche Vollzugsmassnahmen anzuordnen oder auszuführen.
+
+[^art_4-1]: Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 378).
 
 #### § 5 <a id="art-5"></a>
 
@@ -91,9 +101,11 @@ Besoldung Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordn
 
 4
 
+<sup>2</sup> Daneben umfasst die Luzerner Polizei die Abteilung Gastgewerbe und Gewerbepolizei sowie verschiedene Stabsstellen und Kompetenzzentren.<sup>24</sup>
+
 ### § 9 <a id="art-9"></a>
 
-Polizeiregionen und Postenkreise Das Kantonsgebiet wird in Bezug auf die Sicherheitspolizei in folgende Polizeiregionen und Postenkreise aufgeteilt: a. Polizeiregion Stadt Luzern<sup>23</sup> b. Polizeiregion Luzern Ost mit folgenden Postenkreisen und zugeteilten Gemeinden:
+Polizeiregionen und Postenkreise Das Kantonsgebiet wird in Bezug auf die Sicherheitspolizei in folgende Polizeiregionen und Postenkreise aufgeteilt: a. Polizeiregion Stadt Luzern<sup>25</sup> b. Polizeiregion Luzern Ost mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
 | – | Adligenswil | Adligenswil |
 |---|---|---|
@@ -121,7 +133,7 @@ Greppen Vitznau c. Polizeiregion Luzern Nord mit folgenden Postenkreisen und zug
 | – | Emmenbrücke | Emmen |
 | – | Rothenburg | Rothenburg |
 
-Rain<sup>24</sup> d. Polizeiregion Luzern West mit folgenden Postenkreisen und zugeteilten Gemeinden:
+Rain<sup>26</sup> d. Polizeiregion Luzern West mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
 | – | Horw | Horw |
 |---|---|---|
@@ -135,18 +147,20 @@ Schwarzenberg e. Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteil
 
 Hohenrain Römerswil
 
-| – | Eschenbach | Eschenbach |
-|---|---|---|
+<sup>23</sup> <sup>Eingefügt durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).</sup>
+
+<sup>24</sup> <sup>Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanz-</sup> lei sowie die Gliederung der Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+
+<sup>25</sup> <sup>Eingefügt durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).</sup> Die bisherigen Unterabsätze a–g wurden neu zu den Unterabsätzen b–h.
+
+<sup>26</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).</sup> 5
 
 Ballwil Inwil
 
-<sup>22</sup> <sup>Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanz-</sup> lei sowie die Gliederung der Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+| – | Hitzkirch | Hitzkirch |
+|---|---|---|
 
-<sup>23</sup> <sup>Eingefügt durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).</sup> Die bisherigen Unterabsätze a–g wurden neu zu den Unterabsätzen b–h.
-
-<sup>24</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).</sup> 5
-
-Aesch Altwis Ermensee Schongau<sup>25</sup> f. Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
+Aesch Altwis Ermensee Schongau<sup>27</sup> f. Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
 | – | Sursee | Sursee |
 |---|---|---|
@@ -176,7 +190,7 @@ Altishofen
 | – | Reiden | Reiden |
 |---|---|---|
 
-Wikon<sup>26</sup> g. Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
+Wikon<sup>28</sup> g. Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
 | – | Willisau | Willisau |
 |---|---|---|
@@ -188,11 +202,16 @@ Gettnau Hergiswil Menznau
 
 Roggliswil
 
-<sup>25</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup>
+| – | Schötz | Schötz |
+|---|---|---|
 
-<sup>26</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup> 6
+Alberswil Ebersecken
 
-Alberswil Ebersecken Egolzwil Ettiswil Nebikon Ohmstal Wauwil
+<sup>27</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup>
+
+<sup>28</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup> 6
+
+Egolzwil Ettiswil Nebikon Ohmstal Wauwil
 
 | – | Zell | Zell |
 |---|---|---|
@@ -207,7 +226,7 @@ Buttisholz Grosswangen
 | – | Wolhusen | Wolhusen |
 |---|---|---|
 
-Werthenstein<sup>27</sup> h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
+Werthenstein<sup>29</sup> h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
 | – | Schüpfheim | Schüpfheim |
 |---|---|---|
@@ -231,9 +250,11 @@ Grundsätze
 
 <sup>1</sup> Den Angestellten, welche die in § 11 aufgeführten Funktionen bei der Luzerner Polizei ausüben, können bestimmte Dienstgrade zugewiesen werden.
 
-<sup>27</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).</sup> 7
+<sup>2</sup> Bei der Luzerner Polizei gibt es folgende Grade: – Anwärter – Polizist – Gefreiter – Korporal – Wachtmeister – Wachtmeister mit besonderer Verantwortung (mbV)
 
-<sup>2</sup> Bei der Luzerner Polizei gibt es folgende Grade: – Anwärter – Polizist – Gefreiter – Korporal – Wachtmeister – Wachtmeister mit besonderer Verantwortung (mbV) – Feldweibel – Feldweibel mit besonderer Verantwortung (mbV) – Adjutant – Leutnant – Oberleutnant – Hauptmann – Major – Oberstleutnant – Oberst
+<sup>29</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).</sup> 7
+
+Feldweibel – Feldweibel mit besonderer Verantwortung (mbV) – Adjutant – Leutnant – Oberleutnant – Hauptmann – Major – Oberstleutnant – Oberst
 
 <sup>3</sup> Soweit keine besondere Regelung besteht, ist die Wahlbehörde für die Zuweisung der Dienstgrade zuständig.
 
@@ -253,46 +274,48 @@ Funktionen <sup>Dienstgrade</sup> Allgemeiner Polizeidienst: Anwärter, Polizist
 
 Dienstgrade bei einer Funktionsänderung
 
-<sup>1</sup> Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad. 8
+<sup>1</sup> Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
 
-<sup>2</sup> Werden Angestellte wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens der Leistungserwartung in eine tiefere Funktion eingereiht, kann deren Dienstgrad der neuen Funktion angepasst werden.
+<sup>2</sup> Werden Angestellte wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens der Leistungserwartung in eine tiefere Funktion eingereiht, kann deren Dienstgrad der neuen Funktion angepasst werden. 8
 
-## V. Besondere Zuständigkeiten[^v_besondere_zuständigkeiten28-1]
+## V. Besondere Zuständigkeiten[^v_besondere_zuständigkeiten30-1]
 
-[^v_besondere_zuständigkeiten28-1]: Eingefügt durch Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^v_besondere_zuständigkeiten30-1]: Eingefügt durch Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
-### 30 ; StPO).
+### 32 ; StPO).
 
-#### § 13 [^art_13-1] <a id="art-13"></a>
+#### § 13 <a id="art-13"></a>
 
-Einvernahme von Zeuginnen und Zeugen Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2 Schweizerische Strafprozessordnung vom 5. Oktober 2007
-
-[^art_13-1]: Eingefügt durch Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-
-#### § 13a <a id="art-13a"></a>
-
-Längere vorläufige Festnahme wegen Übertretung
+Einvernahme von Zeuginnen und Zeugen
 
 <sup>31</sup>
 
-Soll eine Person wegen einer Übertretung länger als 3 Stunden vorläufig festgenommen werden, ist dies von einem Offizier oder einer Offizierin anzuordnen (Art. 219 Abs. 5 StPO).
+Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2 Schweizerische Strafprozessordnung vom 5. Oktober 2007
+
+#### § 13a [^art_13a-1] <a id="art-13a"></a>
+
+Längere vorläufige Festnahme wegen Übertretung Soll eine Person wegen einer Übertretung länger als 3 Stunden vorläufig festgenommen werden, ist dies von einem Offizier oder einer Offizierin anzuordnen (Art. 219 Abs. 5 StPO).
+
+[^art_13a-1]: Eingefügt durch Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 ## VI. Gewerbsmässige Gefahrenabwehr
 
-### 9
+### § 14 <a id="art-14"></a>
 
-#### § 14 <a id="art-14"></a>
+<sup>1</sup> Ist die Gesuchstellerin eine juristische Person, hat deren Vertreterin oder Vertreter die Bewilligungsvoraussetzungen nach § 30 des Gesetzes über die Luzerner Polizei zu erfüllen.
+
+<sup>2</sup> Juristische Personen haben Änderungen ihres Personalbestands der Luzerner Polizei unaufgefordert innert zehn Tagen zu melden.
 
 ## VII. Schlussbestimmungen
 
-### ,
+### § 15 <a id="art-15"></a>
 
-### 33 .
+9
 
-#### § 15 <a id="art-15"></a>
+### § 16 <a id="art-16"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998[^art_15-1] b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003
+Inkrafttreten Die Verordnung tritt am 1. Mai 2004 in Kraft. Sie ist zu veröffentlichen.
 
-[^art_15-1]: G 1998 244 (SRL Nr. 351)
+Luzern, 6. April 2004
 
-#### § 16 <a id="art-16"></a>
+Im Namen des Regierungsrates Der Schultheiss: Kurt Meyer Der Staatsschreiber: Viktor Baumeler
