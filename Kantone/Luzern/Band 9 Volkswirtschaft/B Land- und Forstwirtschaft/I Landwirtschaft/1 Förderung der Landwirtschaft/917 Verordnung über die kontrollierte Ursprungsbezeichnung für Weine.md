@@ -3,26 +3,26 @@ canton: "LU"
 nr: "917"
 title: "Verordnung über die kontrollierte Ursprungsbezeichnung für Weine"
 link: "https://srl.lu.ch/app/de/texts_of_law/917"
-version_date: "2010-10-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "2009-07-07"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 917 Verordnung über die kontrollierte Ursprungsbezeichnung für Weine 
+## Nr. 917 Verordnung über die kontrollierte Ursprungsbezeichnung für Weine 
 
-## vom 7. Juli 2009* (Stand 1. Oktober 2010)
+## vom 7. Juli 2009* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 178 Absatz 2 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^vom_7_juli_2009_stand_1_oktober_2010-1], die Artikel 19 und 21 der Verordnung über den Rebbau und die Einfuhr von Wein vom 14. November 2007[^vom_7_juli_2009_stand_1_oktober_2010-2] und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998[^vom_7_juli_2009_stand_1_oktober_2010-3], auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+gestützt auf Artikel 178 Absatz 2 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^vom_7_juli_2009_stand_1_februar_2011-1], die Artikel 19 und 21 der Verordnung über den Rebbau und die Einfuhr von Wein vom 14. November 2007[^vom_7_juli_2009_stand_1_februar_2011-2] und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998[^vom_7_juli_2009_stand_1_februar_2011-3] , auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_7_juli_2009_stand_1_oktober_2010-1]: SR 910.1
-[^vom_7_juli_2009_stand_1_oktober_2010-2]: SR 916.140
-[^vom_7_juli_2009_stand_1_oktober_2010-3]: SRL Nr. 903
+[^vom_7_juli_2009_stand_1_februar_2011-1]: SR 910.1
+[^vom_7_juli_2009_stand_1_februar_2011-2]: SR 916.140
+[^vom_7_juli_2009_stand_1_februar_2011-3]: SRL Nr. 903
 
 ### § 1 <a id="art-1"></a>
 
@@ -84,6 +84,8 @@ Die Trauben, die für die Herstellung von KUB-/AOC-Weinen verwendet werden, müs
 
 ### Analyse und sensorische Prüfung
 
+### 8
+
 #### § 9 <a id="art-9"></a>
 
 <sup>1</sup> Die Produzentinnen und Produzenten sind verpflichtet, ihre KUB-/AOC-Weine der Dienststelle Landwirtschaft und Wald stichprobenweise für eine Analyse und eine sensorische Prüfung zur Verfügung zu stellen.
@@ -92,12 +94,12 @@ Die Trauben, die für die Herstellung von KUB-/AOC-Weinen verwendet werden, müs
 
 <sup>3</sup> Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch, Geschmack und Gesamteindruck.
 
-<sup>4</sup> Für die Durchführung der analytischen und der sensorischen Prüfung zieht die Dienststelle Landwirtschaft und Wald Fachleute sowie die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bei und erlässt die nötigen Weisungen.[^art_9-1]
+<sup>4</sup> Für die Durchführung der analytischen und der sensorischen Prüfung zieht die Dienststelle Landwirtschaft und Wald Fachleute sowie die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_9-1] bei und erlässt die nötigen Weisungen.[^art_9-2]
 
-<sup>5</sup> Die Dienststelle Landwirtschaft und Wald teilt den Entscheid über das Ergebnis der analytischen und der sensorischen Prüfung der Dienststelle Lebensmittelkontrolle und Verbraucherschutz mit.[^art_9-2]
+<sup>5</sup> Die Dienststelle Landwirtschaft und Wald teilt den Entscheid über das Ergebnis der analytischen und der sensorischen Prüfung der Dienststelle Lebensmittelkontrolle und Veterinärwesen mit.
 
-[^art_9-1]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010 (G 2010 230). 
-[^art_9-2]: Eingefügt durch Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010 (G 2010 230).
+[^art_9-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
+[^art_9-2]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010 (G 2010 230). 
 
 ### Kosten
 
@@ -121,7 +123,7 @@ Es gelten die folgenden Begriffsbestimmungen: a. Auslese/Sélection/Selezione: K
 
 #### § 13 <a id="art-13"></a>
 
-Aufhebung eines Erlasses Die Verordnung über die kontrollierte Ursprungsbezeichnung für Weine vom 19. Oktober 2004<sup>10</sup> wird aufgehoben.
+Aufhebung eines Erlasses Die Verordnung über die kontrollierte Ursprungsbezeichnung für Weine vom 19. Oktober 2004<sup>11</sup>  wird aufgehoben.
 
 ### 5
 
@@ -141,7 +143,7 @@ Luzern, 7. Juli 2009
 
 Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel
 
-<sup>10</sup> <sup>G 2004 453 (SRL Nr. 917)</sup>
+<sup>11</sup> <sup>G 2004 453 (SRL Nr. 917)</sup>
 
 ## Verzeichnis der zugelassenen Rebsorten (§ 4 Absatz 1) 
 
