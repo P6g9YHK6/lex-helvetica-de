@@ -3,104 +3,85 @@ canton: "LU"
 nr: "542i"
 title: "Studien- und Prüfungsordnung (SPO) für den Studiengang Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre)"
 link: "https://www.lexfind.ch/fe/de/tol/11769"
-version_date: "2009-08-01"
+version_date: "2011-02-01"
 type: "Anderes"
 in_force_since: "2009-08-01"
 source_format: "pdf"
 ---
 
-SRL-Nummer 542i
+# Nr. 542i Studien- und Prüfungsordnung (SPO) für den Studiengang Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre)
 
-Studien- und Prüfungsordnung (SPO) für den Studiengang Master of Arts in Titel Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionsle (MA Religionslehre)
-
-Abkürzung
-
-Datum 29. April 2009
-
-Inkrafttreten 1. August 2009
-
-Fundstelle G 2010 43
-
-Änderungen
-
-| Rechtstext | HTML | PDF (133KB) |
-|---|---|---|
-
-# SRL Nr. 542i
-
-## Studien- und Prüfungsordnung (SPO) für den Studiengang Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre) 
-
-## vom 29. April 2009*
+## vom 29. April 2009 (Stand 1. Februar 2011)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_29_april_2009-1], auf Antrag des Senats
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_29_april_2009_stand_1_februar_2011-1], auf Antrag des Senats
 
 beschliesst:
 
-[^vom_29_april_2009-1]: SRL 539
+[^vom_29_april_2009_stand_1_februar_2011-1]: SRL Nr. 539 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2010 43 
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### §
 
-Studiengänge
+1 Studiengänge
 
-Die Theologische Fakultät der Universität Luzern bietet folgenden Studiengang an: Master of Arts in Religionslehre mit integriertem Studiengang zum Erwerb des Lehrdiploms für Maturitätsschulen im Schulfach Religionslehre (engl. Master of Arts in Secondary Education Religion).
+<sup>1</sup> Die Theologische Fakultät der Universität Luzern bietet folgenden Studiengang an: Master of Arts in Religionslehre mit integriertem Studiengang zum Erwerb des Lehrdiploms für Maturitätsschulen im Schulfach Religionslehre (engl. Master of Arts in Secondary Education Religion).
 
 ### § 2 <a id="art-2"></a>
 
 2
 
-bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit im Unterrichtsfach Religionslehre an Maturitätsschulen. Das Lehrdiplom qualifiziert zudem zur Lehrtätigkeit in weiteren Unterrichtsfächern mit Schwerpunkt Religion und Ethik an Maturitätsschulen und Fachmittelschulen.
+<sup>2</sup> Das von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) am 25. November 2009 anerkannte Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre wird von der Theologischen Fakultät der Universität Luzern verliehen und bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit im Unterrichtsfach Religionslehre an Maturitätsschulen. Das Lehrdiplom qualifiziert zudem zur Lehrtätigkeit in weiteren Unterrichtsfächern mit Schwerpunkt Religion und Ethik an Maturitätsschulen und Fachmittelschulen.
 
-### § 3 <a id="art-3"></a>
+### Trägerschaft
 
-Trägerschaft
+#### § 3 <a id="art-3"></a>
 
-Die Theologische Fakultät der Universität Luzern ist Trägerin des Studiengangs Master of Arts in Religionslehre (nachfolgend «MA Religionslehre» genannt) und des Studiengangs zum Erwerb des Lehrdiploms für Maturitätsschulen im Schulfach Religionslehre (nachfolgend Lehrdiplomstudium genannt).
+<sup>1</sup> Die Theologische Fakultät der Universität Luzern ist Trägerin des Studiengangs Master of Arts in Religionslehre (nachfolgend «MA Religionslehre» genannt) und des Studiengangs zum Erwerb des Lehrdiploms für Maturitätsschulen im Schulfach Religionslehre (nachfolgend Lehrdiplomstudium genannt).
 
-### § 4 <a id="art-4"></a>
+### Leistungsnachweise und Prüfungen
 
-Leistungsnachweise und Prüfungen
+#### § 4 <a id="art-4"></a>
 
-Für Leistungsnachweise und Prüfungen, die während des Studiums im Studiengang MA Religionslehre und im Lehrdiplomstudium absolviert werden, gelten die Bestimmungen der jeweiligen Institution, der die Lehrveranstaltung zugeordnet ist. Gegen alle Prüfungsentscheide können Rechtsmittel nur gemäss § 24 dieser SPO ergriffen werden.
+<sup>1</sup> Für Leistungsnachweise und Prüfungen, die während des Studiums im Studiengang MA Religionslehre und im Lehrdiplomstudium absolviert werden, gelten die Bestimmungen der jeweiligen Institution, der die Lehrveranstaltung zugeordnet ist. Gegen alle Prüfungsentscheide können Rechtsmittel nur gemäss § 24 dieser SPO ergriffen werden.
 
-### § 5 <a id="art-5"></a>
+### Vergabe von ECTS-Punkten
 
-Vergabe von ECTS-Punkten
+#### § 5 <a id="art-5"></a>
 
 <sup>1</sup> Die Studienleistungen im Studiengang MA Religionslehre und im Lehrdiplomstudium werden mittels Credits (Cr) nach dem European Credit Transfer and Accumulation System (ECTS) bemessen. Voraussetzung für den Erwerb von Credits ist das Erbringen von als genügend erachteten Leistungsnachweisen.
 
-<sup>2</sup> Die Vergabe von Credits für im Rahmen des Studiengangs MA Religionslehre und des Lehrdiplomstudiums erbrachte Studienleistungen richtet sich nach Massgabe der Theologischen Fakultät der Universität Luzern.
+<sup>2</sup> Die Vergabe von Credits für im Rahmen des Studiengangs MA Religionslehre und des Lehrdiplomstudiums erbrachte Studienleistungen richtet sich nach Massgabe der für die Lehrveranstaltung zuständigen Fakultät oder Hochschule. *
 
-## II. Organe
-
-### § 6 <a id="art-6"></a>
-
-Dekanin/Dekan der Theologischen Fakultät
-
-Die Dekanin oder der Dekan der Theologischen Fakultät der Universität Luzern ist für den Studienbetrieb verantwortlich.
+## 2 Organe
 
 ### 3
 
-#### § 7 <a id="art-7"></a>
+#### § 6 <a id="art-6"></a>
 
-#### § 8 <a id="art-8"></a>
+#### §
 
-Fakultätsversammlung
+7 Studienleitung
+
+<sup>1</sup> Die Studienleiterin oder der Studienleiter des Studiengangs MA Religionslehre und des Lehrdiplomstudiums entscheidet im Regelungsbereich der vorliegenden Studien- und Prüfungsordnung über Anträge der Studierenden. Er/sie entscheidet über die Anerkennung bereits erbrachter Studienleistungen.
+
+#### §
+
+8 Fakultätsversammlung
 
 <sup>1</sup> Die Fakultätsversammlung der Theologischen Fakultät der Universität Luzern a. genehmigt den Studienplan für den Studiengang MA Religionslehre und das Lehrdiplomstudium und allfällige Ausführungsbestimmungen zur vorliegenden SPO, b. genehmigt die Vergabe von Lehraufträgen für das Lehrdiplomstudium gemäss den Qualifikationsanforderungen des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen (EDK), c. legt mit den Stimmen ihrer Mitglieder, die einen Masterabschluss oder einen gleichwertigen Abschluss besitzen, die Noten der Masterarbeiten fest, sofern diese in einem der Theologischen Fakultät angegliederten Fach verfasst worden sind.
 
 <sup>2</sup> Masterarbeiten, die im Fach Religionswissenschaft verfasst werden, werden nach dem Reglement der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern beurteilt.
 
-## III. Master of Arts in Religionslehre
+## 3 Master of Arts in Religionslehre
 
-## 1. Allgemeines
+## 3.1 Allgemeines
 
-### § 9 <a id="art-9"></a>
+### §
 
-Dauer und Umfang
+9 Dauer und Umfang
 
 <sup>1</sup> Der Studiengang MA Religionslehre umfasst 120 Credits entsprechend dem European Credit Transfer and Accumulation System (ECTS).
 
@@ -108,58 +89,37 @@ Dauer und Umfang
 
 ### § 10 <a id="art-10"></a>
 
-Kombination mit dem Lehrdiplomstudium
-
-Die Lehrangebote des Studiengangs MA Religionslehre können parallel zu denjenigen des Lehrdiplomstudiengangs besucht werden. Die Verleihung des Lehrdiploms setzt den Abschluss MA Religionslehre voraus.
-
-## 2. Zulassungs- und Studienvoraussetzungen
-
-### § 11 <a id="art-11"></a>
-
 4
 
-wissenschaft vorweisen kann. Die Studienleitung kann auf Antrag Studierende mit anderen Abschlüssen zum Studiengang MA Religionslehre zulassen und die für die Gleichwertigkeit notwendigen Ergänzungsstudien festlegen.
+## 3.2 Zulassungs- und Studienvoraussetzungen
 
-## 3. Struktur des Studiums
+### §
+
+11 Bachelordiplom
+
+<sup>1</sup> Zum Studiengang MA Religionslehre wird nur zugelassen, wer ein Bachelordiplom in katholischer, evangelischer oder christkatholischer Theologie, in Religionspädagogik oder im Bachelor-Lehramtsstudium für das Schulfach Religionslehre, in Religionswissenschaft oder im integrierten Studiengang Kulturwissenschaften mit Major Religionswissenschaft vorweisen kann. Die Studienleitung kann auf Antrag Studierende mit anderen Abschlüssen zum Studiengang MA Religionslehre zulassen und die für die Gleichwertigkeit notwendigen Ergänzungsstudien festlegen.
+
+## 3.3 Struktur des Studiums
 
 ### § 12 <a id="art-12"></a>
 
-Nachzuweisende Credits für Studierende mit Bachelordiplom in Theologie
+5
 
-<sup>1</sup> Studierenden mit Bachelordiplom in Theologie wird der Titel MA Religionslehre verliehen, wenn auf dieser Stufe der Erwerb von mindestens 120 Credits vorgewiesen werden kann. Die zu erwerbenden Credits verteilen sich wie folgt:
+<sup>4</sup> Vier Credits sind zu erwerben durch den qualifizierten Besuch des Einführungsproseminars «Einführung in die Religionswissenschaft», und vier Credits sind zu erwerben durch den qualifizierten Besuch des religionswissenschaftlichen Proseminars «Methoden». Die Anrechnung von anderen Veranstaltungen kann bei der Studienleitung beantragt werden, wenn sie in Umfang, Inhalt und Zielsetzung den verlangten Studienleistungen entsprechen.
 
-| i) | Theologie: Exegese des Alten Testaments, Exegese des Neuen Tes- | 16 Cr |
-|---|---|---|
+Vier Credits sind zu erwerben durch eine benotete schriftliche Hausarbeit in einem der beiden Proseminare oder in einer äquivalenten Veranstaltung.
 
-taments, Dogmatik, Fundamentaltheologie, Kirchengeschichte
+Studierende, die während ihres Bachelorstudiums im Rahmen eines Nebenfachs «Religionswissenschaft» diese Leistungen bereits erfolgreich erbracht haben, erwerben die 36 Credits in Religionswissenschaft ohne Berücksichtigung dieser Bedingung.
 
-| ii) | Ethik | 15 Cr |
-|---|---|---|
-| iii) | Religionspädagogik | 4 Cr |
-| iv) | Religionswissenschaft | 36 Cr |
-| v) | Philosophie | 15 Cr |
-| vi) | Judaistik | 4 Cr |
-| vii) | frei wählbar aus obigen Fächern | 5 Cr |
-| viii) | Masterarbeit | 25 Cr |
+Acht Credits sind zu erwerben durch qualifizierten Besuch eines Haupt- oder Masterseminars und Abfassung einer benoteten schriftlichen Seminararbeit. Mindestens ein weiterer Leistungsnachweis muss benotet sein. *
 
-<sup>2</sup> Im Bereich i) verteilen sich die zu erwerbenden Credits wie folgt: Sieben Credits sind zu erwerben durch qualifizierten Besuch eines Hauptseminars und Abfassung einer benoteten schriftlichen Seminararbeit. Je ein benoteter Leitungsnachweis ist zu erbringen a) in den exegetischen Fächern (Exegese des Alten Testaments, Exegese des Neuen Testaments), b) in den systematischen Fächern (Dogmatik, Fundamentaltheologie), c) in Kirchengeschichte.
+### §
 
-<sup>3</sup> In den Fachbereichen ii) Ethik und v) Philosophie sind in einem Fach sieben Credits durch qualifizierten Besuch eines Hauptseminars und Abfassung einer benoteten schriftlichen Seminararbeit zu erwerben, im anderen Fach müssen ebenfalls benotete Leistungsnachweise im Umfang von sieben Credits erbracht werden.
-
-<sup>4</sup> Für den Bereich iv) Religionswissenschaft gelten folgende Bestimmungen: Vier Credits sind zu erwerben durch den qualifizierten Besuch des Einführungsproseminars «Einführung in die Religionswissenschaft» mit benoteter schriftlicher Arbeit. Vier Credits sind zu erwerben durch den Besuch des Einführungsproseminars «Methoden und Zugänge der Religionswissenschaft» mit benoteter schriftlicher Arbeit. Die Anrechnung von anderen Veranstaltungen kann bei der Studienleitung beantragt werden, wenn sie in Umfang, Inhalt und Zielsetzung den verlangten Studienleistungen entsprechen. Studierende, die während ihres Bachelorstudiums im Rahmen eines Nebenfachs «Religionswissenschaft» diese Leistungen bereits erfolgreich erbracht haben, erwerben die 36 Credits in Religionswissenschaft ohne Berücksichtigung dieser Bedingung. 5
-
-Sieben Credits sind zu erwerben durch qualifizierten Besuch eines Haupt- oder Masterseminars und Abfassung einer benoteten schriftlichen Seminararbeit. Mindestens ein weiterer Leistungsnachweis muss benotet sein.
-
-### § 13 <a id="art-13"></a>
-
-Nachzuweisende Credits für Studierende mit Bachelordiplom in Religionswissenschaft
+13 Nachzuweisende Credits für Studierende mit Bachelordiplom in Religionswissenschaft
 
 <sup>1</sup> Studierenden mit Bachelordiplom in Religionswissenschaft wird der Titel MA Religionslehre verliehen, wenn auf dieser Stufe der Erwerb von mindestens 120 Credits vorgewiesen werden kann. Die zu erwerbenden Credits verteilen sich wie folgt:
 
-| i) | Theologie: Exegese des Alten Testaments, Exegese des Neuen Tes- | 36 Cr |
-|---|---|---|
-
-taments, Dogmatik, Fundamentaltheologie, Kirchengeschichte
+- i) Theologie: Exegese des Alten Testaments, Exegese des Neuen Testaments, Dogmatik, Fundamentaltheologie, Kirchengeschichte 36 Cr
 
 | ii) | Ethik | 15 Cr |
 |---|---|---|
@@ -170,25 +130,23 @@ taments, Dogmatik, Fundamentaltheologie, Kirchengeschichte
 | vii) | frei wählbar aus obigen Fächern | 5 Cr |
 | viii) | Masterarbeit | 25 Cr |
 
-<sup>2</sup> Im Bereich i) verteilen sich die zu erwerbenden Credits wie folgt: Mindestens zehn Credits sind zu erwerben in den exegetischen Fächern (Exegese des Alten Testaments, Exegese des Neuen Testaments), inklusive dem Besuch des Proseminars «Einführung in die Methoden der Exegese» mit benoteter schriftlicher Arbeit und mindestens einem weiteren benoteten Leistungsnachweis. Mindestens zehn Credits sind zu erwerben in den systematischen Fächern (Dogmatik, Fundamentaltheologie), inklusive dem Besuch der Einleitungsvorlesungen (je mit unbenoteter Prüfung) und mindestens einem benoteten Leistungsnachweis. Mindestens zehn Credits sind zu erwerben in Kirchengeschichte, inklusive mindestens einem benoteten Leistungsnachweis. Sieben Credits sind zu erwerben durch qualifizierten Besuch eines Hauptseminars mit benoteter schriftlicher Seminararbeit.
+<sup>2</sup> Im Bereich i) verteilen sich die zu erwerbenden Credits wie folgt: Mindestens zehn Credits sind zu erwerben in den exegetischen Fächern (Exegese des Alten Testaments, Exegese des Neuen Testaments), inklusive dem Besuch des Proseminars «Einführung in die Methoden der Exegese» mit benoteter schriftlicher Arbeit und mindestens einem weiteren benoteten Leistungsnachweis. Mindestens zehn Credits sind zu erwerben in den systematischen Fächern (Dogmatik, Fundamentaltheologie), inklusive dem Besuch der Einleitungsvorlesungen (je mit unbenoteter Prüfung) und mindestens einem benoteten Leistungsnachweis. Mindestens zehn Credits sind zu erwerben in Kirchengeschichte, inklusive mindestens einem benoteten Leistungsnachweis. Sieben Credits sind zu erwerben durch qualifizierten Besuch eines Hauptseminars mit benoteter schriftlicher Seminararbeit. 6
 
 <sup>3</sup> In den Fachbereichen ii) Ethik und v) Philosophie sind in einem Fach sieben Credits durch qualifizierten Besuch eines Hauptseminars und Abfassung einer benoteten schriftlichen Seminararbeit zu erwerben, im anderen Fach müssen ebenfalls benotete Leistungsnachweise im Umfang von sieben Credits erbracht werden.
 
 <sup>4</sup> Im Bereich iv) Religionswissenschaft sind mindestens sieben Credits durch qualifizierten Besuch eines Haupt- oder Masterseminars und Abfassung einer benoteten schriftlichen Seminararbeit zu erwerben. Mindestens ein weiterer Leistungsnachweis muss benotet sein.
 
-### § 14 <a id="art-14"></a>
+### Studierende mit Bachelordiplom in Religionspädagogik
 
-Studierende mit Bachelordiplom in Religionspädagogik
+#### § 14 <a id="art-14"></a>
 
-Studierende mit Bachelordiplom in Religionspädagogik, mit einem Bachelor- Lehramtsstudium für das Schulfach Religionslehre oder einem integrierten Zwei-Fach- 6
-
-Bachelordiplom für das Lehramt mit dem Fach Theologie, Religionslehre oder Religionswissenschaft werden zum MA Religionslehre zugelassen. Je nach fachlichem Profil können zusätzliche Ergänzungsstudien verlangt werden.
+<sup>1</sup> Studierende mit Bachelordiplom in Religionspädagogik, mit einem Bachelor-Lehramtsstudium für das Schulfach Religionslehre oder einem integrierten Zwei- Fach-Bachelordiplom für das Lehramt mit dem Fach Theologie, Religionslehre oder Religionswissenschaft werden zum MA Religionslehre zugelassen. Je nach fachlichem Profil können zusätzliche Ergänzungsstudien verlangt werden.
 
 ### Masterarbeit
 
 #### § 15 <a id="art-15"></a>
 
-Die Masterarbeit kann in einem Fach des Bereichs i) Theologie (Exegese des Alten Testaments, Exegese des Neuen Testaments, Dogmatik, Fundamentaltheologie, Kirchengeschichte), ii) in Ethik, iii) in Religionspädagogik, iv) in Religionswissenschaft, v) in Philosophie oder vi) in Judaistik geschrieben werden. Die Masterarbeit wird von einer Fachvertreterin oder einem Fachvertreter des jeweiligen Fachs betreut und begutachtet. Von einer Fachvertreterin oder einem Fachvertreter aus den Bereichen i) bis vi) wird ein Zweitgutachten erstellt. Ausnahmen können von der Fakultätsversammlung beschlossen werden.
+<sup>1</sup> Die Masterarbeit kann in einem Fach des Bereichs i) Theologie (Exegese des Alten Testaments, Exegese des Neuen Testaments, Dogmatik, Fundamentaltheologie, Kirchengeschichte), ii) in Ethik, iii) in Religionspädagogik, iv) in Religionswissenschaft, v) in Philosophie oder vi) in Judaistik geschrieben werden. Die Masterarbeit wird von einer Fachvertreterin oder einem Fachvertreter des jeweiligen Fachs betreut und begutachtet. Von einer Fachvertreterin oder einem Fachvertreter aus den Bereichen i) bis vi) wird ein Zweitgutachten erstellt. Ausnahmen können von der Fakultätsversammlung beschlossen werden.
 
 ### Abschluss
 
@@ -202,47 +160,58 @@ Die Masterarbeit kann in einem Fach des Bereichs i) Theologie (Exegese des Alten
 
 #### § 17 <a id="art-17"></a>
 
-## IV. Studium zum Erwerb des Lehrdiploms für Maturitätsschulen im Schulfach Religionslehre 
+c. den Titel «Master of Arts in Religionslehre», d. die Gesamtnote und das entsprechende Prädikat, e. die Unterschrift der Dekanin oder des Dekans der Theologischen Fakultät der Universität Luzern, f. den Ort und das Datum.
 
-## 1. Allgemeines
+<sup>2</sup> Die Verleihung von Diplomen wird publiziert.
 
-### § 18 <a id="art-18"></a>
+<sup>3</sup> Mit dem Diplom wird der Absolventin oder dem Absolventen ein Diplomzusatz gemäss europäischem Standard ausgehändigt. Er enthält eine Liste der erworbenen Credits sowie der Noten und Leistungsbeurteilungen gemäss den Regelungen der Theologischen Fakultät.
 
-Umfang und Dauer
+## 4 Studium zum Erwerb des Lehrdiploms für Maturitätsschulen im Schulfach Religionslehre
+
+## 4.1 Allgemeines
+
+### §
+
+18 Umfang und Dauer
 
 <sup>1</sup> Der Studiengang zum Erwerb des Lehrdiploms für Maturitätsschulen im Fach «Religionslehre» umfasst 60 Credit Points (Cr) nach dem European Credit Transfer and Accumulation System (ECTS).
 
 <sup>2</sup> Die Lehrangebote des Lehrdiplomstudiums können parallel zu den Veranstaltungen des Studiengangs MA Religionslehre besucht werden.
 
-### § 19 <a id="art-19"></a>
+### §
 
-Abschluss
+19 Abschluss
 
 <sup>1</sup> Das nach erfolgreichem Abschluss verliehene Lehrdiplom ist von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) mit Beschluss vom 25. November 2009 als Lehrdiplom für die Maturitätsschule im Schulfach Religionslehre, anerkannt.
 
 <sup>2</sup> Die Verleihung des Lehrdiploms setzt den Abschluss MA Religionslehre voraus.
 
-## 2. Zulassungs- und Studienvoraussetzungen
+## 4.2 Zulassungs- und Studienvoraussetzungen
 
 ### § 20 <a id="art-20"></a>
 
-Zulassungsbedingung
-
-Zum Lehrdiplomstudium wird nur zugelassen, wer für den Studiengang MA Religionslehre zugelassen und immatrikuliert ist.
-
-## 3. Struktur des Studiums
-
-### § 21 <a id="art-21"></a>
-
 8
+
+## 4.3 Struktur des Studiums
+
+### 30 Cr 15 Cr 15 Cr
+
+#### §
+
+21 Nachzuweisende Credits
+
+<sup>1</sup> Studierenden wird das Lehrdiplom verliehen, wenn sie auf dieser Stufe den Erwerb von mindestens 60 Credits vorweisen können und den Titel MA Religionslehre erworben haben. Die zu erwerbenden Credits verteilen sich wie folgt:
+
+- i) Fachdidaktik: Religionspädagogik, spezielle Fachdidaktik, Methodik
+- ii) Allgemeine Didaktik, Pädagogik, Psychologie iii) Berufspraktische Studien
 
 <sup>2</sup> Im Bereich i) Fachdidaktik verteilen sich die zu erwerbenden Credits wie folgt: Sieben Credits sind zu erwerben durch qualifizierten Besuch eines Hauptseminars mit schriftlicher Seminararbeit in Religionspädagogik. Sieben Credits sind zu erwerben in spezieller Fachdidaktik. Sechzehn Credits sind frei wählbar unter den Fächern des Bereichs i) und ii).
 
 <sup>3</sup> Die Studienleitung veröffentlicht jedes Semester die Veranstaltungen, die für Studierende dieses Studiengangs offen stehen. Die Anrechnung von anderen Veranstaltungen kann bei der Studienleitung beantragt werden, wenn sie in Umfang, Inhalt und Zielsetzung den verlangten Studienleistungen entsprechen.
 
-### § 22 <a id="art-22"></a>
+#### §
 
-Berufspraktische Studien
+22 Berufspraktische Studien
 
 <sup>1</sup> Die berufspraktische Ausbildung orientiert sich an den Standards professioneller Kompetenzen und gewährleistet einen engen Austausch zwischen Lehre, Forschung und Praxis. Zur berufspraktischen Ausbildung gehört ein Praktikum an einer anerkannten Mittelschule.
 
@@ -256,23 +225,39 @@ Berufspraktische Studien
 
 #### § 23 <a id="art-23"></a>
 
-Diplom und Diplomurkunde
+c. den Vermerk «Lehrdiplom für Maturitätsschulen», d. die Fachbezeichnung «Religionslehre», e. die Unterschrift der Dekanin oder des Dekans der Theologischen Fakultät der Universität Luzern, f. den Ort und das Datum, g. den Vermerk «Das Diplom ist vom Kanton Luzern und schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 25. November 2009)».
 
-<sup>1</sup> Das Lehrdiplom für Maturitätsschulen wird verliehen, wenn alle Bedingungen gemäss Studienordnung erfüllt sind.
+## 5 Schlussbestimmungen
 
-<sup>2</sup> Die Diplomurkunde enthält – die Bezeichnungen «Universität Luzern» und «Theologische Fakultät», – die Personalien der oder des Diplomierten, – den Vermerk «Lehrdiplom für Maturitätsschulen», – die Fachbezeichnung «Religionslehre», – die Unterschrift der Dekanin oder des Dekans der Theologischen Fakultät der Universität Luzern, – den Ort und das Datum, – den Vermerk «Das Diplom ist vom Kanton Luzern und schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 25. November 2009)».
+### §
 
-## V. Schlussbestimmungen
+24 Rechtsmittel
 
-### § 24 <a id="art-24"></a>
-
-Rechtsmittel
-
-<sup>1</sup> Gegen Entscheide der Studienleiterin oder des Studienleiters, der Examinatorinnen und Examinatoren, der Dekanin oder des Dekans, der Fakultätsversammlung und weiterer Universitätsorgane oder Entscheidungsträger der Pädagogischen Hochschule Zentralschweiz kann nach den Bestimmungen des Universitätsgesetzes[^art_24-1] und des Gesetzes über die Verwaltungsrechtspflege[^art_24-2] beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide der Studienleiterin oder des Studienleiters, der Examinatorinnen und Examinatoren, der Dekanin oder des Dekans, der Fakultätsversammlung und weiterer Universitätsorgane oder Entscheidungsträger der Pädagogischen Hochschule Zentralschweiz kann nach den Bestimmungen des Universitätsgesetzes[^x-1] und des Gesetzes über die Verwaltungsrechtspflege[^x-2] beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
 
 <sup>2</sup> Beschwerden sind schriftlich einzureichen. Sie müssen einen bestimmten Antrag und dessen Begründung enthalten. Die Beschwerdefrist beträgt 30 Tage.
 
-[^art_24-1]: SRL Nr. 539
-[^art_24-2]: SRL Nr. 40
+[^x-1]: SRL Nr. 539
+[^x-2]: SRL Nr. 40
 
 ### § 25 <a id="art-25"></a>
+
+10
+
+Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 29.04.2009 | 01.08.2009 | Erstfassung | G 2010 43 |
+| § 5 Abs. 2 | 17.12.2010 | 01.02.2011 | geändert | G 2010 478 |
+| § 12 Abs. 4 | 17.12.2010 | 01.02.2011 | geändert | G 2010 478 |
+
+11
+
+Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 29.04.2009 | 01.08.2009 | Erlass | Erstfassung | G 2010 43 |
+| 17.12.2010 | 01.02.2011 | § 5 Abs. 2 | geändert | G 2010 478 |
+| 17.12.2010 | 01.02.2011 | § 12 Abs. 4 | geändert | G 2010 478 |
