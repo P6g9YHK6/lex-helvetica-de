@@ -3,7 +3,7 @@ canton: "LU"
 nr: "28b"
 title: "Statistikverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/28b"
-version_date: "2010-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2008-01-01"
@@ -12,29 +12,29 @@ source_format: "pdf"
 
 # Nr. 28b Statistikverordnung 
 
-## vom 11. Dezember 2007* (Stand 1. Januar 2010)
+## vom 11. Dezember 2007* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 12 Absatz 2, 13 Absätze 1 und 2 sowie 20 Absatz 2 des Statistikgesetzes vom 13. Februar 2006[^vom_11_dezember_2007_stand_1_januar_2010-1] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 2 Absatz 2, 12 Absatz 2, 13 Absätze 1 und 2 sowie 20 Absatz 2 des Statistikgesetzes vom 13. Februar 2006[^vom_11_dezember_2007_stand_1_februar_201-1] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_januar_2010-1]: SRL Nr. 28a
+[^vom_11_dezember_2007_stand_1_februar_201-1]: SRL Nr. 28a
 
 ### § 1 <a id="art-1"></a>
 
 Zweck Diese Verordnung regelt a. die Anwendbarkeit des Statistikgesetzes auf Dritte, b. die Bezeichnung der zentralen Statistikstelle, c. die Erstellung und die jährliche Aktualisierung des Mehrjahresprogramms, d. die Qualitätssicherung, e. die Delegation der Anordnungsbefugnis, f. die Formen der Anordnung von Erhebungen, g. den Vollzug von Erhebungen des Bundes, h. die Speicherung und die Bearbeitung von Individualdaten der Bundesstatistik, i. die Bedingungen und Auflagen bei Verwendung von Daten für kommerzielle Zwecke, j. die Veröffentlichungen.
 
-### Aufgaben, gaben, .
+### gaben, ben, .
 
 #### § 2 <a id="art-2"></a>
 
 2
 
-d. die Wirtschaftsförderung Luzern im Rahmen der ihr vom Kanton übertragenen
+d. die Wirtschaftsförderung Luzern im Rahmen der ihr vom Kanton übertragenen Auf-
 
-e. die Ausgleichskasse Luzern im Rahmen der ihr vom Kanton übertragenen Auf-
+e. die Ausgleichskasse Luzern im Rahmen der ihr vom Kanton übertragenen Aufga-
 
 f. den Verkehrsverbund Luzern[^art_2-1]
 
@@ -42,9 +42,13 @@ f. den Verkehrsverbund Luzern[^art_2-1]
 
 ### Statistische Tätigkeiten
 
+### .
+
 #### § 3 <a id="art-3"></a>
 
-Als statistische Tätigkeiten der dem Statistikgesetz unterstellten Organe gelten jene statistischen Tätigkeiten, die einen öffentlichen Charakter haben. Nicht als statistische Tätigkeiten gelten Arbeiten, die ausschliesslich der internen administrativen Aufgabenerfüllung dienen, namentlich Tätigkeiten im Rahmen von Geschäftskontrollen oder von Controllingaufgaben, sowie wissenschaftliche medizinische Studien des Luzerner Kantonsspitals, der Luzerner Psychiatrie und der Kantonsärztlichen Dienste.
+Als statistische Tätigkeiten der dem Statistikgesetz unterstellten Organe gelten jene statistischen Tätigkeiten, die einen öffentlichen Charakter haben. Nicht als statistische Tätigkeiten gelten Arbeiten, die ausschliesslich der internen administrativen Aufgabenerfüllung dienen, namentlich Tätigkeiten im Rahmen von Geschäftskontrollen oder von Controllingaufgaben, sowie wissenschaftliche medizinische Studien des Luzerner Kantonsspitals, der Luzerner Psychiatrie und der Dienststelle Gesundheit des Kantons[^art_3-1]
+
+[^art_3-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung «Kantonsärztliche Dienste» durch «Dienststelle Gesundheit des Kantons» ersetzt. 
 
 ### Zentrale Statistikstelle
 
