@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2008-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
 
-## vom 23. September 1997* (Stand 1. Januar 2008)
+## vom 23. September 1997* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_januar_200-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_februar_20-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_23_september_1997_stand_1_januar_200-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_23_september_1997_stand_1_februar_20-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Aufgaben kantonaler Behörden
 
@@ -68,10 +68,10 @@ beschliesst:
 
 <sup>1</sup> Die kantonalen Behörden arbeiten in allen Fragen, die den Schutz und die Nutzung der Gewässer betreffen, zusammen. 3
 
-<sup>2</sup> Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für den Vollzug des Gewässerschutzrechtes braucht; insbesondere a. die Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^art_6-2]  die Untersuchungsergebnisse von Wasser- und Abwasserproben, b. die Gebäudeversicherung des Kantons Luzern die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten, c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus dem landwirtschaftlichen Datenpool.
+<sup>2</sup> Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für den Vollzug des Gewässerschutzrechtes braucht; insbesondere a. die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_6-2]  die Untersuchungsergebnisse von Wasser- und Abwasserproben, b. die Gebäudeversicherung des Kantons Luzern die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten, c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus dem landwirtschaftlichen Datenpool.
 
 [^art_6-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-[^art_6-2]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt. 
+[^art_6-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung « Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
 
 ### § 7 Delegation von Aufgaben an die Gemeinden <a id="art-7"></a>
 
@@ -85,9 +85,9 @@ beschliesst:
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie erstellt in Zusammenarbeit mit den kantonalen Behörden und den Gemeinden die folgenden Inventare nach Artikel 58 Absatz 2 und Artikel 82 Absatz 1 GSchG:[^art_8-1] a. Inventar der nutzbaren Grundwasservorkommen und Quellen, b. Inventar der Wasserversorgungsanlagen, c. Inventar der Wasserentnahmen.
 
-<sup>2</sup> Sie erstellt weitere Inventare, die für den Vollzug der Gewässerschutzvorschriften erforderlich sind, insbesondere[^art_8-2] a. das Inventar der Einleitungen von verschmutztem Abwasser in ein Gewässer, b. das Inventar der Abwasservorbehandlungsanlagen in Industrie- und Gewerbebetrieben, c. das Inventar der Grundwasserschutzzonen und -areale, 4
+<sup>2</sup> Sie erstellt weitere Inventare, die für den Vollzug der Gewässerschutzvorschriften erforderlich sind, insbesondere[^art_8-2] a. das Inventar der Einleitungen von verschmutztem Abwasser in ein Gewässer, b. das Inventar der Abwasservorbehandlungsanlagen in Industrie- und Gewerbebetrieben, c. das Inventar der Grundwasserschutzzonen und -areale, d. das Inventar der Wassernutzungen aus ober- und unterirdischen Gewässern für Trinkwasser- und Brauchwasserzwecke, 4
 
-d. das Inventar der Wassernutzungen aus ober- und unterirdischen Gewässern für Trinkwasser- und Brauchwasserzwecke, e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
+e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
 
 <sup>3</sup> Die Inventare sind laufend nachzuführen.
 
@@ -211,7 +211,7 @@ Nutzungsplanung Die Grundwasserschutzzonen und -areale sind im Zonenplan als ori
 
 <sup>2</sup> Sie legt in einem Dringlichkeitsplan fest, welche Gemeinden in welchem Zeitraum den GEP zu erstellen haben.
 
-<sup>3</sup> Das Pflichtenheft zur Erstellung des GEP, die Teilberichte und das GEP- Gesamtkonzept sind der Dienststelle Umwelt und Energie zur Genehmigung einzureichen. 8
+<sup>3</sup> Das Pflichtenheft zur Erstellung des GEP, die Teilberichte und das GEP-Gesamtkonzept sind der Dienststelle Umwelt und Energie zur Genehmigung einzureichen. 8
 
 ### § 30 Reglement über die Siedlungsentwässerung <a id="art-30"></a>
 
