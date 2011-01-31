@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2011-01-01"
+version_date: "2011-02-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 37 Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen 
 
-## vom 6. Mai 2003* (Stand 1. Januar 2011)
+## vom 6. Mai 2003* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_januar_2011-1] , auf Antrag der Staatskanzlei,
+gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_februar_2011-1] , auf Antrag der Staatskanzlei,
 
 beschliesst:
 
-[^vom_6_mai_2003_stand_1_januar_2011-1]: SRL Nr. 20
+[^vom_6_mai_2003_stand_1_februar_2011-1]: SRL Nr. 20
 
 ## I. Allgemeine Aufgaben
 
@@ -100,58 +100,57 @@ c. Finanzdepartement 1. Departementssekretariat[^art_8-4]
 - 4. Dienststelle Immobilien
 - 5. Dienststelle Steuern
 - 6. Dienststelle Informatik[^art_8-5]
-- 7. … [^art_8-6][^art_8-7]
+
+<sup>20</sup> <sup>,</sup>[^art_8-6]
+
+- 7. …
 
 d. Gesundheits- und Sozialdepartement 1. Departementssekretariat
 
-- 2. Dienststelle Spitäler
-- 3. Kantonsärztliche Dienste
-- 4. Kantonsapotheker oder -apothekerin
-- 5. Dienststelle Lebensmittelkontrolle und Verbraucherschutz
-- 6. Veterinärdienst
-- 7. Dienststelle Soziales und Gesellschaft
-- 8. Dienststelle Wirtschaft und Arbeit[^art_8-8]
+- 2. Dienststelle Gesundheit
+- 3. Dienststelle Lebensmittelkontrolle und Veterinärwesen
+- 4. Dienststelle Soziales und Gesellschaft
+- 5. Dienststelle Wirtschaft und Arbeit[^art_8-7]
 
-e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat[^art_8-9]
+e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat[^art_8-8]
 
 - 2. Amt für Gemeinden
-- 3. …[^art_8-10]
+- 3. …[^art_8-9]
 - 4. Staatsarchiv; Leitung: Staatsarchivar oder -archivarin
-- 5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin[^art_8-11]
+- 5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin[^art_8-10]
 - 6. Amt für Migration
 - 7. Strassenverkehrsamt
-- 8. Dienststelle Militär, Zivilschutz und Justizvollzug[^art_8-12]
+- 8. Dienststelle Militär, Zivilschutz und Justizvollzug[^art_8-11]
 
-9.–11. …[^art_8-13] 7
+9.–11. …[^art_8-12]
 
 Dienstaufsicht:
 
-- 12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin[^art_8-14]
-- 13. Regierungsstatthalter und -statthalterinnen
+- 12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin[^art_8-13]
+- 13. Regierungsstatthalter und -statthalterinnen 7
 - 14. Schlichtungsbehörde für Miete und Pacht
-- 15. Staatsanwaltschaft[^art_8-15]
+- 15. Staatsanwaltschaft[^art_8-14]
 
 f. Staatskanzlei administrativ zugeordnet:
 
 - Finanzkontrolle
-- kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-16]
+- kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-15]
 
 [^art_8-1]: Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
 [^art_8-2]: Gemäss Änderung vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76), wurde Unterabsatz a neu gefasst. 
 [^art_8-3]: Fassung gemäss Änderung vom 27. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 383).
 [^art_8-4]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
 [^art_8-5]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
-[^art_8-6]: Aufgehoben durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208). 
-[^art_8-7]: Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
-[^art_8-8]: Fassung gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
+[^art_8-6]: Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
+[^art_8-7]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+[^art_8-8]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
 [^art_8-9]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
-[^art_8-10]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
-[^art_8-11]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
+[^art_8-10]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
+[^art_8-11]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
 [^art_8-12]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
-[^art_8-13]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
-[^art_8-14]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
-[^art_8-15]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-[^art_8-16]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+[^art_8-13]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
+[^art_8-14]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^art_8-15]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
 
 ## IV. Schlussbestimmungen
 
