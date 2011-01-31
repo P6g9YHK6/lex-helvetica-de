@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [822.31](822.31%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Heimarbeit.md) | Vollzugsverordnung zur Bundesgesetzgebung über die Heimarbeit |  | 1983-04-01 | 1983-04-01 |
+| [822.31](822.31%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Heimarbeit.md) | Vollzugsverordnung zur Bundesgesetzgebung über die Heimarbeit |  | 1983-04-01 | 2011-02-01 |
