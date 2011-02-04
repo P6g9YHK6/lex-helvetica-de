@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [130.421](130.421%20Richtlinien%20des%20Kantonsgerichts%20%C3%BCber%20die%20Vorarchivierung%20von%20Gerichtsakten%20und%20deren%20Ablieferung%E2%80%A6.md) | Richtlinien des Kantonsgerichts über die Vorarchivierung von Gerichtsakten und deren Ablieferung an das Staatsarchiv |  | 2011-01-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
 | [130.5](130.5%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28AGOHG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten | AGOHG | 1996-07-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [130.61](130.61%20Beschluss%20betreffend%20die%20Festsetzung%20der%20Entsch%C3%A4digungen%20der%20Mitglieder%20der%20Gerichtsbeh%C3%B6rden.md) | Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden |  | 2011-01-01 | 2011-01-01 |
+| [130.68](130.68%20Unentgeltliche%20Rechtspflege%20im%20Bereich%20der%20f%C3%BCrsorgerischen%20Freiheitsentziehung.md) | Unentgeltliche Rechtspflege im Bereich der fürsorgerischen Freiheitsentziehung |  | 2011-02-05 | 2011-02-05 |
