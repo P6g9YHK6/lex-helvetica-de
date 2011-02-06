@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -25,5 +25,6 @@
 | [0.360.514.2](0.360.514.2%20Rahmenvertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%E2%80%A6%20%282008%29.md) | Rahmenvertrag vom 3. Dezember 2008 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Bereich des Visumverfahrens, der Einreise und des Aufenthalts sowie über die polizeiliche Zusammenarbeit im Grenzraum |  | 2008-12-12 | 2008-12-12 ([AS 2009 977](https://fedlex.data.admin.ch/eli/oc/2009/151)) |
 | [0.360.520.1](0.360.520.1%20Abkommen%20mit%20der%20Republik%20Mazedonien%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20bei%20der%20Bek%C3%A4mpfung%E2%80%A6%20%282005%29.md) | Abkommen vom 20. September 2005 zwischen der Schweizerischen Eidgenossenschaft und der Republik Mazedonien über die polizeiliche Zusammenarbeit bei der Bekämpfung der Kriminalität |  | 2009-01-19 | 2009-01-19 ([AS 2009 1697](https://fedlex.data.admin.ch/eli/oc/2009/251)) |
 | [0.360.663.1](0.360.663.1%20Abkommen%20mit%20Rum%C3%A4nien%20%C3%BCber%20die%20Zusammenarbeit%20bei%20der%20Bek%C3%A4mpfung%20des%20Terrorismus%E2%80%A6%20%282005%29.md) | Abkommen vom 19. September 2005 zwischen der Schweizerischen Eidgenossenschaft und Rumänien über die Zusammenarbeit bei der Bekämpfung des Terrorismus, der organisierten Kriminalität, des illegalen Handels mit Betäubungsmitteln, psychotropen Stoffen und Vorläuferchemikalien sowie weiterer strafbarer transnationaler Handlungen |  | 2007-07-16 | 2007-07-16 ([AS 2008 2063](https://fedlex.data.admin.ch/eli/oc/2008/294)) |
+| [0.360.682.1](0.360.682.1%20Abkommen%20mit%20der%20Republik%20Serbien%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20bei%20der%20Bek%C3%A4mpfung%E2%80%A6%20%282009%29.md) | Abkommen vom 30. Juni 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien über die polizeiliche Zusammenarbeit bei der Bekämpfung der Kriminalität |  | 2011-02-07 | 2011-02-07 ([AS 2011 809](https://fedlex.data.admin.ch/eli/oc/2011/119)) |
 | [0.360.691.1](0.360.691.1%20Abkommen%20mit%20der%20Republik%20Slowenien%20%C3%BCber%20die%20Zusammenarbeit%20bei%20der%20Bek%C3%A4mpfung%20der%20Kriminalit%C3%A4t%20%282004%29.md) | Abkommen vom 27. Juli 2004 zwischen der Schweizerischen Eidgenossenschaft und der Republik Slowenien über die Zusammenarbeit bei der Bekämpfung der Kriminalität |  | 2006-05-11 | 2006-05-11 ([AS 2006 3055](https://fedlex.data.admin.ch/eli/oc/2006/477)) |
 | [0.360.743.1](0.360.743.1%20Vertrag%20mit%20der%20Tschechischen%20Republik%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20bei%20der%20Bek%C3%A4mpfung%E2%80%A6%20%282005%29.md) | Vertrag vom 31. Mai 2005 zwischen der Schweizerischen Eidgenossenschaft und der Tschechischen Republik über die polizeiliche Zusammenarbeit bei der Bekämpfung strafbarer Handlungen |  | 2006-11-01 | 2006-11-01 ([AS 2006 4441](https://fedlex.data.admin.ch/eli/oc/2006/679)) |
