@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [317.11](317.11%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2001-01-01 | 2001-01-01 |
 | [317.12](317.12%20Konkordat%20%C3%BCber%20die%20p%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
+| [317.120](317.120%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Aufhebung%20des%20Konkordats%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%E2%80%A6.md) | Vereinbarung über den Vollzug der Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz |  | 2011-02-10 | 2011-02-10 |
 | [317.121](317.121%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
 | [317.121.1](317.121.1%20Verordnung%20%C3%BCber%20die%20Zusatzqualifikation%20von%20Kindergartenlehrpersonen%20f%C3%BCr%20den%20Unterricht%E2%80%A6.md) | Verordnung über die Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule |  | 2002-06-01 | 2009-04-02 |
 | [317.121.2](317.121.2%20Studien-%20und%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Pr%C3%BCfungsreglement%29.md) | Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Prüfungsreglement | 2006-01-01 | 2011-01-01 |
