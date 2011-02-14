@@ -3,108 +3,132 @@ canton: "GL"
 nr: "V D/1/3"
 title: "Prämientarif für die Gebäudeversicherung im Monopol"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-D.1.3"
-version_date: "2011-01-01"
+version_date: "2011-02-15"
 type: "Anderes"
 adopted: "2019-07-09"
 in_force_since: "1997-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Prämientarif für die Gebäudeversicherung im Monopol
 
-# V D/1/3
-
-1995
-
-## Prämientarif für die Gebäudeversicherung im Monopol
-
-(Erlassen am 19. Januar 2011)
-
-(Genehmigt vom Regierungsrat am 15. Februar 2011)
+Vom 19.01.2011 (Stand 15.02.2011)
 
 Der Verwaltungsrat der Glarnersach,
 
-gestützt auf Artikel 8 Absatz 2 Buchstabe b des Sachversicherungsgesetzes vom 2. Mai 2010,[^prämientarif_für_die_gebäudeversicherung-1]
+gestützt auf Artikel 8 Absatz 2 Buchstabe b des Sachversicherungsgesetzes vom 2. Mai 2010,[^preamble-1]
 
 beschliesst:
 
-[^prämientarif_für_die_gebäudeversicherung-1]: V D/1/1 1.5.2011–35
+[^preamble-1]: V D/1/1
 
-### über 250m nicht massiv massiv
+## Art. 1 Tarif <a id="art-1"></a>
 
-### Fr.
+<sup>1</sup> Die Prämiensätze für die Versicherung der Gebäude gegen Feuer- und Elementarschäden gelten pro tausend Franken Versicherungssumme.
 
-### Fr.
+<sup>1a</sup> Hydrant innerhalb 100 m (Bauart massiv / nicht massiv)
 
-#### Art. 1 Tarif <a id="art-1"></a>
+- a. Wohngebäude
+  - 1. dauernd bewohnt · –.35 / –.45
+  - 2. nicht dauernd bewohnt · –.50 / –.60
+  - 3. Nebengebäude · –.60 / –.70
+- b. landwirtschaftliche Gebäude · –.65 / –.75
+- c. Gewerbe
+  - 1. Gefahrenklasse GK3 · –.65 / –.85
+  - 2. Gefahrenklasse GK2 · 1.10 / 1.40
+  - 3. Gefahrenklasse GK1 · 1.80 / 2.00
+- d. Gastgewerbe · –.75 / –.95
+- e. übrige Gebäude · –.50 / –.70
+- f. Bauzeitversicherung · –.90 / –.90
 
-<sup>1</sup> Für die Versicherung der Gebäude gegen Feuer- und Elementarschäden gelten folgende Prämiensätze (pro tausend Franken Versicherungssumme):
+<sup>1b</sup> Hydrant zwischen 101–250 m (Bauart massiv / nicht massiv)
 
-innerhalb 100m <sup>101–250m</sup>
+- a. Wohngebäude
+  - 1. dauernd bewohnt · –.495 / –.54
+  - 2. nicht dauernd bewohnt · –.81 / –.90
+  - 3. Nebengebäude · –.72 / –.81
+- b. landwirtschaftliche Gebäude · –.765 / –.765
+- c. Gewerbe
+  - 1. Gefahrenklasse GK3 · 1.035 / 1.125
+  - 2. Gefahrenklasse GK2 · 1.62 / 1.80
+  - 3. Gefahrenklasse GK1 · 2.16 / 2.52
+- d. Gastgewerbe · 1.125 / 1.215
+- e. übrige Gebäude · –.72 / –.81
+- f. Bauzeitversicherung · –.90 / –.90
 
-|  |  | nicht |  | nicht |  |  |
-|---|---|---|---|---|---|---|
-| Hydrant Bauart | massiv | massiv | massiv | massiv |  |  |
-| Gebäudekategorie | Fr. | Fr. | Fr. | Fr. |  |  |
-| a. Wohngebäude |  |  |  |  |  |  |
-| –  dauernd bewohnt | –.35 | –.45 | –.495 | –.54 | –.55 | –.60 |
-| –  nicht dauernd bewohnt –.50 | –.60 | –.81 | –.90 | –.90 | 1.00 |
-| –  Nebengebäude | –.60 | –.70 | –.720 | –.81 | –.80 | –.90 |
-| b. landwirtsch. Gebäude | –.65 | –.75 | –.765 | –.765 | –.85 | –.85 |
+<sup>1c</sup> Hydrant über 250 m (Bauart massiv / nicht massiv)
 
-c. Gewerbe
+- a. Wohngebäude
+  - 1. dauernd bewohnt · –.55 / –.60
+  - 2. nicht dauernd bewohnt · –.90 / 1.00
+  - 3. Nebengebäude · –.80 / –.90
+- b. landwirtschaftliche Gebäude · –.85 / –.85
+- c. Gewerbe
+  - 1. Gefahrenklasse GK3 · 1.15 / 1.25
+  - 2. Gefahrenklasse GK2 · 1.80 / 2.00
+  - 3. Gefahrenklasse GK1 · 2.40 / 2.80
+- d. Gastgewerbe · 1.25 / 1.35
+- e. übrige Gebäude · –.80 / –.90
+- f. Bauzeitversicherung · –.90 / –.90
 
-| –  Gefahrenklasse GK3 | –.65 | –.85 | 1.035 | 1.125 | 1.15 | 1.25 |
-|---|---|---|---|---|---|---|
-| –  Gefahrenklasse GK2 | 1.10 | 1.40 | 1.62 | 1.80 | 1.80 | 2.00 |
-| –  Gefahrenklasse GK1 | 1.80 | 2.00 | 2.16 | 2.52 | 2.40 | 2.80 |
-| d. Gastgewerbe | –.75 | –.95 | 1.125 | 1.215 | 1.25 | 1.35 |
-| e. übrige Gebäude | –.50 | –.70 | –.72 | –.81 | –.80 | –.90 |
-| f. Bauzeitversicherung | –.90 | –.90 | –.90 | –.90 | –.90 | –.90 |
-
-<sup>2</sup> Bei zusammengebauten Gebäuden oder Gebäude teilen verschiedener Kategorien, welche keine separaten Brandabschnitte (mind. EI60) bilden, gilt für alle Teile der höhere Prämiensatz.
+<sup>2</sup> Bei zusammengebauten Gebäuden oder Gebäudeteilen verschiedener Kategorien, welche keine separaten Brandabschnitte (mind. EI60) bilden, gilt für alle Teile der höhere Prämiensatz.
 
 <sup>3</sup> Separat ausgewiesene Transportkosten für Gebäude ohne ordentliche Zufahrt werden zum entsprechenden Prämiensatz des versicherten Gebäudes verrechnet.
 
-## V D/1/3
+## Art. 2 Tarifermässigung <a id="art-2"></a>
 
-### Art. 2 Tarifermässigung <a id="art-2"></a>
+<sup>1</sup> Für Gebäude oder Gebäudeteile, welche separate Brandabschnitte (EI60) bilden und freiwillig mit einer von der Glarnersach anerkannten automatischen Brandmelde- oder Löschanlage ausgerüstet sind, wird eine Tarifermässigung von 30 Prozent gewährt.
 
-Für Gebäude oder Gebäudeteile, welche separate Brandabschnitte (EI60) bilden und freiwillig mit einer von der Glarnersach anerkannten automatischen Brandmelde- oder Löschanlage ausgerüstet sind, wird eine Tarif - ermässigung von 30 Pro zent gewährt.
+## Art. 3 Schutzwürdige Gebäude <a id="art-3"></a>
 
-### Art. 3 Schutzwürdige Gebäude <a id="art-3"></a>
+<sup>1</sup> Gebäude, die mehrheitlich Wohnzwecken dienen und in einem Inventar gemäss Artikel 9 des Gesetzes über den Natur- und Heimatschutz[^art_3-1] enthalten sind, werden zum tiefsten Ansatz für Wohngebäude taxiert.
 
-Gebäude, die mehrheitlich Wohnzwecken dienen und in einem Inventar gemäss Artikel 9 des Geset zes über den Natur- und Heimatschutz enthalten sind, werden zum tiefsten Ansatz für Wohngebäude taxiert.
+[^art_3-1]: GS [IV G/1/1](https://gesetze.gl.ch/data/IV-G.1.1/de)
 
-### Art. 4 Prämienberechnung <a id="art-4"></a>
+## Art. 4 Prämienberechnung <a id="art-4"></a>
 
 <sup>1</sup> Für die Berechnung der Jahresprämie wird die aktuelle Versicherungssumme mit dem entsprechenden Prämiensatz multipliziert.
 
 <sup>2</sup> Die Bauzeitprämie wird auf der durchschnittlichen Versicherungssumme für die gesamte Bauzeit erhoben.
 
-### Art. 5 Inkrafttreten und Aufhebung bisherigen Rechts <a id="art-5"></a>
+## Art. 5 Inkrafttreten und Aufhebung bisherigen Rechts <a id="art-5"></a>
 
-Dieser Prämientarif tritt nach der Genehmigung durch den Regierungsrat auf den 1. Januar 2011 in Kraft und ersetzt den Prämientarif vom 22. Oktober 1991.
+<sup>1</sup> Dieser Prämientarif tritt nach der Genehmigung durch den Regierungsrat auf den 1. Januar 2011 in Kraft und ersetzt den Prämientarif vom 22. Oktober 1991.
 
-## Anhang zum Prämientarif
+## A1. Anhang: Begriffsbestimmungen
 
-## Begriffsbestimmungen
+### Art. A1-1 Bauart
 
-Bauart
+<sup>1</sup> Die Bauart wird nach den Umfassungswänden des Gebäudes / Gebäudeteils bestimmt.
 
-Die Bauart wird nach den Umfassungswänden des Gebäudes/Gebäudeteils bestimmt. Massiv Wände aus – Mauerwerk aus natürlichen oder künstlichen Bausteinen – Beton – Holzfachwerk, ausgemauert und vollständig verputzt oder mit feuer hemmenden Bauteilen ver sehen – Stahl-, Beton-, Hetzerbin der kon struktion mit feuer hem - menden oder nicht brennbaren Bauteilen versehen Anbauten und Wandteile aus übri gen Baustoffen bis <sup>1</sup>⁄<sup>10</sup> aller  Umfassungswände werden tole riert. Nicht massiv übrige Bauarten
+<sup>2</sup> Als massiv gelten Wände aus[^art_a1_1_bauart-1]
 
-## V D/1/3
+- a. Mauerwerk aus natürlichen oder künstlichen Bausteinen;
+- b. Beton;
+- c. Holzfachwerk, ausgemauert und vollständig verputzt oder mit feuerhemmenden Bauteilen versehen;
+- d. Stahl-, Beton-, Hetzerbinderkonstruktion mit feuerhemmenden oder nicht brennbaren Bauteilen versehen.
 
-Gebäudekategorien Gemäss Artikel 1 werden die versicherten Gebäude wie folgt den Gebäudekategorien zugewiesen. Die Aufzählungen sind nicht abschliessend.
+<sup>3</sup> Nicht massiv sind übrige Bauarten.
 
-| Wohngebäude | Einfamilienhaus; Mehrfamilien haus, auch in Stockwerk - eigentümergemeinschaft; Ferien- und Wochenendhaus, landwirtschaft liches Wohnhaus, alle Nebengebäude zu Wohngebäude, wie z. B. Garage, Gartenhaus und dergleichen. |
-|---|---|
-| Landwirtschaftliche Gebäude | Scheune; Stall; Silo; Remise; Kleintierstall; Gewächshaus; Forst haus; Alp- und Sennhütte; Bienenhaus; und dergleichen. |
-| Gewerbe | Grundlage bildet die Brandrisikobewertung SIA Dokumentation 81. Der Tarif gilt sinngemäss für nicht genannte Gewer bebetriebe. |
-| GK3 | Verkaufsgeschäft, Elektro- und feinmechanische Werkstatt, Gärt nerei, Textilbetrieb, Arztpraxis, Bäckerei, Metall - ver arbeitungswerkstatt, separates Lager- und Ausstellungsgebäude/ Gebäu deteil der Gefahrenklasse 2 |
-| GK2 | Apotheke, Drogerie, Autogewerbe, Holzbearbeitungs - betrieb, Kunststoffbearbeitungsbetrieb, Malerwerkstatt, Tankstelle, sepa rates Lager- und Ausstellungsgebäude/ Gebäudeteil der Gefah renklasse 1 |
-| GK1 | Farbladen, Farbmischerei, Futter- und Getreidemühle, chemi sches Laboratorium. |
-| Gastgewerbe | Restaurant, Gasthof und Gast stätte, Beherbergungsbetrieb mit weniger als 30 Gästebetten, Pension, Lager haus und dergleichen. |
+[^art_a1_1_bauart-1]: Anbauten und Wandteile aus übrigen Baustoffen bis 10 Prozent aller Umfassungswände werden toleriert.
 
-Übrige Gebäude Büro- und Verwaltungsgebäude; Schule und Heim; Ver - einshaus; Kirche und Friedhofsbaute; Krankenhaus; Alters- und Pflegeheim; Kunst-, Kultur- und Sportgebäude; Truppenunterkunft; Feuerwehr- und Zivilschutz - baute; Bahnhof und bahnbetriebliche Baute; Ver- und Entsorgungsgebäude; Mehr zweckgebäude; Werkhof und dergleichen.
+### Art. A1-2 Gebäudekategorien
+
+<sup>1</sup> Gemäss Artikel 1 werden die versicherten Gebäude wie folgt den Gebäudekategorien zugewiesen. Die Aufzählungen sind nicht abschliessend.
+
+- a. Wohngebäude: Einfamilienhaus; Mehrfamilienhaus, auch in Stockwerkeigentümergemeinschaft; Ferien- und Wochenendhaus, landwirtschaftliches Wohnhaus, alle Nebengebäude zu Wohngebäude, wie z.B. Garage, Gartenhaus und dergleichen;
+- b. landwirtschaftliche Gebäude: Scheune; Stall; Silo; Remise; Kleintierstall; Gewächshaus; Forsthaus; Alp- und Sennhütte; Bienenhaus und dergleichen;
+- c. Gewerbe: Grundlage bildet die Brandrisikobewertung SIA Dokumentation 81; der Tarif gilt sinngemäss für nicht genannte Gewerbebetriebe;
+  - 1. GK 3: Verkaufsgeschäft, Elektro- und feinmechanische Werkstatt, Gärtnerei, Textilbetrieb, Arztpraxis, Bäckerei, Metallverarbeitungswerkstatt, separates Lager- und Ausstellungsgebäude / Gebäudeteil der Gefahrenklasse 2;
+  - 2. GK 2: Apotheke, Drogerie, Autogewerbe, Holzbearbeitungsbetrieb, Kunststoffbearbeitungsbetrieb, Malerwerkstatt, Tankstelle, separates Lager- und Ausstellungsgebäude / Gebäudeteil der Gefahrenklasse 1;
+  - 3. GK 1: Farbladen, Farbmischerei, Futter- und Getreidemühle, chemisches Laboratorium;
+- d. Gastgewerbe: Restaurant, Gasthof und Gaststätte, Beherbergungsbetrieb mit weniger als 30 Gästebetten, Pension, Lagerhaus und dergleichen;
+- e. übrige Gebäude: Büro- und Verwaltungsgebäude; Schule und Heim; Vereinshaus; Kirche und Friedhofsbaute; Krankenhaus; Alters- und Pflegeheim; Kunst-, Kultur- und Sportgebäude; Truppenunterkunft; Feuerwehr- und Zivilschutzbaute; Bahnhof und bahnbetriebliche Baute; Ver- und Entsorgungsgebäude; Mehrzweckgebäude; Werkhof und dergleichen.
+
+SBE XII/1 22
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 19.01.2011 | 15.02.2011 | Erlass | Erstfassung | SBE XII/1 22 |
