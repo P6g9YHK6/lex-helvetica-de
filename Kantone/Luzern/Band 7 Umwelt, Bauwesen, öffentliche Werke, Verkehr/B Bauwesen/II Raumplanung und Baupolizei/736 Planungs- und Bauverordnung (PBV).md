@@ -4,7 +4,7 @@ nr: "736"
 title: "Planungs- und Bauverordnung"
 short: "PBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/736"
-version_date: "2009-01-01"
+version_date: "2011-02-15"
 type: "Verordnung"
 adopted: "2013-10-29"
 in_force_since: "2004-07-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 736 Planungs- und Bauverordnung 
 
-## vom 27. November 2001* (Stand 1. Januar 2009)
+## vom 27. November 2001* (Stand 15. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963[^vom_27_november_2001_stand_1_januar_2009-1], Artikel 28 der Rohrleitungsverordnung vom 2. Februar 2000[^vom_27_november_2001_stand_1_januar_2009-2] sowie die §§ 12 Absatz 1, 19 Absatz 1, 21 Absatz 2, 29, 33b Absätze 1–4, 40 Absatz 3, 41 Absatz 3, 43 Absatz 4, 54 Absatz 4, 89, 100, 136 Absätze 3 und 4, 145 Absatz 1, 149, 157 Absätze 5 und 6, 164 Absatz 3, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absätze 2, 3 und 5, 198, 198a und 212 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989 [^vom_27_november_2001_stand_1_januar_2009-3], [^vom_27_november_2001_stand_1_januar_2009-4] auf Antrag des Bau- und Verkehrsdepartementes,
+gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963[^vom_27_november_2001_stand_15_februar_20-1], Artikel 28 der Rohrleitungsverordnung vom 2. Februar 2000[^vom_27_november_2001_stand_15_februar_20-2] sowie die §§ 12 Absatz 1, 19 Absatz 1, 21 Absatz 2, 29, 33b Absätze 1–4, 40 Absatz 3, 41 Absatz 3, 43 Absatz 4, 54 Absatz 4, 89, 100, 136 Absätze 3 und 4, 145 Absatz 1, 149, 157 Absätze 5 und 6, 164 Absatz 3, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absätze 2, 3 und 5, 198, 198a und 212 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989 [^vom_27_november_2001_stand_15_februar_20-3], [^vom_27_november_2001_stand_15_februar_20-4] auf Antrag des Bau- und Verkehrsdepartementes,
 
 beschliesst:
 
-[^vom_27_november_2001_stand_1_januar_2009-1]: SR 746.1
-[^vom_27_november_2001_stand_1_januar_2009-2]: SR 746.11
-[^vom_27_november_2001_stand_1_januar_2009-3]: SRL Nr. 735
-[^vom_27_november_2001_stand_1_januar_2009-4]: Fassung des Ingresses gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335). 
+[^vom_27_november_2001_stand_15_februar_20-1]: SR 746.1
+[^vom_27_november_2001_stand_15_februar_20-2]: SR 746.11
+[^vom_27_november_2001_stand_15_februar_20-3]: SRL Nr. 735
+[^vom_27_november_2001_stand_15_februar_20-4]: Fassung des Ingresses gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335). 
 
 ## I. Planung
 
@@ -42,7 +42,7 @@ beschliesst:
 
 #### § 3 <a id="art-3"></a>
 
-Grundlagen Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_3-1] stellt Grundlagen für das ökologische Planen und Bauen zur Verfügung.
+Grundlagen Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_3-1]  stellt Grundlagen für das ökologische Planen und Bauen zur Verfügung.
 
 [^art_3-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 3, 5, 33, 64 und 65 die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt. 
 
@@ -64,7 +64,7 @@ Kantonaler Nutzungsplan Das Bau-, Umwelt- und Wirtschaftsdepartement sorgt für 
 
 #### § 6 Landwirtschaftszone <a id="art-6"></a>
 
-<sup>1</sup> Die Gemeinden haben bei der Festlegung der speziellen Landwirtschaftszonen nach § 54 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989 (PBG)[^art_6-1] auf die in den Artikeln 1 und 3 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_6-2] ge- 3
+<sup>1</sup> Die Gemeinden haben bei der Festlegung der speziellen Landwirtschaftszonen nach § 54 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989 (PBG)[^art_6-1] auf die in den Artikeln 1 und 3 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_6-2]  ge- 3
 
 nannten Planungsziele und -grundsätze zu achten und den verschiedenen, in Artikel 16 dieses Gesetzes umschriebenen Funktionen der Landwirtschaftszone Rechnung zu tragen.
 
@@ -91,12 +91,7 @@ a. Ausnützungsziffer
 
 Berechnung Die Ausnützungsziffer wird wie folgt berechnet:
 
-anrechenbare Geschossflächen
-
-| Ausnützungsziffer | = | __________________________ |
-|---|---|---|
-
-anrechenbare Grundstücksfläche
+anrechenbare Geschossflächen __________________________ Ausnützungsziffer = anrechenbare Grundstücksfläche
 
 #### § 9 Anrechenbare Geschossflächen <a id="art-9"></a>
 
@@ -158,7 +153,7 @@ Nebenräume Wohnbauten haben als Nebenräume nebst Wasch- und Trockenräumen Abs
 
 #### § 16 <a id="art-16"></a>
 
-Bestehende anrechenbare Geschossflächen Bestehende, am 1. Januar 1996 mit der Änderung der Vollzugsverordnung zum Planungs- und Baugesetz vom 19. Dezember 1995[^art_16-1] anrechenbar gewordene Geschossflächen dürfen genutzt oder benutzbar gemacht werden, auch wenn infolge dieser Änderung die massgebliche Ausnützungsziffer überschritten ist.
+Bestehende anrechenbare Geschossflächen Bestehende, am 1. Januar 1996 mit der Änderung der Vollzugsverordnung zum Planungs- und Baugesetz vom 19. Dezember 1995[^art_16-1]  anrechenbar gewordene Geschossflächen dürfen genutzt oder benutzbar gemacht werden, auch wenn infolge dieser Änderung die massgebliche Ausnützungsziffer überschritten ist.
 
 b. Überbauungsziffer
 
@@ -168,12 +163,7 @@ b. Überbauungsziffer
 
 Berechnung Die Überbauungsziffer wird wie folgt berechnet:
 
-überbaubare Grundfläche
-
-| Überbauungsziffer | = | _____________________________________ |
-|---|---|---|
-
-anrechenbare Grundstücksfläche gemäss § 12
+überbaubare Grundfläche _____________________________________ Überbauungsziffer = anrechenbare Grundstücksfläche gemäss § 12
 
 #### § 18 Überbaubare Grundfläche <a id="art-18"></a>
 
@@ -197,12 +187,7 @@ c. Baumassenziffer
 
 <sup>1</sup> Die Baumassenziffer wird wie folgt berechnet:
 
-der in Erd- und Obergeschossen, der in Untergeschossen oder der in allen Geschossen umbaute Raum
-
-| Baumassenziffer | = | __________________________________________________ |
-|---|---|---|
-
-anrechenbare Grundstücksfläche gemäss § 12
+der in Erd- und Obergeschossen, der in Untergeschossen oder der in allen Geschossen umbaute Raum __________________________________________________ Baumassenziffer = anrechenbare Grundstücksfläche gemäss § 12
 
 <sup>2</sup> Im Bau- und Zonenreglement ist zu bestimmen, ob bei der Berechnung der Baumassenziffer der in Erd- und Obergeschossen, der in Untergeschossen oder der in allen Geschossen umbaute Raum zu berücksichtigen ist.
 
@@ -224,12 +209,7 @@ d. Grünflächenziffer
 
 Berechnung Die Grünflächenziffer wird wie folgt berechnet:
 
-Grünfläche
-
-| Grünflächenziffer | = | _____________________________________ |
-|---|---|---|
-
-anrechenbare Grundstücksfläche gemäss § 12
+Grünfläche _____________________________________ Grünflächenziffer = anrechenbare Grundstücksfläche gemäss § 12
 
 #### § 24 Grünfläche <a id="art-24"></a>
 
@@ -245,12 +225,7 @@ e. Versiegelungsanteil
 
 Berechnung Der Versiegelungsanteil wird wie folgt berechnet:
 
-versiegelte Flächen
-
-| Versiegelungsanteil | = | _____________________ |
-|---|---|---|
-
-ganze Grundstücksfläche
+versiegelte Flächen _____________________ Versiegelungsanteil = ganze Grundstücksfläche
 
 #### § 26 Versiegelte und unversiegelte Flächen <a id="art-26"></a>
 
@@ -411,14 +386,14 @@ Geländer und Brüstungen Für die Anforderungen an Geländer und Brüstungen gi
 
 #### § 46 <a id="art-46"></a>
 
-Seilbahnen und Skilifte Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation[^art_46-1] bewilligt den Bau und den Betrieb von nicht konzessionspflichtigen Seilbahnen und Skiliften nach den Bestimmungen des interkantonalen Konkordats über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 15. Oktober 1951[^art_46-2]. Vorbehalten bleibt § 192a Absätze 3 bis 5 PBG.
+Seilbahnen und Skilifte Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation[^art_46-1] bewilligt den Bau und den Betrieb von nicht konzessionspflichtigen Seilbahnen und Skiliften nach den Bestimmungen des interkantonalen Konkordats über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 15. Oktober 1951[^art_46-2] . Vorbehalten bleibt § 192a Absätze 3 bis 5 PBG.
 
 [^art_46-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 46, 47, 58, 59, 64 und 66 die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt. 
-[^art_46-2]: SR 743.22
+[^art_46-2]: SRL Nr. 786
 
 #### § 47 Rohrleitungen <a id="art-47"></a>
 
-<sup>1</sup> Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation bewilligt den Bau und den Betrieb von Rohrleitungsanlagen nach Artikel 42 des Rohrleitungsgesetzes vom 4. Oktober 1963[^art_47-1]. Dabei finden die Vorschriften in den §§ 188 ff. PBG sinngemäss Anwendung. Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation übt auch die Aufsicht über diese Anlagen aus.
+<sup>1</sup> Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation bewilligt den Bau und den Betrieb von Rohrleitungsanlagen nach Artikel 42 des Rohrleitungsgesetzes vom 4. Oktober 1963[^art_47-1] . Dabei finden die Vorschriften in den §§ 188 ff. PBG sinngemäss Anwendung. Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation übt auch die Aufsicht über diese Anlagen aus.
 
 <sup>2</sup> Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation kann gestützt auf Artikel 28 der Rohrleitungsverordnung vom 2. Februar 2000[^art_47-2] a. die technische Aufsicht über Rohrleitungsanlagen mit einem Betriebsdruck (Überdruck) bis 100000 Pa (1 bar) den Gaswerkbetreiberinnen und -betreibern übertragen, b. für die technische Aufsicht über Rohrleitungsanlagen mit einem Betriebsdruck (Überdruck) bis 500000 Pa (5 bar) das Technische Inspektorat des Schweizerischen Gasfachs (TISG) einsetzen, c. für Rohrleitungsanlagen mit einem Betriebsdruck (Überdruck) über 500000 Pa (5 bar) das Eidgenössische Rohrleitungsinspektorat mit der technischen Aufsicht betrauen. 16
 
@@ -433,7 +408,7 @@ Antennen und vergleichbare Anlagen Die Standorte für die Einrichtung von Antenn
 
 #### § 49 Radonstrahlung <a id="art-49"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie[^art_49-1] vollzieht die in der Strahlenschutzverordnung vom 22. Juni 1994[^art_49-2] auf dem Gebiet der Radonstrahlung dem Kanton übertragenen Aufgaben.
+<sup>1</sup> Die Dienststelle Umwelt und Energie[^art_49-1] vollzieht die in der Strahlenschutzverordnung vom 22. Juni 1994[^art_49-2]  auf dem Gebiet der Radonstrahlung dem Kanton übertragenen Aufgaben.
 
 <sup>2</sup> Bei Bauten, für deren Erstellung, bauliche Änderung oder Änderung in der Nutzung eine Baubewilligung einzuholen ist, ordnen die Baubewilligungsbehörden jener Gemeinden, in denen sich Gebiete mit erhöhten Radongaskonzentrationen befinden, die zur Einhaltung der bundesrechtlich geforderten Grenzwerte für Radongaskonzentrationen notwendigen baulichen Massnahmen an. Anzustreben ist die Unterschreitung der dort angegebenen Richtwerte.
 
@@ -491,7 +466,7 @@ b.  Einhaltung einer Systemanforderung in Form eines spezifischen Heizwärmebeda
 
 <sup>3</sup> Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung betroffen sind. Die vom Umbau oder der Umnutzung nicht betroffenen Räume können ebenfalls in den Systemnachweis einbezogen werden. Der Heizwärmebedarf darf den in früher erteilten Baubewilligungen direkt oder indirekt über Einzelanforderungen geforderten Grenzwert nicht überschreiten.
 
-<sup>4</sup> Im Übrigen wird, namentlich in Bezug auf Kühlräume, Gewächshäuser, Traglufthallen und den sommerlichen Wärmeschutz, auf die Vorschriften der Energieverordnung vom 11. Dezember 1990[^art_52b-2] verwiesen.
+<sup>4</sup> Im Übrigen wird, namentlich in Bezug auf Kühlräume, Gewächshäuser, Traglufthallen und den sommerlichen Wärmeschutz, auf die Vorschriften der Energieverordnung vom 11. Dezember 1990[^art_52b-2]  verwiesen.
 
 [^art_52b-1]: Fassung gemäss Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 [^art_52b-2]: SRL Nr. 774
@@ -565,7 +540,7 @@ Zuständige Behörde Die Dienststelle Raumentwicklung, Wirtschaftsförderung und
 
 #### § 59 Schützenswerte Bauten und Anlagen <a id="art-59"></a>
 
-<sup>1</sup> Schützenswerte Bauten und Anlagen gemäss § 181 Absatz 1b PBG gelten als unter Schutz gestellt, wenn a. sie im kantonalen Denkmalverzeichnis eingetragen sind, b. sie im Zonenplan, im Bau- und Zonenreglement oder in einem Bebauungsplan als schützenswerte Kulturobjekte angeführt sind, c. dies die Gemeinde auf Gesuch hin gestützt auf einen zustimmenden Entscheid der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation im Einzelfall so verfügt; die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation holt dazu die Stellungnahme des Amts für Denkmalpflege und Archäologie ein[^art_59-1].
+<sup>1</sup> Schützenswerte Bauten und Anlagen gemäss § 181 Absatz 1b PBG gelten als unter Schutz gestellt, wenn a. sie im kantonalen Denkmalverzeichnis eingetragen sind, b. sie im Zonenplan, im Bau- und Zonenreglement oder in einem Bebauungsplan als schützenswerte Kulturobjekte angeführt sind, c. dies die Gemeinde auf Gesuch hin gestützt auf einen zustimmenden Entscheid der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation im Einzelfall so verfügt; die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation holt dazu die Stellungnahme des Amts für Denkmalpflege und Archäologie ein[^art_59-1] .
 
 <sup>2</sup> Über das Gesuch nach Absatz 1c entscheiden die Gemeinde und die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation im Baubewilligungsverfahren. Sie können vorweg auch nur über das Gesuch befinden.[^art_59-2]
 
@@ -590,15 +565,20 @@ Zuständige Behörde Die Dienststelle Raumentwicklung, Wirtschaftsförderung und
 
 <sup>2</sup> Keiner Baubewilligung bedürfen in der Regel a. der Gebäudehülle und der Umgebung angepasste Parabolantennen bis zu 0,6 m Durchmesser sowie den gleichen Anforderungen genügende, nicht reflektierende Solaranlagen bis zu 10 m<sup>2</sup> Fläche, ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten Gebäuden, b. direkt auf dem Boden aufgestellte Parabolantennen und Solaranlagen bis zu 10 m<sup>2</sup> Fläche, c. bis zu zwei höchstens je 0,8 m<sup>2</sup> grosse Dachflächenfenster pro Hauptdachfläche, ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten Gebäuden, d. nicht gewerblichen Zwecken dienende bauliche Anlagen der Garten- oder Aussenraumgestaltung wie Gartenwege und -treppen, Sitzplatzbefestigungen, Sandkästen und Planschbecken für Kinder, Feuerstellen und Gartencheminées, Brunnen, Teiche, künstlerische Plastiken, Fahnenmasten, Ställe oder Gehege für einzelne Kleintiere, e. Mauern und Einfriedungen bis 1,5 m Höhe ab gewachsenem Terrain, f. Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen bis 1,5 m Höhe ab gewachsenem Terrain, welche nicht mehr als 150 m<sup>3</sup> umfassen, innerhalb der Bauzonen, g. Kleinstbauvorhaben wie Treib- und Gartenhäuschen mit maximal 4 m<sup>2</sup> Grundfläche, Werkzeugtruhen, einzelne Automaten, h. Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen sowie Materiallager bis zu einer Dauer von höchstens einem Monat, 24
 
-i. das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche Nutzung solcher Abstellflächen, sofern und solange ausreichend Abstellplätze für Motorfahrzeuge übrig bleiben und weder Umgebung noch Aussenbereiche erheblich beeinträchtigt werden.
+i. das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche Nutzung solcher Abstellflächen, sofern und solange ausreichend Abstellplätze für Motorfahrzeuge übrig bleiben und weder Umgebung noch Aussenbereiche erheblich beeinträchtigt werden. j. das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und Abstimmungen, die gemäss § 6 Unterabsätze d und e der Reklameverordnung vom
+
+- 3. Juni 1997[^art_61-1] keiner Bewilligung bedürfen[^art_61-2] .
+
+[^art_61-1]: SRL Nr. 739
+[^art_61-2]: Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 15. Februar 2011 (G 2011 74).
 
 ### 2. Baubewilligungsverfahren
 
 #### § 62 Baugesuch, Beilagen <a id="art-62"></a>
 
-<sup>1</sup> Mit dem Baugesuch sind die für eine umfassende und abschliessende Prüfung und Beurteilung des Bauvorhabens notwendigen Unterlagen einzureichen, mindestens jedoch a. ein Situationplan (Auszug aus dem nachgeführten Grundbuchplan), in der Regel im Massstab 1:500, in dem das geplante Vorhaben, die Nachbargebäude, die massgebenden Abstände (Grenz-, Gebäude-, Strassen-, Gewässer- und Waldabstände), die Baulinien und die Zu- und Wegfahrten eingezeichnet und vermasst sind, b. die Grundrisspläne aller Geschosse (einschliesslich Unter- und Dachgeschosse), die Fassaden- und Schnittpläne, alle im Mindestmassstab 1:100; die Pläne müssen vollständige Angaben enthalten über Erdgeschoss-, Fassaden-, Gebäude- und Firsthöhen in Metern über Meer, Innen- und Aussenmasse, Art der Fundation, Mauerstärken, Geschoss- und lichte Raumhöhen, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Feuerstellen und Kamine, Tankanlagen sowie den bestehenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten, c. ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem namentlich die Abstellflächen für Fahrzeuge, die vorhandenen und geplanten Leitungen und die Spielplätze und Freizeitanlagen eingezeichnet und vermasst sind, d. die Pläne mit den erforderlichen Angaben über die künstlichen Belüftungen im Sinn von § 153 Absatz 3 PBG, e. detaillierte Berechnungen mit den entsprechenden Grundrissschemas und Aussenflächen der Untergeschosse zum Nachweis der Einhaltung der vorgeschriebenen Bauziffern, f. der Nachweis des genügenden Wärmeschutzes nach § 52b (Systemanforderung) oder nach § 52c (Einzelanforderungen) und die dazu erforderlichen Angaben für die Berechnung des Wärmeschutzes; liegen diese Unterlagen, welche den Vorgaben der Dienststelle Umwelt und Energie zu entsprechen haben, noch nicht vor, sind sie spätestens vor Baubeginn nachzureichen,[^art_62-1] g. die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten und Gefällsangaben, 25
+<sup>1</sup> Mit dem Baugesuch sind die für eine umfassende und abschliessende Prüfung und Beurteilung des Bauvorhabens notwendigen Unterlagen einzureichen, mindestens jedoch a. ein Situationplan (Auszug aus dem nachgeführten Grundbuchplan), in der Regel im Massstab 1:500, in dem das geplante Vorhaben, die Nachbargebäude, die massgebenden Abstände (Grenz-, Gebäude-, Strassen-, Gewässer- und Waldabstände), die Baulinien und die Zu- und Wegfahrten eingezeichnet und vermasst sind, b. die Grundrisspläne aller Geschosse (einschliesslich Unter- und Dachgeschosse), die Fassaden- und Schnittpläne, alle im Mindestmassstab 1:100; die Pläne müssen vollständige Angaben enthalten über Erdgeschoss-, Fassaden-, Gebäude- und Firsthöhen in Metern über Meer, Innen- und Aussenmasse, Art der Fundation, Mauerstärken, Geschoss- und lichte Raumhöhen, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Feuerstellen und Kamine, Tankanlagen sowie den bestehenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten, c. ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem namentlich die Abstellflächen für Fahrzeuge, die vorhandenen und geplanten Leitungen und die Spielplätze und Freizeitanlagen eingezeichnet und vermasst sind, d. die Pläne mit den erforderlichen Angaben über die künstlichen Belüftungen im Sinn von § 153 Absatz 3 PBG, e. detaillierte Berechnungen mit den entsprechenden Grundrissschemas und Aussenflächen der Untergeschosse zum Nachweis der Einhaltung der vorgeschriebenen Bauziffern, f. der Nachweis des genügenden Wärmeschutzes nach § 52b (Systemanforderung) oder nach § 52c (Einzelanforderungen) und die dazu erforderlichen Angaben für die Berechnung des Wärmeschutzes; liegen diese Unterlagen, welche den Vorgaben der 25
 
-h. ein Übersichtsplan im Massstab 1:500 bis 1:2000 mit der weiteren Umgebung, ein Modell und ein Schattenwurfdiagramm bei Hochhäusern gemäss § 166 Absatz 1 PBG.
+Dienststelle Umwelt und Energie zu entsprechen haben, noch nicht vor, sind sie spätestens vor Baubeginn nachzureichen,[^art_62-1] g. die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten und Gefällsangaben, h. ein Übersichtsplan im Massstab 1:500 bis 1:2000 mit der weiteren Umgebung, ein Modell und ein Schattenwurfdiagramm bei Hochhäusern gemäss § 166 Absatz 1 PBG.
 
 <sup>2</sup> Die Gemeinde kann weitere für die Prüfung und Beurteilung des Bauvorhabens notwendige Unterlagen (Fotografien, Grundbuchauszüge, Modelle usw.) einverlangen.[^art_62-2]
 
@@ -621,11 +601,9 @@ h. ein Übersichtsplan im Massstab 1:500 bis 1:2000 mit der weiteren Umgebung, e
 
 #### § 64 Kantonale Leit- oder Entscheidsbehörde <a id="art-64"></a>
 
-<sup>1</sup> Ist der Regierungsrat Leitbehörde, handelt das Bau-, Umwelt- und Wirtschaftsdepartement als Instruktionsinstanz.
+<sup>1</sup> Ist der Regierungsrat Leitbehörde, handelt das Bau-, Umwelt- und Wirtschaftsdepartement als Instruktionsinstanz. 26
 
-<sup>2</sup> Ist im Leitverfahren gemäss § 192a Absatz 1b PBG eine kantonale Behörde Leitbehörde, tritt an ihre Stelle a. das Bau-, Umwelt- und Wirtschaftsdepartement, wenn Bewilligungen oder Verfügungen mindestens eines Departements erforderlich sind; dabei handelt die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation als Instruktionsinstanz, 26
-
-b. die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in den übrigen Fällen.
+<sup>2</sup> Ist im Leitverfahren gemäss § 192a Absatz 1b PBG eine kantonale Behörde Leitbehörde, tritt an ihre Stelle a. das Bau-, Umwelt- und Wirtschaftsdepartement, wenn Bewilligungen oder Verfügungen mindestens eines Departements erforderlich sind; dabei handelt die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation als Instruktionsinstanz, b. die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in den übrigen Fällen.
 
 <sup>3</sup> Ist das Baubewilligungsverfahren das Leitverfahren, erlässt die erforderlichen Bewilligungen und Verfügungen aller kantonaler Stellen in einem Entscheid a. das Bau-, Umwelt- und Wirtschaftsdepartement, wenn die Baubewilligung mit Bewilligungen oder Verfügungen mindestens eines Departements zu koordinieren ist; dabei handelt die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation als Instruktionsinstanz, b. die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in den übrigen Fällen.
 
@@ -635,15 +613,13 @@ b. die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in
 
 <sup>2</sup> Die kantonale Leit- oder Entscheidsbehörde stellt die mitwirkenden kantonalen Behörden fest und bestimmt die Fristen und die Form für deren Berichte. Sie wirkt im Weiteren auf die inhaltliche Abstimmung der Berichte der mitwirkenden kantonalen Behörden sowie der kommunalen Baubewilligung mit dem kantonalen Entscheid hin, der alle in der gleichen Sache erforderlichen Bewilligungen und Verfügungen umfasst.
 
-<sup>3</sup> Bei Streitigkeiten über die Notwendigkeit, die Baubewilligung mit weiteren Bewilligungen und Verfügungen in der gleichen Sache zu koordinieren, trifft die Leitbehörde einen verfahrensleitenden Entscheid. Wenn über die inhaltliche Ausgestaltung des kantonalen Entscheids, der alle in der gleichen Sache erforderlichen Bewilligungen und Verfügungen umfasst, unter den mitwirkenden kantonalen Behörden Uneinigkeit besteht und ein Bereinigungsgespräch erfolglos bleibt, entscheidet a. der Regierungsrat, wenn er Leitbehörde ist, b. das Bau-, Umwelt- und Wirtschaftsdepartement in den übrigen Fällen.
+<sup>3</sup> Bei Streitigkeiten über die Notwendigkeit, die Baubewilligung mit weiteren Bewilligungen und Verfügungen in der gleichen Sache zu koordinieren, trifft die Leitbehörde einen verfahrensleitenden Entscheid. Wenn über die inhaltliche Ausgestaltung des kantonalen Entscheids, der alle in der gleichen Sache erforderlichen Bewilligungen und Verfügungen umfasst, unter den mitwirkenden kantonalen Behörden Uneinigkeit besteht und ein Bereinigungsgespräch erfolglos bleibt, entscheidet a. der Regierungsrat, wenn er Leitbehörde ist, b. das Bau-, Umwelt- und Wirtschaftsdepartement in den übrigen Fällen. 27
 
 <sup>4</sup> Kann die Baubewilligung oder eine der weiteren in der gleichen Sache erforderlichen Bewilligungen oder Verfügungen wegen offensichtlicher Rechtsverletzung nicht erteilt werden, entscheidet die Baubewilligungs- oder die kantonale Leit- oder Entscheidsbehörde darüber vorweg mit separater Verfügung.
 
 #### § 66 Entscheid <a id="art-66"></a>
 
-<sup>1</sup> Der Entscheid über das Baugesuch und die Einsprachen oder, wenn in der gleichen Sache weitere Bewilligungen und Verfügungen erforderlich sind, alle Entscheide gleich- 27
-
-zeitig und gemeinsam sind der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in der jeweils verlangten Anzahl, mindestens aber dreifach zuzustellen.
+<sup>1</sup> Der Entscheid über das Baugesuch und die Einsprachen oder, wenn in der gleichen Sache weitere Bewilligungen und Verfügungen erforderlich sind, alle Entscheide gleichzeitig und gemeinsam sind der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation in der jeweils verlangten Anzahl, mindestens aber dreifach zuzustellen.
 
 <sup>2</sup> Die Gemeinde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.[^art_66-1]
 
@@ -663,7 +639,7 @@ Berechnung des Wärmeschutzes Liegen der Nachweis des genügenden Wärmeschutzes
 
 <sup>3</sup> Bei der Ermittlung der Behandlungsdauer der einzelnen Fälle sind die für die Behebung von gerügten Mängeln des Baugesuchs benötigten Arbeitstage und solche während Sistierungen nicht mitzurechnen.
 
-<sup>4</sup> Werden die in den Absätzen 1 und 2 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen.
+<sup>4</sup> Werden die in den Absätzen 1 und 2 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen. 28
 
 ## VI. Kosten
 
@@ -671,15 +647,15 @@ Berechnung des Wärmeschutzes Liegen der Nachweis des genügenden Wärmeschutzes
 
 <sup>1</sup> Bei einer Kostenpflicht nach § 212 Absatz 2 PBG betragen die Spruchgebühren im erstinstanzlichen Baubewilligungs- und Gestaltungsplanverfahren in der Regel höchstens 2000 Franken pro Einsprache. Sie können auf maximal 5000 Franken erhöht werden, wenn ausserordentliche Umstände, namentlich komplexe Bauvorhaben oder einen besonders hohen Aufwand verursachende Einsprachen, dies rechtfertigen.
 
-<sup>2</sup> Die amtlichen Kosten können erlassen oder angemessen reduziert werden, wenn die Einsprache zurückgezogen wird. 28
+<sup>2</sup> Die amtlichen Kosten können erlassen oder angemessen reduziert werden, wenn die Einsprache zurückgezogen wird.
 
-<sup>3</sup> Im Übrigen gilt für die Kostenfreiheit und -ermässigung § 200 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_69-1].
+<sup>3</sup> Im Übrigen gilt für die Kostenfreiheit und -ermässigung § 200 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_69-1] .
 
 [^art_69-1]: SRL Nr. 40
 
 ### § 70 Gebühren <a id="art-70"></a>
 
-<sup>1</sup> Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_70-1].
+<sup>1</sup> Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_70-1] .
 
 <sup>2</sup> Für die weiteren, nicht durch Entscheid abzuschliessenden Aufgaben im Bereich der Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden Gebühren nach Zeitaufwand. Diese betragen pro Stunde 50 bis 250 Franken.
 
@@ -695,21 +671,23 @@ Schweizer Normen Die Gemeinden legen die folgenden Schweizer Normen zur ständig
 - SIA-Norm 380/1 über thermische Energie im Hochbau,
 - Schweizer Norm SN 521 500 über behindertengerechtes Bauen,
 - Schweizer Norm SN 640 065 über den leichten Zweiradverkehr (Abstellanlagen, Bedarfsermittlung),
-- Schweizer Norm SN 640 290 über das Parkieren (Grenzbedarf, reduzierter Bedarf, Angebot).
+- Schweizer Norm SN 640 290 über das Parkieren (Grenzbedarf, reduzierter Bedarf, Angebot). 29
 
 [^art_71-1]: Fassung gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335).
 [^art_71-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ### § 72 <a id="art-72"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Planungs- und Baugesetz (Planungs- und Bauverordnung) vom 3. Januar 1990[^art_72-1], b. Verordnung über das Campingwesen vom 21. Dezember 1970[^art_72-2]. 29
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Planungs- und Baugesetz (Planungs- und Bauverordnung) vom 3. Januar 1990[^art_72-1] , b. Verordnung über das Campingwesen vom 21. Dezember 1970[^art_72-2] .
 
 [^art_72-1]: G 1990 59 (SRL Nr. 736)
 [^art_72-2]: V XVII 1026 (SRL Nr. 738)
 
 ### § 73 <a id="art-73"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_73-1] geändert: a. Umweltschutzverordnung vom 15. Dezember 1998[^art_73-2], b. Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) vom 23. September 1997[^art_73-3], c. Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer vom 24. Januar 1992[^art_73-4], d. Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw vom 23. April 1996[^art_73-5], e. Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau vom 11. Juni 1996[^art_73-6], f. Verordnung zum Schutz der Moore vom 2. November 1999[^art_73-7], g. Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach vom 21. Juni 1996[^art_73-8], h. Verordnung zum Schutz der Weiherlandschaft im Uffikoner-Buchser Moos vom 2. Mai 1995[^art_73-9], i. Reklameverordnung vom 3. Juni 1997[^art_73-10], j. Vollzugsverordnung zum Strassengesetz (Strassenverordnung, StrV) vom 19. Januar 1996[^art_73-11], k. Verordnung zum Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 17. Dezember 1996[^art_73-12], l. Kantonale Waldverordnung vom 24. August 1999[^art_73-13]. 30
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_73-1]  geändert: a. Umweltschutzverordnung vom 15. Dezember 1998[^art_73-2] , b. Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) vom 23. September 1997[^art_73-3] , c. Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer vom 24. Januar 1992[^art_73-4] , d. Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw vom 23. April 1996[^art_73-5] , e. Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau vom 11. Juni 1996[^art_73-6] , f. Verordnung zum Schutz der Moore vom 2. November 1999[^art_73-7] , g. Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach vom 21. Juni 1996[^art_73-8] , h. Verordnung zum Schutz der Weiherlandschaft im Uffikoner-Buchser Moos vom 2. Mai 1995[^art_73-9] , i. Reklameverordnung vom 3. Juni 1997[^art_73-10] , j. Vollzugsverordnung zum Strassengesetz (Strassenverordnung, StrV) vom 19. Januar 1996[^art_73-11] , k. Verordnung zum Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 17. Dezember 1996[^art_73-12] , 30
+
+l. Kantonale Waldverordnung vom 24. August 1999[^art_73-13] .
 
 [^art_73-1]: Die Erlassänderungen, die der Regierungsrat am 27. November 2001 zusammen mit der Planungs- und Bauverordnung beschlossen hat, bilden gemäss § 73 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 8. Dezember 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 411). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
 [^art_73-2]: SRL Nr. 701
@@ -755,8 +733,8 @@ Anhang 3[^u_wert_grenzwerte_bei_umbauten_und-1]
 
 ## Grenzwerte für den Heizwärmebedarf pro Jahr (bei 8,5°C Jahresmitteltemperatur) 
 
-![](../../../../../assets/4fa9e275cc1d2ddfd3eb715d09d9ce011d57e9786367b05f9e1773b39e38fdd4.jpg)
+![](../../../../../assets/50196ba81373942afaeeb9570122d057463098232a76344dbd92e746e16256ec.jpg)
 
-![](../../../../../assets/a9e281ccf1a2bb2de39f0d5686ff6fe501cbb74ccc43484103a849bbf9eec01c.jpg)
+![](../../../../../assets/4f865c31f816af7ed11f5b316d9dff106f1acb5ea1908afa0865413ed878bafa.jpg)
 
-![](../../../../../assets/a3b1a16f5b7dcbce6ac0b7e6e2b55aedd01f48c0321ec69596371dad89147a3b.jpg)
+![](../../../../../assets/7fc42fd2259bb1dcdf3adcf036fadf207762c659edd58bd5f291e47627703e4b.jpg)
