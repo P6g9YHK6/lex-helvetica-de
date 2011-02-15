@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [752.55](752.55%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Kleinen%20Melchaa%20im%20Gebiet%20Rischh%C3%BCtte%2C%20Gemeinde%20Lungern.md) | Konzession zur Ausnützung der Wasserkraft der Kleinen Melchaa im Gebiet Rischhütte, Gemeinde Lungern |  | 2008-12-11 | 2008-12-11 ([OW OGS 2008, 118 - ABl 2008, 2154](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1146/pdf_file)) |
 | [752.56](752.56%20Konzession%20zur%20Ausn%C3%BCtzung%20des%20Auslaufs%20der%20Abwasserreini-gungsanlage%20%28ARA%29%20Engelberg%E2%80%A6.md) | Konzession zur Ausnützung des Auslaufs der Abwasserreini-gungsanlage (ARA) Engelberg zur Stromerzeugung, Gemeinde Engelberg |  | 2010-08-18 | 2010-08-18 ([OW OGS 2010, 050 - ABl 2010, 1651](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/544/pdf_file)) |
 | [752.57](752.57%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Gerisbaches%2C%20Gemeinde%20Sarnen.md) | Konzession zur Ausnützung der Wasserkraft des Gerisbaches, Gemeinde Sarnen |  | 2010-08-20 | 2010-08-20 ([OW OGS 2010, 049 - ABl 2010, 1651](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/543/pdf_file)) |
+| [752.58](752.58%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20%C3%9Cberschusswassers%20aus%20dem%20Reservoir%20Steini%2C%20Gemeinde%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkraft des Überschusswassers aus dem Reservoir Steini, Gemeinde Kerns |  | 2011-02-16 | 2011-02-16 ([OW OGS 2011, 020 - ABl 2011, 595](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/59/pdf_file)) |
