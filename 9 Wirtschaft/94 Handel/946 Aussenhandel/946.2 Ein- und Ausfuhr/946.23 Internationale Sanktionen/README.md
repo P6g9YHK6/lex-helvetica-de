@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [946.231.138.1](946.231.138.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Guinea.md) | Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea |  | 2010-02-25 | 2010-04-22 ([AS 2010 1611](https://fedlex.data.admin.ch/eli/oc/2010/232)) |
 | [946.231.143.6](946.231.143.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Islamischen%20Republik%20Iran.md) | Verordnung vom 19. Januar 2011 über Massnahmen gegenüber der Islamischen Republik Iran |  | 2011-01-20 | 2011-01-20 ([AS 2011 383](https://fedlex.data.admin.ch/eli/oc/2011/61)) |
 | [946.231.148.9](946.231.148.9%20Verordnung%20%C3%BCber%20Massnahmen%20betreffend%20Libanon.md) | Verordnung vom 1. November 2006 über Massnahmen betreffend Libanon |  | 2006-11-02 | 2006-11-02 ([AS 2006 4299](https://fedlex.data.admin.ch/eli/oc/2006/659)) |
+| [946.231.149.82](946.231.149.82%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20gewisse%20Personen%20aus%20Libyen.md) | Verordnung vom 21. Februar 2011 über Massnahmen gegen gewisse Personen aus Libyen |  | 2011-02-24 | 2011-02-24 ([AS 2011 869](https://fedlex.data.admin.ch/eli/oc/2011/131)) |
 | [946.231.157.5](946.231.157.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Myanmar |  | 2006-06-29 | 2010-12-03 ([AS 2010 5549](https://fedlex.data.admin.ch/eli/oc/2010/798)) |
 | [946.231.16](946.231.16%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia |  | 2005-01-20 | 2010-03-01 ([AS 2010 683](https://fedlex.data.admin.ch/eli/oc/2010/106)) |
 | [946.231.169.4](946.231.169.4%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Somalia.md) | Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia |  | 2009-05-25 | 2011-02-01 ([AS 2011 333](https://fedlex.data.admin.ch/eli/oc/2011/50)) |
