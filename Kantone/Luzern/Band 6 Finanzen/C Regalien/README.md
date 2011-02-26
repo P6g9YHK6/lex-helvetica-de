@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [297b](297b%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Knutwil%20und%20Mauensee%20zu%20einem%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Knutwil und Mauensee zu einem Betreibungskreis |  | 1999-09-26 | 1999-09-26 |
 | [297d](297d%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Altb%C3%BCron%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Altbüron und Grossdietwil-Fischbach zu einem Betreibungskreis |  | 2005-10-02 | 2005-10-02 |
 | [298a](298a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Ettiswil%2C%20Alberswil%20und%20Kottwil%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Ettiswil, Alberswil und Kottwil zu einem Betreibungskreis |  | 1998-06-21 | 1998-06-21 |
+| [298b](298b%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Hergiswil%2C%20Luthern%20und%20Willisau%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Hergiswil, Luthern und Willisau zu einem Betreibungskreis |  | 2011-02-27 | 2011-02-27 |
 | [298d](298d%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Gisikon-Honau%20und%20Root%20zu%20einem%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Gisikon-Honau und Root zu einem Betreibungskreis |  | 2001-06-29 | 2001-07-08 |
