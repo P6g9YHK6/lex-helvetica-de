@@ -3,161 +3,163 @@ canton: "LU"
 nr: "713"
 title: "Verordnung zum Schutz der Weiherlandschaft Ostergau"
 link: "https://srl.lu.ch/app/de/texts_of_law/713"
-version_date: "2010-01-01"
+version_date: "2011-03-01"
 type: "Verordnung"
 adopted: "2011-02-15"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Nr. 713 Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau und Grosswangen 
+## Nr. 713 Verordnung zum Schutz der Weiherlandschaft Ostergau 
 
-## vom 29. Januar 1971* (Stand 1. Januar 2010)
+## vom 15. Februar 2011* (Stand 1. März 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_29_januar_1971_stand_1_januar_2010-1],[^vom_29_januar_1971_stand_1_januar_2010-2]
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_15_februar_2011_stand_1_märz_2011-1] , auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_29_januar_1971_stand_1_januar_2010-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_29_januar_1971_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
+[^vom_15_februar_2011_stand_1_märz_2011-1]: SRL Nr. 709a
 
-## I. Geschütztes Gebiet
+## I. Allgemeine Bestimmungen
 
 ### § 1 <a id="art-1"></a>
 
-Zweck Die Torfstichweiher im Ostergau und ihre Umgebung werden zur Sicherung der Landschaft vor Verunstaltung sowie zur Erhaltung der Pflanzen- und Tierwelt unter Schutz gestellt.
+Schutzziele
+
+<sup>1</sup> Die Verordnung hat zum Zweck a. die Weiherlandschaft Ostergau, die Torfstichweiher und Tümpel und ihre Ufer so- wie die angrenzenden Riede und ihre Umgebung zu erhalten und b. die Renaturierung beeinträchtigter Teile des Schutzgebietes zu fördern.
+
+<sup>2</sup> Dadurch sollen insbesondere die standortheimische Pflanzen- und Tierwelt und ihre ökologischen Grundlagen erhalten und gefördert sowie die geomorphologischen Eigenarten des Gebietes bewahrt werden.
+
+<sup>3</sup> Daneben sollen speziell die Lebensräume der Amphibien geschützt und aufgewertet werden.
 
 ### § 2 <a id="art-2"></a>
 
 2
 
-<sup>3</sup> Der Plan liegt in den Gemeinden Willisau und Grosswangen und in der Dienststelle Landwirtschaft und Wald[^art_2-1] zur Einsicht auf.[^art_2-2]
+<sup>2</sup> Die Zonen sind in einem Schutzplan 1:2000 vom 15. Februar 2011 eingezeichnet. Der Schutzplan ist Bestandteil dieser Verordnung.
 
-[^art_2-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 3, 9 und 13 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
-[^art_2-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+<sup>3</sup> Der Plan liegt in den Gemeinden Willisau und Grosswangen sowie bei der Dienststelle Landwirtschaft und Wald zur Einsicht auf.
 
-### § 3[^art_3-1] <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
-Anzeigepflicht Bauvorhaben ausserhalb des Schutzgebietes, die im Sichtbereich der Torfstichweiher liegen, hat die Gemeinde im Baubewilligungsverfahren der Dienststelle Landwirtschaft und Wald zur Stellungnahme zu unterbreiten.
+Bauten und Anlagen Bauten und Anlagen im Sinn dieser Verordnung sind namentlich a. alle Hoch- und Tiefbauten, b. Kleinbauten, provisorische Bauten und Einrichtungen, insbesondere Einrichtungen für den Gartenbau, Materialkisten, Bodenplatten, Ufersicherungen, Freileitungen, Masten, Reklamen, Sport- und Freizeiteinrichtungen, Feuer- und Cheminéeanlagen, Mauern, feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune), Flösse, Fischereianlagen, Stege, Zelte, Wohnwagen, Abdeckungen aller Art, c. Terrainveränderungen jeder Art, namentlich Ablagerungen, Aufschüttungen (einschliesslich landwirtschaftlicher Bodenverbesserungen), Abgrabungen, Entwässerungen, das Eindecken von Gewässern und Ähnliches.
 
-[^art_3-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-
-## II. Zonenvorschriften
+## II. Schutz- und Nutzungsbestimmungen
 
 ### § 4 <a id="art-4"></a>
 
-Naturschutzzone
-
-- a. Pflanzen- und Tierschutz
-
-<sup>1</sup> In der Naturschutzzone sind das Pflücken, Ausgraben und Ausreissen von Pflanzen jeder Art, die Störung der Tiere und Vernichtung der Vogelbrut, insbesondere durch Feuermachen, untersagt.
-
-<sup>2</sup> Die Ufervegetation (wie Schilf- und Binsenbestände usw.) darf weder gerodet noch überschüttet noch auf andere Weise zum Absterben gebracht werden.
+3
 
 ### § 5 <a id="art-5"></a>
 
-- b. Schutz der Rieder
+Pufferzone
 
-<sup>1</sup> Jede Veränderung oder Schmälerung der Wasser-, Schilf- und Riedflächen durch Abgrabungen, Aufschüttungen, Entwässerung sowie die Düngung sind untersagt.
+<sup>1</sup> In der Pufferzone sind Veränderungen des Wasser- und des Stoffhaushalts sowie Störungen, die sich auf die Naturschutzzone nachteilig auswirken, verboten.
 
-<sup>2</sup> Verbesserungen von bereits bestehendem Kulturland in der Naturschutzzone können bewilligt werden, wenn der Wasserhaushalt der angrenzenden Rieder nicht verändert wird.[^art_5-1]
+<sup>2</sup> Insbesondere ist es verboten, a. Bauten und Anlagen zu errichten, b. Dünger oder Pflanzenschutzmittel auszubringen, c. Ackerbau zu betreiben, d. Vieh weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Landwirtschaft und Wald, e. Gartenbau zu betreiben, f. Laub, Asche, Garten- und sonstige Abfälle abzulagern, g. Feuer zu entfachen.
 
-[^art_5-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+<sup>3</sup> Die Pufferzone darf nur auf den Feldwegen betreten werden, die im Plan eingezeichnet sind. Für die Mahd und andere Pflegemassnahmen sowie für die Aufsicht darf die Pufferzone überall betreten werden.
 
-### 3
+<sup>4</sup> Die Lagerung und der Transport von Holz sind bei günstiger Witterung, namentlich bei gefrorenem Boden oder genügend Schnee, gestattet. Diese Arbeiten sind mit aller Sorgfalt durchzuführen, damit die Schutzziele nicht beeinträchtigt werden. Insbesondere Schäden an der Vegetation sind zu vermeiden. Wenn nötig sind für den Holztransport Spezialfahrzeuge zu verwenden. Schäden sind umgehend zu beheben. Holzlagerplätze sind bis spätestens Ende März zu räumen. Die Verwendung von Holzschutzmitteln ist nicht gestattet.
 
-#### § 6 <a id="art-6"></a>
+### § 6 <a id="art-6"></a>
+
+Pflege und Bewirtschaftung
+
+<sup>1</sup> Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen der Naturschutz- und der Pufferzone. Die Dienststelle Landwirtschaft und Wald kann mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
+
+<sup>2</sup> Die Riedflächen in der Naturschutzzone sind einmal pro Jahr zu mähen. Die extensiv genutzten Wiesen in der Pufferzone dürfen zwei- bis dreimal pro Jahr gemäht werden. Riedflächen dürfen frühestens am 15. September, extensiv genutzte Wiesen frühestens am 15. Juni gemäht werden; das Schnittgut ist bis spätestens 15. Februar wegzuführen. Besteht eine Bewirtschaftungsvereinbarung mit der Dienststelle Landwirtschaft und Wald, gelten die darin festgelegten Schnittintervalle und -zeitpunkte.
+
+<sup>3</sup> In den Verlandungsflächen sind sporadische Pflegemassnahmen schutzzielorientiert und in Absprache mit der Dienststelle Landwirtschaft und Wald durchzuführen.
+
+<sup>4</sup> Der Unterhalt bestehender Gräben und von Bächen ist in Absprache mit der Dienststelle Landwirtschaft und Wald zulässig.
+
+<sup>5</sup> Wird die Pflege der Naturschutz- oder der Pufferzone vernachlässigt, kann der Kanton Ersatzmassnahmen treffen. 4
+
+### Pflanzen- und Tierschutz
 
 #### § 7 <a id="art-7"></a>
 
-Landschaftsschutzzone
+<sup>1</sup> In der Naturschutz- und in der Pufferzone dürfen – unter Vorbehalt der Mahd von Riedflächen und extensiv genutzten Wiesen sowie sporadischer Pflegemassnahmen – Pflanzen weder geschnitten, gepflückt, ausgegraben, ausgerissen noch auf andere Weise zum Absterben gebracht werden.
 
-<sup>1</sup> In der Landschaftsschutzzone dürfen nur bauliche Anlagen für die ordentliche landwirtschaftliche Nutzung erstellt werden. Sie sind so anzulegen, dass sie das Landschaftsbild nicht verunstalten.
+<sup>2</sup> In diesen Zonen ist es verboten, Tiere zu töten, zu verletzen, zu fangen oder zu stören sowie ihre Eier, Larven, Puppen, Nester oder Brutstätten zu beschädigen, zu zerstören oder wegzunehmen. Vorbehalten bleibt § 8.
 
-<sup>2</sup> Hochbauten haben gegenüber der Grenze der Naturschutzzone und gegenüber Bachufern einen Abstand von mindestens 20 m einzuhalten.
+### Jagd und Fischerei
 
-<sup>3</sup> …[^art_7-1]
+#### § 8 <a id="art-8"></a>
 
-[^art_7-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+<sup>1</sup> In der Naturschutz- und in der Pufferzone gelten für die Jagd folgende Regelungen, die auch in die Jagdpachtverträge aufzunehmen sind: a. Die Einzeljagd ist vom 1. September bis Ende Februar erlaubt. b. Die Gesellschaftsjagd auf Enten ist an insgesamt zwei Tagen in den Monaten September bis Dezember erlaubt.
 
-## III. Gemeinsame Bestimmungen
+<sup>2</sup> Aus seuchenpolizeilichen Gründen kann von den Bestimmungen in Absatz 1 abgewichen werden. Der Abschuss kranker oder verletzter Tiere ist jederzeit möglich.
 
-### § 8 <a id="art-8"></a>
+<sup>3</sup> In der Naturschutz- und in der Pufferzone ist das Fischen als Fördermassnahme zugunsten der standortgerechten Fauna und Flora nur von den im Schutzplan bezeichneten Uferabschnitten aus und während der im Schutzplan festgelegten Fangzeiten gestattet.
 
-Untersagte Massnahmen Im Schutzgebiet sind verboten:
+<sup>4</sup> Fischeinsätze sind mit Rücksicht auf die Amphibien nur mit einer Bewilligung der Dienststelle Landwirtschaft und Wald gestattet.
 
-<sup>1.</sup> das Ablagern von Materialien jeder Art wie Schutt, Kehricht, Motorfahrzeuge und dergleichen;
+### Kleingehölze
 
-<sup>2.</sup> das Aufstellen von Zelten, Wohnwagen und dergleichen.
+### .
 
-### § 9 <a id="art-9"></a>
+#### § 9 <a id="art-9"></a>
 
-Nutzung; Bäume und Gebüschgruppen
+<sup>1</sup> In der Naturschutz- und in der Pufferzone sind Pflegemassnahmen für Gehölze in Absprache mit der Dienststelle Landwirtschaft und Wald durchzuführen.
 
-<sup>1</sup> Die landwirtschaftliche Nutzung, die Torfausbeutung sowie die Ausübung der Jagd und der Fischerei bleiben gewährleistet.
+<sup>2</sup> Im Übrigen gilt die Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^art_9-1]
 
-<sup>2</sup> Das Schlagen und Entfernen von Bäumen und Gebüschgruppen – ausgenommen Obstbäume – bedürfen der Bewilligung der Dienststelle Landwirtschaft und Wald. Die Bewilligung wird erteilt, wenn das Landschaftsbild nicht wesentlich beeinträchtigt wird.
+[^art_9-1]: SRL Nr. 717
 
-### § 10 <a id="art-10"></a>
+### 5
 
-Bedingungen und Auflagen Die auf Grund dieser Verordnung erteilten Bewilligungen können mit Bedingungen oder Auflagen im Interesse des Schutzzweckes verknüpft werden.
+### bleiben gewährleistet.
 
-### § 11[^art_11-1] <a id="art-11"></a>
+#### § 10 <a id="art-10"></a>
 
-4
+<sup>2</sup> Die übrigen Funktionen der Landwirtschaftszone nach Artikel 16 des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979[^art_10-1]
 
-<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_11-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_11-3].
+<sup>3</sup> Zulässig sind zonenkonforme Bauten und Anlagen im Sinn von Artikel 16a Absätze 1 und 2 RPG. Bauten und Anlagen haben sich gut in die bauliche und landschaftliche Umgebung einzugliedern. Sie sind verboten, wenn sie durch ihre Grösse, Proportion, Gestaltung, Form oder Farbe die Weiherlandschaft wesentlich beeinträchtigen oder wenn sie erhebliche ökologische Störungen verursachen.
 
-[^art_11-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-[^art_11-2]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_10-1]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+## III. Ausnahmebewilligungen
+
+### § 11 <a id="art-11"></a>
+
+Voraussetzungen
+
+<sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
+
+<sup>2</sup> Vorbehalten bleiben Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999[^art_11-1], strengere Vorschriften des Bundes über Amphibienlaichgebiete von nationaler Bedeutung[^art_11-2], die Artikel 24 ff. RPG sowie die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_11-3] .
+
+[^art_11-1]: SR 101
+[^art_11-2]: Vgl. die eidgenössische Amphibienlaichgebiete-Verordnung vom 15. Juni 2001, SR 451.34.
 [^art_11-3]: SRL Nr. 735
 
-## IV. Aufsicht und Verfahren
+### § 12 <a id="art-12"></a>
 
-### § 12[^art_12-1] <a id="art-12"></a>
+6
 
-Aufsicht Die Aufsicht und insbesondere allfällig notwendige Massnahmen zur Erhaltung des bisherigen Zustandes des Schutzgebietes sind in enger Zusammenarbeit mit den Grundeigentümern und den Nutzungsberechtigten durchzuführen.
+## IV. Widerhandlungen
 
-[^art_12-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+### § 13 <a id="art-13"></a>
 
-### § 13[^art_13-1] <a id="art-13"></a>
+Strafbestimmungen
 
-Zuständigkeit
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^art_13-1]  mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40000 Franken.
 
-<sup>1</sup> Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_13-2], b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
+<sup>2</sup> Wer gegen die Vorschriften der §§ 4 Absätze 2–4, 5, 6 Absätze 2–4, 7, 8, 9 Absatz 1 und 10 Absatz 1 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20000 Franken, in leichten Fällen bis 5000 Franken bestraft.
 
-<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_13-3] entscheidet die Dienststelle Landwirtschaft und Wald.
+[^art_13-1]: SRL Nr. 709a
 
-[^art_13-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-[^art_13-2]: SRL Nr. 736
-[^art_13-3]: SR 451
+## V. Schlussbestimmungen
 
-## §§ 14–16[^14_1615-1]
+### wird aufgehoben.
 
-[^14_1615-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+#### § 14 <a id="art-14"></a>
 
-## V. Straf- und Schlussbestimmungen[^v_straf_und_schlussbestimmungen16-1]
+Aufhebung eines Erlasses Die Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau und Grosswangen vom 29. Januar 1971[^art_14-1]
 
-[^v_straf_und_schlussbestimmungen16-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+[^art_14-1]: V XVIII 22 (SRL Nr. 713)
 
-### § 17[^art_17-1] <a id="art-17"></a>
-
-5
-
-schutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.<sup>18</sup>
-
-<sup>2</sup> Wer gegen die Vorschriften in den §§ 4, 5 Absatz 1, 6, 7, 8 und 9 Absatz 2 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
-
-[^art_17-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-
-### § 18 <a id="art-18"></a>
-
-Inkrafttreten Diese Verordnung tritt am 15. Februar 1971 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 29. Januar 1971
-
-Im Namen des Regierungsrates Der Schultheiss: Muheim Der Staatsschreiber: Krieger
-
-<sup>18</sup> <sup>Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).</sup>
+#### § 15 <a id="art-15"></a>
