@@ -4,45 +4,33 @@ nr: "820b"
 title: "Reglement über die Rechte und Pflichten der Patientinnen und Patienten des Luzerner Kantonsspitals"
 short: "Patientenreglement LUKS"
 link: "https://www.lexfind.ch/fe/de/tol/11142"
-version_date: "2008-01-01"
+version_date: "2011-03-01"
 type: "Reglement"
 in_force_since: "1969-01-01"
 source_format: "pdf"
 ---
 
-| SRL-Nummer | 820b Reglement über die Rechte und Pflichten der Patientinnen und Patienten des |
-|---|---|
-| Titel | Luzerner Kantonsspitals (Patientenreglement LUKS) |
-| Abkürzung |  |
-| Datum | 20. November 2007 |
-| Inkrafttreten | 1. Januar 2008 |
-| Fundstelle | G 2007 594 |
-| Änderungen |  |
-| Rechtstext | HTML PDF (162KB) |
+# Nr. 820b Reglement über die Rechte und Pflichten der Patientinnen und Patienten des Luzerner Kantonsspitals (Patientenreglement LUKS) 
 
-# SRL Nr. 820b
-
-## Reglement über die Rechte und Pflichten der Patientinnen und Patienten des Luzerner Kantonsspitals (Patientenreglement LUKS) 
-
-## vom 20. November 2007*
+## vom 20. November 2007 * (Stand 1. März 2011)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_märz_2011-1] ,
 
 beschliesst:
 
-[^vom_20_november_2007-1]: SRL Nr. 800a
+[^vom_20_november_2007_stand_1_märz_2011-1]: SRL Nr. 800a
 
 ## I. Allgemeines
 
-### § 1 Geltungsbereich <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
-Das Reglement regelt die Rechte und Pflichten der Patientinnen und Patienten des Luzerner Kantonsspitals.
+Geltungsbereich Das Reglement regelt die Rechte und Pflichten der Patientinnen und Patienten des Luzerner Kantonsspitals.
 
-### § 2 Patient oder Patientin <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
-Patient oder Patientin ist, wer ambulant oder stationär im Luzerner Kantonsspital in die Spitalbetriebe in Luzern, Sursee, Wolhusen oder Montana oder in ein Ambulatorium ausserhalb dieser Spitalbetriebe zur Untersuchung, Behandlung und Pflege aufgenommen wird.
+Patient oder Patientin Patient oder Patientin ist, wer ambulant oder stationär im Luzerner Kantonsspital in die Spitalbetriebe in Luzern, Sursee, Wolhusen oder Montana oder in ein Ambulatorium ausserhalb dieser Spitalbetriebe zur Untersuchung, Behandlung und Pflege aufgenommen wird.
 
 ### § 3 Nahe Angehörige <a id="art-3"></a>
 
@@ -52,19 +40,19 @@ Patient oder Patientin ist, wer ambulant oder stationär im Luzerner Kantonsspit
 
 <sup>3</sup> Ist ein fehlender Bezug des Patienten oder der Patientin zu den aufgeführten Personengruppen eindeutig bekannt, ist dies im Sinne des Patienten oder der Patientin zu berücksichtigen.
 
-### § 4 Zuständige ärztliche Person <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
-Als zuständige ärztliche Person im Sinne dieses Reglements gelten die Chef- und Co- Chefärztinnen und -ärzte sowie die Leitenden Ärztinnen und Ärzte in ihren Aufgabenbereichen. Bei ihrer Abwesenheit sind die jeweiligen Stellvertreterinnen und Stellvertreter zuständig.
+Zuständige ärztliche Person Als zuständige ärztliche Person im Sinne dieses Reglements gelten die Chef- und Co-Chefärztinnen und -ärzte sowie die Leitenden Ärztinnen und Ärzte in ihren Aufgabenbereichen. Bei ihrer Abwesenheit sind die jeweiligen Stellvertreterinnen und Stellvertreter zuständig.
 
 ### § 5 Anwendbares Recht und Gerichtsstand <a id="art-5"></a>
 
-<sup>1</sup> Auf das Rechtsverhältnis zwischen Patient oder Patientin und dem Luzerner Kantonsspital sind das Spitalgesetz, dieses Reglement, das Tarifreglement und die Hausordnungen anwendbar. Kann diesen Erlassen keine Vorschrift entnommen werden, sind die Bestimmungen des Schweizerischen Zivilgesetzbuches[^art_5-1] und des Obligationenrechts[^art_5-2] als kantonales öffentliches Recht anwendbar.
+<sup>1</sup> Auf das Rechtsverhältnis zwischen Patient oder Patientin und dem Luzerner Kantonsspital sind das Spitalgesetz, dieses Reglement, das Tarifreglement und die Hausordnungen anwendbar. Kann diesen Erlassen keine Vorschrift entnommen werden, sind die Bestimmungen des Schweizerischen Zivilgesetzbuches[^art_5-1] und des Obligationenrechts[^art_5-2]  als kantonales öffentliches Recht anwendbar.
 
-<sup>2</sup> Vorbehalten bleiben insbesondere die Bestimmungen der Strafprozessordnung[^art_5-3], des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^art_5-4], des Gesetzes über die Betreuung Erwachsener[^art_5-5] und des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)[^art_5-6].
+<sup>2</sup> Vorbehalten bleiben insbesondere die Bestimmungen der Strafprozessordnung [^art_5-3], des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^art_5-4], des Gesetzes über die Betreuung Erwachsener[^art_5-5] und des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)[^art_5-6] .
 
 <sup>3</sup> Der Gerichtsstand ist Luzern, sofern nicht zwingendes Recht einen anderen Gerichtsstand bestimmt. 3
 
-[^art_5-1]: SR 221
+[^art_5-1]: SR 210
 [^art_5-2]: SR 220
 [^art_5-3]: SRL Nr. 305
 [^art_5-4]: SRL Nr. 200. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -161,21 +149,21 @@ nahmen und Anweisungen des Personals zu halten sowie die im Luzerner Kantonsspit
 
 <sup>2</sup> Sie oder er hat dem behandelnden Spitalpersonal im Rahmen ihrer oder seiner Möglichkeiten selbständig zutreffende Informationen namentlich über Person, Gesundheitszustand und familiäre Verhältnisse anzugeben, die für die Untersuchung, Behandlung und Pflege von Bedeutung sind.
 
-### § 16 Privatsphäre und persönliche Freiheit <a id="art-16"></a>
+### § 16 <a id="art-16"></a>
 
-Sämtliche Mitarbeiterinnen und Mitarbeiter des Luzerner Kantonsspitals sind verpflichtet, die Privatsphäre der Patientinnen und Patienten zu respektieren und ihnen so viel Freiheit zu belassen, wie es der Spitalbetrieb und die Sicherheit für Spital, Patientinnen und Patienten sowie Mitpatientinnen und -patienten erlauben.
+Privatsphäre und persönliche Freiheit Sämtliche Mitarbeiterinnen und Mitarbeiter des Luzerner Kantonsspitals sind verpflichtet, die Privatsphäre der Patientinnen und Patienten zu respektieren und ihnen so viel Freiheit zu belassen, wie es der Spitalbetrieb und die Sicherheit für Spital, Patientinnen und Patienten sowie Mitpatientinnen und -patienten erlauben.
 
-### § 17 Körperlicher Zwang <a id="art-17"></a>
+### § 17 <a id="art-17"></a>
 
-Körperlicher Zwang ist nur in Notfällen und gemäss den Vorschriften über den fürsorgerischen Freiheitsentzug zulässig. Die Anwendung von körperlichem Zwang ist zu protokollieren. Die Aufzeichnungen sollen über Grund, Dauer und Massnahmen Aufschluss geben.
+Körperlicher Zwang Körperlicher Zwang ist nur in Notfällen und gemäss den Vorschriften über den fürsorgerischen Freiheitsentzug zulässig. Die Anwendung von körperlichem Zwang ist zu protokollieren. Die Aufzeichnungen sollen über Grund, Dauer und Massnahmen Aufschluss geben.
 
-### § 18 Patientenwünsche <a id="art-18"></a>
+### § 18 <a id="art-18"></a>
 
-Patientenwünschen ist im Rahmen der medizinischen, pflegerischen und betrieblichen Möglichkeiten Rechnung zu tragen, ebenso berechtigten Wünschen der nahen Angehörigen.
+Patientenwünsche Patientenwünschen ist im Rahmen der medizinischen, pflegerischen und betrieblichen Möglichkeiten Rechnung zu tragen, ebenso berechtigten Wünschen der nahen Angehörigen.
 
-### § 19 Vertrauliche Gespräche <a id="art-19"></a>
+### § 19 <a id="art-19"></a>
 
-Der Patient oder die Patientin erhält auf seinen oder ihren Wunsch hin und im Rahmen der betrieblichen Möglichkeiten angemessen das Recht, vertrauliche Gespräche mit dem behandelnden Personal oder Dritten zu führen, welche von unbeteiligten Dritten nicht mitgehört werden können.
+Vertrauliche Gespräche Der Patient oder die Patientin erhält auf seinen oder ihren Wunsch hin und im Rahmen der betrieblichen Möglichkeiten angemessen das Recht, vertrauliche Gespräche mit dem behandelnden Personal oder Dritten zu führen, welche von unbeteiligten Dritten nicht mitgehört werden können.
 
 ### § 20 Seelsorge <a id="art-20"></a>
 
@@ -183,9 +171,9 @@ Der Patient oder die Patientin erhält auf seinen oder ihren Wunsch hin und im R
 
 <sup>2</sup> Die Seelsorgerin oder der Seelsorger darf den Patienten oder die Patientin nicht betreuen, wenn die Patientin oder der Patient dies ausdrücklich ablehnt. Die Seelsorgerin oder der Seelsorger hat den Spitalbetrieb zu berücksichtigen. 7
 
-### § 21 Sozialdienst <a id="art-21"></a>
+### § 21 <a id="art-21"></a>
 
-Gerät der Patient oder die Patientin infolge des Spitalaufenthaltes in familiäre, berufliche, finanzielle oder andere Probleme, kann sie oder er die Hilfe des Sozialdienstes des Luzerner Kantonsspitals in Anspruch nehmen.
+Sozialdienst Gerät der Patient oder die Patientin infolge des Spitalaufenthaltes in familiäre, berufliche, finanzielle oder andere Probleme, kann sie oder er die Hilfe des Sozialdienstes des Luzerner Kantonsspitals in Anspruch nehmen.
 
 ### § 22 Besuche <a id="art-22"></a>
 
@@ -201,9 +189,9 @@ Gerät der Patient oder die Patientin infolge des Spitalaufenthaltes in familiä
 
 <sup>2</sup> Der Patient oder die Patientin ist von der zuständigen ärztlichen Person vorgängig über die Massnahme zu informieren. Er oder sie hat das Recht, die Massnahme innert 24 Stunden durch die Direktion überprüfen zu lassen.
 
-### § 24 Behördlich eingewiesene Patientinnen und Patienten <a id="art-24"></a>
+### § 24 <a id="art-24"></a>
 
-Vorbehalten bleiben besondere Vorschriften über behördlich eingewiesene Patientinnen und Patienten.
+Behördlich eingewiesene Patientinnen und Patienten Vorbehalten bleiben besondere Vorschriften über behördlich eingewiesene Patientinnen und Patienten.
 
 ## V. Aufklärung
 
@@ -235,6 +223,16 @@ d. die Folgen, wenn der Patient oder die Patientin Massnahmen gemäss den Untera
 
 <sup>3</sup> Die vorgängige Aufklärung kann unterbleiben, wenn sofort gehandelt werden muss. Sie ist sobald als möglich nachzuholen. 9
 
+### § 27a[^art_27a-1] <a id="art-27a"></a>
+
+Systematische Datenweitergabe an den Krankenversicherer bei der Rechnungstellung
+
+<sup>1</sup> Aufgrund der gesetzlichen Vorgaben übermittelt das Luzerner Kantonsspital dem Krankenversicherer alle für die fakturierte Behandlungsperiode kodierten Diagnosen und Prozeduren. Die Daten werden nur für die Rechnungskontrolle verwendet. Falls der Patient oder die Patientin die Weitergabe seiner beziehungsweise ihrer Daten nur an den Vertrauensarzt wünscht, kann er beziehungsweise sie dies auf einem entsprechenden Formular vermerken.
+
+<sup>2</sup> Bei Patientinnen und Patienten, die urteilsunfähig oder nicht in der Lage sind sich zur Datenübermittlung zu äussern, erfolgt die Übermittlung der medizinischen Daten auto-matisch an den Vertrauensarzt.
+
+[^art_27a-1]: Eingefügt durch Änderung vom 27. Januar 2011, in Kraft seit dem 1. März 2011 (G 2011 54).
+
 ## VI. Einwilligung zu Untersuchung, Behandlung und Pflege 
 
 ### § 28 Einwilligung des Patienten oder der Patientin <a id="art-28"></a>
@@ -243,9 +241,9 @@ d. die Folgen, wenn der Patient oder die Patientin Massnahmen gemäss den Untera
 
 <sup>2</sup> Vorbehalten bleiben die zwangsweise angeordnete Untersuchung, Behandlung und Pflege von Patientinnen oder Patienten gestützt auf eine entsprechende gesetzliche Grundlage.
 
-### § 29 Bildaufnahmen <a id="art-29"></a>
+### § 29 <a id="art-29"></a>
 
-Bildaufnahmen, die nicht ausschliesslich Teil der Behandlungsdokumentation sind, bedürfen der ausdrücklichen Einwilligung der abgebildeten Personen.
+Bildaufnahmen Bildaufnahmen, die nicht ausschliesslich Teil der Behandlungsdokumentation sind, bedürfen der ausdrücklichen Einwilligung der abgebildeten Personen.
 
 ### § 30 <a id="art-30"></a>
 
@@ -255,7 +253,9 @@ Nicht urteilsfähige Patientinnen und Patienten mit gesetzlicher Vertretung
 
 <sup>2</sup> Auf die Zustimmung kann verzichtet werden, wenn in Notfallsituationen ein Entscheid der zustimmungsberechtigten Person nicht rechtzeitig eingeholt werden kann.
 
-<sup>3</sup> Verweigert die gesetzliche Vertretung die Zustimmung, ist diejenige der Vormundschaftsbehörde notwendig. In dringenden Fällen entscheidet die zuständige ärztliche Person, ob die Verweigerung der Zustimmung missbräuchlich ist und nicht beachtet werden muss.
+<sup>3</sup> Verweigert die gesetzliche Vertretung die Zustimmung, ist diejenige der Vormundschaftsbehörde notwendig. In dringenden Fällen entscheidet die zuständige ärztliche 10
+
+Person, ob die Verweigerung der Zustimmung missbräuchlich ist und nicht beachtet werden muss.
 
 ### § 31 <a id="art-31"></a>
 
@@ -267,7 +267,7 @@ Nicht urteilsfähige Patientinnen und Patienten ohne gesetzliche Vertretung
 
 <sup>3</sup> Grössere oder mit erheblichen Risiken verbundene Eingriffe dürfen nur vorgenommen werden, wenn eine schwere, nicht anders abwendbare Gefahr für Leben und Gesundheit des Patienten oder der Patientin vorliegt. In diesem Fall sind wenn möglich die nahen Angehörigen vorgängig anzuhören.
 
-<sup>4</sup> In Notfällen wird die Einwilligung vermutet. 10
+<sup>4</sup> In Notfällen wird die Einwilligung vermutet.
 
 ### § 32 Urteilsfähige unmündige oder entmündigte Patientinnen und Patienten <a id="art-32"></a>
 
@@ -283,7 +283,7 @@ Nicht urteilsfähige Patientinnen und Patienten ohne gesetzliche Vertretung
 
 <sup>2</sup> Die Dringlichkeit oder Notwendigkeit der Ausdehnung des Eingriffes und das Mass der Ausdehnung sind im Operationsbericht festzuhalten.
 
-<sup>3</sup> Der Patient oder die Patientin ist von der zuständigen ärztlichen Person nach dem Eingriff über die Ausdehnung des Eingriffes und deren Gründe, beispielsweise die Risiken bei einer Unterlassung, aufzuklären.
+<sup>3</sup> Der Patient oder die Patientin ist von der zuständigen ärztlichen Person nach dem Eingriff über die Ausdehnung des Eingriffes und deren Gründe, beispielsweise die Risiken bei einer Unterlassung, aufzuklären. 11
 
 ### § 34 Ablehnung von Behandlungen <a id="art-34"></a>
 
@@ -291,7 +291,7 @@ Nicht urteilsfähige Patientinnen und Patienten ohne gesetzliche Vertretung
 
 <sup>2</sup> Erfolgt der Abbruch der Behandlung entgegen dem ärztlichen Rat und nach der Aufklärung über die Risiken des Abbruchs, hat sich dies die zuständige ärztliche Person von der entscheidenden Person schriftlich bestätigen zu lassen. Kann die Unterschrift nicht eingeholt werden, ist dies in der Behandlungsdokumentation schriftlich festzuhalten.
 
-<sup>3</sup> Ärztinnen und Ärzte sowie Pflegefachpersonen sind nicht verpflichtet, verlangte Behandlungen durchzuführen, wenn sie dies aus medizinischer, therapeutischer oder pflegerischer Sicht oder aus ethischen Gründen nicht verantworten können oder wenn diese den Behandlungsgrundsätzen des Luzerner Kantonsspitals widersprechen. 11
+<sup>3</sup> Ärztinnen und Ärzte sowie Pflegefachpersonen sind nicht verpflichtet, verlangte Behandlungen durchzuführen, wenn sie dies aus medizinischer, therapeutischer oder pflegerischer Sicht oder aus ethischen Gründen nicht verantworten können oder wenn diese den Behandlungsgrundsätzen des Luzerner Kantonsspitals widersprechen.
 
 ### § 35 Patientenverfügung <a id="art-35"></a>
 
@@ -303,9 +303,9 @@ Nicht urteilsfähige Patientinnen und Patienten ohne gesetzliche Vertretung
 
 <sup>4</sup> Im Übrigen sind die entsprechenden Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zu beachten.
 
-### § 36 Benachrichtigung der Vormundschaftsbehörde <a id="art-36"></a>
+### § 36 <a id="art-36"></a>
 
-Die zuständige ärztliche Person kann die Vormundschaftsbehörde anrufen, wenn die Interessen des Patienten oder der Patientin vormundschaftliche Massnahmen nahelegen. Vorbehalten bleibt § 39 dieses Reglements.
+Benachrichtigung der Vormundschaftsbehörde Die zuständige ärztliche Person kann die Vormundschaftsbehörde anrufen, wenn die Interessen des Patienten oder der Patientin vormundschaftliche Massnahmen nahelegen. Vorbehalten bleibt § 39 dieses Reglements. 12
 
 ## VII. Behandlungsdokumentation und Information
 
@@ -313,7 +313,7 @@ Die zuständige ärztliche Person kann die Vormundschaftsbehörde anrufen, wenn 
 
 <sup>1</sup> Die zuständige ärztliche Person legt für jeden Patienten oder jede Patientin und eine Behandlungsdokumentation an und führt diese regelmässig nach.
 
-<sup>2</sup> Zur Behandlungsdokumentation gehören sämtliche Aufzeichnungen und Berichte aus Untersuchung, Behandlung und Pflege, insbesondere a. die eigenen anamnestischen Angaben, b. der klinische Status, c. die objektivierbaren Untersuchungs- und Testergebnisse, wie Röntgen-, Labor-, EKG- und EEG-Befunde, d. die Diagnose, e. die medizinischen und therapeutischen Massnahmen, f. die Pflege, g. die Aufklärung, 12
+<sup>2</sup> Zur Behandlungsdokumentation gehören sämtliche Aufzeichnungen und Berichte aus Untersuchung, Behandlung und Pflege, insbesondere a. die eigenen anamnestischen Angaben, b. der klinische Status, c. die objektivierbaren Untersuchungs- und Testergebnisse, wie Röntgen-, Labor-, EKG- und EEG-Befunde, d. die Diagnose, e. die medizinischen und therapeutischen Massnahmen, f. die Pflege, g. die Aufklärung,
 
 <sup>3</sup> Nicht Teil der Behandlungsdokumentation sind a. persönliche Notizen des behandelnden Arztes oder der behandelnden Ärztin sowie des Pflegefachpersonals, b. Angaben von Dritten oder über Dritte.
 
@@ -327,7 +327,7 @@ Die zuständige ärztliche Person kann die Vormundschaftsbehörde anrufen, wenn 
 
 <sup>2</sup> Wird eine Vollmacht geltend gemacht, muss diese immer schriftlich vorliegen und sich inhaltlich klar auf die Herausgabe bestimmter Behandlungsunterlagen beziehen.
 
-<sup>3</sup> Die Einsicht in die Behandlungsunterlagen und das Erstellen von Kopien ist in der Regel kostenfrei. Eine kostendeckende Entschädigung ist zu bezahlen, wenn damit ein unverhältnismässiger Aufwand verbunden ist.
+<sup>3</sup> Die Einsicht in die Behandlungsunterlagen und das Erstellen von Kopien ist in der Regel kostenfrei. Eine kostendeckende Entschädigung ist zu bezahlen, wenn damit ein unverhältnismässiger Aufwand verbunden ist. 13
 
 ### § 39 Auskunft und Einsicht Dritter <a id="art-39"></a>
 
@@ -339,9 +339,9 @@ Die zuständige ärztliche Person kann die Vormundschaftsbehörde anrufen, wenn 
 
 <sup>4</sup> Das Einverständnis zur Einsichtnahme in die Behandlungsunterlagen und Auskunftserteilung gegenüber den nahen Angehörigen bei urteilsunfähigen Patientinnen und Patienten kann vermutet werden, solange keine klaren Hinweise dagegen sprechen.
 
-### § 40 Einschränkung des Einsichtsrechts <a id="art-40"></a>
+### § 40 <a id="art-40"></a>
 
-Das Einsichtsrecht des Patienten oder der Patientin kann aufgrund eines schutzwürdigen Interesses Dritter oder des behandelnden Personals eingeschränkt werden. 13
+Einschränkung des Einsichtsrechts Das Einsichtsrecht des Patienten oder der Patientin kann aufgrund eines schutzwürdigen Interesses Dritter oder des behandelnden Personals eingeschränkt werden.
 
 ### § 41 Nachbehandlung <a id="art-41"></a>
 
@@ -357,7 +357,7 @@ Das Einsichtsrecht des Patienten oder der Patientin kann aufgrund eines schutzw�
 
 <sup>3</sup> Vorbehalten bleiben längere Fristen namentlich aufgrund von Strafrechtsbestimmungen oder des Jugendschutzes.
 
-<sup>4</sup> Behandlungsunterlagen von besonderem medizinischem oder historischem Interesse sowie Unterlagen, die über Behandlungen erstellt wurden, deren Risiken sich nach dem gewöhnlichen Lauf der Dinge erst später auswirken, können länger aufbewahrt werden.
+<sup>4</sup> Behandlungsunterlagen von besonderem medizinischem oder historischem Interesse sowie Unterlagen, die über Behandlungen erstellt wurden, deren Risiken sich nach dem gewöhnlichen Lauf der Dinge erst später auswirken, können länger aufbewahrt werden. 14
 
 <sup>5</sup> Während der gesamten Aufbewahrungsdauer bleibt das Einsichtsrecht des Patienten oder der Patientin in die Behandlungsdokumentation gewahrt.
 
@@ -371,21 +371,21 @@ Das Einsichtsrecht des Patienten oder der Patientin kann aufgrund eines schutzw�
 
 <sup>3</sup> Insbesondere für wissenschaftliche Zwecke und Planungszwecke dürfen anonymisierte Daten, die keine Rückschlüsse auf die Person der Patientinnen und Patienten zulassen, auch ohne deren Zustimmung bearbeitet oder weitergegeben werden.
 
-<sup>4</sup> Die zuständige ärztliche Person entscheidet über die wissenschaftliche Auswertung der medizinischen Unterlagen. Sie entscheidet ferner unter Berücksichtigung der Datenschutzrechte des Patienten oder der Patientin, in welchem Umfang und unter welchen Bedingungen die medizinischen Unterlagen Dritten zur Einsicht überlassen werden. 14
+<sup>4</sup> Die zuständige ärztliche Person entscheidet über die wissenschaftliche Auswertung der medizinischen Unterlagen. Sie entscheidet ferner unter Berücksichtigung der Datenschutzrechte des Patienten oder der Patientin, in welchem Umfang und unter welchen Bedingungen die medizinischen Unterlagen Dritten zur Einsicht überlassen werden.
 
 <sup>5</sup> Die Direktion kann bei der Eidgenössischen Expertenkommission für das Berufsgeheimnis in der medizinischen Forschung oder bei anderen berechtigten Instanzen Freistellungen vom Datenschutz beantragen. Liegt die Bewilligung vor, dürfen Patientendaten ohne ausdrückliche Zustimmung des Patienten oder der Patientin im Rahmen der Bewilligung für wissenschaftliche Zwecke verwendet werden, sofern sich der Patient oder die Patienten nicht gegen die Verwendung ausspricht. Das Spital stellt sicher, dass die Patientinnen und Patienten über ihr Widerspruchsrecht informiert werden.
 
 <sup>6</sup> Die Bearbeitung und die Weitergabe von Daten sind zu dokumentieren.
 
-### § 44 Beschwerderecht <a id="art-44"></a>
+### § 44 <a id="art-44"></a>
 
-Über Streitigkeiten betreffend Einsichtsrecht, Berichtigung oder Ergänzung der Behandlungsdokumentation entscheidet die Direktion, sofern nicht per Gesetz eine andere Stelle zuständig ist.
+Beschwerderecht Über Streitigkeiten betreffend Einsichtsrecht, Berichtigung oder Ergänzung der Behandlungsdokumentation entscheidet die Direktion, sofern nicht per Gesetz eine andere Stelle zuständig ist.
 
 ## VIII. Unterricht
 
 ### § 45 Unterricht <a id="art-45"></a>
 
-<sup>1</sup> Als Unterricht gelten Lehrveranstaltungen, in denen Befunde an Patientinnen oder Patienten öffentlich gezeigt werden.
+<sup>1</sup> Als Unterricht gelten Lehrveranstaltungen, in denen Befunde an Patientinnen oder Patienten öffentlich gezeigt werden. 15
 
 <sup>2</sup> Nicht als Unterricht gelten Lehrveranstaltungen und Visitationen durch Fachpersonal, soweit sie vorwiegend im Behandlungsinteresse des Patienten oder der Patientin liegen.
 
@@ -399,7 +399,7 @@ Das Einsichtsrecht des Patienten oder der Patientin kann aufgrund eines schutzw�
 
 <sup>1</sup> Der Patient oder die Patientin und, falls erforderlich, die gesetzliche Vertretung müssen frühzeitig und umfassend über das Vorhaben und insbesondere die Risiken aufgeklärt werden.
 
-<sup>2</sup> Die Aufklärung ist zu dokumentieren. 15
+<sup>2</sup> Die Aufklärung ist zu dokumentieren.
 
 ### § 47 Einwilligung der Patientinnen und Patienten <a id="art-47"></a>
 
@@ -413,7 +413,9 @@ Das Einsichtsrecht des Patienten oder der Patientin kann aufgrund eines schutzw�
 
 ### § 48 Forschung <a id="art-48"></a>
 
-<sup>1</sup> Als Forschung gelten unter anderem a. Behandlungen ohne entsprechende Indikation und solche mit erkennbarer Gefährdung der Gesundheit, b. Behandlungen mit neuartigen, wissenschaftlich noch nicht abgesicherten Methoden und Mitteln, um eine Heilung oder Besserung des Gesundheitszustandes zu erreichen, c. Behandlungen mit neuartigen, wissenschaftlich noch nicht abgesicherten Methoden und Mitteln zu ausschliesslich oder vorwiegend wissenschaftlichen Zwecken, d. Tests am Menschen zur Prüfung der Verträglichkeit einer Substanz, e. weiter gehende Tests zur Prüfung insbesondere der Wirksamkeit, der Nebenwirkungen und der optimalen Dosierung von Substanzen.
+<sup>1</sup> Als Forschung gelten unter anderem a. Behandlungen ohne entsprechende Indikation und solche mit erkennbarer Gefährdung der Gesundheit, b. Behandlungen mit neuartigen, wissenschaftlich noch nicht abgesicherten Methoden und Mitteln, um eine Heilung oder Besserung des Gesundheitszustandes zu erreichen, c. Behandlungen mit neuartigen, wissenschaftlich noch nicht abgesicherten Methoden und Mitteln zu ausschliesslich oder vorwiegend wissenschaftlichen Zwecken, 16
+
+d. Tests am Menschen zur Prüfung der Verträglichkeit einer Substanz, e. weiter gehende Tests zur Prüfung insbesondere der Wirksamkeit, der Nebenwirkungen und der optimalen Dosierung von Substanzen.
 
 <sup>2</sup> Forschungsuntersuchungen am Menschen bedürfen einer Bewilligung durch die kantonale Ethik-Kommission für klinische Versuche.
 
@@ -425,7 +427,7 @@ Das Einsichtsrecht des Patienten oder der Patientin kann aufgrund eines schutzw�
 
 <sup>6</sup> Für die Forschung an Toten gelten die Bestimmungen über die Obduktion.
 
-<sup>7</sup> Im Übrigen sind die Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zu beachten. 16
+<sup>7</sup> Im Übrigen sind die Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zu beachten.
 
 ### § 49 Aufklärung <a id="art-49"></a>
 
@@ -441,22 +443,22 @@ Das Einsichtsrecht des Patienten oder der Patientin kann aufgrund eines schutzw�
 
 <sup>3</sup> Die Einwilligung kann jederzeit ohne Begründung und ohne Nachteile für die Patientinnen und Patienten widerrufen werden.
 
-### § 51 Vorbehalt <a id="art-51"></a>
+### § 51 <a id="art-51"></a>
 
-Vorbehalten bleiben besondere Bestimmungen gemäss dem Bundesgesetz über Arzneimittel und Medizinprodukte[^art_51-1] (Heilmittelgesetz) und dem Bundesgesetz über die Forschung an embryonalen Stammzellen[^art_51-2] (Stammzellenforschungsgesetz).
+Vorbehalt Vorbehalten bleiben besondere Bestimmungen gemäss dem Bundesgesetz über Arzneimittel und Medizinprodukte[^art_51-1] (Heilmittelgesetz) und dem Bundesgesetz über die Forschung an embryonalen Stammzellen[^art_51-2]  (Stammzellenforschungsgesetz). 17
 
 [^art_51-1]: SR 812.21
 [^art_51-2]: SR 810.31
 
 ## X. Sterben und Sterbebegleitung
 
-### § 52 Grundsätze <a id="art-52"></a>
+### § 52 <a id="art-52"></a>
 
-Unheilbar kranke und sterbende Patientinnen und Patienten haben Anspruch auf eine angepasste Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach den Grundsätzen der Palliativmedizin und -pflege. Dabei sind die Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zu beachten.
+Grundsätze Unheilbar kranke und sterbende Patientinnen und Patienten haben Anspruch auf eine angepasste Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach den Grundsätzen der Palliativmedizin und -pflege. Dabei sind die Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zu beachten.
 
-### § 53 Todesfeststellung <a id="art-53"></a>
+### § 53 <a id="art-53"></a>
 
-Für die Todesfeststellung sind die entsprechenden Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zu beachten. 17
+Todesfeststellung Für die Todesfeststellung sind die entsprechenden Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zu beachten.
 
 ## XI. Obduktion und Organentnahme
 
@@ -470,13 +472,13 @@ Für die Todesfeststellung sind die entsprechenden Richtlinien der Schweizerisch
 
 <sup>4</sup> Vorbehalten bleiben besondere Anordnungen des Gesundheits- und Sozialdepartementes oder der Strafuntersuchungsbehörden.
 
-### § 55 Einsicht in den Obduktionsbefund <a id="art-55"></a>
+### § 55 <a id="art-55"></a>
 
-Das Einsichtsrecht in den Obduktionsbefund richtet sich nach § 39 dieses Reglements.
+Einsicht in den Obduktionsbefund Das Einsichtsrecht in den Obduktionsbefund richtet sich nach § 39 dieses Reglements.
 
-### § 56 Organentnahme <a id="art-56"></a>
+### § 56 <a id="art-56"></a>
 
-Für die Entnahme von Organen sind das eidgenössische Transplantationsgesetz[^art_56-1] und die sich darauf stützenden Erlasse massgebend.
+Organentnahme Für die Entnahme von Organen sind das eidgenössische Transplantationsgesetz[^art_56-1]  und die sich darauf stützenden Erlasse massgebend. 18
 
 [^art_56-1]: SR 810.21
 
@@ -490,15 +492,15 @@ Für die Entnahme von Organen sind das eidgenössische Transplantationsgesetz[^a
 
 <sup>3</sup> Entscheide des Spitalrates über Verwaltungsbeschwerden können mit Verwaltungsgerichtsbeschwerde angefochten werden.
 
-<sup>4</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege[^art_57-1]. 18
+<sup>4</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege[^art_57-1] .
 
 [^art_57-1]: SRL Nr. 40
 
 ## XIII. Schlussbestimmungen
 
-### § 58 Inkrafttreten <a id="art-58"></a>
+### § 58 <a id="art-58"></a>
 
-Das Reglement tritt am 1. Januar 2008 in Kraft. Es ist zu veröffentlichen.
+Inkrafttreten Das Reglement tritt am 1. Januar 2008 in Kraft. Es ist zu veröffentlichen.
 
 Luzern, 20. November 2007
 
