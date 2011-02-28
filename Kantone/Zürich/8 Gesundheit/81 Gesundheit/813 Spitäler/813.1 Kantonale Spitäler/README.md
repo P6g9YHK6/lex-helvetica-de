@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [813.14](813.14%20Gesetz%20%C3%BCber%20die%20%C3%A4rztlichen%20Zusatzhonorare.md) | Gesetz über die ärztlichen Zusatzhonorare |  | 2008-01-01 | 2008-01-01 |
 | [813.15](813.15%20Gesetz%20%C3%BCber%20das%20Universit%C3%A4tsspital%20Z%C3%BCrich%20%28USZG%29.md) | Gesetz über das Universitätsspital Zürich | USZG | 2007-01-01 | 2008-01-01 |
 | [813.151](813.151%20Statut%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28USZ-Statut%29.md) | Statut des Universitätsspitals Zürich | USZ-Statut | 2010-04-01 | 2010-04-01 |
+| [813.151.5](813.151.5%20Hausordnung%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28USZ-Hausordnung%29.md) | Hausordnung des Universitätsspitals Zürich | USZ-Hausordnung | 2011-03-01 | 2011-03-01 |
 | [813.152](813.152%20Personalreglement%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28PR-USZ%29.md) | Personalreglement des Universitätsspitals Zürich | PR-USZ | 2009-02-01 | 2010-04-01 |
 | [813.153](813.153%20Finanzreglement%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28FinReg-USZ%29.md) | Finanzreglement des Universitätsspitals Zürich | FinReg-USZ | 2010-02-01 | 2010-02-01 |
 | [813.155](813.155%20Taxordnung%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28TO%20USZ%29.md) | Taxordnung des Universitätsspitals Zürich | TO USZ | 2009-07-01 | 2009-07-01 |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -13,12 +13,11 @@
 | [551.102](551.102%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20gemeindepolizeiliche%20Aufgaben%20%28VEGPA%29.md) | Verordnung über die Entschädigung für gemeindepolizeiliche Aufgaben | VEGPA | 2006-01-01 | 2006-01-01 |
 | [551.103](551.103%20Verordnung%20%C3%BCber%20das%20Polizei-Informationssystem%20POLIS%20%28POLIS-Verordnung%29.md) | Verordnung über das Polizei-Informationssystem POLIS | POLIS-Verordnung | 2006-05-01 | 2008-10-01 |
 | [551.104](551.104%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zum%20ViCLAS-Konkordat.md) | Beschluss des Regierungsrates über den Beitritt zum ViCLAS-Konkordat |  | 2010-11-24 | 2010-11-24 |
-| [551.11](551.11%20Kantonspolizeiverordnung%20%28KapoV%29.md) | Kantonspolizeiverordnung | KapoV | 2001-01-01 | 2010-07-01 |
+| [551.11](551.11%20Kantonspolizeiverordnung%20%28KapoV%29.md) | Kantonspolizeiverordnung | KapoV | 2001-01-01 | 2011-03-01 |
 | [551.111](551.111%20Dienstreglement%20f%C3%BCr%20das%20kantonale%20Polizeikorps.md) | Dienstreglement für das kantonale Polizeikorps |  | 2006-05-01 | 2011-01-01 |
 | [551.112](551.112%20Verordnung%20%C3%BCber%20die%20erkennungsdienstliche%20Behandlung%20von%20Personen.md) | Verordnung über die erkennungsdienstliche Behandlung von Personen |  | 2006-01-01 | 2006-01-01 |
-| [551.12](551.12%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Beförderungen bei der Kantonspolizei |  | 2006-05-01 | 2009-01-01 |
-| [551.131](551.131%20Reglement%20%C3%BCber%20die%20Zulagen%20und%20Entsch%C3%A4digungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei |  | 2006-05-01 | 2009-01-01 |
-| [551.137](551.137%20Verordnung%20%C3%BCber%20die%20Kostentragung%20bei%20Krankheit%20und%20Unfall%20von%20Angeh%C3%B6rigen%E2%80%A6%20%28Heilungskostenverordnung%29.md) | Verordnung über die Kostentragung bei Krankheit und Unfall von Angehörigen der Kantonspolizei | Heilungskostenverordnung | 2006-05-01 | 2007-01-01 |
+| [551.12](551.12%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Beförderungen bei der Kantonspolizei |  | 2006-05-01 | 2011-03-01 |
+| [551.131](551.131%20Reglement%20%C3%BCber%20die%20Zulagen%20und%20Entsch%C3%A4digungen%20bei%20der%20Kantonspolizei.md) | Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei |  | 2006-05-01 | 2011-03-01 |
 | [551.171](551.171%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Schwyz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%20der%20N%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und Schwyz über die Ausübung der Autobahnpolizei auf der N 3 von der Kantonsgrenze Zürich–Schwyz beim Mühlebachtobel bis zur Kantonsgrenze Schwyz–St. Gallen beim Wildbachkanal |  | 1968-11-25 | 1968-11-25 |
 | [551.172](551.172%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und Zürich über die Ausübung der Autobahnpolizei auf der N 1 und der N 7 |  | 1976-08-10 | 1976-08-10 |
 | [551.173](551.173%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20St.%20Gallen%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und St. Gallen über die Ausübung der Autobahnpolizei auf der N 3 von der Kantonsgrenze Schwyz–St. Gallen beim Wildbachkanal bis zum Autobahnkreuz Reichenburg |  | 1975-03-25 | 1975-03-25 |
