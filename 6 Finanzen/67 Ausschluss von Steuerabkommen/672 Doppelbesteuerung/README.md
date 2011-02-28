@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [672.204](672.204%20Verordnung%20%C3%BCber%20die%20Amtshilfe%20nach%20Doppelbesteuerungsabkommen%20%28ADV%29.md) | Verordnung vom 1. September 2010 über die Amtshilfe nach Doppelbesteuerungsabkommen (ADV) | ADV | 2010-10-01 | 2010-10-01 ([AS 2010 4017](https://fedlex.data.admin.ch/eli/oc/2010/580)) |
 | [672.911.81](672.911.81%20Verordnung%20zum%20schweizerisch-s%C3%BCdafrikanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 14. November 2007 zum schweizerisch-südafrikanischen Doppelbesteuerungsabkommen |  | 2009-01-27 | 2009-01-27 ([AS 2009 867](https://fedlex.data.admin.ch/eli/oc/2009/146)) |
 | [672.913.610](672.913.610%20Verordnung%20zum%20schweizerisch-deutschen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 30. April 2003 zum schweizerisch-deutschen Doppelbesteuerungsabkommen |  | 2003-07-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
+| [672.916.3](672.916.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Österreich |  | 2011-03-01 | 2011-03-01 ([AS 2011 821](https://fedlex.data.admin.ch/eli/oc/2011/121)) |
 | [672.916.31](672.916.31%20Verordnung%20zum%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20zur%20Vermeidung%E2%80%A6%20%28Besteuerung%20von%20Grenzg%C3%A4ngern%29.md) | Verordnung vom 18. Dezember 1974 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Besteuerung von Grenzgängern) |  | 1975-01-01 | 1975-01-01 ([AS 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.924.51](672.924.51%20Verordnung%20zum%20schweizerisch-chilenischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 29. Oktober 2008 zum schweizerisch-chilenischen Doppelbesteuerungsabkommen |  | 2010-05-05 | 2010-05-05 ([AS 2010 2213](https://fedlex.data.admin.ch/eli/oc/2010/314)) |
 | [672.931.4](672.931.4%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Dänemark |  | 2010-11-22 | 2010-11-22 ([AS 2010 5937](https://fedlex.data.admin.ch/eli/oc/2010/850)) |
