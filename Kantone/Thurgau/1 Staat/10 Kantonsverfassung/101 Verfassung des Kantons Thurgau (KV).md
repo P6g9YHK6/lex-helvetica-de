@@ -4,7 +4,7 @@ nr: "101"
 title: "Verfassung des Kantons Thurgau"
 short: "KV"
 link: "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/101"
-version_date: "2011-01-01"
+version_date: "2011-03-01"
 type: "Verfassung"
 adopted: "1987-03-16"
 in_force_since: "2004-06-01"
@@ -55,7 +55,7 @@ Rückwirkende Erlasse dürfen den Einzelnen nicht zusätzlich belasten.
 
 1\) Vom Volk angenommen am 4. Dezember 1988; gewährleistet durch BB vom 4. Dezember 1989, in Kraft gesetzt auf den 1. Januar 1990.
 
-1
+2/2011 1
 
 ## B. Grundrechte
 
@@ -153,7 +153,7 @@ Im Verhältnis zu Privaten sowie bei der Verwendung personenbezogener Daten sind
 
 Der Staat haftet nach dem Gesetz für den Schaden, der durch seine Organe verursacht wird.
 
-3
+2/2011 3
 
 ## III. Volk und Staatsgewalt
 
@@ -251,7 +251,7 @@ Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate
 
 <sup>3</sup> Entscheidet sich das Volk für die Abberufung, finden innert drei Monaten Neuwahlen statt.
 
-5
+2/2011 5
 
 ### Volksinitiative
 
@@ -275,9 +275,9 @@ Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate
 
 <sup>3</sup> Der Grosse Rat entscheidet, ob er der Volksinitiative Folge geben will. Lehnt er sie ab, ist sie der Volksabstimmung zu unterbreiten.
 
-<sup>4</sup> Stellt er der Volksinitiative einen Gegenvorschlag gegenüber, ist jene Vorlage angenommen, für die sich die Mehrheit ausgesprochen hat. Der Volksinitiative und dem Gegenvorschlag kann nicht gleichzeitig zugestimmt werden.
+1)<sup>4</sup> Stellt der Grosse Rat der Volksinitiative einen Gegenvorschlag gegenüber, können die Stimmberechtigten beiden Vorlagen zustimmen. In der Stichfrage können sie angeben, welcher Vorlage sie den Vorzug geben, falls beide angenommen werden.
 
-<sup>5</sup> Werden Volksinitiative und Gegenvorschlag abgelehnt, hat sich jedoch die Mehrheit gegen das bisherige Recht ausgesprochen, ist die Vorlage, welche mehr Zustimmung gefunden hat, erneut der Volksabstimmung zu unterbreiten.
+1)<sup>5</sup> ...
 
 ### Vorschlagsrecht an den Bund
 
@@ -327,7 +327,7 @@ Mitglieder einer Behörde haben den Ausstand zu wahren, wenn sie in einer Angele
 
 1\) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011. 2) Fassung gemäss G vom 13. August 2008, gewährleistet durch BB am 18. Januar 2010, in Kraft gesetzt auf den 1. Juni 2009.
 
-7
+2/2011 7
 
 ### Amtsdauer
 
@@ -423,7 +423,7 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 1\) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011.
 
-9
+2/2011 9
 
 ## C. Regierungsrat
 
@@ -515,7 +515,7 @@ Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der Lehrk
 
 1\) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
 
-11
+2/2011 11
 
 [^art_49-1]: Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004. 
 
@@ -622,7 +622,7 @@ Das Kantonsgebiet ist in fünf Bezirke eingeteilt. Das Gesetz bestimmt deren Umf
 
 1\) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011.
 
-13
+2/2011 13
 
 <sup>3</sup> Die Schulgemeinden erfüllen die Aufgaben des Schul- und Bildungswesens. Das Gesetz regelt Stellung, Organisation und Einzugsgebiet.
 
@@ -708,7 +708,7 @@ Kanton und Gemeinden fördern die soziale Sicherheit. Sie können Vorsorge-, Fü
 
 Kanton und Gemeinden können innerhalb und ausserhalb des Kantons humanitäre Hilfe leisten.
 
-15
+2/2011 15
 
 #### Arbeit, sozialer Friede
 
@@ -818,7 +818,7 @@ Kanton und Gemeinden fördern die Erwachsenenbildung.
 
 1\) Fassung gemäss G vom 10. Februar 1999, gewährleistet durch BB am 28. Juni 2000, in Kraft gesetzt auf den 1. Oktober 2001.
 
-17
+2/2011 17
 
 #### Öffentliche Sachen, Wasserbau, Strassen
 
@@ -926,7 +926,7 @@ Kanton und Gemeinden können für Leistungen, die sie unmittelbar dem Einzelnen 
 
 <sup>2</sup> Für Voranschlag und Rechnung gilt der Grundsatz der Öffentlichkeit.
 
-19
+2/2011 19
 
 ### Finanzausgleich
 
@@ -1006,7 +1006,7 @@ Die bei Inkrafttreten dieser Verfassung vom Grossen Rat verabschiedeten Vorlagen
 
 <sup>3</sup> Die Neuordnungen gemäss den Absätzen 1 und 2 haben innert 15 Jahren nach Inkrafttreten dieser Verfassung zu erfolgen.
 
-21
+2/2011 21
 
 ### Ende der laufenden Amtsdauern
 
@@ -1026,3 +1026,5 @@ Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsdauern der Fri
 <sup>1</sup> Diese Verfassung ersetzt die Verfassung des eidgenössischen Standes Thurgau vom 28. Februar 1869.
 
 <sup>2</sup> Sie tritt nach Annahme durch das Volk und nach Gewährleistung durch die Eidgenössischen Räte auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+
+<sup>1</sup> Fassung gemäss G vom 27. Oktober 2010, in Kraft gesetzt auf den 1. März 2011. 
