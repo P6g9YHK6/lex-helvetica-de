@@ -3,7 +3,7 @@ canton: "LU"
 nr: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/950"
-version_date: "2010-04-01"
+version_date: "2011-03-01"
 type: "Verordnung"
 adopted: "2001-12-11"
 in_force_since: "2004-07-01"
@@ -12,18 +12,18 @@ source_format: "pdf"
 
 # Nr. 950 Verordnung zum Bundesgesetz über das Messwesen 
 
-## vom 11. Dezember 2001* (Stand 1. April 2010)
+## vom 11. Dezember 2001* (Stand 1. März 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^vom_11_dezember_2001_stand_1_april_2010-1], auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006[^vom_11_dezember_2001_stand_1_april_2010-2] und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005 [^vom_11_dezember_2001_stand_1_april_2010-3],[^vom_11_dezember_2001_stand_1_april_2010-4] auf Antrag des Sicherheitsdepartementes,
+gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^vom_11_dezember_2001_stand_1_märz_2011-1], auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006[^vom_11_dezember_2001_stand_1_märz_2011-2] und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005 [^vom_11_dezember_2001_stand_1_märz_2011-3],[^vom_11_dezember_2001_stand_1_märz_2011-4] auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2001_stand_1_april_2010-1]: SR 941.20
-[^vom_11_dezember_2001_stand_1_april_2010-2]: SR 941.292
-[^vom_11_dezember_2001_stand_1_april_2010-3]: SR 941.298.1
-[^vom_11_dezember_2001_stand_1_april_2010-4]: Fassung des Ingresses gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472). 
+[^vom_11_dezember_2001_stand_1_märz_2011-1]: SR 941.20
+[^vom_11_dezember_2001_stand_1_märz_2011-2]: SR 941.292
+[^vom_11_dezember_2001_stand_1_märz_2011-3]: SR 941.298.1
+[^vom_11_dezember_2001_stand_1_märz_2011-4]: Fassung des Ingresses gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472). 
 
 ## I. Organisation
 
@@ -77,10 +77,8 @@ Aufsicht Die Luzerner Polizei übt die Aufsicht und die Kontrolle über das Mess
 
 a. Transport der Messmittel zur Eichung von Wiegegeräten
 
-| bis | 20 kg | Fr. | 11.– | | |
+| bis über über | 20 kg 20 kg 50 kg | bis bis | 50 kg 100 kg | Fr. Fr. Fr. | 11.– 19.– 25.– |
 |---|---|---|---|---|---|
-| über | 20 kg | bis | 50 kg | Fr. | 19.– |
-| über | 50 kg | bis | 100 kg | Fr. | 25.– |
 | über | 100 kg | bis | 200 kg | Fr. | 35.– |
 | über | 200 kg | bis | 500 kg | Fr. | 40.– |
 | über | 500 kg | bis | 1000 kg | Fr. | 51.– |
@@ -116,8 +114,8 @@ a. Transport der Messmittel zur Eichung von Wiegegeräten
 |---|---|---|---|
 | f. | Eichung von Abgasprüfgeräten |
 | – Mitführen der Messmittel | Fr. | 35.– |
-| – Prüfgase | Fr. | 40.– |
-| – Graufiltermessgerät | Fr. | 40.– |
+| – Prüfgase | Fr. | 25.–[^art_7-3] |
+| – Graufiltermessgerät | Fr. | 25.–[^art_7-4] |
 | g. | Messmittelbenützung zur Eichung von Kehrichtwaagen | Fr. | 100.– |
 
 4
@@ -145,7 +143,7 @@ h. Eichungen nach Aufwand
 | – je weitere 100 kg zusätzlich | Fr. | 20.– |
 | – 500-kg-Gewichtstücke, pro Stück | Fr. | 50.– |
 
-- Lieferung von Messmitteln nach Aufwand gemässAbsatz 1h
+- Lieferung von Messmitteln nach Aufwand gemäss Absatz 1h
 
 | m. | Messvorschriften für Lebensmittelzähler | Fr. | 30.– |
 |---|---|---|---|
@@ -154,6 +152,8 @@ h. Eichungen nach Aufwand
 
 [^art_7-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).
 [^art_7-2]: Fassung gemäss Änderung vom 30. März 2010, in Kraft seit dem 1. April 2010 (G 2010 63).
+[^art_7-3]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. März 2011 (G 2011 45).
+[^art_7-4]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. März 2011 (G 2011 45).
 
 ## IV. Schlussbestimmungen
 
