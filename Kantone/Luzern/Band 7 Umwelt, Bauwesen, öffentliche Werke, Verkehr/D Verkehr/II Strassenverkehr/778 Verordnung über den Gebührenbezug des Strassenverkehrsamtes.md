@@ -3,7 +3,7 @@ canton: "LU"
 nr: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 link: "https://srl.lu.ch/app/de/texts_of_law/778"
-version_date: "2010-01-01"
+version_date: "2011-03-01"
 type: "Verordnung"
 adopted: "2001-10-30"
 in_force_since: "2006-05-01"
@@ -12,19 +12,19 @@ source_format: "pdf"
 
 # Nr. 778 Verordnung über den Gebührenbezug des Strassenverkehrsamtes 
 
-## vom 30. Oktober 2001* (Stand 1. Januar 2010)
+## vom 30. Oktober 2001* (Stand 1. März 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 8 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^vom_30_oktober_2001_stand_1_januar_2010-1], Artikel 62 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^vom_30_oktober_2001_stand_1_januar_2010-2], § 10 des Gesetzes über die Schiffssteuer vom 1. Dezember 1997[^vom_30_oktober_2001_stand_1_januar_2010-3], § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_30_oktober_2001_stand_1_januar_2010-4] und § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_30_oktober_2001_stand_1_januar_2010-5], auf Antrag des Sicherheitsdepartementes,
+gestützt auf § 8 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^vom_30_oktober_2001_stand_1_märz_2011-1], Artikel 62 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^vom_30_oktober_2001_stand_1_märz_2011-2], § 10 des Gesetzes über die Schiffssteuer vom 1. Dezember 1997[^vom_30_oktober_2001_stand_1_märz_2011-3], § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_30_oktober_2001_stand_1_märz_2011-4] und § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_30_oktober_2001_stand_1_märz_2011-5] , auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_30_oktober_2001_stand_1_januar_2010-1]: SRL Nr. 776
-[^vom_30_oktober_2001_stand_1_januar_2010-2]: SR 747.201
-[^vom_30_oktober_2001_stand_1_januar_2010-3]: SRL Nr. 788a
-[^vom_30_oktober_2001_stand_1_januar_2010-4]: SRL Nr. 680
-[^vom_30_oktober_2001_stand_1_januar_2010-5]: SRL Nr. 40
+[^vom_30_oktober_2001_stand_1_märz_2011-1]: SRL Nr. 776
+[^vom_30_oktober_2001_stand_1_märz_2011-2]: SR 747.201
+[^vom_30_oktober_2001_stand_1_märz_2011-3]: SRL Nr. 788a
+[^vom_30_oktober_2001_stand_1_märz_2011-4]: SRL Nr. 680
+[^vom_30_oktober_2001_stand_1_märz_2011-5]: SRL Nr. 40
 
 ## I. Allgemeine Bestimmungen
 
@@ -32,7 +32,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt die Gebühren für Amtshandlungen des Strassenverkehrsamtes im Bereich der Zulassung von Personen und Fahrzeugen zum Strassen- und Schiffsverkehr.
 
-<sup>2</sup> Für Amtshandlungen, die in der Verordnung nicht ausdrücklich erwähnt sind, gilt der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_1-1]. 2
+<sup>2</sup> Für Amtshandlungen, die in der Verordnung nicht ausdrücklich erwähnt sind, gilt der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_1-1] . 2
 
 [^art_1-1]: SRL Nr. 681. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
@@ -52,7 +52,7 @@ beschliesst:
 
 ### § 4 <a id="art-4"></a>
 
-Übrige Kosten Zu den Gebühren werden die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 sowie die Auslagen gemäss dem Gebührengesetz vom 14. September 1993[^art_4-1] in Rechnung gestellt.
+Übrige Kosten Zu den Gebühren werden die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 sowie die Auslagen gemäss dem Gebührengesetz vom 14. September 1993[^art_4-1]  in Rechnung gestellt.
 
 [^art_4-1]: SRL Nr. 680
 
@@ -88,9 +88,9 @@ beschliesst:
 
 | a. | Fahrzeugprüfungen | Fr. 160.– |
 |---|---|---|
-| b. | Schiffsprüfungen | Fr. 140.– |
+| b. Schiffsprüfungen | Fr. 140.– |
 | c. | technische Expertisen | Fr. 160.– |
-| d. | praktische Führerprüfungen, Kontrollfahrten | Fr. 120.–[^art_8-1] |
+| d. praktische Führerprüfungen, Kontrollfahrten | Fr. 120.–[^art_8-1] |
 
 <sup>2</sup> Im Minimum wird eine Viertelstunde in Rechnung gestellt.
 
@@ -104,13 +104,15 @@ beschliesst:
 
 | a. beim Einsatz eines Begleitfahrzeugs für die Abnahme einer praktischen Motorradführerprüfung | Fr.   10.–[^art_9-1] |
 |---|---|
-| b. für Segelschiffe mit Aussenbord-Verbrennungsmotor | Fr.   15.– |
+| b.  für Segelschiffe mit Aussenbord-Verbrennungsmotor | Fr.   15.– |
 | c. für Segelschiffe mit Innenbord-Verbrennungsmotor | Fr.   30.– |
 | d. für die Kontrolle von Kücheneinrichtungen, sanitären Anlagen und jedes zusätzlichen Motors | Fr.   15.– |
 
 4
 
-e. für die Schiffsführerprüfung Kat. D mit nur einem Kandidaten an Bord f. für die am Prüfungstag ausserhalb der reservierten Zeit Fr.   30.–[^art_9-2] durchgeführte Fahrzeugprüfung
+| e. für die Schiffsführerprüfung Kat. D mit nur einem Kandidaten an Bord | Fr.   30.– |
+|---|---|
+| f. für die am Prüfungstag ausserhalb der reservierten Zeit durchgeführte Fahrzeugprüfung | Fr.   30.–[^art_9-2] |
 
 <sup>2</sup> Wird die Führerprüfung, die Fahrzeug- oder Schiffsprüfung sowie die Kontrollfahrt auf Antrag ausserhalb der ordentlichen Prüfungsorte durchgeführt, wird zusätzlich zur Prüfungsgebühr ein Wegzuschlag von 10 bis höchstens 200 Franken erhoben.
 
@@ -148,8 +150,7 @@ Theorieprüfungen Für die Theorieprüfungen sind folgende Gebühren zu entricht
 | – Basistheorie pro Person | Fr.   30.– |
 |---|---|
 | – Zusatztheorie pro Person | Fr.   30.– |
-| – schriftliche Prüfung zum Erwerb des Fähigkeitsausweises für den Personen- und Gütertransport pro | Fr.   45.–[^art_14-2] |
-| Person |  |
+| – schriftliche Prüfung zum Erwerb des Fähigkeitsausweises für den Personen- und Gütertransport pro Person | Fr.   45.–[^art_14-2] |
 | b.  Einzelprüfung | Fr. 120.–[^art_14-3] |
 
 [^art_14-1]: Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
@@ -174,19 +175,18 @@ Ausfall einer Prüfung Kann eine angesetzte Prüfung wegen unentschuldigten Fern
 
 | a.  das Ausstellen eines Lernfahrausweises aller Kategorien (inkl. Gesuchsbearbeitung und Anmeldekarte zur Prüfung) | Fr.   70.–[^art_17-2] |
 |---|---|
-| b.  die Bearbeitung eines Gesuches für den Führerausweis der Spezialkategorien G und M sowie den Schiffsführerausweis | Fr.   20.– |
+| b. die Bearbeitung eines Gesuches für den Führerausweis der Spezialkategorien G und M sowie den Schiffsführerausweis | Fr.   20.– |
 | c.  das Ausstellen eines Schiffsführerausweises oder eines internationalen Führerausweises | Fr.   50.– |
+| d. den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplikat) oder Änderungen irgendwelcher Art | Fr.   30.– |
 
 6
-
-den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplikat) oder Änderungen irgendwelcher Art
 
 | e.  das erstmalige Ausstellen eines Führerausweises im Kreditkartenformat (FAK) | Fr.   50.–[^art_17-3] |
 |---|---|
 | f.  den Ersatz eines Führerausweises im Kreditkartenformat (FAK) infolge Verlusts oder Änderungen irgendwelcher Art | Fr.   30.–[^art_17-4] |
-| g.  die Umschreibung eines ausländischen Führerausweises | Fr.   90.–[^art_17-5] |
+| g. die Umschreibung eines ausländischen Führerausweises | Fr.   90.–[^art_17-5] |
 
-<sup>2</sup> Gebührenfrei sind Adressänderungen innerhalb des Kantonsgebietes, das Eintragen der Änderung der Staatsangehörigkeit, das Eintragen oder die Löschung von Auflagen sowie die freiwillige Löschung von Kategorien, ausgenommen bei gleichzeitigem Umtausch in einen FAK.
+<sup>2</sup> Gebührenfrei sind Adressänderungen innerhalb des Kantonsgebietes, das Eintragen der Änderung der Staatsangehörigkeit, das Eintragen oder die Löschung von Auflagen so- wie die freiwillige Löschung von Kategorien, ausgenommen bei gleichzeitigem Umtausch in einen FAK.
 
 [^art_17-1]: Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
 [^art_17-2]: Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).
@@ -200,14 +200,14 @@ den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplik
 
 | a.  das Ausstellen eines Fahrzeug- oder Schiffsausweises | Fr.   35.– |
 |---|---|
-| b.  das Ausstellen eines Anhangs zum Fahrzeugausweis oder eines Duplikats, den Ersatz unleserlicher Ausweise sowie Änderungen in Ausweisen auf Veranlassung des Halters oder der Halterin | Fr.   25.– |
+| b. das Ausstellen eines Anhangs zum Fahrzeugausweis oder eines Duplikats, den Ersatz unleserlicher Ausweise sowie Änderungen in Ausweisen auf Veranlassung des Halters oder der Halterin | Fr.   25.– |
 | c.  das Eintragen des Codes 178 «Halterwechsel verboten» zusätzlich zur Ausweisgebühr | Fr.   30.– |
-| d.  das Ausstellen eines Fahrzeugausweises oder Duplikats für Motorfahrräder mit elektrischer Tretunterstützung | Fr.   30.– |
+| d. das Ausstellen eines Fahrzeugausweises oder Duplikats für Motorfahrräder mit elektrischer Tretunterstützung | Fr.   30.– |
 | e.  das Ausstellen eines internationalen Zulassungsscheins | Fr.   20.–[^art_18-2] |
 
 <sup>2</sup> Gebührenfrei sind Adressänderungen innerhalb des Kantonsgebietes, das Eintragen der Änderung der Staatsangehörigkeit, das Eintragen (ausgenommen Code 178) oder die Löschung von Auflagen sowie die Verlängerung von befristeten Ausweisen.[^art_18-3]
 
-<sup>3</sup> Vor Bezug des Tagesausweises kann zur Sicherstellung der Unkosten bei verspäteter Rückgabe der Kontrollschilder ein Depot bis 500 Franken verlangt werden. 7
+<sup>3</sup> Vor Bezug des Tagesausweises kann zur Sicherstellung der Unkosten bei verspäteter Rückgabe der Kontrollschilder ein Depot bis 500 Franken verlangt werden.
 
 [^art_18-1]: Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
 [^art_18-2]: Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 464).
@@ -222,7 +222,8 @@ den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplik
 | b. Einzelkontrollschild, vorderes oder hinteres Schild, Schiffskontrollschild | Fr.   10.– |
 | c. Kontrollschild, Kontrollmarke für Motorfahrrad | Fr.     5.– |
 | d. Vignette für Fahrrad und gleichgestellte Fahrzeuge | Fr.     1.–[^art_19-1] |
-| 2 Die Gebühren betragen für a.  die Ausgabe hinterlegter Kontrollschilder b.  die Rücksendung eines Kontrollschilderpaares an den bisherigen Standortkanton c.  die Rücksendung eines Einzelkontrollschildes an den bisherigen Standortkanton d.  die Zustellung eines Kontrollschilderpaares per Post e.  die Zustellung eines Einzelkontrollschildes per Post f.  den Austausch der Kontrollschilder per Post | Fr.   20.– Fr.     8.– Fr.     4.– Fr.     8.– Fr.     4.– Fr.   12.–[^art_19-2] |
+|  | 7 |
+| 2 Die Gebühren betragen für a.  die Ausgabe hinterlegter Kontrollschilder b. die Rücksendung eines Kontrollschilderpaares an den bisherigen Standortkanton c.  die Rücksendung eines Einzelkontrollschildes an den bisherigen Standortkanton d. die Zustellung eines Kontrollschilderpaares per Post e.  die Zustellung eines Einzelkontrollschildes per Post f.  den Austausch der Kontrollschilder per Post | Fr.   20.– Fr.     8.– Fr.     4.– Fr.     8.– Fr.     4.– Fr.   12.–[^art_19-2] |
 
 <sup>3</sup> Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von § 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 1986[^art_19-3] beträgt 70 Franken. Sie wird nicht erhoben bei der Übertragung von Kontrollschildern infolge Geschäftsübernahme beziehungsweise Namensänderung von Firmen bei gleichbleibender Kombination Fahrzeug–Kontrollschildnummer sowie infolge Erbgangs.[^art_19-4]
 
@@ -236,7 +237,7 @@ den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplik
 
 ### § 20[^art_20-1] Kollektivfahrzeugausweise und Kollektivschiffsausweise <a id="art-20"></a>
 
-<sup>1</sup> Nach Aufwand wird die Gebühr erhoben für a. die Bearbeitung eines Gesuchs um die erstmalige oder zusätzliche Erteilung eines Kollektivfahrzeugausweises oder eines Kollektivschiffsausweises in Verbindung mit Händlerschildern, b. den Entzug der Händlerschilder bei nachträglichem Fehlen der Voraussetzungen, c. die Durchführung von periodischen Inspektionen. 8
+<sup>1</sup> Nach Aufwand wird die Gebühr erhoben für a. die Bearbeitung eines Gesuchs um die erstmalige oder zusätzliche Erteilung eines Kollektivfahrzeugausweises oder eines Kollektivschiffsausweises in Verbindung mit Händlerschildern, b. den Entzug der Händlerschilder bei nachträglichem Fehlen der Voraussetzungen, c. die Durchführung von periodischen Inspektionen.
 
 <sup>2</sup> Der Stundenansatz beträgt 130 Franken.
 
@@ -246,18 +247,22 @@ den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplik
 
 <sup>1</sup> Die Gebühren betragen für
 
-| a.  die Erstellung eines Duplikats der schriftlichen Anmeldung zur Führerprüfung | Fr.   10.– |
+| a. | die Erstellung eines Duplikats der schriftlichen Anmeldung zur | Fr.   10.– |
+|---|---|---|
+
+Führerprüfung b. …[^art_21-2] 8
+
+c. …[^art_21-3]
+
+| d. die Ausschreibung von Kontrollschildern und Ausweisen im Ripol | Fr.   20.– |
 |---|---|
-| b. …[^art_21-2] |  |
-| c. …[^art_21-3] |  |
-| d.  die Ausschreibung von Kontrollschildern und Ausweisen im Ripol | Fr.   20.– |
 | e.  den technischen Beschrieb für den Fahrzeugexport | Fr.   30.– |
 | f.  Adressnachforschungen bei unbekanntem Wohnort | Fr.   30.– |
-| g.  schriftliche Halterauskünfte gemäss Artikel 126 VZV[^art_21-4] – pro Anfrage – für jeden weiteren Halter | Fr.   10.– Fr.     2.– |
-| h.  Auskünfte an Versicherer (pro Fahrzeug) | Fr.     8.– |
+| g. schriftliche Halterauskünfte gemäss Artikel 126 VZV[^art_21-4] – pro Anfrage – für jeden weiteren Halter | Fr.   10.– Fr.     2.– |
+| h. Auskünfte an Versicherer (pro Fahrzeug) | Fr.     8.– |
 | i.  das Ausstellen der internationalen Versicherungskarte | Fr.   20.– |
 | j.  den Eignungstest nach dreimaligem Prüfungsversagen | Fr. 230.– |
-| k.  das Ausstellen der CE-Schiffsprüfungsprotokolle | Fr.   40.– |
+| k. das Ausstellen der CE-Schiffsprüfungsprotokolle | Fr.   40.– |
 | l.  das Ausstellen von ADR/SDR-Zulassungsbescheinigungen | Fr.   40.– |
 | m. die Verlängerung von ADR/SDR-Zulassungsbescheinigungen | Fr.   20.– |
 
@@ -275,7 +280,7 @@ den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplik
 
 ### § 22[^art_22-1] <a id="art-22"></a>
 
-Sonderbewilligungen Die Gebühr für die Behandlung eines Gesuchs um die Bewilligung für Sonntags- und Nachtfahrten, für Ausnahmefahrzeuge, für Ausnahmetransporte und für werkinternen Verkehr auf öffentlichen Strassen sowie für die Erneuerung einer solchen Bewilligung beträgt 50 bis 500 Franken. 9
+Sonderbewilligungen Die Gebühr für die Behandlung eines Gesuchs um die Bewilligung für Sonntags- und Nachtfahrten, für Ausnahmefahrzeuge, für Ausnahmetransporte und für werkinternen Verkehr auf öffentlichen Strassen sowie für die Erneuerung einer solchen Bewilligung beträgt 50 bis 500 Franken.
 
 [^art_22-1]: Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).
 
@@ -283,10 +288,11 @@ Sonderbewilligungen Die Gebühr für die Behandlung eines Gesuchs um die Bewilli
 
 <sup>1</sup> Für das Erteilen der Selbstabnahmebewilligung von typengeprüften neuen Fahrzeugen oder Schiffen wird folgende Gebühr erhoben:
 
-| a. erstmalige Erteilung der Bewilligung für Motorwagen und Schiffe inklusive Prüfung des Gesuchs und der Einrichtungen sowie Instruktion des Abnahmepersonals | Fr. 300.– |
-|---|---|
+| a. | erstmalige Erteilung der Bewilligung für Motorwagen und Schiffe inklusive Prüfung des Gesuchs und der Einrichtungen sowie Instruktion des Abnahmepersonals | Fr. 300.– |
+|---|---|---|
+|  | 9 |
 | b. erstmalige Erteilung der Bewilligung für Motorräder inklusive Prüfung des Gesuchs und der Einrichtungen sowie Instruktion des Abnahmepersonals | Fr. 200.– |
-| c. Änderungen der Bewilligung (andere Fahrzeugmar-Fr. 20.– bis ken, andere Berechtigte) | Fr. 100.–[^art_23-1] |
+| c.  Änderungen der Bewilligung (andere Fahrzeug-Fr. 20.– bis marken, andere Berechtigte) | Fr. 100.–[^art_23-1] |
 
 <sup>2</sup> Die Gebühr für die Kontrolle der abnahmeberechtigten Betriebe wird nach Aufwand erhoben. Der Stundenansatz beträgt 130 Franken.[^art_23-2]
 
@@ -303,42 +309,50 @@ Sonderbewilligungen Die Gebühr für die Behandlung eines Gesuchs um die Bewilli
 
 ### § 25[^art_25-1] Nautische Bewilligungen Die Gebühren betragen für <a id="art-25"></a>
 
-| a.  die Bewilligung von Standplätzen, Versuchsfahrten, Fr. 50.– bis Sondertransporten, Landungen mit Wasserflugzeugen, zum Anbringen von Schifffahrtszeichen sowie von Ausnahmen nach Artikel 163 BSV[^art_25-2] | Fr. 500.– |
-|---|---|
-| b.  die Bewilligung zum Wasserskifahren auf dem Sempachersee | Fr.   50.– |
-| c.  die jährliche Erneuerung der Bewilligung zum Wasserskifahren | Fr.   20.– |
+| a. | die Bewilligung von Standplätzen, Versuchsfahrten, Sondertransporten, Landungen mit Wasserflugzeugen, zum Anbringen von Schifffahrtszeichen sowie von Ausnahmen nach Artikel 163 BSV[^art_25-2] | Fr. 50.– bis Fr. 500.– |
+|---|---|---|
+| b. die Bewilligung für Zugschiffe zum Wasserskifahren auf dem Sempachersee (§ 32 Verordnung über die Schifffahrt[^art_25-3] ) | Fr.   50.–[^art_25-4] |
 
-10
+c. ...[^art_25-5]
 
-| die Bewilligung von Personentransporten auf Güterschiffen | Fr. 100.– |
+| d. die Bewilligung von Personentransporten auf Güterschiffen | Fr. 100.– |
 |---|---|
 | e.  die befristete Zulassung ausserkantonaler Schiffe (inkl. Vignette) | Fr.   40.– |
 | f.  die befristete Zulassung ausländischer Schiffe (inkl. Schiffskontrolle und Ausweis) | Fr. 100.– |
 
+10
+
 [^art_25-1]: Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
 [^art_25-2]: Binnenschifffahrtsverordnung vom 8. November 1978 (SR 747.201.1)
+[^art_25-3]: SRL Nr. 787
+[^art_25-4]: Fassung gemäss Verordnung über die Schifffahrt vom 18. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 87). 
+[^art_25-5]: Aufgehoben durch Verordnung über die Schifffahrt vom 18. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 87). 
 
 ### § 26 Übrige Gebühren Die Gebühren betragen für <a id="art-26"></a>
 
-| a.  die Bewilligung zur Ausbildung von Lastwagenführer-Lehrlingen | Fr.   50.–[^art_26-1] |
-|---|---|
-| b.  die Ausbildungsbescheinigung zum Einsatz im grenzüberschreitenden Güterverkehr | Fr.   50.–[^art_26-2] |
+| a. | die Bewilligung zur Ausbildung von Lastwagenführer-Lehrlingen | Fr.   50.–[^art_26-1] |
+|---|---|---|
+| b. | die Ausbildungsbescheinigung zum Einsatz im grenzüberschreitenden Güterverkehr | Fr.   50.–[^art_26-2] |
 | c.  die Erteilung einer generellen Ersatzfahrzeugbewilligung | Fr.   50.– |
 | d.  die Erteilung einer Bewilligung für die Belassung ausserkantonaler Kontrollschilder | Fr.   20.– |
 | e.  die Bewilligung zur Verwendung von Lautsprechern an Motorfahrzeugen | Fr.   20.– |
 | f.  die Bewilligung zur Eröffnung einer Fahrschule (Art. 55 Abs. 2 VZV) | Fr. 100.– |
 | g.  die Behandlung eines Gesuchs um Steuererlass oder Steuerermässigung | Fr.   50.– |
-| h.  die Kontrolle der Fahrschulen und des Verkehrskundeunterrichts | Fr. 130.–[^art_26-3] |
-| i.  die Kontrolle der praktischen Grundschulung bei den Motorrädern | Fr. 260.– |
-| j.  die Erteilung oder Änderung der Bewilligung zum Fr. 20.– bis Einbau von Fahrt- und Restwegschreibern sowie von Geschwindigkeitsbegrenzungseinrichtungen | Fr. 400.– |
-| k.  die Abgabe der Parkkarte für behinderte Personen und Organisationen, die gehbehinderte Personen befördern | Fr.   25.– |
+| h. | die Kontrolle der Fahrschulen und des Verkehrskundeunterrichts | Fr. 130.–[^art_26-3] |
+| i. | die Kontrolle der praktischen Grundschulung bei den Motorrädern | Fr. 260.– |
+| j. | die Erteilung oder Änderung der Bewilligung zum | Fr. 20.– bis Fr. 400.– |
 
-11
+Einbau von Fahrt- und Restwegschreibern sowie von Geschwindigkeitsbegrenzungseinrichtungen
+
+| k. | die Abgabe der Parkkarte für behinderte Personen und Organisationen, die gehbehinderte Personen befördern | Fr.   25.– |
+|---|---|---|
 
 - l. ...[^art_26-4]
 
 | m. | die Bescheinigung zur Befreiung von der Gurtentragpflicht | Fr.   25.–[^art_26-5] |
 |---|---|---|
+
+11
 
 [^art_26-1]: Gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27), wurde Unterabsatz a neu gefasst und ein neuer Unterabsatz b eingefügt. Die bisherigen Unterabsätze b–h wurden zu den Unterabsätzen c–i. 
 [^art_26-2]: Gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27), wurde Unterabsatz a neu gefasst und ein neuer Unterabsatz b eingefügt. Die bisherigen Unterabsätze b–h wurden zu den Unterabsätzen c–i. 
@@ -368,7 +382,7 @@ Sonderbewilligungen Die Gebühr für die Behandlung eines Gesuchs um die Bewilli
 
 ### § 29 <a id="art-29"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Gebühren im Strassenverkehrsrecht vom 21. November 1989[^art_29-1], b. Verordnung über die Gebühren im Schifffahrtsrecht vom 21. November 1989[^art_29-2]. 12
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Gebühren im Strassenverkehrsrecht vom 21. November 1989[^art_29-1] , b. Verordnung über die Gebühren im Schifffahrtsrecht vom 21. November 1989[^art_29-2] .
 
 [^art_29-1]: G 1989 358 (SRL Nr. 778)
 [^art_29-2]: G 1989 367 (SRL Nr. 791)
