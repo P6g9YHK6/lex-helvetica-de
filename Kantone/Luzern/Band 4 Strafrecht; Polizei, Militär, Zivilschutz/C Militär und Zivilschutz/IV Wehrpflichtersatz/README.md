@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [47](47%20Verordnung%20%C3%BCber%20die%20Verwaltung%20und%20Aufbewahrung%20von%20Akten%20durch%20das%20Verwaltungsgericht%E2%80%A6.md) | Verordnung über die Verwaltung und Aufbewahrung von Akten durch das Verwaltungsgericht und die seiner Aufsicht unterstellten Schätzungskommissionen |  | 2005-01-01 | 2005-01-01 |
 | [486](486%20Reglement%20%C3%BCber%20heilp%C3%A4dagogische%20Zusatzausbildungen%20an%20der%20Hochschule%20Luzern%20der%20P%C3%A4dagogischen%E2%80%A6.md) | Reglement über heilpädagogische Zusatzausbildungen an der Hochschule Luzern der Pädagogischen Hochschule Zentralschweiz |  | 2006-08-01 | 2009-03-01 |
 | [497](497%20Verordnung%20%C3%BCber%20die%20berufliche%20Weiterbildung%20und%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen.md) | Verordnung über die berufliche Weiterbildung und die Berufseinführung der Lehrpersonen |  | 2006-01-01 | 2010-01-01 |
-| [795](795%20Interkantonale%20Verordnung%20%C3%BCber%20die%20Schiffahrt%20auf%20dem%20Zugersee.md) | Interkantonale Verordnung über die Schiffahrt auf dem Zugersee |  | 1951-04-01 | 1951-04-01 |
 | [42a](42a%20Reglement%20%C3%BCber%20die%20Nebenbesch%C3%A4ftigung%20hauptamtlicher%20Verwaltungsrichterinnen%20und%20-richter.md) | Reglement über die Nebenbeschäftigung hauptamtlicher Verwaltungsrichterinnen und -richter |  | 1997-01-01 | 2008-08-01 |
 | [757a](757a%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%84nderung%20der%20Einreihung%20der%20Kantonsstrassen.md) | Grossratsbeschluss über die Änderung der Einreihung der Kantonsstrassen |  | 2007-01-01 | 2007-01-01 |
 | [757b](757b%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%84nderung%20der%20Einreihung%20der%20Kantonsstrassen.md) | Kantonsratsbeschluss über die Änderung der Einreihung der Kantonsstrassen |  | 2011-01-01 | 2011-01-01 |
