@@ -3,25 +3,25 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2010-08-01"
+version_date: "2011-03-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
 source_format: "pdf"
 ---
 
-# Nr. 409 Verordnung über die Sonderschulung 
+## Nr. 409 Verordnung über die Sonderschulung 
 
-## vom 11. Dezember 2007* (Stand 1. August 2010)
+## vom 11. Dezember 2007 * (Stand 1. März 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_august_2010-1],[^vom_11_dezember_2007_stand_1_august_2010-2] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_märz_2011-1],[^vom_11_dezember_2007_stand_1_märz_2011-2] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_august_2010-1]: SRL Nr. 400a
-[^vom_11_dezember_2007_stand_1_august_2010-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
+[^vom_11_dezember_2007_stand_1_märz_2011-1]: SRL Nr. 400a
+[^vom_11_dezember_2007_stand_1_märz_2011-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -107,7 +107,13 @@ Sonderschulung bei Sprachbehinderung Die Sonderschulung bei Sprachbehinderung is
 
 <sup>2</sup> Die Sonderschulen stellen dafür behinderungsspezifisch ausgebildetes Personal zur Verfügung.
 
-### 5
+### Präventive Massnahmen
+
+#### § 14a[^art_14a-1] <a id="art-14a"></a>
+
+Zur Vermeidung oder Aufschiebung einer Sonderschulung kann die Dienststelle Volksschulbildung präventive Massnahmen, wie zusätzliche Lektionen, Klassenhilfen oder Klassenassistenzen in Regelklassen, bewilligen.
+
+[^art_14a-1]: Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 
 #### § 15 <a id="art-15"></a>
 
@@ -155,29 +161,35 @@ Weitere Sonderschulen
 
 Durchführung der Abklärung
 
-<sup>1</sup> Der schulpsychologische Dienst führt die Abklärung selbst oder in Zusammenarbeit mit anderen Fachstellen durch.
+<sup>1</sup> Der schulpsychologische Dienst oder der Fachdienst der Dienststelle Volksschulbildung führt die Abklärung selbst oder in Zusammenarbeit mit anderen Fachstellen durch. Die Dienststelle Volksschulbildung legt die Zuständigkeiten im Abklärungsverfahren fest.[^art_20-1]
 
 <sup>2</sup> In der Abklärung wird geprüft, welche Sonderschulungsmassnahmen notwendig sind, und diese werden mit den Erziehungsberechtigten besprochen.
 
-<sup>3</sup> Nach Abschluss der Abklärung stellt der schulpsychologische Dienst, wenn möglich in Übereinstimmung mit den Erziehungsberechtigten, den Antrag für Sonderschulungsmassnahmen an die Dienststelle Volksschulbildung.
+<sup>3</sup> Nach Abschluss der Abklärung stellt der schulpsychologische Dienst oder der Fachdienst der Dienststelle Volksschulbildung, wenn möglich in Übereinstimmung mit den Erziehungsberechtigten, den Antrag für Sonderschulungsmassnahmen an die Dienststelle Volksschulbildung.[^art_20-2]
 
-<sup>4</sup> Im Vorschulbereich kann die Abklärung auch von heilpädagogischen Früherzieherinnen und -erziehern vorgenommen werden.[^art_20-1]
+<sup>4</sup> Im Vorschulbereich kann die Abklärung auch von heilpädagogischen Früherzieherinnen und -erziehern vorgenommen werden. [^art_20-3]
 
-[^art_20-1]: Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
+[^art_20-1]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
+[^art_20-2]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
+[^art_20-3]: Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
 
 ### § 21 <a id="art-21"></a>
 
 Entscheid
 
-<sup>1</sup> Die Dienststelle Volksschulbildung entscheidet über die Notwendigkeit der Sonderschulung, die Form dieser Schulung und die einzelnen Massnahmen gestützt auf den Abklärungsbericht des schulpsychologischen Dienstes. Sie teilt die Lernenden einer geeigneten Sonderschule zu.
+<sup>1</sup> Die Dienststelle Volksschulbildung entscheidet über die Notwendigkeit der Sonderschulung, die Form dieser Schulung und die einzelnen Massnahmen gestützt auf den Abklärungsbericht des schulpsychologischen Dienstes oder des eigenen Fachdienstes. Sie teilt die Lernenden einer geeigneten Sonderschule zu.[^art_21-1]
 
 <sup>2</sup> Die Erziehungsberechtigen sind vorgängig anzuhören.
+
+[^art_21-1]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 
 ## V. Rahmenbedingungen bei separativer Sonderschulung 
 
 ### § 22 <a id="art-22"></a>
 
 7
+
+d. Körperbehinderung e. Hörbehinderung 6 f. Sprachbehinderung 10 g. Verhaltensbehinderung 8
 
 <sup>2</sup> Die zuständige Schulleitung kann die Zahl der Lernenden für die einzelnen Klassen je nach Schweregrad der Behinderung, notwendigem Betreuungs- und Förderaufwand und Organisation der Lerngruppen unter der Bedingung reduzieren oder erhöhen, dass die durchschnittliche Klassengrösse innerhalb der Institution eingehalten wird.
 
@@ -238,13 +250,14 @@ g. bei Verhaltensbehinderung
 
 <sup>2</sup> In den Lektionen gemäss Absatz 1 sind die Pensen der Fachlehrpersonen für zusätzliche unterrichtsbezogene, pädagogische und pädagogisch-therapeutische Massnahmen, die Pensen der Klassenassistenzen, der Praktikantinnen und Praktikanten sowie die Betreuung während des Mittagessens durch Lehrpersonen inbegriffen. Für die Lernenden, die während des Mittagessens nicht durch Lehrpersonen betreut werden, werden pro Lernende und Lernenden 5 Prozent der maximal zur Verfügung stehenden Lektionen abgezogen.
 
-<sup>3</sup> Die Klassenlehrpersonen und die Fachlehrpersonen werden zu 100 Prozent, die Klassenassistenzen zu 70 Prozent und die Praktikantinnen und Praktikanten zu 40 Prozent gerechnet.
+<sup>3</sup> Die Klassenlehrpersonen und die Fachlehrpersonen werden zu 100 Prozent, die Klassenassistenzen zu 50 Prozent und die Praktikantinnen und Praktikanten zu 40 Prozent gerechnet.[^art_23-1]
 
 <sup>4</sup> Die zuständige Schulleitung kann für die einzelnen Klassen die Pensen unter der Bedingung reduzieren oder erhöhen, dass die Lehrpensen innerhalb der Institution im Durchschnitt eingehalten werden.
 
-<sup>5</sup> …[^art_23-1]
+<sup>5</sup> Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende im Einzelfall zusätzliche Pensen bewilligen.[^art_23-2]
 
-[^art_23-1]: Aufgehoben durch Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
+[^art_23-1]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
+[^art_23-2]: Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 
 ## VI. Rahmenbedingungen bei integrierter Sonderschulung 
 
@@ -288,7 +301,7 @@ Anrechenbarer Betriebsaufwand Die Eckwerte für den anrechenbaren Betriebsaufwan
 
 10
 
-[^art_29-1]: Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
+[^art_29-1]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 
 ### § 30 <a id="art-30"></a>
 
@@ -320,7 +333,7 @@ Asylsuchende oder vorläufig aufgenommene Kinder und Jugendliche Die Kosten für
 
 ### § 35 <a id="art-35"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Sonderschulung vom 21. Dezember 1999<sup>13</sup> , b. Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 1986 <sup>14</sup> , wobei § 4 erst per 1. August 2008 aufgehoben wird.
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Sonderschulung vom 21. Dezember 1999<sup>19</sup> , b. Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 1986 <sup>20</sup> , wobei § 4 erst per 1. August 2008 aufgehoben wird.
 
 ### § 36 <a id="art-36"></a>
 
@@ -330,6 +343,6 @@ Luzern, 11. Dezember 2007
 
 Im Namen des Regierungsrates Schultheiss: Yvonne Schärli-Gerig Staatsschreiber: Viktor Baumeler
 
-<sup>13</sup> <sup>G 1999 398 (SRL Nr. 409)</sup>
+<sup>19</sup> <sup>G 1999 398 (SRL Nr. 409)</sup>
 
-<sup>14</sup> <sup>G 1986 269 (SRL Nr. 415)</sup>
+<sup>20</sup> <sup>G 1986 269 (SRL Nr. 415)</sup>
