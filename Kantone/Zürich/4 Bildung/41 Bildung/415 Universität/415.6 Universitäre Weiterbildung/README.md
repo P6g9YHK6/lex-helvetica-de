@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -29,3 +29,4 @@
 | [415.629](415.629%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Parodontologie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Parodontologie an der Medizinischen Fakultät der Universität Zürich |  | 2010-06-01 | 2010-06-01 |
 | [415.631](415.631%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Postvention%20nach%20H%C3%A4uslicher%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Postvention nach Häuslicher Gewalt an der Theologischen Fakultät der Universität Zürich |  | 2010-06-01 | 2010-06-01 |
 | [415.632](415.632%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Kirchen-%20und%20Gemeindeentwicklung%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Kirchen- und Gemeindeentwicklung unter urbanen Bedingungen an der Theologischen Fakultät der Universität Zürich |  | 2010-06-01 | 2010-06-01 |
+| [415.633](415.633%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20DAS%20und%20MAS%20in%20Finance%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge DAS und MAS in Finance an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2011-03-01 | 2011-03-01 |
