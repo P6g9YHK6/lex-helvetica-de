@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [415.439.3](415.439.3%20Geb%C3%BChrenordnung%20des%20Instituts%20f%C3%BCr%20Rechtsmedizin%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Gebührenordnung des Instituts für Rechtsmedizin der Universität Zürich |  | 2003-10-01 | 2003-10-01 |
 | [415.439.4](415.439.4%20Geb%C3%BChrenordnung%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Sozial-%20und%20Pr%C3%A4ventivmedizin%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Gebührenordnung für das Institut für Sozial- und Präventivmedizin der Universität Zürich |  | 1994-04-01 | 1994-04-01 |
 | [415.439.5](415.439.5%20Geb%C3%BChrenordnung%20f%C3%BCr%20das%20Zentrum%20f%C3%BCr%20Zahn-%2C%20Mund-%20und%20Kieferheilkunde%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Gebührenordnung für das Zentrum für Zahn-, Mund- und Kieferheilkunde der Universität Zürich |  | 2002-08-01 | 2009-02-01 |
+| [415.439.6](415.439.6%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Psychotherapeutische%20Zentrum%20des%20Psychologischen%20Instituts%E2%80%A6.md) | Gebührenverordnung für das Psychotherapeutische Zentrum des Psychologischen Instituts der Universität Zürich |  | 2011-03-01 | 2011-03-01 |

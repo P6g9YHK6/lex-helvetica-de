@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [172.16](172.16%20Verordnung%20%C3%BCber%20das%20Rechtsetzungsverfahren%20in%20der%20kantonalen%20Verwaltung%20%28Rechtsetzungsverordnung%29.md) | Verordnung über das Rechtsetzungsverfahren in der kantonalen Verwaltung | Rechtsetzungsverordnung | 2001-01-01 | 2001-01-01 |
 | [172.18](172.18%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20der%20Besoldungen%20der%20Mitglieder%20des%20Regierungsrates.md) | Beschluss des Kantonsrates über die Festsetzung der Besoldungen der Mitglieder des Regierungsrates |  | 1997-01-01 | 1997-01-01 |
 | [172.311](172.311%20Verordnung%20%C3%BCber%20die%20Kantonale%20Drucksachen-%20und%20Materialzentrale%20%28KDMZ%29.md) | Verordnung über die Kantonale Drucksachen- und Materialzentrale (KDMZ) |  | 1997-01-01 | 1997-01-01 |
+| [172.4](172.4%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28WLV%29.md) | Verordnung zum Bundesgesetz über die wirtschaftliche Landesversorgung | WLV | 2011-03-01 | 2011-03-01 |
 | [172.5](172.5%20Verordnung%20%C3%BCber%20die%20zivile%20Kriegsorganisation%20des%20Kantons%20%28KFOV%29.md) | Verordnung über die zivile Kriegsorganisation des Kantons | KFOV | 2006-05-01 | 2006-05-01 |
 | [172.6](172.6%20Verordnung%20%C3%BCber%20die%20Fachstelle%20f%C3%BCr%20Gleichberechtigungsfragen%20und%20die%20Kommission%E2%80%A6.md) | Verordnung über die Fachstelle für Gleichberechtigungsfragen und die Kommission für die Gleichstellung von Frau und Mann |  | 1993-08-01 | 1993-08-01 |
 | [172.71](172.71%20Gesetz%20%C3%BCber%20die%20Auslagerung%20von%20Informatikdienstleistungen.md) | Gesetz über die Auslagerung von Informatikdienstleistungen |  | 1999-08-23 | 2008-10-01 |
