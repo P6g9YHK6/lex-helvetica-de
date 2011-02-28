@@ -4,7 +4,7 @@ nr: "25a"
 title: "Verordnung zum Registergesetz"
 short: "Registerverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/25a"
-version_date: "2010-01-01"
+version_date: "2011-03-01"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "2010-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 25a Verordnung zum Registergesetz (Registerverordnung) 
 
-## vom 27. November 2009* (Stand 1. Januar 2010)
+## vom 27. November 2009* (Stand 1. März 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes vom 25. Mai 2009[^vom_27_november_2009_stand_1_januar_2010-1] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes vom 25. Mai 2009[^vom_27_november_2009_stand_1_märz_2011-1] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_27_november_2009_stand_1_januar_2010-1]: SRL Nr. 25
+[^vom_27_november_2009_stand_1_märz_2011-1]: SRL Nr. 25
 
 ### .
 
@@ -53,7 +53,7 @@ Zugriff auf die kantonalen Register
 
 <sup>5</sup> Die Zugriffsberechtigungen werden individuell für jene Personen vergeben, die innerhalb der Stelle mit der Erfüllung der entsprechenden gesetzlich verankerten Aufgabe beauftragt sind.
 
-<sup>6</sup> Die zugriffsberechtigten Stellen tragen für die aus einem kantonalen Register bezogenen Daten die Verantwortung für die Einhaltung dieser Verordnung hinsichtlich der Zugriffsberechtigungen.
+<sup>6</sup> Die zugriffsberechtigten Stellen tragen für die aus einem kantonalen Register bezogenen Daten die Verantwortung für die Einhaltung der Vorschriften über den Datenschutz, insbesondere von § 5a des Datenschutzgesetzes vom 2. Juli 1990<sup>3</sup>, der Informatikgesetzgebung sowie dieser Verordnung hinsichtlich der Zugriffsberechtigungen.<sup>4</sup>
 
 ### 3
 
@@ -61,11 +61,15 @@ Zugriff auf die kantonalen Register
 
 Gebühren
 
-<sup>1</sup> Die zentrale Statistikstelle des Kantons erhebt für den Zugriff auf die kantonalen Register eine Gebühr. Es kommt dabei § 4 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle vom 11. Dezember 2007<sup>3</sup>  zur Anwendung.
+<sup>1</sup> Die zentrale Statistikstelle des Kantons erhebt für den Zugriff auf die kantonalen Register eine Gebühr. Es kommt dabei § 4 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle vom 11. Dezember 2007<sup>5</sup>  zur Anwendung.
+
+<sup>3</sup> <sup>SRL Nr. 38</sup>
+
+<sup>4</sup> <sup>Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 56).</sup>
+
+<sup>5</sup> <sup>SRL Nr. 28c</sup>
 
 <sup>2</sup> Stellen, die gemäss den §§ 1–3 zur Datenlieferung verpflichtet und gleichzeitig in den Anhängen 1–3 als zugriffsberechtigt aufgeführt sind, sind für diejenigen Register, an welche sie Daten liefern müssen, von der Gebühr befreit.
-
-<sup>3</sup> <sup>SRL Nr. 28c</sup>
 
 ### Datenübermittlung für die Erstzuweisung des EWID
 
@@ -87,9 +91,7 @@ Die Gemeinden übermitteln der Schweizerischen Post nach den Weisungen der zentr
 
 #### § 8 <a id="art-8"></a>
 
-4
-
-Anhang 1
+Anhang 1<sup>1</sup>
 
 Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung)
 
@@ -119,7 +121,7 @@ Merkmale (ohne Identifikatoren) <sup>Merkmalsgruppen</sup>
 | Niederlassungsgemeinde oder Aufenthaltsgemeinde | X | X | – | X | X | – | – |
 | Niederlassung oder Aufenthalt in der Gemeinde | X | X | – | X | X | – | – |
 | Bei Zuzug: Datum und Herkunftsgemeinde/-staat | X | X | X | X | X | X | – |
-| Bei Wegzug: Datum und Zielgemeinde/-staat | X | X | X | X | X | – | X |
+| Bei Wegzug: Datum und Zielgemeinde/-staat | X | X | X | X | X | X | – |
 | Name/Vorname der Eltern bei Geburt des Kindes | X | X | X | – | – | – | – |
 | Name/Vorname des Ehegatten oder eingetragenen Partners | X | X | X | – | – | – | – |
 | Geburtsort | X | X | – | – | X | – | – |
@@ -130,9 +132,7 @@ Merkmale (ohne Identifikatoren) <sup>Merkmalsgruppen</sup>
 | Feuerwehrpflicht | X | – | – | – | – | – | – |
 | – = keine Berechtigung | X = Berechtigung |
 
-5
-
-A1-2 <sup>Ereignisgruppen</sup>
+<sup>1</sup> <sup>Fassung</sup> <sup>gemäss</sup> <sup>Änderung</sup> <sup>vom</sup> <sup>1.</sup> <sup>Februar</sup> <sup>2011,</sup> <sup>in</sup> <sup>Kraft</sup> <sup>seit</sup> <sup>dem</sup> <sup>1.</sup> <sup>März</sup> <sup>2011</sup> <sup>(G</sup> <sup>2011</sup> <sup>56).</sup> A1-2
 
 Ereignisgruppen <sup>Ereignisse</sup>
 
@@ -203,9 +203,7 @@ Wechsel vormundschaftliche Massnahme
 | G | Spezial | Konfessionswechsel |
 |---|---|---|
 
-6
-
-A1-3 <sup>Zugriffsberechtigung Stellen</sup>
+A1-3
 
 | Merkmals- | Identifikatoren | Ereignis- | Raum Historie Export | Abo |
 |---|---|---|---|---|
@@ -234,7 +232,7 @@ Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 
 Bau-, Umwelt- und Wirtschaftsdepartement
 
-| M7 | – | X | – | B | KT | X | X | X |
+| M4 | – | X | – | B, E | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 DS Landwirtschaft und Wald
@@ -248,56 +246,45 @@ Geoinformation: Bewilligungs- und Koordinationszentrale
 
 Finanzdepartement
 
-| M7 | – | – | – | A, B | KT | – | – | – |
-|---|---|---|---|---|---|---|---|---|
-
-DS Finanzen
-
+| DS Finanzen | M7 | – | – | – | A, B | KT | – | – | – |
+|---|---|---|---|---|---|---|---|---|---|
 | M1 | X | X | X | A bis G | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|
 
 DS Steuern
 
 Gesundheits- und Sozialdepartement
 
-| M7 | X | – | – | B | KT | – | – | – |
+| M5 | X | – | – | B | KT | – | X | – |
 |---|---|---|---|---|---|---|---|---|
 
-DS Spitäler
+DS Gesundheit DS Lebensmittelkontrolle und Veterinärwesen:
 
-| M5 | – | – | – | B | KT | – | X | – |
+| M7 | X | X | X | A, B, D, E | KT | X | X | – |
 |---|---|---|---|---|---|---|---|---|
 
-Kantonsärztliche Dienste
+Veterinärwesen
 
-| M6 | – | – | – | B | KT | – | – | – |
-|---|---|---|---|---|---|---|---|---|
-
-DS Soziales und Gesellschaft
-
-| M4 | X | – | – | B | KT | – | – | – |
-|---|---|---|---|---|---|---|---|---|
-
-DS Wirtschaft und Arbeit (wira): Arbeitsämter (RAV)
-
-| DS wira: Stab Recht | M4 | X | – | – | B, E | KT | X | – | – |
+| DS Soziales und Gesellschaft | M6 | – | – | – | B | KT | – | – | – |
 |---|---|---|---|---|---|---|---|---|---|
-| M3 | X | – | – | B, E | KT | X | X | X |
+| M6 | – | – | – | B, E | KT | – | – | – |
 
-DS wira: Arbeitslosenkasse
+DS Soziales und Gesellschaft: Opferhilfe
 
-| M3 | X | – | – | A, B, E | KT | – | X | X |
-|---|---|---|---|---|---|---|---|---|
+| DS Wirtschaft und Arbeit (wira): Arbeitsämter (RAV) | M4 | X | – | – | B | KT | – | – | – |
+|---|---|---|---|---|---|---|---|---|---|
+| M4 | X | – | – | B, E | KT | X | – | – |
+
+DS wira: Stab Recht
+
+| DS wira: Arbeitslosenkasse | M3 | X | – | – | B, E | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|---|
+| M2 | X | – | – | A, B, D, E | KT | X | X | X |
 
 Luzerner Kantonsspital: Krebsregister
 
-| M4 | X | – | – | B, E | KT | – | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-Ausgleichskasse Luzern
-
+| Ausgleichskasse Luzern | M2 | X | X | X | B bis F | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|---|
 | M3 | X | – | – | B, E | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|
 
 IV-Stelle Luzern
 
@@ -306,9 +293,14 @@ Justiz- und Sicherheitsdepartement
 | M2 | X | X | X | A, B, E | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
-Kantonspolizei
+Luzerner Polizei
 
-| M3 | X | X | X | B, D, E | KT | X | – | – |
+| M2 | X | X | X | A, B, E, F | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|
+
+Luzerner Polizei: Kantonales Passbüro
+
+| M2 | X | X | X | B bis E | KT | X | – | – |
 |---|---|---|---|---|---|---|---|---|
 
 Amt für Migration
@@ -318,9 +310,13 @@ Amt für Migration
 
 Strassenverkehrsamt
 
-| DS Militär, Zivilschutz und Justizvollzug: Militär | M7 | X | – | – | B, D, E | KT | – | X | X |
-|---|---|---|---|---|---|---|---|---|---|
+| M7 | X | – | – | B, D, E | KT | – | X | X |
+|---|---|---|---|---|---|---|---|---|
+
+DS Militär, Zivilschutz und Justizvollzug: Militär
+
 | M7 | X | X | X | B, D, E | KT | – | X | X |
+|---|---|---|---|---|---|---|---|---|
 
 DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
 
@@ -329,7 +325,7 @@ DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
 
 Handelsregisteramt
 
-| M2 | X | – | – | B, E, F | KT | – | – | – |
+| M2 | X | – | – | A bis F | KT | X | – | – |
 |---|---|---|---|---|---|---|---|---|
 
 Regierungsstatthalter und -statthalterinnen
@@ -339,10 +335,10 @@ Regierungsstatthalter und -statthalterinnen
 
 Schlichtungsbehörde für Miete und Pacht
 
-| Staatsanwaltschaft, Amtsstatthalterämter, Jugendanwalt- | M3 | X | X | – | B, E | KT | – | – | – |
-|---|---|---|---|---|---|---|---|---|---|
+| M2 | X | X | – | B, E | KT | X | – | – |
+|---|---|---|---|---|---|---|---|---|
 
-schaft, Kantonales Untersuchungsrichteramt
+Staatsanwaltschaft
 
 | M7 | – | X | X | B, E | KT | – | – | – |
 |---|---|---|---|---|---|---|---|---|
@@ -356,23 +352,15 @@ Gerichte
 
 Obergericht
 
-| M2 | X | X | X | B, E | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|
-
-Verwaltungsgericht
-
+| Verwaltungsgericht | M2 | X | X | X | B, E | KT | X | – | – |
+|---|---|---|---|---|---|---|---|---|---|
 | M2 | X | – | – | B, E | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|
 
 Amtsgerichte, Arbeitsgericht, Kriminalgericht
 
-| M7 | X | X | X | A, B, E | KT | – | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-Grundbuchämter, Grundbuchinspektorat
-
+| Grundbuchämter, Leitung Gruppe Grundbuch | M2 | X | X | X | A, B, E | KT | – | X | X |
+|---|---|---|---|---|---|---|---|---|---|
 | M2 | X | – | – | B, E | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|
 
 Konkursämter
 
@@ -388,21 +376,19 @@ Konkursämter
 
 (5) Bezug von Ereignismeldungen gemäss Anhang A1-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
 
-(6) Raum: Gemeinden erhalten die Zugriffsberechtigung für ihr Gemeindegebiet <sup>(GD), kantonale Stellen für den ganzen Kanton (KT)</sup>
+(6) Raum: Gemeinden erhalten die Zugriffsberechtigung für ihr Gemeindegebiet (GD), kantonale Stellen für den ganzen Kanton (KT)
 
 (7) Historie: Berechtigung, bisherige Verläufe einer Person auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 
 (8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 
-(9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement 7
+(9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement Anhang 2 <sup>1</sup>
 
-Anhang 2
-
-Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz; § 4 Registerverordnung)
+Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)
 
 A2-1 <sup>Merkmalsgruppen</sup>
 
-Merkmale <sup>(ohne</sup> <sup>Identifikatoren)</sup> <sup>Merkmalsgruppen</sup>
+Merkmale (ohne Identifikatoren) <sup>Merkmalsgruppen</sup>
 
 | M1 | M2 | M3 | M4 | M5 | M6 |
 |---|---|---|---|---|---|
@@ -471,16 +457,14 @@ Wohnungen
 | Fixe Kocheinrichtung in der Wohnung | X | X | X | X | – | – |
 | Anzahl Bewohner/innen in der Wohnung | X | X | X | X | – | – |
 
-Bauprojekte <sup>und</sup> <sup>Baustatistik</sup>
+Bauprojekte und Baustatistik
 
 | Angaben zu Bauprojekten | X | – | – | – | – | – |
 |---|---|---|---|---|---|---|
 | Angaben zur Baustatistik | X | – | – | – | – | – |
 | – = keine Berechtigung | X = Berechtigung |
 
-8
-
-A2-2 Ereignisgruppen
+<sup>1</sup> <sup>Fassung</sup> <sup>gemäss</sup> <sup>Änderung</sup> <sup>vom</sup> <sup>1.</sup> <sup>Februar</sup> <sup>2011,</sup> <sup>in</sup> <sup>Kraft</sup> <sup>seit</sup> <sup>dem</sup> <sup>1.</sup> <sup>März</sup> <sup>2011</sup> <sup>(G</sup> <sup>2011</sup> <sup>56).</sup> A2-2
 
 Ereignisgruppen <sup>Ereignisse</sup>
 
@@ -523,9 +507,7 @@ Nutzungsänderung einer Wohnung
 | C | Bauprojekte | Änderung während Bauprojektphase |
 |---|---|---|
 
-9
-
-A2-3 <sup>Zugriffsberechtigung Stellen</sup>
+A2-3
 
 | Merkmals- | Ereignis- | Raum | Historie Export | Abo |
 |---|---|---|---|---|
@@ -590,34 +572,35 @@ Finanzdepartement
 | M2 | X | X | A, B | KT | X | X | X |
 |---|---|---|---|---|---|---|---|
 
-DS Steuern: Immobilienbewertung
+DS Steuern
 
 Gesundheits- und Sozialdepartement
 
 | M4 | X | X | – | KT | – | – | – |
 |---|---|---|---|---|---|---|---|
 
-IV-Stelle Luzern
+IV-Stelle Luzern DS Lebensmittelkontrolle und Veterinärwesen:
+
+| M6 | X | X | A | KT | X | X | – |
+|---|---|---|---|---|---|---|---|
+
+Veterinärwesen
 
 Justiz- und Sicherheitsdepartement
 
 | M4 | X | X | – | KT | – | – | – |
 |---|---|---|---|---|---|---|---|
 
-Kantonspolizei
+Luzerner Polizei
 
 | M4 | X | X | – | KT | – | – | – |
 |---|---|---|---|---|---|---|---|
 
 Amt für Migration
 
-| M5 | X | – | A | KT | – | X | – |
-|---|---|---|---|---|---|---|---|
-
-DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
-
+| DS Militär, Zivilschutz und Justizvollzug: Zivilschutz | M5 | X | – | A | KT | – | X | – |
+|---|---|---|---|---|---|---|---|---|
 | M4 | X | X | A, B | KT | – | – | – |
-|---|---|---|---|---|---|---|---|
 
 Schlichtungsbehörde für Miete und Pacht
 
@@ -628,11 +611,15 @@ Gebäudeversicherung Luzern
 
 Gerichte
 
-| Verwaltungsgericht | M4 | X | X | – | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|
-| M4 | X | X | A, B | KT | – | X | X |
+| M4 | X | X | – | KT | X | – | – |
+|---|---|---|---|---|---|---|---|
 
-Grundbuchämter, Grundbuchinspektorat
+Verwaltungsgericht
+
+| M4 | X | X | A, B | KT | – | X | X |
+|---|---|---|---|---|---|---|---|
+
+Grundbuchämter, Leitung Gruppe Grundbuch
 
 | M4 | X | X | A, B | KT | X | – | – |
 |---|---|---|---|---|---|---|---|
@@ -655,11 +642,9 @@ Konkursämter
 
 (7) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 
-(8) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement 10
+(8) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement Anhang 3 <sup>1</sup>
 
-Anhang 3
-
-Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz; § 4 Registerverordnung)
+Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung)
 
 A3-1 <sup>Merkmalsgruppen</sup>
 
@@ -674,7 +659,7 @@ Unternehmen
 | Name des Unternehmens | X | X | X | X | – |
 |---|---|---|---|---|---|
 | Name der rechtlichen Einheit | X | X | X | X | – |
-| Standort- und Zustelladresse | X | X | X | – | X |
+| Standort- und Zustelladresse | X | X | X | X | X |
 | Kontaktadresse, Internetadresse | X | X | X | – | – |
 | Rechtsform | X | X | X | X | – |
 | Art der wirtschaftlichen Tätigkeit (Branche) | X | X | X | X | X |
@@ -694,7 +679,7 @@ Unternehmen
 
 | Name des Betriebs | X | X | X | X | – |
 |---|---|---|---|---|---|
-| Name der rechtlichen Einheit | X | X | X | – | – |
+| Name der rechtlichen Einheit | X | X | X | X | – |
 | Standort- und Zustelladresse | X | X | X | X | X |
 | Kontaktadresse, Telefonnummer | X | X | X | X | – |
 | Rechtsform | X | X | X | X | – |
@@ -702,11 +687,7 @@ Unternehmen
 | Betriebsart | X | X | X | X | X |
 | – | – |
 | Betriebstyp | X | X | – |
-
-–
-
-| Wirtschaftlicher Status | X | X | X | X |
-|---|---|---|---|---|
+| Wirtschaftlicher Status | X | X | X | X | X |
 | Art der wirtschaftlichen Tätigkeit (Branche) | X | X | X | X | X |
 
 –
@@ -728,9 +709,7 @@ Statistische Informationen
 | Andere | X |
 | – = keine Berechtigung | X = Berechtigung |
 
-11
-
-A3-2 Ereignisgruppen
+<sup>1</sup> <sup>Fassung</sup> <sup>gemäss</sup> <sup>Änderung</sup> <sup>vom</sup> <sup>1.</sup> <sup>Februar</sup> <sup>2011,</sup> <sup>in</sup> <sup>Kraft</sup> <sup>seit</sup> <sup>dem</sup> <sup>1.</sup> <sup>März</sup> <sup>2011</sup> <sup>(G</sup> <sup>2011</sup> <sup>56).</sup> A3-2
 
 Ereignisse Ereignisgruppen
 
@@ -763,9 +742,7 @@ Namensänderung
 | C | Übrige | Änderung statistischer und technischer Merkmale |
 |---|---|---|
 
-12
-
-A3-3 <sup>Zugriffsberechtigung Stellen</sup>
+A3-3
 
 Identifikatoren Merkmals- <sup>Ereignis-</sup> Raum <sup>Historie</sup> <sup>Export</sup> <sup>Abo</sup> gruppe <sup>gruppen</sup> Stellen <sup>ENTID</sup> <sup>BURID</sup> <sup>EGID</sup>
 
@@ -790,10 +767,8 @@ Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 
 Bau-, Umwelt- und Wirtschaftsdepartement
 
-| M2 | X | X | X | A, B, C | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-DS Landwirtschaft und Wald
+| DS Landwirtschaft und Wald | M2 | X | X | X | A, B, C | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|---|
 
 DS Raumentwicklung, Wirtschaftsförderung
 
@@ -807,16 +782,20 @@ und Geoinformation (rawi): Raumplanung
 
 DS rawi: Bewilligungs- und Koordinationszentrale
 
-| DS rawi: Volkswirtschaft und Regionalentwicklung | M3 | X | X | X | A, B | KT | X | X | – |
-|---|---|---|---|---|---|---|---|---|---|
+| M3 | X | X | X | A, B | KT | X | X | – |
+|---|---|---|---|---|---|---|---|---|
+
+DS rawi: Volkswirtschaft und Regionalentwicklung
+
 | M5 | X | X | X | A, B | KT | – | X | X |
+|---|---|---|---|---|---|---|---|---|
 
 DS rawi: Geoinformation und Vermessung
 
-| X | X | X | – | KT | X | X | – |
+| X | X | X | A, B | KT | X | X | – |
 |---|---|---|---|---|---|---|---|
 
-M4 DS Umwelt und Energie
+M3 DS Umwelt und Energie
 
 | X | X | X | – | KT | – | X | – |
 |---|---|---|---|---|---|---|---|
@@ -832,27 +811,25 @@ DS Berufs- und Weiterbildung
 
 Finanzdepartement
 
-| M3 | X | X | – | A, B | KT | – | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-DS Steuern
+| DS Steuern | M3 | X | X | – | A, B | KT | – | X | X |
+|---|---|---|---|---|---|---|---|---|---|
 
 Gesundheits- und Sozialdepartement
 
 | M4 | X | X | – | A, B | KT | – | X | X |
 |---|---|---|---|---|---|---|---|---|
 
-Kantonsärztliche Dienste
+DS Gesundheit DS Lebensmittelkontrolle und Veterinärwesen:
 
 | M4 | X | X | – | A, B | KT | – | X | X |
 |---|---|---|---|---|---|---|---|---|
 
-DS Lebensmittelkontrolle und Verbraucherschutz
+Lebensmittelkontrolle DS Lebensmittelkontrolle und Veterinärwesen:
 
 | M3 | X | X | X | A, B | KT | – | X | X |
 |---|---|---|---|---|---|---|---|---|
 
-Veterinärdienst
+Veterinärwesen
 
 | M3 | X | X | – | A, B | KT | – | X | – |
 |---|---|---|---|---|---|---|---|---|
@@ -872,15 +849,15 @@ DS wira: Stab Support –
 | M3 | X | X | A, B | KT | – | – | – |
 |---|---|---|---|---|---|---|---|
 
-DS wira: Arbeitslosenkasse
+DS wira: Arbeitslosenkasse –
 
-| M3 | X | X | – | – | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|
-
-DS wira: Industrie- und Gewerbeaufsicht –
-
-| M3 | X | X | A, B | KT | – | X | X |
+| M3 | X | X | – | KT | X | – | – |
 |---|---|---|---|---|---|---|---|
+
+DS wira: Industrie- und Gewerbeaufsicht
+
+| M3 | X | X | – | A, B | KT | – | X | X |
+|---|---|---|---|---|---|---|---|---|
 
 Ausgleichskasse Luzern
 
@@ -894,7 +871,7 @@ Justiz- und Sicherheitsdepartement
 | M3 | X | X | X | A, B | KT | – | – | – |
 |---|---|---|---|---|---|---|---|---|
 
-Kantonspolizei
+Luzerner Polizei
 
 | M4 | X | X | – | A, B | KT | – | – | – |
 |---|---|---|---|---|---|---|---|---|
@@ -908,23 +885,21 @@ Strassenverkehrsamt
 
 Gerichte
 
+| Obergericht | M4 | X | X | – | – | KT | X | – | – |
+|---|---|---|---|---|---|---|---|---|---|
 | M4 | X | X | – | – | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|
-
-Obergericht
-
-| M4 | X | X | – | – | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|
 
 Verwaltungsgericht
 
 | M4 | X | X | – | A, B | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
-Grundbuchämter, Grundbuchinspektorat
+Grundbuchämter, Leitung Gruppe Grundbuch
 
-| Konkursämter | M4 | X | X | – | A, B | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|---|
+| M4 | X | X | – | A, B | KT | X | – | – |
+|---|---|---|---|---|---|---|---|---|
+
+Konkursämter
 
 – = keine Berechtigung <sup>X = Berechtigung</sup>
 
