@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
@@ -61,3 +61,4 @@
 | [0.362.380.043](0.362.380.043%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EG%29%E2%80%A6%20%282008%29.md) | Notenaustausch vom 30. Juni 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 380/2008 zur Änderung der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatenangehörige (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-10-13 | 2010-10-13 ([AS 2011 175](https://fedlex.data.admin.ch/eli/oc/2011/25)) |
 | [0.362.380.046](0.362.380.046%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282010%29.md) | Notenaustausch vom 15. Dezember 2010 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 1091/2010 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2010-12-15 | 2010-12-15 ([AS 2011 337](https://fedlex.data.admin.ch/eli/oc/2011/51)) |
 | [0.362.380.047](0.362.380.047%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282011%29.md) | Notenaustausch vom 4. Januar 2011 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 1211/2010 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-01-04 | 2011-01-04 ([AS 2011 525](https://fedlex.data.admin.ch/eli/oc/2011/77)) |
+| [0.362.380.048](0.362.380.048%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20des%20Beschlusses%202011-148-EU%E2%80%A6%20%282011%29.md) | Notenaustausch vom 31. März 2011 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Beschlusses 2011/148/EU zur Änderung der Entscheidung 2008/456/EG mit Durchführungsbestimmungen zum Aussengrenzenfonds (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-03-31 | 2011-03-31 ([AS 2011 1709](https://fedlex.data.admin.ch/eli/oc/2011/256)) |
