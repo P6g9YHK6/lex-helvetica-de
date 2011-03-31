@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [746.1](746.1%20Verordnung%20des%20Regierungsrates%20zum%20eidgen%C3%B6ssischen%20Rohrleitungsgesetz%20%28RLV%29.md) | Verordnung des Regierungsrates zum eidgenössischen Rohrleitungsgesetz | RLV | 1981-04-28 | 1981-04-28 |
+| [746.1](746.1%20Verordnung%20des%20Regierungsrates%20zur%20eidgen%C3%B6ssischen%20Rohrleitungsgesetzgebung%20%28RLV%29.md) | Verordnung des Regierungsrates zur eidgenössischen Rohrleitungsgesetzgebung | RLV | 1981-04-28 | 2011-04-01 |
