@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
+![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
 
 ## Erlasse
 
@@ -96,5 +96,6 @@
 | [790.487](790.487%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABStrickrain%C2%BB%2C%20Sissach.md) | Verordnung über das Naturschutzgebiet «Strickrain», Sissach |  | 2011-01-01 | 2011-01-01 |
 | [790.488](790.488%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBitzenhalde%C2%BB%2C%20L%C3%A4ufelfingen.md) | Verordnung über das Naturschutzgebiet «Bitzenhalde», Läufelfingen |  | 2011-01-01 | 2011-01-01 |
 | [790.489](790.489%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABVorderer%20Wisenberg%C2%BB%2C%20L%C3%A4ufelfingen.md) | Verordnung über das Naturschutzgebiet «Vorderer Wisenberg», Läufelfingen |  | 2011-01-01 | 2011-01-01 |
+| [790.490](790.490%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABL%C3%B6ffelberg-Baanholz%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Löffelberg-Baanholz», Liesberg |  | 2011-04-01 | 2011-04-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
