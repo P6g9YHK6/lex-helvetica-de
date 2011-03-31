@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 |  | 1995-01-01 | 2011-01-01 ([AS 2010 1603](https://fedlex.data.admin.ch/eli/oc/2010/229)) |
+| [747.224.111](747.224.111%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 |  | 1995-01-01 | 2011-04-01 ([AS 2011 1111](https://fedlex.data.admin.ch/eli/oc/2011/161)) |
 | [747.224.111.1](747.224.111.1%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20Rheinschifffahrtspolizeiverordnung.md) | Verordnung vom 10. Juni 1994 über die Inkraftsetzung der Rheinschifffahrtspolizeiverordnung |  | 1995-01-01 | 2008-01-01 ([AS 2007 7069](https://fedlex.data.admin.ch/eli/oc/2007/924)) |
 | [747.224.121](747.224.121%20Verordnung%20%C3%BCber%20die%20Patente%20f%C3%BCr%20die%20Schifffahrt%20auf%20dem%20Rhein%20%28Patentverordnung%20Rhein%29.md) | Verordnung vom 31. Mai 2007 über die Patente für die Schifffahrt auf dem Rhein (Patentverordnung Rhein) |  | 2008-04-01 | 2010-04-01 ([AS 2010 589](https://fedlex.data.admin.ch/eli/oc/2010/88)) |
 | [747.224.121.1](747.224.121.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Inkraftsetzung%20der%20Verordnung%20%C3%BCber%20die%20Patente%20f%C3%BCr%20die%20Schifffahrt%20auf%E2%80%A6.md) | Verordnung des UVEK vom 19. September 2007 über die Inkraftsetzung der Verordnung über die Patente für die Schifffahrt auf dem Rhein |  | 2008-04-01 | 2008-04-01 ([AS 2007 5045](https://fedlex.data.admin.ch/eli/oc/2007/706)) |
