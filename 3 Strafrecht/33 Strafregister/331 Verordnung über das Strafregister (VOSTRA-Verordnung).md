@@ -2,8 +2,8 @@
 sr: "331"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20100101/de"
-version_date: "2010-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20110401/de"
+version_date: "2011-04-01"
 type: "Verordnung des Bundesrates"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (VOSTRA-Verordnung)
 
-vom 29. September 2006 (Stand am 1. Januar 2010)
+vom 29. September 2006 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 
@@ -311,7 +311,7 @@ Die Zivilstandsämter und Einwohnerkontrollen sind verpflichtet, den eintragungs
 [^art_21-4]: SR 101 
 [^art_21-5]: Aufgehoben durch Anhang Ziff. 13 der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305). 
 [^art_21-6]: Eingefügt durch Ziff. I der V vom 14. Dez. 2007, in Kraft seit 15. Febr. 2008 (AS 2008 51). 
-[^art_21-7]: Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1). 
+[^art_21-7]: Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937). 
 [^art_21-8]: Eingefügt durch Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305). 
 
 ### Art. 22 Auszüge für Schweizer Behörden auf schriftliches Gesuch hin <a id="art-22"></a>
@@ -588,113 +588,120 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft. Anhang 1 (Art. 10 Abs. 1)
 | 6.4 | Ersuchende Behörde und Datum des Ersuchens |
 | 6.5 | Ersuchte ausländische Behörde |
 
-Anhang 2<sup>30</sup> Begnadi- <sup>gungsbe-</sup> hörden
+Anhang 2<sup>30</sup>
 
-|  | A | A | A |
-|---|---|---|---|
-| Bundessicher- dienst heits- | (BSD) |  | Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1). |
-|  | A | A | A |
-| auf schriftlichem Weg Bundes- Justiz amt für | Rechtshilfe A | A | A |
-| tungsbehör- |  |  |  |
-| Bundes, den des | Strafent- |  |  |
-| Verwal- | scheide |  |  |
-|  | fällen |  |  |
-|  | die A | E | A |
+|  |  | Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 3 der |
+|---|---|---|
+| Begnadi- gungsbehörden |  |  |
+| A | A | A |
+| Bundes- (BSD) sicher- dienst heits- |  |  |
+|  | A |  |
+| A |  | A |
+| auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für A | A | A |
+| tungsbehör- |  |  |
+| Bundes, den des Strafent- |  |  |
+| Verwalscheide |  |  |
+| fällen |  |  |
+| die A | E | A |
 
 Zivildienst Vollzugsfür den stelle
 
 ### Berechtigung zur Bearbeitung von Strafregisterdaten durch Bundesbehörden
 
-|  | A | A | A |
-|---|---|---|---|
-| Migration |  |  |  |
-| Bundes- amt für | Bürger- |  |  |
-|  | recht |  |  |
-|  | A | A | A |
-| Migration |  |  |  |
-| Bundesamt für | Ausländerbereich A | A | A |
-| Migration amt für |  |  |  |
-| Bundes- | Asylbe- |  |  |
-|  | reich |  |  |
-|  | A | A | A |
-| Nachrich- tendienst Bundes |  |  |  |
-| des | A | A | A |
-| Personensicherheitspr üfungen | zuständige VBS (IOS) Stelle des |  |  |
-| = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage Für | A | A | A |
-| Personel- Armee les der |  |  |  |
-| (J1) | A | A | A |
-| Militärjustiz |  |  |  |
-|  | A | E | A |
-| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |
-|  | A | A | A |
-
-tizbehör- Strafjusden 1. Datensatz über Personen M = Meldung ohne Abfrage
-
-|  | A | E | A |
-|---|---|---|---|
-| amt für |  |  |  |
-| Bundes- Justiz | Strafregister |  |  |
-|  | A | E | E |
-|  | Systemnummer) |  |  |
-|  | über Personen |  |  |
-| = Abfrage Datenfeldname | (fortlaufende Nummer des Datensatzes | Geburtsname, Nachname, |  |
-| Strafregister |  |  | Ehemalige |
-|  |  | Vorname |  |
-|  |  |  | Namen |
+| A | A | A |
+|---|---|---|
+|  |  | V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031). |
+| Migration |  |  |
+| Bundes- amt für Bürger- |  |  |
+| recht |  |  |
+| A | A | A |
+| Migration |  |  |
+| Bundes- Ausländerbereich amt für A | A | A |
+| Migration |  |  |
+| Bundes- amt für Asylbe- |  |  |
+| reich |  |  |
+| A | A | A |
+| Nachrich- tendienst Bundes |  |  |
+| des A | A | A |
+| sicherheits- zuständige prüfungen Prüfbehör- |  |  |
+| Personenden des  Bundes |  |  |
+| = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage |  |  |
+| Für A | A | A |
+| Personelles der  Armee |  |  |
+| (J1) A | A | A |
+| Militärjustiz |  |  |
+| A | E | A |
+| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |
+| A | A | A |
+| tizbehör- |  |  |
+| Strafjus- |  |  |
+| den |  |  |
+| M = Meldung ohne Abfrage 1. Datensatz über Personen A | E | A |
+| amt für |  |  |
+| Bundes- Strafre- Justiz gister |  |  |
+| A | E | E |
+| Systemnummer) |  |  |
+| über Personen |  |  |
+| = Abfrage (fortlaufende Nummer des  Datensatzes Datenfeldname | Geburtsname, Nachname, |  |
+| Strafregister |  | Ehemalige |
+|  | Vorname | Namen |
 
 A  E Begnadi- <sup>gungsbe-</sup> hörden
 
-|  |  | A | A | A | A | A | A | A |
-|---|---|---|---|---|---|---|---|---|
-| Bundessicher- dienst heits- | (BSD) |  |  |  |  |  |  |  |
-| A | A  A | A  A | A | A |
+| A | A | A | A | A | A | A |
+|---|---|---|---|---|---|---|
 
-auf schriftlichem Weg Bundes- Rechts- Justiz amt <sup>hilfe</sup> für
+Bundes- (BSD) sicher- <sup>dienst</sup> heits-
+
+| A | A  A | A  A | A | A |
+|---|---|---|---|---|
+
+auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für
 
 | A | A  A | A  A | A | A |
 |---|---|---|---|---|
 
 tungsbehör- Bundes,
 
-| den des |  | Strafent- |  |
+| den des Strafent- |  | | |
 |---|---|---|---|
-| Verwal- |  | scheide fällen |  |
-|  | die |  | A |
+| Verwalscheide fällen |  |
+| die | A |
 | E | E  E | E  E | E |
 
 Zivildienst Vollzugsfür den stelle
 
-|  |  | A | A | A | A | A | A | A |
-|---|---|---|---|---|---|---|---|---|
-| Migration |  |  |  |  |  |  |  |  |
-| Bundes- amt für | Bürger- |  |  |  |  |  |  |  |
-|  |  | recht |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A | A |
-| Migration |  |  |  |  |  |  |  |  |
-| Bundesamt für |  | Ausländerbereich A | A | A | A | A | A | A |
-| Migration amt für |  |  |  |  |  |  |  |  |
-| Bundes- | Asylbe- |  |  |  |  |  |  |  |
-|  |  | reich |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A | A |
-| Nachrich- tendienst Bundes |  |  |  |  |  |  |  |  |
-| des |  | A | A | A | A | A | A | A |
-| Personensi- | zuständige VBS (IOS) |
+| A | A | A | A | A | A | A |
+|---|---|---|---|---|---|---|
+| Migration |  |  |  |  |  |  |
+| Bundes- amt für Bürger- |  |  |  |  |  |  |
+| recht |  |  |  |  |  |  |
+| A | A | A | A | A | A | A |
+| Migration |  |  |  |  |  |  |
+| Bundes- Ausländerbereich amt für A | A | A | A | A | A | A |
+| Migration |  |  |  |  |  |  |
+| Bundes- amt für Asylbe- |  |  |  |  |  |  |
+| reich |  |  |  |  |  |  |
+| A | A | A | A | A | A | A |
+| Nachrich- tendienst Bundes |  |  |  |  |  |  |
+| des A | A | A | A | A | A | A |
 
-cherheitspr Stelle des üfungen Für
+sicherheits- <sup>zuständige</sup> prüfungen  <sup>Prüfbehör-</sup> Personenden des  <sup>Bundes</sup> Für
 
 | A | A  A | A  A | A | A |
 |---|---|---|---|---|
 
-Personel- Armee les der (J1)
+Personelles der  <sup>Armee</sup> (J1)
 
 | A | A  A | A  A | A | A |
 |---|---|---|---|---|
 
 Militärjustiz
 
-|  | E | E | E | E | E | E | A |
-|---|---|---|---|---|---|---|---|
-| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | A |
+|---|---|---|---|---|---|---|
+| E | E | E | E | E | E |  |
+| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |  |
 | A | A  A | A  A | A | A |
 
 tizbehör- Strafjusden A
@@ -702,282 +709,280 @@ tizbehör- Strafjusden A
 | E | E  E | E  E | E |
 |---|---|---|---|
 
-amt für Bundes- Strafre- Justiz VOSTRA-Verordnung <sup>gister</sup>
+amt für Bundes- Strafre- Justiz gister VOSTRA-Verordnung
 
 | E | E  E | E  E | E | E | |
 |---|---|---|---|---|---|
-|  | Geburtsdatum, |  | Ehepartner oder |  | (Zusatzinforma- |
+|  |  |  | Ehepartner oder |  | (Zusatzinforma- |
+| Geburtsdatum, |  |  |  |  |  |
 |  |  | Staatsangehö- | Ehepartnerin |  | Identifikation   von Personen) Bearbeitungs- |
-| Datenfeldname |  |  | Zivilstand, | ohne festen unbekannt, |  |
-
-Geschlecht  Heimatort,
-
-| -ort, -land | Wohnort Wohnsitz Adresse, | tionen zur vermerk |
-|---|---|---|
+| Datenfeldname | Geschlecht | Heimatort, | Zivilstand, | ohne festen unbekannt, |  |
+| -ort, -land |  |  |  | Wohnsitz Wohnort Adresse, | tionen zur vermerk |
 
 rigkeit  Eltern Begnadi- <sup>gungsbe-</sup> hörden
 
-|  | A | A |  | – A | A | A | A |
-|---|---|---|---|---|---|---|---|
-| Bundessicher- dienst heits- | (BSD) |  |  |  |  |  |  |
-|  | A | A | – | A | A | A | A |
-| auf schriftlichem Weg Bundes- Justiz amt für | Rechtshilfe A | A | A | A | A | A | A |
-| tungsbehör- |  |  |  |  |  |  |  |
-| Bundes, den des | Strafent- |  |  |  |  |  |  |
-| Verwal- | scheide fällen |  |  |  |  |  |  |
-|  | die A | A | A | A | A | E | E |
-| Zivildienst |  |  |  |  |  |  |  |
-| Vollzugs- |  |  |  |  |  |  |  |
-| für den stelle |  |  |  |  |  |  |  |
-|  |  | – A |  | – – | A | A | A |
-| Migration |  |  |  |  |  |  |  |
-| Bundes- amt für | Bürger- |  |  |  |  |  |  |
-|  | recht |  |  |  |  |  |  |
-|  | A | A | A | A | A | A | A |
-| Migration |  |  |  |  |  |  |  |
-| Bundesamt für | Ausländerbereich A | A | – | A | A | A | A |
-| Migration |  |  |  |  |  |  |  |
-| amt für |  |  |  |  |  |  |  |
-| Bundes- | Asylbe- |  |  |  |  |  |  |
-|  | reich |  |  |  |  |  |  |
-|  | A | A | A | A | A | A | A |
-| Nachrich- tendienst Bundes |  |  |  |  |  |  |  |
-| des | A | A | A | A | A | A | A |
-| Personensicherheitspr üfungen | zuständige VBS (IOS) Stelle des |  |  |  |  |  |  |
-| Für | A | A | A | A | A | A | A |
-| Personel- |  |  |  |  |  |  |  |
-| Armee les der |  |  |  |  |  |  |  |
-| (J1) | – | A | A | – | A | A | A |
-| Militärjustiz |  |  |  |  |  |  |  |
-|  | E | A | A | A | A | E | E |
-| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |  |  |
+| A | A |  | – A | A | A | A |
+|---|---|---|---|---|---|---|
+| Bundes- (BSD) sicher- dienst heits- |  |  |  |  |  |  |
+| A | A | – | A | A | A | A |
+| auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für A | A | A | A | A | A | A |
+| tungsbehör- |  |  |  |  |  |  |
+| Bundes, den des Strafent- |  |  |  |  |  |  |
+| Verwalscheide fällen |  |  |  |  |  |  |
+| die A | A | A | A | A | E | E |
+| Zivildienst |  |  |  |  |  |  |
+| Vollzugs- |  |  |  |  |  |  |
+| für den stelle |  |  |  |  |  |  |
+|  | – A |  | – – | A | A | A |
+| Migration |  |  |  |  |  |  |
+| Bundes- amt für Bürger- |  |  |  |  |  |  |
+| recht |  |  |  |  |  |  |
+| A | A | A | A | A | A | A |
+| Migration |  |  |  |  |  |  |
+| Bundes- Ausländerbereich amt für A | A |  | – A | A | A | A |
+| Migration |  |  |  |  |  |  |
+| Bundes- amt für Asylbe- |  |  |  |  |  |  |
+| reich |  |  |  |  |  |  |
+| A | A | A | A | A | A | A |
+| Nachrich- tendienst Bundes |  |  |  |  |  |  |
+| des A | A | A | A | A | A | A |
+| sicherheits- zuständige prüfungen Prüfbehör- |  |  |  |  |  |  |
+| Personenden des  Bundes |  |  |  |  |  |  |
+| Für A | A | A | A | A | A | A |
+| Personel- |  |  |  |  |  |  |
+| les der  Armee |  |  |  |  |  |  |
+| (J1) – | A | A | – | A | A | A |
+| Militärjustiz |  |  |  |  |  |  |
+|  | A | A | A | A |  |  |
+| E |  |  |  |  | E | E |
+| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |  |
 
 - 2. Datensatz über Falschpersonalien
 
-|  | A | A | A | A | A | A | A |
-|---|---|---|---|---|---|---|---|
-| tizbehör- |  |  |  |  |  |  |  |
-| Strafjus- |  |  |  |  |  |  |  |
-| den |  |  |  |  |  |  |  |
-|  | E | A | A | A | A | E | E |
-| amt für |  |  |  |  |  |  |  |
-| Bundes- Justiz | Strafregister |  |  |  |  |  |  |
-|  | E | A | A | A | A | E | E |
-|  | Aufenthaltsstascher Staatsan- |  | Strafverfahren ob hängiges | ausländisches ob pendentes | und der letzten Ersterfassung |  | Geburtsdatum |
-| Datenfeldname | tus ausländi- |  |  | Ersuchen an Strafregister |  |  |  |
-| Strafregister |  |  |  |  | Datum der |  |  |
-|  | gehöriger |  |  |  | Mutation | Vorname |  |
-| Angabe,   ob Urteil  Angabe, | Angabe, |
+| A | A | A | A | A | A | A |
+|---|---|---|---|---|---|---|
+| tizbehör- |  |  |  |  |  |  |
+| Strafjus- |  |  |  |  |  |  |
+| den |  |  |  |  |  |  |
+|  | A | A | A | A |  |  |
+| E |  |  |  |  | E | E |
+| amt für |  |  |  |  |  |  |
+| Bundes- Strafre- Justiz gister |  |  |  |  |  |  |
+|  | A | A | A | A |  |  |
+| E |  |  |  |  | E | E |
+|  |  |  |  | und der letzten |  |  |
+| Aufenthaltsstascher Staatsan- |  | Strafverfahren ob hängiges | ausländisches ob pendentes Strafregister | Ersterfassung |  | Geburtsdatum |
+| Datenfeldname tus ausländi- |  |  | Ersuchen an |  |  |  |
+| Strafregister |  |  |  | Datum der |  |  |
+| gehöriger |  |  |  |  | Vorname |  |
+| Angabe,   ob Urteil  Angabe, | Angabe, | Mutation |
 
 Name, Begnadi- <sup>gungsbe-</sup> hörden
 
-|  |  |  | – – |  | – – | – |
-|---|---|---|---|---|---|---|
-| Bundessicher- dienst heits- | (BSD) |  |  |  |  |  |
-|  |  |  | – – |  | – – | – |
-| auf schriftlichem Weg Bundes- Justiz amt für |  | Rechtshilfe A | A | A | A | A |
-| tungsbehör- |  |  |  |  |  |  |
-| Bundes, den des |  | Strafent- |  |  |  |  |
-| Verwal- |  | scheide fällen |  |  |  |  |
-|  | die | A | E | E | E | E |
-| Zivildienst |  |  |  |  |  |  |
-| Vollzugsfür den stelle |  |  |  |  |  |  |
-|  |  |  | – – |  | – – | – |
-| Migration |  |  |  |  |  |  |
-| Bundes- amt für | Bürger- |  |  |  |  |  |
-|  |  | recht |  |  |  |  |
-|  |  | A | A | A | A | A |
-| Migration |  |  |  |  |  |  |
-| Bundesamt für |  | Ausländerbereich | – – |  | – – | – |
-| Migration amt für |  |  |  |  |  |  |
-| Bundes- | Asylbe- |  |  |  |  |  |
-|  |  | reich |  |  |  |  |
-|  |  | A | A | A | A | A |
-| Nachrich- tendienst Bundes |  |  |  |  |  |  |
-| des |  | A | A | A | A | A |
-| Personensi- | zuständige VBS (IOS) |
-
-cherheitspr
-
-| üfungen | Stelle des |  |  |  |  |
-|---|---|---|---|---|---|
-| Für | A | A | A | A | A |
-| Personel- Armee les der |  |  |  |  |  |
-| (J1) | A | A | A | A | A |
-| Militärjustiz |  |  |  |  |  |
-|  | A | E | E | E | E |
+|  | – – |  | – – | – |
+|---|---|---|---|---|
+| Bundes- (BSD) sicher- dienst heits- |  |  |  |  |
+|  | – – |  | – – | – |
+| auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für A | A | A | A | A |
+| tungsbehör- |  |  |  |  |
+| Bundes, den des Strafent- |  |  |  |  |
+| Verwalscheide fällen |  |  |  |  |
+| die A | E | E | E | E |
+| Zivildienst |  |  |  |  |
+| Vollzugsfür den stelle |  |  |  |  |
+|  | – – |  | – – | – |
+| Migration |  |  |  |  |
+| Bundes- amt für Bürger- |  |  |  |  |
+| recht |  |  |  |  |
+| A | A | A | A | A |
+| Migration |  |  |  |  |
+| Bundes- Ausländerbereich amt für | – – |  | – – | – |
+| Migration |  |  |  |  |
+| Bundes- amt für Asylbe- |  |  |  |  |
+| reich |  |  |  |  |
+| A | A | A | A | A |
+| Nachrich- tendienst Bundes |  |  |  |  |
+| des A | A | A | A | A |
+| sicherheits- zuständige prüfungen Prüfbehör- |  |  |  |  |
+| Personenden des  Bundes |  |  |  |  |
+| Für A | A | A | A | A |
+| Personelles der  Armee |  |  |  |  |
+| (J1) A | A | A | A | A |
+| Militärjustiz |  |  |  |  |
+| A | E | E | E | E |
 
 - 3. Datensatz über hängige Strafverfahren
 
 Bundes-
 
-| mit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|
-|  |  | A | A | A | A | A |
-| tizbehör- |  |  |  |  |  |  |
-| Strafjus- |  |  |  |  |  |  |
-| den |  | A | E | E | E | E |
-| amt für |  |  |  |  |  |  |
-| Bundes- Justiz | Strafre- |  |  |  |  |  |
-| VOSTRA-Verordnung |  | gister |  |  |  |  |
-|  |  | A | E | E | E | E |
-|  |  | gemäss Ziff. 1.1 |  |  | tung verwendete  Referenzzeichen |  |
-|  |  | über Personen Nummer des | Eröffnung des | Verfahrenslei- | Verfahrenslei- Das von der | Beschuldigun- |
-| Datenfeldname |  | Datensatzes | Datum der Verfahrens | Zuständige | zuständigen |  |
-|  |  |  |  | tung |  | gen |
+| mit direktem Zugriff (online) amt für Polizei |  |  |  |  |
+|---|---|---|---|---|
+| A | A | A | A | A |
+| tizbehör- |  |  |  |  |
+| Strafjus- |  |  |  |  |
+| den |  |  |  |  |
+| A | E | E | E | E |
+| amt für |  |  |  |  |
+| Bundes- Strafre- Justiz gister |  |  |  |  |
+| VOSTRA-Verordnung |  |  |  |  |
+| A | E | E | E | E |
+| gemäss Ziff. 1.1 |  |  | tung verwendete  Referenzzeichen |  |
+| über Personen | Eröffnung des | Verfahrenslei- | Verfahrenslei- | Beschuldigun- |
+| Nummer des Datensatzes |  |  | Das von der |  |
+| Datenfeldname | Datum der Verfahrens | Zuständige | zuständigen |  |
+|  |  | tung |  |  |
+|  |  |  |  | gen |
 
 Begnadi- <sup>gungsbe-</sup> hörden
 
-|  | A | A | A | A | A |
-|---|---|---|---|---|---|
-| Bundessicher- dienst heits- | (BSD) |  |  |  |  |
-|  | A | A | A | A | A |
-| auf schriftlichem Weg Bundes- Justiz amt für | Rechtshilfe A | A | A | A | A |
-| tungsbehör- |  |  |  |  |  |
-| Bundes, den des | Strafent- |  |  |  |  |
-| Verwal- | scheide fällen |  |  |  |  |
-|  | die A | E | E | E | A |
-| Zivildienst |  |  |  |  |  |
-| Vollzugsfür den stelle |  |  |  |  |  |
-|  | A | A | A | A | A |
-| Migration |  |  |  |  |  |
-| Bundes- amt für | Bürger- |  |  |  |  |
-|  | recht |  |  |  |  |
-|  | A | A | A | A | A |
-| Migration |  |  |  |  |  |
-| Bundesamt für | Ausländerbereich A | A | A | A | A |
-| Migration amt für |  |  |  |  |  |
-| Bundes- | Asylbe- |  |  |  |  |
-|  | reich |  |  |  |  |
-|  | A | A | A | A | A |
-| Nachrich- tendienst Bundes |  |  |  |  |  |
-| des | A | A | A | A | A |
-| Personensicherheitspr üfungen | zuständige VBS (IOS) Stelle des |  |  |  |  |
-| Für | A | A | A | A | A |
-| Personel- Armee les der |  |  |  |  |  |
-| (J1) | A | A | A | A | A |
-| Militärjustiz |  |  |  |  |  |
-|  | A | E | E | E | E |
-| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |
-|  | A | A | A | A | A |
-| tizbehör- |  |  |  |  |  |
-| Strafjus- |  |  |  |  |  |
-| den | A | E | E | E | A |
+| A | A | A | A | A |
+|---|---|---|---|---|
+| Bundes- (BSD) sicher- dienst heits- |  |  |  |  |
+|  | A | A | A |  |
+| A |  |  |  | A |
+| auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für A | A | A | A | A |
+| tungsbehör- |  |  |  |  |
+| Bundes, den des Strafent- |  |  |  |  |
+| Verwalscheide fällen |  |  |  |  |
+| die A | E | E | E | A |
+| Zivildienst |  |  |  |  |
+| Vollzugsfür den stelle |  |  |  |  |
+| A | A | A | A | A |
+| Migration |  |  |  |  |
+| Bundes- amt für Bürger- |  |  |  |  |
+| recht |  |  |  |  |
+| A | A | A | A | A |
+| Migration |  |  |  |  |
+| Bundes- Ausländerbereich amt für A | A | A | A | A |
+| Migration |  |  |  |  |
+| Bundes- amt für Asylbe- |  |  |  |  |
+| reich |  |  |  |  |
+| A | A | A | A | A |
+| Nachrich- tendienst Bundes |  |  |  |  |
+| des A | A | A | A | A |
+| sicherheits- zuständige prüfungen Prüfbehör- |  |  |  |  |
+| Personenden des  Bundes |  |  |  |  |
+| Für A | A | A | A | A |
+| Personelles der  Armee |  |  |  |  |
+| (J1) A | A | A | A | A |
+| Militärjustiz |  |  |  |  |
+| A | E | E | E | E |
+| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |
+| A | A | A | A | A |
+| tizbehör- |  |  |  |  |
+| Strafjus- |  |  |  |  |
+| den A | E | E | E | A |
 
 - 4. Datensatz über Urteile
 
-amt für Bundes-
+amt für Bundes- Strafre- Justiz gister
 
-|  | Strafre- |  |  |  |  |
+| A | E | E | E | E |
+|---|---|---|---|---|
+| Systemnummer) | Eröffnungs- und | vorinstanzlichen vorinstanzliche | Referenzzeichen | Vollzugskanton (Militärurteile) |
+|  | Rechtskraftdaverurteilende |  |  |  |
+| Nummer des (fortlaufende |  |  | Das von der |  |
+| Datenfeldname |  | Urteils und | verwendete urteilenden |  |
+| Strafregister | tum sowie | Datum des |  |  |
+|  | Urteils-, Behörde | Behörde | Behörde |  |
+
+Urteils Begnadi- <sup>gungsbe-</sup> hörden
+
+| A | A | A | A | A | A |
 |---|---|---|---|---|---|
-| Justiz | gister |  |  |  |  |
-|  | A | E | E | E | E |
-|  | Systemnummer) | Eröffnungs- und | vorinstanzlichen vorinstanzliche | Referenzzeichen | Vollzugskanton (Militärurteile) |
-|  | Nummer des (fortlaufende | Rechtskraftdaverurteilende |  | Das von der |  |
-| Datenfeldname |  |  | Urteils und | verwendete urteilenden |  |
-| Strafregister |  | tum sowie | Datum des |  |  |
-|  |  | Urteils-, Behörde | Behörde | Behörde |  |
-|  | Urteils |  |  |  |  |
-
-Begnadi- <sup>gungsbe-</sup> hörden
-
-|  |  | A | A | A | A | A | A |
-|---|---|---|---|---|---|---|---|
-| Bundessicher- dienst heits- | (BSD) |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A |
-| auf schriftlichem Weg Bundes- Justiz amt für |  | Rechtshilfe A | A | A | A | A | A |
-| tungsbehör- |  |  |  |  |  |  |  |
-| Bundes, den des |  | Strafent- |  |  |  |  |  |
-| Verwal- |  | scheide fällen |  |  |  |  |  |
-|  | die | E | E | E | E | E | E |
-| Zivildienst |  |  |  |  |  |  |  |
-| Vollzugsfür den stelle |  |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A |
-| Migration |  |  |  |  |  |  |  |
-| Bundes- amt für | Bürger- |  |  |  |  |  |  |
-|  |  | recht |  |  |  |  |  |
-|  |  | A | A | A | A | A | A |
-| Migration |  |  |  |  |  |  |  |
-| Bundesamt für |  | Ausländerbereich A | A | A | A | A | A |
-| Migration amt für |  |  |  |  |  |  |  |
-| Bundes- | Asylbe- |  |  |  |  |  |  |
-|  |  | reich |  |  |  |  |  |
-|  |  | A | A | A | A | A | A |
-| Nachrich- tendienst Bundes |  |  |  |  |  |  |  |
-| des |  | A | A | A | A | A | A |
-| Personensi- | zuständige VBS (IOS) |
-
-cherheitspr
-
-| üfungen |  | Stelle des |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-| Für |  | A | A | A | A | A | A |
-| Personel- |  |  |  |  |  |  |  |
-| Armee les der |  |  |  |  |  |  |  |
-| (J1) |  | A | A | A | A | A | A |
-| Militärjustiz |  |  |  |  |  |  |  |
-|  |  | E | E | E | E | E | E |
-| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A |
-| tizbehör- |  |  |  |  |  |  |  |
-| Strafjus- |  |  |  |  |  |  |  |
-| den |  | E | E | E | E | E | E |
-| amt für |  |  |  |  |  |  |  |
-| Bundes- Justiz | Strafre- |  |  |  |  |  |  |
-| VOSTRA-Verordnung |  | gister |  |  |  |  |  |
-|  |  | E | E | E | E | E | E |
-|  |  | in contumaciam, In Anwesenheit, | Teilzusatzurteil, | Begehungsform Tatbestand und | wichtspromille | oder Zeitraum) | sowie Vollzugs- |
-|  |  |  | Gesamtstrafe |  |  | Begehungsda- | Art und Höhe |
-| Datenfeldname |  | Strafmandat |  |  | Alkoholge- | tum (Datum | Hauptstrafe teilbedingt, (unbedingt, |
-|  |  |  | Einsatz-,  Zusatz-, |  |  |  | form der bedingt) |
-
-Begnadi- <sup>gungsbe-</sup> hörden
-
-|  | A | A | A | A | A |
-|---|---|---|---|---|---|
-| Bundessicher- dienst heits- | (BSD) |  |  |  |  |
-|  | A | A | A | A | A |
-| auf schriftlichem Weg Bundes- Justiz amt für | Rechtshilfe A | A | A | A | A |
+| Bundes- (BSD) sicher- dienst heits- |  |  |  |  |  |
+| A | A | A | A | A | A |
+| auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für A | A | A | A | A | A |
 | tungsbehör- |  |  |  |  |  |
-| Bundes, den des | Strafent- |  |  |  |  |
-| Verwal- | scheide fällen |  |  |  |  |
-|  | die E | E | E | E | E |
+| Bundes, den des Strafent- |  |  |  |  |  |
+| Verwalscheide fällen |  |  |  |  |  |
+| die E | E | E | E | E | E |
 | Zivildienst |  |  |  |  |  |
-| Vollzugs- |  |  |  |  |  |
-| für den stelle |  |  |  |  |  |
-|  | A | A | A | A | A |
+| Vollzugsfür den stelle |  |  |  |  |  |
+| A | A | A | A | A | A |
 | Migration |  |  |  |  |  |
-| Bundes- amt für | Bürger- |  |  |  |  |
-|  | recht |  |  |  |  |
-|  | A | A | A | A | A |
+| Bundes- amt für Bürger- |  |  |  |  |  |
+| recht |  |  |  |  |  |
+| A | A | A | A | A | A |
 | Migration |  |  |  |  |  |
-| Bundesamt für | Ausländerbereich A | A | A | A | A |
+| Bundes- Ausländerbereich amt für A | A | A | A | A | A |
 | Migration |  |  |  |  |  |
-| amt für |  |  |  |  |  |
-| Bundes- | Asylbe- |  |  |  |  |
-|  | reich |  |  |  |  |
-|  | A | A | A | A | A |
+| Bundes- amt für Asylbe- |  |  |  |  |  |
+| reich |  |  |  |  |  |
+| A | A | A | A | A | A |
 | Nachrich- tendienst Bundes |  |  |  |  |  |
-| des | A | A | A | A | A |
-| Personensicherheitspr üfungen | zuständige VBS (IOS) Stelle des |  |  |  |  |
-| Für | A | A | A | A | A |
+| des A | A | A | A | A | A |
+| sicherheits- zuständige prüfungen Prüfbehör- |  |  |  |  |  |
+| Personenden des  Bundes |  |  |  |  |  |
+| Für A | A | A | A | A | A |
 | Personel- |  |  |  |  |  |
-| Armee les der |  |  |  |  |  |
-| (J1) | A | A | A | A | A |
+| les der  Armee |  |  |  |  |  |
+| (J1) A | A | A | A | A | A |
 | Militärjustiz |  |  |  |  |  |
-|  | E | E | E | E | E |
+| E | E | E | E | E | E |
 | Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |
-|  | A | A | A | A | A |
+| A | A | A | A | A | A |
 | tizbehör- |  |  |  |  |  |
 | Strafjus- |  |  |  |  |  |
-| den | E | E | E | E | E |
+| den E | E | E | E | E | E |
 | amt für |  |  |  |  |  |
-| Bundes- Justiz | Strafregister |  |  |  |  |
-|  | E | E | E | E | E |
-|  | Bei Geldstrafe: des einzelnen Anzahl Tages- und Währung | Bei teilbedingter Teils der Strafe des bedingten Gesamthöhe | Ersatzfreiheits- Bussenbetrag, |  |  |
-| Datenfeldname | Tagessatzes | sowie Höhe |  |  | Massnahme |
-| Strafregister | sätze sowie |  | -währung, | Dauer der Probezeit |  |
-|  | Betrag | Strafe: | strafe |  | Art der |
+| Bundes- Strafre- Justiz gister |  |  |  |  |  |
+| VOSTRA-Verordnung |  |  |  |  |  |
+| E | E | E | E | E | E |
+| in contumaciam, |  |  |  |  |  |
+| In Anwesenheit, | Teilzusatzurteil, Gesamtstrafe | Begehungsform Tatbestand und | wichtspromille | oder Zeitraum) Begehungsda- | sowie Vollzugs- Art und Höhe |
+| Datenfeldname Strafmandat |  |  | Alkoholge- | tum (Datum | teilbedingt, Hauptstrafe  (unbedingt, |
+|  | Einsatz-,  Zusatz-, |  |  |  | form der bedingt) |
+
+Begnadi- <sup>gungsbe-</sup> hörden
+
+| A | A | A | A | A |
+|---|---|---|---|---|
+| Bundes- (BSD) sicher- dienst heits- |  |  |  |  |
+| A | A | A | A | A |
+| auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für A | A | A | A | A |
+| tungsbehör- |  |  |  |  |
+| Bundes, den des Strafent- |  |  |  |  |
+| Verwalscheide fällen |  |  |  |  |
+| die E | E | E | E | E |
+| Zivildienst |  |  |  |  |
+| Vollzugs- |  |  |  |  |
+| für den stelle |  |  |  |  |
+| A | A | A | A | A |
+| Migration |  |  |  |  |
+| Bundes- amt für Bürger- |  |  |  |  |
+| recht |  |  |  |  |
+| A | A | A | A | A |
+| Migration |  |  |  |  |
+| Bundes- Ausländerbereich amt für A | A | A | A | A |
+| Migration |  |  |  |  |
+| Bundes- amt für Asylbe- |  |  |  |  |
+| reich |  |  |  |  |
+| A | A | A | A | A |
+| Nachrich- tendienst Bundes |  |  |  |  |
+| des A | A | A | A | A |
+| sicherheits- zuständige prüfungen Prüfbehör- |  |  |  |  |
+| Personenden des  Bundes |  |  |  |  |
+| Für A | A | A | A | A |
+| Personel- |  |  |  |  |
+| les der  Armee |  |  |  |  |
+| (J1) A | A | A | A | A |
+| Militärjustiz |  |  |  |  |
+| E | E | E | E | E |
+| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |
+| A | A | A | A | A |
+| tizbehör- |  |  |  |  |
+| Strafjus- |  |  |  |  |
+| den E | E | E | E | E |
+| amt für |  |  |  |  |
+| Bundes- Strafre- Justiz gister |  |  |  |  |
+| E | E | E | E | E |
+|  | Bei teilbedingter |  |  |  |
+| Bei Geldstrafe: Anzahl Tagesdes einzelnen und Währung | Teils der Strafe des bedingten Gesamthöhe sowie Höhe | Ersatzfreiheits- Bussenbetrag, |  |  |
+| Datenfeldname Tagessatzes |  |  |  | Massnahme |
+| Strafregister sätze sowie |  | -währung, | Dauer der Probezeit |  |
+|  |  |  |  | Art der |
+| Betrag | Strafe: | strafe |  |  |
 
 Begnadi- <sup>gungsbe-</sup> hörden
 
@@ -991,52 +996,54 @@ Bundes- (BSD) sicher- <sup>dienst</sup> heits-
 | A | A | A | A  A |
 |---|---|---|---|
 
-auf schriftlichem Weg Bundes- Rechts- Justiz amt <sup>hilfe</sup> für
+auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für
 
 | A | A | A | A  A |
 |---|---|---|---|
 
 tungsbehör- Bundes,
 
-| den des |  | Strafent- | |
-|---|---|---|---|
-| Verwal- |  | scheide fällen |
-|  | die |  |
+| den des Strafent- |
+|---|
+| Verwalscheide fällen |
+
+die
+
 | E | E | E | E  E |
+|---|---|---|---|
 
 Zivildienst Vollzugsfür den stelle
 
-|  |  | A | A | A | A | A |
-|---|---|---|---|---|---|---|
-| Migration |  |  |  |  |  |  |
-| Bundes- amt für | Bürger- |  |  |  |  |  |
-|  |  | recht |  |  |  |  |
-|  |  | A | A | A | A | A |
-| Migration |  |  |  |  |  |  |
-| Bundesamt für |  | Ausländerbereich A | A | A | A | A |
-| Migration amt für |  |  |  |  |  |  |
-| Bundes- | Asylbe- |  |  |  |  |  |
-|  |  | reich |  |  |  |  |
-|  |  | A | A | A | A | A |
-| Nachrich- tendienst Bundes |  |  |  |  |  |  |
-| des |  | A | A | A | A | A |
-| Personensi- | zuständige VBS (IOS) |
+| A | A | A | A | A |
+|---|---|---|---|---|
+| Migration |  |  |  |  |
+| Bundes- amt für Bürger- |  |  |  |  |
+| recht |  |  |  |  |
+| A | A | A | A | A |
+| Migration |  |  |  |  |
+| Bundes- Ausländerbereich amt für A | A | A | A | A |
+| Migration |  |  |  |  |
+| Bundes- amt für Asylbe- |  |  |  |  |
+| reich |  |  |  |  |
+| A | A | A | A | A |
+| Nachrich- tendienst Bundes |  |  |  |  |
+| des A | A | A | A | A |
 
-cherheitspr Stelle des üfungen Für
+sicherheits- <sup>zuständige</sup> prüfungen  <sup>Prüfbehör-</sup> Personenden des  <sup>Bundes</sup> Für
 
 | A | A | A | A  A |
 |---|---|---|---|
 
-Personel- Armee les der (J1)
+Personelles der  <sup>Armee</sup> (J1)
 
 | A | A | A | A  A |
 |---|---|---|---|
 
 Militärjustiz
 
-|  | E | E | E | E | E |
-|---|---|---|---|---|---|
-| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |
+| E | E | E | E | E |
+|---|---|---|---|---|
+| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |
 | A | A | A | A  A |
 
 tizbehör- Strafjusden
@@ -1044,75 +1051,79 @@ tizbehör- Strafjusden
 | E | E | E | E  E |
 |---|---|---|---|
 
-amt für Bundes- Strafre- Justiz VOSTRA-Verordnung <sup>gister</sup>
+amt für Bundes- Strafre- Justiz gister VOSTRA-Verordnung
 
-| E | E | E | E  E | | |
-|---|---|---|---|---|---|
-|  | der verbotenen   Tätigkeit sowie bot: Dauer, Art (vollständiges Bei Berufsver- Tätigkeit oder | Untersuchungsangerechneten | Weisung oder |  |  |
-|  |  |  | Bewährungs- | Nebenstrafen |  |
-| Datenfeldname | des Verbots Verbot, die selbständig auszuüben) Verbot der | Dauer der | Angabe, ob |  | sungsregeln Strafzumes- |
-|  | Ausmass Tätigkeit |  |  |  |  |
-|  |  | haft | hilfe |  |  |
+| E | E | E | E  E |
+|---|---|---|---|
+
+der verbotenen   Tätigkeit sowie
+
+| bot: Dauer, Art (vollständiges | Untersuchungsangerechneten |  |  |  |
+|---|---|---|---|---|
+| Bei Berufsver- Tätigkeit oder |  | Weisung oder |  |  |
+| des Verbots |  | Bewährungs- | Nebenstrafen |  |
+| Datenfeldname Verbot, die selbständig auszuüben) Verbot der | Dauer der | Angabe, ob |  | sungsregeln Strafzumes- |
+| Ausmass Tätigkeit |  |  |  |  |
+|  | haft | hilfe |  |  |
 
 Begnadi- <sup>gungsbe-</sup> hörden
 
-| A | E | E | E | E | E |
-|---|---|---|---|---|---|
+| A | E | E | E | E | E | E |
+|---|---|---|---|---|---|---|
+| Bundes- (BSD) sicher- dienst heits- |  |  |  |  |  |  |
+|  |  |  | A |  |  |  |
+| A | A | A |  | A | A | A |
 
-E
-
-Bundes- (BSD) sicher- <sup>dienst</sup> heits-
-
-| A | A | A | A  A | A | A |
-|---|---|---|---|---|---|
-
-auf schriftlichem Weg Bundes- Rechts- Justiz amt <sup>hilfe</sup> für
+auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für
 
 | A | A | A | A  A | A | A |
 |---|---|---|---|---|---|
 
 tungsbehör- Bundes,
 
-| den des | Strafent- | | | | |
-|---|---|---|---|---|---|
-| Verwal- | scheide fällen |
-|  | die |
+| den des Strafent- |
+|---|
+| Verwalscheide fällen |
+
+die
+
 | A | E | E | E  E | E | E |
+|---|---|---|---|---|---|
 
 Zivildienst Vollzugsfür den stelle
 
-|  | A | A | A | A | A | A | A |
-|---|---|---|---|---|---|---|---|
-| Migration |  |  |  |  |  |  |  |
-| Bundes- amt für | Bürger- |  |  |  |  |  |  |
-|  | recht |  |  |  |  |  |  |
-|  | A | A | A | A | A | A | A |
-| Migration |  |  |  |  |  |  |  |
-| Bundesamt für | Ausländerbereich A | A | A | A | A | A | A |
-| Migration amt für |  |  |  |  |  |  |  |
-| Bundes- | Asylbe- |  |  |  |  |  |  |
-|  | reich |  |  |  |  |  |  |
-|  | A | A | A | A | A | A | A |
-| Nachrich- tendienst Bundes |  |  |  |  |  |  |  |
-| des | A | A | A | A | A | A | A |
+| A | A | A | A | A | A | A |
+|---|---|---|---|---|---|---|
+| Migration |  |  |  |  |  |  |
+| Bundes- amt für Bürger- |  |  |  |  |  |  |
+| recht |  |  |  |  |  |  |
+| A | A | A | A | A | A | A |
+| Migration |  |  |  |  |  |  |
+| Bundes- Ausländerbereich amt für A | A | A | A | A | A | A |
+| Migration |  |  |  |  |  |  |
+| Bundes- amt für Asylbe- |  |  |  |  |  |  |
+| reich |  |  |  |  |  |  |
+| A | A | A | A | A | A | A |
+| Nachrich- tendienst Bundes |  |  |  |  |  |  |
+| des A | A | A | A | A | A | A |
 
 - 5. Datensatz über nachträgliche Entscheide und Vollzugsentscheide
 
-Personensi- <sup>zuständige</sup> <sup>VBS (IOS)</sup> cherheitspr Stelle des üfungen Für
+sicherheits- <sup>zuständige</sup> prüfungen  <sup>Prüfbehör-</sup> Personenden des  <sup>Bundes</sup> Für
 
 | A | A | A | A  A | A | A |
 |---|---|---|---|---|---|
 
-Personel- Armee les der (J1)
+Personelles der  <sup>Armee</sup> (J1)
 
 | A | A | A | A  A | A | A |
 |---|---|---|---|---|---|
 
 Militärjustiz
 
-|  | A | E | E | E | E | E | E |
-|---|---|---|---|---|---|---|---|
-| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |  |  |
+| A | E | E | E | E | E | E |
+|---|---|---|---|---|---|---|
+| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |  |
 | A | A | A | A  A | A | A |
 
 tizbehör- Strafjusden
@@ -1122,70 +1133,73 @@ tizbehör- Strafjusden
 
 amt für Bundes- Strafre- Justiz gister
 
-| A | E | E | E  E | E | E | | |
-|---|---|---|---|---|---|---|---|
-|  | Systemnummer) | Eröffnungs- und |  |  |  |  |  |
-|  |  | Rechtskraftda- |  |  | Entlassungsda- |  |  |
-|  | (fortlaufende Nummer des |  |  | Entscheidtyp |  | Strafe vollzo- | (Aufhebung, Massnahme) |
-| Datenfeldname |  | Entscheid-, |  |  |  |  | Massnahme |
-| Strafregister | Entscheids |  |  |  |  |  |  |
-|  |  |  | Entscheid- |  |  | gen, nicht  vollzogen | Änderung oder neue |
-|  |  |  | behörde |  |  |  |  |
-|  |  | tum |  |  | tum |  |  |
+| A | E | E | E  E | E | E | |
+|---|---|---|---|---|---|---|
+| Systemnummer) | Eröffnungs- und |  |  |  |  |  |
+|  | Rechtskraftda- |  |  | Entlassungsda- |  |  |
+| (fortlaufende |  |  | Entscheidtyp |  | Strafe vollzo- |  |
+| Nummer des |  |  |  |  |  | (Aufhebung, Massnahme) Massnahme |
+| Datenfeldname | Entscheid-, |  |  |  |  |  |
+| Strafregister Entscheids |  | Entscheid- |  |  | gen, nicht  vollzogen | Änderung oder neue |
+|  |  | behörde |  |  |  |  |
+|  | tum |  |  | tum |  |  |
 
 Begnadi- <sup>gungsbe-</sup> hörden
 
-|  |  | E | E | E | E | E | E | E | E |
-|---|---|---|---|---|---|---|---|---|---|
-| Bundessicher- dienst heits- | (BSD) |  |  |  |  |  |  |  |  |
-| A | A | A  A | A | A  A | A |
+| E | E | E | E | E | E | E | E |
+|---|---|---|---|---|---|---|---|
+| Bundes- (BSD) sicher- dienst heits- |  |  |  |  |  |  |  |
+|  |  | A |  |  | A |  |  |
+| A | A |  | A | A |  | A | A |
 
-auf schriftlichem Weg Bundes- Rechts- Justiz amt <sup>hilfe</sup> für
+auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für
 
 | A | A | A  A | A | A  A | A |
 |---|---|---|---|---|---|
 
 tungsbehör- Bundes,
 
-| den des |  | Strafent- | | | |
-|---|---|---|---|---|---|
-| Verwal- |  | scheide fällen |
-|  | die |  |
+| den des Strafent- |
+|---|
+| Verwalscheide fällen |
+
+die
+
 | E | E | E  E | E | E  E | E |
+|---|---|---|---|---|---|
 
 Zivildienst Vollzugsfür den stelle
 
-|  |  | A | A | A | A | A | A | A | A |
-|---|---|---|---|---|---|---|---|---|---|
-| Migration |  |  |  |  |  |  |  |  |  |
-| Bundes- amt für | Bürger- |  |  |  |  |  |  |  |  |
-|  |  | recht |  |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A | A | A |
-| Migration |  |  |  |  |  |  |  |  |  |
-| Bundesamt für |  | Ausländerbereich A | A | A | A | A | A | A | A |
-| Migration amt für |  |  |  |  |  |  |  |  |  |
-| Bundes- | Asylbe- |  |  |  |  |  |  |  |  |
-|  |  | reich |  |  |  |  |  |  |  |
-|  |  | A | A | A | A | A | A | A | A |
-| Nachrich- tendienst Bundes |  |  |  |  |  |  |  |  |  |
-| des |  | A | A | A | A | A | A | A | A |
-| Personensi- | zuständige VBS (IOS) |
+| A | A | A | A | A | A | A | A |
+|---|---|---|---|---|---|---|---|
+| Migration |  |  |  |  |  |  |  |
+| Bundes- amt für Bürger- |  |  |  |  |  |  |  |
+| recht |  |  |  |  |  |  |  |
+| A | A | A | A | A | A | A | A |
+| Migration |  |  |  |  |  |  |  |
+| Bundes- Ausländerbereich amt für A | A | A | A | A | A | A | A |
+| Migration |  |  |  |  |  |  |  |
+| Bundes- amt für Asylbe- |  |  |  |  |  |  |  |
+| reich |  |  |  |  |  |  |  |
+| A | A | A | A | A | A | A | A |
+| Nachrich- tendienst Bundes |  |  |  |  |  |  |  |
+| des A | A | A | A | A | A | A | A |
 
-cherheitspr Stelle des üfungen Für
+sicherheits- <sup>zuständige</sup> prüfungen  <sup>Prüfbehör-</sup> Personenden des  <sup>Bundes</sup> Für
 
 | A | A | A  A | A | A  A | A |
 |---|---|---|---|---|---|
 
-Personel- Armee les der (J1)
+Personelles der  <sup>Armee</sup> (J1)
 
 | A | A | A  A | A | A  A | A |
 |---|---|---|---|---|---|
 
 Militärjustiz
 
-|  | E | E | E | E | E | E | E | E |
-|---|---|---|---|---|---|---|---|---|
-| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |  |  |  |
+| E | E | E | E | E | E | E | E |
+|---|---|---|---|---|---|---|---|
+| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |  |  |
 | A | A | A  A | A | A  A | A |
 
 tizbehör- Strafjusden
@@ -1193,66 +1207,67 @@ tizbehör- Strafjusden
 | E | E | E  E | E | E  E | E |
 |---|---|---|---|---|---|
 
-amt für Bundes- Strafre- Justiz VOSTRA-Verordnung <sup>gister</sup>
+amt für Bundes- Strafre- Justiz gister VOSTRA-Verordnung
 
-| E | E | E  E | E | E  E | E | | | |
-|---|---|---|---|---|---|---|---|---|
-|  |  |  |  |  | Rückversetzung Rückversetzung |  |  |  |
-|  |  | Weisung oder |  | Widerruf oder kein Widerruf |  |  |  | Begnadigung   und Amnestie |
-|  |  | Bewährungs- |  |  |  |  | Nachträglich |  |
-| Datenfeldname | verlängerten | Angabe, ob | Verwarnung | Angabe, ob | Angabe, ob |  | Strafvollzug |  |
-|  | Dauer der Probezeit |  |  |  | oder keine | Reststrafe | bedingter |  |
-|  |  | hilfe |  |  |  |  |  |  |
+| E | E | E  E | E | E  E | E | | |
+|---|---|---|---|---|---|---|---|
+|  |  |  |  | Rückversetzung Rückversetzung |  |  |  |
+|  | Weisung oder |  | Widerruf oder kein Widerruf |  |  |  | Begnadigung   und Amnestie |
+| verlängerten | Bewährungs- | Verwarnung |  |  |  | Nachträglich Strafvollzug |  |
+| Datenfeldname | Angabe, ob |  | Angabe, ob | Angabe, ob |  |  |  |
+|  |  |  |  | oder keine |  |  |  |
+| Dauer der Probezeit |  |  |  |  | Reststrafe | bedingter |  |
+|  | hilfe |  |  |  |  |  |  |
 
 Begnadi- <sup>gungsbe-</sup> hörden
 
-|  |  | – – |  | – – | – |
-|---|---|---|---|---|---|
-| Bundessicher- dienst heits- | (BSD) |  |  |  |  |
-|  |  | – – |  | – – | – |
-| auf schriftlichem Weg Bundes- Justiz amt für | Rechtshilfe | – – |  | – – | – |
-| tungsbehör- |  |  |  |  |  |
-| Bundes, den des | Strafent- |  |  |  |  |
-| Verwal- | scheide fällen |  |  |  |  |
-|  | die | – – |  | – – | – |
-| Zivildienst |  |  |  |  |  |
-| Vollzugsfür den stelle |  |  |  |  |  |
-|  |  | – – |  | – – | – |
-| Migration |  |  |  |  |  |
-| Bundes- amt für | Bürger- |  |  |  |  |
-|  | recht |  |  |  |  |
-|  |  | – – |  | – – | – |
-| Migration |  |  |  |  |  |
-| Bundesamt für | Ausländerbereich E | E | E | E | E |
-| Migration amt für |  |  |  |  |  |
-| Bundes- | Asylbe- |  |  |  |  |
-|  | reich |  |  |  |  |
-|  | E | E | E | E | E |
-| Nachrich- tendienst Bundes |  |  |  |  |  |
-| des |  |  |  |  |  |
-| Personensicherheitspr üfungen | zuständige VBS (IOS) Stelle des |  |  |  |  |
-| Für |  |  |  |  |  |
-|  |  | – – |  | – – | – |
+|  | – – |  | – – | – |
+|---|---|---|---|---|
+| Bundes- (BSD) sicher- dienst heits- |  |  |  |  |
+|  | – – |  | – – | – |
+| auf schriftlichem Weg Bundes- Rechts- Justiz hilfe amt für | – – |  | – – | – |
+| tungsbehör- |  |  |  |  |
+| Bundes, den des Strafent- |  |  |  |  |
+| Verwalscheide fällen |  |  |  |  |
+| die | – – |  | – – | – |
+| Zivildienst |  |  |  |  |
+| Vollzugsfür den stelle |  |  |  |  |
+|  | – – |  | – – | – |
+| Migration |  |  |  |  |
+| Bundes- amt für Bürger- |  |  |  |  |
+| recht |  |  |  |  |
+|  | – – |  | – – | – |
+| Migration |  |  |  |  |
+| Bundes- Ausländerbereich amt für E | E | E | E | E |
+| Migration |  |  |  |  |
+| Bundes- amt für Asylbe- |  |  |  |  |
+| reich |  |  |  |  |
+| E | E | E | E | E |
+| Nachrich- tendienst Bundes |  |  |  |  |
+| des |  |  |  |  |
+| sicherheits- zuständige prüfungen Prüfbehör- |  |  |  |  |
+| Personenden des  Bundes |  |  |  |  |
+| Für | – – |  | – – | – |
 
 - 6. Datensatz über Ersuchen an ausländische Strafregister
 
-Personel- Armee les der (J1)
+Personelles der  <sup>Armee</sup> (J1)
 
-|  |  | – – |  | – – | – |
-|---|---|---|---|---|---|
-| Militärjustiz |  |  |  |  |  |
-|  | E | E | E | E | E |
-| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |  |
-|  |  | – – |  | – – | – |
-| tizbehör- |  |  |  |  |  |
-| Strafjus- |  |  |  |  |  |
-| den | E | E | E | E | E |
-| amt für |  |  |  |  |  |
-| Bundes- Justiz | Strafregister |  |  |  |  |
-|  | E | E | E | E | E |
-|  | gemäss Ziffer 1 über Personen |  |  | Behörde und | ausländische |
-| Datenfeldname |  |  | Angabe, ob | Ersuchende |  |
-| Strafregister | Datensatz | Grund des Ersuchens | Haftsache | Datum des Ersuchens | Ersuchte Behörde |
+|  | – – |  | – – | – |
+|---|---|---|---|---|
+| Militärjustiz |  |  |  |  |
+| E | E | E | E | E |
+| Bundesmit direktem Zugriff (online) amt für Polizei |  |  |  |  |
+|  | – – |  | – – | – |
+| tizbehör- |  |  |  |  |
+| Strafjus- |  |  |  |  |
+| den E | E | E | E | E |
+| amt für |  |  |  |  |
+| Bundes- Strafre- Justiz gister |  |  |  |  |
+| E | E | E | E | E |
+| gemäss Ziffer 1 über Personen |  |  | Behörde und | ausländische |
+| Datenfeldname |  | Angabe, ob | Ersuchende |  |
+| Strafregister Datensatz | Grund des Ersuchens | Haftsache | Datum des Ersuchens | Ersuchte Behörde |
 
 Anhang 3<sup>31</sup>
 
@@ -1295,15 +1310,9 @@ mit direktem Zugriff (online) Strafjustizbehörden A A E E  E  E
 
 Koordinati- <sup>onsstellen</sup> (KOST)
 
-| A | E | E  E  E  E |
-|---|---|---|
-
-- 1. Datensatz über Personen
-
-M = Meldung ohne Abfrage über Personen (fortlaufende
-
-| Nummer des Datensatzes | Nachname, Geburtsname, | Geburtsdatum, -ort, -staat |  |
+| A | E | E  E  E  E | |
 |---|---|---|---|
+| M = Meldung ohne Abfrage 1. Datensatz über Personen über Personen (fortlaufende Nummer des Datensatzes | Nachname, Geburtsname, | Geburtsdatum, -ort, -staat |  |
 | VOSTRA-Verordnung |  |  |  |
 |  |  | Ehemalige Namen | Heimatort, Staats- |
 | Systemnummer) |  |  |  |
@@ -1317,12 +1326,11 @@ A  E
 | gungsbehör- |  |  |  |  |  |  |
 | Begnadi- |  |  |  |  |  |  |
 | den A  A | A | A | A | A | – A | A |
-| für Personen- |  |  |  |  |  |  |
-| Nach BWIS zuständige sicherheits- prüfungen Behörden |  |  |  |  |  |  |
+| Nach BWIS   für Personenzuständige sicherheits- prüfungen Behörden |  |  |  |  |  |  |
 | A  A | A | A | A | A  A | A | A |
 | sorgerischen |  |  |  |  |  |  |
 | Für den fürzuständige Behörden Freiheitsauf schriftlichem Weg entzug |  |  |  |  |  |  |
-| A | A | A | A |  | – A | A |
+| A | A | A | A |  | A | – A |
 | A |  |  |  | A |  |  |
 | schaftsbehör- |  |  |  |  |  |  |
 | Vormund- |  |  |  |  |  |  |
@@ -1331,15 +1339,14 @@ A  E
 | A | A | A |  |  |  | A |
 | A |  |  |  | – A | – – |  |
 | rungsbehör- |  |  |  |  |  |  |
-| Einbürgeauf Stufe Kanton |  |  |  |  |  |  |
-| den A A | A | A | A | A A | A | A |
+| Einbürgeauf Stufe Kanton den A A | A | A | A | A A | A | A |
 | Ausländerbe- |  |  |  |  |  |  |
 | hörden |  |  |  |  |  |  |
-| A | A | A | A |  | A | – A |
+| A | A | A | A |  | – A | A |
 | A zugsbehörden |  |  |  | A |  |  |
 | Strafvoll- |  |  |  |  |  |  |
-| A  A mit direktem Zugriff (online) | A | A | A | A  A | A | A |
-| Strafjustizbe- |  |  |  |  |  |  |
+| A  A | A | A | A | A  A | A | A |
+| mit direktem Zugriff (online) Strafjustizbe- |  |  |  |  |  |  |
 | hörden |  |  |  |  |  |  |
 |  |  | A |  | A  A | A | A |
 | E  E | E |  | E |  |  |  |
@@ -1347,11 +1354,10 @@ A  E
 |  |  | A |  | A  A | A | A |
 | E  E | E |  | E |  |  |  |
 |  |  |  |  |  | Ersuchen an ausländisches | Datum der Ersterfassung  und der letzten Mutation |
-| Zivilstand, Ehepartner | unbekannt, ohne festen Adresse, Wohnort | (Zusatzinformationen Bearbeitungsvermerk |  | Angabe, ob hängiges | Angabe, ob pendentes |  |
-| oder Ehepartnerin | zur Identifikation | Aufenthaltsstatus | Staatsangehöriger  Angabe, ob Urteil |
-|  |  | von Personen) | ausländischer | Strafverfahren |  |
-| Datenfeldname |  |  |  |  | Strafregister |
-| Strafregister | Wohnsitz |  |  |  |  |
+| Zivilstand, Ehepartner oder Ehepartnerin | unbekannt, ohne festen Adresse, Wohnort | (Zusatzinformationen Bearbeitungsvermerk zur Identifikation | Aufenthaltsstatus Staatsangehöriger | Angabe, ob hängiges Angabe, ob Urteil | Angabe, ob pendentes |  |
+|  |  | von Personen) | ausländischer | Strafverfahren | Strafregister |  |
+| Datenfeldname |  |  |  |  |  |  |
+| Strafregister | Wohnsitz |  |  |  |  |  |
 
 Eltern
 
@@ -1361,13 +1367,12 @@ Eltern
 | gungsbehör- |  |  |  |  |  |  |
 | Begnadi- |  |  |  |  |  |  |
 | den A  A | – – |  | – – | – | A | A |
-| für Personen- |  |  |  |  |  |  |
-| Nach BWIS zuständige sicherheits- prüfungen Behörden |  |  |  |  |  |  |
+| Nach BWIS   für Personenzuständige sicherheits- prüfungen Behörden |  |  |  |  |  |  |
 | A  A A | A | A | A | A | A | A |
 | sorgerischen |  |  |  |  |  |  |
 | Für den fürzuständige Behörden Freiheitsauf schriftlichem Weg entzug |  |  |  |  |  |  |
-|  | – – |  | – – |  | A | A |
-| A A |  |  |  | – |  |  |
+|  |  |  |  |  | A | A |
+| A A | – – |  | – – | – |  |  |
 | schaftsbehör- |  |  |  |  |  |  |
 | Vormund- |  |  |  |  |  |  |
 | den A A | – – |  | – – | – | A | A |
@@ -1379,8 +1384,8 @@ Eltern
 | den A A A | A | A | A | A | A | A |
 | Ausländerbe- |  |  |  |  |  |  |
 | hörden |  |  |  |  |  |  |
-|  |  |  |  |  | A | A |
-| A A zugsbehörden | – – |  | – – | – |  |  |
+|  | – – |  | – – |  | A | A |
+| A A zugsbehörden |  |  |  | – |  |  |
 | Strafvoll- |  |  |  |  |  |  |
 | A | A | A | A | A | A | A |
 | E  E |  |  |  |  |  |  |
@@ -1399,17 +1404,14 @@ Koordinati- <sup>onsstellen</sup> (KOST) A A
 
 - 4. Datensatz über Urteile
 
-|  |  |  |  |  | laufende Systemnummer) |  |
+|  |  |  | wendete Referenzzeichen |  | Nummer des Urteils (fort- laufende Systemnummer) |  |
 |---|---|---|---|---|---|---|
-| Nummer des Datensatzes über Personen gemäss |  | Zuständige Verfahrens- | wendete Referenzzeichen Das von der zuständigen |  | Nummer des Urteils (fort- | Urteils-, Eröffnungs- und Rechtskraftdatum sowie verurteilende Behörde |
-| VOSTRA-Verordnung | Datum der Eröffnung |  | Verfahrensleitung ver- |  |  |  |
+| Nummer des Datensatzes über Personen gemäss | Datum der Eröffnung | Zuständige Verfahrens- | Das von der zuständigen Verfahrensleitung ver- |  |  | Urteils-, Eröffnungs- und Rechtskraftdatum sowie verurteilende Behörde |
+| VOSTRA-Verordnung |  |  |  |  |  |  |
 |  |  |  |  | Beschuldigungen |  |  |
-| Name, Vorname |  |  |  |  |  |  |
-|  | des Verfahrens |  |  |  |  |  |
-| Geburtsdatum |  |  |  |  |  |  |
+| Name, Vorname Geburtsdatum | des Verfahrens |  |  |  |  |  |
 | Datenfeldname |  |  |  |  |  |  |
-| Ziff. 1.1 |  |  |  |  |  |  |
-|  |  | leitung |  |  |  |  |
+| Ziff. 1.1 |  | leitung |  |  |  |  |
 | – – | – – | – – | – – |
 
 gungsbehör- Begnadiden
@@ -1417,7 +1419,7 @@ gungsbehör- Begnadiden
 | A | A | A | A | A | A | A  A | A |
 |---|---|---|---|---|---|---|---|
 
-für Personen- Nach BWIS zuständige sicherheits- <sup>prüfungen</sup> Behörden
+Nach BWIS   <sup>für Personen-</sup> zuständige sicherheits- <sup>prüfungen</sup> Behörden
 
 | A | A | A | A | A | A | A  A | A |
 |---|---|---|---|---|---|---|---|
@@ -1469,7 +1471,7 @@ Referenzzeichen  Vollzugskanton Tatbestand und   Begehungsform (Militärurteile)
 | Begnadiden |  |  |  |  |
 | A | A | A | A  A  A | A | A | A |
 
-für Personen- Nach BWIS zuständige sicherheits- <sup>prüfungen</sup> Behörden
+Nach BWIS   <sup>für Personen-</sup> zuständige sicherheits- <sup>prüfungen</sup> Behörden
 
 | A | A | A | A  A  A | A | A | A |
 |---|---|---|---|---|---|---|
@@ -1505,11 +1507,12 @@ Koordinati- <sup>onsstellen</sup> (KOST)
 
 | E | E | E | E  E  E | E | E | E | | |
 |---|---|---|---|---|---|---|---|---|
-|  | Gesamthöhe sowie Höhe | Bussenbetrag, -währung, |  | des Verbots (vollständiges Dauer, Art der verbotenen Tätigkeit sowie Ausmass oder Verbot, die Tätigkeit | Dauer der angerechneten |  |  |
+|  | Gesamthöhe sowie Höhe | Bussenbetrag, -währung, |  | des Verbots (vollständiges Dauer, Art der verbotenen oder Verbot, die Tätigkeit Tätigkeit sowie Ausmass | Dauer der angerechneten |  |  |
 | Tagessätze sowie Betrag | Bei teilbedingter Strafe: |  |  |  |  |  |  |
-|  | des bedingten Teils der |  |  | selbständig auszuüben) |  |  |  |
-| Bei Geldstrafe: Anzahl |  |  |  |  |  |  |  |
-| VOSTRA-Verordnung einzelnen Tagessatzes |  | Ersatzfreiheitsstrafe | Dauer der Probezeit  Art der Massnahme | Verbot der Tätigkeit |  | oder Bewährungshilfe Angabe, ob Weisung |  |
+| Bei Geldstrafe: Anzahl | des bedingten Teils der |  |  | selbständig auszuüben) |  |  |  |
+| einzelnen Tagessatzes |  |  |  |  |  | oder Bewährungshilfe |  |
+| VOSTRA-Verordnung |  |  |  |  |  | Angabe, ob Weisung |  |
+|  |  | Ersatzfreiheitsstrafe | Dauer der Probezeit  Art der Massnahme | Verbot der Tätigkeit |  |  |  |
 | und Währung des |  |  |  | Bei Berufsverbot: | Untersuchungshaft |  |  |
 |  |  |  |  |  |  |  | Nebenstrafen |
 | Datenfeldname |  |  |  |  |  |  |  |
@@ -1521,7 +1524,7 @@ gungsbehör- Begnadiden
 | A | A | E | E  E  E  E | E | E | E | E  E |
 |---|---|---|---|---|---|---|---|
 
-für Personen- Nach BWIS zuständige sicherheits- <sup>prüfungen</sup> Behörden
+Nach BWIS   <sup>für Personen-</sup> zuständige sicherheits- <sup>prüfungen</sup> Behörden
 
 | A | A | A | A  A  A  A | A | A | A | A  A |
 |---|---|---|---|---|---|---|---|
@@ -1564,25 +1567,24 @@ Koordinati- <sup>onsstellen</sup> (KOST) A
 |---|---|---|---|---|---|---|---|---|---|
 |  | Nummer des Entscheids | Entscheid-, Eröffnungs- |  |  | Massnahme (Aufhebung, |  |  |  |  |
 | Strafzumessungsregeln | (fortlaufende System- | und Rechtskraftdatum |  |  |  | Dauer der verlängerten | oder Bewährungshilfe Angabe, ob Weisung |  | Angabe, ob Widerruf |
-|  |  |  |  |  |  |  |  |  | oder kein Widerruf |
-|  |  |  | Entscheidbehörde Entlassungsdatum | Strafe vollzogen, | neue Massnahme) |  |  |  |  |
+|  |  |  | Entlassungsdatum Entscheidbehörde | Strafe vollzogen, | neue Massnahme) |  |  |  | oder kein Widerruf |
 |  |  |  |  | nicht vollzogen | Änderung oder |  |  |  |  |
-|  |  |  | Entscheidtyp |  |  |  |  |  |  |
-| Datenfeldname |  |  |  |  |  |  |  | Verwarnung |  |
+|  |  |  | Entscheidtyp |  |  |  |  | Verwarnung |  |
+| Datenfeldname |  |  |  |  |  |  |  |  |  |
 | Strafregister |  |  |  |  |  |  |  |  |  |
 |  | nummer) |  |  |  |  | Probezeit |  |  |  |
 | M gungsbehör- | M | M | M | – – – – | – |
 | Begnadiden |  |  |  |  |  |
 | E | E  E | E | – – | – – | – |
 
-für Personen- Nach BWIS zuständige sicherheits- <sup>prüfungen</sup> Behörden
+Nach BWIS   <sup>für Personen-</sup> zuständige sicherheits- <sup>prüfungen</sup> Behörden
 
 | A | A  A | A | | | | |
 |---|---|---|---|---|---|---|
 |  |  |  |  | – – | – – | – |
 | sorgerischen |  |  |  |  |  |  |
 | Für den fürzuständige Behörden Freiheitsauf schriftlichem Weg entzug |  |  |  |  |  |  |
-| A | A | A | A |  | – – – | – – |
+| A | A | A | A |  | – – – – | – |
 | schaftsbehör- |  |  |  |  |  |  |
 | Vormund- |  |  |  |  |  |  |
 | den A | A | A | A |  | – – – – | – |
@@ -1613,10 +1615,11 @@ Koordinati- <sup>onsstellen</sup> (KOST)
 
 Angabe, ob Rückversetzung oder keine Rückversetzung
 
-|  |  | Nachträglich bedingter |  | Datensatz über Personen |  | Ersuchende Behörde und | Ersuchte ausländische |
+|  |  | Nachträglich bedingter |  | Datensatz über Personen | Angabe, ob Haftsache | Ersuchende Behörde und | Ersuchte ausländische |
 |---|---|---|---|---|---|---|---|
-| VOSTRA-Verordnung |  |  |  |  | Angabe, ob Haftsache Grund des Ersuchens | Datum des Ersuchens |  |
+| VOSTRA-Verordnung |  |  |  |  | Grund des Ersuchens | Datum des Ersuchens |  |
 |  |  |  | Begnadigung und |  |  |  |  |
 |  |  |  |  | gemäss Ziffer 1 |  |  |  |
-| Datenfeldname |  | Strafvollzug |  |  |  |  |  |
+|  |  | Strafvollzug |  |  |  |  |  |
+| Datenfeldname |  |  |  |  |  |  |  |
 |  | Reststrafe |  | Amnestie |  |  |  | Behörde |
