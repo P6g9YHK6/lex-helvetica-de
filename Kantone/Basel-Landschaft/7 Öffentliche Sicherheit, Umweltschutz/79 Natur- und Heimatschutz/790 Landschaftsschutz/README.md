@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
+![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
 
 ## Erlasse
 
@@ -38,6 +38,7 @@
 | [790.425](790.425%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWartenberg%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Wartenberg», Muttenz |  | 2007-01-01 | 2007-01-01 |
 | [790.426](790.426%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABR%C3%BCtihard-Rothallen%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Rütihard-Rothallen», Muttenz |  | 2007-01-01 | 2007-01-01 |
 | [790.427](790.427%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRichtiflue%C2%BB%2C%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Richtiflue», Waldenburg |  | 2007-01-01 | 2007-01-01 |
+| [790.428](790.428%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABEsel%C2%BB%2C%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Esel», Waldenburg |  | 2011-04-01 | 2011-04-01 |
 | [790.431](790.431%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWasserfalle%20-%20Roti%20Flue%C2%BB%2C%20Diegten%20und%20Eptingen.md) | Verordnung über das Naturschutzgebiet «Wasserfalle - Roti Flue», Diegten und Eptingen |  | 2007-01-01 | 2007-01-01 |
 | [790.432](790.432%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRutenrain%C2%BB%2C%20Diegten.md) | Verordnung über das Naturschutzgebiet «Rutenrain», Diegten |  | 2007-01-01 | 2007-01-01 |
 | [790.433](790.433%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABR%C3%A4nggen%C2%BB%2C%20Diegten.md) | Verordnung über das Naturschutzgebiet «Ränggen», Diegten |  | 2007-01-01 | 2007-01-01 |
