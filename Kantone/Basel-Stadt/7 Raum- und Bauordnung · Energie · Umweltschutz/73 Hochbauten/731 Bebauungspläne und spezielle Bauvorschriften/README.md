@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
+![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
 
 ## Erlasse
 
@@ -72,5 +72,6 @@
 | [731.150.191](731.150.191%20Bebauungsplan%20191%20-%20Basel%20RailCity-Bahnhof%20SBB-Centralbahnstrasse%20%28BP%20191%29.md) | Bebauungsplan 191: Basel RailCity / Bahnhof SBB / Centralbahnstrasse | BP 191 | 2010-07-04 | 2010-07-04 |
 | [731.150.192](731.150.192%20Bebauungsplan%20192%20-%20Basel%20St.%20Alban-Anlage-Sevogelstrasse%20%28Gellert-Garage%2C%20BP%20192%29.md) | Bebauungsplan 192: Basel St. Alban-Anlage / Sevogelstrasse (Gellert-Garage) | BP 192 | 2010-07-25 | 2010-07-25 |
 | [731.150.194](731.150.194%20Bebauungsplan%20194%20-%20Basel%20St.%20Alban-Vorstadt-Dufourstrasse-Burghof-Areal%20%28BP%20194%29.md) | Bebauungsplan 194: Basel St. Alban-Vorstadt / Dufourstrasse / Burghof-Areal | BP 194 | 2011-01-02 | 2011-01-02 |
+| [731.150.196](731.150.196%20Bebauungsplan%20196%20-%20Basel%20Heuwaage%20%28BP%20196%29.md) | Bebauungsplan 196: Basel Heuwaage | BP 196 | 2011-04-03 | 2011-04-03 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
