@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [732.45](732.45%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Bazenheid.md) | Grossratsbeschluss über den Bau der Umfahrungsstrasse Bazenheid |  | 1997-11-06 | 1997-11-06 |
 | [732.46](732.46%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Wattwil%20%282.%20Etappe%29.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Wattwil (2. Etappe) |  | 2010-01-26 | 2010-01-26 |
 | [732.47](732.47%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20B%C3%BCtschwil.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Bütschwil |  | 2010-01-26 | 2010-01-26 |
+| [732.48](732.48%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Br%C3%BCcke%20Pf%C3%A4fers%E2%80%93Valens.md) | Kantonsratsbeschluss über den Bau der Brücke Pfäfers–Valens |  | 2011-04-19 | 2011-04-19 |
