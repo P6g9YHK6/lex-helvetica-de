@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [126.581.1](126.581.1%20Verordnung%20%C3%BCber%20die%20berufliche%20Alters-%2C%20Hinterlassenen%E2%80%A6%20%28Ruhegehaltsordnung%20des%20Regierungsrates%29.md) | Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge für die Mitglieder des Regierungsrates | Ruhegehaltsordnung des Regierungsrates | 1997-01-10 | 2007-01-01 |
+| [126.581.1](126.581.1%20Verordnung%20%C3%BCber%20die%20berufliche%20Alters-%2C%20Hinterlassenen%E2%80%A6%20%28Ruhegehaltsordnung%20des%20Regierungsrates%29.md) | Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge für die Mitglieder des Regierungsrates | Ruhegehaltsordnung des Regierungsrates | 1997-01-10 | 2011-05-01 |
 | [126.582](126.582%20Statuten%20der%20Kantonalen%20Pensionskasse%20Solothurn.md) | Statuten der Kantonalen Pensionskasse Solothurn |  | 2005-01-01 | 2005-01-01 |
 | [126.582.1](126.582.1%20%C3%9Cbergangsrechtliche%20Bestimmungen%20der%20Statuten.md) | Übergangsrechtliche Bestimmungen der Statuten vom 2. Dezember 1968 |  | 1989-10-25 | 1989-10-25 |
 | [126.582.3](126.582.3%20Teilliquidationsreglement%20der%20Kantonalen%20Pensionskasse%20Solothurn.md) | Teilliquidationsreglement der Kantonalen Pensionskasse Solothurn |  | 2007-07-01 | 2007-07-01 |
