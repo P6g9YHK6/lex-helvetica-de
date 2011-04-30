@@ -3,7 +3,7 @@ canton: "LU"
 nr: "703a"
 title: "Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft"
 link: "https://srl.lu.ch/app/de/texts_of_law/703a"
-version_date: "2011-01-01"
+version_date: "2011-05-01"
 type: "Verordnung"
 adopted: "2015-03-24"
 in_force_since: "2004-04-01"
@@ -12,20 +12,20 @@ source_format: "pdf"
 
 # Nr. 703a Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft 
 
-## vom 24. September 2002* (Stand 1. Januar 2011)
+## vom 24. September 2002* (Stand 1. Mai 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 28 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_24_september_2002_stand_1_januar_201-1] und die §§ 2 Absatz 3 und 27 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_24_september_2002_stand_1_januar_201-2] , auf Antrag des Wirtschaftsdepartementes und des Bau- und Verkehrsdepartementes,
+gestützt auf Artikel 28 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_24_september_2002_stand_1_mai_2011-1] und die §§ 2 Absatz 3 und 27 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_24_september_2002_stand_1_mai_2011-2] , auf Antrag des Wirtschaftsdepartementes und des Bau- und Verkehrsdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_januar_201-1]: SR 814.20
-[^vom_24_september_2002_stand_1_januar_201-2]: SRL Nr. 702
+[^vom_24_september_2002_stand_1_mai_2011-1]: SR 814.20
+[^vom_24_september_2002_stand_1_mai_2011-2]: SRL Nr. 702
 
 ### § 1 <a id="art-1"></a>
 
-Zweck Die Verordnung bezweckt, die Belastung des Sempachersees und des Baldeggersees so- wie der luzernischen Teile des Hallwilersees und des Zugersees durch Phosphor aus der Landwirtschaft zu vermindern.
+Zweck Die Verordnung bezweckt, die Belastung des Sempachersees und des Baldeggersees sowie der luzernischen Teile des Hallwilersees und des Zugersees durch Phosphor aus der Landwirtschaft zu vermindern.
 
 ### § 2 Geltungsbereich <a id="art-2"></a>
 
@@ -108,8 +108,8 @@ Beiträge für Massnahmen zur weiteren Verminderung der Phosphorbelastung Für v
 | h. ...[^art_8-4] |  |
 | i. Wasserrückhaltemassnahmen (z.B. Weiher) | Erstellungskosten[^art_8-5] |
 | j. über die generellen gesetzlichen Anforderungen hinausgehende bauliche Anpassungen zum Schutz der Gewässer | maximal 50% der Planungskosten[^art_8-6] |
-| k. Seevertrag | zusätzlich Fr. 150.–/ha und Jahr[^art_8-7] |
 |  | 5 |
+| k. Seevertrag | zusätzlich Fr. 225.–/ha und Jahr[^art_8-7] |
 | l. Bodenproben | Entnahme- und Analysekosten[^art_8-8] |
 | m. Impulsbeitrag für Einkommensalternativen | max. 80% der Umstellungskosten und maximal Fr. 50000.–[^art_8-9] |
 | n. Anbau von Raps mit Streifenfrässaat | Fr. 200.–/ha [^art_8-10] |
@@ -120,7 +120,7 @@ Beiträge für Massnahmen zur weiteren Verminderung der Phosphorbelastung Für v
 [^art_8-4]: Aufgehoben durch Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).
 [^art_8-5]: Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).
 [^art_8-6]: Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).
-[^art_8-7]: Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).
+[^art_8-7]: Fassung gemäss Änderung vom 6. Dezember 2011, rückwirkend in Kraft seit dem 1. Mai 2011 (G 2011 391). 
 [^art_8-8]: Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).
 [^art_8-9]: Eingefügt durch Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).
 [^art_8-10]: Eingefügt durch Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).
