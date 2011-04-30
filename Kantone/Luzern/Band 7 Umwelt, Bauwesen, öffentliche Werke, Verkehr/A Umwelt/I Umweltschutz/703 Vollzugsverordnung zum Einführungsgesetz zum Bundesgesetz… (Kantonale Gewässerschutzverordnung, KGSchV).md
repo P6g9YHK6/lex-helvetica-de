@@ -4,24 +4,24 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2011-02-01"
+version_date: "2011-05-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
+## Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
 
-## vom 23. September 1997* (Stand 1. Februar 2011)
+## vom 23. September 1997* (Stand 1. Mai 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_februar_20-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_mai_2011-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_23_september_1997_stand_1_februar_20-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_23_september_1997_stand_1_mai_2011-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Aufgaben kantonaler Behörden
 
@@ -58,9 +58,9 @@ beschliesst:
 
 [^art_4-1]: Aufgehoben durch Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 348). 
 
-#### § 5 [^art_5-1] <a id="art-5"></a>
+### 9
 
-[^art_5-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+#### § 5 <a id="art-5"></a>
 
 ### 3
 
@@ -199,9 +199,11 @@ Bauen und Graben in gefährdeten Bereichen
 
 ## VI. Siedlungsentwässerung und Abwasseranlagen
 
-### § 29 <a id="art-29"></a>
+### § 29[^art_29-1] <a id="art-29"></a>
 
 8
+
+[^art_29-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. Mai 2011 (G 2011 148).
 
 ### Reglement über die Siedlungsentwässerung
 
@@ -213,21 +215,24 @@ Bauen und Graben in gefährdeten Bereichen
 
 ### Projektgenehmigungen und Sanierungsverfügungen
 
-### finden in diesem Fall sinngemäss An-
+### [^und_64_absatz_3_der_planungsfinden_in_di-1] und § 64 Absatz 3 der Planungsfinden in diesem Fall sinngemäss An-
+
+[^und_64_absatz_3_der_planungsfinden_in_di-1]: SRL Nr. 735
 
 #### § 31[^art_31-1] <a id="art-31"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie genehmigt Projekte a. für Abwasserreinigungsanlagen, Regenbecken (Spezialbauwerke) und Verbandsleitungen, b. für kommunale Anlagen und Leitungen sowie für private Abwasserleitungen; in diesen Fällen kann die Dienststelle die Genehmigungsbefugnis Gemeinden übertragen.
+<sup>1</sup> Die Dienststelle Umwelt und Energie genehmigt Projekte a. für Abwasserreinigungsanlagen, Spezialbauwerke und Verbandsleitungen,[^art_31-2] b. für kommunale Anlagen und Leitungen sowie für private Abwasserleitungen; in diesen Fällen kann die Dienststelle die Genehmigungsbefugnis Gemeinden übertragen.
 
 <sup>2</sup> Die Gemeinde genehmigt Projekte für Hausanschlüsse.
 
-<sup>3</sup> Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig sind, sorgen bei Bedarf für die Sanierung der Anlagen.
+<sup>3</sup> Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig sind, ordnen bei Bedarf die Sanierung der Anlagen an.[^art_31-3]
 
-<sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5 des Planungs- und Baugesetzes vom 7. März 1989[^art_31-2] und § 64 Absatz 3 der Planungs- und Bauverordnung vom 27. November 2001[^art_31-3] wendung.
+<sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5 des Planungs- und Baugesetzes vom 7. März 1989 und Bauverordnung vom 27. November 2001[^art_31-4] wendung.
 
 [^art_31-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-[^art_31-2]: SRL Nr. 735
-[^art_31-3]: SRL Nr. 736
+[^art_31-2]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. Mai 2011 (G 2011 148).
+[^art_31-3]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. Mai 2011 (G 2011 148).
+[^art_31-4]: SRL Nr. 736
 
 ### 9
 
@@ -272,7 +277,7 @@ Bodenschutz
 
 ## VIII. Schadendienste und Gewässerschutzpolizei
 
-### 33
+### 36
 
 #### § 36 <a id="art-36"></a>
 
@@ -320,7 +325,7 @@ Ausgestaltung der Gebühren
 
 <sup>3</sup> Für die Umrechnung der Entwässerungsobjekte in Einwohnergleichwerte ist die Tabelle im Anhang dieser Verordnung massgebend.
 
-### 37
+### 40
 
 #### § 41 <a id="art-41"></a>
 
@@ -374,7 +379,7 @@ Tabelle für die Umrechnung der Entwässerungsobjekte in Einwohnergleichwerte zu
 | Entwässerungsobjekte | pro | Anzahl Einwohnergleichwerte |
 |---|---|---|
 | Wohnhäuser | 1 Zimmer | 1 EGW |
-| Schulhäuser | 4 Schüler/-innen 1 EGW |
+| Schulhäuser | 4 Schüler/-innen | 1 EGW |
 
 Verwaltungsgebäude, Geschäftshäuser, Fabriken (ohne Industrieabwasser)
 
@@ -384,9 +389,9 @@ Verwaltungsgebäude, Geschäftshäuser, Fabriken (ohne Industrieabwasser)
 | Gastgewerbe, Hotels | 1 Bett | 1 EGW |
 | Restaurants | 3 Sitzplätze | 1 EGW |
 | Saal und Garten von Restaurants | 20 Sitzplätze | 1 EGW |
-| Stark frequentierte Gaststätten, Auto- | 1 Sitzplatz | 1 EGW |
+| Stark frequentierte Gaststätten, Au- | 1 Sitzplatz | 1 EGW |
 
-bahnraststätten, Berggasthäuser
+tobahnraststätten, Berggasthäuser
 
 | Spitäler, Alters- und Pflegeheime | 1 Bett | 2 EGW |
 |---|---|---|
