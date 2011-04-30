@@ -2,9 +2,9 @@
 canton: "LU"
 nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
-short: "Kantonale Gewässerschutzverordnung, KGSchV"
+short: "Kantonale Gewässerschutzverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2011-02-01"
+version_date: "2011-05-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
 
-## vom 23. September 1997* (Stand 1. Februar 2011)
+## vom 23. September 1997* (Stand 1. Mai 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_februar_20-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_mai_2011-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_23_september_1997_stand_1_februar_20-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_23_september_1997_stand_1_mai_2011-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Aufgaben kantonaler Behörden
 
@@ -134,10 +134,7 @@ Erhaltung des naturnahen Wasserkreislaufes und Schutz der Wasserlebensräume
 
 - bei oberflächlichen Versickerungen und Versickerungen über die belebte Humusschicht (Versickerungsmulden): die Gemeinde,
 - bei unterirdischen Versickerungsanlagen (Versickerungsschächte): die Dienststelle Umwelt und Energie,
-- bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen ,
-
-Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und Arbeit[^art_13-1]
-
+- bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und Arbeit[^art_13-1] ,
 - in besonders gefährdeten Bereichen: die Dienststelle Umwelt und Energie.
 
 <sup>2</sup> Die Dienststelle Umwelt und Energie erlässt Richtlinien über die Versickerung von nicht verschmutztem Abwasser.
@@ -205,13 +202,13 @@ Nutzungsplanung Die Grundwasserschutzzonen und -areale sind im Zonenplan als ori
 
 ## VI. Siedlungsentwässerung und Abwasseranlagen
 
-### § 29 Genereller Entwässerungsplan <a id="art-29"></a>
+### § 29[^art_29-1] Genereller Entwässerungsplan <a id="art-29"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie erlässt Richtlinien über die generellen Entwässerungspläne (GEP) und sorgt für die Koordination der regionalen Siedlungsentwässerung.
+<sup>1</sup> Die Dienststelle Umwelt und Energie erlässt Richtlinien über die Erstellung und die Nachführung der generellen Entwässerungspläne (GEP).
 
-<sup>2</sup> Sie legt in einem Dringlichkeitsplan fest, welche Gemeinden in welchem Zeitraum den GEP zu erstellen haben.
+<sup>2</sup> Das Pflichtenheft zur Erstellung oder zur Nachführung des GEP, die Teilprojekte und der Massnahmenplan sind der Dienststelle Umwelt und Energie zur Genehmigung einzureichen. 8
 
-<sup>3</sup> Das Pflichtenheft zur Erstellung des GEP, die Teilberichte und das GEP-Gesamtkonzept sind der Dienststelle Umwelt und Energie zur Genehmigung einzureichen. 8
+[^art_29-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. Mai 2011 (G 2011 148).
 
 ### § 30 Reglement über die Siedlungsentwässerung <a id="art-30"></a>
 
@@ -221,17 +218,19 @@ Nutzungsplanung Die Grundwasserschutzzonen und -areale sind im Zonenplan als ori
 
 ### § 31[^art_31-1] Projektgenehmigungen und Sanierungsverfügungen <a id="art-31"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie genehmigt Projekte a. für Abwasserreinigungsanlagen, Regenbecken (Spezialbauwerke) und Verbandsleitungen, b. für kommunale Anlagen und Leitungen sowie für private Abwasserleitungen; in diesen Fällen kann die Dienststelle die Genehmigungsbefugnis Gemeinden übertragen.
+<sup>1</sup> Die Dienststelle Umwelt und Energie genehmigt Projekte a. für Abwasserreinigungsanlagen, Spezialbauwerke und Verbandsleitungen,[^art_31-2] b. für kommunale Anlagen und Leitungen sowie für private Abwasserleitungen; in diesen Fällen kann die Dienststelle die Genehmigungsbefugnis Gemeinden übertragen.
 
 <sup>2</sup> Die Gemeinde genehmigt Projekte für Hausanschlüsse.
 
-<sup>3</sup> Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig sind, sorgen bei Bedarf für die Sanierung der Anlagen.
+<sup>3</sup> Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig sind, ordnen bei Bedarf die Sanierung der Anlagen an.[^art_31-3]
 
-<sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5 des Planungs- und Baugesetzes vom 7. März 1989[^art_31-2] und § 64 Absatz 3 der Planungs- und Bauverordnung vom 27. November 2001[^art_31-3]  finden in diesem Fall sinngemäss Anwendung.
+<sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5 des Planungs- und Baugesetzes vom 7. März 1989 [^art_31-4] und § 64 Absatz 3 der Planungs- und Bauverordnung vom 27. November 2001[^art_31-5]  finden in diesem Fall sinngemäss Anwendung.
 
 [^art_31-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-[^art_31-2]: SRL Nr. 735
-[^art_31-3]: SRL Nr. 736
+[^art_31-2]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. Mai 2011 (G 2011 148).
+[^art_31-3]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. Mai 2011 (G 2011 148).
+[^art_31-4]: SRL Nr. 735
+[^art_31-5]: SRL Nr. 736
 
 ### § 32 <a id="art-32"></a>
 
@@ -353,7 +352,7 @@ Datenermittlung Die Dienststelle Landwirtschaft und Wald ermittelt aufgrund des 
 
 ### § 44 <a id="art-44"></a>
 
-Aufhebung bisherigen Rechts Die Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen Gewässerschutzwird aufgehoben. gesetz (Kantonale Gewässerschutzverordnung) vom 18. Juli 1975[^art_44-1]
+Aufhebung bisherigen Rechts Die Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (Kantonale Gewässerschutzverordnung) vom 18. Juli 1975[^art_44-1]  wird aufgehoben.
 
 [^art_44-1]: G 1975 187 (SRL Nr. 703)
 
@@ -374,15 +373,14 @@ Tabelle für die Umrechnung der Entwässerungsobjekte in Einwohnergleichwerte zu
 | Entwässerungsobjekte | pro | Anzahl Einwohnergleichwerte |
 |---|---|---|
 | Wohnhäuser | 1 Zimmer | 1 EGW |
-| Schulhäuser | 4 Schüler/-innen 1 EGW |
-
-Verwaltungsgebäude, Geschäftshäuser, Fabriken (ohne Industrieabwasser)
-
+| Schulhäuser | 4 Schüler/-innen | 1 EGW |
+| Verwaltungsgebäude, |  |  |
+| Geschäftshäuser, Fabriken |  |  |
+| (ohne Industrieabwasser) |  |  |
 | –  ohne Kantine | 3 Beschäftigte | 1 EGW |
-|---|---|---|
 | –  mit Kantine | 2 Beschäftigte | 1 EGW |
 | Gastgewerbe, Hotels | 1 Bett | 1 EGW |
 | Restaurants | 3 Sitzplätze | 1 EGW |
 | Saal und Garten von Restaurants | 20 Sitzplätze | 1 EGW |
-| Stark frequentierte Gaststätten, Auto-bahnraststätten, Berggasthäuser | 1 Sitzplatz | 1 EGW |
+| Stark frequentierte Gaststätten, Au-tobahnraststätten, Berggasthäuser | 1 Sitzplatz | 1 EGW |
 | Spitäler, Alters- und Pflegeheime | 1 Bett | 2 EGW |
