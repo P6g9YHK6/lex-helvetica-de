@@ -3,29 +3,29 @@ canton: "LU"
 nr: "703a"
 title: "Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft"
 link: "https://srl.lu.ch/app/de/texts_of_law/703a"
-version_date: "2011-01-01"
+version_date: "2011-05-01"
 type: "Verordnung"
 adopted: "2015-03-24"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-## Nr. 703a Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft 
+# Nr. 703a Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft 
 
-## vom 24. September 2002* (Stand 1. Januar 2011)
+## vom 24. September 2002* (Stand 1. Mai 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 28 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_24_september_2002_stand_1_januar_201-1] und die §§ 2 Absatz 3 und 27 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_24_september_2002_stand_1_januar_201-2] , auf Antrag des Wirtschaftsdepartementes und des Bau- und Verkehrsdepartementes,
+gestützt auf Artikel 28 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_24_september_2002_stand_1_mai_2011-1] und die §§ 2 Absatz 3 und 27 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_24_september_2002_stand_1_mai_2011-2] , auf Antrag des Wirtschaftsdepartementes und des Bau- und Verkehrsdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_januar_201-1]: SR 814.20
-[^vom_24_september_2002_stand_1_januar_201-2]: SRL Nr. 702
+[^vom_24_september_2002_stand_1_mai_2011-1]: SR 814.20
+[^vom_24_september_2002_stand_1_mai_2011-2]: SRL Nr. 702
 
 ### § 1 <a id="art-1"></a>
 
-Zweck Die Verordnung bezweckt, die Belastung des Sempachersees und des Baldeggersees so- wie der luzernischen Teile des Hallwilersees und des Zugersees durch Phosphor aus der Landwirtschaft zu vermindern.
+Zweck Die Verordnung bezweckt, die Belastung des Sempachersees und des Baldeggersees sowie der luzernischen Teile des Hallwilersees und des Zugersees durch Phosphor aus der Landwirtschaft zu vermindern.
 
 ### ausserhalb des oberflächlichen Zuströmbereichs des Sempachersees, des Baldeggersees oder der luzernischen Teile des Hallwilersees oder des Zugersees befinden.
 
@@ -103,9 +103,9 @@ g. zeitgerechter Hofdüngereinsatz, h. über die generellen gesetzlichen Anforde
 
 Rechtsformen Massnahmen zur Verminderung der Phosphorbelastung können mittels Vereinbarungen mit den Bewirtschafterinnen und Bewirtschaftern oder, falls keine Einigung zustande kommt, durch Entscheid getroffen werden. Das gilt auch für die im Seevertrag zusammengefassten Massnahmen.
 
-### 5 Entnahme- und Analysekosten[^5_entnahme_und_analysekosten-1]
+### 5 zusätzlich Fr. 225.–/ha und Jahr[^5_zusätzlich_fr_225_ha_und_jahr_entnahme-1] Entnahme- und Analysekosten 23
 
-[^5_entnahme_und_analysekosten-1]: Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).
+[^5_zusätzlich_fr_225_ha_und_jahr_entnahme-1]: Fassung gemäss Änderung vom 6. Dezember 2011, rückwirkend in Kraft seit dem 1. Mai 2011 (G 2011 391). 
 
 ### max. 80% der Umstellungskosten und maximal Fr. 50000.– 24
 
@@ -113,7 +113,7 @@ Rechtsformen Massnahmen zur Verminderung der Phosphorbelastung können mittels V
 
 ##### § 8 <a id="art-8"></a>
 
-Beiträge für Massnahmen zur weiteren Verminderung der Phosphorbelastung Für vereinbarte oder verfügte Massnahmen können im Rahmen der verfügbaren Mittel gestützt auf die Vereinbarung (bzw. den Seevertrag) oder den anfälligen Entscheid pro Jahr folgende Beiträge gewährt werden:<sup>16</sup> a. Nutzung von Uferstreifen Fr.     9.–/a Talzone als extensive Wiesen Fr.   12.–/a voralpine Hügelzone b. Nutzung nicht belastbarer Flächen Fr.     9.–/a Talzone als extensive Wiesen Fr.   12.–/a voralpine Hügelzone c. Anbau von Mais mit Fräs-, Direkt- oder Untersaat Fr. 250.–/ha<sup>17</sup> d. Anbau von Rüben mit Direktsaat Fr. 300.–/ha e. Anbau von Kartoffeln mit Mulchlegen Fr. 400.–/ha f. Anbau von Getreide und übrige Kulturen mit Direktsaat Fr. 200.–/ha g. reduzierter Phosphoraustrag (Berücksichtigung der Bodenversorgung) Fr.   12.–/kg P<sup>2</sup>O<sup>5</sup> <sup>18</sup> h. ... <sup>19</sup> i. Wasserrückhaltemassnahmen (z.B. Weiher) Erstellungskosten <sup>20</sup> j. über die generellen gesetzlichen Anforderungen hinausgehende bauliche maximal 50% der Planungs- Anpassungen zum Schutz der Gewässer kosten<sup>21</sup> k. Seevertrag zusätzlich Fr. 150.–/ha und Jahr <sup>22</sup>
+Beiträge für Massnahmen zur weiteren Verminderung der Phosphorbelastung Für vereinbarte oder verfügte Massnahmen können im Rahmen der verfügbaren Mittel gestützt auf die Vereinbarung (bzw. den Seevertrag) oder den anfälligen Entscheid pro Jahr folgende Beiträge gewährt werden:<sup>16</sup> a. Nutzung von Uferstreifen Fr.     9.–/a Talzone als extensive Wiesen Fr.   12.–/a voralpine Hügelzone b. Nutzung nicht belastbarer Flächen Fr.     9.–/a Talzone als extensive Wiesen Fr.   12.–/a voralpine Hügelzone c. Anbau von Mais mit Fräs-, Direkt- oder Untersaat Fr. 250.–/ha<sup>17</sup> d. Anbau von Rüben mit Direktsaat Fr. 300.–/ha e. Anbau von Kartoffeln mit Mulchlegen Fr. 400.–/ha f. Anbau von Getreide und übrige Kulturen mit Direktsaat Fr. 200.–/ha g. reduzierter Phosphoraustrag (Berücksichtigung der Bodenversorgung) Fr.   12.–/kg P<sup>2</sup>O<sup>5</sup> <sup>18</sup> h. ... <sup>19</sup> i. Wasserrückhaltemassnahmen (z.B. Weiher) Erstellungskosten <sup>20</sup> j. über die generellen gesetzlichen Anforderungen hinausgehende bauliche maximal 50% der Planungs- Anpassungen zum Schutz der Gewässer kosten<sup>21</sup>
 
 <sup>15</sup> <sup>Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).</sup>
 
@@ -127,9 +127,7 @@ Beiträge für Massnahmen zur weiteren Verminderung der Phosphorbelastung Für v
 
 <sup>20</sup> <sup>Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).</sup>
 
-<sup>21</sup> <sup>Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).</sup>
-
-<sup>22</sup> <sup>Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).</sup> l. Bodenproben m. Impulsbeitrag für Einkommensalternativen
+<sup>21</sup> <sup>Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 236).</sup> k. Seevertrag l. Bodenproben m. Impulsbeitrag für Einkommensalternativen
 
 n. Anbau von Raps mit Streifenfrässaat
 
@@ -145,11 +143,11 @@ n. Anbau von Raps mit Streifenfrässaat
 
 [^art_9-1]: SRL Nr. 601
 
-#### Zuständigkeit vollzieht diese Verordnung, soweit nicht an-
+#### Zuständigkeit vollzieht diese Verordnung, soweit nicht
 
 ##### § 10 <a id="art-10"></a>
 
-Die Dienststelle Landwirtschaft und Wald[^art_10-1] dere Behörden zuständig sind.
+Die Dienststelle Landwirtschaft und Wald[^art_10-1] andere Behörden zuständig sind.
 
 [^art_10-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Landwirtschaftsamt» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
 
