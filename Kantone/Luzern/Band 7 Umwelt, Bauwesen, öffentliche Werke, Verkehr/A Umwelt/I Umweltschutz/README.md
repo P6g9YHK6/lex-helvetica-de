@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,6 @@
 | [704](704%20Vereinbarung%20%C3%BCber%20gemeinsame%20Gew%C3%A4sserschutzvorkehren%20f%C3%BCr%20den%20Vierwaldst%C3%A4ttersee.md) | Vereinbarung über gemeinsame Gewässerschutzvorkehren für den Vierwaldstättersee |  | 1987-02-10 | 1987-02-10 |
 | [705](705%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Bereich%20des%20Umweltschutzes%20und%20des%20Gew%C3%A4sserschutzes.md) | Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes |  | 2004-01-01 | 2010-01-01 ([LU 2009-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/575/pdf_file)) |
 | [733](733%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28%C3%B6BG%29.md) | Gesetz über die öffentlichen Beschaffungen | öBG | 2005-08-01 | 2010-07-01 |
-| [765](765%20Beschluss%20betreffend%20das%20%C3%96ffnen%20und%20Schliessen%20des%20Reusswehres%20in%20Luzern.md) | Beschluss betreffend das Öffnen und Schliessen des Reusswehres in Luzern |  | 1868-10-14 | 1868-10-14 |
 | [767](767%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Sondernutzung%20der%20%C3%B6ffentlichen%20Gew%C3%A4sser.md) | Gebührentarif für die Sondernutzung der öffentlichen Gewässer |  | 2003-07-01 | 2003-07-01 |
 | [26c](26c%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20Informatikmitteln%20am%20Arbeitsplatz.md) | Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz |  | 2010-03-01 | 2010-03-01 |
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
