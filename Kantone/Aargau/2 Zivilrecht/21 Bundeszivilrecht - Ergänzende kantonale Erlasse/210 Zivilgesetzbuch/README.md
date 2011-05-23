@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [210.100](210.100%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20Partnerschaftsgesetz%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz | EG ZGB | 2003-09-01 | 2011-01-01 |
+| [210.100](210.100%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20Partnerschaftsgesetz%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz | EG ZGB | 2003-09-01 | 2011-05-24 |
 | [210.113](210.113%20Verordnung%20%C3%BCber%20die%20Stiftungsaufsicht.md) | Verordnung über die Stiftungsaufsicht |  | 2003-01-01 | 2003-01-01 |
 | [210.121](210.121%20Verordnung%20%C3%BCber%20die%20Adoption%20%28Adoptionsverordnung%2C%20AdV%29.md) | Verordnung über die Adoption | Adoptionsverordnung, AdV | 2005-09-01 | 2005-09-01 |
 | [210.122](210.122%20Verordnung%20%C3%BCber%20das%20Vormundschaftswesen.md) | Verordnung über das Vormundschaftswesen |  | 1994-07-01 | 2009-09-01 |
