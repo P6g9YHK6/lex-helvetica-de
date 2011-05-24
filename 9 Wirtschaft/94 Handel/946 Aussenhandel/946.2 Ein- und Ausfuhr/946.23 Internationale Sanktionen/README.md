@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -25,5 +25,6 @@
 | [946.231.157.5](946.231.157.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Myanmar |  | 2006-06-29 | 2010-12-03 ([AS 2010 5549](https://fedlex.data.admin.ch/eli/oc/2010/798)) |
 | [946.231.16](946.231.16%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia |  | 2005-01-20 | 2010-03-01 ([AS 2010 683](https://fedlex.data.admin.ch/eli/oc/2010/106)) |
 | [946.231.169.4](946.231.169.4%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Somalia.md) | Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia |  | 2009-05-25 | 2011-02-01 ([AS 2011 333](https://fedlex.data.admin.ch/eli/oc/2011/50)) |
+| [946.231.172.7](946.231.172.7%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Syrien.md) | Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien |  | 2011-05-19 | 2011-05-25 ([AS 2011 2285](https://fedlex.data.admin.ch/eli/oc/2011/315)) |
 | [946.231.175.8](946.231.175.8%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20gewisse%20Personen%20aus%20Tunesien.md) | Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Tunesien |  | 2011-01-19 | 2011-02-04 ([AS 2011 567](https://fedlex.data.admin.ch/eli/oc/2011/87)) |
 | [946.231.18](946.231.18%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20dem%20Sudan.md) | Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan |  | 2005-05-26 | 2007-10-23 ([AS 2007 4769](https://fedlex.data.admin.ch/eli/oc/2007/679)) |
