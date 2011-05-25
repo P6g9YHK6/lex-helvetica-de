@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [952.200](952.200%20Verordnung%20%C3%BCber%20den%20Strassenverkehr%20%28Strassenverkehrsverordnung%2C%20StVO%29.md) | Verordnung über den Strassenverkehr | Strassenverkehrsverordnung, StVO | 2005-01-01 | 2010-04-09 |
+| [952.200](952.200%20Verordnung%20%C3%BCber%20den%20Strassenverkehr%20%28Strassenverkehrsverordnung%2C%20StVO%29.md) | Verordnung über den Strassenverkehr | Strassenverkehrsverordnung, StVO | 2005-01-01 | 2011-05-26 |
 | [952.250](952.250%20Reglement%20%C3%BCber%20die%20Versteigerung%20von%20Kontrollschildern%20im%20Internet.md) | Reglement über die Versteigerung von Kontrollschildern im Internet |  | 2007-07-01 | 2007-07-01 |
 | [952.260](952.260%20Reglement%20%C3%BCber%20Wunschkontrollschilder.md) | Reglement über Wunschkontrollschilder |  | 2010-08-01 | 2010-08-01 |
 | [952.560](952.560%20Verordnung%20%C3%BCber%20das%20unbeschr%C3%A4nkte%20Parkieren%20in%20Blauen%20Zonen%20%28Parkkartenverordnung%29.md) | Verordnung über das unbeschränkte Parkieren in Blauen Zonen | Parkkartenverordnung | 1994-03-20 | 2009-01-01 |
