@@ -4,7 +4,7 @@ nr: "903"
 title: "Kantonale Landwirtschaftsverordnung"
 short: "KLwV"
 link: "https://srl.lu.ch/app/de/texts_of_law/903"
-version_date: "2011-02-01"
+version_date: "2011-06-01"
 type: "Verordnung"
 adopted: "1998-11-03"
 in_force_since: "2006-08-01"
@@ -13,38 +13,36 @@ source_format: "pdf"
 
 # Nr. 903 Kantonale Landwirtschaftsverordnung 
 
-## vom 3. November 1998* (Stand 1. Februar 2011)
+## vom 3. November 1998 * (Stand 1. Juni 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 96 Absatz 1 des Kantonalen Landwirtschaftsgesetzes vom 12. September 1995 [^vom_3_november_1998_stand_1_februar_2011-1] , auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf § 96 Absatz 1 des Kantonalen Landwirtschaftsgesetzes vom 12. September 1995[^vom_3_november_1998_stand_1_juni_2011-1] , auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_3_november_1998_stand_1_februar_2011-1]: SRL Nr. 902
+[^vom_3_november_1998_stand_1_juni_2011-1]: SRL Nr. 902
 
-## I. Zuständigkeit [^i_zuständigkeit_2-1]
+## I. Zuständigkeit[^i_zuständigkeit2-1]
 
-[^i_zuständigkeit_2-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+[^i_zuständigkeit2-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 
-### § 1 [^art_1-1] <a id="art-1"></a>
+### § 1[^art_1-1] <a id="art-1"></a>
 
-<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Kantonalen Landwirtschaftsgesetz vom 12. September 1995 [^art_1-2] .
+<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Kantonalen Landwirtschaftsgesetz vom 12. September 1995[^art_1-2] .
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald nimmt die im Kantonalen Landwirtschaftsgesetz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr, soweit in dieser Verordnung nichts anderes geregelt ist. 2
 
 [^art_1-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 [^art_1-2]: SRL Nr. 902. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## II. Landwirtschaftliche Betriebsdaten [^ii_landwirtschaftliche_betriebsdaten_5-1]
+## II. Landwirtschaftliche Betriebsdaten[^ii_landwirtschaftliche_betriebsdaten5-1]
 
-[^ii_landwirtschaftliche_betriebsdaten_5-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+[^ii_landwirtschaftliche_betriebsdaten5-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 
-### § 1a [^art_1a-1] <a id="art-1a"></a>
+### § 1a[^art_1a-1] Datenerhebung und -bearbeitung <a id="art-1a"></a>
 
-Datenerhebung und -bearbeitung
-
-<sup>1</sup> Die Dienststelle Landwirtschaft und Wald erhebt und bearbeitet die landwirtschaftlichen Betriebsdaten nach den Bestimmungen der Verordnung über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung) vom 7. Dezember 1998 [^art_1a-2] . Für kantonalrechtliche Massnahmen können zusätzliche Daten erhoben werden.
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald erhebt und bearbeitet die landwirtschaftlichen Betriebsdaten nach den Bestimmungen der Verordnung über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung) vom 7. Dezember 1998[^art_1a-2] . Für kantonalrechtliche Massnahmen können zusätzliche Daten erhoben werden.
 
 <sup>2</sup> Die landwirtschaftlichen Betriebsdaten sind der Dienststelle Landwirtschaft und Wald nach deren Anordnungen mit dem vorgeschriebenen Datenerhebungsformular zu melden. Werden Datenerhebungsformulare verspätet oder sonst wie vorschriftswidrig eingereicht, braucht die Dienststelle Landwirtschaft und Wald auf Anträge, die mit dem Datenerhebungsformular ausdrücklich oder sinngemäss gestellt werden oder sich darauf beziehen, nicht einzutreten.
 
@@ -55,7 +53,7 @@ Datenerhebung und -bearbeitung
 
 ### § 2 Landwirtschaftsbeauftragte der Gemeinden <a id="art-2"></a>
 
-<sup>1</sup> Die Gemeinden ernennen im Einvernehmen mit der Dienststelle Landwirtschaft und Wald [^art_2-1] Landwirtschaftsbeauftragte. Mehrere Gemeinden können einen gemeinsamen Landwirtschaftsbeauftragten ernennen.
+<sup>1</sup> Die Gemeinden ernennen im Einvernehmen mit der Dienststelle Landwirtschaft und Wald[^art_2-1]  Landwirtschaftsbeauftragte. Mehrere Gemeinden können einen gemeinsamen Landwirtschaftsbeauftragten ernennen.
 
 <sup>2</sup> Die Landwirtschaftsbeauftragten der Gemeinden unterstützen die Dienststelle Landwirtschaft und Wald nach deren Anordnungen insbesondere bei der Erhebung von landwirtschaftlichen Betriebsdaten und bei der Beratung. Ihre Tätigkeit umfasst namentlich die Vollständigkeitskontrolle und die Nachprüfung der erhobenen Daten.
 
@@ -67,9 +65,7 @@ Datenerhebung und -bearbeitung
 
 Kontrolle und Korrektur der Daten Die Dienststelle Landwirtschaft und Wald kontrolliert und korrigiert gegebenenfalls die erhobenen Daten. Für die Kontrolle kann sie Dritte beiziehen.
 
-### § 4 [^art_4-1] <a id="art-4"></a>
-
-Datenaustausch
+### § 4[^art_4-1] Datenaustausch <a id="art-4"></a>
 
 <sup>1</sup> Die Dienststelle Landwirtschaft und Wald, die Dienststelle Umwelt und Energie, die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation, die Dienststelle Steuern des Kantons, die Lustat Statistik Luzern, die Dienststelle Lebensmittelkontrolle und Veterinärwesen [^art_4-2], die Landwirtschaftliche Kreditkasse des Kantons Luzern und die landwirtschaftlichen Bildungs- und Beratungszentren haben Zugang zu den landwirtschaftlichen Betriebsdaten.[^art_4-3]
 
@@ -259,11 +255,16 @@ Interkommunale Massnahmen und Werke Erstrecken sich Massnahmen und Werke auf das
 
 #### § 43 Genehmigung und Beitragszusicherung <a id="art-43"></a>
 
-<sup>1</sup> Sämtliche Massnahmen und Werke bedürfen einer staatlichen Genehmigung und Beitragszusicherung. Die Projekte sind durch die Bauherrschaft der Dienststelle Landwirtschaft und Wald zuhanden des Regierungsrates oder des Bau-, Umwelt- und Wirtschaftsdepartementes einzureichen. 9
+<sup>1</sup> Sämtliche Massnahmen und Werke bedürfen einer staatlichen Genehmigung und Beitragszusicherung. Die Projekte sind durch die Bauherrschaft der Dienststelle Landwirtschaft und Wald einzureichen.[^art_43-1] 9
 
-<sup>2</sup> Über die Genehmigung und die Beitragszusicherung entscheidet der Regierungsrat, wenn der Beitrag des Kantons den Betrag von 50000 Franken übersteigt. In den übrigen Fällen ist das Bau-, Umwelt- und Wirtschaftsdepartement zuständig.
+<sup>2</sup> Über die Genehmigung und die Beitragszusicherung entscheidet die nach den Bestimmungen des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^art_43-2] und der dazu erlassenen Verordnung vom 17. Dezember 2010[^art_43-3] für die Ausgabenbewilligung zuständige Behörde.[^art_43-4]
 
 <sup>3</sup> Die weiteren erforderlichen Bewilligungen der zuständigen Behörden für die Massnahmen und Werke bleiben vorbehalten.
+
+[^art_43-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. Juni 2011 (G 2011 181).
+[^art_43-2]: SRL Nr. 600
+[^art_43-3]: SRL Nr. 600a
+[^art_43-4]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. Juni 2011 (G 2011 181).
 
 #### § 44[^art_44-1] Vergabe von Arbeiten <a id="art-44"></a>
 
@@ -283,9 +284,9 @@ Interkommunale Massnahmen und Werke Erstrecken sich Massnahmen und Werke auf das
 
 #### § 46 Anmerkungen im Grundbuch <a id="art-46"></a>
 
-<sup>1</sup> Die Dienststelle Landwirtschaft und Wald lässt im Grundbuch bei allen Massnahmen und Werken, die nach dieser Verordnung durchgeführt werden, anmerken: a. die Mitgliedschaft in einer Genossenschaft, b. die Eigentumsbeschränkungen während des Verfahrens, c. die Unterhalts- und Bewirtschaftungspflicht, d. das Verbot der Zweckentfremdung, e. das Verbot der erneuten Zerstückelung, f. die Pflicht zur Versicherung und zum Wiederaufbau von landwirtschaftlichen Hochbauten, g. die Rückerstattungspflicht bei Zweckentfremdungen, bei erneuter Zerstückelung von zusammengelegtem Boden, bei Nichtwiederaufbau und bei Gewinn bringender Veräusserung landwirtschaftlicher Hochbauten.
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald lässt im Grundbuch bei allen Massnahmen und Werken, die nach dieser Verordnung durchgeführt werden, anmerken: a. die Mitgliedschaft in einer Genossenschaft, b. die Eigentumsbeschränkungen während des Verfahrens, c. die Unterhalts- und Bewirtschaftungspflicht, d. das Verbot der Zweckentfremdung, e. das Verbot der erneuten Zerstückelung, f. die Pflicht zur Versicherung und zum Wiederaufbau von landwirtschaftlichen Hochbauten, g. die Rückerstattungspflicht bei Zweckentfremdungen, bei erneuter Zerstückelung von zusammengelegtem Boden, bei Nichtwiederaufbau und bei Gewinn bringender Veräusserung landwirtschaftlicher Hochbauten. 10
 
-<sup>2</sup> Die öffentlich-rechtlichen Eigentumsbeschränkungen sind auf allen landwirtschaftlichen Grundstücken anzumerken, denen aus der Massnahme oder dem Werk Vorteile erwachsen. 10
+<sup>2</sup> Die öffentlich-rechtlichen Eigentumsbeschränkungen sind auf allen landwirtschaftlichen Grundstücken anzumerken, denen aus der Massnahme oder dem Werk Vorteile erwachsen.
 
 <sup>3</sup> Die Anmerkungen dürfen nur gelöscht werden, wenn eine schriftliche Bewilligung der Dienststelle Landwirtschaft und Wald vorliegt.
 
@@ -309,7 +310,9 @@ b. Beiträge des Kantons
 
 <sup>1</sup> Beiträge können nur aufgrund eines fachmännisch ausgearbeiteten Projektes zugesichert werden.
 
-<sup>2</sup> Sie können gewährt werden: a. natürlichen Personen, die einen landwirtschaftlichen Betrieb als Eigentümerin oder Eigentümer selbst bewirtschaften oder als Pächterin oder Pächter in einem langfristigen Pachtverhältnis stehen, b. Genossenschaften gemäss den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (EGZGB)[^art_49-1] , c. Korporations- und Einwohnergemeinden, welche Aufgaben und Funktionen von Genossenschaften wahrnehmen und dafür eine separate Rechnung führen.[^art_49-2] 11
+<sup>2</sup> Sie können gewährt werden: a. natürlichen Personen, die einen landwirtschaftlichen Betrieb als Eigentümerin oder Eigentümer selbst bewirtschaften oder als Pächterin oder Pächter in einem langfristigen Pachtverhältnis stehen, b. Genossenschaften gemäss den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (EGZGB)[^art_49-1] , 11
+
+c. Korporations- und Einwohnergemeinden, welche Aufgaben und Funktionen von Genossenschaften wahrnehmen und dafür eine separate Rechnung führen.[^art_49-2]
 
 <sup>3</sup> Im Übrigen gelten die im Staatsbeitragsgesetz für Finanzhilfen festgelegten Voraussetzungen.
 
@@ -334,7 +337,9 @@ b. Beiträge des Kantons
 
 #### § 52[^art_52-1] <a id="art-52"></a>
 
-Beitragsbemessung Bei der Festsetzung der Beiträge ist auf die Notwendigkeit, die Zweckmässigkeit und auf die baulichen Schwierigkeiten der Massnahmen und Werke, auf die Ziele der Landwirtschaftspolitik und des Landschaftsschutzes, auf die finanzielle Lage der Gesuchstellerin oder des Gesuchstellers sowie auf die verfügbaren Mittel des Kantons Rücksicht zu nehmen. 12
+Beitragsbemessung Bei der Festsetzung der Beiträge ist auf die Notwendigkeit, die Zweckmässigkeit und auf die baulichen Schwierigkeiten der Massnahmen und Werke, auf die Ziele der Landwirtschaftspolitik und des Landschaftsschutzes, auf die finanzielle Lage der Gesuchstel- 12
+
+lerin oder des Gesuchstellers sowie auf die verfügbaren Mittel des Kantons Rücksicht zu nehmen.
 
 [^art_52-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
 
@@ -970,9 +975,9 @@ Stellungnahme der Dienststelle Landwirtschaft und Wald In Bewilligungsverfahren 
 
 ### 4. Betriebliche Zusammenarbeit
 
-#### § 142[^art_142-1] Anerkennung und Überprüfung von Betriebsformen, Betriebsgemeinschaften <a id="art-142"></a>
+#### § 142[^art_142-1] <a id="art-142"></a>
 
-und Gemeinschaftsställen Die Dienststelle Landwirtschaft und Wald entscheidet über die Anerkennung der Betriebsformen, der Betriebsgemeinschaften und der Gemeinschaftsställe gemäss der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen vom 7. Dezember 1998[^art_142-2] . Sie überprüft mindestens alle drei Jahre, ob die Voraussetzungen für die Anerkennung noch erfüllt sind.
+Anerkennung und Überprüfung von Betriebsformen, Betriebsgemeinschaften und Gemeinschaftsställen Die Dienststelle Landwirtschaft und Wald entscheidet über die Anerkennung der Betriebsformen, der Betriebsgemeinschaften und der Gemeinschaftsställe gemäss der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen vom 7. Dezember 1998[^art_142-2] . Sie überprüft mindestens alle drei Jahre, ob die Voraussetzungen für die Anerkennung noch erfüllt sind.
 
 [^art_142-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 [^art_142-2]: SR 910.91
@@ -1026,3 +1031,5 @@ Inkrafttreten Die Verordnung tritt am 1. Dezember 1998 in Kraft. Sie ist zu ver�
 Luzern, 3. November 1998
 
 Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Viktor Baumeler
+
+<sup>2</sup> …104
