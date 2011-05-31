@@ -4,7 +4,7 @@ nr: "VIII A/211/1"
 title: "Verordnung über das Kantonsspital Glarus"
 short: "Spitalverordnung, SpitalV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.211.1"
-version_date: "2009-01-01"
+version_date: "2011-06-01"
 type: "Dekret"
 adopted: "2010-08-18"
 in_force_since: "2002-01-01"
@@ -15,340 +15,232 @@ Kanton Glarus
 
 # VIII A/211/1
 
-1997
+1995
 
-## Verordnung über die Organisation des Kantonsspitals
+## Verordnung über das Kantonsspital Glarus
 
-(Vom 25. September 1996)
+(Spitalverordnung)
 
-## Der Landrat, gestützt auf Artikel 29 des Gesetzes vom 5. Mai 1963 über das Gesundheitswesen (Gesundheitsgesetz)[^der_landrat-1],
+(Vom 18. August 2010)
 
-[^der_landrat-1]: GS VIII A/1/1 1.7. 2009–34
+Der Landrat des Kantons Glarus,
 
-## beschliesst:
+gestützt auf die Artikel 16, 16<sup>a</sup> und 16<sup>b</sup> des  Gesetzes vom 6. Mai 2007 über das Gesundheitswesen (Gesundheitsgesetz),[^verordnung_über_das_kantonsspital_glarus-1]
 
-## I. Allgemeines
+verordnet:
 
-### Art. 1 Rechtsform; Sitz Das Kantonsspital Glarus (Kantonsspital) ist eine unselbständige öffentlichrechtliche Anstalt ohne eigene Rechtspersönlichkeit mit umfassender betrieblicher Autonomie mit Sitz in Glarus. <a id="art-1"></a>
+[^verordnung_über_das_kantonsspital_glarus-1]: GS VIII A/1/1
 
-### Art. 2 Zweck <a id="art-2"></a>
+## I. Allgemeine Bestimmung
 
-### 1 Das Kantonsspital dient der medizinischen Behandlung von ambulanten und stationären Patienten, die der Spitalpflege bedürfen.
+### Art. 1 <a id="art-1"></a>
 
-### 2 In erster Linie finden Kantonseinwohner Aufnahme im Kantonsspital. Wenn es die Verhältnisse erlauben, werden auch auswärtige Patienten aufgenommen.
+Diese Verordnung regelt die Rechtsform des Kantonsspitals Glarus (Kantonsspital), die Leistungen, die zur Grundversorgung gehören sowie den Zugang zu ihnen, die Leis tungsabgeltung, die Steuerung der Aufgabenerfüllung sowie die Rechts beziehungen.
 
-### 3 Patienten, die aus medizinischen Gründen sofort der Spitalbehandlung bedürfen, finden ungeachtet ihrer Herkunft jederzeit Aufnahme im Kantonsspital.
+## II. Organisation des Kantonsspitals
 
-#### Art. 3 Geltungsbereich; anwendbares Recht <a id="art-3"></a>
+### Art. 2 <a id="art-2"></a>
 
-### 1 Diese Verordnung regelt im Grundsatz die Organisation, die Aufsicht, die Führung, die Rechte und Pflichten von Patienten und Personal und den Rechtsschutz am Kantonsspital.
+Rechtsform
 
-### 2 In allen Erlassen im Zusammenhang mit dem Kantonsspital beziehen sich Begriffe wie Patienten, Ärzte und Mitarbeiter in gleicher Weise auf Männer und Frauen.
+Das Kantonsspital ist eine privatrechtliche Aktien gesellschaft des Schweizerischen Obligationenrechts (OR) mit Sitz in Glarus. Es wird unter der Firma «Kantonsspital Glarus AG» geführt.
 
-### 3 Auf die Rechtsverhältnisse im Kantonsspital ist grundsätzlich öffentliches Recht anwendbar.
+### Art. 3 <a id="art-3"></a>
 
-## VIII A/211/1
+Rechte des Kantons
 
-### Art. 4 Grundsätze der Betriebsführung <a id="art-4"></a>
+<sup>1</sup> Der Kanton hält die kapital- und stimmenmässige Mehrheit am Kantonsspital.
 
-### 1 Das Kantonsspital ist als Dienstleistungsunternehmen nach wirtschaftlichen Grundsätzen zu führen. Dabei steht nicht die Erzielung von Gewinn, sondern eine qualitativ gute Gesundheitsversorgung unter sinnvollem Einsatz der verfügbaren Ressourcen zu angemessenen Tarifen im Vordergrund.
+<sup>2</sup> Der Regierungsrat übt die Aktionärsrechte des Kantons am Kantonsspital aus.
 
-### 2 Das Kantonsspital ist operativ als selbständiges Unternehmen mit eigener Betriebsführung und eigenem Finanz- und Rechnungswesen zu führen, das heisst, die gesamte Verantwortung für die wirtschaftliche, ärztliche und pflegerische Führung und für das Wohlergehen der Patienten ist Sache des Kantonsspitals.
+<sup>3</sup> Der Landrat übt im Rahmen und nach Massgabe der öffentlich-rechtlichen Vorschriften die Oberaufsicht über den Regierungsrat aus. Seine Kompetenzen richten sich nach der Landratsverordnung[^art_3-1].
 
-### 3 Der Kanton entschädigt das Kantonsspital für die Erbringung gemeinwirtschaftlicher Leistungen durch einen Kantonsbeitrag.
+<sup>4</sup> Ihm sind Beschlüsse der Generalversammlung zu Wahlen und Statuten - änderungen sowie der Geschäftsbericht und der Bericht der Revisionsstelle zur Kenntnisnahme zu unterbreiten.
 
-#### Art. 5* Leistungsauftrag <a id="art-5"></a>
-
-### 1 Das Kantonsspital ist ein Akutspital mit dem Leistungsauftrag der erweiterten Grundversorgung. Das Leistungsangebot ist mit den ausserkantonalen Zentrums- und Universitätsspitälern, aber auch mit den umliegenden Spitälern und Kliniken, insbesondere der RehaClinic Braunwald zu koordinieren, ebenso sind die bestehenden Angebote der Langzeitpflege einzubeziehen.
-
-### 2 Der Leistungsauftrag wird durch Beschluss des Landrates festgelegt.[^2_der_leistungsauftrag_wird_durch_beschl-1] Der
-
-[^2_der_leistungsauftrag_wird_durch_beschl-1]: GS VIII A/211/2
-
-## Leistungsauftrag ist periodisch zu überprüfen, jedoch mindestens einmal pro Amtsperiode.
-
-### Art. 6* Kantonsbeitrag; Globalbudget <a id="art-6"></a>
-
-### 1 Zur Abgeltung der gemeinwirtschaftlichen Leistungen gewährt der Kanton einen jährlichen Kantonsbeitrag. Der Kantonsbeitrag dient zur Abgeltung folgender Leistungen: a. Deckung des Einnahmenausfalles als Folge der Anwendung von Sozialtarifen; b. Deckung der Kosten für Forschung, Aus-, Weiter- und Fortbildung; c. Infrastrukturkosten (allgemeiner Notfalldienst, Unterhalt).
-
-### 2 Der Kantonsbeitrag ist als leistungsabhängige Abgeltung im Voraus festzusetzen. Das Kantonsspital entscheidet selbst über die detaillierte Verwendung aufgrund der Bedürfnisse des Spitalbetriebes.
-
-### 3 Die Einzelheiten der Spitalfinanzierung legt der Landrat in einem besonderen Beschluss fest.[^3_die_einzelheiten_der_spitalfinanzierun-1]
-
-[^3_die_einzelheiten_der_spitalfinanzierun-1]: GS VIII A/211/3
+[^art_3-1]: GS II A/2/3 10.5.2010–35
 
 ## VIII A/211/1
 
-### 4 Allfällige Gewinne in der Betriebsrechnung nach Abschluss der Rechnungsperiode werden zu je 50 Prozent zugunsten des Kantonsspitals und des Kantons verteilt. Das Kantonsspital bildet mit einem allfälligen Gewinn Rückstellungen, die neben der Deckung eines Verlustrisikos im Rahmen des Leistungsauftrages auch für bauliche oder betriebliche Zwecke ausserhalb des ordentlichen Budgets verwendet werden dürfen. Entnahmen über 50 000 Franken sind dem zuständigen Departement zu beantragen.
+<sup>5</sup> Der Regierungsrat informiert den Landrat im Rahmen von Artikel 697 OR schriftlich über Ergebnisse aus der Ausübung des Auskunfts- und Einsichtsrechts.
 
-### 5 Allfällige Verluste werden zu je 50 Prozent zu Lasten von Kantonsspital und Kanton verteilt. Das Kantonsspital überträgt den Verlust als Vortrag auf die neue Rechnung.
+<sup>6</sup> Der Regierungsrat kann die Ausübung der Aufsicht bezüglich des Kantonsspitals dem zuständigen Departement (Departement) delegieren.
 
-### 6 Der Kanton haftet subsidiär für alle Verbindlichkeiten des Kantonsspitals, soweit die eigenen Mittel nicht ausreichen, um die Verluste auszugleichen.
+### Art. 4 <a id="art-4"></a>
 
-## II. Aufsichtsorganisation
+Zusammensetzung des Verwaltungsrates
 
-### Art. 7 Landrat <a id="art-7"></a>
+Die Generalversammlung achtet auf eine ausgewogene Zusammensetzung des Verwaltungsrates aus Persönlichkeiten mit hoher fachlicher und persönlicher Kompetenz und darauf, dass eine Mehrheit des Verwaltungsrates über entsprechende Branchenkenntnisse verfügt.
 
-### 1 Das Kantonsspital steht unter der Oberaufsicht des Landrates.
+### Art. 5 <a id="art-5"></a>
 
-### 2 Dem Landrat stehen folgende Befugnisse zu: a. Festlegung des Leistungsauftrages; b. Festsetzung des jährlichen Kantonsbeitrages im Sinne eines Globalbudgetkredits; c. Regelung der Spitalfinanzierung; d. Genehmigung von Jahresbericht und Jahresrechnung; e. Gewährung von Nachtragskrediten und freien Krediten im Rahmen der verfassungsmässigen Kompetenz.
+Rechtsbeziehungen
 
-#### Art. 8* Regierungsrat <a id="art-8"></a>
+<sup>1</sup> Die Rechtsbeziehungen zwischen dem Kantonsspital und den Mitarbeiterinnen und Mitarbeitern richten sich nach dem OR.
 
-### 1 Der Regierungsrat übt die mittelbare Aufsicht über das Kantonsspital aus.
+<sup>2</sup> Die Rechtsbeziehungen zwischen dem Kantonsspital und den Patienten unterstehen öffentlichem Recht. Es gelten die Bestimmungen des Gesundheitsgesetzes.
 
-### 2 Es stehen ihm folgende Befugnisse zu: a. Wahl des Spitaldirektors; b. Vorberatung des jährlichen Globalbudgetkredites zuhanden des Landrates; c. Genehmigung von Tarif- und Besoldungsordnungen sowie der Anstellungsbedingungen; d. Wahl der externen Revisionsstelle; e. Festlegung der Projektorganisation bei grösseren Investitionsvorhaben; f. Erlass eines Reglements für die Kader-, Beleg- und Konsiliarärzte betreffend der Anstellungsbedingungen.
+### Art. 6 <a id="art-6"></a>
 
-### 3 Er regelt die interne Organisation des Kantonsspitals in den Grundzügen.
+Statuten
 
-## VIII A/211/1
+Soweit diese Verordnung keine Vorschriften enthält, richtet sich die Organisation des Kantonsspitals nach den Statuten.
 
-### Art. 9* Departement für Finanzen und Gesundheit (Departement) <a id="art-9"></a>
+## III. Leistungen des Kantonsspitals
 
-### 1 Das Departement übt im Auftrage des Regierungsrates die unmittelbare Aufsicht aus. Es wird von der Revisionsstelle und der kantonalen Finanzkontrolle in seinen Aufgaben unterstützt.
+### 1. Leistungsauftrag
 
-### 2 Im Rahmen der Aufsicht hat es periodisch zu prüfen, ob die Vorgaben des Leistungsauftrages eingehalten werden.
+#### Art. 7 <a id="art-7"></a>
 
-### 3 Im Rahmen der administrativen Aufsicht hat das Departement folgende weitere Aufgaben: a. Behandlung von Beschwerden gegen das Kantonsspital; b. Unterstützung der Geschäftsleitung bei besonderen Problemen, insbesondere bei Tarifverhandlungen mit den Sozialversicherungen.
+Grundsätze
 
-### 4 Es ist Wahlbehörde für die Mitglieder der Geschäftsleitung sowie für die haupt- und nebenamtlichen Chefärzte.
+<sup>1</sup> Bei der Patientenbehandlung und -betreuung trägt das Kantonsspital den psychischen, physischen und sozialen Bedürfnissen der Patientinnen und Patienten im Sinne einer ganzheitlichen Betrachtungsweise bei möglichst wirtschaftlichem Ressourceneinsatz Rechnung.
 
-## III. Geschäftsführung
-
-### Art. 10* Geschäftsleitung <a id="art-10"></a>
-
-### 1 Die Geschäftsleitung ist das operative Führungsorgan des Kantonsspitals, wahrt die betrieblichen Interessen und vertritt dieses nach aussen.
-
-### 2 Sie setzt sich aus maximal fünf Mitgliedern inklusive Spitaldirektor zusammen.
-
-### 3 Der Spitaldirektor verfügt über abschliessende Entscheidungskompetenz.
-
-#### Art. 11* Allgemeine Aufgaben <a id="art-11"></a>
-
-### 1 Die Geschäftsleitung sorgt für eine patientengerechte und wirtschaftliche Betriebsführung des Kantonsspitals. Sie sorgt für eine enge Zusammenarbeit der einzelnen Betriebsbereiche des Kantonsspitals, indem sie: a. den einzelnen Bereichen die nötigen personellen, finanziellen und apparativen Mittel und die Räumlichkeiten zur Erfüllung ihres Auftrages im Rahmen der verfügbaren Mittel zuteilt; b. für eine aussagekräftige Erfassung der Leistungen der Bereiche sorgt; c. durch Leistungs- und Kostenkontrolle die wirtschaftliche Arbeitsweise der Bereiche fördert.
-
-### 2 Sie regelt die Unterschriftsberechtigung und stellt die inner- und ausserbetriebliche Information sicher.
-
-#### Art. 12* Betriebsorganisation Die Geschäftsleitung bestimmt im Rahmen des Organisationsreglementes (Art. 8 Abs. 3) die Betriebsorganisation. <a id="art-12"></a>
+<sup>2</sup> Patientenbehandlung und -betreuung beinhaltet je nach den Bedürfnissen der Patientinnen und Patienten und den zur Verfügung stehenden Mitteln ein Optimum an Erhaltung bzw. Wiederherstellung der körperlichen Funktionen und der seelisch-geistigen, sozialen und kognitiven Fähigkeiten des Menschen.
 
 ## VIII A/211/1
 
-### Art. 13* Finanz- und Rechnungswesen <a id="art-13"></a>
+### Art. 8 <a id="art-8"></a>
 
-### 1 Das Kantonsspital führt einen eigenen Finanzhaushalt. Es hat eine Betriebsrechnung mit Budget und Finanzplan, eine Bilanz und eine Kostenstellenrechnung zu führen. Die Leistungen des Kantonsspitals sind in einer Leistungsstatistik zu erfassen.
+Versorgungsauftrag
 
-### 2 Über die Anlage flüssiger Mittel entscheidet der Spitaldirektor.
+<sup>1</sup> Zur Grundversorgung, die das Kantonsspital zu erbringen hat, zählen medizinische Behandlungen, welche von den Einwohnern des Kantons in bedeutendem Umfang benötigt werden und die einer Spitalinfrastruktur bedürfen.
 
-### 3 Im Weiteren verwaltet das Kantonsspital die betriebseigenen Fonds.
+<sup>2</sup> Das Kantonsspital stellt eine ständige Notfallversorgung sicher. Zur Notfallversorgung gehören eine Erstbeurteilung und die Sicherstellung einer fachgerechten Weiterbetreuung.
 
-#### Art. 14* Tarifordnung <a id="art-14"></a>
+<sup>3</sup> Im Auftrag mit eingeschlossen sind Begleitung und Betreuung sterbender Patientinnen und Patienten und ihrer Bezugspersonen.
 
-### 1 Das Kantonsspital ist im Rahmen der gesetzlichen Bestimmungen über die Krankenversicherung bezüglich Festsetzung der Spitaltarife autonom. Die Geschäftsleitung handelt die einzelnen Tarife mit den Versicherern aus.
+<sup>4</sup> Das Kantonsspital betreibt einen Rettungsdienst rund um die Uhr nach den einschlägigen Richtlinien der Fachgesellschaft sowie die Notrufzentrale 144.
 
-### 2 Die Geschäftsleitung regelt die Grundsätze der Tarifgestaltung in einer Tarifordnung. Die Tarifordnung bedarf der Genehmigung durch den Regierungsrat.
+### 2. Leistungen im Einzelnen; Leistungs ermittlung, Kostenerfassung; Leis - tungs vereinbarung
 
-### 3 Das Kantonsspital kann bei der Festsetzung der Tarife mit anderen, auch ausserkantonalen Leistungserbringern zusammenarbeiten.
+#### Art. 9 <a id="art-9"></a>
 
-#### Art. 15* Personalwesen <a id="art-15"></a>
+Pflichtleistungsbereiche
 
-### 1 Die Geschäftsleitung erlässt für das Personal eine Besoldungsordnung und die Anstellungsbedingungen. Ausgenommen davon sind die Kader-, Beleg- und Konsiliarärzte. Die Besoldungsordnung und Anstellungsbedingungen bedürfen der Genehmigung durch den Regierungsrat.
+<sup>1</sup> Das Kantonsspital hat Leistungen in nachfolgenden Pflichtleistungs be rei - chen im Rahmen der medizinischen Grundversorgung anzubieten. Der  Regie - rungsrat regelt die Einzelheiten in der Leistungsvereinbarung: a. Chirurgie insbesondere Traumatologie,  Vis zeral-, Gefäss-, Thorax-, Hand - chirurgie,  Orthopädie, Urologie, ORL und Ophtalmologie; b. Medizin insbesondere Kardiologie, Gastro enterologie, Nephrologie, Akutgeriatrie, Onkologie; c. Gynäkologie und Geburtshilfe; d. Pädiatrie; e. Psychiatrie; f. Infektiologie.
 
-### 2 Die Chefärzte und Leitenden Ärzte sind berechtigt, am Kantonsspital eine privatärztliche Tätigkeit auszuüben. Für die Inanspruchnahme der Infrastruktur des Kantonsspitals ist eine angemessene Abgabe zu entrichten. Das Nähere regelt der Regierungsrat in einem Reglement.[^2_die_chefärzte_und_leitenden_ärzte_sind-1]
+<sup>2</sup> Soweit es die gesetzlichen Grundlagen, insbesondere das Gesundheits - gesetz, die bundesgesetzlichen Vorgaben über die Spitalfinanzierung, die Rahmenbedingungen bezüglich Qualität sowie die Bestimmungen bezüglich Investitionstätigkeit zulassen, ist das Kantonsspital frei, die erwähnten und beschriebenen Leistungsbereiche auszugestalten.
 
-[^2_die_chefärzte_und_leitenden_ärzte_sind-1]: GS VIII A/214/1 1.7. 2009–34
-
-### 3 Für Anstellung, Auflösung der Dienstverhältnisse sowie Beförderung seines Personals ist das Kantonsspital nach Massgabe der internen Organisation zuständig. Vorbehalten bleiben die Wahlkompetenzen des Regierungsrates und des Departementes.
-
-### 4 Der Stellenplan inkl. Neuschaffung oder Auflösung von Stellen ist im Rahmen des Globalbudgets Sache der Geschäftsleitung. Die Schaffung neuer Stellen, die in der Wahlkompetenz des Regierungsrates und des Departementes liegen, bedarf der vorgängigen Bewilligung durch den Landrat.
+<sup>3</sup> Das Spital hat zur Erfüllung des Leistungsauftrages namentlich folgende Spitalinfrastruktur einschliesslich der notwendigen Personalressourcen bereit zustellen: a. Bettenstationen; b. Intensivpflegestation; c. Operationssäle; d. Radiologie (insbesondere MRI, CT, Röntgen, Ultraschall);
 
 ## VIII A/211/1
 
-### 5 Die Geschäftsleitung sorgt für eine zweckmässige Aus-, Fort- und Weiterbildung des Personals. Das Kantonsspital hat die notwendigen Ausbildungs- und Praktikumsplätze zur Verfügung zu stellen.
+e. Labor; f. Schockraum.
 
-### 6 Bei Personal- und Besoldungsfragen kann die Geschäftsleitung den Personaldienst der kantonalen Verwaltung beiziehen.
+### Art. 10 <a id="art-10"></a>
 
-#### Art. 16* Versicherungswesen <a id="art-16"></a>
+Gemeinwirtschaftliche Leistungen (Service public)
 
-### 1 Die Geschäftsleitung ist für eine genügende Risikoabdeckung bei Personen-, Sach-, Vermögens- und anderen Schäden im Rahmen des Versicherungskonzeptes des Kantons verantwortlich. Sie arbeitet dabei eng mit den für das Versicherungswesen des Kantons zuständigen Stellen zusammen.
+<sup>1</sup> Bei den gemeinwirtschaftlichen Leistungen handelt es sich insbesondere um: a. Vorhalteleistungen in Pflichtleistungsbereichen; b. fallunabhängige Vorhalteleistungen wie der Betrieb einer Intensivpflegestation, eines Rettungsdienstes oder eines Notfalldienstes und der Notrufzentrale rund um die Uhr.
 
-### 2 Die Haftpflicht des Kantonsspitals richtet sich nach dem Staatshaftungsgesetz[^2_die_haftpflicht_des_kantonsspitals_ric-1](Kausalhaftung).
+<sup>2</sup> Das Kantonsspital ist verpflichtet, die Leistungen nach Absatz 1 Buchstabe a bereitzuhalten. Diese sind gemäss Artikel 49 Absatz 3 des Bundesgesetzes über die Krankenversicherung (KVG) nicht den Krankenversicherern belastbar. Es sind dies insbesondere Vorhalteleistungen für: a. die Geburtshilfe; b. die Pädiatrie.
 
-[^2_die_haftpflicht_des_kantonsspitals_ric-1]: GS II F/2
+### Art. 11 <a id="art-11"></a>
 
-#### Art. 17* Bauten und Betriebseinrichtung <a id="art-17"></a>
+Zusammenarbeit mit Dritten
 
-### 1 Die Geschäftsleitung gewährleistet den Unterhalt von Gebäulichkeiten und Einrichtungen des Kantonsspitals.
+Das Kantonsspital erbringt die Pflichtleistungen gemäss Artikel 9 und die gemeinwirtschaftlichen Leistungen gemäss Artikel 10 entweder  allein oder in Zusammenarbeit mit Dritten. Eine Zusammenarbeit mit Dritten hat es so zu gestalten, dass eine Leistungserbringung gemäss den Vorgaben dieser Verordnung sowie der Leistungsvereinbarung jederzeit gewährleistet ist.
 
-### 2 Anschaffungen, Unterhaltsarbeiten und bauliche Massnahmen im Rahmen des Betriebsbudgets bewilligt die Geschäftsleitung.
+### Art. 12 <a id="art-12"></a>
 
-### 3 Über Anschaffungen, Unterhaltsarbeiten oder bauliche Massnahmen im Rahmen von bewilligten Investitionskrediten entscheidet bis zum Betrag von 100 000 Franken die Geschäftsleitung, bei einem Betrag über 100 000 Franken die nach Massgabe des Bewilligungsbeschlusses zuständige Instanz.
+Erfassen der Leistungen und Ermittlung der Kosten
 
-### 4 Im Weiteren ist die Geschäftsleitung befugt, nicht budgetierte, ausserordentliche Anschaffungen, Unterhaltsarbeiten oder bauliche Massnahmen vorzunehmen, sofern der Globalbudgetkredit nicht überschritten wird oder die Aufwendungen aus einem Betriebsgewinn gemäss Artikel 6 Absatz 4 gedeckt werden können.
+Die Leistungserfassung und Kostenermittlung durch das Kantonsspital hat gemäss den Vorgaben der Bundesgesetzgebung über die Krankenversicherung zu erfolgen.
 
-### 5 Für den baulichen Unterhalt und bauliche Massnahmen ist die Hauptabteilung Hochbau beizuziehen.
+### Art. 13 <a id="art-13"></a>
 
-#### Art. 18* Controlling/Qualitätssicherung <a id="art-18"></a>
+Leistungsvereinbarung
 
-### 1 Die Geschäftsleitung stellt dem Departement die notwendigen Unterlagen zur Überprüfung der Einhaltung des Leistungsauftrages und der Globalbudgetvorgaben in qualitativer und quantitativer Hinsicht zur Verfügung.
-
-## VIII A/211/1
-
-### 2 Das Departement legt Inhalt, Umfang und Periodizität der Controlling- Berichte in Zusammenarbeit mit der Revisionsstelle, der kantonalen Finanzkontrolle und der Geschäftsleitung fest.
-
-### 3 Die Geschäftsleitung ist für die Sicherung der Qualität der medizinischen Behandlung und des zweckmässigen Einsatzes der medizinischen Leistungen verantwortlich.
-
-#### Art. 19* Berufsgeheimnis <a id="art-19"></a>
-
-### 1 Das gesamte Personal des Kantonsspitals untersteht dem Amts- und Berufsgeheimnis nach dem Strafgesetzbuch. Es ist zur Verschwiegenheit über medizinische und dienstliche Angelegenheiten verpflichtet.
-
-### 2 Über Entbindungen vom Amts- oder Berufsgeheimnis entscheidet das Departement.
-
-#### Art. 20* Massnahmen bei Verletzung der Dienstpflicht <a id="art-20"></a>
-
-### 1 Öffentlich-rechtlich angestellte Mitarbeiter des Kantonsspitals, welche vorsätzlich oder fahrlässig ihre Dienstpflicht verletzen oder vernachlässigen, werden disziplinarisch bestraft. Die möglichen Disziplinarstrafen richten sich nach dem Gesetz über die Behörden und Beamten.[^1_öffentlich_rechtlich_angestellte_mitar-1]
-
-[^1_öffentlich_rechtlich_angestellte_mitar-1]: Nun Personalgesetz (GS II A/6/1) 1.7. 2009–34
-
-### 2 Disziplinarbehörde ist beim Spitaldirektor der Regierungsrat, bei den übrigen Geschäftsleitungsmitgliedern sowie bei den haupt- und nebenamtlichen Chefärzten das Departement und im Übrigen die Geschäftsleitung.
-
-#### Art. 21 Verbot der Annahme von Geschenken <a id="art-21"></a>
-
-### 1 Es ist den Mitarbeitern des Kantonsspitals untersagt, für sich persönlich irgendwelche Zuwendungen wie Geschenke, Barbeträge und dergleichen anzunehmen, sich Vorteile zu verschaffen oder versprechen zu lassen. Widerrechtlich entgegengenommene Zuwendungen verfallen dem Staat.
-
-### 2 Kleine Zuwendungen durch die Patienten im üblichen Rahmen des Spitalwesens sind erlaubt.
-
-## IV. Patienten
-
-### Art. 22* Aufnahme <a id="art-22"></a>
-
-### 1 Das Kantonsspital ist verpflichtet, Notfälle unabhängig von Wohnort, Alter, Geschlecht und Nationalität des Patienten im Rahmen seiner Kapazität und seiner medizinischen Möglichkeiten aufzunehmen.
-
-### 2 Die Geschäftsleitung regelt das Aufnahmeverfahren.
+<sup>1</sup> Der Regierungsrat schliesst namens des Kantons mit dem Kantonsspital eine Vereinbarung über die gemäss den Artikeln 9 und 10 zu erbringenden Leistungen ab (Leistungsvereinbarung). Diese detailliert den Leistungsauftrag. In der Leistungsvereinbarung werden mindestens festgelegt: a. Inhalt und Umfang der zu erbringenden Leistungen (Leistungsprogramm nach Leistungsgruppen) gestützt auf Artikel 9 und die kantonale Versorgungsplanung (Art. 39 Abs. 1 Bst. d und e KVG); b. Art, Inhalt, Umfang und Abgeltung im Detail der zu erbringenden gemeinwirtschaftlichen Leistungen gemäss Artikel 10;
 
 ## VIII A/211/1
 
-### Art. 23 Ambulante Patienten <a id="art-23"></a>
+c. die Unterlagen, die das Kantonsspital für die Budgetierung des Kantons und das Reporting bereit zu stellen hat; d. Einzelheiten bezüglich der Qualitätsmessungen; e. die Verfügbarkeitsziele.
 
-### 1 Das Kantonsspital behandelt im weiteren ambulante Patienten. Die Behandlung beschränkt sich in der Regel auf: a. Notfälle; b. Zuweisungen von freipraktizierenden Ärzten, Abteilungen des Kantonsspitals, andern Spitälern oder Behörden; c. Vor- und Nachuntersuchungen im Zusammenhang mit einem stationären Aufenthalt.
+<sup>2</sup> Die Leistungsvereinbarung gilt unbefristet, eine angemessene Kündigungsfrist per Ende jeden Jahres ist vorzusehen.
 
-### 2 Über die Aufnahme zur Behandlung entscheidet der Chefarzt oder sein Stellvertreter.
+## IV. Abgeltung der Leistungen und Investitionen des Kantonsspitals
 
-#### Art. 24 Grundsätze der Behandlung <a id="art-24"></a>
+### Art. 14[^art_14-1] <a id="art-14"></a>
 
-### 1 Der Patient hat Anspruch auf Untersuchung, Behandlung und Pflege nach den anerkannten Grundsätzen der medizinischen Wissenschaft und der Humanität sowie der Wirtschaftlichkeit.
+Abgeltung von Leistungen
 
-### 2 Bezüglich Sterbehilfe sind die Richtlinien der Schweizerischen Akademie der medizinischen Wissenschaft massgebend.
+<sup>1</sup> Für die Abgeltung der Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung gelten die Bestimmungen über die Spitalfinanzierung gemäss Bundesgesetzgebung über die Krankenversicherung sinngemäss.
 
-#### Art. 25 Persönliche Freiheit der Patienten <a id="art-25"></a>
+<sup>2</sup> Die Abgeltung für gemeinwirtschaftliche Leistungen erfolgt pauschal im Voraus. Sie ist in der Leistungsvereinbarung festzulegen. Der Landrat entscheidet mit dem Budget über die kantonale Abgeltung der gemeinwirtschaftlichen Leistungen gemäss Artikel 10.
 
-### 1 Ärzte und Pflegepersonal sind verpflichtet, die persönliche Freiheit des Patienten zu wahren und seine Privatsphäre zu schützen, soweit es die Umstände zulassen.
+<sup>3</sup> Der Verwaltungsrat regelt die Abgeltung für privatärztliche Tätigkeit im Kantonsspital.
 
-### 2 Patientenverfügungen sind zu respektieren.
+[^art_14-1]: Inkrafttreten bei Anwendung abzuklären 10.5.2010–35
 
-#### Art. 26 Aufklärung <a id="art-26"></a>
+### Art. 15[^art_15-1] <a id="art-15"></a>
 
-### 1 Der Patient oder sein gesetzlicher Vertreter müssen über Diagnose, Behandlung und Risiken einer Behandlung aufgeklärt werden.
+Abgeltung von Investitionen
 
-### 2 Die Aufklärung kann in Notfällen vorläufig unterbleiben, wenn eine Verzögerung der Behandlung den Patienten gefährdet.
+<sup>1</sup> Die Investitionen in Immobilien und Mobilien werden dem Kantonsspital gemäss Bundesgesetzgebung über die Krankenversicherung (Anteil an den leistungsbezogenen Pauschalen) abgegolten.
 
-### 3 Von einer Aufklärung darf abgesehen werden, wenn befürchtet werden muss, dass sich der Zustand des Patienten deswegen verschlimmern könnte oder er dadurch übermässig belastet würde.
+<sup>2</sup> Der Landrat entscheidet im Rahmen des Budgets über die kantonale  Ab gel - tung von Investitionen für die Erbringung von gemeinwirtschaftlichen Leis - tungen gemäss Artikel 10.
 
-### 4 Verlangt der Patient ausdrücklich eine rückhaltlose und volle Aufklärung, darf ihm diese nicht verweigert werden.
+[^art_15-1]: Inkrafttreten bei Anwendung abzuklären 10.5.2010–35
 
-#### Art. 27 Medizinische Eingriffe und Operationen <a id="art-27"></a>
+## V. Berichtswesen und Controlling
 
-### 1 Medizinische Eingriffe und Operationen bedürfen der ausdrücklichen Einwilligung des urteilsfähigen Patienten oder des gesetzlichen Vertreters von
+### Art. 16 <a id="art-16"></a>
 
-## VIII A/211/1
+<sup>1</sup> Das Kantonsspital gewährleistet dem Departement Einsicht in Akten und Zutritt zu Räumlichkeiten und Einrichtungen.
 
-## unmündigen oder urteilsunfähigen Patienten. Ist der gesetzliche Vertreter nicht erreichbar, so genügt die Einwilligung des dem zuständigen Arzt bekannten nächsten Verwandten.
-
-### 2 Die Einwilligung ist nicht erforderlich, wenn: a. in Notfällen eine unmittelbare Lebensgefahr nicht anders abgewendet werden kann; b. ihre Einholung für den Unmündigen oder Entmündigten unzumutbare Folgen hätte.
-
-#### Art. 28 Zwangsbehandlung <a id="art-28"></a>
-
-### 1 Untersuchungen, Behandlungen und Pflege gegen den erklärten Willen des urteilsfähigen Patienten oder des gesetzlichen Vertreters eines urteilsunfähigen oder unmündigen Patienten sind nur zulässig, wenn eine akute Gesundheitsgefährdung nicht anders abgewendet werden kann.
-
-### 2 Vorbehalten bleiben die Bestimmungen des Zivilgesetzbuches über den fürsorgerischen Freiheitsentzug und der Strafprozessordnung[^2_vorbehalten_bleiben_die_bestimmungen_d-1].
-
-[^2_vorbehalten_bleiben_die_bestimmungen_d-1]: GS III F/1 1.7. 2009–34
-
-#### Art. 29 Mitwirkung des Patienten <a id="art-29"></a>
-
-### 1 Der Patient ist verpflichtet, das für Untersuchung, Pflege und Behandlung zuständige Personal im Rahmen seiner Möglichkeiten zu unterstützen und sich der Hausordnung zu unterziehen.
-
-### 2 Behandlungsunwillige Patienten dürfen jederzeit nach Rücksprache mit dem zuständigen Chefarzt oder seinem Stellvertreter entlassen werden.
-
-#### Art. 30 Patientenunterlagen <a id="art-30"></a>
-
-### 1 Über die Patienten werden Krankengeschichten und Patientenstatistiken, auch mittels EDV, geführt. Krankengeschichten und andere medizinische Unterlagen bleiben Eigentum des Kantonsspitals.
-
-### 2 Das Kantonsspital bewahrt medizinische Unterlagen eines Patienten für mindestens zehn Jahre seit der letzten Behandlung auf.
-
-### 3 Das Kantonsspital ist berechtigt, die jeweiligen Krankengeschichten dem behandelnden Haus- oder/und Spezialarzt zuzustellen, sofern der Patient dies gegenüber dem Kantonsspital nicht ausdrücklich ablehnt.
-
-### 4 Das Kantonsspital kann medizinische Unterlagen: a. zur wissenschaftlichen Auswertung oder für Gutachten freigeben; b. dem Patienten, seinem gesetzlichen Vertreter oder Dritten, soweit letztere ein berechtigtes Interesse nachweisen, zur Einsicht überlassen.
-
-### 5 Vorbehalten bleiben die Vorschriften über das Amts- und Berufsgeheimnis. In Streitfällen entscheidet das Departement.
+<sup>2</sup> Das Departement hat über die Einhaltung des Leistungsauftrages und der Leistungsvereinbarung zuhanden des Regierungsrates Bericht zu erstatten.
 
 ## VIII A/211/1
 
-### Art. 31 Fürsorge und Seelsorge <a id="art-31"></a>
+## VI. Haftung
 
-### 1 Der Patient hat Anspruch auf Hilfe durch den spitaleigenen Sozialdienst.
+### Art. 17 <a id="art-17"></a>
 
-### 2 Überdies stehen von der evangelisch-reformierten und der römisch-katholischen Landeskirche bestellte Spitalseelsorger dem Patienten zur Verfügung.
+<sup>1</sup> Die Haftung des Kantonsspitals richtet sich unter Vorbehalt der nachfolgenden Verfahrens bestimmungen sinngemäss nach Artikel 20 des  Gesund - heitsgesetzes und dem Staatshaftungs gesetz[^art_17-1].
 
-#### Art. 32 Unterricht und Forschung <a id="art-32"></a>
+<sup>2</sup> Die Geltendmachung von Haftungsbegehren im Sinne von Artikel 11 Absatz 1 des Staatshaftungsgesetzes gegen das Kantonsspital muss beim Verwaltungsrat erfolgen. Das Kantonsspital trifft die nötigen Abklärungen so rasch als möglich.
 
-### 1 Der Patient darf zu Unterrichts- und Forschungszwecken nur herangezogen werden, wenn er oder sein gesetzlicher Vertreter zugestimmt haben.
+<sup>3</sup> Kommt zwischen Anspruch stellender Person und Kantonsspital keine Einigung zustande, entscheidet das Departement durch Verfügung über das Haftungsbegehren. Dabei gilt die sechs monatige Behandlungsfrist gemäss Artikel 11 Absatz 2 des Staatshaftungsgesetzes.
 
-### 2 Beim klinischen Unterricht und bei Forschungsarbeiten ist Rücksicht auf die Privatsphäre des Patienten zu nehmen. Massgebend sind die Richtlinien der Schweizerischen Akademie der medizinischen Wissenschaft.
+<sup>4</sup> Gegen die Entscheide des Departements kann binnen 30 Tagen beim Verwaltungsgericht Beschwerde erhoben werden, wobei das Beschwerderecht auch dem Kantonsspital zusteht (Art. 63 Abs. 3 Gesundheitsgesetz).
 
-#### Art. 33 Entlassung <a id="art-33"></a>
+[^art_17-1]: GS II F/2
 
-### 1 Über Entlassungen entscheidet, unter Vorbehalt von behördlich verfügten Entlassungen, der zuständige Chefarzt oder sein Stellvertreter.
+## VII. Übergangs- und Schlussbestimmungen
 
-### 2 Der urteilsfähige Patient ist auf seinen Antrag hin vorzeitig zu entlassen, wenn nicht anzunehmen ist, dass er sich oder andere gefährdet, und er eine entsprechende Erklärung unterschreibt.
+### Art. 18 <a id="art-18"></a>
 
-### 3 Die vorzeitige Entlassung unmündiger oder entmündigter Personen bedarf der Zustimmung des gesetzlichen Vertreters.
+Rechtliche Verselbstständigung des Kantonsspitals
 
-#### Art. 34 Zwangsentlassung <a id="art-34"></a>
+<sup>1</sup> Das Kantonsspital Glarus wird unter der Bezeichnung «Kantonsspital Glarus AG» in eine privatrechtliche Aktiengesellschaft gemäss OR um - gewandelt.
 
-### 1 Der zuständige Chefarzt oder sein Stellvertreter kann, wenn dem Patienten keine unmittelbaren oder schweren Nachteile erwachsen, die vorzeitige Entlassung anordnen, sofern der Patient: a. für den Behandlungserfolg ausschlaggebende Anordnungen der behandelnden Ärzte oder des Pflegepersonals wiederholt missachtet; b. den Betrieb in schwerwiegender Weise stört.
+<sup>2</sup> Der Kanton bringt die betriebsnotwendigen Gebäude, Mobilien und Einrichtungen als Sacheinlage und Sachübernahme in das Kantonsspital ein.
 
-### 2 Ferner können Patienten zugunsten dringender Neuaufnahmen vorzeitig entlassen werden, sofern ihnen dadurch keine unmittelbaren oder schweren Nachteile erwachsen.
+### Art. 19 <a id="art-19"></a>
 
-#### Art. 35 Wegleitung Der Patient erhält eine Wegleitung, in der er über das Aufnahmeverfahren, den Tagesablauf, die Hausordnung, die Dienstleistungen des Kantons- <a id="art-35"></a>
+Gründung
+
+<sup>1</sup> Die Durchführung der Umwandlung obliegt dem Regierungsrat.
+
+<sup>2</sup> Der Regierungsrat beschliesst die ersten Statuten des Kantonsspitals.
+
+<sup>3</sup> Er wählt die Mitglieder und die Präsidentin oder den Präsidenten des ers ten Verwaltungsrates sowie die erste aktienrechtliche Revisionsstelle des Kantonsspitals nach der Umwandlung.
+
+### Art. 20 <a id="art-20"></a>
+
+Änderung bisherigen Rechts
+
+Mit Inkrafttreten dieser Verordnung werden aufgehoben: a. Verordnung vom 25. September 1997 über die Organisation des Kantonsspitals;
 
 ## VIII A/211/1
 
-## spitals, die Rechte und Pflichten des Patienten und das Entlassungsverfahren orientiert wird.
+b. Beschluss vom 25. September 1996 über den Leistungsauftrag des Kantonsspitals; c. Beschluss vom 24. Januar 2001 über die Spitalfinanzierung; d. Taxordnung vom 24. Dezember 2002 für zusatzversicherte Patienten; e. Personalreglement vom 18. Dezember 2001 für Kader-, Beleg- und Kon - siliar ärzte am Kantonsspital; f. Personalreglement vom 6. Oktober 2004 für die Assistenzärzte am Kantonsspital Glarus; g. Personalreglement des Kantonsspitals vom 18. September 2008; h. Personalreglement vom 18. Januar 2006 für die Oberärzte am Kantonsspital Glarus; i. Reglement vom 18. September 2008 über die Inkonvenienzen am Kantonsspital Glarus.
 
-### Art. 36 Obduktion <a id="art-36"></a>
+### Art. 21 <a id="art-21"></a>
 
-### 1 Die Leichen der im Kantonsspital verstorbenen Patienten können obduziert werden.
+Inkraftsetzung
 
-### 2 Dem ausdrücklichen Wunsch der nächsten Angehörigen, auf eine Obduktion zu verzichten, wird nach Möglichkeit entsprochen.
+Der Regierungsrat bestimmt das Inkrafttreten dieser Verordnung. Er kann sie gestaffelt in Kraft setzen.
 
-## V. Schluss- und Übergangsbestimmungen
-
-### Art. 37 Rechtsschutz <a id="art-37"></a>
-
-### 1 Das Departement ist Beschwerdeinstanz gegen erstinstanzliche Verfügungen der Organe des Kantonsspitals.
-
-### 2 Gegen erstinstanzliche Verfügungen des Departements kann binnen
-
-### 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
-
-### 3 Beschwerdeentscheide des Departements und des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^3_beschwerdeentscheide_des_departements_-1] der
-
-[^3_beschwerdeentscheide_des_departements_-1]: GS III G/1 1.7. 2009–34
-
-## Beschwerde an das Verwaltungsgericht.
-
-### Art. 38 Inkrafttreten; Aufhebung bisherigen Rechts <a id="art-38"></a>
-
-### 1 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
-
-### 2 Damit werden die Verordnung vom 26. April 1978 über die Organisation des Kantonsspitals und die Taxordnung vom 24. April 1974 aufgehoben.
+Datum des Inkrafttretens: 1. Juni 2011 (ausgenommen Art. 14 und 15)
