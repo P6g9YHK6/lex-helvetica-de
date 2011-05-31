@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 192](https://img.shields.io/badge/Erlasse-192-A3261F)
+![Erlasse: 193](https://img.shields.io/badge/Erlasse-193-A3261F)
 
 ## Bereiche
 
@@ -191,6 +191,7 @@
 | [0.142.117.271](0.142.117.271%20Notenaustausch%20betreffend%20die%20Anerkennung%20Syriens%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Syriens |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
 | [0.142.117.432](0.142.117.432%20Notenaustausch-9.%20M%C3%A4rz%202004%20mit%20der%20Regierung%20der%20Tschechischen%20Republik%20%C3%BCber%20die%20gegenseitige%E2%80%A6%20%282004%29.md) | Notenaustausch vom 31. Juli 2003/9. März 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik über die gegenseitige Aufhebung der Visumpflicht |  | 2004-12-23 | 2004-12-23 ([AS 2005 89](https://fedlex.data.admin.ch/eli/oc/2005/19)) |
 | [0.142.117.437](0.142.117.437%20Abkommen%20mit%20der%20Regierung%20der%20Tschechischen%20Republik%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281997%29.md) | Abkommen vom 19. Mai 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik über den Austausch von Stagiaires |  | 1997-06-06 | 1997-06-06 ([AS 2000 2038](https://fedlex.data.admin.ch/eli/oc/2000/307)) |
+| [0.142.117.439](0.142.117.439%20Abkommen%20mit%20der%20Tschechischen%20Republik%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 17. September 2009 zwischen der Schweizerischen Eidgenossenschaft und der Tschechischen Republik über die Rückübernahme von Personen mit unbefugtem Aufenthalt in ihrem Hoheitsgebiet (mit Prot.) |  | 2011-06-01 | 2011-06-01 ([AS 2011 2203](https://fedlex.data.admin.ch/eli/oc/2011/299)) |
 | [0.142.117.452](0.142.117.452%20Briefwechsel%20mit%20Thailand%20%C3%BCber%20die%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20von%20Diplomaten%E2%80%A6%20%281990%29.md) | Briefwechsel vom 30. Juli 1990 zwischen der Schweiz und Thailand über die Aufhebung der Visumpflicht für Inhaber von Diplomaten-, Dienst- oder Sonderpässen |  | 1990-08-29 | 1990-08-29 ([AS 1991 1892](https://fedlex.data.admin.ch/eli/oc/1991/1892_1892_1892)) |
 | [0.142.117.631](0.142.117.631%20Freundschaftsvertrag%20mit%20der%20T%C3%BCrkei%20%281925%29.md) | Freundschaftsvertrag vom 19. September 1925 zwischen der Schweiz und der Türkei |  | 1927-04-23 | 1927-04-23 ([AS 43 98](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Niederlassungsabkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 13. Dezember 1930 zwischen der Schweiz und der Türkischen Republik (mit Unterzeichnungsprotokoll) |  | 1932-04-16 | 1932-04-16 ([AS 48 216](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
