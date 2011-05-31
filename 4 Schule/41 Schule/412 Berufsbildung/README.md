@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 162](https://img.shields.io/badge/Erlasse-162-A3261F)
+![Erlasse: 163](https://img.shields.io/badge/Erlasse-163-A3261F)
 
 ## Erlasse
 
@@ -162,6 +162,7 @@
 | [412.101.221.57](412.101.221.57%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Assistentin%20Gesundheit%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 20. Dezember 2010 über die berufliche Grundbildung Assistentin Gesundheit und Soziales/Assistent Gesundheit und Soziales mit eidgenössischem Berufsattest (EBA) |  | 2010-08-01 | 2010-08-01 ([AS 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.221.58](412.101.221.58%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Veranstaltungsfachfrau-Veranstaltungsfachmann%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Veranstaltungsfachfrau/Veranstaltungsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-03-01 | 2011-03-01 ([AS 2011 647](https://fedlex.data.admin.ch/eli/oc/2011/102)) |
 | [412.101.221.59](412.101.221.59%20Verordnung%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%E2%80%A6.md) | Verordnung über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Cheministen und des Lehrplans für den beruflichen Unterricht |  | 2011-02-01 | 2011-02-01 ([AS 2011 835](https://fedlex.data.admin.ch/eli/oc/2011/125)) |
+| [412.101.221.60](412.101.221.60%20Verordnung%20des%20BBT%20%C3%BCber%20die%20berufliche%20Grundbildung%20Matrosin-Matrose%20der%20Binnenschifffahrt%E2%80%A6%20%28EFZ%29.md) | Verordnung des BBT über die berufliche Grundbildung Matrosin/Matrose der Binnenschifffahrt mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-06-01 | 2011-06-01 ([AS 2011 1943](https://fedlex.data.admin.ch/eli/oc/2011/286)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20BBT%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%20Grundbildung.md) | Verordnung des BBT über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20EVD%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des EVD über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2010-11-01 ([AS 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2009-08-01 ([AS 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
