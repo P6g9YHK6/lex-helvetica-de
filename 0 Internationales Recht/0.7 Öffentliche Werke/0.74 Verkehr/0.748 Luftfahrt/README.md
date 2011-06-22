@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 174](https://img.shields.io/badge/Erlasse-174-A3261F)
+![Erlasse: 175](https://img.shields.io/badge/Erlasse-175-A3261F)
 
 ## Erlasse
 
@@ -106,6 +106,7 @@
 | [0.748.127.195.36](0.748.127.195.36%20Abkommen%20mit%20der%20Republik%20Malediven%20%C3%BCber%20den%20Luftlinienverkehr%20%281993%29.md) | Abkommen vom 25. Oktober 1993 zwischen der Schweizerischen Eidgenossenschaft und der Republik Malediven über den Luftlinienverkehr (mit Anhang) |  | 1997-05-18 | 1997-05-18 ([AS 2001 1631](https://fedlex.data.admin.ch/eli/oc/2001/242)) |
 | [0.748.127.195.41](0.748.127.195.41%20Abkommen%20mit%20der%20Republik%20Mali%20%C3%BCber%20den%20Luftlinienverkehr%20%281981%29.md) | Abkommen vom 27. Juni 1981 zwischen der Schweizerischen Eidgenossenschaft und der Republik Mali über den Luftlinienverkehr (mit Anhang) |  | 1989-10-04 | 1989-10-04 ([AS 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.195.45](0.748.127.195.45%20Abkommen%20mit%20der%20Republik%20Malta%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%28mit%20Anhang%29.md) | Abkommen vom 4. Oktober 1977 zwischen der Schweizerischen Eidgenossenschaft und der Republik Malta über den regelmässigen Luftverkehr (mit  Anhang) |  | 1978-12-28 | 1997-05-08 ([AS 1978 2034](https://fedlex.data.admin.ch/eli/oc/1978/2034_2034_2034)) |
+| [0.748.127.195.491](0.748.127.195.491%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Marokko%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%282011%29.md) | Abkommen vom 23. Juni 2011 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Marokko über den regelmässigen Luftverkehr (mit Anhang) |  | 2011-06-23 | 2011-06-23 ([AS 2012 763](https://fedlex.data.admin.ch/eli/oc/2012/113)) |
 | [0.748.127.195.492](0.748.127.195.492%20Abkommen%20mit%20Marokko%20%C3%BCber%20den%20nicht%20regelm%C3%A4ssigen%20Luftverkehr%20%281962%29.md) | Abkommen vom 5. Juli 1962 zwischen der Schweiz und Marokko über den nicht regelmässigen Luftverkehr |  | 1964-03-19 | 1964-03-19 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.58](0.748.127.195.58%20Abkommen%20mit%20der%20Islamischen%20Republik%20Mauretanien%20%C3%BCber%20den%20Luftlinienverkehr%20%281979%29.md) | Abkommen vom 13. März 1979 zwischen der Schweizerischen Eidgenossenschaft und der Islamischen Republik Mauretanien über den Luftlinienverkehr (mit Anhang) |  | 1980-04-10 | 1980-04-10 ([AS 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
 | [0.748.127.195.72](0.748.127.195.72%20Abkommen%20mit%20der%20Regierung%20der%20Mongolei%20%C3%BCber%20den%20Luftverkehr%20%282000%29.md) | Abkommen vom 3. März 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Mongolei über den Luftverkehr (mit Anhang) |  | 2000-03-03 | 2000-03-03 ([AS 2006 2715](https://fedlex.data.admin.ch/eli/oc/2006/420)) |
