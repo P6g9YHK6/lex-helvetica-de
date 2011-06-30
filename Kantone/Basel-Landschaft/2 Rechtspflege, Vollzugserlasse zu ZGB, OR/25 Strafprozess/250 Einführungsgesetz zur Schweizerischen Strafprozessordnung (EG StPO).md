@@ -4,7 +4,7 @@ nr: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 short: "EG StPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/250"
-version_date: "2011-01-01"
+version_date: "2011-07-01"
 type: "Gesetz"
 adopted: "2009-03-12"
 in_force_since: "2011-01-01"
@@ -164,10 +164,14 @@ c. die Fünferkammer des Strafgerichts alle übrigen Straftaten.
 
 <sup>3</sup> Verbindungsstrafen und zusätzliche Übertretungsstrafen verändern die Zuständigkeiten nicht.
 
-<sup>4</sup> Das Zwangsmassnahmengericht nimmt die Aufgaben gemäss Artikel 18 StPO[^art_14-2] wahr.
+<sup>4</sup> [^art_14-2] Das Zwangsmassnahmengericht nimmt folgende Aufgaben wahr:
+
+<sup>2</sup> a. Aufgaben gemäss Artikel 18 StPO ;
+
+b. weitere durch Gesetz übertragene Aufgaben.
 
 [^art_14-1]: SR 311.0
-[^art_14-2]: SR 312.0
+[^art_14-2]: Fassung vom 3. März 2011 (GS 37.528), in Kraft seit 1. Juli 2011.
 
 #### § 15 Berufungsgericht, Beschwerdeinstanz <a id="art-15"></a>
 
@@ -175,7 +179,7 @@ c. die Fünferkammer des Strafgerichts alle übrigen Straftaten.
 
 a. die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, Übertretungen sowie Verbrechen und Vergehen, für welche eine Massnahme nach den
 
-<sup>2</sup> Artikel 59-63 des Schweizerischen Strafgesetzbuchs (StGB) , eine Freiheitsstrafe von bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit, eine Busse oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, ein Freiheitsentzug bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit oder eine Busse beantragt wird;
+<sup>3</sup> Artikel 59-63 des Schweizerischen Strafgesetzbuchs (StGB) , eine Freiheitsstrafe von bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit, eine Busse oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, ein Freiheitsentzug bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit oder eine Busse beantragt wird;
 
 b. die Fünferkammer des Kantonsgerichts, Abteilung Strafrecht, alle anderen Verbrechen und Vergehen.
 
@@ -627,7 +631,7 @@ b. Das Dekret vom 29. März 1982[^art_34-2] über internationale Rechtshilfe in 
 
 #### § 35 Inkrafttreten <a id="art-35"></a>
 
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes . 17
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
 
 ## Vademekum
 
@@ -653,6 +657,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 03.03.2011 | 37.528 | 01.07.2011 | wg. VICLAS-Konkordat |
 
 ## Mit diesem Gesetz aufgehoben wurde:
 
@@ -673,12 +678,12 @@ aufgehoben mit Wirkung ab 1. Januar 2011
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
 | 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO; Erlass aufgehoben |
+| 18.10.2007 | 36.516 | 01.02.2008 |
 
 18
 
-| 18.10.2007 | 36.516 | 01.02.2008 | |
-|---|---|---|---|
 | 16.11.2006 | 36.213 | 01.08.2007 | LRV 2005-052 |
+|---|---|---|---|
 | 02.11.2006 | 36.7 | 01.01.2007 | LRV 2006-163 |
 | 23.06.2005 | 35.657 | 01.01.2006 | LRV 2005-076 |
 | 21.04.2005 | 35.1099 | 01.01.2007 | LRV 2004-235 |
