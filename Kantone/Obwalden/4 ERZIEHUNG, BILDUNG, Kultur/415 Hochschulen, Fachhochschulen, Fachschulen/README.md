@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -33,5 +33,6 @@
 | [415.421](415.421%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zum%20Zentralschweizer%20Fachhochschul-Konkordat%20%28ZFHVo%29.md) | Kantonsratsbeschlussüber den Beitritt zum Zentralschweizer Fachhochschul-Konkordat | ZFHVo | 2000-11-30 | 2000-11-30 |
 | [415.51](415.51%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [415.511](415.511%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Fachschulvereinbarung |  | 1999-11-25 | 1999-11-25 |
+| [415.331a](415.331a%20Kantonsratsbeschluss%20%C3%BCber%20den%20Austritt%20aus%20dem%20PHZ-Konkordat%20oder%20dessen%20Aufhebung.md) | Kantonsratsbeschluss über den Austritt aus dem PHZ-Konkordat oder dessen Aufhebung |  | 2011-07-01 | 2011-07-01 |
 | [415.33a](415.33a%20Vereinbarung%20der%20Kantone%20Uri%2C%20Schwyz%2C%20Obwalden%2C%20Nidwalden%20und%20Zug%20%C3%BCber%20die%20Aufhebung%20des%20Konkordats%E2%80%A6.md) | Vereinbarung der Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug über die Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz |  | 2011-02-10 | 2011-02-10 |
 | [415.33b](415.33b%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Aufhebung%20des%20Konkordats%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%E2%80%A6.md) | Vereinbarung über den Vollzug der Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz |  | 2011-02-10 | 2011-02-10 |
