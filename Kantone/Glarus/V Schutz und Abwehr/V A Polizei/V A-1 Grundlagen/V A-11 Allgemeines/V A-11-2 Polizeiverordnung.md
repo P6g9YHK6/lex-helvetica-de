@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V A/11/2"
 title: "Polizeiverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.2"
-version_date: "2008-05-01"
+version_date: "2011-07-01"
 type: "Verordnung"
 adopted: "2008-04-29"
 in_force_since: "2002-10-29"
@@ -50,7 +50,7 @@ Unterstellung, Leitung, Zusammensetzung
 
 ### Art. 3 Führung <a id="art-3"></a>
 
-<sup>1</sup> Der Polizeikommandant sowie die ihm direkt unterstellten Abteilungsleiter und Stabsmitarbeiter bilden zusammen den Führungsstab der Kantonspolizei (Polizeikommando). Er steht unter der Leitung des Polizeikommandanten.
+<sup>1</sup> Der Polizeikommandant sowie die ihm direkt unterstellten Abteilungsleiter und Stabsmitarbeiter bilden zusammen den Führungsstab der Kantons - polizei (Polizeikommando). Er steht unter der Leitung des Polizeikommandanten.
 
 <sup>2</sup> Die Stellvertreter des Polizeikommandanten rekrutieren sich aus den Direktunterstellten.
 
@@ -70,7 +70,7 @@ Dienstgradeinstufung, Lohnbandzuordnung
 
 <sup>2</sup> Die Lohnbandzuordnung richtet sich nach den Bestimmungen der Lohnverordnung[^art_5-1], die Gradeinstufung gemäss den Bestimmungen der vorliegenden Verordnung.
 
-[^art_5-1]: GS II/C/1/1
+[^art_5-1]: GS II C/1/1
 
 ### Art. 6 Bezeichnung der Dienstgrade <a id="art-6"></a>
 
@@ -150,21 +150,21 @@ Bei Eröffnung eines Strafverfahrens gegen Korpsangehörige wegen einer Handlung
 
 oder eine für die Erfüllung der in Frage stehenden Aufgaben ausreichende andere Ausbildung absolviert hat.
 
-<sup>2</sup> Nicht erforderlich ist das Schweizer Bürgerrecht oder die Absolvierung einer polizeilichen Grundausbildung bei Sicherheitsassistenten und Zivilangestellten.
+<sup>2</sup> Nicht erforderlich ist das Schweizer Bürgerrecht oder die Absolvierung einer polizeilichen Grundausbildung bei Sicherheitsassistenten und Zivil - angestellten.
 
 ### Art. 18 Ausbildung <a id="art-18"></a>
 
 <sup>1</sup> Die Ausbildung der Polizeiaspiranten erfolgt in einer anerkannten Polizeischule. Die Voraussetzungen für die Aufnahme entsprechen denjenigen von Artikel 19 Absatz 1 für die Aufnahme in das Polizeikorps.
 
-<sup>2</sup> Die Anstellung der Polizeiaspiranten erfolgt für die Dauer der Grundausbildung an der Polizeischule provisorisch. Deren Bestehen ist zusammen mit den übrigen Qualifikationen massgeblich für die definitive Anstellung.
+<sup>2</sup> Die Anstellung der Polizeiaspiranten erfolgt für die Dauer der Grundaus - bildung an der Polizeischule provisorisch. Deren Bestehen ist zusammen mit den übrigen Qualifikationen massgeblich für die definitive Anstellung.
 
 ### Art. 19 Rückererstattung von Ausbildungskosten <a id="art-19"></a>
 
 <sup>1</sup> Polizeiaspiranten haben sich für vier Jahre bei der Kantonspolizei zu verpflichten. Bei einem vorzeitigen Austritt aus dem Polizeikorps sind die Ausbildungskosten anteilsmässig zurückzuerstatten. Vor Beginn der Polizeischule sind entsprechende Vereinbarungen abzuschliessen.
 
-<sup>2</sup> Kommt es zu keiner definitiven Anstellung des Polizeiaspiranten, insbesondere weil die Ausbildung abgebrochen oder nicht erfolgreich abgeschlossen wurde, werden die entstandenen Ausbildungskosten zurückgefordert.
+<sup>2</sup> Kommt es zu keiner definitiven Anstellung des Polizeiaspiranten, insbesondere weil die Ausbildung abgebrochen oder nicht erfolgreich abgeschlossen wurde, werden die entstandenen Ausbildungskosten zurück - gefordert.
 
-<sup>3</sup> Bei Vorliegen wichtiger Gründe für die Beendigung des Anstellungsverhältnisses kann auf die Rückerstattung der Ausbildungskosten verzichtet werden.
+<sup>3</sup> Bei Vorliegen wichtiger Gründe für die Beendigung des Anstellungsver - hältnisses kann auf die Rückerstattung der Ausbildungskosten verzichtet werden.
 
 ### Art. 20 Amtseid <a id="art-20"></a>
 
@@ -182,7 +182,7 @@ oder eine für die Erfüllung der in Frage stehenden Aufgaben ausreichende ander
 
 <sup>2</sup> Korpsangehörige können auch zu unregelmässigen Zeiten sowie an Feiertagen und arbeitsfreien Tagen zum Einsatz aufgeboten werden.
 
-<sup>3</sup> Der Polizeikommandant regelt die Einzelheiten der Arbeits- und Dienstplanung. Er kann in besonderen Fällen die Anwendung der Bestimmungen des kantonalen Arbeitszeitreglementes vorsehen.
+<sup>3</sup> Der Polizeikommandant regelt die Einzelheiten der Arbeits- und Dienst - planung. Er kann in besonderen Fällen die Anwendung der Bestimmungen des kantonalen Arbeitszeitreglementes vorsehen.
 
 ### Art. 22 Ausgleichsruhetage <a id="art-22"></a>
 
@@ -252,7 +252,7 @@ Die Kantonspolizei kann im Rahmen der Erfüllung ihrer gesetzlichen Aufgaben, f�
 
 ### Art. 32 VII. Zusammenarbeit mit Ortsgemeinden <a id="art-32"></a>
 
-Die Kantonspolizei kann nach Rücksprache mit dem Departement mit den Gemeinden gegen kostendeckende Entschädigung spezifische Dienstleistungspakete im Bereich der polizeilichen Aufgaben vereinbaren.
+Die Kantonspolizei kann nach Rücksprache mit dem Departement mit den Gemeinden gegen kostendeckende Entschädigung spezifische Dienst - leistungspakete im Bereich der polizeilichen Aufgaben vereinbaren.
 
 ### Art. 33 VIII. Bearbeiten von Personendaten <a id="art-33"></a>
 
@@ -260,43 +260,51 @@ Geltungsbereich
 
 <sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bearbeitung von personen-, fall- und sachbezogener Daten durch die Kantonspolizei, soweit sie nicht als Gerichtspolizei tätig ist.
 
-<sup>2</sup> Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung[^art_33-1]. Dies betrifft sämtliche Daten, welche zur Abklärung einer strafbaren Handlung erhoben werden.
-
-[^art_33-1]: GS III F/1
+<sup>2</sup> Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozess - ordnung. Dies betrifft sämtliche Daten, welche zur Abklärung einer straf - baren Handlung erhoben werden.
 
 ## V A/11/2
 
-### 3 Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die bundesrechtlichen Bestimmungen.
+<sup>3</sup> Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die bundesrechtlichen Bestimmungen.
 
-#### Art. 34 Datenerhebung <a id="art-34"></a>
+### Art. 34 Datenerhebung <a id="art-34"></a>
 
-### 1 Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres gesetzlichen Auftrags aus offenen, privaten und amtlichen Quellen erheben oder entgegennehmen.
+<sup>1</sup> Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres gesetzlichen Auftrags aus offenen, privaten und amtlichen Quellen erheben oder entgegennehmen.
 
-### 2 Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-, Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren anfragen.
+<sup>2</sup> Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-, Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren anfragen.
 
-### 3 Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei relevante Daten im Abrufverfahren zugänglich machen.
+<sup>3</sup> Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei relevante Daten im Abrufverfahren zugänglich machen.
 
-#### Art. 35 Datenzugriff <a id="art-35"></a>
+### Art. 35 Datenzugriff <a id="art-35"></a>
 
-### 1 Mitarbeitende der Kantonspolizei haben Zugang zu den Daten, soweit dies für die Erfüllung gerichts- oder sicherheitspolizeilicher Aufgaben notwendig ist.
+<sup>1</sup> Mitarbeitende der Kantonspolizei haben Zugang zu den Daten, soweit dies für die Erfüllung gerichts- oder sicherheitspolizeilicher Aufgaben notwendig ist.
 
-### 2 Das Polizeikommando regelt die Verantwortlichkeiten und weiteren Einzelheiten.
+<sup>2</sup> Das Polizeikommando regelt die Verantwortlichkeiten und weiteren Einzelheiten.
 
-#### Art. 36 Datenaufbewahrung, Löschung <a id="art-36"></a>
+### Art. 35<sup>a</sup> <a id="art-35a"></a>
 
-### 1 Sicherheitspolizeiliche Daten sind zu vernichten, sofern innert fünf Jahren keine sicherheitsrelevanten Erkenntnisse mehr anfallen.
+ViCLAS-Konkordat
 
-### 2 Verwaltungspolizeiliche Daten unterliegen keinen Löschungsfristen.
+<sup>1</sup> Die Kantonspolizei meldet gemäss Artikel 13 ViCLAS-Konkordat der Aussenstelle die löschungspflichtigen Daten bzw. den Fristenstillstand während des Vollzugs einer Freiheitsstrafe oder einer Massnahme.
 
-#### Art. 37 Organisation, Aufsicht <a id="art-37"></a>
+<sup>2</sup> Ihr haben hierfür folgende Stellen ohne Verzug anzuzeigen: a. Fachstelle Justizvollzug und Staats- und Jugendanwaltschaft als  Voll - zugsbehörde im Jugendstrafrecht den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme (Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat); b. urteilende Gerichte die erfolgten Freisprüche (Art. 13 Abs. 1 Bst. e und f ViCLAS-Konkordat); c. Staats- und Jugendanwaltschaft die definitive Ausräumung eines Verdachts (Art. 13 Bst. e ViCLAS-Konkordat).
 
-### 1 Für die Datensicherheit gelten die allgemeinen kantonalen Vorschriften.[^1_für_die_datensicherheit_gelten_die_all-1]
-
-[^1_für_die_datensicherheit_gelten_die_all-1]: GS I F 1.7. 2008–33
-
-### 2 Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie trifft die notwendigen Massnahmen zum Schutz der Daten vor unberechtigtem Zugriff und Verlust.
+<sup>3</sup> Die meldepflichtigen Stellen gemäss Absatz 2 werden von der Kantons - polizei hinsichtlich der Personen, die im ViCLAS verzeichnet sind, entsprechend informiert.
 
 ## V A/11/2
+
+### Art. 36 Datenaufbewahrung, Löschung <a id="art-36"></a>
+
+<sup>1</sup> Sicherheitspolizeiliche Daten sind zu vernichten, sofern innert fünf Jahren keine sicherheitsrelevanten Erkenntnisse mehr anfallen.
+
+<sup>2</sup> Verwaltungspolizeiliche Daten unterliegen keinen Löschungsfristen.
+
+### Art. 37 Organisation, Aufsicht <a id="art-37"></a>
+
+<sup>1</sup> Für die Datensicherheit gelten die allgemeinen kantonalen Vorschriften.[^art_37-1]
+
+<sup>2</sup> Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie trifft die notwendigen Massnahmen zum Schutz der Daten vor unberechtigtem Zugriff und Verlust.
+
+[^art_37-1]: GS I F
 
 ### Art. 38 IX. Schlussbestimmungen <a id="art-38"></a>
 
@@ -312,6 +320,17 @@ Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben: a. D
 
 Der Regierungsrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2008[^art_40-1]
+## V A/11/2
 
-[^art_40-1]: B des RR vom 29. April 2008
+Datum des Inkrafttretens: 1. Mai 2008<sup>1)</sup>
+
+Änderung der Verordnung:
+
+| RR 7. Juli 2011 | (SBE 12. Bd. | ) |
+|---|---|---|
+
+Art. 35<sup>a</sup> (n) in Kraft ab 1. Juli 2011
+
+1\) B des RR vom 29. April 2008
+
+7.7. 2011–35
