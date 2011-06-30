@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,3 @@
 |---|---|---|---|---|
 | [743.0.1](743.0.1%20Gesetz%20%C3%BCber%20den%20Wasserbau%20%282004%29.md) | Gesetz über den Wasserbau |  | 2004-02-01 | - |
 | [743.0.1](743.0.1%20Wasserbau.md) | Wasserbau |  | 2011-03-17 | 2011-03-17 |
-| [743.0.12](743.0.12%20Beschluss%20%C3%BCber%20die%20Anwendung%20von%20Artikel%2041%20%28Abs.%201%20und%202%29%20des%20Gesetzes%20%C3%BCber%20den%20Wasserbau.md) | Beschluss über die Anwendung von Artikel 41 (Abs. 1 und 2) des Gesetzes vom 26. November 1975 über den Wasserbau |  | 2005-01-01 | 2005-01-01 |
-| [743.0.13](743.0.13%20Beschluss%20%C3%BCber%20die%20Anwendung%20von%20Artikel%2041bis%20des%20Gesetzes%20%C3%BCber%20den%20Wasserbau.md) | Beschluss über die Anwendung von Artikel 41bis des Gesetzes über den Wasserbau |  | 2005-01-01 | 2005-01-01 |
