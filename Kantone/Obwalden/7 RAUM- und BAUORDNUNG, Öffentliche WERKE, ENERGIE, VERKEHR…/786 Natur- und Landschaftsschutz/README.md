@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [786.52](786.52%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonale%20Naturschutzzone%20Wichelsee%2C%20Gemeinden%20Alpnach%20und%20Sarnen.md) | Regierungsratsbeschluss über die kantonale Naturschutzzone Wichelsee, Gemeinden Alpnach und Sarnen |  | 2006-03-16 | 2006-03-16 ([OW OGS 2006, 019 - ABl 2006, 411](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/857/pdf_file)) |
 | [786.53](786.53%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonale%20Naturschutzzone%20Usser%20Allmend%20%E2%80%93%20Schwerzbachried%2C%20Gemeinde%E2%80%A6.md) | Regierungsratsbeschluss über die kantonale Naturschutzzone Usser Allmend – Schwerzbachried, Gemeinde Giswil |  | 2007-06-29 | 2007-06-29 ([OW OGS 2007, 044 - ABl 2007, 1162](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/977/pdf_file)) |
 | [786.54](786.54%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonale%20Naturschutzzone%20Sackboden%2C%20Gemeinde%20Sachseln.md) | Regierungsratsbeschluss über die kantonale Naturschutzzone Sackboden, Gemeinde Sachseln |  | 2008-04-25 | 2008-04-25 ([OW OGS 2008, 038 - ABl 2008, 711](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1066/pdf_file)) |
+| [786.55](786.55%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonale%20Naturschutzzone%20Hanenried%20und%20die%20kantonale%E2%80%A6.md) | Regierungsratsbeschluss über die kantonale Naturschutzzone Hanenried und die kantonale Gewässerraumzone Kleine Melchaa, Gemeinden Sachseln und Giswil |  | 2011-07-01 | 2011-07-01 ([OW OGS 2011, 038 - ABl 2011, 1187](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/77/pdf_file)) |
