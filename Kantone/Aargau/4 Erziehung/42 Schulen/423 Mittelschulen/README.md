@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [423.120](423.120%20Dekret%20%C3%BCber%20die%20Mittelschulen%20%28Mittelschuldekret%29.md) | Dekret über die Mittelschulen | Mittelschuldekret | 2010-08-01 | 2010-08-01 |
+| [423.120](423.120%20Dekret%20%C3%BCber%20die%20Mittelschulen%20%28Mittelschuldekret%29.md) | Dekret über die Mittelschulen | Mittelschuldekret | 2010-08-01 | 2011-07-01 |
 | [423.121](423.121%20Verordnung%20%C3%BCber%20die%20Mittelschulen%20%28Mittelschulverordnung%29.md) | Verordnung über die Mittelschulen | Mittelschulverordnung | 2010-08-01 | 2011-05-01 |
 | [423.152](423.152%20Verordnung%20%C3%BCber%20die%20Promotion%20und%20die%20Maturit%C3%A4t%20am%20Gymnasium%20%28V%20Gymnasium%29.md) | Verordnung über die Promotion und die Maturität am Gymnasium | V Gymnasium | 2003-07-01 | 2010-08-01 ([AG 2010 Seiten 152-155](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/336/pdf_file)) |
 | [423.155](423.155%20Verordnung%20%C3%BCber%20die%20Promotion%2C%20das%20eidgen%C3%B6ssische%20F%C3%A4higkeitszeugnis%20und%20die%20Berufsmaturit%C3%A4t%E2%80%A6%20%28V%20WMS%29.md) | Verordnung über die Promotion, das eidgenössische Fähigkeitszeugnis und die Berufsmaturität an der Wirtschaftsmittelschule | V WMS | 2010-08-01 | 2010-08-01 ([AG 2010 Seiten 156-165](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/337/pdf_file)) |
