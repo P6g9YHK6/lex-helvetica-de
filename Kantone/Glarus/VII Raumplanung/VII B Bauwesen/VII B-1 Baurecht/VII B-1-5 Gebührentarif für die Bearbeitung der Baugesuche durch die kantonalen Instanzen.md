@@ -3,57 +3,59 @@ canton: "GL"
 nr: "VII B/1/5"
 title: "Gebührentarif für die Bearbeitung der Baugesuche durch die kantonalen Instanzen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.5"
-version_date: "2006-05-07"
+version_date: "2011-07-01"
 type: "Verordnung"
 adopted: "2011-06-07"
 in_force_since: "2004-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Gebührentarif für die Bearbeitung der Baugesuche durch die kantonalen Instanzen
 
-# VII B/1/5
+Vom 07.06.2011 (Stand 01.07.2011)
 
-2004
+Der Regierungsrat,
 
-## Gebührentarif für die Bearbeitung der Baugesuche durch die kantonalen Instanzen
+gestützt auf Artikel 84 Absatz 2 des Raumentwicklungs- und Baugesetzes,[^preamble-1]
 
-(Vom 29. Juni 2004)
+beschliesst:
 
-## Der Regierungsrat, gestützt auf Artikel 53 <sup>a</sup> Absatz 2 des Raumplanungs- und Baugesetzes,[^der_regierungsrat-1]
+[^preamble-1]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de)
 
-[^der_regierungsrat-1]: GS VII B/1/1 7.5.2006–30/31
+## Art. 1 Bearbeitungsgebühr <a id="art-1"></a>
 
-## beschliesst:
+<sup>1</sup> Die Bearbeitungsgebühr beträgt:
 
-### Art. 1 Bearbeitungsgebühr Die Bearbeitungsgebühr beträgt: a. kleiner Aufwand (max. 30. Min.) pauschal 50 Franken je Verwaltungsstelle; b. mittlerer Aufwand (max. 60 Min.) pauschal 100 Franken je Verwaltungsstelle; c. grosser Aufwand (über 60 Min.) 100 Franken je Stunde. <a id="art-1"></a>
+- a. kleiner Aufwand (max. 30 Min.) pauschal 50 Franken je Verwaltungsstelle;
+- b. mittlerer Aufwand (max. 60 Min.) pauschal 100 Franken je Verwaltungsstelle;
+- c. grosser Aufwand (über 60 Min.) 100 Franken je Stunde.
 
-### Art. 2 Übriger Sachaufwand Für den übrigen Sachaufwand inkl. Publikation im Amtsblatt wird pauschal <a id="art-2"></a>
+## Art. 2 Übriger Sachaufwand <a id="art-2"></a>
 
-### 20 Franken je Baugesuch verrechnet.
+<sup>1</sup> Für den übrigen Sachaufwand inkl. Publikation im Amtsblatt werden pauschal 20 Franken je Baugesuch verrechnet.
 
-#### Art. 3 Bestehende Tarife <a id="art-3"></a>
+## Art. 3 Bestehende Tarife <a id="art-3"></a>
 
-### 1 Der Aufwand derjenigen Verwaltungsstellen, die über einen Gebührentarif verfügen, wird abgestützt auf diesen eigenen Gebührentarif verrechnet.
+<sup>1</sup> Der Aufwand derjenigen Verwaltungsstellen, die über einen Gebührentarif verfügen, wird abgestützt auf diesen eigenen Gebührentarif verrechnet.
 
-### 2 Der gesamte Aufwand wird in einer Rechnung fakturiert.
+<sup>2</sup> Der gesamte Aufwand wird in einer Rechnung fakturiert.
 
-#### Art. 4 Entschädigung an die Gemeinden für das Inkasso <a id="art-4"></a>
+## Art. 4 Entschädigung an die Gemeinden für das Inkasso <a id="art-4"></a>
 
-### 1 Für das Inkasso erhalten die Gemeinden pauschal 30 Franken je Baugesuch.
+<sup>1</sup> Für das Inkasso erhalten die Gemeinden pauschal 30 Franken je Baugesuch.
 
-### 2 Ausgewiesener Mehraufwand der Gemeinden für Mahnungen und Betreibungen wird vom Kanton zur Hälfte mitgetragen.
+<sup>2</sup> Ausgewiesener Mehraufwand der Gemeinden für Mahnungen und Betreibungen wird vom Kanton zur Hälfte mitgetragen.
 
-### 3 Die Gemeinden stellen dem Departement für Bau und Umwelt bis spätestens 31. Januar des dem Rechnungsjahr folgenden Jahres eine Abrechnung zu und überweisen gleichzeitig den Kantonsanteil.
+<sup>3</sup> Die Gemeinden stellen dem Departement Bau und Umwelt bis spätestens 31. Januar des dem Rechnungsjahr folgenden Jahres eine Abrechnung zu und überweisen gleichzeitig den Kantonsanteil.
 
-## VII B/1/5
+## Art. 5 Inkrafttreten <a id="art-5"></a>
 
-Bearbeitung Baugesuche durch kant. Instanzen – Gebührentarif
+<sup>1</sup> Dieser Gebührentarif tritt am 1. Juli 2011 in Kraft und ersetzt denjenigen vom 29. Juni 2004.
 
-### Art. 5 Inkrafttreten Dieser Gebührentarif tritt auf den 1. Juli 2004 in Kraft. <a id="art-5"></a>
+SBE XII/2 144
 
-Änderung des Gebührentarifs:
+## Änderungstabelle - Nach Beschluss
 
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-
-(GS II A/3/2): Art. 1, 3 Abs. 1, 4 Abs. 3 in Kraft ab LG 2006
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 07.06.2011 | 01.07.2011 | Erlass | Erstfassung | SBE XII/2 144 |
