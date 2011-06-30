@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [V A/11/1](V%20A-11-1%20Polizeigesetz%20des%20Kantons%20Glarus%20%28PolG%29.md) | Polizeigesetz des Kantons Glarus | PolG | 1988-01-01 | 2011-07-01 |
-| [V A/11/2](V%20A-11-2%20Polizeiverordnung.md) | Polizeiverordnung |  | 2002-10-29 | 2008-05-01 |
+| [V A/11/2](V%20A-11-2%20Polizeiverordnung.md) | Polizeiverordnung |  | 2002-10-29 | 2011-07-01 |
 | [V A/11/4](V%20A-11-4%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Inkonvenienzen%20bei%20der%20Kantonspolizei.md) | Verordnung über die Vergütung von Inkonvenienzen bei der Kantonspolizei |  | 2009-01-01 | 2009-01-01 |
