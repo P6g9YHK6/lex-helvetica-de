@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [916.405.4](916.405.4%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Beratungs-%20und%20Gesundheitsdienstes%20f%C3%BCr%20Kleinwiederk%C3%A4uer%20%28BGKV%29.md) | Verordnung vom 13. Januar 1999 über die Unterstützung des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (BGKV) | BGKV | 1999-02-01 | 2008-01-01 ([AS 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
 | [916.407](916.407%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20die%20Kosten%20der%20Entsorgung%20von%20tierischen%E2%80%A6.md) | Verordnung vom 10. November 2004 über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten |  | 2005-01-01 | 2011-07-01 ([AS 2011 2699](https://fedlex.data.admin.ch/eli/oc/2011/372)) |
 | [916.408](916.408%20Verordnung%20%C3%BCber%20das%20Informationssystem%20f%C3%BCr%20den%20%C3%B6ffentlichen%20Veterin%C3%A4rdienst%20%28ISVet-V%29.md) | Verordnung vom 29. Oktober 2008 über das Informationssystem für den öffentlichen Veterinärdienst (ISVet-V) | ISVet-V | 2009-01-01 | 2009-01-01 ([AS 2008 5589](https://fedlex.data.admin.ch/eli/oc/2008/775)) |
+| [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20tierischen%20Nebenprodukten%20%28VTNP%29.md) | Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) | VTNP | 2011-07-01 | 2011-07-01 ([AS 2011 2699](https://fedlex.data.admin.ch/eli/oc/2011/372)) |
 | [916.443.10](916.443.10%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29.md) | Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 2007-05-01 | 2011-07-01 ([AS 2011 2699](https://fedlex.data.admin.ch/eli/oc/2011/372)) |
 | [916.443.103](916.443.103%20Verordnung%20des%20BVET%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Maul-%20und%20Klauenseuche%E2%80%A6.md) | Verordnung des BVET vom 27. Januar 2011 über Massnahmen zur Verhinderung der Einschleppung der Maul- und Klauenseuche aus Bulgarien |  | 2011-01-28 | 2011-01-28 ([AS 2011 499](https://fedlex.data.admin.ch/eli/oc/2011/71)) |
 | [916.443.105](916.443.105%20Verordnung%20des%20BVET%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20infekti%C3%B6sen%20An%C3%A4mie%20der%20Einhufer%20bei%20Equiden%E2%80%A6.md) | Verordnung des BVET über Massnahmen zur Bekämpfung der infektiösen Anämie der Einhufer bei Equiden aus Rumänien |  | 2010-10-01 | 2010-10-01 ([AS 2010 4045](https://fedlex.data.admin.ch/eli/oc/2010/587)) |
