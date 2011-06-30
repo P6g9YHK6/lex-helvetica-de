@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [935.61](935.61%20Bundesgesetz%20%C3%BCber%20die%20Freiz%C3%BCgigkeit%20der%20Anw%C3%A4ltinnen%20und%20Anw%C3%A4lte%20%28Anwaltsgesetz%2C%20BGFA%29.md) | Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) | BGFA | 2002-06-01 | 2011-01-01 ([AS 2010 4989](https://fedlex.data.admin.ch/eli/oc/2010/705)) |
+| [935.62](935.62%20Bundesgesetz%20%C3%BCber%20die%20Patentanw%C3%A4ltinnen%20und%20Patentanw%C3%A4lte%20%28Patentanwaltsgesetz%2C%20PAG%29.md) | Bundesgesetz vom 20. März 2009 über die Patentanwältinnen und Patentanwälte (Patentanwaltsgesetz, PAG) | PAG | 2011-07-01 | 2011-07-01 ([AS 2011 2259](https://fedlex.data.admin.ch/eli/oc/2011/312)) |
