@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [420.11](420.11%20Reglement%20%C3%BCber%20die%20Berufsbildung%20%28BBiR%29.md) | Reglement über die Berufsbildung | BBiR | 2004-01-01 | 2010-01-01 ([FR 2010_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/277/pdf_file)) |
 | [420.14](420.14%20Statuten%20der%20Vereinigung%20zur%20Koordination%20von%20Berufsberatung%2C%20Berufsbildung%20und%20Besch%C3%A4ftigung.md) | Statuten der Vereinigung zur Koordination von Berufsberatung, Berufsbildung und Beschäftigung |  | 2006-05-11 | 2006-05-11 |
 | [420.15](420.15%20Verordnung%20%C3%BCber%20die%20Schulgelder%20und%20Ausbildungskosten%20in%20der%20Berufslehre.md) | Verordnung über die Schulgelder und Ausbildungskosten in der Berufslehre |  | 2004-09-01 | 2010-08-17 |
+| [420.18](420.18%20Reglement%20%C3%BCber%20eine%20Massnahme%20zur%20Unterst%C3%BCtzung%20von%20Jugendlichen%2C%20die%20noch%20keine%20L%C3%B6sung%20f%C3%BCr%20ihre%E2%80%A6.md) | Reglement über eine Massnahme zur Unterstützung von Jugendlichen, die noch keine Lösung für ihre Berufsbildung haben |  | 2011-07-01 | 2011-07-01 |
 | [420.24](420.24%20Reglement%20f%C3%BCr%20das%20Lehrpersonal%2C%20das%20der%20Volkswirtschafts-%20und%20Berufsbildungsdirektion%E2%80%A6%20%28LPR%20VWBD%29.md) | Reglement für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion untersteht | LPR VWBD | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [420.4](420.4%20Berufsberatung.md) | Berufsberatung |  | 2006-05-11 | 2006-05-11 |
 | [420.5](420.5%20Regionales%20Schulabkommen%20%C3%BCber%20die%20gegenseitige%20Aufnahme%20von%20Auszubildenden.md) | Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden |  | 2006-05-12 | 2006-05-12 |
