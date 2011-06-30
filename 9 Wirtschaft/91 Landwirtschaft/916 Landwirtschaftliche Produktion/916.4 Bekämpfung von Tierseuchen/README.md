@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2008-06-01 ([AS 2008 2269](https://fedlex.data.admin.ch/eli/oc/2008/328)) |
-| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2011-01-01 ([AS 2010 2525](https://fedlex.data.admin.ch/eli/oc/2010/342)) |
+| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2011-07-01 ([AS 2011 2691](https://fedlex.data.admin.ch/eli/oc/2011/371)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahr%202010.md) | Verordnung des BVET vom 13. Januar 2010 über Impfungen gegen die Blauzungenkrankheit im Jahr 2010 |  | 2010-02-01 | 2010-02-01 ([AS 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
 | [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rdienst.md) | Verordnung vom 24. Januar 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst |  | 2007-04-01 | 2007-04-01 ([AS 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Gefl%C3%BCgelpest.md) | Verordnung vom 28. September 2007 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Geflügelpest |  | 2007-10-15 | 2007-10-15 ([AS 2007 4547](https://fedlex.data.admin.ch/eli/oc/2007/642)) |
