@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VIII B/21/1](VIII%20B-21-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser.md) | Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | Einführungsgesetz zum Gewässerschutzgesetz | 2004-05-01 | 2011-01-01 |
+| [VIII B/21/1](VIII%20B-21-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser.md) | Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | Einführungsgesetz zum Gewässerschutzgesetz | 2004-05-01 | 2011-07-01 |
 | [VIII B/21/2](VIII%20B-21-2%20Verordnung%20%C3%BCber%20die%20Reinhaltung%20der%20Wasserversorgungen%20und%20Wohnst%C3%A4tten.md) | Verordnung über die Reinhaltung der Wasserversorgungen und Wohnstätten |  | 1999-01-01 | 1999-01-01 |
 | [VIII B/21/3](VIII%20B-21-3%20Verordnung%20%C3%BCber%20Tankanlagen.md) | Verordnung über Tankanlagen |  | 1994-06-20 | 2006-05-07 |
 | [VIII B/21/4](VIII%20B-21-4%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Gew%C3%A4sserschutzgesetz%20%28Gew%C3%A4sserschutzverordnung%29.md) | Verordnung zum Einführungsgesetz zum Gewässerschutzgesetz | Gewässerschutzverordnung | 2003-07-01 | 2006-06-28 |
