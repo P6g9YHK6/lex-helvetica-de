@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [700.11](700.11%20Verordnung%20zum%20Polizeigesetz%20%28Polizeiverordnung%2C%20PolV%29.md) | Verordnung zum Polizeigesetz | Polizeiverordnung, PolV | 2000-01-01 | 2011-06-01 |
 | [700.12](700.12%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-05-15 | 1996-05-15 |
 | [700.13](700.13%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-12-08 | 2004-12-08 |
+| [700.14](700.14%20Interkantonale%20Vereinbarung%20%28bzw.%20Konkordat%29%20%C3%BCber%20die%20computergest%C3%BCtzte%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten | ViCLAS-Konkordat | 2011-07-01 | 2011-07-01 |
 | [702.11](702.11%20Verordnung%20%C3%BCber%20das%20Schiessen%20am%20Banntag.md) | Verordnung über das Schiessen am Banntag |  | 1999-01-01 | 1999-01-01 |
 | [702.12](702.12%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20zum%20Vollzug%20der%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Verordnung über die Zuständigkeiten zum Vollzug der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2007-01-01 | 2010-01-01 |
 | [702.14](702.14%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
