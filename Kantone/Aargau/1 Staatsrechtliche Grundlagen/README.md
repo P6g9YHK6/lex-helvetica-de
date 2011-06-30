@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
+![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [11](11%20Kantonsverfassung/) | Kantonsverfassung – Staatsgebiet | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Kantonsverfassung/110%20Kantonsverfassung/">110</a> Kantonsverfassung – Wappen (2)</details> |
+| [11](11%20Kantonsverfassung/) | Kantonsverfassung – Staatsgebiet | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Kantonsverfassung/110%20Kantonsverfassung/">110</a> Kantonsverfassung – Wappen (2)<br>📂 <a href="11%20Kantonsverfassung/117%20Kantonsgebiet/">117</a> Kantonsgebiet (1)</details> |
 | [12](12%20B%C3%BCrgerrecht/) | Bürgerrecht – Aufenthalt – Niederlassung | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht/121%20B%C3%BCrgerrecht/">121</a> Bürgerrecht (4)<br>📂 <a href="12%20B%C3%BCrgerrecht/122%20Aufenthalt/">122</a> Aufenthalt – Niederlassung – Ausländerrecht (5)<br>📂 <a href="12%20B%C3%BCrgerrecht/123%20Ausweisschriften/">123</a> Ausweisschriften (1)</details> |
 | [13](13%20Politische%20Rechte/) | Politische Rechte | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="13%20Politische%20Rechte/131%20Allgemeines/">131</a> Allgemeines – Wahlen und Abstimmungen (4)</details> |
 | [15](15%20Organisation%20des%20Kantons/) | Organisation des Kantons | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Organisation%20des%20Kantons/150%20Allgemeines/">150</a> Allgemeines – Publikationen – Archivierung – Öffentliches Beschaffungswesen (9)<br>📂 <a href="15%20Organisation%20des%20Kantons/152%20Grosser%20Rat/">152</a> Grosser Rat (4)<br>📂 <a href="15%20Organisation%20des%20Kantons/153%20Regierung%20und%20Verwaltung/">153</a> Regierung und Verwaltung (5)<br>📂 <a href="15%20Organisation%20des%20Kantons/155%20Gerichte/">155</a> Gerichte (6)</details> |
