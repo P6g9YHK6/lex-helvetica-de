@@ -4,12 +4,14 @@ nr: "310"
 title: "Finanzhaushaltsgesetz"
 short: "FHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/310"
-version_date: "2010-01-01"
+version_date: "2011-07-01"
 type: "Gesetz"
 adopted: "2017-06-01"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
+
+1
 
 # Finanzhaushaltsgesetz
 
@@ -45,15 +47,13 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Verfassung
 
 [^art_2-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
-## Rechtsgrundlage[^rechtsgrundlage1-1]
+## Rechtsgrundlage[^rechtsgrundlage5-1]
 
-[^rechtsgrundlage1-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^rechtsgrundlage5-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ### § 3 <a id="art-3"></a>
 
-<sup>1</sup> Alle Ausgaben bedürfen einer rechtlichen Grundlage.
-
-<sup>2</sup> Eine rechtliche Grundlage liegt insbesondere vor, wenn eine Ausgabe
+<sup>1</sup> Alle Ausgaben bedürfen einer rechtlichen Grundlage. Eine rechtliche Grundlage liegt insbesondere vor, wenn eine Ausgabe
 
 a. die Folge der Anwendung zwingender Vorschriften des Bundes ist;
 
@@ -94,9 +94,11 @@ e. die Folge eines Beschlusses des für die Ausgabenbewilligung zuständigen Org
 
 a. rechtliche Grundlage;
 
-b. Nachweis eines öffentlichen Interesses an der Aufgabenerfüllung; c. Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann;
+b. Nachweis eines öffentlichen Interesses an der Aufgabenerfüllung;
 
-d. Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsempfänger;
+c. Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann;
+
+d. Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsempfänger; 3
 
 e. Nachweis angemessener Eigenleistungen des Subventionsempfängers und Nutzung seiner Ertragsmöglichkeiten.
 
@@ -127,13 +129,15 @@ e. Nachweis angemessener Eigenleistungen des Subventionsempfängers und Nutzung 
 
 ### § 8[^art_8-1] Bilanz <a id="art-8"></a>
 
-<sup>1</sup> Die Bilanz enthält auf der Aktivseite die Vermögenswerte, auf der Passivseite das Fremd- und Eigenkapital oder den Bilanzfehlbetrag. 4
+<sup>1</sup> Die Bilanz enthält auf der Aktivseite die Vermögenswerte, auf der Passivseite das Fremd- und Eigenkapital oder den Bilanzfehlbetrag.
 
-Die Aktivseite wird in Finanz- und Verwaltungsvermögen gegliedert.
+<sup>2</sup> Die Aktivseite wird in Finanz- und Verwaltungsvermögen gegliedert.
 
 [^art_8-1]: Fassung vom 25. Juni 2009 (GS 36.1225), in Kraft seit 1. Januar 2010.
 
 ### § 9[^art_9-1] <a id="art-9"></a>
+
+4
 
 [^art_9-1]: Aufgehoben am 25. Juni 2009 (GS 36.1225), mit Wirkung ab 1. Januar 2010.
 
@@ -179,9 +183,9 @@ d. das Gesamtergebnis.
 
 ### § 12 Verwaltungsvermögen <a id="art-12"></a>
 
-<sup>1</sup> Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar und dauernd der Erfüllung öffentlich-rechtlich festgelegter Verwaltungsaufgaben dienen. 5
+<sup>1</sup> Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar und dauernd der Erfüllung öffentlich-rechtlich festgelegter Verwaltungsaufgaben dienen.
 
-Wertschriften und Beteiligungen an privatrechtlichen Unternehmungen sind insbesondere dann dem Verwaltungsvermögen zuzuordnen, wenn damit eine dauernde Einflussnahme im unmittelbaren kantonalen Interesse verbunden ist.
+<sup>2</sup> Wertschriften und Beteiligungen an privatrechtlichen Unternehmungen sind insbesondere dann dem Verwaltungsvermögen zuzuordnen, wenn damit eine dauernde Einflussnahme im unmittelbaren kantonalen Interesse verbunden ist. 5
 
 ### § 13 Finanzvermögen <a id="art-13"></a>
 
@@ -219,9 +223,9 @@ Wertschriften und Beteiligungen an privatrechtlichen Unternehmungen sind insbeso
 
 ### § 15[^art_15-1] Bewertung und Abschreibung des Verwaltungsvermögens <a id="art-15"></a>
 
-<sup>1</sup> Aktiven im Verwaltungsvermögen werden zum Beschaffungswert bilanziert. Der Buchwert darf den Verkehrswert nicht übersteigen.
+<sup>1</sup> Aktiven im Verwaltungsvermögen werden zum Beschaffungswert bilanziert. Der Buchwert darf den Verkehrswert nicht übersteigen. 6
 
-<sup>2</sup> Die Entwertung der Aktiven im Verwaltungsvermögen durch Nutzung wird durch Abschreibungen über die angenommene Nutzungsdauer berücksichtigt.
+Die Entwertung der Aktiven im Verwaltungsvermögen durch Nutzung wird durch Abschreibungen über die angenommene Nutzungsdauer berücksichtigt.
 
 <sup>3</sup> Der Regierungsrat kann für Grundstücke abweichende Regelungen beschliessen.
 
@@ -260,11 +264,13 @@ Ein Bilanzfehlbetrag ist innerhalb von fünf Jahren linear abzuschreiben.
 
 ### § 17 Zweckvermögen (Fonds, Legate, Stiftungen) <a id="art-17"></a>
 
-<sup>1</sup> Für rechtlich nicht verselbständigte, ausgeschiedene Vermögen mit besonderer Zweckbindung (Fonds, Legate, Stiftungen) werden separate Rechnungen geführt. 7
+<sup>1</sup> Für rechtlich nicht verselbständigte, ausgeschiedene Vermögen mit besonderer Zweckbindung (Fonds, Legate, Stiftungen) werden separate Rechnungen geführt.
 
-Die Bildung von Zweckvermögen aus öffentlichen Mitteln bedarf der Grundlage in einem Gesetz oder einem interkantonalen Vertrag.
+<sup>2</sup> Die Bildung von Zweckvermögen aus öffentlichen Mitteln bedarf der Grundlage in einem Gesetz oder einem interkantonalen Vertrag.
 
-<sup>3</sup> Dem Regierungsrat steht das Verfügungsrecht über die Zweckvermögen im Rahmen ihrer Zweckbestimmung zu, sofern nicht ausdrücklich andere Organe mit dem Vollzug beauftragt sind. Umschreiben die vorhandenen Rechtsgrundlagen die Mittelverwendung zu wenig genau, erlässt das Vollzugsorgan weitere Bestimmungen.
+<sup>3</sup> Dem Regierungsrat steht das Verfügungsrecht über die Zweckvermögen im Rahmen ihrer Zweckbestimmung zu, sofern nicht ausdrücklich andere Organe mit dem Vollzug beauftragt sind. Umschreiben die vorhandenen Rechtsgrundla- 7
+
+gen die Mittelverwendung zu wenig genau, erlässt das Vollzugsorgan weitere Bestimmungen.
 
 <sup>4</sup> Vorhaben, für die der Landrat das Kreditbegehren nicht bewilligt hat, dürfen nicht nachträglich aus Zweckvermögen finanziert werden, es sei denn, der Landrat ermächtige den Regierungsrat dazu.[^art_17-1]
 
@@ -294,21 +300,21 @@ Die Bildung von Zweckvermögen aus öffentlichen Mitteln bedarf der Grundlage in
 
 <sup>1</sup> Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen.
 
-<sup>2</sup> Interne Verrechnungen sind vorzunehmen, wenn sie für die Ermittlung der Leistungsentgelte, für die Sicherstellung der wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit der Rechnungen erforderlich sind. 8
+<sup>2</sup> Interne Verrechnungen sind vorzunehmen, wenn sie für die Ermittlung der Leistungsentgelte, für die Sicherstellung der wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit der Rechnungen erforderlich sind.
 
 ### § 20a[^art_20a-1] Kostenrechnung <a id="art-20a"></a>
 
 <sup>1</sup> Es werden Kostenrechnungen geführt.
 
-<sup>2</sup> Der Landrat bestimmt das Nähere im Dekret.
+<sup>2</sup> Der Landrat bestimmt das Nähere im Dekret. 8
 
 [^art_20a-1]: Fassung vom 25. Juni 2009 (GS 36.1225), in Kraft seit 1. Januar 2010.
 
-## Besondere Kostenrechnungen[^besondere_kostenrechnungen2-1]
+## Besondere Kostenrechnungen[^besondere_kostenrechnungen1-1]
 
-[^besondere_kostenrechnungen2-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^besondere_kostenrechnungen1-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
-### 3
+### 2
 
 #### § 21 <a id="art-21"></a>
 
@@ -322,13 +328,14 @@ Alle Kredite sind aufgrund sorgfältiger Ermittlung des voraussichtlichen Finanz
 
 ### § 23 Voranschlagskredite <a id="art-23"></a>
 
-<sup>1</sup> Der Voranschlagskredit ist die Ermächtigung, die Verwaltungsrechnung für den bezeichneten Zweck bis zum festgelegten Betrag zu belasten. Vorbehalten bleibt
-
-<sup>4</sup> § 29 .
+<sup>1</sup> Der Voranschlagskredit ist die Ermächtigung, die Erfolgs- und die Investitionsrechnung für den bezeichneten Zweck bis zum festgelegten Betrag zu belasten. Vorbehalten bleibt § 29.[^art_23-1]
 
 <sup>2</sup> Voraussehbare Ausgaben, für die bei der Beschlussfassung über den Voranschlag die erforderliche Rechtsgrundlage noch fehlt, können in den Voranschlag aufgenommen werden. Sie gelten erst als bewilligt, wenn die Rechtsgrundlage in Kraft ist. Die Aufnahme in den Voranschlag ist zwingend, wenn die entsprechende Vorlage bei der Beschlussfassung über den Voranschlag bereits beim Landrat liegt.
 
-<sup>3</sup> Die Ausgaben gemäss Absatz 2 sind im Voranschlag besonders zu bezeichnen.
+<sup>3</sup> Die Ausgaben gemäss Absatz 2 sind im Voranschlag besonders zu bezeichnen und mit der entsprechenden Nummer im Regierungs- und im Jahresprogramm zu ergänzen bzw. zu versehen.[^art_23-2]
+
+[^art_23-1]: Fassung vom 28. Oktober 2010 (GS 37.385), in Kraft seit 1. Juli 2011.
+[^art_23-2]: Fassung vom 28. Oktober 2010 (GS 37.385), in Kraft seit 1. Juli 2011.
 
 ## Nachtragskreditbegehren zum Voranschlag[^nachtragskreditbegehren_zum_voranschlag5-1]
 
@@ -340,9 +347,7 @@ Alle Kredite sind aufgrund sorgfältiger Ermittlung des voraussichtlichen Finanz
 
 <sup>2</sup> Vor Bewilligung des Nachtragskredites durch den Landrat dürfen für die betreffende Aufgabe über den Voranschlagskredit hinaus keine Ausgaben getätigt und keine Verpflichtungen eingegangen werden.
 
-<sup>3</sup> Der Regierungsrat unterbreitet dem Landrat die Nachtragskreditbegehren rechtzeitig und in der Regel in einer Sammelvorlage. Gleichzeitig informiert er 9
-
-über die voraussichtliche Entwicklung der Einnahmen, der Minderausgaben und der zwingend vorgeschriebenen Ausgaben. Die Nachtragskreditbegehren müssen spätestens bis Mitte Jahr im Landrat behandelt werden.[^art_24-1]
+<sup>3</sup> Der Regierungsrat unterbreitet dem Landrat die Nachtragskreditbegehren rechtzeitig und in der Regel in einer Sammelvorlage. Gleichzeitig informiert er über die voraussichtliche Entwicklung der Einnahmen, der Minderausgaben und der zwingend vorgeschriebenen Ausgaben. Die Nachtragskreditbegehren müssen spätestens bis Mitte Jahr im Landrat behandelt werden.[^art_24-1] 9
 
 [^art_24-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
@@ -356,7 +361,7 @@ b. für Ausgaben, die nach Grundsatz und Höhe durch einen Rechtssatz vorgeschri
 
 c. für Ausgaben, die der Regierungsrat im Rahmen seiner Ausgabenkompetenz beschliesst;
 
-d. ...[^art_25-1]
+...[^art_25-1] d.
 
 e. für Ausgaben, welche die Folge unvorhergesehener und betriebsnotwendiger organisatorischer Umstellungen sind;
 
@@ -381,9 +386,9 @@ f. für Überschreitungen der Jahresquoten von Verpflichtungskrediten im Rahmen 
 
 <sup>4</sup> Ein Verpflichtungskredit kann als Sammelkredit mehrere einzelne Vorhaben umfassen. Der Regierungsrat ist für die Aufteilung des Sammelkredites zuständig, sofern der Landrat im Einzelfall nichts anderes bestimmt.
 
-<sup>5</sup> Das Dekret regelt die Einzelheiten.[^art_26-1] 10
+<sup>5</sup> Das Dekret regelt die Einzelheiten.[^art_26-1]
 
-Der Landrat kann einen Verpflichtungskredit kürzen oder aufheben. Wurde der Verpflichtungskredit dem fakultativen Referendum unterstellt, so ist auch der Kürzungs- bzw. Aufhebungsbeschluss dem fakultativen Referendum zu unterstellen.[^art_26-2]
+<sup>6</sup> Der Landrat kann einen Verpflichtungskredit kürzen oder aufheben. Wurde der Verpflichtungskredit dem fakultativen Referendum unterstellt, so ist auch der Kürzungs- bzw. Aufhebungsbeschluss dem fakultativen Referendum zu unterstellen.[^art_26-2] 10
 
 [^art_26-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 [^art_26-2]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
@@ -422,30 +427,30 @@ Der Landrat kann einen Verpflichtungskredit kürzen oder aufheben. Wurde der Ver
 
 <sup>2</sup> Der Regierungsrat kann in der Investitionsrechnung im Rahmen des bewilligten gesamten Investitionsvolumens zwischen den einzelnen Objekten und in der Laufenden Rechnung im Rahmen des gesamten Lohnkredites Kreditverschiebungen vornehmen.
 
-2 bis  Das Dekret bestimmt die Voraussetzungen, unter denen der Regierungsrat innerhalb von Dienststellen oder Gruppen von Dienststellen Kreditverschiebungen in der Laufenden Rechnung vornehmen kann.[^art_29-1] 11
+2 bis  Das Dekret bestimmt die Voraussetzungen, unter denen der Regierungsrat innerhalb von Dienststellen oder Gruppen von Dienststellen Kreditverschiebungen in der Laufenden Rechnung vornehmen kann.[^art_29-1]
 
-2 ter  Vom Landrat beschlossene Budgetanträge sind verbindlich. Der Landrat kann zudem einzelne Budgetpositionen als verbindlich erklären.[^art_29-2]
+<sup>2ter</sup> Vom Landrat beschlossene Budgetanträge sind verbindlich. Der Landrat kann zudem einzelne Positionen im Voranschlag als verbindlich erklären.[^art_29-2]
 
-<sup>3</sup> Die Kreditverschiebungen sind auszuweisen.[^art_29-3]
+<sup>3</sup> Die Kreditverschiebungen sind auszuweisen.[^art_29-3] 11
 
 [^art_29-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
-[^art_29-2]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^art_29-2]: Fassung vom 28. Oktober 2010 (GS 37.385), in Kraft seit 1. Juli 2011.
 [^art_29-3]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
-## Kreditverfall, Kreditübertragung [^kreditverfall_kreditübertragung_3-1]
+## Kreditverfall, Kreditübertragung [^kreditverfall_kreditübertragung_1-1]
 
-[^kreditverfall_kreditübertragung_3-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^kreditverfall_kreditübertragung_1-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ### § 30 <a id="art-30"></a>
 
 <sup>1</sup> Nicht verwendete Voranschlags- oder Nachtragskredite verfallen am Ende des Rechnungsjahres. Vorbehalten bleibt Absatz 1 <sup>bis</sup> [^art_30-1] .
 
-<sup>1bis</sup> Die Direktionen dürfen den nicht verwendeten Teil des Personal- und Sachkredits, höchstens aber 10% auf das neue Rechnungsjahr übertragen. Die Kreditübertragungen sind in der Rechnung und sofern möglich im Voranschlag auszuweisen.[^art_30-2]
+<sup>1bis</sup> Die Direktionen dürfen den nicht verwendeten Teil des Personal- und Sachkredits, höchstens aber 10% auf das neue Rechnungsjahr übertragen. Die Kreditübertragungen sind in der Staatsrechnung und sofern möglich im Voranschlag auszuweisen.[^art_30-2]
 
 <sup>2</sup> Ein Verpflichtungskredit verfällt, wenn der Zweck erreicht ist oder das Vorhaben aufgegeben wird. Der Landrat kürzt oder hebt Verpflichtungskredite für wesentlich reduzierte oder aufgegebene Vorhaben auf.
 
 [^art_30-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
-[^art_30-2]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^art_30-2]: Fassung vom 28. Oktober 2010 (GS 37.385), in Kraft seit 1. Juli 2011.
 
 ### § 30a[^art_30a-1] Globalbudget <a id="art-30a"></a>
 
@@ -461,7 +466,7 @@ Der Landrat kann einen Verpflichtungskredit kürzen oder aufheben. Wurde der Ver
 
 <sup>6</sup> Für die Rechnung der Kantonsspitäler Liestal, Bruderholz und Laufen sowie die Kantonalen Psychiatrischen Dienste gelten die Bestimmungen des Krankenversicherungsgesetzes.[^art_30a-2]
 
-<sup>7</sup> Die Rechnungen werden im Anhang zur Staatsrechnung offen gelegt.[^art_30a-3] 12
+<sup>7</sup> Die Rechnungen werden im Anhang zur Staatsrechnung offen gelegt.[^art_30a-3]
 
 [^art_30a-1]: Ergänzung vom 23. Juni 2005 (GS 36.295), in Kraft seit 1. Oktober 2007.
 [^art_30a-2]: Ergänzung vom 25. Juni 2009 (GS 36.1225), in Kraft seit 1. Januar 2012.
@@ -475,7 +480,7 @@ Der Landrat kann einen Verpflichtungskredit kürzen oder aufheben. Wurde der Ver
 
 <sup>2</sup> Der Finanzplan enthält insbesondere:
 
-a. einen Überblick über die voraussichtliche Entwicklung von Aufwand und Ertrag der Laufenden Rechnung,
+a.[^art_31-2] einen Überblick über die voraussichtliche Entwicklung von Aufwand und Ertrag der Erfolgsrechnung, 12
 
 b. eine Übersicht über die geplanten Investitionen,
 
@@ -483,10 +488,11 @@ c. eine Schätzung des Finanzbedarfes und einen Überblick über die Entwicklung
 
 d. einen Überblick über die voraussichtliche Mittelbeschaffung.
 
-<sup>3</sup> …[^art_31-2]
+<sup>3</sup> …[^art_31-3]
 
 [^art_31-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
-[^art_31-2]: Aufgehoben am 20. Mai 1996 (GS 32.569), mit Wirkung ab 1. Januar 1997.
+[^art_31-2]: Fassung vom 28. Oktober 2010 (GS 37.385), in Kraft seit 1. Juli 2011.
+[^art_31-3]: Aufgehoben am 20. Mai 1996 (GS 32.569), mit Wirkung ab 1. Januar 1997.
 
 ### § 32 Voranschlag <a id="art-32"></a>
 
@@ -512,18 +518,18 @@ d. einen Überblick über die voraussichtliche Mittelbeschaffung.
 
 <sup>1</sup> Weist der Voranschlag der Erfolgsrechnung einen Ertragsüberschuss auf, kann der Landrat den kantonalen Einkommenssteuerfuss für das Voranschlagsjahr (kurz: Steuerfuss) tiefer als 100%, jedoch nicht tiefer als 95% festlegen.[^art_32a-2]
 
-<sup>2</sup> Der Steuerfuss kann gesenkt werden, wenn das Eigenkapital 250 Mio. Fr. übersteigt. 13
+<sup>2</sup> Der Steuerfuss kann gesenkt werden, wenn das Eigenkapital 250 Mio. Fr. übersteigt.
 
-Der Steuerfuss darf nicht unter 100% gesenkt werden, wenn der Selbstfinanzierungsgrad den Wert von 75% unterschreitet.
+<sup>3</sup> Der Steuerfuss darf nicht unter 100% gesenkt werden, wenn der Selbstfinanzierungsgrad den Wert von 75% unterschreitet.
 
 [^art_32a-1]: Ergänzung vom 19. April 2007 (GS 36.552), in Kraft seit 1. Juli 2008.
 [^art_32a-2]: Fassung vom 25. Juni 2009 (GS 36.1225), in Kraft seit 1. Januar 2010.
 
 ### § 32b[^art_32b-1] Aufwandüberschuss, Steuerfuss <a id="art-32b"></a>
 
-<sup>1</sup> Ein Aufwandüberschuss im Voranschlag der Erfolgsrechnung ist in einem ersten Schritt durch Massnahmen auf der Aufwandseite auszugleichen. Der Regierungsrat weist in der Vorlage zum Budget nach, dass der Handlungsspielraum auf der Aufwandseite ausgeschöpft ist.[^art_32b-2]
+<sup>1</sup> Ein Aufwandüberschuss im Voranschlag der Erfolgsrechnung ist in einem ersten Schritt durch Massnahmen auf der Aufwandseite auszugleichen. Der Regierungsrat weist in der Vorlage zum Budget nach, dass der Handlungsspielraum auf der Aufwandseite ausgeschöpft ist.[^art_32b-2] 13
 
-<sup>2</sup> Ein Aufwandüberschuss im Voranschlag der Erfolgsrechnung ist durch Eigenkapital zu decken, soweit dieses 100 Mio. Fr. übersteigt.[^art_32b-3]
+Ein Aufwandüberschuss im Voranschlag der Erfolgsrechnung ist durch Eigenkapital zu decken, soweit dieses 100 Mio. Fr. übersteigt.[^art_32b-3]
 
 <sup>3</sup> Reicht das gemäss Absatz 2 verfügbare Eigenkapital zur Deckung aus, muss der Landrat den Steuerfuss bei 100% festlegen.
 
@@ -555,11 +561,9 @@ d. bei 105%, wenn der verbleibende Aufwandüberschuss 5% oder mehr der budgetier
 
 ### § 33a[^art_33a-1] Ertrags- und Aufwandüberschuss in der Staatsrechnung <a id="art-33a"></a>
 
-<sup>1</sup> Ein Ertragsüberschuss in der Erfolgsrechnung der Staatsrechnung ist zur Bildung von Eigenkapital oder zur Abschreibung eines allfälligen Bilanzfehl- 14
+<sup>1</sup> Ein Ertragsüberschuss in der Erfolgsrechnung der Staatsrechnung ist zur Bildung von Eigenkapital oder zur Abschreibung eines allfälligen Bilanzfehlbetrags zu verwenden.
 
-betrags zu verwenden.
-
-<sup>2</sup> Ein Aufwandüberschuss in der Erfolgsrechnung der Staatsrechnung ist mindestens zu einem Fünftel dem übernächsten Voranschlag zu belasten, soweit er nicht durch Eigenkapital gedeckt werden kann.
+<sup>2</sup> Ein Aufwandüberschuss in der Erfolgsrechnung der Staatsrechnung ist mindestens zu einem Fünftel dem übernächsten Voranschlag zu belasten, soweit er nicht durch Eigenkapital gedeckt werden kann. 14
 
 bis [^art_33a-2]
 
@@ -598,7 +602,7 @@ bis [^art_33a-2]
 
 <sup>2</sup> Er zeigt die übrigen wiederkehrenden Belastungen den betroffenen Einwohnergemeinden nachvollziehbar dargestellt an.
 
-<sup>3</sup> Er übermittelt den Einwohnergemeinden sowie der Kantonalbank zu Beginn des Jahres einen Überblick über die geplanten Zeitpunkte und die ungefähren Gesamthöhen der Gutschriften und Belastungen auf den Zahlungsverkehrskonten. 15
+<sup>3</sup> Er übermittelt den Einwohnergemeinden sowie der Kantonalbank zu Beginn des Jahres einen Überblick über die geplanten Zeitpunkte und die ungefähren Gesamthöhen der Gutschriften und Belastungen auf den Zahlungsverkehrskonten.
 
 [^art_33e-1]: Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Januar 2008.
 
@@ -608,7 +612,9 @@ bis [^art_33a-2]
 
 <sup>2</sup> Erhebt eine Einwohnergemeinde Widerspruch, macht die Kantonalbank die Belastung rückgängig und teilt dies dem Kanton mit.
 
-<sup>3</sup> Erachtet der Kanton den Widerspruch als unbegründet, erlässt er gegenüber der Einwohnergemeinde nach erfolglosem Einigungsversuch eine anfechtbare Verfügung. Ist bereits eine Verfügung ergangen und in Rechtskraft erwachsen, setzt der Kanton die Forderung in Betreibung.
+<sup>3</sup> Erachtet der Kanton den Widerspruch als unbegründet, erlässt er gegenüber 15
+
+der Einwohnergemeinde nach erfolglosem Einigungsversuch eine anfechtbare Verfügung. Ist bereits eine Verfügung ergangen und in Rechtskraft erwachsen, setzt der Kanton die Forderung in Betreibung.
 
 [^art_33f-1]: Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Januar 2008.
 
@@ -646,7 +652,7 @@ c. Beschlüsse, die eine jährlich wiederkehrende Einnahmenminderung von mehr al
 
 a. den Entwurf des Finanzplanes, des Voranschlages, der Nachtragskredite und der Staatsrechnung zuhanden des Landrates;
 
-b. Ausgaben im Rahmen seiner Ausgabenkompetenz von 50'000 Fr.; 16
+b. Ausgaben im Rahmen seiner Ausgabenkompetenz von 50'000 Fr.;
 
 c. dringliche Ausgaben gemäss § 25 Absatz 1 Buchstabe a;
 
@@ -654,9 +660,9 @@ d. das Finanzvermögen;
 
 e. die Zweckänderung von Verwaltungsvermögen, sofern damit keine bedeutenden baulichen Massnahmen verbunden sind;
 
-f. die Aufnahme von Staatsanleihen im Rahmen von Finanzplan und Voran-
+f. die Aufnahme von Staatsanleihen im Rahmen von Finanzplan und Voranschlag; 16
 
-|  | schlag; ...[^art_35-1] |
+|  | ...[^art_35-1] |
 |---|---|
 | g. |  |
 | h.[^art_35-2] | die Abgabe von Baurechten. |
@@ -680,7 +686,7 @@ e.[^art_35-6] die Aspekte der Gesetzmässigkeit, Sparsamkeit, Dringlichkeit, Wir
 
 <sup>5</sup> Der Regierungsrat gibt in finanzwirksamen Gesetzes- und Dekretsvorlagen sowie in Abstimmungsunterlagen die finanziellen Folgen für die Einwohnerinnen und Einwohner an.[^art_35-7]
 
-[^art_35-1]: Aufgehoben am 20. Mai 1996 (GS 32.569), mit Wirkung ab 1. Januar 1997.
+[^art_35-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 [^art_35-2]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 [^art_35-3]: Ergänzung vom 21. Juni 2007 (GS 36.265), in Kraft seit 1. Januar 2008.
 [^art_35-4]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
@@ -692,15 +698,17 @@ e.[^art_35-6] die Aspekte der Gesetzmässigkeit, Sparsamkeit, Dringlichkeit, Wir
 
 <sup>1</sup> Der Finanz- und Kirchendirektion obliegt insbesondere:
 
-a. die Organisation des gesamten Rechnungswesens, der Belegaufbewahrung und der Inventarisierung;
+a. die Organisation des gesamten Rechnungswesens, der Belegaufbewahrung
 
-b. die Ausarbeitung von Voranschlag, Staatsrechnung, Nachtragskreditbegehren und Finanzplan zuhanden des Regierungsrates;
+|  | und der Inventarisierung; |
+|---|---|
+| b.[^art_36-1] | die Ausarbeitung der Jahresplanung mit Jahresprogramm und Voranschlag, des Jahresberichts mit Amtsbericht und Staatsrechnung, Nachtragskreditbegehren und Finanzplan zuhanden des Regierungsrates; |
+| c.[^art_36-2] | die Stellungnahme zu allen finanzwirksamen Anträgen der Direktionen; |
+| d. | die Rechnungsführung und der Zahlungsverkehr; sind andere Stellen damit |
 
-c.[^art_36-1] die Stellungnahme zu allen finanzwirksamen Anträgen der Direktionen; 17
+beauftragt, nimmt die Finanz- und Kirchendirektion Koordinationsaufgaben wahr;
 
-d. die Rechnungsführung und der Zahlungsverkehr; sind andere Stellen damit beauftragt, nimmt die Finanz- und Kirchendirektion Koordinationsaufgaben wahr;
-
-e. die Liquiditätsplanung;
+e. die Liquiditätsplanung; 17
 
 f. die Beschaffung der finanziellen Mittel im Rahmen von Finanzplan und Voranschlag, mit Ausnahme der Staatsanleihen;
 
@@ -710,7 +718,8 @@ h. die Beratung der übrigen Direktionen in Finanzfragen und in Fragen des Rechn
 
 <sup>2</sup> Die Finanz- und Kirchendirektion kann in ihrem Aufgabenbereich Weisungen erlassen. Sie unterstützt die Finanzkontrolle bei der Durchsetzung ihrer Anordnungen.
 
-[^art_36-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^art_36-1]: Fassung vom 28. Oktober 2010 (GS 37.385), in Kraft seit 1. Juli 2011.
+[^art_36-2]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ### § 37 Direktionen, Landeskanzlei und Gerichte <a id="art-37"></a>
 
@@ -739,11 +748,13 @@ f. die Geltendmachung finanzieller Ansprüche sowie der Entscheid über Gesuche 
 
 ## G. Schlussbestimmungen
 
-### § 46 Aufhebung bisherigen Rechts <a id="art-46"></a>
+### 4
 
-Es werden aufgehoben: 18
+#### § 46 Aufhebung bisherigen Rechts <a id="art-46"></a>
 
-a. § 71 Absatz 1 Satz 3 des Beamtengesetzes vom 5. Juni 1978 ,
+Es werden aufgehoben:
+
+a. § 71 Absatz 1 Satz 3 des Beamtengesetzes vom 5. Juni 1978 , 18
 
 b. der Landratsbeschluss vom 18. März 1982[^art_46-1] über die Fonds und Stiftungen,
 
@@ -751,21 +762,21 @@ c. der Regierungsratsbeschluss vom 9. Januar 1951[^art_46-2] betreffend die Verw
 
 d. die Regierungsratsverordnung vom 16. Juni 1964[^art_46-3] über die Dienstordnung der Finanzkontrolle.
 
-[^art_46-1]: GS 28.71
+[^art_46-1]: Ergänzung vom 25. Juni 2009 (GS 36.1225), in Kraft seit 1. Januar 2010.
 [^art_46-2]: GS 20.298
 [^art_46-3]: GS 22.665
 
-### § 47 Inkrafttreten <a id="art-47"></a>
+#### § 47 Inkrafttreten <a id="art-47"></a>
 
 Der Regierungsrat beschliesst das Inkrafttreten[^art_47-1] dieses Gesetzes.
 
 [^art_47-1]: Mit RRB vom 15. Dezember 1987 auf den 1. Januar 1988 in Kraft gesetzt.
 
-### § 48[^art_48-1] Übergangsbestimmungen der Änderung vom 25. Juni 2009 <a id="art-48"></a>
+#### § 48[^art_48-1] Übergangsbestimmungen der Änderung vom 25. Juni 2009 <a id="art-48"></a>
 
 <sup>1</sup> Im Jahr des Inkrafttretens wird die Bilanz nach alten und neuen Bewertungsrichtlinien ausgewiesen.
 
-<sup>2</sup> Die Bilanzbereinigungen werden im Anhang zur Staatsrechnung im Detail aufgeführt. 19
+<sup>2</sup> Die Bilanzbereinigungen werden im Anhang zur Staatsrechnung im Detail aufgeführt.
 
 [^art_48-1]: Ergänzung vom 25. Juni 2009 (GS 36.1225), in Kraft seit 1. Januar 2010.
 
@@ -789,7 +800,8 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
-| 25.06.2009 | 36.1225 | 01/01/2009 01/01/2012* | * § 11 Abs. 4, § 15 Abs. 8 und § 30 Abs. 6 und 7 |
+| 28.10.2010 | 37.385 | 01.07.2011 | wg. Berichtwesen |
+| 25.06.2009 | 36.1225 | 01.01.2009 01.01.2012* | * § 11 Abs. 4, § 15 Abs. 8 und § 30 Abs. 6 und 7 |
 | 10.12.2008 | 36.1117 | 01.07.2009 | LRV 2008-052 |
 | 21.06.2007 | 36.273 | 01.01.2008 | LRV 2007-021 |
 | 19.04.2007 | 36.552 | 01.08.2008 | LRV 2005-300 |
@@ -799,4 +811,6 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 <sup>2</sup> GS 29.276, SGS 100
 
-<sup>1</sup> GS 26.784
+<sup>4</sup> GS 26.784
+
+<sup>1</sup> GS 28.71
