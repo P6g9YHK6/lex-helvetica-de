@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [770.11](770.11%20Energiereglement%20%28EnR%29.md) | Energiereglement | EnR | 2001-03-01 | 2010-03-01 ([FR 2010_031](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/139/pdf_file)) |
 | [770.21](770.21%20Verordnung%20%C3%BCber%20den%20Sachplan%20Energie.md) | Verordnung über den Sachplan Energie |  | 2002-03-01 | 2002-03-01 ([FR 2002_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1399/pdf_file)) |
 | [770.32](770.32%20Verordnung%20%C3%BCber%20die%20obligatorische%20Kontrolle%20der%20Feuerungsanlagen%20%28KFAV%29.md) | Verordnung über die obligatorische Kontrolle der Feuerungsanlagen | KFAV | 1986-04-01 | 2006-07-01 ([FR 2006_062](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1545/pdf_file)) |
+| [770.4](770.4%20Gesetz%20%C3%BCber%20den%20kantonalen%20Energiefonds.md) | Gesetz über den kantonalen Energiefonds |  | 2011-07-01 | 2011-07-01 ([FR 2011_040](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2681/pdf_file)) |
