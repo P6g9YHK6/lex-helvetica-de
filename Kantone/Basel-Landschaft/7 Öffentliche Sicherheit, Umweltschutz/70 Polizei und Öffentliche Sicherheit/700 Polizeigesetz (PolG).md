@@ -4,7 +4,7 @@ nr: "700"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://bl.clex.ch/app/de/texts_of_law/700"
-version_date: "2011-01-01"
+version_date: "2011-07-01"
 type: "Gesetz"
 adopted: "1996-11-28"
 in_force_since: "2006-07-01"
@@ -179,9 +179,7 @@ c. weiteren Mitarbeitern und Mitarbeiterinnen.
 
 ### § 13 Rückerstattung von Ausbildungskosten <a id="art-13"></a>
 
-Der Regierungsrat kann die Rückerstattung eines Teils der Ausbildungskosten fordern, wenn: 5
-
-a. der Polizeiaspirant oder die Polizeiaspirantin aus der Polizeischule austritt oder entlassen wird,
+Der Regierungsrat kann die Rückerstattung eines Teils der Ausbildungskosten fordern, wenn: a. der Polizeiaspirant oder die Polizeiaspirantin aus der Polizeischule austritt oder entlassen wird,
 
 b. der oder die Polizeiangehörige das Dienstverhältnis bei der Polizei Basel- Landschaft innerhalb von drei Jahren seit Abschluss der Polizeischule beendet.
 
@@ -249,7 +247,9 @@ I. Legitimation
 
 <sup>1</sup> Die Polizeiuniform gilt in der Regel als Ausweis für polizeiliches Handeln. Auf Verlangen legitimieren sich die Polizeibeamtinnen und Polizeibeamten zusätzlich mit ihrem Polizeiausweis.
 
-<sup>2</sup> Polizeibeamtinnen und Polizeibeamte in Zivil legitimieren sich vor jeder Amtshandlung mit ihrem Polizeiausweis, sofern es die Umstände zulassen. II. Polizeiliche Massnahmen
+<sup>2</sup> Polizeibeamtinnen und Polizeibeamte in Zivil legitimieren sich vor jeder Amtshandlung mit ihrem Polizeiausweis, sofern es die Umstände zulassen. 7
+
+II. Polizeiliche Massnahmen
 
 ### § 21 Anhaltung und Identitätsfeststellung <a id="art-21"></a>
 
@@ -331,11 +331,9 @@ c. ihr verbieten, mit bestimmten Personen in irgendeiner Form Kontakt aufzunehme
 
 ### § 26b[^art_26b-1] Informations- und Meldepflichten <a id="art-26b"></a>
 
-<sup>1</sup> Die Polizei informiert die Parteien schriftlich über Beratungsangebote und über 9
+<sup>1</sup> Die Polizei informiert die Parteien schriftlich über Beratungsangebote und über die Möglichkeit, gerichtliche Schutzmassnahmen zu verlangen. 9
 
-die Möglichkeit, gerichtliche Schutzmassnahmen zu verlangen.
-
-<sup>2</sup> Die Polizei übermittelt die Adresse der gefährdeten sowie der weggewiesenen Person umgehend von Amtes wegen an die zuständigen Beratungsstellen.
+Die Polizei übermittelt die Adresse der gefährdeten sowie der weggewiesenen Person umgehend von Amtes wegen an die zuständigen Beratungsstellen.
 
 <sup>3</sup> Sind Unmündige oder mit vormundschaftlichen Massnahmen belastete Personen betroffen oder kommen vormundschaftliche Massnahmen in Betracht, macht die Polizei unverzüglich Meldung an die zuständige vormundschaftliche Behörde.
 
@@ -375,9 +373,9 @@ b. Benachrichtigung einer Person ihres Vertrauens in der Schweiz;
 
 <sup>3</sup> und[^art_27-3]  ...[^art_27-4]
 
-<sup>5</sup> Entfällt der Grund für den Gewahrsam, spätestens aber nach 24 Stunden, muss 10
+<sup>5</sup> Entfällt der Grund für den Gewahrsam, spätestens aber nach 24 Stunden, muss die Polizei die festgehaltene Person in jedem Fall aus dem Polizeigewahrsam 10
 
-die Polizei die festgehaltene Person in jedem Fall aus dem Polizeigewahrsam entlassen, sofern die Fortdauer des Freiheitsentzuges nicht aufgrund eines anderen Gesetzes angeordnet worden ist.
+entlassen, sofern die Fortdauer des Freiheitsentzuges nicht aufgrund eines anderen Gesetzes angeordnet worden ist.
 
 [^art_27-1]: Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006.
 [^art_27-2]: Aufgehoben am 12. März 2009 (GS 37.85), mit Wirkung ab 1. Januar 2011.
@@ -421,9 +419,9 @@ die Polizei die festgehaltene Person in jedem Fall aus dem Polizeigewahrsam entl
 
 <sup>1</sup> Die Polizei kann eine Person durchsuchen, wenn:
 
-a. dies nach den Umständen zum Schutz der Polizeibeamten und Polizeibeamtinnen oder dritter Personen erforderlich erscheint; 11
+a. dies nach den Umständen zum Schutz der Polizeibeamten und Polizeibeamtinnen oder dritter Personen erforderlich erscheint;
 
-b. dringender Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen sicherzustellen sind;
+b. dringender Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen sicherzustellen sind; 11
 
 c. dies zur Identitätsfeststellung erforderlich ist;
 
@@ -459,11 +457,11 @@ a. zu verhindern, dass damit eine Straftat begangen wird;
 
 b. eine Gefahr abzuwehren;
 
-c. den Eigentümer oder die Eigentümerin, den rechtmässigen Besitzer oder die Besitzerin vor Verlust oder Beschädigung der Sache zu schützen. 12
+c. den Eigentümer oder die Eigentümerin, den rechtmässigen Besitzer oder die Besitzerin vor Verlust oder Beschädigung der Sache zu schützen.
 
 #### § 33 Verwertung und Entsorgung <a id="art-33"></a>
 
-<sup>1</sup> Eine sichergestellte Sache darf verwertet werden, wenn:
+Eine sichergestellte Sache darf verwertet werden, wenn: 12
 
 a. sie von der berechtigten Person trotz Aufforderung nicht innert drei Monaten abgeholt wird, wobei die Verwertungsfolge in der Abholungsaufforderung anzudrohen ist;
 
@@ -493,17 +491,17 @@ b. die Vernichtung zur Abwehr einer unmittelbar drohenden Gefahr für die öffen
 
 <sup>4</sup> Sind die Sachen verwertet worden, so ist der Erlös herauszugeben.
 
-#### § 35 Kosten der Sicherstellung, Verwahrung, Verwertung und Entsorgnung <a id="art-35"></a>
+#### § 35 Kosten der Sicherstellung, Verwahrung, Verwertung und Entsorgung <a id="art-35"></a>
 
 <sup>1</sup> Die gemäss § 17 Absätze 1 und 2 verantwortlichen Personen tragen die Kosten für die Sicherstellung, Verwahrung, Verwertung und Entsorgung.
 
-<sup>2</sup> Die Polizei kann die Herausgabe der Sache oder des Erlöses von der Zahlung der Kosten abhängig machen. Wird die Bezahlung nach erfolgloser Ansetzung einer angemessenen Frist verweigert, kann die Sache verwertet werden. 13
+<sup>2</sup> Die Polizei kann die Herausgabe der Sache oder des Erlöses von der Zahlung der Kosten abhängig machen. Wird die Bezahlung nach erfolgloser Ansetzung einer angemessenen Frist verweigert, kann die Sache verwertet werden.
 
 #### § 36 Observation; Begriff, Anordnung, Genehmigung und Voraussetzungen <a id="art-36"></a>
 
-<sup>1</sup> Als Observation gilt das planmässig angelegte Beobachten von Personen oder Personenkreisen, wobei Bild- und Tonaufnahmen gemacht werden können.
+<sup>1</sup> Als Observation gilt das planmässig angelegte Beobachten von Personen oder Personenkreisen, wobei Bild- und Tonaufnahmen gemacht werden können. 13
 
-<sup>2</sup> Betrifft die Observation nicht-öffentliche Vorgänge, gelten die Bestimmungen der Strafprozessordnung über den Einsatz technischer Überwachungsgeräte sinngemäss.
+Betrifft die Observation nicht-öffentliche Vorgänge, gelten die Bestimmungen der Strafprozessordnung über den Einsatz technischer Überwachungsgeräte sinngemäss.
 
 <sup>3</sup> Der Leiter oder die Leiterin der Polizei kann Observationen anordnen. Observationen bedürfen der Genehmigung durch das Präsidium des Zwangsmassnahmengerichts, wenn sie:[^art_36-1]
 
@@ -530,7 +528,7 @@ b. andere Massnahmen erfolglos geblieben sind oder weniger eingreifende Massnahm
 
 <sup>2</sup> Die betroffenen Personen sind über die Massnahme der Observation zu unterrichten, sobald dies ohne Gefährdung des Zwecks der Massnahme geschehen kann.
 
-<sup>3</sup> Der Verzicht auf die Mitteilung ist vom Präsidium des Zwangsmassnahmengerichts zu genehmigen.[^art_37-1] 14
+<sup>3</sup> Der Verzicht auf die Mitteilung ist vom Präsidium des Zwangsmassnahmengerichts zu genehmigen.[^art_37-1]
 
 III. Polizeilicher Zwang
 
@@ -538,9 +536,9 @@ III. Polizeilicher Zwang
 
 #### § 38 Unmittelbarer Zwang <a id="art-38"></a>
 
-<sup>1</sup> Die Polizei kann zur Erfüllung ihrer Aufgaben und im Rahmen der Verhältnismässigkeit unmittelbaren Zwang gegen Personen oder Sachen anwenden und geeignete Hilfsmittel einsetzen.
+<sup>1</sup> Die Polizei kann zur Erfüllung ihrer Aufgaben und im Rahmen der Verhältnismässigkeit unmittelbaren Zwang gegen Personen oder Sachen anwenden und geeignete Hilfsmittel einsetzen. 14
 
-<sup>2</sup> Soweit es die Umstände zulassen, ist die Anwendung unmittelbaren Zwangs vorher anzudrohen.
+Soweit es die Umstände zulassen, ist die Anwendung unmittelbaren Zwangs vorher anzudrohen.
 
 #### § 39 Hilfeleistung <a id="art-39"></a>
 
@@ -568,15 +566,12 @@ c. polizeiliche Aufgaben nicht anders als durch Schusswaffengebrauch erfüllt we
 
 - 1. wenn Personen, die ein schweres Verbrechen begangen haben oder eines solchen dringend verdächtigt sind, sich der Festnahme oder einem bereits angeordneten Freiheitsentzug durch Flucht zu entziehen versuchen;
 - 2. wenn die Polizeibeamtin oder der Polizeibeamte aufgrund erhaltener Informationen oder eigener Feststellungen annehmen muss, dass Personen für andere eine unmittelbar drohende Gefahr für Leib und Leben darstellen und sich diese der Festnahme oder einem bereits angeordneten Freiheitsentzug durch Flucht zu entziehen versuchen;
-
-15
-
 - 3. zur Befreiung von Geiseln;
 - 4. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens an Einrichtungen, die der Allgemeinheit dienen oder die für die Allgemeinheit wegen ihres Schadenpotentials eine besondere Gefahr bilden.
 
-<sup>2</sup> Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der Zweck und die Umstände es zulassen.
+<sup>2</sup> Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der Zweck und die Umstände es zulassen. 15
 
-<sup>3</sup> Ein Warnschuss darf nur abgegeben werden, wenn ein Warnruf erfolglos bleibt oder die Umstände die Wirkung eines Warnrufes vereiteln.
+Ein Warnschuss darf nur abgegeben werden, wenn ein Warnruf erfolglos bleibt oder die Umstände die Wirkung eines Warnrufes vereiteln.
 
 <sup>4</sup> Überdies ist ein Warnschuss nur dann zulässig, wenn die Voraussetzungen auch für einen gezielten Schusswaffengebrauch gegeben sind und wenn Dritte nicht ernsthaft gefährdet werden.
 
@@ -602,16 +597,16 @@ IV. Rechtsschutz
 
 <sup>5</sup> Im Beschwerdeverfahren kann die Anhörung der Parteien schriftlich oder mündlich oder anlässlich einer Parteiverhandlung erfolgen. Die Vorladungen erfolgen formlos. Ist keine Stellungnahme erhältlich zu machen, entscheidet das Bezirksgerichtspräsidium aufgrund der vorliegenden Grundlagen.
 
-<sup>6</sup> Das Bezirksgerichtspräsidium entscheidet über die Beschwerde innert drei Arbeitstagen seit deren Eingang. Der Entscheid ist endgültig. 16
+<sup>6</sup> Das Bezirksgerichtspräsidium entscheidet über die Beschwerde innert drei Arbeitstagen seit deren Eingang. Der Entscheid ist endgültig.
 
-Die Bestimmungen des Gesetzes über die Verfassungs- und Verwaltungsprozessordnung[^art_42a-2] gelten sinngemäss.
+<sup>7</sup> Die Bestimmungen des Gesetzes über die Verfassungs- und Verwaltungsprozessordnung[^art_42a-2] gelten sinngemäss. 16
 
 [^art_42a-1]: Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006.
 [^art_42a-2]: GS 31.847, SGS 271
 
 ## F. Bearbeiten von Personendaten
 
-### 2
+### 1
 
 #### § 43 Grundsatz <a id="art-43"></a>
 
@@ -631,6 +626,22 @@ Das Bearbeiten von Personendaten durch die Polizei richtet sich unter Vorbehalt 
 
 [^art_45-1]: Aufgehoben am 11. Mai 2006 (GS 35.948), mit Wirkung ab 1. Oktober 2006.
 
+#### § 45a[^art_45a-1] ViCLAS-Konkordat, Zuständigkeiten <a id="art-45a"></a>
+
+<sup>1</sup> Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist in Fällen erheblicher Wiederholungsgefahr (Artikel 13 Absatz 1 Buchstabe b ViCLAS-Konkordat ).
+
+<sup>4</sup>
+
+<sup>2</sup> Zuständig für die Meldung an die ViCLAS-Zentralstelle (Artikel 13 Absatz 3 ViCLAS-Konkordat) sind:
+
+a. die Sicherheitsdirektion bezüglich Beginn und Ende einer Freiheitsstrafe oder einer stationären Massnahme (Artikel 13 Absatz 1 Buchstabe d ViCLAS- Konkordat);
+
+b. die Gerichte bezüglich Freisprüchen oder anderen Entscheiden mit welchen ein Tatverdacht definitiv ausgeräumt wird (Artikel 13 Absatz 1 Buchstaben e und f ViCLAS-Konkordat);
+
+c. die Polizei Basel-Landschaft beziehungsweise die Staatsanwaltschaft bezüglich definitiver Ausräumung eines Verdachts (Artikel 13 Absatz 1 Buchstabe e ViCLAS-Konkordat). 17
+
+[^art_45a-1]: Ergänzung vom 3. März 2011 (GS 37.528), in Kraft seit 1. Juli 2011.
+
 ## G. Präventiver Bundesstaatsschutz
 
 ### § 46 Aufträge <a id="art-46"></a>
@@ -643,7 +654,7 @@ Das Bearbeiten von Personendaten durch die Polizei richtet sich unter Vorbehalt 
 
 <sup>1</sup> Die Polizei führt eine Geschäftskontrolle über die eingegangenen und erledigten Aufträge.
 
-<sup>2</sup> Die Geschäftsprüfungskommission des Landrats überprüft die Geschäftskontrolle im Rahmen der parlamentarischen Oberaufsicht und des Bundesrechts. 17
+<sup>2</sup> Die Geschäftsprüfungskommission des Landrats überprüft die Geschäftskontrolle im Rahmen der parlamentarischen Oberaufsicht und des Bundesrechts.
 
 ## H. Rechte und Pflichten Privater
 
@@ -673,7 +684,9 @@ c. die Tätigkeit als Privatdetektivin oder als Privatdetektiv.
 
 ### § 50 Zusammenarbeit mit der Polizei <a id="art-50"></a>
 
-<sup>1</sup> Überschneidet sich die Tätigkeit mit Aufgaben der Polizei, sind die Bewilligungsinhaber und Bewilligungsinhaberinnen verpflichtet:
+<sup>1</sup> Überschneidet sich die Tätigkeit mit Aufgaben der Polizei, sind die Bewilligungs- 18
+
+inhaber und Bewilligungsinhaberinnen verpflichtet:
 
 a. der Polizei Auskunft über getroffene und geplante Massnahmen zu erteilen;
 
@@ -687,7 +700,7 @@ Die Polizei entzieht die Bewilligung, wenn:
 
 a. die Voraussetzungen für die Erteilung nicht mehr vorliegen oder nachträglich ein Verweigerungsgrund bekannt wird,
 
-b. der Inhaber oder die Inhaberin oder deren Organe bei der Ausübung ihrer Tätigkeiten zu begründeten Klagen Anlass geben. In leichten Fällen kann die Polizei den Inhaber oder die Inhaberin verwarnen. 18
+b. der Inhaber oder die Inhaberin oder deren Organe bei der Ausübung ihrer Tätigkeiten zu begründeten Klagen Anlass geben. In leichten Fällen kann die Polizei den Inhaber oder die Inhaberin verwarnen.
 
 ### § 52 Übertragung von polizeilichen Aufgaben an Private im Bereich Verkehrsregelung <a id="art-52"></a>
 
@@ -709,9 +722,9 @@ b. der Inhaber oder die Inhaberin oder deren Organe bei der Ausübung ihrer Tät
 
 <sup>3</sup> Die Staatsanwaltschaft kann die polizeiliche Vollzugshilfe ohne schriftliches Gesuch beanspruchen.[^art_53-1]
 
-<sup>4</sup> Die Rechtmässigkeit der Massnahme, für die Vollzugshilfe geleistet werden soll, richtet sich nach dem für die ersuchende Behörde geltenden Recht, und die Durchführung der Massnahme nach dem für die Polizeiorgane geltenden Recht.
+<sup>4</sup> Die Rechtmässigkeit der Massnahme, für die Vollzugshilfe geleistet werden soll, richtet sich nach dem für die ersuchende Behörde geltenden Recht, und die Durchführung der Massnahme nach dem für die Polizeiorgane geltenden Recht. 19
 
-<sup>5</sup> Vollzugshilfe darf nur soweit geleistet werden, als sie erforderlich ist.
+Vollzugshilfe darf nur soweit geleistet werden, als sie erforderlich ist.
 
 [^art_53-1]: Fassung vom 12. März 2009 (GS 37.85), in Kraft seit 1. Januar 2011.
 
@@ -727,9 +740,9 @@ b. der Inhaber oder die Inhaberin oder deren Organe bei der Ausübung ihrer Tät
 
 ### § 55 Kostenersatz <a id="art-55"></a>
 
-<sup>1</sup> Die Einsätze der Polizei sind grundsätzlich unentgeltlich. 19
+<sup>1</sup> Die Einsätze der Polizei sind grundsätzlich unentgeltlich.
 
-Kostenersatz für Einsätze der Polizei kann verlangt werden, wenn dieses oder ein anderes Gesetz es ausdrücklich vorsehen.
+<sup>2</sup> Kostenersatz für Einsätze der Polizei kann verlangt werden, wenn dieses oder ein anderes Gesetz es ausdrücklich vorsehen.
 
 <sup>3</sup> Kostenersatz wird insbesondere verlangt:
 
@@ -743,7 +756,7 @@ b. vom Verursacher oder von der Verursacherin ausserordentlicher Aufwendungen, d
 
 ### § 56 Änderung des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) <a id="art-56"></a>
 
-Das Gesetz vom 28. Mai 1970[^art_56-1] über die Organisation und die Verwaltung der Gemeinden) wird wie folgt geändert: ...[^art_56-2]
+Das Gesetz vom 28. Mai 1970[^art_56-1] über die Organisation und die Verwaltung der Gemeinden) wird wie folgt geändert: ...[^art_56-2] 20
 
 [^art_56-1]: GS 24.293, SGS 180
 [^art_56-2]: GS 32.793
@@ -781,6 +794,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 03.03.2011 | 37.528 | 01.07.2011 | wg. VICLAS-Konkordat |
 | 23.09.2010 | 37.276 | 01.01.2011 | wg. Gewalt bei Sportanlässen |
 | 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
 | 24.09.2009 | 36.1305 | 01.01.2010 | wg. Gewalt bei Sportanlässen |
@@ -799,4 +813,6 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 <sup>3</sup> GS 36.1299, SGS 702.14
 
-<sup>2</sup> GS 30.625, SGS 162
+<sup>1</sup> GS 30.625, SGS 162
+
+<sup>4</sup> GS 37.521, SGS 700.14
