@@ -3,7 +3,7 @@ canton: "LU"
 nr: "60"
 title: "Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin"
 link: "https://srl.lu.ch/app/de/texts_of_law/60"
-version_date: "2009-03-01"
+version_date: "2011-07-01"
 type: "Verordnung"
 adopted: "2007-06-05"
 in_force_since: "2005-01-01"
@@ -12,27 +12,30 @@ source_format: "pdf"
 
 # Nr. 60 Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin 
 
-## vom 5. Juni 2007* (Stand 1. März 2009)
+## vom 5. Juni 2007* (Stand 1. Juli 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 31 Absatz 3 des Gemeindegesetzes vom 4. Mai 2004[^vom_5_juni_2007_stand_1_märz_2009-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf § 31 Absatz 3 des Gemeindegesetzes vom 4. Mai 2004[^vom_5_juni_2007_stand_1_juli_2011-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_5_juni_2007_stand_1_märz_2009-1]: SRL Nr. 150
+[^vom_5_juni_2007_stand_1_juli_2011-1]: SRL Nr. 150
 
 ### § 1 Grundsatz <a id="art-1"></a>
 
-<sup>1</sup> Das Fähigkeitszeugnis als Gemeindeschreiber oder Gemeindeschreiberin kann erlangen, wer am Institut für Betriebs- und Regionalökonomie der Hochschule für Wirtschaft Luzern das Basismodul und das Fachmodul Recht des Lehrgangs Verwaltungswirtschaft sowie den Lehrgang Verwaltungsmanagement unter der Trägerschaft des Vereins Verwaltungsweiterbildung Zentralschweiz (VWBZ) oder eine vergleichbare, vom Regierungsrat anerkannte Ausbildung erfolgreich abgeschlossen und während mindestens eines Jahres auf einer Gemeinde-, Stadt- oder Kantonsverwaltung gearbeitet hat.
+<sup>1</sup> Das Fähigkeitszeugnis als Gemeindeschreiber oder Gemeindeschreiberin kann erlangen, wer am Institut für Betriebs- und Regionalökonomie (IBR) der Hochschule Luzern – Wirtschaft unter der Trägerschaft des Vereins Verwaltungsweiterbildung Zentralschweiz (VWBZ) das Basismodul und das Fachmodul Recht des Lehrgangs Verwaltungswirtschaft sowie den Lehrgang Verwaltungsmanagement, inklusive Modul Fallstudien, erfolgreich abgeschlossen und während mindestens eines Jahres auf einer Gemeinde-, Stadt- oder Kantonsverwaltung gearbeitet hat.[^art_1-1]
 
-<sup>2</sup> Das Fähigkeitszeugnis wird vom Regierungsrat erteilt.
+<sup>2</sup> Ausnahmsweise kann das Fähigkeitszeugnis als Gemeindeschreiber oder Gemeindeschreiberin erlangen, wer eine mit jener gemäss Absatz 1 vergleichbare Ausbildung so- wie das Modul Fallstudien des Lehrgangs Verwaltungsmanagement erfolgreich abgeschlossen und während mindestens eines Jahres auf einer Gemeinde-, Stadt- oder Kantonsverwaltung gearbeitet hat.[^art_1-2]
+
+<sup>3</sup> Das Fähigkeitszeugnis wird vom Regierungsrat erteilt. 2
+
+[^art_1-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Juli 2011 (G 2010 344).
+[^art_1-2]: Eingefügt durch Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Juli 2011 (G 2010 344). Der bisherige Absatz 2 wurde zu Absatz 3. 
 
 ### § 2 <a id="art-2"></a>
 
-Mindestinhalt der Ausbildung Das Ausbildungsprogramm der Trägerschaft der anerkannten Ausbildung zum Gemeindeschreiber oder zur Gemeindeschreiberin hat mindestens die folgenden Fachbereiche zu umfassen: a. Staats- und Gemeinderecht, inklusive Prinzipien des staatlichen Handelns, b. Verwaltungsrecht und Verwaltungsverfahren, 2
-
-c. gemeinderelevante Auswahl aus
+Mindestinhalt der Ausbildung Die Ausbildung am IBR hat mindestens folgende Fachbereiche zu umfassen:[^art_2-1] a. Staats- und Gemeinderecht, inklusive Prinzipien des staatlichen Handelns, b. Verwaltungsrecht und Verwaltungsverfahrensrecht,[^art_2-2] c. gemeinderelevante Auswahl aus
 
 - dem Obligationenrecht,
 - dem Zivilrecht,
@@ -42,14 +45,17 @@ c. gemeinderelevante Auswahl aus
 
 d. wirtschaftliche und politische Grundlagen des staatlichen Handelns, e. Public Management, f. Entwicklung des eigenen Führungsverständnisses, g. interne und externe Kommunikation, h. Personalmanagement.
 
-### § 3 Mindestanforderungen an die Prüfung <a id="art-3"></a>
+[^art_2-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Juli 2011 (G 2010 344).
+[^art_2-2]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Juli 2011 (G 2010 344).
 
-<sup>1</sup> Die Prüfung richtet sich nach dem Prüfungsreglement der Trägerschaft der anerkannten Ausbildung und hat folgende Mindestanforderungen zu erfüllen: a. In jedem Fachbereich gemäss § 2 ist ein genügender Leistungsnachweis zu erbringen. b. Leistungsnachweise werden durch ausreichende Unterrichtspräsenz, durch mündliche oder schriftliche Prüfungen, durch Fachberichte und Fachreferate sowie durch eine Abschlussarbeit (Diplomarbeit) erbracht. c. Wird die Abschlussarbeit in Gruppen verfasst, muss die Leistung der einzelnen Mitglieder erkennbar und bewertbar sein.
+### § 3[^art_3-1] Mindestanforderungen an die Prüfungen <a id="art-3"></a>
 
-<sup>2</sup> Gegen Entscheide im Zusammenhang mit der Prüfung kann, soweit es um die Erlangung des Fähigkeitszeugnisses als Gemeindeschreiber oder Gemeindeschreiberin geht, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_3-1] schriftlich und begründet beim Justiz- und Sicherheitsdepartement Verwaltungsbeschwerde geführt werden.[^art_3-2]
+<sup>1</sup> Die Prüfungen richten sich nach den Prüfungsreglementen des VWBZ und haben folgende Mindestanforderungen zu erfüllen: a. Im Basismodul und im Fachmodul Recht des Lehrgangs Verwaltungswirtschaft so- wie im Lehrgang Verwaltungsmanagement muss je eine genügende Gesamtnote erreicht werden, wobei das Modul Fallstudien innerhalb des Lehrgangs Verwaltungsmanagement zwingend mit genügend abgeschlossen werden muss. b. Leistungsnachweise werden durch ausreichende Unterrichtspräsenz, durch mündliche oder schriftliche Prüfungen, durch Fachberichte und Fachreferate sowie durch eine Abschlussarbeit (Diplomarbeit) erbracht. c. Wird die Abschlussarbeit in Gruppen verfasst, muss die Leistung der einzelnen Mitglieder erkennbar und bewertbar sein.
 
-[^art_3-1]: SRL Nr. 40
-[^art_3-2]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
+<sup>2</sup> Gegen Entscheide im Zusammenhang mit den Prüfungen kann, soweit es um die Erlangung des Fähigkeitszeugnisses als Gemeindeschreiber oder Gemeindeschreiberin geht, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_3-2]  schriftlich und begründet beim Justiz- und Sicherheitsdepartement Verwaltungsbeschwerde geführt werden. 3
+
+[^art_3-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Juli 2011 (G 2010 344).
+[^art_3-2]: SRL Nr. 40
 
 ### § 4 Wahl und Zusammensetzung der Prüfungskommission <a id="art-4"></a>
 
@@ -57,11 +63,11 @@ d. wirtschaftliche und politische Grundlagen des staatlichen Handelns, e. Public
 
 <sup>2</sup> Die Kommission konstituiert sich mit Ausnahme des Präsidenten oder der Präsidentin selbst.
 
-<sup>3</sup> Das Sekretariat besorgt das Amt für Gemeinden des Kantons Luzern. 3
+<sup>3</sup> Das Sekretariat besorgt das Amt für Gemeinden des Kantons Luzern.
 
 ### § 5 Aufgaben der Prüfungskommission <a id="art-5"></a>
 
-<sup>1</sup> Die Prüfungskommission begutachtet die Ausbildungsprogramme und die Prüfungspläne der anerkannten Ausbildungen.
+<sup>1</sup> Die Prüfungskommission begutachtet die Ausbildungsprogramme und die Prüfungspläne.[^art_5-1]
 
 <sup>2</sup> Sie stellt dem Regierungsrat Antrag, wenn sie die Ausbildungsprogramme oder die Prüfungspläne als nicht mehr ausreichend betrachtet, um das Fähigkeitszeugnis als Gemeindeschreiber oder Gemeindeschreiberin zu erlangen.
 
@@ -69,17 +75,21 @@ d. wirtschaftliche und politische Grundlagen des staatlichen Handelns, e. Public
 
 <sup>4</sup> Die Prüfungskommission stellt dem Regierungsrat Antrag auf Erteilung der Fähigkeitszeugnisse.
 
+[^art_5-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Juli 2011 (G 2010 344).
+
 ### § 6 <a id="art-6"></a>
 
 Aufhebung bisherigen Rechts Die Verordnung über die Ausbildung zum Gemeindeschreiber oder zur Gemeindeschreiberin vom 18. September 2001[^art_6-1]  wird aufgehoben.
 
 [^art_6-1]: G 2001 303 (SRL Nr. 60)
 
-### § 7 Übergangsbestimmung <a id="art-7"></a>
+### § 7[^art_7-1] Übergangsbestimmung zur Änderung vom 14. Dezember 2010 <a id="art-7"></a>
 
-<sup>1</sup> Das Fähigkeitszeugnis kann auch erlangen, wer das Übergangsmodul Recht und den Lehrgang Verwaltungsmanagement erfolgreich abgeschlossen hat.
+<sup>1</sup> Wer das bisher erforderliche Basismodul und das Fachmodul Recht des Lehrgangs Verwaltungswirtschaft sowie den Lehrgang Verwaltungsmanagement erfolgreich abgeschlossen hat, kann das Fähigkeitszeugnis erlangen, sofern zusätzlich das Modul Fallstudien des Lehrgangs Verwaltungsmanagement erfolgreich abgeschlossen wird. 4
 
-<sup>2</sup> Wer den bisher erforderlichen Lehrgang Verwaltungswirtschaft erfolgreich absolviert hat, kann das Fähigkeitszeugnis erlangen, sofern zusätzlich das Fachmodul Recht des Lehrgangs Verwaltungswirtschaft und der Lehrgang Verwaltungsmanagement erfolgreich abgeschlossen werden.
+<sup>2</sup> Wer die früher erforderlichen Lehrgänge Verwaltungswirtschaft Grundstufe und Verwaltungsmanagement Diplomstufe, Schwerpunktmodul Wirtschaft beziehungsweise Public Management, erfolgreich absolviert hat, kann das Fähigkeitszeugnis erlangen, sofern zusätzlich das Fachmodul Recht des Lehrgangs Verwaltungswirtschaft und das Modul Fallstudien des Lehrgangs Verwaltungsmanagement erfolgreich abgeschlossen werden.
+
+[^art_7-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Juli 2011 (G 2010 344).
 
 ### § 8 <a id="art-8"></a>
 
