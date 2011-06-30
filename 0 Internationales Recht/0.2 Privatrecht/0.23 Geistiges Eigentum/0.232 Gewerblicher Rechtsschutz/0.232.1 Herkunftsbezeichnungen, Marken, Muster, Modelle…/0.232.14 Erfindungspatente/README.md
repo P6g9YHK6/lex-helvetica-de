@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.232.141.1](0.232.141.1%20Vertrag%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20auf%20dem%20Gebiet%20des%20Patentwesens%20%28PCT%29.md) | Vertrag vom 19. Juni 1970 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT) | PCT | 1978-01-24 | 2011-06-23 ([AS 2011 3545](https://fedlex.data.admin.ch/eli/oc/2011/481)) |
+| [0.232.141.11](0.232.141.11%20Ausf%C3%BChrungsordnung%20zum%20Vertrag%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20auf%20dem%20Gebiet%E2%80%A6%20%281970%29.md) | Ausführungsordnung vom 19. Juni 1970 zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens |  | 1978-01-24 | 2011-07-01 ([AS 2011 4311](https://fedlex.data.admin.ch/eli/oc/2011/583)) |
 | [0.232.141.2](0.232.141.2%20Patentrechtsvertrag%20%282000%29.md) | Patentrechtsvertrag vom 1. Juni 2000 |  | 2008-07-01 | 2010-03-25 ([AS 2010 1521](https://fedlex.data.admin.ch/eli/oc/2010/216)) |
 | [0.232.141.21](0.232.141.21%20Ausf%C3%BChrungsordnung%20zum%20Patentrechtsvertrag%20%282000%29.md) | Ausführungsordnung vom 1. Juni 2000 zum Patentrechtsvertrag |  | 2008-07-01 | 2008-07-01 ([AS 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
 | [0.232.141.22](0.232.141.22%20Gemeinsame%20Erkl%C3%A4rungen%20der%20diplomatischen%20Konferenz%20zum%20Patentrechtsvertrag%E2%80%A6%20%282000%29.md) | Gemeinsame Erklärungen vom 1. Juni 2000 der diplomatischen Konferenz zum Patentrechtsvertrag und zur Ausführungsordnung |  | 2008-07-01 | 2008-07-01 ([AS 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
