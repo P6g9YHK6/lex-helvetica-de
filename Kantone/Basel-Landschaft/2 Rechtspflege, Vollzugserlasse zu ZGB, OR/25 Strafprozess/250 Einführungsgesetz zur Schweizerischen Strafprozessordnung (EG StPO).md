@@ -4,7 +4,7 @@ nr: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 short: "EG StPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/250"
-version_date: "2011-01-01"
+version_date: "2011-07-01"
 type: "Gesetz"
 adopted: "2009-03-12"
 in_force_since: "2011-01-01"
@@ -88,7 +88,7 @@ Die Staatsanwaltschaft ist in der Rechtsanwendung unabhängig und allein Recht
 
 SR 312.0
 
-86 - 1.1.2011 4
+87 - 1.9.2011 4
 
 | d. Sie oder er führt in ausgewählten Fällen die Strafuntersuchung und erhebt | § 12 | Untersuchungsbeauftragte |
 |---|---|---|
@@ -151,7 +151,7 @@ den Strafvollzug beantragt und die gesamte Strafdauer zusammen mit der
 
 <sup>2</sup> <sup>SR 312.0</sup> SR 311.0
 
-86 - 1.1.2011 5 6
+87 - 1.9.2011 5 6
 
 | c. | die Fünferkammer des Strafgerichts alle übrigen Straftaten. | II. | Internationale Rechtshilfe: Stellvertretende Strafvollstreckung |
 |---|---|---|---|
@@ -171,32 +171,25 @@ ausgesprochen werden sollte, die über dem Antrag der Staatsanwaltschaft liegt
 
 <sup>3</sup> Verbindungsstrafen und zusätzliche Übertretungsstrafen verändern die Zugen der Jugendstrafrechtspflege. ständigkeiten nicht.
 
-<sup>4</sup> <sup>1</sup> Das Zwangsmassnahmengericht nimmt die Aufgaben gemäss Artikel 18 StPO
+<sup>4</sup> <sup>1</sup> Das Zwangsmassnahmengericht nimmt folgende Aufgaben wahr:
 
 #### § 18 Verfahren <a id="art-18"></a>
 
-wahr. Das Verfahren auf Vollstreckbarerklärung wird in der Regel schriftlich durchgeführt.
+<sup>2</sup> a. Aufgaben gemäss Artikel 18 StPO ; Das Verfahren auf Vollstreckbarerklärung wird in der Regel schriftlich durchb. weitere durch Gesetz übertragene Aufgaben. geführt.
 
-#### § 15 Berufungsgericht, Beschwerdeinstanz <a id="art-15"></a>
+#### § 15 Berufungsgericht, Beschwerdeinstanz § 19 Rechtsmittel <a id="art-15"></a>
 
-<sup>1</sup> Als Berufungsgericht beurteilt
+<sup>1</sup> Als Berufungsgericht beurteilt <sup>1</sup> Gegen den Entscheid über die Vollstreckbarerklärung ist die Berufung zulässig.
+
+a. die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, Übertretungen <sup>2</sup>  Für die sachliche Zuständigkeit gilt § 15. sowie Verbrechen und Vergehen, für welche eine Massnahme nach den
+
+<sup>3</sup> Artikel 59-63 des Schweizerischen Strafgesetzbuchs (StGB) , eine Freiheits-
 
 ### 2
 
-#### § 19 Rechtsmittel <a id="art-19"></a>
+#### § 20 Benutzung einer Anstalt durch das Ausland <a id="art-20"></a>
 
-a. die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, Übertretungen
-
-<sup>1</sup> Gegen den Entscheid über die Vollstreckbarerklärung ist die Berufung zulässig. sowie Verbrechen und Vergehen, für welche eine Massnahme nach den
-
-<sup>2</sup> Für die sachliche Zuständigkeit gilt § 15.
-
-<sup>2</sup> Artikel 59-63 des Schweizerischen Strafgesetzbuchs (StGB) , eine Freiheitsstrafe von bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit, eine
-
-| Busse oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, ein | § 20 | Benutzung einer Anstalt durch das Ausland |
-|---|---|---|
-
-Freiheitsentzug bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit Zuständige Behörde für die Bewilligung der Benutzung einer vom Kanton Basel- oder eine Busse beantragt wird; Landschaft geführten Anstalt durch das Ausland gemäss Artikel 99 des Bundesb. die Fünferkammer des Kantonsgerichts, Abteilung Strafrecht, alle anderen gesetzes über internationale Rechtshilfe in Strafsachen (IRSG) ist die Sicher- Verbrechen und Vergehen. heitsdirektion.
+strafe von bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit, eine Zuständige Behörde für die Bewilligung der Benutzung einer vom Kanton Basel- Busse oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, ein Landschaft geführten Anstalt durch das Ausland gemäss Artikel 99 des Bundes- Freiheitsentzug bis zu drei Jahren, eine Geldstrafe, gemeinnützige Arbeit gesetzes über internationale Rechtshilfe in Strafsachen (IRSG) ist die Sicher- oder eine Busse beantragt wird; heitsdirektion. b. die Fünferkammer des Kantonsgerichts, Abteilung Strafrecht, alle anderen Verbrechen und Vergehen.
 
 <sup>2</sup> Die Funktion der Beschwerdeinstanz übt die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, aus.
 
@@ -220,19 +213,20 @@ zuständig für anderweitige Schutzmassnahmen im Sinne von Artikel 156 StPO .
 
 Sinne von Artikel 288 Absatz 1 StPO und den dafür notwendigen Urkunden
 
-<sup>5</sup> Unter Vorbehalt des Gegenrechts wird Rechtshilfe auch für Straftaten des kanausgestattet werden. tonalen Rechts geleistet.
+<sup>5</sup>
+
+Unter Vorbehalt des Gegenrechts wird Rechtshilfe auch für Straftaten des kanausgestattet werden. tonalen Rechts geleistet.
 
 <sup>1</sup> <sup>SR 351.1</sup>
 
 <sup>2</sup> <sup>SR 351.1</sup>
 
-<sup>3</sup> <sup>SR 312.0</sup>
-
-| 1 | SR 312.0 | 4 | SR 312.0 |
+| 1 | Fassung vom 3. März 2011 (GS 37.528), in Kraft seit 1. Juli 2011. | 3 | SR 312.0 |
 |---|---|---|---|
+| 2 | SR 312.0 | 4 | SR 312.0 |
 | SR 311.0 | SR 312.0 |
 
-86 - 1.1.2011 7 8
+87 - 1.9.2011 7 8
 
 ### § 22 <a id="art-22"></a>
 
@@ -318,7 +312,7 @@ Die Sicherheitsdirektion sorgt für die Betreuung der verhafteten Personen durch
 |---|---|---|---|
 | SR 312.0 | SR 312.0 |
 
-86 - 1.1.2011 9 10
+87 - 1.9.2011 9 10
 
 Bei Übertretungen können die Mitglieder, Mitarbeiterinnen und Mitarbeiter von b. im Fall von Absatz 2 Buchstabe c. Behörden von einer Anzeige absehen, wenn das Verschulden der Täterschaft
 
@@ -382,7 +376,7 @@ erfolgt eine Meldung nur, wenn e. im Urteilsdispositiv. a. die Voraussetzungen g
 |---|---|---|---|
 | SR 311.0 | SR 311.0 |
 
-86 - 1.1.2011 11 12
+87 - 1.9.2011 11 12
 
 #### § 32 <a id="art-32"></a>
 
@@ -459,7 +453,7 @@ arbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geän-
 | 12 GS 37.95 | 12 GS 34.216, SGS 170.1 |
 | 13 GS 28.436, SGS 140 | 13 GS 37.102 |
 
-86 - 1.1.2011 13 14
+87 - 1.9.2011 13 14
 
 ## 13. Verwaltungsverfahrensgesetz 20. Verwaltungsprozessordnung
 
@@ -514,7 +508,7 @@ Das Gastgewerbegesetz vom 5. Juni 2003 wird wie folgt geändert: ...
 | 13 GS 35.1092, SGS 261 | 13 GS 34.1331, SGS 540 |
 | 14 GS 37.105 | 14 GS 37.108 |
 
-86 - 1.1.2011 15 16
+87 - 1.9.2011 15 16
 
 ## 27. Verordnung zum Bundesgesetz über das Messwesen I. Schlussbestimmung
 
@@ -585,26 +579,25 @@ a. Das Gesetz vom 3. Juni 1999 betreffend die Strafprozessordnung (StPO).
 
 <sup>14</sup> <sup>GS 28.73, SGS 261.1</sup> <sup>Vom Regierungsrat am 18. Mai 2010 auf den 1. Januar 2011 in Kraft gesetzt.</sup>
 
-86 - 1.1.2011 17 18
+87 - 1.9.2011 18
 
 ## Vademekum
 
-| 18.10.2007 | 36.516 | 01.02.2008 |
-|---|---|---|
 | 16.11.2006 | 36.213 | 01.08.2007 | LRV 2005-052 |
-| Erlasstitel: | Einführungsgesetz |
+|---|---|---|---|
 | 02.11.2006 | 36.7 | 01.01.2007 | LRV 2006-163 |
+| Erlasstitel: | Einführungsgesetz |
+| 23.06.2005 | 35.657 | 01.01.2006 | LRV 2005-076 |
 
 ## zur Schweizerischen Strafprozessordnung (EG StPO)
 
-| 23.06.2005 | 35.657 | 01.01.2006 | LRV 2005-076 |
+| 21.04.2005 | 35.1099 | 01.01.2007 | LRV 2004-235 |
 |---|---|---|---|
 | SGS-Nr. | 250 |
-| 21.04.2005 | 35.1099 | 01.01.2007 | LRV 2004-235 |
-| GS-Nr. | 37.85 |
 | 22.05.2003 | 34.1272 | 01.01.2004 | LRV 2002-294 |
-| Erlassdatum | 12. März 2009 (LRV 2008-148) |
+| GS-Nr. | 37.85 |
 | 22.02.2001 | 34.197 | 01.04.2002 | LRV 2000-090 |
+| Erlassdatum | 12. März 2009 (LRV 2008-148) |
 | In Kraft seit | 1. Januar 2011 |
 
 \> Übersicht Systematische Gesetzessammlung des Kantons BL
@@ -617,6 +610,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 03.03.2011 | 37.528 | 01.07.2011 | wg. VICLAS-Konkordat |
 
 ## Mit diesem Gesetz aufgehoben wurde:
 
@@ -637,5 +631,4 @@ aufgehoben mit Wirkung ab 1. Januar 2011
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
 | 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO; Erlass aufgehoben |
-
-86 - 1.1.2011
+| 18.10.2007 | 36.516 | 01.02.2008 |

@@ -4,14 +4,12 @@ nr: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://bl.clex.ch/app/de/texts_of_law/362"
-version_date: "2011-01-01"
+version_date: "2011-07-01"
 type: "Gesetz"
 adopted: "1996-03-25"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
-
-2
 
 # Einführungsgesetz § 4 Zuweisung an einen Versicherer durch die Gemeinde
 
@@ -31,362 +29,352 @@ Vom 25. März 1996<sup>1</sup>
 
 ### § 6 Zahlungsverzug der Versicherten <a id="art-6"></a>
 
-<sup>1</sup> Die Versicherer melden den Sozialhilfebehörden unverzüglich diejenigen GS 32.474 – Vademekum dieses Erlasses versicherten Personen, die mit der Bezahlung fälliger Prämien oder Kostenbeteiligungen in Verzug geraten sind.
+<sup>1</sup> Die Krankenversicherer melden dem Kantonalen Sozialamt unverzüglich und GS 32.474 – Vademekum dieses Erlasses unaufgefordert diejenigen Schuldnerinnen und Schuldner, die wegen ausstehender Prämien oder Kostenbeteiligungen in der obligatorischen Krankenpflegeversicherung betrieben werden. Der Landrat des Kantons Basel-Landschaft beschliesst:
 
-<sup>2</sup> Die Sozialhilfebehörde berät die Personen und unterstützt sie bei Bedürftigkeit Der Landrat des Kantons Basel-Landschaft beschliesst: gemäss der Sozialhilfegesetzgebung.
+<sup>2</sup> Das Kantonale Sozialamt informiert die kommunalen Sozialhilfebehörden.
 
-## A. Allgemeine Bestimmungen <sup>3</sup>
+<sup>3</sup> Die Sozialhilfebehörde berät die Personen und unterstützt sie bei Bedürftigkeit
 
-### § 6a Leistungsaufschub <a id="art-6a"></a>
+| A. | Allgemeine Bestimmungen | gemäss der Sozialhilfegesetzgebung. |
+|---|---|---|
 
-<sup>1</sup> Die Betreibungsämter melden der Ausgleichskasse Basel-Landschaft diejenigen
+### § 1 Geltungsbereich §§ 6a und 6b<sup>3</sup> <a id="art-1"></a>
 
-### § 1 Geltungsbereich <a id="art-1"></a>
-
-Personen, gegen die die Versicherer im Betreibungsverfahren wegen ausstehen-
-
-<sup>1</sup> <sup>2</sup> Dieses Gesetz regelt die Einführung des Bundesgesetzes vom 18. März 1994 der Prämien oder Kostenbeteiligungen das Fortsetzungsbegehren stellen (Leiüber die Krankenversicherung (KVG) und der sich darauf stützenden Bundes- stungsaufschub). erlasse. <sup>2</sup> Die Ausgleichskasse Basel-Landschaft meldet den Sozialhilfebehörden die
-
-<sup>2</sup> <sup>3</sup> ... Personen, die mit einem Leistungsaufschub belegt sind. Die Sozialhilfebehörde berät die Personen und unterstützt sie bei Bedürftigkeit gemäss der Sozialhilfegesetzgebung.
-
-### § 2 Vollzug durch Dritte <a id="art-2"></a>
-
-<sup>1</sup> Der Regierungsrat kann Dritte, zum Beispiel die Versicherer und/oder die
+<sup>1</sup> <sup>2</sup> Dieses Gesetz regelt die Einführung des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) und der sich darauf stützenden Bundes-
 
 <sup>4</sup>
 
-### § 6b Wegkauf des Leistungsaufschubes bei unterstützten Personen <a id="art-6b"></a>
+### § 6c Zuständige kantonale Behörde und Revisionsstelle <a id="art-6c"></a>
 
-Ausgleichskasse Basel-Landschaft, mit dem Vollzug von Abschnitt D dieses
+erlasse.
 
-<sup>1</sup> Gesetzes betrauen. Die Sozialhilfebehörde kauft beim Versicherer den Leistungsaufschub gegenüber sozialhilferechtlich unterstützten Personen weg, deren Unterstützung am
+<sup>1</sup> Der Regierungsrat bezeichnet die zuständige kantonale Behörde für die Über-
 
-<sup>2</sup> Die Übertragung des Vollzugs an die Ausgleichskasse Basel-Landschaft bedarf oder nach dem 1. Januar 2006 begonnen hat. der Genehmigung des Bundesamtes für Sozialversicherung.
+<sup>2</sup> <sup>3</sup> ... nahme von Forderungen aufgrund von ausstehenden Prämien und Kostenbeteiligungen in der obligatorischen Krankenpflegeversicherung sowie die ent-
 
-<sup>2</sup> Der Anteil nicht bezahlter Prämien am Wegkauf sowie die Verzugszinsen erfolgen zu Lasten des Kantons und werden der kantonalen Prämienverbilligungsrechnung für die Bundesbeiträge
+### § 2 <a id="art-2"></a>
 
-## B. Versicherungsobligatorium Krankenpflegeversicherung
+Vollzug durch Dritte sprechende Revisionsstelle.
 
-gemäss Art. 66 KVG belastet. Er gilt für die unterstützte Person nicht als sozialhilferechtliche Unterstützung.
+<sup>1</sup> <sup>2</sup> Der Regierungsrat kann Dritte, zum Beispiel die Versicherer und/oder die Er kann ihnen zusätzliche Aufgaben übertragen. Ausgleichskasse Basel-Landschaft, mit dem Vollzug von Abschnitt D dieses Gesetzes betrauen.
+
+<sup>5</sup>
+
+### § 6d Verlustscheine <a id="art-6d"></a>
+
+<sup>2</sup> Die Übertragung des Vollzugs an die Ausgleichskasse Basel-Landschaft bedarf
+
+<sup>1</sup> Der Kanton kann sich von den Krankenversicherern gegen Entschädigung der Genehmigung des Bundesamtes für Sozialversicherung. Verlustscheine abtreten lassen. Die zuständige Behörde gemäss § 6c kann mit den Krankenversicherern entsprechende Verträge abschliessen.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+
+## B. Versicherungsobligatorium Krankenpflegeversicherung C. Gesundheitsförderung
 
 ### § 3 Kontrolle der Versicherungspflicht <a id="art-3"></a>
 
-<sup>3</sup> Der restliche Anteil am Wegkauf erfolgt zu Lasten der Einwohnergemeinde. Er
+<sup>1</sup> Die Gemeinden kontrollieren die Einhaltung der Versicherungspflicht ihrer
 
-<sup>1</sup> Die Gemeinden kontrollieren die Einhaltung der Versicherungspflicht ihrer gilt für die unterstützte Person als bezogene sozialhilferechtliche Unterstützung. anmeldepflichtigen Einwohner und Einwohnerinnen.
+### § 7 Kantonsbeiträge Gesundheitsförderung <a id="art-7"></a>
 
-<sup>2</sup> Für diese Kontrolle haben die Versicherten auf Verlangen eine Kopie ihres Versicherungsausweises vorzulegen.
+anmeldepflichtigen Einwohner und Einwohnerinnen.
+
+<sup>1</sup> Der Kanton beteiligt sich mit den Versicherern und den anderen Kantonen an
+
+<sup>2</sup> Für diese Kontrolle haben die Versicherten auf Verlangen eine Kopie ihres Verder Institution zur Förderung der Gesundheit und zur Verhütung von Krankheiten sicherungsausweises vorzulegen. gemäss Art. 19 KVG.
 
 <sup>1</sup> <sup>Aufgehoben am 6. Juni 2002 (GS 34.598), mit Wirkung ab 1. Januar 2003.</sup>
 
-| 1 | In der Volksabstimmung vom 9. Juni 1996 angenommen. | 2 | Fassung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007. |
+<sup>2</sup> <sup>Fassung vom 1. Dezember 2011 (GS 37.823), rückwirkend in Kraft seit 1. Juli 2011.</sup>
+
+| 1 | In der Volksabstimmung vom 9. Juni 1996 angenommen. | 3 | Aufgehoben am 1. Dezember 2011 (GS 37.823), rückwirkend ab 1. Juli 2011. |
 |---|---|---|---|
-| SR 832.10 | Ergänzung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007. |
-| Aufgehoben am 6. Juni 2002 (GS 34.598), mit Wirkung ab 1. Januar 2003. | Ergänzung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007. |
+| SR 832.10 | Ergänzung vom 1. Dezember 2011 (GS 37.823), rückwirkend in Kraft seit 1. Juli 2011. |
+| Aufgehoben am 6. Juni 2002 (GS 34.598), mit Wirkung ab 1. Januar 2003. | Ergänzung vom 1. Dezember 2011 (GS 37.823), rückwirkend in Kraft seit 1. Juli 2011. |
 
-87 - 1.9.2011 3 4
+89 - 1.9.2012 3 4
 
-| C. | Gesundheitsförderung | c. | 20% des steuerbaren Reinvermögens, |
-|---|---|---|---|
-
-- d. die Einkäufe von fehlenden Beitragsjahren in der 2. Säule,
-
-### § 7 <a id="art-7"></a>
-
-Kantonsbeiträge Gesundheitsförderung e. die Liegenschaftsunterhaltskosten, die den Pauschalabzug übersteigen,
-
-<sup>1</sup> Der Kanton beteiligt sich mit den Versicherern und den anderen Kantonen an f. die Einzahlungen in die Säule 3a bis zur maximalen Höhe des Abzuges der Institution zur Förderung der Gesundheit und zur Verhütung von Krankheiten gemäss Artikel 7 Absatz 1 Buchstabe a der Verordnung vom 13. November gemäss Art. 19 KVG. 1985 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte
-
-<sup>2</sup> Vorsorgeformen (BVV3), Der Regierungsrat beschliesst den Beitritt und legt den Beitrag an den Betrieb dieser Institution abschliessend fest. sowie vermindert um
-
-- g. nicht gesondert besteuerte Kapitalabfindungen,
-- h. versteuerte Kinderunterhaltsbeiträge.
+Der Regierungsrat beschliesst den Beitritt und legt den Beitrag an den Betrieb e. die Liegenschaftsunterhaltskosten, die den Pauschalabzug übersteigen, dieser Institution abschliessend fest. f. die Einzahlungen in die Säule 3a bis zur maximalen Höhe des Abzuges gemäss Artikel 7 Absatz 1 Buchstabe a der Verordnung vom 13. November 1985 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV3),
 
 ## D. Prämienverbilligung
 
-<sup>2</sup> Die Aufrechnung der Kinderabzüge für volljährige Kinder gemäss Absatz 1 erfolgt nur, wenn das kantonale Steuerrecht den Kinderabzug vom steuerbaren
+sowie vermindert um
+
+- g. nicht gesondert besteuerte Kapitalabfindungen,
 
 <sup>1</sup>
 
 ### § 8 Anspruch <a id="art-8"></a>
 
-Einkommen und nicht vom Steuerbetrag vorsieht.
+- h. versteuerte Kinderunterhaltsbeiträge.
 
 <sup>1</sup> Obligatorisch Krankenpflegeversicherte mit unteren und mittleren Einkommen
 
-<sup>3</sup> Massgebend ist die rechtskräftige Steuerveranlagung für das Vor-Vorjahr. haben Anspruch auf Prämienverbilligung.
+<sup>2</sup> haben Anspruch auf Prämienverbilligung. Die Aufrechnung der Kinderabzüge für volljährige Kinder gemäss Absatz 1
 
-<sup>4</sup> Die Personen, die durch die Steuerveranlagung gemäss Absatz 3 als Steuer-
+<sup>2</sup> erfolgt nur, wenn das kantonale Steuerrecht den Kinderabzug vom steuerbaren Die Höhe der Prämienverbilligung entspricht der Differenz zwischen der Jahres- Einkommen und nicht vom Steuerbetrag vorsieht. richtprämie und einem Prozentanteil am massgebenden Jahreseinkommen.
 
-<sup>2</sup> Die Höhe der Prämienverbilligung entspricht der Differenz zwischen der Jahressubjekte erfasst sind, werden zur Berechnung der Prämienverbilligung zusamrichtprämie und einem Prozentanteil am massgebenden Jahreseinkommen. mengefasst (Berechnungseinheit).
+<sup>3</sup> Massgebend ist die rechtskräftige Steuerveranlagung für das Vor-Vorjahr.
 
-<sup>3</sup> Für anspruchsberechtigte Kinder sowie anspruchsberechtigten jungen Er-
+<sup>2bis</sup> Der ausbezahlte Betrag darf die tatsächlich bezahlte Prämie nicht übersteigen.<sup>2</sup> <sup>4</sup>  Die Personen, die durch die Steuerveranlagung gemäss Absatz 3 als Steuer-
 
-<sup>5</sup> Für Personen, die keine Steuerveranlagung gemäss Absatz 3 haben wachsenen bis 25 Jahre wird mindestens 50% der entsprechenden kantonalen a. und die die Volljährigkeit erreichen, richten sich das massgebende Jahres- Jahresrichtprämie ausgerichtet. einkommen und die Berechnungseinheit nach den Verhältnissen des Vorjahres,
+<sup>3</sup> subjekte erfasst sind, werden zur Berechnung der Prämienverbilligung zusam- Für anspruchsberechtigte Kinder sowie anspruchsberechtigten jungen Ermengefasst (Berechnungseinheit). wachsenen bis 25 Jahre wird mindestens 50% der entsprechenden kantonalen
 
-<sup>2</sup>
+<sup>5</sup> Jahresrichtprämie ausgerichtet. Für Personen, die keine Steuerveranlagung gemäss Absatz 3 haben
+
+- a. und die die Volljährigkeit erreichen, richten sich das massgebende Jahres-
+
+<sup>3</sup> einkommen und die Berechnungseinheit nach den Verhältnissen des Vor-
 
 ### § 8a Einkommensobergrenzen, Prozentanteil und <a id="art-8a"></a>
 
+jahres,
+
+## Jahresrichtprämie<sup>4</sup>
+
 - b. bestimmt in den übrigen Fällen der Regierungsrat das massgebende Jahres-
 
-## Jahresrichtprämie<sup>3</sup>
-
-einkommen und die Berechnungseinheit.
-
-<sup>1</sup> <sup>4</sup> Der Landrat legt fest:
-
-a. für verschiedene Berechnungseinheiten die anspruchsabschliessenden
+<sup>1</sup> <sup>5</sup> Der Landrat legt fest: einkommen und die Berechnungseinheit. a. für verschiedene Berechnungseinheiten die anspruchsabschliessenden Obergrenzen des massgebenden Jahreseinkommens,
 
 <sup>1</sup>
 
-### § 9a Veränderte Verhältnisse <a id="art-9a"></a>
+| b. den Prozentanteil am massgebenden Jahreseinkommen. | § 9a | Veränderte Verhältnisse |
+|---|---|---|
 
-Obergrenzen des massgebenden Jahreseinkommens,
+<sup>1</sup> Hat sich im Vorjahr gegenüber der Steuerveranlagung gemäss § 9 Absatz 3 das
 
-<sup>1</sup> Hat sich im Vorjahr gegenüber der Steuerveranlagung gemäss § 9 Absatz 3 das b. den Prozentanteil am massgebenden Jahreseinkommen. massgebende Jahreseinkommen um mehr als 20% oder die personelle Zu-
+<sup>2</sup> Der Regierungsrat legt die Jahresrichtprämien für jede bundesrechtliche Prämassgebende Jahreseinkommen um mehr als 20% oder die personelle Zumienkategorie fest. Diejenige für Erwachsene legt er mindestens 20% unter dem sammensetzung der Berechnungseinheit verändert, wird die Prämienverbilligung kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversicheauf Gesuch hin entsprechend angepasst. rung fest.
 
-<sup>2</sup> Der Regierungsrat legt die Jahresrichtprämien für jede bundesrechtliche Präsammensetzung der Berechnungseinheit verändert, wird die Prämienverbilligung mienkategorie fest. Diejenige für Erwachsene legt er mindestens 20% unter dem auf Gesuch hin entsprechend angepasst. kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversiche-
+<sup>2</sup> Wirkt sich das Gesuch auf die Prämienverbilligung einer anderen Person aus, ist deren Prämienverbilligung von Amtes wegen und unter Wahrung deren
 
-<sup>2</sup> Wirkt sich das Gesuch auf die Prämienverbilligung einer anderen Person aus, rung fest. ist deren Prämienverbilligung von Amtes wegen und unter Wahrung deren Verfahrensrechte anzupassen.
-
-<sup>5</sup>
+<sup>6</sup>
 
 ### § 9 Massgebendes Jahreseinkommen <a id="art-9"></a>
 
-<sup>1</sup> <sup>6</sup> Das massgebende Jahreseinkommen entspricht dem steuerbaren Einkommen
+Verfahrensrechte anzupassen.
+
+<sup>1</sup> <sup>7</sup> Das massgebende Jahreseinkommen entspricht dem steuerbaren Einkommen vermehrt um
 
 <sup>2</sup>
 
 ### § 9b Beginn und Ende des Anspruchs <a id="art-9b"></a>
 
-vermehrt um
+a. die Steuerfreibeträge auf Renten,
 
-<sup>1</sup> Der Anspruch auf Prämienverbilligung beginnt und endet mit dem Kalenderjahr. a. die Steuerfreibeträge auf Renten,
+<sup>1</sup> Der Anspruch auf Prämienverbilligung beginnt und endet mit dem Kalenderjahr. b. die Kinderabzüge für volljährige Kinder,
 
-<sup>2</sup> Er endet während des Kalenderjahres b. die Kinderabzüge für volljährige Kinder, a. bei Wegzug ins Ausland,
-
-- b. bei Tod einer Person, die eine Berechnungseinheit gebildet hat.
+<sup>2</sup> Er endet während des Kalenderjahres c. 20% des steuerbaren Reinvermögens, a. bei Wegzug ins Ausland, d. die Einkäufe von fehlenden Beitragsjahren in der 2. Säule, b. bei Tod einer Person, die eine Berechnungseinheit gebildet hat.
 
 <sup>1</sup> <sup>Fassung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007.</sup>
 
-<sup>2</sup> <sup>Ergänzung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003.</sup>
-
-<sup>3</sup> <sup>Fassung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007.</sup>
-
-<sup>4</sup> <sup>Fassung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007.</sup> Fassung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003. <sup>Ergänzung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003.</sup> Fassung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007. <sup>Ergänzung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003.</sup>
-
-87 - 1.9.2011 5 6
-
-richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000<sup>1</sup>
-
-### 2
-
-#### § 9c Verwirkung <a id="art-9c"></a>
-
-über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) .
-
-<sup>1</sup> Gesuche um Prämienverbilligung sind bis Ende des Anspruchsjahres einzureichen, ansonsten der Anspruch verwirkt. <sup>2</sup>  Kleinbeträge werden nicht zurückerstattet. Der Regierungsrat legt die Grenze fest.<sup>3</sup>
-
-<sup>2</sup> Antragsformulare für Prämienverbilligung, die von Amtes wegen oder auf Gesuch hin zugestellt worden sind, sind innerhalb eines Jahres seit Zustellung einzureichen, ansonsten der Anspruch verwirkt. § 14<sup>4</sup>
-
-#### § 10<sup>2</sup> <a id="art-102"></a>
-
-#### § 15 Rechtspflege <a id="art-15"></a>
-
-<sup>1</sup> Der Regierungsrat hat ein Einspracheverfahren für die Prämienverbilligung
-
-### 6
-
-#### § 11 <sup>3</sup> Ausrichtung <a id="art-11"></a>
-
-vorzusehen.
-
-<sup>1</sup> Die Prämienverbilligung wird den Versicherten ausgerichtet. Vorbehalten
-
-<sup>2</sup> Gegen Einspracheentscheide kann Beschwerde beim Kantonsgericht (Abteilung bleiben die §§ 11a und 11b. Sozialversicherungsrecht) erhoben werden.<sup>5</sup>
-
-<sup>2</sup> Bei verspäteter Ausrichtung besteht kein Anspruch auf Verzugszins.
-
-<sup>3</sup> Die Fristen für Einsprache und Beschwerde betragen 30 Tage.
-
-<sup>3</sup> Kleinbeträge werden nicht ausgerichtet. Der Regierungsrat legt die Grenze fest.
-
-<sup>4</sup>
-
-#### § 11a Anspruchsübergang <a id="art-11a"></a>
-
-bis <sup>7</sup>
-
-## D . Finanzierung von Pflegeleistungen
-
-Der Anspruch auf Prämienverbilligung geht auf die zuständige Sozialhilfebehörde über, wenn die Versicherten Unterstützungen gemäss dem Sozialhilfegesetz
-
-<sup>8</sup>
-
-### § 15a Finanzierung von Pflegeleistungen durch die Gemeinde <a id="art-15a"></a>
-
-erhalten.
-
-<sup>1</sup> Bei Pflegeleistungen nach der Krankenversicherungsgesetzgebung, ausgenommen bei Leistungen der Akut- und Übergangspflege, übernimmt die Wohnge-
-
-### § 11b<sup>5</sup> <a id="art-11b"></a>
-
-meinde die Differenz zwischen den anrechenbaren Kosten der Pflegeleistungen und dem Beitrag der obligatorischen Krankenversicherung abzüglich des Anteils
-
-### § 12 <a id="art-12"></a>
-
-Mitwirkung der Betroffenen der versicherten Person.
-
-Personen, die Anspruch auf Prämienverbilligung erheben, haben den Vollzugs- <sup>2</sup>  Die Beiträge der Gemeinde werden an den Leistungserbringer ausgerichtet und behörden alle zur Abklärung der Anspruchsberechtigung erforderlichen Angaben können pauschaliert werden. wahrheitsgetreu zu vermitteln. Dies gilt auch für Angaben zur Vermeidung von Mehrfachsubventionen.
-
-<sup>9</sup>
-
-### § 15b Finanzierte Leistungen <a id="art-15b"></a>
-
-<sup>1</sup> Die Beiträge der Gemeinde nach § 15a erstrecken sich auf ambulante und
-
-<sup>6</sup>
-
-### § 12a Prämienverbilligungsaufschub <a id="art-12a"></a>
-
-stationäre Pflegeleistungen, welche zur Deckung des Bedarfs der Bevölkerung
-
-<sup>1</sup> Die Ausgleichskasse Basel-Landschaft schiebt bei Personen, die mit einem erforderlich sind. Leistungsaufschub belegt sind, die Ausrichtung der Prämienverbilligung an die
-
-<sup>2</sup> Die Gemeinde finanziert die Pflegeleistungen von: Berechnungseinheit bis zur Aufhebung des Leistungsaufschubes auf. a. Spitex-Organisationen und Pflegefachpersonen, mit welchen die Gemeinde
-
-<sup>2</sup> Zu Prämienverbilligungen, die aufgrund der Aufhebung des Leistungsaufschueine Leistungsvereinbarung abgeschlossen hat oder die im Einzelfall mit bes nachträglich ausgerichtet werden, wird kein Zins zugeschlagen. Einwilligung der Gemeinde beigezogen wurden;
-
-### § 13 Rückerstattungen <a id="art-13"></a>
-
-<sup>1</sup> <sup>SR 830.1</sup>
-
-<sup>1</sup> Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren
-
-<sup>2</sup> <sup>Fassung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007.</sup>
+<sup>2</sup> <sup>Ergänzung vom 1. Dezember 2011 (GS 37.823), rückwirkend in Kraft seit 1. Juli 2011.</sup>
 
 <sup>3</sup> <sup>Ergänzung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003.</sup>
 
-| 1 | Ergänzung vom 14. Oktober 2004 (GS 35.428), rückwirkend in Kraft seit 1. Januar 2004. | 4 | Aufgehoben am 6. Juni 2002 (GS 34.598), mit Wirkung ab 1. Januar 2003. |
+<sup>4</sup> <sup>Fassung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007.</sup>
+
+<sup>5</sup> <sup>Fassung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007.</sup> Fassung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003. <sup>Ergänzung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003.</sup> Fassung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007. <sup>Ergänzung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003.</sup>
+
+89 - 1.9.2012 5 6
+
+### § 9c Verwirkung § 13a Verrechnung <a id="art-9c"></a>
+
+<sup>1</sup> Gesuche um Prämienverbilligung sind bis Ende des Anspruchsjahres einzurei- Rückforderungen von zu Unrecht bezogenen Leistungen gemäss § 13 können chen, ansonsten der Anspruch verwirkt. mit fälligen Prämienverbilligungen verrechnet werden.
+
+<sup>2</sup> Antragsformulare für Prämienverbilligung, die von Amtes wegen oder auf Gesuch hin zugestellt worden sind, sind innerhalb eines Jahres seit Zustellung § 14<sup>2</sup> einzureichen, ansonsten der Anspruch verwirkt.
+
+### § 15 Rechtspflege <a id="art-15"></a>
+
+### § 10<sup>2</sup> <a id="art-102"></a>
+
+<sup>1</sup> Der Regierungsrat hat ein Einspracheverfahren für die Prämienverbilligung vorzusehen.
+
+<sup>3</sup>
+
+### 4
+
+#### § 11 Ausrichtung <sup>2</sup> <a id="art-11"></a>
+
+Gegen Einspracheentscheide kann Beschwerde beim Kantonsgericht (Abteilung
+
+<sup>1</sup> Die Prämienverbilligung wird den Krankenversicherern ausgerichtet. <sup>4</sup> Sozialversicherungsrecht) erhoben werden.<sup>3</sup>
+
+<sup>2</sup> <sup>3</sup> Bei verspäteter Ausrichtung besteht kein Anspruch auf Verzugszins. Die Fristen für Einsprache und Beschwerde betragen 30 Tage.
+
+<sup>3</sup> Kleinbeträge werden nicht ausgerichtet. Der Regierungsrat legt die Grenze fest.
+
+bis <sup>5</sup>
+
+#### § 11a<sup>5</sup> D . Finanzierung von Pflegeleistungen <a id="art-11a"></a>
+
+<sup>6</sup>
+
+#### § 11b<sup>6</sup> § 15a Finanzierung von Pflegeleistungen durch die Gemeinde <a id="art-11b"></a>
+
+<sup>1</sup> Bei Pflegeleistungen nach der Krankenversicherungsgesetzgebung, ausgenommen bei Leistungen der Akut- und Übergangspflege, übernimmt die Wohnge-
+
+#### § 12 Mitwirkung der Betroffenen <a id="art-12"></a>
+
+meinde die Differenz zwischen den anrechenbaren Kosten der Pflegeleistungen Personen, die Anspruch auf Prämienverbilligung erheben, haben den Vollzugs- und dem Beitrag der obligatorischen Krankenversicherung abzüglich des Anteils behörden alle zur Abklärung der Anspruchsberechtigung erforderlichen Angaben der versicherten Person. wahrheitsgetreu zu vermitteln. Dies gilt auch für Angaben zur Vermeidung von
+
+<sup>2</sup> Die Beiträge der Gemeinde werden an den Leistungserbringer ausgerichtet und Mehrfachsubventionen. können pauschaliert werden.
+
+#### § 12a<sup>7</sup> <a id="art-12a"></a>
+
+<sup>7</sup>
+
+#### § 15b Finanzierte Leistungen <a id="art-15b"></a>
+
+<sup>1</sup> Die Beiträge der Gemeinde nach § 15a erstrecken sich auf ambulante und
+
+#### § 13 Rückerstattungen <a id="art-13"></a>
+
+stationäre Pflegeleistungen, welche zur Deckung des Bedarfs der Bevölkerung
+
+<sup>1</sup> Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren erforderlich sind. richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000<sup>8</sup>
+
+<sup>2</sup> Die Gemeinde finanziert die Pflegeleistungen von:
+
+<sup>9</sup> über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) . a. Spitex-Organisationen und Pflegefachpersonen, mit welchen die Gemeinde
+
+<sup>2</sup> Kleinbeträge werden nicht zurückerstattet. Der Regierungsrat legt die Grenze eine Leistungsvereinbarung abgeschlossen hat oder die im Einzelfall mit fest.<sup>10</sup> Einwilligung der Gemeinde beigezogen wurden;
+
+- b. Pflegeheimen und Spitälern, die auf der Pflegeheimliste des Kantons aufgeführt sind;
+
+<sup>1</sup> <sup>Ergänzung vom 14. Oktober 2004 (GS 35.428), rückwirkend in Kraft seit 1. Januar 2004.</sup>
+
+<sup>2</sup> <sup>Aufgehoben am 6. Juni 2002 (GS 34.598), mit Wirkung ab 1. Januar 2003.</sup>
+
+<sup>3</sup> <sup>Fassung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003.</sup>
+
+| 4 | Fassung vom 1. Dezember 2011 (GS 37.823), rückwirkend in Kraft seit 1. Juli 2011. | 1 | Ergänzung vom 1. Dezember 2011 (GS 37.823), rückwirkend in Kraft seit 1. Juli 2011. |
 |---|---|---|---|
-| 2 | Aufgehoben am 6. Juni 2002 (GS 34.598), mit Wirkung ab 1. Januar 2003. | 5 | Fassung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003. |
-| 3 | Fassung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003. | 6 | Fassung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003. |
-| 4 | Ergänzung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003. | 7 | Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. |
-| Aufgehoben am 21. September 2006 (GS 35.1057), mit Wirkung ab 1. Januar 2007. | Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. |
-| Ergänzung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007. | Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. |
+| 5 | Aufgehoben am 1. Dezember 2011 (GS 37.823), rückwirkend ab 1. Juli 2011. | 2 | Aufgehoben am 6. Juni 2002 (GS 34.598), mit Wirkung ab 1. Januar 2003. |
+| 6 | Aufgehoben am 21. September 2006 (GS 35.1057), mit Wirkung ab 1. Januar 2007. | 3 | Fassung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003. |
+| 7 | Aufgehoben am 1. Dezember 2011 (GS 37.823), rückwirkend ab 1. Juli 2011. | 4 | Fassung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003. |
+| 8 | SR 830.1 | 5 | Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. |
+| Fassung vom 21. September 2006 (GS 35.1057), in Kraft seit 1. Januar 2007. | Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. |
+| 10 Ergänzung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003. | Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. |
 
-87 - 1.9.2011 7 8
+89 - 1.9.2012 7 8
 
-| b. Pflegeheimen und Spitälern, die auf der Pflegeheimliste des Kantons aufge- | c. | Überweisung durch einen Spitalarzt mit einem Zeugnis, aus dem der Pflege- |
+| c. | anderen Pflegeheimen und Spitälern, jedoch höchstens mit demjenigen | Akut- und Übergangspflege sicher und übernimmt die daraus entstehenden |
 |---|---|---|
-| führt sind; | bedarf und die erforderlichen Pflegemassnahmen hervorgehen. |
-| c. | anderen Pflegeheimen und Spitälern, jedoch höchstens mit demjenigen | 2 |
+| Betrag, den die Gemeinde bei einem Aufenthalt in einem Pflegeheim oder | Kosten anteilmässig nach der Krankenversicherungsgesetzgebung. Er kann mit |
+| Spital, welches auf der Pflegeheimliste des Kantons aufgeführt ist, ausrichten | entsprechenden Leistungserbringern Leistungsvereinbarungen abschliessen. |
 
-Der Kanton stellt das Angebot für Leistungen der ambulanten und stationären Betrag, den die Gemeinde bei einem Aufenthalt in einem Pflegeheim oder Akut- und Übergangspflege sicher und übernimmt die daraus entstehenden Spital, welches auf der Pflegeheimliste des Kantons aufgeführt ist, ausrichten Kosten anteilmässig nach der Krankenversicherungsgesetzgebung. Er kann mit würde. entsprechenden Leistungserbringern Leistungsvereinbarungen abschliessen.
+würde.
 
-### § 15c <sup>1</sup> Anrechenbare Normkosten der Pflegeleistungen <a id="art-15c"></a>
-
-| 1  Der Regierungsrat legt periodisch, mindestens alle vier Jahre, nach Anhörung | E. | Übergangs- und Schlussbestimmungen |
-|---|---|---|
-
-der Gemeinden und der Leistungserbringer die anrechenbaren Normkosten der Pflegeleistungen pro Leistungskategorie kantonsweit einheitlich fest.
+<sup>1</sup>
 
 ### 1
 
 ### 4 6
 
-#### § 16 Änderung bisherigen Rechts <a id="art-16"></a>
+#### § 15c Anrechenbare Normkosten der Pflegeleistungen E. Übergangs- und Schlussbestimmungen <a id="art-15c"></a>
 
-<sup>2</sup> Die anrechenbaren Normkosten decken die Kosten der Pflegeleistungen, an
+<sup>1</sup> Der Regierungsrat legt periodisch, mindestens alle vier Jahre, nach Anhörung
 
-<sup>1</sup> Die Verwaltungsprozessordnung vom 16. Dezember 1993 wird wie folgt geänwelche die obligatorische Krankenpflegeversicherung nach der Bundesgesetzdert: ...<sup>2</sup> gebung einen Beitrag leistet, unter Berücksichtigung einer wirksamen, zweck-
+| der Gemeinden und der Leistungserbringer die anrechenbaren Normkosten der | § 16 | Änderung bisherigen Rechts |
+|---|---|---|
 
-<sup>2</sup> <sup>3</sup> Das Spitalgesetz vom 24. Juni 1976 wird wie folgt geändert: ... mässigen und wirtschaftlichen Leistungserbringung.
+Pflegeleistungen pro Leistungskategorie kantonsweit einheitlich fest.
 
-<sup>3</sup> <sup>5</sup> Das Schulgesetz vom 26. April 1979 wird wie folgt geändert: ...
+<sup>1</sup> Die Verwaltungsprozessordnung vom 16. Dezember 1993 wird wie folgt geän-
 
-<sup>3</sup> Die zuständige Direktion kann zum Zweck der Ermittlung der anrechenbaren Normkosten bei den Leistungserbringern Daten erheben und Betriebsvergleiche
+<sup>2</sup> Die anrechenbaren Normkosten decken die Kosten der Pflegeleistungen, an dert: ...<sup>2</sup> welche die obligatorische Krankenpflegeversicherung nach der Bundesgesetz-
+
+<sup>2</sup> <sup>3</sup> Das Spitalgesetz vom 24. Juni 1976 wird wie folgt geändert: ... gebung einen Beitrag leistet, unter Berücksichtigung einer wirksamen, zweck-
+
+<sup>3</sup> <sup>5</sup> Das Schulgesetz vom 26. April 1979 wird wie folgt geändert: ... mässigen und wirtschaftlichen Leistungserbringung.
+
+<sup>3</sup> Die zuständige Direktion kann zum Zweck der Ermittlung der anrechenbaren
 
 #### § 17 Aufhebung bisherigen Rechts <a id="art-17"></a>
 
-durchführen.
+Normkosten bei den Leistungserbringern Daten erheben und Betriebsvergleiche
 
-<sup>1</sup> <sup>7</sup> Das Gesetz vom 18. Mai 1989 über die Krankenpflegeversicherung (GKV) wird aufgehoben.
+<sup>1</sup> <sup>7</sup> Das Gesetz vom 18. Mai 1989 über die Krankenpflegeversicherung (GKV) wird durchführen. aufgehoben.
+
+<sup>2</sup> <sup>8</sup> Das Dekret vom 5. Juni 1989 über die Krankenpflegeversicherung (DKV) wird
 
 <sup>2</sup>
 
 #### § 15d Kostenanteil der versicherten Person <a id="art-15d"></a>
 
-<sup>2</sup> <sup>8</sup> Das Dekret vom 5. Juni 1989 über die Krankenpflegeversicherung (DKV) wird
+aufgehoben.
 
-<sup>1</sup> Der Kostenanteil der versicherten Person entspricht aufgehoben. a. bei stationären Pflegeleistungen dem höchsten Anteil nach der Bundesgesetzgebung;
+<sup>1</sup> Der Kostenanteil der versicherten Person entspricht
 
-<sup>9</sup>
+a. bei stationären Pflegeleistungen dem höchsten Anteil nach der Bundesge-
 
-#### § 17a Entschädigung <a id="art-17a"></a>
+#### § 17a<sup>9</sup> <a id="art-17a"></a>
+
+setzgebung;
 
 b. bei ambulanten Pflegeleistungen der Hälfte des höchsten Anteils nach der
 
-<sup>1</sup> Der Regierungsrat kann bestimmen, dass der Kanton die Versicherer und die Bundesgesetzgebung. Gemeinden für die Verluste ganz oder teilweise entschädigt, die diese in einem
+<sup>10</sup>
 
-<sup>2</sup> Der Kostenanteil der versicherten Person darf im Einzelfall die anrechenbaren bestimmten Zeitraum vor dem Inkrafttreten der Änderung vom ... aufgrund unbe- Normkosten abzüglich des Beitrags der obligatorischen Krankenpflegeversichezahlter Prämien und Kostenbeteiligungen in der obligatorischen Krankenpflegerung nicht übersteigen. versicherung erlitten haben.
+#### § 17b Übergangsbestimmung betreffend Wegkauf des <a id="art-17b"></a>
 
-<sup>3</sup> Bei Kindern bis zum vollendeten 18. Altersjahr wird kein Kostenanteil erhoben.
+Bundesgesetzgebung.
 
-<sup>2</sup> Massgebend für die Entschädigung sind die Verlustscheine.
+## Leistungsaufschubes bei unterstützten Personen
+
+<sup>2</sup> Der Kostenanteil der versicherten Person darf im Einzelfall die anrechenbaren Für Forderungen der Versicherer, für welche gemäss Übergangsbestimmung zur Normkosten abzüglich des Beitrags der obligatorischen Krankenpflegeversiche- Änderung des Bundesgesetzes über die Krankenversicherung vom 19. März rung nicht übersteigen. 2010 der Leistungsaufschub bestehen bleibt, gilt § 6b während sechs Monaten
+
+<sup>3</sup> Bei Kindern bis zum vollendeten 18. Altersjahr wird kein Kostenanteil erhoben. ab dem Inkrafttreten weiter, sofern die sozialhilferechtliche Unterstützung im Jahr 2011 entstanden ist.
 
 <sup>3</sup>
 
-#### § 15e Leistungen der Akut- und Übergangspflege <a id="art-15e"></a>
-
-<sup>10</sup>
-
-#### § 17b Übergangsbestimmung betreffend Kostenanteil der <a id="art-17b"></a>
+### § 15e Leistungen der Akut- und Übergangspflege <a id="art-15e"></a>
 
 <sup>1</sup> Die Leistungen der Akut- und Übergangspflege erfolgen im Anschluss an einen
 
-## versicherten Person
+### § 18 Inkrafttreten <a id="art-18"></a>
 
-Akutspitalaufenthalt während längstens zwei Wochen unter folgenden Vorausset- Der Regierungsrat kann während längstens drei Jahren ab Inkrafttreten dieser zungen: Bestimmung den Kostenanteil der versicherten Person abweichend zu § 15d a. medizinische Notwendigkeit begründet durch einen vorübergehend erhöhten Pflegebedarf;
+Akutspitalaufenthalt während längstens zwei Wochen unter folgenden Vorausset- Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen zungen: Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfasa. medizinische Notwendigkeit begründet durch einen vorübergehend erhöhten
 
-<sup>1</sup> <sup>GS 31.847, SGS 271</sup> b. keine Notwendigkeit eines Aufenthalts in einer Rehabilitationsklinik oder einer
+<sup>11</sup> sung vom 17. Mai 1984 . Pflegebedarf;
 
-<sup>2</sup> <sup>GS 32.477</sup>
+b. keine Notwendigkeit eines Aufenthalts in einer Rehabilitationsklinik oder einer
 
-<sup>3</sup> <sup>GS 26.187, SGS 930</sup> geriatrischen Abteilung eines Spitals;
+| geriatrischen Abteilung eines Spitals; | 1 | GS 31.847, SGS 271 |
+|---|---|---|
+| 2 | GS 32.477 |
+| c. | Überweisung durch einen Spitalarzt mit einem Zeugnis, aus dem der Pflege- |
+| 3 | GS 26.187, SGS 930 |
+| 4 | GS 32.477 |
 
-<sup>4</sup> <sup>GS 32.477</sup>
+bedarf und die erforderlichen Pflegemassnahmen hervorgehen.
 
 <sup>5</sup> <sup>GS 27.169, SGS 640</sup>
 
-<sup>6</sup> <sup>GS 32.478</sup>
+| 2 | 6 | GS 32.478 |
+|---|---|---|
+
+Der Kanton stellt das Angebot für Leistungen der ambulanten und stationären
 
 <sup>7</sup> <sup>GS 30.160, SGS 362</sup>
 
-| 1 | Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. | 8 | GS 30.166, SGS 362.1 |
-|---|---|---|---|
-| Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. | Ergänzung vom 6. Juni 2002 (GS 34.598), in Kraft seit 1. Januar 2003. |
-| Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. | 10 Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. |
+<sup>8</sup> <sup>GS 30.166, SGS 362.1</sup>
 
-87 - 1.9.2011 9
+| 1 | Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. | 9 | Aufgehoben am 1. Dezember 2011 (GS 37.823), rückwirkend ab 1. Juli 2011. |
+|---|---|---|---|
+| Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. | 10 Fassung vom 1. Dezember 2011 (GS 37.823), rückwirkend in Kraft seit 1. Juli 2011. |
+| Ergänzung vom 9. Dezember 2010 (GS 37.481), in Kraft seit 1. Januar 2011. | 11 GS 29.276, SGS 100 |
+
+89 - 1.9.2012
 
 ## Vademekum
 
-festlegen, soweit dies zur Angleichung der Tarife gemäss Absatz 2 der Über-
-
-<sup>1</sup> gangsbestimmung zur Änderung vom 13. Juni 2008 des Bundesgesetzes über die Krankenversicherung erforderlich ist.
-
 ## Erlasstitel Einführungsgesetz zum Bundesgesetz über die Krankenversicherung (EGKVG)
 
-### § 18 Inkrafttreten <a id="art-18"></a>
+SGS-Nr. 362
 
-SGS-Nr. 362 Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen
+GS-Nr. 32.474
 
-| Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfas- | GS-Nr. | 32.474 |
-|---|---|---|
-
-<sup>2</sup> sung vom 17. Mai 1984 . Erlassdatum 25. März 1996 (Traktandum 5; LRV 1995-092)
+Erlassdatum 25. März 1996 (Traktandum 5; LRV 1995-092)
 
 In Kraft seit 25. März 1996
 
@@ -398,11 +386,8 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 01.12.2011 | 37.823 | 01.07.2011 |
 | 09.12.2010 | 37.481 | 01.01.2011 |
 | 21.09.2006 | 35.1057 | 01.01.2007 |
 | 14.10.2004 | 35.428 | 01.01.2004 | LRV 2004/150 |
 | 06.06.2002 | 34.598 | 01.01.2008 | LRV 2002-027 |
-
-SR 832.10 GS 29.276, SGS 100
-
-87 - 1.9.2011
