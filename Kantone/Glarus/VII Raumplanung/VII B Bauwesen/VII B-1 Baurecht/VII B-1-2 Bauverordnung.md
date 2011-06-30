@@ -3,203 +3,659 @@ canton: "GL"
 nr: "VII B/1/2"
 title: "Bauverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.2"
-version_date: "2006-05-07"
+version_date: "2011-07-01"
 type: "Dekret"
 adopted: "2011-02-23"
 in_force_since: "2000-09-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Bauverordnung
 
-# VII B/1/2
+Vom 23.02.2011 (Stand 01.07.2011)
 
-1995
+Der Landrat,
 
-## Bauverordnung
+gestützt auf das Raumentwicklungs- und Baugesetz vom 2. Mai 2010 (RBG),[^preamble-1]
 
-(Vom 6. Juni 1989)
+beschliesst:
 
-## Der Regierungsrat, gestützt auf die Artikel 30 Absätze 3 und 4, 32 Absatz 3 sowie 53 des Raumplanungs- und Baugesetzes vom 1. Mai 1988[^der_regierungsrat-1], Artikel 19 des Gesetzes vom
+[^preamble-1]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de)
 
-[^der_regierungsrat-1]: GS VII B/1/1
+## 1. Behandlungsfristen in Bau- und Planungssachen
 
-### 3. Mai 1964[^3_mai_19642_über_das_gastgewerbe_sowie_d-1]über das Gastgewerbe sowie den Handel mit alkoholhaltigen
+### Art. 1 Ordnungsfristen <a id="art-1"></a>
 
-[^3_mai_19642_über_das_gastgewerbe_sowie_d-1]: GS IX B/22/1 1.7.1989–14
+<sup>1</sup> Bei den Behandlungsfristen in Bau- und Planungssachen handelt es sich um Ordnungsfristen.
 
-## Getränken sowie die Artikel 32ff. der eidgenössischen Lärmschutzverordnung vom 15. Dezember 1986, verordnet:
+<sup>2</sup> Kann die Behandlungsfrist nicht eingehalten werden, ist dem Gesuchsteller ein neues Datum mitzuteilen und zu begründen, weshalb die Behandlungsfrist nicht eingehalten werden kann.
 
-## I. Bauvorschriften
+### Art. 2 Erstinstanzliches Baubewilligungsverfahren <a id="art-2"></a>
 
-## A. Vermeidung von baulichen Barrieren für Behinderte
+<sup>1</sup> Baugesuche und Bauermittlungsgesuche, die keine Mitwirkung von Stellen des Kantons erfordern, werden innert acht Wochen seit Eingang des vollständigen Gesuchs mit Bau- bzw. Bauermittlungsentscheid erledigt. Sofern ein Einspracheverfahren durchzuführen ist, beträgt die Frist 14 Wochen.
 
-### Art. 1 Allgemeine Massnahmen <a id="art-1"></a>
+<sup>2</sup> Baugesuche, die in einem Meldeverfahren bewilligt werden, werden innert vier Wochen seit Eingang des vollständigen Gesuchs mit Bauentscheid erledigt.
 
-### 1 Bei der Errichtung und bei wesentlichen Änderungen von Bauten und Anlagen sind bauliche Barrieren für Behinderte nach Möglichkeit zu vermeiden. Die Ansprüche der einzelnen Behindertengruppen sind gegeneinander abzuwägen.
+<sup>3</sup> Baugesuche und Bauermittlungsgesuche, die eine Mitwirkung von Stellen des Kantons erfordern, werden innert zwölf Wochen seit Eingang des vollständigen Gesuchs mit Bau- bzw. Bauermittlungsentscheid erledigt. Sofern ein Einspracheverfahren durchzuführen ist, beträgt die Frist 20 Wochen.
 
-### 2 Wohnbauten sind, unter der Voraussetzung, dass nicht unverhältnismässige Kosten entstehen, so zu gestalten, dass eine spätere Anpassung an die Bedürfnisse körperbehinderter Menschen ohne wesentlichen Aufwand möglich ist.
+<sup>4</sup> Für die Behandlung von Vorhaben, die eine Umweltverträglichkeitsprüfung, eine Abklärung der Schutzwürdigkeit oder die Mitwirkung von Bundesstellen, öffentlichen Anstalten oder anderer Unternehmen des öffentlichen Rechts erfordern, werden die Fristen im Einzelfall durch das Departement festgesetzt.
 
-### 3 Industrielle und gewerbliche Bauten und Anlagen sind, unter der Voraussetzung, dass nicht unverhältnismässige Kosten entstehen, behindertengerecht zu gestalten.
+<sup>5</sup> Die formelle Sistierung des Baubewilligungsverfahrens unterbricht den Lauf der vorstehenden Fristen.
 
-#### Art. 2 Anforderungen und Nachweis bei öffentlichen Bauten undBauten mit grossem Publikumsverkehr <a id="art-2"></a>
+### Art. 3 Beschwerdeverfahren <a id="art-3"></a>
 
-### 1 Als öffentliche Bauten und Anlagen gelten insbesondere Schulen, Heime, Spitäler, Kirchen, Sport- und Freizeitanlagen sowie Bauten und Anlagen für den öffentlichen Verkehr.
+<sup>1</sup> Beschwerden im Anwendungsbereich des Raumentwicklungs- und Baugesetzes werden innert sechs Monaten nach Abschluss des Schriftenwechsels mit Entscheid erledigt.
 
-### 2 Als Bauten und Anlagen mit grossem Publikumsverkehr gelten insbesondere Ladengeschäfte, Warenhäuser, Einkaufszentren, Banken, Arzt- und Anwaltspraxen, Theater, Kinos, Restaurations- und Beherbergungsbetriebe.
+<sup>2</sup> Die einvernehmliche und die durch Zwischenentscheid angeordnete Sistierung des Beschwerdeverfahrens unterbricht den Lauf dieser Frist.
 
-## VII B/1/2
+### Art. 4 Genehmigung von Planungsinstrumenten durch den Kanton <a id="art-4"></a>
 
-### 3 Bei der Errichtung und Änderung von öffentlichen Bauten und Anlagen und solchen mit grossem Publikumsverkehr sind die Anforderungen der Norm SN 521500, behindertengerechtes Bauen, der Schweizerischen Zentralstelle für Baurationalisierung CRB (Ausgabe 1988) einzuhalten. Den Nachweis über die Einhaltung hat der Gesuchsteller zu erbringen. Zustimmende Gutachten von Organisationen, welche sich zur Hauptsache mit dem Bauen für Behinderte befassen, werden als Nachweis anerkannt.
+<sup>1</sup> Teilzonenpläne und Sondernutzungspläne, inkl. Baureglements- oder Sonderbauvorschriften, die keine Differenzen zur Vorprüfung aufweisen, werden innert vier Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
 
-## B. Vorschriften für Bauten mit Wohn- und Arbeitsräumen
+<sup>2</sup> Teilzonenpläne und Sondernutzungspläne, inkl. Baureglements- oder Sonderbauvorschriften, die Differenzen zur Vorprüfung aufweisen, werden innert zwölf Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
 
-### Art. 3 Mindestausmass von Räumen <a id="art-3"></a>
+<sup>3</sup> Gesamtrevisionen der Ortsplanung, die keine Differenzen zur Vorprüfung aufweisen, werden innert zehn Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
 
-### 1 Alle zum Aufenthalt von Menschen dienenden Räume müssen wenigstens 2,20 m lichte Höhe haben. Bei Räumen im Dachgeschoss muss wenigstens für die Hälfte der Bodenfläche diese Höhe vorhanden sein.
+<sup>4</sup> Gesamtrevisionen der Ortsplanung, die Differenzen zur Vorprüfung aufweisen, werden innert 16 Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
 
-### 2 Wohn- und Schlafzimmer von weniger als 14 m<sup>3</sup> Inhalt und 6 m<sup>2</sup> Bodenfläche sind nicht gestattet.
+## 2. Raumplanung / Planung
 
-#### Art. 4 Wohn- und Schlafräume im Erdgeschoss Wohn- und Schlafräume des Erdgeschosses dürfen nur über Kellern oder lüftbaren Hohlräumen von mindestens 30 cm Höhe angeordnet werden, es sei denn, dass die notwendige Isolierung auf andere Weise technisch einwandfrei ausgeführt werden kann. Die Böden solcher Räume sind gegen aufsteigende oder von seitwärts eindringende Feuchtigkeit genügend zu isolieren. <a id="art-4"></a>
+### 2.1. Funktionale Räume
 
-#### Art. 5 Belichtung der Räume Wohn-, Schlaf- und Arbeitsräume sollen mit seitlichen Fenstern versehen sein, deren Lichtmass in Vollgeschossen mindestens 1:10, in Dachgeschossen mindestens 1:15 der Bodenfläche, immer aber mindestens 0,80 m<sup>2</sup> betragen muss. <a id="art-5"></a>
+#### Art. 5 <a id="art-5"></a>
 
-#### Art. 6 Sanitäre Ausstattung Bauten, welche Wohnungen und Arbeitsräume umfassen, müssen den Anforderungen der öffentlichen Gesundheitspflege entsprechen. Insbesondere muss genügend Trink- und Brauchwasser vorhanden sein. Für jede Wohnung ist mindestens ein WC anzuordnen. <a id="art-6"></a>
+<sup>1</sup> Bei einem funktionalen Raum handelt es sich um einen Raum, der über die politische Grenze der Gemeinde oder des Kantons hinausgeht und sich über die Beziehungen und das Verhalten der Einwohner, die Erreichbarkeiten sowie die Aktivitäten, die in diesem Raum stattfinden und deren Vernetzung, bestimmt.
 
-## VII B/1/2
+<sup>2</sup> Funktionale Räume können insbesondere Wirtschaftsräume, Agglomerationen, ländliche Räume, touristische Regionen und Ähnliches sein.
 
-## C. Innere Erschliessung von Wohnbauten
+<sup>3</sup> Die Abgrenzung des funktionalen Raumes wird grundsätzlich von der zu lösenden Aufgabe und den betroffenen Gemeinwesen bestimmt.
 
-### Art. 7 Mindestausmasse für Haustüren, Treppen und Gänge In grösseren Wohnbauten, vor allem in Mehrfamilienhäusern, müssen folgende Mindestmasse eingehalten werden: – für die Haustüre 1,00 m Breite – für Treppen und Gänge 1,20 m Breite <a id="art-7"></a>
+<sup>4</sup> Wo es das Kantonsinteresse erfordert, bestimmt das zuständige Departement die Abgrenzung des funktionalen Raumes in Absprache mit den Gemeinden.
 
-### Art. 8 Pflicht zum Einbau von Aufzügen In Wohngebäuden mit mehr als vier Vollgeschossen sind ausreichend dimensionierte Aufzüge einzubauen. <a id="art-8"></a>
+### 2.2. Kantonale Raumplanung
 
-## D. Vorschriften für Bauten an öffentlichen Strassen
+#### Art. 6 Bereich Siedlung <a id="art-6"></a>
 
-### Art. 9 Dachwasser, Schnee und Eis <a id="art-9"></a>
+<sup>1</sup> Im Bereich Siedlung hat der kantonale Richtplan insbesondere aufzuzeigen:
 
-### 1 An Gebäuden, welche unmittelbar an öffentlichen Strassen stehen, muss das Dachwasser gefasst und in geschlossener Leitung abgeführt werden.
+- a. wie gross die Siedlungsfläche insgesamt und ihre räumliche Verteilung im Kanton sein soll und wie Siedlungserweiterungen auf regionaler Ebene abgestimmt werden sollen;
+- b. wie Siedlung und Verkehr aufeinander abgestimmt werden;
+- c. wie eine hochwertige Siedlungsentwicklung nach innen bewirkt wird;
+- d. wie sicher gestellt wird, dass die Bauzonen den Anforderungen des Bundesgesetzes über die Raumplanung entsprechen;
+- e. wie die Siedlungserneuerung gefördert wird.
 
-### 2 Der Eigentümer eines an einer öffentlichen Strasse stehenden Gebäudes hat Vorkehrungen zu treffen, dass Schnee oder Eis nicht vom Dach auf die Strasse abrutschen kann.
+#### Art. 7 Bereich Verkehr <a id="art-7"></a>
 
-## E. Lärmschutz und Lebensmittelpolizei
+<sup>1</sup> Im Bereich Verkehr hat der kantonale Richtplan insbesondere aufzuzeigen:
 
-### Art. 10 Lärmschutz Für die Schalldämmung von Aussen- und Trennbauteilen lärmempfindlicher Räume sowie bei Treppen und haustechnischen Anlagen wird im Sinne einer Mindestanforderung Norm 181 des Schweizerischen Ingenieur- und Architektenvereins (Ausgabe 1988) als verbindlich erklärt. Weitergehende Anforderungen oder SIA-Ausnahmen in speziellen Fällen bleiben aufgrund der Umweltschutzgesetzgebung vorbehalten.[^art_10-1] <a id="art-10"></a>
+- a. wie das Gesamtverkehrssystem von regionaler und kantonaler Bedeutung weiterentwickelt werden soll;
+- b. welche Massnahmen im Rahmen der kantonalen Zuständigkeiten getroffen werden sollen.
 
-[^art_10-1]: Art. 10 genehmigt vom BR am 21. 12. 1989 1.7.2001–26
+#### Art. 8 Bereich Natur und Landschaft, Landwirtschaft sowie Naturgefahren <a id="art-8"></a>
 
-### Art. 11 Lebensmittelpolizei Für Bauten, die der Herstellung, Verarbeitung oder dem Verkauf von Lebensmitteln dienen, sind allgemeine baulich-hygienische Aspekte gemäss der eidgenössischen Lebensmittelverordnung zu berücksichtigen. Für Gastwirt- <a id="art-11"></a>
+<sup>1</sup> Im Bereich Natur und Landschaft, Landwirtschaft sowie Naturgefahren hat der kantonale Richtplan insbesondere aufzuzeigen:
 
-## VII B/1/2
+- a. welche Gebiete sich für die landwirtschaftliche Bewirtschaftung, insbesondere als Fruchtfolgeflächen, eignen und mit welchen Massnahmen sie auf Dauer erhalten werden sollen;
+- b. welche Landschaften und Erholungsräume sich für die Erholung oder Weiterentwicklung eignen und welche Massnahmen dazu erforderlich sind;
+- c. in welchen Gebieten die biologische Vielfalt gefördert und bewahrt werden soll und wie diese Gebiete miteinander vernetzt werden sollen;
+- d. welche Gebiete langfristig für intensive Nutzungen des Tourismus und der Freizeit bereitgestellt werden sollen;
+- e. welche Gebiete eine besondere Bodenqualität aufweisen und mit welchen Massnahmen sie auf Dauer erhalten werden sollen;
+- f. welche Gebiete von Naturgefahren bedroht sind und wie sie vor diesen geschützt werden sollen.
 
-## schaftsbetriebe sind die «Baulichen Richtlinien für Gastwirtschaftsbetriebe», herausgegeben von der Gesellschaft Schweizerischer Lebensmittelinspektoren, soweit zumutbar, einzuhalten.
+### 2.3. Raumplanung Gemeinden; Definition Nutzungszonen
 
-## II. Einkaufszentren
+#### Art. 9 Kern-, Zentrumszonen <a id="art-9"></a>
 
-### Art. 12* Geltungsbereich <a id="art-12"></a>
+<sup>1</sup> Kern- oder Zentrumszonen umfassen bestehende oder neu zu schaffende Ortsteile mit zentrumsbildender Funktion.
 
-### 1 Diese Vorschriften finden bei der Errichtung oder Änderung von Verkaufseinheiten des Detailhandels (Einkaufszentren) Anwendung, sofern deren gesamte Nettoladenfläche 1000 m<sup>2</sup> und mehr beträgt.
+<sup>2</sup> Nebst Wohnnutzungen sind auch nicht störende oder nur mässig störende Gewerbe-, Handels- und Dienstleistungsbetriebe zulässig.
 
-### 2 Ausgenommen sind einmalige Erweiterungen, bei denen der Zuwachs an Nettoladenfläche nicht mehr als 20 Prozent ausmacht.
+<sup>3</sup> Im Baureglement können für bestimmte Nutzungen Mindestanteile festgelegt werden.
 
-### 3 Einkaufszentren mit mehr als 4000 m<sup>2</sup> Nettoladenfläche benötigen eine Bewilligung des Regierungsrates.
+#### Art. 10 Wohnzonen <a id="art-10"></a>
 
-#### Art. 13 Definitionen <a id="art-13"></a>
+<sup>1</sup> Wohnzonen umfassen die für Wohnzwecke geeigneten Gebiete. Sie sollen ruhige und gesunde Wohnverhältnisse gewährleisten.
 
-### 1 Für die Berechnung der Nettoladenfläche werden jene Bruttogeschossflächen von Detailhandelsgeschäften berücksichtigt, die dem Kunden zugänglich sind, zuzüglich Bedienungs-, Pult-, Gestell- und Auslageflächen. Nicht angerechnet werden Gastwirtschaftslokale, Tankstellen und andere Dienstleistungsbetriebe.
+<sup>2</sup> Nicht störende Betriebe und nicht störende Ladengeschäfte, deren Bauweise der Zone angepasst ist, sind zulässig.
 
-### 2 Als Detailhandelsgeschäfte gelten Betriebe, die Waren vorwiegend an Kunden verkaufen, welche diese zu ihrem eigenen Gebrauche verwenden.
+<sup>3</sup> Im Baureglement können für bestimmte Nutzungen Mindestanteile festgelegt werden.
 
-### 3 Bei Ausstellungsräumen für Möbel, Motorfahrzeuge usw. gilt nur die Hälfte der effektiven Nettoladenflächen als Nettoladenfläche im Sinne dieser Vorschriften.
+#### Art. 11 Mischzonen für Wohnen und Arbeiten <a id="art-11"></a>
 
-### 4 Als Einkaufszentren gelten ein oder mehrere Detailhandelsunternehmen, deren Nettoladenflächen in enger räumlicher Beziehung zueinander stehen und die unter sich eine bauliche oder planerische Einheit bilden.
+<sup>1</sup> In Mischzonen sind neben Wohnbauten auch mässig störende bzw. mässig verkehrsintensive Betriebe zulässig.
 
-#### Art. 14* Zonen-Voraussetzungen <a id="art-14"></a>
+<sup>2</sup> Im Baureglement können für bestimmte Nutzungen Mindestanteile festgelegt werden.
 
-### 1 Einkaufszentren sind nicht zulässig ausserhalb der Bauzonen, in reinen Wohnzonen sowie in Freihalte- und Grünzonen.
+#### Art. 12 Arbeitszonen <a id="art-12"></a>
 
-### 2 In Zonen für öffentliche Bauten und Anlagen sind Einkaufszentren nur zulässig, wenn dies mit den Zonenvorschriften vereinbar ist.
+<sup>1</sup> Arbeitszonen sind für Produktions- und Dienstleistungsbetriebe bestimmt, die aufgrund ihrer Grösse, ihres Verkehrs- oder Personenaufkommens und ihrem Immissionsmass in keiner anderen Zone zugelassen sind.
 
-## VII B/1/2
+<sup>2</sup> Wohnbauten sind nur für betrieblich an den Standort gebundenes Personal sowie für Betriebsinhaber und -inhaberinnen zulässig.
 
-### Art. 15 Voraussetzungen für die Erteilung der Baubewilligung Voraussetzung für die Erteilung der Baubewilligung für ein Einkaufszentrum ist insbesondere: a. der Nachweis, dass einwandfreie Zu- und Wegfahrten gewährleistet sind, dass die Anlage mit öffentlichen Verkehrsmitteln gut erreichbar ist und dass ausreichend Parkflächen zur Verfügung stehen; b. der Nachweis, dass der Standortgemeinde dadurch keine Kosten aus der Detailerschliessung bzw. dem durch die Anlage verursachten besonderen Ausbau des Basiserschliessungsnetzes und der verkehrstechnischen Anlagen erwachsen; c. die Glaubhaftmachung, dass die Versorgung der Bewohner der Standortgemeinde, der Region und des Kantons mit Gütern des periodischen und aperiodischen Bedarfs durch die Anlage nicht beeinträchtigt wird. <a id="art-15"></a>
+#### Art. 13 Zonen für öffentliche Bauten und Anlagen <a id="art-13"></a>
 
-## III. Naturgefahren
+<sup>1</sup> Zonen für öffentliche Bauten und Anlagen sind für bestehende und künftige öffentliche Bauten und Anlagen bestimmt.
 
-### Art. 16 Bauten und Anlagen ausserhalb der Bauzone Für Bauten und Anlagen ausserhalb der Bauzone ist der Nachweis zu erbringen, dass am gewählten Standort keine Naturgefahren zu erwarten sind oder dass solche durch geeignete bauliche Massnahmen abgewendet werden können. <a id="art-16"></a>
+#### Art. 14 Sport- und Intensiverholungszonen <a id="art-14"></a>
 
-### Art. 17 IV. Baugesuchsunterlagen und administrative Vorschriften Grundsatz Das Baugesuch hat alle Unterlagen zu enthalten, welche zur sachgemässen Beurteilung des Bauvorhabens notwendig sind. Diese Unterlagen bestehen grundsätzlich aus Plänen, Beschrieben und Berichten sowie weiteren Unterlagen wie Modellen, Fotomontagen, Fotografien, Materialproben und Farbmustern. <a id="art-17"></a>
+<sup>1</sup> Sport- und Intensiverholungszonen sind bestimmt für eine intensive Nutzung des Bodens durch Bauten und Anlagen zu Sport- und Freizeitzwecken. Darunter fallen Sport- und Mehrzweckhallen, Hartplätze, Camping- und Reitplätze sowie gewerbliche Reithallen.
 
-### Art. 18 Pläne <a id="art-18"></a>
+<sup>2</sup> Die genaue Zweckbestimmung ist im Zonenplan zu bezeichnen.
 
-### 1 Mit dem Baugesuch sind folgende Pläne einzureichen: – der Situationsplan im Massstab des Grundbuchplanes, aus welchem die Stellung und der Abstand der Baute oder der Anlage zum öffentlichen Grund und zu den anstossenden Gebäuden und Grundstücken ersichtlich ist; – die Grundrisse aller Stockwerke, des Kellers und des Dachgeschosses und die zur Klarlegung erforderlichen Schnitte im Massstab 1:100;
+#### Art. 15 Weilerzonen, Erhaltungszonen <a id="art-15"></a>
 
-## VII B/1/2
+<sup>1</sup> Weiler- oder Erhaltungszonen dienen der Erhaltung bestehender Kleinsiedlungen ausserhalb der Bauzonen. Sie sind zulässig, wenn sie im kantonalen Richtplan vorgesehen sind.
 
-## – die Fassadenpläne im Massstab 1:100 mit genauer Angabe der Höhenlage des Erdgeschossbodens gegenüber dem bestehenden Terrain sowie der neue Terrainverlauf mit Anschüttungen und Abgrabungen.
+<sup>2</sup> Die Gemeinde regelt die zulässigen Nutzungen im Baureglement.
 
-### 2 Bei Änderung von Bauten und Anlagen ist der Zustand vor und nach der beabsichtigten Änderung darzustellen.
+#### Art. 16 Freihalte-, Grünzonen im Baugebiet <a id="art-16"></a>
 
-### 3 Bei Bauten und Anlagen in Kernzonen oder in Schutzzonen ist bei den Fassadenplänen die unmittelbare Umgebung, insbesondere die benachbarten Gebäude, miteinzubeziehen. Zudem können die Gemeinden Perspektiven oder Fotomontagen verlangen.
+<sup>1</sup> Freihalte- und Grünzonen umfassen Gebiete, die nicht überbaut und je nach Zweck nur bedingt bewirtschaftet werden dürfen. Sie dienen insbesondere der:
 
-### 4 Aus den Plänen müssen ersichtlich sein: Konstruktionsstärken, Stockwerkskoten, Raumhöhen, Treppen- und Korridorbreiten, Innenmasse und Zweckbestimmung der einzelnen Räume, Fenstergrössen.
+- a. Freihaltung von Flächen vor Überbauung, insbesondere zum Zweck der Gliederung des Siedlungsgebietes, der Freihaltung von Aussichtslagen und von Waldrändern;
+- b. Erhaltung und Schaffung von Park- und Erholungsanlagen.
 
-#### Art. 19 Beschriebe Der Baubeschrieb enthält in Ergänzung der Pläne Angaben über die Art der Fundierung, der Konstruktionsteile und der Baumaterialien, im Weiteren Angaben über die technischen Anlagen wie Heizungen, sanitäre Einrichtungen, Antennen usw. <a id="art-19"></a>
+<sup>2</sup> Die genaue Zweckbestimmung ist im Zonenplan zu bezeichnen.
 
-#### Art. 20 Gesuche für Ausnahmebewilligungen; besondere Nachweise <a id="art-20"></a>
+<sup>3</sup> Kleinbauten und Anlagen sowie unterirdische Bauten sind zulässig, soweit sie dem festgelegten Zweck der Zone nicht entgegenstehen.
 
-### 1 Gesuche für Ausnahmebewilligungen, insbesondere gemäss den Artikeln11 Absatz 3, 27 Absatz 4, 34, 35 und 36 des Raumplanungs- und Baugesetzes, sind zu begründen und zusammen mit dem Baugesuch einzureichen.
+#### Art. 17 Verkehrsflächen <a id="art-17"></a>
 
-### 2 Wenn für die Erteilung der Baubewilligung besondere Nachweise notwendig sind, so sind diese Bestandteile des Baugesuches und zusammen mit diesem einzureichen.
+<sup>1</sup> Öffentliche oder öffentlich zugängliche Strassen, Trottoirs, Plätze, Parkierungsanlagen, Bushaltestellen sowie Bahnanlagen mit Umladeeinrichtungen und Bahnstationen ohne Fremdnutzungen werden als Verkehrsflächen bezeichnet.
 
-#### Art. 21 Weitere Unterlagen <a id="art-21"></a>
+<sup>2</sup> Innerhalb der Bauzonen gelegene oder längs an Bauzonen angrenzende Verkehrsflächen zählen zum Baugebiet. Bauten und Anlagen sind zulässig, soweit sie der Strassenraumgestaltung oder -nutzung dienen.
 
-### 1 Den Gemeinden steht es frei, generell oder im Einzelfall die Eingabe weiterer zum Verständnis des Baugesuches und zu dessen Beurteilung notwendiger Unterlagen zu verlangen.
+#### Art. 18 Landwirtschafts-, Alpwirtschaftszonen <a id="art-18"></a>
 
-### 2 Für Lebensmittel- und Gastwirtschaftsbetriebe sind die Baugesuchsunterlagen gemäss dem Merkblatt betreffend Neu-, Um- und Erweiterungsbauten von Gastwirtschaftsbetrieben sowie Räumlichkeiten, die allgemein dem Lebensmittelverkehr dienen, einzureichen.
+<sup>1</sup> Die Zweckbestimmung der Landwirtschafts- und Alpwirtschaftszonen richtet sich nach Bundesrecht.
 
-### 3 Die Einforderung weiterer Unterlagen aufgrund spezieller Vorschriften bleibt vorbehalten.
+<sup>2</sup> Die Zulässigkeit von Bauten und Anlagen in den Landwirtschafts- und Alpwirtschaftszonen richtet sich nach Bundesrecht und nach kantonalem Recht.
 
-## VII B/1/2
+#### Art. 19 Landwirtschaftszonen für besondere Nutzungen <a id="art-19"></a>
 
-### Art. 22 Anzahl und Form der Unterlagen <a id="art-22"></a>
+<sup>1</sup> Für Bauten und Anlagen, die über eine innere Aufstockung hinausgehen, können Landwirtschaftszonen für besondere Nutzungen ausgeschieden werden. Der kantonale Richtplan legt die Grundsätze für die Ausscheidung fest.
 
-### 1 Alle Unterlagen sind grundsätzlich dreifach einzureichen, wobei je ein Exemplar der Unterlagen mit dem Entscheid über die Baubewilligung dem Bauherrn zurückgegeben wird.
+#### Art. 20 Grünzonen, Naturschutzzonen im Nichtbaugebiet <a id="art-20"></a>
 
-### 2 Die Einforderung von mehr als drei Exemplaren der Unterlagen aufgrund spezieller Vorschriften oder von Vorschriften der Gemeinden bleibt vorbehalten.
+<sup>1</sup> Grünzonen oder Naturschutzzonen umfassen Gebiete, die nicht überbaut und je nach Zweck nur bedingt bewirtschaftet werden dürfen. Sie dienen insbesondere der:
 
-### 3 Pläne, Berichte und Nachweise sind zu datieren und vom Bauherrn sowie vom Architekten oder Ingenieur zu unterzeichnen. Berichte und Pläne (gefaltet) sind im Format A4 einzureichen.
+- a. Erhaltung von schutzwürdigen Gegenständen nach der Natur- und Heimatschutzgesetzgebung;
+- b. Sicherung von Grundwasserschutzarealen und Grundwasserschutzzonen;
+- c. Freihaltung von Wildtierkorridoren.
 
-#### Art. 23 Baugesuchsformular; Nummerierung <a id="art-23"></a>
+<sup>2</sup> Die genaue Zweckbestimmung ist im Zonenplan zu bezeichnen.
 
-### 1 Für alle Baugesuche sind die durch den Regierungsrat genehmigten Baugesuchsformulare zu verwenden. Diese Formulare können bei den Gemeindekanzleien bezogen werden.
+<sup>3</sup> Die Zulässigkeit von Bauten und Anlagen in Grünzonen im Nichtbaugebiet richtet sich nach der Bundesgesetzgebung zum Bauen ausserhalb der Bauzonen.
 
-### 2 Die Baugesuche sind gemäss ihrem Eintreffen bei der Gemeinde pro Jahr fortlaufend zu nummerieren; die entsprechenden Entscheide über die Baubewilligung erhalten die gleichen Nummern wie das Baugesuch.
+#### Art. 21 Abbauzonen <a id="art-21"></a>
 
-#### Art. 24 Stellungnahmen zu Gesuchen für Ausnahmebewilligungen Die Stellungnahmen der Gemeinderäte zu Gesuchen für Ausnahmebewilligungen gemäss den Artikeln 11 Absatz 3, 35 und 36 des Raumplanungs- und Baugesetzes sind dem Departement für Bau und Umwelt (Departement) im Rahmen des Vorprüfungsverfahrens vorzulegen. <a id="art-24"></a>
+<sup>1</sup> Abbauzonen dienen der Sicherstellung des Abbaus von Steinen und Erden. In Abbauzonen besteht eine Überbauungsplanpflicht.
 
-#### Art. 25 Eröffnung des Entscheides Der Entscheid über das Baugesuch und die öffentlich-rechtlichen Einsprachen ist dem Gesuchsteller und den Einsprechern sofort nach Abschluss des Verfahrens zu eröffnen. Gleichzeitig ist eine Kopie des Entscheides mit einem Exemplar des Baugesuches sowie allen Beilagen der Hauptabteilung Hochbau zuzustellen. <a id="art-25"></a>
+<sup>2</sup> Im Überbauungsplan ist mindestens der Abbau (Etappierung, Rekultivierung) sowie in den Grundzügen die Endgestaltung zu regeln.
 
-#### Art. 26 Archivierung Baubewilligungen und Baugesuchsakten sind bei der Gemeinde und beim Kanton während 30 Jahren zu archivieren. <a id="art-26"></a>
+<sup>3</sup> Die Abbauzone kann befristet werden.
 
-## VII B/1/2
+#### Art. 22 Deponiezonen <a id="art-22"></a>
 
-### Art. 27 Mitteilung der Verwirkung der Baubewilligung Baubewilligungen, deren Gültigkeit vom Gemeinderat verlängert wurde, sowie solche, die unbenutzt abgelaufen sind, sind dem Departement innert Monatsfrist zu melden. <a id="art-27"></a>
+<sup>1</sup> Deponiezonen dienen der Sicherstellung der Deponierung und Ablagerung von Abfall sowie Aushub- und Abraummaterial gemäss eidgenössischer technischer Verordnung über Abfälle (TVA). In Deponiezonen besteht eine Überbauungsplanpflicht.
 
-## V. Schlussbestimmungen
+<sup>2</sup> Im Überbauungsplan ist mindestens der Deponietyp gemäss TVA, das Deponie- oder Ablagerungsvolumen, die Etappierung, die Erschliessung sowie die Endgestaltung zu regeln.
 
-### Art. 28 Inkrafttreten Diese Verordnung tritt auf den 1. Oktober 1989 in Kraft. <a id="art-28"></a>
+<sup>3</sup> Die Deponiezone kann befristet werden.
 
-### Art. 29 Aufhebung bisherigen Rechts <a id="art-29"></a>
+#### Art. 23 Übriges Gebiet <a id="art-23"></a>
 
-### 1 Mit dem Inkrafttreten dieser Verordnung werden alle entgegenstehenden Vorschriften aufgehoben.
+<sup>1</sup> Das übrige Gebiet umfasst das unproduktive Land sowie Restflächen, für die keine andere Nutzung in Frage kommt sowie Gebiete, für die noch keine bestimmte Nutzung vorgesehen ist.
 
-### 2 Aufgehoben werden insbesondere: a. die Vorschriften vom 27. Dezember 1979 über den Wärmeschutz von Bauten und Anlagen; b. die Weisungen vom 8. September 1987 über Baugesuche und Baubewilligungen; c. die Verordnung vom 15. Juli 1980 über die Planung und den Bau von Einkaufszentren; d. die Richtlinien vom 1. April 1981 für die Änderung von Bauten und Anlagen ausserhalb der Bauzone.
+<sup>2</sup> Die Zulässigkeit von Bauten und Anlagen richtet sich nach dem Bundesrecht für Bauten und Anlagen ausserhalb der Bauzonen.
 
-Änderungen der Verordnung:
+#### Art. 24 Schutzzonen <a id="art-24"></a>
 
-RR 22. Aug. 2000 (SBE 7. Bd. Heft 7 S. 283)
+<sup>1</sup> Schutzzonen als überlagernde Zonen umfassen insbesondere:
 
-Art. 12 Abs. 3, 14 Abs. 1 in Kraft ab 1. September 2000
+- a. besonders schöne sowie naturkundlich oder kulturgeschichtlich wertvolle Landschaften (Landschaftsschutzzonen);
+- b. bedeutende Ortsbilder (Ortsbildschutzzonen).
 
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+#### Art. 25 Gefahrenzonen <a id="art-25"></a>
+
+<sup>1</sup> Gefahrenzonen umfassen Gebiete, die aus Sicherheitsgründen, namentlich wegen Gefährdung durch gravitative Naturgefahren (wie Erdrutsch, Lawine, Steinschlag, Hochwasser), nicht oder nur unter sichernden Massnahmen überbaut werden dürfen.
+
+<sup>2</sup> In Gefahrenzonen können generelle Bauverbote erlassen und Auflagen verfügt werden.
+
+#### Art. 26 Gewässerraumzonen <a id="art-26"></a>
+
+<sup>1</sup> Gewässerraumzonen dienen der Freihaltung und Sicherung des für die Revitalisierung der Fliessgewässer und den Hochwasserschutz erforderlichen Raumes.
+
+#### Art. 27 Zonen mit Überbauungsplanpflicht <a id="art-27"></a>
+
+<sup>1</sup> Als Zonen mit Überbauungsplanpflicht können zusammenhängende Teilgebiete ausgeschieden werden, deren Überbauung und Erschliessung der Landschaft oder Siedlung besonders angepasst werden sollen oder die für die Ortsentwicklung besonders bedeutsam sind.
+
+<sup>2</sup> Die Erstellung von Bauten und Anlagen setzt einen rechtskräftigen Überbauungsplan voraus.
+
+#### Art. 28 Erneuerungs-, Verdichtungszonen <a id="art-28"></a>
+
+<sup>1</sup> Innerhalb des Baugebietes können Erneuerungs- und Verdichtungszonen bezeichnet werden. In diesen Zonen liegen die Quartiererneuerung und die innere Verdichtung in einem öffentlichen Interesse und sollen gefördert werden.
+
+#### Art. 29 Zonen für Skiabfahrts- und Skiübungsgelände <a id="art-29"></a>
+
+<sup>1</sup> Zonen für Skiabfahrts- und Skiübungsgelände dienen der Freihaltung von Gelände für die Ausübung des Skisports.
+
+#### Art. 30 Zonen für Sport und Extensiverholung <a id="art-30"></a>
+
+<sup>1</sup> Zonen für Sport und Extensiverholung bezeichnen Gebiete, in welchen Sport-, Freizeit- und Erholungsaktivitäten in der Natur aufgrund einer umfassenden Interessenabwägung zugelassen werden können.
+
+<sup>2</sup> Der genaue Zweck, der Umfang und die Intensität der Nutzung sind im Zonenplan bzw. im Baureglement näher zu regeln.
+
+## 3. Baurecht
+
+### 3.1. Begriffsbestimmungen (Graphiken im Anhang)
+
+#### Art. 31 Massgebendes Terrain <a id="art-31"></a>
+
+<sup>1</sup> Als massgebendes Terrain gilt der natürlich gewachsene Geländeverlauf. Kann dieser infolge früherer Abgrabungen und Aufschüttungen nicht mehr festgestellt werden, ist vom natürlichen Geländeverlauf der Umgebung auszugehen. Aus planerischen oder erschliessungstechnischen Gründen kann das massgebende Terrain in einem Planungs- oder im Baubewilligungsverfahren abweichend festgelegt werden.
+
+#### Art. 32 Gebäude <a id="art-32"></a>
+
+<sup>1</sup> Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren oder Sachen eine feste Überdachung und in der Regel weitere Abschlüsse aufweisen.
+
+#### Art. 33 Klein- und Nebenbauten <a id="art-33"></a>
+
+<sup>1</sup> Klein- und Nebenbauten sind freistehende Gebäude, die in ihren Dimensionen die zulässigen Masse nicht überschreiten und die nur Nebennutzflächen enthalten.
+
+#### Art. 34 Anbauten <a id="art-34"></a>
+
+<sup>1</sup> Anbauten sind mit einem anderen Gebäude zusammengebaut und überschreiten in ihren Dimensionen die zulässigen Masse nicht.
+
+#### Art. 35 Unterirdische Bauten <a id="art-35"></a>
+
+<sup>1</sup> Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung sowie der Geländer und Brüstungen, vollständig unter dem massgebenden, respektive unter dem tiefer gelegten Terrain liegen.
+
+#### Art. 36 Unterniveaubauten <a id="art-36"></a>
+
+<sup>1</sup> Unterniveaubauten sind Gebäude, die höchstens bis zum zulässigen Mass über das massgebende, respektive über das tiefer gelegte Terrain hinausragen.
+
+#### Art. 37 Fassadenflucht <a id="art-37"></a>
+
+<sup>1</sup> Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden durch die äussersten Punkte des Baukörpers über dem massgebenden Terrain; vorspringende und unbedeutend rückspringende Gebäudeteile werden nicht berücksichtigt.
+
+#### Art. 38 Fassadenlinie <a id="art-38"></a>
+
+<sup>1</sup> Die Fassadenlinie ist die Schnittlinie von Fassadenflucht und massgebendem Terrain.
+
+#### Art. 39 Projizierte Fassadenlinie <a id="art-39"></a>
+
+<sup>1</sup> Die projizierte Fassadenlinie ist die Projektion der Fassadenlinie auf die Ebene der amtlichen Vermessung.
+
+#### Art. 40 Vorspringende Gebäudeteile <a id="art-40"></a>
+
+<sup>1</sup> Vorspringende Gebäudeteile ragen höchstens bis zum zulässigen Mass (für die Tiefe) über die Fassadenflucht hinaus und dürfen - mit Ausnahme der Dachvorsprünge - das zulässige Mass (für die Breite), beziehungsweise den zulässigen Anteil bezüglich des zugehörigen Fassadenabschnitts, nicht überschreiten.
+
+#### Art. 41 Rückspringende Gebäudeteile <a id="art-41"></a>
+
+<sup>1</sup> Rückspringende Gebäudeteile sind gegenüber der Hauptfassade zurückversetzt.
+
+#### Art. 42 Gebäudelänge <a id="art-42"></a>
+
+<sup>1</sup> Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.
+
+#### Art. 43 Gebäudebreite <a id="art-43"></a>
+
+<sup>1</sup> Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.
+
+#### Art. 44 Gesamthöhe <a id="art-44"></a>
+
+<sup>1</sup> Die Gesamthöhe ist der grösste Höhenunterschied zwischen dem höchsten Punkt der Dachkonstruktion und den lotrecht darunter liegenden Punkten auf dem massgebenden Terrain.
+
+#### Art. 45 Fassadenhöhe <a id="art-45"></a>
+
+<sup>1</sup> Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion und der dazugehörigen Fassadenlinie.
+
+#### Art. 46 Kniestockhöhe <a id="art-46"></a>
+
+<sup>1</sup> Die Kniestockhöhe ist der Höhenunterschied zwischen der Oberkante des Dachgeschossbodens im Rohbau und der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion.
+
+#### Art. 47 Lichte Höhe <a id="art-47"></a>
+
+<sup>1</sup> Die lichte Höhe ist der Höhenunterschied zwischen der Oberkante des fertigen Bodens und der Unterkante der fertigen Decke bzw. Balkenlage, wenn die Nutzbarkeit eines Geschosses durch die Balkenlage bestimmt wird.
+
+#### Art. 48 Geschosshöhe <a id="art-48"></a>
+
+<sup>1</sup> Die Geschosshöhe ist die Höhe von Oberkante bis Oberkante fertigem Boden.
+
+#### Art. 49 Vollgeschoss <a id="art-49"></a>
+
+<sup>1</sup> Vollgeschosse sind alle Geschosse von Gebäuden ausser Unter-, Dach- und Attikageschosse.
+
+<sup>2</sup> Bei zusammengebauten Gebäuden und bei Gebäuden, die in der Höhe oder in der Situation gestaffelt sind, wird die Vollgeschosszahl für jeden Gebäudeteil bzw. für jedes Gebäude separat ermittelt.
+
+#### Art. 50 Untergeschoss <a id="art-50"></a>
+
+<sup>1</sup> Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zum zulässigen Mass über die Fassadenlinie hinausragt.
+
+#### Art. 51 Dachgeschoss <a id="art-51"></a>
+
+<sup>1</sup> Dachgeschosse sind Geschosse, deren Kniestockhöhen das zulässige Mass nicht überschreiten.
+
+#### Art. 52 Attikageschoss <a id="art-52"></a>
+
+<sup>1</sup> Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um ein festgelegtes Mass zurückversetzt sein.
+
+#### Art. 53 Grenzabstand <a id="art-53"></a>
+
+<sup>1</sup> Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der Parzellengrenze.
+
+#### Art. 54 Gebäudeabstand <a id="art-54"></a>
+
+<sup>1</sup> Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude.
+
+#### Art. 55 Baulinien <a id="art-55"></a>
+
+<sup>1</sup> Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung bestehender und geplanter Anlagen und Flächen sowie der baulichen Gestaltung.
+
+#### Art. 56 Baubereich <a id="art-56"></a>
+
+<sup>1</sup> Der Baubereich umfasst den bebaubaren Bereich, der abweichend von Abstandsvorschriften und Baulinien in einem Nutzungsplanverfahren festgelegt wird.
+
+#### Art. 57 Anrechenbare Grundstücksfläche <a id="art-57"></a>
+
+<sup>1</sup> Zur anrechenbaren Grundstücksfläche (aGSF) gehören die in der entsprechenden Bauzone liegenden Grundstücksflächen bzw. Grundstücksteile.
+
+<sup>2</sup> Die Flächen der Hauszufahrten werden angerechnet.
+
+<sup>3</sup> Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung.
+
+#### Art. 58 Geschossflächenziffer <a id="art-58"></a>
+
+<sup>1</sup> Die Geschossflächenziffer (GFZ) ist das Verhältnis der Summe aller Geschossflächen (GF) zur anrechenbaren Grundstücksfläche.
+
+<sup>2</sup> Die Summe aller Geschossflächen besteht aus folgenden Komponenten gemäss SIA Norm 416:
+
+- a. Hauptnutzflächen HNF,
+- b. Nebennutzflächen NNF,
+- c. Verkehrsflächen VF,
+- d. Konstruktionsflächen KF,
+- e. Funktionsflächen FF.
+
+<sup>3</sup> Nicht angerechnet werden Flächen, deren lichte Höhe unter einem festgelegten Mindestmass liegt.
+
+#### Art. 59 Baumassenziffer <a id="art-59"></a>
+
+<sup>1</sup> Die Baumassenziffer (BMZ) ist das Verhältnis des Bauvolumens über dem massgebenden Terrain (BVm) zur anrechenbaren Grundstücksfläche.
+
+<sup>2</sup> Als Bauvolumen über dem massgebenden Terrain gilt das Volumen des Baukörpers in seinen Aussenmassen.
+
+<sup>3</sup> Die Volumen offener Gebäudeteile, die weniger als zur Hälfte durch Abschlüsse (beispielsweise Wände) umgrenzt sind, werden nicht (zu einem festgelegten Anteil) angerechnet.
+
+#### Art. 60 Überbauungsziffer <a id="art-60"></a>
+
+<sup>1</sup> Die Überbauungsziffer (ÜZ) ist das Verhältnis der anrechenbaren Gebäudefläche (aGbF) zur anrechenbaren Grundstücksfläche.
+
+<sup>2</sup> Als anrechenbare Gebäudefläche gilt die Fläche innerhalb der projizierten Fassadenlinie.
+
+#### Art. 61 Grünflächenziffer <a id="art-61"></a>
+
+<sup>1</sup> Die Grünflächenziffer (GZ) ist das Verhältnis der anrechenbaren Grünfläche (aGrF) zur anrechenbaren Grundstücksfläche.
+
+<sup>2</sup> Als anrechenbare Grünfläche gelten natürliche und/oder bepflanzte Bodenflächen eines Grundstücks, die nicht versiegelt sind und die nicht als Abstellflächen dienen.
+
+#### Art. 62 Bauweise <a id="art-62"></a>
+
+<sup>1</sup> Die offene Bauweise bezeichnet die getrennte Erstellung von Bauten. Das seitliche Zusammenbauen ist nur unter Einhaltung der maximalen Gebäudelänge möglich.
+
+<sup>2</sup> Bei geschlossener Bauweise sind die Bauten seitlich zusammen zu bauen. Die Gemeinde bestimmt die zulässigen Gebäudelängen.
+
+#### Art. 63 Ausnützungsziffer <a id="art-63"></a>
+
+<sup>1</sup> Die Ausnützungsziffer (AZ) ist das Verhältnis der Summe der anrechenbaren Geschossfläche (aGF) zur anrechenbaren Grundstücksfläche (aGSF).
+
+<sup>2</sup> Zur anrechenbaren Geschossfläche zählen alle für das Wohnen oder das Gewerbe verwendbaren Geschossflächen einschliesslich Gänge, Treppenhäuser, Liftschächte sowie Mauer- und Wandquerschnitte (inkl. Aussenmauerwerk). Bei abgeschrägten Räumen werden Geschossflächen, die eine lichte Höhe von weniger als 1,50 m aufweisen, nicht angerechnet.
+
+<sup>3</sup> Der anrechenbaren Geschossfläche nicht angerechnet werden dem Wohnen oder dem Gewerbe sowie dem dauernden Aufenthalt nicht oder nur beschränkt dienende Räume wie Kellerräume, Estrichräume, nicht gewerblich genutzte Einstellräume, verglaste und nicht mit Fremdenergie beheizte Veranden, Vorbauten, Balkone (ausser der Erschliessung von anrechenbaren Räumen dienende Laubengänge), Terrassen und Wintergärten, ferner unterirdische Gewerberäume ohne Arbeitsplätze, insbesondere Lagerräume.
+
+<sup>4</sup> Als anrechenbare Grundstücksfläche gilt die von der Baueingabe erfasste Parzellenfläche, soweit sie ausnützungsfähig und nicht schon früher baulich ausgenützt worden ist, abzüglich Wald, Gewässer sowie die Flächen der Grund-, Grob- und Feinerschliessung. Die Flächen der Hauszufahrten werden angerechnet.
+
+### 3.2. Materielles Baurecht
+
+#### Art. 64 Verkaufsflächen für Waren des täglichen Bedarfs <a id="art-64"></a>
+
+<sup>1</sup> Als Verkaufsfläche im Sinne von Artikel 56 Absatz 2 RBG gilt die für die Kunden zugängliche Fläche inklusive Bedienungs-, Gestell- und Auslageflächen.
+
+<sup>2</sup> Als Waren des täglichen Bedarfs gelten Produkte, welche die menschlichen Grundbedürfnisse abdecken, wie Lebensmittel, Genussmittel, Reinigungs- und Körperpflegeartikel.
+
+#### Art. 65 Angemessene Erschliessung durch den öffentlichen Verkehr (Baureife) <a id="art-65"></a>
+
+<sup>1</sup> Bereits eingezonte Bauzonen müssen eine auf das Kundenpotenzial und die örtlichen Verhältnisse abgestimmte ÖV-Erschliessung aufweisen. Der Regierungsrat legt die Anforderungen fest. Er kann Normen von Fachorganisationen für verbindlich erklären.
+
+<sup>2</sup> Die Grenzen einer wirtschaftlichen und topografischen ÖV-Erschliessung müssen berücksichtigt werden.
+
+#### Art. 66 Erhebliche Auswirkungen im Sinne von Artikel 46 RBG <a id="art-66"></a>
+
+<sup>1</sup> Erhebliche Auswirkungen liegen insbesondere dann vor, wenn:
+
+- a. für eine Baute oder Anlage eine Umweltverträglichkeitsprüfung vorgeschrieben ist;
+- b. von der Baute oder Anlage übermässige Immissionen zu erwarten sind;
+- c. die Baute oder Anlage aufgrund ihrer Dimension /Grösse nur im Rahmen eines Überbauungsplans adäquat erfasst werden kann, z. B. Abbau- und Deponievorhaben, Einkaufszentren und grössere Gewerbe- und Industriebauten, grössere Freizeit- und Sportanlagen, grössere Parkplätze oder grössere Schiessanlagen oder Ähnliches.
+
+#### Art. 67 Gute Gesamtwirkung <a id="art-67"></a>
+
+<sup>1</sup> Eine gute Gesamtwirkung wird insbesondere dann erreicht, wenn:
+
+- a. Stellung, Form, Abmessungen, Proportionen, Materialisierung, Farbgebung, Funktionen und Konstruktion gut aufeinander abgestimmt sind;
+- b. die Bauten, Freiräume und Anlagen eine gute Beziehung zur Umgebung aufweisen bzw. herstellen durch Formgebung, Farbgestaltung und Materialwahl sowie Sichtbezügen, Raumabfolgen und Wegführungen.
+
+<sup>2</sup> Die in Absatz 1 definierten Anforderungen haben sich bei Bauten und Anlagen im Umfeld von geschützten, schützenswerten und erhaltenswerten Objekten an diesen Bauweisen messen zu lassen. Insbesondere die Fassaden-, Fenster- und Dachgestaltung haben den Charakter der geschützten, schützenswerten und erhaltenswerten Objekte zu berücksichtigen.
+
+#### Art. 68 Gestaltungskommission <a id="art-68"></a>
+
+<sup>1</sup> Zur Beurteilung von Vorhaben nach Artikel 46 und von besonderen Einordnungsfragen nach Artikel 47 Absatz 1 RBG hat die zuständige Gemeinde eine Kommission zu bestellen, welche sich aus fünf bis sieben Fachleuten zusammensetzt.
+
+<sup>2</sup> Die Kommission unterbreitet ihre Beurteilungen der für das Bewilligungsverfahren zuständigen Gemeindebehörde.
+
+<sup>3</sup> Für die Beurteilung von Vorhaben nach Artikel 47 Absatz 2 RBG ist die kantonale Natur- und Heimatschutzkommission zuständig.
+
+#### Art. 69 Energetische Massnahmen <a id="art-69"></a>
+
+<sup>1</sup> Wird die Konstruktionsstärke der Aussenfassade und des Daches aufgrund der Wärmedämmung stärker als 35 cm, ist sie für die Berechnung der Geschossflächenziffer (GFZ), der Ausnützungsziffer (AZ) und die Berechnung der Baumassenziffer (BMZ) nur bis maximal 35 cm zu berücksichtigen.
+
+#### Art. 70 Behindertengerechtes Bauen <a id="art-70"></a>
+
+<sup>1</sup> Neubauten mit vier und mehr Wohneinheiten sind so zu gestalten, dass sie den Bedürfnissen von behinderten Personen angepasst werden können. Der Zugang zu mindestens einem Vollgeschoss ist rollstuhlgerecht zu gestalten.
+
+<sup>2</sup> Bei der Neuerstellung von Gebäuden mit Arbeitsplätzen sind ab einer genutzten Fläche von 500 m² der Zugang und die Benutzbarkeit von mindestens einem Vollgeschoss rollstuhlgerecht zu gestalten.
+
+<sup>3</sup> Sanierungen von Altbauten und Umbauten richten sich nach den Vorschriften des Bundesgesetzes und der jeweils gültigen SIA-Norm.
+
+#### Art. 71 Abstellflächen für Motorfahrzeuge <a id="art-71"></a>
+
+<sup>1</sup> Das minimal zu erstellende (Pflichtzahl) und das maximal zulässige Abstellplatzangebot berechnet sich nach der jeweils gültigen SN-Norm zur Bestimmung des Angebots an Parkfeldern.
+
+<sup>2</sup> Die Gemeinde kann für geeignete Gebiete Reduktionen und entsprechende Ersatzabgaben festlegen.
+
+<sup>3</sup> Für Behinderte sind speziell signalisierte und rollstuhlgängige Abstellplätze vorzusehen. Die Anzahl und Anordnung mit den nötigen Zugängen richtet sich nach den Normen für hindernisfreies Bauen.
+
+<sup>4</sup> Bei publikumsorientierten Nutzungen ist für Motor- und Fahrräder eine ausreichende Anzahl Abstellplätze zu erstellen. Als Richtwert gelten je 5 Prozent der Parkfelder für Kunden und Besucher.
+
+#### Art. 72 Aufzugsanlagen <a id="art-72"></a>
+
+<sup>1</sup> Der Regierungsrat legt die sicherheitsbedingten Anforderungen an Aufzugsanlagen fest. Er kann Normen von Fachorganisationen für verbindlich erklären.
+
+<sup>2</sup> Er regelt die bei den periodischen Kontrollen und bei Umbauten vorzunehmenden Verbesserungen.
+
+### 3.3. Formelles Baurecht
+
+#### Art. 73 Bewilligungspflichtige Vorhaben <a id="art-73"></a>
+
+<sup>1</sup> Der Bewilligungspflicht gemäss Artikel 66 RBG unterstehen namentlich:
+
+- a. Hochbauten, einschliesslich Vor-, An- und Aufbauten jeglicher Art;
+- b. Tiefbauten wie Strassen, Wege, Plätze aller Art, Sport- und Freizeitanlagen, unterirdische Bauten, Schwimmbassins;
+- c. alle materiellen oder gestalterischen Veränderungen an Kulturobjekten nach Natur- und Heimatschutzgesetz;
+- d. Eingriffe ins Orts- oder Landschaftsbild wie Terrainveränderungen und Umgebungsgestaltungen, Einrichtungen der Versorgung und Entsorgung, Aussenreklamen;
+- e. Fassadenänderungen;
+- f. Eingriffe in offene oder eingedolte Wasserläufe und in den Wasserhaushalt des Bodens (Drainagen, Entwässerungen);
+- g. die Sicherheit von Menschen oder Sachen gefährdende Anlagen und Einbauten wie Einrichtungen zur Wärmeerzeugung, zur Lagerung und Verarbeitung von feuer- und explosionsgefährlichen sowie umweltgefährdenden Stoffen;
+- h. die Umwelt belastende Anlagen wie Deponien, Feuerungs- und Tankanlagen, abwasserproduzierende Einrichtungen, Erdsonden und Erdkollektoren, Sondier- und Probebohrungen, Sendeanlagen, Lichtanlagen mit erheblicher Strahlungsintensität;
+- i. die Umwelt belastende Produktionsanlagen;
+- k. die Umwelt entlastende Anlagen wie Gewässerschutz- und Kanalisationsanlagen, Lärmschutzanlagen und Ähnliches;
+- l. Nutzungsänderungen innerhalb der Bauzonen, welche Auswirkungen auf die Umgebung, die Einhaltung der Brandschutzvorschriften oder eine wesentliche Vergrösserung des Benutzendenkreises haben;
+- m. Nutzungsänderungen ausserhalb der Bauzonen;
+- n. Bauten, einschliesslich Um- und Innenumbauten, die dem Eidgenössischen Lebensmittelgesetz unterstellt sind;
+- o. Abbruch von Bauten und Anlagen.
+
+<sup>2</sup> Betreffen Vorhaben nur Teile einer bestehenden Baute oder Anlage, sind sie ebenfalls bewilligungspflichtig, sofern sie baupolizeilich oder in ihren Auswirkungen auf die Umwelt oder auf geschützte und schützenswerte Objekte und Ortsbilder oder deren Umgebung erheblich sind. Die Bewilligungspflicht erstreckt sich grundsätzlich auch auf provisorische oder mit dem Baugrund nicht fest verbundene Bauten und Anlagen.
+
+#### Art. 74 Anwendungsfälle Meldeverfahren <a id="art-74"></a>
+
+<sup>1</sup> Ein Meldeverfahren kann die Gemeinde insbesondere vorsehen bei:
+
+- a. Fassaden- und anderen baulichen Änderungen innerhalb der Bauzonen, welche nach aussen nur unwesentlich in Erscheinung treten (Einbau von Türen, Fenstern, Zweckänderung von Räumen usw.);
+- b. Änderung der Raumaufteilung von bestehenden Wohnbauten;
+- c. Einbau von Bädern, WC, Küchen, soweit damit nicht eine Wohnraumerweiterung verbunden ist;
+- d. Abbrucharbeiten;
+- e. provisorische Bauten, soweit sie nicht bewilligungsfrei sind;
+- f. ausser in Schutzzonen und an Kulturobjekten: sorgfältig in Dach- und Fassadenflächen integrierte Solaranlagen bis 15 m².
+
+<sup>2</sup> Werden dabei Bestimmungen der Brandschutzgesetzgebung tangiert, muss das Vorhaben der Brandschutzbehörde vorgelegt werden.
+
+<sup>3</sup> Das Meldeverfahren findet keine Anwendung in geschützten Ortsbildern und an geschützten oder anderweitig inventarisierten Kulturobjekten sowie bei Bauten und Anlagen ausserhalb der Bauzonen.
+
+#### Art. 75 Nicht bewilligungspflichtige Vorhaben <a id="art-75"></a>
+
+<sup>1</sup> Einfache kleine Bauten mit einer maximalen Grundfläche von 10 m² und einer maximalen Gesamthöhe von 2 m oder nur für eine Dauer von drei Monaten erstellte Bauten und Anlagen, die wegen ihrer untergeordneten Bedeutung weder nachbarliche noch öffentliche Interessen berühren, sind baurechtlich weder melde- noch bewilligungspflichtig.
+
+<sup>2</sup> Namentlich gilt dies für:
+
+- a. Erneuerungen, Renovationen, die dem normalen Unterhalt dienen und gegenüber dem Bestehenden keine nach aussen sichtbare Veränderung mit sich bringen, ausser an geschützten oder inventarisierten Kulturobjekten;
+- b. ortsübliche offene Einfriedungen wie Häge, Zäune und dergleichen;
+- c. Mauern und geschlossene Einfriedungen, welche eine Höhe von 1,2 m nicht überschreiten;
+- d. ausser in Schutzzonen und in der näheren Umgebung von Kulturobjekten und sofern keine Gewässer oder Biotope betroffen werden: einmalige Terrainveränderungen (Aufschüttung, Abgrabung) bis zu einer maximalen Differenz von höchstens 1,5 m zum gewachsenen Terrain und einer veränderten Bodenfläche von höchstens 100 m²;
+- e. ausser an Kulturobjekten:
+  - 1. Parabolantennen bis zu 0,85 m Durchmesser, sofern sie bezüglich der Farbgebung dem Hintergrund angepasst werden;
+  - 2. nicht leuchtende Eigenreklamen auf privatem Grund bis zu einer Fläche von 1,2 m²; an Kulturobjekten und in Ortsbildern von nationaler Bedeutung bis zu einer Fläche von 0,25 m²;
+  - 3. Fahnenstangen, Verkehrssignale, Strassentafeln, Strassenbeleuchtungseinrichtungen, Vermessungszeichen, einzelne Pfähle und Stangen, Messeinrichtungen, Schaltkästen, Hydranten und dergleichen;
+- f. kleinere Anlagen der Garten- und Aussenraumgestaltung im ortsüblichen Rahmen, wie Gartenwege, Treppen, Brunnen, kleine Teiche, Sandkästen, Gartencheminées, Planschbecken, Kinderspielgeräte, künstlerische Plastiken.
+
+<sup>3</sup> Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht von der Einhaltung aller übrigen Vorschriften, insbesondere der Gestaltungs-, Grenzabstands-, Brandschutz- und Immissionsvorschriften. Die Befreiung erstreckt sich auf die Pflicht zur Einreichung eines Baugesuchs sowie auf die Visierung und öffentliche Bekanntmachung des Vorhabens. Falls notwendig, trifft die Gemeindebaubehörde nach Anhörung der Betroffenen die erforderlichen Anordnungen.
+
+#### Art. 76 Visierung <a id="art-76"></a>
+
+<sup>1</sup> Bei der Visierung der Bauvorhaben sind insbesondere die Fassaden- und Gesamthöhe der Anlage zusammen mit dem massgeblichen Höhenbezugspunkt und der horizontalen Ausdehnung des Objektes, die Erdgeschosskote sowie Aufschüttungen und Abgrabungen über 1,2 m Höhe bzw. Tiefe deutlich zu markieren.
+
+<sup>2</sup> Die Visierung ist bis zur Rechtskraft der Bewilligungsentscheide zu belassen. Über Ausnahmen entscheidet die zuständige Behörde.
+
+#### Art. 77 Profilierung von Sondernutzungsplänen <a id="art-77"></a>
+
+<sup>1</sup> Die Profilierung der Baubereiche der Sondernutzungspläne nach Artikel 25 Absatz 2 RBG hat zumindest in der horizontalen Ausdehnung, nicht aber in der vertikalen Abmessung, zu erfolgen.
+
+#### Art. 78 Vorläufige Prüfung <a id="art-78"></a>
+
+<sup>1</sup> Die zuständige Gemeindebehörde prüft eingehende Baugesuche umgehend auf Vollständigkeit und unterzieht sie einer materiellen Vorprüfung. Gleichzeitig wird geprüft, ob die Bauvisiere richtig gestellt sind.
+
+<sup>2</sup> Bei unvollständigen Gesuchen sowie Gesuchen mit offenkundigen materiellen Mängeln setzt die zuständige Gemeindebehörde innert 20 Tagen seit Eingang eine angemessene Frist zur Vervollständigung oder Verbesserung des Baugesuchs.
+
+<sup>3</sup> Wird das Gesuch innert der angesetzten Frist nicht vervollständigt oder verbessert, gilt es als zurückgezogen.
+
+#### Art. 79 Bauentscheid <a id="art-79"></a>
+
+<sup>1</sup> Vorhaben werden bewilligt, wenn sie den bau- und planungsrechtlichen sowie weiteren, im Bewilligungsverfahren zu prüfenden Vorschriften entsprechen.
+
+#### Art. 80 Baukontrolle <a id="art-80"></a>
+
+<sup>1</sup> Die zuständige Gemeindebehörde prüft die Ausführung des Vorhabens auf Übereinstimmung mit den Bewilligungen und den genehmigten Plänen. Sie kann Dritte mit den erforderlichen Kontrollen beauftragen.
+
+<sup>2</sup> Wo kantonale Bewilligungen überwacht werden müssen, leitet die zuständige Gemeindebehörde die Meldung des Baubeginns sowie die bei Kontrollen festgestellten Abweichungen an die zuständigen kantonalen Behörden weiter. Die kantonalen Behörden sind ebenfalls befugt, ihre Bewilligungen zu überprüfen.
+
+<sup>3</sup> Brandschutzauflagen werden in jedem Fall durch die Brandschutzbehörde kontrolliert.
+
+<sup>4</sup> Die Ergebnisse der Baukontrolle sind schriftlich festzuhalten.
+
+#### Art. 81 Kontrollpflichtige Baustadien <a id="art-81"></a>
+
+<sup>1</sup> Die Bewilligungsbehörden legen in ihren Bewilligungen fest, welche Baustadien zur Kontrolle anzuzeigen sind. Der Regierungsrat bestimmt die Baustadien, die auf jeden Fall angezeigt werden müssen.
+
+<sup>2</sup> Die Kontrollen erfolgen so kurzfristig, dass der Bauablauf nicht verzögert wird. Nach Behebung gerügter Mängel ist für die Nachkontrolle erneut Anzeige zu machen.
+
+### 3.4. Durchführung der Koordination
+
+#### Art. 82 Leitverfahren <a id="art-82"></a>
+
+<sup>1</sup> Leitverfahren ist das Baubewilligungsverfahren oder das nach der Umweltschutzgesetzgebung massgebliche Verfahren, wenn für die Verwirklichung des Vorhabens eine Umweltverträglichkeitsprüfung durchzuführen ist.
+
+<sup>2</sup> In den verbleibenden Fällen ist dasjenige Verfahren Leitverfahren, welches am frühesten eine umfassende Prüfung ermöglicht.
+
+<sup>3</sup> Sofern nicht das Baubewilligungsverfahren das Leitverfahren ist, bestimmt die zentrale kantonale Stelle zuhanden der Verfahrensbeteiligten und betroffenen Behörden das Leitverfahren und die für die Leitung des Verfahrens zuständige Stelle.
+
+<sup>4</sup> Bestehen Unstimmigkeiten bezüglich des Leitverfahrens und können sich die beteiligten Stellen nicht einigen, entscheidet der Regierungsrat abschliessend.
+
+<sup>5</sup> Vorbehalten bleiben bundesrechtliche Vorschriften, welche die Koordinationsaufgabe einer bestimmten kantonalen oder eidgenössischen Behörde übertragen.
+
+#### Art. 83 Kommunale Leitbehörde <a id="art-83"></a>
+
+<sup>1</sup> Ist die Leitbehörde eine Behörde der Gemeinde und zeigt sich, dass zur Verwirklichung des Vorhabens kantonale Verfügungen oder Verfügungen des Bundes erforderlich sind, leitet die Leitbehörde das Gesuch an die zentrale kantonale Stelle weiter.
+
+<sup>2</sup> Die zentrale kantonale Stelle sorgt dafür, dass die erforderlichen kantonalen Bewilligungen und Zustimmungen gesammelt, koordiniert und gesamthaft der zuständigen kommunalen Leitbehörde weiter geleitet werden. Sie sorgt zudem für die Abstimmung des Vorgehens zwischen der kommunalen Leitbehörde und den einzubeziehenden Bundesbehörden.
+
+<sup>3</sup> Die kommunale Leitbehörde sichtet diese Verfügungen und Stellung nahmen und vergleicht sie mit jenen, die sie selbstständig treffen kann. Zeigen sich Widersprüche, nimmt sie mit der zentralen kantonalen Stelle Verbindung auf, um die Widersprüche zu beseitigen.
+
+<sup>4</sup> Die gesetzliche Zuständigkeitsordnung bleibt unberührt.
+
+#### Art. 84 Zentrale kantonale Stelle <a id="art-84"></a>
+
+<sup>1</sup> Die zentrale kantonale Stelle sorgt für die formelle und materielle Koordination auf Stufe Kanton und mit dem Bund.
+
+<sup>2</sup> Stellt sie Widersprüche fest, versucht sie, diese im direkten Kontakt mit den betroffenen Stellen zu bereinigen. Sofern sich dies als notwendig erweist, lädt sie die entsprechenden Stellen zu einem Einigungsgespräch ein und sucht nach einer einvernehmlichen Lösung, die allen Vorschriften entspricht.
+
+<sup>3</sup> Lassen sich die Widersprüche nicht bereinigen, entscheidet das zuständige Departement.
+
+#### Art. 85 Eröffnung koordinierte Einzelentscheide <a id="art-85"></a>
+
+<sup>1</sup> Sind die erforderlichen Verfügungen und Stellungnahmen inhaltlich koordiniert, eröffnet die Leitbehörde diese dem Gesuchsteller gleichzeitig und mit einer einheitlichen Rechtsmittelbelehrung.
+
+<sup>2</sup> Die Leitbehörde setzt die beteiligten Behörden und Fachstellen gleichzeitig in Kenntnis.
+
+#### Art. 86 Gebühren <a id="art-86"></a>
+
+<sup>1</sup> Die beteiligten Stellen und Behörden stellen die Gebührenrechnung der Leitbehörde zu.
+
+<sup>2</sup> Diese eröffnet alle Gebührenforderungen gemeinsam und gleichzeitig.
+
+## 4. Schlussbestimmungen
+
+### Art. 87 Regierungsrätliche Vorschriften <a id="art-87"></a>
+
+<sup>1</sup> Der Regierungsrat kann weitere Vorschriften erlassen, die sich in den Bereichen Bausicherheit und Baugesundheit als notwendig erweisen. Er kann Normen von Fachorganisationen für verbindlich erklären.
+
+### Art. 88 Übergangsbestimmungen <a id="art-88"></a>
+
+<sup>1</sup> Regelungen der Gemeinde, die den unmittelbar anwendbaren Bestimmungen dieser Verordnung widersprechen, sind mit ihrem Inkrafttreten aufgehoben.
+
+<sup>2</sup> Als unmittelbar anwendbar gelten:
+
+- a. die Bestimmungen über die Behandlungsfristen (Art. 1–4),
+- b. die Bestimmungen zum materiellen Baurecht (Art. 64–72),
+- c. die Bestimmungen zum formellen Baurecht (Art. 73–81),
+- d. die Durchführung der Koordination (Art. 82–86).
+
+### Art. 89 Aufhebung bisherigen Rechts <a id="art-89"></a>
+
+<sup>1</sup> Die Bauverordnung vom 6. Juni 1989 und die Verordnung vom 26. April 1989 über Bauten ausserhalb der Bauzone werden aufgehoben.
+
+### Art. 90 Inkrafttreten <a id="art-90"></a>
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.
+
+In Kraft ab 1. Juli 2011[^footer-1]
+
+SBE XII/1 31
+
+[^footer-1]: B RR vom 7. Juni 2011
+
+## Anhänge
+
+- [Anhang 1: Anhang: Erläuterungen und Skizzen zu den Begriffsbestimmungen (Art. 31–63)](https://gesetze.gl.ch/api/annex_document_dictionaries/52)
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 23.02.2011 | 01.07.2011 | Erlass | Erstfassung | SBE XII/1 31 |
