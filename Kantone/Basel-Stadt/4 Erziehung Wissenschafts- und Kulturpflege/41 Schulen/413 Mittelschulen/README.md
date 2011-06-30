@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [413.310](413.310%20Verordnung%20betreffend%20die%20Promotion%20und%20Leistungsbeurteilung%E2%80%A6%20%28Lernbeurteilungsverordnung%20WBS%29.md) | Verordnung betreffend die Promotion und Leistungsbeurteilung an der Weiterbildungsschule | Lernbeurteilungsverordnung WBS | 2005-01-01 | 2010-08-09 |
 | [413.400](413.400%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20die%20Br%C3%BCckenangebote%20%28Aufnahmeverordnung%20Br%C3%BCckenangebote%29.md) | Verordnung über die Aufnahme in die Brückenangebote | Aufnahmeverordnung Brückenangebote | 2005-08-15 | 2010-01-01 |
 | [413.410](413.410%20Verordnung%20%C3%BCber%20die%20Lernbeurteilung%20und%20die%20Berichte%20%C3%BCber%20das%20Lern%E2%80%A6%20%28Beurteilungsverordnung%20WBS%20II%29.md) | Verordnung über die Lernbeurteilung und die Berichte über das Lern-, Arbeits- und Sozialverhalten der Weiterbildungsschule II/Brückenangebote | Beurteilungsverordnung WBS II | 2000-08-14 | 2009-12-03 |
-| [413.500](413.500%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Verkehrsschule%20%28Aufnahmeverordnung%20VS%29.md) | Verordnung über die Aufnahmebedingungen der Verkehrsschule | Aufnahmeverordnung VS | 2005-08-15 | 2009-12-03 |
 | [413.510](413.510%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20VS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Verkehrsschule | Promotionsverordnung VS | 2000-08-14 | 2010-02-07 |
 | [413.520](413.520%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20der%20Verkehrsschule%20%28Diplompr%C3%BCfungen%20VS%29.md) | Reglement über die Diplomprüfungen der Verkehrsschule | Diplomprüfungen VS | 2000-01-01 | 2010-02-07 |
 | [413.610](413.610%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Fachmaturit%C3%A4tsschule%20%28Aufnahmeverordnung%20FMS%29.md) | Verordnung über die Aufnahmebedingungen der Fachmaturitätsschule | Aufnahmeverordnung FMS | 2005-08-15 | 2009-12-03 |
