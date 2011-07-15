@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
+![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [331.42](331.42%20Regierungsbeschluss%20%C3%BCber%20die%20Spitalliste%20f%C3%BCr%20Kinder-%20und%20Jugendpsychiatrie.md) | Regierungsbeschluss über die Spitalliste für Kinder- und Jugendpsychiatrie |  | 2003-01-01 | 2003-01-01 |
 | [331.501](331.501%20Regierungsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20regionalen%20Anschlussvertrags%20der%20Ostschweizer%20Kantone%E2%80%A6.md) | Regierungsbeschluss über die Genehmigung des regionalen Anschlussvertrags der Ostschweizer Kantone zum nationalen Rahmenvertrag TARMED zwischen den Ärztegesellschaften der Kantone St.Gallen, Thurgau, Appenzell AI / AR, Schaffhausen und Glarus und santésuisse - Die Schweizer Krankenversicherer |  | 2004-01-01 | 2007-01-01 |
 | [331.502](331.502%20Regierungsbeschluss%20%C3%BCber%20den%20Tarifvertrag%20%C3%BCber%20den%20Taxpunktwert%20zu%20TARMED%E2%80%A6.md) | Regierungsbeschluss über den Tarifvertrag über den Taxpunktwert zu TARMED zwischen der Vertragsgemeinschaft der öffentlichen und öffentlich subventionierten Spitäler und Kliniken und santésuisse - Die Schweizer Krankenversicherer |  | 2006-01-01 | 2011-01-01 |
-| [331.504](331.504%20Regierungsbeschluss%20%C3%BCber%20die%20Festsetzung%20des%20TARMED-Starttaxpunktwertes%20f%C3%BCr%20Verg%C3%BCtungen%E2%80%A6.md) | Regierungsbeschluss über die Festsetzung des TARMED-Starttaxpunktwertes für Vergütungen der Krankenversicherer für ambulante ärztliche Leistungen der Klinik Stephanshorn |  | 2004-01-01 | 2004-01-01 |
 | [331.511](331.511%20Regierungsratsbeschluss%20zu%20Vertrag%20und%20Tarif%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20anerkannten%20Krankenkassen%E2%80%A6.md) | Regierungsratsbeschluss zu Vertrag und Tarif über die Vergütungen der anerkannten Krankenkassen für die Leistungen der Chiropraktoren |  | 1996-06-01 | 1996-06-01 |
 | [331.511.1](331.511.1%20Regierungsratsbeschluss%20zu%20Vertrag%20und%20Tarif%20%C3%BCber%20%C3%A4rztliche%20Leistungen%20f%C3%BCr%20Krankenkassen%20im%20Kanton%E2%80%A6.md) | Regierungsratsbeschluss zu Vertrag und Tarif über ärztliche Leistungen für Krankenkassen im Kanton St.Gallen |  | 1991-09-01 | 1991-09-01 |
 | [331.511.2](331.511.2%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenkassen%20f%C3%BCr%20kassenpflichtige%20zahn%C3%A4rztliche%E2%80%A6.md) | Regierungsratsbeschluss über die Vergütungen der Krankenkassen für kassenpflichtige zahnärztliche Behandlungen |  | 1991-09-01 | 1991-09-01 |
