@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [234.031](234.031%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-05-12 | 2005-05-12 |
 | [234.11](234.11%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20das%20Neu-Technikum%20Buchs.md) | Grossratsbeschluss über den Beitritt zur Vereinbarung über das Neu-Technikum Buchs |  | 1968-02-19 | 1968-02-19 |
 | [234.110](234.110%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Nachtrag%20zur%20Vereinbarung%20%C3%BCber%20das%20Neu-Technikum%20Buchs.md) | Grossratsbeschluss über den Beitritt zum Nachtrag zur Vereinbarung über das Neu-Technikum Buchs |  | 2002-01-01 | 2002-01-01 |
+| [234.110.10](234.110.10%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20zwischen%20den%20Tr%C3%A4gern%20der%20Hochschule%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Vereinbarung zwischen den Trägern der Hochschule für Technik Buchs (NTB) über die Finanzierung der Erneuerungsinvestitionen an der NTB |  | 2011-07-16 | 2011-07-16 |
 | [234.111](234.111%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20Buchs.md) | Vereinbarung über die Hochschule für Technik Buchs |  | 2002-07-01 | 2002-07-01 |
 | [234.112](234.112%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Landes%20Vorarlberg%20am%20Neu-Technikum%20Buchs.md) | Vereinbarung über die Beteiligung des Landes Vorarlberg am Neu-Technikum Buchs |  | 1977-01-01 | 1977-01-01 |
 | [234.12](234.12%20Beschluss%20des%20Technikumsrates%20des%20Neu-Technikums%20Buchs%20betreffend%20anzuwendende%E2%80%A6.md) | Beschluss des Technikumsrates des Neu-Technikums Buchs betreffend anzuwendende Verfahrensvorschriften |  | 1992-05-19 | 1992-05-19 |
