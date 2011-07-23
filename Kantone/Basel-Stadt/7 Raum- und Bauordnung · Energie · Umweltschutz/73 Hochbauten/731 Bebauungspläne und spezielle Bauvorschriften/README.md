@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 68](https://img.shields.io/badge/Erlasse-68-A3261F)
+![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
 
 ## Erlasse
 
@@ -74,5 +74,6 @@
 | [731.150.194](731.150.194%20Bebauungsplan%20194%20-%20Basel%20St.%20Alban-Vorstadt-Dufourstrasse-Burghof-Areal%20%28BP%20194%29.md) | Bebauungsplan 194: Basel St. Alban-Vorstadt / Dufourstrasse / Burghof-Areal | BP 194 | 2011-01-02 | 2011-01-02 |
 | [731.150.196](731.150.196%20Bebauungsplan%20196%20-%20Basel%20Heuwaage%20%28BP%20196%29.md) | Bebauungsplan 196: Basel Heuwaage | BP 196 | 2011-04-03 | 2011-04-03 |
 | [731.150.197](731.150.197%20Bebauungsplan%20197%20-%20Basel%20St.%20Jakob-Strasse-Singerstrasse-Zeughausstrasse-Areal%20City%20Gate%20%28BP%20197%29.md) | Bebauungsplan 197: Basel St. Jakob-Strasse / Singerstrasse / Zeughausstrasse / Areal City Gate | BP 197 | 2011-06-26 | 2011-06-26 |
+| [731.150.198](731.150.198%20Bebauungsplan%20198%20-%20Basel%20Altes%E2%80%A6%20%28BP%20198%29.md) | Bebauungsplan 198: Basel Altes Kinderspital-Areal / Alemannengasse / Burgweg / Schaffhauserrheinweg / Römergasse | BP 198 | 2011-07-24 | 2011-07-24 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
