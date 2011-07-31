@@ -4,45 +4,26 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2010-01-01"
+version_date: "2011-08-01"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
 source_format: "pdf"
 ---
 
-# Erlasstitel Finanzausgleichsgesetz (FAG)
-
-SGS-Nr.
-
-GS-Nr. 36.1176
-
-Erlassdatum 25. Juni 2009
-
-In Kraft seit 1. Januar 2010
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-
 1
 
-## Finanzausgleichsgesetz (FAG)
+# Finanzausgleichsgesetz (FAG)
 
-Vom 25. Juni 2009[^finanzausgleichsgesetz_fag-1]
+Vom 25. Juni 2009[^preamble-1]
 
-GS 36.1176
+GS 36.1176 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Kantons-
 
 <sup>2</sup> verfassung vom 17. Mai 1984 , beschliesst:
 
-[^finanzausgleichsgesetz_fag-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
+[^preamble-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
 
 ## A. Allgemeine Bestimmung
 
@@ -172,6 +153,24 @@ c. der zweifachen Anzahl der Schülerinnen und Schüler mit besonderer Indikatio
 
 <sup>3</sup> Die Summe der auszurichtenden Beiträge beträgt 20% der Summe der gemäss den §§ 11-14 berechneten Abgeltungen. Die für diese Abgeltungen auszurichtenden Beiträge werden anteilsmässig vermindert. 5
 
+bis [^art_15-1]
+
+[^art_15-1]: Ergänzung vom 10. Februar 2011 (GS 37.509), in Kraft seit 1. August 2011.
+
+## C . Kompensationsleistung
+
+### § 15a[^art_15a-1] Leistung der Einwohnergemeinden <a id="art-15a"></a>
+
+<sup>1</sup> Zur Kompensation von Aufgabenverschiebungen leisten die Einwohnergemeinden dem Kanton
+
+a. im Jahr 2011 5'586'250 Fr.,
+
+b. in den folgenden Jahren je 13'407'000 Fr.
+
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+
+[^art_15a-1]: Ergänzung vom 10. Februar 2011 (GS 37.509), in Kraft seit 1. August 2011.
+
 ## D. Schlussbestimmungen
 
 ### § 16 Änderung des Gesetzes über den öffentlichen Verkehr <a id="art-16"></a>
@@ -204,5 +203,27 @@ Das Finanzausgleichsgesetz vom 5. Juni 2003[^art_19-1] wird aufgehoben.
 ### § 20 Inkrafttreten <a id="art-20"></a>
 
 Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
+
+## Vademekum
+
+## Erlasstitel Finanzausgleichsgesetz (FAG)
+
+SGS-Nr. 185
+
+GS-Nr. 36.1176
+
+Erlassdatum 25. Juni 2009
+
+In Kraft seit 1. Januar 2010
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 10.02.2011 | 37.505 | 01.08.2011 | wg. Übernahme Sek-schulbauten |
 
 <sup>2</sup> GS 29.276, SGS 100
