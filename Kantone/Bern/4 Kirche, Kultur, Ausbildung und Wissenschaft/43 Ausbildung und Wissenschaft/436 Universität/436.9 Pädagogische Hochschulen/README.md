@@ -2,17 +2,21 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [436.91](436.91%20Gesetz%20%C3%BCber%20die%20deutschsprachige%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die deutschsprachige Pädagogische Hochschule | PHG | 2005-09-01 | 2011-02-01 |
-| [436.911](436.911%20Verordnung%20%C3%BCber%20die%20deutschsprachige%20P%C3%A4dagogische%20Hochschule%20%28PHV%29.md) | Verordnung über die deutschsprachige Pädagogische Hochschule | PHV | 2006-09-01 | 2009-01-01 |
-| [436.911.0](436.911.0%20Statut%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule%20%28PHSt%29.md) | Statut der deutschsprachigen Pädagogischen Hochschule | PHSt | 2005-09-01 | 2010-01-01 |
+| [436.91](436.91%20Gesetz%20%C3%BCber%20die%20deutschsprachige%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die deutschsprachige Pädagogische Hochschule | PHG | 2005-09-01 | 2011-08-01 |
+| [436.911](436.911%20Verordnung%20%C3%BCber%20die%20deutschsprachige%20P%C3%A4dagogische%20Hochschule%20%28PHV%29.md) | Verordnung über die deutschsprachige Pädagogische Hochschule | PHV | 2006-09-01 | 2011-08-01 |
+| [436.911.0](436.911.0%20Statut%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule%20%28PHSt%29.md) | Statut der deutschsprachigen Pädagogischen Hochschule | PHSt | 2005-09-01 | 2011-08-01 |
 | [436.911.10](436.911.10%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Praxislehrkr%C3%A4ften%20mit%20Grundauftrag%20f%C3%BCr%20die%20gleichzeitige%E2%80%A6.md) | Reglement vom 13. Dezember 2005 über die Entschädigung von Praxislehrkräften mit Grundauftrag für die gleichzeitige Betreuung von mehreren Studierenden sowie für die teilzeitliche Betreuung von Studierenden |  | 2005-12-13 | 2005-12-13 |
+| [436.911.12](436.911.12%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Weiterbildungsangebote%20f%C3%BCr%20Lehrkr%C3%A4fte%20und%20Dritte.md) | Reglement vom 19. September 2006 über die Gebühren für die Weiterbildungsangebote für Lehrkräfte und Dritte |  | 2006-09-19 | 2011-08-01 |
 | [436.911.13](436.911.13%20Reglement%20%C3%BCber%20die%20Delegation%20von%20Personalbefugnissen%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement vom 26. September 2006 über die Delegation von Personalbefugnissen der deutschsprachigen Pädagogischen Hochschule |  | 2006-09-26 | 2007-01-01 |
+| [436.911.15](436.911.15%20Studienreglement%20f%C3%BCr%20die%20Weiterbildungslehrg%C3%A4nge%20Certificates%20of%20Advanced%20Studies%20%28CAS%29%E2%80%A6%20%28DAS%29.md) | Studienreglement vom 1. Juni 2010 für die Weiterbildungslehrgänge Certificates of Advanced Studies (CAS) und Diplomas of Advanced Studies (DAS) |  | 2010-06-01 | 2011-08-01 |
+| [436.911.17](436.911.17%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Dienstleistungen%20f%C3%BCr%20Dritte%20sowie%20die%20Kanzlei%E2%80%A6.md) | Reglement über die Gebühren für die Dienstleistungen für Dritte sowie die Kanzlei- und Bearbeitungsgebühren der deutschsprachigen Pädagogischen Hochschule |  | 2011-05-27 | 2011-08-01 |
+| [436.911.18](436.911.18%20Studienreglement%20f%C3%BCr%20den%20Weiterbildungslehrgang%20Master%20of%20Advanced%20Studies%20%28MAS%29%E2%80%A6.md) | Studienreglement vom 29. Juni 2009 für den Weiterbildungslehrgang Master of Advanced Studies (MAS) in Bildungsmanagement sowie für die Certificates of Advanced Studies (CAS) in Schulen leiten und führen und in Schul- und Qualitätsentwicklung und das Diploma of Advanced Studies (DAS) in Schulleitung |  | 2009-06-29 | 2011-08-01 |
 | [436.911.2](436.911.2%20Reglement%20%C3%BCber%20den%20Lehrauftrag%20der%20Dozierenden%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über den Lehrauftrag der Dozierenden der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
 | [436.911.3](436.911.3%20Reglement%20%C3%BCber%20die%20Funktionszulagen%20f%C3%BCr%20Dozierende%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Funktionszulagen für Dozierende der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
 | [436.911.9](436.911.9%20Reglement%20%C3%BCber%20die%20Rekurskommission%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Rekurskommission der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
