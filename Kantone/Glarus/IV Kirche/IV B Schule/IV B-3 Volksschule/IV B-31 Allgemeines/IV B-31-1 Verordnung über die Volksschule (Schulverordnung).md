@@ -4,36 +4,30 @@ nr: "IV B/31/1"
 title: "Verordnung über die Volksschule"
 short: "Schulverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.31.1"
-version_date: "2010-08-01"
+version_date: "2011-08-01"
 type: "Dekret"
 adopted: "2009-12-23"
 in_force_since: "2004-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung über die Volksschule
 
-# IV B/31/1
-
-1995
-
-## Verordnung über die Volksschule
-
-(Vom 23. Dezember 2009)
+Vom 23.12.2009 (Stand 01.08.2011)
 
 Der Landrat,
 
-gestützt auf die Artikel 25, 43, 104, 105 und 115 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^verordnung_über_die_volksschule-1],
+gestützt auf die Artikel 25, 43, 104, 105 und 115 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^preamble-1],
 
 verordnet:
 
-[^verordnung_über_die_volksschule-1]: GS IV B/1/3 1.7. 2010–35
+[^preamble-1]: GS IV B/1/3
 
-### Art. 1 I. Allgemeine Bestimmungen <a id="art-1"></a>
+## 1. Allgemeine Bestimmungen
 
-Zweck
+### Art. 1 Zweck <a id="art-1"></a>
 
-Diese Verordnung regelt organisatorische Belange der Volksschule und die Sonderschulung.
+<sup>1</sup> Diese Verordnung regelt organisatorische Belange der Volksschule und die Sonderschulung.
 
 ### Art. 2 Lektionsdauer <a id="art-2"></a>
 
@@ -43,15 +37,13 @@ Diese Verordnung regelt organisatorische Belange der Volksschule und die Sonders
 
 ### Art. 3 Wöchentliche Unterrichtszeit der Lernenden <a id="art-3"></a>
 
-Der Regierungsrat legt die Anzahl der Lektionen pro Klasse fest und bestimmt den minimalen Umfang des Halbklassenunterrichts.
+<sup>1</sup> Der Regierungsrat legt die Anzahl der Lektionen pro Klasse fest und bestimmt den minimalen Umfang des Halbklassenunterrichts.
 
 ### Art. 4 Stundenplan <a id="art-4"></a>
 
 <sup>1</sup> Auf der Kindergarten- und der Primarstufe wird am Morgen in Blöcken zu vier Lektionen unterrichtet oder der Unterrichtsbetrieb wird durch ein betreutes Angebot ergänzt. Findet der Unterricht am Nachmittag statt, so ist er in Blöcken von mindestens zwei Lektionen zu erteilen.
 
 <sup>2</sup> Die Schulleitung ist für den Stundenplan verantwortlich und sorgt für dessen Festlegung bis Ende Mai. Auf der Sekundarstufe I dürfen im obligatorischen Teil des Unterrichts nicht mehr als neun Lektionen pro Tag unterrichtet werden.
-
-## IV B/31/1
 
 ### Art. 5 Wöchentliche Unterrichtszeit der Lehrpersonen <a id="art-5"></a>
 
@@ -63,23 +55,20 @@ Der Regierungsrat legt die Anzahl der Lektionen pro Klasse fest und bestimmt den
 
 ### Art. 6 Klassengrössen <a id="art-6"></a>
 
-<sup>1</sup> Die Klassengrösse beträgt auf den folgenden Stufen minimal maximal
+<sup>1</sup> Die Klassengrösse beträgt auf den folgenden Stufen
 
-| a. im Kindergarten | 16 | 24 |
-|---|---|---|
-
-b. auf der Primarstufe
-
-| 1-klassige Abteilungen | 16 | 24 |
-|---|---|---|
-| 2-klassige Abteilungen | 16 | 22 |
-| mehr als 2-klassige Abteilungen | Beurteilung im Einzelfall |
-| Einführungsklassen | 8 | 14 |
-| Kleinklassen | 8 | 14 |
-| c. auf der Sekundarstufe I Kleinklassen | 8 | 14 |
-| Oberschule | 12 | 16 |
-| Realschule | 16 | 22 |
-| Sekundarschule | 16 | 24 |
+- a. im Kindergarten: minimal 16, maximal 24
+- b. auf der Primarstufe
+  - 1. 1-klassige Abteilungen: minimal 16, maximal 24
+  - 2. 2-klassige Abteilungen: minimal 16, maximal 22
+  - 3. mehr als 2-klassige Abteilungen: Beurteilung im Einzelfall
+  - 4. Einführungsklassen: minimal 8, maximal 14
+  - 5. Kleinklassen: minimal 8, maximal 14
+- c. auf der Sekundarstufe I
+  - 1. Kleinklassen: minimal 8, maximal 14
+  - 2. Oberschule: minimal 12, maximal 16
+  - 3. Realschule: minimal 16, maximal 22
+  - 4. Sekundarschule: minimal 16, maximal 24
 
 <sup>2</sup> Wird eine Klasse durch integrativen Unterricht besonders belastet, ist die maximale Klassengrösse angemessen zu reduzieren.
 
@@ -91,25 +80,31 @@ b. auf der Primarstufe
 
 <sup>1</sup> Werden Kinder schulpflichtig, so treten sie grundsätzlich in den Kindergarten ein.
 
-## IV B/31/1
-
 <sup>2</sup> Die Schulkommission kann über den Zeitpunkt des Eintritts abweichend entscheiden, wenn der Entwicklungsstand des Kindes dies erfordert.
 
 <sup>3</sup> Ein Gesuch der Erziehungsberechtigten im Sinne von Artikel 43 Absatz 2 Bildungsgesetz ist bei der Schulleitung einzureichen. Diese veranlasst allenfalls nötige Abklärungen und stellt der Schulkommission sodann Antrag.
 
 <sup>4</sup> Falls die geografischen Verhältnisse dies erfordern, kann die Schulkommission Kinder auf Gesuch der Erziehungsberechtigten vom ersten Jahr der Schulpflicht ganz oder teilweise dispensieren.
 
-## II. Sonderschulung
+## 2. Sonderschulung
 
-### 1. Grundsätze
+### 2.1. Grundsätze
 
 #### Art. 8 Anspruch <a id="art-8"></a>
 
-Kinder und Jugendliche ab Geburt bis zum vollendeten 20. Lebensjahr haben unter folgenden Voraussetzungen ein Recht auf angemessene sonderpädagogische Massnahmen: a. vor der Einschulung: wenn festgestellt wird, dass ihre Entwicklung eingeschränkt oder gefährdet ist oder sie dem Unterricht in der Regelschule ohne spezifische Unterstützung nicht werden folgen können; b. während der obligatorischen Schulzeit: wenn festgestellt wird, dass sie in ihren Entwicklungs- und Bildungsmöglichkeiten so stark beeinträchtigt sind, dass sie dem Unterricht in der Regelschule ohne spezifische Unterstützung nicht beziehungsweise nicht mehr folgen können oder wenn ein anderer besonderer Bildungsbedarf festgestellt worden ist.
+<sup>1</sup> Kinder und Jugendliche ab Geburt bis zum vollendeten 20. Lebensjahr haben unter folgenden Voraussetzungen ein Recht auf angemessene sonderpädagogische Massnahmen:
+
+- a. vor der Einschulung: wenn festgestellt wird, dass ihre Entwicklung eingeschränkt oder gefährdet ist oder sie dem Unterricht in der Regelschule ohne spezifische Unterstützung nicht werden folgen können;
+- b. während der obligatorischen Schulzeit: wenn festgestellt wird, dass sie in ihren Entwicklungs- und Bildungsmöglichkeiten so stark beeinträchtigt sind, dass sie dem Unterricht in der Regelschule ohne spezifische Unterstützung nicht beziehungsweise nicht mehr folgen können oder wenn ein anderer besonderer Bildungsbedarf festgestellt worden ist.
 
 #### Art. 9 Verstärkte Massnahmen <a id="art-9"></a>
 
-Verstärkte Massnahmen im Sinne von Artikel 25 Absatz 3 Bildungsgesetz zeichnen sich durch einzelne oder alle der folgenden Merkmale aus: a. lange Dauer, b. hohe Intensität, c. hoher Spezialisierungsgrad der Fachpersonen, sowie d. einschneidende Konsequenzen auf den Alltag, das soziale Umfeld oder den Lebenslauf des Kindes oder des Jugendlichen.
+<sup>1</sup> Verstärkte Massnahmen im Sinne von Artikel 25 Absatz 3 Bildungsgesetz zeichnen sich durch einzelne oder alle der folgenden Merkmale aus:
+
+- a. lange Dauer,
+- b. hohe Intensität,
+- c. hoher Spezialisierungsgrad der Fachpersonen, sowie
+- d. einschneidende Konsequenzen auf den Alltag, das soziale Umfeld oder den Lebenslauf des Kindes oder des Jugendlichen.
 
 #### Art. 10 Abklärungsstelle <a id="art-10"></a>
 
@@ -117,13 +112,11 @@ Verstärkte Massnahmen im Sinne von Artikel 25 Absatz 3 Bildungsgesetz zeichnen 
 
 <sup>2</sup> Sie erfüllt zusätzliche Beratungsaufgaben und unterstützt die Regelschulen bei der Prävention.
 
-## IV B/31/1
+#### Art. 11 Aufgaben von Kanton und Gemeinden <a id="art-11"></a>
 
-### Art. 11 Aufgaben von Kanton und Gemeinden <a id="art-11"></a>
+<sup>1</sup> Die Gemeinden sind für die Förderangebote gemäss den Artikeln 48-51 Bildungsgesetz und den darauf basierenden Bestimmungen des Regierungsrates verantwortlich, der Kanton ist für den Bereich der verstärkten Massnahmen sowie für die Zeit vor der Einschulung zuständig.
 
-Die Gemeinden sind für die Förderangebote gemäss den Artikeln 48–51 Bildungsgesetz und den darauf basierenden Bestimmungen des Regierungsrates verantwortlich, der Kanton ist für den Bereich der verstärkten Massnahmen sowie für die Zeit vor der Einschulung zuständig.
-
-### 2. Verfahren bei verstärkten Massnahmen
+### 2.2. Verfahren bei verstärkten Massnahmen
 
 #### Art. 12 Abklärungsverfahren <a id="art-12"></a>
 
@@ -135,7 +128,7 @@ Die Gemeinden sind für die Förderangebote gemäss den Artikeln 48–51 Bildung
 
 #### Art. 13 Abklärungsverfahren im Vorschulbereich <a id="art-13"></a>
 
-Für die Zeit vor der Schulpflicht können die Erziehungsberechtigten oder involvierte Fachpersonen direkt an eine vom Departement zugelassene Abklärungsstelle gelangen. Die Fachstelle führt darüber eine Liste.
+<sup>1</sup> Für die Zeit vor der Schulpflicht können die Erziehungsberechtigten oder involvierte Fachpersonen direkt an eine vom Departement zugelassene Abklärungsstelle gelangen. Die Fachstelle führt darüber eine Liste.
 
 #### Art. 14 Entscheid; Durchführung der Massnahmen <a id="art-14"></a>
 
@@ -143,29 +136,34 @@ Für die Zeit vor der Schulpflicht können die Erziehungsberechtigten oder invol
 
 <sup>2</sup> Die Zweckmässigkeit der angeordneten Massnahmen ist periodisch zu überprüfen.
 
-<sup>3</sup> Erweisen sich verstärkte Massnahmen als nicht oder nicht mehr nötig, so kann die Fachstelle die Lernenden wieder in die Zuständigkeit der Schul - leitung der Regelschule verweisen.
+<sup>3</sup> Erweisen sich verstärkte Massnahmen als nicht oder nicht mehr nötig, so kann die Fachstelle die Lernenden wieder in die Zuständigkeit der Schulleitung der Regelschule verweisen.
 
 #### Art. 15 Wahl der Durchführungsstelle <a id="art-15"></a>
 
-Die Fachstelle weist die Durchführung der Massnahmen einem kantonalen, nötigenfalls auch einem ausserkantonalen Kompetenzzentrum dann zu,
+<sup>1</sup> Die Fachstelle weist die Durchführung der Massnahmen einem kantonalen, nötigenfalls auch einem ausserkantonalen Kompetenzzentrum dann zu, wenn eine integrative Sonderschulungsform nicht genügend wäre oder nur mit unverhältnismässigem Aufwand verwirklicht werden könnte.
 
-## IV B/31/1
+#### Art. 16 Massnahmen aus nichtschulischen Gründen <a id="art-16"></a>
 
-wenn eine integrative Sonderschulungsform nicht genügend wäre oder nur mit unverhältnismässigem Aufwand verwirklicht werden könnte.
+<sup>1</sup> Werden schulpflichtige Kinder oder Jugendliche von weiteren Amtsstellen aufgrund des Kindes- und Erwachsenenschutzes, jugendstrafrechtlicher oder aus anderen nichtschulischen Gründen in einer Institution platziert, so richten sich Rechte und Pflichten der Beteiligten sowie die Finanzierung dieser Massnahme nach den dafür anwendbaren spezialgesetzlichen Bestimmungen. Über die allfällige Abgeltung der Kosten der Beschulung einigen sich die betroffenen kantonalen Departemente untereinander.
 
-### Art. 16 Massnahmen aus nichtschulischen Gründen <a id="art-16"></a>
-
-Werden schulpflichtige Kinder oder Jugendliche von weiteren Amtsstellen aufgrund vormundschaftlicher, jugendstrafrechtlicher oder aus anderen nichtschulischen Gründen in einer Institution platziert, so richten sich Rechte und Pflichten der Beteiligten sowie die Finanzierung dieser Mass - nahme nach den dafür anwendbaren spezialgesetzlichen Bestimmungen. Über die allfällige Abgeltung der Kosten der Beschulung einigen sich die betroffenen kantonalen Departemente untereinander.
-
-### 3. Durchführungsstellen
+### 2.3. Durchführungsstellen
 
 #### Art. 17 Kompetenzzentren <a id="art-17"></a>
 
-Als öffentliche Schulen gemäss Artikel 8 Bildungsgesetz werden anerkannt: a. Schule an der Linth, b. Heilpädagogisches Zentrum Glarnerland.
+<sup>1</sup> Als öffentliche Schulen gemäss Artikel 8 Bildungsgesetz werden anerkannt:
+
+- a. Schule an der Linth,
+- b. Heilpädagogisches Zentrum Glarnerland.
 
 #### Art. 18 Leistungsaufträge <a id="art-18"></a>
 
-<sup>1</sup> Die Leistungsaufträge mit den Kompetenzzentren gemäss Artikel 115 Absatz 3 Bildungsgesetz regeln insbesondere: a. das Angebot und die Grundzüge der Organisation der Schule, b. die Anforderungen an die Ausbildung der Lehrpersonen sowie deren Besoldung, c. die Rechnungslegung und Berichterstattung, d. das Verfahren zur jährlichen Festlegung der Schülerpauschalen, e. die Qualitätssicherung.
+<sup>1</sup> Die Leistungsaufträge mit den Kompetenzzentren gemäss Artikel 115 Absatz 3 Bildungsgesetz regeln insbesondere:
+
+- a. das Angebot und die Grundzüge der Organisation der Schule,
+- b. die Anforderungen an die Ausbildung der Lehrpersonen sowie deren Besoldung,
+- c. die Rechnungslegung und Berichterstattung,
+- d. das Verfahren zur jährlichen Festlegung der Schülerpauschalen,
+- e. die Qualitätssicherung.
 
 <sup>2</sup> Das Departement kann mit weiteren Institutionen Vereinbarungen für ergänzende Leistungen treffen.
 
@@ -177,23 +175,21 @@ Als öffentliche Schulen gemäss Artikel 8 Bildungsgesetz werden anerkannt: a. S
 
 <sup>3</sup> Die notwendigen Transportkosten sind gesondert abzurechnen.
 
-## IV B/31/1
-
 <sup>4</sup> Der Kanton trägt die Kosten für die Glarner Lernenden. Die Kompetenzzentren beziehen für die weiteren Lernenden bei den dafür zuständigen ausserkantonalen Instanzen Beiträge in mindestens gleicher Höhe.
 
-### Art. 20 Ausbildung der Lehrpersonen <a id="art-20"></a>
+#### Art. 20 Ausbildung der Lehrpersonen <a id="art-20"></a>
 
 <sup>1</sup> Wer als Lehrperson im Rahmen einer Sonderschulung unterrichtet, benötigt die dafür vorgesehene, zusätzliche Ausbildung. Werden die anerkannten Ausbildungsanforderungen nicht erfüllt, so ist eine Tätigkeit nur unter fachlicher Aufsicht von ausgebildetem Personal zulässig.
 
 <sup>2</sup> Die Kompetenzzentren sorgen dafür, dass sie über genügend Personal mit anerkannter Ausbildung verfügen.
 
-### Art. 21 Interkantonale Vereinbarungen <a id="art-21"></a>
+#### Art. 21 Interkantonale Vereinbarungen <a id="art-21"></a>
 
-Der Regierungsrat kann interkantonale Verwaltungsvereinbarungen über den Zugang zu Sonderschulinstitutionen und die Abgeltung von Leistungen abschliessen.
+<sup>1</sup> Der Regierungsrat kann interkantonale Verwaltungsvereinbarungen über den Zugang zu Sonderschulinstitutionen und die Abgeltung von Leistungen abschliessen.
 
-### Art. 22 III. Finanzielle Bestimmungen <a id="art-22"></a>
+## 3. Finanzielle Bestimmungen
 
-Kantonsbeiträge an die Kosten der Tagesstrukturen
+### Art. 22 Kantonsbeiträge an die Kosten der Tagesstrukturen <a id="art-22"></a>
 
 <sup>1</sup> Der Kanton richtet den Gemeinden jährlich für jedes betreute Kind einen pauschalen Beitrag an die Betreuungskosten aus.
 
@@ -209,8 +205,6 @@ Kantonsbeiträge an die Kosten der Tagesstrukturen
 
 <sup>1</sup> Der Kanton entschädigt die Gemeinden für die Durchführung von verstärkten Massnahmen in der Regelschule.
 
-## IV B/31/1
-
 <sup>2</sup> Der Umfang der Entschädigung wird zwischen der Fachstelle und der Schulleitung der Regelschule mittels Vereinbarung im Einzelfall festgelegt.
 
 ### Art. 24 Elternbeiträge für die Sonderschulung <a id="art-24"></a>
@@ -221,22 +215,31 @@ Kantonsbeiträge an die Kosten der Tagesstrukturen
 
 <sup>3</sup> Bei Bedürftigkeit können diese Beiträge vom Departement teilweise oder ganz erlassen werden.
 
-### Art. 25 IV. Rechtsschutz und Schlussbestimmungen <a id="art-25"></a>
+## 4. Rechtsschutz und Schlussbestimmungen
 
-Rechtsschutz
+### Art. 25 Rechtsschutz <a id="art-25"></a>
 
 <sup>1</sup> Bei Streitigkeiten aus dem Schulverhältnis, an denen private Schulen mit öffentlichem Auftrag beteiligt sind, kann das Departement angerufen werden, welches darüber einen Entscheid trifft.
 
-<sup>2</sup> Bei Streitigkeiten aus dem Schulverhältnis und aus dem Anstellungs - verhältnis von Lehrpersonen, an denen als öffentliche Schulen anerkannte Einrichtungen mit privater Trägerschaft beteiligt sind, entscheidet die oberste Schulinstanz als kantonale Schulbehörde im Sinne von Artikel 114 Absatz 3 des Bildungsgesetzes.
+<sup>2</sup> Bei Streitigkeiten aus dem Schulverhältnis und aus dem Anstellungsverhältnis von Lehrpersonen, an denen als öffentliche Schulen anerkannte Einrichtungen mit privater Trägerschaft beteiligt sind, entscheidet die oberste Schulinstanz als kantonale Schulbehörde im Sinne von Artikel 114 Absatz 3 des Bildungsgesetzes.
 
 <sup>3</sup> Um Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf diese Verordnung nach Artikel 114 des Bildungsgesetzes.
 
 ### Art. 26 Aufhebung bisherigen Rechts <a id="art-26"></a>
 
-Die Verordnung vom 27. Juni 2001 über den Kindergarten und die Volksschule und die Verordnung vom 25. Juni 2003 über die Sonderschulung werden aufgehoben.
+<sup>1</sup> Die Verordnung vom 27. Juni 2001 über den Kindergarten und die Volksschule und die Verordnung vom 25. Juni 2003 über die Sonderschulung werden aufgehoben.
 
 ### Art. 27 Inkrafttreten <a id="art-27"></a>
 
-Diese Verordnung tritt am 1. August 2011 in Kraft. Der Regierungsrat kann einzelne Bestimmungen vorzeitig in Kraft setzen.[^art_27-1] Über das Inkrafttreten der Artikel 22 und 23 Absatz 1 befindet der Regierungsrat nach der Neu regelung des innerkantonalen Finanzausgleichs.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2011 in Kraft. Der Regierungsrat kann einzelne Bestimmungen vorzeitig in Kraft setzen.[^art_27-1] Über das Inkrafttreten der Artikel 22 und 23 Absatz 1 befindet der Regierungsrat nach der Neuregelung des innerkantonalen Finanzausgleichs.
 
-[^art_27-1]: Art. 3 in Kraft ab 1. August 2010 (B RR 9. 2. 2010); Art. 8–10, 12–19 und 24 in Kraft ab 1. August 2010 (B RR 15. 6. 2010) 1.7. 2010–35
+[^art_27-1]: Art. 3 in Kraft ab 1. August 2010 (B RR 09.02.2010); Art. 8–10, 12–19 und 24 in Kraft ab 1. August 2010 (B RR 15.06.2010)
+
+SBE XI/4 290
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 23.12.2009 | 01.08.2011 | Erlass | Erstfassung | SBE XI/4 290 |
+| 24.10.2012 | 01.01.2013 | Art. 16 Abs. 1 | geändert | SBE XII/5 |
