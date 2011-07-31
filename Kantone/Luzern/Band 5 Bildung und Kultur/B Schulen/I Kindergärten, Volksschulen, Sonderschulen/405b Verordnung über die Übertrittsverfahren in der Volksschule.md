@@ -3,24 +3,24 @@ canton: "LU"
 nr: "405b"
 title: "Verordnung über die Übertrittsverfahren in der Volksschule"
 link: "https://srl.lu.ch/app/de/texts_of_law/405b"
-version_date: "2008-01-01"
+version_date: "2011-08-01"
 type: "Verordnung"
 adopted: "2007-05-15"
 in_force_since: "2007-08-01"
 source_format: "pdf"
 ---
 
-## Nr. 405b Verordnung über die Übertrittsverfahren in der Volksschule 
+# Nr. 405b Verordnung über die Übertrittsverfahren in der Volksschule 
 
-## vom 15. Mai 2007 * (Stand 1. Januar 2008)
+## vom 15. Mai 2007* (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 16 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_15_mai_2007_stand_1_januar_2008-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 16 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_15_mai_2007_stand_1_august_2011-1] , auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_15_mai_2007_stand_1_januar_2008-1]: SRL Nr. 400a
+[^vom_15_mai_2007_stand_1_august_2011-1]: SRL Nr. 400a
 
 ## I. Allgemeine Bestimmungen
 
@@ -146,6 +146,10 @@ Aufbewahrungsfrist für Übertrittsakten
 
 c. die aus dem Beurteilungsbogen ersichtliche Entwicklung der fachlichen und fächerübergreifenden Leistungen, Verhaltensweisen und Einstellungen der oder des Lernenden sowie die künftige Entwicklung der oder des Lernenden, wie sie durch Erziehungsberechtigte und Klassenlehrperson begründet eingeschätzt wird, und d. die Zeugnisnoten der übrigen Fächer des 1. und 2. Semesters der 5. Klasse sowie des 1. Semesters der 6. Klasse.
 
+<sup>3</sup> Bei Lernenden mit individuell reduzierten Lernzielen wird anstelle der Zeugnisnote der Lernbericht berücksichtigt.[^art_15-1]
+
+[^art_15-1]: Eingefügt durch Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
+
 ### Hilfsmittel
 
 #### § 16 <a id="art-16"></a>
@@ -162,13 +166,13 @@ Das Bildungs- und Kulturdepartement erlässt folgende Hilfsmittel für das Über
 
 <sup>3</sup> Die Eintragungen über die Einschätzung der oder des Lernenden, welche gegen Ende der 5. Klasse und nach dem 1. Semester der 6. Klasse im Beurteilungsbogen vorzunehmen sind, gründen auf Beobachtungen der Klassenlehrperson und auf Feststellungen der Erziehungsberechtigten, die von Klassenlehrperson und Erziehungsberechtigten gemeinsam als richtig erachtet werden; nicht übereinstimmende Beurteilungen sind im Beurteilungsbogen festzuhalten.
 
-### 7 Anwen-
+### 7
 
 #### § 18 <a id="art-18"></a>
 
-ordnung über die Förderangebote der Volksschule vom 21. Dezember 1999[^art_18-1] dung. Zuständig für die Bestätigung beziehungsweise den Entscheid ist die Schulleitung jener Schule, welcher die oder der Lernende zugewiesen werden soll.
+<sup>2</sup> Bei Lernenden, die ausserordentlicherweise nicht von der 6. Primarklasse oder aus einem anderen Klassentyp der Primarstufe in die Sekundarstufe I übertreten sollen, wird das Übertrittsverfahren sinngemäss angewendet.[^art_18-1]
 
-[^art_18-1]: SRL Nr. 406
+[^art_18-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
 
 #### § 19 <a id="art-19"></a>
 
@@ -285,7 +289,7 @@ Aufhebung eines Erlasses Die Verordnung über die Beurteilung der Lernenden in d
 
 11
 
-über die Beurteilung der Lernenden in der Volksschule und über die Übertrittsverfahren vom 21. Dezember 1999<sup>7</sup> .
+über die Beurteilung der Lernenden in der Volksschule und über die Übertrittsverfahren vom 21. Dezember 1999<sup>8</sup> .
 
 #### § 34 <a id="art-34"></a>
 
@@ -295,4 +299,4 @@ Luzern, 15. Mai 2007
 
 Im Namen des Regierungsrates Schultheiss: Yvonne Schärli-Gerig Staatsschreiber: Viktor Baumeler
 
-<sup>7</sup> <sup>G 1999 410 (SRL Nr. 412)</sup>
+<sup>8</sup> <sup>G 1999 410 (SRL Nr. 412)</sup>
