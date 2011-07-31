@@ -3,7 +3,7 @@ canton: "LU"
 nr: "405b"
 title: "Verordnung über die Übertrittsverfahren in der Volksschule"
 link: "https://srl.lu.ch/app/de/texts_of_law/405b"
-version_date: "2008-01-01"
+version_date: "2011-08-01"
 type: "Verordnung"
 adopted: "2007-05-15"
 in_force_since: "2007-08-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 405b Verordnung über die Übertrittsverfahren in der Volksschule 
 
-## vom 15. Mai 2007 * (Stand 1. Januar 2008)
+## vom 15. Mai 2007* (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 16 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_15_mai_2007_stand_1_januar_2008-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 16 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_15_mai_2007_stand_1_august_2011-1] , auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_15_mai_2007_stand_1_januar_2008-1]: SRL Nr. 400a
+[^vom_15_mai_2007_stand_1_august_2011-1]: SRL Nr. 400a
 
 ## I. Allgemeine Bestimmungen
 
@@ -134,6 +134,10 @@ Wechsel der Klassenlehrperson Beim Wechsel der Klassenlehrperson während der Da
 
 c. die aus dem Beurteilungsbogen ersichtliche Entwicklung der fachlichen und fächerübergreifenden Leistungen, Verhaltensweisen und Einstellungen der oder des Lernenden sowie die künftige Entwicklung der oder des Lernenden, wie sie durch Erziehungsberechtigte und Klassenlehrperson begründet eingeschätzt wird, und d. die Zeugnisnoten der übrigen Fächer des 1. und 2. Semesters der 5. Klasse sowie des 1. Semesters der 6. Klasse.
 
+<sup>3</sup> Bei Lernenden mit individuell reduzierten Lernzielen wird anstelle der Zeugnisnote der Lernbericht berücksichtigt.[^art_15-1]
+
+[^art_15-1]: Eingefügt durch Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
+
 ### § 16 <a id="art-16"></a>
 
 Hilfsmittel Das Bildungs- und Kulturdepartement erlässt folgende Hilfsmittel für das Übertrittsverfahren: a. Beurteilungsbogen, b. Beobachtungsbogen, c. Beobachtungshilfe für die Erziehungsberechtigten.
@@ -148,13 +152,11 @@ Hilfsmittel Das Bildungs- und Kulturdepartement erlässt folgende Hilfsmittel f�
 
 ### § 18 Ausserordentliche Übertritte <a id="art-18"></a>
 
-<sup>1</sup> Bei Lernenden, die erst im Verlauf des 5. oder 6. Schuljahrs in den Kanton Luzern zugezogen sind, wird das Übertrittsverfahren sinngemäss angewendet. Die vorhandenen Zeugnisnoten der 5. und 6. Klasse werden in den Entscheid miteinbezogen.
+<sup>1</sup> Bei Lernenden, die erst im Verlauf des 5. oder 6. Schuljahrs in den Kanton Luzern zugezogen sind, wird das Übertrittsverfahren sinngemäss angewendet. Die vorhandenen Zeugnisnoten der 5. und 6. Klasse werden in den Entscheid miteinbezogen. 7
 
-<sup>2</sup> Bei Lernenden, die ausserordentlicherweise nicht von der 6. Primarklasse oder aus einem anderen Klassentyp der Primarstufe in die Sekundarstufe I übertreten sollen, wird das Übertrittsverfahren sinngemäss angewendet. Bei Lernenden, die in die Sekundarstufe I Niveau D (Werkschule) übertreten, findet das Aufnahmeverfahren gemäss der Ver- 7
+<sup>2</sup> Bei Lernenden, die ausserordentlicherweise nicht von der 6. Primarklasse oder aus einem anderen Klassentyp der Primarstufe in die Sekundarstufe I übertreten sollen, wird das Übertrittsverfahren sinngemäss angewendet.[^art_18-1]
 
-ordnung über die Förderangebote der Volksschule vom 21. Dezember 1999[^art_18-1]  Anwendung. Zuständig für die Bestätigung beziehungsweise den Entscheid ist die Schulleitung jener Schule, welcher die oder der Lernende zugewiesen werden soll.
-
-[^art_18-1]: SRL Nr. 406
+[^art_18-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
 
 ### § 19 <a id="art-19"></a>
 
