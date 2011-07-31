@@ -3,32 +3,38 @@ canton: "LU"
 nr: "726"
 title: "Reglement über die Jagdprüfung"
 link: "https://srl.lu.ch/app/de/texts_of_law/726"
-version_date: "2004-04-01"
+version_date: "2011-08-01"
 type: "Reglement"
 adopted: "2011-07-05"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-## Nr. 726 Reglement über die Jägerprüfung 
+# Nr. 726 Reglement über die Jagdprüfung 
 
-## vom 15. Juni 1993* (Stand 1. April 2004)
+## vom 5. Juli 2011* (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 16 Absatz 2 des kantonalen Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 5. Dezember 1989[^vom_15_juni_1993_stand_1_april_2004-1] auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf § 16 Absatz 2 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^vom_5_juli_2011_stand_1_august_2011-1] auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_15_juni_1993_stand_1_april_2004-1]: SRL Nr. 725
+[^vom_5_juli_2011_stand_1_august_2011-1]: SRL Nr. 725
 
-## I. Prüfungskommission
+## I. Jagdprüfungskommission
 
 ### ,
 
 #### § 1 <a id="art-1"></a>
 
-Wahl und Amtsdauer Für die Durchführung der Jägerprüfungen wählt der Regierungsrat auf die Dauer von vier Jahren eine Prüfungskommission. Die Prüfungskommission besteht aus höchstens zwölf Mitgliedern und einem Präsidenten. Die Mitglieder der Jägerprüfungskommission amten als Prüfungsexperten.
+Wahl und Aufgaben
+
+<sup>1</sup> Für die Durchführung der Jagdprüfung wählt der Regierungsrat auf die Dauer von vier Jahren eine aus höchstens 13 Mitgliedern bestehende Prüfungskommission und bestimmt deren Präsidenten oder Präsidentin.
+
+<sup>2</sup> Die Mitglieder der Jagdprüfungskommission wirken bei der Ausbildung der Kandidatinnen und Kandidaten mit und amten als Prüfungsexpertinnen und -experten.
+
+<sup>3</sup> Der Präsident oder die Präsidentin erledigt die laufenden Geschäfte der Jagdprüfungskommission.
 
 #### § 2 <a id="art-2"></a>
 
@@ -36,178 +42,200 @@ Wahl und Amtsdauer Für die Durchführung der Jägerprüfungen wählt der Regier
 
 #### § 3 <a id="art-3"></a>
 
-Einberufung Die Prüfungskommission wird vom Präsidenten, dem die Erledigung der laufenden Geschäfte obliegt, nach Bedarf einberufen.
+Einberufung Die Prüfungskommission wird vom Präsidenten oder von der Präsidentin nach Bedarf einberufen.
 
-### 4 (Anhang 6:
+### .
 
-#### § 4[^art_4-1] <a id="art-4"></a>
+#### § 4 <a id="art-4"></a>
 
-Entschädigung Die Entschädigung für die Mitglieder der Jägerprüfungskommission richtet sich nach der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 Vergütungen für Kommissionstätigkeit gemäss § 21 der Besoldungsverordnung).
+Entschädigung Die Entschädigung für die Mitglieder der Jagdprüfungskommission richtet sich nach Anhang 6 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_4-1]
 
-[^art_4-1]: Fassung gemäss Änderung vom 16. Januar 2004, in Kraft seit dem 1. Januar 2004 (G 2004 19).
+[^art_4-1]: SRL Nr. 73a
 
 ## II. Jagdlehrgang
 
 ### § 5 <a id="art-5"></a>
 
-Absolvierung 1Kandidaten für die Jägerprüfung haben vor der theoretischen Prüfung einen praktischen jagdlichen Lehrgang im Kanton Luzern zu durchlaufen.
-
-<sup>2</sup> In begründeten Fällen kann die Dienststelle Landwirtschaft und Wald Ausnahmen bewilligen.[^art_5-1]
-
-[^art_5-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+Absolvierung Die Kandidatinnen und Kandidaten für die Jagdprüfung haben vor der theoretischen Jagdprüfung in den Prüfungsmodulen gemäss § 16 Absatz 1a–e einen Jagdlehrgang im Kanton Luzern zu durchlaufen.
 
 ### § 6 <a id="art-6"></a>
 
 Lehrgangheft
 
-<sup>1</sup> Die Dienststelle Landwirtschaft und Wald gibt jedem Kandidaten ein Lehrgangheft ab, worin entweder zwei Jagdpächter, ein Jagdaufseher oder die für die besuchten Kurse verantwortlichen Personen die vorgeschriebenen Leistungen des Kandidaten bescheinigen.[^art_6-1]
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald gibt jedem Kandidaten und jeder Kandidatin ein Lehrgangheft ab. Darin sind erbrachte Leistungen einzutragen und von einem Jagdpächter oder einer Jagdpächterin, einem Jagdaufseher oder einer Jagdaufseherin sowie von den für die besuchten Kurse verantwortlichen Personen unterschriftlich zu bestätigen.
 
-<sup>2</sup> Die bescheinigten Leistungen dürfen nicht mehr als drei Jahre, vom Datum der theoretischen Prüfung an gerechnet, zurückliegen.
+<sup>2</sup> Die im Lehrgangheft bestätigten Leistungen werden nach ihrer Erbringung während fünf Jahren anerkannt.
 
-<sup>3</sup> Für die Eintragungen ist der Inhaber des Lehrganghefts verantwortlich. Bleistifteintragungen werden nicht anerkannt.
-
-[^art_6-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+<sup>3</sup> Für die Eintragungen ist der Inhaber oder die Inhaberin des Lehrganghefts verantwortlich. Bleistifteintragungen werden nicht anerkannt.
 
 ### 3
 
 #### § 7 <a id="art-7"></a>
 
-#### § 8[^art_8-1] <a id="art-8"></a>
+#### § 8 <a id="art-8"></a>
 
 Einreichung des Lehrganghefts
 
-<sup>1</sup> Das Lehrgangheft ist mit den Bestätigungen über die geforderten Leistungen vor der theoretischen Prüfung nach Anordnung der Dienststelle Landwirtschaft und Wald einzureichen.
+<sup>1</sup> Das Lehrgangheft mit den bestätigten Leistungen ist nach Anordnung der Dienststelle Landwirtschaft und Wald vor der theoretischen Prüfung einzureichen.
 
-<sup>2</sup> Die Dienststelle entscheidet über die Anerkennung der Teilnahme am Jagdlehrgang und über die Zulassung zur Jägerprüfung.
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald entscheidet über die Anerkennung der bestätigten Leistungen.
 
-[^art_8-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+## III. Jagdprüfung
 
-## III. Jägerprüfung
+## 1. Allgemeine Bestimmungen
 
 ### § 9 <a id="art-9"></a>
 
-Gegenstand der Prüfung Die Jägerprüfung umfasst drei Teile: a. Handhabung der Jagdwaffen, b. Schiessen mit Jagdwaffen, c. theoretische Prüfung.
+Gegenstand der Prüfung
 
-### von der Jagd ausgeschlossen ist,
+<sup>1</sup> Die Jagdprüfung besteht aus einem praktischen und einem theoretischen Teil.
+
+<sup>2</sup> Im praktischen Teil werden die Handhabung der Jagdwaffen und das Schiessen mit Jagdwaffen (Schiessprüfung) geprüft.
+
+<sup>3</sup> Der Prüfungsstoff des theoretischen Teils orientiert sich an den Lerninhalten der Ausbildungsgrundlage der Schweizerischen Jagd- und Fischereiverwalterkonferenz.
+
+### von der Jagd
 
 #### § 10 <a id="art-10"></a>
 
-Allgemeine Voraussetzungen für die Zulassung zur Jägerprüfung Zur Jägerprüfung wird zugelassen, wer a. volljährig ist, b. nicht nach § 17 des kantonalen Jagdgesetzes[^art_10-1] c. den praktischen Jagdlehrgang durchlaufen hat.
+Zulassungsvoraussetzungen
+
+<sup>1</sup> Zur Jagdprüfung wird zugelassen, wer a. volljährig ist, b. nicht nach § 17 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^art_10-1] ausgeschlossen ist.
+
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald entscheidet über die Zulassung zur Jagdprüfung.
 
 [^art_10-1]: SRL Nr. 725
 
 #### § 11 <a id="art-11"></a>
 
-Zulassung zur Schiessprüfung Zur Schiessprüfung wird zugelassen, wer die Prüfung über die Handhabung der Jagdwaffen bestanden hat.
+4
 
 #### § 12 <a id="art-12"></a>
 
-Zulassung zur theoretischen Jägerprüfung Zur theoretischen Jägerprüfung wird zugelassen, wer die Schiessprüfung bestanden hat.
+Prüfungsgebühr
 
-#### § 13[^art_13-1] <a id="art-13"></a>
+<sup>1</sup> Mit der Anmeldung für die Jagdprüfung ist eine Prüfungsgebühr von 600 Franken zu entrichten.
 
-4
+<sup>2</sup> Die Gebühr wird bei Nichtbestehen der Jagdprüfung oder eines Teils davon nicht zurückerstattet.
 
-[^art_13-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+<sup>3</sup> Für die Wiederholung eines Teils der Jagdprüfung wird die Hälfte der Gebühr verlangt.
 
-### Prüfungsgebühr
+#### § 13 <a id="art-13"></a>
 
-#### § 14 <a id="art-14"></a>
+Durchführung
 
-<sup>1</sup> Mit der Anmeldung für die Jägerprüfung ist eine Prüfungsgebühr von 550 Franken zu entrichten.[^art_14-1]
+<sup>1</sup> Die Jagdprüfung wird in der Regel einmal pro Jahr abgenommen. Einzelprüfungen werden nicht durchgeführt.
 
-<sup>2</sup> Die Gebühr wird bei Nichtbestehen der Prüfung oder eines Teils davon nicht zurückerstattet.
+<sup>2</sup> Die Jagdprüfungskommission bestimmt den Prüfungsplan sowie Ort und Zeit der Jagdprüfung.
 
-<sup>3</sup> Für die Wiederholung eines Teils der Jägerprüfung wird die Hälfte der Gebühr verlangt.
+<sup>3</sup> Die Prüfungen sind nicht öffentlich. Sie werden in deutscher Sprache abgenommen.
 
-[^art_14-1]: Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 441).
+<sup>4</sup> Bei den mündlichen Prüfungen werden die Kandidatinnen und Kandidaten einzeln und in der Regel von zwei Mitgliedern der Prüfungskommission geprüft.
 
-### Durchführung
+## 2. Praktische Jagdprüfung
 
-#### § 15 <a id="art-15"></a>
+### § 14 <a id="art-14"></a>
 
-<sup>1</sup> Die Jägerprüfungskommission bestimmt Ort und Zeitpunkt der Jägerprüfung und den Prüfungsplan.
+Handhabung der Jagdwaffen
 
-<sup>2</sup> Die Prüfungen sind nicht öffentlich.
+<sup>1</sup> Der Kandidat oder die Kandidatin hat den sicheren und technisch korrekten Umgang mit der Büchse, der Schrotflinte und der kombinierten Waffe nachzuweisen. Dabei sind die von der Prüfungskommission zur Verfügung gestellten Waffen zu verwenden.
 
-### Handhabung der Jagdwaffen
+<sup>2</sup> Die Leistungen der Kandidatinnen und Kandidaten in der Handhabung der Jagdwaffen werden mit «bestanden» oder «nicht bestanden» bewertet. Die Handhabung der Jagdwaffen ist bestanden, wenn keine sicherheitsrelevanten Fehlmanipulationen und Fehleinschätzungen festgestellt werden.
 
-#### § 16 <a id="art-16"></a>
-
-<sup>1</sup> Der Kandidat hat den Nachweis zu erbringen, dass er die Sorgfaltspflichten (Sicherheitsfragen, Distanzen usw.) beim Umgang mit der Büchse, der Schrotflinte und der kombinierten Waffe kennt.
-
-<sup>2</sup> Dabei sind die von der Prüfungskommission zur Verfügung gestellten Waffen zu verwenden.
-
-#### § 17 <a id="art-17"></a>
+### § 15 <a id="art-15"></a>
 
 5
 
-<sup>4</sup> Der Kandidat hat zur Schiessprüfung mit eigenen Jagdwaffen anzutreten.
+b. Schrotschiessen nach Anordnung der Prüfungskommission auf die laufende Hasen- oder Rehscheibe: – Distanz: 20–30 m, Schrot: 3,3–3,5 mm (maximal 36 g), 5 Ziele links, 5 Ziele rechts auf der Laufbahn, – Mindestanforderung: 7 Treffer, – Stellung: der Schütze oder die Schützin löst die Scheibe selber aus, Anschlag erst danach, Doppulieren gestattet. In beiden Teilen des Schiessprogramms sind Probeschüsse nicht erlaubt.
 
-<sup>5</sup> Zugelassen sind alle nach dem eidgenössischen Jagdrecht erlaubten Waffen. Diese dürfen keine im allgemeinen Jagdgebrauch unüblichen Schiesshilfen aufweisen. Waffen für Ordonnanzmunition sind zugelassen, wenn sie für den jagdlichen Gebrauch umgearbeitet sind. Im Zweifelsfall entscheidet die Jägerprüfungskommission über die Zulassung von Waffen und Schiesshilfen.
+<sup>3</sup> Werden die Mindestanforderungen nicht erfüllt, kann das Schiessprogramm am selben Tag einmal wiederholt werden.
 
-<sup>6</sup> Ein Kandidat kann von der Schiessprüfung ausgeschlossen werden, wenn er beim Schiessen die Waffe unvorsichtig handhabt.
+<sup>4</sup> Der Kandidat oder die Kandidatin muss die Waffe selber mitbringen. Zugelassen sind alle nach der eidgenössischen Jagdverordnung vom 29. Februar 1988<sup>6</sup>  erlaubten Waffen. Diese dürfen keine im Jagdgebrauch unüblichen Schiesshilfen aufweisen. Waffen für Ordonnanzmunition sind zugelassen, wenn sie für den jagdlichen Gebrauch umgearbeitet sind. Im Zweifelsfall entscheidet die Jagdprüfungskommission über die Zulassung von Waffen und Schiesshilfen.
 
-<sup>7</sup> Über das Ergebnis der Schiessprüfung ist ein Standblatt anzufertigen, das von den Experten zu unterzeichnen und an die Jägerprüfungskommission weiterzuleiten ist.
+<sup>5</sup> Über das Ergebnis der Schiessprüfung ist ein Standblatt auszufertigen, das von den Expertinnen und Experten zu unterzeichnen und an die Jagdprüfungskommission weiterzuleiten ist.
 
-#### § 18 <a id="art-18"></a>
+<sup>6</sup> Die Schiessprüfung wird mit «bestanden» oder «nicht bestanden» bewertet. Sie ist bestanden, wenn die Mindestanforderungen nach Absatz 2 erfüllt sind.
 
-Theoretische Prüfung
+<sup>7</sup> Die Expertinnen und Experten können Kandidatinnen und Kandidaten, welche die Sicherheitsvorschriften verletzen, von der Prüfung ausschliessen. Damit gilt deren Prüfung als nicht bestanden.
 
-<sup>1</sup> Die theoretische Prüfung umfasst folgende Fächer: a. Jagdrecht: Kenntnis der eidgenössischen und kantonalen Vorschriften, b. Waldkunde: Kenntnis der Bäume und Sträucher, Grundzüge des Waldbaus, Zusammenhänge zwischen forstlicher und jagdlicher Planung, Wildschaden und dessen Verhütung, Abschussplanung, c. Wildkunde: Kenntnis und Ansprechen der Wild- und Vogelarten, geschützte und jagdbare Tiere, Biologie und Lebensbedingungen des jagdbaren Wildes, Wildkrankheiten, d. Jagdkunde und Jagdhunde: weidmännische Ausübung der Jagd, Jagdmethoden, Hege; Kenntnis der Jagdhundearten, Haltung, Abrichtung und Führung von Jagdhunden, e. Waffenkunde: Kenntnis der Jagdwaffen und der Jagdmunition, Geschosswirkung und Ballistik, f. jagdliches Brauchtum: Jägersprache, Jagdgebräuche und Behandlung von erlegtem Wild.
+## 3. Theoretische Jagdprüfung
 
-<sup>2</sup> Die prüfenden Kommissionsmitglieder vereinbaren rechtzeitig den Stoff und bestimmen das Anschauungsmaterial für die theoretische Prüfung.
+### § 16 <a id="art-16"></a>
 
-<sup>3</sup> In der Regel werden alle Fächer mündlich geprüft. Die Prüfungszeit je Fach beträgt 20 Minuten.
+Zulassung und Prüfungsmodule
 
-<sup>4</sup> Jeder Kandidat wird einzeln durch einen Experten geprüft.
+<sup>1</sup> Die theoretische Prüfung umfasst folgende Prüfungsmodule: a. Jagdrecht, Jagdgeschichte, Jagdpolitik, Jagd und Öffentlichkeit, b. Wild und Lebensraum, Biotophege, Wildschäden, Bäume und Sträucher, c. Wildbiologie, Wildtierökologie, Wildtiermanagement, Wildtierkrankheiten, d. Jagdhunde, Einsatz von Hunden auf der Jagd, e. Jagdhandwerk, Wildbrethygiene, jagdliches Brauchtum, f. Waffenkunde, Ballistik und Jagdoptik.
 
-<sup>5</sup> Die Kommission kann für einzelne Fächer schriftlich Prüfungen anordnen. Die schriftlichen Prüfungen dauern maximal drei Stunden.
+<sup>2</sup> Das Prüfungsmodul «Waffenkunde, Ballistik und Jagdoptik» gemäss Absatz 1f wird im Rahmen der praktischen Jagdprüfung geprüft.
 
-#### § 19 <a id="art-19"></a>
+<sup>6</sup> <sup>SR 922.01</sup> 6
 
-Bewertung der Leistungen und Bestehen der Prüfung
+<sup>3</sup> Zur theoretischen Jagdprüfung in den Prüfungsmodulen gemäss Absatz 1a–e wird zugelassen, wer vor höchstens fünf Jahren sowohl die Handhabung der Jagdwaffen als auch die Schiessprüfung bestanden hat, im Prüfungsmodul «Waffenkunde, Ballistik und Jagdoptik» mindestens die Note 4 erreicht und den Jagdlehrgang durchlaufen hat.
 
-<sup>1</sup> Die Leistungen der Kandidaten in der Handhabung der Jagdwaffen und bei der Schiessprüfung werden mit «bestanden» oder «nicht bestanden» bewertet. 6
+<sup>4</sup> Die Prüfungsmodule werden schriftlich und mündlich geprüft. Die Prüfungszeit der schriftlichen Teilprüfung in den Prüfungsmodulen gemäss Absatz 1a–e beträgt insgesamt maximal 3 Stunden, diejenige der mündlichen Teilprüfung 20 Minuten je Prüfungsmodul. Die Prüfungszeit der schriftlichen Teilprüfung im Prüfungsmodul gemäss Absatz 1f beträgt maximal 1 Stunde, diejenige der mündlichen Teilprüfung 15 Minuten.
 
-<sup>2</sup> Die Leistungen in jedem Fach der theoretischen Prüfung werden mit «gut», «genügend», «mangelhaft» oder «ungenügend» bewertet.
+<sup>5</sup> Die Prüfungsexpertinnen und -experten vereinbaren die Prüfungsfragen in den schriftlichen Teilprüfungen und bestimmen das Vorgehen und das Anschauungsmaterial. Der Präsident oder die Präsidentin der Jagdprüfungskommission ist für die Koordination verantwortlich.
 
-<sup>3</sup> Die theoretische Prüfung gilt als nicht bestanden, wenn die Leistungen in einem Fach ungenügend oder in zwei Fächern mangelhaft sind.
+### 7
 
-#### § 20 <a id="art-20"></a>
+#### § 17 <a id="art-17"></a>
 
-Wiederholung der Prüfung Jeder Teil der Jägerprüfung kann einmal wiederholt werden. Bestandene Prüfungsteile müssen, sofern sie nicht mehr als drei Jahre zurückliegen, nicht wiederholt werden. Wer zweimal einen Prüfungsteil nicht besteht, kann sich frühestens nach drei Jahren wieder für den Jagdlehrgang und die Jägerprüfung anmelden.
+Leistungsbewertung
 
-#### § 21 <a id="art-21"></a>
+<sup>1</sup> Die Leistungen in jedem Prüfungsmodul werden mit den folgenden ganzen Noten bewertet: 6 = sehr gut 5 = gut 4 = genügend 3 = ungenügend 2 = schwach 1 = sehr schwach
 
-Ergebnis der Prüfung Das Ergebnis der Prüfung wird von der Jägerprüfungskommission in einer gemeinsamen Sitzung festgestellt und dem Kandidaten schriftlich eröffnet.
+<sup>2</sup> Bei jedem Prüfungsmodul wird für jede schriftliche und mündliche Teilprüfung eine Note erteilt.
 
-#### § 22 <a id="art-22"></a>
+<sup>3</sup> Die Prüfungsnote entspricht dem Durchschnitt der in den Teilprüfungen erreichten Noten.
+
+<sup>4</sup> Die theoretische Prüfung ist bestanden, wenn in allen Prüfungsmodulen mindestens die Note 4 erreicht wird. Hat ein Kandidat oder eine Kandidatin in einem oder mehreren Prüfungsmodulen eine Note unter 4 erzielt, ist in diesen Prüfungsmodulen eine Nachprüfung zu bestehen. Die theoretische Jagdprüfung ist erst bestanden, wenn auch in den nachgeprüften Prüfungsmodulen mindestens die Note 4 erreicht wird. Die Nachprüfungen werden im Rahmen der ordentlichen Jagdprüfung durchgeführt.
+
+<sup>5</sup> Jedes bestandene Prüfungsmodul behält seine Gültigkeit während fünf Jahren.
+
+## 4. Prüfungsergebnis und Fähigkeitsausweis
+
+### § 18 <a id="art-18"></a>
+
+Ergebnis der Jagdprüfung
+
+<sup>1</sup> Das Ergebnis der Jagdprüfung wird von der Jagdprüfungskommission festgestellt. Über das Ergebnis ist ein Protokoll anzufertigen, das vom Präsidenten oder von der Präsidentin der Jagdprüfungskommission unterzeichnet wird. Die Jagdprüfungskommission teilt das Ergebnis der Dienststelle Landwirtschaft und Wald mit.
+
+<sup>2</sup> Den Kandidatinnen und Kandidaten wird das Bestehen oder Nichtbestehen der Jagdprüfung mittels Entscheides der Prüfungskommission mitgeteilt.
+
+### § 19 <a id="art-19"></a>
 
 Fähigkeitsausweis
 
-<sup>1</sup> Dem Kandidaten, der die Jägerprüfung bestanden hat, wird ein Fähigkeitsausweis ausgestellt.
+<sup>1</sup> Den Kandidatinnen und Kandidaten, die den praktischen und den theoretischen Teil der Jagdprüfung bestanden haben, wird ein Fähigkeitsausweis abgegeben.
 
-<sup>2</sup> Der Fähigkeitsausweis wird vom Präsidenten der Jägerprüfungskommission unterschrieben.
+<sup>2</sup> Der Fähigkeitsausweis wird vom Präsidenten oder von der Präsidentin der Jagdprüfungskommission unterschrieben.
 
-…[^art_22-1]
+## IV. Schlussbestimmungen
 
-[^art_22-1]: Der Zwischentitel «IV. Rechtsschutz» und § 23 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), aufgehoben. 
+### angefochten wer-
 
-#### § 23 [^art_23-1] <a id="art-23"></a>
+#### § 20 <a id="art-20"></a>
 
-[^art_23-1]: Der Zwischentitel «IV. Rechtsschutz» und § 23 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), aufgehoben. 
+Rechtsmittel Verfügungen und Entscheide im Zusammenhang mit diesem Reglement können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_20-1] den.
 
-## V. Schlussbestimmungen
+[^art_20-1]: SRL Nr. 40
 
-### § 24 <a id="art-24"></a>
+### wird aufgehoben.
 
-7
+#### § 21 <a id="art-21"></a>
 
-### § 25 <a id="art-25"></a>
+Aufhebung eines Erlasses Das Reglement über die Jägerprüfung vom 15. Juni 1993[^art_21-1]
 
-Inkrafttreten Das Reglement tritt am 1. Juli 1993 in Kraft. Es ist zu veröffentlichen.
+[^art_21-1]: G 1993 257 (SRL Nr. 726)
 
-Luzern, 15. Juni 1993
+#### § 22 <a id="art-22"></a>
 
-Im Namen des Regierungsrates Der Schultheiss: Huber Der Staatsschreiber: Baumeler
+8
+
+#### § 23 <a id="art-23"></a>
+
+Inkrafttreten Das Reglement tritt am 1. August 2011 in Kraft. Es ist zu veröffentlichen.
+
+Luzern, 5. Juli 2011
+
+Im Namen des Regierungsrates Der Präsident: Marcel Schwerzmann Der Staatsschreiber: Markus Hodel
