@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [416.111](416.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsbildung%20und%20die%20Weiterbildung.md) | Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung |  | 2005-01-01 | 2010-01-01 |
+| [416.111](416.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsbildung%20und%20die%20Weiterbildung.md) | Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung |  | 2005-01-01 | 2011-08-01 |
 | [416.21](416.21%20Vereinbarung%20%C3%BCber%20die%20F%C3%BChrung%20des%20freiwilligen%2010.%20Schuljahres%20als%20schulisches%20Br%C3%BCckenangebot%20am%E2%80%A6.md) | Vereinbarung über die Führung des freiwilligen 10. Schuljahres als schulisches Brückenangebot am Berufs- und Weiterbildungszentrum |  | 2005-08-01 | 2005-08-01 |
 | [416.211](416.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Ausführungsbestimmungen über die Brückenangebote |  | 2005-01-01 | 2006-08-01 ([OW OGS 2006, 063 - ABl 2006, 1239](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/901/pdf_file)) |
 | [416.212](416.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsmaturit%C3%A4tsschule.md) | Ausführungsbestimmungen über die Berufsmaturitätsschule |  | 2004-10-01 | 2009-01-01 ([OW OGS 2008, 062 - ABl 2008, 1324](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1090/pdf_file)) |
@@ -27,8 +27,6 @@
 | [416.781](416.781%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Biel |  | 1997-12-18 | 1997-12-18 |
 | [416.79](416.79%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%E2%80%A6.md) | Kantonsratsbeschlussüber den Beitritt zur Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen |  | 1998-11-03 | 1998-11-03 |
 | [416.791](416.791%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen |  | 1999-01-01 | 1999-01-01 |
-| [416.87](416.87%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%20des%20Unterrichtes%E2%80%A6.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 2001-09-01 | 2001-09-01 |
-| [416.871](416.871%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20landwirtschaftlichen%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen landwirtschaftlichen Schulgeldvereinbarung |  | 1997-09-11 | 1997-09-11 |
 | [416.88](416.88%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |  | 1993-01-01 | 1993-01-01 ([OW OGS 1991, 071 - LB XXI, 231](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1721/pdf_file)) |
 | [416.881](416.881%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%E2%80%A6.md) | Kantonsratsbeschluss über einen Beitritt zur Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld sowie einen Beitrag an den Erweiterungsbau |  | 1991-09-20 | 1991-09-20 |
 | [416.89](416.89%20Vereinbarung%20der%20Kantone%20Obwalden%20und%20Nidwalden%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20Studienberatung.md) | Vereinbarung der Kantone Obwalden und Nidwalden über die Zusammenarbeit im Bereich Studienberatung |  | 2006-01-01 | 2006-01-01 |
