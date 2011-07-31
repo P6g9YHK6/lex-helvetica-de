@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [10.5111](10.5111%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Region%20Maderanertal%20und%20Fellital.md) | Reglement über den Schutz der Region Maderanertal und Fellital |  | 1986-05-01 | 2006-07-01 |
 | [10.5112](10.5112%20Reglement%20%C3%BCber%20den%20Schutz%20von%20Hoch-%20und%20Flachmooren%20und%20von%20Quellen%20auf%20dem%20Urnerboden.md) | Reglement über den Schutz von Hoch- und Flachmooren und von Quellen auf dem Urnerboden |  | 1988-06-01 | 1988-06-01 |
 | [10.5113](10.5113%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Flach-%20und%20%C3%9Cbergangsmoore%20%C2%ABBrunnen%C2%BB%20und%20%C2%ABFliesmatt%C2%BB%20inkl.%20Moorlehrpfad%E2%80%A6.md) | Reglement über den Schutz der Flach- und Übergangsmoore «Brunnen» und «Fliesmatt» inkl. Moorlehrpfad in der Gemeinde Andermatt |  | 2000-03-01 | 2000-03-01 |
+| [10.5115](10.5115%20Reglement%20%C3%BCber%20den%20Schutz%20des%20Gebiets%20Wilerschachen%20%28%C2%ABPolenschachen%C2%BB%29%20in%20der%20Gemeinde%20Erstfeld.md) | Reglement über den Schutz des Gebiets Wilerschachen («Polenschachen») in der Gemeinde Erstfeld |  | 2011-08-01 | 2011-08-01 |
 | [10.5120](10.5120%20Reservat%20f%C3%BCr%20alpine%20Flora%20im%20Gebiet%20Waldnacht-Surenen.md) | Reservat für alpine Flora im Gebiet Waldnacht-Surenen |  | 1968-05-30 | 1968-05-30 |
 | [10.5121](10.5121%20Vollzugsbestimmungen%20betreffend%20Pflanzenschutz%20und%20Alpenblumenverkauf.md) | Vollzugsbestimmungen betreffend Pflanzenschutz und Alpenblumenverkauf |  | 1971-05-10 | 2009-07-01 |
 | [10.5131](10.5131%20Reglement%20%C3%BCber%20den%20Schutz%20wildwachsender%20Pilze.md) | Reglement über den Schutz wildwachsender Pilze |  | 1995-04-01 | 2007-05-01 |
