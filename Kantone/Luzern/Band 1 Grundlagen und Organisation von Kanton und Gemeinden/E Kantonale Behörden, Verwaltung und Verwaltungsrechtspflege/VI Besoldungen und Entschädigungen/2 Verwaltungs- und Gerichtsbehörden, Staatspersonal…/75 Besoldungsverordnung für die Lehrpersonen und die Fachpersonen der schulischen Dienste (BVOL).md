@@ -4,25 +4,25 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2011-03-01"
+version_date: "2011-08-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
 source_format: "pdf"
 ---
 
-## Nr. 75 Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste 
+# Nr. 75 Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste 
 
-## vom 17. Juni 2005* (Stand 1. März 2011)
+## vom 17. Juni 2005 * (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1, 32, 33, 34, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_17_juni_2005_stand_1_märz_2011-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^vom_17_juni_2005_stand_1_märz_2011-2] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 1, 32, 33, 34, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_17_juni_2005_stand_1_august_2011-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^vom_17_juni_2005_stand_1_august_2011-2] , auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_17_juni_2005_stand_1_märz_2011-1]: SRL Nr. 51
-[^vom_17_juni_2005_stand_1_märz_2011-2]: SRL Nr. 74
+[^vom_17_juni_2005_stand_1_august_2011-1]: SRL Nr. 51
+[^vom_17_juni_2005_stand_1_august_2011-2]: SRL Nr. 74
 
 ## I. Allgemeines
 
@@ -193,7 +193,7 @@ Besoldungsbesitzstand
 
 6
 
-c. ab Schuljahr 2008/2009 gelten die Lohnminima gemäss der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste.
+b. im Schuljahr 2007/2008: minus 2,46 Prozent, c. ab Schuljahr 2008/2009 gelten die Lohnminima gemäss der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste.
 
 <sup>2</sup> Diese Lohnminima sind bei der Überführung der Lehrpersonen und der Fachpersonen der schulischen Dienste in das neue Besoldungsrecht sowie bei Neueinreihungen zu beachten.
 
@@ -223,7 +223,7 @@ Lehrperson für den Kindergarten
 
 Funktionsgruppe D; Lohnklasse 16
 
-Aufgaben<sup>:</sup> Unterrichten und Führen von Lernenden im Klassen-, Gruppen- und Einzelunterricht
+Aufgaben: Unterrichten und Führen von Lernenden im Klassen-, Gruppen- und Einzelunterricht
 
 - Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
 - Beraten und Begleiten der Lernenden
@@ -239,6 +239,34 @@ Fachkompetenz:
 - Lehrdiplom für den Kindergarten oder Lehrdiplom für den Kindergarten und die Unterstufe der Primarschule
 - ...<sup>17</sup>
 
+Lehrperson für die Basisstufe <sup>18</sup>
+
+Funktionsgruppe D; Lohnklasse 17
+
+Aufgaben: Unterrichten und Führen von Lernenden in altersgemischten Klassen im Teamteaching
+
+- Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
+- Beraten und Begleiten der Lernenden
+- Beurteilen der Lernenden
+- Zusammenarbeit mit Erziehungsberechtigten, Lehrpersonen, schulischen Diensten und Amtsstellen
+
+<sup>17</sup> <sup>Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup>
+
+<sup>18</sup> <sup>Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159).</sup> 8
+
+- Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
+- Entwickeln und Evaluieren der eigenen Schule
+- Evaluieren der eigenen Tätigkeit
+- Sichweiterbilden in allen Tätigkeitsbereichen
+
+Fachkompetenz:
+
+- Lehrdiplom für den Kindergarten oder Lehrdiplom für den Kindergarten und die Unterstufe der Primarschule
+
+oder
+
+- Lehrdiplom für die Primarschule oder Lehrdiplom für die Primarstufe (1.–6. Klasse)
+
 Lehrperson für die Primarschule
 
 Funktionsgruppe D; Lohnklasse 17
@@ -249,9 +277,6 @@ Aufgaben: Unterrichten und Führen von Lernenden im Klassen-, Halbklassen-, Grup
 - Beraten und Begleiten der Lernenden
 - Beurteilen der Lernenden
 - Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten und Amtsstellen
-
-<sup>17</sup> <sup>Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup> 8
-
 - Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
 - Entwickeln und Evaluieren der eigenen Schule
 - Evaluieren der eigenen Tätigkeit
@@ -260,7 +285,9 @@ Aufgaben: Unterrichten und Führen von Lernenden im Klassen-, Halbklassen-, Grup
 Fachkompetenz:
 
 - Lehrdiplom für die Primarschule oder Lehrdiplom für die Primarstufe (1.–6. Klasse) oder Lehrdiplom für den Kindergarten und die Unterstufe der Primarschule (Einsatz an der 1. und 2. Klasse) oder Lehrdiplom für den Fachbereich (Einsatz im Fachbereich)
-- ...<sup>18</sup>
+- ...<sup>19</sup>
+
+<sup>19</sup> <sup>Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup> 9
 
 Lehrperson für die Kleinklassen / Sonderschulen auf Primar- und Kindergartenstufe
 
@@ -284,13 +311,9 @@ Fachkompetenz:
 und
 
 - Zusatzausbildung in Schulischer Heilpädagogik
-- ...<sup>19</sup>
+- ...<sup>20</sup>
 
-<sup>18</sup> <sup>Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup>
-
-<sup>19</sup> <sup>Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup> 9
-
-Klassenhilfe für die Primarschule (inkl. Lernbegleitung in Tagesstrukturen)<sup>20</sup>
+Klassenhilfe für die Primarschule (inkl. Lernbegleitung in Tagesstrukturen) <sup>21</sup>
 
 Funktionsgruppe D; Lohnklasse 17
 
@@ -303,7 +326,11 @@ Fachkompetenz:
 
 - Lehrdiplom für die Primarschule
 
-Lehrperson für die Sekundarstufe I der Volksschule Lehrperson II für das Untergymnasium
+<sup>20</sup> <sup>Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup>
+
+<sup>21</sup> <sup>Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 67).</sup> 10
+
+Lehrperson für die Sekundarschule<sup>22</sup> Lehrperson II für das Untergymnasium
 
 Funktionsgruppe D; Lohnklasse 21
 
@@ -323,9 +350,7 @@ Fachkompetenz:
 
 - Lehrdiplom für die Sekundarstufe I oder Lehrdiplom für den Fachbereich (Einsatz im Fachbereich)
 - im Sonderschulbereich und Werkschulbereich zusätzlich eine Ausbildung in Schulischer Heilpädagogik
-- ...<sup>21</sup>
-
-<sup>20</sup> <sup>Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 67).</sup> 10
+- ...<sup>23</sup>
 
 Lehrperson für Integrative Förderung auf Primar- und Kindergartenstufe (gemäss Verordnung über die Förderangebote der Volksschule)
 
@@ -334,6 +359,11 @@ Funktionsgruppe D; Lohnklasse 19
 Aufgaben: Unterrichten von Lernenden mit besonderem Förderbedarf und Arbeiten mit Klassen im Teamteaching, in Gruppen- oder Einzelunterricht
 
 - Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts nach heilpädagogischen und förderdiagnostischen Grundsätzen
+
+<sup>22</sup> <sup>Gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159), wurde die Be-</sup> zeichnung «Sekundarstufe I der Volksschule» durch «Sekundarschule» ersetzt.
+
+<sup>23</sup> <sup>Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup> 11
+
 - Beraten und Begleiten der Lernenden
 - Beurteilen der Lernenden
 - Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten und Amtsstellen
@@ -351,7 +381,7 @@ und
 
 - Zusatzausbildung in Schulischer Heilpädagogik oder Integrativer Förderung
 
-Lehrperson für Integrative Förderung auf Sekundarstufe I (gemäss Verordnung über die Förderangebote der Volksschule)
+Lehrperson für Integrative Förderung in der Sekundarschule<sup>24</sup> (gemäss Verordnung über die Förderangebote der Volksschule)
 
 Funktionsgruppe D; Lohnklasse 21
 
@@ -360,9 +390,6 @@ Aufgaben: Unterrichten von Lernenden mit besonderem Förderbedarf und Arbeiten m
 - Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts nach heilpädagogischen und förderdiagnostischen Grundsätzen
 - Beraten und Begleiten der Lernenden
 - Beurteilen der Lernenden
-
-<sup>21</sup> <sup>Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup> 11
-
 - Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten und Amtsstellen
 - Unterstützen und Beraten der Lehrpersonen, Schulleitungen und Erziehungsberechtigten in sonderpädagogischen Fragen
 - Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
@@ -370,7 +397,7 @@ Aufgaben: Unterrichten von Lernenden mit besonderem Förderbedarf und Arbeiten m
 - Evaluieren der eigenen Tätigkeit
 - Sichweiterbilden in allen Tätigkeitsbereichen
 
-Fachkompetenz:
+<sup>24</sup> <sup>Gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159), wurde die Be-</sup> zeichnung «Sekundarstufe I» durch «Sekundarschule» ersetzt. 12
 
 - Lehrdiplom für die Sekundarstufe I
 
@@ -378,7 +405,20 @@ und
 
 - Zusatzausbildung in Schulischer Heilpädagogik oder Integrativer Förderung
 
-Lehrperson für die Musikschule<sup>22</sup>
+Klassenhilfe für die Sekundarschule<sup>25</sup> (inkl. Lernbegleitung in Tagesstrukturen)<sup>26</sup>
+
+Funktionsgruppe D; Lohnklasse 21
+
+Aufgaben:
+
+- Unterrichten und Führen von Lernenden im Klassen-, Halbklassen-, Gruppen- oder Einzelunterricht in Absprache mit der Klassenlehrperson
+- Unterstützen der Klassenlehrperson im Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
+
+Fachkompetenz:
+
+- Lehrdiplom für die Sekundarstufe I
+
+Lehrperson für die Musikschule<sup>27</sup>
 
 Funktionsgruppe D; Lohnklasse 19
 
@@ -393,13 +433,15 @@ Aufgaben: Unterrichten von Lernenden an einer Musikschule: Einzel-, Gruppen- und
 - Evaluieren der eigenen Tätigkeit
 - Sichweiterbilden in allen Tätigkeitsbereichen (inkl. Sichern der eigenen Fachkompetenz)
 
-Fachkompetenz:
+<sup>25</sup> <sup>Gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159), wurde die Be-</sup> zeichnung «Sekundarstufe I der Volksschule» durch «Sekundarschule» ersetzt.
+
+<sup>26</sup> <sup>Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 67) und</sup> verschoben durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159).
+
+<sup>27</sup> <sup>Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 79).</sup> 13
 
 - Master of Arts in Musikpädagogik oder andere gleichwertige Ausbildung
 
-<sup>22</sup> <sup>Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 79).</sup> 12
-
-Lehrperson für die musikalische Grundschule<sup>23</sup>
+Lehrperson für die musikalische Grundschule<sup>28</sup>
 
 Funktionsgruppe D; Lohnklasse 17
 
@@ -418,23 +460,6 @@ Fachkompetenz:
 
 - Bachelor of Arts in Musik und Bewegung oder andere gleichwertige Ausbildung
 
-Klassenhilfe für die Sekundarstufe I der Volksschule (inkl. Lernbegleitung in Tagesstrukturen)<sup>24</sup>
-
-Funktionsgruppe D; Lohnklasse 21
-
-Aufgaben:
-
-- Unterrichten und Führen von Lernenden im Klassen-, Halbklassen-, Gruppen- oder Einzelunterricht in Absprache mit der Klassenlehrperson
-- Unterstützen der Klassenlehrperson im Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
-
-Fachkompetenz:
-
-- Lehrdiplom für die Sekundarstufe I
-
-<sup>23</sup> <sup>Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 79).</sup>
-
-<sup>24</sup> <sup>Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 67).</sup> 13
-
 Logopädin/Logopäde und Psychomotorik-Therapeutin/Psychomotorik-Therapeut
 
 Funktionsgruppe D; Lohnklasse 19
@@ -447,6 +472,9 @@ Aufgaben: Durchführen von Therapien bei Lernenden und Kindern im Vorschulalter
 - Beraten der im Einzelfall Beteiligten
 - fallbezogenes Administrieren
 - Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten und Amtsstellen
+
+<sup>28</sup> <sup>Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 79).</sup> 14
+
 - Beraten und Informieren der Erziehungsberechtigten, der Schulen, der Öffentlichkeit und von Fachstellen (inkl. Prävention)
 - Gestalten und Organisieren der eigenen Fachstelle und der schulischen Dienste (Mitarbeit in schulinternen Projekten)
 - Entwickeln und Evaluieren der eigenen Fachstelle und der schulischen Dienste
@@ -468,7 +496,7 @@ Aufgaben: Beraten und Begleiten von Lernenden und ihren Bezugspersonen in sozial
 - Beraten im interkulturellen Bereich
 - Mitarbeiten in und Initiieren von präventiven Schulhausprojekten
 - Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, Schulen, schulischen Diensten, ambulanten Beratungsstellen und Amtsstellen
-- Gestalten und Organisieren der eigenen Fachstelle (Mitarbeit in schulinternen Projekten) 14
+- Gestalten und Organisieren der eigenen Fachstelle (Mitarbeit in schulinternen Projekten)
 - Entwickeln und Evaluieren der eigenen Fachstelle
 - Evaluieren der eigenen Tätigkeit
 - Sichweiterbilden in allen Tätigkeitsbereichen
@@ -479,7 +507,7 @@ Fachkompetenz:
 
 und
 
-- eine berufsfeldbezogene Weiterbildung im Umfang eines Nachdiplomkurses
+- eine berufsfeldbezogene Weiterbildung im Umfang eines Nachdiplomkurses 15
 
 Schulpsychologin/Schulpsychologe
 
@@ -499,9 +527,7 @@ Aufgaben: Erfassen, Abklären und Beurteilen von Lernenden
 
 Fachkompetenz:
 
-- Master-Diplom in Psychologie<sup>25</sup>
-
-<sup>25</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup> 15
+- Master-Diplom in Psychologie<sup>29</sup>
 
 Heilpädagogische Früherzieherin/Heilpädagogischer Früherzieher
 
@@ -517,14 +543,16 @@ Aufgaben: Durchführen von heilpädagogischer Früherziehung beim Kind zu Hause 
 - Zusammenarbeiten mit Lehrpersonen der Kindergartenstufe, Erziehungsberechtigten, schulischen Diensten und Amtsstellen
 - Gestalten und Organisieren der eigenen Fachstelle und der schulischen Dienste
 - Entwickeln und Evaluieren der eigenen Fachstelle und der schulischen Dienste
-- Evaluieren der eigenen Tätigkeit
+
+<sup>29</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup> 16
+
 - Sichweiterbilden in allen Tätigkeitsbereichen
 
 Fachkompetenz:
 
 - Diplom für Heilpädagogik im Vorschulalter einer Universität oder Fachhochschule
 
-Klassenassistentin/Klassenassistent I<sup>26</sup>
+Klassenassistentin/Klassenassistent I<sup>30</sup>
 
 Funktionsgruppe D; Lohnklasse 12
 
@@ -539,9 +567,7 @@ Fachkompetenz:
 - Diplom in Sozialpädagogik (HFS) oder mindestens 3-jährige Ausbildung im Sekundärbereich der sozialen Arbeit
 - erweiterte Praxiskenntnisse
 
-<sup>26</sup> <sup>Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 67).</sup> 16
-
-Klassenassistentin/Klassenassistent II für die Sonderschulen<sup>27</sup>
+Klassenassistentin/Klassenassistent II für die Sonderschulen<sup>31</sup>
 
 Funktionsgruppe D; Lohnklasse 8
 
@@ -552,13 +578,63 @@ Aufgaben: Unterstützen der Lehrperson bei der Schulung von Lernenden mit einer 
 - Unterstützen bei der Förderung und Schulung der Lernenden nach Anweisung
 - Mitarbeiten bei der Gestaltung des Schulalltages
 
-Fachkompetenz:
+<sup>30</sup> <sup>Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 67).</sup>
+
+<sup>31</sup> <sup>Fassung des Titels der Funktionsumschreibung gemäss Änderung vom 1. Februar 2011, in Kraft seit</sup> dem 1. März 2011 (G 2011 67). 17
 
 - abgeschlossene Berufsausbildung
 
 und
 
 - gewisse Praxiskenntnisse im Umgang mit Menschen mit einer Behinderung
+
+Betreuerin/Betreuer in Tagesstrukturen<sup>32</sup>
+
+Funktionsgruppe D; Lohnklasse 15
+
+Aufgaben: Betreuen und Fördern von Lernenden in schul- und familienergänzenden Tagesstrukturen
+
+- Leiten einer Gruppe von Lernenden
+- Planen und Durchführen des Tagesablaufes und der Freizeitaktivitäten
+- Planen und Durchführen der Betreuung, Förderung und Erziehung der Lernenden
+- Ausführen von organisatorischen und administrativen Arbeiten
+- Zusammenarbeiten mit Erziehungsberechtigten und Lehrpersonen sowie Amts- und Fachstellen
+- Gestalten, Entwickeln und Evaluieren der eigenen schul- und familienergänzenden Tagesstrukturen
+- Evaluieren der eigenen Tätigkeit
+- Sichweiterbilden in allen Tätigkeitsbereichen
+
+Fachkompetenz:
+
+- Fachausbildung in Sozialpädagogik im Umfang eines Bachelor-Diploms oder vergleichbares Diplom einer höheren Fachschule
+
+oder
+
+- Fachausbildung in Sozialarbeit oder soziokultureller Animation im Umfang eines Bachelor-Diploms oder ein vergleichbares Diplom einer höheren Fachschule oder ein Lehrdiplom für die Volksschule
+
+und
+
+- Praxiskenntnisse
+
+<sup>32</sup> <sup>Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159).</sup> 18
+
+Assistentin/Assistent Betreuung in Tagesstrukturen<sup>33</sup>
+
+Funktionsgruppe D; Lohnklasse 8
+
+Aufgaben: Mithilfe bei der Beaufsichtigung und Betreuung von Lernenden in schul- und familienergänzenden Tagesstrukturen
+
+- Mitarbeiten bei der Betreuung und Förderung der Lernenden
+- Begleiten und Unterstützen bei Aktivitäten
+- Ausführen von haushälterischen Aufgaben
+- Ausführen von organisatorischen und einfachen administrativen Aufgaben
+
+Fachkompetenz:
+
+- abgeschlossene Berufsausbildung
+
+und
+
+- Praxiskenntnisse im Umgang mit Kindern und Jugendlichen
 
 Lehrperson I für das Untergymnasium
 
@@ -577,11 +653,11 @@ Aufgaben: Unterrichten und Führen von Lernenden in der Regel im Klassenunterric
 
 Fachkompetenz:
 
-- Master-Diplom und Diplom für das Höhere Lehramt oder eine andere fachliche und pädagogische Ausbildung mit gleichem Niveau<sup>28</sup>
+- Master-Diplom und Diplom für das Höhere Lehramt oder eine andere fachliche und pädagogische Ausbildung mit gleichem Niveau<sup>34</sup>
 
-<sup>27</sup> <sup>Fassung des Titels der Funktionsumschreibung gemäss Änderung vom 1. Februar 2011, in Kraft seit</sup> dem 1. März 2011 (G 2011 67).
+<sup>33</sup> <sup>Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159).</sup>
 
-<sup>28</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup> 17
+<sup>34</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup> 19
 
 Lehrperson für den Unterricht in Brückenangeboten
 
@@ -605,7 +681,7 @@ Fachkompetenz:
 
 und
 
-- Weiterbildung in Beratung und Coaching im Umfang eines Nachdiplomkurses<sup>29</sup>
+- Weiterbildung in Beratung und Coaching im Umfang eines Nachdiplomkurses<sup>35</sup>
 
 Lehrperson für das Obergymnasium und das Kurzzeitgymnasium
 
@@ -621,14 +697,13 @@ Aufgaben: Unterrichten und Führen von Lernenden in der Regel im Klassenunterric
 - Examinieren bei Maturitätsprüfungen
 - Entwickeln und Evaluieren der eigenen Schule
 
-<sup>29</sup> <sup>Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup> 18
+<sup>35</sup> <sup>Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup> 20
 
-- Evaluieren der eigenen Tätigkeit
 - Sichweiterbilden in allen Tätigkeitsbereichen
 
 Fachkompetenz:
 
-- Universitäres Master-Diplom und Diplom für das Höhere Lehramt oder eine andere fachliche und pädagogische Ausbildung mit gleichem Niveau<sup>30</sup>
+- Universitäres Master-Diplom und Diplom für das Höhere Lehramt oder eine andere fachliche und pädagogische Ausbildung mit gleichem Niveau<sup>36</sup>
 
 Lehrperson an der Maturitätsschule für Erwachsene
 
@@ -652,15 +727,15 @@ Fachkompetenz:
 
 und
 
-- Weiterbildung im Bereich der Erwachsenenbildung<sup>31</sup>
+- Weiterbildung im Bereich der Erwachsenenbildung<sup>37</sup>
 
-Funktion «Lehrperson an Seminaren»<sup>32</sup>
+Funktion «Lehrperson an Seminaren»<sup>38</sup>
 
-<sup>30</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup>
+<sup>36</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup>
 
-<sup>31</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup>
+<sup>37</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup>
 
-<sup>32</sup> <sup>Aufgehoben durch Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 175).</sup> 19
+<sup>38</sup> <sup>Aufgehoben durch Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 175).</sup> 21
 
 Lehrperson für die Berufsfachschule, die Berufsmittelschule und die Fachmittelschule
 
@@ -684,9 +759,9 @@ Fachkompetenz:
 
 und
 
-- Höheres Lehramt, Lehrbefähigung für die Sekundarstufe II oder eine zusätzliche berufspädagogische Bildung<sup>33</sup>
+- Höheres Lehramt, Lehrbefähigung für die Sekundarstufe II oder eine zusätzliche berufspädagogische Bildung<sup>39</sup>
 
-Lehrperson für Instrumentalunterricht und Sologesang an Gymnasien und Fachmittelschulen  <sup>34</sup>
+Lehrperson für Instrumentalunterricht und Sologesang an Gymnasien und Fachmittelschulen  <sup>40</sup>
 
 Funktionsgruppe C/D; Lohnklasse 21
 
@@ -695,12 +770,12 @@ Aufgaben: Unterrichten in den Fächern Instrumentalunterricht und Sologesang
 - Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts (inkl. persönliches Üben)
 - Beraten und Begleiten der Lernenden
 - Beurteilen der Lernenden
+
+<sup>39</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup>
+
+<sup>40</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 175).</sup> 22
+
 - Zusammenarbeiten mit Erziehungsberechtigten und Fachstellen
-
-<sup>33</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup>
-
-<sup>34</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 175).</sup> 20
-
 - Mitarbeiten und Examinieren bei Diplom- und Maturitätsprüfungen
 - Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
 - Entwickeln und Evaluieren der Schule
@@ -737,7 +812,7 @@ Fachkompetenz:
 
 und
 
-- erwachsenendidaktische oder hochschuldidaktische Qualifikationen 21
+- erwachsenendidaktische oder hochschuldidaktische Qualifikationen 23
 
 Lehrperson an Tertiärschulen im Nichthochschulbereich
 
@@ -761,7 +836,7 @@ Fachkompetenz:
 
 und
 
-- erwachsenenbildnerische, fachdidaktische oder fachwissenschaftliche bzw. fachliche Weiterbildung<sup>35</sup>
+- erwachsenenbildnerische, fachdidaktische oder fachwissenschaftliche bzw. fachliche Weiterbildung<sup>41</sup>
 
 Dozierende/Dozierender an Fachhochschulen Assistenzprofessorin/Assistenzprofessor an der Universität
 
@@ -776,7 +851,7 @@ Aufgaben: Unterrichten und Führen von Erwachsenen mit Sekundarstufe-II-Abschlus
 - Zusammenarbeiten mit Dozierenden, Behörden, einschlägigen Organisationen und der Wirtschaft
 - Mitwirken bei der Planung, Entwicklung und der Evaluation der eigenen Bildungsinstitution (Mitarbeit in Projekten innerhalb der Institution)
 
-<sup>35</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup> 22
+<sup>41</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup> 24
 
 - Evaluation der eigenen Tätigkeit im Rahmen des FH-Evaluationssystems
 - Betreiben anwendungsorientierter Forschung und Entwicklung, Wissens- und Technologietransfers sowie Erbringen von Dienstleistungen gemäss persönlichem Leistungsauftrag
@@ -818,7 +893,7 @@ und
 
 und
 
-- didaktische Qualifikation im Hochschulbereich 23
+- didaktische Qualifikation im Hochschulbereich 25
 
 Schulleiterin/Schulleiter
 
@@ -841,11 +916,11 @@ und
 
 Bei der Einreihung werden die Schulstufe, die Grösse der zu leitenden Schule, die Komplexität der Aufgaben und das Schulleitungsmodell berücksichtigt.
 
-Beträgt der Anteil der Schulleitungsfunktion an den Volksschulen mindestens 75 Prozent eines Vollpensums, wird die Schulleitungstätigkeit und die Lehrtätigkeit gemäss Einreihung als Schulleiterin oder Schulleiter besoldet.<sup>36</sup>
+Beträgt der Anteil der Schulleitungsfunktion an den Volksschulen mindestens 75 Prozent eines Vollpensums, wird die Schulleitungstätigkeit und die Lehrtätigkeit gemäss Einreihung als Schulleiterin oder Schulleiter besoldet.<sup>42</sup>
 
 Lehrperson im Weiterbildungsbereich
 
-Lohnklassen 13–26, individuelle Festlegung in der Kompetenz der Dienststelle<sup>37</sup>
+Lohnklassen 13–26, individuelle Festlegung in der Kompetenz der Dienststelle<sup>43</sup>
 
 Aufgaben: Unterrichten und Führen von Erwachsenen
 
@@ -861,9 +936,9 @@ Fachkompetenz:
 
 - abhängig vom Unterrichtsfach und -niveau des Kurses/Lehrganges
 
-<sup>36</sup> <sup>Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup>
+<sup>42</sup> <sup>Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).</sup>
 
-<sup>37</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup> 24
+<sup>43</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).</sup> 26
 
 ## Funktionszulagen und besondere Entschädigungen
 
