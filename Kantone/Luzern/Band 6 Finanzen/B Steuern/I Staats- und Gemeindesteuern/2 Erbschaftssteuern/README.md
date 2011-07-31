@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [440](440%20Reglement%20%C3%BCber%20die%20Aufnahme%2C%20die%20Promotion%20und%20die%20Diplompr%C3%BCfungen%20an%20den%20Wirtschaftsmittelschulen%E2%80%A6.md) | Reglement über die Aufnahme, die Promotion und die Diplomprüfungen an den Wirtschaftsmittelschulen des Kantons Luzern |  | 2007-08-01 | 2008-01-20 |
 | [630](630%20Gesetz%20betreffend%20die%20Erbschaftssteuern%20%28EStG%29.md) | Gesetz betreffend die Erbschaftssteuern | EStG | 2002-01-01 | 2011-01-01 ([LU 2009-75](https://srl.lu.ch/api/de/change_documents/file_dictionaries/562/pdf_file)) |
 | [632](632%20Verordnung%20betreffend%20Mitteilung%20von%20Erbschaftsf%C3%A4llen.md) | Verordnung betreffend Mitteilung von Erbschaftsfällen |  | 1910-01-01 | 2008-01-01 |
 | [807](807%20Verordnung%20f%C3%BCr%20das%20Ausbildungszentrum%20f%C3%BCr%20Gesundheitsberufe%20des%20Kantons%20Luzern.md) | Verordnung für das Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2005-10-01 | 2009-03-01 |
