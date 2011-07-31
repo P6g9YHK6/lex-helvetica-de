@@ -2,9 +2,9 @@
 canton: "LU"
 nr: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren"
-short: "Verordnung zum OGB"
+short: "Verordnung zum OGB, OGBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/262"
-version_date: "2011-01-01"
+version_date: "2011-08-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 262 Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren (Verordnung zum OGB) 
 
-## vom 17. Dezember 2010* (Stand 1. Januar 2011)
+## vom 17. Dezember 2010* (Stand 1. August 2011)
 
 Das Obergericht des Kantons Luzern,
 
-gestützt auf die §§ 12 Absatz 5, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1, 56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_17_dezember_2010_stand_1_januar_2011-1], § 20 Absatz 3 des Archivgesetzes vom 16. Juni 2003[^vom_17_dezember_2010_stand_1_januar_2011-2] und § 23 Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^vom_17_dezember_2010_stand_1_januar_2011-3] ,
+gestützt auf die §§ 12 Absatz 5, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1, 56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_17_dezember_2010_stand_1_august_2011-1], § 20 Absatz 3 des Archivgesetzes vom 16. Juni 2003[^vom_17_dezember_2010_stand_1_august_2011-2] und § 23 Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^vom_17_dezember_2010_stand_1_august_2011-3] ,
 
 beschliesst:
 
-[^vom_17_dezember_2010_stand_1_januar_2011-1]: SRL Nr. 260 (G 2010 129)
-[^vom_17_dezember_2010_stand_1_januar_2011-2]: SRL Nr. 585
-[^vom_17_dezember_2010_stand_1_januar_2011-3]: SRL Nr. 600 (G 2010 252)
+[^vom_17_dezember_2010_stand_1_august_2011-1]: SRL Nr. 260 (G 2010 129)
+[^vom_17_dezember_2010_stand_1_august_2011-2]: SRL Nr. 585
+[^vom_17_dezember_2010_stand_1_august_2011-3]: SRL Nr. 600 (G 2010 252)
 
 ## A. Organisation und Aufgaben der Justizbehörden
 
@@ -33,9 +33,9 @@ beschliesst:
 
 #### § 1 <a id="art-1"></a>
 
-Gruppen Es bestehen folgende Gruppen: a. Gruppe erstinstanzliche Gerichte, b. Gruppe Schlichtungsbehörden, c. Gruppe Grundbuch, 2
+Gruppen Es bestehen folgende Gruppen: a. Gruppe erstinstanzliche Gerichte, b. Gruppe Schlichtungsbehörden, 2
 
-d. Gruppe Konkursämter.
+c. Gruppe Grundbuch, d. Gruppe Konkursämter.
 
 #### § 2 <a id="art-2"></a>
 
@@ -52,7 +52,9 @@ a. Zusammensetzung
 
 #### § 3 <a id="art-3"></a>
 
-Mitglieder der Gruppe Zur Gruppe erstinstanzliche Gerichte gehören a. die Bezirksgerichte, b. das Arbeitsgericht, c. das Kriminalgericht, d. das Jugendgericht, e. das Zwangsmassnahmengericht, f. die Schlichtungsbehörde Arbeit, g. die Schlichtungsbehörde Gleichstellung. 3
+Mitglieder der Gruppe Zur Gruppe erstinstanzliche Gerichte gehören a. die Bezirksgerichte, b. das Arbeitsgericht, c. das Kriminalgericht, d. das Jugendgericht, e. das Zwangsmassnahmengericht, 3
+
+f. die Schlichtungsbehörde Arbeit, g. die Schlichtungsbehörde Gleichstellung.
 
 b. Organe
 
@@ -80,9 +82,9 @@ Die Geschäftsleitung besteht aus dem Präsidenten oder der Präsidentin, dem st
 
 - b. Aufgaben
 
-Die Geschäftsleitung ist zuständig für a. die Anstellung und Entlassung von Personal der zentralen Einsatzgruppe (Pool), b. die Zuweisung von Anteilen am Leistungsauftrag und am Globalbudget, c. die Zuweisung von personellen Mitteln aus der zentralen Einsatzgruppe (Pool) an die Gerichte, d. den Einsatz der frei einsetzbaren Richterinnen und Richter und der Gerichtsschreiberinnen und Gerichtsschreiber der Gruppe, e. den befristeten Einsatz von an ein bestimmtes Gericht gewählten Richterinnen und Richtern an einem anderen Gericht im Einvernehmen mit den Betroffenen, f. die Koordination der individuellen Besoldungsanpassungen (IBA), 4
+Die Geschäftsleitung ist zuständig für a. die Anstellung und Entlassung von Personal der zentralen Einsatzgruppe (Pool), b. die Zuweisung von Anteilen am Leistungsauftrag und am Globalbudget, c. die Zuweisung von personellen Mitteln aus der zentralen Einsatzgruppe (Pool) an die Gerichte, d. den Einsatz der frei einsetzbaren Richterinnen und Richter und der Gerichtsschreiberinnen und Gerichtsschreiber der Gruppe, 4
 
-g. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen zu LOG (leistungsorientierte Gerichte).
+e. den befristeten Einsatz von an ein bestimmtes Gericht gewählten Richterinnen und Richtern an einem anderen Gericht im Einvernehmen mit den Betroffenen, f. die Koordination der individuellen Besoldungsanpassungen (IBA), g. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen zu LOG (leistungsorientierte Gerichte).
 
 #### § 8 Erweiterte Geschäftsleitung <a id="art-8"></a>
 
@@ -104,11 +106,11 @@ Leiter oder Leiterin der Administration Der Leiter oder die Leiterin der Adminis
 
 #### § 11 <a id="art-11"></a>
 
-Führungsebenen Die Gruppe führt über die der erweiterten Geschäftsleitung angehörenden Gerichtspräsidentinnen und -präsidenten. Diese vertreten ihr Gericht gegenüber der Gruppe. Sie setzen die Entscheidungen der Gruppe um.
+Führungsebenen Die Gruppe führt über die der erweiterten Geschäftsleitung angehörenden Gerichtspräsidentinnen und -präsidenten. Diese vertreten ihr Gericht gegenüber der Gruppe. Sie setzen die Entscheidungen der Gruppe um. 5
 
 #### § 12 Wahl der Organe <a id="art-12"></a>
 
-<sup>1</sup> Das Obergericht wählt den Präsidenten oder die Präsidentin der Gruppe. 5
+<sup>1</sup> Das Obergericht wählt den Präsidenten oder die Präsidentin der Gruppe.
 
 <sup>2</sup> Die erweiterte Geschäftsleitung wählt den stellvertretenden Präsidenten oder die stellvertretende Präsidentin und den Leiter oder die Leiterin der Administration.
 
@@ -132,13 +134,11 @@ c. Organisationsstruktur
 
 <sup>1</sup> Die Abteilungen sind Untereinheiten der Gerichte.
 
-<sup>2</sup> Sie sind in ihrer Rechtsprechungsfunktion selbständig.
+<sup>2</sup> Sie sind in ihrer Rechtsprechungsfunktion selbständig. 6
 
 #### § 16 <a id="art-16"></a>
 
-Jugendgericht Das Jugendgericht ist Teil der Abteilung des Bezirksgerichts Luzern, welcher der Jugendgerichtspräsident oder die Jugendgerichtspräsidentin angehört. Seine Aufgaben 6
-
-werden in Doppelfunktion erfüllt. Das Jugendgericht ist in seiner Rechtsprechungsfunktion selbständig.
+Jugendgericht Das Jugendgericht ist Teil der Abteilung des Bezirksgerichts Luzern, welcher der Jugendgerichtspräsident oder die Jugendgerichtspräsidentin angehört. Seine Aufgaben werden in Doppelfunktion erfüllt. Das Jugendgericht ist in seiner Rechtsprechungsfunktion selbständig.
 
 #### § 17 <a id="art-17"></a>
 
@@ -166,13 +166,13 @@ Die Gruppe führt eine eigene Buchhaltung für a. die zentrale Einsatzgruppe (Po
 
 - d. Koordination der Rechnungsführung
 
-Die Gruppe kann in Absprache mit der kantonalen Gerichtskasse und mit den betroffenen Gerichten die Buchhaltung und Rechnungsführung personell koordinieren oder durch die Zentralbuchhaltung führen lassen.
+Die Gruppe kann in Absprache mit der kantonalen Gerichtskasse und mit den betroffenen Gerichten die Buchhaltung und Rechnungsführung personell koordinieren oder durch die Zentralbuchhaltung führen lassen. 7
 
 d. Ergänzende Regelungen
 
 #### § 22 <a id="art-22"></a>
 
-Regelungskompetenz Die Gruppe erlässt ergänzende Regelungen für sich und ihre Mitglieder in einem inter-nen Beschluss, der vom Obergericht zu genehmigen ist. 7
+Regelungskompetenz Die Gruppe erlässt ergänzende Regelungen für sich und ihre Mitglieder in einem inter-nen Beschluss, der vom Obergericht zu genehmigen ist.
 
 e. Zusätzliche Aufgaben
 
@@ -204,7 +204,7 @@ Sicherheit Die Gruppe koordiniert die Sicherheitsbelange für die Gerichtsgebäu
 
 <sup>2</sup> Sie vertritt die Anliegen der Gerichte betreffend die Software und ihre Anwendung.
 
-<sup>3</sup> Sie stellt in Projekten das notwendige Fachpersonal.
+<sup>3</sup> Sie stellt in Projekten das notwendige Fachpersonal. 8
 
 #### § 27 <a id="art-27"></a>
 
@@ -212,9 +212,7 @@ Anpassungen Die Gruppe hat die für eine neue Amtsperiode notwendigen Anpassunge
 
 #### § 28 Weitere Aufgaben <a id="art-28"></a>
 
-<sup>1</sup> Die Gruppe kann a. sich für die Koordination der Rechtsanwendung unter den Gerichten einsetzen, b. den Kontakt zum Luzerner Anwaltsverband pflegen, 8
-
-c. mit der Staatsanwaltschaft und den Schlichtungsbehörden Absprachen über die Zusammenarbeit treffen.
+<sup>1</sup> Die Gruppe kann a. sich für die Koordination der Rechtsanwendung unter den Gerichten einsetzen, b. den Kontakt zum Luzerner Anwaltsverband pflegen, c. mit der Staatsanwaltschaft und den Schlichtungsbehörden Absprachen über die Zusammenarbeit treffen.
 
 <sup>2</sup> Das Obergericht ist über Beschlüsse und Absprachen zu informieren.
 
@@ -236,7 +234,7 @@ Organe Die Organe der Gruppe sind a. der Präsident oder die Präsidentin Gruppe
 
 <sup>1</sup> Der Präsident oder die Präsidentin Gruppe Schlichtungsbehörden führt die Gruppe, soweit nicht die Geschäftsleitung zuständig ist.
 
-<sup>2</sup> Er oder sie erfüllt insbesondere folgende Aufgaben: a. Vorsitz in der Geschäftsleitung, b. Vertretung der Gruppe nach aussen.
+<sup>2</sup> Er oder sie erfüllt insbesondere folgende Aufgaben: a. Vorsitz in der Geschäftsleitung, b. Vertretung der Gruppe nach aussen. 9
 
 <sup>3</sup> Der stellvertretende Präsident oder die stellvertretende Präsidentin vertritt den Präsidenten oder die Präsidentin.
 
@@ -244,9 +242,11 @@ Organe Die Organe der Gruppe sind a. der Präsident oder die Präsidentin Gruppe
 
 - a. Zusammensetzung
 
-Die Geschäftsleitung besteht aus dem Präsidenten oder der Präsidentin der Schlichtungsbehörde Miete und Pacht und den Friedensrichterinnen und -richtern. 9
+Die Geschäftsleitung besteht aus dem Präsidenten oder der Präsidentin der Schlichtungsbehörde Miete und Pacht und den Friedensrichterinnen und -richtern.
 
 #### § 33 <a id="art-33"></a>
+
+- b. Aufgaben
 
 Die Geschäftsleitung ist zuständig für a. die Festlegung der Indikatoren für den Leistungsauftrag, b. die Zuweisung von Anteilen am Leistungsauftrag und am Globalbudget, c. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen zu LOG (leistungsorientierte Gerichte), d. die vom Obergericht zu genehmigenden Beschlüsse.
 
@@ -268,7 +268,7 @@ d. Zusätzliche Aufgaben
 
 #### § 36 Informatik <a id="art-36"></a>
 
-<sup>1</sup> Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (Orig)» namentlich a. die Nutzungsrechte für das Intranet, b. die einheitliche Erarbeitung von Vorlagen und Textbausteinen.
+<sup>1</sup> Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (Orig)» namentlich a. die Nutzungsrechte für das Intranet, b. die einheitliche Erarbeitung von Vorlagen und Textbausteinen. 10
 
 <sup>2</sup> Sie vertritt die Anliegen ihrer Mitglieder betreffend die Software und ihre Anwendung.
 
@@ -276,9 +276,7 @@ d. Zusätzliche Aufgaben
 
 #### § 37 Weitere Aufgaben <a id="art-37"></a>
 
-<sup>1</sup> Die Gruppe kann a. sich für die Koordination der Rechtsanwendung unter den Schlichtungsbehörden einsetzen, 10
-
-b. mit den erstinstanzlichen Gerichten Absprachen über die Zusammenarbeit treffen.
+<sup>1</sup> Die Gruppe kann a. sich für die Koordination der Rechtsanwendung unter den Schlichtungsbehörden einsetzen, b. mit den erstinstanzlichen Gerichten Absprachen über die Zusammenarbeit treffen.
 
 <sup>2</sup> Das Obergericht ist über Beschlüsse und Absprachen zu informieren.
 
@@ -300,9 +298,9 @@ Organe Die Organe der Gruppe sind a. der Leiter oder die Leiterin Grundbuch, b. 
 
 <sup>1</sup> Der Leiter oder die Leiterin Grundbuch führt die Gruppe, soweit nicht die Geschäftsleitung zuständig ist.
 
-<sup>2</sup> Er oder sie erfüllt insbesondere folgende Aufgaben: a. Vorsitz in der Geschäftsleitung, b. Wahl des Leiters oder der Leiterin Zentrale Dienste, c. personelle Führung der Grundbuchverwalterinnen und -verwalter, des stellvertretenden Leiters oder der stellvertretenden Leiterin Grundbuch und des Leiters oder der Leiterin Zentrale Dienste, d. Entscheid über den Ressourcenausgleich innerhalb der Gruppe, e. Koordination der Einreihung der Angestellten der Grundbuchämter, f. Koordination der individuellen Besoldungsanpassung (IBA), g. Verantwortung für Controlling und Qualitätsmanagement der Gruppe, h. Erarbeitung von Vorschlägen für Gesetzgebung und Reglemente zuhanden des Obergerichts, i. Koordination des Projektmanagements, 11
+<sup>2</sup> Er oder sie erfüllt insbesondere folgende Aufgaben: a. Vorsitz in der Geschäftsleitung, b. Wahl des Leiters oder der Leiterin Zentrale Dienste, 11
 
-j. Vertretung der Gruppe nach aussen.
+c. personelle Führung der Grundbuchverwalterinnen und -verwalter, des stellvertretenden Leiters oder der stellvertretenden Leiterin Grundbuch und des Leiters oder der Leiterin Zentrale Dienste, d. Entscheid über den Ressourcenausgleich innerhalb der Gruppe, e. Koordination der Einreihung der Angestellten der Grundbuchämter, f. Koordination der individuellen Besoldungsanpassung (IBA), g. Verantwortung für Controlling und Qualitätsmanagement der Gruppe, h. Erarbeitung von Vorschlägen für Gesetzgebung und Reglemente zuhanden des Obergerichts, i. Koordination des Projektmanagements, j. Vertretung der Gruppe nach aussen.
 
 <sup>3</sup> Der Leiter oder die Leiterin Grundbuch kann zur Erledigung seiner oder ihrer Aufgaben den stellvertretenden Leiter oder die stellvertretende Leiterin Grundbuch wie auch eine Assistenz beiziehen.
 
@@ -318,15 +316,13 @@ j. Vertretung der Gruppe nach aussen.
 
 - b. Aufgaben
 
-Die Geschäftsleitung ist zuständig für a. das Leitbild der Gruppe, b. die Strategien zur Grundbuchentwicklung, c. die Festlegung der Indikatoren für den Leistungsauftrag, d. die Zuweisung von Anteilen am Leistungsauftrag und am Globalbudget, e. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen zu LOG (leistungsorientierte Gerichte), f. die vom Obergericht zu genehmigenden Beschlüsse, g. die Berichte zum Geschäftsgang und zu den Finanzen, h. die Sicherstellung der einheitlichen Fachanwendung und übergreifender Koordination, i. die Festlegung der Zahl der Praktikantenstellen und deren Aufteilung auf die Grundbuchämter, j. die Koordination der Berufsausbildung für die Lernenden in den Grundbuchämtern, k. die allgemeine Behandlung von komplexen Rechtsfragen.
+Die Geschäftsleitung ist zuständig für a. das Leitbild der Gruppe, b. die Strategien zur Grundbuchentwicklung, c. die Festlegung der Indikatoren für den Leistungsauftrag, d. die Zuweisung von Anteilen am Leistungsauftrag und am Globalbudget, e. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen zu LOG (leistungsorientierte Gerichte), f. die vom Obergericht zu genehmigenden Beschlüsse, g. die Berichte zum Geschäftsgang und zu den Finanzen, h. die Sicherstellung der einheitlichen Fachanwendung und übergreifender Koordination, i. die Festlegung der Zahl der Praktikantenstellen und deren Aufteilung auf die Grundbuchämter, j. die Koordination der Berufsausbildung für die Lernenden in den Grundbuchämtern, k. die allgemeine Behandlung von komplexen Rechtsfragen. 12
 
 #### § 43 Leiter oder Leiterin Zentrale Dienste <a id="art-43"></a>
 
 <sup>1</sup> Die Zentralen Dienste werden wenn möglich vom Leiter oder von der Leiterin Grundbuch geführt.
 
-<sup>2</sup> Der Leiter oder die Leiterin Zentrale Dienste erfüllt folgende Aufgaben: a. administrative Vorbereitung des Finanzplans und des Globalbudgets, b. administrative Bewirtschaftung des Globalbudgets, c. Vorbereitung der Finanzberichterstattung der Gruppe, d. Koordination des Rechnungswesens, e. Umsetzung der fachtechnischen Weisungen der kantonalen Gerichtskasse, f. Umsetzung der Informatikaufgaben der Gruppe, g. Reporting für Controlling und Qualitätsmanagement, 12
-
-h. Koordination des E-Government, i. Dokumentenmanagement und Archivierung, j. Leitung von Projekten, Mitarbeit in Projekten, k. personelle Führung der Mitarbeiter der Zentralen Dienste.
+<sup>2</sup> Der Leiter oder die Leiterin Zentrale Dienste erfüllt folgende Aufgaben: a. administrative Vorbereitung des Finanzplans und des Globalbudgets, b. administrative Bewirtschaftung des Globalbudgets, c. Vorbereitung der Finanzberichterstattung der Gruppe, d. Koordination des Rechnungswesens, e. Umsetzung der fachtechnischen Weisungen der kantonalen Gerichtskasse, f. Umsetzung der Informatikaufgaben der Gruppe, g. Reporting für Controlling und Qualitätsmanagement, h. Koordination des E-Government, i. Dokumentenmanagement und Archivierung, j. Leitung von Projekten, Mitarbeit in Projekten, k. personelle Führung der Mitarbeiter der Zentralen Dienste.
 
 c. Führung
 
@@ -346,15 +342,15 @@ Berufsausbildung (Rechtspraktikantinnen und -praktikanten und Lernende)
 
 <sup>1</sup> Die Gruppe legt die Zahl der Praktikumsstellen fest und teilt sie auf die einzelnen Grundbuchämter auf.
 
-<sup>2</sup> Sie koordiniert die Berufsausbildung in den Grundbuchämtern.
+<sup>2</sup> Sie koordiniert die Berufsausbildung in den Grundbuchämtern. 13
 
-#### § 47 Informatik <a id="art-47"></a>
+#### § 47 <a id="art-47"></a>
 
 <sup>1</sup> Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (Orig)» namentlich a. die Nutzungsrechte für das Intranet, b. die einheitliche Erarbeitung von Vorlagen.
 
 <sup>2</sup> Sie vertritt die Anliegen der Grundbuchämter betreffend die Software und ihre Anwendung.
 
-<sup>3</sup> Sie stellt in Projekten das notwendige Fachpersonal. 13
+<sup>3</sup> Sie stellt in Projekten das notwendige Fachpersonal.
 
 ### 5. Gruppe Konkursämter
 
@@ -376,7 +372,7 @@ Organe Die Organe der Gruppe sind a. der Leiter oder die Leiterin Gruppe Konkurs
 
 <sup>2</sup> Er oder sie erfüllt insbesondere folgende Aufgaben: a. Vorsitz in der Geschäftsleitung, b. Vertretung der Gruppe nach aussen.
 
-<sup>3</sup> Er oder sie kann einzelne Aufgaben dem stellvertretenden Leiter oder der stellvertretenden Leiterin Gruppe Konkursämter übertragen.
+<sup>3</sup> Er oder sie kann einzelne Aufgaben dem stellvertretenden Leiter oder der stellvertretenden Leiterin Gruppe Konkursämter übertragen. 14
 
 <sup>4</sup> Er oder sie wird durch den stellvertretenden Leiter oder die stellvertretende Leiterin Gruppe Konkursämter vertreten.
 
@@ -384,9 +380,11 @@ Organe Die Organe der Gruppe sind a. der Leiter oder die Leiterin Gruppe Konkurs
 
 - a. Zusammensetzung
 
-Die Geschäftsleitung besteht aus dem Leiter oder der Leiterin Gruppe Konkursämter, dem stellvertretenden Leiter oder der stellvertretenden Leiterin Gruppe Konkursämter sowie den übrigen Konkursbeamtinnen und -beamten. 14
+Die Geschäftsleitung besteht aus dem Leiter oder der Leiterin Gruppe Konkursämter, dem stellvertretenden Leiter oder der stellvertretenden Leiterin Gruppe Konkursämter sowie den übrigen Konkursbeamtinnen und -beamten.
 
 #### § 52 <a id="art-52"></a>
+
+- b. Aufgaben
 
 Die Geschäftsleitung ist zuständig für a. die Wahl des stellvertretenden Leiters oder der stellvertretenden Leiterin Gruppe Konkursämter, b. die Festlegung der Indikatoren für den Leistungsauftrag, c. die Zuweisung von Anteilen am Leistungsauftrag und am Globalbudget, d. die Koordination der individuellen Besoldungsanpassungen (IBA), e. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen zu LOG (leistungsorientierte Gerichte), f. die Koordination der Praktikantenstellen, g. die vom Obergericht zu genehmigenden Beschlüsse.
 
@@ -400,15 +398,15 @@ d. Zusätzliche Aufgaben
 
 #### § 54 <a id="art-54"></a>
 
-Berufsausbildung (Rechtspraktikantinnen und -praktikanten und Lernende) Die Gruppe koordiniert den Einsatz der Rechtspraktikantinnen und -praktikanten und die Berufsausbildung in den Kanzleien.
+Berufsausbildung (Rechtspraktikantinnen und -praktikanten und Lernende) Die Gruppe koordiniert den Einsatz der Rechtspraktikantinnen und -praktikanten und die Berufsausbildung in den Kanzleien. 15
 
-#### § 55 Informatik <a id="art-55"></a>
+#### § 55 <a id="art-55"></a>
 
 <sup>1</sup> Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (Orig)» namentlich a. die Nutzungsrechte für das Intranet, b. die einheitliche Anwendung von Vorlagen.
 
 <sup>2</sup> Sie vertritt die Anliegen der Konkursämter betreffend die Software und ihre Anwendung.
 
-<sup>3</sup> Sie stellt in Projekten das notwendige Fachpersonal. 15
+<sup>3</sup> Sie stellt in Projekten das notwendige Fachpersonal.
 
 ## II. Einzelne Justizbehörden
 
@@ -430,7 +428,7 @@ a. Allgemeines
 
 <sup>1</sup> Die Geschäftsleitung des Gerichts kann einen leitenden Gerichtsschreiber oder eine leitende Gerichtsschreiberin bestimmen und dessen oder deren Aufgaben festlegen.
 
-<sup>2</sup> Die Gruppe regelt die Voraussetzungen für die Einreihung.
+<sup>2</sup> Die Gruppe regelt die Voraussetzungen für die Einreihung. 16
 
 #### § 58 <a id="art-58"></a>
 
@@ -442,9 +440,7 @@ Für die Anstellung als Gerichtsschreiber oder Gerichtsschreiberin sind ein abge
 
 - c. Aufgaben
 
-<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber erfüllen insbesondere folgende Aufgaben: a. Protokollführung an Gerichtsverhandlungen, b. Erteilen von Rechtsauskünften, c. Protokollieren von Klagen (Art. 244 Abs. 1 Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^art_59-1] ; ZPO) und Gesuchen (Art. 252 Abs. 1 ZPO), 16
-
-d. Mitwirken bei der Entscheidfällung mit beratender Stimme, e. Motivieren von Entscheiden und Verfügungen, f. Mitunterzeichnen von Entscheiden, g. Betreuen von Rechtspraktikantinnen und -praktikanten, h. Beglaubigungen (nach § 10 Unterabs. b des Beurkundungsgesetzes vom 18. September 1973[^art_59-2] ).
+<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber erfüllen insbesondere folgende Aufgaben: a. Protokollführung an Gerichtsverhandlungen, b. Erteilen von Rechtsauskünften, c. Protokollieren von Klagen (Art. 244 Abs. 1 Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^art_59-1] ; ZPO) und Gesuchen (Art. 252 Abs. 1 ZPO), d. Mitwirken bei der Entscheidfällung mit beratender Stimme, e. Motivieren von Entscheiden und Verfügungen, f. Mitunterzeichnen von Entscheiden, g. Betreuen von Rechtspraktikantinnen und -praktikanten, h. Beglaubigungen (nach § 10 Unterabs. b des Beurkundungsgesetzes vom 18. September 1973[^art_59-2] ).
 
 <sup>2</sup> Die Gerichte können für die Aufgaben von Absatz 1a–c und e auch Rechtspraktikantinnen und -praktikanten und für die Aufgaben von Absatz 1a und c auch Kanzleiangestellte einsetzen.
 
@@ -461,7 +457,7 @@ d. Mitwirken bei der Entscheidfällung mit beratender Stimme, e. Motivieren von 
 
 <sup>3</sup> Richterinnen und Richter, die an zwei Gerichten beziehungsweise an einem Gericht und als frei einsetzbare Richterin oder frei einsetzbarer Richter tätig sind, fallen nicht unter die Begrenzung der Teilzeitpensen.
 
-<sup>4</sup> Es darf höchstens ein Richter oder eine Richterin gleichzeitig mehr als einer Abteilung des Gerichts fest zugewiesen werden. In begründeten Ausnahmefällen kann das Obergericht eine abweichende Regelung gestatten.
+<sup>4</sup> Es darf höchstens ein Richter oder eine Richterin gleichzeitig mehr als einer Abteilung des Gerichts fest zugewiesen werden. In begründeten Ausnahmefällen kann das Obergericht eine abweichende Regelung gestatten. 17
 
 <sup>5</sup> Diese Regelung gilt nicht für das Arbeitsgericht und das Zwangsmassnahmengericht.
 
@@ -471,7 +467,7 @@ d. Mitwirken bei der Entscheidfällung mit beratender Stimme, e. Motivieren von 
 
 <sup>2</sup> Die Summe der Stellenprozente ist die Obergrenze, welche für die Wahl in ordentliche Richterfunktionen zu beachten ist.
 
-<sup>3</sup> Die Gruppe erstinstanzliche Gerichte kann zur Optimierung der Stellenbesetzung Verschiebungen bis zu 50 Stellenprozenten zwischen den einzelnen Gerichten oder zwischen den Gerichten und den frei einsetzbaren Richterstellen vornehmen. Die für die Gruppe geltende Gesamtsumme darf dabei nicht überschritten werden. 17
+<sup>3</sup> Die Gruppe erstinstanzliche Gerichte kann zur Optimierung der Stellenbesetzung Verschiebungen bis zu 50 Stellenprozenten zwischen den einzelnen Gerichten oder zwischen den Gerichten und den frei einsetzbaren Richterstellen vornehmen. Die für die Gruppe geltende Gesamtsumme darf dabei nicht überschritten werden.
 
 #### § 62 <a id="art-62"></a>
 
@@ -489,7 +485,7 @@ b. Organe
 
 #### § 64 <a id="art-64"></a>
 
-Organe Organe der erstinstanzlichen Gerichte sind a. der Gerichtspräsident oder die Gerichtspräsidentin, b. die Geschäftsleitung, c. das Richterkollegium, d. die Abteilungspräsidentinnen und -präsidenten.
+Organe Organe der erstinstanzlichen Gerichte sind a. der Gerichtspräsident oder die Gerichtspräsidentin, b. die Geschäftsleitung, c. das Richterkollegium, d. die Abteilungspräsidentinnen und -präsidenten. 18
 
 #### § 65 Gerichtspräsident oder Gerichtspräsidentin <a id="art-65"></a>
 
@@ -497,9 +493,11 @@ Organe Organe der erstinstanzlichen Gerichte sind a. der Gerichtspräsident oder
 
 <sup>1</sup> Gerichtspräsidentinnen und Gerichtspräsidenten sind a. am Bezirksgericht Kriens ein Abteilungspräsident oder eine Abteilungspräsidentin oder der Präsident oder die Präsidentin des Zwangsmassnahmengerichts, b. an den anderen Bezirksgerichten und am Kriminalgericht ein Abteilungspräsident oder eine Abteilungspräsidentin, c. am Arbeitsgericht der Abteilungspräsident oder die Abteilungspräsidentin.
 
-<sup>2</sup> Die Titelbezeichnungen lauten Bezirksgerichtspräsident oder Bezirksgerichtspräsidentin, Kriminalgerichtspräsident oder Kriminalgerichtspräsidentin und Arbeitsgerichtspräsident oder Arbeitsgerichtspräsidentin. 18
+<sup>2</sup> Die Titelbezeichnungen lauten Bezirksgerichtspräsident oder Bezirksgerichtspräsidentin, Kriminalgerichtspräsident oder Kriminalgerichtspräsidentin und Arbeitsgerichtspräsident oder Arbeitsgerichtspräsidentin.
 
 #### § 66 <a id="art-66"></a>
+
+- b. Aufgaben
 
 <sup>1</sup> Der Gerichtspräsident oder die Gerichtspräsidentin führt das Gericht unter Vorbehalt der Kompetenzen der Geschäftsleitung und des Richterkollegiums.
 
@@ -517,7 +515,7 @@ Organe Organe der erstinstanzlichen Gerichte sind a. der Gerichtspräsident oder
 
 - b. Aufgaben
 
-Die Geschäftsleitung ist zuständig für a. die Regelung grundsätzlicher organisatorischer Fragen des Gerichtsbetriebs, b. die Anstellung und Entlassung von Personal, c. die Zuweisung von Personal an die Abteilungen, d. die Pensenveränderungen von Richterinnen und Richtern während der Amtsdauer, e. die befristete Abweichung bei der Zuweisung von Richterinnen und Richtern an die Abteilungen, f. die befristete Veränderung bei der Fallzuweisung an die Abteilungen, g. die Koordination der Mitarbeiterbeurteilung, h. die individuellen Besoldungsanpassungen, i. die Zuweisung von administrativen Spezialfunktionen an Richterinnen und Richter und Gerichtsschreiberinnen und Gerichtsschreiber.
+Die Geschäftsleitung ist zuständig für a. die Regelung grundsätzlicher organisatorischer Fragen des Gerichtsbetriebs, b. die Anstellung und Entlassung von Personal, c. die Zuweisung von Personal an die Abteilungen, d. die Pensenveränderungen von Richterinnen und Richtern während der Amtsdauer, e. die befristete Abweichung bei der Zuweisung von Richterinnen und Richtern an die Abteilungen, f. die befristete Veränderung bei der Fallzuweisung an die Abteilungen, g. die Koordination der Mitarbeiterbeurteilung, h. die individuellen Besoldungsanpassungen, i. die Zuweisung von administrativen Spezialfunktionen an Richterinnen und Richter und Gerichtsschreiberinnen und Gerichtsschreiber. 19
 
 #### § 69 Abteilungspräsident oder Abteilungspräsidentin <a id="art-69"></a>
 
@@ -527,7 +525,7 @@ Die Geschäftsleitung ist zuständig für a. die Regelung grundsätzlicher organ
 
 <sup>3</sup> Der Abteilungspräsident oder die Abteilungspräsidentin führt seine oder ihre Abteilung in organisatorischer Hinsicht.
 
-<sup>4</sup> Er oder sie ist auch als Einzelrichter oder Einzelrichterin tätig. 19
+<sup>4</sup> Er oder sie ist auch als Einzelrichter oder Einzelrichterin tätig.
 
 <sup>5</sup> Die Titelbezeichnungen lauten: a. Abteilungspräsident oder Abteilungspräsidentin des Bezirksgerichts, b. Abteilungspräsident oder Abteilungspräsidentin des Kriminalgerichts, c. Präsident oder Präsidentin des Zwangsmassnahmengerichts, d. Präsident oder Präsidentin des Jugendgerichts.
 
@@ -547,7 +545,7 @@ Die Geschäftsleitung ist zuständig für a. die Regelung grundsätzlicher organ
 
 <sup>4</sup> Verfahrensleitende Verfügungen werden vom Verfahrensleiter oder von der Verfahrensleiterin oder in seinem Auftrag von einem Gerichtsschreiber oder einer Gerichtsschreiberin oder einer Kanzleiperson unterzeichnet.
 
-<sup>5</sup> Die Abteilungsentscheide werden vom Abteilungspräsidenten oder von der Abteilungspräsidentin beziehungsweise dem präsidierenden Mitglied und einem Gerichtsschreiber oder einer Gerichtsschreiberin unterzeichnet.
+<sup>5</sup> Die Abteilungsentscheide werden vom Abteilungspräsidenten oder von der Abteilungspräsidentin beziehungsweise dem präsidierenden Mitglied und einem Gerichtsschreiber oder einer Gerichtsschreiberin unterzeichnet. 20
 
 <sup>6</sup> Die Kanzlei unterzeichnet die in ihre Kompetenz fallende Korrespondenz zum Inkasso.
 
@@ -555,7 +553,7 @@ Die Geschäftsleitung ist zuständig für a. die Regelung grundsätzlicher organ
 
 #### § 72 Pikettordnung für das Zwangsmassnahmengericht <a id="art-72"></a>
 
-<sup>1</sup> Die Pikettordnung wird aus den ausschliesslich für das Zwangsmassnahmengericht eingesetzten Richterinnen und Richtern und Gerichtsschreiberinnen und -schreibern so- wie aus den vom Bezirksgericht Kriens bestimmten Richterinnen und Richtern und Gerichtsschreiberinnen und Gerichtsschreibern gebildet, die in Doppelfunktion für das Zwangsmassnahmengericht tätig sind. 20
+<sup>1</sup> Die Pikettordnung wird aus den ausschliesslich für das Zwangsmassnahmengericht eingesetzten Richterinnen und Richtern und Gerichtsschreiberinnen und -schreibern so- wie aus den vom Bezirksgericht Kriens bestimmten Richterinnen und Richtern und Gerichtsschreiberinnen und Gerichtsschreibern gebildet, die in Doppelfunktion für das Zwangsmassnahmengericht tätig sind.
 
 <sup>2</sup> Die Pikettordnung wird von der Geschäftsleitung des Bezirksgerichts Kriens auf Antrag des Präsidenten oder der Präsidentin des Zwangsmassnahmengerichts beschlossen. Er oder sie ist für die Information der Staatsanwaltschaft über den Pikettdienst verantwortlich.
 
@@ -575,7 +573,7 @@ c. Führung und Organisation der einzelnen Gerichte
 
 <sup>2</sup> Die Summe der Stellenprozente beträgt 750.
 
-<sup>3</sup> Vier Richterinnen und Richter sind mit einem Jahrespensum von je 25 Prozent in Doppelfunktion für das Zwangsmassnahmengericht tätig.
+<sup>3</sup> Vier Richterinnen und Richter sind mit einem Jahrespensum von je 25 Prozent in Doppelfunktion für das Zwangsmassnahmengericht tätig. 21
 
 #### § 75 Bezirksgericht Hochdorf <a id="art-75"></a>
 
@@ -585,7 +583,7 @@ c. Führung und Organisation der einzelnen Gerichte
 
 #### § 76 Bezirksgericht Willisau <a id="art-76"></a>
 
-<sup>1</sup> Das Bezirksgericht Willisau setzt sich zusammen aus a. 3 Abteilungen, b. 3 Abteilungspräsidentinnen und -präsidenten, c. 6–7 Richterinnen und Richtern. 21
+<sup>1</sup> Das Bezirksgericht Willisau setzt sich zusammen aus a. 3 Abteilungen, b. 3 Abteilungspräsidentinnen und -präsidenten, c. 6–7 Richterinnen und Richtern.
 
 <sup>2</sup> Die Summe der Stellenprozente beträgt 870.
 
@@ -607,7 +605,7 @@ Jugendgericht Das Bezirksgericht Luzern erfüllt mit seinen Mitteln die Aufgaben
 
 #### § 80 Zwangsmassnahmengericht <a id="art-80"></a>
 
-<sup>1</sup> Das Zwangsmassnahmengericht setzt sich zusammen aus a. 1 Abteilung, b. 1 Abteilungspräsidenten oder 1 Abteilungspräsidentin, c. 1 Richter oder 1 Richterin.
+<sup>1</sup> Das Zwangsmassnahmengericht setzt sich zusammen aus a. 1 Abteilung, b. 1 Abteilungspräsidenten oder 1 Abteilungspräsidentin, c. 1 Richter oder 1 Richterin. 22
 
 <sup>2</sup> Die Summe der Stellenprozente beträgt 150.
 
@@ -619,7 +617,9 @@ Jugendgericht Das Bezirksgericht Luzern erfüllt mit seinen Mitteln die Aufgaben
 
 <sup>2</sup> Zwei Richterstellen dürfen nicht als Teilzeitstellen ausgestaltet werden.
 
-<sup>3</sup> Die Summe der Stellenprozente beträgt 400. 22
+<sup>3</sup> Die Summe der Stellenprozente beträgt 500.[^art_81-1]
+
+[^art_81-1]: Fassung gemäss Änderung vom 22. Juni 2011, in Kraft seit dem 1. August 2011 (G 2011 193).
 
 #### § 82 <a id="art-82"></a>
 
@@ -641,7 +641,7 @@ Pensen Das Pensum des Friedensrichters oder der Friedensrichterin beträgt a. im
 
 <sup>1</sup> Soweit möglich ist der Friedensrichter oder die Friedensrichterin räumlich einem erstinstanzlichen Gericht angegliedert.
 
-<sup>2</sup> Die Kanzlei des erstinstanzlichen Gerichts kann administrative Aufgaben des Friedensrichters oder der Friedensrichterin erledigen.
+<sup>2</sup> Die Kanzlei des erstinstanzlichen Gerichts kann administrative Aufgaben des Friedensrichters oder der Friedensrichterin erledigen. 23
 
 ### 3. Schlichtungsbehörde Miete und Pacht
 
@@ -651,7 +651,7 @@ a. Aufgabe
 
 <sup>1</sup> Die Schlichtungsbehörde Miete und Pacht ist für den ganzen Kanton zuständig.
 
-<sup>2</sup> Sie hat ihren Sitz in Luzern. 23
+<sup>2</sup> Sie hat ihren Sitz in Luzern.
 
 b. Führung und Organisation
 
@@ -671,7 +671,7 @@ Gesamtbehörde Die Gesamtbehörde nach § 87 beschliesst die Geschäftsordnung.
 
 #### § 90 <a id="art-90"></a>
 
-Geschäftsordnung Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Obergericht zu genehmigen ist.
+Geschäftsordnung Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Obergericht zu genehmigen ist. 24
 
 ### 4. Schlichtungsbehörde Arbeit
 
@@ -687,9 +687,7 @@ b. Führung und Organisation
 
 #### § 92 <a id="art-92"></a>
 
-Zusammensetzung Die Schlichtungsbehörde Arbeit besteht aus a. dem Präsidenten oder der Präsidentin des Arbeitsgerichts, 24
-
-b. den Richterinnen und Richtern des Arbeitsgerichts, c. 16 paritätischen Vertreterinnen und Vertretern, nämlich je 8 Vertreterinnen und Vertretern der Arbeitgeberseite und der Arbeitnehmerseite.
+Zusammensetzung Die Schlichtungsbehörde Arbeit besteht aus a. dem Präsidenten oder der Präsidentin des Arbeitsgerichts, b. den Richterinnen und Richtern des Arbeitsgerichts, c. 16 paritätischen Vertreterinnen und Vertretern, nämlich je 8 Vertreterinnen und Vertretern der Arbeitgeberseite und der Arbeitnehmerseite.
 
 #### § 93 Präsident oder Präsidentin <a id="art-93"></a>
 
@@ -703,7 +701,7 @@ Gesamtbehörde Die Gesamtbehörde nach § 92 beschliesst die Geschäftsordnung.
 
 #### § 95 <a id="art-95"></a>
 
-Geschäftsordnung Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Obergericht zu genehmigen ist.
+Geschäftsordnung Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Obergericht zu genehmigen ist. 25
 
 ### 5. Schlichtungsbehörde Gleichstellung
 
@@ -719,9 +717,7 @@ b. Führung und Organisation
 
 #### § 97 <a id="art-97"></a>
 
-Zusammensetzung Die Schlichtungsbehörde Gleichstellung besteht aus a. dem Präsidenten oder der Präsidentin des Arbeitsgerichts, b. den Richterinnen und Richtern des Arbeitsgerichts, 25
-
-c. 8 paritätischen Vertreterinnen und Vertretern, nämlich je einer Vertreterin und einem Vertreter der Arbeitgeberseite des privaten Bereichs, der Arbeitnehmerseite des privaten Bereichs, der Arbeitgeberseite des öffentlichen Bereichs und der Arbeitnehmerseite des öffentlichen Bereichs.
+Zusammensetzung Die Schlichtungsbehörde Gleichstellung besteht aus a. dem Präsidenten oder der Präsidentin des Arbeitsgerichts, b. den Richterinnen und Richtern des Arbeitsgerichts, c. 8 paritätischen Vertreterinnen und Vertretern, nämlich je einer Vertreterin und einem Vertreter der Arbeitgeberseite des privaten Bereichs, der Arbeitnehmerseite des privaten Bereichs, der Arbeitgeberseite des öffentlichen Bereichs und der Arbeitnehmerseite des öffentlichen Bereichs.
 
 #### § 98 Präsident oder Präsidentin <a id="art-98"></a>
 
@@ -735,7 +731,7 @@ Gesamtbehörde Die Gesamtbehörde nach § 97 beschliesst die Geschäftsordnung.
 
 #### § 100 <a id="art-100"></a>
 
-Geschäftsordnung Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Obergericht zu genehmigen ist.
+Geschäftsordnung Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Obergericht zu genehmigen ist. 26
 
 ## B. Nebenbeschäftigungen von Richterinnen und Richtern 
 
@@ -750,7 +746,7 @@ Geschäftsordnung Die Schlichtungsbehörde regelt die weitere Organisation und d
 
 ### § 102 <a id="art-102"></a>
 
-Ort der Tätigkeit Die Nebenerwerbstätigkeit muss in der Regel ausserhalb des Gerichts ausgeübt und von der richterlichen Tätigkeit klar getrennt werden. 26
+Ort der Tätigkeit Die Nebenerwerbstätigkeit muss in der Regel ausserhalb des Gerichts ausgeübt und von der richterlichen Tätigkeit klar getrennt werden.
 
 ### § 103 Bewilligungsverfahren <a id="art-103"></a>
 
@@ -766,7 +762,7 @@ Ort der Tätigkeit Die Nebenerwerbstätigkeit muss in der Regel ausserhalb des G
 
 <sup>1</sup> Die Gruppe erstinstanzliche Gerichte und die Gruppe Grundbuch beschliessen im Einzelfall über a. freibestimmbare Ausgaben bis 100000 Franken, b. gebundene Ausgaben bis 300000 Franken.
 
-<sup>2</sup> Die Gruppe Schlichtungsbehörden und die Gruppe Konkursämter beschliessen im Einzelfall über a. freibestimmbare Ausgaben bis 50000 Franken, b. gebundene Ausgaben bis 100000 Franken.
+<sup>2</sup> Die Gruppe Schlichtungsbehörden und die Gruppe Konkursämter beschliessen im Einzelfall über a. freibestimmbare Ausgaben bis 50000 Franken, b. gebundene Ausgaben bis 100000 Franken. 27
 
 ### § 105 Ausgabenbewilligung mittels Verfügung oder Unterschrift <a id="art-105"></a>
 
@@ -774,7 +770,7 @@ Ort der Tätigkeit Die Nebenerwerbstätigkeit muss in der Regel ausserhalb des G
 
 <sup>2</sup> In folgenden Fällen gilt die Unterzeichnung des Rechnungsbelegs durch die berechtigte Person als Ausgabenbewilligung: a. Ausgaben bis zum Betrag von 10000 Franken, b. Löhne und Sozialleistungen, c. gesetzlich vorgeschriebene Abgaben und Gebühren, d. Rechnungen für Telefonie (ohne Telefoninstallationskosten und Gebührenablösungen) und für Frankaturen, e. Gebühren und Spesen von Post und Banken, f. Strom- und Wasserrechnungen, g. Kapitalrückzahlungen und Zahlungen von Zinsen, h. interne, nicht pagatorische Verrechnungen.
 
-<sup>3</sup> Das Obergericht kann durch den Erlass von Weisungen weitere Ausnahmen vorsehen. 27
+<sup>3</sup> Das Obergericht kann durch den Erlass von Weisungen weitere Ausnahmen vorsehen.
 
 ### § 106 Verfügung über Kredite <a id="art-106"></a>
 
@@ -790,7 +786,7 @@ Ort der Tätigkeit Die Nebenerwerbstätigkeit muss in der Regel ausserhalb des G
 
 <sup>1</sup> Die Bestimmungen über die Verwaltung und Aufbewahrung der Akten gelten für das Obergericht, die erstinstanzlichen Zivil- und Strafgerichte, die Schlichtungsbehörden sowie die vom Obergericht eingesetzten Aufsichtsbehörden und Prüfungskommissionen.
 
-<sup>2</sup> Für die Betreibungs- und Konkursämter ist die Verordnung des Bundesgerichts über die Aufbewahrung der Betreibungs- und Konkursakten vom 5. Juni 1996[^art_107-1] und für das Grundbuchwesen die eidgenössische Verordnung betreffend das Grundbuch vom 22. Februar 1910[^art_107-2]  massgebend.
+<sup>2</sup> Für die Betreibungs- und Konkursämter ist die Verordnung des Bundesgerichts über die Aufbewahrung der Betreibungs- und Konkursakten vom 5. Juni 1996[^art_107-1] und für das Grundbuchwesen die eidgenössische Verordnung betreffend das Grundbuch vom 22. Februar 1910[^art_107-2]  massgebend. 28
 
 <sup>3</sup> Für Akten, die sich im Staatsarchiv befinden, gilt das Gesetz über das Archivwesen (Archivgesetz) vom 16. Juni 2003[^art_107-3] .
 
@@ -802,9 +798,7 @@ Ort der Tätigkeit Die Nebenerwerbstätigkeit muss in der Regel ausserhalb des G
 
 <sup>1</sup> Als Gerichtsakten gelten die im Verfahren aufgelegten, beigezogenen oder hergestellten Urkunden (wie Rechtsschriften, Eingaben, Plädoyernotizen, Verfahrens-, Verhandlungs- und Einvernahmeprotokolle, Beweisurkunden, Gutachten, Amtsberichte, Aktenverzeichnisse, Verfügungen, Entscheide, Urteile).
 
-<sup>2</sup> Als Verwaltungsakten gelten a. Protokolle und Korrespondenz ausserhalb förmlicher Verfahren und Prozesse, b. Personalakten, c. Untersuchungsberichte, Protokolle und Verfügungen in Aufsichts- und Disziplinarsachen, d. Akten in Prüfungssachen, e. Buchhaltungsakten, Kontoblätter, Rechnungsbelege und Quittungen der Gerichtskassen, 28
-
-f. Stellungnahmen, Vernehmlassungen, Weisungen, g. Leistungsaufträge, Statistiken und Rechenschaftsberichte.
+<sup>2</sup> Als Verwaltungsakten gelten a. Protokolle und Korrespondenz ausserhalb förmlicher Verfahren und Prozesse, b. Personalakten, c. Untersuchungsberichte, Protokolle und Verfügungen in Aufsichts- und Disziplinarsachen, d. Akten in Prüfungssachen, e. Buchhaltungsakten, Kontoblätter, Rechnungsbelege und Quittungen der Gerichtskassen, f. Stellungnahmen, Vernehmlassungen, Weisungen, g. Leistungsaufträge, Statistiken und Rechenschaftsberichte.
 
 <sup>3</sup> Als Dritte gelten Personen und Behörden, die am Verfahren nicht als Partei beziehungsweise Partei- oder Behördenvertreter beteiligt sind.
 
@@ -820,7 +814,7 @@ Aktenauflösung Für die Aktenauflösung ist grundsätzlich diejenige Instanz zu
 
 ### § 111 Aktenrücksendung <a id="art-111"></a>
 
-<sup>1</sup> Nach rechtskräftigem Abschluss des Zivilverfahrens sind die Urkunden (Art. 177 ff. ZPO) den Berechtigten in der Regel zurückzugeben.
+<sup>1</sup> Nach rechtskräftigem Abschluss des Zivilverfahrens sind die Urkunden (Art. 177 ff. ZPO) den Berechtigten in der Regel zurückzugeben. 29
 
 <sup>2</sup> Nach rechtskräftigem Abschluss des Strafverfahrens sind die zu den Akten genommenen Originaldokumente den berechtigten gegen Empfangsschein zurückzugeben (Art. 103 Schweizerische Strafprozessordnung vom 5. Oktober 2007[^art_111-1] , StPO).
 
@@ -836,7 +830,7 @@ Aktenauflösung Für die Aktenauflösung ist grundsätzlich diejenige Instanz zu
 
 <sup>1</sup> Die Akten der Strafverfahren sind mindestens zum Ablauf der Verfolgungs- und Vollstreckungsverjährung aufzubewahren (Art. 103 Abs. 1 StPO).
 
-<sup>2</sup> Die Akten der Schlichtungsverfahren und der zivilrechtlichen Summarverfahren sind während 15 Jahren, die Akten der übrigen Zivilverfahren und der Verwaltungsverfahren sind während 30 Jahren seit Verfahrensabschluss aufzubewahren. 29
+<sup>2</sup> Die Akten der Schlichtungsverfahren und der zivilrechtlichen Summarverfahren sind während 15 Jahren, die Akten der übrigen Zivilverfahren und der Verwaltungsverfahren sind während 30 Jahren seit Verfahrensabschluss aufzubewahren.
 
 <sup>3</sup> In besonderen Fällen kann die für die Aufbewahrung zuständige Instanz eine längere oder eine unbeschränkte Aufbewahrungspflicht anordnen.
 
@@ -850,7 +844,7 @@ Aktenauflösung Für die Aktenauflösung ist grundsätzlich diejenige Instanz zu
 
 <sup>2</sup> Das Staatsarchiv kann auch bereits vor Ablauf der Aufbewahrungsfrist um Übernahme der Akten ersucht werden.
 
-<sup>3</sup> Nach Ablauf von 50 Jahren sind dem Staatsarchiv auf dessen Verlangen unbeschränkt aufzubewahrende Akten zu überlassen.
+<sup>3</sup> Nach Ablauf von 50 Jahren sind dem Staatsarchiv auf dessen Verlangen unbeschränkt aufzubewahrende Akten zu überlassen. 30
 
 ## III. Akteneinsicht in hängigen Verfahren
 
@@ -862,7 +856,7 @@ Entscheid über Akteneinsicht Über Gesuche betreffend Akteneinsicht entscheidet
 
 #### § 116 <a id="art-116"></a>
 
-Vorgehen bei Begehren um Akteneinsicht In Strafverfahren gilt Artikel 102 StPO. In den übrigen Verfahren gilt diese Bestimmung sinngemäss. 30
+Vorgehen bei Begehren um Akteneinsicht In Strafverfahren gilt Artikel 102 StPO. In den übrigen Verfahren gilt diese Bestimmung sinngemäss.
 
 #### § 117 <a id="art-117"></a>
 
@@ -882,7 +876,7 @@ Einsichtsrecht Das Einsichtsrecht richtet sich nach Artikel 101 StPO.
 
 <sup>1</sup> In den übrigen Verfahren können die Parteien die Akten ab Verfahrensbeginn einsehen.
 
-<sup>2</sup> Für andere Behörden und Dritte gilt Artikel 101 Absätze 2 und 3 StPO sinngemäss.
+<sup>2</sup> Für andere Behörden und Dritte gilt Artikel 101 Absätze 2 und 3 StPO sinngemäss. 31
 
 <sup>3</sup> Vorbehalten bleiben die Bestimmungen von Staatsverträgen über die internationale Rechtshilfe.
 
@@ -892,9 +886,7 @@ Einsichtsrecht Das Einsichtsrecht richtet sich nach Artikel 101 StPO.
 
 <sup>1</sup> Das Einsichtsrecht richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach dem Datenschutzgesetz vom 2. Juli 1990[^art_120-1] .
 
-<sup>2</sup> Nach rechtskräftiger Erledigung des Verfahrens können Personen die Akten ein-sehen, wenn sie ein schutzwürdiges Interesse geltend machen können. Insbesondere haben sie ein Einsichtsrecht, wenn sie a. Vertragspartei waren, b. ein gerichtliches oder administratives Verfahren anstrengen, für das die archivierten Akten von Bedeutung sind, 31
-
-c. ein wissenschaftliches Interesse (Studien- oder Forschungszweck) nachweisen können; lässt der Bearbeitungszweck die Anonymisierung der Akten nicht zu, müssen sich die Berechtigten verpflichten, über die eingesehenen Akten Stillschweigen zu bewahren und die gewonnenen Informationen nur zum angegebenen Forschungszweck zu verwenden.
+<sup>2</sup> Nach rechtskräftiger Erledigung des Verfahrens können Personen die Akten ein-sehen, wenn sie ein schutzwürdiges Interesse geltend machen können. Insbesondere haben sie ein Einsichtsrecht, wenn sie a. Vertragspartei waren, b. ein gerichtliches oder administratives Verfahren anstrengen, für das die archivierten Akten von Bedeutung sind, c. ein wissenschaftliches Interesse (Studien- oder Forschungszweck) nachweisen können; lässt der Bearbeitungszweck die Anonymisierung der Akten nicht zu, müssen sich die Berechtigten verpflichten, über die eingesehenen Akten Stillschweigen zu bewahren und die gewonnenen Informationen nur zum angegebenen Forschungszweck zu verwenden.
 
 <sup>3</sup> Die Einsicht in die Akten ist nicht zu gewähren, wenn ein schutzwürdiges Interesse an der Geheimhaltung seitens privater Dritter oder der Öffentlichkeit vorgeht.
 
@@ -904,7 +896,7 @@ c. ein wissenschaftliches Interesse (Studien- oder Forschungszweck) nachweisen k
 
 <sup>1</sup> Über die Akteneinsicht entscheidet der Präsident oder die Präsidentin der Behörde, die für die Aufbewahrung der fraglichen Akten verantwortlich ist.
 
-<sup>2</sup> Befinden sich die Akten in mehreren Archiven, entscheidet die Behörde, welche das Verfahren rechtskräftig abgeschlossen hat.
+<sup>2</sup> Befinden sich die Akten in mehreren Archiven, entscheidet die Behörde, welche das Verfahren rechtskräftig abgeschlossen hat. 32
 
 ## E. Information
 
@@ -922,7 +914,7 @@ Begriff Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen g
 
 <sup>1</sup> Die Bekanntgabe öffentlicher Verhandlungen erfolgt im Internet.
 
-<sup>2</sup> In Verfahren mit öffentlicher Verhandlung können die Urteils- und Entscheidsdispositive der Gerichte, der Schlichtungsbehörden und der Aufsichtsbehörden während eines Monats nach Zustelldatum auf der Kanzlei eingesehen werden. 32
+<sup>2</sup> In Verfahren mit öffentlicher Verhandlung können die Urteils- und Entscheidsdispositive der Gerichte, der Schlichtungsbehörden und der Aufsichtsbehörden während eines Monats nach Zustelldatum auf der Kanzlei eingesehen werden.
 
 <sup>3</sup> Urteile und Entscheide können ganz oder teilweise im Internet veröffentlicht werden. Sie sind in der Regel zu anonymisieren.
 
@@ -934,7 +926,7 @@ Begriff Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen g
 
 <sup>2</sup> In das Verzeichnis kann sich eintragen lassen, wer die Voraussetzungen von § 125 erfüllt. Vorbehalten bleibt § 129 Absatz 2.
 
-<sup>3</sup> Pro Redaktion werden höchstens zwei Journalistinnen oder Journalisten akkreditiert. Ausnahmen sind auf begründetes Gesuch hin möglich.
+<sup>3</sup> Pro Redaktion werden höchstens zwei Journalistinnen oder Journalisten akkreditiert. Ausnahmen sind auf begründetes Gesuch hin möglich. 33
 
 ### § 125 Akkreditierung <a id="art-125"></a>
 
@@ -952,9 +944,7 @@ b. die vom Schweizer Presserat herausgegebene «Erklärung der Pflichten und Rec
 
 ### § 126 <a id="art-126"></a>
 
-Rechte der akkreditierten Journalistinnen und Journalisten Akkreditierte Journalistinnen und Journalisten haben über die allgemeinen Rechte hinaus Anspruch auf a. Bekanntgabe von ausgewählten Dispositiven und begründeten Entscheiden; für die Auswahl der Entscheide ist die Abteilungspräsidentin oder der Abteilungspräsident zuständig, 33
-
-b. Einladung zu Medienkonferenzen und weiteren Veranstaltungen, zu denen Medien eingeladen werden.
+Rechte der akkreditierten Journalistinnen und Journalisten Akkreditierte Journalistinnen und Journalisten haben über die allgemeinen Rechte hinaus Anspruch auf a. Bekanntgabe von ausgewählten Dispositiven und begründeten Entscheiden; für die Auswahl der Entscheide ist die Abteilungspräsidentin oder der Abteilungspräsident zuständig, b. Einladung zu Medienkonferenzen und weiteren Veranstaltungen, zu denen Medien eingeladen werden.
 
 ### § 127 Anforderungen an die Berichterstattung <a id="art-127"></a>
 
@@ -962,7 +952,7 @@ b. Einladung zu Medienkonferenzen und weiteren Veranstaltungen, zu denen Medien 
 
 <sup>2</sup> Jede Art von Vorverurteilung, unnötiger Blossstellung oder suggestiver Berichterstattung ist zu vermeiden.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über den Datenschutz vom 19. Juni 1992[^art_127-1] .
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über den Datenschutz vom 19. Juni 1992[^art_127-1] . 34
 
 [^art_127-1]: SR 235.1
 
@@ -984,7 +974,7 @@ b. Einladung zu Medienkonferenzen und weiteren Veranstaltungen, zu denen Medien 
 
 <sup>1</sup> Das Obergericht bestimmt einen Informationsbeauftragten oder eine Informationsbeauftragte für das kantonale Gerichtswesen.
 
-<sup>2</sup> Der oder die Informationsbeauftragte ist erste Ansprechperson für Journalistinnen und Journalisten. Er oder sie erteilt Auskünfte allgemeiner Natur, leitet andere Anfragen an die fachlich zuständige Stelle weiter, koordiniert die Medienmitteilungen sowie die Veröffentlichung von Entscheiden im Medienraum des Internets und informiert bei Bedarf über Veränderungen im Gerichtswesen. 34
+<sup>2</sup> Der oder die Informationsbeauftragte ist erste Ansprechperson für Journalistinnen und Journalisten. Er oder sie erteilt Auskünfte allgemeiner Natur, leitet andere Anfragen an die fachlich zuständige Stelle weiter, koordiniert die Medienmitteilungen sowie die Veröffentlichung von Entscheiden im Medienraum des Internets und informiert bei Bedarf über Veränderungen im Gerichtswesen.
 
 ## III. Publikationen
 
@@ -994,7 +984,7 @@ b. Einladung zu Medienkonferenzen und weiteren Veranstaltungen, zu denen Medien 
 
 <sup>2</sup> Über sonstige Publikationen von Gerichtsentscheiden entscheidet das zuständige Gericht.
 
-<sup>3</sup> Die Entscheide sind zu anonymisieren. Davon kann in besonderen Fällen abgesehen werden, namentlich wenn a. der Entscheid infolge der Anonymisierung nicht mehr verständlich wäre, b. ein überwiegendes öffentliches Interesse an einer nicht anonymisierten Publikation besteht.
+<sup>3</sup> Die Entscheide sind zu anonymisieren. Davon kann in besonderen Fällen abgesehen werden, namentlich wenn a. der Entscheid infolge der Anonymisierung nicht mehr verständlich wäre, b. ein überwiegendes öffentliches Interesse an einer nicht anonymisierten Publikation besteht. 35
 
 ## F. Bezeichnung der Entscheidungen
 
@@ -1010,7 +1000,7 @@ Entscheidungen der Schlichtungsbehörden Es werden folgende Bezeichnungen verwen
 
 <sup>2</sup> Alle übrigen materiellen und prozessualen End- und Zwischenentscheide werden als Entscheid bezeichnet.
 
-<sup>3</sup> Die prozessleitenden Verfügungen werden als Verfügung bezeichnet. 35
+<sup>3</sup> Die prozessleitenden Verfügungen werden als Verfügung bezeichnet.
 
 [^art_133-1]: SRL Nr. 40
 
@@ -1024,7 +1014,9 @@ Die Bezeichnung der Entscheide richtet sich nach Artikel 80 Absatz 1 StPO.
 
 ### § 135 <a id="art-135"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Prüfung der Amtsgerichtsschreiber vom 26. Mai 1975[^art_135-1] , b. Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht vom 3. Februar 1994[^art_135-2] , c. Verordnung über die Verwaltung und Aufbewahrung von gerichtlichen Akten vom 19. Dezember 2003[^art_135-3] , d. Reglement über die Information durch die Zivil- und Strafgerichte vom 26. November 2004[^art_135-4] , e. Geschäftsordnung für das Kriminalgericht vom 25. September 1989[^art_135-5] , f. Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und - richter vom 11. November 1996[^art_135-6] , g. Verordnung des Obergerichts betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft vom 14. Juli 1958[^art_135-7] , h. Reglement über die Organisation der Strafverfolgungsbehörden vom 29. Juni 2006[^art_135-8] , i. Reglement über den Pikettdienst der Amtsstatthalterämter und des kantonalen Untersuchungsrichteramtes vom 15. Februar 1999[^art_135-9] , j. Verordnung betreffend die Kontrolle der Jugendanwaltschaft durch die Staatsanwaltschaft vom 20. Februar 1987[^art_135-10] , k. Verordnung über psychiatrische und aussagepsychologische Gutachten im Strafverfahren vom 8. Januar 2002[^art_135-11] . 36
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Prüfung der Amtsgerichtsschreiber vom 26. Mai 1975[^art_135-1] , b. Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht vom 3. Februar 1994[^art_135-2] , 36
+
+c. Verordnung über die Verwaltung und Aufbewahrung von gerichtlichen Akten vom 19. Dezember 2003[^art_135-3] , d. Reglement über die Information durch die Zivil- und Strafgerichte vom 26. November 2004[^art_135-4] , e. Geschäftsordnung für das Kriminalgericht vom 25. September 1989[^art_135-5] , f. Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und - richter vom 11. November 1996[^art_135-6] , g. Verordnung des Obergerichts betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft vom 14. Juli 1958[^art_135-7] , h. Reglement über die Organisation der Strafverfolgungsbehörden vom 29. Juni 2006[^art_135-8] , i. Reglement über den Pikettdienst der Amtsstatthalterämter und des kantonalen Untersuchungsrichteramtes vom 15. Februar 1999[^art_135-9] , j. Verordnung betreffend die Kontrolle der Jugendanwaltschaft durch die Staatsanwaltschaft vom 20. Februar 1987[^art_135-10] , k. Verordnung über psychiatrische und aussagepsychologische Gutachten im Strafverfahren vom 8. Januar 2002[^art_135-11] .
 
 [^art_135-1]: G 1975 121 (SRL Nr. 62)
 [^art_135-2]: G 1994 57 (SRL Nr. 211)
