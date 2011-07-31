@@ -3,24 +3,24 @@ canton: "LU"
 nr: "444"
 title: "Reglement über die Berufsmaturität"
 link: "https://srl.lu.ch/app/de/texts_of_law/444"
-version_date: "2008-08-01"
+version_date: "2011-08-01"
 type: "Reglement"
 adopted: "2013-07-02"
 in_force_since: "2006-08-01"
 source_format: "pdf"
 ---
 
-## Nr. 444 Reglement über die Berufsmaturität im Kanton Luzern 
+# Nr. 444 Reglement über die Berufsmaturität im Kanton Luzern 
 
-## vom 13. Juni 2006 * (Stand 1. August 2008)
+## vom 13. Juni 2006* (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_13_juni_2006_stand_1_august_2008-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_13_juni_2006_stand_1_august_2011-1], auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_13_juni_2006_stand_1_august_2008-1]: SRL Nr. 430
+[^vom_13_juni_2006_stand_1_august_2011-1]: SRL Nr. 430
 
 ## I. Allgemeine Bestimmungen
 
@@ -28,43 +28,71 @@ beschliesst:
 
 2
 
-<sup>4</sup> Die Berufsmaturität kann in allen Fachrichtungen lehrbegleitend (§§ 9–11) oder als Maturität nach der Berufslehre (§§ 15 und 16), in kaufmännischer sowie gesundheitlicher und sozialer Richtung zudem schulbegleitend (§§ 12–14) erworben werden.
+c. Berufsmaturität gestalterischer Richtung, d. Berufsmaturität gesundheitlicher und sozialer Richtung, e. Berufsmaturität naturwissenschaftlicher Richtung,[^art_1-1] f. Berufsmaturität gewerblicher Richtung<sup>5</sup>.
 
-### 3 Koordinationsgruppe Aufnahmeprüfungen
+<sup>4</sup> Die Berufsmaturität kann in allen Fachrichtungen nach der Berufslehre (§§ 15 und 16), in technischer, kaufmännischer, gestalterischer sowie gesundheitlicher und sozialer Richtung auch lehrbegleitend (§§ 9–11) und in kaufmännischer sowie gesundheitlicher und sozialer Richtung zudem schulbegleitend (§§ 12–14) erworben werden.<sup>6</sup>
 
-#### § 2[^art_2-1] <a id="art-2"></a>
+[^art_1-1]: Zeugnis und Notenausweis werden erst abgegeben, wenn ein Fähigkeitszeugnis über einen Berufsabschluss oder die Bestätigung eines gleichwertigen Abschlusses vorliegt.  
+
+### § 2<sup>7</sup> <a id="art-27"></a>
 
 Berufs- und Fachmaturitätskommission
 
-<sup>1</sup> Der Regierungsrat wählt eine Berufs- und Fachmaturitätskommission mit sieben bis neun Mitgliedern aus Wirtschaft und Politik, aus Zubringer- und Abnehmerschulen so- wie aus Berufsmittelschulen und Fachmittelschulen. Eine Vertretung der Dienststelle Berufs- und Weiterbildung gehört der Kommission von Amtes wegen an. Der Regierungsrat bezeichnet den Präsidenten oder die Präsidentin der Kommission.
+<sup>1</sup> Der Regierungsrat wählt eine Berufs- und Fachmaturitätskommission mit sieben bis neun Mitgliedern aus Wirtschaft und Politik, aus Zubringer- und Abnehmerschulen so- wie aus Schulen mit Berufsmaturitätsangebot und Fachmittelschulen. Eine Vertretung der Dienststelle Berufs- und Weiterbildung gehört der Kommission von Amtes wegen an. Der Regierungsrat bezeichnet den Präsidenten oder die Präsidentin der Kommission.<sup>8</sup>
 
-<sup>2</sup> Die Kommission fördert einerseits die optimale Verankerung der Berufsmaturität im Netzwerk der Berufsbildungspartner und in der Luzerner Bildungslandschaft und setzt sich andererseits für die Qualität und für gute Rahmenbedingungen der Berufsmaturitätsangebote ein. Sie hat namentlich folgende Aufgaben: Sie a. pflegt Kontakte zu den Zubringer- und Abnehmerschulen sowie zur Wirtschaft, b. nimmt Stellung zu Grundsatzfragen, welche die Berufsmaturität betreffen, c. wirkt mit bei der Weiterentwicklung der kantonalen Berufsmaturitätsangebote, d. erlässt unter Berücksichtigung der Vorgaben des Bundes und des Kantons Richtlinien über die Qualifikation der Lehrpersonen an Berufsmittelschulen, e. unterhält institutionalisierte Kontakte zu den Berufsmittelschulen, f. legt Kriterien für die prüfungsfreie Aufnahme sowie die teilweise Dispensation von der Aufnahmeprüfung fest, g. ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Berufsmaturität, h. setzt als Unterstützung für die Vorbereitung, Durchführung und Auswertung der Berufsmaturitätsprüfungen Expertinnen und Experten ein, i. legt im Rahmen der Vorgaben des Bundes fest, welche Schwerpunkt- und Ergänzungsfächer bei den Teil- und Abschlussprüfungen geprüft werden, j. erlässt Wegleitungen über Prüfungsverlauf und -dauer in jedem Prüfungsfach, k. entscheidet über Unredlichkeiten bei Prüfungen, l. entscheidet über das Bestehen der Berufsmaturitätsprüfungen und über Einsprachen, m. nimmt durch ein Mitglied den Vorsitz in der Berufsmaturitätsnotenkonferenz wahr.
+<sup>2</sup> Die Kommission fördert einerseits die optimale Verankerung der Berufsmaturität im Netzwerk der Berufsbildungspartner und in der Luzerner Bildungslandschaft und setzt sich andererseits für die Qualität und für gute Rahmenbedingungen der Schulen mit Berufsmaturitätsangebot ein. Sie hat namentlich folgende Aufgaben: Sie<sup>9</sup> a. pflegt Kontakte zu den Zubringer- und Abnehmerschulen sowie zur Wirtschaft, b. nimmt Stellung zu Grundsatzfragen, welche die Berufsmaturität betreffen, c. wirkt mit bei der Weiterentwicklung der kantonalen Berufsmaturitätsangebote, d. erlässt unter Berücksichtigung der Vorgaben des Bundes und des Kantons Richtlinien über die Qualifikation der Lehrpersonen von Berufsmaturitätsangeboten,<sup>10</sup> e. unterhält institutionalisierte Kontakte zu den Schulen mit Berufsmaturitätsangebot,<sup>11</sup> f. legt die Anforderungen für das Bestehen der Aufnahmeprüfung sowie die Kriterien für die prüfungsfreie Aufnahme fest,<sup>12</sup>
+
+<sup>4</sup> <sup>Eingefügt durch Änderung vom 10. Januar 2012, rückwirkend in Kraft seit dem 1. August 2011</sup> (G 2012 1).
+
+<sup>5</sup> <sup>Eingefügt durch Änderung vom 10. Januar 2012, rückwirkend in Kraft seit dem 1. August 2011</sup> (G 2012 1).
+
+<sup>6</sup> <sup>Fassung gemäss Änderung vom 10. Januar 2012, rückwirkend in Kraft seit dem 1. August 2011</sup> (G 2012 1).
+
+<sup>7</sup> <sup>Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 326).</sup>
+
+<sup>8</sup> <sup>Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
+
+<sup>9</sup> <sup>Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
+
+<sup>10</sup> <sup>Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
+
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
+
+<sup>12</sup> <sup>Fassung gemäss Änderung vom 17. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 157).</sup> 3
+
+g. entscheidet über die vollständige oder die teilweise Dispensation von der Aufnahmeprüfung,<sup>13</sup> h. ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Berufsmaturität, i. setzt als Unterstützung für die Vorbereitung, Durchführung und Auswertung der Berufsmaturitätsprüfungen Expertinnen und Experten ein, j. legt im Rahmen der Vorgaben des Bundes fest, welche Schwerpunkt- und Ergänzungsfächer bei den Teil- und Abschlussprüfungen geprüft werden, k. erlässt Wegleitungen über Prüfungsverlauf und -dauer in jedem Prüfungsfach, l. entscheidet über Unredlichkeiten bei Prüfungen, m. entscheidet über das Bestehen der Berufsmaturitätsprüfungen und über Einsprachen, n. nimmt durch ein Mitglied den Vorsitz in der Berufsmaturitätsnotenkonferenz wahr.
 
 <sup>3</sup> Das Bildungs- und Kulturdepartement kann der Kommission im Rahmen eines Pflichtenhefts weitere Aufgaben übertragen.
 
 <sup>4</sup> Die Kommission erfüllt die Aufgaben gemäss den Absätzen 2 und 3 sinngemäss auch für den Bereich der Fachmaturität.
 
-<sup>4</sup> <sup>Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 326).</sup>
+### § 3<sup>14</sup> <a id="art-314"></a>
+
+Koordinationsgruppe Aufnahmeprüfungen
 
 <sup>1</sup> Die Dienststelle Berufs- und Weiterbildung setzt eine Koordinationsgruppe von fünf bis sieben Mitgliedern für die Aufnahmeprüfungen ein.
 
-<sup>2</sup> Die Koordinationsgruppe Aufnahmeprüfungen ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Aufnahmeprüfungen an die Berufs- und Fachmittelschulen sowie für weitere ihr übertragene Aufgaben.
+<sup>2</sup> Die Koordinationsgruppe Aufnahmeprüfungen ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Aufnahmeprüfungen an den Schulen mit Berufsmaturitätsangebot und den Fachmittelschulen sowie für weitere ihr übertragene Aufgaben.<sup>15</sup>
 
-[^art_2-1]: Wer bei der schulbegleitenden Ausbildung zur Berufsmaturität an Handelsmittelschulen, Wirtschaftsmittelschulen und Fachmittelschulen ein Semester nach einer provisorischen Promotion die Bedingungen der definitiven Promotion nicht erfüllt, kann einmal ein Schuljahr wiederholen. Bei allen anderen Angeboten der Ausbildung zur Berufsmaturität ist eine Wiederholung nicht möglich und der oder die Lernende wird aus der Berufsmittelschule ausgeschlossen.  
+### § 4 <a id="art-4"></a>
 
-### Berufsmaturitätsnotenkonferenz[^berufsmaturitätsnotenkonferenz-1]
+Berufsmaturitätsnotenkonferenz<sup>16</sup>
 
-[^berufsmaturitätsnotenkonferenz-1]: Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 326).
-
-### 7
-
-#### § 4 <a id="art-4"></a>
-
-<sup>1</sup> Die Berufsmaturitätsnotenkonferenz setzt sich aus mindestens einer Vertreterin oder einem Vertreter der Berufs- und Fachmaturitätskommission, der Schulleitung und den Fachlehrpersonen zusammen.
+<sup>1</sup> Die Berufsmaturitätsnotenkonferenz setzt sich aus mindestens einer Vertreterin oder einem Vertreter der Berufs- und Fachmaturitätskommission, der Schulleitung und den Fachlehrpersonen zusammen.<sup>17</sup>
 
 <sup>2</sup> Sie legt die Fachnoten der Maturitätsprüfungsfächer fest.
 
 <sup>3</sup> Ein Mitglied der Berufs- und Fachmaturitätskommission führt den Vorsitz. Die Schulleitung ist für die Protokollführung verantwortlich.
+
+<sup>13</sup> <sup>Eingefügt durch Änderung vom 17. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 157). Die</sup> bisherigen Unterabsätze g bis m wurden neu zu den Unterabsätzen h bis n.
+
+<sup>14</sup> <sup>Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 326).</sup>
+
+<sup>15</sup> <sup>Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
+
+<sup>16</sup> <sup>Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 326).</sup>
+
+<sup>17</sup> <sup>Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 326).</sup> 4
 
 ### Klassenkonferenz
 
@@ -78,26 +106,33 @@ Berufs- und Fachmaturitätskommission
 
 #### § 6 <a id="art-6"></a>
 
-<sup>1</sup> Die Fachlehrpersonen der jeweiligen Berufsmittelschulen nehmen als Examinierende die Berufsmaturitätsprüfungen ab.
+<sup>1</sup> Die Fachlehrpersonen der jeweiligen Berufsmaturitätsangebote nehmen als Examinierende die Berufsmaturitätsprüfungen ab.[^art_6-1]
 
 <sup>2</sup> Sie setzen die Maturitätsprüfungsnoten in Absprache mit den Expertinnen und Experten fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte.
 
+[^art_6-1]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
+
+### Expertinnen und Experten
+
 #### § 7 <a id="art-7"></a>
 
-4
+<sup>1</sup> Die Expertinnen und Experten sind von der Berufs- und Fachmaturitätskommission gewählte externe Fachleute.
+
+<sup>2</sup> Sie begutachten die schriftlichen und überwachen den ordnungsgemässen Verlauf der mündlichen Berufsmaturitätsprüfungen.
 
 <sup>3</sup> Sie setzen in Absprache mit den Examinierenden die Maturitätsprüfungsnoten fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf dem Notenblatt.
 
+### Leistungsbeurteilung
+
+### 3 = ungenügend 2 = schwach 1 = sehr schwach
+
 #### § 8 <a id="art-8"></a>
 
-Leistungsbeurteilung Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken: 6  =  sehr gut 3  =  ungenügend 5  =  gut 2  =  schwach 4  =  genügend 1  =  sehr schwach
+Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken: 6  =  sehr gut 5  =  gut 4  =  genügend
+
+### 5
 
 #### § 8a[^art_8a-1] <a id="art-8a"></a>
-
-Verhaltensbeurteilung Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden ganzen Noten beurteilt:
-
-| I  =  gut | II  =  mangelhaft | III  =  ungenügend |
-|---|---|---|
 
 [^art_8a-1]: Eingefügt durch Änderung vom 6. Mai 2008, in Kraft seit dem 15. Mai 2008 (G 2008 177).
 
@@ -113,29 +148,38 @@ Voraussetzungen für die Aufnahme
 
 <sup>1</sup> Voraussetzungen für die Aufnahme in eine lehrbegleitende Ausbildung zur Berufsmaturität sind: a. Lehrvertrag für eine mindestens dreijährige Berufslehre, b. Bestehen eines Aufnahmeverfahrens in den Fächern Deutsch, Französisch, Englisch und Mathematik oder ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium sowie c. bei der Berufsmaturität gestalterischer Richtung zusätzlich Bestehen einer gestalterischen Eignungsprüfung.
 
-<sup>2</sup> Die Schulleitung entscheidet über Gesuche um Aufnahme in ein höheres Semester. Die Aufnahme erfolgt probeweise.
+<sup>2</sup> Die Schulleitung entscheidet über die Aufnahme. Sie entscheidet auch über Gesuche um Aufnahme in ein höheres Semester. In diesem Fall erfolgt die Aufnahme probeweise.[^art_10-1]
 
-### 5
+<sup>3</sup> Die Berufs- und Fachmaturitätskommission entscheidet über die vollständige oder die teilweise Dispensation von der Aufnahmeprüfung.[^art_10-2]
 
-#### § 11 <a id="art-11"></a>
+[^art_10-1]: Fassung gemäss Änderung vom 17. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 157).
+[^art_10-2]: Eingefügt durch Änderung vom 17. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 157).
+
+### § 11 <a id="art-11"></a>
+
+Prüfungsstoff Der Prüfungsstoff für das Aufnahmeverfahren hat dem Lehrplan der Sekundarschule zu entsprechen.
 
 ## III. Schulbegleitende Ausbildung zur Berufsmaturität
 
 ### § 12 <a id="art-12"></a>
 
-Grundsatz
+6
 
-<sup>1</sup> Lernende der Handelsmittelschulen, der Wirtschaftsmittelschulen sowie der Fachmittelschulen (Studiengang Gesundheit und Soziales) können sich schulbegleitend auf die Berufsmaturität vorbereiten.
-
-<sup>2</sup> In der Ausbildungszeit ist die praktische Ausbildung mit eingeschlossen.
-
-### § 13 <a id="art-13"></a>
+### § 13[^art_13-1] <a id="art-13"></a>
 
 Voraussetzungen für die Aufnahme
 
-<sup>1</sup> Voraussetzung für die Aufnahme in eine schulbegleitende Ausbildung zur Berufsmaturität ist das Bestehen eines Aufnahmeverfahrens in den Fächern Deutsch, Französisch, Englisch und Mathematik oder ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium.
+<sup>1</sup> Voraussetzung für die Aufnahme in eine Wirtschaftsmittelschule oder in die Fachklasse Grafik ist das Bestehen eines Aufnahmeverfahrens in den Fächern Deutsch, Französisch, Englisch und Mathematik oder ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium.
 
-<sup>2</sup> Die Schulleitung entscheidet über Gesuche um Aufnahme in ein höheres Semester. Die Aufnahme erfolgt probeweise.
+<sup>2</sup> Voraussetzung für die Aufnahme in die Fachklasse Grafik ist zusätzlich das Bestehen einer gestalterischen Eignungsprüfung. Das erste Semester nach der Aufnahme gilt als Probezeit.
+
+<sup>3</sup> Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von Fachmittelschulen müssen am Ende des Orientierungsjahres mindestens provisorisch promoviert sein. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich.
+
+<sup>4</sup> Die Schulleitung entscheidet über die Aufnahme. Sie entscheidet auch über Übertritte aus anderen Bildungsangeboten. In diesem Fall erfolgt die Aufnahme probeweise.
+
+<sup>5</sup> Die Berufs- und Fachmaturitätskommission entscheidet über die vollständige oder die teilweise Dispensation von der Aufnahmeprüfung.
+
+[^art_13-1]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
 ### § 14 <a id="art-14"></a>
 
@@ -143,17 +187,24 @@ Prüfungsstoff Der Prüfungsstoff für das Aufnahmeverfahren hat dem Lehrplan de
 
 ## IV. Berufsmaturität nach der Berufslehre
 
-### § 15 <a id="art-15"></a>
+### § 15[^art_15-1] <a id="art-15"></a>
 
-Grundsatz Berufsmittelschulen können für gelernte Berufsleute, die sich auf eine Berufsmaturität vorbereiten wollen, eine Ausbildung von mindestens zwei Semestern und mindestens 1200 Lektionen anbieten.
+Grundsatz Schulen mit Berufsmaturitätsangebot können für gelernte Berufsleute, die sich auf eine Berufsmaturität vorbereiten wollen, eine Ausbildung von mindestens zwei Semestern und mindestens 1200 Lektionen anbieten.
 
-### § 16 <a id="art-16"></a>
+[^art_15-1]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
-6
+### 7
 
-d. in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Berufsmaturität gesundheitlicher und sozialer Richtung.
+#### § 16 <a id="art-16"></a>
 
-<sup>2</sup> Die Schulleitung entscheidet über Gesuche um Aufnahme in ein höheres Semester.
+a. in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Berufsmaturität technischer Richtung, b. in den Fächern Deutsch, Französisch, Englisch, Mathematik sowie Wirtschaft und Recht für die Berufsmaturität kaufmännischer Richtung, c. in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung für die Berufsmaturität gestalterischer Richtung, d. in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Berufsmaturität gesundheitlicher und sozialer Richtung.
+
+<sup>2</sup> Die Schulleitung entscheidet über die Aufnahme. Sie entscheidet auch über Gesuche um Aufnahme in ein höheres Semester. In diesem Fall erfolgt die Aufnahme probeweise.[^art_16-1]
+
+<sup>3</sup> Die Berufs- und Fachmaturitätskommission entscheidet über die vollständige oder die teilweise Dispensation von der Aufnahmeprüfung.[^art_16-2]
+
+[^art_16-1]: Fassung gemäss Änderung vom 17. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 157).
+[^art_16-2]: Eingefügt durch Änderung vom 17. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 157).
 
 ## V. Zeugnis und Promotion
 
@@ -169,9 +220,45 @@ Zeugnis
 
 <sup>4</sup> Der Durchschnitt aller Fachnoten wird als Mittelwert auf eine Dezimalstelle gerundet.
 
-### 7
+### § 18 <a id="art-18"></a>
 
-#### § 18 <a id="art-18"></a>
+8
+
+<sup>3</sup> Bei der Vollzeitberufsmaturität nach der Berufslehre ist eine provisorische Promotion nicht möglich. Wer die Voraussetzungen für die definitive Promotion nicht erfüllt, wird aus dem Berufsmaturitätsangebot ausgeschlossen.<sup>28</sup>
+
+<sup>4</sup> Wer bei der schulbegleitenden Ausbildung zur Berufsmaturität an Wirtschaftsmittelschulen, an der Gesundheitsmittelschule oder in der Fachklasse Grafik ein Semester nach einer provisorischen Promotion die Bedingungen der definitiven Promotion nicht erfüllt, kann einmal ein Schuljahr wiederholen oder muss die Schule verlassen. Absatz 5 bleibt vorbehalten.<sup>29</sup>
+
+<sup>5</sup> An Wirtschaftsmittelschulen ist die Wiederholung des ersten Schuljahres nur in begründeten Ausnahmefällen möglich. Darüber entscheidet die Schulleitung.<sup>30</sup>
+
+<sup>6</sup> Bei allen anderen Berufsmaturitätsangeboten ist eine Wiederholung nicht möglich, und der oder die Lernende wird aus dem Angebot ausgeschlossen.<sup>31</sup>
+
+### § 18a<sup>32</sup> <a id="art-18a"></a>
+
+Promotion an Wirtschaftsmittelschulen
+
+<sup>1</sup> An Wirtschaftsmittelschulen erfolgt die Promotion in das nächste Semester definitiv, wenn im Semesterzeugnis a. ein Durchschnitt von mindestens 4 gemäss § 17 Absatz 4 erreicht wird, b. höchstens drei Fachnoten ungenügend sind und c. die Summe der negativen Notenabweichungen von 4 höchstens zweieinhalb Mangelpunkte beträgt.
+
+<sup>2</sup> Die Schulen können Freifächer anbieten. Freifächer sind nicht promotionsrelevant.
+
+<sup>3</sup> Im Übrigen gilt § 18.
+
+### 9
+
+#### § 18b<sup>33</sup> <a id="art-18b"></a>
+
+Promotion in der Fachklasse Grafik Lernende der Fachklasse Grafik werden nach der Probezeit definitiv aufgenommen und am Ende des jeweiligen Semesters definitiv promoviert, wenn die Voraussetzungen von § 18 Absatz 1 erfüllt sind und ihr Semesterzeugnis im Fachbereich Gestaltung einen Notendurchschnitt von mindestens 4 aufweist. Im Übrigen gilt § 18.
+
+<sup>28</sup> <sup>Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
+
+<sup>29</sup> <sup>Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
+
+<sup>30</sup> <sup>Eingefügt durch Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
+
+<sup>31</sup> <sup>Eingefügt durch Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
+
+<sup>32</sup> <sup>Eingefügt durch Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
+
+<sup>33</sup> <sup>Eingefügt durch Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010</sup> bzw. 1. August 2011 (G 2012 272).
 
 ## VI. Berufsmaturität
 
@@ -179,37 +266,42 @@ Zeugnis
 
 Berufsmaturitätsprüfung
 
-<sup>1</sup> Die Berufsmaturitätsprüfung findet am Ende der Berufsmittelschule statt. Höchstens drei Prüfungsfächer können vorher, frühestens aber am Ende des vierten Semesters abgeschlossen werden. Den Entscheid über die vorgängig abzuschliessenden Prüfungsfächer trifft die Berufs- und Fachmaturitätskommission.
+<sup>1</sup> Die Berufsmaturitätsprüfung findet am Ende der Ausbildung zur Berufsmaturität statt. Höchstens drei Prüfungsfächer können vorher, frühestens aber am Ende des vierten Semesters abgeschlossen werden. Den Entscheid über die vorgängig abzuschliessenden Prüfungsfächer trifft die Berufs- und Fachmaturitätskommission.[^art_19-1]
 
 <sup>2</sup> Die Berufsmaturitätsprüfungen sind nicht öffentlich. Jederzeit Zutritt zu den Prüfungen haben die Mitglieder der Berufs- und Fachmaturitätskommission, die Schulleitungen sowie die zuständigen Vertreterinnen und Vertreter des Bundes, des Kantons Luzern und der übrigen Kantone.
+
+[^art_19-1]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
 ### § 20 <a id="art-20"></a>
 
 Zulassung zur Berufsmaturitätsprüfung
 
-<sup>1</sup> Zu den Berufsmaturitätsprüfungen wird zugelassen, wer im Zeitpunkt der Abschlussprüfung eine Berufsmittelschule im Kanton Luzern besucht.
+<sup>1</sup> Zu den Berufsmaturitätsprüfungen wird zugelassen, wer im Zeitpunkt der Abschlussprüfung ein Berufsmaturitätsangebot im Kanton Luzern besucht.[^art_20-1]
 
 <sup>2</sup> Im Weiteren muss die Kandidatin oder der Kandidat zum Zeitpunkt der Berufsmaturitätsabschlussprüfung über einen anerkannten Berufsabschluss verfügen oder spätestens im Jahr der Berufsmaturitätsabschlussprüfung zur Lehrabschlussprüfung zugelassen sein.
 
-<sup>3</sup> Die Prüfung wird an jener Berufsmittelschule abgelegt, an welcher der Unterricht zuletzt besucht wurde.
+<sup>3</sup> Die Prüfung wird an jener Schule abgelegt, an welcher der Unterricht zuletzt besucht wurde.[^art_20-2]
+
+[^art_20-1]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
+[^art_20-2]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
 ### § 21 <a id="art-21"></a>
 
-Prüfungsfächer
+10
 
-<sup>1</sup> Die Berufsmaturitätsprüfung umfasst mindestens fünf Grundlagenfächer und mindestens ein Schwerpunktfach. Zusätzlich können Ergänzungsfächer geprüft werden.
+### Grundlagenfächer
 
-<sup>2</sup> Die Berufs- und Fachmaturitätskommission bestimmt, sofern in den Rahmenlehrplänen des Bundes nichts festgelegt ist, welche Schwerpunktfächer und welche Ergänzungsfächer geprüft werden. Sie sind den Studierenden rechtzeitig bekannt zu geben.
+#### § 22 <a id="art-22"></a>
 
-<sup>3</sup> Die übrigen Fächer sind prüfungsfrei.
+Grundlagenfächer sind Deutsch, Französisch, Englisch, Geschichte und Staatslehre, Volkswirtschaft/Betriebswirtschaft/Recht und Mathematik.
 
-### § 22 <a id="art-22"></a>
+### Schwerpunktfächer
 
-Grundlagenfächer Grundlagenfächer sind Deutsch, Französisch, Englisch, Geschichte und Staatslehre, Volkswirtschaft/Betriebswirtschaft/Recht und Mathematik.
+#### § 23 <a id="art-23"></a>
 
-### § 23 <a id="art-23"></a>
+<sup>1</sup> Die Schwerpunktfächer werden durch die Richtung der Berufsmaturität bestimmt.
 
-8
+<sup>2</sup> Sie werden in den Rahmenlehrplänen des Bundes festgelegt.
 
 ### Ergänzungsfächer
 
@@ -219,7 +311,9 @@ Grundlagenfächer Grundlagenfächer sind Deutsch, Französisch, Englisch, Geschi
 
 <sup>2</sup> Sie werden in den Rahmenlehrplänen des Bundes umschrieben.
 
-<sup>3</sup> Die Berufsmittelschulen bieten mindestens zwei Ergänzungsfächer an.
+<sup>3</sup> Die Berufsmaturitätsangebote bieten mindestens zwei Ergänzungsfächer an.[^art_24-1]
+
+[^art_24-1]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
 ### Interdisziplinäre Projektarbeit
 
@@ -241,11 +335,9 @@ Grundlagenfächer Grundlagenfächer sind Deutsch, Französisch, Englisch, Geschi
 
 <sup>2</sup> In den Sprachfächern können anerkannte Zertifikate und Diplome, die zum Zeitpunkt der Berufsmaturitätsprüfungen nicht älter als drei Jahre sind, für die Berufsmaturitätsprüfung angerechnet werden.
 
-### Fachnoten
+### 11
 
 #### § 27 <a id="art-27"></a>
-
-<sup>1</sup> Die Fachnote in den Prüfungsfächern ist der Mittelwert aus der Maturitätsprüfungsnote und der Erfahrungsnote. Sie wird auf eine Dezimalstelle gerundet.
 
 <sup>2</sup> Die Maturitätsprüfungsnote ergibt sich bei den Maturitätsfächern, welche schriftlich und mündlich geprüft werden, aus dem Durchschnitt der Noten der schriftlichen und der mündlichen Prüfung. Sie wird auf eine halbe Note gerundet.
 
@@ -253,9 +345,11 @@ Grundlagenfächer Grundlagenfächer sind Deutsch, Französisch, Englisch, Geschi
 
 <sup>4</sup> Die Fachnote in den Fächern ohne Abschlussprüfung ist die Erfahrungsnote.
 
-### 9
+### Gesamtnote
 
 #### § 28 <a id="art-28"></a>
+
+<sup>1</sup> Die Gesamtnote der Maturitätsprüfung ist der Durchschnitt aus allen Fachnoten der Prüfungsfächer und der Fächer ohne Abschlussprüfung. Sie wird auf eine Dezimalstelle gerundet.
 
 <sup>2</sup> Der Einbezug der interdisziplinären Projektarbeit in die Gesamtnote richtet sich nach den Vorgaben der Eidgenössischen Berufsmaturitätskommission.
 
@@ -265,39 +359,35 @@ Grundlagenfächer Grundlagenfächer sind Deutsch, Französisch, Englisch, Geschi
 
 Die Berufsmaturitätsprüfung ist bestanden, wenn a. eine Gesamtnote von mindestens 4 erreicht wird, b. höchstens zwei Fachnoten unter 4 liegen und c. die Summe der negativen Notenabweichungen von 4 höchstens zwei Mangelpunkte beträgt.
 
-### Berufsmaturitätszeugnis
-
-### ausgestellt und von der Schullei-
-
 #### § 30 <a id="art-30"></a>
 
-<sup>1</sup> Wer die vorgeschriebene Ausbildung an einer Berufsmittelschule erfolgreich besucht hat, über einen Berufsabschluss verfügt und die Berufsmaturitätsprüfung bestanden hat, erhält das Berufsmaturitätszeugnis.
-
-<sup>2</sup> Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird von der Dienststelle Berufs- und Weiterbildung[^art_30-1] tung mitunterzeichnet.
-
-<sup>3</sup> Der Notenausweis enthält die Fachnoten der Berufsmaturitätsfächer und die Gesamtnote der Maturitätsprüfung.
-
-<sup>4</sup> Zeugnis und Notenausweis werden erst abgegeben, wenn ein Fähigkeitszeugnis über einen Berufsabschluss oder die Bestätigung eines gleichwertigen Abschlusses vorliegt.
-
-[^art_30-1]: Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt. 
+12
 
 #### § 31 <a id="art-31"></a>
 
-10
+Wiederholung
+
+<sup>1</sup> Wer nicht bestanden hat, kann den Berufsmaturitätsabschluss einmal wiederholen. Dabei werden nur jene Fächer geprüft, in denen beim ersten Versuch eine ungenügende Fachnote erreicht wurde. Die Wiederholung findet in der Regel frühestens nach einem Jahr statt.
+
+<sup>2</sup> Wird zur Vorbereitung der Prüfungswiederholung der ordentliche Berufsmaturitätsunterricht besucht, so werden die neuen Zeugnisnoten als Erfahrungsnote für die Berechnung der Fachnote berücksichtigt.
+
+<sup>3</sup> In Prüfungsfächern gilt bei der Wiederholung der Mittelwert aus dem Prüfungsergebnis als Fachnote, ohne Berücksichtigung von Erfahrungsnoten.
+
+<sup>4</sup> An die Stelle ungenügender Erfahrungsnoten in Fächern, die nicht geprüft wurden, tritt bei der Wiederholung eine Prüfung.
 
 <sup>5</sup> In Fächern, in denen der Berufsmaturitätsabschluss nicht wiederholt werden muss, wird die Fachnote des ersten Abschlusses übernommen.
 
 <sup>6</sup> Auf Gesuch hin können alle Fächer wiederholt werden.
 
-### 11
+### 13
 
 #### § 32 <a id="art-32"></a>
 
 Unredlichkeit
 
-<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Berufsmaturitätsprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der Berufs- und Fachmaturitätskommission als nicht bestanden erklärt werden.[^art_32-1]
+<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Berufsmaturitätsprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der Berufs- und Fachmaturitätskommission als nicht bestanden erklärt werden.<sup>40</sup>
 
-<sup>2</sup> Die Berufs- und Fachmaturitätskommission entscheidet auf Antrag der Berufsmaturitätsnotenkonferenz, ob die Prüfung im betreffenden Fach wiederholt werden kann.
+<sup>2</sup> Die Berufs- und Fachmaturitätskommission entscheidet auf Antrag der Berufsmaturitätsnotenkonferenz, ob die Prüfung im betreffenden Fach wiederholt werden kann.<sup>41</sup>
 
 <sup>3</sup> In besonders schweren Fällen kann die Berufs- und Fachmaturitätskommission den Ausschluss für die gesamte Prüfung verfügen.
 
@@ -305,42 +395,54 @@ Unredlichkeit
 
 <sup>5</sup> Liegt der begründete Verdacht eines Prüfungsbetruges vor, stellt die Berufs- und Fachmaturitätskommission der Kandidatin oder dem Kandidaten im betreffenden Fach neue Prüfungsaufgaben.
 
-[^art_32-1]: Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 326).
+<sup>40</sup> <sup>Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 326).</sup>
+
+<sup>41</sup> <sup>Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 326).</sup>
 
 ## VII. Besondere Bestimmungen
 
-### .
-
-#### § 33 <a id="art-33"></a>
+### § 33 <a id="art-33"></a>
 
 Gebühr für das Aufnahmeverfahren
 
-<sup>1</sup> Der Staat erhebt eine Gebühr für das Aufnahmeverfahren. Diese richtet sich nach der Schulgeldverordnung des Kantons Luzern[^art_33-1]
+<sup>1</sup> Der Staat erhebt eine Gebühr für das Aufnahmeverfahren. Diese richtet sich nach der Schulgeldverordnung des Kantons Luzern[^art_33-1].
 
 <sup>2</sup> Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist oder bei Nichterscheinen an der Aufnahmeprüfung wird die Prüfungsgebühr nicht zurückerstattet.
 
 [^art_33-1]: SRL Nr. 544. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-### 11
+### § 34 <a id="art-34"></a>
 
-#### § 34 <a id="art-34"></a>
+Zeugnisgebühren
+
+<sup>1</sup> Der Staat erhebt eine Zeugnisgebühr. Diese richtet sich nach der Schulgeldverordnung des Kantons Luzern.
+
+<sup>2</sup> Die Kosten einer ausserordentlichen Prüfung gehen zu Lasten der Studierenden, sofern die Berufs- und Fachmaturitätskommission nichts anderes entscheidet.
+
+<sup>3</sup> Bei Nichtbestehen der Berufsmaturitätsprüfung wird die Zeugnisgebühr zurückerstattet.
+
+### § 35 <a id="art-35"></a>
 
 Rechtsmittel
 
 <sup>1</sup> Gegen Entscheide über die Ergebnisse der Berufsmaturitätsprüfung kann innert 20 Tagen bei der Berufs- und Fachmaturitätskommission Einsprache erhoben werden.
 
-<sup>2</sup> Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung[^art_34-1] schriftlich und begründet Beschwerde geführt werden.
+<sup>2</sup> Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung[^art_35-1] schriftlich und begründet Beschwerde geführt werden.
 
 <sup>3</sup> Die Beschwerdefrist beträgt 20 Tage.
 
-[^art_34-1]: SRL Nr. 430
+[^art_35-1]: SRL Nr. 430
 
 ## VIII. Schlussbestimmungen
 
 ### § 36 <a id="art-36"></a>
 
-Aufhebung eines Erlasses Das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997[^art_36-1] wird aufgehoben.
-
-[^art_36-1]: G 1997 67 (SRL Nr. 444)
+14
 
 ### § 37 <a id="art-37"></a>
+
+Inkrafttreten Das Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen.
+
+Luzern, 13. Juni 2006
+
+Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler
