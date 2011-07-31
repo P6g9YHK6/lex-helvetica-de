@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Erlasse
 
@@ -11,15 +11,14 @@
 | [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2008-01-01 ([ZG 29/75](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/317/pdf_file)) |
 | [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule.md) | Verordnung über die Kantonsschule |  | 2005-05-28 | 2010-10-30 |
 | [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2010-10-30 |
-| [414.13](414.13%20Promotionsordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Promotionsordnung für die Kantonsschule Zug |  | 2005-01-21 | 2010-08-01 |
-| [414.130.1](414.130.1%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20der%20Kantonsschule%20Zug.md) | Promotionsordnung für das Gymnasium der Kantonsschule Zug |  | 2009-08-01 | 2009-08-01 |
+| [414.13](414.13%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20der%20Kantonsschule%20Zug.md) | Promotionsordnung für das Gymnasium der Kantonsschule Zug |  | 2005-01-21 | 2011-08-01 |
 | [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Kantonale Gymnasium Menzingen | PO LZG KSZ | 2004-08-01 | 2011-08-01 ([ZG 30/136](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/605/pdf_file)) |
-| [414.131.1](414.131.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für das Kantonale Gymnasium Menzingen |  | 2008-01-01 | 2008-01-01 |
+| [414.131.1](414.131.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für das Kantonale Gymnasium Menzingen |  | 2008-01-01 | 2011-08-01 |
 | [414.14](414.14%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%20und%20an%20den%20anerkannten%20privaten%20Gymnasien.md) | Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien |  | 2005-08-01 | 2011-08-01 ([ZG 30/161](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/630/pdf_file)) |
 | [414.141](414.141%20Weitergeltung%20bisherigen%20Rechts%20-%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%E2%80%A6.md) | Weitergeltung bisherigen Rechts: Reglement über die Maturitätsprüfungen an den kantonalen und privaten Gymnasien |  | 2005-08-01 | 2005-08-01 |
 | [414.151](414.151%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule Zug |  | 2005-08-01 | 2011-08-01 ([ZG 31/55](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/756/pdf_file)) |
 | [414.151.1](414.151.1%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20der%20Kantonsschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule der Kantonsschule Zug |  | 2005-08-01 | 2009-08-01 |
-| [414.153](414.153%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2009-01-01 |
+| [414.153](414.153%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2011-08-01 |
 | [414.153.1](414.153.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2009-01-01 |
 | [414.16](414.16%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Disziplinarordnung für die Kantonsschule Zug |  | 1998-01-16 | 2007-12-01 |
 | [414.161](414.161%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Menzingen.md) | Disziplinarordnung für die Kantonsschule Menzingen |  | 2005-01-21 | 2007-10-01 |
