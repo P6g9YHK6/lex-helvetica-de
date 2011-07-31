@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [496.000](496.000%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Natur-%20und%20Heimatschutzes%20im%20Kanton%20Graub%C3%BCnden.md) | Gesetz über die Förderung des Natur- und Heimatschutzes im Kanton Graubünden | Kantonales Natur- und Heimatschutzgesetz, KNHG | 1998-01-01 | 2011-05-01 ([GR 2011-017](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2398/pdf_file)) |
-| [496.100](496.100%20Kantonale%20Natur-%20und%20Heimatschutzverordnung%20%28KNHV%29.md) | Kantonale Natur- und Heimatschutzverordnung | KNHV | 1966-11-29 | 2011-05-01 ([GR 2011-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2401/pdf_file)) |
+| [496.100](496.100%20Kantonale%20Natur-%20und%20Heimatschutzverordnung%20%28KNHV%29.md) | Kantonale Natur- und Heimatschutzverordnung | KNHV | 1966-11-29 | 2011-08-01 ([GR 2011-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2440/pdf_file)) |
 | [496.150](496.150%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Oberengadiner%20Seelandschaft.md) | Verordnung über den Schutz der Oberengadiner Seelandschaft |  | 1972-06-02 | 1972-06-02 |
