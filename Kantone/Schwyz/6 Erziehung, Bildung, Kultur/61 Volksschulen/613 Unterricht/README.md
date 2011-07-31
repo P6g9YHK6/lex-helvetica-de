@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,3 @@
 | [613.131](613.131%20Weisungen%20%C3%BCber%20das%20sonderp%C3%A4dagogische%20Angebot.md) | Weisungen über das sonderpädagogische Angebot |  | 1978-04-01 | 2010-04-01 |
 | [613.141](613.141%20Weisungen%20%C3%BCber%20die%20Sonderschulung.md) | Weisungen über die Sonderschulung |  | 2006-08-01 | 2008-07-01 |
 | [613.211](613.211%20Beurteilungsreglement%20f%C3%BCr%20die%20Volksschule.md) | Beurteilungsreglement für die Volksschule |  | 2003-08-01 | 2008-07-01 |
-| [613.311](613.311%20Weisungen%20zur%20Laufbahn-%20und%20Berufswahlorientierung%20in%20der%20Volksschule.md) | Weisungen zur Laufbahn- und Berufswahlorientierung in der Volksschule |  | 1998-05-01 | 1998-05-01 |
