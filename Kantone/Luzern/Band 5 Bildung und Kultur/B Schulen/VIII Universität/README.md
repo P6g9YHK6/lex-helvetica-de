@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -33,6 +33,7 @@
 | [541e](541e%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20Lebensweltorientierte%20Seelsorge%20an%20der%20Theologischen%20Fakult%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatslehrgang Lebensweltorientierte Seelsorge an der Theologischen Fakultät der Universität Luzern |  | 2005-04-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [541f](541f%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20Partnerschafts-%2C%20Ehe-%20und%20Familienpastoral%E2%80%A6.md) | Reglement über den Zertifikatslehrgang Partnerschafts-, Ehe- und Familienpastoral an der Theologischen Fakultät der Universität Luzern |  | 2006-01-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [541g](541g%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Studiengang%20Master%20of%20Theology%20%28MTh%29%20in%20Liturgical%20Music.md) | Studien- und Prüfungsordnung für den Studiengang Master of Theology (MTh) in Liturgical Music |  | 2008-02-01 | 2008-02-01 |
+| [541h](541h%20Studien-%20und%20Pr%C3%BCfungsordnung%20%28SPO%29%20f%C3%BCr%20den%20Studiengang%20Bachelor%20of%20Arts%E2%80%A6%20%28BA%20Religionsp%C3%A4dagogik%29.md) | Studien- und Prüfungsordnung (SPO) für den Studiengang Bachelor of Arts in Religionspädagogik (BA Religionspädagogik) |  | 2011-08-01 | 2011-08-01 |
 | [542a](542a%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstufe%20der%20Fakult%C3%A4t%20II%20f%C3%BCr%20Kultur%E2%80%A6.md) | Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern |  | 2006-10-01 | 2011-08-01 ([LU 2011-25](https://srl.lu.ch/api/de/change_documents/file_dictionaries/324/pdf_file)) |
 | [542b](542b%20Studien-%20und%20Pr%C3%BCfungsordnung%20des%20Religionsp%C3%A4dagogischen%20Instituts%20Luzern%20der%20Fakult%C3%A4t%E2%80%A6.md) | Studien- und Prüfungsordnung des Religionspädagogischen Instituts Luzern der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2003-10-01 | 2009-09-01 |
 | [542c](542c%20Promotionsordnung%20der%20Fakult%C3%A4t%20II%20f%C3%BCr%20Kultur-%20und%20Sozialwissenschaften%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Promotionsordnung der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne |  | 2005-04-01 | 2011-02-01 ([LU 2011-24](https://srl.lu.ch/api/de/change_documents/file_dictionaries/323/pdf_file)) |
