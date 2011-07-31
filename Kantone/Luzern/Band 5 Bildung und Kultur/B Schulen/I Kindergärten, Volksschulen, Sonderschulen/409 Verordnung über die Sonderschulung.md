@@ -3,7 +3,7 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2011-03-01"
+version_date: "2011-08-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 409 Verordnung über die Sonderschulung 
 
-## vom 11. Dezember 2007 * (Stand 1. März 2011)
+## vom 11. Dezember 2007 * (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_märz_2011-1],[^vom_11_dezember_2007_stand_1_märz_2011-2] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_august_2011-1],[^vom_11_dezember_2007_stand_1_august_2011-2] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_märz_2011-1]: SRL Nr. 400a
-[^vom_11_dezember_2007_stand_1_märz_2011-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
+[^vom_11_dezember_2007_stand_1_august_2011-1]: SRL Nr. 400a
+[^vom_11_dezember_2007_stand_1_august_2011-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -31,7 +31,9 @@ Sonderschulung Als Sonderschulung gelten a. heilpädagogische Früherziehung, b.
 
 ### § 2 <a id="art-2"></a>
 
-Sonderschulen Als Sonderschulen gelten a. Sonderkindergärten, b. Sonderschulen und Sonderschulheime von Kanton und Gemeinden, c. private Sonderschulen und Sonderschulheime. 2
+Sonderschulen Als Sonderschulen gelten a. Sonderkindergärten, b. Sonderschulen und Sonderschulheime des Kantons,[^art_2-1] c. private Sonderschulen und Sonderschulheime. 2
+
+[^art_2-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 ### § 3 Schulort <a id="art-3"></a>
 
@@ -49,13 +51,17 @@ Sonderschulen Als Sonderschulen gelten a. Sonderkindergärten, b. Sonderschulen 
 
 <sup>1</sup> Die Aufsicht über das gesamte Sonderschulwesen obliegt der Dienststelle Volksschulbildung.
 
-<sup>2</sup> Für die Aufsicht über die einzelnen Sonderschulen sind zuständig a. bei kantonalen Sonderschulen die Dienststelle Volksschulbildung, b. bei kommunalen Sonderschulen die Schulpflegen, c. bei privaten Sonderschulen die Trägerorgane.
+<sup>2</sup> Für die Aufsicht über die einzelnen Sonderschulen sind zuständig a. bei kantonalen Sonderschulen die Dienststelle Volksschulbildung, b. ...[^art_5-1] c. bei privaten Sonderschulen die Trägerorgane.
+
+[^art_5-1]: Aufgehoben durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 ### § 6 Kommissionen für die kantonalen Sonderschulen <a id="art-6"></a>
 
-<sup>1</sup> Der Regierungsrat ernennt für die beiden kantonalen heilpädagogischen Zentren je eine Begleitkommission von fünf bis sieben Mitgliedern und bezeichnet die Präsidentin oder den Präsidenten.
+<sup>1</sup> Der Regierungsrat ernennt für die kantonalen Sonderschulen je eine Begleitkommission von fünf bis sieben Mitgliedern und bezeichnet den Präsidenten oder die Präsidentin.[^art_6-1]
 
 <sup>2</sup> Die jeweilige Begleitkommission a. nimmt Stellung zum Angebot, zum Konzept und zur Organisation der Institution, b. unterstützt die Dienststelle Volksschulbildung und die Leitung der Institution in der Qualitätssicherung und -entwicklung, c. begleitet und unterstützt die Leitung der Institution in der Wahrnehmung ihrer Aufgaben, d. erstattet dem Bildungs- und Kulturdepartement periodisch Bericht. 3
+
+[^art_6-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 ## II. Arten der Sonderschulung
 
@@ -63,11 +69,14 @@ Sonderschulen Als Sonderschulen gelten a. Sonderkindergärten, b. Sonderschulen 
 
 Pädagogisches Konzept Jede Sonderschule verfügt über ein von der Dienststelle Volksschulbildung genehmigtes pädagogisches Konzept, welches sich an den Grundsätzen des Kantonalen Konzepts für die Sonderschulung orientiert.
 
-### § 8 Sonderschulung bei geistiger Behinderung <a id="art-8"></a>
+### § 8 Sonderschulung bei geistiger (kognitiver) Behinderung[^art_8-1] <a id="art-8"></a>
 
-<sup>1</sup> Die Sonderschulung bei geistiger Behinderung ist für Lernende bestimmt, die in ihrer geistig-seelischen Gesamtentwicklung und in ihrer Lernfähigkeit so beeinträchtigt sind, dass sie den Anforderungen der Regel- oder Kleinklassen nicht gewachsen sind.
+<sup>1</sup> Die Sonderschulung bei geistiger (kognitiver) Behinderung ist für Lernende bestimmt, die in ihrer geistig-seelischen Gesamtentwicklung und in ihrer Lernfähigkeit so beeinträchtigt sind, dass sie den Anforderungen der Regelklassen nicht gewachsen sind.[^art_8-2]
 
 <sup>2</sup> Es werden schulbildungsfähige, praktisch bildungsfähige und schwer mehrfachbehinderte Lernende aufgenommen.
+
+[^art_8-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+[^art_8-2]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 ### § 9 <a id="art-9"></a>
 
@@ -81,9 +90,11 @@ Sonderschulung bei Hörbehinderung Die Sonderschulung bei Hörbehinderung ist f�
 
 Sonderschulung bei Sprachbehinderung Die Sonderschulung bei Sprachbehinderung ist für Lernende bestimmt, die vorübergehend oder dauernd in ihrer mündlichen oder schriftlichen Mitteilungs- und Ausdrucksfähigkeit oder in ihrem Sprachverständnis so beeinträchtigt sind, dass sie durch eine ambulante Therapie nicht genügend gefördert werden können.
 
-### § 12 <a id="art-12"></a>
+### § 12[^art_12-1] <a id="art-12"></a>
 
-Sonderschulung bei Verhaltensbehinderung Die Sonderschulung bei Verhaltensbehinderung ist für Lernende bestimmt, die in der Lern- und Sozialentwicklung und im Verhalten vorübergehend oder dauernd so beeinträchtigt sind, dass sie den Unterricht in der Regel- oder Kleinklasse nicht besuchen können. 4
+Sonderschulung bei Verhaltensbehinderung Die Sonderschulung bei Verhaltensbehinderung ist für Lernende bestimmt, die in der Lern- und Sozialentwicklung und im Verhalten vorübergehend oder dauernd so beeinträchtigt sind, dass sie den Unterricht in der Regelklasse nicht besuchen können. 4
+
+[^art_12-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
 
 ### § 13 Sonderpädagogischer Einzelunterricht <a id="art-13"></a>
 
@@ -233,11 +244,15 @@ e. bei Hörbehinderung
 [^art_23-1]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 [^art_23-2]: Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 
-## VI. Rahmenbedingungen bei integrierter Sonderschulung 
+## VI. Rahmenbedingungen bei integrativer Sonderschulung[^vi_rahmenbedingungen_bei_integrativer_so-1]
 
-### § 24 <a id="art-24"></a>
+[^vi_rahmenbedingungen_bei_integrativer_so-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
-Bestimmung der notwendigen Mittel Die Dienststelle Volksschulbildung legt die für die integrierte sonderpädagogische Förderung notwendigen Massnahmen fest und bestimmt im Rahmen von § 25 die notwendigen Mittel.
+### § 24[^art_24-1] <a id="art-24"></a>
+
+Bestimmung der notwendigen Mittel Die Dienststelle Volksschulbildung legt die für die integrative sonderpädagogische Förderung notwendigen Massnahmen fest und bestimmt im Rahmen von § 25 die notwendigen Mittel.
+
+[^art_24-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 ### § 25 Voraussetzungen bei den Regelklassen <a id="art-25"></a>
 
@@ -245,10 +260,10 @@ Bestimmung der notwendigen Mittel Die Dienststelle Volksschulbildung legt die f�
 
 <sup>2</sup> Werden mehrere behinderte Lernende in einer Regelklasse geschult, so werden ihr pro behindertes Kind zwei Lernende an den Gesamtklassenbestand angerechnet.
 
-<sup>3</sup> Kann der maximale Klassenbestand nicht eingehalten werden, wird die Lektionenzahl pro behindertes Kind um zwei Lektionen erhöht.[^art_25-2] 9
+<sup>3</sup> Kann der maximale Klassenbestand nicht eingehalten werden, wird die Lektionenzahl pro zusätzliches Kind um zwei Lektionen erhöht.[^art_25-2] 9
 
 [^art_25-1]: Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
-[^art_25-2]: Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 322).
+[^art_25-2]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 ## VII. Rechnungsführung
 
@@ -276,15 +291,24 @@ Anrechenbarer Betriebsaufwand Die Eckwerte für den anrechenbaren Betriebsaufwan
 
 ### § 29[^art_29-1] <a id="art-29"></a>
 
-Grundsatz Die Kosten der Sonderschulung und der präventiven Massnahmen werden je zur Hälfte vom Kanton und zu je einem Viertel von der Wohnortsgemeinde des oder der Lernenden und von der Gesamtheit der Gemeinden gemäss ihren Einwohnerzahlen getragen. Berechnungsgrundlage ist die mittlere Wohnbevölkerung nach der kantonalen Bevölkerungsstatistik. 10
+Grundsatz Die Kosten der Sonderschulung und der präventiven Massnahmen werden je zur Hälfte vom Kanton und von der Gesamtheit der Gemeinden gemäss ihren Einwohnerzahlen getragen. Berechnungsgrundlage ist die mittlere Wohnbevölkerung nach der kantonalen Bevölkerungsstatistik. 10
 
-[^art_29-1]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
+[^art_29-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
-### § 30 Pauschale pro Schultag <a id="art-30"></a>
+### § 30 Pauschale pro Schultag bei separativer Sonderschulung[^art_30-1] <a id="art-30"></a>
 
-<sup>1</sup> Kanton und Gemeinden entrichten je Schultag eine Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten.
+<sup>1</sup> Kanton und Gemeinden entrichten bei separativer Sonderschulung je Schultag eine Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten.[^art_30-2]
 
 <sup>2</sup> Die Dienststelle Volksschulbildung passt diese Pauschale in den Leistungsvereinbarungen mit den Sonderschulinstitutionen im Rahmen der Vorgaben des Leistungsauftrags und unter Berücksichtigung der Betriebskostenrechnung jährlich an.
+
+[^art_30-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+[^art_30-2]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+
+### § 30a[^art_30a-1] <a id="art-30a"></a>
+
+Abgeltung bei integrativer Sonderschulung Kanton und Gemeinden bezahlen den Leistungserbringern für integrative Sonderschulungen die in den Verfügungen festgelegten Massnahmen.
+
+[^art_30a-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 ### § 31[^art_31-1] <a id="art-31"></a>
 
@@ -298,7 +322,7 @@ Beiträge an die psychotherapeutische Behandlung Kanton und Gemeinden leisten an
 
 ### § 33 <a id="art-33"></a>
 
-Asylsuchende oder vorläufig aufgenommene Kinder und Jugendliche Die Kosten für die Sonderschulung von asylsuchenden oder vorläufig aufgenommenen Kindern und Jugendlichen werden vom Kanton getragen.
+Asylsuchende oder vorläufig aufgenommene Kinder und Jugendliche Die Kosten für die Sonderschulung von asylsuchenden oder vorläufig aufgenommenen Kindern und Jugendlichen werden vom Kanton getragen. 11
 
 ## IX. Schlussbestimmungen
 
@@ -306,7 +330,7 @@ Asylsuchende oder vorläufig aufgenommene Kinder und Jugendliche Die Kosten für
 
 <sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_34-1] und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_34-2]  schriftlich und begründet Beschwerde geführt werden.
 
-<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage. 11
+<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
 [^art_34-1]: SRL Nr. 400a
 [^art_34-2]: SRL Nr. 40
