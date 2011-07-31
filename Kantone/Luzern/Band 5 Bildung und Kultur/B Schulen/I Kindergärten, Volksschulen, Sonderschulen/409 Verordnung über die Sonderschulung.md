@@ -3,25 +3,25 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2011-03-01"
+version_date: "2011-08-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
 source_format: "pdf"
 ---
 
-## Nr. 409 Verordnung über die Sonderschulung 
+# Nr. 409 Verordnung über die Sonderschulung 
 
-## vom 11. Dezember 2007 * (Stand 1. März 2011)
+## vom 11. Dezember 2007 * (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_märz_2011-1],[^vom_11_dezember_2007_stand_1_märz_2011-2] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_august_2011-1],[^vom_11_dezember_2007_stand_1_august_2011-2] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_märz_2011-1]: SRL Nr. 400a
-[^vom_11_dezember_2007_stand_1_märz_2011-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
+[^vom_11_dezember_2007_stand_1_august_2011-1]: SRL Nr. 400a
+[^vom_11_dezember_2007_stand_1_august_2011-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -55,7 +55,9 @@ Sonderschulung Als Sonderschulung gelten a. heilpädagogische Früherziehung, b.
 
 <sup>1</sup> Die Aufsicht über das gesamte Sonderschulwesen obliegt der Dienststelle Volksschulbildung.
 
-<sup>2</sup> Für die Aufsicht über die einzelnen Sonderschulen sind zuständig a. bei kantonalen Sonderschulen die Dienststelle Volksschulbildung, b. bei kommunalen Sonderschulen die Schulpflegen, c. bei privaten Sonderschulen die Trägerorgane.
+<sup>2</sup> Für die Aufsicht über die einzelnen Sonderschulen sind zuständig a. bei kantonalen Sonderschulen die Dienststelle Volksschulbildung, b. ...[^art_5-1] c. bei privaten Sonderschulen die Trägerorgane.
+
+[^art_5-1]: Aufgehoben durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 ### 3
 
@@ -67,29 +69,35 @@ Sonderschulung Als Sonderschulung gelten a. heilpädagogische Früherziehung, b.
 
 Pädagogisches Konzept Jede Sonderschule verfügt über ein von der Dienststelle Volksschulbildung genehmigtes pädagogisches Konzept, welches sich an den Grundsätzen des Kantonalen Konzepts für die Sonderschulung orientiert.
 
-### § 8 <a id="art-8"></a>
+### 7
 
-Sonderschulung bei geistiger Behinderung
+#### § 8 <a id="art-8"></a>
 
-<sup>1</sup> Die Sonderschulung bei geistiger Behinderung ist für Lernende bestimmt, die in ihrer geistig-seelischen Gesamtentwicklung und in ihrer Lernfähigkeit so beeinträchtigt sind, dass sie den Anforderungen der Regel- oder Kleinklassen nicht gewachsen sind.
+Sonderschulung bei geistiger (kognitiver) Behinderung[^art_8-1]
+
+<sup>1</sup> Die Sonderschulung bei geistiger (kognitiver) Behinderung ist für Lernende bestimmt, die in ihrer geistig-seelischen Gesamtentwicklung und in ihrer Lernfähigkeit so beeinträchtigt sind, dass sie den Anforderungen der Regelklassen nicht gewachsen sind.
 
 <sup>2</sup> Es werden schulbildungsfähige, praktisch bildungsfähige und schwer mehrfachbehinderte Lernende aufgenommen.
 
-### § 9 <a id="art-9"></a>
+[^art_8-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+
+#### § 9 <a id="art-9"></a>
 
 Sonderschulung bei körperlicher Behinderung Die Sonderschulung bei körperlicher Behinderung ist für Lernende bestimmt, die wegen ihrer körperlichen Behinderung den Unterricht in einer Regelklasse nicht besuchen können.
 
-### § 10 <a id="art-10"></a>
+#### § 10 <a id="art-10"></a>
 
 Sonderschulung bei Hörbehinderung Die Sonderschulung bei Hörbehinderung ist für Lernende bestimmt, die wegen ihrer Hörbehinderung den Unterricht in der Regelklasse nicht besuchen können.
 
-### § 11 <a id="art-11"></a>
+#### § 11 <a id="art-11"></a>
 
 Sonderschulung bei Sprachbehinderung Die Sonderschulung bei Sprachbehinderung ist für Lernende bestimmt, die vorübergehend oder dauernd in ihrer mündlichen oder schriftlichen Mitteilungs- und Ausdrucksfähigkeit oder in ihrem Sprachverständnis so beeinträchtigt sind, dass sie durch eine ambulante Therapie nicht genügend gefördert werden können.
 
-### § 12 <a id="art-12"></a>
+#### § 12[^art_12-1] <a id="art-12"></a>
 
 4
+
+[^art_12-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
 
 ### Sonderpädagogischer Einzelunterricht
 
@@ -259,11 +267,15 @@ g. bei Verhaltensbehinderung
 [^art_23-1]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 [^art_23-2]: Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
 
-## VI. Rahmenbedingungen bei integrierter Sonderschulung 
+## VI. Rahmenbedingungen bei integrativer Sonderschulung
 
-### § 24 <a id="art-24"></a>
+<sup>17</sup>
 
-Bestimmung der notwendigen Mittel Die Dienststelle Volksschulbildung legt die für die integrierte sonderpädagogische Förderung notwendigen Massnahmen fest und bestimmt im Rahmen von § 25 die notwendigen Mittel.
+### § 24 [^art_24-1] <a id="art-24"></a>
+
+Bestimmung der notwendigen Mittel Die Dienststelle Volksschulbildung legt die für die integrative sonderpädagogische Förderung notwendigen Massnahmen fest und bestimmt im Rahmen von § 25 die notwendigen Mittel.
+
+[^art_24-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
 ### 9
 
@@ -301,48 +313,67 @@ Anrechenbarer Betriebsaufwand Die Eckwerte für den anrechenbaren Betriebsaufwan
 
 10
 
-[^art_29-1]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 72).
+[^art_29-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
-### § 30 <a id="art-30"></a>
+### Pauschale pro Schultag bei separativer Sonderschulung[^pauschale_pro_schultag_bei_separativer_s-1]
 
-Pauschale pro Schultag
+[^pauschale_pro_schultag_bei_separativer_s-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
-<sup>1</sup> Kanton und Gemeinden entrichten je Schultag eine Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten.
+#### § 30 <a id="art-30"></a>
+
+<sup>1</sup> Kanton und Gemeinden entrichten bei separativer Sonderschulung je Schultag eine Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten. [^art_30-1]
 
 <sup>2</sup> Die Dienststelle Volksschulbildung passt diese Pauschale in den Leistungsvereinbarungen mit den Sonderschulinstitutionen im Rahmen der Vorgaben des Leistungsauftrags und unter Berücksichtigung der Betriebskostenrechnung jährlich an.
 
-### § 31[^art_31-1] <a id="art-31"></a>
+[^art_30-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 
-Abgeltung für die Sonderschulung in Privatschulen Für Lernende in Regelklassen von Privatschulen gemäss § 17 Absatz 3 zahlen Kanton und Gemeinden je hälftig die von der Dienststelle Volksschulbildung anerkannten Kosten der Sonderschulung. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
+### Abgeltung bei integrativer Sonderschulung
+
+#### § 30a[^art_30a-1] <a id="art-30a"></a>
+
+Kanton und Gemeinden bezahlen den Leistungserbringern für integrative Sonderschulungen die in den Verfügungen festgelegten Massnahmen.
+
+[^art_30a-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+
+### Abgeltung für die Sonderschulung in Privatschulen
+
+#### § 31[^art_31-1] <a id="art-31"></a>
+
+Für Lernende in Regelklassen von Privatschulen gemäss § 17 Absatz 3 zahlen Kanton und Gemeinden je hälftig die von der Dienststelle Volksschulbildung anerkannten Kosten der Sonderschulung. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
 
 [^art_31-1]: Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81).
 
-### § 32 <a id="art-32"></a>
+### Beiträge an die psychotherapeutische Behandlung
 
-Beiträge an die psychotherapeutische Behandlung Kanton und Gemeinden leisten an die durch die IV und die Krankenkassen nicht gedeckten Kosten der psychotherapeutischen Behandlung beim Institut für Heilpädagogik und Psychotherapie je einen Beitrag von 15 Franken pro Lernenden und Lernende und Behandlungseinheit. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
+#### § 32 <a id="art-32"></a>
 
-### § 33 <a id="art-33"></a>
+Kanton und Gemeinden leisten an die durch die IV und die Krankenkassen nicht gedeckten Kosten der psychotherapeutischen Behandlung beim Institut für Heilpädagogik und Psychotherapie je einen Beitrag von 15 Franken pro Lernenden und Lernende und Behandlungseinheit. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
 
-Asylsuchende oder vorläufig aufgenommene Kinder und Jugendliche Die Kosten für die Sonderschulung von asylsuchenden oder vorläufig aufgenommenen Kindern und Jugendlichen werden vom Kanton getragen.
+### 11
+
+#### § 33 <a id="art-33"></a>
 
 ## IX. Schlussbestimmungen
 
-### § 34 <a id="art-34"></a>
+### schriftlich und begründet
 
-11
+#### § 34 <a id="art-34"></a>
 
-### § 35 <a id="art-35"></a>
+Rechtsmittel
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Sonderschulung vom 21. Dezember 1999<sup>19</sup> , b. Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 1986 <sup>20</sup> , wobei § 4 erst per 1. August 2008 aufgehoben wird.
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_34-1] und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_34-2] Beschwerde geführt werden.
 
-### § 36 <a id="art-36"></a>
+<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
-Inkrafttreten Die Verordnung tritt am 1. Januar 2008 in Kraft. Sie ist zu veröffentlichen.
+[^art_34-1]: SRL Nr. 400a
+[^art_34-2]: SRL Nr. 40
 
-Luzern, 11. Dezember 2007
+### , 31 , wobei
 
-Im Namen des Regierungsrates Schultheiss: Yvonne Schärli-Gerig Staatsschreiber: Viktor Baumeler
+#### § 35 <a id="art-35"></a>
 
-<sup>19</sup> <sup>G 1999 398 (SRL Nr. 409)</sup>
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Sonderschulung vom 21. Dezember 1999[^art_35-1] b. Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 1986 § 4 erst per 1. August 2008 aufgehoben wird.
 
-<sup>20</sup> <sup>G 1986 269 (SRL Nr. 415)</sup>
+[^art_35-1]: G 1999 398 (SRL Nr. 409)
+
+#### § 36 <a id="art-36"></a>
