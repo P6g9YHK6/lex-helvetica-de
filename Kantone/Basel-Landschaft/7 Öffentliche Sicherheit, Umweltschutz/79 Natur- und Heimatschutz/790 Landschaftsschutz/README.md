@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
+![Erlasse: 95](https://img.shields.io/badge/Erlasse-95-A3261F)
 
 ## Erlasse
 
@@ -100,5 +100,6 @@
 | [790.491](790.491%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABFalkeflue%C2%BB%2C%20Duggingen.md) | Verordnung über das Naturschutzgebiet «Falkeflue», Duggingen |  | 2011-04-01 | 2011-04-01 |
 | [790.492](790.492%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBreiten%C2%BB%2C%20L%C3%A4ufelfingen.md) | Verordnung über das Naturschutzgebiet «Breiten», Läufelfingen |  | 2011-04-01 | 2011-04-01 |
 | [790.493](790.493%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWasserfallen%C2%BB%2C%20Reigoldswil%20und%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Wasserfallen», Reigoldswil und Waldenburg |  | 2011-04-01 | 2011-04-01 |
+| [790.494](790.494%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABGebstelli%C2%BB%2C%20Roggenburg.md) | Verordnung über das Naturschutzgebiet «Gebstelli», Roggenburg |  | 2011-08-01 | 2011-08-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
