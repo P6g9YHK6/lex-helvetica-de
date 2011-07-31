@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [125.81](125.81%20Haftrichterverordnung.md) | Haftrichterverordnung |  | 2005-08-01 | 2005-08-01 ([SO GS 100, 84](https://bgs.so.ch/api/de/change_documents/file_dictionaries/311/pdf_file)) |
+| [125.81](125.81%20Haftrichterverordnung.md) | Haftrichterverordnung |  | 2005-08-01 | 2011-08-01 ([SO GS 2011, 18](https://bgs.so.ch/api/de/change_documents/file_dictionaries/777/pdf_file)) |
