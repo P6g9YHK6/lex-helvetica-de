@@ -3,7 +3,7 @@ canton: "LU"
 nr: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/438"
-version_date: "2008-08-01"
+version_date: "2011-08-01"
 type: "Reglement"
 adopted: "2004-12-14"
 in_force_since: "2006-08-01"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 438 Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern 
 
-## vom 14. Dezember 2004 * (Stand 1. August 2008)
+## vom 14. Dezember 2004* (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_14_dezember_2004_stand_1_august_2008-1],[^vom_14_dezember_2004_stand_1_august_2008-2] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_14_dezember_2004_stand_1_august_2011-1],[^vom_14_dezember_2004_stand_1_august_2011-2] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_14_dezember_2004_stand_1_august_2008-1]: SRL Nr. 430
-[^vom_14_dezember_2004_stand_1_august_2008-2]: Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
+[^vom_14_dezember_2004_stand_1_august_2011-1]: SRL Nr. 430
+[^vom_14_dezember_2004_stand_1_august_2011-2]: Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
 
 ## I. Allgemeine Bestimmungen
 
@@ -29,13 +29,12 @@ beschliesst:
 
 <sup>1</sup> Fachmittelschulen sind Vollzeitschulen der Sekundarstufe II, die a. eine vertiefte Allgemeinbildung vermitteln und berufsfeldbezogene Fächer anbieten, b. die Persönlichkeitsentwicklung durch die Stärkung der Sozial- und der Selbstkompetenz fördern und c. auf Studiengänge im nichtuniversitären Tertiärbereich vorbereiten.
 
-<sup>2</sup> Im Kanton Luzern werden Studiengänge für die Berufsfelder Gesundheit und Soziales, Pädagogik und Musik angeboten. Sie werden mit dem Fachmittelschulausweis sowie zusätzlich mit der Fachmaturität (Studiengänge Pädagogik und Musik) oder der Berufsmaturität (Studiengang Gesundheit und Soziales) abgeschlossen.[^art_1-1]
+<sup>2</sup> Im Kanton Luzern werden Studiengänge für die Berufsfelder Pädagogik, Musik und Soziales angeboten. Sie werden mit dem Fachmittelschulausweis sowie zusätzlich mit der Fachmaturität (Studiengänge Pädagogik und Musik) abgeschlossen.[^art_1-1] 2
 
-<sup>3</sup> Der Abschluss an einer Fachmittelschule öffnet 2
+<sup>3</sup> Der Abschluss an einer Fachmittelschule öffnet a. mit dem Fachmittelschulausweis den Zugang zu den entsprechenden höheren Fachschulen, b. mit dem Fachmaturitätszeugnis unter Vorbehalt der entsprechenden Aufnahmebedingungen den Zugang zu den entsprechenden Fachhochschulen[^art_1-2].
 
-a. mit dem Fachmittelschulausweis den Zugang zu den entsprechenden höheren Fachschulen, b. mit dem Fachmaturitätszeugnis oder dem Berufsmaturitätszeugnis unter Vorbehalt der entsprechenden Aufnahmebedingungen den Zugang zu den entsprechenden Fachhochschulen.
-
-[^art_1-1]: Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
+[^art_1-1]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
+[^art_1-2]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
 ### § 2[^art_2-1] <a id="art-2"></a>
 
@@ -43,15 +42,12 @@ Fachmittelschulangebot Der Kanton Luzern führt Fachmittelschulen in Baldegg, Lu
 
 [^art_2-1]: Fassung gemäss Änderung vom 3. Juli 2007, in Kraft seit dem 1. August 2007 (G 2007 221).
 
-### § 3 Rechtsverweis <a id="art-3"></a>
+### § 3[^art_3-1] <a id="art-3"></a>
 
-<sup>1</sup> Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren[^art_3-1] (EDK- Reglement). Wo es die Abschlüsse erfordern, kommt das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997[^art_3-2]  zur Anwendung.
+Rechtsverweis Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren[^art_3-2] (EDK- Reglement).
 
-<sup>2</sup> … [^art_3-3]
-
-[^art_3-1]: vgl. www.edk.ch, Sammlung der Rechtsgrundlagen, 4.3.1.2
-[^art_3-2]: SRL Nr. 444
-[^art_3-3]: Aufgehoben durch Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
+[^art_3-1]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
+[^art_3-2]: vgl. www.edk.ch, Rechtssammlung der EDK, 4.2.1.2
 
 ## II. Schulorganisatorische Bestimmungen
 
@@ -61,14 +57,14 @@ Fachmittelschulangebot Der Kanton Luzern führt Fachmittelschulen in Baldegg, Lu
 
 <sup>2</sup> In den Studiengängen Pädagogik und Musik erwerben die Lernenden in einem vierten Ausbildungsjahr die notwendigen Qualifikationen zum Bestehen der Fachmaturität, welche zum Eintritt in eine pädagogische Hochschule oder eine Fachhochschule für Musik vorbereiten.[^art_4-1]
 
-<sup>3</sup> Im Studiengang Gesundheit und Soziales wird während eines vierten Ausbildungsjahres die praktische Ausbildung für den Erwerb des eidgenössischen Fähigkeitszeugnisses als Voraussetzung für die Zulassung zur Berufsmaturität absolviert.[^art_4-2] 3
+<sup>3</sup> …[^art_4-2]
 
 [^art_4-1]: Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
-[^art_4-2]: Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
+[^art_4-2]: Aufgehoben durch Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
 ### § 5 <a id="art-5"></a>
 
-Wochenstundentafel und Lehrpläne Der Regierungsrat erlässt die Wochenstundentafel und die Lehrpläne, welche sich nach dem EDK-Reglement richten.
+Wochenstundentafel und Lehrpläne Der Regierungsrat erlässt die Wochenstundentafel und die Lehrpläne, welche sich nach dem EDK-Reglement richten. 3
 
 ### § 6 <a id="art-6"></a>
 
@@ -88,7 +84,7 @@ Allgemeinbildende und berufsfeldbezogene Fächer, Instrumentalunterricht und Fre
 
 <sup>1</sup> Die Klassenbestände betragen mindestens 14 und höchstens 24 Lernende.
 
-<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung[^art_7-1]  kann Ausnahmen bewilligen.
+<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung[^art_7-1] kann Ausnahmen bewilligen.
 
 [^art_7-1]: Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde in den §§ 7, 16a, 29 und 32 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt. 
 
@@ -109,7 +105,7 @@ Verhaltensbeurteilungen Das Arbeitsverhalten und das Verhalten in der Gemeinscha
 
 ### § 10[^art_10-1] Berufs- und Fachmaturitätskommission <a id="art-10"></a>
 
-<sup>1</sup> Die Berufs- und Fachmaturitätskommission erfüllt die Aufgaben gemäss § 2 des Reglementes über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006[^art_10-2] .
+<sup>1</sup> Die Berufs- und Fachmaturitätskommission erfüllt die Aufgaben gemäss § 2 des Reglementes über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006[^art_10-2].
 
 <sup>2</sup> Sie hat namentlich folgende Aufgaben: Sie a. ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Abschlussprüfungen an Fachmittelschulen, b. wählt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten und c. erlässt Weisungen über das Verfassen der selbständigen Abschlussarbeit und der Fachmaturitätsarbeit.
 
@@ -156,24 +152,26 @@ Koordinationsgruppe Aufnahmeprüfungen Die Dienststelle Berufs- und Weiterbildun
 
 <sup>1</sup> Die Notenkonferenz setzt sich aus mindestens einer von der Berufs- und Fachmaturitätskommission beauftragten Fachperson, der Schulleitung und den Fachlehrpersonen zusammen. Die Schulleitung hat den Vorsitz.
 
-<sup>2</sup> Die Notenkonferenz entscheidet unter Würdigung der Gesamtleistungen über das Bestehen der Abschlüsse mit Fachmittelschulausweis und legt die Fachnoten der Fachmaturität beziehungsweise der Berufsmaturität fest.
+<sup>2</sup> Die Notenkonferenz entscheidet unter Würdigung der Gesamtleistungen über das Bestehen der Abschlüsse mit Fachmittelschulausweis und legt die Fachnoten der Fachmaturität fest.[^art_15-2]
 
 [^art_15-1]: Fassung gemäss Änderung vom 1. Juli 2008, in Kraft seit dem 1. August 2008 (G 2008 324).
+[^art_15-2]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
 ## IV. Aufnahme und Promotion
 
 ### § 16 Aufnahme <a id="art-16"></a>
 
-<sup>1</sup> Voraussetzungen für die Aufnahme in eine Fachmittelschule sind a. ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium, b. ein bestandenes Aufnahmeverfahren an eine Berufmaturitätsschule oder c. das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch und Englisch sowie Mathematik.
+<sup>1</sup> Voraussetzungen für die Aufnahme in eine Fachmittelschule sind a. ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium, b. ein bestandenes Aufnahmeverfahren an eine Berufsmaturitätsschule oder c. das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch und Englisch sowie Mathematik.
 
-<sup>2</sup> Die Aufnahme in die Ausbildung mit Ziel Berufsmaturität Gesundheit und Soziales hängt zudem davon ab, ob genügend praktische Ausbildungsplätze vorhanden sind. 6
+<sup>2</sup> ...[^art_16-1] 6
 
-<sup>3</sup> Die Aufnahme in den Studiengang Musik ist provisorisch. Die definitive Aufnahme hängt vom Bestehen einer Eignungsabklärung ab, welche in der Regel im zweiten Semester des ersten Schuljahres durchgeführt wird. Bei Nichtbestehen dieser Eignungsabklärung ist ein Wechsel in einen anderen Studiengang möglich. Die Eignungsabklärung kann nicht wiederholt werden.[^art_16-1]
+<sup>3</sup> Die Aufnahme in den Studiengang Musik ist provisorisch. Die definitive Aufnahme hängt vom Bestehen einer Eignungsabklärung ab, welche in der Regel im zweiten Semester des ersten Schuljahres durchgeführt wird. Bei Nichtbestehen dieser Eignungsabklärung ist ein Wechsel in einen anderen Studiengang möglich. Die Eignungsabklärung kann nicht wiederholt werden.[^art_16-2]
 
-<sup>4</sup> Die Schulleitung entscheidet über die Aufnahme.[^art_16-2]
+<sup>4</sup> Die Schulleitung entscheidet über die Aufnahme.[^art_16-3]
 
-[^art_16-1]: Gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129), wurde ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4. 
+[^art_16-1]: Aufgehoben durch Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 [^art_16-2]: Gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129), wurde ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4. 
+[^art_16-3]: Gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129), wurde ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4. 
 
 ### § 16a[^art_16a-1] Beschränkte Platzzahl <a id="art-16a"></a>
 
@@ -195,9 +193,9 @@ Ausserordentliche Aufnahme Die Aufnahme von Lernenden aus anderen Mittelschulen 
 
 <sup>2</sup> Die Fachnoten der Semesterzeugnisse ergeben sich aus schriftlichen und mündlichen Arbeiten, die sich über das ganze Semester angemessen verteilen. Fachnoten werden in ganzen und in den dazwischenliegenden halben Noten ausgedrückt.
 
-<sup>3</sup> Pro Semester und Fach sind in der Regel mindestens drei Arbeiten durchzuführen. Davon sind mindestens zwei schriftliche oder praktische Arbeiten zu benoten. Bei Fächern mit einer oder zwei Wochenstunden genügen zwei Bewertungen.
+<sup>3</sup> Pro Semester und Fach sind in der Regel mindestens drei Arbeiten durchzuführen. Davon sind mindestens zwei schriftliche oder praktische Arbeiten zu benoten. Bei Fächern mit einer oder zwei Wochenstunden genügen zwei Bewertungen. 7
 
-<sup>4</sup> Der Notendurchschnitt errechnet sich aus allen in der betreffenden Klasse gemäss Lehrplan unterrichteten Fächern und wird auf eine Dezimalstelle gerundet. 7
+<sup>4</sup> Der Notendurchschnitt errechnet sich aus allen in der betreffenden Klasse gemäss Lehrplan unterrichteten Fächern und wird auf eine Dezimalstelle gerundet.
 
 ### § 18 <a id="art-18"></a>
 
@@ -225,15 +223,17 @@ Definitive Promotion Lernende werden definitiv promoviert, wenn ihr Zeugnis a. e
 
 #### § 21 <a id="art-21"></a>
 
-Zulassung Zu den Abschlussprüfungen werden Lernende zugelassen, die im dritten Studienjahr eine Fachmittelschule besuchen.
+Zulassung Zu den Abschlussprüfungen werden Lernende zugelassen, die im dritten Studienjahr eine Fachmittelschule besuchen. 8
 
 #### § 22 Abschlussprüfungen <a id="art-22"></a>
 
-<sup>1</sup> Die schulischen Abschlussprüfungen finden nach drei Jahren statt. Sie sind auch Teil der Fach- und der Berufsmaturität.
+<sup>1</sup> Die schulischen Abschlussprüfungen finden nach drei Jahren statt. Sie sind auch Teil der Fachmaturität.[^art_22-1]
 
-<sup>2</sup> Höchstens drei Prüfungsfächer können vorher, frühestens Ende des vierten Semesters abgeschlossen werden. Die Berufs- und Fachmaturitätskommission legt die vorgängig abzuschliessenden Prüfungsfächer fest. 8
+<sup>2</sup> Höchstens drei Prüfungsfächer können vorher, frühestens Ende des vierten Semesters abgeschlossen werden. Die Berufs- und Fachmaturitätskommission legt die vorgängig abzuschliessenden Prüfungsfächer fest.
 
 <sup>3</sup> In den Prüfungen wird im Wesentlichen der Unterrichtsstoff der beiden letzten Jahre geprüft.
+
+[^art_22-1]: Fassung gemäss Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
 #### § 23 Abschlussnoten <a id="art-23"></a>
 
@@ -255,7 +255,7 @@ Zulassung Zu den Abschlussprüfungen werden Lernende zugelassen, die im dritten 
 
 <sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der selbständigen Arbeit, der Fachmaturitätsarbeit oder der Abschlussprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der Berufs- und Fachmaturitätskommission als nicht bestanden erklärt werden.[^art_25-2]
 
-<sup>2</sup> Die Berufs- und Fachmaturitätskommission entscheidet auf Antrag der Notenkonferenz, ob die Prüfung wiederholt werden kann.[^art_25-3]
+<sup>2</sup> Die Berufs- und Fachmaturitätskommission entscheidet auf Antrag der Notenkonferenz, ob die Prüfung wiederholt werden kann.[^art_25-3] 9
 
 <sup>3</sup> Über jeden Vorfall ist ein Protokoll zuhanden der Berufs- und Fachmaturitätskommission aufzunehmen.
 
@@ -267,9 +267,7 @@ Zulassung Zu den Abschlussprüfungen werden Lernende zugelassen, die im dritten 
 
 #### § 26 Abschluss mit Fachmittelschulausweis <a id="art-26"></a>
 
-<sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst neun Noten, nämlich in 9
-
-a. Deutsch, b. Französisch oder Italienisch, c. Englisch, d. Mathematik, e. den drei Lernbereichen Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie und Wirtschaft) sowie Musische Aktivitäten und Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem Gestalten/Technischem Gestalten und Sport),[^art_26-1] f. einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss den Unterabsätzen a bis e (z.B. Pädagogische Psychologie, Religionskunde, Ethik, Philosophie, berufsfeldbezogene Sozialwissenschaften oder berufsfeldbezogene Naturwissenschaften), g. einer selbständigen Arbeit.
+<sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst neun Noten, nämlich in a. Deutsch, b. Französisch oder Italienisch, c. Englisch, d. Mathematik, e. den drei Lernbereichen Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie und Wirtschaft) sowie Musische Aktivitäten und Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem Gestalten/Technischem Gestalten und Sport),[^art_26-1] f. einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss den Unterabsätzen a bis e (z.B. Pädagogische Psychologie, Religionskunde, Ethik, Philosophie, berufsfeldbezogene Sozialwissenschaften oder berufsfeldbezogene Naturwissenschaften), g. einer selbständigen Arbeit.
 
 <sup>2</sup> Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig a. der Durchschnitt aus allen Fachnoten mindestens 4,0 erreicht, b. höchstens drei Fachnoten ungenügend sind und c. die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 Punkte beträgt.
 
@@ -283,14 +281,14 @@ a. Deutsch, b. Französisch oder Italienisch, c. Englisch, d. Mathematik, e. den
 
 #### § 28 Abschlussprüfung <a id="art-28"></a>
 
-<sup>1</sup> Geprüft werden sechs Fächer, nämlich a. Deutsch, b. eine Fremdsprache, c. Mathematik und d. drei Fächer aus je einem der Lernbereiche
+<sup>1</sup> Geprüft werden sechs Fächer, nämlich a. Deutsch, 10
+
+b. eine Fremdsprache, c. Mathematik und d. drei Fächer aus je einem der Lernbereiche
 
 - Sprachen,
 - Naturwissenschaften,
 - Sozialwissenschaften und
-- Musik, Bildnerisches Gestalten/Technisches Gestalten, Sport[^art_28-1] .
-
-10
+- Musik, Bildnerisches Gestalten/Technisches Gestalten, Sport[^art_28-1].
 
 <sup>2</sup> Von den Fächern gemäss Unterabsatz d sind eines oder zwei Fächer berufsfeldbezogen.
 
@@ -308,13 +306,13 @@ a. Deutsch, b. Französisch oder Italienisch, c. Englisch, d. Mathematik, e. den
 
 #### § 30 Abschluss mit Fachmaturität <a id="art-30"></a>
 
-<sup>1</sup> Das Fachmaturitätszeugnis umfasst a. den Fachmittelschulausweis in Allgemeinbildung mit gewähltem Berufsfeld, b. den Ausweis von Praktika im gewählten Berufsfeld von mindestens 12 und höchstens 40 Wochen Dauer oder von praktischen individuellen Leistungen von mindestens 120 Lektionen Dauer oder einer ergänzenden Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen und c. den Nachweis einer Fachmaturitätsarbeit im gewählten Berufsfeld in Form eines Praktikumsberichtes mit Evaluation oder in Form einer Arbeit aus dem Bereich der praktischen Leistungen, die schriftlich oder praktisch abzulegen und schriftlich oder mündlich zu verteidigen ist.
+<sup>1</sup> Das Fachmaturitätszeugnis umfasst a. den Fachmittelschulausweis in Allgemeinbildung mit gewähltem Berufsfeld, b. den Ausweis von Praktika im gewählten Berufsfeld von mindestens 12 und höchstens 40 Wochen Dauer oder von praktischen individuellen Leistungen von mindestens 120 Lektionen Dauer oder einer ergänzenden Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen und c. den Nachweis einer Fachmaturitätsarbeit im gewählten Berufsfeld in Form eines Praktikumsberichtes mit Evaluation oder in Form einer Arbeit aus dem Bereich der praktischen Leistungen, die schriftlich oder praktisch abzulegen und schriftlich oder mündlich zu verteidigen ist. 11
 
 <sup>2</sup> An Stelle von ausgewiesenen Praktika beziehungsweise praktischen Leistungen zählt für das Berufsfeld Pädagogik eine ergänzte Allgemeinbildung.
 
 <sup>3</sup> Die praktischen Leistungen und die Fachmaturitätsarbeit werden von der Fachmittelschule in Zusammenarbeit mit den Betreuerinnen und Betreuern des Praktikums oder der individuellen Leistungen bewertet.
 
-<sup>4</sup> Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und die praktischen Leistungen sowie die Fachmaturitätsarbeit mindestens mit genügend bewertet wurden. 11
+<sup>4</sup> Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und die praktischen Leistungen sowie die Fachmaturitätsarbeit mindestens mit genügend bewertet wurden.
 
 #### § 31 Fachmaturitätsarbeit <a id="art-31"></a>
 
@@ -328,27 +326,21 @@ a. Deutsch, b. Französisch oder Italienisch, c. Englisch, d. Mathematik, e. den
 
 <sup>1</sup> Das Fachmaturitätszeugnis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der Schulleitung mitunterzeichnet.
 
-<sup>2</sup> Das Fachmaturitätszeugnis enthält a. die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis», b. die persönlichen Angaben der Absolventin oder des Absolventen, c. die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern, d. das Thema und die Bewertung der selbständigen Arbeit, e. die Beurteilung der praktischen Leistungen beziehungsweise der zusätzlichen Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen, f. das Thema und die Bewertung der Fachmaturitätsarbeit.
+<sup>2</sup> Das Fachmaturitätszeugnis enthält a. die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis», b. die persönlichen Angaben der Absolventin oder des Absolventen, c. die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern, d. das Thema und die Bewertung der selbständigen Arbeit, e. die Beurteilung der praktischen Leistungen beziehungsweise der zusätzlichen Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen, f. das Thema und die Bewertung der Fachmaturitätsarbeit. 12
 
-### 4. Berufsmaturität
+…[^art_32-1]
 
-#### § 33 Abschluss mit Berufsmaturität <a id="art-33"></a>
+[^art_32-1]: Der Zwischentitel «4. Berufsmaturität» wurde aufgehoben durch Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
-<sup>1</sup> Lernende mit Berufsfeld Gesundheit und Soziales können an der Fachmittelschule schulbegleitend die Berufsmaturität erwerben.
+#### § 33[^art_33-1] <a id="art-33"></a>
 
-<sup>2</sup> Voraussetzungen für das Erlangen der Berufsmaturität Gesundheit und Soziales sind der Fachmittelschulausweis mit Berufsfeld Gesundheit und Soziales, der dem allgemein bildenden Teil der Berufsmaturität entspricht, sowie ein eidgenössisches Fähigkeitszeugnis im Gesundheits- oder Sozialbereich.
-
-<sup>3</sup> In der Ausbildungszeit ist die praktische Ausbildung mit eingeschlossen.
-
-<sup>4</sup> Der Abschluss mit Berufsmatura richtet sich nach dem Reglement über die Berufsmaturität im Kanton Luzern[^art_33-1] . 12
-
-[^art_33-1]: SRL Nr. 444
+[^art_33-1]: Aufgehoben durch Änderung vom 13. November 2012, rückwirkend in Kraft seit dem 1. August 2010 bzw. 1. August 2011 (G 2012 272). 
 
 ## VI. Schlussbestimmungen
 
 ### § 34 <a id="art-34"></a>
 
-Kosten Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^art_34-1] .
+Kosten Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^art_34-1].
 
 [^art_34-1]: SRL Nr. 544
 
