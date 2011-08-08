@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [861.512](861.512%20Verordnung%20zum%20Gesetz%20%C3%BCber%20soziale%20Einrichtungen%20%28SEV%29.md) | Verordnung zum Gesetz über soziale Einrichtungen | SEV | 2011-01-01 | 2011-01-01 ([ZG 30/166](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/635/pdf_file)) |
 | [861.514](861.514%20Reglement%20%C3%BCber%20die%20Bemessung%20der%20Eigenleistung%20von%20betreuten%20Personen%E2%80%A6%20%28Reglement%20Eigenleistung%2C%20RegE%29.md) | Reglement über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung | Reglement Eigenleistung, RegE | 2011-01-01 | 2011-01-01 ([ZG 31/14](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/716/pdf_file)) |
 | [861.52](861.52%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für Soziale Einrichtungen | IVSE | 2007-01-01 | 2008-01-01 ([ZG 28/227](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/232/pdf_file)) |
-| [861.61](861.61%20Richtlinien%20f%C3%BCr%20die%20Ausgestaltung%20und%20die%20Bemessung%20von%20Soziall%C3%B6hnen%20im%20Rahmen%E2%80%A6.md) | Richtlinien für die Ausgestaltung und die Bemessung von Soziallöhnen im Rahmen von Integrationsprojekten |  | 1999-01-01 | 2008-01-01 |
 | [861.52-A1](861.52-A1%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Soziale%20Einrichtungen%20%28Anhang%201%20-%20Inkrafttreten%20der%20IVSE%29.md) | Interkantonale Vereinbarung für Soziale Einrichtungen (Anhang 1: Inkrafttreten der IVSE) | IVSE | 2007-01-01 | 2008-01-01 ([ZG 28/227](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/232/pdf_file)) |
 | [861.52-A2](861.52-A2%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Soziale%20Einrichtungen%20%28Anhang%202%20-%20Abk%C3%BCrzungen%2C%20IVSE%29.md) | Interkantonale Vereinbarung für Soziale Einrichtungen (Anhang 2: Abkürzungen) | IVSE | 2007-01-01 | 2007-01-01 ([ZG 28/227](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/232/pdf_file)) |
 | [861.52-A3](861.52-A3%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Soziale%20Einrichtungen%20%28Anhang%203%20-%20Liste%20der%20Vereinbarungskantone%E2%80%A6%20%28IVSE%29.md) | Interkantonale Vereinbarung für Soziale Einrichtungen (Anhang 3: Liste der Vereinbarungskantone mit den Bereichen, für die der Beitritt gilt) | IVSE | 2008-01-01 | 2008-01-01 ([ZG 28/227](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/232/pdf_file)) |
