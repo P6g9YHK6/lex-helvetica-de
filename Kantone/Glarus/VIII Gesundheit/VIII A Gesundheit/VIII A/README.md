@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -13,5 +13,5 @@
 | [VIII A/3](3%20Gesundheitsberufe/) | Gesundheitsberufe – Gesundheitseinrichtungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Gesundheitsberufe/VIII%20A/">VIII A</a>  (1)<br>📄 <a href="3%20Gesundheitsberufe/VIII%20A-3-1%20Verordnung%20%C3%BCber%20Berufe%20und%20Einrichtungen%20der%20Gesundheitsversorgung%20%28Gesundheitsberufeverordnung%2C%20GesBV%29.md">VIII A/3/1</a> Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung<br>📄 <a href="3%20Gesundheitsberufe/VIII%20A-3-8%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md">VIII A/3/8</a> Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz<br>📄 <a href="3%20Gesundheitsberufe/VIII%20A-3-9%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md">VIII A/3/9</a> Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen</details> |
 | [VIII A/4](4%20Heil-%20und%20Bet%C3%A4ubungsmittel/) | Heil- und Betäubungsmittel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="4%20Heil-%20und%20Bet%C3%A4ubungsmittel/VIII%20A-4-1%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20eidgen%C3%B6ssischen%E2%80%A6%20%28Heil-%20und%20Bet%C3%A4ubungsmittelvollzugsverordnung%2C%20HBVV%29.md">VIII A/4/1</a> Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelgesetzgebung</details> |
 | [VIII A/5](5%20Lebensmittelpolizei/) | Lebensmittelpolizei – Verkehr mit Gebrauchsgegenständen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Lebensmittelpolizei/VIII%20A/">VIII A</a>  (5)</details> |
-| [VIII A/6](6%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Krankheitsbek%C3%A4mpfung/VIII%20A/">VIII A</a>  (5)</details> |
+| [VIII A/6](6%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Krankheitsbek%C3%A4mpfung/VIII%20A/">VIII A</a>  (4)</details> |
 | [VIII A/7](7%20Bestattungswesen/) | Bestattungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="7%20Bestattungswesen/VIII%20A-7-1%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md">VIII A/7/1</a> Verordnung über das Bestattungswesen</details> |
