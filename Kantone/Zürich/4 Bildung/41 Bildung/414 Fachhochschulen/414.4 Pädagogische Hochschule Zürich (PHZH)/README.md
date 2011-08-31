@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [414.419](414.419%20Weisung%20zu%20Weiterbildungsveranstaltungen%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich |  | 2009-04-01 | 2010-07-01 |
 | [414.421.1](414.421.1%20Diplomreglement%20zum%20Master%20of%20Advanced%20Studies%20%28MAS%29%20P%C3%A4dagogische%20Hochschule%20Z%C3%BCrich%E2%80%A6.md) | Diplomreglement zum Master of Advanced Studies (MAS) Pädagogische Hochschule Zürich in Bildungsmanagement |  | 2007-10-01 | 2011-01-01 |
 | [414.421.2](414.421.2%20Diplomreglement%20zum%20Master%20of%20Advanced%20Studies%20%28MAS%29%20P%C3%A4dagogische%20Hochschule%20Z%C3%BCrich%E2%80%A6.md) | Diplomreglement zum Master of Advanced Studies (MAS) Pädagogische Hochschule Zürich in Bildungsinnovation |  | 2007-10-01 | 2011-01-01 |
+| [414.422.1](414.422.1%20Reglement%20zum%20Joint%20Degree%20Masterstudiengang%20Fachdidaktik%20Naturwissenschaften%20an%20der%20P%C3%A4dagogischen%E2%80%A6.md) | Reglement zum Joint Degree Masterstudiengang Fachdidaktik Naturwissenschaften an der Pädagogischen Hochschule Zürich, an der Philosophischen Fakultät der Universität Zürich und am Departement Geistes-, Sozial- und Staatswissenschaften der Eidgenössischen Technischen Hochschule Zürich |  | 2011-09-01 | 2011-09-01 |
