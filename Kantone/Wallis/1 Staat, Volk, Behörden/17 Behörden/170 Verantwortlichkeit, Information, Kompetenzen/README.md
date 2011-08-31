@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [170.1](170.1%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20der%20%C3%B6ffentlichen%20Gemeinwesen%20und%20ihrer%20Amtstr%C3%A4ger.md) | Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger |  | 1979-01-01 | 2011-01-01 |
-| [170.2](170.2%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%20und%20die%20Archivierung%20%28GIDA%29.md) | Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung | GIDA | 2011-01-01 | 2011-01-01 |
+| [170.2](170.2%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%20und%20die%20Archivierung%20%28GIDA%29.md) | Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung | GIDA | 2011-01-01 | 2011-09-01 |
 | [170.200](170.200%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%E2%80%A6%20%28ARGIDA%29.md) | Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung | ARGIDA | 2011-01-01 | 2011-01-01 |
 | [170.5](170.5%20Reglement%20%C3%BCber%20das%20Amtsblatt%20%28RAbl%29.md) | Reglement über das Amtsblatt | RAbl | 2000-01-01 | 2000-01-01 |
 | [170.530](170.530%20Beschluss%20%C3%BCber%20die%20kantonalen%20Einsichtnahmestellen%20der%20eidgen%C3%B6ssischen%20Gesetzessammlungen.md) | Beschluss über die kantonalen Einsichtnahmestellen der eidgenössischen Gesetzessammlungen |  | 1988-01-01 | 2007-01-01 |
