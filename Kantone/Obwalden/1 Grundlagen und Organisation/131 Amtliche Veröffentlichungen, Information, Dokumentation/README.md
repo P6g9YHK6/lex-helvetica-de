@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [131.3](131.3%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6%20%28KOST%29.md) | Verwaltungsvereinbarung über die Zusammenarbeit der Schweizerischen Eidgenossenschaft mit den Kantonen und dem Fürstentum Liechtenstein bezüglich Errichtung und Betrieb einer Koordinationsstelle für die dauerhafte Archivierung elektronischer Unterlagen (KOST) |  | 2004-01-20 | 2004-01-20 |
 | [131.314](131.314%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%E2%80%A6%20%28Informationsrichtlinien%29.md) | Ausführungsbestimmungen über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 1992-02-01 | 1992-02-01 ([OW OGS 1993, 002 - LB XXII, 005](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1502/pdf_file)) |
 | [131.4](131.4%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20der%20amtlichen%20Register.md) | Gesetz über die Harmonisierung der amtlichen Register | kantonales Registerharmonisierungsgesetz, kRHG | 2009-01-15 | 2009-01-15 ([OW OGS 2008, 109 - ABl 2008, 2083](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1137/pdf_file)) |
+| [131.5](131.5%20Geoinformationsgesetz%20%28kGeoIG%29.md) | Geoinformationsgesetz | kGeoIG | 2011-09-01 | 2011-09-01 ([OW OGS 2011, 036 - ABl 2011, 1174](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/75/pdf_file)) |
