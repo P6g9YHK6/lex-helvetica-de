@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2011-02-01"
+version_date: "2011-09-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 37 Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen 
 
-## vom 6. Mai 2003* (Stand 1. Februar 2011)
+## vom 6. Mai 2003* (Stand 1. September 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_februar_2011-1] , auf Antrag der Staatskanzlei,
+gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_september_2011-1] , auf Antrag der Staatskanzlei,
 
 beschliesst:
 
-[^vom_6_mai_2003_stand_1_februar_2011-1]: SRL Nr. 20
+[^vom_6_mai_2003_stand_1_september_2011-1]: SRL Nr. 20
 
 ## I. Allgemeine Aufgaben
 
@@ -41,9 +41,10 @@ Bau-, Umwelt- und Wirtschaftsdepartement Zu den Aufgaben des Bau-, Umwelt- und W
 
 ### § 3 <a id="art-3"></a>
 
-Bildungs- und Kulturdepartement Zu den Aufgaben des Bildungs- und Kulturdepartementes gehören insbesondere a. Erziehung und Bildung, b. Wissenschaft und Forschung, c. Berufs- und Studienberatung, d. Stipendienwesen, e. schulische Dienste, f. Personalwesen für Lehrpersonen, g. Sport, h. Kultuswesen, i. Kulturpflege und Kulturförderung, j. …[^art_3-1] 3
+Bildungs- und Kulturdepartement Zu den Aufgaben des Bildungs- und Kulturdepartementes gehören insbesondere a. Erziehung und Bildung, b. Wissenschaft und Forschung, c. Berufs- und Studienberatung, d. Stipendienwesen, e. schulische Dienste, f. Personalwesen für Lehrpersonen, g. ...[^art_3-1] h. Kultuswesen, i. Kulturpflege und Kulturförderung, j. …[^art_3-2] 3
 
-[^art_3-1]: Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
+[^art_3-1]: Aufgehoben durch Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235). 
+[^art_3-2]: Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
 
 ### § 4 <a id="art-4"></a>
 
@@ -56,9 +57,12 @@ Finanzdepartement Zu den Aufgaben des Finanzdepartementes gehören insbesondere 
 
 ### § 5[^art_5-1] <a id="art-5"></a>
 
-Gesundheits- und Sozialdepartement Zu den Aufgaben des Gesundheits- und Sozialdepartementes gehören insbesondere a. Förderung, Schutz, Erhaltung und Wiederherstellung der Gesundheit, b. Spitalversorgung, c. Aufsicht über die universitären Medizinalberufe und die anderen Berufe im Gesundheitswesen, d. Veterinärwesen, e. Lebensmittelkontrolle und Verbraucherschutz, f. Heilmittel-, Betäubungsmittel- und Chemikalienkontrolle, g. Gesellschaftsfragen in den Bereichen Jugend, Alter, Familie, Gleichstellung und Integration, soweit nicht andere Departemente zuständig sind, h. Sozialhilfe, i. Asylwesen, j. soziale Einrichtungen, soweit nicht andere Departemente zuständig sind, k. Opferhilfe, l. Sozialversicherungen, m. Arbeitsmarkt und Arbeitnehmerschutz. 4
+Gesundheits- und Sozialdepartement Zu den Aufgaben des Gesundheits- und Sozialdepartementes gehören insbesondere a. Förderung, Schutz, Erhaltung und Wiederherstellung der Gesundheit, b. Sport,[^art_5-2] c. Spitalversorgung, d. Aufsicht über die universitären Medizinalberufe und die anderen Berufe im Gesundheitswesen, e. Veterinärwesen, f. Lebensmittelkontrolle und Verbraucherschutz, g. Heilmittel-, Betäubungsmittel- und Chemikalienkontrolle, h. Gesellschaftsfragen in den Bereichen Jugend, Alter, Familie, Gleichstellung und Integration, soweit nicht andere Departemente zuständig sind, i. Sozialhilfe, j. Asylwesen, k. soziale Einrichtungen, soweit nicht andere Departemente zuständig sind, l. Opferhilfe, 4
+
+m. Sozialversicherungen, n. Arbeitsmarkt und Arbeitnehmerschutz.
 
 [^art_5-1]: Fassung gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
+[^art_5-2]: Eingefügt durch Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235). Die bisherigen Unterabsätze b–m wurden neu zu den Unterabsätzen c–n. 
 
 ### § 6 <a id="art-6"></a>
 
@@ -91,7 +95,7 @@ b. Bildungs- und Kulturdepartement 1. Departementssekretariat
 - 2. Dienststelle Volksschulbildung
 - 3. Dienststelle Gymnasialbildung
 - 4. Dienststelle Berufs- und Weiterbildung
-- 5. Dienststelle Hochschulbildung, Kultur und Sport[^art_8-3] 6
+- 5. Dienststelle Hochschulbildung und Kultur[^art_8-3] 6
 
 c. Finanzdepartement 1. Departementssekretariat[^art_8-4]
 
@@ -100,57 +104,55 @@ c. Finanzdepartement 1. Departementssekretariat[^art_8-4]
 - 4. Dienststelle Immobilien
 - 5. Dienststelle Steuern
 - 6. Dienststelle Informatik[^art_8-5]
-
-<sup>20</sup> <sup>,</sup>[^art_8-6]
-
-- 7. …
+- 7. … [^art_8-6][^art_8-7]
 
 d. Gesundheits- und Sozialdepartement 1. Departementssekretariat
 
 - 2. Dienststelle Gesundheit
 - 3. Dienststelle Lebensmittelkontrolle und Veterinärwesen
 - 4. Dienststelle Soziales und Gesellschaft
-- 5. Dienststelle Wirtschaft und Arbeit[^art_8-7]
+- 5. Dienststelle Wirtschaft und Arbeit[^art_8-8]
 
-e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat[^art_8-8]
+e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat[^art_8-9]
 
 - 2. Amt für Gemeinden
-- 3. …[^art_8-9]
+- 3. …[^art_8-10]
 - 4. Staatsarchiv; Leitung: Staatsarchivar oder -archivarin
-- 5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin[^art_8-10]
+- 5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin[^art_8-11]
 - 6. Amt für Migration
 - 7. Strassenverkehrsamt
-- 8. Dienststelle Militär, Zivilschutz und Justizvollzug[^art_8-11]
+- 8. Dienststelle Militär, Zivilschutz und Justizvollzug[^art_8-12]
 
-9.–11. …[^art_8-12]
+9.–11. …[^art_8-13]
 
 Dienstaufsicht:
 
-- 12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin[^art_8-13]
+- 12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin[^art_8-14]
 - 13. Regierungsstatthalter und -statthalterinnen 7
 - 14. Schlichtungsbehörde für Miete und Pacht
-- 15. Staatsanwaltschaft[^art_8-14]
+- 15. Staatsanwaltschaft[^art_8-15]
 
 f. Staatskanzlei administrativ zugeordnet:
 
 - Finanzkontrolle
-- kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-15]
+- kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-16]
 
 [^art_8-1]: Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
 [^art_8-2]: Gemäss Änderung vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76), wurde Unterabsatz a neu gefasst. 
-[^art_8-3]: Fassung gemäss Änderung vom 27. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 383).
+[^art_8-3]: Fassung gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235).
 [^art_8-4]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
 [^art_8-5]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
-[^art_8-6]: Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
-[^art_8-7]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
-[^art_8-8]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
+[^art_8-6]: Aufgehoben durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208). 
+[^art_8-7]: Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
+[^art_8-8]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 [^art_8-9]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
-[^art_8-10]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-[^art_8-11]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
+[^art_8-10]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
+[^art_8-11]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 [^art_8-12]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
-[^art_8-13]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
-[^art_8-14]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-[^art_8-15]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+[^art_8-13]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
+[^art_8-14]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
+[^art_8-15]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^art_8-16]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
 
 ## IV. Schlussbestimmungen
 
