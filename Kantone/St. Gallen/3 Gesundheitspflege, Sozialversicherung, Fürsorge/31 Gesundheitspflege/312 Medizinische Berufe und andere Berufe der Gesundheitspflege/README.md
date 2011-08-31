@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [312.0](312.0%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20medizinischen%20Berufe%20%28VMB%29.md) | Verordnung über die Ausübung der medizinischen Berufe | VMB | 2006-01-01 | 2006-01-01 |
+| [312.0](312.0%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20medizinischen%20Berufe%20%28VMB%29.md) | Verordnung über die Ausübung der medizinischen Berufe | VMB | 2006-01-01 | 2011-09-01 |
 | [312.1](312.1%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20von%20Berufen%20der%20Gesundheitspflege%20%28VBG%29.md) | Verordnung über die Ausübung von Berufen der Gesundheitspflege | VBG | 2006-01-01 | 2008-04-01 |
 | [312.31](312.31%20Reglement%20f%C3%BCr%20die%20interkantonale%20Pr%C3%BCfung%20von%20Osteopathinnen%20und%20Osteopathen%20in%20der%20Schweiz.md) | Reglement für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2007-01-01 |
 | [312.310](312.310%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) |  | 2009-05-14 | 2010-07-01 |
