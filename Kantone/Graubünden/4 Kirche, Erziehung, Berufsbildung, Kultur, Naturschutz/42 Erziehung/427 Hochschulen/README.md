@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -17,5 +17,6 @@
 | [427.290](427.290%20Verordnung%20%C3%BCber%20den%20Vorkurs%20f%C3%BCr%20die%20Zulassung%20zum%20Studium%20an%20der%20P%C3%A4dagogischen%20Hochschule%20%28VorkursVO%29.md) | Verordnung über den Vorkurs für die Zulassung zum Studium an der Pädagogischen Hochschule | VorkursVO | 2006-08-01 | 2008-09-01 |
 | [427.500](427.500%20Gesetz%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20und%20Wirtschaft%20%28HTWG%29.md) | Gesetz über die Hochschule für Technik und Wirtschaft | HTWG | 2004-12-08 | 2008-09-01 |
 | [427.510](427.510%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20und%20Wirtschaft.md) | Verordnung zum Gesetz über die Hochschule für Technik und Wirtschaft |  | 2006-01-01 | 2008-01-01 |
+| [427.520](427.520%20Verordnung%20%C3%BCber%20Studium%2C%20Forschung%20und%20Dienstleistungen%20an%20der%20Hochschule%20f%C3%BCr%20Technik%E2%80%A6%20%28StudienVO%20HTW%29.md) | Verordnung über Studium, Forschung und Dienstleistungen an der Hochschule für Technik und Wirtschaft | StudienVO HTW | 2011-09-01 | 2011-09-01 |
 | [427.700](427.700%20Verordnung%20%C3%BCber%20die%20staatliche%20Anerkennung%20der%20Hochschulausweise%20sowie%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%E2%80%A6.md) | Verordnung über die staatliche Anerkennung der Hochschulausweise sowie die Ausrichtung von Beiträgen an die Theologische Hochschule Chur |  | 2003-01-01 | 2003-01-01 |
 | [427.710](427.710%20Vollziehungsverordnung%20%C3%BCber%20die%20staatliche%20Anerkennung%20der%20Ausweise%20der%20Theologischen%20Hochschule%E2%80%A6.md) | Vollziehungsverordnung über die staatliche Anerkennung der Ausweise der Theologischen Hochschule Chur |  | 1976-03-01 | 2009-01-01 |
