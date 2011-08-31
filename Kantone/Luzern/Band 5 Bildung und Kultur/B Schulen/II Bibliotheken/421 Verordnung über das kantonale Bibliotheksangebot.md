@@ -3,7 +3,7 @@ canton: "LU"
 nr: "421"
 title: "Verordnung über das kantonale Bibliotheksangebot"
 link: "https://srl.lu.ch/app/de/texts_of_law/421"
-version_date: "2008-01-01"
+version_date: "2011-09-01"
 type: "Verordnung"
 adopted: "2007-11-30"
 in_force_since: "2008-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 421 Verordnung über das kantonale Bibliotheksangebot 
 
-## vom 30. November 2007* (Stand 1. Januar 2008)
+## vom 30. November 2007* (Stand 1. September 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 6 des Bibliotheksgesetzes vom 10. September 2007[^vom_30_november_2007_stand_1_januar_2008-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 2 Absatz 6 des Bibliotheksgesetzes vom 10. September 2007[^vom_30_november_2007_stand_1_september_2-1] , auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_30_november_2007_stand_1_januar_2008-1]: G 2007 370 (SRL Nr. 420)
+[^vom_30_november_2007_stand_1_september_2-1]: G 2007 370 (SRL Nr. 420)
 
 ## I. Zentral- und Hochschulbibliothek
 
@@ -68,17 +68,19 @@ Grundsatz In der Zentral- und Hochschulbibliothek Luzern sind die Bestände der 
 
 <sup>2</sup> Der Regierungsrat bestimmt die Präsidentin oder den Präsidenten der Bibliothekskommission.
 
-<sup>3</sup> Die Bibliothekskommission hat insbesondere folgende Aufgaben: a. Sie berät und unterstützt die Leitung der Bibliothek in deren Belangen, b. sie nimmt gegenüber dem Bildungs- und Kulturdepartement und der Dienststelle Hochschulbildung, Kultur und Sport Stellung zu Fragen der Zentral- und Hochschulbibliothek.
+<sup>3</sup> Die Bibliothekskommission hat insbesondere folgende Aufgaben: a. Sie berät und unterstützt die Leitung der Bibliothek in deren Belangen, b. sie nimmt gegenüber dem Bildungs- und Kulturdepartement und der Dienststelle Hochschulbildung und Kultur[^art_5-1]  Stellung zu Fragen der Zentral- und Hochschulbibliothek.
+
+[^art_5-1]: Gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235), wurde in den §§ 5 und 6 die Bezeichnung «Dienststelle Hochschulbildung, Kultur und Sport» durch «Dienststelle Hochschulbildung und Kultur» ersetzt. 
 
 #### § 6 Leitung <a id="art-6"></a>
 
-<sup>1</sup> Die Zentral- und Hochschulbibliothek ist fachlich und administrativ der Dienststelle Hochschulbildung, Kultur und Sport unterstellt und ist in ihrem Aufgabenbereich befugt, in deren Namen und Auftrag zu handeln.
+<sup>1</sup> Die Zentral- und Hochschulbibliothek ist fachlich und administrativ der Dienststelle Hochschulbildung und Kultur unterstellt und ist in ihrem Aufgabenbereich befugt, in deren Namen und Auftrag zu handeln.
 
 <sup>2</sup> Die Leitung der Bibliothek (Direktion) erlässt Weisungen, namentlich zur Benutzung der Zentral- und Hochschulbibliothek, der Studien- und der elektronischen Arbeitsplätze, zu den Öffnungszeiten und zur Hausordnung.
 
 <sup>3</sup> Sie nimmt an den Sitzungen der Bibliothekskommission mit beratender Stimme teil.
 
-<sup>4</sup> Die Dienststelle Hochschulbildung, Kultur und Sport erstellt auf Vorschlag der Bibliothekskommission ein Pflichtenheft für die Leitung der Bibliothek.
+<sup>4</sup> Die Dienststelle Hochschulbildung und Kultur erstellt auf Vorschlag der Bibliothekskommission ein Pflichtenheft für die Leitung der Bibliothek.
 
 ### 3. Benutzung
 
@@ -90,11 +92,11 @@ Grundsatz In der Zentral- und Hochschulbibliothek Luzern sind die Bestände der 
 
 #### § 8 <a id="art-8"></a>
 
-Benutzung Die Zentral- und Hochschulbibliothek stellt ihre Sammlungsgüter zur Benutzung in ihren Räumen oder zur Heimausleihe zur Verfügung. Die Leitung der Bibliothek entscheidet über die Art der Benutzung.
+Benutzung Die Zentral- und Hochschulbibliothek stellt ihre Sammlungsgüter zur Benutzung in ihren Räumen oder zur Heimausleihe zur Verfügung. Die Leitung der Bibliothek entscheidet über die Art der Benutzung. 4
 
 #### § 9 Kosten und Gebühren <a id="art-9"></a>
 
-<sup>1</sup> Die Benutzung der Zentral- und Hochschulbibliothek sowie der bibliothekseigenen Informationsmittel ist unentgeltlich mit Ausnahme der Kosten für die Ausstellung des Benutzungsausweises. 4
+<sup>1</sup> Die Benutzung der Zentral- und Hochschulbibliothek sowie der bibliothekseigenen Informationsmittel ist unentgeltlich mit Ausnahme der Kosten für die Ausstellung des Benutzungsausweises.
 
 <sup>2</sup> Für Mahnungen werden Gebühren bis zu maximal 35 Franken pro Medium und Mahngang erhoben.
 
