@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [153.3](153.3%20Delegationsverordnung%20%28DelV%29.md) | Delegationsverordnung | DelV | 2006-01-01 | 2011-03-01 |
 | [153.5](153.5%20Kantonsratsbeschluss%20betreffend%20Textverarbeitung%20und%20B%C3%BCroautomation%20in%20der%20kantonalen%20Verwaltung.md) | Kantonsratsbeschluss betreffend Textverarbeitung und Büroautomation in der kantonalen Verwaltung |  | 1988-09-01 | 1988-09-01 ([ZG 23/63](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1959/pdf_file)) |
 | [153.53](153.53%20Informatikverordnung%20%28ITV%29.md) | Informatikverordnung | ITV | 2004-07-01 | 2011-02-05 ([ZG 31/13](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/715/pdf_file)) |
+| [153.62](153.62%20Verordnung%20betreffend%20Steuerung%20der%20Verwaltungst%C3%A4tigkeit%20%28Steuerungs-Verordnung%29.md) | Verordnung betreffend Steuerung der Verwaltungstätigkeit | Steuerungs-Verordnung | 2011-09-01 | 2011-09-01 |
 | [153.63](153.63%20Verordnung%20%C3%BCber%20die%20Erprobung%20der%20Verwaltungsf%C3%BChrung%20mit%20Leistungsauftrag%20und%20Globalbudget%20%C2%ABPragma%C2%BB.md) | Verordnung über die Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget «Pragma» |  | 2005-01-01 | 2009-05-09 |
 | [153.7](153.7%20Verordnung%20%C3%BCber%20die%20Zeichnungs-%20und%20Anweisungsberechtigung.md) | Verordnung über die Zeichnungs- und Anweisungsberechtigung |  | 2008-01-01 | 2008-01-01 |
 | [153.711](153.711%20Verf%C3%BCgung%20%C3%BCber%20die%20Regelung%20der%20Zeichnungsberechtigung%20in%20der%20Direktion%20des%20Innern%20sowie%20Delegation%E2%80%A6.md) | Verfügung über die Regelung der Zeichnungsberechtigung in der Direktion des Innern sowie Delegation von Kompetenzen der Direktion des Innern im Bereich des Personalwesens an die Amtsleiter |  | 2001-04-01 | 2001-04-01 ([ZG 27/9](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1059/pdf_file)) |
