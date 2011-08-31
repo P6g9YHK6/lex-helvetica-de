@@ -3,7 +3,7 @@ canton: "LU"
 nr: "486"
 title: "Reglement über heilpädagogische Zusatzausbildungen an der Hochschule Luzern der Pädagogischen Hochschule Zentralschweiz"
 link: "https://www.lexfind.ch/fe/de/tol/10068"
-version_date: "2009-03-01"
+version_date: "2011-09-01"
 type: "Reglement"
 in_force_since: "2006-08-01"
 source_format: "pdf"
@@ -11,16 +11,16 @@ source_format: "pdf"
 
 # Nr. 486 Reglement über heilpädagogische Zusatzausbildungen an der Hochschule Luzern der Pädagogischen Hochschule Zentralschweiz 
 
-## vom 30. Mai 2000 * (Stand 1. März 2009)
+## vom 30. Mai 2000* (Stand 1. September 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 4 Unterabsatz a des Gesetzes über die Hochschule des Kantons Luzern in der Pädagogischen Hochschule Zentralschweiz vom 10. September 2001[^vom_30_mai_2000_stand_1_märz_2009-1],[^vom_30_mai_2000_stand_1_märz_2009-2] auf Antrag des Erziehungs- und Kulturdepartementes,
+gestützt auf § 4 Unterabsatz a des Gesetzes über die Hochschule des Kantons Luzern in der Pädagogischen Hochschule Zentralschweiz vom 10. September 2001[^vom_30_mai_2000_stand_1_september_2011-1],[^vom_30_mai_2000_stand_1_september_2011-2] auf Antrag des Erziehungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_30_mai_2000_stand_1_märz_2009-1]: SRL Nr. 519
-[^vom_30_mai_2000_stand_1_märz_2009-2]: Fassung des Ingresses gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. August 2006 (G 2006 244). 
+[^vom_30_mai_2000_stand_1_september_2011-1]: SRL Nr. 519
+[^vom_30_mai_2000_stand_1_september_2011-2]: Fassung des Ingresses gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. August 2006 (G 2006 244). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -216,9 +216,9 @@ Diplomarbeit Im Rahmen jeder Ausbildung ist eine Diplomarbeit zu verfassen. Mit 
 
 <sup>1</sup> Die Diplomurkunde enthält eine Umschreibung des abgeschlossenen Ausbildungsbereichs, die Prüfungsteile und die erreichten Qualifikationen. 8
 
-<sup>2</sup> Sie wird von der Dienststelle Hochschulbildung, Kultur und Sport des Bildungs- und Kulturdepartementes[^art_23-1]  des Kantons Luzern ausgestellt und von der Studiengangleitung mitunterzeichnet.
+<sup>2</sup> Sie wird von der Dienststelle Hochschulbildung und Kultur[^art_23-1]  des Bildungs- und Kulturdepartementes des Kantons Luzern ausgestellt und von der Studiengangleitung mitunterzeichnet.
 
-[^art_23-1]: Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Hochschulbildung, Kultur und Sport des Bildungs- und Kulturdepartementes» ersetzt. 
+[^art_23-1]: Gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235), wurde die Bezeichnung «Dienststelle Hochschulbildung, Kultur und Sport» durch «Dienststelle Hochschulbildung und Kultur» ersetzt. 
 
 #### § 24[^art_24-1] <a id="art-24"></a>
 
@@ -333,9 +333,9 @@ Ausbildungsziel Die Zusatzausbildung führt zur Unterrichtsberechtigung für den
 
 ### § 55 Ausbildungsformen <a id="art-55"></a>
 
-<sup>1</sup> Die Zusatzausbildung umfasst a. regelmässige wöchentliche Lehrveranstaltungen im Umfang von fünf bis sechs Lektionen an einem Unterrichtshalbtag, b. vier Blockwochen, zwei davon in der unterrichtsfreien Zeit, c. Unterrichtsbeobachtungen und Praxisberatung, d. Verfassen einer Diplomarbeit, 12
+<sup>1</sup> Die Zusatzausbildung umfasst a. regelmässige wöchentliche Lehrveranstaltungen im Umfang von fünf bis sechs Lektionen an einem Unterrichtshalbtag, b. vier Blockwochen, zwei davon in der unterrichtsfreien Zeit, c. Unterrichtsbeobachtungen und Praxisberatung, 12
 
-e. Selbststudium.
+d. Verfassen einer Diplomarbeit, e. Selbststudium.
 
 <sup>2</sup> Einzelne Ausbildungselemente können durch geeignete Angebote der Lehrerinnen- und Lehrerweiterbildung und anderer Institutionen ersetzt werden. Der Entscheid liegt bei der Studiengangleitung.
 
