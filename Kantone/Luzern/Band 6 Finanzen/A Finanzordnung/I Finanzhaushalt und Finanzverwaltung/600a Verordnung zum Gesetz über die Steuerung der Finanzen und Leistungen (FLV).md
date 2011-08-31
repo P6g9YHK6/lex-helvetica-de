@@ -4,24 +4,24 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2011-01-01"
+version_date: "2011-09-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 600a Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen 
+# Nr. 600a Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen 
 
-## vom 17. Dezember 2010* (Stand 1. Januar 2011)
+## vom 17. Dezember 2010* (Stand 1. September 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9 Absatz 1, 23 Absatz 2, 33 Absatz 2, 44 Absätze 2 und 4 sowie 48 Absatz 2 des Gesetzes über die Steuerung von Finanzen und Leistungen vom 13. September 2010[^vom_17_dezember_2010_stand_1_januar_2011-1] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 9 Absatz 1, 23 Absatz 2, 33 Absatz 2, 44 Absätze 2 und 4 sowie 48 Absatz 2 des Gesetzes über die Steuerung von Finanzen und Leistungen vom 13. September 2010[^vom_17_dezember_2010_stand_1_september_2-1] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_17_dezember_2010_stand_1_januar_2011-1]: SRL Nr. 600 (G 2010 252)
+[^vom_17_dezember_2010_stand_1_september_2-1]: SRL Nr. 600 (G 2010 252)
 
 ## I. Allgemeine Bestimmungen
 
@@ -89,13 +89,17 @@ Verfahren
 
 <sup>2</sup> Das Finanzdepartement koordiniert die Erstellung des Aufgaben- und Finanzplans.
 
-### § 8 <a id="art-8"></a>
+### § 8[^art_8-1] <a id="art-8"></a>
 
-Hauptaufgaben Die öffentliche Staatstätigkeit ist in folgende Hauptaufgaben gegliedert: 0 Allgemeine Verwaltung 1 Öffentliche Ordnung und Sicherheit 2 Bildung 3 Kultur, Sport und Freizeit, Kirche 4 Gesundheit 5 Soziale Sicherheit 6 Verkehr 7 Umweltschutz und Raumordnung 8 Volkswirtschaft 9 Finanzen und Steuern
+4
+
+[^art_8-1]: Fassung gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235).
 
 ### § 9 <a id="art-9"></a>
 
-4
+Aufgabenbereiche
+
+<sup>1</sup> Der Regierungsrat ordnet den Hauptaufgaben insgesamt höchstens 50 Aufgabenbereiche zu.
 
 <sup>2</sup> Die Darstellung der Aufgabenbereiche enthält insbesondere a. den Bezug zum Legislaturprogramm, b. einen politischen Leistungsauftrag, c. die Gesetzgebungsprojekte, d. die Massnahmen und die Projekte mit finanziellen Konsequenzen, e. die Entwicklung der Finanzen.
 
@@ -117,13 +121,15 @@ Verfahren
 
 Budgetierungsgrundsätze Die Grundsätze der Rechnungslegung gemäss § 32 des Gesetzes sind auch für die Budgetierung massgebend.
 
-### § 12 <a id="art-12"></a>
-
-Fehlende Festsetzung des Voranschlags Unerlässliche Ausgaben gemäss § 14 Absatz 2 des Gesetzes sind insbesondere a. Personalausgaben für die bestehenden Anstellungen und für die Wiederbesetzung vakanter Stellen, b. Ausgaben, für die aufgrund von § 16 Absatz 1 des Gesetzes eine Kreditüberschreitung bewilligt werden könnte, c. weitere Ausgaben, wenn ohne ihre Tätigung gegen den Grundsatz der wirtschaftlichen Haushaltführung oder den Grundsatz von Treu und Glauben verstossen würde.
-
 ### 5
 
+#### § 12 <a id="art-12"></a>
+
+### Ergänzter Voranschlag
+
 #### § 13 <a id="art-13"></a>
+
+Der ergänzte Voranschlag enthält nebst dem vom Kantonsrat festgesetzten Voranschlag die von ihm bewilligten Nachtragskredite sowie die Kreditübertragungen. Er ermöglicht den Soll-Ist-Vergleich in der Jahresrechnung.
 
 b. Nachtragskredit, Kreditüberschreitung und Kreditübertragung
 
@@ -139,21 +145,19 @@ b. Nachtragskredit, Kreditüberschreitung und Kreditübertragung
 
 <sup>4</sup> Über Ausgaben, die in die Zuständigkeit des Regierungsrates fallen, beschliesst dieser spätestens im Zeitpunkt des Nachtragskreditantrags.
 
-### Bewilligte Kreditüberschreitung
-
 #### § 15 <a id="art-15"></a>
 
-<sup>1</sup> Die bewilligte Kreditüberschreitung erhöht den Voranschlagskredit nicht.
-
-<sup>2</sup> Der Antrag für die Bewilligung einer Kreditüberschreitung muss mindestens die folgenden Angaben enthalten: a. die Höhe der Kreditüberschreitung, b. die Ursachen der Kreditüberschreitung, c. die geprüften und die vorgenommenen Kompensationen, d. allfällige Änderungen bei den Leistungen.
-
-<sup>3</sup> Die Bewilligung einer Kreditüberschreitung ist vor der Tätigung der entsprechenden Ausgabe einzuholen.
-
-<sup>4</sup> Zusammen mit der Kreditüberschreitung ist über die Ausgabenbewilligung zu beschliessen.
+6
 
 #### § 16 <a id="art-16"></a>
 
-6
+Kreditübertragung
+
+<sup>1</sup> Eine Kreditübertragung erhöht den Voranschlagskredit des Folgejahrs im gleichen Umfang, wie sie den Voranschlagskredit des laufenden Jahres reduziert. Sie ist höchstens im Umfang des nicht ausgeschöpften Voranschlagskredits möglich.
+
+<sup>2</sup> Das Finanzdepartement kann auf begründetes Gesuch hin die Übertragung nicht beanspruchter Mittel auf die neue Rechnung bewilligen.
+
+<sup>3</sup> Das Gesuch um eine Kreditübertragung enthält insbesondere a. den Betrag, b. die Begründung.
 
 <sup>4</sup> Verzögert sich ein Vorhaben weiter, ist im Folgejahr erneut ein entsprechendes Gesuch zu stellen.
 
@@ -173,17 +177,17 @@ a. Mehrjährige Leistungsplanung
 
 Verfahren Die Hauptziele der mehrjährigen Leistungsplanung bleiben in der Regel vier Jahre unverändert. Zeigt die jährliche Analyse der aktuellen Lage Abweichungen, werden diese im Aufgaben- und Finanzplan kommentiert.
 
-### § 19 <a id="art-19"></a>
+### 7
 
-Inhalt Die mehrjährige Leistungsplanung enthält für jeden Aufgabenbereich insbesondere Informationen zu a. den Grundlagen (Gesetz, Kantonsstrategie, Lagebeurteilung), b. den Leistungen (Grundauftrag, Wirkungsmodell, Hauptziele, Indikatoren, statistische Messgrössen), c. den Massnahmen, den Projekten und den Programmvereinbarungen, d. den Finanzen.
+#### § 19 <a id="art-19"></a>
+
+c. den Massnahmen, den Projekten und den Programmvereinbarungen, d. den Finanzen.
 
 b. Betrieblicher Leistungsauftrag
 
-### 7
-
 #### § 20 <a id="art-20"></a>
 
-c. Leistungsgruppen mit Globalbudget, Leistungen, Kosten, Zielen, Projekten und Indikatoren, d. weitere Vorgaben.
+Der betriebliche Leistungsauftrag enthält a. den Bezug zum Aufgaben- und Finanzplan, b. die Indikatoren für die Gesamtzielsetzung, c. Leistungsgruppen mit Globalbudget, Leistungen, Kosten, Zielen, Projekten und Indikatoren, d. weitere Vorgaben.
 
 c. Interne Verrechnungen
 
@@ -203,19 +207,19 @@ d. Qualitätsmanagement
 
 <sup>3</sup> Der Regierungsrat beschliesst auf Antrag des Finanzdepartementes die minimalen Anforderungen an das Qualitätsmanagement.
 
-### Zertifizierungen oder Assessments
-
 #### § 23 <a id="art-23"></a>
-
-Eine Zertifizierung oder ein externes Assessment nach einer international anerkannten Norm oder einem international anerkannten System ist möglich, wenn a. übergeordnetes Recht dies verlangt, b. eine Zertifizierung oder ein externes Assessment im entsprechenden Sachgebiet üblich ist oder c. die Organisationseinheit in Konkurrenz zu anderen überprüften Anbietern steht.
-
-e. Risiko- und Versicherungspolitik
-
-#### § 24 <a id="art-24"></a>
 
 8
 
-b. Risikobewertung, c. Risikobewältigung, d. Risikocontrolling.
+b. eine Zertifizierung oder ein externes Assessment im entsprechenden Sachgebiet üblich ist oder c. die Organisationseinheit in Konkurrenz zu anderen überprüften Anbietern steht.
+
+e. Risiko- und Versicherungspolitik
+
+### Geltungsbereich der Risikopolitik
+
+#### § 24 <a id="art-24"></a>
+
+Die Risikopolitik des Kantons Luzern umfasst die folgenden Prozessschritte: a. Risikoerfassung, b. Risikobewertung, c. Risikobewältigung, d. Risikocontrolling.
 
 ### Zuständigkeiten
 
@@ -225,21 +229,19 @@ b. Risikobewertung, c. Risikobewältigung, d. Risikocontrolling.
 
 <sup>2</sup> Die Departemente stellen sicher, dass die ihnen zugeordneten verselbständigten Einheiten über ein geeignetes Risikomanagement verfügen.
 
-### Versicherungsverträge
+### 9
 
 #### § 26 <a id="art-26"></a>
 
-<sup>1</sup> Für die Versicherung von Risiken, die nicht von Gesetzes wegen zu versichern sind, gelten folgende Grundsätze: a. Risiken mit einem Schadenpotenzial von weniger als 100000 Franken pro Jahr werden nicht versichert, b. Risiken mit einem Schadenpotenzial ab 100000 Franken pro Jahr werden grundsätzlich versichert; ausgenommen sind Versicherungsprodukte mit einem schlechten Preis-Leistungs-Verhältnis, c. der Selbstbehalt pro versichertes Ereignis beträgt mindestens 20000 und maximal 100000 Franken.
-
-<sup>2</sup> Zuständig für den Abschluss der Versicherungsverträge für die Organisationseinheiten im Finanzhaushalt des Kantons Luzern ist die Dienststelle Finanzen.
-
-<sup>3</sup> Kantonale Anstalten und Körperschaften sowie juristische Personen mit Mehrheitsbeteiligung des Kantons Luzern können auf Gesuch hin in den kantonalen Rahmenverträgen mitversichert werden; Gesuche sind an die Dienststelle Finanzen zu richten.
-
 f. Internes Kontrollsystem
 
-### 9
-
 #### § 27 <a id="art-27"></a>
+
+<sup>1</sup> Jede Dienststelle verfügt über ein dokumentiertes internes Kontrollsystem (IKS).
+
+<sup>2</sup> Insbesondere sind die Zuständigkeiten, die Abläufe und die Instrumente für das IKS der Dienststelle zu regeln. Die Dienststellenleiterinnen und -leiter sind verantwortlich für die Einführung, den Einsatz und die Überwachung des Kontrollsystems in ihrem Zuständigkeitsbereich.
+
+<sup>3</sup> Das IKS ist in das Führungssystem der Dienststelle eingebunden. Es unterliegt der regelmässigen Kontrolle und Berichterstattung.
 
 ## III. Ausgaben
 
@@ -255,17 +257,15 @@ Begriffe
 
 ### § 29 <a id="art-29"></a>
 
-Grundsatz der Einheit der Materie
-
-<sup>1</sup> Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch die Investitionsrechnung, ist eine einzige Ausgabenbewilligung einzuholen.
-
-<sup>2</sup> Freibestimmbare und gebundene Ausgaben für das gleiche Vorhaben werden in der Regel getrennt bewilligt.
-
-<sup>3</sup> Ist dasselbe Organ für freibestimmbare und gebundene Ausgaben zuständig, werden die Ausgaben im gleichen Beschluss bewilligt. Sind verschiedene Organe zuständig, beschliesst das Organ mit der niedrigsten Ausgabenkompetenz die Ausgabe in seinem Zuständigkeitsbereich unter dem Vorbehalt der Zustimmung der übrigen Organe und stellt diesen gleichzeitig Antrag auf Bewilligung der Ausgaben.
+10
 
 ### § 30 <a id="art-30"></a>
 
-10
+Bestimmung der Ausgabenhöhe
+
+<sup>1</sup> In die Ausgabe werden eingerechnet a. alle nach der Beschlussfassung zum geplanten Vorhaben anfallenden Aufwendungen, wie Landerwerb, Baukosten einschliesslich Kosten für Provisorien, Rückbauten von Mietobjekten, die für den sachgemässen Gebrauch erforderlichen Ausstattungen sowie Steuern, Abgaben und Reserven für Unvorhergesehenes, b. vor der Beschlussfassung angefallene Aufwendungen, wenn sie aufgrund dieser Verordnung aktiviert werden müssen.
+
+<sup>2</sup> Der interne Aufwand für ein Vorhaben wird nicht in die Ausgabe eingerechnet, ausgenommen der aktivierbare Arbeitsaufwand von kantonalen Angestellten.
 
 ## 2. Ausgabenbewilligung
 
@@ -273,19 +273,17 @@ Grundsatz der Einheit der Materie
 
 Erläuterungen zu Ausgabenbewilligungen Die jeweiligen Erläuterungen zu den Anträgen für Ausgabenbewilligungen durch Kantonsrat, Regierungsrat, Obergericht und Verwaltungsgericht enthalten: a. die genaue Umschreibung des Gegenstandes, b. die Kreditsumme, c. die Rechtsgrundlage, d. die beanspruchte Voranschlagsposition oder die Vormerkung im Aufgaben- und Finanzplan, e. die rechtliche Qualifikation der Ausgabe (freibestimmbar oder gebunden), f. die zu belastenden Konti, g. weitere Angaben, wie Nutzungsdauer oder betriebliche, personelle oder indirekte Folgeaufwendungen und -erträge.
 
-### § 32 <a id="art-32"></a>
-
-Ausgabenkompetenzen
-
-<sup>1</sup> Soweit die Ausgabe die Kompetenz der Dienststellen übersteigt, beschliessen die Departemente und die Staatskanzlei über a. freibestimmbare Ausgaben bis 500000 Franken, b. gebundene Ausgaben unter 3000000 Franken, c. gebundene Ausgaben ab 3000000 Franken, sofern sie gestützt auf eine der in Anhang 2 aufgeführten Bestimmungen bewilligt werden.
-
-<sup>2</sup> Die Dienststellen beschliessen über a. freibestimmbare Ausgaben bis 100000 Franken, b. gebundene Ausgaben bis 1000000 Franken.
-
-<sup>3</sup> Die Dienststelle Immobilien und die Dienststelle Verkehr und Infrastruktur können zusätzlich über freibestimmbare Ausgaben bis 500000 Franken beschliessen.
-
 ### 11
 
+#### § 32 <a id="art-32"></a>
+
 #### § 33 <a id="art-33"></a>
+
+Prozesse und Vergleiche
+
+<sup>1</sup> Der Regierungsrat entscheidet über a. die Führung eines Prozesses, wenn der Streitwert über 100000 Franken liegt, b. den Abschluss eines Vergleichs, wenn die Verpflichtung des Kantons über 100000 Franken liegt, c. die Unterzeichnung eines Verzichts auf Erhebung der Verjährungseinrede, wenn der potenzielle Streitwert über 100000 Franken liegt.
+
+<sup>2</sup> In den übrigen Fällen entscheiden die Departemente, die Staatskanzlei sowie das Obergericht und das Verwaltungsgericht in ihrem Aufgabenbereich.
 
 #### § 34 <a id="art-34"></a>
 
@@ -308,6 +306,8 @@ Verwendung von Krediten
 ### § 36 <a id="art-36"></a>
 
 12
+
+<sup>2</sup> Für die Zeitspanne zwischen Vertragsabschluss und Abrechnung sind jene teuerungsbedingten Mehrausgaben massgebend, zu deren Übernahme sich der Kanton vertraglich verpflichtet hat.
 
 ## IV. Rechnungslegung
 
@@ -343,6 +343,10 @@ Vorräte und angefangene Arbeiten
 
 #### § 40 <a id="art-40"></a>
 
+b. über die Erfolgsrechnung für den Teil der Wertänderung, der unter dem Anschaffungswert liegt.
+
+<sup>2</sup> Immobilien werden mindestens alle vier Jahre neu bewertet. Gleichartige Immobilien sind gleichzeitig neu zu bewerten.
+
 ### Aktivierungsgrenze
 
 #### § 41 <a id="art-41"></a>
@@ -377,6 +381,8 @@ Werden mit Aktivdarlehen öffentliche Aufgaben erfüllt und erzielt der Empfäng
 
 14
 
+<sup>4</sup> Aktivierte und passivierte Investitionsbeiträge werden über die Nutzungsdauer des finanzierten Investitionsgutes oder einer allfälligen kürzeren befristeten Auflage abgeschrieben oder aufgelöst.
+
 ### Übertragung von Anlagen in das Verwaltungsvermögen
 
 #### § 46 <a id="art-46"></a>
@@ -409,6 +415,10 @@ Werden mit Aktivdarlehen öffentliche Aufgaben erfüllt und erzielt der Empfäng
 
 #### § 49 <a id="art-49"></a>
 
+<sup>3</sup> Rückstellungen dürfen nur für das Vorhaben verwendet werden, für das sie gebildet wurden.
+
+<sup>4</sup> Rückstellungen sind aufzulösen, wenn sie die Passivierungskriterien gemäss § 45 Absatz 2 des Gesetzes nicht mehr erfüllen.
+
 ### Vorsorgeverpflichtungen
 
 #### § 50 <a id="art-50"></a>
@@ -433,11 +443,11 @@ b. Erfolgsrechnung
 
 16
 
-c. der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nach- und Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n, d. den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4.
-
-### Ausserordentlicher Aufwand und Ertrag
+b. den in den Jahren n+1 bis n+4 zu erwartenden Nach- und Rückträgen für die Steuerperiode n; diese Nach- und Rückträge ergeben sich aus dem Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren n–7 bis n; liegt das geschätzte Wachstum des nationalen Bruttoinlandprodukts im Jahr n mindestens 0,5 Prozentpunkte unter dem Durchschnitt der Jahre n–8 bis n–1, sind die zu erwartenden Nach- und Rückträge tiefer anzusetzen, c. der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nach- und Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n, d. den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4.
 
 #### § 53 <a id="art-53"></a>
+
+Ausserordentlicher Aufwand und Ertrag
 
 <sup>1</sup> Ausserordentlicher Aufwand und ausserordentlicher Ertrag gelten ab 3 Millionen Franken als wesentlich.
 
@@ -447,6 +457,8 @@ c. der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nach
 
 c. Geldflussrechnung
 
+### 17
+
 #### § 54 <a id="art-54"></a>
 
 <sup>1</sup> Die Geldflussrechnung zeigt die Ursachen der Veränderung der flüssigen und der geldnahen Mittel.
@@ -455,15 +467,13 @@ c. Geldflussrechnung
 
 <sup>3</sup> Beim Geldfluss aus Investitionstätigkeit werden im Finanzvermögen und im Verwaltungsvermögen die Investitionseinnahmen den Investitionsausgaben gegenübergestellt.
 
-<sup>4</sup> Mit dem Geldfluss aus Finanzierungstätigkeit wird die Bildung und Rückzahlung von kurz- und langfristigen Finanzverbindlichkeiten ohne die passivierten Investitionsbeiträge aufgezeigt.
-
-d. Anhang der Jahresrechnung
-
-### 17
+<sup>4</sup> Mit dem Geldfluss aus Finanzierungstätigkeit wird die Bildung und Rückzahlung von kurz- und langfristigen Finanzverbindlichkeiten ohne die passivierten Investitionsbeiträge aufgezeigt. d. Anhang der Jahresrechnung
 
 #### § 55 <a id="art-55"></a>
 
-d. die finanziellen Zusicherungen, wenn sie bis zum Bilanzstichtag erfolgt sind und nach diesem zu Verpflichtungen führen, e. die Eventualforderungen, f. die Programmvereinbarungen mit dem Bund, g. die Anzahl Vollzeitstellen sowie die Zahl der Auszubildenden in einem Lehrverhältnis und der Praktikantinnen und Praktikanten.
+Zusätzliche Angaben
+
+<sup>1</sup> Der Anhang der Jahresrechnung enthält nebst dem in den §§ 29 Absatz 3 und 41 Unterabsätze a–d des Gesetzes vorgeschriebenen Inhalt insbesondere folgende Angaben: a. einen Rückstellungsspiegel, b. einen Anlagespiegel, c. eine Fondsrechnung, d. die finanziellen Zusicherungen, wenn sie bis zum Bilanzstichtag erfolgt sind und nach diesem zu Verpflichtungen führen, e. die Eventualforderungen, f. die Programmvereinbarungen mit dem Bund, g. die Anzahl Vollzeitstellen sowie die Zahl der Auszubildenden in einem Lehrverhältnis und der Praktikantinnen und Praktikanten.
 
 <sup>2</sup> Als finanzielle Zusicherungen gelten insbesondere a. zugesicherte Staatsbeiträge, b. langfristige vertragliche Verpflichtungen, c. Zuschlagsverfügungen im Rahmen einer öffentlichen Beschaffung.
 
@@ -476,6 +486,8 @@ Inhalt des Anhangs Der Anhang zur konsolidierten Rechnung enthält mindestens a.
 ### § 57 <a id="art-57"></a>
 
 18
+
+<sup>3</sup> Die Anteile an der Luzerner Kantonalbank im Verwaltungsvermögen werden nach der Equity-Methode konsolidiert.
 
 ## V. Schlussbestimmungen
 
