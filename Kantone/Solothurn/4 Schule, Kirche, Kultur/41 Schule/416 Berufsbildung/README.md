@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -25,6 +25,4 @@
 | [416.142](416.142%20Notengebung%20an%20den%20Berufsfachschulen.md) | Notengebung an den Berufsfachschulen |  | 1993-04-30 | 2010-08-01 ([SO GS 105, 129](https://bgs.so.ch/api/de/change_documents/file_dictionaries/715/pdf_file)) |
 | [416.143](416.143%20Festlegung%20der%20Unterrichtssprache%20an%20den%20Berufsschulen.md) | Festlegung der Unterrichtssprache an den Berufsschulen |  | 1990-02-01 | 1990-02-01 |
 | [416.148](416.148%20Behandlung%20von%20Legasthenief%C3%A4llen%20an%20den%20Berufsschulen.md) | Behandlung von Legastheniefällen an den Berufsschulen |  | 1987-05-01 | 1987-05-01 |
-| [416.151](416.151%20Entsch%C3%A4digungen%20f%C3%BCr%20Fachexperten%20und%20Aufsichtspersonen%20an%20gewerblich-industriellen%E2%80%A6.md) | Entschädigungen für Fachexperten und Aufsichtspersonen an gewerblich-industriellen Lehrabschlussprüfungen |  | 2003-01-01 | 2003-01-01 |
-| [416.152](416.152%20Entsch%C3%A4digungen%20f%C3%BCr%20Experten%20und%20Funktion%C3%A4re%20der%20kaufm%C3%A4nnischen%20Lehrabschlusspr%C3%BCfungen.md) | Entschädigungen für Experten und Funktionäre der kaufmännischen Lehrabschlussprüfungen |  | 2003-01-01 | 2007-09-01 |
 | [416.161](416.161%20Verordnung%20%C3%BCber%20die%20Lehrmeisterkurse.md) | Verordnung über die Lehrmeisterkurse |  | 1991-07-01 | 1991-07-01 |
