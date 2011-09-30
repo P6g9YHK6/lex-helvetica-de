@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -35,3 +35,4 @@
 | [415.636](415.636%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Kognitiver%20Verhaltenstherapie%20mit%20Schwerpunkt%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder und Jugendliche an der Philosophischen Fakultät der Universität Zürich |  | 2011-09-01 | 2011-09-01 |
 | [415.637](415.637%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20Grundlagen%20der%20Forensischen%20Psychiatrie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS Grundlagen der Forensischen Psychiatrie und Vollzugsspezialisierung sowie DAS und MAS in Forensischen Wissenschaften an der Medizinischen Fakultät der Universität Zürich |  | 2011-09-01 | 2011-09-01 |
 | [415.638](415.638%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Executive%20Master%20in%20Art%20Market%20Studies%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Art Market Studies an der Philosophischen Fakultät der Universität Zürich |  | 2011-09-01 | 2011-09-01 |
+| [415.639](415.639%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Schulpsychologie%20an%20der%20Philosophischen%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Schulpsychologie an der Philosophischen Fakultät der Universität Zürich |  | 2011-10-01 | 2011-10-01 |
