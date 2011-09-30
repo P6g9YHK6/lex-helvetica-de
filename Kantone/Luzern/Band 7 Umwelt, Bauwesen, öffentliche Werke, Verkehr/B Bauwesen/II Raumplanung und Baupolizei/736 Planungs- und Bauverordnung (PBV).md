@@ -4,7 +4,7 @@ nr: "736"
 title: "Planungs- und Bauverordnung"
 short: "PBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/736"
-version_date: "2011-02-15"
+version_date: "2011-10-01"
 type: "Verordnung"
 adopted: "2013-10-29"
 in_force_since: "2004-07-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 736 Planungs- und Bauverordnung 
 
-## vom 27. November 2001* (Stand 15. Februar 2011)
+## vom 27. November 2001* (Stand 1. Oktober 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963[^vom_27_november_2001_stand_15_februar_20-1], Artikel 28 der Rohrleitungsverordnung vom 2. Februar 2000[^vom_27_november_2001_stand_15_februar_20-2] sowie die §§ 12 Absatz 1, 19 Absatz 1, 21 Absatz 2, 29, 33b Absätze 1–4, 40 Absatz 3, 41 Absatz 3, 43 Absatz 4, 54 Absatz 4, 89, 100, 136 Absätze 3 und 4, 145 Absatz 1, 149, 157 Absätze 5 und 6, 164 Absatz 3, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absätze 2, 3 und 5, 198, 198a und 212 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989 [^vom_27_november_2001_stand_15_februar_20-3], [^vom_27_november_2001_stand_15_februar_20-4] auf Antrag des Bau- und Verkehrsdepartementes,
+gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963[^vom_27_november_2001_stand_1_oktober_201-1], Artikel 28 der Rohrleitungsverordnung vom 2. Februar 2000[^vom_27_november_2001_stand_1_oktober_201-2] sowie die §§ 12 Absatz 1, 19 Absatz 1, 21 Absatz 2, 29, 33b Absätze 1–4, 40 Absatz 3, 41 Absatz 3, 43 Absatz 4, 54 Absatz 4, 89, 100, 136 Absätze 3 und 4, 145 Absatz 1, 149, 157 Absätze 5 und 6, 164 Absatz 3, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absätze 2, 3 und 5, 198, 198a und 212 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989 [^vom_27_november_2001_stand_1_oktober_201-3], [^vom_27_november_2001_stand_1_oktober_201-4] auf Antrag des Bau- und Verkehrsdepartementes,
 
 beschliesst:
 
-[^vom_27_november_2001_stand_15_februar_20-1]: SR 746.1
-[^vom_27_november_2001_stand_15_februar_20-2]: SR 746.11
-[^vom_27_november_2001_stand_15_februar_20-3]: SRL Nr. 735
-[^vom_27_november_2001_stand_15_februar_20-4]: Fassung des Ingresses gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335). 
+[^vom_27_november_2001_stand_1_oktober_201-1]: SR 746.1
+[^vom_27_november_2001_stand_1_oktober_201-2]: SR 746.11
+[^vom_27_november_2001_stand_1_oktober_201-3]: SRL Nr. 735
+[^vom_27_november_2001_stand_1_oktober_201-4]: Fassung des Ingresses gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335). 
 
 ## I. Planung
 
@@ -563,22 +563,24 @@ Zuständige Behörde Die Dienststelle Raumentwicklung, Wirtschaftsförderung und
 
 <sup>1</sup> Von der Baubewilligungspflicht ausgenommen sind Bauten und Anlagen oder Änderungen derselben, für die nach dem gewöhnlichen Lauf der Dinge kein Interesse der Öffentlichkeit oder der Nachbarn besteht, die Übereinstimmung mit den öffentlichrechtlichen Bau- und Nutzungsvorschriften vorgängig zu kontrollieren.
 
-<sup>2</sup> Keiner Baubewilligung bedürfen in der Regel a. der Gebäudehülle und der Umgebung angepasste Parabolantennen bis zu 0,6 m Durchmesser sowie den gleichen Anforderungen genügende, nicht reflektierende Solaranlagen bis zu 10 m<sup>2</sup> Fläche, ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten Gebäuden, b. direkt auf dem Boden aufgestellte Parabolantennen und Solaranlagen bis zu 10 m<sup>2</sup> Fläche, c. bis zu zwei höchstens je 0,8 m<sup>2</sup> grosse Dachflächenfenster pro Hauptdachfläche, ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten Gebäuden, d. nicht gewerblichen Zwecken dienende bauliche Anlagen der Garten- oder Aussenraumgestaltung wie Gartenwege und -treppen, Sitzplatzbefestigungen, Sandkästen und Planschbecken für Kinder, Feuerstellen und Gartencheminées, Brunnen, Teiche, künstlerische Plastiken, Fahnenmasten, Ställe oder Gehege für einzelne Kleintiere, e. Mauern und Einfriedungen bis 1,5 m Höhe ab gewachsenem Terrain, f. Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen bis 1,5 m Höhe ab gewachsenem Terrain, welche nicht mehr als 150 m<sup>3</sup> umfassen, innerhalb der Bauzonen, g. Kleinstbauvorhaben wie Treib- und Gartenhäuschen mit maximal 4 m<sup>2</sup> Grundfläche, Werkzeugtruhen, einzelne Automaten, h. Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen sowie Materiallager bis zu einer Dauer von höchstens einem Monat, 24
+<sup>2</sup> Keiner Baubewilligung bedürfen in der Regel a. der Gebäudehülle und der Umgebung angepasste Parabolantennen bis zu 0,6 m Durchmesser sowie den gleichen Anforderungen genügende, nicht reflektierende Solaranlagen bis zu 20 m<sup>2</sup> Fläche, ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten Gebäuden,[^art_61-1] b. direkt auf dem Boden aufgestellte Parabolantennen bis zu 10 m<sup>2</sup> und Solaranlagen bis zu 20 m<sup>2</sup> Fläche,[^art_61-2] c. bis zu zwei höchstens je 0,8 m<sup>2</sup> grosse Dachflächenfenster pro Hauptdachfläche, ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten Gebäuden, d. nicht gewerblichen Zwecken dienende bauliche Anlagen der Garten- oder Aussenraumgestaltung wie Gartenwege und -treppen, Sitzplatzbefestigungen, Sandkästen und Planschbecken für Kinder, Feuerstellen und Gartencheminées, Brunnen, Teiche, künstlerische Plastiken, Fahnenmasten, Ställe oder Gehege für einzelne Kleintiere, e. Mauern und Einfriedungen bis 1,5 m Höhe ab gewachsenem Terrain, f. Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen bis 1,5 m Höhe ab gewachsenem Terrain, welche nicht mehr als 150 m<sup>3</sup> umfassen, innerhalb der Bauzonen, 24
 
-i. das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche Nutzung solcher Abstellflächen, sofern und solange ausreichend Abstellplätze für Motorfahrzeuge übrig bleiben und weder Umgebung noch Aussenbereiche erheblich beeinträchtigt werden. j. das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und Abstimmungen, die gemäss § 6 Unterabsätze d und e der Reklameverordnung vom
+g. Kleinstbauvorhaben wie Treib- und Gartenhäuschen mit maximal 4 m<sup>2</sup> Grundfläche, Werkzeugtruhen, einzelne Automaten, h. Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen sowie Materiallager bis zu einer Dauer von höchstens einem Monat, i. das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche Nutzung solcher Abstellflächen, sofern und solange ausreichend Abstellplätze für Motorfahrzeuge übrig bleiben und weder Umgebung noch Aussenbereiche erheblich beeinträchtigt werden. j. das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und Abstimmungen, die gemäss § 6 Unterabsätze d und e der Reklameverordnung vom
 
-- 3. Juni 1997[^art_61-1] keiner Bewilligung bedürfen[^art_61-2] .
+- 3. Juni 1997[^art_61-3] keiner Bewilligung bedürfen[^art_61-4] .
 
-[^art_61-1]: SRL Nr. 739
-[^art_61-2]: Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 15. Februar 2011 (G 2011 74).
+[^art_61-1]: Fassung gemäss Änderung vom 23. August 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 233).
+[^art_61-2]: Fassung gemäss Änderung vom 23. August 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 233).
+[^art_61-3]: SRL Nr. 739
+[^art_61-4]: Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 15. Februar 2011 (G 2011 74).
 
 ### 2. Baubewilligungsverfahren
 
 #### § 62 Baugesuch, Beilagen <a id="art-62"></a>
 
-<sup>1</sup> Mit dem Baugesuch sind die für eine umfassende und abschliessende Prüfung und Beurteilung des Bauvorhabens notwendigen Unterlagen einzureichen, mindestens jedoch a. ein Situationplan (Auszug aus dem nachgeführten Grundbuchplan), in der Regel im Massstab 1:500, in dem das geplante Vorhaben, die Nachbargebäude, die massgebenden Abstände (Grenz-, Gebäude-, Strassen-, Gewässer- und Waldabstände), die Baulinien und die Zu- und Wegfahrten eingezeichnet und vermasst sind, b. die Grundrisspläne aller Geschosse (einschliesslich Unter- und Dachgeschosse), die Fassaden- und Schnittpläne, alle im Mindestmassstab 1:100; die Pläne müssen vollständige Angaben enthalten über Erdgeschoss-, Fassaden-, Gebäude- und Firsthöhen in Metern über Meer, Innen- und Aussenmasse, Art der Fundation, Mauerstärken, Geschoss- und lichte Raumhöhen, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Feuerstellen und Kamine, Tankanlagen sowie den bestehenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten, c. ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem namentlich die Abstellflächen für Fahrzeuge, die vorhandenen und geplanten Leitungen und die Spielplätze und Freizeitanlagen eingezeichnet und vermasst sind, d. die Pläne mit den erforderlichen Angaben über die künstlichen Belüftungen im Sinn von § 153 Absatz 3 PBG, e. detaillierte Berechnungen mit den entsprechenden Grundrissschemas und Aussenflächen der Untergeschosse zum Nachweis der Einhaltung der vorgeschriebenen Bauziffern, f. der Nachweis des genügenden Wärmeschutzes nach § 52b (Systemanforderung) oder nach § 52c (Einzelanforderungen) und die dazu erforderlichen Angaben für die Berechnung des Wärmeschutzes; liegen diese Unterlagen, welche den Vorgaben der 25
+<sup>1</sup> Mit dem Baugesuch sind die für eine umfassende und abschliessende Prüfung und Beurteilung des Bauvorhabens notwendigen Unterlagen einzureichen, mindestens jedoch a. ein Situationplan (Auszug aus dem nachgeführten Grundbuchplan), in der Regel im Massstab 1:500, in dem das geplante Vorhaben, die Nachbargebäude, die massgebenden Abstände (Grenz-, Gebäude-, Strassen-, Gewässer- und Waldabstände), die Baulinien und die Zu- und Wegfahrten eingezeichnet und vermasst sind, b. die Grundrisspläne aller Geschosse (einschliesslich Unter- und Dachgeschosse), die Fassaden- und Schnittpläne, alle im Mindestmassstab 1:100; die Pläne müssen vollständige Angaben enthalten über Erdgeschoss-, Fassaden-, Gebäude- und Firsthöhen in Metern über Meer, Innen- und Aussenmasse, Art der Fundation, Mauerstärken, Geschoss- und lichte Raumhöhen, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Feuerstellen und Kamine, Tankanlagen sowie den bestehenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten, c. ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem namentlich die Abstellflächen für Fahrzeuge, die vorhandenen und geplanten Leitungen und die Spielplätze und Freizeitanlagen eingezeichnet und vermasst sind, d. die Pläne mit den erforderlichen Angaben über die künstlichen Belüftungen im Sinn von § 153 Absatz 3 PBG, e. detaillierte Berechnungen mit den entsprechenden Grundrissschemas und Aussenflächen der Untergeschosse zum Nachweis der Einhaltung der vorgeschriebenen Bauziffern, 25
 
-Dienststelle Umwelt und Energie zu entsprechen haben, noch nicht vor, sind sie spätestens vor Baubeginn nachzureichen,[^art_62-1] g. die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten und Gefällsangaben, h. ein Übersichtsplan im Massstab 1:500 bis 1:2000 mit der weiteren Umgebung, ein Modell und ein Schattenwurfdiagramm bei Hochhäusern gemäss § 166 Absatz 1 PBG.
+f. der Nachweis des genügenden Wärmeschutzes nach § 52b (Systemanforderung) oder nach § 52c (Einzelanforderungen) und die dazu erforderlichen Angaben für die Berechnung des Wärmeschutzes; liegen diese Unterlagen, welche den Vorgaben der Dienststelle Umwelt und Energie zu entsprechen haben, noch nicht vor, sind sie spätestens vor Baubeginn nachzureichen,[^art_62-1] g. die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten und Gefällsangaben, h. ein Übersichtsplan im Massstab 1:500 bis 1:2000 mit der weiteren Umgebung, ein Modell und ein Schattenwurfdiagramm bei Hochhäusern gemäss § 166 Absatz 1 PBG.
 
 <sup>2</sup> Die Gemeinde kann weitere für die Prüfung und Beurteilung des Bauvorhabens notwendige Unterlagen (Fotografien, Grundbuchauszüge, Modelle usw.) einverlangen.[^art_62-2]
 
@@ -733,8 +735,8 @@ Anhang 3[^u_wert_grenzwerte_bei_umbauten_und-1]
 
 ## Grenzwerte für den Heizwärmebedarf pro Jahr (bei 8,5°C Jahresmitteltemperatur) 
 
-![](../../../../../assets/50196ba81373942afaeeb9570122d057463098232a76344dbd92e746e16256ec.jpg)
+![](../../../../../assets/056f54533f2f9fc5a09adab0cab0270ca1b6f704425955a65de7cd2dc336594c.jpg)
 
-![](../../../../../assets/4f865c31f816af7ed11f5b316d9dff106f1acb5ea1908afa0865413ed878bafa.jpg)
+![](../../../../../assets/284dd93c16c0e32995c6d9fc7d882db9ad8e7483c19c03b2fc94a9b362fa0753.jpg)
 
-![](../../../../../assets/7fc42fd2259bb1dcdf3adcf036fadf207762c659edd58bd5f291e47627703e4b.jpg)
+![](../../../../../assets/6f49641bc2a54ad8b252e4632058106a919677965f0a4bbe7a66779e272766f9.jpg)
