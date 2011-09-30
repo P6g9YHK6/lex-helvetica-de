@@ -1,0 +1,11 @@
+# 📂 GL VII A/2: Geoinformation
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [VII A/2/1](VII%20A-2-1%20Einf%C3%BChrungsgesetz%20zum%20Geoinformationsgesetz%20%28EG%20Geoinformationsgesetz%3B%20EG%20GeoIG%29.md) | Einführungsgesetz zum Geoinformationsgesetz | EG Geoinformationsgesetz; EG GeoIG | 2011-10-01 | 2011-10-01 |
