@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [745.11](745.11%20Verordnung%20%C3%BCber%20die%20Personenbef%C3%B6rderung%20%28VPB%29.md) | Verordnung vom 4. November 2009 über die Personenbeförderung (VPB) | VPB | 2010-01-01 | 2010-01-01 ([AS 2009 6027](https://fedlex.data.admin.ch/eli/oc/2009/739)) |
 | [745.13](745.13%20Fahrplanverordnung%20%28FPV%29.md) | Fahrplanverordnung vom 4. November 2009 (FPV) | FPV | 2010-01-01 | 2010-01-01 ([AS 2009 6055](https://fedlex.data.admin.ch/eli/oc/2009/740)) |
 | [745.16](745.16%20Verordnung%20%C3%BCber%20die%20Abgeltung%20des%20regionalen%20Personenverkehrs%20%28ARPV%29.md) | Verordnung vom 11. November 2009 über die Abgeltung des regionalen Personenverkehrs (ARPV) | ARPV | 2010-01-01 | 2010-01-01 ([AS 2009 6061](https://fedlex.data.admin.ch/eli/oc/2009/741)) |
+| [745.2](745.2%20Bundesgesetz%20%C3%BCber%20die%20Sicherheitsorgane%20der%20Transportunternehmen%20im%20%C3%B6ffentlichen%20Verkehr%20%28BGST%29.md) | Bundesgesetz vom 18. Juni 2010 über die Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr (BGST) | BGST | 2011-10-01 | 2011-10-01 ([AS 2011 3961](https://fedlex.data.admin.ch/eli/oc/2011/565)) |
