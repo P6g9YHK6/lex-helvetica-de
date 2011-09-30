@@ -4,24 +4,24 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2011-05-01"
+version_date: "2011-10-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
+# Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
 
-## vom 23. September 1997* (Stand 1. Mai 2011)
+## vom 23. September 1997* (Stand 1. Oktober 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_mai_2011-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_oktober_20-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_23_september_1997_stand_1_mai_2011-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_23_september_1997_stand_1_oktober_20-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Aufgaben kantonaler Behörden
 
@@ -35,9 +35,13 @@ beschliesst:
 
 <sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement fördert und koordiniert die Zusammenarbeit der Departemente, Dienststellen und Gemeinden auf dem Gebiet des Gewässerschutzes.
 
-<sup>2</sup> Es legt bei seinem Entscheid über Wasserbauprojekte im vereinfachten Projektbewilligungsverfahren nach § 22c des Wasserbaugesetzes die notwendigen gewässerschutzrechtlichen Auflagen fest.
+<sup>2</sup> Es ermittelt nach den Vorgaben der Artikel 41a und 41b der eidgenössischen Gewässerschutzverordnung vom 28. Oktober 1998[^art_2-2] (GSchV) die erforderliche Breite des Gewässerraums. Für die Festlegung des Gewässerraums in der Nutzungsplanung kann es Richtlinien erlassen.[^art_2-3]
+
+<sup>3</sup> Es legt bei seinem Entscheid über Wasserbauprojekte im vereinfachten Projektbewilligungsverfahren nach § 22c des Wasserbaugesetzes die notwendigen gewässerschutzrechtlichen Auflagen fest.
 
 [^art_2-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+[^art_2-2]: SR 814.201. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_2-3]: Eingefügt durch Änderung vom 6. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 267). Der bisherige Absatz 2 wurde neu zu Absatz 3. 
 
 ### Dienststelle Umwelt und Energie[^dienststelle_umwelt_und_energie_ist_die_-1] [^dienststelle_umwelt_und_energie_ist_die_-2] ist die kantonale Gewässerschutzfachstelle im (GSchG).
 
@@ -58,17 +62,20 @@ beschliesst:
 
 [^art_4-1]: Aufgehoben durch Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 348). 
 
-### 9
+### 3
 
 #### § 5 <a id="art-5"></a>
 
-### 3
+#### § 6[^art_6-1] <a id="art-6"></a>
 
-#### § 6 <a id="art-6"></a>
+Zusammenarbeit der kantonalen Behörden
 
-<sup>2</sup> Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für den Vollzug des Gewässerschutzrechtes braucht; insbesondere a. die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_6-1]  die Untersuchungsergebnisse von Wasser- und Abwasserproben, b. die Gebäudeversicherung des Kantons Luzern die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten, c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus dem landwirtschaftlichen Datenpool.
+<sup>1</sup> Die kantonalen Behörden arbeiten in allen Fragen, die den Schutz und die Nutzung der Gewässer betreffen, zusammen.
 
-[^art_6-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung « Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
+<sup>2</sup> Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für den Vollzug des Gewässerschutzrechtes braucht; insbesondere a. die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_6-2]  die Untersuchungsergebnisse von Wasser- und Abwasserproben, b. die Gebäudeversicherung des Kantons Luzern die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten, c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus dem landwirtschaftlichen Datenpool.
+
+[^art_6-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+[^art_6-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung « Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
 
 #### § 7 <a id="art-7"></a>
 
@@ -84,7 +91,7 @@ Delegation von Aufgaben an die Gemeinden
 
 4
 
-e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
+b. das Inventar der Abwasservorbehandlungsanlagen in Industrie- und Gewerbebetrieben, c. das Inventar der Grundwasserschutzzonen und -areale, d. das Inventar der Wassernutzungen aus ober- und unterirdischen Gewässern für Trinkwasser- und Brauchwasserzwecke, e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
 
 <sup>3</sup> Die Inventare sind laufend nachzuführen.
 
@@ -110,6 +117,40 @@ Information Die zuständige Behörde informiert die Öffentlichkeit über den St
 
 #### § 11 <a id="art-11"></a>
 
+### Festlegung des Gewässerraums
+
+#### § 11a[^art_11a-1] <a id="art-11a"></a>
+
+Die Gemeinden legen den Gewässerraum in der Nutzungsplanung fest. Sie scheiden dazu in der Regel Grünzonen und Freihaltezonen aus.
+
+[^art_11a-1]: Eingefügt durch Änderung vom 6. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 267).
+
+### Gewässerraum in dicht überbauten Gebieten
+
+#### § 11b[^art_11b-1] <a id="art-11b"></a>
+
+<sup>1</sup> Die Gemeinden passen die Breite des Gewässerraums in dicht überbauten Gebieten wo nötig den baulichen Gegebenheiten an, soweit der Schutz vor Hochwasser gewährleistet ist.
+
+<sup>2</sup> Als dicht überbaute Gebiete gelten in der Regel weitgehend überbaute Bauzonen im engeren Siedlungsgebiet.
+
+[^art_11b-1]: Eingefügt durch Änderung vom 6. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 267).
+
+### Verzicht auf Festlegung des Gewässerraums
+
+#### § 11c[^art_11c-1] <a id="art-11c"></a>
+
+<sup>1</sup> Auf die Festlegung des Gewässerraums wird, soweit keine überwiegenden Interessen entgegenstehen, verzichtet a. bei eingedolten Fliessgewässern, b. bei stehenden Gewässern mit einer Wasserfläche von weniger als 0,5 ha, c. bei künstlich angelegten Gewässern, d. bei Gewässern, die sich im Wald oder in Gebieten befinden, die im landwirtschaftlichen Produktionskataster gemäss der Landwirtschaftsgesetzgebung nicht dem Berg- oder Talgebiet zugeordnet sind.
+
+<sup>2</sup> Vorbehalten bleiben die Vorschriften des Wasserbaugesetzes über die Gewässerabstände.
+
+[^art_11c-1]: Eingefügt durch Änderung vom 6. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 267).
+
+#### § 11d[^art_11d-1] <a id="art-11d"></a>
+
+6
+
+[^art_11d-1]: Eingefügt durch Änderung vom 6. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 267).
+
 ### Einleitung von Abwasser
 
 #### § 12[^art_12-1] <a id="art-12"></a>
@@ -124,6 +165,8 @@ Information Die zuständige Behörde informiert die Öffentlichkeit über den St
 
 ### ,
 
+### 7
+
 #### § 13 <a id="art-13"></a>
 
 <sup>1</sup> Zuständig für die Erteilung einer Bewilligung für das Versickernlassen ist a. bei verschmutztem Abwasser: die Dienststelle Umwelt und Energie, b. bei nicht verschmutztem Abwasser: – bei oberflächlichen Versickerungen und Versickerungen über die belebte Humusschicht (Versickerungsmulden): die Gemeinde, – bei unterirdischen Versickerungsanlagen (Versickerungsschächte): die Dienststelle Umwelt und Energie, – bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und Arbeit[^art_13-1] – in besonders gefährdeten Bereichen: die Dienststelle Umwelt und Energie.
@@ -136,8 +179,6 @@ Information Die zuständige Behörde informiert die Öffentlichkeit über den St
 [^art_13-2]: Der Zwischentitel «IV. Wasserentnahmen und -ableitungen» wurde durch die Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 231), aufgehoben. 
 
 ## §§ 14–22
-
-6
 
 ## V. Grundwasserschutz
 
@@ -169,9 +210,9 @@ Aufgaben der Inhaber von Grundwasserfassungen
 
 <sup>2</sup> Daten von überwiegendem öffentlichem Interesse dürfen von der Dienststelle Umwelt und Energie publiziert werden.
 
-### 7
+### § 26[^art_26-1] <a id="art-26"></a>
 
-#### § 26[^art_26-1] <a id="art-26"></a>
+8
 
 <sup>2</sup> Den betroffenen Grundeigentümern und Bewirtschaftern sind der Plan des Schutzareals und die Nutzungsbeschränkungen mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist zuzustellen.
 
@@ -181,11 +222,11 @@ Aufgaben der Inhaber von Grundwasserfassungen
 
 [^art_26-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-#### § 27 <a id="art-27"></a>
+### § 27 <a id="art-27"></a>
 
 Nutzungsplanung Die Grundwasserschutzzonen und -areale sind im Zonenplan als orientierender Planungsinhalt darzustellen.
 
-#### § 28 <a id="art-28"></a>
+### § 28 <a id="art-28"></a>
 
 Bauen und Graben in gefährdeten Bereichen
 
@@ -199,9 +240,9 @@ Bauen und Graben in gefährdeten Bereichen
 
 ## VI. Siedlungsentwässerung und Abwasseranlagen
 
-### § 29[^art_29-1] <a id="art-29"></a>
+### 9
 
-8
+#### § 29[^art_29-1] <a id="art-29"></a>
 
 [^art_29-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. Mai 2011 (G 2011 148).
 
@@ -234,9 +275,9 @@ Bauen und Graben in gefährdeten Bereichen
 [^art_31-3]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. Mai 2011 (G 2011 148).
 [^art_31-4]: SRL Nr. 736
 
-### 9
-
 #### § 32 <a id="art-32"></a>
+
+10
 
 e. überprüft periodisch die Wirkung der Anlagen zur Vorbehandlung und Reinigung von Abwasser aus Industrie und Gewerbe.
 
@@ -253,11 +294,11 @@ Aufgaben der Dienststelle Umwelt und Energie
 [^art_33-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 [^art_33-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-### § 34[^art_34-1] <a id="art-34"></a>
+### 11
 
-10
+#### § 34[^art_34-1] <a id="art-34"></a>
 
-i. berät die Landwirte beim Einsatz der technischen Behandlungsverfahren und kontrolliert die Einhaltung der Vereinbarungen, j. berät die Landwirte über bodenschonende Anbauverfahren, k. kontrolliert die Funktionstüchtigkeit der Rauhfuttersilos, l. erlässt Sanierungsverfügungen, m. stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
+j. berät die Landwirte über bodenschonende Anbauverfahren, k. kontrolliert die Funktionstüchtigkeit der Rauhfuttersilos, l. erlässt Sanierungsverfügungen, m. stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
 
 <sup>2</sup> Sie erarbeitet in ihrem Aufgabenbereich die notwendigen Merkblätter für den Vollzug. Sie hört dabei die Dienststelle Umwelt und Energie sowie weitere interessierte Kreise an.
 
@@ -277,7 +318,7 @@ Bodenschutz
 
 ## VIII. Schadendienste und Gewässerschutzpolizei
 
-### 36
+### 41
 
 #### § 36 <a id="art-36"></a>
 
@@ -291,9 +332,9 @@ Schadendienste
 
 [^art_36-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-### 11
-
 #### § 37[^art_37-1] <a id="art-37"></a>
+
+12
 
 [^art_37-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
@@ -319,13 +360,13 @@ Ausgestaltung der Gebühren
 
 [^art_39-1]: Eingefügt durch Änderung vom 29. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 467).
 
-### § 40 <a id="art-40"></a>
+### 13
 
-12
+#### § 40 <a id="art-40"></a>
 
 <sup>3</sup> Für die Umrechnung der Entwässerungsobjekte in Einwohnergleichwerte ist die Tabelle im Anhang dieser Verordnung massgebend.
 
-### 40
+### 45
 
 #### § 41 <a id="art-41"></a>
 
@@ -350,9 +391,9 @@ Datenermittlung Die Dienststelle Landwirtschaft und Wald ermittelt aufgrund des 
 
 [^art_42-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-### 13
+### § 43[^art_43-1] <a id="art-43"></a>
 
-#### § 43[^art_43-1] <a id="art-43"></a>
+14
 
 [^art_43-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
@@ -368,7 +409,7 @@ Aufhebung bisherigen Rechts Die Vollzugsverordnung zum Einführungsgesetz zum ei
 
 #### § 45 <a id="art-45"></a>
 
-14
+15
 
 Anhang
 
