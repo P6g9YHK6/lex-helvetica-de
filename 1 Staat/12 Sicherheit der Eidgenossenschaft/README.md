@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [120.4](120.4%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV%29.md) | Verordnung vom 4. März 2011 über die Personensicherheitsprüfungen (PSPV) | PSPV | 2011-04-01 | 2011-04-01 ([AS 2011 1031](https://fedlex.data.admin.ch/eli/oc/2011/155)) |
 | [120.52](120.52%20Verordnung%20%C3%BCber%20verwaltungspolizeiliche%20Massnahmen%20und%20%C3%BCber%20Informationssysteme%20des%20Bundesamtes%E2%80%A6.md) | Verordnung über verwaltungspolizeiliche Massnahmen und über Informationssysteme des Bundesamtes für Polizei |  | 2010-01-01 | 2010-01-01 ([AS 2009 6925](https://fedlex.data.admin.ch/eli/oc/2009/847)) |
 | [120.6](120.6%20Verordnung%20%C3%BCber%20die%20finanziellen%20Leistungen%20an%20die%20Kantone%20zur%20Wahrung%E2%80%A6%20%28BWIS-Abgeltungsverordnung%29.md) | Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung) |  | 2000-01-01 | 2010-01-01 ([AS 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
-| [120.71](120.71%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20sicherheitspolitischen%20F%C3%BChrung%20des%20Bundesrats.md) | Verordnung vom 24. Oktober 2007 über die Organisation der sicherheitspolitischen Führung des Bundesrats |  | 2007-12-01 | 2011-01-01 ([AS 2010 5395](https://fedlex.data.admin.ch/eli/oc/2010/765)) |
 | [120.72](120.72%20Verordnung%20%C3%BCber%20das%20Sicherheitswesen%20in%20Bundesverantwortung%20%28VSB%29.md) | Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB) | VSB | 2001-08-01 | 2008-10-01 ([AS 2008 4295](https://fedlex.data.admin.ch/eli/oc/2008/606)) |
 | [121](121%20Bundesgesetz%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20im%20Bereich%20des%20zivilen%20Nachrichtendienstes%20%28ZNDG%29.md) | Bundesgesetz vom 3. Oktober 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes (ZNDG) | ZNDG | 2010-01-01 | 2010-01-01 ([AS 2009 6565](https://fedlex.data.admin.ch/eli/oc/2009/809)) |
 | [121.1](121.1%20Verordnung%20%C3%BCber%20den%20Nachrichtendienst%20des%20Bundes%20%28V-NDB%29.md) | Verordnung vom 4. Dezember 2009 über den Nachrichtendienst des Bundes (V-NDB) | V-NDB | 2010-01-01 | 2011-04-01 ([AS 2011 1031](https://fedlex.data.admin.ch/eli/oc/2011/155)) |
