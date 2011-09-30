@@ -4,7 +4,7 @@ nr: "845"
 title: "Vollzugsverordnung zum Bundesgesetz über Tierseuchen"
 short: "Kantonale Tierseuchenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/845"
-version_date: "2011-02-01"
+version_date: "2011-10-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2004-04-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 845 Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale Tierseuchenverordnung) 
 
-## vom 14. Dezember 1999 * (Stand 1. Februar 2011)
+## vom 14. Dezember 1999* (Stand 1. Oktober 2011)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966[^vom_14_dezember_1999_stand_1_februar_201-1], § 32 des Viehhandelskonkordats vom 13. September 1943[^vom_14_dezember_1999_stand_1_februar_201-2] und auf die §§ 4–6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_14_dezember_1999_stand_1_februar_201-3] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966[^vom_14_dezember_1999_stand_1_oktober_201-1], § 32 des Viehhandelskonkordats vom 13. September 1943[^vom_14_dezember_1999_stand_1_oktober_201-2] und auf die §§ 4–6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_14_dezember_1999_stand_1_oktober_201-3] , auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_14_dezember_1999_stand_1_februar_201-1]: SR 916.40
-[^vom_14_dezember_1999_stand_1_februar_201-2]: SRL Nr. 933. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^vom_14_dezember_1999_stand_1_februar_201-3]: SRL Nr. 847
+[^vom_14_dezember_1999_stand_1_oktober_201-1]: SR 916.40
+[^vom_14_dezember_1999_stand_1_oktober_201-2]: SRL Nr. 933. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^vom_14_dezember_1999_stand_1_oktober_201-3]: SRL Nr. 847
 
 ## I. Organisation
 
@@ -149,7 +149,7 @@ b. Umsatzgebühr
 
 ### § 17 <a id="art-17"></a>
 
-Grundsatz Die Entsorgung tierischer Abfälle richtet sich nach der Verordnung über die Entsorgung tierischer Abfälle (VETA) vom 3. Februar 1993[^art_17-1] .
+Grundsatz Die Entsorgung tierischer Abfälle richtet sich nach der Verordnung über die Entsorgung . tierischer Abfälle (VETA) vom 3. Februar 1993[^art_17-1]
 
 [^art_17-1]: SR 916.441.22. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
@@ -199,11 +199,11 @@ Wasenplätze Wasenplätze zum Vergraben von Tierkörpern müssen den Anforderung
 | a.  Beitrag des Kantons | Fr. 2.– | je Einwohnerin und Einwohner |
 |---|---|---|
 | b.  Beitrag der Einwohnergemeinde | Fr. 2.– | je Einwohnerin und Einwohner |
-| c.  Beitrag für Tiere der Rindergattung, inkl. Büffel, Bisons usw. | Fr. 7.– | je Tier, Bestand am Stichtag[^art_22-2] |
+| c.  Beitrag für Tiere der Rindergattung, inkl. Büffel, Bisons usw. | Fr. 4.– | je Tier, Bestand am Stichtag[^art_22-2] |
 |  |  | 9 |
 | d.  Beitrag für Schweine –  Zuchtsauen und Zuchteber –  Mastschweine und Remonten | Fr. 2.– Fr. 1.– | je Tier, Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag je Tier, Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag |
 | e.  Beitrag für Ziegen ab 12 Monaten | Fr. 2.– | je Tier, Bestand am Stichtag |
-| f.  Beitrag für Schafe ab 12 Monaten | Fr. 4.– | je Tier, Bestand am Stichtag[^art_22-3] |
+| f.  Beitrag für Schafe ab 12 Monaten | Fr. 1.– | je Tier, Bestand am Stichtag[^art_22-3] |
 | g.  Beitrag für Hirsche in Gehegen | Fr. 1.– | je Tier, Bestand am Stichtag |
 | h.  Beitrag für Tiere der Pferdegattung | Fr. 5.– | je Tier, Bestand am Stichtag |
 | i.  Beitrag für Geflügel: Zuchthennen und -hähne, Legehennen, Mastpoulets und Truthühner, Bestände ab 100 Stück | Fr. –.05 | je Tier, Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag |
@@ -211,15 +211,16 @@ Wasenplätze Wasenplätze zum Vergraben von Tierkörpern müssen den Anforderung
 
 <sup>2</sup> Die Beiträge sind am 30. Juni des laufenden Jahres zur Zahlung fällig.
 
-<sup>3</sup> Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen Viehzählung festgesetzt. Beiträge unter Fr. 5.– werden nicht eingezogen.
+<sup>3</sup> Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen Viehzählung festgesetzt. Beiträge unter Fr. 30.– werden nicht eingezogen.[^art_22-5]
 
-<sup>4</sup> Wird die Angabe der Tierzahlen anlässlich der ordentlichen Erhebung der Tierzahlen verweigert, werden die Kosten für den dadurch verursachten Zusatzaufwand zur Erhebung der Tierzahlen der Tierhalterin oder dem Tierhalter überbunden.[^art_22-5]
+<sup>4</sup> Wird die Angabe der Tierzahlen anlässlich der ordentlichen Erhebung der Tierzahlen verweigert, werden die Kosten für den dadurch verursachten Zusatzaufwand zur Erhebung der Tierzahlen der Tierhalterin oder dem Tierhalter überbunden.[^art_22-6]
 
 [^art_22-1]: SRL Nr. 847
-[^art_22-2]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
-[^art_22-3]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
+[^art_22-2]: Fassung gemäss Änderung vom 9. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 270).
+[^art_22-3]: Fassung gemäss Änderung vom 9. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 270).
 [^art_22-4]: Fassung gemäss Änderung vom 29. Juni 2004, in Kraft seit dem 1. Januar 2006 (G 2004 361).
-[^art_22-5]: Gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 534), wurde Absatz 1 neu gefasst und Absatz 4 eingefügt. 
+[^art_22-5]: Fassung gemäss Änderung vom 9. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 270).
+[^art_22-6]: Gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 534), wurde Absatz 1 neu gefasst und Absatz 4 eingefügt. 
 
 ### § 23 <a id="art-23"></a>
 
