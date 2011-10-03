@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [141.2](141.2%20Gesch%C3%A4ftsordnung%20der%20Regierung%20%28GeschO%29.md) | Geschäftsordnung der Regierung | GeschO | 1997-07-01 | 2009-08-25 |
 | [141.3](141.3%20Gesch%C3%A4ftsreglement%20der%20Regierung%20und%20der%20Staatskanzlei%20%28GeschR%29.md) | Geschäftsreglement der Regierung und der Staatskanzlei | GeschR | 2005-06-01 | 2011-09-01 |
 | [141.31](141.31%20Regierungsratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%20des%20Regierungsrates%20auf%E2%80%A6.md) | Regierungsratsbeschluss über die Übertragung von Befugnissen des Regierungsrates auf die Departemente |  | 2000-05-02 | 2000-05-02 |
-| [141.36](141.36%20Regierungsratsbeschluss%20%C3%BCber%20das%20Gesundheitsdepartement.md) | Regierungsratsbeschluss über das Gesundheitsdepartement |  | 1980-07-01 | 1980-07-01 |
 | [141.41](141.41%20Erm%C3%A4chtigungsverordnung%20%28DelV%29.md) | Ermächtigungsverordnung | DelV | 2006-02-14 | 2011-09-01 |
 | [141.5](141.5%20Gesetz%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%20des%20Regierungsrates%20auf%E2%80%A6%20%28Delegationsgesetz%29.md) | Gesetz über die Übertragung von Befugnissen des Regierungsrates auf die Departemente | Delegationsgesetz | 1971-06-15 | 1971-06-15 |
 | [141.51](141.51%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%E2%80%A6%20%28Delegationsgesetz%29.md) | Vollzugsverordnung zum Gesetz über die Übertragung von Befugnissen des Regierungsrates auf die Departemente (Delegationsgesetz) |  | 1971-06-15 | 1971-06-15 |
