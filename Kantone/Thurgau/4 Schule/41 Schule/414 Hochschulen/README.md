@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [414.1](414.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Interkantonale%20Universit%C3%A4tsvereinbarung%2C%20IUV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1998-10-27 | 2005-08-01 |
 | [414.2](414.2%20Gesetz%20%C3%BCber%20die%20terti%C3%A4re%20Bildung%20%28Terti%C3%A4rbildungsgesetz%29.md) | Gesetz über die tertiäre Bildung | Tertiärbildungsgesetz | 2002-03-01 | 2009-01-01 |
 | [414.21](414.21%20Reglement%20%C3%BCber%20die%20Studieng%C3%A4nge%20Primarstufe%20Schuljahre%201%20bis%205%20und%20Primarstufe%20Schuljahre%203%20bis%208%E2%80%A6.md) | Reglement über die Studiengänge Primarstufe Schuljahre 1 bis 5 und Primarstufe Schuljahre 3 bis 8 der Pädagogischen Hochschule Thurgau |  | 2003-08-23 | 2009-11-14 |
+| [414.22](414.22%20Reglement%20%C3%BCber%20den%20Masterstudiengang%20Fr%C3%BChe%20Kindheit%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau%E2%80%A6.md) | Reglement über den Masterstudiengang Frühe Kindheit der Pädagogischen Hochschule Thurgau und der Universität Konstanz |  | 2011-10-08 | 2011-10-08 |
 | [414.24](414.24%20Geb%C3%BChrenreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Gebührenreglement der Pädagogischen Hochschule Thurgau |  | 2003-09-13 | 2010-05-08 |
 | [414.243](414.243%20Disziplinarordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Disziplinarordnung der Pädagogischen Hochschule Thurgau |  | 2010-12-11 | 2010-12-11 |
 | [414.25](414.25%20Reglement%20%C3%BCber%20den%20Studiengang%20Sekundarstufe%20II%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau |  | 2007-09-21 | 2010-11-13 |
