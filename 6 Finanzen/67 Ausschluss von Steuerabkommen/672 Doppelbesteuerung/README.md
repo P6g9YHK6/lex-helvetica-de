@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -37,4 +37,5 @@
 | [672.959.8](672.959.8%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Norwegen sowie des dazugehörigen Briefwechsels |  | 2010-12-22 | 2010-12-22 ([AS 2011 195](https://fedlex.data.admin.ch/eli/oc/2011/31)) |
 | [672.959.81](672.959.81%20Verordnung%20zum%20schweizerisch-norwegischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 19. Oktober 2005 zum schweizerisch-norwegischen Doppelbesteuerungsabkommen |  | 2006-01-01 | 2007-01-01 ([AS 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
 | [672.963.61](672.963.61%20Bundesratsbeschluss%20%C3%BCber%20die%20Ausf%C3%BChrung%20des%20Abkommens%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%E2%80%A6.md) | Bundesratsbeschluss vom 28. März 1952 über die Ausführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Rückerstattung  der Quellensteuern von Kapitalerträgen) |  | 1952-04-10 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
+| [672.964.9](672.964.9%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Polen |  | 2011-10-17 | 2011-10-17 ([AS 2011 4891](https://fedlex.data.admin.ch/eli/oc/2011/698)) |
 | [672.965.6](672.965.6%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Doppelbesteuerungsabkommens%20mit%20Katar.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Doppelbesteuerungsabkommens zwischen der Schweiz und Katar |  | 2010-12-15 | 2010-12-15 ([AS 2011 61](https://fedlex.data.admin.ch/eli/oc/2011/13)) |
