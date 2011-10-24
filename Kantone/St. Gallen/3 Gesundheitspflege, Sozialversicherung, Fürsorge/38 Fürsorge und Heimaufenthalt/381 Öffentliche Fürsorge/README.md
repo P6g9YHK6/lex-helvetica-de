@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [381.18](381.18%20Verordnung%20%C3%BCber%20private%20Betagten-%20und%20Pflegeheime.md) | Verordnung über private Betagten- und Pflegeheime |  | 2004-04-01 | 2004-04-01 |
 | [381.181](381.181%20Regierungsbeschluss%20%C3%BCber%20die%20Pflegeheimliste.md) | Regierungsbeschluss über die Pflegeheimliste |  | 2005-09-01 | 2011-01-01 |
 | [381.182](381.182%20Regierungsbeschluss%20%C3%BCber%20die%20Harmonisierungstabelle%20und%20die%20Pauschalen%20der%20Mittel%E2%80%A6.md) | Regierungsbeschluss über die Harmonisierungstabelle und die Pauschalen der Mittel- und Gegenstände-Liste für Leistungen von Betagten- und Pflegeheimen |  | 2011-01-01 | 2011-01-01 |
-| [381.19](381.19%20Regierungsbeschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20die%20Erteilung%20von%20Sammlungsbewilligungen.md) | Regierungsbeschluss über die Zuständigkeit für die Erteilung von Sammlungsbewilligungen |  | 1996-03-01 | 1996-03-01 |
 | [381.3](381.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE |  | 2006-01-01 | 2010-01-26 |
 | [381.30](381.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE |  | 2005-08-30 | 2009-03-17 |
 | [381.31](381.31%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20IVSE.md) | Interkantonale Vereinbarung für soziale Einrichtungen IVSE |  | 2006-01-01 | 2007-09-14 |
