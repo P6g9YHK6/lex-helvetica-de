@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,6 @@
 | [172.041.17](172.041.17%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Eidgen%C3%B6ssischen%20Finanzkontrolle%20%28Geb%C3%BChrenverordnung%20EFK%29.md) | Verordnung vom 19. Januar 2005 über die Gebühren der Eidgenössischen Finanzkontrolle (Gebührenverordnung EFK) |  | 2005-03-01 | 2005-03-01 ([AS 2005 717](https://fedlex.data.admin.ch/eli/oc/2005/84)) |
 | [172.041.18](172.041.18%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Eidgen%C3%B6ssischen%20Stiftungsaufsicht%20%28GebV%20Stiftungsaufsicht%29.md) | Verordnung vom 24. August 2005 über die Gebühren der Eidgenössischen Stiftungsaufsicht (GebV Stiftungsaufsicht) |  | 2006-01-01 | 2006-01-01 ([AS 2005 4543](https://fedlex.data.admin.ch/eli/oc/2005/590)) |
 | [172.042.110](172.042.110%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Zivilstandswesen%20%28ZStGV%29.md) | Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen (ZStGV) | ZStGV | 2000-01-01 | 2011-01-01 ([AS 2010 3037](https://fedlex.data.admin.ch/eli/oc/2010/409)) |
+| [172.044.13](172.044.13%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20schweizerische%20Maturit%C3%A4tspr%C3%BCfung%E2%80%A6.md) | Verordnung vom 3. November 2010 über Gebühren und Entschädigungen für die schweizerische Maturitätsprüfung und die Ergänzungsprüfungen |  | 2011-11-01 | 2011-11-01 ([AS 2010 5787](https://fedlex.data.admin.ch/eli/oc/2010/820)) |
 | [172.045.103](172.045.103%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20VBS%20%28Geb%C3%BChrenverordnung%20VBS%2C%20GebV-VBS%29.md) | Verordnung vom 8. November 2006 über die Gebühren des VBS (Gebührenverordnung VBS, GebV-VBS) | GebV-VBS | 2007-01-01 | 2011-01-01 ([AS 2010 5191](https://fedlex.data.admin.ch/eli/oc/2010/748)) |
 | [172.047.40](172.047.40%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Strassen%20%28Geb%C3%BChrenverordnung%20ASTRA%2C%20GebV-ASTRA%29.md) | Verordnung vom 7. November 2007 über die Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA, GebV-ASTRA) | GebV-ASTRA | 2008-01-01 | 2011-10-01 ([AS 2011 3893](https://fedlex.data.admin.ch/eli/oc/2011/550)) |
