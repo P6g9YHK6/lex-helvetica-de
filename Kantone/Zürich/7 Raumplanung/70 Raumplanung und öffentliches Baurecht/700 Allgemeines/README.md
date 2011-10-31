@@ -13,9 +13,9 @@
 | [700.21](700.21%20Besondere%20Bauverordnung%20I%20%28BBV%20I%29.md) | Besondere Bauverordnung I | BBV I | 2005-07-01 | 2009-07-01 |
 | [700.211](700.211%20W%C3%A4rmed%C3%A4mmvorschriften%20%28WDV%29.md) | Wärmedämmvorschriften | WDV | 1997-07-22 | 1997-07-22 |
 | [700.22](700.22%20Besondere%20Bauverordnung%20II%20%28BBV%20II%29.md) | Besondere Bauverordnung II | BBV II | 1997-10-01 | 2009-11-01 |
-| [700.3](700.3%20Sondergebrauchsverordnung%20%28SGV%29.md) | Sondergebrauchsverordnung | SGV | 1996-06-01 | 1996-06-01 |
+| [700.3](700.3%20Sondergebrauchsverordnung%20%28SGV%29.md) | Sondergebrauchsverordnung | SGV | 1996-06-01 | 2011-11-01 |
 | [700.4](700.4%20Verkehrserschliessungsverordnung%20%28VErV%29.md) | Verkehrserschliessungsverordnung | VErV | 1987-01-01 | 2010-07-01 |
 | [700.5](700.5%20Normalien%20%C3%BCber%20die%20Anforderungen%20an%20Zug%C3%A4nge%20%28Zugangsnormalien%29%20%281988%29.md) | Normalien über die Anforderungen an Zugänge | Zugangsnormalien | 1988-01-01 | 1988-01-01 |
-| [700.6](700.6%20Bauverfahrensverordnung%20%28BVV%29.md) | Bauverfahrensverordnung | BVV | 2006-05-01 | 2010-07-01 |
+| [700.6](700.6%20Bauverfahrensverordnung%20%28BVV%29.md) | Bauverfahrensverordnung | BVV | 2006-05-01 | 2011-11-01 |
 | [700.7](700.7%20Organisationsverordnung%20des%20Baurekursgerichts%20%28OV%20BRG%29.md) | Organisationsverordnung des Baurekursgerichts | OV BRG | 1998-01-01 | 2011-01-01 |
 | [700.71](700.71%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20den%20Sitz%20des%20Baurekursgerichts%20sowie%20die%20Zahl%E2%80%A6.md) | Beschluss des Kantonsrates über den Sitz des Baurekursgerichts sowie die Zahl und den Beschäftigungsgrad seiner Mitglieder und Ersatzmitglieder |  | 2011-01-01 | 2011-01-01 |
