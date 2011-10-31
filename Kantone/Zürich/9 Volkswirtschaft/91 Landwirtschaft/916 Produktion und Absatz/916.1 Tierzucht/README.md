@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.11](916.11%20Kantonale%20Tierzucht-Verordnung.md) | Kantonale Tierzucht-Verordnung |  | 1999-01-01 | 2006-05-15 |
+| [916.11](916.11%20Kantonale%20Tierzucht-Verordnung.md) | Kantonale Tierzucht-Verordnung |  | 1999-01-01 | 2011-11-01 |
