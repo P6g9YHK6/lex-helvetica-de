@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [672.202](672.202%20Bundesratsbeschluss%20betreffend%20Massnahmen%20gegen%20die%20ungerechtfertigte%20Inanspruchnahme%E2%80%A6.md) | Bundesratsbeschluss betreffend Massnahmen gegen die ungerechtfertigte Inanspruchnahme von Doppelbesteuerungsabkommen des Bundes |  | 1962-12-31 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [672.203](672.203%20Verordnung%20%C3%BCber%20die%20Steuerentlastung%20schweizerischer%20Dividenden%20aus%20wesentlichen%20Beteiligungen%E2%80%A6.md) | Verordnung vom 22. Dezember 2004 über die Steuerentlastung schweizerischer Dividenden aus wesentlichen Beteiligungen ausländischer Gesellschaften |  | 2005-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.204](672.204%20Verordnung%20%C3%BCber%20die%20Amtshilfe%20nach%20Doppelbesteuerungsabkommen%20%28ADV%29.md) | Verordnung vom 1. September 2010 über die Amtshilfe nach Doppelbesteuerungsabkommen (ADV) | ADV | 2010-10-01 | 2010-10-01 ([AS 2010 4017](https://fedlex.data.admin.ch/eli/oc/2010/580)) |
+| [672.3](672.3%20Bundesgesetz%20%C3%BCber%20die%20Anerkennung%20privater%20Vereinbarungen%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%E2%80%A6.md) | Bundesgesetz vom 17. Juni 2011 über die Anerkennung privater Vereinbarungen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen |  | 2011-11-15 | 2011-11-15 ([AS 2011 4797](https://fedlex.data.admin.ch/eli/oc/2011/685)) |
 | [672.911.81](672.911.81%20Verordnung%20zum%20schweizerisch-s%C3%BCdafrikanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 14. November 2007 zum schweizerisch-südafrikanischen Doppelbesteuerungsabkommen |  | 2009-01-27 | 2009-01-27 ([AS 2009 867](https://fedlex.data.admin.ch/eli/oc/2009/146)) |
 | [672.913.610](672.913.610%20Verordnung%20zum%20schweizerisch-deutschen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 30. April 2003 zum schweizerisch-deutschen Doppelbesteuerungsabkommen |  | 2003-07-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.916.3](672.916.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Österreich |  | 2011-03-01 | 2011-03-01 ([AS 2011 821](https://fedlex.data.admin.ch/eli/oc/2011/121)) |
