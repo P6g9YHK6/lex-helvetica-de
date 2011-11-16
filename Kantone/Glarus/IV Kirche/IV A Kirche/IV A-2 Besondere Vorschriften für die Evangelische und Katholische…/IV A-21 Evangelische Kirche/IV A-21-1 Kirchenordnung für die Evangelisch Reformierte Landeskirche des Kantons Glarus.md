@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch Reformierte Landeskirche des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.1"
-version_date: "2010-11-18"
+version_date: "2011-11-17"
 type: "Anderes"
 adopted: "1991-01-24"
 in_force_since: "2002-05-30"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kirchenordnung für die Evangelisch Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 18.11.2010)
+Vom 24.01.1991 (Stand 17.11.2011)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -135,7 +135,7 @@ Vom 24.01.1991 (Stand 18.11.2010)
 
 ###### Art. 20 Angebot <a id="art-20"></a>
 
-<sup>1</sup> Der Jugendgottesdienst wird für das 6., 7. und 8. Schuljahr angeboten.
+<sup>1</sup> Der Jugendgottesdienst wird in der 6. Klasse und in der 1. und 2. Klasse Sekundarstufe I (Oberschule, Realschule, Sekundarschule, Gymnasium Unterstufe) durchgeführt.
 
 ###### Art. 21 Besuchspflicht <a id="art-21"></a>
 
@@ -413,33 +413,35 @@ Vom 24.01.1991 (Stand 18.11.2010)
 
 ##### Art. 67 Visitation <a id="art-67"></a>
 
-<sup>1</sup> Für die regelmässige Visitation des kirchlichen Unterrichts in den Kirchgemeinden sind die örtlichen Kirchenräte verantwortlich. Der kantonale Kirchenrat erlässt dazu ein Reglement.
+<sup>1</sup> Für die regelmässige Visitation des Unterrichts in den Kirchgemeinden sind die örtlichen Kirchenräte verantwortlich. Der kantonale Kirchenrat erlässt dazu ein Reglement.
 
 #### 1.2.2. Religionsunterricht
 
 ##### Art. 68 Umfang <a id="art-68"></a>
 
-<sup>1</sup> Der kirchliche Unterricht wird während fünf Jahren zwischen dem 2. und 8. Schuljahr erteilt.
+<sup>1</sup> Der Unterricht beginnt einheitlich mit dem 1. Schuljahr und dauert bis und mit 1. Klasse Sekundarstufe I, und zwar wie folgt: 1. bis 4. Klasse: je 40 Lektionen pro Jahr; 5. und 6. Klasse: je 20 Lektionen pro Jahr; 1. Klasse Sekundarstufe I: 40 Lektionen pro Jahr.
 
 ##### Art. 69 Aufgabe <a id="art-69"></a>
 
-<sup>1</sup> Der kirchliche Unterricht in den ersten drei Jahren soll das Kind mit dem kirchlichen Leben und den biblischen Geschichten vertraut machen.
+<sup>1</sup> Der Unterricht soll das Kind mit dem kirchlichen Leben und den biblischen Geschichten vertraut machen und vermittelt Kenntnisse aus der Bibel, der Kirchen- und Religionsgeschichte. Er nimmt dabei auf Lebensfragen Bezug. Die Inhalte sind so darzubieten, dass die altersspezifischen Bedürfnisse der Kinder Beachtung finden.
 
-<sup>2</sup> Der kirchliche Unterricht in den letzten beiden Jahren vermittelt Kenntnisse aus der Bibel, der Kirchen- und Religionsgeschichte. Er nimmt dabei auf Lebensfragen Bezug. Die Inhalte sind so darzubieten, dass die altersspezifischen Bedürfnisse der Jugendlichen Beachtung finden.
+<sup>2</sup> …
 
 ##### Art. 70 Organisation <a id="art-70"></a>
 
-<sup>1</sup> Der Unterricht umfasst pro Unterrichtsjahr insgesamt 40 Lektionen. Er soll wenn möglich innerhalb des Stundenplanes der Schule erteilt werden.
+<sup>1</sup> …
 
-<sup>2</sup> Der Unterricht wird von einem Pfarrer, einer Pfarrerin oder einer anderen, speziell ausgebildeten Person erteilt.
+<sup>2</sup> Der Unterricht wird von einer Pfarrperson oder einer anderen, speziell ausgebildeten Person erteilt.
 
 <sup>3</sup> Der Unterrichtsstoff wird in einem Lehrplan festgelegt.
 
-<sup>4</sup> Kirchgemeinden, die Teile des Unterrichtspensums in anderer Form und ausserhalb des schulischen Rahmens erfüllen wollen, haben dem kantonalen Kirchenrat vorgängig ein Konzept zur Genehmigung vorzulegen. Die Kriterien, denen dieses Konzept zu genügen hat, werden in einem Reglement festgelegt.
+<sup>4</sup> Der Unterricht kann in Einzel- oder Doppellektionen sowie im Rahmen von Projekten und Lagern durchgeführt werden.
+
+<sup>5</sup> Kann der Unterricht, insbesondere bei Projektarbeit, nicht besucht werden, so ist dieser in geeigneter Form, eventuell in einer anderen Kirchgemeinde, zu kompensieren.
 
 ##### Art. 71 Fachliche Begleitung <a id="art-71"></a>
 
-<sup>1</sup> Der kantonale Kirchenrat beauftragt eine fachlich ausgewiesene Person mit der Beratung und Begleitung der Kirchgemeinden im Umgang mit neuen Organisations- und Gestaltungsformen sowie mit den Fragen der Koordination.
+<sup>1</sup> Der kantonale Kirchenrat berät und begleitet die Kirchgemeinden bei Organisations- und Gestaltungsformen sowie bei Fragen der Koordination.
 
 #### 1.2.3. Konfirmandenunterricht und Konfirmation
 
@@ -447,7 +449,7 @@ Vom 24.01.1991 (Stand 18.11.2010)
 
 ###### Art. 72 Aufgabe <a id="art-72"></a>
 
-<sup>1</sup> Der Konfirmandenunterricht führt in ein tieferes Verständnis des gelebten Glaubens ein. Er fördert den Sinn für Gemeinschaft, macht Mut zum Glauben und Beten und schafft Gelegenheit zu helfendem Handeln. Er begleitet die Jugendlichen in einer wichtigen Lebensphase.
+<sup>1</sup> Der Konfirmandenunterricht führt in ein tieferes Verständnis des gelebten Glaubens ein. Er fördert den Sinn für Gemeinschaft, macht Mut zum Glauben und Beten und schafft Gelegenheit zu helfendem Handeln.
 
 ###### Art. 73 Dauer und Pensum <a id="art-73"></a>
 
@@ -488,12 +490,12 @@ Vom 24.01.1991 (Stand 18.11.2010)
 <sup>1</sup> Voraussetzungen zur Konfirmation sind:
 
 - a. in der Regel die Taufe;
-- b. Besuch des kirchlichen Unterrichts während fünf Jahren zwischen dem 2. und 8. Schuljahr oder einer entsprechenden kirchlichen Unterweisung;
+- b. Besuch des kirchlichen Unterrichts oder einer entsprechenden kirchlichen Unterweisung;
 - c. Besuch von Jugendgottesdiensten;
 - d. Besuch des Konfirmandenunterrichts;
 - e. Besuch gottesdienstlicher Feiern und anderer kirchlicher Veranstaltungen während des Konfirmandenjahres.
 
-<sup>2</sup> Der obligatorische Umfang des Besuchs von Veranstaltungen nach den Buchstaben c–e wird durch ein Reglement des kantonalen Kirchenrates in Absprache mit dem Pfarrkonvent und den Präsidien der örtlichen Kirchgemeinden bestimmt.
+<sup>2</sup> Der obligatorische Umfang des Besuchs von Veranstaltungen nach den Buchstaben c–e wird durch ein Reglement des kantonalen Kirchenrates in Absprache mit dem Pfarrkonvent und den Präsidien der Kirchenräte bestimmt.
 
 ###### Art. 81 Fehlende Taufe <a id="art-81"></a>
 
@@ -1680,6 +1682,8 @@ Vom 24.01.1991 (Stand 18.11.2010)
 
 <sup>1</sup> Diese Kirchenordnung tritt mit der Genehmigung durch die Synode und nach unbenütztem Ablauf der Referendumsfrist, beziehungsweise nach Gutheissung durch die Aktivbürgerschaft, in Kraft. Sie ersetzt die Kirchenordnung von 1950. Mit ihrem Inkrafttreten werden alle dazu in Widerspruch stehenden kirchlichen Erlasse aufgehoben.
 
+Übergangsbestimmung zu dem an der Herbst-Synode 2011 beschlossenen Unterrichtskonzept: Einführung Schuljahr 2012/2013; gültig für in die 1. Klasse Eintretende; Unterrichtsbeginn Basisstufe im 3. Jahr.
+
 SBE IV/6 415
 
 ## Änderungstabelle - Nach Beschluss
@@ -1764,3 +1768,16 @@ SBE IV/6 415
 | 03.06.2010 | 03.06.2010 | Art. 217 Abs. 3, n. | geändert | - |
 | 03.06.2010 | 03.06.2010 | Art. 218b | eingefügt | - |
 | 18.11.2010 | 18.11.2010 | Art. 182b | eingefügt | - |
+| 17.11.2011 | 17.11.2011 | Art. 20 Abs. 1 | geändert | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 67 Abs. 1 | geändert | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 68 Abs. 1 | geändert | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 69 Abs. 1 | geändert | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 69 Abs. 2 | aufgehoben | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 70 Abs. 1 | aufgehoben | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 70 Abs. 2 | geändert | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 70 Abs. 4 | geändert | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 70 Abs. 5 | eingefügt | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 71 Abs. 1 | geändert | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 72 Abs. 1 | geändert | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 80 Abs. 1, b. | geändert | SBE 2013 31 |
+| 17.11.2011 | 17.11.2011 | Art. 80 Abs. 2 | geändert | SBE 2013 31 |
