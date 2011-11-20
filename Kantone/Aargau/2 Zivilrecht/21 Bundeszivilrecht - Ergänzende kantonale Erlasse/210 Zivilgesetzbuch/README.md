@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [210.113](210.113%20Verordnung%20%C3%BCber%20die%20Stiftungsaufsicht.md) | Verordnung über die Stiftungsaufsicht |  | 2003-01-01 | 2003-01-01 |
 | [210.117](210.117%20%C3%9Cbergangsverordnung%20zur%20BVG-%20und%20Stiftungsaufsicht%20im%20Kanton%20Aargau.md) | Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau |  | 2011-08-01 | 2011-08-01 |
 | [210.118](210.118%20Gesch%C3%A4ftsreglement%20der%20BVG-%20und%20Stiftungsaufsicht%20Aargau%20%28Gesch%C3%A4ftsreglement%20BVSA%29.md) | Geschäftsreglement der BVG- und Stiftungsaufsicht Aargau | Geschäftsreglement BVSA | 2011-11-21 | 2011-11-21 ([AG 2012/1-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/10/pdf_file)) |
+| [210.119](210.119%20Personalreglement%20der%20BVG-%20und%20Stiftungsaufsicht%20Aargau%20%28Personalreglement%20BVSA%29.md) | Personalreglement der BVG- und Stiftungsaufsicht Aargau | Personalreglement BVSA | 2011-11-21 | 2011-11-21 ([AG 2012/1-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/12/pdf_file)) |
 | [210.121](210.121%20Verordnung%20%C3%BCber%20die%20Adoption%20%28Adoptionsverordnung%2C%20AdV%29.md) | Verordnung über die Adoption | Adoptionsverordnung, AdV | 2005-09-01 | 2005-09-01 |
 | [210.122](210.122%20Verordnung%20%C3%BCber%20das%20Vormundschaftswesen.md) | Verordnung über das Vormundschaftswesen |  | 1994-07-01 | 2009-09-01 |
 | [210.152](210.152%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Miteigentum%20und%20das%20Stockwerkeigentum.md) | Verordnung zum Bundesgesetz über das Miteigentum und das Stockwerkeigentum |  | 1988-01-01 | 2011-01-01 |
