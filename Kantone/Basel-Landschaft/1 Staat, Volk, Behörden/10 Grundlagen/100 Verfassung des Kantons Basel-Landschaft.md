@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2011-01-01"
+version_date: "2011-11-28"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -50,9 +50,7 @@ entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festi
 
 ### § 3 Interkantonale und regionale Zusammenarbeit <a id="art-3"></a>
 
-<sup>1</sup> Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Inter- 2
-
-esse liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
+<sup>1</sup> Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Inter-esse liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
 
 <sup>2</sup> Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
 
@@ -678,11 +676,11 @@ Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und Gese
 
 a. Staatsverträge, die der Volksabstimmung unterliegen,
 
-b. alle übrigen Staatsverträge, soweit nicht der Regierungsrat durch Gesetz zum endgültigen Abschluss ermächtigt ist.
+b. alle übrigen Staatsverträge, soweit nicht der Regierungsrat durch Gesetz zum endgültigen Abschluss ermächtigt ist. 17
 
-<sup>2</sup> Erfordern Staatsverträge Verfassungs- oder Gesetzesänderungen, so nimmt der Landrat diese gleichzeitig mit der Genehmigung vor. 17
+Erfordern Staatsverträge Verfassungs- oder Gesetzesänderungen, so nimmt der Landrat diese gleichzeitig mit der Genehmigung vor.
 
-Er kann bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmigung unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den Vertragsverhandlungen begleitend beraten.
+<sup>3</sup> Er kann bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmigung unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den Vertragsverhandlungen begleitend beraten.
 
 #### § 65 Planung <a id="art-65"></a>
 
@@ -1400,15 +1398,25 @@ c. das selbstgenutzte Wohnungseigentum.
 
 <sup>3</sup> Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämpfen.
 
-### § 134 Finanzausgleich und Steueranteile der Gemeinden <a id="art-134"></a>
+### § 133a[^art_133a-1] Einfaches, leicht verständliches und nachvollziehbares <a id="art-133a"></a>
+
+[^art_133a-1]: Ergänzung vom 27. Januar 2011 (GS 37.720), in Kraft seit 28. November 2011.
+
+### Steuergesetz
+
+<sup>1</sup> Das Steuergesetz ist einfach, leicht verständlich und nachvollziehbar auszugestalten. Das Ausfüllen der Steuererklärung soll wenig Zeit und ihre Überprüfung wenig Kontrollaufwand erfordern.
+
+<sup>2</sup> Die Kantonsbehörden setzen sich für eine Vereinfachung der Bundesgesetzgebung im Sinne von Absatz 1 ein.
+
+#### § 134 Finanzausgleich und Steueranteile der Gemeinden <a id="art-134"></a>
 
 <sup>1</sup> Der Kanton stellt den Finanzausgleich sicher.
 
 <sup>2</sup> Durch den Finanzausgleich sollen ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Gemeinden erreicht werden.
 
-### § 135 Gesetzesgrundlage <a id="art-135"></a>
+#### § 135 Gesetzesgrundlage <a id="art-135"></a>
 
-Das Gesetz regelt die Grundzüge des Finanzhaushaltes, der Abgabenerhebung und des Finanzausgleichs. Es legt die Anteile der Gemeinden am Ertrag der kantonalen Steuern fest.
+Das Gesetz regelt die Grundzüge des Finanzhaushaltes, der Abgabenerhebung und des Finanzausgleichs. Es legt die Anteile der Gemeinden am Ertrag der kantonalen Steuern fest. 34
 
 ## Achter Abschnitt: Staat und Kirchen
 
@@ -1418,7 +1426,7 @@ Das Gesetz regelt die Grundzüge des Finanzhaushaltes, der Abgabenerhebung und d
 
 <sup>2</sup> Sie sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
 
-<sup>3</sup> Andere Religionsgemeinschaften können die kantonale Anerkennung erlangen. Das Gesetz regelt Voraussetzungen, Inhalt und Verfahren. 34
+<sup>3</sup> Andere Religionsgemeinschaften können die kantonale Anerkennung erlangen. Das Gesetz regelt Voraussetzungen, Inhalt und Verfahren.
 
 ### § 137 Selbständigkeit der Landeskirchen <a id="art-137"></a>
 
@@ -1446,17 +1454,17 @@ Das Gesetz regelt die Grundzüge des Finanzhaushaltes, der Abgabenerhebung und d
 
 <sup>1</sup> Die Kirchgemeinden erheben von den Angehörigen ihrer Konfession für die Erfüllung ihrer Aufgaben Kirchensteuern nach den Bestimmungen des Gesetzes und der Kirchenverfassung. Die Landeskirchen regeln den Finanzausgleich zwischen ihren Kirchgemeinden.
 
-<sup>2</sup> Der Ertrag der von den juristischen Personen erhobenen kantonalen Kirchensteuern wird an die Landeskirchen entsprechend der Zahl ihrer Kirchenglieder verteilt.
+<sup>2</sup> Der Ertrag der von den juristischen Personen erhobenen kantonalen Kirchensteuern wird an die Landeskirchen entsprechend der Zahl ihrer Kirchenglieder verteilt. 35
 
-<sup>3</sup> Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Gesetzes.
+Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Gesetzes.
 
 ### § 141 Rechtspflege <a id="art-141"></a>
 
 <sup>1</sup> Die Landeskirchen richten eine Instanz zur Beurteilung streitiger Rechtsverhältnisse und Erlasse ein. Diese kann von Kirchengliedern und Kirchgemeinden angerufen werden.
 
-Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz gestatten oder vorschreiben. 35
+<sup>2</sup> Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz gestatten oder vorschreiben.
 
-Erlasse und letztinstanzliche Entscheide der Landeskirchen können durch Kirchenglieder und Kirchgemeinden beim Verwaltungsgericht angefochten werden.
+<sup>3</sup> Erlasse und letztinstanzliche Entscheide der Landeskirchen können durch Kirchenglieder und Kirchgemeinden beim Verwaltungsgericht angefochten werden.
 
 <sup>4</sup> Das Verwaltungsgericht überprüft die Übereinstimmung des angefochtenen Akts mit Bundesrecht, kantonalem Recht und, sofern es die Kirchenverfassung vorsieht, mit dem landeskirchlichen Recht.
 
@@ -1480,13 +1488,13 @@ Die römisch-katholische Bevölkerung des Kantons gehört dem Bistum Basel an. D
 
 <sup>3</sup> Die total revidierte Verfassung kann als Ganzes oder in Teilen, gleichzeitig oder zeitlich gestaffelt, vorgelegt werden.
 
-<sup>4</sup> Wird ein Entwurf vom Volk abgelehnt, so hat der Verfassungsrat einen zweiten Entwurf vorzulegen. Wird auch dieser abgelehnt, so gilt die Totalrevision als gescheitert.
+<sup>4</sup> Wird ein Entwurf vom Volk abgelehnt, so hat der Verfassungsrat einen zweiten Entwurf vorzulegen. Wird auch dieser abgelehnt, so gilt die Totalrevision als gescheitert. 36
 
 ### § 145 Teilrevision <a id="art-145"></a>
 
 <sup>1</sup> Die Teilrevision kann eine einzelne Bestimmung oder mehrere sachlich zusammenhängende Bestimmungen betreffen.
 
-<sup>2</sup> Beschliesst der Landrat eine Teilrevision oder stimmt er einem Volks- oder Gemeindebegehren auf Teilrevision zu, so kann er diesen Beschluss dem Volk zur Abstimmung unterbreiten. 36
+<sup>2</sup> Beschliesst der Landrat eine Teilrevision oder stimmt er einem Volks- oder Gemeindebegehren auf Teilrevision zu, so kann er diesen Beschluss dem Volk zur Abstimmung unterbreiten.
 
 ## Zehnter Abschnitt: Übergangsbestimmungen
 
@@ -1523,11 +1531,11 @@ Wird ein Begehren auf Volksabstimmung nach altem Recht gestellt, so beträgt die
 
 #### § 151 Mitwirkung der Gemeinden <a id="art-151"></a>
 
-Bis zum Erlass gesetzlicher Bestimmungen gilt folgende Regelung:
+Bis zum Erlass gesetzlicher Bestimmungen gilt folgende Regelung: 37
 
 a. Gemeindebegehren gemäss § 49 Absatz 1 werden durch die Gemeindeversammlung bzw. durch den Einwohnerrat gestellt. Diese Beschlüsse unterstehen dem Referendum nicht.
 
-b. Das Recht der Gemeinden, gemäss § 49 Absatz 3 angehört zu werden, nimmt der Gemeinderat wahr. 37
+b. Das Recht der Gemeinden, gemäss § 49 Absatz 3 angehört zu werden, nimmt der Gemeinderat wahr.
 
 #### § 152 Behörden und Beamte <a id="art-152"></a>
 
@@ -1567,7 +1575,9 @@ b. Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
 
 #### § 157[^art_157-1] Amtsperiode des Verfahrensgerichts in Strafsachen <a id="art-157"></a>
 
-Die Amtsperiode 2010-2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung[^art_157-2] abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
+Die Amtsperiode 2010-2014 des Präsidiums und der übrigen Mitglieder des 38
+
+Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung[^art_157-2] abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
 [^art_157-1]: Ergänzung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
 [^art_157-2]: SR 312.0
@@ -1592,6 +1602,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 27.01.2011 | 37.720 | 28.11.2011 | wg. einfaches Steuergesetz |
 | 23.09.2010 | 37.278 | 01.01.2011 | wg. G Polizei (Gewalt und Sport) |
 | 12.03.2009 | 37.112 | 01.01.2011 | wg. EG StPO |
 | 02.11.2006 | 36.107 | 01.06.2007 |
@@ -1607,12 +1618,12 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 | 12.03.1998 | 33.749 | 01.01.2000 | LRV 1997-088 |
 | 25.09.1997 | 32.1032 | 01.04.1998 | LRV 1997-078 |
 | 30.03.1992 | 31.322 | 06.12.1992 | Landratsprotokoll nicht elektronisch |
+
+40
+
 | 19.10.1989 | 31.488 | 01.01.1994 | LRV 1989-039 |
-
-39
-
-| 05.12.1988 | 30.102 | 01.07.1989 | LRV 1988-156 |
 |---|---|---|---|
+| 05.12.1988 | 30.102 | 01.07.1989 | LRV 1988-156 |
 | 21.03.1988 | 30.92 | 01.11.1989 |
 
 <sup>1</sup> GS 21.470, SGS 271
