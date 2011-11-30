@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2003-07-01 | 2007-08-01 |
 | [414.410](414.410%20Hochschulordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Hochschulordnung der Pädagogischen Hochschule Zürich |  | 2008-07-01 | 2008-07-01 |
+| [414.410.1](414.410.1%20Weisung%20zu%20den%20Professuren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu den Professuren an der Pädagogischen Hochschule Zürich |  | 2011-12-01 | 2011-12-01 |
 | [414.410.2](414.410.2%20Weisung%20zum%20Umgang%20mit%20geistigem%20Eigentum%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich |  | 2008-06-01 | 2008-09-01 |
 | [414.410.5](414.410.5%20Weisung%20%C3%BCber%20Drittmittel%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung über Drittmittel an der Pädagogischen Hochschule Zürich |  | 2011-10-01 | 2011-10-01 |
 | [414.411.9](414.411.9%20Weisung%20zur%20Vermietung%20von%20R%C3%A4umen%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zur Vermietung von Räumen der Pädagogischen Hochschule Zürich |  | 2003-01-01 | 2007-12-01 |
