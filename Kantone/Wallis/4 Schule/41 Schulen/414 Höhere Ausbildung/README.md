@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.3](414.3%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1999-03-01 | 1999-03-01 |
+| [414.3](414.3%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1999-03-01 | 2011-12-01 |
 | [414.30](414.30%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2002-10-21 | 2002-10-21 |
 | [414.71](414.71%20Interkantonale%20Fachhochschulvereinbarung%20ab%202005%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung ab 2005 | FHV | 2005-01-01 | 2005-01-01 |
 | [414.72](414.72%20Gesetz%20%C3%BCber%20den%20Beitritt%20zum%20interkantonalen%20Konkordat%20zur%20Schaffung%20der%20Fachhochschule%20Westschweiz.md) | Gesetz über den Beitritt zum interkantonalen Konkordat zur Schaffung der Fachhochschule Westschweiz |  | 1998-10-01 | 1998-10-01 |
