@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,3 @@
 | [614.175.61](614.175.61%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-12-18 | 1986-12-18 |
 | [614.175.611](614.175.611%20Verordnung%20zur%20Vereinbarung%20mit%20Frankreich%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Verordnung zur Vereinbarung zwischen der Schweiz und Frankreich über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 2011-12-01 | 2011-12-01 ([SO GS 2011, 37](https://bgs.so.ch/api/de/change_documents/file_dictionaries/784/pdf_file)) |
 | [614.175.62](614.175.62%20Genehmigung%20der%20Schweizerisch-franz%C3%B6sischen%20Vereinbarung%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Genehmigung der Schweizerisch-französischen Vereinbarung über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-12-18 | 1986-12-18 |
-| [614.175.63](614.175.63%20Verordnung%20%C3%BCber%20die%20Verteilung%20der%20von%20Frankreich%20in%20Anwendung%20der%20Grenzg%C3%A4ngervereinbarung%E2%80%A6.md) | Verordnung über die Verteilung der von Frankreich in Anwendung der Grenzgängervereinbarung geleisteten Ausgleichszahlungen |  | 1987-10-08 | 1987-10-08 |
