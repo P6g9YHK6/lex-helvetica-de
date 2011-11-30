@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [710.33](710.33%20Verordnung%20%C3%BCber%20%C3%84nderungen%20des%20kantonalen%20Richtplans.md) | Verordnung über Änderungen des kantonalen Richtplans |  | 2008-04-01 | 2008-04-01 |
 | [710.34](710.34%20Verordnung%20zur%20%C3%84nderung%20des%20kantonalen%20Richtplans.md) | Verordnung zur Änderung des kantonalen Richtplans |  | 2010-01-01 | 2010-01-01 |
 | [710.35](710.35%20Verordnung%20%C3%BCber%20%C3%84nderungen%20des%20kantonalen%20Richtplans.md) | Verordnung über Änderungen des kantonalen Richtplans |  | 2011-05-03 | 2011-05-03 |
+| [710.36](710.36%20Verordnung%20zur%20%C3%84nderung%20des%20kantonalen%20Richtplans.md) | Verordnung zur Änderung des kantonalen Richtplans |  | 2011-12-01 | 2011-12-01 |
 | [710.7](710.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2010-01-01 | 2010-01-01 ([FR 2008_095](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/995/pdf_file)) |
