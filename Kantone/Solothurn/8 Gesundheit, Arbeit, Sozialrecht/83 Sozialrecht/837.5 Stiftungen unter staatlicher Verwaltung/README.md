@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [837.511](837.511%20Verordnung%20%C3%BCber%20die%20Stiftung%20All%C3%A9mandi.md) | Verordnung über die Stiftung Allémandi |  | 1893-07-18 | 1893-07-18 |
 | [837.531](837.531%20Verwaltungsreglement%20Adolf-Schl%C3%A4fli-Fonds.md) | Verwaltungsreglement Adolf-Schläfli-Fonds |  | 1982-04-19 | 2001-07-01 |
 | [837.532](837.532%20Verwaltungsreglement%20Olga%20Ziegler-Fonds.md) | Verwaltungsreglement Olga Ziegler-Fonds |  | 2004-01-01 | 2004-01-01 ([SO GS 98, 323](https://bgs.so.ch/api/de/change_documents/file_dictionaries/185/pdf_file)) |
 | [837.533](837.533%20Verwaltungsreglement%20Verwendung%20Alkoholzehntel.md) | Verwaltungsreglement Verwendung Alkoholzehntel |  | 2010-01-01 | 2010-01-01 ([SO GS 104, 139](https://bgs.so.ch/api/de/change_documents/file_dictionaries/657/pdf_file)) |
