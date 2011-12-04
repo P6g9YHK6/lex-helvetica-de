@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [173.41](173.41%20Bundesgesetz%20%C3%BCber%20das%20Bundespatentgericht%20%28Patentgerichtsgesetz%2C%20PatGG%29.md) | Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG) | PatGG | 2010-03-01 | 2010-03-01 ([AS 2010 513](https://fedlex.data.admin.ch/eli/oc/2010/72)) |
+| [173.41](173.41%20Bundesgesetz%20%C3%BCber%20das%20Bundespatentgericht%20%28Patentgerichtsgesetz%2C%20PatGG%29.md) | Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG) | PatGG | 2010-03-01 | 2011-12-05 ([AS 2011 4627](https://fedlex.data.admin.ch/eli/oc/2011/663)) |
 | [173.411](173.411%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Richter%20und%20Richterinnen%20am%E2%80%A6%20%28Patentrichterverordnung%29.md) | Verordnung der Bundesversammlung über die Richter und Richterinnen am Bundespatentgericht (Patentrichterverordnung) |  | 2010-03-01 | 2010-03-01 ([AS 2010 529](https://fedlex.data.admin.ch/eli/oc/2010/73)) |
