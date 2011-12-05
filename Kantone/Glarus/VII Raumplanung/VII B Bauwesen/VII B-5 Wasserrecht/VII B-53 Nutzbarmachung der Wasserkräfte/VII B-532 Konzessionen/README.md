@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [VII B/532/16](VII%20B-532-16%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20L%C3%B6ntsch%20unterhalb%20des%20NOK-Kraftwerkes%20am%20L%C3%B6ntsch%20bis%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkraft des Löntsch unterhalb des NOK-Kraftwerkes am Löntsch bis zur ehemaligen Wasserfassung des Dorfbaches Netstal |  | 2006-04-26 | 2006-04-26 |
 | [VII B/532/17](VII%20B-532-17%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Ennendaner%20Dorfbaches%20in%20der%20Bleiche%20Ennenda.md) | Konzession für die Ausnützung der Wasserkraft des Ennendaner Dorfbaches in der Bleiche Ennenda |  | 2008-07-03 | 2008-07-03 |
 | [VII B/532/18](VII%20B-532-18%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20am%20Sernf%20zwischen%20dem%20%C3%84schen%20in%20Elm%20und%20dem%20oberen%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte am Sernf zwischen dem Äschen in Elm und dem oberen Erlen in Matt |  | 2008-08-27 | 2008-08-27 |
+| [VII B/532/19](VII%20B-532-19%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Linth%20in%20Mitl%C3%B6di%E2%80%A6%20%28Seidendruckerei%29.md) | Konzession für die Ausnützung der Wasserkraft der Linth in Mitlödi zwischen der Ennetlinthbrücke und dem Linthkrumm (Seidendruckerei) |  | 2011-12-06 | 2011-12-06 |
 | [VII B/532/2](VII%20B-532-2%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Sernf%20zwischen%20dem%20Bahnhof%20Engi-Vorderdorf%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des Sernf zwischen dem Bahnhof Engi-Vorderdorf und der Wassergerechtigkeit der Textil AG, vormals J. Paravicini, in Schwanden |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/4](VII%20B-532-4%20Konzessionserteilung%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Luchsingerbaches.md) | Konzessionserteilung zur Ausnützung der Wasserkraft des Luchsingerbaches |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/5](VII%20B-532-5%20Erteilung%20einer%20Nachkonzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Luchsingerbaches%20%286.2.2013%29.md) | Erteilung einer Nachkonzession zur Ausnützung der Wasserkräfte des Luchsingerbaches | 6.2.2013 | 2003-09-24 | 2003-09-24 |
