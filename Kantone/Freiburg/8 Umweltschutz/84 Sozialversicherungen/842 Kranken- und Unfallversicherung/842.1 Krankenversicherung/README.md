@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [842.1.18](842.1.18%20Beschluss%20%C3%BCber%20den%20%C3%84rzte-Rahmentarif.md) | Beschluss über den Ärzte-Rahmentarif |  | 1998-01-01 | 1998-01-01 ([FR BL/AGS 1998 f 177 / d 176](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9935/pdf_file)) |
 | [842.1.33](842.1.33%20Beschluss%20%C3%BCber%20die%20Registrierung%20der%20Ausstandsmeldungen%20in%20der%20Krankenversicherung.md) | Beschluss über die Registrierung der Ausstandsmeldungen in der Krankenversicherung |  | 2003-01-01 | 2003-01-01 |
 | [842.1.4](842.1.4%20Gesetz%20%C3%BCber%20die%20Aufl%C3%B6sung%20der%20Sch%C3%BClerkrankenkasse%20des%20Kantons%20Freiburg.md) | Gesetz über die Auflösung der Schülerkrankenkasse des Kantons Freiburg |  | 1994-01-01 | 1994-01-01 ([FR BL/AGS 1993 f 429 / d 432](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9943/pdf_file)) |
-| [842.1.58](842.1.58%20Beteiligung%20des%20Staates%20an%20den%20Kosten%20der%20Krankenversicherung%20f%C3%BCr%20die%20mit%20Polizeigewalt%E2%80%A6.md) | Beteiligung des Staates an den Kosten der Krankenversicherung für die mit Polizeigewalt ausgestatteten Beamten |  | 2006-05-11 | 2006-05-11 |
 | [842.1.61](842.1.61%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20der%20Direktion%20f%C3%BCr%20Gesundheit%20und%20Soziales%20f%C3%BCr%20die%20Regelung%E2%80%A6.md) | Beschluss über die Zuständigkeit der Direktion für Gesundheit und Soziales für die Regelung des Verfahrens für die finanzielle Beteiligung des Kantons Freiburg an den Behandlungskosten bei einem ausserkantonalen Spitalaufenthalt |  | 2003-01-01 | 2003-01-01 |
 | [842.1.611](842.1.611%20Verordnung%20GSD%20%C3%BCber%20die%20finanzielle%20Beteiligung%20des%20Staates%20an%20ausserkantonalen%20Spitalaufenthalten.md) | Verordnung GSD über die finanzielle Beteiligung des Staates an ausserkantonalen Spitalaufenthalten |  | 2005-01-01 | 2011-07-01 ([FR 2011_064](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3129/pdf_file)) |
 | [842.1.72](842.1.72%20Beschluss%20%C3%BCber%20die%20Einziehung%20der%20Beitr%C3%A4ge%20von%20Asylbewerbern%20und%20vorl%C3%A4ufig%20aufgenommenen%20Personen%E2%80%A6.md) | Beschluss über die Einziehung der Beiträge von Asylbewerbern und vorläufig aufgenommenen Personen an die Kosten für ihre Unterbringung und für ihre obligatorische Krankenversicherung |  | 1996-07-01 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |
