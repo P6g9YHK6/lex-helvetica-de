@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,4 @@
 | [822.0.21](822.0.21%20Verordnung%20%C3%BCber%20die%20Liste%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user.md) | Verordnung über die Liste der Spitäler und Geburtshäuser |  | 2005-08-01 | 2008-04-01 ([FR 2008_037](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/829/pdf_file)) |
 | [822.0.22](822.0.22%20Verordnung%20%C3%BCber%20die%20Liste%20der%20Spit%C3%A4ler%20ausserhalb%20des%20Kantons%20Freiburg.md) | Verordnung über die Liste der Spitäler ausserhalb des Kantons Freiburg |  | 2005-01-01 | 2005-01-01 |
 | [822.0.42](822.0.42%20Beschluss%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Assistenz%C3%A4rztinnen%20und%20-%C3%A4rzte%20der%20kantonalen%20Spit%C3%A4ler%E2%80%A6.md) | Beschluss über das Dienstverhältnis der Assistenzärztinnen und -ärzte der kantonalen Spitäler und Dienste |  | 2003-01-01 | 2007-01-01 |
-| [822.0.5](822.0.5%20Altersheime.md) | Altersheime |  | 2006-05-11 | 2006-05-11 |
-| [822.0.62](822.0.62%20Steuerliche%20Auswirkungen%20der%20Einf%C3%BChrung%20des%20Freiburger%20Spitalnetzes.md) | Steuerliche Auswirkungen der Einführung des Freiburger Spitalnetzes |  | 2007-02-13 | 2007-02-13 |
 | [822.0.7](822.0.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20Interkantonale%20Spital%20der%20Broye%20%28HIB%29%20Waadt%20-%20Freiburg.md) | Interkantonale Vereinbarung über das Interkantonale Spital der Broye (HIB) Waadt - Freiburg |  | 1999-04-01 | 1999-04-01 |
-| [822.0.9](822.0.9%20KVG-Tarife%20und%20-Vereinbarungen.md) | KVG-Tarife und -Vereinbarungen |  | 2006-05-11 | 2006-05-11 |
