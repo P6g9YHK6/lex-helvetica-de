@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -23,4 +23,3 @@
 | [631.421](631.421%20Verordnung%20FIND%20%C3%BCber%20den%20Abzug%20der%20Kosten%20bei%20Privatliegenschaften%20und%20der%20Investitionen%E2%80%A6.md) | Verordnung FIND über den Abzug der Kosten bei Privatliegenschaften und der Investitionen, die dem Energiesparen und dem Umweltschutz dienen, sowie der Kosten für die Restaurationsarbeiten an unbeweglichen Kulturgütern |  | 2001-01-01 | 2010-01-01 ([FR 2010_010](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/91/pdf_file)) |
 | [631.48](631.48%20Verordnung%20%C3%BCber%20den%20Abzug%20der%20Kranken-%20und%20Unfallversicherungspr%C3%A4mien.md) | Verordnung über den Abzug der Kranken- und Unfallversicherungsprämien |  | 2006-01-01 | 2011-01-01 ([FR 2010_113](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/481/pdf_file)) |
 | [631.62](631.62%20Verordnung%20%C3%BCber%20die%20steuerlichen%20Auswirkungen%20der%20Einf%C3%BChrung%20des%20Freiburger%20Spitalnetzes.md) | Verordnung über die steuerlichen Auswirkungen der Einführung des Freiburger Spitalnetzes |  | 2007-01-01 | 2007-01-01 ([FR 2006_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1673/pdf_file)) |
-| [631.8](631.8%20Steuerbeg%C3%BCnstigungen%20f%C3%BCr%20die%20Bildung%20von%20Arbeitsbeschaffungsreserven.md) | Steuerbegünstigungen für die Bildung von Arbeitsbeschaffungsreserven |  | 2006-05-12 | 2006-05-12 |
