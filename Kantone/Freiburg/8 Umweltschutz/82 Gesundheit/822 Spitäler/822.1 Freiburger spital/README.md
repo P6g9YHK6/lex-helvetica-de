@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,3 @@
 |---|---|---|---|---|
 | [822.1.16](822.1.16%20Beschluss%20zur%20Genehmigung%20der%20Vereinbarung%20zwischen%20dem%20Kantonalverband%20freiburgischer%E2%80%A6.md) | Beschluss zur Genehmigung der Vereinbarung zwischen dem Kantonalverband freiburgischer Krankenversicherer und dem Kantonsspital |  | 1998-01-01 | 1998-01-01 |
 | [822.1.34](822.1.34%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20wissenschaftlichem%20Urlaub%20am%20Kantonsspital.md) | Reglement über die Gewährung von wissenschaftlichem Urlaub am Kantonsspital |  | 2003-01-01 | 2003-01-01 |
-| [822.1.82](822.1.82%20Zusammenschluss%20des%20Labors%20des%20Kantonsspitals%20und%20des%20kantonalen%20Instituts%20f%C3%BCr%20Hygiene%E2%80%A6.md) | Zusammenschluss des Labors des Kantonsspitals und des kantonalen Instituts für Hygiene und Mikrobiologie |  | 2006-05-12 | 2006-05-12 |
