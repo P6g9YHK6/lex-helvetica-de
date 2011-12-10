@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [421.100](421.100%20Gesetz%20betreffend%20die%20Allgemeine%20Gewerbeschule%20Basel%20%28AGS%20Basel%29%20und%20die%20Schule%E2%80%A6%20%28SfG%20Basel%29.md) | Gesetz betreffend die Allgemeine Gewerbeschule Basel (AGS Basel) und die Schule für Gestaltung Basel (SfG Basel) |  | 1987-10-04 | 2009-08-10 |
 | [421.110](421.110%20Schulordnung%20f%C3%BCr%20die%20Allgemeine%20Gewerbeschule%20Basel.md) | Schulordnung für die Allgemeine Gewerbeschule Basel |  | 2004-08-09 | 2004-08-09 |
-| [421.300](421.300%20Gesch%C3%A4ftsordnung%20der%20Kommission%20der%20Allgemeinen%20Gewerbeschule.md) | Geschäftsordnung der Kommission der Allgemeinen Gewerbeschule |  | 2000-07-01 | 2000-07-01 |
 | [421.500](421.500%20Grossratsbeschluss%20betreffend%20Errichtung%20einer%20Berufsmittelschule.md) | Grossratsbeschluss betreffend Errichtung einer Berufsmittelschule |  | 1971-02-11 | 1971-02-11 |
 | [421.600](421.600%20Ordnung%20betreffend%20Schweizerische%20Metallbautechnikerschule%20Basel%20%28Ordnung%20SMT%29.md) | Ordnung betreffend Schweizerische Metallbautechnikerschule Basel | Ordnung SMT | 2000-08-14 | 2000-08-14 |
 | [421.670](421.670%20Ordnung%20betreffend%20Technikerschule%20%28TS%29%20Hochbau.md) | Ordnung betreffend Technikerschule (TS) Hochbau |  | 1985-04-15 | 1985-04-15 |
