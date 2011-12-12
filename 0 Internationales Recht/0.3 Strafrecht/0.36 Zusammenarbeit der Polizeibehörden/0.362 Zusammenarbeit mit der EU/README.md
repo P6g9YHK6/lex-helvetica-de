@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
+![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
 
 ## Erlasse
 
@@ -64,3 +64,4 @@
 | [0.362.380.047](0.362.380.047%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282011%29.md) | Notenaustausch vom 4. Januar 2011 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 1211/2010 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-01-04 | 2011-01-04 ([AS 2011 525](https://fedlex.data.admin.ch/eli/oc/2011/77)) |
 | [0.362.380.048](0.362.380.048%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20des%20Beschlusses%202011-148-EU%E2%80%A6%20%282011%29.md) | Notenaustausch vom 31. März 2011 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Beschlusses 2011/148/EU zur Änderung der Entscheidung 2008/456/EG mit Durchführungsbestimmungen zum Aussengrenzenfonds (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-03-31 | 2011-03-31 ([AS 2011 1709](https://fedlex.data.admin.ch/eli/oc/2011/256)) |
 | [0.362.380.049](0.362.380.049%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282011%29.md) | Notenaustausch vom 16. Mai 2011 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 493/2011 zur Änderung der Verordnung (EG) Nr. 377/2004 zur Schaffung eines Netzes von Verbindungsbeamten für Einwanderungsfragen (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-05-16 | 2011-05-16 ([AS 2011 2341](https://fedlex.data.admin.ch/eli/oc/2011/328)) |
+| [0.362.380.050](0.362.380.050%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282011%29.md) | Notenaustausch vom 13. Dezember 2011 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 1168/2011 zur Änderung der Verordnung (EG) Nr. 2007/2004 zur Errichtung von FRONTEX (Weiterentwicklung des Schengen-Besitzstands) |  | 2011-12-13 | 2011-12-13 ([AS 2012 905](https://fedlex.data.admin.ch/eli/oc/2012/148)) |
