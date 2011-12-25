@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [713.121](713.121%20Bauverordnung.md) | Bauverordnung | BauV | 2011-09-01 | 2011-09-01 |
 | [713.125](713.125%20Verordnung%20%C3%BCber%20die%20vom%20Departement%20Bau%2C%20Verkehr%20und%20Umwelt%20f%C3%BCr%20Entscheide%20%C3%BCber%20Baugesuche%E2%80%A6%20%28GebV%20AfB%29.md) | Verordnung über die vom Departement Bau, Verkehr und Umwelt für Entscheide über Baugesuche zu erhebenden Gebühren | GebV AfB | 2005-09-01 | 2011-09-01 |
 | [713.130](713.130%20Grossratsbeschluss%20%C3%BCber%20den%20kantonalen%20Richtplan.md) | Grossratsbeschluss über den kantonalen Richtplan |  | 1997-02-17 | 2011-10-31 |
+| [713.140](713.140%20Grossratsbeschluss%20%C3%BCber%20den%20kantonalen%20Richtplan.md) | Grossratsbeschluss über den kantonalen Richtplan |  | 2011-12-26 | 2011-12-26 ([AG 2011/6-13](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/58/pdf_file)) |
 | [713.150](713.150%20Grossratsbeschluss%20%C3%BCber%20den%20kantonalen%20Nutzungsplan%20Durchgangsplatz%20Augsterstich%20%28Gemeinde%20Kaiseraugst%29.md) | Grossratsbeschluss über den kantonalen Nutzungsplan Durchgangsplatz Augsterstich | Gemeinde Kaiseraugst | 2003-12-11 | 2003-12-11 |
 | [713.510](713.510%20Dekret%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Raumplanung.md) | Dekret über die Beiträge an die Raumplanung |  | 2000-01-01 | 2010-01-01 |
