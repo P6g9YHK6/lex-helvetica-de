@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.811](814.811%20Verordnung%20des%20Regierungsrates%20zur%20Chemikaliengesetzgebung%20des%20Bundes%20%28CSSV%29.md) | Verordnung des Regierungsrates zur Chemikaliengesetzgebung des Bundes | CSSV | 1997-11-18 | 2007-01-01 |
+| [814.811](814.811%20Verordnung%20des%20Regierungsrates%20zur%20Chemikaliengesetzgebung%20des%20Bundes%20%28RRV%20ChemG%29.md) | Verordnung des Regierungsrates zur Chemikaliengesetzgebung des Bundes | RRV ChemG | 1997-11-18 | 2011-12-31 |
