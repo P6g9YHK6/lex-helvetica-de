@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -44,4 +44,3 @@
 | [817.190.4](817.190.4%20Schlachtgewichtsverordnung%20des%20EVD%20%28SGV%29.md) | Schlachtgewichtsverordnung des EVD (SGV) | SGV | 1995-07-01 | 2011-01-01 ([AS 2010 5511](https://fedlex.data.admin.ch/eli/oc/2010/788)) |
 | [817.45](817.45%20Verordnung%20%C3%BCber%20die%20Lebensmittelkontrolle%20in%20der%20Armee%20%28VLKA%29.md) | Verordnung vom 8. Dezember 1997 über die Lebensmittelkontrolle in der Armee (VLKA) | VLKA | 1998-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [817.451](817.451%20Verordnung%20%C3%BCber%20die%20Lebensmittel-Selbstkontrolle%20in%20der%20Armee%20und%20ihre%20%C3%9Cberpr%C3%BCfung.md) | Verordnung vom 22. Januar 1998 über die Lebensmittel-Selbstkontrolle in der Armee und ihre Überprüfung |  | 1998-02-01 | 1998-02-01 ([AS 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
-| [817.49](817.49%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Anforderungen%20an%20ausgewiesene%20Pilzfachleute%20%28Pilzfachleute-Verordnung%29.md) | Verordnung des EDI vom 26. Juni 1995 über die Anforderungen an ausgewiesene Pilzfachleute (Pilzfachleute-Verordnung) |  | 1995-07-01 | 2006-01-01 ([AS 2005 6641](https://fedlex.data.admin.ch/eli/oc/2005/817)) |
