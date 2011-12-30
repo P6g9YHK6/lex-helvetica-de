@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [611.105](611.105%20Verordnung%20%C3%BCber%20das%20Finanz-%2C%20Personal-%20und%20Leistungscontrolling.md) | Verordnung über das Finanz-, Personal- und Leistungscontrolling |  | 2005-08-01 | 2010-01-01 |
 | [611.5](611.5%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%20%28Rahmenvereinbarung%2C%20IRV%29.md) | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich | Rahmenvereinbarung, IRV | 2007-06-01 | 2007-06-01 |
 | [612.1](612.1%20Gesetz%20%C3%BCber%20die%20Ausgaben-%20und%20Schuldenbremse.md) | Gesetz über die Ausgaben- und Schuldenbremse |  | 2005-01-01 | 2005-01-01 |
+| [612.5](612.5%20Gesetz%20betreffend%20die%20Finanzierung%20der%20Infrastrukturgrossprojekte%20des%2021.%20Jahrhunderts.md) | Gesetz betreffend die Finanzierung der Infrastrukturgrossprojekte des 21. Jahrhunderts |  | 2011-12-31 | 2011-12-31 |
 | [613.100](613.100%20Verordnung%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28VIFA%29.md) | Verordnung über den interkommunalen Finanzausgleich | VIFA | 2005-07-01 | 2005-07-01 |
 | [614.100](614.100%20Reglement%20betreffend%20das%20kantonale%20Finanzinspektorat%20%28RKFI%29.md) | Reglement betreffend das kantonale Finanzinspektorat | RKFI | 1995-09-29 | 1995-09-29 |
 | [616.1](616.1%20Subventionsgesetz%20%28SubG%29.md) | Subventionsgesetz | SubG | 1996-05-01 | 2011-01-01 |
