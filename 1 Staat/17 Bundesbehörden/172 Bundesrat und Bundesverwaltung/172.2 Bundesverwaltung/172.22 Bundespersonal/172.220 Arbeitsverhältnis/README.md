@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -40,3 +40,4 @@
 | [172.220.141](172.220.141%20Verordnung%20%C3%BCber%20das%20parit%C3%A4tische%20Organ%20des%20Vorsorgewerks%20Bund%20%28VPOB%29.md) | Verordnung vom 2. Mai 2007 über das paritätische Organ des Vorsorgewerks Bund (VPOB) | VPOB | 2007-05-01 | 2008-07-01 ([AS 2008 2923](https://fedlex.data.admin.ch/eli/oc/2008/404)) |
 | [172.220.141.1](172.220.141.1%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%20Bund%20%28VRAB%29.md) | Vorsorgereglement vom 15. Juni 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund (VRAB) | VRAB | 2012-01-01 | 2012-01-01 ([AS 2012 1281](https://fedlex.data.admin.ch/eli/oc/2012/190)) |
 | [172.220.142](172.220.142%20Verordnung%20%C3%BCber%20das%20parit%C3%A4tische%20Organ%20des%20Vorsorgewerks%20ETH-Bereich%20%28VPO-ETH%2C%20VPO%20ETH%29.md) | Verordnung vom 4. Juli 2007 über das paritätische Organ des Vorsorgewerks ETH-Bereich (VPO-ETH) | VPO ETH | 2007-09-01 | 2009-01-01 ([AS 2008 2923](https://fedlex.data.admin.ch/eli/oc/2008/404)) |
+| [172.220.142.1](172.220.142.1%20Vorsorgereglement%20des%20Vorsorgewerks%20ETH-Bereich%20f%C3%BCr%20die%20Mitarbeiterinnen%20und%20Mitarbeiter%E2%80%A6%20%28VR-ETH%201%29.md) | Vorsorgereglement vom 3. Dezember 2007 des Vorsorgewerks ETH-Bereich für die Mitarbeiterinnen und Mitarbeiter des ETH-Bereichs (VR-ETH 1) | VR-ETH 1 | 2012-01-01 | 2012-01-01 ([AS 2012 1347](https://fedlex.data.admin.ch/eli/oc/2012/191)) |
