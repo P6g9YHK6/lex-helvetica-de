@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2009-01-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 611 Verordnung über den Finanzausgleich 
 
-## vom 3. Dezember 2002* (Stand 1. Januar 2009)
+## vom 3. Dezember 2002* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz 1, 12 Absatz 3, 13, 21 Absatz 4, 22 Absatz 3, 23 Absatz 3 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002[^vom_3_dezember_2002_stand_1_januar_2009-1] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz 1, 12 Absatz 3, 13, 21 Absatz 4, 22 Absatz 3, 23 Absatz 3 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002[^vom_3_dezember_2002_stand_1_januar_2012-1] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_3_dezember_2002_stand_1_januar_2009-1]: SRL Nr. 610 (G 2002 257)
+[^vom_3_dezember_2002_stand_1_januar_2012-1]: SRL Nr. 610 (G 2002 257)
 
 ## I. Grundlagen
 
@@ -29,7 +29,7 @@ beschliesst:
 
 2
 
-[^art_1-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
+[^art_1-1]: Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012 (G 2011 380). 
 
 ### § 2 <a id="art-2"></a>
 
@@ -53,9 +53,9 @@ Ressourcenpotenzial
 
 <sup>2</sup> Die Regierungsstatthalterin oder der Regierungsstatthalter überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
 
-<sup>3</sup> Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.[^art_3-1]
+<sup>3</sup> Das Justiz- und Sicherheitsdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.[^art_3-1]
 
-[^art_3-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
+[^art_3-1]: Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012 (G 2011 380). 
 
 ### 3
 
@@ -125,13 +125,13 @@ Lasten aus der Infrastruktur
 
 <sup>3</sup> Es wird für die beiden Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als Basis verwendet und gleich 100 gesetzt. <sup>15</sup>
 
-<sup>4</sup> Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 105 Punkten übersteigen. Die Verteilung erfolgt anhand der mit den jeweiligen Indizes gewichteten Wohnbevölkerung.
-
 <sup>13</sup> <sup>Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).</sup>
 
 <sup>14</sup> <sup>Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).</sup>
 
 <sup>15</sup> <sup>Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).</sup> 6
+
+<sup>4</sup> Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 105 Punkten übersteigen. Die Verteilung erfolgt anhand der mit den jeweiligen Indizes gewichteten Wohnbevölkerung.
 
 ## 3. Finanzierung des Lastenausgleichs
 
@@ -157,13 +157,15 @@ Grundsatz Sonderbeiträge sind so einzusetzen, dass die gesuchstellenden Gemeind
 
 #### § 12[^art_12-1] <a id="art-12"></a>
 
+<sup>2</sup> Das Departement prüft unter Mitwirkung der Regierungsstatthalterin oder des Regierungsstatthalters des entsprechenden Amtes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
+
 [^art_12-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
 
 #### § 13[^art_13-1] <a id="art-13"></a>
 
-Prüfung der Wirkung Nach spätestens vier Jahren überprüft das Finanzdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
+Prüfung der Wirkung Nach spätestens vier Jahren überprüft das Justiz- und Sicherheitsdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
 
-[^art_13-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
+[^art_13-1]: Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012 (G 2011 380). 
 
 ## V. Mitwirkung der Gemeinden
 
@@ -207,35 +209,35 @@ zwei Prozent des Ressourcenpotenzials der Gemeinde mit Mittelverlust multiplizie
 
 Berechnung
 
-<sup>1</sup> Die fusionierte Gemeinde erhält einen prozentualen Zuschlag bei der Mindestausstattung, welcher den Verlust, bezogen auf den Anspruch vor der Fusion, ausgleicht. Dieser Zuschlag wird nach § 23 des Gesetzes berechnet und jährlich bei der Neuberechnung des Ressourcenausgleichs berücksichtigt, solange die neue Gemeinde besitzstandsberechtigt ist.<sup>19</sup>
+<sup>1</sup> Die fusionierte Gemeinde erhält einen prozentualen Zuschlag bei der Mindestausstattung, welcher den Verlust, bezogen auf den Anspruch vor der Fusion, ausgleicht. Dieser Zuschlag wird nach § 23 des Gesetzes berechnet und jährlich bei der Neuberechnung des Ressourcenausgleichs berücksichtigt, solange die neue Gemeinde besitzstandsberechtigt ist.<sup>20</sup>
 
-<sup>2</sup> Den Gemeinden, die bis zum 1. Januar 2009 fusioniert haben, wird der Besitzstand garantiert, wie er sich aus der Berechnung gemäss § 23 des Gesetzes in der Fassung vom 5. März 2002 <sup>20</sup> ergibt. Ergibt sich aus dem Methodenwechsel gemäss den §§ 3, 4 und 5 des Gesetzes in der Fassung vom 10. September 2007<sup>21</sup> ein Gewinn, wird er vom bestehenden Besitzstand abgezogen. Andernfalls wird der bestehende Besitzstand um den aus dem Methodenwechsel resultierenden Verlust erhöht.<sup>22</sup>
+<sup>2</sup> Den Gemeinden, die bis zum 1. Januar 2009 fusioniert haben, wird der Besitzstand garantiert, wie er sich aus der Berechnung gemäss § 23 des Gesetzes in der Fassung vom 5. März 2002 <sup>21</sup> ergibt. Ergibt sich aus dem Methodenwechsel gemäss den §§ 3, 4 und 5 des Gesetzes in der Fassung vom 10. September 2007<sup>22</sup> ein Gewinn, wird er vom bestehenden Besitzstand abgezogen. Andernfalls wird der bestehende Besitzstand um den aus dem Methodenwechsel resultierenden Verlust erhöht.<sup>23</sup>
 
-<sup>3</sup> Die einzelnen Teile des Lastenausgleichs werden vor und nach der Fusion einzeln gerechnet, und die Differenz wird als Besitzstand festgehalten. Während der Zeit der Besitzstandwahrung werden die einzelnen Beträge der Entwicklung der einzelnen Gefässe angepasst. <sup>23</sup>
+<sup>3</sup> Die einzelnen Teile des Lastenausgleichs werden vor und nach der Fusion einzeln gerechnet, und die Differenz wird als Besitzstand festgehalten. Während der Zeit der Besitzstandwahrung werden die einzelnen Beträge der Entwicklung der einzelnen Gefässe angepasst. <sup>24</sup>
 
-<sup>4</sup> Den Gemeinden, die bis zum 1. Januar 2009 fusioniert haben, wird der Besitzstand garantiert, wie er sich aus der Berechnung gemäss § 23 des Gesetzes in der Fassung vom 5. März 2002 <sup>24</sup> ergibt. Ergibt sich aus dem Methodenwechsel gemäss den §§ 9 und 10 des Gesetzes in der Fassung vom 10. September 2007<sup>25</sup> ein Gewinn, wird er vom bestehenden Besitzstand abgezogen. Andernfalls wird der bestehende Besitzstand um den aus dem Methodenwechsel resultierenden Verlust erhöht.<sup>26</sup>
+<sup>4</sup> Den Gemeinden, die bis zum 1. Januar 2009 fusioniert haben, wird der Besitzstand garantiert, wie er sich aus der Berechnung gemäss § 23 des Gesetzes in der Fassung vom 5. März 2002 <sup>25</sup> ergibt. Ergibt sich aus dem Methodenwechsel gemäss den §§ 9 und 10 des Gesetzes in der Fassung vom 10. September 2007<sup>26</sup> ein Gewinn, wird er vom bestehenden Besitzstand abgezogen. Andernfalls wird der bestehende Besitzstand um den aus dem Methodenwechsel resultierenden Verlust erhöht.<sup>27</sup>
 
-<sup>19</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
+<sup>20</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
 
-<sup>20</sup> <sup>G 2002 257 (SRL Nr. 610)</sup>
+<sup>21</sup> <sup>G 2002 257 (SRL Nr. 610)</sup>
 
-<sup>21</sup> <sup>G 2007 313 (SRL Nr. 610)</sup>
-
-<sup>22</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
+<sup>22</sup> <sup>G 2007 313 (SRL Nr. 610)</sup>
 
 <sup>23</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
 
-<sup>24</sup> <sup>G 2002 257 (SRL Nr. 610)</sup>
+<sup>24</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
 
-<sup>25</sup> <sup>G 2007 313 (SRL Nr. 610)</sup>
+<sup>25</sup> <sup>G 2002 257 (SRL Nr. 610)</sup>
 
-<sup>26</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7. 10
+<sup>26</sup> <sup>G 2007 313 (SRL Nr. 610)</sup>
 
-<sup>5</sup> Falls sich durch die Fusion in der Summe ein negativer Finanzausgleichssaldo für die fusionierte Gemeinde ergibt, wird dieser ausbezahlt.<sup>27</sup>
+<sup>27</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7. 10
 
-<sup>6</sup> Die Beiträge zum Ausgleich des Mittelverlustes vom und an den Ausgleichsfonds nach § 22 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält oder bezahlt die Summe der Ausgleichszahlungen der einzelnen Gemeinden vor der Fusion. <sup>28</sup>
+<sup>5</sup> Falls sich durch die Fusion in der Summe ein negativer Finanzausgleichssaldo für die fusionierte Gemeinde ergibt, wird dieser ausbezahlt.<sup>28</sup>
 
-<sup>7</sup> Die Beiträge an den Abbau von Schulden in den Gemeinden nach § 21 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält die Summe der Entschuldungsbeiträge der einzelnen Gemeinden vor der Fusion. <sup>29</sup>
+<sup>6</sup> Die Beiträge zum Ausgleich des Mittelverlustes vom und an den Ausgleichsfonds nach § 22 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält oder bezahlt die Summe der Ausgleichszahlungen der einzelnen Gemeinden vor der Fusion. <sup>29</sup>
+
+<sup>7</sup> Die Beiträge an den Abbau von Schulden in den Gemeinden nach § 21 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält die Summe der Entschuldungsbeiträge der einzelnen Gemeinden vor der Fusion. <sup>30</sup>
 
 ## VII. Inkrafttreten
 
@@ -339,11 +341,11 @@ Luzern, 3. Dezember 2002
 
 Im Namen des Regierungsrates Der Schultheiss: Ulrich Fässler Der Staatsschreiber: Viktor Baumeler
 
-<sup>27</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
-
 <sup>28</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
 
 <sup>29</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
+
+<sup>30</sup> <sup>Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die</sup> Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
 
 <sup>3</sup> <sup></sup>MWB<sup>i</sup> BJ–j
 
