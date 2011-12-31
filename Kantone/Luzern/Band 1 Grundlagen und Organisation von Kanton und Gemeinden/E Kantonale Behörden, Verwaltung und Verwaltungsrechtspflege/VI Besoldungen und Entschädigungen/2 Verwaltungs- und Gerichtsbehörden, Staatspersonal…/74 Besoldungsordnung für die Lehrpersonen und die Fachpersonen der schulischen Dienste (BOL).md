@@ -4,91 +4,94 @@ nr: "74"
 title: "Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/74"
-version_date: "2006-08-01"
+version_date: "2012-01-01"
 type: "Anderes"
 adopted: "2005-05-02"
 in_force_since: "2006-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 74 Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste 
+# Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste
 
-## vom 2. Mai 2005* (Stand 1. August 2006)
+(BOL)
+
+vom 02.05.2005 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf § 32 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_2_mai_2005_stand_1_august_2006-1] , nach Einsicht in die Botschaft des Regierungsrates vom 23. November 2004[^vom_2_mai_2005_stand_1_august_2006-2] ,
+gestützt auf § 32 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^preamble-1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 23. November 2004[^preamble-2],
 
 beschliesst:
 
-[^vom_2_mai_2005_stand_1_august_2006-1]: SRL Nr. 51
-[^vom_2_mai_2005_stand_1_august_2006-2]: GR 2005 611
+[^preamble-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
+[^preamble-2]: GR 2005 611
 
-## I. Besoldungsordnung
+## 1 Besoldungsordnung
 
 ### § 1 Lohnklassen <a id="art-1"></a>
 
-<sup>1</sup> Es bestehen folgende Lohnklassen der Jahresbesoldung:
+<sup>1</sup> Der Lohn wird im Rahmen der folgenden Lohnklassen festgelegt:
 
 | Klasse | Minimum | Maximum |
 |---|---|---|
-| 1 | Fr.   39 000.– | Fr.   58 391.– |
-| 2 | Fr.   40 560.– | Fr.   60 727.– |
-| 3 | Fr.   42 120.– | Fr.   63 063.– |
-| 4 | Fr.   43 805.– | Fr.   65 585.– |
-| 5 | Fr.   45 490.– | Fr.   68 108.– |
-| 6 | Fr.   47 310.– | Fr.   70 833.– |
-| 7 | Fr.   49 130.– | Fr.   73 559.– |
-| 8 | Fr.   51 095.– | Fr.   76 501.– |
-| 9 | Fr.   53 060.– | Fr.   79 443.– |
-| 10 | Fr.   55 105.– | Fr.   82 505.– |
-| 11 | Fr.   57 150.– | Fr.   85 566.– |
-| 12 | Fr.   59 350.– | Fr.   88 860.– |
+| 1 | Fr. 40 688.– | Fr. 60 919.– |
+| 2 | Fr. 42 316.– | Fr. 63 357.– |
+| 3 | Fr. 43 943.– | Fr. 65 793.– |
+| 4 | Fr. 45 701.– | Fr. 68 425.– |
+| 5 | Fr. 47 459.– | Fr. 71 057.– |
+| 6 | Fr. 49 358.– | Fr. 73 900.– |
+| 7 | Fr. 51 257.– | Fr. 76 744.– |
+| 8 | Fr. 53 307.– | Fr. 79 813.– |
+| 9 | Fr. 55 357.– | Fr. 82 882.– |
+| 10 | Fr. 57 491.– | Fr. 86 077.– |
+| 11 | Fr. 59 624.– | Fr. 89 271.– |
+| 12 | Fr. 61 919.– | Fr. 92 707.– |
+| 13 | Fr. 64 214.– | Fr. 96 143.– |
+| 14 | Fr. 66 683.– | Fr. 99 840.– |
+| 15 | Fr. 69 149.– | Fr. 103 532.– |
+| 16 | Fr. 71 816.– | Fr. 107 525.– |
+| 17 | Fr. 74 480.– | Fr. 111 514.– |
+| 18 | Fr. 77 349.– | Fr. 115 809.– |
+| 19 | Fr. 80 218.– | Fr. 120 105.– |
+| 20 | Fr. 83 301.– | Fr. 124 721.– |
+| 21 | Fr. 86 384.– | Fr. 129 337.– |
+| 22 | Fr. 89 712.– | Fr. 134 319.– |
+| 23 | Fr. 93 040.– | Fr. 139 302.– |
+| 24 | Fr. 96 529.– | Fr. 144 526.– |
+| 25 | Fr. 100 019.– | Fr. 149 751.– |
+| 26 | Fr. 103 770.– | Fr. 155 367.– |
+| 27 | Fr. 107 523.– | Fr. 160 986.– |
+| 28 | Fr. 111 551.– | Fr. 167 017.– |
+| 29 | Fr. 115 579.– | Fr. 173 048.– |
+| 30 | Fr. 119 858.– | Fr. 179 455.– |
+| 31 | Fr. 124 136.– | Fr. 185 860.– |
+| 32 | Fr. 128 729.– | Fr. 192 736.– |
+| 33 | Fr. 133 320.– | Fr. 199 610.– |
+| 34 | Fr. 138 184.– | Fr. 206 893.– |
+| 35 | Fr. 143 048.– | Fr. 214 175.– |
 
-2
+<sup>2</sup> Der minimal ausgerichtete Lohn für in Klassen eingereihte Funktionen beträgt grundsätzlich 44 850 Franken.
 
-| 13 | Fr.   61 550.– | Fr.   92 154.– |
+<sup>3</sup> Die Minimal- und die Maximalwerte der Lohnklassen entsprechen dem Stand im Jahr 2011. Diese Werte erhöhen sich durch die ab 2012 gewährten generellen Lohnanpassungen.
+
+### § 2 Funktionsgruppen <a id="art-2"></a>
+
+<sup>1</sup> Die Lohnklassen, die Funktionen und Schulstufen und die Funktionsgruppen werden einander unter Vorbehalt von Absatz 2 wie folgt zugeordnet:
+
+| Funktionsgruppe | Funktionen und Schulstufen | Lohnklassen |
 |---|---|---|
-| 14 | Fr.   63 916.– | Fr.   95 694.– |
-| 15 | Fr.   66 282.– | Fr.   99 235.– |
-| 16 | Fr.   68 836.– | Fr. 103 060.– |
-| 17 | Fr.   71 390.– | Fr. 106 886.– |
-| 18 | Fr.   74 140.– | Fr. 111 003.– |
-| 19 | Fr.   76 890.– | Fr. 115 121.– |
-| 20 | Fr.   79 845.– | Fr. 119 545.– |
-| 21 | Fr.   82 800.– | Fr. 123 970.– |
-| 22 | Fr.   85 990.– | Fr. 128 746.– |
-| 23 | Fr.   89 180.– | Fr. 133 522.– |
-| 24 | Fr.   92 524.– | Fr. 138 529.– |
-| 25 | Fr.   95 869.– | Fr. 143 537.– |
-| 26 | Fr.   99 465.– | Fr. 148 921.– |
-| 27 | Fr. 103 062.– | Fr. 154 306.– |
-| 28 | Fr. 106 923.– | Fr. 160 087.– |
-| 29 | Fr. 110 784.– | Fr. 165 868.– |
-| 30 | Fr. 114 885.– | Fr. 172 008.– |
-| 31 | Fr. 118 986.– | Fr. 178 148.– |
-| 32 | Fr. 123 388.– | Fr. 184 738.– |
-| 33 | Fr. 127 789.– | Fr. 191 329.– |
-| 34 | Fr. 132 451.– | Fr. 198 309.– |
-| 35 | Fr. 137 113.– | Fr. 205 289.– |
-
-<sup>2</sup> Diese Besoldungen entsprechen einem Indexstand von 101,4 Punkten (November 2001) gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100).
-
-### § 2 <a id="art-2"></a>
-
-Funktionsgruppen Die Lohnklassen, die Funktionen und die Funktionsgruppen werden einander wie folgt zugeordnet: Stufe Lohnklassen Funktionsgruppe
-
-| A | Schulleiterinnen/Schulleiter | 22–35 |
-|---|---|---|
+| A | Schulleiterinnen / Schulleiter | 22–35 |
 | B | Tertiärstufe | 26–31 |
-| C | Sekundarstufe II | 21–24 |
+| C | Sekundarstufe II | 21–26 |
 | D | obligatorische Schulzeit | 8–24 |
 
-### § 3 <a id="art-3"></a>
+<sup>2</sup> An der Universität sind der Rektor oder die Rektorin, die Dekaninnen und Dekane, die Professorinnen und Professoren und die weiteren Dozierenden den Lohnklassen 26–35 zugeordnet. Der Regierungsrat regelt auf Antrag des Universitätsrates das Nähere.
 
-Auszahlung der Besoldung Die Jahresbesoldung wird in 13 gleichen Teilbeträgen ausbezahlt. An jedem Monatsende wird ein Teilbetrag und im Monat November zusätzlich ein Teilbetrag als 13. Monatsbesoldung ausbezahlt. 3
+### § 3 … <a id="art-3"></a>
 
-## II. Schlussbestimmungen
+## 2 Schlussbestimmungen
 
 ### § 4 Umstellung vom bisherigen zum neuen Besoldungsrecht <a id="art-4"></a>
 
@@ -98,20 +101,25 @@ Auszahlung der Besoldung Die Jahresbesoldung wird in 13 gleichen Teilbeträgen a
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere.
 
-### § 5 <a id="art-5"></a>
+### § 5 Aufhebung bisherigen Rechts <a id="art-5"></a>
 
-Aufhebung bisherigen Rechts Die Besoldungsordnung für die Lehrpersonen vom 23. März 1999[^art_5-1]  wird aufgehoben.
+<sup>1</sup> Die Besoldungsordnung für die Lehrpersonen vom 23. März 1999[^art_5-1] wird aufgehoben.
 
 [^art_5-1]: G 1999 68 (SRL Nr. 74)
 
-### § 6 <a id="art-6"></a>
+### § 6 Inkrafttreten <a id="art-6"></a>
 
-Inkrafttreten Der Regierungsrat bestimmt das Inkrafttreten.[^art_6-1]  Der Beschluss ist zu veröffentlichen.
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^art_6-1] Der Beschluss ist zu veröffentlichen.
 
-Luzern, 2. Mai 2005
+[^art_6-1]: Der Regierungsrat setzte die Besoldungsordnung mit Beschluss vom 17. Juni 2005 in Kraft, und zwar für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 (K 2005 1593).
 
-Im Namen des Grossen Rates Die Präsidentin: Bernadette Schaller-Kurmann Der Staatsschreiber: Viktor Baumeler
+K 2005 1122 | G 2005 117
 
-[^art_6-1]: Der Regierungsrat setzte die Besoldungsordnung mit Beschluss vom 17. Juni 2005 in Kraft, und zwar für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 (K 2005 1593). 
+## Änderungstabelle - nach Beschlussdatum
 
-\* K 2005 1122 und G 2005 117; Abkürzung BOL
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 02.05.2005 | 01.08.2006 | Erlass | Erstfassung | K 2005 1122 \| G 2005 117 |
+| 12.09.2011 | 01.01.2012 | § 1 | geändert | G 2011 287 |
+| 12.09.2011 | 01.01.2012 | § 2 | geändert | G 2011 287 |
+| 12.09.2011 | 01.01.2012 | § 3 | aufgehoben | G 2011 287 |
