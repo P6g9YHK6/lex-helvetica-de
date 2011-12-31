@@ -3,24 +3,24 @@ canton: "LU"
 nr: "372a"
 title: "Verordnung über den Zivilschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/372a"
-version_date: "2008-05-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2008-04-08"
 in_force_since: "2007-07-01"
 source_format: "pdf"
 ---
 
-## Nr. 372a Verordnung über den Zivilschutz 
+# Nr. 372a Verordnung über den Zivilschutz 
 
-## vom 8. April 2008* (Stand 1. Mai 2008)
+## vom 8. April 2008* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 2, 3 Absatz 2, 4 Absatz 1, 5 Absatz 2, 7 Absatz 3 und 11 Absatz 2 des Gesetzes über den Zivilschutz vom 19. Juni 2007[^vom_8_april_2008_stand_1_mai_2008-1] auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 1 Absatz 2, 3 Absatz 2, 4 Absatz 1, 5 Absatz 2, 7 Absatz 3 und 11 Absatz 2 des Gesetzes über den Zivilschutz vom 19. Juni 2007[^vom_8_april_2008_stand_1_januar_2012-1] auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_8_april_2008_stand_1_mai_2008-1]: SRL Nr. 372. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_8_april_2008_stand_1_januar_2012-1]: SRL Nr. 372. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Zuständigkeiten
 
@@ -132,35 +132,47 @@ Schutzanlagen
 
 <sup>2</sup> Die Gemeinden sind für die Wartung und den Unterhalt der Schutzanlagen gemäss den Vorgaben des Bundes zuständig.
 
-### 5
+### § 14 <a id="art-14"></a>
 
-#### § 14 <a id="art-14"></a>
+5
 
 <sup>3</sup> Sie stellt die erforderliche Software zur Verfügung und erlässt Weisungen über die Zusammenarbeit zwischen Kanton und Gemeinden.
 
-### Ersatzbeiträge
+### § 15 <a id="art-15"></a>
 
-#### § 15 <a id="art-15"></a>
+Ersatzbeiträge
 
 <sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bestimmt, ob Schutzräume gebaut oder Ersatzbeiträge entrichtet werden müssen.
 
 <sup>2</sup> Die Höhe der Ersatzbeiträge richtet sich nach dem Anhang dieser Verordnung.
 
-<sup>3</sup> Die Gemeinde stellt bei der Dienststelle Militär, Zivilschutz und Justizvollzug mit den erforderlichen Unterlagen ein Gesuch über die Verwendung der Ersatzbeiträge.
+<sup>3</sup> Die Gemeinde stellt bei der Dienststelle Militär, Zivilschutz und Justizvollzug mit den erforderlichen Unterlagen ein Gesuch über die Verwendung der bis zum 31. Dezember 2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge.[^art_15-1]
 
-<sup>4</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Verwendung der Ersatzbeiträge nach folgender Prioritätenordnung, wobei die Finanzierung für die nächsten Jahre für die jeweils vorgehenden Aufgaben nachgewiesen sein muss: a. Erstellung, Ausrüstung, Betrieb, Unterhalt und Werterhaltung der öffentlichen Schutzräume, b. Betriebs- und Unterhaltskosten der Schutzanlagen, soweit sie den jährlichen Pauschalbeitrag des Bundes übersteigen, c. Alarmierungs- und Telematikeinrichtungen, d. Zivilschutzmaterial und Fahrzeuge, e. Kosten weiterer Zivilschutzmassnahmen, wie Beiträge der Gemeinden an die Zivilschutzorganisation.
+<sup>4</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Verwendung der bis zum 31. Dezember 2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge nach folgender Prioritätenordnung, wobei die Finanzierung für die nächsten Jahre für die jeweils vorgehenden Aufgaben nachgewiesen sein muss: a. Erstellung, Ausrüstung, Betrieb, Unterhalt und Erneuerung der öffentlichen Schutzräume, b. Erneuerung von privaten Schutzräumen, sofern die Eigentümerinnen und Eigentümer ihren Sorgfaltspflichten in Bezug  auf die Schutzräume nachgekommen sind, c. periodische Schutzraumkontrollen, d. Beschaffung und Instandhaltung von Zivilschutzmaterial, Fahrzeugen und Telematikeinrichtungen, e.  Massnahmen im Zusammenhang mit Schutzanlagen, f.  übrige Massnahmen des Zivilschutzes.<sup>3</sup>
 
-### Kulturgüterschutz
+<sup>5</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug verwaltet die ab dem 1. Januar 2012 verfügten Ersatzbeiträge und verwendet sie nach der Prioritätenordnung gemäss Absatz 4. <sup>4</sup>
 
-#### § 16 <a id="art-16"></a>
+[^art_15-1]: Die bisherigen Dienstbarkeitsverträge der Gemeinden sind durch die Vertragspartner aufzulösen. 
+
+### § 16 <a id="art-16"></a>
+
+Kulturgüterschutz
 
 <sup>1</sup> Die Gemeinden erstellen das Inventar der beweglichen und unbeweglichen, der privaten und öffentlichen lokalen Kulturobjekte der Kategorie C unter Beratung der kantonalen Denkmalpflege.
 
 <sup>2</sup> Die Zivilschutzorganisationen sind für die Planung und Durchführung der Evakuation oder der Sicherung im Katastrophenfall der internationalen (AA), nationalen (A), regionalen (B) und lokalen (C) Kulturgüter verantwortlich. Die Evakuation und die Sicherung der AA-, A- und B-Objekte sind im Einvernehmen mit der kantonalen Denkmalpflege zu planen.
 
-#### § 17 <a id="art-17"></a>
+<sup>2</sup> <sup>Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).</sup>
 
-6
+<sup>3</sup> <sup>Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).</sup>
+
+<sup>4</sup> <sup>Eingefügt durch Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).</sup> 6
+
+### § 17 <a id="art-17"></a>
+
+Alarmierung
+
+<sup>1</sup> Die Gemeinden sind für die Betriebsbereitschaft und den Unterhalt der Alarmierungsmittel nach den Vorgaben des Bundes verantwortlich.
 
 <sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug führt das Inventar der Alarmierungsmittel und ist für die Koordination unter den Partnerorganisationen zuständig.
 
@@ -197,92 +209,72 @@ Inkrafttreten Die Verordnung tritt am 1. Mai 2008 in Kraft. Sie ist zu veröffen
 
 Luzern, 8. April 2008
 
-Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Viktor Baumeler 8
+Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Viktor Baumeler 8 9
 
-Anhang
+Anhang <sup>1</sup>
 
 ## Schutzraumbaupflicht-Ersatzbeiträge
 
 gemäss § 15 Absatz 2 Verordnung über den Zivilschutz
 
-SP = Schutzplatz/-plätze
+SP <sup>=</sup> <sup>Schutzplatz/-plätze</sup>
 
-Anzahl SP      Fr. total    Fr. pro SP <sup>Anzahl SP      Fr. total    Fr. pro SP</sup>
+| Anzahl SP | Fr. total | Fr. pro SP | Anzahl SP | Fr. total | Fr. pro SP |
+|---|---|---|---|---|---|
+| 1, 2 Zimmer | 1 | 800.– | 800.– | 47 Zimmer | 31 | 16 740.– | 540.– |
+| 3, 4 Zimmer | 2 | 1 600.– | 800.– | 48, 49 Zimmer | 32 | 16 960.– | 530.– |
+| 5 Zimmer | 3 | 2 400.– | 800.– | 50 Zimmer | 33 | 17 160.– | 520.– |
+| 6, 7 Zimmer | 4 | 3 200.– | 800.– | 51, 52 Zimmer | 34 | 17 340.– | 510.– |
+| 8 Zimmer | 5 | 4 000.– | 800.– | 53 Zimmer | 35 | 17 500.– | 500.– |
+| 9, 10 Zimmer | 6 | 4 800.– | 800.– | 54, 55 Zimmer | 36 | 17 640.– | 490.– |
+| 11 Zimmer | 7 | 5 600.– | 800.– | 56 Zimmer | 37 | 17 760.– | 480.– |
+| 12, 13 Zimmer | 8 | 6 240.– | 780.– | 57, 58 Zimmer | 38 | 17 860.– | 470.– |
+| 14 Zimmer | 9 | 7 020.– | 780.– | 59 Zimmer | 39 | 17 940.– | 460.– |
+| 15, 16 Zimmer | 10 | 7 700.– | 770.– | 60, 61 Zimmer | 40 | 18 000.– | 450.– |
+| 17 Zimmer | 11 | 8 360.– | 760.– | 62 Zimmer | 41 | 18 245.– | 445.– |
+| 18, 19 Zimmer | 12 | 9 000.– | 750.– | 63, 64 Zimmer | 42 | 18 480.– | 440.– |
+| 20 Zimmer | 13 | 9 620.– | 740.– | 65 Zimmer | 43 | 18 705.– | 435.– |
+| 21, 22 Zimmer | 14 | 10 220.– | 730.– | 66, 67 Zimmer | 44 | 18 920.– | 430.– |
+| 23 Zimmer | 15 | 10 800.– | 720.– | 68 Zimmer | 45 | 19 125.– | 425.– |
+| 24, 25 Zimmer | 16 | 11 360.– | 710.– | 69, 70 Zimmer | 46 | 19 320.– | 420.– |
+| 26 Zimmer | 17 | 11 900.– | 700.– | 71 Zimmer | 47 | 19 505.– | 415.– |
+| 27, 28 Zimmer | 18 | 12 420.– | 690.– | 72, 73 Zimmer | 48 | 19 845.– | 410.– |
+| 29 Zimmer | 19 | 12 920.– | 680.– | 74 Zimmer | 49 | 19 845.– | 405.– |
+| 30, 31 Zimmer | 20 | 13 400.– | 670.– | 75, 76 Zimmer | 50 | 20 000.– | 400.– |
+| 32 Zimmer | 21 | 13 860.– | 660.– | 77 Zimmer | 51 | 20 400.– | 400.– |
+| 33, 34 Zimmer | 22 | 14 190.– | 645.– | 78, 79 Zimmer | 52 | 20 800.– | 400.– |
+| 35 Zimmer | 23 | 14 490.– | 630.– | 80 Zimmer | 53 | 21 200.– | 400.– |
+| 36, 37 Zimmer | 24 | 14 760.– | 615.– | 81, 82 Zimmer | 54 | 21 600.– | 400.– |
+| 38 Zimmer | 25 | 15 000.– | 600.– | 83 Zimmer | 55 | 22 000.– | 400.– |
+| 39, 40 Zimmer | 26 | 15 340.– | 590.– | 84, 85 Zimmer | 56 | 22 400.– | 400.– |
+| 41 Zimmer | 27 | 15 660.– | 580.– | 86 Zimmer | 57 | 22 800.– | 400.– |
+| 42, 43 Zimmer | 28 | 15 960.– | 570.– | 87, 88 Zimmer | 58 | 23 200.– | 400.– |
+| 44 Zimmer | 29 | 16 240.– | 560.– | 89 Zimmer | 59 | 23 600.– | 400.– |
+| 45, 46 Zimmer | 30 | 16 500.– | 550.– | 90, 91 Zimmer | 60 | 24 000.– | 400.– |
 
-| 1, 2 Zimmer | 1      1 350.00    1 350.00 | 47 Zimmer | 31    18 625.00       600.80 |
-|---|---|---|---|
-| 3, 4 Zimmer | 2      2 700.00    1 350.00 | 48, 49 Zimmer   32    18 950.00       592.20 |
-| 5 Zimmer | 3      4 050.00    1 350.00 | 50 Zimmer | 33    19 275.00       584.10 |
-| 6, 7 Zimmer | 4      5 400.00    1 350.00 |
+<sup>1</sup> <sup>Fassung</sup> <sup>gemäss</sup> <sup>Änderung</sup> <sup>vom</sup> <sup>16.</sup> <sup>Dezember</sup> <sup>2011,</sup> <sup>in</sup> <sup>Kraft</sup> <sup>seit</sup> <sup>dem</sup> <sup>1.</sup> <sup>Januar</sup> <sup>2012</sup> <sup>(G</sup> <sup>2011</sup> <sup>413).</sup> 10
 
-51, 52 Zimmer   34    19 600.00       576.45 8 Zimmer <sup>5      6 750.00    1 350.00</sup> 53 Zimmer <sup>35    19 925.00       569.30</sup>
-
-| 9, 10 Zimmer | 6      8 100.00    1 350.00 | 54, 55 Zimmer   36    20 250.00       562.50 |
-|---|---|---|
-| 11 Zimmer | 7      8 200.00    1 171.40 | 56 Zimmer | 37    20 575.00       556.10 |
-
-12, 13 Zimmer     8      8 400.00    1 050.00 57, 58 Zimmer   38    20 900.00       550.00
-
-| 14 Zimmer | 9      8 600.00       955.55 | 59 Zimmer | 39    21 225.00       544.25 |
-|---|---|---|---|
-| 15, 16 Zimmer   10      8 800.00       880.00 | 60, 61 Zimmer   40    21 550.00       538.75 |
-| 17 Zimmer | 11      9 125.00       829.55 | 62 Zimmer | 41    21 875.00       533.55 |
-
-18, 19 Zimmer   12      9 450.00       787.50 63, 64 Zimmer   42    22 200.00       528.55
-
-| 20 Zimmer | 13      9 775.00       751.90 | 65 Zimmer | 43    22 525.00       523.85 |
-|---|---|---|---|
-| 21, 22 Zimmer   14    11 600.00       828.55 | 66, 67 Zimmer   44    22 850.00       519.30 |
-| 23 Zimmer | 15    11 925.00       795.00 | 68 Zimmer | 45    23 175.00       515.00 |
-
-24, 25 Zimmer   16    12 250.00       765.65 69, 70 Zimmer   46    23 500.00       510.85
-
-| 26 Zimmer | 17    12 575.00       739.70 | 71 Zimmer | 47    23 825.00       506.90 |
-|---|---|---|---|
-| 27, 28 Zimmer   18    12 900.00       716.65 | 72, 73 Zimmer   48    24 150.00       503.15 |
-| 29 Zimmer | 19    13 225.00       696.05 | 74 Zimmer | 49    24 475.00       499.50 |
-| 30, 31 Zimmer   20    13 550.00       677.50 | 75, 76 Zimmer   50    24 800.00       496.00 |
-| 32 Zimmer | 21    13 875.00       660.70 | 77 Zimmer | 51    32 125.00       629.90 |
-| 33, 34 Zimmer   22    14 200.00       645.45 | 78, 79 Zimmer   52    32 450.00       624.05 |
-| 35 Zimmer | 23    14 525.00       631.50 | 80  Zimmer | 53    32 775.00       618.40 |
-
-36, 37 Zimmer   24    14 850.00       618.75 81, 82 Zimmer   54    33 100.00       612.95 38 Zimmer <sup>25    15 175.00       607.00</sup> 83  Zimmer <sup>55    33 425.00       607.75</sup>
-
-39, 40 Zimmer   26    15 500.00       596.15 <sup>84, 85 Zimmer   56    33 750.00       602.70</sup>
-
-| 41 Zimmer | 27    15 825.00       586.10 | 86 Zimmer | 57    34 075.00       597.80 |
-|---|---|---|---|
-
-42, 43 Zimmer   28    16 150.00       576.80 87, 88 Zimmer   58    34 400.00       593.10
-
-| 44 Zimmer | 29    16 475.00       568.10 | 89 Zimmer | 59    34 725.00       588.55 |
-|---|---|---|---|
-| 45, 46 Zimmer   30    16 800.00       560.00 | 90, 91 Zimmer   60    35 050.00       584.15 |
-
-9
-
-Anzahl SP      Fr. total    Fr. pro SP <sup>Anzahl SP      Fr. total    Fr. pro SP</sup>
-
-| 92 Zimmer | 61    35 375.00       579.90 | 122 Zimmer | 81    41 875.00       517.00 |
-|---|---|---|---|
-| 93, 94 Zimmer   62    35 700.00       575.80 | 123, 124 Zimmer   82    42 200.00       514.65 |
-| 95 Zimmer | 63    36 025.00       571.85 | 125 Zimmer | 83    42 525.00       512.35 |
-| 96, 97 Zimmer   64    36 350.00       567.95 | 126, 127 Zimmer   84    42 850.00       510.10 |
-| 98 Zimmer | 65    36 675.00       564.25 | 128 Zimmer | 85    43 175.00       507.95 |
-| 99, 100 Zimmer   66    37 000.00       560.60 | 129, 130 Zimmer   86    43 500.00       505.80 |
-| 101 Zimmer | 67    37 325.00       557.10 | 131 Zimmer | 87    43 825.00       503.75 |
-| 102, 103 Zimmer   68    37 650.00       553.70 | 132, 133 Zimmer   88    44 150.00       501.70 |
-| 104 Zimmer | 69    37 975.00       550.35 | 134 Zimmer | 89    44 475.00       499.70 |
-| 105, 106 Zimmer   70    38 300.00       547.15 | 135, 136 Zimmer   90    44 800.00       497.80 |
-| 107 Zimmer | 71    38 625.00       544.00 | 137 Zimmer | 91    45 125.00       495.90 |
-| 108, 109 Zimmer   72    38 950.00       540.95 | 138, 139 Zimmer   92    45 450.00       494.00 |
-| 110 Zimmer | 73    39 275.00       538.00 | 140 Zimmer | 93    45 775.00       492.20 |
-| 111, 112 Zimmer   74    39 600.00       535.15 | 141, 142 Zimmer   94    46 100.00       490.45 |
-| 113 Zimmer | 75    39 925.00       532.35 | 143 Zimmer | 95    46 425.00       488.70 |
-| 114, 115 Zimmer   76    40 250.00       529.60 | 144, 145 Zimmer   96    46 750.00       487.00 |
-| 116 Zimmer | 77    40 575.00       526.95 | 146 Zimmer | 97    47 075.00       485.30 |
-| 117, 118 Zimmer   78    40 900.00       524.35 | 147, 148 Zimmer   98    47 400.00       483.65 |
-| 119 Zimmer | 79    41 225.00       521.85 | 149 Zimmer | 99    47 725.00       482.05 |
-| 120, 121 Zimmer   80    41 550.00       519.40 | 150, 151 Zimmer 100    48 050.00       480.50 |
+| Anzahl SP | Fr. total | Fr. pro SP | Anzahl SP | Fr. total | Fr. pro SP |
+|---|---|---|---|---|---|
+| 92 Zimmer | 61 | 24 400.– | 400.– | 122 Zimmer | 81 | 32 400.– | 400.– |
+| 93, 94 Zimmer | 62 | 24 800.– | 400.– | 123, 124 Zimmer | 82 | 32 800.– | 400.– |
+| 95 Zimmer | 63 | 25 200.– | 400.– | 125 Zimmer | 83 | 33 200.– | 400.– |
+| 96, 97 Zimmer | 64 | 25 600.– | 400.– | 126, 127 Zimmer | 84 | 33 600.– | 400.– |
+| 98 Zimmer | 65 | 26 000.– | 400.– | 128 Zimmer | 85 | 34 000.– | 400.– |
+| 99, 100 Zimmer | 66 | 26 400.– | 400.– | 129, 130 Zimmer | 86 | 34 400.– | 400.– |
+| 101 Zimmer | 67 | 26 800.– | 400.– | 131 Zimmer | 87 | 34 800.– | 400.– |
+| 102, 103 Zimmer | 68 | 27 200.– | 400.– | 132, 133 Zimmer | 88 | 35 200.– | 400.– |
+| 104 Zimmer | 69 | 27 600.– | 400.– | 134 Zimmer | 89 | 35 600.– | 400.– |
+| 105, 106 Zimmer | 70 | 28 000.– | 400.– | 135, 136 Zimmer | 90 | 36 000.– | 400.– |
+| 107 Zimmer | 71 | 28 400.– | 400.– | 137 Zimmer | 91 | 36 400.– | 400.– |
+| 108, 109 Zimmer | 72 | 28 800.– | 400.– | 138, 139 Zimmer | 92 | 36 800.– | 400.– |
+| 110 Zimmer | 73 | 29 200.– | 400.– | 140 Zimmer | 93 | 37 200.– | 400.– |
+| 111, 112 Zimmer | 74 | 29 600.– | 400.– | 141, 142 Zimmer | 94 | 37 600.– | 400.– |
+| 113 Zimmer | 75 | 30 000.– | 400.– | 143 Zimmer | 95 | 38 000.– | 400.– |
+| 114, 115 Zimmer | 76 | 30 400.– | 400.– | 144, 145 Zimmer | 96 | 38 400.– | 400.– |
+| 116 Zimmer | 77 | 30 800.– | 400.– | 146 Zimmer | 97 | 38 800.– | 400.– |
+| 117, 118 Zimmer | 78 | 31 200.– | 400.– | 147, 148 Zimmer | 98 | 39 200.– | 400.– |
+| 119 Zimmer | 79 | 31 600.– | 400.– | 149 Zimmer | 99 | 39 600.– | 400.– |
+| 120, 121 Zimmer | 80 | 32 000.– | 400.– | 150, 151 Zimmer 100 | 40 000.– | 400.– |
 
 Der Ersatzbeitragstarif für über 100 Schutzplätze wird analog dieser Tabelle errechnet und kann bei der Dienststelle Militär, Zivilschutz und Justizvollzug angefragt werden.
