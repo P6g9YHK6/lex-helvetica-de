@@ -4,83 +4,111 @@ nr: "III F/6"
 title: "Verordnung zum Bundesgesetz über die Hilfe an Opfer"
 short: "Kantonale Opferhilfeverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.6"
-version_date: "2006-05-07"
+version_date: "2012-01-01"
 type: "Dekret"
 adopted: "2011-11-23"
 in_force_since: "2001-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung zum Bundesgesetz über die Hilfe an Opfer
 
-# III F/6
+(Kantonale Opferhilfeverordnung)
 
-2001
+Vom 23.11.2011 (Stand 01.01.2012)
 
-## Verordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten
+Der Landrat,
 
-## (Kantonale Opferhilfeverordnung)
+gestützt auf Artikel 89 Buchstabe b Kantonsverfassung sowie auf die Artikel 9, 15, 21, 24, 29 und 32 des Opferhilfegesetzes (OHG),
 
-(Vom 25. Oktober 2000)
+beschliesst:
 
-## Der Landrat, gestützt auf Artikel 89 Buchstabe b Kantonsverfassung[^der_landrat-1] sowie auf die Arti-
+## 1. Allgemeine Bestimmungen
 
-[^der_landrat-1]: GS I A/1/1 ** Aufgehoben LR 15. Februar 2006 per LG 2006 7.5.2006–30/31
+### Art. 1 Zweck <a id="art-1"></a>
 
-## kel 3, 11, 16 und 17 des Opferhilfegesetzes (OHG), beschliesst:
+<sup>1</sup> Diese Verordnung schafft die Voraussetzungen dafür, dass Opfer von Straftaten oder dem Opfer nahestehende Personen die ihnen aufgrund des Opferhilfegesetzes vom 23. März 2007 (OHG) und der Opferhilfeverordnung vom 27. Februar 2008 (OHV) zustehende Hilfe erhalten.
 
-## I. Allgemeine Bestimmungen
+### Art. 2 Vollzugsorgane <a id="art-2"></a>
 
-### Art. 1* Zweck 1 Diese Verordnung schafft die Voraussetzungen dafür, dass Opfer von Straftaten oder dem Opfer nahestehende Personen die ihnen aufgrund des Opferhilfegesetzes vom 4. Oktober 1991 und der Opferhilfeverordnung vom 18. November 1992 (OHV) zustehende Hilfe erhalten. 2 . . . . . .** <a id="art-1"></a>
+<sup>1</sup> Der Regierungsrat bestimmt im Rahmen der Vorgaben dieser Verordnung die zuständigen Vollzugsorgane.
 
-### Art. 2 Ausbildung Der Kanton fördert und unterstützt die Ausbildung der im Bereich der Opferhilfe tätigen Personen. <a id="art-2"></a>
+## 2. Beratung, Soforthilfe und weitere Hilfeleistungen
 
-### Art. 3* Vollzugsorgane Der Regierungsrat bestimmt im Rahmen der Vorgaben dieser Verordnung die zuständigen Vollzugsorgane. <a id="art-3"></a>
+### Art. 3 Ernennung der Opferberatungsstelle <a id="art-3"></a>
 
-## II. Beratung, Soforthilfe und weitere Hilfeleistungen
+<sup>1</sup> Der Regierungsrat bezeichnet im Sinne von Artikel 9 OHG eine oder mehrere Opferberatungsstellen (im folgenden Beratungsstellen), welche fachlich selbstständig sind.
 
-### Art. 4 Ernennung der Opferberatungsstelle Der Regierungsrat bezeichnet im Sinne von Artikel 3 OHG eine oder mehrere Opferberatungsstellen (im folgenden Beratungsstellen), welche fachlich selbstständig sind. <a id="art-4"></a>
+### Art. 4 Aufgaben der Beratungsstellen <a id="art-4"></a>
 
-## III F/6
+<sup>1</sup> Die Beratungsstellen richten nach Massgabe von Artikel 13 Absätze 1 und 2 und 14 OHG die Soforthilfe und weitere Hilfen aus. Sie sind verantwortlich für die fachgerechte, umfassende und effiziente Erfüllung der ihnen übertragenen Aufgaben.
 
-### Art. 5 Aufgaben der Beratungsstellen 1 Die Beratungsstellen richten nach Massgabe von Artikel 3 Absätze 3 und 4 OHG die Soforthilfe und weitere Hilfen aus. Sie sind verantwortlich für die fachgerechte, umfassende und effiziente Erfüllung der ihnen übertragenen Aufgaben. 2 Die Beratungsstellen können Aufgaben im Bereich der Beratung, der Soforthilfe und der Erbringung von Hilfeleistungen im Sinne des OHG im Rahmen der ihnen zustehenden Finanzkompetenz (Art. 7) an private oder öffentlichrechtliche Institutionen übertragen. <a id="art-5"></a>
+<sup>2</sup> Die Beratungsstellen können Aufgaben im Bereich der Beratung, der Soforthilfe und der Erbringung von Hilfeleistungen im Sinne des OHG im Rahmen der ihnen zustehenden Finanzkompetenz (Art. 6) an private oder öffentlich-rechtliche Institutionen übertragen.
 
-### Art. 6* Aufsicht 1 Die Aufsicht über die Beratungsstellen obliegt dem zuständigen Departement. 2 Die Beratungsstellen erteilen die für eine sachgerechte Aufsicht erforderlichen Auskünfte. Ausgenommen sind solche, die mit der Schweigepflicht nicht vereinbar sind. <a id="art-6"></a>
+### Art. 5 Aufsicht <a id="art-5"></a>
 
-## III. Finanzielles
+<sup>1</sup> Die Aufsicht über die Beratungsstellen obliegt dem zuständigen Departement.
 
-### Art. 7* Finanzielle Hilfe Das zuständige Departement legt den Kostenrahmen fest, über welchen die Beratungsstelle pro Opferfall frei verfügen kann. Genügt dieser festgelegte Kostenrahmen nicht, so erteilt die zuständige kantonale Verwaltungsbehörde auf Gesuch der Beratungsstelle Kostengutsprache. Die zuständige kantonale Verwaltungsbehörde berücksichtigt dabei die persönlichen und finanziellen Verhältnisse des Opfers und der ihm nahestehenden Personen. Das Gesuch hat alle zur Klärung der Kostenpflicht notwendigen Angaben zu enthalten. <a id="art-7"></a>
+## 3. Finanzielles
 
-### Art. 8 Kostenfolge für die Opfer Die Leistungen der Beratungsstelle und die Soforthilfe sind für das Opfer oder für ihm nahestehende Personen unentgeltlich. <a id="art-8"></a>
+### Art. 6 Finanzielle Hilfe <a id="art-6"></a>
 
-### Art. 9 Tarife für delegierte Aufträge Die Kostenübernahme delegierter Aufträge (Art. 5 Abs. 2) erfolgt zu Sozialtarifen. Zur Festlegung der Tarife werden die Empfehlungen der Verbindungsstellenkonferenz Regio 4 als Richtlinien beigezogen. <a id="art-9"></a>
+<sup>1</sup> Das zuständige Departement legt den Kostenrahmen fest, über welchen die Beratungsstelle pro Opferfall frei verfügen kann. Genügt dieser festgelegte Kostenrahmen nicht, so erteilt es auf Gesuch der Beratungsstelle Kostengutsprache. Es berücksichtigt dabei die persönlichen und finanziellen Verhältnisse des Opfers und der ihm nahestehenden Personen. Das Gesuch hat alle zur Klärung der Kostenpflicht notwendigen Angaben zu enthalten.
 
-## III F/6
+### Art. 7 Tarife für delegierte Aufträge <a id="art-7"></a>
 
-### Art. 10 Finanzierung Der Kanton trägt im Rahmen des OHG und der OHV die Kosten der Opferhilfe, soweit diese nicht einem anderen Kostenträger überbunden werden können. <a id="art-10"></a>
+<sup>1</sup> Die Kostenübernahme delegierter Aufträge (Art. 4 Abs. 2) erfolgt zu Sozialtarifen. Zur Festlegung der Tarife werden die Empfehlungen der Verbindungsstellenkonferenz Regio 4 als Richtlinien beigezogen.
 
-## IV. Entschädigung und Genugtuung
+### Art. 8 Finanzierung <a id="art-8"></a>
 
-### Art. 11* Gesuch 1 Das Opfer kann innert zweier Jahre nach der Straftat bei der zuständigen kantonalen Verwaltungsbehörde ein schriftliches Gesuch für eine Entschädigung oder Genugtuung einreichen. 2 Das Gesuch hat einen Antrag und eine Begründung zu enthalten. Ihm sind die notwendigen Unterlagen beizulegen. <a id="art-11"></a>
+<sup>1</sup> Der Kanton trägt im Rahmen des OHG und der OHV die Kosten der Opferhilfe, soweit diese nicht einem anderen Kostenträger überbunden werden können.
 
-### Art. 12* Entscheid 1 Das zuständige Departement entscheidet über die Gesuche gemäss Artikel 11. 2 Die zuständige kantonale Verwaltungsbehörde gewährt unter den Voraussetzungen von Artikel 15 OHG Vorschuss. <a id="art-12"></a>
+## 4. Entschädigung und Genugtuung
 
-## V. Rückforderung
+### Art. 9 Gesuch <a id="art-9"></a>
 
-### Art. 13* Rückerstattung 1 Die Rückerstattung des Vorschusses gemäss Artikel 5 OHV wird durch die zuständige kantonale Verwaltungsbehörde geltend gemacht. 2 Der Anspruch auf Rückerstattung erlischt nach zehn Jahren seit letztmaliger Gewährung der Hilfe. <a id="art-13"></a>
+<sup>1</sup> Das Opfer kann innert Frist gemäss Artikel 25 OHG beim zuständigen Departement ein schriftliches Gesuch um Entschädigung oder Genugtuung einreichen.
 
-### Art. 14* Regressansprüche Bei Leistung einer Entschädigung oder Genugtuung macht die zuständige kantonale Verwaltungsbehörde die Regressansprüche des Kantons gegenüber dem Täter oder Dritten geltend. Wird dadurch die Wiedereingliederung des Täters gefährdet, kann auf die Geltendmachung verzichtet werden. <a id="art-14"></a>
+<sup>2</sup> Das Gesuch hat einen Antrag und eine Begründung zu enthalten. Ihm sind die notwendigen Unterlagen beizulegen.
 
-## III F/6
+### Art. 10 Entscheid <a id="art-10"></a>
 
-### Art. 15* Finanzhilfen Die zuständige kantonale Verwaltungsbehörde sorgt für die Geltendmachung allfälliger Finanzhilfen beim Bund sowie für die allfällig verlangte Berichterstattung über deren Verwendung. <a id="art-15"></a>
+<sup>1</sup> Das zuständige Departement entscheidet über die Gesuche gemäss Artikel 9.
 
-## VI. Rechtsmittel
+<sup>2</sup> Es gewährt unter den Voraussetzungen von Artikel 21 OHG Vorschuss.
 
-### Art. 16* Verfahren, Rechtsschutz 1 Die zuständigen Behörden stellen den Sachverhalt von Amtes wegen fest. Die Verfahren sind kostenlos. 2 Gegen Entscheide gestützt auf diese Verordnung kann binnen 30 Tagen unmittelbar beim Verwaltungsgericht Beschwerde erhoben werden; es kann auch die Angemessenheit der angefochtenen Entscheide überprüfen. <a id="art-16"></a>
+## 5. Rückforderung
 
-## VII. Inkrafttreten
+### Art. 11 Rückerstattung <a id="art-11"></a>
 
-### Art. 17 Inkrafttreten Diese Verordnung tritt per 1. Januar 2001 in Kraft. <a id="art-17"></a>
+<sup>1</sup> Die Rückerstattung des Vorschusses gemäss Artikel 7 OHV wird durch das zuständige Departement geltend gemacht.
 
-### Art. 18 Übergangsbestimmungen Diese Verordnung findet auf die laufenden Verfahren und die hängigen Gesuche zum Zeitpunkt des Inkrafttretens keine Anwendung. <a id="art-18"></a>
+<sup>2</sup> Der Anspruch auf Rückerstattung erlischt nach zehn Jahren seit letztmaliger Gewährung der Hilfe.
+
+### Art. 12 Regressansprüche <a id="art-12"></a>
+
+<sup>1</sup> Bei Leistung einer Entschädigung oder Genugtuung macht das zuständige Departement die Regressansprüche des Kantons gegenüber dem Täter oder Dritten geltend. Wird dadurch die Wiedereingliederung des Täters gefährdet, kann auf die Geltendmachung verzichtet werden.
+
+### Art. 13 Finanzhilfen <a id="art-13"></a>
+
+<sup>1</sup> Das zuständige Departement sorgt für die Geltendmachung allfälliger Finanzhilfen beim Bund sowie für die allfällig verlangte Berichterstattung über deren Verwendung.
+
+## 6. Rechtsmittel
+
+### Art. 14 <a id="art-14"></a>
+
+<sup>1</sup> Gegen Entscheide gestützt auf diese Verordnung kann binnen 30 Tagen unmittelbar beim Verwaltungsgericht Beschwerde erhoben werden; es kann auch die Angemessenheit der angefochtenen Entscheide überprüfen.
+
+## 7. Schlussbestimmungen
+
+### Art. 15 Inkrafttreten, Aufhebung bisherigen Rechts <a id="art-15"></a>
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+
+<sup>2</sup> Die gleichlautende Verordnung vom 25. Oktober 2000 ist damit aufgehoben.
+
+### Art. 16 Übergangsbestimmung <a id="art-16"></a>
+
+<sup>1</sup> Diese Verordnung findet auf die laufenden Verfahren und die hängigen Gesuche zum Zeitpunkt des Inkrafttretens keine Anwendung.
+
+SBE XII/3 213
