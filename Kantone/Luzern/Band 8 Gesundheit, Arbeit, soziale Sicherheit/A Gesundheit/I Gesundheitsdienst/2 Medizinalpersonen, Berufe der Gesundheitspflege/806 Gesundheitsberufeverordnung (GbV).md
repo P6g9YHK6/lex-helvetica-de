@@ -4,7 +4,7 @@ nr: "806"
 title: "Gesundheitsberufeverordnung"
 short: "GbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/806"
-version_date: "2011-02-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 806 Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten 
 
-## vom 28. April 2009<sup>*</sup> (Stand 1. Februar 2011)
+## vom 28. April 2009* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 36, 37 Absatz 1d, 38 Absatz 3, 39 Absatz 1, 40 und 58 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_februar_2011-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 36, 37 Absatz 1d, 38 Absatz 3, 39 Absatz 1, 40 und 58 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_januar_2012-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_april_2009_stand_1_februar_2011-1]: SRL Nr. 800
+[^vom_28_april_2009_stand_1_januar_2012-1]: SRL Nr. 800
 
 ## I. Allgemeine Bestimmungen
 
@@ -70,7 +70,7 @@ Die in dieser Verordnung für die anderen bewilligungspflichtigen Berufe im Gesu
 
 #### § 4 <a id="art-4"></a>
 
-### Fortbildungspflich
+### Fortbildungspflicht
 
 #### § 5 <a id="art-5"></a>
 
@@ -134,21 +134,25 @@ c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über and
 
 ## 2. Augenoptiker oder -optikerin
 
-### § 13 <a id="art-13"></a>
+### .
+
+#### § 13 <a id="art-13"></a>
 
 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Eine Bewilligung als Augenoptiker oder -optikerin erhält, wer a. den eidgenössische Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte Augenoptikerin oder b. das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder den eidgenössischen Fähigkeitsausweis als diplomierter Orthoptist HF oder als diplomierte Orthoptistin HF erworben hat.
+<sup>1</sup> Eine Bewilligung als Augenoptiker oder -optikerin erhält, wer a. den eidgenössische Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte Augenoptikerin oder b. das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder als Optometrist FH oder Optometristin FH erworben hat[^art_13-1]
 
 <sup>2</sup> Ausländische Fähigkeitsausweise werden berücksichtigt, wenn sie vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannt sind.
 
-### § 14 <a id="art-14"></a>
+[^art_13-1]: Fassung gemäss Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 398).
+
+#### § 14 <a id="art-14"></a>
 
 6
 
 <sup>4</sup> Der Inhaber oder die Inhaberin der Bewilligung darf nicht mehr als ein Augenoptikergeschäft in verantwortlicher Leitung führen.
 
-### § 15 <a id="art-15"></a>
+#### § 15 <a id="art-15"></a>
 
 Ausbildungspraktikum Augenoptikerinnen und Augenoptiker, die das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder ein Fähigkeitszeugnis als eidgenössisch diplomierter Orthoptist HF oder als eidgenössisch diplomierte Orthoptistin HF erwerben wollen, dürfen unter der Verantwortung von Augenoptikerinnen und Augenoptikern mit einer Bewilligung gemäss § 13 Absatz 1b Brillengläser bestimmen und Kontaktlinsen anpassen.
 
@@ -162,7 +166,7 @@ Bewilligungsvoraussetzungen Eine Bewilligung als Dentalhygieniker oder -hygienik
 
 #### § 17 <a id="art-17"></a>
 
-arztes oder einer zugelassenen Zahnärztin beziehungsweise eines zugelassenen Arztes oder einer zugelassenen Ärztin erbracht werden. Solche Leistungen dürfen nur so weit gehen, als diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen.
+Zahnarztes oder einer zugelassenen Zahnärztin beziehungsweise eines zugelassenen Arztes oder einer zugelassenen Ärztin erbracht werden. Solche Leistungen dürfen nur so weit gehen, als diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen.
 
 <sup>3</sup> Bei Verdacht auf Komplikationen oder auf Erkrankungen der Zähne oder der Mundhöhle ist ein Zahnarzt oder eine Zahnärztin beizuziehen oder der Patient oder die Patientin ist an eine solche Fachperson zu verweisen.
 
@@ -188,7 +192,7 @@ Tätigkeitsbereich
 
 ## 5. Entbindungshelfer oder Hebamme
 
-### festgelegt wird. 13
+### festgelegt wird. 14
 
 #### § 21 <a id="art-21"></a>
 
@@ -248,17 +252,17 @@ Tätigkeitsbereich Die Bewilligung berechtigt, nach ärztlicher Anordnung Patien
 
 ## 8. Leiter oder Leiterin eines Laboratoriums
 
-### 11
+### § 29 <a id="art-29"></a>
 
-#### § 29 <a id="art-29"></a>
+Bewilligungsvoraussetzungen und Tätigkeitsbereich Eine Bewilligung als Leiter oder Leiterin eines Laboratoriums für medizinischchemische, hämatologische, histologische, zytologische oder mikrobiologische Untersuchungen erhält, wer die Voraussetzungen der Artikel 53 und 54 der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
 
 ## 9. Logopäde oder Logopädin
 
-### § 30 <a id="art-30"></a>
+### 11
 
-Bewilligungsvoraussetzungen Eine Bewilligung als Logopäde oder Logopädin erhält, wer die Voraussetzungen von Artikel 50 der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
+#### § 30 <a id="art-30"></a>
 
-### § 31 <a id="art-31"></a>
+#### § 31 <a id="art-31"></a>
 
 Tätigkeitsbereich Die Bewilligung berechtigt zur Behandlung von Störungen der sprachlichen Kommunikationsfähigkeit, insbesondere der gesprochenen und der geschriebenen Sprache, der Artikulation, der Stimme, des Schluckvorganges und des Redeflusses.
 
@@ -276,11 +280,13 @@ Tätigkeitsbereich Die Bewilligung berechtigt dazu, passive physikalische Heilan
 
 ### § 34 <a id="art-34"></a>
 
-12
+Bewilligungsvoraussetzungen Eine Bewilligung als Osteopath oder Osteopathin erhält, wer das interkantonale Diplom gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom 23. November 2006[^art_34-1]  erworben hat.
+
+[^art_34-1]: vgl. www.gdk-cds.ch in der Rubrik «Bildung»
 
 ### § 35 <a id="art-35"></a>
 
-Tätigkeitsbereich Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patientinnen und Patienten im Fachgebiet selbständig oder auf ärztliche Überweisung hin zu behandeln.
+12
 
 ## 12. Pflegefachmann oder -fachfrau und Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex) 
 
@@ -300,8 +306,6 @@ Bewilligungsvoraussetzungen
 
 #### § 37 <a id="art-37"></a>
 
-<sup>2</sup> Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher Anordnung ausführen.
-
 ## 13. Physiotherapeut oder -therapeutin
 
 ### § 38 <a id="art-38"></a>
@@ -310,7 +314,13 @@ Bewilligungsvoraussetzungen Eine Bewilligung als Physiotherapeut oder -therapeut
 
 ### § 39 <a id="art-39"></a>
 
-Tätigkeitsbereich Die Bewilligung berechtigt dazu, Massnahmen gemäss Artikel 5 der eidgenössischen Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung durchzuführen.
+Tätigkeitsbereich
+
+<sup>1</sup> Die Bewilligung berechtigt dazu, Massnahmen gemäss Artikel 5 der eidgenössischen Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung durchzuführen.
+
+<sup>2</sup> Die Dienststelle Gesundheit kann Physiotherapeutinnen und -therapeuten mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen.[^art_39-1]
+
+[^art_39-1]: Eingefügt durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 398).
 
 ## 14. Podologe oder Podologin
 
@@ -372,11 +382,11 @@ Strafbestimmungen Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2�
 
 ### § 48 <a id="art-48"></a>
 
-Aufhebung bisherigen Rechts Folgende Erlasse werden aufgehoben: a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985<sup>20</sup> , b. Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom 27. Februar 1970 ,
+Aufhebung bisherigen Rechts Folgende Erlasse werden aufgehoben: a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985<sup>22</sup> , b. Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom 27. Februar 1970 ,
 
-<sup>21</sup>
+<sup>23</sup>
 
-c. Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember 2008 <sup>22</sup> .
+c. Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember 2008 <sup>24</sup> .
 
 ### § 49 <a id="art-49"></a>
 
@@ -386,8 +396,8 @@ Luzern, 28. April 2009
 
 Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel
 
-<sup>20</sup> <sup>G 1985 203 (SRL Nr. 806)</sup>
+<sup>22</sup> <sup>G 1985 203 (SRL Nr. 806)</sup>
 
-<sup>21</sup> <sup>V XVII 840 (SRL Nr. 813)</sup>
+<sup>23</sup> <sup>V XVII 840 (SRL Nr. 813)</sup>
 
-<sup>22</sup> <sup>G 2008 451 (SRL Nr. 801)</sup>
+<sup>24</sup> <sup>G 2008 451 (SRL Nr. 801)</sup>
