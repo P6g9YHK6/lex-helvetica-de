@@ -4,261 +4,163 @@ nr: "III B/4/1"
 title: "Stiftungsverordnung"
 short: "StiftungsV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.4.1"
-version_date: "2002-07-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2012-01-03"
 in_force_since: "2002-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Stiftungsverordnung
 
-# III B/4/1
+Vom 03.01.2012 (Stand 01.01.2012)
 
-2002
+Der Regierungsrat,
 
-## Verordnung über die Errichtung, Änderung und Beaufsichtigung von Einrichtungen der beruflichen Vorsorge und Stiftungen
+gestützt auf Artikel 84 Absatz 1 des Schweizerischen Zivilgesetzbuches in Verbindung mit Artikel 15c Absatz 4 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (EG ZGB),
 
-## (Stiftungsverordnung)
+verordnet:
 
-(Vom 25. Juni 2002)
-
-## Der Regierungsrat, gestützt auf Artikel 97 Absatz 2 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) sowie
-
-### Artikel 84 Absatz 1 des Schweizerischen Zivilgesetzbuches in Verbindung mit Artikel 15<sup>c</sup> Absatz 4 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (EG ZGB)[^art_84-1], <a id="art-84"></a>
-
-[^art_84-1]: GS III B/1/1 7.5.2006–30/31
-
-## verordnet:
-
-## I. Allgemeine Bestimmungen
+## 1. Allgemeine Bestimmungen
 
 ### Art. 1 Geltungsbereich <a id="art-1"></a>
 
-### 1 Diese Verordnung gilt für:
+<sup>1</sup> Diese Verordnung gilt für Stiftungen im Sinne der Artikel 80–89 des Schweizerischen Zivilgesetzbuches mit Sitz im Kanton Glarus oder unter Aufsicht der kantonalen Aufsichtsbehörde.
 
-### 1. Vorsorgeeinrichtungen mit Sitz im Kanton Glarus;
+<sup>2</sup> Sie ist nicht anwendbar auf Vorsorgeeinrichtungen sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen sowie auf kirchliche Stiftungen und Familienstiftungen.
 
-### 2. Stiftungen im Sinne der Artikel 80–89 des Schweizerischen Zivilgesetzbuches mit Sitz im Kanton Glarus.
+### Art. 2 Zuständigkeiten <a id="art-2"></a>
 
-### 2 Die Verordnung ist nicht anwendbar auf Vorsorgeeinrichtungen und Stiftungen, die der Aufsicht des Bundes unterstehen sowie auf kirchliche Stiftungen und Familienstiftungen.
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres ist kantonale Aufsichts- und zuständige Kantonsbehörde. Diese Aufgaben werden unter Vorbehalt einer anderen Regelung im Sinne von Artikel 15c Absatz 5 EG ZGB im Kanton Glarus in Amtsverbindung vom Departementssekretariat wahrgenommen.
 
-#### Art. 2 Aufsichtsbehörden <a id="art-2"></a>
+<sup>2</sup> Der Gemeinderat ist Aufsichtsbehörde über die einer einzelnen Gemeinde zugehörenden Stiftungen.
 
-### 1 Kantonale Aufsichtsbehörde ist das Departement für Volkswirtschaft und Inneres (Aufsichtsbehörde über berufliche Vorsorge und Stiftungen). Die Aufsichtstätigkeit wird unter Vorbehalt einer anderen Regelung im Sinne von
+<sup>3</sup> In Zweifelsfällen bezeichnet die kantonale Aufsichtsbehörde die zuständige Aufsichtsbehörde.
 
-#### Artikel 15<sup>c</sup> Absatz 5 EG ZGB im Kanton Glarus in Amtsverbindung vom Departementssekretariat wahrgenommen. <a id="art-15c"></a>
+## 2. Stiftungen
 
-### 2 Der Gemeinderat ist Aufsichtsbehörde über die einer einzelnen Gemeinde zugehörenden Stiftungen.
+### Art. 3 Grundsatz <a id="art-3"></a>
 
-### 3 In Zweifelsfällen bezeichnet das Departement für Volkswirtschaft und Inneres die Aufsichtsbehörde.
-
-## III B/4/1
-
-## II. Aufgaben der Vorsorgeeinrichtungen
-
-### Art. 3 Grundsatz Die Vorsorgeeinrichtung erfüllt die ihr durch Gesetz, Verordnung, Stiftungsurkunde und weiteren Bestimmungen zugewiesenen Aufgaben. <a id="art-3"></a>
+<sup>1</sup> Die Stiftung erfüllt die ihr durch Gesetz, Verordnung, Stiftungsurkunde und weiteren Bestimmungen zugewiesenen Aufgaben.
 
 ### Art. 4 Jährliche Berichterstattung <a id="art-4"></a>
 
-### 1 Die Vorsorgeeinrichtung unterbreitet der Aufsichtsbehörde unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres:
+<sup>1</sup> Die Stiftung unterbreitet der Aufsichtsbehörde unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres:
 
-### 1. Die genehmigte und rechtsgültig unterzeichnete Jahresrechnung sowie den Anhang zur Jahresrechnung;
+- a. die genehmigte und rechtsgültig unterzeichnete Jahresrechnung sowie das zugehörige Wertschriftenverzeichnis;
+- b. den Bericht über die Geschäftstätigkeit;
+- c. den Bericht der Revisionsstelle, soweit keine Befreiungsverfügung vorliegt.
 
-### 2. den Bericht über die Geschäftstätigkeit;
+<sup>2</sup> Sie reicht der Aufsichtsbehörde auf Verlangen weitere Unterlagen ein.
 
-### 3. den Bericht der Kontrollstelle;
+### Art. 5 Informationspflicht gegenüber der Aufsichtsbehörde <a id="art-5"></a>
 
-### 4. den Bericht über die Einhaltung der Bestimmungen über die Sicherheit und Risikoverteilung, wenn von den Erweiterungen der Anlagemöglichkeiten Gebrauch gemacht wird;
+<sup>1</sup> Der Stiftungsrat benachrichtigt die Aufsichtsbehörde unverzüglich über Vorgänge, die rasches Einschreiten erfordern (Gefährdung des Vermögens usw.).
 
-### 5. einen Nachweis über die Sicherstellung allfälliger Ansprüche gegen den Arbeitgeber;
+## 3. Aufsichtsbehörde
 
-### 6. den Bericht über die Erfüllung der Informationspflicht gegenüber den Destinatären.
+### Art. 6 Grundsatz <a id="art-6"></a>
 
-### 2 Die dem Bundesgesetz über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge unterstellte Vorsorgeeinrichtung reicht der Aufsichtsbehörde unaufgefordert jeweils den aktuellen Bericht des Experten für berufliche Vorsorge betreffend die periodische Überprüfung ein.
+<sup>1</sup> Die Aufsichtsbehörde erfüllt die ihr von der Gesetzgebung übertragenen Aufgaben und trifft dabei die erforderlichen Anordnungen.
 
-### 3 Die Vorsorgeeinrichtung reicht auf Verlangen der Aufsichtsbehörde weitere Unterlagen ein.
+### Art. 7 Einsichtnahme in die Berichterstattung <a id="art-7"></a>
 
-#### Art. 5 Reglemente Die Vorsorgeeinrichtung reicht der Aufsichtsbehörde unaufgefordert die Reglemente und Reglementsänderungen nach deren Erlass ohne Verzug ein. <a id="art-5"></a>
+<sup>1</sup> Die Aufsichtsbehörde nimmt Einsicht in die ihr eingereichten Unterlagen.
 
-#### Art. 6 Informationspflicht gegenüber der Aufsichtsbehörde <a id="art-6"></a>
+<sup>2</sup> Es bewirkt dies keine Entlastung der verantwortlichen Organe.
 
-### 1 Die Vorsorgeeinrichtung benachrichtigt die Aufsichtsbehörde unverzüglich über Vorgänge, die rasches Einschreiten erfordern und auf das Vermögen oder die weitere Tätigkeit der Vorsorgeeinrichtung wesentlichen Einfluss haben.
+### Art. 8 Verfügungen <a id="art-8"></a>
 
-### 2 Sie meldet insbesondere die Gefährdung von massgeblichen Vermögensteilen, Umstrukturierungen von Arbeitgeberfirmen und Personalentlassungen.
+<sup>1</sup> Die zuständige Behörde erlässt Verfügungen insbesondere über:
 
-## III B/4/1
+- a. Änderung von Stiftungsurkunden;
+- b. Unterstellung der Stiftung unter ihre Aufsicht;
+- c. Zusammenschluss und Aufhebung von Stiftungen sowie Vermögensübertragungen;
+- d. Anordnung von Massnahmen zur Behebung von Mängeln;
+- e. Kenntnisnahme der Berichterstattung;
+- f. Befreiung von der gesetzlichen Revisionsstellenpflicht.
 
-### Art. 7 Beiträge Die Vorsorgeeinrichtung sorgt dafür, dass der Arbeitgeber die Beiträge vorschüssig oder mit angemessenen monatlichen Teilzahlungen entrichtet, wenn die Reglemente oder der Anschlussvertrag nichts anderes vorsehen. <a id="art-7"></a>
+### Art. 9 Aufsichtsmittel <a id="art-9"></a>
 
-## III. Aufgaben der übrigen Stiftungen
+<sup>1</sup> Die Aufsichtsbehörde trifft zur Behebung von Mängeln geeignete Massnahmen, indem sie insbesondere:
 
-### Art. 8 Grundsatz Die Stiftung erfüllt die ihr durch Gesetz, Verordnung, Stiftungsurkunde und weiteren Bestimmungen zugewiesenen Aufgaben. <a id="art-8"></a>
+- a. Weisungen an die Stiftung und / oder an die Revisionsstelle erteilt;
+- b. Beschlüsse der Stiftung ändert oder aufhebt;
+- c. Geschäftsführung und Rechnungswesen am Sitz der Stiftung prüft;
+- d. die Vollstreckung von Entscheiden und Verfügungen im Sinne von Artikel 130 des Gesetzes über die Verwaltungsrechtspflege durchsetzt;
+- e. Organe der Stiftung abberuft und interimistische Verwaltungen einsetzt.
 
-### Art. 9 Jährliche Berichterstattung <a id="art-9"></a>
+<sup>2</sup> Die Kosten für Anordnungen gemäss Absatz 1 oder weiterer allfällig notwendiger Massnahmen gehen grundsätzlich zu Lasten der Stiftung.
 
-### 1 Die Stiftung unterbreitet der Aufsichtsbehörde unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres:
+## 4. Datenschutz
 
-### 1. die genehmigte und rechtsgültig unterzeichnete Jahresrechnung;
+### Art. 10 <a id="art-10"></a>
 
-### 2. den Bericht über die Geschäftstätigkeit;
+<sup>1</sup> Die Aufsichtsbehörde verwaltet die für die Wahrnehmung der Aufsichtstätigkeit notwendigen Daten. Sie betreffen insbesondere Stiftungszweck, Stiftungsart, Adressen der verantwortlichen Personen, Gründungsdaten, Reglemente, Rechnungsablagen, Bilanzzahlen sowie weitere zur Wahrnehmung der Aufsichtstätigkeit dienliche Sachverhalte (Bemerkungen zur Berichterstattung usw.).
 
-### 3. den Bericht der Kontrollstelle, soweit eine solche vorgesehen ist.
+<sup>2</sup> Die Bekanntgabe von Daten ist beschränkt auf Sitz, Adresse und Zweckbestimmung.
 
-### 2 Sie reicht der Aufsichtsbehörde auf Verlangen weitere Unterlagen ein.
+## 5. Rechtsmittel
 
-#### Art. 10 Informationspflicht gegenüber der Aufsichtsbehörde Der Stiftungsrat benachrichtigt die Aufsichtsbehörde unverzüglich über Vorgänge, die rasches Einschreiten erfordern (Gefährdung des Vermögens usw.). <a id="art-10"></a>
+### Art. 11 <a id="art-11"></a>
 
-## IV. Aufgaben der Aufsichtsbehörde bei Vorsorgeeinrichtungen
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen der Aufsichtsbehörde sowie der zuständigen Kantonsbehörde (Art. 2 Abs. 1) richtet sich nach dem Verwaltungsrechtspflegegesetz.
 
-### Art. 11 Grundsatz Die Aufsichtsbehörde <a id="art-11"></a>
+## 6. Oberaufsicht
 
-### 1. erfüllt die ihr von der Gesetzgebung übertragenen Aufgaben;
+### Art. 12 Behörden <a id="art-12"></a>
 
-### 2. führt das Register für berufliche Vorsorge;
+<sup>1</sup> Die kantonale Aufsichtsbehörde als Oberaufsichtsbehörde unterstützt bei Bedarf die Aufsichtsbehörden auf Stufe Gemeinde in angemessener Weise.
 
-### 3. trifft die zur Erfüllung ihrer Aufgaben erforderlichen Anordnungen.
+<sup>2</sup> Die Oberaufsichtsbehörde trifft zur Behebung von Mängeln geeignete Massnahmen, indem sie insbesondere:
 
-#### Art. 12 Einsichtnahme in die Berichterstattung <a id="art-12"></a>
+- a. Weisungen an die Aufsichtsbehörden auf Stufe Gemeinde erlässt, sie ermahnt oder verwarnt;
+- b. Verfügungen und Entscheide von Amtes wegen oder im Rechtsmittelverfahren ändert oder aufhebt;
+- c. Ersatzvornahmen anordnet.
 
-### 1 Die Aufsichtsbehörde nimmt Einsicht in die ihr eingereichten Unterlagen.
+<sup>3</sup> Die Kosten dieser oder weiterer allfällig notwendiger Massnahmen gehen grundsätzlich zu Lasten der unteren Aufsichtsbehörde.
 
-### 2 Diese Einsichtnahme hat nicht den Zweck einer Entlastung der verantwortlichen Organe.
+### Art. 13 Information der Oberaufsichtsbehörde <a id="art-13"></a>
 
-## III B/4/1
+<sup>1</sup> Die unteren Aufsichtsbehörden haben der Oberaufsichtsbehörde alle Verfügungen und Entscheide zur Kenntnis zuzustellen.
 
-### Art. 13 Verfügungen Die Aufsichtsbehörde erlässt Verfügungen insbesondere über: <a id="art-13"></a>
+## 7. Gebühren
 
-### 1. Unterstellung der Vorsorgeeinrichtung unter ihre Aufsicht;
+### Art. 14 Grundsatz <a id="art-14"></a>
 
-### 2. Registrierung der Vorsorgeeinrichtung im Register für die berufliche Vorsorge;
+<sup>1</sup> Gebührenpflichtig sind Stiftungen (Art. 1 Abs. 1) sowie Dritte für die Bekanntgabe von Daten.
 
-### 3. Aenderungen im Register für die berufliche Vorsorge;
+<sup>2</sup> Es werden jährliche Aufsichtsgebühren und weitere Gebühren erhoben.
 
-### 4. Aenderung von Stiftungsurkunden von Vorsorgeeinrichtungen;
+<sup>3</sup> In besonderen Fällen kann Stiftungen mit weniger als 500 000 Franken Bruttovermögen die Aufsichtsgebühr erlassen werden.
 
-### 5. Kenntnisnahme der Berichterstattung;
+### Art. 15 Tarif <a id="art-15"></a>
 
-### 6. Genehmigung von Beschlüssen betreffend Vermögensübertragungen und -aufteilungen unter Vorsorgeeinrichtungen;
+<sup>1</sup> Die Aufsichtsgebühren bestimmen sich anhand des Stiftungsvermögens und des Aufsichtsaufwands wie folgt:
 
-### 7. Genehmigung der Verteilpläne;
+| Bruttovermögen (in Fr.) | Gebühr (in Fr.) |
+|---|---|
+| unter 500 000 | bis 400 |
+| 500 000 – 1 000 000 | 200 – 500 |
+| 1 000 000 – 5 000 000 | 400 – 750 |
+| 5 000 000 – 10 000 000 | 600 – 1000 |
+| über 10 000 000 | 800 – 1500 |
 
-### 8. Gesamt- oder Teilliquidation der Vorsorgeeinrichtung;
+<sup>2</sup> Für Entscheide betreffend Vor-, Überprüfung, Abänderung und Genehmigung von Stiftungsurkunden oder Reglementen, Übernahme der Aufsicht, Befreiung von der Revisionsstellenpflicht, Stiftungsaufhebung, Fusion und Vermögensübertragung, Mahnungen in Verfügungsform, sowie aufsichtsrechtliche Massnahmen wird, abhängig vom Aufwand, eine Gebühr von 100–1000 Franken erhoben.
 
-### 9. Zusammenschluss und Aufhebung von Vorsorgeeinrichtungen;
+<sup>3</sup> Ausserordentliche Aufwendungen werden wie folgt verrechnet:
 
-### 10. Anordnung von Massnahmen zur Behebung von Mängeln.
+- a. Mahnungen einfach, je 100 Franken;
+- b. Bekanntgabe von Daten gemäss Artikel 10 Absatz 2, pro Datensatz 10 Franken;
+- c. Erstellen von Fotokopien, pro Kopie 2 Franken;
+- d. Spesen und Barauslagen nach Aufwand.
 
-#### Art. 14 Aufsichtsmittel <a id="art-14"></a>
+<sup>4</sup> Für besonders schwierige und umfangreiche Amtsgeschäfte können die Gebühren nach Absatz 1 und 2 bis auf das Doppelte des Maximalansatzes erhöht werden.
 
-### 1 Die Aufsichtsbehörde trifft zur Behebung von Mängeln geeignete Massnahmen, indem sie insbesondere:
+## 8. Schlussbestimmung
 
-### 1. Weisungen an die Vorsorgeeinrichtung, an die Kontrollstelle und an die Experten für berufliche Vorsorge erteilt;
+### Art. 16 <a id="art-16"></a>
 
-### 2. Beschlüsse der Vorsorgeeinrichtung ändert oder aufhebt;
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft. Die Verordnung vom 25. Juni 2002 über die Errichtung, Änderung und Beaufsichtigung von Einrichtungen der beruflichen Vorsorge und Stiftungen sowie der Gebührentarif vom 20. Dezember 2005 für die Aufsicht über Einrichtungen der beruflichen Vorsorge und Stiftungen werden damit aufgehoben.
 
-### 3. Expertisen einholt;
-
-### 4. Geschäftsführung und Rechnungswesen am Sitz der Vorsorgeeinrichtung prüft;
-
-### 5. Ersatzvornahmen anordnet;
-
-### 6. Ordnungsbussen verhängt;
-
-### 7. Organe der Vorsorgeeinrichtung abberuft und interimistische Verwaltungen einsetzt.
-
-### 2 Die Kosten für Anordnungen gemäss Absatz 1 oder weiterer notwendiger Massnahmen gehen grundsätzlich zulasten der Vorsorgeeinrichtung.
-
-## V. Aufgaben der Aufsichtsbehörde bei den übrigen Stiftungen
-
-### Art. 15 Grundsatz Die Aufsichtsbehörde <a id="art-15"></a>
-
-### 1. erfüllt die ihr von der Gesetzgebung übertragenen Aufgaben;
-
-### 2. trifft die zur Erfüllung ihrer Aufgaben erforderlichen Anordnungen.
-
-## III B/4/1
-
-### Art. 16 Einsichtnahme in die Berichterstattung <a id="art-16"></a>
-
-### 1 Die Aufsichtsbehörde nimmt Einsicht in die ihr eingereichten Unterlagen.
-
-### 2 Diese Einsichtnahme hat nicht den Zweck einer Entlastung der verantwortlichen Organe.
-
-#### Art. 17 Verfügungen Die Aufsichtsbehörde erlässt Verfügungen insbesondere über: <a id="art-17"></a>
-
-### 1. Unterstellung der Stiftung unter ihre Aufsicht;
-
-### 2. Aenderung von Stiftungsurkunden;
-
-### 3. Zusammenschluss und Aufhebung von Stiftungen;
-
-### 4. Aenderung von Organisation und Zweck von Stiftungen;
-
-### 5. Anordnung von Massnahmen zur Behebung von Mängeln;
-
-### 6. Kenntnisnahme der Berichterstattung.
-
-#### Art. 18 Aufsichtsmittel <a id="art-18"></a>
-
-### 1 Die Aufsichtsbehörde trifft zur Behebung von Mängeln geeignete Massnahmen, indem sie insbesondere:
-
-### 1. Weisungen an die Stiftung und/oder an die Kontrollstelle erteilt;
-
-### 2. Beschlüsse der Stiftung ändert oder aufhebt;
-
-### 3. Expertisen einholt;
-
-### 4. Geschäftsführung und Rechnungswesen am Sitz der Stiftung prüft;
-
-### 5. die Vollstreckung von Entscheiden und Verfügungen im Sinne von Artikel
-
-### 130 des Gesetzes über die Verwaltungsrechtspflege[^130_des_gesetzes_über_die_verwaltungsrec-1] durchsetzt;
-
-[^130_des_gesetzes_über_die_verwaltungsrec-1]: GS III G/1 1.7.2002–27
-
-### 6. Organe der Stiftung abberuft und interimistische Verwaltungen einsetzt.
-
-### 2 Die Kosten für Anordnungen gemäss Absatz 1 oder weiterer allfällig notwendiger Massnahmen gehen grundsätzlich zu Lasten der Stiftung.
-
-## VI. Datenschutz
-
-### Art. 19 Registerführung <a id="art-19"></a>
-
-### 1 Die Aufsichtsbehörde führt und verwaltet ein Register mit allen für die Wahrnehmung der Aufsichtstätigkeit notwendigen Daten. Dieses enthält insbesondere den Stiftungszweck, die Stiftungsart, die Adressen der verantwortlichen Personen, Daten betreffend Gründung, Reglementen und der Rechnungsablage, Bilanzzahlen sowie weitere zur Wahrnehmung der Aufsichtstätigkeit dienliche Daten (Bemerkungen zur Berichterstattung usw.).
-
-## III B/4/1
-
-### 2 Für Vorsorgeeinrichtungen, welche die obligatorische Versicherung durchführen, wird durch die Aufsichtsbehörde gemäss Artikel 48 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge und Artikel 11 der Verordnung über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen das Register für die berufliche Vorsorge geführt. Das Register ist öffentlich.
-
-### 3 Die Bekanntgabe von Daten übriger Stiftungen ist beschränkt auf Sitz, Adresse und Zweckbestimmung. Sie erfolgt nur gegen entsprechenden schriftlichen Interessennachweis an mögliche Destinatäre. Die Bekanntgabe von Daten für kommerzielle Zwecke ist untersagt.
-
-## VII. Rechtsmittel
-
-### Art. 20 Beschwerde bei Einrichtungen der beruflichen Vorsorge Verfügungen der Aufsichtsbehörde können gemäss Artikel 74 BVG angefochten werden. <a id="art-20"></a>
-
-### Art. 21 Beschwerde bei übrigen Stiftungen Der Rechtsschutz gegen Verfügungen der Aufsichtsbehörde richtet sich nach dem Verwaltungsrechtspflegegesetz. <a id="art-21"></a>
-
-## VIII. Oberaufsicht
-
-### Art. 22 Aufgaben <a id="art-22"></a>
-
-### 1 Die Kantonale Aufsichtsbehörde als Oberaufsichtsbehörde unterstützt bei Bedarf die Aufsichtsbehörden auf Stufe Gemeinde in angemessener Weise.
-
-### 2 Die Oberaufsichtsbehörde trifft zur Behebung von Mängeln geeignete Massnahmen, indem sie insbesondere:
-
-### 1. Weisungen an die Aufsichtsbehörden auf Stufe Gemeinde erlässt, sie ermahnt oder verwarnt;
-
-### 2. Verfügungen und Entscheide von Amtes wegen oder im Rechtsmittelverfahren gemäss Artikel 17<sup>c</sup> Absatz 1 EG ZGB ändert oder aufhebt;
-
-### 3. Ersatzvornahmen anordnet.
-
-### 3 Die Kosten für Anordnungen von Ersatzvornahmen gemäss Absatz 2 Ziffer 3 oder weiterer allfällig notwendiger Massnahmen gehen grundsätzlich zu Lasten der unteren Aufsichtsbehörde.
-
-#### Art. 23 Information der Oberaufsichtsbehörde Die unteren Aufsichtsbehörden haben der Oberaufsichtsbehörde alle Verfügungen und Entscheide zur Kenntnis zuzustellen. <a id="art-23"></a>
-
-## III B/4/1
-
-## IX. Schlussbestimmung
-
-### Art. 24 Diese Verordnung tritt am 1. Juli 2002 in Kraft. Die Verordnung vom 8. September 1986 über die Errichtung, Änderung und Beaufsichtigung von Stiftungen wird damit aufgehoben. <a id="art-24"></a>
+SBE XII/4 227
