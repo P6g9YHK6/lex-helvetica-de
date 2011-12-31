@@ -3,10 +3,8 @@ sr: "711"
 title: "Bundesgesetz vom 20. Juni 1930 über die Enteignung (EntG)"
 short: "EntG"
 eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20070101/de"
-version_date: "2007-01-01"
-stale: true
-current_version_date: "2008-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20120101/de"
+version_date: "2012-01-01"
 type: "Bundesgesetz"
 adopted: "1930-06-20"
 in_force_since: "1932-01-01"
@@ -17,7 +15,7 @@ source_format: "pdf-a"
 
 ## (EntG)[^entg_1-1]
 
-vom 20. Juni 1930 (Stand am 13. Juni 2006)
+vom 20. Juni 1930 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft
 
@@ -25,9 +23,9 @@ gestützt auf die Artikel 22<sup>ter</sup> und 23 der Bundesverfassung[^entg_1-2
 
 beschliesst:
 
-[^entg_1-1]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591). 
+[^entg_1-1]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591). 
 [^entg_1-2]: [BS 1 3; AS 1969 1249]. Den genannten Bestimmungen entsprechen heute die Art. 26, 36 und 81 der BV vom 18. April 1999 (SR 101). 
-[^entg_1-3]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^entg_1-3]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 [^entg_1-4]: BBl 1926 II 1 
 
 ## Abschnitt I: Das Enteignungsrecht
@@ -38,7 +36,7 @@ I. Voraus- [^art_1-1] Das Enteignungsrecht kann geltend gemacht werden für Werk
 
 <sup>2</sup> Das Enteignungsrecht kann nur geltend gemacht werden, wenn und soweit es zur Erreichung des Zweckes notwendig ist.
 
-[^art_1-1]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591). 
+[^art_1-1]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591). 
 
 ### Art. 2 <a id="art-2"></a>
 
@@ -55,8 +53,8 @@ II. Ausübung Der Bund kann das Enteignungsrecht selbst ausüben oder es an Drit
 
 <sup>3</sup> Muss im Fall von Absatz 2 das Enteignungsrecht noch ausdrücklich erteilt werden, so entscheidet darüber das in der Sache zuständige Departement. Vorbehalten bleibt die Erteilung des Enteignungsrechts durch die Konzessionsbehörde in Konzessionen.[^art_3-2]
 
-[^art_3-1]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591). 
-[^art_3-2]: Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_3-1]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591). 
+[^art_3-2]: Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 ### III. Umfang
 
@@ -70,7 +68,7 @@ Das Enteignungsrecht kann in Anspruch genommen werden:
 - d.[^art_4-1] im Zusammenhang mit einem Werk für die Schutz-, Wiederherstellungs- und Ersatzmassnahmen nach den bundesrechtlichen Vorschriften über den Schutz der Umwelt, der Natur und der Landschaft;
 - e.[^art_4-2] für die Vorkehren, die zum Ersatz enteigneter Rechte oder zur Wahrung der öffentlichen Interessen erforderlich sind.
 
-[^art_4-1]: Fassung gemäss Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591). 
+[^art_4-1]: Fassung gemäss Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591). 
 [^art_4-2]: Ursprünglich Bst. d. 
 
 ### IV. Gegenstand
@@ -151,7 +149,7 @@ Rechte an Brunnen, Quellen und andern Wasserläufen, die für ein Grundstück, e
 
 <sup>2</sup> Das Begehren ist bei der Schätzungsverhandlung durch Verlangen einer doppelten Schätzung (Art. 71) zu stellen; wird gegen den Entscheid der Schätzungskommission über die Teilenteignung Beschwerde an das Bundesverwaltungsgericht erhoben, so kann das Begehren auch noch mit der Beschwerde verbunden werden. Der Enteigner hat sich innert 20 Tagen nach rechtskräftiger Feststellung der Entschädigung darüber zu erklären, ob er die Teilenteignung oder die Enteignung des Ganzen wählt.[^art_13-1]
 
-[^art_13-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_13-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 ### VII. Verzicht
 
@@ -171,8 +169,8 @@ Rechte an Brunnen, Quellen und andern Wasserläufen, die für ein Grundstück, e
 
 <sup>2</sup> Für den Schaden aus vorbereitenden Handlungen ist voller Ersatz zu leisten, der auf Kosten des Enteigners endgültig durch eine von der Kantonsregierung zu bezeichnende Behörde oder Amtsperson festzustellen ist. Der Bundesrat regelt das Verfahren.[^art_15-2]
 
-[^art_15-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_15-2]: Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_15-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_15-2]: Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 ## Abschnitt II: Entschädigung
 
@@ -224,9 +222,11 @@ Bei der Festsetzung der Entschädigung sind alle Nachteile zu berücksichtigen, 
 
 <sup>4</sup> Übersteigt die endgültige Entschädigung die bereits geleistete Zahlung, so ist der Differenzbetrag vom Tag des Eigentumsübergangs an bis zur Bezahlung zum üblichen Zinsfuss zu verzinsen. Ein zuviel ausbezahlter Betrag ist zurückzuerstatten.
 
-[^art_19-1]: Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_19-1]: Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
-#### 1.bis14 Berechnung im allgemeinen
+#### 1bis.[^1bis_berechnung_im_allgemeinen-1] Berechnung im allgemeinen
+
+[^1bis_berechnung_im_allgemeinen-1]: Nummerierung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 ##### Art. 20 <a id="art-20"></a>
 
@@ -448,7 +448,7 @@ Konnten Begehren des Enteigneten um Wiederherstellung gestörter privater Wegver
 - a. im Fall von Absatz 1 Buchstabe a binnen 30 Tagen seit Wegfall des die Anmeldung hindernden Grundes oder seitdem der Forderungsberechtigte vom Bestand seines Rechts Kenntnis erhalten hat, und
 - b. im Fall von Absatz 1 Buchstabe b binnen sechs Monaten, seitdem der Forderungsberechtigte von der Inanspruchnahme, Schmälerung oder Schädigung Kenntnis erhalten hat.
 
-[^art_41-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_41-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 ### VII. Enteignungsbann
 
@@ -458,13 +458,15 @@ Konnten Begehren des Enteigneten um Wiederherstellung gestörter privater Wegver
 
 Vom Tage der öffentlichen Bekanntmachung der Planauflage und, im abgekürzten Verfahren, vom Tage der Zustellung der Anzeige an den Enteigneten an dürfen ohne Zustimmung des Enteigners keine die Enteignung erschwerenden rechtlichen oder tatsächlichen Verfügungen mehr getroffen werden.
 
-#### 2. Vormerkung der Verfügungsbeschränkung
+#### 2. Anmerkung der Beschränkung der
 
 ##### Art. 43 <a id="art-43"></a>
 
-<sup>1</sup> Der Enteigner kann gegen Vorweisung einer Bescheinigung des Gemeinderates über die Planauflage im Grundbuch eine Verfügungsbeschränkung vormerken lassen.
+<sup>1</sup> Der Enteigner kann gegen Vorweisung einer Bescheinigung des Gemeinderates über die Planauflage im Grundbuch eine Beschränkung der Verfügungsbefugnis anmerken lassen.[^art_43-1]
 
 <sup>2</sup> Im abgekürzten Verfahren genügt der Ausweis über die Benachrichtigung des Enteigneten.
+
+[^art_43-1]: Fassung gemäss Ziff. II 5 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
 
 #### 3. Schadenersatzpflicht
 
@@ -490,9 +492,10 @@ Vom Tage der öffentlichen Bekanntmachung der Planauflage und, im abgekürzten V
 
 <sup>3</sup> Leistet der Enteigner der Vorladung keine Folge, so setzt der Präsident eine neue Verhandlung an. Bleiben Enteignete aus, so fällt ihnen gegenüber das Einigungsverfahren dahin, sofern nicht der Präsident eine zweite Verhandlung für notwendig erachtet.[^art_45-1]
 
-[^art_45-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+<sup>4</sup> …[^art_45-2]
 
-#### 2. ...
+[^art_45-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_45-2]: Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1972 904; BBl 1970 I 1010). 
 
 ##### Art. 46[^art_46-1] <a id="art-46"></a>
 
@@ -528,7 +531,7 @@ In der Verhandlung sind die Einsprachen gegen die Enteignung, die Begehren nach 
 
 Die streitig gebliebenen Einsprachen gegen die Enteignung und Begehren nach den Artikeln 7–10 übermittelt der Präsident der Schätzungskommission, allfällig mit seinem Gutachten, dem in der Sache zuständigen Departement.
 
-[^art_50-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_50-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 #### 2. Planänderungen
 
@@ -542,7 +545,7 @@ Haben Einsprachen voraussichtlich namhafte Planänderungen auch für andere Ente
 
 Führt das Einigungsverfahren nicht zu einer gütlichen Erledigung einer Einsprache oder eines Begehrens nach den Artikeln 7–10, so setzt die Schätzungskommission das Verfahren über die davon abhängigen Entschädigungsansprüche nach Möglichkeit fort.
 
-[^art_52-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_52-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 #### 4. Wirkungen
 
@@ -560,9 +563,9 @@ Führt das Einigungsverfahren nicht zu einer gütlichen Erledigung einer Einspra
 
 <sup>2</sup> Die Verständigung ist auch für die dadurch zu Verlust kommenden Grundpfand-, Grundlast- und Nutzniessungsberechtigten verbindlich, sofern sie ihnen persönlich durch Anzeige des Präsidenten der Schätzungskommission zur Kenntnis gebracht worden ist und die Berechtigten nicht bei ihm innert 30 Tagen die Durchführung des Schätzungsverfahrens verlangt haben.
 
-## Abschnitt V:[^abschnitt_v_21_einspracheentscheid-1] Einspracheentscheid
+## Abschnitt V:[^abschnitt_v_23_einspracheentscheid-1] Einspracheentscheid
 
-[^abschnitt_v_21_einspracheentscheid-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^abschnitt_v_23_einspracheentscheid-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 ### I. Entscheid
 
@@ -594,11 +597,13 @@ Kommt eine Einigung über die Entschädigungen nicht zustande, so wird das Schä
 
 Der Bundesrat teilt durch Verordnung das Gebiet der Eidgenossenschaft in Schätzungskreise ein.
 
-[^art_58-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_58-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 ### III. Schätzungskommissionen
 
-#### Art. 59[^art_59-1] <a id="art-59"></a>
+#### 1. Mitgliederzahl und Wahlart
+
+##### Art. 59[^art_59-1] <a id="art-59"></a>
 
 <sup>1</sup> Für jeden Kreis wird eine Schätzungskommission bestellt. Sie besteht:
 
@@ -608,9 +613,9 @@ Der Bundesrat teilt durch Verordnung das Gebiet der Eidgenossenschaft in Schätz
 
 <sup>2</sup> Die vom Bundesrat und von den Kantonsregierungen gewählten Mitglieder sollen verschiedenen Berufsgruppen angehören und die für die Schätzung nötigen Fachkenntnisse besitzen.
 
-[^art_59-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_59-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
-[^art_59-3]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_59-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_59-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
+[^art_59-3]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### 2. Besetzung
 
@@ -624,8 +629,8 @@ Der Bundesrat teilt durch Verordnung das Gebiet der Eidgenossenschaft in Schätz
 
 <sup>4</sup> Im Einverständnis mit den Parteien entscheidet der Präsident oder der von ihm bezeichnete Stellvertreter im Anschluss an das Einigungsverfahren ohne Beizug der übrigen Mitglieder. Die Beschwerde (Art. 77 ff.) bleibt vorbehalten.[^art_60-2]
 
-[^art_60-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_60-2]: Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_60-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_60-2]: Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### 3. Amtsdauer, Verantwortlichkeit
 
@@ -633,8 +638,8 @@ Der Bundesrat teilt durch Verordnung das Gebiet der Eidgenossenschaft in Schätz
 
 Die Präsidenten, ihre Stellvertreter und die Mitglieder der Schätzungskommissionen werden auf die gleiche sechsjährige Amtsdauer wie die Mitglieder des Bundesverwaltungsgerichts gewählt.[^art_61-2] Sie und ein beigezogener Sekretär sind der Bundesgesetzgebung über die zivilrechtliche und die strafrechtliche Verantwortlichkeit der eidgenössischen Behörden und Beamten unterstellt.
 
-[^art_61-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_61-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_61-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_61-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### 4. Ausstand
 
@@ -642,8 +647,8 @@ Die Präsidenten, ihre Stellvertreter und die Mitglieder der Schätzungskommissi
 
 Die Präsidenten, ihre Stellvertreter und die Mitglieder der Schätzungskommissionen unterstehen den für den Ausstand von Mitgliedern des Bundesgerichts aufgestellten Regeln.[^art_62-2] Über den Ausstand entscheidet im Streitfall die Schätzungskommission als erste Instanz unter Ausschluss der betroffenen Mitglieder.
 
-[^art_62-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_62-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_62-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_62-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### 5. Aufsicht
 
@@ -653,7 +658,7 @@ Die Präsidenten, ihre Stellvertreter und die Mitglieder der Schätzungskommissi
 
 <sup>2</sup> Der Bundesrat erlässt die erforderlichen Ausführungsvorschriften zum Verfahren.
 
-[^art_63-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_63-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### 6. Zuständigkeit
 
@@ -676,9 +681,9 @@ Die Präsidenten, ihre Stellvertreter und die Mitglieder der Schätzungskommissi
 
 <sup>2</sup> Die Schätzungskommission entscheidet selbst über ihre Zuständigkeit.[^art_64-3]
 
-[^art_64-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_64-2]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_64-3]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_64-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_64-2]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_64-3]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 ##### b. Örtliche
 
@@ -688,7 +693,7 @@ Die Präsidenten, ihre Stellvertreter und die Mitglieder der Schätzungskommissi
 
 <sup>2</sup> Auf Antrag einer Partei oder des Präsidenten einer Schätzungskommission kann das Bundesverwaltungsgericht ausnahmsweise eine Schätzungskommission auch zur Beurteilung von Enteignungen ausserhalb ihres Kreises zuständig erklären, um eine einheitliche Schätzung oder eine Kostenersparnis zu erzielen.[^art_65-1]
 
-[^art_65-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_65-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 ### IV. Verfahren
 
@@ -719,7 +724,7 @@ Die Schätzungskommission ist durch ihren Präsidenten einzuberufen:
 
 <sup>2</sup> Vor besonders schwierigen Entscheiden kann der Präsident einen weiteren Schriftwechsel anordnen.[^art_68-1]
 
-[^art_68-1]: Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_68-1]: Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 #### 4. Bestrittene Rechte
 
@@ -729,7 +734,7 @@ Die Schätzungskommission ist durch ihren Präsidenten einzuberufen:
 
 <sup>2</sup> Die Parteien können jedoch durch ausdrückliche Erklärung den Entscheid auch über den Bestand des Rechtes der Schätzungskommission anheim stellen; die Beschwerde (Art. 77 ff.) bleibt auch insofern vorbehalten.[^art_69-1]
 
-[^art_69-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_69-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### 5. Doppelte Schätzung
 
@@ -788,11 +793,11 @@ Liegt ein Begehren um Ausdehnung der Enteignung vor, so hat die Schätzungskommi
 
 Soweit der Entscheid der Schätzungskommission nicht mit Beschwerde angefochten wird, hat er die Wirkung eines rechtskräftigen Entscheids des Bundesverwaltungsgerichts; er unterliegt den gleichen Rechtsmitteln wie ein solcher Entscheid.
 
-[^art_75-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_75-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 ## Abschnitt VI<sup>bis</sup>: Vorzeitige Besitzeinweisung[^abschnitt_vibis_vorzeitige_besitzeinweis-1]
 
-[^abschnitt_vibis_vorzeitige_besitzeinweis-1]: Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^abschnitt_vibis_vorzeitige_besitzeinweis-1]: Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 ### Voraussetzungen, Zuständigkeit, Verfahren
 
@@ -808,15 +813,12 @@ Soweit der Entscheid der Schätzungskommission nicht mit Beschwerde angefochten 
 
 <sup>5</sup> Der Enteigner ist auf Verlangen des Enteigneten zur vorherigen Sicherstellung einer angemessenen Summe oder zu Abschlagszahlungen oder zu beidem zu verhalten. Die Abschlagszahlungen sind gemäss Artikel 94 zu verteilen. Auf alle Fälle ist die endgültige Entschädigung vom Tage der Besitzergreifung an zum üblichen Zinsfuss zu verzinsen und ist ein allfällig weiter gehender Schaden zu ersetzen.
 
-<sup>6</sup> …[^art_76-3]
+[^art_76-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_76-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
-[^art_76-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_76-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
-[^art_76-3]: Aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
+## Abschnitt VII: Beschwerde[^abschnitt_vii_beschwerde47-1]
 
-## Abschnitt VII: Beschwerde[^abschnitt_vii_beschwerde45-1]
-
-[^abschnitt_vii_beschwerde45-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^abschnitt_vii_beschwerde47-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 ### I. Grundsatz
 
@@ -828,7 +830,7 @@ Soweit der Entscheid der Schätzungskommission nicht mit Beschwerde angefochten 
 
 <sup>3</sup> Im Verfahren vor dem Bundesverwaltungsgericht gegen Entscheide über die Festsetzung der Entschädigung sind neue Begehren zulässig, soweit sie nachweisbar nicht schon vor der Schätzungskommission gestellt werden konnten.
 
-[^art_77-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_77-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 [^art_77-2]: SR 173.32 
 
 ### II. Berechtigte, Anschluss
@@ -839,14 +841,14 @@ Soweit der Entscheid der Schätzungskommission nicht mit Beschwerde angefochten 
 
 <sup>2</sup> Die Gegenpartei kann innert zehn Tagen nach Empfang der Mitteilung von der Beschwerde beim Bundesverwaltungsgericht den Anschluss erklären und dabei selbständige Anträge stellen.[^art_78-2] Diese sind gleichzeitig zu begründen. Der Anschluss fällt dahin, wenn die Beschwerde zurückgezogen oder wenn auf sie nicht eingetreten wird.
 
-[^art_78-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_78-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_78-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_78-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
-### III.
+### III. …
 
 #### Art. 79[^art_79-1] <a id="art-79"></a>
 
-[^art_79-1]: Aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
+[^art_79-1]: Aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 ### IV. Oberschätzungskommission
 
@@ -858,8 +860,8 @@ Soweit der Entscheid der Schätzungskommission nicht mit Beschwerde angefochten 
 
 <sup>2</sup> Auf die Mitglieder der Oberschätzungskommission finden die Artikel 61 und 62 Anwendung. Über den Ausstand entscheidet im Streitfall das Bundesverwaltungsgericht, oder, im Beschwerdeverfahren vor dem Bundesgericht, das Bundesgericht.[^art_80-2]
 
-[^art_80-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
-[^art_80-2]: Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_80-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
+[^art_80-2]: Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### 2. Gesamtsitzungen
 
@@ -867,11 +869,11 @@ Soweit der Entscheid der Schätzungskommission nicht mit Beschwerde angefochten 
 
 Das Bundesverwaltungsgericht kann die Oberschätzungskommission zur Beratung von allgemeinen Grundsätzen für die Schätzungen zu Gesamtsitzungen unter dem Vorsitz eines seiner Richter einberufen.
 
-[^art_81-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_81-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### 3. Mitwirkung im Beschwerdeverfahren[^3_mitwirkung_im_beschwerdeverfahren-1]
 
-[^3_mitwirkung_im_beschwerdeverfahren-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^3_mitwirkung_im_beschwerdeverfahren-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 ##### Art. 82 <a id="art-82"></a>
 
@@ -881,9 +883,9 @@ Das Bundesverwaltungsgericht kann die Oberschätzungskommission zur Beratung von
 
 <sup>3</sup> Für die Beurteilung von Beschwerden, die dasselbe Werk betreffen, sind in der Regel die gleichen Mitglieder der Oberschätzungskommission und die gleichen Sachverständigen beizuziehen.[^art_82-1]
 
-[^art_82-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_82-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
-### V.-VII.
+### V.–VII. …
 
 #### Art. 83-85[^art_83-1] <a id="art-83"></a> <a id="art-84"></a> <a id="art-85"></a>
 
@@ -905,7 +907,7 @@ Das Bundesverwaltungsgericht kann die Oberschätzungskommission zur Beratung von
 
 <sup>2</sup> Für das Beschwerderecht gilt Artikel 78 Absatz 1. Im Übrigen richtet sich das Verfahren nach dem Bundesgerichtsgesetz vom 17. Juni 2005.
 
-[^art_87-1]: Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1972 904; BBl 1970 I 1010). Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_87-1]: Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1972 904; BBl 1970 I 1010). Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 [^art_87-2]: SR 173.110 
 
 ## Abschnitt VIII: Vollzug
@@ -914,7 +916,7 @@ Das Bundesverwaltungsgericht kann die Oberschätzungskommission zur Beratung von
 
 #### Art. 88 <a id="art-88"></a>
 
-<sup>1</sup> Die Entschädigung für die Enteignung ist innert 20 Tagen nach ihrer rechtskräftigen Feststellung zu entrichten und, soweit sie in Geld besteht, nach Ablauf dieser Frist zum üblichen Zinsfusse zu verzinsen. Ist eine endgültige Vermessung der vom Enteigner beanspruchten Grundfläche in diesem Zeitpunkte noch nicht möglich, so sind vorläufig 90 vom Hundert der Entschädigung, berechnet nach den Massen im aufgelegten Plane, auszubezahlen. Vorbehalten bleibt eine spätere Nach oder Rückforderung.
+<sup>1</sup> Die Entschädigung für die Enteignung ist innert 20 Tagen nach ihrer rechtskräftigen Feststellung zu entrichten und, soweit sie in Geld besteht, nach Ablauf dieser Frist zum üblichen Zinsfusse zu verzinsen. Ist eine endgültige Vermessung der vom Enteigner beanspruchten Grundfläche in diesem Zeitpunkte noch nicht möglich, so sind vorläufig 90 vom Hundert der Entschädigung, berechnet nach den Massen im aufgelegten Plane, auszubezahlen. Vorbehalten bleibt eine spätere Nach- oder Rückforderung.
 
 <sup>2</sup> Bei Säumnis mit andern als Geldleistungen setzt der Präsident der Schätzungskommission dem Enteigner auf Begehren des Berechtigten eine angemessene Frist zur Erfüllung an, mit der Androhung, dass sonst die Arbeiten vom Berechtigten selbst auf Rechnung des Pflichtigen erstellt werden können. In diesem Falle kann der Berechtigte vom Enteigner einen angemessenen Vorschuss verlangen, der im Streitfall durch den Präsidenten der Schätzungskommission festgesetzt wird.
 
@@ -946,7 +948,7 @@ Das Bundesverwaltungsgericht kann die Oberschätzungskommission zur Beratung von
 
 <sup>2</sup> Die gleiche Wirkung hat die Bezahlung einer Entschädigung, die nach Einleitung des Enteignungsverfahrens durch Parteivereinbarung festgesetzt wurde.
 
-[^art_91-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_91-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 ### III. Steuern und Gebühren
 
@@ -961,6 +963,10 @@ Für den Eigentumsübergang infolge Enteignung dürfen keine Handänderungssteue
 <sup>1</sup> Der Enteigner kann sofort nach der gültigen Entrichtung der Entschädigung und der allfällig nötigen Vermessung verlangen, dass der Rechtserwerb durch Enteignung im Grundbuch eingetragen werde.
 
 <sup>2</sup> Der Präsident der Schätzungskommission kann die Ermächtigung zur Eintragung auch schon vor der endgültigen Vermessung erteilen, wenn der Enteigner es verlangt und nachweist, dass dies für ihn von Interesse ist, und wenn er für die Entrichtung der Entschädigung hinreichende Sicherheit leistet.
+
+<sup>3</sup> Die Schätzungskommission ordnet auf Begehren des Enteigners an, dass die Auszahlung einer Entschädigung für die Enteignung von Nachbarrechten im Grundbuch angemerkt wird.[^art_93-1]
+
+[^art_93-1]: Eingefügt durch Ziff. II 5 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
 
 ### V. Verteilung
 
@@ -986,10 +992,10 @@ Für den Eigentumsübergang infolge Enteignung dürfen keine Handänderungssteue
 
 <sup>4</sup> Für den aus der Verletzung gesetzlicher Vorschriften entstehenden Schaden haften die Kantone den Geschädigten gemäss Artikel 955 des Zivilgesetzbuches[^art_95-2].
 
-[^art_95-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_95-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 [^art_95-2]: SR 210 
 
-##### b. Aufforderung zur Forderungsanmeldung
+##### b. Aufforderung zur Forderungs-
 
 ###### Art. 96 <a id="art-96"></a>
 
@@ -1013,7 +1019,7 @@ Für den Eigentumsübergang infolge Enteignung dürfen keine Handänderungssteue
 
 Die Entschädigungen für untergegangene Dienstbarkeiten fallen an die Grundpfand- und Grundlastberechtigten des herrschenden Grundstückes nach ihrem Rang.
 
-##### e. Auflegung und Anfechtung des Verteilungs-
+##### e. Auflegung und Anfechtung des Verteilungsplanes
 
 ###### Art. 99 <a id="art-99"></a>
 
@@ -1049,13 +1055,12 @@ Die Entschädigungen für untergegangene Dienstbarkeiten fallen an die Grundpfan
 
 <sup>1</sup> Der Enteignete, der nicht ausdrücklich durch schriftliche Erklärung darauf verzichtet hat, kann die Rückübertragung eines enteigneten Rechtes gegen Rückerstattung des Wertes und, wo die Umstände es rechtfertigen, des Minderwertes verlangen:
 
-- a.[^art_102-1] wenn es innert 5 Jahren seit dem Erwerb des Rechts durch den Enteigner nicht zu dem Zwecke verwendet wurde, zu dem es enteignet worden ist. Im Falle unverschuldeter Unmöglichkeit der Vollendung des Werkes kann das in der Sache zuständige Departement die Frist erstrecken;
-- b. wenn bei Enteignung für die künftige Erweiterung eines bestehenden Werkes das enteignete Recht innert 25 Jahren nicht zu diesem Zwecke verwendet wurde;
+- a.[^art_102-1] wenn es innert 5 Jahren seit dem Erwerb des Rechts durch den Enteigner nicht zu dem Zwecke verwendet wurde, zu dem es enteignet worden ist. Im Falle unverschuldeter Unmöglichkeit der Vollendung des Werkes kann das in der Sache zuständige Departement die Frist erstrecken; b. wenn bei Enteignung für die künftige Erweiterung eines bestehenden Werkes das enteignete Recht innert 25 Jahren nicht zu diesem Zwecke verwendet wurde;
 - c. wenn es, ohne eine Verwendung zu einem öffentlichen Zwecke erhalten zu haben, veräussert oder zu einem Zwecke verwendet werden soll, für den das Enteignungsrecht nicht bewilligt ist.
 
 <sup>2</sup> Im Falle der Ausdehnung der Enteignung nach den Artikeln 12 und 13 kann das Rückforderungsrecht nur ausgeübt werden, wenn seine Voraussetzungen für das Ganze zutreffen, und es kann sich auch nur auf das Ganze erstrecken.
 
-[^art_102-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_102-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 ### II. Berechtigte
 
@@ -1097,10 +1102,10 @@ Innert drei Monaten seit der Anerkennung oder der rechtskräftigen Feststellung 
 
 #### Art. 108[^art_108-1] <a id="art-108"></a>
 
-Wird das Rückforderungsrecht bestritten oder können sich die Parteien über die Höhe der Gegenleistung nicht verständigen, so entscheidet die Schätzungskommission. ...[^art_108-2]
+Wird das Rückforderungsrecht bestritten oder können sich die Parteien über die Höhe der Gegenleistung nicht verständigen, so entscheidet die Schätzungskommission. …[^art_108-2]
 
-[^art_108-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_108-2]: Satz aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
+[^art_108-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_108-2]: Satz aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 ## Abschnitt X: Verschiedene Bestimmungen
 
@@ -1122,7 +1127,7 @@ Wird das Rückforderungsrecht bestritten oder können sich die Parteien über di
 
 Die Fristen im Verfahren vor den Schätzungskommissionen bestimmen sich nach den Artikeln 20–24 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_110-2].
 
-[^art_110-1]: Aufgehoben durch Ziff. II Abs. 1 Ziff. 10 des BG vom 20. Dez 1968 über die Änderung des OG (SR 173.110 am Ende, SchlB Änd. vom 20. Dez. 1968). Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_110-1]: Aufgehoben durch Ziff. II Abs. 1 Ziff. 10 des BG vom 20. Dez 1968 über die Änderung des OG (SR 173.110 am Ende, SchlB Änd. vom 20. Dez. 1968). Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 [^art_110-2]: SR 172.021 
 
 ### III. Parteieingaben
@@ -1131,7 +1136,7 @@ Die Fristen im Verfahren vor den Schätzungskommissionen bestimmen sich nach den
 
 Die in diesem Gesetz vorgeschriebenen Eingaben an die Schätzungskommission sind mindestens mit den für die Zustellung an die Gegenparteien nötigen Doppeln einzureichen.
 
-[^art_111-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_111-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 ### IV. Stempelfreiheit
 
@@ -1141,11 +1146,15 @@ Die von den Parteien eingelegten und die von der Schätzungskommission und ihrem
 
 ### V. Kosten 1.[^v_kosten_1_verordnung_des_bundesrates-1] Verordnung des Bundesrates
 
-[^v_kosten_1_verordnung_des_bundesrates-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^v_kosten_1_verordnung_des_bundesrates-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### Art. 113 <a id="art-113"></a>
 
 <sup>1</sup> Über die Gebühren für Verrichtungen nach diesem Gesetz sowie über die Entschädigungen der Schätzungskommissionen und ihrer Präsidenten erlässt der Bundesrat eine Verordnung.
+
+<sup>2</sup> …[^art_113-1]
+
+[^art_113-1]: Aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### 2. Verteilung, Zuständigkeit
 
@@ -1159,7 +1168,7 @@ Die von den Parteien eingelegten und die von der Schätzungskommission und ihrem
 
 <sup>4</sup> Im Einspracheverfahren (Art. 55) entscheidet über die Kosten das in der Sache zuständige Departement oder die nach Artikel 46 Absatz 2 des Bundesgesetzes vom 22. Dezember 1916[^art_114-3] über die Nutzbarmachung der Wasserkräfte zuständige kantonale Behörde. Wird das Verfahren mit der Einigungsverhandlung abgeschlossen oder urteilt der Präsident allein, so entscheidet er über die Kosten; in den andern Fällen steht der Entscheid der Schätzungskommission zu.
 
-[^art_114-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_114-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 [^art_114-2]: SR 273 
 [^art_114-3]: SR 721.80 
 
@@ -1175,11 +1184,11 @@ Die von den Parteien eingelegten und die von der Schätzungskommission und ihrem
 
 <sup>4</sup> Artikel 114 Absätze 3 und 4 sind entsprechend anwendbar.
 
-[^art_115-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_115-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 
 #### 4.[^4_im_verfahren_vor_dem_bundesverwaltungs-1] Im Verfahren vor dem Bundesverwaltungsgericht und dem Bundesgericht
 
-[^4_im_verfahren_vor_dem_bundesverwaltungs-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^4_im_verfahren_vor_dem_bundesverwaltungs-1]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 ##### Art. 116[^art_116-1] <a id="art-116"></a>
 
@@ -1189,11 +1198,11 @@ Die von den Parteien eingelegten und die von der Schätzungskommission und ihrem
 
 <sup>3</sup> Im Verfahren vor dem Bundesgericht richtet sich die Kostenpflicht nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^art_116-4].[^art_116-5]
 
-[^art_116-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
-[^art_116-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_116-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
+[^art_116-2]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 [^art_116-3]: SR 273 
 [^art_116-4]: SR 173.110 
-[^art_116-5]: Eingefügt durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_116-5]: Eingefügt durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 ### VI. Sicherstellung
 
@@ -1207,12 +1216,12 @@ Der Bund, die Kantone und die Gemeinden sind, wenn sie das Enteignungsrecht aus�
 
 Wer Signale, Pfähle oder andere Zeichen, die bei einer Vermessung, Aussteckung oder Profilierung zum Zwecke einer Enteignung auf Grund dieses Gesetzes angebracht wurden, beseitigt, beschädigt oder verändert, wird, sofern nicht nach dem Strafgesetzbuch[^art_118-2] eine schwerere Strafe angedroht ist, mit Busse bis zu 300 Franken bestraft.
 
-[^art_118-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+[^art_118-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). 
 [^art_118-2]: SR 311.0 
 
 ## Abschnitt XI: Übergangs- und Schlussbestimmungen
 
-### I. Zusammentreffen von eidgenössischem
+### I. Zusammentreffen von eidgenössischem und kantonalem Recht
 
 #### Art. 119 <a id="art-119"></a>
 
@@ -1239,30 +1248,9 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 #### Art. 121 <a id="art-121"></a>
 
-Das Bundesgesetz vom 24. Juni 1902[^art_121-1] über die elektrischen Schwach- und Starkstromanlagen erfährt mit dem Inkrafttreten dieses Gesetzes folgende Änderungen:
+…[^art_121-1]
 
-- a. dem Artikel 43 wird als Absatz 2 beigefügt:[^art_121-2]
-
-…
-
-- b. Die Artikel 48 Absatz 2 letzter Satz, 49, 50 Absatz 2 erhalten die Fassung:[^art_121-3]
-
-…
-
-- c. Die Artikel 51 und 52 werden aufgehoben.
-- d. Artikel 53 erhält die Fassung:[^art_121-4]
-
-... e. Es wird ein neuer Artikel 53<sup>bis</sup> eingefügt:[^art_121-5]
-
-…
-
-- f. Artikel 54 wird aufgehoben.
-
-[^art_121-1]: SR 734.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG. 
-[^art_121-2]: Dieser Art. hat heute eine neue Fassung. 
-[^art_121-3]: Diese Art. sind heute aufgehoben. 
-[^art_121-4]: Dieser Art. ist heute aufgehoben. 
-[^art_121-5]: Dieser Art. ist heute aufgehoben. 
+[^art_121-1]: Die Änderungen können unter AS 47 689 konsultiert werden. 
 
 ### IV. Inkrafttreten
 
@@ -1276,15 +1264,13 @@ Das Bundesgesetz vom 24. Juni 1902[^art_121-1] über die elektrischen Schwach- u
 
 Datum des Inkrafttretens: 1. Januar 1932[^art_122-1]
 
-[^art_122-1]: BRB vom 3. Nov. 1931 (AS 47 721) 
+[^art_122-1]: BRB vom 3. Nov. 1931 
 
 ## Schlussbestimmungen der Änderung vom 18. März 1971[^schlussbestimmungen_der_änderung_vom_18_-1]
 
 II
 
-Artikel 19<sup>bis</sup> findet Anwendung auf alle Enteignungsverfahren, für welche im Zeitpunkt der Inkraftsetzung dieser Bestimmung die Einsprachefrist gemäss den Artikeln 30 und 31 noch nicht abgelaufen ist.
-
-III
+Artikel 19<sup>bis</sup> findet Anwendung auf alle Enteignungsverfahren, für welche im Zeitpunkt der Inkraftsetzung dieser Bestimmung die Einsprachefrist gemäss den Artikeln 30 und 31 noch nicht abgelaufen ist. III
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.[^schlussbestimmungen_der_änderung_vom_18_-2]
 
@@ -1299,6 +1285,4 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.[^schlus
 
 [^schlussbestimmungen_zur_änderung_vom_17_-1]: AS 2006 2197 Anhang Ziff. 65; BBl 2001 4202 
 
-<sup>12</sup> Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). Siehe auch Ziff. II dieses Gesetzes (am Ende, SchlB Änd. vom 18. März 1971). 
-
-<sup>14</sup> Nummerierung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904 914; BBl 1970 I 1010). 
+<sup>12</sup> Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010). Siehe auch Ziff. II dieses Gesetzes (am Ende, SchlB Änd. vom 18. März 1971). 
