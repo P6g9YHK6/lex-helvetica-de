@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -41,3 +41,4 @@
 | [172.220.141.1](172.220.141.1%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%20Bund%20%28VRAB%29.md) | Vorsorgereglement vom 15. Juni 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund (VRAB) | VRAB | 2012-01-01 | 2012-01-01 ([AS 2012 1281](https://fedlex.data.admin.ch/eli/oc/2012/190)) |
 | [172.220.142](172.220.142%20Verordnung%20%C3%BCber%20das%20parit%C3%A4tische%20Organ%20des%20Vorsorgewerks%20ETH-Bereich%20%28VPO-ETH%2C%20VPO%20ETH%29.md) | Verordnung vom 4. Juli 2007 über das paritätische Organ des Vorsorgewerks ETH-Bereich (VPO-ETH) | VPO ETH | 2007-09-01 | 2009-01-01 ([AS 2008 2923](https://fedlex.data.admin.ch/eli/oc/2008/404)) |
 | [172.220.142.1](172.220.142.1%20Vorsorgereglement%20des%20Vorsorgewerks%20ETH-Bereich%20f%C3%BCr%20die%20Mitarbeiterinnen%20und%20Mitarbeiter%E2%80%A6%20%28VR-ETH%201%29.md) | Vorsorgereglement vom 3. Dezember 2007 des Vorsorgewerks ETH-Bereich für die Mitarbeiterinnen und Mitarbeiter des ETH-Bereichs (VR-ETH 1) | VR-ETH 1 | 2012-01-01 | 2012-01-01 ([AS 2012 1347](https://fedlex.data.admin.ch/eli/oc/2012/191)) |
+| [172.220.142.2](172.220.142.2%20Vorsorgereglement%20des%20Vorsorgewerks%20ETH-Bereich%20f%C3%BCr%20die%20Professorinnen%20und%20Professoren%E2%80%A6%20%28VR-ETH%202%29.md) | Vorsorgereglement vom 3. Dezember 2007 des Vorsorgewerks ETH-Bereich für die Professorinnen und Professoren der ETH (VR-ETH 2) | VR-ETH 2 | 2012-01-01 | 2012-01-01 ([AS 2012 1405](https://fedlex.data.admin.ch/eli/oc/2012/192)) |
