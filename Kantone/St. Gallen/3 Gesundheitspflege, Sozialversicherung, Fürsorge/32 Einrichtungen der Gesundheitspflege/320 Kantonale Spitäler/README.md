@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [320.30](320.30%20Statut%20der%20Spitalverbunde%20des%20Kantons%20St.Gallen%20%28SSV%29.md) | Statut der Spitalverbunde des Kantons St.Gallen | SSV | 2006-01-01 | 2010-02-18 |
 | [320.41](320.41%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Kader%C3%A4rztinnen%20und%20Kader%C3%A4rzte%20%28VBK%29.md) | Verordnung über die Besoldung der Kaderärztinnen und Kaderärzte | VBK | 2007-01-01 | 2012-01-01 |
 | [320.5](320.5%20Gesetz%20%C3%BCber%20die%20Psychiatrieverbunde%20%28GPV%29.md) | Gesetz über die Psychiatrieverbunde | GPV | 2012-01-01 | 2012-01-01 |
+| [320.50](320.50%20Statut%20der%20Psychiatrieverbunde%20%28SPV%29.md) | Statut der Psychiatrieverbunde | SPV | 2012-01-01 | 2012-01-01 |
