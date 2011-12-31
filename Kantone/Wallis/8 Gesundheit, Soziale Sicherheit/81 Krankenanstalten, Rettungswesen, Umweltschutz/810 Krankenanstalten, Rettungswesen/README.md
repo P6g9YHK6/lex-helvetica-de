@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [810.10](810.10%20Verordnung%20%C3%BCber%20die%20Gesundheitsplanung%20und%20die%20Subventionierung%20der%20Krankenanstalten%E2%80%A6.md) | Verordnung über die Gesundheitsplanung und die Subventionierung der Krankenanstalten und -institutionen |  | 2000-01-01 | 2011-01-01 |
+| [810.10](810.10%20Verordnung%20%C3%BCber%20die%20Gesundheitsplanung%20und%20die%20Subventionierung%20der%20Krankenanstalten%E2%80%A6.md) | Verordnung über die Gesundheitsplanung und die Subventionierung der Krankenanstalten und -institutionen |  | 2000-01-01 | 2012-01-01 |
 | [810.12](810.12%20Verordnung%20%C3%BCber%20die%20Betriebsbewilligungen%20f%C3%BCr%20Krankenanstalten%20und%20-institutionen.md) | Verordnung über die Betriebsbewilligungen für Krankenanstalten und -institutionen |  | 1996-12-01 | 1996-12-01 |
 | [810.13](810.13%20Verordnung%20%C3%BCber%20die%20ausserkantonalen%20Hospitalisierungen.md) | Verordnung über die ausserkantonalen Hospitalisierungen |  | 1998-01-01 | 2012-01-01 |
 | [810.20](810.20%20Verordnung%20%C3%BCber%20die%20Spitalplanung%20und%20Spitalfinanzierung.md) | Verordnung über die Spitalplanung und Spitalfinanzierung |  | 2012-01-01 | 2012-01-01 |
