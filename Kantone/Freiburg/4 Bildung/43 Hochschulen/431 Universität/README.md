@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -19,5 +19,4 @@
 | [431.41](431.41%20Verordnung%20%C3%BCber%20Zulassungsbeschr%C3%A4nkungen%202015-16%20f%C3%BCr%20die%20Lehrerinnen-%20und%20Lehrerbildung%E2%80%A6.md) | Verordnung über Zulassungsbeschränkungen 2015/16 für die Lehrerinnen- und Lehrerbildung für die französischsprachige Abteilung der Sekundarstufe II |  | 2007-10-15 | 2011-01-11 |
 | [431.62](431.62%20Verordnung%20%C3%BCber%20die%20Aufnahmekapazit%C3%A4t%20und%20den%20Eignungstest%20f%C3%BCr%20die%20Studieng%C3%A4nge%20der%20Human%E2%80%A6.md) | Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2015/16 |  | 2006-03-13 | 2011-03-15 |
 | [431.63](431.63%20Verordnung%20%C3%BCber%20die%20Zulassung%20ausl%C3%A4ndischer%20Kandidatinnen%20und%20Kandidaten%20zum%20Medizinstudium%E2%80%A6.md) | Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2015/16 |  | 2008-04-01 | 2011-12-01 |
-| [431.71](431.71%20Verordnung%20%C3%BCber%20die%20Zulassungsbegrenzung%20im%20Pilotjahr%202010-11%20des%20Master%20of%20Science%E2%80%A6.md) | Verordnung über die Zulassungsbegrenzung im Pilotjahr 2010/11 des Master of Science in Sportwissenschaften, Option «Unterricht», an der Universität Freiburg |  | 2010-03-15 | 2010-03-15 |
 | [431.72](431.72%20Verordnung%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Studienpl%C3%A4tze%202015-16%20f%C3%BCr%20den%20Studiengang%20des%20Bachelor%E2%80%A6.md) | Verordnung über die Beschränkung der Studienplätze 2015/16 für den Studiengang des Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg |  | 2011-10-11 | 2011-10-11 |
