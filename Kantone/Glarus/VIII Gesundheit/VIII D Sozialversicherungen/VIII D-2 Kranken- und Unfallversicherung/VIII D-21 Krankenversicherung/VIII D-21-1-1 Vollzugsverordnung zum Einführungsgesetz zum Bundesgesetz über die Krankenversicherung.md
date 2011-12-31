@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/21/1/1"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 link: "https://www.lexfind.ch/fe/de/tol/7537"
-version_date: "2007-01-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 in_force_since: "2007-01-01"
 source_format: "pdf"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 ## Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
-(Vom 21. August 2007)
+Vom 21. August 2007 (Stand 1. Januar 2012)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^vollzugsverordnung_zum_einführungsgesetz-1] und auf das Einführungsgesetz vom 7. Mai 2006 zum Bundesgesetz über die Kranken - ver sicherung (EG KVG)[^vollzugsverordnung_zum_einführungsgesetz-2],
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^vollzugsverordnung_zum_einführungsgesetz-1] und auf das Einführungsgesetz vom 7. Mai 2006 zum Bundesgesetz über die Krankenversicherung (EG KVG)[^vollzugsverordnung_zum_einführungsgesetz-2],
 
 verordnet:
 
-[^vollzugsverordnung_zum_einführungsgesetz-1]: GS I A/1/1
-[^vollzugsverordnung_zum_einführungsgesetz-2]: GS VIII D/21/1 1.7. 2008–33
+[^vollzugsverordnung_zum_einführungsgesetz-1]: GS I A /1/1
+[^vollzugsverordnung_zum_einführungsgesetz-2]: GS VIII D/21/1
 
 ### Art. 1 Departement Finanzen und Gesundheit <a id="art-1"></a>
 
@@ -34,16 +34,36 @@ verordnet:
 
 ### Art. 2 Hauptabteilung Gesundheit <a id="art-2"></a>
 
-Zuständige kantonale Verwaltungsbehörde zur Erfüllung der unter Artikel 4 Buchstaben b, e und f EG KVG aufgeführten Aufgaben sowie für die Abwicklung des Verrechnungsverkehrs für ausserkantonale Hospitalisationen (Bst. c) ist die Hauptabteilung Gesundheit.
+<sup>1</sup> Zuständige kantonale Verwaltungsbehörde zur Erfüllung der unter Artikel 4 Buchstaben b, f und g des Einführungsgesetzes aufgeführten Aufgaben sowie für die Abwicklung des Verrechnungsverkehrs für Hospitalisationen gemäss Artikel 49a KVG ist die Hauptabteilung Gesundheit. *
 
 ### Art. 3 Kantonsarzt oder Kantonsärztin <a id="art-3"></a>
 
-Zuständig für die Erteilung der Kostengutsprachen gemäss Artikel 4 Buchstabe c EG KVG ist der Kantonsarzt oder die Kantonsärztin.
+<sup>1</sup> Zuständig für die Erteilung der Kostengutsprachen gemäss Artikel 4 Buchstabe c des EG KVG ist der Kantonsarzt oder die Kantonsärztin nach Massgabe der Vereinbarung vom 8./19. September 2011 zwischen dem Kanton Graubünden und dem Kanton Glarus. Weisungsbefugte Behörde ist das Departement. *
 
 ### Art. 4 Individuelle Prämienverbilligung <a id="art-4"></a>
 
-Das Nähere zur individuellen Prämienverbilligung regelt die Verordnung über die individuelle Prämienverbilligung.
+<sup>1</sup> Das Nähere zur individuellen Prämienverbilligung regelt die Verordnung über die individuelle Prämienverbilligung[^art_4-1] .
+
+[^art_4-1]: GS VIII D/21/2 SBE X/6 354
 
 ### Art. 5 Inkrafttreten <a id="art-5"></a>
 
-Diese Verordnung tritt rückwirkend am 1. Januar 2007 in Kraft.
+<sup>1</sup> Diese Verordnung tritt rückwirkend am 1. Januar 2007 in Kraft.
+
+## VIII D/21/1/1
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 06.09.2011 | 01.01.2012 | Art. 2 Abs. 1 | geändert | SBE XII/3 187 |
+| 06.09.2011 | 01.01.2012 | Art. 3 Abs. 1 | geändert | SBE XII/3 187 |
+
+## VIII D/21/1/1
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Art. 2 Abs. 1 | 06.09.2011 | 01.01.2012 | geändert | SBE XII/3 187 |
+| Art. 3 Abs. 1 | 06.09.2011 | 01.01.2012 | geändert | SBE XII/3 187 |
