@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [213.500](213.500%20Zivilstandsverordnung%20des%20Kantons%20Graub%C3%BCnden%20%28KZStV%29.md) | Zivilstandsverordnung des Kantons Graubünden | KZStV | 2006-10-01 | 2011-01-01 ([GR 2010-064](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2329/pdf_file)) |
+| [213.500](213.500%20Zivilstandsverordnung%20des%20Kantons%20Graub%C3%BCnden%20%28KZStV%29.md) | Zivilstandsverordnung des Kantons Graubünden | KZStV | 2006-10-01 | 2012-01-01 ([GR 2011-054](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2509/pdf_file)) |
