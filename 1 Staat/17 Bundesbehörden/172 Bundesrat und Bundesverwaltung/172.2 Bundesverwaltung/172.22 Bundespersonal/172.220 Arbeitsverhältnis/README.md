@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -38,4 +38,5 @@
 | [172.220.117](172.220.117%20Verordnung%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20des%20Personals%20des%20Bundesstrafgerichts%E2%80%A6%20%28PVGer%29.md) | Verordnung vom 26. September 2003 über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts (PVGer) | PVGer | 2003-11-01 | 2011-12-15 ([AS 2011 5243](https://fedlex.data.admin.ch/eli/oc/2011/753)) |
 | [172.220.12](172.220.12%20Verordnung%20%C3%BCber%20die%20Entl%C3%B6hnung%20und%20weitere%20Vertragsbedingungen%20der%20obersten%20Kader%E2%80%A6%20%28Kaderlohnverordnung%29.md) | Verordnung vom 19. Dezember 2003 über die Entlöhnung und weitere Vertragsbedingungen der obersten Kader und Leitungsorgane von Unternehmen und Anstalten des Bundes (Kaderlohnverordnung) |  | 2004-02-01 | 2009-01-01 ([AS 2008 5363](https://fedlex.data.admin.ch/eli/oc/2008/750)) |
 | [172.220.141](172.220.141%20Verordnung%20%C3%BCber%20das%20parit%C3%A4tische%20Organ%20des%20Vorsorgewerks%20Bund%20%28VPOB%29.md) | Verordnung vom 2. Mai 2007 über das paritätische Organ des Vorsorgewerks Bund (VPOB) | VPOB | 2007-05-01 | 2008-07-01 ([AS 2008 2923](https://fedlex.data.admin.ch/eli/oc/2008/404)) |
+| [172.220.141.1](172.220.141.1%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%20Bund%20%28VRAB%29.md) | Vorsorgereglement vom 15. Juni 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund (VRAB) | VRAB | 2012-01-01 | 2012-01-01 ([AS 2012 1281](https://fedlex.data.admin.ch/eli/oc/2012/190)) |
 | [172.220.142](172.220.142%20Verordnung%20%C3%BCber%20das%20parit%C3%A4tische%20Organ%20des%20Vorsorgewerks%20ETH-Bereich%20%28VPO-ETH%2C%20VPO%20ETH%29.md) | Verordnung vom 4. Juli 2007 über das paritätische Organ des Vorsorgewerks ETH-Bereich (VPO-ETH) | VPO ETH | 2007-09-01 | 2009-01-01 ([AS 2008 2923](https://fedlex.data.admin.ch/eli/oc/2008/404)) |
