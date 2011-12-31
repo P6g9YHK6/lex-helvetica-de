@@ -3,8 +3,8 @@ sr: "272"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20110101/de"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20120101/de"
+version_date: "2012-01-01"
 type: "Bundesgesetz"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. Januar 2011)
+vom 19. Dezember 2008 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2078,11 +2078,13 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 - 6. Fristansetzung zur Sicherstellung bei Nutzniessung und Entzug des Besitzes (Art. 760 und 762 ZGB),
 - 7. Anordnung der Schuldenliquidation des Nutzniessungsvermögens (Art. 766 ZGB),
 - 8. Massnahmen zu Gunsten des Pfandgläubigers zur Sicherung des Grundpfands (Art. 808 Abs. 1 und 2 sowie Art. 809–811 ZGB),
-- 9. Anordnung über die Stellvertretung bei Schuldbrief (Art. 860 Abs. 3 ZGB),
-- 10. Kraftloserklärung von Schuldbrief (Art. 870 und 871 ZGB),
+- 9.[^art_249-2] Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3 ZGB),
+- 10.[^art_249-3] Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
 - 11. Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Streitfall (Art. 960 Abs. 1 Ziff. 1, 961 Abs. 1 Ziff. 1 und 966 Abs. 2 ZGB).
 
 [^art_249-1]: SR 210 
+[^art_249-2]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
+[^art_249-3]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
 
 #### Art. 250 Obligationenrecht <a id="art-250"></a>
 
@@ -2605,7 +2607,7 @@ Das summarische Verfahren ist anwendbar für:
 - e. die Festlegung, Anpassung oder Aufhebung der Geldbeiträge und die Regelung der Benützung der Wohnung und des Hausrats (Art. 17 Abs. 2 und 4 PartG);
 - f. die Verpflichtung einer Partnerin oder eines Partners zur Mitwirkung bei der Aufnahme eines Inventars (Art. 20 Abs. 1 PartG);
 - g. die Beschränkung der Verfügungsbefugnis einer Partnerin oder eines Partners über bestimmte Vermögenswerte (Art. 22 Abs. 1 PartG);
-- h. die Einräumung von Fristen zur Begleichung von Schulden zwischen den Partnerinnen oder Partner (Art. 23 Abs. 1 PartG).
+- h. die Einräumung von Fristen zur Begleichung von Schulden zwischen den Partnerinnen oder Partnern (Art. 23 Abs. 1 PartG).
 
 [^art_305-1]: SR 211.231 
 
@@ -3554,7 +3556,7 @@ Art. 299 Abs. 2 Bst. b
 
 - b. die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
 
-[^3_koordination_mit_der_änderung_vom_19_d-1]: SR 210; BBl 2009 141 
+[^3_koordination_mit_der_änderung_vom_19_d-1]: SR 210; BBl 2009 141
 
 #### Inhaltsverzeichnis
 
@@ -4338,9 +4340,9 @@ Verfahren ......................................................................
 
 ................................................................................................... Art. 307
 
-### 9. Titel: Rechtsmittel 1. Kapitel: Berufung 
+### 9. Titel: Rechtsmittel
 
-#### 1. Abschnitt: Anfechtbare Entscheide und Berufungsgründe 
+#### 1. Kapitel: Berufung 1. Abschnitt: Anfechtbare Entscheide und Berufungsgründe 
 
 Anfechtbare Entscheide ............................................................. Art. 308
 
@@ -4348,7 +4350,7 @@ Ausnahmen ......................................................................
 
 Berufungsgründe ........................................................................ Art. 310
 
-#### 2. Abschnitt: Berufung, Berufungsantwort und Anschlussberufung 
+##### 2. Abschnitt: Berufung, Berufungsantwort und Anschlussberufung 
 
 Einreichen der Berufung ............................................................ Art. 311
 
@@ -4358,7 +4360,7 @@ Anschlussberufung ..............................................................
 
 Summarisches Verfahren ........................................................... Art. 314
 
-#### 3. Abschnitt: Wirkungen und Verfahren der Berufung
+##### 3. Abschnitt: Wirkungen und Verfahren der Berufung
 
 Aufschiebende Wirkung ............................................................ Art. 315
 
