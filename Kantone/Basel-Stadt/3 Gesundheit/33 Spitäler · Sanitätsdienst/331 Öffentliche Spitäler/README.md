@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,3 @@
 |---|---|---|---|---|
 | [331.200](331.200%20Vertrag%20betreffend%20den%20%C3%9Cbergang%20der%20Universit%C3%A4tskliniken%20im%20B%C3%BCrgerspital%20an%20den%20Kanton%20Basel-Stadt.md) | Vertrag betreffend den Übergang der Universitätskliniken im Bürgerspital an den Kanton Basel-Stadt |  | 1972-05-28 | 1972-05-28 |
 | [331.300](331.300%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%E2%80%A6%20%28Kinderspitalvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitäts-Kinderspital beider Basel | Kinderspitalvertrag | 2003-01-01 | 2007-01-01 |
-| [331.600](331.600%20Reglement%20%C3%BCber%20die%20F%C3%BChrung%20von%20Pools%20an%20den%20Departementen%2C%20Kliniken%20und%20Instituten%E2%80%A6%20%28Poolreglement%29.md) | Reglement über die Führung von Pools an den Departementen, Kliniken und Instituten der kantonalen Spitäler | Poolreglement | 1994-03-01 | 1994-03-01 |
