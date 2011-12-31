@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2009-01-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -13,25 +13,25 @@ source_format: "pdf"
 
 # Nr. 611 Verordnung über den Finanzausgleich 
 
-## vom 3. Dezember 2002* (Stand 1. Januar 2009)
+## vom 3. Dezember 2002* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz 1, 12 Absatz 3, 13, 21 Absatz 4, 22 Absatz 3, 23 Absatz 3 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002[^vom_3_dezember_2002_stand_1_januar_2009-1] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz 1, 12 Absatz 3, 13, 21 Absatz 4, 22 Absatz 3, 23 Absatz 3 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002[^vom_3_dezember_2002_stand_1_januar_2012-1] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_3_dezember_2002_stand_1_januar_2009-1]: SRL Nr. 610 (G 2002 257)
+[^vom_3_dezember_2002_stand_1_januar_2012-1]: SRL Nr. 610 (G 2002 257)
 
 ## I. Grundlagen
 
 ### § 1[^art_1-1] Zuständigkeit <a id="art-1"></a>
 
-<sup>1</sup> Das Finanzdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März 2002[^art_1-2]  (Gesetz). Bei Gemeindefusionen ist das Justiz- und Sicherheitsdepartement zuständig.
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März 2002[^art_1-2]  (Gesetz).
 
-<sup>2</sup> Die Dienststelle Statistik berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau, den Lastenausgleich und die Übergangsregelung, zuhanden des Finanzdepartementes und des Justiz- und Sicherheitsdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an. 2
+<sup>2</sup> Die Lustat Statistik Luzern berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau, den Lastenausgleich und die Übergangsregelung, zuhanden des Justiz- und Sicherheitsdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an. 2
 
-[^art_1-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
+[^art_1-1]: Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012 (G 2011 380). 
 [^art_1-2]: SRL Nr. 610. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 2 Wirkungsbericht <a id="art-2"></a>
@@ -52,9 +52,9 @@ beschliesst:
 
 <sup>2</sup> Die Regierungsstatthalterin oder der Regierungsstatthalter überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
 
-<sup>3</sup> Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.[^art_3-1]
+<sup>3</sup> Das Justiz- und Sicherheitsdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.[^art_3-1]
 
-[^art_3-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
+[^art_3-1]: Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012 (G 2011 380). 
 
 ### § 4 Mindestausstattung <a id="art-4"></a>
 
@@ -120,9 +120,9 @@ beschliesst:
 
 <sup>2</sup> Für die Berechnung der Anteile sind folgende Grundlagen massgebend: a. die Zupendlerinnen und Zupendler nach eidgenössischer Volkszählung, b. die Beschäftigten nach eidgenössischer Betriebszählung, c. die mittlere Wohnbevölkerung gemäss kantonaler Bevölkerungsstatistik (Berechnung der Arbeitsplatzdichte), d. die Wohnbevölkerung gemäss eidgenössischer Volkszählung (Berechnung der Anteile der Zupendlerinnen und der Zupendler).[^art_8-2]
 
-<sup>3</sup> Es wird für die beiden Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als Basis verwendet und gleich 100 gesetzt.[^art_8-3]
+<sup>3</sup> Es wird für die beiden Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als Basis verwendet und gleich 100 gesetzt.[^art_8-3] 6
 
-<sup>4</sup> Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 105 Punkten übersteigen. Die Verteilung erfolgt anhand der mit den jeweiligen Indizes gewichteten Wohnbevölkerung. 6
+<sup>4</sup> Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 105 Punkten übersteigen. Die Verteilung erfolgt anhand der mit den jeweiligen Indizes gewichteten Wohnbevölkerung.
 
 [^art_8-1]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
 [^art_8-2]: Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
@@ -150,17 +150,18 @@ Grundsatz Sonderbeiträge sind so einzusetzen, dass die gesuchstellenden Gemeind
 
 #### § 12[^art_12-1] Gesuche <a id="art-12"></a>
 
-<sup>1</sup> Die Gesuche der Gemeinden sind beim zuständigen Departement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten.
+<sup>1</sup> Die Gesuche der Gemeinden sind beim Justiz- und Sicherheitsdepartement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten.[^art_12-2] 7
 
-<sup>2</sup> Das Departement prüft unter Mitwirkung der Regierungsstatthalterin oder des Regierungsstatthalters des entsprechenden Amtes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid. 7
+<sup>2</sup> Das Departement prüft unter Mitwirkung der Regierungsstatthalterin oder des Regierungsstatthalters des entsprechenden Amtes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
 
 [^art_12-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
+[^art_12-2]: Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012 (G 2011 380). 
 
 #### § 13[^art_13-1] <a id="art-13"></a>
 
-Prüfung der Wirkung Nach spätestens vier Jahren überprüft das Finanzdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
+Prüfung der Wirkung Nach spätestens vier Jahren überprüft das Justiz- und Sicherheitsdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
 
-[^art_13-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
+[^art_13-1]: Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012 (G 2011 380). 
 
 ## V. Mitwirkung der Gemeinden
 
