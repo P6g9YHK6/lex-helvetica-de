@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2011-09-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 37 Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen 
 
-## vom 6. Mai 2003* (Stand 1. September 2011)
+## vom 6. Mai 2003* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_september_2011-1] , auf Antrag der Staatskanzlei,
+gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_januar_2012-1] , auf Antrag der Staatskanzlei,
 
 beschliesst:
 
-[^vom_6_mai_2003_stand_1_september_2011-1]: SRL Nr. 20
+[^vom_6_mai_2003_stand_1_januar_2012-1]: SRL Nr. 20
 
 ## I. Allgemeine Aufgaben
 
@@ -48,9 +48,9 @@ Bildungs- und Kulturdepartement Zu den Aufgaben des Bildungs- und Kulturdepartem
 
 ### § 4 <a id="art-4"></a>
 
-Finanzdepartement Zu den Aufgaben des Finanzdepartementes gehören insbesondere a. Führung des Finanzhaushaltes, b. Finanzaufsicht über die Gemeinden, c. Finanzausgleich,[^art_4-1] d. Erhebung von Steuern, e. Durchführung von Güterschatzungen, f. zentrale Bewirtschaftung der Verlustscheine,[^art_4-2] g. Personalwesen, h. Informatikdienstleistungen,[^art_4-3] i. …[^art_4-4] j. Förderung des sozialen Wohnungsbaus, k. Bewirtschaftung der staatlichen Liegenschaften, l. Beschaffung und Vertrieb von Lehrmitteln, Büromaterial und Büroapparaten, m. Bau, Unterhalt und Einrichtung der staatlichen Gebäude.
+Finanzdepartement Zu den Aufgaben des Finanzdepartementes gehören insbesondere a. Führung des Finanzhaushaltes, b. Finanzaufsicht über die Gemeinden, c. ...[^art_4-1] d. Erhebung von Steuern, e. Durchführung von Güterschatzungen, f. zentrale Bewirtschaftung der Verlustscheine,[^art_4-2] g. Personalwesen, h. Informatikdienstleistungen,[^art_4-3] i. ...[^art_4-4] j. Förderung des sozialen Wohnungsbaus, k. Bewirtschaftung der staatlichen Liegenschaften, l. Beschaffung und Vertrieb von Lehrmitteln, Büromaterial und Büroapparaten, m. Bau, Unterhalt und Einrichtung der staatlichen Gebäude.
 
-[^art_4-1]: Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+[^art_4-1]: Aufgehoben durch Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 380).
 [^art_4-2]: Gemäss Änderung vom 21. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 637), wurde ein neuer Unterabsatz f eingefügt. Die bisherigen Unterabsätze f–l wurden neu zu den Unterabsätzen g-m. 
 [^art_4-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
 [^art_4-4]: Aufgehoben durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208). 
@@ -66,9 +66,9 @@ m. Sozialversicherungen, n. Arbeitsmarkt und Arbeitnehmerschutz.
 
 ### § 6 <a id="art-6"></a>
 
-Justiz- und Sicherheitsdepartement Zu den Aufgaben des Justiz- und Sicherheitsdepartementes gehören insbesondere a. rechtsetzende Vorarbeiten in den Rechtsgebieten Verfassungsrecht, soweit nicht andere Departemente oder die Staatskanzlei zuständig sind, Organisationsrecht, Datenschutzrecht, Zivilrecht, Zivilprozessrecht, Verwaltungsrechtspflege, Strafrecht und Strafprozessrecht, b. Instruktion der Rechtsmittelentscheide des Regierungsrates, welche Beschwerden oder Entscheide anderer Departemente betreffen, c. allgemeine Föderalismusfragen und allgemeine Zusammenarbeit mit andern Kantonen und dem Bund, d. Europafragen, e. …[^art_6-1] f. allgemeine Gemeindefragen sowie das Gemeindewesen, soweit nicht andere Departemente zuständig sind, g. Gemeindeförderung,[^art_6-2] h. Organisation und Durchführung von Wahlen und Abstimmungen, i. Bürgerrechts- und Zivilstandswesen, j. Zivilsachen,[^art_6-3] k. Handelsregisterwesen, l. Archivwesen, m. Schutz und Sicherheit der Bevölkerung und ihrer Güter sowie Gewährleistung von Ruhe und Ordnung, n. Gewerbepolizei, o. Gastgewerbewesen, p. Niederlassungswesen, q. Ausländerfragen, r. Strassenverkehrswesen, ausgenommen Strassensignalisation, s. Sicherstellung und Besorgung des Militärwesens des Kantons, t. Organisation und Durchführung des Zivilschutzes, u. Katastrophenhilfe, v. wirtschaftliche Landesversorgung, w. Gebäudeversicherung und Feuerpolizei, x. Vollzug von Strafen und strafrechtlichen Massnahmen. 5
+Justiz- und Sicherheitsdepartement Zu den Aufgaben des Justiz- und Sicherheitsdepartementes gehören insbesondere a. rechtsetzende Vorarbeiten in den Rechtsgebieten Verfassungsrecht, soweit nicht andere Departemente oder die Staatskanzlei zuständig sind, Organisationsrecht, Datenschutzrecht, Zivilrecht, Zivilprozessrecht, Verwaltungsrechtspflege, Strafrecht und Strafprozessrecht, b. Instruktion der Rechtsmittelentscheide des Regierungsrates, welche Beschwerden oder Entscheide anderer Departemente betreffen, c. allgemeine Föderalismusfragen und allgemeine Zusammenarbeit mit andern Kantonen und dem Bund, d. Europafragen, e. innerkantonaler Finanzausgleich,[^art_6-1] f. allgemeine Gemeindefragen sowie das Gemeindewesen, soweit nicht andere Departemente zuständig sind, g. Gemeindeförderung,[^art_6-2] h. Organisation und Durchführung von Wahlen und Abstimmungen, i. Bürgerrechts- und Zivilstandswesen, j. Zivilsachen,[^art_6-3] k. Handelsregisterwesen, l. Archivwesen, m. Schutz und Sicherheit der Bevölkerung und ihrer Güter sowie Gewährleistung von Ruhe und Ordnung, n. Gewerbepolizei, o. Gastgewerbewesen, p. Niederlassungswesen, q. Ausländerfragen, r. Strassenverkehrswesen, ausgenommen Strassensignalisation, s. Sicherstellung und Besorgung des Militärwesens des Kantons, t. Organisation und Durchführung des Zivilschutzes, u. Katastrophenhilfe, v. wirtschaftliche Landesversorgung, w. Gebäudeversicherung und Feuerpolizei, x. Vollzug von Strafen und strafrechtlichen Massnahmen. 5
 
-[^art_6-1]: Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
+[^art_6-1]: Eingefügt durch Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 380).
 [^art_6-2]: Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 [^art_6-3]: Fassung gemäss Änderung der Verordnung über die Stiftungsaufsicht vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404). 
 
@@ -123,19 +123,19 @@ e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat[^art_8-9]
 - 7. Strassenverkehrsamt
 - 8. Dienststelle Militär, Zivilschutz und Justizvollzug[^art_8-12]
 
-9.–11. …[^art_8-13]
+9.–11. …[^art_8-13] 7
 
 Dienstaufsicht:
 
 - 12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin[^art_8-14]
-- 13. Regierungsstatthalter und -statthalterinnen 7
-- 14. Schlichtungsbehörde für Miete und Pacht
-- 15. Staatsanwaltschaft[^art_8-15]
+- 13. Regierungsstatthalter und -statthalterinnen
+- 14. ...[^art_8-15]
+- 15. Staatsanwaltschaft[^art_8-16]
 
 f. Staatskanzlei administrativ zugeordnet:
 
 - Finanzkontrolle
-- kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-16]
+- kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-17]
 
 [^art_8-1]: Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
 [^art_8-2]: Gemäss Änderung vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76), wurde Unterabsatz a neu gefasst. 
@@ -151,8 +151,9 @@ f. Staatskanzlei administrativ zugeordnet:
 [^art_8-12]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
 [^art_8-13]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
 [^art_8-14]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
-[^art_8-15]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-[^art_8-16]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+[^art_8-15]: Aufgehoben durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 395). 
+[^art_8-16]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^art_8-17]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
 
 ## IV. Schlussbestimmungen
 
