@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2010-08-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 432 Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung 
 
-## vom 6. Juni 2006 * (Stand 1. August 2010)
+## vom 6. Juni 2006* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_6_juni_2006_stand_1_august_2010-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_6_juni_2006_stand_1_januar_2012-1] , auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_6_juni_2006_stand_1_august_2010-1]: SRL Nr. 430
+[^vom_6_juni_2006_stand_1_januar_2012-1]: SRL Nr. 430
 
 ## I. Allgemeines
 
@@ -204,17 +204,15 @@ b. Brückenangebote
 [^art_16-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 [^art_16-2]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
-#### § 17 [^art_17-1] <a id="art-17"></a>
+#### § 17 Aufnahme <a id="art-17"></a>
 
-Aufnahme
+<sup>22</sup>
 
 <sup>1</sup> Schulabgängerinnen und -abgänger ohne Ausbildungsplatz werden im Rahmen der bewilligten Klassen in ein Brückenangebot aufgenommen, wenn a. sie nachweisen können, dass sie sich in zumutbarem Rahmen um einen Ausbildungsplatz bemüht haben, und b. die Aussicht besteht, mit dem Besuch eines Brückenangebotes ihre berufliche Integration massgeblich zu verbessern.
 
 <sup>2</sup> Über die Aufnahme und die Zuteilung zu einem geeigneten Brückenangebot entscheidet die Dienststelle Berufs- und Weiterbildung auf Antrag eines Teams von Expertinnen und Experten aus Volksschule, Brückenangeboten, Berufsbildung, Berufsberatung, Arbeitsmarkt- und Sozialbehörden sowie weiteren Institutionen.
 
 <sup>3</sup> Die Aufnahme und der Austritt können in begründeten Fällen auch während des Schuljahres erfolgen.
-
-[^art_17-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
 #### § 18 <a id="art-18"></a>
 
@@ -250,9 +248,9 @@ a. Berufsfachschulen
 
 [^art_22-1]: Aufgehoben durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
-#### § 22a [^art_22a-1] <a id="art-22a"></a>
+#### § 22a Leistungs- und Verhaltensbeurteilung <a id="art-22a"></a>
 
-Leistungs- und Verhaltensbeurteilung
+<sup>27</sup>
 
 <sup>1</sup> Die Leistungen der Lernenden werden beurteilt und am Ende jedes Semesters in einem Zeugnis festgehalten. Das Zeugnis enthält ausserdem die Beurteilung des Arbeitsverhaltens und des Verhaltens in der Gemeinschaft, die Zahl der Absenzen sowie allfällige Bemerkungen der Klassenlehrperson.
 
@@ -263,8 +261,6 @@ Leistungs- und Verhaltensbeurteilung
 <sup>4</sup> Das Zeugnis wird gestützt auf die Noten und die Rückmeldungen der Fachlehrpersonen durch die Klassenlehrperson ausgestellt.
 
 <sup>5</sup> Der Lehrbetrieb erhält eine Zeugniskopie. 10
-
-[^art_22a-1]: Eingefügt durch Änderung vom 6. Mai 2008, in Kraft seit dem 15. Mai 2008 (G 2008 175).
 
 #### § 23 <a id="art-23"></a>
 
@@ -314,16 +310,17 @@ Wirtschaftsmittelschulen Für die Wirtschaftsmittelschulen gilt das Reglement ü
 [^art_25b-1]: Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 [^art_25b-2]: SRL Nr. 440
 
-#### § 25c [^art_25c-1] <a id="art-25c"></a>
+#### § 25c Fachklasse Grafik <a id="art-25c"></a>
 
-Fachklasse Grafik Für die Fachklasse Grafik gelten die Bestimmungen des Reglementes über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006 .
+<sup>38</sup>
+
+Für die Fachklasse Grafik gelten die Bestimmungen des Reglementes über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006 .
 
 <sup>39</sup>
 
-... [^art_25c-2]
+... [^art_25c-1]
 
-[^art_25c-1]: Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
-[^art_25c-2]: Der Zwischentitel «d. Fachmittelschulen» wurde durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189), aufgehoben. 
+[^art_25c-1]: Der Zwischentitel «d. Fachmittelschulen» wurde durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189), aufgehoben. 
 
 #### § 26 [^art_26-1] <a id="art-26"></a>
 
@@ -405,11 +402,12 @@ b. Betriebliche Bestimmungen
 
 <sup>1</sup> Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
 
-<sup>2</sup> Kann die betriebliche Sicherheit nicht durch andere Schutzmassnahmen gewährleistet werden, kann die Schulleitung zur Verhinderung oder Ahndung von Straftaten nach Rücksprache mit dem kantonalen Datenschutzbeauftragten und im Einverständnis mit der Leitung der Dienststelle Berufs- und Weiterbildung Videoanlagen zur Überwachung von Teilen der Schulanlage anbringen.[^art_37-1]
+<sup>2</sup> …[^art_37-1]
 
-<sup>3</sup> Bei der Durchführung der Videoüberwachung sind die Empfehlungen des kantonalen Datenschutzbeauftragten zu beachten. Die erhobenen Daten sind, sofern sie in konkreten Fällen nicht den Strafverfolgungsbehörden übergeben werden müssen, innert fünf Tagen zu vernichten.
+<sup>3</sup> ... [^art_37-2]
 
-[^art_37-1]: Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+[^art_37-1]: Aufgehoben durch V zum G über die Videoüberwachung vom 27. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 276). 
+[^art_37-2]: Aufgehoben durch V zum G über die Videoüberwachung vom 27. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 276). 
 
 ### 7. Förderangebote
 
@@ -425,11 +423,11 @@ b. Betriebliche Bestimmungen
 
 <sup>2</sup> Begabungsförderung ist in folgenden Angebotsformen möglich: a. im Rahmen des Unterrichts, b. durch Anreicherung der Unterrichtsangebote, c. mittels Verkürzung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung der Dienststelle Berufs- und Weiterbildung bedarf.
 
-<sup>3</sup> Die Kosten beschränken sich für die Lernenden auf die vom Kanton festgelegten Einschreibegebühren sowie auf jene für allfällige Lehrmittel und Unterrichtsmaterialien. 15
+<sup>3</sup> Die Kosten beschränken sich für die Lernenden auf die vom Kanton festgelegten Einschreibegebühren sowie auf jene für allfällige Lehrmittel und Unterrichtsmaterialien.
 
 #### § 40 Lernende mit schulischen Defiziten <a id="art-40"></a>
 
-<sup>1</sup> Die Schule sorgt dafür, dass Lernende mit schulischen Defiziten in einzelnen Fächern über einen bestimmten Zeitraum gefördert werden.
+<sup>1</sup> Die Schule sorgt dafür, dass Lernende mit schulischen Defiziten in einzelnen Fächern über einen bestimmten Zeitraum gefördert werden. 15
 
 <sup>2</sup> Förderung ist in folgenden Angebotsformen möglich: a. im Rahmen des Unterrichts, b. durch Stützkurse; über die Anordnung von Stützkursen entscheidet bei Uneinigkeit die Dienststelle Berufs- und Weiterbildung, c. mittels Verlängerung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung der Dienststelle Berufs- und Weiterbildung bedarf.
 
@@ -455,9 +453,7 @@ b. Betriebliche Bestimmungen
 
 #### § 43 <a id="art-43"></a>
 
-Disziplinartatbestand Gegen Lernende können an den Schulen Disziplinarmassnahmen verfügt werden, wenn sie den Schulbetrieb stören, mutwillig Sacheigentum der Schule zerstören oder beschä- 16
-
-digen, gegen die Schul- oder Hausordnung und ähnliche Bestimmungen oder gegen Anordnungen der zuständigen Organe oder der Lehrpersonen verstossen.
+Disziplinartatbestand Gegen Lernende können an den Schulen Disziplinarmassnahmen verfügt werden, wenn sie den Schulbetrieb stören, mutwillig Sacheigentum der Schule zerstören oder beschädigen, gegen die Schul- oder Hausordnung und ähnliche Bestimmungen oder gegen Anordnungen der zuständigen Organe oder der Lehrpersonen verstossen. 16
 
 #### § 44[^art_44-1] Disziplinarmassnahmen <a id="art-44"></a>
 
@@ -479,9 +475,9 @@ digen, gegen die Schul- oder Hausordnung und ähnliche Bestimmungen oder gegen A
 
 <sup>1</sup> Die Dienststelle Berufs- und Weiterbildung sorgt für ein ausreichendes Angebot an Kursen für Berufsbildnerinnen und Berufsbildner.
 
-<sup>2</sup> Die Berufsbildnerinnen und Berufsbildner haben die Kurse gemäss den Vorgaben des Bundes zu besuchen. 17
+<sup>2</sup> Die Berufsbildnerinnen und Berufsbildner haben die Kurse gemäss den Vorgaben des Bundes zu besuchen.
 
-<sup>3</sup> Über Gesuche um vollständige oder teilweise Befreiung vom Kursbesuch entscheidet die Dienststelle Berufs- und Weiterbildung.
+<sup>3</sup> Über Gesuche um vollständige oder teilweise Befreiung vom Kursbesuch entscheidet die Dienststelle Berufs- und Weiterbildung. 17
 
 ### § 47 Übertragung an Dritte <a id="art-47"></a>
 
@@ -670,11 +666,11 @@ Der Kanton nimmt seine Aufgaben bei den Qualifikationsverfahren in enger Zusamme
 
 ## VII. Beratungsangebote
 
-<sup>59</sup>
+<sup>60</sup>
 
-### 1. Berufs-, Studien- und Laufbahnberatung [^1_berufs_studien_und_laufbahnberatung_60-1]
+### 1. Berufs-, Studien- und Laufbahnberatung [^1_berufs_studien_und_laufbahnberatung_61-1]
 
-[^1_berufs_studien_und_laufbahnberatung_60-1]: Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
+[^1_berufs_studien_und_laufbahnberatung_61-1]: Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
 #### § 70 Aufgaben <a id="art-70"></a>
 
@@ -738,7 +734,7 @@ Aufgaben Die Schulberatung (schulpsychologische Dienste) berät und unterstützt
 
 Beiträge an private Anbieterinnen Beiträge an private Anbieterinnen können gewährt werden, wenn a. die Angebote einem öffentlichen Bedürfnis entsprechen, b. die Angebote allgemein offen stehen, c. die privaten Anbieterinnen während mindestens vier Jahren erfolgreich als Bildungsinstitution tätig waren.
 
-### 68
+### 69
 
 #### § 76 Ausländische Studierende <a id="art-76"></a>
 
@@ -799,15 +795,13 @@ Betriebsbeiträge an Kurse für Berufsbildnerinnen und Berufsbildner Der Kanton 
 
 <sup>2</sup> Betriebsbeiträge an die berufsorientierte Weiterbildung werden ausgerichtet a. für Angebote zugunsten benachteiligter Zielgruppen oder Regionen, b. an die Entwicklungs- und Initialisierungskosten von besonders innovativen Angeboten (Anschubfinanzierung), c. für Angebote, deren Absolvierung gesetzlich vorgeschrieben ist. Die Beiträge decken höchstens 50 Prozent der Kosten.
 
-<sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten.
+<sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten. 28
 
 [^art_83-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
 #### § 84 Qualifikationsverfahren <a id="art-84"></a>
 
-<sup>1</sup> Die Anbieter der Bildung in beruflicher Praxis übernehmen die Kosten für die Infrastrukturbenützung, das Werkzeug und das Material für die Qualifikationsverfahren. In 28
-
-begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen diese Kosten ganz oder teilweise erlassen.
+<sup>1</sup> Die Anbieter der Bildung in beruflicher Praxis übernehmen die Kosten für die Infrastrukturbenützung, das Werkzeug und das Material für die Qualifikationsverfahren. In begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen diese Kosten ganz oder teilweise erlassen.
 
 <sup>2</sup> Die Entschädigung der Kommission für Qualifikationsverfahren und der Prüfungsexpertinnen und -experten wird vom Regierungsrat festgelegt.
 
@@ -827,20 +821,23 @@ begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen
 
 #### § 87 <a id="art-87"></a>
 
-Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^art_87-1] .
+Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^art_87-1] . 29
 
 [^art_87-1]: SRL Nr. 544
 
 ## X. Schlussbestimmungen
 
-### 73 74
+### 74 75
 
-#### § 88 Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: 29 <a id="art-88"></a>
+#### § 88 <a id="art-88"></a>
 
-a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982[^art_88-1] , b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 [^art_88-2] , c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 , d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994 .
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982[^art_88-1] , b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 ,
+
+<sup>73</sup>
+
+c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 , d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994 .
 
 [^art_88-1]: G 1982 125 (SRL Nr. 425)
-[^art_88-2]: G 1983 175 (SRL Nr. 443)
 
 #### § 89 <a id="art-89"></a>
 
