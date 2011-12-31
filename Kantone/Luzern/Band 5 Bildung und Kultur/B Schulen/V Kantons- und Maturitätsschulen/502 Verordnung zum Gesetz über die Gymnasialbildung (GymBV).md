@@ -4,7 +4,7 @@ nr: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 short: "GymBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/502"
-version_date: "2010-08-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2001-06-19"
 in_force_since: "2005-10-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 502 Verordnung zum Gesetz über die Gymnasialbildung 
 
-## vom 19. Juni 2001 * (Stand 1. August 2010)
+## vom 19. Juni 2001* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_19_juni_2001_stand_1_august_2010-1] , auf Antrag des Bildungsdepartementes,
+gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_19_juni_2001_stand_1_januar_2012-1] , auf Antrag des Bildungsdepartementes,
 
 beschliesst:
 
-[^vom_19_juni_2001_stand_1_august_2010-1]: SRL Nr. 501
+[^vom_19_juni_2001_stand_1_januar_2012-1]: SRL Nr. 501
 
 ## I. Schulorganisatorische Bestimmungen
 
@@ -351,7 +351,7 @@ Promotionsfächer Promotionsfächer sind: a. die in der Wochenstundentafel aufge
 
 <sup>2</sup> Bei schuljahrübergreifenden Auszeiten entscheidet die Klassenkonferenz über die Promotion nach der Rückkehr der Lernenden auf der Basis der Noten aus den beiden Teil-Schuljahren.
 
-<sup>3</sup> Lernende werden promoviert, wenn ihr Jahreszeugnis. a. einen Durchschnitt gemäss § 34 Absatz 1 von mindestens 4,00 und in den Promotionsfächern gemäss § 34 Absatz 2 höchstens eineinhalb Mangelpunkte oder b. einen Durchschnitt von mindestens 4,30 und höchstens zwei Mangelpunkte aufweist.
+<sup>3</sup> Lernende werden promoviert, wenn ihr Jahreszeugnis a. einen Durchschnitt gemäss § 34 Absatz 1 von mindestens 4,00 und in den Promotionsfächern gemäss § 34 Absatz 2 höchstens eineinhalb Mangelpunkte oder b. einen Durchschnitt von mindestens 4,30 und höchstens zwei Mangelpunkte aufweist.
 
 <sup>4</sup> Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
 
@@ -459,11 +459,13 @@ Sicherheit beim Schwimmen und Baden Bei den Langzeit- und den Kurzzeitgymnasien 
 
 <sup>1</sup> Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
 
-<sup>2</sup> Kann die betriebliche Sicherheit nicht durch andere Schutzmassnahmen gewährleistet werden, kann die Schulleitung zur Verhinderung oder Ahndung von Straftaten nach Rücksprache mit dem oder der kantonalen Datenschutzbeauftragten und im Einverständnis mit der Leitung der Dienststelle Gymnasialbildung Videoanlagen zur Überwachung von Teilen der Schulanlage anbringen.
+<sup>2</sup> …[^art_45b-2]
 
-<sup>3</sup> Bei der Videoüberwachung sind die Empfehlungen des oder der kantonalen Datenschutzbeauftragten zu beachten. Die erhobenen Daten sind, sofern sie in konkreten Fällen nicht den Strafverfolgungsbehörden übergeben werden müssen, innert fünf Tagen zu vernichten.
+<sup>3</sup> …[^art_45b-3]
 
 [^art_45b-1]: Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+[^art_45b-2]: Aufgehoben durch V zum G über die Videoüberwachung vom 27. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 276). 
+[^art_45b-3]: Aufgehoben durch V zum G über die Videoüberwachung vom 27. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 276). 
 
 ## VII. Erziehungsberechtigte
 

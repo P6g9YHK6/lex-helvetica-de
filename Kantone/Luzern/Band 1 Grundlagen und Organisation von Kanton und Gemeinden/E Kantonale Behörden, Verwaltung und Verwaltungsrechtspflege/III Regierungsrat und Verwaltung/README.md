@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [39](39%20Gesetz%20%C3%BCber%20die%20Video%C3%BCberwachung.md) | Gesetz über die Videoüberwachung |  | 2012-01-01 | 2012-01-01 ([LU 2011-45](https://srl.lu.ch/api/de/change_documents/file_dictionaries/344/pdf_file)) |
 | [37a](37a%20Beschluss%20%C3%BCber%20die%20Zuordnung%20der%20selbst%C3%A4ndigen%20Anstalten%20und%20K%C3%B6rperschaften%20zu%20den%20Departementen.md) | Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen |  | 2003-07-01 | 2010-01-01 ([LU 2009-73](https://srl.lu.ch/api/de/change_documents/file_dictionaries/560/pdf_file)) |
 | [38b](38b%20Verordnung%20zum%20Datenschutzgesetz%20%28KDSV%29.md) | Verordnung zum Datenschutzgesetz | KDSV | 2005-10-01 | 2010-01-01 ([LU 2009-73](https://srl.lu.ch/api/de/change_documents/file_dictionaries/560/pdf_file)) |
+| [39a](39a%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Video%C3%BCberwachung.md) | Verordnung zum Gesetz über die Videoüberwachung |  | 2012-01-01 | 2012-01-01 ([LU 2011-53](https://srl.lu.ch/api/de/change_documents/file_dictionaries/352/pdf_file)) |
