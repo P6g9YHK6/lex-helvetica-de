@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,8 +14,5 @@
 | [611.13](611.13%20Kantonsratsbeschluss%20%C3%BCber%20ein%20Darlehen%20an%20die%20Genossenschaft%20Olma%20Messen%20St.Gallen.md) | Kantonsratsbeschluss über ein Darlehen an die Genossenschaft Olma Messen St.Gallen |  | 2005-01-25 | 2005-01-25 |
 | [611.211](611.211%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClern%20in%20die%20landwirtschaftlichen%20Schulen%E2%80%A6.md) | Interkantonale Vereinbarung über die Aufnahme von Schülern in die landwirtschaftlichen Schulen Sennwald und Flawil |  | 1982-10-01 | 1982-10-01 |
 | [611.217](611.217%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20landwirtschaftlichen%20Schulen%20Sennwald%20und%20Flawil%20durch%20Sch%C3%BCler%20aus%E2%80%A6.md) | Vereinbarung über den Besuch der landwirtschaftlichen Schulen Sennwald und Flawil durch Schüler aus dem Fürstentum Liechtenstein |  | 1988-10-01 | 1988-10-01 |
-| [611.25](611.25%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zum Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2005-05-22 | 2005-05-22 |
-| [611.251](611.251%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2006-01-01 | 2006-01-01 |
-| [611.253](611.253%20Reglement%20f%C3%BCr%20die%20Aufnahme%20ins%20Schweizerische%20Landwirtschaftliche%20Technikum.md) | Reglement für die Aufnahme ins Schweizerische Landwirtschaftliche Technikum |  | 1965-12-17 | 1965-12-17 |
 | [611.30](611.30%20Grossratsbeschluss%20%C3%BCber%20die%20Finanzierung%20der%20Zinsverbilligung%20f%C3%BCr%20Darlehen%20an%20Landwirte.md) | Grossratsbeschluss über die Finanzierung der Zinsverbilligung für Darlehen an Landwirte |  | 1995-03-01 | 1995-03-01 |
 | [611.31](611.31%20Verordnung%20zum%20Grossratsbeschluss%20%C3%BCber%20die%20Finanzierung%20der%20Zinsverbilligung%20f%C3%BCr%20Darlehen%E2%80%A6.md) | Verordnung zum Grossratsbeschluss über die Finanzierung der Zinsverbilligung für Darlehen an Landwirte |  | 1995-03-01 | 1995-03-01 |
