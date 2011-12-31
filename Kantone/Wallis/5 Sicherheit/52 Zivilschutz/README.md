@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [520.100](520.100%20Ausf%C3%BChrungsverordnung%20zum%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28AZV%29.md) | Ausführungsverordnung zum Gesetz über den Zivilschutz | AZV | 2006-01-01 | 2012-01-01 |
 | [520.101](520.101%20Reglement%20%C3%BCber%20die%20Administration%20w%C3%A4hrend%20des%20Zivilschutzdienstes%20auf%20Stufe%20Gemeinde%20und%20Kanton%20%28RAZSD%29.md) | Reglement über die Administration während des Zivilschutzdienstes auf Stufe Gemeinde und Kanton | RAZSD | 2006-06-09 | 2006-06-09 |
 | [520.110](520.110%20Beschluss%20betreffend%20den%20Betrag%20der%20Ersatz-%20und%20Einkaufsbeitr%C3%A4ge%20f%C3%BCr%20Schutzr%C3%A4ume.md) | Beschluss betreffend den Betrag der Ersatz- und Einkaufsbeiträge für Schutzräume |  | 2007-01-01 | 2012-01-01 |
+| [520.200](520.200%20Verordnung%20%C3%BCber%20den%20kantonalen%20Ersatzbeitragsfonds%20zugunsten%20der%20Zivilschutzbauten%20%28VEBF%29.md) | Verordnung über den kantonalen Ersatzbeitragsfonds zugunsten der Zivilschutzbauten | VEBF | 2012-01-01 | 2012-01-01 |
 | [520.3](520.3%20Gesetz%20betreffend%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20den%20Schutz%20der%20Kulturg%C3%BCter%20bei%20bewaffneten%E2%80%A6.md) | Gesetz betreffend die Anwendung des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten |  | 2006-01-01 | 2006-01-01 |
 | [520.300](520.300%20Beschluss%20betreffend%20die%20Bezeichnung%20der%20Kulturg%C3%BCter%20von%20nationaler%20%28A%29%20und%20regionaler%20Bedeutung%E2%80%A6.md) | Beschluss betreffend die Bezeichnung der Kulturgüter von nationaler (A) und regionaler Bedeutung (B), in Anwendung des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten |  | 1988-04-20 | 1988-04-20 |
