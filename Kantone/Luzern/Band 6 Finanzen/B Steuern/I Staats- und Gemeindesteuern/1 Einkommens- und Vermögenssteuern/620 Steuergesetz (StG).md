@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 620 Steuergesetz 
 
-## vom 22. November 1999* (Stand 1. Januar 2011)
+## vom 22. November 1999* (Stand 1. Januar 2012)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_januar_2011-1],[^vom_22_november_1999_stand_1_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_januar_2012-1],[^vom_22_november_1999_stand_1_januar_2012-2]
 
 beschliesst:
 
-[^vom_22_november_1999_stand_1_januar_2011-1]: GR 1999 405
-[^vom_22_november_1999_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_22_november_1999_stand_1_januar_2012-1]: GR 1999 405
+[^vom_22_november_1999_stand_1_januar_2012-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## A. Staatssteuern
 
@@ -917,9 +917,9 @@ c. Steuerberechnung
 
 #### § 81[^art_81-1] <a id="art-81"></a>
 
-Kapitalgesellschaften und Genossenschaften Die Steuer je Einheit der Kapitalgesellschaften und Genossenschaften beträgt drei Pro-zent des Reingewinns.
+Kapitalgesellschaften und Genossenschaften Die Steuer je Einheit der Kapitalgesellschaften und Genossenschaften beträgt 1,5 Pro-zent des Reingewinns.
 
-[^art_81-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2010 (G 2007 9).
+[^art_81-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2012 (G 2009 321).
 
 #### § 82 Beteiligungsgesellschaften <a id="art-82"></a>
 
@@ -977,15 +977,17 @@ auf Beteiligungen im Sinn von Absatz 1a können nur mit Erträgen gemäss Absatz
 
 #### § 87 Vereine, Stiftungen und übrige juristische Personen <a id="art-87"></a>
 
-<sup>1</sup> Die Steuer je Einheit der Vereine, Stiftungen und übrigen juristischen Personen beträgt drei Prozent des Reingewinns.[^art_87-1]
+<sup>1</sup> Die Steuer je Einheit der Vereine, Stiftungen und übrigen juristischen Personen beträgt 1,5 Prozent des Reingewinns.[^art_87-1]
 
 <sup>2</sup> Gewinne unter 10000 Franken werden nicht besteuert.
 
-[^art_87-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2010 (G 2007 9).
+[^art_87-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2012 (G 2009 321).
 
-#### § 88 <a id="art-88"></a>
+#### § 88[^art_88-1] <a id="art-88"></a>
 
-Anlagefonds Die Steuer je Einheit der Anlagefonds wird nach dem Tarif der Einkommenssteuer berechnet.
+Kollektive Kapitalanlagen Die Steuer je Einheit der kollektiven Kapitalanlagen mit direktem Grundbesitz beträgt 1,5 Prozent des Reingewinns.
+
+[^art_88-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2012 (G 2009 321).
 
 ### 3. Kapitalsteuer
 
@@ -2135,9 +2137,9 @@ b. Besondere Fälle
 
 [^art_215-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9). 
 
-#### § 216[^art_216-1] Steuerhinterziehung von Ehegatten <a id="art-216"></a>
+#### § 216[^art_216-1] <a id="art-216"></a>
 
-Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren gebüsst. Vorbehalten bleibt § 213. Die Mitunterzeichnung der Steuererklärung stellt für sich allein keine Widerhandlung nach § 213 dar.
+Steuerhinterziehung von Ehegatten Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren gebüsst. Vorbehalten bleibt § 213. Die Mitunterzeichnung der Steuererklärung stellt für sich allein keine Widerhandlung nach § 213 dar.
 
 [^art_216-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).
 
@@ -2544,17 +2546,17 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 <sup>2</sup> Der Abzug der in den Jahren 1999 und 2000 angefallenen ausserordentlichen Aufwendungen erfolgt von den der Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
 
-## ...[^168-1]
+## ...[^169-1]
 
-[^168-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^169-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 261[^art_261-1] <a id="art-261"></a>
 
 [^art_261-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
-## ...[^170-1]
+## ...[^171-1]
 
-[^170-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^171-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 262[^art_262-1] <a id="art-262"></a>
 
