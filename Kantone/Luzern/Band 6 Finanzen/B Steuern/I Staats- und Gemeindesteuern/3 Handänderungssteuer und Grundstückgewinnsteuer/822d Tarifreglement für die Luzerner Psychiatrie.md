@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11690"
-version_date: "2008-02-01"
+version_date: "2012-01-01"
 type: "Reglement"
 in_force_since: "2008-02-01"
 source_format: "pdf"
@@ -11,15 +11,16 @@ source_format: "pdf"
 
 # Nr. 822d Tarifreglement für die Luzerner Psychiatrie 
 
-## vom 18. Januar 2008 * (Stand 1. Februar 2008)
+## vom 18. Januar 2008* (Stand 1. Januar 2012)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_februar_2008-1] ,
+gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_januar_2012-1],[^vom_18_januar_2008_stand_1_januar_2012-2]
 
 beschliesst:
 
-[^vom_18_januar_2008_stand_1_februar_2008-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_18_januar_2008_stand_1_januar_2012-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_18_januar_2008_stand_1_januar_2012-2]: Fassung des Ingresses gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -62,24 +63,26 @@ Inhalt Das Reglement regelt die Tarife und Preise für die stationäre und die a
 
 <sup>1</sup> Stationäre Patientinnen und Patienten, bei denen die Versicherungsdeckung bei Klinikeintritt unklar oder ungenügend ist, sowie stationäre Selbstzahler und Selbstzahlerinnen haben vorgängig ein Depot zu leisten.
 
-<sup>2</sup> Die Depotleistung beträgt a. für die allgemeine Abteilung
+<sup>2</sup> Die Depotleistung beträgt a. für die allgemeine Abteilung Patientinnen und Patienten mit Wohnsitz
 
-| Kantonseinwohnerinnen und -einwohner ausserkantonale und ausländische Patientinnen und Patienten | Fr.   6000.– Fr. 10000.– |
+| in der Schweiz ausländische Patientinnen und Patienten | Fr.   6000.– Fr. 10000.– |
 |---|---|
-| b. für die Privat- und Halbprivatabteilung Kantonseinwohnerinnen und -einwohner halbprivat Kantonseinwohnerinnen und -einwohner privat ausserkantonale Patientinnen und Patienten ausländische Patientinnen und Patienten halbprivat ausländische Patientinnen und Patienten privat | Fr. 10000.– Fr. 12000.– Fr. 15000.– Fr. 18000.– Fr. 25000.– |
-| c. für die Privat- und Halbprivatabteilung und einer Kostengutsprache nur für die allgemeine Abteilung Kantonseinwohnerinnen und -einwohner halbprivat Kantonseinwohnerinnen und -einwohner privat ausserkantonale Patientinnen und Patienten ausländische Patientinnen und Patienten halbprivat ausländische Patientinnen und Patienten privat | Fr.   5000.– Fr.   6000.– Fr. 15000.– Fr. 18000.– Fr. 25000.– |
+| b. für die Privat- und Halbprivatabteilung Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat Patientinnen und Patienten mit Wohnsitz in der Schweiz privat ausländische Patientinnen und Patienten halbprivat ausländische Patientinnen und Patienten privat | Fr. 10000.– Fr. 12000.– Fr. 18000.– Fr. 25000.– |
+| c. für die Privat- und Halbprivatabteilung und eine Kostengutsprache nur für die allgemeine Abteilung Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat Patientinnen und Patienten mit Wohnsitz in der Schweiz privat ausländische Patientinnen und Patienten halbprivat ausländische Patientinnen und Patienten privat | Fr.   5000.– Fr.   6000.– Fr. 18000.– Fr. 25000.–[^art_5-1] |
 
 <sup>3</sup> Kann kein Depot geleistet werden und liegt keine dringende medizinische Indikation vor, kann die Behandlung abgebrochen oder auf einen späteren Zeitpunkt verschoben werden.
 
 <sup>4</sup> Vorbehalten bleiben besondere vertragliche Vereinbarungen mit Versicherern, behördliche Einweisungen und Notfälle.
 
+[^art_5-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408).
+
 ### § 6 <a id="art-6"></a>
 
-Ein- und Austritt Für den Ein- und den Austrittstag wird die volle Tagespauschale verrechnet.
+Ein- und Austritt Für den Ein- und den Austrittstag wird die volle Tagespauschale verrechnet. 4
 
 ### § 7 Urlaub <a id="art-7"></a>
 
-<sup>1</sup> Für den Tag, an dem der Patient oder die Patientin seinen oder ihren Urlaub antritt oder beendet, wird eine Tagespauschale verrechnet. 4
+<sup>1</sup> Für den Tag, an dem der Patient oder die Patientin seinen oder ihren Urlaub antritt oder beendet, wird eine Tagespauschale verrechnet.
 
 <sup>2</sup> Nimmt der Patient oder die Patientin während des Klinikaufenthalts Urlaub, ohne dies zuvor mit der zuständigen Stelle abgeklärt zu haben, kann eine Pauschale in Rechnung gestellt werden.
 
@@ -113,9 +116,9 @@ Zahlungserleichterungen In Härtefällen kann die Direktion auf begründetes Ges
 
 ### § 13 Verfahren bei Streitigkeiten <a id="art-13"></a>
 
-<sup>1</sup> Bei Streitigkeiten erlässt der Direktor oder die Direktorin eine Verfügung mit Rechtsmittelbelehrung. In der Verfügung ist ein allfälliger Rechtsvorschlag aufzuheben.
+<sup>1</sup> Bei Streitigkeiten erlässt der Direktor oder die Direktorin eine Verfügung mit Rechtsmittelbelehrung. In der Verfügung ist ein allfälliger Rechtsvorschlag aufzuheben. 5
 
-<sup>2</sup> Rechtskräftige Verfügungen sind gestützt auf § 207 Absatz 2 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_13-1]  vollstreckbaren gerichtlichen Urteilen gleichgestellt. 5
+<sup>2</sup> Rechtskräftige Verfügungen sind gestützt auf § 207 Absatz 2 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_13-1]  vollstreckbaren gerichtlichen Urteilen gleichgestellt.
 
 [^art_13-1]: SRL Nr. 40
 
@@ -125,22 +128,25 @@ Zahlungserleichterungen In Härtefällen kann die Direktion auf begründetes Ges
 
 #### § 14 Tagespauschalen <a id="art-14"></a>
 
-<sup>1</sup> Für Selbstzahler und Selbstzahlerinnen der allgemeinen Abteilung gelten folgende Tagespauschalen: a. Wohnsitz im Kanton Luzern
+<sup>1</sup> Für Selbstzahler und Selbstzahlerinnen der allgemeinen Abteilung gelten folgende Tagespauschalen: a. Wohnsitz in der Schweiz
 
-| Akutpsychiatrie | Fr. 580.– |
+| Akutpsychiatrie spezialisierte psychiatrische Langzeitbehandlung | Fr.   660.– Fr.   520.– |
 |---|---|
-| Übergangsheim Berghof | Fr. 200.– |
-| Kinder- und Jugendpsychiatrie (exkl. Schulgeld) | Fr. 580.– |
-| b. Wohnsitz übrige Schweiz Akutpsychiatrie Übergangsheim Berghof Kinder- und Jugendpsychiatrie (exkl. Schulgeld) | Fr. 610.– Fr. 210.– Fr. 610.– |
-| c. Wohnsitz im Ausland Akutpsychiatrie Übergangsheim Berghof Kinder- und Jugendpsychiatrie (exkl. Schulgeld) | Fr. 770.– Fr. 260.– Fr. 770.– |
+| Übergangsheim Berghof | Fr.   290.– |
+| Kinder- und Jugendpsychiatrie (ohne Schulgeld) | Fr.   820.– |
+| b. Wohnsitz im Ausland Akutpsychiatrie spezialisierte psychiatrische Langzeitbehandlung Übergangsheim Berghof Kinder- und Jugendpsychiatrie (ohne Schulgeld) | Fr.   860.– Fr.   680.– Fr.   380.– Fr. 1070.–[^art_14-1] |
 
 <sup>2</sup> Mit den Tagespauschalen gemäss Absatz 1 sind die Kosten für Verpflegung und Unterkunft, Krankenpflege, ärztliche Behandlung sowie diagnostische und therapeutische Leistungen abgegolten.
 
 <sup>3</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
 
+[^art_14-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408 und G 2012 12). 
+
 #### § 15 Zusätzliche Kosten <a id="art-15"></a>
 
-<sup>1</sup> Zu den Tagespauschalen gemäss § 14 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen, d. Schulkosten. 6
+<sup>1</sup> Zu den Tagespauschalen gemäss § 14 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, 6
+
+b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen, d. Schulkosten.
 
 <sup>2</sup> Die zusätzlichen Kosten werden von der Direktion im Einzelfall festgelegt.
 
@@ -154,13 +160,15 @@ Besondere Abmachungen Vorbehalten bleiben besondere Abmachungen zwischen der Luz
 
 #### § 17 Anwendbare Taxen <a id="art-17"></a>
 
-<sup>1</sup> Für grundversicherte Patientinnen und Patienten mit Wohnsitz im Kanton Luzern gelten die Tarife, die im Tarifvertrag zwischen der Luzerner Psychiatrie und der Santésuisse Zentralschweiz vereinbart wurden, sofern der Versicherer die Kosten übernehmen muss.
+<sup>1</sup> Für grundversicherte Patientinnen und Patienten gelten die Tarife, die in den Tarifverträgen zwischen der Luzerner Psychiatrie und den Versicherern vereinbart wurden, sofern diese die Kosten übernehmen müssen.[^art_17-1]
 
 <sup>2</sup> Kommt kein Tarifvertrag zustande, setzt der Regierungsrat die Tarife fest.
 
 <sup>3</sup> Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14 und 15.
 
-<sup>4</sup> Wird der grundversicherte Patient oder die grundversicherte Patientin auf eigenes Begehren auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in Rechnung gestellt.
+<sup>4</sup> Wird der grundversicherte Patient oder die grundversicherte Patientin auf eigenes Begehren auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in Rechnung gestellt. 7
+
+[^art_17-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408).
 
 ### 3. Für UV-, MV- und IV-Patientinnen und Patienten
 
@@ -168,7 +176,7 @@ Besondere Abmachungen Vorbehalten bleiben besondere Abmachungen zwischen der Luz
 
 <sup>1</sup> Für UV-, MV- und IV-Patientinnen und -Patienten gelten die Tarife, die zwischen der Luzerner Psychiatrie und den Versicherungsträgern vereinbart wurden.
 
-<sup>2</sup> Wird der Patient oder die Patientin auf eigenes Begehren auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten verrechnet. 7
+<sup>2</sup> Wird der Patient oder die Patientin auf eigenes Begehren auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten verrechnet.
 
 ### 4. Für Bezüger und Bezügerinnen wirtschaftlicher Sozialhilfe
 
@@ -188,18 +196,18 @@ Besondere Abmachungen Vorbehalten bleiben besondere Abmachungen zwischen der Luz
 
 |  | Halbprivatabteilung |  |
 |---|---|---|
-| a. Wohnsitz in der Schweiz 1. bis 60. Tag ab 61. Tag Tages- und Nachtpatientinnen und -patienten | Fr. 570.– Fr. 490.– Fr. 230.– | Fr. 610.– Fr. 530.– Fr. 230.– |
-| b. Wohnsitz im Ausland | Fr. 720.– | Fr. 770.– |
+| a. Wohnsitz in der Schweiz stationäre Patientinnen und Patienten Tages- und Nachtpatientinnen und -patienten | Fr. 760.– Fr. 460.– | Fr.   860.– Fr.   520.– |
+| b. Wohnsitz im Ausland | Fr. 960.– | Fr. 1060.–[^art_20-1] |
 
 <sup>2</sup> Die ärztlichen Leistungen sind in den Tagespauschalen gemäss Absatz 1 enthalten.
 
-<sup>3</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
+<sup>3</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt. 8
+
+[^art_20-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408).
 
 #### § 21 Zusätzliche Kosten <a id="art-21"></a>
 
-<sup>1</sup> Zu den Tagespauschalen gemäss § 20 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, 8
-
-c. Kosten für Sachbeschädigungen.
+<sup>1</sup> Zu den Tagespauschalen gemäss § 20 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen.
 
 <sup>2</sup> Die zusätzlichen Kosten werden nach den §§ 23 bis 25 festgelegt.
 
@@ -215,13 +223,15 @@ Besondere Abmachungen Vorbehalten bleiben besondere Abmachungen zwischen der Luz
 
 #### § 23 <a id="art-23"></a>
 
-Berechnungsgrundsätze Die Gebühren für die medizin-technischen Leistungen und für die ärztlichen Leistungen, die im Zusammenhang mit einer ambulanten Behandlung im Rahmen oder ausserhalb der privaten Sprechstunde erbracht wurden, sind nach dem Tarmed, der Eidgenössischen Analysenliste, dem Physiotherapeutentarif, dem Ergotherapeutentarif und dem Tarif für Neuropsychologie zu berechnen.
+Berechnungsgrundsätze Die Gebühren für die medizin-technischen Leistungen und für die ärztlichen Leistungen, die im Zusammenhang mit einer ambulanten Behandlung im Rahmen oder ausserhalb der privaten Sprechstunde erbracht wurden, sind nach dem Tarmed, der Eidgenössischen Analysenliste, dem Physiotherapeutentarif, dem Ergotherapeutentarif und dem Tarif für Neuropsychologie zu berechnen. 9
 
-#### § 24 Taxpunktwerte <a id="art-24"></a>
+#### § 24[^art_24-1] Taxpunktwerte <a id="art-24"></a>
 
-<sup>1</sup> Sind die Kosten für eine Leistung nach Taxpunkten zu berechnen, gelten folgende Taxpunktwerte: Tarmed Fr. 1.– Eidgenössische Analysenliste Fr. –.90 Physiotherapeutentarif Fr. 1.05 Ergotherapeutentarif Fr. 1.05 Tarif für die Leistungen der Neuropsychologie Fr. 1.–
+<sup>1</sup> Sind die Kosten für eine Leistung nach Taxpunkten zu berechnen, gelten folgende Taxpunktwerte: Tarmed Fr. 1.80 Eidgenössische Analysenliste Fr. 1.– Physiotherapeutentarif Fr. 1.05 Ergotherapeutentarif Fr. 1.05 Tarif für die Leistungen der Neuropsychologie Fr. 1.–
 
-<sup>2</sup> Vorbehalten bleiben besondere Vereinbarungen mit Versicherern. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten anstelle der Einzelberechnung Fallpreispauschalen vereinbaren. 9
+<sup>2</sup> Vorbehalten bleiben besondere Vereinbarungen mit Versicherern und Dritten. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten anstelle der Einzelberechnung Fallpreispauschalen vereinbaren.
+
+[^art_24-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408).
 
 #### § 25 Festlegung der Kosten im Einzelfall <a id="art-25"></a>
 
@@ -231,15 +241,19 @@ Berechnungsgrundsätze Die Gebühren für die medizin-technischen Leistungen und
 
 ### 2. Besondere Bestimmungen
 
-#### § 26 Leistungen des Drop-in <a id="art-26"></a>
+#### § 26[^art_26-1] Leistungen des Drop-in <a id="art-26"></a>
 
-<sup>1</sup> Für die heroingestützte Behandlung im Drop-in gilt eine Monatspauschale von Fr. 1200.–. Darin eingeschlossen sind die Medikamente.
+<sup>1</sup> Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 44.–. Darin eingeschlossen sind die Medikamente.
 
-<sup>2</sup> Für die methadongestützte Behandlung im Drop-in gilt eine Monatspauschale von Fr. 360.–. Darin eingeschlossen sind die Medikamente.
+<sup>2</sup> Für die methadongestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 26.–. Darin eingeschlossen sind die Medikamente.
 
-#### § 27 <a id="art-27"></a>
+[^art_26-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408 und G 2012 12). 
 
-Leistungen der Tageskliniken Für Leistungen der Tageskliniken gelten a. bei einem ganztägigen Aufenthalt (von ca. 08.30 bis ca. 17.00 Uhr) eine Pauschale von Fr. 180.–, b. bei einem halbtägigen Aufenthalt (bis bzw. ab Mittagessen) eine Pauschale von Fr. 85.–.
+#### § 27[^art_27-1] <a id="art-27"></a>
+
+Leistungen der Tageskliniken Für Leistungen der Tageskliniken gelten a. bei einem ganztägigen Aufenthalt (von ca. 8.30 bis ca. 17 Uhr) eine Pauschale von Fr. 375.–, b. bei einem halbtägigen Aufenthalt (bis bzw. ab Mittagessen) eine Pauschale von Fr. 177.–. 10
+
+[^art_27-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408).
 
 ## V. Schlussbestimmungen
 
