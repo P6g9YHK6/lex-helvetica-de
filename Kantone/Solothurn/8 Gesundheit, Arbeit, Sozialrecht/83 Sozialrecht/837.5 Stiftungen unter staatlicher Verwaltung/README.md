@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [837.532](837.532%20Verwaltungsreglement%20Olga%20Ziegler-Fonds.md) | Verwaltungsreglement Olga Ziegler-Fonds |  | 2004-01-01 | 2004-01-01 ([SO GS 98, 323](https://bgs.so.ch/api/de/change_documents/file_dictionaries/185/pdf_file)) |
 | [837.533](837.533%20Verwaltungsreglement%20Verwendung%20Alkoholzehntel.md) | Verwaltungsreglement Verwendung Alkoholzehntel |  | 2010-01-01 | 2010-01-01 ([SO GS 104, 139](https://bgs.so.ch/api/de/change_documents/file_dictionaries/657/pdf_file)) |
 | [837.534](837.534%20Verwaltungsreglement%20%C3%BCber%20den%20kantonalen%20Fonds%20f%C3%BCr%20die%20Pr%C3%A4vention%20und%20Bek%C3%A4mpfung%20der%20Spielsucht.md) | Verwaltungsreglement über den kantonalen Fonds für die Prävention und Bekämpfung der Spielsucht |  | 2009-09-01 | 2009-09-01 ([SO GS 104, 127](https://bgs.so.ch/api/de/change_documents/file_dictionaries/651/pdf_file)) |
+| [837.535](837.535%20Verwaltungsreglement%20Max-M%C3%BCller-Fonds.md) | Verwaltungsreglement Max-Müller-Fonds |  | 2012-01-01 | 2012-01-01 ([SO GS 2011, 67](https://bgs.so.ch/api/de/change_documents/file_dictionaries/789/pdf_file)) |
