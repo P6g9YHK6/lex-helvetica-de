@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [631.21](631.21%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20des%20Steuerfusses%20f%C3%BCr%20die%20Jahre%202010%20und%202011.md) | Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2010 und 2011 |  | 2006-01-01 | 2010-01-01 |
+| [631.21](631.21%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20des%20Steuerfusses%20f%C3%BCr%20die%20Jahre%202012%20und%202013.md) | Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2012 und 2013 |  | 2006-01-01 | 2012-01-01 |
