@@ -2,8 +2,8 @@
 sr: "331"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20110401/de"
-version_date: "2011-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20120101/de"
+version_date: "2012-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (VOSTRA-Verordnung)
 
-vom 29. September 2006 (Stand am 1. April 2011)
+vom 29. September 2006 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 
@@ -330,16 +330,23 @@ Die Zivilstandsämter und Einwohnerkontrollen sind verpflichtet, den eintragungs
 | h. ...[^art_22-2] |  |
 | i. die gemäss Artikel 22 Absatz 1 BWIS für den Personenschutz zuständige Stelle des Bundes: | für die Risikobeurteilung von Personen, bei denen Anhaltspunkte bestehen, dass sie eine Gefahr für schützenswerte Personen im Sinne von Artikel 22 Absatz 1 BWIS darstellen könnten. |
 
-<sup>2</sup> Sie haben dazu ein schriftliches Gesuch beim BJ oder bei der kantonalen Koordinationsstelle einzureichen.
+<sup>1bis</sup> Die kantonale Behörde nach Artikel 316 Absatz 1<sup>bis</sup> des Zivilgesetzbuches[^art_22-3] kann zur Prüfung der Eignung künftiger Adoptiveltern nach Artikel 5 Absatz 6 der Adoptionsverordnung vom 29. Juni 2011[^art_22-4] Daten über Urteile und hängige Strafverfahren als Auszug aus VOSTRA einholen.[^art_22-5]
+
+<sup>2</sup> Die Behörden reichen dazu ein schriftliches Gesuch beim BJ oder bei der kantonalen Koordinationsstelle ein.
 
 [^art_22-1]: SR 120 
 [^art_22-2]: Aufgehoben durch Ziff. I der V vom 14. Dez. 2007, mit Wirkung seit 15. Febr. 2008 (AS 2008 51). 
+[^art_22-3]: SR 210 
+[^art_22-4]: SR 211.221.36 
+[^art_22-5]: Eingefügt durch Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
 
 ### Art. 23 Auszüge für ausländische Behörden <a id="art-23"></a>
 
 <sup>1</sup> Das BJ gibt den ausländischen Behörden auf deren Ersuchen Registerauszüge ab, sofern ein internationales Übereinkommen, ein Staatsvertrag oder ein formelles Gesetz dies vorsieht oder der ersuchende Staat Gegenrecht hält.
 
-<sup>2</sup> Das EJPD kann Weisungen über die Abgabe von Auszügen an ausländische Behörden erlassen.
+<sup>2</sup> Das EJPD kann Weisungen über die Abgabe von Auszügen an ausländische Behörden erlassen.[^art_23-1]
+
+[^art_23-1]: Fassung gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
 
 ### Art. 24 Auszüge für Privatpersonen <a id="art-24"></a>
 
@@ -781,13 +788,13 @@ Vorname
 
 Anhang 3[^berechtigung_zur_bearbeitung_von_strafre-1] (Art. 8 Abs. 3 und 10 Abs. 2)
 
-[^berechtigung_zur_bearbeitung_von_strafre-1]: Fassung gemäss Ziff. II der V vom 14. Dez. 2007, in Kraft seit 15. Febr. 2008 (AS 2008 51). 
+[^berechtigung_zur_bearbeitung_von_strafre-1]: Fassung gemäss Ziff. II der V vom 14. Dez. 2007 (AS 2008 51). Bereinigt gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
 
 ### Berechtigung zur Bearbeitung von Strafregisterdaten durch kantonale Behörden
 
 A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = Meldung ohne Abfrage
 
-| Datenfeldname | mit direktem Koordinationsstellen (KOST) | Zugriff (online) Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | auf schriftlichem Vormundschaftsbehörden | Weg Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS[^berechtigung_zur_bearbeitung_von_strafre-2] für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
+| Datenfeldname | mit direktem Koordinationsstellen (KOST) | Zugriff (online) Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | auf schriftlichem Vormundschaftsbehörden und Adoptionsbehörden | Weg Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS[^berechtigung_zur_bearbeitung_von_strafre-2] für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1. Datensatz über Personen |  |  |  |  |  |  |  |  |  |  |  |
 | Nummer des Datensatzes über Personen (fortlaufende Systemnummer) | A | A | A | A | A | A | A | A | A | A | – |
@@ -798,7 +805,7 @@ A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = 
 | Geschlecht | E | E | A | A | A | A | A | A | A | A | – |
 | Heimatort, Staatsangehörigkeit | E | E | A | A | A | A | A | A | A | A | – |
 | Datenfeldname | mit direktem | Zugriff (online) |  |  |  |  | auf schriftlichem | Weg |  |  |  |
-|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
+|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden und Adoptionsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
 | Eltern | E | E | A | A | A | A | A | A | A | A | – |
 | Zivilstand, Ehepartner oder Ehepartnerin | E | E | A | A | A | A | A | A | A | A | – |
 | Adresse, Wohnort unbekannt, ohne festen | E | E | A | A | A | A | A | A | A | A | – |
@@ -815,7 +822,7 @@ A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = 
 | Strafregister |  |  |  |  |  |  |  |  |  |  |  |
 | Datum der Ersterfassung und der letzten Mutation | A | A | A | A | A | A | A | A | A | A | – |
 | Datenfeldname | mit direktem | Zugriff (online) |  |  |  |  | auf schriftlichem | Weg |  |  |  |
-|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
+|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden und Adoptionsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
 
 2\. Datensatz über Falschpersonalien
 
@@ -838,7 +845,7 @@ A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = 
 | Urteils-, Eröffnungs- und | E | E | A | A | A | A | A | A | A | A | – |
 | Rechtskraftdatum sowie verurteilende Behörde |  |  |  |  |  |  |  |  |  |  |  |
 | Datenfeldname | mit direktem | Zugriff (online) |  |  |  |  | auf schriftlichem | Weg |  |  |  |
-|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
+|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden und Adoptionsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
 | Datum des vorinstanzlichen | E | E | A | A | A | A | A | A | A | A | – |
 | Urteils und vorinstanzliche Behörde |  |  |  |  |  |  |  |  |  |  |  |
 | Das von der urteilenden | E | E | A | A | A | A | A | A | A | A | – |
@@ -855,7 +862,7 @@ A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = 
 | Art und Höhe sowie | E | E | A | A | A | A | A | A | A | A | – |
 | Vollzugsform der Hauptstrafe (unbedingt, teilbedingt, bedingt) |  |  |  |  |  |  |  |  |  |  |  |
 | Datenfeldname | mit direktem | Zugriff (online) |  |  |  |  | auf schriftlichem | Weg |  |  |  |
-|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
+|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden und Adoptionsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
 | Bei Geldstrafe: Anzahl | E | E | A | A | A | A | A | A | A | A | – |
 | Tagessätze sowie Betrag und Währung des einzelnen Tagessatzes |  |  |  |  |  |  |  |  |  |  |  |
 | Bei teilbedingter Strafe: | E | E | A | A | A | A | A | A | A | A | – |
@@ -873,7 +880,7 @@ A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = 
 | Angabe, ob Weisung oder Bewährungshilfe | E | E | A | A | A | A | A | A | A | A | – |
 | Nebenstrafen | E | E | A | A | A | A | A | A | A | A | – |
 | Datenfeldname | mit direktem | Zugriff (online) |  |  |  |  | auf schriftlichem | Weg |  |  |  |
-|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
+|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden und Adoptionsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
 | Strafzumessungsregeln | E | E | A | A | A | A | A | A | A | A | – |
 
 5\. Datensatz über nachträgliche Entscheide und Vollzugsentscheide
@@ -893,7 +900,7 @@ A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = 
 | Verwarnung | E | E | E | A | A | A | A | A | A | E | M |
 | Angabe, ob Widerruf oder kein Widerruf | E | E | E | A | A | A | A | A | A | E | M |
 | Datenfeldname | mit direktem | Zugriff (online) |  |  |  |  | auf schriftlichem | Weg |  |  |  |
-|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
+|  | Koordinationsstellen (KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden und Adoptionsbehörden | Für den fürsorgerischen Freiheitsentzug zuständige Behörden | Nach BWIS für Personensicherheitsprüfungen zuständige Behörden | Begnadigungsbehörden | Amnestiebehörden |
 | Angabe, ob Rückversetzung oder keine Rückversetzung | E | E | E | A | A | A | A | A | A | E | M |
 | Reststrafe | E | E | E | A | A | A | A | A | A | E | M |
 | Nachträglich bedingter | E | E | A | A | A | A | A | A | A | E | M |
