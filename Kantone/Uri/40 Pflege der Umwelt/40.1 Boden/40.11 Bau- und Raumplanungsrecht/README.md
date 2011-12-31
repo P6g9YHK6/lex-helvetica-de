@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [40.1111](40.1111%20Baugesetz%20des%20Kantons%20Uri%20%28PBG%29.md) | Baugesetz des Kantons Uri | PBG | 1997-01-01 | 2007-06-01 |
+| [40.1111](40.1111%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 1997-01-01 | 2012-01-01 |
+| [40.1115](40.1115%20Reglement%20zum%20Planungs-%20und%20Baugesetz%20%28RPBG%29.md) | Reglement zum Planungs- und Baugesetz | RPBG | 2012-01-01 | 2012-01-01 |
