@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [328.210](328.210%20Verordnung%20zum%20Gesetz%20betreffend%20die%20%C3%B6ffentliche%20Zahnpflege%20%28Zahnpflegeverordnung%29.md) | Verordnung zum Gesetz betreffend die öffentliche Zahnpflege | Zahnpflegeverordnung | 2002-01-01 | 2009-01-01 |
+| [328.210](328.210%20Verordnung%20betreffend%20die%20soziale%20Zahnpflege%20%28Zahnpflegeverordnung%29.md) | Verordnung betreffend die soziale Zahnpflege | Zahnpflegeverordnung | 2002-01-01 | 2012-01-01 |
