@@ -3,24 +3,24 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2010-08-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
 source_format: "pdf"
 ---
 
-## Nr. 432 Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung 
+# Nr. 432 Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung 
 
-## vom 6. Juni 2006 * (Stand 1. August 2010)
+## vom 6. Juni 2006* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_6_juni_2006_stand_1_august_2010-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_6_juni_2006_stand_1_januar_2012-1] , auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_6_juni_2006_stand_1_august_2010-1]: SRL Nr. 430
+[^vom_6_juni_2006_stand_1_januar_2012-1]: SRL Nr. 430
 
 ## I. Allgemeines
 
@@ -219,9 +219,9 @@ b. Brückenangebote
 
 [^art_16-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
-### 22
-
 ### Aufnahme
+
+### 22
 
 #### § 17 <a id="art-17"></a>
 
@@ -427,11 +427,12 @@ Sicherheit
 
 <sup>1</sup> Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
 
-<sup>2</sup> Kann die betriebliche Sicherheit nicht durch andere Schutzmassnahmen gewährleistet werden, kann die Schulleitung zur Verhinderung oder Ahndung von Straftaten nach Rücksprache mit dem kantonalen Datenschutzbeauftragten und im Einverständnis mit der Leitung der Dienststelle Berufs- und Weiterbildung Videoanlagen zur Überwachung von Teilen der Schulanlage anbringen.[^art_37-1]
+<sup>2</sup> …[^art_37-1]
 
-<sup>3</sup> Bei der Durchführung der Videoüberwachung sind die Empfehlungen des kantonalen Datenschutzbeauftragten zu beachten. Die erhobenen Daten sind, sofern sie in konkreten Fällen nicht den Strafverfolgungsbehörden übergeben werden müssen, innert fünf Tagen zu vernichten.
+<sup>3</sup> ... [^art_37-2]
 
-[^art_37-1]: Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+[^art_37-1]: Aufgehoben durch V zum G über die Videoüberwachung vom 27. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 276). 
+[^art_37-2]: Aufgehoben durch V zum G über die Videoüberwachung vom 27. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 276). 
 
 ## 7. Förderangebote
 
@@ -443,15 +444,19 @@ Organisation
 
 <sup>2</sup> Stütz- und Freikurse sind nach Möglichkeit so anzusetzen, dass sie die Arbeitszeit im Betrieb nicht beeinträchtigen. Die Anbieter der Bildung in beruflicher Praxis sind vorher anzuhören. In jedem Fall darf der Umfang der Kurse während der Arbeitszeit durchschnittlich einen halben Tag pro Woche nicht übersteigen.
 
+### § 39 <a id="art-39"></a>
+
+Lernende mit besonderen Begabungen
+
+<sup>1</sup> Die Schule sorgt dafür, dass Lernende mit besonderen schulischen Fähigkeiten oder besonders hoher Leistungsbereitschaft entsprechend gefördert werden.
+
+<sup>2</sup> Begabungsförderung ist in folgenden Angebotsformen möglich: a. im Rahmen des Unterrichts, b. durch Anreicherung der Unterrichtsangebote, c. mittels Verkürzung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung der Dienststelle Berufs- und Weiterbildung bedarf.
+
+<sup>3</sup> Die Kosten beschränken sich für die Lernenden auf die vom Kanton festgelegten Einschreibegebühren sowie auf jene für allfällige Lehrmittel und Unterrichtsmaterialien.
+
 ### 15
 
-#### § 39 <a id="art-39"></a>
-
 #### § 40 <a id="art-40"></a>
-
-Lernende mit schulischen Defiziten
-
-<sup>1</sup> Die Schule sorgt dafür, dass Lernende mit schulischen Defiziten in einzelnen Fächern über einen bestimmten Zeitraum gefördert werden.
 
 <sup>2</sup> Förderung ist in folgenden Angebotsformen möglich: a. im Rahmen des Unterrichts, b. durch Stützkurse; über die Anordnung von Stützkursen entscheidet bei Uneinigkeit die Dienststelle Berufs- und Weiterbildung, c. mittels Verlängerung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung der Dienststelle Berufs- und Weiterbildung bedarf.
 
@@ -481,8 +486,6 @@ Fachkundige individuelle Begleitung
 
 16
 
-digen, gegen die Schul- oder Hausordnung und ähnliche Bestimmungen oder gegen Anordnungen der zuständigen Organe oder der Lehrpersonen verstossen.
-
 ### § 44[^art_44-1] <a id="art-44"></a>
 
 Disziplinarmassnahmen
@@ -506,8 +509,6 @@ Disziplinarkompetenzen
 ### 17
 
 #### § 46 <a id="art-46"></a>
-
-<sup>3</sup> Über Gesuche um vollständige oder teilweise Befreiung vom Kursbesuch entscheidet die Dienststelle Berufs- und Weiterbildung.
 
 ### Übertragung an Dritte
 
@@ -606,11 +607,11 @@ Anerkennung und Controlling
 
 20
 
-b. Durchführung von Zwischenqualifizierungen in der beruflichen Grundbildung, c. Durchführung von besonderen Qualifikationsverfahren nach Anordnung der Dienststelle Berufs- und Weiterbildung, d. Antragstellung für die Ernennung von Chefexpertinnen und -experten sowie Expertinnen und Experten zuhanden der kantonalen Kommission für Qualifikationsverfahren, e. Sicherstellung der Qualifikation der Expertinnen und Experten, f. Vorbereitung der Geschäfte der kantonalen Kommission für Qualifikationsverfahren.<sup>51</sup>
+b. Durchführung von Zwischenqualifizierungen in der beruflichen Grundbildung, c. Durchführung von besonderen Qualifikationsverfahren nach Anordnung der Dienststelle Berufs- und Weiterbildung, d. Antragstellung für die Ernennung von Chefexpertinnen und -experten sowie Expertinnen und Experten zuhanden der kantonalen Kommission für Qualifikationsverfahren, e. Sicherstellung der Qualifikation der Expertinnen und Experten, f. Vorbereitung der Geschäfte der kantonalen Kommission für Qualifikationsverfahren.<sup>52</sup>
 
 <sup>2</sup> Der Regierungsrat kann die Führung des Kompetenzzentrums privaten Organisationen übertragen.
 
-<sup>3</sup> Das Kompetenzzentrum wird durch die Prüfungsleitung geführt. Diese ist zusammen mit dem Prüfungssekretariat für alle operativen Fragen der Qualifikationsverfahren zuständig.<sup>52</sup>
+<sup>3</sup> Das Kompetenzzentrum wird durch die Prüfungsleitung geführt. Diese ist zusammen mit dem Prüfungssekretariat für alle operativen Fragen der Qualifikationsverfahren zuständig.<sup>53</sup>
 
 ### § 58 <a id="art-58"></a>
 
@@ -618,27 +619,27 @@ Kantonale Kommission für Qualifikationsverfahren
 
 <sup>1</sup> Für die Aufsicht über die Qualifikationsverfahren wählt der Regierungsrat eine kantonale Kommission für Qualifikationsverfahren mit maximal 17 Mitgliedern. In der Kommission sind die Organisationen der Arbeitswelt, das Kompetenzzentrum, die Berufsfachschulen und die Dienststelle Berufs- und Weiterbildung vertreten. Der Regierungsrat bestimmt den Präsidenten oder die Präsidentin.
 
-<sup>2</sup> Die kantonale Kommission für Qualifikationsverfahren a. ernennt die Chefexpertinnen und -experten sowie die Expertinnen und Experten,<sup>53</sup> b. überwacht den ordnungsgemässen Prüfungsablauf, c. erlässt die notwendigen Anordnungen und Weisungen, d. erstattet dem Bildungs- und Kulturdepartement jährlich Bericht über Ablauf und Ergebnis der Qualifikationsverfahren, e. genehmigt jährlich das Prüfungsprogramm<sup>54</sup> .
+<sup>2</sup> Die kantonale Kommission für Qualifikationsverfahren a. ernennt die Chefexpertinnen und -experten sowie die Expertinnen und Experten,<sup>54</sup> b. überwacht den ordnungsgemässen Prüfungsablauf, c. erlässt die notwendigen Anordnungen und Weisungen, d. erstattet dem Bildungs- und Kulturdepartement jährlich Bericht über Ablauf und Ergebnis der Qualifikationsverfahren, e. genehmigt jährlich das Prüfungsprogramm<sup>55</sup> .
 
 <sup>3</sup> Die Kommission für Qualifikationsverfahren wählt aus ihrer Mitte einen Vizepräsidenten oder eine Vizepräsidentin. Sie gibt sich eine Geschäftsordnung, die der Genehmigung der Dienststelle Berufs- und Weiterbildung bedarf.
 
 ### 21
 
-#### § 59<sup>55</sup> <a id="art-5955"></a>
+#### § 59<sup>56</sup> <a id="art-5956"></a>
 
 Ausschuss
 
 <sup>1</sup> Die Kommission für Qualifikationsverfahren bildet aus ihrer Mitte einen Ausschuss mit fünf Mitgliedern. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder
 
-<sup>51</sup> <sup>Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup>
-
 <sup>52</sup> <sup>Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup>
 
 <sup>53</sup> <sup>Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup>
 
-<sup>54</sup> <sup>Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup>
+<sup>54</sup> <sup>Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup>
 
-<sup>55</sup> <sup>Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup> die Kommissionspräsidentin. Die Dienststelle Berufs- und Weiterbildung und das Kompetenzzentrum sind im Ausschuss vertreten.
+<sup>55</sup> <sup>Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup>
+
+<sup>56</sup> <sup>Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).</sup> die Kommissionspräsidentin. Die Dienststelle Berufs- und Weiterbildung und das Kompetenzzentrum sind im Ausschuss vertreten.
 
 <sup>2</sup> Der Ausschuss a. entscheidet über das Bestehen der Qualifikationsverfahren, b. behandelt Einsprachen, c. erfüllt weitere ihm von der Kommission übertragene Aufgaben.
 
@@ -704,7 +705,7 @@ Der Kanton nimmt seine Aufgaben bei den Qualifikationsverfahren in enger Zusamme
 
 [^art_68-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 
-### 60
+### 61
 
 #### § 69 <a id="art-69"></a>
 
@@ -720,7 +721,7 @@ Nachholbildung
 
 ## VII. Beratungsangebote
 
-<sup>59</sup>
+<sup>60</sup>
 
 ## 1. Berufs-, Studien- und Laufbahnberatung
 
@@ -742,7 +743,7 @@ Fachpersonen
 
 [^art_72-1]: SRL Nr. 38
 
-### 63
+### 64
 
 #### § 73 <a id="art-73"></a>
 
@@ -788,9 +789,9 @@ Beiträge an private Anbieterinnen können gewährt werden, wenn a. die Angebote
 
 ### Ausländische Studierende
 
-### 67
-
 ### 68
+
+### 69
 
 #### § 76 <a id="art-76"></a>
 
@@ -852,23 +853,15 @@ Investitionsbeiträge
 
 Der Kanton trägt höchstens 80 Prozent der Kosten der obligatorischen Kurse für Berufsbildnerinnen und Berufsbildner gemäss Artikel 45 des Bundesgesetzes über die Berufsbildung.
 
-### Betriebsbeiträge an die höhere Berufsbildung und die Weiterbildung
-
 #### § 83 <a id="art-83"></a>
-
-<sup>1</sup> Vorbereitungskurse auf eidgenössische Berufsprüfungen und höhere Fachprüfungen, die von privaten Trägern bereitgestellt werden, sowie Bildungsgänge an höheren Fachschulen mit privater Trägerschaft können mit Betriebsbeiträgen unterstützt werden. Diese berücksichtigen die interkantonal vereinbarten Ansätze und decken in der Regel höchstens 50 Prozent der Kosten eines Bildungsganges. Die Beiträge sind zugunsten der Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Kanton Luzern einzusetzen.[^art_83-1]
-
-<sup>2</sup> Betriebsbeiträge an die berufsorientierte Weiterbildung werden ausgerichtet a. für Angebote zugunsten benachteiligter Zielgruppen oder Regionen, b. an die Entwicklungs- und Initialisierungskosten von besonders innovativen Angeboten (Anschubfinanzierung), c. für Angebote, deren Absolvierung gesetzlich vorgeschrieben ist. Die Beiträge decken höchstens 50 Prozent der Kosten.
-
-<sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten.
-
-[^art_83-1]: Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
-
-#### § 84 <a id="art-84"></a>
 
 28
 
-begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen diese Kosten ganz oder teilweise erlassen.
+#### § 84 <a id="art-84"></a>
+
+Qualifikationsverfahren
+
+<sup>1</sup> Die Anbieter der Bildung in beruflicher Praxis übernehmen die Kosten für die Infrastrukturbenützung, das Werkzeug und das Material für die Qualifikationsverfahren. In begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen diese Kosten ganz oder teilweise erlassen.
 
 <sup>2</sup> Die Entschädigung der Kommission für Qualifikationsverfahren und der Prüfungsexpertinnen und -experten wird vom Regierungsrat festgelegt.
 
@@ -888,36 +881,22 @@ Beiträge an Projekte
 
 ## 2. Gebühren und Schulgelder
 
-### .
+### 29
 
 #### § 87 <a id="art-87"></a>
 
-Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^art_87-1]
-
-[^art_87-1]: SRL Nr. 544
-
 ## X. Schlussbestimmungen
 
-### § 88 <a id="art-88"></a>
+### 74 , 75 .
 
-29
+#### § 88 <a id="art-88"></a>
 
-a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982<sup>71</sup> , b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 <sup>72</sup> , c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 <sup>73</sup> , d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994 .
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982[^art_88-1] , b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 ,
 
-<sup>74</sup>
+<sup>73</sup>
 
-### § 89 <a id="art-89"></a>
+c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994
 
-Inkrafttreten Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
+[^art_88-1]: G 1982 125 (SRL Nr. 425)
 
-Luzern, 6. Juni 2006
-
-Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler
-
-<sup>71</sup> <sup>G 1982 125 (SRL Nr. 425)</sup>
-
-<sup>72</sup> <sup>G 1983 175 (SRL Nr. 443)</sup>
-
-<sup>73</sup> <sup>G 1998 62 (SRL Nr. 411)</sup>
-
-<sup>74</sup> <sup>G 1994 69 (SRL Nr. 450)</sup>
+#### § 89 <a id="art-89"></a>
