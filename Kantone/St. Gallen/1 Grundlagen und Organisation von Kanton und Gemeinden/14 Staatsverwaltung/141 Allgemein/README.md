@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [141.41](141.41%20Erm%C3%A4chtigungsverordnung%20%28DelV%29.md) | Ermächtigungsverordnung | DelV | 2006-02-14 | 2012-01-01 |
 | [141.5](141.5%20Gesetz%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%20des%20Regierungsrates%20auf%E2%80%A6%20%28Delegationsgesetz%29.md) | Gesetz über die Übertragung von Befugnissen des Regierungsrates auf die Departemente | Delegationsgesetz | 1971-06-15 | 1971-06-15 |
 | [141.51](141.51%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%E2%80%A6%20%28Delegationsgesetz%29.md) | Vollzugsverordnung zum Gesetz über die Übertragung von Befugnissen des Regierungsrates auf die Departemente (Delegationsgesetz) |  | 1971-06-15 | 1971-06-15 |
+| [141.81](141.81%20Verordnung%20%C3%BCber%20die%20Raumnutzung%20im%20Regierungsgeb%C3%A4ude.md) | Verordnung über die Raumnutzung im Regierungsgebäude |  | 2012-01-01 | 2012-01-01 |
 | [141.91](141.91%20Grossratsbeschluss%20%C3%BCber%20Erwerb%2C%20Umbau%20und%20Ausstattung%20von%20Liegenschaften%E2%80%A6.md) | Grossratsbeschluss über Erwerb, Umbau und Ausstattung von Liegenschaften an der Davidstrasse/Unterstrasse in St.Gallen |  | 1991-09-22 | 1991-09-22 |
 | [141.92](141.92%20Grossratsbeschluss%20%C3%BCber%20Erwerb%2C%20Umbau%20und%20Erneuerung%20der%20Liegenschaft%20Zeughausgasse%2020%20in%20St.Gallen.md) | Grossratsbeschluss über Erwerb, Umbau und Erneuerung der Liegenschaft Zeughausgasse 20 in St.Gallen |  | 1992-05-17 | 1992-05-17 |
 | [141.93](141.93%20Grossratsbeschluss%20%C3%BCber%20Erwerb%2C%20Umbau%20und%20Erweiterung%20von%20Liegenschaften%E2%80%A6.md) | Grossratsbeschluss über Erwerb, Umbau und Erweiterung von Liegenschaften an der Lämmlisbrunnenstrasse/Sternackerstrasse in St.Gallen |  | 1996-03-11 | 1996-03-11 |
