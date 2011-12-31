@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [170.2](170.2%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%20und%20die%20Archivierung%20%28GIDA%29.md) | Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung | GIDA | 2011-01-01 | 2011-09-01 |
 | [170.200](170.200%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%E2%80%A6%20%28ARGIDA%29.md) | Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung | ARGIDA | 2011-01-01 | 2011-01-01 |
 | [170.3](170.3%20Gesetz%20%C3%BCber%20die%20Beteiligung%20des%20Staates%20an%20juristischen%20Personen%20und%20anderen%20Einrichtungen%20%28GBetSt%29.md) | Gesetz über die Beteiligung des Staates an juristischen Personen und anderen Einrichtungen | GBetSt | 2012-01-01 | 2012-01-01 |
+| [170.30](170.30%20Reglement%20%C3%BCber%20den%20Vollzug%20und%20das%20Controlling%20betreffend%20die%20Beteiligung%20des%20Staates%E2%80%A6%20%28RBetSt%29.md) | Reglement über den Vollzug und das Controlling betreffend die Beteiligung des Staates an juristischen Personen und anderen Einrichtungen | RBetSt | 2012-01-01 | 2012-01-01 |
 | [170.5](170.5%20Reglement%20%C3%BCber%20das%20Amtsblatt%20%28RAbl%29.md) | Reglement über das Amtsblatt | RAbl | 2000-01-01 | 2000-01-01 |
 | [170.530](170.530%20Beschluss%20%C3%BCber%20die%20kantonalen%20Einsichtnahmestellen%20der%20eidgen%C3%B6ssischen%20Gesetzessammlungen.md) | Beschluss über die kantonalen Einsichtnahmestellen der eidgenössischen Gesetzessammlungen |  | 1988-01-01 | 2007-01-01 |
 | [170.7](170.7%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Gerichtshofs%2C%20der%20%C3%BCber%20die%20Kompetenzkonflikte%E2%80%A6.md) | Gesetz über die Organisation des Gerichtshofs, der über die Kompetenzkonflikte zwischen der Verwaltungs- und der Gerichtsbehörde zu entscheiden hat |  | 1992-01-01 | 1992-01-01 |
