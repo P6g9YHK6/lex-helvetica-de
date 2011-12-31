@@ -3,25 +3,25 @@ canton: "LU"
 nr: "875"
 title: "Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge"
 link: "https://srl.lu.ch/app/de/texts_of_law/875"
-version_date: "2006-01-01"
+version_date: "2012-01-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2005-09-16"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 875 Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge 
+# Nr. 875 Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge 
 
-## vom 16. September 2005 * (Stand 1. Januar 2006)
+## vom 16. September 2005* (Stand 1. Januar 2012)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
 
-gestützt auf Art. 61 Abs. 1 in Verbindung mit Art. 97 Abs. 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^vom_16_september_2005_stand_1_januar_200-1] sowie Art. 6 Unterabs. k des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht vom 19. April 2004[^vom_16_september_2005_stand_1_januar_200-2] ,
+gestützt auf Art. 61 Abs. 1 in Verbindung mit Art. 97 Abs. 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^vom_16_september_2005_stand_1_januar_201-1] sowie Art. 6 Unterabs. k des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht vom 19. April 2004[^vom_16_september_2005_stand_1_januar_201-2] ,
 
 beschliesst:
 
-[^vom_16_september_2005_stand_1_januar_200-1]: SR 831.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_16_september_2005_stand_1_januar_200-2]: SRL Nr. 200a.
+[^vom_16_september_2005_stand_1_januar_201-1]: SR 831.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_16_september_2005_stand_1_januar_201-2]: SRL Nr. 200a.
 
 ## I. Geltungsbereich, Aufsichtsbehörde
 
@@ -137,12 +137,16 @@ Grundsatz
 
 <sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
 
+### § 17a[^art_17a-1] <a id="art-17a"></a>
+
+Weiterbelastung der von der Oberaufsicht erhobenen Aufsichtsabgabe
+
+<sup>1</sup> Die Aufsichtsbehörde belastet die Kosten, die ihr nach den bundesrechtlichen Bestimmungen über die Oberaufsicht als jährliche Aufsichtsabgabe in Rechnung gestellt werden (Art. 64c BVG), den Vorsorgeeinrichtungen weiter.
+
+<sup>2</sup> Für die Weiterbelastung sind die für die Bemessung der jährlichen Aufsichtsabgabe massgebenden bundesrechtlichen Bestimmungen sinngemäss anwendbar.
+
+[^art_17a-1]: Eingefügt durch Änderung vom 28. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 360).
+
 ## VI. Schlussbestimmungen
 
 ### § 18 <a id="art-18"></a>
-
-Inkrafttreten Diese Ausführungsbestimmungen über die berufliche Vorsorge treten am 1. Januar 2006 in Kraft. Sie sind in den Publikationsorganen der Konkordatskantone zu veröffentlichen.
-
-Luzern, 16. September 2005
-
-Für den Konkordatsrat Der Präsident: Paul Niederberger Die Vizepräsidentin: Yvonne Schärli
