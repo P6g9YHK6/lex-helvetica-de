@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [813.21](813.21%20Verordnung%20%C3%BCber%20die%20Staatsbeitr%C3%A4ge%20an%20die%20Krankenpflege.md) | Verordnung über die Staatsbeiträge an die Krankenpflege |  | 2004-01-01 | 2011-01-01 |
-| [813.211](813.211%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Genehmigung%20von%20Anschaffungen%20und%20Arbeitsvergebungen%E2%80%A6.md) | Beschluss des Regierungsrates über die Genehmigung von Anschaffungen und Arbeitsvergebungen in subventionierten Krankenhäusern |  | 1991-10-16 | 1991-10-16 |
+| [813.20](813.20%20Spitalplanungs-%20und%20-finanzierungsgesetz%20%28SPFG%29.md) | Spitalplanungs- und -finanzierungsgesetz | SPFG | 2012-01-01 | 2012-01-01 |
+| [813.205](813.205%20Verordnung%20%C3%BCber%20die%20Umwandlung%20von%20Investitionsbeitr%C3%A4gen%20an%20Spit%C3%A4ler%20%28InUV%29.md) | Verordnung über die Umwandlung von Investitionsbeiträgen an Spitäler | InUV | 2012-01-01 | 2012-01-01 |
 | [813.42](813.42%20Spital%C3%A4rzteverordnung.md) | Spitalärzteverordnung |  | 2003-01-01 | 2010-01-01 |

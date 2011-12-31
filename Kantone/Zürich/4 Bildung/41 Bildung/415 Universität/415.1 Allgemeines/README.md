@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -23,7 +23,6 @@
 | [415.121](415.121%20Reglement%20%C3%BCber%20die%20Beurteilung%20von%20Lehrveranstaltungen%20durch%20die%20Studierenden%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über die Beurteilung von Lehrveranstaltungen durch die Studierenden an der Universität Zürich |  | 2009-09-14 | 2009-09-14 |
 | [415.16](415.16%20Verordnung%20%C3%BCber%20die%20Forschung%20und%20Lehre%20der%20Universit%C3%A4t%20im%20Gesundheitsbereich%20%28V%C3%BCFL%29.md) | Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich | VüFL | 2004-01-01 | 2004-01-01 |
 | [415.165](415.165%20Richtlinien%20%C3%BCber%20die%20Verwendung%20des%20Forschungskredits%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Richtlinien über die Verwendung des Forschungskredits der Universität Zürich |  | 2001-06-11 | 2001-06-11 |
-| [415.166](415.166%20Richtlinien%20%C3%BCber%20die%20Verwendung%20des%20Nachwuchsf%C3%B6rderungskredits%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Richtlinien über die Verwendung des Nachwuchsförderungskredits der Universität Zürich |  | 2003-02-24 | 2003-02-24 |
 | [415.17](415.17%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28Beitritt%29.md) | Interkantonale Universitätsvereinbarung (Beitritt) | Interkantonale Universitätsvereinbarung, IUV | 1998-04-01 | 1998-04-01 |
 | [415.171](415.171%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Beschluss des Regierungsrates über den Beitritt zum Konkordat über universitäre Koordination |  | 2000-07-26 | 2000-07-26 |
 | [415.19](415.19%20Gesetz%20%C3%BCber%20die%20Teilverlegung%20der%20Universit%C3%A4t.md) | Gesetz über die Teilverlegung der Universität |  | 1971-03-14 | 1971-03-14 |
