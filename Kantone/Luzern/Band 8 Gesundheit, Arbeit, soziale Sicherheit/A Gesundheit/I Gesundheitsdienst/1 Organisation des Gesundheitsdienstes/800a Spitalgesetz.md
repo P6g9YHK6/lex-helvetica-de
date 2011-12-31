@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800a"
 title: "Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800a"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Gesetz"
 adopted: "2006-09-11"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Nr. 800a Spitalgesetz 
 
-## vom 11. September 2006 * (Stand 1. Januar 2011)
+## vom 11. September 2006* (Stand 1. Januar 2012)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -28,37 +28,173 @@ beschliesst:
 
 Zweck Dieses Gesetz bezweckt, a. die Gewährleistung einer wirksamen, zweckmässigen und wirtschaftlichen Spitalversorgung für die Kantonseinwohnerinnen und -einwohner, b. die Verselbständigung der kantonalen Spitäler.
 
-### § 2 <a id="art-2"></a>
+### § 2[^art_2-1] <a id="art-2"></a>
 
-Spitalversorgung Die Spitalversorgung umfasst a. ambulante und stationäre Leistungen, b. weitere Leistungen, die den Spitälern durch Gesetz, Verträge, Leistungsaufträge und Leistungsvereinbarungen übertragen werden, wie die Sicherstellung der Notfallversorgung, die Aus- und Weiterbildung, Lehre und Forschung sowie Nebenleistungen.
+Spitalversorgung Die Spitalversorgung umfasst a. ambulante und stationäre Leistungen durch Spitäler und Geburtshäuser, b. weitere Leistungen, die den Spitälern und Geburtshäusern durch Gesetz, Verträge, Leistungsaufträge und Leistungsvereinbarungen übertragen werden, wie die Sicherstellung der Notfallversorgung, die Aus- und Weiterbildung, Lehre und Forschung sowie Nebenleistungen.
 
-### § 3 <a id="art-3"></a>
+[^art_2-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
-Betriebsbewilligung und Aufsicht Die Betriebsbewilligung für Spitäler und die Aufsicht über die Spitäler richten sich nach den Bestimmungen des Gesundheitsgesetzes vom 13. September 2005[^art_3-1] . 2
+### § 3[^art_3-1] <a id="art-3"></a>
 
-[^art_3-1]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+Betriebsbewilligung und Aufsicht Die Betriebsbewilligung und die Aufsicht über die Spitäler und Geburtshäuser richten sich nach den Bestimmungen des Gesundheitsgesetzes vom 13. September 2005[^art_3-2] . 2
 
-### § 4 <a id="art-4"></a>
+[^art_3-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_3-2]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-Spitalplanung und Spitalliste Für die Spitalplanung und die Spitalliste gelten die Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_4-1] und des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_4-2] (EGKVG). Insbesondere genehmigt der Kantonsrat[^art_4-3]  die Spitalplanung (§ 2 Unterabs. a EGKVG).
+## B. Spitalplanung und -finanzierung[^b_spitalplanung_und_finanzierung5-1]
 
-[^art_4-1]: SR 832.10
-[^art_4-2]: SRL Nr. 865
-[^art_4-3]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 4, 7, 12, 13, 21, 24 und 28 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+[^b_spitalplanung_und_finanzierung5-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
-### § 5 <a id="art-5"></a>
+## I. Spitalplanung[^i_spitalplanung6-1]
 
-Vereinbarungen mit nichtkantonalen Spitälern Der Regierungsrat kann mit nichtkantonalen Spitälern im Sinn der §§ 7 ff. Vereinbarungen abschliessen und ihnen darin Leistungsaufträge erteilen, sofern sie in die Spitalliste aufgenommen wurden. Die §§ 9, 10, 11 Absatz 1, 12 Unterabsatz b, 13 Unterabsätze a-c, 14, 20, 23, 24, 27 und 35 sind sinngemäss anwendbar.
+[^i_spitalplanung6-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 4[^art_4-1] Spitalplanung <a id="art-4"></a>
+
+<sup>1</sup> Der Regierungsrat stellt im Rahmen der Gesundheitsversorgungsplanung nach § 3 Absatz 3 des Gesundheitsgesetzes eine Planung für eine bedarfsgerechte Spitalversorgung im Kanton Luzern auf. Diese umfasst die Sicherstellung der stationären Behandlung im Spital oder in einem Geburtshaus für die Bevölkerung des Kantons, wobei private Trägerschaften angemessen in die Planung einzubeziehen sind.
+
+<sup>2</sup> Die Planung richtet sich nach den Kriterien des Krankenversicherungsrechts.
+
+[^art_4-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 4a[^art_4a-1] Spitalliste <a id="art-4a"></a>
+
+<sup>1</sup> Der Regierungsrat erstellt gestützt auf die Spitalplanung eine Spitalliste. Darauf sind die inner- und ausserkantonalen Spitäler und Geburtshäuser aufgeführt, die notwendig sind, um die stationäre Spitalversorgung und eine angemessene Wahlfreiheit der Bevölkerung des Kantons sicherzustellen (im Folgenden Listenspitäler genannt).
+
+<sup>2</sup> In die Spitalliste aufgenommen werden nur Spitäler und Geburtshäuser, die folgende Voraussetzungen erfüllen: a. Nachweis des Erfüllens der Anforderungen von Artikel 39 Absatz 1a–c des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^art_4a-2]  und eines Qualitätssicherungskonzeptes, das den Vorgaben des Krankenversicherungsrechts genügt, b. Nachweis der Aus- und Weiterbildung einer im Verhältnis zum gesamtkantonalen Bedarf angemessenen Zahl von medizinischem Fachpersonal, c. Bereitschaft, die Daten gemäss § 6i betreffend das für einen Leistungsauftrag in Frage kommende Leistungsspektrum zur Verfügung zu stellen.
+
+<sup>3</sup> Ausnahmsweise können auch Spitäler und Geburtshäuser in die Spitalliste aufgenommen werden, welche die Anforderungen nach Absatz 2b und c zwar nicht erfüllen, aber zur Sicherstellung der Spitalversorgung erforderlich sind. Ergeben sich daraus für das Spital oder Geburtshaus finanzielle Vorteile, kann zum Ausgleich eine Ersatzabgabe verlangt werden.
+
+<sup>4</sup> Auf der Spitalliste wird für jedes Listenspital mindestens das Leistungsspektrum aufgeführt, das dem Leistungsauftrag nach § 5 Absatz 1 entspricht. 3
+
+[^art_4a-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_4a-2]: SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+### § 5[^art_5-1] Leistungsaufträge <a id="art-5"></a>
+
+<sup>1</sup> Der Regierungsrat erteilt jedem Listenspital einen Leistungsauftrag mit dem zu erbringenden Leistungsspektrum.
+
+<sup>2</sup> Der Leistungsauftrag kann zusätzlich die Abgeltung von gemeinwirtschaftlichen Leistungen beinhalten. Als gemeinwirtschaftliche Leistungen gelten insbesondere a. spitalgebundene, versorgungspolitisch sinnvolle ambulante und stationäre Leistungen, soweit diese nicht durch Vergütungen der Patientinnen und Patienten und der Versicherer gedeckt sind, b. die Aufrechterhaltung von Spitalkapazitäten aus regionalpolitischen Gründen, c. die Forschung und universitäre Lehre.
+
+<sup>3</sup> Der Regierungsrat kann den Leistungsauftrag mit Bedingungen und Auflagen verbinden, insbesondere hinsichtlich Qualität, Datenlieferung, Notfalldienst, Aus- und Weiterbildung und Investitionsplanung.
+
+<sup>4</sup> Die Leistungsaufträge sind nur mit Zustimmung des Regierungsrates auf andere Leistungserbringer übertragbar.
+
+[^art_5-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 5a[^art_5a-1] Leistungsvereinbarungen <a id="art-5a"></a>
+
+<sup>1</sup> Soweit die Leistungsaufträge, insbesondere hinsichtlich der darin enthaltenen Auflagen und Bedingungen sowie der Erbringung von gemeinwirtschaftlichen Leistungen, der weiteren Konkretisierung bedürfen, schliesst das Gesundheits- und Sozialdepartement mit den Listenspitälern in der Regel jährliche Leistungsvereinbarungen ab.
+
+<sup>2</sup> Kommt zwischen dem Gesundheits- und Sozialdepartement und einem Listenspital keine Einigung zustande, legt der Regierungsrat die Einzelheiten der Leistungserbringung endgültig fest.
+
+[^art_5a-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 ### § 6 Aufnahmepflicht <a id="art-6"></a>
 
-<sup>1</sup> Die Spitäler sind im Rahmen der Leistungsaufträge verpflichtet, Patientinnen und Patienten mit Wohnsitz im Kanton Luzern aufzunehmen, sofern sie nach anerkannten ärztlichen Grundsätzen einer Spitalbehandlung bedürfen.
+<sup>1</sup> Im Rahmen ihrer Leistungsaufträge und ihrer Kapazitäten sind die Listenspitäler verpflichtet, für alle versicherten Personen mit Wohnsitz im Kanton Luzern die Aufnahmebereitschaft zu gewährleisten (Aufnahmepflicht).[^art_6-1]
 
 <sup>2</sup> Für Patientinnen und Patienten mit Wohnsitz in einem anderen Kanton besteht eine Aufnahmepflicht, soweit ein entsprechendes Abkommen dies vorsieht.
 
 <sup>3</sup> Vorbehalten bleibt die Beistandspflicht nach dem Gesundheitsgesetz.
 
-## B. Kantonale Spitäler
+<sup>4</sup> Der Regierungsrat bezeichnet eine unabhängige Stelle, bei der sich Patientinnen und Patienten beschweren können, denen die Aufnahme in ein Listenspital verwehrt wurde. Die Stelle beurteilt auch Beschwerden im Zusammenhang mit der Spitaleinweisung durch den 4
+
+Rettungsdienst. Der Regierungsrat regelt die Einzelheiten, insbesondere das Verfahren, durch Verordnung.[^art_6-2]
+
+[^art_6-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_6-2]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 6a[^art_6a-1] Sanktionen <a id="art-6a"></a>
+
+<sup>1</sup> Bei nachträglichem Wegfall einer der Voraussetzungen nach § 4a Absatz 2, bei Verletzung der Leistungsaufträge und -vereinbarungen im Sinn der §§ 5 und 5a oder der darin enthaltenen Auflagen und Bedingungen sowie bei sonstigen Verstössen gegen die Pflichten dieses Gesetzes kann das Gesundheits- und Sozialdepartement gegenüber einem Listenspital folgende Massnahmen anordnen: a.  Verwarnung, b.  Verweis, c.  Busse bis zu 500000 Franken.
+
+<sup>2</sup> Bei schweren oder wiederholten Verstössen kann der Regierungsrat ein Listenspital von der Spitalliste streichen.
+
+<sup>3</sup> Vorbehalten bleibt das Disziplinarrecht gemäss Gesundheitsgesetz.
+
+[^art_6a-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+## II. Spitalfinanzierung[^ii_spitalfinanzierung15-1]
+
+[^ii_spitalfinanzierung15-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 6b[^art_6b-1] <a id="art-6b"></a>
+
+Kantonaler Anteil Der Regierungsrat setzt jeweils für das Kalenderjahr spätestens neun Monate vor dessen Beginn den für alle Kantonseinwohnerinnen und -einwohner geltenden Anteil an der Abgeltung der stationären Leistungen fest.
+
+[^art_6b-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 6c[^art_6c-1] Abgeltung der stationären Leistungen <a id="art-6c"></a>
+
+<sup>1</sup> Der Kanton übernimmt im Umfang des kantonalen Anteils nach § 6b und nach Massgabe des Krankenversicherungsrechts die Kosten der stationären Leistungen.
+
+<sup>2</sup> Der Regierungsrat bestimmt das Luzerner Listenspital, dessen Tarif für die anteilsmässige Abgeltung durch den Kanton massgebend ist, wenn die versicherte Person aus nichtmedizinischen Gründen ein ausserkantonales Spital oder Geburtshaus, das auf der Spitalliste des Standortkantons aufgeführt ist, beansprucht (Referenztarif).
+
+<sup>3</sup> Er bezeichnet die zuständige kantonale Behörde, welche die Bewilligung zur medizinisch begründeten Inanspruchnahme eines Spitals oder Geburtshauses gemäss Artikel 41 Absatz 3 KVG erteilt. 5
+
+[^art_6c-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 6d[^art_6d-1] <a id="art-6d"></a>
+
+Abgeltung gemeinwirtschaftlicher Leistungen Der Kanton gewährt Listenspitälern zur Sicherstellung der Spitalversorgung im Rahmen der verfügbaren Mittel und des Leistungsauftrags nach § 5 Staatsbeiträge für die Erbringung gemeinwirtschaftlicher Leistungen.
+
+[^art_6d-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 6e[^art_6e-1] <a id="art-6e"></a>
+
+Modalitäten der Leistungsabgeltung Soweit sich die Modalitäten der Leistungsabgeltung der Listenspitäler nicht aus dem Krankenversicherungsrecht ergeben, regelt der Regierungsrat diese im Leistungsauftrag nach § 5.
+
+[^art_6e-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 6f[^art_6f-1] Controlling <a id="art-6f"></a>
+
+<sup>1</sup> Das Gesundheits- und Sozialdepartement stellt das Vertragscontrolling der Listenspitäler sicher.
+
+<sup>2</sup> Es sorgt für ein Leistungsmonitoring und ein Kodiercontrolling.
+
+[^art_6f-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+## III. Datenerhebung und -bearbeitung[^iii_datenerhebung_und_bearbeitung21-1]
+
+[^iii_datenerhebung_und_bearbeitung21-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 6g[^art_6g-1] Datenschutz <a id="art-6g"></a>
+
+<sup>1</sup> Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, kommen bei der Bearbeitung von Personendaten die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990[^art_6g-2]  zur Anwendung.
+
+<sup>2</sup> Das medizinische Personal der Listenspitäler ist in Bezug auf die Datenbekanntgabe nach diesem Gesetz vom Berufsgeheimnis nach Artikel 321 des Schweizerischen Strafgesetzbuches[^art_6g-3]  befreit, soweit es diesem untersteht. 6
+
+[^art_6g-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_6g-2]: SRL Nr. 38
+[^art_6g-3]: SR 311.0
+
+### § 6h[^art_6h-1] <a id="art-6h"></a>
+
+Zweck Der Regierungsrat und das Gesundheits- und Sozialdepartement sind berechtigt, diejenigen Personen- und betrieblichen Daten der Listenspitäler, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten oder durch beauftragte Dritte bearbeiten zu lassen, welche sie benötigen, um folgende Aufgaben zu erfüllen: a.  Spitalplanung und Erstellung der Spitalliste, b. Erteilung, Abschluss und Kontrolle von Leistungsaufträgen und -vereinbarungen, c. Controlling der Wirksamkeit, Zweckmässigkeit, Wirtschaftlichkeit und Qualität der Leistungserbringung, d. Rechnungskontrolle, e. Durchführung der Kodierrevision, f. Erstellung des Voranschlagsentwurfs.
+
+[^art_6h-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 6i[^art_6i-1] Bearbeitete Daten <a id="art-6i"></a>
+
+<sup>1</sup> Zur Erfüllung der Aufgaben gemäss § 6h dürfen folgende Daten erhoben und bearbeitet werden: a. Patientendaten (Name, Geburtsdatum, Geschlecht, Wohnort, Versichertenstatus, AHV- Versichertennummer, Art und Umfang der bezogenen medizinischen Leistung), b. Daten der Listenspitäler hinsichtlich Leistungsspektrum und Leistungsmenge, c. Qualitätsberichte der Listenspitäler.
+
+<sup>2</sup> Die Behörden gemäss § 6h dürfen die Personendaten gemäss Absatz 1a mit den entsprechenden Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^art_6i-2]  abgleichen.
+
+<sup>3</sup> Patientenbezogene Daten sind vorgängig zu anonymisieren, soweit sie nicht für die Rechnungskontrolle benötigt werden.
+
+<sup>4</sup> Die Daten sind von den Listenspitälern kostenlos zur Verfügung zu stellen.
+
+[^art_6i-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_6i-2]: SRL Nr. 25
+
+### § 6j[^art_6j-1] <a id="art-6j"></a>
+
+Datenbekanntgabe Der Regierungsrat und das Gesundheits- und Sozialdepartement können betriebsbezogene Daten der Listenspitäler, sofern sie von öffentlichem Interesse sind, in nichtanonymisierter Form veröffentlichen. 7
+
+[^art_6j-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+## C. Kantonale Spitäler
 
 ## I. Allgemeines
 
@@ -66,33 +202,33 @@ Vereinbarungen mit nichtkantonalen Spitälern Der Regierungsrat kann mit nichtka
 
 <sup>1</sup> Die kantonalen Spitäler werden unter der Bezeichnung «Luzerner Kantonsspital» und «Luzerner Psychiatrie» in zwei öffentlich-rechtlichen Anstalten mit eigener Rechtspersönlichkeit (im Folgenden Unternehmen genannt) zusammengefasst.
 
-<sup>2</sup> Das «Luzerner Kantonsspital» mit Sitz in Luzern bietet Leistungen der Akut- und Rehabilitationsmedizin an. Die «Luzerner Psychiatrie» mit Sitz in St. Urban (Gemeinde Pfaffnau) bietet Leistungen der Psychiatrie an. 3
+<sup>2</sup> Das «Luzerner Kantonsspital» mit Sitz in Luzern bietet Leistungen der Akut- und Rehabilitationsmedizin an. Die «Luzerner Psychiatrie» mit Sitz in St. Urban (Gemeinde Pfaffnau) bietet Leistungen der Psychiatrie an.
 
-<sup>3</sup> Der Kantonsrat beschliesst die Errichtung neuer und die Aufhebung bestehender Spitalbetriebe durch Dekret.
+<sup>3</sup> Der Kantonsrat[^art_7-1]  beschliesst die Errichtung neuer und die Aufhebung bestehender Spitalbetriebe durch Dekret.
 
 <sup>4</sup> Die Unternehmen können ambulante Leistungen ausserhalb der Spitalbetriebe anbieten.
 
-### § 8 <a id="art-8"></a>
+[^art_7-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 7, 12, 13, 21, 24 und 28 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
-Grundauftrag Die Unternehmen stellen im Rahmen der Leistungsaufträge und -vereinbarungen für die Kantonseinwohnerinnen und -einwohner die Spitalversorgung gemäss § 2 wirksam, zweckmässig und wirtschaftlich sicher. Vorbehalten bleibt  die Sicherstellung der Spitalversorgung durch andere Spitäler gestützt auf § 5.
+### § 8[^art_8-1] <a id="art-8"></a>
 
-### § 9 <a id="art-9"></a>
+Grundauftrag Die Unternehmen stellen im Rahmen der Leistungsaufträge und -vereinbarungen für die Kantonseinwohnerinnen und -einwohner die Spitalversorgung gemäss § 2 wirksam, zweckmässig und wirtschaftlich sicher. Vorbehalten bleibt die Sicherstellung der Spitalversorgung durch andere Spitäler gestützt auf § 4a Absatz 1.
 
-Leistungsaufträge Der Regierungsrat erteilt jedem Unternehmen in Übereinstimmung mit den §§ 1 Unterabsatz a und 2 sowie unter Berücksichtigung der Spitalplanung und der Spitalliste einen mehrjährigen Leistungsauftrag. Dieser umfasst den allgemeinen Auftrag, den Versorgungsauftrag mit den Kernfunktionen der medizinischen Versorgung und die weiteren Leistungen.
+[^art_8-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
-### § 10 Leistungsvereinbarungen <a id="art-10"></a>
+### §§ 9 und 10[^art_9-1] <a id="art-9"></a> <a id="art-10"></a>
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement schliesst mit jedem Unternehmen auf der Grundlage des Leistungsauftrags jährlich eine Leistungsvereinbarung ab. Darin werden insbesondere die zu erbringenden Leistungen und die Preise festgelegt.
-
-<sup>2</sup> Kommt zwischen dem Gesundheits- und Sozialdepartement und einem Unternehmen keine Einigung zustande, setzt der Regierungsrat die Leistungen und die Einzelheiten der Leistungserfüllung endgültig fest.
+[^art_9-1]: Aufgehoben durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 ### § 11 Unternehmerische Tätigkeit <a id="art-11"></a>
 
-<sup>1</sup> Die Unternehmen sind in ihrer unternehmerischen Tätigkeit frei, soweit damit die Bestimmungen dieses Gesetzes, insbesondere der Grundauftrag gemäss § 8 sowie die Leistungsaufträge und -vereinbarungen nach den §§ 9 und 10, nicht beeinträchtigt werden.
+<sup>1</sup> Die Unternehmen sind in ihrer unternehmerischen Tätigkeit frei, soweit damit die Bestimmungen dieses Gesetzes sowie die Erfüllung der Leistungsaufträge und -vereinbarungen nach den §§ 5 und 5a nicht beeinträchtigt werden.[^art_11-1]
 
-<sup>2</sup> Sie können im Spitalbereich gewerbliche Leistungen an Dritte erbringen, mit Dritten zusammenarbeiten und gemeinsame Dienstleistungsbetriebe führen, einzelne Betriebsbereiche in rechtlich eigenständige Einheiten überführen sowie sich an anderen Unternehmen beteiligen.
+<sup>2</sup> Sie können im Spitalbereich gewerbliche Leistungen an Dritte erbringen, mit Dritten zusammenarbeiten und gemeinsame Dienstleistungsbetriebe führen, einzelne Betriebsbereiche in rechtlich eigenständige Einheiten überführen sowie sich an anderen Unternehmen beteiligen. 8
 
-<sup>3</sup> Die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen bedürfen der Genehmigung des Regierungsrates. 4
+<sup>3</sup> Die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen bedürfen der Genehmigung des Regierungsrates.
+
+[^art_11-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 ## II. Organisation
 
@@ -100,23 +236,36 @@ Leistungsaufträge Der Regierungsrat erteilt jedem Unternehmen in Übereinstimmu
 
 #### § 12 <a id="art-12"></a>
 
-Kantonsrat Der Kantonsrat a. setzt durch Kantonsratsbeschluss[^art_12-1]  das Dotationskapital der Unternehmen fest, b. beschliesst die Globalbudgets für die Unternehmen, c. genehmigt die Eigentumsübertragung der Spitalbauten an die Unternehmen, d. nimmt die Geschäftsberichte der Unternehmen zur Kenntnis.
+Kantonsrat Der Kantonsrat a. setzt durch Kantonsratsbeschluss[^art_12-1]  das Dotationskapital der Unternehmen fest, b. ...[^art_12-2] c. genehmigt die Eigentumsübertragung der Spitalbauten an die Unternehmen, d. nimmt die Geschäftsberichte der Unternehmen zur Kenntnis, e. nimmt von den Finanz- und Entwicklungsplänen und von der rollenden Investitionsplanung der Unternehmen Kenntnis[^art_12-3] .
 
 [^art_12-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt. 
+[^art_12-2]: Aufgehoben durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_12-3]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 #### § 13 <a id="art-13"></a>
 
-Regierungsrat Der Regierungsrat a. erteilt den Unternehmen die Leistungsaufträge und entscheidet über allfällige Abänderungen der Leistungsaufträge, b. setzt bei Fehlen einer Leistungsvereinbarung die Leistungen und die Einzelheiten der Leistungserfüllung fest, c. stellt dem Kantonsrat Antrag zur Festsetzung des Dotationskapitals und zu den Globalbudgets, d. schliesst mit den Unternehmen die Verträge zur Eigentumsübertragung der Spitalbauten ab, e. genehmigt die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen, f. genehmigt die Jahresrechnungen der Unternehmen, g. wählt den Präsidenten oder die Präsidentin sowie die weiteren Mitglieder der Spitalräte und legt deren Entschädigung fest, h. spricht die Entlastung der Spitalräte aus, i. wählt die Revisionsstelle, j. genehmigt Tarifverträge im Sinn des KVG und setzt bei Fehlen eines Tarifvertrages die Tarife fest.
+Regierungsrat Der Regierungsrat a. ...[^art_13-1] b. ...[^art_13-2] c. stellt dem Kantonsrat Antrag zur Festsetzung des Dotationskapitals,[^art_13-3] d. schliesst mit den Unternehmen die Verträge zur Eigentumsübertragung der Spitalbauten ab, e. genehmigt die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen, f. genehmigt die Jahresrechnung der Unternehmen und beschliesst über die Verteilung von Gewinnen und die Tragung von Verlusten der Unternehmen,[^art_13-4] g. wählt den Präsidenten oder die Präsidentin sowie die weiteren Mitglieder der Spitalräte und legt deren Entschädigung fest, h. spricht die Entlastung der Spitalräte aus, i. wählt die Revisionsstelle, j. ...[^art_13-5] 9
 
-#### § 14 <a id="art-14"></a>
+k. unterbreitet dem Kantonsrat jährlich die Finanz- und Entwicklungspläne und die rollende Investitionsplanung der Unternehmen zur Kenntnisnahme[^art_13-6] .
 
-Gesundheits- und Sozialdepartement Das Gesundheits- und Sozialdepartement a. erarbeitet mit den Spitalräten die Leistungsaufträge und den Antrag zu den Globalbudgets, b. schliesst mit den Unternehmen die Leistungsvereinbarungen ab, c. stellt das Controlling sicher, 5
+[^art_13-1]: Aufgehoben durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_13-2]: Aufgehoben durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_13-3]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_13-4]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_13-5]: Aufgehoben durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_13-6]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
-d. erfüllt alle Aufgaben im Zusammenhang mit den Leistungen, die der Kanton bei den Unternehmen einkauft, soweit die Gesetzgebung nicht ausdrücklich etwas anderes bestimmt.
+#### § 14[^art_14-1] Gesundheits- und Sozialdepartement <a id="art-14"></a>
+
+<sup>1</sup> Das Gesundheits- und Sozialdepartement stellt das Controlling der Unternehmen im Sinn eines Beteiligungscontrollings sicher.
+
+<sup>2</sup> Es erfüllt alle Aufgaben im Zusammenhang mit den Leistungen, die der Kanton bei den Unternehmen einkauft, soweit die Gesetzgebung nicht ausdrücklich etwas anderes bestimmt.
+
+[^art_14-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 #### § 15 Revisionsstelle <a id="art-15"></a>
 
-<sup>1</sup> Die Revisionsstelle kann aus einer oder mehreren Personen bestehen. Es kann eine ex-terne Revisionsstelle oder die Finanzkontrolle gewählt werden.
+<sup>1</sup> Die Revisionsstelle kann aus einer oder mehreren Personen bestehen. Es kann eine externe Revisionsstelle oder die Finanzkontrolle gewählt werden.
 
 <sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnungen den gesetzlichen Anforderungen entsprechen. Die Spitalräte übergeben der Revisionsstelle alle erforderlichen Unterlagen und erteilen die benötigten Auskünfte, auf Verlangen auch schriftlich.
 
@@ -130,25 +279,34 @@ a. Spitalrat
 
 <sup>1</sup> Jedes Unternehmen verfügt über einen Spitalrat.
 
-<sup>2</sup> Der Spitalrat ist das oberste Organ des Unternehmens und verantwortlich für die strategische Unternehmensführung. Der Spitalrat a. wirkt bei der Erarbeitung der Leistungsaufträge mit, b. schliesst mit dem Kanton die Leistungsvereinbarungen ab, c. gibt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis, d. unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit der mittelfristigen Planung des Kantons, e. stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals so- wie zur Höhe des Globalbudgets, f. erstellt den Geschäftsbericht, g. erlässt die notwendigen Reglemente, wie das Spitalreglement, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement, h. wählt den Direktor oder die Direktorin und übt die Aufsicht über diese aus, i. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin, j. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin, 6
+<sup>2</sup> Der Spitalrat ist das oberste Organ des Unternehmens und verantwortlich für die strategische Unternehmensführung. Der Spitalrat a. wird zum Leistungsauftrag angehört,[^art_16-1] b. schliesst mit dem Gesundheits- und Sozialdepartement die Leistungsvereinbarungen ab,[^art_16-2] c. bringt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis,[^art_16-3] 10
 
-k. regelt die erstinstanzlichen Entscheidbefugnisse der Organe und Organisationseinheiten des Unternehmens, l. erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Controllings Bericht.
+d. unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit dem Aufgaben- und Finanzplan des Kantons sowie die rollende Investitionsplanung,[^art_16-4] e. stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals,[^art_16-5] f. erstellt den Geschäftsbericht, g. erlässt die notwendigen Reglemente, wie das Spitalreglement, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement, h. wählt den Direktor oder die Direktorin und übt die Aufsicht über diese aus, i. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin, j. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin, k. regelt die erstinstanzlichen Entscheidbefugnisse der Organe und Organisationseinheiten des Unternehmens, l. erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Controllings Bericht, m. stellt dem Regierungsrat Antrag zur Verteilung der Gewinne und zur Tragung der Verluste[^art_16-6] .
 
 <sup>3</sup> Der Spitalrat kann die Vorbereitung und die Ausführung seiner Beschlüsse und die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Er sorgt für eine angemessene Berichterstattung an seine Mitglieder.
 
 <sup>4</sup> Die Reglemente des Spitalrates sind in der Gesetzessammlung des Kantons Luzern zu veröffentlichen.
 
+[^art_16-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_16-2]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_16-3]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_16-4]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_16-5]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_16-6]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
 #### § 17 Zusammensetzung <a id="art-17"></a>
 
 <sup>1</sup> Der Spitalrat besteht aus fünf bis neun Mitgliedern. Wählbar sind Persönlichkeiten mit Erfahrung im Gesundheitswesen, in der Wirtschaft und in der Politik. Ein Mitglied kann dem Regierungsrat angehören.
 
-<sup>2</sup> Die Amtsdauer beträgt vier Jahre. Die Wiederwahl ist möglich.
+<sup>2</sup> Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist möglich.[^art_17-1]
 
 <sup>3</sup> Der Direktor oder die Direktorin und eine Vertretung des Gesundheits- und Sozialdepartementes nehmen in der Regel an den Sitzungen des Spitalrates mit beratender Stimme teil. Sie haben das Recht, Anträge zu stellen.
 
-<sup>4</sup> Der Regierungsrat regelt das Nähere, insbesondere die Einzelheiten der Wahl und die Abberufung, durch Verordnung.
+<sup>4</sup> Der Regierungsrat regelt das Nähere, insbesondere die Einzelheiten der Wahl und die Abberufung, durch Verordnung. 11
 
 b. Direktor oder Direktorin
+
+[^art_17-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 #### § 18 Funktion und Aufgaben <a id="art-18"></a>
 
@@ -156,7 +314,7 @@ b. Direktor oder Direktorin
 
 <sup>2</sup> Der Direktor oder die Direktorin übernimmt die operative und betriebliche Leitung und vertritt das Unternehmen nach aussen. Der Direktor oder die Direktorin a. stellt die Betriebsführung nach anerkannten betriebswirtschaftlichen Grundsätzen sicher, b. schliesst nach Rücksprache mit dem Gesundheits- und Sozialdepartement Tarifverträge ab, c. wählt die Co-Chefärztinnen und Co-Chefärzte sowie die Leitenden Ärztinnen und Ärzte, d. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 
-<sup>3</sup> Im Übrigen richtet sich die Geschäftsführung nach den Reglementen des Spitalrates. 7
+<sup>3</sup> Im Übrigen richtet sich die Geschäftsführung nach den Reglementen des Spitalrates.
 
 ## III. Betriebsführung und -organisation, Controlling
 
@@ -166,25 +324,29 @@ b. Direktor oder Direktorin
 
 <sup>2</sup> Sie sind nach anerkannten betriebswirtschaftlichen Grundsätzen zu führen.
 
-### § 20 Controlling <a id="art-20"></a>
+### § 20[^art_20-1] <a id="art-20"></a>
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement begleitet und überwacht im Sinn eines Beteiligungscontrollings die Einhaltung des Grundauftrags gemäss § 8 sowie der Leistungsaufträge und -vereinbarungen nach den §§ 9 und 10. Es wertet die Ergebnisse aus und orientiert den Regierungsrat.
+Beteiligungscontrolling Die Unternehmen sind verpflichtet, dem Gesundheits- und Sozialdepartement alle für das Beteiligungscontrolling erforderlichen Unterlagen bereitzustellen. Die Einzelheiten sind im Leistungsauftrag oder in der Leistungsvereinbarung zu regeln.
 
-<sup>2</sup> Die Unternehmen sind verpflichtet, dem Gesundheits- und Sozialdepartement alle erforderlichen Unterlagen bereitzustellen. Die Einzelheiten sind im Leistungsauftrag zu regeln.
+[^art_20-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 ## IV. Finanzierung
 
 ### § 21 Dotationskapital <a id="art-21"></a>
 
-<sup>1</sup> Der Kanton stellt jedem Unternehmen ein Dotationskapital zur Verfügung. Dieses kann aus Bar- und Sacheinlagen bestehen. Es wird zum Zinssatz einer zehnjährigen Bundesanleihe und mit zusätzlichen 25 Basispunkten verzinst.
+<sup>1</sup> Der Kanton stellt jedem Unternehmen ein Dotationskapital zur Verfügung. Dieses kann aus Bar- und Sacheinlagen bestehen. Der Regierungsrat kann im Leistungsauftrag eine Verzinsung des Dotationskapitals vorsehen.[^art_21-1] 12
 
 <sup>2</sup> Der Kantonsrat legt fest, wie viel Dotationskapital jedem Unternehmen auf den Zeitpunkt der Verselbständigung in bar zur Verfügung gestellt wird. Bei ausgewiesenem Bedarf kann der Kantonsrat später weiteres Dotationskapital in bar zur Verfügung stellen. Vorbehalten bleibt § 28 Absatz 3.
 
 <sup>3</sup> Die Unternehmen können die Bareinlage ganz oder teilweise beziehen.
 
+[^art_21-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
 ### § 22 <a id="art-22"></a>
 
-Finanzierung der Leistungen Die Unternehmen finanzieren ihre Leistungen namentlich mit a. den Vergütungen der Patientinnen und Patienten, der Versicherer sowie anderer Kantone, b. den Einnahmen aus Dienstleistungen für Dritte, c. Eigenleistungen, d. Fremdmitteln, e. ihrem Globalbudget. 8
+Finanzierung der Leistungen Die Unternehmen finanzieren ihre Leistungen namentlich mit a. den Vergütungen der Patientinnen und Patienten, der Versicherer sowie anderer Kantone, b. den Einnahmen aus Dienstleistungen für Dritte, c. Eigenleistungen, d. Fremdmitteln, e. den Abgeltungen des Kantons für stationäre und für gemeinwirtschaftliche Leistungen gemäss den §§ 6c und 6d[^art_22-1] .
+
+[^art_22-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 ### § 23 Tarife <a id="art-23"></a>
 
@@ -192,11 +354,19 @@ Finanzierung der Leistungen Die Unternehmen finanzieren ihre Leistungen namentli
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen des Sozialversicherungsrechts.
 
-### § 24 Globalbudget <a id="art-24"></a>
+### § 24[^art_24-1] Pflichtreserven <a id="art-24"></a>
 
-<sup>1</sup> Für die Sicherstellung der Spitalversorgung gemäss § 8 spricht der Kantonsrat im Rahmen des Staatsvoranschlags für jedes Unternehmen ein Globalbudget. Dieses ist nicht in Leistungsgruppen gegliedert. Bei seiner Bemessung sind die Leistungsaufträge, die Leistungsvereinbarungen und die Leistungen Dritter zu berücksichtigen. Der Regierungsrat informiert den Kantonsrat über die Leistungs- und Berechnungsgrundlagen der beantragen Globalbudgets.
+<sup>1</sup> Die Unternehmen weisen mindestens einen Fünftel des Betriebsgewinns der Pflichtreserve zu, bis diese einen Fünftel des Dotationskapitals erreicht.
 
-<sup>2</sup> Übertreffen die Einnahmen gemäss § 22 die Kosten, fällt der Betriebsgewinn an das Unternehmen. Es hat daraus angemessene Reserven zu bilden. Betriebsverluste sind vorzutragen.
+<sup>2</sup> Die Pflichtreserve dient der Deckung von Verlusten und für Massnahmen, die geeignet sind, die Folgen schlechten Geschäftsganges zu mildern.
+
+[^art_24-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
+### § 24a[^art_24a-1] <a id="art-24a"></a>
+
+Gewinnverteilung und Verlusttragung Der Regierungsrat beschliesst mit der Genehmigung der Jahresrechnungen über die Verteilung der Gewinne und die Tragung der Verluste der Unternehmen. 13
+
+[^art_24a-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 ## V. Finanzhaushalt und Rechnungsführung
 
@@ -214,7 +384,7 @@ Finanzhaushalt Der Finanzhaushalt ist nach anerkannten Grundsätzen zu führen. 
 
 ### § 27 Geschäftsbericht <a id="art-27"></a>
 
-<sup>1</sup> Die Unternehmen erstellen für jedes Jahr einen Geschäftsbericht mit Jahresrechnung und Jahresbericht. 9
+<sup>1</sup> Die Unternehmen erstellen für jedes Jahr einen Geschäftsbericht mit Jahresrechnung und Jahresbericht.
 
 <sup>2</sup> Die Jahresrechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. die Mittelflussrechnung, d. einen Bericht über den Geschäftsverlauf, e. einen Anhang, bestehend aus den Rechnungslegungsgrundsätzen und zusätzlichen Erläuterungen.
 
@@ -224,9 +394,14 @@ Finanzhaushalt Der Finanzhaushalt ist nach anerkannten Grundsätzen zu führen. 
 
 <sup>1</sup> Der Kanton bleibt Eigentümer der Spitalbauten. Er stellt sie den Unternehmen gegen Bezahlung eines angemessenen Mietzinses zur Verfügung.
 
-<sup>2</sup> Er erstellt im Rahmen der verfügbaren Kredite und unter Berücksichtigung der verfassungsmässigen Finanzkompetenzen Neu-, Um- und Erweiterungsbauten und führt die notwendigen Unterhaltsarbeiten durch. Die Unternehmen haben ein Antragsrecht.
+<sup>2</sup> ...[^art_28-1] 14
 
 <sup>3</sup> Der Regierungsrat kann den Unternehmen die Spitalbauten als Sacheinlage im Sinn von § 21 Absatz 1 zu Eigentum übertragen. Die Übertragung bedarf der Genehmigung des Kantonsrates. In diesem Fall sind Neu-, Um- und Erweiterungsbauten sowie die notwendigen Unterhaltsarbeiten Sache der Unternehmen.
+
+<sup>4</sup> Für nicht zu Eigentum übertragene Spitalbauten erstellt der Kanton im Rahmen der verfügbaren Kredite und unter Berücksichtigung der verfassungsmässigen Finanzkompetenzen Neu-, Um- und Erweiterungsbauten und führt die notwendigen Unterhaltsarbeiten durch. Die Unternehmen haben ein Antragsrecht.[^art_28-2]
+
+[^art_28-1]: Aufgehoben durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+[^art_28-2]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 ### § 29 Betriebseinrichtungen <a id="art-29"></a>
 
@@ -234,13 +409,25 @@ Finanzhaushalt Der Finanzhaushalt ist nach anerkannten Grundsätzen zu führen. 
 
 <sup>2</sup> Ersatz- und Neuinvestitionen sowie der Unterhalt der Betriebseinrichtungen sind Sache der Unternehmen.
 
+### § 29a[^art_29a-1] Investitionsplanung <a id="art-29a"></a>
+
+<sup>1</sup> Jedes Unternehmen erstellt für seine Spitalbauten und Betriebseinrichtungen eine Investitionsplanung über zehn Jahre. Aus der Planung muss pro Spitalstandort ersichtlich sein, wie hoch die Abschreibungen sowie die Instandhaltungs- und Instandsetzungskosten pro Planjahr sind. Die Planung ist jährlich zu aktualisieren.
+
+<sup>2</sup> Die Unternehmen bringen dem Gesundheits- und Sozialdepartement ihre rollenden Investitionsplanungen rechtzeitig zur Kenntnis.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten der Investitionsplanung durch Verordnung.
+
+[^art_29a-1]: Eingefügt durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
+
 ## VII. Personal
 
 ### § 30 <a id="art-30"></a>
 
-<sup>1</sup> Für das Personal der Unternehmen gilt das Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 2001[^art_30-1]  mit Ausnahme der §§ 3, 42, 43 und 69. Die §§ 31–36 und 60 sind sinngemäss anwendbar. 10
+<sup>1</sup> Für das Personal der Unternehmen gilt das Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 2001[^art_30-1]  mit Ausnahme der §§ 3, 42, 43 und 69. Die §§ 31–36 und 60 sind sinngemäss anwendbar.
 
-<sup>2</sup> Soweit das Personalgesetz[^art_30-2]  gilt, kann der Spitalrat in einem Personalreglement aus betrieblichen Gründen hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses davon abweichen. Er kann in besonderen Fällen die Begründung des Arbeitsverhältnisses mit zivilrechtlichem Vertrag vorsehen.
+<sup>2</sup> Soweit das Personalgesetz[^art_30-2]  gilt, kann der Spitalrat in einem Personalreglement aus betrieblichen Gründen hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses davon abweichen. Er 15
+
+kann in besonderen Fällen die Begründung des Arbeitsverhältnisses mit zivilrechtlichem Vertrag vorsehen.
 
 <sup>3</sup> Das zuständige Organ kann den Kaderärztinnen und -ärzten bewilligen, in angemessenem Umfang im Namen und auf Rechnung des Unternehmens privatärztlich tätig zu sein.
 
@@ -267,9 +454,7 @@ Finanzhaushalt Der Finanzhaushalt ist nach anerkannten Grundsätzen zu führen. 
 
 ### § 33 Haftung <a id="art-33"></a>
 
-<sup>1</sup> Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 1988[^art_33-1] . Dabei sind Forderungen nach Schadenersatz und Rück- 11
-
-griff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren geltend zu machen.
+<sup>1</sup> Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 1988[^art_33-1] . Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren geltend zu machen. 16
 
 <sup>2</sup> Die Unternehmen haften für ihre Verbindlichkeiten ausschliesslich mit dem eigenen Vermögen. Sie schliessen entsprechend der Art und des Umfangs der Risiken eine Haftpflichtversicherung ab.
 
@@ -286,13 +471,11 @@ griff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf
 
 <sup>3</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
 
-## C. Schlussbestimmungen
+## D. Schlussbestimmungen
 
-### § 35 <a id="art-35"></a>
+### § 35[^art_35-1] <a id="art-35"></a>
 
-Ergänzendes Recht Soweit dieses Gesetz keine Bestimmungen über das Globalbudget enthält, gelten die §§ 1, 3, 7–10, 12 und 14–33 des Staatsbeitragsgesetzes vom 17. September 1996[^art_35-1]  sinngemäss.
-
-[^art_35-1]: SRL Nr. 601
+[^art_35-1]: Aufgehoben durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290).
 
 ### § 36 Übergangsregelungen <a id="art-36"></a>
 
@@ -300,11 +483,11 @@ Ergänzendes Recht Soweit dieses Gesetz keine Bestimmungen über das Globalbudge
 
 <sup>2</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes legt der Regierungsrat für jedes Unternehmen eine Eröffnungsbilanz fest und wählt die Spitalräte.
 
-<sup>3</sup> Über Verwaltungsbeschwerden, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, entscheidet der jeweils zuständige Spitalrat. 12
+<sup>3</sup> Über Verwaltungsbeschwerden, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, entscheidet der jeweils zuständige Spitalrat.
 
 ### § 37 <a id="art-37"></a>
 
-Aufhebung von Bestimmungen Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^art_37-1]  werden aufgehoben.
+Aufhebung von Bestimmungen Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^art_37-1]  werden aufgehoben. 17
 
 [^art_37-1]: SRL Nr. 800
 
@@ -331,4 +514,4 @@ Luzern, 11. September 2006
 Im Namen des Grossen Rates Der Präsident: Guido Müller Der Staatsschreiber: Viktor Baumeler
 
 [^art_40-1]: Der Regierungsrat beschloss am 5. Juni 2007, die §§ 5, 7 Absatz 3, 9, 10, 12 Unterabsätze a und b, 13 Unterabsätze a–c, g, i und j, 14, 15 Absatz 1, 16 Absätze 2a–e, g, h und k sowie Absätze 3 und 4, 17, 18 Absätze 2a und d, 21, 24 Absatz 1, 26, 33 Absatz 3, 35 und 36 Absatz 2 des Spitalgesetzes auf den 1. Juli 2007 in Kraft zu setzen. Die übrigen Bestimmungen setzte der Regierungsrat auf den 1. Januar 2008 in Kraft (K 2007 1622). 
-[^art_40-2]: Das Spitalgesetz wurde in der Volksabstimmung vom 26. November 2006 angenommen (K 2006 2875). 
+[^art_40-2]: Das Spitalgesetz wurde in der Volksabstimmung vom 26. November 2006 angenommen (K 2006 2875).
