@@ -3,44 +3,44 @@ canton: "GL"
 nr: "VIII D/5/1"
 title: "Einführungsgesetz zum Bundesgesetz über Familienzulagen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.5.1"
-version_date: "2009-01-01"
+version_date: "2012-01-01"
 type: "Gesetz"
 adopted: "2008-05-04"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-Kanton Glarus
-
 # VIII D/5/1
-
-1995
 
 ## Einführungsgesetz zum Bundesgesetz über Familienzulagen
 
+Vom 4. Mai 2008 (Stand 1. Januar 2012)
+
 (Erlassen von der Landsgemeinde am 4. Mai 2008)
 
-## I. Allgemeine Bestimmungen
+### 1. Allgemeine Bestimmungen
 
-### Art. 1 Unterstellung <a id="art-1"></a>
+#### Art. 1 Unterstellung <a id="art-1"></a>
 
-Die Unterstellung unter dieses Gesetz richtet sich nach dem Bundesgesetz über die Familienzulagen (FamZG).
+<sup>1</sup> Die Unterstellung unter dieses Gesetz richtet sich nach dem Bundesgesetz über die Familienzulagen (FamZG).
 
-### Art. 2 Unterstellung Selbstständigerwerbender <a id="art-2"></a>
+#### Art. 2 Unterstellung Selbstständigerwerbender <a id="art-2"></a>
 
-Personen, die nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) als hauptberuflich Selbstständigerwerbende gelten und deren Geschäftssitz sich im Kanton Glarus befindet, sind bis zur Aufgabe ihrer selbstständigen Erwerbstätigkeit obligatorisch diesem Gesetz unterstellt.
+<sup>1</sup> Personen, die nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) als hauptberuflich Selbstständigerwerbende gelten und deren Geschäftssitz sich im Kanton Glarus befindet, sind bis zur Aufgabe ihrer selbstständigen Erwerbstätigkeit obligatorisch diesem Gesetz unterstellt.
 
-## II. Familienzulagen
+### 2. Familienzulagen
 
-### Art. 3 Arten von Familienzulagen <a id="art-3"></a>
+#### Art. 3 Arten von Familienzulagen <a id="art-3"></a>
 
-Familienzulagen im Sinne dieses Gesetzes sind Kinder- und Ausbildungs - zulagen nach dem Bundesgesetz über die Familienzulagen.
+<sup>1</sup> Familienzulagen im Sinne dieses Gesetzes sind Kinder- und Ausbildungszulagen nach dem Bundesgesetz über die Familienzulagen.
 
-### Art. 4 Anspruch auf Familienzulagen <a id="art-4"></a>
+#### Art. 4 Anspruch auf Familienzulagen <a id="art-4"></a>
 
-Die Anspruchsberechtigung für Kinder sowie der Anspruch auf Familien - zulagen für Arbeitnehmende und Arbeitnehmende nicht beitragspflichtiger Arbeitgeber sowie für Nichterwerbstätige und Selbstständigerwerbende richten sich nach dem Bundesgesetz über die Familienzulagen.
+<sup>1</sup> Die Anspruchsberechtigung für Kinder sowie der Anspruch auf Familienzulagen für Arbeitnehmende und Arbeitnehmende nicht beitragspflichtiger Arbeitgeber sowie für Nichterwerbstätige und Selbstständigerwerbende richten sich nach dem Bundesgesetz über die Familienzulagen.
 
-### Art. 5 Höhe der Familienzulagen <a id="art-5"></a>
+<sup>2</sup> Den Nichterwerbstätigen gleichgestellt sind Arbeitnehmende, deren Einkommen unter der bundesrechtlichen Anspruchsgrenze für Familienzulagen liegt. *
+
+#### Art. 5 Höhe der Familienzulagen <a id="art-5"></a>
 
 <sup>1</sup> Die Höhe der kantonalen Familienzulagen entspricht den Mindestzulagen nach dem Bundesgesetz über die Familienzulagen.
 
@@ -48,55 +48,63 @@ Die Anspruchsberechtigung für Kinder sowie der Anspruch auf Familien - zulagen 
 
 ## VIII D/5/1
 
-## III. Organisation und Zuständigkeiten der Familien ausgleichs - kassen
+### 3. Organisation und Zuständigkeiten der Familienausgleichskassen
 
-### Art. 6 Kantonale Familienausgleichskasse <a id="art-6"></a>
+#### Art. 6 * <a id="art-6"></a>
 
-<sup>1</sup> Die kantonale Familienausgleichskasse besteht in der Rechtsform einer selbstständigen öffentlich-rechtlichen Anstalt mit Sitz in Glarus. Sie richtet die Familienzulagen aus und erhebt die Beiträge.
+Familienausgleichskasse Glarus
 
-<sup>2</sup> Die Geschäfte der kantonalen Familienausgleichskasse werden von der kantonalen Ausgleichskasse als übertragene Aufgabe geführt. Die daraus entstehenden Aufwendungen sind der kantonalen Ausgleichskasse zu vergüten.
+<sup>1</sup> Die Familienausgleichskasse Glarus besteht in der Rechtsform einer selbstständigen öffentlich-rechtlichen Anstalt mit Sitz in Glarus. Sie richtet die Familienzulagen aus und erhebt die Beiträge.
 
-<sup>3</sup> Der kantonalen Familienausgleichskasse obliegt die Kontrolle über die Unterstellung der Arbeitgeber.
+<sup>2</sup> Die Familienausgleichskasse Glarus wird zusammen mit der Ausgleichskasse Glarus und der IV-Stelle Glarus als «Sozialversicherungen Glarus» bezeichnet.
 
-<sup>4</sup> Die kantonale Familienausgleichskasse überträgt die Ausrichtung der Familienzulagen in der Regel den Arbeitgebern. Diese haben über ihre Beiträge und die ausbezahlten Familienzulagen mit der kantonalen Familienausgleichskasse periodisch abzurechnen.
+<sup>3</sup> Die Geschäfte der Familienausgleichskasse Glarus werden von der Ausgleichskasse Glarus geführt. Die daraus entstehenden Aufwendungen sind der Ausgleichskasse Glarus von der Familienausgleichskasse Glarus zu vergüten.
 
-<sup>5</sup> Bietet der Arbeitgeber keine Gewähr für die Auszahlung der Familien - zulagen oder ist ein solcher nicht vorhanden, so kann die kantonale Familienausgleichskasse die Zulagen direkt jener Person, Behörde oder Institution, die für das Kind sorgt, ausrichten.
+<sup>4</sup> Der Familienausgleichskasse Glarus obliegt die Kontrolle über die Unterstellung der Arbeitgeber.
 
-### Art. 7 Weitere Aufgabe <a id="art-7"></a>
+<sup>5</sup> Die Familienausgleichskasse Glarus überträgt die Ausrichtung der Familienzulagen in der Regel den Arbeitgebern. Diese haben über ihre Beiträge und die ausbezahlten Familienzulagen mit der Familienausgleichskasse Glarus periodisch abzurechnen.
 
-Die kantonale Familienausgleichskasse ist für die Durchführung des Ge setzes über Erwerbsersatzeinkommen für einkommensschwache Eltern[^art_7-1] zuständig.
+<sup>6</sup> Bietet der Arbeitgeber keine Gewähr für die Auszahlung der Familienzulagen oder ist ein solcher nicht vorhanden, so kann die Familienausgleichskasse Glarus die Zulagen direkt jener Person, Behörde oder Institution, die für das Kind sorgt, ausrichten.
 
-[^art_7-1]: GS VIII D/7/1
+#### Art. 7 Weitere Aufgabe <a id="art-7"></a>
 
-### Art. 8 Andere Familienausgleichskassen <a id="art-8"></a>
+<sup>1</sup> Die Familienausgleichskasse Glarus ist für die Durchführung des Gesetzes über Erwerbsersatzleistungen für einkommensschwache Eltern zuständig. *
+
+#### Art. 8 Andere Familienausgleichskassen <a id="art-8"></a>
 
 <sup>1</sup> Andere Familienausgleichskassen sind Familienausgleichskassen nach dem Bundesgesetz über die Familienzulagen.
 
-<sup>2</sup> Die kantonale Familienausgleichskasse kann Verbandsausgleichskassen im Sinne der Artikel 53 ff. AHVG, denen im Kanton Glarus domizilierte Arbeitgeber angeschlossen sind, die Ausrichtung der Familienzulagen und die Erhebung der Beiträge übertragen.
+<sup>2</sup> Die Familienausgleichskasse Glarus kann Verbandsausgleichskassen im Sinne der Artikel 53 ff. des Bundesgesetzes über die Alters- und Hinterlassenenversicherung, denen im Kanton Glarus domizilierte Arbeitgeber angeschlossen sind, die Ausrichtung der Familienzulagen und die Erhebung der Beiträge übertragen. *
 
-<sup>3</sup> Der Regierungsrat ist ermächtigt, zur Vermeidung von Zuständigkeits - streitigkeiten mit andern Kantonen Vereinbarungen auf Gegenseitigkeit abzuschliessen, die von den Vorschriften dieses Gesetzes abweichen können.
+<sup>3</sup> Der Regierungsrat ist ermächtigt, zur Vermeidung von Zuständigkeitsstreitigkeiten mit andern Kantonen Vereinbarungen auf Gegenseitigkeit abzuschliessen, die von den Vorschriften dieses Gesetzes abweichen können.
 
 ## VIII D/5/1
 
 ### Art. 9 Anerkennung von Familienausgleichskassen <a id="art-9"></a>
 
-<sup>1</sup> Die Anerkennung wird von dem durch den Regierungsrat bezeichneten Departement ausgesprochen, wenn eine Kasse nach Massgabe dieses Gesetzes Zulagen ausrichtet und Beiträge erhebt, alle Arbeitnehmenden ihrer Mitglieder erfasst sowie die angeschlossenen Selbstständigerwer - benden ausweist und für eine geordnete Geschäftsführung Gewähr bietet. Die von einer Verbandsausgleichskasse der AHV geführten Kassen werden anerkannt, wenn sie diese Voraussetzungen erfüllen.
+<sup>1</sup> Die Anerkennung wird von dem durch den Regierungsrat bezeichneten Departement ausgesprochen, wenn eine bestehende berufliche oder zwischenberufliche Familienausgleichskasse nach Massgabe dieses Gesetzes Zulagen ausrichtet und Beiträge erhebt, alle Arbeitnehmenden ihrer Mitglieder erfasst sowie die angeschlossenen Selbstständigerwerbenden ausweist und für eine geordnete Geschäftsführung Gewähr bietet. *
 
 <sup>2</sup> Die Anerkennung ist zu widerrufen, wenn die Voraussetzungen nicht mehr erfüllt sind.
 
+### Art. 9a * <a id="art-9a"></a>
+
+Anmeldung von Familienausgleichskassen
+
+<sup>1</sup> Die von den AHV-Ausgleichskassen geführten Familienausgleichskassen haben sich beim vom Regierungsrat bezeichneten Departement anzumelden, soweit sie im Kanton Glarus tätig sein wollen.
+
 ### Art. 10 Beitrittspflicht <a id="art-10"></a>
 
-<sup>1</sup> Die dem Gesetz unterstellten Arbeitgeber sowie alle Selbstständig - erwerbenden, die im Kanton Glarus einen Geschäftssitz haben und nach der AHV-Gesetzgebung beitragspflichtig sind, haben sich der kantonalen oder einer vom Kanton anerkannten Familienausgleichskasse anzuschliessen.
+<sup>1</sup> Die dem Gesetz unterstellten Arbeitgeber sowie alle Selbstständigerwerbenden, die im Kanton Glarus einen Geschäftssitz haben und nach der AHV- Gesetzgebung beitragspflichtig sind, haben sich der Familienausgleichskasse Glarus oder einer vom Kanton anerkannten Familienausgleichskasse anzuschliessen. *
 
-<sup>2</sup> Arbeitgeber, die eine Betriebskasse führen, haben sich bis zum Inkraft - treten dieses Gesetzes der kantonalen Familienausgleichskasse oder einer anerkannten Familienausgleichskasse anzuschliessen.
+<sup>2</sup> Arbeitgeber, die eine Betriebskasse führen, haben sich bis zum Inkrafttreten dieses Gesetzes der Familienausgleichskasse Glarus oder einer anerkannten Familienausgleichskasse anzuschliessen. *
 
-<sup>3</sup> Der kantonalen Familienausgleichskasse werden alle Arbeitgeber und Selbstständigerwerbenden angeschlossen, die nicht einer anerkannten Familienausgleichskasse angehören.
+<sup>3</sup> Der Familienausgleichskasse Glarus werden alle Arbeitgeber und Selbstständigerwerbenden angeschlossen, die nicht einer anerkannten Familienausgleichskasse angehören. *
 
-<sup>4</sup> Die Bestimmungen des Bundesgesetzes über die Alters- und Hinter - lassenenversicherung über den Kassenwechsel sind anwendbar.
+<sup>4</sup> Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung über den Kassenwechsel sind anwendbar.
 
 ### Art. 11 Aufsicht <a id="art-11"></a>
 
-Der Regierungsrat übt die Aufsicht über die Familienausgleichskassen aus.
+<sup>1</sup> Die Aufsicht obliegt der Aufsichtskommission der Ausgleichskasse Glarus, die Oberaufsicht dem Regierungsrat. *
 
 ### Art. 12 Zusammenschluss und Auflösung von Familienausgleichskassen <a id="art-12"></a>
 
@@ -112,11 +120,11 @@ Der Regierungsrat übt die Aufsicht über die Familienausgleichskassen aus.
 
 <sup>2</sup> Die den Kassen angeschlossenen Arbeitgeber sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu prüfen.
 
-<sup>3</sup> Die Bestimmungen des Bundesgesetzes über die Alters- und Hinter - lassenenversicherung über die Kassenrevisionen und über die Arbeitgeberkontrollen sind anwendbar.
+<sup>3</sup> Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung über die Kassenrevisionen und über die Arbeitgeberkontrollen sind anwendbar.
 
-## IV. Finanzierung
+### 4. Finanzierung
 
-### Art. 14 Beiträge <a id="art-14"></a>
+#### Art. 14 Beiträge <a id="art-14"></a>
 
 <sup>1</sup> Die Familienzulagen und die jeweiligen Verwaltungskosten werden wie folgt finanziert: a. für Arbeitnehmende und Selbstständigerwerbende durch Beiträge der Arbeitgeber und der Selbstständigerwerbenden; b. für Nichterwerbstätige durch den Kanton.
 
@@ -126,36 +134,76 @@ Der Regierungsrat übt die Aufsicht über die Familienausgleichskassen aus.
 
 <sup>4</sup> Die Bestimmungen des AHVG betreffend den Bezug der Beiträge, die Nachzahlung geschuldeter und die Rückerstattung zuviel bezahlter Beiträge sind sinngemäss anwendbar.
 
-### Art. 15 Verwendung der Beiträge <a id="art-15"></a>
+#### Art. 15 Verwendung der Beiträge <a id="art-15"></a>
 
-Die Beiträge sowie die Erträge aus Anlagen dürfen nur zur Finanzierung der Familienzulagen, zur Deckung der daraus entstehenden Verwaltungskosten und zur Äufnung von Schwankungsreserven verwendet werden.
+<sup>1</sup> Die Beiträge sowie die Erträge aus Anlagen dürfen nur zur Finanzierung der Familienzulagen, zur Deckung der daraus entstehenden Verwaltungskosten und zur Äufnung von Schwankungsreserven verwendet werden.
 
-### Art. 16 Verwendung der Überschüsse <a id="art-16"></a>
+#### Art. 16 Verwendung der Überschüsse <a id="art-16"></a>
 
-Überschüsse der Ausgleichskassen sind zu verwenden: a. vorerst zur Bildung angemessener Reservefonds; b. sodann zur Herabsetzung der Beiträge.
+<sup>1</sup> Überschüsse der Ausgleichskassen sind zu verwenden: a. vorerst zur Bildung angemessener Reservefonds; sodann zur Herabsetzung der Beiträge. b.
+
+#### Art. 17 Mitwirkungspflicht <a id="art-17"></a>
+
+<sup>1</sup> Die Mitwirkungspflicht richtet sich nach dem Bundesgesetz über die Familienzulagen.
+
+#### Art. 18 Rechtspflege und Strafbestimmungen <a id="art-18"></a>
+
+<sup>1</sup> Die Rechtspflege und die Strafbestimmungen richten sich nach dem Bundesgesetz über die Familienzulagen.
 
 ## VIII D/5/1
 
-### Art. 17 Mitwirkungspflicht <a id="art-17"></a>
-
-Die Mitwirkungspflicht richtet sich nach dem Bundesgesetz über die Fami lienzulagen.
-
-### Art. 18 Rechtspflege und Strafbestimmungen <a id="art-18"></a>
-
-Die Rechtspflege und die Strafbestimmungen richten sich nach dem Bundesgesetz über die Familienzulagen.
-
 ### Art. 19 Ergänzendes Recht <a id="art-19"></a>
 
-Soweit dieses Gesetz und die Vollzugsvorschriften des Regierungsrates keine Regelung enthalten, finden die Bestimmungen des Bundesgesetzes vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) und der Bundesgesetzgebungen über die Alters- und Hinterlassenenversicherung als ergänzendes Recht entsprechende Anwendung.
+<sup>1</sup> Soweit dieses Gesetz und die Vollzugsvorschriften des Regierungsrates keine Regelung enthalten, finden die Bestimmungen des Bundesgesetzes vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) und der Bundesgesetzgebungen über die Alters- und Hinterlassenenversicherung als ergänzendes Recht entsprechende Anwendung.
 
-### Art. 20 V. Schlussbestimmungen <a id="art-20"></a>
+### 5. Schlussbestimmungen
 
-Vollzug
+#### Art. 20 Vollzug <a id="art-20"></a>
 
-Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
+<sup>1</sup> Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
-### Art. 21 Inkrafttreten; Aufhebung bisherigen Rechts <a id="art-21"></a>
+#### Art. 21 Inkrafttreten; Aufhebung bisherigen Rechts <a id="art-21"></a>
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Januar 2009 in Kraft.
 
-<sup>2</sup> Mit Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Vorschriften des kantonalen Rechts, insbesondere das Gesetz vom 12. Mai 1974 über Kinderzulagen für Arbeitnehmer sowie die Vollziehungs - verordnung zu diesem Gesetz vom 12. Januar 1976, aufgehoben.
+<sup>2</sup> Mit Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Vorschriften des kantonalen Rechts, insbesondere das Gesetz vom 12. Mai 1974 über Kinderzulagen für Arbeitnehmer sowie die Vollziehungsverordnung zu diesem Gesetz vom 12. Januar 1976, aufgehoben.
+
+## VIII D/5/1
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 01.05.2011 | 01.01.2012 | Art. 4 Abs. 2 | eingefügt | SBE XII/2 117 |
+| 01.05.2011 | 01.01.2012 | Art. 6 | totalrevidiert | SBE XII/2 117 |
+| 01.05.2011 | 01.01.2012 | Art. 7 Abs. 1 | geändert | SBE XII/2 117 |
+| 01.05.2011 | 01.01.2012 | Art. 8 Abs. 2 | geändert | SBE XII/2 117 |
+| 01.05.2011 | 01.01.2012 | Art. 9 Abs. 1 | geändert | SBE XII/2 117 |
+| 01.05.2011 | 01.01.2012 | Art. 9a | eingefügt | SBE XII/2 117 |
+| 01.05.2011 | 01.01.2012 | Art. 10 Abs. 1 | geändert | SBE XII/2 117 |
+| 01.05.2011 | 01.01.2012 | Art. 10 Abs. 2 | geändert | SBE XII/2 117 |
+| 01.05.2011 | 01.01.2012 | Art. 10 Abs. 3 | geändert | SBE XII/2 117 |
+| 01.05.2011 | 01.01.2012 | Art. 11 Abs. 1 | geändert | SBE XII/2 117 |
+
+## VIII D/5/1
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Art. 4 Abs. 2 | 01.05.2011 | 01.01.2012 | eingefügt | SBE XII/2 117 |
+
+### Art. 6 <sup>01.05.2011</sup> <sup>01.01.2012</sup> totalrevidiert <sup>SBE XII/2 117</sup> <a id="art-6-2"></a>
+
+| Art. 7 Abs. 1 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
+|---|---|---|---|---|
+| Art. 8 Abs. 2 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
+| Art. 9 Abs. 1 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
+
+### Art. 9a <sup>01.05.2011</sup> <sup>01.01.2012</sup> eingefügt <sup>SBE XII/2 117</sup> <a id="art-9a-2"></a>
+
+| Art. 10 Abs. 1 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
+|---|---|---|---|---|
+| Art. 10 Abs. 2 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
+| Art. 10 Abs. 3 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
+| Art. 11 Abs. 1 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
