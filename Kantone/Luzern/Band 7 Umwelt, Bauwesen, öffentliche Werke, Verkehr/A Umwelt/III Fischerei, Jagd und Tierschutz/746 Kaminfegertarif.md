@@ -3,23 +3,23 @@ canton: "LU"
 nr: "746"
 title: "Kaminfegertarif"
 link: "https://www.lexfind.ch/fe/de/tol/11331"
-version_date: "2009-03-01"
+version_date: "2012-01-01"
 type: "Anderes"
 in_force_since: "1996-03-01"
 source_format: "pdf"
 ---
 
-## Nr. 746 Kaminfegertarif 
+# Nr. 746 Kaminfegertarif 
 
-## vom 6. Februar 1996* (Stand 1. März 2009)
+## vom 6. Februar 1996* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 75 des Gesetzes über den Feuerschutz vom 5. November 1957[^vom_6_februar_1996_stand_1_märz_2009-1] auf Antrag des Finanzdepartementes,
+gestützt auf § 75 des Gesetzes über den Feuerschutz vom 5. November 1957[^vom_6_februar_1996_stand_1_januar_2012-1] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_6_februar_1996_stand_1_märz_2009-1]: SRL Nr. 740
+[^vom_6_februar_1996_stand_1_januar_2012-1]: SRL Nr. 740
 
 ## I. Allgemeine Bestimmungen
 
@@ -178,7 +178,7 @@ Lehrlinge
 
 <sup>4</sup> <sup>Fassung gemäss Änderung vom 14. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 331).</sup> 6
 
-81.00 Arbeiten nach Vorgabezeit <sup>Arbeiten nach Aufwand</sup> Grundtaxe
+Arbeiten nach Vorgabezeit <sup>Arbeiten nach Aufwand</sup> Grundtaxe
 
 | Vorgabezeit | Meister, Gesellen | Zeitaufwand | Meister, Gesellen | Lehrlinge |
 |---|---|---|---|---|
@@ -187,6 +187,7 @@ Lehrlinge
 
 | in Min. | in Fr. | in Min. | in Fr. | in Fr. |
 |---|---|---|---|---|
+| 180 | 216.00 | 180 | 216.00 | 81.00 |
 | 190 | 228.00 | 190 | 228.00 | 85.50 |
 | 200 | 240.00 | 200 | 240.00 | 90.00 |
 | 210 | 252.00 | 210 | 252.00 | 94.50 |
@@ -200,7 +201,7 @@ Anhang 2
 
 ## Vorgabezeit
 
-15 Min. 1. Grundtaxe<sup>5</sup>
+17 Min. 1. Grundtaxe<sup>5</sup>
 
 Die Grundtaxe darf nur einmal pro selbständigen Haushalt verrechnet werden. Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen Arbeitsgang gereinigt werden, beträgt die Vorgabezeit 5 Minuten pro Wohnung, mindestens aber die volle Grundtaxe pro Haus. Bei gewerblich genutzten Häusern ist diese Regelung sinngemäss anzuwenden.
 
@@ -234,27 +235,33 @@ Die Grundtaxe darf nur einmal pro selbständigen Haushalt verrechnet werden. Bei
 | 900,1– 1000 | 774 001– | 860 000 | 250 |
 | Anlagen mit einer Leistung von über 1000 kW | nach Aufwand |
 
-<sup>5</sup> <sup>Fassung gemäss Änderung vom 4. April 2000, in Kraft seit dem 1. Mai 2000 (G 2000 185).</sup> 8
+<sup>5</sup> <sup>Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).</sup> 8
 
 2.2 Zuschlag für Verbrennungshilfen und Einbauten bis 5 Bestandteile in der Vorgabezeit inbegriffen ab 6 Bestandteilen <sup>1</sup>/<sup>10</sup> der Vorgabezeit
 
 2.3 Reinigung von Filteranlagen nach Aufwand
 
-- 3. Kochherd-, Kachel- und Backofenzentralheizungen, inkl. drei Züge
+- 3. Kochherd-, Kachel- und Backofenzentralheizungen, inkl. drei Züge<sup>6</sup>
 
-bis 20 kW     (17 200 kcal/h) 40 Min. ab 20,1 kW   (17 201 kcal/h) 50 Min. Zuschlag für jeden weiteren Zug 4 Min. Zuschlag für Bratöfen 4 Min. Zuschlag für Schalenbrenner 10 Min.
+bis 20 kW     (17 200 kcal/h) 45 Min. ab 20,1 kW   (17 201 kcal/h) 55 Min. Zuschlag für jeden weiteren Zug 4 Min. Zuschlag für Bratöfen 4 Min. Zuschlag für Schalenbrenner 10 Min.
 
-- 4. Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und ähnliche Anlagen
+- 4. Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und ähnliche Anlagen<sup>7</sup>
 
-Grundansatz inkl. ein Zug 10 Min. Zuschlag für jeden weiteren Zug 4 Min. Zuschlag je Aufsatz 6 Min.
+Grundansatz inkl. ein Zug 12 Min. Zuschlag für jeden weiteren Zug 4 Min. Zuschlag je Aufsatz 6 Min.
 
 - 5. Lochherde
 
-Grundansatz inkl. 3 Kochlöcher 10 Min. Zuschlag für jedes weitere Kochloch (als ein 4 Min. Kochloch gelten auch Bratöfen, aushebbare und eingebaute Schiffe und Kochplatten) Zuschlag für Warmwasser- und Boilereinbau- 4 Min. ten
+Grundansatz inkl. 3 Kochlöcher 10 Min. Zuschlag für jedes weitere Kochloch (als ein 4 Min. Kochloch gelten auch Bratöfen, aushebbare und eingebaute Schiffe und Kochplatten) Zuschlag für Warmwasser- und Boiler- 4 Min. einbauten
 
-6\. Plattenherde
+6\. Plattenherde<sup>8</sup>
 
-bis 30 dm<sup>2</sup> Herdoberfläche 16 Min. Zuschlag für weitere 10 dm<sup>2</sup> je 4 Min. Zuschlag für Warmwasser- und Boilereinbau- 4 Min. ten Zuschlag für Bratöfen 4 Min. 9
+18 Min. bis 30 dm<sup>2</sup> Herdoberfläche Zuschlag für weitere 10 dm<sup>2</sup> je 4 Min. Zuschlag für Warmwasser- und Boiler- 4 Min. einbauten Zuschlag für Bratöfen 4 Min.
+
+<sup>6</sup> <sup>Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).</sup>
+
+<sup>7</sup> <sup>Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).</sup>
+
+<sup>8</sup> <sup>Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).</sup> 9
 
 7\. Ölöfen
 
@@ -264,19 +271,23 @@ bis 10 kW     (8600 kcal/h), 1 Brenner 20 Min. ab 10,1 kW   (8601 kcal/h), 1 Bre
 
 nach Aufwand
 
-9\. Kamine und Verbindungswege
+9\. Kamine und Verbindungswege<sup>9</sup>
 
-Bei Zentralheizungen (Ziff. 2) sind Kontrolle und Reinigung der Kamine und bis 3 m lange Verbindungswege in der entsprechenden Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 9.4 verrechnet. Bei allen speziellen Zentralheizungen (Ziff. 3) und Einzelfeuerstellen (Ziff. 4–8) werden Kontrolle und Reinigung des Kamins und von über 3 m langen Verbindungswegen separat berechnet. 9.1 Kamine bis 9 m Länge 12 Min. 9–15 m Länge 16 Min. ab 15 m Länge 20 Min.
+Bei Zentralheizungen (Ziff. 2) sind Kontrolle und Reinigung der Kamine und bis 3 m lange Verbindungswege in der entsprechenden Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 9.4 verrechnet. Bei allen speziellen Zentralheizungen (Ziff. 3) und Einzelfeuerstellen (Ziff. 4–8) werden Kontrolle und Reinigung des Kamins und von über 1 m langen Verbindungswegen separat berechnet. 9.1 Kamine bis 9 m Länge 12 Min. 9–15 m Länge 16 Min. ab 15 m Länge 20 Min.
 
 9.2 Steigbare Kamine Kamine, die zur Reinigung innen bestiegen nach Aufwand werden müssen
 
 9.3 Ausbrennen nach Aufwand
 
-9.4 Verbindungswege 3–5 m Länge 6 Min. 5–8 m Länge 10 Min. ab 8 m Länge nach Aufwand (für die Berechnung gelten zwei Winkel als 1 m Länge)
+9.4 Verbindungswege<sup>10</sup> 1–5 m Länge 6 Min. 5–8 m Länge 10 Min. ab 8 m Länge nach Aufwand (für die Berechnung gelten zwei Winkel als 1 m Länge)
 
 10\. Gasfeuerungen
 
-Feuerungs- und Rauchabzugsanlagen nach Aufwand 10
+Feuerungs- und Rauchabzugsanlagen nach Aufwand
+
+<sup>9</sup> <sup>Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).</sup>
+
+<sup>10</sup> <sup>Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).</sup> 10
 
 11\. Gewerbliche Feuerungsanlagen
 
