@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [941.210.1](941.210.1%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20f%C3%BCr%20die%20Schallmessung.md) | Verordnung des EJPD vom 24. September 2010 über Messmittel für die Schallmessung |  | 2011-01-01 | 2011-01-01 ([AS 2010 4501](https://fedlex.data.admin.ch/eli/oc/2010/639)) |
 | [941.210.2](941.210.2%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20zur%20Bestimmung%E2%80%A6%20%28Alkoholbestimmungsverordnung%2C%20AlkBestV%29.md) | Verordnung des EJPD vom 5. Oktober 2010 über Messmittel zur Bestimmung des Alkoholgehaltes und der Alkoholmenge (Alkoholbestimmungsverordnung, AlkBestV) | AlkBestV | 2011-01-01 | 2011-01-01 ([AS 2010 4595](https://fedlex.data.admin.ch/eli/oc/2010/664)) |
 | [941.210.3](941.210.3%20Verordnung%20des%20EJPD%20%C3%BCber%20Abgasmessmittel%20f%C3%BCr%20Feuerungsanlagen%20%28VAMF%29.md) | Verordnung des EJPD vom 22. April 2011 über Abgasmessmittel für Feuerungsanlagen (VAMF) | VAMF | 2011-07-01 | 2011-07-01 ([AS 2011 2177](https://fedlex.data.admin.ch/eli/oc/2011/296)) |
+| [941.210.4](941.210.4%20Verordnung%20des%20EJPD%20%C3%BCber%20Atemalkoholmessmittel%20%28AAMV%29.md) | Verordnung des EJPD vom 28. Mai 2011 über Atemalkoholmessmittel (AAMV) | AAMV | 2012-01-01 | 2012-01-01 ([AS 2011 3275](https://fedlex.data.admin.ch/eli/oc/2011/431)) |
 | [941.211](941.211%20Verordnung%20des%20EJPD%20%C3%BCber%20Raummasse.md) | Verordnung des EJPD vom 19. März 2006 über Raummasse |  | 2006-10-30 | 2006-10-30 ([AS 2006 1525](https://fedlex.data.admin.ch/eli/oc/2006/246)) |
 | [941.212](941.212%20Verordnung%20des%20EJPD%20%C3%BCber%20Messanlagen%20f%C3%BCr%20Fl%C3%BCssigkeiten%20ausser%20Wasser.md) | Verordnung des EJPD über Messanlagen für Flüssigkeiten ausser Wasser |  | 2006-10-30 | 2011-01-01 ([AS 2010 4595](https://fedlex.data.admin.ch/eli/oc/2010/664)) |
 | [941.213](941.213%20Verordnung%20des%20EJPD%20%C3%BCber%20nichtselbstt%C3%A4tige%20Waagen%20%28NSWV%29.md) | Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (NSWV) |  | 2004-05-01 | 2006-10-30 ([AS 2006 4189](https://fedlex.data.admin.ch/eli/oc/2006/625)) |
