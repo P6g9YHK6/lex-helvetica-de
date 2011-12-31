@@ -4,7 +4,7 @@ nr: "VI C/1/1"
 title: "Steuergesetz"
 short: "StG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.1"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2005-01-01"
@@ -2392,21 +2392,25 @@ Gesuche um Steuerbefreiung sind bei der kantonalen Steuerverwaltung einzureichen
 
 <sup>3</sup> Im Übrigen gelten die Bestimmungen über die Verfahrensgrundsätze, das Veranlagungs-, das Einsprache- und Beschwerdeverfahren sinngemäss.
 
-##### I. Bezugsbehörde; Ratabezug; Ablieferung der Steuern
+### Neunter Abschnitt: Steuerbezug und Steuererlass
 
-###### Art. 186 Neunter Abschnitt: Steuerbezug und Steuererlass I. Steuerbezug <a id="art-186"></a>
+I. Steuerbezug
+
+#### I. Bezugsbehörde; Ratabezug; Ablieferung der Steuern
+
+##### Art. 186* <a id="art-186"></a>
 
 <sup>1</sup> Die Kantonssteuern (Einkommens- und Vermögenssteuern von natürlichen Personen, Gewinn- und Kapitalsteuern von juris - tischen Personen, Quellensteuern von bestimmten natürlichen und juristischen Personen, Grundstückgewinnsteuern, Erbschafts- und Schenkungssteuern, kantonale Bausteuer) sowie die Gemeindesteuern werden zentral durch die kantonale Steuer verwaltung bezogen.
 
 <sup>2</sup> Der Bezug der Steuern erfolgt in Raten.
 
-<sup>3</sup> Die Ablieferung  der  Anteile  an  der  Kantonssteuer sowie der Gemeindesteuern an  die  Gemeinden  erfolgt entsprechend den Fälligkeiten.
+<sup>3</sup> Die periodischen Steuern werden mehrmals jährlich und die Spezialsteuern jeweils Anfang Jahr an die Gemeinden abgeliefert.
 
 <sup>4</sup> Die Einzelheiten werden durch eine Verordnung des Landrates geregelt.
 
-##### II. Fälligkeitstermine und Verfalltage, Zinsen
+#### II. Fälligkeitstermine und Verfalltage, Zinsen
 
-###### Art. 187* <a id="art-187"></a>
+##### Art. 187* <a id="art-187"></a>
 
 <sup>1</sup> Fälligkeiten und Zahlungsfristen werden durch Verordnung festgelegt.
 
@@ -2416,9 +2420,9 @@ Gesuche um Steuerbefreiung sind bei der kantonalen Steuerverwaltung einzureichen
 
 <sup>4</sup> Der Regierungsrat kann Mahnungen für die nicht fristgemässe Bezahlung der Steuer kostenpflichtig erklären.
 
-##### III. Akontozahlung
+#### III. Akontozahlung
 
-###### 1. Fälligkeit in der Steuer - periode
+##### 1. Fälligkeit in der Steuer - periode
 
 ###### Art. 188 <a id="art-188"></a>
 
