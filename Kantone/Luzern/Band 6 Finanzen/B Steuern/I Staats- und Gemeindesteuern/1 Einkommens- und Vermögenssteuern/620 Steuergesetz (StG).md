@@ -4,25 +4,25 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 620 Steuergesetz 
+# Nr. 620 Steuergesetz 
 
-## vom 22. November 1999* (Stand 1. Januar 2011)
+## vom 22. November 1999* (Stand 1. Januar 2012)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_januar_2011-1],[^vom_22_november_1999_stand_1_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_januar_2012-1],[^vom_22_november_1999_stand_1_januar_2012-2]
 
 beschliesst:
 
-[^vom_22_november_1999_stand_1_januar_2011-1]: GR 1999 405
-[^vom_22_november_1999_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_22_november_1999_stand_1_januar_2012-1]: GR 1999 405
+[^vom_22_november_1999_stand_1_januar_2012-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## A. Staatssteuern
 
@@ -90,7 +90,7 @@ Betriebsstätten
 
 [^steuerbefreiungen_oder_andere_gegenseiti-1]: SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### 10. Dezember 1948 11 zuzustimmen oder dieses Konkordat zu kündigen,
+### 10. Dezember 1948 zuzustimmen oder dieses Konkordat zu kündigen, 11
 
 #### entsprechende vom Gesetz abweichende Regelung zu treffen.
 
@@ -349,11 +349,9 @@ die Kapitalgesellschaft oder Genossenschaft erzielter Liquidationsüberschuss gi
 
 <sup>4</sup> Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen, die von den Inhaberinnen und Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital. <sup>32</sup>
 
-### § 27a <a id="art-27a"></a>
+### § 27a <sup>33</sup> <a id="art-27a"></a>
 
 Indirekte Teilliquidation und Transponierung
-
-<sup>33</sup>
 
 <sup>1</sup> Als Ertrag aus beweglichem Vermögen im Sinn von § 27 Absatz 1c gilt auch: a. der Erlös aus dem Verkauf einer Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer anderen natürlichen oder einer juristischen Person, soweit innert fünf Jahren nach dem Verkauf, unter Mitwirkung der verkaufenden Person, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich ausschüttungsfähig war; dies gilt sinngemäss auch, wenn innert fünf Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens 20 Prozent verkauft werden; ausgeschüttete Substanz wird bei der verkaufenden Person gegebenenfalls im Verfahren nach den §§ 174–178 nachträglich besteuert, b. der Erlös aus der Übertragung einer Beteiligung von mindestens 5 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer
 
@@ -1007,9 +1005,9 @@ c. Steuerberechnung
 
 #### § 81[^art_81-1] <a id="art-81"></a>
 
-Die Steuer je Einheit der Kapitalgesellschaften und Genossenschaften beträgt drei Prozent des Reingewinns.
+Die Steuer je Einheit der Kapitalgesellschaften und Genossenschaften beträgt 1,5 Prozent des Reingewinns.
 
-[^art_81-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2010 (G 2007 9).
+[^art_81-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2012 (G 2009 321).
 
 #### § 82 <a id="art-82"></a>
 
@@ -1071,15 +1069,17 @@ auf Beteiligungen im Sinn von Absatz 1a können nur mit Erträgen gemäss Absatz
 
 Vereine, Stiftungen und übrige juristische Personen
 
-<sup>1</sup> Die Steuer je Einheit der Vereine, Stiftungen und übrigen juristischen Personen beträgt drei Prozent des Reingewinns.[^art_87-1]
+<sup>1</sup> Die Steuer je Einheit der Vereine, Stiftungen und übrigen juristischen Personen beträgt 1,5 Prozent des Reingewinns.[^art_87-1]
 
 <sup>2</sup> Gewinne unter 10000 Franken werden nicht besteuert.
 
-[^art_87-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2010 (G 2007 9).
+[^art_87-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2012 (G 2009 321).
 
-#### § 88 <a id="art-88"></a>
+#### § 88[^art_88-1] <a id="art-88"></a>
 
-Anlagefonds Die Steuer je Einheit der Anlagefonds wird nach dem Tarif der Einkommenssteuer berechnet.
+Kollektive Kapitalanlagen Die Steuer je Einheit der kollektiven Kapitalanlagen mit direktem Grundbesitz beträgt 1,5 Prozent des Reingewinns.
+
+[^art_88-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2012 (G 2009 321).
 
 ## 3. Kapitalsteuer
 
@@ -1122,7 +1122,7 @@ b. Steuerberechnung
 
 ### Grundsatz
 
-### 89
+### 90
 
 #### § 93 <a id="art-93"></a>
 
@@ -1593,7 +1593,7 @@ Beilagen zur Steuererklärung
 
 <sup>2</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen der Steuerperiode oder, wenn sie nach dem Obligationenrecht nicht zur Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
 
-<sup>3</sup> Zudem haben Kapitalgesellschaften und Genossenschaften das ihrer Veranlagung zur Gewinnsteuer dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Einlagen, Aufgeldern und Zuschüssen im Sinn von § 27 Absatz 4, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.<sup>99</sup>
+<sup>3</sup> Zudem haben Kapitalgesellschaften und Genossenschaften das ihrer Veranlagung zur Gewinnsteuer dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Einlagen, Aufgeldern und Zuschüssen im Sinn von § 27 Absatz 4, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.<sup>100</sup>
 
 ### § 147 <a id="art-147"></a>
 
@@ -1609,7 +1609,7 @@ Weitere Mitwirkungspflichten der Steuerpflichtigen
 
 <sup>5</sup> Die Steuerpflichtigen haben bei der Erhebung weiterer Daten, die dem Vollzug des Steuergesetzes dienen, mitzuwirken. Die Erhebung bedarf der Ermächtigung des Regierungsrates.
 
-<sup>99</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2011 (G 2009 321).</sup> 60
+<sup>100</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2011 (G 2009 321).</sup> 60
 
 ### Bescheinigungspflicht Dritter
 
@@ -1635,9 +1635,9 @@ c. einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, 
 
 <sup>3</sup> Den Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
 
-<sup>4</sup> Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen den Veranlagungsbehörden für jede Steuerperiode eine Bescheinigung über alle Verhältnisse einreichen, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind.<sup>100</sup>
+<sup>4</sup> Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen den Veranlagungsbehörden für jede Steuerperiode eine Bescheinigung über alle Verhältnisse einreichen, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind.<sup>101</sup>
 
-<sup>5</sup> Arbeitgeberinnen und Arbeitgeber haben der Dienststelle Steuern des Kantons für jede Steuerperiode eine Bescheinigung über ihre Leistungen an Arbeitnehmerinnen und Arbeitnehmer in Form eines Exemplars des Lohnausweises oder in einer anderen von der Dienststelle Steuern des Kantons genehmigten Form einzureichen. <sup>101</sup>
+<sup>5</sup> Arbeitgeberinnen und Arbeitgeber haben der Dienststelle Steuern des Kantons für jede Steuerperiode eine Bescheinigung über ihre Leistungen an Arbeitnehmerinnen und Arbeitnehmer in Form eines Exemplars des Lohnausweises oder in einer anderen von der Dienststelle Steuern des Kantons genehmigten Form einzureichen. <sup>102</sup>
 
 b. Veranlagung
 
@@ -1657,9 +1657,9 @@ Durchführung
 
 <sup>2</sup> Hat eine steuerpflichtige Person trotz Mahnung ihre Verfahrenspflichten nicht erfüllt oder können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, nimmt die Veranlagungsbehörde die Veranlagung nach pflichtgemässem
 
-<sup>100</sup> <sup>Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
+<sup>101</sup> <sup>Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
 
-<sup>101</sup> <sup>Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).</sup> 62
+<sup>102</sup> <sup>Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).</sup> 62
 
 Ermessen vor. Sie kann dabei Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand der steuerpflichtigen Person berücksichtigen.
 
@@ -2233,7 +2233,7 @@ b. Verfahren
 
 <sup>3</sup> Gegen den Einspracheentscheid kann innert 30 Tagen seit Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.
 
-<sup>4</sup> Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.<sup>119</sup>
+<sup>4</sup> Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.<sup>120</sup>
 
 c. Verjährung und Bezug
 
@@ -2241,7 +2241,7 @@ c. Verjährung und Bezug
 
 <sup>1</sup> Die Strafverfolgung verjährt zwei Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt wurden.
 
-<sup>119</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).</sup> 80
+<sup>120</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).</sup> 80
 
 <sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber der steuerpflichtigen Person oder gegenüber einer der in § 213 genannten Personen unterbrochen. Sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer hinausgeschoben werden.
 
@@ -2251,7 +2251,7 @@ c. Verjährung und Bezug
 
 a. Tatbestände
 
-### 121 122
+### 122 123
 
 #### § 211 <a id="art-211"></a>
 
@@ -2283,25 +2283,25 @@ Anstiftung, Gehilfenschaft, Mitwirkung
 
 <sup>2</sup> Die Busse beträgt bis zu 10000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 50000 Franken. In besonders leichten Fällen kann von der Erhebung einer Busse abgesehen werden.
 
-<sup>3</sup> Zeigt sich eine Person nach Absatz 1 erstmals selbst an und sind die Voraussetzungen nach § 211 Absätze 3a und b erfüllt, wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt.<sup>123</sup>
+<sup>3</sup> Zeigt sich eine Person nach Absatz 1 erstmals selbst an und sind die Voraussetzungen nach § 211 Absätze 3a und b erfüllt, wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt.<sup>124</sup>
 
 #### § 214 <a id="art-214"></a>
 
 Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren
 
-<sup>1</sup> Wer Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet ist, verheimlicht oder beiseiteschafft in der Absicht, sie der Inventaraufnahme zu entziehen, sowie wer zu einer solchen Handlung anstiftet, dazu Hilfe leistet oder eine solche Tat begünstigt, wird mit Busse bestraft.<sup>124</sup>
+<sup>1</sup> Wer Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet ist, verheimlicht oder beiseiteschafft in der Absicht, sie der Inventaraufnahme zu entziehen, sowie wer zu einer solchen Handlung anstiftet, dazu Hilfe leistet oder eine solche Tat begünstigt, wird mit Busse bestraft.<sup>125</sup>
 
 <sup>2</sup> Die Busse beträgt bis zu 10000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 50000 Franken. In besonders leichten Fällen kann von der Erhebung einer Busse abgesehen werden.
 
 <sup>3</sup> Der Versuch einer Verheimlichung oder Beiseiteschaffung von Nachlasswerten ist ebenfalls strafbar. Die Strafe kann milder sein als bei vollendeter Begehung.
 
-<sup>4</sup> Zeigt sich eine Person nach Absatz 1 erstmals selbst an, wird von einer Strafverfolgung wegen Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren und wegen allfälliger anderer in diesem Zusammenhang begangener Straftaten abgesehen (straflose Selbstanzeige), wenn a. die Widerhandlung keiner Steuerbehörde bekannt ist und b. die Person die Verwaltung bei der Berichtigung des Inventars vorbehaltlos unterstützt.<sup>125</sup>
+<sup>4</sup> Zeigt sich eine Person nach Absatz 1 erstmals selbst an, wird von einer Strafverfolgung wegen Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren und wegen allfälliger anderer in diesem Zusammenhang begangener Straftaten abgesehen (straflose Selbstanzeige), wenn a. die Widerhandlung keiner Steuerbehörde bekannt ist und b. die Person die Verwaltung bei der Berichtigung des Inventars vorbehaltlos unterstützt.<sup>126</sup>
 
-<sup>123</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
+<sup>124</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
 
-<sup>124</sup> <sup>Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
+<sup>125</sup> <sup>Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
 
-<sup>125</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup> 82
+<sup>126</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup> 82
 
 b. Besondere Fälle
 
@@ -2373,7 +2373,7 @@ c. Verfahren
 
 stehen ihr die Befugnisse der Veranlagungsbehörde im Veranlagungsverfahren zu. Sie ist ausserdem zur Zeugeneinvernahme berechtigt. Der angeschuldigten Person wird das rechtliche Gehör gewährt. Sie kann verlangen, dass sie zur Tat einvernommen wird.
 
-<sup>2</sup> Beweismittel aus einem Nachsteuerverfahren dürfen in einem Steuerstrafverfahren wegen Steuerhinterziehung nur dann verwendet werden, wenn sie weder unter Androhung einer Veranlagung nach pflichtgemässem Ermessen (§ 152 Abs. 2) mit Umkehr der Beweislast nach § 154 Absatz 4 noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden.<sup>131</sup>
+<sup>2</sup> Beweismittel aus einem Nachsteuerverfahren dürfen in einem Steuerstrafverfahren wegen Steuerhinterziehung nur dann verwendet werden, wenn sie weder unter Androhung einer Veranlagung nach pflichtgemässem Ermessen (§ 152 Abs. 2) mit Umkehr der Beweislast nach § 154 Absatz 4 noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden.<sup>132</sup>
 
 <sup>3</sup> Besteht der begründete Verdacht, dass schwere Steuerwiderhandlungen begangen wurden oder dass zu solchen angestiftet oder dabei Hilfe geleistet wurde, kann die Vorsteherin oder der Vorsteher des Finanzdepartementes die Dienststelle Steuern des Kantons ermächtigen, Schriftproben anzuordnen, Akten und Gegenstände herauszuverlangen und zu beschlagnahmen sowie Hausdurchsuchungen durchzuführen. Die Dienststelle Steuern des Kantons kann dazu die Polizei beiziehen.
 
@@ -2399,11 +2399,11 @@ Rechtsmittel
 
 <sup>2</sup> Gegen den Einspracheentscheid kann innert 30 Tagen seit Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.
 
-<sup>3</sup> Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.<sup>132</sup>
+<sup>3</sup> Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 können die betroffene Person, die Dienststelle Steuern des Kantons und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.<sup>133</sup>
 
-<sup>131</sup> <sup>Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
+<sup>132</sup> <sup>Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
 
-<sup>132</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).</sup> d. Verjährung der Strafverfolgung
+<sup>133</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).</sup> d. Verjährung der Strafverfolgung
 
 #### § 223 <a id="art-223"></a>
 
@@ -2452,7 +2452,7 @@ Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches sind anzuwend
 
 ### Verfahren
 
-### 139
+### 140
 
 #### § 228 <a id="art-228"></a>
 
@@ -2607,7 +2607,7 @@ Der Regierungsrat erlässt eine Vollzugsverordnung.
 
 ## II. Aufhebung und Änderung von Erlassen
 
-### 146 .
+### 147 .
 
 #### § 248 <a id="art-248"></a>
 
@@ -2617,9 +2617,9 @@ Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Steuergesetz vom 2
 
 ### 93
 
-### , 156
+### , 157
 
-### , 159 ,
+### , 160 ,
 
 #### § 249 <a id="art-249"></a>
 
@@ -2634,7 +2634,7 @@ h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Jan
 
 ## 1. Allgemeine Bestimmungen
 
-### 162
+### 163
 
 #### § 250 <a id="art-250"></a>
 
@@ -2716,9 +2716,9 @@ Nachsteuer bei Erbgängen 96
 
 <sup>2</sup> Der Abzug der in den Jahren 1999 und 2000 angefallenen ausserordentlichen Aufwendungen erfolgt von den der Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
 
-## ...[^168-1]
+## ...[^169-1]
 
-[^168-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^169-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 261 [^art_261-1] <a id="art-261"></a>
 
@@ -2726,7 +2726,7 @@ Nachsteuer bei Erbgängen 96
 
 ## ...
 
-<sup>170</sup>
+<sup>171</sup>
 
 ### § 262 [^art_262-1] <a id="art-262"></a>
 
