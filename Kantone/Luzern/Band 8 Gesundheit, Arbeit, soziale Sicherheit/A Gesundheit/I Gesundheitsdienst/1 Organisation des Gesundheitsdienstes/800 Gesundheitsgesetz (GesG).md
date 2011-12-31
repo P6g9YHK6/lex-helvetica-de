@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2011-02-01"
+version_date: "2012-01-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 800 Gesundheitsgesetz 
 
-## vom 13. September 2005 * (Stand 1. Februar 2011)
+## vom 13. September 2005* (Stand 1. Januar 2012)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004[^vom_13_september_2005_stand_1_februar_20-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004[^vom_13_september_2005_stand_1_januar_201-1] ,
 
 beschliesst:
 
-[^vom_13_september_2005_stand_1_februar_20-1]: GR 2005 1069
+[^vom_13_september_2005_stand_1_januar_201-1]: GR 2005 1069
 
 ## I. Geltungsbereich, Ziel und Zweck
 
@@ -48,6 +48,11 @@ Kantonsrat[^art_2-1] Der Kantonsrat nimmt im Rahmen seiner Kompetenzen Einfluss 
 <sup>1</sup> Der Regierungsrat ist die oberste Gesundheitsbehörde des Kantons.
 
 <sup>2</sup> Er wählt die kantonalen Organe gemäss den §§ 5–12 dieses Gesetzes. Er kann die Aufgaben der in den §§ 6–12 dieses Gesetzes genannten kantonalen Organe ganz oder teilweise Dritten übertragen.
+
+<sup>3</sup> Er erstellt mindestens alle acht Jahre einen Planungsbericht über die ambulante und die stationäre Gesundheitsversorgung im Kanton und legt diesen dem Kantonsrat zur Stellungnahme im Sinn von § 79 des Kantonsratsgesetzes vom 28. Juni 1976[^art_3-1] vor.[^art_3-2]
+
+[^art_3-1]: SRL Nr. 30
+[^art_3-2]: Eingefügt durch Änderung des Spitalgesetzes vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 290). 
 
 #### § 4 Gesundheits- und Sozialdepartement <a id="art-4"></a>
 
@@ -295,13 +300,13 @@ Der Regierungsrat bestimmt die andern Berufe im Gesundheitswesen, die der Bewill
 
 <sup>1</sup> Organisationen der Krankenpflege und der Hilfe zu Hause sind von der Gemeinde zu bewilligen, in der sie ihren Sitz haben. Die übrigen Betriebe werden von der zuständigen kantonalen Behörde bewilligt.[^art_39-1]
 
-<sup>2</sup> Die bewilligungspflichtigen Betriebe unterstehen der Aufsicht der Bewilligungsinstanz.
+<sup>2</sup> Die bewilligungspflichtigen Betriebe unterstehen der Aufsicht der Bewilligungsinstanz. 12
 
 [^art_39-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
 #### § 40 <a id="art-40"></a>
 
-Rechtsverweis Im Übrigen gelten für die Bewilligungserteilung, den Bewilligungsentzug und die Publikation die allgemeinen Bestimmungen für die Berufe im Gesundheitswesen sinngemäss. 12
+Rechtsverweis Im Übrigen gelten für die Bewilligungserteilung, den Bewilligungsentzug und die Publikation die allgemeinen Bestimmungen für die Berufe im Gesundheitswesen sinngemäss.
 
 ### 2. Spitäler
 
@@ -325,7 +330,7 @@ b. Obduktion und Organentnahme
 
 <sup>2</sup> An der Entnahme oder Verpflanzung dürfen sich nur Ärztinnen und Ärzte beteiligen, die bei der Feststellung des Todes nicht mitgewirkt haben.
 
-<sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung.
+<sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung. 13
 
 ### 3. Organisationen der Krankenpflege und der Hilfe zu Hause
 
@@ -333,7 +338,7 @@ b. Obduktion und Organentnahme
 
 <sup>1</sup> Die Gemeinden sorgen für eine angemessene Krankenpflege und Hilfe zu Hause (Spitex) sowie für einen angemessenen Mahlzeitendienst.[^art_44-1]
 
-<sup>2</sup> Sie können diese Aufgaben privaten oder öffentlich-rechtlichen Institutionen übertragen. 13
+<sup>2</sup> Sie können diese Aufgaben privaten oder öffentlich-rechtlichen Institutionen übertragen.
 
 <sup>3</sup> Die Gemeinden regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere nicht durch Vergütungen der betreuten Personen und der Versicherer gedeckt sind. Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a des Bundesgesetzes über die Krankenversicherung[^art_44-2] gilt das Pflegefinanzierungsgesetz vom 13. September 2010[^art_44-3].[^art_44-4]
 
@@ -354,11 +359,11 @@ b. Obduktion und Organentnahme
 
 <sup>1</sup> Der Kanton und die Gemeinden betreiben Prävention und Gesundheitsförderung insbesondere in den Bereichen Bewegung, Ernährung und Sucht.
 
-<sup>2</sup> Der Kanton kann im Rahmen der Voranschlagskredite an Institutionen, die sich auf dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten.[^art_46-1]
+<sup>2</sup> Der Kanton kann im Rahmen der Voranschlagskredite an Institutionen, die sich auf dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten.[^art_46-1] 14
 
-<sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes vom 24. Oktober 1989 [^art_46-2].[^art_46-3]
+<sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes vom 24. Oktober 1989[^art_46-2].[^art_46-3]
 
-<sup>4</sup> Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen.[^art_46-4] 14
+<sup>4</sup> Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen.[^art_46-4]
 
 [^art_46-1]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4. 
 [^art_46-2]: SRL Nr. 892
@@ -391,7 +396,7 @@ Rauchverbot Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgeb
 
 ### § 51 Schulärztlicher Dienst <a id="art-51"></a>
 
-<sup>1</sup> Die Gemeinden sorgen für die regelmässige schulärztliche Untersuchung aller Kinder in der Kindergartenstufe und im primar- und sekundarschulpflichtigen Alter.
+<sup>1</sup> Die Gemeinden sorgen für die regelmässige schulärztliche Untersuchung aller Kinder in der Kindergartenstufe und im primar- und sekundarschulpflichtigen Alter. 15
 
 <sup>2</sup> Der Untersuch ist obligatorisch. Die gesetzliche Vertreterin oder der gesetzliche Vertreter des Kindes kann den Untersuch durch die Schulärztin oder den Schularzt oder auf eigene Kosten durch eine andere Ärztin oder einen anderen Arzt durchführen lassen.
 
@@ -399,7 +404,7 @@ Rauchverbot Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgeb
 
 <sup>4</sup> Die Gemeinden tragen die Kosten der Untersuchung der Kinder durch die Schulärztin oder den Schularzt.
 
-<sup>5</sup> In den Kantonsschulen, den Privatschulen sowie den kantonalen Sonderschulen oder Sonderschulheimen sorgt der Kanton für die notwendige schulärztliche Betreuung der vorschulpflichtigen und der schulpflichtigen Kinder. 15
+<sup>5</sup> In den Kantonsschulen, den Privatschulen sowie den kantonalen Sonderschulen oder Sonderschulheimen sorgt der Kanton für die notwendige schulärztliche Betreuung der vorschulpflichtigen und der schulpflichtigen Kinder.
 
 ### § 52 Schulzahnpflege <a id="art-52"></a>
 
@@ -413,21 +418,19 @@ Rauchverbot Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgeb
 
 ### § 53 <a id="art-53"></a>
 
-Öffentliche Bäder Der Regierungsrat erlässt zur Verhütung von Gesundheitsgefährdungen die erforderlichen Vorschriften über Bau, Unterhalt und Benützung öffentlicher Bäder.
+Öffentliche Bäder Der Regierungsrat erlässt zur Verhütung von Gesundheitsgefährdungen die erforderlichen Vorschriften über Bau, Unterhalt und Benützung öffentlicher Bäder. 16
 
 ## VI. Kantonales Krebsregister und E-Health- Modellversuche[^vi_kantonales_krebsregister_und_e_health-1]
 
 [^vi_kantonales_krebsregister_und_e_health-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
-### 1. Krebsregister[^1_krebsregister20-1]
+### 1. Krebsregister[^1_krebsregister22-1]
 
-[^1_krebsregister20-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+[^1_krebsregister22-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
 #### § 53a[^art_53a-1] <a id="art-53a"></a>
 
-Zweck Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton ein kantonales Krebsregister. Darin werden alle erforderlichen Daten über Krebserkrankungen, das heisst maligne und semi-maligne Tumoren, im Kanton Luzern systematisch erfasst, insbesondere alle Neuerkrankungen, die Stadien und Verläufe der 16
-
-Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqualität.
+Zweck Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton ein kantonales Krebsregister. Darin werden alle erforderlichen Daten über Krebserkrankungen, das heisst maligne und semi-maligne Tumoren, im Kanton Luzern systematisch erfasst, insbesondere alle Neuerkrankungen, die Stadien und Verläufe der Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqualität.
 
 [^art_53a-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
@@ -444,13 +447,13 @@ Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqu
 
 #### § 53c[^art_53c-1] <a id="art-53c"></a>
 
-Datenschutz Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, hat der Betreiber des kantonalen Krebsregisters bei der Bearbeitung von Personendaten die allgemeinen Datenschutzbestimmungen des Kantons sowie jene der generellen Bewilligung gemäss Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches einzuhalten.
+Datenschutz Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, hat der Betreiber des kantonalen Krebsregisters bei der Bearbeitung von Personendaten die allgemeinen Datenschutzbestimmungen des Kantons sowie jene der generellen Bewilligung gemäss Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches einzuhalten. 17
 
 [^art_53c-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
 #### § 53d[^art_53d-1] Inhalt des kantonalen Krebsregisters <a id="art-53d"></a>
 
-<sup>1</sup> Im kantonalen Krebsregister werden von Personen mit Wohnsitz im Einzugsgebiet des Registers, bei welchen eine Krebsdiagnose gestellt wurde, folgende Merkmale geführt: a. Name und Vorname, b. Geburtsdatum, c. Adresse, d. Geschlecht, e. Beruf, f. AHV-Versichertennummer, g. Datum der Diagnose (nach den europäischen Richtlinien ENCR), h. Lokalisation, Histologie, Dignität und Grading, i. Basis der Diagnose (Histologie, Tumormarker, bildgebende Verfahren), j. Anlass der Konsultation, die zur Diagnose führte, k. Stadium der Ausdehnung der Krankheit bei Diagnose, l. Erst-Therapien, m. Vitalstatus. 17
+<sup>1</sup> Im kantonalen Krebsregister werden von Personen mit Wohnsitz im Einzugsgebiet des Registers, bei welchen eine Krebsdiagnose gestellt wurde, folgende Merkmale geführt: a. Name und Vorname, b. Geburtsdatum, c. Adresse, d. Geschlecht, e. Beruf, f. AHV-Versichertennummer, g. Datum der Diagnose (nach den europäischen Richtlinien ENCR), h. Lokalisation, Histologie, Dignität und Grading, i. Basis der Diagnose (Histologie, Tumormarker, bildgebende Verfahren), j. Anlass der Konsultation, die zur Diagnose führte, k. Stadium der Ausdehnung der Krankheit bei Diagnose, l. Erst-Therapien, m. Vitalstatus.
 
 <sup>2</sup> Zur Sicherung der Qualität der im kantonalen Krebsregister gesammelten Personendaten kann der Betreiber diese mit folgenden nicht anonymisierten Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^art_53d-2]  abgleichen: a. Name und Vorname, b. Geburtsdatum, c. Adresse, d. Adressmutation (Neuzuzüger und Abmeldungen), e. BFS-Gemeindenummer, f. Geschlecht, g. AHV-Versichertennummer, h. Vitalstatus.
 
@@ -459,7 +462,7 @@ Datenschutz Soweit dieses Gesetz keine besonderen Bestimmungen über den Datensc
 
 #### § 53e[^art_53e-1] <a id="art-53e"></a>
 
-Datenübermittlung an das kantonale Krebsregister Ärztinnen und Ärzte, Spitalärztinnen und Spitalärzte sowie deren Hilfspersonen, Institute der Pathologie und medizinische Laboratorien, die nach der Bewilligung gemäss Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches berechtigt sind, dem kantonalen Krebsregister nicht anonymisierte Daten weiterzugeben, haben die betroffenen Patientinnen und Patienten vor der Weitergabe der Daten über ihr Recht, die Weitergabe an das kantonale Krebsregister zu untersagen, aufzuklären. Untersagen diese die Weitergabe nicht, dürfen jene die Daten nach § 53d Absatz 1 dem kantonalen Krebsregister weitergeben.
+Datenübermittlung an das kantonale Krebsregister Ärztinnen und Ärzte, Spitalärztinnen und Spitalärzte sowie deren Hilfspersonen, Institute der Pathologie und medizinische Laboratorien, die nach der Bewilligung gemäss Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches berechtigt sind, dem kantonalen Krebsregister nicht anonymisierte Daten weiterzugeben, haben die betroffenen Patientinnen und Patienten vor der Weitergabe der Daten über ihr Recht, die Weitergabe an das kantonale Krebsregister zu untersagen, aufzuklären. Untersagen diese die Weitergabe nicht, dürfen jene die Daten nach § 53d Absatz 1 dem kantonalen Krebsregister weitergeben. 18
 
 [^art_53e-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
@@ -469,7 +472,7 @@ Datenübermittlung an das kantonale Krebsregister Ärztinnen und Ärzte, Spital�
 
 <sup>2</sup> Er hat sicherzustellen, dass in den auf den gesammelten Personendaten basierenden Publikationen keine Identifizierung der betroffenen Personen möglich ist.
 
-<sup>3</sup> Die Weitergabe von anonymisierten Personendaten an öffentliche Statistikstellen und Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 2006[^art_53f-2] . 18
+<sup>3</sup> Die Weitergabe von anonymisierten Personendaten an öffentliche Statistikstellen und Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 2006[^art_53f-2] .
 
 [^art_53f-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 [^art_53f-2]: SRL Nr. 28a
@@ -482,19 +485,19 @@ Datenübermittlung an das kantonale Krebsregister Ärztinnen und Ärzte, Spital�
 
 [^art_53g-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
-### 2. E-Health-Modellversuche[^2_e_health_modellversuche31-1]
+### 2. E-Health-Modellversuche[^2_e_health_modellversuche33-1]
 
-[^2_e_health_modellversuche31-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+[^2_e_health_modellversuche33-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
 #### § 53h[^art_53h-1] <a id="art-53h"></a>
 
-<sup>1</sup> Der Kanton kann zur Erprobung von elektronischen Gesundheitsdiensten (E-Health- Diensten) Modellversuche durchführen. Diese können eine erweiterte Nutzung der Versichertenkarte in der obligatorischen Krankenpflegeversicherung über den Zweck von Artikel 42a Absatz 2 und die Nutzungsmöglichkeiten nach Artikel 42a Absatz 4 des Bundesgesetzes über die Krankenversicherung[^art_53h-2]  hinaus beinhalten.
+<sup>1</sup> Der Kanton kann zur Erprobung von elektronischen Gesundheitsdiensten (E-Health- Diensten) Modellversuche durchführen. Diese können eine erweiterte Nutzung der Versichertenkarte in der obligatorischen Krankenpflegeversicherung über den Zweck von Artikel 42a Absatz 2 und die Nutzungsmöglichkeiten nach Artikel 42a Absatz 4 des Bundesgesetzes über die Krankenversicherung[^art_53h-2]  hinaus beinhalten. 19
 
 <sup>2</sup> Für Modellversuche darf die AHV-Versichertennummer systematisch verwendet werden.
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere der einzelnen Modellversuche jeweils durch Verordnung. Insbesondere: a. legt er den Rahmen, den Zweck und die zeitliche Befristung des Modellversuchs fest, b. bezeichnet er die für die Durchführung des Modellversuchs zuständige kantonale Behörde, c. gewährleistet er, dass die Versuchsteilnehmerinnen und -teilnehmer freiwillig teilnehmen, d. legt er die im Rahmen des Modellversuchs bearbeiteten Daten fest, e. regelt er die Zugriffsrechte auf Personendaten, f. stellt er die Evaluation des Modellversuchs sicher.
 
-<sup>4</sup> Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990[^art_53h-3]  sind einzuhalten. 19
+<sup>4</sup> Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990[^art_53h-3]  sind einzuhalten.
 
 [^art_53h-1]: Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 [^art_53h-2]: SR 832.10
@@ -516,7 +519,7 @@ Datenübermittlung an das kantonale Krebsregister Ärztinnen und Ärzte, Spital�
 
 #### § 55 <a id="art-55"></a>
 
-Begriff Als Heilmittel gelten die Arzneimittel, einschliesslich Blut und Blutprodukte, sowie die Medizinprodukte.
+Begriff Als Heilmittel gelten die Arzneimittel, einschliesslich Blut und Blutprodukte, sowie die Medizinprodukte. 20
 
 #### § 56 Verkehr mit Heilmitteln <a id="art-56"></a>
 
@@ -524,7 +527,7 @@ Begriff Als Heilmittel gelten die Arzneimittel, einschliesslich Blut und Blutpro
 
 <sup>2</sup> Für die Herstellung, das Inverkehrbringen und das Zulassungsverfahren, die Ein- und Ausfuhr und den Handel im Ausland, den Vertrieb, die Verschreibung und Abgabe, die Werbung und die Preisvergleiche, die klinischen Versuche mit Heilmitteln an Menschen sowie die Marktüberwachung und die Durchführung von Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 2000[^art_56-1]  sowie der Pharmakopöe.
 
-<sup>3</sup> Im Zusammenhang mit der Ein- und Ausfuhr von Betäubungsmitteln durch kranke Reisende darf der Kantonsarzt oder die Kantonsärztin besonders schützenswerte Personendaten bearbeiten, soweit dies aufgrund internationaler Abkommen notwendig ist.[^art_56-2] 20
+<sup>3</sup> Im Zusammenhang mit der Ein- und Ausfuhr von Betäubungsmitteln durch kranke Reisende darf der Kantonsarzt oder die Kantonsärztin besonders schützenswerte Personendaten bearbeiten, soweit dies aufgrund internationaler Abkommen notwendig ist.[^art_56-2]
 
 [^art_56-1]: SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_56-2]: Eingefügt durch Änderung des Datenschutzgesetzes vom 18. Juni 2007 (G 2007 309), in Kraft seit dem 1. Januar 2008. 
@@ -543,7 +546,7 @@ Begriff Als Heilmittel gelten die Arzneimittel, einschliesslich Blut und Blutpro
 
 <sup>2</sup> Die zuständige Behörde erteilt die Bewilligung[^art_58-1] a. an eidgenössisch diplomierte Drogistinnen und Drogisten zur Abgabe aller nicht verschreibungspflichtigen Arzneimittel gemäss Artikel 25 Absatz 4 des Heilmittelgesetzes, b. an Personen, die Arzneimittel nach Formula magistralis, nach Formula officinalis oder nach eigener Formel gemäss Artikel 9 Absatz 2a, b und c des Heilmittelgesetzes herstellen.
 
-<sup>3</sup> Voraussetzungen und Umfang der Bewilligungen gemäss Absatz 2 richten sich nach der Heilmittelgesetzgebung des Bundes.
+<sup>3</sup> Voraussetzungen und Umfang der Bewilligungen gemäss Absatz 2 richten sich nach der Heilmittelgesetzgebung des Bundes. 21
 
 [^art_58-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -553,7 +556,7 @@ Begriff Als Heilmittel gelten die Arzneimittel, einschliesslich Blut und Blutpro
 
 <sup>1</sup> Das Bestattungswesen ist Aufgabe der Gemeinden.
 
-<sup>2</sup> Der Regierungsrat regelt das Nähere durch Verordnung, namentlich die Leichenschau, die Bestattungsarten sowie die Aufsicht über die Friedhöfe und deren Anlage. 21
+<sup>2</sup> Der Regierungsrat regelt das Nähere durch Verordnung, namentlich die Leichenschau, die Bestattungsarten sowie die Aufsicht über die Friedhöfe und deren Anlage.
 
 ## X. Schlussbestimmungen
 
@@ -567,13 +570,13 @@ Begriff Als Heilmittel gelten die Arzneimittel, einschliesslich Blut und Blutpro
 
 ### § 61 <a id="art-61"></a>
 
-Strafbestimmungen Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31 Absätze 1 und 4, 32 Absätze 1 und 2, 37, 42, 43, 47, 48 oder 58 Absatz 2 dieses Gesetzes oder die entsprechenden Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+Strafbestimmungen Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31 Absätze 1 und 4, 32 Absätze 1 und 2, 37, 42, 43, 47, 48 oder 58 Absatz 2 dieses Gesetzes oder die entsprechenden Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. 22
 
 ### § 62 Aufhebung von Erlassen <a id="art-62"></a>
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben: a. Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981[^art_62-1]  mit Ausnahme der §§ 62–66 sowie § 74, b. Gesetz über die Schulzahnpflege vom 15. Mai 1946[^art_62-2] .
 
-<sup>2</sup> Bis zum Erlass neuer Verordnungen bleiben die bisherigen in Kraft, soweit sie mit diesem Gesetz und mit der Bundesgesetzgebung nicht im Widerspruch stehen. 22
+<sup>2</sup> Bis zum Erlass neuer Verordnungen bleiben die bisherigen in Kraft, soweit sie mit diesem Gesetz und mit der Bundesgesetzgebung nicht im Widerspruch stehen.
 
 [^art_62-1]: G 1982 165 (SRL Nr. 800)
 [^art_62-2]: G XIII 233 (SRL Nr. 546)
@@ -596,7 +599,7 @@ d. Gesetz über die Gymnasialbildung vom 12. Februar 2001[^art_63-5] § 7 Absät
 
 - b. schulärztliche und schulzahnärztliche Dienste (mit Prophylaxe),
 
-<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005[^art_63-6] . Der Regierungsrat regelt soweit nötig die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
+<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005[^art_63-6] . Der Regierungsrat regelt soweit nötig die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen. 23
 
 [^art_63-1]: SRL Nr. 305
 [^art_63-2]: SRL Nr. 400
@@ -609,7 +612,7 @@ d. Gesetz über die Gymnasialbildung vom 12. Februar 2001[^art_63-5] § 7 Absät
 
 <sup>1</sup> Ist ein Beruf im Gesundheitswesen nach diesem Gesetz nicht mehr bewilligungspflichtig, erlischt die erteilte Bewilligung mit dem Inkrafttreten dieses Gesetzes.
 
-<sup>2</sup> Ist er nach wie vor bewilligungspflichtig, bleibt die vor dem Inkrafttreten dieses Gesetzes erteilte Bewilligung gültig. 23
+<sup>2</sup> Ist er nach wie vor bewilligungspflichtig, bleibt die vor dem Inkrafttreten dieses Gesetzes erteilte Bewilligung gültig.
 
 ### § 65 Inkrafttreten <a id="art-65"></a>
 
