@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [742.115](742.115%20Regierungsratsbeschluss%20betreffend%20die%20Liste%20der%20Heime%20f%C3%BCr%20die%20Pflege%E2%80%A6%20%28Pflegeheimliste%29.md) | Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von Langzeitpatientinnen und -patienten | Pflegeheimliste | 1996-01-01 | 2011-01-01 |
 | [742.12](742.12%20Einf%C3%BChrungsverordnung%20betreffend%20die%20Kosten%C3%BCbernahme%20bei%20ausserkantonaler%20Hospitalisation.md) | Einführungsverordnung betreffend die Kostenübernahme bei ausserkantonaler Hospitalisation |  | 2001-01-01 | 2001-01-01 |
 | [742.13](742.13%20Landratsbeschluss%20%C3%BCber%20die%20Festsetzung%20des%20kantonalen%20Anteils%20an%20die%20Abgeltung%20der%20Leistungen%E2%80%A6.md) | Landratsbeschluss über die Festsetzung des kantonalen Anteils an die Abgeltung der Leistungen der Akut- und Übergangspflege für die Jahre 2011 und 2012 |  | 2011-01-01 | 2011-01-01 |
+| [742.14](742.14%20Landratsbeschluss%20%C3%BCber%20die%20Festsetzung%20des%20kantonalen%20Anteils%20an%20die%20Finanzierung%20der%20station%C3%A4ren%E2%80%A6.md) | Landratsbeschluss über die Festsetzung des kantonalen Anteils an die Finanzierung der stationären Leistungen |  | 2012-01-01 | 2012-01-01 |
 | [742.141](742.141%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Einwohnergemeinde%20Seelisberg%20betreffend%20Abgeltung%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Einwohnergemeinde Seelisberg betreffend Abgeltung von Pflegeleistungen |  | 2011-01-01 | 2011-01-01 |
 | [742.142](742.142%20Regierungsratsbeschluss%20%C3%BCber%20den%20vorl%C3%A4ufigen%20Tarif%20f%C3%BCr%20das%20Jahr%202012%20des%20Geburtshauses%20arco%E2%80%A6.md) | Regierungsratsbeschluss über den vorläufigen Tarif für das Jahr 2012 des Geburtshauses arco für die stationäre Behandlung im Rahmen der obligatorischen Krankenpflegversicherung |  | 2012-01-01 | 2012-01-01 |
 | [742.143](742.143%20Regierungsratsbeschluss%20%C3%BCber%20den%20vorl%C3%A4ufigen%20Tarif%20f%C3%BCr%20das%20Jahr%202012%20des%20Kantonsspitals%20Nidwalden%E2%80%A6.md) | Regierungsratsbeschluss über den vorläufigen Tarif für das Jahr 2012 des Kantonsspitals Nidwalden für die stationäre Behandlung im Rahmen der obligatorischen Krankenpflegeversicherung |  | 2012-01-01 | 2012-01-01 |
