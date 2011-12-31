@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,3 @@
 | [III B/1/3](III%20B-1-3%20Beschluss%20betreffend%20die%20Aufbewahrung%20und%20Verwaltung%20der%20Sparhefte%20bevormundeter%20Personen.md) | Beschluss betreffend die Aufbewahrung und Verwaltung der Sparhefte bevormundeter Personen |  | 1915-05-19 | 1915-05-19 |
 | [III B/1/4](III%20B-1-4%20Vollziehungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 1987-10-01 | 2009-12-01 |
 | [III B/1/5](III%20B-1-5%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Zivilgesetzbuch%20und%20zum%20Vollziehungsgesetz%20zum%20Bundesgesetz%E2%80%A6.md) | Verordnung zum Einführungsgesetz zum Zivilgesetzbuch und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland | VO EG ZGB und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland | 1988-01-01 | 2006-05-07 |
-| [III B/1/7](III%20B-1-7%20Vollziehungsverordnung%20%C3%BCber%20die%20Ver%C3%B6ffentlichung%20der%20Eigentums%C3%BCbertragungen%20von%20Grundst%C3%BCcken.md) | Vollziehungsverordnung über die Veröffentlichung der Eigentumsübertragungen von Grundstücken |  | 1994-01-01 | 1994-01-01 |
