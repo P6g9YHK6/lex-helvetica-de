@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2011-08-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -13,16 +13,17 @@ source_format: "pdf"
 
 # Nr. 75 Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste 
 
-## vom 17. Juni 2005 * (Stand 1. August 2011)
+## vom 17. Juni 2005* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1, 32, 33, 34, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_17_juni_2005_stand_1_august_2011-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^vom_17_juni_2005_stand_1_august_2011-2] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_17_juni_2005_stand_1_januar_2012-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^vom_17_juni_2005_stand_1_januar_2012-2],[^vom_17_juni_2005_stand_1_januar_2012-3] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_17_juni_2005_stand_1_august_2011-1]: SRL Nr. 51
-[^vom_17_juni_2005_stand_1_august_2011-2]: SRL Nr. 74
+[^vom_17_juni_2005_stand_1_januar_2012-1]: SRL Nr. 51
+[^vom_17_juni_2005_stand_1_januar_2012-2]: SRL Nr. 74
+[^vom_17_juni_2005_stand_1_januar_2012-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
 
 ## I. Allgemeines
 
@@ -32,15 +33,28 @@ beschliesst:
 
 <sup>2</sup> Sie gilt für die Fachpersonen der schulischen Dienste sinngemäss.
 
-### § 2 <a id="art-2"></a>
+### § 2[^art_2-1] <a id="art-2"></a>
 
-Rechtsverweis Auf das öffentlich-rechtliche Arbeitsverhältnis der Lehrpersonen sind insbesondere die folgenden Bestimmungen der Besoldungsverordnung für das Staatspersonal[^art_2-1]  anzuwenden: 2
+Rechtsverweis Auf das öffentlich-rechtliche Arbeitsverhältnis der Lehrpersonen sind die folgenden Bestimmungen der Besoldungsverordnung für das Staatspersonal[^art_2-2]  anzuwenden: 2
 
-[^art_2-1]: SRL Nr. 73a
+[^art_2-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329).
+[^art_2-2]: SRL Nr. 73a
+
+### § 3 <a id="art-3"></a>
+
+über die Lohnauszahlung und die Abrechnungen,
 
 ### § 5 <a id="art-5"></a>
 
 über den anteilmässigen Besoldungsanspruch,
+
+### § 11 <a id="art-11"></a>
+
+über die strukturellen Lohnanpassungen,
+
+### § 13a <a id="art-13a"></a>
+
+über die ausserordentliche Zulage zur Gewinnung oder Erhaltung, § 14 Abs. 1a und 2 über die Leistungszulage (besonders anforderungs- und erfolgreiche Projektarbeit),
 
 ### § 15 <a id="art-15"></a>
 
@@ -74,17 +88,15 @@ Rechtsverweis Auf das öffentlich-rechtliche Arbeitsverhältnis der Lehrpersonen
 
 über die Abtretung und Verpfändung von Besoldungsforderungen.
 
-### § 3 Anpassung der Löhne zur Erhaltung der Kaufkraft <a id="art-3"></a>
+### § 3[^art_3-1] <a id="art-3-2"></a>
 
-<sup>1</sup> Der Regierungsrat beschliesst gemäss § 32 Absatz 5 des Personalgesetzes[^art_3-1]  über die allgemeine Anpassung der Löhne zur Erhaltung der Kaufkraft mit Wirkung auf den 1. Januar. Die Anpassung erfolgt unter Berücksichtigung des Landesindexes der Konsumentenpreise, Stand Ende des Monats November.
+Generelle Lohnanpassung Die vom Regierungsrat beschlossene generelle Lohnanpassung erfolgt auf den 1. März eines Kalenderjahres.
 
-<sup>2</sup> Die abrechnungspflichtigen Stundenlöhne für Arbeitsleistungen im Monat Dezember des Vorjahres werden zur Erhaltung der Kaufkraft auf den 1. Januar angepasst.
+[^art_3-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329).
 
-[^art_3-1]: SRL Nr. 51
+### § 4[^art_4-1] <a id="art-4"></a>
 
-### § 4 <a id="art-4"></a>
-
-Zahlungen Die Zahlungen durch das Gemeinwesen erfolgen bargeldlos, nachschüssig und auf folgende Zeitpunkte: a. Besoldungen und Sozialzulagen, für die keine Abrechnungspflicht besteht: spätestens auf den 25. jedes Monats, b. Besoldungen einschliesslich Sozialzulagen, Vergütungen und Spesen, für die eine Abrechnungspflicht besteht: am Ende des Monats, der auf den abrechnungspflichtigen Monat folgt, c. Dienstaltersgeschenke, die in Geld ausgerichtet werden: mit der Besoldung des Monats, in den das Dienstjubiläum fällt, d. Zusatzlektionen, die nicht kompensiert werden können: mit der Julibesoldung.
+[^art_4-1]: Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
 
 ## II. Besoldungen
 
@@ -92,9 +104,9 @@ Zahlungen Die Zahlungen durch das Gemeinwesen erfolgen bargeldlos, nachschüssig
 
 <sup>1</sup> Die beruflichen Tätigkeiten (Funktionen) werden gemäss Anhang 1 zu dieser Verordnung Funktionsgruppen und Lohnklassen zugeordnet.
 
-<sup>2</sup> Anhang 1 zu dieser Verordnung enthält auch eine Umschreibung der Funktionen. 3
+<sup>2</sup> Anhang 1 zu dieser Verordnung enthält auch eine Umschreibung der Funktionen.
 
-<sup>3</sup> Die Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in Anhang 1 zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von § 6 festgelegt.[^art_5-1]
+<sup>3</sup> Die Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in Anhang 1 zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von § 6 festgelegt.[^art_5-1] 3
 
 [^art_5-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 
@@ -117,21 +129,24 @@ Zahlungen Die Zahlungen durch das Gemeinwesen erfolgen bargeldlos, nachschüssig
 
 ### § 7 Lohnstufen und Lohnstufenänderungen <a id="art-7"></a>
 
-<sup>1</sup> Jede Lohnklasse wird in 27 Lohnstufen eingeteilt. Der Lohnanstieg verläuft degressiv. 4
+<sup>1</sup> Jede Lohnklasse wird in 27 Lohnstufen eingeteilt. Der Lohnanstieg verläuft degressiv.
 
-<sup>2</sup> Lohnstufenänderungen innerhalb der Lohnklasse erfolgen nach jährlichen Vorgaben des Regierungsrates. Jedes Jahr erfolgt in der Regel ein Anstieg um eine Lohnstufe. Vorbehalten bleibt § 8.
+<sup>2</sup> Lohnstufenänderungen innerhalb der Lohnklasse erfolgen nach jährlichen Vorgaben des Regierungsrates. Jedes Jahr erfolgt in der Regel ein Anstieg um eine Lohnstufe. Vorbehalten bleibt § 8. 4
 
 <sup>3</sup> Erfüllt die Lehrperson die in der Funktionsumschreibung umschriebenen Anforderungen nicht, verfügt die zuständige Behörde den Lohnstufenstillstand.
 
-<sup>4</sup> Der Lohnanstieg erfolgt auf Beginn des Schul- beziehungsweise Studienjahres.[^art_7-1]
+<sup>4</sup> Der Lohnstufenanstieg erfolgt auf Beginn des Schul- beziehungsweise Studienjahres.[^art_7-1]
 
-[^art_7-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
+[^art_7-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329).
 
-### § 8 Lohnstufenkorrekturen <a id="art-8"></a>
+### § 8 Aussetzung des Besoldungsanstiegs[^art_8-1] <a id="art-8"></a>
 
-<sup>1</sup> Aufgrund der Arbeitsmarktlage kann der Regierungsrat für alle oder bestimmte Gruppen von Lehrpersonen generelle Lohnstufenkorrekturen festlegen.
+<sup>1</sup> …[^art_8-2]
 
 <sup>2</sup> Erfordert es die Finanzlage des Kantons, kann der Regierungsrat den Besoldungsanstieg durch Beschluss jeweils für ein Schuljahr aussetzen.
+
+[^art_8-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329).
+[^art_8-2]: Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
 
 ### § 9 Funktionszulagen <a id="art-9"></a>
 
@@ -147,9 +162,7 @@ Zahlungen Die Zahlungen durch das Gemeinwesen erfolgen bargeldlos, nachschüssig
 
 <sup>1</sup> Ein Stellvertretungsauftrag ist ein Einsatz für eine an der Arbeitsleistung verhinderte Lehrperson. Bei Stellvertretungsaufträgen, die bis zu vier Monate dauern, richtet sich die Einreihung nach den Absätzen 2 und 3. Bei Stellvertretungsaufträgen, die länger als vier Monate dauern, richtet sich die Einreihung nach § 6.
 
-<sup>2</sup> Stellvertreterinnen und Stellvertreter mit entsprechendem Lehrdiplom oder der Funktion entsprechender Ausbildung werden eine Lohnklasse, Stellvertreterinnen und Stellvertreter, die über ein Lehrdiplom, aber nicht über die Ausbildung gemäss Funktionsumschreibung verfügen, sowie Stellvertreterinnen und Stellvertreter ohne Lehrdiplom, aber mit Master-Diplom für die entsprechende Funktion drei Lohnklassen, solche mit Bache- 5
-
-lor-Diplom für ihre Funktion vier Lohnklassen unterhalb der Klasse der entsprechenden Funktion eingereiht.[^art_10-1]
+<sup>2</sup> Stellvertreterinnen und Stellvertreter mit entsprechendem Lehrdiplom oder der Funktion entsprechender Ausbildung werden eine Lohnklasse, Stellvertreterinnen und Stellvertreter, die über ein Lehrdiplom, aber nicht über die Ausbildung gemäss Funktionsumschreibung verfügen, sowie Stellvertreterinnen und Stellvertreter ohne Lehrdiplom, aber mit Master-Diplom für die entsprechende Funktion drei Lohnklassen, solche mit Bachelor-Diplom für ihre Funktion vier Lohnklassen unterhalb der Klasse der entsprechenden Funktion eingereiht.[^art_10-1] 5
 
 <sup>3</sup> Stellvertreterinnen und Stellvertreter ohne Lehrdiplom und ohne Fachausbildung für ihre Funktion werden fünf Lohnklassen unterhalb der Klasse der entsprechenden Funktion eingereiht.[^art_10-2]
 
@@ -158,7 +171,7 @@ lor-Diplom für ihre Funktion vier Lohnklassen unterhalb der Klasse der entsprec
 [^art_10-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 [^art_10-2]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 
-### § 11 <a id="art-11"></a>
+### § 11 <a id="art-11-2"></a>
 
 Dienstjahre Ab 1. Januar 1990 gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes beim gleichen Gemeinwesen. Die Dienstjahre als Lehrperson im Sinn von § 1 der Personalverordnung[^art_11-1]  gelten für die Berechnung des Dienstaltersgeschenkes als Dienstzeit beim Kanton. Bei der Begründung eines Arbeitsverhältnisses einer Lehrperson werden die beim Kanton als Angestellte oder Angestellter geleisteten Dienstjahre angerechnet.
 
@@ -178,9 +191,7 @@ Dienstjahre Ab 1. Januar 1990 gelten als Dienstjahre zwölf Monate öffentlich-r
 
 ### § 13 Abweichung von den Lohnminima <a id="art-13"></a>
 
-<sup>1</sup> Gestützt auf § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste werden die Lohnminima wie folgt festgesetzt: a. im Schuljahr 2006/2007: minus 4,91 Prozent, 6
-
-b. im Schuljahr 2007/2008: minus 2,46 Prozent, c. ab Schuljahr 2008/2009 gelten die Lohnminima gemäss der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste.
+<sup>1</sup> Gestützt auf § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste werden die Lohnminima wie folgt festgesetzt: a. im Schuljahr 2006/2007: minus 4,91 Prozent, b. im Schuljahr 2007/2008: minus 2,46 Prozent, c. ab Schuljahr 2008/2009 gelten die Lohnminima gemäss der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste. 6
 
 <sup>2</sup> Diese Lohnminima sind bei der Überführung der Lehrpersonen und der Fachpersonen der schulischen Dienste in das neue Besoldungsrecht sowie bei Neueinreihungen zu beachten.
 
@@ -901,18 +912,18 @@ Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter: Bei Stellvert
 
 [^a_volksschulen-1]: Gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229), wurde die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Personal» ersetzt. 
 
-## B. Kantonale Schulen
+## B. Kantonale Schulen[^b_kantonale_schulen50-1]
 
 Die Funktionszulagen betragen für:
 
-| Sonderfunktionen an Kantonsschulen | pro Klasse und Jahr | Fr. 1350.–[^b_kantonale_schulen-1] |
+| Sonderfunktionen an Kantonsschulen | pro Klasse und Jahr | Fr. 1410.– |
 |---|---|---|
-| Sonderfunktionen an Berufsfachschulen | pro Klasse und Jahr | Fr.   675.– |
+| Sonderfunktionen an Berufsfachschulen | pro Klasse und Jahr | Fr.   705.– |
 
 Die Schulleitung ist für die Verwendung dieser Mittel verantwortlich. Es sind darin alle schulbezogenen Funktionszulagen für Sonderfunktionen enthalten.
 
-Diese Funktionszulagen entsprechen einem Indexstand von 102,8 Punkten (November 2003) gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100 Punkte).
+Der Wert dieser Funktionszulagen entspricht dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen der gewährten generellen Lohnanpassungen.
 
 Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter: Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht zugemutet werden kann. Die Dienststelle Personal erlässt Weisungen.
 
-[^b_kantonale_schulen-1]: Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 175).
+[^b_kantonale_schulen50-1]: Fassung von Abschnitt B gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
