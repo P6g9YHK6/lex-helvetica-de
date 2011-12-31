@@ -17,5 +17,5 @@
 | [VI C/1/5/1](VI%20C-1-5-1%20Beschluss%20%C3%BCber%20die%20H%C3%B6he%20der%20Bezugsprovision%20bei%20der%20Quellensteuer.md) | Beschluss über die Höhe der Bezugsprovision bei der Quellensteuer |  | 2004-07-01 | 2004-07-01 |
 | [VI C/1/5/2](VI%20C-1-5-2%20Quellensteuertarife.md) | Quellensteuertarife |  | 1800-01-01 | 1998-07-01 |
 | [VI C/1/6](VI%20C-1-6%20Verordnung%20%C3%BCber%20den%20Abzug%20der%20Kosten%20von%20Liegenschaften%E2%80%A6%20%28Liegenschaftskostenverordnung%2C%20KLKV%29.md) | Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens | Liegenschaftskostenverordnung, KLKV | 2002-01-01 | 2010-01-01 |
-| [VI C/1/7](VI%20C-1-7%20Verordnung%20%C3%BCber%20den%20Steuerbezug%20%28Steuerbezugsverordnung%2C%20StBV%29.md) | Verordnung über den Steuerbezug | Steuerbezugsverordnung, StBV | 2001-01-01 | 2001-01-01 |
+| [VI C/1/7](VI%20C-1-7%20Verordnung%20%C3%BCber%20den%20Steuerbezug%20%28Steuerbezugsverordnung%2C%20StBV%29.md) | Verordnung über den Steuerbezug | Steuerbezugsverordnung, StBV | 2001-01-01 | 2012-01-01 |
 | [VI C/1/9](VI%20C-1-9%20Reglement%20%C3%BCber%20Beitr%C3%A4ge%20aus%20dem%20Ausgleichsfonds%20f%C3%BCr%20Effizienzverbesserungen.md) | Reglement über Beiträge aus dem Ausgleichsfonds für Effizienzverbesserungen |  | 2001-04-01 | 2001-04-01 |
