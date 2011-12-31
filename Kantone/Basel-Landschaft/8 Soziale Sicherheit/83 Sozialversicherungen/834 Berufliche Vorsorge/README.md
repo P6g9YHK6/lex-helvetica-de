@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [834.24](834.24%20Verordnung%20%C3%BCber%20den%20Teuerungsausgleich%20auf%20BVK-Renten.md) | Verordnung über den Teuerungsausgleich auf BVK-Renten |  | 1997-01-01 | 2008-01-01 |
 | [834.27](834.27%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20fremde%20Vorsorgeeinrichtungen%20der%20Beamten%20und%20Angestellten.md) | Verordnung über Beiträge an fremde Vorsorgeeinrichtungen der Beamten und Angestellten |  | 1990-01-01 | 1990-01-01 |
 | [834.3](834.3%20Dekret%20%C3%BCber%20die%20berufliche%20Vorsorge%20f%C3%BCr%20Mitglieder%20des%20Regierungsrates%20und%20%C3%BCber%20die%20Lohnleistungen%E2%80%A6.md) | Dekret über die berufliche Vorsorge für Mitglieder des Regierungsrates und über die Lohnleistungen beim Ausscheiden aus dem Amt |  | 1990-01-01 | 1990-01-01 ([BL 2014.112](https://bl.clex.ch/api/de/change_documents/file_dictionaries/119/pdf_file)) |
+| [834.400](834.400%20Ordnung%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Ordnung über die berufliche Vorsorge |  | 2012-01-01 | 2012-01-01 ([BL 2020.125](https://bl.clex.ch/api/de/change_documents/file_dictionaries/742/pdf_file)) |
