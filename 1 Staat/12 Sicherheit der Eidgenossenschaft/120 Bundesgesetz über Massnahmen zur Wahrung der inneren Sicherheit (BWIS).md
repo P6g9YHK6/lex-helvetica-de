@@ -3,8 +3,8 @@ sr: "120"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20110101/de"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20120101/de"
+version_date: "2012-01-01"
 type: "Bundesgesetz"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (BWIS)
 
-vom 21. März 1997 (Stand am 1. Januar 2011)
+vom 21. März 1997 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -288,22 +288,24 @@ Die Kantone erstatten dem NDB unaufgefordert Meldung, wenn sie konkrete Gefährd
 
 ### Art. 19 Personenkreis <a id="art-19"></a>
 
-<sup>1</sup> Der Bundesrat kann Sicherheitsprüfungen vorsehen für Bedienstete des Bundes, Angehörige der Armee und Dritte, die an klassifizierten Projekten im Bereich der inneren oder der äusseren Sicherheit mitwirken, wenn sie bei ihrer Tätigkeit:
+<sup>1</sup> Der Bundesrat kann Sicherheitsprüfungen vorsehen für Bedienstete des Bundes, Angehörige der Armee und des Zivilschutzes sowie Dritte, die an klassifizierten Projekten im Bereich der inneren und äusseren Sicherheit mitwirken, wenn sie bei ihrer Tätigkeit:[^art_19personenkreis-1]
 
 - a. regelmässigen und weit reichenden Einblick in die Regierungstätigkeit oder in wichtige sicherheitspolitische Geschäfte haben und darauf Einfluss nehmen können;
 - b. regelmässig Zugang zu Geheimnissen der inneren oder der äusseren Sicherheit oder zu Informationen haben, deren Aufdeckung die Erfüllung wesentlicher Aufgaben des Bundes gefährden könnte;
-- c. als Angehörige der Armee Zugang zu klassifizierten Informationen, Materialien oder Anlagen haben;
+- c. [^art_19personenkreis-2] als Angehörige der Armee und des Zivilschutzes Zugang zu klassifizierten Informationen, Materialien oder Anlagen haben;
 - d. als Vertragspartner oder deren Mitarbeiter an klassifizierten Projekten des Bundes mitwirken oder aufgrund von Geheimschutzvereinbarungen überprüft werden müssen;
 - e. regelmässig Zugang zu besonders schützenswerten Personendaten haben, deren Offenbarung die Persönlichkeitsrechte der Betroffenen schwerwiegend beeinträchtigen könnte.
 
 <sup>2</sup> Die Kantone können für ihre Bediensteten, die unmittelbar bei Aufgaben des Bundes nach diesem Gesetz mitwirken, ebenfalls eine Sicherheitsprüfung durchführen. Sie können die Mitwirkung des NDB beanspruchen.
 
-<sup>3</sup> Die Sicherheitsprüfung wird durchgeführt, bevor das Amt oder die Funktion übertragen oder der Auftrag erteilt wird. Die zu prüfende Person muss der Durchführung der Prüfung zustimmen; vorbehalten bleibt Artikel 113 Absatz 1 Buchstabe d des Militärgesetzes vom 3. Februar 1995[^art_19personenkreis-1]. In besonderen Fällen kann der Bundesrat die periodische Wiederholung vorsehen.[^art_19personenkreis-2]
+<sup>3</sup> Die Sicherheitsprüfung wird durchgeführt, bevor das Amt oder die Funktion übertragen oder der Auftrag erteilt wird. Die zu prüfende Person muss der Durchführung der Prüfung zustimmen; vorbehalten bleibt Artikel 113 Absatz 1 Buchstabe d des Militärgesetzes vom 3. Februar 1995[^art_19personenkreis-3]. In besonderen Fällen kann der Bundesrat die periodische Wiederholung vorsehen.[^art_19personenkreis-4]
 
 <sup>4</sup> Der Bundesrat erlässt eine Liste der Ämter in der Bundesverwaltung und der Funktionen der Armee, für die eine Sicherheitsprüfung durchgeführt werden muss. Die Departementsvorsteher und der Bundeskanzler können in Ausnahmefällen Personen prüfen lassen, deren Amt oder Funktion noch nicht in der Liste aufgenommen ist, jedoch die Voraussetzungen nach Absatz 1 erfüllt.
 
-[^art_19personenkreis-1]: SR 510.10
-[^art_19personenkreis-2]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^art_19personenkreis-1]: Fassung gemäss Ziff. II 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5891; BBl 2010 6055).
+[^art_19personenkreis-2]: Fassung gemäss Ziff. II 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5891; BBl 2010 6055).
+[^art_19personenkreis-3]: SR 510.10
+[^art_19personenkreis-4]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
 
 ### Art. 20 Prüfungsinhalt <a id="art-20"></a>
 
