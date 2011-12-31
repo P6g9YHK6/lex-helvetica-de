@@ -4,25 +4,25 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
 source_format: "pdf"
 ---
 
-## Nr. 73a Besoldungsverordnung für das Staatspersonal 
+# Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. Januar 2011)
+## vom 24. September 2002* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 33, 34, 35 Absatz 1, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_januar_201-1] und § 3 der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 [^vom_24_september_2002_stand_1_januar_201-2] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_januar_201-1],[^vom_24_september_2002_stand_1_januar_201-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_januar_201-1]: G 2002 305 (SRL Nr. 51). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_januar_201-2]: G 2002 339 (SRL Nr. 73). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_januar_201-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_januar_201-2]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -36,111 +36,123 @@ Geltungsbereich
 
 [^art_1-1]: Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 
-### § 2 <a id="art-2"></a>
+### § 2[^art_2-1] <a id="art-2"></a>
 
 2
 
-1\. Januar. Die Anpassung erfolgt unter Berücksichtigung des Landesindexes der Konsumentenpreise, Stand Ende des Monats November.
+Lohnauszahlung und Abrechnungen
 
-<sup>2</sup> Die abrechnungspflichtigen Stundenlöhne für Arbeitsleistungen im Monat Dezember des Vorjahres werden zur Erhaltung der Kaufkraft auf den 1. Januar angepasst.
+<sup>1</sup> Der Jahreslohn wird in 13 gleichen Teilbeträgen ausbezahlt, zwei davon im Monat November.
 
-<sup>3</sup> Die zuständige Behörde legt die Lohnanpassung in der Regel auf den 1. Januar fest.
+<sup>2</sup> Werden der Lohn, die Vergütungen oder die Spesen aufgrund der tatsächlich entstandenen Aufwendungen berechnet, hat die oder der Angestellte die entsprechenden Abrechnungen und Belege nach den Weisungen der zuständigen Behörde spätestens ein Jahr nach der Aufwendung einzureichen.
 
-### Abrechnungen
+[^art_2-1]: Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
 
-### bleibt vor-
+### § 4[^art_4-1] <a id="art-4"></a>
 
-#### § 3 <a id="art-3"></a>
+[^art_4-1]: Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
 
-<sup>1</sup> Werden der Lohn, die Vergütungen oder die Spesen aufgrund der tatsächlich entstandenen Aufwendungen berechnet, hat die oder der Angestellte die entsprechenden Abrechnungen und Belege nach den Weisungen der zuständigen Behörde spätestens sechs Monate nach der Aufwendung einzureichen. § 17 der Personalverordnung[^art_3-1] behalten.
+### § 5 <a id="art-5"></a>
 
-<sup>2</sup> Die vorgesetzte Person prüft die Abrechnungen und leitet sie mit ihrem Antrag an die zuständige Behörde weiter.
+Anteilmässiger Besoldungsanspruch
 
-[^art_3-1]: G 2002 342 (SRL Nr. 52). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+<sup>1</sup> Ein anteilmässiger Besoldungsanspruch besteht, wenn a. eine Teilzeitarbeit geleistet wird, b. das Arbeitsverhältnis nicht während des ganzen Kalenderjahres besteht, c. die oder der Angestellte während eines Teils des Kalenderjahres einen unbesoldeten Urlaub bezieht.
 
-### Zahlungen
-
-### tens auf den 25. jedes Monats, folgenden Monats, Abrechnungspflicht besteht: am Ende des Monats, der auf den abrechnungspflichtigen Monat folgt,
-
-### nats, in den das Dienstjubiläum fällt.
-
-#### § 4 <a id="art-4"></a>
-
-Die Zahlungen durch das Gemeinwesen erfolgen bargeldlos, nachschüssig und auf folgende Zeitpunkte: a. Besoldungen und Sozialzulagen, für die keine Abrechnungspflicht besteht: spätes-
-
-b. Vergütungen, für die keine Abrechnungspflicht besteht: spätestens auf den 25. des
-
-c. Besoldungen einschliesslich Sozialzulagen, Vergütungen und Spesen, für die eine
-
-d. pauschale Vergütungen und pauschale Spesen: mindestens halbjährlich, e. 13. Monatsbesoldung: mit der Novemberbesoldung, f. Dienstaltersgeschenke, die in Geld ausgerichtet werden: mit der Besoldung des Mo-
-
-### 3
-
-#### § 5 <a id="art-5"></a>
-
-vervielfacht. Der Besoldungsanspruch bei Arbeitsverhinderung oder besoldetem Urlaub entspricht der durchschnittlich geleisteten Stundenzahl während der letzten zwölf Monate. Dies gilt sinngemäss auch für die Entschädigung nach Beendigung des Arbeitsverhältnisses.
+<sup>2</sup> Bei unregelmässiger, stundenweiser Beschäftigung wird die Besoldung auf einen Stundenlohn umgerechnet und mit der in der Abrechnungsperiode geleisteten Stundenzahl vervielfacht. Der Besoldungsanspruch bei Arbeitsverhinderung oder besoldetem Urlaub entspricht der durchschnittlich geleisteten Stundenzahl während der letzten zwölf Monate. Dies gilt sinngemäss auch für die Entschädigung nach Beendigung des Arbeitsverhältnisses.
 
 ## II. Besoldungen
 
-### erlässt Weisungen dazu.
+### § 6 <a id="art-6"></a>
 
-#### § 6 <a id="art-6"></a>
+3
 
-Zuordnung der beruflichen Tätigkeiten
+<sup>4</sup> Anhang 2 zu dieser Verordnung nennt die beruflichen Tätigkeiten der Funktionsgruppen Ia und Ib und enthält die Kriterien für die Einreihung im Einzelfall. Berufliche Tätigkeiten der Funktionsgruppen Ia und Ib, die Gruppen von Angestellten betreffen, deren Wahl durch ein gesetzgebendes Organ oder durch die Gerichte erfolgt, sind einer bestimmten Lohnklasse zugeordnet.<sup>7</sup>
 
-<sup>1</sup> Die beruflichen Tätigkeiten der Funktionsgruppen II und III werden durch die zuständige Behörde gemäss den in Anhang 1 zu dieser Verordnung enthaltenen Funktionsumschreibungen einer Funktion zugeordnet.
+<sup>5</sup> Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren berufliche Tätigkeit gemäss § 3 der Besoldungsordnung<sup>8</sup> nicht einer Lohnklasse zugeordnet ist.
 
-<sup>2</sup> Jede Funktion ist einer der 18 Lohnklassen zugeordnet.
+<sup>6</sup> Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal<sup>9</sup> erlässt Weisungen dazu.
 
-<sup>3</sup> Die Funktionen der Funktionsgruppen II und III sind nach den folgenden fünf Hauptkriterien bewertet: Fachkompetenz, Selbstkompetenz, Sozialkompetenz, Führungs- und Beratungskompetenz, Beanspruchungen und Arbeitsbedingungen.
+### § 7<sup>10</sup> <a id="art-710"></a>
 
-<sup>4</sup> Anhang 2 zu dieser Verordnung nennt die beruflichen Tätigkeiten der Funktionsgruppe I und enthält die Kriterien für die Einreihung im Einzelfall. Berufliche Tätigkeiten der Funktionsgruppe I, die Gruppen von Angestellten betreffen, deren Wahl durch ein gesetzgebendes Organ erfolgt, sind einer bestimmten Lohnklasse zugeordnet.
+Lohnband Für jede Lohnklasse besteht ein Lohnband, welches sich aus den folgenden drei Lohnanteilen ergibt: a. Der Funktionsanteil berücksichtigt die Grundanforderungen der Funktion. Er entspricht dem Mindestlohn der Lohnklasse. b. Der Erfahrungsanteil berücksichtigt die nutzbare Erfahrung der Angestellten. Er beträgt maximal 22,5 Prozent des Funktionsanteils. Es bestehen 15 degressiv zunehmende Erfahrungsstufen. In der Regel erhöht sich die nutzbare Erfahrung jedes Jahr um eine Stufe. Die Erhöhung erfolgt auf denselben Zeitpunkt wie die generelle und die individuelle Lohnanpassung. Funktionsanteil und Erfahrungsanteil ergeben addiert den unteren Rand des Lohnbandes. c. Der Leistungsanteil berücksichtigt die Leistung der Angestellten und ist wie folgt definiert: Der untere Rand des Lohnbandes gemäss Unterabsatz b entspricht dem 90-Prozent-Wert des Leistungsanteils, woraus sich der 100-Prozent-Wert als mittlerer Verlauf und der obere Rand des Lohnbandes bei 110 Prozent ergeben. Die Abweichung vom mittleren Verlauf beträgt höchstens +/–10 Prozent. Die Leistung der Angestellten wird gemäss den §§ 62 ff. der Personalverordnung<sup>11</sup> beurteilt.
 
-<sup>5</sup> Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren berufliche Tätigkeit gemäss § 3 der Besoldungsordnung nicht einer Lohnklasse zugeordnet ist.
+<sup>7</sup> <sup>Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).</sup>
 
-<sup>6</sup> Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal[^art_6-1]
+<sup>8</sup> <sup>SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.</sup>
 
-[^art_6-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
+<sup>9</sup> <sup>Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der</sup> Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
 
-#### § 7 <a id="art-7"></a>
+<sup>10</sup> <sup>Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).</sup>
 
-4
+<sup>11</sup> <sup>SRL Nr. 52</sup><sup>. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.</sup> 4
 
 ### Lohnfestlegung
 
-#### § 8 <a id="art-8"></a>
+#### § 7a[^art_7a-1] <a id="art-7a"></a>
 
-<sup>1</sup> Die zuständige Behörde legt bei der Begründung der Anstellung oder bei einer Funktionsänderung innerhalb der der Funktion zugeordneten Lohnklasse einen Lohn fest. Dieser richtet sich nach der Bewertung der für die Funktion nutzbaren Erfahrung aus bisherigen Tätigkeiten einerseits und der Leistungserwartung andererseits. Der interne Quervergleich und die Lage auf dem Arbeitsmarkt können ergänzend mitberücksichtigt werden.
+<sup>1</sup> Die zuständige Behörde legt den Lohn innerhalb des Lohnbandes fest. Die Höhe des Lohnes richtet sich grundsätzlich nach a. der Lohnklasse, der die ausgeübte Funktion zugewiesen ist, b. der nutzbaren Erfahrung und der Leistung der oder des Angestellten, c. den bewilligten Mitteln.
 
-<sup>2</sup> Die berufliche und ausserberufliche Erfahrung wird für die Festlegung des Lohns angemessen berücksichtigt, soweit sie für die Funktion von Bedeutung ist. Berücksichtigt werden insbesondere: a. berufliche Erfahrung aus gleicher oder ähnlicher Funktion, b. frühere berufliche Erfahrung bei Wiedereinstieg in den Beruf, c. ausserberufliche Erfahrung wie namentlich aus Familienarbeit oder Freiwilligenarbeit.
+<sup>2</sup> Interne Quervergleiche und die Lage auf dem Arbeitsmarkt können ergänzend berücksichtigt werden.
 
-<sup>3</sup> Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre in Lohnklassen unterhalb der für die Funktion vorgesehenen Lohnklasse eingereiht werden.[^art_8-1]
+<sup>3</sup> Angestellte, die mit einer Lohnfestlegung nicht einverstanden sind, können innert 20 Tagen seit der Mitteilung schriftlich ein Gespräch mit der zuständigen Behörde verlangen. Die zuständige Behörde begründet die Lohnfestlegung in der Regel mündlich. Führt das Gespräch zu keiner Einigung, kann die oder der Angestellte die schriftliche Ausfertigung des Entscheides verlangen.
 
-[^art_8-1]: Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 415).
+[^art_7a-1]: Eingefügt durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
-### Überprüfung der Lohnfestlegung
+### Erstmalige Einreihung in das Lohnsystem
 
-#### § 9 <a id="art-9"></a>
+#### § 8[^art_8-1] <a id="art-8"></a>
 
-Spätestens nach zwölf Monaten ist die Lohnfestlegung gemäss § 8 nach Durchführung eines Beurteilungs- und Fördergesprächs zu überprüfen und allenfalls anzupassen.
+<sup>1</sup> Die zuständige Behörde legt den Lohn zu Beginn des Arbeitsverhältnisses aufgrund der Kriterien gemäss § 7a fest, wobei an die Stelle der gemessenen Leistung die Leistungserwartung tritt.
 
-### Beurteilungswerte
+<sup>2</sup> Die berufliche und die ausserberufliche Erfahrung werden berücksichtigt, soweit sie für die Funktion nutzbar sind. Berücksichtigt werden insbesondere a. berufliche Erfahrung aus gleicher oder ähnlicher Funktion, b. frühere berufliche Erfahrung bei Wiedereinstieg in den Beruf, c. ausserberufliche Erfahrung wie namentlich aus Familienarbeit oder Freiwilligenarbeit.
 
-#### § 10 <a id="art-10"></a>
+<sup>3</sup> Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre in Lohnklassen unterhalb der für die Funktion vorgesehenen Lohnklasse eingereiht werden.
 
-Im Rahmen des Beurteilungs- und Fördergesprächs werden die Entwicklung der persönlichen Leistung, die Zielerreichung und das Verhalten bewertet. Das Gesamtergebnis wird in einem der Werte festgehalten, welche in Weisungen der obersten Verwaltungsbehörde eines Gemeinwesens festgelegt sind.
+[^art_8-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
 ### 5
 
-#### § 11 <a id="art-11"></a>
+#### § 9[^art_9-1] <a id="art-9"></a>
 
-#### § 12 <a id="art-12"></a>
+[^art_9-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
-Überprüfung der Lohnveränderung
+### Lohnanpassungen
 
-<sup>1</sup> Angestellte, die mit der mitgeteilten Lohnveränderung gemäss § 11 Absatz 1 nicht einverstanden sind, können innert 20 Tagen seit der Mitteilung mit schriftlichem Gesuch ein Gespräch bei der zuständigen Behörde verlangen. Im Gespräch hat die zuständige Behörde die Gründe für die Lohnveränderung darzulegen.
+#### § 10[^art_10-1] <a id="art-10"></a>
 
-<sup>2</sup> Der oder die Angestellte kann, sofern das Gespräch nicht zu einer Einigung führt, die schriftliche Ausfertigung des Entscheides verlangen.
+<sup>1</sup> Der Lohn der Angestellten kann angepasst werden: a. durch eine vom Regierungsrat beschlossene generelle Lohnanpassung, b. durch strukturelle Lohnanpassungen und c. durch individuelle Lohnanpassungen.
+
+<sup>2</sup> Lohnerhöhungen werden im Rahmen der vom Regierungsrat bewilligten Mittel gewährt. Generelle und individuelle Lohnanpassungen treten mit Wirkung auf den 1. März in Kraft.
+
+[^art_10-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+
+### Strukturelle Lohnanpassungen
+
+#### § 11[^art_11-1] <a id="art-11"></a>
+
+<sup>1</sup> Strukturelle Lohnanpassungen sind Lohnanpassungen, die der Regierungsrat für bestimmte Gruppen von Angestellten im Rahmen des geltenden Rechts anordnet.
+
+<sup>2</sup> Strukturelle Lohnanpassungen können vorgenommen werden, wenn es sich aufgrund der Arbeitsmarktlage, interner Quervergleiche oder wegen veränderter beruflicher Anforderungen zeigt, dass die Löhne für eine bestimmte Gruppe von Angestellten nicht mehr angemessen sind.
+
+[^art_11-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+
+### Individuelle Lohnanpassungen
+
+#### § 12[^art_12-1] <a id="art-12"></a>
+
+<sup>1</sup> Die zuständige Behörde legt unter Berücksichtigung des Beurteilungswertes und der für die Lohnfestlegung massgebenden Kriterien nach den jährlichen Vorgaben des Regierungsrates die individuellen Lohnanpassungen fest und teilt diese den Angestellten mit.
+
+<sup>2</sup> Die individuellen Lohnanpassungen von Angestellten, die von einem gesetzgebenden Organ gewählt werden, richten sich nach der Entwicklung der nutzbaren Erfahrung.
+
+<sup>3</sup> Eine individuelle Lohnanpassung nach der Kündigung des Arbeitsverhältnisses ist grundsätzlich ausgeschlossen.
+
+[^art_12-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+
+#### § 12a[^art_12a-1] <a id="art-12a"></a>
+
+6
+
+[^art_12a-1]: Eingefügt durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
 #### § 13 <a id="art-13"></a>
 
@@ -154,15 +166,29 @@ Funktionszulage
 
 <sup>4</sup> Anhang 5 zu dieser Verordnung regelt die Funktionszulagen, die unabhängig von der Person und vom eigentlichen Aufgabenbereich der Angestellten für die Ausübung besonderer Funktionen zugesprochen werden.
 
-#### § 14 <a id="art-14"></a>
+#### § 13a[^art_13a-1] <a id="art-13a"></a>
 
-Allgemeine Lohnkorrektur Der Regierungsrat kann aufgrund der Arbeitsmarktlage für bestimmte Gruppen von Angestellten allgemeine Lohnkorrekturen festlegen.
+Ausserordentliche Zulage zur Gewinnung oder Erhaltung Wird einem oder einer Angestellten eine ausserordentliche unbefristete Zulage zur Gewinnung oder Erhaltung zugesprochen, prüft die zuständige Behörde jährlich, ob die entsprechenden Voraussetzungen noch erfüllt sind.
+
+[^art_13a-1]: Eingefügt durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+
+#### § 14[^art_14-1] <a id="art-14"></a>
+
+Leistungszulage
+
+<sup>1</sup> Die Leistungszulage wird insbesondere ausgerichtet für a. besonders anforderungs- und erfolgreiche Projektarbeit, b. ausserordentlich gute Leistungen, die nicht bereits mit der individuellen Lohnanpassung abgegolten sind.
+
+<sup>2</sup> Leistungszulagen gemäss Absatz 1a können jederzeit ausgerichtet werden. Diejenigen gemäss Absatz 1b werden jährlich zum Zeitpunkt der individuellen Lohnanpassung ausgerichtet. Sie sind Bestandteil der vom Regierungsrat für individuelle Lohnanpassungen gesprochenen Mittel.
+
+[^art_14-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
 ## III. Sozialzulagen
 
-### § 15[^art_15-1] <a id="art-15"></a>
+### 7
 
-6
+#### § 15[^art_15-1] <a id="art-15"></a>
+
+<sup>24.</sup> März 2006[^art_15-2] (FamZG) haben. Die besondere Sozialzulage wird auch ausgerichtet, wenn die oder der Angestellte das minimale jährliche Erwerbseinkommen gemäss Artikel 13 Absatz 3 FamZG nicht erzielt.
 
 <sup>2</sup> Für Angestellte mit im Ausland wohnhaften Kindern gilt die bundesrechtliche Lösung für die Ausrichtung von Familienzulagen sinngemäss.
 
@@ -173,6 +199,7 @@ Allgemeine Lohnkorrektur Der Regierungsrat kann aufgrund der Arbeitsmarktlage f�
 <sup>5</sup> Die Angestellten haben der zuständigen Behörde alle Tatsachen zu melden, die ihren Anspruch auf die besondere Sozialzulage beeinflussen.
 
 [^art_15-1]: Fassung gemäss Änderung vom 14. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 375).
+[^art_15-2]: SR 836.2
 
 ## IV. Vergütungen
 
@@ -188,15 +215,13 @@ Allgemeines
 
 ### § 17 <a id="art-17"></a>
 
-Vergütung für Überstunden
+8
 
-<sup>1</sup> Die Vergütung für eine Überstunde gemäss § 17 der Personalverordnung errechnet sich aus der auf eine Stunde umgerechneten Besoldung und einem Zuschlag von 25 Prozent.
-
-<sup>2</sup> Vergütungen für Überstunden sind nicht kumulierbar mit den Zeitgutschriften für Nachtarbeit.
-
-### 7
+### Vergütungen für Nacht- und Sonntagsarbeit
 
 #### § 18 <a id="art-18"></a>
+
+<sup>1</sup> Nachtarbeit ist die Arbeit, welche zwischen 20.00 Uhr und 6.00 Uhr geleistet wird. Sonntagsarbeit ist die Arbeit, welche an Sonntagen und den arbeitsfreien Tagen gemäss § 18 Absatz 1b der Personalverordnung geleistet wird.
 
 <sup>2</sup> Die Vergütung für eine Stunde Nachtarbeit beträgt 6 Franken. Zusätzlich wird eine Zeitgutschrift von 10 Minuten pro Nachtstunde gewährt.
 
@@ -218,17 +243,13 @@ Vergütung für Überstunden
 
 <sup>4</sup> Erfolgt ein Arbeitseinsatz, werden während der entsprechenden Zeit anstelle der Vergütung für den Pikettdienst die Vergütungen für Nacht- und Sonntagsarbeit sowie allenfalls für Überstunden ausgerichtet. Für Arbeitseinsätze wird die effektive Arbeitszeit, mindestens aber 30 Minuten pro Einsatz vergütet. Die Zeit für den Arbeitsweg zählt in diesen Fällen als Arbeitszeit. Kurze Auskünfte gelten nicht als Arbeitseinsatz.
 
-### Vergütung für Verbesserungsvorschläge
+### 9
 
 #### § 20 <a id="art-20"></a>
 
-<sup>1</sup> Einzelne oder mehrere Angestellte gemeinsam können Vorschläge zur Verbesserung der Organisation oder von Arbeitsabläufen an die zuständige Behörde einreichen.
+#### § 21[^art_21-1] <a id="art-21"></a>
 
-<sup>2</sup> Die zuständige Behörde kann einzelnen oder einer Gruppe von Angestellten eine Vergütung von maximal 1000 Franken zusprechen. Auf Antrag der zuständigen Behörde kann das zuständige Departement, die Staatskanzlei oder das zuständige oberste Gericht den Angestellten eine Vergütung von maximal 2000 Franken zusprechen.
-
-#### § 21 <a id="art-21"></a>
-
-8
+[^art_21-1]: Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
 
 ## V. Spesenersatz
 
@@ -254,9 +275,21 @@ Ersatz der Kosten für die öffentlichen Verkehrsmittel
 
 <sup>3</sup> Angestellten, die regelmässig Dienstreisen unternehmen, werden die Kosten für ein Halbtaxabonnement und die verbilligten Fahrkarten ersetzt.
 
-### 9
+### Fr. –.65/km
+
+### Fr. –.30/km
+
+### Fr. –.35/km
+
+### Fr. –.25/km
+
+### Fr. 5.– pro Einsatz
 
 #### § 24 <a id="art-24"></a>
+
+10
+
+<sup>2</sup> Die Kosten für die Benützung eines Autos sowie anderer Privatfahrzeuge werden wie folgt ersetzt: Auto Motorräder bis 125 cm<sup>3</sup> Motorräder mit mehr als 125 cm<sup>3</sup> Mofas Velos
 
 <sup>3</sup> Kosten für den Arbeitsweg und Parkgebühren am Arbeitsort werden nicht vergütet. Bei einer Dienstreise ist nur die kürzestmögliche Wegstrecke anrechenbar. Parkkosten, die auf einer Dienstreise anfallen, werden vergütet. Für die Privatfahrzeuge auf Dienstreisen besteht eine vom Kanton abgeschlossene Vollkaskoversicherung.
 
@@ -282,23 +315,21 @@ Müssen die Angestellten aus dienstlichen Gründen ausserhalb ihres Wohnortes ü
 
 Die Angestellten haben Anspruch auf eine angemessene Kleiderentschädigung, wenn sie a. Dienstkleider tragen müssen, insbesondere aus Gründen der Arbeitssicherheit oder Arbeitshygiene, und diese nicht vom Gemeinwesen bezahlt werden, b. Zivilkleider tragen und diese wegen der besonderen Arbeit und unvermeidbar regelmässig ausserordentlich stark abgenützt oder verschmutzt werden, c. zur Ausübung ihrer beruflichen Tätigkeit spezielle Zivilkleider tragen müssen.
 
-### Anspruch auf Büro- oder Kanzleientschädigung
-
 #### § 28 <a id="art-28"></a>
 
-Stellt das Gemeinwesen den Angestellten die benötigten Arbeitsräume nicht zur Verfügung, werden ihnen  Büro- oder Kanzleientschädigungen ausgerichtet.
+11
 
 #### § 29 <a id="art-29"></a>
 
-10
+Büroentschädigung
 
-a. die zeitliche Dauer und Häufigkeit der Benützung, b. die Nachteile für die Angestellten und ihre Familie, wie Publikumsverkehr in der eigenen Wohnung.
+<sup>1</sup> Die Angestellten haben Anspruch auf eine Büroentschädigung von 200 bis 2000 Franken pro Jahr, wenn ihnen keine zusätzlichen Kosten entstehen, obschon das Gemeinwesen für die Erfüllung der Dienstpflichten keinen Arbeitsraum zur Verfügung stellt.
+
+<sup>2</sup> Bei der Festsetzung der Höhe der Büroentschädigung sind insbesondere zu berücksichtigen: a. die zeitliche Dauer und Häufigkeit der Benützung, b. die Nachteile für die Angestellten und ihre Familie, wie Publikumsverkehr in der eigenen Wohnung.
 
 <sup>3</sup> Der Ansatz von Absatz 1 kann angemessen erhöht werden, wenn die Angestellten technische Hilfsmittel oder zusätzliches Hilfspersonal im Sinn von § 30 Absatz 2c oder d zur Verfügung stellen.
 
 <sup>4</sup> Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte berufliche Tätigkeiten bezeichnen, für die eine pauschale Büroentschädigung von 5 Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser Tätigkeiten kein Arbeitsraum zur Verfügung steht und auch kein Anspruch auf eine Kanzleientschädigung besteht.
-
-### 11
 
 #### § 30 <a id="art-30"></a>
 
@@ -310,13 +341,13 @@ Kanzleientschädigung
 
 <sup>3</sup> Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte berufliche Tätigkeiten bezeichnen, für die eine pauschale Kanzleientschädigung von 60 Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser Tätigkeiten kein Arbeitsraum zur Verfügung steht.
 
-<sup>4</sup> Die den Angestellten auszurichtende Kanzleientschädigung darf nicht höher sein als deren tatsächliche, anteilmässige Geschäftsunkosten. Die zuständige Behörde kann Einsicht in die Unterlagen über die Geschäftsunkosten verlangen und die in Absatz 3 vorgesehenen Pauschalspesen im Einzelfall kürzen.
+<sup>4</sup> Die den Angestellten auszurichtende Kanzleientschädigung darf nicht höher sein als deren tatsächliche, anteilmässige Geschäftsunkosten. Die zuständige Behörde kann Einsicht in die Unterlagen über die Geschäftsunkosten verlangen und die in Absatz 3 vorgesehenen Pauschalspesen im Einzelfall kürzen. 12
 
 ## VI. Bewertung und Verrechnung von Naturalleistungen 
 
 ### § 31 <a id="art-31"></a>
 
-Mietwert der Dienstwohnung Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien[^art_31-1]  den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den Marktwert und allfällige Nachteile, die mit der Benützung der Dienstwohnung verbunden sind.
+Mietwert der Dienstwohnung Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien[^art_31-1] den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den Marktwert und allfällige Nachteile, die mit der Benützung der Dienstwohnung verbunden sind.
 
 [^art_31-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.  
 
@@ -338,21 +369,19 @@ Abfindung
 
 Dienstaltersgeschenk Stellt die zuständige Behörde fest, dass der Bezug des Dienstaltersgeschenks nicht in Form von Urlaub möglich ist, ist [^art_33-1]⁄<sup>48</sup> der Jahresbesoldung pro fünf Tage Dauer eines Dienstaltersgeschenks auszurichten.
 
-[^art_33-1]: Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 188912 unpfändbaren Betrag fest. 
+[^art_33-1]: Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 188927 unpfändbaren Betrag fest. 
 
-### § 34 <a id="art-34"></a>
-
-12
+### 13
 
 ### Leistungen im Todesfall
 
-#### § 35 <a id="art-35"></a>
+#### § 34 <a id="art-34"></a>
 
 <sup>1</sup> Stirbt eine Angestellte oder ein Angestellter, wird die Besoldung mit den Sozialzulagen für den Sterbemonat, mindestens aber 5000 Franken ausgerichtet. Bei Angestellten im Teilpensum bemisst sich diese Leistung nach dem Beschäftigungsgrad.
 
-<sup>2</sup> Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten.[^art_35-1]
+<sup>2</sup> Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten.[^art_34-1]
 
-[^art_35-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+[^art_34-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
 ### Bezug der Sozialversicherungsprämien
 
@@ -366,9 +395,9 @@ Die Sozialversicherungsprämien werden jeweils von der Besoldung abgezogen. Sowe
 
 Die Prämien für die Nichtberufsunfallversicherung werden von den Angestellten getragen. Werden dem Gemeinwesen verschiedene Prämiensätze belastet, wird für die Lehrpersonen der Volksschule einerseits sowie für das Staatspersonal und die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste andererseits je ein einheitlicher Prämiensatz festgelegt.
 
-### 13
-
 #### § 38 <a id="art-38"></a>
+
+14
 
 ## VIII. Schlussbestimmungen
 
@@ -380,111 +409,152 @@ Festsetzung der Besoldung per 1. Januar 2003
 
 <sup>2</sup> Die Zuordnung der beruflichen Tätigkeit zu einer Funktion und einer Lohnklasse gemäss dieser Verordnung und der Besoldungsordnung wird den Angestellten bis 30. Juni 2003 schriftlich mitgeteilt.
 
-### wird aufgehoben.
+### § 40 <a id="art-40"></a>
 
-#### § 40 <a id="art-40"></a>
-
-Aufhebung eines Erlasses Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989[^art_40-1]
+Aufhebung eines Erlasses Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989[^art_40-1] wird aufgehoben.
 
 [^art_40-1]: K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
 
 ### Anhang 1
 
+### 97
+
 ### Anhang 2[^anhang_2-1]
 
-[^anhang_2-1]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+[^anhang_2-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+
+### LK 18 LK 17 LK 17
 
 #### § 41 <a id="art-41"></a>
 
-14
+15 16
 
 ## Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen
 
-1\. Funktionskategorien
+## 1. Funktionskategorien
 
 a. Allgemeine und Führungsfunktionen b. Betreuung und Beratung c. Gesundheit d. Infrastruktur, Handwerk und Technik e. Öffentliche Sicherheit
 
-2\. Umschreibung der Funktionen 15
+## 2. Umschreibung der Funktionen
+
+17
 
 Seite
 
-c. Gesundheit Funktionsraster 45 Pflege- und Betreuungsassistenz 46 Pflege und Betreuung mit Fähigkeitszeugnis 48 Pflege und Betreuung mit Diplom 50 Spezialisierte Pflege und Betreuung 52 Leitung eines Pflege- und Betreuungsbereichs 54 Praktische Lehrtätigkeit in der Pflege und Betreuung 56 Medizinische Therapie und Beratung 58 Spezialisierte medizinische Therapie und Beratung 60 Medizinische Technik 62 Gruppenleitung medizinische Therapie,Technik und Beratung 64
+c. Gesundheit Funktionsraster 47 Pflege- und Betreuungsassistenz 48 Pflege und Betreuung mit Fähigkeitszeugnis 50 Pflege und Betreuung mit Diplom 52 Spezialisierte Pflege und Betreuung 54 Leitung eines Pflege- und Betreuungsbereichs 56 Praktische Lehrtätigkeit in der Pflege und Betreuung 58 Medizinische Therapie und Beratung 60 Spezialisierte medizinische Therapie und Beratung 62 Medizinische Technik 64 Gruppenleitung medizinische Therapie,Technik und Beratung 66
 
-d. Infrastruktur, Handwerk und Technik Funktionsraster 67 Assistenzfunktionen Hauswirtschaft und Restauration 68 Hauswirtschaft und Restauration 70 Gruppenleitung Hauswirtschaft 72 Leitung Hauswirtschaft und Küche 74 Assistenzfunktionen Handwerk und Technik 76 Handwerk und Technik 78 Leitung Handwerk und Technik 80 Technische Sachbearbeitung 82
+d. Infrastruktur, Handwerk und Technik Funktionsraster 69 Assistenzfunktionen Hauswirtschaft und Restauration 70 Hauswirtschaft und Restauration 72 Gruppenleitung Hauswirtschaft 74 Leitung Hauswirtschaft und Küche 76 Assistenzfunktionen Handwerk und Technik 78 Handwerk und Technik 80 Leitung Handwerk und Technik 82 Technische Sachbearbeitung 84
 
-e. Öffentliche Sicherheit Funktionsraster 85 Allgemeiner Polizeidienst 86 Leitung Dienst- oder Fachgruppe Polizei 88 Spezialisierter Polizeidienst 90 Leitung Teilbereich Polizei 92 16
+e. Öffentliche Sicherheit Funktionsraster 87 Allgemeiner Polizeidienst 88 Leitung Dienst- oder Fachgruppe Polizei 90 Spezialisierter Polizeidienst 92 Leitung Teilbereich Polizei 94
 
-| FG | Funktion | Klassen | [^zuordnung_der_beruflichen_tätigkeiten-1] | [^zuordnung_der_beruflichen_tätigkeiten-2] | [^zuordnung_der_beruflichen_tätigkeiten-3] | [^zuordnung_der_beruflichen_tätigkeiten-4] | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| III | Assistenzfunktionen Hauswirtschaft und Restauration | 1-4 |
-| III | Assistenzfunktionen Handwerk und Technik | 1-4 |
-| III | Pflege- und Betreuungsassistenz | 2-4 |
-| III | Büroassistenz | 2-5 |
+<sup>18</sup>
 
-4-5 III <sup>Betreuungsassistenz</sup>
+<sup>17</sup>
 
-| III | Hauswirtschaft und Restauration | 4-7 |
+<sup>16</sup>
+
+<sup>15</sup>
+
+<sup>14</sup>
+
+<sup>13</sup>
+
+<sup>12</sup>
+
+<sup>11</sup>
+
+<sup>10</sup>
+
+<sup>9</sup>
+
+<sup>8</sup>
+
+<sup>7</sup>
+
+<sup>6</sup>
+
+<sup>5</sup>
+
+<sup>4</sup>
+
+Funktionsgruppe
+
+<sup>3</sup>
+
+<sup>2</sup>
+
+<sup>1</sup>
+
+Klassen Legende 10-13 <sup>10-13</sup> <sup>10-13</sup> <sup>13-16</sup> <sup>13-16</sup> <sup>15-18</sup> 7-10 <sup>7-10</sup> <sup>7-10</sup> <sup>7-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> 1-4 <sup>1-4</sup> <sup>2-4</sup> <sup>2-5</sup> <sup>4-5</sup> <sup>4-7</sup> <sup>4-7</sup> <sup>4-7</sup> <sup>5-6</sup> <sup>5-8</sup> <sup>5-8</sup> <sup>5-8</sup> <sup>5-8</sup> <sup>5-8</sup> <sup>6-8</sup>
+
+FG Funktionsraster: alle Funktionskategorien Gruppenleitung medizinische Therapie, Technik und Beratung Funktionsraster: <sup>alle Funktionskategorien</sup> Führungsfunktionen mit spezialisierter Fachbearbeitung Assistenzfunktionen Hauswirtschaft und Restauration Praktische Lehrtätigkeit in der Pflege und Betreuung Spezialisierte medizinische Therapie und Beratung Führungsfunktionen mit mehreren Fachbereichen Leitung eines Pflege- und Betreuungsbereichs Assistenzfunktionen Handwerk und Technik <sup>Pflege und Betreuung mit Fähigkeitszeugnis</sup> Leitung Dienst- oder Fachgruppe Polizei Medizinische Therapie und Beratung Spezialisierte Pflege und Betreuung Leitung spezialisierter Fachbereich Leitung Hauswirtschaft und Küche Mitarbeit Betreuung und Beratung Pflege- und Betreuungsassistenz <sup>Pflege und Betreuung mit Diplom</sup> Hauswirtschaft und Restauration
+
+| Gruppenleitung Hauswirtschaft | Leitung Handwerk und Technik | Spezialisierte Fachbearbeitung |
 |---|---|---|
-| III | Gruppenleitung Hauswirtschaft | 4-7 |
-| III | Handwerk und Technik | 4-7 |
-| III | Pflege und Betreuung mit Fähigkeitszeugnis | 5-6 |
-| III | Allgemeiner Polizeidienst | 5-8 |
 
-5-8 III <sup>Medizinische Therapie und Beratung</sup>
+Technische Sachbearbeitung Spezialisierter Polizeidienst Leitung Teilbereich Polizei Allgemeiner Polizeidienst Handwerk und Technik Medizinische Technik
 
-5-8 III <sup>Medizinische Technik</sup>
-
-5-8 III <sup>Mitarbeit Betreuung und Beratung</sup>
-
-5-8 III <sup>Sachbearbeitung</sup>
-
-| III | Pflege und Betreuung mit Diplom | 6-8 |
+| Betreuungsassistenz | Leitung Sachbereich | Leitung Fachbereich |
 |---|---|---|
-| III | Leitung Hauswirtschaft und Küche | 7-10 |
-| III | Leitung Handwerk und Technik | 7-10 |
-| III | Technische Sachbearbeitung | 7-10 |
-| III | Leitung Sachbereich | 7-10 |
+| Sachbearbeitung | Sozialpädagogik | Fachbearbeitung |
 
-8-10 III <sup>Leitung Dienst- oder Fachgruppe Polizei</sup>
+Büroassistenz Sozialarbeit Funktion FG I
 
-| III | Spezialisierter Polizeidienst | 8-10 |
-|---|---|---|
-| III | Spezialisierte Pflege und Betreuung | 8-10 |
-| III | Leitung eines Pflege- und Betreuungsbereichs | 8-10 |
-| III | Praktische Lehrtätigkeit in der Pflege und Betreuung | 8-10 |
-| III | Spezialisierte medizinische Therapie und Beratung | 8-10 |
-| III | Gruppenleitung medizinische Therapie, Technik und Beratung | 8-10 |
-| III | Sozialpädagogik | 8-10 |
-| III | Sozialarbeit | 8-10 |
-| III | Fachbearbeitung | 8-10 |
-| II | Leitung Teilbereich Polizei | 10-13 |
-| II | Spezialisierte Fachbearbeitung | 10-13 |
-| II | Leitung Fachbereich | 10-13 |
-| II | Leitung spezialisierter Fachbereich | 13-16 |
+FG <sup>I/(II)</sup> III <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>II</sup> <sup>II</sup> <sup>II</sup> <sup>II</sup> <sup>I</sup> 19
 
-FG I
+<sup>18</sup>
 
-| I/(II) | Führungsfunktionen mit spezialisierter Fachbearbeitung | 13-16 |
-|---|---|---|
-| I | Führungsfunktionen mit mehreren Fachbereichen | 15-18 |
+<sup>17</sup>
 
-Legende
+<sup>16</sup>
 
-FG <sup>Funktionsgruppe</sup> Funktionsraster: a. Allgemeine und Führungsfunktionen Funktionsraster: <sup>a. Allgemeine und Führungsfunktionen</sup>
+<sup>15</sup>
 
-| FG | Funktion | Klassen | [^zuordnung_der_beruflichen_tätigkeiten-5] | [^zuordnung_der_beruflichen_tätigkeiten-6] | [^zuordnung_der_beruflichen_tätigkeiten-7] | [^zuordnung_der_beruflichen_tätigkeiten-8] | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| III | Büroassistenz | 2-5 |
-| III | Sachbearbeitung | 5-8 |
-| III | Fachbearbeitung | 8-10 |
-| II | Spezialisierte Fachbearbeitung | 10-13 |
-| III | Leitung Sachbereich | 7-10 |
-| II | Leitung Fachbereich | 10-13 |
-| II | Leitung spezialisierter Fachbereich | 13-16 |
-| I/(II) | Führungsfunktionen mit spezialisierter Fachbearbeitung | 13-16 |
-| I | Führungsfunktionen mit mehreren Fachbereichen | 15-18 |
+<sup>14</sup>
 
-17 18
+<sup>13</sup>
+
+<sup>12</sup>
+
+<sup>11</sup>
+
+<sup>10</sup>
+
+<sup>9</sup>
+
+<sup>8</sup>
+
+<sup>7</sup>
+
+<sup>6</sup>
+
+<sup>5</sup>
+
+<sup>4</sup>
+
+Funktionsraster: a. Allgemeine und Führungsfunktionen
+
+<sup>3</sup>
+
+<sup>2</sup>
+
+<sup>1</sup>
+
+Funktionsraster: <sup>a. Allgemeine und Führungsfunktionen</sup> Klassen
+
+| 10-13 | 10-13 | 13-16 | 13-16 | 15-18 |
+|---|---|---|---|---|
+| 8-10 | 7-10 |
+| 2-5 | 5-8 |
+
+Führungsfunktionen mit spezialisierter Fachbearbeitung Führungsfunktionen mit mehreren Fachbereichen Leitung spezialisierter Fachbereich Spezialisierte Fachbearbeitung Leitung Sachbereich <sup>Leitung Fachbereich</sup> Sachbearbeitung <sup>Fachbearbeitung</sup> Büroassistenz Funktion
+
+I/(II) FG
+
+| III | III | III | II | III | II | II | I |
+|---|---|---|---|---|---|---|---|
+
+20
 
 Funktionskette Büroassistenz
 
@@ -507,9 +577,11 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 | – | Ausbildung und Einarbeitung, | Wie LK 2, jedoch zusätzlich: |
 |---|---|---|
-| 1⁄[^zuordnung_der_beruflichen_tätigkeiten-9] Jahr | – | Ausbildung und Einarbeitung, |
+| 1⁄2 Jahr | – | Ausbildung und Einarbeitung, |
+| – | gewisse Praxiskenntnisse | 1[^2_umschreibung_der_funktionen-1]⁄2 Jahre |
+| – | gewisse Kenntnisse der Prozesse |
 
-1[^zuordnung_der_beruflichen_tätigkeiten-10]⁄[^zuordnung_der_beruflichen_tätigkeiten-11] Jahre – gewisse Praxiskenntnisse – gewisse Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Abteilung
+und Abläufe vorwiegend innerhalb der Abteilung
 
 Besonderes: Besonderes:
 
@@ -518,7 +590,7 @@ Besonderes: Besonderes:
 | – | gewisse physische Beanspruchung | – | gewisse Beanspruchung der Sinnes- |
 | – | teilweise leicht erschwerende | organe |
 
-Umgebungseinflüsse 19
+Umgebungseinflüsse 21
 
 Lohnklasse 4 Lohnklasse 5
 
@@ -556,7 +628,7 @@ Besonderes: Besonderes:
 | – | gewisse Beanspruchung der Sinnes- | wie LK 4 |
 |---|---|---|
 
-organe 20
+organe 22
 
 Funktionskette Sachbearbeitung
 
@@ -594,7 +666,7 @@ Besonderes: Besonderes:
 | – | gewisse Beanspruchung der Sinnes- | wie LK 5 |
 |---|---|---|
 
-organe 21
+organe 23
 
 Lohnklasse 7 Lohnklasse 8
 
@@ -619,7 +691,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 bares Handelsdiplom – Zusatzausbildung im Spezialbereich (z.B. Finanz-/Rechnungswesen, Personalwesen, Marketing, Informatik usw.) – erhebliche Praxiskenntnisse – gute Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle – erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
 
-Besonderes: Besonderes: 22
+Besonderes: Besonderes: 24
 
 Funktionskette Fachbearbeitung
 
@@ -649,7 +721,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 Spezialbereich (wie z.B. Finanz-/ Rechnungswesen, Personalwesen, Marketing, Informatik usw.) – erweiterte Praxiskenntnisse – gute Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Dienststelle – erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
 
-Besonderes: Besonderes: 23
+Besonderes: Besonderes: 25
 
 Lohnklasse 10
 
@@ -661,7 +733,7 @@ Ausbildung, Praxiskenntnisse, Fertigkeiten:
 
 – Kaufmann oder Kauffrau erweiterte Ausbildung (Profil E), Informatiklehre, Berufsmatura oder vergleichbares Handelsdiplom – vertiefte Zusatzausbildung im Spezialbereich (wie z.B. Finanz-/ Rechnungswesen, Personalwesen, Marketing, Informatik usw.) – hohe Praxiskenntnisse – sehr gute Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Dienststelle – erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
 
-Besonderes: 24
+Besonderes: 26
 
 Funktionskette Spezialisierte Fachbearbeitung
 
@@ -684,7 +756,7 @@ Wahrnehmung dispositiver und teil- Wie LK 10, jedoch zusätzlich:
 | stellungen | projekten |
 | – | Erstellen von anspruchsvollen |
 
-Berichten (z.B. Mitberichte, Vernehmlassungen, Stellungnahmen, Analysen,Weisungen) – Erstellen von Sachvorlagen (Regierungsrat, Grosser Rat) – Mitarbeit in Fachprojekten – hohe Führungsunterstützung für die Leitung einer Abteilung oder Dienststelle – fachliche Weisungsbefugnis
+Berichten (z.B. Mitberichte, Vernehmlassungen, Stellungnahmen,Analysen,Weisungen) – Erstellen von Sachvorlagen (Regierungsrat, Grosser Rat) – Mitarbeit in Fachprojekten – hohe Führungsunterstützung für die Leitung einer Abteilung oder Dienststelle – fachliche Weisungsbefugnis
 
 Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
 
@@ -700,7 +772,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 notwendig (Informatikfunktionen)
 
-Besonderes: Besonderes: 25
+Besonderes: Besonderes: 27
 
 Lohnklasse 12 Lohnklasse 13
 
@@ -735,7 +807,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 Abläufe innerhalb des Departements – hohe Wissensaktualisierung notwendig (Informatikfunktionen)
 
-Besonderes: Besonderes: 26
+Besonderes: Besonderes: 28
 
 Funktionskette Leitung Sachbereich
 
@@ -769,7 +841,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 und in Führung – erhebliche Praxiskenntnisse – erhebliche Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle – gewisse Wissensaktualisierung notwendig (Informatikfunktionen)
 
-Besonderes: Besonderes: 27
+Besonderes: Besonderes: 29
 
 Lohnklasse 9 Lohnklasse 10
 
@@ -799,7 +871,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 (z.B. Finanz-/Rechnungswesen, Personalwesen, Marketing usw.) – Führungsausbildung – hohe Praxiskenntnisse – gute Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle – erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
 
-Besonderes: Besonderes: 28
+Besonderes: Besonderes: 30
 
 Funktionskette Leitung Fachbereich
 
@@ -835,7 +907,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 und Abläufe innerhalb des Departements – erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
 
-Besonderes: Besonderes: 29
+Besonderes: Besonderes: 31
 
 Lohnklasse 12 Lohnklasse 13
 
@@ -865,7 +937,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 kenntnisse – hohe Praxiskenntnisse – gute Kenntnisse der Prozesse und Abläufe innerhalb des Departements – hohe Wissensaktualisierung notwendig (Informatikfunktionen)
 
-Besonderes: Besonderes: 30
+Besonderes: Besonderes: 32
 
 Funktionskette Leitung spezialisierter Fachbereich
 
@@ -895,7 +967,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 Kenntnissen – Führungs- und/oder Projektmanagementkenntnisse – hohe Praxiskenntnisse – gute Kenntnisse der Prozesse und Abläufe innerhalb des Departements – hohe Wissensaktualisierung notwendig (Informatikfunktionen)
 
-Besonderes: Besonderes: 31
+Besonderes: Besonderes: 33
 
 Lohnklasse 15 Lohnklasse 16
 
@@ -924,7 +996,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 studium Führung, Projektmanagement) – hohe Praxiskenntnisse – gute Kenntnisse der Prozesse und Abläufe verwaltungsweit – sehr hohe Wissensaktualisierung notwendig (Informatikfunktionen)
 
-Besonderes: Besonderes: 32
+Besonderes: Besonderes: 34
 
 Funktionskette Führungsfunktionen mit spezialisierter Fachbearbeitung
 
@@ -957,7 +1029,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 abschluss mit Zusatzwissen bzw. entsprechenden Kenntnissen (Projektmanagement) – erhebliche Praxiskenntnisse – gute Kenntnisse der Prozesse und Abläufe innerhalb des Departements
 
-Besonderes: Besonderes: 33
+Besonderes: Besonderes: 35
 
 Lohnklasse 15 Lohnklasse 16
 
@@ -986,7 +1058,7 @@ Leitung eines komplexen Fachbereichs Wie LK 15, jedoch:
 
 und Abläufe verwaltungsweit
 
-Besonderes: Besonderes: 34
+Besonderes: Besonderes: 36
 
 Funktionskette Führungsfunktionen mit mehreren Fachbereichen
 
@@ -1024,7 +1096,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 reren Fachbereichen – gute Kenntnisse der Prozesse und Abläufe innerhalb des Departements
 
-Besonderes: Besonderes: 35
+Besonderes: Besonderes: 37
 
 Lohnklasse 17 Lohnklasse 18
 
@@ -1055,21 +1127,58 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 Fachbereichen – sehr gute Kenntnisse der Prozesse und Abläufe verwaltungsweit
 
-Besonderes: Besonderes: 36
+Besonderes: Besonderes: 38
 
-| FG | Funktion | Klassen | [^zuordnung_der_beruflichen_tätigkeiten-12] | [^zuordnung_der_beruflichen_tätigkeiten-13] | [^zuordnung_der_beruflichen_tätigkeiten-14] | [^zuordnung_der_beruflichen_tätigkeiten-15] | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+<sup>18</sup>
 
-4-5 III <sup>Betreuungsassistenz</sup>
+<sup>17</sup>
 
-5-8 III <sup>Mitarbeit Betreuung und Beratung</sup>
+<sup>16</sup>
 
-8-10 III <sup>Sozialpädagogik</sup>
+<sup>15</sup>
 
-| III | Sozialarbeit | 8-10 |
+<sup>14</sup>
+
+<sup>13</sup>
+
+<sup>12</sup>
+
+<sup>11</sup>
+
+<sup>10</sup>
+
+<sup>9</sup>
+
+<sup>8</sup>
+
+<sup>7</sup>
+
+<sup>6</sup>
+
+<sup>5</sup>
+
+<sup>4</sup>
+
+<sup>3</sup>
+
+<sup>2</sup>
+
+<sup>1</sup>
+
+Klassen
+
+| Funktionsraster: b. Betreuung und Beratung | 8-10 | 8-10 |
 |---|---|---|
+| 4-5 | 5-8 |
 
-37
+Funktionsraster: <sup>b. Betreuung und Beratung</sup> Mitarbeit Betreuung und Beratung Betreuungsassistenz Sozialpädagogik Sozialarbeit Funktion
+
+FG
+
+| III | III | III | III |
+|---|---|---|---|
+
+39
 
 Funktionskette Betreuungsassistenz
 
@@ -1097,7 +1206,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | psychische Beanspruchung | – | hohe psychische Beanspruchung |
 | – | teilweise erschwerende Umgebungs- |
 
-einflüsse – recht häufig unregelmässige Arbeitszeit 38
+einflüsse – recht häufig unregelmässige Arbeitszeit 40
 
 Funktionskette Mitarbeit Betreuung und Beratung
 
@@ -1127,7 +1236,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | Besonderes: | Besonderes: |
 | – | hohe psychische und erhebliche | wie LK 5 |
 
-physische Beanspruchung – teilweise unregelmässige Arbeitszeit – teilweise leicht erschwerende Umgebungseinflüsse 39
+physische Beanspruchung – teilweise unregelmässige Arbeitszeit – teilweise leicht erschwerende Umgebungseinflüsse 41
 
 Lohnklasse 7 Lohnklasse 8
 
@@ -1164,7 +1273,7 @@ Besonderes: Besonderes:
 | – | hohe psychische und erhebliche | wie LK 7 |
 |---|---|---|
 
-physische Beanspruchung – teilweise unregelmässige Arbeitszeit – teilweise leicht erschwerende Umgebungseinflüsse 40
+physische Beanspruchung – teilweise unregelmässige Arbeitszeit – teilweise leicht erschwerende Umgebungseinflüsse 42
 
 Funktionskette Sozialpädagogik
 
@@ -1206,7 +1315,7 @@ Besonderes: Besonderes:
 | – | grosse psychische und erhebliche | wie LK 8 |
 |---|---|---|
 
-physische Beanspruchung – erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 41
+physische Beanspruchung – erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 43
 
 Lohnklasse 10
 
@@ -1220,7 +1329,7 @@ Ausbildung, Praxiskenntnisse, Fertigkeiten:
 
 Besonderes:
 
-– grosse psychische und erhebliche physische Beanspruchung – erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 42
+– grosse psychische und erhebliche physische Beanspruchung – erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 44
 
 Funktionskette Sozialarbeit
 
@@ -1261,7 +1370,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | chung | – | hohe psychische Beanspruchung |
 | – | teilweise unregelmässige Arbeits- |
 
-zeiten – teilweise leicht erschwerende Umgebungseinflüsse 43
+zeiten – teilweise leicht erschwerende Umgebungseinflüsse 45
 
 Lohnklasse 10
 
@@ -1275,22 +1384,56 @@ Ausbildung, Praxiskenntnisse, Fertigkeiten:
 
 Besonderes:
 
-– hohe psychische Beanspruchung – teilweise unregelmässige Arbeitszeiten – teilweise leicht erschwerende Umgebungseinflüsse Funktionsraster: c. Gesundheit Funktionsraster: <sup>c. Gesundheit</sup>
+– hohe psychische Beanspruchung – teilweise unregelmässige Arbeitszeiten – teilweise leicht erschwerende Umgebungseinflüsse 46 47
 
-| FG | Funktion | Klassen | [^zuordnung_der_beruflichen_tätigkeiten-16] | [^zuordnung_der_beruflichen_tätigkeiten-17] | [^zuordnung_der_beruflichen_tätigkeiten-18] | [^zuordnung_der_beruflichen_tätigkeiten-19] | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| III | Pflege- und Betreuungsassistenz | 2-4 |
-| III | Pflege und Betreuung mit Fähigkeitszeugnis | 5-6 |
-| III | Pflege und Betreuung mit Diplom | 6-8 |
-| III | Spezialisierte Pflege und Betreuung | 8-10 |
-| III | Leitung eines Pflege- und Betreuungsbereichs | 8-10 |
-| III | Praktische Lehrtätigkeit in der Pflege und Betreuung | 8-10 |
-| III | Medizinische Therapie und Beratung | 5-8 |
-| III | Spezialisierte medizinische Therapie und Beratung | 8-10 |
-| III | Medizinische Technik | 5-8 |
-| III | Gruppenleitung medizinische Therapie, Technik und Beratung | 8-10 |
+<sup>18</sup>
 
-45 46
+<sup>17</sup>
+
+<sup>16</sup>
+
+<sup>15</sup>
+
+<sup>14</sup>
+
+<sup>13</sup>
+
+<sup>12</sup>
+
+<sup>11</sup>
+
+<sup>10</sup>
+
+<sup>9</sup>
+
+<sup>8</sup>
+
+<sup>7</sup>
+
+<sup>6</sup>
+
+<sup>5</sup>
+
+<sup>4</sup>
+
+<sup>3</sup>
+
+<sup>2</sup>
+
+<sup>1</sup>
+
+Klassen
+
+| 8-10 | 8-10 | 8-10 | 8-10 | 8-10 |
+|---|---|---|---|---|
+| 2-4 | 5-6 | 6-8 | 5-8 | 5-8 |
+
+Gruppenleitung medizinische Therapie, Technik und Beratung Praktische Lehrtätigkeit in der Pflege und Betreuung Spezialisierte medizinische Therapie und Beratung Funktionsraster: c. Gesundheit <sup>Leitung eines Pflege- und Betreuungsbereichs</sup> Pflege und Betreuung mit Fähigkeitszeugnis Funktionsraster: <sup>c. Gesundheit</sup> Medizinische Therapie und Beratung Spezialisierte Pflege und Betreuung Pflege- und Betreuungsassistenz <sup>Pflege und Betreuung mit Diplom</sup> Medizinische Technik Funktion
+
+| FG | III | III | III | III | III | III | III | III | III | III |
+|---|---|---|---|---|---|---|---|---|---|---|
+
+48
 
 Funktionskette Pflege- und Betreuungsassistenz
 
@@ -1311,7 +1454,7 @@ arbeiten
 
 Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
 
-| – | Einführung am Arbeitsplatz, [^zuordnung_der_beruflichen_tätigkeiten-20]⁄[^zuordnung_der_beruflichen_tätigkeiten-21] Jahr | – | Grundkurs Pflege |
+| – | Einführung am Arbeitsplatz, [^2_umschreibung_der_funktionen-2]⁄2 Jahr | – | Grundkurs Pflege |
 |---|---|---|---|
 | – | gewisse Praxiskenntnisse | – | erweiterte Praxiskenntnisse |
 | – | gewisse Körpergewandtheit und | – | erhebliche Körpergewandtheit und |
@@ -1322,7 +1465,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | einflüsse | chung |
 | – | häufig unregelmässige Arbeitszeit | – | teilweise leicht erschwerende Um- |
 
-gebungseinflüsse – häufig unregelmässige Arbeitszeit 47
+gebungseinflüsse – häufig unregelmässige Arbeitszeit 49
 
 Lohnklasse 4
 
@@ -1336,7 +1479,7 @@ Wie LK 3, jedoch zusätzlich: – erhebliche Praxiskenntnisse
 
 Besonderes:
 
-Wie LK 3, jedoch zusätzlich: – erhebliche psychische Beanspruchung – unregelmässige und teilweise beschränkt planbare Arbeitszeit 48
+Wie LK 3, jedoch zusätzlich: – erhebliche psychische Beanspruchung – unregelmässige und teilweise beschränkt planbare Arbeitszeit 50
 
 Funktionskette Pflege und Betreuung mit Fähigkeitszeugnis
 
@@ -1368,7 +1511,7 @@ Besonderes: Besonderes:
 | – | erhebliche physische und psychische | wie LK 5 |
 |---|---|---|
 
-Beanspruchung – teilweise leicht erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 50
+Beanspruchung – teilweise leicht erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 51 52
 
 Funktionskette Pflege und Betreuung mit Diplom
 
@@ -1402,7 +1545,7 @@ Besonderes: Besonderes:
 | – | erhebliche psychische und physische | wie LK 6 |
 |---|---|---|
 
-Beanspruchung – teilweise erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 51
+Beanspruchung – teilweise erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 53
 
 Lohnklasse 8
 
@@ -1416,7 +1559,7 @@ Wie LK 7, jedoch zusätzlich: – hohe Praxiskenntnisse – Zusatzausbildung im 
 
 Besonderes:
 
-– erhebliche psychische und physische Beanspruchung – teilweise erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 52
+– erhebliche psychische und physische Beanspruchung – teilweise erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 54
 
 Funktionskette Spezialisierte Pflege und Betreuung
 
@@ -1454,7 +1597,7 @@ Besonderes: Besonderes:
 | – | erhebliche physische und psychische | wie LK 8 |
 |---|---|---|
 
-Beanspruchung – teilweise erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 53
+Beanspruchung – teilweise erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 55
 
 Lohnklasse 10
 
@@ -1468,7 +1611,7 @@ Wie LK 9, jedoch zusätzlich: – sehr hohe Praxiskenntnisse oder – HöFa II, 
 
 Besonderes:
 
-– erhebliche physische und psychische Beanspruchung – teilweise erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 54
+– erhebliche physische und psychische Beanspruchung – teilweise erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 56
 
 Funktionskette Leitung eines Pflege- und Betreuungsbereichs
 
@@ -1501,7 +1644,7 @@ Besonderes: Besonderes:
 |---|---|---|
 | – | teilweise unregelmässige Arbeitszeit |
 
-55
+57
 
 Lohnklasse 10
 
@@ -1515,7 +1658,7 @@ Ausbildung, Praxiskenntnisse, Fertigkeiten:
 
 Besonderes:
 
-– gewisse psychische Beanspruchung – teilweise unregelmässige Arbeitszeit 56
+– gewisse psychische Beanspruchung – teilweise unregelmässige Arbeitszeit 58
 
 Funktionskette Praktische Lehrtätigkeit in der Pflege und Betreuung
 
@@ -1551,7 +1694,7 @@ Besonderes: Besonderes:
 | – | gewisse psychische Beanspruchung | wie LK 8 |
 |---|---|---|
 
-57
+59
 
 Lohnklasse 10
 
@@ -1565,7 +1708,7 @@ Wie LK 9, jedoch zusätzlich: – vertiefte Zusatzausbildung (Fachgebiet, Pädag
 
 Besonderes:
 
-– gewisse psychische Beanspruchung 58
+– gewisse psychische Beanspruchung 60
 
 Funktionskette Medizinische Therapie und Beratung
 
@@ -1596,7 +1739,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | Besonderes: | Besonderes: |
 | – | erhebliche psychische und hohe | wie LK 5 |
 
-physische Beanspruchung – teilweise leicht erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 59
+physische Beanspruchung – teilweise leicht erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 61
 
 Lohnklasse 7 Lohnklasse 8
 
@@ -1628,7 +1771,7 @@ Besonderes: Besonderes:
 | – | erhebliche psychische und hohe | wie LK 7 |
 |---|---|---|
 
-physische Beanspruchung – teilweise leicht erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 60
+physische Beanspruchung – teilweise leicht erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 62
 
 Funktionskette Spezialisierte medizinische Therapie und Beratung
 
@@ -1660,7 +1803,7 @@ Besonderes: Besonderes:
 | psychische Beanspruchung | – | erhebliche physische und psychische |
 | – | teilweise erschwerende Umgebungs- | Beanspruchung |
 
-einflüsse – teilweise unregelmässige Arbeitszeit 61
+einflüsse – teilweise unregelmässige Arbeitszeit 63
 
 Lohnklasse 10
 
@@ -1674,7 +1817,7 @@ Ausbildung, Praxiskenntnisse, Fertigkeiten:
 
 Besonderes:
 
-– gewisse physische und erhebliche psychische Beanspruchung – teilweise erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 62
+– gewisse physische und erhebliche psychische Beanspruchung – teilweise erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 64
 
 Funktionskette Medizinische Technik
 
@@ -1711,7 +1854,7 @@ Besonderes: Besonderes:
 | – | gewisse psychische und physische | wie LK 5 |
 |---|---|---|
 
-Beanspruchung – teilweise sehr erschwerende Umgebungseinflüsse – recht häufig unregelmässige Arbeitszeit 63
+Beanspruchung – teilweise sehr erschwerende Umgebungseinflüsse – recht häufig unregelmässige Arbeitszeit 65
 
 Lohnklasse 7 Lohnklasse 8
 
@@ -1742,7 +1885,7 @@ Besonderes: Besonderes:
 | – | gewisse psychische und physische | wie LK 7 |
 |---|---|---|
 
-Beanspruchung – teilweise sehr erschwerende Umgebungseinflüsse – recht häufig unregelmässige Arbeitszeit 64
+Beanspruchung – teilweise sehr erschwerende Umgebungseinflüsse – recht häufig unregelmässige Arbeitszeit 66
 
 Funktionskette Gruppenleitung medizinische Therapie, Technik und Beratung
 
@@ -1779,7 +1922,7 @@ Besonderes: Besonderes:
 | – | erhebliche psychische und physische | wie LK 8 |
 |---|---|---|
 
-Beanspruchung 65
+Beanspruchung 67
 
 Lohnklasse 10
 
@@ -1793,20 +1936,56 @@ Wie LK 9, jedoch zusätzlich: – hohe Praxiskenntnisse
 
 Besonderes:
 
-– erhebliche psychische und physische Beanspruchung Funktionsraster: d. Infrastruktur, Handwerk und Technik Funktionsraster: <sup>d. Infrastruktur, Handwerk und Technik</sup>
+– erhebliche psychische und physische Beanspruchung 68 69
 
-| FG | Funktion | Klassen | [^zuordnung_der_beruflichen_tätigkeiten-22] | [^zuordnung_der_beruflichen_tätigkeiten-23] | [^zuordnung_der_beruflichen_tätigkeiten-24] | [^zuordnung_der_beruflichen_tätigkeiten-25] | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| III | Assistenzfunktionen Hauswirtschaft und Restauration | 1-4 |
-| III | Hauswirtschaft und Restauration | 4-7 |
-| III | Gruppenleitung Hauswirtschaft | 4-7 |
-| III | Leitung Hauswirtschaft und Küche | 7-10 |
-| III | Assistenzfunktionen Handwerk und Technik | 1-4 |
-| III | Handwerk und Technik | 4-7 |
-| III | Leitung Handwerk und Technik | 7-10 |
-| III | Technische Sachbearbeitung | 7-10 |
+<sup>18</sup>
 
-67 68
+<sup>17</sup>
+
+<sup>16</sup>
+
+<sup>15</sup>
+
+<sup>14</sup>
+
+<sup>13</sup>
+
+<sup>12</sup>
+
+<sup>11</sup>
+
+<sup>10</sup>
+
+<sup>9</sup>
+
+<sup>8</sup>
+
+<sup>7</sup>
+
+<sup>6</sup>
+
+<sup>5</sup>
+
+<sup>4</sup> Funktionsraster: d. Infrastruktur, Handwerk und Technik
+
+<sup>3</sup>
+
+<sup>2</sup>
+
+<sup>1</sup> Funktionsraster: <sup>d. Infrastruktur, Handwerk und Technik</sup> Klassen
+
+| 7-10 | 7-10 | 7-10 |
+|---|---|---|
+| 1-4 | 4-7 | 4-7 | 1-4 | 4-7 |
+
+Assistenzfunktionen Hauswirtschaft und Restauration Assistenzfunktionen Handwerk und Technik Leitung Hauswirtschaft und Küche Hauswirtschaft und Restauration Gruppenleitung Hauswirtschaft <sup>Leitung Handwerk und Technik</sup> Technische Sachbearbeitung Handwerk und Technik Funktion
+
+FG
+
+| III | III | III | III | III | III | III | III |
+|---|---|---|---|---|---|---|---|
+
+70
 
 Funktionskette Assistenzfunktionen Hauswirtschaft und Restauration
 
@@ -1830,8 +2009,8 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 | – | Ausbildung und Einarbeitung, | Wie LK 1, jedoch zusätzlich: |
 |---|---|---|
-| 1⁄[^zuordnung_der_beruflichen_tätigkeiten-26] Jahr | – | Ausbildung und Einarbeitung, |
-| – | gewisse Praxiskenntnisse | [^zuordnung_der_beruflichen_tätigkeiten-27]⁄[^zuordnung_der_beruflichen_tätigkeiten-28] Jahr |
+| 1⁄4 Jahr | – | Ausbildung und Einarbeitung, |
+| – | gewisse Praxiskenntnisse | [^2_umschreibung_der_funktionen-3]⁄2 Jahr |
 | – | gewisse Körpergewandtheit, | – | erweiterte Praxiskenntnisse |
 
 Hand- und Fingerfertigkeit
@@ -1841,7 +2020,7 @@ Besonderes: Besonderes:
 | – | erhebliche physische Beanspru- | wie LK 1 |
 |---|---|---|
 
-chung – teilweise erschwerende Umgebungseinflüsse – recht häufig unregelmässige Arbeitszeit (Hausdienst, Restauration) 69
+chung – teilweise erschwerende Umgebungseinflüsse – recht häufig unregelmässige Arbeitszeit (Hausdienst, Restauration) 71
 
 Lohnklasse 3 Lohnklasse 4
 
@@ -1864,7 +2043,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | – | Ausbildung und Einarbeitung, 1 Jahr | Wie LK 3, jedoch zusätzlich: |
 |---|---|---|
 | – | erweiterte Praxiskenntnisse | – | Ausbildung und Einarbeitung, |
-| – | gewisse bzw. erhebliche (Bereich | 1[^zuordnung_der_beruflichen_tätigkeiten-29]⁄[^zuordnung_der_beruflichen_tätigkeiten-30] Jahre |
+| – | gewisse bzw. erhebliche (Bereich | 1[^2_umschreibung_der_funktionen-4]⁄2 Jahre |
 | Textilpflege) Hand- und Finger- | – | erhebliche Praxiskenntnisse |
 
 fertigkeit
@@ -1874,7 +2053,7 @@ Besonderes: Besonderes:
 | – | erhebliche physische Beanspru- | wie LK 3 |
 |---|---|---|
 
-chung – teilweise erschwerende Umgebungseinflüsse – gewisse Beanspruchung der Sinnesorgane (Restauration) – recht häufig unregelmässige Arbeitszeit (Restauration) 70
+chung – teilweise erschwerende Umgebungseinflüsse – gewisse Beanspruchung der Sinnesorgane (Restauration) – recht häufig unregelmässige Arbeitszeit (Restauration) 72
 
 Funktionskette Hauswirtschaft und Restauration
 
@@ -1908,7 +2087,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | – | gewisse physische Beanspruchung | wie LK 4 |
 | – | teilweise erschwerende Umgebungs- |
 
-einflüsse – gewisse Beanspruchung der Sinnesorgane (Restauration) – recht häufig unregelmässige Arbeitszeit (Restauration) 71
+einflüsse – gewisse Beanspruchung der Sinnesorgane (Restauration) – recht häufig unregelmässige Arbeitszeit (Restauration) 73
 
 Lohnklasse 6 Lohnklasse 7
 
@@ -1942,7 +2121,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | – | gewisse physische Beanspruchung | wie LK 6 |
 | – | teilweise erschwerende Umgebungs- |
 
-einflüsse – gewisse Beanspruchung der Sinnesorgane (Restauration) – recht häufig unregelmässige Arbeitszeit (Restauration) 72
+einflüsse – gewisse Beanspruchung der Sinnesorgane (Restauration) – recht häufig unregelmässige Arbeitszeit (Restauration) 74
 
 Funktionskette Gruppenleitung Hauswirtschaft
 
@@ -1973,7 +2152,7 @@ Besonderes: Besonderes:
 | – | erhebliche physische Beanspru- | wie LK 4 |
 |---|---|---|
 
-chung – teilweise erschwerende Umgebungseinflüsse 73
+chung – teilweise erschwerende Umgebungseinflüsse 75
 
 Lohnklasse 6 Lohnklasse 7
 
@@ -1997,7 +2176,7 @@ Besonderes: Besonderes:
 |---|---|---|
 | – | teilweise erschwerende Umgebungs- |
 
-einflüsse 74
+einflüsse 76
 
 Funktionskette Leitung Hauswirtschaft und Küche
 
@@ -2037,7 +2216,7 @@ Besonderes: Besonderes:
 |---|---|---|
 | – | gewisse Beanspruchung der Sinnes- |
 
-organe und gelegentlich erschwerende Umgebungseinflüsse (Restauration) 75
+organe und gelegentlich erschwerende Umgebungseinflüsse (Restauration) 77
 
 Lohnklasse 9 Lohnklasse 10
 
@@ -2076,7 +2255,7 @@ Besonderes: Besonderes:
 |---|---|---|
 | – | gewisse Beanspruchung der Sinnes- |
 
-organe und gelegentlich leicht erschwerende Umgebungseinflüsse (Restauration) 76
+organe und gelegentlich leicht erschwerende Umgebungseinflüsse (Restauration) 78
 
 Funktionskette Assistenzfunktionen Handwerk und Technik
 
@@ -2089,7 +2268,7 @@ Ausführung von sehr einfachen manu- Wie LK 1, jedoch zusätzlich:
 | ellen Tätigkeiten im Bereich Garten- | – | sehr schmutzige Reinigungsarbeiten |
 |---|---|---|
 | bau, Landwirtschaft,Tiefbau,Wald- | – | Ausführung von einfachen manuel- |
-| bewirtschaftung, Werkstätten usw. nach | len Tätigkeiten |
+| bewirtschaftung,Werkstätten usw. nach | len Tätigkeiten |
 | konkreten Anweisungen: | – | Erledigung einfacher Unterhalts- |
 | – | Reinigungsarbeiten aller Art | arbeiten an Fahrzeugen, Maschinen, |
 | – | Erledigung einfacher Unterhalts- | Geräten usw. |
@@ -2098,19 +2277,16 @@ Ausführung von sehr einfachen manu- Wie LK 1, jedoch zusätzlich:
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
 | – | Ausbildung und Einarbeitung, | Wie LK 1, jedoch zusätzlich: |
-| 1⁄[^zuordnung_der_beruflichen_tätigkeiten-31] Jahr | – | Ausbildung und Einarbeitung, |
-
-<sup>1</sup> ⁄[^zuordnung_der_beruflichen_tätigkeiten-32] Jahr – erhebliche Körpergewandtheit und
-
+| 1⁄4 Jahr | – | Ausbildung und Einarbeitung, |
+| – | erhebliche Körpergewandtheit und | [^2_umschreibung_der_funktionen-5]⁄2 Jahr |
 | Handfertigkeit | – | gewisse Praxiskenntnisse |
-|---|---|---|
 | Besonderes: | Besonderes: |
 | – | hohe physische Beanspruchung | wie LK 1 |
 | – | oft erschwerende Umgebungs- | (Bei technischen Aufgaben sind die |
 | einflüsse | Beanspruchungen und die Umgebungs- |
 | – | teilweise unregelmässige Arbeitszeit | einflüsse weniger ausgeprägt.) |
 
-77
+79
 
 Lohnklasse 3 Lohnklasse 4
 
@@ -2137,11 +2313,8 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | – | Ausbildung und Einführung am | Wie LK 3, jedoch zusätzlich: |
 |---|---|---|
 | Arbeitsplatz, 1 Jahr | – | Ausbildung und Einführung am |
-
-Arbeitsplatz, 1[^zuordnung_der_beruflichen_tätigkeiten-33]⁄[^zuordnung_der_beruflichen_tätigkeiten-34] Jahre – erweiterte Praxiskenntnisse
-
+| – | erweiterte Praxiskenntnisse | Arbeitsplatz, 1[^2_umschreibung_der_funktionen-6]⁄2 Jahre |
 | – | erhebliche Körpergewandtheit und | – | erhebliche Praxiskenntnisse |
-|---|---|---|---|
 
 Handfertigkeit bzw. Fingerfertigkeit (Bereich Labor)
 
@@ -2151,7 +2324,7 @@ Besonderes: Besonderes:
 |---|---|---|
 | – | oft erschwerende Umgebungs- |
 
-einflüsse – teilweise unregelmässige Arbeitszeit (Bei technischen Aufgaben sind die Beanspruchungen und die Umgebungseinflüsse weniger ausgeprägt.) 78
+einflüsse – teilweise unregelmässige Arbeitszeit (Bei technischen Aufgaben sind die Beanspruchungen und die Umgebungseinflüsse weniger ausgeprägt.) 80
 
 Funktionskette Handwerk und Technik
 
@@ -2164,7 +2337,7 @@ Ausführung vielseitiger handwerklicher Wie LK 4, jedoch zusätzlich:
 | oder technischer Tätigkeiten im Bereich | – | Erledigung von Reparaturen an |
 |---|---|---|
 | Gartenbau, Landwirtschaft, Labor,Tief- | Fahrzeugen, Geräten oder Unter- |
-| bau, Waldbewirtschaftung,Werkstätten, | haltsaufgaben an technischen |
+| bau,Waldbewirtschaftung,Werkstätten, | haltsaufgaben an technischen |
 | Gebäudeunterhalt usw. nach konkreten | Anlagen |
 | Anweisungen: | – | Bedienung und Wartung von |
 | – | Erledigung verschiedener Arbeiten | Spezialfahrzeugen und -maschinen |
@@ -2191,7 +2364,7 @@ Besonderes: Besonderes:
 |---|---|---|
 | – | teilweise sehr erschwerende |
 
-Umgebungseinflüsse (Bei technischen Aufgaben sind die Beanspruchung und die Umgebungseinflüsse weniger ausgeprägt.) 79
+Umgebungseinflüsse (Bei technischen Aufgaben sind die Beanspruchung und die Umgebungseinflüsse weniger ausgeprägt.) 81
 
 Lohnklasse 6 Lohnklasse 7
 
@@ -2202,7 +2375,7 @@ Ausführung vielseitiger handwerklicher Wie LK 6, jedoch zusätzlich:
 | oder technischer Tätigkeiten im Bereich | – | Erledigung sehr schwieriger Repa- |
 |---|---|---|
 | Gartenbau, Landwirtschaft, Labor,Tief- | raturen bzw.Wartung technisch sehr |
-| bau, Waldbewirtschaftung,Werkstätten, | komplizierter Anlagen |
+| bau,Waldbewirtschaftung,Werkstätten, | komplizierter Anlagen |
 | Gebäudeunterhalt usw. aufgrund von | – | Verantwortung für einen speziali- |
 | klaren Richtlinien: | sierten technischen Ablauf |
 | – | Erledigung schwieriger Arbeiten an |
@@ -2223,7 +2396,7 @@ Besonderes: Besonderes:
 | – | erhebliche physische Beanspru- | wie LK 6 |
 |---|---|---|
 
-chung – teilweise erschwerende Umgebungseinflüsse (Bei technischen Aufgaben sind die Beanspruchung und die Umgebungseinflüsse weniger ausgeprägt.) 80
+chung – teilweise erschwerende Umgebungseinflüsse (Bei technischen Aufgaben sind die Beanspruchung und die Umgebungseinflüsse weniger ausgeprägt.) 82
 
 Funktionskette Leitung Handwerk und Technik
 
@@ -2256,7 +2429,7 @@ Besonderes: Besonderes:
 | – | teilweise leicht erschwerende | wie LK 7 |
 |---|---|---|
 
-Umgebungseinflüsse 81
+Umgebungseinflüsse 83
 
 Lohnklasse 9 Lohnklasse 10
 
@@ -2280,7 +2453,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 (Technikerschule TS oder Höhere Fachprüfung) und Führungsausbildung oder Zusatzausbildung in Projektmanagement bei Projektverantwortung – erhebliche Praxiskenntnisse – erhebliche Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
 
-Besonderes: Besonderes: 82
+Besonderes: Besonderes: 84
 
 Funktionskette Technische Sachbearbeitung
 
@@ -2293,7 +2466,7 @@ Ausführung relativ anspruchsvoller Wie LK 7, jedoch zusätzlich: technischer od
 | – | Überwachung und Wartung schwie- | Projekte): |
 |---|---|---|
 | rigerer technischer Einrichtungen | – | Erteilung schwieriger Auskünfte |
-| wie z.B.Anlagen im Kantonsspital | – | Durchführung anspruchsvoller |
+| wie z. B.Anlagen im Kantonsspital | – | Durchführung anspruchsvoller |
 | – | Ausarbeitung relativ einfacher | chemisch-technischer Laborunter- |
 | Projektentwürfe (z.B. Bereich Bau, | suchungen |
 | Landschaft) nach Vorgaben | – | Vermittlung vielfältiger theoreti- |
@@ -2323,7 +2496,7 @@ Besonderes: Besonderes:
 |---|---|---|
 | – | teilweise leicht erschwerende |
 
-Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 83
+Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 85
 
 Lohnklasse 9 Lohnklasse 10
 
@@ -2354,21 +2527,52 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 
 prüfung mit entsprechenden Kenntnissen – erhebliche Praxiskenntnisse – erhebliche Kenntnisse der Prozesse und Abläufe
 
-Besonderes: Besonderes: Funktionsraster: <sup>e. Öffentliche Sicherheit</sup> Funktionsraster: e. Öffentliche Sicherheit
+Besonderes: Besonderes: 86 87
 
-| FG | Funktion | Klassen | [^zuordnung_der_beruflichen_tätigkeiten-35] | [^zuordnung_der_beruflichen_tätigkeiten-36] | [^zuordnung_der_beruflichen_tätigkeiten-37] | [^zuordnung_der_beruflichen_tätigkeiten-38] | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+<sup>17</sup>
 
-5-8 III <sup>Allgemeiner Polizeidienst</sup>
+<sup>16</sup>
 
-8-10 III <sup>Leitung Dienst- oder Fachgruppe Polizei</sup>
+<sup>15</sup>
 
-8-10 III <sup>Spezialisierter Polizeidienst</sup>
+<sup>14</sup>
 
-| II | Leitung Teilbereich Polizei | 10-13 |
-|---|---|---|
+<sup>13</sup>
 
-85 86
+<sup>12</sup>
+
+<sup>11</sup>
+
+<sup>10</sup>
+
+<sup>9</sup>
+
+<sup>8</sup>
+
+<sup>7</sup>
+
+<sup>6</sup>
+
+<sup>5</sup>
+
+<sup>4</sup>
+
+<sup>3</sup>
+
+<sup>2</sup>
+
+<sup>1</sup>
+
+Klassen 10-13 8-10 <sup>8-10</sup> 5-8
+
+Funktionsraster: e. Öffentliche Sicherheit Funktionsraster: <sup>e. Öffentliche Sicherheit</sup> Leitung Dienst- oder Fachgruppe Polizei Spezialisierter Polizeidienst Leitung Teilbereich Polizei Allgemeiner Polizeidienst Funktion
+
+FG
+
+| III | III | III | II |
+|---|---|---|---|
+
+88
 
 Funktionskette Allgemeiner Polizeidienst
 
@@ -2383,7 +2587,7 @@ Absolvieren einer einjährigen theore- Erstinterventionen in einfacheren tischen
 | Zentralschweizer Polizeischule (ZSPS) | lungen |
 | gemäss Lehrplan | – | Informationsbeschaffung, Rappor- |
 
-tierung, Verzeigung (Ermittlung und Erhebung) – Mithilfe bei Erstinterventionen in schwierigen Situationen – Betreuung und Beratung der Bevölkerung in polizeilichen Belangen (Patrouillendienst, Schalterdienst)
+tierung,Verzeigung (Ermittlung und Erhebung) – Mithilfe bei Erstinterventionen in schwierigen Situationen – Betreuung und Beratung der Bevölkerung in polizeilichen Belangen (Patrouillendienst, Schalterdienst)
 
 Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
 
@@ -2392,7 +2596,7 @@ Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertig
 | Vorbildung oder gleichwertige | Polizeiausbildung |
 | Ausbildung | – | erweiterte Praxiskenntnisse |
 | (Aufnahmebedingungen gemäss Richt- | – | gewisse Kenntnisse der Prozesse |
-| linien der Luzerner Polizei[^zuordnung_der_beruflichen_tätigkeiten-39]) | und Abläufe innerhalb der |
+| linien der Luzerner Polizei[^2_umschreibung_der_funktionen-7]) | und Abläufe innerhalb der |
 
 Dienststelle – erhebliche Körpergewandtheit und Handfertigkeit
 
@@ -2400,7 +2604,7 @@ Besonderes: Besonderes:
 
 – erhebliche psychische Beanspruchung – gewisse physische Beanspruchung – teilweise sehr erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit
 
-<sup>1</sup> <sup>Gemäss</sup> <sup>Änderung</sup> <sup>vom</sup> <sup>10.</sup> <sup>November</sup> <sup>2009,</sup> <sup>in</sup> <sup>Kraft</sup> <sup>seit</sup> <sup>dem</sup> <sup>1.</sup> <sup>Januar</sup> <sup>2010</sup> <sup>(G</sup> <sup>2009</sup> <sup>369),</sup> <sup>wurde</sup> der <sup>Begriff</sup> <sup>«Kantonspolizei»</sup> <sup>durch</sup> <sup>«Luzerner</sup> <sup>Polizei»</sup> <sup>ersetzt.</sup> 87
+<sup>1</sup> <sup>Gemäss</sup> <sup>Änderung</sup> <sup>vom</sup> <sup>10.</sup> <sup>November</sup> <sup>2009,</sup> <sup>in</sup> <sup>Kraft</sup> <sup>seit</sup> <sup>dem</sup> <sup>1.</sup> <sup>Januar</sup> <sup>2010</sup> <sup>(G</sup> <sup>2009</sup> <sup>369),</sup> <sup>wurde</sup> der <sup>Begriff</sup> <sup>«Kantonspolizei»</sup> <sup>durch</sup> <sup>«Luzerner</sup> <sup>Polizei»</sup> <sup>ersetzt.</sup> 89
 
 Lohnklasse 7 Lohnklasse 8
 
@@ -2434,7 +2638,7 @@ Besonderes: Besonderes:
 | wie LK 6 | – | erhebliche psychische Beanspru- |
 |---|---|---|
 
-chung – gewisse physische Beanspruchung – teilweise sehr erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 88
+chung – gewisse physische Beanspruchung – teilweise sehr erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 90
 
 Funktionskette Leitung Dienst- oder Fachgruppe Polizei
 
@@ -2466,7 +2670,7 @@ Besonderes: Besonderes:
 | – | gewisse physische und psychische | wie LK 8 |
 |---|---|---|
 
-Beanspruchung – teilweise erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 89
+Beanspruchung – teilweise erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit 91
 
 Lohnklasse 10
 
@@ -2480,7 +2684,7 @@ Ausbildung, Praxiskenntnisse, Fertigkeiten:
 
 Besonderes:
 
-– gewisse psychische Beanspruchung – unregelmässige und beschränkt planbare Arbeitszeit 90
+– gewisse psychische Beanspruchung – unregelmässige und beschränkt planbare Arbeitszeit 92
 
 Funktionskette Spezialisierter Polizeidienst
 
@@ -2517,7 +2721,7 @@ Besonderes: Besonderes:
 | – | erhebliche psychische Beanspru- | wie LK 8 |
 |---|---|---|
 
-chung – teilweise leicht erschwerende Umgebungseinflüsse – recht häufig unregelmässige Arbeitszeit 91
+chung – teilweise leicht erschwerende Umgebungseinflüsse – recht häufig unregelmässige Arbeitszeit 93
 
 Lohnklasse 10
 
@@ -2531,7 +2735,7 @@ Ausbildung, Praxiskenntnisse, Fertigkeiten:
 
 Besonderes:
 
-– teilweise leicht erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 92
+– teilweise leicht erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 94
 
 Funktionskette Leitung Teilbereich Polizei
 
@@ -2566,7 +2770,7 @@ Besonderes: Besonderes:
 | – | teilweise leicht erschwerende | wie LK 10 |
 |---|---|---|
 
-Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 93
+Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit 95
 
 Lohnklasse 12 Lohnklasse 13
 
@@ -2603,292 +2807,153 @@ Besonderes: Besonderes:
 | – | teilweise unregelmässige Arbeitszeit | wie LK 12 |
 |---|---|---|
 
-[^zuordnung_der_beruflichen_tätigkeiten-1]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-2]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-3]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
-[^zuordnung_der_beruflichen_tätigkeiten-4]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
-[^zuordnung_der_beruflichen_tätigkeiten-5]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-6]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-7]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
-[^zuordnung_der_beruflichen_tätigkeiten-8]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
-[^zuordnung_der_beruflichen_tätigkeiten-9]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-10]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-11]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-12]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-13]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-14]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
-[^zuordnung_der_beruflichen_tätigkeiten-15]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
-[^zuordnung_der_beruflichen_tätigkeiten-16]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-17]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-18]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
-[^zuordnung_der_beruflichen_tätigkeiten-19]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
-[^zuordnung_der_beruflichen_tätigkeiten-20]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-21]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-22]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-23]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-24]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
-[^zuordnung_der_beruflichen_tätigkeiten-25]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
-[^zuordnung_der_beruflichen_tätigkeiten-26]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
-[^zuordnung_der_beruflichen_tätigkeiten-27]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-28]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-29]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-30]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-31]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
-[^zuordnung_der_beruflichen_tätigkeiten-32]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-33]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-34]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-35]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
-[^zuordnung_der_beruflichen_tätigkeiten-36]: SRL Nr. 73
-[^zuordnung_der_beruflichen_tätigkeiten-37]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
-[^zuordnung_der_beruflichen_tätigkeiten-38]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
-[^zuordnung_der_beruflichen_tätigkeiten-39]: Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
+96
 
-## Einreihung der Funktionsgruppe I in die Lohnklassen 
+[^2_umschreibung_der_funktionen-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+[^2_umschreibung_der_funktionen-2]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+[^2_umschreibung_der_funktionen-3]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+[^2_umschreibung_der_funktionen-4]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+[^2_umschreibung_der_funktionen-5]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+[^2_umschreibung_der_funktionen-6]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+[^2_umschreibung_der_funktionen-7]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
-## 1. Berufliche Tätigkeiten der Funktionsgruppe I (vom Regierungsrat gewählt; oberstes Kader gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 23. Juni 2002[^1_berufliche_tätigkeiten_der_funktionsgr-1])[^1_berufliche_tätigkeiten_der_funktionsgr-2]
+## Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen 
 
-– Leiterinnen und Leiter von Dienststellen – Departementssekretärinnen und Departementssekretäre – Rechtskonsulent oder Rechtskonsulentin des Regierungsrates – Beauftragter oder Beauftragte für Datenschutz
+## 1. Berufliche Tätigkeiten der Funktionsgruppe Ia (oberstes Führungskader der Verwaltung, der Gerichte und der Strafverfolgungsbehörden gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 12. September 2011) 
 
-[^1_berufliche_tätigkeiten_der_funktionsgr-1]: SRL Nr. 73
-[^1_berufliche_tätigkeiten_der_funktionsgr-2]: Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
+– Leiterinnen und Leiter von Dienststellen – Departementssekretärinnen und Departementssekretäre – Rechtskonsulent oder Rechtskonsulentin des Regierungsrates – Beauftragter oder Beauftragte für Datenschutz – Oberstaatsanwalt oder Oberstaatsanwältin – Generalsekretär oder Generalsekretärin der Gerichte 2. Instanz – Präsident oder Präsidentin der Gruppe erstinstanzliche Gerichte
 
-## 2. Berufliche Tätigkeiten der Funktionsgruppe I (nicht vom Regierungsrat gewählt)[^2_berufliche_tätigkeiten_der_funktionsgr-1]
+## 2. Berufliche Tätigkeiten der Funktionsgruppe Ib (oberes Fach- und Führungskader der Gerichte und der Strafverfolgungsbehörden, Sonderfunktionen gemäss 
 
-[^2_berufliche_tätigkeiten_der_funktionsgr-1]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+### 99
 
-## 3. Bewertungskriterien für die Einreihung in Besoldungsklassen
+### Anhang 3[^anhang_3-1]
 
-a. Fachkompetenz und Fachwissen: – Breite: erforderliches Wissensspektrum – Halbwertszeit: Gültigkeitsdauer des erforderlichen Wissens b. Selbstkompetenz: – Selbständigkeit: Innovations- und Kreativitätsbedarf, Komplexität der erforderlichen Problemlösungen, Konzepte und Strategien – Flexibilität: Dynamik der Aufgabenstellung, Problemvielfalt und -wechsel, Change-Bedarf – Wirtschaftliche Bedeutung: eigener Budgetrahmen (Sachbudgets), Grad der Fremdbeeinflussung c. Sozialkompetenz: – Kommunikation/Kooperation: Koordinations- und Vernetzungsgrad – Psychische Belastung: Exponiertheit gegenüber der Öffentlichkeit d. Führungs- und Beratungskompetenz: – Führungskompetenz: Führungsspanne und Personalstruktur des Führungsbereichs – Beratungskompetenz: Beratungslevel, Schwierigkeitsgrad der Inhalte Anhang 3
+[^anhang_3-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
-## Stundenlöhne gemäss § 3 der Besoldungsordnung
+### Fr. 63.–/Std.
 
-Angestellte, die unregelmässig, stundenweise, in der Regel nebenamtlich mit folgenden nicht in Lohnklassen eingereihten Tätigkeiten beschäftigt sind, haben Anspruch auf nachstehende Stundenlöhne:
+### Fr. 53.–/Std.
 
-Finanzdepartement
+### Fr. 42.–/Std.
 
-| – | Präsident oder Präsidentin der Steuerkommission für die | Fr.   80.–/Stunde |
+### Fr. 42.–/Std.
+
+#### § 2 der Besoldungsordnung für das Staatspersonal vom 12. September 2011)  <a id="art-2"></a>
+
+98
+
+## 3. Bewertungskriterien für die Einreihung in Lohnklassen
+
+a. Fachkompetenz und Fachwissen: – Breite: erforderliches Wissensspektrum – Halbwertszeit: Gültigkeitsdauer des erforderlichen Wissens b. Selbstkompetenz: – Selbständigkeit: Innovations- und Kreativitätsbedarf, Komplexität der erforderlichen Problemlösungen, Konzepte und Strategien – Flexibilität: Dynamik der Aufgabenstellung, Problemvielfalt und -wechsel, Change-Bedarf – Wirtschaftliche Bedeutung: eigener Budgetrahmen (Sachbudgets), Grad der Fremdbeeinflussung c. Sozialkompetenz: – Kommunikation/Kooperation: Koordinations- und Vernetzungsgrad – Psychische Belastung: Exponiertheit gegenüber der Öffentlichkeit d. Führungs- und Beratungskompetenz: – Führungskompetenz: Führungsspanne und Personalstruktur des Führungsbereichs – Beratungskompetenz: Beratungslevel, Schwierigkeitsgrad der Inhalte
+
+## Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung 
+
+Die Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz werden wie folgt festgelegt:
+
+## 1. Generelle Regelung
+
+Präsident oder Präsidentin Kommissionen mit Entscheidungskompetenz Kommissionen mit beratender Tätigkeit Aufsichtskommissionen, Prüfungskommissionen
+
+Die Höhe des Stundenansatzes richtet sich nach der Art der Kommissionstätigkeit, welche durch die Wahlbehörde bei der Kommissionsbestellung festzulegen ist. Es können pauschale Entschädigungen festgelegt werden.
+
+## 2. Besondere Regelungen
+
+100
+
+Justiz- und Sicherheitsdepartement
+
+| – | Präsident oder Präsidentin des Einigungsamtes | Fr.   84.–/Std. |
+|---|---|---|
+| – | Vizepräsident oder Vizepräsidentin und Mitglieder |
+| des Einigungsamtes | Fr.   63.–/Std. |
+| – | Arzt oder Ärztin für die Haft- und Untersuchungsanstalt |
+| Grosshof | gemäss gelten- |
+
+dem Krankenkassentarif
+
+| – | Arzt oder Ärztin für die Strafanstalt Wauwilermoos | gemäss gelten- |
 |---|---|---|
 
-Veranlagung der juristischen Personen und der Kollektiv- und Kommanditgesellschafter/-gesellschafterinnen
+dem Krankenkassentarif
 
-| – | Mitglieder der Steuerkommission für die Veranlagung | Fr.   60.–/Stunde |
+Gesundheits- und Sozialdepartement – Amtsarzt oder -ärztin sowie deren Stellvertretung für die Erstellung des Jahresberichts und die Teilnahme an Sitzungen Fr.   94.–/Std. – Schatzungsexperte oder -expertin in der Tierseuchenbekämpfung Fr.   53.–/Std. – Präsident oder Präsidentin der Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen Fr.   84.–/Std. – Mitglieder der Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen Fr.   63.–/Std. – Mitglieder der Fachkommission gemäss Psychotherapeutenverordnung, die nebst dieser nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) Fr.   74.–/Std. – Bieneninspektor oder -inspektorin für amtliche Tätigkeiten inklusive Sitzungen mit Ausnahme des Ausstellens von Verkehrsscheinen Fr.   53.–/Std. – Hilfskräfte des Bieneninspektors oder der Bieneninspektorin für Tätigkeiten nach der Kantonalen Tierseuchenverordnung<sup>2</sup> Fr.   42.–/Std.
+
+| – | Fürsorgearzt oder -ärztin der Sozialberatungszentren | gemäss gelten- |
 |---|---|---|
 
-der juristischen Personen und der Kollektiv- und Kommanditgesellschafter/-gesellschafterinnen
+dem Krankenkassentarif
 
-| – | Präsident oder Präsidentin der Steuerkommission für die | Fr.   80.–/Stunde |
+| – | Präsident oder Präsidentin der Beschwerdestelle | Fr. 100.–/Std.3 |
 |---|---|---|
 
-Veranlagung der Selbständigerwerbenden (ohne Landwirtschaft)
+zur Spitalaufnahme
 
-| – | Mitglieder der Steuerkommission für die Veranlagung | Fr.   60.–/Stunde |
+| – | Mitglieder der Beschwerdestelle zur Spitalaufnahme | Fr.   80.–/Std.4 |
 |---|---|---|
 
-der Selbständigerwerbenden (ohne Landwirtschaft)
+<sup>2</sup> <sup>SRL Nr. 845</sup>
 
-| – | Einschätzerinnen und Einschätzer für die Veranlagung | Fr.   50.–/Stunde |
+<sup>3</sup> <sup>Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar</sup> 2012 (G 2011 340).
+
+<sup>4</sup> <sup>Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar</sup> 2012 (G 2011 340). 101
+
+– Mitglieder der Kinderschutzgruppe, die nebst dieser nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) Fr.   74.–/Std.<sup>5</sup>
+
+Bau-, Umwelt- und Wirtschaftsdepartement – Präsident oder Präsidentin der Kostenverteilerkommission für Landzusammenlegungen Fr.   63.–/Std. – Sekretär oder Sekretärin der Kostenverteilerkommission für Landzusammenlegungen Fr.   58.–/Std. – Sekretär oder Sekretärin der Schätzungskommission für die Zusammenlegung von Land und Wald Fr.   58.–/Std.
+
+Gerichte
+
+| – | Ersatzrichterinnen und -richter des Obergerichts | Fr. 105.–/Std. |
 |---|---|---|
-
-der natürlichen Personen
-
-| – | Schätzer oder Schätzerin für die Schatzung des unbe- | Fr.   45.–/Stunde |
-|---|---|---|
-
-weglichen Vermögens
-
-| – | Schätzer oder Schätzerin mit Sonderaufträgen für die | Fr.   50.–/Stunde |
-|---|---|---|
-
-Schatzung des unbeweglichen Vermögens
-
-| – | Schätzer oder Schätzerin für komplexe Schatzungen des | Fr.   60.–/Stunde |
-|---|---|---|
-
-unbeweglichen Vermögens
-
-| – | Präsident oder Präsidentin der Schlichtungsstelle | Fr.   80.–/Stunde |
-|---|---|---|
-| – | Vizepräsident oder Vizepräsidentin der Schlichtungsstel- | Fr.   70.–/Stunde |
-
-le
-
-| – | Mitglieder der Schlichtungsstelle | Fr.   60.–/Stunde |
-|---|---|---|
-
-Justiz- und Sicherheitsdepartement<sup>1</sup>
-
-| – | Präsident oder Präsidentin des Einigungsamtes | Fr.   80.–/Stunde |
-|---|---|---|
-| – | Vizepräsident oder Vizepräsidentin und Mitglieder des | Fr.   60.–/Stunde |
-
-Einigungsamtes
-
-<sup>1</sup> <sup>Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).</sup> Gesundheits- und Sozialdepartement
-
-| – | Amtsarzt oder Amtsärztin sowie deren Stellvertretung | Fr.   90.–/Stunde |
-|---|---|---|
-
-für das Erstellen des Jahresberichts und die Teilnahme an Sitzungen
-
-| – | Mitglieder der Fachkommission gemäss Psychothera- | Fr.   70.–/Stunde |
-|---|---|---|
-
-peutenverordnung, die nebst der Kommissionstätigkeit nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen)
-
-| – | Präsident oder Präsidentin und Mitglieder des Sanitäts- | Fr.   75.–/Stunde |
-|---|---|---|
-
-rates, die nebst dieser Tätigkeit nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen)
-
-| – | Amtstierarzt oder Amtstierärztin und deren Stellvertre- | Fr.   90.–/Stunde |
-|---|---|---|
-
-tung für amtliche Tätigkeiten und Sitzungen
-
-| – | Schatzungsexperte oder Schatzungsexpertin in der Tier- | Fr.   50.–/Stunde |
-|---|---|---|
-
-seuchenbekämpfung
-
-| – | Bieneninspektor oder Bieneninspektorin für amtliche | Fr.   40.–/Stunde |
-|---|---|---|
-
-Tätigkeiten inklusive Sitzungen mit Ausnahme des Ausstellens von Verkehrsscheinen
-
-| – | Präsident oder Präsidentin der Schlichtungsstelle nach | Fr.   80.–/Stunde2 |
-|---|---|---|
-
-dem Gesetz über soziale Einrichtungen
-
-| – | Mitglieder der Schlichtungsstelle nach dem Gesetz über | Fr.   60.–/Stunde3 |
-|---|---|---|
-
-soziale Einrichtungen
-
-Bau-, Umwelt- und Wirtschaftsdepartement<sup>4</sup>
-
-| – | Viehwirtschaftsberater oder Viehwirtschaftsberaterin | Fr.   45.–/Stunde |
-|---|---|---|
-| – | Präsident oder Präsidentin der Bodenrechtskommission | Fr.   60.–/Stunde |
-| – | Mitglieder der Bodenrechtskommission | Fr.   50.–/Stunde |
-| – | Sekretär oder Sekretärin der Bodenrechtskommission | Fr.   55.–/Stunde |
-
-sowie deren Stellvertretung
-
-| – | Präsident oder Präsidentin der Kostenverteilerkommissi- | Fr.   60.–/Stunde |
-|---|---|---|
-
-on für Landzusammenlegungen
-
-| – | Sekretär oder Sekretärin der Kostenverteilerkommission | Fr.   55.–/Stunde |
-|---|---|---|
-
-für Landzusammenlegungen
-
-| – | Sekretär oder Sekretärin der Schätzungskommission für | Fr.   55.–/Stunde |
-|---|---|---|
-
-die Zusammenlegung von Land und Wald
-
-<sup>2</sup> <sup>Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008</sup> (G 2008 375).
-
-<sup>3</sup> <sup>Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008</sup> (G 2008 375).
-
-<sup>4</sup> <sup>Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in</sup> Kraft seit dem 1. Juli 2003 (G 2003 89). Gerichte<sup>5</sup>
-
-| – | Ersatzrichter oder Ersatzrichterin des Obergerichts | Fr. 100.–/Stunde |
-|---|---|---|
-| – | Mitglieder und Ersatzmitglieder der Aufsichtsbehörde | Fr. 100.–/Stunde |
-
-über die Anwältinnen und Anwälte
-
-| – | Mitglieder und Ersatzmitglieder der Aufsichtsbehörde | Fr. 100.–/Stunde |
-|---|---|---|
-
-über die Urkundspersonen
-
-| – | nebenamtlicher Fachrichter oder nebenamtliche Fach- | Fr. 100.–/Stunde |
-|---|---|---|
-
-richterin des Verwaltungsgerichts
-
-| – | Ersatzrichter oder Ersatzrichterin des Verwaltungsge- | Fr. 100.–/Stunde |
-|---|---|---|
-
-richts
-
-| – | Präsident oder Präsidentin der Schlichtungsbehörde | Fr.   80.–/Stunde |
-|---|---|---|
-
-Miete und Pacht
-
-| – | nichtparitätische Mitglieder der Schlichtungsbehörde | Fr.   70.–/Stunde |
-|---|---|---|
-
-Miete und Pacht
-
-| – | paritätische Mitglieder der Schlichtungsbehörde Miete | Fr.   60.–/Stunde |
-|---|---|---|
-
-und Pacht
-
-| – | paritätische Mitglieder der Schlichtungsbehörde Arbeit | Fr.   60.–/Stunde |
-|---|---|---|
-| – | paritätische Mitglieder der Schlichtungsbehörde | Fr.   60.–/Stunde |
-
-Gleichstellung
-
-| – | Mitglieder der kantonalen Schätzungskommission nach | Fr.  100.–/Stunde |
-|---|---|---|
-
-Enteignungsgesetz
-
-| – | Sekretär oder Sekretärin der kantonalen Schätzungs- | Fr.   65.–/Stunde |
-|---|---|---|
-
-kommission nach Enteignungsgesetz
-
-Die Erhaltung der Kaufkraft dieser Lohnansätze wird aufgrund des Indexstandes November 2002 gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100) berechnet.
-
-<sup>5</sup> <sup>Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).</sup> Anhang 4
-
-## Vergütungen für besondere Arbeitsleistungen gemäss § 21 der Besoldungsverordnung 
-
-Die Stelleninhaberinnen und -inhaber mit folgenden beruflichen Tätigkeiten haben Anspruch auf die nachstehenden Vergütungen für besondere Arbeitsleistungen:
-
-| – | Arzt oder Ärztin für die Haft- und Untersu- | Vergütung gemäss geltendem |
-|---|---|---|
-| chungsanstalt Grosshof | Krankenkassentarif |
-| – | Arzt oder Ärztin für die Strafanstalt Wauwiler- | Vergütung gemäss geltendem |
-| moos | Krankenkassentarif |
-| – | Fürsorgearzt oder Fürsorgeärztin der Sozialbera- | Vergütung gemäss geltendem |
-| tungszentren | Krankenkassentarif |
+| – | Mitglieder und Ersatzmitglieder der Aufsichtsbehörde |
+| über die Anwältinnen und Anwälte | Fr. 105.–/Std. |
+| – | Mitglieder und Ersatzmitglieder der Aufsichtsbehörde |
+| über die Urkundspersonen | Fr. 105.–/Std. |
+| – | nebenamtliche Fachrichterinnen und -richter |
+| des Verwaltungsgerichts | Fr. 105.–/Std. |
+| – | Ersatzrichterinnen und -richter des Verwaltungsgerichts | Fr. 105.–/Std. |
+| – | Präsident oder Präsidentin der Schlichtungsbehörde |
+| Miete und Pacht | Fr.   84.–/Std. |
+| – | nichtparitätische Mitglieder der Schlichtungsbehörde |
+| Miete und Pacht | Fr.   74.–/Std. |
+| – | paritätische Mitglieder der Schlichtungsbehörde |
+| Miete und Pacht | Fr.   63.–/Std. |
+| – | paritätische Mitglieder der Schlichtungsbehörde Arbeit | Fr.   63.–/Std. |
+| – | paritätische Mitglieder der Schlichtungsbehörde |
+| Gleichstellung | Fr.   63.–/Std. |
+| – | Mitglieder der kantonalen Schätzungskommission |
+| nach Enteignungsgesetz | Fr. 105.–/Std. |
+| – | Sekretär oder Sekretärin der kantonalen Schätzungs- |
+| kommission nach Enteignungsgesetz | Fr.   68.–/Std. |
+
+## 3. Generelle Anpassung
+
+Die Stundenansätze entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen der gewährten generellen Lohnanpassungen.
+
+<sup>5</sup> <sup>Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 318). 102 103
+
+Anhang 4<sup>1</sup>
+
+<sup>1</sup> <sup>Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012</sup> (G 2011 319). 104 105
 
 Anhang 5<sup>1</sup>
 
 ## Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung 
 
-Funktionszulagen für die Geschäftsleitung Die folgenden Angestellten haben Anspruch auf die nachstehenden Funktionszulagen:
+Funktionszulagen für die Geschäftsleitung Die folgenden Angestellten haben Anspruch auf die nachstehenden Funktionszulagen: – Gerichtspräsidentinnen und -präsidenten der Bezirksgerichte, wobei der Präsident oder die Präsidentin der Gruppe erstinstanzliche Gerichte keine Funktionszulage erhält Fr. 6238.–/Jahr
 
-| – | Gerichtspräsidentinnen und Gerichtspräsidenten der Bezirks- | Fr. 6000.–/Jahr |
+| – | Gerichtspräsident oder -präsidentin des Kriminalgerichts | Fr. 3119.–/Jahr |
 |---|---|---|
+| – | Obmann oder Obfrau der Regierungsstatthalterinnen und |
+| -statthalter | Fr. 2184.–/Jahr |
 
-gerichte, wobei der Präsident oder die Präsidentin der Gruppe erstinstanzliche Gerichte keine Funktionszulage erhält
+Die Funktionszulagen entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen der gewährten generellen Lohnanpassungen.
 
-| – | Gerichtspräsident oder Gerichtspräsidentin des Kriminalge- | Fr. 3000.–/Jahr |
-|---|---|---|
+Die mit diesen Arbeiten allenfalls verbundenen Mehr- und Überstunden sind mit der Funktionszulage abgegolten.
 
-richts
+<sup>1</sup> <sup>Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).</sup> 106 107
 
-| – | Obmann oder Obfrau der Regierungsstatthalterinnen und | Fr. 2100.–/Jahr |
-|---|---|---|
+Anhang 6<sup>1</sup>
 
--statthalter
-
-Die Erhaltung der Kaufkraft dieser Funktionszulagen wird aufgrund des Indexstandes November 2002 gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100 Punkte) berechnet. Die mit diesen Arbeiten allenfalls verbundenen Überstunden sind mit der Funktionszulage abgegolten.
-
-<sup>1</sup> <sup>Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).</sup> Anhang 6
-
-## Vergütungen für Kommissionstätigkeit gemäss § 21 der Besoldungsverordnung 
-
-Gemäss § 5 der Personalverordnung haben Kommissionsmitglieder Anspruch auf die nachfolgenden Vergütungen sowie auf Spesenersatz. Weitere Ansprüche bestehen nicht. Gehört die Kommissionstätigkeit gemäss § 2 Unterabsatz f des Personalgesetzes zum Aufgabenbereich der oder des Angestellten, gilt die Teilnahme als Arbeitszeit und es besteht kein Anspruch auf eine Vergütung. Die Höhe des Stundenansatzes richtet sich nach der Art der Kommissionstätigkeit, welche durch die Wahlbehörde bei der Kommissionsbestellung festzulegen ist. Es können pauschale Entschädigungen festgelegt werden. Kommissionen mit beratender Tätigkeit Fr. 40.–/Stunde Kommissionen mit Entscheidungskompetenzen Fr. 50.–/Stunde Aufsichtskommissionen, Prüfungskommissionen Fr. 40.–/Stunde
+<sup>1</sup> <sup>Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012</sup> (G 2011 319).
