@@ -3,7 +3,7 @@ canton: "LU"
 nr: "746"
 title: "Kaminfegertarif"
 link: "https://www.lexfind.ch/fe/de/tol/11331"
-version_date: "2009-03-01"
+version_date: "2012-01-01"
 type: "Anderes"
 in_force_since: "1996-03-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 746 Kaminfegertarif 
 
-## vom 6. Februar 1996* (Stand 1. März 2009)
+## vom 6. Februar 1996* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 75 des Gesetzes über den Feuerschutz vom 5. November 1957[^vom_6_februar_1996_stand_1_märz_2009-1] , auf Antrag des Finanzdepartementes,
+gestützt auf § 75 des Gesetzes über den Feuerschutz vom 5. November 1957[^vom_6_februar_1996_stand_1_januar_2012-1] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_6_februar_1996_stand_1_märz_2009-1]: SRL Nr. 740
+[^vom_6_februar_1996_stand_1_januar_2012-1]: SRL Nr. 740
 
 ## I. Allgemeine Bestimmungen
 
@@ -159,11 +159,10 @@ Lehrlinge
 
 6
 
-|  |  |  |  | 81.00 |
-|---|---|---|---|---|
 | Arbeiten nach Vorgabezeit |  | Arbeiten nach | Aufwand |  |
+|---|---|---|---|---|
 | Grundtaxe |  |  |  |  |
-| Vorgabezeit in Min. 190 200 210 220 230 240 | Meister, Gesellen Lehrlinge in Fr. 228.00 240.00 252.00 264.00 276.00 288.00 | Zeitaufwand in Min. 190 200 210 220 230 240 | Meister, Gesellen in Fr. 228.00 240.00 252.00 264.00 276.00 288.00 | 85.50 90.00 94.50 99.00 103.50 108.00 |
+| Vorgabezeit in Min. 180 190 200 210 220 230 240 | Meister, Gesellen Lehrlinge in Fr. 216.00 228.00 240.00 252.00 264.00 276.00 288.00 | Zeitaufwand in Min. 180 190 200 210 220 230 240 | Meister, Gesellen in Fr. 216.00 228.00 240.00 252.00 264.00 276.00 288.00 | 81.00 85.50 90.00 94.50 99.00 103.50 108.00 |
 
 7
 
@@ -171,7 +170,7 @@ Anhang 2
 
 ## Vorgabezeit
 
-| 1. | Grundtaxe[^vorgabezeit-1] | 15 Min. |
+| 1. | Grundtaxe[^vorgabezeit-1] | 17 Min. |
 |---|---|---|
 
 Die Grundtaxe darf nur einmal pro selbständigen Haushalt verrechnet werden. Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen Arbeitsgang gereinigt werden, beträgt die Vorgabezeit 5 Minuten pro Wohnung, mindestens aber die volle Grundtaxe pro Haus. Bei gewerblich genutzten Häusern ist diese Regelung sinngemäss anzuwenden.
@@ -187,22 +186,22 @@ Die Grundtaxe darf nur einmal pro selbständigen Haushalt verrechnet werden. Bei
 
 8
 
-| 2.2 Zuschlag für Verbrennungshilfen und Einbauten bis 5 Bestandteile ab 6 Bestandteilen 2.3 Reinigung von Filteranlagen | in der Vorgabezeit inbegriffen 1/<sup>10</sup> der Vorgabezeit nach Aufwand |
+| 2.2 Zuschlag für Verbrennungshilfen und Einbauten bis 5 Bestandteile ab 6 Bestandteilen 2.3 Reinigung von Filteranlagen | in der Vorgabezeit inbegriffen 1/[^vorgabezeit-2] der Vorgabezeit nach Aufwand |
 |---|---|
 | 3. | Kochherd-, Kachel- und Backofenzentralheizungen, inkl. drei |
 
-Züge
+Züge[^vorgabezeit-3]
 
-| bis 20 kW     (17 200 kcal/h) ab 20,1 kW   (17 201 kcal/h) | 40 Min. 50 Min. |
+| bis 20 kW     (17 200 kcal/h) ab 20,1 kW   (17 201 kcal/h) | 45 Min. 55 Min. |
 |---|---|
 | Zuschlag für jeden weiteren Zug | 4 Min. |
 | Zuschlag für Bratöfen | 4 Min. |
 | Zuschlag für Schalenbrenner | 10 Min. |
 | 4. | Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und ähnliche |
 
-Anlagen
+Anlagen[^vorgabezeit-4]
 
-| Grundansatz inkl. ein Zug | 10 Min. |
+| Grundansatz inkl. ein Zug | 12 Min. |
 |---|---|
 | Zuschlag für jeden weiteren Zug | 4 Min. |
 | Zuschlag je Aufsatz | 6 Min. |
@@ -210,8 +209,8 @@ Anlagen
 | Grundansatz inkl. 3 Kochlöcher | 10 Min. |
 | Zuschlag für jedes weitere Kochloch (als ein Kochloch gelten auch Bratöfen, aushebbare und eingebaute Schiffe und Kochplatten) | 4 Min. |
 | Zuschlag für Warmwasser- und Boilereinbauten | 4 Min. |
-| 6.  Plattenherde |  |
-| bis 30 dm<sup>2</sup> Herdoberfläche | 16 Min. |
+| 6.  Plattenherde[^vorgabezeit-5] |  |
+| bis 30 dm<sup>2</sup> Herdoberfläche | 18 Min. |
 | Zuschlag für weitere 10 dm<sup>2</sup> je | 4 Min. |
 | Zuschlag für Warmwasser- und Boilereinbauten | 4 Min. |
 | Zuschlag für Bratöfen | 4 Min. |
@@ -225,16 +224,16 @@ Anlagen
 
 nach Aufwand
 
-9\. Kamine und Verbindungswege
+9\. Kamine und Verbindungswege[^vorgabezeit-6]
 
-Bei Zentralheizungen (Ziff. 2) sind Kontrolle und Reinigung der Kamine und bis 3 m lange Verbindungswege in der entsprechenden Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 9.4 verrechnet. Bei allen speziellen Zentralheizungen (Ziff. 3) und Einzelfeuerstellen (Ziff. 4–8) werden Kontrolle und Reinigung des Kamins und von über 3 m langen Verbindungswegen separat
+Bei Zentralheizungen (Ziff. 2) sind Kontrolle und Reinigung der Kamine und bis 3 m lange Verbindungswege in der entsprechenden Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 9.4 verrechnet. Bei allen speziellen Zentralheizungen (Ziff. 3) und Einzelfeuerstellen (Ziff. 4–8) werden Kontrolle und Reinigung des Kamins und von über 1 m langen Verbindungswegen separat
 
 |  | berechnet. |  |
 |---|---|---|
 | 9.1 | Kamine bis 9 m Länge 9–15 m Länge ab 15 m Länge | 12 Min. 16 Min. 20 Min. |
 | 9.2 | Steigbare Kamine Kamine, die zur Reinigung innen bestiegen werden müssen | nach Aufwand |
 | 9.3 | Ausbrennen nach Aufwand |  |
-| 9.4 | Verbindungswege 3–5 m Länge 5–8 m Länge ab 8 m Länge (für die Berechnung gelten zwei Winkel als 1 m Länge) | 6 Min. 10 Min. nach Aufwand |
+| 9.4 | Verbindungswege[^vorgabezeit-7] 1–5 m Länge 5–8 m Länge ab 8 m Länge (für die Berechnung gelten zwei Winkel als 1 m Länge) | 6 Min. 10 Min. nach Aufwand |
 
 10\. Gasfeuerungen
 
@@ -249,4 +248,10 @@ Feuerungs- und Rauchabzugsanlagen nach Aufwand 10
 
 Die Mehrkosten dürfen maximal 50 Prozent der Kosten der mechanischen Reinigung ohne Grundtaxe betragen. In den Kosten sind der zeitliche Mehraufwand und das Material eingeschlossen.
 
-[^vorgabezeit-1]: Fassung gemäss Änderung vom 4. April 2000, in Kraft seit dem 1. Mai 2000 (G 2000 185).
+[^vorgabezeit-1]: Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
+[^vorgabezeit-2]: Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
+[^vorgabezeit-3]: Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
+[^vorgabezeit-4]: Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
+[^vorgabezeit-5]: Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
+[^vorgabezeit-6]: Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
+[^vorgabezeit-7]: Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
