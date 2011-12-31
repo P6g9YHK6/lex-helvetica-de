@@ -4,7 +4,7 @@ nr: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/866a"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "1995-12-12"
 in_force_since: "2002-06-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 866a Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) 
 
-## vom 12. Dezember 1995 * (Stand 1. Januar 2011)
+## vom 12. Dezember 1995* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absatz 2 und 20 Absatz 2 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^vom_12_dezember_1995_stand_1_januar_2011-1],[^vom_12_dezember_1995_stand_1_januar_2011-2] auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absatz 2 und 20 Absatz 2 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^vom_12_dezember_1995_stand_1_januar_2012-1],[^vom_12_dezember_1995_stand_1_januar_2012-2] auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_1995_stand_1_januar_2011-1]: SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_dezember_1995_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 381). 
+[^vom_12_dezember_1995_stand_1_januar_2012-1]: SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_dezember_1995_stand_1_januar_2012-2]: Fassung des Ingresses gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 381). 
 
 ## I. Allgemeine Bestimmung
 
@@ -66,14 +66,14 @@ Leistungen bei mehreren Ansprüchen Prämienverbilligungen gemäss § 2a sind vo
 
 |  | 3 |
 |---|---|
-| a. Prämienregion 1: Erwachsene junge Erwachsene Kinder | 3948.– 3432.– 948.– |
-| b. Prämienregion 2: Erwachsene junge Erwachsene Kinder | 3684.– 3192.– 876.– |
-| c. Prämienregion 3: Erwachsene junge Erwachsene Kinder | 3540.– 3048.– 828.–[^art_3-2] |
+| a. Prämienregion 1: Erwachsene junge Erwachsene Kinder | 3948.– 3516.– 924.– |
+| b. Prämienregion 2: Erwachsene junge Erwachsene Kinder | 3684.– 3276.– 876.– |
+| c. Prämienregion 3: Erwachsene junge Erwachsene Kinder | 3516.– 3120.– 828.–[^art_3-2] |
 
 <sup>2</sup> Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die obligatorische Krankenpflegeversicherung.
 
 [^art_3-1]: Fassung gemäss Änderung vom 17. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 382).
-[^art_3-2]: Fassung gemäss Änderung vom 30. November 2010, in Kraft seit dem 1. Januar 2011 (G 2010 306).
+[^art_3-2]: Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 420).
 
 ### § 4 Letzte rechtskräftige Steuerveranlagung[^art_4-1] <a id="art-4"></a>
 
