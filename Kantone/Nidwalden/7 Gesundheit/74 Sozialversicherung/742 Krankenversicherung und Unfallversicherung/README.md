@@ -2,19 +2,22 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [742.1](742.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28Krankenversicherungsgesetz%2C%20kKVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | Krankenversicherungsgesetz, kKVG | 1996-01-01 | 2011-12-31 |
-| [742.111](742.111%20Verordnung%20zur%20Pr%C3%A4mienverbilligung%20f%C3%BCr%20das%20Jahr%202011.md) | Verordnung zur Prämienverbilligung für das Jahr 2011 |  | 2006-01-31 | 2011-01-01 |
+| [742.1](742.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28Krankenversicherungsgesetz%2C%20kKVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | Krankenversicherungsgesetz, kKVG | 1996-01-01 | 2012-01-01 |
+| [742.111](742.111%20Verordnung%20zur%20Pr%C3%A4mienverbilligung%20f%C3%BCr%20das%20Jahr%202012.md) | Verordnung zur Prämienverbilligung für das Jahr 2012 |  | 2006-01-31 | 2012-01-01 |
 | [742.112](742.112%20Verordnung%20zur%20Pflegefinanzierung%20%28Pflegefinanzierungsverordnung%2C%20PFV%29.md) | Verordnung zur Pflegefinanzierung | Pflegefinanzierungsverordnung, PFV | 2011-01-01 | 2011-01-01 |
 | [742.113](742.113%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-01-01 | 2009-01-01 |
-| [742.114](742.114%20Regierungsratsbeschluss%20betreffend%20die%20Spitalliste.md) | Regierungsratsbeschluss betreffend die Spitalliste | Spitalliste | 1998-01-01 | 1998-01-01 |
+| [742.114](742.114%20Regierungsratsbeschluss%20betreffend%20die%20Spitalliste.md) | Regierungsratsbeschluss betreffend die Spitalliste | Spitalliste | 1998-01-01 | 2012-01-01 |
 | [742.115](742.115%20Regierungsratsbeschluss%20betreffend%20die%20Liste%20der%20Heime%20f%C3%BCr%20die%20Pflege%E2%80%A6%20%28Pflegeheimliste%29.md) | Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von Langzeitpatientinnen und -patienten | Pflegeheimliste | 1996-01-01 | 2011-01-01 |
 | [742.12](742.12%20Einf%C3%BChrungsverordnung%20betreffend%20die%20Kosten%C3%BCbernahme%20bei%20ausserkantonaler%20Hospitalisation.md) | Einführungsverordnung betreffend die Kostenübernahme bei ausserkantonaler Hospitalisation |  | 2001-01-01 | 2001-01-01 |
 | [742.13](742.13%20Landratsbeschluss%20%C3%BCber%20die%20Festsetzung%20des%20kantonalen%20Anteils%20an%20die%20Abgeltung%20der%20Leistungen%E2%80%A6.md) | Landratsbeschluss über die Festsetzung des kantonalen Anteils an die Abgeltung der Leistungen der Akut- und Übergangspflege für die Jahre 2011 und 2012 |  | 2011-01-01 | 2011-01-01 |
 | [742.141](742.141%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Einwohnergemeinde%20Seelisberg%20betreffend%20Abgeltung%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Einwohnergemeinde Seelisberg betreffend Abgeltung von Pflegeleistungen |  | 2011-01-01 | 2011-01-01 |
+| [742.142](742.142%20Regierungsratsbeschluss%20%C3%BCber%20den%20vorl%C3%A4ufigen%20Tarif%20f%C3%BCr%20das%20Jahr%202012%20des%20Geburtshauses%20arco%E2%80%A6.md) | Regierungsratsbeschluss über den vorläufigen Tarif für das Jahr 2012 des Geburtshauses arco für die stationäre Behandlung im Rahmen der obligatorischen Krankenpflegversicherung |  | 2012-01-01 | 2012-01-01 |
+| [742.143](742.143%20Regierungsratsbeschluss%20%C3%BCber%20den%20vorl%C3%A4ufigen%20Tarif%20f%C3%BCr%20das%20Jahr%202012%20des%20Kantonsspitals%20Nidwalden%E2%80%A6.md) | Regierungsratsbeschluss über den vorläufigen Tarif für das Jahr 2012 des Kantonsspitals Nidwalden für die stationäre Behandlung im Rahmen der obligatorischen Krankenpflegeversicherung |  | 2012-01-01 | 2012-01-01 |
+| [742.144](742.144%20Regierungsratsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Referenztarife%20f%C3%BCr%20das%20Jahr%202012%20f%C3%BCr%20station%C3%A4re%E2%80%A6.md) | Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2012 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung |  | 2012-01-01 | 2012-01-01 |
 | [742.2](742.2%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28EV%20UVG%29.md) | Einführungsverordnung zum Bundesgesetz über die Unfallversicherung | EV UVG | 2002-04-01 | 2002-04-01 |

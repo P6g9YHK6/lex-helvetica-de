@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -22,4 +22,3 @@
 | [317.125](317.125%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Studierenden%E2%80%A6%20%28PHZ-Studierendenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Studierenden der Pädogogischen Hochschule Zentralschweiz | PHZ-Studierendenverordnung | 2004-09-03 | 2009-04-02 |
 | [317.126](317.126%20Verordnung%20%C3%BCber%20Forschung%2C%20Entwicklung%20und%20Dienstleistungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Forschung-Entwicklung-Dienstleistungen | 2005-09-02 | 2009-04-02 |
 | [317.21](317.21%20Interkantonale%20Fachhochschulvereinbarung%20ab%202005%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung ab 2005 | FHV | 2005-04-05 | 2005-04-05 |
-| [317.22](317.22%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 1973-01-11 | 2006-01-01 |
