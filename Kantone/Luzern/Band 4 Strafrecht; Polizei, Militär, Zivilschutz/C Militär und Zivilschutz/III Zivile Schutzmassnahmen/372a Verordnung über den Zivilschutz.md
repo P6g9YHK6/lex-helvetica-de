@@ -3,7 +3,7 @@ canton: "LU"
 nr: "372a"
 title: "Verordnung über den Zivilschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/372a"
-version_date: "2008-05-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2008-04-08"
 in_force_since: "2007-07-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 372a Verordnung über den Zivilschutz 
 
-## vom 8. April 2008* (Stand 1. Mai 2008)
+## vom 8. April 2008* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 2, 3 Absatz 2, 4 Absatz 1, 5 Absatz 2, 7 Absatz 3 und 11 Absatz 2 des Gesetzes über den Zivilschutz vom 19. Juni 2007[^vom_8_april_2008_stand_1_mai_2008-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 1 Absatz 2, 3 Absatz 2, 4 Absatz 1, 5 Absatz 2, 7 Absatz 3 und 11 Absatz 2 des Gesetzes über den Zivilschutz vom 19. Juni 2007[^vom_8_april_2008_stand_1_januar_2012-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_8_april_2008_stand_1_mai_2008-1]: SRL Nr. 372. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_8_april_2008_stand_1_januar_2012-1]: SRL Nr. 372. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Zuständigkeiten
 
@@ -136,19 +136,25 @@ Grundausbildung Die Grundausbildung dauert zwei Wochen.
 
 <sup>2</sup> Die Höhe der Ersatzbeiträge richtet sich nach dem Anhang dieser Verordnung.
 
-<sup>3</sup> Die Gemeinde stellt bei der Dienststelle Militär, Zivilschutz und Justizvollzug mit den erforderlichen Unterlagen ein Gesuch über die Verwendung der Ersatzbeiträge.
+<sup>3</sup> Die Gemeinde stellt bei der Dienststelle Militär, Zivilschutz und Justizvollzug mit den erforderlichen Unterlagen ein Gesuch über die Verwendung der bis zum 31. Dezember 2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge.[^art_15-1]
 
-<sup>4</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Verwendung der Ersatzbeiträge nach folgender Prioritätenordnung, wobei die Finanzierung für die nächsten Jahre für die jeweils vorgehenden Aufgaben nachgewiesen sein muss: a. Erstellung, Ausrüstung, Betrieb, Unterhalt und Werterhaltung der öffentlichen Schutzräume, b. Betriebs- und Unterhaltskosten der Schutzanlagen, soweit sie den jährlichen Pauschalbeitrag des Bundes übersteigen, c. Alarmierungs- und Telematikeinrichtungen, d. Zivilschutzmaterial und Fahrzeuge, e. Kosten weiterer Zivilschutzmassnahmen, wie Beiträge der Gemeinden an die Zivilschutzorganisation.
+<sup>4</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Verwendung der bis zum 31. Dezember 2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge nach folgender Prioritätenordnung, wobei die Finanzierung für die nächsten Jahre für die jeweils vorgehenden Aufgaben nachgewiesen sein muss: a. Erstellung, Ausrüstung, Betrieb, Unterhalt und Erneuerung der öffentlichen Schutzräume, b. Erneuerung von privaten Schutzräumen, sofern die Eigentümerinnen und Eigentümer ihren Sorgfaltspflichten in Bezug  auf die Schutzräume nachgekommen sind, c. periodische Schutzraumkontrollen, d. Beschaffung und Instandhaltung von Zivilschutzmaterial, Fahrzeugen und Telematikeinrichtungen, e.  Massnahmen im Zusammenhang mit Schutzanlagen, f.  übrige Massnahmen des Zivilschutzes.[^art_15-2]
+
+<sup>5</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug verwaltet die ab dem 1. Januar 2012 verfügten Ersatzbeiträge und verwendet sie nach der Prioritätenordnung gemäss Absatz 4. [^art_15-3]
+
+[^art_15-1]: Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).
+[^art_15-2]: Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).
+[^art_15-3]: Eingefügt durch Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).
 
 ### § 16 Kulturgüterschutz <a id="art-16"></a>
 
 <sup>1</sup> Die Gemeinden erstellen das Inventar der beweglichen und unbeweglichen, der privaten und öffentlichen lokalen Kulturobjekte der Kategorie C unter Beratung der kantonalen Denkmalpflege.
 
-<sup>2</sup> Die Zivilschutzorganisationen sind für die Planung und Durchführung der Evakuation oder der Sicherung im Katastrophenfall der internationalen (AA), nationalen (A), regionalen (B) und lokalen (C) Kulturgüter verantwortlich. Die Evakuation und die Sicherung der AA-, A- und B-Objekte sind im Einvernehmen mit der kantonalen Denkmalpflege zu planen.
+<sup>2</sup> Die Zivilschutzorganisationen sind für die Planung und Durchführung der Evakuation oder der Sicherung im Katastrophenfall der internationalen (AA), nationalen (A), regionalen (B) und lokalen (C) Kulturgüter verantwortlich. Die Evakuation und die Sicherung der AA-, A- und B-Objekte sind im Einvernehmen mit der kantonalen Denkmalpflege zu planen. 6
 
 ### § 17 Alarmierung <a id="art-17"></a>
 
-<sup>1</sup> Die Gemeinden sind für die Betriebsbereitschaft und den Unterhalt der Alarmierungsmittel nach den Vorgaben des Bundes verantwortlich. 6
+<sup>1</sup> Die Gemeinden sind für die Betriebsbereitschaft und den Unterhalt der Alarmierungsmittel nach den Vorgaben des Bundes verantwortlich.
 
 <sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug führt das Inventar der Alarmierungsmittel und ist für die Koordination unter den Partnerorganisationen zuständig.
 
@@ -179,42 +185,47 @@ Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über z
 
 <sup>2</sup> Die bisherigen Dienstbarkeitsverträge der Gemeinden sind durch die Vertragspartner aufzulösen. 7
 
-### § 21 <a id="art-21"></a>
+### Fr. total
+
+### Fr. pro SP 81 32 400.– 400.– 82 32 800.– 400.– 83 33 200.– 400.– 84 33 600.– 400.– 85 34 000.– 400.– 86 34 400.– 400.– 87 34 800.– 400.– 88 35 200.– 400.– 89 35 600.– 400.– 90 36 000.– 400.– 91 36 400.– 400.– 92 36 800.– 400.– 93 37 200.– 400.– 94 37 600.– 400.– 95 38 000.– 400.– 96 38 400.– 400.– 97 38 800.– 400.– 98 39 200.– 400.– 99 39 600.– 400.– 40 000.– 400.–
+
+#### § 21 <a id="art-21"></a>
 
 Inkrafttreten Die Verordnung tritt am 1. Mai 2008 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 8. April 2008
 
-Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Viktor Baumeler 8
+Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Viktor Baumeler 8 9
 
-Anhang
+Anhang [^art_21-1]
+
+[^art_21-1]: Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).
 
 ## Schutzraumbaupflicht-Ersatzbeiträge
 
-gemäss § 15 Absatz 2 Verordnung über den Zivilschutz 9
+gemäss § 15 Absatz 2 Verordnung über den Zivilschutz 10
 
-Anzahl SP      Fr. total    Fr. pro SP <sup>Anzahl SP      Fr. total    Fr. pro SP</sup>
-
-| 92 Zimmer | 61    35 375.00       579.90 | 122 Zimmer | 81    41 875.00       517.00 |
+| Anzahl SP | Fr. total | Fr. pro SP | Anzahl SP |
 |---|---|---|---|
-| 93, 94 Zimmer   62    35 700.00       575.80 | 123, 124 Zimmer   82    42 200.00       514.65 |
-| 95 Zimmer | 63    36 025.00       571.85 | 125 Zimmer | 83    42 525.00       512.35 |
-| 96, 97 Zimmer   64    36 350.00       567.95 | 126, 127 Zimmer   84    42 850.00       510.10 |
-| 98 Zimmer | 65    36 675.00       564.25 | 128 Zimmer | 85    43 175.00       507.95 |
-| 99, 100 Zimmer   66    37 000.00       560.60 | 129, 130 Zimmer   86    43 500.00       505.80 |
-| 101 Zimmer | 67    37 325.00       557.10 | 131 Zimmer | 87    43 825.00       503.75 |
-| 102, 103 Zimmer   68    37 650.00       553.70 | 132, 133 Zimmer   88    44 150.00       501.70 |
-| 104 Zimmer | 69    37 975.00       550.35 | 134 Zimmer | 89    44 475.00       499.70 |
-| 105, 106 Zimmer   70    38 300.00       547.15 | 135, 136 Zimmer   90    44 800.00       497.80 |
-| 107 Zimmer | 71    38 625.00       544.00 | 137 Zimmer | 91    45 125.00       495.90 |
-| 108, 109 Zimmer   72    38 950.00       540.95 | 138, 139 Zimmer   92    45 450.00       494.00 |
-| 110 Zimmer | 73    39 275.00       538.00 | 140 Zimmer | 93    45 775.00       492.20 |
-| 111, 112 Zimmer   74    39 600.00       535.15 | 141, 142 Zimmer   94    46 100.00       490.45 |
-| 113 Zimmer | 75    39 925.00       532.35 | 143 Zimmer | 95    46 425.00       488.70 |
-| 114, 115 Zimmer   76    40 250.00       529.60 | 144, 145 Zimmer   96    46 750.00       487.00 |
-| 116 Zimmer | 77    40 575.00       526.95 | 146 Zimmer | 97    47 075.00       485.30 |
-| 117, 118 Zimmer   78    40 900.00       524.35 | 147, 148 Zimmer   98    47 400.00       483.65 |
-| 119 Zimmer | 79    41 225.00       521.85 | 149 Zimmer | 99    47 725.00       482.05 |
-| 120, 121 Zimmer   80    41 550.00       519.40 | 150, 151 Zimmer 100    48 050.00       480.50 |
+| 92 Zimmer | 61 | 24 400.– | 400.– | 122 Zimmer |
+| 93, 94 Zimmer | 62 | 24 800.– | 400.– | 123, 124 Zimmer |
+| 95 Zimmer | 63 | 25 200.– | 400.– | 125 Zimmer |
+| 96, 97 Zimmer | 64 | 25 600.– | 400.– | 126, 127 Zimmer |
+| 98 Zimmer | 65 | 26 000.– | 400.– | 128 Zimmer |
+| 99, 100 Zimmer | 66 | 26 400.– | 400.– | 129, 130 Zimmer |
+| 101 Zimmer | 67 | 26 800.– | 400.– | 131 Zimmer |
+| 102, 103 Zimmer | 68 | 27 200.– | 400.– | 132, 133 Zimmer |
+| 104 Zimmer | 69 | 27 600.– | 400.– | 134 Zimmer |
+| 105, 106 Zimmer | 70 | 28 000.– | 400.– | 135, 136 Zimmer |
+| 107 Zimmer | 71 | 28 400.– | 400.– | 137 Zimmer |
+| 108, 109 Zimmer | 72 | 28 800.– | 400.– | 138, 139 Zimmer |
+| 110 Zimmer | 73 | 29 200.– | 400.– | 140 Zimmer |
+| 111, 112 Zimmer | 74 | 29 600.– | 400.– | 141, 142 Zimmer |
+| 113 Zimmer | 75 | 30 000.– | 400.– | 143 Zimmer |
+| 114, 115 Zimmer | 76 | 30 400.– | 400.– | 144, 145 Zimmer |
+| 116 Zimmer | 77 | 30 800.– | 400.– | 146 Zimmer |
+| 117, 118 Zimmer | 78 | 31 200.– | 400.– | 147, 148 Zimmer |
+| 119 Zimmer | 79 | 31 600.– | 400.– | 149 Zimmer |
+| 120, 121 Zimmer | 80 | 32 000.– | 400.– | 150, 151 Zimmer 100 |
 
 Der Ersatzbeitragstarif für über 100 Schutzplätze wird analog dieser Tabelle errechnet und kann bei der Dienststelle Militär, Zivilschutz und Justizvollzug angefragt werden.
