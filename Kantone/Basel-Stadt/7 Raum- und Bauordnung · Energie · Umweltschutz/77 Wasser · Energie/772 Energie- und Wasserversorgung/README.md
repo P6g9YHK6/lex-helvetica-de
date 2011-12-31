@@ -24,7 +24,7 @@
 | [772.500](772.500%20Ausf%C3%BChrungsbestimmungen%20der%20IWB%20Industrielle%20Werke%20Basel%20betreffend%20die%20Abgabe%20von%20Gas.md) | Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend die Abgabe von Gas |  | 1994-10-27 | 2012-01-01 |
 | [772.530](772.530%20Geb%C3%BChrentarif%20der%20IWB%20IndustrielleWerke%20Basel%20betreffend%20Gas.md) | Gebührentarif der IWB IndustrielleWerke Basel betreffend Gas |  | 2005-10-01 | 2012-01-01 |
 | [772.580](772.580%20Verordnung%20betreffend%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Rohrleitungsanlagen.md) | Verordnung betreffend Ausführung des Bundesgesetzes über Rohrleitungsanlagen |  | 2005-01-23 | 2009-01-01 |
-| [772.600](772.600%20Verordnung%20betreffend%20die%20Abgabe%20von%20Fernw%C3%A4rme.md) | Verordnung betreffend die Abgabe von Fernwärme |  | 1996-01-01 | 2010-01-01 |
+| [772.600](772.600%20Ausf%C3%BChrungsbestimmungen%20der%20IWB%20Industrielle%20Werke%20Basel%20betreffend%20die%20Abgabe%20von%20Fernw%C3%A4rme.md) | Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend die Abgabe von Fernwärme |  | 1996-01-01 | 2012-01-01 |
 | [772.630](772.630%20Verordnung%20betreffend%20Fernw%C3%A4rmetarife.md) | Verordnung betreffend Fernwärmetarife |  | 2005-10-01 | 2010-10-01 |
 | [772.800](772.800%20Verordnung%20betreffend%20die%20Abgabe%20von%20Trinkwasser.md) | Verordnung betreffend die Abgabe von Trinkwasser |  | 1996-03-21 | 2010-01-01 |
 | [772.830](772.830%20Verordnung%20betreffend%20Wassertarife.md) | Verordnung betreffend Wassertarife |  | 1995-01-01 | 2010-01-01 |
