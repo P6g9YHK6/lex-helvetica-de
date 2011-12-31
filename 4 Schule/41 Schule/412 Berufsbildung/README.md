@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 164](https://img.shields.io/badge/Erlasse-164-A3261F)
+![Erlasse: 165](https://img.shields.io/badge/Erlasse-165-A3261F)
 
 ## Erlasse
 
@@ -163,6 +163,7 @@
 | [412.101.221.58](412.101.221.58%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Veranstaltungsfachfrau-Veranstaltungsfachmann%E2%80%A6%20%28EFZ%29.md) | Verordnung über die berufliche Grundbildung Veranstaltungsfachfrau/Veranstaltungsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-03-01 | 2011-03-01 ([AS 2011 647](https://fedlex.data.admin.ch/eli/oc/2011/102)) |
 | [412.101.221.59](412.101.221.59%20Verordnung%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%E2%80%A6.md) | Verordnung über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Cheministen und des Lehrplans für den beruflichen Unterricht |  | 2011-02-01 | 2011-02-01 ([AS 2011 835](https://fedlex.data.admin.ch/eli/oc/2011/125)) |
 | [412.101.221.60](412.101.221.60%20Verordnung%20des%20BBT%20%C3%BCber%20die%20berufliche%20Grundbildung%20Matrosin-Matrose%20der%20Binnenschifffahrt%E2%80%A6%20%28EFZ%29.md) | Verordnung des BBT über die berufliche Grundbildung Matrosin/Matrose der Binnenschifffahrt mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-06-01 | 2011-06-01 ([AS 2011 1943](https://fedlex.data.admin.ch/eli/oc/2011/286)) |
+| [412.101.221.61](412.101.221.61%20Verordnung%20des%20BBT%20%C3%BCber%20die%20berufliche%20Grundbildung%20Printmedienpraktikerin-Printmedienpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des BBT über die berufliche Grundbildung Printmedienpraktikerin/Printmedienpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2012-01-01 | 2012-01-01 ([AS 2011 3649](https://fedlex.data.admin.ch/eli/oc/2011/506)) |
 | [412.101.221.62](412.101.221.62%20Verordnung%20des%20BBT%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Leder%20und%20Textil-Fachmann%20Leder%E2%80%A6%20%28EFZ%29.md) | Verordnung des BBT über die berufliche Grundbildung Fachfrau Leder und Textil/Fachmann Leder und Textil mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2012-01-01 ([AS 2011 3561](https://fedlex.data.admin.ch/eli/oc/2011/489)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20BBT%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%20Grundbildung.md) | Verordnung des BBT über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20EVD%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des EVD über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2010-11-01 ([AS 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
