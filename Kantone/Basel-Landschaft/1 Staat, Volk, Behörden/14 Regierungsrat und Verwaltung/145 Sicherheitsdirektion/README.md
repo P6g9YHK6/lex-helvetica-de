@@ -2,16 +2,17 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [145.11](145.11%20Dienstordnung%20der%20Sicherheitsdirektion%20%28Do%20SID%29.md) | Dienstordnung der Sicherheitsdirektion | Do SID | 2003-01-01 | 2010-07-01 |
-| [145.12](145.12%20Dienstordnung%20des%20Generalsekretariats%20der%20Sicherheitsdirektion.md) | Dienstordnung des Generalsekretariats der Sicherheitsdirektion |  | 2003-09-01 | 2010-07-01 |
+| [145.11](145.11%20Dienstordnung%20der%20Sicherheitsdirektion%20%28Do%20SID%29.md) | Dienstordnung der Sicherheitsdirektion | Do SID | 2003-01-01 | 2012-01-01 |
+| [145.12](145.12%20Dienstordnung%20des%20Generalsekretariats%20der%20Sicherheitsdirektion.md) | Dienstordnung des Generalsekretariats der Sicherheitsdirektion |  | 2003-09-01 | 2012-01-01 |
 | [145.14](145.14%20Verordnung%20%C3%BCber%20Organisation%20und%20Aus%C3%BCbung%20der%20Schutzaufsicht.md) | Verordnung über Organisation und Ausübung der Schutzaufsicht |  | 1988-07-01 | 1988-07-01 |
 | [145.15](145.15%20Dienstordnung%20des%20Rechtsdienstes%20des%20Regierungsrates.md) | Dienstordnung des Rechtsdienstes des Regierungsrates |  | 2003-10-01 | 2003-10-01 |
+| [145.17](145.17%20Dienstordnung%20der%20Staatsanwaltschaft.md) | Dienstordnung der Staatsanwaltschaft |  | 2012-01-01 | 2012-01-01 |
 | [145.35](145.35%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Polizei%20Basel-Landschaft.md) | Verordnung über die Gebühren der Polizei Basel-Landschaft |  | 2005-03-01 | 2008-05-01 |
 | [145.36](145.36%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Motorfahrzeugkontrolle.md) | Verordnung über die Gebühren der Motorfahrzeugkontrolle |  | 2006-04-01 | 2007-01-01 |
 | [145.37](145.37%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2001-01-01 | 2006-11-09 |
