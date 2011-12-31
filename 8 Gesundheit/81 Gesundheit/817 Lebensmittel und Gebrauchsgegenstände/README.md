@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -36,6 +36,7 @@
 | [817.026.1](817.026.1%20Verordnung%20des%20BAG%20%C3%BCber%20die%20Einfuhr%20von%20Guarkernmehl%20mit%20Ursprung%20oder%20Herkunft%20Indien.md) | Verordnung des BAG vom 12. Mai 2010 über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien |  | 2010-05-15 | 2010-05-15 ([AS 2010 2077](https://fedlex.data.admin.ch/eli/oc/2010/275)) |
 | [817.026.2](817.026.2%20Verordnung%20des%20BAG%20%C3%BCber%20die%20Einfuhr%20von%20Lebensmitteln%20mit%20Ursprung%20oder%20Herkunft%20Japan.md) | Verordnung des BAG über die Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan |  | 2011-03-31 | 2011-07-16 ([AS 2011 3519](https://fedlex.data.admin.ch/eli/oc/2011/474)) |
 | [817.041.1](817.041.1%20Verordnung%20des%20EDI%20%C3%BCber%20ein%20Verbot%20der%20Einfuhr%20und%20des%20Inverkehrbringens%20bestimmter%20Sprossen%2C%20Samen%E2%80%A6.md) | Verordnung des EDI vom 13. Juli 2011 über ein Verbot der Einfuhr und des Inverkehrbringens bestimmter Sprossen, Samen und Bohnen aus Ägypten |  | 2011-07-14 | 2011-11-01 ([AS 2011 4849](https://fedlex.data.admin.ch/eli/oc/2011/688)) |
+| [817.042](817.042%20Verordnung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Pr%C3%BCfung%20der%20mit%20dem%20Vollzug%20der%20Lebensmittelgesetzgebung%E2%80%A6.md) | Verordnung vom 9. November 2011 über die Ausbildung und die Prüfung der mit dem Vollzug der Lebensmittelgesetzgebung betrauten Personen (Verordnung über die Vollzugspersonen im Lebensmittelbereich, VVPLM) | VVPLM | 2012-01-01 | 2012-01-01 ([AS 2011 5273](https://fedlex.data.admin.ch/eli/oc/2011/761)) |
 | [817.044.1](817.044.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Sicherheit%20von%20Spielzeug%20%28Spielzeugverordnung%2C%20VSS%29.md) | Verordnung des EDI vom 27. März 2002 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS) | VSS | 2002-05-01 | 2011-02-01 ([AS 2011 303](https://fedlex.data.admin.ch/eli/oc/2011/46)) |
 | [817.06](817.06%20Verordnung%20%C3%BCber%20Tabakerzeugnisse%20und%20Raucherwaren%20mit%20Tabakersatzstoffen%20%28Tabakverordnung%2C%20TabV%29.md) | Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV) | TabV | 2004-11-01 | 2009-01-01 ([AS 2008 6141](https://fedlex.data.admin.ch/eli/oc/2008/843)) |
 | [817.064](817.064%20Verordnung%20des%20EDI%20%C3%BCber%20kombinierte%20Warnhinweise%20auf%20Tabakprodukten.md) | Verordnung des EDI vom 10. Dezember 2007 über kombinierte Warnhinweise auf Tabakprodukten |  | 2008-01-01 | 2008-01-01 ([AS 2007 7111](https://fedlex.data.admin.ch/eli/oc/2007/930)) |
