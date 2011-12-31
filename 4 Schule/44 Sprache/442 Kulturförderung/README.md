@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [442.11](442.11%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Kunstpflege.md) | Verordnung vom 29. September 1924 über die eidgenössische Kunstpflege |  | 1924-10-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [442.13](442.13%20Reglement%20der%20Gottfried-Keller-Stiftung.md) | Reglement der Gottfried-Keller-Stiftung vom 1. Juni 1948 |  | 1948-06-05 | 2007-09-01 ([AS 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
+| [442.132.1](442.132.1%20Gesch%C3%A4ftsordnung%20der%20Stiftung%20Pro%20Helvetia.md) | Geschäftsordnung vom 23. November 2011 der Stiftung Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([AS 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
 | [442.132.3](442.132.3%20Verordnung%20%C3%BCber%20das%20Personal%20der%20Stiftung%20Pro%20Helvetia.md) | Verordnung über das Personal der Stiftung Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([AS 2011 5629](https://fedlex.data.admin.ch/eli/oc/2011/790)) |
 | [442.21](442.21%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Design%20und%20Fotografie%20%28Designf%C3%B6rderungsverordnung%29.md) | Verordnung vom 7. Dezember 2007 über die Förderung von Design und Fotografie (Designförderungsverordnung) |  | 2008-01-01 | 2008-01-01 ([AS 2007 7043](https://fedlex.data.admin.ch/eli/oc/2007/919)) |
