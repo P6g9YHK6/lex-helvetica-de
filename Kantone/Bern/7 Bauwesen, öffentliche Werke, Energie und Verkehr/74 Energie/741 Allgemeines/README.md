@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [741.1](741.1%20Kantonales%20Energiegesetz%20%28KEnG%29.md) | Kantonales Energiegesetz | KEnG | 2001-01-01 | 2012-01-01 |
-| [741.111](741.111%20Kantonale%20Energieverordnung%20%28KEnV%29.md) | Kantonale Energieverordnung | KEnV | 2006-01-01 | 2010-11-01 |
+| [741.111](741.111%20Kantonale%20Energieverordnung%20%28KEnV%29.md) | Kantonale Energieverordnung | KEnV | 2006-01-01 | 2012-01-01 |
