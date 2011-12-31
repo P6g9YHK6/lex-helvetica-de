@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VIII D/13/1](VIII%20D-13-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6.md) | Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung |  | 1997-01-01 | 2012-01-01 |
-| [VIII D/13/2](VIII%20D-13-2%20Vollziehungsverordnung%20zum%20kantonalen%20Gesetz%E2%80%A6%20%28Erg%C3%A4nzungsleistungsverordnung%2C%20ELV%29.md) | Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung | Ergänzungsleistungsverordnung, ELV | 1990-01-01 | 2011-01-01 |
+| [VIII D/13/2](VIII%20D-13-2%20Vollziehungsverordnung%20zum%20kantonalen%20Gesetz%E2%80%A6%20%28Erg%C3%A4nzungsleistungsverordnung%2C%20ELV%29.md) | Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung | Ergänzungsleistungsverordnung, ELV | 1990-01-01 | 2012-01-01 |
