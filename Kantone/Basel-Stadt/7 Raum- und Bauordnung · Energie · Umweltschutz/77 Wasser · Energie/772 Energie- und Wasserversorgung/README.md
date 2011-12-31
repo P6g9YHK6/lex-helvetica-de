@@ -18,7 +18,7 @@
 | [772.301](772.301%20Verordnung%20zur%20Einf%C3%BChrung%20des%20neuen%20IWB-Gesetzes.md) | Verordnung zur Einführung des neuen IWB-Gesetzes |  | 2010-01-01 | 2010-01-01 |
 | [772.310](772.310%20Verordnung%20betreffend%20Organisation%20der%20Energie-%20und%20Trinkwasserversorgung.md) | Verordnung betreffend Organisation der Energie- und Trinkwasserversorgung |  | 1996-03-21 | 2010-01-01 |
 | [772.350](772.350%20Verordnung%20betreffend%20die%20von%20den%20IWB%20Industrielle%20Werke%20Basel%20zu%20entrichtende%20Konzessionsgeb%C3%BChr.md) | Verordnung betreffend die von den IWB Industrielle Werke Basel zu entrichtende Konzessionsgebühr |  | 2010-12-30 | 2010-12-30 |
-| [772.400](772.400%20Verordnung%20betreffend%20die%20Abgabe%20von%20Elektrizit%C3%A4t.md) | Verordnung betreffend die Abgabe von Elektrizität |  | 2001-11-01 | 2010-01-01 |
+| [772.400](772.400%20Ausf%C3%BChrungsbestimmungen%20der%20IWB%20Industrielle%20Werke%20Basel%20betreffend%20die%20Abgabe%20von%20Elektrizit%C3%A4t.md) | Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend die Abgabe von Elektrizität |  | 2001-11-01 | 2012-01-01 |
 | [772.420](772.420%20Verordnung%20betreffend%20Netznutzungsentgelte.md) | Verordnung betreffend Netznutzungsentgelte |  | 2007-01-01 | 2010-01-01 |
 | [772.430](772.430%20Geb%C3%BChrentarif%20der%20Industriellen%20Werke%20Basel%20f%C3%BCr%20die%20Elektrische%20Energie.md) | Gebührentarif der Industriellen Werke Basel für die Elektrische Energie |  | 2004-02-22 | 2011-01-01 |
 | [772.500](772.500%20Verordnung%20betreffend%20die%20Abgabe%20von%20Gas.md) | Verordnung betreffend die Abgabe von Gas |  | 1994-10-27 | 2010-01-01 |
