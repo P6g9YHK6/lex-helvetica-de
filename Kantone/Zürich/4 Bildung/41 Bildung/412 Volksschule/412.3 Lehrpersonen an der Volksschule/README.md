@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.31](412.31%20Lehrpersonalgesetz%20%28Lehrerpersonalgesetz%29.md) | Lehrpersonalgesetz | Lehrerpersonalgesetz | 2005-01-01 | 2009-08-16 |
-| [412.311](412.311%20Lehrpersonalverordnung%20%28LPVO%29.md) | Lehrpersonalverordnung | LPVO | 2005-01-01 | 2011-08-01 |
+| [412.31](412.31%20Lehrpersonalgesetz%20%28Lehrerpersonalgesetz%29.md) | Lehrpersonalgesetz | Lehrerpersonalgesetz | 2005-01-01 | 2012-01-01 |
+| [412.311](412.311%20Lehrpersonalverordnung%20%28LPVO%29.md) | Lehrpersonalverordnung | LPVO | 2005-01-01 | 2012-01-01 |
