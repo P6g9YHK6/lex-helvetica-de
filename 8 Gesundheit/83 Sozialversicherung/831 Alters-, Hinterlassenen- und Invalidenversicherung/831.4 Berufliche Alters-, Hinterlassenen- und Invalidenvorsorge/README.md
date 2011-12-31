@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [831.425.4](831.425.4%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Tabelle%20zur%20Berechnung%20der%20Austrittsleistung%20nach%20Artikel%2022b%E2%80%A6.md) | Verordnung des EDI vom 24. November 1999 über die Tabelle zur Berechnung der Austrittsleistung nach Artikel 22<i>b</i> des Freizügigkeitsgesetzes |  | 2000-01-01 | 2000-01-01 ([AS 1999 3605](https://fedlex.data.admin.ch/eli/oc/1999/521)) |
 | [831.426.3](831.426.3%20Verordnung%20%C3%BCber%20die%20Anpassung%20der%20laufenden%20Hinterlassenen-%20und%20Invalidenrenten%E2%80%A6.md) | Verordnung vom 16. September 1987 über die Anpassung der laufenden Hinterlassenen- und Invalidenrenten an die Preisentwicklung |  | 1988-01-01 | 1992-01-01 ([AS 1992 1289](https://fedlex.data.admin.ch/eli/oc/1992/1289_1289_1289)) |
 | [831.432.1](831.432.1%20Verordnung%20%C3%BCber%20den%20Sicherheitsfonds%20BVG%20%28SFV%29.md) | Verordnung vom 22. Juni 1998 über den Sicherheitsfonds BVG (SFV) | SFV | 1998-07-01 | 2012-01-01 ([AS 2011 3435](https://fedlex.data.admin.ch/eli/oc/2011/461)) |
-| [831.432.2](831.432.2%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Stiftung%20Sicherheitsfonds%20BVG.md) | Reglement vom 17. Mai 1985 über die Organisation der Stiftung Sicherheitsfonds BVG |  | 1986-01-15 | 1999-11-03 ([AS 1999 3045](https://fedlex.data.admin.ch/eli/oc/1999/466)) |
 | [831.434](831.434%20Verordnung%20%C3%BCber%20die%20Anspr%C3%BCche%20der%20Auffangeinrichtung%20der%20beruflichen%20Vorsorge.md) | Verordnung vom 28. August 1985 über die Ansprüche der Auffangeinrichtung der beruflichen Vorsorge |  | 1985-01-01 | 1985-01-01 ([AS 1985 1256](https://fedlex.data.admin.ch/eli/oc/1985/1256_1256_1256)) |
 | [831.435.1](831.435.1%20Verordnung%20%C3%BCber%20die%20Aufsicht%20in%20der%20beruflichen%20Vorsorge%20%28BVV%201%29.md) | Verordnung vom 22. Juni 2011 über die Aufsicht in der beruflichen Vorsorge (BVV 1) | BVV 1 | 2012-01-01 | 2012-01-01 ([AS 2011 3425](https://fedlex.data.admin.ch/eli/oc/2011/460)) |
 | [831.435.2](831.435.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Beaufsichtigung%20von%20Einrichtungen%20der%20beruflichen%20Vorsorge%20%28VGBV%29.md) | Verordnung vom 17. Oktober 1984 über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge (VGBV) | VGBV | 1984-10-17 | 2005-01-01 ([AS 2004 4279](https://fedlex.data.admin.ch/eli/oc/2004/644)) |
