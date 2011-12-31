@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2003-07-01 | 2007-08-01 |
+| [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2003-07-01 | 2012-01-01 |
 | [414.410](414.410%20Hochschulordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Hochschulordnung der Pädagogischen Hochschule Zürich |  | 2008-07-01 | 2008-07-01 |
 | [414.410.1](414.410.1%20Weisung%20zu%20den%20Professuren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu den Professuren an der Pädagogischen Hochschule Zürich |  | 2011-12-01 | 2011-12-01 |
 | [414.410.2](414.410.2%20Weisung%20zum%20Umgang%20mit%20geistigem%20Eigentum%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich |  | 2008-06-01 | 2008-09-01 |
@@ -19,10 +19,10 @@
 | [414.412.2](414.412.2%20Reglement%20zum%20ausserschulischen%20Praktikum.md) | Reglement zum ausserschulischen Praktikum |  | 2007-01-01 | 2007-01-01 |
 | [414.413](414.413%20Verordnung%20%C3%BCber%20das%20besondere%20Aufnahmeverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule.md) | Verordnung über das besondere Aufnahmeverfahren an der Pädagogischen Hochschule |  | 2002-10-01 | 2010-11-26 |
 | [414.414](414.414%20Reglement%20%C3%BCber%20die%20Pr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Prüfungen an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2009-09-14 |
-| [414.414.2](414.414.2%20Reglement%20betreffend%20den%20Erwerb%20von%20Erg%C3%A4nzungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement betreffend den Erwerb von Ergänzungsstudien an der Pädagogischen Hochschule Zürich |  | 2007-08-01 | 2009-10-01 |
+| [414.414.2](414.414.2%20Reglement%20betreffend%20Erg%C3%A4nzungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement betreffend Ergänzungsstudien an der Pädagogischen Hochschule Zürich |  | 2007-08-01 | 2012-01-01 |
 | [414.414.5](414.414.5%20Reglement%20f%C3%BCr%20den%20Instrumental-%20und%20Sologesangsunterricht%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement für den Instrumental- und Sologesangsunterricht an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2009-09-01 |
 | [414.415](414.415%20%C3%9Cbergangsordnung%20zum%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Übergangsordnung zum Gesetz über die Pädagogische Hochschule |  | 2002-06-12 | 2002-06-12 |
-| [414.416.3](414.416.3%20Verordnung%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%20der%20Volksschule%20%28BLVV%29.md) | Verordnung über die Berufseinführung der Lehrpersonen der Volksschule | BLVV | 2002-10-01 | 2002-10-01 |
+| [414.416.3](414.416.3%20Verordnung%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%20der%20Volksschule%20%28BLVV%29.md) | Verordnung über die Berufseinführung der Lehrpersonen der Volksschule | BLVV | 2002-10-01 | 2012-01-01 |
 | [414.417](414.417%20Reglement%20Erwerb%20eines%20zus%C3%A4tzlichen%20Stufendiploms%20%28gem%C3%A4ss%20den%20Richtlinien%20der%20EDK%20f%C3%BCr%20die%20Anrechnung%E2%80%A6.md) | Reglement Erwerb eines zusätzlichen Stufendiploms (gemäss den Richtlinien der EDK für die Anrechnung bereits erbrachter Studienleistungen vom 31. März und 25. August 2004) |  | 2006-10-23 | 2006-10-23 |
 | [414.417.1](414.417.1%20Reglement%20zum%20Zusatzdiplom%20Grundstufe%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zum Zusatzdiplom Grundstufe an der Pädagogischen Hochschule Zürich |  | 2007-09-01 | 2007-09-01 |
 | [414.418](414.418%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
