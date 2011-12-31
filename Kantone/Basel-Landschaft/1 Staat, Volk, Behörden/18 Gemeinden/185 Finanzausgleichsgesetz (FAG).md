@@ -4,7 +4,7 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2011-08-01"
+version_date: "2012-01-01"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
@@ -65,7 +65,9 @@ c. die Abgeltung von Sonderlasten der Einwohnergemeinden durch den Kanton.
 
 <sup>1</sup> Die Einwohnergemeinden, deren Steuerkraft über dem Ausgleichsniveau liegt, leisten Beiträge an diejenigen Einwohnergemeinden, deren Steuerkraft darunter liegt.
 
-<sup>2</sup> Die Höhe des Beitrags an eine Einwohnergemeinde entspricht der Differenz ihrer Steuerkraft zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl.
+<sup>2</sup> Die Höhe des Beitrags an eine Einwohnergemeinde entspricht der Differenz ihrer Steuerkraft zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl. Vorbehalten bleibt § 6 Absatz 3 Satz 2 .
+
+<sup>1</sup>
 
 <sup>3</sup> Die Höhe des Beitrags gemäss Absatz 2 wird vermindert, wenn der effektive Einkommenssteuerfuss unter dem Durchschnitt derjenigen der leistenden Einwohnergemeinden (kurz: Durchschnittssteuerfuss) liegt. Die Verminderung entspricht der Differenz zwischen dem effektiven Steuerertrag und demjenigen, der mit dem Durchschnittssteuerfuss erzielt würde.
 
@@ -75,11 +77,19 @@ c. die Abgeltung von Sonderlasten der Einwohnergemeinden durch den Kanton.
 
 <sup>2</sup> Der Pro-Kopf-Anteil einer beitragsleistenden Einwohnergemeinde darf nicht mehr als 80% der Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau betragen. Übersteigende Teile tragen die übrigen beitragsleistenden Einwohnergemeinden anteilsmässig nach Massgabe ihrer Steuerkraft multipliziert mit ihrer Einwohnerzahl.
 
+<sup>3</sup> Damit es bei keiner der beitragleistenden Einwohnergemeinden zu einer über Gebühr liegenden Abschöpfung der vorhandenen Steuerkraft kommt, darf der Pro-Kopf-Anteil der beitragleistenden Einwohnergemeinden nicht mehr als einen in der Verordnung festgelegten Prozentsatz von höchstens 17% ihrer Steuerkraft 3
+
+betragen. Übersteigende Teile tragen die beitragsempfangenden Einwohnergemeinden anteilsmässig nach Massgabe ihrer Einwohnerzahl, höchstens jedoch im Umfang der Differenz zwischen dem Ausgleichsniveau und ihrer Steuerkraft multipliziert mit ihrer Einwohnerzahl.[^art_6-1]
+
+[^art_6-1]: Ergänzung vom 17. November 2011 (GS 37.816), in Kraft seit 1. Januar 2012.
+
 ### § 7 Zusatzbeiträge <a id="art-7"></a>
 
 <sup>1</sup> Die 36 Einwohnergemeinden mit der tiefsten Steuerkraft erhalten Zusatzbeiträge für einen zusätzlichen Ausgleich.
 
-<sup>2</sup> Die Höhe des Zusatzbeitrags richtet sich nach der Steuerkraft multipliziert mit der Einwohnerzahl. Der Regierungsrat regelt die Einzelheiten; er kann Steuerkraftkategorien bilden. Einwohnergemeinden gemäss Absatz 1, deren effektiver Einkommenssteuerfuss unter dem Durchschnittssteuerfuss liegt, erhalten keinen Zusatzbeitrag.
+<sup>2</sup> Die Höhe des Zusatzbeitrags richtet sich nach der Steuerkraft multipliziert mit der Einwohnerzahl. Der Regierungsrat regelt die Einzelheiten; er kann Steuerkraftkategorien bilden.
+
+<sup>3</sup> Einwohnergemeinden gemäss Absatz 1, deren effektiver Einkommenssteuerfuss unter dem Durchschnittssteuerfuss liegt, erhalten keinen Zusatzbeitrag.
 
 ### § 8 Einzelbeitrag <a id="art-8"></a>
 
@@ -105,7 +115,7 @@ c. die Abgeltung von Sonderlasten der Einwohnergemeinden durch den Kanton.
 
 a. Bildung,
 
-b. Sozialhilfe,
+b. Sozialhilfe, 4
 
 c. Nicht-Siedlungsfläche,
 
@@ -117,7 +127,7 @@ d. kumulierte Sonderlasten.
 
 <sup>2</sup> Die gewichtete Anzahl ist die Summe
 
-a. der einfachen Anzahl der deutschsprachigen Schülerinnen und Schüler im Kindergarten und in Regelklassen, 4
+a. der einfachen Anzahl der deutschsprachigen Schülerinnen und Schüler im Kindergarten und in Regelklassen,
 
 b. der eineinhalbfachen Anzahl der fremdsprachigen Schülerinnen und Schüler im Kindergarten und in Regelklassen, und
 
@@ -147,11 +157,13 @@ c. der zweifachen Anzahl der Schülerinnen und Schüler mit besonderer Indikatio
 
 ### § 15 Kumulierte Sonderlasten <a id="art-15"></a>
 
-<sup>1</sup> Einwohnergemeinden, deren Summe der Sonderlasten gemäss den §§ 11-13 90% oder mehr des entsprechenden kantonalen Durchschnitts beträgt, erhalten einen Beitrag als Abgeltung für die kumulierten Sonderlasten.
+<sup>1</sup> Einwohnergemeinden, deren Summe der Sonderlasten gemäss den §§ 11-13 5
+
+90% oder mehr des entsprechenden kantonalen Durchschnitts beträgt, erhalten einen Beitrag als Abgeltung für die kumulierten Sonderlasten.
 
 <sup>2</sup> Der Beitrag richtet sich nach der Anzahl Prozentpunkte über 90% des kantonalen Durchschnitts und bemisst sich anteilsmässig an der Summe gemäss Absatz 3.
 
-<sup>3</sup> Die Summe der auszurichtenden Beiträge beträgt 20% der Summe der gemäss den §§ 11-14 berechneten Abgeltungen. Die für diese Abgeltungen auszurichtenden Beiträge werden anteilsmässig vermindert. 5
+<sup>3</sup> Die Summe der auszurichtenden Beiträge beträgt 20% der Summe der gemäss den §§ 11-14 berechneten Abgeltungen. Die für diese Abgeltungen auszurichtenden Beiträge werden anteilsmässig vermindert.
 
 bis [^art_15-1]
 
@@ -189,7 +201,7 @@ Das Ergänzungsleistungsgesetz vom 15. Februar 1973[^art_17-1] zur AHV und zur I
 
 ### § 18 Änderung des Sozialhilfegesetzes <a id="art-18"></a>
 
-Das Gesetz vom 21. Juni 2001[^art_18-1] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...[^art_18-2]
+Das Gesetz vom 21. Juni 2001[^art_18-1] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...[^art_18-2] 6
 
 [^art_18-1]: GS 34.143, SGS 850
 [^art_18-2]: GS 36.1180
@@ -224,6 +236,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 17.11.2011 | 37.816 | 01.01.2012 |
 | 10.02.2011 | 37.505 | 01.08.2011 | wg. Übernahme Sek-schulbauten |
 
 <sup>2</sup> GS 29.276, SGS 100

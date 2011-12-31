@@ -17,7 +17,7 @@
 | [104](104%20Gesetz%20%C3%BCber%20die%20Gewaltentrennung.md) | Gesetz über die Gewaltentrennung |  | 2003-07-01 | 2003-07-01 |
 | [104.1](104.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20die%20Gewaltentrennung.md) | Dekret zum Gesetz über die Gewaltentrennung |  | 2003-07-01 | 2009-07-01 |
 | [105](105%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Kantons%20und%20der%20Gemeinden%20%28Haftungsgesetz%29.md) | Gesetz über die Haftung des Kantons und der Gemeinden | Haftungsgesetz | 1995-01-01 | 2011-01-01 |
-| [106.11](106.11%20Verordnung%20%C3%BCber%20das%20Amtsblatt%20%28Vo%20PublG%29.md) | Verordnung über das Amtsblatt | Vo PublG | 2001-05-01 | 2001-05-01 |
+| [106.11](106.11%20Verordnung%20%C3%BCber%20das%20Amtsblatt%20%28Vo%20PublG%29.md) | Verordnung über das Amtsblatt | Vo PublG | 2001-05-01 | 2012-01-01 |
 | [106.12](106.12%20Verordnung%20%C3%BCber%20das%20Internet-Amtsblatt.md) | Verordnung über das Internet-Amtsblatt |  | 2007-08-01 | 2007-08-01 |
 | [106.51](106.51%20Regierungsratsverordnung%20%C3%BCber%20die%20Information.md) | Regierungsratsverordnung über die Information |  | 1978-03-01 | 1978-03-01 |
 | [107](107%20Kantonales%20Statistikgesetz.md) | Kantonales Statistikgesetz |  | 2008-09-01 | 2008-09-01 |
@@ -25,4 +25,4 @@
 | [108](108%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz%20%28EG%20GlG%29.md) | Einführungsgesetz zum Gleichstellungsgesetz | EG GlG | 2002-04-01 | 2011-01-01 |
 | [108.11](108.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz%20%28Gleichstellungsverordnung%29.md) | Verordnung zum Einführungsgesetz zum Gleichstellungsgesetz | Gleichstellungsverordnung | 1999-01-01 | 2011-01-01 |
 | [108.31](108.31%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20sexuellen%20Integrit%C3%A4t%20am%20Arbeitsplatz.md) | Verordnung über den Schutz der sexuellen Integrität am Arbeitsplatz |  | 2003-03-01 | 2009-10-01 |
-| [109.11](109.11%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Zusammenarbeit der Behörden |  | 1977-10-18 | 1977-10-18 |
+| [109.11](109.11%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Zusammenarbeit der Behörden |  | 1977-10-18 | 2012-01-01 |
