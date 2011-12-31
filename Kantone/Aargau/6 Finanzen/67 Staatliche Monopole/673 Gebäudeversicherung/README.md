@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [673.155](673.155%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20aus%20dem%20Fonds%20zur%20Verh%C3%BCtung%E2%80%A6%20%28Elementarfondsverordnung%2C%20EFV%29.md) | Verordnung über die Beitragsleistung aus dem Fonds zur Verhütung von Elementarschäden | Elementarfondsverordnung, EFV | 2008-01-01 | 2008-01-01 |
 | [673.216](673.216%20Personalreglement%20der%20Aargauischen%20Geb%C3%A4udeversicherung%20%28PersR%29.md) | Personalreglement der Aargauischen Gebäudeversicherung | PersR | 2008-04-01 | 2010-01-01 ([AG 2012/7-25](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/445/pdf_file)) |
 | [673.343](673.343%20Tarif%20f%C3%BCr%20die%20Geb%C3%A4udewasserversicherung%20der%20Aargauischen%20Geb%C3%A4udeversicherung%20%28Tarif%20Geb%C3%A4udewasser%29.md) | Tarif für die Gebäudewasserversicherung der Aargauischen Gebäudeversicherung | Tarif Gebäudewasser | 2012-01-01 | 2012-01-01 |
+| [673.346](673.346%20Tarif%20f%C3%BCr%20die%20Feuer-%20und%20Elementarschadenversicherung%20der%20Aargauischen%E2%80%A6%20%28Tarif%20Feuer%20Elementar%29.md) | Tarif für die Feuer- und Elementarschadenversicherung der Aargauischen Gebäudeversicherung | Tarif Feuer Elementar | 2012-01-01 | 2012-01-01 ([AG 2011/6-15](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/62/pdf_file)) |
 | [673.353](673.353%20Reglement%20%C3%BCber%20die%20Einsch%C3%A4tzung%20und%20Schadenerledigung%20bei%20Geb%C3%A4uden%20%28Sch%C3%A4tzungsreglement%29.md) | Reglement über die Einschätzung und Schadenerledigung bei Gebäuden | Schätzungsreglement | 2008-01-01 | 2008-01-01 ([AG 2008 Seiten 04-10](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/609/pdf_file)) |
 | [673.355](673.355%20Reglement%20%C3%BCber%20die%20Sch%C3%A4tzungsgeb%C3%BChren.md) | Reglement über die Schätzungsgebühren |  | 1997-01-01 | 1997-01-01 |
