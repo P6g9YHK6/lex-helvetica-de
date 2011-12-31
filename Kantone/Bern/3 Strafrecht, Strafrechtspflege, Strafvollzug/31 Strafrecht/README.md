@@ -2,11 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [311.1](311.1%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20%28KStrG%29.md) | Gesetz über das kantonale Strafrecht | KStrG | 2004-07-01 | 2011-01-01 |
-| [311.112](311.112%20Einf%C3%BChrungsverordnung%20zur%20%C3%84nderung%20des%20Schweizerischen%20Strafgesetzbuches.md) | Einführungsverordnung zur Änderung vom 13. Dezember 2002 des Schweizerischen Strafgesetzbuches |  | 2007-01-01 | 2010-01-01 |
