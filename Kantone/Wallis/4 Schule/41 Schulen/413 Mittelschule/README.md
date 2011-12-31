@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.10](413.10%20Gesetz%20betreffend%20die%20Festsetzung%20des%20Beitrages%20der%20Gemeinden%2C%20die%20Sitz%20von%20Kollegien%20und%20kantonalen%E2%80%A6.md) | Gesetz betreffend die Festsetzung des Beitrages der Gemeinden, die Sitz von Kollegien und kantonalen Bildungsanstalten sind |  | 1965-11-12 | 1965-11-12 |
+| [413.10](413.10%20Gesetz%20betreffend%20die%20Festsetzung%20des%20Beitrages%20der%20Gemeinden%2C%20die%20Sitz%20von%20Kollegien%20und%20kantonalen%E2%80%A6.md) | Gesetz betreffend die Festsetzung des Beitrages der Gemeinden, die Sitz von Kollegien und kantonalen Bildungsanstalten sind |  | 1965-11-12 | 2012-01-01 |
 | [413.100](413.100%20Allgemeines%20Reglement%20%C3%BCber%20die%20Mittelschulen.md) | Allgemeines Reglement über die Mittelschulen |  | 2003-01-01 | 2003-01-01 |
 | [413.101](413.101%20Verordnung%20%C3%BCber%20die%20Direktionen%20der%20allgemeinen%20Mittelschulen.md) | Verordnung über die Direktionen der allgemeinen Mittelschulen |  | 1974-09-01 | 1974-09-01 |
 | [413.105](413.105%20Reglement%20des%20Kantons%20Wallis%20%C3%BCber%20die%20Fachmaturit%C3%A4t%20im%20Berufsfeld%20P%C3%A4dagogik%20%28RFMP%29.md) | Reglement des Kantons Wallis über die Fachmaturität im Berufsfeld Pädagogik | RFMP | 2011-08-01 | 2011-08-01 |
