@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11662"
-version_date: "2008-01-01"
+version_date: "2012-01-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822a Personalreglement für die Luzerner Psychiatrie 
 
-## vom 22. November 2007 * (Stand 1. Januar 2008)
+## vom 22. November 2007* (Stand 1. Januar 2012)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_januar_2008-1] ,
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_januar_2012-1] ,
 
 beschliesst:
 
-[^vom_22_november_2007_stand_1_januar_2008-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_22_november_2007_stand_1_januar_2012-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Allgemeine Bestimmung
 
@@ -319,9 +319,16 @@ Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind i
 
 <sup>2</sup> Sie haben den Ferienbezug mit der Chefärztin oder dem Chefarzt abzusprechen.
 
-3.10 Rechtsverweis
+3.10[^3_co_chefärztinnen_und_ärzte_sowie_leite-1]  Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte die allgemeinen Rechte und Pflichten für Chefärztinnen und -ärzte gemäss 2.5, 2.8–2.10, 2.13, 2.17–2.20, 2.22.
+Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind bei der Vorsorgestiftung des Verbandes der Schweizerischen Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert.
+
+3.11[^3_co_chefärztinnen_und_ärzte_sowie_leite-2]  Rechtsverweis
+
+Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte die allgemeinen Rechte und Pflichten für Chefärztinnen und -ärzte gemäss den Ziffern 2.5, 2.8–2.10, 2.13, 2.17–2.19 und 2.22 des Abschnitts A dieses Anhangs.
+
+[^3_co_chefärztinnen_und_ärzte_sowie_leite-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).
+[^3_co_chefärztinnen_und_ärzte_sowie_leite-2]: Eingefügt durch Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).
 
 ### 4 Rechte und Pflichten bei privatärztlicher Tätigkeit
 
@@ -329,9 +336,9 @@ Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärz
 
 <sup>1</sup> Bewilligungsinhaberinnen und -inhaber im Sinn der nachfolgenden Bestimmungen sind Chefärztinnen und -ärzte, Co-Chefärztinnen und -ärzte und Leitende Ärztinnen und Ärzte.
 
-<sup>2</sup> Der Spitalrat erteilt die Bewilligung zur privatärztlichen Tätigkeit. Damit erhalten die Bewilligungsinhaberinnen und -inhaber die Befugnis, im Namen und auf Rechnung der Luzerner Psychiatrie privatärztliche Leistungen zu erbringen. Die Bewilligung kann sachlich und zeitlich eingeschränkt werden.
+<sup>2</sup> Der Spitalrat erteilt die Bewilligung zur privatärztlichen Tätigkeit. Damit erhalten die Bewilligungsinhaberinnen und -inhaber die Befugnis, im Namen und auf Rechnung der Luzerner Psychiatrie privatärztliche Leistungen zu erbringen. Die Bewilligung kann sachlich und zeitlich eingeschränkt werden. 14
 
-<sup>3</sup> Die privatärztliche Tätigkeit erstreckt sich auf a. die stationäre Behandlung von Patientinnen und Patienten der I. und II. Klasse der Privatabteilung, b. die ambulante Behandlung von Patientinnen und Patienten der privaten Sprechstunde, der Konsilien und konsiliarischen Beratungen, c. die Erstattung von Gutachten. Die Arzneimittelabgabe ist keine privatärztliche Tätigkeit. 14
+<sup>3</sup> Die privatärztliche Tätigkeit erstreckt sich auf a. die stationäre Behandlung von Patientinnen und Patienten der I. und II. Klasse der Privatabteilung, b. die ambulante Behandlung von Patientinnen und Patienten der privaten Sprechstunde, der Konsilien und konsiliarischen Beratungen, c. die Erstattung von Gutachten. Die Arzneimittelabgabe ist keine privatärztliche Tätigkeit.
 
 <sup>4</sup> Die Bewilligungsinhaberinnen und -inhaber haben die privatärztliche Tätigkeit in den Räumen, mit den Einrichtungen und dem Personal ihres Zuständigkeitsbereiches auszuüben. Vorbehalten bleiben Konsilien und konsiliarische Beratungen.
 
@@ -463,7 +470,7 @@ Die Löhne der Assistenzärztinnen und -ärzte steigen innerhalb des Lohnbandes 
 
 <sup>1</sup> Die Lohnveränderung richtet sich nach den Vorgaben des Spitalrates.
 
-<sup>2</sup> Lohnanpassungen werden jeweils auf den 1. Januar vorgenommen. 19
+<sup>2</sup> ...[^2_rechte_und_pflichten-4] 19
 
 2.5 Vergütungen
 
@@ -494,3 +501,5 @@ Die Löhne der Assistenzärztinnen und -ärzte steigen innerhalb des Lohnbandes 
 2.8 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Die Assistenzärztinnen und -ärzte sind bei der Vorsorgestiftung des Verbandes der schweizerischen Assistenz- und Oberärzte (VSAO) versichert.
+
+[^2_rechte_und_pflichten-4]: Aufgehoben durch Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).

@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822"
 title: "Reglement über die Organisation der Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11659"
-version_date: "2008-01-01"
+version_date: "2012-01-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822 Reglement über die Organisation der Luzerner Psychiatrie 
 
-## vom 23. Oktober 2007 * (Stand 1. Januar 2008)
+## vom 23. Oktober 2007* (Stand 1. Januar 2012)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_23_oktober_2007_stand_1_januar_2008-1] ,
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_23_oktober_2007_stand_1_januar_2012-1] ,
 
 beschliesst:
 
-[^vom_23_oktober_2007_stand_1_januar_2008-1]: SRL Nr. 800a
+[^vom_23_oktober_2007_stand_1_januar_2012-1]: SRL Nr. 800a
 
 ## I. Allgemeine Bestimmungen
 
@@ -50,11 +50,13 @@ Funktion Der Spitalrat ist das oberste Organ der Luzerner Psychiatrie. Er ist ve
 
 [^art_4-1]: SRL Nr. 800b. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-### § 5 <a id="art-5"></a>
+### § 5[^art_5-1] <a id="art-5"></a>
 
-Aufgaben und Befugnisse Der Spitalrat a. legt die normativen und strategischen Vorgaben für die Luzerner Psychiatrie fest, b. wirkt zusammen mit dem Gesundheits- und Sozialdepartement bei der Erarbeitung des Leistungsauftrages zuhanden des Regierungsrates mit, c. schliesst mit dem Kanton beziehungsweise dem Gesundheits- und Sozialdepartement die Leistungsvereinbarungen ab, d. beschliesst die Programme mit den entsprechenden Ressourcen (Budget, Stellen, Investitionen), e. gibt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis, f. unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit der mittelfristigen Planung des Kantons, g. stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals so- wie zur Höhe des Globalbudgets, h. nimmt die durch den Direktor oder die Direktorin abzuschliessenden Tarifverträge mit den Leistungsfinanzierern zur Kenntnis, i. legt die Rechnungsgrundsätze nach anerkannten Richtlinien fest und berücksichtigt dabei die Vorgaben aus dem Leistungsauftrag, j. sorgt für ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement, k. erstellt den Geschäftsbericht (inkl. Jahresrechnung), l. erlässt die notwendigen Reglemente, namentlich das Reglement über die Organisation der Luzerner Psychiatrie, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement, m. wählt den Direktor oder die Direktorin und übt die Aufsicht über die Direktion aus, n. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin, o. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin, p. regelt die erstinstanzlichen Entscheidungsbefugnisse der Organe und Organisationseinheiten des Unternehmens, 3
+Aufgaben und Befugnisse Der Spitalrat a. legt die normativen und strategischen Vorgaben für die Luzerner Psychiatrie fest, b. wirkt zusammen mit dem Gesundheits- und Sozialdepartement bei der Erarbeitung des Leistungsauftrages zuhanden des Regierungsrates mit, c. schliesst mit dem Kanton beziehungsweise dem Gesundheits- und Sozialdepartement die Leistungsvereinbarungen ab, d. beschliesst die Programme mit den entsprechenden Ressourcen (Budget, Stellen, Investitionen), e. bringt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis, f. unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit dem Aufgaben- und Finanzplan des Kantons sowie mit der rollenden Investitionsplanung, g. stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals so- wie des Staatsbeitrages, h. entscheidet über die Höhe des Anteils am Betriebsgewinn, der der Pflichtreserve zuzuweisen ist, i. stellt dem Regierungsrat Antrag zur Verteilung der Gewinne und zur Tragung der Verluste, j. nimmt die durch den Direktor oder die Direktorin abzuschliessenden Tarifverträge mit den Leistungsfinanzierern zur Kenntnis, k. legt die Rechnungsgrundsätze nach anerkannten Richtlinien fest und berücksichtigt dabei die Vorgaben aus dem Leistungsauftrag, l. sorgt für ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement, m. erstellt den Geschäftsbericht (inkl. Jahresrechnung), n. erlässt die notwendigen Reglemente, namentlich das Reglement über die Organisation der Luzerner Psychiatrie, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement, 3
 
-q. erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Controllings Bericht, r. ordnet auf Antrag des Direktors oder der Direktorin Betriebseinschränkungen mit besonderem Ausmass an und hebt diese wieder auf, s. stellt der Revisionsstelle alle erforderlichen Unterlagen zur Verfügung und erteilt die notwendigen Auskünfte.
+o. wählt den Direktor oder die Direktorin und übt die Aufsicht über die Direktion aus, p. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin, q. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin, r. regelt die erstinstanzlichen Entscheidungsbefugnisse der Organe und Organisationseinheiten des Unternehmens, s. erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Beteiligungscontrollings Bericht, t. ordnet auf Antrag des Direktors oder der Direktorin Betriebseinschränkungen mit besonderem Ausmass an und hebt diese wieder auf, u. stellt der Revisionsstelle alle erforderlichen Unterlagen zur Verfügung und erteilt die notwendigen Auskünfte.
+
+[^art_5-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 401).
 
 ### § 6 Sitzungen, Einberufung und Traktandierung <a id="art-6"></a>
 
@@ -80,7 +82,9 @@ q. erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Controllings B
 
 <sup>4</sup> Auf Anordnung des Präsidenten oder der Präsidentin können Beschlüsse des Spitalrates auf dem Zirkularweg per Briefpost, Telefax oder E-Mail gefasst werden, ausgenommen ein stimmberechtigtes Mitglied verlangt die mündliche Beratung.
 
-<sup>5</sup> Der Spitalrat kann die Vorbereitung und Ausführung seiner Beschlüsse und die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Der Präsident oder die Präsidentin des Spitalrates ist verantwortlich für eine angemessene Berichterstattung. 4
+<sup>5</sup> Der Spitalrat kann die Vorbereitung und Ausführung seiner Beschlüsse und die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Der Präsi- 4
+
+dent oder die Präsidentin des Spitalrates ist verantwortlich für eine angemessene Berichterstattung.
 
 <sup>6</sup> Die Beschlüsse sind mit einer in der Regel kurzen, zusammenfassenden Wiedergabe der Erwägungen zu protokollieren. Das Protokoll ist vom Präsidenten oder der Präsidentin und dem Sekretär oder der Sekretärin zu unterzeichnen. Es ist zu genehmigen und allen Mitgliedern des Spitalrates, dem Direktor oder der Direktorin sowie der Vertretung des Gesundheits- und Sozialdepartementes zuzustellen. Dies gilt auch für Zirkularbeschlüsse.
 
