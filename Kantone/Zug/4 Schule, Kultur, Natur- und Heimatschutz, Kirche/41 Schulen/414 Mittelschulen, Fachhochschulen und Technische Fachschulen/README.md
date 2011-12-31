@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Erlasse
 
@@ -36,8 +36,6 @@
 | [414.301](414.301%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Fachhochschulvereinbarung |  | 2006-02-04 | 2006-02-04 ([ZG 28/163](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/168/pdf_file)) |
 | [414.302](414.302%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-08-01 | 2005-08-01 ([ZG 28/164](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/169/pdf_file)) |
 | [414.31](414.31%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2000-02-05 | 2000-02-05 ([ZG 26/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
-| [414.32](414.32%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20interkantonalen%20Konkordat%20betreffend%20die%20Schweizerische%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend die Schweizerische Ingenieurschule für Landwirtschaft |  | 1991-08-29 | 1991-08-29 |
-| [414.321](414.321%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2002-01-15 | 2002-01-15 |
 | [414.361](414.361%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
 | [414.362](414.362%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-08-11 | 2001-08-11 |
 | [414.363](414.363%20Verordnung%20%C3%BCber%20Forschung%2C%20Entwicklung%20und%20Dienstleistungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Forschung, Entwicklung, Dienstleistungen | 2005-09-02 | 2005-09-02 |
