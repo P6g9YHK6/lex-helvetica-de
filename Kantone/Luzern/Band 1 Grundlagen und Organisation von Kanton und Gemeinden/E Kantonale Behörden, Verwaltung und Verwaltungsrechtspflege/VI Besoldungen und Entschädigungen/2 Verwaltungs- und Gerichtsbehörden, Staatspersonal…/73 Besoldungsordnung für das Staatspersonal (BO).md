@@ -4,95 +4,93 @@ nr: "73"
 title: "Besoldungsordnung für das Staatspersonal"
 short: "BO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73"
-version_date: "2003-01-01"
+version_date: "2012-01-01"
 type: "Anderes"
 adopted: "2011-09-12"
 in_force_since: "2003-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 73 Besoldungsordnung für das Staatspersonal 
+# Besoldungsordnung für das Staatspersonal
 
-## vom 24. Juni 2002* (Stand 1. Januar 2003)
+vom 12.09.2011 (Stand 01.01.2012)
 
-Der Grosse Rat des Kantons Luzern,
+Der Kantonsrat des Kantons Luzern,
 
-gestützt auf § 32 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_juni_2002_stand_1_januar_2003-1] , nach Einsicht in die Botschaft des Regierungsrates vom 26. März 2002[^vom_24_juni_2002_stand_1_januar_2003-2] ,
+gestützt auf § 32 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^preamble-1], nach Einsicht in die Botschaft des Regierungsrates vom 15. März 2011[^preamble-2],
 
 beschliesst:
 
-[^vom_24_juni_2002_stand_1_januar_2003-1]: G 2002 305 (SRL Nr. 51). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_juni_2002_stand_1_januar_2003-2]: GR 2002 969
+[^preamble-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
+[^preamble-2]: KR 2011 626
 
-## I. Besoldungsordnung
+## 1 Besoldungsordnung
 
 ### § 1 Lohnklassen <a id="art-1"></a>
 
-<sup>1</sup> Es bestehen folgende Lohnklassen der Jahresbesoldung:
+<sup>1</sup> Der Lohn wird im Rahmen der folgenden Lohnklassen festgelegt:
 
-| Klasse | Minimum | Maximum |
+| Klasse | Minimum (Fr.) | Maximum (Fr.) |
 |---|---|---|
-| 1 | Fr. 39 000.– | Fr.   58 391.– |
-| 2 | Fr. 42 120.– | Fr.   63 063.– |
-| 3 | Fr. 45 490.– | Fr.   68 108.– |
-| 4 | Fr. 49 130.– | Fr.   73 559.– |
-| 5 | Fr. 53 060.– | Fr.   79 443.– |
-| 6 | Fr. 57 150.– | Fr.   85 566.– |
-| 7 | Fr. 61 550.– | Fr.   92 154.– |
-| 8 | Fr. 66 280.– | Fr.   99 235.– |
-| 9 | Fr. 71 390.– | Fr. 106 886.– |
-| 10 | Fr. 76 890.– | Fr. 115 121.– |
+| 1 | 40 688 | 60 919 |
+| 2 | 43 943 | 65 793 |
+| 3 | 47 459 | 71 057 |
+| 4 | 51 257 | 76 744 |
+| 5 | 55 357 | 82 882 |
+| 6 | 59 624 | 89 271 |
+| 7 | 64 214 | 96 143 |
+| 8 | 69 149 | 103 532 |
+| 9 | 74 480 | 111 514 |
+| 10 | 80 218 | 120 105 |
+| 11 | 86 384 | 129 337 |
+| 12 | 93 040 | 139 302 |
+| 13 | 100 019 | 149 751 |
+| 14 | 107 523 | 160 986 |
+| 15 | 115 579 | 173 048 |
+| 16 | 124 136 | 185 860 |
+| 17 | 133 320 | 199 610 |
+| 18 | 143 048 | 214 175 |
 
-2
+<sup>2</sup> Der minimal ausgerichtete Lohn für in Klassen eingereihte Funktionen beträgt grundsätzlich 44 850 Franken. Der Regierungsrat regelt die Ausnahmen.
 
-| 11 | Fr. 82 800.– | Fr. 123 970.– |
+<sup>3</sup> Die Minimal- und die Maximalwerte der Lohnklassen und der minimal ausgerichtete Lohn entsprechen dem Stand im Jahr 2011. Diese Werte erhöhen sich durch die ab 2012 gewährten generellen Lohnanpassungen.
+
+### § 2 Funktionsgruppen <a id="art-2"></a>
+
+<sup>1</sup> Die Lohnklassen, die Funktionen und die Funktionsgruppen werden einander wie folgt zugeordnet:
+
+| Funktionsgruppe | Funktionen | Lohnklassen |
 |---|---|---|
-| 12 | Fr. 89 180.– | Fr. 133 522.– |
-| 13 | Fr.   96 050.– | Fr. 143 537.– |
-| 14 | Fr. 103 440.– | Fr. 154 306.– |
-| 15 | Fr. 111 410.– | Fr. 165 868.– |
-| 16 | Fr. 119 990.– | Fr. 178 148.– |
-| 17 | Fr. 129 230.– | Fr. 191 329.– |
-| 18 | Fr. 140 000.– | Fr. 205 289.– |
+| Ia | oberstes Führungskader der Verwaltung, der Gerichte und der Strafverfolgungsbehörden | 14–18 |
+| Ib | oberes Fach- und Führungskader der Gerichte und der Strafverfolgungsbehörden, Sonderfunktionen | 14–17 |
+| II | oberes und mittleres Führungskader, oberes Fachkader | 8–16 |
+| III | Fachangestellte und Angestellte ohne Kaderfunktion | 1–10 |
 
-<sup>2</sup> Diese Besoldungen entsprechen einem Indexstand von 101,4 Punkten (November 2001) gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100).
+### § 3 Besoldung ohne Zuordnung zu einer Lohnklasse <a id="art-3"></a>
 
-<sup>3</sup> Die minimal ausgerichtete Besoldung für in Klassen eingereihte Funktionen beträgt grundsätzlich 42 900 Franken. Der Regierungsrat regelt die Ausnahmen.
+<sup>1</sup> Der Regierungsrat kann für Dienstverhältnisse gemäss § 1 Absatz 3 des Personalgesetzes[^art_3-1] eine Besoldung ohne Zuordnung zu einer Lohnklasse festlegen. Dabei darf das Maximum der obersten Lohnklasse nicht überschritten werden. Vorbehalten bleibt die Gewährung von Zulagen gemäss § 35 des Personalgesetzes.
 
-### Klassen
+[^art_3-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
 
-#### § 2 <a id="art-2"></a>
+## 2 Schlussbestimmungen
 
-Funktionsgruppen Die Lohnklassen, die Funktionen und die Funktionsgruppen werden einander wie folgt zugeordnet:
+### § 4 Aufhebung bisherigen Rechts <a id="art-4"></a>
 
-Funktionsgruppe Funktionen I oberstes Kader (eingeschlossen die von einem gesetzgebenden Organ Gewählten) 13–18
+<sup>1</sup> Die Besoldungsordnung für das Staatspersonal vom 24. Juni 2002[^art_4-1] wird aufgehoben.
 
-| II | oberes und mittleres Kader, Fachspezialisten | 8–16 |
-|---|---|---|
-| III | übriges Personal | 1–10 |
+[^art_4-1]: G 2002 339 (SRL Nr. 73)
 
-#### § 3 <a id="art-3"></a>
+### § 5 Inkrafttreten <a id="art-5"></a>
 
-Besoldungsverordnung Der Regierungsrat kann für Dienstverhältnisse gemäss § 1 Absatz 3 des Personalgesetzes eine Besoldung ohne Zuordnung zu einer Lohnklasse festlegen. Dabei darf das Maximum der obersten Besoldungsklasse nicht überschritten werden. Vorbehalten bleibt die Gewährung von Zulagen gemäss § 35 des Personalgesetzes.
+<sup>1</sup> Die Besoldungsordnung tritt zusammen mit der Änderung des Personalgesetzes vom 12. September 2011[^art_5-1] in Kraft[^art_5-2]. Sie ist zu veröffentlichen.
 
-#### § 4 <a id="art-4"></a>
+[^art_5-1]: G 2011 281
+[^art_5-2]: Die Änderung des Personalgesetzes vom 12. September 2011 trat am 1. Januar 2012 in Kraft.
 
-Auszahlung der Besoldung Die Jahresbesoldung wird in 13 gleichen Teilbeträgen ausbezahlt. An jedem Monatsende wird ein Teilbetrag und im Monat November zusätzlich ein Teilbetrag als 13. Monatsbesoldung ausbezahlt. 3
+K 2011 2462 | G 2011 284
 
-## II. Schlussbestimmungen
+## Änderungstabelle - nach Beschlussdatum
 
-### § 5 <a id="art-5"></a>
-
-Aufhebung bisherigen Rechts Die Besoldungsordnung für das Staatspersonal vom 29. November 1988 [^art_5-1]  wird aufgehoben.
-
-[^art_5-1]: G 1988 225 und G 1989 72 (SRL Nr. 73)
-
-### § 6 <a id="art-6"></a>
-
-Inkrafttreten Der Regierungsrat beschliesst das Inkrafttreten der Besoldungsordnung.[^art_6-1]  Diese ist zu veröffentlichen.
-
-Luzern, 24. Juni 2002
-
-Im Namen des Grossen Rates Die Präsidentin: Yvonne Schärli-Gerig Der Staatsschreiber: Viktor Baumeler
-
-[^art_6-1]: Der Regierungsrat setzte die Besoldungsordnung am 24. September 2002 auf den 1. Januar 2003 in Kraft (K 2002 2587). 
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 12.09.2011 | 01.01.2012 | Erlass | Erstfassung | K 2011 2462 \| G 2011 284 |
