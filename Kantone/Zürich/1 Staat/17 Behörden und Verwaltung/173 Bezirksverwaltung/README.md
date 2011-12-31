@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [173.1](173.1%20Bezirksverwaltungsgesetz%20%28BezVG%29.md) | Bezirksverwaltungsgesetz | BezVG | 1999-07-01 | 2010-07-01 |
+| [173.1](173.1%20Bezirksverwaltungsgesetz%20%28BezVG%29.md) | Bezirksverwaltungsgesetz | BezVG | 1999-07-01 | 2012-01-01 |
 | [173.301](173.301%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Aufteilung%20der%20Bezirksschulpflege%20Z%C3%BCrich.md) | Beschluss des Regierungsrates über die Aufteilung der Bezirksschulpflege Zürich |  | 1984-08-08 | 1984-08-08 |
 | [173.4](173.4%20Gesetz%20%C3%BCber%20die%20Bildung%20eines%20neuen%20Bezirks%20Dietikon%20und%20den%20%C3%9Cbergang%20der%20Gemeinde%20Zollikon%E2%80%A6.md) | Gesetz über die Bildung eines neuen Bezirks Dietikon und den Übergang der Gemeinde Zollikon vom Bezirk Zürich an den Bezirk Meilen |  | 1989-01-01 | 1989-01-01 |
 | [173.41](173.41%20Bezirksgericht%20Dietikon%20%28Errichtung%29.md) | Bezirksgericht Dietikon (Errichtung) |  | 2005-12-14 | 2005-12-14 |
