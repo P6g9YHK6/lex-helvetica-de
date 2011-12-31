@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [826.11](826.11%20Spitalgesetz.md) | Spitalgesetz |  | 1999-01-01 | 2009-03-01 |
+| [826.11](826.11%20Spitalgesetz.md) | Spitalgesetz |  | 1999-01-01 | 2012-01-01 ([ZG 31/83](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/783/pdf_file)) |
 | [826.113](826.113%20Verordnung%20%C3%BCber%20die%20station%C3%A4re%20und%20ambulante%20Langzeitpflege%20%28Langzeitpflege-Verordnung%2C%20LpfV%29.md) | Verordnung über die stationäre und ambulante Langzeitpflege | Langzeitpflege-Verordnung, LpfV | 2004-06-05 | 2011-01-01 ([ZG 30/134](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/603/pdf_file)) |
 | [826.115](826.115%20Kantonsratsbeschluss%20betreffend%20Anerkennung%20%C3%B6ffentlich%20subventionierter%20Spit%C3%A4ler.md) | Kantonsratsbeschluss betreffend Anerkennung öffentlich subventionierter Spitäler |  | 1999-01-01 | 1999-01-01 |
 | [826.116](826.116%20Kantonsratsbeschluss%20betreffend%20Anerkennung%20von%20Pflegeheimen%20mit%20regionalem%20Leistungsprogramm.md) | Kantonsratsbeschluss betreffend Anerkennung von Pflegeheimen mit regionalem Leistungsprogramm |  | 1999-01-01 | 1999-01-01 |
