@@ -3,7 +3,7 @@ canton: "BL"
 nr: "178"
 title: "Anwaltsgesetz Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/178"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Gesetz"
 adopted: "2001-10-25"
 in_force_since: "2003-01-01"
@@ -62,7 +62,7 @@ c. es dürfen gegen sie keine Verlustscheine bestehen. Im Interesse der vertrete
 
 ## B. Anwaltspatent
 
-### § 5 Voraussetzungen <a id="art-5"></a>
+### § 5 Erteilung des Anwaltspatents[^art_5-1] <a id="art-5"></a>
 
 Die Anwaltsaufsichtskommission erteilt das Anwaltspatent Bewerberinnen und Bewerbern, die
 
@@ -74,11 +74,23 @@ c. die persönlichen Voraussetzungen mit Ausnahme der unabhängigen Berufsausüb
 
 d. die Anwaltsprüfung des Kantons Basel-Landschaft bestanden haben.
 
+[^art_5-1]: Fassung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
+
+### § 5a[^art_5a-1] Entzug des Anwaltspatents <a id="art-5a"></a>
+
+<sup>1</sup> Die Anwaltsaufsichtskommission kann das Anwaltspatent entziehen, wenn die Voraussetzungen für die Erteilung nachträglich weggefallen sind oder zum Zeitpunkt der Erteilung nicht erfüllt waren.
+
+<sup>2</sup> Sie kann das Anwaltspatent auf begründetes Gesuch hin wieder erteilen, wenn der Entzugsgrund weggefallen ist.
+
+<sup>3</sup> Bestehen Zweifel über die erforderlichen Berufskenntnisse, kann ausnahmsweise ein Gespräch zur Prüfung der beruflichen Fähigkeiten angeordnet werden. Das Verfahren betreffend Entzug des Anwaltspatents richtet sich sinngemäss nach den Bestimmungen über das Disziplinarrecht.
+
+[^art_5a-1]: Ergänzung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
+
 ### § 6 Substitution <a id="art-6"></a>
 
 <sup>1</sup> Die Anwaltsaufsichtskommission kann Bewerberinnen und Bewerbern, die zu Ausbildungszwecken in einem Anwaltsbüro tätig sind, das Auftreten als berufsmässige Vertretung vor den Gerichten des Kantons Basel-Landschaft gestatten, wenn sie:
 
-a.[^art_6-1] ein juristisches Studium mit dem Lizentiat oder dem Master oder dem Bachelor einer schweizerischen Hochschule oder ein gleichwertiges Hochschulstudium in einem Staat abgeschlossen haben, mit dem die Schweiz die gegenseitige Anerkennung vereinbart hat; 3
+a.[^art_6-1] ein juristisches Studium mit dem Lizentiat oder dem Master oder dem Bachelor einer schweizerischen Hochschule oder ein gleichwertiges Hochschulstudium in einem Staat abgeschlossen haben, mit dem die Schweiz die gegenseitige Anerkennung vereinbart hat;
 
 b. die persönlichen Voraussetzungen mit Ausnahme der unabhängigen Berufsausübung gemäss Bundesanwaltsgesetz für den Eintrag ins Anwaltsregister erfüllen.
 
@@ -131,9 +143,19 @@ c. die persönlichen Voraussetzungen mit Ausnahme der unabhängigen Berufsausüb
 
 [^art_9-1]: In Kraft seit 1. Januar 2003.
 
-### § 10 Berufsbezeichnung <a id="art-10"></a>
+### § 10[^art_10-1] Berufsbezeichnung <a id="art-10"></a>
 
-Personen, welche die Anwaltsprüfung im Kanton Basel-Landschaft bestanden haben, sind befugt, die Berufsbezeichnung Anwältin, Anwalt oder Advokatin, Advokat zu verwenden.
+Personen, die über ein Anwaltspatent verfügen, sind befugt, die Berufsbezeichnung Anwältin, Anwalt, Rechtsanwältin, Rechtsanwalt oder Advokatin, Advokat zu verwenden.
+
+[^art_10-1]: Fassung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
+
+### § 10a[^art_10a-1] Unbefugtes Führen der Berufsbezeichnung Anwältin oder <a id="art-10a"></a>
+
+[^art_10a-1]: Ergänzung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
+
+## Anwalt
+
+Wer, ohne über ein Anwaltspatent zu verfügen, gegenüber der Öffentlichkeit die Berufsbezeichnung Anwältin, Anwalt, Rechtsanwältin, Rechtsanwalt oder Advokatin, Advokat oder eine ähnliche Bezeichnung gebraucht, wird mit Busse bestraft. 5
 
 ## C. Anwaltsregister
 
@@ -153,7 +175,7 @@ Personen, welche die Anwaltsprüfung im Kanton Basel-Landschaft bestanden haben,
 
 <sup>1</sup> Im Anwaltsregister wird eingetragen, wer:
 
-a. die fachlichen und persönlichen Voraussetzungen nach den Bestimmungen des Bundesanwaltsgesetzes nachweist, 5
+a. die fachlichen und persönlichen Voraussetzungen nach den Bestimmungen des Bundesanwaltsgesetzes nachweist,
 
 b.[^art_13-1] eine Berufshaftpflichtversicherung nach Massgabe der Art und des Umfangs der mit der Tätigkeit verbundenen Risiken mit einer Mindestversicherungssumme von einer Million Franken pro Jahr nachweist oder eine gleichwertige Sicherheit erbringt;
 
@@ -165,15 +187,17 @@ d. über eine Geschäftsadresse im Kanton Basel-Landschaft verfügt.
 
 <sup>3</sup> Auf die Eintragung im Anwaltsregister ist in geeigneter Weise auf Briefpapier usw. hinzuweisen.
 
-[^art_13-1]: Fassung vom 12. März 2009 (GS 37.103), in Kraft seit 1. Januar 2011.
+[^art_13-1]: Fassung vom 12. Dezember 2007 (GS 36.534), in Kraft seit 1. April 2008.
 
 ### § 14 Löschung im Anwaltsregister <a id="art-14"></a>
 
-<sup>1</sup> Sofern eine der Voraussetzungen des Registereintrags nicht mehr erfüllt ist, löscht die Anwaltsaufsichtskommission oder deren Ausschuss den entsprechenden Eintrag im Anwaltsregister.
+<sup>1</sup> …[^art_14-1]
 
 <sup>2</sup> Die Löschung kann auf Antrag der Anwältin oder des Anwalts, auf Antrag eines Dritten oder von Amtes wegen erfolgen. Das rechtliche Gehör ist zu wahren.
 
-<sup>3</sup> Eine Löschung des Eintrags der Anwältin oder des Anwalts im Anwaltsregister ist im Amtsblatt zu publizieren.
+<sup>3</sup> Eine Löschung des Eintrags der Anwältin oder des Anwalts im Anwaltsregister ist im Amtsblatt zu publizieren. 6
+
+[^art_14-1]: Aufgehoben am 22. September 2011 (GS 37.725), mit Wirkung ab 1. Januar 2012.
 
 ## D. Honorarordnung
 
@@ -189,7 +213,7 @@ d. über eine Geschäftsadresse im Kanton Basel-Landschaft verfügt.
 
 <sup>1</sup> Das Kantonsgericht erlässt auf Antrag der Anwaltsaufsichtskommission die Tarifordnung. Der Basellandschaftliche Anwaltsverband ist anzuhören.
 
-<sup>2</sup> Die Tarife sollen nach dem zur Erledigung des Rechtsstreites erforderlichen Zeitaufwand, nach der mit der Sache verbundenen Schwierigkeit und Verantwortung sowie der Bedeutung der Sache für die Klientschaft bemessen werden. 6
+<sup>2</sup> Die Tarife sollen nach dem zur Erledigung des Rechtsstreites erforderlichen Zeitaufwand, nach der mit der Sache verbundenen Schwierigkeit und Verantwortung sowie der Bedeutung der Sache für die Klientschaft bemessen werden.
 
 ### § 17 Verbeiständung <a id="art-17"></a>
 
@@ -209,9 +233,9 @@ d. über eine Geschäftsadresse im Kanton Basel-Landschaft verfügt.
 
 <sup>1</sup> Das Vormundschaftsamt meldet der Anwaltsaufsichtskommission, wenn Anwältinnen und Anwälte in das Vormundschaftsregister eingetragen sind.
 
-<sup>2</sup> Die Betreibungs- und Konkursämter melden der Anwaltsaufsichtskommission, wenn Anwältinnen und Anwälte in die Verlustscheinregister eingetragen sind.
+<sup>2</sup> Die Betreibungs- und Konkursämter melden der Anwaltsaufsichtskommission, wenn Anwältinnen und Anwälte in die Verlustscheinregister eingetragen sind. 7
 
-<sup>3</sup> Die Strafjustizbehörden melden der Anwaltsaufsichtskommission, wenn gegen Anwältinnen und Anwälte strafrechtliche Verurteilungen wegen Handlungen vorliegen, die mit dem Anwaltsberuf nicht zu vereinbaren sind.
+Die Strafjustizbehörden melden der Anwaltsaufsichtskommission, wenn gegen Anwältinnen und Anwälte strafrechtliche Verurteilungen wegen Handlungen vorliegen, die mit dem Anwaltsberuf nicht zu vereinbaren sind.
 
 <sup>4</sup> Im übrigen gilt die Meldepflicht gemäss Bundesanwaltsgesetz.
 
@@ -227,9 +251,9 @@ d. über eine Geschäftsadresse im Kanton Basel-Landschaft verfügt.
 
 ### § 20 Wahl der Anwaltsaufsichtskommission, des Ausschusses und des Präsidiums <a id="art-20"></a>
 
-<sup>1</sup> Das Kantonsgericht wählt für eine Amtsdauer von vier Jahren die Mitglieder der Anwaltsaufsichtskommission. Der Basellandschaftliche Anwaltsverband schlägt 7
+<sup>1</sup> Die Geschäftsleitung des Kantonsgerichts wählt für eine Amtsdauer von vier Jahren die Mitglieder der Anwaltsaufsichtskommission.[^art_20-1]
 
-die Mitglieder der Anwaltschaft vor; deren Mitgliedschaft zum Basellandschaftlichen Anwaltsverband ist nicht erforderlich.
+<sup>1bis</sup> Der Basellandschaftliche Anwaltsverband schlägt die Mitglieder der Anwaltschaft vor; deren Mitgliedschaft beim Basellandschaftlichen Anwaltsverband ist nicht erforderlich.[^art_20-2]
 
 <sup>2</sup> Anwältinnen und Anwälte sind nicht wählbar, wenn in den letzten fünf Jahren vor einer allfälligen Wahl eine Disziplinarmassnahme über sie angeordnet worden ist. Wird ein Mitglied während der Amtszeit disziplinarisch bestraft, so scheidet es aus.
 
@@ -237,15 +261,18 @@ die Mitglieder der Anwaltschaft vor; deren Mitgliedschaft zum Basellandschaftlic
 
 <sup>4</sup> Im übrigen konstituiert sich die Anwaltsaufsichtskommission selbst.
 
+[^art_20-1]: Fassung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
+[^art_20-2]: Ergänzung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
+
 ### § 21 Beschlussfassung, Sekretariat und Protokoll <a id="art-21"></a>
 
-<sup>1</sup> Die Beschlussfassung richtet sich nach den Bestimmungen des Gerichtsorganisationsgesetzes (GOG) .
+<sup>1</sup> Die Beschlussfassung richtet sich nach den Bestimmungen des Gerichts-
 
-<sup>1</sup> [^art_21-1]
+<sup>3</sup> [^art_21-1] organisationsgesetzes (GOG) .
 
 <sup>2</sup> Das Sekretariat der Anwaltsaufsichtskommission wird vom Kantonsgericht geführt.
 
-<sup>3</sup> Eine Schreiberin oder ein Schreiber des Kantonsgerichts führt das Protokoll der Anwaltsaufsichtskommission und des Ausschusses und hat bei den Sitzungen beratende Stimme.
+<sup>3</sup> Eine Schreiberin oder ein Schreiber des Kantonsgerichts führt das Protokoll der Anwaltsaufsichtskommission und des Ausschusses und hat bei den Sitzungen beratende Stimme. 8
 
 [^art_21-1]: Fassung vom 12. März 2009 (GS 37.103), in Kraft seit 1. Januar 2011.
 
@@ -271,21 +298,25 @@ d. den Antrag auf Erlass des Anwaltsprüfungsreglements;
 
 e. den Antrag auf Erlass des Gebührentarifs;
 
-f. die Wahl der Anwaltsprüfungskommission. 8
+f. die Wahl der Anwaltsprüfungskommission.
 
-### § 24 Zuständigkeit des Ausschusses der Anwaltsaufsichtskommission <a id="art-24"></a>
+### § 24[^art_24-1] Zuständigkeit des Ausschusses der <a id="art-24"></a>
 
-Der Ausschuss der Anwaltsaufsichtskommission entscheidet über:
+[^art_24-1]: Fassung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
 
-a. die Eintragung eines Anwalts oder einer Anwältin im Anwaltsregister nach einer vorangegangenen Löschung;
+## Anwaltsaufsichtskommission
+
+<sup>1</sup> Der Ausschuss der Anwaltsaufsichtskommission entscheidet über:
+
+a. die Eintragung einer Anwältin oder eines Anwalts im Anwaltsregister nach einer vorangegangenen Löschung;
 
 b. die Löschung eines Eintrags im Anwaltsregister, soweit nicht die Anwaltsaufsichtskommission zuständig ist;
 
-c. Befreiung von Anwältinnen und Anwälten von der beruflichen Schweigepflicht; im Falle von solchen Gesuchen im Zusammenhang mit Honorarforderungen ist die Entbindung in der Regel zu gewähren;
+c. die Befreiung von im Anwaltsregister eingetragenen Anwältinnen und Anwälten von der beruflichen Schweigepflicht; im Falle von solchen Gesuchen im Zusammenhang mit Honorarforderungen ist die Entbindung in der Regel zu gewähren;
 
-d. die Einleitung eines Disziplinarverfahrens;
+d. die Einleitung eines Disziplinarverfahrens.
 
-e. in Bagatellfällen kann der Ausschuss eine Verwarnung aussprechen.
+<sup>2</sup> Der Ausschuss der Anwaltsaufsichtskommission ist befugt, in Disziplinarverfahren eine Verwarnung auszusprechen.
 
 ### § 25 Zuständigkeit des Präsidiums der Anwaltsaufsichtskommission <a id="art-25"></a>
 
@@ -293,7 +324,7 @@ Das Präsidium der Anwaltsaufsichtskommission entscheidet über:
 
 a. die Erteilung der Substitutionsbewilligung;
 
-b.[^art_25-1] die Zulassung zur Eignungsprüfung gemäss Bundesanwaltsgesetz;
+b.[^art_25-1] die Zulassung zur Eignungsprüfung gemäss Bundesanwaltsgesetz; 9
 
 c. die Eintragung ins Anwaltsregister;
 
@@ -301,9 +332,15 @@ d. die Aufnahme von Anwältinnen und Anwälten in die Liste für Anwältinnen un
 
 e. Einsichtsbegehren ins Anwaltsregister;
 
-f. den Erlass eines vorsorglichen Berufsverbots.
+f. den Erlass eines vorsorglichen Berufsverbots;
+
+g.[^art_25-2] die Löschung eines Eintrags im Anwaltsregister auf eigenes Begehren;
+
+h.[^art_25-3] die Befreiung von im Anwaltsregister eingetragenen Anwältinnen und Anwälten von der beruflichen Schweigepflicht betreffend Honorarforderungen, sofern sich die Gesuchsgegnerin oder der Gesuchsgegner nicht vernehmen lässt, wobei die Entbindung in diesen Fällen in der Regel zu gewähren ist.
 
 [^art_25-1]: Fassung vom 12. Dezember 2007 (GS 36.534), in Kraft seit 1. April 2008.
+[^art_25-2]: Ergänzung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
+[^art_25-3]: Ergänzung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
 
 ### § 26 Disziplinarmassnahmen <a id="art-26"></a>
 
@@ -319,13 +356,17 @@ f. den Erlass eines vorsorglichen Berufsverbots.
 
 <sup>2</sup> Die betroffene Anwältin oder der betroffene Anwalt ist anzuhören und über den Entscheid zu orientieren.
 
-<sup>3</sup> Es können Zeugen oder Sachverständige einvernommen und Beweisstücke bei Drittpersonen erhoben werden. Die entsprechenden Bestimmungen der Strafprozessordnung sind sinngemäss anwendbar. 9
+<sup>2bis</sup> Der Anzeigestellerin oder dem Anzeigesteller ist ausschliesslich die Eröffnung und die Beendigung des Verfahrens mitzuteilen.
 
-Die Kosten des Disziplinarverfahrens werden der Anwältin oder dem Anwalt nach Massgabe des Verschuldens auferlegt.
+<sup>3</sup> Es können Zeugen oder Sachverständige einvernommen und Beweisstücke bei Drittpersonen erhoben werden. Die entsprechenden Bestimmungen der Strafprozessordnung sind sinngemäss anwendbar.
 
-### § 28 Beschwerde <a id="art-28"></a>
+<sup>4</sup> Die Kosten des Disziplinarverfahrens werden der Anwältin oder dem Anwalt nach Massgabe des Verschuldens auferlegt.
 
-Gegen Endentscheide der Anwaltsaufsichtskommission, deren Ausschuss und deren Präsidium kann innert 10 Tagen beim Kantonsgericht Beschwerde erhoben werden.
+### § 28[^art_28-1] Beschwerde <a id="art-28"></a>
+
+Gegen Endentscheide der Anwaltsaufsichtskommission, deren Ausschuss und deren Präsidium kann innert 10 Tagen beim Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, Beschwerde erhoben werden. 10
+
+[^art_28-1]: Fassung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
 
 ### § 29 Vorsorgliche Massnahmen <a id="art-29"></a>
 
@@ -337,9 +378,11 @@ Gegen Endentscheide der Anwaltsaufsichtskommission, deren Ausschuss und deren Pr
 
 ### § 30 Gebührentarif <a id="art-30"></a>
 
-<sup>1</sup> Es können Gebühren bis 5'000 Fr. erhoben werden.
+<sup>1</sup> Es können Gebühren bis 10'000 Fr. erhoben werden.[^art_30-1]
 
 <sup>2</sup> Das Kantonsgericht erlässt auf Antrag der Anwaltsaufsichtskommission einen Gebührentarif.
+
+[^art_30-1]: Fassung vom 22. September 2011 (GS 37.725), in Kraft seit 1. Januar 2012.
 
 ## F. Anwältinnen und Anwälte aus Mitgliedstaaten der Europäischen Union
 
@@ -356,13 +399,13 @@ Gegen Endentscheide der Anwaltsaufsichtskommission, deren Ausschuss und deren Pr
 
 ### § 32 Ständige Berufsausübung unter der ursprünglichen Berufsbezeichnung <a id="art-32"></a>
 
-<sup>1</sup> Der Ausschuss der Anwaltsaufsichtskommission führt eine öffentliche Liste der 10
-
-Angehörigen von Mitgliedstaaten der EU, die aufgrund eines Listeneintrags unter ihrer ursprünglichen Berufsbezeichnung Parteien vor den Gerichten vertreten dürfen.
+<sup>1</sup> Der Ausschuss der Anwaltsaufsichtskommission führt eine öffentliche Liste der Angehörigen von Mitgliedstaaten der EU, die aufgrund eines Listeneintrags unter ihrer ursprünglichen Berufsbezeichnung Parteien vor den Gerichten vertreten dürfen.
 
 <sup>2</sup> Die Anmeldung zur Eintragung in diese Liste muss innert einem Monat nach Begründung einer Geschäftsadresse im Kanton Basel-Landschaft erfolgen. Die Eintragung ist im Amtsblatt zu publizieren.
 
-<sup>3</sup> Das Präsidium der Anwaltsaufsichtskommission stellt den Kontakt mit der zuständigen Aufsichtsbehörde des Herkunftsstaates sicher. Das Präsidium kann diese Aufgabe anderen Mitgliedern der Anwaltsaufsichtskommission oder deren Schreiber oder Schreiberin übertragen.
+<sup>3</sup> Das Präsidium der Anwaltsaufsichtskommission stellt den Kontakt mit der zuständigen Aufsichtsbehörde des Herkunftsstaates sicher. Das Präsidium kann 11
+
+diese Aufgabe anderen Mitgliedern der Anwaltsaufsichtskommission oder deren Schreiber oder Schreiberin übertragen.
 
 <sup>4</sup> § 13 Absatz 1 Buchstabe b gilt sinngemäss.[^art_32-1]
 
@@ -390,13 +433,13 @@ Angehörigen von Mitgliedstaaten der EU, die aufgrund eines Listeneintrags unter
 
 ### § 35 Eintragung im Anwaltsregister <a id="art-35"></a>
 
-<sup>1</sup> Anwältinnen und Anwälte, die im Zeitpunkt des Inkrafttretens dieses Gesetzes über eine Auftretensbewilligung für den Kanton Basel-Landschaft verfügen und ihren Geschäftssitz im Kanton Basel-Landschaft haben, haben sich ins Anwaltsregister eintragen zu lassen. 11
+<sup>1</sup> Anwältinnen und Anwälte, die im Zeitpunkt des Inkrafttretens dieses Gesetzes über eine Auftretensbewilligung für den Kanton Basel-Landschaft verfügen und ihren Geschäftssitz im Kanton Basel-Landschaft haben, haben sich ins Anwaltsregister eintragen zu lassen.
 
-Sie erbringen den Nachweis der persönlichen Voraussetzungen gemäss Bundesanwaltsgesetz sowie der übrigen für einen vollständigen Eintrag ins Anwaltsregister erforderlichen Angaben.
+<sup>2</sup> Sie erbringen den Nachweis der persönlichen Voraussetzungen gemäss Bundesanwaltsgesetz sowie der übrigen für einen vollständigen Eintrag ins Anwaltsregister erforderlichen Angaben.
 
 ### § 36 Bisherige Auftretensbewilligungen <a id="art-36"></a>
 
-Die nach altem Recht erteilten Auftretensbewilligungen erlöschen sechs Monate nach Inkrafttreten dieses Gesetzes.
+Die nach altem Recht erteilten Auftretensbewilligungen erlöschen sechs Monate nach Inkrafttreten dieses Gesetzes. 12
 
 ### § 37 Bisherige Fähigkeitsausweise <a id="art-37"></a>
 
@@ -454,10 +497,11 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 22.09.2011 | 37.725 | 01.01.2012 |
 | 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
 | 12.12.2007 | 36.534 | 01.04.2008 |
 
-<sup>1</sup> GS 34.161, SGS 170
+<sup>3</sup> GS 34.161, SGS 170
 
 <sup>5</sup> In Kraft seit 1. April 2002 (GS 34.161)
 
