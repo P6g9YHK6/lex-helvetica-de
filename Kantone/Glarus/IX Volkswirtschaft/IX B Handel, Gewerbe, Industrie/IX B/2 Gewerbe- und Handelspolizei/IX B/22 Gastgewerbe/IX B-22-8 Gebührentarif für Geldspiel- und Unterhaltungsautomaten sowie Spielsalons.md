@@ -3,21 +3,38 @@ canton: "GL"
 nr: "IX B/22/8"
 title: "Gebührentarif für Geldspiel- und Unterhaltungsautomaten sowie Spielsalons"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.22.8"
-version_date: "2003-01-01"
+version_date: "2012-01-01"
 type: "Anderes"
 adopted: "2012-01-20"
 in_force_since: "2003-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# IX B/22/8
+# Gebührentarif für Geldspiel- und Unterhaltungsautomaten sowie Spielsalons
 
-## Gebührentarif für Geldspiel- und Unterhaltungsautomaten, Spielsalons und Diskotheken
+Vom 20.01.2012 (Stand 01.01.2012)
 
-(Erlassen von der Polizeidirektion am 1. April 2003)
+Das Departement Sicherheit und Justiz,
 
-1\. Die Gebühren für Geldspiel- und Unterhaltungsautomaten betragen pro Automat und Jahr: – Geldspielautomaten 750 Franken – Unterhaltungsautomaten Unterhaltungsautomaten aller Art 210 Franken reine Musikautomaten 110 Franken
+gestützt auf Artikel 20 der Verordnung über Spiel- und Musikautomaten, Spielsalons und Diskotheken,
 
-2\. Für Spielsalons wird zusätzlich je nach Art und Grösse eine pauschale Grundgebühr von 2500 Franken bis 5000 Franken, für Diskotheken eine solche von 1500 Franken bis 3000 Franken pro Jahr erhoben.
+legt fest:
 
-3\. Dieser Gebührentarif tritt auf den 1. Januar 2003 in Kraft. Er ersetzt den Gebührentarif vom 15. Dezember 1992.
+## Art. 1 <a id="art-1"></a>
+
+<sup>1</sup> Die Gebühren für Geschicklichkeitsspiel- und Unterhaltungsautomaten betragen pro Automat und Jahr:
+
+- a. Geschicklichkeitsspielautomaten · 550 Franken
+- b. Unterhaltungsautomaten · 210 Franken
+- c. Sportgeräte (Dart, Billard, Tischfussball) · 150 Franken
+- d. Musikautomaten · 60 Franken
+
+## Art. 2 <a id="art-2"></a>
+
+<sup>1</sup> Für Spielsalons wird zusätzlich je nach Art und Grösse eine pauschale Grundgebühr von 2500 Franken bis 5000 Franken pro Jahr erhoben.
+
+## Art. 3 <a id="art-3"></a>
+
+<sup>1</sup> Dieser Gebührentarif tritt rückwirkend auf den 1. Januar 2012 in Kraft. Er ersetzt den Gebührentarif vom 1. Januar 2006.
+
+SBE XII/4 231
