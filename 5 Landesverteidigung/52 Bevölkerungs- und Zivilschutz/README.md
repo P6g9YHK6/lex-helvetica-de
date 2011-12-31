@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,5 @@
 | [520.18](520.18%20Verordnung%20%C3%BCber%20die%20Nationale%20Alarmzentrale%20%28VNAZ%29.md) | Verordnung vom 17. Oktober 2007 über die Nationale Alarmzentrale (VNAZ) | VNAZ | 2007-11-01 | 2011-01-01 ([AS 2010 5395](https://fedlex.data.admin.ch/eli/oc/2010/765)) |
 | [520.19](520.19%20Verordnung%20%C3%BCber%20die%20Koordination%20der%20Telematik%20der%20Beh%C3%B6rden%20und%20Organisationen%20f%C3%BCr%20Rettung%E2%80%A6%20%28TKV%20BORS%29.md) | Verordnung vom 14. Dezember 2007 über die Koordination der Telematik der Behörden und Organisationen für Rettung und Sicherheit (TKV BORS) | TKV BORS | 2008-01-01 | 2009-06-01 ([AS 2009 1835](https://fedlex.data.admin.ch/eli/oc/2009/273)) |
 | [520.3](520.3%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Kulturg%C3%BCter%20bei%20bewaffneten%20Konflikten.md) | Bundesgesetz vom 6. Oktober 1966 über den Schutz der Kulturgüter bei bewaffneten Konflikten |  | 1968-10-01 | 2008-08-01 ([AS 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
-| [520.31](520.31%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Kulturg%C3%BCter%20bei%20bewaffneten%E2%80%A6%20%28Kulturg%C3%BCterschutzverordnung%2C%20KGSV%29.md) | Verordnung vom 17. Oktober 1984 über den Schutz der Kulturgüter bei bewaffneten Konflikten (Kulturgüterschutzverordnung, KGSV) | KGSV | 1985-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
+| [520.31](520.31%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Kulturg%C3%BCter%20bei%20bewaffneten%E2%80%A6%20%28Kulturg%C3%BCterschutzverordnung%2C%20KGSV%29.md) | Verordnung vom 17. Oktober 1984 über den Schutz der Kulturgüter bei bewaffneten Konflikten (Kulturgüterschutzverordnung, KGSV) | KGSV | 1985-01-01 | 2012-01-01 ([AS 2011 5227](https://fedlex.data.admin.ch/eli/oc/2011/752)) |
 | [523.51](523.51%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Bev%C3%B6lkerungsschutz%20%C3%BCber%20die%20Ausbildung%20des%20Lehrpersonals.md) | Verordnung des Bundesamtes für Bevölkerungsschutz vom 12. Dezember 2002 über die Ausbildung des Lehrpersonals |  | 2003-01-01 | 2004-01-01 ([AS 2003 5187](https://fedlex.data.admin.ch/eli/oc/2003/763)) |
-| [528.11](528.11%20Verordnung%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Kommission%20f%C3%BCr%20ABC-Schutz%20%28ABCKV%29.md) | Verordnung vom 18. Juni 2008 über die Eidgenössische Kommission für ABC-Schutz (ABCKV) | ABCKV | 2008-07-15 | 2008-07-15 ([AS 2008 3153](https://fedlex.data.admin.ch/eli/oc/2008/417)) |
