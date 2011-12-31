@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 167](https://img.shields.io/badge/Erlasse-167-A3261F)
+![Erlasse: 168](https://img.shields.io/badge/Erlasse-168-A3261F)
 
 ## Erlasse
 
@@ -167,6 +167,7 @@
 | [412.101.221.62](412.101.221.62%20Verordnung%20des%20BBT%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Leder%20und%20Textil-Fachmann%20Leder%E2%80%A6%20%28EFZ%29.md) | Verordnung des BBT über die berufliche Grundbildung Fachfrau Leder und Textil/Fachmann Leder und Textil mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2012-01-01 ([AS 2011 3561](https://fedlex.data.admin.ch/eli/oc/2011/489)) |
 | [412.101.221.63](412.101.221.63%20Verordnung%20des%20BBT%20%C3%BCber%20die%20berufliche%20Grundbildung%20Milchtechnologin-Milchtechnologe%E2%80%A6%20%28EFZ%29.md) | Verordnung des BBT über die berufliche Grundbildung Milchtechnologin/Milchtechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2012-01-01 ([AS 2011 4785](https://fedlex.data.admin.ch/eli/oc/2011/681)) |
 | [412.101.221.64](412.101.221.64%20Verordnung%20des%20BBT%20%C3%BCber%20die%20berufliche%20Grundbildung%20Papiertechnologin-Papiertechnologe%E2%80%A6%20%28EFZ%29.md) | Verordnung des BBT über die berufliche Grundbildung Papiertechnologin/Papiertechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2012-01-01 ([AS 2011 4567](https://fedlex.data.admin.ch/eli/oc/2011/645)) |
+| [412.101.221.67](412.101.221.67%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Bewegungs%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 16. August 2011 über die berufliche Grundbildung Fachfrau Bewegungs- und Gesundheitsförderung/Fachmann Bewegungs- und Gesundheitsförderung mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2012-01-01 ([AS 2011 4787](https://fedlex.data.admin.ch/eli/oc/2011/682)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20BBT%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%20Grundbildung.md) | Verordnung des BBT über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20EVD%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des EVD über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2010-11-01 ([AS 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2009-08-01 ([AS 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
