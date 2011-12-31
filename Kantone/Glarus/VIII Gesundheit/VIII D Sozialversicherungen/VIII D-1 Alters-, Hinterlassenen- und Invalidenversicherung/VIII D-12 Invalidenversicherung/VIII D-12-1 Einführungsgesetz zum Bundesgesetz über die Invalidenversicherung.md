@@ -3,162 +3,115 @@ canton: "GL"
 nr: "VIII D/12/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.12.1"
-version_date: "2009-05-03"
+version_date: "2012-01-01"
 type: "Gesetz"
 adopted: "2011-05-01"
 in_force_since: "2002-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# VIII D/12/1
+# Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung
 
-## Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung
+Vom 01.05.2011 (Stand 01.01.2012)
 
-(Erlassen von der Landsgemeinde am 2. Mai 1993)
+## 1. Invalidenversicherungs-Stelle (IV-Stelle)
 
-(Genehmigt vom Eidgenössischen Departement des Innern am 20. September 1993)
+### Art. 1 Rechtsform und Sitz der IV-Stelle <a id="art-1"></a>
 
-## I. Invalidenversicherungs-Stelle (IV-Stelle)
+<sup>1</sup> Als Organ der eidgenössischen Invalidenversicherung besteht unter dem Namen «IV-Stelle Glarus» eine selbstständige öffentlich-rechtliche Anstalt mit Sitz in Glarus. Sie ist dem zuständigen Departement administrativ zugewiesen.
 
-### 1. Organisation
+<sup>2</sup> Der Sitz der IV-Stelle Glarus befindet sich am Sitz der Ausgleichskasse Glarus, der die administrative Geschäftsführung der IV-Stelle Glarus obliegt.
 
-#### Art. 1 Rechtsform und Sitz der IV-Stelle <a id="art-1"></a>
+<sup>3</sup> Die IV-Stelle Glarus wird zusammen mit der Ausgleichskasse Glarus und der Familienausgleichskasse Glarus als «Sozialversicherungen Glarus» bezeichnet.
 
-### 1 Als Organ der Invalidenversicherung besteht unter dem Namen «IV-Stelle Glarus» eine selbstständige, öffentlich-rechtliche Anstalt des Kantons Glarus mit eigener Rechtspersönlichkeit.
+### Art. 2 Aufgaben <a id="art-2"></a>
 
-### 2 Der Sitz der IV-Stelle Glarus befindet sich am Sitz der Kantonalen Ausgleichskasse Glarus, der die administrative Geschäftsführung der IV-Stelle obliegt.
+<sup>1</sup> Die IV-Stelle Glarus nimmt sämtliche Aufgaben wahr, die ihr gemäss den Bundesvorschriften übertragen werden.
 
-#### Art. 2 Aufgaben <a id="art-2"></a>
+<sup>2</sup> Der Regierungsrat kann der IV-Stelle Glarus mit Genehmigung des Bundes weitere sachverwandte Aufgaben übertragen.
 
-### 1 Die IV-Stelle Glarus übernimmt alle Aufgaben, die ihr das Bundesrecht über die Invalidenversicherung überträgt.
+### Art. 3 Aufsicht <a id="art-3"></a>
 
-### 2 Der Kanton kann ihr mit Genehmigung der zuständigen Bundesorgane weitere sachverwandte Aufgaben übertragen.
+<sup>1</sup> Die IV-Stelle Glarus steht unter der direkten und unmittelbaren Aufsicht des Bundes und seinen Weisungen, soweit sie nicht übertragene kantonale Aufgaben wahrnimmt.
 
-#### Art. 3 Aufsicht des Bundes Die IV-Stelle erfüllt ihre Aufgaben unter direkter Aufsicht des Bundes gemäss Bundesgesetz über die Invalidenversicherung (IVG). <a id="art-3"></a>
+<sup>2</sup> Die kantonale Aufsicht obliegt der Aufsichtskommission, die Oberaufsicht dem Regierungsrat.
 
-#### Art. 4 Aufsicht des Kantons <a id="art-4"></a>
+<sup>3</sup> Die IV-Stelle Glarus ist nach Massgabe von Artikel 2 Absatz 3 des Gesetzes über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden von dessen Geltungsbereich ausgenommen.
 
-### 1 Der Regierungsrat beauftragt das Departement für Volkswirtschaft und Inneres (Departement) mit der Aufsicht der IV-Stelle in Verwaltungsangelegenheiten, soweit sie nicht dem Bund oder richterlichen Instanzen zukommt.
+### Art. 4 Aufsichtskommission <a id="art-4"></a>
 
-### 2 Die IV-Stelle unterbreitet dem Departement: a. die internen organisatorischen Weisungen; b. das Organigramm und den Stellenplan; c. alle Geschäfte, die dem Bund zur Genehmigung vorzulegen sind; d. Stellungnahmen zuhanden des Bundesamtes für Sozialversicherung.
+<sup>1</sup> Unter Wahrung der Aufsicht des Bundes verbleibt der Aufsichtskommission der Ausgleichskasse Glarus insbesondere die Regelung der Organisation der IV-Stelle Glarus.
 
-## VIII D/12/1
+### Art. 5 Zusammenarbeit mit andern IV-Stellen <a id="art-5"></a>
 
-### Art. 5 Zusammenarbeit mit andern IV-Stellen Die IV-Stelle kann zum Vollzug ihrer Aufgaben mit IV-Stellen anderer Kantone zusammenarbeiten. Eine entsprechende Vereinbarung ist durch das Bundesamt für Sozialversicherung zu genehmigen.[^art_5-1] <a id="art-5"></a>
+<sup>1</sup> Die IV-Stelle Glarus kann zum Vollzug ihrer Aufgaben mit IV-Stellen anderer Kantone zusammenarbeiten. Eine entsprechende Vereinbarung ist durch das Bundesamt für Sozialversicherung zu genehmigen.
 
-[^art_5-1]: Gemäss Artikel 7a des Verwaltungsorganisationsgesetzes des Bundes sind Vereinbarungen der Kantone dem Bund zur Genehmigung zu unterbreiten.
+### Art. 6 Kostenvergütung <a id="art-6"></a>
 
-### Art. 6 Kostentragung <a id="art-6"></a>
+<sup>1</sup> Die Betriebs- und Verwaltungskosten der IV-Stelle Glarus gehen gemäss den Bundesvorschriften zulasten der Invalidenversicherung, soweit Bundesaufgaben wahrgenommen werden.
 
-### 1 Die Kosten der IV-Stelle gehen nach Artikel 67 IVG zulasten der Invalidenversicherung, soweit Bundesaufgaben vorgenommen werden.
+<sup>2</sup> Die Kosten für übertragene kantonale Aufgaben sind durch den Kanton zu vergüten.
 
-### 2 Die Kosten für übertragene kantonale Aufgaben sind vom Kanton zu vergüten.
+### Art. 7 Direktion und Geschäftsleitung <a id="art-7"></a>
 
-### 2. Leitung und Personal
+<sup>1</sup> Die Direktion der Ausgleichskasse Glarus ist gleichzeitig die Direktion der IV-Stelle Glarus.
 
-#### Art. 7 Leiter der IV-Stelle <a id="art-7"></a>
+<sup>2</sup> Die Direktion ist geschäftsführendes Organ der IV-Stelle Glarus und erfüllt alle Aufgaben, die nicht anderen Organen vorbehalten sind.
 
-### 1 Der Kassenleiter der Kantonalen Ausgleichskasse Glarus ist gleichzeitig Leiter der IV-Stelle Glarus.
+<sup>3</sup> Die Direktion sorgt bei der Durchführung der Aufgaben für eine wirkungsvolle Zusammenarbeit mit der Ausgleichskasse Glarus. Beide Anstalten haben auf ihre Bedürfnisse gegenseitig Rücksicht zu nehmen.
 
-### 2 Der Leiter ist geschäftsführendes Organ der IV-Stelle und erfüllt alle Aufgaben, die nicht anderen Organen vorbehalten sind.
+<sup>4</sup> Die Direktion der IV-Stelle Glarus vertritt die IV-Stelle Glarus nach aussen und verkehrt direkt mit den Bundesbehörden.
 
-### 3 Der Leiter sorgt für eine wirkungsvolle Zusammenarbeit mit der Kantonalen Ausgleichskasse Glarus bei der Durchführung der ihr nach Artikel 60 IVG zugewiesenen Aufgaben. Beide Anstalten haben auf ihre Bedürfnisse gegenseitig Rücksicht zu nehmen.
+<sup>5</sup> Die Abteilungsleiterin oder der Abteilungsleiter der IV-Stelle Glarus ist Mitglied der Geschäftsleitung der Ausgleichskasse Glarus.
 
-### 4 Der Leiter vertritt die IV-Stelle nach aussen.
+### Art. 8 Personal <a id="art-8"></a>
 
-#### Art. 8* Mitarbeiter <a id="art-8"></a>
+<sup>1</sup> Die Direktion stellt das für die Erfüllung der Aufgaben der IV-Stelle Glarus notwendige Personal an.
 
-### 1 Der Regierungsrat wählt das für die Erfüllung der Aufgaben erforderliche Personal.[^1_der_regierungsrat_wählt_das_für_die_er-1]
+<sup>2</sup> Das Personal der IV-Stelle Glarus wird öffentlich-rechtlich nach den Bestimmungen des kantonalen Personalgesetzes angestellt.
 
-[^1_der_regierungsrat_wählt_das_für_die_er-1]: Wahlkompetenzen gemäss Personalgesetz (GS II A/6/1) und Personalverordnung (GS II A/6/2)
+### Art. 9 Haftung <a id="art-9"></a>
 
-### 2 Die Mitarbeiter stehen in der Regel in einem öffentlich-rechtlichen Arbeitsverhältnis zur IV-Stelle.
+<sup>1</sup> Der Kanton haftet weder für Verbindlichkeiten noch für allfällige Verwaltungskostendefizite der IV-Stelle Glarus. Vorbehalten bleibt die Haftung für Schäden gemäss Artikel 66 des Bundesgesetzes über die Invalidenversicherung (IVG) in Verbindung mit Artikel 70 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung und Artikel 78 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts aufgrund bundesrechtlicher Tätigkeiten der IV-Stelle Glarus.
 
-### 3 Die Dienstverhältnisse und Besoldungen richten sich nach dem Personalgesetz[^3_die_dienstverhältnisse_und_besoldungen-1] und nach der Verordnung über die Besoldungen der Angestellten
+<sup>2</sup> Im Übrigen gilt das kantonale Recht für die Haftung des Kantons und für allfällige Rückgriffsrechte auf die verantwortlichen Organe oder das Personal der IV-Stelle Glarus.
 
-[^3_die_dienstverhältnisse_und_besoldungen-1]: GS II A/6/1
+## 2. Rechtsschutz und Strafverfahren
 
-## des Kantons[^des_kantons4-1].
+### Art. 10 Rechtsschutz <a id="art-10"></a>
 
-[^des_kantons4-1]: GS II C/2/1
+<sup>1</sup> Soweit die Bundesvorschriften keine abweichenden Bestimmungen enthalten, ist das Gesetz über die Verwaltungsrechtspflege anwendbar.
 
-## VIII D/12/1
-
-### 3. Verschiedene Bestimmungen
-
-#### Art. 9 Schweigepflicht, Akteneinsicht und Datenschutz <a id="art-9"></a>
-
-<sup>1</sup> Personen, welche Aufgaben der IV-Stelle wahrnehmen, unterstehen nach Artikel 66 Absatz 1 IVG der Schweigepflicht gemäss Artikel 50 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung. Die Schweigepflicht bleibt auch nach Beendigung der Tätigkeit für die IV-Stelle bestehen.
-
-<sup>2</sup> Die Gewährung von Akteneinsicht und der Datenschutz richten sich nach den Vorschriften des Bundesrechts. Dies gilt auch für die übertragenen Aufgaben.
-
-#### Art. 10 Haftung und Rückgriff <a id="art-10"></a>
-
-<sup>1</sup> Die Haftung für Schäden, die aus der bundesrechtlichen Tätigkeit der IV- Stelle entstanden sind, richtet sich nach Bundesrecht.
-
-<sup>2</sup> Im Übrigen gilt für die Haftung des Kantons gegenüber einem geschädigten Dritten und für die Haftung der Mitarbeiter gegenüber dem Kanton das Staatshaftungsgesetz vom 5. Mai 1991[^art_10-1].
-
-[^art_10-1]: GS II F/2
-
-#### Art. 11* <a id="art-11"></a>
-
-Rechtsmittel
-
-<sup>1</sup> Gegen Verfügungen der IV-Stelle kann beim Verwaltungsgericht als kantonalem Versicherungsgericht innert 30 Tagen Beschwerde eingereicht werden.
-
-<sup>2</sup> Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Verwaltungsrechtspflege[^art_11-1].
-
-[^art_11-1]: GS III G/1 1.7. 2009–34
-
-## II. Paritätisches Schiedsgericht
-
-### Art. 12* <a id="art-12"></a>
+### Art. 11 Paritätisches Schiedsgericht <a id="art-11"></a>
 
 <sup>1</sup> Das Schiedsgericht gemäss den Artikeln 26 Absatz 4 und 27<sup>bis</sup> IVG besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzendem und je zwei Vertretern der beteiligten Parteien als Schiedsrichter, die im Kanton nicht stimmberechtigt sein müssen. Es führt vorgängig auch das Vermittlungsverfahren gemäss Artikel 27<sup>bis</sup> Absatz 5 IVG durch.
 
-<sup>2</sup> Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mit - glieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem
+<sup>2</sup> Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach der Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals.
 
-## VIII D/12/1
+<sup>3</sup> Für das Verfahren vor dem Schiedsgericht gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes.
 
-Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder[^viii_d_12_1-1].
+### Art. 12 Strafverfahren <a id="art-12"></a>
 
-<sup>3</sup> Für das Verfahren vor dem Schiedsgericht gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes[^viii_d_12_1-2].
+<sup>1</sup> Widerhandlungen gegen das Bundesgesetz und dessen Ausführungserlasse werden durch die ordentlichen Strafverfolgungs-, Strafgerichts- und Strafvollzugsbehörden geahndet.
 
-[^viii_d_12_1-1]: GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
-[^viii_d_12_1-2]: GS III G/1
+## 3. Schlussbestimmungen
 
-## III. Beitrag des Kantons und der Gemeinden
+### Art. 13 Vollzug <a id="art-13"></a>
 
-### Art. 13** <a id="art-13"></a>
+<sup>1</sup> Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
-. . . . . .
+### Art. 14 Inkrafttreten; Aufhebung bisherigen Rechts <a id="art-14"></a>
 
-### Art. 14 IV. Schlussbestimmungen <a id="art-14"></a>
+<sup>1</sup> Dieses Gesetz tritt unter dem Vorbehalt der Genehmigung des Bundes auf den 1. Januar 2012 in Kraft.[^art_14-1]
 
-Aufhebung bisherigen Rechts
+<sup>2</sup> Mit Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Vorschriften des kantonalen Rechts, insbesondere das Einführungsgesetz vom 2. Mai 1993 zum Bundesgesetz über die Invalidenversicherung aufgehoben.
 
-Das Einführungsgesetz vom 7. Mai 1961 zum Bundesgesetz über die Invalidenversicherung wird aufgehoben.
+[^art_14-1]: EDI 25.08.2011
 
-### Art. 15 Inkrafttreten <a id="art-15"></a>
+SBE XII/2 113
 
-Der Regierungsrat bestimmt das Inkrafttreten dieses Einführungsgesetzes.
+## Änderungstabelle - Nach Beschluss
 
-Datum des Inkrafttretens: 1. Januar 1995[^art_15-1]
-
-[^art_15-1]: B des RR 15. November 1993 ** Aufgehoben LG 6. Mai 2007
-
-Änderungen des Einführungsgesetzes:
-
-Art. 8 Abs. 2 und 3 in Kraft ab 1. Juli 2002 (Personalgesetz,
-
-Art. 12 in Kraft ab sofort (Anpassung von Gesetzen an die Verwal-
-
-(Art. 13 Abs. 2) in Kraft ab 1. Januar 2005 (rückwirkend)
-
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-
-(GS II A/3/2): Art. 4 in Kraft ab LG 7. Mai 2006
-
-Art. 13 (+) in Kraft ab 1. Januar 2008; s. auch Übergangsbestim-
-
-Art. 11 in Kraft ab sofort
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 01.05.2011 | 01.01.2012 | Erlass | Erstfassung | SBE XII/2 113 |
