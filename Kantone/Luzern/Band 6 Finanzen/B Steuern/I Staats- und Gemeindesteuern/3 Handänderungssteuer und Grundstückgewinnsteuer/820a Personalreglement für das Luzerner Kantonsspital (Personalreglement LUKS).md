@@ -4,23 +4,23 @@ nr: "820a"
 title: "Personalreglement für das Luzerner Kantonsspital"
 short: "Personalreglement LUKS"
 link: "https://www.lexfind.ch/fe/de/tol/11145"
-version_date: "2008-01-01"
+version_date: "2012-01-01"
 type: "Reglement"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 820a Personalreglement für das Luzerner Kantonsspital 
+# Nr. 820a Personalreglement für das Luzerner Kantonsspital 
 
-## vom 20. November 2007 * (Stand 1. Januar 2008)
+## vom 20. November 2007* (Stand 1. Januar 2012)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_januar_2008-1]
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_januar_2012-1]
 
 beschliesst:
 
-[^vom_20_november_2007_stand_1_januar_2008-1]: SRL Nr. 800a
+[^vom_20_november_2007_stand_1_januar_2012-1]: SRL Nr. 800a
 
 ## I. Allgemeine Bestimmung
 
@@ -118,7 +118,7 @@ Besondere Versicherung für leitende Angestellte Der Spitalrat kann eine Zusatzv
 
 Wahl und Entlassung
 
-<sup>1</sup> Zuständig für die Anstellung und die Entlassung der Mitglieder der Geschäftsleitung beziehungsweise der Departementsleiterinnen und -leiter und der Chefärztinnen und - ärzte ist der Spitalrat auf Antrag des Direktors oder der Direktorin.
+<sup>1</sup> Zuständig für die Anstellung und die Entlassung der Mitglieder der Geschäftsleitung beziehungsweise der Departementsleiterinnen und -leiter und der Chefärztinnen und -ärzte ist der Spitalrat auf Antrag des Direktors oder der Direktorin.
 
 <sup>2</sup> Für die Anstellung und Entlassung aller übrigen Mitarbeitenden ist der Direktor oder die Direktorin zuständig. Er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personaldienst delegieren.
 
@@ -134,15 +134,13 @@ Wahl und Entlassung
 
 ## VIII. Schlussbestimmungen
 
-### 7 Anhang
+### Anhang
 
-### 19
+### 15
 
 #### § 14 <a id="art-14"></a>
 
 6
-
-Der Sekretär: Jürg Aebi
 
 ## Sonderbestimmungen für Ärztinnen und Ärzte
 
@@ -158,7 +156,7 @@ Der Sekretär: Jürg Aebi
 
 ## 2 Chefärztinnen und -ärzte
 
-8
+7
 
 2.3 Fachliche Verantwortung
 
@@ -186,17 +184,17 @@ Die Chefärztinnen und -ärzte sind verantwortlich für die fachgerechte ärztli
 
 <sup>3</sup> Beanspruchen sie die betriebliche Infrastruktur und das Personal in grösserem Umfang, haben sie die Bewilligung des Direktors oder der Direktorin einzuholen.
 
-<sup>4</sup> Forschungsvorhaben am Menschen unterliegen den Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften. 9
+<sup>4</sup> Forschungsvorhaben am Menschen unterliegen den Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften. 8
 
 2.7 Aus-, Weiter- und Fortbildung
 
-<sup>1</sup> Die Chefärztinnen und -ärzte sind verantwortlich für die Aus-, Weiter- und Fortbildung der ihnen unterstellten Ärztinnen und Ärzte sowie der Unterassistentinnen und - assistenten.
+<sup>1</sup> Die Chefärztinnen und -ärzte sind verantwortlich für die Aus-, Weiter- und Fortbildung der ihnen unterstellten Ärztinnen und Ärzte sowie der Unterassistentinnen und -assistenten.
 
 <sup>2</sup> Sie beteiligen sich an der Aus-, Weiter- und Fortbildung des medizinischen Fach- und Hilfspersonals sowie des Pflegepersonals. Insbesondere erteilen sie Unterricht.
 
 2.8 Zusammenarbeit
 
-Die Chefärztinnen und -ärzte pflegen im Interesse einer optimalen medizinischen Versorgung der Bevölkerung eine gute Zusammenarbeit mit dem spitalinternen und - externen Ansprechpartner.
+Die Chefärztinnen und -ärzte pflegen im Interesse einer optimalen medizinischen Versorgung der Bevölkerung eine gute Zusammenarbeit mit dem spitalinternen und -externen Ansprechpartner.
 
 2.9 Konsilien und konsiliarische Beratungen
 
@@ -216,7 +214,7 @@ Die Chefärztinnen und -ärzte haben gegenüber der zuständigen Stelle ein Antr
 
 2.12 Unterstellung
 
-<sup>1</sup> Die Departementsleiterinnen und -leiter sind administrativ dem Direktor oder der Direktorin unterstellt. 10
+<sup>1</sup> Die Departementsleiterinnen und -leiter sind administrativ dem Direktor oder der Direktorin unterstellt. 9
 
 <sup>2</sup> Die Chefärztinnen und -ärzte sind administrativ dem Departementsleiter oder der Departementsleiterin unterstellt.
 
@@ -242,7 +240,7 @@ Die Chefärztinnen und -ärzte haben für die Erfüllung ihrer Funktion Anspruch
 
 <sup>3</sup> Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ vorgesetzten Stelle, dass der Chefarzt oder die Chefärztin die Ziele gemäss Absatz 2 nicht erreicht hat, kann der Direktor oder die Direktorin nach Rücksprache mit dem Spitalrat bis maximal 20 Prozent weniger als den festgelegten variablen Lohn auszahlen.
 
-<sup>4</sup> Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ vorgesetzten Stelle, dass der Chefarzt oder die Chefärztin die Ziele übertroffen hat, kann der Direktor oder die Direktorin nach Rücksprache mit dem Spitalrat bis maximal 20 Prozent mehr als den festgelegten variablen Lohn auszahlen. 11
+<sup>4</sup> Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ vorgesetzten Stelle, dass der Chefarzt oder die Chefärztin die Ziele übertroffen hat, kann der Direktor oder die Direktorin nach Rücksprache mit dem Spitalrat bis maximal 20 Prozent mehr als den festgelegten variablen Lohn auszahlen. 10
 
 <sup>5</sup> Der Spitalrat legt die Einzelheiten des Beurteilungs- und Fördergesprächs in einer Weisung fest.
 
@@ -268,7 +266,7 @@ Soweit bei Arbeitsverhinderung wegen Arbeitsunfähigkeit oder Urlaub ein Besoldu
 
 Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chefärztinnen und Chefärzte gelten § 63 des Personalgesetzes und die Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999<sup>4</sup> .
 
-<sup>4</sup> <sup>SRL Nr. 131</sup> 12
+<sup>4</sup> <sup>SRL Nr. 131</sup> 11
 
 2.21 Ferien
 
@@ -294,7 +292,7 @@ Die Co-Chefärztinnen und Chefärzte und die Leitenden Ärztinnen und Ärzte erf
 
 3.3 Unterstellung
 
-Die administrative Unterstellung richtet sich nach den internen Vorschriften. 13
+Die administrative Unterstellung richtet sich nach den internen Vorschriften. 12
 
 3.4 Fachliche Verantwortung
 
@@ -316,7 +314,7 @@ Die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte 
 
 <sup>1</sup> Die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte haben in ihrem Aufgabenbereich gegenüber ihren Chefärztinnen und Chefärzten ein Antragsrecht für Anschaffungen, für die Errichtung und Besetzung von ärztlichen Stellen sowie für bauliche Veränderungen.
 
-<sup>2</sup> Die Chefärztinnen und Chefärzte vertreten die Anträge der Co-Chefärztinnen und Co- Chefärzte und der Leitenden Ärztinnen und Ärzte vor der zuständigen Stelle und geben gleichzeitig ihre Stellungnahme zu den Anträgen ab. 14
+<sup>2</sup> Die Chefärztinnen und Chefärzte vertreten die Anträge der Co-Chefärztinnen und Co- Chefärzte und der Leitenden Ärztinnen und Ärzte vor der zuständigen Stelle und geben gleichzeitig ihre Stellungnahme zu den Anträgen ab. 13
 
 3.8 Grundlohn
 
@@ -342,7 +340,7 @@ Die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte 
 
 <sup>1</sup> Die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte haben Anspruch auf 30 Arbeitstage Ferien pro Kalenderjahr.
 
-<sup>2</sup> Sie haben den Ferienbezug mit dem Chefarzt oder der Chefärztin abzusprechen. 15
+<sup>2</sup> Sie haben den Ferienbezug mit dem Chefarzt oder der Chefärztin abzusprechen. 14
 
 3.11 Rechtsverweis
 
@@ -362,7 +360,7 @@ Im Übrigen gelten für die Co-Chefärztinnen und Co-Chefärzte und die Leitende
 
 <sup>5</sup> Die Gebühren für die medizin-technischen und die ärztlichen Leistungen, die im Zusammenhang mit der privatärztlichen Tätigkeit erbracht werden, stehen dem Spital zu (exkl. Gutachter-Honorare, siehe Reglement Aus-, Weiter- und Fortbildungsfonds). Die Bewilligungsinhaberinnen und Bewilligungsinhaber werden für die persönlich erbrachten privatärztlichen Leistungen mit dem variablen Lohn gemäss 2.16 bzw. 3.9 entschädigt. Für die Berechnung der Gebühren gilt das Tarifreglement des Luzerner Kantonsspitals.
 
-<sup>6</sup> Die Verwaltung des Spitals stellt für alle Leistungen aus der privatärztlichen Tätigkeit Rechnung und besorgt das Inkasso. Die Bewilligungsinhaberinnen und -inhaber haben ihr sofort nach Abschluss der Behandlung oder des Gutachtens die erbrachten Leistungen auf dem offiziellen Formular zu melden. 16
+<sup>6</sup> Die Verwaltung des Spitals stellt für alle Leistungen aus der privatärztlichen Tätigkeit Rechnung und besorgt das Inkasso. Die Bewilligungsinhaberinnen und -inhaber haben ihr sofort nach Abschluss der Behandlung oder des Gutachtens die erbrachten Leistungen auf dem offiziellen Formular zu melden.
 
 ## B. Oberärztinnen und -ärzte
 
@@ -380,7 +378,7 @@ Im Übrigen gelten für die Co-Chefärztinnen und Co-Chefärzte und die Leitende
 
 ## 2 Rechte und Pflichten
 
-17
+16
 
 2.3 Einreihung und Lohnfestlegung
 
@@ -410,7 +408,7 @@ Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Aus
 
 <sup>2</sup> Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 50 Stunden. Ende Kalenderjahr wird ein Arbeitszeitsaldo in dem Ausmass geschuldet beziehungsweise gutgeschrieben, um das die durchschnittliche Jahresarbeitszeit von 45 Stunden pro Woche unterschritten beziehungsweise von 55 Stunden pro Woche übertroffen wird.
 
-<sup>7</sup> <sup>SRL Nr. 52</sup> 18
+<sup>7</sup> <sup>SRL Nr. 52</sup> 17
 
 <sup>3</sup> Die allfällige Ausgleichung des positiven oder negativen Arbeitszeitsaldos über die Besoldung berechnet sich auf der Basis der allgemeinen wöchentlichen Arbeitszeit.
 
@@ -438,7 +436,7 @@ Der Spitalfacharzt oder die Spitalfachärztin wird für Dienstleistungen in eine
 
 1.2 Art und Begründung der Anstellung
 
-Das Anstellungsverhältnis zwischen dem Luzerner Kantonsspital und dem Spitalfacharzt oder der Spitalfachärztin ist ein öffentlich-rechtliches Arbeitsverhältnis im Sinn von § 5 des Personalgesetzes. Es wird durch Wahl und deren Annahme oder durch öffentlich-rechtlichen Vertrag begründet (§ 8 Personalgesetz).
+Das Anstellungsverhältnis zwischen dem Luzerner Kantonsspital und dem Spitalfacharzt oder der Spitalfachärztin ist ein öffentlich-rechtliches Arbeitsverhältnis im Sinn von § 5 des Personalgesetzes. Es wird durch Wahl und deren Annahme oder durch öffentlich-rechtlichen Vertrag begründet (§ 8 Personalgesetz). 18
 
 ## 2 Rechte und Pflichten
 
@@ -462,7 +460,7 @@ Die Besoldung der Spitalfachärztinnen und Spitalfachärzte richtet sich nach de
 
 ## 2 Rechte und Pflichten
 
-20
+19
 
 2.2 Einreihung und Lohnfestlegung
 
@@ -478,7 +476,7 @@ Die Löhne der Assistenzärztinnen und Assistenzärzte steigen innerhalb des Loh
 
 <sup>1</sup> Die Lohnveränderung richtet sich nach den Vorgaben des Spitalrates.
 
-<sup>2</sup> Lohnanpassungen werden jeweils auf den 1. Januar vorgenommen.
+<sup>2</sup> ...<sup>8</sup>
 
 2.5 Vergütungen
 
@@ -492,7 +490,9 @@ Die Löhne der Assistenzärztinnen und Assistenzärzte steigen innerhalb des Loh
 
 <sup>2</sup> Der Direktor oder die Direktorin legt die Soll-Arbeitszeit klinikweise zwischen 42 und 50 Stunden pro Woche fest.
 
-<sup>3</sup> Bei Beendigung des Arbeitsverhältnisses ist ein Arbeitszeitsaldo in dem Ausmass geschuldet, um den er die durchschnittliche Jahresarbeitszeit von 42 Stunden pro Woche unterschreitet beziehungsweise 50 Stunden pro Woche übertrifft. 21
+<sup>8</sup> <sup>Aufgehoben durch Änderung vom 23. November 2011, in Kraft seit dem 1. Januar 2012</sup> (G 2011 359). 20
+
+<sup>3</sup> Bei Beendigung des Arbeitsverhältnisses ist ein Arbeitszeitsaldo in dem Ausmass geschuldet, um den er die durchschnittliche Jahresarbeitszeit von 42 Stunden pro Woche unterschreitet beziehungsweise 50 Stunden pro Woche übertrifft.
 
 <sup>4</sup> Der Wert einer Über- beziehungsweise Minderstunde berechnet sich auf der Basis einer 46-Stunden-Woche.
 
