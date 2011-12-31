@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [732.1](732.1%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2004-01-01 | 2008-01-01 |
+| [732.1](732.1%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2004-01-01 | 2012-01-01 |
 | [732.11](732.11%20Strassenverordnung%20%28StrV%29.md) | Strassenverordnung | StrV | 2004-01-01 | 2007-10-30 |
 | [732.15](732.15%20Kantonsratsbeschluss%20%C3%BCber%20den%20Kantonsstrassenplan.md) | Kantonsratsbeschluss über den Kantonsstrassenplan |  | 2002-07-01 | 2011-02-16 |
 | [732.21](732.21%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20Fuss-%20und%20Wanderwegnetze.md) | Regierungsratsbeschluss über die Bezeichnung der Fuss- und Wanderwegnetze |  | 1988-10-18 | 1988-10-18 |
