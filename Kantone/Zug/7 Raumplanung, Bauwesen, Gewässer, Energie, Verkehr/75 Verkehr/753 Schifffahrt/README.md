@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [753.1](753.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt.md) | Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt |  | 1999-01-01 | 1999-01-01 ([ZG 26/53](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1222/pdf_file)) |
 | [753.11](753.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Schiffsverkehr%20%28Schiffsgeb%C3%BChrenverordnung%3B%20SGV%29.md) | Verordnung über die Gebühren im Schiffsverkehr | Schiffsgebührenverordnung; SGV | 2006-01-01 | 2006-01-01 ([ZG 28/152](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/157/pdf_file)) |
+| [753.16](753.16%20Kantonsratsbeschluss%20betreffend%20Beitr%C3%A4ge%20des%20Kantons%20und%20der%20Gemeinden%20an%20die%20eidgen%C3%B6ssisch%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beiträge des Kantons und der Gemeinden an die eidgenössisch konzessionierte Schifffahrt auf den Zuger Seen |  | 2012-01-01 | 2012-01-01 ([ZG 31/12](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/714/pdf_file)) |
 | [753.3](753.3%20Verordnung%20%C3%BCber%20die%20Inbetriebnahme%20und%20das%20Stationieren%E2%80%A6%20%28Bootsstationierungsverordnung%2C%20BSVO%29.md) | Verordnung über die Inbetriebnahme und das Stationieren von Booten | Bootsstationierungsverordnung, BSVO | 2004-07-10 | 2008-01-01 ([ZG 29/108](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/350/pdf_file)) |
 | [753.4](753.4%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erhaltung%20des%20%C3%B6ffentlichen%20Schiffsverkehrs%20auf%20dem%20Zugersee.md) | Kantonsratsbeschluss über die Erhaltung des öffentlichen Schiffsverkehrs auf dem Zugersee |  | 1992-01-01 | 1992-01-01 |
 | [753.5](753.5%20Verordnung%20%C3%BCber%20das%20Drachensegeln%20auf%20dem%20Zugersee.md) | Verordnung über das Drachensegeln auf dem Zugersee |  | 2004-03-13 | 2010-01-23 ([ZG 30/94](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/564/pdf_file)) |
