@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [153.732](153.732%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Befugnis%20f%C3%BCr%20verfahrensleitende%20Verf%C3%BCgungen%E2%80%A6.md) | Verfügung über die Delegation der Befugnis für verfahrensleitende Verfügungen der Volkswirtschaftsdirektion in Verwaltungs- und Beschwerdeverfahren |  | 2005-09-26 | 2005-09-26 ([ZG 28/127](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/132/pdf_file)) |
 | [153.733](153.733%20Kompetenzdelegation%20an%20das%20Amt%20f%C3%BCr%20%C3%B6ffentlichen%20Verkehr%20zum%20Erlass%20von%20kantonalen%20Bewilligungen%E2%80%A6.md) | Kompetenzdelegation an das Amt für öffentlichen Verkehr zum Erlass von kantonalen Bewilligungen zur Personenbeförderung und zur Abgabe von Stellungnahmen zu Konzessionsgesuchen des Bundesamts für Verkehr |  | 2008-09-20 | 2008-09-20 |
 | [153.734](153.734%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Volkswirtschaftsdirektion%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Direktionssekretariat |  | 2010-01-01 | 2010-01-01 ([ZG 30/98](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/568/pdf_file)) |
+| [153.735](153.735%20Verf%C3%BCgung%20%C3%BCber%20die%20Regelung%20der%20Zust%C3%A4ndigkeit%20betreffend%20individuelle%20Personalgesch%C3%A4fte%20bei%E2%80%A6.md) | Verfügung über die Regelung der Zuständigkeit betreffend individuelle Personalgeschäfte bei der Volkswirtschaftsdirektion |  | 2012-01-01 | 2012-01-01 ([ZG 31/91](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/791/pdf_file)) |
 | [153.741](153.741%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6%20%28Delegationsverf%C3%BCgung%20der%20Baudirektion%29.md) | Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raumplanung; Baurecht an das Amt für Raumplanung bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung an das Amt für Raumplanung; Schutz des ökologischen Gleichgewichts an das Amt für Umweltschutz | Delegationsverfügung der Baudirektion | 2003-06-01 | 2003-06-01 |
 | [153.742](153.742%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%20der%20Baudirektion%20bei%20der%20F%C3%BChrung%E2%80%A6.md) | Verfügung über die Delegation von Zuständigkeiten der Baudirektion bei der Führung von erstinstanzlichen Verwaltungsverfahren und von Verwaltungsbeschwerdeverfahren |  | 2005-09-01 | 2010-10-01 ([ZG 30/154](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/623/pdf_file)) |
 | [153.743](153.743%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%20der%20Baudirektion%20betreffend%20Erwerb%E2%80%A6.md) | Verfügung über die Delegation von Zuständigkeiten der Baudirektion betreffend Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte an die Fachstelle für Landerwerb/Immobiliengeschäfte |  | 2006-03-01 | 2011-04-01 ([ZG 31/42](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/744/pdf_file)) |
