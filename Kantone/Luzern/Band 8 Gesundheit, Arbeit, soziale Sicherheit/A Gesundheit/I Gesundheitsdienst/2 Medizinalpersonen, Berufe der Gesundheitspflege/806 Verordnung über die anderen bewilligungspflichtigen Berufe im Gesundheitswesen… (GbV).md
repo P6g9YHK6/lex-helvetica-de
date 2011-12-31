@@ -1,10 +1,10 @@
 ---
 canton: "LU"
 nr: "806"
-title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflich-tigen Betriebe mit solchen Berufsleuten"
+title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
 short: "GbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/806"
-version_date: "2011-02-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 806 Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten 
 
-## vom 28. April 2009<sup>*</sup> (Stand 1. Februar 2011)
+## vom 28. April 2009* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 36, 37 Absatz 1d, 38 Absatz 3, 39 Absatz 1, 40 und 58 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_februar_2011-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 36, 37 Absatz 1d, 38 Absatz 3, 39 Absatz 1, 40 und 58 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_januar_2012-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_april_2009_stand_1_februar_2011-1]: SRL Nr. 800
+[^vom_28_april_2009_stand_1_januar_2012-1]: SRL Nr. 800
 
 ## I. Allgemeine Bestimmungen
 
@@ -59,7 +59,7 @@ Tätigkeitsbereich Die in dieser Verordnung für die anderen bewilligungspflicht
 
 Anwesenheitspflicht Berufsleute gemäss § 11 haben in der Regel während der Öffnungszeiten der Praxis oder des Betriebs anwesend zu sein. Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen. 3
 
-### § 5 Fortbildungspflich <a id="art-5"></a>
+### § 5 Fortbildungspflicht <a id="art-5"></a>
 
 <sup>1</sup> Berufsleute gemäss § 11 haben sich entsprechend den Anforderungen ihrer Tätigkeit fortzubilden. Soweit nötig, kann die zuständige Behörde gemäss § 11 einen entsprechenden Nachweis verlangen.
 
@@ -120,9 +120,11 @@ c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über and
 
 #### § 13 Bewilligungsvoraussetzungen <a id="art-13"></a>
 
-<sup>1</sup> Eine Bewilligung als Augenoptiker oder -optikerin erhält, wer a. den eidgenössische Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte Augenoptikerin oder b. das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder den eidgenössischen Fähigkeitsausweis als diplomierter Orthoptist HF oder als diplomierte Orthoptistin HF erworben hat.
+<sup>1</sup> Eine Bewilligung als Augenoptiker oder -optikerin erhält, wer a. den eidgenössische Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte Augenoptikerin oder b. das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder als Optometrist FH oder Optometristin FH erworben hat[^art_13-1] .
 
 <sup>2</sup> Ausländische Fähigkeitsausweise werden berücksichtigt, wenn sie vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannt sind.
+
+[^art_13-1]: Fassung gemäss Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 398).
 
 #### § 14 Tätigkeitsbereich <a id="art-14"></a>
 
@@ -148,9 +150,9 @@ Bewilligungsvoraussetzungen Eine Bewilligung als Dentalhygieniker oder -hygienik
 
 <sup>1</sup> Die Bewilligung berechtigt dazu, a. Zahnreinigungen und Zahnsteinentfernungen sowie lokale Fluoridierungen vorzunehmen, b.  Patientinnen und Patienten über Mundhygiene und Prophylaxe zu beraten und anzuleiten, c. im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der Dienststelle Gesundheit[^art_17-1]  bezeichnet werden.
 
-<sup>2</sup> Dentalhygienische Leistungen, welche über den Tätigkeitsbereich von Absatz 1 hinausgehen, insbesondere paradontaltherapeutische Leistungen, dürfen vom Dentalhygieniker oder von der Dentalhygienikerin nur auf Verordnung eines zugelassenen Zahn- 7
+<sup>2</sup> Dentalhygienische Leistungen, welche über den Tätigkeitsbereich von Absatz 1 hinausgehen, insbesondere paradontaltherapeutische Leistungen, dürfen vom Dentalhygieniker oder von der Dentalhygienikerin nur auf Verordnung eines zugelassenen 7
 
-arztes oder einer zugelassenen Zahnärztin beziehungsweise eines zugelassenen Arztes oder einer zugelassenen Ärztin erbracht werden. Solche Leistungen dürfen nur so weit gehen, als diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen.
+Zahnarztes oder einer zugelassenen Zahnärztin beziehungsweise eines zugelassenen Arztes oder einer zugelassenen Ärztin erbracht werden. Solche Leistungen dürfen nur so weit gehen, als diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen.
 
 <sup>3</sup> Bei Verdacht auf Komplikationen oder auf Erkrankungen der Zähne oder der Mundhöhle ist ein Zahnarzt oder eine Zahnärztin beizuziehen oder der Patient oder die Patientin ist an eine solche Fachperson zu verweisen.
 
@@ -237,13 +239,13 @@ Tätigkeitsbereich Die Bewilligung berechtigt, nach ärztlicher Anordnung Patien
 
 #### § 29 <a id="art-29"></a>
 
-Bewilligungsvoraussetzungen und Tätigkeitsbereich Eine Bewilligung als Leiter oder Leiterin eines Laboratoriums für medizinischchemische, hämatologische, histologische, zytologische oder mikrobiologische Untersuchungen erhält, wer die Voraussetzungen der Artikel 53 und 54 der eidgenössischen Verordnung über die Krankenversicherung erfüllt. 11
+Bewilligungsvoraussetzungen und Tätigkeitsbereich Eine Bewilligung als Leiter oder Leiterin eines Laboratoriums für medizinischchemische, hämatologische, histologische, zytologische oder mikrobiologische Untersuchungen erhält, wer die Voraussetzungen der Artikel 53 und 54 der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
 
 ### 9. Logopäde oder Logopädin
 
 #### § 30 <a id="art-30"></a>
 
-Bewilligungsvoraussetzungen Eine Bewilligung als Logopäde oder Logopädin erhält, wer die Voraussetzungen von Artikel 50 der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
+Bewilligungsvoraussetzungen Eine Bewilligung als Logopäde oder Logopädin erhält, wer die Voraussetzungen von Artikel 50 der eidgenössischen Verordnung über die Krankenversicherung erfüllt. 11
 
 #### § 31 <a id="art-31"></a>
 
@@ -263,13 +265,13 @@ Tätigkeitsbereich Die Bewilligung berechtigt dazu, passive physikalische Heilan
 
 #### § 34 <a id="art-34"></a>
 
-Bewilligungsvoraussetzungen Eine Bewilligung als Osteopath oder Osteopathin erhält, wer das interkantonale Diplom gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und erworben hat. Osteopathen in der Schweiz vom 23. November 2006[^art_34-1] 12
+Bewilligungsvoraussetzungen Eine Bewilligung als Osteopath oder Osteopathin erhält, wer das interkantonale Diplom gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom 23. November 2006[^art_34-1]  erworben hat.
 
 [^art_34-1]: vgl. www.gdk-cds.ch in der Rubrik «Bildung»
 
 #### § 35 <a id="art-35"></a>
 
-Tätigkeitsbereich Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patientinnen und Patienten im Fachgebiet selbständig oder auf ärztliche Überweisung hin zu behandeln.
+Tätigkeitsbereich Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patientinnen und Patienten im Fachgebiet selbständig oder auf ärztliche Überweisung hin zu behandeln. 12
 
 ### 12. Pflegefachmann oder -fachfrau und Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex) 
 
@@ -285,9 +287,9 @@ Tätigkeitsbereich Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu 
 
 #### § 37 Tätigkeitsbereich <a id="art-37"></a>
 
-<sup>1</sup> Die Pflegefachleute sorgen für die Gesundheits- und Krankenpflege zu Hause. 13
+<sup>1</sup> Die Pflegefachleute sorgen für die Gesundheits- und Krankenpflege zu Hause.
 
-<sup>2</sup> Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher Anordnung ausführen.
+<sup>2</sup> Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher Anordnung ausführen. 13
 
 ### 13. Physiotherapeut oder -therapeutin
 
@@ -295,9 +297,13 @@ Tätigkeitsbereich Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu 
 
 Bewilligungsvoraussetzungen Eine Bewilligung als Physiotherapeut oder -therapeutin erhält, wer a. den eidgenössischen Fähigkeitsausweis als diplomierter Physiotherapeut HF oder als diplomierte Physiotherapeutin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und c. eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten oder einer Physiotherapeutin, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, in einer physikalisch-therapeutischen Spezialabteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Physiotherapeuten oder einer Physiotherapeutin nachweist, welcher oder welche die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
 
-#### § 39 <a id="art-39"></a>
+#### § 39 Tätigkeitsbereich <a id="art-39"></a>
 
-Tätigkeitsbereich Die Bewilligung berechtigt dazu, Massnahmen gemäss Artikel 5 der eidgenössischen Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung durchzuführen.
+<sup>1</sup> Die Bewilligung berechtigt dazu, Massnahmen gemäss Artikel 5 der eidgenössischen Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung durchzuführen.
+
+<sup>2</sup> Die Dienststelle Gesundheit kann Physiotherapeutinnen und -therapeuten mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen.[^art_39-1]
+
+[^art_39-1]: Eingefügt durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 398).
 
 ### 14. Podologe oder Podologin
 
