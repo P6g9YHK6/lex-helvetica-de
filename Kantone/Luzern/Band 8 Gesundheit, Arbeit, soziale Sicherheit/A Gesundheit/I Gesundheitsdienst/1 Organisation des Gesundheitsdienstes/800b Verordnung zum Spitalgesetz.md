@@ -3,28 +3,132 @@ canton: "LU"
 nr: "800b"
 title: "Verordnung zum Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800b"
-version_date: "2008-07-01"
+version_date: "2012-01-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2007-07-01"
 source_format: "pdf"
 ---
 
-## Nr. 800b Verordnung über die Spitalräte 
+# Nr. 800b Verordnung zum Spitalgesetz 
 
-## vom 29. Juni 2007 * (Stand 1. Juli 2008)
+## vom 22. November 2011* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 17 Absatz 4 des Spitalgesetzes vom 11. September 2006[^vom_29_juni_2007_stand_1_juli_2008-1] auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 17 Absatz 4 und 29a Absatz 3 des Spitalgesetzes vom 11. September 2006[^vom_22_november_2011_stand_1_januar_2012-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_29_juni_2007_stand_1_juli_2008-1]: SRL Nr. 800a (G 2007 95)
+[^vom_22_november_2011_stand_1_januar_2012-1]: SRL Nr. 800a
 
-### ,
+## I. Behörden
+
+### .
 
 #### § 1 <a id="art-1"></a>
+
+Dienststelle Gesundheit Die Dienststelle Gesundheit erteilt die Bewilligung zur medizinisch begründeten Inanspruchnahme eines Spitals oder Geburtshauses gemäss Artikel 41 Absatz 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_1-1]
+
+[^art_1-1]: SR 832.10
+
+## II. Spitalplanung und -finanzierung
+
+## 1. Beschwerdestelle zur Spitalaufnahme
+
+### § 2 <a id="art-2"></a>
+
+2
+
+a. denen die Aufnahme in ein Listenspital des Kantons verwehrt wurde, b. im Zusammenhang mit der Spitaleinweisung durch den Rettungsdienst.
+
+### Wahl und Organisation
+
+#### § 3 <a id="art-3"></a>
+
+<sup>1</sup> Die Beschwerdestelle zählt drei bis fünf Mitglieder, die vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt werden.
+
+<sup>2</sup> Der Regierungsrat bestimmt aus den Mitgliedern der Beschwerdestelle deren Präsidenten oder Präsidentin. Im Übrigen konstituiert sich die Beschwerdestelle selbst.
+
+<sup>3</sup> Die Beschwerdestelle tagt unter dem Vorsitz des Präsidenten oder der Präsidentin oder deren Stellvertretung mindestens in Dreierbesetzung.
+
+### Einleitung des Verfahrens
+
+#### § 4 <a id="art-4"></a>
+
+Die Beschwerde ist schriftlich und begründet bei der Beschwerdestelle einzureichen.
+
+### Verfahren
+
+#### § 5 <a id="art-5"></a>
+
+<sup>1</sup> Das Verfahren ist schriftlich.
+
+<sup>2</sup> Die Beschwerdestelle stellt den Sachverhalt fest. Sie würdigt die eingereichten Urkunden und kann insbesondere Amtsberichte und Beweisauskünfte einholen wie auch einen Augenschein durchführen. Sie kann den Patienten oder die Patientin und eine Vertretung des Listenspitals oder des Rettungsdienstes vorladen.
+
+<sup>3</sup> Das Listenspital und der Rettungsdienst sind zur Auskunft verpflichtet.
+
+### Abschluss des Verfahrens
+
+### .
+
+#### § 6 <a id="art-6"></a>
+
+<sup>1</sup> Hat die Beschwerdestelle in einem Verfahren einen Verstoss gegen die Aufnahmepflicht oder ein Fehlverhalten des Rettungsdienstes bei der Spitaleinweisung festgestellt, meldet sie dies dem Gesundheits- und Sozialdepartement. Das Departement prüft die Anordnung einer Sanktion nach § 6a des Spitalgesetzes vom 11. September 2006[^art_6-1]
+
+<sup>2</sup> Schwerwiegende Feststellungen sind der Dienststelle Gesundheit sofort mitzuteilen.
+
+[^art_6-1]: SRL Nr. 800a
+
+### 3
+
+#### § 7 <a id="art-7"></a>
+
+<sup>2</sup> Bei einem Verstoss gegen die Aufnahmepflicht oder einem Fehlverhalten des Rettungsdienstes bei der Spitaleinweisung trägt das Listenspital oder der Rettungsdienst die Kosten des Verfahrens vor der Beschwerdestelle.
+
+<sup>3</sup> Parteikosten werden nicht vergütet.
+
+### .
+
+#### § 8 <a id="art-8"></a>
+
+Rechtsverweis Für das Verfahren vor der Beschwerdestelle gelten im Übrigen die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_8-1]
+
+[^art_8-1]: SRL Nr. 40
+
+#### § 9 <a id="art-9"></a>
+
+Tätigkeitsbericht Die Beschwerdestelle erstattet dem Gesundheits- und Sozialdepartement jährlich Bericht über ihre Tätigkeit.
+
+### .
+
+#### § 10 <a id="art-10"></a>
+
+Entschädigung der Beschwerdestelle Die Entschädigung der Beschwerdestelle richtet sich nach Anhang 3 sowie § 30 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_10-1]
+
+[^art_10-1]: SRL Nr. 73a
+
+#### § 11 <a id="art-11"></a>
+
+Geheimhaltungspflicht Die Mitglieder der Beschwerdestelle und ihr behilfliche Personen halten Tatsachen, die sie bei der Erfüllung ihrer Aufgaben wahrnehmen, gemäss den Bestimmungen des Personalgesetzes vom 26. Juni 2001[^art_11-1]  geheim.
+
+[^art_11-1]: SRL Nr. 51
+
+## 2. Abgeltung der stationären Leistungen
+
+### § 12 <a id="art-12"></a>
+
+4
+
+<sup>2</sup> Wird die betreffende Behandlung im Luzerner Kantonsspital oder in der Luzerner Psychiatrie nicht angeboten, wird höchstens der Tarif des für diese Behandlung beauftragten Listenspitals anteilsmässig vergütet. Ist mehr als ein Listenspital beauftragt, ist jeweils der höhere Tarif massgebend.
+
+<sup>3</sup> Die Dienststelle Gesundheit sorgt für die Publikation der Referenztarife.
+
+## III. Kantonale Spitäler
+
+## 1. Spitalräte
+
+### § 13 <a id="art-13"></a>
 
 Wahl und Abberufung
 
@@ -32,34 +136,44 @@ Wahl und Abberufung
 
 <sup>2</sup> Aus wichtigen Gründen kann der Regierungsrat einzelne Mitglieder oder den ganzen Spitalrat vorzeitig abberufen.
 
-#### § 2 <a id="art-2"></a>
+### § 14 <a id="art-14"></a>
 
 Amtsdauer
 
-<sup>1</sup> Die Amtsdauer beträgt vier Jahre. Die Wiederwahl ist möglich.
+<sup>1</sup> Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist möglich.
 
 <sup>2</sup> Die Amtsdauer endet mit deren Ablauf, mit dem Rücktritt, der Abberufung, dem Verlust der Handlungsfähigkeit oder mit dem Tod.
 
-#### § 3 <a id="art-3"></a>
+### 5
 
-2
+#### § 15 <a id="art-15"></a>
 
-<sup>3</sup> Der Spitalrat kann die Vorbereitung und die Ausführung seiner Beschlüsse sowie die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen.
+## 2. Investitionsplanung
 
-#### § 4 <a id="art-4"></a>
+### § 16 <a id="art-16"></a>
 
-Entschädigung
+<sup>1</sup> Zu ihren Spitalbauten erbringen die Unternehmen im Rahmen der jährlich aktualisierten Investitionsplanung folgende Nachweise: a. Abschreibungsbetrag (inkl. Abschreibungsbasis und Abschreibungssatz), Instandhaltungs- und Instandsetzungsbetrag und wertvermehrende Investitionen pro Gebäude und Jahr, b. Anlagenutzungsentschädigung pro Standort und Jahr, c. Amortisationszahlungen und Darlehensrückzahlungen sowie Kreditaufnahmen oder Darlehenserhöhungen pro Unternehmen und Jahr.
 
-<sup>1</sup> Die Mitglieder der Spitalräte erhalten eine jährliche Grundentschädigung von 5000 bis 15000 Franken, der Präsident oder die Präsidentin erhält eine solche von 20000 bis 35000 Franken sowie eine pauschale Entschädigung für Reisespesen bis maximal 3000 Franken. Zudem werden ein Sitzungsgeld von 500 Franken für Spitalratssitzungen und Sitzungen der Ausschüsse sowie eine pauschale Spesenentschädigung von maximal 150 Franken pro Sitzung ausgerichtet.<sup>2</sup>
+<sup>2</sup> Zu ihren Betriebseinrichtungen erbringen die Unternehmen jährlich folgende Nachweise: a. Abschreibungsbetrag (inkl. Abschreibungsbasis und Abschreibungssatz), Instandhaltungs- und Instandsetzungsbetrag, wertvermehrende Investitionen und Anlagenutzungsentschädigung pro Standort und Jahr, b. Amortisationszahlungen und Darlehensrückzahlungen sowie Kreditaufnahmen oder Darlehenserhöhungen pro Unternehmen und Jahr.
 
-<sup>2</sup> Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
+## IV. Schlussbestimmungen
 
-#### § 5 <a id="art-5"></a>
+### wird aufgehoben.
 
-Inkrafttreten Die Verordnung tritt am 1. Juli 2007 in Kraft. Sie ist zu veröffentlichen.
+#### § 17 <a id="art-17"></a>
 
-Luzern, 29. Juni 2007
+Aufhebung eines Erlasses Die Verordnung über die Spitalräte vom 29. Juni 2007[^art_17-1]
 
-Im Namen des Regierungsrates Schultheiss: Yvonne Schärli-Gerig Der Staatsschreiber: Viktor Baumeler
+[^art_17-1]: G 2007 219 (SRL Nr. 800b)
 
-<sup>2</sup> <sup>Fassung gemäss Änderung vom 26. September 2008, rückwirkend in Kraft seit dem 1. Juli 2008</sup> (G 2008 373).
+#### § 18 <a id="art-18"></a>
+
+6
+
+#### § 19 <a id="art-19"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. Januar 2012 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 22. November 2011
+
+Im Namen des Regierungsrates Der Präsident: Marcel Schwerzmann Der Staatsschreiber: Markus Hodel
