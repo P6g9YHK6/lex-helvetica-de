@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 104](https://img.shields.io/badge/Erlasse-104-A3261F)
+![Erlasse: 105](https://img.shields.io/badge/Erlasse-105-A3261F)
 
 ## Erlasse
 
@@ -110,5 +110,6 @@
 | [790.501](790.501%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRedelsflue%C2%BB%2C%20R%C3%B6schenz.md) | Verordnung über das Naturschutzgebiet «Redelsflue», Röschenz |  | 2012-01-01 | 2012-01-01 |
 | [790.502](790.502%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABChallhollen%C2%BB%2C%20R%C3%B6schenz.md) | Verordnung über das Naturschutzgebiet «Challhollen», Röschenz |  | 2012-01-01 | 2012-01-01 |
 | [790.503](790.503%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABLange%20Rai%C2%BB%2C%20R%C3%B6schenz.md) | Verordnung über das Naturschutzgebiet «Lange Rai», Röschenz |  | 2012-01-01 | 2012-01-01 |
+| [790.504](790.504%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBrunnhollen%C2%BB%2C%20R%C3%B6schenz.md) | Verordnung über das Naturschutzgebiet «Brunnhollen», Röschenz |  | 2012-01-01 | 2012-01-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
