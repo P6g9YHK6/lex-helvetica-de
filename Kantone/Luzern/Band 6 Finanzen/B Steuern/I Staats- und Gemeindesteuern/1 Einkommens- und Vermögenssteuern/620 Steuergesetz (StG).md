@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 620 Steuergesetz 
 
-## vom 22. November 1999* (Stand 1. Januar 2011)
+## vom 22. November 1999* (Stand 1. Januar 2012)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_januar_2011-1],[^vom_22_november_1999_stand_1_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_januar_2012-1],[^vom_22_november_1999_stand_1_januar_2012-2]
 
 beschliesst:
 
-[^vom_22_november_1999_stand_1_januar_2011-1]: GR 1999 405
-[^vom_22_november_1999_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_22_november_1999_stand_1_januar_2012-1]: GR 1999 405
+[^vom_22_november_1999_stand_1_januar_2012-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## A. Staatssteuern
 
@@ -75,10 +75,13 @@ Treuhandverhältnisse Bei Treuhandverhältnissen ist die treugebende Person steu
 
 ### § 6 <a id="art-6"></a>
 
-Verhältnis zu anderen Kantonen und zum Ausland Der Regierungsrat ist befugt, a. mit anderen Kantonen oder mit fremden Staaten Vereinbarungen über gegenseitige Steuerbefreiungen oder andere gegenseitige Beschränkungen der Steuerhoheit abzuschliessen, b. im Interesse einer gesamtschweizerischen Harmonisierung der direkten Steuern mit anderen Kantonen Vereinbarungen über alle Gegenstände abzuschliessen, die im Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990[^art_6-1]  geregelt worden sind, c. Änderungen des Konkordats über den Ausschluss von Steuerabkommen vom 10. Dezember 1948 [^art_6-2]  zuzustimmen oder dieses Konkordat zu kündigen, d. im Verhältnis zu fremden Staaten Vergeltungsmassnahmen anzuordnen, e. bei Änderung der interkantonalen Doppelbesteuerungsregeln durch Verordnung eine entsprechende vom Gesetz abweichende Regelung zu treffen.
+Verhältnis zu anderen Kantonen und zum Ausland Der Regierungsrat ist befugt, a. mit anderen Kantonen oder mit fremden Staaten Vereinbarungen über gegenseitige Steuerbefreiungen oder andere gegenseitige Beschränkungen der Steuerhoheit abzuschliessen, b. im Interesse einer gesamtschweizerischen Harmonisierung der direkten Steuern mit anderen Kantonen Vereinbarungen über alle Gegenstände abzuschliessen, die im Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990[^art_6-1]  geregelt worden sind, c. Änderungen des Konkordats über den Ausschluss von Steuerabkommen vom 10. Dezember 1948 zuzustimmen oder dieses Konkordat zu kündigen,
+
+<sup>11</sup>
+
+d. im Verhältnis zu fremden Staaten Vergeltungsmassnahmen anzuordnen, e. bei Änderung der interkantonalen Doppelbesteuerungsregeln durch Verordnung eine entsprechende vom Gesetz abweichende Regelung zu treffen.
 
 [^art_6-1]: SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_6-2]: SRL Nr. 660
 
 ### § 7 Delegationskompetenz der Gemeinden <a id="art-7"></a>
 
@@ -321,15 +324,17 @@ die Kapitalgesellschaft oder Genossenschaft erzielter Liquidationsüberschuss gi
 [^art_27-3]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).
 [^art_27-4]: Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2009 (K 2009 2990 und G 2009 321). 
 
-##### § 27a Indirekte Teilliquidation und Transponierung <a id="art-27a"></a>
+##### § 27a [^art_27a-1] <a id="art-27a"></a>
 
-<sup>33</sup>
+Indirekte Teilliquidation und Transponierung
 
 <sup>1</sup> Als Ertrag aus beweglichem Vermögen im Sinn von § 27 Absatz 1c gilt auch: a. der Erlös aus dem Verkauf einer Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer anderen natürlichen oder einer juristischen Person, soweit innert fünf Jahren nach dem Verkauf, unter Mitwirkung der verkaufenden Person, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich ausschüttungsfähig war; dies gilt sinngemäss auch, wenn innert fünf Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens 20 Prozent verkauft werden; ausgeschüttete Substanz wird bei der verkaufenden Person gegebenenfalls im Verfahren nach den §§ 174–178 nachträglich besteuert, b. der Erlös aus der Übertragung einer Beteiligung von mindestens 5 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer 14
 
 juristischen Person, an welcher die veräussernde oder einbringende Person nach der Übertragung zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung den Nennwert der übertragenen Beteiligung übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
 
 <sup>2</sup> Eine Mitwirkung im Sinn von Absatz 1a liegt vor, wenn die verkaufende Person weiss oder wissen muss, dass der Gesellschaft zwecks Finanzierung des Kaufpreises Mittel entnommen und nicht wieder zugeführt werden.
+
+[^art_27a-1]: Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).
 
 ##### § 28 Unbewegliches Vermögen <a id="art-28"></a>
 
@@ -923,9 +928,9 @@ c. Steuerberechnung
 
 ##### § 81[^art_81-1] <a id="art-81"></a>
 
-Kapitalgesellschaften und Genossenschaften Die Steuer je Einheit der Kapitalgesellschaften und Genossenschaften beträgt drei Pro-zent des Reingewinns.
+Kapitalgesellschaften und Genossenschaften Die Steuer je Einheit der Kapitalgesellschaften und Genossenschaften beträgt 1,5 Pro-zent des Reingewinns.
 
-[^art_81-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2010 (G 2007 9).
+[^art_81-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2012 (G 2009 321).
 
 ##### § 82 Beteiligungsgesellschaften <a id="art-82"></a>
 
@@ -983,15 +988,17 @@ auf Beteiligungen im Sinn von Absatz 1a können nur mit Erträgen gemäss Absatz
 
 ##### § 87 Vereine, Stiftungen und übrige juristische Personen <a id="art-87"></a>
 
-<sup>1</sup> Die Steuer je Einheit der Vereine, Stiftungen und übrigen juristischen Personen beträgt drei Prozent des Reingewinns.[^art_87-1]
+<sup>1</sup> Die Steuer je Einheit der Vereine, Stiftungen und übrigen juristischen Personen beträgt 1,5 Prozent des Reingewinns.[^art_87-1]
 
 <sup>2</sup> Gewinne unter 10000 Franken werden nicht besteuert.
 
-[^art_87-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2010 (G 2007 9).
+[^art_87-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2012 (G 2009 321).
 
-##### § 88 <a id="art-88"></a>
+##### § 88[^art_88-1] <a id="art-88"></a>
 
-Anlagefonds Die Steuer je Einheit der Anlagefonds wird nach dem Tarif der Einkommenssteuer berechnet.
+Kollektive Kapitalanlagen Die Steuer je Einheit der kollektiven Kapitalanlagen mit direktem Grundbesitz beträgt 1,5 Prozent des Reingewinns.
+
+[^art_88-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2012 (G 2009 321).
 
 ### 3. Kapitalsteuer
 
@@ -1026,7 +1033,7 @@ b. Steuerberechnung
 [^art_92-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).
 [^art_92-2]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 
-#### 89
+#### 90
 
 ##### § 93 Grundsatz <a id="art-93"></a>
 
@@ -1038,7 +1045,7 @@ b. Steuerberechnung
 
 ##### § 94 Holding-, Domizil- und Verwaltungsgesellschaften <a id="art-94"></a>
 
-<sup>90</sup>
+<sup>91</sup>
 
 Holding-, Domizil- und Verwaltungsgesellschaften entrichten eine feste Steuer von 0,01 Promille des steuerbaren Eigenkapitals, mindestens aber 500 Franken. 43
 
@@ -2089,7 +2096,7 @@ c. Verjährung und Bezug
 
 a. Tatbestände
 
-#### 122
+#### 123
 
 ##### § 211 Vollendete Steuerhinterziehung <a id="art-211"></a>
 
@@ -2143,11 +2150,11 @@ b. Besondere Fälle
 
 [^art_215-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9). 
 
-##### § 216 Steuerhinterziehung von Ehegatten <a id="art-216"></a>
+##### § 216 [^art_216-1] <a id="art-216"></a>
 
-<sup>127</sup>
+Steuerhinterziehung von Ehegatten Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren gebüsst. Vorbehalten bleibt § 213. Die Mitunterzeichnung der Steuererklärung stellt für sich allein keine Widerhandlung nach § 213 dar.
 
-Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren gebüsst. Vorbehalten bleibt § 213. Die Mitunterzeichnung der Steuererklärung stellt für sich allein keine Widerhandlung nach § 213 dar.
+[^art_216-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).
 
 ##### § 217 Juristische Personen <a id="art-217"></a>
 
@@ -2436,7 +2443,7 @@ Der Regierungsrat erlässt eine Vollzugsverordnung.
 
 ## II. Aufhebung und Änderung von Erlassen
 
-### 146
+### 147
 
 #### § 248 <a id="art-248"></a>
 
@@ -2448,21 +2455,21 @@ Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Steuergesetz vom 2
 
 Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_249-1]  geändert: a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911 ,
 
-<sup>148</sup>
+<sup>149</sup>
 
 b. Übertretungsstrafgesetz vom 14. September 1976 [^art_249-2] , c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 [^art_249-3] , d. Gesetz über die Handänderungssteuer vom 28. Juni 1983 ,
 
-<sup>151</sup>
+<sup>152</sup>
 
 e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961 [^art_249-4] , f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988 [^art_249-5] , g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987 , 93
 
 h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996[^art_249-6] , i. Gesetz über den Feuerschutz vom 5. November 1957 ,
 
-<sup>156</sup>
+<sup>157</sup>
 
 k. Energiegesetz vom 7. März 1989 [^art_249-7] , l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 ,
 
-<sup>158</sup>
+<sup>159</sup>
 
 m. Gesetz über die Familienzulagen vom 10. März 1981 [^art_249-8] , n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961 [^art_249-9] .
 
@@ -2537,7 +2544,7 @@ Für Renten, die aufgrund einer vor dem 1. Januar 2001 ohne Besteuerung des Liqu
 
 #### § 258a Nachsteuer bei Erbgängen <a id="art-258a"></a>
 
-<sup>167</sup>
+<sup>168</sup>
 
 Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige vom 96
 
@@ -2563,9 +2570,9 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 <sup>2</sup> Der Abzug der in den Jahren 1999 und 2000 angefallenen ausserordentlichen Aufwendungen erfolgt von den der Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
 
-## ...[^168-1]
+## ...[^169-1]
 
-[^168-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^169-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 261 [^art_261-1] <a id="art-261"></a>
 
@@ -2573,7 +2580,7 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 ## ...
 
-<sup>170</sup>
+<sup>171</sup>
 
 ### § 262 [^art_262-1] <a id="art-262"></a>
 
