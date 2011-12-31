@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [631.1](631.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2011-01-01 |
+| [631.1](631.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2012-01-01 |
 | [631.11](631.11%20Verordnung%20zum%20Steuergesetz%20%28StV%29.md) | Verordnung zum Steuergesetz | StV | 2001-01-01 | 2011-06-01 |
+| [631.121](631.121%20Verordnung%20%C3%BCber%20die%20elektronische%20Einreichung%20der%20Steuererkl%C3%A4rung.md) | Verordnung über die elektronische Einreichung der Steuererklärung |  | 2012-01-01 | 2012-01-01 |
 | [631.19](631.19%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Unternehmenssteuerreformgesetzes%20II%20des%20Bundes.md) | Verordnung über den Vollzug des Unternehmenssteuerreformgesetzes II des Bundes |  | 2011-01-01 | 2011-01-01 |
