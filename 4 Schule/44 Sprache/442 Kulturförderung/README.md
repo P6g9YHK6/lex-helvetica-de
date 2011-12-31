@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [442.1](442.1%20Bundesgesetz%20%C3%BCber%20die%20Kulturf%C3%B6rderung%20%28Kulturf%C3%B6rderungsgesetz%2C%20KFG%29.md) | Bundesgesetz vom 11. Dezember 2009 über die Kulturförderung (Kulturförderungsgesetz, KFG) | KFG | 2012-01-01 | 2012-01-01 ([AS 2011 6127](https://fedlex.data.admin.ch/eli/oc/2011/854)) |
 | [442.11](442.11%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Kunstpflege.md) | Verordnung vom 29. September 1924 über die eidgenössische Kunstpflege |  | 1924-10-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [442.13](442.13%20Reglement%20der%20Gottfried-Keller-Stiftung.md) | Reglement der Gottfried-Keller-Stiftung vom 1. Juni 1948 |  | 1948-06-05 | 2007-09-01 ([AS 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
 | [442.132.1](442.132.1%20Gesch%C3%A4ftsordnung%20der%20Stiftung%20Pro%20Helvetia.md) | Geschäftsordnung vom 23. November 2011 der Stiftung Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([AS 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
