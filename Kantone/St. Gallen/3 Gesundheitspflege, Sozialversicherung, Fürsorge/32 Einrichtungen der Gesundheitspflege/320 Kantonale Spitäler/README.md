@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [320.1](320.1%20Gesetz%20%C3%BCber%20die%20Spitalplanung%20und%20-finanzierung%20%28SPFG%29.md) | Gesetz über die Spitalplanung und -finanzierung | SPFG | 2012-01-01 | 2012-01-01 |
 | [320.2](320.2%20Gesetz%20%C3%BCber%20die%20Spitalverbunde%20%28GSV%29.md) | Gesetz über die Spitalverbunde | GSV | 2006-01-01 | 2012-01-01 |
 | [320.20](320.20%20Grossratsbeschluss%20%C3%BCber%20die%20Schaffung%20von%20Spitalverbunden.md) | Grossratsbeschluss über die Schaffung von Spitalverbunden |  | 2003-01-01 | 2004-01-08 |
 | [320.21](320.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cberf%C3%BChrung%20des%20Spitals%20Flawil%20in%20die%20Spitalregion%20St.Gallen%20Rorschach.md) | Kantonsratsbeschluss über die Überführung des Spitals Flawil in die Spitalregion St.Gallen Rorschach |  | 2006-01-01 | 2006-01-01 |
