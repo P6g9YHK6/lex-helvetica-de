@@ -3,213 +3,191 @@ canton: "GL"
 nr: "VII B/532/1"
 title: "Erneuerung der Konzession vom 7. März 1928 für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.532.1"
-version_date: "1989-06-28"
+version_date: "2012-01-03"
 type: "Anderes"
 adopted: "2009-06-24"
 in_force_since: "1989-06-28"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Erneuerung der Konzession vom 7. März 1928 für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden
 
-# VII B/532/1
+Vom 24.06.2009 (Stand 03.01.2012)
 
-1995
+(Erlassen vom Landrat am 24. Juni 2009)
 
-## Konzession für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden
+## Art. 1 Konzessionserneuerung <a id="art-1"></a>
 
-(Erlassen vom Landrat am 7. März 1928)
+<sup>1</sup> Der Landrat erneuert hiermit gestützt auf Artikel 5 der oben genannten Konzession gegenüber der heutigen Konzessionsinhaberin, der SN Energie AG in Schwanden (Konzessionärin), die am 7. März 1928 vom Landrat der Ortsgemeinde Schwanden erteilte und mit Beschluss des Landrates vom 13. März 1929 an die Kraftwerke Sernf-Niederenbach (heute SN Energie AG) übertragene Konzession für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden sowie die hiezu erforderlichen Enteignungsrechte.
 
-### Art. 1 <a id="art-1"></a>
+<sup>2</sup> Für die erneuerte Konzession gelten die nachfolgenden Bestimmungen, welche an Stelle derjenigen vom 10. Oktober 1928 treten. Im Folgenden ist unter dem Begriff «Konzession» die erneuerte Konzession gemeint.
 
-Erteilung der Konzession und des Enteignungsrechtes
+## Art. 2 Umfang der Konzession <a id="art-2"></a>
 
-Der Landrat des Kantons Glarus erteilt hiermit der Ortsgemeinde Schwanden, im Nachstehenden mit Konzessionsinhaber bezeichnet, die Konzession zur Ausnützung der noch nicht ausgebauten Wasserkraft des Niederenbaches bei Schwanden zum Zwecke der Kraftgewinnung sowie die hierzu erforderlichen Enteignungsrechte nach der Gesetzgebung des Kantons Glarus.
+<sup>1</sup> Die Konzession umfasst im gleichen Umfang wie die vorgenannte vom 7. März 1928 die Wasserkraft des Niederenbaches samt Zuflüssen oberhalb des so genannten Alpstegstafels (Kote 920 m ü.M.) mit Wasserakkumulierung im Einzugsgebiet.
 
-### Art. 2 <a id="art-2"></a>
+<sup>2</sup> Dazu gehört ferner die Druckleitung vom Stausee Garichte zur Maschinenzentrale in der Herren bis zur Rückgabe des Wassers in den Sernf.
 
-Umfang der Konzession
+<sup>3</sup> Der sich im Konzessionsgebiet befindliche und heute nicht genutzte Auerenbach ist Teil der Schutz- und Nutzungsplanung. Ein während der Dauer der Konzession gestelltes nachträgliches Nutzungsgesuch bedingt eine Anpassung und Neubewilligung der Schutz- und Nutzungsplanung.
 
-Die Konzession umfasst die Wasserkraft des Niederenbaches samt Zuflüssen oberhalb des sogenannten Alpstegstafels (Kote 920 m ü. M.) mit oder ohne Wasserakkumulierungen im Einzugsgebiet.
+## Art. 3 Dauer der Konzession <a id="art-3"></a>
 
-### Art. 3 <a id="art-3"></a>
+<sup>1</sup> Die Konzession wird auf die Dauer von 40 Jahren erteilt. Konzessionsbeginn ist der 21. August 2011.
 
-Dauer der Konzession
+## Art. 4 Bewilligungen <a id="art-4"></a>
 
-Die Konzession dauert 80 Jahre, vom Tage der Betriebseröffnung an gerechnet. Vorbehalten bleiben die Bestimmungen der Artikel 7 und 8.
+<sup>1</sup> Für den Bau und Betrieb der für die Ausübung der Wasserrechte notwendigen Werkanlagen bedarf es verschiedener Spezialbewilligungen gestützt auf Gesetze des Kantons und des Bundes.
 
-### Art. 4 <a id="art-4"></a>
+<sup>2</sup> Den Anforderungen, die sich aus der Anwendung dieser Gesetze ergeben, wird mit den nachfolgenden Konzessionsvorschriften Rechnung getragen.
 
-Uebertragung der Konzession
+<sup>3</sup> Mit dem Entscheid gemäss kantonalem Energiegesetz (Plangenehmigung) eröffnet der Regierungsrat auch die Entscheide nach den anderen gemäss Absatz 1 einschlägigen Gesetzen.
 
-Die Konzession kann nur mit Zustimmung des Landrates auf einen andern übertragen werden; es darf jedoch der Landrat seine Zustimmung nicht verweigern, wenn der neue Erwerber allen Erfordernissen der Konzession genügt und keine Gründe des öffentlichen Wohles der Uebertragung entgegenstehen.
+## Art. 5 Restwasser; Schutz- und Nutzungsplanung <a id="art-5"></a>
 
-### Art. 5 <a id="art-5"></a>
+<sup>1</sup> Die Schutz- und Nutzungsplanung vom Juni 2004 (genehmigt vom Bundesrat am 24. November 2004) bildet einen integrierenden Bestandteil dieser Konzession.
 
-Erneuerung der Konzession
+<sup>2</sup> Entsprechende Dotier- und Messeinrichtungen sind nach Anweisung des Kantons zu errichten, und die Wassermengen sind aufzuzeichnen.
 
-<sup>1</sup> Befindet sich die Konzession bei ihrem Ablauf (Art. 3) im Besitze eines Gemeinwesens oder eines staatlichen oder vorwiegend mit staatlichen oder kommunalen Mitteln betriebenen Kraft- und Lichtversorgungsunternehmens, so kann der Konzessionsinhaber verlangen, dass ihm die Konzession erneuert werde, wenn nicht Gründe des öffentlichen Wohles entgegenstehen. Die erneuerte Konzession kann nicht an Private übertragen werden.
+## Art. 6 Fischerei <a id="art-6"></a>
 
-## VII B/532/1
+<sup>1</sup> Allfällige durch den Betrieb und Unterhalt der Wassernutzungsanlagen entstehende Schädigungen des Fischbestandes werden ermittelt und der Konzessionärin in Rechnung gestellt. Der Regierungsrat entscheidet über die Höhe einer allfälligen Entschädigung bzw. Abgeltung. Vorbehalten bleibt eine Vereinbarung betreffend pauschale Abgeltung.
 
-<sup>2</sup> Kann über die Erneuerung der Konzession und über deren Bedingungen keine Einigung erzielt werden, so entscheidet der Bundesrat.
+<sup>2</sup> Die Konzessionärin und der Kanton erneuern und aktualisieren die Vereinbarung vom 25. April 1945 über die Fischerei im Stausee in der Garichte und im Regulierweiher in der Höfliegg in Engi.
 
-### Art. 6 <a id="art-6"></a>
+## Art. 7 Wasserbaupolizei <a id="art-7"></a>
 
-Baubeginn und Betriebseröffnung
+<sup>1</sup> Die eidgenössischen und kantonalen Gesetzesbestimmungen über Wasserbaupolizei, Wasserbau und Wuhrpflicht gelten auch für die Konzessionärin. Sie ist für allen Schaden haftbar, der nachweislich infolge des Betriebes und allfälliger Unterhalts- und Erneuerungsbauten der Anlagen entstehen.
 
-<sup>1</sup> Mit dem Bau ist spätestens vier Jahre nach Erteilung der Konzession durch den Landrat zu beginnen.
+## Art. 8 Hochwasserschutz <a id="art-8"></a>
 
-<sup>2</sup> Der Betrieb ist innert dreier Jahre nach Baubeginn zu eröffnen.
+<sup>1</sup> Die Konzessionärin ist verpflichtet, bei drohendem Hochwasser im Einzugsgebiet den Betrieb des Kraftwerkes in Absprache mit den zuständigen Behörden so zu gestalten, dass möglichst viel Wasser im Speichersee zurückgehalten werden kann.
 
-### Art. 7 <a id="art-7"></a>
+## Art. 9 Umwelt, Landschaft, ökologischer Ausgleich <a id="art-9"></a>
 
-Verwirkung der Konzession
+<sup>1</sup> Während der Konzessionsdauer müssen alle Anlagen gemäss den jeweils geltenden Vorschriften für den Umwelt-, Natur- und Landschaftsschutz betrieben werden.
 
-Die Konzession kann als verwirkt erklärt werden, wenn mit dem Bau des Werkes nicht vier Jahre nach Erteilung der Konzession begonnen und der Betrieb nicht innert dreier Jahre nach Baubeginn eröffnet worden ist.
+<sup>2</sup> Alle Änderungen und Erneuerungen von Anlagen und Anlageteilen innerhalb der Konzessionsfrist müssen so ausgeführt werden, dass die Umwelt und die Landschaft möglichst wenig beeinträchtigt werden.
 
-### Art. 8 <a id="art-8"></a>
+<sup>3</sup> Die Ausgleichsmassnahmen sind separater Bestandteil der Konzession. Die Konzessionärin ist verpflichtet, diese bis spätestens am 21. August 2011 zu verwirklichen. Der Regierungsrat kann auf Gesuch hin diese Frist verlängern, wenn besondere Umstände dies gebieten.
 
-Erlöschen der Konzession
+## Art. 10 Unterhalt <a id="art-10"></a>
 
-<sup>1</sup> Die vorliegende Konzession erlischt: a. durch Ablauf mit anschliessender Erneuerung (Art. 5); b. durch Verwirkung (Art. 7).
+<sup>1</sup> Die Konzessionärin hat sämtliche Anlageteile fortwährend sorgfältig zu beaufsichtigen und in gutem, betriebsfähigem Zustand zu halten. Der Regierungsrat ist berechtigt, jederzeit diejenigen Massnahmen vorzuschreiben, die sich im Hinblick auf die öffentliche Sicherheit als notwendig erweisen.
 
-<sup>2</sup> Erlischt die Konzession zufolge Verwirkung (Bst. b), so geht der Konzessionsinhaber aller durch die Konzession verliehenen Rechte sowie allfälliger dem Staate geleisteter Zahlungen verlustig; anderseits wird er der konzessionsmässigen Verpflichtung enthoben, ohne dass der Kanton Glarus dem Konzessionsinhaber gegenüber irgendwelche andere Ansprüche geltend machen darf.
+## Art. 11 Aufsicht und Überwachung <a id="art-11"></a>
 
-<sup>3</sup> Werden die Anlagen, nachdem die Konzession durch Verwirkung erloschen ist, nicht weiter benützt, so ist der Konzessionsinhaber verpflichtet, diejenigen Sicherungsarbeiten vorzunehmen, die durch das Eingehen des Werkes im öffentlichen Interesse erforderlich sind.
+<sup>1</sup> Die Überwachung von Bau, Betrieb und Unterhalt der Anlagen obliegt den nach kommunalen, kantonalen und eidgenössischen Gesetzen zuständigen Behörden. Den zuständigen Stellen steht das Recht zu, jederzeit die notwendigen Kontrollen und Überprüfungen der Nutzungsbestimmungen vorzunehmen. Die Konzessionärin ist verpflichtet, den zuständigen Fachstellen die Kontrollen zu ermöglichen, ihnen die nötigen Auskünfte zu erteilen und die Ergebnisse eigener Prüfungen mitzuteilen.
 
-### Art. 9 <a id="art-9"></a>
+## Art. 12 Haftpflicht <a id="art-12"></a>
 
-Konzessionsgebühr
+<sup>1</sup> Die Haftpflicht richtet sich nach den einschlägigen eidgenössischen und kantonalen Vorschriften.
 
-Der Konzessionsinhaber hat dem Kanton Glarus eine Konzessionsgebühr (Art. 176<sup>a</sup> des EG ZGB)[^art_9-1] von 18 370 Franken zu entrichten, und zwar: 3000 Franken bei der Inangriffnahme des Baues der Staumauer in der «Garichte» und 15 370 Franken bei der Inangriffnahme des Baues der neuen Kraftzentrale.
+<sup>2</sup> Die Konzessionärin ist verpflichtet, eine Haftpflichtversicherung abzuschliessen. Die Höhe der Deckungssumme bedarf der Genehmigung durch den Regierungsrat.
 
-[^art_9-1]: GS III B/1/1
+## Art. 13 Submissionsrecht <a id="art-13"></a>
 
-## VII B/532/1
+<sup>1</sup> Die Konzessionärin untersteht dem einschlägigen Submissionsrecht.
 
-### Art. 10 <a id="art-10"></a>
+## Art. 14 Gebühr <a id="art-14"></a>
 
-Steuerpflicht
+<sup>1</sup> Die von der Konzessionärin gemäss Artikel 3 Absatz 5 des Energiegesetzes und Artikel 26 der Verordnung zum Energiegesetz zu entrichtende einmalige Gebühr beträgt 1 340 000 Franken (40 Fr. je kW; 33 500 kW). Sie wird drei Monate nach Erteilung der Konzession fällig.
 
-Der Konzessionsinhaber hat die gesetzlichen Steuern zu bezahlen gemäss der jeweils gültigen Steuergesetzgebung des Kantons Glarus.
+## Art. 15 Steuern und Abgaben <a id="art-15"></a>
 
-### Art. 11* <a id="art-11"></a>
+<sup>1</sup> Die Konzessionärin hat die gesetzlichen Steuern und Abgaben für die in der konzessionierten Anlage erzeugte Energie unter Berücksichtigung der interkantonalen Steuerausscheidung gemäss der jeweils geltenden Gesetzgebung jedoch mindestens zu einem Satz von 12 Prozent zu entrichten.
 
-Genehmigung der Baupläne und Baubewilligung
+<sup>2</sup> Der Kanton ist berechtigt, die gesetzliche Abgabe auf der Energieproduktion jeweils so festzulegen, dass die Einnahmen dem maximalen Wasserzins gemäss der Bundesgesetzgebung abzüglich der vertraglichen Wasserzinsverpflichtungen der Konzessionärin entsprechen.
 
-<sup>1</sup> Vor Beginn des Baues hat der Konzessionsinhaber dem Regierungsrat jeweilen die Baupläne samt Baubeschrieben zur Genehmigung einzureichen. Der Regierungsrat erteilt die Baubewilligung. Er entscheidet über die Vorlagen sowie über sämtliche diesbezüglichen Einsprachen öffentlichrechtlicher Natur.
+<sup>3</sup> Der Kanton hat im Zuge der Umsetzung von Absatz 1 Anspruch auf die Besteuerung eines angemessenen Gewinnes auf dem Ertrag der in der konzessionierten Anlage erzeugten Energie, wobei Artikel 51 der Kantonsverfassung, die Grundsätze der interkantonalen Steuerausscheidung und einschlägiges übergeordnetes Bundesrecht zu beachten sind. Der Regierungsrat wird ermächtigt, in diesem Sinne eine Steuervereinbarung mit der Konzessionärin für die Dauer der Konzession abzuschliessen.
 
-<sup>2</sup> Die Bewilligung zum Baubeginn kann von der sachgemässen Erledigung der vom Regierungsrat als begründet erachteten Einsprachen abhängig gemacht werden. Vor Erteilung der Baubewilligung durch den Regierungsrat darf mit dem Bau nicht begonnen werden.
+## Art. 16 Änderungen der Anlagen <a id="art-16"></a>
 
-<sup>3</sup> Nach Fertigstellung des Werkes sowohl als allfälliger Erweiterungen sind dem Regierungsrat des Kantons Glarus jeweilen die Ausführungspläne über die Hauptobjekte im Doppel zur Verfügung zu stellen.
+<sup>1</sup> Soll während der Konzessionsdauer der Umfang der Konzession gemäss Artikel 2 verändert werden, so ist dazu eine Änderung oder Anpassung der vorliegenden Konzession erforderlich.
 
-<sup>4</sup> Die Baubewilligung darf nur dann verweigert werden, wenn die Vorlagen in wesentlichen Punkten vom Konzessionsprojekt abweichen.
+<sup>2</sup> Eine Bewilligung nach dem Energiegesetz (Plangenehmigung) und allenfalls nach dem Raumplanungs- und Baugesetz ist erforderlich, wenn die Nutzungsanlagen wie Staubecken, Druckleitung oder Maschinen umgebaut oder ersetzt werden bzw. die Ausbauwassermenge erhöht wird. Neue Wasserentnahmen bedürfen einer Bewilligung nach dem eidgenössischen Gewässerschutzgesetz.
 
-### Art. 12 <a id="art-12"></a>
+<sup>3</sup> Änderungen, die weder konzessionspflichtig noch bewilligungspflichtig sind, müssen dem zuständigen kantonalen Departement schriftlich gemeldet werden. Dabei ist zu bestätigen, dass alle Bestimmungen dieser Konzession eingehalten werden.
 
-Bau- und Betriebskontrolle
+## Art. 17 Übertragung der Konzession <a id="art-17"></a>
 
-<sup>1</sup> Der Regierungsrat ist befugt, die Einhaltung der Konzessionsbedingungen jederzeit zu überwachen; er kann sowohl während des Baues als während des Betriebes der Anlagen durch sachverständige Organe die erforderlichen Bau- und Betriebskontrollen vornehmen lassen.
+<sup>1</sup> Die Konzession kann nur mit Zustimmung des Landrates auf eine andere Bewerberin übertragen werden. Der Landrat wird bei seinem Entscheid berücksichtigen, ob die neue Bewerberin allen Erfordernissen der Konzession genügt und keine Gründe des öffentlichen Wohls entgegenstehen.
 
-<sup>2</sup> Durch diese Kontrolle und durch die Genehmigung der vorliegenden Projekte wird der Konzessionsinhaber von seiner ausschliesslichen Haftbarkeit und Verantwortlichkeit nicht entlastet.
+## Art. 18 Verwirkung der Konzession <a id="art-18"></a>
 
-<sup>3</sup> Die dem Kanton aus Projektprüfung und Kontrolle erwachsenden Kosten sind vom Konzessionsinhaber zu tragen.
+<sup>1</sup> Die Konzession verwirkt, wenn:
 
-### Art. 13 <a id="art-13"></a>
+- a. die Konzessionärin den Betrieb zwei Jahre unterbricht und ihn innert angemessener Frist nicht wieder aufnimmt;
+- b. die Konzessionärin wichtige Pflichten trotz Mahnung gröblich verletzt.
 
-Sicherheit der Bauten
+## Art. 19 Erlöschen der Konzession <a id="art-19"></a>
 
-Alle Werkbestandteile, insbesondere die Staumauern und Hochdruckleitungen, sind nach den neuesten Grundsätzen der Technik zu berechnen und zu konstruieren, aus einwandfreiem Material herzustellen und so zu unterhalten, dass jede Gefahr für die öffentliche Sicherheit und das unterhalb des Werkes gelegene Gebiet als ausgeschlossen erscheint.
+<sup>1</sup> Die Konzession erlischt:
 
-## VII B/532/1
+- a. durch Ablauf ihrer Dauer, vorbehalten bleibt die Erneuerung des Konzessionsverhältnisses gemäss Artikel 21;
+- b. durch ausdrücklichen Verzicht der Konzessionärin.
 
-### Art. 14 <a id="art-14"></a>
+## Art. 20 Folgen der Verwirkung oder Erlöschung; Sicherung und Rückbau <a id="art-20"></a>
 
-Inbetriebsetzung der Anlagen
+<sup>1</sup> Wenn die Anlagen nach Ablauf oder Hinfall der Konzession nicht weiter benutzt werden, ist die Konzessionärin verpflichtet, die Anlagen nach Anordnungen des Regierungsrates zu sichern oder zu beseitigen.
 
-Das Kraftwerk darf erst dann in Betrieb gesetzt werden, wenn alle Bauteile als planmässig befunden worden sind und sich sämtliche Einrichtungen als betriebsfähig erwiesen haben.
+<sup>2</sup> Nicht mehr benötigte Anlagen wie Staumauern, Strassen oder Wege und Seilbahnen müssen grundsätzlich vollständig rückgebaut werden. Im Einzelfall entscheidet der Regierungsrat über den Rückbau.
 
-### Art. 15* <a id="art-15"></a>
+<sup>3</sup> Vorbehalten bleiben abweichende Vorschriften gemäss der zum Zeitpunkt von Ablauf oder Hinfall der Konzession massgebenden Gesetzgebung.
 
-Wahrung des Landschaftsbildes
+## Art. 21 Erneuerung der Konzession <a id="art-21"></a>
 
-Das ganze Werk ist so auszuführen, dass es das landschaftliche Bild nicht oder möglichst wenig stört. Ueber diesbezügliche Fragen entscheidet der Regierungsrat.
+<sup>1</sup> Der Kanton Glarus wird die Konzession nach ihrem Ablauf erneuern, wenn nicht Gründe des öffentlichen Wohls entgegenstehen; die Erlaubnis zur Weiternutzung der Wasserkraft aufgrund einer solchen Erneuerung richtet sich nach dem dannzumal geltenden Recht.
 
-### Art. 16 <a id="art-16"></a>
+<sup>2</sup> Sofern die künftige Gesetzgebung nichts anderes vorsieht, muss ein Begehren der Konzessionärin auf Weiternutzung der Wasserkraft durch sie 15 Jahre vor Ablauf der Konzession beim Regierungsrat eingereicht werden.
 
-Sicherung des Wasserabflusses im Niederenbach
+## Art. 22 Vorbehalt der Gesetzgebung <a id="art-22"></a>
 
-<sup>1</sup> Der Konzessionsinhaber ist verpflichtet, den Betrieb des Werkes so zu gestalten, dass die bisherigen Abflussmengen des Niederenbaches zur Zeit der Winter-Niederwasserstände nicht verschlechtert werden.
+<sup>1</sup> Die bestehende und künftige Gesetzgebung des Bundes und des Kantons bleibt dieser Konzession gegenüber vorbehalten, soweit es sich nicht um wohlerworbene Rechte handelt.
 
-<sup>2</sup> Für die Feststellung der bisherigen Abflussverhältnisse im Niederenbach sollen die Messungsergebnisse des Amtes für Wasserwirtschaft des Eidgenössischen Departementes des Innern massgebend sein. Zur Kontrolle der Abflussmengen kann der Regierungsrat vom Konzessionsinhaber die kostenlose Einrichtung und Beobachtung von Pegelstationen verlangen.
+## Art. 23 Streitigkeiten <a id="art-23"></a>
 
-<sup>3</sup> Die privatrechtlichen Ansprüche bleiben gewahrt.
+<sup>1</sup> Streitigkeiten zwischen dem Kanton und der Konzessionärin über die aus dem Konzessionsverhältnis entspringenden Rechte und Pflichten werden, soweit sich aus der Gesetzgebung oder der vorliegenden Konzession nichts anderes ergibt, in erster Instanz vom Verwaltungsgericht des Kantons Glarus und in zweiter Instanz vom Bundesgericht entschieden. Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes.
 
-### Art. 17 <a id="art-17"></a>
+<sup>2</sup> Über Streitigkeiten zwischen Konzessionärin und anderen Nutzungsberechtigten in Bezug auf den Umfang der Nutzungsrechte entscheiden die ordentlichen Gerichte.
 
-Haftung für Schäden
+## Art. 24 Inkrafttreten <a id="art-24"></a>
 
-Für alle direkten und indirekten Schäden, die infolge des Baues und Betriebes des Werkes an öffentlichem und privatem Eigentum entstehen, ist der Konzessionsinhaber nach Massgabe der Gesetzgebung haftbar.
+<sup>1</sup> Diese Konzession tritt am 21. August 2011 in Kraft.
 
-### Art. 18 <a id="art-18"></a>
+## Art. 25 Vollzug <a id="art-25"></a>
 
-Berücksichtigung glarnerischer Unternehmer, Lieferanten und Arbeiter
+<sup>1</sup> Der Regierungsrat ist mit dem Vollzug dieser Konzession beauftragt.
 
-Bei der Vergebung und Ausführung der Arbeiten und Lieferungen, inbegriffen die Regiearbeiten, sind die glarnerische Industrie und das glarnerische Gewerbe sowie die glarnerische Arbeiterschaft, unter der Voraussetzung nicht höherer Preise und Löhne bei gleicher Qualität und Leistung, angemessen zu berücksichtigen.
+## A1. Anhang: Notwendige ökologische Ausgleichsmassnahmen
 
-### Art. 19* <a id="art-19"></a>
+### Art. A1-1 Massnahmen der Schutz- und Nutzungsplanung
 
-Streitigkeiten
+<sup>1</sup>
 
-<sup>1</sup> Streitigkeiten zwischen dem Kanton und dem Konzessionsinhaber über die aus dem Konzessionsverhältnis entspringenden Rechte und Pflichten
+- M1 Amphibientümpel Alpstegweiher
+- M2 Anpassung Beweidung Fuchsgand
+- M4 Aufwertung Moorgebiet Mettmen
+- M5 Fischpass beim Lorze-Wehr
+- M7 Revitalisierung Wyssriet
+- M8 Aufhebung Überleitung Widersteibach
+- M9 Verzicht Nutzung Wyssbach
+- M10 Seitliche Aufweitung Sernf Warth
+- M11 Amphibiengewässer oberhalb Pistolenstand Engi
+- M12 Umgehungsgewässer Fassung Engi
+- M14 Moorentwicklung Alp Chamm
 
-## VII B/532/1
+### Art. A1-2 Biotop – Ausgleichsmassnahmen (BA)
 
-werden, soweit in der vorliegenden Konzession nichts anderes bestimmt ist, in erster Instanz vom Verwaltungsgericht des Kantons Glarus und in zweiter Instanz vom Bundesgericht entschieden (Art. 71 Abs. 1 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte). Im übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^vii_b_532_1-1].
+<sup>1</sup> BA1:
 
-<sup>2</sup> Ueber Streitigkeiten zwischen dem Konzessionsinhaber und andern Nutzungsberechtigten in bezug auf den Umfang der Nutzungsrechte entscheiden die ordentlichen Gerichte.
+Verzicht auf die Schafbeweidung im Gebiet zwischen Nüenhütten, Gandstock und Unterkärpf (s. Plan vom 3. Feb. 2009) auf dem Gebiet der Gemeinde Schwanden während der Dauer der Konzession und ohne Kompensation dieser Bestossung auf der Alp Niederen durch andere Weidetiere.
 
-[^vii_b_532_1-1]: GS III G/1 ** Aufgehoben durch die Vereinbarung vom 25. April 1945 zwischen der Regierung des Kantons Glarus und der Kraftwerke Sernf-Niederenbach AG Schwanden (SN) über die Fischerei im Stausee in der Garichte und im Regulierweiher in der Höfliegg in Engi. (GS IX G/32/1) 1.7.1989–14
+<sup>2</sup> BA2:
 
-### Art. 20 <a id="art-20"></a>
+Auszäunung des Hochmoores und eines Teils des Flachmoores auf der Matt westlich des Bachlaufes (s. Plan 3. Feb. 2009) während der Konzessionsdauer inkl. Realisierung der Renaturierung des Hochmoores gemäss den Grundsätzen von Artikel 5 Absatz 1 Buchstabe e und Artikel 8 der Hochmoorverordnung.
 
-Kraftabgabe
+In Kraft getreten: 3. Januar 2012[^footer-1]
 
-<sup>1</sup> Die in der bestehenden Kraftzentrale in der «Herren» erzeugte elektrische Energie ist in erster Linie in dem im Kanton Glarus gelegenen Versorgungsgebiet des Elektrizitätswerkes zu verwenden. Für die in der oder den Kraftzentralen im Einzugsgebiet des Niederenbaches erzeugte elektrische Energie wird für glarnerische Kraftabnehmer ausserhalb des heutigen Versorgungsgebietes des Elektrizitätswerkes Schwanden zu angemessenen Bedingungen und Preisen ein Vorzugsrecht für den Energiebezug eingeräumt, insgesamt bis zu: einer Million Kilowattstunden jährlich und einer Höchstbelastung von 350 Kilowatt ab Generator, wenn der Stauweiher in der «Garichte» auf drei Millionen Kubikmeter nutzbarer Stauinhalt ausgebaut ist, und 1,5 Millionen Kilowattstunden jährlich und einer Höchstbelastung von 500 Kilowatt ab Generator, wenn sowohl der Stauweiher in der «Garichte» als in der «Matt» zusammen mit sechs Millionen Kubikmeter nutzbarem Stauinhalt im Betriebe sind.
+SBE XII/3 149
 
-<sup>2</sup> Glarnerische Kraftabnehmer ausserhalb des derzeitigen Versorgungsgebietes des Elektrizitätswerkes Schwanden, welche von diesem Vorzugsrecht auf Lieferung von elektrischer Energie Gebrauch machen wollen, haben ihre Begehren spätestens zwei Jahre vor Beginn der Energielieferung dem Konzessionsinhaber zuzustellen.
-
-<sup>3</sup> Im übrigen ist der Konzessionsinhaber in der Verwendung der Kraft unbeschränkt.
-
-### Art. 21 <a id="art-21"></a>
-
-Oberaufsicht über die Stauseen, Fischerei
-
-<sup>1</sup> Die polizeiliche Oberaufsicht des Kantons Glarus über die Gewässer erstreckt sich auf sämtliche künstlich angelegten Stauseen.
-
-<sup>2</sup> . . . . . .**
-
-<sup>3</sup> . . . . . .**
-
-## VII B/532/1
-
-### Art. 22* <a id="art-22"></a>
-
-Ausschluss schädlicher Industrien
-
-<sup>1</sup> Die durch diese Konzession betroffenen Wasserkräfte dürfen zu keinen Industrien verwendet werden, die schädliche Dünste, Staub usw. entwickeln und deshalb die Gesundheit von Menschen und Vieh, den Fremdenverkehr sowie die Landwirtschaft im Kanton Glarus gefährden könnten.
-
-<sup>2</sup> Hierüber entscheidet der Regierungsrat.
-
-### Art. 23 <a id="art-23"></a>
-
-Zukünftige Gesetzgebung
-
-Die Bestimmungen des zukünftigen öffentlichen Rechts des Bundes und des Kantons Glarus bleiben vorbehalten.
-
-### Art. 24 <a id="art-24"></a>
-
-Vollzug
-
-Der Regierungsrat ist mit dem Vollzug dieser Konzession beauftragt.
+[^footer-1]: Angenommen SN Energie
