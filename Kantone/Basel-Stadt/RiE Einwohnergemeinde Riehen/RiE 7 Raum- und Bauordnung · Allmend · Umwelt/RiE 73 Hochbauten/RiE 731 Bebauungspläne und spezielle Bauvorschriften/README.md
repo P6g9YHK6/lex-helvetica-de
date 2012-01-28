@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [RiE 731.150.166](RiE%20731.150.166%20Bebauungsplan%20166%20-%20Riehen%20Rudolf%20Wackernagel-Strasse%20%28BP%20166%29.md) | Bebauungsplan 166: Riehen Rudolf Wackernagel-Strasse | BP 166 | 2003-05-08 | 2003-05-08 |
 | [RiE 731.150.179](RiE%20731.150.179%20Bebauungsplan%20179%20-%20Riehen%20L%C3%B6rracherstrasse%20Nr.%20153%20-%20163%20%28BP%20179%29.md) | Bebauungsplan 179: Riehen Lörracherstrasse Nr. 153 - 163 | BP 179 | 2007-05-30 | 2007-05-30 |
 | [RiE 731.150.181](RiE%20731.150.181%20Bebauungsplan%20181%20-%20Riehen%20Bosenhaldenweg-Steingrubenweg%20%28BP%20181%29.md) | Bebauungsplan 181: Riehen Bosenhaldenweg / Steingrubenweg | BP 181 | 2007-09-24 | 2007-09-24 |
+| [RiE 731.150.199](RiE%20731.150.199%20Bebauungsplan%20199%20-%20Riehen%20Areal%20an%20der%20S-Bahn-Haltestelle%20Niederholz%20%28BP%20199%29.md) | Bebauungsplan 199: Riehen Areal an der S-Bahn-Haltestelle Niederholz | BP 199 | 2012-01-29 | 2012-01-29 |
