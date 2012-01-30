@@ -16,5 +16,5 @@
 | [320.220](320.220%20Statut%20des%20Zentrums%20f%C3%BCr%20Labormedizin%20%28SZL%29.md) | Statut des Zentrums für Labormedizin | SZL | 2011-01-01 | 2011-01-01 |
 | [320.30](320.30%20Statut%20des%20Spitalverbundes%20%28SSV%29.md) | Statut des Spitalverbundes | SSV | 2006-01-01 | 2010-02-18 |
 | [320.41](320.41%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Kader%C3%A4rztinnen%20und%20Kader%C3%A4rzte%20%28VBK%29.md) | Verordnung über die Besoldung der Kaderärztinnen und Kaderärzte | VBK | 2007-01-01 | 2012-01-01 |
-| [320.5](320.5%20Gesetz%20%C3%BCber%20den%20Psychiatrieverbund%20%28GPV%29.md) | Gesetz über den Psychiatrieverbund | GPV | 2012-01-01 | 2012-01-01 |
+| [320.5](320.5%20Gesetz%20%C3%BCber%20den%20Psychiatrieverbund%20%28GPV%29.md) | Gesetz über den Psychiatrieverbund | GPV | 2012-01-01 | 2012-01-31 |
 | [320.50](320.50%20Statut%20des%20Psychiatrieverbundes%20%28SPV%29.md) | Statut des Psychiatrieverbundes | SPV | 2012-01-01 | 2012-01-01 |
