@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
@@ -23,3 +23,4 @@
 | [413.227](413.227%20Vereinbarung%20zwischen%20dem%20Schweizerischen%20Bundesrat%2C%20im%20Namen%20der%20Regierung%20des%20Kantons%20Z%C3%BCrich%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat, im Namen der Regierung des Kantons Zürich, und der Regierung der Italienischen Republik betreffend den Betrieb des schweizerisch-italienischen Liceo Artistico Zürich |  | 2006-01-16 | 2006-01-16 |
 | [413.228](413.228%20Reglement%20%C3%BCber%20das%20schweizerisch-italienische%20Liceo%20artistico%20%28Kunstgymnasium%29%20Z%C3%BCrich.md) | Reglement über das schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich |  | 1998-09-02 | 1998-09-02 |
 | [413.231](413.231%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Einf%C3%BChrung%20von%20Gymnasialklassen%20f%C3%BCr%20musisch%20und%20sportlich%E2%80%A6.md) | Beschluss des Regierungsrates über die Einführung von Gymnasialklassen für musisch und sportlich besonders begabte Jugendliche |  | 1999-10-20 | 1999-10-20 |
+| [413.232](413.232%20Reglement%20f%C3%BCr%20Sprachaufenthalte%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%E2%80%A6%20%28Sprachaufenthaltsreglement%29.md) | Reglement für Sprachaufenthalte von Schülerinnen und Schülern der kantonalen Mittelschulen | Sprachaufenthaltsreglement | 2012-02-01 | 2012-02-01 |
