@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2012-01-01"
+version_date: "2012-02-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 75 Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste 
 
-## vom 17. Juni 2005* (Stand 1. Januar 2012)
+## vom 17. Juni 2005* (Stand 1. Februar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_17_juni_2005_stand_1_januar_2012-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^vom_17_juni_2005_stand_1_januar_2012-2],[^vom_17_juni_2005_stand_1_januar_2012-3] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_17_juni_2005_stand_1_februar_2012-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^vom_17_juni_2005_stand_1_februar_2012-2],[^vom_17_juni_2005_stand_1_februar_2012-3] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_17_juni_2005_stand_1_januar_2012-1]: SRL Nr. 51
-[^vom_17_juni_2005_stand_1_januar_2012-2]: SRL Nr. 74
-[^vom_17_juni_2005_stand_1_januar_2012-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
+[^vom_17_juni_2005_stand_1_februar_2012-1]: SRL Nr. 51
+[^vom_17_juni_2005_stand_1_februar_2012-2]: SRL Nr. 74
+[^vom_17_juni_2005_stand_1_februar_2012-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
 
 ## I. Allgemeines
 
@@ -160,16 +160,19 @@ Generelle Lohnanpassung Die vom Regierungsrat beschlossene generelle Lohnanpassu
 
 ### § 10 Besoldung der Stellvertreterinnen und Stellvertreter <a id="art-10"></a>
 
-<sup>1</sup> Ein Stellvertretungsauftrag ist ein Einsatz für eine an der Arbeitsleistung verhinderte Lehrperson. Bei Stellvertretungsaufträgen, die bis zu vier Monate dauern, richtet sich die Einreihung nach den Absätzen 2 und 3. Bei Stellvertretungsaufträgen, die länger als vier Monate dauern, richtet sich die Einreihung nach § 6.
+<sup>1</sup> Ein Stellvertretungsauftrag ist ein Einsatz für eine an der Arbeitsleistung verhinderte Lehrperson. Bei Stellvertretungsaufträgen, die bis zu vier Monate dauern, richtet sich die Einreihung nach den Absätzen 2 und 3. Bei Stellvertretungsaufträgen, die länger als vier Monate dauern, richtet sich die Einreihung nach § 6. Bei Kurzzeit-Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen bleibt die Regelung gemäss Anhang 2 vorbehalten.[^art_10-1]
 
-<sup>2</sup> Stellvertreterinnen und Stellvertreter mit entsprechendem Lehrdiplom oder der Funktion entsprechender Ausbildung werden eine Lohnklasse, Stellvertreterinnen und Stellvertreter, die über ein Lehrdiplom, aber nicht über die Ausbildung gemäss Funktionsumschreibung verfügen, sowie Stellvertreterinnen und Stellvertreter ohne Lehrdiplom, aber mit Master-Diplom für die entsprechende Funktion drei Lohnklassen, solche mit Bachelor-Diplom für ihre Funktion vier Lohnklassen unterhalb der Klasse der entsprechenden Funktion eingereiht.[^art_10-1] 5
+<sup>2</sup> Stellvertreterinnen und Stellvertreter mit entsprechendem Lehrdiplom oder der Funktion entsprechender Ausbildung werden eine Lohnklasse, Stellvertreterinnen und Stellvertreter, die über ein Lehrdiplom, aber nicht über die Ausbildung gemäss Funktionsumschreibung verfügen, sowie Stellvertreterinnen und Stellvertreter ohne Lehrdiplom, aber mit Master-Diplom für die entsprechende Funktion drei Lohnklassen, solche mit Bache- 5
 
-<sup>3</sup> Stellvertreterinnen und Stellvertreter ohne Lehrdiplom und ohne Fachausbildung für ihre Funktion werden fünf Lohnklassen unterhalb der Klasse der entsprechenden Funktion eingereiht.[^art_10-2]
+lor-Diplom für ihre Funktion vier Lohnklassen unterhalb der Klasse der entsprechenden Funktion eingereiht.[^art_10-2]
+
+<sup>3</sup> Stellvertreterinnen und Stellvertreter ohne Lehrdiplom und ohne Fachausbildung für ihre Funktion werden fünf Lohnklassen unterhalb der Klasse der entsprechenden Funktion eingereiht.[^art_10-3]
 
 <sup>4</sup> Stellvertreterinnen und Stellvertreter werden in der Regel im Stundenlohn entschädigt.
 
-[^art_10-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
+[^art_10-1]: Fassung gemäss Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
 [^art_10-2]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
+[^art_10-3]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 
 ### § 11 <a id="art-11-2"></a>
 
@@ -191,7 +194,9 @@ Dienstjahre Ab 1. Januar 1990 gelten als Dienstjahre zwölf Monate öffentlich-r
 
 ### § 13 Abweichung von den Lohnminima <a id="art-13"></a>
 
-<sup>1</sup> Gestützt auf § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste werden die Lohnminima wie folgt festgesetzt: a. im Schuljahr 2006/2007: minus 4,91 Prozent, b. im Schuljahr 2007/2008: minus 2,46 Prozent, c. ab Schuljahr 2008/2009 gelten die Lohnminima gemäss der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste. 6
+<sup>1</sup> Gestützt auf § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste werden die Lohnminima wie folgt festgesetzt: a. im Schuljahr 2006/2007: minus 4,91 Prozent, 6
+
+b. im Schuljahr 2007/2008: minus 2,46 Prozent, c. ab Schuljahr 2008/2009 gelten die Lohnminima gemäss der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste.
 
 <sup>2</sup> Diese Lohnminima sind bei der Überführung der Lehrpersonen und der Fachpersonen der schulischen Dienste in das neue Besoldungsrecht sowie bei Neueinreihungen zu beachten.
 
@@ -912,7 +917,7 @@ Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter: Bei Stellvert
 
 [^a_volksschulen-1]: Gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229), wurde die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Personal» ersetzt. 
 
-## B. Kantonale Schulen[^b_kantonale_schulen50-1]
+## B. Kantonale Schulen[^b_kantonale_schulen51-1]
 
 Die Funktionszulagen betragen für:
 
@@ -926,4 +931,10 @@ Der Wert dieser Funktionszulagen entspricht dem Stand im Jahr 2011. Sie erhöhen
 
 Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter: Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht zugemutet werden kann. Die Dienststelle Personal erlässt Weisungen.
 
-[^b_kantonale_schulen50-1]: Fassung von Abschnitt B gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
+Kurzzeit-Stellvertretungen: Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.[^b_kantonale_schulen51-2] 27
+
+Stütz- und Freikurse Sekundarstufe II: Für Stütz- und Freikurse auf der Sekundarstufe II beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.[^b_kantonale_schulen51-3]
+
+[^b_kantonale_schulen51-1]: Fassung von Abschnitt B gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
+[^b_kantonale_schulen51-2]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
+[^b_kantonale_schulen51-3]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
