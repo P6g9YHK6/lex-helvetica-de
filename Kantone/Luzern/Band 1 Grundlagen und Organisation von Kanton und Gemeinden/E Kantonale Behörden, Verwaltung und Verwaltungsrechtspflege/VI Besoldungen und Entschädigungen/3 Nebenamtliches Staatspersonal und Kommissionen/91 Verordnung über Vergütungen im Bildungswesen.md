@@ -3,33 +3,33 @@ canton: "LU"
 nr: "91"
 title: "Verordnung über Vergütungen im Bildungswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/91"
-version_date: "2011-01-01"
+version_date: "2012-02-01"
 type: "Verordnung"
 adopted: "2001-12-04"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 91 Verordnung über Vergütungen im Bildungswesen 
+# Nr. 91 Verordnung über Vergütungen im Bildungswesen 
 
-## vom 4. Dezember 2001* (Stand 1. Januar 2011)
+## vom 4. Dezember 2001* (Stand 1. Februar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_4_dezember_2001_stand_1_januar_2011-1], [^vom_4_dezember_2001_stand_1_januar_2011-2] auf Antrag des Bildungsdepartementes,
+gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni 2001 [^vom_4_dezember_2001_stand_1_februar_2012-1], [^vom_4_dezember_2001_stand_1_februar_2012-2] auf Antrag des Bildungsdepartementes,
 
 beschliesst:
 
-[^vom_4_dezember_2001_stand_1_januar_2011-1]: SRL Nr. 51
-[^vom_4_dezember_2001_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408). 
+[^vom_4_dezember_2001_stand_1_februar_2012-1]: SRL Nr. 51
+[^vom_4_dezember_2001_stand_1_februar_2012-2]: Fassung des Ingresses gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408). 
 
 ## I. Geltungsbereich
 
 ### § 1[^art_1-1] <a id="art-1"></a>
 
-Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates und der Beiräte für Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz so- wie die Entschädigungen bei Diplomprüfungen. Die Regelung ist abschliessend.
+Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates und der Beiräte für Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz sowie die Entschädigungen bei Diplom- und Zertifikatsprüfungen und für Expertentätigkeit.
 
-[^art_1-1]: Fassung gemäss Änderung vom 1. Oktober 2010, in Kraft seit dem 1. Januar 2011 (G 2010 240).
+[^art_1-1]: Fassung gemäss Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 6).
 
 ## II. Vergütungen
 
@@ -65,13 +65,15 @@ Die Mitglieder von Beiräten haben Anspruch auf eine Entschädigung von 40 Frank
 
 <sup>1</sup> Im Zusammenhang mit Diplom- und Zertifikatsprüfungen sowie Expertentätigkeit werden folgende Vergütungen ausgerichtet: – –
 
-<sup>2</sup> Die pauschale Vergütung für die Führung des Prüfungssekretariates der gewerblichindustriellen Lehrabschlussprüfungen (Personalkosten) beträgt 250000 Franken pro Jahr. Die Eigenleistung des Gewerbeverbands des Kantons Luzern beträgt mindestens 10 Prozent des Sekretariatsaufwandes.
+<sup>2</sup> In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 50 Franken.[^art_5-2]
 
-<sup>3</sup> Die pauschale Vergütung für die Führung des Prüfungssekretariates der kaufmännischen Lehrabschlussprüfungen (Personalkosten) beträgt 150 000 Franken pro Jahr. Die Eigenleistung des Kaufmännischen Verbands Luzern beträgt mindestens 10 Prozent des Sekretariatsaufwandes.
+<sup>3</sup> ... [^art_5-3]
 
 <sup>4</sup> Mitglieder der Schulleitung und Lehrpersonen im Haupt- oder Vollamt beziehen für ihre Mitarbeit an Aufnahme-, Diplom- und anderen Prüfungen ihrer Schule keine Vergütungen.
 
 [^art_5-1]: Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408).
+[^art_5-2]: Fassung gemäss Änderung vom 3. April 2012, rückwirkend in Kraft seit dem 1. Februar 2012 (G 2012 97). 
+[^art_5-3]: Aufgehoben durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 6).
 
 ### Spesenersatz .
 
@@ -85,17 +87,15 @@ Der Spesenersatz richtet sich nach der Besoldungsverordnung für das Staatsperso
 
 #### § 7 <a id="art-7"></a>
 
-gemäss § 5 hat sie oder er nach Abschluss der Prüfung und nach Überweisung der Prüfungs- und Diplomgebühren geltend zu machen.
-
 <sup>2</sup> Alle Guthaben aus Kommissions- und Expertentätigkeiten sind spätestens bis zum 20. Dezember des laufenden Kalenderjahrs abzurechnen.
 
-## …[^9-1]
+…[^art_7-1]
 
-[^9-1]: Der Zwischentitel «III. Sonderregelungen» und die §§ 8–9 wurden durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408), aufgehoben. 
+[^art_7-1]: Der Zwischentitel «III. Sonderregelungen» und die §§ 8–9 wurden durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408), aufgehoben. 
 
-## §§ 8–9 [^8_9_10-1]
+## §§ 8–9 [^8_9_12-1]
 
-[^8_9_10-1]: Der Zwischentitel «III. Sonderregelungen» und die §§ 8–9 wurden durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408), aufgehoben. 
+[^8_9_12-1]: Der Zwischentitel «III. Sonderregelungen» und die §§ 8–9 wurden durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408), aufgehoben. 
 
 ## IV. Schlussbestimmungen
 
