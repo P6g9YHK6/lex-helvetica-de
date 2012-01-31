@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [414.263.315](414.263.315%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Master%20of%20Arts%20in%20Art%20Education%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für den Master of Arts in Art Education der Zürcher Hochschule der Künste |  | 2009-11-01 | 2009-11-01 |
 | [414.263.325](414.263.325%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Master%20of%20Arts%20in%20Transdisziplinarit%C3%A4t%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Besondere Studienordnung für den Master of Arts in Transdisziplinarität der Zürcher Hochschule der Künste |  | 2009-11-01 | 2009-11-01 |
 | [414.263.415](414.263.415%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Master%20of%20Arts%20in%20Fine%20Arts%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für den Master of Arts in Fine Arts der Zürcher Hochschule der Künste |  | 2010-05-01 | 2010-05-01 |
+| [414.263.511](414.263.511%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Bachelor%20of%20Arts%20in%20Musik%20und%20den%20Bachelor%20of%20Arts%20in%20Musik%E2%80%A6.md) | Besondere Studienordnung für den Bachelor of Arts in Musik und den Bachelor of Arts in Musik und Bewegung der Zürcher Hochschule der Künste |  | 2012-02-01 | 2012-02-01 |
 | [414.263.515](414.263.515%20Besondere%20Studienordnung%20f%C3%BCr%20die%20Masterstudieng%C3%A4nge%20Musik%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für die Masterstudiengänge Musik der Zürcher Hochschule der Künste |  | 2009-08-01 | 2009-08-01 |
