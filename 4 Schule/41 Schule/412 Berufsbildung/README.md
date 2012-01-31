@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 183](https://img.shields.io/badge/Erlasse-183-A3261F)
+![Erlasse: 184](https://img.shields.io/badge/Erlasse-184-A3261F)
 
 ## Erlasse
 
@@ -183,6 +183,7 @@
 | [412.101.221.77](412.101.221.77%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20G%C3%A4rtnerin-G%C3%A4rtner%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EBA%29%20%282011%29.md) | Verordnung des SBFI vom 31. Oktober 2011 über die berufliche Grundbildung Gärtnerin/Gärtner mit eidgenössischem Berufsattest (EBA) |  | 2012-01-01 | 2012-01-01 ([AS 2011 6119](https://fedlex.data.admin.ch/eli/oc/2011/850)) |
 | [412.101.221.78](412.101.221.78%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20K%C3%A4ltesystem-Monteurin-K%C3%A4ltesystem-Monteur%E2%80%A6%20%28EFZ%29%20%282011%29.md) | Verordnung des SBFI vom 4. November 2011 über die berufliche Grundbildung Kältesystem-Monteurin/Kältesystem-Monteur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2012-01-01 ([AS 2011 6121](https://fedlex.data.admin.ch/eli/oc/2011/851)) |
 | [412.101.221.79](412.101.221.79%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20M%C3%BCllerin-M%C3%BCller%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 4. November 2011 über die berufliche Grundbildung Müllerin/Müller mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2012-01-01 ([AS 2011 6123](https://fedlex.data.admin.ch/eli/oc/2011/852)) |
+| [412.101.221.80](412.101.221.80%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Boden-Parkettlegerin-Boden-Parkettleger%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 16. Dezember 2011 über die berufliche Grundbildung Boden-Parkettlegerin/Boden-Parkettleger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-02-01 | 2012-02-01 ([AS 2012 447](https://fedlex.data.admin.ch/eli/oc/2012/56)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29%20%282005%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2010-11-01 ([AS 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29%20%282009%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2009-08-01 ([AS 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
