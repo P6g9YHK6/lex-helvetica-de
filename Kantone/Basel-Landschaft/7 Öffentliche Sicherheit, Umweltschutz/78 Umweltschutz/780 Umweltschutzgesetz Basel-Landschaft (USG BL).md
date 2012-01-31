@@ -4,7 +4,7 @@ nr: "780"
 title: "Umweltschutzgesetz Basel-Landschaft"
 short: "USG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/780"
-version_date: "2009-01-01"
+version_date: "2012-02-01"
 type: "Gesetz"
 adopted: "1991-02-27"
 in_force_since: "2004-01-01"
@@ -259,7 +259,7 @@ Die kantonale Behörde verfügt auf Kantonsstrassen reduzierte Höchstgeschwindi
 
 <sup>4</sup> Sie können Unternehmen, welche bei Gewerbe- und Industriebetrieben die Sammlung von Siedlungsabfällen durchführen, eine Konzession erteilen und für diese eine Konzessionsabgabe erheben.[^art_21-2]
 
-<sup>5</sup> Sie können für die Abfuhr von Grünabfällen und deren Verwertung eine eigene, von der Menge abhängige Gebühr verlangen, die jedoch geringer sein muss als die Gebühren nach Absatz 3.[^art_21-3] 8
+<sup>5</sup> Sie können für die Abfuhr von Grünabfällen und deren Verwertung eine eigene, von der Menge abhängige Gebühr verlangen, die jedoch geringer sein muss als die Gebühren nach Absatz 3.[^art_21-3]
 
 [^art_21-1]: Fassung vom 10. April 2003 (GS 34.1294), in Kraft seit 1. Januar 2004.
 [^art_21-2]: Fassung vom 10. April 2003 (GS 34.1294), in Kraft seit 1. Januar 2004.
@@ -267,9 +267,9 @@ Die kantonale Behörde verfügt auf Kantonsstrassen reduzierte Höchstgeschwindi
 
 ### § 22 Beseitigung der Siedlungsabfälle <a id="art-22"></a>
 
-<sup>1</sup> Der Kanton sorgt für die Beseitigung der nicht wiederverwertbaren Siedlungsabfälle.
+<sup>1</sup> Der Kanton sorgt für die Beseitigung der nicht wiederverwertbaren Siedlungsabfälle. 8
 
-<sup>2</sup> Die Gemeinden sorgen für die Wiederverwertung der von ihnen gesammelten wiederverwertbaren Abfälle. Wenn nötig leistet der Kanton ihnen dabei Unterstützung.
+Die Gemeinden sorgen für die Wiederverwertung der von ihnen gesammelten wiederverwertbaren Abfälle. Wenn nötig leistet der Kanton ihnen dabei Unterstützung.
 
 <sup>3</sup> Die Gemeinden betreiben für kompostierbare Abfälle, die nicht dezentral kompostiert und verwertet werden können, Kompostierungsanlagen. Sie können solche Anlagen auch unterstützen oder sich daran beteiligen. Sie geben dabei kleineren Anlagen in unmittelbarer Nähe der Abfallproduzentinnen und -produzenten den Vorzug.
 
@@ -293,9 +293,7 @@ Die kantonale Behörde verfügt auf Kantonsstrassen reduzierte Höchstgeschwindi
 
 <sup>1</sup> Wer Baustellenabfälle produziert, muss sie sortieren und dafür sorgen, dass sie soweit als möglich wiederverwertet oder den vom Bundesrecht vorgesehenen Abfallanlagen zugeführt werden.
 
-<sup>2</sup> Wer ein ausgedientes Fahrzeug nicht mehr benutzen will, muss es einem 9
-
-Unternehmen zuführen, das für eine umweltverträgliche Verwertung und Beseitigung eingerichtet ist.
+<sup>2</sup> Wer ein ausgedientes Fahrzeug nicht mehr benutzen will, muss es einem Unternehmen zuführen, das für eine umweltverträgliche Verwertung und Beseitigung eingerichtet ist. 9
 
 ### § 26 Verbotene Beseitigungsarten <a id="art-26"></a>
 
@@ -329,13 +327,15 @@ a. Verlagerungen der Schadstoffbelastung in die Luft, in das Wasser oder in den 
 
 b. die Kontrolle der Anlage und ihrer Schadstoffemissionen jederzeit gewährleistet ist.
 
-<sup>4</sup> Die Betreiberin oder der Betreiber einer Anlage zur Behandlung von Sonderabfällen ist verpflichtet, der kantonalen Behörde jährlich über Herkunft, Menge, Art und Zusammensetzung der behandelten Abfälle und über die Auswirkungen der Behandlung auf die Umwelt zu berichten. Die kantonale Behörde legt den Bericht zur Einsicht öffentlich auf. 10
+<sup>4</sup> Die Betreiberin oder der Betreiber einer Anlage zur Behandlung von Sonderabfällen ist verpflichtet, der kantonalen Behörde jährlich über Herkunft, Menge, Art und Zusammensetzung der behandelten Abfälle und über die Auswirkungen der Behandlung auf die Umwelt zu berichten. Die kantonale Behörde legt den Bericht zur Einsicht öffentlich auf.
 
 [^art_27-1]: Vom Bundesrat am 24. Oktober 1991 unter dem Vorbehalt genehmigt, "dass der Passus 'Bedürfnis in der Region' so ausgelegt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizerischen Bedürfnis entspricht und der vorgesehene Standort geeignet ist".
 
 ### § 28 Zuweisung der Abfälle zu den Abfallanlagen <a id="art-28"></a>
 
-<sup>1</sup> Die kantonale Behörde legt das Einzugsgebiet einer Abfallanlage fest und bestimmt, welche Abfallsorten ihr mit welchen Transportmitteln zugeführt werden dürfen. Sie hört die betroffenen Gemeinden und Betreiberinnen bzw. Betreiber von Abfallanlagen vorher an.
+<sup>1</sup> Die kantonale Behörde legt das Einzugsgebiet einer Abfallanlage fest und bestimmt, welche Abfallsorten ihr mit welchen Transportmitteln zugeführt werden 10
+
+dürfen. Sie hört die betroffenen Gemeinden und Betreiberinnen bzw. Betreiber von Abfallanlagen vorher an.
 
 <sup>2</sup> Sie kann bestimmen, dass einer Abfallanlage auch Abfälle aus einem anderen Einzugsgebiet zugeführt werden, namentlich wenn:
 
@@ -365,11 +365,11 @@ c. die Kapazitäten dadurch wirtschaftlicher genutzt werden können.
 
 ### § 31 Kosten <a id="art-31"></a>
 
-<sup>1</sup> Der Kanton überwälzt die Kosten, die ihm für die Behandlung, Verwertung und Beseitigung der Abfälle sowie für die übrigen Aufwendungen der Abfallbewirtschaftung entstehen, den Lieferantinnen und Lieferanten der Abfälle. 11
+<sup>1</sup> Der Kanton überwälzt die Kosten, die ihm für die Behandlung, Verwertung und Beseitigung der Abfälle sowie für die übrigen Aufwendungen der Abfallbewirtschaftung entstehen, den Lieferantinnen und Lieferanten der Abfälle.
 
-Für die Gemeinden richtet sich die Gebühr nach den durchschnittlichen Kosten aller Beseitigungsanlagen und der Menge der gelieferten Abfälle.
+<sup>2</sup> Für die Gemeinden richtet sich die Gebühr nach den durchschnittlichen Kosten aller Beseitigungsanlagen und der Menge der gelieferten Abfälle.
 
-<sup>3</sup> Für die übrigen Abfall-Lieferantinnen und -Lieferanten wird die Gebühr nach Art und Menge der gelieferten Abfälle berechnet.
+<sup>3</sup> Für die übrigen Abfall-Lieferantinnen und -Lieferanten wird die Gebühr nach Art und Menge der gelieferten Abfälle berechnet. 11
 
 ## IV. Aufsicht
 
@@ -405,15 +405,15 @@ e. Bodenerosion und Bodenschwund.
 
 <sup>2</sup> Der Kanton sorgt wenn nötig dafür, dass die Bodenproben in Laboratorien analysiert und ausgewertet werden. Er beteiligt sich an den Kosten.
 
-<sup>3</sup> Der Kanton sorgt dafür, dass die landwirtschaftlichen Betriebe und die Gärtnereien entsprechend den Untersuchungsresultaten über eine umweltverträgliche 12
-
-Bodenbewirtschaftung und Düngung beraten werden. Die Beratung ist kostenlos.
+<sup>3</sup> Der Kanton sorgt dafür, dass die landwirtschaftlichen Betriebe und die Gärtnereien entsprechend den Untersuchungsresultaten über eine umweltverträgliche Bodenbewirtschaftung und Düngung beraten werden. Die Beratung ist kostenlos.
 
 <sup>4</sup> Die Gemeinden und der Kanton beraten die Bewirtschafterinnen und Bewirtschafter von Familien- und Pflanzlandgärten in gleicher Weise.
 
 ### § 35 Erhaltung der Bodenfruchtbarkeit <a id="art-35"></a>
 
-<sup>1</sup> Der Kanton kann Massnahmen der landwirtschaftlichen Betriebe und der gewerbsmässigen Gärtnereien, die der langfristigen Erhaltung der Bodenfruchtbarkeit dienen, aber eine Verschlechterung der Betriebsrechnung zur Folge haben, finanziell abgelten. Dazu gehören insbesondere Beiträge an die Einführung des biologischen Landbaus.
+Der Kanton kann Massnahmen der landwirtschaftlichen Betriebe und der 12
+
+gewerbsmässigen Gärtnereien, die der langfristigen Erhaltung der Bodenfruchtbarkeit dienen, aber eine Verschlechterung der Betriebsrechnung zur Folge haben, finanziell abgelten. Dazu gehören insbesondere Beiträge an die Einführung des biologischen Landbaus.
 
 <sup>2</sup> Das flächenweise Abbrennen von Ernterückständen auf landwirtschaftlichen Nutzflächen sowie das Abbrennen von Hecken, Feldgehölzen und Böschungen ist verboten.
 
@@ -441,11 +441,11 @@ e. Indikatoren zur Beurteilung des Bodenlebens.
 
 <sup>2</sup> Der Kanton kann weitere Untersuchungen über die Bodenbelastung durchführen oder in Auftrag geben.
 
-<sup>3</sup> Die kantonale Behörde informiert über die Resultate der Bodenüberwachung und die sich daraus ergebenden Konsequenzen. 13
+<sup>3</sup> Die kantonale Behörde informiert über die Resultate der Bodenüberwachung und die sich daraus ergebenden Konsequenzen.
 
 ### § 38 Schneeräumung, Bekämpfung von Glatteis <a id="art-38"></a>
 
-Der Regierungsrat kann Gebiete bezeichnen, in denen die Verwendung von bestimmten Auftaumitteln zur Schneeräumung und zur Bekämpfung von Glatteis im Interesse der Erhaltung der Bodenfruchtbarkeit oder der Vegetation verboten ist.
+Der Regierungsrat kann Gebiete bezeichnen, in denen die Verwendung von bestimmten Auftaumitteln zur Schneeräumung und zur Bekämpfung von Glatteis im Interesse der Erhaltung der Bodenfruchtbarkeit oder der Vegetation verboten ist. 13
 
 ### § 39 Altlasten und Bodensanierung <a id="art-39"></a>
 
@@ -471,13 +471,13 @@ Der Regierungsrat kann Gebiete bezeichnen, in denen die Verwendung von bestimmte
 
 <sup>2</sup> Sie sorgen für die Aus-, Fort- und Weiterbildung der kantonalen und kommunalen Bediensteten in Fragen des Umweltschutzes.
 
-<sup>3</sup> Sie sorgen dafür, dass Fragen des Umweltschutzes in die Lehrpläne der Schulen und in die Bildungsangebote der Erwachsenenbildungsinstitutionen aufgenommen werden. 14
+<sup>3</sup> Sie sorgen dafür, dass Fragen des Umweltschutzes in die Lehrpläne der Schulen und in die Bildungsangebote der Erwachsenenbildungsinstitutionen aufgenommen werden.
 
 ### § 42 Forschung und Entwicklung <a id="art-42"></a>
 
-<sup>1</sup> Der Kanton fördert die Forschung im Bereich des Umweltschutzes mit Beiträgen oder mit anderen Massnahmen. Er kann von sich aus oder zusammen mit anderen öffentlichen oder privaten Institutionen Forschungsarbeiten in Auftrag geben.
+<sup>1</sup> Der Kanton fördert die Forschung im Bereich des Umweltschutzes mit Beiträgen oder mit anderen Massnahmen. Er kann von sich aus oder zusammen mit anderen öffentlichen oder privaten Institutionen Forschungsarbeiten in Auftrag geben. 14
 
-<sup>2</sup> Der Kanton kann die Entwicklung und Einführung neuer Technologien, die zur Entlastung der Umwelt und insbesondere zur Abfallvermeidung führen, mit Beiträgen oder anderen Massnahmen unterstützen.
+Der Kanton kann die Entwicklung und Einführung neuer Technologien, die zur Entlastung der Umwelt und insbesondere zur Abfallvermeidung führen, mit Beiträgen oder anderen Massnahmen unterstützen.
 
 ### § 43 Raumplanung <a id="art-43"></a>
 
@@ -503,8 +503,6 @@ c. die Umweltschutzorganisation schon in erster Instanz am Verfahren mitgewirkt 
 
 ### § 47[^art_47-1] <a id="art-47"></a>
 
-15
-
 [^art_47-1]: Aufgehoben am 13. Dezember 2006 (GS 36.89), mit Wirkung ab 1. Mai 2007.
 
 ### § 48 Aufgaben der Gemeinden <a id="art-48"></a>
@@ -515,9 +513,9 @@ a. übermässige Immissionen durch Geruch, Rauch, Lärm und Ähnliches;
 
 b. Schädigungen des Bodens;
 
-c. unsachgemässe Abfallbeseitigung.
+c. unsachgemässe Abfallbeseitigung. 15
 
-<sup>2</sup> Sie führen Ermittlungen über den Sachverhalt durch, insbesondere über die Häufigkeit und Stärke der Immissionen, und stellen im Rahmen ihrer Möglichkeiten den Verursacher fest.
+Sie führen Ermittlungen über den Sachverhalt durch, insbesondere über die Häufigkeit und Stärke der Immissionen, und stellen im Rahmen ihrer Möglichkeiten den Verursacher fest.
 
 <sup>3</sup> Soweit die Gemeinden zuständig sind, treffen sie die nötigen Massnahmen. In den übrigen Fällen leiten sie ihre Feststellungen und Beurteilungen an die zuständige kantonale Behörde weiter.
 
@@ -553,13 +551,13 @@ d. die Ergebnisse der getroffenen Massnahmen,
 
 e. die mittel- und langfristigen Ziele der Umweltpolitik.
 
-<sup>2</sup> Der Regierungsrat berichtet in den Vorlagen an den Landrat jeweils auch über die Bedeutung eines Vorhabens für die Umwelt. 16
+<sup>2</sup> Der Regierungsrat berichtet in den Vorlagen an den Landrat jeweils auch über die Bedeutung eines Vorhabens für die Umwelt.
 
 ## G. Strafbestimmungen
 
 ### § 51 <a id="art-51"></a>
 
-<sup>1</sup> [^art_51-1] Mit Busse wird bestraft :
+<sup>1</sup> [^art_51-1] Mit Busse wird bestraft : 16
 
 a. wer gegen die Auskunftspflicht über gefährliche Anlagen und Lager verstösst oder wesentliche Veränderungen dieser Anlagen und Lager nicht umgehend meldet (§ 5);
 
@@ -595,7 +593,7 @@ p. wer vorschriftswidrig Auftaumittel verwendet (§ 38).
 
 <sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>4</sup> Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^art_51-3] gelten für strafbare Handlungen nach diesem Gesetz. 17
+<sup>4</sup> Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^art_51-3] gelten für strafbare Handlungen nach diesem Gesetz.
 
 [^art_51-1]: Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007.
 [^art_51-2]: Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007.
@@ -605,7 +603,9 @@ p. wer vorschriftswidrig Auftaumittel verwendet (§ 38).
 
 ### § 52 Änderung des Steuer- und Finanzgesetzes <a id="art-52"></a>
 
-Das Gesetz vom 7. Februar 1974[^art_52-1] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_52-2]
+Das Gesetz vom 7. Februar 1974[^art_52-1] über die Staats- und Gemeindesteuern und 17
+
+den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_52-2]
 
 [^art_52-1]: GS 25.427, SGS 331
 [^art_52-2]: GS 30.802
@@ -620,7 +620,7 @@ Das Baugesetz vom 15. Juni 1967[^art_53-2] wird wie folgt geändert: ...[^art_53
 
 ### § 54 Änderung des Ergänzungsgesetzes zum Felderregulierungsgesetz <a id="art-54"></a>
 
-<sup>6</sup> Das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes vom 2. September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wie folgt geändert: ...[^art_54-1]
+<sup>5</sup> Das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes vom 2. September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wie folgt geändert: ...[^art_54-1]
 
 [^art_54-1]: GS 30.803
 
@@ -641,9 +641,27 @@ b. das Gesetz vom 5. Dezember 1974[^art_55-2] über die Verwertung und Beseitigu
 
 Die Gemeinden müssen innert zwei Jahren nach Inkrafttreten dieses Gesetzes Reglemente über Abfälle schaffen, die dem neuen Recht entsprechen.
 
-### § 57 Inkrafttreten <a id="art-57"></a>
+### § 56a[^art_56a-1] Übergangsbestimmungen betreffend Deponien Feldreben, <a id="art-56a"></a>
 
-<sup>10</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes , nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Artikel 37 des Bundesgesetzes vom 7. Oktober 1983[^art_57-1] über den Umweltschutz der Genehmigung unterliegen.[^art_57-2]
+[^art_56a-1]: Ergänzung vom 22. September 2011 (GS 37.801), in Kraft seit 1. Februar 2012.
+
+## Rothausstrasse und Margelacker, Muttenz
+
+<sup>1</sup> Der Regierungsrat ist beauftragt, im Rahmen der Umweltschutzgesetzgebung des Bundes eine unverzügliche und nachhaltige Lösung des Altlastenproblems bei den Muttenzer Deponien Feldreben, Rothausstrasse und Margelacker herbeizuführen.
+
+<sup>2</sup> Die bereits initialisierten Verhandlungen mit der Basler Chemisch-Pharmazeutischen Industrie sind beförderlich zum Abschluss zu bringen.
+
+<sup>3</sup> Verhandlungsziel muss eine Vereinbarung sein, in welcher - unter Wahrung des Bundesrechts - die Chemisch-Pharmazeutische Industrie 18
+
+a. ein klares Bekenntnis zum Trinkwasserschutz sowie zu einer möglichst hohen Beteiligung an der Finanzierung der notwendigen Untersuchungen und risikogerechten Sanierung bei den Muttenzer Deponien ablegt, und
+
+b. sich verpflichtet, einen Fonds für Härtefälle bereitzustellen zur Entlastung von Kleinen und Mittleren Unternehmen sowie von privaten Haus- und Grundeigentümern, für welche die Kosten einer notwendigen Untersuchung und einer risikogerechten Sanierung der Muttenzer Deponien zu einem Härtefall führen.
+
+### 1
+
+#### § 57 Inkrafttreten <a id="art-57"></a>
+
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes , nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Artikel 37 des Bundesgesetzes vom 7. Oktober 1983[^art_57-1] über den Umweltschutz der Genehmigung unterliegen.[^art_57-2]
 
 [^art_57-1]: SR 814.01
 [^art_57-2]: Vom Bundesrat am 24. Oktober 1991 genehmigt.
@@ -656,7 +674,7 @@ SGS-Nr. 780
 
 GS-Nr. 30.787
 
-Erlassdatum 27. Februar 1991 (Landratsprotokoll nicht elektronisch)
+Erlassdatum 27. Februar 1991
 
 In Kraft seit 1. Januar 1992
 
@@ -668,6 +686,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 22.09.2011 | 37.801 | 01.02.2012 | wg. Deponien Muttenz |
 | 21.02.2008 | 36.832 | 01.01.2009 | LRV 2007-151 |
 | 13.12.2006 | 36.89 | 01.05.2007 |
 | 21.04.2005 | 35.1088 | 01.01.2007 | Traktandum 5; LRV 2004-236 |
@@ -676,6 +695,6 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 <sup>2</sup> GS 29.276, SGS 100
 
-<sup>6</sup> GS 19.363, SGS 515 B
+<sup>5</sup> GS 19.363, SGS 515 B
 
-<sup>10</sup> Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.
+<sup>1</sup> Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.
