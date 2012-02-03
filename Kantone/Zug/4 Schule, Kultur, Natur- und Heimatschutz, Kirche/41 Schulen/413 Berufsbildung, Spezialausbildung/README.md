@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [413.13](413.13%20Schulordnung%20des%20Gewerblich-industriellen%20Bildungszentrums%E2%80%A6%20%28Schulordnung%20Bildungszentren%29.md) | Schulordnung des Gewerblich-industriellen Bildungszentrums, des Kaufmännischen Bildungszentrums und des Landwirtschaftlichen Bildungs- und Beratungszentrums | Schulordnung Bildungszentren | 2002-08-01 | 2008-12-20 ([ZG 29/223](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/465/pdf_file)) |
 | [413.14](413.14%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Wirtschaft%20%28Reglement%20HFW%29.md) | Reglement über die Höhere Fachschule für Wirtschaft | Reglement HFW | 2002-01-01 | 2011-10-15 ([ZG 31/71](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/771/pdf_file)) |
 | [413.145](413.145%20Weitergeltung%20bisherigen%20Rechts%20%E2%80%A6%20%28Pr%C3%BCfungsreglement%20HFW%2C%20Reglement%20HFW%3B%20Pr%C3%BCfungsreglement%20HFW%29.md) | Weitergeltung bisherigen Rechts: I. Reglement über die Höhere Fachschule für Wirtschaft (Reglement HFW); II. Reglement über die Diplomprüfung an der Höheren Fachschule für Wirtschaft (Prüfungsreglement HFW) | Reglement HFW; Prüfungsreglement HFW | 2002-01-01 | 2002-01-01 |
-| [413.152](413.152%20Verordnung%20%C3%BCber%20die%20Berufsschule%20f%C3%BCr%20Gesundheits-%20und%20Krankenpflege%20Zug.md) | Verordnung über die Berufsschule für Gesundheits- und Krankenpflege Zug |  | 2007-06-23 | 2007-06-23 |
 | [413.16](413.16%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Technik%20und%20Gestaltung%20%28HFTG%2C%20Reglement%20STZ%29.md) | Reglement über die Höhere Fachschule für Technik und Gestaltung (HFTG) | Reglement STZ | 2002-01-01 | 2007-09-01 ([ZG 29/64](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/306/pdf_file)) |
 | [413.18](413.18%20Kantonsratsbeschluss%20betreffend%20Beteiligung%20des%20Kantons%20am%20Weiterbildungsinstitut%20f%C3%BCr%20Energie%E2%80%A6%20%28WERZ%29.md) | Kantonsratsbeschluss betreffend Beteiligung des Kantons am Weiterbildungsinstitut für Energie- und Rohstoff-Rückgewinnung Zug (WERZ) |  | 2010-02-06 | 2010-02-06 ([ZG 30/97](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/567/pdf_file)) |
 | [413.30](413.30%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BSFV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BSFV) | Berufsfachschulvereinbarung, BSFV | 2007-08-01 | 2007-08-01 ([ZG 2026/039](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3273/pdf_file)) |
