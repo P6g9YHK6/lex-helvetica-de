@@ -3,7 +3,7 @@ canton: "LU"
 nr: "787"
 title: "Verordnung über die Schifffahrt"
 link: "https://srl.lu.ch/app/de/texts_of_law/787"
-version_date: "2011-03-01"
+version_date: "2012-02-12"
 type: "Verordnung"
 adopted: "2011-02-18"
 in_force_since: "2004-04-01"
@@ -12,26 +12,24 @@ source_format: "pdf"
 
 # Nr. 787 Verordnung über die Schifffahrt 
 
-## vom 18. Februar 2011* (Stand 1. März 2011)
+## vom 18. Februar 2011* (Stand 12. Februar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^vom_18_februar_2011_stand_1_märz_2011-1], auf Artikel 165 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung) vom 8. November 1978[^vom_18_februar_2011_stand_1_märz_2011-2], auf § 2 des Gesetzes über die Wasserrechte vom 2. März 1875[^vom_18_februar_2011_stand_1_märz_2011-3] sowie auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_18_februar_2011_stand_1_märz_2011-4] auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^vom_18_februar_2011_stand_12_februar_201-1], auf Artikel 165 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung) vom 8. November 1978[^vom_18_februar_2011_stand_12_februar_201-2], auf § 2 des Gesetzes über die Wasserrechte vom 2. März 1875[^vom_18_februar_2011_stand_12_februar_201-3] sowie auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_18_februar_2011_stand_12_februar_201-4] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_18_februar_2011_stand_1_märz_2011-1]: SR 747.201
-[^vom_18_februar_2011_stand_1_märz_2011-2]: SR 747.201.1
-[^vom_18_februar_2011_stand_1_märz_2011-3]: G VI 123 und Z III 347. § 2 des Gesetzes über die Wasserrechte vom 2. März 1875 lautet: «1 Die öffentlichen Gewässer bilden ein zur allgemeinen Benutzung bestimmtes Gemeingut. 2 Die Regelung dieser Benutzung und die Festsetzung besonderer Beschränkungen derselben stehen dem Regierungsrat zu. 3 Er erlässt zu diesem Behufe Schiffahrts- und Flussverordnungen sowie auch andere zum Schutze der öffentlichen Gewässer und ihrer Ufer erforderliche Anordnungen.» 
-[^vom_18_februar_2011_stand_1_märz_2011-4]: SRL Nr. 709a
+[^vom_18_februar_2011_stand_12_februar_201-1]: SR 747.201
+[^vom_18_februar_2011_stand_12_februar_201-2]: SR 747.201.1
+[^vom_18_februar_2011_stand_12_februar_201-3]: G VI 123 und Z III 347. § 2 des Gesetzes über die Wasserrechte vom 2. März 1875 lautet: «1 Die öffentlichen Gewässer bilden ein zur allgemeinen Benutzung bestimmtes Gemeingut. 2 Die Regelung dieser Benutzung und die Festsetzung besonderer Beschränkungen derselben stehen dem Regierungsrat zu. 3 Er erlässt zu diesem Behufe Schiffahrts- und Flussverordnungen sowie auch andere zum Schutze der öffentlichen Gewässer und ihrer Ufer erforderliche Anordnungen.» 
+[^vom_18_februar_2011_stand_12_februar_201-4]: SRL Nr. 709a
 
 ## I. Gemeinsame Bestimmungen
 
 ## 1. Zweck, Geltungsbereich und Zuständigkeit
 
-### ,
-
-#### § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
 2
 
@@ -364,7 +362,7 @@ Unterabsatz c wird aufgehoben.
 
 14
 
-c. deren Verbrennungsmotoren die Emissionsgrenzwerte gemäss Ziffer 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 1993<sup>13</sup>  nicht erfüllen, können auf dem See bleiben. Bei einem künftigen Halter-, Schiffs- oder Motorwechsel sind die Beschränkungen einzuhalten.
+c. deren Verbrennungsmotoren die Emissionsgrenzwerte gemäss Ziffer 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 1993<sup>13</sup>  nicht erfüllen, können auf dem See bleiben. Bei einem künftigen Schiffs- oder Motorwechsel sind die Beschränkungen einzuhalten. <sup>14</sup>
 
 #### § 44 <a id="art-44"></a>
 
@@ -375,3 +373,5 @@ Luzern, 18. Februar 2011
 Im Namen des Regierungsrates Der Präsident: Marcel Schwerzmann Der Staatsschreiber: Markus Hodel
 
 <sup>13</sup> <sup>SR 747.201.3</sup>
+
+<sup>14</sup> <sup>Fassung gemäss Urteil des Verwaltungsgerichtes des Kantons Luzern vom 25. November 2011 im</sup> Rahmen eines Normenkontrollverfahrens (K 2012 427 und G 2012 66), in Kraft seit dem 12. Februar 2012.
