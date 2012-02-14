@@ -4,7 +4,7 @@ nr: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 short: "Landratsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/131"
-version_date: "2011-07-01"
+version_date: "2012-02-15"
 type: "Gesetz"
 adopted: "1994-11-21"
 in_force_since: "2002-07-01"
@@ -93,7 +93,7 @@ zunehmen sind; die Ausstandspflicht gilt nicht für Wahlen in die Organe des des
 
 In der Volksabstimmung vom 12. März 1995 angenommen. GS 29.276, SGS 100 <sup>Fassung vom 5. Februar 1998 (GS 33.207), in Kraft seit 1. Juli 1998.</sup>
 
-87 - 1.9.2011 4
+89 - 1.9.2012 4
 
 ...<sup>2</sup>
 
@@ -172,7 +172,7 @@ Aufgaben übertragen.
 
 Aufgehoben durch das Schweizerische Bundesgericht am 28. April 1999 (GS 33.682), mit Wirkung ab 28. April 1999.
 
-87 - 1.9.2011 6
+89 - 1.9.2012 6
 
 | a. | es wählt den Präsidenten oder die Präsidentin und den Vizepräsidenten oder | § 18 | Spezialkommissionen |
 |---|---|---|---|
@@ -247,118 +247,118 @@ Ständige Kommissionen rinnen und Mitarbeiter der Gerichte zu ihren Sitzungen ei
 
 <sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.</sup> Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 
-87 - 1.9.2011 7 8
+89 - 1.9.2012 7 8
 
-| Bestehen Meinungsverschiedenheiten über die Pflicht zur Auskunftserteilung | a. | bei der Wahl der Büromitglieder; |
+| Bestehen Meinungsverschiedenheiten über die Pflicht zur Auskunftserteilung | § 26 | Aufgaben |
 |---|---|---|
 
-oder zur Herausgabe von Akten, so entscheidet das Büro nach Anhören des b. bei der Wahl des Präsidenten oder der Präsidentin, des Vizepräsidenten oder Regierungsrats beziehungsweise des zuständigen Gerichts. Die Anrufung des der Vizepräsidentin sowie der übrigen Mitglieder der Kommissionen. Büros steht auch den einzelnen Kommissionsmitgliedern zu.
-
-<sup>2</sup> Fraktionen, die aufgrund ihrer Mitgliederzahl keinen proportionalen Anspruch auf eine Vertretung in den einzelnen Kommissionen gemäss § 27 Absatz 1 hätten,
-
-### § 22 Regeln für die Durchführung der Kommissionssitzungen <a id="art-22"></a>
-
-erhalten insgesamt mindestens so viele Sitze in diesen Kommissionen, wie dies
-
-<sup>1</sup> Die Sitzungen der Kommissionen und deren Protokolle sind nicht öffentlich. Die ihrem proportionalen Anspruch an der Summe aller Sitze dieser Kommissionen Kommissionen können jedoch beschliessen, Anhörungen und Befragungen von entspricht. Sachverständigen, Verantwortlichen und Direktbetroffenen (Hearings) öffentlich
-
-<sup>3</sup> Der Turnus bei der Bestellung des Ratspräsidiums und des Vizepräsidiums durchzuführen. richtet sich soweit wie möglich ebenfalls nach der Stärke der Fraktionen.
-
-<sup>2</sup> Wer an Kommissionssitzungen teilnimmt, ist an das Amtsgeheimnis gebunden.
-
-<sup>3</sup> Die Kommissionsmitglieder dürfen sich in den Fraktionen unbeschränkt über die
-
-### § 28 Beiträge <a id="art-28"></a>
-
-Kommissionssitzungen äussern.
-
-<sup>1</sup> Die Fraktionen erhalten für die Erfüllung ihrer Aufgaben jährliche Beiträge.
-
-<sup>4</sup> Die Mitglieder des Regierungsrats und die Sachverständigen aus der Verwaltung
-
-<sup>2</sup> Die Beiträge bestehen aus einem festen Grundbetrag und einem Zusatzbetrag, können den Regierungsrat vollumfänglich über die Kommissionssitzungen der sich nach der Mitgliederzahl der Fraktionen bemisst. Den Zusatzbetrag informieren. erhalten auch Ratsmitglieder, die keiner Fraktion angehören.
-
-<sup>3</sup> Der Landrat regelt die Beiträge in der Geschäftsordnung.
-
-### § 23 Interkantonale Zusammenarbeit <a id="art-23"></a>
-
-Betrifft ein Geschäft interkantonale Probleme, so können die Kommissionen mit
-
-### § 29 Fraktionslose Ratsmitglieder <a id="art-29"></a>
-
-den entsprechenden Parlamentskommissionen anderer Kantone gemeinsam
-
-<sup>1</sup> Ratsmitglieder, die keiner Fraktion angehören, können für die Beratung eines beraten. Geschäfts beigezogen werden:
-
-- a. in den Kommissionen auf Beschluss des Landrats oder einer Kommission
-
-### § 24 Begleitende Beratung bei Staatsverträgen <a id="art-24"></a>
-
-und Der Landrat kann bei der Vorbereitung wichtiger Staatsverträge, die seiner b. im Büro auf dessen Beschluss. Genehmigung unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den Vertragsverhandlungen begleitend beraten (§ 64 Absatz 3 KV).
-
-<sup>2</sup> Entspringt ein Geschäft ihrer Initiative, müssen sie beigezogen werden.
-
-## III. Fraktionen IV. Parlamentsdienste
-
-### § 25 Zulassung <a id="art-25"></a>
-
-### § 30 Landeskanzlei <a id="art-30"></a>
-
-<sup>1</sup> Fraktionen sind Zusammenschlüsse von Ratsmitgliedern, die der gleichen Partei
-
-<sup>1</sup> Die Landeskanzlei steht dem Landrat und seinen Organen sowie den Ratsmitangehören oder sich als Angehörige verschiedener Parteien oder als Parteilose gliedern für Dienstleistungen zur Verfügung. Sie erfüllt insbesondere folgende auf eine parlamentarische Gemeinschaft geeinigt haben. Aufgaben:
-
-<sup>2</sup> Die Mindestgrösse einer Fraktion beträgt fünf Mitglieder. a. sie wirkt mit bei der Planung und Organisation der Ratssitzungen;
-
-- b. sie führt die Kanzleigeschäfte und das Protokoll der Sitzungen des Landrats,
-
-### § 26 <a id="art-26"></a>
-
-Aufgaben des Büros, der Ratskonferenz und der Kommissionen;
-
-| Die Fraktionen erörtern die Ratsgeschäfte und bereiten die Wahlen vor. | c. | sie beschafft Dokumente für den Landrat und seine Kommissionen sowie für |
-|---|---|---|
-
-die Fraktionen und die Ratsmitglieder;
-
-- d. sie archiviert Dokumente für den Landrat und seine Kommissionen;
+oder zur Herausgabe von Akten, so entscheidet das Büro nach Anhören des Die Fraktionen erörtern die Ratsgeschäfte und bereiten die Wahlen vor. Regierungsrats beziehungsweise des zuständigen Gerichts. Die Anrufung des Büros steht auch den einzelnen Kommissionsmitgliedern zu.
 
 ### § 27 Vertretung <a id="art-27"></a>
 
-<sup>1</sup> Die Fraktionen werden im Verhältnis zu ihrer Stärke entsprechend der Mandatsverteilung bei den Landratswahlen berücksichtigt:
+<sup>1</sup> Die Fraktionen werden im Verhältnis zu ihrer Stärke entsprechend der Man-
 
-87 - 1.9.2011 9 10
+### § 22 Regeln für die Durchführung der Kommissionssitzungen <a id="art-22"></a>
 
-| e. | sie berät die Ratsmitglieder, insbesondere den Ratspräsidenten oder die | Wird die Motion dem Regierungsrat überwiesen, so muss er die Vorlage innert |
+datsverteilung bei den Landratswahlen berücksichtigt:
+
+<sup>1</sup> Die Sitzungen der Kommissionen und deren Protokolle sind nicht öffentlich. Die a. bei der Wahl der Büromitglieder; Kommissionen können jedoch beschliessen, Anhörungen und Befragungen von b. bei der Wahl des Präsidenten oder der Präsidentin, des Vizepräsidenten oder Sachverständigen, Verantwortlichen und Direktbetroffenen (Hearings) öffentlich der Vizepräsidentin sowie der übrigen Mitglieder der Kommissionen. durchzuführen.
+
+<sup>2</sup> Fraktionen, die aufgrund ihrer Mitgliederzahl keinen proportionalen Anspruch auf
+
+<sup>2</sup> Wer an Kommissionssitzungen teilnimmt, ist an das Amtsgeheimnis gebunden. eine Vertretung in den einzelnen Kommissionen gemäss § 27 Absatz 1 hätten,
+
+<sup>3</sup> Die Kommissionsmitglieder dürfen sich in den Fraktionen unbeschränkt über die erhalten insgesamt mindestens so viele Sitze in diesen Kommissionen, wie dies Kommissionssitzungen äussern. ihrem proportionalen Anspruch an der Summe aller Sitze dieser Kommissionen
+
+<sup>4</sup> Die Mitglieder des Regierungsrats und die Sachverständigen aus der Verwaltung entspricht. können den Regierungsrat vollumfänglich über die Kommissionssitzungen
+
+<sup>3</sup> Der Turnus bei der Bestellung des Ratspräsidiums und des Vizepräsidiums informieren. richtet sich soweit wie möglich ebenfalls nach der Stärke der Fraktionen.
+
+### § 23 Interkantonale Zusammenarbeit § 28 Beiträge <a id="art-23"></a>
+
+Betrifft ein Geschäft interkantonale Probleme, so können die Kommissionen mit <sup>1</sup>  Die Fraktionen erhalten für die Erfüllung ihrer Aufgaben jährliche Beiträge. den entsprechenden Parlamentskommissionen anderer Kantone gemeinsam
+
+<sup>2</sup> Die Beiträge bestehen aus einem festen Grundbetrag und einem Zusatzbetrag, beraten. der sich nach der Mitgliederzahl der Fraktionen bemisst. Den Zusatzbetrag erhalten auch Ratsmitglieder, die keiner Fraktion angehören.
+
+### § 24 <a id="art-24"></a>
+
+Begleitende Beratung bei Staatsverträgen <sup>3</sup>  Der Landrat regelt die Beiträge in der Geschäftsordnung.
+
+<sup>1</sup> Der Landrat kann bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmigung unterliegen, Kommissionen einsetzen, die den Regierungsrat bei
+
+### § 29 Fraktionslose Ratsmitglieder <a id="art-29"></a>
+
+den Vertragsverhandlungen begleitend beraten (§ 64 Absatz 3 KV).
+
+<sup>1</sup> Ratsmitglieder, die keiner Fraktion angehören, können für die Beratung eines
+
+<sup>2</sup> Der Regierungsrat informiert die ständigen Kommissionen über sein Vorhaben, Geschäfts beigezogen werden: einen wichtigen der Genehmigung unterliegenden Staatsvertrag abzuschliessen, a. in den Kommissionen auf Beschluss des Landrats oder einer Kommission sobald er ein Verhandlungsmandat verabschiedet hat.<sup>1</sup> und
+
+- b. im Büro auf dessen Beschluss.
+
+<sup>2</sup> Entspringt ein Geschäft ihrer Initiative, müssen sie beigezogen werden.
+
+## III. Fraktionen
+
+## IV. Parlamentsdienste
+
+### § 25 Zulassung <a id="art-25"></a>
+
+<sup>1</sup> Fraktionen sind Zusammenschlüsse von Ratsmitgliedern, die der gleichen Partei
+
+### § 30 Landeskanzlei <a id="art-30"></a>
+
+angehören oder sich als Angehörige verschiedener Parteien oder als Parteilose
+
+<sup>1</sup> Die Landeskanzlei steht dem Landrat und seinen Organen sowie den Ratsmitauf eine parlamentarische Gemeinschaft geeinigt haben. gliedern für Dienstleistungen zur Verfügung. Sie erfüllt insbesondere folgende
+
+<sup>2</sup> Die Mindestgrösse einer Fraktion beträgt fünf Mitglieder. Aufgaben:
+
+- a. sie wirkt mit bei der Planung und Organisation der Ratssitzungen;
+
+Ergänzung vom 3. November 2011 (GS 37.819), in Kraft seit 15. Februar 2012.
+
+89 - 1.9.2012 9 10
+
+| b. | sie führt die Kanzleigeschäfte und das Protokoll der Sitzungen des Landrats, | c. | die Vorlage für eine andere in die Zuständigkeit des Landrates fallende |
+|---|---|---|---|
+| des Büros, der Ratskonferenz und der Kommissionen; | Massnahme oder für einen Landratsbeschluss auszuarbeiten; |
+| c. | sie beschafft Dokumente für den Landrat und seine Kommissionen sowie für | d. | einen Bericht vorzulegen. |
+
+die Fraktionen und die Ratsmitglieder;
+
+<sup>2</sup> Ratsmitglieder, Kommissionen und Fraktionen können dem Landrat Motionen d. sie archiviert Dokumente für den Landrat und seine Kommissionen; unterbreiten.
+
+| e. | sie berät die Ratsmitglieder, insbesondere den Ratspräsidenten oder die | 3 |
 |---|---|---|
-| Ratspräsidentin sowie die Kommissionspräsidenten und Kommissionspräsi- | zwei Jahren nach der Überweisung unterbreiten. Der Landrat kann die Frist |
 
-verlängern oder verkürzen.<sup>1</sup> dentinnen, in fachlichen Belangen und in Verfahrensfragen.
+Wird die Motion dem Regierungsrat überwiesen, so muss er die Vorlage innert Ratspräsidentin sowie die Kommissionspräsidenten und Kommissionspräsizwei Jahren nach der Überweisung unterbreiten. Der Landrat kann die Frist dentinnen, in fachlichen Belangen und in Verfahrensfragen. verlängern oder verkürzen.<sup>1</sup>
 
 <sup>2</sup> Der Landrat kann der Landeskanzlei weitere Aufgaben übertragen.
 
 ### § 35 Postulat <a id="art-35"></a>
 
-<sup>1</sup> Mit dem Postulat kann der Landrat:
+<sup>1</sup>
 
-### § 31 Rechtsdienst <a id="art-31"></a>
+### § 31 <a id="art-31"></a>
 
-- a. den Regierungsrat beauftragen, einen bestimmten Gegenstand zu prüfen,
+Rechtsdienst Mit dem Postulat kann der Landrat:
 
-<sup>1</sup> Der Ratspräsident oder die Ratspräsidentin, das Büro, die Ratskonferenz und ihm über die Abklärungen zu berichten und Antrag zu stellen; die Kommissionen können dem Rechtsdienst des Regierungsrats unter Mitteilung
-
-| an den Regierungsrat unmittelbar Aufträge erteilen. | b. | den Regierungsrat in seinem eigenen Kompetenzbereich zu einem bestimm- |
+| 1  Der Ratspräsident oder die Ratspräsidentin, das Büro, die Ratskonferenz und | a. | den Regierungsrat beauftragen, einen bestimmten Gegenstand zu prüfen, |
 |---|---|---|
+| die Kommissionen können dem Rechtsdienst des Regierungsrats unter Mitteilung | ihm über die Abklärungen zu berichten und Antrag zu stellen; |
 
-ten Vorgehen oder Verhalten einladen.
+an den Regierungsrat unmittelbar Aufträge erteilen. b. den Regierungsrat in seinem eigenen Kompetenzbereich zu einem bestimm-
 
-<sup>2</sup> Der Rechtsdienst stellt dem Regierungsrat Kopien seiner Berichte zu.
+<sup>2</sup> Der Rechtsdienst stellt dem Regierungsrat Kopien seiner Berichte zu. ten Vorgehen oder Verhalten einladen.
 
-<sup>2</sup> Ratsmitglieder, Kommissionen und Fraktionen können dem Landrat Postulate unterbreiten.
+<sup>2</sup> Ratsmitglieder, Kommissionen und Fraktionen können dem Landrat Postulate
 
 <sup>1</sup>
 
-### § 32 Finanzkontrolle <a id="art-32"></a>
+### § 32 <a id="art-32"></a>
+
+Finanzkontrolle unterbreiten.
 
 <sup>3</sup> Überwiesene Postulate verpflichten den Regierungsrat zur Prüfung und Die Finanzkontrolle steht dem Landrat und seinen Kommissionen gemäss den Berichterstattung innert einem Jahr. Der Landrat kann die Frist verlängern oder Bestimmungen des Finanzkontrollgesetzes zur Verfügung. verkürzen.<sup>2</sup>
 
@@ -368,11 +368,19 @@ ten Vorgehen oder Verhalten einladen.
 
 <sup>1</sup> Das Büro und die Kommissionen können auswärtigen Sachverständigen
 
-<sup>1</sup> <sup>3</sup> Mit der parlamentarischen Initiative können Ratsmitglieder ausgearbeitete selbständig Aufträge erteilen. Die Aufträge der Kommissionen bedürfen der Entwürfe einreichen Genehmigung durch das Büro. a. für den Erlass, die Änderung, Ergänzung oder Aufhebung von Verfassungs-,
+<sup>1</sup> <sup>3</sup> Mit der parlamentarischen Initiative können Ratsmitglieder ausgearbeitete selbständig Aufträge erteilen. Die Aufträge der Kommissionen bedürfen der Genehmigung durch das Büro. Entwürfe einreichen
 
-<sup>2</sup> Die mit der Auftragserteilung verbundenen Kosten gelten als endgültig bewilligt. Gesetzes- und Dekretsbestimmungen;
+| 2 | a. | für den Erlass, die Änderung, Ergänzung oder Aufhebung von Verfassungs-, |
+|---|---|---|
 
-<sup>3</sup> Soweit die auswärtigen Sachverständigen Kenntnis von Tatsachen erhalten, die b. für Beschlüsse über Kantonsreferenden und Kantonsinitiativen (Artikel 141 dem Amtsgeheimnis unterstehen, sind sie an das Amtsgeheimnis gebunden. und Artikel 160 Absatz 1 Bundesverfassung.
+Die mit der Auftragserteilung verbundenen Kosten gelten als endgültig bewilligt. Gesetzes- und Dekretsbestimmungen;
+
+<sup>3</sup> Soweit die auswärtigen Sachverständigen Kenntnis von Tatsachen erhalten, die
+
+| dem Amtsgeheimnis unterstehen, sind sie an das Amtsgeheimnis gebunden. | b. | für Beschlüsse über Kantonsreferenden und Kantonsinitiativen (Artikel 141 |
+|---|---|---|
+
+und Artikel 160 Absatz 1 Bundesverfassung.
 
 <sup>1bis</sup> Die parlamentarische Initiative muss von mindestens 12 Ratsmitgliedern unterzeichnet sein.<sup>4</sup>
 
@@ -392,25 +400,29 @@ im Einvernehmen mit dem zuständigen Direktionsvorsteher oder der zuständigen
 
 <sup>1</sup> Mit der Motion kann der Landrat den Regierungsrat beauftragen: Direktionsvorsteherin – Mitarbeiter und Mitarbeiterinnen aus der kantonalen a. eine Vorlage zur Änderung oder Ergänzung der Kantonsverfassung Verwaltung beiziehen. auszuarbeiten;
 
-b. eine Vorlage zur Änderung, Ergänzung oder zum Erlass eines Gesetzes oder
-
-### § 37 Verfahrenspostulat <a id="art-37"></a>
-
-eines Dekrets auszuarbeiten;
-
-<sup>1</sup> Verfahrenspostulate sind selbständige Anträge von Ratsmitgliedern, Kommisc. die Vorlage für eine andere in die Zuständigkeit des Landrates fallende sionen und Fraktionen, die eine Änderung der Geschäftsordnung oder die Massnahme oder für einen Landratsbeschluss auszuarbeiten; Durchführung einer die inneren Angelegenheiten des Landrats betreffenden d. einen Bericht vorzulegen. Massnahme bezwecken.
-
-<sup>2</sup> Ratsmitglieder, Kommissionen und Fraktionen können dem Landrat Motionen unterbreiten.
+b. eine Vorlage zur Änderung, Ergänzung oder zum Erlass eines Gesetzes oder eines Dekrets auszuarbeiten;
 
 <sup>1</sup> <sup>Fassung vom 20. September 2001 (GS 34.328), in Kraft seit 1. Januar 2002.</sup>
 
 <sup>2</sup> <sup>Fassung vom 20. September 2001 (GS 34.328), in Kraft seit 1. Januar 2002.</sup> Fassung vom 7. Februar 2002 (GS 34.514), in Kraft seit 1. Juli 2002. Fassung vom 10. Dezember 2008 (GS 36.1124), in Kraft seit 1. Juli 2009. <sup>Ergänzung vom 7. Februar 2002 (GS 34.514), in Kraft seit 1. Juli 2002.</sup>
 
-87 - 1.9.2011 11 12
+89 - 1.9.2012 11 12
 
-Der Landrat überweist Verfahrenspostulate an das Büro oder an eine Kom- Die Vorlagen bestehen aus dem Antrag und dem ihn begründenden schriftlichen mission. Das Büro oder die Kommission ist verpflichtet, dem Landrat innert drei Bericht. Monaten seit der Überweisung entweder die verlangte Vorlage zu unterbreiten oder Bericht zu erstatten.
+### § 37 Verfahrenspostulat II. Vorlagen <a id="art-37"></a>
 
-<sup>1</sup>
+<sup>1</sup> Verfahrenspostulate sind selbständige Anträge von Ratsmitgliedern, Kommis-
+
+| sionen und Fraktionen, die eine Änderung der Geschäftsordnung oder die | § 42 | Form |
+|---|---|---|
+| Durchführung einer die inneren Angelegenheiten des Landrats betreffenden | 1 |
+
+Der Regierungsrat, das Kantonsgericht, das Büro und die Kommissionen Massnahme bezwecken. unterbreiten dem Landrat die Geschäfte in Form von Vorlagen oder Berichten.<sup>1</sup>
+
+<sup>2</sup> Der Landrat überweist Verfahrenspostulate an das Büro oder an eine Kom-
+
+<sup>2</sup> Die Vorlagen bestehen aus dem Antrag und dem ihn begründenden schriftlichen mission. Das Büro oder die Kommission ist verpflichtet, dem Landrat innert drei Bericht. Monaten seit der Überweisung entweder die verlangte Vorlage zu unterbreiten oder Bericht zu erstatten.
+
+<sup>2</sup>
 
 ### § 43 Rückzug <a id="art-43"></a>
 
@@ -424,9 +436,7 @@ den Ratsmitgliedern zugestellt worden sind, nur mit Zustimmung des Büros
 
 <sup>2</sup> Der Regierungsrat beantwortet die Interpellation in der Regel mündlich an einer
 
-<sup>2</sup>
-
-## III. Regierungsplanung und Berichtswesen
+## III. <sup>3</sup> Regierungsplanung und Berichtswesen
 
 der folgenden Landratssitzungen. Er kann die Antwort auch schriftlich erteilen.
 
@@ -448,278 +458,296 @@ der folgenden Landratssitzungen. Er kann die Antwort auch schriftlich erteilen.
 
 ### § 40 Fragestunde <a id="art-40"></a>
 
-<sup>3</sup> <sup>3</sup> Das Regierungsprogramm enthält: Der Regierungsrat beantwortet in der Fragestunde kurze schriftliche Fragen von a. die übergeordneten Zielsetzungen und strategischen Schwerpunkte der Ratsmitgliedern aus dem Bereich der kantonalen Politik. Eine Diskussion findet regierungsrätlichen Politik der nächsten vier Jahre; nicht statt. b. die wichtigsten Massnahmen und Projekte der Direktionen zur Umsetzung der Schwerpunkte;
+<sup>3</sup> <sup>4</sup> Das Regierungsprogramm enthält: Der Regierungsrat beantwortet in der Fragestunde kurze schriftliche Fragen von a. die übergeordneten Zielsetzungen und strategischen Schwerpunkte der Ratsmitgliedern aus dem Bereich der kantonalen Politik. Eine Diskussion findet regierungsrätlichen Politik der nächsten vier Jahre; nicht statt.
+
+- b. die wichtigsten Massnahmen und Projekte der Direktionen zur Umsetzung der Schwerpunkte;
 
 ### § 41 Schriftliche Anfrage <a id="art-41"></a>
 
 - c. den Finanzplan für die Amtsperiode.
 
-<sup>1</sup> Ratsmitglieder, Kommissionen und Fraktionen können dem Regierungsrat
-
-<sup>4</sup> Für die Auflistung der wichtigsten Massnahmen und Projekte der Direktionen schriftliche Anfragen aus dem Bereich der kantonalen Politik unterbreiten. wird ein durchgängiges Nummerierungssystem angewendet.<sup>4</sup>
+<sup>1</sup> Ratsmitglieder, Kommissionen und Fraktionen können dem Regierungsrat schriftliche Anfragen aus dem Bereich der kantonalen Politik unterbreiten. <sup>4</sup>  Für die Auflistung der wichtigsten Massnahmen und Projekte der Direktionen wird ein durchgängiges Nummerierungssystem angewendet.<sup>5</sup>
 
 <sup>2</sup> Die Kommissionen können dem Kantonsgericht schriftliche Anfragen aus dem Bereich der Justizverwaltung unterbreiten.<sup>1</sup>
 
-### § 45 Jahresprogramm <a id="art-45"></a>
+| 3  Der Regierungsrat beziehungsweise das zuständige Gericht beantwortet die | § 45 | Jahresprogramm |
+|---|---|---|
 
-<sup>3</sup> Der Regierungsrat beziehungsweise das zuständige Gericht beantwortet die
+Anfragen innert drei Monaten schriftlich. Eine Diskussion findet nicht statt.
 
-<sup>1</sup> Anfragen innert drei Monaten schriftlich. Eine Diskussion findet nicht statt. Der Regierungsrat unterbreitet dem Landrat für jedes Kalenderjahr seine Vorhaben und Ziele und berichtet dabei namentlich über beabsichtigte Gesetzgebungsarbeiten, Planungen und Vertragsverhandlungen.
+<sup>1</sup> Der Regierungsrat unterbreitet dem Landrat für jedes Kalenderjahr seine
+
+<sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.</sup>
+
+<sup>2</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.</sup>
+
+<sup>3</sup> <sup>Fassung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011.</sup> Fassung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011. Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. <sup>Ergänzung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011.</sup>
+
+89 - 1.9.2012 13 14
+
+Vorhaben und Ziele und berichtet dabei namentlich über beabsichtigte Gesetz- Die Kommission oder das Büro gibt dem Landrat von diesen Fällen (Absätze 1, gebungsarbeiten, Planungen und Vertragsverhandlungen. 3 und 4) Kenntnis.
 
 <sup>2</sup> Der Landrat nimmt vom Jahresprogramm Kenntnis (§ 65 Absatz 3 KV).
 
-## II. Vorlagen
+### § 46 Amtsbericht E. Sitzungen des Landrats <a id="art-46"></a>
 
-### § 42 Form § 46 Amtsbericht <a id="art-42"></a>
+<sup>1</sup> Der Regierungsrat, die Gerichte, der Ombudsman und die selbständigen Verwaltungsbetriebe berichten dem Landrat jährlich im Amtsbericht über ihre
 
-<sup>1</sup> Der Regierungsrat, das Kantonsgericht, das Büro und die Kommissionen <sup>1</sup>  Der Regierungsrat, die Gerichte, der Ombudsman und die selbständigen unterbreiten dem Landrat die Geschäfte in Form von Vorlagen oder Berichten.<sup>2</sup>
-
-<sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.</sup>
-
-<sup>2</sup> <sup>Fassung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011.</sup> Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. <sup>Fassung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011.</sup> Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. <sup>Ergänzung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011.</sup>
-
-87 - 1.9.2011 13 14
-
-| Verwaltungsbetriebe berichten dem Landrat jährlich im Amtsbericht über ihre | E. | Sitzungen des Landrats |
-|---|---|---|
+## I. Einberufung und Verhandlungsfähigkeit
 
 Tätigkeit.
 
-| 2  Der Landrat genehmigt die Amtsberichte (§ 67 Absatz 1 Buchstabe a KV). | I. | Einberufung und Verhandlungsfähigkeit |
-|---|---|---|
+<sup>2</sup> Der Landrat genehmigt die Amtsberichte (§ 67 Absatz 1 Buchstabe a KV).
+
+### § 49 Einberufung <a id="art-49"></a>
 
 <sup>3</sup> Der Amtsbericht des Regierungsrates gibt Auskunft über die Umsetzung der
 
-| jährlichen Ziele und Hauptaufgaben aus dem Jahresprogramm in der Jahres- | § 49 | Einberufung |
-|---|---|---|
+<sup>1</sup> Der Landrat versammelt sich zu ordentlichen Sitzungen auf eigenen Beschluss jährlichen Ziele und Hauptaufgaben aus dem Jahresprogramm in der Jahres- oder auf Beschluss des Büros. planung.<sup>1</sup>
 
-planung.<sup>1</sup>
+<sup>2</sup> Der Landrat tritt zu ausserordentlichen Sitzungen zusammen, wenn dies dreissig
 
-<sup>1</sup> Der Landrat versammelt sich zu ordentlichen Sitzungen auf eigenen Beschluss
+<sup>4</sup> Der Amtsbericht über das letzte Jahr in der Amtsperiode gibt zusätzlich Auskunft Ratsmitglieder oder der Regierungsrat unter Angabe der zu behandelnden über die Umsetzung des Regierungsprogramms und des Finanzplans.<sup>2</sup> Geschäfte verlangen.
 
-<sup>4</sup> Der Amtsbericht über das letzte Jahr in der Amtsperiode gibt zusätzlich Auskunft oder auf Beschluss des Büros. über die Umsetzung des Regierungsprogramms und des Finanzplans.<sup>2</sup>
+### § 50 Verhandlungsfähigkeit IV. Petitionen <a id="art-50"></a>
 
-<sup>2</sup> Der Landrat tritt zu ausserordentlichen Sitzungen zusammen, wenn dies dreissig Ratsmitglieder oder der Regierungsrat unter Angabe der zu behandelnden Geschäfte verlangen.
-
-## IV. Petitionen
-
-### § 50 Verhandlungsfähigkeit <a id="art-50"></a>
-
-Damit der Landrat gültig beraten und beschliessen kann, muss die Mehrheit der
+Damit der Landrat gültig beraten und beschliessen kann, muss die Mehrheit der Ratsmitglieder anwesend sein.
 
 ### § 47 Begriff <a id="art-47"></a>
 
-Ratsmitglieder anwesend sein. Als Petition wird die Eingabe von Behörden oder Privatpersonen an den Landrat behandelt, die bestimmte Begehren, Bitten, Anregungen oder Beanstandungen enthält und keine besondere Rechtsform aufweist.
+Als Petition wird die Eingabe von Behörden oder Privatpersonen an den Landrat behandelt, die bestimmte Begehren, Bitten, Anregungen oder Beanstandungen
 
 ## II. Sitzungsordnung
 
-### § 48 Weiterleitung oder Beantwortung von Petitionen durch die <a id="art-48"></a>
+enthält und keine besondere Rechtsform aufweist.
 
-### § 51 Sanktionen gegenüber Ratsmitgliedern zuständige Kommission oder das Büro <a id="art-51"></a>
+### § 51 Sanktionen gegenüber Ratsmitgliedern <a id="art-51"></a>
+
+### § 48 Weiterleitung oder Beantwortung von Petitionen durch die <a id="art-48"></a>
 
 <sup>1</sup> Der Ratspräsident oder die Ratspräsidentin ermahnt Ratsmitglieder, welche die
 
-<sup>1</sup> Die zuständige Kommission (im folgenden: Kommission) oder das Büro kann Beratungen stören oder auf andere Weise gegen dieses Gesetz oder die Petitionen, deren Behandlung nicht in die Kompetenz des Landrates fällt, an die Geschäftsordnung verstossen. zuständige Behörde weiterleiten.
+## zuständige Kommission oder das Büro
 
-<sup>2</sup> In schweren Fällen oder bei fortgesetzten Verstössen ist der Ratspräsident oder
+Beratungen stören oder auf andere Weise gegen dieses Gesetz oder die
 
-<sup>2</sup> Der Kommissionspräsident oder die Kommissionspräsidentin entscheidet im die Ratspräsidentin befugt: Sinne einer vorsorglichen Massnahme über den vorläufigen Strafantritt oder die a. dem Ratsmitglied einen Verweis zu erteilen; vorläufige Strafentlassung: b. das Ratsmitglied von der laufenden Landratssitzung auszuschliessen. a. bei Gesuchen um teilweisen oder vollständigen Erlass einer unbedingten
+<sup>1</sup> Die zuständige Kommission (im folgenden: Kommission) oder das Büro kann Geschäftsordnung verstossen. Petitionen, deren Behandlung nicht in die Kompetenz des Landrates fällt, an die
 
-<sup>3</sup> Freiheitsstrafe; In wiederholten, schweren Fällen ist das Büro befugt, Ratsmitglieder von weiteren Landratssitzungen auszuschliessen. b. bei Gesuchen um Umwandlung einer unbedingten in eine bedingte Gefäng-
+<sup>2</sup> In schweren Fällen oder bei fortgesetzten Verstössen ist der Ratspräsident oder zuständige Behörde weiterleiten. die Ratspräsidentin befugt:
 
-<sup>4</sup> nisstrafe. Diese Bestimmung gilt sinngemäss auch für die Sitzungen des Büros, der Ratskonferenz und der Kommissionen.
+<sup>2</sup> Der Kommissionspräsident oder die Kommissionspräsidentin entscheidet im a. dem Ratsmitglied einen Verweis zu erteilen; Sinne einer vorsorglichen Massnahme über den vorläufigen Strafantritt oder die b. das Ratsmitglied von der laufenden Landratssitzung auszuschliessen. vorläufige Strafentlassung:
 
-<sup>3</sup> Die Kommission oder das Büro kann Petitionen mit offensichtlich abwegigem Inhalt abschliessend beantworten.
+<sup>3</sup> In wiederholten, schweren Fällen ist das Büro befugt, Ratsmitglieder von a. bei Gesuchen um teilweisen oder vollständigen Erlass einer unbedingten weiteren Landratssitzungen auszuschliessen. Freiheitsstrafe;
+
+<sup>4</sup> Diese Bestimmung gilt sinngemäss auch für die Sitzungen des Büros, der b. bei Gesuchen um Umwandlung einer unbedingten in eine bedingte Gefäng- Ratskonferenz und der Kommissionen. nisstrafe.
+
+<sup>3</sup> Die Kommission oder das Büro kann Petitionen mit offensichtlich abwegigem
 
 ### § 52 Teilnahme des Regierungsrats <a id="art-52"></a>
 
-<sup>4</sup> Die Kommission oder das Büro kann bestimmte Petitionen unter Benach-
+Inhalt abschliessend beantworten.
 
-<sup>1</sup> richtigung des Petenten oder der Petentin unmittelbar dem Ombudsman unter- Der Regierungsrat nimmt an den Sitzungen des Landrats von Amtes wegen teil. breiten. Regierungsräte und Regierungsrätinnen, die verhindert sind, entschuldigen sich
+<sup>1</sup> Der Regierungsrat nimmt an den Sitzungen des Landrats von Amtes wegen teil.
 
-<sup>5</sup> vor Beginn der Sitzung beim Ratspräsidenten oder bei der Ratspräsidentin. Die Kommission oder das Büro gibt dem Landrat von diesen Fällen (Absätze 1, 3 und 4) Kenntnis. <sup>2</sup>  Die Mitglieder des Regierungsrats haben beratende Stimme und das Recht, Anträge zu stellen.
+<sup>4</sup> Die Kommission oder das Büro kann bestimmte Petitionen unter Benach- Regierungsräte und Regierungsrätinnen, die verhindert sind, entschuldigen sich richtigung des Petenten oder der Petentin unmittelbar dem Ombudsman untervor Beginn der Sitzung beim Ratspräsidenten oder bei der Ratspräsidentin. breiten.
 
-### § 53 Beizug von Sachverständigen aus der Verwaltung durch den Regierungsrat <a id="art-53"></a>
+<sup>2</sup> Die Mitglieder des Regierungsrats haben beratende Stimme und das Recht, Anträge zu stellen. Ergänzung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011. Ergänzung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011.
 
-<sup>1</sup> Der Regierungsrat kann zu den Sitzungen des Landrats Sachverständige aus Ergänzung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011. der Verwaltung beiziehen. Ergänzung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011.
+89 - 1.9.2012 15 16
 
-87 - 1.9.2011 15 16
+### § 53 <a id="art-53"></a>
 
-| Diese dürfen das Wort nur ergreifen, wenn es vom Regierungsrat beantragt und | § 58 | Wahlen |
-|---|---|---|
-| vom Landrat bewilligt wird. | 1 |
+Beizug von Sachverständigen aus der Verwaltung durch den Sofern vom Gesetz nicht anders bestimmt, ist für die Berechnung des Mehrs das Regierungsrat absolute Mehr der Stimmenden massgebend.
 
-Wahlen erfolgen schriftlich und geheim, soweit nicht das Büro Wahlbehörde ist.
+<sup>1</sup> Der Regierungsrat kann zu den Sitzungen des Landrats Sachverständige aus der Verwaltung beiziehen.
 
-<sup>2</sup> Entspricht die Zahl der Vorgeschlagenen der Zahl der zu Wählenden, so kann
+### § 58 Wahlen <a id="art-58"></a>
+
+<sup>2</sup> Diese dürfen das Wort nur ergreifen, wenn es vom Regierungsrat beantragt und
+
+<sup>1</sup> Wahlen erfolgen schriftlich und geheim, soweit nicht das Büro Wahlbehörde ist. vom Landrat bewilligt wird.
+
+<sup>2</sup> Entspricht die Zahl der Vorgeschlagenen der Zahl der zu Wählenden, so kann der Landrat Stille Wahl beschliessen. In diesem Fall erklärt der Ratspräsident
 
 <sup>1</sup>
 
-### § 54 <a id="art-54"></a>
+### § 54 Teilnahme von Gerichtspräsidenten und <a id="art-54"></a>
 
-Teilnahme von Gerichtspräsidenten und der Landrat Stille Wahl beschliessen. In diesem Fall erklärt der Ratspräsident Gerichtspräsidentinnen oder die Ratspräsidentin die Vorgeschlagenen für gewählt.
+oder die Ratspräsidentin die Vorgeschlagenen für gewählt.
 
-<sup>1</sup> <sup>3</sup> Der Präsident oder die Präsidentin des Kantonsgerichts nimmt von Amtes Stille Wahl ist ausgeschlossen bei der Bestellung des Ratspräsidiums und des wegen an den Sitzungen des Landrates zum Voranschlag, zur Rechnung und Vizepräsidiums: zum Amtsbericht der Gerichte teil. a. des Landrats;
+## Gerichtspräsidentinnen
 
-<sup>2</sup> Die Ratskonferenz kann die Abteilungspräsidenten und -präsidentinnen des b. des Regierungsrats. Kantonsgerichts für die Beratung von Justizgeschäften zu den Landratssitzungen
+<sup>3</sup> Stille Wahl ist ausgeschlossen bei der Bestellung des Ratspräsidiums und des
 
-<sup>4</sup> Für die Wahlen gilt im ersten Wahlgang das absolute Mehr der gültigen Stimmen beiziehen. und in jedem weiteren Wahlgang das relative Mehr.
+<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsgerichts nimmt von Amtes Vizepräsidiums: wegen an den Sitzungen des Landrates zum Voranschlag, zur Rechnung und a. des Landrats; zum Amtsbericht der Gerichte teil. b. des Regierungsrats.
+
+<sup>2</sup> Die Ratskonferenz kann die Abteilungspräsidenten und -präsidentinnen des
+
+<sup>4</sup> Für die Wahlen gilt im ersten Wahlgang das absolute Mehr der gültigen Stimmen Kantonsgerichts für die Beratung von Justizgeschäften zu den Landratssitzungen und in jedem weiteren Wahlgang das relative Mehr. beiziehen.
 
 <sup>3</sup> Die Gerichtspräsidenten und -präsidentinnen haben beratende Stimme und das Recht, Anträge zu stellen.
 
-## F. Publikation
-
-### § 55 Öffentlichkeit <a id="art-55"></a>
+### § 55 Öffentlichkeit F. Publikation <a id="art-55"></a>
 
 <sup>1</sup> Die Verhandlungen des Landrats sind öffentlich (§ 55 Absatz 1 KV).
 
-### § 59 Publikationspflichtige Landratsbeschlüsse <a id="art-59"></a>
+| 2  Der Landrat kann zur Wahrung schützenswerter Interessen die Öffentlichkeit für | § 59 | Publikationspflichtige Landratsbeschlüsse |
+|---|---|---|
+| die Behandlung eines bestimmten Geschäfts ausschliessen. | 1 |
 
-<sup>2</sup> Der Landrat kann zur Wahrung schützenswerter Interessen die Öffentlichkeit für
+In die chronologische Gesetzessammlung (GS) und in die systematische
 
-<sup>1</sup> In die chronologische Gesetzessammlung (GS) und in die systematische die Behandlung eines bestimmten Geschäfts ausschliessen. Gesetzessammlung (SGS) sind aufzunehmen:
+<sup>3</sup> Den Zuhörern und Zuhörerinnen steht die Tribüne im Landratssaal offen. Gesetzessammlung (SGS) sind aufzunehmen:
 
-<sup>3</sup> Den Zuhörern und Zuhörerinnen steht die Tribüne im Landratssaal offen. a. die Verfassung und die Verfassungsänderungen,
+| 4 | a. | die Verfassung und die Verfassungsänderungen, |
+|---|---|---|
 
-<sup>4</sup> Wer die Verhandlungen stört, kann nach vorheriger Ermahnung auf Anweisung b. die Gesetze und die Gesetzesänderungen, des Ratspräsidenten oder der Ratspräsidentin von den Weibeln weggewiesen c. die Staatsverträge und die Staatsvertragsänderungen, oder von der Polizei weggeführt werden. d. die Dekrete und die Dekretsänderungen.
+Wer die Verhandlungen stört, kann nach vorheriger Ermahnung auf Anweisung des Ratspräsidenten oder der Ratspräsidentin von den Weibeln weggewiesen b. die Gesetze und die Gesetzesänderungen, oder von der Polizei weggeführt werden. c. die Staatsverträge und die Staatsvertragsänderungen,
 
-<sup>2</sup> Folgende Beschlüsse des Landrates sind im kantonalen Amtsblatt zu publizie-
+- d. die Dekrete und die Dekretsänderungen.
 
 ### § 56 Berichterstattung von Presse, Radio und Fernsehen <a id="art-56"></a>
 
-ren:
+<sup>2</sup> Folgende Beschlüsse des Landrates sind im kantonalen Amtsblatt zu publizie-
 
-<sup>1</sup> Die Vertreter und Vertreterinnen der Medien erhalten grundsätzlich jene a. Wahlen; Unterlagen, die auch den Ratsmitgliedern zugestellt werden. Das Büro regelt die
+<sup>1</sup> Die Vertreter und Vertreterinnen der Medien erhalten grundsätzlich jene ren: Unterlagen, die auch den Ratsmitgliedern zugestellt werden. Das Büro regelt die a. Wahlen; Ausnahmen. b. Ausgabenbeschlüsse und Planungsbeschlüsse, soweit sie der fakultativen
 
-| Ausnahmen. | b. | Ausgabenbeschlüsse und Planungsbeschlüsse, soweit sie der fakultativen |
-|---|---|---|
-| 2 | Volksabstimmung unterstellt sind (§ 31 Absatz 1 KV); |
+<sup>2</sup> Bild- und Tonaufnahmen während der Landratssitzungen sind unter Vorbehalt Volksabstimmung unterstellt sind (§ 31 Absatz 1 KV); von § 55 Absatz 2 dieses Gesetzes gestattet. Der Ratsbetrieb darf dadurch nicht c. Resolutionen; gestört werden.
 
-Bild- und Tonaufnahmen während der Landratssitzungen sind unter Vorbehalt
+- d. Beschlüsse über die Gültigkeit oder Ungültigkeit von Volksinitiativen.
 
-| von § 55 Absatz 2 dieses Gesetzes gestattet. Der Ratsbetrieb darf dadurch nicht | c. | Resolutionen; |
-|---|---|---|
-
-gestört werden. d. Beschlüsse über die Gültigkeit oder Ungültigkeit von Volksinitiativen.
-
-<sup>3</sup> Der Landrat kann die Publikation weiterer Beschlüsse von grosser Tragweite im kantonalen Amtsblatt anordnen.
+<sup>3</sup> Der Landrat kann die Publikation weiterer Beschlüsse von grosser Tragweite im
 
 ## III. Abstimmungen und Wahlen
 
-### § 57 Abstimmungsregeln G. Parlamentarische Oberaufsicht <a id="art-57"></a>
+kantonalen Amtsblatt anordnen.
+
+### § 57 Abstimmungsregeln <a id="art-57"></a>
 
 <sup>1</sup> Der Landrat stimmt offen ab. Mindestens zwölf Ratsmitglieder können schriftlich eine namentliche Abstimmung verlangen.
 
-## I. Organe der Oberaufsicht
-
-<sup>2</sup> Sofern vom Gesetz nicht anders bestimmt, ist für die Berechnung des Mehrs das absolute Mehr der Stimmenden massgebend.
-
-### § 60 Organe der Oberaufsicht <a id="art-60"></a>
-
-Organe der Oberaufsicht sind:
-
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 
-87 - 1.9.2011 17 18
+89 - 1.9.2012 17 18
 
-| a. | die Geschäftsprüfungskommission; | b. | die Staatsrechnung im Jahresbericht des Regierungsrates; |
+## G. Parlamentarische Oberaufsicht § 62 Finanzkommission
+
+<sup>1</sup> Die Finanzkommission behandelt zuhanden des Landrates:
+
+| I. | Organe der Oberaufsicht | a. 1 | das Jahresprogramm und den Voranschlag in der Jahresplanung des |
 |---|---|---|---|
-| b. | die Finanzkommission; | c. | den Finanzplan; |
-| c. | andere Kommissionen, soweit ihnen der Landrat oberaufsichtsrechtliche | d. | das Investitionsprogramm; |
 
-Aufgaben überträgt; e. alle Vorlagen, die Beiträge an öffentliche und private Unternehmen und
+Regierungsrates;
 
-| d. | die Parlamentarischen Untersuchungskommissionen. | Institutionen vorsehen oder Kreditbegehren enthalten, soweit sie durch die |
+### § 60 Organe der Oberaufsicht <sup>2</sup> <a id="art-60"></a>
+
+- b. die Staatsrechnung im Jahresbericht des Regierungsrates;
+
+| Organe der Oberaufsicht sind: | c. | den Finanzplan; |
 |---|---|---|
+| a. | die Geschäftsprüfungskommission; | d. | das Investitionsprogramm; |
+| b. | die Finanzkommission; | e. | alle Vorlagen, die Beiträge an öffentliche und private Unternehmen und |
+| c. | andere Kommissionen, soweit ihnen der Landrat oberaufsichtsrechtliche | Institutionen vorsehen oder Kreditbegehren enthalten, soweit sie durch die |
 
-Geschäftsordnung nicht ständigen Kommissionen zugewiesen werden.
+Geschäftsordnung nicht ständigen Kommissionen zugewiesen werden. Aufgaben überträgt;
 
-<sup>2</sup> Die Finanzkommission überwacht den gesamten Finanzhaushalt, insbesondere:
-
-- a. den Vollzug der Ausgaben,
+| d. | die Parlamentarischen Untersuchungskommissionen. | 2  Die Finanzkommission überwacht den gesamten Finanzhaushalt, insbesondere: |
+|---|---|---|
+| a. | den Vollzug der Ausgaben, |
+| b. | die Verwaltung des Staatsvermögens, |
+| c. | die Aufnahme der Staatsanleihen, |
 
 ## II. Geschäftsprüfungskommission, Finanzkommission und andere
 
-| Kommissionen | b. | die Verwaltung des Staatsvermögens, |
+| Kommissionen | d. | die Liquiditätsplanung. |
 |---|---|---|
-| c. | die Aufnahme der Staatsanleihen, |
-
-### § 61 Geschäftsprüfungskommission <a id="art-61"></a>
-
-- d. die Liquiditätsplanung.
-
-<sup>1</sup> Der Geschäftsprüfungskommission obliegen folgende Aufgaben:
 
 <sup>3</sup> Der Landrat kann der Finanzkommission weitere Aufgaben übertragen.
 
+### § 61 Geschäftsprüfungskommission <a id="art-61"></a>
+
+<sup>4</sup> Die Finanzkommission kann jederzeit von allen Behörden und Amtsstellen
+
+<sup>1</sup> Der Geschäftsprüfungskommission obliegen folgende Aufgaben: Auskünfte und Einsicht in die Akten verlangen.
+
 <sup>1</sup> a. sie kontrolliert die kantonale Verwaltung, die Gerichte unter Vorbehalt der
 
-<sup>4</sup> Die Finanzkommission kann jederzeit von allen Behörden und Amtsstellen Rechtsprechung, die selbständigen kantonalen und interkantonalen Auskünfte und Einsicht in die Akten verlangen. Verwaltungsbetriebe sowie den Ombudsman im Rahmen der parlamentari-
-
-<sup>5</sup> Der Landrat legt die Mitgliederzahl in der Geschäftsordnung fest. schen Oberaufsicht;
-
-<sup>2</sup> b. sie prüft den Amtsbericht im Rahmen des Jahresberichts des Regierungs-
+<sup>5</sup> Der Landrat legt die Mitgliederzahl in der Geschäftsordnung fest. Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie den Ombudsman im Rahmen der parlamentari-
 
 ### § 63 Andere Kommissionen <a id="art-63"></a>
 
-rates sowie die Amtsberichte der kantonalen Gerichte und der selbständigen
+schen Oberaufsicht;
 
-<sup>1</sup> Der Landrat kann im Einzelfall und nach Anhören der Geschäftsprüfungs- Verwaltungsbetriebe, erstattet dem Landrat Bericht und stellt ihm Antrag über kommission anderen Kommissionen oberaufsichtsrechtliche Untersuchungen die Genehmigung. übertragen. c. sie führt Untersuchungen durch und berichtet dem Landrat über ihre
+<sup>1</sup> Der Landrat kann im Einzelfall und nach Anhören der Geschäftsprüfungs-
 
-<sup>2</sup> Feststellungen; Er umschreibt im Beschluss Inhalt und Zielsetzung des Auftrags sowie die Befugnisse der Kommission. d. sie übt, in Absprache und Zusammenarbeit mit den ständigen Kommissionen, die Oberaufsicht über die Wirkungskontrolle im Bereich der kantonalen Gesetzgebung aus.
+<sup>2</sup> b. sie prüft den Amtsbericht im Rahmen des Jahresberichts des Regierungskommission anderen Kommissionen oberaufsichtsrechtliche Untersuchungen rates sowie die Amtsberichte der kantonalen Gerichte und der selbständigen übertragen. Verwaltungsbetriebe, erstattet dem Landrat Bericht und stellt ihm Antrag über
 
-| 2  Der Landrat kann der Geschäftsprüfungskommission weitere Aufgaben über- | III. | Parlamentarische Untersuchungskommissionen (PUK) |
+<sup>2</sup> Er umschreibt im Beschluss Inhalt und Zielsetzung des Auftrags sowie die die Genehmigung. Befugnisse der Kommission. c. sie führt Untersuchungen durch und berichtet dem Landrat über ihre Feststellungen;
+
+d. sie übt, in Absprache und Zusammenarbeit mit den ständigen Kommissionen,
+
+| die Oberaufsicht über die Wirkungskontrolle im Bereich der kantonalen | III. | Parlamentarische Untersuchungskommissionen (PUK) |
 |---|---|---|
 
-tragen.
+Gesetzgebung aus.
 
-| 3  Die Geschäftsprüfungskommission kann vom Regierungsrat, vom Ombudsman | § 64 | Grundsätzliche Bestimmungen zur PUK |
+| 2 | § 64 | Grundsätzliche Bestimmungen zur PUK |
 |---|---|---|
 
-und vom Kantonsgericht besondere Berichte anfordern.<sup>3</sup>
+Der Landrat kann der Geschäftsprüfungskommission weitere Aufgaben übertragen. <sup>1</sup>  Der Landrat kann im Rahmen seines Oberaufsichtsrechts für die Abklärung
 
-<sup>1</sup> Der Landrat kann im Rahmen seines Oberaufsichtsrechts für die Abklärung
+<sup>3</sup> spezieller Vorkommnisse nach Anhören des Regierungsrats beziehungsweise des Die Geschäftsprüfungskommission kann vom Regierungsrat, vom Ombudsman Kantonsgerichts und der Geschäftsprüfungskommission:<sup>3</sup> und vom Kantonsgericht besondere Berichte anfordern.<sup>3</sup>
 
-<sup>4</sup> spezieller Vorkommnisse nach Anhören des Regierungsrats beziehungsweise des Die Geschäftsprüfungskommission kann jederzeit von allen Behörden und Kantonsgerichts und der Geschäftsprüfungskommission:<sup>2</sup> Amtsstellen Auskünfte und Einsicht in die Akten verlangen.
-
-| 5  Der Landrat legt die Mitgliederzahl in der Geschäftsordnung fest. | a. | parlamentarische Untersuchungskommissionen (PUK) einsetzen; |
+| 4 | a. | parlamentarische Untersuchungskommissionen (PUK) einsetzen; |
 |---|---|---|
-| b. | die Geschäftsprüfungskommission mit den Befugnissen der PUK ausstatten. |
+
+Die Geschäftsprüfungskommission kann jederzeit von allen Behörden und
+
+| Amtsstellen Auskünfte und Einsicht in die Akten verlangen. | b. | die Geschäftsprüfungskommission mit den Befugnissen der PUK ausstatten. |
+|---|---|---|
+
+<sup>5</sup> Der Landrat legt die Mitgliederzahl in der Geschäftsordnung fest.
+
+<sup>2</sup> Die PUK kann:
+
+| 1 | Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. | 1 | Fassung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011. |
+|---|---|---|---|
+| Fassung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011. | Fassung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011. |
+| Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. | Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. |
+
+89 - 1.9.2012 19 20
+
+| a. | mündliche oder schriftliche Auskünfte von den Behörden, den Behördemit- | Amtsgeheimnisse des Bundes auszusagen hätten, deren Bewahrung ihnen zur |
+|---|---|---|
+| gliedern, den Mitarbeitern und Mitarbeiterinnen der kantonalen Verwaltung | Pflicht gemacht worden ist. |
+
+und der Gerichte sowie von Privatpersonen einholen;
+
+<sup>1</sup>
+
+| b. | vom Regierungsrat, vom Kantonsgericht sowie vom Ombudsman die | 1 |
+|---|---|---|
 
 ### 2
 
-#### § 62 Finanzkommission <sup>2</sup> <a id="art-62"></a>
+#### § 67 Beizug von Sachverständigen und Durchführung des <a id="art-67"></a>
 
-Die PUK kann:
+Herausgabe sämtlicher Akten verlangen;
 
-<sup>1</sup> Die Finanzkommission behandelt zuhanden des Landrates: a. mündliche oder schriftliche Auskünfte von den Behörden, den Behördemit-
+## Augenscheins
 
-<sup>4</sup> gliedern, den Mitarbeitern und Mitarbeiterinnen der kantonalen Verwaltung a. das Jahresprogramm und den Voranschlag in der Jahresplanung des und der Gerichte sowie von Privatpersonen einholen; Regierungsrates;
+c. Zeugen und Zeuginnen einvernehmen; Für Sachverständige und für die Durchführung des Augenscheins gelten die
 
-<sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.</sup>
+| d. | Sachverständige beiziehen; | Bestimmungen der Schweizerischen Strafprozessordnung (StPO ) sinngemäss. |
+|---|---|---|
+| e. | Augenscheine durchführen. |
+| 3 | § 68 | Schweigepflicht |
 
-<sup>2</sup> <sup>Fassung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011.</sup> Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. <sup>Fassung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011.</sup> Fassung vom 28. Oktober 2010 (GS 37.382), in Kraft seit 1. Juli 2011. <sup>Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.</sup>
-
-87 - 1.9.2011 19 20
-
-| b. | vom Regierungsrat, vom Kantonsgericht sowie vom Ombudsman die | § 67 | Beizug von Sachverständigen und Durchführung des |
-|---|---|---|---|
-| Herausgabe sämtlicher Akten verlangen; | Augenscheins |
-| c. | Zeugen und Zeuginnen einvernehmen; | Für Sachverständige und für die Durchführung des Augenscheins gelten die |
-
-Bestimmungen der Schweizerischen Strafprozessordnung (StPO ) sinngemäss. d. Sachverständige beiziehen;
-
-e. Augenscheine durchführen.
-
-#### § 68 Schweigepflicht <a id="art-68"></a>
-
-<sup>3</sup> Die befragten Personen sind verpflichtet, der PUK über Wahrnehmungen, die
-
-<sup>1</sup> Solange die Untersuchung andauert, sind die Kommissionsmitglieder sowie die sie kraft ihres Amtes oder in Ausübung ihres Dienstes gemacht haben, vollständig übrigen Teilnehmer und Teilnehmerinnen der Kommissionssitzungen und Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der Befragungen nicht befugt, über die Verhandlungen und Befragungen oder die Untersuchung betreffen. vorläufigen Erkenntnisse Aussagen zu machen.
+Die befragten Personen sind verpflichtet, der PUK über Wahrnehmungen, die sie kraft ihres Amtes oder in Ausübung ihres Dienstes gemacht haben, vollständig <sup>1</sup>  Solange die Untersuchung andauert, sind die Kommissionsmitglieder sowie die Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der übrigen Teilnehmer und Teilnehmerinnen der Kommissionssitzungen und Untersuchung betreffen. Befragungen nicht befugt, über die Verhandlungen und Befragungen oder die vorläufigen Erkenntnisse Aussagen zu machen.
 
 <sup>2</sup> Die Mitglieder des Regierungsrats können den Regierungsrat über die Kom-
 
-#### § 65 Die Stellung der unmittelbar betroffenen Personen, des <a id="art-65"></a>
+### § 65 Die Stellung der unmittelbar betroffenen Personen, des <a id="art-65"></a>
 
 missionssitzungen und die Befragungen informieren. Das selbe Informationsrecht
 
@@ -737,15 +765,19 @@ steht den Mitgliedern des Kantonsgerichts gegenüber den Präsidenten und
 
 a. den Mitgliedern des Regierungsrats zu, sofern es um Vorkommnisse innerhalb der kantonalen Verwaltung geht;
 
-### § 69 Ausschluss des Akteneinsichtsrechts für die Öffentlichkeit <a id="art-69"></a>
-
 b. den Präsidenten und Präsidentinnen des Kantonsgerichts zu, , sofern es um
 
-<sup>3</sup>
+| 3 | § 69 | Ausschluss des Akteneinsichtsrechts für die Öffentlichkeit |
+|---|---|---|
+| Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer | 1 |
 
-<sup>1</sup> Das in § 55 Absatz 2 der Kantonsverfassung vorgesehene Akteneinsichtsrecht Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer für die Öffentlichkeit besteht nicht für Akten, die gemäss § 9 dieses Gesetzes vom Aufsicht zugeordnet sind; Einsichtsrecht ausgeschlossen sind sowie für Kommissionsprotokolle. c. dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekreta-
+Das in § 55 Absatz 2 der Kantonsverfassung vorgesehene Akteneinsichtsrecht Aufsicht zugeordnet sind; für die Öffentlichkeit besteht nicht für Akten, die gemäss § 9 dieses Gesetzes vom
 
-<sup>2</sup> riats geht. Das Büro entscheidet in Zweifelsfällen.
+| c. | dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekreta- | Einsichtsrecht ausgeschlossen sind sowie für Kommissionsprotokolle. |
+|---|---|---|
+| riats geht. | 2 |
+
+Das Büro entscheidet in Zweifelsfällen.
 
 <sup>3</sup> Die PUK kann die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es zur Durchführung der Untersuchung sowie zur Wahrung überwiegender öffentlicher oder privater Interessen unerlässlich ist.
 
@@ -769,52 +801,58 @@ Stellungnahme ist dem Schlussbericht beizufügen. Der Landrat erlässt die ausf�
 
 <sup>2</sup> Behördemitglieder, Beamte, Beamtinnen und Angestellte können durch die a. die Geschäftsordnung des Landrates vom 5. September 1977 , zuständige Behörde von der Zeugnispflicht entbunden werden, wenn sie über
 
-<sup>5</sup>
+<sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.</sup>
 
-- b. das Dekret vom 16. Dezember 1976 über die Entschädigungen an die Amtsgeheimnisse des Bundes auszusagen hätten, deren Bewahrung ihnen zur Mitglieder des Landrates. Pflicht gemacht worden ist.
-
-| 1 | Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. | 1 | Fassung vom 12. März 2009 (GS 37.95), in Kraft seit 1. Januar 2011. |
+| 2 | Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. | 1 | Fassung vom 12. März 2009 (GS 37.95), in Kraft seit 1. Januar 2011. |
 |---|---|---|---|
-| 2 | Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. | 2 | SR 312.0 |
-| 3 | Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. | 3 | Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. |
-| SR 312.0 | GS 26.498, SGS 131.1 |
-| Fassung vom 12. März 2009 (GS 37.95), in Kraft seit 1. Januar 2011. | GS 26.272, SGS 131.3 |
+| 3 | Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. | 2 | SR 312.0 |
+| SR 312.0 | Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002. |
+| Fassung vom 12. März 2009 (GS 37.95), in Kraft seit 1. Januar 2011. | GS 26.498, SGS 131.1 |
 
-87 - 1.9.2011 21
+89 - 1.9.2012 21
 
 ## Vademekum
 
+b. das Dekret vom 16. Dezember 1976 über die Entschädigungen an die Mitglieder des Landrates.
+
+Erlasstitel Landratsgesetz
+
 ### § 71a Änderung des Gesetzes über die politischen Rechte <a id="art-71a"></a>
 
-<sup>1</sup> Das Gesetz vom 7. Dezember 1981 über die politischen Rechte wird wie folgt geändert: ...<sup>2</sup> Erlasstitel Landratsgesetz
+SGS-Nr. 131 Das Gesetz vom 7. Dezember 1981 über die politischen Rechte wird wie folgt
 
-SGS-Nr. 131
+<sup>2</sup>
+
+GS-Nr. 32.131 geändert: ...<sup>3</sup>
+
+Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
 
 ### § 71b Änderung des Verwaltungsorganisationsgesetzes <a id="art-71b"></a>
 
-GS-Nr. 32.131
+In Kraft seit 1. Juli 1995 Das Gesetz vom 6. Juni 1983 über die Organisation des Regierungsrates und der
 
-<sup>3</sup> Das Gesetz vom 6. Juni 1983 über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch) ...<sup>4</sup> In Kraft seit 1. Juli 1995
+<sup>4</sup>
 
-### § 71c <a id="art-71c"></a>
+kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: > Übersicht Systematische Gesetzessammlung des Kantons BL ...<sup>5</sup>
 
-Änderung des EG StGB > Übersicht Systematische Gesetzessammlung des Kantons BL
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 
-Das Gesetz vom 30. Oktober 1941 betreffend die Einführung des Schweizeri-
+### § 71c Änderung des EG StGB <a id="art-71c"></a>
 
-<sup>5</sup>
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
 
-schen Strafgesetzbuches wird wie folgt geändert: ...<sup>6</sup> Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
+<sup>6</sup> Das Gesetz vom 30. Oktober 1941 betreffend die Einführung des Schweizeri- Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu schen Strafgesetzbuches wird wie folgt geändert: ...<sup>7</sup> finden sind. > Mehr
 
-### § 72 Inkrafttreten <a id="art-72"></a>
+### § 72 Inkrafttreten Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend) <a id="art-72"></a>
 
-Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1. Juli finden sind. > Mehr
-
-<sup>7</sup> in Kraft .
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1. Juli
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+
+<sup>8</sup> in Kraft .
+
+| 03.11.2011 | 37.819 | 15.02.2012 | wg. Behördenvereinbarung mit BS |
 |---|---|---|---|
 | 28.10.2010 | 37.382 | 01.07.2011 | wg. Berichtswesen |
 | 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
@@ -823,12 +861,13 @@ Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu Die
 | 20.09.2001 | 34.328 | 01.01.2002 | LRV 2001/182 |
 | 22.02.2001 | 34.181 | 01.04.2002 | LRV 2000/090 |
 | 05.02.1998 | 33.207 | 01.07.1998 | LRV 1996/272 |
-| 1 | GS 27.820, SGS 120 |
-| 2 | GS 32.75 |
-| 3 | GS 28.436, SGS 140 |
-| 4 | GS 32.75 |
-| 5 | GS 18.592, SGS 241 |
+| 1 | GS 26.272, SGS 131.3 |
+| 2 | GS 27.820, SGS 120 |
+| 3 | GS 32.75 |
+| 4 | GS 28.436, SGS 140 |
+| 5 | GS 32.75 |
+| 6 | GS 18.592, SGS 241 |
 
 GS 32.75 In Kraft seit 1. Juli 1995.
 
-87 - 1.9.2011
+89 - 1.9.2012
