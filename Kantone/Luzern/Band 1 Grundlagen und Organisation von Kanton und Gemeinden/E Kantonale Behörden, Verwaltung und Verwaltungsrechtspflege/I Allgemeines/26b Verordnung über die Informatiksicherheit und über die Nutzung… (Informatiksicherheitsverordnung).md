@@ -4,25 +4,25 @@ nr: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 short: "Informatiksicherheitsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/26b"
-version_date: "2010-03-01"
+version_date: "2012-03-01"
 type: "Verordnung"
 adopted: "2016-11-22"
 in_force_since: "2010-03-01"
 source_format: "pdf"
 ---
 
-## Nr. 26b Verordnung über die Informatiksicherheit 
+# Nr. 26b Verordnung über die Informatiksicherheit 
 
-## vom 2. Februar 2010* (Stand 1. März 2010)
+## vom 2. Februar 2010* (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 19 Absatz 3 des Informatikgesetzes vom 7. März 2005[^vom_2_februar_2010_stand_1_märz_2010-1] und § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_2_februar_2010_stand_1_märz_2010-2] , auf Antrag des Finanzdepartementes,
+gestützt auf § 19 Absatz 3 des Informatikgesetzes vom 7. März 2005[^vom_2_februar_2010_stand_1_märz_2012-1] und § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_2_februar_2010_stand_1_märz_2012-2] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_2_februar_2010_stand_1_märz_2010-1]: SRL Nr. 26
-[^vom_2_februar_2010_stand_1_märz_2010-2]: SRL Nr. 38
+[^vom_2_februar_2010_stand_1_märz_2012-1]: SRL Nr. 26
+[^vom_2_februar_2010_stand_1_märz_2012-2]: SRL Nr. 38
 
 ## I. Zweck und Geltungsbereich
 
