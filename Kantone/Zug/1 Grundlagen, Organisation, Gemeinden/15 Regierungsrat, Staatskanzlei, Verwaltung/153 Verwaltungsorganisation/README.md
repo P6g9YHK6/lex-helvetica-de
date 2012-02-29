@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,7 @@
 | [153.5](153.5%20Kantonsratsbeschluss%20betreffend%20Textverarbeitung%20und%20B%C3%BCroautomation%20in%20der%20kantonalen%20Verwaltung.md) | Kantonsratsbeschluss betreffend Textverarbeitung und Büroautomation in der kantonalen Verwaltung |  | 1988-09-01 | 1988-09-01 ([ZG 23/63](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1959/pdf_file)) |
 | [153.53](153.53%20Informatikverordnung%20%28ITV%29.md) | Informatikverordnung | ITV | 2004-07-01 | 2011-02-05 ([ZG 31/13](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/715/pdf_file)) |
 | [153.62](153.62%20Verordnung%20betreffend%20Steuerung%20der%20Verwaltungst%C3%A4tigkeit%20%28Steuerungs-Verordnung%29.md) | Verordnung betreffend Steuerung der Verwaltungstätigkeit | Steuerungs-Verordnung | 2011-09-01 | 2011-09-01 |
-| [153.7](153.7%20Verordnung%20%C3%BCber%20die%20Zeichnungs-%20und%20Anweisungsberechtigung.md) | Verordnung über die Zeichnungs- und Anweisungsberechtigung |  | 2008-01-01 | 2012-01-01 |
+| [153.7](153.7%20Verordnung%20%C3%BCber%20die%20Zeichnungs-%20und%20Anweisungsberechtigung.md) | Verordnung über die Zeichnungs- und Anweisungsberechtigung |  | 2008-01-01 | 2012-03-01 |
 | [153.711](153.711%20Verf%C3%BCgung%20%C3%BCber%20die%20Regelung%20der%20Zeichnungsberechtigung%20in%20der%20Direktion%20des%20Innern%20sowie%20Delegation%E2%80%A6.md) | Verfügung über die Regelung der Zeichnungsberechtigung in der Direktion des Innern sowie Delegation von Kompetenzen der Direktion des Innern im Bereich des Personalwesens an die Amtsleiter |  | 2001-04-01 | 2001-04-01 ([ZG 27/9](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1059/pdf_file)) |
 | [153.712](153.712%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Aufsichts-%20und%20Entscheidungsbefugnisse%20der%20Direktion%E2%80%A6%20%28DelV%20ZiB%C3%BC%29.md) | Verfügung über die Delegation der Aufsichts- und Entscheidungsbefugnisse der Direktion des Innern im Bereich des Zivilstandswesens (inkl. Namensänderungen) und des Bürgerrechtswesens an das Direktionssekretariat sowie Unterstellung des Zivilstands- und Bürgerrechtsdienstes | DelV ZiBü | 2000-03-20 | 2000-03-20 ([ZG 2016/016](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2438/pdf_file)) |
 | [153.714](153.714%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Direktion%20des%20Innern%20an%20das%20Amt%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild |  | 2003-04-30 | 2012-01-01 ([ZG 31/95](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/795/pdf_file)) |
@@ -38,5 +38,4 @@
 | [153.762](153.762%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich Landwirtschaft an das Amt für Verbraucherschutz |  | 2001-04-30 | 2009-01-01 |
 | [153.763](153.763%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Gesundheitsdirektion im Bereich der Behandlung Betäubungsmittelabhängiger an das Medizinalamt |  | 2003-11-20 | 2010-01-01 |
 | [153.764](153.764%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Gesundheitsdirektion im Bereich Berufsausübungsbewilligungen für Stellvertretungen und Assistenzen bei Medizinalpersonen und Personen anderer Gesundheitsberufe an das Medizinalamt bzw. das Amt für Verbraucherschutz |  | 2005-12-16 | 2010-11-27 |
-| [153.77](153.77%20Verf%C3%BCgung%20%C3%BCber%20die%20Zeichnungsberechtigung%20und%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6.md) | Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion |  | 2000-04-01 | 2012-01-01 |
 | [153.771](153.771%20Verf%C3%BCgung%20%C3%BCber%20die%20Zeichnungsberechtigung%20und%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6.md) | Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion |  | 2012-03-01 | 2012-03-01 ([ZG 31/111](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/810/pdf_file)) |
