@@ -4,7 +4,7 @@ nr: "26b"
 title: "Verordnung über die Informatiksicherheit"
 short: "Informatiksicherheitsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/26b"
-version_date: "2010-03-01"
+version_date: "2012-03-01"
 type: "Verordnung"
 adopted: "2016-11-22"
 in_force_since: "2010-03-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 26b Verordnung über die Informatiksicherheit 
 
-## vom 2. Februar 2010* (Stand 1. März 2010)
+## vom 2. Februar 2010* (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 19 Absatz 3 des Informatikgesetzes vom 7. März 2005[^vom_2_februar_2010_stand_1_märz_2010-1] und § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_2_februar_2010_stand_1_märz_2010-2] , auf Antrag des Finanzdepartementes,
+gestützt auf § 19 Absatz 3 des Informatikgesetzes vom 7. März 2005[^vom_2_februar_2010_stand_1_märz_2012-1] und § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_2_februar_2010_stand_1_märz_2012-2] , auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_2_februar_2010_stand_1_märz_2010-1]: SRL Nr. 26
-[^vom_2_februar_2010_stand_1_märz_2010-2]: SRL Nr. 38
+[^vom_2_februar_2010_stand_1_märz_2012-1]: SRL Nr. 26
+[^vom_2_februar_2010_stand_1_märz_2012-2]: SRL Nr. 38
 
 ## I. Zweck und Geltungsbereich
 
@@ -182,9 +182,11 @@ Aufhebung bisherigen Recht Die Verordnung über die Sicherheitsgrundsätze und d
 
 [^art_21-1]: G 1996 65 (SRL Nr. 39b)
 
-### § 22 <a id="art-22"></a>
+### § 22[^art_22-1] <a id="art-22"></a>
 
-Übergangsbestimmung Die Bestimmung der Schutzziele, die Klassifizierung von Informationen und Informatikmitteln und die Erstellung eines Massnahmenplans haben innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung zu erfolgen. 8
+Übergangsbestimmung Die Bestimmung der Schutzziele, die Klassifizierung von Informationen und Informatikmitteln und die Erstellung eines Massnahmenplans haben bis 28. Februar 2013 zu erfolgen. 8
+
+[^art_22-1]: Fassung gemäss Änderung vom 17. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 3).
 
 ### § 23 <a id="art-23"></a>
 
