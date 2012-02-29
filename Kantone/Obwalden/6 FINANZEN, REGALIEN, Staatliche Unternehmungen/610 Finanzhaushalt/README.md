@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [610.1](610.1%20Finanzhaushaltsgesetz%20%28FHG%29.md) | Finanzhaushaltsgesetz | FHG | 2012-01-01 | 2012-01-01 |
+| [610.1](610.1%20Finanzhaushaltsgesetz%20%28FHG%29.md) | Finanzhaushaltsgesetz | FHG | 2012-01-01 | 2012-03-01 ([OW OGS 2012, 006 - ABl 2012, 192](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1227/pdf_file)) |
 | [610.111](610.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Vollzug%20des%20Finanzhaushaltsgesetzes%20durch%20den%20Kanton%20%28AB%20FHG%29.md) | Ausführungsbestimmungen über den Vollzug des Finanzhaushaltsgesetzes durch den Kanton | AB FHG | 2000-05-01 | 2007-08-01 |
