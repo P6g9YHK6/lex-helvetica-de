@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2011-10-01"
+version_date: "2012-03-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
 
-## vom 23. September 1997* (Stand 1. Oktober 2011)
+## vom 23. September 1997* (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_oktober_20-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_märz_2012-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_23_september_1997_stand_1_oktober_20-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_23_september_1997_stand_1_märz_2012-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Aufgaben kantonaler Behörden
 
@@ -121,13 +121,16 @@ Information Die zuständige Behörde informiert die Öffentlichkeit über den St
 
 #### § 11a[^art_11a-1] <a id="art-11a"></a>
 
-Die Gemeinden legen den Gewässerraum in der Nutzungsplanung fest. Sie scheiden dazu in der Regel Grünzonen und Freihaltezonen aus.
+<sup>1</sup> Die Gemeinden legen den Gewässerraum in der Nutzungsplanung fest. Sie scheiden dazu in der Regel Grünzonen und Freihaltezonen aus.
+
+<sup>2</sup> Bei Fliessgewässern ist der Gewässerraum so festzulegen, dass dieser auf beiden Uferseiten gleich viel Land beansprucht. Von diesem Grundsatz kann abgewichen werden, wenn es die tatsächlichen oder die rechtlichen Verhältnisse entlang des Gewässers rechtfertigen.[^art_11a-2]
 
 [^art_11a-1]: Eingefügt durch Änderung vom 6. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 267).
+[^art_11a-2]: Eingefügt durch Änderung vom 10. Februar 2012, in Kraft seit dem 1. März 2012 (G 2012 64).
 
 ### Gewässerraum in dicht überbauten Gebieten
 
-#### § 11b[^art_11b-1] <a id="art-11b"></a>
+#### § 11b [^art_11b-1] <a id="art-11b"></a>
 
 <sup>1</sup> Die Gemeinden passen die Breite des Gewässerraums in dicht überbauten Gebieten wo nötig den baulichen Gegebenheiten an, soweit der Schutz vor Hochwasser gewährleistet ist.
 
@@ -148,6 +151,8 @@ Die Gemeinden legen den Gewässerraum in der Nutzungsplanung fest. Sie scheiden 
 #### § 11d[^art_11d-1] <a id="art-11d"></a>
 
 6
+
+der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation einzuholen.
 
 [^art_11d-1]: Eingefügt durch Änderung vom 6. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 267).
 
@@ -318,7 +323,7 @@ Bodenschutz
 
 ## VIII. Schadendienste und Gewässerschutzpolizei
 
-### 41
+### 42
 
 #### § 36 <a id="art-36"></a>
 
@@ -366,7 +371,7 @@ Ausgestaltung der Gebühren
 
 <sup>3</sup> Für die Umrechnung der Entwässerungsobjekte in Einwohnergleichwerte ist die Tabelle im Anhang dieser Verordnung massgebend.
 
-### 45
+### 46
 
 #### § 41 <a id="art-41"></a>
 
