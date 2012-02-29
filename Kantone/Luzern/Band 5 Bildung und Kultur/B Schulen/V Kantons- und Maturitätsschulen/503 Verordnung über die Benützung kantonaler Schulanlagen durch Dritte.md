@@ -3,7 +3,7 @@ canton: "LU"
 nr: "503"
 title: "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte"
 link: "https://srl.lu.ch/app/de/texts_of_law/503"
-version_date: "2009-01-01"
+version_date: "2012-03-01"
 type: "Verordnung"
 adopted: "1995-11-24"
 in_force_since: "2004-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 503 Verordnung über die Benützung kantonaler Schulanlagen durch Dritte 
 
-## vom 24. November 1995 * (Stand 1. Januar 2009)
+## vom 24. November 1995* (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_24_november_1995_stand_1_januar_2009-1] , auf Antrag des Erziehungs- und Kulturdepartementes und des Baudepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_24_november_1995_stand_1_märz_2012-1] , auf Antrag des Erziehungs- und Kulturdepartementes und des Baudepartementes,
 
 beschliesst:
 
-[^vom_24_november_1995_stand_1_januar_2009-1]: SRL Nr. 680
+[^vom_24_november_1995_stand_1_märz_2012-1]: SRL Nr. 680
 
 ### § 1[^art_1-1] Grundsatz und Geltungsbereich <a id="art-1"></a>
 
@@ -117,6 +117,8 @@ Gebührenerhebung Die zuständige Schulleitung erhebt die Gebühren.
 Aufhebung eines Erlasses Das Reglement über die Benützung von Räumen und Einrichtungen der Kantonsschulen sowie der kantonalen Seminarien durch Vereine, Gesellschaften usw. vom 9. Oktober 1975[^art_13-1]  wird aufgehoben.
 
 [^art_13-1]: Das Reglement (SRL Nr. 503) wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.
+
+### Fr.
 
 ### Fr.
 
@@ -254,7 +256,7 @@ Anhang 3[^gebührentarif_für_die_dauerbenützung_kan-1]
 
 Eine Lektion dauert 45 Minuten. Für die Benützung der Räume und zusätzlicher Geräte während mehrerer Lektionen sowie ausserhalb der Unterrichtszeiten können reduzierte Ansätze vereinbart werden. 10
 
-Anhang 4[^gebührentarif_für_die_benützung_der_räum-2]
+Anhang 4 [^gebührentarif_für_die_benützung_der_räum-2]
 
 [^gebührentarif_für_die_benützung_der_räum-1]: plus 7,6 % MwSt
 [^gebührentarif_für_die_benützung_der_räum-2]: Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
@@ -286,3 +288,37 @@ Unterrichtszimmer/Hörsaal mit
 | TV-/Video-Anlage | 50.– |
 | Techniker Informatik | pro Stunde | 80.– |
 | Übrige Techniker/Hausdienst | pro Stunde | 60.– |
+
+11
+
+Anhang 5 [^gebührentarif_für_die_benützung_der_räum-3]
+
+[^gebührentarif_für_die_benützung_der_räum-3]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 8).
+
+## Gebührentarif für die Benützung der Räume der PHZ Luzern 
+
+| 1. | Räume | pro zwei Stunden |
+|---|---|---|
+| Gruppenraum | 50.– |
+| Seminarraum | 75.– |
+| Hörsaal/Aula bis 100 Plätze | 175.– |
+| Hörsaal/Aula ab 101 Plätze | 200.– |
+| Fach- und Spezialraum | 200.– |
+| Turnhalle (mit Garderobe/Duschen) | 360.– |
+| Konferenz- und Sitzungszimmer | 60.– |
+| Aufenthaltsraum | 120.– |
+| Foyer | 120.– |
+| 2. | Zusätzliche Instrumente und Geräte | pro zwei Stunden |
+| Flügel | 55.– |
+| Sonstige Instrumente | 35.– |
+| Instrumentenstimmung, pro Instrument pauschal | 200.– |
+| Projektionsgeräte | 100.– |
+| TV-/Video-/Audioanlagen | 100.– |
+| Laptops Klassensatz | 735.– |
+| 3. | Betriebsunterstützung | pro Stunde |
+| Zentrumsbetreuung und Hausdienst während Arbeitszeiten | 90.– |
+| Zentrumsbetreuung und Hausdienst ausserhalb Arbeitszeiten | 135.– |
+| Techniker und Informatiker während Arbeitszeiten | 150.– |
+| Techniker und Informatiker ausserhalb Arbeitszeiten | 225.– |
+| Fachbegleitung in den Lernlabors während Arbeitszeiten | 150.– |
+| Fachbegleitung in den Lernlabors ausserhalb Arbeitszeiten | 225.– |
