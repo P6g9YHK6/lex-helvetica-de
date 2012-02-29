@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2011-10-01"
+version_date: "2012-03-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
 
-## vom 23. September 1997* (Stand 1. Oktober 2011)
+## vom 23. September 1997* (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_oktober_20-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_märz_2012-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_23_september_1997_stand_1_oktober_20-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_23_september_1997_stand_1_märz_2012-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Aufgaben kantonaler Behörden
 
@@ -126,11 +126,14 @@ Erhaltung des naturnahen Wasserkreislaufes und Schutz der Wasserlebensräume
 
 [^art_11-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
-### § 11a[^art_11a-1] <a id="art-11a"></a>
+### § 11a[^art_11a-1] Festlegung des Gewässerraums <a id="art-11a"></a>
 
-Festlegung des Gewässerraums Die Gemeinden legen den Gewässerraum in der Nutzungsplanung fest. Sie scheiden dazu in der Regel Grünzonen und Freihaltezonen aus.
+<sup>1</sup> Die Gemeinden legen den Gewässerraum in der Nutzungsplanung fest. Sie scheiden dazu in der Regel Grünzonen und Freihaltezonen aus.
+
+<sup>2</sup> Bei Fliessgewässern ist der Gewässerraum so festzulegen, dass dieser auf beiden Uferseiten gleich viel Land beansprucht. Von diesem Grundsatz kann abgewichen werden, wenn es die tatsächlichen oder die rechtlichen Verhältnisse entlang des Gewässers rechtfertigen.[^art_11a-2]
 
 [^art_11a-1]: Eingefügt durch Änderung vom 6. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 267).
+[^art_11a-2]: Eingefügt durch Änderung vom 10. Februar 2012, in Kraft seit dem 1. März 2012 (G 2012 64).
 
 ### § 11b[^art_11b-1] Gewässerraum in dicht überbauten Gebieten <a id="art-11b"></a>
 
@@ -152,7 +155,9 @@ Festlegung des Gewässerraums Die Gemeinden legen den Gewässerraum in der Nutzu
 
 <sup>1</sup> Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation ist zuständig für die Erteilung von Ausnahmebewilligungen im Sinn von Artikel 41c Absatz 1 GSchV.
 
-<sup>2</sup> Soweit sie keiner Bewilligung nach den §§ 5 und 6 des Wasserbaugesetzes bedürfen, ist für Bauten und Anlagen nach Artikel 41c Absätze 1 und 2 GSchV die Stellungnahme der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation einzuholen. 6
+<sup>2</sup> Soweit sie keiner Bewilligung nach den §§ 5 und 6 des Wasserbaugesetzes bedürfen, ist für Bauten und Anlagen nach Artikel 41c Absätze 1 und 2 GSchV die Stellungnahme 6
+
+der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation einzuholen.
 
 [^art_11d-1]: Eingefügt durch Änderung vom 6. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 267).
 
@@ -170,10 +175,7 @@ Festlegung des Gewässerraums Die Gemeinden legen den Gewässerraum in der Nutzu
 
 - bei oberflächlichen Versickerungen und Versickerungen über die belebte Humusschicht (Versickerungsmulden): die Gemeinde,
 - bei unterirdischen Versickerungsanlagen (Versickerungsschächte): die Dienststelle Umwelt und Energie,
-- bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen ,
-
-Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und Arbeit[^art_13-1]
-
+- bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und Arbeit[^art_13-1] ,
 - in besonders gefährdeten Bereichen: die Dienststelle Umwelt und Energie.
 
 <sup>2</sup> Die Dienststelle Umwelt und Energie erlässt Richtlinien über die Versickerung von nicht verschmutztem Abwasser.
