@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [114.3.11](114.3.11%20Verordnung%20%C3%BCber%20die%20Ausweise.md) | Verordnung über die Ausweise |  | 2003-01-01 | 2010-03-01 ([FR 2010_021](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/115/pdf_file)) |
+| [114.3.11](114.3.11%20Verordnung%20%C3%BCber%20die%20Ausweise.md) | Verordnung über die Ausweise |  | 2003-01-01 | 2012-03-01 ([FR 2012_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3343/pdf_file)) |
