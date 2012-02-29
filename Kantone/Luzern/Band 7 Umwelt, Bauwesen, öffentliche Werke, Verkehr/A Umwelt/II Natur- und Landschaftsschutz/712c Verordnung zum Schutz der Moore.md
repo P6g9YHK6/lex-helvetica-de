@@ -3,24 +3,24 @@ canton: "LU"
 nr: "712c"
 title: "Verordnung zum Schutz der Moore"
 link: "https://srl.lu.ch/app/de/texts_of_law/712c"
-version_date: "2010-01-01"
+version_date: "2012-03-01"
 type: "Verordnung"
 adopted: "1999-11-02"
 in_force_since: "2005-04-01"
 source_format: "pdf"
 ---
 
-## Nr. 712c Verordnung zum Schutz der Moore 
+# Nr. 712c Verordnung zum Schutz der Moore 
 
-## vom 2. November 1999* (Stand 1. Januar 2010)
+## vom 2. November 1999* (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_2_november_1999_stand_1_januar_2010-1] , auf Antrag des Justizdepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_2_november_1999_stand_1_märz_2012-1] , auf Antrag des Justizdepartementes,
 
 beschliesst:
 
-[^vom_2_november_1999_stand_1_januar_2010-1]: SRL Nr. 709a
+[^vom_2_november_1999_stand_1_märz_2012-1]: SRL Nr. 709a
 
 ## I. Allgemeine Bestimmungen
 
@@ -38,13 +38,13 @@ Schutzziel
 
 2
 
-M22 im Massstab 1:5000 vom 2. November 1999, im Schutzplan M21 im Massstab 1:2500 vom 30. April 2004, im Schutzplan M20 im Massstab 1:5000 vom 4. März 2005 sowie im Schutzplan M4 im Massstab 1:2000 vom 26. August 2008 eingezeichnet.[^art_2-1]
+M22 im Massstab 1:5000 vom 2. November 1999, im Schutzplan M21 im Massstab 1:2500 vom 30. April 2004, im Schutzplan M20 im Massstab 1:5000 vom 27. Januar 2012 sowie im Schutzplan M4 im Massstab 1:2000 vom 26. August 2008 eingezeichnet.[^art_2-1]
 
 <sup>2</sup> Die im Plan M20 mit «Alg» bezeichneten Flächen sind geschützte Amphibienlaichgebiete.
 
 <sup>3</sup> Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Gemeinden Ballwil, Entlebuch, Escholzmatt, Flühli, Hasle, Hohenrain, Marbach, Root und Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden, und in der Dienststelle Landwirtschaft und Wald[^art_2-2] zur Einsicht auf.[^art_2-3]
 
-[^art_2-1]: Fassung gemäss Änderung vom 26. August 2008, in Kraft seit dem 1. September 2008 (G 2008 361).
+[^art_2-1]: Fassung gemäss Änderung vom 27. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 62). Ausgenommen ist das Grundstück Nr. 648, GB Root (Schutzplan M20), für welches die Änderung am 1. Dezember 2014 in Kraft tritt. 
 [^art_2-2]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 5, 11 und 16–18 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
 [^art_2-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
@@ -65,6 +65,8 @@ Zoneneinteilung
 ### § 4 <a id="art-4"></a>
 
 3
+
+<sup>2</sup> Insbesondere ist es verboten a. Bauten und Anlagen zu errichten, namentlich 1. Hoch- und Tiefbauten,
 
 - 2. Einrichtungen für den Gartenbau,
 - 3. Bodenbefestigungen,
