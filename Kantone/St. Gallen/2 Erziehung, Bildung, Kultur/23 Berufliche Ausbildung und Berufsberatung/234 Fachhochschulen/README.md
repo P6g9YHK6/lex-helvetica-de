@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [234.110](234.110%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Nachtrag%20zur%20Vereinbarung%20%C3%BCber%20das%20Neu-Technikum%20Buchs.md) | Grossratsbeschluss über den Beitritt zum Nachtrag zur Vereinbarung über das Neu-Technikum Buchs |  | 2002-01-01 | 2002-01-01 |
 | [234.110.1](234.110.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20der%20Erneuerungsinvestitionen%E2%80%A6.md) | Kantonsratsbeschluss über die Beteiligung an der Finanzierung der Erneuerungsinvestitionen der Hochschule für Technik Buchs |  | 2011-11-29 | 2011-11-29 |
 | [234.110.10](234.110.10%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20zwischen%20den%20Tr%C3%A4gern%20der%20Hochschule%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Vereinbarung zwischen den Trägern der Hochschule für Technik Buchs (NTB) über die Finanzierung der Erneuerungsinvestitionen an der NTB |  | 2011-07-16 | 2011-07-16 |
+| [234.110.11](234.110.11%20Vereinbarung%20zwischen%20den%20Tr%C3%A4gern%20der%20Hochschule%20f%C3%BCr%20Technik%20Buchs%20%28NTB%29%20%C3%BCber%20die%20Finanzierung%E2%80%A6.md) | Vereinbarung zwischen den Trägern der Hochschule für Technik Buchs (NTB) über die Finanzierung der Erneuerungsinvestitionen an der NTB |  | 2012-03-15 | 2012-03-15 |
 | [234.111](234.111%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20Buchs.md) | Vereinbarung über die Hochschule für Technik Buchs |  | 2002-07-01 | 2002-07-01 |
 | [234.112](234.112%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Landes%20Vorarlberg%20am%20Neu-Technikum%20Buchs.md) | Vereinbarung über die Beteiligung des Landes Vorarlberg am Neu-Technikum Buchs |  | 1977-01-01 | 1977-01-01 |
 | [234.12](234.12%20Beschluss%20des%20Technikumsrates%20des%20Neu-Technikums%20Buchs%20betreffend%20anzuwendende%E2%80%A6.md) | Beschluss des Technikumsrates des Neu-Technikums Buchs betreffend anzuwendende Verfahrensvorschriften |  | 1992-05-19 | 1992-05-19 |
