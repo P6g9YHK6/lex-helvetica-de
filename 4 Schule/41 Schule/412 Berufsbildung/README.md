@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 183](https://img.shields.io/badge/Erlasse-183-A3261F)
+![Erlasse: 184](https://img.shields.io/badge/Erlasse-184-A3261F)
 
 ## Erlasse
 
@@ -191,3 +191,4 @@
 | [412.106.141](412.106.141%20Reglement%20des%20EHB-Rates%20%C3%BCber%20das%20Personal%20des%20Eidgen%C3%B6ssischen%E2%80%A6%20%28EHB-Personalreglement%29.md) | Reglement des EHB-Rates vom 22. September 2006 über das Personal des Eidgenössischen Hochschulinstituts für Berufsbildung (EHB-Personalreglement) |  | 2007-01-01 | 2007-01-01 ([AS 2006 5689](https://fedlex.data.admin.ch/eli/oc/2006/845)) |
 | [412.106.16](412.106.16%20Reglement%20des%20EHB-Rates%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Eidgen%C3%B6ssischen%E2%80%A6%20%28EHB-Geb%C3%BChrenreglement%29.md) | Reglement des EHB-Rates über die Gebühren des Eidgenössischen Hochschulinstituts für Berufsbildung (EHB-Gebührenreglement) |  | 2011-08-01 | 2011-08-01 ([AS 2011 3255](https://fedlex.data.admin.ch/eli/oc/2011/426)) |
 | [412.109.3](412.109.3%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Aufgabenbereich%20des%20Bundesamtes%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BBT%2C%20GebV-BBT%29.md) | Verordnung über die Gebühren im Aufgabenbereich des Bundesamtes für Berufsbildung und Technologie (Gebührenverordnung BBT, GebV-BBT) | GebV-BBT | 2006-08-01 | 2006-08-01 ([AS 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
+| [412.11](412.11%20Bundesgesetz%20%C3%BCber%20die%20Unterst%C3%BCtzung%20von%20Dachverb%C3%A4nden%20der%20Weiterbildung.md) | Bundesgesetz vom 16. März 2012 über die Unterstützung von Dachverbänden der Weiterbildung |  | 2012-03-17 | 2012-03-17 ([AS 2012 1469](https://fedlex.data.admin.ch/eli/oc/2012/195)) |
