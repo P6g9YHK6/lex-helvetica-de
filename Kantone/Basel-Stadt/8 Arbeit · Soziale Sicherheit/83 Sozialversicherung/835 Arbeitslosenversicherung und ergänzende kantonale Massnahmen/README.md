@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [835.100](835.100%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20obligatorische%20Arbeitslosenversicherung%E2%80%A6.md) | Gesetz betreffend Einführung des Bundesgesetzes vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung |  | 2002-05-01 | 2002-05-01 |
 | [835.150](835.150%20Verordnung%20betreffend%20Zust%C3%A4ndigkeit%20und%20Organisation%20beim%20Vollzug%20der%20Arbeitslosenversicherung%E2%80%A6.md) | Verordnung betreffend Zuständigkeit und Organisation beim Vollzug der Arbeitslosenversicherung im Kanton Basel-Stadt [1] |  | 2004-07-11 | 2004-07-11 |
 | [835.200](835.200%20Gesetz%20betreffend%20den%20Fonds%20zur%20Bek%C3%A4mpfung%20der%20Arbeitslosigkeit.md) | Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit |  | 2003-12-23 | 2006-12-01 |
 | [835.210](835.210%20Verordnung%20zum%20Gesetz%20betreffend%20den%20Fonds%20zur%20Bek%C3%A4mpfung%20der%20Arbeitslosigkeit.md) | Verordnung zum Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit |  | 1996-01-21 | 2009-01-01 |
