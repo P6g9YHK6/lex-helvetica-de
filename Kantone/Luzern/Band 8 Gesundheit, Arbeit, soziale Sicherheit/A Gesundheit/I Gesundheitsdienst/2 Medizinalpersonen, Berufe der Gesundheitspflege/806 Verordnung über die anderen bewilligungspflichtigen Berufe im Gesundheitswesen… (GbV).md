@@ -4,7 +4,7 @@ nr: "806"
 title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
 short: "GbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/806"
-version_date: "2012-01-01"
+version_date: "2012-04-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 806 Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten 
 
-## vom 28. April 2009* (Stand 1. Januar 2012)
+## vom 28. April 2009* (Stand 1. April 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 36, 37 Absatz 1d, 38 Absatz 3, 39 Absatz 1, 40 und 58 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_januar_2012-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 36, 37 Absatz 1d, 38 Absatz 3, 39 Absatz 1, 40 und 58 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_april_2012-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_april_2009_stand_1_januar_2012-1]: SRL Nr. 800
+[^vom_28_april_2009_stand_1_april_2012-1]: SRL Nr. 800
 
 ## I. Allgemeine Bestimmungen
 
@@ -188,7 +188,7 @@ Bewilligungsvoraussetzungen Eine Bewilligung als Drogist oder Drogistin erhält,
 
 <sup>3</sup> Die Dienststelle Gesundheit kann die Bewilligung auf die Betreuung während der Schwangerschaft und auf die Wochenbettpflege beschränken.
 
-[^art_21-1]: SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_21-1]: SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen. 
 [^art_21-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 21, 23 und 24 die Bezeichnung «Kantonsarzt oder Kantonsärztin» durch «Dienststelle Gesundheit» ersetzt. 
 
 #### § 22 Tätigkeitsbereich <a id="art-22"></a>
@@ -253,9 +253,11 @@ Tätigkeitsbereich Die Bewilligung berechtigt zur Behandlung von Störungen der 
 
 ### 10. Medizinischer Masseur oder medizinische Masseurin
 
-#### § 32 <a id="art-32"></a>
+#### § 32[^art_32-1] <a id="art-32"></a>
 
-Bewilligungsvoraussetzungen Eine Bewilligung als medizinischer Masseur oder als medizinische Masseurin erhält, wer a. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule für medizinische Massage oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und b. eine zweijährige praktische Tätigkeit unter der Leitung eines medizinischen Masseurs oder einer medizinischen Masseurin nachweist, welcher oder welche die Zulassungsvoraussetzungen dieser Verordnung erfüllt.
+Bewilligungsvoraussetzungen Eine Bewilligung als medizinischer Masseur oder als medizinische Masseurin erhält, wer den eidgenössischen Fachausweis als medizinischer Masseur oder als medizinische Masseurin oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat.
+
+[^art_32-1]: Fassung gemäss Änderung vom 13. März 2012, in Kraft seit dem 1. April 2012 (G 2012 81).
 
 #### § 33 <a id="art-33"></a>
 
