@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 346](https://img.shields.io/badge/Erlasse-346-A3261F)
+![Erlasse: 347](https://img.shields.io/badge/Erlasse-347-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat/) | Staat - Volk | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/1.1%20Verfassung/">1.1</a> Verfassung (2)<br>📂 <a href="1%20Staat/1.4%20Volk/">1.4</a> Volk (7)</details> |
+| [1](1%20Staat/) | Staat - Volk | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/1.1%20Verfassung/">1.1</a> Verfassung (2)<br>📂 <a href="1%20Staat/1.4%20Volk/">1.4</a> Volk (8)</details> |
 | [10](10%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>62 Erlasse, Inhalt anzeigen</summary>📂 <a href="10%20Schule/10.1%20Volksschule/">10.1</a> Volksschule (22)<br>📂 <a href="10%20Schule/10.2%20Mittelschule%2C%20Fachhochschule%2C%20Hochschule%2C%20Stipendien/">10.2</a> Mittelschule, Fachhochschule, Hochschule, Stipendien (20)<br>📂 <a href="10%20Schule/10.3%20Ausbildungsabschl%C3%BCsse/">10.3</a> Ausbildungsabschlüsse (1)<br>📂 <a href="10%20Schule/10.4%20Sport/">10.4</a> Sport (4)<br>📂 <a href="10%20Schule/10.5%20Natur-%2C%20Landschafts-%20und%20Heimatschutz%2C%20Denkmalpflege/">10.5</a> Natur-, Landschafts- und Heimatschutz, Denkmalpflege (13)<br>📂 <a href="10%20Schule/10.6%20Archive%2C%20Bibliotheken/">10.6</a> Archive, Bibliotheken (2)</details> |
 | [2](2%20Politische%20Rechte/) | Politische Rechte - Behörden | <details><summary>28 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Politische%20Rechte/2.1%20Politische%20Rechte/">2.1</a> Politische Rechte (4)<br>📂 <a href="2%20Politische%20Rechte/2.2%20Beh%C3%B6rden%20-%20allgemeine%20Bestimmungen/">2.2</a> Behörden: allgemeine Bestimmungen (8)<br>📂 <a href="2%20Politische%20Rechte/2.3%20Beh%C3%B6rden%20-%20im%20Einzelnen/">2.3</a> Behörden: im Einzelnen (12)<br>📂 <a href="2%20Politische%20Rechte/2.4%20Angestellte/">2.4</a> Angestellte (4)</details> |
 | [20](20%20Arbeit/) | Arbeit - Soziale Sicherheit - Sozialhilfe | <details><summary>48 Erlasse, Inhalt anzeigen</summary>📂 <a href="20%20Arbeit/20.1%20Schutz%20des%20Arbeitsverh%C3%A4ltnisses/">20.1</a> Schutz des Arbeitsverhältnisses (8)<br>📂 <a href="20%20Arbeit/20.2%20Sozialversicherung/">20.2</a> Sozialversicherung (26)<br>📂 <a href="20%20Arbeit/20.3%20Spitalwesen%2C%20Wohnverh%C3%A4ltnisse%2C%20Sozialhilfe/">20.3</a> Spitalwesen, Wohnverhältnisse, Sozialhilfe (14)</details> |
