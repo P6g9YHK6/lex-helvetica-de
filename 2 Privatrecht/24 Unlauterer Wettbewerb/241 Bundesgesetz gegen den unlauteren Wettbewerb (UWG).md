@@ -3,8 +3,8 @@ sr: "241"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20110101/de"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120401/de"
+version_date: "2012-04-01"
 type: "Bundesgesetz"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,16 +15,18 @@ source_format: "pdf-a"
 
 ## (UWG)
 
-vom 19. Dezember 1986 (Stand am 1. Januar 2011)
+vom 19. Dezember 1986 (Stand am 1. April 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 31<sup>bis</sup> Absatz 2, 31<sup>sexies</sup>, 64 und 64<sup>bis</sup> der Bundesverfassung[^uwg-1],[^uwg-2] nach Einsicht in eine Botschaft des Bundesrates vom 18. Mai 1983[^uwg-3],
+gestützt auf die Artikel 95 Absatz 1, 96, 97 Absätze 1 und 2 und 122 Absatz 1 der Bundesverfassung[^uwg-1],[^uwg-2]
+
+nach Einsicht in eine Botschaft des Bundesrates vom 18. Mai 1983[^uwg-3],
 
 beschliesst:
 
-[^uwg-1]: [BS 1 3; AS 1981 1244]. Den genannten Bestimmungen entsprechen heute Art. 95, 96, 97, 122 und 123 der BV vom 18. April 1999 (SR 101). 
-[^uwg-2]: Fassung gemäss Anhang Ziff. 14 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829). 
+[^uwg-1]: SR 101 
+[^uwg-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 [^uwg-3]: BBl 1983 II 1009 
 
 ## 1. Kapitel: Zweck
@@ -45,7 +47,7 @@ Unlauter und widerrechtlich ist jedes täuschende oder in anderer Weise gegen de
 
 Unlautere Werbe- und Verkaufsmethoden und anderes widerrechtliches Verhalten
 
-Unlauter handelt insbesondere, wer:
+<sup>1</sup> Unlauter handelt insbesondere, wer:
 
 - a. andere, ihre Waren, Werke, Leistungen, deren Preise oder ihre Geschäftsverhältnisse durch unrichtige, irreführende oder unnötig verletzende Äusserungen herabsetzt;
 
@@ -69,27 +71,55 @@ k.[^art_3-2] es bei öffentlichen Auskündigungen über einen Konsumkredit unter
 
 l.[^art_3-3] es bei öffentlichen Auskündigungen über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen unterlässt, seine Firma eindeutig zu bezeichnen oder den Barzahlungspreis, den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist, und den effektiven Jahreszins deutlich anzugeben; m.[^art_3-4] im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag oder einen Vorauszahlungskauf anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der Restschuld enthalten;
 
-- n.[^art_3-5] es bei öffentlichen Auskündigungen über einen Konsumkredit (Bst. k) oder über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen (Bst. l) unterlässt, darauf hinzuweisen, dass die Kreditvergabe verboten ist, falls sie zur Überschuldung der Konsumentin oder des Konsumenten führt;
-- o.[^art_3-6] Massenwerbung ohne direkten Zusammenhang mit einem angeforderten Inhalt fernmeldetechnisch sendet oder solche Sendungen veranlasst und es dabei unterlässt, vorher die Einwilligung der Kunden einzuholen, den korrekten Absender anzugeben oder auf eine problemlose und kostenlose Ablehnungsmöglichkeit hinzuweisen; wer beim Verkauf von Waren, Werken oder Leistungen Kontaktinformationen von Kunden erhält und dabei auf die Ablehnungsmöglichkeit hinweist, handelt nicht unlauter, wenn er diesen Kunden ohne deren Einwilligung Massenwerbung für eigene ähnliche Waren, Werke oder Leistungen sendet.
+n.[^art_3-5] es bei öffentlichen Auskündigungen über einen Konsumkredit (Bst. k) oder über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen (Bst. l) unterlässt, darauf hinzuweisen, dass die Kreditvergabe verboten ist, falls sie zur Überschuldung der Konsumentin oder des Konsumenten führt;
+
+o.[^art_3-6] Massenwerbung ohne direkten Zusammenhang mit einem angeforderten Inhalt fernmeldetechnisch sendet oder solche Sendungen veranlasst und es dabei unterlässt, vorher die Einwilligung der Kunden einzuholen, den korrekten Absender anzugeben oder auf eine problemlose und kostenlose Ablehnungsmöglichkeit hinzuweisen; wer beim Verkauf von Waren, Werken oder Leistungen Kontaktinformationen von Kunden erhält und dabei auf die Ablehnungsmöglichkeit hinweist, handelt nicht unlauter, wenn er diesen Kunden ohne deren Einwilligung Massenwerbung für eigene ähnliche Waren, Werke oder Leistungen sendet;
+
+p.[^art_3-7] mittels Offertformularen, Korrekturangeboten oder Ähnlichem für Eintragungen in Verzeichnisse jeglicher Art oder für Anzeigenaufträge wirbt oder solche Eintragungen oder Anzeigenaufträge unmittelbar anbietet, ohne in grosser Schrift, an gut sichtbarer Stelle und in verständlicher Sprache auf Folgendes hinzuweisen:
+
+- 1. die Entgeltlichkeit und den privaten Charakter des Angebots,
+- 2. die Laufzeit des Vertrags,
+- 3. den Gesamtpreis entsprechend der Laufzeit, und
+- 4. die geografische Verbreitung, die Form, die Mindestauflage und den spätesten Zeitpunkt der Publikation;
+
+q.[^art_3-8] für Eintragungen in Verzeichnisse jeglicher Art oder für Anzeigenaufträge Rechnungen verschickt, ohne vorgängig einen entsprechenden Auftrag erhalten zu haben;
+
+r.[^art_3-9] jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder andere Leistungen zu Bedingungen in Aussicht stellt, die für diesen hauptsächlich durch die Anwerbung weiterer Personen einen Vorteil bedeuten und weniger durch den Verkauf oder Verbrauch von Waren oder Leistungen (Schneeball-, Lawinen- oder Pyramidensystem);
+
+- s.[^art_3-10] Waren, Werke oder Leistungen im elektronischen Geschäftsverkehr anbietet und es dabei unterlässt:
+- 1. klare und vollständige Angaben über seine Identität und seine Kontaktadresse einschliesslich derjenigen der elektronischen Post zu machen,
+- 2. auf die einzelnen technischen Schritte, die zu einem Vertragsabschluss führen, hinzuweisen,
+- 3. angemessene technische Mittel zur Verfügung zu stellen, mit denen Eingabefehler vor Abgabe der Bestellung erkannt und korrigiert werden können,
+- 4. die Bestellung des Kunden unverzüglich auf elektronischem Wege zu bestätigen;
+- t.[^art_3-11] im Rahmen eines Wettbewerbs oder einer Verlosung einen Gewinn verspricht, dessen Einlösung an die Inanspruchnahme einer kostenpflichtigen Mehrwertdienstnummer, die Leistung einer Aufwandsentschädigung, den Kauf einer Ware oder Dienstleistung oder an die Teilnahme an einer Verkaufsveranstaltung, Werbefahrt oder einer weiteren Verlosung gebunden ist;
+- u.[^art_3-12] den Vermerk im Telefonbuch nicht beachtet, dass ein Kunde keine Werbemitteilungen von Dritten erhalten möchte und dass seine Daten zu Zwecken der Direktwerbung nicht weitergegeben werden dürfen.
+
+<sup>2</sup> Absatz 1 Buchstabe s findet keine Anwendung auf die Sprachtelefonie und auf Verträge, die ausschliesslich durch den Austausch von elektronischer Post oder durch vergleichbare individuelle Kommunikation geschlossen werden.[^art_3-13]
 
 [^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Nov. 1995 (AS 1995 4086; BBl 1994 III 442). 
-[^art_3-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
-[^art_3-3]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
-[^art_3-4]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
+[^art_3-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
+[^art_3-3]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
+[^art_3-4]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
 [^art_3-5]: Eingefügt durch Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
 [^art_3-6]: Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951). 
+[^art_3-7]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^art_3-8]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^art_3-9]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^art_3-10]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^art_3-11]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^art_3-12]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^art_3-13]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
 #### Art. 4 Verleitung zu Vertragsverletzung oder -auflösung <a id="art-4"></a>
 
 Unlauter handelt insbesondere, wer:
 
 - a. Abnehmer zum Vertragsbruch verleitet, um selber mit ihnen einen Vertrag abschliessen zu können;
-- b. …[^art_4-1]
-- c. Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
+- b. …[^art_4-1] c. Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
 - d.[^art_4-2] einen Käufer oder Kreditnehmer, der einen Vorauszahlungskauf oder einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, oder wer einen Käufer, der einen Vorauszahlungskauf abgeschlossen hat, veranlasst, diesen zu kündigen, um selber mit ihm einen solchen Vertrag abzuschliessen.
 
 [^art_4-1]: Aufgehoben durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, mit Wirkung seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983). 
-[^art_4-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
+[^art_4-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
 
 #### Art. 4a[^art_4a-1] <a id="art-4a"></a>
 
@@ -156,16 +186,27 @@ Klageberechtigung von Kunden und Organisationen sowie des Bundes[^art_10-1]
 
 - a. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind;
 - b. Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen;
-- c.[^art_10-2] der Bund, wenn er es zum Schutz des Ansehens der Schweiz im Ausland als nötig erachtet und die klageberechtigten Personen im Ausland ansässig sind.
+- c. …[^art_10-2]
+
+<sup>3</sup> Nach Artikel 9 Absätze 1 und 2 kann auch der Bund klagen, wenn er es zum Schutz des öffentlichen Interesses als nötig erachtet, namentlich wenn:
+
+- a. das Ansehen der Schweiz im Ausland bedroht oder verletzt ist und die in ihren wirtschaftlichen Interessen betroffenen Personen im Ausland ansässig sind; oder
+- b. die Interessen mehrerer Personen oder einer Gruppe von Angehörigen einer Branche oder andere Kollektivinteressen bedroht oder verletzt sind.[^art_10-3]
+
+<sup>4</sup> Sofern der Schutz des öffentlichen Interesses es erfordert, kann der Bundesrat unter Nennung der entsprechenden Firmen die Öffentlichkeit über unlautere Verhaltensweisen informieren. Bei Wegfall des öffentlichen Interesses werden entsprechende Publikationen gelöscht.[^art_10-4]
+
+<sup>5</sup> Bei Klagen des Bundes ist dieses Gesetz im Sinne von Artikel 18 des Bundesgesetzes vom 18. Dezember 1987[^art_10-5] über das internationale Privatrecht zwingend anzuwenden.[^art_10-6]
 
 [^art_10-1]: Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
-[^art_10-2]: Eingefügt durch Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Aug. 1992 (AS 1992 1514 1515; BBl 1992 I 355). 
+[^art_10-2]: Eingefügt durch Ziff. I des BG vom 20. März 1992 (AS 1992 1514; BBl 1992 I 355). Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^art_10-3]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^art_10-4]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^art_10-5]: SR 291 
+[^art_10-6]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
 #### Art. 11 Klagen gegen den Geschäftsherrn <a id="art-11"></a>
 
-Ist der unlautere Wettbewerb von Arbeitnehmern oder anderen Hilfspersonen bei dienstlichen oder geschäftlichen Verrichtungen begangen worden, so kann auch gegen den Geschäftsherrn nach Artikel 9 Absätze 1 und 2 geklagt werden.
-
-…[^art_11-1]
+Ist der unlautere Wettbewerb von Arbeitnehmern oder anderen Hilfspersonen bei dienstlichen oder geschäftlichen Verrichtungen begangen worden, so kann auch gegen den Geschäftsherrn nach Artikel 9 Absätze 1 und 2 geklagt werden. …[^art_11-1]
 
 [^art_11-1]: Gliederungstitel aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
@@ -181,18 +222,18 @@ Beweislastumkehr
 
 <sup>2</sup> …[^art_13a-2]
 
-[^art_13a-1]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994 375 376; BBl 1993 I 805). 
+[^art_13a-1]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994 375; BBl 1993 I 805). 
 [^art_13a-2]: Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
 #### Art. 14 und 15[^art_14-1] <a id="art-14"></a> <a id="art-15"></a>
 
 [^art_14-1]: Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
-## 3. Kapitel: Verwaltungsrechtliche Bestimmungen
+## 3. Kapitel: Verwaltungsrechtliche Bestimmungen[^3_kapitel_verwaltungsrechtliche_bestimmu-1]
 
-### 1. Abschnitt: Preisbekanntgabe an Konsumenten
+[^3_kapitel_verwaltungsrechtliche_bestimmu-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
-#### Art. 16 Pflicht zur Preisbekanntgabe <a id="art-16"></a>
+### Art. 16 Pflicht zur Preisbekanntgabe <a id="art-16"></a>
 
 <sup>1</sup> Für Waren, die dem Konsumenten zum Kaufe angeboten werden, ist der tatsächlich zu bezahlende Preis bekannt zu geben, soweit der Bundesrat keine Ausnahmen vorsieht. Ausnahmen sind insbesondere aus technischen oder Sicherheitsgründen zulässig. Dieselbe Pflicht besteht für die vom Bundesrat bezeichneten Dienstleistungen.
 
@@ -202,11 +243,11 @@ Beweislastumkehr
 
 [^art_16-1]: SR 941.20 
 
-#### Art. 17 Preisbekanntgabe in der Werbung <a id="art-17"></a>
+### Art. 17 Preisbekanntgabe in der Werbung <a id="art-17"></a>
 
 Werden Preise oder Preisreduktionen in der Werbung angezeigt, so richtet sich deren Bekanntgabe nach den vom Bundesrat zu erlassenden Bestimmungen.
 
-#### Art. 18 Irreführende Preisbekanntgabe <a id="art-18"></a>
+### Art. 18 Irreführende Preisbekanntgabe <a id="art-18"></a>
 
 Es ist unzulässig, in irreführender Weise:
 
@@ -214,7 +255,7 @@ Es ist unzulässig, in irreführender Weise:
 - b. auf Preisreduktionen hinzuweisen oder
 - c. neben dem tatsächlich zu bezahlenden Preis weitere Preise aufzuführen.
 
-#### Art. 19 Auskunftspflicht <a id="art-19"></a>
+### Art. 19 Auskunftspflicht <a id="art-19"></a>
 
 <sup>1</sup> Die zuständigen Organe der Kantone können Auskünfte einholen und Unterlagen verlangen, soweit es die Abklärung des Sachverhalts erfordert.
 
@@ -233,21 +274,41 @@ Es ist unzulässig, in irreführender Weise:
 [^art_19-2]: SR 312.0 
 [^art_19-3]: Fassung gemäss Anhang 1 Ziff. II 7 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085). 
 
-#### Art. 20 Vollzug <a id="art-20"></a>
+### Art. 20 Vollzug <a id="art-20"></a>
 
 <sup>1</sup> Der Vollzug obliegt den Kantonen, die Oberaufsicht dem Bund.
 
 <sup>2</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-### 2. Abschnitt: Ausverkäufe und ähnliche Veranstaltungen
+## 3a. Kapitel:[^3a_kapitel_39_zusammenarbeit_mit_ausländ-1] Zusammenarbeit mit ausländischen Aufsichtsbehörden
 
-#### Art. 21–22[^art_21-1] <a id="art-21"></a> <a id="art-22"></a>
+[^3a_kapitel_39_zusammenarbeit_mit_ausländ-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
-[^art_21-1]: Aufgehoben durch Ziff. I des BG vom 24. März 1995 (AS 1995 4086; BBl 1994 III 442). 
+### Art. 21 Zusammenarbeit <a id="art-21"></a>
 
-## 4. Kapitel: Strafbestimmungen[^4_kapitel_strafbestimmungen28-1]
+<sup>1</sup> Die für den Vollzug dieses Gesetzes zuständigen Bundesbehörden können mit den zuständigen ausländischen Behörden sowie mit internationalen Organisationen oder Gremien zusammenarbeiten und insbesondere Erhebungen koordinieren, sofern:
 
-[^4_kapitel_strafbestimmungen28-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
+- a. dies zur Bekämpfung unlauteren Geschäftsgebarens erforderlich ist; und
+- b. die ausländischen Behörden, internationalen Organisationen oder Gremien an das Amtsgeheimnis gebunden sind oder einer entsprechenden Verschwiegenheitspflicht unterliegen.
+
+<sup>2</sup> Der Bundesrat kann Staatsverträge über die Zusammenarbeit mit ausländischen Aufsichtsbehörden zur Bekämpfung unlauteren Geschäftsgebarens abschliessen.
+
+### Art. 22 Datenbekanntgabe <a id="art-22"></a>
+
+<sup>1</sup> Die für den Vollzug dieses Gesetzes zuständigen Bundesbehörden können im Rahmen der Zusammenarbeit gemäss Artikel 21 ausländischen Behörden und inter-nationalen Organisationen oder Gremien Daten über Personen und Handlungen bekannt geben, namentlich über:
+
+- a. Personen, die an einem unlauteren Geschäftsgebaren beteiligt sind;
+- b. den Versand von Werbeschreiben sowie sonstige Unterlagen, die ein unlauteres Geschäftsgebaren dokumentieren;
+- c. die finanzielle Abwicklung des Geschäfts;
+- d. die Sperrung von Postfächern.
+
+<sup>2</sup> Sie können die Daten bekannt geben, wenn die Datenempfänger zusichern, dass sie Gegenrecht halten und die Daten nur zur Bekämpfung unlauteren Geschäftsgebarens bearbeiten. Artikel 6 des Bundesgesetzes vom 19. Juni 1992[^art_22-1] über den Datenschutz bleibt vorbehalten.
+
+<sup>3</sup> Handelt es sich beim Datenempfänger um eine internationale Organisation oder ein internationales Gremium, so können sie die Daten auch ohne Gegenrecht bekannt geben.
+
+[^art_22-1]: SR 235.1 
+
+## 4. Kapitel: Strafbestimmungen
 
 ### Art. 23[^art_23-1] <a id="art-23"></a>
 
@@ -257,8 +318,11 @@ Unlauterer Wettbewerb
 
 <sup>2</sup> Strafantrag stellen kann, wer nach den Artikeln 9 und 10 zur Zivilklage berechtigt ist.
 
+<sup>3</sup> Der Bund hat im Verfahren die Rechte eines Privatklägers.[^art_23-3]
+
 [^art_23-1]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983). 
 [^art_23-2]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459). 
+[^art_23-3]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
 ### Art. 24 Verletzung der Pflicht zur Preisbekanntgabe an Konsumenten <a id="art-24"></a>
 
@@ -266,7 +330,8 @@ Unlauterer Wettbewerb
 
 - a. die Pflicht zur Preisbekanntgabe (Art. 16) verletzt;
 - b. den Vorschriften über die Preisbekanntgabe in der Werbung (Art. 17) zuwiderhandelt;
-- c. in irreführender Weise Preise bekannt gibt (Art. 18); d. die Auskunftspflicht im Zusammenhang mit der Preisbekanntgabe (Art. 19) verletzt;
+- c. in irreführender Weise Preise bekannt gibt (Art. 18);
+- d. die Auskunftspflicht im Zusammenhang mit der Preisbekanntgabe (Art. 19) verletzt;
 - e. den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe (Art. 16 und 20) zuwiderhandelt,
 
 wird mit Busse bis zu 20 000 Franken bestraft.[^art_24-1]
@@ -289,9 +354,9 @@ Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen s
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>2</sup> Die kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse aus dem Bereich der Preisbekanntgabe an Konsumenten unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft zuhanden des Eidgenössischen Volkswirtschaftsdepartements mit.[^art_27-1]
+<sup>2</sup> Die kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausführung der Bundesanwaltschaft und dem Eidgenössischen Volkswirtschaftsdepartement mit.[^art_27-1]
 
-[^art_27-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Nov. 1995 (AS 1995 4086; BBl 1994 III 442). 
+[^art_27-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
 ## 5. Kapitel: Schlussbestimmungen
 
@@ -307,6 +372,6 @@ Das Bundesgesetz vom 30. September 1943[^art_28-1] über den unlauteren Wettbewe
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 198836
+Datum des Inkrafttretens: 1. März 198849
 
-<sup>36</sup> BRB vom 14. Dez. 1987 
+<sup>49</sup> BRB vom 14. Dez. 1987 
