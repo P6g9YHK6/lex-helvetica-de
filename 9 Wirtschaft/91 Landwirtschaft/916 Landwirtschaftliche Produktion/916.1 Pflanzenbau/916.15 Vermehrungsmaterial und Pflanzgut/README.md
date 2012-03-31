@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,5 @@
 | [916.151.1](916.151.1%20Verordnung%20des%20EVD%20%C3%BCber%20Saat-%20und%20Pflanzgut%20von%20Acker%E2%80%A6%20%28Saat-%20und%20Pflanzgut-Verordnung%20des%20EVD%29.md) | Verordnung des EVD über Saat- und Pflanzgut von Acker- und Futterpflanzenarten (Saat- und Pflanzgut-Verordnung des EVD) |  | 1999-01-01 | 2010-07-01 ([AS 2010 2763](https://fedlex.data.admin.ch/eli/oc/2010/361)) |
 | [916.151.2](916.151.2%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Produktion%20und%20das%20Inverkehrbringen%20von%20anerkanntem%20Vermehrungsmaterial%E2%80%A6.md) | Verordnung des EVD über die Produktion und das Inverkehrbringen von anerkanntem Vermehrungsmaterial und Pflanzgut von Obst und Beerenobst (Obst- und Beerenobstpflanzgutverordnung des EVD) |  | 1999-07-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [916.151.3](916.151.3%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Produktion%20und%20das%20Inverkehrbringen%E2%80%A6%20%28Rebenpflanzgutverordnung%20des%20EVD%29.md) | Verordnung des EVD über die Produktion und das Inverkehrbringen von Vermehrungsmaterial von Reben (Rebenpflanzgutverordnung des EVD) |  | 2007-01-01 | 2007-01-01 ([AS 2006 5193](https://fedlex.data.admin.ch/eli/oc/2006/789)) |
-| [916.151.4](916.151.4%20Verordnung%20des%20BLW%20%C3%BCber%20ein%20Verbot%20der%20Einfuhr%2C%20des%20Inverkehrbringens%20und%20der%20Verwendung%20bestimmter%E2%80%A6.md) | Verordnung des BLW vom 13. Juli 2011 über ein Verbot der Einfuhr, des Inverkehrbringens und der Verwendung bestimmter Samen und Bohnen aus Ägypten |  | 2011-07-14 | 2011-11-01 ([AS 2011 4853](https://fedlex.data.admin.ch/eli/oc/2011/690)) |
 | [916.151.6](916.151.6%20Verordnung%20des%20BLW%20%C3%BCber%20den%20Sortenkatalog%20f%C3%BCr%20Getreide%2C%20Kartoffeln%E2%80%A6%20%28Sortenkatalog-Verordnung%29.md) | Verordnung des BLW vom 7. Dezember 1998 über den Sortenkatalog für Getreide, Kartoffeln, Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben (Sortenkatalog-Verordnung) |  | 1999-01-01 | 2011-06-01 ([AS 2011 2151](https://fedlex.data.admin.ch/eli/oc/2011/293)) |
 | [916.151.7](916.151.7%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Liste%20von%20Rebsorten%20zur%20Anerkennung%E2%80%A6%20%28Rebsortenverordnung%29.md) | Verordnung des BLW vom 17. Januar 2007 über die Liste von Rebsorten zur Anerkennung und zur Produktion von Standardmaterial und das Rebsortenverzeichnis (Rebsortenverordnung) |  | 2007-03-01 | 2011-06-01 ([AS 2011 2169](https://fedlex.data.admin.ch/eli/oc/2011/294)) |
