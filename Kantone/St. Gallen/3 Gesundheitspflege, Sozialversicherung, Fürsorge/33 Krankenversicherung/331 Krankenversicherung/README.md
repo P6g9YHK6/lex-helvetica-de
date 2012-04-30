@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 112](https://img.shields.io/badge/Erlasse-112-A3261F)
+![Erlasse: 117](https://img.shields.io/badge/Erlasse-117-A3261F)
 
 ## Erlasse
 
@@ -111,6 +111,11 @@
 | [331.561](331.561%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20der%20Stiftung%20Pro%20Senectute%20und%20sant%C3%A9suisse%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen der Stiftung Pro Senectute und santésuisse über die Spitex-Pflichtleistungen nach dem Bundesgesetz über die Krankenversicherung |  | 2008-01-01 | 2008-01-01 |
 | [331.562](331.562%20Regierungsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Tarifvertrags%20zwischen%20dem%20Ostschweizerischen%E2%80%A6.md) | Regierungsbeschluss über die Genehmigung des Tarifvertrags zwischen dem Ostschweizerischen Ophthalmochirurgieverein und santésuisse - Die Schweizer Krankenversicherer betreffend Vergütung der Fallpreispauschale für ambulante Kataraktoperationen |  | 2008-03-01 | 2008-03-01 |
 | [331.563](331.563%20Regierungsbeschluss%20%C3%BCber%20die%20Tarifvertr%C3%A4ge%20betreffend%20Behandlung%20und%20Pflege%20in%20Alters%E2%80%A6.md) | Regierungsbeschluss über die Tarifverträge betreffend Behandlung und Pflege in Alters- und Pflegeheimen |  | 2008-01-01 | 2010-01-01 |
+| [331.563.1](331.563.1%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20dem%20Verband%20Curaviva%20St.Gallen%20und%20der%20Assura%20Kranken%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen dem Verband Curaviva St.Gallen und der Assura Kranken- und Unfallversicherung sowie der Supra Krankenversicherung über die Akut- und Übergangspflege in Betagten- und Pflegeheimen |  | 2012-05-01 | 2012-05-01 |
+| [331.563.2](331.563.2%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20dem%20Verband%20Curaviva%20St.Gallen%20und%20der%20Helsana%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen dem Verband Curaviva St.Gallen und der Helsana Versicherungen AG über die Akut- und Übergangspflege in Betagten- und Pflegeheimen |  | 2012-05-01 | 2012-05-01 |
+| [331.563.3](331.563.3%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20dem%20Verband%20Curaviva%20St.Gallen%20und%20der%20KPT%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen dem Verband Curaviva St.Gallen und der KPT Krankenkasse AG über die Akut- und Übergangspflege in Betagten- und Pflegeheimen |  | 2012-05-01 | 2012-05-01 |
+| [331.563.4](331.563.4%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20dem%20Verband%20Curaviva%20St.Gallen%20und%20der%20Sanitas%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen dem Verband Curaviva St.Gallen und der Sanitas Grundversicherungen AG über die Akut- und Übergangspflege in Betagten- und Pflegeheimen |  | 2012-05-01 | 2012-05-01 |
+| [331.563.5](331.563.5%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20dem%20Verband%20Curaviva%20St.Gallen%20und%20der%20Tarifsuisse%20AG%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen dem Verband Curaviva St.Gallen und der Tarifsuisse AG über die Akut- und Übergangspflege in Betagten- und Pflegeheimen |  | 2012-05-01 | 2012-05-01 |
 | [331.564](331.564%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20betreffend%20Impfungen%20von%20Schulkindern.md) | Regierungsbeschluss über den Vertrag betreffend Impfungen von Schulkindern |  | 2009-01-01 | 2009-01-01 |
 | [331.565](331.565%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20mit%20der%20Assura%20betreffend%20Impfungen%20von%20Schulkindern.md) | Regierungsbeschluss über den Vertrag mit der Assura betreffend Impfungen von Schulkindern |  | 2009-11-03 | 2009-11-03 |
 | [331.566](331.566%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20zwischen%20der%20Klinik%20Marienfried%2C%20Niederuzwil%2C%20und%20sant%C3%A9suisse%20%E2%80%A6.md) | Regierungsbeschluss über den Vertrag zwischen der Klinik Marienfried, Niederuzwil, und santésuisse - Die Schweizer Krankenversicherer betreffend stationäre Behandlungen auf der allgemeinen Abteilung |  | 2009-01-01 | 2009-01-01 |
