@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2009-04-01"
+version_date: "2012-05-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -301,7 +301,7 @@ Budgetkredite dürfen grundsätzlich nicht überschritten werden.
 
 <sup>1</sup> Der Regierungsrat kann dem Kantonsrat einen Nachtragskredit beantragen, wenn ein Budgetkredit nicht ausreicht.
 
-<sup>2</sup> Nachtragskreditbegehren unterhalb der Beträge gemäss § 18 Abs. 2 sind nicht zulässig.
+<sup>2</sup> Nachtragskreditbegehren unterhalb der Beträge gemäss § 18 Abs. 2 sind nicht zulässig.
 
 [^art_21-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
@@ -529,11 +529,12 @@ a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwinge
 
 b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen Bausubstanz nötig ist,
 
-c. sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden,
+c.[^art_37-2] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
 
 d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens betrifft.
 
 [^art_37-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+[^art_37-2]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
 
 ### Verpflichtungskredit
 
@@ -860,7 +861,7 @@ d. die Erstellung der Staatsfinanzstatistik.
 
 <sup>2</sup> Der Fonds wird aus Erträgen der Genossenschaft Interkantonale Landeslotterie gespiesen.
 
-<sup>3</sup> Der Regierungsrat entscheidet über Ausgaben bis 500 000 Franken pro Vorhaben und insgesamt bis 10 Millionen Franken pro Jahr.
+<sup>3</sup> Der Regierungsrat entscheidet über Ausgaben bis 500000 Franken pro Vorhaben und insgesamt bis 10 Millionen Franken pro Jahr.
 
 [^art_61-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
@@ -925,7 +926,7 @@ vom 12. März 2008 (OS 63, 134)
 
 Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008, für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung 2008 durch den Kantonsrat weiter.
 
-Die mit dem CRG, der Rechnungslegungsverordnung vom 29.August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung entfernt.
+Die mit dem CRG, der Rechnungslegungsverordnung vom 29.August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung entfernt.
 
 ## Übergangsbestimmung zur Änderung vom 24. November 2008
 

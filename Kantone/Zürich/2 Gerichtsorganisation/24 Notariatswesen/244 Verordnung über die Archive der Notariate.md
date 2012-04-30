@@ -3,214 +3,395 @@ canton: "ZH"
 nr: "244"
 title: "Verordnung über die Archive der Notariate"
 link: "https://www.lexfind.ch/fe/de/tol/22559"
-version_date: "1990-01-01"
+version_date: "2012-05-01"
 type: "Verordnung"
 in_force_since: "1990-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung über die Archive der Notariate (Notariatsarchiv-Verordnung) 
+# Verordnung über die Archive der Notariate 
 
-(vom 14. Dezember 1988)[^preamble-1]
+(vom 7. Dezember 2011)[^preamble-1][^preamble-2]
 
 Das Obergericht,
 
-gestützt auf § 32 des Gesetzes über das Notariatswesen vom 9. Juni 1985[^preamble-2],
+gestützt auf § 32 des Notariatsgesetzes vom 9. Juni 1985[^preamble-3] und § 6 Abs. 1 des Archivgesetzes vom 24. September 1995[^preamble-4],
 
 beschliesst:
 
-[^preamble-1]: OS 51, 32.
-[^preamble-2]: 242.
+[^preamble-1]: OS 67, 123; Begründung siehe ABl 2012, 273.
+[^preamble-2]: Inkrafttreten: 1. Mai 2012.
+[^preamble-3]: LS 242.
+[^preamble-4]: LS 432.11; heute: LS 170.6.
 
-## I. Allgemeine Bestimmungen
+## I. Geltungsbereich
 
 ### Organisation
 
-#### § 1. <a id="art-1"></a>
+#### § 1. <a id="art-1"></a>
 
-Die Notariatsarchive (Archive der Notariate, Grundbuch- und Konkursämter sowie des Schiffsregisteramtes) sind selbständige Teile des zürcherischen Archivwesens.
+Diese Verordnung regelt die Archivierung der Akten der Notariate, Grundbuch- und Konkursämter sowie des Schiffregisteramtes.
 
-Das Staatsarchiv übernimmt die gemäss § 9 abzuliefernden Bestände.
+## II. Allgemeine Bestimmungen
 
-### Archivführung
+### Zweck
 
-#### § 2. <a id="art-2"></a>
+#### § 2. <a id="art-2"></a>
 
-Der Notar ist für die ordnungsgemässe Führung des Archivs verantwortlich.
+Das Notariatsarchiv bezweckt, sämtliche im Geschäftsbetrieb erstellten oder beigezogenen Akten zur weiteren Benützung durch die Parteien, Amtsstellen oder Dritte zu gewährleisten.
+
+### Aktenarten
+
+#### § 3. <a id="art-3"></a>
+
+Akten sind schriftliche, elektronische und andere Aufzeichnungen im Sinne von § 3 des Archivgesetzes[^art_3-1], die durch die in § 1 genannten Ämter erstellt oder beigezogen wurden.
+
+[^art_3-1]: LS 432.11; heute: LS 170.6.
 
 ### Aufsicht
 
-#### § 3. <a id="art-3"></a>
+#### § 4. <a id="art-4"></a>
 
 Die Aufsicht über das Archivwesen der Notariate obliegt dem Obergericht.
 
-Das Staatsarchiv überwacht und unterstützt die Einrichtung und Führung der Archive. Zu diesem Zweck hat das Staatsarchiv die Notariate regelmässig zu besuchen und der Verwaltungskommission des Obergerichts darüber Bericht zu erstatten.
+### Archivverzeichnis
 
-Zur Einrichtung neuer Archive hat sich das Staatsarchiv vernehmen zu lassen.
+#### § 5. <a id="art-5"></a>
 
-### Archivbuch
+<sup>1</sup> Über sämtliche Akten, die länger als zehn Jahre aufzubewahren sind, ist ein nach Sachgebieten geordnetes Verzeichnis zu führen. Dieses wird elektronisch geführt.
 
-#### § 4. <a id="art-4"></a>
-
-Über sämtliche Bücher, Pläne und Akten des Notariats ist ein nach Sachgebieten geordnetes Verzeichnis zu führen. Dieses Archivbuch bildet das in Art. 110 Abs. 2 der eidgenössischen Grundbuchverordnung[^art_4-1] vorgeschriebene Registerverzeichnis (§ 9 kant. GBV)[^art_4-2]. Es wird in Buchform oder auf losen Blättern nach den Weisungen der Verwaltungskommission des Obergerichts geführt.
-
-Die Archivalien sind mit den dem Archivbuch entsprechenden Signaturen und Aufschriften zu versehen und nach diesen geordnet aufzubewahren. Die Ablieferung von Archivalien an das Staatsarchiv oder deren Vernichtung ist unter Angabe des Datums im Archivbuch zu vermerken.
-
-[^art_4-1]: SR 211.432.1.
-[^art_4-2]: 252.
+<sup>2</sup> Die Akten sind mit den dem Archivverzeichnis entsprechenden Signaturen und Aufschriften zu versehen und nach diesen geordnet aufzubewahren.
 
 ### Notariatsbibliothek
 
-#### § 5. <a id="art-5"></a>
+#### § 6. <a id="art-6"></a>
 
-Die Notariatsbibliothek enthält die dem Fachbereich der Notariate zugeordneten Bücher, Zeitschriften und Mitteilungen, die Gesetzessammlungen, die Zeitungen, die Rechenschaftsberichte und die Kreisschreibensammlung.
-
-Sie wird von den Vorschriften dieser Verordnung nicht erfasst.
+Die Notariatsbibliothek wird von den Vorschriften dieser Verordnung nicht erfasst.
 
 ### Herausgabe und Einsichtnahme
 
-#### § 6. <a id="art-6"></a>
+#### § 7. <a id="art-7"></a>
 
-Sämtliche Bücher, Pläne und Akten dürfen nur an Gerichte und Strafuntersuchungsbehörden ausgehändigt werden, und zwar auch nur soweit, als sie dem Notariat entbehrlich sind und die Umstände den Er satz durch beglaubigte Abschriften, durch fotomechanische Wiedergabe oder durch die persönliche Einvernahme des Notars nicht erlauben.
+<sup>1</sup> Sämtliche Belege dürfen an Gerichte und Strafuntersuchungsbehörden ausgehändigt werden, aber nur so weit, als sie dem Notariat entbehrlich sind und die Umstände den Ersatz durch beglaubigte Abschriften, durch Fotokopien oder durch die persönliche Einvernahme des Notariates nicht erlauben. Beim Notariat bleibt eine beglaubigte Kopie bei den Akten. Nach Abschluss des Verfahrens sind die Belege dem Notariat zurückgegeben.
 
-Andern Amtsstellen und Privatpersonen sind sie nach Prüfung der Einsichtsberechtigung in den Amtsräumen vorzulegen.
+<sup>2</sup> Anderen Amtsstellen und Dritten sind sie nach Prüfung der Einsichtsberechtigung in den Amtsräumen vorzulegen.
 
-Im übrigen sind die Vorschriften der Notariatsverordnung anwendbar.
+## III. Elektronische Dokumentenverwaltung
 
-### Mikroverfilmung
+### Elektronische Dokumentenverwaltung
 
-#### § 7. <a id="art-7"></a>
+#### § 8. <a id="art-8"></a>
 
-Die Verwaltungskommission des Obergerichts kann Vorschriften über die Mikroverfilmung von Akten und Archivalien erlassen.
+<sup>1</sup> In der elektronischen Dokumentenverwaltung werden mit der Einführung des informatisierten Grundbuches die Hauptbücher sowie die Servitutenprotokolle erfasst.
 
-## II. Aufbewahrung und Ablieferung
+<sup>2</sup> Ab der Einführung des informatisierten Grundbuches werden die Hauptbelege A in die elektronische Dokumentenverwaltung eingelesen. Die Original-Papierakten sind geordnet und sicher aufzubewahren.
 
-### Aufbewahrungspflicht
+<sup>3</sup> Die elektronischen Akten sind so zu speichern, dass die Anforderungen an die digitale Langzeitsicherung, insbesondere Authentizität, Integrität und dauerhafte Lesbarkeit, erfüllt werden.
 
-#### § 8. <a id="art-8"></a>
+<sup>4</sup> Das Obergericht kann die elektronische Dokumentenverwaltung auf weitere Akten ausdehnen.
 
-Alle Bücher, Pläne und Akten sind dauernd aufzubewahren, so fern durch die nachfolgenden Bestimmungen und weitere eidgenössische oder kantonale Vorschriften nichts anderes bestimmt wird.
+<sup>5</sup> Akten, die für die elektronische Dokumentenverwaltung vorgesehen sind, dürfen das Format DIN A3 nicht überschreiten.
 
-### Ablieferung an das Staatsarchiv
+### Erstellung authentischer Kopien
 
-#### § 9. <a id="art-9"></a>
+#### § 9. <a id="art-9"></a>
 
-An das Staatsarchiv sind abzuliefern:
+Elektronisch archivierte Akten dienen als Grundlage zur Erstellung von authentischen Kopien der Originalakten.
 
-- a) Urkunden, Bücher und Akten aus der Zeit vor 1798,
-- b) Urkunden (entkräftete Grundpfandtitel, Kaufbriefe und dergleichen) aus der Zeit nach 1798 nach den Weisungen des Staatsarchivs,
-- c) nicht mehr verwendete Siegelstempel,
-- d) Protokolle zu Verwaltungsgeschäften (§ 54 NotV)[^art_9-1] und die Konkursprotokolle (Art. 10 KOV)[^art_9-2] 40 Jahre nach Beendigung der Verfahren,
-- e) Geschäftsprotokolle B (Protokollbücher und Belege) und die Protokollbücher der Geschäftsprotokolle A gemäss §§ 1 ff. der Geschäftsordnung[^art_9-3], soweit sie auf dem Notariat nicht mehr benötigt werden,
-- f) Grundprotokolle, Grundregister, Belege und altrechtliche Hilfsregister, soweit sie nach der Inkraftsetzung des eidgenössischen Grundbuchs auf dem Notariat nicht mehr benötigt werden, mit Bewilligung des Notariatsinspektorates,
-- g) Vermessungspläne und Grundkataster, soweit sie auf dem Notariat nicht mehr benötigt werden, mit Bewilligung des Notariatsinspektorates.
+## IV. Anbietepflicht an das Staatsarchiv, Schutzfrist und Vernichtung der Akten
 
-Die Archivalien gemäss Abs. 1 lit. b, d, e und f unterliegen einer Sperrfrist von 70 Jahren im Sinne von § 7 der Verordnung über das Staatsarchiv[^art_9-4].
+### Aufbewahrungsdauer
 
-[^art_9-1]: 242.2.
-[^art_9-2]: SR 281.32.
-[^art_9-3]: Geschäftsordnung des Obergerichts für die Notariate und Grundbuchämter vom 26. 10. 1932. X. X. 03 - xx
-[^art_9-4]: 432.11.
+#### § 10. <a id="art-10"></a>
 
-## III. Vernichtung
+<sup>1</sup> Die Aufbewahrungsdauer richtet sich nach den Bestimmungen im Anhang dieser Verordnung.
 
-### Vernichtung nach 30 Jahren
+<sup>2</sup> Für eingebundene Verzeichnisse und Akten berechnet sich die Frist nach dem letzten Eintrag oder Erledigungsvermerk.
 
-#### § 10. <a id="art-10"></a>
+### Anbietung der elektronischen
 
-Folgende Archivalien können nach 30 Jahren vernichtet werden:
+#### § 11. <a id="art-11"></a>
 
-- a) Depositenverzeichnis (§ 58 Ziff. 5 NotV)[^art_10-1] und Wertschriftenverzeichnis in Konkursen sowie die Akten,
-- b) Beglaubigungskontrolle mit dem Unterschriftenbuch (§ 58 Ziff. 6 NotV)[^art_10-2],
-- c) Wechselkontrolle (§ 58 Ziff. 7 NotV)[^art_10-3],
-- d) Verzeichnis der noch nicht angemeldeten beurkundeten Grundbuchgeschäfte (§ 58 Ziff. 9 NotV)[^art_10-4],
-- e) Aktenausgangskontrollbuch (§ 58 Ziff. 10 NotV)[^art_10-5],
-- f) Akten der Testamentskontrolle (§§ 123, 125, 130 NotV)[^art_10-6],
-- g) Nebenakten (§ 53 NotV[^art_10-7], § 19 kant. GBV[^art_10-8]) ohne Pläne und wichtige Aktenstücke,
-- h) Journalhauptbücher und Kontokorrente.
+Die elektronischen Akten werden dem Staatsarchiv periodisch durch das Notariatsinspektorat angeboten.
 
-[^art_10-1]: 242.2.
-[^art_10-2]: 242.2.
-[^art_10-3]: 242.2.
-[^art_10-4]: 242.2.
-[^art_10-5]: 242.2.
-[^art_10-6]: 242.2.
-[^art_10-7]: 242.2.
-[^art_10-8]: 252.
+### Anbietung der übrigen Akten
 
-### Vernichtung nach 10 Jahren
+#### § 12. <a id="art-12"></a>
 
-#### § 11. <a id="art-11"></a>
+<sup>1</sup> Nach Ablauf der Aufbewahrungsfrist bzw. spätestens nach 100 Jahren sind die Akten dem Staatsarchiv anzubieten.
 
-Folgende Archivalien können nach 10 Jahren vernichtet werden:
+<sup>2</sup> Akten, welche in der elektronischen Dokumentenverwaltung erfasst wurden, können dem Staatsarchiv vor Ablauf der Aufbewahrungsdauer angeboten werden.
 
-- a) Akten in Schuldbetreibungs- und Konkurssachen (Art. 14 Abs. 1 KOV)[^art_11-1], seit Beendigung der Verfahren,
-- b) Akten zu Verwaltungsgeschäften (§ 55 NotV)[^art_11-2], seit Beendigung der Verfahren,
-- c) Sammlung der Wechselprotestkopien und Akten (§ 58 Ziff. 8 NotV)[^art_11-3],
-- d) Sammlung der Doppel der Anzeigen an die Grundpfandgläubiger und das dazugehörende Verzeichnis (§ 10 Ziff. 11 kant. GBV)[^art_11-4],
-- e) Doppel der Anzeigen an das Steueramt gemäss § 86 der Vollziehungsverordnung zum Steuergesetz[^art_11-5],
-- f) Hilfsbücher und Belege zur Buchhaltung,
-- g) Rechnungsdoppel,
-- h) Empfangsscheine zur Pfandtitel- und Titelkontrolle,
-- i) Auszugskontrolle.
+<sup>3</sup> Die Akten sind dem Staatsarchiv geordnet und mit einem Verzeichnis versehen abzuliefern. Nach der Ablieferung geht die Verfügungsgewalt auf das Staatsarchiv über.
 
-[^art_11-1]: SR 281.32.
-[^art_11-2]: 242.2.
-[^art_11-3]: 242.2.
-[^art_11-4]: 252.
-[^art_11-5]: 631.11.
+### Vernichtung
 
-### Andere Vernichtungsfristen
+#### § 13. <a id="art-13"></a>
 
-#### § 12. <a id="art-12"></a>
+<sup>1</sup> Die vom Staatsarchiv nicht übernommenen Akten können nach Ablauf der Aufbewahrungsfrist vernichtet werden, sofern die Akten nicht dauernd im Notariatsarchiv aufzubewahren sind.
 
-Lose Grundkataster und Gebäudeversicherungskataster (§ 10 Ziff. 3 und 4 kant. GBV)[^art_12-1] können vernichtet werden, wenn sie unter Beibehaltung der gleichen Nummer durch neue Karten ersetzt werden. Gebundene Brandkataster können nach der Inkraftsetzung des eidgenössischen Grundbuchs vernichtet werden.
+<sup>2</sup> Es ist dafür zu sorgen, dass ein Missbrauch der Akten ausgeschlossen ist.
 
-[^art_12-1]: 252.
+## V. Schluss- und Übergangsbestimmungen
 
-### Berechnung der Frist bei eingebundenen Archivalien
+### Archivverzeichnis
 
-#### § 13. <a id="art-13"></a>
+#### § 14. <a id="art-14"></a>
 
-Für eingebundene Verzeichnisse und Akten berechnet sich die Frist nach dem letzten Eintrag oder Erledigungsvermerk.
-
-### Vernichtung gelöschter Grundpfandtitel
-
-#### § 14. <a id="art-14"></a>
-
-Die Vernichtung gelöschter Grundpfandtitel richtet sich unter Vorbehalt von § 9 Abs. 1 lit. b dieser Verordnung nach den Bestimmungen der kantonalen Grundbuchverordnung.
-
-### Aktenvernichtung
-
-#### § 15. <a id="art-15"></a>
-
-Bei der Aktenvernichtung ist darauf zu achten, dass ein Missbrauch der Akten ausgeschlossen ist.
-
-## IV. Schluss- und Übergangsbestimmungen
-
-### Vernichtung bestimmter Archivalien
-
-#### § 16. <a id="art-16"></a>
-
-Das Verzeichnis der entkräfteten Pfandtitel (§ 48 GO)[^art_16-1] und das Kopierbuch (§ 71 GO)[^art_16-2] können vernichtet werden.
-
-[^art_16-1]: Geschäftsordnung des Obergerichts für die Notariate und Grundbuchämter vom 26. 10. 1932. X. X. 03 - xx
-[^art_16-2]: Geschäftsordnung des Obergerichts für die Notariate und Grundbuchämter vom 26. 10. 1932. X. X. 03 - xx
-
-### Bereinigung
-
-#### § 17. <a id="art-17"></a>
-
-Die Archivbücher und Archivalien sind nach dem ersten Besuch durch das Staatsarchiv im Sinne von § 3 Abs. 2 dieser Verordnung innert zweier Jahre zu bereinigen.
+Das in Buchform oder auf losen Blättern geführte Archivbuch ist innert fünf Jahren nach Inkrafttreten dieser Verordnung in das elektronische Archivverzeichnis zu übertragen.
 
 ### Aufhebung bisherigen Rechts
 
-#### § 18. <a id="art-18"></a>
+#### § 15. <a id="art-15"></a>
 
-Die Verordnung über die Archive der Notariate, Grundbuch- und Konkursämter und des Schiffsregisteramtes vom 21. Juni 1930 wird aufgehoben.
+Die Verordnung über die Archive der Notariate vom 14. Dezember 1988 wird aufgehoben.
 
 ### Inkrafttreten
 
-#### § 19. <a id="art-19"></a>
+#### § 16. <a id="art-16"></a>
 
-Diese Verordnung bedarf der Genehmigung durch den Bundesrat. Die Verwaltungskommission des Obergerichts bestimmt den Zeitpunkt des Inkrafttretens. Sie ist im Amtsblatt und in der Gesetzessammlung zu veröffentlichen. Durch Beschluss der Verwaltungskommission des Obergerichts vom 27. Februar 1990 wurde die vorstehende Verordnung rückwirkend auf den 1. Januar 1990 in Kraft gesetzt.
+Diese Verordnung bedarf der Genehmigung[^art_16-1] des Bundes. Die Verwaltungskommission des Obergerichts bestimmt den Zeitpunkt des Inkrafttretens.
+
+[^art_16-1]: Vom Bund genehmigt am 25. Januar 2012.
+
+## Anhang
+
+| Nr. | Titel | Beschreibung, alternative | Aufbewahrungsfrist |
+|---|---|---|---|
+
+Bezeichnungen, Bemerkungen
+
+1 Grundbuchbereich und Notariatsbereich A
+
+1.1 Grundbuch
+
+| 1.1.1 | Grundbuchprotokolle, Grundregister, | Grundbuchkollektivblätter und | zeitlich |
+|---|---|---|---|
+| Grundbücher | Grundregisterkollektivblätter samt | unbeschränkt |
+
+Liegenschaftsbeschreibungen
+
+| 1.1.2 | Hauptbelege A | Grundbuchbelege, Planakten | zeitlich |
+|---|---|---|---|
+
+unbeschränkt
+
+| 1.1.3 | Tagebücher | zeitlich |
+|---|---|---|
+
+unbeschränkt
+
+| 1.1.4 | Vermessungspläne | Grundbuchpläne, Mutationen | zeitlich |
+|---|---|---|---|
+
+unbeschränkt
+
+1.2 Hilfsregister
+
+1.2.1 Eidgenössische Hilfsregister
+
+| 1.2.1.1 | Eigentümerverzeichnis | zeitlich |
+|---|---|---|
+
+unbeschränkt
+
+| 1.2.1.2 | Gäubigerregister | zeitlich |
+|---|---|---|
+
+unbeschränkt
+
+1.2.2 Kantonale Hilfsregister
+
+| 1.2.2.1 | Servitutenprotokoll | zeitlich |
+|---|---|---|
+
+unbeschränkt
+
+| 1.2.2.2 | Grundkataster | Lose Grundkataster können vernich­ | zeitlich |
+|---|---|---|---|
+| tet werden, wenn sie unter Beibehal­ | unbeschränkt |
+
+tung der gleichen Nummer durch neue Karten ersetzt werden.
+
+| 1.2.2.3 | Verzeichnis der Korporations­ | zeitlich |
+|---|---|---|
+| teilsrechte | unbeschränkt |
+| 1.2.2.4 | Strassenverzeichnis | zeitlich |
+
+unbeschränkt
+
+| 1.2.2.5 | Verzeichnis der öffentlichen | zeitlich |
+|---|---|---|
+| Gewässer | unbeschränkt |
+| Nr. | Titel | Beschreibung, alternative | Aufbewahrungsfrist |
+
+Bezeichnungen, Bemerkungen
+
+| 1.2.2.6 | Flurwegverzeichnis | zeitlich |
+|---|---|---|
+
+unbeschränkt
+
+| 1.2.2.7 | Schuldbriefregister | Titelkontrolle, Pfandtitelverzeichnis | 30 Jahre |
+|---|---|---|---|
+| 1.1.2.8 | Sammlung der Doppel der Anzeigen | 10 Jahre |
+
+an die Grundpfandgläubiger und das dazugehörende Verzeichnis
+
+| 1.2.3 | Aufgehobene Hilfsregister | Pfandbuch, Berichtigungsbuch, | zeitlich |
+|---|---|---|---|
+| Urkundenbuch A | unbeschränkt |
+| 1.3 | Diverses |
+| 1.3.1 | Auszugskontrolle | 10 Jahre |
+| 1.3.2 | Empfangsscheine zum Schuld­ | 10 Jahre |
+
+briefregister
+
+| 1.3.3 | Gelöschte Grundpfandtitel | Die Vernichtung gelöschter Grund­ |
+|---|---|---|
+
+pfandtitel richtet sich nach den Bestimmungen der kantonalen Grundbuchverordnung.
+
+| 1.3.4 | Nebenbelege A | Pläne und wichtige Aktenstücke sind | 30 Jahre |
+|---|---|---|---|
+
+dauernd aufzubewahren.
+
+| 1.3.5 | Akten zur Grundbucheinführung, | 80 Jahre nach Ein­ |
+|---|---|---|
+| Verzeichnis der Streitfälle, Akten von | führung des jeweili­ |
+| Güterzusammenlegungen, Akten von | gen Grundbuchs |
+
+Waldzusammenlegungen
+
+| 1.3.6 | Handänderungsanzeigen | 10 Jahre |
+|---|---|---|
+
+und Beurkundungsanzeigen
+
+| 1.3.7 | Verzeichnis der noch nicht ange­ | Beurkundungsverzeichnis | 30 Jahre |
+|---|---|---|---|
+
+meldeten beurkundeten Grundbuchgeschäfte
+
+1.4 Schiffsregister
+
+| 1.4.1 | Hauptbuch | zeitlich |
+|---|---|---|
+
+unbeschränkt
+
+| 1.4.2 | Tagebuch | zeitlich |
+|---|---|---|
+
+unbeschränkt
+
+| 1.4.3 | Hilfsregister | Eigentümerverzeichnis, Gläubiger­ | zeitlich |
+|---|---|---|---|
+| register, Pfändungsregister, | unbeschränkt |
+
+Berichtigungsbuch
+
+| Nr. | Titel | Beschreibung, alternative | Aufbewahrungsfrist |
+|---|---|---|---|
+
+Bezeichnungen, Bemerkungen
+
+2 Notariatsbereich B
+
+| 2.1 | Hauptbelege B | Protokollbücher und Belege | 80 Jahre |
+|---|---|---|---|
+
+(Urkundenbuch B)
+
+| 2.2 | Nebenbelege B | 30 Jahre |
+|---|---|---|
+| 2.3 | Testamentskontrolle | 80 Jahre |
+| 2.4 | Testatorenkartei | 80 Jahre |
+| 2.5 | Akten Testamentskontrolle | 30 Jahre |
+| 2.6 | Geschäftsverzeichnis über | 80 Jahre |
+
+Erbschaftssachen und andere Verwaltungsgeschäfte
+
+| 2.7 | Protokolle zu Verwaltungs- | 40 Jahre |
+|---|---|---|
+| geschäften (Erbschaftssachen | seit Beendigung |
+| und dergleichen) | der Verfahren |
+| 2.8 | Akten zu Erbschaftssachen und | 10 Jahre |
+| anderen Verwaltungsgeschäften | seit Beendigung |
+
+der Verfahren
+
+| 2.9 | Depositenverzeichnis | 30 Jahre |
+|---|---|---|
+
+und dazugehörende Akten
+
+| 2.10 | Beglaubigungskontrolle mit dem | 30 Jahre |
+|---|---|---|
+
+Unterschriftenbuch und dazugehörende Akten
+
+| 2.11 | Wechselkontrolle | 30 Jahre |
+|---|---|---|
+| 2.12 | Sammlung der Wechselprotest- | 10 Jahre |
+
+kopien und dazugehörende Akten
+
+3 Konkursbereich
+
+| 3.1 | Konkursprotokolle | 40 Jahre |
+|---|---|---|
+| und Konkursverzeichnisse | seit Beendigung |
+
+der Verfahren
+
+| 3.2 | Akten in Schuldbetreibungs- | 10 Jahre |
+|---|---|---|
+| und Konkurssachen | seit Beendigung |
+
+der Verfahren
+
+| 3.3 | Wertschriftenverzeichnis | 30 Jahre |
+|---|---|---|
+
+in Konkursen
+
+| Nr. | Titel | Beschreibung, alternative | Aufbewahrungsfrist |
+|---|---|---|---|
+
+Bezeichnungen, Bemerkungen
+
+| 3.4 | Akten zum Wertschriftenverzeichnis | 10 Jahre |
+|---|---|---|
+
+in Konkursen
+
+4 Diverses
+
+4.1 Rechnungsführung
+
+| 4.1.1 | Journalhauptbücher | 30 Jahre |
+|---|---|---|
+
+und Kontokorrente
+
+| 4.1.2 | Hilfsbücher und Belege | 10 Jahre |
+|---|---|---|
+
+zur Buchhaltung
+
+| 4.1.3 | Rechnungsdoppel | 10 Jahre |
+|---|---|---|
+| 4.2 | Personalakten | Die Aufbewahrung |
+
+von Personalakten richtet sich nach der Vollzugsverordnung zum Personalgesetz (LS 177.111).
+
+| 4.3 | Archivverzeichnis | Archivbuch | zeitlich |
+|---|---|---|---|
+
+unbeschränkt
+
+| 4.4 | Akten zum Archivverzeichnis | 30 Jahre |
+|---|---|---|
+| 4.5 | Aktenausgangskontrolle | 30 Jahre |
