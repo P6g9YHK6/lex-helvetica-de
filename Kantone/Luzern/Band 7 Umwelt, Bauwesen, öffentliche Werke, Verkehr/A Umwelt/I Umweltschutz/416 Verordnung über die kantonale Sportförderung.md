@@ -3,7 +3,7 @@ canton: "LU"
 nr: "416"
 title: "Verordnung über die kantonale Sportförderung"
 link: "https://www.lexfind.ch/fe/de/tol/10117"
-version_date: "2011-09-01"
+version_date: "2012-05-01"
 type: "Verordnung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -11,22 +11,26 @@ source_format: "pdf"
 
 # Nr. 416 Verordnung über die kantonale Sportförderung 
 
-## vom 13. Dezember 2005* (Stand 1. September 2011)
+## vom 13. Dezember 2005* (Stand 1. Mai 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 7 Absatz 3 des Bundesgesetzes über die Förderung von Turnen und Sport vom 17. März 1972[^vom_13_dezember_2005_stand_1_september_2-1] und § 57 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_13_dezember_2005_stand_1_september_2-2] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf Artikel 7 Absatz 3 des Bundesgesetzes über die Förderung von Turnen und Sport vom 17. März 1972[^vom_13_dezember_2005_stand_1_mai_2012-1] und § 57 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_13_dezember_2005_stand_1_mai_2012-2] , auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_13_dezember_2005_stand_1_september_2-1]: SR 415.0
-[^vom_13_dezember_2005_stand_1_september_2-2]: SRL Nr. 400a
+[^vom_13_dezember_2005_stand_1_mai_2012-1]: SR 415.0
+[^vom_13_dezember_2005_stand_1_mai_2012-2]: SRL Nr. 400a
 
 ### § 1 <a id="art-1"></a>
 
 Allgemeines Diese Verordnung regelt den Vollzug von «Jugend und Sport», die Verwendung der Sport-Toto-Gelder sowie die weitere Sportförderung im Kanton Luzern.
 
-### kantonalen Sportkommission über Einzelbeiträge von mehr als 20000 Franken nach den dafür geltenden Vorschriften. Beiträge über 50000 Franken bedürfen der Genehmigung des Regierungsrates.
+### kantonalen Sportkommission über Einzelbeträge von mehr als 20000 Franken nach den dafür geltenden Vorschriften. Beiträge über 100000 Franken bedürfen der Genehmigung des Regierungsrates[^kantonalen_sportkommission_über_einzelbe-1] .
+
+[^kantonalen_sportkommission_über_einzelbe-1]: Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. Mai 2012 (G 2012 98).
+
+### 7
 
 #### § 2 <a id="art-2"></a>
 
@@ -34,15 +38,13 @@ Allgemeines Diese Verordnung regelt den Vollzug von «Jugend und Sport», die Ve
 
 c. es entscheidet im Rahmen der Verwendung der Sport-Toto-Gelder auf Antrag der
 
-<sup>3</sup> Im Rahmen der Förderung des ausserschulischen Jugendsports bezeichnet das Gesundheits- und Sozialdepartement die beitragsberechtigten Verbände und Organisationen und bestimmt die Sportfächer, in denen die Jugendsportleiterinnen und -leiter auszubilden sind.[^art_2-1]
-
-[^art_2-1]: Fassung gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235).
+<sup>3</sup> Im Rahmen der Förderung des ausserschulischen Jugendsports bezeichnet das Gesundheits- und Sozialdepartement die beitragsberechtigten Verbände und Organisationen und bestimmt die Sportfächer, in denen die Jugendsportleiterinnen und -leiter auszubilden sind.
 
 ### Kantonale Sportkommission
 
-### Sport»,[^sport_der_kantonalen_sportförderung_9-1] der kantonalen Sportförderung, 9
+### Sport»,[^sport_der_kantonalen_sportförderung_10-1] der kantonalen Sportförderung, 10
 
-[^sport_der_kantonalen_sportförderung_9-1]: Fassung gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235).
+[^sport_der_kantonalen_sportförderung_10-1]: Fassung gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235).
 
 ### träge bis 20000 Franken nach den dafür geltenden Vorschriften.
 
@@ -73,6 +75,10 @@ Unter Vorbehalt des Bundesrechts besteht kein Anspruch auf Leistungen des Kanton
 
 3
 
+b. Reglement für die Expertenkommission Jugend und Sport vom 10. Dezember 1991<sup>13</sup> , c. Verordnung über die Zusatzangebote zur Volksschule vom 4. Dezember 2001 .
+
+<sup>14</sup>
+
 #### § 6 <a id="art-6"></a>
 
 Inkrafttreten Die Verordnung tritt am 1. Januar 2006 in Kraft. Sie ist zu veröffentlichen.
@@ -81,4 +87,6 @@ Luzern, 13. Dezember 2005
 
 Im Namen des Regierungsrates Der Schultheiss: Max Pfister Der Staatsschreiber: Viktor Baumeler
 
-<sup>13</sup> <sup>G 2001 428 (SRL Nr. 407)</sup>
+<sup>13</sup> <sup>G 1991 360 (SRL Nr. 556)</sup>
+
+<sup>14</sup> <sup>G 2001 428 (SRL Nr. 407)</sup>
