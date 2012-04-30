@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -11,8 +11,7 @@
 | [214.1](214.1%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28Grundbuchgesetz%2C%20GBG%29.md) | Gesetz über das Grundbuch | Grundbuchgesetz, GBG | 2002-01-01 | 2012-01-01 |
 | [214.11](214.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28Kantonale%20Grundbuchverordnung%2C%20kGBV%29.md) | Vollziehungsverordnung zum Gesetz über das Grundbuch | Kantonale Grundbuchverordnung, kGBV | 1998-02-13 | 2012-01-01 |
 | [214.12](214.12%20Vollzugsverordnung%20%C3%BCber%20die%20Grundbuchgeb%C3%BChren%20%28Grundbuchgeb%C3%BChrenverordnung%2C%20GBGebV%29.md) | Vollzugsverordnung über die Grundbuchgebühren | Grundbuchgebührenverordnung, GBGebV | 2002-01-01 | 2010-03-15 |
-| [214.2](214.2%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20und%20das%20Landinformationssystem%20%28Vermessungsverordnung%29.md) | Verordnung über die amtliche Vermessung und das Landinformationssystem | Vermessungsverordnung | 1999-01-01 | 2011-01-01 |
-| [214.21](214.21%20Verordnung%20%C3%BCber%20die%20Erhebung%20und%20Schreibweise%20der%20Lokalnamen%20%28Nomenklaturverordnung%29.md) | Verordnung über die Erhebung und Schreibweise der Lokalnamen | Nomenklaturverordnung | 2002-01-01 | 2002-01-01 |
+| [214.2](214.2%20Gesetz%20%C3%BCber%20Geoinformation%20%28Kantonales%20Geoinformationsgesetz%2C%20kGeoIG%29.md) | Gesetz über Geoinformation | Kantonales Geoinformationsgesetz, kGeoIG | 1999-01-01 | 2012-05-01 |
 | [214.221](214.221%20Regierungsratsbeschluss%20%C3%BCber%20die%20Anerkennung%20der%20neuen%20Form%20der%20amtlichen%20Vermessung%E2%80%A6.md) | Regierungsratsbeschluss über die Anerkennung der neuen Form der amtlichen Vermessung für das Siedlungs- und Berggebiet |  | 1995-07-17 | 1995-07-17 |
 | [214.222](214.222%20Reglement%20%C3%BCber%20das%20Meldewesen%20der%20amtlichen%20Vermessung.md) | Reglement über das Meldewesen der amtlichen Vermessung |  | 1996-11-25 | 1996-11-25 |
 | [214.3](214.3%20Hypothekar-Gesetz.md) | Hypothekar-Gesetz |  | 1900-04-29 | 1987-01-01 |
