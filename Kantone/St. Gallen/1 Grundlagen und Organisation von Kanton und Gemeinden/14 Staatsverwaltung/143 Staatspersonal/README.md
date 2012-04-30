@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [143.1](143.1%20Grossratsbeschluss%20%C3%BCber%20die%20Besoldung%20der%20Magistratspersonen%20%281989%29.md) | Grossratsbeschluss über die Besoldung der Magistratspersonen |  | 1989-01-01 | - |
 | [143.1](143.1%20Personalgesetz%20%28PersG%29.md) | Personalgesetz | PersG | 2012-01-01 | 2012-01-31 |
 | [143.2](143.2%20Besoldungsverordnung%20%28BesV%29.md) | Besoldungsverordnung | BesV | 2005-07-01 | 2009-06-01 |
 | [143.20](143.20%20Verordnung%20%C3%BCber%20den%20Staatsdienst.md) | Verordnung über den Staatsdienst |  | 2005-07-01 | 2011-03-01 |
