@@ -4,24 +4,24 @@ nr: "805"
 title: "Medizinalberufeverordnung"
 short: "MbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/805"
-version_date: "2011-02-01"
+version_date: "2012-05-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1995-07-01"
 source_format: "pdf"
 ---
 
-## Nr. 805 Verordnung über die universitären Medizinalberufe 
+# Nr. 805 Verordnung über die universitären Medizinalberufe 
 
-## vom 28. April 2009* (Stand 1. Februar 2011)
+## vom 28. April 2009* (Stand 1. Mai 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 32 Absatz 4, 33–35, 42 Absatz 1 und 43 Absatz 3 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_februar_2011-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 32 Absatz 4, 33–35, 42 Absatz 1 und 43 Absatz 3 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_mai_2012-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_april_2009_stand_1_februar_2011-1]: SRL Nr. 800
+[^vom_28_april_2009_stand_1_mai_2012-1]: SRL Nr. 800
 
 ## I. Allgemeine Bestimmungen
 
@@ -77,43 +77,45 @@ b. die Dienststelle Lebensmittelkontrolle und Veterinärwesen bei Tierärztinnen
 
 Die zuständige Dienststelle gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich selbständig ausüben.
 
-### Berufsbezeichnungen
+### Berufsbezeichnungen und Titel[^berufsbezeichnungen_und_titel-1]
 
-### .
+[^berufsbezeichnungen_und_titel-1]: Fassung gemäss Änderung vom 16. März 2012, in Kraft seit dem 1. Mai 2012 (G 2012 83).
+
+### 11 .
+
+### 12
 
 #### § 6 <a id="art-6"></a>
 
-Für die Berufsbezeichnungen gelten die Bestimmungen des eidgenössischen Medizinalberufegesetzes und der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni 2007[^art_6-1]
+<sup>1</sup> Für die Berufsbezeichnungen gelten die Bestimmungen des eidgenössischen Medizinalberufegesetzes und der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni 2007
 
-[^art_6-1]: SR 811.112.0. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+<sup>2</sup> Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden.
 
 #### § 7 <a id="art-7"></a>
 
 4
 
-#### § 8 <a id="art-8"></a>
+<sup>4</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 2 und 3 dürfen ihren Beruf erst selbständig ausüben, wenn die zuständige Dienststelle gemäss § 3 Absatz 1 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat und die Meldung im Register gemäss dem Medizinalberufegesetz eingetragen ist.
 
-Aufzeichnungspflicht
+<sup>5</sup> Die zuständige Dienststelle gemäss § 3 Absatz 1 meldet dem Eidgenössischen Departement des Innern sofort die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur selbständigen Berufsausübung, insbesondere jede Einschränkung der Berufsausübung sowie Disziplinarmassnahmen.
+
+### Aufzeichnungspflicht
+
+#### § 8 <a id="art-8"></a>
 
 <sup>1</sup> Personen, die einen universitären Medizinalberuf ausüben, haben über ihre berufliche Tätigkeit Aufzeichnungen zu machen. Diese müssen Angaben zur Person beziehungsweise zum Tier, zur Diagnose sowie über den Zeitpunkt und die Art der Behandlung enthalten.
 
 <sup>2</sup> Für die Aufzeichnungen über die abgegebenen und die hergestellten Arzneimittel gelten die Bestimmungen der eidgenössischen und der kantonalen Heilmittelgesetzgebung.
 
+### Notfalldienst
+
 #### § 9 <a id="art-9"></a>
 
-Notfalldienst Der Notfalldienst gemäss § 32 Absatz 2 des Gesundheitsgesetzes ist so zu organisieren, dass er innert einer angemessenen Zeit beansprucht werden kann.
+Der Notfalldienst gemäss § 32 Absatz 2 des Gesundheitsgesetzes ist so zu organisieren, dass er innert einer angemessenen Zeit beansprucht werden kann.
+
+### 5
 
 #### § 10 <a id="art-10"></a>
-
-Kosten der Notfallbehandlung
-
-<sup>1</sup> Die Kosten der Notfallbehandlung sind in erster Linie vom Patienten oder von der Patientin zu tragen.
-
-<sup>2</sup> Sie sind vom unterstützungspflichtigen Gemeinwesen zu tragen, wenn für sie im Betreibungsverfahren ein Verlustschein ausgestellt wurde. Auf das Erfordernis des Verlustscheines kann verzichtet werden, wenn a. der Patient oder die Patientin wirtschaftliche Sozialhilfe bezieht oder b. die Betreibung als offensichtlich aussichtslos gilt.
-
-<sup>3</sup> Die Betreibung gilt dann als offensichtlich aussichtslos, wenn in den vorausgegangenen zwei Jahren gegenüber dem Patienten oder der Patientin ein Verlustschein ausgestellt wurde.
-
-<sup>4</sup> Vorbehalten bleiben die Unterhalts- und Unterstützungspflichten der Angehörigen und der Verwandten.
 
 ## II. Tätigkeitsbereiche
 
@@ -123,25 +125,31 @@ Kosten der Notfallbehandlung
 
 ### § 12 <a id="art-12"></a>
 
-5
+Zahnärztinnen und -ärzte
+
+<sup>1</sup> Zahnärztinnen und -ärzte diagnostizieren und behandeln Krankheiten und Anomalien der Zähne, des Kiefers sowie der Mundhöhle und beugen ihnen vor.
 
 <sup>2</sup> Sie sind verpflichtet, für Allgemeinanästhesien einen Arzt oder eine Ärztin beizuziehen.
 
-### § 13 <a id="art-13"></a>
+### .
+
+#### § 13 <a id="art-13"></a>
 
 Chiropraktorinnen und Chiropraktoren
 
 <sup>1</sup> Chiropraktorinnen und Chiropraktoren diagnostizieren und behandeln Krankheiten, Verletzungen und sonstige Störungen des Bewegungsapparates nach den anerkannten Grundsätzen der Chiropraktik.
 
-<sup>2</sup> Sie dürfen a. Röntgenbilder des Bewegungsapparates anfertigen, b. im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der Dienststelle Gesundheit bezeichnet werden<sup>11</sup> .
+<sup>2</sup> Sie dürfen a. Röntgenbilder des Bewegungsapparates anfertigen, b. im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der Dienststelle Gesundheit bezeichnet werden[^art_13-1]
 
 <sup>3</sup> Sie dürfen keine Arzneimittel der Abgabekategorien A, B, C und D abgeben. Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen oder den Patienten oder die Patientin einem Arzt oder einer Ärztin zuzuweisen, wenn Krankheiten vorliegen, die nicht durch manipulative Massnahmen behandelt werden können.
 
-### § 14 <a id="art-14"></a>
+[^art_13-1]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 
-Apothekerinnen und Apotheker
+#### § 14 <a id="art-14"></a>
 
-<sup>1</sup> Apothekerinnen und Apotheker, die eine öffentliche Apotheke führen, sind befugt a. Heilmittel vorrätig zu halten und an das Publikum, an Ärztinnen und Ärzte oder an Spitäler abzugeben, b. ärztliche Rezepte auszuführen, c. Arzneimittel für den eigenen Bedarf nach Formula magistralis und Formula officinalis sowie nach eigener Formel herzustellen; vorbehalten bleiben die Bewilligungen für die Herstellung und den Grosshandel gemäss der Heilmittelgesetzgebung des Bundes, d. unter Einhaltung der Vorschriften der Chemikaliengesetzgebung mit Chemikalien umzugehen, e. Blutentnahmen kapillar sowie klinisch-chemische und mikroskopische Untersuchungen durchzuführen, sofern ihre Fachkenntnisse sie dazu befähigen.
+6
+
+e. Blutentnahmen kapillar sowie klinisch-chemische und mikroskopische Untersuchungen durchzuführen, sofern ihre Fachkenntnisse sie dazu befähigen.
 
 <sup>2</sup> Apothekerinnen oder Apothekern, die eine Spitalapotheke leiten, ist der freie Publikumsverkauf untersagt. Im Übrigen haben sie die Befugnisse gemäss Absatz 1.
 
@@ -149,47 +157,33 @@ Apothekerinnen und Apotheker
 
 <sup>4</sup> Die verantwortlichen Leiterinnen und Leiter öffentlicher Apotheken können mit ihrem Einverständnis vom Gesundheits- und Sozialdepartement beauftragt werden, spezielle präventiv-medizinische Leistungen zu erbringen.
 
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).</sup> 6
-
-### § 15 <a id="art-15"></a>
+#### § 15 <a id="art-15"></a>
 
 Tierärztinnen und -ärzte Tierärztinnen und -ärzte diagnostizieren und behandeln Krankheiten, Verletzungen und sonstige Störungen der psychischen und physischen Gesundheit von Tieren. Sie beugen der Übertragung von Krankheiten durch Tiere auf den Menschen vor und tragen zur Sicherheit der Lebensmittel bei.
 
 ## III. Stellvertretung und Assistenz
 
-### § 16 <a id="art-16"></a>
+### 7
 
-Bewilligungsvoraussetzungen
+#### § 16 <a id="art-16"></a>
 
-<sup>1</sup> Zur Stellvertretung und zur Assistenz wird zugelassen, wer die Voraussetzungen zur fachlich selbständigen Berufsausübung in einem universitären Medizinalberuf erfüllt.
-
-<sup>2</sup> Ausserdem können zugelassen werden a. Kandidatinnen und Kandidaten der Humanmedizin, die an einer schweizerischen medizinischen Fakultät immatrikuliert sind und mindestens sechs Wochen des Wahlstudienjahres beim betreffenden Arzt oder bei der betreffenden Ärztin absolviert haben, b. Kandidatinnen und Kandidaten der Zahnmedizin, die an einer schweizerischen zahnmedizinischen Fakultät immatrikuliert sind und vier klinische Semester absolviert haben, c. Kandidatinnen und Kandidaten der Tiermedizin, die an einer schweizerischen veterinärmedizinischen Fakultät immatrikuliert sind und vier klinische Semester absolviert haben, d. Apothekerassistentinnen und -assistenten mit mindestens einem Jahr beruflicher Erfahrung in der gleichen Apotheke, e. Chiropraktorinnen und Chiropraktoren mit einem anerkannten Diplom in Chiropraktik.
-
-### § 17 <a id="art-17"></a>
+#### § 17 <a id="art-17"></a>
 
 Befristung Stellvertreter- und Assistentenbewilligungen sind zu befristen. Sie können verlängert werden.
 
 ## IV. Obduktion und Organentnahme
 
-### 7
+### § 18 <a id="art-18"></a>
 
-#### § 18 <a id="art-18"></a>
+Obduktion
 
-a. Personen, die in einer Patientenverfügung zur Vertretung bei medizinischen Massnahmen bezeichnet wurden, b. der gesetzliche Vertreter oder die gesetzliche Vertreterin, c. der Ehegatte oder die Ehegattin, der Partner oder die Partnerin bei einer eingetragenen Partnerschaft beziehungsweise der Lebenspartner oder die Lebenspartnerin, d. die urteilsfähigen Nachkommen, e. die Eltern, f. die Geschwister.
+<sup>1</sup> Hat sich die verstorbene Person nicht zu einer Obduktion geäussert, sind folgende Personen als nächste Angehörige der Reihe nach berechtigt, einer solchen zuzustimmen oder sie abzulehnen: a. Personen, die in einer Patientenverfügung zur Vertretung bei medizinischen Massnahmen bezeichnet wurden, b. der gesetzliche Vertreter oder die gesetzliche Vertreterin, c. der Ehegatte oder die Ehegattin, der Partner oder die Partnerin bei einer eingetragenen Partnerschaft beziehungsweise der Lebenspartner oder die Lebenspartnerin, d. die urteilsfähigen Nachkommen, e. die Eltern, f. die Geschwister.
 
 <sup>2</sup> Die Personen gemäss Absatz 1 können Einsicht in den Obduktionsbefund verlangen, sofern sich die verstorbene Person nicht dagegen ausgesprochen hat oder anderweitige gesetzliche Gründe entgegenstehen.
 
-### .
+### § 19 <a id="art-19"></a>
 
-#### § 19 <a id="art-19"></a>
-
-Organentnahme
-
-<sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den Bestimmungen des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^art_19-1]
-
-<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes für die Zustimmung zur Entnahme von Organen, Geweben oder Zellen ist die kantonale Ethikkommission.
-
-[^art_19-1]: SR 810.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+8
 
 ## V. Schlussbestimmungen
 
@@ -199,18 +193,14 @@ Strafbestimmungen Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6,
 
 ### § 21 <a id="art-21"></a>
 
-8
+Bisherige Bewilligungen Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben in Kraft, soweit die Gesetzgebung nichts anderes vorsieht.
 
-### § 22 <a id="art-22"></a>
+### wird aufgeho-
 
-Aufhebung eines Erlasses Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985<sup>13</sup>  wird aufgehoben.
+#### § 22 <a id="art-22"></a>
 
-### § 23 <a id="art-23"></a>
+Aufhebung eines Erlasses Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985[^art_22-1] ben.
 
-Inkrafttreten Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
+[^art_22-1]: G 1985 192 (SRL Nr. 805)
 
-Luzern, 28. April 2009
-
-Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel
-
-<sup>13</sup> <sup>G 1985 192 (SRL Nr. 805)</sup>
+#### § 23 <a id="art-23"></a>
