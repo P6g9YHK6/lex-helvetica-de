@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [0.344.294](0.344.294%20Abkommen%20mit%20der%20Republik%20Kuba%20%C3%BCber%20die%20%C3%9Cberstellung%20verurteilter%20Personen%20%282006%29.md) | Abkommen vom 27. Juli 2006 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba über die Überstellung verurteilter Personen |  | 2011-07-01 | 2011-07-01 ([AS 2008 2531](https://fedlex.data.admin.ch/eli/oc/2008/360)) |
 | [0.344.549](0.344.549%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Marokko%20%C3%BCber%20die%20%C3%9Cberstellung%20verurteilter%20Personen%20%282000%29.md) | Abkommen vom 14. Juli 2000 zwischen der Schweiz und dem Königreich Marokko über die Überstellung verurteilter Personen |  | 2002-10-01 | 2002-10-01 ([AS 2003 1184](https://fedlex.data.admin.ch/eli/oc/2003/202)) |
 | [0.344.632](0.344.632%20%C3%9Cbereinkommen%20%C3%BCber%20die%20%C3%9Cberstellung%20verurteilter%20Personen%20mit%20der%20Republik%20Paraguay%20%282009%29.md) | Übereinkommen vom 30. Juni 2009 über die Überstellung verurteilter Personen zwischen der Schweiz und der Republik Paraguay |  | 2010-11-15 | 2010-11-15 ([AS 2010 5035](https://fedlex.data.admin.ch/eli/oc/2010/718)) |
+| [0.344.641](0.344.641%20Abkommen%20%C3%BCber%20die%20%C3%9Cberstellung%20verurteilter%20Personen%20mit%20der%20Republik%20Peru%20%282010%29.md) | Abkommen vom 18. November 2010 über die Überstellung verurteilter Personen zwischen der Schweiz und der Republik Peru |  | 2012-05-08 | 2012-05-08 ([AS 2012 2999](https://fedlex.data.admin.ch/eli/oc/2012/352)) |
 | [0.344.745](0.344.745%20Vertrag%20mit%20dem%20K%C3%B6nigreich%20Thailand%20%C3%BCber%20die%20%C3%9Cberstellung%20von%20Straft%C3%A4tern%20%281997%29.md) | Vertrag vom 17. November 1997 zwischen der Schweiz und dem Königreich Thailand über die Überstellung von Straftätern |  | 2000-10-10 | 2000-10-10 ([AS 2002 1796](https://fedlex.data.admin.ch/eli/oc/2002/274)) |
