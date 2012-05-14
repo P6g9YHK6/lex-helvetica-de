@@ -1,0 +1,11 @@
+# 📂 SG 577: Forschung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [577.30](577.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20das%20Forschungs-%20und%20Innovationszentrum%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Vereinbarung über das Forschungs- und Innovationszentrum Rheintal |  | 2012-05-15 | 2012-05-15 |
