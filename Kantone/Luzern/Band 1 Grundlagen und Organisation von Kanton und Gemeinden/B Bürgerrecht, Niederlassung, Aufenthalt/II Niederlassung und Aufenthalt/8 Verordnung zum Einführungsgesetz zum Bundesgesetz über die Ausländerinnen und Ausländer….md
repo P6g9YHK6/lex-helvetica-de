@@ -3,7 +3,7 @@ canton: "LU"
 nr: "8"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/8"
-version_date: "2010-08-01"
+version_date: "2012-06-01"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "1972-01-04"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 8 Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz 
 
-## vom 27. November 2009* (Stand 1. August 2010)
+## vom 27. November 2009* (Stand 1. Juni 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 1 Absatz 2 des Organisationsgesetzes vom 13. Mai 1995[^vom_27_november_2009_stand_1_august_2010-1], § 27 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer vom 14. September 2009[^vom_27_november_2009_stand_1_august_2010-2] sowie auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_27_november_2009_stand_1_august_2010-3] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf § 1 Absatz 2 des Organisationsgesetzes vom 13. Mai 1995[^vom_27_november_2009_stand_1_juni_2012-1], § 27 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer vom 14. September 2009[^vom_27_november_2009_stand_1_juni_2012-2] sowie auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_27_november_2009_stand_1_juni_2012-3] , auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_27_november_2009_stand_1_august_2010-1]: SRL Nr. 20
-[^vom_27_november_2009_stand_1_august_2010-2]: SRL Nr. 7 (G 2009 349)
-[^vom_27_november_2009_stand_1_august_2010-3]: SRL Nr. 680
+[^vom_27_november_2009_stand_1_juni_2012-1]: SRL Nr. 20
+[^vom_27_november_2009_stand_1_juni_2012-2]: SRL Nr. 7 (G 2009 349)
+[^vom_27_november_2009_stand_1_juni_2012-3]: SRL Nr. 680
 
 ## I. Zuständige Behörden
 
@@ -99,17 +99,19 @@ Rechtsverweis Im Asylbereich richtet sich das Verfahren nach der Asylgesetzgebun
 |---|---|
 | b.  die Visierung eines Einladungsschreibens | Fr.   50.– |
 | c.  die Erteilung von einfachen schriftlichen Auskünften | Fr.   30.– |
-| d.  den Widerruf von Bewilligungen, den Erlass von Wegweisungsverfügungen oder deren Androhung | Fr. 350.– |
+| d.  die Abweisung von Gesuchen um Erteilung oder Verlängerung von Bewilligungen, den Widerruf von Bewilligungen, den Erlass von Wegweisungsverfügungen oder die Androhung von Massnahmen | Fr. 350.– bis Fr. 1000.–[^art_10-1] |
 | e.  die Edition von Akten an Rechtsvertreterinnen und -vertreter | Fr.   40.– |
-| f.  eine Verwarnung | Fr. 250.– |
+| f.  ...[^art_10-2] |  |
 | g.  schriftliche Auskunftserteilungen und Stellungnahmen mit erheblichem Aufwand, wenn der Anfrager oder die Anfragerin ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde | Fr.   85.– |
 | h.  die Erledigterklärung infolge Rückzugs des Gesuchs | Fr.   50.– |
 
-<sup>3</sup> Die Gemeinde bezieht zudem für weitere Tätigkeiten die Gebühren nach der Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010[^art_10-1] .
+<sup>3</sup> Die Gemeinde bezieht zudem für weitere Tätigkeiten die Gebühren nach der Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010[^art_10-3] .
 
 <sup>4</sup> Für Verfügungen und Dienstleistungen, die auf Ersuchen hin dringlich oder ausserhalb der normalen Arbeitszeit erlassen oder verrichtet werden, sowie für Verfahren und Dienstleistungen von aussergewöhnlichem Umfang oder besonderer Schwierigkeit können Zuschläge bis zu 50 Prozent der Gebühr erhoben werden.
 
-[^art_10-1]: SRL Nr. 687 (G 2010 296)
+[^art_10-1]: Fassung gemäss Änderung vom 1. Mai 2012, in Kraft seit dem 1. Juni 2012 (G 2012 108).
+[^art_10-2]: Aufgehoben durch Änderung vom 1. Mai 2012, in Kraft seit dem 1. Juni 2012 (G 2012 108).
+[^art_10-3]: SRL Nr. 687 (G 2010 296)
 
 ## V. Schlussbestimmungen
 
