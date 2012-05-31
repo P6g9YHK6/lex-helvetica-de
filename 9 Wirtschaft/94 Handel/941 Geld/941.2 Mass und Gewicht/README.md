@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [941.20](941.20%20Bundesgesetz%20%C3%BCber%20das%20Messwesen%20%281977%29.md) | Bundesgesetz vom 9. Juni 1977 über das Messwesen |  | 1978-01-01 | 2011-01-01 ([AS 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
 | [941.201](941.201%20Verordnung%20des%20EJPD%20%C3%BCber%20L%C3%A4ngenmessmittel%20%28LMmV%29.md) | Verordnung des EJPD vom 19. März 2006 über Längenmessmittel (LMmV) | LMmV | 2006-10-30 | 2006-10-30 ([AS 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
-| [941.210](941.210%20Messmittelverordnung%20%28MessMV%29.md) | Messmittelverordnung vom 15. Februar 2006 (MessMV) | MessMV | 2006-10-30 | 2011-01-01 ([AS 2010 4489](https://fedlex.data.admin.ch/eli/oc/2010/635)) |
+| [941.210](941.210%20Messmittelverordnung%20%28MessMV%29.md) | Messmittelverordnung vom 15. Februar 2006 (MessMV) | MessMV | 2006-10-30 | 2012-06-01 ([AS 2012 2887](https://fedlex.data.admin.ch/eli/oc/2012/343)) |
 | [941.210.1](941.210.1%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20f%C3%BCr%20die%20Schallmessung.md) | Verordnung des EJPD vom 24. September 2010 über Messmittel für die Schallmessung |  | 2011-01-01 | 2012-03-15 ([AS 2012 929](https://fedlex.data.admin.ch/eli/oc/2012/154)) |
 | [941.210.2](941.210.2%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20zur%20Bestimmung%E2%80%A6%20%28Alkoholbestimmungsverordnung%2C%20AlkBestV%29.md) | Verordnung des EJPD vom 5. Oktober 2010 über Messmittel zur Bestimmung des Alkoholgehaltes und der Alkoholmenge (Alkoholbestimmungsverordnung, AlkBestV) | AlkBestV | 2011-01-01 | 2011-01-01 ([AS 2010 4595](https://fedlex.data.admin.ch/eli/oc/2010/664)) |
 | [941.210.3](941.210.3%20Verordnung%20des%20EJPD%20%C3%BCber%20Abgasmessmittel%20f%C3%BCr%20Feuerungsanlagen%20%28VAMF%29.md) | Verordnung des EJPD vom 22. April 2011 über Abgasmessmittel für Feuerungsanlagen (VAMF) | VAMF | 2011-07-01 | 2011-07-01 ([AS 2011 2177](https://fedlex.data.admin.ch/eli/oc/2011/296)) |
@@ -31,7 +31,6 @@
 | [941.271](941.271%20Verordnung%20%C3%BCber%20die%20Vorbereitung%20der%20Betriebsaufnahme%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Metrologie.md) | Verordnung vom 16. Dezember 2011 über die Vorbereitung der Betriebsaufnahme des Eidgenössischen Instituts für Metrologie |  | 2012-01-01 | 2012-01-01 ([AS 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
 | [941.281](941.281%20Verordnung%20%C3%BCber%20das%20Abmessen%20und%20die%20Mengendeklaration%20von%20Waren%20in%20Handel%E2%80%A6%20%28Deklarationsverordnung%29.md) | Verordnung vom 8. Juni 1998 über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr (Deklarationsverordnung) |  | 1998-07-01 | 2010-07-01 ([AS 2010 2631](https://fedlex.data.admin.ch/eli/oc/2010/350)) |
 | [941.281.1](941.281.1%20Verordnung%20%C3%BCber%20die%20technischen%20Vorschriften%20betreffend%20die%20Mengenangaben%20auf%20industriellen%E2%80%A6.md) | Verordnung vom 12. Juni 1998 über die technischen Vorschriften betreffend die Mengenangaben auf industriellen Fertigpackungen |  | 1998-07-01 | 2003-08-03 ([AS 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
-| [941.291.4](941.291.4%20Verordnung%20des%20EVD%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Akkreditierungskommission.md) | Verordnung des EVD vom 27. Februar 1992 über die eidgenössische Akkreditierungskommission |  | 1992-03-01 | 2006-04-01 ([AS 2006 1089](https://fedlex.data.admin.ch/eli/oc/2006/194)) |
 | [941.292](941.292%20Verordnung%20%C3%BCber%20die%20Aufgaben%20und%20Befugnisse%20der%20Kantone%20im%20Messwesen.md) | Verordnung vom 15. Februar 2006 über die Aufgaben und Befugnisse der Kantone im Messwesen |  | 2006-10-30 | 2006-10-30 ([AS 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
 | [941.293](941.293%20Eichstellenverordnung.md) | Eichstellenverordnung vom 15. Februar 2006 |  | 2006-10-30 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [941.298.1](941.298.1%20Verordnung%20%C3%BCber%20die%20Eich-%20und%20Kontrollgeb%C3%BChren%20im%20Messwesen%20%28Eichgeb%C3%BChrenverordnung%2C%20EichGebV%29.md) | Verordnung vom 23. November 2005 über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung, EichGebV) | EichGebV | 2006-01-01 | 2011-07-01 ([AS 2011 2191](https://fedlex.data.admin.ch/eli/oc/2011/297)) |
