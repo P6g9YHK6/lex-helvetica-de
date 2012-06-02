@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [131.100](131.100%20Gesetz%20betreffend%20Initiative%20und%20Referendum%20%28IRG%29.md) | Gesetz betreffend Initiative und Referendum | IRG | 1996-10-27 | 2007-09-24 |
+| [131.100](131.100%20Gesetz%20betreffend%20Initiative%20und%20Referendum%20%28IRG%29.md) | Gesetz betreffend Initiative und Referendum | IRG | 1996-10-27 | 2012-06-03 |
