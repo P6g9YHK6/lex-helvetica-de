@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -29,4 +29,3 @@
 | [154.31](154.31%20Gesetz%20%C3%BCber%20die%20Zuger%20Pensionskasse%20%28Pensionskassengesetz%2C%20PKG%29.md) | Gesetz über die Zuger Pensionskasse | Pensionskassengesetz, PKG | 1998-04-01 | 2008-12-12 ([ZG 30/30](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/500/pdf_file)) |
 | [154.311](154.311%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Zuger%20Pensionskasse%20%28Pensionskassenverordnung%29.md) | Verordnung zum Gesetz über die Zuger Pensionskasse | Pensionskassenverordnung | 2008-01-01 | 2008-01-01 |
 | [154.51](154.51%20Kantonsratsbeschluss%20betreffend%20Gew%C3%A4hrleistung%20der%20Sicherheit%20der%20kantonalen%20Beh%C3%B6rden%E2%80%A6.md) | Kantonsratsbeschluss betreffend Gewährleistung der Sicherheit der kantonalen Behörden, der kantonalen Verwaltung und der Gerichte |  | 2003-06-28 | 2007-09-08 ([ZG 29/61](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/303/pdf_file)) |
-| [154.53](154.53%20Kantonsratsbeschluss%20betreffend%20H%C3%A4rtebeitr%C3%A4ge%20an%20Betroffene%20des%20Attentates.md) | Kantonsratsbeschluss betreffend Härtebeiträge an Betroffene des Attentates vom 27. September 2001 |  | 2002-06-08 | 2002-06-08 |
