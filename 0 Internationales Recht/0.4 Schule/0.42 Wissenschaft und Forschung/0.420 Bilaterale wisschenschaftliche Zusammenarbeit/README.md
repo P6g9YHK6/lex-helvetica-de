@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.420.118](0.420.118%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20S%C3%BCdafrika%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282007%29.md) | Abkommen vom 7. Dezember 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Südafrika über die wissenschaftliche und technologische Zusammenarbeit |  | 2007-12-07 | 2007-12-07 ([AS 2008 15](https://fedlex.data.admin.ch/eli/oc/2008/7)) |
+| [0.420.198.1](0.420.198.1%20Abkommen%20mit%20der%20Regierung%20der%20F%C3%B6derativen%20Republik%20Brasilien%20%C3%BCber%20die%20wissenschaftliche%E2%80%A6%20%282009%29.md) | Abkommen vom 29. September 2009 zwischen dem Schweizerischen Bundesrat und der Regierung der Föderativen Republik Brasilien über die wissenschaftliche und technologische Zusammenarbeit |  | 2012-06-15 | 2012-06-15 ([AS 2012 3693](https://fedlex.data.admin.ch/eli/oc/2012/423)) |
 | [0.420.281.1](0.420.281.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Korea%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282008%29.md) | Abkommen vom 6. Mai 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Korea über die wissenschaftliche und technologische Zusammenarbeit |  | 2008-05-26 | 2008-05-26 ([AS 2008 3671](https://fedlex.data.admin.ch/eli/oc/2008/478)) |
 | [0.420.336.1](0.420.336.1%20Abkommen%20mit%20der%20Regierung%20der%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20die%20wissenschaftliche%E2%80%A6%20%282009%29.md) | Abkommen vom 1. April 2009 zwischen dem Schweizerischen Bundesrat und der Regierung der Vereinigten Staaten von Amerika über die wissenschaftliche und technologische Zusammenarbeit (mit Anhängen) |  | 2009-07-24 | 2009-07-24 ([AS 2009 5049](https://fedlex.data.admin.ch/eli/oc/2009/587)) |
 | [0.420.341.1](0.420.341.1%20Abkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Bundesrepublik%20%C3%84thiopien%20%C3%BCber%20Kapazit%C3%A4tsbildung%E2%80%A6%20%282008%29.md) | Abkommen vom 27. November 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Demokratischen Bundesrepublik Äthiopien über Kapazitätsbildung und Forschungspartnerschaften zwischen schweizerischen und äthiopischen Institutionen im Bereich von Wissenschaft und Technologie |  | 2008-12-27 | 2008-12-27 ([AS 2009 291](https://fedlex.data.admin.ch/eli/oc/2009/50)) |
