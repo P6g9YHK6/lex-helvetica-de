@@ -4,7 +4,7 @@ nr: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EG SchKG"
 link: "https://www.lexfind.ch/fe/de/tol/22220"
-version_date: "2011-01-01"
+version_date: "2012-06-20"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -221,23 +221,21 @@ Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämt
 
 <sup>1</sup> Die Bezirksgerichte sind untere Aufsichtsbehörden über die Betreibungs- und Konkursämter. Obere Aufsichtsbehörde ist das Obergericht.
 
-<sup>2</sup> Die Bezirksgerichte und das Obergericht üben die Aufsicht nach Massgabe des SchKG[^art_17-2] und §§ 80 f. GOG[^art_17-3] aus.[^art_17-4]
+<sup>2</sup> Die Bezirksgerichte und das Obergericht üben die Aufsicht nach Massgabe des SchKG[^art_17-2] und §§ 80 f. GOG[^art_17-3] aus.<sup>15</sup>
 
 [^art_17-1]: Inkrafttreten: 1. Juli 2010.
 [^art_17-2]: SR 281.1.
 [^art_17-3]: LS 211.1.
-[^art_17-4]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ### Beschwerdeverfahren nach
 
 ### Art. 17 und 18 SchKG <a id="art-17"></a>
 
-#### § 18.[^art_18-1] <a id="art-18"></a>
+#### § 18.<sup>15</sup> <a id="art-18"></a>
 
-Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 83 f. GOG[^art_18-2].
+Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 83 f. GOG[^art_18-1].
 
-[^art_18-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_18-2]: LS 211.1.
+[^art_18-1]: LS 211.1.
 
 ### Disziplinarverfahren
 
@@ -245,33 +243,30 @@ Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfa
 
 <sup>1</sup> Die Einleitung eines Disziplinarverfahrens erfolgt auf Anzeige hin oder von Amtes wegen, wenn objektive Anhaltspunkte für eine Dienstpflichtverletzung vorliegen. Es kann eine vorsorgliche Einstellung im Amt angeordnet werden. Anzeigeerstattenden kommen keine Verfahrensrechte zu.
 
-<sup>2</sup> Im Übrigen richten sich das Verfahren und der Weiterzug nach §§ 83 f. GOG[^art_19-2].[^art_19-3]
+<sup>2</sup> Im Übrigen richten sich das Verfahren und der Weiterzug nach §§ 83 f. GOG[^art_19-2].<sup>15</sup>
 
 [^art_19-1]: Inkrafttreten: 1. Juli 2010.
 [^art_19-2]: LS 211.1.
-[^art_19-3]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ## 4. Abschnitt: Richterliche Behörden
 
 ### Zuständigkeit
 
-#### § 20.[^art_20-1] <a id="art-20"></a>
+#### § 20.<sup>15</sup> <a id="art-20"></a>
 
-Die Zuständigkeit für Entscheide, die das SchKG[^art_20-2] richterlichen Behörden zuweist, richtet sich nach dem GOG[^art_20-3].
+Die Zuständigkeit für Entscheide, die das SchKG[^art_20-1] richterlichen Behörden zuweist, richtet sich nach dem GOG[^art_20-2].
 
-[^art_20-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_20-2]: SR 281.1.
-[^art_20-3]: LS 211.1.
+[^art_20-1]: SR 281.1.
+[^art_20-2]: LS 211.1.
 
 ### Verfahren
 
-#### § 21.[^art_21-1] <a id="art-21"></a>
+#### § 21.<sup>15</sup> <a id="art-21"></a>
 
-Verfahren und Weiterzug richten sich nach den Bestimmungen der ZPO[^art_21-2], soweit das SchKG[^art_21-3] keine abweichenden Vorschriften enthält.
+Verfahren und Weiterzug richten sich nach den Bestimmungen der ZPO[^art_21-1], soweit das SchKG[^art_21-2] keine abweichenden Vorschriften enthält.
 
-[^art_21-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_21-2]: SR 272.
-[^art_21-3]: SR 281.1.
+[^art_21-1]: SR 272.
+[^art_21-2]: SR 281.1.
 
 ## 5. Abschnitt: Weitere Zuständigkeiten
 
@@ -279,7 +274,7 @@ Verfahren und Weiterzug richten sich nach den Bestimmungen der ZPO[^art_21-2], s
 
 #### § 22.[^art_22-1] <a id="art-22"></a>
 
-<sup>1</sup> Depositenanstalt im Sinne von Art. 24 SchKG[^art_22-2] ist die Zürcher Kantonalbank.
+<sup>1</sup> Depositenanstalt im Sinne von Art. 24 SchKG[^art_22-2] ist die Zürcher Kantonalbank.
 
 <sup>2</sup> Das Obergericht kann in begründeten Fällen eine andere Bank als Depositenanstalt bezeichnen.
 
@@ -350,11 +345,19 @@ b. bis Ende 2014 in den übrigen Fällen.
 [^art_27-1]: Inkrafttreten: 1. Januar 2010.
 [^art_27-2]: Inkrafttreten: 1. Januar 2009.
 
-### Genehmigung und Inkrafttreten
+### Genehmigung und Inkraft­
 
 #### § 28.[^art_28-1] <a id="art-28"></a>
 
 Dieses Gesetz tritt nach seiner Genehmigung durch den Bund[^art_28-2] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+
+<sup>15</sup> Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+
+<sup>16</sup> Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+
+<sup>17</sup> Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+
+<sup>18</sup> Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
 
 [^art_28-1]: Inkrafttreten: 1. Juli 2010.
 [^art_28-2]: SR 281.1.
@@ -365,7 +368,7 @@ Dieses Gesetz tritt nach seiner Genehmigung durch den Bund[^art_28-2] auf den vo
 
 Gestützt auf § 1 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007<sup>9</sup> hat der Regierungsrat folgende Betreibungskreise festgelegt[^betreibungskreise-1]:
 
-[^betreibungskreise-1]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507) und 27. Mai 2009 (ABl 2009, 789).
+[^betreibungskreise-1]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789) und vom 20. Juni 2012 (ABl 2012, 1300).
 
 ### Bezirk Zürich
 
@@ -393,11 +396,9 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 
 – Erlenbach, Herrliberg, Meilen
 
-– Hombrechtikon, Stäfa
+– Hombrechtikon, Männedorf, Oetwil a. S., Stäfa, Uetikon a. S.
 
 – Küsnacht, Zollikon, Zumikon
-
-– Männedorf, Oetwil a. S., Uetikon a. S.
 
 ### Bezirk Hinwil
 
@@ -419,19 +420,19 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 
 – Volketswil
 
-### Bezirk Pfäffikon
+### Bezirk Pfäffikon<sup>17</sup><sup>,</sup><sup>18</sup>
 
 – Fehraltorf, Hittnau, Pfäffikon, Russikon, Weisslingen
 
-– Illnau-Effretikon, Kyburg, Lindau
+– Illnau-Effretikon, Lindau
 
-– Bauma, Sternenberg, Wila, Wildberg
+– Bauma, Wila, Wildberg
 
-### Bezirk Winterthur
+### Bezirk Winterthur<sup>16</sup>
 
 – Dägerlen, Dättlikon, Dinhard, Hettlingen, Neftenbach, Pfungen, Seuzach
 
-– Altikon, Bertschikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hofstetten, Rickenbach, Schlatt, Wiesendangen
+– Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hofstetten, Rickenbach, Schlatt, Wiesendangen
 
 – Stadtkreis Oberwinterthur
 
