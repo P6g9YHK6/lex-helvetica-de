@@ -11,4 +11,4 @@
 | [551.1](551.1%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 1984-06-01 | 2012-07-01 |
 | [551.11](551.11%20Verordnung%20des%20Regierungsrates%20zum%20Polizeigesetz%20%28PolV%29.md) | Verordnung des Regierungsrates zum Polizeigesetz | PolV | 2012-07-01 | 2012-07-01 |
 | [551.41](551.41%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Bef%C3%B6rderungen%20der%20Kantonspolizei%20%28Bef%C3%B6rderungsverordnung%29.md) | Verordnung des Regierungsrates über die Beförderungen der Kantonspolizei | Beförderungsverordnung | 2004-12-25 | 2012-01-01 |
-| [551.6](551.6%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20elektronische%20Datenverarbeitung%20bei%20der%20Kriminalpolizei.md) | Verordnung des Regierungsrates über die elektronische Datenverarbeitung bei der Kriminalpolizei |  | 1988-03-26 | 1988-03-26 |
+| [551.6](551.6%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Datenbearbeitung%20durch%20die%20Kantonspolizei.md) | Verordnung des Regierungsrates über die Datenbearbeitung durch die Kantonspolizei |  | 1988-03-26 | 2012-07-01 |
