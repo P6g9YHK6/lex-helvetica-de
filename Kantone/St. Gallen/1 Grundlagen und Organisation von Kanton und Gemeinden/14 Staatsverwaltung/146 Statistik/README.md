@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [146.1](146.1%20Statistikgesetz.md) | Statistikgesetz |  | 2012-07-01 | 2012-07-01 |
+| [146.11](146.11%20Statistikverordnung.md) | Statistikverordnung |  | 2012-07-01 | 2012-07-01 |
