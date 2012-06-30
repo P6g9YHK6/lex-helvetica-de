@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -44,3 +44,4 @@
 | [172.220.142.1](172.220.142.1%20Vorsorgereglement%20des%20Vorsorgewerks%20ETH-Bereich%20f%C3%BCr%20die%20Mitarbeiterinnen%20und%20Mitarbeiter%E2%80%A6%20%28VR-ETH%201%29.md) | Vorsorgereglement vom 3. Dezember 2007 des Vorsorgewerks ETH-Bereich für die Mitarbeiterinnen und Mitarbeiter des ETH-Bereichs (VR-ETH 1) | VR-ETH 1 | 2012-01-01 | 2012-01-01 ([AS 2012 1347](https://fedlex.data.admin.ch/eli/oc/2012/191)) |
 | [172.220.142.2](172.220.142.2%20Vorsorgereglement%20des%20Vorsorgewerks%20ETH-Bereich%20f%C3%BCr%20die%20Professorinnen%20und%20Professoren%E2%80%A6%20%28VR-ETH%202%29.md) | Vorsorgereglement vom 3. Dezember 2007 des Vorsorgewerks ETH-Bereich für die Professorinnen und Professoren der ETH (VR-ETH 2) | VR-ETH 2 | 2012-01-01 | 2012-01-01 ([AS 2012 1405](https://fedlex.data.admin.ch/eli/oc/2012/192)) |
 | [172.220.143.1](172.220.143.1%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-Swissmedic%29.md) | Vorsorgereglement vom 26. September 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Swissmedic (VR-Swissmedic) | VR-Swissmedic | 2008-07-01 | 2012-07-01 ([AS 2012 879](https://fedlex.data.admin.ch/eli/oc/2012/136)) |
+| [172.220.143.2](172.220.143.2%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-IGE%29.md) | Vorsorgereglement vom 21. November 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks des Eidgenössischen Instituts für Geistiges Eigentum (IGE) (VR-IGE) | VR-IGE | 2008-07-01 | 2012-07-01 ([AS 2012 881](https://fedlex.data.admin.ch/eli/oc/2012/137)) |
