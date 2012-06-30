@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -48,3 +48,4 @@
 | [172.220.143.3](172.220.143.3%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-RAB%29.md) | Vorsorgereglement vom 20. November 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks der Eidgenössischen Revisionsaufsichtsbehörde (RAB) (VR-RAB) | VR-RAB | 2008-07-01 | 2012-07-01 ([AS 2012 883](https://fedlex.data.admin.ch/eli/oc/2012/138)) |
 | [172.220.143.4](172.220.143.4%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%20des%20Eidg.%E2%80%A6%20%28EHB%29.md) | Vorsorgereglement für die Angestellten und die Rentenbeziehenden des Vorsorgewerks des Eidg. Hochschulinstitut für Berufsbildung (EHB) | EHB | 2008-07-01 | 2012-07-01 ([AS 2012 885](https://fedlex.data.admin.ch/eli/oc/2012/139)) |
 | [172.220.143.5](172.220.143.5%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-FINMA%29.md) | Vorsorgereglement vom 12. Dezember 2008 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks der Eidgenössischen Finanzmarktaufsicht FINMA (VR-FINMA) | VR-FINMA | 2009-01-01 | 2012-07-01 ([AS 2012 887](https://fedlex.data.admin.ch/eli/oc/2012/140)) |
+| [172.220.143.6](172.220.143.6%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-ENSI%29.md) | Vorsorgereglement vom 29. Oktober 2008 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI) (VR-ENSI) | VR-ENSI | 2009-01-01 | 2012-07-01 ([AS 2012 889](https://fedlex.data.admin.ch/eli/oc/2012/141)) |
