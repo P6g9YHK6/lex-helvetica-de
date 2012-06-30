@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [143.4](143.4%20Erg%C3%A4nzende%20Verordnung%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Mittelschul-Lehrpersonen%20%28EVA-MS%29.md) | Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen | EVA-MS | 2005-08-01 | 2012-06-01 |
 | [143.6](143.6%20Spesenverordnung.md) | Spesenverordnung |  | 2005-01-01 | 2012-06-01 |
 | [143.7](143.7%20Verordnung%20%C3%BCber%20die%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal%20%28VVK%29.md) | Verordnung über die Versicherungskasse für das Staatspersonal | VVK | 2003-01-01 | 2012-01-01 |
+| [143.70](143.70%20Reglement%20%C3%BCber%20die%20Teilliquidation%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Reglement über die Teilliquidation der Versicherungskasse für das Staatspersonal |  | 2012-07-01 | 2012-07-01 |
 | [143.71](143.71%20Verordnung%20%C3%BCber%20die%20Teuerungszulagen%20an%20Rentenbez%C3%BCger%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Verordnung über die Teuerungszulagen an Rentenbezüger der Versicherungskasse für das Staatspersonal |  | 1994-01-01 | 1994-01-01 |
 | [143.73](143.73%20Regierungsbeschluss%20%C3%BCber%20den%20Koordinationsabzug%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Regierungsbeschluss über den Koordinationsabzug der Versicherungskasse für das Staatspersonal |  | 2001-01-01 | 2001-01-01 |
 | [143.74](143.74%20Regierungsbeschluss%20%C3%BCber%20den%20Jahresbeitrag%20an%20die%20Risikoversicherung%20der%20Versicherungskasse%E2%80%A6.md) | Regierungsbeschluss über den Jahresbeitrag an die Risikoversicherung der Versicherungskasse für das Staatspersonal |  | 1998-01-01 | 1998-01-01 |
