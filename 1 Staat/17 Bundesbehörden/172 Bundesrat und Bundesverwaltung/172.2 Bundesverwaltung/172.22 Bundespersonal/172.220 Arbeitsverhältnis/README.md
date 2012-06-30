@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Erlasse
 
@@ -50,3 +50,4 @@
 | [172.220.143.5](172.220.143.5%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-FINMA%29.md) | Vorsorgereglement vom 12. Dezember 2008 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks der Eidgenössischen Finanzmarktaufsicht FINMA (VR-FINMA) | VR-FINMA | 2009-01-01 | 2012-07-01 ([AS 2012 887](https://fedlex.data.admin.ch/eli/oc/2012/140)) |
 | [172.220.143.6](172.220.143.6%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-ENSI%29.md) | Vorsorgereglement vom 29. Oktober 2008 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI) (VR-ENSI) | VR-ENSI | 2009-01-01 | 2012-07-01 ([AS 2012 889](https://fedlex.data.admin.ch/eli/oc/2012/141)) |
 | [172.220.143.7](172.220.143.7%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%20PUBLICA%20%28VR-PUBLICA%29.md) | Vorsorgereglement vom 27. November 2008 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks PUBLICA (VR-PUBLICA) | VR-PUBLICA | 2010-01-01 | 2012-07-01 ([AS 2012 891](https://fedlex.data.admin.ch/eli/oc/2012/142)) |
+| [172.220.143.8](172.220.143.8%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-SNM%29.md) | Vorsorgereglement vom 22. Juni 2010 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks des Schweizerischen Nationalmuseums (SNM) (VR-SNM) | VR-SNM | 2012-07-01 | 2012-07-01 ([AS 2012 893](https://fedlex.data.admin.ch/eli/oc/2012/143)) |
