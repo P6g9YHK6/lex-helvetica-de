@@ -4,7 +4,7 @@ nr: "256"
 title: "Verordnung über die öffentlichen Beurkundungen"
 short: "Beurkundungsverordnung, BeurkV"
 link: "https://srl.lu.ch/app/de/texts_of_law/256"
-version_date: "2007-01-01"
+version_date: "2012-07-01"
 type: "Verordnung"
 adopted: "1973-11-24"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 256 Verordnung über die öffentlichen Beurkundungen (Beurkundungsverordnung) 
 
-## vom 24. November 1973* (Stand 1. Januar 2007)
+## vom 24. November 1973* (Stand 1. Juli 2012)
 
 Das Obergericht des Kantons Luzern,
 
-in Vollziehung der §§ 7 Abs. 2, 8 Abs. 2, 15 Abs. 1, 31 Abs. 2, 53 Abs. 3, 54 Abs. 3, 60 und 63 Abs. 1 des Gesetzes über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973[^vom_24_november_1973_stand_1_januar_2007-1] ,
+in Vollziehung der §§ 7 Abs. 2, 8 Abs. 2, 15 Abs. 1, 31 Abs. 2, 53 Abs. 3, 54 Abs. 3, 60 und 63 Abs. 1 des Gesetzes über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973[^vom_24_november_1973_stand_1_juli_2012-1] ,
 
 beschliesst:
 
-[^vom_24_november_1973_stand_1_januar_2007-1]: SRL Nr. 255
+[^vom_24_november_1973_stand_1_juli_2012-1]: SRL Nr. 255
 
 ## I. Besondere Vorschriften für Notare
 
@@ -256,11 +256,11 @@ Vertragsbestimmungen, die in das Grundbuch aufgenommen werden sollen, sind einde
 
 10
 
-### Sinngemässe Anwendung bei andern Rechtsgeschäften ) ver-
+### Sinngemässe Anwendung bei andern Rechtsgeschäften )
 
 #### § 25 <a id="art-25"></a>
 
-<sup>1</sup> Werden Miteigentumsanteile an Grundstücken (Art. 646 ff., Art. 712a ff. ZGB[^art_25-1] äussert, soll der Vertrag auch die Angaben über das Grundstück selbst enthalten.
+<sup>1</sup> Werden Miteigentumsanteile an Grundstücken (Art. 646 ff., Art. 712a ff. ZGB[^art_25-1] veräussert, soll der Vertrag auch die Angaben über das Grundstück selbst enthalten.
 
 <sup>2</sup> Werden in das Grundbuch aufgenommene selbständige und dauernde Rechte veräussert (Art. 779, 780 ZGB), soll der Vertrag auch die Angaben über das belastete Grundstück enthalten.
 
@@ -290,31 +290,29 @@ Begründung eines selbständigen und dauernden Baurechtes
 
 <sup>2</sup> Sie soll ferner eine allfällige Gegenleistung (Baurechtszins) des Berechtigten enthalten.
 
-### . Stehen
-
 #### § 29 <a id="art-29"></a>
 
 Grundpfanderrichtungsvertrag
 
-<sup>1</sup> Die öffentliche Urkunde über die Errichtung eines Grundpfandes hat zu enthalten: a. die Grundpfandart (Grundpfandverschreibung, Schuldbrief, Gült), beim Schuldbrief und bei der Gült mit der Angabe, ob der Pfandtitel auf eine bestimmte Person oder auf den Inhaber lauten soll; b. bei der Kapitalhypothek den Forderungsbetrag in fester Summe (Pfandsumme) und den Zinsfuss;<sup>28</sup> c. bei der Maximalhypothek den Höchstbetrag der Pfandsumme; d. die Bezeichnung des Pfandgrundstückes mit Grundstück- und Plannummer sowie die Angabe der Gemeinde, in der es liegt, in der Gemeinde Luzern überdies mit dem Ufer (r. U. oder l. U.);<sup>29</sup> e. die Fläche des Pfandgrundstückes;
+<sup>1</sup> Die öffentliche Urkunde über die Errichtung eines Grundpfandes hat zu enthalten: a. die Grundpfandart (Grundpfandverschreibung, Schuldbrief) und beim Schuldbrief die Schuldbriefart (Register-Schuldbrief, Papier-Schuldbrief) sowie beim Papier- Schuldbrief zusätzlich die Angabe, ob der Pfandtitel auf eine bestimmte Person oder auf den Inhaber lauten soll;<sup>28</sup> b. bei der Kapitalhypothek den Forderungsbetrag in fester Summe (Pfandsumme) und den Zinsfuss; <sup>29</sup> c. bei der Maximalhypothek den Höchstbetrag der Pfandsumme; d. die Bezeichnung des Pfandgrundstückes mit Angabe der Grundstücks- und der Plannummer sowie die Angabe des Grundbuches, in welchem das Grundstück liegt; beim Grundbuch Luzern überdies mit dem Ufer (r. U. oder l. U.);[^art_29-1]
 
 <sup>26</sup> <sup>Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 465).</sup>
 
 <sup>27</sup> <sup>Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 465).</sup>
 
-<sup>28</sup> <sup>Fassung gemäss Änderung vom 3. Oktober 2002, in Kraft seit dem 1. April 2003 (G 2002 510).</sup>
+<sup>28</sup> <sup>Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).</sup>
 
-<sup>29</sup> <sup>Fassung gemäss Änderung vom 28. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 465).</sup> 12
+<sup>29</sup> <sup>Fassung gemäss Änderung vom 3. Oktober 2002, in Kraft seit dem 1. April 2003 (G 2002 510).</sup> 12
 
-f. die Katasterschatzung und gegebenenfalls die Brandversicherungssumme[^art_29-1] sie aus, so ist dies zu erwähnen; g. gegebenenfalls die Schatzung nach LEG ;
-
-<sup>31</sup>
-
-h. die Pfandstelle und den Vorgang.
+e. die Fläche, die Ortsbezeichnung und die Kulturart des Pfandgrundstückes;[^art_29-2] f. die Katasterschatzung und die Gebäudeversicherungssumme; stehen sie aus, so ist dies zu erwähnen; [^art_29-3] g. der Erwerbsakt und das Erwerbsdatum; [^art_29-4] h. die Pfandstelle und den Vorgang; i. die Angabe und den Beschrieb allfälliger Stammliegenschaften[^art_29-5] .
 
 <sup>2</sup> Die Vorschriften nach Absatz 1 gelten sinngemäss für die Verpfändung eines Miteigentumsanteils und für die Beurkundung wesentlicher Änderungen des Pfandvertrages.
 
-[^art_29-1]: Gemäss Gebäudeversicherungsgesetz vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr. 750), ist der Ausdruck «Brandversicherungssumme» überholt; neue Bezeichnung: «Gebäudeversicherungssumme». 
+[^art_29-1]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+[^art_29-2]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+[^art_29-3]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+[^art_29-4]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+[^art_29-5]: Eingefügt durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
 
 #### § 30[^art_30-1] <a id="art-30"></a>
 
@@ -322,35 +320,41 @@ h. die Pfandstelle und den Vorgang.
 
 ## V. Zusätzliche Vorschriften für weitere Gegenstände
 
+### § 30a[^art_30a-1] <a id="art-30a"></a>
+
+Urkunde über eine andere Leistung Zuständige Urkundsperson gemäss Artikel 350 Absatz 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 ist grundsätzlich die Urkundsperson, welche
+
+<sup>37</sup>
+
+die Urkunde ausgefertigt hat und das Original aufbewahrt. Ist diese Urkundsperson abwesend, verhindert, nicht mehr tätig oder sprechen andere Gründe dagegen, kann die berechtigte Person den Antrag bei einer anderen Urkundsperson stellen.
+
+[^art_30a-1]: Eingefügt durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
+
 ### § 31 <a id="art-31"></a>
 
 Versammlungsbeschlüsse Wo es der Vorsitzende nicht von sich aus tut, soll der Notar darauf dringen, dass die Zahl der Versammlungsteilnehmer und der durch sie vertretenen Rechte einwandfrei ermittelt werden.
 
-### § 32 <a id="art-32"></a>
+### 13
 
-Amtliche Beglaubigung einer Unterschrift
-
-<sup>1</sup> Bei der amtlichen Beglaubigung einer Unterschrift oder eines Handzeichens ist in der Bescheinigung der Urkundsperson festzuhalten, dass sie die betreffende Person kennt, bzw. wie sie sich von ihrer Identität überzeugt hat.
+#### § 32 <a id="art-32"></a>
 
 <sup>2</sup> Die amtliche Beglaubigung der Unterschrift einer nicht persönlich anwesenden Urkundspartei ist möglich, wenn diese der Urkundsperson persönlich bekannt ist. Zusätzlich ist in der Bescheinigung festzuhalten, dass die Urkundspartei die Unterschrift als die ihre anerkannt hat und wie diese Anerkennung erfolgt ist.[^art_32-1]
 
 [^art_32-1]: Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257).
 
-### 13
-
 #### § 33 <a id="art-33"></a>
 
-## VI. Ausnahmen von der Vorlesungspflicht[^vi_ausnahmen_von_der_vorlesungspflicht34-1]
+Eidesabnahme und Erklärung an Eidesstatt Bei der Abnahme des Eides und der Erklärung an Eidesstatt ist in der Bescheinigung des Notars festzuhalten, dass er die betreffende Person kennt bzw. wie er sich von ihrer Identität überzeugt hat.
 
-[^vi_ausnahmen_von_der_vorlesungspflicht34-1]: Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257). Durch diese Einfügung wurden die bisherigen Titel VI–VIII neu zu den Titeln VII–IX. 
+## VI. Ausnahmen von der Vorlesungspflicht[^vi_ausnahmen_von_der_vorlesungspflicht39-1]
 
-### § 33a <a id="art-33a"></a>
+[^vi_ausnahmen_von_der_vorlesungspflicht39-1]: Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257). Durch diese Einfügung wurden die bisherigen Titel VI–VIII neu zu den Titeln VII–IX. 
 
-Mehrfachbeurkundungen
+### § 33a [^art_33a-1] <a id="art-33a"></a>
 
-<sup>35</sup>
+Mehrfachbeurkundungen Bei gleichzeitig oder unmittelbar nacheinander vorgenommenen Beurkundungen gleichartiger Rechtsgeschäfte zwischen den gleichen Urkundsparteien kann der Notar auf das wiederholte Vorlesen gleichlautender Vertragsteile verzichten.
 
-Bei gleichzeitig oder unmittelbar nacheinander vorgenommenen Beurkundungen gleichartiger Rechtsgeschäfte zwischen den gleichen Urkundsparteien kann der Notar auf das wiederholte Vorlesen gleichlautender Vertragsteile verzichten.
+[^art_33a-1]: Eingefügt durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 257). Durch diese Einfügung wurden die bisherigen Titel VI–VIII neu zu den Titeln VII–IX. 
 
 ### § 33b[^art_33b-1] <a id="art-33b"></a>
 
@@ -362,9 +366,7 @@ Rechtsgeschäfte des Grundstückverkehrs Der Notar braucht folgende Bestandteile
 
 ### § 34[^art_34-1] <a id="art-34"></a>
 
-Ausfertigungen
-
-<sup>1</sup> Der Vertrag ist beim Grundbuchamt in einfacher Ausfertigung einzureichen.
+14
 
 <sup>2</sup> Die Inhaberobligation mit Grundpfandverschreibung darf nur in zwei Exemplaren (Grundbuchamt, Gläubiger) ausgefertigt werden.
 
@@ -372,7 +374,13 @@ Ausfertigungen
 
 ### § 35 <a id="art-35"></a>
 
-14
+Ordnungsnummer
+
+<sup>1</sup> Jede öffentliche Urkunde ist mit einer Ordnungsnummer zu versehen (fortlaufende Numerierung oder Jahreszahl und Nummer innerhalb des Jahres).
+
+<sup>2</sup> Mehrere gleichzeitig errichtete Ausfertigungen erhalten die gleiche Ordnungsnummer.
+
+<sup>3</sup> Die auf die öffentliche Urkunde hinweisende Ordnungsnummer ist auch auf den zur Aktensammlung gehörenden Schriftstücken anzubringen. Sie ist im Protokollbuch einzutragen.
 
 ### § 36 <a id="art-36"></a>
 
@@ -392,17 +400,13 @@ Handeln von Amtes wegen
 
 <sup>3</sup> Sie hat von Amtes wegen das Recht anzuwenden und über die Kosten zu entscheiden.
 
-### § 38 <a id="art-38"></a>
+### 15
 
-Form des Verfahrens
-
-<sup>1</sup> Die Aufsichtsbehörde kann das Verfahren schriftlich durchführen oder, wenn es die Umstände rechtfertigen, zu mündlichen Verhandlungen vorladen.
-
-<sup>2</sup> Beim schriftlichen Verfahren ordnet der Vorsitzende den erforderlichen Rechtsschriftenwechsel an und bestimmt die dafür geltenden Fristen.
+#### § 38 <a id="art-38"></a>
 
 <sup>3</sup> Rechtsschriften sind in genügender Zahl für die Aufsichtsbehörde und jede Gegenpartei, mindestens jedoch im Doppel einzureichen.
 
-### § 39 <a id="art-39"></a>
+#### § 39 <a id="art-39"></a>
 
 Verhandlungen
 
@@ -410,15 +414,17 @@ Verhandlungen
 
 <sup>2</sup> Die Beratungen erfolgen unter Ausschluss der am Verfahren Beteiligten und Dritter.
 
-### 15
-
 #### § 40 <a id="art-40"></a>
 
-b. Parteien und Parteivertreter; c. Begründung (Darstellung des Sachverhaltes, Anträge der Parteien, Erwägungen); d. Rechtsspruch mit Kostenentscheidung; e. Unterschrift des Vorsitzenden und des Aktuars; f. Datum des Entscheides und des Versandes.
+Entscheid Der Entscheid wird schriftlich zugestellt. Er hat zu enthalten: a. entscheidende Behörde, die Namen der Mitwirkenden und des Aktuars; b. Parteien und Parteivertreter; c. Begründung (Darstellung des Sachverhaltes, Anträge der Parteien, Erwägungen); d. Rechtsspruch mit Kostenentscheidung; e. Unterschrift des Vorsitzenden und des Aktuars; f. Datum des Entscheides und des Versandes.
 
-#### § 41 <a id="art-41"></a>
+### 44 .
 
-Verfahrenskosten Für die Verfahrenskosten gelten sinngemäss die Vorschriften der Verordnung des Obergerichtes über die Kosten im Verfahren vor Gerichtsbehörden.
+#### § 41[^art_41-1] <a id="art-41"></a>
+
+Verfahrenskosten Für die Verfahrenskosten gelten sinngemäss die Vorschriften der Verordnung des Obergerichts über die Verfahrens- und Verwaltungskosten vom 17. Dezember 2010
+
+[^art_41-1]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
 
 ## 2. Erlöschen, Suspendierung und Wiedererteilung der Beurkundungs-, Beglaubigungs- und Protestbefugnis 
 
@@ -432,15 +438,17 @@ Erlöschen und Suspendierung
 
 ### § 43 <a id="art-43"></a>
 
-Wiedererteilung
-
-<sup>1</sup> Das Gesuch um Wiedererteilung der Befugnis ist bei der Aufsichtsbehörde schriftlich unter Darlegung der Gründe zu stellen.
+16
 
 <sup>2</sup> Die Aufsichtsbehörde entscheidet nach Abklärung des Sachverhaltes.
 
-### § 44 <a id="art-44"></a>
+### sinn-
 
-16
+#### § 44 <a id="art-44"></a>
+
+Sinngemässe Anwendung des Verwaltungsrechtspflegegesetzes Im übrigen finden für das Verfahren betreffend Erlöschen, Suspendierung und Wiedererteilung der Befugnis die Vorschriften des Verwaltungsrechtspflegegesetzes[^art_44-1] gemässe Anwendung.
+
+[^art_44-1]: SRL Nr. 40
 
 ## 3. Disziplinarsachen
 
@@ -462,23 +470,15 @@ Wiedererteilung
 
 ## 4. Streit über die Vergütung
 
-### § 46 <a id="art-46"></a>
-
-Verfahrensgrundsätze
-
-<sup>1</sup> Beim Streit über die Vergütung ist das Verfahren mit einem schriftlichen Rechtsbegehren bei der Aufsichtsbehörde anhängig zu machen. Die Gebührenrechnung sowie allfällige weitere Belege sind beizulegen.
-
-<sup>2</sup> Der Vorsitzende bestimmt, ob das Verfahren schriftlich oder mündlich fortgesetzt werden soll.
-
-<sup>3</sup> Die Parteien haben die erforderlichen tatsächlichen Behauptungen aufzustellen und die Beweismittel anzurufen, auf welche sie sich stützen wollen. Geschieht dies nicht bei der ersten prozessualen Gelegenheit, so können der säumigen Partei die Mehrkosten auferlegt werden.
-
 ### 17
 
-#### § 47 <a id="art-47"></a>
+#### § 46 <a id="art-46"></a>
 
-<sup>2</sup> Das Parteiverhör kann auch von Amtes wegen durchgeführt werden. Die zu verhörende Partei wird wie ein Zeuge einvernommen. Sie ist zur Wahrheit zu ermahnen und auf die Straffolgen falscher Aussage aufmerksam zu machen.
+ersten prozessualen Gelegenheit, so können der säumigen Partei die Mehrkosten auferlegt werden.
 
-<sup>3</sup> Ein Obergutachten wird angeordnet, wenn die Aufsichtsbehörde es als nötig erachtet.
+#### § 47[^art_47-1] <a id="art-47"></a>
+
+[^art_47-1]: Aufgehoben durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
 
 #### § 48 <a id="art-48"></a>
 
@@ -498,14 +498,14 @@ Sinngemässe Anwendung der Zivilprozessordnung Im übrigen finden auf den Streit
 
 ### § 50 <a id="art-50"></a>
 
-<sup>1</sup> Präsident, Mitglieder und Ersatzleute erhalten für die Teilnahme an Sitzungen sowie für Aktenstudium und Berichterstattung die Entschädigung der Ersatzrichter des Obergerichtes[^art_50-1].[^art_50-2]
+<sup>1</sup> Der Präsident, die Mitglieder und die Ersatzleute erhalten für die Teilnahme an Sitzungen sowie für das Aktenstudium und die Berichterstattung die Entschädigung gemäss Anhang 3 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_50-1].[^art_50-2]
 
 <sup>2</sup> Die Entschädigung für den Aktuar wird von der Aufsichtsbehörde festgesetzt.
 
 <sup>3</sup> Die Entschädigungen werden vierteljährlich ausbezahlt.
 
-[^art_50-1]: SRL Nr. 115 (G 1980 97), aufgehoben durch Besoldungsverordnung für das Staatspersonal (SRL Nr. 73a), Änderung vom 12. Dezember 1989 (K 1989 2373). 
-[^art_50-2]: Fassung gemäss Änderung vom 30. September 1987, in Kraft seit dem 1. Januar 1988 (G 1987 275). 
+[^art_50-1]: SRL Nr. 73a
+[^art_50-2]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 148).
 
 ## 7. Kanzlei- und Rechnungswesen
 
