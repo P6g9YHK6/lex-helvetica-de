@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.1](741.1%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2004-02-01 | 2012-01-01 |
-| [741.11](741.11%20Ausf%C3%BChrungsreglement%20zum%20Strassengesetz%20%28ARStrG%29.md) | Ausführungsreglement zum Strassengesetz | ARStrG | 2003-01-01 | 2003-01-01 |
+| [741.1](741.1%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2004-02-01 | 2012-07-01 |
+| [741.11](741.11%20Ausf%C3%BChrungsreglement%20zum%20Strassengesetz%20%28ARStrG%29.md) | Ausführungsreglement zum Strassengesetz | ARStrG | 2003-01-01 | 2012-07-01 |
 | [741.16](741.16%20Tarif%20f%C3%BCr%20die%20Ben%C3%BCtzung%20der%20Kanalisationen%20der%20Kantonsstrassen%20f%C3%BCr%20die%20Abwasserableitung.md) | Tarif für die Benützung der Kanalisationen der Kantonsstrassen für die Abwasserableitung |  | 1993-01-01 | 1993-01-01 |
 | [741.17](741.17%20Verordnung%20%C3%BCber%20die%20Kompetenzdelegierung%20im%20Bereich%20Mobilit%C3%A4tsinfrastruktur%20an%20die%20Gemeinde%20Freiburg.md) | Verordnung über die Kompetenzdelegierung im Bereich Mobilitätsinfrastruktur an die Gemeinde Freiburg |  | 2012-06-01 | 2012-06-01 ([FR 2012_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3419/pdf_file)) |
 | [741.22](741.22%20Verordnung%20%C3%BCber%20das%20Strassenunterhaltspersonal.md) | Verordnung über das Strassenunterhaltspersonal |  | 2004-06-01 | 2011-01-01 ([FR 2010_142](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1133/pdf_file)) |
