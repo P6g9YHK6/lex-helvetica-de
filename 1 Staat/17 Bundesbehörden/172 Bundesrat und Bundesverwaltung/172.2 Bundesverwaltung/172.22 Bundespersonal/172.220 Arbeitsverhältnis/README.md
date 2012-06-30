@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Erlasse
 
@@ -55,3 +55,4 @@
 | [172.220.143.2](172.220.143.2%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-IGE%29.md) | Vorsorgereglement vom 21. November 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks des Eidgenössischen Instituts für Geistiges Eigentum (IGE) (VR-IGE) | VR-IGE | 2008-07-01 | 2012-07-01 ([AS 2012 881](https://fedlex.data.admin.ch/eli/oc/2012/137)) |
 | [172.220.143.3](172.220.143.3%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-RAB%29.md) | Vorsorgereglement vom 20. November 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks der Eidgenössischen Revisionsaufsichtsbehörde (RAB) (VR-RAB) | VR-RAB | 2008-07-01 | 2012-07-01 ([AS 2012 883](https://fedlex.data.admin.ch/eli/oc/2012/138)) |
 | [172.220.143.4](172.220.143.4%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-EHB%29.md) | Vorsorgereglement vom 20. November 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks des Eidgenössischen Hochschulinstituts für Berufsbildung EHB (VR-EHB) | VR-EHB | 2008-07-01 | 2012-07-01 ([AS 2012 885](https://fedlex.data.admin.ch/eli/oc/2012/139)) |
+| [172.220.143.5](172.220.143.5%20Vorsorgereglement%20f%C3%BCr%20die%20Angestellten%20und%20die%20Rentenbeziehenden%20des%20Vorsorgewerks%E2%80%A6%20%28VR-FINMA%29.md) | Vorsorgereglement vom 12. Dezember 2008 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks der Eidgenössischen Finanzmarktaufsicht FINMA (VR-FINMA) | VR-FINMA | 2009-01-01 | 2012-07-01 ([AS 2012 887](https://fedlex.data.admin.ch/eli/oc/2012/140)) |
