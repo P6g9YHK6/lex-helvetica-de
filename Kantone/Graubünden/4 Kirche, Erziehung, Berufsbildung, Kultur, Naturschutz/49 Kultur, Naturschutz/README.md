@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [492](492%20Sprachen/) | Sprachen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="492%20Sprachen/492.100%20Sprachengesetz%20des%20Kantons%20Graub%C3%BCnden%20%28SpG%29.md">492.100</a> Sprachengesetz des Kantons Graubünden<br>📄 <a href="492%20Sprachen/492.110%20Sprachenverordnung%20des%20Kantons%20Graub%C3%BCnden%20%28SpV%29.md">492.110</a> Sprachenverordnung des Kantons Graubünden</details> |
 | [494](494%20Kulturf%C3%B6rderung/) | Kulturförderung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="494%20Kulturf%C3%B6rderung/494.300%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Kultur%20%28Kulturf%C3%B6rderungsgesetz%2C%20KFG%29.md">494.300</a> Gesetz über die Förderung der Kultur<br>📄 <a href="494%20Kulturf%C3%B6rderung/494.310%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Kultur%20%28Kulturf%C3%B6rderungsverordnung%2C%20KFV%29.md">494.310</a> Verordnung zum Gesetz über die Förderung der Kultur</details> |
 | [496](496%20Natur-%20und%20Heimatschutz/) | Natur- und Heimatschutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="496%20Natur-%20und%20Heimatschutz/496.000%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Natur-%20und%20Heimatschutzes%20im%20Kanton%20Graub%C3%BCnden.md">496.000</a> Gesetz über die Förderung des Natur- und Heimatschutzes im Kanton Graubünden<br>📄 <a href="496%20Natur-%20und%20Heimatschutz/496.100%20Kantonale%20Natur-%20und%20Heimatschutzverordnung%20%28KNHV%29.md">496.100</a> Kantonale Natur- und Heimatschutzverordnung<br>📄 <a href="496%20Natur-%20und%20Heimatschutz/496.150%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Oberengadiner%20Seelandschaft.md">496.150</a> Verordnung über den Schutz der Oberengadiner Seelandschaft</details> |
-| [498](498%20Pflanzenschutz/) | Pflanzenschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="498%20Pflanzenschutz/498.200%20Verordnung%20%C3%BCber%20den%20Schutz%20des%20Schweizerischen%20Nationalparks%20%28Nationalparkordnung%29.md">498.200</a> Verordnung über den Schutz des Schweizerischen Nationalparks</details> |
+| [498](498%20Pflanzenschutz/) | Pflanzenschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="498%20Pflanzenschutz/498.200%20Verordnung%20%C3%BCber%20den%20Schutz%20des%20Schweizerischen%20Nationalparks%20%28Nationalparkordnung%29.md">498.200</a> Verordnung über den Schutz des Schweizerischen Nationalparks<br>📄 <a href="498%20Pflanzenschutz/498.210%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20bei%20Verst%C3%B6ssen%20gegen%20die%20Nationalparkordnung%20%28OBVN%29.md">498.210</a> Verordnung über die Erhebung von Ordnungsbussen bei Verstössen gegen die Nationalparkordnung</details> |
