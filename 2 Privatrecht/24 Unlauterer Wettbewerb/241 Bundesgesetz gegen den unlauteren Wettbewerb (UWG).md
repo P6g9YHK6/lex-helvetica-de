@@ -3,8 +3,8 @@ sr: "241"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120401/de"
-version_date: "2012-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/de"
+version_date: "2012-07-01"
 type: "Bundesgesetz"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (UWG)
 
-vom 19. Dezember 1986 (Stand am 1. April 2012)
+vom 19. Dezember 1986 (Stand am 1. Juli 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -156,14 +156,13 @@ Nichteinhaltung von Arbeitsbedingungen
 
 Unlauter handelt insbesondere, wer Arbeitsbedingungen nicht einhält, die durch Rechtssatz oder Vertrag auch dem Mitbewerber auferlegt, oder berufs- oder ortsüblich sind.
 
-### Art. 8 <a id="art-8"></a>
+### Art. 8[^art_8-1] <a id="art-8"></a>
 
 Verwendung missbräuchlicher Geschäftsbedingungen
 
-Unlauter handelt insbesondere, wer vorformulierte allgemeine Geschäftsbedingungen verwendet, die in irreführender Weise zum Nachteil einer Vertragspartei:
+Unlauter handelt insbesondere, wer allgemeine Geschäftsbedingungen verwendet, die in Treu und Glauben verletzender Weise zum Nachteil der Konsumentinnen und Konsumenten ein erhebliches und ungerechtfertigtes Missverhältnis zwischen den vertraglichen Rechten und den vertraglichen Pflichten vorsehen.
 
-- a. von der unmittelbar oder sinngemäss anwendbaren gesetzlichen Ordnung erheblich abweichen oder
-- b. eine der Vertragsnatur erheblich widersprechende Verteilung von Rechten und Pflichten vorsehen.
+[^art_8-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Juli 2012 (AS 2011 4909; BBl 2009 6151). 
 
 ### 2. Abschnitt: Prozessrechtliche Bestimmungen[^2_abschnitt_prozessrechtliche_bestimmung-1]
 
@@ -302,9 +301,9 @@ Vollzug
 
 <sup>2</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-## 3a. Kapitel:[^3a_kapitel_39_zusammenarbeit_mit_ausländ-1] Zusammenarbeit mit ausländischen Aufsichtsbehörden
+## 3a. Kapitel:[^3a_kapitel_40_zusammenarbeit_mit_ausländ-1] Zusammenarbeit mit ausländischen Aufsichtsbehörden
 
-[^3a_kapitel_39_zusammenarbeit_mit_ausländ-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^3a_kapitel_40_zusammenarbeit_mit_ausländ-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
 ### Art. 21 <a id="art-21"></a>
 
