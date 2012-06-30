@@ -4,7 +4,7 @@ nr: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 short: "Personalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/150"
-version_date: "2011-01-01"
+version_date: "2012-07-01"
 type: "Gesetz"
 adopted: "1997-09-25"
 in_force_since: "2005-07-01"
@@ -235,11 +235,9 @@ b. mit der Tätigkeit als Interessenvertreterin oder Interessenvertreter des Per
 
 Das Arbeitsverhältnis endet mit dem Anspruch auf eine Invalidenrente. Bei der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis neu abzuschliessen.
 
-### § 22 Versetzung in den Ruhestand <a id="art-22"></a>
+### § 22[^art_22-1] <a id="art-22"></a>
 
-<sup>1</sup> Die Anstellungsbehörde kann das Arbeitsverhältnis kündigen, wenn die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine volle Vorpension gemäss den Bestimmungen der Vorsorgeeinrichtung hat.
-
-<sup>2</sup> Die Kündigung aus diesem Grund ist nicht möglich, wenn die Rente der Vorsorgeeinrichtung einer Kürzung unterliegt, die nicht im Zusammenhang mit dem Kapitalvorbezug oder der Verpfändung für den Erwerb von Wohneigentum steht.
+[^art_22-1]: Aufgehoben am 9. Februar 2012 (GS 37.887), mit Wirkung ab 1. Juli 2012.
 
 ### § 23 Erreichen der Altersgrenze <a id="art-23"></a>
 
@@ -249,7 +247,7 @@ Das Arbeitsverhältnis endet mit dem Anspruch auf eine Invalidenrente. Bei der Z
 
 <sup>3</sup> Lehrkräfte können durch die Anstellungsbehörde verpflichtet werden, das Schulsemester zu vollenden, in dem sie die Altersgrenze erreichen.
 
-<sup>4</sup> Für Mitarbeiterinnen und Mitarbeiter, die im Rahmen befristeter Arbeitsverhältnisse beschäftigt werden, gilt keine Altersgrenze. 7
+<sup>4</sup> Für Mitarbeiterinnen und Mitarbeiter, die im Rahmen befristeter Arbeitsverhältnisse beschäftigt werden, gilt keine Altersgrenze.
 
 [^art_23-1]: Fassung vom 24. Februar 2000 (GS 33.1280), in Kraft seit 1. Juli 2000.
 
@@ -259,7 +257,9 @@ Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen beendigt werden.
 
 ### § 25 Abgangsentschädigung <a id="art-25"></a>
 
-<sup>1</sup> Der Regierungsrat und das Kantonsgericht können auf Antrag der Anstellungsbehörde eine Abgangsentschädigung zusprechen:[^art_25-1]
+<sup>1</sup> Der Regierungsrat und das Kantonsgericht können auf Antrag der Anstellungs- 7
+
+behörde eine Abgangsentschädigung zusprechen:[^art_25-1]
 
 a. in Ausnahmefällen und soweit es im Interesse des Kantons liegt, wenn ein Arbeitsverhältnis im gegenseitigen Einvernehmen beendet wird;
 
@@ -269,15 +269,17 @@ b. wenn die Zuweisung eines anderen Arbeitsbereiches gemäss § 19 Absatz 3 Buch
 
 [^art_25-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
 
-### § 25a[^art_25a-1] Abfindung <a id="art-25a"></a>
+### § 25a[^art_25a-1] <a id="art-25a"></a>
 
-<sup>1</sup> Der Regierungsrat und das Kantonsgericht können bei einer Kündigung des Arbeitsverhältnisses gemäss § 19 Absatz 3 Buchstabe b infolge einer Stellenaufhebung im Rahmen des Projektes Generelle Aufgabenüberprüfung auf Antrag der Anstellungsbehörde eine Abfindung von höchstens 15 Monatslöhnen zusprechen.
+[^art_25a-1]: Aufgehoben am 9. Februar 2012 (GS 37.887), mit Wirkung ab 1. Juli 2012.
 
-<sup>2</sup> Der Regierungsrat und das Kantonsgericht können auf Antrag der Anstellungsbehörde weitere Leistungen im Zusammenhang mit der Auflösung des Arbeitsverhältnisses zusprechen.
+### § 25b[^art_25b-1] Härtefallmassnahmen <a id="art-25b"></a>
 
-<sup>3</sup> Das Nähere regelt die Verordnung.
+<sup>1</sup> Die Anstellungsbehörde kann Mitarbeitenden, die aufgrund einer Kündigung nach § 19 Absatz 3 Buchstabe b dieses Gesetzes unverschuldet unzumutbare Folgen erleiden, einmalig eine Härtefallleistung gewähren.
 
-[^art_25a-1]: Ergänzung vom 23. Juni 2005 (GS 35.648), in Kraft seit 1. Juli 2005.
+<sup>2</sup> Das Nähere regelt die Verordnung.
+
+[^art_25b-1]: Ergänzung vom 9. Februar 2012 (GS 37.887), in Kraft seit 1. Juli 2012.
 
 ### § 26 Kündigung zur Unzeit <a id="art-26"></a>
 
@@ -291,11 +293,11 @@ Die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit sind nac
 
 <sup>1</sup> Der Kanton achtet und schützt die Würde und Persönlichkeit der Mitarbeiterinnen und Mitarbeiter.
 
-<sup>2</sup> Er schützt Mitarbeiterinnen und Mitarbeiter vor Angriffen, die im Zusammenhang mit ihrer Aufgabenerfüllung stehen. 8
+<sup>2</sup> Er schützt Mitarbeiterinnen und Mitarbeiter vor Angriffen, die im Zusammenhang mit ihrer Aufgabenerfüllung stehen.
 
 ### § 28 Gesundheitsschutz <a id="art-28"></a>
 
-Der Kanton trifft zum Schutze der Gesundheit seiner Mitarbeiterinnen und Mitarbeiter und zur Verhütung von Berufsunfällen und -krankheiten alle Massnahmen, die nach der Erfahrung notwendig, nach dem Stand der Technik möglich und den betrieblichen Verhältnissen angemessen sind.
+Der Kanton trifft zum Schutze der Gesundheit seiner Mitarbeiterinnen und Mitarbeiter und zur Verhütung von Berufsunfällen und -krankheiten alle Massnahmen, die nach der Erfahrung notwendig, nach dem Stand der Technik möglich und den betrieblichen Verhältnissen angemessen sind. 8
 
 ### § 29 Lohngleichheit <a id="art-29"></a>
 
@@ -335,7 +337,7 @@ a. den Anspruch auf Lohnzahlung bei Krankheit und Unfall, obligatorischem Milit�
 
 b. den Anspruch der Mitarbeiterinnen auf bezahlten Urlaub vor und nach der Geburt;
 
-c. den Anspruch auf bezahlten und unbezahlten Urlaub; 9
+c. den Anspruch auf bezahlten und unbezahlten Urlaub;
 
 d. die Anzahl der einzelnen freien Arbeitstage.
 
@@ -345,7 +347,7 @@ d. die Anzahl der einzelnen freien Arbeitstage.
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter können ihren Wohnsitz frei wählen.
 
-<sup>2</sup> Wenn die Tätigkeit es erfordert, kann die Anstellungsbehörde Mitarbeiterinnen oder Mitarbeitern für die Dauer des Arbeitsverhältnisses:
+<sup>2</sup> Wenn die Tätigkeit es erfordert, kann die Anstellungsbehörde Mitarbeiterinnen oder Mitarbeitern für die Dauer des Arbeitsverhältnisses: 9
 
 a. zur Wohnsitznahme an einem bestimmten Ort oder in einem bestimmten Gebiet oder
 
@@ -373,13 +375,13 @@ b. zum Bezug einer Dienstwohnung verpflichten.
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter sind zur persönlichen Arbeitsleistung verpflichtet.
 
-<sup>2</sup> Sie haben die ihnen übertragenen Aufgaben freundlich, gewissenhaft und wirtschaftlich auszuführen und dabei die Interessen des Kantons zu wahren. 10
+<sup>2</sup> Sie haben die ihnen übertragenen Aufgaben freundlich, gewissenhaft und wirtschaftlich auszuführen und dabei die Interessen des Kantons zu wahren.
 
 ### § 37 Ablehnung von Vorteilen <a id="art-37"></a>
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeitern ist es verboten, Geschenke oder andere Vorteile, die im Zusammenhang mit dem Arbeitsverhältnis stehen, für sich oder für andere zu fordern, anzunehmen oder sich versprechen zu lassen.
 
-<sup>2</sup> Von diesem Verbot ausgenommen ist die Annahme von Geschenken von geringem Wert sowie von wissenschaftlichen und kulturellen Auszeichnungen.
+<sup>2</sup> Von diesem Verbot ausgenommen ist die Annahme von Geschenken von geringem Wert sowie von wissenschaftlichen und kulturellen Auszeichnungen. 10
 
 ### § 38 Pflicht zur Verschwiegenheit <a id="art-38"></a>
 
@@ -409,15 +411,15 @@ b. zum Bezug einer Dienstwohnung verpflichten.
 
 ### § 41 Nebenbeschäftigungen <a id="art-41"></a>
 
-<sup>1</sup> Nebenbeschäftigungen dürfen die Aufgabenerfüllung nicht nachteilig beeinflussen. 11
+<sup>1</sup> Nebenbeschäftigungen dürfen die Aufgabenerfüllung nicht nachteilig beeinflussen.
 
-Die Ausübung einer entgeltlichen Nebenbeschäftigung bedarf einer Bewilligung. Die Inhaberinnen und Inhaber der kantonalen Nebenämter unterliegen dieser Bewilligungspflicht nicht.
+<sup>2</sup> Die Ausübung einer entgeltlichen Nebenbeschäftigung bedarf einer Bewilligung. Die Inhaberinnen und Inhaber der kantonalen Nebenämter unterliegen dieser Bewilligungspflicht nicht.
 
 <sup>3</sup> Die Bewilligung darf nur verweigert werden:
 
 a. wenn Haupt- und Nebenbeschäftigung mehr als ein Vollpensum ergeben;
 
-b. wenn die Nebenbeschäftigung die Aufgabenerfüllung beeinträchtigt;
+b. wenn die Nebenbeschäftigung die Aufgabenerfüllung beeinträchtigt; 11
 
 c. wenn die Nebenbeschäftigung den Arbeitgeber oder die Arbeitgeberin direkt konkurrenziert.
 
@@ -457,15 +459,15 @@ b. wenn sie aus andern von der Verordnung bezeichneten Gründen, namentlich wege
 
 <sup>2</sup> Der Regierungsrat kann Ausbildungslehrgänge schaffen.
 
-Der Kanton stellt Ausbildungsplätze zur Verfügung. 12
+<sup>3</sup> Der Kanton stellt Ausbildungsplätze zur Verfügung.
 
 ### § 46 Fortbildung <a id="art-46"></a>
 
 <sup>1</sup> Fortbildung ist die berufsbegleitende Fortsetzung der Ausbildung.
 
-<sup>2</sup> Sie soll die Mitarbeiterinnen und Mitarbeiter befähigen, den ständig wechselnden Anforderungen, die an ihre Arbeit gestellt werden, zu genügen. Sie schafft keinen Anspruch auf Beförderung.
+<sup>2</sup> Sie soll die Mitarbeiterinnen und Mitarbeiter befähigen, den ständig wechselnden Anforderungen, die an ihre Arbeit gestellt werden, zu genügen. Sie schafft keinen Anspruch auf Beförderung. 12
 
-<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter sind zur Fortbildung verpflichtet. Diese kann von der vorgesetzten Stelle auch angeordnet werden.
+Die Mitarbeiterinnen und Mitarbeiter sind zur Fortbildung verpflichtet. Diese kann von der vorgesetzten Stelle auch angeordnet werden.
 
 <sup>4</sup> Der Kanton fördert die Fortbildung.
 
@@ -497,11 +499,11 @@ Mit der Bewilligung von Aus- und Weiterbildungsmassnahmen können wahlweise oder
 
 <sup>1</sup> Die Personalverbände mit mindestens 250 diesem Gesetz unterstellten Mitgliedern bilden eine Arbeitsgemeinschaft, die sich selbst konstituiert.
 
-<sup>2</sup> Die Arbeitsgemeinschaft ist Bindeglied zwischen den Personalverbänden und dem Regierungsrat. 13
+<sup>2</sup> Die Arbeitsgemeinschaft ist Bindeglied zwischen den Personalverbänden und dem Regierungsrat.
 
-Die Arbeitsgemeinschaft hat das Recht, zu allen Entwürfen personalrechtlicher Erlasse Stellung zu nehmen.
+<sup>3</sup> Die Arbeitsgemeinschaft hat das Recht, zu allen Entwürfen personalrechtlicher Erlasse Stellung zu nehmen.
 
-<sup>4</sup> Die Arbeitsgemeinschaft hat das Recht, dem Regierungsrat Anträge über Erlass und Vollzug solcher Bestimmungen zu stellen.
+<sup>4</sup> Die Arbeitsgemeinschaft hat das Recht, dem Regierungsrat Anträge über Erlass und Vollzug solcher Bestimmungen zu stellen. 13
 
 ### § 51 Betriebskommission <a id="art-51"></a>
 
@@ -531,15 +533,13 @@ Der Regierungsrat kann für bestimmte Organisationsbereiche Betriebskommissionen
 
 ### § 55[^art_55-1] Haftung <a id="art-55"></a>
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haften dem Kanton und Dritten nach den 14
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haften dem Kanton und Dritten nach den Bestimmungen der Kantonsverfassung[^art_55-2] und des Haftungsgesetzes vom 24. April
 
-Bestimmungen der Kantonsverfassung[^art_55-2] und des Haftungsgesetzes vom 24. April
+<sup>3</sup> 2008 .
 
-<sup>2</sup> 2008 .
+<sup>2</sup> Der Kanton haftet den Mitarbeiterinnen und Mitarbeitern nach den Bestimmungen der Kantonsverfassung und des Haftungsgesetzes. 14
 
-<sup>2</sup> Der Kanton haftet den Mitarbeiterinnen und Mitarbeitern nach den Bestimmungen der Kantonsverfassung und des Haftungsgesetzes.
-
-<sup>3</sup> Das Verfahren für die Geltendmachung von Forderungen gegen den Kanton richtet sich nach den §§ 71 und 72 dieses Gesetzes.
+Das Verfahren für die Geltendmachung von Forderungen gegen den Kanton richtet sich nach den §§ 71 und 72 dieses Gesetzes.
 
 [^art_55-1]: Fassung vom 24. April 2008 (GS 36.737), in Kraft seit 1. September 2008.
 [^art_55-2]: SGS 100
@@ -574,13 +574,15 @@ b. wenn die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an de
 
 <sup>2</sup> Die Kündigungsfrist beträgt sechs Monate auf Ende eines Monats.
 
-<sup>3</sup> Für die Zuständigkeit zur Anordnung der Kündigung sowie für das Beschwerderecht gelten die §§ 60 Absatz 1 und 72 sinngemäss. 15
+<sup>3</sup> Für die Zuständigkeit zur Anordnung der Kündigung sowie für das Beschwerderecht gelten die §§ 60 Absatz 1 und 72 sinngemäss.
 
 ### § 59 Disziplinarverfahren <a id="art-59"></a>
 
 <sup>1</sup> Besteht gegenüber einer auf Amtsperiode gewählten Person oder der Inhaberin bzw. dem Inhaber eines Nebenamtes des Kantons der Verdacht eines Disziplinartatbestandes, so hat die Disziplinarbehörde von Amtes wegen ein Disziplinarverfahren zu eröffnen.
 
-<sup>2</sup> Die Disziplinarbehörde kann ein Disziplinarverfahren auch auf Antrag der auf Amtsperiode gewählten Person bzw. der Inhaberin oder des Inhabers eines Nebenamtes eröffnen.
+<sup>2</sup> Die Disziplinarbehörde kann ein Disziplinarverfahren auch auf Antrag der auf 15
+
+Amtsperiode gewählten Person bzw. der Inhaberin oder des Inhabers eines Nebenamtes eröffnen.
 
 <sup>3</sup> Sind seit dem Vorfall 5 Jahre verflossen, so kann kein Disziplinarverfahren mehr eingeleitet werden.
 
@@ -612,11 +614,11 @@ b. schuldhaftes, mit den Amtspflichten nicht zu vereinbarendes Verhalten ausser 
 
 ### § 62 Disziplinarmassnahmen <a id="art-62"></a>
 
-Die Disziplinarmassnahmen sind: 16
+Die Disziplinarmassnahmen sind:
 
 a. schriftlicher Verweis;
 
-b. Amtsenthebung.
+b. Amtsenthebung. 16
 
 ## G. Bestimmungen über die kantonalen Nebenämter
 
@@ -658,11 +660,11 @@ Inhaberinnen und Inhaber von Nebenämtern werden durch Volk, Landrat oder Regier
 
 a. wenn vorgeschriebene Wählbarkeitserfordernisse nicht mehr erfüllt sind;
 
-b. wenn die Amtsinhaberin oder der Amtsinhaber längerfristig oder dauernd an der Ausübung des Amtes verhindert ist; 17
+b. wenn die Amtsinhaberin oder der Amtsinhaber längerfristig oder dauernd an der Ausübung des Amtes verhindert ist;
 
 c. wenn das Amt aufgehoben wird.
 
-<sup>2</sup> Organe der Gemeinden verlieren ihre kantonalen Funktionen nur bei Aufgabe oder Verlust des Gemeindeamtes.
+<sup>2</sup> Organe der Gemeinden verlieren ihre kantonalen Funktionen nur bei Aufgabe oder Verlust des Gemeindeamtes. 17
 
 ### § 69 Ansprüche bei Ausscheiden aus dem Amt <a id="art-69"></a>
 
@@ -706,9 +708,9 @@ b. beim Ausschuss des Kantonsgerichts gegen Verfügungen der gerichtlichen Anste
 
 a. Disziplinarentscheide des Landrates und des Regierungsrates;
 
-b. Disziplinarentscheide der Geschäftsleitung des Kantonsgerichts. 18
+b. Disziplinarentscheide der Geschäftsleitung des Kantonsgerichts.
 
-Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO[^art_72-2] sinngemäss anwendbar.[^art_72-3]
+<sup>3</sup> Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO[^art_72-2] sinngemäss anwendbar.[^art_72-3] 18
 
 [^art_72-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
 [^art_72-2]: GS 31.847, SGS 271
@@ -736,23 +738,25 @@ II. Gesetz betreffend die Amtsvormundschaft Das Gesetz vom 19. Juni 1961[^art_75
 
 III. Gesetz über die Jugendstrafrechtspflege Das Gesetz vom 1. Dezember 1980[^art_75-5] über die Jugendstrafrechtspflege wird wie folgt geändert: ...[^art_75-6]
 
-IV. Gesetz über die Verfassungs- und Verwaltungsprozessordnung Das Gesetz  vom 16. Dezember 1993[^art_75-7] über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...[^art_75-8] 19
+IV. Gesetz über die Verfassungs- und Verwaltungsprozessordnung Das Gesetz  vom 16. Dezember 1993[^art_75-7] über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...[^art_75-8]
 
-V. Polizeigesetz Das Polizeigesetz vom 28. November 1996[^art_75-9] wird wie folgt geändert: ...[^art_75-10]
+V. Polizeigesetz
 
-VI. Schulgesetz Das Schulgesetz vom 26. April 1979[^art_75-11] wird wie folgt geändert: ...[^art_75-12]
+<sup>10</sup> Das Polizeigesetz vom 28. November 1996 wird wie folgt geändert: ...[^art_75-9] 19
 
-VII. Gesetz über die Berufsbildung Das Gesetz vom 10. Juni 1985[^art_75-13] über die Berufsbildung wird wie folgt geändert:
+VI. Schulgesetz Das Schulgesetz vom 26. April 1979[^art_75-10] wird wie folgt geändert: ...[^art_75-11]
 
-…[^art_75-14]
+VII. Gesetz über die Berufsbildung Das Gesetz vom 10. Juni 1985[^art_75-12] über die Berufsbildung wird wie folgt geändert:
 
-VIII. Gesetz über die Kinder- und Erziehungsheime Das  Gesetz  vom 24. September 1951[^art_75-15] über die Kinder- und Erziehungsheime wird wie folgt geändert: ...[^art_75-16]
+…[^art_75-13]
 
-IX. Spitalgesetz vom 24. Juni 1976 Das Spitalgesetz vom 24. Juni 1976[^art_75-17] wird wie folgt geändert: ...[^art_75-18]
+VIII. Gesetz über die Kinder- und Erziehungsheime Das  Gesetz  vom 24. September 1951[^art_75-14] über die Kinder- und Erziehungsheime wird wie folgt geändert: ...[^art_75-15]
 
-X. Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) Das Gesetz vom 30. Oktober 1941[^art_75-19] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^art_75-20]
+IX. Spitalgesetz vom 24. Juni 1976 Das Spitalgesetz vom 24. Juni 1976[^art_75-16] wird wie folgt geändert: ...[^art_75-17]
 
-Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) Das Gesetz vom 7. März 1991[^art_75-21] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^art_75-22] 20
+X. Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) Das Gesetz vom 30. Oktober 1941[^art_75-18] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^art_75-19]
+
+Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) Das Gesetz vom 7. März 1991[^art_75-20] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^art_75-21]
 
 [^art_75-1]: GS 16.104, SGS 211
 [^art_75-2]: GS 32.1024
@@ -762,20 +766,19 @@ Xl. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) Das Gesetz vom
 [^art_75-6]: GS 32.1024
 [^art_75-7]: GS 31.847, SGS 271
 [^art_75-8]: GS 32.1025
-[^art_75-9]: GS 32.778, SGS 700
-[^art_75-10]: GS 32.1025
-[^art_75-11]: GS 27.169, SGS 640
-[^art_75-12]: GS 32.1025
-[^art_75-13]: GS 29.124, SGS 681
-[^art_75-14]: GS 32.1028
-[^art_75-15]: GS 20.352, SGS 855
-[^art_75-16]: GS 32.1028
-[^art_75-17]: GS 26.187, SGS 930
-[^art_75-18]: GS 32.1029
-[^art_75-19]: GS 18.672, SGS 170
-[^art_75-20]: GS 32.1030
-[^art_75-21]: GS 30.625, SGS 162
-[^art_75-22]: GS 32.1031
+[^art_75-9]: GS 32.1025
+[^art_75-10]: GS 27.169, SGS 640
+[^art_75-11]: GS 32.1025
+[^art_75-12]: GS 29.124, SGS 681
+[^art_75-13]: GS 32.1028
+[^art_75-14]: GS 20.352, SGS 855
+[^art_75-15]: GS 32.1028
+[^art_75-16]: GS 26.187, SGS 930
+[^art_75-17]: GS 32.1029
+[^art_75-18]: GS 18.672, SGS 170
+[^art_75-19]: GS 32.1030
+[^art_75-20]: GS 30.625, SGS 162
+[^art_75-21]: GS 32.1031
 
 ## L. Schlussbestimmungen
 
@@ -785,21 +788,17 @@ Das Gesetz über den öffentlichen Dienst (Beamtengesetz) vom 5. Juni 1978[^art_
 
 [^art_76-1]: GS 26.784, SGS 150
 
-### § 76a[^art_76a-1] Geltungsdauer Abfindung <a id="art-76a"></a>
+### § 76a[^art_76a-1] <a id="art-76a"></a>
 
-<sup>1</sup> Die Bestimmung von § 25a ist unter Vorbehalt von Absatz 2 bis zum 31. Dezember 2007 befristet. Sie kommt zur Anwendung, wenn das Arbeitsverhältnis vor dem bzw. per 31. Dezember 2007 beendet wird.
+20
 
-<sup>2</sup> Für Lehrpersonen ist die Bestimmung von § 25a bis zum 31. Januar 2008 befristet. Sie kommt zur Anwendung, wenn das Arbeitsverhältnis vor dem bzw. per 31. Januar 2008 beendet wird.
-
-<sup>3</sup> Der Regierungsrat kann die Fristen gemäss Absatz 1 und 2 um maximal 1 Jahr verlängern.
-
-[^art_76a-1]: Ergänzung vom 23. Juni 2005 (GS 35.648), in Kraft seit 1. Juli 2005.
+[^art_76a-1]: Aufgehoben am 9. Februar 2012 (GS 37.887), mit Wirkung ab 1. Juli 2012.
 
 ### § 77 Inkrafttreten <a id="art-77"></a>
 
-Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Regie-
+Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Regierungsrates in Kraft .
 
-<sup>3</sup> rungsrates in Kraft . 21
+<sup>1</sup>
 
 ## Vademekum
 
@@ -821,6 +820,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 09.02.2012 | 37.887 | 01.07.2012 | LRV 2011/293 |
 | 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
 | 24.09.2009 | 36.1192 | 24.09.2009 |
 | 12.12.2007 | 36.709 | 01.07.2008 | LRV 2007/173 |
@@ -834,6 +834,8 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 <sup>2</sup> GS 29.276, SGS 100
 
-<sup>2</sup> GS 36.732, SGS 105
+<sup>3</sup> GS 36.732, SGS 105
 
-<sup>3</sup> Vom Regierungsrat am 9. Dezember 1997 auf den 1. April 1998 in Kraft gesetzt.
+<sup>10</sup> GS 32.778, SGS 700
+
+<sup>1</sup> Vom Regierungsrat am 9. Dezember 1997 auf den 1. April 1998 in Kraft gesetzt.
