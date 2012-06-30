@@ -4,7 +4,7 @@ nr: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizverordnung, JusV"
 link: "https://srl.lu.ch/app/de/texts_of_law/262"
-version_date: "2011-08-01"
+version_date: "2012-07-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 262 Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren (Verordnung zum OGB) 
 
-## vom 17. Dezember 2010* (Stand 1. August 2011)
+## vom 17. Dezember 2010* (Stand 1. Juli 2012)
 
 Das Obergericht des Kantons Luzern,
 
-gestützt auf die §§ 12 Absatz 5, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1, 56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_17_dezember_2010_stand_1_august_2011-1], § 20 Absatz 3 des Archivgesetzes vom 16. Juni 2003[^vom_17_dezember_2010_stand_1_august_2011-2] und § 23 Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^vom_17_dezember_2010_stand_1_august_2011-3] ,
+gestützt auf die §§ 12 Absatz 5, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1, 56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_17_dezember_2010_stand_1_juli_2012-1], § 20 Absatz 3 des Archivgesetzes vom 16. Juni 2003[^vom_17_dezember_2010_stand_1_juli_2012-2] und § 23 Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^vom_17_dezember_2010_stand_1_juli_2012-3] ,
 
 beschliesst:
 
-[^vom_17_dezember_2010_stand_1_august_2011-1]: SRL Nr. 260 (G 2010 129)
-[^vom_17_dezember_2010_stand_1_august_2011-2]: SRL Nr. 585
-[^vom_17_dezember_2010_stand_1_august_2011-3]: SRL Nr. 600 (G 2010 252)
+[^vom_17_dezember_2010_stand_1_juli_2012-1]: SRL Nr. 260 (G 2010 129)
+[^vom_17_dezember_2010_stand_1_juli_2012-2]: SRL Nr. 585
+[^vom_17_dezember_2010_stand_1_juli_2012-3]: SRL Nr. 600 (G 2010 252)
 
 ## A. Organisation und Aufgaben der Justizbehörden
 
@@ -39,7 +39,9 @@ c. Gruppe Grundbuch, d. Gruppe Konkursämter.
 
 ### § 2 <a id="art-2"></a>
 
-Aufgaben der Gruppen Die Gruppe a. koordiniert die Verwaltung ihrer Mitglieder, b. sorgt für eine einheitliche Anwendung der Geschäftskontrolle, c. erstellt den jährlichen, vom Obergericht zu genehmigenden Leistungsauftrag, d. legt den Inhalt der vom Obergericht zu genehmigenden Leistungsblätter fest, e. verwaltet die im Globalbudget zugesprochenen Mittel, f. schliesst mit anderen Dienststellen die Verträge über die internen Verrechnungen ab, g. regelt das Controlling innerhalb der Gruppe, h. besorgt die Berichterstattung an das Obergericht durch – die Zwischenberichte und den Jahresbericht zum Geschäftsgang, – die finanziellen Quartalsabschlüsse und die Jahresrechnung, i. legt in Absprache mit dem Obergericht die Grundzüge der individuellen Besoldungsanpassung (IBA) fest und gibt ihren Mitgliedern Empfehlungen für deren Umsetzung ab; die IBA für die Richter und die Dienststellenleiter bedarf der Genehmigung durch das Obergericht, j. erstattet dem Obergericht Untervernehmlassungen im Namen der ganzen Gruppe; die Mitglieder der Gruppe sind in der Regel in die Erarbeitung der Vernehmlassung einzubeziehen, k. koordiniert mit den zuständigen Dienststellen die Benützung von Räumen, die baulichen Massnahmen sowie die Beschaffung und Reparatur von Material, l. kann in ihrem Zuständigkeitsbereich mit der Dienststelle Personal direkt zusammenarbeiten, m. orientiert das Obergericht über Absprachen mit anderen Behörden.
+Aufgaben der Gruppen Die Gruppe a. koordiniert die Verwaltung ihrer Mitglieder, b. sorgt für eine einheitliche Anwendung der Geschäftskontrolle, c. erstellt den jährlichen, vom Obergericht zu genehmigenden Leistungsauftrag, d. legt den Inhalt der vom Obergericht zu genehmigenden Leistungsblätter fest, e. verwaltet die im Globalbudget zugesprochenen Mittel, f. schliesst mit anderen Dienststellen die Verträge über die internen Verrechnungen ab, g. regelt das Controlling innerhalb der Gruppe, h. besorgt die Berichterstattung an das Obergericht durch – die Zwischenberichte und den Jahresbericht zum Geschäftsgang, – die finanziellen Quartalsabschlüsse und die Jahresrechnung, i. legt in Absprache mit dem Obergericht die Grundzüge der individuellen Besoldungsanpassung (IBA) fest und gibt ihren Mitgliedern Empfehlungen für deren Umsetzung ab; die IBA für die Richter und die Dienststellenleiter bedarf der Genehmigung durch das Obergericht, j. erstattet dem Obergericht Untervernehmlassungen im Namen der ganzen Gruppe; die Mitglieder der Gruppe sind in der Regel in die Erarbeitung der Vernehmlassung einzubeziehen, k. koordiniert mit den zuständigen Dienststellen die Benützung von Räumen, die baulichen Massnahmen sowie die Beschaffung und Reparatur von Material, l. kann in ihrem Zuständigkeitsbereich mit der Dienststelle Personal direkt zusammenarbeiten, m. kann mit anderen Behörden Absprachen über die Zusammenarbeit oder über Verfahrensabläufe treffen,[^art_2-1] n. orientiert das Obergericht über Absprachen mit anderen Behörden.
+
+[^art_2-1]: Eingefügt durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 153). Der bisherige Unterabsatz m wurde neu zu Unterabsatz n. 
 
 ## 2. Gruppe erstinstanzliche Gerichte
 
@@ -49,7 +51,7 @@ a. Zusammensetzung
 
 #### § 3 <a id="art-3"></a>
 
-f. die Schlichtungsbehörde Arbeit, g. die Schlichtungsbehörde Gleichstellung.
+b. das Arbeitsgericht, c. das Kriminalgericht, d. das Jugendgericht, e. das Zwangsmassnahmengericht, f. die Schlichtungsbehörde Arbeit, g. die Schlichtungsbehörde Gleichstellung.
 
 b. Organe
 
@@ -83,7 +85,7 @@ Die Geschäftsleitung besteht aus dem Präsidenten oder der Präsidentin, dem st
 
 4
 
-e. den befristeten Einsatz von an ein bestimmtes Gericht gewählten Richterinnen und Richtern an einem anderen Gericht im Einvernehmen mit den Betroffenen, f. die Koordination der individuellen Besoldungsanpassungen (IBA), g. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen zu LOG (leistungsorientierte Gerichte).
+c. die Zuweisung von personellen Mitteln aus der zentralen Einsatzgruppe (Pool) an die Gerichte, d. den Einsatz der frei einsetzbaren Richterinnen und Richter und der Gerichtsschreiberinnen und Gerichtsschreiber der Gruppe, e. den befristeten Einsatz von an ein bestimmtes Gericht gewählten Richterinnen und Richtern an einem anderen Gericht im Einvernehmen mit den Betroffenen, f. die Koordination der individuellen Besoldungsanpassungen (IBA), g. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen zu LOG (leistungsorientierte Gerichte).
 
 #### Erweiterte Geschäftsleitung
 
@@ -101,15 +103,15 @@ e. den befristeten Einsatz von an ein bestimmtes Gericht gewählten Richterinnen
 
 Die erweiterte Geschäftsleitung ist zuständig für a. die Anträge an das Obergericht zur Anpassung der Grundorganisation, b. die Festlegung der Indikatoren für den Leistungsauftrag, c. die Aufteilung des Weiterbildungskredits der Gruppe, d. die Entscheidungen nach § 7 Unterabsätze b und c in streitigen Fällen, e. die Festlegung der Zahl der Praktikantenstellen und deren Aufteilung auf die einzelnen Gerichte, f. die vom Obergericht zu genehmigenden Beschlüsse, g. die Anwendung der Geschäftskontrolle.
 
-#### Leiter oder Leiterin der Administration
+#### 5
 
 ##### § 10 <a id="art-10"></a>
 
-Der Leiter oder die Leiterin der Administration ist zuständig für a. den Einsatz der Kanzleimitarbeiterinnen und -mitarbeiter der Gruppe, b. die Koordination der Einreihung von Gerichtsschreiberinnen und Gerichtsschreibern sowie des Kanzleipersonals, c. die Koordination der Berufsausbildung für die Lernenden in den Kanzleien der Gerichte, d. die administrative Zusammenarbeit mit der Dienststelle Personal.
-
-#### 5
+#### Führungsebenen
 
 ##### § 11 <a id="art-11"></a>
+
+Die Gruppe führt über die der erweiterten Geschäftsleitung angehörenden Gerichtspräsidentinnen und -präsidenten. Diese vertreten ihr Gericht gegenüber der Gruppe. Sie setzen die Entscheidungen der Gruppe um.
 
 #### Wahl der Organe
 
@@ -131,17 +133,17 @@ c. Organisationsstruktur
 
 <sup>2</sup> Die zentrale Einsatzgruppe (Pool) bildet eine direkt der Gruppenleitung angegliederte Organisationseinheit.
 
-#### Zentrale Einsatzgruppe (Pool)
-
 ##### § 14 <a id="art-14"></a>
 
-<sup>1</sup> Die zentrale Einsatzgruppe (Pool) setzt sich zusammen aus a. den frei einsetzbaren Richterinnen und Richtern, b. den Gerichtsschreiberinnen und Gerichtsschreibern der Gruppe, c. dem Kanzleipersonal der Gruppe.
+6
 
-<sup>2</sup> Sie hat insbesondere folgende Aufgaben: a. Ausgleich der Ausfälle, insbesondere bei Ausstand von Richterinnen und Richtern, bei Mutterschaft, bei Krankheit, bei Unfall und bei Urlaub, b. Verstärkung der Gerichte bei höherem Arbeitsanfall oder erhöhter Pendenzenlast, c. Unterstützung der Bearbeitung von Gerichtsfällen mit aussergewöhnlichem Bearbeitungsaufwand, d. Ausgleich der Leistungen für die Gruppe oder im Auftrag der Gruppe.
+#### Abteilungen
 
 ##### § 15 <a id="art-15"></a>
 
-6
+<sup>1</sup> Die Abteilungen sind Untereinheiten der Gerichte.
+
+<sup>2</sup> Sie sind in ihrer Rechtsprechungsfunktion selbständig.
 
 #### Jugendgericht
 
@@ -227,9 +229,11 @@ Anpassungen Die Gruppe hat die für eine neue Amtsperiode notwendigen Anpassunge
 
 Weitere Aufgaben
 
-<sup>1</sup> Die Gruppe kann a. sich für die Koordination der Rechtsanwendung unter den Gerichten einsetzen, b. den Kontakt zum Luzerner Anwaltsverband pflegen, c. mit der Staatsanwaltschaft und den Schlichtungsbehörden Absprachen über die Zusammenarbeit treffen.
+<sup>1</sup> Die Gruppe kann a. sich für die Koordination der Rechtsanwendung unter den Gerichten einsetzen, b. den Kontakt zum Luzerner Anwaltsverband pflegen, c. ...[^art_28-1]
 
 <sup>2</sup> Das Obergericht ist über Beschlüsse und Absprachen zu informieren.
+
+[^art_28-1]: Aufgehoben durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 153).
 
 ## 3. Gruppe Schlichtungsbehörden
 
@@ -297,9 +301,11 @@ d. Zusätzliche Aufgaben
 
 Weitere Aufgaben
 
-<sup>1</sup> Die Gruppe kann a. sich für die Koordination der Rechtsanwendung unter den Schlichtungsbehörden einsetzen, b. mit den erstinstanzlichen Gerichten Absprachen über die Zusammenarbeit treffen.
+<sup>1</sup> Die Gruppe kann a. sich für die Koordination der Rechtsanwendung unter den Schlichtungsbehörden einsetzen, b. ...[^art_37-1]
 
 <sup>2</sup> Das Obergericht ist über Beschlüsse und Absprachen zu informieren.
+
+[^art_37-1]: Aufgehoben durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 153).
 
 ## 4. Gruppe Grundbuch
 
@@ -648,9 +654,9 @@ Frei einsetzbare Richterinnen und Richter
 
 <sup>2</sup> Zwei Richterstellen dürfen nicht als Teilzeitstellen ausgestaltet werden.
 
-<sup>3</sup> Die Summe der Stellenprozente beträgt 500.[^art_81-1]
+<sup>3</sup> Die Summe der Stellenprozente beträgt 520.[^art_81-1]
 
-[^art_81-1]: Fassung gemäss Änderung vom 22. Juni 2011, in Kraft seit dem 1. August 2011 (G 2011 193).
+[^art_81-1]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 153).
 
 ##### § 82 <a id="art-82"></a>
 
@@ -1035,7 +1041,9 @@ Informationsbeauftragter oder Informationsbeauftragte
 
 ### § 132 <a id="art-132"></a>
 
-Entscheidungen der Schlichtungsbehörden Es werden folgende Bezeichnungen verwendet: a. im Verfahren nach Artikel 201 f. ZPO: Urteilsvorschlag, b. im Verfahren nach Artikel 212 ZPO: Urteil.
+Entscheidungen der Schlichtungsbehörden Es werden folgende Bezeichnungen verwendet: a. im Verfahren nach Artikel 210 f. ZPO: Urteilsvorschlag,[^art_132-1] b. im Verfahren nach Artikel 212 ZPO: Urteil.
+
+[^art_132-1]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 153).
 
 ### § 133 <a id="art-133"></a>
 
@@ -1061,9 +1069,9 @@ Entscheidungen der Gerichte
 
 36
 
-c. Verordnung über die Verwaltung und Aufbewahrung von gerichtlichen Akten vom 19. Dezember 2003<sup>22</sup> , d. Reglement über die Information durch die Zivil- und Strafgerichte vom 26. November 2004 <sup>23</sup> , e. Geschäftsordnung für das Kriminalgericht vom 25. September 1989 <sup>24</sup> , f. Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und - richter vom 11. November 1996 <sup>25</sup> , g. Verordnung des Obergerichts betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft vom 14. Juli 1958 <sup>26</sup> , h. Reglement über die Organisation der Strafverfolgungsbehörden vom 29. Juni 2006 <sup>27</sup> , i. Reglement über den Pikettdienst der Amtsstatthalterämter und des kantonalen Untersuchungsrichteramtes vom 15. Februar 1999 <sup>28</sup> , j. Verordnung betreffend die Kontrolle der Jugendanwaltschaft durch die Staatsanwaltschaft vom 20. Februar 1987 <sup>29</sup> , k. Verordnung über psychiatrische und aussagepsychologische Gutachten im Strafverfahren vom 8. Januar 2002 .
+c. Verordnung über die Verwaltung und Aufbewahrung von gerichtlichen Akten vom 19. Dezember 2003<sup>26</sup> , d. Reglement über die Information durch die Zivil- und Strafgerichte vom 26. November 2004 <sup>27</sup> , e. Geschäftsordnung für das Kriminalgericht vom 25. September 1989 <sup>28</sup> , f. Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und - richter vom 11. November 1996 <sup>29</sup> , g. Verordnung des Obergerichts betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft vom 14. Juli 1958 <sup>30</sup> , h. Reglement über die Organisation der Strafverfolgungsbehörden vom 29. Juni 2006 <sup>31</sup> , i. Reglement über den Pikettdienst der Amtsstatthalterämter und des kantonalen Untersuchungsrichteramtes vom 15. Februar 1999 <sup>32</sup> , j. Verordnung betreffend die Kontrolle der Jugendanwaltschaft durch die Staatsanwaltschaft vom 20. Februar 1987 <sup>33</sup> , k. Verordnung über psychiatrische und aussagepsychologische Gutachten im Strafverfahren vom 8. Januar 2002 .
 
-<sup>30</sup>
+<sup>34</sup>
 
 ### § 136 <a id="art-136"></a>
 
@@ -1073,20 +1081,22 @@ Luzern, 17. Dezember 2010
 
 Im Namen des Obergerichts Der Präsident: Kurt Boesch Die Generalsekretärin: Ruth Aregger
 
-<sup>22</sup> <sup>G 2004 11 (SRL Nr. 262)</sup>
+<sup>25</sup> <sup>G 1994 57 (SRL Nr. 211)</sup>
 
-<sup>23</sup> <sup>G 2004 601 (SRL Nr. 262a)</sup>
+<sup>26</sup> <sup>G 2004 11 (SRL Nr. 262)</sup>
 
-<sup>24</sup> <sup>G 1989 323 (SRL Nr. 266a)</sup>
+<sup>27</sup> <sup>G 2004 601 (SRL Nr. 262a)</sup>
 
-<sup>25</sup> <sup>G 1996 329 (SRL Nr. 269)</sup>
+<sup>28</sup> <sup>G 1989 323 (SRL Nr. 266a)</sup>
 
-<sup>26</sup> <sup>SRL Nr. 306</sup>
+<sup>29</sup> <sup>G 1996 329 (SRL Nr. 269)</sup>
 
-<sup>27</sup> <sup>G 2006 205 (SRL Nr. 308)</sup>
+<sup>30</sup> <sup>SRL Nr. 306</sup>
 
-<sup>28</sup> <sup>G 1999 22 (SRL Nr. 309a)</sup>
+<sup>31</sup> <sup>G 2006 205 (SRL Nr. 308)</sup>
 
-<sup>29</sup> <sup>G 1987 82 (SRL Nr. 313)</sup>
+<sup>32</sup> <sup>G 1999 22 (SRL Nr. 309a)</sup>
 
-<sup>30</sup> <sup>G 2002 12 (SRL Nr. 315)</sup>
+<sup>33</sup> <sup>G 1987 82 (SRL Nr. 313)</sup>
+
+<sup>34</sup> <sup>G 2002 12 (SRL Nr. 315)</sup>
