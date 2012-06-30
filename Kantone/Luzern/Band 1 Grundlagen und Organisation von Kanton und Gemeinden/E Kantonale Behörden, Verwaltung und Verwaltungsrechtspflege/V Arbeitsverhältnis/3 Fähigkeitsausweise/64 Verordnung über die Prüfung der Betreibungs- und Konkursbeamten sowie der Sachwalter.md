@@ -3,7 +3,7 @@ canton: "LU"
 nr: "64"
 title: "Verordnung über die Prüfung der Betreibungs- und Konkursbeamten sowie der Sachwalter"
 link: "https://srl.lu.ch/app/de/texts_of_law/64"
-version_date: "2005-03-01"
+version_date: "2012-07-01"
 type: "Verordnung"
 adopted: "1996-11-11"
 in_force_since: "2005-03-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 64 Verordnung über die Prüfung der Betreibungs- und Konkursbeamten sowie der Sachwalter 
 
-## vom 11. November 1996* (Stand 1. März 2005)
+## vom 11. November 1996* (Stand 1. Juli 2012)
 
 Das Obergericht des Kantons Luzern,
 
-gestützt auf die §§ 13 Absatz 4 und 19 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^vom_11_november_1996_stand_1_märz_2005-1] ,
+gestützt auf die §§ 13 Absatz 4 und 19 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^vom_11_november_1996_stand_1_juli_2012-1] ,
 
 beschliesst:
 
-[^vom_11_november_1996_stand_1_märz_2005-1]: SRL Nr. 290
+[^vom_11_november_1996_stand_1_juli_2012-1]: SRL Nr. 290
 
 ### § 1 Prüfungskommission <a id="art-1"></a>
 
@@ -38,27 +38,30 @@ beschliesst:
 
 <sup>1</sup> Die Prüfungen finden in der Regel im Frühjahr und im Herbst statt.
 
-<sup>2</sup> Gesuche um Zulassung zur Prüfung sind der Schuldbetreibungs- und Konkurskommission des Obergerichts je bis 1. Februar und 1. August einzureichen.[^art_2-1] 2
+<sup>2</sup> Gesuche um Zulassung zur Prüfung sind dem Obergericht je bis 1. Februar und 1. August einzureichen.[^art_2-1] 2
 
 <sup>3</sup> Zugelassen werden Bewerber und Bewerberinnen mit Schweizer Bürgerrecht, die handlungsfähig sind.[^art_2-2]
 
 <sup>4</sup> Dem Gesuch sind beizulegen: a. ein kurzgefasster Lebenslauf, der auch über den Wohnsitz in den letzten fünf Jahren Aufschluss gibt, b. eine Bescheinigung der Handlungsfähigkeit,[^art_2-3] c. ein Auszug aus dem Strafregister, [^art_2-4] d. ein Auszug aus dem Betreibungsregister über die letzten fünf Jahre, e. die Quittung der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
 
-<sup>5</sup> Die Schuldbetreibungs- und Konkurskommission des Obergerichts entscheidet über das Gesuch und überweist bei Zulassung die Akten dem Präsidenten oder der Präsidentin der Prüfungskommission.
+<sup>5</sup> Das Obergericht entscheidet über das Gesuch und überweist bei Zulassung die Akten dem Präsidenten oder der Präsidentin der Prüfungskommission.[^art_2-5]
 
-[^art_2-1]: Fassung gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 372).
+[^art_2-1]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 146).
 [^art_2-2]: Fassung gemäss Änderung vom 17. Januar 2005, in Kraft seit dem 1. März 2005 (G 2005 10).
 [^art_2-3]: Fassung gemäss Änderung vom 17. Januar 2005, in Kraft seit dem 1. März 2005 (G 2005 10).
 [^art_2-4]: Fassung gemäss Änderung vom 17. Januar 2005, in Kraft seit dem 1. März 2005 (G 2005 10).
+[^art_2-5]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 146).
 
-### 11
+### 12
 
 #### § 3 <a id="art-3"></a>
 
 Prüfungsfächer für Betreibungsbeamte Prüfungsfächer sind: a. die für die Betreibungsbeamten wesentlichen Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)[^art_3-1], des kantonalen Einführungsgesetzes[^art_3-2]  dazu, der einschlägigen Verordnungen und Kreisschreiben des Bundesrates und des Bundesgerichts sowie der wichtigen Weisungen des Bundesgerichts und des Obergerichts; b. Grundkenntnisse über: 1. das Bundesprivatrecht (ZGB[^art_3-3]/OR[^art_3-4] ),
 
 - 2. die Erlasse über den Erwerb von Grundstücken durch Personen im Ausland ,
-- 3. die Zivilprozessordnung [^art_3-5] ;
+- 3. die Zivilprozessordnung ;
+
+<sup>13</sup>
 
 c. die Grundzüge der kantonalen Behördenorganisation.
 
@@ -66,27 +69,25 @@ c. die Grundzüge der kantonalen Behördenorganisation.
 [^art_3-2]: SRL Nr. 290
 [^art_3-3]: SR 210
 [^art_3-4]: SR 220
-[^art_3-5]: SR 272
 
-### 17
+### 18
 
 #### § 4 <a id="art-4"></a>
 
-Prüfungsfächer für Konkursbeamte und Sachwalter Prüfungsfächer sind: a. das Bundesgesetz über Schuldbetreibung und Konkurs[^art_4-1], das kantonale Einführungsgesetz[^art_4-2]  dazu, die einschlägigen Verordnungen und Kreisschreiben des Bun- 3
+Prüfungsfächer für Konkursbeamte und Sachwalter Prüfungsfächer sind: a. das Bundesgesetz über Schuldbetreibung und Konkurs[^art_4-1], das kantonale Einführungsgesetz[^art_4-2]  dazu, die einschlägigen Verordnungen und Kreisschreiben des Bundesrates und des Bundesgerichts sowie die wichtigen Weisungen des Bundesgerichts und des Obergerichts; 3
 
-desrates und des Bundesgerichts sowie die wichtigen Weisungen des Bundesgerichts und des Obergerichts; b. Kenntnisse über: 1. das Bundesprivatrecht (ZGB[^art_4-3]/OR[^art_4-4] ),
+b. Kenntnisse über: 1. das Bundesprivatrecht (ZGB[^art_4-3]/OR[^art_4-4] ),
 
 - 2. die Erlasse über den Erwerb von Grundstücken durch Personen im Ausland ,
-- 3. die Zivilprozessordnung ;
-
-<sup>18</sup>
+- 3. die Zivilprozessordnung [^art_4-5] ;
 
 c. die Grundzüge der kantonalen Behördenorganisation.
 
 [^art_4-1]: SR 281.1
 [^art_4-2]: SRL Nr. 290
-[^art_4-3]: SR 210
+[^art_4-3]: SR 210 
 [^art_4-4]: SR 220
+[^art_4-5]: SR 272
 
 #### § 5 Schriftliche und mündliche Prüfung <a id="art-5"></a>
 
@@ -111,7 +112,9 @@ c. die Grundzüge der kantonalen Behördenorganisation.
 
 <sup>3</sup> Die Kommission bescheinigt dem Bewerber bzw. der Bewerberin, ob er/sie die Prüfung mit Erfolg, mit gutem Erfolg oder mit sehr gutem Erfolg bestanden hat.
 
-<sup>4</sup> Hat der Bewerber bzw. die Bewerberin die Prüfung bestanden, so erteilt die Schuldbetreibungs- und Konkurskommission des Obergerichts das Fähigkeitszeugnis. 4
+<sup>4</sup> Hat der Bewerber bzw. die Bewerberin die Prüfung bestanden, so erteilt das Obergericht das Fähigkeitszeugnis.[^art_7-1] 4
+
+[^art_7-1]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 146).
 
 #### § 8[^art_8-1] Prüfungsgebühr <a id="art-8"></a>
 
@@ -127,11 +130,13 @@ c. die Grundzüge der kantonalen Behördenorganisation.
 
 [^art_8-1]: Fassung gemäss Änderung vom 28. Oktober 1998 (G 1998 425).
 
-#### § 9 <a id="art-9"></a>
+#### § 9[^art_9-1] <a id="art-9"></a>
 
-Entschädigung der Kommission Die Entschädigung von Präsident bzw. Präsidentin, Mitgliedern und Aktuar oder Aktuarin der Prüfungskommission richtet sich nach dem Beschluss des Obergerichts über Entschädigungen an die Mitglieder vom Obergericht bestellter Prüfungskommissionen[^art_9-1] .
+Die Entschädigung von Präsident bzw. Präsidentin, Mitgliedern und Aktuar oder Aktuarin der Prüfungskommission richtet sich nach der Verordnung über Entschädigungen an die Mitglieder vom Obergericht bestellter Prüfungskommissionen und Aufsichtsbehörden vom 5. Februar 2003 .
 
-[^art_9-1]: SRL Nr. 123
+<sup>25</sup>
+
+[^art_9-1]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 146).
 
 #### § 10 <a id="art-10"></a>
 
