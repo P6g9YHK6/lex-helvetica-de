@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [RiB 121.150](RiB%20121.150%20Reglement%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20im%20Einb%C3%BCrgerungsverfahren.md) | Reglement über die Erhebung von Gebühren im Einbürgerungsverfahren |  | 2006-01-01 | 2006-01-01 |
+| [RiB 121.150](RiB%20121.150%20Reglement%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20im%20Einb%C3%BCrgerungsverfahren.md) | Reglement über die Erhebung von Gebühren im Einbürgerungsverfahren |  | 2006-01-01 | 2012-07-01 |
