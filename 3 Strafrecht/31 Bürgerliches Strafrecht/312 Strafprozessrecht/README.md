@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [312.0](312.0%20Schweizerische%20Strafprozessordnung%20%28Strafprozessordnung%2C%20StPO%29.md) | Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) | StPO | 2011-01-01 | 2011-07-01 ([AS 2011 2259](https://fedlex.data.admin.ch/eli/oc/2011/312)) |
+| [312.0](312.0%20Schweizerische%20Strafprozessordnung%20%28Strafprozessordnung%2C%20StPO%29.md) | Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) | StPO | 2011-01-01 | 2012-07-01 ([AS 2012 2575](https://fedlex.data.admin.ch/eli/oc/2012/310)) |
 | [312.057](312.057%20Verordnung%20%C3%BCber%20die%20Anlage%20beschlagnahmter%20Verm%C3%B6genswerte.md) | Verordnung vom 3. Dezember 2010 über die Anlage beschlagnahmter Vermögenswerte |  | 2011-01-01 | 2011-01-01 ([AS 2010 6003](https://fedlex.data.admin.ch/eli/oc/2010/863)) |
 | [312.1](312.1%20Schweizerische%20Jugendstrafprozessordnung%20%28Jugendstrafprozessordnung%2C%20JStPO%29.md) | Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO) | JStPO | 2011-01-01 | 2011-01-01 ([AS 2010 1573](https://fedlex.data.admin.ch/eli/oc/2010/226)) |
 | [312.3](312.3%20Verordnung%20%C3%BCber%20die%20Mitteilung%20kantonaler%20Strafentscheide%20%28Mitteilungsverordnung%29%20%281999%29.md) | Verordnung vom 1. Dezember 1999 über die Mitteilung kantonaler Strafentscheide (Mitteilungsverordnung) |  | 2000-01-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
