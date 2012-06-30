@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
+![Erlasse: 110](https://img.shields.io/badge/Erlasse-110-A3261F)
 
 ## Erlasse
 
@@ -115,5 +115,6 @@
 | [790.506](790.506%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABZwischenfl%C3%BCe-Brunnenstig%C2%BB%2C%20Niederdorf%20und%20Lampenberg.md) | Verordnung über das Naturschutzgebiet «Zwischenflüe-Brunnenstig», Niederdorf und Lampenberg |  | 2012-07-01 | 2012-07-01 |
 | [790.507](790.507%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABGugger%C2%BB%2C%20Niederdorf.md) | Verordnung über das Naturschutzgebiet «Gugger», Niederdorf |  | 2012-07-01 | 2012-07-01 |
 | [790.508](790.508%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABLeisenberg%C2%BB%2C%20Oberdorf.md) | Verordnung über das Naturschutzgebiet «Leisenberg», Oberdorf |  | 2012-07-01 | 2012-07-01 |
+| [790.509](790.509%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABThommeten%C2%BB%2C%20Oberdorf.md) | Verordnung über das Naturschutzgebiet «Thommeten», Oberdorf |  | 2012-07-01 | 2012-07-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
