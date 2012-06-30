@@ -3,7 +3,7 @@ canton: "LU"
 nr: "64"
 title: "Verordnung über die Prüfung der Betreibungs- und Konkursbeamten sowie der Sachwalter"
 link: "https://srl.lu.ch/app/de/texts_of_law/64"
-version_date: "2005-03-01"
+version_date: "2012-07-01"
 type: "Verordnung"
 adopted: "1996-11-11"
 in_force_since: "2005-03-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 64 Verordnung über die Prüfung der Betreibungs- und Konkursbeamten sowie der Sachwalter 
 
-## vom 11. November 1996* (Stand 1. März 2005)
+## vom 11. November 1996* (Stand 1. Juli 2012)
 
 Das Obergericht des Kantons Luzern,
 
-gestützt auf die §§ 13 Absatz 4 und 19 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^vom_11_november_1996_stand_1_märz_2005-1]
+gestützt auf die §§ 13 Absatz 4 und 19 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^vom_11_november_1996_stand_1_juli_2012-1]
 
 beschliesst:
 
-[^vom_11_november_1996_stand_1_märz_2005-1]: SRL Nr. 290
+[^vom_11_november_1996_stand_1_juli_2012-1]: SRL Nr. 290
 
 ### ,
 
@@ -46,34 +46,35 @@ Prüfungskommission
 
 <sup>4</sup> Dem Gesuch sind beizulegen: a. ein kurzgefasster Lebenslauf, der auch über den Wohnsitz in den letzten fünf Jahren Aufschluss gibt, b. eine Bescheinigung der Handlungsfähigkeit,<sup>5</sup> c. ein Auszug aus dem Strafregister, <sup>6</sup> d. ein Auszug aus dem Betreibungsregister über die letzten fünf Jahre, e. die Quittung der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
 
-<sup>5</sup> Die Schuldbetreibungs- und Konkurskommission des Obergerichts entscheidet über das Gesuch und überweist bei Zulassung die Akten dem Präsidenten oder der Präsidentin der Prüfungskommission.
+<sup>5</sup> Das Obergericht entscheidet über das Gesuch und überweist bei Zulassung die Akten dem Präsidenten oder der Präsidentin der Prüfungskommission.<sup>7</sup>
 
-[^art_2-1]: Hat der Bewerber bzw. die Bewerberin die Prüfung bestanden, so erteilt die Schuldbetreibungs- und Konkurskommission des Obergerichts das Fähigkeitszeugnis. 
+[^art_2-1]: Hat der Bewerber bzw. die Bewerberin die Prüfung bestanden, so erteilt das Obergericht das Fähigkeitszeugnis.22
 
 #### § 3 <a id="art-3"></a>
 
-Prüfungsfächer für Betreibungsbeamte Prüfungsfächer sind: a. die für die Betreibungsbeamten wesentlichen Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)<sup>7</sup>, des kantonalen Einführungsgesetzes<sup>8</sup>  dazu, der einschlägigen Verordnungen und Kreisschreiben des Bundesrates und des Bundesgerichts sowie der wichtigen Weisungen des Bundesgerichts und des Obergerichts; b. Grundkenntnisse über: 1. das Bundesprivatrecht (ZGB<sup>9</sup>/OR<sup>10</sup> ),
+Prüfungsfächer für Betreibungsbeamte Prüfungsfächer sind: a. die für die Betreibungsbeamten wesentlichen Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)<sup>8</sup>, des kantonalen Einführungsgesetzes<sup>9</sup>  dazu, der einschlägigen Verordnungen und Kreisschreiben des Bundesrates und des Bundesgerichts sowie der wichtigen Weisungen des Bundesgerichts und des Obergerichts; b. Grundkenntnisse über: 1. das Bundesprivatrecht (ZGB<sup>10</sup>/OR<sup>11</sup> ),
 
-- 2. die Erlasse über den Erwerb von Grundstücken durch Personen im Ausland ,
+- 2. die Erlasse über den Erwerb von Grundstücken durch Personen im Ausland <sup>12</sup> ,
+- 3. die Zivilprozessordnung ;
 
-<sup>11</sup>
+<sup>13</sup>
 
-- 3. die Zivilprozessordnung <sup>12</sup> ; c. die Grundzüge der kantonalen Behördenorganisation.
+c. die Grundzüge der kantonalen Behördenorganisation.
 
-### 3 desrates und des Bundesgerichts sowie die wichtigen Weisungen des Bundesgerichts und des Obergerichts;
+### 3
 
 ### 1. das Bundesprivatrecht (ZGB[^1_das_bundesprivatrecht_zgb_or-1]/OR[^1_das_bundesprivatrecht_zgb_or-2] ),
 
-[^1_das_bundesprivatrecht_zgb_or-1]: SR 210
+[^1_das_bundesprivatrecht_zgb_or-1]: SR 210 
 [^1_das_bundesprivatrecht_zgb_or-2]: SR 220
 
-### 2. die Erlasse über den Erwerb von Grundstücken durch Personen im Ausland 17 ,
+### 2. die Erlasse über den Erwerb von Grundstücken durch Personen im Ausland , 18
 
-### 3. die Zivilprozessordnung ; 18
+### 3. die Zivilprozessordnung 19 ;
 
 #### § 4 <a id="art-4"></a>
 
-Prüfungsfächer für Konkursbeamte und Sachwalter Prüfungsfächer sind: a. das Bundesgesetz über Schuldbetreibung und Konkurs<sup>13</sup>, das kantonale Einführungsgesetz<sup>14</sup>  dazu, die einschlägigen Verordnungen und Kreisschreiben des Bun-
+Prüfungsfächer für Konkursbeamte und Sachwalter Prüfungsfächer sind: a. das Bundesgesetz über Schuldbetreibung und Konkurs<sup>14</sup>, das kantonale Einführungsgesetz<sup>15</sup>  dazu, die einschlägigen Verordnungen und Kreisschreiben des Bundesrates und des Bundesgerichts sowie die wichtigen Weisungen des Bundesgerichts und des Obergerichts;
 
 <sup>4</sup> <sup>Fassung gemäss Änderung vom 17. Januar 2005, in Kraft seit dem 1. März 2005 (G 2005 10).</sup>
 
@@ -81,31 +82,33 @@ Prüfungsfächer für Konkursbeamte und Sachwalter Prüfungsfächer sind: a. das
 
 <sup>6</sup> <sup>Fassung gemäss Änderung vom 17. Januar 2005, in Kraft seit dem 1. März 2005 (G 2005 10).</sup>
 
-<sup>7</sup> <sup>SR 281.1</sup>
+<sup>7</sup> <sup>Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 146).</sup>
 
-<sup>8</sup> <sup>SRL Nr. 290</sup>
+<sup>8</sup> <sup>SR 281.1</sup>
 
-<sup>9</sup> <sup>SR 210</sup>
+<sup>9</sup> <sup>SRL Nr. 290</sup>
 
-<sup>10</sup> <sup>SR 220</sup>
+<sup>10</sup> <sup>SR 210</sup>
 
-<sup>11</sup> <sup>SR 211.412.4</sup>
+<sup>11</sup> <sup>SR 220</sup>
 
-<sup>12</sup> <sup>SR 272</sup>
+<sup>12</sup> <sup>SR 211.412.4</sup>
 
-<sup>13</sup> <sup>SR 281.1</sup>
+<sup>13</sup> <sup>SR 272</sup>
 
-<sup>14</sup> <sup>SRL Nr. 290</sup> b. Kenntnisse über:
+<sup>14</sup> <sup>SR 281.1</sup>
+
+<sup>15</sup> <sup>SRL Nr. 290</sup> b. Kenntnisse über:
 
 c. die Grundzüge der kantonalen Behördenorganisation.
 
-#### Schriftliche und mündliche Prüfung . Die erforderlichen Gesetze und Verordnungen werden zur Verfügung ge-
+#### Schriftliche und mündliche Prüfung . Die erforderlichen Gesetze und Verordnungen werden zur Verfügung
 
-#### 20
+#### 21
 
 ##### § 5 <a id="art-5"></a>
 
-<sup>1</sup> Die schriftliche Prüfung umfasst eine Klausurarbeit von vier Stunden aus dem Gebiete des SchKG[^art_5-1] stellt.
+<sup>1</sup> Die schriftliche Prüfung umfasst eine Klausurarbeit von vier Stunden aus dem Gebiete des SchKG[^art_5-1] gestellt.
 
 <sup>2</sup> Die mündliche Prüfung wird angesetzt, wenn der Bewerber bzw. die Bewerberin die schriftliche Prüfung bestanden hat. Sie dauert längstens zwei Stunden.
 
@@ -139,15 +142,13 @@ c. die Grundzüge der kantonalen Behördenorganisation.
 
 [^art_8-1]: Fassung gemäss Änderung vom 28. Oktober 1998 (G 1998 425).
 
-#### Entschädigung der Kommission
+#### . 25
 
-#### .
+##### § 9[^art_9-1] <a id="art-9"></a>
 
-##### § 9 <a id="art-9"></a>
+Die Entschädigung von Präsident bzw. Präsidentin, Mitgliedern und Aktuar oder Aktuarin der Prüfungskommission richtet sich nach der Verordnung über Entschädigungen an die Mitglieder vom Obergericht bestellter Prüfungskommissionen und Aufsichtsbehörden vom 5. Februar 2003
 
-Die Entschädigung von Präsident bzw. Präsidentin, Mitgliedern und Aktuar oder Aktuarin der Prüfungskommission richtet sich nach dem Beschluss des Obergerichts über Entschädigungen an die Mitglieder vom Obergericht bestellter Prüfungskommissionen[^art_9-1]
-
-[^art_9-1]: SRL Nr. 123
+[^art_9-1]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 146).
 
 #### Aufhebung bisherigen Rechts
 
