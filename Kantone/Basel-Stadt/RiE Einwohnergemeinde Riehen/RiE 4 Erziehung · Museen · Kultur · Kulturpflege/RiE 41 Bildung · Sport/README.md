@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [RiE 411.500](RiE%20411.500%20Vertrag%20betreffend%20die%20Zusammenarbeit%20der%20Gemeinden%20Bettingen%20und%20Riehen%20f%C3%BCr%20den%20Betrieb%E2%80%A6%20%28Schulvertrag%29.md) | Vertrag betreffend die Zusammenarbeit der Gemeinden Bettingen und Riehen für den Betrieb und die Finanzierung ihrer Schulen [1] | Schulvertrag | 2009-03-30 | 2009-08-01 |
-| [RiE 411.600](RiE%20411.600%20Ordnung%20f%C3%BCr%20die%20Schulen%20der%20Gemeinden%20Bettingen%20und%20Riehen%20%28Schulordnung%29.md) | Ordnung für die Schulen der Gemeinden Bettingen und Riehen | Schulordnung | 2009-08-01 | 2011-09-30 |
+| [RiE 411.600](RiE%20411.600%20Ordnung%20f%C3%BCr%20die%20Schulen%20der%20Gemeinden%20Bettingen%20und%20Riehen%20%28Schulordnung%29.md) | Ordnung für die Schulen der Gemeinden Bettingen und Riehen | Schulordnung | 2009-08-01 | 2012-07-09 |
 | [RiE 411.610](RiE%20411.610%20Reglement%20f%C3%BCr%20die%20Schulen%20der%20Gemeinden%20Bettingen%20und%20Riehen%20%28Schulreglement%29.md) | Reglement für die Schulen der Gemeinden Bettingen und Riehen | Schulreglement | 2010-12-30 | 2010-12-30 |
 | [RiE 412.100](RiE%20412.100%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20den%20Gemeinden%20Bettingen%20und%20Riehen%E2%80%A6%20%28Schulvereinbarung%29.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen betreffend die kommunale Primarstufe [1] | Schulvereinbarung | 2009-06-28 | 2009-06-28 |
 | [RiE 412.210](RiE%20412.210%20Reglement%20des%20Kindergartenwesens%20der%20Gemeinde%20Riehen%20%28Kindergartenreglement%29.md) | Reglement des Kindergartenwesens der Gemeinde Riehen | Kindergartenreglement | 2009-08-01 | 2009-08-01 |
