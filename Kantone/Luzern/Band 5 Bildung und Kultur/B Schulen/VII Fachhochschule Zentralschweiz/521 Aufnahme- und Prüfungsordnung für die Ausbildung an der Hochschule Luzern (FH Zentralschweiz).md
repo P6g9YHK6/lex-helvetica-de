@@ -3,7 +3,7 @@ canton: "LU"
 nr: "521"
 title: "Aufnahme- und Prüfungsordnung für die Ausbildung an der Hochschule Luzern (FH Zentralschweiz)"
 link: "https://srl.lu.ch/app/de/texts_of_law/521"
-version_date: "2011-09-01"
+version_date: "2012-07-13"
 type: "Anderes"
 adopted: "2014-06-13"
 in_force_since: "2005-10-01"
@@ -12,23 +12,25 @@ source_format: "pdf"
 
 # Nr. 521 Aufnahme- und Prüfungsordnung für die Ausbildung an der Hochschule Luzern (FH Zentralschweiz) 
 
-## vom 2. September 2011* (Stand 1. September 2011)
+## vom 2. September 2011* (Stand 13. Juli 2012)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf Artikel 11 Unterabsatz e des Zentralschweizer Fachhochschul-Konkordats (FHZ-Konkordat) vom 2. Juli 1999[^vom_2_september_2011_stand_1_september_2-1] ,
+gestützt auf Artikel 11 Unterabsatz e des Zentralschweizer Fachhochschul-Konkordats (FHZ-Konkordat) vom 2. Juli 1999[^vom_2_september_2011_stand_13_juli_2012-1],
 
 beschliesst:
 
-[^vom_2_september_2011_stand_1_september_2-1]: SRL Nr. 520
+[^vom_2_september_2011_stand_13_juli_2012-1]: SRL Nr. 520
 
 ## I. Allgemeine Bestimmungen
 
-### Art. 1 Grundsatz <a id="art-1"></a>
+### Art. 1 Zweck[^art_1-1] <a id="art-1"></a>
 
 <sup>1</sup> Die Aufnahme- und Prüfungsordnung regelt die Ausbildung an den Departementen der Hochschule Luzern (FH Zentralschweiz), die Voraussetzungen für die Zulassung zur Ausbildung und deren Abschluss sowie die Anerkennung ausländischer Abschlüsse und bereits erbrachter Studienleistungen.
 
 <sup>2</sup> Die Departemente legen die Ausführungsbestimmungen zur Aufnahme- und Prüfungsordnung sowie die Einzelheiten zu Kooperations-Masterstudiengängen in Studienreglementen fest. Insbesondere enthalten sie Bestimmungen über die Zuständigkeitsordnung des jeweiligen Departements, über die Struktur der Studiengänge, die Studiendauer, die Module (Niveau, Typen), die Anwendung des «European Credit Transfer and Accumulation System» (ECTS), das System der Leistungsbewertungen, die Leistungsnachweise (Art, Form, Beurteilungskriterien, Bewertung, Hilfsmittel), die Studienleistungen, die Anrechnung von Studienleistungen, die Module der Hochschule Luzern und die Abschlussarbeiten (Bachelor-Diplomarbeit und Master-Thesis). 2
+
+[^art_1-1]: Fassung gemäss Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
 
 ### Art. 2 Anerkennung von Studienleistungen und ausländischen Abschlüssen <a id="art-2"></a>
 
@@ -152,19 +154,23 @@ des Studierenden vergeben. Im Übrigen werden sämtliche erbrachten Studienleist
 
 <sup>1</sup> Erfolgreiche Absolventinnen und Absolventen der Bachelor- oder der MasterAusbildung erhalten folgende Dokumente: a. Diplomurkunde, b. Diplomzeugnis und c. Diplomzusatz.
 
-<sup>2</sup> Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder Master- Studium und wird vom Fachhochschulrat ausgestellt sowie von der Rektorin oder dem Rektor des zuständigen Departementes der Hochschule Luzern und gegebenenfalls weiteren in den Studienreglementen bezeichneten Personen mitunterzeichnet. Bei Kooperations-Masterstudiengängen besteht die Möglichkeit, dass die beteiligten Hochschulen gemeinsame Diplomurkunden ausstellen. Der mit der Diplomurkunde verliehene Titel richtet sich nach der Verordnung über Aufbau und Führung von Fachhochschulen (Fachhochschulverordnung, FHSV)[^art_15-1]  des Bundes.
+<sup>2</sup> Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder Master- Studium und wird vom Fachhochschulrat ausgestellt sowie von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern und gegebenenfalls weiteren in den Studienreglementen bezeichneten Personen mitunterzeichnet. Bei Kooperations-Masterstudiengängen besteht die Möglichkeit, dass die beteiligten Hochschulen gemeinsame Diplomurkunden ausstellen. Der mit der Diplomurkunde verliehene Titel richtet sich nach der Verordnung über Aufbau und Führung von Fachhochschulen (Fachhochschulverordnung, FHSV)[^art_15-1] des Bundes.[^art_15-2]
 
 <sup>3</sup> Das Diplomzeugnis enthält die Ergebnisse sämtlicher für das Bachelor- oder das Master-Diplom anrechenbaren Module. Ferner werden mit entsprechender Kennzeichnung alle an der Hochschule Luzern bestandenen, aber nicht für das Bachelor- oder Master- Diplom angerechneten Module ausgewiesen.
 
 <sup>4</sup> Der Diplomzusatz gibt in standardisierter Form Auskunft über Studieninhalte und über akademische und berufliche Qualifikationen.
 
+<sup>5</sup> Die Bestimmungen betreffend das Diplom für die Lehrbefähigung an Maturitätsschulen bleiben vorbehalten.[^art_15-3] 8
+
 [^art_15-1]: SR 414.711
+[^art_15-2]: Fassung gemäss Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+[^art_15-3]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
 
 ## B. Bachelor-Ausbildung
 
 ### Art. 16 Studium <a id="art-16"></a>
 
-<sup>1</sup> Die Bachelor-Ausbildung umfasst Studienleistungen im Umfang von 180 ECTS- Credits. Bei einem Vollzeitstudium entspricht dies einer Regelstudienzeit von drei Jahren. 8
+<sup>1</sup> Die Bachelor-Ausbildung umfasst Studienleistungen im Umfang von 180 ECTS- Credits. Bei einem Vollzeitstudium entspricht dies einer Regelstudienzeit von drei Jahren.
 
 <sup>2</sup> Berufsbegleitenden Studierenden können einschlägige Berufstätigkeiten während des Studiums bis maximal 36 ECTS-Credits angerechnet werden. Die Departemente können festlegen, welche Leistungsnachweise im Rahmen der Berufstätigkeit zu erbringen sind. Praktika, Berufstätigkeit mit besonderer Begleitung oder Berufstätigkeit, in deren Rahmen besondere Leistungsnachweise erbracht werden müssen, sind nicht einschlägige Berufstätigkeiten im Sinne dieser Bestimmung.
 
@@ -210,13 +216,64 @@ Studienabschluss Die Master-Ausbildung ist abgeschlossen, wenn a. die hierfür e
 
 ### Art. 23 <a id="art-23"></a>
 
-Titel Die verliehenen Titel lauten a. «Master of Science Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MSc Hochschule Luzern/FHZ) oder b. «Master of Arts Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MA Hochschule Luzern/FHZ).
+Titel Die verliehenen Titel lauten a. «Master of Science Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MSc Hochschule Luzern/FHZ) oder b. «Master of Arts Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MA Hochschule Luzern/FHZ). 10
+
+## D. Lehrdiplom-Ausbildung für Maturitätsschulen[^d_lehrdiplom_ausbildung_für_maturitätssc-1]
+
+[^d_lehrdiplom_ausbildung_für_maturitätssc-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+
+### Art. 23a[^art_23a-1] <a id="art-23a"></a>
+
+Ausbildung
+
+<sup>1</sup> Die Lehrdiplom-Ausbildung für Maturitätsschulen an der Hochschule Luzern umfasst fachdidaktische, erziehungswissenschaftliche und berufspraktische Ausbildungsinhalte im Umfang von 60 ECTS-Credits.
+
+<sup>2</sup> Die Inhalte, das heisst die Struktur der Studiengänge, die konkret erforderliche Anzahl ECTS-Credits pro Modul wie auch die Möglichkeiten des teilzeitlichen Studiums regeln die Departemente in ihren Studienreglementen und ihren Studienführern.
+
+<sup>3</sup> Die Departemente regeln die Studiengänge, die in Zusammenarbeit mit einer oder mehreren anderen Hochschulen durchgeführt werden, in separaten Vereinbarungen.
+
+[^art_23a-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+
+### Art. 23b[^art_23b-1] <a id="art-23b"></a>
+
+Zulassung
+
+<sup>1</sup> Voraussetzung für die Zulassung zur Lehrdiplom-Ausbildung für Maturitätsschulen an der Hochschule Luzern ist ein Bachelor-Diplom oder ein gleichwertiger Hochschulabschluss.
+
+<sup>2</sup> Die Departemente können in den Studienreglementen zusätzliche Aufnahmekriterien, wie zum Beispiel eine Aufnahmeprüfung oder eine Eignungsabklärung, festlegen.
+
+[^art_23b-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+
+### Art. 23c[^art_23c-1] <a id="art-23c"></a>
+
+Lehrbefähigung/Berufsqualifikation
+
+<sup>1</sup> Die erfolgreich absolvierte Lehrdiplom-Ausbildung führt erst in Kombination mit einer erfolgreich absolvierten fachwissenschaftlichen Ausbildung auf Masterstufe zur Lehrbefähigung an Maturitätsschulen.
+
+<sup>2</sup> Die Berufsqualifikation setzt sowohl den Erwerb eines Lehr- wie auch eines Master- Diploms voraus, wobei der Masterabschluss zuvor oder gleichzeitig mit der Lehrdiplom- Ausbildung absolviert werden muss.
+
+[^art_23c-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+
+### Art. 23d[^art_23d-1] Studienabschluss <a id="art-23d"></a>
+
+Die Lehrdiplom-Ausbildung für Maturitätsschulen ist abgeschlossen, wenn a.  die hierfür erforderlichen ECTS-Punkte erfolgreich erworben und b.  die erforderlichen Pflichtmodule allesamt erfolgreich absolviert wurden. 11
+
+[^art_23d-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+
+### Art. 23e[^art_23e-1] Titel und Lehrdiplom <a id="art-23e"></a>
+
+<sup>1</sup> Die Diplomurkunde sowie der mit dem Diplom verliehene Titel richten sich nach dem Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998[^art_23e-2] der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+
+<sup>2</sup> Die Modalitäten für die Erteilung des Lehrdiploms werden in den Studienreglementen geregelt.
+
+[^art_23e-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+[^art_23e-2]: Ziffer 4.2.2.1. der Erlasssammlung der EDK
 
 ## IV. Schlussbestimmungen
 
 ### Art. 24 Unredlichkeiten <a id="art-24"></a>
 
-<sup>1</sup> Die für das Erbringen der Studienleistungen und der Leistungsnachweise vorgesehenen Hilfsmittel werden im Voraus schriftlich bekannt gegeben. 10
+<sup>1</sup> Die für das Erbringen der Studienleistungen und der Leistungsnachweise vorgesehenen Hilfsmittel werden im Voraus schriftlich bekannt gegeben.
 
 <sup>2</sup> Werden anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmittel mitgenommen oder verwendet oder werden sonstige Unredlichkeiten begangen, wie namentlich unerlaubte Kommunikation mit Dritten während eines Leistungsnachweises, nicht selbständige Erarbeitung der Bachelor-Diplomarbeit oder Master-Thesis, Herstellung und Benutzung von Plagiaten oder Erschleichung der Zulassung gestützt auf unrichtige oder unvollständige Angaben, wird der betroffene Leistungsnachweis als «nicht bestanden» erklärt bzw. die Zulassung widerrufen.
 
@@ -228,7 +285,7 @@ Titel Die verliehenen Titel lauten a. «Master of Science Hochschule Luzern/FHZ 
 
 <sup>1</sup> Wer zu einem Leistungsnachweis aus wichtigen Gründen nicht antreten oder ihn nicht vollenden kann, hat die für den Leistungsnachweis verantwortliche Person umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Nähere regeln die Studienreglemente der Departemente.
 
-<sup>2</sup> Von der Leitung Bachelor- bzw. Master-Ausbildung bzw. der Studiengangleitung so- wie von Dozierenden gesetzte Termine und Fristen im Zusammenhang mit der gesamten Ausbildung oder Teilen davon sind verbindlich. Das Nähere, insbesondere die Zuständigkeiten und die Folgen der Nichteinhaltung von Terminen und Fristen, ist in den Studienreglementen der Departemente geregelt.
+<sup>2</sup> Von der Leitung Bachelor- bzw. Master-Ausbildung bzw. der Studiengangleitung so- wie von Dozierenden gesetzte Termine und Fristen im Zusammenhang mit der gesamten Ausbildung oder Teilen davon sind verbindlich. Das Nähere, insbesondere die Zuständigkeiten und die Folgen der Nichteinhaltung von Terminen und Fristen, ist in den Studienreglementen der Departemente geregelt. 12
 
 ### Art. 26 Abbruch des Studiums <a id="art-26"></a>
 
@@ -240,13 +297,13 @@ Titel Die verliehenen Titel lauten a. «Master of Science Hochschule Luzern/FHZ 
 
 ### Art. 27 Ausschluss <a id="art-27"></a>
 
-<sup>1</sup> Die Direktorin oder der Direktor eines Departementes kann Studierende aus dem Bachelor- oder Master-Studium ausschliessen, bei denen sich im Rahmen des Studiums oder in der Praxisausbildung herausstellt, dass a. die persönliche Eignung für das Studium oder für die Berufsausübung offensichtlich nicht genügt, b. sie ihren Zahlungspflichten trotz Mahnung nicht nachgekommen sind oder c. sie in schwerwiegender Weise gegen die Ordnung der Hochschule Luzern und ihrer Departemente verstossen haben. 11
+<sup>1</sup> Die Direktorin oder der Direktor eines Departementes kann Studierende aus dem Bachelor- oder Master-Studium ausschliessen, bei denen sich im Rahmen des Studiums oder in der Praxisausbildung herausstellt, dass a. die persönliche Eignung für das Studium oder für die Berufsausübung offensichtlich nicht genügt, b. sie ihren Zahlungspflichten trotz Mahnung nicht nachgekommen sind oder c. sie in schwerwiegender Weise gegen die Ordnung der Hochschule Luzern und ihrer Departemente verstossen haben.
 
 <sup>2</sup> Der Ausschluss ist mündlich zu eröffnen und zu begründen und als Entscheid schriftlich zu bestätigen.
 
 ### Art. 28 Verwaltungsbeschwerde <a id="art-28"></a>
 
-<sup>1</sup> Gegen Entscheide, die gestützt auf diese Aufnahme- und Prüfungsordnung erlassen werden, kann beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^art_28-1]  geführt werden.
+<sup>1</sup> Gegen Entscheide, die gestützt auf diese Aufnahme- und Prüfungsordnung erlassen werden, kann beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^art_28-1] geführt werden.
 
 <sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
@@ -256,15 +313,15 @@ Titel Die verliehenen Titel lauten a. «Master of Science Hochschule Luzern/FHZ 
 
 <sup>1</sup> Die für das Departement Soziale Arbeit massgebenden Übergangsbestimmungen für die Bachelor-Ausbildung werden im Anhang 3 zu dieser Aufnahme- und Prüfungsordnung geregelt.
 
-<sup>2</sup> Studierende, die ihr Studium gestützt auf die Aufnahme- und Prüfungsordnung für das Studium an der Hochschule Luzern vom 24. Juni 2005[^art_29-1]  begonnen haben, schliessen dieses nach den Bestimmungen der vorliegenden Aufnahme- und Prüfungsordnung ab.
+<sup>2</sup> Studierende, die ihr Studium gestützt auf die Aufnahme- und Prüfungsordnung für das Studium an der Hochschule Luzern vom 24. Juni 2005[^art_29-1] begonnen haben, schliessen dieses nach den Bestimmungen der vorliegenden Aufnahme- und Prüfungsordnung ab. 13
 
 [^art_29-1]: G 2005 223 (SRL Nr. 521)
 
 ### Art. 30 Aufhebung bisherigen Rechts <a id="art-30"></a>
 
-<sup>1</sup> Die Aufnahme- und Prüfungsordnung für das Studium an der Hochschule Luzern vom 24. Juni 2005[^art_30-1]  wird aufgehoben.
+<sup>1</sup> Die Aufnahme- und Prüfungsordnung für das Studium an der Hochschule Luzern vom 24. Juni 2005[^art_30-1] wird aufgehoben.
 
-<sup>2</sup> Die Aufnahme- und Prüfungsordnung der Hochschule für Soziale Arbeit Luzern vom 2. November 2001[^art_30-2]  wird aufgehoben, soweit sie nicht die Nachdiplomstudien und Nachdiplomkurse betrifft. Für die bisherigen Diplomstudiengänge gilt sie unter Vorbehalt der Übergangsregelung in Anhang 3 bis zu deren Abschluss weiter. 12
+<sup>2</sup> Die Aufnahme- und Prüfungsordnung der Hochschule für Soziale Arbeit Luzern vom 2. November 2001[^art_30-2] wird aufgehoben.
 
 [^art_30-1]: G 2005 223 (SRL Nr. 521)
 [^art_30-2]: G 2001 337 (SRL Nr. 526)
@@ -275,13 +332,13 @@ Inkrafttreten Die Aufnahme- und Prüfungsordnung tritt rückwirkend auf den 1. S
 
 Luzern, 2. September 2011
 
-Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Der Sekretär: Josef Baumann 13
+Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Der Sekretär: Josef Baumann 14
 
 Anhang 1
 
 ## Aufnahme- und Prüfungsordnung für die Bachelor-Ausbildung an der Hochschule Luzern – Technik & Architektur: Zulassungsvoraussetzungen 
 
-Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten: a. eine abgeschlossene einschlägige Berufslehre mit anerkannter Berufsmaturität, b. eine abgeschlossene nicht einschlägige Berufslehre mit anerkannter Berufsmaturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf, c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf, d. der Abschluss einer Technikerschule im entsprechenden Fachgebiet oder e. eine andere gleichwertige, d.h. mindestens dreijährige Ausbildung auf Sekundarstufe II, mehrjährige Berufspraxis auf dem Gebiet der gewählten Studienrichtung und erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern – Technik & Architektur; dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht. 14
+Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten: a. eine abgeschlossene einschlägige Berufslehre mit anerkannter Berufsmaturität, b. eine abgeschlossene nicht einschlägige Berufslehre mit anerkannter Berufsmaturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf, c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf, d. der Abschluss einer Technikerschule im entsprechenden Fachgebiet oder e. eine andere gleichwertige, d.h. mindestens dreijährige Ausbildung auf Sekundarstufe II, mehrjährige Berufspraxis auf dem Gebiet der gewählten Studienrichtung und erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern – Technik & Architektur; dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht. 15
 
 Anhang 2
 
@@ -291,23 +348,27 @@ Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung
 
 Bewerber und Bewerberinnen, die eine abgeschlossene Informatik- oder Mediamatiklehre mit einer technischen Berufsmaturität absolviert haben, werden ohne zusätzliche einschlägige Berufspraxis zum Bachelor-Studium zugelassen, wenn sie sich verpflichten, die Studienrichtung Wirtschaftsinformatik zu absolvieren und wenn sie die von der Hochschule Luzern – Wirtschaft bezeichneten Zusatzqualifikationen in den Bereichen Rechnungswesen und Englisch nachweisen können.
 
-Bewerberinnen und Bewerber, welche über eine mindestens dreijährige Ausbildung auf der Sekundarstufe II verfügen und eine mindestens einjährige geregelte Arbeitswelterfahrung auf dem Gebiet der gewählten Studienrichtung nachweisen können, werden nach Bestehen einer Aufnahmeprüfung aufgenommen. Die Aufnahmeprüfung hat das Niveau einer Berufsmaturitätsprüfung. Es besteht kein Rechtsanspruch auf die Durchführung von Aufnahmeprüfungen. 15
+Bewerberinnen und Bewerber, welche über eine mindestens dreijährige Ausbildung auf der Sekundarstufe II verfügen und eine mindestens einjährige geregelte Arbeitswelterfahrung auf dem Gebiet der gewählten Studienrichtung nachweisen können, werden nach Bestehen einer Aufnahmeprüfung aufgenommen. Die Aufnahmeprüfung hat das Niveau einer Berufsmaturitätsprüfung. Es besteht kein Rechtsanspruch auf die Durchführung von Aufnahmeprüfungen. 16
 
 Anhang 3
 
-## Aufnahme- und Prüfungsordnung für die Bachelor-Ausbildung an der Hochschule Luzern – Soziale Arbeit: Zulassungsvoraussetzungen und Übergangsbestimmungen 
+## Aufnahme- und Prüfungsordnung für die Bachelor- Ausbildung an der Hochschule Luzern – Soziale Arbeit: Zulassungsvoraussetzungen[^aufnahme_und_prüfungsordnung_für_die_bac-1] 
+
+[^aufnahme_und_prüfungsordnung_für_die_bac-1]: Fassung gemäss Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
 
 ## I. Zulassungsvoraussetzungen
 
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten: a. eine anerkannte Berufsmaturität, b. eine anerkannte gymnasiale Maturität, c. ein anerkannter Fachmaturitätsabschluss für das Berufsfeld Soziale Arbeit, d. ein Ausbildungsabschluss, der mit der Berufsmaturität oder mit der gymnasialen Maturität vergleichbar ist, oder e. das Bestehen eines Äquivalenzverfahrens, wodurch die Bewerberinnen und Bewerber nachweisen, dass sie fehlende formale Aufnahmequalifikationen durch materielle Leistungen kompensieren, und in jedem Fall f. das Bestehen einer schulinternen Eignungsabklärung.
 
-Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/Soziales, anerkannte Fachmaturität für das Berufsfeld Soziale Arbeit oder Diplom einer Höheren Fachschule im Bereich Soziale Arbeit) muss in jedem Fall der Nachweis einer mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden. Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppengespräch und einer schriftlichen Einzelarbeit. Die Aufnahme ist bei Vorliegen der formalen Voraussetzungen insbesondere beschränkt durch die Anzahl der zur Verfügung stehenden Studienplätze und durch das relative Verhältnis des Ergebnisses der Eignungsabklärung zu den Ergebnissen anderer Bewerberinnen und Bewerber. 16
+Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/Soziales, anerkannte Fachmaturität für das Berufsfeld Soziale Arbeit oder Diplom einer Höheren Fachschule im Bereich Soziale Arbeit) muss in jedem Fall der Nachweis einer mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden. Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppengespräch und einer schriftlichen Einzelarbeit. Die Aufnahme ist bei Vorliegen der formalen Voraussetzungen insbesondere beschränkt durch die Anzahl der zur Verfügung stehenden Studienplätze und durch das relative Verhältnis des Ergebnisses der Eignungsabklärung zu den Ergebnissen anderer Bewerberinnen und Bewerber.
 
-## II. Übergangsbestimmungen
+## II. ...[^ii_18-1]
 
-Studierende, welche ihr Studium an der Hochschule Luzern – Soziale Arbeit vor dem Wintersemester 2005/06 aufgenommen haben, können den Fachhochschulabschluss nach der bis anhin geltenden Aufnahme- und Prüfungsordnung erwerben. Studierenden, welche Qualifikationsschritte nach der alten Aufnahme- und Prüfungsordnung begonnen, aber nicht abgeschlossen haben oder einen Ausweis einer andern Fachhochschule vorlegen, anerkennt die zuständige Stelle auf Antrag im Einzelfall die abgelegten Vorprüfungsleistungen als Teilleistungen des Bachelor-Studiums. 17
+17
 
 Anhang 4
+
+[^ii_18-1]: Aufgehoben durch  Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
 
 ## Aufnahme- und Prüfungsordnung für die Bachelor-Ausbildung an der Hochschule Luzern – Design & Kunst: Zulassungsvoraussetzungen 
 
