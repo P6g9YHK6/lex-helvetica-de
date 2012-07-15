@@ -3,8 +3,8 @@ sr: "121"
 title: "Bundesgesetz vom 3. Oktober 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes (ZNDG)"
 short: "ZNDG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/809"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2009/809/20100101/de"
-version_date: "2010-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2009/809/20120716/de"
+version_date: "2012-07-16"
 type: "Bundesgesetz"
 adopted: "2008-10-03"
 in_force_since: "2010-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (ZNDG)
 
-vom 3. Oktober 2008 (Stand am 1. Januar 2010)
+vom 3. Oktober 2008 (Stand am 16. Juli 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -90,9 +90,15 @@ Für die Bearbeitung und für die Weitergabe von Personendaten, welche die Diens
 
 ### Art. 7 <a id="art-7"></a>
 
-Quellenschutz
+Quellenschutz, Entschädigungen und Prämien[^art_7-1]
 
-Der Bundesrat regelt den Quellenschutz entsprechend den Schutzbedürfnissen der verschiedenen Quellen. Personen, die aufgrund ihrer Informationstätigkeit über das Ausland gefährdet sind, sind in jedem Fall zu schützen.
+<sup>1</sup> Der Bundesrat regelt den Quellenschutz entsprechend den Schutzbedürfnissen der verschiedenen Quellen. Personen, die aufgrund ihrer Informationstätigkeit über das Ausland gefährdet sind, sind in jedem Fall zu schützen.[^art_7-2]
+
+<sup>2</sup> Entschädigungen und Prämien von Informantinnen und Informanten im Zusammenhang mit der Informationsbeschaffung nach Artikel 1 Buchstabe a richten sich nach Artikel 14a Absätze 2 und 3 BWIS[^art_7-3].
+
+[^art_7-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841). 
+[^art_7-2]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841). 
+[^art_7-3]: SR 120 
 
 ### Art. 8 <a id="art-8"></a>
 
@@ -120,34 +126,6 @@ Referendum und Inkrafttreten
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-## 1. Bundesgesetz vom 21. März 1997[^1_bundesgesetz_vom_21_märz_19978_über_ma-1]über Massnahmen
+…[^änderung_bisherigen_rechts-1]
 
-[^1_bundesgesetz_vom_21_märz_19978_über_ma-1]: SR 120 
-
-## zur Wahrung der inneren Sicherheit
-
-Ersatz eines Ausdrucks
-
-…
-
-Art. 5 Abs. 2 und 3
-
-<sup>2</sup> …
-
-<sup>3</sup> Aufgehoben
-
-Art. 7 Abs. 1
-
-<sup>1</sup> …
-
-Art. 17 Abs. 7
-
-Aufgehoben
-
-## 2. Militärgesetz vom 3. Februar 1995[^2_militärgesetz_vom_3_februar_19959-1]
-
-Art. 99 Abs. 1, 2<sup>bis</sup>, 3 Bst. c, 4 und 5
-
-…
-
-[^2_militärgesetz_vom_3_februar_19959-1]: SR 510.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^änderung_bisherigen_rechts-1]: Die Änderungen können unter AS 2009 6565 konsultiert werden. 
