@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Erlasse
 
@@ -42,6 +42,7 @@
 | [672.954.5](672.954.5%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Doppelbesteuerungsabkommens%20mit%20Malta.md) | Bundesbeschluss vom 16. März 2012 über die Genehmigung eines Doppelbesteuerungsabkommens zwischen der Schweiz und Malta |  | 2012-07-06 | 2012-07-06 ([AS 2012 4107](https://fedlex.data.admin.ch/eli/oc/2012/480)) |
 | [672.956.3](672.956.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Mexiko |  | 2010-12-23 | 2010-12-23 ([AS 2010 6367](https://fedlex.data.admin.ch/eli/oc/2010/891)) |
 | [672.959.8](672.959.8%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Norwegen sowie des dazugehörigen Briefwechsels |  | 2010-12-22 | 2010-12-22 ([AS 2011 195](https://fedlex.data.admin.ch/eli/oc/2011/31)) |
+| [672.959.80](672.959.80%20Bundesbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20des%20Doppelbesteuerungsabkommens%20mit%20Norwegen.md) | Bundesbeschluss vom 23. Dezember 2011 über eine Ergänzung des Doppelbesteuerungsabkommens zwischen der Schweiz und Norwegen |  | 2012-07-27 | 2012-07-27 ([AS 2012 6531](https://fedlex.data.admin.ch/eli/oc/2012/780)) |
 | [672.959.81](672.959.81%20Verordnung%20zum%20schweizerisch-norwegischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 19. Oktober 2005 zum schweizerisch-norwegischen Doppelbesteuerungsabkommen |  | 2006-01-01 | 2007-01-01 ([AS 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
 | [672.963.6](672.963.6%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Doppelbesteuerungsabkommens%20mit%20den%20Niederlanden.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Doppelbesteuerungsabkommens zwischen der Schweiz und den Niederlanden |  | 2011-11-09 | 2011-11-09 ([AS 2011 4965](https://fedlex.data.admin.ch/eli/oc/2011/723)) |
 | [672.963.61](672.963.61%20Bundesratsbeschluss%20%C3%BCber%20die%20Ausf%C3%BChrung%20des%20Abkommens%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%E2%80%A6.md) | Bundesratsbeschluss vom 28. März 1952 über die Ausführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Rückerstattung  der Quellensteuern von Kapitalerträgen) |  | 1952-04-10 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
