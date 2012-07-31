@@ -3,60 +3,69 @@ canton: "LU"
 nr: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/542a"
-version_date: "2011-08-01"
+version_date: "2012-08-01"
 type: "Anderes"
 adopted: "2016-06-29"
 in_force_since: "2006-10-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 542a Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern 
+# Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern
 
-## vom 26. Januar 2011* (Stand 1. August 2011)
+vom 26.01.2011 (Stand 01.08.2012)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_26_januar_2011_stand_1_august_2011-1] , auf Antrag des Senats,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^preamble-1],
+
+auf Antrag des Senats,
 
 beschliesst:
 
-[^vom_26_januar_2011_stand_1_august_2011-1]: SRL Nr. 539
+[^preamble-1]: SRL Nr. [539](https://srl.lu.ch/data/539/de)
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
 ### § 1 Studienangebot und Studiendauer <a id="art-1"></a>
 
-<sup>1</sup> Das Studienangebot der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (nachfolgend Fakultät) umfasst: a. Bachelorstudiengänge, die in der Regel sechs Semester dauern, b. Masterstudiengänge, die in der Regel vier Semester dauern.
+<sup>1</sup> Das Studienangebot der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (nachfolgend Fakultät) umfasst:
+
+- a. Bachelorstudiengänge, die in der Regel sechs Semester dauern,
+- b. Masterstudiengänge, die in der Regel vier Semester dauern.
 
 <sup>2</sup> Teilzeitstudien sind möglich.
 
-### § 2 <a id="art-2"></a>
+### § 2 Ergänzende Nebenfachstudien <a id="art-2"></a>
 
-Ergänzende Nebenfachstudien Zur Ergänzung von Bachelor- und Masterstudienprogrammen anderer Fakultäten können an der Fakultät Nebenfachstudien in einzelnen Fächern absolviert werden.
+<sup>1</sup> Zur Ergänzung von Bachelor- und Masterstudienprogrammen anderer Fakultäten können an der Fakultät Nebenfachstudien in einzelnen Fächern absolviert werden.
 
 ### § 3 Verliehene Grade <a id="art-3"></a>
 
-<sup>1</sup> Die Fakultät verleiht die Grade 2
+<sup>1</sup> Die Fakultät verleiht die Grade
 
-a. Bachelor of Arts (BA) für den Abschluss eines Bachelorstudiengangs, b. Master of Arts (MA) für den Abschluss eines Masterstudiengangs.
+- a. Bachelor of Arts (BA) für den Abschluss eines Bachelorstudiengangs,
+- b. Master of Arts (MA) für den Abschluss eines Masterstudiengangs.
 
 <sup>2</sup> Die verliehenen Grade werden jeweils durch die Angabe der belegten Studienfächer oder der thematischen Ausrichtung des Studiengangs spezifiziert.
 
 <sup>3</sup> Den verliehenen Graden und Spezifizierungen, die aus englischsprachigen Ausdrücken gebildet werden, sind entsprechende deutschsprachige Titel und Spezifizierungen beizufügen.
 
-### § 4 <a id="art-4"></a>
+### § 4 Lehrorganisation und Lehrformen <a id="art-4"></a>
 
-Lehrorganisation und Lehrformen Die Fakultät achtet darauf, dass a. die Dozentinnen und Dozenten Lehrformen einsetzen, welche dem jeweiligen Stand der Hochschuldidaktik und -pädagogik entsprechen, b. die Dozentinnen und Dozenten sich in der Hochschuldidaktik und -pädagogik auf hohem Niveau bewegen.
+<sup>1</sup> Die Fakultät achtet darauf, dass
 
-## II. Organe
+- a. die Dozentinnen und Dozenten Lehrformen einsetzen, welche dem jeweiligen Stand der Hochschuldidaktik und -pädagogik entsprechen,
+- b. die Dozentinnen und Dozenten sich in der Hochschuldidaktik und -pädagogik auf hohem Niveau bewegen.
 
-### § 5 <a id="art-5"></a>
+## 2 Organe
 
-Dekanin oder Dekan Die Dekanin oder der Dekan ist für den Studienbetrieb verantwortlich und entscheidet im Regelungsbereich dieser Studien- und Prüfungsordnung über alle Angelegenheiten, soweit nicht ein anderes Organ für zuständig erklärt wird.
+### § 5 Dekanin oder Dekan <a id="art-5"></a>
 
-### § 6 <a id="art-6"></a>
+<sup>1</sup> Die Dekanin oder der Dekan ist für den Studienbetrieb verantwortlich und entscheidet im Regelungsbereich dieser Studien- und Prüfungsordnung über alle Angelegenheiten, soweit nicht ein anderes Organ für zuständig erklärt wird.
 
-Fakultätsversammlung Die Fakultätsversammlung erlässt die Wegleitungen zur Studien- und Prüfungsordnung.
+### § 6 Fakultätsversammlung <a id="art-6"></a>
+
+<sup>1</sup> Die Fakultätsversammlung erlässt die Wegleitungen zur Studien- und Prüfungsordnung.
 
 ### § 7 Prüfungsausschuss <a id="art-7"></a>
 
@@ -66,13 +75,13 @@ Fakultätsversammlung Die Fakultätsversammlung erlässt die Wegleitungen zur St
 
 <sup>3</sup> Er entscheidet im Fall von Studierenden, deren Muttersprache nicht Deutsch ist und deren Hauptunterrichtssprache für den Abschluss der Sekundarstufe II nicht Deutsch war, über die Anerkennung von Sprachprüfungen.
 
-<sup>4</sup> Der Prüfungsausschuss kann einzelne Aufgaben an die Dekanatsadministration delegieren. 3
+<sup>4</sup> Der Prüfungsausschuss kann einzelne Aufgaben an die Dekanatsadministration delegieren.
 
-## III. Zulassungs- und Studienvoraussetzungen
+## 3 Zulassungs- und Studienvoraussetzungen
 
-### § 8 <a id="art-8"></a>
+### § 8 Bachelorstudium <a id="art-8"></a>
 
-Bachelorstudium Zu einem Bachelorstudium wird nur zugelassen, wer die Bedingungen gemäss Universitätsstatut § 31 erfüllt oder über einen anerkannten Hochschulabschluss anderer Fachrichtungen verfügt.
+<sup>1</sup> Zu einem Bachelorstudium wird nur zugelassen, wer die Bedingungen gemäss Universitätsstatut § 31 erfüllt oder über einen anerkannten Hochschulabschluss anderer Fachrichtungen verfügt.
 
 ### § 9 Masterstudium <a id="art-9"></a>
 
@@ -86,29 +95,29 @@ Bachelorstudium Zu einem Bachelorstudium wird nur zugelassen, wer die Bedingunge
 
 <sup>5</sup> In allen Fällen kann der Abschluss des Masterstudiums vom Nachweis weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium nicht erworben wurden (Zulassung mit Auflagen).
 
-### § 10 <a id="art-10"></a>
+### § 10 Allgemeines <a id="art-10"></a>
 
-Allgemeines Zu einem Studiengang wird nicht zugelassen, wer in derselben Studienrichtung an einer anderen Fakultät des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
+<sup>1</sup> Zu einem Studiengang wird nicht zugelassen, wer in derselben Studienrichtung an einer anderen Fakultät des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
 
 ### § 11 Deutschkenntnisse <a id="art-11"></a>
 
 <sup>1</sup> Studierende müssen über genügende Kenntnisse der deutschen Sprache in Wort und Schrift verfügen.
 
-<sup>2</sup> Studierende, deren Muttersprache nicht Deutsch ist und deren Hauptunterrichtssprache für den Abschluss der Sekundarstufe II nicht Deutsch war, müssen genügende Deutschkenntnisse nachweisen. Der Prüfungsausschuss entscheidet über die Anerkennung von Sprachprüfungen. 4
+<sup>2</sup> Studierende, deren Muttersprache nicht Deutsch ist und deren Hauptunterrichtssprache für den Abschluss der Sekundarstufe II nicht Deutsch war, müssen genügende Deutschkenntnisse nachweisen. Der Prüfungsausschuss entscheidet über die Anerkennung von Sprachprüfungen.
 
-### § 12 <a id="art-12"></a>
+### § 12 Fremdsprachenkenntnisse <a id="art-12"></a>
 
-Fremdsprachenkenntnisse Die verschiedenen Bachelor- und Masterstudienprogramme können aufgrund ihrer spezifischen Fachinhalte unterschiedliche Kenntnisse in alten und modernen Fremdsprachen voraussetzen oder empfehlen. Die Voraussetzungen werden in den Wegleitungen geregelt.
+<sup>1</sup> Die verschiedenen Bachelor- und Masterstudienprogramme können aufgrund ihrer spezifischen Fachinhalte unterschiedliche Kenntnisse in alten und modernen Fremdsprachen voraussetzen oder empfehlen. Die Voraussetzungen werden in den Wegleitungen geregelt.
 
-### § 13 <a id="art-13"></a>
+### § 13 Studierende <a id="art-13"></a>
 
-Studierende Die Studierendenkategorien sowie die jeweiligen Rechte und Pflichten entsprechen den Vorgaben des Universitätsstatuts der Universität Luzern §§ 33 bis 35.
+<sup>1</sup> Die Studierendenkategorien sowie die jeweiligen Rechte und Pflichten entsprechen den Vorgaben des Universitätsstatuts der Universität Luzern §§ 33 bis 35.
 
-### § 14 <a id="art-14"></a>
+### § 14 Mobilität <a id="art-14"></a>
 
-Mobilität Während des Bachelor- und Masterstudiums können Studierende ein oder zwei Semester an einer anderen universitären Hochschule absolvieren. Eine Anrechnung der auswärtig erbrachten Credits an den Studiengang an der Kultur- und Sozialwissenschaftlichen Fakultät ist (z.B. mittels Learning Agreement) möglich.
+<sup>1</sup> Während des Bachelor- und Masterstudiums können Studierende ein oder zwei Semester an einer anderen universitären Hochschule absolvieren. Eine Anrechnung der auswärtig erbrachten Credits an den jeweiligen Studiengang der Fakultät ist (z.B. mittels Learning Agreement) möglich.
 
-## IV. Bachelorstudiengänge
+## 4 Bachelorstudiengänge
 
 ### § 15 Umfang <a id="art-15"></a>
 
@@ -116,9 +125,9 @@ Mobilität Während des Bachelor- und Masterstudiums können Studierende ein ode
 
 <sup>2</sup> Während eines Bachelorstudiengangs mit der Regelstudienzeit von sechs Semestern (bei Vollzeitstudium) sind mindestens 180 Credits zu erwerben.
 
-### § 16 <a id="art-16"></a>
+### § 16 Grundstrukturen <a id="art-16"></a>
 
-Grundstrukturen Die Bachelorstudiengänge sind als Fächerstudiengänge, bestehend aus Major (Hauptfach) und Minor (Nebenfach), oder als integrierte Studiengänge angelegt.
+<sup>1</sup> Die Bachelorstudiengänge sind als Fächerstudiengänge, bestehend aus Major (Hauptfach) und Minor (Nebenfach), oder als integrierte Studiengänge angelegt.
 
 ### § 17 Fächerstudiengänge <a id="art-17"></a>
 
@@ -126,9 +135,7 @@ Grundstrukturen Die Bachelorstudiengänge sind als Fächerstudiengänge, bestehe
 
 <sup>2</sup> Studierende der Fächerstudiengänge können nur einen Major und einen Minor belegen. Major und Minor dürfen nicht identisch sein.
 
-<sup>3</sup> Als Minor belegte Fächer können auch an einer anderen Fakultät im In- oder Ausland absolviert werden, sofern die entsprechende Studienrichtung an der Universität Luzern 5
-
-nicht angeboten wird. Für Zulassung und Abschluss gelten die Bestimmungen der anbietenden Fakultät.
+<sup>3</sup> Als Minor belegte Fächer können auch an einer anderen Fakultät im In- oder Ausland absolviert werden, sofern die entsprechende Studienrichtung an der Universität Luzern nicht angeboten wird. Für Zulassung und Abschluss gelten die Bestimmungen der anbietenden Fakultät.
 
 ### § 18 Integrierte Studiengänge <a id="art-18"></a>
 
@@ -142,15 +149,15 @@ nicht angeboten wird. Für Zulassung und Abschluss gelten die Bestimmungen der a
 
 <sup>2</sup> Jeder Bachelorstudiengang beinhaltet zudem einen Bereich «Informationskompetenz», der von den Seminarleitungen bzw. Studiengangleitungen in enger Zusammenarbeit mit der Zentral- und Hochschulbibliothek koordiniert wird. Die Durchführung geschieht in geeigneter Form.
 
-## V. Masterstudiengänge
+## 5 Masterstudiengänge
 
-### § 20 <a id="art-20"></a>
+### § 20 Umfang <a id="art-20"></a>
 
-Umfang Während eines Masterstudiengangs mit der Regelstudienzeit (bei Vollzeitstudium) von vier Semestern sind mindestens 120 Credits zu erwerben.
+<sup>1</sup> Während eines Masterstudiengangs mit der Regelstudienzeit von vier Semestern (bei Vollzeitstudium) sind mindestens 120 Credits zu erwerben.
 
-### § 21 <a id="art-21"></a>
+### § 21 Grundstrukturen <a id="art-21"></a>
 
-Grundstrukturen Die Masterstudiengänge sind als Fächerstudiengänge, integrierte, spezialisierte, fachspezifische, Joint-Degree- oder Double-Degree-Masterstudiengänge angelegt.
+<sup>1</sup> Die Masterstudiengänge sind als Fächerstudiengänge, integrierte, spezialisierte, fachspezifische, Joint-Degree- oder Double-Degree-Masterstudiengänge angelegt.
 
 ### § 22 Fächerstudiengänge <a id="art-22"></a>
 
@@ -158,7 +165,7 @@ Grundstrukturen Die Masterstudiengänge sind als Fächerstudiengänge, integrier
 
 <sup>2</sup> Studierende der Fächerstudiengänge können nur einen Major und einen Minor belegen. Major und Minor dürfen nicht identisch sein.
 
-<sup>3</sup> Als Minor belegte Fächer können auch an einer anderen Fakultät im In- oder Ausland absolviert werden, sofern die entsprechende Studienrichtung an der Universität Luzern nicht angeboten wird. Für Zulassung und Abschluss gelten die Bestimmungen der anbietenden Fakultät. 6
+<sup>3</sup> Als Minor belegte Fächer können auch an einer anderen Fakultät im In- oder Ausland absolviert werden, sofern die entsprechende Studienrichtung an der Universität Luzern nicht angeboten wird. Für Zulassung und Abschluss gelten die Bestimmungen der anbietenden Fakultät.
 
 ### § 23 Integrierte Studiengänge <a id="art-23"></a>
 
@@ -182,19 +189,19 @@ Grundstrukturen Die Masterstudiengänge sind als Fächerstudiengänge, integrier
 
 ### § 26 Joint-Degree- und Double-Degree-Studiengänge <a id="art-26"></a>
 
-<sup>1</sup> Die Fakultät kann mit anderen Fakultäten Kooperationsvereinbarungen über Joint- Degree- und Double-Degree-Masterstudiengänge abschliessen und entsprechende Studiengänge anbieten.
+<sup>1</sup> Die Fakultät kann mit anderen Fakultäten Kooperationsvereinbarungen über Joint-Degree- und Double-Degree-Masterstudiengänge abschliessen und entsprechende Studiengänge anbieten.
 
 <sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in jeweils eigenen Verordnungen geregelt.
 
-### § 27 <a id="art-27"></a>
+### § 27 Sozialkompetenz <a id="art-27"></a>
 
-Sozialkompetenz Jeder Masterstudiengang beinhaltet den Bereich «Erweiterung der Sozialkompetenz», in dem 4 Credits zu erwerben sind.
+<sup>1</sup> Jeder Masterstudiengang beinhaltet den Bereich «Erweiterung der Sozialkompetenz», in dem 4 Credits zu erwerben sind.
 
-## VI. Studienleistungen, Credits und Prüfungen
+## 6 Studienleistungen, Credits und Prüfungen
 
 ### § 28 Berechnung der Studienleistungen in Credits <a id="art-28"></a>
 
-<sup>1</sup> Die Fakultät berechnet die Studienleistungen in Credits gemäss European Credit Transfer and Accumulation System. 7
+<sup>1</sup> Die Fakultät berechnet die Studienleistungen in Credits gemäss European Credit Transfer and Accumulation System.
 
 <sup>2</sup> Die Studienprogramme beruhen auf Studienleistungen von 30 Credits für die einzelnen Semester (bei Vollzeitstudium).
 
@@ -202,15 +209,34 @@ Sozialkompetenz Jeder Masterstudiengang beinhaltet den Bereich «Erweiterung der
 
 ### § 29 Erwerb von Credits <a id="art-29"></a>
 
-<sup>1</sup> Credits werden aufgrund erfolgreich erbrachter Studienleistungen erworben, insbesondere durch: a. schriftliche oder mündliche Prüfungen, b. aktive Teilnahme in den Lehrveranstaltungen (z.B. Referate, Protokolle, Essays) sowie c. schriftliche Arbeiten.
+<sup>1</sup> Credits werden aufgrund erfolgreich erbrachter Studienleistungen erworben, insbesondere durch:
+
+- a. schriftliche oder mündliche Prüfungen,
+- b. aktive Teilnahme in den Lehrveranstaltungen (z.B. Referate, Protokolle, Essays) sowie
+- c. schriftliche Arbeiten.
 
 <sup>2</sup> Der Prüfungsausschuss entscheidet über die Anrechnung von auswärts erbrachten Studienleistungen.
 
 <sup>3</sup> Es sind nur Studienleistungen für den jeweiligen Abschluss anrechenbar, deren Erwerb nicht mehr als zwölf Jahre zurückliegt.
 
-### § 30 <a id="art-30"></a>
+### § 30 Zuteilung von Credits <a id="art-30"></a>
 
-Zuteilung von Credits Den einzelnen Lehrveranstaltungen, Prüfungen und Abschlussarbeiten werden wie folgt Credits zugeteilt: a. Vorlesung mit benoteter Prüfung: 2 Credits; bei geringerem Umfang des Arbeitsaufwandes kann 1 Credit zugeteilt werden, b. Kolloquialvorlesung mit benoteter Prüfung: 3 Credits, c. benotetes oder unbenotetes Proseminar, Hauptseminar, Methodenseminar, Masterseminar: 4 Credits, d. Proseminararbeit: 4 Credits; Hauptseminararbeit: 6 Credits; Methodenseminararbeit: 4 Credits; Masterseminararbeit: 4 Credits, e. die Credit-Zuteilung für andere Arten von Lehrveranstaltungen und Studienleistungen (z.B. Kolloquien, Übungen, Sprachkurse, Exkursionen) wird an geeigneter Stelle bekannt gegeben oder (z.B. im Fall von Praktika und des Besuchs von Fachtagungen) in Absprache mit der betreffenden Fachprofessorin oder dem betreffenden Fachprofessor geklärt, f. der Besuch von Fachtagungen und Vortragsreihen wird einer Vorlesung gleichgesetzt, sofern eine entsprechende Bestätigung der Äquivalenz des Aufwands durch eine Dozentin oder einen Dozenten erfolgt, g. Bachelorarbeit: 25 Credits, h. Masterarbeit: 30 Credits, i. mündliche Bachelorprüfung: 5 Credits, j. schriftliche Bachelorprüfung: 5 Credits, k. mündliche Masterprüfung: 10 Credits, l. schriftliche Masterprüfung: 5 Credits. 8
+<sup>1</sup> Den einzelnen Lehrveranstaltungen, Prüfungen und Abschlussarbeiten werden wie folgt Credits zugeteilt:
+
+- a. Vorlesung mit benoteter Prüfung: 2 Credits; bei geringerem Umfang des Arbeitsaufwandes kann 1 Credit zugeteilt werden,
+- b. Kolloquialvorlesung mit benoteter Prüfung: 3 Credits,
+- c. benotetes oder unbenotetes Proseminar, Hauptseminar, Methodenseminar, Masterseminar: 4 Credits,
+- d. Proseminararbeit: 4 Credits, Hauptseminararbeit: 6 Credits, Methodenseminararbeit: 4 Credits, Masterseminararbeit: 6 Credits,
+- e. die Credit-Zuteilung für andere Arten von Lehrveranstaltungen und Studienleistungen (z.B. Kolloquien, Übungen, Sprachkurse, Exkursionen) wird an geeigneter Stelle bekannt gegeben oder (z.B. im Fall von Praktika und des Besuchs von Fachtagungen) in Absprache mit der betreffenden Fachprofessorin oder dem betreffenden Fachprofessor geklärt,
+- f. der Besuch von Fachtagungen und Vortragsreihen wird einer Vorlesung gleichgesetzt, sofern eine entsprechende Bestätigung der Äquivalenz des Aufwands durch eine Dozentin oder einen Dozenten erfolgt,
+- g. Bachelorarbeit: 25 Credits,
+- h. Masterarbeit: 30 Credits,
+- i. mündliche Bachelorprüfung: 5 Credits,
+- j. schriftliche Bachelorprüfung: 5 Credits,
+- k. mündliche Masterprüfung: 10 Credits,
+- l. schriftliche Masterprüfung: 5 Credits.
+
+<sup>2</sup> Diese Zuteilung gilt für alle Studiengänge der Fakultät, sofern sie nicht in eigenen Verordnungen geregelt sind.
 
 ### § 31 Leistungsnachweise <a id="art-31"></a>
 
@@ -222,7 +248,18 @@ Zuteilung von Credits Den einzelnen Lehrveranstaltungen, Prüfungen und Abschlus
 
 <sup>1</sup> Prüfungen, benotete Seminarveranstaltungen und schriftliche Arbeiten werden mit Noten von 6 bis 1 in ganzen oder halben Noten bewertet. Bei benoteten Seminarveranstaltungen ist eine Gesamtnote für die erbrachten Leistungen zu vergeben.
 
-<sup>2</sup> Den einzelnen Noten entsprechen die folgenden Wertungen: 6 ausgezeichnet, 5,5 sehr gut, 5 gut, 4,5 befriedigend, 4 genügend, 3 ungenügend, 2 schwach, 1 sehr schwach.
+<sup>2</sup> Den einzelnen Noten entsprechen die folgenden Wertungen:
+
+| Note | Wertung |
+|---|---|
+| 6 | ausgezeichnet, |
+| 5,5 | sehr gut, |
+| 5 | gut, |
+| 4,5 | befriedigend, |
+| 4 | genügend, |
+| 3 | ungenügend, |
+| 2 | schwach, |
+| 1 | sehr schwach. |
 
 <sup>3</sup> Unbenotete Seminare werden mit den Prädikaten «bestanden» oder «nicht bestanden» bewertet.
 
@@ -234,7 +271,7 @@ Zuteilung von Credits Den einzelnen Lehrveranstaltungen, Prüfungen und Abschlus
 
 <sup>1</sup> Wird vor der Prüfung nichts anderes bekannt gegeben, ist die Prüfungssprache Deutsch.
 
-<sup>2</sup> Auf Antrag kann die Prüferin oder der Prüfer eine andere Prüfungssprache bewilligen. Der Antrag muss spätestens vier Wochen vor der Prüfung schriftlich gestellt werden. 9
+<sup>2</sup> Auf Antrag kann die Prüferin oder der Prüfer eine andere Prüfungssprache bewilligen. Der Antrag muss spätestens vier Wochen vor der Prüfung schriftlich gestellt werden.
 
 ### § 34 Bestehen, Nichtbestehen und Wiederholen von Lehrveranstaltungen <a id="art-34"></a>
 
@@ -252,19 +289,24 @@ Zuteilung von Credits Den einzelnen Lehrveranstaltungen, Prüfungen und Abschlus
 
 ### § 36 Unkorrektheiten bei Prüfungen <a id="art-36"></a>
 
-<sup>1</sup> Es ist insbesondere unzulässig, während einer Prüfung a. andere als die zugelassenen Hilfsmittel mitzuführen und zu verwenden, b. fremde Hilfe anzunehmen, c. mit anderen Personen Informationen auszutauschen, d. die Ruhe im Raum zu stören.
+<sup>1</sup> Es ist insbesondere unzulässig, während einer Prüfung
+
+- a. andere als die zugelassenen Hilfsmittel mitzuführen und zu verwenden,
+- b. fremde Hilfe anzunehmen,
+- c. mit anderen Personen Informationen auszutauschen,
+- d. die Ruhe im Raum zu stören.
 
 <sup>2</sup> Unkorrektheiten haben das Nichtbestehen der Prüfung zur Folge.
 
 ### § 37 Schriftliche Arbeiten <a id="art-37"></a>
 
-<sup>1</sup> Zur Wertung einer schriftlichen Arbeit muss mindestens die Note 4 erzielt werden.
+<sup>1</sup> Zur Annahme einer schriftlichen Arbeit muss mindestens die Note 4 erzielt werden.
 
 <sup>2</sup> Eine als ungenügend beurteilte schriftliche Arbeit kann innerhalb von sechs Monaten überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt.
 
 ### § 38 Plagiate <a id="art-38"></a>
 
-<sup>1</sup> Wird eine Studienleistung nicht in allen Teilen selbständig erbracht, wird sie als endgültig nicht bestanden gewertet. 10
+<sup>1</sup> Wird eine Studienleistung nicht in allen Teilen selbständig erbracht, wird sie als endgültig nicht bestanden gewertet.
 
 <sup>2</sup> Bei wiederholter Unkorrektheit oder schwerer Zuwiderhandlung wird die Kandidatin oder der Kandidat von der betreffenden Studienrichtung oder den betreffenden Studienrichtungen endgültig ausgeschlossen.
 
@@ -274,9 +316,13 @@ Zuteilung von Credits Den einzelnen Lehrveranstaltungen, Prüfungen und Abschlus
 
 <sup>1</sup> Funktion: Das Orientierungsgespräch bildet den Abschluss der Assessmentstufe im Bachelorstudium und soll die Studierenden hinsichtlich ihrer Eignung zum Studium orientieren.
 
-<sup>2</sup> Modalitäten: a. Das Orientierungsgespräch findet in den Fächerstudiengängen im Major statt. b. Die Modalitäten des Orientierungsgespräches für die integrierten Studiengänge sind in Wegleitungen geregelt. c. Organisation und Überprüfung der Orientierungsgespräche regeln die einzelnen Seminare bzw. Studiengangleitungen.
+<sup>2</sup> Modalitäten:
 
-## VII. Bachelor- und Masterprüfungsverfahren
+- a. Das Orientierungsgespräch findet in den Fächerstudiengängen im Major statt.
+- b. Die Modalitäten des Orientierungsgespräches für die integrierten Studiengänge sind in Wegleitungen geregelt.
+- c. Organisation und Überprüfung der Orientierungsgespräche regeln die einzelnen Seminare bzw. Studiengangleitungen.
+
+## 7 Bachelor- und Masterprüfungsverfahren
 
 ### § 40 Bachelorverfahren <a id="art-40"></a>
 
@@ -288,9 +334,7 @@ Zuteilung von Credits Den einzelnen Lehrveranstaltungen, Prüfungen und Abschlus
 
 <sup>1</sup> Funktion: Das Masterverfahren bildet den Abschluss des Masterstudiums. Es gibt Auskunft darüber, ob alle für den Masterabschluss notwendigen inhaltlichen Kenntnisse, methodischen Fähigkeiten sowie generischen Kompetenzen erworben worden sind.
 
-<sup>2</sup> Prüfungsmodalitäten: Das Masterverfahren in den Fächerstudiengängen besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der schriftlichen Masterprüfung. Die Prüfungsbestandteile für integrierte, spezialisierte, fachspezifische, 11
-
-Joint-Degree- und Double-Degree-Studiengänge werden in den Wegleitungen geregelt. Die einzelnen Bestandteile des Verfahrens können nicht getrennt, sondern nur innerhalb eines Prüfungszeitraumes absolviert werden. Die Masterarbeit bildet den ersten Teil des Masterverfahrens. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in den Wegleitungen geregelt.
+<sup>2</sup> Prüfungsmodalitäten: Das Masterverfahren in den Fächerstudiengängen besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der schriftlichen Masterprüfung. Die Prüfungsbestandteile für integrierte, spezialisierte, fachspezifische, Joint-Degree- und Double-Degree-Studiengänge werden in den Wegleitungen geregelt. Die einzelnen Bestandteile des Verfahrens können nicht getrennt, sondern nur innerhalb eines Prüfungszeitraumes absolviert werden. Die Masterarbeit bildet den ersten Teil des Masterverfahrens. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in den Wegleitungen geregelt.
 
 ### § 42 Bestehen, Nichtbestehen und Wiederholung des Verfahrens <a id="art-42"></a>
 
@@ -298,7 +342,11 @@ Joint-Degree- und Double-Degree-Studiengänge werden in den Wegleitungen geregel
 
 <sup>2</sup> Alle Bestandteile des Bachelor- und Masterverfahrens können jeweils höchstens einmal wiederholt werden. Abläufe und Fristen sind in den Wegleitungen geregelt.
 
-<sup>3</sup> Bachelor- und Masterverfahren gelten als endgültig nicht bestanden, wenn: a. die Abschlussarbeit nach dem zweiten Versuch erneut nicht bestanden ist, b. die mündliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist oder c. die schriftliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist.
+<sup>3</sup> Bachelor- und Masterverfahren gelten als endgültig nicht bestanden, wenn:
+
+- a. die Abschlussarbeit nach dem zweiten Versuch erneut nicht bestanden ist,
+- b. die mündliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist oder
+- c. die schriftliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist.
 
 <sup>4</sup> Das Nichtbestehen des Abschlussverfahrens hat zur Folge, dass die Kandidatin oder der Kandidat in der betreffenden Studienrichtung oder den betreffenden Studienrichtungen endgültig abgewiesen wird.
 
@@ -316,7 +364,7 @@ Joint-Degree- und Double-Degree-Studiengänge werden in den Wegleitungen geregel
 
 <sup>2</sup> Der Verlauf der mündlichen Bachelor- und Masterprüfungen wird von Beisitzerinnen und Beisitzern in einem Protokoll festgehalten.
 
-<sup>3</sup> Die Beisitzerinnen und Beisitzer sind vor der Festlegung der Prüfungsnoten anzuhören. 12
+<sup>3</sup> Die Beisitzerinnen und Beisitzer sind vor der Festlegung der Prüfungsnoten anzuhören.
 
 ### § 45 Gutachterinnen und Gutachter <a id="art-45"></a>
 
@@ -326,51 +374,65 @@ Joint-Degree- und Double-Degree-Studiengänge werden in den Wegleitungen geregel
 
 <sup>3</sup> Andere Dozentinnen und Dozenten können auf begründeten Antrag generell durch die Fakultätsversammlung oder im Einzelfall durch den Prüfungsausschuss zur Übernahme von Gutachten zu Abschlussarbeiten ermächtigt werden.
 
-## VIII. Studienabschluss
+## 8 Studienabschluss
 
 ### § 46 Zusammensetzung der Gesamtnoten von Bachelor- und Masterabschluss <a id="art-46"></a>
 
-<sup>1</sup> Bachelorabschluss: a. Bei den Fächerstudiengängen errechnet sich die Gesamtnote wie folgt:
+<sup>1</sup> Bachelorabschluss:
 
-- eine benotete Proseminararbeit und eine benotete Hauptseminararbeit im Minor, jeweils einfach gewichtet: [^art_46-1]⁄<sup>21</sup>,
-- zwei benotete Proseminararbeiten und drei benotete Hauptseminararbeiten im Major, jeweils einfach gewichtet: [^art_46-2]⁄<sup>21</sup>,
-- Bachelorarbeit, zehnfach gewichtet: <sup>10</sup>⁄<sup>21</sup>,
-- mündliche Bachelorprüfung, zweifach gewichtet: [^art_46-3]⁄<sup>21</sup>,
-- schriftliche Bachelorprüfung, zweifach gewichtet: [^art_46-4]⁄<sup>21</sup>.
+- a. Bei den Fächerstudiengängen errechnet sich die Gesamtnote wie folgt:
+  - 1. eine benotete Proseminararbeit und eine benotete Hauptseminararbeit im Minor, jeweils einfach gewichtet: 2 ⁄ 21 ,
+  - 2. zwei benotete Proseminararbeiten und drei benotete Hauptseminararbeiten im Major, jeweils einfach gewichtet: 5 ⁄ 21 ,
+  - 3. Bachelorarbeit, zehnfach gewichtet: 10 ⁄ 21 ,
+  - 4. mündliche Bachelorprüfung, zweifach gewichtet: 2 ⁄ 21 ,
+  - 5. schriftliche Bachelorprüfung, zweifach gewichtet: 2 ⁄ 21 .
+- b. Bei den integrierten Studiengängen Kulturwissenschaften und Gesellschafts- und Kommunikationswissenschaften errechnet sich die Gesamtnote wie folgt:
+  - 1. sieben benotete Seminararbeiten, jeweils einfach gewichtet: 7 ⁄ 21 ,
+  - 2. Bachelorarbeit, zehnfach gewichtet: 10 ⁄ 21 ,
+  - 3. mündliche Bachelorprüfung, zweifach gewichtet: 2 ⁄ 21 ,
+  - 4. schriftliche Bachelorprüfung, zweifach gewichtet: 2 ⁄ 21 .
+- c. Beim integrierten Studiengang Politische Ökonomie errechnet sich die Gesamtnote wie folgt:
+  - 1. zwei benotete Seminararbeiten, jeweils einfach gewichtet: 2 ⁄ 20 ,
+  - 2. vier benotete Seminararbeiten in den Wahlschwerpunkten, je einfach gewichtet: 4 ⁄ 20 oder bei Belegung des Wahlschwerpunktes Recht Durchschnittsnote, sechsfach gewichtet: 6 ⁄ 20 ,
+  - 3. Bachelorarbeit, zehnfach gewichtet: 10 ⁄ 20 ,
+  - 4. mündliche Bachelorprüfung, zweifach gewichtet: 2 ⁄ 20 ,
+  - 5. schriftliche Bachelorprüfung (ausser bei Wahlschwerpunkt Recht), zweifach gewichtet: 2 ⁄ 20 .
+- d. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
 
-b. Bei den integrierten Studiengängen errechnet sich die Gesamtnote wie folgt:
+<sup>2</sup> Masterabschluss:
 
-- sieben benotete Seminararbeiten, jeweils einfach gewichtet: <sup>7</sup>⁄<sup>21</sup>,
-- Bachelorarbeit, zehnfach gewichtet: <sup>10</sup>⁄<sup>21</sup>,
-- mündliche Bachelorprüfung, zweifach gewichtet: [^art_46-5]⁄<sup>21</sup>,
-- schriftliche Bachelorprüfung, zweifach gewichtet: [^art_46-6]⁄<sup>21</sup>.
-
-c. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
-
-<sup>2</sup> Masterabschluss: a. Bei den Fächerstudiengängen errechnet sich die Gesamtnote wie folgt:
-
-- zwei benotete Masterseminararbeiten im Major, jeweils einfach gewichtet: [^art_46-7]⁄<sup>20</sup>,
-- zwei benotete Masterseminararbeiten im Minor, jeweils einfach gewichtet: [^art_46-8]⁄<sup>20</sup>,
-- Masterarbeit, zehnfach gewichtet: <sup>10</sup>⁄<sup>20</sup>,
-- mündliche Masterprüfung im Major, vierfach gewichtet: [^art_46-9]⁄<sup>20</sup>,
-- schriftliche Masterprüfung im Minor, zweifach gewichtet: [^art_46-10]⁄<sup>20</sup>. 13
-
-b. Bei den integrierten, spezialisierten, fachspezifischen, Joint-Degree- und Double- Degree-Studiengängen wird die Zusammensetzung der Gesamtnote in den Wegleitungen festgelegt. c. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
-
-[^art_46-1]: SRL Nr. 544
-[^art_46-2]: G 2009 140 (SRL Nr. 542a)
-[^art_46-3]: SRL Nr. 544
-[^art_46-4]: SRL Nr. 544
-[^art_46-5]: SRL Nr. 544
-[^art_46-6]: SRL Nr. 544
-[^art_46-7]: SRL Nr. 544
-[^art_46-8]: SRL Nr. 544
-[^art_46-9]: SRL Nr. 40
-[^art_46-10]: SRL Nr. 544
+- a. Bei den Fächerstudiengängen errechnet sich die Gesamtnote wie folgt:
+  - 1. zwei benotete Masterseminararbeiten im Major, jeweils zweifach gewichtet: 4 ⁄ 21 ,
+  - 2. eine benotete Masterseminararbeit im Minor, einfach gewichtet: 1 ⁄ 21 ,
+  - 3. Masterarbeit, zehnfach gewichtet: 10 ⁄ 21 ,
+  - 4. mündliche Masterprüfung im Major, vierfach gewichtet: 4 ⁄ 21 ,
+  - 5. schriftliche Masterprüfung im Minor, zweifach gewichtet: 2 ⁄ 21 .
+- b. Bei den integrierten Studiengängen Gesellschafts- und Kommunikationswissenschaften sowie Weltgesellschaft und Weltpolitik errechnet sich die Gesamtnote wie folgt:
+  - 1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4 ⁄ 20 ,
+  - 2. eine benotete Forschungsarbeit, zweifach gewichtet: 2 ⁄ 20 ,
+  - 3. Masterarbeit, zehnfach gewichtet: 10 ⁄ 20 ,
+  - 4. mündliche Masterprüfung, vierfach gewichtet: 4 ⁄ 20 .
+- c. Beim integrierten Studiengang Kulturwissenschaften errechnet sich die Gesamtnote wie folgt:
+  - 1. drei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 6 ⁄ 20 ,
+  - 2. Masterarbeit, zehnfach gewichtet: 10 ⁄ 20 ,
+  - 3. mündliche Masterprüfung, vierfach gewichtet: 4 ⁄ 20 .
+- d. Beim integrierten Studiengang Politische Ökonomie errechnet sich die Gesamtnote wie folgt:
+  - 1. eine benotete Masterseminararbeit im Modul Ökonomie, zweifach gewichtet: 2 ⁄ 20 ,
+  - 2. zwei benotete Masterseminararbeiten im Wahlschwerpunkt, zweifach gewichtet oder Durchschnittsnote des Wahlschwerpunktes Recht, vierfach gewichtet: 4 ⁄ 20 ,
+  - 3. Masterarbeit, zehnfach gewichtet: 10 ⁄ 20 ,
+  - 4. mündliche Masterprüfung, vierfach gewichtet: 4 ⁄ 20 .
+- e. Beim fachspezifischen Studiengang Soziologie errechnet sich die Gesamtnote wie folgt:
+  - 1. eine benotete Masterseminararbeit aus dem Modul Methoden oder Theorien, zweifach gewichtet: 2 ⁄ 20 ,
+  - 2. zwei benotete Forschungsarbeiten aus dem Modul Forschungspraxis, je einfach gewichtet: 2 ⁄ 20 ,
+  - 3. eine benotete Masterseminararbeit aus dem sozialwissenschaftlichen Schwerpunktmodul, zweifach gewichtet: 2 ⁄ 20 ,
+  - 4. Masterarbeit, zehnfach gewichtet: 10 ⁄ 20 ,
+  - 5. mündliche Masterprüfung, vierfach gewichtet: 4 ⁄ 20 .
+- f. Bei spezialisierten fachspezifischen Joint-Degree- und Double-Degree-Studiengängen wird die Zusammensetzung der Gesamtnote in den jeweiligen Verordnungen festgelegt.
+- g. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
 
 ### § 47 Diplom und Diplomzusatz <a id="art-47"></a>
 
-<sup>1</sup> Das Diplom bestätigt den erfolgreichen Abschluss eines Bachelor- oder Masterstudiengangs der Fakultät. Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen Grad, die Gesamtnote und das entsprechende Prädikat.
+<sup>1</sup> Das Diplom bestätigt den erfolgreichen Abschluss eines Bachelor- oder Master-studiengangs der Fakultät. Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen Grad, die Gesamtnote und das entsprechende Prädikat.
 
 <sup>2</sup> Das Diplom wird von der Dekanin oder dem Dekan unterzeichnet.
 
@@ -378,38 +440,44 @@ b. Bei den integrierten, spezialisierten, fachspezifischen, Joint-Degree- und Do
 
 ### § 48 Abschlusszeugnisse und Zeugniszusatz <a id="art-48"></a>
 
-<sup>1</sup> Studierende anderer Fakultäten und Universitäten erhalten beim erfolgreichen Abschluss eines Minors an der Kultur- und Sozialwissenschaftlichen Fakultät ein Abschlusszeugnis.
+<sup>1</sup> Studierende anderer Fakultäten und Universitäten erhalten beim erfolgreichen Abschluss eines Minors an der Fakultät ein Abschlusszeugnis.
 
 <sup>2</sup> Das Abschlusszeugnis enthält die Bezeichnung des Faches, und die Gesamtnote wird von der Dekanin oder dem Dekan unterzeichnet.
 
 <sup>3</sup> Mit dem Abschlusszeugnis erhält die Absolventin oder der Absolvent einen Zeugniszusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studiengang sowie zu den in den Prüfungen, den Seminarveranstaltungen und den schriftlichen Arbeiten erzielten Einzelbewertungen.
 
-### § 49 <a id="art-49"></a>
+### § 49 Prädikate <a id="art-49"></a>
 
-Prädikate Bei einem Durchschnitt von 5,75–6,00: summa cum laude, Bei einem Durchschnitt von 5,25–5,74: insigni cum laude, Bei einem Durchschnitt von 4,75–5,24: magna cum laude, Bei einem Durchschnitt von 4,25–4,74: cum laude, Bei einem Durchschnitt von 4,00–4,24: rite. 14
+<sup>1</sup>
 
-## IX. Schlussbestimmungen
+- a. Bei einem Durchschnitt von 5,75–6,00: summa cum laude,
+- b. Bei einem Durchschnitt von 5,25–5,74: insigni cum laude,
+- c. Bei einem Durchschnitt von 4,75–5,24: magna cum laude,
+- d. Bei einem Durchschnitt von 4,25–4,74: cum laude,
+- e. Bei einem Durchschnitt von 4,00–4,24: rite.
 
-### § 50 <a id="art-50"></a>
+## 9 Schlussbestimmungen
 
-Gebühren Die Gebühren für Studien, Prüfungen, Diplome, Abschlusszeugnisse und Zertifikate . richten sich nach der Schulgeldverordnung[^art_50-1]
+### § 50 Gebühren <a id="art-50"></a>
 
-[^art_50-1]: SRL Nr. 544
+<sup>1</sup> Die Gebühren für Studien, Prüfungen, Diplome, Abschlusszeugnisse und Zertifikate richten sich nach der Schulgeldverordnung[^art_50-1].
+
+[^art_50-1]: SRL Nr. [544](https://srl.lu.ch/data/544/de)
 
 ### § 51 Rechtsmittel <a id="art-51"></a>
 
-<sup>1</sup> Gegen Entscheide in Zusammenhang mit dieser Studien- und Prüfungsordnung kann nach den Bestimmungen des Universitätsgesetzes[^art_51-1] und des Gesetzes über die Verwaltungsrechtspflege[^art_51-2]  beim Bildungsdepartement Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide in Zusammenhang mit dieser Studien- und Prüfungsordnung kann nach den Bestimmungen des Universitätsgesetzes[^art_51-1] und des Gesetzes über die Verwaltungsrechtspflege[^art_51-2] beim Bildungsdepartement Verwaltungsbeschwerde geführt werden.
 
 <sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
-[^art_51-1]: SRL Nr. 539
-[^art_51-2]: SRL Nr. 40
+[^art_51-1]: SRL Nr. [539](https://srl.lu.ch/data/539/de)
+[^art_51-2]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-### § 52 <a id="art-52"></a>
+### § 52 Aufhebung bisherigen Rechts <a id="art-52"></a>
 
-Aufhebung bisherigen Rechts Die Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern vom 29. April 2009[^art_52-1]  wird aufgehoben.
+<sup>1</sup> Die Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern vom 29. April 2009[^art_52-1] wird aufgehoben.
 
-[^art_52-1]: G 2009 140 (SRL Nr. 542a)
+[^art_52-1]: G 2009 140 (SRL Nr. [542a](https://srl.lu.ch/data/542a/de))
 
 ### § 53 Übergangsbestimmungen <a id="art-53"></a>
 
@@ -417,12 +485,12 @@ Aufhebung bisherigen Rechts Die Studien- und Prüfungsordnung der Fakultät II f
 
 <sup>2</sup> Vor dem 1. August 2011 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom 29. April 2009 weitergeführt und beendet.
 
-<sup>3</sup> Teilzeitstudierenden können Ausnahmen erlaubt werden. 15
+<sup>3</sup> Die Änderungen vom 25. April 2012 gelten für Studienbeginn ab 1. August 2012.
 
-### § 54 <a id="art-54"></a>
+<sup>4</sup> Teilzeitstudierenden können Ausnahmen erlaubt werden.
 
-Inkrafttreten Die Studien- und Prüfungsordnung tritt am 1. August 2011 in Kraft. Sie ist zu veröffentlichen.
+### § 54 Inkrafttreten <a id="art-54"></a>
 
-Luzern, 26. Januar 2011
+<sup>1</sup> Die Studien- und Prüfungsordnung tritt am 1. August 2011 in Kraft. Sie ist zu veröffentlichen.
 
-Im Namen des Universitätsrates Der Präsident: Dr. Anton Schwingruber Der Rektor: Prof. Dr. Paul Richli
+G 2011 113
