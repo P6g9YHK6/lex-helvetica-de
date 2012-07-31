@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2011-08-01"
+version_date: "2012-08-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 405 Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) 
 
-## vom 16. Dezember 2008 * (Stand 1. August 2011)
+## vom 16. Dezember 2008* (Stand 1. August 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_16_dezember_2008_stand_1_august_2011-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_16_dezember_2008_stand_1_august_2012-1] , auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_16_dezember_2008_stand_1_august_2011-1]: SRL Nr. 400a
+[^vom_16_dezember_2008_stand_1_august_2012-1]: SRL Nr. 400a
 
 ## I. Schulorganisatorische Bestimmungen
 
@@ -102,11 +102,12 @@ beschliesst:
 
 <sup>1</sup> Die Niveaufächer werden in Jahrgangsgruppen geführt.
 
-<sup>2</sup> Bei weniger als 6 Lernenden pro Niveau können zwei Niveaus binnendifferenziert gemeinsam unterrichtet oder es kann die Lektionenzahl in den Niveaugruppen reduziert werden.
+<sup>2</sup> Bei weniger als 6 Lernenden pro Niveau können die Niveaus A und B binnendifferenziert gemeinsam unterrichtet oder es kann die Lektionenzahl reduziert werden.[^art_3d-2]
 
 <sup>3</sup> Deutsch kann auch bei mehr als 6 Lernenden binnendifferenziert unterrichtet werden.
 
 [^art_3d-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
+[^art_3d-2]: Fassung gemäss Änderung vom 6. März 2012, in Kraft seit dem 1. August 2012 (G 2012 74).
 
 ### § 3e[^art_3e-1] Mindestgrössen für die Modellwahl der Sekundarschule <a id="art-3e"></a>
 
@@ -126,7 +127,7 @@ Schulkreise Der Gemeinderat legt auf Antrag der Schulpflege die Schulkreise für
 
 Wohnort Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_5-1] gilt der Aufenthaltsort der Lernenden.
 
-[^art_5-1]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_5-1]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 
 
 ### § 6 Eröffnung und Schliessung von Klassen und Zuteilung der Lernenden <a id="art-6"></a>
 
@@ -176,11 +177,22 @@ Wohnort Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. Mä
 
 <sup>5</sup> Für die Verpflegung der Lernenden im Hauswirtschaftsunterricht sowie für die Herstellung von Gegenständen im Technischen Gestalten kann von den Erziehungsberechtigen ein angemessener Beitrag verlangt werden.
 
+### § 8a[^art_8a-1] Kantonale Lehrmittelkommission <a id="art-8a"></a>
+
+<sup>1</sup> Die Kantonale Lehrmittelkommission umfasst sieben bis neun Mitglieder, die durch den Regierungsrat gewählt werden. 6
+
+<sup>2</sup> Sie plant und koordiniert die gesamte Lehrmittelbeschaffung für die Volksschule und hat insbesondere folgende Aufgaben:
+
+- Beurteilung von neuen Lehrmitteln,
+- Planung der Einführung neuer Lehrmittel.
+
+[^art_8a-1]: Eingefügt durch Änderung vom 29. November 2011, in Kraft seit dem 1. August 2012 (G 2011 369).
+
 ### § 9 Hausaufgaben <a id="art-9"></a>
 
 <sup>1</sup> Die Hausaufgaben müssen von den Lernenden selbständig erledigt werden können.
 
-<sup>2</sup> Umfang, Inhalt, Schwierigkeit und Häufigkeit müssen den Leistungsmöglichkeiten der Lernenden angepasst sein. 6
+<sup>2</sup> Umfang, Inhalt, Schwierigkeit und Häufigkeit müssen den Leistungsmöglichkeiten der Lernenden angepasst sein.
 
 ### § 10 Dispensationen vom Unterricht <a id="art-10"></a>
 
@@ -200,7 +212,7 @@ Wohnort Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. Mä
 
 <sup>1</sup> Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
 
-<sup>2</sup> Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, müssen von mindestens einer erwachsenen Person überwacht werden, die über ein Brevet im Rettungsschwimmen der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.[^art_12-1]
+<sup>2</sup> Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, müssen von mindestens einer erwachsenen Person überwacht werden, die über ein Brevet im Rettungsschwimmen der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.[^art_12-1] 7
 
 <sup>3</sup> Die Schulpflege ordnet auf Antrag der Schulleitung ausserordentliche organisatorische Sicherheitsmassnahmen an.
 
@@ -212,7 +224,7 @@ Wohnort Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. Mä
 
 <sup>2</sup> Bei der Beurteilung der Zumutbarkeit von Schulwegen sind neben der Gesundheitsförderung die konkreten Umstände zu berücksichtigen, wie das Alter der Lernenden und die Länge, die Art und die Beschaffenheit sowie die Gefährlichkeit des Schulwegs.
 
-<sup>3</sup> Die Gemeinden sorgen in ihrem Zuständigkeitsbereich für eine angemessene Verkehrssicherheit auf den regelmässig begangenen Schulwegen. 7
+<sup>3</sup> Die Gemeinden sorgen in ihrem Zuständigkeitsbereich für eine angemessene Verkehrssicherheit auf den regelmässig begangenen Schulwegen.
 
 ### § 14 Schul- und familienergänzende Tagesstrukturen <a id="art-14"></a>
 
@@ -236,13 +248,13 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 
 ### § 15 Bewilligung <a id="art-15"></a>
 
-<sup>1</sup> Die Erteilung von Privatunterricht oder die Errichtung von Privatschulen wird vom Bildungs- und Kulturdepartement bewilligt.
+<sup>1</sup> Die Erteilung von Privatunterricht oder die Errichtung von Privatschulen wird vom Bildungs- und Kulturdepartement bewilligt. 8
 
 <sup>2</sup> Für die Erteilung einer Bewilligung gemäss Absatz 1 wird vorausgesetzt, dass a. die Trägerschaft der Privatschule oder die Privatunterricht erteilende Person die für die Ausübung dieser öffentlichen Aufgabe notwendige Vertrauenswürdigkeit besitzt, b. die Privatunterricht erteilende Person oder die an der Privatschule unterrichtenden Lehrpersonen eine gleichwertige pädagogische Ausbildung vorweisen können wie die der öffentlichen Schulen und c. der Lehrplan den kantonalen Vorschriften entspricht.
 
 <sup>3</sup> Eine Privatunterricht erteilende Person darf nicht mehr als vier Lernende unterrichten.
 
-<sup>4</sup> Die Dienststelle Volksschulbildung prüft, ob das für die öffentlichen Schulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen und Anbieter erreicht wird. Bei ungenügendem Unterricht wird die Bewilligung entzogen und die Einweisung der Lernenden in eine öffentliche Schule verfügt. 8
+<sup>4</sup> Die Dienststelle Volksschulbildung prüft, ob das für die öffentlichen Schulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen und Anbieter erreicht wird. Bei ungenügendem Unterricht wird die Bewilligung entzogen und die Einweisung der Lernenden in eine öffentliche Schule verfügt.
 
 ### § 16 <a id="art-16"></a>
 
@@ -256,7 +268,7 @@ Disziplinartatbestand Gegen Lernende können Disziplinarmassnahmen verfügt werd
 
 ### § 18 Disziplinarmassnahmen <a id="art-18"></a>
 
-<sup>1</sup> Es können folgende Disziplinarmassnahmen verfügt werden: a. Verwarnung, b. kurze Wegweisung vom Unterricht innerhalb des Schulhauses, c. zusätzliche Hausaufgaben, d. zusätzliche Arbeit (z.B. im Sozialbereich) in der schulfreien Zeit, e. schriftlicher Verweis, f. Versetzung in eine andere Klasse, g. Unterrichtsausschluss bis höchstens vier Schulwochen pro Schuljahr bei gleichzeitiger Beschäftigung (Time-out), h. auf mehrere Tage oder Wochen befristeter vollständiger oder teilweiser Schulausschluss.
+<sup>1</sup> Es können folgende Disziplinarmassnahmen verfügt werden: a. Verwarnung, b. kurze Wegweisung vom Unterricht innerhalb des Schulhauses, c. zusätzliche Hausaufgaben, d. zusätzliche Arbeit (z.B. im Sozialbereich) in der schulfreien Zeit, e. schriftlicher Verweis, f. Versetzung in eine andere Klasse, g. Unterrichtsausschluss bis höchstens vier Schulwochen pro Schuljahr bei gleichzeitiger Beschäftigung (Time-out), h. auf mehrere Tage oder Wochen befristeter vollständiger oder teilweiser Schulausschluss. 9
 
 <sup>2</sup> Beim Time-out sorgt die Schule für eine angemessene Betreuung und Beschäftigung der Lernenden. Die Dienststelle Volksschulbildung erlässt Weisungen.
 
@@ -264,7 +276,7 @@ Disziplinartatbestand Gegen Lernende können Disziplinarmassnahmen verfügt werd
 
 <sup>4</sup> Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren. Bei Disziplinarmassnahmen gemäss Absatz 1 d–h sind die Erziehungsberechtigten ebenfalls anzuhören.
 
-<sup>5</sup> Ist ein sofortiger Schulausschluss angezeigt, kann von einer vorgängigen Anhörung abgesehen werden. Die Anhörung ist so bald als möglich nachzuholen. 9
+<sup>5</sup> Ist ein sofortiger Schulausschluss angezeigt, kann von einer vorgängigen Anhörung abgesehen werden. Die Anhörung ist so bald als möglich nachzuholen.
 
 ### § 19 Zuständigkeit und Verfahren <a id="art-19"></a>
 
@@ -282,7 +294,7 @@ Disziplinartatbestand Gegen Lernende können Disziplinarmassnahmen verfügt werd
 
 <sup>1</sup> Erziehungsberechtigte, die für unentschuldigte Schulversäumnisse von Lernenden verantwortlich sind oder die nicht an angeordneten Gesprächen teilnehmen, können von der Schulleitung mit einer Ordnungsbusse bis zu 1500 Franken gebüsst werden. Im Wiederholungsfall können die verantwortlichen Erziehungsberechtigten, sofern sie von der Schulleitung bereits mit einer Ordnungsbusse bestraft worden sind, von der Schulpflege mit einer Busse bis zu 3000 Franken bestraft werden.[^art_21-1]
 
-<sup>2</sup> Die Trägerschaft oder die Leitung von Privatschulen sowie Privatunterricht erteilende Personen, die gegen die in der Betriebsbewilligung enthaltenen Bedingungen verstossen oder Anordnungen der zuständigen Behörden nicht befolgen, können vom Bildungs- und Kulturdepartement mit einer Busse bis zu 3000 Franken bestraft werden.
+<sup>2</sup> Die Trägerschaft oder die Leitung von Privatschulen sowie Privatunterricht erteilende Personen, die gegen die in der Betriebsbewilligung enthaltenen Bedingungen verstossen oder Anordnungen der zuständigen Behörden nicht befolgen, können vom Bildungs- und Kulturdepartement mit einer Busse bis zu 3000 Franken bestraft werden. 10
 
 [^art_21-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
 
@@ -294,7 +306,7 @@ Disziplinartatbestand Gegen Lernende können Disziplinarmassnahmen verfügt werd
 
 <sup>2</sup> Stellen können ausnahmsweise mit Lehrpersonen besetzt werden, welche nicht oder noch nicht über eine stufen- und fachgemässe Ausbildung verfügen, falls keine qualifizierten und geeigneten Bewerberinnen oder Bewerber vorhanden sind.
 
-<sup>3</sup> Die Dienststelle Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten. 10
+<sup>3</sup> Die Dienststelle Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten.
 
 ### § 23 Verbot der Unterrichtstätigkeit <a id="art-23"></a>
 
@@ -318,7 +330,7 @@ Disziplinartatbestand Gegen Lernende können Disziplinarmassnahmen verfügt werd
 
 <sup>2</sup> Sie berücksichtigt dabei die verschiedenen Bereiche der Schule und bezieht sowohl die an der Schule beteiligten als auch aussenstehende Personen mit ein.
 
-<sup>3</sup> Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Schulpflege festgehalten.
+<sup>3</sup> Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Schulpflege festgehalten. 11
 
 ### § 25 Externe Evaluation <a id="art-25"></a>
 
@@ -328,7 +340,7 @@ Disziplinartatbestand Gegen Lernende können Disziplinarmassnahmen verfügt werd
 
 <sup>3</sup> Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse.
 
-<sup>4</sup> Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Schulpflege einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist. 11
+<sup>4</sup> Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Schulpflege einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist.
 
 ## VII. Finanzielles
 
@@ -348,7 +360,7 @@ Berechnungsgrundlagen der Kantonsbeiträge Für die Berechnung der Kantonsbeitr�
 
 ### § 28 Beiträge an schul- und familienergänzende Tagesstrukturen <a id="art-28"></a>
 
-<sup>1</sup> Der Kanton leistet Beiträge an schul- und familienergänzende Tagesstrukturen in Form von Beiträgen an die zur Verfügung stehenden und durchschnittlich belegten Plätze (Stichtag 1. September), sofern die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung sowie die gemeinsam von der Dienststelle Volksschulbildung und dem Verband Luzerner Gemeinden erlassenen Richtlinien eingehalten werden.
+<sup>1</sup> Der Kanton leistet Beiträge an schul- und familienergänzende Tagesstrukturen in Form von Beiträgen an die zur Verfügung stehenden und durchschnittlich belegten Plätze (Stichtag 1. September), sofern die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung sowie die gemeinsam von der Dienststelle Volksschulbildung und dem Verband Luzerner Gemeinden erlassenen Richtlinien eingehalten werden. 12
 
 <sup>2</sup> Die Beiträge werden als Pauschalen geleistet. Die Pauschale für alle vier Betreuungselemente der schul- und familienergänzenden Tagesstrukturen umfasst 20 Anteile und wird wie folgt auf die einzelnen Elemente aufgeteilt:
 
@@ -361,7 +373,7 @@ Berechnungsgrundlagen der Kantonsbeiträge Für die Berechnung der Kantonsbeitr�
 
 ### § 29[^art_29-1] Regionale Angebote <a id="art-29"></a>
 
-<sup>1</sup> Die Dienststelle Volksschulbildung kann für die Führung von regionalen Angeboten Leistungsvereinbarungen abschliessen. 12
+<sup>1</sup> Die Dienststelle Volksschulbildung kann für die Führung von regionalen Angeboten Leistungsvereinbarungen abschliessen.
 
 <sup>2</sup> Die Höhe der Kantonsbeiträge richtet sich nach § 62 des Gesetzes über die Volksschulbildung.
 
@@ -379,7 +391,7 @@ Berechnungsgrundlagen der Kantonsbeiträge Für die Berechnung der Kantonsbeitr�
 
 ### § 31 <a id="art-31"></a>
 
-Spitalschulen Besuchen Lernende während eines längeren Spitalaufenthalts den Unterricht in einer Spitalschule, welche nicht als Sonderschule anerkannt ist, übernehmen der Kanton und die Wohnortsgemeinde die Kosten für den Unterricht gemäss der Kostenaufteilung für Regelklassen im Volksschulbereich.
+Spitalschulen Besuchen Lernende während eines längeren Spitalaufenthalts den Unterricht in einer Spitalschule, welche nicht als Sonderschule anerkannt ist, übernehmen der Kanton und die Wohnortsgemeinde die Kosten für den Unterricht gemäss der Kostenaufteilung für Regelklassen im Volksschulbereich. 13
 
 ## VIII. Schlussbestimmungen
 
@@ -391,7 +403,7 @@ Rechtsmittel Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach de
 
 ### § 33 Übergangsbestimmungen[^art_33-1] <a id="art-33"></a>
 
-<sup>1</sup> § 28 findet Anwendung, sobald die Gemeinden die schul- und familienergänzenden Tagesstrukturen gemäss den §§ 36 und 67 Absatz 4 des Volksschulbildungsgesetzes eingeführt haben. 13
+<sup>1</sup> § 28 findet Anwendung, sobald die Gemeinden die schul- und familienergänzenden Tagesstrukturen gemäss den §§ 36 und 67 Absatz 4 des Volksschulbildungsgesetzes eingeführt haben.
 
 <sup>2</sup> Die Vorgaben gemäss den §§ 3c, 3d und 3e gelten ab Sekundarschuljahrgang 2012/2013.[^art_33-2]
 
