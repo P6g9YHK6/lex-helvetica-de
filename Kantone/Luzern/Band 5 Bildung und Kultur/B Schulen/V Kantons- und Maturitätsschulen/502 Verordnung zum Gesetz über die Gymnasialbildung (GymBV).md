@@ -4,7 +4,7 @@ nr: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 short: "GymBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/502"
-version_date: "2012-01-01"
+version_date: "2012-08-01"
 type: "Verordnung"
 adopted: "2001-06-19"
 in_force_since: "2005-10-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 502 Verordnung zum Gesetz über die Gymnasialbildung 
 
-## vom 19. Juni 2001* (Stand 1. Januar 2012)
+## vom 19. Juni 2001* (Stand 1. August 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_19_juni_2001_stand_1_januar_2012-1] , auf Antrag des Bildungsdepartementes,
+gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_19_juni_2001_stand_1_august_2012-1] , auf Antrag des Bildungsdepartementes,
 
 beschliesst:
 
-[^vom_19_juni_2001_stand_1_januar_2012-1]: SRL Nr. 501
+[^vom_19_juni_2001_stand_1_august_2012-1]: SRL Nr. 501
 
 ## I. Schulorganisatorische Bestimmungen
 
@@ -100,17 +100,19 @@ beschliesst:
 
 <sup>5</sup> Die Leistungsbeurteilung in Freifächern kann im Zeugnis aufgeführt werden.
 
+### 12
+
 #### § 8 <a id="art-8"></a>
 
 4
 
 <sup>2</sup> Die Schulleitung kann Studierende auf begründetes Gesuch hin vom Instrumental- oder vom Gesangsunterricht dispensieren.
 
-<sup>3</sup> Der Instrumental- oder der Gesangsunterricht kann an den Gymnasien des Kantons Luzern, an den kommunalen Musikschulen oder an der Musikhochschule der Fachhochschule Zentralschweiz belegt werden.
+<sup>3</sup> Der Instrumental- oder der Gesangsunterricht kann an den Gymnasien des Kantons Luzern, an den kommunalen Musikschulen oder an der Hochschule Luzern – Musik belegt werden.[^art_8-1]
 
-<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten.[^art_8-1]
+<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten.
 
-[^art_8-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
+[^art_8-1]: Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 180).
 
 #### § 9 <a id="art-9"></a>
 
@@ -122,11 +124,11 @@ Klassenbestände
 
 ## II. Organe
 
-## 1. Dienststelle Gymnasialbildung[^1_dienststelle_gymnasialbildung12-1]
+## 1. Dienststelle Gymnasialbildung[^1_dienststelle_gymnasialbildung13-1]
 
-[^1_dienststelle_gymnasialbildung12-1]: Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+[^1_dienststelle_gymnasialbildung13-1]: Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-### 14 .
+### 15 .
 
 #### § 9a [^art_9a-1] <a id="art-9a"></a>
 
@@ -144,7 +146,7 @@ Die Dienststelle Gymnasialbildung ist die zuständige Dienststelle gemäss § 26
 
 [^art_10-1]: Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
-### 17
+### 18
 
 ### Aufgaben
 
@@ -204,7 +206,7 @@ Klassenkonferenz
 
 ### Übertritt aus der Volksschule
 
-### 22 .
+### 23 .
 
 #### § 18[^art_18-1] <a id="art-18"></a>
 
@@ -274,7 +276,7 @@ Eintritt ohne Vorkurs
 
 ## IV. Zeugnisse und Notengebung
 
-### 30
+### 31
 
 #### § 26 <a id="art-26"></a>
 
@@ -369,9 +371,9 @@ Notendurchschnitt und Mangelpunkte
 
 <sup>2</sup> Für die Berechnung der Mangelpunkte zählen sämtliche Promotionsfächer gemäss § 32 mit Ausnahme von Tastaturschreiben, Technischem Gestalten und Hauswirtschaft.
 
-## §§ 35–37[^35_3735-1]
+## §§ 35–37[^35_3736-1]
 
-[^35_3735-1]: Aufgehoben durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
+[^35_3736-1]: Aufgehoben durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
 ### § 38 [^art_38-1] <a id="art-38"></a>
 
@@ -441,7 +443,7 @@ Wiederholung von Schuljahren
 
 [^art_44-1]: Eingefügt durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
-### 38
+### 39
 
 ### Ausschluss aus der Maturitätsschule für Erwachsene
 
@@ -457,9 +459,9 @@ Lernende, welche ihren Zahlungspflichten trotz Mahnung nicht nachkommen, können
 
 #### § 45a[^art_45a-1] <a id="art-45a"></a>
 
-Sicherheit beim Schwimmen und Baden Bei den Langzeit- und den Kurzzeitgymnasien muss das Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, von mindestens einer erwachsenen Person überwacht werden, die über das Brevet I (Rettungsschwimmen) der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.
+Sicherheit beim Schwimmen und Baden Bei den Langzeit- und den Kurzzeitgymnasien muss das Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, von mindestens einer erwachsenen Person überwacht werden, die über ein Brevet im Rettungsschwimmen der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.
 
-[^art_45a-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
+[^art_45a-1]: Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 180).
 
 #### § 45b[^art_45b-1] <a id="art-45b"></a>
 
@@ -562,7 +564,7 @@ Angebote zur Begabungsförderung
 
 ## 3. Schuldienste
 
-### 46 .
+### 47 .
 
 #### § 56[^art_56-1] <a id="art-56"></a>
 
@@ -587,7 +589,7 @@ Rechtsmittel
 
 19
 
-### § 58a<sup>54</sup> <a id="art-58a"></a>
+### § 58a<sup>55</sup> <a id="art-58a"></a>
 
 ### § 59 <a id="art-59"></a>
 
@@ -597,4 +599,4 @@ Luzern, 19. Juni 2001
 
 Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler
 
-<sup>54</sup> <sup>Aufgehoben durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).</sup>
+<sup>55</sup> <sup>Aufgehoben durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).</sup>
