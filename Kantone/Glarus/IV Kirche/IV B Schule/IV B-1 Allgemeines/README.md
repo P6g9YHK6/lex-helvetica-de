@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV B/11](IV%20B-11%20Schulgesundheitspflege/) | Schulgesundheitspflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-1%20Verordnung%20%C3%BCber%20die%20Gesundheitspflege%20und%20die%20Zahnpflege%20w%C3%A4hrend%20der%20obligatorischen%20Schulzeit.md">IV B/11/1</a> Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit<br>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-5%20Weisung%20zur%20Schulgesundheitspflege.md">IV B/11/5</a> Weisung zur Schulgesundheitspflege</details> |
+| [IV B/11](IV%20B-11%20Schulgesundheitspflege/) | Schulgesundheitspflege | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-1%20Verordnung%20%C3%BCber%20die%20Gesundheitspflege%20und%20die%20Zahnpflege%20w%C3%A4hrend%20der%20obligatorischen%20Schulzeit.md">IV B/11/1</a> Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit<br>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-5%20Weisung%20zur%20Schulgesundheitspflege.md">IV B/11/5</a> Weisung zur Schulgesundheitspflege<br>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-6%20Weisung%20zur%20Schulzahnpflege.md">IV B/11/6</a> Weisung zur Schulzahnpflege</details> |
 
 ## Erlasse
 
