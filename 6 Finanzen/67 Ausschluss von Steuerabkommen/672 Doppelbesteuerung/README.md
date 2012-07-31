@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Erlasse
 
@@ -49,5 +49,6 @@
 | [672.964.9](672.964.9%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Polen |  | 2011-10-17 | 2011-10-17 ([AS 2011 4891](https://fedlex.data.admin.ch/eli/oc/2011/698)) |
 | [672.965.6](672.965.6%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Doppelbesteuerungsabkommens%20mit%20Katar.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Doppelbesteuerungsabkommens zwischen der Schweiz und Katar |  | 2010-12-15 | 2010-12-15 ([AS 2011 61](https://fedlex.data.admin.ch/eli/oc/2011/13)) |
 | [672.966.3](672.966.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 16. März 2012 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Rumänien |  | 2012-07-06 | 2012-07-06 ([AS 2012 4131](https://fedlex.data.admin.ch/eli/oc/2012/482)) |
+| [672.968.9](672.968.9%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Doppelbesteuerungsabkommens%20mit%20Singapur.md) | Bundesbeschluss vom 16. März 2012 über die Genehmigung eines Doppelbesteuerungsabkommens zwischen der Schweiz und Singapur |  | 2012-08-01 | 2012-08-01 ([AS 2012 4507](https://fedlex.data.admin.ch/eli/oc/2012/534)) |
 | [672.976.3](672.976.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Doppelbesteuerungsabkommens%20mit%20der%20T%C3%BCrkei.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Doppelbesteuerungsabkommens zwischen der Schweiz und der Türkei |  | 2012-02-08 | 2012-02-08 ([AS 2012 1249](https://fedlex.data.admin.ch/eli/oc/2012/184)) |
 | [672.977.6](672.977.6%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Doppelbesteuerungsabkommens%20mit%20Uruguay.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Doppelbesteuerungsabkommens zwischen der Schweiz und Uruguay |  | 2011-12-28 | 2011-12-28 ([AS 2012 645](https://fedlex.data.admin.ch/eli/oc/2012/99)) |
