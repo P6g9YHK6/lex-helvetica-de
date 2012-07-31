@@ -26,7 +26,7 @@
 | [414.18](414.18%20Verordnung%20%C3%BCber%20das%20Schulische%20Br%C3%BCckenangebot.md) | Verordnung über das Schulische Brückenangebot |  | 2005-05-28 | 2007-12-01 |
 | [414.182](414.182%20Disziplinarordnung%20f%C3%BCr%20das%20Schulische%20Br%C3%BCckenangebot%20des%20Kantons%20Zug.md) | Disziplinarordnung für das Schulische Brückenangebot des Kantons Zug |  | 2007-10-01 | 2007-10-01 |
 | [414.184](414.184%20Verordnung%20%C3%BCber%20das%20Integrations-Br%C3%BCcken-Angebot.md) | Verordnung über das Integrations-Brücken-Angebot |  | 2008-08-01 | 2008-08-01 |
-| [414.185](414.185%20Reglement%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Reglement über die Brückenangebote |  | 2010-05-01 | 2010-05-01 |
+| [414.185](414.185%20Reglement%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Reglement über die Brückenangebote |  | 2010-05-01 | 2012-08-01 ([ZG 31/149](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/694/pdf_file)) |
 | [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2010-10-30 |
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2012-08-01 ([ZG 31/142](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/8/pdf_file)) |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2010-08-01 ([ZG 30/158](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/627/pdf_file)) |
