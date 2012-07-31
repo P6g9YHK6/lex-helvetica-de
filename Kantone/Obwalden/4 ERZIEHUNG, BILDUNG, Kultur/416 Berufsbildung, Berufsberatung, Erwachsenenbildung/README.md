@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -17,8 +17,6 @@
 | [416.711](416.711%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Berufsfachschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Berufsfachschulvereinbarung |  | 2002-09-19 | 2007-04-27 |
 | [416.72](416.72%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20den%20Austausch%20von%20Sch%C3%BClern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 ([OW OGS 1971, 103 - LB XII, 290](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3213/pdf_file)) |
 | [416.721](416.721%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%E2%80%A6.md) | Kantonsratsbeschluss betreffend den Beitritt zur Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 |
-| [416.74](416.74%20Vereinbarung%20der%20Innerschweizer%20Kantone%20%C3%BCber%20Ausbildungen%20f%C3%BCr%20Berufe%20des%20Gesundheitswesens.md) | Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens |  | 2006-01-01 | 2011-01-01 |
-| [416.741](416.741%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20der%20Innerschweizer%20Kantone%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung der Innerschweizer Kantone über Spitalschulen |  | 1998-09-21 | 1998-09-21 |
 | [416.76](416.76%20Vereinbarung%20mit%20dem%20Schweizerischen%20Roten%20Kreuz%2C%20Sektion%20Unterwalden%2C%20%C3%BCber%20Defizitbeitr%C3%A4ge%20an%20Kurse%E2%80%A6.md) | Vereinbarung mit dem Schweizerischen Roten Kreuz, Sektion Unterwalden, über Defizitbeiträge an Kurse für die Grundpflege |  | 1994-04-21 | 1994-04-21 ([OW OGS 1995, 015 - LB XXIII, 047](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1412/pdf_file)) |
 | [416.761](416.761%20Kantonsratsbeschluss%20%C3%BCber%20eine%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Grundpflegekurse%E2%80%A6.md) | Kantonsratsbeschluss über eine Vereinbarung über Beiträge an die Grundpflegekurse des Schweizerischen Roten Kreuzes |  | 1994-04-21 | 1994-04-21 |
 | [416.77](416.77%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20aus%20dem%20Kanton%20Obwalden%20in%20die%20Schule%E2%80%A6.md) | Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Zürich |  | 2004-03-01 | 2004-03-01 ([OW OGS 2004, 028 - ABl 2004, 339](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/678/pdf_file)) |
