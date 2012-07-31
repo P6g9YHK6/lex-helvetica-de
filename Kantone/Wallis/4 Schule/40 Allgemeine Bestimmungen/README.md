@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -18,12 +18,11 @@
 | [400.107](400.107%20Reglement%20%C3%BCber%20das%20Schulinspektorat%20der%20obligatorischen%20Schulzeit%20und%20des%20Unterrichts%E2%80%A6.md) | Reglement über das Schulinspektorat der obligatorischen Schulzeit und des Unterrichts der Sekundarstufe II |  | 2005-01-01 | 2005-01-01 |
 | [400.108](400.108%20Reglement%20betreffend%20das%20Statut%20der%20Schulkommission%20%281991%29.md) | Reglement betreffend das Statut der Schulkommission |  | 1991-01-09 | 1991-01-09 |
 | [400.109](400.109%20Reglement%20betreffend%20den%20Erziehungsrat.md) | Reglement betreffend den Erziehungsrat |  | 1985-12-27 | 2008-08-15 |
-| [400.110](400.110%20Reglement%20f%C3%BCr%20die%20Studien-%20und%20Berufsberatung%20%281985%29.md) | Reglement für die Studien- und Berufsberatung |  | 1985-03-08 | 1985-03-08 |
 | [400.200](400.200%20Reglement%20zur%20Festlegung%20der%20Weisungen%20und%20Richtlinien%20%C3%BCber%20Schulhausbauten%20der%20obligatorischen%E2%80%A6%20%28RSB%29.md) | Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten der obligatorischen Schule | RSB | 2006-01-01 | 2012-01-01 |
 | [400.9](400.9%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20%5B1%5D.md) | Konkordat über die Schulkoordination [1] |  | 1971-05-12 | 1972-05-01 |
 | [400.90](400.90%20Gesetz%20%C3%BCber%20die%20Schulkoordination.md) | Gesetz über die Schulkoordination |  | 1991-09-01 | 1991-09-01 |
 | [405.1](405.1%20Gesetz%20%C3%BCber%20den%20Gemeindeanteil%20an%20den%20Geh%C3%A4ltern%20des%20Personals%20der%20obligatorischen%20Schulzeit%E2%80%A6.md) | Gesetz über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen |  | 1996-05-01 | 2012-01-01 |
 | [405.100](405.100%20Reglement%20%C3%BCber%20den%20Gemeindeanteil%20an%20den%20Geh%C3%A4ltern%20des%20Personals%20der%20obligatorischen%20Schulzeit%E2%80%A6.md) | Reglement über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen |  | 2012-01-01 | 2012-01-01 |
 | [405.101](405.101%20Reglement%20f%C3%BCr%20die%20Direktion%20der%20obligatorischen%20Schulen.md) | Reglement für die Direktion der obligatorischen Schulen |  | 2002-08-01 | 2012-01-01 |
-| [405.3](405.3%20Gesetz%20%C3%BCber%20die%20Besoldung%20des%20Personals%20der%20obligatorischen%20Schulzeit%20und%20der%20allgemeinen%E2%80%A6%20%28GBOS%29.md) | Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule | GBOS | 1996-01-01 | 2009-01-01 |
+| [405.3](405.3%20Gesetz%20%C3%BCber%20die%20Besoldung%20des%20Personals%20der%20obligatorischen%20Schulzeit%20und%20der%20allgemeinen%E2%80%A6%20%28GBOS%29.md) | Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule | GBOS | 1996-01-01 | 2012-08-01 |
 | [405.301](405.301%20Verordnung%20%C3%BCber%20die%20Besoldung%20des%20Lehrpersonals%20der%20Primar-%2C%20Orientierungs-%20und%20Mittelschulen.md) | Verordnung über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen |  | 2005-07-01 | 2011-09-01 |
