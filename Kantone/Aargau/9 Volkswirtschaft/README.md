@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
+![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/910%20Allgemeines/">910</a> Allgemeines (3)<br>📂 <a href="91%20Landwirtschaft/913%20Produktionsgrundlage/">913</a> Produktionsgrundlage – Grund und Boden (1)<br>📂 <a href="91%20Landwirtschaft/915%20Pflanzenbau/">915</a> Pflanzenbau (1)</details> |
+| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/910%20Allgemeines/">910</a> Allgemeines (4)<br>📂 <a href="91%20Landwirtschaft/913%20Produktionsgrundlage/">913</a> Produktionsgrundlage – Grund und Boden (1)<br>📂 <a href="91%20Landwirtschaft/915%20Pflanzenbau/">915</a> Pflanzenbau (1)</details> |
 | [93](93%20Wald/) | Wald – Jagd – Fischerei | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Wald/931%20Wald/">931</a> Wald (3)<br>📂 <a href="93%20Wald/933%20Jagd/">933</a> Jagd (2)<br>📂 <a href="93%20Wald/935%20Fischerei/">935</a> Fischerei (4)</details> |
 | [94](94%20Standortf%C3%B6rderung/) | Standortförderung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Standortf%C3%B6rderung/940%20Allgemeines/">940</a> Allgemeines (2)</details> |
 | [95](95%20Wirtschaftsaufsicht/) | Wirtschaftsaufsicht | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Wirtschaftsaufsicht/950%20Allgemeines/">950</a> Allgemeines – Interkantonale Vereinbarungen – Sonn- und Festtage (2)<br>📂 <a href="95%20Wirtschaftsaufsicht/951%20Gewerbe-%20und%20Handelspolizei/">951</a> Gewerbe- und Handelspolizei – Preiskontrolle (2)<br>📂 <a href="95%20Wirtschaftsaufsicht/953%20Kreditwesen/">953</a> Kreditwesen (1)<br>📂 <a href="95%20Wirtschaftsaufsicht/957%20Mass%20und%20Gewicht/">957</a> Mass und Gewicht (1)<br>📂 <a href="95%20Wirtschaftsaufsicht/958%20Spiel/">958</a> Spiel (3)<br>📂 <a href="95%20Wirtschaftsaufsicht/959%20Lotterien%20und%20Wetten/">959</a> Lotterien und Wetten (4)</details> |
