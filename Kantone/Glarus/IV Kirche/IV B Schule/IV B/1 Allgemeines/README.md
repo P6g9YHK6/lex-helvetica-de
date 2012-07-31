@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV B](IV%20B/) | Erlasse ohne SR-Nummer | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B/11%20Schulgesundheitspflege/">IV B/11</a> Schulgesundheitspflege (4)</details> |
+| [IV B](IV%20B/) | Erlasse ohne SR-Nummer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B/11%20Schulgesundheitspflege/">IV B/11</a> Schulgesundheitspflege (1)</details> |
 
 ## Erlasse
 
