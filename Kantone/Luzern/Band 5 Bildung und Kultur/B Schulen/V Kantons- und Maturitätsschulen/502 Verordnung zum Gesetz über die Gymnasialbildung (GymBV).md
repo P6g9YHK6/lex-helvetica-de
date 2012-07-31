@@ -4,7 +4,7 @@ nr: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 short: "GymBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/502"
-version_date: "2012-01-01"
+version_date: "2012-08-01"
 type: "Verordnung"
 adopted: "2001-06-19"
 in_force_since: "2005-10-01"
@@ -13,21 +13,21 @@ source_format: "pdf"
 
 # Nr. 502 Verordnung zum Gesetz über die Gymnasialbildung 
 
-## vom 19. Juni 2001* (Stand 1. Januar 2012)
+## vom 19. Juni 2001* (Stand 1. August 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_19_juni_2001_stand_1_januar_2012-1] , auf Antrag des Bildungsdepartementes,
+gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_19_juni_2001_stand_1_august_2012-1] , auf Antrag des Bildungsdepartementes,
 
 beschliesst:
 
-[^vom_19_juni_2001_stand_1_januar_2012-1]: SRL Nr. 501
+[^vom_19_juni_2001_stand_1_august_2012-1]: SRL Nr. 501
 
 ## I. Schulorganisatorische Bestimmungen
 
 ### § 1 Standorte der Kantonsschulen <a id="art-1"></a>
 
-<sup>1</sup> Der Kanton führt Gymnasien an folgenden Standorten: Kantonsschule Beromünster Langzeitgymnasium Kantonsschule Luzern Langzeitgymnasium/Sport- und Musikgymnasium Kantonsschule Musegg, Luzern Kurzzeitgymnasium Kantonsschule Reussbühl Langzeitgymnasium/Kurzzeitgymnasium Maturitätsschule für Erwachsene Kantonsschule Schüpfheim Kurzzeitgymnasium/Gymnasium Plus Kantonsschule Seetal, Baldegg Langzeitgymnasium/Kurzzeitgymnasium Kantonsschule Sursee Langzeitgymnasium/Kurzzeitgymnasium Kantonsschule Willisau Langzeitgymnasium/Kurzzeitgymnasium[^art_1-1] 2
+<sup>1</sup> Der Kanton führt Gymnasien an folgenden Standorten: Kantonsschule Beromünster Langzeitgymnasium Kantonsschule Alpenquai, Luzern Langzeitgymnasium/Sport- und Musikgymnasium Kantonsschule Musegg, Luzern Kurzzeitgymnasium Kantonsschule Reussbühl, Luzern Langzeitgymnasium/Kurzzeitgymnasium Maturitätsschule für Erwachsene Kantonsschule Schüpfheim Kurzzeitgymnasium/Gymnasium Plus Kantonsschule Seetal, Baldegg Langzeitgymnasium/Kurzzeitgymnasium Kantonsschule Sursee Langzeitgymnasium/Kurzzeitgymnasium Kantonsschule Willisau Langzeitgymnasium/Kurzzeitgymnasium[^art_1-1] 2
 
 <sup>2</sup> Die Lernenden haben beim Übertritt aus der Volksschule ins Gymnasium die Möglichkeit zur freien Wahl des Schulstandortes. Ein Schulwechsel ist möglich im Zusammenhang mit der Wahl des Schwerpunktfachs, wenn das gewünschte Schwerpunktfach an der besuchten Schule nicht angeboten wird.
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>4</sup> Die einzelnen Kantonsschulen sind Abteilungen der Dienststelle Gymnasialbildung.[^art_1-3]
 
-[^art_1-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
+[^art_1-1]: Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 180).
 [^art_1-2]: Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurden die Absätze 1 und 3 neu gefasst sowie Absatz 4 eingefügt. 
 [^art_1-3]: Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurden die Absätze 1 und 3 neu gefasst sowie Absatz 4 eingefügt. 
 
@@ -93,16 +93,17 @@ beschliesst:
 
 ### § 8 Instrumentalunterricht <a id="art-8"></a>
 
-<sup>1</sup> Für Studierende mit Musik als Maturafach (Grundlagenfach, Schwerpunktfach oder Ergänzungsfach) und für Studierende mit Schwerpunktfach Philosophie/Psychologie/ Pädagogik ist der Unterricht in einem Instrument oder in Sologesang obligatorisch. Zudem sind diese Studierenden verpflichtet, in einem ihrem Ausbildungsstand entsprechenden Ensemble, Chor oder Orchester der Gymnasien mitzuwirken. Die Schulleitung kann das Mitwirken in einem Ensemble einer Musikschule als Erfüllung des Ensemble- Obligatoriums anerkennen.[^art_8-1] 4
+<sup>1</sup> Für Studierende mit Musik als Maturafach (Grundlagenfach, Schwerpunktfach oder Ergänzungsfach) ist der Unterricht in einem Instrument oder in Sologesang obligatorisch. Zudem sind diese Studierenden verpflichtet, in einem ihrem Ausbildungsstand entsprechenden Ensemble, Chor oder Orchester der Gymnasien mitzuwirken. Die Schulleitung kann das Mitwirken in einem Ensemble einer Musikschule als Erfüllung des Ensemble-Obligatoriums anerkennen.[^art_8-1] 4
 
 <sup>2</sup> Die Schulleitung kann Studierende auf begründetes Gesuch hin vom Instrumental- oder vom Gesangsunterricht dispensieren.
 
-<sup>3</sup> Der Instrumental- oder der Gesangsunterricht kann an den Gymnasien des Kantons Luzern, an den kommunalen Musikschulen oder an der Musikhochschule der Fachhochschule Zentralschweiz belegt werden.
+<sup>3</sup> Der Instrumental- oder der Gesangsunterricht kann an den Gymnasien des Kantons Luzern, an den kommunalen Musikschulen oder an der Hochschule Luzern – Musik belegt werden.[^art_8-2]
 
-<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten.[^art_8-2]
+<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten.[^art_8-3]
 
-[^art_8-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-[^art_8-2]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
+[^art_8-1]: Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 180).
+[^art_8-2]: Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 180).
+[^art_8-3]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
 
 ### § 9 Klassenbestände <a id="art-9"></a>
 
@@ -112,9 +113,9 @@ beschliesst:
 
 ## II. Organe
 
-### 1. Dienststelle Gymnasialbildung[^1_dienststelle_gymnasialbildung12-1]
+### 1. Dienststelle Gymnasialbildung[^1_dienststelle_gymnasialbildung13-1]
 
-[^1_dienststelle_gymnasialbildung12-1]: Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+[^1_dienststelle_gymnasialbildung13-1]: Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
 
 #### § 9a[^art_9a-1] <a id="art-9a"></a>
 
@@ -439,9 +440,9 @@ Ausschluss aus der Maturitätsschule für Erwachsene Lernende, welche ihren Zahl
 
 ### § 45a[^art_45a-1] <a id="art-45a"></a>
 
-Sicherheit beim Schwimmen und Baden Bei den Langzeit- und den Kurzzeitgymnasien muss das Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, von mindestens einer erwachsenen Person überwacht werden, die über das Brevet I (Rettungsschwimmen) der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.
+Sicherheit beim Schwimmen und Baden Bei den Langzeit- und den Kurzzeitgymnasien muss das Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, von mindestens einer erwachsenen Person überwacht werden, die über ein Brevet im Rettungsschwimmen der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.
 
-[^art_45a-1]: Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
+[^art_45a-1]: Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 180).
 
 ### § 45b[^art_45b-1] Betriebliche Sicherheit <a id="art-45b"></a>
 
