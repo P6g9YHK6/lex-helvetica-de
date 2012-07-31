@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [IV B/11/1](IV%20B-11-1%20Verordnung%20%C3%BCber%20die%20Gesundheitspflege%E2%80%A6%20%28Schulgesundheits-%20und%20-zahnpflegeverordnung%3B%20SGZV%29.md) | Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit | Schulgesundheits- und -zahnpflegeverordnung; SGZV | 1988-01-01 | 2012-08-01 |
+| [IV B/11/5](IV%20B-11-5%20Weisung%20zur%20Schulgesundheitspflege.md) | Weisung zur Schulgesundheitspflege |  | 2012-08-01 | 2012-08-01 |
