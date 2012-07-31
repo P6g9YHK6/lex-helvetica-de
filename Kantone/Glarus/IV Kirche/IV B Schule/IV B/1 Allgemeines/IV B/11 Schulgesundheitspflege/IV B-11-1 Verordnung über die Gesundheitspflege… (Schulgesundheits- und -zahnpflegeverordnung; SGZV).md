@@ -4,71 +4,139 @@ nr: "IV B/11/1"
 title: "Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit"
 short: "Schulgesundheits- und -zahnpflegeverordnung; SGZV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.11.1"
-version_date: "1988-01-01"
+version_date: "2012-08-01"
 type: "Verordnung"
 adopted: "2012-06-26"
 in_force_since: "1988-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# IV B/11/1
+# Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit
 
-## Verordnung über die Schulgesundheitspflege
+(Schulgesundheits- und -zahnpflegeverordnung)
 
-(Erlassen vom Landrat am 20. Dezember 1972)
+Vom 26.06.2012 (Stand 01.08.2012)
 
-### Grundsatz
+Der Regierungsrat,
 
-#### Art. 1 Die Schulgemeinden sorgen für die gesundheitliche Überwachung der Schule durch einen Schularzt (eidg. dipl. Arzt). Für besondere Aufgaben kann das Departement für Bildung und Kultur (Departement) zusätzliche Kräfte beiziehen. Die ärztliche Behandlung ist nicht Sache der Schule. <a id="art-1"></a>
+gestützt auf Artikel 11 des Gesetzes vom 6. Mai 2007 über das Gesundheitswesen (Gesundheitsgesetz),
 
-### Pflichten des Schularztes
+verordnet:
 
-#### Art. 2 1 Der Schularzt überwacht die Einrichtungen der Schule, den Schulbetrieb und die Schüler in gesundheitlicher Beziehung. Er trifft alle Massnahmen, welche die Gesundheit der Schüler und Lehrer zu erhalten und zu fördern geeignet sind. 2 Insbesondere hat er: a. die neu ins Alter der Schulpflicht eingetretenen Kinder im 1. Quartal des Schuljahres zu untersuchen; b. eine Zwischenuntersuchung im 5. Schuljahr und eine Schlussuntersuchung vor der Entlassung aus der Schulpflicht vorzunehmen; c. bei schwächlichen und kränklichen Kindern auch Zwischenuntersuchungen vorzunehmen; d. Spezialuntersuchungen und Impfungen gemäss Weisungen des Departements und desjenigen für Finanzen und Gesundheit vorzunehmen. Alle Schüler der ersten und der Abschlussklasse sollen auf Tuberkulinreaktion geprüft und anschliessend auf freiwilliger Basis gegen Tuberkulose geimpft werden. Lehrer und Schulbedienstete haben sich mindestens alle drei Jahre einer Thoraxdurchleuchtung oder einer Schirmbilduntersuchung zu unterziehen; ebenso sind Stellvertreter beim erstmaligen Schulantritt und nachher periodisch alle drei Jahre entsprechend zu untersuchen; e. mitzuwirken, wenn es sich um die Befreiung einzelner Schüler von Unterrichtsfächern oder um die Einweisung in Ferienkolonien und Erholungsheime handelt. Über die Einweisung in Hilfsklassen oder Anstalten ist die diesbezügliche Verordnung massgebend. Auf eine enge Zusammenarbeit zwischen Schularzt und Schulpsychologe ist besonders zu achten; f. die Lehrer und Schulbehörden in Fragen der Schulgesundheitspflege zu beraten. Der Schularzt ist, sofern Fragen der Schulgesundheitspflege behandelt werden, zu den Sitzungen des Schulrates beizuziehen. <a id="art-2"></a>
+## 1. Allgemeine Bestimmungen
 
-## IV B/11/1
+### Art. 1 Geltungsbereich <a id="art-1"></a>
 
-### Weitere Vorschriften
+<sup>1</sup> Diese Verordnung regelt die Gesundheitspflege und die Zahnpflege für schulpflichtige Kinder und Jugendliche (Lernende).
 
-#### Art. 3 1 Bei der Anfangs-, Zwischen- und Schlussuntersuchung hat der Schularzt sein Augenmerk auf die Sinnes- und Sprachgebrechen, auf die Rückständigkeit in der körperlichen und geistigen Entwicklung sowie auf Krankheiten und Krankheitsanlagen zu richten. Sehschwache Schüler sind dem Augenarzt zuzuweisen. 2 Der Schularzt veranlasst, dass kranke Kinder, deren Anwesenheit in der Schule für die Mitschüler eine Gefahr bedeutet, bis zur Heilung vom Schulbesuch ausgeschlossen werden. 3 Zur Bekämpfung von Infektionskrankheiten, insbesondere Epidemien, soll der Schularzt dem zuständigen Schulrat die notwendigen Massnahmen vorschlagen. Entsprechende Massnahmen können auch vom Regierungsrat angeordnet werden. 4 Schulärztliche Untersuchungen dürfen während der Unterrichtszeit vorgenommen werden, doch soll der Unterricht möglichst wenig gestört werden. <a id="art-3"></a>
+### Art. 2 Zweck <a id="art-2"></a>
 
-### Administratives
+<sup>1</sup> Die Gesundheitspflege bezweckt die Erhaltung und Förderung der körperlichen und seelischen Gesundheit und insbesondere der Sinnesorgane.
 
-#### Art. 4 1 Der Schularzt hat die bei den Untersuchungen gemachten Feststellungen für jeden Schüler im persönlichen Gesundheitsbüchlein einzutragen. Dieses ist den Eltern vom Zivilstandsbeamten bei der Geburt zusammen mit dem Familienbüchlein abzugeben. Die Eltern haben das Gesundheitsbüchlein aufzubewahren. 2 Feststellungen von Gebrechen und Krankheiten sind vom Schularzt durch Formulare den Eltern mitzuteilen und diese einzuladen, Gebrechen nach Möglichkeit beheben und Krankheiten ärztlich behandeln zu lassen. <a id="art-4"></a>
+<sup>2</sup> Die Zahnpflege bezweckt die Erhaltung einer gesunden Mundhöhle durch Prophylaxe und Reihenuntersuchung.
 
-### Pflichten des Lehrers
+## 2. Organe und Aufgaben
 
-#### Art. 5 1 Die Lehrer sind verpflichtet, die Bestrebungen und Anordnungen der Schulärzte zu unterstützen. Sie erteilen je nach der Schulstufe passenden Unterricht über Gesundheitspflege und beobachten die Schüler auf ihren Gesundheitszustand. Auffällige Erscheinungen melden sie dem Schularzt. Sie führen ein tägliches Haltungsturnen durch. 2 Der Lehrer hat seine Aufmerksamkeit besonders auf folgende Punkte zu richten: Das Wachstum, den Ernährungszustand, die Haltung und Bewegung, das Gehör und die Sehkraft, die Reinlichkeit des Kindes; ferner sind Absenzen und Krankheiten, Ermüdbarkeit und Ausdauer, körperliche und geistige Leistungsfähigkeit, das seelische Verhalten, die Stimmungen und das moralische Verhalten zu beobachten. <a id="art-5"></a>
+### Art. 3 Departement Finanzen und Gesundheit <a id="art-3"></a>
 
-## IV B/11/1
+<sup>1</sup> Das Departement Finanzen und Gesundheit (Departement) legt die Untersuchungs-, Impf- und Prophylaxeprogramme der Gesundheitspflege und der Zahnpflege während der obligatorischen Schulzeit fest und erlässt Weisungen über den Vollzug. Es hört vorangehend die ausführenden Organe sowie interessierte kantonale Organisationen an.
 
-## 3 Der Lehrer hat die Gelegenheit wahrzunehmen, sich über die familiären Verhältnisse, in denen ein Kind aufwächst, zu orientieren.
+### Art. 4 Schulbehörde <a id="art-4"></a>
 
-### Entschädigung des Schularztes
+<sup>1</sup> Die zuständige Schulbehörde ernennt zur selbstständigen Berufsausübung im Kanton zugelassene Haus- oder Kinderärztinnen und -ärzte zu Schulärztinnen oder Schulärzten und zugelassene Zahnärztinnen oder -ärzte zu Schulzahnärztinnen oder Schulzahnärzten.
 
-#### Art. 6 Die Schulärzte werden nach einem vom Regierungsrat zu erlassenden Tarif entschädigt. Die Medizinische Gesellschaft ist vor Erlass des Tarifes anzuhören. <a id="art-6"></a>
+<sup>2</sup> Sie meldet die Ernannten dem Departement.
 
-### Kosten
+### Art. 5 Kantonsärztin oder Kantonsarzt <a id="art-5"></a>
 
-#### Art. 7* Die Kosten des schulärztlichen Dienstes werden von den Schulgemeinden getragen. Der Kanton bezahlt daran gemäss <a id="art-7"></a>
+<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt
 
-#### Artikel 140 Buchstabe f des Schulgesetzes[^art_140-1] einen Beitrag von <a id="art-140"></a>
+- a. sorgt für die Koordination der Leistungen der Gesundheitspflege;
+- b. ist Ansprechperson gegenüber der Genossenschaft für die Leistungen der Zahnpflege;
+- c. berät Schulbehörden sowie Schulärztinnen und Schulärzte in der Gesundheitsförderung, Prävention und Gesundheitserziehung;
+- d. wertet die gemäss Artikel 13 zu verfassenden Tätigkeitsberichte und erhobenen Daten der Organe aus.
 
-[^art_140-1]: GS IV B/1/3; Bildungsgesetz vom 6. Mai 2001: Art. 111 Abs. 2 Bst. b
+### Art. 6 Schulärztinnen und -ärzte; Schulzahnärztinnen und -ärzte <a id="art-6"></a>
 
-## 50 Prozent.
+<sup>1</sup> Die Schulärztinnen oder -ärzte führen die gesundheitspflegerischen Leistungen durch.
 
-### Aufsicht
+<sup>2</sup> Sie beraten Schulen, Lehrpersonen, Erziehungsberechtigte sowie Lernende in Fragen der Gesundheitsförderung, Prävention und Gesundheitserziehung, wirken bei Bedarf an entsprechenden Veranstaltungen und Projekten mit und pflegen die Zusammenarbeit mit Erziehungsberechtigten, Lehrpersonen, Ärztinnen oder Ärzten, Schulpsychologinnen oder Schulpsychologen und den zuständigen Stellen der kantonalen Verwaltung.
 
-#### Art. 8 Die Schulärzte stehen unter der Aufsicht des zuständigen Schulrates. Bei Meinungsverschiedenheiten entscheidet das Departement, das nötigenfalls Fachleute beiziehen kann. <a id="art-8"></a>
+<sup>3</sup> Sie nehmen an Fortbildungsveranstaltungen teil.
 
-### Rechtsschutz
+<sup>4</sup> Die Schulzahnärztinnen oder -ärzte führen den Untersuchungsteil der zahnpflegerischen Leistungen durch.
 
-#### Art. 8<sup>a</sup> Der Rechtsschutz richtet sich nach Artikel 151 des Schulgesetzes[^art_8-1]. <a id="art-8a"></a>
+### Art. 7 Genossenschaft Schulzahnklinik <a id="art-7"></a>
 
-[^art_8-1]: Bildungsgesetz: Art. 114
+<sup>1</sup> Die Genossenschaft Schulzahnklinik ist die Ansprechpartnerin des Kantons in Fragen der Zahnpflege und führt die Prophylaxe durch.
 
-### Inkrafttreten
+## 3. Gesundheitspflege
 
-#### Art. 9 Diese Verordnung tritt auf Beginn des Schuljahres 1973/74 in Kraft. Diejenige vom 29. April 1964[^art_9-1] wird ausser Kraft gesetzt. <a id="art-9"></a>
+### Art. 8 Schulärztliche Untersuchungen <a id="art-8"></a>
 
-[^art_9-1]: N 28 1815 7.5.2006–30/31
+<sup>1</sup> Die Lernenden werden während der Dauer der obligatorischen Schulpflicht gemäss den geltenden Richtlinien der Gesellschaft für Pädiatrie untersucht.
+
+<sup>2</sup> Abklärungsbedürftige Befunde sind den Erziehungsberechtigten mit Empfehlungen für das weitere Vorgehen mitzuteilen.
+
+<sup>3</sup> Die Erziehungsberechtigen können die Untersuchungen auf ihre Kosten bei einer Ärztin oder einem Arzt ihrer Wahl durchführen lassen. Die Schule orientiert die Erziehungsberechtigten über diese Möglichkeit. Wer davon Gebrauch macht, hat dies unter Angabe der selber gewählten Arztperson der Schulärztin oder dem Schularzt mitzuteilen und die Durchführung der Untersuchung zu bestätigen.
+
+### Art. 9 Impfungen <a id="art-9"></a>
+
+<sup>1</sup> Die untersuchende Ärztin oder der untersuchende Arzt führt Impfungen gemäss dem eidgenössischen Impfplan durch.
+
+<sup>2</sup> Vor Durchführung der Impfungen werden die Erziehungsberechtigten um die Zustimmung angefragt, ebenso die Lernenden, wenn ihre Urteilsfähigkeit zu vermuten ist. Sind sich Erziehungsberechtigte und Lernende nicht einig, ist die Meinung der Lernenden massgebend, wenn sich die Urteilsfähigkeit bestätigt.
+
+## 4. Zahnpflege
+
+### Art. 10 Prophylaxe <a id="art-10"></a>
+
+<sup>1</sup> Die Prophylaxe umfasst insbesondere
+
+- a. die Abgabe von Empfehlungen an die Lernenden sowie die Erziehungsberechtigten über Ernährung, Mundhygiene und Fluoridprophylaxe sowie
+- b. das regelmässige Üben der Zahnreinigung.
+
+### Art. 11 Zahnärztliche Untersuchungen <a id="art-11"></a>
+
+<sup>1</sup> Die Lernenden werden auf den Zustand ihrer Mundhöhle untersucht.
+
+<sup>2</sup> Artikel 8 Absatz 3 gilt sinngemäss.
+
+## 5. Ankündigung, Durchführung und Berichterstattung
+
+### Art. 12 Ankündigung und Durchführung <a id="art-12"></a>
+
+<sup>1</sup> Die Durchführung von Leistungen der Gesundheitspflege oder der Zahnpflege wird der Schule spätestens zwei Monate im Voraus angekündigt.
+
+<sup>2</sup> Die Schulärzte- sowie die Schulzahnärzteschaft und die Schule sorgen gemeinsam für Organisation und Durchführung der Gesundheitspflege und Zahnpflege.
+
+<sup>3</sup> Sie erfolgt während den Schulstunden.
+
+### Art. 13 Dokumentation und Berichterstattung <a id="art-13"></a>
+
+<sup>1</sup> Die Organe der Gesundheitspflege sowie der Zahnpflege dokumentieren die von ihnen erbrachten Leistungen und erstatten dem Departement Bericht über ihre Tätigkeit.
+
+## 6. Kostentragung und Vergütung
+
+### Art. 14 Kostentragung <a id="art-14"></a>
+
+<sup>1</sup> Der Kanton trägt die Kosten für die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen von Artikel 8 Absatz 3.
+
+### Art. 15 Vergütung <a id="art-15"></a>
+
+<sup>1</sup> Die Vergütung für Impfungen richtet sich nach der Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung.
+
+<sup>2</sup> Für die Vergütung der Leistungen gemäss den Artikeln 8, 10 und 11 erlässt das Departement eine Tarifliste; sie wird dem Regierungsrat zur Genehmigung unterbreitet.
+
+## 7. Schlussbestimmungen
+
+### Art. 16 Aufhebung bisherigen Rechts <a id="art-16"></a>
+
+<sup>1</sup> Die Verordnung vom 20. Dezember 1972 über die Schulgesundheitspflege, der Beschluss vom 23. Dezember 2003 über die Entschädigung der Schulärzte, die Verordnung vom 10. November 2004 über die Schulzahnpflege und der Beschluss vom 17. Dezember 2002 über den Schulzahnpflegetarif werden aufgehoben.
+
+### Art. 17 Inkrafttreten <a id="art-17"></a>
+
+<sup>1</sup> Diese Verordnung tritt am 1. August 2012 in Kraft.
+
+SBE XII/4 312
