@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [422.231](422.231%20Verordnung%20%C3%BCber%20die%20Berufsfachschule%20Gesundheit%20und%20Soziales%20Brugg%20und%20die%20H%C3%B6here%E2%80%A6%20%28V%20BFGS%20und%20HFGS%29.md) | Verordnung über die Berufsfachschule Gesundheit und Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau | V BFGS und HFGS | 2008-01-01 | 2012-08-01 |
 | [422.241](422.241%20Verordnung%20%C3%BCber%20die%20Schweizerische%20Bauschule%20Aarau%20%28SBA%29.md) | Verordnung über die Schweizerische Bauschule Aarau | SBA | 2008-01-01 | 2010-11-01 |
 | [422.251](422.251%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20an%20Berufsmittelschulen%20%28V%20Berufsmaturit%C3%A4t%20BMS%29.md) | Verordnung über die Berufsmaturität an Berufsmittelschulen | V Berufsmaturität BMS | 2008-01-01 | 2010-08-01 |
+| [422.617](422.617%20Verordnung%20%C3%BCber%20das%20Landwirtschaftliche%20Zentrum%20Liebegg%20%28LZLV%29.md) | Verordnung über das Landwirtschaftliche Zentrum Liebegg | LZLV | 2012-08-01 | 2012-08-01 ([AG 2012/4-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/386/pdf_file)) |
