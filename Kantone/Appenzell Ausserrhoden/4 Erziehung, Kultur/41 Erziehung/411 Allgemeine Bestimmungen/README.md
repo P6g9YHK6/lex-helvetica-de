@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,8 @@
 | [411.10.1](411.10.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2011-01-01 | 2011-01-01 |
 | [411.11](411.11%20Verordnung%20zu%20den%20Disziplinarmassnahmen%20%28Disziplinarverordnung%29.md) | Verordnung zu den Disziplinarmassnahmen | Disziplinarverordnung | 2003-08-01 | 2003-08-01 |
 | [411.12](411.12%20Verordnung%20zu%20den%20F%C3%B6rderangeboten%20in%20den%20Gemeinden.md) | Verordnung zu den Förderangeboten in den Gemeinden |  | 2003-08-01 | 2003-08-01 |
+| [411.13](411.13%20Weisungen%20zu%20Aufgaben%20und%20Anstellung%20der%20Schulleitungen%E2%80%A6%20%28Weisungen%20Schulleitung%20Volksschule%29.md) | Weisungen zu Aufgaben und Anstellung der Schulleitungen der Volksschulen | Weisungen Schulleitung Volksschule | 2012-08-01 | 2012-08-01 |
+| [411.14](411.14%20Weisungen%20zur%20Organisation%20der%20Sekundarstufe%20I.md) | Weisungen zur Organisation der Sekundarstufe I |  | 2012-08-01 | 2012-08-01 |
 | [411.2](411.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-12-06 | 1971-12-10 |
 | [411.3](411.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 2005-06-16 | 2008-01-01 |
 | [411.5](411.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Interkantonale%20Universit%C3%A4tsvereinbarung%2C%20IUV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
