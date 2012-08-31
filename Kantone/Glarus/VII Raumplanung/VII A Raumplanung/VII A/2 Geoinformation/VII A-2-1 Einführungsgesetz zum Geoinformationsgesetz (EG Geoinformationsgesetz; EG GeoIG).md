@@ -4,134 +4,121 @@ nr: "VII A/2/1"
 title: "Einführungsgesetz zum Geoinformationsgesetz"
 short: "EG Geoinformationsgesetz; EG GeoIG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.1"
-version_date: "2011-10-01"
+version_date: "2012-09-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2011-10-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
-
-# VII A/2/1
-
-1995
-
-## Einführungsgesetz zum Geoinformationsgesetz
+# Einführungsgesetz zum Geoinformationsgesetz
 
 (EG Geoinformationsgesetz; EG GeoIG)
 
+Vom 02.05.2010 (Stand 01.09.2012)
+
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
-## I. Allgemeine Bestimmungen
+## 1. Allgemeine Bestimmungen
 
-### Art. 1 <a id="art-1"></a>
-
-Gegenstand und Zweck
+### Art. 1 Gegenstand und Zweck <a id="art-1"></a>
 
 <sup>1</sup> Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung im Bereich der Geoinformation und die Erhebung, Haltung und Nutzung von Geodaten über das Gebiet des Kantons Glarus.
 
 <sup>2</sup> Es schafft die Voraussetzungen für eine kantonale Geodateninfrastruktur.
 
-### Art. 2 <a id="art-2"></a>
+### Art. 2 Geltungsbereich <a id="art-2"></a>
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz gilt für
 
-<sup>1</sup> Dieses Gesetz gilt für a. Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons, b. Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden, soweit solche durch den Regierungsrat oder die Gemeinden gemäss den Artikeln 4 und 5 dieses Gesetzes bezeichnet wurden.
+- a. Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons,
+- b. Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden,
 
 <sup>2</sup> Die Bestimmungen für die Geobasisdaten nach diesem Gesetz gelten auch für die Geobasisdaten des Bundesrechts, sofern das Bundesrecht oder das übrige kantonale und kommunale Recht keine abweichenden Bestimmungen enthält.
 
-### Art. 3 <a id="art-3"></a>
+### Art. 3 Begriffe <a id="art-3"></a>
 
-Begriffe
+<sup>1</sup> In diesem Gesetz bedeuten:
 
-<sup>1</sup> In diesem Gesetz bedeuten: a. Geodaten: raumbezogene Daten, die mit einem bestimmten Zeitbezug die Ausdehnung und die Eigenschaften bestimmter Räume und Objekte beschreiben, insbesondere deren Lage, Beschaffenheit, Nutzung und Rechtsverhältnisse; b. Geoinformationen: raumbezogene Informationen, die durch die Verknüpfung von Geodaten gewonnen werden; c. Geobasisdaten: Geodaten, die auf einem rechtsetzenden Erlass des Bundes, des Kantons oder einer Gemeinde beruhen; d. Geometadaten: formale Beschreibungen der Merkmale von Geodaten, beispielsweise von Herkunft, Inhalt, Struktur, Gültigkeit, Aktualität, Genauigkeit, Nutzungsrechten, Zugriffsmöglichkeiten oder Bearbeitungsmethoden;
-
-## VII A/2/1
-
-e. Datenherren (Datenherrschaft): die für die einzelnen Datensätze verantwortlichen kantonalen und kommunalen Verwaltungsbehörden; f. kantonale Geodateninfrastruktur: technische Infrastruktur sowie finan - zielle, rechtliche, administrative und organisatorische Festlegungen, die der Umsetzung, Anwendung und dem Vollzug der Bestimmungen im Bereich Geoinformation dienen; g. Raumdatenpool: zentrale Sammlung von Geodaten und Geoinformationen des Kantonsgebietes.
+- a. Geodaten: raumbezogene Daten, die mit einem bestimmten Zeitbezug die Ausdehnung und die Eigenschaften bestimmter Räume und Objekte beschreiben, insbesondere deren Lage, Beschaffenheit, Nutzung und Rechtsverhältnisse;
+- b. Geoinformationen: raumbezogene Informationen, die durch die Verknüpfung von Geodaten gewonnen werden;
+- c. Geobasisdaten: Geodaten, die auf einem rechtsetzenden Erlass des Bundes, des Kantons oder einer Gemeinde beruhen;
+- d. Geometadaten: formale Beschreibungen der Merkmale von Geodaten, beispielsweise von Herkunft, Inhalt, Struktur, Gültigkeit, Aktualität, Genauigkeit, Nutzungsrechten, Zugriffsmöglichkeiten oder Bearbeitungsmethoden;
+- e. Datenherren (Datenherrschaft): die für die einzelnen Datensätze verantwortlichen kantonalen und kommunalen Verwaltungsbehörden;
+- f. kantonale Geodateninfrastruktur: technische Infrastruktur sowie finanzielle, rechtliche, administrative und organisatorische Festlegungen, die der Umsetzung, Anwendung und dem Vollzug der Bestimmungen im Bereich Geoinformation dienen;
+- g. Raumdatenpool: zentrale Sammlung von Geodaten und Geoinformationen des Kantonsgebietes.
 
 <sup>2</sup> Im Weiteren gelten die Begriffsbestimmungen gemäss Artikel 3 Absatz 1 des Bundesgesetzes vom 5. Oktober 2007 über Geoinformation (GeoIG) und Artikel 2 der Verordnung vom 21. Mai 2008 über Geoinformation (GeoIV) sinngemäss.
 
-## II. Grundsätze
+## 2. Grundsätze
 
-## 1. Geodaten und Geometadaten
+## 2.1. Geodaten und Geometadaten
 
-### Art. 4 <a id="art-4"></a>
+### Art. 4 Geobasisdaten des kantonalen Rechts, andere Geodaten des Kantons <a id="art-4"></a>
 
-Geobasisdaten des kantonalen Rechts, andere Geodaten des Kantons
+<sup>1</sup> Der Regierungsrat
 
-<sup>1</sup> Der Regierungsrat a. legt die Geobasisdaten des kantonalen Rechts fest und bezeichnet ihre jeweilige Zugangsberechtigung; b. legt andere Geodaten des Kantons, die durch elektronischen Zugriff zugänglich sind, fest und bezeichnet ihre jeweilige Zugangsberechtigung.
+- a. legt die Geobasisdaten des kantonalen Rechts fest und bezeichnet ihre jeweilige Zugangsberechtigung;
+- b. legt andere Geodaten des Kantons, die durch elektronischen Zugriff zugänglich sind, fest und bezeichnet ihre jeweilige Zugangsberechtigung.
 
 <sup>2</sup> Er erlässt Vorschriften über die qualitativen und technischen Anforderungen.
 
-### Art. 5 <a id="art-5"></a>
+### Art. 5 Geobasisdaten des kommunalen Rechts, andere Geodaten der Gemeinden <a id="art-5"></a>
 
-Geobasisdaten des kommunalen Rechts, andere Geodaten der Gemeinden
+<sup>1</sup> Die Gemeinden
 
-Die Gemeinden a. legen die Geobasisdaten des kommunalen Rechts fest und bezeichnen ihre jeweilige Zugangsberechtigung; b. legen andere Geodaten der Gemeinde, die durch elektronischen Zugriff zugänglich sind, fest und bezeichnen ihre jeweilige Zugangsberechtigung.
+- a. legen die Geobasisdaten des kommunalen Rechts fest und bezeichnen ihre jeweilige Zugangsberechtigung;
+- b. legen andere Geodaten der Gemeinde, die durch elektronischen Zugriff zugänglich sind, fest und bezeichnen ihre jeweilige Zugangsberechtigung.
 
-### Art. 6 <a id="art-6"></a>
-
-Geometadaten
+### Art. 6 Geometadaten <a id="art-6"></a>
 
 <sup>1</sup> Zu den Geobasisdaten des kantonalen und kommunalen Rechts und den anderen Geodaten des Kantons und der Gemeinden müssen Geometadaten geführt werden.
 
 <sup>2</sup> Zuständig für die Erhebung und Nachführung der Geometadaten ist die kantonale bzw. kommunale Verwaltungsbehörde, die für die Erhebung und Nachführung der entsprechenden Geodaten zuständig ist.
 
-## VII A/2/1
+## 2.2. Erheben, Nachführen und Verwalten
 
-## 2. Erheben, Nachführen und Verwalten
-
-### Art. 7 <a id="art-7"></a>
-
-Zuständigkeit
+### Art. 7 Zuständigkeit <a id="art-7"></a>
 
 <sup>1</sup> Die Gesetzgebung bezeichnet die Verwaltungsbehörden, die für das Erheben, Nachführen und Verwalten der Geobasisdaten zuständig sind.
 
 <sup>2</sup> Fehlen entsprechende Vorschriften, so liegt die Zuständigkeit bei der Verwaltungsbehörde des Kantons oder der Gemeinde, die für den Sachbereich zuständig ist, auf den sich die Geobasisdaten beziehen.
 
-### Art. 8 <a id="art-8"></a>
-
-Gewährleistung der Verfügbarkeit
+### Art. 8 Gewährleistung der Verfügbarkeit <a id="art-8"></a>
 
 <sup>1</sup> Die für das Erheben, Nachführen und Verwalten zuständigen Verwaltungsbehörden gewährleisten die nachhaltige Verfügbarkeit der Geobasisdaten.
 
 <sup>2</sup> Der Regierungsrat regelt die Archivierung und die Historisierung der Geobasisdaten, die unter dieses Gesetz fallen.
 
-## 3. Zugang und Nutzung
+## 2.3. Zugang und Nutzung
 
-### Art. 9 <a id="art-9"></a>
+### Art. 9 Grundsatz <a id="art-9"></a>
 
-Grundsatz
+<sup>1</sup> Geobasisdaten des kantonalen Rechts sind öffentlich zugänglich und können von jeder Person genutzt werden, sofern das übrige kantonale Recht keine abweichenden Bestimmungen enthält und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
 
-Geobasisdaten des kantonalen Rechts sind öffentlich zugänglich und können von jeder Person genutzt werden, sofern das übrige kantonale Recht keine abweichenden Bestimmungen enthält und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
-
-### Art. 10 <a id="art-10"></a>
-
-Datenschutz
+### Art. 10 Datenschutz <a id="art-10"></a>
 
 <sup>1</sup> Soweit dieses Gesetz keine abweichenden Regelungen enthält, gelten die Vorgaben der Datenschutzgesetzgebung[^art_10-1].
 
 <sup>2</sup> Auch die Nutzerinnen und Nutzer sind im Zusammenhang mit der Nutzung der Geodaten zur Einhaltung dieser Vorschriften verpflichtet.
 
-[^art_10-1]: GS I F 1.7. 2010–35
+[^art_10-1]: GS [I F](https://gesetze.gl.ch/data/I-F/de)
 
-### Art. 11 <a id="art-11"></a>
-
-Nutzung
+### Art. 11 Nutzung <a id="art-11"></a>
 
 <sup>1</sup> Der Datenbezug erfolgt über die durch den Regierungsrat bezeichnete Stelle.
 
 <sup>2</sup> Die für das Erheben, Nachführen und Verwalten der Geobasisdaten zuständigen Verwaltungsbehörden können den Zugang zu Geobasisdaten des kantonalen Rechts sowie die Nutzung und Weitergabe von einer Einwilligung abhängig machen. Die Einwilligung wird erteilt durch Verfügung, Vertrag oder organisatorische/technische Zugangskontrollen.
 
-## VII A/2/1
+<sup>3</sup> Der Regierungsrat erlässt nähere Vorschriften über:
 
-<sup>3</sup> Der Regierungsrat erlässt nähere Vorschriften über: a. die zulässige Nutzung und Weitergabe; b. das Verfahren zur Gewährung von Zugang und Nutzung; c. die Pflichten der Nutzerinnen und Nutzer, namentlich hinsichtlich des Zugangs und des Datenschutzes bei der Nutzung und Weitergabe der Daten; d. das Anbringen von Quellenangaben und Warnhinweisen; e. die Ausnahmen vom Erfordernis der Einwilligung.
+- a. die zulässige Nutzung und Weitergabe;
+- b. das Verfahren zur Gewährung von Zugang und Nutzung;
+- c. die Pflichten der Nutzerinnen und Nutzer, namentlich hinsichtlich des Zugangs und des Datenschutzes bei der Nutzung und Weitergabe der Daten;
+- d. das Anbringen von Quellenangaben und Warnhinweisen;
+- e. die Ausnahmen vom Erfordernis der Einwilligung.
 
-### Art. 12 <a id="art-12"></a>
-
-Geodienste
+### Art. 12 Geodienste <a id="art-12"></a>
 
 <sup>1</sup> Der Regierungsrat kann die Geodienste von kantonalem Interesse bestimmen und deren Mindestbestand festlegen.
 
@@ -141,15 +128,11 @@ Geodienste
 
 <sup>4</sup> Er kann vorschreiben, dass bestimmte Geodaten des kantonalen Rechts allein oder in Verbindung mit anderen Daten im Abrufverfahren oder auf andere Weise in elektronischer Form zugänglich gemacht werden.
 
-### Art. 13 <a id="art-13"></a>
+### Art. 13 Austausch unter Behörden <a id="art-13"></a>
 
-Austausch unter Behörden
+<sup>1</sup> Die Behörden des Kantons und der Gemeinden gewähren sich gegenseitig kostenlosen und direkten Zugang zu Geodaten.
 
-Die Behörden des Kantons und der Gemeinden gewähren sich gegenseitig kostenlosen und direkten Zugang zu Geodaten.
-
-### Art. 14 <a id="art-14"></a>
-
-Gebühren
+### Art. 14 Gebühren <a id="art-14"></a>
 
 <sup>1</sup> Für den Zugang, die Abgabe und die Nutzung von Geodaten des Kantons oder der Gemeinden sowie für die Nutzung von Geodiensten können Gebühren erhoben werden.
 
@@ -163,9 +146,7 @@ Gebühren
 
 <sup>6</sup> Der Regierungsrat regelt die Einzelheiten.
 
-## VII A/2/1
-
-## III. Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
+## 3. Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 
 ### Art. 15 <a id="art-15"></a>
 
@@ -175,23 +156,30 @@ Gebühren
 
 <sup>3</sup> Er regelt insbesondere die Funktion als kantonales Publikationsorgan, die Organisation des Katasters, die Gebührenerhebung, die Abgabe von beglaubigten Auszügen, den Datenaustausch zwischen Verwaltungsbehörden, Dritten und der Führung des Katasters verantwortlichen Stelle sowie die Art des elektronischen Zugangs für Benutzer.
 
-## IV. Amtliche Vermessung
+## 4. Amtliche Vermessung
 
-### Art. 16 <a id="art-16"></a>
+### Art. 16 Zuständigkeiten amtliche Vermessung <a id="art-16"></a>
 
-Zuständigkeiten amtliche Vermessung
+<sup>1</sup> Dem Regierungsrat obliegt die Oberaufsicht über die amtliche Vermessung. Er ist zuständig für:
 
-<sup>1</sup> Dem Regierungsrat obliegt die Oberaufsicht über die amtliche Vermessung. Er ist zuständig für: a. die Festlegung der mehrjährigen Programmvereinbarungen; b. die Genehmigung und Rechtskräftigerklärung der Bestandteile der amtlichen Vermessung; c. die Genehmigung von Bereinigung und Festlegung von Kantons- und Gemeindegrenzen; d. die Wahl der Nomenklaturkommission und die Festlegung ihrer Aufgaben; e. das Abschliessen von öffentlich-rechtlichen Verträgen auf dem Gebiet der amtlichen Vermessung mit dem Bund, anderen Kantonen und Dritten sowie von Werk- und Nachführungsverträgen; f. die Bezeichnung der kantonalen Fachstelle für Vermessung und ihrer Aufgaben; g. die Bezeichnung der Vermessungsaufsicht; er kann entsprechende Vereinbarungen mit anderen Kantonen oder dem Bund abschliessen; h. die Bezeichnung der zuständigen Stelle für die Abgabe und die Beglaubigung von Auszügen aus der amtlichen Vermessung; i. die Festlegung des Zeitpunktes für den Wechsel der Referenzdaten auf den neuen Referenzrahmen des Bundes; k. die Benennung der für die Meldung der Befliegungen für Luftbilder der amtlichen Vermessung zuständigen kantonalen Verwaltungsbehörden; l. den Erlass von weiteren notwendigen Ausführungsbestimmungen.
+- a. die Festlegung der mehrjährigen Programmvereinbarungen;
+- b. die Genehmigung und Rechtskräftigerklärung der Bestandteile der amtlichen Vermessung;
+- c. die Genehmigung von Bereinigung und Festlegung von Kantons- und Gemeindegrenzen;
+- d. die Wahl der Nomenklaturkommission und die Festlegung ihrer Aufgaben;
+- e. das Abschliessen von öffentlich-rechtlichen Verträgen auf dem Gebiet der amtlichen Vermessung mit dem Bund, anderen Kantonen und Dritten sowie von Werk- und Nachführungsverträgen;
+- f. die Bezeichnung der kantonalen Fachstelle für Vermessung und ihrer Aufgaben;
+- g. die Bezeichnung der Vermessungsaufsicht; er kann entsprechende Vereinbarungen mit anderen Kantonen oder dem Bund abschliessen;
+- h. die Bezeichnung der zuständigen Stelle für die Abgabe und die Beglaubigung von Auszügen aus der amtlichen Vermessung;
+- i. die Festlegung des Zeitpunktes für den Wechsel der Referenzdaten auf den neuen Referenzrahmen des Bundes;
+- k. die Benennung der für die Meldung der Befliegungen für Luftbilder der amtlichen Vermessung zuständigen kantonalen Verwaltungsbehörden;
+- l. den Erlass von weiteren notwendigen Ausführungsbestimmungen.
 
-<sup>2</sup> Das zuständige Departement hat die Aufsicht über die amtliche Vermessung. Es ist insbesondere zuständig für: a. den Abschluss von Detailvereinbarungen mit dem Bund in Ausführung der Programmvereinbarungen;
+<sup>2</sup> Das zuständige Departement hat die Aufsicht über die amtliche Vermessung. Es ist insbesondere zuständig für:
 
-## VII A/2/1
+- a. den Abschluss von Detailvereinbarungen mit dem Bund in Ausführung der Programmvereinbarungen;
+- b. den Erlass von technischen und administrativen Weisungen im Bereich der amtlichen Vermessung.
 
-b. den Erlass von technischen und administrativen Weisungen im Bereich der amtlichen Vermessung.
-
-### Art. 17 <a id="art-17"></a>
-
-Finanzierung der amtlichen Vermessung
+### Art. 17 Finanzierung der amtlichen Vermessung <a id="art-17"></a>
 
 <sup>1</sup> Die Kosten der amtlichen Vermessung, soweit diese nicht vom Bund getragen werden, sowie die Nachführungskosten im öffentlichen Interesse übernimmt der Kanton.
 
@@ -199,19 +187,15 @@ Finanzierung der amtlichen Vermessung
 
 <sup>3</sup> Im Streitfall entscheidet die für die amtliche Vermessung zuständige kantonale Verwaltungsbehörde.
 
-## V. Organisation
+## 5. Organisation
 
-### Art. 18 <a id="art-18"></a>
-
-Kantonale Geodateninfrastruktur
+### Art. 18 Kantonale Geodateninfrastruktur <a id="art-18"></a>
 
 <sup>1</sup> Die Fachstelle Geoinformation koordiniert die kantonale Geodateninfrastruktur. Sie sorgt für die Qualitätssicherung nach nutzungsorientierten Kriterien und für die Sicherheit der Daten.
 
 <sup>2</sup> Die kantonale Geodateninfrastruktur ist technisch und organisatorisch so auszugestalten, dass sie mit weiteren Informationssystemen verknüpft werden kann und ein direkter Datenaustausch möglich ist. Sie ist nach wirtschaftlichen Kriterien zu führen.
 
-### Art. 19 <a id="art-19"></a>
-
-Raumdatenpool
+### Art. 19 Raumdatenpool <a id="art-19"></a>
 
 <sup>1</sup> Der Kanton kann sich an einem Raumdatenpool beteiligen, selber einen Raumdatenpool betreiben oder zu diesem Zweck eine privat- oder öffentlich-rechtliche Trägerschaft errichten.
 
@@ -223,45 +207,41 @@ Raumdatenpool
 
 <sup>5</sup> Der Regierungsrat regelt die Einzelheiten.
 
-### Art. 20 <a id="art-20"></a>
-
-Regierungsrat
+### Art. 20 Regierungsrat <a id="art-20"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt im Rahmen des vorliegenden Gesetzes oder zum Vollzug des Bundesrechts die weiteren erforderlichen Bestimmungen.
 
-## VII A/2/1
-
 <sup>2</sup> Er bezeichnet insbesondere die zuständigen kantonalen Behörden, soweit die Zuständigkeiten in diesem Gesetz nicht ausdrücklich geregelt sind.
 
-### Art. 21 <a id="art-21"></a>
-
-Zuständiges Departement
+### Art. 21 Zuständiges Departement <a id="art-21"></a>
 
 <sup>1</sup> Das zuständige Departement erlässt technische und administrative Weisungen auf dem Gebiet der Geoinformation und legt die Minimalanforderungen an die Geodaten nach diesem Gesetz fest.
 
 <sup>2</sup> Es hat die Aufsicht über die Erhebung, Nachführung und Historisierung der raumbezogenen Daten.
 
-### Art. 22 <a id="art-22"></a>
+### Art. 22 Fachstelle Geoinformation <a id="art-22"></a>
 
-Fachstelle Geoinformation
+<sup>1</sup> Der Regierungsrat bezeichnet in der Verordnung eine Fachstelle für Geoinformation. Die Fachstelle hat folgende Aufgaben:
 
-<sup>1</sup> Der Regierungsrat bezeichnet in der Verordnung eine Fachstelle für Geo - information. Die Fachstelle hat folgende Aufgaben: a. sie leitet, koordiniert und überwacht die Arbeiten betreffend Geoinformation; b. sie sorgt für die koordinierte Beschaffung und Vermittlung raumbezogener Daten; c. sie sorgt für die Qualitätssicherung und die Sicherheit der Daten; d. sie koordiniert die Datenverwaltung und den Austausch raumbezogener Daten mit dem Bund, den Kantonen, den Gemeinden und Dritten; e. sie sorgt für die Bereitstellung der Darstellungs-, Download- und Geodienste; f. sie sorgt für die Archivierung und Historisierung der Geobasisdaten nach kantonalem Recht sowie der anderen kantonalen Geodaten; g. sie entscheidet, soweit keine andere Zuständigkeit festgelegt ist; h. sie unterstützt und berät die Verwaltungen von Kanton und Gemeinden sowie deren Anstalten; i. sie kann mit der Erfüllung der Aufgaben auch Dritte betrauen.
+- a. sie leitet, koordiniert und überwacht die Arbeiten betreffend Geoinformation;
+- b. sie sorgt für die koordinierte Beschaffung und Vermittlung raumbezogener Daten;
+- c. sie sorgt für die Qualitätssicherung und die Sicherheit der Daten;
+- d. sie koordiniert die Datenverwaltung und den Austausch raumbezogener Daten mit dem Bund, den Kantonen, den Gemeinden und Dritten;
+- e. sie sorgt für die Bereitstellung der Darstellungs-, Download- und Geodienste;
+- f. sie sorgt für die Archivierung und Historisierung der Geobasisdaten nach kantonalem Recht sowie der anderen kantonalen Geodaten;
+- g. sie entscheidet, soweit keine andere Zuständigkeit festgelegt ist;
+- h. sie unterstützt und berät die Verwaltungen von Kanton und Gemeinden sowie deren Anstalten;
+- i. sie kann mit der Erfüllung der Aufgaben auch Dritte betrauen.
 
 <sup>2</sup> Der Regierungsrat kann der Fachstelle in der Verordnung weitere Aufgaben zuweisen.
 
-### Art. 23 <a id="art-23"></a>
-
-Zuständige Stelle der Gemeinde
+### Art. 23 Zuständige Stelle der Gemeinde <a id="art-23"></a>
 
 <sup>1</sup> Die Gemeinde bezeichnet die verantwortlichen Stellen für die kommunalen Geodaten und regelt deren Aufgaben und Verantwortlichkeiten.
 
 <sup>2</sup> Soweit die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat.
 
-## VII A/2/1
-
-### Art. 24 <a id="art-24"></a>
-
-Zusammenarbeit Kanton und Gemeinden
+### Art. 24 Zusammenarbeit Kanton und Gemeinden <a id="art-24"></a>
 
 <sup>1</sup> Der Regierungsrat sorgt für die Abstimmung der kantonalen und kommunalen Bedürfnisse auf dem Gebiet der Geoinformation.
 
@@ -269,7 +249,7 @@ Zusammenarbeit Kanton und Gemeinden
 
 <sup>3</sup> Für operative Fragen setzt das zuständige Departement eine Fachgruppe mit Antragsrecht ein.
 
-## VI. Finanzierung
+## 6. Finanzierung
 
 ### Art. 25 <a id="art-25"></a>
 
@@ -281,33 +261,29 @@ Zusammenarbeit Kanton und Gemeinden
 
 <sup>4</sup> Die Kosten für den Betrieb des Raumdatenpools sowie die Sicherstellung des elektronischen Zugangs, insbesondere die notwendigen Darstellungs- und Download-Dienste, gehen zu Lasten der Fachstelle Geoinformation.
 
-## VII. Verfahren, Rechtsschutz
+## 7. Verfahren, Rechtsschutz
 
 ### Art. 26 <a id="art-26"></a>
 
-Soweit das Gesetz nichts anderes bestimmt, richten sich das Verfahren und der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz[^art_26-1].
+<sup>1</sup> Soweit das Gesetz nichts anderes bestimmt, richten sich das Verfahren und der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz[^art_26-1].
 
-[^art_26-1]: GS III G/1
+[^art_26-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
 
-## VIII. Straf- und Schlussbestimmungen
+## 8. Straf- und Schlussbestimmungen
 
-### Art. 27 <a id="art-27"></a>
+### Art. 27 Widerhandlungen <a id="art-27"></a>
 
-Widerhandlungen
+<sup>1</sup> Mit Busse bis zu 5000 Franken wird bestraft, wer:
 
-Mit Busse bis zu 5000 Franken wird bestraft, wer: a. sich oder Dritten widerrechtlich Zugang zu Geodaten gemäss Artikel 2 Absatz 1 verschafft, diese ohne Einwilligung nutzt oder weitergibt; b. Geodienste ohne Einwilligung nutzt; c. Vorschriften über die Nutzung, namentlich über die Quellenangabe, missachtet.
+- a. sich oder Dritten widerrechtlich Zugang zu Geodaten gemäss Artikel 2 Absatz 1 verschafft, diese ohne Einwilligung nutzt oder weitergibt;
+- b. Geodienste ohne Einwilligung nutzt;
+- c. Vorschriften über die Nutzung, namentlich über die Quellenangabe, missachtet.
 
-## VII A/2/1
+### Art. 28 Änderung bisherigen Rechts <a id="art-28"></a>
 
-### Art. 28 <a id="art-28"></a>
+<sup>1</sup> Artikel 252 Absatz 1 des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (EG ZGB) wird aufgehoben.
 
-Änderung bisherigen Rechts
-
-Artikel 252 Absatz 1 des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (EG ZGB) wird aufgehoben.
-
-### Art. 29 <a id="art-29"></a>
-
-Übergangsbestimmungen
+### Art. 29 Übergangsbestimmungen <a id="art-29"></a>
 
 <sup>1</sup> Bei Inkrafttreten dieses Gesetzes hängige Verfahren sind nach dem neuen Gesetz zu beurteilen.
 
@@ -315,12 +291,10 @@ Artikel 252 Absatz 1 des Gesetzes vom 7. Mai 1911 über die Einführung des Schw
 
 <sup>3</sup> Bis zur vollständigen Aktualisierung der amtlichen Vermessung im Standard AV93 in den Gemeinden erfolgt die Finanzierung der amtlichen Vermessung nach dem bisherigen Artikel 252 Absatz 1 EG ZGB.
 
-### Art. 30 <a id="art-30"></a>
+### Art. 30 Inkrafttreten <a id="art-30"></a>
 
-Inkrafttreten
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten des Gesetzes.[^art_30-1]
 
-Der Regierungsrat bestimmt das Inkrafttreten des Gesetzes.
+[^art_30-1]: 1. September 2012, B RR vom 21. August 2012 (bei Erstpublikation per 1. Oktober 2011 vorgesehen gewesen)
 
-Datum des Inkrafttretens: 1. Oktober 2011[^art_30-1]
-
-[^art_30-1]: Datum vorgesehen 1.7. 2010–35
+SBE XI/5 342
