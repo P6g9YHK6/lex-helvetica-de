@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [216.0](216.0%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20St.Gallen%20%28GPHSG%29.md) | Gesetz über die Pädagogische Hochschule St.Gallen | GPHSG | 2006-04-01 | 2012-04-24 |
-| [216.11](216.11%20Personalverordnung%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Personalverordnung der Pädagogischen Hochschule St.Gallen |  | 2003-08-01 | 2007-09-01 |
+| [216.11](216.11%20Personalverordnung%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Personalverordnung der Pädagogischen Hochschule St.Gallen |  | 2003-08-01 | 2012-09-01 |
 | [216.12](216.12%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Bewerberinnen%20und%20Bewerbern%20ohne%20eine%20gymnasiale%20Maturit%C3%A4t%E2%80%A6.md) | Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne eine gymnasiale Maturität zum Studium an der Pädagogischen Hochschule St.Gallen |  | 2002-08-01 | 2009-09-01 |
 | [216.13](216.13%20Geb%C3%BChrentarif%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Gebührentarif der Pädagogischen Hochschule St.Gallen |  | 2003-05-01 | 2007-09-01 |
 | [216.14](216.14%20Studienordnung%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Studienordnung der Pädagogischen Hochschule St.Gallen |  | 2007-09-01 | 2010-09-01 |
@@ -19,6 +19,8 @@
 | [216.23](216.23%20Reglement%20%C3%BCber%20die%20Zwischen-%20und%20Diplompr%C3%BCfungen%20f%C3%BCr%20Studierende%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Reglement über die Zwischen- und Diplomprüfungen für Studierende an der Pädagogischen Hochschule des Kantons St.Gallen mit Studienbeginn vor dem Studienjahr 2007/08 |  | 2007-09-01 | 2007-09-01 |
 | [216.24](216.24%20Reglement%20%C3%BCber%20die%20Zwischenpr%C3%BCfung%20an%20der%20P%C3%A4dagogischen%20Hochschule%20des%20Kantons%20St.Gallen.md) | Reglement über die Zwischenprüfung an der Pädagogischen Hochschule des Kantons St.Gallen |  | 2007-09-01 | 2010-03-01 |
 | [216.25](216.25%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20des%20Kantons%20St.Gallen.md) | Reglement über die Diplomprüfungen an der Pädagogischen Hochschule des Kantons St.Gallen |  | 2008-09-01 | 2010-03-01 |
+| [216.26](216.26%20Reglement%20%C3%BCber%20den%20Studiengang%20f%C3%BCr%20Lehrpersonen%20f%C3%BCr%20allgemein%20bildenden%20Unterricht%E2%80%A6.md) | Reglement über den Studiengang für Lehrpersonen für allgemein bildenden Unterricht an Berufsfachschulen |  | 2012-09-01 | 2012-09-01 |
+| [216.27](216.27%20Reglement%20%C3%BCber%20den%20Studiengang%20f%C3%BCr%20Lehrpersonen%20f%C3%BCr%20berufskundlichen%20Unterricht%20an%20Berufsfachschulen%E2%80%A6.md) | Reglement über den Studiengang für Lehrpersonen für berufskundlichen Unterricht an Berufsfachschulen und an höheren Fachschulen |  | 2012-09-01 | 2012-09-01 |
 | [216.31](216.31%20Reglement%20f%C3%BCr%20den%20Master%20of%20Advanced%20Studies%20in%20Berufsp%C3%A4dagogik.md) | Reglement für den Master of Advanced Studies in Berufspädagogik |  | 2008-05-01 | 2008-05-01 |
 | [216.32](216.32%20Reglement%20f%C3%BCr%20den%20Weiterbildungslehrgang%20%C2%ABDiploma%20of%20Advanced%20Studies%20in%20Musikalischer%20Grundschule%C2%BB.md) | Reglement für den Weiterbildungslehrgang «Diploma of Advanced Studies in Musikalischer Grundschule» |  | 2008-09-01 | 2008-09-01 |
 | [216.33](216.33%20Reglement%20f%C3%BCr%20den%20Master%20of%20Advanced%20Studies%20in%20Allgemeinbildung%20f%C3%BCr%20Unterricht%20an%20Berufsfachschulen.md) | Reglement für den Master of Advanced Studies in Allgemeinbildung für Unterricht an Berufsfachschulen |  | 2009-05-01 | 2009-05-01 |
