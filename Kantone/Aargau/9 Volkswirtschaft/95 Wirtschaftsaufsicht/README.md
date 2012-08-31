@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [950](950%20Allgemeines/) | Allgemeines – Interkantonale Vereinbarungen – Sonn- und Festtage | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="950%20Allgemeines/950.050%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md">950.050</a> Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse<br>📄 <a href="950%20Allgemeines/950.100%20Gesetz%20%C3%BCber%20die%20Feier%20der%20Sonn-%20und%20Festtage.md">950.100</a> Gesetz über die Feier der Sonn- und Festtage</details> |
+| [950](950%20Allgemeines/) | Allgemeines – Interkantonale Vereinbarungen – Sonn- und Festtage | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="950%20Allgemeines/950.050%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md">950.050</a> Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse</details> |
 | [951](951%20Gewerbe-%20und%20Handelspolizei/) | Gewerbe- und Handelspolizei – Preiskontrolle | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="951%20Gewerbe-%20und%20Handelspolizei/951.175%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Gewerbe%20der%20Reisenden.md">951.175</a> Vollziehungsverordnung zum Bundesgesetz über das Gewerbe der Reisenden<br>📄 <a href="951%20Gewerbe-%20und%20Handelspolizei/951.511%20Verordnung%20%C3%BCber%20die%20Preiskontrolle.md">951.511</a> Verordnung über die Preiskontrolle</details> |
 | [953](953%20Kreditwesen/) | Kreditwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="953%20Kreditwesen/953.311%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28VV%20KKG%29.md">953.311</a> Vollziehungsverordnung zum Bundesgesetz über den Konsumkredit</details> |
 | [957](957%20Mass%20und%20Gewicht/) | Mass und Gewicht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="957%20Mass%20und%20Gewicht/957.110%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Mass%20und%20Gewicht.md">957.110</a> Vollziehungsverordnung zur Bundesgesetzgebung über Mass und Gewicht</details> |
