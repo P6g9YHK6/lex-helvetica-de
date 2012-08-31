@@ -4,7 +4,7 @@ nr: "730"
 title: "Enteignungsgesetz"
 short: "EntG"
 link: "https://srl.lu.ch/app/de/texts_of_law/730"
-version_date: "2009-01-01"
+version_date: "2012-09-01"
 type: "Gesetz"
 adopted: "1970-06-29"
 in_force_since: "2006-01-01"
@@ -13,22 +13,22 @@ source_format: "pdf"
 
 # Nr. 730 Enteignungsgesetz 
 
-## vom 29. Juni 1970* (Stand 1. Januar 2009)
+## vom 29. Juni 1970* (Stand 1. September 2012)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1969[^vom_29_juni_1970_stand_1_januar_2009-1],[^vom_29_juni_1970_stand_1_januar_2009-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1969[^vom_29_juni_1970_stand_1_september_2012-1],[^vom_29_juni_1970_stand_1_september_2012-2]
 
 beschliesst:
 
-[^vom_29_juni_1970_stand_1_januar_2009-1]: GR 1969 390
-[^vom_29_juni_1970_stand_1_januar_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_29_juni_1970_stand_1_september_2012-1]: GR 1969 390
+[^vom_29_juni_1970_stand_1_september_2012-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## Erster Abschnitt: Geltungsbereich
 
 ### § 1 <a id="art-1"></a>
 
-I. Grundsatz Dieses Gesetz gilt unter Vorbehalt des Bundesrechtes[^art_1-1]  für alle Enteignungen und die Folgen enteignungsähnlicher Eigentumsbeschränkungen.
+I. Grundsatz Dieses Gesetz gilt unter Vorbehalt des Bundesrechtes[^art_1-1] für alle Enteignungen und die Folgen enteignungsähnlicher Eigentumsbeschränkungen.
 
 [^art_1-1]: Massgebend ist vor allem das Bundesgesetz vom 20. Juni 1930 über die Enteignung (SR 711).
 
@@ -142,7 +142,7 @@ I. Grundsatz Die Enteignung darf nur gegen volle Entschädigung erfolgen. 5
 
 <sup>2</sup> Ohne Zustimmung des Enteigneten ist Realersatz nur zulässig, wenn seine Interessen ausreichend gewahrt sind; vorbehalten bleibt § 14.
 
-<sup>3</sup> Ein Ersatzgrundstück darf nur zugewiesen werden, wenn der Enteignete zustimmt und die Pfandgläubiger des enteigneten Grundstückes, deren Rechte nicht abgelöst werden, das Ersatzgrundstück als Pfand annehmen. In diesem Falle werden die Pfandrechte gemäss Art. 802 ZGB[^art_17-1] verlegt. Vorbehalten bleiben die Vorschriften über Güterzusammenlegungen und Bodenverbesserungen[^art_17-2] .
+<sup>3</sup> Ein Ersatzgrundstück darf nur zugewiesen werden, wenn der Enteignete zustimmt und die Pfandgläubiger des enteigneten Grundstückes, deren Rechte nicht abgelöst werden, das Ersatzgrundstück als Pfand annehmen. In diesem Falle werden die Pfandrechte gemäss Art. 802 ZGB[^art_17-1] verlegt. Vorbehalten bleiben die Vorschriften über Güterzusammenlegungen und Bodenverbesserungen[^art_17-2].
 
 [^art_17-1]: SR 210
 [^art_17-2]: Massgebend sind vor allem das Gesetz über die Unterstützung der Bodenverbesserungen vom 14. Mai 1957 (SRL Nr. 920) sowie das Gesetz betreffend Güterzusammenlegungen und Siedelungen vom 14. Juli 1930 (SRL Nr. 922). 
@@ -272,7 +272,7 @@ Die Gemeinde hat gleichzeitig jedem im Enteignungsverzeichnis aufgeführten Inha
 
 <sup>1</sup> Wird durch die Enteignung in Miet- und Pachtverträge eingegriffen, die nicht im Grundbuch vorgemerkt sind, so haben die Vermieter und Verpächter dies ihren Mietern und Pächtern sofort nach Empfang der Anzeige mitzuteilen.
 
-<sup>2</sup> Vermieter und Verpächter haften ihren Mietern und Pächtern für den Schaden, der ihnen aus der Unterlassung der Mitteilung entsteht, nach den Vorschriften des Obligationenrechtes (Art. 41 ff.)[^art_31-1] .
+<sup>2</sup> Vermieter und Verpächter haften ihren Mietern und Pächtern für den Schaden, der ihnen aus der Unterlassung der Mitteilung entsteht, nach den Vorschriften des Obligationenrechtes (Art. 41 ff.)[^art_31-1].
 
 [^art_31-1]: SR 220
 
@@ -330,9 +330,9 @@ IX. Einigungsverhandlung Das Bau-, Umwelt- und Wirtschaftsdepartement kann den E
 
 <sup>1</sup> Der Kantonsrat[^art_38-1] wählt auf die Amtsdauer der richterlichen Behörden eine Schätzungskommission, bestehend aus einem Präsidenten, einem Vizepräsidenten, sieben Mitgliedern und sieben Ersatzmitgliedern. Er kann bei Bedarf einen weiteren Vizepräsidenten wählen.[^art_38-2]
 
-<sup>2</sup> Das Verwaltungsgericht[^art_38-3]  wählt nach Bedarf einen oder mehrere Sekretäre.
+<sup>2</sup> Das Verwaltungsgericht[^art_38-3] wählt nach Bedarf einen oder mehrere Sekretäre.
 
-<sup>3</sup> Die Schätzungskommission steht unter der Aufsicht des Verwaltungsgerichtes[^art_38-4] .
+<sup>3</sup> Die Schätzungskommission steht unter der Aufsicht des Verwaltungsgerichtes[^art_38-4].
 
 [^art_38-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 38 und 40a die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 [^art_38-2]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
@@ -362,7 +362,7 @@ IX. Einigungsverhandlung Das Bau-, Umwelt- und Wirtschaftsdepartement kann den E
 
 <sup>2</sup> Für den Ausstand gelten die Vorschriften des Verwaltungsrechtspflegegesetzes mit folgenden Abweichungen: a. Der Präsident gibt den Parteien die Zusammensetzung der Schätzungskommission bekannt und weist darauf hin, dass sie Ausstandsgründe bei ihm innert 10 Tagen geltend machen können. b. Über Ausstandsbegehren entscheidet der Präsident. Liegen gegen ihn selber Ausstandsbegehren vor, so entscheidet der Vizepräsident oder bei dessen Verhinderung das amtsälteste Mitglied der Schätzungskommission.[^art_39-2]
 
-<sup>3</sup> Sind sowohl der Präsident wie der Vizepräsident an der Ausübung ihres Amtes verhindert, so ernennt das Verwaltungsgericht[^art_39-3]  einen Stellvertreter.
+<sup>3</sup> Sind sowohl der Präsident wie der Vizepräsident an der Ausübung ihres Amtes verhindert, so ernennt das Verwaltungsgericht[^art_39-3] einen Stellvertreter.
 
 <sup>4</sup> Im Einverständnis der Parteien entscheidet der Präsident der Schätzungskommission allein. Für die Weiterziehung gelten die §§ 41, 58 und 59.
 
@@ -378,7 +378,7 @@ IX. Einigungsverhandlung Das Bau-, Umwelt- und Wirtschaftsdepartement kann den E
 
 <sup>2</sup> Sind der Schätzungskommission in anderen Gesetzen weitere Aufgaben übertragen, so gelten, unter Vorbehalt abweichender Vorschriften, sinngemäss die Bestimmungen dieses Gesetzes.
 
-<sup>3</sup> Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid ist rekursfähig[^art_40-2] .
+<sup>3</sup> Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid ist rekursfähig[^art_40-2].
 
 [^art_40-1]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 [^art_40-2]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), ist der Ausdruck «rekursfähig» überholt; neue Bezeichnung: «beschwerdefähig». 
@@ -790,13 +790,13 @@ c. des Verfahrens auf Festsetzung der Entschädigung.
 
 ### § 88 I. Aufgehobene, vorbehaltene und abgeänderte Gesetze <a id="art-88"></a>
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle damit in Widerspruch stehenden Bestimmungen aufgehoben, sofern sie nicht in Absatz 2 vorbehalten sind. Aufgehoben werden insbesondere: a. das Gesetz über Entschädigungsleistungen bei Abtretung von Grund und Boden oder Gebäulichkeiten vom 24. Wintermonat 1830[^art_88-1] ; b. die §§ 78 und 79 des Strassengesetzes vom 15. September 1964[^art_88-2] ; c. die §§ 41–64 des Baugesetzes für die Einwohnergemeinde Luzern vom 13. Dezember 1966[^art_88-3] .
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle damit in Widerspruch stehenden Bestimmungen aufgehoben, sofern sie nicht in Absatz 2 vorbehalten sind. Aufgehoben werden insbesondere: a. das Gesetz über Entschädigungsleistungen bei Abtretung von Grund und Boden oder Gebäulichkeiten vom 24. Wintermonat 1830[^art_88-1]; b. die §§ 78 und 79 des Strassengesetzes vom 15. September 1964[^art_88-2]; c. die §§ 41–64 des Baugesetzes für die Einwohnergemeinde Luzern vom 13. Dezember 1966[^art_88-3].
 
-<sup>2</sup> Vorbehalten bleiben: a. die §§ 13, 14 und 62 bis 76 des Strassengesetzes[^art_88-4], ausgenommen die §§ 66 Absatz 3 und 71 Absatz 3[^art_88-5] ; b. die §§ 17–24, 26 Absatz 3, 38, 39 und 78 des Baugesetzes für die Einwohnergemeinde Luzern[^art_88-6] ; c. § 29 des Weggesetzes[^art_88-7] ; 27
+<sup>2</sup> Vorbehalten bleiben: a. die §§ 13, 14 und 62 bis 76 des Strassengesetzes[^art_88-4], ausgenommen die §§ 66 Absatz 3 und 71 Absatz 3[^art_88-5]; b. die §§ 17–24, 26 Absatz 3, 38, 39 und 78 des Baugesetzes für die Einwohnergemeinde Luzern[^art_88-6]; c. § 29 des Weggesetzes[^art_88-7]; 27
 
-d. § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003[^art_88-8] .
+d. § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003[^art_88-8].
 
-<sup>3</sup> Das Strassengesetz[^art_88-9]  wird wie folgt abgeändert: a. § 77 soll neu wie folgt lauten: « <sup>1</sup>Mit der Genehmigung des Strassenprojektes wird dem Träger der Strassenbaulast das Enteignungsrecht erteilt, soweit eine Enteignung zur Erfüllung der Aufgaben aus der Strassenbaulast erforderlich und eine Verständigung nicht möglich ist.
+<sup>3</sup> Das Strassengesetz[^art_88-9] wird wie folgt abgeändert: a. § 77 soll neu wie folgt lauten: « <sup>1</sup>Mit der Genehmigung des Strassenprojektes wird dem Träger der Strassenbaulast das Enteignungsrecht erteilt, soweit eine Enteignung zur Erfüllung der Aufgaben aus der Strassenbaulast erforderlich und eine Verständigung nicht möglich ist.
 
 <sup>2</sup> Die für den Erwerb der erforderlichen Rechte zu leistende Entschädigung wird, sofern keine gütliche Einigung zustande kommt, im Schätzungsverfahren gemäss Enteignungsgesetz festgesetzt.» b. In den §§ 25 Absatz 4 und 108 ist der Ausdruck «Enteignungsverfahren» durch «Schätzungsverfahren» zu ersetzen.
 
@@ -814,21 +814,27 @@ d. § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoi
 
 <sup>1</sup> Der Regierungsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt die Entschädigungen und anderen Vergütungen für den Präsidenten, die Mitglieder und die Sekretäre der Schätzungskommission fest.
 
-<sup>2</sup> Das Verwaltungsgericht[^art_89-1]  erlässt eine Verordnung über das Kanzlei- und Rechnungswesen der Schätzungskommission.
+<sup>2</sup> Das Verwaltungsgericht[^art_89-1] erlässt eine Verordnung über das Kanzlei- und Rechnungswesen der Schätzungskommission.
 
 [^art_89-1]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde der Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt.  
 
-### § 90 III. Inkrafttreten <a id="art-90"></a>
+### § 89a[^art_89a-1] III. Amtsdauer bei den Erneuerungswahlen 2013 <a id="art-89a"></a>
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröffentlichen[^art_90-1] .
+<sup>1</sup> Der Präsident, der Vizepräsident, die Mitglieder und Ersatzmitglieder der Schätzungskommission werden bei den Erneuerungswahlen im Jahr 2013 für eine Amtsdauer von vier Jahren gewählt.
+
+<sup>2</sup> Vorbehalten bleibt eine kürzere Amtsdauer, wenn im Zusammenhang mit einer Revision dieses Gesetzes die Stellung oder Organisation der Schätzungskommission wesentlich ändert. 28
+
+[^art_89a-1]: Eingefügt durch Änderung vom 14. Mai 2012, in Kraft seit dem 1. September 2012 (G 2012 213).
+
+### § 90 IV. Inkrafttreten <a id="art-90"></a>
+
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröffentlichen[^art_90-1].
 
 <sup>2</sup> Es findet Anwendung auf alle Enteignungen, für die im Zeitpunkt des Inkrafttretens das Schätzungsverfahren noch nicht eingeleitet ist.
 
 Luzern, 29. Juni 1970
 
-Im Namen des Grossen Rates 28
-
-Der Präsident: Josef Egli Die Sekretäre: Peter Schäli, Josef Frey
+Im Namen des Grossen Rates Der Präsident: Josef Egli Die Sekretäre: Peter Schäli, Josef Frey
 
 Übergangsbestimmung der Änderung vom 23. November 1987 (G 1988 21)
 
