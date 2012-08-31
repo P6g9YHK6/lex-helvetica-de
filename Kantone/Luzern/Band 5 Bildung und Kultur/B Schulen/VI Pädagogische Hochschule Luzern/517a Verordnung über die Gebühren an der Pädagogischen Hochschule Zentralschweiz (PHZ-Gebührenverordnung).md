@@ -4,7 +4,7 @@ nr: "517a"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz"
 short: "PHZ-Gebührenverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/9997"
-version_date: "2009-09-01"
+version_date: "2012-09-01"
 type: "Interkantonale Vereinbarung"
 in_force_since: "2006-08-01"
 source_format: "pdf"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Nr. 517a Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz (PHZ-Gebührenverordnung) 
 
-## vom 18. Dezember 2008 * (Stand 1. September 2009)
+## vom 18. Dezember 2008* (Stand 1. September 2012)
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 
@@ -34,13 +34,11 @@ beschliesst:
 
 ### Art. 2 Aufnahmegebühren <a id="art-2"></a>
 
-<sup>1</sup> Die Aufnahmegebühren betragen: 2
-
-| a. Diplomstudien ohne Masterstudium Schulische Heilpädagogik | Fr. | 200.– |
-|---|---|---|
-| b. Masterstudium Schulische Heilpädagogik | Fr. | 400.– |
+<sup>1</sup> Die Aufnahmegebühren betragen für die Diplomstudien Fr. 200.–.[^art_2-1] 2
 
 <sup>2</sup> Sofern kein Studienunterbruch erfolgt, wird bei einem Wechsel des Studiengangs keine zusätzliche Aufnahmegebühr erhoben.
+
+[^art_2-1]: Fassung gemäss Änderung vom 22. Juni 2012, in Kraft seit dem 1. September 2012 (G 2012 172).
 
 ## III. Teilnahme- und Studiengebühren
 
@@ -172,7 +170,7 @@ Fälligkeit Die Gebühren werden mit der Rechnungsstellung fällig. Sie werden v
 
 <sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
-[^art_16-1]: SRL Nr. 40
+[^art_16-1]: SRL Nr. 40 
 
 ### Art. 17 <a id="art-17"></a>
 
