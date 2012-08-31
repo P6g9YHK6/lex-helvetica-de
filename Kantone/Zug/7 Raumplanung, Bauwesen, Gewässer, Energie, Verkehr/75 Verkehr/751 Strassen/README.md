@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [751.315](751.315%20Kantonsratsbeschluss%20betreffend%20Beteiligung%20des%20Kantons%20und%20der%20Gemeinden%20am%20Aktienkapital%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beteiligung des Kantons und der Gemeinden am Aktienkapital der Zugerland Verkehrsbetriebe AG |  | 1990-05-31 | 2011-02-05 ([ZG 31/10](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/712/pdf_file)) |
 | [751.316](751.316%20Kantonsratsbeschluss%20betreffend%20Darlehen%20an%20die%20SBB%20zur%20teilweisen%20Vorfinanzierung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Darlehen an die SBB zur teilweisen Vorfinanzierung der Durchmesserlinie Zürich |  | 2012-02-04 | 2012-02-04 ([ZG 31/106](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/805/pdf_file)) |
 | [751.32](751.32%20Kantonsratsbeschluss%20betreffend%20die%20Vorfinanzierung%20von%20Bahnprojekten.md) | Kantonsratsbeschluss betreffend die Vorfinanzierung von Bahnprojekten |  | 2010-02-06 | 2010-02-06 |
+| [751.33](751.33%20Kantonsratsbeschluss%20betreffend%20Beitr%C3%A4ge%20des%20Kantons%20an%20die%20Veranstalter%20von%20Grossanl%C3%A4ssen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beiträge des Kantons an die Veranstalter von Grossanlässen für die Kosten von Extrabussen und Extrazügen |  | 2012-09-01 | 2012-09-01 |
 | [751.14-A1](751.14-A1%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28Anhang%201%20-%20Verzeichnis%20der%20Kantonsstrassen%20gem%C3%A4ss%20%C2%A7%205%20GSW%29.md) | Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW) | GSW | 2010-02-20 | 2012-01-01 ([ZG 29/65](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/307/pdf_file)) |
 | [751.14-A2](751.14-A2%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28Anhang%202%20-%20Verzeichnis%20der%20Radstrecken%20gem%C3%A4ss%20%C2%A7%205%20GSW%29.md) | Gesetz über Strassen und Wege (Anhang 2: Verzeichnis der Radstrecken gemäss § 5 GSW) | GSW | 2012-01-01 | 2012-01-01 ([ZG 29/65](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/307/pdf_file)) |
 | [751.14-A3](751.14-A3%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28Anhang%203%20-%20Verzeichnis%20der%20Wanderwege%20gem%C3%A4ss%20%C2%A7%205%20GSW%29.md) | Gesetz über Strassen und Wege (Anhang 3: Verzeichnis der Wanderwege gemäss § 5 GSW) | GSW | 2012-01-01 | 2012-01-01 ([ZG 29/65](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/307/pdf_file)) |
