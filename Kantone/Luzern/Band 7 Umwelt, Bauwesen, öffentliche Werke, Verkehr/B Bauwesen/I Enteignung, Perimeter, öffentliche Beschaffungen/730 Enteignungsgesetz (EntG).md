@@ -4,31 +4,31 @@ nr: "730"
 title: "Enteignungsgesetz"
 short: "EntG"
 link: "https://srl.lu.ch/app/de/texts_of_law/730"
-version_date: "2009-01-01"
+version_date: "2012-09-01"
 type: "Gesetz"
 adopted: "1970-06-29"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 730 Enteignungsgesetz 
+# Nr. 730 Enteignungsgesetz 
 
-## vom 29. Juni 1970* (Stand 1. Januar 2009)
+## vom 29. Juni 1970* (Stand 1. September 2012)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1969[^vom_29_juni_1970_stand_1_januar_2009-1],[^vom_29_juni_1970_stand_1_januar_2009-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1969[^vom_29_juni_1970_stand_1_september_2012-1],[^vom_29_juni_1970_stand_1_september_2012-2]
 
 beschliesst:
 
-[^vom_29_juni_1970_stand_1_januar_2009-1]: GR 1969 390
-[^vom_29_juni_1970_stand_1_januar_2009-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_29_juni_1970_stand_1_september_2012-1]: GR 1969 390
+[^vom_29_juni_1970_stand_1_september_2012-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## Erster Abschnitt: Geltungsbereich
 
 ### § 1 <a id="art-1"></a>
 
-I. Grundsatz Dieses Gesetz gilt unter Vorbehalt des Bundesrechtes[^art_1-1]  für alle Enteignungen und die Folgen enteignungsähnlicher Eigentumsbeschränkungen.
+I. Grundsatz Dieses Gesetz gilt unter Vorbehalt des Bundesrechtes[^art_1-1] für alle Enteignungen und die Folgen enteignungsähnlicher Eigentumsbeschränkungen.
 
 [^art_1-1]: Massgebend ist vor allem das Bundesgesetz vom 20. Juni 1930 über die Enteignung (SR 711).
 
@@ -144,15 +144,13 @@ VIII. Verzicht
 
 ### II. Art der Entschädigung
 
-#### .
-
-##### § 17 <a id="art-17"></a>
+#### § 17 <a id="art-17"></a>
 
 <sup>1</sup> Die Entschädigung ist in der Regel in Geld zu leisten; ein Rechtsanspruch auf Realersatz besteht nicht.
 
 <sup>2</sup> Ohne Zustimmung des Enteigneten ist Realersatz nur zulässig, wenn seine Interessen ausreichend gewahrt sind; vorbehalten bleibt § 14.
 
-<sup>3</sup> Ein Ersatzgrundstück darf nur zugewiesen werden, wenn der Enteignete zustimmt und die Pfandgläubiger des enteigneten Grundstückes, deren Rechte nicht abgelöst werden, das Ersatzgrundstück als Pfand annehmen. In diesem Falle werden die Pfandrechte gemäss Art. 802 ZGB[^art_17-1] verlegt. Vorbehalten bleiben die Vorschriften über Güterzusammenlegungen und Bodenverbesserungen[^art_17-2]
+<sup>3</sup> Ein Ersatzgrundstück darf nur zugewiesen werden, wenn der Enteignete zustimmt und die Pfandgläubiger des enteigneten Grundstückes, deren Rechte nicht abgelöst werden, das Ersatzgrundstück als Pfand annehmen. In diesem Falle werden die Pfandrechte gemäss Art. 802 ZGB[^art_17-1] verlegt. Vorbehalten bleiben die Vorschriften über Güterzusammenlegungen und Bodenverbesserungen[^art_17-2].
 
 [^art_17-1]: SR 210
 [^art_17-2]: Massgebend sind vor allem das Gesetz über die Unterstützung der Bodenverbesserungen vom 14. Mai 1957 (SRL Nr. 920) sowie das Gesetz betreffend Güterzusammenlegungen und Siedelungen vom 14. Juli 1930 (SRL Nr. 922). 
@@ -203,9 +201,7 @@ VII. Ausschluss einer Entschädigung Rechte und Ansprüche, die widerrechtlich o
 
 ## Vierter Abschnitt: Das Enteignungsverfahren
 
-### 7
-
-#### § 25 <a id="art-25"></a>
+### § 25 <a id="art-25"></a>
 
 I. Vorbereitende Handlungen
 
@@ -213,11 +209,12 @@ I. Vorbereitende Handlungen
 
 <sup>2</sup> Soweit nicht der Kanton Enteigner ist, dürfen solche Handlungen wider den Willen des Eigentümers nur mit Bewilligung des Bau-, Umwelt- und Wirtschaftsdepartementes[^art_25-1] vorgenommen werden, das eine angemessene Sicherheitsleistung verlangen kann.
 
-<sup>3</sup> Der durch diese Handlungen entstandene Schaden ist zu ersetzen. Im Streitfalle wird die Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt. Allfällige Schadenersatzforderungen sind bei der Schätzungskommission einzureichen. Solche Forderungen verjähren innert Jahresfrist seit Kenntnis des Schadens, spätestens aber nach Ablauf von fünf Jahren seit dem schädigenden Ereignis.
+<sup>3</sup> Der durch diese Handlungen entstandene Schaden ist zu ersetzen. Im Streitfalle wird die Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt. Allfällige Schadenersatzforderungen sind bei der Schätzungskommission einzureichen. Solche Forderungen verjähren innert Jahresfrist seit Kenntnis des Schadens, spätestens aber nach Ablauf von fünf Jahren seit dem schädigenden Ereignis.[^art_25-2]
 
 [^art_25-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 25–28, 32, 34 und 35 die Bezeichnung «Baudepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt. 
+[^art_25-2]: Fassung gemäss Wasserbaugesetz vom 30. Januar 1979, in Kraft seit dem 1. Januar 1980 (SRL Nr. 760). 
 
-#### § 26 <a id="art-26"></a>
+### § 26 <a id="art-26"></a>
 
 8
 
@@ -275,21 +272,21 @@ Die Gemeinde hat gleichzeitig jedem im Enteignungsverzeichnis aufgeführten Inha
 
 #### 3. An Mieter und Pächter
 
-##### .
-
-###### § 31 <a id="art-31"></a>
+##### § 31 <a id="art-31"></a>
 
 <sup>1</sup> Wird durch die Enteignung in Miet- und Pachtverträge eingegriffen, die nicht im Grundbuch vorgemerkt sind, so haben die Vermieter und Verpächter dies ihren Mietern und Pächtern sofort nach Empfang der Anzeige mitzuteilen.
 
-<sup>2</sup> Vermieter und Verpächter haften ihren Mietern und Pächtern für den Schaden, der ihnen aus der Unterlassung der Mitteilung entsteht, nach den Vorschriften des Obligationenrechtes (Art. 41 ff.)[^art_31-1]
+<sup>2</sup> Vermieter und Verpächter haften ihren Mietern und Pächtern für den Schaden, der ihnen aus der Unterlassung der Mitteilung entsteht, nach den Vorschriften des Obligationenrechtes (Art. 41 ff.)[^art_31-1].
 
 [^art_31-1]: SR 220
 
-###### § 32 <a id="art-32"></a>
+##### § 32[^art_32-1] <a id="art-32"></a>
 
 10
 
 das Enteignungsgesuch und die Beilagen eingesehen werden können, sofern sie nicht der Mitteilung beiliegen, und bei welcher Stelle die Eingaben einzureichen sind.
+
+[^art_32-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ### VII. Enteignungsbann
 
@@ -334,9 +331,7 @@ XI. Sonderfälle
 
 ## Fünfter Abschnitt: Das Schätzungsverfahren
 
-### 21 .
-
-#### § 38 <a id="art-38"></a>
+### § 38 <a id="art-38"></a>
 
 I. Schätzungsbehörden
 
@@ -345,19 +340,22 @@ I. Schätzungsbehörden
 
 <sup>1</sup> Der Kantonsrat[^art_38-1] wählt auf die Amtsdauer der richterlichen Behörden eine Schätzungskommission, bestehend aus einem Präsidenten, einem Vizepräsidenten, sieben Mitgliedern und sieben Ersatzmitgliedern. Er kann bei Bedarf einen weiteren Vizepräsidenten wählen.[^art_38-2]
 
-<sup>2</sup> Das Verwaltungsgericht [^art_38-3]  wählt nach Bedarf einen oder mehrere Sekretäre.
+<sup>2</sup> Das Verwaltungsgericht[^art_38-3] wählt nach Bedarf einen oder mehrere Sekretäre.
 
-<sup>3</sup> Die Schätzungskommission steht unter der Aufsicht des Verwaltungsgerichtes
+<sup>3</sup> Die Schätzungskommission steht unter der Aufsicht des Verwaltungsgerichtes[^art_38-4].
 
 [^art_38-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 38 und 40a die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 [^art_38-2]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 [^art_38-3]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde der Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt. 
+[^art_38-4]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde der Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt. 
 
-#### § 38a <a id="art-38a"></a>
+### § 38a[^art_38a-1] <a id="art-38a"></a>
 
 12
 
-#### § 39 <a id="art-39"></a>
+[^art_38a-1]: Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+### § 39 <a id="art-39"></a>
 
 - c. Zusammensetzung im Einzelfall<sup>24</sup>
 
@@ -365,13 +363,11 @@ I. Schätzungsbehörden
 
 <sup>2</sup> Für den Ausstand gelten die Vorschriften des Verwaltungsrechtspflegegesetzes mit folgenden Abweichungen: a. Der Präsident gibt den Parteien die Zusammensetzung der Schätzungskommission bekannt und weist darauf hin, dass sie Ausstandsgründe bei ihm innert 10 Tagen geltend machen können. b. Über Ausstandsbegehren entscheidet der Präsident. Liegen gegen ihn selber Ausstandsbegehren vor, so entscheidet der Vizepräsident oder bei dessen Verhinderung das amtsälteste Mitglied der Schätzungskommission.<sup>25</sup>
 
-<sup>3</sup> Sind sowohl der Präsident wie der Vizepräsident an der Ausübung ihres Amtes verhindert, so ernennt das Verwaltungsgericht <sup>26</sup>  einen Stellvertreter.
+<sup>3</sup> Sind sowohl der Präsident wie der Vizepräsident an der Ausübung ihres Amtes verhindert, so ernennt das Verwaltungsgericht<sup>26</sup> einen Stellvertreter.
 
 <sup>4</sup> Im Einverständnis der Parteien entscheidet der Präsident der Schätzungskommission allein. Für die Weiterziehung gelten die §§ 41, 58 und 59.
 
 ### 13
-
-### .
 
 #### § 40 <a id="art-40"></a>
 
@@ -389,13 +385,13 @@ I. Schätzungsbehörden
 
 <sup>2</sup> Sind der Schätzungskommission in anderen Gesetzen weitere Aufgaben übertragen, so gelten, unter Vorbehalt abweichender Vorschriften, sinngemäss die Bestimmungen dieses Gesetzes.
 
-<sup>3</sup> Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid ist rekursfähig[^art_40-1]
+<sup>3</sup> Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid ist rekursfähig[^art_40-1].
 
 [^art_40-1]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), ist der Ausdruck «rekursfähig» überholt; neue Bezeichnung: «beschwerdefähig». 
 
 ### Leistungsauftrag
 
-#### § 40a [^art_40a-1] <a id="art-40a"></a>
+#### § 40a[^art_40a-1] <a id="art-40a"></a>
 
 <sup>1</sup> Die Schätzungskommission gibt sich jährlich einen Leistungsauftrag. Dieser ist vom Verwaltungsgericht zu genehmigen.
 
@@ -576,7 +572,7 @@ IV. Besondere Vorschriften für das Verfahren vor Verwaltungsgericht
 
 - 2. Verwaltungsgerichtsbeschwerde
 
-<sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist zulässig gegen Endentscheide und selbständig anfechtbare Zwischenentscheide der Schätzungskommission und ihres Präsidenten. <sup>37</sup>
+<sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist zulässig gegen Endentscheide und selbständig anfechtbare Zwischenentscheide der Schätzungskommission und ihres Präsidenten.<sup>37</sup>
 
 <sup>2</sup> Zur Verwaltungsgerichtsbeschwerde sind neben den Hauptparteien auch die Grundpfandgläubiger, Grundlastberechtigten und Nutzniesser als Nebenparteien berechtigt, soweit sie sich am Verfahren beteiligt haben.
 
@@ -616,13 +612,15 @@ II. Bezahlung
 
 20
 
-### IV. Ausschluss von Handänderungssteuern[^iv_ausschluss_von_handänderungssteuern_3-1] 39
+### IV. Ausschluss von Handänderungssteuern[^iv_ausschluss_von_handänderungssteuern-1]
 
-[^iv_ausschluss_von_handänderungssteuern_3-1]: Gemäss Gesetz über die Handänderungssteuer vom 28. Juni 1983, in Kraft seit dem 1. Januar 1984 (SRL Nr. 645), wurde der Ausdruck «Handänderungsgebühren» durch «Handänderungssteuern» ersetzt. 
+[^iv_ausschluss_von_handänderungssteuern-1]: Gemäss Gesetz über die Handänderungssteuer vom 28. Juni 1983, in Kraft seit dem 1. Januar 1984 (SRL Nr. 645), wurde der Ausdruck «Handänderungsgebühren» durch «Handänderungssteuern» ersetzt. 
 
 #### § 63 <a id="art-63"></a>
 
-Für den Eigentumsübergang infolge Enteignung dürfen keine Handänderungssteuern erhoben werden. Dies gilt auch bei gütlichen Einigungen über die Entschädigung nach den §§ 49 und 57 Absatz 2.
+Für den Eigentumsübergang infolge Enteignung dürfen keine Handänderungssteuern[^art_63-1] erhoben werden. Dies gilt auch bei gütlichen Einigungen über die Entschädigung nach den §§ 49 und 57 Absatz 2.
+
+[^art_63-1]: Gemäss Gesetz über die Handänderungssteuer vom 28. Juni 1983, in Kraft seit dem 1. Januar 1984 (SRL Nr. 645), wurde der Ausdruck «Handänderungsgebühren» durch «Handänderungssteuern» ersetzt. 
 
 ### V. Grundbucheinträge
 
@@ -792,13 +790,11 @@ IX. Subsidiäre Geltung der übrigen Vorschriften Im übrigen gelten für die Fo
 
 [^art_85-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-### § 86 <a id="art-86"></a>
+### § 86[^art_86-1] <a id="art-86"></a>
 
-II. Fristen und Termine
+II. Fristen und Termine Für die Fristen und Termine gelten die Vorschriften des Verwaltungsrechtspflegegesetzes.
 
-<sup>41</sup>
-
-Für die Fristen und Termine gelten die Vorschriften des Verwaltungsrechtspflegegesetzes.
+[^art_86-1]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
 ### § 87[^art_87-1] <a id="art-87"></a>
 
@@ -820,9 +816,9 @@ c. des Verfahrens auf Festsetzung der Entschädigung.
 
 27
 
-d. § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003<sup>50</sup> .
+d. § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003<sup>50</sup>.
 
-<sup>3</sup> Das Strassengesetz <sup>51</sup>  wird wie folgt abgeändert: a. § 77 soll neu wie folgt lauten: « <sup>1</sup>Mit der Genehmigung des Strassenprojektes wird dem Träger der Strassenbaulast das Enteignungsrecht erteilt, soweit eine Enteignung zur Erfüllung der Aufgaben aus der Strassenbaulast erforderlich und eine Verständigung nicht möglich ist.
+<sup>3</sup> Das Strassengesetz<sup>51</sup> wird wie folgt abgeändert: a. § 77 soll neu wie folgt lauten: « <sup>1</sup>Mit der Genehmigung des Strassenprojektes wird dem Träger der Strassenbaulast das Enteignungsrecht erteilt, soweit eine Enteignung zur Erfüllung der Aufgaben aus der Strassenbaulast erforderlich und eine Verständigung nicht möglich ist.
 
 <sup>2</sup> Die für den Erwerb der erforderlichen Rechte zu leistende Entschädigung wird, sofern keine gütliche Einigung zustande kommt, im Schätzungsverfahren gemäss Enteignungsgesetz festgesetzt.» b. In den §§ 25 Absatz 4 und 108 ist der Ausdruck «Enteignungsverfahren» durch «Schätzungsverfahren» zu ersetzen.
 
@@ -832,19 +828,15 @@ II. Ausführungserlasse
 
 <sup>1</sup> Der Regierungsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt die Entschädigungen und anderen Vergütungen für den Präsidenten, die Mitglieder und die Sekretäre der Schätzungskommission fest.
 
-<sup>2</sup> Das Verwaltungsgericht<sup>52</sup>  erlässt eine Verordnung über das Kanzlei- und Rechnungswesen der Schätzungskommission.
+<sup>2</sup> Das Verwaltungsgericht<sup>52</sup> erlässt eine Verordnung über das Kanzlei- und Rechnungswesen der Schätzungskommission.
 
-### § 90 <a id="art-90"></a>
+### § 89a<sup>53</sup> <a id="art-89a"></a>
 
-III. Inkrafttreten
+III. Amtsdauer bei den Erneuerungswahlen 2013
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröffentlichen<sup>53</sup> .
+<sup>1</sup> Der Präsident, der Vizepräsident, die Mitglieder und Ersatzmitglieder der Schätzungskommission werden bei den Erneuerungswahlen im Jahr 2013 für eine Amtsdauer von vier Jahren gewählt.
 
-<sup>2</sup> Es findet Anwendung auf alle Enteignungen, für die im Zeitpunkt des Inkrafttretens das Schätzungsverfahren noch nicht eingeleitet ist.
-
-Luzern, 29. Juni 1970
-
-Im Namen des Grossen Rates
+<sup>2</sup> Vorbehalten bleibt eine kürzere Amtsdauer, wenn im Zusammenhang mit einer Revision dieses Gesetzes die Stellung oder Organisation der Schätzungskommission wesentlich ändert.
 
 <sup>49</sup> <sup>Eingefügt durch Weggesetz vom 23. Oktober 1990, in Kraft seit dem 1. Januar 1991 (G 1991 3).</sup>
 
@@ -854,10 +846,22 @@ Im Namen des Grossen Rates
 
 <sup>52</sup> <sup>Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde der Ausdruck</sup> «Obergericht» durch «Verwaltungsgericht» ersetzt.
 
-<sup>53</sup> <sup>Das Enteignungsgesetz wurde am 11. Juli 1970 im Kantonsblatt veröffentlicht (K 1970 973). Gegen</sup> dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 7. Februar 1971 wurde das Enteignungsgesetz angenommen (K 1971 314). 28
+<sup>53</sup> <sup>Eingefügt durch Änderung vom 14. Mai 2012, in Kraft seit dem 1. September 2012 (G 2012 213).</sup> 28
 
-Der Präsident: Josef Egli Die Sekretäre: Peter Schäli, Josef Frey
+### § 90 <a id="art-90"></a>
+
+IV. Inkrafttreten
+
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröffentlichen<sup>54</sup>.
+
+<sup>2</sup> Es findet Anwendung auf alle Enteignungen, für die im Zeitpunkt des Inkrafttretens das Schätzungsverfahren noch nicht eingeleitet ist.
+
+Luzern, 29. Juni 1970
+
+Im Namen des Grossen Rates Der Präsident: Josef Egli Die Sekretäre: Peter Schäli, Josef Frey
 
 Übergangsbestimmung der Änderung vom 23. November 1987 (G 1988 21)
 
 In Beschwerdeverfahren, die bei Inkrafttreten des revidierten § 87 vor dem Verwaltungsgericht hängig sind und in welchen die Entschädigung wegen enteignungsähnlicher Eigentumsbeschränkung umstritten ist, findet die bisherige Regelung über die Kostentragung Anwendung.
+
+<sup>54</sup> <sup>Das Enteignungsgesetz wurde am 11. Juli 1970 im Kantonsblatt veröffentlicht (K 1970 973). Gegen</sup> dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 7. Februar 1971 wurde das Enteignungsgesetz angenommen (K 1971 314).
