@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [419.1](419.1%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Wallis%20%28GPH%29.md) | Gesetz über die Pädagogische Hochschule Wallis | GPH | 2001-01-01 | 2008-09-01 |
+| [419.1](419.1%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Wallis%20%28GPH%29.md) | Gesetz über die Pädagogische Hochschule Wallis | GPH | 2001-01-01 | 2012-09-01 |
 | [419.101](419.101%20Verordnung%20%C3%BCber%20Aufnahme%20und%20Grundausbildung%20an%20der%20P%C3%A4dagogischen%20Hochschule%20%28VOPH%29.md) | Verordnung über Aufnahme und Grundausbildung an der Pädagogischen Hochschule | VOPH | 2003-09-01 | 2003-09-01 |
 | [419.102](419.102%20Verordnung%20betreffend%20das%20Statut%20des%20Personals%20der%20P%C3%A4dagogischen%20Hochschule%20Wallis.md) | Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule Wallis |  | 2001-03-01 | 2008-09-01 |
 | [419.103](419.103%20Reglement%20betreffend%20das%20Anstellungsverh%C3%A4ltnis%20des%20Personals%20der%20P%C3%A4dagogischen%20Hochschule%20Wallis.md) | Reglement betreffend das Anstellungsverhältnis des Personals der Pädagogischen Hochschule Wallis |  | 2005-09-01 | 2011-09-01 |
