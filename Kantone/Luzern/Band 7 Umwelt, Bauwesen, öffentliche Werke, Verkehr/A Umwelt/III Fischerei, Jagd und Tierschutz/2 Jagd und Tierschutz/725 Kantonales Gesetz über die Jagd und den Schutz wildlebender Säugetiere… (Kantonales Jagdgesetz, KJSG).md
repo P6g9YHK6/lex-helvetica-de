@@ -4,25 +4,25 @@ nr: "725"
 title: "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Kantonales Jagdgesetz, KJSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/725"
-version_date: "2011-01-01"
+version_date: "2012-09-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-## Nr. 725 Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz) 
+# Nr. 725 Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz) 
 
-## vom 5. Dezember 1989* (Stand 1. Januar 2011)
+## vom 5. Dezember 1989* (Stand 1. September 2012)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 30. September 1988[^vom_5_dezember_1989_stand_1_januar_2011-1],[^vom_5_dezember_1989_stand_1_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 30. September 1988[^vom_5_dezember_1989_stand_1_september_20-1],[^vom_5_dezember_1989_stand_1_september_20-2]
 
 beschliesst:
 
-[^vom_5_dezember_1989_stand_1_januar_2011-1]: GR 1988 985
-[^vom_5_dezember_1989_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_5_dezember_1989_stand_1_september_20-1]: GR 1988 985
+[^vom_5_dezember_1989_stand_1_september_20-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -60,15 +60,15 @@ Festlegung der Jagdreviere
 
 [^art_4-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
-### § 5 <a id="art-5"></a>
+### § 5[^art_5-1] <a id="art-5"></a>
 
 Schatzung der Jagdreviere
-
-<sup>5</sup>
 
 <sup>1</sup> Die zuständige Dienststelle legt vor jeder Verpachtung den Schatzungswert des Jagdreviers fest.
 
 <sup>2</sup> Sie hört zuvor die betroffenen Reviergemeinden an.
+
+[^art_5-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
 ## 2. Verpachtung der Jagdreviere
 
@@ -166,26 +166,18 @@ Jagdpachtzins
 
 ### Ausschluss von der Jagd
 
-### [^wegen_vorsätzlicher_oder_fahrlässiger_üb-1], wegen vorsätzlicher oder fahrlässiger Übertretung nach Artikel 18 oder wegen Widerhandlungen gegen jagd- und fischereirecht-
-
-[^wegen_vorsätzlicher_oder_fahrlässiger_üb-1]: SR 922.0
-
-### 17
-
 #### § 17 <a id="art-17"></a>
 
-<sup>1</sup> Von der Jagd sind Personen ausgeschlossen, a. denen der Richter die Jagdberechtigung für die ganze Schweiz nach Artikel 20 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel[^art_17-1] entzogen hat, b. die in den letzten fünf Jahren wegen fahrlässiger Vergehen nach Artikel 17 des Bundesgesetzes des Bundesgesetzes[^art_17-2] liche Bestimmungen des Kantons bestraft worden sind.
+<sup>1</sup> Von der Jagd sind Personen ausgeschlossen, a. denen der Richter die Jagdberechtigung für die ganze Schweiz nach Artikel 20 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel[^art_17-1] entzogen hat, b. die in den letzten fünf Jahren wegen fahrlässiger Vergehen nach Artikel 17 des Bundesgesetzes, wegen vorsätzlicher oder fahrlässiger Übertretung nach Artikel 18 des Bundesgesetzes oder wegen Widerhandlungen gegen jagd- und fischereirechtliche Bestimmungen des Kantons bestraft worden sind.
 
-<sup>2</sup> Die zuständige Dienststelle kann die Jagdberechtigung bei Missachtung von jagdrechtlichen Bestimmungen entziehen. In diesem Fall ist ihr der Fähigkeitsausweis zurückzugeben.
+<sup>2</sup> Die zuständige Dienststelle kann die Jagdberechtigung bei Missachtung von jagdrechtlichen Bestimmungen entziehen. In diesem Fall ist ihr der Fähigkeitsausweis zurückzugeben.[^art_17-2]
 
 [^art_17-1]: SR 922.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_17-2]: SR 922.0
+[^art_17-2]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
 #### § 18 <a id="art-18"></a>
 
 6
-
-c. den Jagdgast während eines Jagdjahres zur Teilnahme an der Jagd in allen Jagdrevieren des Kantons.
 
 <sup>3</sup> Der Tagesjagdpass kann an Jagdgäste abgegeben werden. Er berechtigt den Jagdgast an dem im Jagdpass angegebenen Tag zur Teilnahme an der Jagd im Revier, für das er ausgestellt ist.
 
@@ -216,8 +208,6 @@ Unfallversicherung
 ### 7
 
 #### § 21 <a id="art-21"></a>
-
-<sup>5</sup> Die Jagd ist ohne Schädigung fremden Eigentums und ohne Belästigung von Personen auszuüben.
 
 <sup>6</sup> Der Regierungsrat kann weitere Vorschriften erlassen.
 
@@ -261,8 +251,6 @@ Der Regierungsrat kann über die Verpflichtung, Jagdhunde zu halten, und über d
 #### § 26 <a id="art-26"></a>
 
 8
-
-<sup>3</sup> Die Aneignung von Fallwild durch nicht jagdberechtigte Personen ist verboten.
 
 #### § 27[^art_27-1] <a id="art-27"></a>
 
@@ -487,33 +475,29 @@ Speisung
 
 [^40-1]: Der Zwischentitel «VII. Jagdkommission» und § 56 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97), aufgehoben. 
 
-### § 56 [^art_56-1] <a id="art-56"></a>
+### § 56[^art_56-1] <a id="art-56"></a>
 
 [^art_56-1]: Der Zwischentitel «VII. Jagdkommission» und § 56 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97), aufgehoben. 
 
 ## VIII. Rechtsmittel
 
-### angefochten 43
+### § 57[^art_57-1] <a id="art-57"></a>
 
-#### § 57[^art_57-1] <a id="art-57"></a>
-
-<sup>1</sup> Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 werden.
+<sup>1</sup> Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_57-2] angefochten werden.
 
 <sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen gegen Entscheide und Beschlüsse nach den §§ 4 Absatz 2, 5 Absatz 1, 22 Absatz 2, 31 und 45 Absatz 1 dieses Gesetzes.
 
 [^art_57-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+[^art_57-2]: SRL Nr. 40
 
 ## IX. Strafbestimmungen
 
-### 45
+### § 58[^art_58-1] <a id="art-58"></a>
 
-### bestraft.
-
-#### § 58[^art_58-1] <a id="art-58"></a>
-
-Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 15 Absatz 2, 21 Absatz 1, 25, 26 Absatz 3, 27, 28 und 30 dieses Gesetzes werden mit Busse
+Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 15 Absatz 2, 21 Absatz 1, 25, 26 Absatz 3, 27, 28 und 30 dieses Gesetzes werden mit Busse[^art_58-2] bestraft.
 
 [^art_58-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+[^art_58-2]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
 
 ## X. Übergangs- und Schlussbestimmungen
 
@@ -533,11 +517,11 @@ Jagdpächter, die an mehreren Jagdpachten beteiligt sind, unterliegen bis zum En
 
 [^art_61-1]: Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 
-### Aufhebung eines Erlasses wird aufgehoben.
+### Aufhebung eines Erlasses
 
 #### § 62 <a id="art-62"></a>
 
-Das Gesetz über Jagd und Vogelschutz vom 21. März 1960[^art_62-1]
+Das Gesetz über Jagd und Vogelschutz vom 21. März 1960[^art_62-1] wird aufgehoben.
 
 [^art_62-1]: G XVI 19 (SRL Nr. 725)
 
