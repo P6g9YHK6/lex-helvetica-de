@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -38,4 +38,5 @@
 | [153.762](153.762%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich Landwirtschaft an das Amt für Verbraucherschutz |  | 2001-04-30 | 2009-01-01 |
 | [153.763](153.763%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Gesundheitsdirektion im Bereich der Behandlung Betäubungsmittelabhängiger an das Medizinalamt |  | 2003-11-20 | 2010-01-01 |
 | [153.764](153.764%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Gesundheitsdirektion im Bereich Berufsausübungsbewilligungen für Stellvertretungen und Assistenzen bei Medizinalpersonen und Personen anderer Gesundheitsberufe an das Medizinalamt bzw. das Amt für Verbraucherschutz |  | 2005-12-16 | 2010-11-27 |
+| [153.765](153.765%20Verf%C3%BCgung%20%C3%BCber%20die%20Regelung%20der%20Zust%C3%A4ndigkeit%20betreffend%20individuelle%20Personalgesch%C3%A4fte%E2%80%A6.md) | Verfügung über die Regelung der Zuständigkeit betreffend individuelle Personalgeschäfte in der Gesundheitsdirektion |  | 2012-09-01 | 2012-09-01 |
 | [153.771](153.771%20Verf%C3%BCgung%20%C3%BCber%20die%20Zeichnungsberechtigung%20und%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6.md) | Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion |  | 2012-03-01 | 2012-03-01 ([ZG 31/111](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/810/pdf_file)) |
