@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,3 @@
 | [976](976%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition%20%28WaVo%29.md) | Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition | WaVo | 1999-01-01 | 2010-01-01 |
 | [977](977%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Sprengstoffgesetzgebung.md) | Vollzugsverordnung zur eidgenössischen Sprengstoffgesetzgebung |  | 2004-01-01 | 2010-01-01 |
 | [836a](836a%20Verordnung%20%C3%BCber%20die%20Tuberkuloseschutzimpfung.md) | Verordnung über die Tuberkuloseschutzimpfung |  | 1986-01-01 | 1995-07-01 |
-| [890c](890c%20Beschluss%20%C3%BCber%20die%20H%C3%B6he%20und%20die%20Erhebung%20des%20Arbeitgeberbeitrages%20an%20den%20Arbeitslosenhilfsfonds.md) | Beschluss über die Höhe und die Erhebung des Arbeitgeberbeitrages an den Arbeitslosenhilfsfonds |  | 2009-03-15 | 2009-03-15 |
