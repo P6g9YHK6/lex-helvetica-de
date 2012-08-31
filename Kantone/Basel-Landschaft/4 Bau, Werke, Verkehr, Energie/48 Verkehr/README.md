@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [480](480%20Gesetz%20zur%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs.md) | Gesetz zur Förderung des öffentlichen Verkehrs |  | 1998-01-01 | 2010-01-01 |
 | [480.1](480.1%20Vereinbarung%20%C3%BCber%20die%20Basler%20Verkehrs-Betriebe%20und%20die%20BLT%20Baselland%20Transport%20AG.md) | Vereinbarung über die Basler Verkehrs-Betriebe und die BLT Baselland Transport AG |  | 1995-01-01 | 1995-01-01 |
 | [480.111](480.111%20Vereinbarung%20%C3%BCber%20die%20Beitragsleistung%20an%20Fahrten%20von%20mobilit%C3%A4tseingeschr%C3%A4nkten%20Personen.md) | Vereinbarung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen |  | 2001-01-01 | 2012-01-01 ([BL 2015.070](https://bl.clex.ch/api/de/change_documents/file_dictionaries/246/pdf_file)) |
+| [481](481%20Strassenverkehrsgesetz%20Basel-Landschaft%20%28SVG%20BL%29.md) | Strassenverkehrsgesetz Basel-Landschaft | SVG BL | 2012-09-01 | 2012-09-01 |
 | [481.1](481.1%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr.md) | Verordnung zum Bundesgesetz über den Strassenverkehr |  | 1999-03-01 | 1999-03-01 |
 | [481.12](481.12%20Verordnung%20%C3%BCber%20Reklamen.md) | Verordnung über Reklamen |  | 1997-01-01 | 1997-01-01 |
 | [481.14](481.14%20Regierungsratsbeschluss%20betreffend%20den%20Transport%20von%20Raupenfahrzeugen.md) | Regierungsratsbeschluss betreffend den Transport von Raupenfahrzeugen |  | 1963-12-04 | 1963-12-04 |
