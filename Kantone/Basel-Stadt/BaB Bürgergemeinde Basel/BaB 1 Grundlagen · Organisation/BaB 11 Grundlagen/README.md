@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [BaB 111.100](BaB%20111.100%20Gemeindeordnung%20der%20B%C3%BCrgergemeinde%20der%20Stadt%20Basel%20%5B1%5D.md) | Gemeindeordnung der Bürgergemeinde der Stadt Basel [1] |  | 2007-09-05 | 2007-09-05 |
+| [BaB 111.100](BaB%20111.100%20Gemeindeordnung%20der%20B%C3%BCrgergemeinde%20der%20Stadt%20Basel%20%5B1%5D.md) | Gemeindeordnung der Bürgergemeinde der Stadt Basel [1] |  | 2007-09-05 | 2012-09-22 |
