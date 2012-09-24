@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.192.110.01](0.192.110.01%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Sicherheit%20von%20Personal%20der%20Vereinten%20Nationen%20und%20beigeordnetem%20Personal%20%281994%29.md) | Übereinkommen vom 9. Dezember 1994 über die Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal |  | 2007-12-09 | 2012-03-15 ([AS 2012 1553](https://fedlex.data.admin.ch/eli/oc/2012/216)) |
 | [0.192.110.011](0.192.110.011%20Fakultativprotokoll%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Sicherheit%20von%20Personal%20der%20Vereinten%20Nationen%E2%80%A6%20%282005%29.md) | Fakultativprotokoll vom 8. Dezember 2005 zum Übereinkommen über die Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal |  | 2010-08-19 | 2012-08-10 ([AS 2012 4493](https://fedlex.data.admin.ch/eli/oc/2012/528)) |
+| [0.192.110.02](0.192.110.02%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20der%20Vereinten%20Nationen%20%281946%29.md) | Übereinkommen vom 13. Februar 1946 über die Vorrechte und Immunitäten der Vereinten Nationen |  | 2012-09-25 | 2012-09-25 ([AS 2012 5683](https://fedlex.data.admin.ch/eli/oc/2012/663)) |
 | [0.192.110.127.32](0.192.110.127.32%20Vereinbarung%20%C3%BCber%20die%20Privilegien%20und%20Immunit%C3%A4ten%20der%20Internationalen%20Atomenergie-Agentur%20%281959%29.md) | Vereinbarung vom 1. Juli 1959 über die Privilegien und Immunitäten der Internationalen Atomenergie-Agentur |  | 1969-09-16 | 2011-10-05 ([AS 2011 4883](https://fedlex.data.admin.ch/eli/oc/2011/694)) |
 | [0.192.110.3](0.192.110.3%20Allgemeines%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20des%20Europarates%20%281949%29.md) | Allgemeines Abkommen vom 2. September 1949 über die Vorrechte und Immunitäten des Europarates |  | 1965-11-29 | 2012-08-10 ([AS 1966 777](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
 | [0.192.110.31](0.192.110.31%20Zusatzprotokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20des%20Europarates%20%281952%29.md) | Zusatzprotokoll vom 6. November 1952 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates |  | 1965-11-29 | 2006-06-22 ([AS 1966 777](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
