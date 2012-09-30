@@ -4,7 +4,7 @@ nr: "265"
 title: "Verordnung des Obergerichts über die Verfahrens- und Verwaltungskosten"
 short: "Kostenverordnung Obergericht, KoV"
 link: "https://srl.lu.ch/app/de/texts_of_law/265"
-version_date: "2011-01-01"
+version_date: "2012-10-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 265 Verordnung des Obergerichts über die Verfahrens- und Verwaltungskosten (Kostenverordnung Obergericht) 
 
-## vom 17. Dezember 2010 * (Stand 1. Januar 2011)
+## vom 17. Dezember 2010* (Stand 1. Oktober 2012)
 
 Das Obergericht des Kantons Luzern,
 
-gestützt auf § 94 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_17_dezember_2010_stand_1_januar_2011-1] und § 13 Absatz 3 des Gebührengesetzes vom 14. September 1993[^vom_17_dezember_2010_stand_1_januar_2011-2] ,
+gestützt auf § 94 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_17_dezember_2010_stand_1_oktober_201-1] und § 13 Absatz 3 des Gebührengesetzes vom 14. September 1993[^vom_17_dezember_2010_stand_1_oktober_201-2],
 
 beschliesst:
 
-[^vom_17_dezember_2010_stand_1_januar_2011-1]: SRL Nr. 260 (G 2010 129)
-[^vom_17_dezember_2010_stand_1_januar_2011-2]: SRL Nr. 680
+[^vom_17_dezember_2010_stand_1_oktober_201-1]: SRL Nr. 260 (G 2010 129)
+[^vom_17_dezember_2010_stand_1_oktober_201-2]: SRL Nr. 680
 
 ## A. Verfahrenskosten
 
@@ -36,7 +36,7 @@ beschliesst:
 
 <sup>3</sup> In besonders einfachen Fällen, bei vorzeitigem Dahinfallen des Verfahrens oder bei besonderen Umständen kann die Gebühr ohne Bindung an den vorgegebenen Rahmen ermässigt werden.
 
-<sup>4</sup> Bei Entscheiden, die nach Artikel 239 Absatz 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^art_1-1] (ZPO), Artikel 82 Absatz 1 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^art_1-2] (StPO) oder § 111 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_1-3]  (VRG) ohne schriftliche Begründung eröffnet werden, kann die ordentliche Gebühr um höchstens die Hälfte herabgesetzt werden.
+<sup>4</sup> Bei Entscheiden, die nach Artikel 239 Absatz 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^art_1-1] (ZPO), Artikel 82 Absatz 1 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^art_1-2] (StPO) oder § 111 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_1-3] (VRG) ohne schriftliche Begründung eröffnet werden, kann die ordentliche Gebühr um höchstens die Hälfte herabgesetzt werden.
 
 [^art_1-1]: SR 272 (AS 2010 1739). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -68,37 +68,53 @@ a. Verfahren nach der Schweizerischen Zivilprozessordnung
 
 #### § 4 Schlichtungsverfahren <a id="art-4"></a>
 
-| 1 Die Gebühr für den Schlichtungsversuch beträgt | Fr. 200.– | bis Fr. 400.– |
+<sup>1</sup> Die Gebühr für den Schlichtungsversuch beträgt a. in nichtvermögensrechtlichen Streitigkeiten Fr. 200.– bis Fr. 600.– b. in vermögensrechtlichen Streitigkeiten bei einem Streitwert
+
+| aa. | bis   Fr.   50 000.– | Fr.   200.– bis Fr.     400.– |
 |---|---|---|
+| bb. | über Fr.   50 000.–  bis Fr. 100 000.– | Fr.   300.– bis Fr.     600.– |
+| cc. | über Fr. 100 000.–  bis Fr. 500 000.– | Fr.   500.– bis Fr.  1 000.– |
+| dd. | über Fr. 500 000.– | Fr.   800.– bis Fr.  2 000.–[^art_4-1] |
 
 <sup>2</sup> Für einen Entscheid nach Artikel 212 ZPO oder einen Urteilsvorschlag nach den Artikeln 210 f. ZPO kann ein Zuschlag von 100 bis 500 Franken erhoben werden.
 
+[^art_4-1]: Fassung gemäss Änderung vom 28. August 2012, in Kraft seit dem 1. Oktober 2012 (G 2012 225).
+
 #### § 5 Ordentliches Verfahren <a id="art-5"></a>
 
-<sup>1</sup> In nicht vermögensrechtlichen Streitigkeiten beträgt die Gebühr 1000 bis 12000 Franken.
+<sup>1</sup> In nicht vermögensrechtlichen Streitigkeiten beträgt die Gebühr 1000 bis 12 000 Franken.
 
 <sup>2</sup> In vermögensrechtlichen Streitigkeiten beträgt die Gebühr bei einem Streitwert
 
-| a. | bis   Fr.     50 000.– | Fr.   1 500.– bis Fr.     5 000.– |
+| a. | bis   Fr.       50 000.– | Fr.   1 500.– bis Fr.     5 000.– |
 |---|---|---|
-| b. | über Fr.     50 000.–  bis Fr.   100 000.– | Fr.   2 500.– bis Fr.     8 000.– |
-| c. | über Fr.   100 000.–  bis Fr.   200 000.– | Fr.   5 000.– bis Fr.   12 000.– |
-| d. | über Fr.   200 000.–  bis Fr.   500 000.– | Fr.   7 500.– bis Fr.   25 000.– |
-| e. | über Fr.   500 000.–  bis Fr. 1000 000.– | Fr. 10 000.– bis Fr.   40 000.– |
-| f. | über Fr. 1 000000.– bis Fr. 5000 000.– | Fr. 15 000.– bis Fr. 120 000.– |
-| g. | über Fr. 5 000000.– | Fr. 50 000.– bis Fr. 150 000.– |
+| b. | über Fr.       50 000.–  bis Fr.   100 000.– | Fr.   2 500.– bis Fr.     8 000.– |
+| c. | über Fr.     100 000.–  bis Fr.   200 000.– | Fr.   5 000.– bis Fr.   12 000.– |
+| d. | über Fr.     200 000.–  bis Fr.   500 000.– | Fr.   7 500.– bis Fr.   25 000.– |
+| e. | über Fr.     500 000.–  bis Fr. 1 000 000.– | Fr. 10 000.– bis Fr.   40 000.– |
+| f. | über Fr.  1 000 000.–  bis Fr. 5 000 000.– | Fr. 30 000.– bis Fr. 125 000.–[^art_5-1] |
+
+4
+
+| g. | über Fr.   5 000 000.–  bis Fr. 10 000 000.– | Fr. 50 000.– bis Fr. 250 000.–[^art_5-2] |
+|---|---|---|
+| h. | über Fr. 10 000 000.– | 1–2,5 % des Streitwerts[^art_5-3] |
+
+[^art_5-1]: Fassung gemäss Änderung vom 28. August 2012, in Kraft seit dem 1. Oktober 2012 (G 2012 225).
+[^art_5-2]: Fassung gemäss Änderung vom 28. August 2012, in Kraft seit dem 1. Oktober 2012 (G 2012 225).
+[^art_5-3]: Eingefügt durch Änderung vom 28. August 2012, in Kraft seit dem 1. Oktober 2012 (G 2012 225).
 
 #### § 6 Vereinfachtes Verfahren <a id="art-6"></a>
 
-<sup>1</sup> In nicht vermögensrechtlichen Streitigkeiten beträgt die Gebühr 500 bis 5000 Franken. 4
+<sup>1</sup> In nicht vermögensrechtlichen Streitigkeiten beträgt die Gebühr 500 bis 5000 Franken.
 
 <sup>2</sup> In vermögensrechtlichen Streitigkeiten beträgt die Gebühr bei einem Streitwert
 
 | a. | bis   Fr.     30 000.– | Fr.      500.– bis Fr.     3 000.– |
 |---|---|---|
-| b. | über Fr.     30 000.– bis Fr.     50000.– | Fr.   1 000.– bis Fr.     3 500.– |
-| c. | über Fr.     50 000.– bis Fr.   100000.– | Fr.   2 000.– bis Fr.     5 000.– |
-| d. | über Fr.   100 000.– bis Fr.   200000.– | Fr.   2 500.– bis Fr.     8 000.– |
+| b. | über Fr.     30 000.– bis Fr.     50 000.– | Fr.   1 000.– bis Fr.     3 500.– |
+| c. | über Fr.     50 000.– bis Fr.   100 000.– | Fr.   2 000.– bis Fr.     5 000.– |
+| d. | über Fr.   100 000.– bis Fr.   200 000.– | Fr.   2 500.– bis Fr.     8 000.– |
 | e. | über Fr.   200 000.– | Fr.   3 000.– bis Fr.   10 000.– |
 
 #### § 7 Summarisches Verfahren <a id="art-7"></a>
@@ -115,15 +131,17 @@ a. Verfahren nach der Schweizerischen Zivilprozessordnung
 
 <sup>1</sup> Im Scheidungsverfahren nach den Artikeln 274–294 ZPO und im Verfahren betreffend Auflösung und Ungültigkeit der eingetragenen Partnerschaft nach Artikel 307 ZPO beträgt die Gebühr 1000 bis 10000 Franken.
 
-<sup>2</sup> Werden im Scheidungsverfahren güterrechtliche Ansprüche oder im Verfahren betreffend Auflösung und Ungültigkeit der eingetragenen Partnerschaft vermögensrechtliche Ansprüche über 100000 Franken geltend gemacht, kommen die Ansätze von § 5 Absatz 2c–g zur Anwendung.
+<sup>2</sup> Werden im Scheidungsverfahren güterrechtliche Ansprüche oder im Verfahren betreffend Auflösung und Ungültigkeit der eingetragenen Partnerschaft vermögensrechtliche Ansprüche über 100000 Franken geltend gemacht, kommen die Ansätze von § 5 Absatz 2c–h zur Anwendung.[^art_8-1]
 
 <sup>3</sup> In Verfahren nach den Artikeln 295–301 ZPO und den Artikeln 303 und 304 ZPO beträgt die Gebühr 500 bis 5000 Franken.
 
 <sup>4</sup> Bei Entscheiden im summarischen Verfahren kommen die Ansätze von § 7 zur Anwendung.
 
+[^art_8-1]: Fassung gemäss Änderung vom 28. August 2012, in Kraft seit dem 1. Oktober 2012 (G 2012 225).
+
 #### § 9 <a id="art-9"></a>
 
-Berufungsverfahren Im Berufungsverfahren gilt der gleiche Gebührenrahmen wie in der Vorinstanz.
+Berufungsverfahren Im Berufungsverfahren gilt der gleiche Gebührenrahmen wie in der Vorinstanz. 5
 
 #### § 10 <a id="art-10"></a>
 
@@ -133,7 +151,7 @@ Beschwerdeverfahren Im Beschwerdeverfahren gilt der gleiche Gebührenrahmen wie 
 
 <sup>1</sup> Die Gebühr für den Entscheid über das Revisionsgesuch beträgt 1000 bis 5000 Franken.
 
-<sup>2</sup> Entscheidet die Revisionsinstanz in der Sache neu, gelten die Ansätze des ursprünglichen Verfahrens. 5
+<sup>2</sup> Entscheidet die Revisionsinstanz in der Sache neu, gelten die Ansätze des ursprünglichen Verfahrens.
 
 #### § 12 <a id="art-12"></a>
 
@@ -164,7 +182,7 @@ c. Verfahren nach der Strafprozessordnung und der Jugendstrafprozessordnung
 | d. | für nachträgliche Entscheide | Fr. 100.– bis Fr.   1 000.– |
 | e. | für selbständige Einziehungsverfahren | Fr. 100.– bis Fr.   4 000.– |
 
-<sup>2</sup> Die Gebühren der Staatsanwaltschaft im Jugendstrafrecht betragen 50 bis 2000 Franken.
+<sup>2</sup> Die Gebühren der Staatsanwaltschaft im Jugendstrafrecht betragen 50 bis 2000 Franken. 6
 
 #### § 16 <a id="art-16"></a>
 
@@ -172,7 +190,7 @@ Oberstaatsanwaltschaft Die Oberstaatsanwaltschaft bezieht für Entscheide eine G
 
 #### § 17 <a id="art-17"></a>
 
-Jugendgericht Im Verfahren vor Jugendgericht beträgt die Gerichtsgebühr 300 bis 2000 Franken. 6
+Jugendgericht Im Verfahren vor Jugendgericht beträgt die Gerichtsgebühr 300 bis 2000 Franken.
 
 #### § 18 <a id="art-18"></a>
 
@@ -211,9 +229,9 @@ Zwangsmassnahmengericht Im Verfahren vor dem Zwangsmassnahmengericht beträgt di
 
 <sup>1</sup> Der amtliche Verteidiger oder die amtliche Verteidigerin hat Anspruch auf ein Honorar und auf den Ersatz der Auslagen.
 
-<sup>2</sup> Das Honorar beträgt 85 Prozent der nach § 30 und § 32 festgesetzten Gebühr. Sofern die beschuldigte Person keine Kosten trägt, beträgt das Honorar 100 Prozent dieser Gebühr.
+<sup>2</sup> Das Honorar beträgt 85 Prozent der nach § 30 und § 32 festgesetzten Gebühr. Sofern die beschuldigte Person keine Kosten trägt, beträgt das Honorar 100 Prozent dieser Gebühr. 7
 
-<sup>3</sup> Für den notwendigen Zeitaufwand zwischen 20.00 Uhr und 7.00 Uhr sowie am Sonntag kann ein Nacht- beziehungsweise Sonntagszuschlag von maximal 100 Franken pro Stunde zugesprochen werden. 7
+<sup>3</sup> Für den notwendigen Zeitaufwand zwischen 20.00 Uhr und 7.00 Uhr sowie am Sonntag kann ein Nacht- beziehungsweise Sonntagszuschlag von maximal 100 Franken pro Stunde zugesprochen werden.
 
 ### 2. Auslagen
 
@@ -255,7 +273,7 @@ Vertreter oder Vertreterin des Kindes Die Entschädigung für den Vertreter oder
 
 #### § 28 <a id="art-28"></a>
 
-Mediatorinnen und Mediatoren Die nach Artikel 218 Absatz 2 ZPO oder nach Artikel 17 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^art_28-1]  (JStPO) eingesetzten Mediatorinnen und Mediatoren werden in analoger Anwendung von § 25 entschädigt.
+Mediatorinnen und Mediatoren Die nach Artikel 218 Absatz 2 ZPO oder nach Artikel 17 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^art_28-1] (JStPO) eingesetzten Mediatorinnen und Mediatoren werden in analoger Anwendung von § 25 entschädigt.
 
 [^art_28-1]: SR 312.1
 
@@ -319,9 +337,11 @@ Stundung, Ermässigung und Erlass Die Behörde kann von Amtes wegen oder auf Ges
 
 ### § 36 Gebühren <a id="art-36"></a>
 
-<sup>1</sup> Es werden folgende Gebühren verrechnet: a. nachträgliche Akteneinsicht Fr. 20.– bis Fr. 100.– b. Abgabe eines anonymisierten Urteils/Entscheids Fr.   5.– pro Seite c. Abgabe eines nicht anonymisierten Urteils/Entscheids Fr.   1.– pro Seite d. Rechtskraftbescheinigung (mehr als 3 Monate nach Zustellung  Fr. 20.– bis Fr. 50.– Urteil/Entscheid) e. Kopieren von Schriftstücken –   A4-Kopie schwarz-weiss Fr. –.50 pro Kopie –   A4-Kopie farbig Fr. –.70 pro Kopie –   A3-Kopie Fr. 1.– pro Kopie f. andere Vervielfältigungen effektive Kosten g. andere Dienstleistungen Fr. 20.– bis Fr. 500.–
+<sup>1</sup> Es werden folgende Gebühren verrechnet: a. nachträgliche Akteneinsicht Fr. 20.– bis Fr. 100.– b. Abgabe eines anonymisierten Urteils/Entscheids Fr.   5.– pro Seite c. Abgabe eines nicht anonymisierten Urteils/Entscheids Fr.   1.– pro Seite d. Rechtskrafts- bzw. Vollstreckbarkeitsbescheinigungen Fr. 20.– bis Fr. 50.–[^art_36-1] (mehr als 3 Monate nach Zustellung Urteil/Entscheid) e. Kopieren von Schriftstücken –   A4-Kopie schwarz-weiss Fr. –.50 pro Kopie –   A4-Kopie farbig Fr. –.70 pro Kopie –   A3-Kopie Fr. 1.– pro Kopie f. andere Vervielfältigungen effektive Kosten g. andere Dienstleistungen Fr. 20.– bis Fr. 500.–
 
 <sup>2</sup> Die Gebühr kann bis zu 50 Prozent erhöht werden, wenn die Dienstleistung auf Ersuchen hin dringlich verrichtet wird. 11
+
+[^art_36-1]: Fassung gemäss Änderung vom 28. August 2012, in Kraft seit dem 1. Oktober 2012 (G 2012 225).
 
 ### § 37 <a id="art-37"></a>
 
@@ -331,7 +351,7 @@ Auslagen Es werden die effektiven Auslagen in Rechnung gestellt.
 
 ### § 38 <a id="art-38"></a>
 
-Aufhebung bisherigen Rechts Die Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren sowie in weiteren Verfahren (Kostenverordnung) vom 6. November 2003[^art_38-1]  wird aufgehoben.
+Aufhebung bisherigen Rechts Die Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren sowie in weiteren Verfahren (Kostenverordnung) vom 6. November 2003[^art_38-1] wird aufgehoben.
 
 [^art_38-1]: G 2003 334 (SRL Nr. 265)
 
