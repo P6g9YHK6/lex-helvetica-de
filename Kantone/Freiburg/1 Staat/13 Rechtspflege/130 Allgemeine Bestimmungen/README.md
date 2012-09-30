@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [130.1](130.1%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2007-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [130.11](130.11%20Justizreglement%20%28JR%29.md) | Justizreglement | JR | 2008-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [130.21](130.21%20Reglement%20des%20Justizrats%20%28JRR%29.md) | Reglement des Justizrats | JRR | 2008-01-01 | 2011-01-01 ([FR 2011_035](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/71/pdf_file)) |
+| [130.41](130.41%20Verordnung%20des%20Justizrates%20betreffend%20die%20Ver%C3%B6ffentlichung%20der%20internen%20Reglemente%E2%80%A6.md) | Verordnung des Justizrates betreffend die Veröffentlichung der internen Reglemente der Gerichtsbehörden |  | 2012-10-01 | 2012-10-01 ([FR 2013_031](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3677/pdf_file)) |
 | [130.421](130.421%20Richtlinien%20des%20Kantonsgerichts%20%C3%BCber%20die%20Vorarchivierung%20von%20Gerichtsakten%20und%20deren%20Ablieferung%E2%80%A6.md) | Richtlinien des Kantonsgerichts über die Vorarchivierung von Gerichtsakten und deren Ablieferung an das Staatsarchiv |  | 2011-01-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
 | [130.5](130.5%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28AGOHG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten | AGOHG | 1996-07-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [130.61](130.61%20Beschluss%20betreffend%20die%20Festsetzung%20der%20Entsch%C3%A4digungen%20der%20Mitglieder%20der%20Gerichtsbeh%C3%B6rden.md) | Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden |  | 2011-01-01 | 2011-01-01 |
