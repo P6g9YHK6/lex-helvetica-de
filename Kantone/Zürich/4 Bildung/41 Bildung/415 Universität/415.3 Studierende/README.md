@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [415.321](415.321%20Verordnung%20%C3%BCber%20die%20Studiengeb%C3%BChren%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Verordnung über die Studiengebühren an der Universität Zürich |  | 2001-10-01 | 2012-05-01 |
 | [415.322](415.322%20Verordnung%20%C3%BCber%20die%20zus%C3%A4tzliche%20Studiengeb%C3%BChr%20von%20ausl%C3%A4ndischen%20Studierenden%20an%20der%20Universit%C3%A4t.md) | Verordnung über die zusätzliche Studiengebühr von ausländischen Studierenden an der Universität |  | 1998-10-01 | 2012-05-01 |
 | [415.33](415.33%20Disziplinarverordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Disziplinarverordnung der Universität Zürich |  | 1998-04-22 | 2011-01-01 |
+| [415.34](415.34%20Statuten%20der%20%C3%B6ffentlich-rechtlichen%20K%C3%B6rperschaft%20des%20Verbands%20der%20Studierenden%20der%20Universit%C3%A4t%E2%80%A6%20%28VSUZH%29.md) | Statuten der öffentlich-rechtlichen Körperschaft des Verbands der Studierenden der Universität Zürich (VSUZH) |  | 2012-10-01 | 2012-10-01 |
 | [415.36](415.36%20Reglement%20f%C3%BCr%20die%20kantonalen%20Maturit%C3%A4tspr%C3%BCfungen.md) | Reglement für die kantonalen Maturitätsprüfungen |  | 1992-10-06 | 1992-10-06 |
