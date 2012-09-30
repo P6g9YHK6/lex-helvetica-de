@@ -4,44 +4,87 @@ nr: "865a"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "Kantonale Zulassungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/865a"
-version_date: "2010-02-01"
+version_date: "2012-10-01"
 type: "Verordnung"
 adopted: "2012-05-22"
 in_force_since: "2005-07-04"
 source_format: "pdf"
 ---
 
-## Nr. 865a Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung im Kanton Luzern (Kantonale Zulassungsverordnung) 
+# Nr. 865a Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung 
 
-## vom 3. Dezember 2002 * (Stand 1. Februar 2010)
+## vom 22. Mai 2012* (Stand 1. Oktober 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 2 Absatz 1a, 3, 3a Absatz 2 sowie 4 der Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung vom 3. Juli 2002[^vom_3_dezember_2002_stand_1_februar_2010-1],[^vom_3_dezember_2002_stand_1_februar_2010-2] auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 3 Absatz 2m und 5a Absatz 7 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^vom_22_mai_2012_stand_1_oktober_2012-1] auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_3_dezember_2002_stand_1_februar_2010-1]: SR 832.103. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^vom_3_dezember_2002_stand_1_februar_2010-2]: Fassung des Ingresses gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. Februar 2010 (G 2010 34). 
+[^vom_22_mai_2012_stand_1_oktober_2012-1]: SRL Nr. 865
 
-### § 1 <a id="art-1"></a>
+## I. Revisionsstelle
+
+### ,
+
+#### § 1 <a id="art-1"></a>
 
 2
 
-### Zuständige Behörde
+## II. Liste säumiger Prämienzahlerinnen und -zahler
 
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement entscheidet über die Zulassung eines Leistungserbringers zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung. Es entscheidet auch über Ausnahmezulassungen gemäss Artikel 3 der bundesrätlichen Zulassungsverordnung.
+Zugriffsberechtigung
 
-<sup>2</sup> Es meldet der Branchenorganisation der Krankenversicherer santésuisse alle Erteilungen und Ablehnungen von Zulassungen.
+<sup>1</sup> Zum Zugriff auf die Liste säumiger Prämienzahlerinnen und -zahler (im Folgenden Liste genannt) sind berechtigt a. die Luzerner Gemeinden, b. die Leistungserbringer gemäss Artikel 35 Absatz 2 KVG, c. die Dienststelle Gesundheit, d. die Ausgleichskasse Luzern.
 
-### Verfall der Zulassungen
+<sup>2</sup> Die Zugriffsberechtigung wird nur jenen natürlichen Personen erteilt, die bei den gemäss Absatz 1 berechtigten Benutzerinnen und Benutzern Aufgaben erfüllen, die eine Einsicht in die Liste notwendig machen können. Der Stelle für ausstehende Prämien und Kostenbeteiligungen sind Name, Vorname, Funktion und Adresse dieser Personen am Arbeitsplatz anzugeben. Die Leistungserbringer gemäss Absatz 1b haben zudem ihre Zahlstellennummer mitzuteilen.
 
-#### § 2a[^art_2a-1] <a id="art-2a"></a>
+<sup>3</sup> Wer Daten aus der Liste bezieht, ist verantwortlich für die Einhaltung des Berufs- beziehungsweise Amtsgeheimnisses und der Vorschriften des Gesetzes über den Schutz von Personendaten vom 2. Juli 1990[^art_2-1] .
 
-Die Zulassung verfällt, wenn der Leistungserbringer nicht innert zwölf Monaten nach ihrer Erteilung von ihr Gebrauch macht, indem er zu Lasten der obligatorischen Krankenpflegeversicherung tätig wird.
+<sup>4</sup> Die Stelle für ausstehende Prämien und Kostenbeteiligungen löscht Zugriffsberechtigungen, wenn davon mehr als ein Jahr lang kein Gebrauch gemacht wird.
 
-[^art_2a-1]: Eingefügt durch Änderung vom 5. Juli 2005, in Kraft seit dem 4. Juli 2005 (G 2005 259).
+[^art_2-1]: SRL Nr. 38
 
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
+
+Einsichtnahme
+
+<sup>1</sup> Die Einsichtnahme in die Liste erfolgt elektronisch im Abrufverfahren mit einem Benutzernamen und einem Passwort.
+
+<sup>2</sup> Bei der Einsichtnahme sind Name, Vorname und Geburtsdatum der versicherten Person oder deren Versichertennummer anzugeben.
+
+### § 4 <a id="art-4"></a>
+
+Protokollierung Sämtliche Einsichtnahmen werden durch die Stelle für ausstehende Prämien und Kostenbeteiligungen elektronisch protokolliert und periodisch kontrolliert.
+
+### 3
+
+#### § 5 <a id="art-5"></a>
+
+Nr. 856a
+
+#### § 6 <a id="art-6"></a>
+
+Missbrauch Die Stelle für ausstehende Prämien und Kostenbeteiligungen kann Zugriffsberechtigungen bei Missbrauch entziehen.
+
+### liegt vor, wenn ohne sofortige Behand-
+
+#### § 7 <a id="art-7"></a>
+
+Notfallbehandlung Ein Notfall im Sinn von § 5a Absatz 6 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_7-1] lung erhebliche gesundheitliche Schäden oder der Tod der versicherten Person zu befürchten sind.
+
+[^art_7-1]: SRL Nr. 865
+
+## III. Schlussbestimmungen
+
+### wird aufgehoben.
+
+#### § 8 <a id="art-8"></a>
+
+Aufhebung eines Erlasses Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. Dezember 2006[^art_8-1]
+
+[^art_8-1]: G 2006 473 (SRL Nr. 865c)
+
+#### § 9 <a id="art-9"></a>
