@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 113](https://img.shields.io/badge/Erlasse-113-A3261F)
+![Erlasse: 114](https://img.shields.io/badge/Erlasse-114-A3261F)
 
 ## Erlasse
 
@@ -119,5 +119,6 @@
 | [790.510](790.510%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABDielenberg-Hangelimatt%C2%BB%2C%20Oberdorf%20und%20Niederdorf.md) | Verordnung über das Naturschutzgebiet «Dielenberg-Hangelimatt», Oberdorf und Niederdorf |  | 2012-07-01 | 2012-07-01 |
 | [790.511](790.511%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABUf%20Geren%C2%BB%2C%20Laufen.md) | Verordnung über das Naturschutzgebiet «Uf Geren», Laufen |  | 2012-10-01 | 2012-10-01 |
 | [790.512](790.512%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMittler%20St%C3%BCrmen%C2%BB%2C%20Laufen.md) | Verordnung über das Naturschutzgebiet «Mittler Stürmen», Laufen |  | 2012-10-01 | 2012-10-01 |
+| [790.513](790.513%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABH%C3%BCttenboden%C2%BB%2C%20Laufen.md) | Verordnung über das Naturschutzgebiet «Hüttenboden», Laufen |  | 2012-10-01 | 2012-10-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
