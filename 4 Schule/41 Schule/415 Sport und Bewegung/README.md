@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [415.011.2](415.011.2%20Verordnung%20des%20BASPO%20%C3%BCber%20%C2%ABJugend%20und%20Sport%C2%BB%20%28J%2BS-V-BASPO%29.md) | Verordnung des BASPO vom 12. Juli 2012 über «Jugend und Sport» (J+S-V-BASPO) | J+S-V-BASPO | 2012-10-01 | 2012-10-01 ([AS 2012 4035](https://fedlex.data.admin.ch/eli/oc/2012/463)) |
 | [415.012](415.012%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Hochschule%20f%C3%BCr%20Sport%20Magglingen%20%28EHSM-Verordnung%2C%20EHSM-V%29%20%282012%29.md) | Verordnung des VBS vom 3. August 2012 über die Eidgenössische Hochschule für Sport Magglingen (EHSM-Verordnung, EHSM-V) | EHSM-V | 2012-10-01 | 2012-10-01 ([AS 2012 4623](https://fedlex.data.admin.ch/eli/oc/2012/566)) |
 | [415.051.1](415.051.1%20Verordnung%20%C3%BCber%20die%20nationale%20Datenbank%20f%C3%BCr%20Sport%20%28VNDS%29.md) | Verordnung vom 30. Oktober 2002 über die nationale Datenbank für Sport (VNDS) | VNDS | 2003-01-01 | 2003-01-01 ([AS 2002 4023](https://fedlex.data.admin.ch/eli/oc/2002/643)) |
+| [415.1](415.1%20Bundesgesetz%20%C3%BCber%20die%20Informationssysteme%20des%20Bundes%20im%20Bereich%20Sport%20%28IBSG%29%20%282011%29.md) | Bundesgesetz vom 17. Juni 2011 über die Informationssysteme des Bundes im Bereich Sport (IBSG) | IBSG | 2012-10-01 | 2012-10-01 ([AS 2012 4639](https://fedlex.data.admin.ch/eli/oc/2012/567)) |
