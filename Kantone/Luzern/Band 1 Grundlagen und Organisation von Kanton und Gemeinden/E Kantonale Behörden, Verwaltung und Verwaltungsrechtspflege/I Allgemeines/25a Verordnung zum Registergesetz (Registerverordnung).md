@@ -4,7 +4,7 @@ nr: "25a"
 title: "Verordnung zum Registergesetz"
 short: "Registerverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/25a"
-version_date: "2012-01-01"
+version_date: "2012-10-01"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "2010-01-01"
@@ -13,33 +13,31 @@ source_format: "pdf"
 
 # Nr. 25a Verordnung zum Registergesetz (Registerverordnung) 
 
-## vom 27. November 2009* (Stand 1. Januar 2012)
+## vom 27. November 2009* (Stand 1. Oktober 2012)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes vom 25. Mai 2009[^vom_27_november_2009_stand_1_januar_2012-1] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes vom 25. Mai 2009[^vom_27_november_2009_stand_1_oktober_201-1], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_27_november_2009_stand_1_januar_2012-1]: SRL Nr. 25
+[^vom_27_november_2009_stand_1_oktober_201-1]: SRL Nr. 25
 
-### .
+### § 1 <a id="art-1"></a>
 
-#### § 1 <a id="art-1"></a>
-
-Aufbau und Nachführung der kantonalen Einwohnerplattform Die Gemeinden übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten zum Aufbau und zur Nachführung der kantonalen Einwohnerplattform nach § 9 des Registergesetzes vom 25. Mai 2009[^art_1-1]
+Aufbau und Nachführung der kantonalen Einwohnerplattform Die Gemeinden übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten zum Aufbau und zur Nachführung der kantonalen Einwohnerplattform nach § 9 des Registergesetzes vom 25. Mai 2009[^art_1-1].
 
 [^art_1-1]: SRL Nr. 25. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
 Nachführung des kantonalen Gebäude- und Wohnungsregisters Folgende Stellen übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten gemäss § 10 Absatz 3 des Registergesetzes zur Nachführung des kantonalen Gebäude- und Wohnungsregisters: a. die Baubewilligungsbehörden der Gemeinden, b. die für die Geoinformation zuständige kantonale Stelle, c. die Gebäudeversicherung des Kantons Luzern.
 
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
 2
 
-#### § 4 <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
 Zugriff auf die kantonalen Register
 
@@ -61,7 +59,7 @@ Zugriff auf die kantonalen Register
 
 Gebühren
 
-<sup>1</sup> Die zentrale Statistikstelle des Kantons erhebt für den Zugriff auf die kantonalen Register eine Gebühr. Es kommt dabei § 4 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle vom 11. Dezember 2007<sup>5</sup>  zur Anwendung.
+<sup>1</sup> Die zentrale Statistikstelle des Kantons erhebt für den Zugriff auf die kantonalen Register eine Gebühr. Es kommt dabei § 4 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle vom 11. Dezember 2007<sup>5</sup> zur Anwendung.
 
 <sup>3</sup> <sup>SRL Nr. 38</sup>
 
@@ -91,9 +89,9 @@ Die Gemeinden übermitteln der Schweizerischen Post nach den Weisungen der zentr
 
 #### § 8 <a id="art-8"></a>
 
-4 5
+4
 
-Anhang 1<sup>1</sup>
+<sup>1</sup> Anhang2
 
 Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung)
 
@@ -134,7 +132,7 @@ Merkmale (ohne Identifikatoren) <sup>Merkmalsgruppen</sup>
 | Feuerwehrpflicht | X | – | – | – | – | – | – |
 | – = keine Berechtigung | X = Berechtigung |
 
-<sup>1</sup> <sup>Fassung</sup> <sup>gemäss</sup> <sup>Änderung</sup> <sup>vom</sup> <sup>29.</sup> <sup>November</sup> <sup>2011,</sup> <sup>in</sup> <sup>Kraft</sup> <sup>seit</sup> <sup>dem</sup> <sup>1.</sup> <sup>Januar</sup> <sup>2012</sup> <sup>(G</sup> <sup>2011</sup> <sup>362).</sup> 6
+<sup>1</sup> <sup>Fassung gemäss Änderung vom 18. September 2012, in Kraft seit dem 1. Oktober 2012 (G 2012 235).</sup> 5
 
 A1-2 Ereignisgruppen
 
@@ -195,24 +193,30 @@ Umwandlung Meldeverhältnis
 
 Antrag Verlängerung Ausländerbewilligung
 
-Sorgerecht, <sup>Vormundschaftliche Massnahme</sup> F zivilrechtliche Handlungsfähigkeit Aufhebung vormundschaftliche Massnahme
+| F | Sorgerecht, | Anordnung Massnahme Kindes- und Erwachsenenschutz |
+|---|---|---|
 
-Wechsel vormundschaftliche Massnahme
+zivilrechtliche Handlungsfähigkeit Aufhebung Massnahme Kindes- und Erwachsenenschutz
+
+Wechsel Massnahme Kindes- und Erwachsenenschutz
 
 Änderung Sorgerecht
 
 | G | Spezial | Konfessionswechsel |
 |---|---|---|
 
-7
+6
 
 A1-3 Zugriffsberechtigung Stellen
 
 | Merkmals- | Identifikatoren | Ereignis- | Raum Historie Export | Abo |
 |---|---|---|---|---|
 | gruppe | gruppen |
-| Stellen | AHVN EGID EWID |
+
+Stellen AHVN <sup>EGID</sup> <sup>EWID</sup>
+
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) |
+|---|---|---|---|---|---|---|---|---|
 
 Lustat Statistik Luzern
 
@@ -223,15 +227,24 @@ Zentrale Statistikstelle und registerführende Stelle
 
 Gemeinden
 
-| Einwohnerkontrolle | M1 | X | X | X | A bis G | GD | X | X | X |
-|---|---|---|---|---|---|---|---|---|---|
+| M1 | X | X | X | A bis G | GD | X | X | X |
+|---|---|---|---|---|---|---|---|---|
+
+Einwohnerkontrolle
+
+| M2 | – | – | – | – | KT | – | X | X |
+|---|---|---|---|---|---|---|---|---|
+
+Kindes- und Erwachsenenschutzbehörden
 
 Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 
 Bau-, Umwelt- und Wirtschaftsdepartement
 
-| DS Landwirtschaft und Wald | M4 | – | X | – | B, E | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|---|
+| M4 | – | X | – | B, E | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|
+
+DS Landwirtschaft und Wald
 
 DS Raumentwicklung, Wirtschaftsförderung und
 
@@ -242,10 +255,8 @@ Geoinformation: Bewilligungs- und Koordinationszentrale
 
 Bildungs- und Kulturdepartement
 
-| M2 | X | – | – | B bis F | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-DS Berufs- und Weiterbildung: Fachstelle Stipendien
+| DS Berufs- und Weiterbildung: Fachstelle Stipendien | M2 | X | – | – | B bis F | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|---|
 
 Finanzdepartement
 
@@ -254,8 +265,10 @@ Finanzdepartement
 
 DS Finanzen
 
-| DS Steuern | M1 | X | X | X | A bis G | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|---|
+| M1 | X | X | X | A bis G | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|
+
+DS Steuern
 
 Gesundheits- und Sozialdepartement
 
@@ -284,21 +297,33 @@ DS Soziales und Gesellschaft: Opferhilfe
 
 DS Wirtschaft und Arbeit (wira): Arbeitsämter (RAV)
 
-| DS wira: Stab Recht | M4 | X | – | – | B, E | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|---|
+| M4 | X | – | – | B, E | KT | X | – | – |
+|---|---|---|---|---|---|---|---|---|
+
+DS wira: Stab Recht
+
 | M3 | X | – | – | B, E | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|
 
 DS wira: Arbeitslosenkasse
 
-| Luzerner Kantonsspital: Krebsregister | M2 | X | – | – | A, B, D, E | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|---|
+| M2 | X | – | – | A, B, D, E | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|
+
+Luzerner Kantonsspital: Krebsregister
+
 | M5 | X | – | – | A, E | KT | – | – | – |
+|---|---|---|---|---|---|---|---|---|
 
 Luzerner Psychiatrie
 
-| Ausgleichskasse Luzern | M2 | X | X | X | B bis F | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|---|
+| M2 | X | X | X | B bis F | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|
+
+Ausgleichskasse Luzern
+
 | M3 | X | – | – | B, E | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|
 
 IV-Stelle Luzern
 
@@ -334,9 +359,13 @@ DS Militär, Zivilschutz und Justizvollzug: Militär
 
 DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
 
-| Handelsregisteramt | M4 | – | – | – | B | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|---|
+| M4 | – | – | – | B | KT | X | – | – |
+|---|---|---|---|---|---|---|---|---|
+
+Handelsregisteramt
+
 | M2 | X | – | – | A bis F | KT | X | – | – |
+|---|---|---|---|---|---|---|---|---|
 
 Regierungsstatthalter und -statthalterinnen
 
@@ -345,16 +374,18 @@ Regierungsstatthalter und -statthalterinnen
 
 Staatsanwaltschaft
 
-| M7 | – | X | X | B, E | KT | – | – | – |
-|---|---|---|---|---|---|---|---|---|
-
-Gebäudeversicherung Luzern
+| Gebäudeversicherung Luzern | M7 | – | X | X | B, E | KT | – | – | – |
+|---|---|---|---|---|---|---|---|---|---|
 
 Gerichte
 
-| Obergericht | M2 | X | – | – | B, E | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|---|
+| M2 | X | – | – | B, E | KT | X | – | – |
+|---|---|---|---|---|---|---|---|---|
+
+Obergericht
+
 | M2 | X | X | X | B, E | KT | X | – | – |
+|---|---|---|---|---|---|---|---|---|
 
 Verwaltungsgericht
 
@@ -396,7 +427,7 @@ Schlichtungsbehörde für Miete und Pacht
 
 (8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 
-(9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement 8
+(9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement 7 8
 
 Anhang 2<sup>1</sup>
 
