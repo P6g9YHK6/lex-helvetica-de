@@ -17,7 +17,7 @@
 | [813.151](813.151%20Statut%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28USZ-Statut%29.md) | Statut des Universitätsspitals Zürich | USZ-Statut | 2010-04-01 | 2010-04-01 |
 | [813.151.5](813.151.5%20Hausordnung%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28USZ-Hausordnung%29.md) | Hausordnung des Universitätsspitals Zürich | USZ-Hausordnung | 2011-03-01 | 2011-03-01 |
 | [813.152](813.152%20Personalreglement%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28PR-USZ%29.md) | Personalreglement des Universitätsspitals Zürich | PR-USZ | 2009-02-01 | 2010-04-01 |
-| [813.153](813.153%20Finanzreglement%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28FinReg-USZ%29.md) | Finanzreglement des Universitätsspitals Zürich | FinReg-USZ | 2010-02-01 | 2010-02-01 |
+| [813.153](813.153%20Finanzreglement%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28FinReg-USZ%29.md) | Finanzreglement des Universitätsspitals Zürich | FinReg-USZ | 2010-02-01 | 2012-10-24 |
 | [813.155](813.155%20Taxordnung%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28TO%20USZ%29.md) | Taxordnung des Universitätsspitals Zürich | TO USZ | 2009-07-01 | 2012-01-01 |
 | [813.155.1](813.155.1%20Vollzugsverordnung%20zur%20Taxordnung%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28VVO%20TO%20USZ%29.md) | Vollzugsverordnung zur Taxordnung des Universitätsspitals Zürich | VVO TO USZ | 2009-07-01 | 2012-01-01 |
 | [813.16](813.16%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20Winterthur%20%28KSWG%29.md) | Gesetz über das Kantonsspital Winterthur | KSWG | 2007-01-01 | 2012-01-01 |
