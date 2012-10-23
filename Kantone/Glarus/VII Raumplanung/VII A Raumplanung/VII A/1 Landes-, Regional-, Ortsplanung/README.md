@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VII A/1/2](VII%20A-1-2%20Kantonaler%20Richtplan%202018.md) | Kantonaler Richtplan 2018 |  | 1988-12-14 | 2012-10-24 |
-| [VII A/1/3](VII%20A-1-3%20Kantonaler%20Richtplan%20Glarus%202018%20-%20Text.md) | Kantonaler Richtplan Glarus 2018 - Text |  | 2007-12-18 | 2007-12-18 |
+| [VII A/1/3](VII%20A-1-3%20Kantonaler%20Richtplan%20Glarus%202018%20-%20Text.md) | Kantonaler Richtplan Glarus 2018 - Text |  | 2007-12-18 | 2012-10-24 |
