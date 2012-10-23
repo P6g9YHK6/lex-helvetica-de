@@ -3,89 +3,81 @@ canton: "GL"
 nr: "VII A/1/4"
 title: "Kantonaler Richtplan Glarus 2004 - Plan"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.1.4"
-version_date: "2007-12-18"
+version_date: "2012-10-24"
 type: "Anderes"
 adopted: "2018-10-30"
 in_force_since: "2007-12-18"
 source_format: "pdf"
 ---
 
-# Kanton G arus
+# Kanton Glarus
 
-## Kantona er Richtp an gestützt auf &rt 3 bis 6 des
+## /
 
-## Raump anungs und Baugesetzes Kanton G arus K
+## Kantonaler Kantonaler
 
-## Äan/Cna Cï
+## "
 
-## Yichïp an
+## Richtplan Richtplan Teilbereich Energie Teilbereich Energie
 
-## f Ü Ü f o *mwxwMvvNwwi–w=-= m m- -w(jl
+## 1: 50`000
 
-## .
+## "
 
-## Vom Regierungsrat er assen: 21. September 2004 und 18. Dezember 2007 K Vom Landrat genehmigt: 27. &pri 2005, 26. &pri 2006 und 23. &pri 2008
+Genehmigungsexemplar
 
-## DaDVuaetOrpgdmeeasrrttPeeBamtUnmegDrnuMdtnaBGdsaaSsgsuLteaGubLfnK1Üd:15G:U0p'D50m,0gGw0gÜgemt, i2Ügf:J1a6nu.aÀr P2gLgi g2ÜÜ8 UDd 9 . ÜGDUGL 2 ÜÜ9 +äPvëw=mww w m–= =Wm%-% f=w w= «- W=Wv=wvgv«y+ßw o
+Vom Regierungsrat erlassen: 16.11.2010 und 4.9.2012
 
-Reproduz ert m t Bew gung von sw sstopo (B&081768)
+## "
 
-KLLSSSSs3û2113Efe14213GPPE N D E
+Vom Landrat genehmigt und in Kraft gesetzt: 24.08.2011 und 24.10.2012
 
-WSSSOnp)rdeotoSsudhrbsntEuatrnDdnuegsLanscU9dthureNneuMnnGtdznvsGvgocoeühnnwr9nteeenabratbteoeotn9n/aeR(zaÖvbueeoerBrgemrBf&teubLreeunadrndnaegdrursrbearteaugtttnauozm9nungrapüzyceuk0rrgü5Bec4wkepgde0ees0weu5netzusuvnerongm)fbBeruanrdbeestruantgaman1dôe4n p00g
+Vom Bundesrat genehmigt:  31.10.2013
 
-vZèwß W«« w++m wm N%w%- tv yJ«çv;vMs*tv;wwmJ+ïz;«wm+a,fZ;K»Mwfmmww»mxmW»mwwmmff7à K«(%ß
+## "
 
-++)w *Y-À% %W(SsÀ«ÈWÀm+Àjw§i»is)jjjv = ('% fH)«)î(t%jjz)N]
+Plan Nr.: 4385 - d Format: 89/84 Gez.: KOB Gepr.: AP Datum: 05.08.2009 Revision: d). 15.08.2012
 
-FLLLLTTGLKBBBBNau)))ooaaaaeaeunfLuuTNrnhhhtb9t9dsrr&nnntOo&poebewsshnNTUnatattnnoaeDrUsbhRsstft,zeessasnWccR/ttScnhhhe/emrrShaaeeUnnMGRdtneass’aNEee/UshTsfsnBttnbSDpexreSStoeseetu’ce’rCenpsLnn9UrhBBsntuH&sseS9saeNeFsreN’&nBsvasVrD9vBdguFttDnBa’ogaecfeTdESBnrenthbserRdb/dCeattpfeaSHsnHoetnàtgketOa&gedtgzneLF,efedfUtFTb’’àseNBBecsGehettessesSettn1aaotznnamuuddumnnsdgegre2,scPwhreodrWetànntwteer,rdFeenstksöentznuenng
+## "
 
-*jjYv§W§äfUm%w»jv%«Wfïjw)fwf(ïW*MvTVw»«è«]WM+«w]%gw%%wWI/Wjjjt- -»v&vU%www+-NWw%g?wg; ZY1ü[ët+]Y/*YiëÉfv%+Èz/èvYÀ»ÀWw*Y«ÀxÀ%À*ZÀÀ+Y%ÉÉ7Yfr*/xzÀWÀ*Y%»M*M*ML
+## Legende:
 
-V)MvY §Yç§yj§*(Ü;çjYjÄgWv((qç%m=ß wÉ«Wfjgj1j
+## Positivgebiet Wärmenutzung aus Grundwasser (Grundwasser erhärtet) (E2-4/4) Positivgebiet Wärmenutzung aus Grundwasser (Grundwasser vermutet) (E2-4/4) Grundwasserschutzzone keine Wärmenutzung aus Untergrund zulässig (E2-4/4)
 
-Tour st sche &ussch ussgeb ete, Festsetzung
+## "
 
-Tour st sche ntens vgeb ete s
+## Ausschlussgebiet für neue Wasserkraftanlagen (E2-5/1)
 
-Sommer, w –W nter, Voror ent erung
+## "
 
-BRLBMJ&a)muooogNhottpdooer&hbppgaTaebeenUnbevdvnRonsoegncntaeehUnbraceNfahüfe9ttDrgetoeoenWLnnbva&aeoNdeetnteDrrenBSBvraeeoCetnddHoeenn&uuaaFttutueTonnrSn99BSaeCedHreBUuetTudZnegutung
+## Vorranggebiet Natur- und Landschaftsschutz
 
-Mm mM %- % ÄwMLN+M »; %XvX%:ÄëÄfZkÀ+Ya%%YYJfmëi&fvA*YÀYxvww»*w«ÀJYmî*»w%--%- «ÉÉÉÉ%%YÀÉ11üü
+## "
 
-Landschaften von reg ona er Bedeutung
+## Einschränkung für neue Wasserkraftanlagen (E2-5/1) Wasserkraftnutzung Linth und Sernf gem. spezieller Regelung (E2-5/2) Intressengebiet Windenergienutzung, Zwischenergebnis (E2-4/3)
 
-Besonders wertvo e Geb ete des Hochgeb rges
+## Erdgastransportleitung (E2.3)
 
-W dt erkorr dore und W dwechse bere che m t überreg ona er Bedeutung
+## Elektrische Übertragungsleitung, bestehend (E2.2)
 
-L) WALD UND NATURGEFAHREN
+## Elektrische Übertragungsleitung, geplant (E2.2)
 
-Erforder che Fre ha tezone aufgrund Konzept Hochwasserschutz
+## KVA (E2.4)
 
-Erforder che &uszonung aufgrund Konzept Hochwasserschutz
+## ARA (E2.4)
 
-E) VERSORGUNG UND ENTSORGUNG, WE TERE R&UMNUTZUNGEN
+## Abwärmequellen (Industrie, Kraftwerke) (E2.4)
 
-E) S EDLUNGSW&SSERW RTSCH&FT
+## "
 
-Grundwasserschutzzonen gemàss Gewàsserschutzkarte 2003 (S1 und S2)
+## Wasserkraftwerk > 10 MW, bestehend (E2.5)
 
-Grundwasserschutzzonen gemàss Gewàsserschutzkarte 2003 (S3)
+## X
 
-Grundwasserschutzarea e gemàss Gewàsserschutzkarte 2003
+## Wasserkraftwerk > 10 MW, geplant/in Bau (E2.5)
 
-E) &BF&LLBEW RTSCH&FTUNG
+## Y
 
-Kehr chtverbrennungsan age, Bestand
+## Kantonsgrenze
 
-Depon estandorte ( nertstoffdepon e), Bestand
-
-E) &BB&U VON STE NEN UND ERDEN
-
-&bbaugeb ete, Bestand
-
-M tàr sche nteressenzonen
-
-300 Meter Sch essan agen von reg ona er Bedeutung
+sowie (2009) Kanton Glarus
