@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG zum ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2012-01-01"
+version_date: "2012-11-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -918,13 +918,7 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 § 182.
 
-##### § 183. <a id="art-183"></a>
-
-<sup>1</sup> Die Grundeigentümer sind gehalten, den Vermessungsbeamten das Betreten ihrer Grundstücke zum Zwecke der Vornahme von Vermessungsarbeiten jeder Art zu gestatten.
-
-<sup>2</sup> Ebenso haben die Grundeigentümer das Anbringen öffentlicher Vermessungszeichen zu gestatten.
-
-<sup>3</sup> Der Schaden ist zu ersetzen.
+§ 183.[^n71]
 
 #### VII. Enteignungsähnliche Beschränkungen
 
@@ -1004,9 +998,9 @@ Bei solchen Auseinandersetzungen ist der Wert des Eigentums, abgesehen von den d
 
 Von Gesetzes wegen bestehen folgende Pfandrechte:
 
-a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^n15], b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes,
+a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^n15],
 
-c.[^n42] zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^n12],
+b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes, c.[^n42] zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^n12],
 
 d.
 
@@ -1030,9 +1024,7 @@ Einen gesetzlichen Anspruch auf Errichtung eines Grundpfandrechts haben:
 
 a. und b.
 
-c. die Gemeinden für die Kosten des Vollzugs und der Ausführung von Quartierplänen sowie von Vollstreckungsmassnahmen, soweit sie Grundstücke betreffen,
-
-d. Staat, Gemeinden und andere Träger öffentlicher Werke für Gebühren aus der Inanspruchnahme öffentlichen Grundes.
+c. die Gemeinden für die Kosten des Vollzugs und der Ausführung von Quartierplänen sowie von Vollstreckungsmassnahmen, soweit sie Grundstücke betreffen, d. Staat, Gemeinden und andere Träger öffentlicher Werke für Gebühren aus der Inanspruchnahme öffentlichen Grundes.
 
 e.[^n41] der Staat für Staatsbeiträge an Investitionen, soweit nicht von Gesetzes wegen Pfandrechte gemäss § 194 lit. c und f bestehen und die Staatsbeiträge nicht Gemeinden oder Gemeindeverbindungen ausgerichtet werden.
 
@@ -1152,9 +1144,7 @@ Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Bele
 
 Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach dem Notariatsgesetz[^n4].
 
-##### § 222. <a id="art-222"></a>
-
-Über die Nachführung der Vermessungswerke erlässt der Regierungsrat eine Verordnung, durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie die Beaufsichtigung der Nachführungsarbeiten und die Nachführungskosten geregelt werden.
+§ 222.[^n71]
 
 ### Fünfter Abschnitt: Obligationenrecht
 
@@ -1374,7 +1364,7 @@ Ist der Erlös aus dem Grundstück eines Geschreiten ganz oder teilweise zur Bef
 
 <sup>2</sup> Der Zeitpunkt der Einführung für die einzelnen Gemeinden oder Gemeindeteile (§ 217) wird durch das Obergericht bestimmt[^n32]; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB[^n19] und trifft die erforderlichen Anordnungen.
 
-<sup>3</sup> Der Zeitpunkt der Durchführung der Vermessung für die einzelnen Gemeinden wird durch den Regierungsrat nach Anhörung des Obergerichtes bestimmt.
+<sup>3</sup> . . .[^n71]
 
 #### § 267. <a id="art-267"></a>
 
@@ -1402,9 +1392,7 @@ Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird di
 
 <sup>2</sup> Das Gericht teilt den rechtskräftigen Entscheid dem Grundbuchverwalter mit.
 
-#### § 272. <a id="art-272"></a>
-
-Der Regierungsrat erlässt Vorschriften über die Kostentragung für die Vermarkung und Vermessung der Grundstücke sowie für die Einführung des Grundbuches. Diese Vorschriften unterliegen der Genehmigung des Kantonsrates.
+§ 272.[^n71]
 
 #### § 273. <a id="art-273"></a>
 
@@ -1461,17 +1449,11 @@ Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch[^n19] (
 [^n9]: LS 631.1.
 [^n10]: LS 700.1.
 [^n11]: LS 722.1.
-
 [^n12]: LS 724.11.
-
 [^n13]: LS 781.
-
 [^n14]: LS 833.1.
-
 [^n15]: LS 862.1.
-
 [^n16]: LS 910.1.
-
 [^n17]: LS 921.1.
 
 [^n18]: LS 954.2.
@@ -1579,3 +1561,5 @@ Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch[^n19] (
 [^n69]: Fassung gemäss G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
 
 [^n70]: Aufgehoben durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+
+[^n71]: Aufgehoben durch Kantonales Geoinformationsgesetz vom 24. Oktober 2011 (OS 67, 330; ABl 2010, 1280). In Kraft seit 1. November 2012.
