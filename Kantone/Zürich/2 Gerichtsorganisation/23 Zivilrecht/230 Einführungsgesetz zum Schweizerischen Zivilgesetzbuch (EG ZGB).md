@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2012-01-01"
+version_date: "2012-11-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -84,7 +84,7 @@ Der Präsident des Gemeinderates oder die durch Gemeindebeschluss bezeichnete Am
 
 <sup>1</sup> Der Gemeinderat ist die zuständige Behörde:
 
-1.<sup>53</sup> 2.<sup>69</sup> für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören (Art. 84 ZGB<sup>19</sup>); §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011<sup>14</sup> gelten sinngemäss,
+1.<sup>53</sup> 2.<sup>69</sup> für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören (Art. 84 ZGB<sup>19</sup>); §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011[^art_34-1] gelten sinngemäss,
 
 3.<sup>53</sup>
 
@@ -98,6 +98,8 @@ Der Präsident des Gemeinderates oder die durch Gemeindebeschluss bezeichnete Am
 
 <sup>2</sup> Der Gemeinderat ist die zuständige Behörde, gegen welche sich im Falle von Art. 261 Abs. 2 a. E. ZGB<sup>19</sup> die Vaterschaftsklage zu richten hat.
 
+[^art_34-1]: LS 833.1.
+
 #### § 35.<sup>52</sup> <a id="art-35"></a>
 
 Im Fall von § 34 Ziff. 5 ist sowohl der Gemeinderat des Wohnsitzes als auch der Gemeinderat des Heimatortes zuständig.
@@ -110,7 +112,9 @@ Im Fall von § 34 Ziff. 5 ist sowohl der Gemeinderat des Wohnsitzes als auch d
 
 <sup>1</sup> Stiftungen, die nach ihrer Bestimmung dem Bezirk oder mehreren Gemeinden desselben angehören, stehen unter Aufsicht des Bezirksrates (Art. 84 ZGB<sup>19</sup>).
 
-<sup>2</sup> §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011<sup>14</sup> gelten sinngemäss.<sup>68</sup>
+<sup>2</sup> §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011[^art_37-1] gelten sinngemäss.<sup>68</sup>
+
+[^art_37-1]: LS 833.1.
 
 #### § 38. <a id="art-38"></a>
 
@@ -840,7 +844,9 @@ bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden Liegenschaft (F
 
 <sup>1</sup> Der Grundeigentümer hat Anspruch auf Ersatz allen Schadens.
 
-<sup>2</sup> Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechts<sup>13</sup>.
+<sup>2</sup> Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechts[^art_150-1].
+
+[^art_150-1]: LS 781.
 
 #### C. Inhalt und Beschränkungen des Grundeigentums
 
@@ -924,20 +930,17 @@ Für das Zuschneiden der Grünhecken und die Reparatur von Grenzmauern darf der 
 
 ##### § 180. <a id="art-180"></a>
 
-Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^art_180-1], das Strassengesetz[^art_180-2], das Wassergesetz<sup>12</sup>, das Forstgesetz<sup>17</sup> und die Bestimmungen zur Förderung der Landwirtschaft<sup>16</sup>. § 181.<sup>37</sup>
+Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^art_180-1], das Strassengesetz[^art_180-2], das Wassergesetz[^art_180-3], das Forstgesetz[^art_180-4] und die Bestimmungen zur Förderung der Landwirtschaft[^art_180-5]. § 181.<sup>37</sup>
 
 § 182.
 
+§ 183.<sup>71</sup>
+
 [^art_180-1]: LS 700.1.
 [^art_180-2]: LS 722.1.
-
-##### § 183. <a id="art-183"></a>
-
-<sup>1</sup> Die Grundeigentümer sind gehalten, den Vermessungsbeamten das Betreten ihrer Grundstücke zum Zwecke der Vornahme von Vermessungsarbeiten jeder Art zu gestatten.
-
-<sup>2</sup> Ebenso haben die Grundeigentümer das Anbringen öffentlicher Vermessungszeichen zu gestatten.
-
-<sup>3</sup> Der Schaden ist zu ersetzen.
+[^art_180-3]: LS 724.11.
+[^art_180-4]: LS 921.1.
+[^art_180-5]: LS 910.1.
 
 #### VII. Enteignungsähnliche Beschränkungen
 
@@ -953,9 +956,11 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>1</sup> Der Betroffene hat seine Ansprüche innert zehn Jahren seit dem Inkrafttreten der Eigentumsbeschränkung dem Gemeinwesen schriftlich anzumelden.
 
-<sup>2</sup> Werden die Ansprüche ganz oder teilweise bestritten, so hat das Gemeinwesen das in den §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten<sup>13</sup> vorgesehene Verfahren einzuleiten.
+<sup>2</sup> Werden die Ansprüche ganz oder teilweise bestritten, so hat das Gemeinwesen das in den §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^art_183-1] vorgesehene Verfahren einzuleiten.
 
 <sup>3</sup> Das Gemeinwesen ist jederzeit berechtigt, das Nichtbestehen einer Entschädigungspflicht oder die Höhe der Entschädigung von sich aus feststellen zu lassen.
+
+[^art_183-1]: LS 781.
 
 ##### § 183<sup>quater</sup>. <a id="art-183quater"></a>
 
@@ -965,7 +970,9 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>3</sup> Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 
-<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten<sup>13</sup> Anwendung.
+<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^art_183-2] Anwendung.
+
+[^art_183-2]: LS 781.
 
 #### D. Inhalt der einzelnen Dienstbarkeiten
 
@@ -1017,20 +1024,24 @@ Bei solchen Auseinandersetzungen ist der Wert des Eigentums, abgesehen von den d
 
 Von Gesetzes wegen bestehen folgende Pfandrechte:
 
-a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung<sup>15</sup>), b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes,
+a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^art_194-1]),
 
-c.<sup>42</sup> zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz<sup>12</sup>),
+b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes, c.<sup>42</sup> zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^art_194-2]),
 
 d.
 
-e.<sup>47</sup> zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz[^art_194-1]),
+e.<sup>47</sup> zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz[^art_194-3]),
 
-f.<sup>42</sup> zugunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz[^art_194-2]) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz<sup>12</sup>),
+f.<sup>42</sup> zugunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz[^art_194-4]) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz[^art_194-5]),
 
-g. zugunsten der öffentlichrechtlichen Genossenschaften und der vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes<sup>16</sup> durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten.
+g. zugunsten der öffentlichrechtlichen Genossenschaften und der vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes[^art_194-6] durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten.
 
-[^art_194-1]: LS 631.1.
-[^art_194-2]: LS 700.1.
+[^art_194-1]: LS 862.1.
+[^art_194-2]: LS 724.11.
+[^art_194-3]: LS 631.1.
+[^art_194-4]: LS 700.1.
+[^art_194-5]: LS 724.11.
+[^art_194-6]: LS 910.1.
 
 ##### § 195.<sup>47</sup> <a id="art-195"></a>
 
@@ -1046,9 +1057,7 @@ Einen gesetzlichen Anspruch auf Errichtung eines Grundpfandrechts haben:
 
 a. und b.
 
-c. die Gemeinden für die Kosten des Vollzugs und der Ausführung von Quartierplänen sowie von Vollstreckungsmassnahmen, soweit sie Grundstücke betreffen,
-
-d. Staat, Gemeinden und andere Träger öffentlicher Werke für Gebühren aus der Inanspruchnahme öffentlichen Grundes.
+c. die Gemeinden für die Kosten des Vollzugs und der Ausführung von Quartierplänen sowie von Vollstreckungsmassnahmen, soweit sie Grundstücke betreffen, d. Staat, Gemeinden und andere Träger öffentlicher Werke für Gebühren aus der Inanspruchnahme öffentlichen Grundes.
 
 e.<sup>41</sup> der Staat für Staatsbeiträge an Investitionen, soweit nicht von Gesetzes wegen Pfandrechte gemäss § 194 lit. c und f bestehen und die Staatsbeiträge nicht Gemeinden oder Gemeindeverbindungen ausgerichtet werden.
 
@@ -1118,7 +1127,7 @@ Ist der Anspruch des Verpfänders auf den Überschuss des Pfanderlöses durch Ve
 
 § 211.<sup>64</sup>
 
-##### § 212.<sup>56</sup><sup>,</sup><sup>63</sup> <a id="art-212"></a>
+##### § 212.<sup>56</sup><sup>,</sup><sup>63</sup> <a id="art-212"></a>
 
 <sup>1</sup> Pfandleiher sind zu ordnungsgemässer Führung von Geschäftsbüchern nach den Grundsätzen einer kaufmännischen Buchführung und zur Aufbewahrung der Geschäftspapiere verpflichtet.
 
@@ -1172,11 +1181,9 @@ Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Bele
 
 Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach dem Notariatsgesetz[^art_221-1].
 
+§ 222.<sup>71</sup>
+
 [^art_221-1]: LS 242.
-
-##### § 222. <a id="art-222"></a>
-
-Über die Nachführung der Vermessungswerke erlässt der Regierungsrat eine Verordnung, durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie die Beaufsichtigung der Nachführungsarbeiten und die Nachführungskosten geregelt werden.
 
 ### Fünfter Abschnitt: Obligationenrecht
 
@@ -1396,7 +1403,7 @@ Ist der Erlös aus dem Grundstück eines Geschreiten ganz oder teilweise zur Bef
 
 <sup>2</sup> Der Zeitpunkt der Einführung für die einzelnen Gemeinden oder Gemeindeteile (§ 217) wird durch das Obergericht bestimmt<sup>32</sup>; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB<sup>19</sup>) und trifft die erforderlichen Anordnungen.
 
-<sup>3</sup> Der Zeitpunkt der Durchführung der Vermessung für die einzelnen Gemeinden wird durch den Regierungsrat nach Anhörung des Obergerichtes bestimmt.
+<sup>3</sup> . . .<sup>71</sup>
 
 #### § 267. <a id="art-267"></a>
 
@@ -1424,9 +1431,7 @@ Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird di
 
 <sup>2</sup> Das Gericht teilt den rechtskräftigen Entscheid dem Grundbuchverwalter mit.
 
-#### § 272. <a id="art-272"></a>
-
-Der Regierungsrat erlässt Vorschriften über die Kostentragung für die Vermarkung und Vermessung der Grundstücke sowie für die Einführung des Grundbuches. Diese Vorschriften unterliegen der Genehmigung des Kantonsrates.
+§ 272.<sup>71</sup>
 
 #### § 273. <a id="art-273"></a>
 
@@ -1473,18 +1478,6 @@ f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. Apr
 #### § 278. <a id="art-278"></a>
 
 Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch<sup>19</sup> (1. Januar 1912) in Kraft, soweit sich nicht aus seinem Inhalt die frühere Anwendung ergibt.
-
-<sup>12</sup> LS 724.11.
-
-<sup>13</sup> LS 781.
-
-<sup>14</sup> LS 833.1.
-
-<sup>15</sup> LS 862.1.
-
-<sup>16</sup> LS 910.1.
-
-<sup>17</sup> LS 921.1.
 
 <sup>18</sup> LS 954.2.
 
@@ -1595,3 +1588,5 @@ Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch<sup>19<
 <sup>69</sup> Fassung gemäss G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
 
 <sup>70</sup> Aufgehoben durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+
+<sup>71</sup> Aufgehoben durch Kantonales Geoinformationsgesetz vom 24. Oktober 2011 (OS 67, 330; ABl 2010, 1280). In Kraft seit 1. November 2012.
