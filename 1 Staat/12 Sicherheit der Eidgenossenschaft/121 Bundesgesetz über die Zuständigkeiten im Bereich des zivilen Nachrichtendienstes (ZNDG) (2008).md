@@ -3,8 +3,8 @@ sr: "121"
 title: "Bundesgesetz vom 3. Oktober 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes (ZNDG)"
 short: "ZNDG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/809"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2009/809/20120716/de"
-version_date: "2012-07-16"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2009/809/20121101/de"
+version_date: "2012-11-01"
 type: "Bundesgesetz"
 adopted: "2008-10-03"
 in_force_since: "2010-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (ZNDG)
 
-vom 3. Oktober 2008 (Stand am 16. Juli 2012)
+vom 3. Oktober 2008 (Stand am 1. November 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -68,6 +68,46 @@ Information anderer Stellen
 
 <sup>2</sup> Der Bundesrat regelt die Zusammenarbeit.
 
+### Art. 4a[^art_4a-1] <a id="art-4a"></a>
+
+Funkaufklärung
+
+<sup>1</sup> Der Bund kann einen Dienst für die Erfassung elektromagnetischer Ausstrahlungen von Telekommunikationssystemen im Ausland betreiben (Funkaufklärung).
+
+<sup>2</sup> Die Funkaufklärung dient der Beschaffung sicherheitspolitisch bedeutsamer Informationen über Vorgänge im Ausland, insbesondere über die Bereiche Terrorismus, Weiterverbreitung von Massenvernichtungswaffen sowie ausländische Kon-
+
+| flikte | mit | Auswirkungen | auf | die | Schweiz. | Der | Bundesrat | regelt | die |
+|---|---|---|---|---|---|---|---|---|---|
+
+Aufklärungsbereiche in einer Verordnung.
+
+<sup>3</sup> Der Bundesrat regelt die Organisation und das Verfahren der Funkaufklärung im Einzelnen und legt fest, für wie lange die erfassten Kommunikationen und Verbindungsdaten beim durchführenden Dienst gespeichert bleiben dürfen.
+
+<sup>4</sup> Er stellt dabei insbesondere sicher, dass der durchführende Dienst aus den erfassten Kommunikationen: a. nur die Informationen weiterleitet, die sicherheitspolitisch bedeutsame Vorgänge im Ausland betreffen;
+
+- b. Informationen über Personen im Inland nur weiterleitet, wenn sie für das Verständnis eines Vorgangs im Ausland notwendig sind und zuvor anonymisiert wurden.
+
+<sup>5</sup> Der durchführende Dienst leitet aus den erfassten Kommunikationen Informationen über Vorgänge im Inland weiter, wenn sie auf eine konkrete Gefährdung der inneren Sicherheit hinweisen. Für die weitergeleiteten Informationen gelten die Vorschriften des BWIS[^art_4a-2].
+
+<sup>6</sup> Er löscht erfasste Kommunikationen, die keine Informationen über sicherheitspolitisch bedeutsame Vorgänge im Ausland und keine Hinweise auf eine konkrete Gefährdung der inneren Sicherheit enthalten, so rasch wie möglich.
+
+[^art_4a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 3745 5525; BBl 2007 5037, 2010 7841). 
+[^art_4a-2]: SR 120 
+
+### Art. 4b[^art_4b-1] <a id="art-4b"></a>
+
+Unabhängige Kontrollinstanz
+
+<sup>1</sup> Der Bundesrat wählt eine aus fachkundigen Mitgliedern zusammengesetzte unabhängige Kontrollinstanz, die die Funkaufklärung auf Rechtmässigkeit überprüft. Die Kontrollinstanz versieht ihre Aufgaben weisungsungebunden. Die Amtsdauer beträgt vier Jahre.
+
+<sup>2</sup> Die Kontrollinstanz prüft die Auftragserteilung an den durchführenden Dienst und die Bearbeitung der erfassten Informationen vor und nach ihrer Weiterleitung.
+
+<sup>3</sup> Sie kann aufgrund der Überprüfung schriftliche Empfehlungen abgeben und beim zuständigen Departement beantragen, dass Aufträge an den durchführenden Dienst eingestellt und weitergeleitete Informationen gelöscht werden.
+
+<sup>4</sup> Der Bundesrat regelt die Zusammensetzung und die Organisation der Kontrollinstanz, die Entschädigung ihrer Mitglieder sowie die Organisation ihres Sekretariats.
+
+[^art_4b-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 3745 5525; BBl 2007 5037, 2010 7841). 
+
 ### Art. 5 <a id="art-5"></a>
 
 Bearbeitung von Personendaten
@@ -78,7 +118,7 @@ Bearbeitung von Personendaten
 
 <sup>3</sup> Sie können Personendaten, die sie gestützt auf Artikel 1 Buchstabe a beschafft haben, im Einzelfall in Abweichung von den datenschutzrechtlichen Bestimmungen ins Ausland weitergeben.
 
-<sup>4</sup> Der Bundesrat regelt die Bearbeitung und den Schutz der Personendaten, die gestützt auf Artikel 1 Buchstabe a beschafft wurden; er kann dabei Ausnahmen von den Vorschriften über die Registrierung der Datensammlungen festlegen, wenn die Registrierung die Informationsbeschaffung gefährden würde. Zuständigkeiten im Bereich des zivilen Nachrichtendienstes. BG
+<sup>4</sup> Der Bundesrat regelt die Bearbeitung und den Schutz der Personendaten, die gestützt auf Artikel 1 Buchstabe a beschafft wurden; er kann dabei Ausnahmen von den Vorschriften über die Registrierung der Datensammlungen festlegen, wenn die Registrierung die Informationsbeschaffung gefährden würde.
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -92,13 +132,13 @@ Für die Bearbeitung und für die Weitergabe von Personendaten, welche die Diens
 
 Quellenschutz, Entschädigungen und Prämien[^art_7-1]
 
-<sup>1</sup> Der Bundesrat regelt den Quellenschutz entsprechend den Schutzbedürfnissen der verschiedenen Quellen. Personen, die aufgrund ihrer Informationstätigkeit über das Ausland gefährdet sind, sind in jedem Fall zu schützen.[^art_7-2]
+<sup>1</sup> Der Bundesrat regelt den Quellenschutz entsprechend den Schutzbedürfnissen der verschiedenen Quellen. Personen, die aufgrund ihrer Informationstätigkeit über das Ausland gefährdet sind, sind in jedem Fall zu schützen.
 
-<sup>2</sup> Entschädigungen und Prämien von Informantinnen und Informanten im Zusammenhang mit der Informationsbeschaffung nach Artikel 1 Buchstabe a richten sich nach Artikel 14a Absätze 2 und 3 BWIS[^art_7-3].
+<sup>2</sup> Entschädigungen und Prämien von Informantinnen und Informanten im Zusammenhang mit der Informationsbeschaffung nach Artikel 1 Buchstabe a richten sich nach Artikel 14a Absätze 2 und 3 BWIS[^art_7-2].[^art_7-3]
 
 [^art_7-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841). 
-[^art_7-2]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841). 
-[^art_7-3]: SR 120 
+[^art_7-2]: SR 120 
+[^art_7-3]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841). 
 
 ### Art. 8 <a id="art-8"></a>
 
@@ -125,7 +165,3 @@ Referendum und Inkrafttreten
 ## Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-
-…[^änderung_bisherigen_rechts-1]
-
-[^änderung_bisherigen_rechts-1]: Die Änderungen können unter AS 2009 6565 konsultiert werden. 
