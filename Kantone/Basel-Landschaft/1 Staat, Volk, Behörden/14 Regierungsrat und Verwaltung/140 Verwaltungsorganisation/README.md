@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [140.12](140.12%20Verordnung%20%C3%BCber%20die%20Generalsekret%C3%A4ren-Konferenz.md) | Verordnung über die Generalsekretären-Konferenz |  | 2002-01-01 | 2002-01-01 |
 | [140.13](140.13%20Verordnung%20%C3%BCber%20die%20Aktenf%C3%BChrung%20und%20die%20Gesch%C3%A4ftsverwaltung%20%28GEVER-Verordnung%29.md) | Verordnung über die Aktenführung und die Geschäftsverwaltung | GEVER-Verordnung | 2003-01-01 | 2003-01-01 |
 | [140.14](140.14%20Verordnung%20betreffend%20Pflichtenheft%20des%20Planungs-%20und%20Strategieausschusses.md) | Verordnung betreffend Pflichtenheft des Planungs- und Strategieausschusses |  | 2011-01-01 | 2011-01-01 |
+| [140.15](140.15%20Verordnung%20zum%20Projekt-%20und%20Projektportfolio-Management%20%28VPPM%29.md) | Verordnung zum Projekt- und Projektportfolio-Management | VPPM | 2012-11-01 | 2012-11-01 |
 | [140.21](140.21%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20die%20Unterzeichnung%20von%20Anweisungen.md) | Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen |  | 1997-01-01 | 1997-01-01 |
 | [140.25](140.25%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20die%20Genehmigung%20von%20Gemeindenormen.md) | Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen |  | 2003-10-15 | 2007-09-01 |
 | [140.31](140.31%20Verordnung%20%C3%BCber%20das%20Mitberichtsverfahren%20und%20das%20Vernehmlassungsverfahren.md) | Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren |  | 2006-07-01 | 2006-10-01 |
