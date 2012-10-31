@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [741.1](741.1%20Energiegesetz%20%28EnG%29.md) | Energiegesetz | EnG | 2005-01-01 | 2012-11-01 |
-| [741.11](741.11%20Energieverordnung%20%28EnV%29.md) | Energieverordnung | EnV | 2006-01-01 | 2010-01-01 |
+| [741.11](741.11%20Energieverordnung%20%28EnV%29.md) | Energieverordnung | EnV | 2006-01-01 | 2012-11-01 |
 | [741.115](741.115%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Privaten%20Kontrolle%20im%20Energiebereich.md) | Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich |  | 2006-01-01 | 2006-01-01 |
 | [741.12](741.12%20Verordnung%20%C3%BCber%20F%C3%B6rderungsbeitr%C3%A4ge%20nach%20dem%20Energiegesetz%20%28EnF%C3%B6V%29.md) | Verordnung über Förderungsbeiträge nach dem Energiegesetz | EnFöV | 2001-01-01 | 2008-01-01 |
 | [741.2](741.2%20Einf%C3%BChrungsgesetz%20zur%20eidgen%C3%B6ssischen%20Stromversorgungsgesetzgebung.md) | Einführungsgesetz zur eidgenössischen Stromversorgungsgesetzgebung |  | 2011-01-01 | 2011-01-01 |
