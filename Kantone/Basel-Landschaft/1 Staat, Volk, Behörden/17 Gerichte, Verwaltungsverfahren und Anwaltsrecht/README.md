@@ -11,7 +11,7 @@
 | [170](170%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichte%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der Gerichte | Gerichtsorganisationsgesetz, GOG | 2006-08-01 | 2011-01-01 |
 | [170.1](170.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichte%20%28Gerichtsorganisationsdekret%2C%20GOD%29.md) | Dekret zum Gesetz über die Organisation der Gerichte | Gerichtsorganisationsdekret, GOD | 2006-04-01 | 2011-01-01 |
 | [170.111](170.111%20Reglement%20%C3%BCber%20die%20Gerichtsverwaltung.md) | Reglement über die Gerichtsverwaltung |  | 2004-05-01 | 2011-01-01 |
-| [170.31](170.31%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gerichte%20%28Geb%C3%BChrentarif%2C%20GebT%29.md) | Verordnung über die Gebühren der Gerichte | Gebührentarif, GebT | 2004-07-01 | 2011-01-01 |
+| [170.31](170.31%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gerichte%20%28Geb%C3%BChrentarif%2C%20GebT%29.md) | Verordnung über die Gebühren der Gerichte | Gebührentarif, GebT | 2004-07-01 | 2012-11-01 |
 | [170.4](170.4%20Verordnung%20%C3%BCber%20das%20Verfahren%20im%20Bereich%20des%20Konsumentenschutzes.md) | Verordnung über das Verfahren im Bereich des Konsumentenschutzes |  | 1984-03-01 | 1984-03-01 |
 | [175](175%20Verwaltungsverfahrensgesetz%20Basel-Landschaft%20%28VwVG%20BL%29.md) | Verwaltungsverfahrensgesetz Basel-Landschaft | VwVG BL | 2005-01-01 | 2012-01-01 |
 | [175.11](175.11%20Verordnung%20zum%20Verwaltungsverfahrensgesetz%20Basel-Landschaft%20%28Vo%20VwVG%20BL%29.md) | Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft | Vo VwVG BL | 2005-01-01 | 2008-01-01 |
