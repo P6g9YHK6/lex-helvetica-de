@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [217](217%20Notariatsgesetz.md) | Notariatsgesetz |  | 2002-04-01 | 2012-11-01 |
 | [217.11](217.11%20Notariatsverordnung%20%28NotV%29.md) | Notariatsverordnung | NotV | 2002-01-01 | 2012-07-01 |
-| [217.13](217.13%20Verordnung%20%C3%BCber%20die%20Notariatsgeb%C3%BChren%20%28NotGebV%29.md) | Verordnung über die Notariatsgebühren | NotGebV | 2007-08-01 | 2007-08-01 |
+| [217.13](217.13%20Verordnung%20%C3%BCber%20die%20Notariatsgeb%C3%BChren%20%28NotGebV%29.md) | Verordnung über die Notariatsgebühren | NotGebV | 2007-08-01 | 2012-11-01 |
