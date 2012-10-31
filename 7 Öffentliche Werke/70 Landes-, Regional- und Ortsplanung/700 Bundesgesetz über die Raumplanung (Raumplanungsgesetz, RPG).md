@@ -3,8 +3,8 @@ sr: "700"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20110701/de"
-version_date: "2011-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20121101/de"
+version_date: "2012-11-01"
 type: "Bundesgesetz"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Raumplanungsgesetz, RPG)[^raumplanungsgesetz_rpg_1-1]
 
-vom 22. Juni 1979 (Stand am 1. Juli 2011)
+vom 22. Juni 1979 (Stand am 1. November 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -403,9 +403,19 @@ Bestehende zonenwidrige Bauten und Anlagen ausserhalb der Bauzonen
 
 <sup>1</sup> Bestimmungsgemäss nutzbare Bauten und Anlagen ausserhalb der Bauzonen, die nicht mehr zonenkonform sind, werden in ihrem Bestand grundsätzlich geschützt.
 
-<sup>2</sup> Solche Bauten und Anlagen können mit Bewilligung der zuständigen Behörde erneuert, teilweise geändert, massvoll erweitert oder wiederaufgebaut werden, sofern sie rechtmässig erstellt oder geändert worden sind. In jedem Fall bleibt die Vereinbarkeit mit den wichtigen Anliegen der Raumplanung vorbehalten.
+<sup>2</sup> Solche Bauten und Anlagen können mit Bewilligung der zuständigen Behörde erneuert, teilweise geändert, massvoll erweitert oder wiederaufgebaut werden, sofern sie rechtmässig erstellt oder geändert worden sind.[^art_24c-2]
+
+<sup>3</sup> Dies gilt auch für landwirtschaftliche Wohnbauten sowie angebaute Ökonomiebauten, die rechtmässig erstellt oder geändert worden sind, bevor das betreffende Grundstück Bestandteil des Nichtbaugebietes im Sinne des Bundesrechts wurde. Der Bundesrat erlässt Vorschriften, um negative Auswirkungen auf die Landwirtschaft zu vermeiden.[^art_24c-3]
+
+<sup>4</sup> Veränderungen am äusseren Erscheinungsbild müssen für eine zeitgemässe Wohnnutzung oder eine energetische Sanierung nötig oder darauf ausgerichtet sein, die Einpassung in die Landschaft zu verbessern.[^art_24c-4]
+
+<sup>5</sup> In jedem Fall bleibt die Vereinbarkeit mit den wichtigen Anliegen der Raumplanung vorbehalten.[^art_24c-5]
 
 [^art_24c-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513). 
+[^art_24c-2]: Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083 7097). 
+[^art_24c-3]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083 7097). 
+[^art_24c-4]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083 7097). 
+[^art_24c-5]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083 7097). 
 
 ##### Art. 24d[^art_24d-1] <a id="art-24d"></a>
 
@@ -491,15 +501,15 @@ Planungszonen
 
 Einschränkende Bestimmungen der Kantone zum Bauen ausserhalb der Bauzonen
 
-Auf dem Weg der kantonalen Gesetzgebung können einschränkende Bestimmungen erlassen werden zu den Artikeln 16a Absatz 2, 24b, 24c Absatz 2 und 24d.
+Auf dem Weg der kantonalen Gesetzgebung können einschränkende Bestimmungen erlassen werden zu den Artikeln 16a Absatz 2, 24b, 24c und 24d.
 
-[^art_27a-1]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097). 
+[^art_27a-1]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2007 3637; BBl 2005 7097). Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 5535; BBl 2011 7083 7097). 
 
 ## 3. Titel: Bundesbeiträge
 
 ### Art. 28[^art_28-1] <a id="art-28"></a>
 
-[^art_28-1]: Aufgehoben durch Ziff. I des BG vom 13. Dez. 2002 (AS 2003 1021; BBl 2002 6965). 
+[^art_28-1]: Aufgehoben durch Ziff. I des BG vom 13. Dez. 2002, mit Wirkung seit 1. Juni 2003 (AS 2003 1021; BBl 2002 6965). 
 
 ### Art. 29 <a id="art-29"></a>
 
@@ -623,6 +633,10 @@ Referendum und Inkrafttreten
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Januar 1980[^art_39-1]
+
+[^art_39-1]: BRB vom 14. Nov. 1979 
 
 ### Übergangsbestimmungen zur Änderung vom 17. Dezember 2010[^übergangsbestimmungen_zur_änderung_vom_1-1]
 
