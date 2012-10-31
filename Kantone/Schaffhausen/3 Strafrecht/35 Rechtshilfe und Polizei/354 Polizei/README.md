@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -23,4 +23,5 @@
 | [354.410](354.410%20Beschluss%20betreffend%20die%20Genehmigung%20des%20Beitritts%20des%20Kantons%20Schaffhausen%20zum%20revidierten%E2%80%A6.md) | Beschluss betreffend die Genehmigung des Beitritts des Kantons Schaffhausen zum revidierten Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007; Änderung vom 2. Februar 2012 |  | 2009-09-11 | 2009-09-11 |
 | [354.411](354.411%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 |  | 2009-10-13 | 2009-10-13 |
 | [354.420](354.420%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
+| [354.430](354.430%20Interkantonale%20Vereinbarung%20%28bzw.%20Konkordat%29%20%C3%BCber%20die%20computergest%C3%BCtzte%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten | ViCLAS-Konkordat | 2012-11-01 | 2012-11-01 |
 | [354.440](354.440%20Beschluss%20betreffend%20die%20Genehmigung%20des%20Beitritts%20des%20Kantons%20Schaffhausen%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Beschluss betreffend die Genehmigung des Beitritts des Kantons Schaffhausen zur interkantonalen Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat) |  | 2012-11-01 | 2012-11-01 |
