@@ -3,40 +3,34 @@ canton: "BL"
 nr: "217"
 title: "Notariatsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/217"
-version_date: "2011-01-01"
+version_date: "2012-11-01"
 type: "Gesetz"
 adopted: "2012-03-22"
 in_force_since: "2002-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
-
-1
 
 # Notariatsgesetz
 
-Vom 28. September 1997[^preamble-1]
+Vom 22.03.2012 (Stand 01.11.2012)
 
-GS 33.0098 – Vademekum dieses Erlasses
+Der Landrat des Kantons Basel-Landschaft,
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf Artikel 55 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 , beschliesst:
+gestützt auf Art. 55 Schlusstitel des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^preamble-1] und § 63 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-2],
 
-[^preamble-1]: In der Volksabstimmung vom 23. November 1997 angenommen (vom Bund genehmigt am 3. Februar 1998).
+beschliesst:[^preamble-3]
 
-## A. Geltungsbereich, Notariatsbewilligung
+[^preamble-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
+[^preamble-2]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
+[^preamble-3]: In der Volksabstimmung vom 17. Juni 2012 angenommen. Vom Regierungsrat erwahrt am 16. Oktober 2012.
 
-### 2
+## 1 Geltungsbereich, Notariatsbewilligung
 
-#### § 1 Geltungsbereich <a id="art-1"></a>
+### § 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Das Gesetz regelt die Berufsausübung der im Kanton Basel-Landschaft berechtigten privaten Notarinnen und Notare.
+<sup>1</sup> Das Gesetz regelt das Verfahren der öffentlichen Beurkundung und die Berufsausübung der Notarinnen und Notare, die Zulassung zum Notarenberuf und deren Voraussetzungen sowie die Verantwortlichkeit, das Disziplinarwesen und die Aufsicht.
 
-<sup>2</sup> Für die Zuständigkeiten der Notarinnen und Notare und das Beurkundungs-
-
-<sup>3</sup> verfahren gilt das Gesetz vom 16. November 2006 über die Einführung des Zivilgesetzbuches (EG ZGB).[^art_1-1]
-
-[^art_1-1]: Fassung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
-
-#### § 2 Notariatsbewilligung <a id="art-2"></a>
+### § 2 Notariatsbewilligung <a id="art-2"></a>
 
 <sup>1</sup> Die Notarinnen und Notare bedürfen zur Ausübung des Notariatsberufs der Notariatsbewilligung.
 
@@ -44,342 +38,530 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf Artikel 55 des Schlussti
 
 <sup>3</sup> Die Bewilligungserteilung ist im Amtsblatt des Kantons Basel-Landschaft zu veröffentlichen.
 
-#### § 3 Voraussetzungen der Notariatsbewilligung <a id="art-3"></a>
+### § 3 Voraussetzungen der Notariatsbewilligung <a id="art-3"></a>
 
-Voraussetzungen für die Erteilung der Notariatsbewilligung sind:
+<sup>1</sup> Voraussetzungen für die Erteilung der Notariatsbewilligung sind:
 
-a. Schweizer Bürgerrecht; vorbehalten bleiben Gegenrechtsvereinbarungen;
+- a. Schweizer Bürgerrecht; vorbehalten bleiben Gegenrechtsvereinbarungen;
+- b. Handlungsfähigkeit;
+- c. Vertrauenswürdigkeit; zur Überprüfung der Vertrauenswürdigkeit ist ein Auszug aus dem Strafregister und dem Betreibungsregister einzureichen;
+- d. zur Berufsausübung notwendige körperliche und geistige Eigenschaften;
+- e. ein juristisches Studium mit dem Abschluss als Master oder Lizentiat an einer schweizerischen Hochschule oder ein gleichwertiges Hochschuldiplom in einem anderen Staat, mit dem die Schweiz die gegenseitige Anerkennung vereinbart hat;
+- f. keine mit dem Notariatsberuf unvereinbare Tätigkeit;
+- g. ein von der Notariatskommission aufgrund bestandener Prüfung oder gemäss § 63 ausgestellter Fähigkeitsausweis;
+- h. Hinterlegung der im Beruf verwendeten Unterschrift;
+- i. Genehmigung des Amtsstempels und gegebenenfalls des Amtssiegels;
+- k. Geschäftssitz mit eigenen Büroräumlichkeiten und selbständiger Infrastruktur im Kanton Basel-Landschaft;
+- l. Nachweis einer Haftpflichtversicherung mit genügender Deckung, deren Höhe von der Sicherheitsdirektion festgelegt wird.
 
-b. Geschäftssitz im Kanton Basel-Landschaft;
+### § 4 Erteilung der Notariatsbewilligung <a id="art-4"></a>
 
-c. Handlungsfähigkeit;
+<sup>1</sup> Der Regierungsrat erlässt Vorschriften über die Erteilung der Notariatsbewilligung.
 
-d. Vertrauenswürdigkeit; zur Überprüfung der Vertrauenswürdigkeit ist ein Auszug aus dem Strafregister und dem Betreibungsregister einzureichen; e. zur Berufsausübung notwendige körperliche und geistige Eigenschaften;
+## 2 Notariatskommission
 
-f. keine mit dem Notariatsberuf unvereinbare Tätigkeit;
+### § 5 Aufgaben der Notariatskommission <a id="art-5"></a>
 
-g. ein von der Prüfungskommission aufgrund bestandener Prüfung oder gemäss § 32 ausgestellter Fähigkeitsausweis;
+<sup>1</sup> Die Notariatskommisssion übt die Aufsicht über das Notariatswesen aus. Sie ist insbesondere zuständig für:
 
-h. Nachweis einer Haftpflichtversicherung mit genügender Deckung, deren Höhe von der Justiz-, Polizei- und Militärdirektion festgelegt wird;
+- a. die Durchführung der Notariatsprüfungen;
+- b die Durchführung von Inspektionen;
+- c. die Behandlung von Disziplinarfällen.
 
-i. Hinterlegung der im Beruf verwendeten Unterschrift;
+### § 6 Zusammensetzung <a id="art-6"></a>
 
-k. Genehmigung des Amtssiegels und des Amtsstempels.
+<sup>1</sup> Die Notariatskommission besteht aus 7 Mitgliedern.
 
-l.[^art_3-1] ein juristisches Studium mit dem Abschluss als lic.iur. oder Master an einer schweizerischen Hochschule oder ein gleichwertiges Hochschuldiplom in einem anderen Staat, mit dem die Schweiz die gegenseitige Anerkennung vereinbart hat.
+<sup>2</sup> Sie wird mit 3 Notarinnen und Notaren und 3 geeigneten Personen aus der kantonalen Verwaltung besetzt.
 
-[^art_3-1]: Ergänzung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
+<sup>3</sup> Den Vorsitz hat die Vorsteherin oder der Vorsteher der Sicherheitsdirektion oder eine von dieser oder diesem bezeichnete Person.
 
-#### § 4 Notariatsprüfung <a id="art-4"></a>
+### § 7 Aktuariat <a id="art-7"></a>
 
-<sup>1</sup> Zur Prüfung wird zugelassen, wer die Voraussetzungen gemäss § 3 Buchstaben a, c, d und e dieses Gesetzes erfüllt und zudem den Nachweis eines Notariatspraktikums von mindestens sechs Monaten bei einem privaten Notariatsbüro oder einer Bezirksschreiberei erbringt.
+<sup>1</sup> Das Aktuariat der Notariatskommission wird durch die Sicherheitsdirektion geführt.
 
-<sup>2</sup> Die Notariatsprüfung ist praxisbezogen auszugestalten.[^art_4-1]
+<sup>2</sup> Die Zustelladresse der Notariatskommission befindet sich bei deren Aktuariat.
 
-<sup>3</sup> Der Regierungsrat erlässt Vorschriften über die Notariatsprüfung sowie die Erteilung des Fähigkeitsausweises und der Notariatsbewilligung. Es können Gebühren bis 3'000 Fr. erhoben werden. Der Regierungsrat erlässt einen Gebührentarif.[^art_4-2]
+### § 8 Wahl <a id="art-8"></a>
 
-[^art_4-1]: Fassung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
-[^art_4-2]: Fassung vom 18. Mai 2000 (GS 33.1331), in Kraft seit 1. Oktober 2000.
+<sup>1</sup> Der Regierungsrat wählt die Notariatskommission. Vorbehalten bleibt § 6 Abs. 3.
 
-#### § 5 Notariatsprüfungskommission <a id="art-5"></a>
+## 3 Notariatsprüfung
 
-<sup>1</sup> Die Notariatsprüfungskommission besteht aus 11 Mitgliedern. Sie fasst ihre Beschlüsse in Fünferbesetzung.[^art_5-1]
+### § 9 Zulassung zur Prüfung <a id="art-9"></a>
 
-<sup>2</sup> Der Notarenstand hat Anspruch auf Vertretung in der Prüfungskommission.
+<sup>1</sup> Zur Prüfung wird zugelassen, wer die Voraussetzungen gemäss § 3 Abs. 1 Bst. a–e erfüllt und zudem den Nachweis eines Notariatspraktikums von mindestens 6 Monaten bei einem Notariatsbüro erbringt.
 
-<sup>3</sup> Der Regierungsrat wählt die Notariatsprüfungskommission.
+<sup>2</sup> Es können Gebühren bis CHF 5'000 erhoben werden. Der Regierungsrat erlässt einen Gebührentarif.
 
-[^art_5-1]: Fassung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
+### § 10 Durchführung der Prüfung <a id="art-10"></a>
 
-## B. Pflichten der Notarinnen und der Notare
+<sup>1</sup> Die Notariatskommission bildet für die Durchführung der Notariatsprüfung einen 3-köpfigen Ausschuss.
 
-### § 6[^art_6-1] Pflichten nach Beurkundungsrecht <a id="art-6"></a>
+<sup>2</sup> Dieser bestimmt geeignete Personen als Examinatorinnen und Examinatoren.
 
-Für die Pflichten der Notarinnen und Notare nach Beurkundungsrecht gelten die Bestimmungen des EG ZGB[^art_6-2] . 3
+<sup>3</sup> Die Examinatorinnen und Examinatoren sind zuständig für die Ausarbeitung der Prüfungsaufgaben und die Korrektur der von den Kandidatinnen und Kandidaten eingereichten Arbeiten.
 
-[^art_6-1]: Fassung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
-[^art_6-2]: GS 36.153, SGS 211
+<sup>4</sup> Sie nehmen an den Sitzungen des Prüfungsausschusses mit beratender Stimme teil.
 
-### § 7 Geldverkehr, Buchführungspflicht <a id="art-7"></a>
+<sup>5</sup> Die praktizierenden basel-landschaftlichen Notarinnen und Notare sind verpflichtet, sich als Examinatorinnen und Examinatoren zur Verfügung zu stellen.
 
-<sup>1</sup> Die Notarinnen und Notare bewahren die ihnen anvertrauten Gelder, Wertschriften und anderen Sachen nach anerkannten kaufmännischen Regeln auf.
+<sup>6</sup> Für die administrativen Belange der Prüfung steht dem Ausschuss das Aktuariat der Notariatskommission zur Verfügung.
 
-<sup>2</sup> Die Notarinnen und Notare führen eine ordnungsgemässe Buchhaltung, die nur die Notariatsgeschäfte enthält.
+### § 11 Gestaltung der Prüfung <a id="art-11"></a>
 
-<sup>3</sup> Die Notarinnen und Notare sind verpflichtet, Kundengelder von ihren nicht bilanzierten privaten Mitteln getrennt zu halten. Die Kundengelder dürfen auch nicht vorübergehend zu eigenen Zwecken verwendet oder mit privaten Vermögenswerten vermengt werden. Die Kundengelder sind auf die Namen der Kunden anzulegen.
+<sup>1</sup> Die Notariatsprüfung ist praxisbezogen auszugestalten.
 
-### § 8[^art_8-1] <a id="art-8"></a>
+<sup>2</sup> Der Regierungsrat erlässt Vorschriften über die Prüfung und die Erteilung des Fähigkeitsausweises.
 
-[^art_8-1]: Aufgehoben am 16. November 2006 (GS 36.211), mit Wirkung ab 1. August 2007.
+### § 12 Wiederholung der Notariatsprüfung <a id="art-12"></a>
 
-### § 9 Unvereinbare Tätigkeiten <a id="art-9"></a>
+<sup>1</sup> Kandidatinnen und Kandidaten, welche die Prüfung zweimal nicht bestanden haben, werden zur Notariatsprüfung nicht mehr zugelassen.
 
-Die Notarinnen und Notare dürfen keine Tätigkeit ausüben, die mit einer unabhängigen und einwandfreien Berufsausübung oder mit dem Ansehen des Notarenstandes unvereinbar ist. Unvereinbar ist namentlich jeder Abschluss von Rechtsgeschäften auf eigene Rechnung in Angelegenheiten, von denen sie in Ausübung ihres Berufes Kenntnis erhalten haben.
+## 4 Beurkundungsverfahren
 
-### § 10 Reklame <a id="art-10"></a>
+### § 13 Beurkundungspflicht <a id="art-13"></a>
+
+<sup>1</sup> Die Notarin oder der Notar hat im Rahmen der Zuständigkeit jede öffentliche Beurkundung vorzunehmen.
+
+<sup>2</sup> Die Beurkundung von Rechtsgeschäften, die offensichtlich einen unmöglichen oder widerrechtlichen Inhalt haben oder gegen die guten Sitten verstossen, ist abzulehnen.
+
+### § 14 Ausstandspflicht <a id="art-14"></a>
+
+<sup>1</sup> Die Notarin oder der Notar hat in den Ausstand zu treten, wenn das zu beurkundende Rechtsgeschäft:
+
+- a. sie oder ihn selbst, die Ehegattin oder den Ehegatten, die Verlobte oder den Verlobten, die eingetragene Partnerin oder den eingetragenen Partner, die Lebenspartnerin oder den Lebenspartner, die Verwandten und Verschwägerten in auf- und absteigender Linie sowie in der Seitenlinie bis und mit drittem Grad betrifft;
+- b. natürliche oder juristische Personen betrifft, deren gesetzliche Vertretung oder Organ sie oder er ist oder zu welchen sie oder er in einem Verhältnis steht, das sie oder ihn als befangen erscheinen lässt.
+
+<sup>2</sup> Die Ausstandsgründe gelten auch für die Übersetzerinnen oder Übersetzer sowie für die Zeuginnen oder Zeugen, die an einer öffentlichen Beurkundung mitwirken.
+
+### § 15 Wahrheitspflicht <a id="art-15"></a>
+
+<sup>1</sup> Die Notarin oder der Notar darf nur Erklärungen und Tatsachen beurkunden, die sie oder er in eigener Wahrnehmung festgestellt hat.
+
+### § 16 Rechtsbelehrung <a id="art-16"></a>
+
+<sup>1</sup> Die Notarin oder der Notar hat die Parteien über die rechtliche Tragweite und die Form des abzuschliessenden Rechtsgeschäftes aufzuklären und unparteiisch zu beraten.
+
+### § 17 Schweigepflicht <a id="art-17"></a>
+
+<sup>1</sup> Die Notarin oder der Notar wahrt Stillschweigen über Mitteilungen und Tatsachen, die ihr oder ihm infolge des Amtes anvertraut worden sind oder die sie oder er in Ausübung des Amtes wahrgenommen hat. Die Schweigepflicht erstreckt sich auch auf die Mitarbeiterinnen und Mitarbeiter.
+
+<sup>2</sup> Von der Schweigepflicht befreien können die oder der Berechtigte sowie die Aufsichtsbehörde auf Begehren der Notarin oder des Notars. Die Entbindung von der Schweigepflicht ist in der Regel zu gewähren.
+
+### § 18 Vorverfahren <a id="art-18"></a>
+
+<sup>1</sup> Im Vorverfahren überprüft die Notarin oder der Notar die örtliche und sachliche Zuständigkeit, die Identität handelnder Personen, deren Verfügungsrecht und, im Falle der Beurkundung von Willenserklärungen, deren Handlungs- bzw. Urteilsfähigkeit.
+
+<sup>2</sup> Hat die Notarin oder der Notar Zweifel an der Urteilsfähigkeit einer Partei, verweigert sie oder er die Beurkundung, sofern nicht die Partei das Gutachten einer sachverständigen Person über das Bestehen der Urteilsfähigkeit beibringt.
+
+<sup>3</sup> Im Falle der Beurkundung von Willenserklärungen ermittelt die Notarin oder der Notar den Parteiwillen. Dabei weist sie oder er auf Widersprüche zu gesetzlichen Vorschriften hin und nimmt allenfalls von den Parteien einen Revers entgegen.
+
+<sup>4</sup> Im Falle von Sachbeurkundungen hat sich die Notarin oder der Notar von den zu beurkundenden Tatsachen, Vorgängen oder Zuständen selbst zu überzeugen.
+
+### § 19 Abfassung der Urkunde <a id="art-19"></a>
+
+<sup>1</sup> Die Notarin oder der Notar hat bei der Abfassung der öffentlichen Urkunde den Parteiwillen bzw. die festgestellten Tatsachen, Vorgänge oder Zustände klar und vollständig zum Ausdruck zu bringen und die vorgeschriebene Form zu wahren.
+
+### § 20 Sprache der Urkunde <a id="art-20"></a>
+
+<sup>1</sup> Eine für die Verwendung in der Schweiz bestimmte öffentliche Urkunde ist in einer schweizerischen Amtssprache abzufassen.
+
+<sup>2</sup> Sind nicht sämtliche Mitwirkende dieser Sprache mächtig, ist eine Übersetzerin oder ein Übersetzer beizuziehen, die oder der die gewissenhafte Übersetzung der Urkunde unterschriftlich zu bezeugen hat.
+
+<sup>3</sup> Die Notarin oder der Notar kann selber als Übersetzerin oder Übersetzer amten, wenn sie oder er der betreffenden Sprache mächtig ist.
+
+<sup>4</sup> Eine für die Verwendung im Ausland bestimmte öffentliche Urkunde kann in einer Sprache abgefasst werden, derer die Notarin oder der Notar sowie die mitwirkenden Personen mächtig sind; der Beizug von Übersetzerinnen oder Übersetzern ist in solchen Fällen nicht statthaft.
+
+<sup>5</sup> Öffentliche Urkunden über Grundstückgeschäfte sind in deutscher Sprache zu errichten.
+
+### § 21 Inhalt der Urkunde <a id="art-21"></a>
+
+<sup>1</sup> Die öffentliche Urkunde hat ausser den zu beurkundenden Erklärungen oder Verfügungen bzw. Tatsachen, Vorgängen oder Zuständen zu enthalten:
+
+- a. die genaue Bezeichnung aller an der Beurkundung mitwirkenden Personen mit Namen, mindestens einem ausgeschriebenen Vornamen, Geburtsdatum, Heimatort, bei ausländischen Staatsangehörigen deren Staatsangehörigkeit, und Wohnort sowie die Angabe, ob die Person verheiratet oder nicht verheiratet oder in eingetragener oder aufgelöster Partnerschaft ist;
+- b. die Bezeichnung allfälliger Vertretungen der Beurkundungsparteien mit den für das betreffende Geschäft erforderlichen Angaben, mindestens mit einem ausgeschriebenen Vornamen, Namen, Heimatort, bei ausländischen Staatsangehörigen deren Staatsangehörigkeit, und Wohnort;
+- c. die Feststellung, auf welche Weise sich die Notarin oder der Notar über Identität und Handlungsfähigkeit der an der Beurkundung mitwirkenden Personen Gewissheit verschafft hat, sofern sie oder er diese nicht persönlich kennt;
+- d. die Feststellung, aufgrund welcher Unterlagen sich die Notarin oder der Notar von den zu beurkundenden Tatsachen, Vorgängen oder Zuständen überzeugt hat, unter einzelner Nennung der dieser Feststellung allenfalls zugrunde liegenden Dokumente oder Einsichtnahmen in Registereintragungen;
+- e. Ort und Datum der Beurkundung;
+- f. die eigenhändigen Unterschriften der an der Beurkundung mitwirkenden Personen;
+- g. die Urkundsformel, welche den Ablauf des Beurkundungsaktes gemäss § 22 Abs. 1 oder § 23 Abs. 6 bescheinigt, mit der eigenhändigen Unterschrift der Notarin oder des Notars unter Beifügung des Notariatsstempels oder Notariatssiegels.
+
+### § 22 Beurkundungsakt <a id="art-22"></a>
+
+<sup>1</sup> Die öffentliche Urkunde ist von den mitwirkenden Personen selbst zu lesen oder durch die Notarin oder den Notar vorzulesen und nach der Bestätigung, der Inhalt entspreche dem Parteiwillen, zu unterzeichnen. Anschliessend hat die Notarin oder der Notar festzustellen, dass dies so geschehen ist, unter Beifügung der eigenen Unterschrift nebst Notariatsstempel oder Notariatssiegel.
+
+<sup>2</sup> Die Beurkundung ist ohne Unterbrechung durchzuführen.
+
+<sup>3</sup> Vorbehalten bleiben die besonderen Formvorschriften des Schweizerischen Zivilgesetzbuches für die Beurkundung einzelner Rechtsgeschäfte.
+
+<sup>4</sup> Haben mehrere Personen die Urkunde zu unterschreiben, so muss die Unterzeichnung in der Regel gleichzeitig geschehen. Die Notarin oder der Notar kann Ausnahmen bewilligen. In diesem Falle erfolgt die Beurkundung durch die gleiche Notarin oder den gleichen Notar erst, nachdem alle Personen unterzeichnet haben.
+
+<sup>5</sup> Bei Sachbeurkundungen entfällt die Mitwirkung allenfalls handelnder Personen am Beurkundungsakt. Die Notarin oder der Notar bestätigt in solchen Fällen, dass sie oder er die zu beurkundenden Tatsachen, Vorgänge oder Zustände aufgrund eigener Wahrnehmung festgestellt hat und unterzeichnet die Urkunde unter Beifügung des Notariatsstempels oder des Notariatssiegels alleine.
+
+### § 23 Beurkundungsakt bei körperlicher Beeinträchtigung einer mitwirkenden Person <a id="art-23"></a>
+
+<sup>1</sup> Ist eine mitwirkende Person nicht in der Lage, die Urkunde selbst zu lesen, hat ihr die Notarin oder der Notar die Urkunde vorzulesen.
+
+<sup>2</sup> Ist eine mitwirkende Person zudem gehörlos oder so stark hörbehindert, dass auch eine Vorlesung der Urkunde deren Inhalt nicht vermitteln kann, ist die Urkunde durch eine sachverständige Person deutlich zur Kenntnis zu geben. Die sachverständige Person hat mit ihrer Unterschrift zu bezeugen, dass sie den Inhalt der Urkunde der betroffenen Partei gewissenhaft zur Kenntnis gebracht hat und dass der Inhalt von ihr verstanden worden sei.
+
+<sup>3</sup> Ist eine mitwirkende Person nicht in der Lage, ihre Zustimmung zum Inhalt mündlich zu erklären, wird die Erklärung durch geeignete Zeichengebung und die Unterschrift der betroffenen Person auf der Urkunde ersetzt.
+
+<sup>4</sup> Ist eine mitwirkende Person nicht in der Lage, die Urkunde zu unterschreiben, so ersetzt die Notarin oder der Notar die Unterschrift gemäss Art. 15 OR durch die öffentliche Beurkundung.
+
+<sup>5</sup> Für erbrechtliche Beurkundungen bleiben die Vorschriften von Art. 502 ZGB vorbehalten. Die Notarin oder der Notar ist zudem berechtigt, in jedem dieser Fälle die Formvorschrift des Art. 502 ZGB analog anzuwenden und die Beurkundung unter Beizug zweier Zeuginnen oder Zeugen durchzuführen.
+
+<sup>6</sup> In allen Fällen, auch bei Häufung mehrerer spezieller Umstände, hat die Urkunde die Gründe für die Anwendung des besonderen Beurkundungsaktes sowie die Urkundsformel die Art und Weise der Durchführung auszuweisen.
+
+### § 24 Beurkundung von Grundpfandrechten <a id="art-24"></a>
+
+<sup>1</sup> Die öffentliche Beurkundung von Verträgen auf Errichtung eines Grundpfandrechtes kann in Anwesenheit der Schuldnerschaft allein geschehen. Die Mitwirkung der Gläubigerschaft wird durch deren schriftliche Erklärung ersetzt.
+
+### § 25 Beurkundung von Abtretungen an Strassen <a id="art-25"></a>
+
+<sup>1</sup> Abtretungen an öffentliche Strassen können in vereinfachter Form auf dem Mutationsplan beurkundet werden.
+
+### § 26 Genehmigungen, Anzeigen, Mitteilungen, Anmeldungen <a id="art-26"></a>
+
+<sup>1</sup> Die Notarin oder der Notar holt die für ein öffentlich beurkundetes Rechtsgeschäft erforderlichen Genehmigungen ein.
+
+<sup>2</sup> Die Notarin oder der Notar erlässt, sofern keine gegenteiligen Instruktionen bestehen, die für den Vollzug des Rechtsgeschäftes gesetzlich vorgeschriebenen Anzeigen und Mitteilungen.
+
+<sup>3</sup> Die Notarin oder der Notar meldet die beurkundeten Grundstückgeschäfte zur Eintragung im Grundbuch an.
+
+## 5 Urkundengestaltung
+
+### § 27 Papier, Schrift, Daten und Zahlen <a id="art-27"></a>
+
+<sup>1</sup> Die Urkunde ist auf gut beschreibbarem, haltbarem Papier mit dauerhafter und gut lesbarer Schrift zu erstellen.
+
+<sup>2</sup> Wichtige Daten und Zahlen sind wenigstens einmal in Worten auszuschreiben.
+
+<sup>3</sup> Der Regierungsrat erlässt Bestimmungen über die zulässigen Schrift- und Druckverfahren.
+
+### § 28 Streichungen, Änderungen und Einschaltungen in der Urkunde <a id="art-28"></a>
+
+<sup>1</sup> Im Urkundentext selbst dürfen keine umfangreichen Änderungen und Einschaltungen enthalten sein.
+
+<sup>2</sup> Das Wegfallen einzelner Wörter im Text und kurze Einschaltungen können am Rande vermerkt werden.
+
+<sup>3</sup> Der Vermerk ist zu unterzeichnen, bei der Beurkundung von Willensäusserungen durch die Parteien und durch die Notarin oder den Notar, sofern durch den Vermerk eine inhaltliche Änderung der Urkunde eintritt.
+
+<sup>4</sup> Bei der Beurkundung von Tatsachen, Vorgängen oder Zuständen sowie bei rein redaktionellen Anpassungen, z.B. der Berichtigung von Schreibfehlern oder blossen Rechnungsfehlern, unterzeichnet die Notarin oder der Notar den Vermerk alleine.
+
+<sup>5</sup> Umfangreiche Änderungen und Einschaltungen sind am Ende der Urkunde aufzuführen, unter gleichzeitiger Nennung der Textteile, die als ungültig wegfallen. Sie sind in gleicher Weise zu unterzeichnen wie die Urkunde.
+
+### § 29 Mehrseitige Urkunde <a id="art-29"></a>
+
+<sup>1</sup> Umfasst eine Urkunde mehrere Blätter, so sind diese auf geeignete Weise untrennbar miteinander zu verbinden. Die Notariatskommission bestimmt die Verfahren zur Verbindung mehrseitiger Urkunden.
+
+<sup>2</sup> Übersetzungen der Urkunde und Vollmachten sind im Original oder in beglaubigter Abschrift der Urkunde beizuheften.
+
+<sup>3</sup> Beilagen, die zum Bestandteil der Urkunde erklärt werden, sind von den Parteien und der Notarin oder dem Notar zu unterzeichnen und mit dem Notariatsstempel zu versehen.
+
+<sup>4</sup> Mehrseitige Urkunden sind von der Notarin oder dem Notar und den Parteien zu paraphieren.
+
+### § 30 Ausfertigungen der Urkunde <a id="art-30"></a>
+
+<sup>1</sup> Werden von einer Urkunde mehrere beurkundete Originalexemplare ausgefertigt, so ist in allen Exemplaren deren Anzahl anzugeben.
+
+## 6 Beglaubigungen
+
+### § 31 Voraussetzung der Beglaubigung <a id="art-31"></a>
+
+<sup>1</sup> Die Beglaubigung darf nur vorgenommen werden, wenn sich die Beglaubigungsperson von der Echtheit des Handzeichens oder der Unterschrift sowie von der Richtigkeit der Abschrift oder des Auszuges überzeugt hat.
+
+### § 32 Inhalt der Unterschriftsbeglaubigung <a id="art-32"></a>
+
+<sup>1</sup> Die Unterschriftsbeglaubigung bezieht sich auf die Echtheit der Unterschrift und die Identität der unterzeichnenden Person. Sie enthält keine Aussage über die Handlungsfähigkeit der unterzeichnenden Person und über den Text, welcher der Unterschrift vorangestellt ist.
+
+### § 33 Form der Beglaubigung <a id="art-33"></a>
+
+<sup>1</sup> Die Beglaubigung von Handzeichen oder Unterschriften erfolgt durch die Feststellung, aufgrund welcher Tatsachen sich die Beglaubigungsperson von der Echtheit überzeugt hat, unter Beifügung des Ortes der Beglaubigung, des Datums sowie der Unterschrift und des Stempels der Beglaubigungsperson.
+
+<sup>2</sup> Die Beglaubigung von Abschriften und Auszügen erfolgt durch die Feststellung der Übereinstimmung mit dem Originaldokument und der Beifügung des Ortes, des Datums sowie der Unterschrift und des Stempels der Beglaubigungsperson.
+
+<sup>3</sup> Die Beglaubigung kann in jeder Sprache abgefasst werden, derer die Notarin oder der Notar selber mächtig ist.
+
+<sup>4</sup> Für Unterschrifts- und Dokumentenbeglaubigungen kann ein Stempel oder ein nicht ablösbarer Aufkleber mit dem Beglaubigungstext verwendet werden.
+
+<sup>5</sup> Im Übrigen gelten die Bestimmungen über die öffentliche Beurkundung sinngemäss für die Beglaubigung.
+
+## 7 Amtsführung der Notarinnen und Notare
+
+### § 34 Unvereinbare Tätigkeiten <a id="art-34"></a>
+
+<sup>1</sup> Die Notarinnen und Notare dürfen keine Tätigkeit ausüben, die mit einer unabhängigen und einwandfreien Berufsausübung oder mit dem Ansehen des Notarenstandes unvereinbar ist.
+
+<sup>2</sup> Unvereinbar ist namentlich jeder Abschluss von Rechtsgeschäften auf eigene Rechnung in Angelegenheiten, von denen sie in Ausübung ihres Berufes Kenntnis erhalten haben.
+
+### § 35 Anstellungsverhältnis <a id="art-35"></a>
+
+<sup>1</sup> Die Ausübung der Notariatstätigkeit im Anstellungsverhältnis ist unzulässig.
+
+### § 36 Reklame und öffentliche Äusserungen <a id="art-36"></a>
 
 <sup>1</sup> Die Notarinnen und Notare enthalten sich aufdringlicher Werbung und Empfehlung.
 
 <sup>2</sup> Die Notarinnen und Notare üben Zurückhaltung bei Erklärungen zuhanden der Öffentlichkeit.
 
-## C. Berufsausübung
+<sup>3</sup> Zulässig sind die üblichen Bekanntmachungen von Büroeröffnungen, Adressänderungen und dergleichen.
 
-### § 11 Praxiseröffnung <a id="art-11"></a>
-
-<sup>1</sup> Die Notarinnen und Notare zeigen der Justiz-, Polizei- und Militärdirektion die Eröffnung des Notariatsbüros an.
-
-<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion händigt den Notarinnen und Notaren Amtssiegel und Amtsstempel aus.
-
-### § 12 Gemeinsames Büro <a id="art-12"></a>
+### § 37 Gemeinsames Büro <a id="art-37"></a>
 
 <sup>1</sup> Mehrere Notarinnen und Notare können ein gemeinsames Büro führen.
 
-<sup>2</sup> Jede Notarin und jeder Notar übt das Notariat auf eigene Verantwortlichkeit aus und hat die eigenen Akten anzulegen und Protokolle zu führen. 4
+<sup>2</sup> Jede Notarin und jeder Notar übt das Notariat auf eigene Verantwortlichkeit aus und hat die eigenen Akten anzulegen und Protokolle zu führen.
 
-### § 13 Anstellungsverhältnis <a id="art-13"></a>
-
-Die Ausübung der Notariatstätigkeit im Anstellungsverhältnis ist unzulässig.
-
-### § 14 Berufsaufgabe <a id="art-14"></a>
-
-Gibt eine Notarin oder ein Notar den Beruf auf, teilt sie oder er dies der Justiz-, Polizei- und Militärdirektion mit und übergibt dieser Belegsammlung, Urkundenprotokolle sowie Amtssiegel und Amtsstempel.
-
-### § 15 Übernahme des Notariatsbüros <a id="art-15"></a>
+### § 38 Übernahme des Notariatsbüros <a id="art-38"></a>
 
 <sup>1</sup> Wird das Büro einer Notarin oder eines Notars durch eine andere Notarin bzw. einen anderen Notar übernommen, können Belegsammlung, Urkundenprotokolle und die Klientendossiers durch die übernehmende Person archiviert werden.
 
-<sup>2</sup> Der Justiz-, Polizei- und Militärdirektion ist ein Inventar über die übernommene Belegsammlung und die Urkundenprotokolle sowie Amtssiegel und Amtsstempel der zurückgetretenen Notarin oder des zurückgetretenen Notars auszuhändigen.
+<sup>2</sup> Der Notariatskommission ist ein Inventar über die übernommene Belegsammlung und die Urkundenprotokolle sowie Amtsstempel und gegebenenfalls Amtssiegel der zurückgetretenen Notarin oder des zurückgetretenen Notars auszuhändigen.
 
-## D. Aktenführung, Gebühren, Kostenvorschuss
+### § 39 Amtsaufnahme und Praxiseröffnung <a id="art-39"></a>
 
-### § 16 Aktenführung <a id="art-16"></a>
+<sup>1</sup> Die Notarinnen und Notare zeigen der Notariatskommission die Amtsaufnahme oder die Eröffnung des Notariatsbüros mit der verwendeten notariellen Unterschrift an.
 
-<sup>1</sup> Die Notarinnen und Notare führen für die Notariatsgschäfte eine separate Aktensammlung.
+<sup>2</sup> Die Notariatskommission händigt den Notarinnen und Notaren Amtsstempel sowie auf besonderes Begehren den Amtssiegel aus.
+
+<sup>3</sup> Der Regierungsrat erlässt Bestimmungen über die Gestaltung der Amtsstempel und der Amtssiegel.
+
+### § 40 Geldverkehr, Buchführungspflicht <a id="art-40"></a>
+
+<sup>1</sup> Die Notarinnen und Notare bewahren die ihnen anvertrauten Gelder, Wertschriften und anderen Sachen nach anerkannten kaufmännischen Regeln auf.
+
+<sup>2</sup> Die Notarinnen und Notare führen eine ordnungsgemässe Buchhaltung, die nur die Notariatsgeschäfte enthält.
+
+### § 41 Umgang mit Kundengeldern <a id="art-41"></a>
+
+<sup>1</sup> Die Notarinnen und Notare sind verpflichtet, Kundengelder von ihren nicht bilanzierten privaten Mitteln getrennt zu halten. Die Kundengelder dürfen auch nicht vorübergehend zu eigenen Zwecken verwendet oder mit privaten Vermögenswerten vermengt werden. Die Kundengelder sind auf die Namen der Kunden anzulegen.
+
+<sup>2</sup> Die Kundengelder sind der Kundschaft abzuliefern oder bei einer Schweizer Bank in der Regel in Schweizer Franken auf den Namen der Kundschaft anzulegen, sofern und soweit sie nicht auf kurze Frist zu Zahlungen bereitgehalten werden müssen.
+
+<sup>3</sup> Die Notarin bzw. der Notar muss jederzeit bereit sein, alle anvertrauten Vermögenswerte den Berechtigten auszuhändigen.
+
+<sup>4</sup> Bei Vermögensverwaltungen und anderen Aufträgen, deren Durchführung längere Zeit in Anspruch nimmt, sind der Kundschaft periodisch, mindestens einmal jährlich, Rechnungsauszüge zuzustellen und durch sie anerkennen zu lassen.
+
+### § 42 Aktenführung <a id="art-42"></a>
+
+<sup>1</sup> Die Notarinnen und Notare führen für die Notariatsgeschäfte eine von den anderen Geschäften separate Aktensammlung.
 
 <sup>2</sup> Die Aktensammlung enthält:
 
-a. die Belegsammlung, umfassend die Urkunden und die dazugehörigen Belege;
+- a. die Belegsammlung, umfassend die Urkunden und die dazugehörigen Belege;
+- b. die Urkundenprotokolle;
+- c. die Klientendossiers.
 
-b. die Urkundenprotokolle;
-
-c. die Klientendossiers.
-
-<sup>3</sup> Die Belegsammlung und die Urkundenprotokolle sind sorgfältig und sicher aufzubewahren.
+<sup>3</sup> Die Belegsammlung und die Urkundenprotokolle sind auf dem Gebiet des Kantons Basel-Landschaft sorgfältig und sicher aufzubewahren.
 
 <sup>4</sup> Die Akten des Klientendossiers sind während 10 Jahren aufzubewahren und können danach vernichtet werden.
 
-<sup>5</sup> Für die Gestaltung der Urkunden, die Jahresstatistik und die Protokollführung gilt das Dekret über die öffentliche Beurkundung.
+<sup>5</sup> Verstirbt die Notarin oder der Notar während der Aufbewahrungsfrist, ordnet die Notariatskommission die erforderlichen Massnahmen an.
 
-### § 17 Gebühren <a id="art-17"></a>
+### § 43 Urkundenprotokolle <a id="art-43"></a>
 
-<sup>1</sup> Die Notarinnen und Notare beziehen für die Beurkundungen und die damit verbundenen Beratungen Gebühren, die sich nach dem Aufwand und nach einem angemessenen Stundenansatz richten. Der Regierungsrat erlässt den Gebührentarif.[^art_17-1] 5
+<sup>1</sup> Die Notarin oder der Notar führt über die Ausfertigung folgender öffentlicher Urkunden Protokoll:
 
-Gegen Gebührenrechnungen kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Die Gebührenrechnung ist mit einer Rechtsmittelbelehrung zu versehen.
+- a. alle öffentlichen Urkunden, die grundbuchlich zu vollziehen sind;
+- b. alle öffentlichen Urkunden, die nicht grundbuchlich zu vollziehen sind;
+- c. Bürgschaften;
+- d. Beglaubigungen.
 
-<sup>3</sup> Die Notarinnen und Notare entscheiden nach der Verordnung über die Gebühren zum Zivilrecht über den Gebührenerlass. Gegen diesen Entscheid kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
+<sup>2</sup> Die Notariatskommission legt die Einzelheiten der Protokollführung fest.
 
-<sup>4</sup> Wird der Gebührenerlass bewilligt, haben die Notarinnen und Notare gegenüber dem Kanton keinen Anspruch auf Erstattung der erlassenen Gebühren.
+### § 44 Jahresstatistik, Bericht <a id="art-44"></a>
 
-[^art_17-1]: Fassung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
+<sup>1</sup> Die Notarin oder der Notar legt der Notariatskommission am Ende des Kalenderjahres aufgrund der Protokolle eine Statistik vor und erstattet Bericht über besondere Vorfälle.
 
-### § 18 Kostenvorschuss <a id="art-18"></a>
+<sup>2</sup> Der Regierungsrat erlässt Bestimmungen über die Gestaltung der Statistik.
+
+### § 45 Gebühren <a id="art-45"></a>
+
+<sup>1</sup> Die Notarinnen und Notare beziehen für die Beurkundungen und die damit verbundenen Beratungen Gebühren, die sich nach dem Aufwand und nach einem angemessenen Stundenansatz richten. Der Regierungsrat erlässt den Gebührentarif.
+
+<sup>2</sup> Gegen Gebührenrechnungen kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Die Gebührenrechnung ist mit einer Rechtsmittelbelehrung zu versehen.
+
+<sup>3</sup> Die Notariatsgebühren können auf Gesuch hin ermässigt oder vollständig erlassen werden, wenn ein finanzieller Härtefall vorliegt.
+
+<sup>4</sup> Die Notarinnen und Notare entscheiden über Gesuche um Gebührenermässigung. Gegen diesen Entscheid kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
+
+<sup>5</sup> Der Regierungsrat entscheidet über Gesuche um vollständigen Gebührenerlass.
+
+<sup>6</sup> Für vollständig erlassene Gebühren haben die Notarinnen und Notare Anspruch auf Erstattung gegenüber dem Kanton. Eine blosse Gebührenermässigung begründet keinen derartigen Anspruch.
+
+### § 46 Kostenvorschuss <a id="art-46"></a>
 
 <sup>1</sup> Die Notarinnen und Notare können für Gebühren und Auslagen einen angemessenen Kostenvorschuss verlangen.
 
-<sup>2</sup> Wird der Kostenvorschuss nicht geleistet, können die Notarinnen und Notare die verlangte Beurkundung unter Vorbehalt von Absatz 3 und 4 ablehnen.
+<sup>2</sup> Gegen Kostenvorschussrechnungen kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Die Kostenvorschussrechnung ist mit einer Rechtsmittelbelehrung und mit einem Hinweis auf die Folgen gemäss Abs. 3 zu versehen.
 
-<sup>3</sup> Fehlen der kostenvorschusspflichtigen Partei die nötigen Mittel und erscheint die verlangte Beurkundung nicht als unnötig, so kann der Kostenvorschuss den anderen Parteien überbunden werden. Für die Darlegung der Mittellosigkeit gilt
+<sup>3</sup> Wird der Kostenvorschuss nicht geleistet, können die Notarinnen und Notare die verlangte Beurkundung ablehnen.
 
-<sup>1</sup> [^art_18-1] die Schweizerische Zivilprozessordnung .
-
-<sup>4</sup> Fehlen allen Parteien die nötigen Mittel und erscheint die verlangte Beurkundung nicht als unnötig, so werden die Parteien von der Bezahlung des Kostenvorschusses, nicht hingegen der Gebühren befreit. Die Notarinnen und Notare entscheiden über die Bewilligung der unentgeltlichen Beurkundung. Wird diese bewilligt, so haben sie die verlangte Beurkundung ohne Leistung eines Kostenvorschusses vorzunehmen.
-
-[^art_18-1]: Fassung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011.
-
-## E. Verantwortlichkeit, Disziplinarwesen, Aufsicht
-
-### § 19 Verantwortlichkeit <a id="art-19"></a>
+### § 47 Verantwortlichkeit <a id="art-47"></a>
 
 <sup>1</sup> Die Notarinnen und Notare haften für Schäden, die sie oder ihr Personal durch eine rechtswidrige Amtshandlung oder Unterlassung verursacht haben.
 
 <sup>2</sup> Streitigkeiten über Haftpflichtansprüche entscheiden die ordentlichen Gerichte nach den Bestimmungen des Zivilprozessrechts.
 
-### § 20 Disziplinartatbestände, Disziplinarmassnahmen <a id="art-20"></a>
+## 8 Aufsicht und Disziplinarrecht
 
-<sup>1</sup> Disziplinartatbestände sind:
+### § 48 Aufsicht <a id="art-48"></a>
 
-a. grobe Verletzung der Berufspflichten;
+<sup>1</sup> Die Notariatskommission übt die Aufsicht über die Notarinnen und Notare aus. Sie erlässt Weisungen über die Amtsführung und führt periodisch Inspektionen durch.
 
-b. schuldhaftes, mit den Berufspflichten nicht zu vereinbarendes persönliches Verhalten. 6
+<sup>2</sup> Der Regierungsrat entscheidet über Beschwerden im Beurkundungswesen.
 
-Die Notariatsdisziplinarkommission verhängt je nach Massgabe des Verschuldens eine der folgenden Disziplinarmassnahmen:
+### § 49 Inspektionen <a id="art-49"></a>
 
-a. schriftlicher Verweis;
-
-b. Busse bis 10'000 Fr.;
-
-c. Einstellung in der Berufsausübung bis zu zwei Jahren;
-
-d. Entzug der Notariatsbewilligung.
-
-### § 21[^art_21-1] Aufsicht <a id="art-21"></a>
-
-<sup>2</sup> Für die Aufsicht gelten die Bestimmungen des EG ZGB .
-
-[^art_21-1]: Fassung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
-
-### § 22 Notariatsdisziplinarkommission <a id="art-22"></a>
-
-<sup>1</sup> Die Notariatsdisziplinarkommission ist zur Behandlung von Disziplinarfällen zuständig.
-
-<sup>2</sup> Sie besteht aus der Vorsteherin oder dem Vorsteher der Justiz-, Polizei- und Militärdirektion als Präsidium, vier Mitgliedern und zwei Ersatzmitgliedern, die je zur Hälfte dem Notarenstand angehören.
-
-<sup>3</sup> Der Regierungsrat wählt die Notariatsdisziplinarkommission.
-
-### § 23 Inspektionen <a id="art-23"></a>
-
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion kontrolliert periodisch die Amtsführung der Notarinnen und Notare aufgrund der Belegsammlung und der Buchhaltung. Falls erforderlich, kann die Aktensammlung beigezogen werden.
+<sup>1</sup> Die Notariatskommission kontrolliert periodisch die Amtsführung der Notarinnen und Notare aufgrund der Belegsammlung und der Buchhaltung. Falls erforderlich, kann die Aktensammlung beigezogen werden.
 
 <sup>2</sup> Für die Revision der Buchhaltung können auf Kosten der Notarin oder des Notars externe Fachleute beigezogen werden.
 
-<sup>3</sup> Die Notarin oder der Notar kann eine Revisionsstelle mit der Revision der Buchhaltung beauftragen und deren Bericht der Justiz-, Polizei- und Militärdirektion vorlegen.
+<sup>3</sup> Die Notarin oder der Notar kann eine Revisionsstelle mit der Revision der Buchhaltung beauftragen und deren Bericht der Notariatskommission vorlegen.
 
-### § 24 Aufsichtsrechtliche Anzeige <a id="art-24"></a>
+<sup>4</sup> Der Regierungsrat erlässt Bestimmungen über den Inhalt und die Durchführung der Inspektionen sowie über die Revision der Buchhaltung.
 
-Wer sich über die Berufsausübung oder ein mit den Berufspflichten nicht zu vereinbarendes persönliches Verhalten einer Notarin oder eines Notars zu beklagen hat, kann beim Regierungsrat aufsichtsrechtliche Anzeige einreichen.
+### § 50 Disziplinartatbestände, Disziplinarmassnahmen <a id="art-50"></a>
 
-### § 25 Verfahren <a id="art-25"></a>
+<sup>1</sup> Disziplinartatbestände sind:
 
-<sup>1</sup> Die aufsichtsrechtliche Anzeige ist durch die Justiz-, Polizei- und Militärdirektion nach dem Verwaltungsverfahrensgesetz zu instruieren.
+- a. grobe Verletzung der Berufspflichten;
+- b. schuldhaftes, mit den Berufspflichten nicht zu vereinbarendes persönliches Verhalten.
 
-<sup>2</sup> Nach Abschluss des Instruktionsverfahrens überweist die Justiz-, Polizei- und Militärdirektion den Fall 7
+<sup>2</sup> Die Notariatsdisziplinarkommission verhängt je nach Massgabe des Verschuldens eine der folgenden Disziplinarmassnahmen:
 
-a. dem Regierungsrat zum Entscheid, oder
+- a. schriftlicher Verweis;
+- b. Busse bis CHF 10'000;
+- c. Einstellung in der Berufsausübung bis zu 2 Jahren;
+- d. Entzug der Notariatsbewilligung.
 
-b. bei Vorliegen eines Disziplinarverstosses der Notariatsdisziplinarkommission.
+### § 51 Behandlung von Disziplinarfällen <a id="art-51"></a>
 
-<sup>3</sup> Die Notariatsdisziplinarkommission kann weitere Erhebungen durchführen. Der Entscheid ist schriftlich zu begründen. Das Verfahren ist kostenlos.
+<sup>1</sup> Die Notariatskommission ist zur Behandlung von Disziplinarfällen zuständig.
 
-<sup>4</sup> Gegen Entscheide der Notariatsdisziplinarkommission kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden.[^art_25-1]
+### § 52 Aufsichtsrechtliche Anzeige <a id="art-52"></a>
 
-[^art_25-1]: Fassung vom 22. Februar 2001 (GS 34.188), in Kraft seit 1. April 2002.
+<sup>1</sup> Wer sich über die Berufsausübung oder ein mit den Berufspflichten nicht zu vereinbarendes persönliches Verhalten einer Notarin oder eines Notars zu beklagen hat, kann beim Regierungsrat aufsichtsrechtliche Anzeige einreichen.
 
-### § 26 Verjährung der Disziplinarverstösse <a id="art-26"></a>
+### § 53 Verfahren bei Disziplinarverstössen <a id="art-53"></a>
+
+<sup>1</sup> Die aufsichtsrechtliche Anzeige ist durch die Sicherheitsdirektion nach dem Verwaltungsverfahrensgesetz zu instruieren.
+
+<sup>2</sup> Nach Abschluss des Instruktionsverfahrens überweist die Sicherheitsdirektion den Fall
+
+- a. dem Regierungsrat zum Entscheid, oder
+- b. bei Vorliegen eines Disziplinarverstosses der Notariatskommission.
+
+<sup>3</sup> Die Notariatskommission kann weitere Erhebungen durchführen. Der Entscheid ist schriftlich zu begründen. Das Verfahren ist kostenlos.
+
+<sup>4</sup> Gegen Entscheide der Notariatskommission kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden.
+
+### § 54 Verjährung der Disziplinarverstösse <a id="art-54"></a>
 
 <sup>1</sup> Pflichtverletzungen verjähren 5 Jahre nach ihrer Begehung.
 
 <sup>2</sup> Wenn in der gleichen Sache ein Strafverfahren eingeleitet wird, ruht die Verjährung bis zum Zeitpunkt der Rechtskraft des endgültigen Entscheides.
 
-### 3
+## 9 Erlöschen, Entzug und Sistierung der Notariatsbewilligung
 
-#### § 26a [^art_26a-1] Zusatzprüfung für bisherige Notarinnen und Notare <a id="art-26a"></a>
-
-Bisherige private Notarinnen und Notare, die Eigentumsübertragungen im Sinne von § 20 Absatz 1 Buchstabe c des Gesetzes vom 16. November 2006 über die Einführung des Zivilgesetzbuches (EG ZGB) beurkunden wollen, müssen eine Zusatzprüfung ablegen.
-
-[^art_26a-1]: Ergänzung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
-
-## F. Erlöschen, Entzug und Sistierung der Notariatsbewilligung
-
-### § 27 Erlöschen, Entzug der Notariatsbewilligung <a id="art-27"></a>
+### § 55 Erlöschen, Entzug der Notariatsbewilligung <a id="art-55"></a>
 
 <sup>1</sup> Die Notariatsbewilligung erlischt mit dem Verzicht auf dieselbe oder mit dem Tod der Notarin oder des Notars.
 
 <sup>2</sup> Die Notariatsbewilligung wird entzogen, wenn die Voraussetzungen für deren Erteilung (§ 3) wegfallen.
 
-<sup>3</sup> Vorbehalten bleibt die Sistierung der Notariatsbewilligung (§ 28).
+<sup>3</sup> Vorbehalten bleibt die Sistierung der Notariatsbewilligung (§ 56) oder deren Entzug im Rahmen einer Disziplinarmassnahme (§ 50 Abs. 2 Bst. d).
 
-### § 28 Sistierung der Notariatsbewilligung <a id="art-28"></a>
+### § 56 Sistierung der Notariatsbewilligung <a id="art-56"></a>
 
-Die Notariatsbewilligung wird sistiert bei:
+<sup>1</sup> Die Notariatsbewilligung wird sistiert bei:
 
-a. Aufgabe des Geschäftssitzes im Kanton Basel-Landschaft;
+- a. Eintritt vorübergehender Handlungsunfähigkeit;
+- b. vorübergehendem Wegfall der zur Berufsausübung notwendigen körperlichen und geistigen Eigenschaften;
+- c. vorübergehender Einstellung in der Berufsausübung;
+- d. Aufgabe des Geschäftssitzes im Kanton Basel-Landschaft;
+- e. Wegfall einer Haftpflichtversicherung mit genügender Deckung.
 
-b. Eintritt vorübergehender Handlungsunfähigkeit;
+<sup>2</sup> Die Notariatsbewilligung kann ferner sistiert werden bei der Einleitung eines Strafverfahrens gegen die Notarin oder den Notaren.
 
-c. Vorübergehendem Wegfall der notwendigen körperlichen und geistigen Eigenschaften;
+### § 57 Verfahren <a id="art-57"></a>
 
-d. Wegfall einer Haftpflichtversicherung mit genügender Deckung;
-
-e. Vorübergehender Einstellung in der Berufsausübung. 8
-
-### § 29 Verfahren <a id="art-29"></a>
-
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion stellt das Erlöschen der Notariatsbewilligung fest und sistiert oder entzieht die Notariatsbewilligung.
+<sup>1</sup> Die Notariatskommission stellt das Erlöschen der Notariatsbewilligung fest und sistiert oder entzieht die Notariatsbewilligung.
 
 <sup>2</sup> Gegen diesen Entscheid kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
 
-<sup>3</sup> Bei Erlöschen oder Sistierung der Notariatsbewilligung trifft die Justiz-, Polizei- und Militärdirektion die notwendigen Massnahmen zum Abschluss der offenen Geschäfte. Sie errichtet ein Inventar und zieht Amtssiegel, Amtsstempel, Aktensammlung und Protokolle ein, archiviert sie und veranlasst die Veröffentlichung im Amtsblatt des Kantons Basel-Landschaft.
+<sup>3</sup> Bei Erlöschen oder Sistierung der Notariatsbewilligung trifft die Notariatskommission die notwendigen Massnahmen zum Abschluss der offenen Geschäfte. Sie errichtet ein Inventar und zieht Amtsstempel, gegebenenfalls Amtssiegel, Aktensammlung und Protokolle ein, archiviert sie und veranlasst die Veröffentlichung im Amtsblatt des Kantons Basel-Landschaft.
 
-## G. Schlussbestimmungen
+### § 58 Berufsaufgabe <a id="art-58"></a>
 
-### § 30 Änderung des Gesetzes über die Einführung des Zivilgesetzbuches <a id="art-30"></a>
+<sup>1</sup> Gibt eine Notarin oder ein Notar den Beruf auf, teilt sie oder er dies der Notariatskommission mit und übergibt dieser Belegsammlung, Urkundenprotokolle sowie Amtsstempel und gegebenenfalls den Amtssiegel.
 
-Das Gesetz vom 30. Mai 1911[^art_30-1] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^art_30-2]
+<sup>2</sup> Die Klientendossiers werden bis zum Ablauf der ordentlichen Aufbewahrungsfrist durch die Notarin bzw. den Notaren aufbewahrt.
 
-[^art_30-1]: GS 16.104, SGS 211
-[^art_30-2]: GS 33.104
+## 10 Ergänzende Bestimmungen für Gemeindenotarinnen und Gemeindenotare
 
-### § 31 Übergangsbestimmung betr. Notariatsprüfungskommission <a id="art-31"></a>
+### § 59 Disziplinarrecht <a id="art-59"></a>
 
-Der Anspruch auf Vertretung des Notarenstands in der Prüfungskommission steht solange dem Anwaltsstand zu, als es noch keine Notarinnen und Notare mit Notariatsbewilligung gibt.
+<sup>1</sup> Für die Notarinnen und Notaren der Gemeinden ist der Regierungsrat Disziplinarbehörde. Es gilt das Disziplinarrecht für auf Amtsperiode Gewählte gemäss Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997.
 
-### § 32 Übergangsbestimmung betr. Notariatsprüfung <a id="art-32"></a>
+### § 60 Prüfung für Notarinnen und Notaren der Gemeinden <a id="art-60"></a>
 
-<sup>1</sup> Inhaberinnen und Inhaber der basellandschaftlichen Advokaturbewilligung mit mindestens 5 Jahren juristischer Berufserfahrung sind vom Nachweis des Notariatspraktikums befreit, wenn sie die Notariatsprüfung spätestens 5 Jahre nach Inkrafttreten dieser Gesetzesänderung ablegen.[^art_32-1]
+<sup>1</sup> Die Gemeindenotarinnen und Gemeindenotare legen eine der eingeschränkten sachlichen Zuständigkeit entsprechende Notariatsprüfung ab.
 
-<sup>2</sup> …[^art_32-2]
+<sup>2</sup> Der Regierungsrat erlässt Bestimmungen über die Prüfung für Notarinnen und Notaren der Gemeinden.
 
-<sup>3</sup> Inhaberinnen und Inhaber des basellandschaftlichen Fähigkeitsausweises zur Vornahme öffentlicher Beurkundungen als Notarinnen oder Notare der Bezirksschreibereien sind von der Notariatsprüfung befreit.[^art_32-3]
+### § 61 Verantwortlichkeit <a id="art-61"></a>
 
-[^art_32-1]: Fassung vom 18. Mai 2000 (GS 33.1331), in Kraft seit 1. Oktober 2000.
-[^art_32-2]: Aufgehoben am 18. Mai 2000 (GS 33.1331), mit Wirkung ab 1. Oktober 2000.
-[^art_32-3]: Fassung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
+<sup>1</sup> Die Verantwortlichkeit der Notarinnen und Notaren der Gemeinden richtet sich nach dem Haftungsgesetz vom 24. April 2008[^art_61-1] .
 
-### § 32a[^art_32a-1] Übergangsbestimmung betreffend <a id="art-32a"></a>
+[^art_61-1]: GS 36.732, SGS [105](https://bl.clex.ch/data/105/de)
 
-[^art_32a-1]: Ergänzung vom 16. November 2006 (GS 36.211), in Kraft seit 1. August 2007.
+### § 62 Gebühren <a id="art-62"></a>
 
-## Notariatsprüfungskommission
+<sup>1</sup> Für die Gebührenerhebung findet die Verordnung vom 8. Januar 1991[^art_62-1] über die Gebühren zum Zivilrecht Anwendung.
 
-Die für die laufende Amtsperiode als Ersatzmitglieder gewählten Personen der 9
+[^art_62-1]: GS 30.491, SGS [211.71](https://bl.clex.ch/data/211.71/de)
 
-Notariatsprüfungskommission erhalten von Gesetzes wegen die Rechtsstellung von ordentlichen Mitgliedern der Notariatsprüfungskommission.
+## 11 Schlussbestimmungen
 
-### 1
+### § 63 Übergangsbestimmung betr. Notariatsprüfung <a id="art-63"></a>
 
-#### § 33 Inkrafttreten <a id="art-33"></a>
+<sup>1</sup> Die Notarinnen und Notare der Bezirksschreibereien sowie Inhaberinnen und Inhaber eines Basellandschaftlichen Fähigkeitsausweises für private Notarinnen und Notare sind für die Aufnahme der selbständigen Notariatstätigkeit von der Notariatsprüfung befreit.
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
+<sup>2</sup> Notariatspraktika von mindestens 6 Monaten Dauer, die bis längstens zum 31. Dezember 2013 bei einer Bezirksschreiberei abgeschlossen wurden, werden für die Zulassung zur Notariatsprüfung anerkannt.
 
-<sup>2</sup> [^art_33-1] Das Gesetz bedarf der Genehmigung des Bundesrates .
+<sup>3</sup> Hat eine Kandidatin oder ein Kandidat die Notariatsprüfung erstmalig unter der Geltung des Notariatsgesetzes vom 28. September 1997[^art_63-1] nicht bestanden, so wird sie bzw. er nach insgesamt dreimaligem Nichtbestehen der Prüfung nicht mehr zugelassen.
 
-[^art_33-1]: Vom Bundesrat genehmigt am 3. Februar 1998.
+[^art_63-1]: GS 33.98
 
-## Vademekum
+### § 64 Übergangsbestimmung betreffend Notariatsprüfungskommission <a id="art-64"></a>
 
-Erlasstitel Notariatsgesetz
+<sup>1</sup> Die für die laufende Amtsperiode gewählten Mitglieder der Notariatsprüfungskommission behalten diese Funktion bis zum Ablauf der Amtsperiode. Sie werden als Mitglieder in die Notariatskommission integriert.
 
-SGS-Nr. 217
+### § 65 Aufhebung bisherigen Rechts <a id="art-65"></a>
 
-GS-Nr. 33.98
+<sup>1</sup> Das Notariatsgesetz vom 28. September 1997[^art_65-1] wird aufgehoben.
 
-Erlassdatum 28. September 1997 (LRV 1996-178)
+[^art_65-1]: GS 33.98
 
-In Kraft seit 1. Juli 1998
+### § 66 Inkrafttreten <a id="art-66"></a>
 
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_66-1]
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+<sup>2</sup> Das Gesetz bedarf der Genehmigung des Bundesrates.[^art_66-2]
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+[^art_66-1]: Vom Regierungsrat am 30. Oktober 2012 auf den 1. November 2012 in Kraft gesetzt.
+[^art_66-2]: Vom Bundesrat genehmigt am 26. Oktober 2012
 
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 23.09.2010 | 37.256 | 01.01.2011 | mit EG ZPO |
-| 16.11.2006 | 36.211 | 01.08.2007 | LRV 2005-052 |
-| 22.02.2001 | 34.188 | 01.04.2002 | LRV 2000-090 |
-| 18.05.2000 | 33.1331 | 01.10.2000 | LRV 1999-241 |
+Fundstelle: GS 37.1057
 
-<sup>2</sup> SR 210
+## Anhänge
 
-<sup>1</sup> SR 272
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/5253)
+
+## Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 22.03.2012 | 01.11.2012 | Erlass | Erstfassung | GS 37.1057 |
