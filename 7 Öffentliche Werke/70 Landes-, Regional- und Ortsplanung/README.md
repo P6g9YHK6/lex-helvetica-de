@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [700](700%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28Raumplanungsgesetz%2C%20RPG%29.md) | Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG) | RPG | 1980-01-01 | 2012-11-01 ([AS 2012 5535](https://fedlex.data.admin.ch/eli/oc/2012/640)) |
-| [700.1](700.1%20Raumplanungsverordnung%20%28RPV%29.md) | Raumplanungsverordnung vom 28. Juni 2000 (RPV) | RPV | 2000-09-01 | 2009-09-01 ([AS 2009 3507](https://fedlex.data.admin.ch/eli/oc/2009/429)) |
+| [700.1](700.1%20Raumplanungsverordnung%20%28RPV%29.md) | Raumplanungsverordnung vom 28. Juni 2000 (RPV) | RPV | 2000-09-01 | 2012-11-01 ([AS 2012 5537](https://fedlex.data.admin.ch/eli/oc/2012/641)) |
 | [701](701%20Vereinbarung%20zwischen%20dem%20Bund%2C%20den%20Kantonen%20sowie%20den%20St%C3%A4dten%20und%20Gemeinden%20zur%20Fortsetzung%E2%80%A6%20%28TAK%29%20%282011%29.md) | Vereinbarung vom 30. Dezember 2011 zwischen dem Bund, den Kantonen sowie den Städten und Gemeinden zur Fortsetzung der Tripartiten Agglomerationskonferenz (TAK) |  | 2011-12-30 | 2011-12-30 ([AS 2012 601](https://fedlex.data.admin.ch/eli/oc/2012/87)) |
 | [704](704%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28FWG%29.md) | Bundesgesetz vom 4. Oktober 1985 über Fuss- und Wanderwege (FWG) | FWG | 1987-01-01 | 1996-02-01 ([AS 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
 | [704.1](704.1%20Verordnung%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28FWV%29.md) | Verordnung vom 26. November 1986 über Fuss- und Wanderwege (FWV) | FWV | 1987-01-01 | 2008-07-01 |
