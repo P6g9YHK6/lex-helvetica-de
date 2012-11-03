@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,5 +27,4 @@
 | [153.700](153.700%20Verordnung%20betreffend%20die%20zentrale%20elektronische%20Bewilligungsplattform%20%28BWPV%29.md) | Verordnung betreffend die zentrale elektronische Bewilligungsplattform | BWPV | 2011-04-21 | 2011-04-21 |
 | [153.800](153.800%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 1993-06-27 |
 | [153.810](153.810%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Verordnung zum Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 2006-04-30 |
-| [153.840](153.840%20Verordnung%20betreffend%20die%20Beglaubigungsgeb%C3%BChren%20der%20Staatskanzlei.md) | Verordnung betreffend die Beglaubigungsgebühren der Staatskanzlei |  | 1996-01-01 | 2010-07-04 |
 | [153.900](153.900%20Vereinbarung%20%C3%BCber%20die%20Konferenz%20der%20Kantonsregierungen%20%5B1%5D.md) | Vereinbarung über die Konferenz der Kantonsregierungen [1] |  | 1993-10-08 | 2006-03-24 |
