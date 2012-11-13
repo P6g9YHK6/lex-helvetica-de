@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [672.913.6](672.913.6%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Deutschland auf dem Gebiet der Steuern vom Einkommen und vom Vermögen |  | 2011-12-21 | 2011-12-21 ([AS 2012 823](https://fedlex.data.admin.ch/eli/oc/2012/128)) |
 | [672.913.610](672.913.610%20Verordnung%20zum%20schweizerisch-deutschen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 30. April 2003 zum schweizerisch-deutschen Doppelbesteuerungsabkommen |  | 2003-07-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.916.3](672.916.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Österreich |  | 2011-03-01 | 2011-03-01 ([AS 2011 821](https://fedlex.data.admin.ch/eli/oc/2011/121)) |
+| [672.916.30](672.916.30%20Bundesbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20des%20Doppelbesteuerungsabkommens%20mit%20%C3%96sterreich.md) | Bundesbeschluss vom 23. Dezember 2011 über eine Ergänzung des Doppelbesteuerungsabkommens zwischen der Schweiz und Österreich |  | 2012-11-14 | 2012-11-14 ([AS 2012 6939](https://fedlex.data.admin.ch/eli/oc/2012/837)) |
 | [672.916.31](672.916.31%20Verordnung%20zum%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20zur%20Vermeidung%E2%80%A6%20%28Besteuerung%20von%20Grenzg%C3%A4ngern%29.md) | Verordnung vom 18. Dezember 1974 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Besteuerung von Grenzgängern) |  | 1975-01-01 | 1975-01-01 ([AS 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.923.2](672.923.2%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Kanada |  | 2011-12-16 | 2011-12-16 ([AS 2012 415](https://fedlex.data.admin.ch/eli/oc/2012/46)) |
 | [672.924.51](672.924.51%20Verordnung%20zum%20schweizerisch-chilenischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 29. Oktober 2008 zum schweizerisch-chilenischen Doppelbesteuerungsabkommen |  | 2010-05-05 | 2010-05-05 ([AS 2010 2213](https://fedlex.data.admin.ch/eli/oc/2010/314)) |
