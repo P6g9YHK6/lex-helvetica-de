@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2008-01-01 ([ZG 29/75](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/317/pdf_file)) |
 | [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule.md) | Verordnung über die Kantonsschule |  | 2005-05-28 | 2010-10-30 |
-| [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2010-10-30 |
+| [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2012-11-17 |
 | [414.13](414.13%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20der%20Kantonsschule%20Zug.md) | Promotionsordnung für das Gymnasium der Kantonsschule Zug |  | 2005-01-21 | 2011-08-01 |
 | [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Kantonale Gymnasium Menzingen | PO LZG KSZ | 2004-08-01 | 2011-08-01 ([ZG 30/136](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/605/pdf_file)) |
 | [414.131.1](414.131.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für das Kantonale Gymnasium Menzingen |  | 2008-01-01 | 2011-08-01 |
