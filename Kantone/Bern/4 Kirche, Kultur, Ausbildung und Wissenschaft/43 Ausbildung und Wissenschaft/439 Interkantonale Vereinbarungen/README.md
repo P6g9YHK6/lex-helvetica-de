@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 72](https://img.shields.io/badge/Erlasse-72-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Bereiche
 
@@ -34,12 +34,11 @@
 | [439.181.6](439.181.6%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20f%C3%BCr%20Maturit%C3%A4tsschulen.md) | Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen |  | 1998-08-01 | 1998-08-01 |
 | [439.181.7](439.181.7%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20Erwachsenenbildner%20und%20Erwachsenenbildnerin.md) | Reglement über die Anerkennung der Diplome für Erwachsenenbildner und Erwachsenenbildnerin |  | 1998-08-01 | 1998-08-01 |
 | [439.181.8](439.181.8%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20in%20Schulischer%20Heilp%C3%A4dagogik.md) | Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik |  | 1999-01-01 | 1999-01-01 |
-| [439.182.1](439.182.1%20Verordnung%20der%20Schweizerischen%20Sanit%C3%A4tsdirektorenkonferenz%20%28SDK%29%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung von ausländischen Ausbildungsabschlüssen | Anerkennungsverordnung Ausland, AVO Ausland | 1998-01-01 | 2008-01-01 |
 | [439.182.2](439.182.2%20Reglement%20des%20SRK%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%20Ausbildungsabschl%C3%BCssen.md) | Reglement des SRK über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1999-05-20 | 1999-05-20 |
-| [439.182.3](439.182.3%20Verordnung%20der%20Schweizerischen%20Sanit%C3%A4tsdirektorenkonferenz%20%28SDK%29%20%C3%BCber%20die%20Anerkennung%20kantonaler%E2%80%A6.md) | Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz | Anerkennungsverordnung Inland, AVO Inland | 1999-07-01 | 2008-01-01 |
 | [439.182.4](439.182.4%20Reglement%20des%20Schweizerischen%20Roten%20Kreuzes%20%28SRK%29%20%C3%BCber%20die%20Anerkennung%20kantonaler%E2%80%A6%20%28RAKA%29.md) | Reglement des Schweizerischen Roten Kreuzes (SRK) über die Anerkennung kantonaler Ausbildungsabschlüsse | RAKA | 1999-07-01 | 1999-07-01 |
 | [439.182.5](439.182.5%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) | GDK | 2007-01-01 | 2009-05-14 |
 | [439.182.6](439.182.6%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2007-01-01 |
+| [439.182.61](439.182.61%20Verordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%E2%80%A6%20%28Verordnung%20Ausland%2C%20VO%20Ausland%29.md) | Verordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie | Verordnung Ausland, VO Ausland | 2012-11-22 | 2012-11-22 |
 | [439.182.7](439.182.7%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen |  | 2008-02-14 | 2008-02-14 |
 | [439.182.8](439.182.8%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zur%20Harmonisierung%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2011-08-01 | 2011-08-01 |
 | [439.20](439.20%20Grossratsbeschluss%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Universitätsvereinbarung vom 20. Februar 1997 |  | 1998-01-01 | 1998-01-01 |
