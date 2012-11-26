@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 192](https://img.shields.io/badge/Erlasse-192-A3261F)
+![Erlasse: 193](https://img.shields.io/badge/Erlasse-193-A3261F)
 
 ## Bereiche
 
@@ -11,4 +11,4 @@
 | [21](21%20Schulen/) | Schulen | <details><summary>104 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Schulen/211%20Allgemein/">211</a> Allgemein (14)<br>📂 <a href="21%20Schulen/213%20Volksschulen/">213</a> Volksschulen (24)<br>📂 <a href="21%20Schulen/215%20Mittelschulen/">215</a> Mittelschulen (23)<br>📂 <a href="21%20Schulen/216%20P%C3%A4dagogische%20Hochschule/">216</a> Pädagogische Hochschule (20)<br>📂 <a href="21%20Schulen/217%20Universit%C3%A4t/">217</a> Universität (23)</details> |
 | [23](23%20Berufliche%20Ausbildung%20und%20Berufsberatung/) | Berufliche Ausbildung und Berufsberatung | <details><summary>65 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Berufliche%20Ausbildung%20und%20Berufsberatung/230%20Allgemein/">230</a> Allgemein (20)<br>📂 <a href="23%20Berufliche%20Ausbildung%20und%20Berufsberatung/231%20Allgemein/">231</a> Allgemein (10)<br>📂 <a href="23%20Berufliche%20Ausbildung%20und%20Berufsberatung/232%20Berufliche%20Grundausbildung/">232</a> Berufliche Grundausbildung (11)<br>📂 <a href="23%20Berufliche%20Ausbildung%20und%20Berufsberatung/233%20Soziale%20Ausbildungsst%C3%A4tten/">233</a> Soziale Ausbildungsstätten (1)<br>📂 <a href="23%20Berufliche%20Ausbildung%20und%20Berufsberatung/234%20Fachhochschulen/">234</a> Fachhochschulen (22)<br>📂 <a href="23%20Berufliche%20Ausbildung%20und%20Berufsberatung/236%20Berufsberatung/">236</a> Berufsberatung (1)</details> |
 | [25](25%20Turnen%20und%20Sport/) | Turnen und Sport | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="25%20Turnen%20und%20Sport/251%20Turnen%20und%20Sport/">251</a> Turnen und Sport (5)</details> |
-| [27](27%20Kultur/) | Kultur | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="27%20Kultur/271%20Allgemein/">271</a> Allgemein (8)<br>📂 <a href="27%20Kultur/272%20Vereinbarungen/">272</a> Vereinbarungen (1)<br>📂 <a href="27%20Kultur/273%20Staatsbeitr%C3%A4ge/">273</a> Staatsbeiträge (4)<br>📂 <a href="27%20Kultur/274%20Staatsbeitr%C3%A4ge/">274</a> Staatsbeiträge (1)<br>📂 <a href="27%20Kultur/275%20Kulturf%C3%B6rderung/">275</a> Kulturförderung (4)</details> |
+| [27](27%20Kultur/) | Kultur | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="27%20Kultur/271%20Allgemein/">271</a> Allgemein (8)<br>📂 <a href="27%20Kultur/272%20Vereinbarungen/">272</a> Vereinbarungen (1)<br>📂 <a href="27%20Kultur/273%20Staatsbeitr%C3%A4ge/">273</a> Staatsbeiträge (5)<br>📂 <a href="27%20Kultur/274%20Staatsbeitr%C3%A4ge/">274</a> Staatsbeiträge (1)<br>📂 <a href="27%20Kultur/275%20Kulturf%C3%B6rderung/">275</a> Kulturförderung (4)</details> |
