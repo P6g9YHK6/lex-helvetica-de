@@ -2,8 +2,8 @@
 sr: "331"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20120101/de"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20121201/de"
+version_date: "2012-12-01"
 type: "Verordnung des Bundesrates"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (VOSTRA-Verordnung)
 
-vom 29. September 2006 (Stand am 1. Januar 2012)
+vom 29. September 2006 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 
@@ -328,17 +328,19 @@ Die Zivilstandsämter und Einwohnerkontrollen sind verpflichtet, den eintragungs
 | f. die für die Durchführung von Personensicherheitsprüfungen zuständigen kantonalen Behörden: | für zivile und militärische Sicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c BWIS[^art_22-1]; |
 | g. die für die Begnadigung zuständigen Behörden des Bundes und der Kantone: | für die Durchführung von Begnadigungsverfahren; |
 | h. ...[^art_22-2] |  |
-| i. die gemäss Artikel 22 Absatz 1 BWIS für den Personenschutz zuständige Stelle des Bundes: | für die Risikobeurteilung von Personen, bei denen Anhaltspunkte bestehen, dass sie eine Gefahr für schützenswerte Personen im Sinne von Artikel 22 Absatz 1 BWIS darstellen könnten. |
+| i. die gemäss Artikel 22 Absatz 1 BWIS für den Personenschutz zuständige Stelle des Bundes: | für die Risikobeurteilung von Personen, bei denen Anhaltspunkte bestehen, dass sie eine Gefahr für schützenswerte Personen im Sinne von Artikel 22 Absatz 1 BWIS darstellen könnten; |
+| j.[^art_22-3] die Eidgenössische Revisionsaufsichtsbehörde: | für die Erteilung oder den Entzug von Zulassungen von Revisoren und Revisionsexperten sowie die Verhängung von Massnahmen gegenüber natürlichen Personen, die für staatlich beaufsichtigte Revisionsunternehmen tätig sind. |
 
-<sup>1bis</sup> Die kantonale Behörde nach Artikel 316 Absatz 1<sup>bis</sup> des Zivilgesetzbuches[^art_22-3] kann zur Prüfung der Eignung künftiger Adoptiveltern nach Artikel 5 Absatz 6 der Adoptionsverordnung vom 29. Juni 2011[^art_22-4] Daten über Urteile und hängige Strafverfahren als Auszug aus VOSTRA einholen.[^art_22-5]
+<sup>1bis</sup> Die kantonale Behörde nach Artikel 316 Absatz 1<sup>bis</sup> des Zivilgesetzbuches[^art_22-4] kann zur Prüfung der Eignung künftiger Adoptiveltern nach Artikel 5 Absatz 6 der Adoptionsverordnung vom 29. Juni 2011[^art_22-5] Daten über Urteile und hängige Strafverfahren als Auszug aus VOSTRA einholen.[^art_22-6]
 
 <sup>2</sup> Die Behörden reichen dazu ein schriftliches Gesuch beim BJ oder bei der kantonalen Koordinationsstelle ein.
 
 [^art_22-1]: SR 120 
 [^art_22-2]: Aufgehoben durch Ziff. I der V vom 14. Dez. 2007, mit Wirkung seit 15. Febr. 2008 (AS 2008 51). 
-[^art_22-3]: SR 210 
-[^art_22-4]: SR 211.221.36 
-[^art_22-5]: Eingefügt durch Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
+[^art_22-3]: Eingefügt durch Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071). 
+[^art_22-4]: SR 210 
+[^art_22-5]: SR 211.221.36 
+[^art_22-6]: Eingefügt durch Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
 
 ### Art. 23 Auszüge für ausländische Behörden <a id="art-23"></a>
 
@@ -591,7 +593,7 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft. Anhang 1 (Art. 10 Abs. 1)
 
 Anhang 2[^datensätze_und_datenfelder-1] (Art. 8 Abs. 3 und 10 Abs. 2)
 
-[^datensätze_und_datenfelder-1]: Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 3 der V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031). 
+[^datensätze_und_datenfelder-1]: Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 3 der V vom 4. März 2011 über die Personensicherheitsprüfungen (AS 2011 1031) und Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071). 
 
 ### Berechtigung zur Bearbeitung von Strafregisterdaten durch Bundesbehörden
 
@@ -599,7 +601,7 @@ A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = 
 
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
 
 1\. Datensatz über Personen
 
@@ -613,7 +615,7 @@ A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = 
 | Ehemalige | E | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
 | Namen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
 | Geburtsdatum, | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | -ort, -land |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Geschlecht | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
@@ -629,7 +631,7 @@ A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = 
 | Bearbeitungsvermerk | E | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
 | (Zusatzinformationen zur Identifikation von Personen) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
 | Aufenthaltsstatus ausländischer Staatsangehöriger | E | E | A | E |  | – A | A | A | A | A |  | – A | A | A | A | – |
 | Angabe, ob Urteil | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
 | Angabe, ob hängiges | A | A | A | A | A | A | A | A |  | – A |  | – A | A |  | – – | – |
@@ -651,7 +653,7 @@ Vorname
 | Geburtsdatum | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
 
 3\. Datensatz über hängige Strafverfahren
 
@@ -668,7 +670,7 @@ Vorname
 | Referenzzeichen |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Beschuldigungen | E | E | A | E | A | A | A | A | – A | – E | A | – – | – |
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
 
 4\. Datensatz über Urteile
 
@@ -689,9 +691,8 @@ Vorname
 | Vollzugskanton | E | A | A | E | A | A | A | A | A | A | A | A | A | A | A | – |
 | (Militärurteile) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
-| In Anwesenheit, in contumaciam, | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
-| Strafmandat |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
+| In Anwesenheit, in contumaciam, Strafmandat | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | Einsatz-, | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | Zusatz-, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Teilzusatzurteil, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -704,7 +705,7 @@ Vorname
 | Hauptstrafe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | (unbedingt, teilbedingt, bedingt) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
 | Bei Geldstrafe: | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | Anzahl Tagessätze sowie |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Betrag und Währung des einzelnen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -721,7 +722,7 @@ Vorname
 | Art der | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | Massnahme |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
 | Bei Berufsverbot: Dauer, Art der verbotenen | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | Tätigkeit sowie |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ausmass des Verbots |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -734,7 +735,7 @@ Vorname
 | Nebenstrafen | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | Strafzumessungsregeln | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
 
 5\. Datensatz über nachträgliche Entscheide und Vollzugsentscheide
 
@@ -752,7 +753,7 @@ Vorname
 | Massnahme | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
 | (Aufhebung, Änderung oder neue Massnahme) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
 | Dauer der verlängerten | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
 | Probezeit |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Angabe, ob | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
@@ -769,7 +770,7 @@ Vorname
 | Strafvollzug |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Begnadigung und Amnestie | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
 | Datenfeldname | mit direktem Zugriff (online) |  |  |  |  |  |  |  |  |  |  | auf schriftlichem Weg |  |  |  |  |
-|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) | Begnadigungsbehörden | Amnestiebehörde |
+|  | Bundesamt für Justiz Strafregister | Strafjustizbehörden | Bundesamt für Polizei | Militärjustiz | Personelles der Armee (J1) | Für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes | Nachrichtendienst des Bundes | Bundesamt für Migration Asylbereich | Bundesamt für Migration Ausländerbereich | Bundesamt für Migration Bürgerrecht | Vollzugsstelle für den Zivildienst | Verwaltungsbehörden des Bundes, die Strafentscheide fällen | Bundesamt für Justiz Rechtshilfe | Bundessicherheitsdienst (BSD) und Eidgenössische Revisionsaufsichtsbehörde (RAB) | Begnadigungsbehörden | Amnestiebehörde |
 
 6\. Datensatz über Ersuchen an ausländische Strafregister
 
