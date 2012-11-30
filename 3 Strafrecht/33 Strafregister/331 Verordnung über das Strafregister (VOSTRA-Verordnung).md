@@ -2,8 +2,8 @@
 sr: "331"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20120101/de"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20121201/de"
+version_date: "2012-12-01"
 type: "Verordnung des Bundesrates"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (VOSTRA-Verordnung)
 
-vom 29. September 2006 (Stand am 1. Januar 2012)
+vom 29. September 2006 (Stand am 1. Dezember 2012)
 
 Der Schweizerische Bundesrat,
 
@@ -333,18 +333,23 @@ Die Zivilstandsämter und Einwohnerkontrollen sind verpflichtet, den eintragungs
 - h. ...[^art_22-2]
 - i. die gemäss Artikel 22 Absatz 1 für die Risikobeurteilung von Personen,
 
-| BWIS für den Personenschutz zuständige Stelle des Bundes: | bei denen Anhaltspunkte bestehen, dass sie eine Gefahr für schützenswerte Personen im Sinne von Artikel 22 Absatz 1 BWIS darstellen könnten. |
+| BWIS für den Personenschutz zuständige Stelle des Bundes: | bei denen Anhaltspunkte bestehen, dass sie eine Gefahr für schützenswerte Personen im Sinne von Artikel 22 Absatz 1 BWIS darstellen könnten; |
 |---|---|
+| j.[^art_22-3] die Eidgenössische Revisions- | für die Erteilung oder den Entzug von |
+| aufsichtsbehörde: | Zulassungen von Revisoren und Revi- |
 
-<sup>1bis</sup> Die kantonale Behörde nach Artikel 316 Absatz 1<sup>bis</sup> des Zivilgesetzbuches[^art_22-3] kann zur Prüfung der Eignung künftiger Adoptiveltern nach Artikel 5 Absatz 6 der Adoptionsverordnung vom 29. Juni 2011[^art_22-4] Daten über Urteile und hängige Strafverfahren als Auszug aus VOSTRA einholen.[^art_22-5]
+sionsexperten sowie die Verhängung von Massnahmen gegenüber natürlichen Personen, die für staatlich beaufsichtigte Revisionsunternehmen tätig sind.
+
+<sup>1bis</sup> Die kantonale Behörde nach Artikel 316 Absatz 1<sup>bis</sup> des Zivilgesetzbuches[^art_22-4] kann zur Prüfung der Eignung künftiger Adoptiveltern nach Artikel 5 Absatz 6 der Adoptionsverordnung vom 29. Juni 2011[^art_22-5] Daten über Urteile und hängige Strafverfahren als Auszug aus VOSTRA einholen.[^art_22-6]
 
 <sup>2</sup> Die Behörden reichen dazu ein schriftliches Gesuch beim BJ oder bei der kantonalen Koordinationsstelle ein.
 
 [^art_22-1]: SR 120 
 [^art_22-2]: Aufgehoben durch Ziff. I der V vom 14. Dez. 2007, mit Wirkung seit 15. Febr. 2008 (AS 2008 51). 
-[^art_22-3]: SR 210 
-[^art_22-4]: SR 211.221.36 
-[^art_22-5]: Eingefügt durch Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
+[^art_22-3]: Eingefügt durch Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071). 
+[^art_22-4]: SR 210 
+[^art_22-5]: SR 211.221.36 
+[^art_22-6]: Eingefügt durch Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
 
 ### Art. 23 Auszüge für ausländische Behörden <a id="art-23"></a>
 
@@ -597,7 +602,7 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft. Anhang 1 (Art. 10 Abs. 1)
 
 Anhang 2[^datensätze_und_datenfelder-1] (Art. 8 Abs. 3 und 10 Abs. 2)
 
-[^datensätze_und_datenfelder-1]: Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 3 der V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031). 
+[^datensätze_und_datenfelder-1]: Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 3 der V vom 4. März 2011 über die Personensicherheitsprüfungen (AS 2011 1031) und Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071). 
 
 ### Berechtigung zur Bearbeitung von Strafregisterdaten durch Bundesbehörden
 
@@ -605,11 +610,11 @@ VOSTRA-Verordnung 331
 
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Bundes- | Strafjus- Bundes- | Militär- | Personel- Für | Nachrich- Bundes- | Bundes- | Bundes- | Vollzugs- Verwal- | Bundes- | Bundes- | Begnadi- Amnes- |
-| amt für | tizbehör- amt für | justiz | les der | Personen- | tendienst | amt für | amt | amt für | stelle | tungsbehör- amt | sicher- | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicherheits- des | Migration  für | Migration  für den | den des | für | heits- | hörden | hörde |
-| (J1) | prüfungen  Bundes | Migration | Zivildienst Bundes, | Justiz | dienst |
-| Strafregister | zuständige Prüfbehörden des Bundes | Asylbereich | Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | (BSD) |
+| Bundes- Strafjus- | Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- | Begnadi- Amnes- |
+| amt für   tizbehör- | amt für | justiz | les der | Personen- | tendienst  amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des   für | (BSD) und | hörden | hörde |
+| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| Strafregister | fungen zuständige Prüfbehörden des Bundes | Asylbereich | on Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | sche Revisionsaufsichtsbehörde (RAB) |
 | Geburtsdatum,   E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 
 -ort, -land
@@ -629,11 +634,11 @@ VOSTRA-Verordnung 331
 | (Zusatzinformationen zur |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Identifikation von Personen) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
-| Bundes- | Strafjus- Bundes- | Militär- | Personel- Für | Nachrich- Bundes- | Bundes- | Bundes- | Vollzugs- Verwal- | Bundes- | Bundes- | Begnadi- Amnes- |
-| amt für | tizbehör- amt für | justiz | les der | Personen- | tendienst | amt für | amt | amt für | stelle | tungsbehör- amt | sicher- | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicherheits- des | Migration  für | Migration  für den | den des | für | heits- | hörden | hörde |
-| (J1) | prüfungen  Bundes | Migration | Zivildienst Bundes, | Justiz | dienst |
-|  | Strafregister |  |  |  |  | zuständige Prüfbehörden des Bundes |  | Asylbereich | Ausländerbereich | Bürgerrecht |  | die Strafentscheide fällen | Rechtshilfe | (BSD) |  |  |
+| Bundes- Strafjus- | Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- | Begnadi- Amnes- |
+| amt für   tizbehör- | amt für | justiz | les der | Personen- | tendienst  amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des   für | (BSD) und | hörden | hörde |
+| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+|  | Strafregister |  |  |  |  | fungen zuständige Prüfbehörden des Bundes |  | Asylbereich | on Ausländerbereich | Bürgerrecht |  | die Strafentscheide fällen | Rechtshilfe | sche Revisionsaufsichtsbehörde (RAB) |  |  |
 | Aufenthaltsstatus ausländischer Staatsangehöriger | E | E | A | E |  | – A | A | A | A | A |  | – A | A | A | A | – |
 | Angabe, ob Urteil | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
 | Angabe, ob hängiges | A | A | A | A | A | A | A | A |  | – A |  | – A | A |  | – – | – |
@@ -656,11 +661,11 @@ Vorname
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | VOSTRA-Verordnung | 331 |
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
-| Bundes- | Strafjus- Bundes- | Militär- | Personel- Für | Nachrich- Bundes- | Bundes- | Bundes- | Vollzugs- Verwal- | Bundes- | Bundes- | Begnadi- Amnes- |
-| amt für | tizbehör- amt für | justiz | les der | Personen- | tendienst | amt für | amt | amt für | stelle | tungsbehör- amt | sicher- | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicherheits- des | Migration  für | Migration  für den | den des | für | heits- | hörden | hörde |
-| (J1) | prüfungen  Bundes | Migration | Zivildienst Bundes, | Justiz | dienst |
-| Strafregister | zuständige Prüfbehörden des Bundes | Asylbereich | Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | (BSD) |
+| Bundes- Strafjus- | Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- | Begnadi- Amnes- |
+| amt für   tizbehör- | amt für | justiz | les der | Personen- | tendienst  amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des   für | (BSD) und | hörden | hörde |
+| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| Strafregister | fungen zuständige Prüfbehörden des Bundes | Asylbereich | on Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | sche Revisionsaufsichtsbehörde (RAB) |
 
 3\. Datensatz über hängige Strafverfahren
 
@@ -677,11 +682,11 @@ Vorname
 | Referenzzeichen |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Beschuldigungen | E | E | A | E | A | A | A | A | – A | – E | A | – – | – |
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
-| Bundes- | Strafjus- Bundes- | Militär- | Personel- Für | Nachrich- Bundes- | Bundes- | Bundes- | Vollzugs- Verwal- | Bundes- | Bundes- | Begnadi- Amnes- |
-| amt für | tizbehör- amt für | justiz | les der | Personen- | tendienst | amt für | amt | amt für | stelle | tungsbehör- amt | sicher- | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicherheits- des | Migration  für | Migration  für den | den des | für | heits- | hörden | hörde |
-| (J1) | prüfungen  Bundes | Migration | Zivildienst Bundes, | Justiz | dienst |
-| Strafregister | zuständige Prüfbehörden des Bundes | Asylbereich | Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | (BSD) |
+| Bundes- Strafjus- | Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- | Begnadi- Amnes- |
+| amt für   tizbehör- | amt für | justiz | les der | Personen- | tendienst  amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des   für | (BSD) und | hörden | hörde |
+| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| Strafregister | fungen zuständige Prüfbehörden des Bundes | Asylbereich | on Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | sche Revisionsaufsichtsbehörde (RAB) |
 
 4\. Datensatz über Urteile
 
@@ -706,11 +711,11 @@ Vorname
 
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Bundes- | Strafjus- Bundes- | Militär- | Personel- Für | Nachrich- Bundes- | Bundes- | Bundes- | Vollzugs- Verwal- | Bundes- | Bundes- | Begnadi- Amnes- |
-| amt für | tizbehör- amt für | justiz | les der | Personen- | tendienst | amt für | amt | amt für | stelle | tungsbehör- amt | sicher- | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicherheits- des | Migration  für | Migration  für den | den des | für | heits- | hörden | hörde |
-| (J1) | prüfungen  Bundes | Migration | Zivildienst Bundes, | Justiz | dienst |
-| Strafregister | zuständige Prüfbehörden des Bundes | Asylbereich | Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | (BSD) |
+| Bundes- Strafjus- | Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- | Begnadi- Amnes- |
+| amt für   tizbehör- | amt für | justiz | les der | Personen- | tendienst  amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des   für | (BSD) und | hörden | hörde |
+| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| Strafregister | fungen zuständige Prüfbehörden des Bundes | Asylbereich | on Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | sche Revisionsaufsichtsbehörde (RAB) |
 | In Anwesenheit,  E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 
 in contumaciam, Strafmandat
@@ -732,22 +737,21 @@ Begehungsform
 | Hauptstrafe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | (unbedingt, teilbedingt, bedingt) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
-| Bundes- | Strafjus- Bundes- | Militär- | Personel- Für | Nachrich- Bundes- | Bundes- | Bundes- | Vollzugs- Verwal- | Bundes- | Bundes- | Begnadi- Amnes- |
-| amt für | tizbehör- amt für | justiz | les der | Personen- | tendienst | amt für | amt | amt für | stelle | tungsbehör- amt | sicher- | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicherheits- des | Migration  für | Migration  für den | den des | für | heits- | hörden | hörde |
-| (J1) | prüfungen  Bundes | Migration | Zivildienst Bundes, | Justiz | dienst |
-| Strafregister | zuständige Prüfbehörden des Bundes | Asylbereich | Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | (BSD) |
+| Bundes- Strafjus- | Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- | Begnadi- Amnes- |
+| amt für   tizbehör- | amt für | justiz | les der | Personen- | tendienst  amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des   für | (BSD) und | hörden | hörde |
+| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| Strafregister | fungen zuständige Prüfbehörden des Bundes | Asylbereich | on Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | sche Revisionsaufsichtsbehörde (RAB) |
 | Bei Geldstrafe:  E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 
 Anzahl Tagessätze sowie Betrag und Währung des einzelnen Tagessatzes
 
-| Bei teilbedingter  E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-Strafe: Gesamthöhe sowie Höhe des bedingten Teils der Strafe
-
-| Bussenbetrag, | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Bei teilbedingter | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Strafe: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gesamthöhe sowie Höhe des bedingten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Teils der Strafe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bussenbetrag, | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | -währung, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ersatzfreiheitsstrafe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Dauer der | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
@@ -756,11 +760,11 @@ Strafe: Gesamthöhe sowie Höhe des bedingten Teils der Strafe
 | Massnahme |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | VOSTRA-Verordnung | 331 |
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
-| Bundes- | Strafjus- Bundes- | Militär- | Personel- Für | Nachrich- Bundes- | Bundes- | Bundes- | Vollzugs- Verwal- | Bundes- | Bundes- | Begnadi- Amnes- |
-| amt für | tizbehör- amt für | justiz | les der | Personen- | tendienst | amt für | amt | amt für | stelle | tungsbehör- amt | sicher- | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicherheits- des | Migration  für | Migration  für den | den des | für | heits- | hörden | hörde |
-| (J1) | prüfungen  Bundes | Migration | Zivildienst Bundes, | Justiz | dienst |
-|  | Strafregister |  |  |  |  | zuständige Prüfbehörden des Bundes |  | Asylbereich | Ausländerbereich | Bürgerrecht |  | die Strafentscheide fällen | Rechtshilfe | (BSD) |  |  |
+| Bundes- Strafjus- | Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- | Begnadi- Amnes- |
+| amt für   tizbehör- | amt für | justiz | les der | Personen- | tendienst  amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des   für | (BSD) und | hörden | hörde |
+| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+|  | Strafregister |  |  |  |  | fungen zuständige Prüfbehörden des Bundes |  | Asylbereich | on Ausländerbereich | Bürgerrecht |  | die Strafentscheide fällen | Rechtshilfe | sche Revisionsaufsichtsbehörde (RAB) |  |  |
 | Bei Berufsverbot: Dauer, Art der verbotenen | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | Tätigkeit sowie |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ausmass des Verbots |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -777,11 +781,11 @@ Strafe: Gesamthöhe sowie Höhe des bedingten Teils der Strafe
 | Nebenstrafen | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | Strafzumessungsregeln | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
-| Bundes- | Strafjus- Bundes- | Militär- | Personel- Für | Nachrich- Bundes- | Bundes- | Bundes- | Vollzugs- Verwal- | Bundes- | Bundes- | Begnadi- Amnes- |
-| amt für | tizbehör- amt für | justiz | les der | Personen- | tendienst | amt für | amt | amt für | stelle | tungsbehör- amt | sicher- | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicherheits- des | Migration  für | Migration  für den | den des | für | heits- | hörden | hörde |
-| (J1) | prüfungen  Bundes | Migration | Zivildienst Bundes, | Justiz | dienst |
-| Strafregister | zuständige Prüfbehörden des Bundes | Asylbereich | Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | (BSD) |
+| Bundes- Strafjus- | Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- | Begnadi- Amnes- |
+| amt für   tizbehör- | amt für | justiz | les der | Personen- | tendienst  amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des   für | (BSD) und | hörden | hörde |
+| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| Strafregister | fungen zuständige Prüfbehörden des Bundes | Asylbereich | on Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | sche Revisionsaufsichtsbehörde (RAB) |
 
 5\. Datensatz über nachträgliche Entscheide und Vollzugsentscheide
 
@@ -803,11 +807,11 @@ Strafe: Gesamthöhe sowie Höhe des bedingten Teils der Strafe
 | Massnahme) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | VOSTRA-Verordnung | 331 |
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
-| Bundes- | Strafjus- Bundes- | Militär- | Personel- Für | Nachrich- Bundes- | Bundes- | Bundes- | Vollzugs- Verwal- | Bundes- | Bundes- | Begnadi- Amnes- |
-| amt für | tizbehör- amt für | justiz | les der | Personen- | tendienst | amt für | amt | amt für | stelle | tungsbehör- amt | sicher- | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicherheits- des | Migration  für | Migration  für den | den des | für | heits- | hörden | hörde |
-| (J1) | prüfungen  Bundes | Migration | Zivildienst Bundes, | Justiz | dienst |
-|  | Strafregister |  |  |  |  | zuständige Prüfbehörden des Bundes |  | Asylbereich | Ausländerbereich | Bürgerrecht |  | die Strafentscheide fällen | Rechtshilfe | (BSD) |  |  |
+| Bundes- Strafjus- | Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- | Begnadi- Amnes- |
+| amt für   tizbehör- | amt für | justiz | les der | Personen- | tendienst  amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des   für | (BSD) und | hörden | hörde |
+| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+|  | Strafregister |  |  |  |  | fungen zuständige Prüfbehörden des Bundes |  | Asylbereich | on Ausländerbereich | Bürgerrecht |  | die Strafentscheide fällen | Rechtshilfe | sche Revisionsaufsichtsbehörde (RAB) |  |  |
 | Dauer der verlängerten | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
 | Probezeit |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Angabe, ob | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
@@ -824,11 +828,11 @@ Strafe: Gesamthöhe sowie Höhe des bedingten Teils der Strafe
 | Strafvollzug |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Begnadigung und Amnestie | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
-| Bundes- | Strafjus- Bundes- | Militär- | Personel- Für | Nachrich- Bundes- | Bundes- | Bundes- | Vollzugs- Verwal- | Bundes- | Bundes- | Begnadi- Amnes- |
-| amt für | tizbehör- amt für | justiz | les der | Personen- | tendienst | amt für | amt | amt für | stelle | tungsbehör- amt | sicher- | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicherheits- des | Migration  für | Migration  für den | den des | für | heits- | hörden | hörde |
-| (J1) | prüfungen  Bundes | Migration | Zivildienst Bundes, | Justiz | dienst |
-| Strafregister | zuständige Prüfbehörden des Bundes | Asylbereich | Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | (BSD) |
+| Bundes- Strafjus- | Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- | Begnadi- Amnes- |
+| amt für   tizbehör- | amt für | justiz | les der | Personen- | tendienst  amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des   für | (BSD) und | hörden | hörde |
+| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| Strafregister | fungen zuständige Prüfbehörden des Bundes | Asylbereich | on Ausländerbereich | Bürgerrecht | die Strafentscheide fällen | Rechtshilfe | sche Revisionsaufsichtsbehörde (RAB) |
 
 6\. Datensatz über Ersuchen an ausländische Strafregister
 
