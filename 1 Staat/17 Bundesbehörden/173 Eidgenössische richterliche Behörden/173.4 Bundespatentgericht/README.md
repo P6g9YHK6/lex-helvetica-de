@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [173.41](173.41%20Bundesgesetz%20%C3%BCber%20das%20Bundespatentgericht%20%28Patentgerichtsgesetz%2C%20PatGG%29.md) | Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG) | PatGG | 2010-03-01 | 2012-04-01 ([AS 2012 941](https://fedlex.data.admin.ch/eli/oc/2012/159)) |
+| [173.41](173.41%20Bundesgesetz%20%C3%BCber%20das%20Bundespatentgericht%20%28Patentgerichtsgesetz%2C%20PatGG%29.md) | Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG) | PatGG | 2010-03-01 | 2012-12-01 ([AS 2012 5647](https://fedlex.data.admin.ch/eli/oc/2012/657)) |
 | [173.411](173.411%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Taggelder%20und%20Verg%C3%BCtungen%20der%20nebenamtlichen%20Richter%E2%80%A6.md) | Verordnung der Bundesversammlung vom 20. März 2009 über die Taggelder und Vergütungen der nebenamtlichen Richter und Richterinnen am Bundespatentgericht |  | 2010-03-01 | 2010-03-01 ([AS 2010 529](https://fedlex.data.admin.ch/eli/oc/2010/73)) |
 | [173.413.1](173.413.1%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20das%20Bundespatentgericht%20%28GR-PatGer%29.md) | Geschäftsreglement vom 28. September 2011 für das Bundespatentgericht (GR-PatGer) | GR-PatGer | 2012-01-01 | 2012-01-01 ([AS 2011 6411](https://fedlex.data.admin.ch/eli/oc/2011/892)) |
 | [173.413.2](173.413.2%20Reglement%20%C3%BCber%20die%20Prozesskosten%20beim%20Bundespatentgericht%20%28KR-PatGer%29.md) | Reglement vom 28. September 2011 über die Prozesskosten beim Bundespatentgericht (KR-PatGer) | KR-PatGer | 2012-01-01 | 2012-01-01 ([AS 2011 6417](https://fedlex.data.admin.ch/eli/oc/2011/893)) |
