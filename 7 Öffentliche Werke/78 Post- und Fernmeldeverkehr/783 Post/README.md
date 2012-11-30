@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [783.0](783.0%20Postgesetz%20%28PG%29.md) | Postgesetz vom 17. Dezember 2010 (PG) | PG | 2012-10-01 | 2012-10-01 ([AS 2012 4993](https://fedlex.data.admin.ch/eli/oc/2012/585)) |
 | [783.01](783.01%20Postverordnung%20%28VPG%29.md) | Postverordnung vom 29. August 2012 (VPG) | VPG | 2012-10-01 | 2012-10-01 ([AS 2012 5009](https://fedlex.data.admin.ch/eli/oc/2012/586)) |
 | [783.1](783.1%20Bundesgesetz%20%C3%BCber%20die%20Organisation%20der%20Schweizerischen%20Post%20%28Postorganisationsgesetz%2C%20POG%29.md) | Bundesgesetz vom 17. Dezember 2010 über die Organisation der Schweizerischen Post (Postorganisationsgesetz, POG) | POG | 2012-10-01 | 2012-10-01 ([AS 2012 5043](https://fedlex.data.admin.ch/eli/oc/2012/587)) |
+| [783.11](783.11%20Postorganisationsverordnung%20%28VPOG%29.md) | Postorganisationsverordnung vom 24. Oktober 2012 (VPOG) | VPOG | 2012-12-01 | 2012-12-01 ([AS 2012 6089](https://fedlex.data.admin.ch/eli/oc/2012/721)) |
