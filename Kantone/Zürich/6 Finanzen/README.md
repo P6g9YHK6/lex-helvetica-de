@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
+![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [61](61%20Finanzhaushalt/) | Finanzhaushalt | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="61%20Finanzhaushalt/611%20Gesetz%20%C3%BCber%20Controlling%20und%20Rechnungslegung%20%28CRG%29.md">611</a> Gesetz über Controlling und Rechnungslegung<br>📄 <a href="61%20Finanzhaushalt/611.1%20Rechnungslegungsverordnung%20%28RLV%29.md">611.1</a> Rechnungslegungsverordnung<br>📄 <a href="61%20Finanzhaushalt/611.2%20Finanzcontrollingverordnung%20%28FCV%29.md">611.2</a> Finanzcontrollingverordnung<br>📄 <a href="61%20Finanzhaushalt/614%20Finanzkontrollgesetz%20%28FKG%29.md">614</a> Finanzkontrollgesetz<br>📄 <a href="61%20Finanzhaushalt/615%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%E2%80%A6.md">615</a> Gesetz über den Beitritt zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich</details> |
-| [63](63%20Steuern/) | Steuern | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Steuern/631%20Staats-%20und%20Gemeindesteuern/">631</a> Staats- und Gemeindesteuern (21)<br>📂 <a href="63%20Steuern/632%20Erbschafts-%20und%20Schenkungssteuer/">632</a> Erbschafts- und Schenkungssteuer (3)<br>📂 <a href="63%20Steuern/634%20Bundesabgaben/">634</a> Bundesabgaben (6)</details> |
+| [63](63%20Steuern/) | Steuern | <details><summary>31 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Steuern/631%20Staats-%20und%20Gemeindesteuern/">631</a> Staats- und Gemeindesteuern (22)<br>📂 <a href="63%20Steuern/632%20Erbschafts-%20und%20Schenkungssteuer/">632</a> Erbschafts- und Schenkungssteuer (3)<br>📂 <a href="63%20Steuern/634%20Bundesabgaben/">634</a> Bundesabgaben (6)</details> |
 | [68](68%20Geb%C3%BChren/) | Gebühren | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="68%20Geb%C3%BChren/681%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gemeindebeh%C3%B6rden%20%28VOGG%29.md">681</a> Verordnung über die Gebühren der Gemeindebehörden<br>📄 <a href="68%20Geb%C3%BChren/682%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Verwaltungsbeh%C3%B6rden.md">682</a> Gebührenordnung für die Verwaltungsbehörden</details> |
 | [69](69%20Salzregal/) | Salzregal | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="69%20Salzregal/691%20Gesetz%20%C3%BCber%20das%20Salzregal%20und%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zur%20Interkantonalen%E2%80%A6%20%28Salzgesetz%29.md">691</a> Gesetz über das Salzregal und über den Beitritt des Kantons Zürich zur Interkantonalen Vereinbarung über den Salzverkauf in der Schweiz</details> |
 | [671](671%20Konkordate/) | Konkordate | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="671%20Konkordate/671.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md">671.1</a> Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen</details> |
