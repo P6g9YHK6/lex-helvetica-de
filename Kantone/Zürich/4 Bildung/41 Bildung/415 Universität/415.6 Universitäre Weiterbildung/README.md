@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -36,3 +36,5 @@
 | [415.638](415.638%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Executive%20Master%20in%20Art%20Market%20Studies%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Art Market Studies an der Philosophischen Fakultät der Universität Zürich |  | 2011-09-01 | 2011-09-01 |
 | [415.639](415.639%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Schulpsychologie%20an%20der%20Philosophischen%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Schulpsychologie an der Philosophischen Fakultät der Universität Zürich |  | 2011-10-01 | 2011-10-01 |
 | [415.641](415.641%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20DAS%20und%20MAS%20in%20Head%20and%20Neck%20Oncology%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge DAS und MAS in Head and Neck Oncology an der Medizinischen Fakultät der Universität Zürich |  | 2012-10-01 | 2012-10-01 |
+| [415.642](415.642%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20DAS%20und%20MAS%20in%20%C3%84rztlicher%20Psychotherapie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge DAS und MAS in Ärztlicher Psychotherapie an der Medizinischen Fakultät der Universität Zürich |  | 2012-12-01 | 2012-12-01 |
+| [415.643](415.643%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20und%20DAS%20in%20Entwicklungsp%C3%A4diatrie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS und DAS in Entwicklungspädiatrie an der Medizinischen Fakultät der Universität Zürich |  | 2012-12-01 | 2012-12-01 |
