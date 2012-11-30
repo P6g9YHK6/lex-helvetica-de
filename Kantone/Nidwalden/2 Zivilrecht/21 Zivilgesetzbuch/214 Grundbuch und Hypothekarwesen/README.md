@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [214.11](214.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28Kantonale%20Grundbuchverordnung%2C%20kGBV%29.md) | Vollziehungsverordnung zum Gesetz über das Grundbuch | Kantonale Grundbuchverordnung, kGBV | 1998-02-13 | 2012-01-01 |
 | [214.12](214.12%20Vollzugsverordnung%20%C3%BCber%20die%20Grundbuchgeb%C3%BChren%20%28Grundbuchgeb%C3%BChrenverordnung%2C%20GBGebV%29.md) | Vollzugsverordnung über die Grundbuchgebühren | Grundbuchgebührenverordnung, GBGebV | 2002-01-01 | 2010-03-15 |
 | [214.2](214.2%20Gesetz%20%C3%BCber%20Geoinformation%20%28Kantonales%20Geoinformationsgesetz%2C%20kGeoIG%29.md) | Gesetz über Geoinformation | Kantonales Geoinformationsgesetz, kGeoIG | 1999-01-01 | 2012-05-01 |
+| [214.21](214.21%20Vollzugsverordnung%20zum%20kantonalen%20Geoinformationsgesetz.md) | Vollzugsverordnung zum kantonalen Geoinformationsgesetz | Kantonale Geoinformationsverordnung, kGeoIV | 2012-12-01 | 2012-12-01 |
 | [214.22](214.22%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Nutzung%20des%20Geoinformationssystems%20%28GIS-Geb%C3%BChrentarif%29.md) | Gebührentarif für die Nutzung des Geoinformationssystems | GIS-Gebührentarif | 2012-11-01 | 2012-11-01 |
 | [214.221](214.221%20Regierungsratsbeschluss%20%C3%BCber%20die%20Anerkennung%20der%20neuen%20Form%20der%20amtlichen%20Vermessung%E2%80%A6.md) | Regierungsratsbeschluss über die Anerkennung der neuen Form der amtlichen Vermessung für das Siedlungs- und Berggebiet |  | 1995-07-17 | 1995-07-17 |
 | [214.222](214.222%20Reglement%20%C3%BCber%20das%20Meldewesen%20der%20amtlichen%20Vermessung.md) | Reglement über das Meldewesen der amtlichen Vermessung |  | 1996-11-25 | 1996-11-25 |
