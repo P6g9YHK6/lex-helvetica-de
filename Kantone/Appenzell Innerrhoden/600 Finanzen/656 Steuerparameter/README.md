@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [656.010](656.010%20Grossratsbeschluss%20betreffend%20Festsetzung%20der%20Steuerparameter%20f%C3%BCr%20das%20Jahr%202012.md) | Grossratsbeschluss betreffend Festsetzung der Steuerparameter für das Jahr 2012 |  | 2005-11-21 | 2011-12-05 |
+| [656.010](656.010%20Grossratsbeschluss%20betreffend%20Festsetzung%20der%20Steuerparameter%20f%C3%BCr%20das%20Jahr%202013.md) | Grossratsbeschluss betreffend Festsetzung der Steuerparameter für das Jahr 2013 |  | 2005-11-21 | 2012-12-03 |
