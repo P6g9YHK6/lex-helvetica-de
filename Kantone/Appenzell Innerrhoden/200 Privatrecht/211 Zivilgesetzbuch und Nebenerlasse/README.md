@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [211.000](211.000%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EG ZGB | 2005-10-31 | 2011-01-01 |
 | [211.010](211.010%20Grossratsbeschluss%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Taxen%20f%C3%BCr%20den%20Einkauf%20in%20Korporationen.md) | Grossratsbeschluss über die Beschränkung der Taxen für den Einkauf in Korporationen |  | 2003-06-23 | 2003-06-23 |
-| [211.110](211.110%20Zivilstandsverordnung.md) | Zivilstandsverordnung | ZiV | 2004-07-01 | 2012-06-18 |
+| [211.110](211.110%20Zivilstandsverordnung.md) | Zivilstandsverordnung | ZiV | 2004-07-01 | 2012-12-03 |
 | [211.210](211.210%20Verordnung%20%C3%BCber%20die%20Adoption%20und%20die%20Aufnahme%20von%20Pflegekindern.md) | Verordnung über die Adoption und die Aufnahme von Pflegekindern | Adoptions- und Pflegekinderverordnung, APfV | 2003-06-23 | 2007-01-01 |
 | [211.310](211.310%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20der%20Waisen-%20und%20Erbschaftslade.md) | Verordnung über die Führung der Waisen- und Erbschaftslade |  | 2003-06-23 | 2003-06-23 |
 | [211.400](211.400%20Gesetz%20%C3%BCber%20die%20Verpf%C3%A4ndung%20der%20Liegenschaften%20%28Zeddelgesetz%3B%20ZeG%29.md) | Gesetz über die Verpfändung der Liegenschaften | Zeddelgesetz; ZeG | 2003-04-27 | 2003-04-27 |
