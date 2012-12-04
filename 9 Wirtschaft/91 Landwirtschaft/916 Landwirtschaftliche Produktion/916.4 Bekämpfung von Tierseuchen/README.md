@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [916.408](916.408%20Verordnung%20%C3%BCber%20das%20Informationssystem%20f%C3%BCr%20den%20%C3%B6ffentlichen%20Veterin%C3%A4rdienst%20%28ISVet-V%29.md) | Verordnung vom 29. Oktober 2008 über das Informationssystem für den öffentlichen Veterinärdienst (ISVet-V) | ISVet-V | 2009-01-01 | 2009-01-01 ([AS 2008 5589](https://fedlex.data.admin.ch/eli/oc/2008/775)) |
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20tierischen%20Nebenprodukten%20%28VTNP%29.md) | Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) | VTNP | 2011-07-01 | 2012-06-01 ([AS 2012 2777](https://fedlex.data.admin.ch/eli/oc/2012/329)) |
 | [916.443.10](916.443.10%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29.md) | Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 2007-05-01 | 2012-06-01 ([AS 2012 2855](https://fedlex.data.admin.ch/eli/oc/2012/334)) |
+| [916.443.104](916.443.104%20Verordnung%20des%20BVET%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20des%20porcinen%20reproduktiven%20und%20respiratorischen%E2%80%A6.md) | Verordnung des BVET vom 5. Dezember 2012 über Massnahmen zur Bekämpfung des porcinen reproduktiven und respiratorischen Syndroms |  | 2012-12-05 | 2012-12-05 ([AS 2012 7177](https://fedlex.data.admin.ch/eli/oc/2012/872)) |
 | [916.443.105](916.443.105%20Verordnung%20des%20BVET%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20infekti%C3%B6sen%20An%C3%A4mie%20der%20Einhufer%20bei%20Equiden%E2%80%A6.md) | Verordnung des BVET über Massnahmen zur Bekämpfung der infektiösen Anämie der Einhufer bei Equiden aus Rumänien |  | 2010-10-01 | 2010-10-01 ([AS 2010 4045](https://fedlex.data.admin.ch/eli/oc/2010/587)) |
 | [916.443.106](916.443.106%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Kontrolle%20der%20Ein-%20und%20Durchfuhr%20von%20Tieren%E2%80%A6%20%28EDAV-Kontrollverordnung%29.md) | Verordnung des EVD über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung) |  | 2007-07-01 | 2012-12-04 ([AS 2012 6603](https://fedlex.data.admin.ch/eli/oc/2012/796)) |
 | [916.443.12](916.443.12%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Durchfuhr%20von%20Tieren%20aus%20Drittstaaten%20im%20Luftverkehr%20%28EDTV%29.md) | Verordnung vom 18. April 2007 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr (EDTV) | EDTV | 2007-07-01 | 2012-06-01 ([AS 2012 2861](https://fedlex.data.admin.ch/eli/oc/2012/336)) |
