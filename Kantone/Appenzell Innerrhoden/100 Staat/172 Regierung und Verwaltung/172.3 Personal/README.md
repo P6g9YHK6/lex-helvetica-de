@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [172.312](172.312%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Pflichtenhefte.md) | Standeskommissionsbeschluss über die Pflichtenhefte |  | 2003-07-01 | 2003-07-01 |
 | [172.313](172.313%20Standeskommissionsbeschluss%20%C3%BCber%20die%20K%C3%BCndigungsfrist%20f%C3%BCr%20Lehrkr%C3%A4fte%20am%20Gymnasium.md) | Standeskommissionsbeschluss über die Kündigungsfrist für Lehrkräfte am Gymnasium |  | 2007-09-11 | 2007-09-11 |
 | [172.314](172.314%20Spezielle%20Personalbestimmungen%20f%C3%BCr%20das%20Spital%20und%20Pflegeheim%20Appenzell.md) | Spezielle Personalbestimmungen für das Spital und Pflegeheim Appenzell |  | 2010-01-26 | 2010-01-26 |
+| [172.315](172.315%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Informatiknutzung.md) | Standeskommissionsbeschluss über die Informatiknutzung |  | 2012-12-18 | 2012-12-18 |
