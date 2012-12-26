@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [0.311.54](0.311.54%20%C3%9Cbereinkommen%20der%20Vereinten%20Nationen%20gegen%20die%20grenz%C3%BCberschreitende%20organisierte%20Kriminalit%C3%A4t%20%282000%29.md) | Übereinkommen der Vereinten Nationen vom 15. November 2000 gegen die grenzüberschreitende organisierte Kriminalität |  | 2006-11-26 | 2012-10-03 ([AS 2012 5605](https://fedlex.data.admin.ch/eli/oc/2012/653)) |
 | [0.311.541](0.311.541%20Zusatzprotokoll%20gegen%20die%20Schleusung%20von%20Migranten%20auf%20dem%20Land-%2C%20See-%20und%20Luftweg%E2%80%A6%20%282000%29.md) | Zusatzprotokoll vom 15. November 2000 gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität |  | 2006-11-26 | 2012-11-09 ([AS 2013 273](https://fedlex.data.admin.ch/eli/oc/2013/37)) |
 | [0.311.542](0.311.542%20Zusatzprotokoll%20zur%20Verh%C3%BCtung%2C%20Bek%C3%A4mpfung%20und%20Bestrafung%20des%20Menschenhandels%2C%20insbesondere%E2%80%A6%20%282000%29.md) | Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität |  | 2006-11-26 | 2012-07-24 ([AS 2012 4145](https://fedlex.data.admin.ch/eli/oc/2012/485)) |
+| [0.311.544](0.311.544%20Zusatzprotokoll%20gegen%20die%20unerlaubte%20Herstellung%20von%20Schusswaffen%2C%20dazugeh%C3%B6rigen%20Teilen%E2%80%A6%20%282001%29.md) | Zusatzprotokoll vom 31. Mai 2001 gegen die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen und Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität |  | 2012-12-27 | 2012-12-27 ([AS 2013 65](https://fedlex.data.admin.ch/eli/oc/2013/14)) |
 | [0.311.55](0.311.55%20Strafrechts%C3%BCbereinkommen%20%C3%BCber%20Korruption%20%281999%29.md) | Strafrechtsübereinkommen vom 27. Januar 1999 über Korruption |  | 2006-07-01 | 2010-02-16 ([AS 2010 789](https://fedlex.data.admin.ch/eli/oc/2010/122)) |
 | [0.311.551](0.311.551%20Zusatzprotokoll%20zu%20dem%20Strafrechts%C3%BCbereinkommen%20%C3%BCber%20Korruption%20%282003%29.md) | Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption |  | 2006-07-01 | 2012-01-05 ([AS 2012 467](https://fedlex.data.admin.ch/eli/oc/2012/64)) |
 | [0.311.56](0.311.56%20%C3%9Cbereinkommen%20der%20Vereinten%20Nationen%20gegen%20Korruption%20%282003%29.md) | Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption |  | 2009-10-24 | 2012-02-08 ([AS 2012 903](https://fedlex.data.admin.ch/eli/oc/2012/147)) |
