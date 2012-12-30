@@ -2,15 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [832.100](832.100%20Gesetz%20betreffend%20Kantonale%20Alters-%20und%20Hinterlassenenversicherung%20%28Auslauf%20der%20Versicherung%29.md) | Gesetz betreffend Kantonale Alters- und Hinterlassenenversicherung (Auslauf der Versicherung) |  | 2002-05-01 | 2007-07-10 |
-| [832.110](832.110%20Vollziehungsverordnung%20zum%20Gesetz%20betreffend%20Kantonale%20Alters%E2%80%A6%20%28Auslauf%20der%20Versicherung%29.md) | Vollziehungsverordnung zum Gesetz betreffend Kantonale Alters- und Hinterlassenenversicherung (Auslauf der Versicherung) vom 19. Dezember 1968 |  | 1997-01-14 | 2009-01-01 |
-| [832.150](832.150%20Gesetz%20%C3%BCber%20die%20Aufl%C3%B6sung%20der%20kantonalen%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6%20%28Aufl%C3%B6sungsgesetz%20KAHV%29.md) | Gesetz über die Auflösung der kantonalen Alters- und Hinterlassenenversicherung im Kanton Basel-Stadt von 1930 | Auflösungsgesetz KAHV | 2007-07-10 | 2007-07-10 |
 | [832.200](832.200%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung.md) | Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung |  | 2002-05-01 | 2010-02-04 |
 | [832.500](832.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20f%C3%BCr%20eine%20IV-Stelle%20Basel-Stadt.md) | Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt |  | 2002-05-01 | 2012-01-01 |
 | [832.700](832.700%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20Alters%E2%80%A6%20%28EG-ELG%29.md) | Gesetz über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen | EG/ELG | 2004-04-01 | 2012-01-01 |
