@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,3 @@
 | [413.545](413.545%20Reglement%20%C3%BCber%20das%20Validierungsverfahren%20und%20die%20erg%C3%A4nzende%E2%80%A6%20%28Reglement%20Validierungsverfahren%20FaGe%29.md) | Reglement über das Validierungsverfahren und die ergänzende Bildung zur Erlangung des Eidgenössischen Fähigkeitszeugnisses Fachangestellte/r Gesundheit | Reglement Validierungsverfahren FaGe | 2008-06-01 | 2008-06-01 |
 | [413.551](413.551%20Promotionsordnung%20f%C3%BCr%20die%20Diplomausbildung%20zur%20Aktivierungsfachfrau%20HF%20oder%20zum%20Aktivierungsfachmann%E2%80%A6.md) | Promotionsordnung für die Diplomausbildung zur Aktivierungsfachfrau HF oder zum Aktivierungsfachmann HF am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich |  | 2008-09-15 | 2008-09-15 |
 | [413.561](413.561%20Promotions-%20und%20Abschlussreglement%20f%C3%BCr%20die%20Ausbildung%20zur%20%C2%ABdipl.%20Orthoptistin%20HF%C2%BB%20oder%20zum%20%C2%ABdipl.%E2%80%A6.md) | Promotions- und Abschlussreglement für die Ausbildung zur «dipl. Orthoptistin HF» oder zum «dipl. Orthoptisten HF» am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich |  | 2009-09-14 | 2009-09-14 |
-| [413.574.7](413.574.7%20Abschlussreglement%20f%C3%BCr%20die%20Ausbildung%20zur%20Pflegeassistentin%20oder%20zum%20Pflegeassistenten%202009-2010%E2%80%A6.md) | Abschlussreglement für die Ausbildung zur Pflegeassistentin oder zum Pflegeassistenten 2009/2010, 2010/2011 und 2011/2012 am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich |  | 2009-03-01 | 2009-03-01 |
