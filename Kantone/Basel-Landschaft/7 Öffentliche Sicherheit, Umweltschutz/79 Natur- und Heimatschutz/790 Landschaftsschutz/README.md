@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 116](https://img.shields.io/badge/Erlasse-116-A3261F)
+![Erlasse: 117](https://img.shields.io/badge/Erlasse-117-A3261F)
 
 ## Erlasse
 
@@ -51,6 +51,7 @@
 | [790.439](790.439%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABOerlenberg%C2%BB%2C%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Oerlenberg», Waldenburg |  | 2013-01-01 | 2013-01-01 |
 | [790.440](790.440%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSteingraben%C2%BB%2C%20Hemmiken.md) | Verordnung über das Naturschutzgebiet «Steingraben», Hemmiken |  | 2007-01-01 | 2007-01-01 |
 | [790.441](790.441%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMeistelberg-Bohlberg%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg |  | 2000-10-01 | 2007-01-01 |
+| [790.442](790.442%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSch%C3%B6ntalfluh-Holznacht%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Schöntalfluh-Holznacht», Langenbruck |  | 2013-01-01 | 2013-01-01 |
 | [790.443](790.443%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWisenberg%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen |  | 2000-10-01 | 2007-01-01 |
 | [790.444](790.444%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTeufleten%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Teufleten», Häfelfingen |  | 2007-01-01 | 2007-01-01 |
 | [790.445](790.445%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMuniloch-Aletenfluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
