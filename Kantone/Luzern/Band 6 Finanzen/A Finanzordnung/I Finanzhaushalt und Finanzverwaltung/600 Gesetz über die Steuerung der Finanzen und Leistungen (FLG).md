@@ -4,7 +4,7 @@ nr: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/600"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 600 Gesetz über die Steuerung der Finanzen und Leistungen 
 
-## vom 13. September 2010* (Stand 1. Januar 2011)
+## vom 13. September 2010* (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 2010[^vom_13_september_2010_stand_1_januar_201-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 2010[^vom_13_september_2010_stand_1_januar_201-1],
 
 beschliesst:
 
-[^vom_13_september_2010_stand_1_januar_201-1]: Erscheint in den Verhandlungen des Kantonsrates 2010.
+[^vom_13_september_2010_stand_1_januar_201-1]: KR 2010 1265
 
 ## I. Allgemeine Bestimmungen
 
@@ -57,9 +57,12 @@ Dieses Gesetz regelt a. die Steuerung der Finanzen und der Leistungen, b. die Au
 
 <sup>1</sup> Die staatlichen Tätigkeiten werden durch ein zweckmässiges Controlling gesteuert. Dieses umfasst die Zielsetzung, die Massnahmenplanung, die Umsetzung der Massnahmen und die Überprüfung des staatlichen Handelns.
 
-<sup>2</sup> Das Controlling des Regierungsrates erstreckt sich insbesondere auf a. die Leistungen, b. die Finanzen, c. die Beteiligungen des Kantons an Institutionen des öffentlichen und des privaten Rechts, d. die Staatsbeiträge, e. den Umgang mit Risiken, die den Kanton betreffen, f. die Substanzerhaltung des kantonalen Vermögens.
+<sup>2</sup> Das Controlling des Regierungsrates erstreckt sich insbesondere auf a. die Leistungen, b. die Finanzen, c. die Beteiligungen des Kantons an Organisationen des öffentlichen und des privaten Rechts gemäss § 46 des Organisationsgesetzes vom 13. März 1995[^art_4-1],[^art_4-2] d. die Staatsbeiträge, e. den Umgang mit Risiken, die den Kanton betreffen, f. die Substanzerhaltung des kantonalen Vermögens.
 
 <sup>3</sup> Die Departementsvorsteherinnen und -vorsteher und die Dienststellenleiterinnen und - leiter sowie die Gerichte nehmen im Rahmen ihrer Führungsverantwortung das Controlling wahr und sorgen für die ordnungsgemässe und wirksame Erfüllung der Leistungsaufträge. 3
+
+[^art_4-1]: SRL Nr. 20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_4-2]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### 2. Finanzpolitische Steuerung
 
@@ -69,10 +72,9 @@ Dieses Gesetz regelt a. die Steuerung der Finanzen und der Leistungen, b. die Au
 
 <sup>2</sup> Gegenstand der finanzpolitischen Steuerung sind die Erfolgsrechnung und die Geldflussrechnung. Das ausserordentliche Ergebnis nach § 37 Absatz 4 ist ausgenommen.
 
-<sup>3</sup> Der Kantonsrat kann beschliessen, dass Investitionen für Infrastrukturprojekte, die mindestens [^art_5-1]⁄[^art_5-2] einer Einheit der Staatssteuern beanspruchen, den §§ 6 und 7 nicht unterliegen. Er fasst diesen Beschluss im Rahmen der Ausgabenbewilligung.
+<sup>3</sup> Der Kantonsrat kann beschliessen, dass Investitionen für Infrastrukturprojekte, die mindestens <sup>3</sup>⁄[^art_5-1] einer Einheit der Staatssteuern beanspruchen, den §§ 6 und 7 nicht unterliegen. Er fasst diesen Beschluss im Rahmen der Ausgabenbewilligung.
 
-[^art_5-1]: G 1977 138 und G 1978 34 (SRL Nr. 600). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 
-[^art_5-2]: SRL Nr. 601
+[^art_5-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 #### § 6 Mittelfristiger Ausgleich <a id="art-6"></a>
 
@@ -104,7 +106,7 @@ Dieses Gesetz regelt a. die Steuerung der Finanzen und der Leistungen, b. die Au
 
 #### § 10 <a id="art-10"></a>
 
-Nichtgenehmigung Eine Nichtgenehmigung des Aufgaben- und Finanzplans ist mit konkreten Aufträgen im Sinn von § 79 Absatz 4 des Kantonsratsgesetzes vom 28. Juni 1976[^art_10-1]  zu verbinden.
+Nichtgenehmigung Eine Nichtgenehmigung des Aufgaben- und Finanzplans ist mit konkreten Aufträgen im Sinn von § 79 Absatz 4 des Kantonsratsgesetzes vom 28. Juni 1976[^art_10-1] zu verbinden.
 
 [^art_10-1]: SRL Nr. 30
 
@@ -192,6 +194,100 @@ Nachtragskredit Enthält der Voranschlag für ein Vorhaben keinen ausreichenden 
 
 <sup>3</sup> Das Finanzdepartement erlässt nach Rücksprache mit der Finanzkontrolle die erforderlichen Weisungen.
 
+### 7. Steuerung von Organisationen mit kantonaler Beteiligung[^7_steuerung_von_organisationen_mit_kanto-1]
+
+[^7_steuerung_von_organisationen_mit_kanto-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+#### § 20a[^art_20a-1] <a id="art-20a"></a>
+
+Beteiligungscontrolling Die Steuerung der rechtlich selbständigen Organisationen, an denen der Kanton im Sinn von § 46 des Organisationsgesetzes beteiligt ist, umfasst ein ausgewogenes Verhältnis von Führung und Kontrolle, abhängig von der Bedeutung und dem Risiko der jeweiligen Organisation.
+
+[^art_20a-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+#### § 20b[^art_20b-1] <a id="art-20b"></a>
+
+Ziele der Steuerung Die Steuerung dient a. der Wahrung der Eignerinteressen, b. der Koordination zwischen Eigner- und Unternehmensinteressen, c. der Umsetzung der Risikopolitik, d. der Transparenz über die Beteiligungen, e. der Standardisierung der Instrumente und Prozesse für das Beteiligungscontrolling. 8
+
+[^art_20b-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+#### § 20c[^art_20c-1] Beteiligungsstrategie <a id="art-20c"></a>
+
+<sup>1</sup> Die Beteiligungsstrategie enthält die strategischen Vorgaben für die Gesamtheit der Beteiligungen des Kantons. Sie ist auf die Kantonsstrategie abgestimmt.
+
+<sup>2</sup> Sie zeigt auf, in welchen strategischen Leitungsorganen ein Mitglied des Regierungsrats oder der Staatsschreiber oder die Staatsschreiberin Einsitz nimmt.
+
+<sup>3</sup> Der Regierungsrat legt dem Kantonsrat die Beteiligungsstrategie alle vier Jahre als Planungsbericht gemäss § 77 Absatz 1c des Kantonsratsgesetzes zur Genehmigung vor.
+
+[^art_20c-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+#### § 20d[^art_20d-1] Berichterstattung <a id="art-20d"></a>
+
+<sup>1</sup> Auf der Grundlage der Geschäftsberichte der rechtlich selbständigen Organisationen, an denen der Kanton beteiligt ist, erstellen die zuständigen Departemente gemeinsam mit dem Finanzdepartement jährlich zuhanden des Regierungsrates einen Bericht über die Umsetzung der Beteiligungsstrategie.
+
+<sup>2</sup> Der Regierungsrat legt dem Kantonsrat den Bericht über die Umsetzung der Beteiligungsstrategie zur Genehmigung vor.
+
+[^art_20d-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+#### § 20e[^art_20e-1] Eignerstrategie <a id="art-20e"></a>
+
+<sup>1</sup> Der Regierungsrat bestimmt für jede Organisation, an der der Kanton beteiligt ist, eine Eignerstrategie.
+
+<sup>2</sup> Die Eignerstrategie enthält die unternehmerischen, wirtschaftlichen, politischen, ökologischen und sozialen Ziele des Kantons als Eigner sowie Vorgaben zur Führung, Kontrolle, Effizienz und Transparenz.
+
+[^art_20e-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+#### § 20f[^art_20f-1] Wahrung der Eignerinteressen <a id="art-20f"></a>
+
+<sup>1</sup> Der Regierungsrat wirkt im Rahmen seiner gesetzlichen Möglichkeiten mit bei Wahlen und Beschlussfassungen der Organe von Organisationen, an denen er beteiligt ist.
+
+<sup>2</sup> Für die Vertretung an beschlussfassenden Versammlungen von Organisationen von grosser Bedeutung oder mit hohem Risiko, an denen der Kanton beteiligt ist, erteilt der Regierungsrat ein klar umschriebenes Mandat und bestimmt die erforderliche Berichterstattung. Er bezeichnet die betreffenden Organisationen in der Verordnung. 9
+
+[^art_20f-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+#### § 20g[^art_20g-1] Wahl in strategische Leitungsorgane <a id="art-20g"></a>
+
+<sup>1</sup> Der Regierungsrat strebt bei Wahlen in strategische Leitungsorgane eine der Organisation angemessene Zusammensetzung an. Er legt in Zusammenarbeit mit dem strategischen Leitungsorgan der Organisation ein Anforderungsprofil fest.
+
+<sup>2</sup> In begründeten Fällen kann er auf die Festlegung eines Anforderungsprofils verzichten.
+
+[^art_20g-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+#### § 20h[^art_20h-1] Geschäftsberichte <a id="art-20h"></a>
+
+<sup>1</sup> Der Regierungsrat genehmigt die Geschäftsberichte der öffentlich-rechtlichen Organisationen mit Mehrheitsbeteiligung des Kantons.
+
+<sup>2</sup> Die Geschäftsberichte von Organisationen von grosser Bedeutung oder mit hohem Risiko nimmt er zur Kenntnis.
+
+<sup>3</sup> Für die übrigen Organisationen regelt der Regierungsrat das Nähere in der Verordnung.
+
+[^art_20h-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+### 8. Beitragscontrolling[^8_beitragscontrolling14-1]
+
+[^8_beitragscontrolling14-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+#### § 20i[^art_20i-1] Leistungsvereinbarung <a id="art-20i"></a>
+
+<sup>1</sup> Wird die Erfüllung kantonaler Aufgaben Personen oder Organisationen ausserhalb der Verwaltung übertragen, schliesst das zuständige Departement oder die zuständige Dienststelle mit ihnen unter Vorbehalt der Ausgabenbefugnis auf der Grundlage der mehrjährigen Leistungsplanung eine Leistungsvereinbarung ab.
+
+<sup>2</sup> Das Departement oder die Dienststelle berücksichtigt dabei die der Aufgabe zugrunde liegenden Spezialgesetze sowie das Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998[^art_20i-2] und das Staatsbeitragsgesetz vom 17. September 1996[^art_20i-3].
+
+<sup>3</sup> Die Leistungsvereinbarung regelt insbesondere a. die zu erfüllenden Aufgaben, b. Qualität und Ausmass der Aufgabenerfüllung, c. die Abgeltung unter dem Vorbehalt der Genehmigung des jeweiligen Voranschlagskredites durch den Kantonsrat, d. die Berichterstattung.
+
+<sup>4</sup> Leistungsvereinbarungen mit rechtlich selbständigen Organisationen, an denen der Kanton beteiligt ist, sind auf die Eignerstrategie des Kantons abzustimmen. 10
+
+<sup>5</sup> Leistungsvereinbarungen mit Organisationen von grosser Bedeutung oder mit hohem Risiko, an denen der Kanton beteiligt ist, bedürfen der Genehmigung des Regierungsrates. Dieser bezeichnet die betreffenden Organisationen in der Verordnung.
+
+[^art_20i-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^art_20i-2]: SRL Nr. 733
+[^art_20i-3]: SRL Nr. 601
+
+#### § 20j[^art_20j-1] <a id="art-20j"></a>
+
+Berichterstattung Die Berichterstattung über das Beitragscontrolling und die Erfüllung der Leistungsvereinbarungen erfolgt im Jahresbericht gemäss § 18.
+
+[^art_20j-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
 ## III. Ausgaben
 
 ### 1. Allgemeines
@@ -208,11 +304,11 @@ Nachtragskredit Enthält der Voranschlag für ein Vorhaben keinen ausreichenden 
 
 <sup>2</sup> Rechtsgrundlage können sein: a. ein Gesetz, b. ein Gerichtsentscheid, c. ein Dekret.
 
-<sup>3</sup> Dem Voranschlagskredit gleichgestellt sind Nachtragskredite, bewilligte Kreditüberschreitungen und Kreditübertragungen. 8
+<sup>3</sup> Dem Voranschlagskredit gleichgestellt sind Nachtragskredite, bewilligte Kreditüberschreitungen und Kreditübertragungen.
 
 #### § 23 Ausgabenbewilligung <a id="art-23"></a>
 
-<sup>1</sup> Die Ausgabenbewilligung erfolgt a. bei freibestimmbaren Ausgaben ab 3 Millionen Franken durch Bewilligung eines Sonderkredites durch den Kantonsrat, b. bei freibestimmbaren Ausgaben unter 3 Millionen Franken und bei gebundenen Ausgaben durch Beschluss des Regierungsrates, des Ober- oder des Verwaltungsgerichtes.
+<sup>1</sup> Die Ausgabenbewilligung erfolgt a. bei freibestimmbaren Ausgaben ab 3 Millionen Franken durch Bewilligung eines Sonderkredites durch den Kantonsrat, b. bei freibestimmbaren Ausgaben unter 3 Millionen Franken und bei gebundenen Ausgaben durch Beschluss des Regierungsrates, des Ober- oder des Verwaltungsgerichtes. 11
 
 <sup>2</sup> Der Regierungsrat, das Obergericht und das Verwaltungsgericht können ihre Ausgabenbefugnisse in bestimmtem Ausmass an die ihnen unterstellten Organisationseinheiten übertragen.
 
@@ -234,7 +330,7 @@ Wiederkehrende Ausgaben Bei wiederkehrenden Ausgaben ist vom Gesamtbetrag der ei
 
 <sup>1</sup> Eine Ausgabe ist freibestimmbar, wenn bezüglich ihrer Höhe, des Zeitpunkts ihrer Vornahme oder anderer Modalitäten eine verhältnismässig grosse Handlungsfreiheit besteht.
 
-<sup>2</sup> Eine Ausgabe ist gebunden, wenn sie nicht freibestimmbar im Sinn von Absatz 1 ist. 9
+<sup>2</sup> Eine Ausgabe ist gebunden, wenn sie nicht freibestimmbar im Sinn von Absatz 1 ist.
 
 ### 2. Sonder- und Zusatzkredit
 
@@ -244,7 +340,7 @@ Wiederkehrende Ausgaben Bei wiederkehrenden Ausgaben ist vom Gesamtbetrag der ei
 
 <sup>2</sup> Ein Sonderkredit ist vor dem Eingehen von Verpflichtungen einzuholen.
 
-<sup>3</sup> Der Mittelbedarf für Sonderkredite ist in den jeweiligen Voranschlag einzustellen.
+<sup>3</sup> Der Mittelbedarf für Sonderkredite ist in den jeweiligen Voranschlag einzustellen. 12
 
 #### § 28 Zusatzkredit <a id="art-28"></a>
 
@@ -266,9 +362,9 @@ Wiederkehrende Ausgaben Bei wiederkehrenden Ausgaben ist vom Gesamtbetrag der ei
 
 <sup>1</sup> Die Abrechnungen über die vom Kantonsrat bewilligten Sonder- und Zusatzkredite werden diesem zur Genehmigung vorgelegt, sobald das Vorhaben abgeschlossen ist oder nicht weiterverfolgt wird und die Beiträge Dritter im Wesentlichen eingegangen sind. Die Abrechnung wird innert zwei Jahren nach dem Abschluss oder der Aufgabe des Vorhabens vorgelegt.
 
-<sup>2</sup> Wurde für das Vorhaben vorgängig ein Projektierungskredit bewilligt, ist dieser zusammen mit dem Sonderkredit abzurechnen. 10
+<sup>2</sup> Wurde für das Vorhaben vorgängig ein Projektierungskredit bewilligt, ist dieser zusammen mit dem Sonderkredit abzurechnen.
 
-<sup>3</sup> Ein nicht beanspruchter Sonderkredit verfällt.
+<sup>3</sup> Ein nicht beanspruchter Sonderkredit verfällt. 13
 
 ## IV. Rechnungslegung
 
@@ -298,7 +394,7 @@ Grundsätze Die Rechnungslegung folgt den Grundsätzen der Verständlichkeit, de
 
 #### § 35 <a id="art-35"></a>
 
-Inhalt Die Jahresrechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. die Investitionsrechnung, d. den Eigenkapitalnachweis, e. die Geldflussrechnung, f. den Anhang. 11
+Inhalt Die Jahresrechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. die Investitionsrechnung, d. den Eigenkapitalnachweis, e. die Geldflussrechnung, f. den Anhang. 14
 
 #### § 36 Bilanz <a id="art-36"></a>
 
@@ -332,7 +428,7 @@ Inhalt Die Jahresrechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. die 
 
 #### § 39 <a id="art-39"></a>
 
-Eigenkapitalnachweis Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals auf. 12
+Eigenkapitalnachweis Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals auf. 15
 
 #### § 40 <a id="art-40"></a>
 
@@ -352,7 +448,7 @@ Anhang Der Anhang der Jahresrechnung a. führt das für die Rechnungslegung ange
 
 #### § 43 <a id="art-43"></a>
 
-Inhalt der konsolidierten Rechnung Die konsolidierte Rechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. den Eigenkapitalnachweis, d. die Geldflussrechnung, e. den Anhang. 13
+Inhalt der konsolidierten Rechnung Die konsolidierte Rechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. den Eigenkapitalnachweis, d. die Geldflussrechnung, e. den Anhang. 16
 
 #### § 44 Konsolidierungsmethode <a id="art-44"></a>
 
@@ -382,7 +478,7 @@ Inhalt der konsolidierten Rechnung Die konsolidierte Rechnung umfasst a. die Bil
 
 <sup>1</sup> Anlagen des Verwaltungsvermögens, die durch Nutzung einer Wertminderung unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer linear abgeschrieben.
 
-<sup>2</sup> Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt. 14
+<sup>2</sup> Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt. 17
 
 ## V. Zuständigkeiten
 
@@ -398,19 +494,19 @@ Departemente, Gerichte und Staatskanzlei Die Departemente, die Gerichte und die 
 
 ### § 50 <a id="art-50"></a>
 
-Finanzdepartement Das Finanzdepartement ist insbesondere zuständig für a. den Erlass von Richtlinien und Weisungen über die Rechnungslegung, b. den Entwurf des Aufgaben- und Finanzplans mit dem Voranschlag sowie den Entwurf der Jahresrechnung zuhanden des Regierungsrates, c. den Mitbericht an den Regierungsrat zu Vorlagen mit finanziellen Auswirkungen, d. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens, e. die Bereitstellung der zur Erfüllung der Staatsaufgaben erforderlichen finanziellen Mittel, f. die Organisation des Rechnungswesens, g. die Erstellung der Finanzstatistik, h. das Versicherungswesen. 15
+Finanzdepartement Das Finanzdepartement ist insbesondere zuständig für a. den Erlass von Richtlinien und Weisungen über die Rechnungslegung, b. den Entwurf des Aufgaben- und Finanzplans mit dem Voranschlag sowie den Entwurf der Jahresrechnung zuhanden des Regierungsrates, c. den Mitbericht an den Regierungsrat zu Vorlagen mit finanziellen Auswirkungen, d. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens, e. die Bereitstellung der zur Erfüllung der Staatsaufgaben erforderlichen finanziellen Mittel, f. die Organisation des Rechnungswesens, g. die Erstellung der Finanzstatistik, h. das Versicherungswesen. 18
 
 ## VI. Schlussbestimmungen
 
 ### § 51 <a id="art-51"></a>
 
-Aufhebung bisherigen Rechts Das Finanzhaushaltgesetz vom 13. September 1977[^art_51-1]  wird aufgehoben.
+Aufhebung bisherigen Rechts Das Finanzhaushaltgesetz vom 13. September 1977[^art_51-1] wird aufgehoben.
 
 [^art_51-1]: G 1977 138 und G 1978 34 (SRL Nr. 600). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 
 
 ### § 52 <a id="art-52"></a>
 
-Änderung von Erlassen Die folgenden Erlasse werden gemäss Anhang[^art_52-1]  geändert: a. Organisationsgesetz vom 13. März 1995[^art_52-2] , b. Kantonsratsgesetz vom 28. Juni 1976[^art_52-3] , c. Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^art_52-4] , d. Kulturförderungsgesetz vom 13. September 1994[^art_52-5] , e. Universitätsgesetz vom 17. Januar 2000[^art_52-6] , f. Staatsbeitragsgesetz vom 17. September 1996[^art_52-7] , g. Finanzkontrollgesetz vom 8. März 2004[^art_52-8] , h. Umwandlungsgesetz vom 8. Mai 2000[^art_52-9] , i. Spitalgesetz vom 11. September 2006[^art_52-10] .
+Änderung von Erlassen Die folgenden Erlasse werden gemäss Anhang[^art_52-1] geändert: a. Organisationsgesetz vom 13. März 1995[^art_52-2], b. Kantonsratsgesetz vom 28. Juni 1976[^art_52-3], c. Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^art_52-4], d. Kulturförderungsgesetz vom 13. September 1994[^art_52-5], e. Universitätsgesetz vom 17. Januar 2000[^art_52-6], f. Staatsbeitragsgesetz vom 17. September 1996[^art_52-7], g. Finanzkontrollgesetz vom 8. März 2004[^art_52-8], h. Umwandlungsgesetz vom 8. Mai 2000[^art_52-9], i. Spitalgesetz vom 11. September 2006[^art_52-10].
 
 [^art_52-1]: Die Erlassänderungen, die der Kantonsrat am 13. September 2010 zusammen mit dem Gesetz über die Steuerung der Finanzen und Leistungen beschlossen hat, bilden gemäss § 52 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 27. November 2010 in der Gesetzessammlung veröffentlicht wurde (G 2010 268). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
 [^art_52-2]: SRL Nr. 20
@@ -427,11 +523,11 @@ Aufhebung bisherigen Rechts Das Finanzhaushaltgesetz vom 13. September 1977[^art
 
 <sup>1</sup> Das Finanzhaushaltgesetz vom 13. September 1977 bleibt anwendbar auf a. den Vollzug des letzten vor Inkrafttreten dieses Gesetzes beschlossenen Voranschlages, b. den Entwurf und die Genehmigung der dazugehörenden Staatsrechnung mit Ausnahme der Behandlung der Rechnungsüberschüsse.
 
-<sup>2</sup> Der konsolidierte Aufgaben- und Finanzplan wird erstmals für die Planjahre 2014 bis 2017 erstellt. 16
+<sup>2</sup> Der konsolidierte Aufgaben- und Finanzplan wird erstmals für die Planjahre 2014 bis 2017 erstellt. 19
 
 ### § 54 <a id="art-54"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum[^art_54-1] .
+Inkrafttreten Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum[^art_54-1].
 
 Luzern, 13. September 2010
 
