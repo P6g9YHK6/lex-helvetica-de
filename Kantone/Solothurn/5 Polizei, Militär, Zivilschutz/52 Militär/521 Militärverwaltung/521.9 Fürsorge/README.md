@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [521.931](521.931%20Verwaltungsreglement%20Winkelried-Fonds.md) | Verwaltungsreglement "Winkelried-Fonds" |  | 2000-01-01 | 2000-01-01 |
+| [521.931](521.931%20Verwaltungsreglement%20Winkelried-Fonds.md) | Verwaltungsreglement "Winkelried-Fonds" |  | 2000-01-01 | 2013-01-01 ([SO GS 2012, 89](https://bgs.so.ch/api/de/change_documents/file_dictionaries/882/pdf_file)) |
