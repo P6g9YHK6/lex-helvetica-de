@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2012-03-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
 
-## vom 23. September 1997* (Stand 1. März 2012)
+## vom 23. September 1997* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_märz_2012-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^vom_23_september_1997_stand_1_januar_201-1], auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_23_september_1997_stand_1_märz_2012-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_23_september_1997_stand_1_januar_201-1]: SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Aufgaben kantonaler Behörden
 
@@ -50,7 +50,7 @@ beschliesst:
 
 ### § 3 Dienststelle Umwelt und Energie[^art_3-1] <a id="art-3"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie [^art_3-2] ist die kantonale Gewässerschutzfachstelle im Sinn von Artikel 49 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^art_3-3]  (GSchG).
+<sup>1</sup> Die Dienststelle Umwelt und Energie[^art_3-2] ist die kantonale Gewässerschutzfachstelle im Sinn von Artikel 49 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^art_3-3] (GSchG).
 
 <sup>2</sup> Sie vollzieht das eidgenössische und das kantonale Gewässerschutzrecht, soweit das Gesetz oder die Verordnung nicht eine andere Stelle als zuständig erklären.
 
@@ -74,10 +74,11 @@ beschliesst:
 
 <sup>1</sup> Die kantonalen Behörden arbeiten in allen Fragen, die den Schutz und die Nutzung der Gewässer betreffen, zusammen.
 
-<sup>2</sup> Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für den Vollzug des Gewässerschutzrechtes braucht; insbesondere a. die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_6-2]  die Untersuchungsergebnisse von Wasser- und Abwasserproben, b. die Gebäudeversicherung des Kantons Luzern die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten, c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus dem landwirtschaftlichen Datenpool.
+<sup>2</sup> Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für den Vollzug des Gewässerschutzrechtes braucht; insbesondere a. die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_6-2] die Untersuchungsergebnisse von Wasser- und Abwasserproben, b. die Gebäudeversicherung Luzern[^art_6-3] die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten, c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus dem landwirtschaftlichen Datenpool.
 
 [^art_6-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 [^art_6-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung « Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
+[^art_6-3]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt. 
 
 ### § 7 Delegation von Aufgaben an die Gemeinden <a id="art-7"></a>
 
@@ -91,9 +92,9 @@ beschliesst:
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie erstellt in Zusammenarbeit mit den kantonalen Behörden und den Gemeinden die folgenden Inventare nach Artikel 58 Absatz 2 und Artikel 82 Absatz 1 GSchG:[^art_8-1] a. Inventar der nutzbaren Grundwasservorkommen und Quellen, b. Inventar der Wasserversorgungsanlagen, c. Inventar der Wasserentnahmen.
 
-<sup>2</sup> Sie erstellt weitere Inventare, die für den Vollzug der Gewässerschutzvorschriften erforderlich sind, insbesondere[^art_8-2] a. das Inventar der Einleitungen von verschmutztem Abwasser in ein Gewässer, 4
+<sup>2</sup> Sie erstellt weitere Inventare, die für den Vollzug der Gewässerschutzvorschriften erforderlich sind, insbesondere[^art_8-2] 4
 
-b. das Inventar der Abwasservorbehandlungsanlagen in Industrie- und Gewerbebetrieben, c. das Inventar der Grundwasserschutzzonen und -areale, d. das Inventar der Wassernutzungen aus ober- und unterirdischen Gewässern für Trinkwasser- und Brauchwasserzwecke, e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
+a. das Inventar der Einleitungen von verschmutztem Abwasser in ein Gewässer, b. das Inventar der Abwasservorbehandlungsanlagen in Industrie- und Gewerbebetrieben, c. das Inventar der Grundwasserschutzzonen und -areale, d. das Inventar der Wassernutzungen aus ober- und unterirdischen Gewässern für Trinkwasser- und Brauchwasserzwecke, e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
 
 <sup>3</sup> Die Inventare sind laufend nachzuführen.
 
@@ -175,7 +176,7 @@ der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation einzu
 
 - bei oberflächlichen Versickerungen und Versickerungen über die belebte Humusschicht (Versickerungsmulden): die Gemeinde,
 - bei unterirdischen Versickerungsanlagen (Versickerungsschächte): die Dienststelle Umwelt und Energie,
-- bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und Arbeit[^art_13-1] ,
+- bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und Arbeit[^art_13-1],
 - in besonders gefährdeten Bereichen: die Dienststelle Umwelt und Energie.
 
 <sup>2</sup> Die Dienststelle Umwelt und Energie erlässt Richtlinien über die Versickerung von nicht verschmutztem Abwasser.
@@ -265,7 +266,7 @@ Nutzungsplanung Die Grundwasserschutzzonen und -areale sind im Zonenplan als ori
 
 <sup>3</sup> Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig sind, ordnen bei Bedarf die Sanierung der Anlagen an.[^art_31-3]
 
-<sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5 des Planungs- und Baugesetzes vom 7. März 1989 [^art_31-4] und § 64 Absatz 3 der Planungs- und Bauverordnung vom 27. November 2001[^art_31-5]  finden in diesem Fall sinngemäss Anwendung.
+<sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5 des Planungs- und Baugesetzes vom 7. März 1989[^art_31-4] und § 64 Absatz 3 der Planungs- und Bauverordnung vom 27. November 2001[^art_31-5] finden in diesem Fall sinngemäss Anwendung.
 
 [^art_31-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 [^art_31-2]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. Mai 2011 (G 2011 148).
@@ -292,7 +293,7 @@ e. überprüft periodisch die Wirkung der Anlagen zur Vorbehandlung und Reinigun
 
 ### § 34[^art_34-1] Aufgaben der Dienststelle Landwirtschaft und Wald <a id="art-34"></a>
 
-<sup>1</sup> Die Dienststelle Landwirtschaft und Wald a. führt die Düngerberatung zum Vollzug der Artikel 14 und 27 GSchG durch, b. kontrolliert die gemäss der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen vom 7. Dezember 1998[^art_34-2]  anerkannten Landwirtschaftsbetriebe auf die Einhaltung der maximal zulässigen Anzahl Düngergrossvieheinheiten (DGVE) pro Hektare, c. setzt im Einzelfall die pro Hektare zulässigen DGVE herab, soweit Bodenbelastbarkeit, Höhenlage und topografische Verhältnisse dies erfordern, d. bewilligt Ausnahmen von den Anforderungen an die Nutzfläche im Sinn von Artikel 25 der Gewässerschutzverordnung vom 28. Oktober 1998, e. kontrolliert den Abfalldüngereinsatz, f. genehmigt die Hofdüngerabnahmeverträge und kontrolliert deren Einhaltung, g. schreibt die Kapazität der Lagereinrichtungen für Hofdünger vor und kontrolliert sie, h. berät die Landwirte beim Einsatz von phosphor- und stickstoffreduziertem Futter und kontrolliert die Einhaltung der Vereinbarungen, i. berät die Landwirte beim Einsatz der technischen Behandlungsverfahren und kontrolliert die Einhaltung der Vereinbarungen, 11
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald a. führt die Düngerberatung zum Vollzug der Artikel 14 und 27 GSchG durch, b. kontrolliert die gemäss der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen vom 7. Dezember 1998[^art_34-2] anerkannten Landwirtschaftsbetriebe auf die Einhaltung der maximal zulässigen Anzahl Düngergrossvieheinheiten (DGVE) pro Hektare, c. setzt im Einzelfall die pro Hektare zulässigen DGVE herab, soweit Bodenbelastbarkeit, Höhenlage und topografische Verhältnisse dies erfordern, d. bewilligt Ausnahmen von den Anforderungen an die Nutzfläche im Sinn von Artikel 25 der Gewässerschutzverordnung vom 28. Oktober 1998, e. kontrolliert den Abfalldüngereinsatz, f. genehmigt die Hofdüngerabnahmeverträge und kontrolliert deren Einhaltung, g. schreibt die Kapazität der Lagereinrichtungen für Hofdünger vor und kontrolliert sie, h. berät die Landwirte beim Einsatz von phosphor- und stickstoffreduziertem Futter und kontrolliert die Einhaltung der Vereinbarungen, i. berät die Landwirte beim Einsatz der technischen Behandlungsverfahren und kontrolliert die Einhaltung der Vereinbarungen, 11
 
 j. berät die Landwirte über bodenschonende Anbauverfahren, k. kontrolliert die Funktionstüchtigkeit der Rauhfuttersilos, l. erlässt Sanierungsverfügungen, m. stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
 
@@ -305,7 +306,7 @@ j. berät die Landwirte über bodenschonende Anbauverfahren, k. kontrolliert die
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Vorschriften über die Bodenbewirtschaftung und den Bodenschutz gemäss § 24 EGGSchG.
 
-<sup>2</sup> Vorbehalten bleiben die Tätigkeiten der Dienststelle Landwirtschaft und Wald[^art_35-1]  nach § 34.
+<sup>2</sup> Vorbehalten bleiben die Tätigkeiten der Dienststelle Landwirtschaft und Wald[^art_35-1] nach § 34.
 
 [^art_35-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Landwirtschaftsamt» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
 
@@ -362,7 +363,7 @@ Die Dienststelle Umwelt und Energie ist die zuständige Behörde für die Aufgab
 
 <sup>2</sup> Der Maximalansatz pro Kubikmeter Frischwasser beträgt Fr. 3.20.[^art_41-2]
 
-<sup>3</sup> … [^art_41-3]
+<sup>3</sup> …[^art_41-3]
 
 <sup>4</sup> Übersteigen die Gebühren für die Finanzierung der Abwasserentsorgung den Maximalansatz nach Absatz 2, sind die Gemeinden berechtigt, allgemeine Steuermittel für die Finanzierung beizuziehen.
 
@@ -392,7 +393,7 @@ Datenermittlung Die Dienststelle Landwirtschaft und Wald ermittelt aufgrund des 
 
 ### § 44 <a id="art-44"></a>
 
-Aufhebung bisherigen Rechts Die Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen Gewässerschutzwird aufgehoben. gesetz (Kantonale Gewässerschutzverordnung) vom 18. Juli 1975[^art_44-1]
+Aufhebung bisherigen Rechts Die Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (Kantonale Gewässerschutzverordnung) vom 18. Juli 1975[^art_44-1] wird aufgehoben.
 
 [^art_44-1]: G 1975 187 (SRL Nr. 703)
 
