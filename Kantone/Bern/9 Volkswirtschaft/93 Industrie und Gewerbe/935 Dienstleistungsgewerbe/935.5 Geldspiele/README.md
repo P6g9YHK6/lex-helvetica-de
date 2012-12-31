@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [935.52](935.52%20Lotteriegesetz%20%28LotG%29.md) | Lotteriegesetz | LotG | 2006-01-01 | 2011-11-01 |
-| [935.520](935.520%20Lotterieverordnung%20%28LV%29.md) | Lotterieverordnung | LV | 2006-01-01 | 2010-01-01 |
+| [935.520](935.520%20Lotterieverordnung%20%28LV%29.md) | Lotterieverordnung | LV | 2006-01-01 | 2013-01-01 |
 | [935.551](935.551%20Spielapparateverordnung%20%28SpV%29.md) | Spielapparateverordnung | SpV | 2005-04-01 | 2007-01-01 |
