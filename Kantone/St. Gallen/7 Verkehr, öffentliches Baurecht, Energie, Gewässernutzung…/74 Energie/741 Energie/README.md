@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [741.1](741.1%20Energiegesetz%20%28EnG%29.md) | Energiegesetz | EnG | 2005-01-01 | 2012-11-01 |
 | [741.11](741.11%20Energieverordnung%20%28EnV%29.md) | Energieverordnung | EnV | 2006-01-01 | 2012-11-01 |
 | [741.115](741.115%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Privaten%20Kontrolle%20im%20Energiebereich.md) | Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich |  | 2006-01-01 | 2006-01-01 |
+| [741.115.1](741.115.1%20Zusatzvereinbarung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Privaten%20Kontrolle%E2%80%A6.md) | Zusatzvereinbarung zur Interkantonalen Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich |  | 2013-01-01 | 2013-01-01 |
 | [741.12](741.12%20Verordnung%20%C3%BCber%20F%C3%B6rderungsbeitr%C3%A4ge%20nach%20dem%20Energiegesetz%20%28EnF%C3%B6V%29.md) | Verordnung über Förderungsbeiträge nach dem Energiegesetz | EnFöV | 2001-01-01 | 2012-11-01 |
 | [741.121](741.121%20Kantonsratsbeschluss%20%C3%BCber%20den%20Sonderkredit%20zur%20Finanzierung%20des%20Energief%C3%B6rderungsprogramms%202013%20bis%E2%80%A6.md) | Kantonsratsbeschluss über den Sonderkredit zur Finanzierung des Energieförderungsprogramms 2013 bis 2017 |  | 2013-01-01 | 2013-01-01 |
 | [741.2](741.2%20Einf%C3%BChrungsgesetz%20zur%20eidgen%C3%B6ssischen%20Stromversorgungsgesetzgebung.md) | Einführungsgesetz zur eidgenössischen Stromversorgungsgesetzgebung |  | 2011-01-01 | 2011-01-01 |
