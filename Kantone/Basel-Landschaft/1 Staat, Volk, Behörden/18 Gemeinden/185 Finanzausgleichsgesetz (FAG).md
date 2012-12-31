@@ -4,28 +4,29 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2012-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1
+# Finanzausgleichsgesetz
 
-# Finanzausgleichsgesetz (FAG)
+(FAG)
 
-Vom 25. Juni 2009[^preamble-1]
+Vom 25.06.2009 (Stand 01.01.2013)
 
-GS 36.1176 – Vademekum dieses Erlasses
+Der Landrat des Kantons Basel-Landschaft,
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Kantons-
+gestützt auf § 135 der Kantonsverfassung vom 17. Mai 1984[^preamble-1],
 
-<sup>2</sup> verfassung vom 17. Mai 1984 , beschliesst:
+beschliesst:[^preamble-2]
 
-[^preamble-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
+[^preamble-1]: GS 29.276, SGS 100
+[^preamble-2]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
 
-## A. Allgemeine Bestimmung
+## 1 Allgemeine Bestimmung
 
 ### § 1 Zweck <a id="art-1"></a>
 
@@ -35,21 +36,19 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Kantons-
 
 ### § 2 Regelungsbereich <a id="art-2"></a>
 
-Dieses Gesetz regelt
+<sup>1</sup> Dieses Gesetz regelt
 
-a. den Finanzausgleich unter den Einwohnergemeinden,
-
-b. die Äufnung des Ausgleichsfonds durch die Einwohnergemeinden sowie die Beiträge daraus an die Einwohnergemeinden,
-
-c. die Abgeltung von Sonderlasten der Einwohnergemeinden durch den Kanton.
+- a. den Finanzausgleich unter den Einwohnergemeinden,
+- b. die Äufnung des Ausgleichsfonds durch die Einwohnergemeinden sowie die Beiträge daraus an die Einwohnergemeinden,
+- c. die Abgeltung von Sonderlasten der Einwohnergemeinden durch den Kanton.
 
 ### § 3 Konsultativkommission <a id="art-3"></a>
 
-<sup>1</sup> Der Regierungsrat setzt eine Konsultativkommission "Aufgabenteilung und Finanzausgleich" ein.
+<sup>1</sup> Der Regierungsrat setzt eine Konsultativkommission «Aufgabenteilung und Finanzausgleich» ein.
 
-<sup>2</sup> Die Kommission ist aus Vertreterinnen und Vertretern der Verwaltung und der Gemeinden zusammengesetzt und berät zuhanden des Regierungsrats Fragen der Aufgabenteilung zwischen dem Kanton und den Gemeinden sowie des Finanzausgleichs unter den Gemeinden. 2
+<sup>2</sup> Die Kommission ist aus Vertreterinnen und Vertretern der Verwaltung und der Gemeinden zusammengesetzt und berät zuhanden des Regierungsrats Fragen der Aufgabenteilung zwischen dem Kanton und den Gemeinden sowie des Finanzausgleichs unter den Gemeinden.
 
-## B. Finanzausgleich
+## 2 Finanzausgleich
 
 ### § 4 Definitionen <a id="art-4"></a>
 
@@ -65,9 +64,7 @@ c. die Abgeltung von Sonderlasten der Einwohnergemeinden durch den Kanton.
 
 <sup>1</sup> Die Einwohnergemeinden, deren Steuerkraft über dem Ausgleichsniveau liegt, leisten Beiträge an diejenigen Einwohnergemeinden, deren Steuerkraft darunter liegt.
 
-<sup>2</sup> Die Höhe des Beitrags an eine Einwohnergemeinde entspricht der Differenz ihrer Steuerkraft zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl. Vorbehalten bleibt § 6 Absatz 3 Satz 2 .
-
-<sup>1</sup>
+<sup>2</sup> Die Höhe des Beitrags an eine Einwohnergemeinde entspricht der Differenz ihrer Steuerkraft zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl. Vorbehalten bleibt § 6 Absatz 3 Satz 2.
 
 <sup>3</sup> Die Höhe des Beitrags gemäss Absatz 2 wird vermindert, wenn der effektive Einkommenssteuerfuss unter dem Durchschnitt derjenigen der leistenden Einwohnergemeinden (kurz: Durchschnittssteuerfuss) liegt. Die Verminderung entspricht der Differenz zwischen dem effektiven Steuerertrag und demjenigen, der mit dem Durchschnittssteuerfuss erzielt würde.
 
@@ -77,11 +74,7 @@ c. die Abgeltung von Sonderlasten der Einwohnergemeinden durch den Kanton.
 
 <sup>2</sup> Der Pro-Kopf-Anteil einer beitragsleistenden Einwohnergemeinde darf nicht mehr als 80% der Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau betragen. Übersteigende Teile tragen die übrigen beitragsleistenden Einwohnergemeinden anteilsmässig nach Massgabe ihrer Steuerkraft multipliziert mit ihrer Einwohnerzahl.
 
-<sup>3</sup> Damit es bei keiner der beitragleistenden Einwohnergemeinden zu einer über Gebühr liegenden Abschöpfung der vorhandenen Steuerkraft kommt, darf der Pro-Kopf-Anteil der beitragleistenden Einwohnergemeinden nicht mehr als einen in der Verordnung festgelegten Prozentsatz von höchstens 17% ihrer Steuerkraft 3
-
-betragen. Übersteigende Teile tragen die beitragsempfangenden Einwohnergemeinden anteilsmässig nach Massgabe ihrer Einwohnerzahl, höchstens jedoch im Umfang der Differenz zwischen dem Ausgleichsniveau und ihrer Steuerkraft multipliziert mit ihrer Einwohnerzahl.[^art_6-1]
-
-[^art_6-1]: Ergänzung vom 17. November 2011 (GS 37.816), in Kraft seit 1. Januar 2012.
+<sup>3</sup> Damit es bei keiner der beitragleistenden Einwohnergemeinden zu einer über Gebühr liegenden Abschöpfung der vorhandenen Steuerkraft kommt, darf der Pro-Kopf-Anteil der beitragleistenden Einwohnergemeinden nicht mehr als einen in der Verordnung festgelegten Prozentsatz von höchstens 17% ihrer Steuerkraft betragen. Übersteigende Teile tragen die beitragsempfangenden Einwohnergemeinden anteilsmässig nach Massgabe ihrer Einwohnerzahl, höchstens jedoch im Umfang der Differenz zwischen dem Ausgleichsniveau und ihrer Steuerkraft multipliziert mit ihrer Einwohnerzahl.
 
 ### § 7 Zusatzbeiträge <a id="art-7"></a>
 
@@ -105,7 +98,7 @@ betragen. Übersteigende Teile tragen die beitragsempfangenden Einwohnergemeinde
 
 <sup>3</sup> Aus dem Ausgleichsfonds werden die Zusatz- und die Einzelbeiträge ausgerichtet.
 
-## C. Sonderlasten
+## 3 Sonderlasten
 
 ### § 10 Grundsatz <a id="art-10"></a>
 
@@ -113,13 +106,10 @@ betragen. Übersteigende Teile tragen die beitragsempfangenden Einwohnergemeinde
 
 <sup>2</sup> Für folgende Bereiche werden Sonderlasten abgegolten:
 
-a. Bildung,
-
-b. Sozialhilfe, 4
-
-c. Nicht-Siedlungsfläche,
-
-d. kumulierte Sonderlasten.
+- a. Bildung,
+- b. Sozialhilfe,
+- c. Nicht-Siedlungsfläche,
+- d. kumulierte Sonderlasten.
 
 ### § 11 Bildung <a id="art-11"></a>
 
@@ -127,11 +117,9 @@ d. kumulierte Sonderlasten.
 
 <sup>2</sup> Die gewichtete Anzahl ist die Summe
 
-a. der einfachen Anzahl der deutschsprachigen Schülerinnen und Schüler im Kindergarten und in Regelklassen,
-
-b. der eineinhalbfachen Anzahl der fremdsprachigen Schülerinnen und Schüler im Kindergarten und in Regelklassen, und
-
-c. der zweifachen Anzahl der Schülerinnen und Schüler mit besonderer Indikation in Regelklassen sowie der Schülerinnen und Schüler in Einführungs- oder Kleinklassen.
+- a. der einfachen Anzahl der deutschsprachigen Schülerinnen und Schüler im Kindergarten und in Regelklassen,
+- b. der eineinhalbfachen Anzahl der fremdsprachigen Schülerinnen und Schüler im Kindergarten und in Regelklassen, und
+- c. der zweifachen Anzahl der Schülerinnen und Schüler mit besonderer Indikation in Regelklassen sowie der Schülerinnen und Schüler in Einführungs- oder Kleinklassen.
 
 <sup>3</sup> Der Beitrag richtet sich nach der gewichteten Anzahl Schülerinnen oder Schüler über dem kantonalen Durchschnitt.
 
@@ -157,86 +145,74 @@ c. der zweifachen Anzahl der Schülerinnen und Schüler mit besonderer Indikatio
 
 ### § 15 Kumulierte Sonderlasten <a id="art-15"></a>
 
-<sup>1</sup> Einwohnergemeinden, deren Summe der Sonderlasten gemäss den §§ 11-13 5
-
-90% oder mehr des entsprechenden kantonalen Durchschnitts beträgt, erhalten einen Beitrag als Abgeltung für die kumulierten Sonderlasten.
+<sup>1</sup> Einwohnergemeinden, deren Summe der Sonderlasten gemäss den §§ 11-13 90% oder mehr des entsprechenden kantonalen Durchschnitts beträgt, erhalten einen Beitrag als Abgeltung für die kumulierten Sonderlasten.
 
 <sup>2</sup> Der Beitrag richtet sich nach der Anzahl Prozentpunkte über 90% des kantonalen Durchschnitts und bemisst sich anteilsmässig an der Summe gemäss Absatz 3.
 
 <sup>3</sup> Die Summe der auszurichtenden Beiträge beträgt 20% der Summe der gemäss den §§ 11-14 berechneten Abgeltungen. Die für diese Abgeltungen auszurichtenden Beiträge werden anteilsmässig vermindert.
 
-bis [^art_15-1]
+## 4 Kompensationsleistung
 
-[^art_15-1]: Ergänzung vom 10. Februar 2011 (GS 37.509), in Kraft seit 1. August 2011.
-
-## C . Kompensationsleistung
-
-### § 15a[^art_15a-1] Leistung der Einwohnergemeinden <a id="art-15a"></a>
+### § 15a Leistung der Einwohnergemeinden <a id="art-15a"></a>
 
 <sup>1</sup> Zur Kompensation von Aufgabenverschiebungen leisten die Einwohnergemeinden dem Kanton
 
-a. im Jahr 2011 5'586'250 Fr.,
+- a. im Jahr 2011 5'586'250 Fr.,
+- b. im Jahr 2012 13'407'000 Fr.,
+- c. in den folgenden Jahren je 7'550'000 Franken.
 
-b. in den folgenden Jahren je 13'407'000 Fr.
+<sup>1<sup>bis</sup></sup> Zur Korrektur der Kompensationszahlungen 2011 und 2012 erstattet der Kanton den Einwohnergemeinden insgesamt 6'300'000 Franken zurück.
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
-[^art_15a-1]: Ergänzung vom 10. Februar 2011 (GS 37.509), in Kraft seit 1. August 2011.
-
-## D. Schlussbestimmungen
+## 5 Schlussbestimmungen
 
 ### § 16 Änderung des Gesetzes über den öffentlichen Verkehr <a id="art-16"></a>
 
-Das Gesetz vom 18. April 1985[^art_16-1] zur Förderung des öffentlichen Verkehrs wird wie folgt geändert: ...[^art_16-2]
+<sup>1</sup> Das Gesetz vom 18. April 1985[^art_16-1] zur Förderung des öffentlichen Verkehrs wird wie folgt geändert: ...[^art_16-2]
 
 [^art_16-1]: GS 29.89, SGS 480
 [^art_16-2]: GS 36.1180
 
 ### § 17 Änderung des Ergänzungsleistungsgesetzes <a id="art-17"></a>
 
-Das Ergänzungsleistungsgesetz vom 15. Februar 1973[^art_17-1] zur AHV und zur IV wird wie folgt geändert: ...[^art_17-2]
+<sup>1</sup> Das Ergänzungsleistungsgesetz vom 15. Februar 1973[^art_17-1] zur AHV und zur IV wird wie folgt geändert: ...[^art_17-2]
 
 [^art_17-1]: GS 25.130, SGS 833
 [^art_17-2]: GS 36.1180
 
 ### § 18 Änderung des Sozialhilfegesetzes <a id="art-18"></a>
 
-Das Gesetz vom 21. Juni 2001[^art_18-1] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...[^art_18-2] 6
+<sup>1</sup> Das Gesetz vom 21. Juni 2001[^art_18-1] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...[^art_18-2]
 
 [^art_18-1]: GS 34.143, SGS 850
 [^art_18-2]: GS 36.1180
 
 ### § 19 Aufhebung bisherigen Rechts <a id="art-19"></a>
 
-Das Finanzausgleichsgesetz vom 5. Juni 2003[^art_19-1] wird aufgehoben.
+<sup>1</sup> Das Finanzausgleichsgesetz vom 5. Juni 2003[^art_19-1] wird aufgehoben.
 
 [^art_19-1]: GS 34.1130, SGS 185
 
 ### § 20 Inkrafttreten <a id="art-20"></a>
 
-Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
 
-## Vademekum
+Fundstelle: GS 36.1176
 
-## Erlasstitel Finanzausgleichsgesetz (FAG)
+## Anhänge
 
-SGS-Nr. 185
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/472)
 
-GS-Nr. 36.1176
+## Änderungstabelle - Nach Beschlussdatum
 
-Erlassdatum 25. Juni 2009
-
-In Kraft seit 1. Januar 2010
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 17.11.2011 | 37.816 | 01.01.2012 |
-| 10.02.2011 | 37.505 | 01.08.2011 | wg. Übernahme Sek-schulbauten |
-
-<sup>2</sup> GS 29.276, SGS 100
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 25.06.2009 | 01.01.2010 | Erlass | Erstfassung | GS 36.1176 |
+| 10.02.2011 | 01.08.2011 | Titel 4 | eingefügt | GS 37.509 |
+| 10.02.2011 | 01.08.2011 | § 15a | eingefügt | GS 37.509 |
+| 17.11.2011 | 01.01.2012 | § 5 Abs. 2 | eingefügt | GS 37.816 |
+| 17.11.2011 | 01.01.2012 | § 6 Abs. 3 | eingefügt | GS 37.816 |
+| 08.03.2012 | 01.01.2013 | § 15a Abs. 1, Bst. b. | geändert | wg. GS 37.893 |
+| 30.05.2013 | 01.01.2013 | § 15a Abs. 1, Bst. c. | geändert | GS 38.228 |
+| 30.05.2013 | 01.01.2013 | § 15a Abs. 1<sup>bis</sup> | eingefügt | GS 38.228 |
