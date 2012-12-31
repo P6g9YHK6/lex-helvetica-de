@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [125.1](125.1%20Gesetz%20%C3%BCber%20Referendum%20und%20Initiative%20%28RIG%29.md) | Gesetz über Referendum und Initiative | RIG | 1999-07-01 | 2010-09-01 |
+| [125.1](125.1%20Gesetz%20%C3%BCber%20Referendum%20und%20Initiative%20%28RIG%29.md) | Gesetz über Referendum und Initiative | RIG | 1999-07-01 | 2013-01-01 |
 | [125.3](125.3%20Gesetz%20%C3%BCber%20Wahlen%20und%20Abstimmungen%20%28WAG%29.md) | Gesetz über Wahlen und Abstimmungen | WAG | 2003-07-01 | 2010-01-01 |
 | [125.31](125.31%20Verordnung%20%C3%BCber%20das%20stehende%20Stimmregister.md) | Verordnung über das stehende Stimmregister |  | 2011-01-11 | 2011-01-11 |
 | [125.31](125.31%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Urnenabstimmungen%20%282003%29.md) | Vollzugsverordnung zum Gesetz über die Urnenabstimmungen |  | 2003-07-01 | 2011-03-01 |
