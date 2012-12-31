@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [381.1](381.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2006-01-01 | 2013-01-01 |
+| [381.11](381.11%20Verordnung%20%C3%BCber%20gemischte%20Einrichtungen%20%28VGE%29.md) | Verordnung über gemischte Einrichtungen | VGE | 2013-01-01 | 2013-01-01 |
 | [381.12](381.12%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Asylsuchenden.md) | Verordnung über die Aufnahme von Asylsuchenden |  | 2005-06-01 | 2011-01-11 |
 | [381.18](381.18%20Verordnung%20%C3%BCber%20private%20Betagten-%20und%20Pflegeheime.md) | Verordnung über private Betagten- und Pflegeheime |  | 2004-04-01 | 2004-04-01 |
 | [381.181](381.181%20Regierungsbeschluss%20%C3%BCber%20die%20Pflegeheimliste.md) | Regierungsbeschluss über die Pflegeheimliste |  | 2005-09-01 | 2012-01-01 |
