@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.121](811.121%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20Berufe%20des%20Gesundheitswesens%20%28GesBV%29.md) | Verordnung des Regierungsrates über Berufe des Gesundheitswesens | GesBV | 2005-06-25 | 2009-10-01 |
+| [811.121](811.121%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20Berufe%20des%20Gesundheitswesens%20%28GesBV%29.md) | Verordnung des Regierungsrates über Berufe des Gesundheitswesens | GesBV | 2005-06-25 | 2013-01-01 |
