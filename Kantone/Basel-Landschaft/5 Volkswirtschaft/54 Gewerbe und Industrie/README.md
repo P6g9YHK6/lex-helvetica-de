@@ -22,7 +22,7 @@
 | [543.4](543.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6%20%28IVLW%29.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten | IVLW | 2006-07-01 | 2006-07-01 |
 | [544](544%20Gesetz%20%C3%BCber%20Spielautomaten%2C%20Spiellokale%20und%20Spielbanken.md) | Gesetz über Spielautomaten, Spiellokale und Spielbanken |  | 2001-01-01 | 2007-01-01 |
 | [544.11](544.11%20Verordnung%20%C3%BCber%20Spielautomaten.md) | Verordnung über Spielautomaten |  | 2004-04-01 | 2004-04-01 |
-| [545](545%20Filmgesetz.md) | Filmgesetz |  | 1980-07-01 | 2007-01-01 |
+| [545](545%20Gesetz%20betreffend%20%C3%B6ffentliche%20Filmvorf%C3%BChrungen%20und%20Abgabe%20von%20elektronischen%20Tr%C3%A4germedien.md) | Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien |  | 1980-07-01 | 2013-01-01 |
 | [545.11](545.11%20Regierungsratsverordnung%20zum%20Filmgesetz.md) | Regierungsratsverordnung zum Filmgesetz |  | 1980-09-01 | 1980-09-01 |
 | [546.111](546.111%20Reglement%20%C3%BCber%20die%20Kennzeichnung%20der%20Taxis.md) | Reglement über die Kennzeichnung der Taxis |  | 1976-04-01 | 1976-04-01 |
 | [546.112](546.112%20Taxi-Tarifordnung.md) | Taxi-Tarifordnung |  | 2001-09-01 | 2009-01-01 |
