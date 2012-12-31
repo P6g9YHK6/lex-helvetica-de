@@ -3,7 +3,7 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2012-11-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 409 Verordnung über die Sonderschulung 
 
-## vom 11. Dezember 2007* (Stand 1. November 2012)
+## vom 11. Dezember 2007* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_november_20-1],[^vom_11_dezember_2007_stand_1_november_20-2] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_januar_2013-1],[^vom_11_dezember_2007_stand_1_januar_2013-2] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_november_20-1]: SRL Nr. 400a
-[^vom_11_dezember_2007_stand_1_november_20-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
+[^vom_11_dezember_2007_stand_1_januar_2013-1]: SRL Nr. 400a
+[^vom_11_dezember_2007_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -120,13 +120,14 @@ Präventive Massnahmen Zur Vermeidung oder Aufschiebung einer Sonderschulung kan
 
 <sup>1</sup> Heilpädagogische Früherziehung dient der Frühförderung von Kindern mit einer bestehenden oder drohenden Behinderung von Geburt bis zum Eintritt in den Kindergarten beziehungsweise die Basisstufe. Zur Förderung und Unterstützung sinnesbehinderter Kinder bestehen spezialisierte Angebote.[^art_15-1]
 
-<sup>2</sup> Die Dienststelle Volksschulbildung fördert und koordiniert die heilpädagogische Früherziehung innerhalb des Kantons, bearbeitet die auf kantonaler Ebene anfallenden Aufgaben und schliesst mit privaten Anbieterinnen Leistungsvereinbarungen ab.
+<sup>2</sup> Die Dienststelle Volksschulbildung ist zuständig für die heilpädagogische Früherziehung. Sie bearbeitet die auf kantonaler Ebene anfallenden Aufgaben.[^art_15-2]
 
 <sup>3</sup> Die heilpädagogischen Früherzieherinnen und -erzieher a. klären Behinderungen und Entwicklungsverzögerungen von Kindern ab und führen heilpädagogische Frühförderung durch, b. beraten Erziehungsberechtigte, schulische Bezugspersonen und andere Fachpersonen, c. leisten Präventionsarbeit, 5
 
 d. betreiben Öffentlichkeitsarbeit mit dem Ziel, eine bedarfsgerechte und chancengleiche heilpädagogische Förderung zu ermöglichen, e. arbeiten mit den Schuldiensten der Gemeinden, mit den Kinderärztinnen und -ärzten, den Lehrpersonen und weiteren Fachpersonen zusammen.
 
 [^art_15-1]: Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012 (G 2012 231). 
+[^art_15-2]: Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 231).
 
 ## III. Die Luzerner Sonderschulen
 
@@ -193,7 +194,7 @@ d. betreiben Öffentlichkeitsarbeit mit dem Ziel, eine bedarfsgerechte und chanc
 
 ## V. Rahmenbedingungen bei separativer Sonderschulung 
 
-### 620
+### 621
 
 #### § 22 Klassenbestände <a id="art-22"></a>
 
@@ -203,7 +204,7 @@ d. betreiben Öffentlichkeitsarbeit mit dem Ziel, eine bedarfsgerechte und chanc
 
 <sup>3</sup> Liegen besondere Verhältnisse vor, kann die Dienststelle Volksschulbildung Ausnahmen bewilligen.
 
-### 826
+### 827
 
 #### § 23 Verfügbare Lektionen <a id="art-23"></a>
 
