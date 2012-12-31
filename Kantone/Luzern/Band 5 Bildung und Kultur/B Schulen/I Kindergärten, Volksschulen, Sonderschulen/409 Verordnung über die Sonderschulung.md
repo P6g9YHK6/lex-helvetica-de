@@ -3,7 +3,7 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2012-11-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 409 Verordnung über die Sonderschulung 
 
-## vom 11. Dezember 2007* (Stand 1. November 2012)
+## vom 11. Dezember 2007* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_november_20-1],[^vom_11_dezember_2007_stand_1_november_20-2] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_januar_2013-1],[^vom_11_dezember_2007_stand_1_januar_2013-2] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_november_20-1]: SRL Nr. 400a
-[^vom_11_dezember_2007_stand_1_november_20-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
+[^vom_11_dezember_2007_stand_1_januar_2013-1]: SRL Nr. 400a
+[^vom_11_dezember_2007_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -190,7 +190,7 @@ Durchführung der Abklärung
 
 ## V. Rahmenbedingungen bei separativer Sonderschulung 
 
-### 6 5 4 5 620 10 8
+### 6 5 4 5 621 10 8
 
 #### § 22 <a id="art-22"></a>
 
@@ -210,26 +210,26 @@ Klassenbestände
 
 c. bei geistiger Behinderung, bei schwerer mehrfacher Behinderung
 
-- Kindergarten 13<sup>23</sup>
+- Kindergarten 13<sup>24</sup>
 - Unterstufe / Mittelstufe 13,7
 - Oberstufe / Werkstufe 14,6
 
 d. bei Körperbehinderung
 
-- Kindergarten 8,1<sup>24</sup>
+- Kindergarten 8,1<sup>25</sup>
 - Unterstufe / Mittelstufe 8,8
 - Oberstufe / Werkstufe 10,2
 
-e. bei Sinnesbehinderung<sup>25</sup>
+e. bei Sinnesbehinderung<sup>26</sup>
 
-- Kindergarten 8<sup>26</sup>
+- Kindergarten 8<sup>27</sup>
 - Unterstufe / Mittelstufe 8,3
 - Oberstufe / Werkstufe 9,2
 
 f. bei Sprachbehinderung
 
-- Basisstufe 6,3<sup>27</sup>
-- Mittelstufe 6,7<sup>28</sup>
+- Basisstufe 6,3<sup>28</sup>
+- Mittelstufe 6,7<sup>29</sup>
 
 g. bei Verhaltensbehinderung
 
@@ -238,9 +238,7 @@ g. bei Verhaltensbehinderung
 
 <sup>2</sup> In den Lektionen gemäss Absatz 1 sind die Pensen der Fachlehrpersonen für zusätzliche unterrichtsbezogene, pädagogische und pädagogisch-therapeutische Massnahmen, die Pensen der Klassenassistenzen, der Praktikantinnen und Praktikanten sowie die Betreuung während des Mittagessens durch Lehrpersonen inbegriffen. Für die Lernenden, die während des Mittagessens nicht durch Lehrpersonen betreut werden, werden pro Lernende und Lernenden 5 Prozent der maximal zur Verfügung stehenden Lektionen abgezogen.
 
-<sup>3</sup> Die Klassenlehrpersonen und die Fachlehrpersonen werden zu 100 Prozent, die Klassenassistenzen zu 50 Prozent und die Praktikantinnen und Praktikanten zu 25 Prozent gerechnet.<sup>29</sup>
-
-<sup>23</sup> <sup>Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012</sup> (G 2012 231).
+<sup>3</sup> Die Klassenlehrpersonen und die Fachlehrpersonen werden zu 100 Prozent, die Klassenassistenzen zu 50 Prozent und die Praktikantinnen und Praktikanten zu 25 Prozent gerechnet.<sup>30</sup>
 
 <sup>24</sup> <sup>Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012</sup> (G 2012 231).
 
@@ -253,6 +251,8 @@ g. bei Verhaltensbehinderung
 <sup>28</sup> <sup>Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012</sup> (G 2012 231).
 
 <sup>29</sup> <sup>Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012</sup> (G 2012 231).
+
+<sup>30</sup> <sup>Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012</sup> (G 2012 231).
 
 <sup>4</sup> Die zuständige Schulleitung kann für die einzelnen Klassen die Pensen unter der Bedingung reduzieren oder erhöhen, dass die Lehrpensen innerhalb der Institution im Durchschnitt eingehalten werden.
 
