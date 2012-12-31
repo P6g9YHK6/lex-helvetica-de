@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [172.010.311](172.010.311%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Geistiges%20Eigentum%20%28IGE-OV%29.md) | Verordnung vom 25. Oktober 1995 über die Organisation des Eidgenössischen Instituts für Geistiges Eigentum (IGE-OV) | IGE-OV | 1996-01-01 | 2010-10-01 ([AS 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.321](172.010.321%20Verordnung%20%C3%BCber%20das%20Statut%20des%20Personals%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Geistiges%E2%80%A6%20%28IGE-PersV%29.md) | Verordnung vom 30. September 1996 über das Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum (IGE-PersV) | IGE-PersV | 1997-01-01 | 2010-10-01 ([AS 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.331](172.010.331%20Verordnung%20%C3%BCber%20den%20Lufttransportdienst%20des%20Bundes%20%28V-LTDB%29.md) | Verordnung vom 24. Juni 2009 über den Lufttransportdienst des Bundes (V-LTDB) | V-LTDB | 2010-01-01 | 2010-05-01 ([AS 2010 1571](https://fedlex.data.admin.ch/eli/oc/2010/225)) |
+| [172.010.441](172.010.441%20Verordnung%20%C3%BCber%20die%20elektronische%20Gesch%C3%A4ftsverwaltung%20in%20der%20Bundesverwaltung%20%28GEVER-Verordnung%29.md) | Verordnung vom 30. November 2012 über die elektronische Geschäftsverwaltung in der Bundesverwaltung (GEVER-Verordnung) |  | 2013-01-01 | 2013-01-01 ([AS 2012 6669](https://fedlex.data.admin.ch/eli/oc/2012/808)) |
 | [172.010.442](172.010.442%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%2C%20die%20bei%20der%20Nutzung%20der%20elektronischen%E2%80%A6.md) | Verordnung über die Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes anfallen |  | 2012-04-01 | 2012-04-01 ([AS 2012 947](https://fedlex.data.admin.ch/eli/oc/2012/160)) |
 | [172.010.58](172.010.58%20Verordnung%20%C3%BCber%20die%20Informatik%20und%20Telekommunikation%E2%80%A6%20%28Bundesinformatikverordnung%2C%20BinfV%29.md) | Verordnung vom 9. Dezember 2011 über die Informatik und Telekommunikation in der Bundesverwaltung (Bundesinformatikverordnung, BinfV) | BinfV | 2012-01-01 | 2012-01-01 ([AS 2011 6093](https://fedlex.data.admin.ch/eli/oc/2011/844)) |
 | [172.018](172.018%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Umweltprogrammen%20und%20-projekten%20von%20globaler%20Bedeutung%E2%80%A6.md) | Verordnung vom 14. August 1991 über die Durchführung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern |  | 1991-08-15 | 1999-07-01 ([AS 2000 187](https://fedlex.data.admin.ch/eli/oc/2000/34)) |
