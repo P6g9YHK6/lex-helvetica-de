@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -11,11 +11,9 @@
 | [143.1](143.1%20Personalgesetz%20%28PersG%29.md) | Personalgesetz | PersG | 2012-01-01 | 2012-01-31 |
 | [143.11](143.11%20Personalverordnung%20%28PersV%29.md) | Personalverordnung | PersV | 2013-01-01 | 2013-01-01 |
 | [143.2](143.2%20Besoldungsverordnung%20%28BesV%29.md) | Besoldungsverordnung | BesV | 2005-07-01 | 2012-06-01 |
-| [143.20](143.20%20Verordnung%20%C3%BCber%20den%20Staatsdienst.md) | Verordnung über den Staatsdienst |  | 2005-07-01 | 2012-06-01 |
 | [143.21](143.21%20Grossratsbeschluss%20%C3%BCber%20die%20Besoldung%20der%20Magistratspersonen.md) | Grossratsbeschluss über die Besoldung der Magistratspersonen |  | 1989-01-01 | 1989-01-01 |
 | [143.23](143.23%20Regierungsbeschluss%20%C3%BCber%20die%20Besoldungsans%C3%A4tze%20f%C3%BCr%20das%20Staatspersonal%20im%20Jahr%202012.md) | Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal im Jahr 2012 |  | 2006-01-01 | 2012-01-01 |
 | [143.4](143.4%20Erg%C3%A4nzende%20Verordnung%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Mittelschul-Lehrpersonen%20%28EVA-MS%29.md) | Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen | EVA-MS | 2005-08-01 | 2012-06-01 |
-| [143.6](143.6%20Spesenverordnung.md) | Spesenverordnung |  | 2005-01-01 | 2012-06-01 |
 | [143.7](143.7%20Verordnung%20%C3%BCber%20die%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal%20%28VVK%29.md) | Verordnung über die Versicherungskasse für das Staatspersonal | VVK | 2003-01-01 | 2012-01-01 |
 | [143.70](143.70%20Reglement%20%C3%BCber%20die%20Teilliquidation%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Reglement über die Teilliquidation der Versicherungskasse für das Staatspersonal |  | 2012-07-01 | 2012-07-01 |
 | [143.71](143.71%20Verordnung%20%C3%BCber%20die%20Teuerungszulagen%20an%20Rentenbez%C3%BCger%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Verordnung über die Teuerungszulagen an Rentenbezüger der Versicherungskasse für das Staatspersonal |  | 1994-01-01 | 1994-01-01 |
