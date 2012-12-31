@@ -4,7 +4,7 @@ nr: "322"
 title: "Verordnung über die Jugendstrafrechtspflege"
 short: "JStV"
 link: "https://www.lexfind.ch/fe/de/tol/22826"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -254,7 +254,7 @@ b. beraten, begleiten und betreuen die oder den Jugendlichen und weitere Persone
 
 c. führen Interventionen zur Senkung des Rückfallrisikos bei jugendlichen Straftätern durch,
 
-d. führen die Aufsicht im Sinne von Art. 12 JStG[^art_16-2], die persönliche Betreuung im Sinne von Art. 13 JStG[^art_16-3] und die Bewährungshilfe im Sinne von Art. 29 Abs. 3  und Art. 35 Abs. 2 JStG[^art_16-4], e. planen den Vollzug der Schutzmassnahmen sowie der vorsorglichen Schutzmassnahmen im Sinne von Art. 5 JStG[^art_16-5] und überwachen ihn, soweit nicht die Jugendanwältinnen oder die Jugendanwälte zuständig sind.
+d. führen die Aufsicht im Sinne von Art. 12 JStG[^art_16-2], die persönliche Betreuung im Sinne von Art. 13 JStG[^art_16-3] und die Bewährungshilfe im Sinne von Art. 29 Abs. 3  und Art. 35 Abs. 2 JStG[^art_16-4], e. planen den Vollzug der Schutzmassnahmen sowie der vorsorglichen Schutzmassnahmen im Sinne von Art. 5 JStG[^art_16-5] und überwachen ihn, soweit nicht die Jugendanwältinnen oder die Jugendanwälte zuständig sind.
 
 <sup>2</sup> Sie erfüllen die weiteren ihnen von der Leitenden Jugendanwältin oder dem Leitenden Jugendanwalt oder der Oberjugendanwaltschaft übertragenen Aufgaben.[^art_16-6]
 
@@ -358,9 +358,10 @@ Die Oberjugendanwaltschaft regelt die Organisation sowie die Vorlagepflicht und 
 
 ##### § 24. <a id="art-24"></a>
 
-Behörden des Zivilrechts im Sinne von Art. 20 JStG[^art_24-1] sind die Vormundschaftsbehörden.
+Behörden des Zivilrechts im Sinne von Art. 20 JStG[^art_24-1] sind die Kindes- und Erwachsenenschutzbehörden[^art_24-2].
 
 [^art_24-1]: SR 311.1.
+[^art_24-2]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 602; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
 
 #### Organe der Jugendhilfe
 
@@ -393,9 +394,10 @@ Behörden des Zivilrechts im Sinne von Art. 20 JStG[^art_24-1] sind die Vormunds
 
 #### § 28. <a id="art-28"></a>
 
-Liegen bei Taten vor dem vollendeten 10. Altersjahr im Sinne von Art. 4 JStG[^art_28-1] Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, benachrichtigt die Jugendanwaltschaft oder die Polizei direkt die zuständige Vormundschaftsbehörde unter Beilage der Akten.
+Liegen bei Taten vor dem vollendeten 10. Altersjahr im Sinne von Art. 4 JStG[^art_28-1] Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, benachrichtigt die Jugendanwaltschaft oder die Polizei direkt die zuständige Kindes- und Erwachsenenschutzbehörde[^art_28-2] unter Beilage der Akten.
 
 [^art_28-1]: SR 311.1.
+[^art_28-2]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 602; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
 
 #### Übertretungen im Strassenverkehr vor dem vollendeten
 
