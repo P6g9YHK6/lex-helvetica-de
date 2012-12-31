@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [310](310%20Finanzhaushaltsgesetz%20%28FHG%29.md) | Finanzhaushaltsgesetz | FHG | 2006-01-01 | 2012-01-01 |
+| [310](310%20Finanzhaushaltsgesetz%20%28FHG%29.md) | Finanzhaushaltsgesetz | FHG | 2006-01-01 | 2013-01-01 |
 | [310.1](310.1%20Dekret%20zum%20Finanzhaushaltsgesetz.md) | Dekret zum Finanzhaushaltsgesetz |  | 1997-10-01 | 2012-01-01 |
 | [310.11](310.11%20Verordnung%20zum%20Finanzhaushaltsgesetz%20%28Vo%20FHG%29.md) | Verordnung zum Finanzhaushaltsgesetz | Vo FHG | 1997-01-01 | 2010-10-01 |
 | [310.13](310.13%20Verordnung%20zur%20Steuerung%20der%20Finanzstruktur.md) | Verordnung zur Steuerung der Finanzstruktur |  | 2009-04-01 | 2009-04-01 |
