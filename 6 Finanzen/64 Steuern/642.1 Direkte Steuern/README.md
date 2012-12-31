@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [642.110.8](642.110.8%20Verordnung%20%C3%BCber%20die%20Besteuerung%20von%20nat%C3%BCrlichen%20Personen%20im%20Ausland%20mit%20einem%20Arbeitsverh%C3%A4ltnis%E2%80%A6.md) | Verordnung vom 20. Oktober 1993 über die Besteuerung von natürlichen Personen im Ausland mit einem Arbeitsverhältnis zum Bund oder zu einer andern öffentlichrechtlichen Körperschaft oder Anstalt des Inlandes |  | 1995-01-01 | 2002-01-01 ([AS 2002 207](https://fedlex.data.admin.ch/eli/oc/2002/40)) |
 | [642.113](642.113%20Verordnung%20%C3%BCber%20die%20Errichtung%20des%20Nachlassinventars%20f%C3%BCr%20die%20direkte%20Bundessteuer%20%28InvV%29.md) | Verordnung vom 16. November 1994 über die Errichtung des Nachlassinventars für die direkte Bundessteuer (InvV) | InvV | 1995-01-01 | 1995-01-01 ([AS 1994 2997](https://fedlex.data.admin.ch/eli/oc/1994/2997_2997_2997)) |
 | [642.114](642.114%20Verordnung%20%C3%BCber%20die%20Besteuerung%20der%20Liquidationsgewinne%20bei%20definitiver%20Aufgabe%E2%80%A6%20%28LGBV%29.md) | Verordnung vom 17. Februar 2010 über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbstständigen Erwerbstätigkeit (LGBV) | LGBV | 2011-01-01 | 2011-01-01 ([AS 2010 717](https://fedlex.data.admin.ch/eli/oc/2010/111)) |
+| [642.115.325.1](642.115.325.1%20Verordnung%20%C3%BCber%20die%20Bescheinigungspflichten%20bei%E2%80%A6%20%28Mitarbeiterbeteiligungsverordnung%2C%20MBV%29.md) | Verordnung vom 27. Juni 2012 über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen (Mitarbeiterbeteiligungsverordnung, MBV) | MBV | 2013-01-01 | 2013-01-01 ([AS 2012 3847](https://fedlex.data.admin.ch/eli/oc/2012/449)) |
 | [642.116](642.116%20Verordnung%20%C3%BCber%20den%20Abzug%20der%20Kosten%20von%20Liegenschaften%E2%80%A6%20%28Liegenschaftskostenverordnung%29.md) | Verordnung vom 24. August 1992 über den Abzug der Kosten von Liegenschaften des Privatvermögens bei der direkten Bundessteuer (Liegenschaftskostenverordnung) |  | 1995-01-01 | 2010-01-01 ([AS 2009 1517](https://fedlex.data.admin.ch/eli/oc/2009/219)) |
 | [642.116.1](642.116.1%20Verordnung%20%C3%BCber%20die%20Massnahmen%20zur%20rationellen%20Energieverwendung%20und%20zur%20Nutzung%20erneuerbarer%E2%80%A6.md) | Verordnung vom 24. August 1992 über die Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien |  | 1995-01-01 | 1995-01-01 ([AS 1992 1795](https://fedlex.data.admin.ch/eli/oc/1992/1795_1795_1793)) |
 | [642.116.2](642.116.2%20Verordnung%20der%20ESTV%20%C3%BCber%20die%20abziehbaren%20Kosten%20von%20Liegenschaften%E2%80%A6%20%28ESTV-Liegenschaftskostenverordnung%29.md) | Verordnung der ESTV vom 24. August 1992 über die abziehbaren Kosten von Liegenschaften des Privatvermögens bei der direkten Bundessteuer (ESTV-Liegenschaftskostenverordnung) |  | 1995-01-01 | 2010-01-01 ([AS 2009 1519](https://fedlex.data.admin.ch/eli/oc/2009/220)) |
