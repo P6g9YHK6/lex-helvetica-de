@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [952.0](952.0%20Bundesgesetz%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankengesetz%2C%20BankG%29.md) | Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG) | BankG | 1935-03-01 | 2012-03-01 ([AS 2012 811](https://fedlex.data.admin.ch/eli/oc/2012/126)) |
+| [952.0](952.0%20Bundesgesetz%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankengesetz%2C%20BankG%29.md) | Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG) | BankG | 1935-03-01 | 2013-01-01 ([AS 2012 6679](https://fedlex.data.admin.ch/eli/oc/2012/810)) |
 | [952.02](952.02%20Verordnung%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankenverordnung%2C%20BankV%29.md) | Verordnung vom 17. Mai 1972 über die Banken und Sparkassen (Bankenverordnung, BankV) | BankV | 1972-07-01 | 2011-09-01 ([AS 2011 3931](https://fedlex.data.admin.ch/eli/oc/2011/560)) |
 | [952.03](952.03%20Verordnung%20%C3%BCber%20die%20Eigenmittel%20und%20Risikoverteilung%20f%C3%BCr%20Banken%E2%80%A6%20%28Eigenmittelverordnung%2C%20ERV%29.md) | Verordnung über die Eigenmittel und Risikoverteilung für Banken und Effektenhändler (Eigenmittelverordnung, ERV) | ERV | 2013-01-01 | 2013-01-01 ([AS 2012 5441](https://fedlex.data.admin.ch/eli/oc/2012/629)) |
 | [952.05](952.05%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%20%C3%BCber%20die%20Insolvenz%20von%20Banken%E2%80%A6.md) | Verordnung der Eidgenössischen Finanzmarktaufsicht über die Insolvenz von Banken und Effektenhändlern (Bankeninsolvenzverordnung-FINMA, BIV-FINMA) | BIV-FINMA | 2012-11-01 | 2012-11-06 ([AS 2012 5899](https://fedlex.data.admin.ch/eli/oc/2012/692)) |
