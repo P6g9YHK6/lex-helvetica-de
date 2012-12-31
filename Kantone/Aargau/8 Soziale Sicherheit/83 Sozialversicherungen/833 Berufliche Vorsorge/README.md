@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [833.311](833.311%20Verordnung%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Verordnung über die berufliche Vorsorge |  | 2005-09-01 | 2012-01-01 |
+| [833.311](833.311%20Verordnung%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Verordnung über die berufliche Vorsorge |  | 2005-09-01 | 2013-01-01 |
