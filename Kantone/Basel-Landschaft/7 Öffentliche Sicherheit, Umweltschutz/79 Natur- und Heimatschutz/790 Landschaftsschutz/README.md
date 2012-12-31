@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 120](https://img.shields.io/badge/Erlasse-120-A3261F)
+![Erlasse: 121](https://img.shields.io/badge/Erlasse-121-A3261F)
 
 ## Erlasse
 
@@ -126,5 +126,6 @@
 | [790.514](790.514%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSchlossberg%C2%BB%2C%20Burg.md) | Verordnung über das Naturschutzgebiet «Schlossberg», Burg |  | 2013-01-01 | 2013-01-01 |
 | [790.515](790.515%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBl%C3%BCttenench%C3%B6pfli-Chaselboden%C2%BB%2C%20Burg.md) | Verordnung über das Naturschutzgebiet «Blüttenenchöpfli-Chaselboden», Burg |  | 2013-01-01 | 2013-01-01 |
 | [790.516](790.516%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBilsteinflue-N%C3%BCnbrunnen%C2%BB%2C%20Langenbruck%20und%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Bilsteinflue-Nünbrunnen», Langenbruck und Waldenburg |  | 2013-01-01 | 2013-01-01 |
+| [790.517](790.517%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%A4rel%C3%B6cher%C2%BB%2C%20Laufen%20und%20R%C3%B6schenz.md) | Verordnung über das Naturschutzgebiet «Bärelöcher», Laufen und Röschenz |  | 2013-01-01 | 2013-01-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
