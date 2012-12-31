@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | [631.110](631.110%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20%28IFHV%29%20ab%202005.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Fachhochschulvereinbarung (IFHV) ab 2005 | IFHV | 2005-10-01 | 2005-10-01 |
 | [631.110.1](631.110.1%20Interkantonale%20Fachhochschulvereinbarung%20%28IFHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (IFHV) ab 2005 | IFHV | 2005-10-01 | 2005-10-01 |
-| [631.120](631.120%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Zentralschweizer%20Fachhochschul-Vereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Zentralschweizer Fachhochschul-Vereinbarung |  | 2000-01-01 | 2000-01-01 |
-| [631.120.1](631.120.1%20Zentralschweizer%20Fachhochschul-Vereinbarung.md) | Zentralschweizer Fachhochschul-Vereinbarung |  | 2001-01-01 | 2001-01-01 |
+| [631.120](631.120%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Zentralschweizer%20Fachhochschul-Vereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Zentralschweizer Fachhochschul-Vereinbarung |  | 2000-01-01 | 2013-01-01 |
+| [631.120.1](631.120.1%20Zentralschweizer%20Fachhochschul-Vereinbarung.md) | Zentralschweizer Fachhochschul-Vereinbarung |  | 2001-01-01 | 2013-01-01 |
 | [631.130](631.130%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20OST%20%E2%80%93%20Ostschweizer%20Fachhochschule.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die OST – Ostschweizer Fachhochschule |  | 2001-10-01 | 2001-10-01 |
 | [631.130.1](631.130.1%20Vereinbarung%20%C3%BCber%20die%20OST%20%E2%80%93%20Ostschweizer%20Fachhochschule.md) | Vereinbarung über die OST – Ostschweizer Fachhochschule |  | 2001-10-01 | 2001-10-01 |
 | [631.131](631.131%20Interkantonale%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%E2%80%A6%20%28Ingenieurschule%29.md) | Interkantonale Verordnung über die Entschädigungen an die Mitglieder des Technikumsrates und der Rekurskommission des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1974-08-19 | 1974-08-19 |
