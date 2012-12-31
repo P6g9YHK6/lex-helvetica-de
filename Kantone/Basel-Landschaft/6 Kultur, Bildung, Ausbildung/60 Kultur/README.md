@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [601.115](601.115%20Tarifordnung%20Arch%C3%A4ologie%20und%20Museum%20Basel-Landschaft.md) | Tarifordnung Archäologie und Museum Basel-Landschaft |  | 2011-07-01 | 2011-07-01 |
+| [601.115](601.115%20Tarifordnung%20Arch%C3%A4ologie%20und%20Museum%20Basel-Landschaft.md) | Tarifordnung Archäologie und Museum Basel-Landschaft |  | 2011-07-01 | 2013-01-01 |
 | [604.111](604.111%20Bibliotheksordnung%20der%20Kantonsbibliothek%20Baselland.md) | Bibliotheksordnung der Kantonsbibliothek Baselland |  | 2012-07-01 | 2012-07-01 |
