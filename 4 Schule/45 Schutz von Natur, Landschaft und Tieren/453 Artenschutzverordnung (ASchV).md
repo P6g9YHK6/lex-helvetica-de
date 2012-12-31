@@ -3,8 +3,8 @@ sr: "453"
 title: "Artenschutzverordnung vom 18. April 2007 (ASchV)"
 short: "ASchV"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20110301/de"
-version_date: "2011-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20130101/de"
+version_date: "2013-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "2007-04-18"
 in_force_since: "2007-07-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (ASchV)
 
-vom 18. April 2007 (Stand am 1. März 2011)
+vom 18. April 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 
@@ -45,9 +45,10 @@ verordnet:
 - f. Tieren, Pflanzen und Erzeugnissen, die leicht mit Tieren, Pflanzen und Erzeugnissen nach den Buchstaben a–d verwechselt werden können; und
 - g. Hybriden bis zur vierten Nachkommensgeneration (F4) von Tieren, die in den Anhängen I–III CITES aufgeführt sind.
 
-<sup>2</sup> Das Eidgenössische Volkswirtschaftsdepartement (EVD) erstellt eine Liste der Tiere, Pflanzen und Erzeugnisse nach Absatz 1.
+<sup>2</sup> Das Eidgenössische Departement des Innern (EDI)[^art_1-2] erstellt eine Liste der Tiere, Pflanzen und Erzeugnisse nach Absatz 1.
 
 [^art_1-1]: Ausdruck gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 553). Diese Änd. wurde im ganzen Erlass berücksichtigt. 
+[^art_1-2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen. 
 
 ### Art. 2 Ausnahmen vom Geltungsbereich <a id="art-2"></a>
 
@@ -56,15 +57,15 @@ verordnet:
 - a. die beteiligten Wissenschafterinnen und Wissenschafter sowie wissenschaftlichen Einrichtungen vom Bundesamt für Veterinärwesen (BVET) diesbezüglich anerkannt sind; und
 - b. die Exemplare mit einer von der zuständigen Behörde ausgegebenen Etikette versehen sind.
 
-<sup>2</sup> Das EVD legt fest, unter welchen Bedingungen Wissenschafterinnen und Wissenschaftern sowie wissenschaftlichen Einrichtungen im Sinne von Absatz 1 Buchstabe a als anerkannt gelten.
+<sup>2</sup> Das EDI legt fest, unter welchen Bedingungen Wissenschafterinnen und Wissenschaftern sowie wissenschaftlichen Einrichtungen im Sinne von Absatz 1 Buchstabe a als anerkannt gelten.
 
 ### Art. 3 Begriffe <a id="art-3"></a>
 
 <sup>1</sup> In dieser Verordnung bedeuten:
 
 - a. Pflanzenschutzdienst: Eidgenössischer Pflanzenschutzdienst (Art. 43 der Pflanzenschutzverordnung vom 28. Febr. 2001[^art_3-1];
-- b. CITES-Kontrolldienst: für die Kontrollen nach dem CITES zuständiges Kontrollorgan des BVET;
-- c. Fachkommission: die wissenschaftliche Behörde nach Artikel IX Absatz 1 Buchstabe b CITES; d. Schutzzentrum: vom BVET bestimmte Einrichtung, in der beschlagnahmte oder eingezogene lebende Tiere oder Pflanzen vorübergehend oder unbefristet untergebracht sind;
+- b. CITES-Kontrolldienst: für die Kontrollen nach dem CITES zuständiges Kontrollorgan des BVET; c. Fachkommission: die wissenschaftliche Behörde nach Artikel IX Absatz 1 Buchstabe b CITES;
+- d. Schutzzentrum: vom BVET bestimmte Einrichtung, in der beschlagnahmte oder eingezogene lebende Tiere oder Pflanzen vorübergehend oder unbefristet untergebracht sind;
 - e. anmeldepflichtige Person: Person nach Artikel 26 des Zollgesetzes vom 18. März 2005[^art_3-2];
 - f. Einfuhr: das Verbringen von Exemplaren in das schweizerische Staatsgebiet, einschliesslich der Zollausschlussgebiete (Samnaun und Sampuoir) und der Zollanschlussgebiete (Fürstentum Liechtenstein, Büsingen und Campione);
 - g. Durchfuhr: das Befördern von Exemplaren durch das Zollgebiet der Schweiz;
@@ -101,7 +102,7 @@ Wer Exemplare ein-, durch- oder ausführt, ist für die Vollständigkeit der not
 
 <sup>2</sup> Über lebendes Pflanzenmaterial, das nach den Bestimmungen des CITES künstlich vermehrt worden ist, einschliesslich Samen, ruhender Zwiebeln und Knollen, muss keine Bestandeskontrolle geführt werden.
 
-<sup>3</sup> Das BVET kann gewerbsmässige Handelsbetriebe nach Absatz 1, die häufig Exemplare ausführen, verpflichten:
+<sup>3</sup> Das BVET kann gewerbsmässige Handelsbetriebe nach Absatz 1, die häufig Ex-emplare ausführen, verpflichten:
 
 - a. sich beim BVET registrieren zu lassen; und
 - b. die Bestandeskontrolle in einem elektronischen Informationssystem zu führen und Ausfuhrbescheinigungen über dieses System zu beantragen.
@@ -122,13 +123,13 @@ Wer Exemplare ein-, durch- oder ausführt, ist für die Vollständigkeit der not
 
 <sup>1</sup> Eine Bewilligung des BVET ist erforderlich für:
 
-- a. die Ein-, Durch- und Ausfuhr von Exemplaren der in den Anhängen I–III CITES genannten Tierarten;
-- b. die Ein-, Durch- und Ausfuhr von Exemplaren der in Anhang I CITES genannten Pflanzenarten;
-- c. die Ausfuhr von Exemplaren der in den Anhängen II und III CITES genannten Pflanzenarten; d. die Ein-, Durch- und Ausfuhr von Exemplaren der Vogel- und Säugetierarten, die nach dem Jagdgesetz vom 20. Juni 1986 geschützt sind;
+- a. die Ein-, Durch- und Ausfuhr von Exemplaren der in den Anhängen I–III CITES genannten Tierarten; b. die Ein-, Durch- und Ausfuhr von Exemplaren der in Anhang I CITES genannten Pflanzenarten;
+- c. die Ausfuhr von Exemplaren der in den Anhängen II und III CITES genannten Pflanzenarten;
+- d. die Ein-, Durch- und Ausfuhr von Exemplaren der Vogel- und Säugetierarten, die nach dem Jagdgesetz vom 20. Juni 1986 geschützt sind;
 - e. die Einfuhr von lebenden Tieren der nicht domestizierten Arten von Säugetieren, Vögeln, Reptilien und Amphibien nach Artikel 1 Absatz 1 Buchstabe f; und
 - f. die Einfuhr von Fischen und Krebsen einschliesslich ihrer Eier, die nach Artikel 6 der Verordnung vom 24. November 1993[^art_8-1] zum Bundesgesetz über die Fischerei (VBGF) als landes- oder standortfremd gelten, soweit Artikel 8 VBGF keine Befreiung von der Bewilligungspflicht vorsieht.
 
-<sup>2</sup> Das EVD kann:
+<sup>2</sup> Das EDI kann:
 
 - a. für die Einfuhr von Exemplaren der in den Anhängen II und III CITES genannten Pflanzenarten eine Bewilligungspflicht vorsehen, sofern die Identifikation dieser Exemplare Schwierigkeiten im Vollzug verursacht;
 - b. für die Einfuhr von Exemplaren der in den Anhängen II und III CITES genannten Tierarten auf die Bewilligungspflicht verzichten, sofern die erforderlichen Kontrollen im Inland durchgeführt werden können.
@@ -143,7 +144,7 @@ Wer Exemplare ein-, durch- oder ausführt, ist für die Vollständigkeit der not
 - b. dass sie im Land des gewöhnlichen Aufenthalts des Eigentümers oder der Eigentümerin erworben worden sind; und
 - c. bei Arten nach Anhang II CITES, dass sie nicht in einem Land erworben worden sind, welches ein mögliches Ursprungsland dieser Art ist.
 
-<sup>2</sup> Das EVD kann auf Empfehlung der Konferenz der Vertragsparteien nach Artikel XI CITES festlegen, dass für bestimmte nicht lebende Exemplare keine Dokumente nach Artikel 7, keine Bewilligungen nach Artikel 8 oder keine Anmeldungen nach Artikel 22 erforderlich sind, wenn sie im Reiseverkehr zum privaten Gebrauch eingeführt werden. Es legt Höchstmengen fest.
+<sup>2</sup> Das EDI kann auf Empfehlung der Konferenz der Vertragsparteien nach Artikel XI CITES festlegen, dass für bestimmte nicht lebende Exemplare keine Dokumente nach Artikel 7, keine Bewilligungen nach Artikel 8 oder keine Anmeldungen nach Artikel 22 erforderlich sind, wenn sie im Reiseverkehr zum privaten Gebrauch eingeführt werden. Es legt Höchstmengen fest.
 
 ### Art. 10 Gesuche <a id="art-10"></a>
 
@@ -230,7 +231,7 @@ Das BVET bewilligt die Einfuhr jagdbarer Tiere, die zum Aussetzen bestimmt sind,
 
 <sup>2</sup> Die Behälter von Kaviar müssen mit einer nicht wieder verwendbaren Etikette versehen sein, die eine lückenlose Rückverfolgung des Kaviars ermöglicht.
 
-<sup>3</sup> Das EVD kann die Beschaffenheit der Etikette und die Aufschrift festlegen.
+<sup>3</sup> Das EDI kann die Beschaffenheit der Etikette und die Aufschrift festlegen.
 
 <sup>4</sup> Die lebensmittelrechtlichen Bestimmungen bleiben vorbehalten.
 
@@ -238,7 +239,7 @@ Das BVET bewilligt die Einfuhr jagdbarer Tiere, die zum Aussetzen bestimmt sind,
 
 ### Art. 21 Beschränkung oder Verbot der Einfuhr <a id="art-21"></a>
 
-<sup>1</sup> Das EVD kann die Einfuhr lebender Tiere auf bestimmte Altersklassen und auf bestimmte Jahreszeiten beschränken, sofern dies zur Erhaltung der Art beiträgt.
+<sup>1</sup> Das EDI kann die Einfuhr lebender Tiere auf bestimmte Altersklassen und auf bestimmte Jahreszeiten beschränken, sofern dies zur Erhaltung der Art beiträgt.
 
 <sup>2</sup> Es kann wegen nachgewiesener Verletzungen des CITES auf Empfehlung des ständigen Ausschusses des CITES hin vorübergehend die Einfuhr verbieten:
 
@@ -248,7 +249,7 @@ Das BVET bewilligt die Einfuhr jagdbarer Tiere, die zum Aussetzen bestimmt sind,
 
 ### Art. 22 Anmeldung bei der Zollstelle <a id="art-22"></a>
 
-<sup>1</sup> Wer Exemplare nach der Liste des EVD (Art. 1 Abs. 2) ein- oder ausführt, muss sie der Zollstelle anmelden.
+<sup>1</sup> Wer Exemplare nach der Liste des EDI (Art. 1 Abs. 2) ein- oder ausführt, muss sie der Zollstelle anmelden.
 
 <sup>2</sup> Mit der Anmeldung müssen der Zollstelle die notwendigen Dokumente nach Artikel 7 vorgelegt und in der Zollanmeldung vermerkt werden.
 
@@ -260,9 +261,9 @@ Das BVET bewilligt die Einfuhr jagdbarer Tiere, die zum Aussetzen bestimmt sind,
 
 ### Art. 22a[^art_22a-1] <a id="art-22a"></a>
 
-EVD
+EDI
 
-<sup>1</sup> Das EVD entscheidet über Änderungen der Anhänge I und II CITES sowie über die Einreichung, den Rückzug und die Änderung von Vorbehalten zu den Anhängen I und II CITES.
+<sup>1</sup> Das EDI entscheidet über Änderungen der Anhänge I und II CITES sowie über die Einreichung, den Rückzug und die Änderung von Vorbehalten zu den Anhängen I und II CITES.
 
 <sup>2</sup> Es entscheidet über Änderungen des Anhangs des Internationalen Übereinkommens vom 2. Dezember 1946 zur Regelung des Walfangs sowie über die Einreichung und den Rückzug von Einsprüchen zu den Änderungen.
 
@@ -320,11 +321,12 @@ Die kantonalen und örtlichen Polizeiorgane unterstützen das BVET und die Kontr
 <sup>1</sup> Die Kontrollen können umfassen:
 
 - a. eine Dokumentenkontrolle zur Überprüfung der vorgeschriebenen Dokumente, die eine Sendung begleiten, auf ihre formelle Gültigkeit;
-- b. eine Identitätskontrolle und eine physische Kontrolle zur Überprüfung der Übereinstimmung zwischen den vorgeschriebenen Dokumenten und den Exemplaren, aus denen eine Sendung zusammengesetzt ist; und
+- b. eine Identitätskontrolle und eine physische Kontrolle zur Überprüfung der Übereinstimmung zwischen den vorgeschriebenen Dokumenten und den Ex-emplaren, aus denen eine Sendung zusammengesetzt ist; und
 - c. im Zweifelsfall Probenahmen zur Identifikation von Exemplaren.
 
-<sup>2</sup> Das BVET kann für die Kosten der Identifikation: a. dem Importeur Rechnung stellen, wenn bei der Zollanmeldung oder in den Dokumenten falsche, unvollständige oder irreführende Angaben gemacht wurden; und
+<sup>2</sup> Das BVET kann für die Kosten der Identifikation:
 
+- a. dem Importeur Rechnung stellen, wenn bei der Zollanmeldung oder in den Dokumenten falsche, unvollständige oder irreführende Angaben gemacht wurden; und
 - b. von der anmeldepflichtigen Person die Hinterlegung einer Kaution fordern, wenn Verdacht auf unrichtige Bezeichnung der Tier- oder Pflanzenart besteht.
 
 ### Art. 28 Aufgaben der Zollstellen <a id="art-28"></a>
@@ -339,7 +341,7 @@ Die kantonalen und örtlichen Polizeiorgane unterstützen das BVET und die Kontr
 
 ### Art. 29 Kontrolle der Einfuhrsendungen <a id="art-29"></a>
 
-<sup>1</sup> Das EVD legt fest, bei welchen Tieren, Pflanzen und Erzeugnissen in jedem Fall eine Dokumenten- und Identitätskontrolle sowie eine physische Kontrolle durchgeführt werden müssen. In allen anderen Fällen führt das BVET oder ein von ihm beauftragtes Kontrollorgan eine Dokumentenkontrolle durch.
+<sup>1</sup> Das EDI legt fest, bei welchen Tieren, Pflanzen und Erzeugnissen in jedem Fall eine Dokumenten- und Identitätskontrolle sowie eine physische Kontrolle durchgeführt werden müssen. In allen anderen Fällen führt das BVET oder ein von ihm beauftragtes Kontrollorgan eine Dokumentenkontrolle durch.
 
 <sup>2</sup> Das BVET kann im Einzelfall anordnen, dass Exemplare von nicht lebenden Tieren der Anhänge II und III durch den CITES-Kontrolldienst nur stichprobenweise kontrolliert werden, wenn:
 
@@ -389,7 +391,8 @@ Die Kontrollorgane können Durchfuhrsendungen im Verdachtsfall und stichprobenwe
 
 <sup>2</sup> Sie verfügen eine der folgenden, den Verhältnissen angemessenen Massnahmen:
 
-- a. Beschlagnahme; b. Freigabe unter Vorbehalt;
+- a. Beschlagnahme;
+- b. Freigabe unter Vorbehalt;
 - c. Rückweisung; oder
 - d. Einziehung.
 
@@ -427,7 +430,7 @@ Die Kontrollorgane können, wenn Sendungen oder Dokumente unwesentlich vom vorsc
 <sup>3</sup> Soweit eingezogene Exemplare entsorgt werden müssen, sind die Bestimmungen der Verordnung vom 23. Juni 2004[^art_36-2] über die Entsorgung von tierischen Nebenprodukten zu berücksichtigen.
 
 [^art_36-1]: Eingefügt durch Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008 (AS 2008 4619). 
-[^art_36-2]: SR 916.441.22  
+[^art_36-2]: [AS 2004 3079, 2005 4199 Anhang 3 Ziff. II 9, 2006 5217 Anhang Ziff. 6, 2007 2711 Ziff. II 2, 2008 1189. AS 2011 2699 Anhang 8 Ziff. I]. Siehe heute: die V vom 25. Mai 2011 (SR 916.441.22). 
 
 ### Art. 37 Veräusserung <a id="art-37"></a>
 
