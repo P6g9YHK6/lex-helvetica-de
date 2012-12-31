@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [720.000](720.000%20Steuergesetz%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden.md) | Steuergesetz für den Kanton Graubünden |  | 2006-01-01 | 2011-12-01 ([GR 2011-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2377/pdf_file)) |
+| [720.000](720.000%20Steuergesetz%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden.md) | Steuergesetz für den Kanton Graubünden |  | 2006-01-01 | 2013-01-01 ([GR 2012-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2677/pdf_file)) |
 | [720.015](720.015%20Ausf%C3%BChrungsbestimmungen%20zur%20Steuergesetzgebung%20%28ABzStG%29.md) | Ausführungsbestimmungen zur Steuergesetzgebung | ABzStG | 2006-01-01 | 2011-01-01 ([GR 2011-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2374/pdf_file)) |
 | [720.100](720.100%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Beitritt des Kantons Graubünden zum Konkordat über den Ausschluss von Steuerabkommen |  | 1963-05-28 | 1963-05-28 |
 | [720.110](720.110%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1963-05-28 | 1963-05-28 |
