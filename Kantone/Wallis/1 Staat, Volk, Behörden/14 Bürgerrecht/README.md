@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [141.1](141.1%20Gesetz%20%C3%BCber%20das%20Walliser%20B%C3%BCrgerrecht.md) | Gesetz über das Walliser Bürgerrecht |  | 1995-05-01 | 2008-01-01 |
+| [141.1](141.1%20Gesetz%20%C3%BCber%20das%20Walliser%20B%C3%BCrgerrecht.md) | Gesetz über das Walliser Bürgerrecht |  | 1995-05-01 | 2013-01-01 |
 | [141.100](141.100%20Reglement%20betreffend%20den%20Vollzug%20des%20Gesetzes%20%C3%BCber%20das%20Walliser%20B%C3%BCrgerrecht.md) | Reglement betreffend den Vollzug des Gesetzes über das Walliser Bürgerrecht |  | 1995-05-01 | 2008-01-01 |
 | [142.10](142.10%20Einf%C3%BChrungsgesetz%20betreffend%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%E2%80%A6.md) | Einführungsgesetz betreffend die Anwendung des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer |  | 2005-01-01 | 2005-01-01 |
 | [142.102](142.102%20Verordnung%20%C3%BCber%20die%20Integration%20der%20Ausl%C3%A4nder%20und%20die%20Bek%C3%A4mpfung%20des%20Rassismus.md) | Verordnung über die Integration der Ausländer und die Bekämpfung des Rassismus |  | 2005-01-01 | 2005-01-01 |
