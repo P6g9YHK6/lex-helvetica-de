@@ -4,7 +4,7 @@ nr: "31"
 title: "Geschäftsordnung für den Kantonsrat"
 short: "GOKR"
 link: "https://srl.lu.ch/app/de/texts_of_law/31"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Dekret"
 adopted: "2015-03-16"
 in_force_since: "2006-01-01"
@@ -13,23 +13,23 @@ source_format: "pdf"
 
 # Nr. 31 Geschäftsordnung für den Kantonsrat 
 
-## vom 28. Juni 1976* (Stand 1. Januar 2011)
+## vom 28. Juni 1976* (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 11 Absatz 2 und 88a des Kantonsratsgesetzes vom 28. Juni 1976[^vom_28_juni_1976_stand_1_januar_2011-1],[^vom_28_juni_1976_stand_1_januar_2011-2] nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975[^vom_28_juni_1976_stand_1_januar_2011-3] ,
+gestützt auf die §§ 11 Absatz 2 und 88a des Kantonsratsgesetzes vom 28. Juni 1976[^vom_28_juni_1976_stand_1_januar_2013-1],[^vom_28_juni_1976_stand_1_januar_2013-2] nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975[^vom_28_juni_1976_stand_1_januar_2013-3],
 
 beschliesst:
 
-[^vom_28_juni_1976_stand_1_januar_2011-1]: SRL Nr. 30
-[^vom_28_juni_1976_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264). 
-[^vom_28_juni_1976_stand_1_januar_2011-3]: GR 1975 323
+[^vom_28_juni_1976_stand_1_januar_2013-1]: SRL Nr. 30
+[^vom_28_juni_1976_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264). 
+[^vom_28_juni_1976_stand_1_januar_2013-3]: GR 1975 323
 
 ## I. Vereidigungen
 
 ### § 1 Gemeinsame Vorschriften <a id="art-1"></a>
 
-<sup>1</sup> Wer vom Kantonsrat[^art_1-1]  zu vereidigen ist, leistet vor dem versammelten Rat den Amtseid oder das Amtsgelübde.
+<sup>1</sup> Wer vom Kantonsrat[^art_1-1] zu vereidigen ist, leistet vor dem versammelten Rat den Amtseid oder das Amtsgelübde.
 
 <sup>2</sup> Während der Vereidigung stehen alle Anwesenden.
 
@@ -106,31 +106,30 @@ Verteilungsschlüssel Die Geschäftsleitung legt zu Beginn einer Amtsdauer den V
 
 #### § 8[^art_8-1] <a id="art-8"></a>
 
-Beschränkung der Kommissionszugehörigkeit Der Aufsichts- und Kontrollkommission sowie der Planungs- und Finanzkommission können nicht angehören:[^art_8-2] a. ausstandspflichtige Angehörige von Mitgliedern des Regierungsrates, des Obergerichts und des Verwaltungsgerichts (§ 14 Abs. 1b des Gesetzes über die Verwaltungsrechtspflege[^art_8-3] ); b. Ersatzrichter des Obergerichts, Ersatzrichter und Fachrichter des Verwaltungsgerichts; c. Mitglieder von Behörden, die der Aufsicht des Obergerichts oder des Verwaltungsgerichts unterstehen; d. vom Regierungsrat, vom Obergericht oder vom Verwaltungsgericht gewählte Beamte und Angestellte.
+Beschränkung der Kommissionszugehörigkeit Der Aufsichts- und Kontrollkommission sowie der Planungs- und Finanzkommission können nicht angehören:[^art_8-2] a. ausstandspflichtige Angehörige von Mitgliedern des Regierungsrates, des Obergerichts und des Verwaltungsgerichts (§ 14 Abs. 1b des Gesetzes über die Verwaltungsrechtspflege[^art_8-3]; b. Ersatzrichter des Obergerichts, Ersatzrichter und Fachrichter des Verwaltungsgerichts; c. Mitglieder von Behörden, die der Aufsicht des Obergerichts oder des Verwaltungsgerichts unterstehen; d. vom Regierungsrat, vom Obergericht oder vom Verwaltungsgericht gewählte Beamte und Angestellte; e. Mitglieder von Leitungsorganen von rechtlich selbständigen Organisationen des privaten Rechts, an denen der Kanton eine Mehrheitsbeteiligung hält[^art_8-4].
 
 [^art_8-1]: Fassung gemäss Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
 [^art_8-2]: Fassung des Einleitungssatzes gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137). 
 [^art_8-3]: SRL Nr. 40
+[^art_8-4]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 265).
 
 #### § 9[^art_9-1] Aufgaben der Aufsichts- und Kontrollkommission <a id="art-9"></a>
 
-<sup>1</sup> Die Aufsichts- und Kontrollkommission ist das Organ der Oberaufsicht des Kantonsrates.
+<sup>1</sup> Die Aufsichts- und Kontrollkommission plant ihre Oberaufsichtstätigkeit gemäss § 21a des Kantonsratsgesetzes[^art_9-2] für die Amtsdauer.
 
-<sup>2</sup> Sie hat insbesondere die besonderen Rechenschaftsberichte, die der Kantonsrat keiner anderen Kommission zuweist, vorzuberaten. Sie überprüft im Rahmen der Oberaufsicht des Kantonsrates den Finanzhaushalt und die Geschäftsführung von Regierung und Verwaltung sowie den Geschäftsgang der Gerichte.[^art_9-2]
+<sup>2</sup> Sie hat die besonderen Rechenschaftsberichte vorzuberaten, die der Kantonsrat keiner anderen Kommission zuweist.
 
-<sup>3</sup> Die Aufsichts- und Kontrollkommission kann für Abklärungen die Finanzkontrolle oder aussenstehende Sachverständige beiziehen sowie, unter Wahrung des Amtsgeheimnisses, Einsicht in die Berichte der Departementscontroller nehmen.
-
-[^art_9-1]: Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
-[^art_9-2]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 195).
+[^art_9-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 265).
+[^art_9-2]: SRL Nr. 30
 
 #### § 10[^art_10-1] Aufgaben der Planungs- und Finanzkommission <a id="art-10"></a>
 
-<sup>1</sup> Die Planungs- und Finanzkommission hat insbesondere den Aufgaben- und Finanzplan, den Voranschlag, die Nachtragskredite, den Jahresbericht mit der Jahresrechnung und die weiteren Rechnungen vorzuberaten.[^art_10-2]
+<sup>1</sup> Die Planungs- und Finanzkommission hat insbesondere den Aufgaben- und Finanzplan, den Voranschlag, die Nachtragskredite, den Jahresbericht mit der Jahresrechnung und die weiteren Rechnungen sowie die Beteiligungsstrategie und den Bericht über die Umsetzung der Beteiligungsstrategie vorzuberaten.[^art_10-2]
 
 <sup>2</sup> Sie kann für Abklärungen die Finanzkontrolle oder aussenstehende Sachverständige beiziehen. 5
 
 [^art_10-1]: Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
-[^art_10-2]: Fassung gemäss Änderung vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 274). 
+[^art_10-2]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 265).
 
 #### § 10a[^art_10a-1] Aufgaben der anderen ständigen Kommissionen[^art_10a-2] <a id="art-10a"></a>
 
@@ -146,7 +145,7 @@ Beschränkung der Kommissionszugehörigkeit Der Aufsichts- und Kontrollkommissio
 
 #### § 10b[^art_10b-1] Mitberichte und Zusammenarbeit <a id="art-10b"></a>
 
-<sup>1</sup> Die Kommissionen nehmen zuhanden der Planungs- und Finanzkommission zum Aufgaben- und Finanzplan, zum Voranschlag und zum Jahresbericht mit der Jahresrechnung Stellung, soweit es ihren Sachbereich betrifft. Zudem können sie Mitberichte abgeben zu Vorlagen, die anderen Kommissionen zur Vorberatung zugewiesen wurden.[^art_10b-2]
+<sup>1</sup> Die Kommissionen nehmen zuhanden der Planungs- und Finanzkommission zum Aufgaben- und Finanzplan, zum Voranschlag und zum Jahresbericht mit der Jahresrechnung sowie zur Beteiligungsstrategie und zum Bericht über die Umsetzung der Beteiligungsstrategie Stellung, soweit es ihren Sachbereich betrifft. Zudem können sie Mitberichte abgeben zu Vorlagen, die anderen Kommissionen zur Vorberatung zugewiesen wurden.[^art_10b-2]
 
 <sup>2</sup> Die Kommissionen können zu Vorlagen, die ihnen zur Vorberatung zugewiesen wurden, bei anderen Kommissionen Mitberichte einholen.
 
@@ -155,7 +154,7 @@ Beschränkung der Kommissionszugehörigkeit Der Aufsichts- und Kontrollkommissio
 <sup>4</sup> Die Geschäftsleitung regelt in Absprache mit den Präsidenten der ständigen Kommissionen das Nähere über die Zusammenarbeit zwischen den Kommissionen in einem Reglement.
 
 [^art_10b-1]: Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
-[^art_10b-2]: Fassung gemäss Änderung vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 274). 
+[^art_10b-2]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 265).
 
 #### § 10c[^art_10c-1] Organisation und Konstituierung <a id="art-10c"></a>
 
@@ -167,9 +166,9 @@ Beschränkung der Kommissionszugehörigkeit Der Aufsichts- und Kontrollkommissio
 
 #### § 10d[^art_10d-1] Information im Kantonsrat <a id="art-10d"></a>
 
-<sup>1</sup> Die Kommissionen können den Kantonsrat über kommissionsinterne Angelegenheiten informieren.
+<sup>1</sup> Die Kommissionen können den Kantonsrat über kommissionsinterne Angelegenheiten informieren. 6
 
-<sup>2</sup> Sie stellen der Geschäftsleitung Antrag auf Traktandierung. 6
+<sup>2</sup> Sie stellen der Geschäftsleitung Antrag auf Traktandierung.
 
 [^art_10d-1]: Eingefügt durch Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
 
@@ -199,13 +198,13 @@ Bestellung Der Kantonsrat kann für die Vorberatung von Sachgeschäften ausnahms
 
 [^art_15-1]: Aufgehoben durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
 
-### 4. Sekretariat[^4_sekretariat36-1]
+### 4. Sekretariat[^4_sekretariat37-1]
 
-[^4_sekretariat36-1]: Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
+[^4_sekretariat37-1]: Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
 
 #### § 15a[^art_15a-1] <a id="art-15a"></a>
 
-<sup>1</sup> Der Kommissionendienst unterstützt gemäss § 32c des Kantonsratsgesetzes[^art_15a-2]  die Kommissionen bei ihrer Arbeit. 7
+<sup>1</sup> Der Kommissionendienst unterstützt gemäss § 32c des Kantonsratsgesetzes[^art_15a-2] die Kommissionen bei ihrer Arbeit. 7
 
 [^art_15a-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Juni 1999 (G 1999 79).
 [^art_15a-2]: SRL Nr. 30
@@ -492,7 +491,7 @@ d. Wahlverfahren
 
 #### § 52[^art_52-1] <a id="art-52"></a>
 
-Ergänzende Vorschriften Soweit die Geschäftsordnung die Gültigkeit der Stimmen und die Ermittlung der Wahlergebnisse nicht ordnet, sind die Vorschriften des Stimmrechtsgesetzes vom 25. Oktober 1988[^art_52-2]  sinngemäss anwendbar.
+Ergänzende Vorschriften Soweit die Geschäftsordnung die Gültigkeit der Stimmen und die Ermittlung der Wahlergebnisse nicht ordnet, sind die Vorschriften des Stimmrechtsgesetzes vom 25. Oktober 1988[^art_52-2] sinngemäss anwendbar.
 
 [^art_52-1]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 206).
 [^art_52-2]: SRL Nr. 10
@@ -665,7 +664,7 @@ b. die folgenden Beratungsunterlagen im Wortlaut: Entwürfe zu Verfassungsänder
 
 #### § 71[^art_71-1] Anträge der Kommission Justiz und Sicherheit <a id="art-71"></a>
 
-<sup>1</sup> Das Justiz- und Sicherheitsdepartement [^art_71-2] setzt die rechtzeitig eingereichten Begnadigungsgesuche mit den Akten (Strafprozedur mit Urteil, Bericht der Anstaltsleitung über das Verhalten des Gesuchstellers im Strafvollzug, vom Gesuchsteller eingereichte Beweisurkunden) bei den Mitgliedern der Kommission Justiz und Sicherheit in Zirkulation.[^art_71-3]
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement[^art_71-2] setzt die rechtzeitig eingereichten Begnadigungsgesuche mit den Akten (Strafprozedur mit Urteil, Bericht der Anstaltsleitung über das Verhalten des Gesuchstellers im Strafvollzug, vom Gesuchsteller eingereichte Beweisurkunden) bei den Mitgliedern der Kommission Justiz und Sicherheit in Zirkulation.[^art_71-3]
 
 <sup>2</sup> Die Kommission Justiz und Sicherheit stellt im Kantonsrat zu jedem Begnadigungsgesuch schriftlich Antrag. 21
 
@@ -701,7 +700,7 @@ Erledigung ohne Beratung Anträge der Kommission Justiz und Sicherheit, zu denen
 
 <sup>1</sup> Die Sperrfrist, innert welcher der Gesuchsteller ein abgelehntes Begnadigungsgesuch nicht erneuern darf (Art. 395 Abs. 3 StGB[^art_75-1], kann auf Antrag der Kommission Justiz und Sicherheit (§ 71) oder bei der Beratung durch den Kantonsrat (§ 74) festgesetzt werden.[^art_75-2]
 
-<sup>2</sup> Wenn der Gesuchsteller vor Ablauf der Sperrfrist sein Begnadigungsgesuch erneuert und keine wesentlichen neuen Begnadigungsgründe geltend macht, schickt ihm das Justiz- und Sicherheitsdepartement [^art_75-3] das Gesuch unter Angabe des Grundes zurück.[^art_75-4] 22
+<sup>2</sup> Wenn der Gesuchsteller vor Ablauf der Sperrfrist sein Begnadigungsgesuch erneuert und keine wesentlichen neuen Begnadigungsgründe geltend macht, schickt ihm das Justiz- und Sicherheitsdepartement[^art_75-3] das Gesuch unter Angabe des Grundes zurück.[^art_75-4] 22
 
 [^art_75-1]: SR 311.0
 [^art_75-2]: Fassung gemäss Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
@@ -712,7 +711,7 @@ Erledigung ohne Beratung Anträge der Kommission Justiz und Sicherheit, zu denen
 
 #### § 76 Erledigung durch Büro oder Präsident <a id="art-76"></a>
 
-<sup>1</sup> Der Präsident prüft nach § 84 des Kantonsratsgesetzes[^art_76-1] , ob der Kantonsrat eine Eingabe als Petition zu behandeln habe.
+<sup>1</sup> Der Präsident prüft nach § 84 des Kantonsratsgesetzes[^art_76-1], ob der Kantonsrat eine Eingabe als Petition zu behandeln habe.
 
 <sup>2</sup> Wenn der Präsident findet, eine Eingabe sei nicht als Petition zu behandeln, unterbreitet er sie dem Büro zum Entscheid. Ein ablehnender Entscheid ist endgültig.
 
@@ -748,13 +747,13 @@ Erledigung ohne Beratung Anträge der Kommission Justiz und Sicherheit, zu denen
 
 ### § 80 <a id="art-80"></a>
 
-Aufhebung bisherigen Rechts Die Geschäftsordnung für den Grossen Rat des Kantons Luzern vom 13. Juli 1936, mit wird aufgehoben. Änderungen vom 4. Juni 1957 und 4. März 1969,[^art_80-1]
+Aufhebung bisherigen Rechts Die Geschäftsordnung für den Grossen Rat des Kantons Luzern vom 13. Juli 1936, mit Änderungen vom 4. Juni 1957 und 4. März 1969,[^art_80-1] wird aufgehoben.
 
 [^art_80-1]: G XII 13. Änderungen: G XV 314 und G XVIII 562.
 
 ### § 81 <a id="art-81"></a>
 
-Inkrafttreten Diese Geschäftsordnung tritt am 1. Januar 1977 gleichzeitig mit dem Grossratsgesetz vom 28. Juni 1976[^art_81-1]  in Kraft.
+Inkrafttreten Diese Geschäftsordnung tritt am 1. Januar 1977 gleichzeitig mit dem Grossratsgesetz vom 28. Juni 1976[^art_81-1] in Kraft.
 
 Luzern, 28. Juni 1976
 
