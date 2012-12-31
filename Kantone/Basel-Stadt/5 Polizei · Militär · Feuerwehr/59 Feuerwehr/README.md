@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [590.100](590.100%20Gesetz%20betreffend%20die%20Feuerwehr%20des%20Kantons%20Basel-Stadt%20%28Feuerwehrgesetz%29.md) | Gesetz betreffend die Feuerwehr des Kantons Basel-Stadt | Feuerwehrgesetz | 1997-02-01 | 1997-02-01 |
+| [590.100](590.100%20Gesetz%20betreffend%20die%20Feuerwehr%20des%20Kantons%20Basel-Stadt%20%28Feuerwehrgesetz%2C%20FWG%29.md) | Gesetz betreffend die Feuerwehr des Kantons Basel-Stadt | Feuerwehrgesetz, FWG | 1997-02-01 | 2013-01-01 |
 | [590.110](590.110%20Verordnung%20betreffend%20die%20Feuerwehr%20des%20Kantons%20Basel-Stadt%20%28Feuerwehrverordnung%29.md) | Verordnung betreffend die Feuerwehr des Kantons Basel-Stadt | Feuerwehrverordnung | 2004-01-01 | 2009-12-03 |
 | [590.200](590.200%20Verordnung%20%C3%BCber%20die%20von%20der%20Feuerwehr%20zu%20erhebenden%20Geb%C3%BChren%20%28FWGeV%29.md) | Verordnung über die von der Feuerwehr zu erhebenden Gebühren | FWGeV | 2002-05-09 | 2007-03-18 |
