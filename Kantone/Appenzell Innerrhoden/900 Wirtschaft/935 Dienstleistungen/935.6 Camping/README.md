@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [935.610](935.610%20Campingverordnung.md) | Campingverordnung |  | 2005-10-31 | 2005-10-31 |
+| [935.610](935.610%20Campingverordnung.md) | Campingverordnung |  | 2005-10-31 | 2013-01-01 |
