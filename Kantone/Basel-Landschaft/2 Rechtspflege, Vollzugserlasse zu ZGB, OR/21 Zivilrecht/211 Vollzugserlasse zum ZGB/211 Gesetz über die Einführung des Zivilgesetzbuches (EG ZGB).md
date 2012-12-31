@@ -4,7 +4,7 @@ nr: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 short: "EG ZGB"
 link: "https://bl.clex.ch/app/de/texts_of_law/211"
-version_date: "2012-07-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2006-11-16"
 in_force_since: "2005-01-01"
@@ -31,9 +31,9 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf Artikel 52 Schlusstitel 
 
 ### § 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug des Schweizerischen Zivilgesetzbuches (ZGB[^art_1-1] und des Bundesgesetzes über die eingetragene Partnerschaft gleich-
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Schweizerischen Zivilgesetzbuches (ZGB[^art_1-1] und des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (PartG) .
 
-<sup>6</sup> geschlechtlicher Paare (PartG) .
+<sup>6</sup>
 
 <sup>2</sup> Es enthält die dem kantonalen Recht vorbehaltenen Bestimmungen.
 
@@ -93,7 +93,7 @@ b. wahlweise neben den Basellandschaftlichen Notarinnen und Notaren die Notarinn
 
 #### § 6b[^art_6b-1] Örtliche Zuständigkeit <a id="art-6b"></a>
 
-Örtlich zuständig sind:
+Örtlich zuständig sind: 3
 
 a. Die Basellandschaftlichen Notarinnen und Notare für das gesamte Kantonsgebiet;
 
@@ -132,9 +132,14 @@ Das Notariatsgesetz vom 22. März 2012[^art_6d-2] regelt das Beurkundungsverfahr
 
 ### § 48 Namensänderung <a id="art-48"></a>
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Bewilligung von Namensänderungen (Artikel 30 Absätze 1 und 2 ZGB).
+<sup>1</sup> Die Sicherheitsdirektion[^art_48-1] ist zuständig für die Bewilligung von Namensänderungen (Artikel 30 Absätze 1 und 2 ZGB).
 
-<sup>2</sup> Die Justiz, Polizei und Militärdirektion kann in Namensänderungsverfahren private Sachverständige in Sozialarbeit beiziehen. Für diese findet § 68 Absatz 2 dieses Gesetzes Anwendung.
+<sup>2</sup> Die Sicherheitsdirektion[^art_48-2] kann in Namensänderungsverfahren private Sachverständige in Sozialarbeit beiziehen. Für diese findet § 71 Absatz 2 dieses Ge-
+
+<sup>7</sup> setzes Anwendung . 4
+
+[^art_48-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_48-2]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
 ### § 49 Anzeige von Findelkindern <a id="art-49"></a>
 
@@ -142,7 +147,11 @@ Das Gemeindepräsidium ist zuständig für die Entgegennahme der Anzeige von Fin
 
 ### § 50 Zivilstandswesen <a id="art-50"></a>
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Aufsicht über das Zivilstandswesen (Artikel 45 Absatz 1 ZGB).
+<sup>1</sup> Die Sicherheitsdirektion ist zuständig für die Aufsicht über das Zivilstands-
+
+<sup>1</sup>
+
+wesen (Artikel 45 Absatz 1 ZGB).
 
 <sup>2</sup> Das Dekret[^art_50-1] regelt die Einteilung der Zivilstandskreise, die Organisation und die Aufsicht über die Zivilstandsämter.
 
@@ -150,7 +159,7 @@ Das Gemeindepräsidium ist zuständig für die Entgegennahme der Anzeige von Fin
 
 ### § 51 Vereine <a id="art-51"></a>
 
-Die Justiz-, Polizei- und Militärdirektion ist zuständig für das Erheben von Klagen auf Aufhebung eines Vereins (Artikel 78 ZGB).
+<sup>3</sup> Die Sicherheitsdirektion ist zuständig für das Erheben von Klagen auf Aufhebung eines Vereins (Artikel 78 ZGB).
 
 ### § 52[^art_52-1] Aufsicht über die Stiftungen <a id="art-52"></a>
 
@@ -210,9 +219,13 @@ c. die Basellandschaftliche Pensionskasse gemäss § 1 des Dekrets vom 22. April
 
 d. die Sozialversicherungsanstalt des Kantons Basel-Landschaft gemäss § 1 des Einführungsgesetzes vom 22. September 1994[^art_54-3] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG-BL).
 
-<sup>8</sup> e. das Kantonsspital Baselland gemäss § 8 Absatz 1 des Spitalgesetzes vom 17. November 2011 ;
+e. das Kantonsspital Baselland gemäss § 8 Absatz 1 des Spitalgesetzes vom
+
+<sup>8</sup>
 
 <sup>9</sup>
+
+- 17. November 2011 ;
 
 f.[^art_54-4] die Psychiatrie Baselland gemäss § 8 Absatz 2 des Spitalgesetzes vom 17. November 2011[^art_54-5] . 6
 
@@ -232,11 +245,13 @@ Die Burgerkorporationen des Verwaltungsbezirks Laufen gelten mit der Genehmigung
 
 #### § 56 Eheungültigkeit und Ungültigkeit einer eingetragenen Partnerschaft <a id="art-56"></a>
 
-Die Justiz-, Polizei- und Militärdirektion ist zuständig für das Erheben von:
+Die Sicherheitsdirektion[^art_56-1] ist zuständig für das Erheben von:
 
 a. Klagen auf Eheungültigkeit von Amtes wegen (Artikel 106 Absatz 1 ZGB);
 
 b. Klagen auf Ungültigkeit von eingetragenen Partnerschaften von Amtes wegen (Artikel 9 Absatz 2 PartG).
+
+[^art_56-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
 #### § 57 Inventare und Beurkundungen nach Eherecht und Partnerschaftsgesetz <a id="art-57"></a>
 
@@ -254,458 +269,509 @@ d. Vermögensverträgen (Artikel 25 PartG).
 
 #### § 58 Adoptionswesen <a id="art-58"></a>
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für:
+<sup>1</sup> [^art_58-1] Die Sicherheitsdirektion ist zuständig für:
 
 a. die Bewilligung von Adoptionen (Artikel 268 Absatz 1 ZGB);
 
 b. die Unterstützung bei Auskunftsersuchen von Adoptivkindern (Artikel 268c Absatz 3 ZGB);
 
-c. die Bewilligung zur Aufnahme von Pflegekindern zum Zweck der späteren Adoption und Aufsicht über Adoptionspflegeverhältnisse (Artikel 316 Absatz bis 1 ZGB).
+c. die Bewilligung zur Aufnahme von Pflegekindern zum Zweck der späteren Adoption und Aufsicht über Adoptionspflegeverhältnisse (Artikel 316 Absatz 1 <sup>bis</sup>  ZGB).
 
-<sup>2</sup> Die Justiz, Polizei und Militärdirektion kann in Adoptionsverfahren und im Bereich von Adoptionspflegeverhältnissen private Sachverständige in Sozialarbeit beiziehen. Für diese findet § 68 Absatz 2 dieses Gesetzes Anwendung. 7
+<sup>2</sup> Die Sicherheitsdirektion[^art_58-2] kann in Adoptionsverfahren und im Bereich von Adoptionspflegeverhältnissen private Sachverständige in Sozialarbeit beiziehen.
 
-#### § 59 Vorkehrungen bei Hausgenossen <a id="art-59"></a>
+<sup>4</sup> Für diese findet § 71 Absatz 2 dieses Gesetzes Anwendung . 7
 
-Der Gemeinderat ist zuständig für die Vorkehren bei geisteskranken und geistesschwachen Hausgenossinnen oder Hausgenossen (Artikel 333 ZGB).
+[^art_58-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_58-2]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-### B. Vormundschaftswesen
+#### § 58a[^art_58a-1] Feststellung und Aufhebung Kindesverhältnis <a id="art-58a"></a>
 
-### I. Vormundschaftliche Behörden, Organisation und Zuständigkeiten
+Der Gemeinderat ist zuständig für:
 
-#### § 60 Vormundschaftliche Behörden <a id="art-60"></a>
+a. die Anfechtung der Kindesanerkennung (Artikel 259 Absatz 2 Ziffer 3, 260a Absatz 1 ZGB);
 
-Vormundschaftliche Behörden sind:
+b. die Vaterschaftsklage (Artikel 261 Absatz 2 ZGB);
 
-a. die Vormundschaftsbehörden der Gemeinden;
+c. die Anfechtung der Adoption (Artikel 269a Absatz 1 ZGB).
 
-b. die Aufsichtsbehörde für Vormundschaftswesen als erste Aufsichtsbehörde;
+[^art_58a-1]: Ergänzung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-c. das Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) als zweite Aufsichtsbehörde.
+#### § 59[^art_59-1] Vorkehrungen bei Hausgenossen <a id="art-59"></a>
 
-#### § 61 Aufsichtsbehörde für Vormundschaftswesen, Organisation <a id="art-61"></a>
+Die Kindes- und Erwachsenenschutzbehörde ist zuständig für Vorkehrungen bei minderjährigen oder geistig behinderten sowie unter umfassender Beistandschaft stehender oder an einer psychischen Störung leidender Hausgenossinnen und Hausgenossen (Artikel 333 ZGB).
 
-<sup>1</sup> Die Aufsichtsbehörde für Vormundschaftswesen ist das kantonale Vormundschaftsamt. Dieses wird für die Entscheide gemäss § 64 Absatz 2 dieses Gesetzes zu einer Vormundschaftskommission erweitert.
+[^art_59-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>2</sup> Die Leitung des Vormundschaftsamtes präsidiert die Vormundschaftskommission. Im Übrigen gehören der Vormundschaftskommission neun nebenamtliche Mitglieder an, die vom Regierungsrat gewählt werden.
+### B.[^b_3_kindes_und_erwachsenenschutzrecht-1] Kindes- und Erwachsenenschutzrecht
 
-<sup>3</sup> Bei Abwesenheit oder Verhinderung der präsidierenden Person wird die Präsidialfunktion der Vormundschaftskommission von einer Mitarbeiterin oder einem Mitarbeiter des Vormundschaftsamtes oder einem Mitglied der Vormundschaftskommission übernommen. Zuständig für die Übertragung der Präsidialfunktion ist die präsidierende Person und bei Verhinderung derselben die der Justiz, Polizei und Militärdirektion vorstehende Person.
+[^b_3_kindes_und_erwachsenenschutzrecht-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>4</sup> Als Mitglied der Vormundschaftskommission sind Sachverständige aus den Bereichen der Rechtswissenschaft, Medizin, Sozialarbeit und Psychologie wählbar.
+### I.[^i_4_organisation_behörden_und_zuständigk-1] Organisation, Behörden und Zuständigkeiten
 
-<sup>5</sup> Die Mitglieder der Vormundschaftskommission können nicht zugleich Mitglied oder Mitarbeiterin oder Mitarbeiter des Kantonsgerichts, der Vormundschaftsbehörde, der Amtsvormundschaft, des Kantonalen Sozialamtes, der Sozialhilfebehörde oder Ärztin bzw. Arzt der Kantonalen Psychiatrischen Dienste sein.
+[^i_4_organisation_behörden_und_zuständigk-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-#### § 62 Vormundschaftsbehörde, Zuständigkeit <a id="art-62"></a>
+#### § 60[^art_60-1] Zuständigkeit der Einwohnergemeinden <a id="art-60"></a>
 
-Die Vormundschaftsbehörde ist zuständig für: 8
+<sup>1</sup> Die Einwohnergemeinden sind zuständig für die Führung der Kindes- und Erwachsenenschutzbehörden. Sie tragen deren Kosten.
 
-a. die ihr durch das ZGB und andere Gesetze zugewiesenen Aufgaben;
+<sup>2</sup> Sie bestellen kreisweise gemeinsame Kindes- und Erwachsenenschutzbehör- bis [^art_60-2] den gemäss § 34b des Gemeindegesetzes .
 
-b. die Entgegennahme von Anzeigen betreffend Eintritt von Bevormundungsfällen (Artikel 368 ZGB), Entmündigungsfällen (Artikel 369 - 372 ZGB), Beiratschaftsfällen (Artikel 395 ZGB) sowie von Fällen betreffend Entziehung der elterlichen Sorge (Artikel 311 ZGB);
+<sup>3</sup> Sie haben auf ihre Kosten die berufsmässige Führung von Mandaten im Bereich des Kindes- und Erwachsenenschutzes bereitzustellen.
 
-c. die Anfechtung der Kindesanerkennung (Artikel 259 Absatz 2 Ziffer 3, 260a Absatz 1 ZGB);
+[^art_60-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_60-2]: GS 24.293, SGS 180
 
-d. die Vaterschaftsklage (Artikel 261 Absatz 2 ZGB);
+#### § 61[^art_61-1] Kindes- und Erwachsenenschutzkreise <a id="art-61"></a>
 
-e. die Untersuchung in Adoptionsverfahren (Artikel 268a ZGB);
+<sup>1</sup> Der Kanton ist in maximal sieben Kindes- und Erwachsenenschutzkreise eingeteilt, wobei die Gemeinden jedes Kreises geografisch zusammenhängen.
 
-f. die Anfechtung der Adoption (Artikel 269a Absatz 1 ZGB).
+<sup>2</sup> Die Einwohnergemeinden regeln die Einteilung der Kreise. Können sie sich nicht einigen, entscheidet der Regierungsrat über die Kreiseinteilung.
 
-#### § 63 Aufsichtsbehörde für Vormundschaftswesen, Zuständigkeit <a id="art-63"></a>
+[^art_61-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-Die Aufsichtsbehörde für Vormundschaftswesen ist zuständig für:
+#### § 62[^art_62-1] Kindes- und Erwachsenenschutzbehörde <a id="art-62"></a>
 
-a. die Aufgaben, die das ZGB der vormundschaftlichen Aufsichtsbehörde zuweist und die ihr andere Gesetze zuweisen;
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist eine interdisziplinäre Fachbehörde. 8
 
-b. die Aufsicht über die Vormundschaftsbehörden;
+Sie vollzieht die Aufgaben, die ihr das Bundesrecht und das kantonale Recht zuweisen. Sie erfüllt die Aufgaben der Beratung, der Abklärung sowie der Regelung von Rechten und Pflichten. 3Die Abklärung umfasst insbesondere den rechtlichen und sozialarbeiterischen Bereich, wobei auch die kommunalen Sozialdienste mit sozialarbeiterischen Abklärungen beauftragt werden können.
 
-c. die Beschwerden gegen die Entscheide der Vormundschaftsbehörden;
+<sup>4</sup> Die Kindes- und Erwachsenenschutzbehörde verfügt zur fachlichen und administrativen Unterstützung ihrer Aufgaben an ihrem Amtssitz über ein eigenes Behördensekretariat.
 
-d. die Anordnung und die Aufhebung der Entmündigung (Artikel 369 - 372 ZGB);
+[^art_62-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-e. die Anordnung und die Aufhebung der Beiratschaft (Artikel 395 ZGB);
+#### § 63[^art_63-1] Spruchkörper, Ausgestaltung <a id="art-63"></a>
 
-f. die Anordnung und die Aufhebung der fürsorgerischen Freiheitsentziehung (Artikel 397a ff. ZGB);
+<sup>1</sup> Jede Kindes- und Erwachsenenschutzbehörde hat mindestens einen Spruchkörper. Deren Mitglieder sind in ihren Entscheiden im Einzelfall über die Einleitung, die Durchführung und den Abschluss von Verfahren an keine Weisungen gebunden, ausgenommen bei der Rückweisung durch die Beschwerdeinstanz.
 
-g. die Führung des Vormundschaftsregisters gemäss § 77 dieses Gesetzes.
+<sup>2</sup> Jeder Spruchkörper
 
-#### § 64 Zuteilung der Aufgaben innerhalb der Aufsichtsbehörde für Vormundschaftswesen <a id="art-64"></a>
+a. umfasst drei bis fünf Mitglieder, die ihre Tätigkeit im Anstellungsverhältnis mit einem Arbeitspensum ausüben, das ihrer Aufgabe angemessen ist; vorbehalten bleibt Absatz 3;
 
-<sup>1</sup> Das Vormundschaftsamt ist zuständig für alle Aufgaben, die nicht ausdrücklich gemäss Absatz 2 der Vormundschaftskommission zugewiesen sind.
+b. ist zwingend mit einem oder einer Sachverständigen aus dem Bereich der Rechtswissenschaft besetzt; überdies ist er mit Sachverständigen namentlich aus den Bereichen Sozialarbeit, Psychologie, Pädagogik, Medizin, Finanzwesen oder Kindes- und Erwachsenenschutzwesen besetzt;
 
-<sup>2</sup> Die Vormundschaftskommission ist zuständig für:
+c. umfasst ein Präsidium.
 
-a. die Entziehung und die Wiederherstellung der elterlichen Sorge (Artikel 311 ZGB);
+<sup>3</sup> Die Einwohnergemeinden können vorsehen, dass eine Mitgliedschaft im Spruchkörper aus einer bzw. einem delegierten Sachverständigen (Absatz 2 Buchstabe b) besteht. Diese bzw. dieser stammt aus derjenigen Gemeinde, in welcher die betroffene Person, in deren Angelegenheit zu entscheiden ist, ihren Wohnsitz oder ihren Aufenthalt hat, oder bei deren Abwesenheit, aus derjenigen Gemeinde, wo das Vermögen derselben in seinem Hauptbestandteil verwaltet worden oder ihr zugefallen ist.
 
-b. die Anordnung und die Aufhebung der Entmündigung (Artikel 369 - 372 ZGB);
+<sup>4</sup> Jedes Mitglied eines Spruchkörpers, ausgenommen die von den Einwohnergemeinden delegierten Mitglieder (Absatz 3), kann die Stellvertretung und den Pikettdienst von Mitgliedern der eigenen Kindes- und Erwachsenenschutzbehörde oder von Mitgliedern anderer Kindes- und Erwachsenenschutzbehörden wahrnehmen.
 
-c. die Anordnung und die Aufhebung der Beiratschaft (Artikel 395 ZGB);
+<sup>5</sup> Jeder Spruchkörper erlässt eine Geschäftsordnung, die unter dem Vorbehalt der Genehmigung durch die Aufsichtsbehörde im Sinne von § 65 Absatz 1 dieses Gesetzes steht.
 
-d. die Zustimmung zum Verzicht auf die Veröffentlichung der Entmündigung bzw. der Beiratschaft (Artikel 375 Absatz 2 ZGB);
+[^art_63-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-e. die Anordnung und die Aufhebung der fürsorgerischen Freiheitsentziehung (Artikel 397a ff. ZGB); vorbehalten bleibt die Zuständigkeit gemäss § 90 Absatz 2 dieses Gesetzes.
+#### § 64[^art_64-1] Spruchkörper, Zuständigkeit <a id="art-64"></a>
 
-<sup>3</sup> Die präsidierende Person der Vormundschaftskommission ist zuständig für Zwischenverfügungen und verfahrensleitende Verfügungen in den Bereichen von Absatz 2. 9
+<sup>1</sup> Der Spruchkörper ist unter Vorbehalt von Absatz 2 zuständig für: 9
 
-#### § 65 Kantonsgericht <a id="art-65"></a>
+a. Erstinstanzliche Entscheide, die das Bundesrecht und das kantonale Recht der Kindes- und Erwachsenenschutzbehörde zuweisen;
 
-Das Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) ist zuständig für die Beurteilung von Beschwerden gegen Verfügungen und Entscheide der Aufsichtsbehörde für Vormundschaftswesen.
+b. Beschwerden gegen Handlungen oder Unterlassungen der Beiständin bzw. des Beistands, einer Drittperson oder Stelle, der die Kindes- und Erwachsenenschutzbehörde einen Auftrag erteilt hat (Artikel 419 ZGB);
 
-### II. Verfahren vor den vormundschaftlichen Behörden
+c. Beschwerden gegen Handlungen oder Unterlassungen der Beiständin bzw. des Beistandes oder der Vormundin bzw. des Vormundes von Minderjährigen.
 
-#### § 66 Vormundschaftsbehörde <a id="art-66"></a>
+<sup>2</sup> Das Präsidium des Spruchkörpers oder das von ihr delegierte Mitglied eines Spruchkörpers ist zuständig für den Erlass folgender erstinstanzlicher Entscheide:
 
-<sup>1</sup> Die Vormundschaftsbehörde führt über ihre Verhandlungen ein besonderes Protokoll.
+a. Verfahrensleitende Entscheide und Zwischenentscheide;
 
-<sup>2</sup> In Verfahren bezüglich Massnahmen zum Schutze des Kindes oder des Kindesvermögens und bezüglich vormundschaftlicher Massnahmen gegenüber Mündigen sind die unmittelbar betroffenen Personen persönlich anzuhören. Ohne Anhörung darf eine Massnahme angeordnet werden, wenn Gefahr im Verzuge liegt oder wenn Gefahr besteht, dass der Vollzug vereitelt oder wesentlich erschwert würde. Die Anhörung ist sobald als möglich nachzuholen. Vorbehalten bleibt Absatz 3.
+b. Anordnung vorsorglicher Massnahmen (Artikel 445 Absätze 1 und 2 ZGB);
 
-<sup>3</sup> In Verfahren bezüglich Massnahmen zum Schutze des Kindes oder des Kindesvermögens ist das Kind persönlich anzuhören, soweit nicht sein Alter oder andere wichtige Gründe dagegen sprechen.
+c. Anordnung der fürsorgerischen Unterbringung bei Gefahr im Verzuge und Aufhebung dieses Entscheids (§ 78 Absatz 2 dieses Gesetzes);
 
-<sup>4</sup> Die persönlichen Anhörungen sind zu protokollieren.
+d. Übertragung der Entlassungszuständigkeit an Einrichtung bei fürsorgerischer Unterbringung bei Gefahr im Verzuge;
 
-<sup>5</sup> Ist eine förmliche Anhörung nicht möglich, so ist über die Wahrnehmungen ein Protokoll zu führen.
+e. Ergänzung des Vorsorgeauftrags (Artikel 364 ZGB);
 
-<sup>6</sup> Die Vormundschaftsbehörde führt ein Register über die unter vormundschaftlichen Massnahmen stehenden Personen, die in ihren Verantwortlichkeitsbereich fallen.
+f. Festlegung der Entschädigung beim Vorsorgeauftrag (Artikel 366 Absatz 1 ZGB);
 
-<sup>7</sup> Sie teilt dem Vormundschaftsamt sämtliche Beschlüsse unverzüglich mit.
+g. Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Artikel 381 Absatz 2, Artikel 382 Absatz 3 ZGB);
 
-<sup>8</sup> [^art_66-1] Im Übrigen gelten die Bestimmungen des Gemeindegesetzes .
+h. Anordnung der Aufnahme eines öffentlichen Inventars (Artikel 405 Absatz 3 ZGB);
 
-[^art_66-1]: GS 24.293, SGS 180
+i. Genehmigung der Rechnung und des Berichts (Artikel 415 Absatz 1, Artikel 425 Absatz 2 ZGB);
 
-#### 1
+k. Anordnung einer Vertretung für das Verfahren (Artikel 449a ZGB);
 
-##### § 67 Vormundschaftskommission <a id="art-67"></a>
+l. Gewährung der Akteneinsicht und Einschränkung des Akteneinsichtsrechts (Artikel 449b ZGB);
 
-<sup>1</sup> Die präsidierende Person der Vormundschaftskommission leitet das Verfahren, beruft die Kommission ein und führt deren Vorsitz.
+m. Entscheid über Informationsberechtigung (Artikel 451 Absatz 2 ZGB);
 
-<sup>2</sup> Die Vormundschaftskommission fasst ihre Beschlüsse in Dreierbesetzung mit der präsidierenden Person und zwei Mitgliedern. Vorbehalten bleiben die §§ 64 Absatz 3 und 90 Absatz 2 dieses Gesetzes.
+n. Genehmigung des Abschlusses und der einvernehmlichen Abänderung eines Unterhaltsvertrages (Artikel 134 Absatz 3, Artikel 287 Absatz 1 ZGB);
 
-<sup>3</sup> Das Vormundschaftsamt klärt zuhanden der Vormundschaftskommission den Sachverhalt von Amtes wegen ab und übermittelt dieser die Akten mit einem Antrag.
+o. Anordnung der Beistandschaft und Ernennung der Beiständin bzw. des Beistandes zur Feststellung sowie Anfechtung des Kindesverhältnisses (Artikel 306 Absatz 2, Artikel 309 Absätze 1 und 2 ZGB);
 
-<sup>4</sup> Die Vormundschaftskommission kann von sich aus oder auf Antrag die Akten 10
+p. Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Artikel 318 Absatz 3, Artikel 322 Absatz 2 ZGB);
 
-ergänzen, Erhebungen vornehmen und betroffene Personen oder Drittpersonen vorladen.
+q. Bewilligung zur Anzehrung des Kindesvermögens (Artikel 320 Absatz 2 ZGB);
 
-<sup>5</sup> Die unmittelbar betroffenen Personen sind von der Vormundschaftskommission persönlich anzuhören.
+r. Anordnung der Vertretungsbeistandschaft für das ungeborene Kind zur bis Wahrung erbrechtlicher Ansprüche (Artikel 544 Absatz 1 ZGB). 10
 
-<sup>6</sup> Die Vormundschaftskommission fasst ihre Beschlüsse aufgrund der Akten.
+[^art_64-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>7</sup> Das Vormundschaftsamt führt das Sekretariat der Vormundschaftskommission. Es erlässt die schriftliche Begründung von deren Beschlüssen und vollzieht dieselben.
+#### § 65[^art_65-1] Aufsichtsbehörde <a id="art-65"></a>
 
-<sup>8</sup> Im Übrigen gelten die Bestimmungen des Verwaltungsverfahrensgesetzes .
+<sup>1</sup> Die Sicherheitsdirektion ist Aufsichtsbehörde über die Kindes- und Erwachsenenschutzbehörden. Als solche hat sie im Rahmen der allgemeinen Aufsicht die Aufgabe, für eine korrekte einheitliche Rechtsanwendung zu sorgen.
 
-##### § 68 Beizug von Sachverständigen <a id="art-68"></a>
+<sup>2</sup> Sie erlässt insbesondere allgemeine Weisungen über die Amtsführung, kann Inspektionen durchführen und stellt die Aus- und Weiterbildung der Mitarbeitenden der Kindes- und Erwachsenenschutzbehörden sicher.
 
-<sup>1</sup> Die Vormundschaftsbehörde und die Aufsichtsbehörde für Vormundschaftswesen können Sachverständige beiziehen.
+<sup>3</sup> Die aufsichtsrechtliche Änderung oder Aufhebung von Entscheiden der Kindes- und Erwachsenenschutzbehörden ist unzulässig.
+
+<sup>4</sup> Die Kindes- und Erwachsenenschutzbehörden haben der Sicherheitsdirektion Personendaten sowie besondere Personendaten, die sie zur Erfüllung ihrer Aufsichtstätigkeit benötigt, bekannt zu geben.
+
+[^art_65-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
+#### § 66[^art_66-1] Rechtsmittelinstanz <a id="art-66"></a>
+
+<sup>1</sup> Das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, ist zuständig für die Beurteilung von Beschwerden gegen Entscheide der Kindes- und Erwachsenenschutzbehörde (Artikel 450 Absatz 1 ZGB) sowie gegen Entscheide auf dem Gebiet der fürsorgerischen Unterbringung (Artikel 439 Absatz 1 ZGB). Vorbehalten bleibt Absatz 3.
+
+<sup>2</sup> Das Verfahren richtet sich nach Artikel 450 - 450e ZGB. Im Übrigen sind die Bestimmungen des kantonalen Verwaltungsprozessrechts anwendbar.
+
+<sup>3</sup> Entscheide der Kindes- und Erwachsenenschutzbehörde, die ihr aufgrund des kantonalen Rechts zugewiesen sind, unterliegen der Verwaltungsbeschwerde. Vorbehalten bleiben abweichende gesetzliche Regelungen.
+
+[^art_66-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
+### II.[^ii_3_verfahren_vor_der_kindes_und_erwach-1] Verfahren vor der Kindes- und Erwachsenenschutzbehörde
+
+[^ii_3_verfahren_vor_der_kindes_und_erwach-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
+#### § 67[^art_67-1] Melderechte und -pflichten <a id="art-67"></a>
+
+<sup>1</sup> Jede Person kann der Kindes- und Erwachsenenschutzbehörde Meldung erstatten, wenn eine volljährige oder minderjährige Person hilfsbedürftig erscheint. Vorbehalten bleiben die Bestimmungen über das Berufsgeheimnis.
+
+<sup>2</sup> Personen, die in amtlicher Tätigkeit Kenntnis erhalten von einer hilfsbedürftig erscheinenden volljährigen oder minderjährigen Person, sind zur Meldung an die Kindes- und Erwachsenenschutzbehörde verpflichtet.
+
+[^art_67-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
+#### § 68[^art_68-1] Rechtshängigkeit des Verfahrens <a id="art-68"></a>
+
+<sup>1</sup> Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde wird rechtshängig durch: 11
+
+a. die Einreichung eines Antrags oder eines Gesuchs;
+
+b. eine Meldung, die nicht offensichtlich unbegründet ist;
+
+c. die Anrufung in den im ZGB geregelten Fällen;
+
+d. die Eröffnung von Amtes wegen.
+
+<sup>2</sup> Die Rechtshängigkeit des Verfahrens ist den betroffenen Personen schriftlich oder mündlich mitzuteilen. Erfolgt eine mündliche Mitteilung, so ist dies schriftlich festzuhalten.
+
+[^art_68-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
+#### § 69[^art_69-1] Spruchkörper <a id="art-69"></a>
+
+<sup>1</sup> Das Präsidium des Spruchkörpers leitet das Verfahren, beruft den Spruchköper ein und führt dessen Vorsitz. Es kann diese Aufgaben an ein Mitglied der Spruchkörper der eigenen Kindes- und Erwachsenenschutzbehörde oder anderer Kindes- und Erwachsenenschutzbehörden delegieren.
+
+<sup>2</sup> Der Spruchkörper fasst seine Entscheide in Dreierbesetzung. Vorbehalten bleibt § 64 Absatz 2.
+
+<sup>3</sup> Der Spruchkörper fasst seine Entscheide aufgrund der Akten. Er kann betroffene Personen oder Drittpersonen vorladen.
+
+<sup>4</sup> Das Verfahren richtet sich nach Artikel 443 ff. sowie Artikel 314 ff. ZGB. Im Übrigen sind die Bestimmungen des kantonalen Verwaltungsverfahrensrechts anwendbar.
+
+[^art_69-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
+#### § 70[^art_70-1] Anhörung <a id="art-70"></a>
+
+<sup>1</sup> In Verfahren auf Anordnung, Abänderung oder Aufhebung von Massnahmen sind die betroffenen Personen persönlich anzuhören, soweit dies nicht als unverhältnismässig erscheint. Vorbehalten bleibt Absatz 2.
+
+<sup>2</sup> In Verfahren bezüglich Massnahmen zum Schutz des Kindes oder des Kindesvermögens ist das Kind persönlich anzuhören, soweit nicht sein Alter oder andere wichtige Gründe dagegen sprechen.
+
+<sup>3</sup> Die persönlichen Anhörungen sind zu protokollieren. Bei der Anhörung von Kindern sind im Protokoll nur die für den Entscheid wesentlichen Ergebnisse festzuhalten.
+
+<sup>4</sup> Ist eine förmliche Anhörung nicht möglich, so ist über die Wahrnehmungen ein Protokoll zu führen.
+
+<sup>5</sup> Das Protokoll kann schriftlich, akustisch, audiovisuell oder mit anderen geeigneten technischen Hilfsmitteln aufgezeichnet werden.
+
+<sup>6</sup> Im Verfahren der fürsorgerischen Unterbringung gelten im Weiteren die Bestimmungen der §§ 79 Absatz 2 und 80 Absatz 3 dieses Gesetzes. 12
+
+[^art_70-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
+#### § 71[^art_71-1] Beizug von Sachverständigen <a id="art-71"></a>
+
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde sowie ihre Aufsichtsbehörde können Sachverständige beiziehen.
 
 <sup>2</sup> Private Sachverständige unterliegen derselben Pflicht zur Verschwiegenheit wie die Behörde, von der sie beigezogen werden.
 
-### III. Entmündigung und Beiratschaft
+[^art_71-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-#### § 69 Anzeigepflicht und Anzeigerecht <a id="art-69"></a>
+#### § 72[^art_72-1] Register über Erwachsenenschutzmassnahmen <a id="art-72"></a>
 
-<sup>1</sup> Personen, die einer amtlichen, aber keiner beruflichen Schweigepflicht unterstehen und die in ihrer amtlichen Tätigkeit von Fällen Kenntnis erhalten, in denen Anhaltspunkte für das Vorliegen eines Entmündigungs oder Beiratschaftsgrundes bestehen, sind verpflichtet, diese Fälle der Vormundschaftsbehörde anzuzeigen.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde führt ein Register über die Personen, die unter einer Massnahme des Erwachsenenschutzes stehen.
 
-<sup>2</sup> Personen, die einer beruflichen Schweigepflicht unterstehen und die in ihrer beruflichen oder amtlichen Tätigkeit von Fällen Kenntnis erhalten, in denen Anhaltspunkte für das Vorliegen eines Entmündigungs oder Beiratschaftsgrundes bestehen, sind berechtigt, diese Fälle der Vormundschaftsbehörde anzuzeigen.
+<sup>2</sup> Privatpersonen, welche ein Interesse glaubhaft machen, erhalten Auskunft über eine Einzelperson aus dem Register.
 
-#### § 70 Entgegennahme von Anzeigen, Antragstellung <a id="art-70"></a>
+<sup>3</sup> Behörden erhalten über eine Einzelperson Auskunft über diejenigen Daten aus dem Register, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
-<sup>1</sup> Die Vormundschaftsbehörde nimmt Anzeigen zur Einleitung eines Entmündigungs oder Beiratschaftsverfahrens entgegen.
+[^art_72-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>2</sup> Die Vormundschaftsbehörde hat dem Vormundschaftsamt unverzüglich Antrag zu stellen, wenn sie durch Anzeige oder durch eigene Wahrnehmung Kenntnis von einem Entmündigungs oder Beiratschaftsgrund erhält oder die betroffene Person das Begehren um Entmündigung bzw. Beiratschaft stellt. Der Antrag ist schriftlich begründet und unter Angabe der Beweismittel einzureichen. 11
+### III.[^iii_3_mandatsführung-1] Mandatsführung
 
-#### § 71 Untersuchung <a id="art-71"></a>
+[^iii_3_mandatsführung-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>1</sup> Das Vormundschaftsamt klärt den Sachverhalt von Amtes wegen ab.
+#### § 73[^art_73-1] Entschädigung der Mandatsführung <a id="art-73"></a>
 
-<sup>2</sup> Die Person, gegen die der Antrag auf Entmündigung oder Beiratschaft gestellt ist oder die ein Begehren um Entmündigung bzw. Beiratschaft gestellt hat, ist persönlich anzuhören.
+<sup>1</sup> Können die Entschädigung und der Spesenersatz für die Mandatsführung nicht aus dem Vermögen der betroffenen Person oder von allfällig unterhalts- oder unterstützungspflichtigen Personen derselben bezahlt werden, tragen die Einwohnergemeinden diese Kosten.
 
-<sup>3</sup> Die persönlichen Anhörungen sind zu protokollieren.
+<sup>2</sup> Kommt die betroffene Person nachträglich in günstige wirtschaftliche Verhältnisse, können die Einwohnergemeinden, die für die Kosten gemäss Absatz 1 aufgekommen sind, diese innert zehn Jahren seit Festsetzung der Entschädigung bzw. des Spesenersatzes zur Nachzahlung der Kosten verpflichten und auf zivilgerichtlichem Wege die Nachzahlung einklagen.
 
-<sup>4</sup> Ist eine förmliche Anhörung nicht möglich, so hat sich die Behörde anlässlich einer Begegnung über den Zustand der betroffenen Person ein Urteil zu bilden und über die Wahrnehmungen ein Protokoll zu führen.
+[^art_73-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-#### § 72 Gutachten <a id="art-72"></a>
+#### § 74[^art_74-1] Rechnung und Berichterstattung <a id="art-74"></a>
 
-<sup>1</sup> Liegen Anhaltspunkte für eine psychische Störung oder für eine Suchterkrankung vor, kann das Vormundschaftsamt die Begutachtung der betroffenen Person durch Sachverständige anordnen.
+<sup>1</sup> Die Mandatsträgerin bzw. der Mandatsträger hat in den von der Kindes- und Erwachsenenschutzbehörde angesetzten Zeitabständen, mindestens aber alle zwei Jahre, Rechnung abzulegen und Bericht über die Lage der betroffenen Person und die Ausübung des Mandats zu erstatten.
 
-<sup>2</sup> Für die Begutachtung gelten die Bestimmungen über das Verfahren und die gerichtliche Beurteilung bei der Begutachtung im Falle fürsorgerischer Freiheitsentziehung sinngemäss.
+<sup>2</sup> Die Rechnung enthält eine Übersicht über den aktuellen Bestand des Vermögens, die Veränderung des Vermögens in Bestand und Anlage sowie die Einnahmen und Ausgaben während der Rechnungsperiode. Alle Angaben sind zu belegen.
 
-<sup>3</sup> Verfügen die Kantonalen Krankenhäuser, insbesondere die Kantonalen Psychiatrischen Dienste, über Daten in psychiatrischen Vorakten über die zu begutachtende Person, so haben sie diese der mit der Begutachtung beauftragten Behörde oder Privatperson bekanntzugeben.
+<sup>3</sup> Die Mandatsträgerin bzw. der Mandatsträger legt die Rechnung und den Be- 13
 
-#### § 73 Aktenübermittlung, Antragstellung <a id="art-73"></a>
+richt innert drei Monaten seit Ablauf der Berichtsperiode der Kindes- und Erwachsenenschutzbehörde vor. Diese kann bei Vorliegen besonderer Gründe diese Frist verkürzen oder verlängern.
 
-Das Vormundschaftsamt übermittelt die Akten mit einem Antrag der Vormundschaftskommission zum Entscheid.
+<sup>4</sup> Die Kindes- und Erwachsenenschutzbehörde fasst ihren Entscheid über die Genehmigung von Rechnung und Bericht innert weiterer drei Monate.
 
-#### § 74 Beschwerde <a id="art-74"></a>
+<sup>5</sup> Die Schlussrechnung und der Schlussbericht sind innert drei Monaten seit Beendigung des Mandats vorzulegen. Die Kindes- und Erwachsenenschutzbehörde kann diese Frist bei Vorliegen besonderer Gründe verkürzen oder verlängern. Der Entscheid über die Genehmigung von Schlussrechnung und Schlussbericht erfolgt innert weiterer drei Monate.
 
-<sup>1</sup> Gegen die Entscheide der Vormundschaftskommission über die Entmündigung und Beiratschaft kann beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) Beschwerde erhoben werden.
+<sup>6</sup> Werden die Rechnung und der Bericht nicht fristgerecht vorgelegt, kann die Kindes- und Erwachsenenschutzbehörde diese auf Kosten der Mandatsträgerin bzw. des Mandatsträgers durch eine Drittperson erstellen lassen. Das Gleiche gilt bei mangelhafter Rechnungsablage und Berichterstattung.
 
-<sup>2</sup> Zur Beschwerde sind berechtigt:
+[^art_74-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-a. die Person, für welche die Entmündigung oder die Beiratschaft angeordnet wurde;
+#### § 75[^art_75-1] Kontrolle der Buchhaltung der Berufsbeistandschaften <a id="art-75"></a>
 
-b. die Ehegattin oder der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner sowie die unterstützungsberechtigten und unterstützungspflichtigen Verwandten;
+<sup>1</sup> Die Einwohnergemeinden kontrollieren periodisch bei den Berufsbeistandschaften die Buchhaltung und Gesamtbilanz sowie die Einhaltung der Vorschriften des Bundes über die Anlage und Aufbewahrung der Vermögen.
 
-c. die Vormundschaftsbehörde, die den Antrag gestellt hat.
+<sup>2</sup> Der Regierungsrat regelt die Anforderungen an die Personen, welche Kontrollen im Sinne von Absatz 1 vornehmen können.
 
-#### § 75 Kosten <a id="art-75"></a>
+[^art_75-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-Die Kosten für Gutachten, Gangentschädigungen für Anhörungen, Übersetzungen, Publikationen usw. werden in Rechnung gestellt, sofern die Entmündi- 12
+### IV.[^iv_2_pflegekinderwesen_unterhaltskosten-1] Pflegekinderwesen, Unterhaltskosten
 
-gung oder die Beiratschaft angeordnet worden ist. Sie sind aus dem Vermögen der entmündigten oder verbeirateten Person zu bezahlen.
+[^iv_2_pflegekinderwesen_unterhaltskosten-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-#### § 76 Aufhebung der Entmündigung und der Beiratschaft <a id="art-76"></a>
+#### § 76[^art_76-1] Pflegekinderwesen <a id="art-76"></a>
 
-Das Verfahren für die Entmündigung und die Beiratschaft findet sinngemäss Anwendung für deren Aufhebung.
+<sup>1</sup> Die Aufnahme eines minderjährigen Kindes zur Familienpflege im Sinne der Bundesgesetzgebung bedarf der Bewilligung der Kindes- und Erwachsenenschutzbehörde und untersteht deren Aufsicht.
 
-### IV. Vormundschaftsregister
+<sup>2</sup> Das Angebot zur entgeltlichen Aufnahme bis zu drei Monaten von minderjährigen nicht verwandten Kindern zur Familienpflege bedarf der Bewilligung der Kindes- und Erwachsenenschutzbehörde.
 
-#### § 77 Vormundschaftsregister <a id="art-77"></a>
+[^art_76-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>1</sup> Das Vormundschaftsamt führt ein Register über die Personen, die unter folgenden Massnahmen stehen:
+#### § 77[^art_77-1] Unterhaltskosten <a id="art-77"></a>
 
-a. Entmündigungen;
+Bei Nichtbezahlung von Kosten, die im Rahmen von Kindesschutzmassnahmen oder einer Vormundschaft anfallen und die Unterhaltskosten darstellen (Artikel 276 Absatz 1 ZGB), können die Kindes- und Erwachsenenschutzbehörde sowie die Mandatsträgerinnen und die Mandatsträger die Eltern auf zivilgerichtlichem Wege auf Bezahlung der Kosten einklagen. 14
 
-b. vorläufige Entziehungen der Handlungsfähigkeit;
+[^art_77-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-c. Beiratschaften;
+### V.[^v_1_fürsorgerische_unterbringung-1] Fürsorgerische Unterbringung
 
-d. Beistandschaften, die Mündige betreffen.
+[^v_1_fürsorgerische_unterbringung-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>2</sup> Die Vormundschaftsbehörden melden dem Vormundschaftsamt die vollziehbaren Entscheide über die Anordnung und Aufhebung von vorläufigen Entziehungen der Handlungsfähigkeit sowie von Beistandschaften, die Mündige betreffen.
+#### § 78[^art_78-1] Zuständigkeit <a id="art-78"></a>
 
-<sup>3</sup> Die Bezirksschreibereien haben einen elektronischen Zugriff auf diejenigen Daten des Vormundschaftsregisters, die sie zur Erfüllung ihrer gesetzlichen Aufgabe benötigen.
+<sup>1</sup> Der Spruchkörper der Erwachsenenschutzbehörde als Kollegium ist zuständig für die fürsorgerische Unterbringung und deren Aufhebung, wenn keine Gefahr im Verzuge liegt.
 
-<sup>4</sup> Privatpersonen, die ein berechtigtes Interesse glaubhaft machen, können im Rahmen von Absatz 5 gegen eine nach dem Aufwand bemessene Gebühr Auskunft über eine Einzelperson aus dem Register erhalten.
+<sup>2</sup> Jedes Mitglied der Spruchkörper der Erwachsenenschutzbehörden ist zuständig für die fürsorgerische Unterbringung und deren Aufhebung, wenn Gefahr im Verzuge liegt. Vorbehalten bleibt § 63 Absatz 4 dieses Gesetzes.
 
-<sup>5</sup> Auskunft an Privatpersonen wird erteilt über Personen, die unter vormundschaftlichen Massnahmen stehen, welche deren Handlungsfähigkeit beschränken oder publiziert wurden.
+[^art_78-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>6</sup> Das Vormundschaftsamt erteilt Behörden Auskunft über die Angaben aus dem Register, sofern diese die Personendaten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+#### § 79[^art_79-1] Fürsorgerische Unterbringung ohne Gefahr im Verzuge, <a id="art-79"></a>
 
-### V. Führung der vormundschaftlichen Mandate
+[^art_79-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-#### § 78 Inventaraufnahme <a id="art-78"></a>
+### Verfahren
 
-<sup>1</sup> Wo infolge Todesfalles ein Inventar durch die Bezirksschreiberei aufgenommen wird, hat diese der Vormundschaftsbehörde zu Handen der Inhaberin oder des Inhabers des vormundschaftlichen Mandats eine Abschrift zuzustellen. Es ist in 13
+<sup>1</sup> Liegt keine Gefahr im Verzuge, klärt die Erwachsenenschutzbehörde die persönlichen Verhältnisse der betroffenen Person umfassend ab.
 
-diesem Falle nur noch ein Inventar über diejenigen Vermögenswerte aufzunehmen (Artikel 398 Absatz 1 ZGB), die nicht im erbschaftsamtlichen Inventar aufgeführt sind.
+<sup>2</sup> Der Spruchkörper der Erwachsenenschutzbehörde hört in der Regel als Kollegium die betroffene Person persönlich an.
 
-<sup>2</sup> Die Aufnahme eines Inventars im Sinne von Artikel 398 Absatz 3 ZGB erfolgt nach den Bestimmungen über das öffentliche Inventar des Erbrechts.
+<sup>3</sup> Nötigenfalls ist der Bericht oder das Gutachten von Sachverständigen einzuholen.
 
-#### § 79 Verwahrung von Wertsachen, Anlage von Bargeld <a id="art-79"></a>
+<sup>4</sup> Ist eine psychiatrische Begutachtung unerlässlich und kann diese nicht ambulant durchgeführt werden, weist die Erwachsenenschutzbehörde die betroffene Person zur Begutachtung in eine geeignete Einrichtung ein. Die Bestimmungen über das Verfahren bei fürsorgerischer Unterbringung sind sinngemäss anwendbar.
 
-<sup>1</sup> Wertschriften, Kostbarkeiten, wichtige Dokumente und dergleichen sind unter der Aufsicht der Vormundschaftsbehörde bei einer Bank in Verwahrung zu geben, die dem Bundesgesetz über die Banken und Sparkassen[^art_79-1] unterstellt ist (Artikel 399 ZGB).
+#### § 80[^art_80-1] Fürsorgerische Unterbringung bei Gefahr im Verzuge, <a id="art-80"></a>
 
-<sup>2</sup> Bares Geld hat die Inhaberin oder der Inhaber des vormundschaftlichen Mandats zinstragend bei einer Bank anzulegen, die dem Bundesgesetz über die Banken und Sparkassen[^art_79-2] unterstellt ist (Artikel 401 ZGB).
+[^art_80-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-[^art_79-1]: SR 952.0
-[^art_79-2]: SR 952.0
+### Verfahren
 
-### VI. Rechnungsablage und Berichterstattung
+<sup>1</sup> Liegt Gefahr im Verzuge, kann die fürsorgerische Unterbringung ohne Einholung eines Berichts oder Gutachtens von Sachverständigen und ohne nähere Abklärung der persönlichen Verhältnisse der betroffenen Person angeordnet werden.
 
-#### § 80 Inhalt der Rechnung <a id="art-80"></a>
+<sup>2</sup> Die fürsorgerische Unterbringung bei Gefahr im Verzuge kann nur aufgrund eines ärztlichen Zeugnisses erfolgen, das sich auf eine unmittelbar vorausgegangene Untersuchung stützt.
 
-<sup>1</sup> Die Inhaberin oder der Inhaber des vormundschaftlichen Mandats legt alle zwei Jahre nach Schluss des Kalenderjahres Rechnung ab. Die Rechnung enthält alle Einnahmen und Ausgaben der abgelaufenen zwei Jahre und eine Übersicht über den Bestand des Mündelvermögens. Alle Ausgaben sind zu belegen. Die Vormundschaftsbehörde kann, wenn sie es für notwendig erachtet, alljährliche Rechnungsablegung verlangen.
+<sup>3</sup> Die betroffene Person ist spätestens innert 24 Stunden seit der fürsorgerischen Unterbringung bei Gefahr im Verzuge von einem Mitglied eines Spruchkörpers der Erwachsenenschutzbehörden persönlich anzuhören und sie ist mündlich und schriftlich darauf hinzuweisen, dass sie beim Präsidium des Kantonsgerichts, Abteilung Verfassungs und Verwaltungsrecht, Beschwerde erheben kann.
 
-<sup>2</sup> Die Rechnung ist von der Inhaberin oder dem Inhaber des vormundschaftlichen Mandats zu unterzeichnen, ebenso von der unter dem vormundschaftlichen Mandat stehenden Person, sofern diese gemäss Artikel 413 ZGB zur Rechnungsablegung zugezogen worden ist.
+<sup>4</sup> Entscheide über die fürsorgerische Unterbringung bei Gefahr im Verzuge und über die Entlassung von Personen, die bei Gefahr im Verzuge untergebracht 15
 
-<sup>3</sup> Die Inhaberin oder der Inhaber des vormundschaftlichen Mandats hat bei der Rechnungsablegung der Vormundschaftsbehörde über die persönlichen Verhältnisse der unter dem vormundschaftlichen Mandat stehenden Person Bericht zu erstatten, auch dann, wenn keine Rechnung abzulegen ist.
+wurden, können mündlich eröffnet und begründet werden. In diesen Fällen sind sie innerhalb der nächsten 48 Stunden schriftlich zu bestätigen und zu begründen.
 
-#### § 81 Prüfung und Genehmigung <a id="art-81"></a>
+<sup>5</sup> Entscheide der Einrichtung über die Zurückbehaltung von freiwillig eingetretenen Personen sind mündlich und schriftlich zu eröffnen und zu begründen und die betroffene Person ist mündlich und schriftlich darauf hinzuweisen, dass sie beim Präsidium des Kantonsgerichts, Abteilung Verfassungs- und Verwaltungsrecht, Beschwerde erheben kann. Diese Entscheide sind unverzüglich der Erwachsenenschutzbehörde mitzuteilen.
 
-<sup>1</sup> Die Inhaberin oder der Inhaber des vormundschaftlichen Mandats gibt die Rechnung spätestens Ende März der Vormundschaftsbehörde ab. Diese kann bei Vorliegen besonderer Gründe die Frist abkürzen oder verlängern. 14
+#### § 81[^art_81-1] Fürsorgerische Unterbringung bei Gefahr im Verzuge, Dauer <a id="art-81"></a>
 
-Die Vormundschaftsbehörde prüft die Rechnung und fasst ihren Entscheid über deren Genehmigung bis spätestens Ende Juni.
+Die bei Gefahr im Verzuge in einer Einrichtung untergebrachte Person wird spätestens nach sechs Wochen entlassen, sofern nicht bis zu diesem Zeitpunkt ein vollstreckbarer Unterbringungsentscheid der Erwachsenenschutzbehörde vorliegt.
 
-<sup>3</sup> Die Vormundschaftsbehörde kann in besonderen Fällen Private wie Buchhalterinnen oder Buchhalter, Treuhänderinnen oder Treuhänder usw. mit der Prüfung der Rechnung beauftragen. Für diese findet § 68 Absatz 2 dieses Gesetzes Anwendung.
+[^art_81-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-#### § 82 Schlussrechnung <a id="art-82"></a>
+#### § 82[^art_82-1] Entlassung <a id="art-82"></a>
 
-<sup>1</sup> Die Schlussrechnung (Artikel 451 ZGB) ist innert 3 Monaten seit Beendigung des vormundschaftlichen Mandats abzulegen. Die Vormundschaftsbehörde kann diese Frist bei Vorliegen besonderer Gründe abkürzen oder verlängern.
+<sup>1</sup> Jedes Mitglied der Spruchkörper der Erwachsenenschutzbehörden ist bei fürsorgerischer Unterbringung bei Gefahr im Verzuge zuständig für die Entlassung, ansonsten ist der Spruchkörper der Erwachsenenschutzbehörde als Kollegium zuständig. Vorbehalten bleibt § 63 Absatz 4 dieses Gesetzes.
 
-<sup>2</sup> Die Prüfung der Rechnung und der Entscheid über deren Genehmigung durch die Vormundschaftsbehörde erfolgen innert weiterer 3 Monate.
+<sup>2</sup> Die ärztliche Leitung der Einrichtung überprüft laufend, ob die Voraussetzungen für die fürsorgerische Unterbringung noch erfüllt sind. Ist dies nicht der Fall, so stellt sie unverzüglich der Erwachsenenschutzbehörde Antrag auf Entlassung.
 
-#### § 83 Beschwerde <a id="art-83"></a>
+<sup>3</sup> Die Erwachsenenschutzbehörde überprüft spätestens sechs Monate nach Beginn der fürsorgerischen Unterbringung ohne Gefahr im Verzuge, ob die Voraussetzungen noch erfüllt sind und ob die Einrichtung weiterhin geeignet ist. Innerhalb von weiteren sechs Monaten ist eine zweite Überprüfung vorzunehmen, anschliessend so oft wie nötig, mindestens aber jährlich (Artikel 431 ZGB). § 79 dieses Gesetzes gilt sinngemäss.
 
-<sup>1</sup> Gegen den Entscheid der Vormundschaftsbehörde über die Genehmigung der Rechnung kann beim Vormundschaftsamt Beschwerde erhoben werden.
+<sup>4</sup> Die ärztliche Leitung der Einrichtung leitet Entlassungsgesuche von Personen, gegen die eine fürsorgerische Unterbringung angeordnet worden ist, unverzüglich an die Erwachsenenschutzbehörde weiter.
 
-<sup>2</sup> Zur Beschwerde sind berechtigt:
+<sup>5</sup> Über Entlassungsanträge und Entlassungsgesuche ist unverzüglich zu entscheiden.
 
-a. die unter dem vormundschaftlichen Mandat stehende Person;
+[^art_82-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-b. nach deren Tod die Erben.
+#### § 83[^art_83-1] Kosten <a id="art-83"></a>
 
-### C. Kindesschutz
+<sup>1</sup> Die Kosten inklusive Auslagen, die im Rahmen des Verfahrens der fürsorgerischen Unterbringung anfallen, werden der betroffenen Person überbunden. Wird das Verfahren eingestellt oder erweist sich aufgrund richterlicher Feststellung, dass die Anordnung der fürsorgerischen Unterbringung von Anfang an unrecht- 16
 
-#### § 84 Anzeigepflicht und Anzeigerecht <a id="art-84"></a>
+mässig war, werden die Kosten durch die Einwohnergemeinden des Kindes- und Erwachsenenschutzkreises, deren Erwachsenenschutzbehörde die fürsorgerische Unterbringung angeordnet hat, übernommen.
 
-<sup>1</sup> Personen, die einer amtlichen, aber keiner beruflichen Schweigepflicht unterstehen und die in ihrer amtlichen Tätigkeit von Gefährdungen des Wohls unmündiger Kinder Kenntnis erhalten, welche ein behördliches Einschreiten zu deren Schutz erfordern, sind zur Anzeige an die Vormundschaftsbehörde verpflichtet.
+<sup>2</sup> Die Kosten des Aufenthaltes in der Einrichtung im Rahmen des Vollzugs der fürsorgerischen Unterbringung gehen unter Vorbehalt der Absätze 3 und 4 zulasten der betroffenen Person, sofern sie nicht durch Dritte übernommen werden.
 
-<sup>2</sup> Personen, die einer beruflichen Schweigepflicht unterstehen und die in ihrer beruflichen oder amtlichen Tätigkeit von Gefährdungen des Wohls unmündiger Kinder Kenntnis erhalten, welche ein behördliches Einschreiten zu deren Schutz erfordern, sind zur Anzeige an die Vormundschaftsbehörde berechtigt.
+<sup>3</sup> Sie werden durch die Einwohnergemeinden des Kindes- und Erwachsenenschutzkreises, deren Erwachsenenschutzbehörde die fürsorgerische Unterbringung angeordnet hat, übernommen, wenn sich aufgrund richterlicher Feststellung erweist, dass die Anordnung der fürsorgerischen Unterbringung unrechtmässig war.
 
-#### § 85 Kindesschutzmassnahmen <a id="art-85"></a>
+<sup>4</sup> Sie werden durch die Einrichtung übernommen, wenn sich aufgrund richterlicher Feststellung erweist, dass die Zurückbehaltung durch deren ärztliche Leitung unrechtmässig war.
 
-<sup>1</sup> Ist das Wohl des Kindes gefährdet und sorgen die Eltern nicht von sich aus für Abhilfe oder sind sie dazu ausserstande, so trifft die Vormundschaftsbehörde die geeigneten Massnahmen zum Schutze des Kindes.
+[^art_83-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>2</sup> Liegt die Zuständigkeit für Kindes und Jugendschutzmassnahmen kraft Bundes oder kantonalem Recht bei einer anderen Behörde und ist diese zu einem rechtzeitigen Eingreifen nicht in der Lage, so sind die vormundschaftlichen Behörden 15
+#### § 84[^art_84-1] Beschwerde bei fürsorgerischer Unterbringung <a id="art-84"></a>
 
-befugt, sofort die nötigen vorsorglichen Massnahmen zu treffen. Sie sind verpflichtet, die getroffenen Massnahmen am nächstfolgenden Arbeitstag jener Behörde zu melden, die ordentlicherweise für vorsorgliche Massnahmen zuständig ist. Diese entscheidet nach Anhören der Parteien über den Fortbestand der Massnahmen.
+<sup>1</sup> Beim Kantonsgericht, Abteilung Verfassungs und Verwaltungsrecht, kann Beschwerde erhoben werden gegen Entscheide über:
 
-#### § 86 Entziehung der elterlichen Sorge durch die vormundschaftliche Aufsichtsbehörde <a id="art-86"></a>
+a. Anordnung der Begutachtung;
 
-<sup>1</sup> Soll den Eltern gemäss Artikel 311 ZGB die elterliche Sorge entzogen werden, stellt die Vormundschaftsbehörde dem Vormundschaftsamt unverzüglich einen schriftlich begründeten Antrag.
+b. fürsorgerische Unterbringung;
 
-<sup>2</sup> Das Vormundschaftsamt klärt den Sachverhalt von Amtes wegen ab. Es ordnet, sofern notwendig, die Begutachtung des Kindes und der Eltern an.
+c. Zurückbehaltung durch die Einrichtung;
 
-<sup>3</sup> Die beteiligten Personen, insbesondere die Eltern und das Kind, sind anzuhören. Die persönlichen Anhörungen sind zu protokollieren.
+d. Abweisung von Entlassungsgesuchen und von Entlassungsanträgen der Einrichtung;
 
-<sup>4</sup> Das Vormundschaftsamt übermittelt die Akten mit einem Antrag der Vormundschaftskommission zum Entscheid.
+e. Behandlung einer psychischen Störung ohne Zustimmung;
 
-<sup>5</sup> Gegen die Entscheide des Vormundschaftsamtes über die Anordnung der Begutachtung und gegen die Entscheide der Vormundschaftskommission über die Entziehung der elterlichen Sorge kann beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) Beschwerde erhoben werden.
+f. Massnahmen zur Einschränkung der Bewegungsfreiheit.
 
-#### § 87 Entziehung der elterlichen Sorge durch die Vormundschaftsbehörde <a id="art-87"></a>
+<sup>2</sup> Bei fürsorgerischer Unterbringung bei Gefahr im Verzuge im Sinne von § 80 dieses Gesetzes, bei Zurückbehaltung durch die Einrichtung sowie bei Massnahmen zur Einschränkung der Be-wegungsfreiheit ist das Präsidium des Kantonsgerichts, Abteilung Verfassungs und Verwaltungsrecht, zuständig.
 
-<sup>1</sup> Die Vormundschaftsbehörde entzieht gemäss Artikel 312 ZGB die elterliche Sorge.
+<sup>3</sup> Die Beschwerde hat keine aufschiebende Wirkung, sofern die Erwachsenenschutzbehörde oder das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, nichts anderes verfügt. Sobald die Beschwerde beim Kantonsgericht, Abteilung Verfassungs und Verwaltungsrecht, eingegangen ist, ist dessen Präsidium für die Erteilung der aufschiebenden Wirkung zuständig. Dieses kann andere vorsorgliche Massnahmen treffen.
 
-<sup>2</sup> Gegen die Entscheide der Vormundschaftsbehörde kann beim Vormundschaftsamt Beschwerde erhoben werden.
+<sup>4</sup> Das Verfahren richtet sich nach Artikel 450 - 450e ZGB sowie nach den Bestimmungen über die verwaltungsgerichtliche Beschwerde.
 
-<sup>3</sup> Gegen die Entscheide des Vormundschaftsamtes kann beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) Beschwerde erhoben werden.
+[^art_84-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-#### § 88 Wiederherstellung der elterlichen Sorge <a id="art-88"></a>
+#### § 85[^art_85-1] Beschwerde gegen die Kostenentscheide <a id="art-85"></a>
 
-Das Verfahren der Entziehung der elterlichen Sorge findet sinngemäss Anwendung für deren Wiederherstellung.
+<sup>1</sup> Gegen die Kostenentscheide der Erwachsenenschutzbehörde kann beim 17
 
-#### § 89 Pflegekinderwesen <a id="art-89"></a>
+Kantonsgericht, Abteilung Verfassungs und Verwaltungsrecht, Beschwerde erhoben werden.
 
-Wer ein Kind, welches das 18. Altersjahr noch nicht vollendet hat, zur Familienpflege im Sinne von Artikel 4 Absatz 1 der Bundesverordnung vom 19. Oktober 1977[^art_89-1] über die Aufnahme von Kindern zur Pflege und Adoption aufnimmt, bedarf der Bewilligung und untersteht der Aufsicht. 16
+<sup>2</sup> Steht der Kostenentscheid im Zusammenhang mit einer fürsorgerischen Unterbringung bei Gefahr im Verzuge, ist das Präsidium des Kantonsgerichts, Abteilung Verfassungs- und Verwaltungsrecht, zuständig.
 
-[^art_89-1]: SR 211.222.338
+[^art_85-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-### D. Fürsorgerische Freiheitsentziehung
+### VI.[^vi_1_nachbetreuung_ambulante_massnahmen-1] Nachbetreuung, ambulante Massnahmen
 
-#### § 90 Zuständigkeit, Weisungsungebundenheit <a id="art-90"></a>
+[^vi_1_nachbetreuung_ambulante_massnahmen-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>1</sup> Die Aufsichtsbehörde für Vormundschaftswesen ist zuständig für die Anordnung und Aufhebung der fürsorgerischen Freiheitsentziehung bei mündigen oder entmündigten Personen.
+#### § 86[^art_86-1] Nachbetreuung <a id="art-86"></a>
 
-<sup>2</sup> Das Vormundschaftsamt sowie jedes Mitglied der Vormundschaftskommission ist zuständig, vorsorglich die fürsorgerische Freiheitsentziehung anzuordnen, wenn Gefahr im Verzuge liegt, und ist zuständig diesen Entscheid aufzuheben.
+<sup>1</sup> Vor der Aufhebung einer fürsorgerischen Unterbringung versucht die behandelnde Ärztin oder der behandelnde Arzt Massnahmen für die Nachbetreuung (§ 88 Absatz 1 dieses Gesetzes) mit der betroffenen Person zu vereinbaren.
 
-<sup>3</sup> Die Vormundschaftskommission ist zuständig, die fürsorgerische Freiheitsentziehung anzuordnen, wenn keine Gefahr im Verzuge liegt, und ist zuständig, diesen Entscheid aufzuheben.
+<sup>2</sup> Die vereinbarten Massnahmen für die Nachbetreuung oder das Nichtzustandekommen einer Vereinbarung sind schriftlich zu dokumentieren und der Erwachsenenschutzbehörde mitzuteilen.
 
-<sup>4</sup> Die Aufsichtsbehörde für Vormundschaftswesen ist hinsichtlich der Einleitung und Durchführung des Verfahrens der fürsorgerischen Freiheitsentziehung nicht an Weisungen der vorgesetzten Behörden gebunden.
+<sup>3</sup> Ist keine Vereinbarung zustande gekommen und besteht eine Rückfallgefahr und die Annahme, dass die betroffene Person bei einem Rückfall sich selbst an Leib und Leben gefährdet oder das Leben oder die körperliche Integrität Dritter gefährdet, ordnet die Erwachsenenschutzbehörde auf Antrag der behandelnden Ärztin oder des behandelnden Arztes die notwendigen Massnahmen für die Nachbetreuung an.
 
-#### § 91 Anzeige <a id="art-91"></a>
+[^art_86-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-Personen, die einer amtlichen oder beruflichen Schweigepflicht unterstehen und die in ihrer amtlichen oder beruflichen Tätigkeit von Fällen Kenntnis erhalten, in denen sich eine fürsorgerische Freiheitsentziehung aufdrängt, sind berechtigt, diese Fälle der Vormundschaftsbehörde und der Aufsichtsbehörde für Vormundschaftswesen anzuzeigen.
+#### § 87[^art_87-1] Ambulante Massnahmen <a id="art-87"></a>
 
-#### § 92 Fürsorgerische Freiheitsentziehung im ordentlichen Verfahren, Untersuchung <a id="art-92"></a>
+<sup>1</sup> Gegenüber Personen, die an einer psychischen Störung leiden und die sich selbst an Leib und Leben gefährden oder das Leben oder die körperliche Integrität Dritter gefährden, kann die Erwachsenenschutzbehörde ambulante Massnahmen anordnen, um eine Behandlung oder Betreuung im Rahmen der fürsorgerischen Unterbringung zu vermeiden.
 
-<sup>1</sup> Liegt keine Gefahr im Verzuge, klärt das Vormundschaftsamt die persönlichen Verhältnisse der betroffenen Person umfassend ab und nimmt unter Vorbehalt von Absatz 2 die erforderlichen Anhörungen vor, namentlich der der betroffenen Person Nahestehenden sowie der Behörden und Fachstellen, die sich mit der betroffenen Person befasst haben.
+<sup>2</sup> Ambulante Massnahmen können auch im Rahmen der Nachbetreuung im Anschluss an eine fürsorgerische Unterbringung vereinbart oder angeordnet werden.
 
-<sup>2</sup> Die Vormundschaftskommission hört die betroffene Person persönlich an.
+[^art_87-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>3</sup> Die persönlichen Anhörungen sind zu protokollieren.
+#### § 88[^art_88-1] Massnahmen im Einzelnen <a id="art-88"></a>
 
-#### § 93 Fürsorgerische Freiheitsentziehung im ordentlichen Verfahren, Gutachten <a id="art-93"></a>
+<sup>1</sup> Im Anschluss an eine fürsorgerische Unterbringung im Rahmen der Nachbetreuung (§ 86 Absatz 1 dieses Gesetzes) oder im Rahmen von ambulanten Massnahmen (§ 87 Absatz 1 dieses Gesetzes) kann die betroffene Person insbesondere verpflichtet werden: 18
 
-<sup>1</sup> Liegt keine Gefahr im Verzuge, darf die fürsorgerische Freiheitsentziehung nur aufgrund des Gutachtens von Sachverständigen angeordnet werden.
+a. sich einer ärztlichen oder psychologischen Untersuchung, Behandlung oder Kontrolle zu unterziehen;
 
-<sup>2</sup> Das Vormundschaftsamt ordnet die Begutachtung an. Nötigenfalls weist es die betroffene Person hierzu aufgrund eines ärztlichen Einweisungszeugnisses in eine Klinik ein. In diesem Falle gelten die Bestimmungen über die vorsorgliche Anordnung der fürsorgerischen Freiheitsentziehung sinngemäss. 17
+b. bestimmte Medikamente einzunehmen;
 
-Verfügen die Kantonalen Krankenhäuser, insbesondere die Kantonalen Psychiatrischen Dienste, über Daten in psychiatrischen Vorakten über die zu begutachtende Person, so haben sie diese der mit der Begutachtung beauftragten Behörde oder Privatperson bekanntzugeben.
+c. sich Alkohol- und anderen Suchtmitteltests zu unterziehen;
 
-#### § 94 Fürsorgerische Freiheitsentziehung im ordentlichen Verfahren, Entscheid <a id="art-94"></a>
+d. sich von einer Fachperson, Fachstelle oder Behörde betreuen zu lassen und deren Anweisungen zu befolgen;
 
-Das Vormundschaftsamt übermittelt die Akten mit einem Antrag der Vormundschaftskommission zum Entscheid.
+e. sich regelmässig bei einer bestimmten Fachperson, Fachstelle oder Behörde zu melden.
 
-#### § 95 Vorsorgliche fürsorgerische Freiheitsentziehung, Verfahren <a id="art-95"></a>
+<sup>2</sup> Die Massnahmen werden auf die Dauer von maximal zwei Jahren angeordnet. Sie können verlängert werden, sofern die Voraussetzungen noch erfüllt sind.
 
-<sup>1</sup> Liegt Gefahr im Verzuge, kann die fürsorgerische Freiheitsentziehung vorsorglich ohne Einholung eines Gutachtens und ohne nähere Abklärung der persönlichen Verhältnisse der betroffenen Person angeordnet werden.
+[^art_88-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>2</sup> Liegt noch kein Gutachten vor, so kann die Unterbringung oder Zurückbehaltung in einer Anstalt nur aufgrund eines ärztlichen Zeugnisses erfolgen, das sich auf eine unmittelbar vorausgegangene Untersuchung stützt.
+#### § 89[^art_89-1] Berichterstattung <a id="art-89"></a>
 
-<sup>3</sup> Die betroffene Person ist spätestens innert 24 Stunden seit der Unterbringung oder Zurückbehaltung in einer Anstalt von der Aufsichtsbehörde für Vormundschaftswesen persönlich anzuhören und sie ist mündlich und schriftlich darauf hinzuweisen, dass sie beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) Beschwerde erheben kann.
+<sup>1</sup> Die Fachpersonen, Fachstellen und Behörden, welche mit der Durchführung der vereinbarten oder angeordneten Massnahmen betraut sind, erstatten der Erwachsenenschutzbehörde Bericht:
 
-<sup>4</sup> Verfügungen über die vorsorgliche fürsorgerische Freiheitsentziehung und über die Entlassung vorsorglich untergebrachter oder zurückbehaltener Personen können mündlich eröffnet und begründet werden. In diesen Fällen sind sie innerhalb der nächsten 48 Stunden schriftlich zu bestätigen und zu begründen.
+a. nach einem Jahr oder jederzeit gemäss Anordnung der Erwachsenenschutzbehörde;
 
-#### § 96 Vorsorgliche fürsorgerische Freiheitsentziehung, Dauer <a id="art-96"></a>
+b. unverzüglich, wenn sich die betroffene Person den Massnahmen widersetzt oder entzieht oder ihre Anweisungen nicht befolgt.
 
-Die vorsorglich in einer Anstalt untergebrachte oder zurückbehaltene Person wird spätestens nach 10 Wochen entlassen, wenn die Vormundschaftskommission bzw. die ausserkantonale vormundschaftliche Behörde oder Stelle am Wohnsitz der betroffenen Person bis zu diesem Zeitpunkt nicht im ordentlichen Verfahren die fürsorgerische Freiheitsentziehung angeordnet hat.
+<sup>2</sup> Liegen die Voraussetzungen für vereinbarte oder angeordnete Massnahmen nicht mehr vor, ist dies der Erwachsenenschutzbehörde unverzüglich zu melden.
 
-#### § 97 Vollzug <a id="art-97"></a>
+[^art_89-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-Die Aufsichtsbehörde für Vormundschaftswesen kann für den Vollzug ihrer Entscheide nötigenfalls polizeiliche Hilfe beanspruchen.
+#### § 90[^art_90-1] Nichtbefolgen von Massnahmen <a id="art-90"></a>
 
-#### § 98 Entlassung <a id="art-98"></a>
+Bei Nichtbefolgen von vereinbarten oder angeordneten Massnahmen oder von Anweisungen der mit deren Durchführung betrauten Fachperson, Fachstelle oder Behörde prüft die Erwachsenenschutzbehörde, ob das Verfahren der fürsorgerischen Unterbringung einzuleiten ist.
 
-<sup>1</sup> Das Vormundschaftsamt und jedes Mitglied der Vormundschaftskommission ist bei vorsorglicher fürsorgerischer Freiheitsentziehung zuständig für die Entlas- 18
+[^art_90-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-sung, ansonsten ist die Vormundschaftskommission zuständig.
+#### § 91[^art_91-1] Beschwerde bei Nachbetreuung, ambulanten Massnahmen <a id="art-91"></a>
 
-<sup>2</sup> Die Anstaltsleitung überprüft laufend, ob die Voraussetzungen für die fürsorgerische Freiheitsentziehung noch erfüllt sind. Ist dies nicht der Fall, so stellt sie der Aufsichtsbehörde für Vormundschaftswesen Antrag auf Entlassung.
+Beim Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, kann Beschwerde erhoben werden gegen Anordnungen der Erwachsenenschutzbehörde von:
 
-<sup>3</sup> Hat keine zwischenzeitliche Entlassung stattgefunden, so entscheidet die Vormundschaftskommission spätestens 1 Jahr nach der letztmals von ihr durchgeführten Überprüfung, ob die fürsorgerische Freiheitsentziehung weiterzuführen ist. § 92 dieses Gesetzes gilt sinngemäss.
+a. Massnahmen für die Nachbetreuung;
 
-<sup>4</sup> Die Anstaltsleitung leitet Entlassungsgesuche von Personen, gegen die eine fürsorgerische Freiheitsentziehung angeordnet worden ist, unverzüglich an die zuständige Behörde weiter.
+b. ambulanten Massnahmen. 19
 
-<sup>5</sup> Über Entlassungsanträge und Entlassungsgesuche ist raschmöglichst zu entscheiden.
+[^art_91-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-#### § 99 Kosten <a id="art-99"></a>
+### VII.[^vii_1_sammelvermögen-1] Sammelvermögen
 
-<sup>1</sup> Die Kosten des Einweisungszeugnisses (§§ 93 Absatz 2, 95 Absatz 2 dieses Gesetzes) und der Begutachtung (§ 93 Absatz 1 dieses Gesetzes) sowie die Kosten für Gangentschädigungen für Anhörungen, Übersetzungen, polizeiliche Hilfe usw., die im Rahmen des Verfahrens der fürsorgerischen Freiheitsentziehung entstehen, werden der betroffenen Person überbunden. Wird das Verfahren eingestellt oder erweist sich aufgrund richterlicher Feststellung, dass die Anordnung der fürsorgerischen Freiheitsentziehung von Anfang an ungerechtfertigt war, werden die Kosten durch den Kanton übernommen.
+[^vii_1_sammelvermögen-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>2</sup> Die Kosten des Anstaltsaufenthaltes im Rahmen des Vollzugs der fürsorgerischen Freiheitsentziehung gehen zulasten der betroffenen Person. Sie werden durch die Wohnsitzgemeinde der betroffenen Person oder, bei ausserkantonalem Wohnsitz, durch den Kanton übernommen, wenn sich aufgrund richterlicher Feststellung erweist, dass die Anordnung der fürsorgerischen Freiheitsentziehung ungerechtfertigt war.
+#### § 92[^art_92-1] Sammelvermögen <a id="art-92"></a>
 
-<sup>3</sup> Die Kostenentscheide erfolgen im Rahmen der schriftlichen Eröffnung der Entscheide der Aufsichtsbehörde für Vormundschaftswesen.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist zuständig für Massnahmen bei fehlender Verwaltung oder Verwendung von Sammelvermögen (Artikel 89b ZGB).
 
-#### § 100 Beschwerde gegen die Freiheitsentziehung <a id="art-100"></a>
+<sup>2</sup> Gegen die Entscheide der Kindes- und Erwachsenenschutzbehörde kann beim Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, Beschwerde erhoben werden.
 
-<sup>1</sup> Gegen die Entscheide der Aufsichtsbehörde für Vormundschaftswesen über die Anordnung der ambulanten Begutachtung, die Unterbringung oder Zurückbehaltung in einer Anstalt und die Abweisung von Entlassungsgesuchen kann beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) Beschwerde erhoben werden.
+[^art_92-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>2</sup> Ist die Freiheitsentziehung als vorsorgliche Massnahme gemäss § 95 dieses Gesetzes angeordnet worden, so ist die präsidierende Person des Kantonsgerichts (Abteilung Verfassungs und Verwaltungsrecht) zuständig.
+### VIII.[^viii_3_verantwortlichkeit-1] Verantwortlichkeit
 
-<sup>3</sup> Die Beschwerde hemmt die Vollstreckung des Entscheids nicht. Das Vormund- 19
+[^viii_3_verantwortlichkeit-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-schaftsamt kann ihr jedoch aufschiebende Wirkung erteilen. Sobald die Beschwerde beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) eingegangen ist, ist dessen präsidierende Person zur Erteilung der aufschiebenden Wirkung zuständig. Sie kann andere vorsorgliche Massnahmen treffen.
+#### § 93[^art_93-1] Verantwortlichkeit <a id="art-93"></a>
 
-<sup>4</sup> Das Verfahren richtet sich nach Artikel 397e Ziffer 5 und Artikel 397f ZGB sowie nach den Bestimmungen über die verwaltungsgerichtliche Beschwerde.
+<sup>1</sup> Der Kanton haftet für widerrechtliches Handeln oder Unterlassen von Organen des Kindes- und Erwachsenenschutzes (Artikel 454 Absatz 3 ZGB).
 
-<sup>5</sup> Das Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) bzw. dessen präsidierende Person hat auf das Begehren der betroffenen Person um Feststellung der Rechtmässigkeit der fürsorgerischen Freiheitsentziehung, das im Rahmen einer Beschwerde gemäss Absatz 1 gestellt wurde, einzutreten, unabhängig davon, ob die betroffene Person zwischenzeitlich entlassen wurde.
+<sup>2</sup> Der Kanton hat ein doppeltes Rückgriffsrecht:
 
-#### § 101 Beschwerde gegen die Kostenentscheide <a id="art-101"></a>
+a. auf die Personen, welche die Verletzung absichtlich oder grobfahrlässig verursacht haben, sowie
 
-<sup>1</sup> Gegen die Kostenentscheide der Aufsichtsbehörde für Vormundschaftswesen kann beim Kantonsgericht (Abteilung Verfassungs und Verwaltungsrecht) Beschwerde erhoben werden.
+b. auf die Einwohnergemeinden des Kindes- und Erwachsenenschutzkreises, deren Organe des Kindes- und Erwachsenenschutzes die Verletzung verursacht haben.
 
-<sup>2</sup> Steht der Kostenentscheid im Zusammenhang mit einer vorsorglichen fürsorgerischen Freiheitsentziehung, ist die präsidierende Person des Kantonsgerichts (Abteilung Verfassungs und Verwaltungsrecht) zuständig.
+<sup>3</sup> Die Rückgriffsforderung verjährt ein Jahr nach dem Tag, an dem die Anerkennung oder die rechtskräftige Feststellung der Schadenersatzpflicht des Kantons erfolgt ist.
 
-<sup>3</sup> Zur Beschwerde sind berechtigt:
+[^art_93-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
-a. die betroffene Person;
+#### §§ 94 - 103[^art_94-1] <a id="art-94"></a> <a id="art-95"></a> <a id="art-96"></a> <a id="art-97"></a> <a id="art-98"></a> <a id="art-99"></a> <a id="art-100"></a> <a id="art-101"></a> <a id="art-102"></a> <a id="art-103"></a>
 
-b. die Volkswirtschafts und Sanitätsdirektion;
-
-c. die Wohnsitzgemeinde der betroffenen Person.
-
-#### § 102 Mitteilungen <a id="art-102"></a>
-
-<sup>1</sup> Hat die Aufsichtsbehörde für Vormundschaftswesen die Unterbringung oder Zurückbehaltung einer Person in einer Anstalt angeordnet oder ein Entlassungsgesuch abgewiesen, unterrichtet sie auch die der betroffenen Person Nahestehenden unverzüglich über diesen Entscheid.
-
-<sup>2</sup> Die Entscheide über fürsorgerische Freiheitsentziehung sind der Vormundschaftsbehörde am Wohnsitz der betroffenen Person mitzuteilen.
-
-<sup>3</sup> Die Anstaltsleitung benachrichtigt im Voraus die Vormundschaftsbehörde am Wohnsitz der betroffenen Person über den Zeitpunkt der Entlassung der Person, gegen die eine fürsorgerische Freiheitsentziehung im ordentlichen Verfahren angeordnet worden ist.
-
-### E. Verantwortlichkeit
-
-#### § 103 Verantwortlichkeit <a id="art-103"></a>
-
-<sup>1</sup> Wird der Schaden, für den die Inhaberin oder der Inhaber eines vormund- 20
-
-schaftlichen Mandats und die Mitglieder der Vormundschaftsbehörde verantwortlich sind, nicht gedeckt, so haftet für den Ausfall vorerst die beteiligte Einwohnergemeinde (Artikel 427 Absatz 2 ZGB).
-
-<sup>2</sup> Keine Haftbarkeit der Einwohnergemeinde besteht bei Einsetzung eines Familienrates (Artikel 362 - 366 ZGB).
-
-<sup>3</sup> Die Einwohnergemeinde hat die Mitglieder der Vormundschaftsbehörde sowie die Inhaberinnen und Inhaber eines vormundschaftlichen Mandats gegen Schäden, für welche diese gemäss Artikel 426 ZGB haften, angemessen zu versichern. Vorbehalten bleibt Absatz 4.
-
-<sup>4</sup> Der Kanton hat die Mitglieder sowie die Mitarbeiterinnen und Mitarbeiter der vormundschaftlichen Aufsichtsbehörden sowie die Amtsvormundinnen und Amtsvormünder gegen Schäden, für welche diese gemäss Artikel 426 ZGB haften, angemessen zu versichern.
+[^art_94-1]: Aufgehoben am 8. März 2012 (GS 37.893), mit Wirkung ab 1. Januar 2013.
 
 ## Fünfter Teil: Erbrecht
 
@@ -715,7 +781,7 @@ schaftlichen Mandats und die Mitglieder der Vormundschaftsbehörde verantwortlic
 
 Der Gemeinderat der Wohnsitzgemeinde ist zuständig für:
 
-a. das Erheben der Klage auf Vollziehung von Auflagen, welche die Gemeinde betreffen (Artikel 482 Absatz 1 ZGB);
+a. das Erheben der Klage auf Vollziehung von Auflagen, welche die Gemeinde betreffen (Artikel 482 Absatz 1 ZGB); 20
 
 b. die Stellung des Begehrens um Verschollenerklärung (Artikel 550 Absatz 1 ZGB).
 
@@ -735,7 +801,7 @@ e. die Massregeln zur Sicherung des Erbgangs: Siegelung, Inventar, Anordnung der
 
 f. den Erbenruf (Artikel 555 Absatz 1 ZGB);
 
-g. die Eröffnung von letztwilligen Verfügungen sowie von Ehe- und Erbverträgen (Artikel 556 - 558 ZGB); 21
+g. die Eröffnung von letztwilligen Verfügungen sowie von Ehe- und Erbverträgen (Artikel 556 - 558 ZGB);
 
 h. die Ausstellung der Erbenbescheinigung (Artikel 559 Absatz 1 ZGB);
 
@@ -763,11 +829,17 @@ s. die Bestimmung des Anrechnungswertes bei Grundstücken in der Erbteilung (Art
 
 t. die Aufbewahrung von Vermögensverträgen (Artikel 25 PartG);
 
-u. die Eröffnung von Vermögensverträgen (Artikel 25 PartG).
+u. die Eröffnung von Vermögensverträgen (Artikel 25 PartG). 21
 
-#### § 106 Justiz-, Polizei- und Militärdirektion <a id="art-106"></a>
+### Sicherheitsdirektion[^sicherheitsdirektion1-1]
 
-Die Justiz-, Polizei- und Militärdirektion ist zuständig für:
+[^sicherheitsdirektion1-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
+#### § 106 <a id="art-106"></a>
+
+Die Sicherheitsdirektion ist zuständig für:
+
+<sup>2</sup>
 
 a. das Erheben der Klage auf Vollziehung von Auflagen, die einen Bezirk oder den Kanton betreffen (Artikel 482 Absatz 1 ZGB);
 
@@ -779,7 +851,7 @@ d. die Aufsicht über die durch die Bezirksschreiberei durchgeführten Erbschaft
 
 #### § 107 Regierungsrat <a id="art-107"></a>
 
-Der Regierungsrat ist zuständig für die Beurteilung von Beschwerden gegen Verfügungen der Bezirksschreibereien im Erbschaftswesen. 22
+Der Regierungsrat ist zuständig für die Beurteilung von Beschwerden gegen Verfügungen der Bezirksschreibereien im Erbschaftswesen.
 
 ### B. Massregeln zur Sicherung der Erbschaft
 
@@ -797,9 +869,9 @@ Der Regierungsrat ist zuständig für die Beurteilung von Beschwerden gegen Verf
 
 a. wenn eine Erbin oder ein Erbe dauernd und ohne Vertretung abwesend ist,
 
-b. wenn eine Erbin oder ein Erbe die Siegelung der Erbschaft ausdrücklich verlangt,
+b. wenn eine Erbin oder ein Erbe die Siegelung der Erbschaft ausdrücklich verlangt, 22
 
-c. wenn die Erbschaftsgläubigerinnen oder Erbschaftsgläubiger es zur Sicherung ihrer Forderungen verlangen und sie die Gefahr der Benachteiligung glaubhaft machen.
+wenn die Erbschaftsgläubigerinnen oder Erbschaftsgläubiger es zur Sicherung ihrer Forderungen verlangen und sie die Gefahr der Benachteiligung glaubhaft machen.
 
 <sup>2</sup> Bei ausserordentlichen Todesfällen nimmt die Polizei Basel-Landschaft, die Untersuchungsrichterin oder der Untersuchungsrichter die Siegelung vor und erteilt den Auftrag, die Räumlichkeiten zu Lasten der Erbschaft zu reinigen.
 
@@ -815,9 +887,9 @@ a. einer Erbin oder eines Erben,
 
 b. der Steuerbehörde,
 
-c. einer ausserkantonalen Behörde. 23
+c. einer ausserkantonalen Behörde.
 
-Die Bezirksschreiberei nimmt das Inventar nach den in Artikel 581 ZGB für das öffentliche Inventar enthaltenen Vorschriften auf. Wenn nötig zieht sie weitere Sachverständige bei.
+<sup>4</sup> Die Bezirksschreiberei nimmt das Inventar nach den in Artikel 581 ZGB für das öffentliche Inventar enthaltenen Vorschriften auf. Wenn nötig zieht sie weitere Sachverständige bei.
 
 <sup>5</sup> Die Inventaraufnahme ist den Erbinnen und Erben anzukündigen.
 
@@ -837,7 +909,7 @@ Die Bezirksschreiberei nimmt das Inventar nach den in Artikel 581 ZGB für das �
 
 <sup>1</sup> Das Begehren um Aufnahme eines öffentlichen Inventars ist bei der Bezirksschreiberei mündlich oder schriftlich zu stellen.
 
-<sup>2</sup> Sofern in einem solchen Falle bereits ein Inventar nach § 110 dieses Gesetzes aufgenommen worden ist, so gilt dieses als öffentliches Inventar, andernfalls hat die Aufnahme des Inventars durch die Bezirksschreiberei sofort zu erfolgen.
+<sup>2</sup> Sofern in einem solchen Falle bereits ein Inventar nach § 110 dieses Gesetzes aufgenommen worden ist, so gilt dieses als öffentliches Inventar, andernfalls hat die Aufnahme des Inventars durch die Bezirksschreiberei sofort zu erfolgen. 23
 
 #### § 113 Vermögensverwaltung <a id="art-113"></a>
 
@@ -845,9 +917,9 @@ Die Bezirksschreiberei nimmt das Inventar nach den in Artikel 581 ZGB für das �
 
 <sup>2</sup> Fahrnisgegenstände, die leicht entwendet werden könnten, bares Geld und Wertpapiere sind nach ihrer Aufzeichnung im Inventar an sicherem Orte aufzubewahren. Grössere Barbeträge sind zu Gunsten der Erbmasse verzinslich anzulegen.
 
-<sup>3</sup> Fahrnisgegenstände, deren Aufbewahrung Kosten oder Schaden verursachen würde, oder die raschem Verderben oder der Entwertung ausgesetzt sein würden, sind öffentlich zu versteigern, sofern die Erbinnen oder Erben nicht anders verfügen. 24
+<sup>3</sup> Fahrnisgegenstände, deren Aufbewahrung Kosten oder Schaden verursachen würde, oder die raschem Verderben oder der Entwertung ausgesetzt sein würden, sind öffentlich zu versteigern, sofern die Erbinnen oder Erben nicht anders verfügen.
 
-Grundstücke können mit Einwilligung sämtlicher Erbinnen oder Erben sofort veräussert werden.
+<sup>4</sup> Grundstücke können mit Einwilligung sämtlicher Erbinnen oder Erben sofort veräussert werden.
 
 <sup>5</sup> Für die Fortsetzung des Gewerbes der Erblasserin oder des Erblassers sind die erforderlichen Anordnungen zu treffen, wenn eine Unterbrechung des Gewerbebetriebes der Erbschaft zum Nachteil gereichen könnte.
 
@@ -867,7 +939,7 @@ Wird die Frist für die Erklärung über den Erwerb der Erbschaft gemäss Artike
 
 #### § 116 Erwerb durch das Gemeinwesen <a id="art-116"></a>
 
-Die Bestimmungen über das öffentliche Inventar finden sinngemäss Anwendung auf den Rechnungsruf gemäss Artikel 592 ZGB.
+Die Bestimmungen über das öffentliche Inventar finden sinngemäss Anwendung auf den Rechnungsruf gemäss Artikel 592 ZGB. 24
 
 ### D. Erbteilung
 
@@ -883,9 +955,7 @@ c. eine Erbin oder ein Erbe die Mitwirkung der Bezirksschreiberei verlangt.
 
 #### § 118 Zerstückelungsverbot für Grundstücke <a id="art-118"></a>
 
-Für Grundstücke ausserhalb der Bauzonen sowie für Wald- und Rebgrundstücke 25
-
-gilt bei Erbteilungen das Zerstückelungsverbot von § 144 dieses Gesetzes.
+Für Grundstücke ausserhalb der Bauzonen sowie für Wald- und Rebgrundstücke gilt bei Erbteilungen das Zerstückelungsverbot von § 144 dieses Gesetzes.
 
 #### § 119 Schätzung von Grundstücken <a id="art-119"></a>
 
@@ -911,7 +981,7 @@ Der Gemeinderat der Wohnsitzgemeinde ist zuständig für den Erlass von Verboten
 
 #### § 122 Polizei Basel-Landschaft <a id="art-122"></a>
 
-Die Polizei Basel-Landschaft ist zuständig für die Entgegennahme der Fundanzeige (Art. 720 ZGB).
+Die Polizei Basel-Landschaft ist zuständig für die Entgegennahme der Fundanzeige (Art. 720 ZGB). 25
 
 #### § 123 Bezirksschreiberei <a id="art-123"></a>
 
@@ -923,11 +993,15 @@ b. die Verlegung der Pfandhaft (Artikel 833 und 852 ZGB),
 
 c. die Zahlung der Grundpfandschuldnerschaft (Artikel 861 Absatz 2 ZGB),
 
-d. die Vornahme von Viehverpfändungen (Artikel 885 Absatz 3 ZGB). 26
+d. die Vornahme von Viehverpfändungen (Artikel 885 Absatz 3 ZGB).
 
-#### § 124 Justiz-, Polizei- und Militärdirektion <a id="art-124"></a>
+### Sicherheitsdirektion[^sicherheitsdirektion1-2]
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für die:
+[^sicherheitsdirektion1-2]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
+#### § 124 <a id="art-124"></a>
+
+<sup>1</sup> [^art_124-1] Die Sicherheitsdirektion ist zuständig für die:
 
 a. Verwahrung, Versteigerung und Verwertung von Fundgegenständen (Artikel 721 ZGB),
 
@@ -941,6 +1015,8 @@ e. die Bewilligung zum Betrieb eines Pfandleihgewerbes (Artikel 907 ZGB).
 
 <sup>2</sup> Das Nähere über das Fundwesen regelt der Regierungsrat.
 
+[^art_124-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
 ### B. Bestandteile und Zugehör, herrenloses Land
 
 #### § 125 Bestandteile <a id="art-125"></a>
@@ -953,11 +1029,11 @@ b. bei Gebäuden, was mit denselben niet- und nagelfest verbunden ist und von de
 
 #### § 126 Zugehör <a id="art-126"></a>
 
-<sup>1</sup> Als Zugehör im Sinne von Artikel 644 und 645 ZGB (Ortsgebrauch) sind zu betrachten:
+<sup>1</sup> Als Zugehör im Sinne von Artikel 644 und 645 ZGB (Ortsgebrauch) sind zu betrachten: 26
 
 a. bei Grundstücken, die auf denselben vorhandenen und für sie bestimmten Pfähle sowie der auf den Grundstücken und in den Düngstätten vorhandene Dünger;
 
-b. bei Gebäuden, die für sie bestimmten und ihnen zu dienenden Sachen, wie Schlüssel, Leitern, Türen, Fenster, Vorfenster, Fensterläden, auch wenn sie ausgehängt sind, Hausglocken, Storen, Vorhangstangen, angepasste Bodenbeläge, bewegliche Öfen und Herde, soweit nicht in den Boden eingebaute oder mit einer Feuermauer in feste Verbindung gebrachte Öfen und Herde vorhanden sind, Waschmaschinen und Waschtröge, Fasslager und Gestelle in Kellern, vorrätige Ziegel usw.; 27
+b. bei Gebäuden, die für sie bestimmten und ihnen zu dienenden Sachen, wie Schlüssel, Leitern, Türen, Fenster, Vorfenster, Fensterläden, auch wenn sie ausgehängt sind, Hausglocken, Storen, Vorhangstangen, angepasste Bodenbeläge, bewegliche Öfen und Herde, soweit nicht in den Boden eingebaute oder mit einer Feuermauer in feste Verbindung gebrachte Öfen und Herde vorhanden sind, Waschmaschinen und Waschtröge, Fasslager und Gestelle in Kellern, vorrätige Ziegel usw.;
 
 c. bei Fabriken und andern gewerblichen Betrieben, die darin befindlichen und ihrer Konstruktion nach für das Werk berechneten, wenn auch nicht damit verbundenen Vorrichtungen und die dazu gehörenden Gerätschaften und Werkzeuge.
 
@@ -985,7 +1061,9 @@ In Bezug auf Grabungen, Aufschüttungen und Bauten sind die Vorschriften des Rau
 
 #### § 130 Einfriedungen <a id="art-130"></a>
 
-<sup>1</sup> Grünhecken dürfen gegen den Willen der nachbarlichen Grundeigentümerschaft nicht näher als sechzig Zentimeter von der Grenze und nicht höher als ihre dreifache Distanz von derselben gehalten werden.
+<sup>1</sup> Grünhecken dürfen gegen den Willen der nachbarlichen Grundeigentümer- 27
+
+schaft nicht näher als sechzig Zentimeter von der Grenze und nicht höher als ihre dreifache Distanz von derselben gehalten werden.
 
 <sup>2</sup> Für andere Einfriedungen gelten die Bestimmungen des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_130-1] (RBG).
 
@@ -993,9 +1071,7 @@ In Bezug auf Grabungen, Aufschüttungen und Bauten sind die Vorschriften des Rau
 
 #### § 131 Pflanzen <a id="art-131"></a>
 
-<sup>1</sup> Zwergobstbäume, andere Gartenbäume, Ziersträucher, kleine Zierbäume sowie 28
-
-Reben dürfen nicht näher als einen halben Meter von der Nachbargrenze entfernt gepflanzt werden.
+<sup>1</sup> Zwergobstbäume, andere Gartenbäume, Ziersträucher, kleine Zierbäume sowie Reben dürfen nicht näher als einen halben Meter von der Nachbargrenze entfernt gepflanzt werden.
 
 <sup>2</sup> Einzelne Waldbäume, grosse Zierbäume (wie Pappeln, Kastanienbäume und dergleichen), sowie Nussbäume dürfen auf öffentlichen Plätzen und in privaten Gartenanlagen um Wohnhäuser nicht näher als sechs Meter von der Nachbargrenze entfernt gepflanzt werden.
 
@@ -1017,9 +1093,11 @@ Reben dürfen nicht näher als einen halben Meter von der Nachbargrenze entfernt
 
 #### § 134 Bäume längs öffentlicher Strassen und Plätze <a id="art-134"></a>
 
-<sup>1</sup> Gegenüber Kantons- und Gemeindestrassen soll die Entfernung der Bäume vier Meter vom Strassenrand betragen; Ausnahmen können durch die Bau- und Umweltschutzdirektion bzw. durch den Gemeinderat gestattet werden. Der Strassenverkehr darf in keiner Weise beeinträchtigt werden.
+<sup>1</sup> Gegenüber Kantons- und Gemeindestrassen soll die Entfernung der Bäume vier Meter vom Strassenrand betragen; Ausnahmen können durch die Bau- und 28
 
-<sup>2</sup> Kanton und Gemeinden sind berechtigt, öffentlichen Strassen und Plätzen entlang Bäume zu pflanzen, auch wenn die in § 131 und § 132 dieses Gesetzes vorgeschriebenen Abstände von den Nachbargrundstücken nicht vorhanden sind. 29
+Umweltschutzdirektion bzw. durch den Gemeinderat gestattet werden. Der Strassenverkehr darf in keiner Weise beeinträchtigt werden.
+
+<sup>2</sup> Kanton und Gemeinden sind berechtigt, öffentlichen Strassen und Plätzen entlang Bäume zu pflanzen, auch wenn die in § 131 und § 132 dieses Gesetzes vorgeschriebenen Abstände von den Nachbargrundstücken nicht vorhanden sind.
 
 #### § 135 Fahr- und Wenderecht für landwirtschaftliche Maschinen <a id="art-135"></a>
 
@@ -1049,11 +1127,11 @@ Die Grundeigentümerschaft ist verpflichtet, die Grenzen ihrer Liegenschaft mit 
 
 <sup>1</sup> Das Betreten fremden Grundeigentums zur Ausübung der Jagd und der Fischerei ist den Jagd- und Fischereiberechtigten gestattet; sie sind jedoch für den Schaden, den sie dabei verursachen, verantwortlich.
 
-<sup>2</sup> Eine jagdberechtigte Person, welche Wild innerhalb ihres Pachtgebietes beschossen und verwundet hat, ist nicht berechtigt, es in ein angrenzendes fremdes Pachtrevier zu verfolgen und dort in Besitz zu nehmen. Vorbehalten bleiben vereinbarte Wildfolgeabkommen.
+<sup>2</sup> Eine jagdberechtigte Person, welche Wild innerhalb ihres Pachtgebietes beschossen und verwundet hat, ist nicht berechtigt, es in ein angrenzendes frem- 29
 
-<sup>3</sup> Die Befugnis zum Betreten fremden Grundeigentums erstreckt sich jedoch nicht auf Grundstücke, welche in Verbindung mit Gebäuden stehen und mit diesen eingefriedet sind, ferner nicht auf Grundstücke, welche dem Eintritt fremder Personen überhaupt durch Mauern, Gitter oder andere ständige Einfriedigungen 30
+des Pachtrevier zu verfolgen und dort in Besitz zu nehmen. Vorbehalten bleiben vereinbarte Wildfolgeabkommen.
 
-verschlossen sind. Unter ständigen Einfriedigungen sind nur dauerhafte, speziell zur Abhaltung von Menschen bestimmte Einfriedigungen zu verstehen, nicht aber blosse Stangenzäune und einfache Drahtzäune, wie sie z.B. auf Weiden zur Zurückhaltung des Viehs dienen.
+<sup>3</sup> Die Befugnis zum Betreten fremden Grundeigentums erstreckt sich jedoch nicht auf Grundstücke, welche in Verbindung mit Gebäuden stehen und mit diesen eingefriedet sind, ferner nicht auf Grundstücke, welche dem Eintritt fremder Personen überhaupt durch Mauern, Gitter oder andere ständige Einfriedigungen verschlossen sind. Unter ständigen Einfriedigungen sind nur dauerhafte, speziell zur Abhaltung von Menschen bestimmte Einfriedigungen zu verstehen, nicht aber blosse Stangenzäune und einfache Drahtzäune, wie sie z.B. auf Weiden zur Zurückhaltung des Viehs dienen.
 
 #### § 140 Quellenrecht <a id="art-140"></a>
 
@@ -1077,9 +1155,11 @@ Liegen sachliche Gründe vor, kann eine Bodenverbesserung Flächen in Bau und Sp
 
 #### § 144 Zerstückelungsverbot für Grundstücke ausserhalb der Bauzone sowie für Wald- und Rebgrundstücke <a id="art-144"></a>
 
-<sup>1</sup> Die Aufteilung von Grundstücken ausserhalb der Bauzonen und von Waldgrundstücken in kleinere Einheiten als 25 Aren und 15 Aren für Rebgrundstücke ist untersagt (Zerstückelungsverbot).
+<sup>1</sup> Die Aufteilung von Grundstücken ausserhalb der Bauzonen und von Wald- 30
 
-<sup>2</sup> Die Volkswirtschafts- und Sanitätsdirektion kann Ausnahmen vom Zerstückelungsverbot bewilligen: 31
+grundstücken in kleinere Einheiten als 25 Aren und 15 Aren für Rebgrundstücke ist untersagt (Zerstückelungsverbot).
+
+<sup>2</sup> Die Volkswirtschafts- und Sanitätsdirektion kann Ausnahmen vom Zerstückelungsverbot bewilligen:
 
 a. für Haus- und Hofplätze, Gärten, Baumgärten, Pflanzplätze und Rebgrundstücke;
 
@@ -1113,7 +1193,7 @@ Die Vorschriften des Zivilgesetzbuches betreffend die einseitige Ablösung von G
 
 #### 1
 
-#### 3
+#### 4
 
 ##### § 148 Gesetzliche Grundpfandrechte <a id="art-148"></a>
 
@@ -1121,13 +1201,15 @@ Ein gesetzliches Grundpfandrecht besteht, ohne Eintragung im Grundbuch und allen
 
 a. die auf die Grundstücke entfallende Vermögenssteuer zu Gunsten von Kanton und Gemeinden, für das vergangene und für das laufende Jahr;
 
-b. die Immobiliensteuern gemäss § 70 des Gesetzes vom 7. Februar 1974 über die Staats- und Gemeindesteuern (Steuergesetz);
+b. die Immobiliensteuern gemäss § 70 des Gesetzes vom 7. Februar 1974 über die Staats- und Gemeindesteuern (Steuergesetz); 31
 
-c. die Erbschafts- und Schenkungssteuern gemäss § 23 des Gesetzes vom 7. Januar 1980[^art_148-1] über die Erbschafts- und die Schenkungssteuer; 32
+die Erbschafts- und Schenkungssteuern gemäss § 23 des Gesetzes vom
+
+- 7. Januar 1980[^art_148-1] über die Erbschafts- und die Schenkungssteuer;
 
 d. die Beurkundungs- und Grundbuchgebühren für Grundstückgeschäfte sowie die Vermessungskosten für Kanton und Gemeinden;
 
-<sup>1</sup> e. die Versicherungsprämien, die Brandschutzabgaben und die Schätzungskosten der  Gebäude- und Grundstückversicherung gemäss § 38 des Gesetzes  vom 12. Januar 1981[^art_148-2]  über  die  Versicherung  von Gebäuden und Grundstücken (Sachversicherungsgesetz);
+<sup>2</sup> e. die Versicherungsprämien, die Brandschutzabgaben und die Schätzungskosten der  Gebäude- und Grundstückversicherung gemäss § 38 des Gesetzes  vom 12. Januar 1981[^art_148-2]  über  die  Versicherung  von Gebäuden und Grundstücken (Sachversicherungsgesetz);
 
 f. für Kosten, Beiträge und Gebühren zugunsten des Kantons und der Gemeinden sowie für Kosten im Zusammenhang mit Ersatzvornahmen gestützt auf die §§ 16, 19, 32 und 34 des Gesetzes vom 1. April 2004 über den Wasserbau und die Nutzung der Gewässer;
 
@@ -1151,15 +1233,13 @@ k. die Restkosten bei Bodenverbesserungen zu Gunsten der durchführenden Körper
 
 <sup>1</sup> Die gesetzlichen Grundpfandrechte stehen unter sich alle im gleichen Rang und gehen den anderen eingetragenen Belastungen vor. Ausgenommen von dieser Rangordnung bleibt das gesetzliche Grundpfandrecht gemäss § 23 des Gesetzes vom 7. Januar 1980[^art_149-1] über die Erbschafts- und die Schenkungssteuer, das allen anderen auch gesetzlichen Pfandrechten vorgeht.
 
-<sup>2</sup> Soweit die gesetzlichen Grundpfandrechte verfallene Forderungen betreffen, werden diese gerechnet im Falle der Grundpfandverwertung von der Stellung des Verwertungsbegehrens, im Falle des Konkurses von der Konkurseröffnung.
+<sup>2</sup> Soweit die gesetzlichen Grundpfandrechte verfallene Forderungen betreffen, werden diese gerechnet im Falle der Grundpfandverwertung von der Stellung des Verwertungsbegehrens, im Falle des Konkurses von der Konkurseröffnung. 32
 
 [^art_149-1]: GS 27.729, SGS 334
 
 ##### § 150 Schuldbrief, amtliche Schätzung <a id="art-150"></a>
 
-Für die Errichtung von Schuldbriefen im Sinne von Artikel 843 ZGB kann von der 33
-
-Gläubigerin oder vom Gläubiger und von der Schuldnerin oder vom Schuldner auf die amtliche Schätzung abgestellt werden.
+Für die Errichtung von Schuldbriefen im Sinne von Artikel 843 ZGB kann von der Gläubigerin oder vom Gläubiger und von der Schuldnerin oder vom Schuldner auf die amtliche Schätzung abgestellt werden.
 
 ##### § 151 Schätzung durch Sachverständige <a id="art-151"></a>
 
@@ -1173,7 +1253,7 @@ Jede Bezirksschreiberei führt für ihren Bezirksschreibereikreis ein Verschreib
 
 #### § 153 Pfandleihgewerbe <a id="art-153"></a>
 
-<sup>1</sup> Die Bewilligung für den Betrieb des Pfandleihgewerbes wird von der Justiz-, Polizei- und Militärdirektion für jeweils 3 Jahre erteilt.
+<sup>1</sup> Die Bewilligung für den Betrieb des Pfandleihgewerbes wird von der Sicherheitsdirektion[^art_153-1] für jeweils 3 Jahre erteilt.
 
 <sup>2</sup> Die Bewerberin oder der Bewerber muss Gewähr für eine klaglose Geschäftsführung bieten.
 
@@ -1185,19 +1265,24 @@ Jede Bezirksschreiberei führt für ihren Bezirksschreibereikreis ein Verschreib
 
 <sup>6</sup> Der Polizei ist jederzeit Zutritt zu den Geschäftslokalen und Einsicht in die Bücher und Besichtigung der Pfänder zu gestatten. Werden Gegenstände zum Versatz angeboten, welche Verdacht erregen, so hat die Inhaberin oder der Inhaber eines Pfandleihgewerbes sofort die Polizei zu benachrichtigen.
 
+[^art_153-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
 ### G. Grundbuch
 
 #### § 154 Grundbuchwesen <a id="art-154"></a>
 
-<sup>1</sup> Als Grundbuchämter werden die Bezirksschreibereien bezeichnet. Sie führen das Grundbuch gemeindeweise.
+<sup>1</sup> Als Grundbuchämter werden die Bezirksschreibereien bezeichnet. Sie führen das Grundbuch gemeindeweise. 33
 
-<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion übt die Aufsicht über das Grundbuchwesen aus. 34
+Die Sicherheitsdirektion[^art_154-1] übt die Aufsicht über das Grundbuchwesen aus.
 
-Gegen Verfügungen der Bezirksschreibereien im Grundbuchwesen kann innert 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+<sup>3</sup> Gegen Verfügungen der Bezirksschreibereien im Grundbuchwesen kann innert 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
 
 <sup>4</sup> Das Grundbuch wird mit elektronischer Datenverarbeitung geführt. Der Regierungsrat regelt das Nähere über das EDV-Grundbuch und den elektronischen Zugriff auf die Daten des Grundbuchs.
 
-<sup>5</sup> Die Justiz-, Polizei- und Militärdirektion kann überprüfen, ob die Benutzerkreise den elektronischen Zugriff auf die Daten des Grundbuchs ordnungsgemäss ausüben. Sie kann dafür auf deren Kosten externe Fachstellen beiziehen. Bei Missbrauch kann die Zugangsberechtigung aufgehoben werden.
+<sup>5</sup> Die Sicherheitsdirektion[^art_154-2] kann überprüfen, ob die Benutzerkreise den elektronischen Zugriff auf die Daten des Grundbuchs ordnungsgemäss ausüben. Sie kann dafür auf deren Kosten externe Fachstellen beiziehen. Bei Missbrauch kann die Zugangsberechtigung aufgehoben werden.
+
+[^art_154-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_154-2]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
 #### § 155 Liegenschaften des Kantons und der Gemeinden <a id="art-155"></a>
 
@@ -1227,7 +1312,7 @@ e. die Betreiberinnen und Betreiber von Elektrizitätsverteilnetzen.
 
 <sup>2</sup> Die Gemeinde führt kein eigenes Katasterbuch, wenn sie einen elektronischen Zugriff auf die Daten des Grundbuchs hat, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben notwendig ist.
 
-<sup>3</sup> Das Nähere regelt der Regierungsrat. 35
+<sup>3</sup> Das Nähere regelt der Regierungsrat. 34
 
 ## Siebter Teil: Gebühren und Entschädigungen
 
@@ -1235,11 +1320,14 @@ e. die Betreiberinnen und Betreiber von Elektrizitätsverteilnetzen.
 
 <sup>1</sup> Für Verrichtungen und Verfügungen, wie sie im ZGB und in diesem Gesetz vorgesehen sind, werden Aufwandgebühren erhoben.
 
-<sup>2</sup> Vorbehalten bleibt die Entschädigung für die vormundschaftliche Mandatsführung gemäss Artikel 416 ZGB.
+<sup>2</sup> Vorbehalten bleiben die Entschädigung und der Spesenersatz für die Mandatsführung im Kindes- und Erwachsenenschutzbereich.[^art_158-1]
 
-<sup>3</sup> Der Regierungsrat erlässt einen Gebührentarif und regelt die Entschädigung im Sinne von Artikel 416 ZGB.
+<sup>3</sup> Der Regierungsrat erlässt einen Gebührentarif und regelt die Entschädigung und den Spesenersatz für die Mandatsführung im Kindes- und Erwachsenenschutzbereich.[^art_158-2]
 
 <sup>4</sup> Vorbehalten bleibt der Gebührentarif für die privaten Notarinnen und Notare.
+
+[^art_158-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_158-2]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
 ## Achter Teil: Grundbuchanlegung und Amtliche Vermessung
 
@@ -1247,7 +1335,9 @@ e. die Betreiberinnen und Betreiber von Elektrizitätsverteilnetzen.
 
 #### § 159 Zuständigkeit <a id="art-159"></a>
 
-Das Grundbuchamt ist unter der Verfahrensleitung der Justiz-, Polizei- und Militärdirektion zuständig, um das Grundbuch anzulegen.
+Das Grundbuchamt ist unter der Verfahrensleitung der Sicherheitsdirektion[^art_159-1] zuständig, um das Grundbuch anzulegen.
+
+[^art_159-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
 #### § 160 Ermittlung der dinglichen Rechte, Bekanntmachung <a id="art-160"></a>
 
@@ -1261,9 +1351,9 @@ Das Grundbuchamt ist unter der Verfahrensleitung der Justiz-, Polizei- und Milit
 
 a. bei Dienstbarkeiten und Grundlasten: die genaue Umschreibung des Rechts, Namen und Wohnort der berechtigten Person, die Angabe des Titels, auf den sich das Recht stützt, die Angabe des berechtigten und des belasteten Grundstückes, Namen und Wohnort der Eigentümerschaft des belasteten Grundstückes;
 
-b. bei Grundpfandrechten: die Pfandsumme, die Angabe des Forderungstitels, Namen und Wohnort von Gläubigerschaft und Schuldnerschaft.
+b. bei Grundpfandrechten: die Pfandsumme, die Angabe des Forderungstitels, Namen und Wohnort von Gläubigerschaft und Schuldnerschaft. 35
 
-<sup>2</sup> Das Grundbuchamt hat die Eingaben zu prüfen und die nötigen Ergänzungen zu verlangen oder selbst für diese besorgt zu sein. Es hat alles zu tun, um den Bestand der dinglichen Rechte so klar als möglich darzustellen. 36
+Das Grundbuchamt hat die Eingaben zu prüfen und die nötigen Ergänzungen zu verlangen oder selbst für diese besorgt zu sein. Es hat alles zu tun, um den Bestand der dinglichen Rechte so klar als möglich darzustellen.
 
 #### § 162 Eintragung im provisorischen Grundbuch und Auflage <a id="art-162"></a>
 
@@ -1281,17 +1371,19 @@ b. bei Grundpfandrechten: die Pfandsumme, die Angabe des Forderungstitels, Namen
 
 #### § 164 Einsprachen <a id="art-164"></a>
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion beurteilt die erhobenen Einsprachen.
+<sup>1</sup> Die Sicherheitsdirektion[^art_164-1] beurteilt die erhobenen Einsprachen.
 
 <sup>2</sup> Der Regierungsrat entscheidet über unerledigte Einsprachen. Er kann sowohl über den Bestand als auch den Inhalt des streitigen dinglichen Rechtes entscheiden.
 
-<sup>3</sup> Gegen Entscheide des Regierungsrates kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden.
+<sup>3</sup> Gegen Entscheide des Regierungsrates kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden. 36
+
+[^art_164-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
 #### § 165 Sicherung streitiger dinglicher Rechte <a id="art-165"></a>
 
-<sup>1</sup> Die Eintragungen in das Grundbuch können stattfinden, bevor Beschwerden durch das Kantonsgericht erledigt sind. 37
+<sup>1</sup> Die Eintragungen in das Grundbuch können stattfinden, bevor Beschwerden durch das Kantonsgericht erledigt sind.
 
-Die Sicherung der streitigen dinglichen Rechte erfolgt während des Beschwerdeverfahrens durch eine vorläufige Eintragung.
+<sup>2</sup> Die Sicherung der streitigen dinglichen Rechte erfolgt während des Beschwerdeverfahrens durch eine vorläufige Eintragung.
 
 #### § 166 Anfertigung neuer Titel für Grundpfandrechte <a id="art-166"></a>
 
@@ -1299,7 +1391,9 @@ Für die nach § 161 dieses Gesetzes angemeldeten, noch zu Recht bestehenden Gru
 
 #### § 167 Bekanntgabe der Vollendung der Grundbuchanlegung <a id="art-167"></a>
 
-Sobald die Anlegung des Grundbuches für eine Gemeinde vollendet ist, wird dies durch die Justiz-, Polizei- und Militärdirektion in Kraft gesetzt und im Amtsblatt bekannt gemacht, mit Anführung der Bestimmung des Schlusssatzes von § 163 dieses Gesetzes.
+Sobald die Anlegung des Grundbuches für eine Gemeinde vollendet ist, wird dies durch die Sicherheitsdirektion[^art_167-1] in Kraft gesetzt und im Amtsblatt bekannt gemacht, mit Anführung der Bestimmung des Schlusssatzes von § 163 dieses Gesetzes.
+
+[^art_167-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
 ### B. Amtliche Vermessung und Geografisches Informationssystem
 
@@ -1325,9 +1419,11 @@ d. für die Vermarkung der privaten Eigentumsgrenzen zu gleichen Teilen von den 
 
 #### § 170 Kosten der amtlichen Vermessung <a id="art-170"></a>
 
-<sup>1</sup> Die nach Abzug des Bundesbeitrages verbleibenden Restkosten eines Vermessungsoperates werden zwischen Kanton, Gemeinde und in bestimmten Fällen der Grundeigentümerschaft aufgeteilt. 38
+<sup>1</sup> Die nach Abzug des Bundesbeitrages verbleibenden Restkosten eines Ver- 37
 
-Das Dekret regelt das Verhältnis der Beitragspflichten.
+messungsoperates werden zwischen Kanton, Gemeinde und in bestimmten Fällen der Grundeigentümerschaft aufgeteilt.
+
+<sup>2</sup> Das Dekret regelt das Verhältnis der Beitragspflichten.
 
 #### § 171 Kantonale Vermessungsaufsicht und Geografisches Informationssystem <a id="art-171"></a>
 
@@ -1357,11 +1453,11 @@ Der Regierungsrat erlässt für die Nachführung der amtlichen Vermessung einen 
 
 #### § 175 Zuständigkeit für Geodaten <a id="art-175"></a>
 
-<sup>1</sup> Die Dienststellen der kantonalen Verwaltung und die Gemeinden sind zuständig für Erhebung, Unterhalt, Aktualisierung, Sicherung und Löschung ihrer Geodaten.
+<sup>1</sup> Die Dienststellen der kantonalen Verwaltung und die Gemeinden sind zuständig für Erhebung, Unterhalt, Aktualisierung, Sicherung und Löschung ihrer Geodaten. 38
 
-<sup>2</sup> Sie besitzen die Datenherrschaft über ihre Geodaten. 39
+Sie besitzen die Datenherrschaft über ihre Geodaten.
 
-Sie sorgen für die Einhaltung des Datenschutzes in ihrem Bereich.
+<sup>3</sup> Sie sorgen für die Einhaltung des Datenschutzes in ihrem Bereich.
 
 #### § 176 Nutzung von Geodaten <a id="art-176"></a>
 
@@ -1389,11 +1485,13 @@ Sie sorgen für die Einhaltung des Datenschutzes in ihrem Bereich.
 
 ### A. Strafbestimmung und Übergangsbestimmungen
 
-#### § 178 Strafbestimmung <a id="art-178"></a>
+#### § 178[^art_178-1] Strafbestimmung <a id="art-178"></a>
 
-Private Sachverständige im Sinne der §§ 48 Absatz 2, 58 Absatz 2, 68 Absatz 1, 40
+Private Sachverständige im Sinne der §§ 48 Absatz 2, 58 Absatz 2 und 71 39
 
-81 Absatz 3 dieses Gesetzes, welche gegen die Verschwiegenheitspflicht gemäss § 68 Absatz 2 dieses Gesetzes verstossen, werden mit Haft oder Busse bis zu 10'000 Fr. bestraft.
+Absatz 1 dieses Gesetzes, welche gegen die Verschwiegenheitspflicht gemäss § 71 Absatz 2 dieses Gesetzes verstossen, werden mit Busse bestraft.
+
+[^art_178-1]: Fassung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
 
 #### § 179 Bisherige Fähigkeitsausweise der Notarinnen und Notare <a id="art-179"></a>
 
@@ -1423,17 +1521,35 @@ Der bisherige Grenzabstand von drei Metern gemäss § 81 Absatz 2 des Gesetzes v
 
 #### § 184 Übergangsbestimmung betreffend bisherige Kreisgeometerbüros <a id="art-184"></a>
 
-Die gemäss § 150 des Gesetzes vom 30. Mai 1911[^art_184-1] betreffend die Einführung 41
-
-des Zivilgesetzbuches (EG ZGB) bestehenden Kreisgeometerbüros sind für die Nachführung der ihnen verbleibenden amtlichen Vermessungen weiterhin bis spätestens 31. Dezember 2014 zuständig.
+Die gemäss § 150 des Gesetzes vom 30. Mai 1911[^art_184-1] betreffend die Einführung des Zivilgesetzbuches (EG ZGB) bestehenden Kreisgeometerbüros sind für die Nachführung der ihnen verbleibenden amtlichen Vermessungen weiterhin bis spätestens 31. Dezember 2014 zuständig. 40
 
 [^art_184-1]: GS 16.104, SGS 211
+
+#### § 184a[^art_184a-1] Einführung der Neuorganisation der Behörden im Kindes- und <a id="art-184a"></a>
+
+[^art_184a-1]: Ergänzung vom 8. März 2012 (GS 37.893), in Kraft seit 1. Januar 2013.
+
+### Erwachsenenschutzbereich gemäss Änderung vom ...
+
+<sup>1</sup> Die Neuorganisation der Behörden im Kindes- und Erwachsenenschutzbereich wird auf den 1. Januar 2013 wirksam. Bis zu diesem Zeitpunkt regeln die Einwohnergemeinden die Einteilung der Kindes- und Erwachsenenschutzkreise und bestellen unter Mithilfe des Kantons die gemeinsamen Kindes- und Erwachsenenschutzbehörden. Bei Nichteinigung der Einwohnergemeinden regelt der Regierungsrat die Kreiseinteilung (§ 61 Absatz 2 zweiter Satz dieses Gesetzes) oder die Verhältnisse zur Bestellung der Kindes- und Erwachsenenschutzbehörden (§ 34b <sup>bis</sup>  Absatz 3 Gemeindegesetz ).
+
+<sup>2</sup>
+
+<sup>2</sup> Die Vormundschaftsbehörden haben ihre Akten über die hängigen Verfahren sowie die von ihnen geführten Kindes- und Erwachsenenschutzmassnahmen bis spätestens 31. Dezember 2012 den neu zuständigen Kindes- und Erwachsenenschutzbehörden zu übergeben.
+
+<sup>3</sup> Der Regierungsrat beschliesst den Zeitpunkt der Wirksamkeit der Bereitstellung der Berufsbeistandschaft (§ 60 Absatz 3 dieses Gesetzes).
+
+<sup>4</sup> Die Kindes- und Erwachsenenschutzbehörden haben im Laufe des Jahres 2012 oder, sofern die Bereitstellung der Berufsbeistandschaft nicht auf den 1. Januar 2013 wirksam wird, im Laufe des Jahres 2013 die Übernahme der von den Amtsvormundschaften des Kantons geführten Mandate per dem vom Regierungsrat bestimmten Zeitpunkt (Absatz 3) an Personen zu beschliessen, die berufsmässig Mandate führen (§ 60 Absatz 3 dieses Gesetzes). Vorbehalten bleibt die Übertragung von Mandaten der Amtsvormundschaften an Personen, die nicht berufsmässig Mandate führen und im Sinne von Artikel 400 Absatz 1 ZGB geeignet sind.
+
+<sup>5</sup> Die Amtsvormundschaften haben ihre Berichterstattung über die von ihnen geführten Mandate den neuen Mandatsträgerinnen und Mandatsträgern zu übergeben.
+
+<sup>6</sup> Die Amtsperiode der besonderen Vormundschaftsbehörden, die am 30. Juni 2012 enden würde, dauert bis zum 31. Dezember 2012.
 
 ### B. Änderung bisherigen Rechts
 
 #### § 185 Änderung des Personalgesetzes <a id="art-185"></a>
 
-Das Gesetz vom 25. September 1997[^art_185-1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^art_185-2]
+Das Gesetz vom 25. September 1997[^art_185-1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^art_185-2] 41
 
 [^art_185-1]: GS 32.1008, SGS 150
 [^art_185-2]: GS 36.203
@@ -1468,7 +1584,7 @@ Das Notariatsgesetz vom 28. September 1997[^art_189-1] wird wie folgt geändert:
 
 #### § 190 Änderung des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) <a id="art-190"></a>
 
-Das Einführungsgesetz vom 19. September 1996[^art_190-1] zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert: ...[^art_190-2] 42
+Das Einführungsgesetz vom 19. September 1996[^art_190-1] zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert: ...[^art_190-2]
 
 [^art_190-1]: GS 32.753, SGS 233
 [^art_190-2]: GS 36.213
@@ -1489,7 +1605,7 @@ Das Gesetz vom 7. Februar 1974[^art_192-1] über die Staats- und Gemeindesteuern
 
 #### § 193 Änderung des Steuerdekrets <a id="art-193"></a>
 
-Das Dekret vom 19. September 1974[^art_193-1] zum Steuer- und Finanzgesetz wird wie folgt geändert: ...[^art_193-2]
+Das Dekret vom 19. September 1974[^art_193-1] zum Steuer- und Finanzgesetz wird wie folgt geändert: ...[^art_193-2] 42
 
 [^art_193-1]: GS 25.541, SGS 331.1
 [^art_193-2]: GS 36.213
@@ -1508,30 +1624,34 @@ Das Polizeigesetz vom 28. November 1996[^art_195-1] (PolG) wird wie folgt geänd
 [^art_195-1]: GS 32.778, SGS 700
 [^art_195-2]: GS 36.214
 
-### C. Aufhebung bisherigen Rechts und In-Kraft-Treten
+### C. Aufhebung bisherigen Rechts und Inkrafttreten
 
 #### § 196 Aufhebung bisherigen Rechts <a id="art-196"></a>
 
 Es werden aufgehoben:
 
-<sup>11</sup> a. das Gesetz vom 30. Mai 1911 über die Einführung des Zivilgesetzbuches (EG ZGB),
+a. das Gesetz vom 30. Mai 1911[^art_196-1] über die Einführung des Zivilgesetzbuches (EG ZGB),
 
-b. das Dekret vom 22. Juni 1978[^art_196-1] über die öffentliche Beurkundung,
+b. das Dekret vom 22. Juni 1978[^art_196-2] über die öffentliche Beurkundung,
 
-c. die Verordnung vom 9. Dezember 2002[^art_196-2] betreffend Adoption und Pflegekinderwesen,
+c. die Verordnung vom 9. Dezember 2002[^art_196-3] betreffend Adoption und Pflegekinderwesen,
 
-<sup>14</sup> d. das Dekret vom 11. November 1991 über das Zivilstandswesen. 43
+d. das Dekret vom 11. November 1991[^art_196-4] über das Zivilstandswesen.
 
-[^art_196-1]: GS 26.752, SGS 217.1
-[^art_196-2]: GS 34.719, SGS 853.21
+[^art_196-1]: GS 16.104, SGS 211
+[^art_196-2]: GS 26.752, SGS 217.1
+[^art_196-3]: GS 34.719, SGS 853.21
+[^art_196-4]: GS 30.750, SGS 211.1
 
-#### 1
+#### 9
 
-##### § 197 In-Kraft-Treten <a id="art-197"></a>
+##### § 197 Inkrafttreten <a id="art-197"></a>
 
-<sup>1</sup> Der Regierungsrat beschliesst das In-Kraft-Treten.
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
 
-<sup>2</sup> Das Gesetz bedarf der Genehmigung des Bundes .
+<sup>2</sup> [^art_197-1] Das Gesetz bedarf der Genehmigung des Bundes .
+
+[^art_197-1]: Vom Bund genehmigt am 24. Januar 2007.
 
 ### Vademekum
 
@@ -1554,6 +1674,7 @@ In Kraft seit 1. August 2007
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
 | 22.03.2012 | 37.1072 | 01/07/2012 | wg. Entlastungspaket 12/15 |
+| 08.03.2012 | 37.893 | 01/01/2013 | wg. Kindesschutz |
 | 17.11.2011 | 37.867 | 01.01.2012 | wg. Spitalgesetz |
 | 17.11.2011 | 37.817 | 01.01.2012 | wg. BVG-und Stiftungsaufsicht |
 | 14.10.2010 | 37.345 | 01.01.2011 | LRV 2010-246 (G Sachversicherung) |
@@ -1566,10 +1687,8 @@ In Kraft seit 1. August 2007
 
 <sup>4</sup> GS 35.241, SGS 371
 
-<sup>1</sup> Fassung vom 14. Oktober 2010 (GS 37.347), in Kraft seit 1. Januar 2011.
+<sup>2</sup> Fassung vom 14. Oktober 2010 (GS 37.347), in Kraft seit 1. Januar 2011.
 
-<sup>3</sup> GS 35.316, SGS 445
+<sup>4</sup> GS 35.316, SGS 445
 
-<sup>14</sup> GS 30.750, SGS 211.1
-
-<sup>1</sup> Vom Bund genehmigt am 24. Januar 2007.
+<sup>9</sup> Vom Regierungsrat am 26. Juni 2007 auf den 1. August 2007 in Kraft gesetzt.

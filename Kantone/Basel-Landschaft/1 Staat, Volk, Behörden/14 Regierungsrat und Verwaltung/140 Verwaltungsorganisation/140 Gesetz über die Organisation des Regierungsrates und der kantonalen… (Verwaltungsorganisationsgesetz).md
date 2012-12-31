@@ -4,7 +4,7 @@ nr: "140"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 short: "Verwaltungsorganisationsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/140"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2017-09-28"
 in_force_since: "2002-04-01"
@@ -55,9 +55,9 @@ f. für die Verbindung zwischen den Behörden und der Öffentlichkeit sorgt.
 
 <sup>1</sup> Die Regierungstätigkeit im Sinne einer politischen Führungsaufgabe hat den Vorrang vor allen anderen Aufgaben des Regierungsrates.
 
-<sup>2</sup> Der Regierungsrat übt seine Regierungstätigkeit aus, indem er insbesondere: a. alle für den Kanton und die Region bedeutsamen Entwicklungen laufend beobachtet und rechtzeitig zweckmässige Vorkehren anordnet,
+<sup>2</sup> Der Regierungsrat übt seine Regierungstätigkeit aus, indem er insbesondere:
 
-b. die grundlegenden Ziele und Mittel des staatlichen Handelns in Richtlinien periodisch festlegt,
+a. alle für den Kanton und die Region bedeutsamen Entwicklungen laufend beobachtet und rechtzeitig zweckmässige Vorkehren anordnet, b. die grundlegenden Ziele und Mittel des staatlichen Handelns in Richtlinien periodisch festlegt,
 
 c. die Regierungspolitik bestimmt, sie vor dem Parlament vertritt und für deren Verwirklichung sorgt,
 
@@ -141,9 +141,11 @@ Der Landrat wählt auf die Dauer eines Jahres den Präsidenten und den Vizepräs
 
 ### § 14 Mitgliedschaft in der Bundesversammlung <a id="art-14"></a>
 
-<sup>1</sup> Der Bundesversammlung darf gleichzeitig nur ein Mitglied des Regierungsrates angehören. Ein in den Ständerat gewähltes Mitglied des Regierungsrates hat den Vorrang in der Ausübung des eidgenössischen Mandates. 4
+<sup>1</sup> Der Bundesversammlung darf gleichzeitig nur ein Mitglied des Regierungsrates angehören. Ein in den Ständerat gewähltes Mitglied des Regierungsrates hat den Vorrang in der Ausübung des eidgenössischen Mandates.
 
-Entfallen auf mehrere Mitglieder des Regierungsrates gleichzeitig Sitze im gleichen Rat der Bundesversammlung, so entscheidet das Los. Es wird vom Regierungsratspräsidenten in einer Regierungsratssitzung gezogen.
+Entfallen auf mehrere Mitglieder des Regierungsrates gleichzeitig Sitze im 4
+
+gleichen Rat der Bundesversammlung, so entscheidet das Los. Es wird vom Regierungsratspräsidenten in einer Regierungsratssitzung gezogen.
 
 ### § 15 Amtssitz <a id="art-15"></a>
 
@@ -157,7 +159,9 @@ Der Amtssitz des Regierungsrates ist Liestal.
 
 <sup>2</sup> Die Sitzungen werden auf Einladung des Präsidenten oder auf Verlangen von wenigstens 2 Mitgliedern einberufen.
 
-<sup>3</sup> Die Sitzungen sind öffentlich. Der Ausschluss der Öffentlichkeit ist anzuordnen, wenn überwiegende öffentliche oder private Interessen es erfordern, wenn ein Disziplinarverfahren durchgeführt wird und bei Wahlen.
+<sup>3</sup> …[^art_16-1]
+
+[^art_16-1]: Aufgehoben am 10. Februar 2011 (wg. GS 37.1165), mit Wirkung ab 1. Januar 2013.
 
 ### § 17 Weitere Teilnehmer an den Sitzungen <a id="art-17"></a>
 
@@ -177,13 +181,13 @@ Der Regierungsrat ist beschlussfähig, wenn wenigstens 3 Mitglieder anwesend sin
 
 ### § 20 Zirkulationsbeschlüsse <a id="art-20"></a>
 
-In Fällen von Dringlichkeit kann der Präsident anordnen, dass die Beschlüsse auf dem Zirkulationsweg gefasst werden. Jeder dieser Beschlüsse bedarf der Zustimmung von wenigstens 3 Mitgliedern des Regierungsrates. 5
+In Fällen von Dringlichkeit kann der Präsident anordnen, dass die Beschlüsse auf dem Zirkulationsweg gefasst werden. Jeder dieser Beschlüsse bedarf der Zustimmung von wenigstens 3 Mitgliedern des Regierungsrates.
 
 ### § 21 Präsidialverfügung <a id="art-21"></a>
 
-<sup>1</sup> Ist in dringlichen Fällen das Verfahren des Zirkulationsbeschlusses aus zeitlichen Gründen nicht möglich, entscheidet der Regierungsratspräsident anstelle des Regierungsrates.
+<sup>1</sup> Ist in dringlichen Fällen das Verfahren des Zirkulationsbeschlusses aus zeitlichen Gründen nicht möglich, entscheidet der Regierungsratspräsident anstelle des Regierungsrates. 5
 
-<sup>2</sup> Seine Entscheide sind dem Regierungsrat nachträglich zur Genehmigung zu unterbreiten.
+Seine Entscheide sind dem Regierungsrat nachträglich zur Genehmigung zu unterbreiten.
 
 ### § 22 Protokoll <a id="art-22"></a>
 
@@ -253,13 +257,15 @@ Der Regierungsrat kann Sachkundige beiziehen, die nicht der kantonalen Verwaltun
 
 <sup>2</sup> Jede Direktion umfasst ein Generalsekretariat und in der Regel nicht mehr als zehn weitere Dienststellen.
 
-<sup>3</sup> Dienststellen innerhalb einer Direktion können bestimmten Bereichen zugeordnet werden. 7
+<sup>3</sup> Dienststellen innerhalb einer Direktion können bestimmten Bereichen zugeordnet werden.
 
 [^art_31-1]: Fassung vom 25. September 2008 (GS 36.874), in Kraft seit 1. Januar 2009.
 
 ### § 31a[^art_31a-1] Unterstellungen <a id="art-31a"></a>
 
-<sup>1</sup> Die Bereiche sowie die Dienststellen, die keinem Bereich zugeordnet sind, sind der Direktionsvorsteherin oder dem Direktionsvorsteher unmittelbar unterstellt.
+<sup>1</sup> Die Bereiche sowie die Dienststellen, die keinem Bereich zugeordnet sind, sind 7
+
+der Direktionsvorsteherin oder dem Direktionsvorsteher unmittelbar unterstellt.
 
 <sup>2</sup> Die Dienststellen, die einem Bereich zugeordnet sind, sind der Bereichsleiterin oder dem Bereichsleiter unmittelbar unterstellt.
 
@@ -295,7 +301,7 @@ Jeder Direktionsvorsteher ist für seinen Zuständigkeitsbereich im Rahmen der v
 
 <sup>1</sup> Jeder Vorgesetzte organisiert und leitet die ihm unterstellte Verwaltungseinheit nach den Grundsätzen einer rechtmässigen, sachgerechten und rationellen Verwaltungsführung und den vom Regierungsrat beschlossenen Zielen.
 
-<sup>2</sup> Der Regierungsrat erlässt Richtlinien für die Verwaltungsführung. 8
+<sup>2</sup> Der Regierungsrat erlässt Richtlinien für die Verwaltungsführung.
 
 ## III. Stabsstellen der Direktionen
 
@@ -303,7 +309,7 @@ Jeder Direktionsvorsteher ist für seinen Zuständigkeitsbereich im Rahmen der v
 
 <sup>1</sup> Das Direktionssekretariat ist die allgemeine Stabsstelle der Direktion.
 
-<sup>2</sup> Es können ihm auch andere als Stabsaufgaben übertragen werden.
+<sup>2</sup> Es können ihm auch andere als Stabsaufgaben übertragen werden. 8
 
 ### § 36 Kommissionen <a id="art-36"></a>
 
@@ -329,7 +335,7 @@ Für die Behandlung koordinationsbedürftiger Geschäfte kann der Regierungsrat,
 
 ### § 39[^art_39-1] Die Verwaltungsbezirke <a id="art-39"></a>
 
-Das Kantonsgebiet ist in 5 Verwaltungsbezirke eingeteilt, nämlich in die nach ihren Hauptorten benannten Bezirke Arlesheim, Laufen, Liestal, Sissach und Waldenburg. 9
+Das Kantonsgebiet ist in 5 Verwaltungsbezirke eingeteilt, nämlich in die nach ihren Hauptorten benannten Bezirke Arlesheim, Laufen, Liestal, Sissach und Waldenburg.
 
 [^art_39-1]: Fassung vom 19. Oktober 1989 (GS 31.485), in Kraft seit 1. Januar 1994.
 
@@ -341,16 +347,16 @@ Das Kantonsgebiet ist in 5 Verwaltungsbezirke eingeteilt, nämlich in die nach i
 
 ### § 41[^art_41-1] Organisation im Einzelnen <a id="art-41"></a>
 
-<sup>1</sup> …[^art_41-2]
+<sup>1</sup> ...[^art_41-2] 9
 
-<sup>2</sup> Der Regierungsrat regelt die Organisation der Bezirksschreibereien.
+Der Regierungsrat regelt die Organisation der Bezirksschreibereien.
 
 [^art_41-1]: Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
 [^art_41-2]: Aufgehoben am 12. März 2009 (GS 37.96), mit Wirkung ab 1. Januar 2011.
 
-## II.[^ii_3-1]
+## II.[^ii_1-1]
 
-[^ii_3-1]: Aufgehoben am 12. März 2009 (GS 37.96), mit Wirkung ab 1. Januar 2011.
+[^ii_1-1]: Aufgehoben am 12. März 2009 (GS 37.96), mit Wirkung ab 1. Januar 2011.
 
 ### §§ 42 - 44[^art_42-1] <a id="art-42"></a> <a id="art-43"></a> <a id="art-44"></a>
 
@@ -377,7 +383,7 @@ Wahlvoraussetzung für den Bezirksschreiber, den Bezirksschreiber-Stellvertreter
 
 <sup>1</sup> Die Bezirksschreibereien besorgen die Notariatsgeschäfte, die Grundbuchführung und die von der Gesetzgebung der kantonalen Verwaltung übertragenen Amtshandlungen im Erbschaftswesen. Jede Bezirksschreiberei ist ferner Betreibungs- und Konkursamt.
 
-<sup>2</sup> Die Zuständigkeit der Bezirksschreiberei erstreckt sich nur auf die im betreffenden Bezirk zu besorgenden Geschäfte. 10
+<sup>2</sup> Die Zuständigkeit der Bezirksschreiberei erstreckt sich nur auf die im betreffenden Bezirk zu besorgenden Geschäfte.
 
 ## E. Schlussbestimmungen
 
@@ -386,6 +392,8 @@ Wahlvoraussetzung für den Bezirksschreiber, den Bezirksschreiber-Stellvertreter
 Der Landrat erlässt die in diesem Gesetz erwähnten Ausführungsbestimmungen. Die übrigen Vollzugsbestimmungen erlässt der Regierungsrat.
 
 ### § 49[^art_49-1] <a id="art-49"></a>
+
+10
 
 [^art_49-1]: Aufgehoben am 21. November 1995 (GS 32.75), mit Wirkung ab 1. Juli 1995.
 
@@ -419,13 +427,14 @@ Das Gesetz vom 5. Juni 1978[^art_53-1] über den öffentlichen Dienst (Beamtenge
 
 ### § 54 Änderung des Ladenschlussgesetzes <a id="art-54"></a>
 
-<sup>10</sup> Das Ladenschlussgesetz vom 6. September 1976 wird wie folgt geändert: ...[^art_54-1]
+Das Ladenschlussgesetz vom 6. September 1976[^art_54-1] wird wie folgt geändert: ...[^art_54-2]
 
-[^art_54-1]: GS 28.445
+[^art_54-1]: GS 26.235
+[^art_54-2]: GS 28.445
 
 ### § 55 Änderung des Gesundheitsgesetzes <a id="art-55"></a>
 
-Das Gesetz vom 10. Dezember 1973[^art_55-1] über das Gesundheitswesen wird wie folgt geändert: ...[^art_55-2] 11
+Das Gesetz vom 10. Dezember 1973[^art_55-1] über das Gesundheitswesen wird wie folgt geändert: ...[^art_55-2]
 
 [^art_55-1]: GS 25.379
 [^art_55-2]: GS 28.445
@@ -439,7 +448,7 @@ Das Gesetz vom 30. Mai 1911[^art_56-1] betreffend die Einführung des Schweizeri
 
 ### § 57 Änderung des Gerichtsverfassungsgesetzes <a id="art-57"></a>
 
-Das Gesetz vom 30. Oktober 1941[^art_57-1] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^art_57-2]
+Das Gesetz vom 30. Oktober 1941[^art_57-1] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^art_57-2] 11
 
 [^art_57-1]: GS 18.672
 [^art_57-2]: GS 28.447
@@ -464,7 +473,7 @@ Das Gesetz vom 2. März 1865[^art_60-1] über die Militärorganisation des Kanto
 
 ### § 61 Inkrafttreten <a id="art-61"></a>
 
-Der Regierungsrat beschliesst das Inkrafttreten[^art_61-1] dieses Gesetzes. 12
+Der Regierungsrat beschliesst das Inkrafttreten[^art_61-1] dieses Gesetzes.
 
 [^art_61-1]: Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
 
@@ -488,12 +497,11 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 10.02.2011 | 37.1165 | 01.01.2013 | wg. G Informations- und Datenschutz |
 | 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
 | 25.09.2008 | 36.874 | 01.01.2009 |
 | 22.02.2001 | 34.183 | 01.04.2002 | LRV 2000/090 |
 | 26.06.1997 | 32.929 | 01.01.1998 | LRV 1997/090 |
-| 12.06.1995 | 32.285 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
-| 21.11.1994 | 32.75 | 01.07.1995 | Landratsprotokoll nicht elektronisch |
+| 12.06.1995 | 32.285 | 01.01.1996 | Trakt. 3; wg. Konkordat Strafsachen |
+| 21.11.1994 | 32.75 | 01.07.1995 | Trakt. 2; wg. Landratsgesetz |
 | 19.10.1989 | 31.485 | 01.01.1994 | LRV 1989/139 |
-
-<sup>10</sup> GS 26.235
