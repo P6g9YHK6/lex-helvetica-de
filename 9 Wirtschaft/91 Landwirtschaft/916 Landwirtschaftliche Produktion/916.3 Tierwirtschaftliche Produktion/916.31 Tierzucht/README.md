@@ -2,12 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [916.310](916.310%20Verordnung%20%C3%BCber%20die%20Tierzucht%20%28Tierzuchtverordnung%2C%20TZV%29.md) | Verordnung vom 31. Oktober 2012 über die Tierzucht (Tierzuchtverordnung, TZV) | TZV | 2013-01-01 | 2013-01-01 ([AS 2012 6407](https://fedlex.data.admin.ch/eli/oc/2012/763)) |
-| [916.310.51](916.310.51%20Verordnung%20des%20EVD%20%C3%BCber%20die%20H%C3%B6he%20der%20Exportbeitr%C3%A4ge%20f%C3%BCr%20Zuchtvieh.md) | Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Exportbeiträge für Zuchtvieh |  | 1999-01-01 | 2002-08-01 ([AS 2002 2681](https://fedlex.data.admin.ch/eli/oc/2002/379)) |
 | [916.314.1](916.314.1%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Beratungs-%20und%20Gesundheitsdienstes%20in%20der%20Schweinehaltung%20%28SGDV%29.md) | Verordnung vom 27. Juni 1984 über die Unterstützung des Beratungs- und Gesundheitsdienstes in der Schweinehaltung (SGDV) | SGDV | 1985-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
