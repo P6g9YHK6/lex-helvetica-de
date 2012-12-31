@@ -3,719 +3,691 @@ canton: "BL"
 nr: "196"
 title: "Verfassung der Römisch-katholischen Landeskirche des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/196"
-version_date: "2005-01-01"
+version_date: "2013-01-01"
 type: "Anderes"
 adopted: "1976-02-10"
 in_force_since: "2005-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-2
+# Verfassung der Römisch-katholischen Landeskirche des Kantons Basel-Landschaft
 
-# Verfassung § 3 Die Kirchgemeinden
+Vom 10.02.1976 (Stand 01.01.2013)
 
-Die Kirchgemeinden sind öffentlich-rechtliche Körperschaften mit eigener Rechts-
+Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landschaft geben sich, im Vertrauen auf Gott, in der Absicht, im Kanton Voraussetzungen für eine lebendige Kirche zum Wohl der Menschen zu schaffen, in Mitverantwortung für die Bedürfnisse der Kirche im Bistum und in der Schweiz sowie für die Weltkirche, im Bewusstsein, dass die Umsetzung der Menschenrechte auch im kirchlichen Bereich zukunftsweisend ist, im Willen, die je eigenen kirchlichen und staatskirchenrechtlichen Zuständigkeiten zu beachten und mit den kirchlichen Organen einvernehmlich zusammenzuarbeiten, im Rahmen des kirchlichen und des staatlichen Rechts, folgende Verfassung:
 
-## der Römisch-katholischen Landeskirche des Kantons
+## 1 Allgemeines
 
-persönlichkeit (Kantonsverfassung § 139 Absatz 2). Sie ordnen ihre Angelegen-
+### 1.1 Grundlagen
 
-## Basel-Landschaft
+#### § 1 Die Landeskirche <a id="art-1"></a>
 
-heiten im Rahmen dieser Verfassung und der landeskirchlichen Verordnung selbständig.
+<sup>1</sup> Die Römisch-katholische Landeskirche des Kantons Basel-Landschaft ist die staatskirchenrechtliche Organisation der römisch-katholischen Einwohnerinnen und Einwohner sowie der römisch-katholischen Kirchgemeinden des Kantons Basel-Landschaft.
 
-Vom 10. Februar 1976
+<sup>2</sup> Sie ist als anerkannte Landeskirche eine öffentlich-rechtliche Körperschaft mit eigener Rechtspersönlichkeit (Kantonsverfassung § 136 Absatz 2) und hat ihren Sitz in Arlesheim.
 
-### 3 4
+<sup>3</sup> …
+
+#### § 2 Stellung zu Kanton und Kirche <a id="art-2"></a>
+
+<sup>1</sup> Die Landeskirche ordnet ihre Rechtsverhältnisse im Rahmen der Kantonsverfassung, des Kirchengesetzes und dieser Verfassung selbständig.
+
+<sup>2</sup> In kirchlichen Belangen anerkennen Landeskirche und Kirchgemeinden die Lehre und die Rechtsordnung der römischkatholischen Kirche.
+
+#### § 3 Die Kirchgemeinden <a id="art-3"></a>
+
+<sup>1</sup> Die Kirchgemeinden sind öffentlich-rechtliche Körperschaften mit eigener Rechtspersönlichkeit (Kantonsverfassung § 139 Absatz 2). Sie ordnen ihre Angelegenheiten im Rahmen dieser Verfassung und der landeskirchlichen Verordnung selbständig.
 
 #### § 4 Zugehörigkeit <a id="art-4"></a>
 
-<sup>1</sup> Der Landeskirche gehören alle römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landschaft an, sofern sie nicht durch schriftliche GS – Erklärung beim Präsidium der Kirchgemeinde die Nichtzugehörigkeit oder den Austritt aus der Landeskirche erklärt haben (Kirchengesetz § 3).<sup>2</sup>
+<sup>1</sup> Der Landeskirche gehören alle römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landschaft an, sofern sie nicht durch schriftliche Erklärung beim Präsidium der Kirchgemeinde die Nichtzugehörigkeit oder den Austritt aus der Landeskirche erklärt haben (Kirchengesetz § 3).
 
-<sup>2</sup> Die Synode der Römisch-katholischen Landeskirche des Kantons Basel-Land- Die Angehörigen der Landeskirche gehören zum Bistum Basel .
+<sup>2</sup> Die Angehörigen der Landeskirche gehören zum Bistum Basel[^art_4-1].
 
-<sup>1</sup> schaft, gestützt auf § 2 des Kirchengesetzes vom 3. April 1950 , beschliesst als
+<sup>3</sup> Einer Kirchgemeinde gehören alle römisch-katholischen Einwohnerinnen und Einwohner im Gebiet der Einwohnergemeinden an, welche die Kirchgemeinde umfasst.
 
-<sup>3</sup> Einer Kirchgemeinde gehören alle römisch-katholischen Einwohnerinnen und Verfassung:<sup>2</sup> Einwohner im Gebiet der Einwohnergemeinden an, welche die Kirchgemeinde umfasst.<sup>5</sup>
+[^art_4-1]: "Beitritts-Erklärung zu dem neu organisirten Bisthum Basel" vom 6. Oktober 1829 (SGS 195.5) und "Übereinkunft wegen der Wiederherstellung und neuen Umschreibung des Bisthums Basel" vom 26. März 1828 (SGS 195.2), Zusatzvereinbarung vom 2. Mai 1978 zwischen dem Schweizerischen Bundesrat und dem Heiligen Stuhl über die Organisation des Bistums Basel sowie § 142 der Kantonsverfassung vom 17. Mai 1984 (GS 29.276, SGS 100) und § 7 Absatz 1 des Kirchengesetzes vom 3. April 1950 (GS 20.131, SGS 191).
 
-## ERSTER TEIL: ALLGEMEINES
+#### § 5 Stimm- und Wahlrecht <a id="art-5"></a>
 
-### § 5 <sup>6</sup> Stimm- und Wahlrecht <a id="art-5"></a>
+<sup>1</sup> Das Stimm- und Wahlrecht besitzen alle Angehörigen der Landeskirche, die das 16. Altersjahr vollendet haben und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden.
 
-| A. | Grundlagen | 1  Das Stimmrecht (aktives und passives Stimm- und Wahlrecht) besitzen alle |
-|---|---|---|
+<sup>2</sup> Die Abstimmungen und Wahlen erfolgen in der Landeskirche und in den Kirchgemeinden sinngemäss nach den Bestimmungen der kantonalen Gesetzgebung über die politischen Rechte[^art_5-1], sofern diese Verfassung und landeskirchliche Verordnungen nicht etwas anderes bestimmen.
 
-Angehörigen der Landeskirche, die das 16. Altersjahr erreicht haben und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind.<sup>7</sup>
+[^art_5-1]: GS 27.820, SGS 120
 
-### § 1 Die Landeskirche <a id="art-1"></a>
-
-<sup>2</sup> Die Abstimmungen und Wahlen erfolgen in der Landeskirche und in den Kirch-
-
-<sup>1</sup> Die Römisch-katholische Landeskirche des Kantons Basel-Landschaft ist die gemeinden sinngemäss nach den Bestimmungen des kantonalen Gesetzes über staatskirchenrechtliche Organisation der römisch-katholischen Einwohnerinnen
-
-<sup>8</sup> die politischen Rechte , sofern diese Verfassung und landeskirchliche Verordnun- und Einwohner sowie der römisch-katholischen Kirchgemeinden des Kantons gen nicht etwas anderes bestimmen. Basel-Landschaft.<sup>3</sup>
-
-<sup>2</sup> Sie ist als anerkannte Landeskirche eine öffentlich-rechtliche Körperschaft mit eigener Rechtspersönlichkeit (Kantonsverfassung § 136 Absatz 2) und hat ihren Sitz in Arlesheim.<sup>4</sup>
-
-### B. Organisatorisches
-
-<sup>3</sup> <sup>5</sup> ...
+### 1.2 Organisatorisches
 
 #### § 6 Wählbarkeit <a id="art-6"></a>
 
-#### § 2 <a id="art-2"></a>
+<sup>1</sup> Unter Vorbehalt besonderer Wahlvoraussetzungen sind alle Stimmberechtigten in die Behörden wählbar.
 
-Stellung zu Kanton und Kirche <sup>1</sup>  Unter Vorbehalt besonderer Wahlvoraussetzungen sind alle Stimmberechtigten in die Behörden wählbar.<sup>9</sup>
+<sup>2</sup> Bezüglich Ausschluss von der Wählbarkeit, Unvereinbarkeit, Ausstandspflicht und Schweigepflicht gelten sinngemäss die Bestimmungen der kantonalen Gesetzgebung.
 
-<sup>1</sup> Die Landeskirche ordnet ihre Rechtsverhältnisse im Rahmen der Kantonsverfassung, des Kirchengesetzes und dieser Verfassung selbständig.<sup>6</sup> <sup>2</sup>  Bezüglich Ausschluss von der Wählbarkeit, Unvereinbarkeit, Ausstandspflicht
+#### § 6a Unvereinbarkeit <a id="art-6a"></a>
 
-<sup>2</sup> In innerkirchlichen Belangen anerkennen Landeskirche und Kirchgemeinden die Lehre und die Rechtsordnung der römisch-katholischen Kirche.
+<sup>1</sup> Die Mitglieder der Synode, des Landeskirchenrates und der Rekurskommission können nur einer dieser Behörden angehören.
 
-<sup>1</sup> <sup>Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994.</sup>
+<sup>2</sup> Der Synode können Angestellte der Verwaltung der Landeskirche sowie der juristische Sekretär oder die juristische Sekretärin der Rekurskommission nicht angehören.
 
-<sup>2</sup> <sup>Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005.</sup>
+<sup>3</sup> Dem Landeskirchenrat und der Rekurskommission können nicht angehören:
 
-<sup>3</sup> <sup>"Beitritts-Erklärung zu dem neu organisirten Bisthum Basel" vom 6. Oktober 1829 (SGS 195.5) und "Übereinkunft wegen der</sup> Wiederherstellung und neuen Umschreibung des Bisthums Basel" vom 26. März 1828 (SGS 195.2), Zusatzvereinbarung vom 2. Mai 1978 zwischen dem Schweizerischen Bundesrat und dem Heiligen Stuhl über die Organisation des Bistums Basel sowie § 142 der Kantonsverfassung vom 17. Mai 1984 (GS 29.276, SGS 100) und § 7 Absatz 1 des Kirchengesetzes vom 3. April 1950 (GS 20.131, SGS 191).
+- a. Personen, die mit der Landeskirche in einem Anstellungs oder Besoldungsvertragsverhältnis stehen,
+- b. der juristische Sekretär oder die juristische Sekretärin der Rekurskommission,
+- c. gewählte Mitglieder eines Kirchgemeinderates,
+- d. Mitglieder von gemeinsamen Kommissionen mehrerer Kirchgemeinden mit eigenen Entscheidungsbefugnissen,
+- e. Mitglieder der Organe von Zweckverbänden mit eigenen Entscheidungsbefugnissen,
+- f. Mitglieder des Kontrollorgans einer Kirchgemeinde oder eines Zweckverbands.
 
-| 1 | GS 20.131, SGS 191 | 4 | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. |
-|---|---|---|---|
-| 2 | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. | 5 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-| 3 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 6 | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. |
-| 4 | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. | 7 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-| Aufgehoben am 15. Juni 2004 (GS 35.257), mit Wirkung ab 1. Januar 2005. | GS 27.820, SGS 120 |
-| Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
+<sup>4</sup> Die Ausschlussgründe gemäss Absatz 3 Buchstaben a und c-f gelten auch für den juristischen Sekretär oder die juristische Sekretärin der Rekurskommission.
 
-74 - 1.1.2005 4
+#### § 7 Amtsdauer <a id="art-7"></a>
 
-und Schweigepflicht gelten sinngemäss die Bestimmungen der kantonalen Gesetzgebung.
+<sup>1</sup> Die Behörden der Landeskirche und der Kirchgemeinden werden auf 4 Jahre gewählt.
 
-### A. Zweck und Mittel
+<sup>2</sup> Während der Amtsperiode frei werdende Sitze und Stellen werden gemäss den Bestimmungen der kantonalen Gesetzgebung über die politischen Rechte[^art_7-1] für den Rest der Amtsperiode besetzt, sofern nicht besondere landeskirchliche Vorschriften bestehen.
 
-#### § 7 Amtsdauer § 12 Zweck <a id="art-7"></a>
+[^art_7-1]: GS 27.820, SGS 120
 
-<sup>1</sup> Die Behörden der Landeskirche und der Kirchgemeinden werden auf 4 Jahre Die Landeskirche bezweckt die Förderung der römisch-katholischen Konfession gewählt.<sup>1</sup> und die Ordnung der Rechtsverhältnisse zwischen Kirche und Staat.
+#### § 8 Verantwortlichkeit <a id="art-8"></a>
 
-<sup>2</sup> Während der Amtsdauer freiwerdende Sitze und Stellen werden gemäss den Bestimmungen des kantonalen Gesetzes über die politischen Rechte vom 7.
+<sup>1</sup> Die Mitglieder der Behörden, die Angestellten und die Seelsorgenden sind für ihre Amtsführung verantwortlich. Die Bestimmungen der kantonalen Gesetzgebung über die Haftung des Kantons und der Gemeinden[^art_8-1] gelten sinngemäss.
+
+[^art_8-1]: GS 36.732, SGS 105
+
+#### § 9 Amtsgelübde <a id="art-9"></a>
+
+<sup>1</sup> Vor Antritt ihres Amtes geloben die Behördenmitglieder der Landeskirche vor der Synode, die Kirchgemeindepräsidentinnen und Kirchgemeindepräsidenten vor dem Landeskirchenrat, die Verfassung und die Erlasse der Landeskirche zu beachten und die Pflichten ihres Amtes gewissenhaft zu erfüllen.
+
+#### § 10 Angestellte <a id="art-10"></a>
+
+<sup>1</sup> Angestellte der Landeskirche, der Kirchgemeinden und eines Zweckverbandes gemäss § 45b sind die aufgrund eines Arbeitsvertrages für die Landeskirche, für die Kirchgemeinden und für die Zweckverbände tätigen Personen.
+
+#### § 11 Publikationsorgane <a id="art-11"></a>
+
+<sup>1</sup> Die Publikationsorgane der Landeskirche sind das Amtsblatt des Kantons Basel-Landschaft und die Pfarrblätter. Die Kirchgemeinden bestimmen ihre Publikationsorgane selbst.
+
+## 2 Die Landeskirche
+
+### 2.1 Zweck und Mittel
+
+#### § 12 Zweck <a id="art-12"></a>
+
+<sup>1</sup> Die Landeskirche bezweckt die Förderung der römisch-katholischen Konfession und die Ordnung der Rechtsverhältnisse zwischen Kirche und Staat.
 
 #### § 13 Aufgaben <a id="art-13"></a>
 
-September 1981 für den Rest der Amtsdauer besetzt, sofern nicht besondere
+<sup>1</sup> Der Landeskirche obliegen insbesondere folgende Aufgaben:
 
-<sup>2</sup> Der Landeskirche obliegen insbesondere folgende Aufgaben: landeskirchliche Vorschriften bestehen.<sup>3</sup> a. Sie vertritt die konfessionellen Anliegen der römisch-katholischen Bevölkerung gegenüber staatlichen und kirchlichen Behörden.
+- a. Sie vertritt die konfessionellen Anliegen der römisch-katholischen Bevölkerung gegenüber staatlichen und kirchlichen Behörden.
+- b. Sie unterstützt in ihrem Gebiet die kirchlichen Organe bei der Erfüllung seelsorglicher Aufgaben und fördert damit verbundene soziale und karitative Werke.
+- c. Sie leistet Beiträge an das Bistum Basel zur Erfüllung seiner Aufgaben.
+- d. Sie arbeitet mit landeskirchlichen Organisationen anderer Kantone zusammen.
+- d <sup>bis</sup>. Sie ist Mitglied der gesamtschweizerischen Vereinigung der landeskirchlichen Organisationen römischkatholischer Konfession[^art_13-1].
+- e. Sie fördert die ökumenischen Bestrebungen.
+- f. Sie kann gemäss ihren finanziellen Möglichkeiten seelsorgliche, soziale und karitative Werke auch ausserhalb ihres Gebietes unterstützen, soweit dadurch die Erfüllung eigentlicher landeskirchlicher Aufgaben nicht beeinträchtigt wird.
 
-#### § 8 <sup>4</sup> Verantwortlichkeit <a id="art-8"></a>
+[^art_13-1]: Römisch-katholische Zentralkonferenz (RKZ)
 
-- b. Sie unterstützt in ihrem Gebiet die kirchlichen Organe bei der Erfüllung seel-
+#### § 14 Finanzen <a id="art-14"></a>
 
-Die Behörden und Angestellten sind für ihre Amtsführung verantwortlich. Daraus sorglicher Aufgaben und fördert damit verbundene soziale und karitative entstehende Zivilansprüche können unmittelbar gegen die Landeskirche bzw. die Werke. Kirchgemeinden geltend gemacht werden. Der Rückgriff auf die Fehlbaren bleibt c. Sie leistet Beiträge an das Bistum Basel zur Deckung seiner Verwaltungskovorbehalten. sten.
+<sup>1</sup> Zur Erfüllung ihrer Aufgaben stehen der Landeskirche die Beiträge des Kantons und ihr Anteil an den Steuern der juristischen Personen zur Verfügung[^art_14-1].
 
-- d. Sie arbeitet mit landeskirchlichen Organisationen anderer Kantone zusam-
+<sup>2</sup> Die Erhebung einer Kirchensteuer von den natürlichen Personen steht ausschliesslich den Kirchgemeinden zu[^art_14-2].
 
-#### § 9 <sup>5</sup> Amtsgelübde <a id="art-9"></a>
+[^art_14-1]: Siehe Kantonsverfassung § 140 (GS 29.276, SGS 100), Kirchengesetz §§ 8, 8b, 8c, 8d (SGS 191).
+[^art_14-2]: Siehe Kantonsverfassung § 140 (GS 29.276, SGS 100), Kirchengesetz § 8a (SGS 191).
 
-men. Vor Antritt ihres Amtes geloben die Behördenmitglieder der Landeskirche vor der e. Sie fördert die ökumenischen Bestrebungen. Synode, die Kirchgemeindepräsidentinnen und Kirchgemeindepräsidenten vor f. Sie kann gemäss ihren finanziellen Möglichkeiten seelsorgliche, soziale und dem Landeskirchenrat, die Verfassung und die Erlasse der Landeskirche zu karitative Werke auch ausserhalb ihres Gebietes unterstützen, soweit dabeachten und die Pflichten ihres Amtes gewissenhaft zu erfüllen. durch die Erfüllung eigentlicher landeskirchlicher Aufgaben nicht beeinträchtigt wird.
+### 2.2 Organisation
 
-#### § 10 <sup>6</sup> Angestellte <a id="art-10"></a>
+#### 2.2.1 Allgemeines
 
-Angestellte der Landeskirche und der Kirchgemeinden sind die aufgrund eines
+##### § 15 Organe <a id="art-15"></a>
 
-<sup>1</sup>
+<sup>1</sup> Oberstes Organ der Landeskirche ist die Gesamtheit der Stimmberechtigten. Sie entscheiden durch Abstimmung an der Urne.
 
-#### 2
+<sup>2</sup> Die zu selbständigen Entscheiden befugten Behörden sind
 
-##### § 14 Finanzen <a id="art-14"></a>
+- a. die Synode,
+- b. der Landeskirchenrat,
+- c. die durch Verordnung eingesetzten Spezialbehörden,
+- d. die Rekurskommission.
 
-privatrechtlichen Arbeitsvertrages für die Landeskirche oder für die Kirchgemein-
+<sup>3</sup> Kontrollorgan der Landeskirche ist die Prüfungskommission.
 
-<sup>1</sup> Zur Erfüllung ihrer Aufgaben stehen der Landeskirche die Beiträge des Kantons de tätigen Personen. und ihr Anteil an den Steuern der juristischen Personen zur Verfügung .
+<sup>4</sup> Hilfsorgane der Landeskirche sind die Verwaltung mit den Angestellten sowie die durch die Synode oder den Landeskirchenrat eingesetzten beratenden Kommissionen.
 
-<sup>2</sup> Die Erhebung einer Kirchensteuer von den natürlichen Personen steht aus-
+<sup>5</sup> Die Amtsperiode der durch Wahl bestellten Organe, ausgenommen der beratenden Kommissionen, beginnt am 1. März.
 
-##### § 11 Publikationsorgane <a id="art-11"></a>
+#### 2.2.2 Die Synode
 
-<sup>3</sup> schliesslich den Kirchgemeinden zu . Die Publikationsorgane der Landeskirche sind das Amtsblatt des Kantons Basel- Landschaft und die Pfarrblätter. Die Kirchgemeinden bestimmen ihre Publikationsorgane selbst.
-
-### B. Organisation
-
-#### 1. Allgemeines
-
-## ZWEITER TEIL: DIE LANDESKIRCHE
-
-<sup>4</sup>
-
-### § 15 Organe <a id="art-15"></a>
-
-<sup>1</sup> <sup>Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005.</sup>
-
-<sup>2</sup> <sup>GS 27.820, SGS 120</sup>
-
-| 3 | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. | 1 | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. |
-|---|---|---|---|
-| 4 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 2 | Siehe Kantonsverfassung § 140 (GS 29.276, SGS 100), Kirchengesetz §§ 8, 8b, 8c, 8d (SGS 191). |
-| Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | Siehe Kantonsverfassung § 140 (GS 29.276, SGS 100), Kirchengesetz § 8a (SGS 191). |
-| Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. |
-
-74 - 1.1.2005 5 6
-
-Oberstes Organ der Landeskirche ist die Gesamtheit der Stimmberechtigten. den grössten Rest aufweisen. Sie entscheiden durch Abstimmung an der Urne. <sup>5</sup> Jede Kirchgemeinde wählt mindestens 1 Ersatzmitglied, welches im Falle des
-
-<sup>2</sup> Die zu selbständigen Entscheiden befugten Behörden sind die Synode, der Ausscheidens einer abgeordneten Person nachrückt.<sup>1</sup> Landeskirchenrat und die durch Verordnung eingesetzten Spezialbehörden. <sup>6</sup> Die Wahlen werden im September vor Ablauf der Amtsperiode durch den Lan-
-
-<sup>3</sup> Kontrollorgan der Landeskirche ist die Prüfungskommission. deskirchenrat angeordnet und müssen bis Ende Januar durchgeführt sein.
-
-<sup>4</sup> Hilfsorgane der Landeskirche sind die Verwaltung mit den Angestellten sowie die durch die Synode oder den Landeskirchenrat eingesetzten beratenden
-
-### § 18 Konstituierung <a id="art-18"></a>
-
-Kommissionen.<sup>1</sup>
-
-<sup>1</sup> Die Synode tritt im März nach Beginn der neuen Amtsperiode zu ihrer konstitu-
-
-<sup>5</sup> Die Amtsperiode der Organe, ausgenommen der Angestellten und beratenden ierenden Sitzung zusammen. Sie wird durch den Landeskirchenrat einberufen. Kommissionen, beginnt am 1. März.
-
-<sup>2</sup> Das Präsidium des bisherigen Landeskirchenrates hat den Vorsitz, bis die Konstituierung vollzogen ist.<sup>2</sup>
-
-<sup>3</sup> Nach Erwahrung der Wahlen bestimmt die Synode aus ihrer Mitte für ihre
-
-| 2. | Die Synode | Amtsdauer ein Büro, bestehend aus je einer Person für das Präsidium, das |
-|---|---|---|
-
-Vizepräsidium, die Protokollführung und 2 weiteren Mitgliedern. Befugnisse und Obliegenheiten des Büros werden durch die Geschäftsordnung festgelegt.<sup>3</sup>
-
-### § 16 Zusammensetzung <a id="art-16"></a>
+##### § 16 Zusammensetzung <a id="art-16"></a>
 
 <sup>1</sup> Die Synode ist die oberste Behörde der Landeskirche.
 
-### § 19 Sitzungen <a id="art-19"></a>
+<sup>2</sup> Sie besteht aus 94 Abgeordneten, und zwar aus:
 
-<sup>2</sup> <sup>2</sup> Sie besteht aus 94 Abgeordneten, und zwar aus:
+- a. 7 Abgeordneten, die von der Pastoralkonferenz aus ihrer Mitte gewählt werden.
+- b. 87 Abgeordnete, die von der Kirchgemeindeversammlung gewählt werden, wobei jede Kirchgemeinde mindestens eine abgeordnete Person stellt.
+- c. Bei Kirchgemeinden mit mehr als einer Vertretung muss mindestens eine abgeordnete Person als gewähltes Mitglied dem Kirchgemeinderat angehören.
+- d. Die durch die Kirchgemeinden gewählten Personen dürfen nicht pastorale Funktionen ausüben.
 
-<sup>1</sup> Die Synode tagt ordentlicherweise jährlich zweimal, ausserordentlicherweise auf a. 7 Abgeordnete, die von der Pastoralkonferenz gewählt werden Begehren des Landeskirchenrates oder auf schriftliches Verlangen von 15 Abgeb. 87 Abgeordnete, die von der Kirchgemeindeversammlung gewählt werden, ordneten unter Angabe der zu behandelnden Geschäfte. wobei jede Kirchgemeinde mindestens eine abgeordnete Person stellt.
+##### § 17 Wahl <a id="art-17"></a>
 
-<sup>2</sup> Sie ist beschlussfähig, wenn mindestens die Hälfte der Abgeordneten anwec. Bei Kirchgemeinden mit mehr als einer Vertretung muss mindestens eine send ist abgeordnete Person dem Kirchgemeinderat angehören.
+<sup>1</sup> Die Abgeordneten der Kirchgemeinden werden von den Stimmberechtigten im Urnenverfahren oder in der Kirchgemeindeversammlung in offener oder geheimer Abstimmung gewählt. Die Wahlart bestimmt die Kirchgemeindeversammlung.
+
+<sup>2</sup> Massgebend für die Verteilung der Abgeordneten auf die Kirchgemeinden ist die Zahl der römisch-katholischen Personen gemäss der kantonalen Bevölkerungsstatistik (Fortschreibung).
+
+<sup>3</sup> Die Zahl der Abgeordneten einer Kirchgemeinde wird wie folgt errechnet: Die Zahl der römisch-katholischen Personen im Kanton wird durch die Zahl der Abgeordneten gemäss § 16 Buchstabe b geteilt. Die Zahl der römisch-katholischen Personen in der Kirchgemeinde geteilt durch diesen Quotienten ergibt die Zahl der Abgeordneten der Kirchgemeinde.
+
+<sup>4</sup> Wenn auf diese Weise die volle Zahl der Abgeordneten nicht erreicht wird, fallen die restlichen Mandate jenen Kirchgemeinden zu, welche bei der letzten Teilung den grössten Rest aufweisen.
+
+<sup>5</sup> Jede Kirchgemeinde kann 1 Ersatzmitglied wählen, welches im Falle des Ausscheidens einer abgeordneten Person nachrückt.
+
+<sup>6</sup> Die Wahlen werden im September vor Ablauf der Amtsperiode durch den Landeskirchenrat angeordnet und müssen bis Ende Januar durchgeführt sein.
+
+##### § 18 Konstituierung <a id="art-18"></a>
+
+<sup>1</sup> Die Synode tritt im März nach Beginn der neuen Amtsperiode zu ihrer konstituierenden Sitzung zusammen. Sie wird durch den Landeskirchenrat einberufen.
+
+<sup>2</sup> Das Präsidium des bisherigen Landeskirchenrates hat den Vorsitz, bis die Konstituierung vollzogen ist.
+
+<sup>3</sup> Nach Erwahrung der Wahlen bestimmt die Synode aus ihrer Mitte für ihre Amtsperiode ein Büro. Die Geschäftsordnung regelt die Zusammensetzung, die Befugnisse und Obliegenheiten.
+
+##### § 19 Sitzungen <a id="art-19"></a>
+
+<sup>1</sup> Die Synode tagt ordentlicherweise jährlich zweimal, ausserordentlicherweise auf Begehren des Landeskirchenrates oder auf schriftliches Verlangen von 15 Abgeordneten unter Angabe der zu behandelnden Geschäfte.
+
+<sup>2</sup> Sie ist beschlussfähig, wenn mindestens die Hälfte der Abgeordneten anwesend ist
 
 <sup>3</sup> Die Verhandlungen der Synode sind öffentlich, sofern nichts anderes beschlossen wird.
 
-### § 17 Wahl <a id="art-17"></a>
+<sup>4</sup> An der Sitzung der Synode nehmen teil:
 
-<sup>1</sup> Die Abgeordneten der Kirchgemeinden werden von den Stimmberechtigten im
+- a. die Mitglieder des Landeskirchenrates mit beratender Stimme und Antragsrecht,
+- b. der Verwalter oder die Verwalterin mit beratender Stimme,
+- c. eine vom Bischof bezeichnete Vertretung[^art_19-1] mit beratender Stimme.
 
-<sup>4</sup>
+[^art_19-1]: Eine Vertretung aus der Bistumsregionalleitung St. Urs.
 
-### § 20 Rechte und Pflichten <a id="art-20"></a>
+##### § 20 Rechte und Pflichten <a id="art-20"></a>
 
-Urnenverfahren oder in der Kirchgemeindeversammlung in offener oder geheimer
+<sup>1</sup> Die Synode hat folgende Rechte und Pflichten:
 
-<sup>1</sup> Die Synode hat folgende Rechte und Pflichten: Abstimmung gewählt. Die Wahlart bestimmt die Kirchgemeindeversammlung. a. Erwahrung der Wahlen in die Synode sowie der landeskirchlichen Abstim-
-
-<sup>2</sup> Massgebend für die Verteilung der Abgeordneten auf die Kirchgemeinden ist die mungen, Zahl der römisch-katholischen Personen gemäss der kantonalen Bevölkerungs-
-
-| statistik (Fortschreibung).3 | b. | Erlass der Geschäftsordnung, |
-|---|---|---|
-| 3 | c. | Erlass der Verordnungen und Beschlüsse unter Vorbehalt des fakultativen |
-
-Die Zahl der Abgeordneten einer Kirchgemeinde wird wie folgt errechnet: Die Referendums, Zahl der römisch-katholischen Personen im Kanton wird durch die Zahl der
-
-| Abgeordneten gemäss § 16 Buchstabe b geteilt. Die Zahl der römisch-katho- | d. | Aufsicht über die übrigen Behörden und Oberaufsicht über die Verwaltung; |
-|---|---|---|
-
-lischen Personen in der Kirchgemeinde geteilt durch diesen Quotienten ergibt die e. Beschluss über den jährlichen Voranschlag der Landeskirche, der Stiftungen Zahl der Abgeordneten der Kirchgemeinde.<sup>4</sup> und der Fonds,
-
-<sup>4</sup> Wenn auf diese Weise die volle Zahl der Abgeordneten nicht erreicht wird, fallen
-
-<sup>5</sup>
-
+- a. Erwahrung der Wahlen in die Synode sowie der landeskirchlichen Abstimmungen,
+- b. Erlass der Geschäftsordnung,
+- c. Erlass der Verordnungen und Beschlüsse unter Vorbehalt des fakultativen Referendums,
+- d. Oberaufsicht über die übrigen Behörden und über die Verwaltung,
+- e. Beschluss über den jährlichen Voranschlag der Landeskirche, der Stiftungen und der Fonds,
 - f. Genehmigung der jährlichen Rechnungen und Jahresberichte,
+- g. Verkauf und Verpfändung von Eigentum der Landeskirche,
+- h. Aufnahme und Erneuerung von Anleihen,
+- i. Beschluss über neue einmalige oder wiederkehrende Ausgaben; Ausgaben, die dem fakultativen Referendum unterstehen, beschliesst die Synode separat, ibis endgültiger Beschluss über die Beiträge an das Bistum Basel zur Erfüllung seiner Aufgaben,
+- k. Wahl des Landeskirchenrates, der Spezialbehörden, der Prüfungskommission, der Rekurskommission und beratender Kommissionen,
+- l. Festsetzung der Vergütungen an den Landeskirchenrat im jährlichen Voranschlag,
+- m. Wahl einer Person als Vertretung in die Diözesankonferenz,
+- n. Beschluss über die Revision der Verfassung,
+- o. Genehmigung von Verträgen mit dem Bistum, mit Kantonen und anderen landeskirchlichen Organisationen.
 
-die restlichen Mandate jenen Kirchgemeinden zu, welche bei der letzten Teilung
+<sup>1 <sup>bis</sup></sup> Die Synode regelt
 
-<sup>1</sup> <sup>Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005.</sup>
+- a. die Besoldung der Seelsorgenden durch die Landeskirche und die Kirchgemeinden, insbesondere auch die Ferien, die Leistungen bei Militärdienst, Krankheit und Unfall sowie das der sozialen Vorsorge dienende Versicherungswesen;
+- b. die Arbeitsverhältnisse und die Besoldung der Angestellten der Landeskirche.
 
-| 1 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 2 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-|---|---|---|---|
-| 2 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 3 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-| Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. |
-| Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
+<sup>1 <sup>ter</sup></sup> Sie kann Vorschriften über die Arbeitsverhältnisse und die Besoldung der Angestellten der Kirchgemeinden erlassen.
 
-74 - 1.1.2005 7 8
+<sup>2</sup> Sie kann Stellungnahmen und Verlautbarungen zu Fragen der Kirche und der Gesellschaft beschliessen.
 
-| g. | Verkauf und Verpfändung von Eigentum der Landeskirche, | 4 Personen, die nicht der Pastoralkonferenz angehören, | |
-|---|---|---|---|
-| h. | Aufnahme und Erneuerung von Anleihen, | b. | 3 Mitgliedern der Pastoralkonferenz.. |
-| i. | Beschluss über einmalige und wiederkehrende Ausgaben, | 3 |
+##### § 21 Fakultatives Referendum <a id="art-21"></a>
 
-Die Person, welche das Präsidium übernimmt, darf weder der Pastoralkonferenz angehören noch im kirchlichen Dienst stehen.<sup>1</sup> k. Wahl des Landeskirchenrates, des Verwalters, der Spezialbehörden, der Prüfungskommission sowie weiterer Kommissionen; <sup>4</sup> Der Landeskirchenrat wird durch die Synode an ihrer konstituierenden Sitzung
+<sup>1</sup> Die allgemeinverbindlichen Verordnungen sowie die Beschlüsse der Synode, welche eine neue einmalige Ausgabe von mehr als 200'000 Fr. oder eine neue wiederkehrende Einzelausgabe von mehr als 20'000 Fr. zur Folge haben, unterstehen dem fakultativen Referendum.
 
-| l. | Festsetzung der Vergütungen an den Landeskirchenrat im jährlichen Vor- | gewählt, wobei die Regionen nach Möglichkeit zu berücksichtigen sind. Wählbar |
-|---|---|---|
-| anschlag; | sind die Stimmberechtigten der Landeskirche. Die Wahl des Präsidiums erfolgt |
+<sup>2</sup> Die landeskirchliche Abstimmung ist innert 8 Wochen seit der Veröffentlichung der Verordnung bzw. des Beschlusses von mindestens 500 Stimmberechtigten unterschriftlich beim Landeskirchenrat zu verlangen.
 
-in gesonderter Abstimmung aus der Mitte der gewählten Mitglieder des Lan-
+<sup>3</sup> Der Landeskirchenrat stellt das Zustandekommen des Referendums fest und setzt die Abstimmung auf den nächsten kantonalen oder eidgenössischen Abstimmungstag an. Den Stimmberechtigten sind die Abstimmungsvorlage sowie Stimmrechtsausweise und Stimmzettel spätestens 3 Wochen vor dem Abstimmungstag zuzustellen. Das Verfahren richtet sich sinngemäss nach dem kantonalen Gesetz über die politischen Rechte.
 
-<sup>1</sup> m. Wahl einer Person als Vertretung in die Diözesankonferenz, deskirchenrates. Im Übrigen konstituiert sich der Landeskirchenrat selbst.<sup>2</sup> n. Beschluss über die Revision der Verfassung.
+#### 2.2.3 Der Landeskirchenrat
 
-<sup>5</sup> Er ist beschlussfähig, wenn mindestens 4 Mitglieder anwesend sind. Die vorsit-
+##### § 22 Funktion, Wahl <a id="art-22"></a>
 
-<sup>2</sup> o. Genehmigung von Vereinbarungen und Verträgen mit dem Bistum, mit zende Person kann mitstimmen. Bei Stimmengleichheit gibt sie den Stichent- Kantonen und anderen Kantonalkirchen. scheid.<sup>3</sup>
+<sup>1</sup> Der Landeskirchenrat ist das oberste Vollzugs und Verwaltungsorgan der Landeskirche. Er vertritt sie nach aussen.
 
-<sup>2</sup> Sie kann Stellungnahmen und Verlautbarungen zu Fragen der Kirche und der
+<sup>2</sup> Er besteht aus 7 Mitgliedern
 
-<sup>6</sup> Die Mitglieder des Landeskirchenrates können nicht der Synode angehören. An Gesellschaft beschliessen. deren Sitzungen nehmen sie mit beratender Stimme teil.<sup>4</sup>
+- a. 4 Personen, die nicht der Pastoralkonferenz angehören,
+- b. 3 Mitgliedern der Pastoralkonferenz..
 
-### § 21 Fakultatives Referendum <a id="art-21"></a>
+<sup>3</sup> Die Person, welche das Präsidium übernimmt, darf weder der Pastoralkonferenz angehören noch sonst im kirchlichen Dienst stehen.
 
-<sup>5</sup>
+<sup>4</sup> Der Landeskirchenrat wird durch die Synode an ihrer konstituierenden Sitzung gewählt, wobei die Regionen nach Möglichkeit zu berücksichtigen sind. Wählbar sind die Stimmberechtigten der Landeskirche. Die Wahl des Präsidiums erfolgt in gesonderter Abstimmung aus der Mitte der gewählten Mitglieder des Landeskirchenrates. Im Übrigen konstituiert sich der Landeskirchenrat selbst.
 
-### § 23 Sitzungen <a id="art-23"></a>
+<sup>5</sup> Er ist beschlussfähig, wenn mindestens 4 Mitglieder anwesend sind. Die vorsitzende Person kann mitstimmen. Bei Stimmengleichheit gibt sie den Stichentscheid.
 
-<sup>1</sup> Die allgemeinverbindlichen Verordnungen sowie die Beschlüsse der Synode, Der Landeskirchenrat versammelt sich auf Einladung des Präsidiums, so oft es welche eine einmalige Ausgabe von mehr als 100 000 Fr. oder eine wiederdie Geschäfte erfordern, oder auf Verlangen von 3 Mitgliedern. kehrende Einzelausgabe von mehr als 20 000 Fr. zur Folge haben, unterstehen dem fakultativen Referendum.
+<sup>6</sup> …
 
-<sup>6</sup>
+##### § 23 Sitzungen <a id="art-23"></a>
 
-### § 24 Rechte und Pflichten <a id="art-24"></a>
+<sup>1</sup> Der Landeskirchenrat versammelt sich auf Einladung des Präsidiums, so oft es die Geschäfte erfordern, oder auf Verlangen von 3 Mitgliedern.
 
-<sup>2</sup> Die landeskirchliche Abstimmung ist innert 8 Wochen seit der Veröffentlichung Der Landeskirchenrat hat insbesondere folgende Rechte und Pflichten: der Verordnung bzw. des Beschlusses von mindestens 750 Stimmberechtigten unterschriftlich beim Landeskirchenrat zu verlangen.<sup>3</sup> a. Verwaltung des landeskirchlichen Vermögens und Sorge für die satzungs-
+<sup>2</sup> An den Sitzungen des Landeskirchenrates nehmen teil:
 
-<sup>3</sup> gemässe Verwendung der Fonds und Stiftungen; Der Landeskirchenrat stellt das Zustandekommen des Referendums fest und
+- a. der Verwalter oder die Verwalterin mit beratender Stimme und Antragsrecht,
+- b. regelmässig eine vom Bischof bezeichnete Vertretung[^art_23-1] mit beratender Stimme.
 
-| setzt die Abstimmung auf den nächsten kantonalen oder eidgenössischen Ab- | b. | Vorbereitung der Geschäfte (Berichte und Anträge) der Synode, namentlich |
-|---|---|---|
-| stimmungstag an. Den Stimmberechtigten sind die Abstimmungsvorlage sowie | der Voranschläge und Rechnungen, der Verordnungen und Beschlüsse; |
+[^art_23-1]: Eine Vertretung aus der Bistumsregionalleitung St. Urs.
 
-Stimmrechtsausweise und Stimmzettel spätestens 3 Wochen vor dem Abstimc. Vollzug der Beschlüsse der Synode und Erlass von Ausführungsbestimmunmungstag zuzustellen. Das Verfahren richtet sich sinngemäss nach dem gen; kantonalen Gesetz über die politischen Rechte.<sup>4</sup> d. Beschluss über Ausgaben bis 25'000 Fr. im Einzelfall und bis zum Gesamtbetrag von 50'000 Fr. jährlich;
+##### § 24 Rechte und Pflichten <a id="art-24"></a>
 
-- e. Aufsicht über die Verwaltung und regelmässige Überprüfung ihrer Tätigkeit;
+<sup>1</sup> Der Landeskirchenrat hat insbesondere folgende Rechte und Pflichten:
 
-### 3. Der Landeskirchenrat
-
+- a. Verwaltung des landeskirchlichen Vermögens und Sorge für die satzungsgemässe Verwendung der Fonds und Stiftungen;
+- b. Vorbereitung der Geschäfte (Berichte und Anträge) der Synode, namentlich der Voranschläge und Rechnungen, der Verordnungen und Beschlüsse;
+- c. Vollzug der Beschlüsse der Synode und Erlass von Ausführungsbestimmungen;
+- d. Beschluss über neue einmalige Ausgaben bis 50'000 Fr.; ausserhalb des Voranschlags können solche Ausgaben bis zu einem jährlichen Gesamtbetrag von 100'000 Fr. beschlossen werden;
+- e. Aufsicht über die Verwaltung und regelmässige Überprüfung ihrer Tätigkeit,
 - f. Wahl der landeskirchlichen Organe, soweit sie nicht durch Verfassung der Synode vorbehalten ist;
+- g. Abschluss der Besoldungsverträge mit den Seelsorgenden sowie der Arbeitsverträgen mit dem Verwalter oder der Verwalterin und anderen Angestellten der Landeskirche im Rahmen der Bestimmungen gemäss § 20 Absatz 1<sup>bis</sup>;
+- h. Festsetzung der Besoldung des Verwalters oder der Verwalterin, der Seelsorgenden und der anderen Mitarbeitenden im Dienste der Landeskirche im Rahmen der Verordnung;
+- i. Festsetzung der Vergütungen an die Spezialbehörden und Kommissionen;
+- k. ...
+- l. Genehmigung der Voranschläge, Rechnungen, Anleihen, Veräusserung und Verpfändung von Vermögen der Kirchgemeinden;
+- m. Genehmigung der Kirchgemeindeordnung und der Reglemente der Kirchgemeinden;
+- [[m<sup>bis</sup>.]] Genehmigung der Statuten von Zweckverbänden sowie von Verträgen über die Zusammenarbeit von Kirchgemeinden in bischöflich errichteten überpfarreilichen Seelsorgeräumen[^art_24-1];
+- n. Anordnung der periodischen Wahlen der Landeskirche und der Kirchgemeinden;
+- o. Bestätigung der Wahl des Kirchgemeindepräsidiums, der Kirchgemeinderäte und der Pfarrer bzw. des Gemeindeleiters oder der Gemeindeleiterin;
+- p. Beschluss über die Wahlfähigkeit der Personen, die eine Pfarrei leiten, in Verbindung mit den kirchlichen Behörden;
+- q. Entscheid über Streitigkeiten und Anstände zwischen Kirchgemeinden, Kirchgemeinderäten und Seelsorgenden der Kirchgemeinden, soweit nicht kirchliche Behörden zuständig sind;
+- r. Erlass seines Geschäftsreglements.
 
-#### § 22 Funktion, Wahl <a id="art-22"></a>
+[^art_24-1]: Pastoralräume
 
-- g. Anstellung der Seelsorgenden, des Verwalters /der Verwalterin und anderer
+##### § 24a Aufsicht über die Kirchgemeinden <a id="art-24a"></a>
 
-<sup>1</sup> Der Landeskirchenrat ist das oberste Vollzugs- und Verwaltungsorgan der Lan- Mitarbeitender im Dienste der Landeskirche; deskirche. Er vertritt sie nach aussen.
+<sup>1</sup> Der Landeskirchenrat übt die Aufsicht über die Kirchgemeinden aus.
 
-<sup>2</sup> <sup>5</sup> Er besteht aus 7 Mitgliedern
+<sup>2</sup> Die Kirchgemeinden reichen die genehmigungs bzw. bestätigungsbedürftigen Akten unaufgefordert beim Landeskirchenrat ein.
 
-<sup>1</sup> <sup>Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005.</sup>
+<sup>3</sup> Die Organe der Kirchgemeinden gewähren dem Landeskirchenrat auf dessen begründetes Ersuchen hin Einsicht in die Akten und erteilen ihm die erforderlichen Auskünfte.
 
-| 1 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 2 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-|---|---|---|---|
-| 2 | Ergänzung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 3 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-| 3 | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. | 4 | Ergänzung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. |
-| Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-| Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
+<sup>4</sup> Der Landeskirchenrat kann seine Aufsicht durch folgende Massnahmen ausüben:
 
-74 - 1.1.2005 9 10
+- a. Erteilung verbindlicher Weisungen;
+- b. Nichtgenehmigung beziehungsweise Aufhebung von Beschlüssen und Verfügungen;
+- c. Nichtbestätigung von Wahlen;
+- d. Kürzung oder Verweigerung des Finanzausgleichs;
+- e. Beschränkung oder Entzug der Selbstverwaltung sinngemäss nach den entsprechenden Bestimmungen der kantonalen Gemeindegesetzgebung[^art_24a-1].
 
-| h. | Festsetzung der Besoldung des Verwalters / der Verwalterin, der Seel- | zu ersetzen. |
-|---|---|---|
+[^art_24a-1]: GS 24.293, SGS 180
 
-sorgenden und der anderen Mitarbeitenden im Dienste der Landeskirche im Rahmen der Verordnung;
+#### 2.2.4 Spezialbehörden
 
-i. Festsetzung der Vergütungen an die Spezialbehörden und Kommissionen;
+##### § 25 Funktion, Wahl <a id="art-25"></a>
 
-### Verwaltung<sup>1</sup> 6.
+<sup>1</sup> Zur Erfüllung besonderer Aufgaben kann die Synode Spezialbehörden schaffen.
 
-k. Aufsicht über die Kirchgemeinden, insbesondere über die Verwendung des Vermögens und der Einkünfte;
+<sup>2</sup> Deren Rechte, Pflichten, Finanzen und Organe werden in einer Verordnung geregelt.
 
-<sup>2</sup>
+#### 2.2.5 Die Prüfungskommission
 
-#### § 27 Funktion, Wahl <a id="art-27"></a>
+##### § 26 Funktion, Wahl <a id="art-26"></a>
 
-l. Genehmigung der Voranschläge, Rechnungen, Anleihen, Veräusserung und
+<sup>1</sup> Die Prüfungskommission
 
-<sup>1</sup> Der Verwaltung obliegen das Finanz- und Rechnungswesen sowie die Admini- Verpfändung von Vermögen der Kirchgemeinden; stration der Landeskirche. Die Einzelheiten regelt die Synode in einer Verordm. Genehmigung der Kirchgemeindeordnung und der Reglemente der Kirchnung. gemeinden;
+- a. prüft die Voranschläge und Rechnungen der Landeskirche;
+- b. prüft die Amtsberichte der landeskirchlichen Behörde;
+- c. prüft die Tätigkeit der Behörden und Hilfsorgane der Landeskirche;
+- d. prüft die Anträge des Landeskirchenrates mit finanziellen Auswirkungen;
+- e. erstattet der Synode über ihre Prüfung Bericht und stellt Antrag.
 
-<sup>2</sup> Der Verwalter oder die Verwalterin wird durch den Landeskirchenrat angestellt. n. Anordnung der periodischen Wahlen der Landeskirche und der Kirchgemein- Er oder sie kann weder dem Landeskirchenrat noch der Synode angehören. Er den; oder sie nimmt an den Sitzungen der Synode mit beratender Stimme, an jenen
+<sup>1<sup>bis</sup></sup> Die Prüfungskommission kann ein im Revisionswesen tätiges Unternehmen mit einzelnen Prüfungsarbeiten beauftragen.
 
-| o. | Bestätigung der Wahl des Kirchgemeindepräsidiums, der Kirchgemeinderäte | des Landeskirchenrates mit beratender Stimme und Antragsrecht teil.3 |
-|---|---|---|
+<sup>2</sup> Voranschläge, Rechnungen und Amtsbericht sind der Prüfungskommission spätestens 6 Wochen vor der betreffenden Synode zuzustellen.
 
-und der Pfarrer bzw. des Gemeindeleiters oder der Gemeindeleiterin;
+<sup>3</sup> Die Prüfungskommission besteht aus 7 Mitgliedern. Sie wird durch die Synode aus ihrer Mitte gewählt. Nach Ablauf der Amtsperiode ist mindestens 1 Mitglied zu ersetzen.
 
-p. Beschluss über die Wahlfähigkeit der Personen, die eine Pfarrei leiten, in Verbindung mit den kirchlichen Behörden;
+#### 2.2.6 Verwaltung
 
-## DRITTER TEIL: DIE KIRCHGEMEINDEN
+##### § 27 Funktion, Wahl <a id="art-27"></a>
 
-q. Entscheid über Streitigkeiten und Anstände zwischen Kirchgemeinden, Kirchgemeinderäten und Seelsorgenden der Kirchgemeinden, soweit nicht
+<sup>1</sup> Der Verwaltung obliegen das Finanz- und Rechnungswesen sowie die Administration der Landeskirche. Die Einzelheiten regelt die Synode in einer Verordnung.
 
-### A. Grundlagen
+<sup>2</sup> Der Verwalter oder die Verwalterin wird durch den Landeskirchenrat angestellt.
 
-kirchliche Behörden zuständig sind.
+#### 2.2.7 Rekurskommission
 
-<sup>4</sup>
+##### § 27a Funktion, Wahl <a id="art-27a"></a>
+
+<sup>1</sup> Die Rekurskommission beurteilt auf Beschwerde hin streitige Rechtsverhältnisse.
+
+<sup>2</sup> Die Rekurskommission besteht aus einem Präsidenten oder einer Präsidentin, ordentlichen Mitgliedern und einem Ersatzmitglied. Sie bezeichnet einen juristischen Sekretär oder eine juristische Sekretärin.
+
+<sup>3</sup> Der Präsident oder die Präsidentin muss über ein abgeschlossenes juristisches Studium verfügen.
+
+<sup>4</sup> Die Rekurskommission entscheidet in Dreierbesetzung.
+
+<sup>5</sup> Die Vergütung richtet sich sinngemäss nach den Bestimmungen des Kantons für die nebenamtlichen Richter. Die Rekurskommission bestimmt die Vergütung des juristischen Sekretärs bzw. der juristischen Sekretärin.
+
+<sup>6</sup> Die Rekurskommission erstattet der Synode jährlich über ihre Tätigkeit Bericht.
+
+## 3 Die Kirchgemeinden
+
+### 3.1 Grundlagen
 
 #### § 28 Bestand <a id="art-28"></a>
 
 <sup>1</sup> Es bestehen folgende Kirchgemeinden:
 
-#### 4. Spezialbehörden
+- 1. Aesch
+- 2. Allschwil
+- 3. Arlesheim
+- 4. Binningen-Bottmingen
+- 5. Birsfelden
+- 6. Blauen
+- 7. Brislach
+- 8. Burg
+- 9. Dittingen
+- 11. Duggingen
+- 12. Ettingen
+- 13. Frenkendorf-Füllinsdorf
+- 14. Gelterkinden (umfassend die Einwohnergemeinden Anwil, Buus, Gelterkinden, Hemmiken, Kilchberg, Maisprach, Oltingen, Ormalingen, Rickenbach, Rothenfluh, Rünenberg, Tecknau, Wenslingen und Zeglingen)
+- 15. Grellingen
+- 16. Laufen
+- 17. Liesberg
+- 18. Liestal (umfassend die Einwohnergemeinden Arisdorf, Bubendorf, Giebenach, Hersberg, Lausen, Liestal, Lupsingen, Ramlinsburg, Seltisberg und Ziefen)
+- 19. Münchenstein
+- 20. Muttenz
+- 21. Nenzlingen
+- 22. Oberwil
+- 23. Pfeffingen
+- 24. Pratteln-Augst
+- 25. Reinach
+- 26. Roggenburg
+- 27. Röschenz
+- 28. Schönenbuch
+- 29. Sissach (umfassend die Einwohnergemeinden Böckten, Buckten, Diegten, Diepflingen, Eptingen, Häfelfingen, Itingen, Känerkinden, Läufelfingen, Nusshof, Rümlingen, Sissach, Tenniken, Thürnen, Wintersingen, Wittinsburg und Zunzgen)
+- 30. Therwil/Biel-Benken
+- 31. Wahlen
+- 32. Waldenburgertal mit Sitz in Oberdorf (umfassend die Einwohnergemeinden Arboldswil, Bennwil, Bretzwil, Hölstein, Lampenberg, Langenbruck, Lauwil, Liedertswil, Niederdorf, Oberdorf, Reigoldswil, Titterten und Waldenburg)
+- 33. Zwingen
 
-- Aesch
-- Allschwil
+<sup>2</sup> Die Kirchgemeinden können nur durch Verfassungsänderung verändert werden (Kirchengesetz § 6 Absatz 2). Voraussetzung sind zustimmende Urnenentscheide der römisch-katholischen Einwohnerinnen und Einwohner der betroffenen Einwohner- und Kirchgemeinden.
 
-##### § 25 Funktion, Wahl <a id="art-25"></a>
+#### § 29 Zweck <a id="art-29"></a>
 
-- Arlesheim
+<sup>1</sup> Die Kirchgemeinden bezwecken die Förderung der römisch-katholischen Konfession auf ihrem Gebiet.
 
-<sup>1</sup> Zur Erfüllung besonderer Aufgaben kann die Synode Spezialbehörden schaffen.
+#### § 30 Aufgaben <a id="art-30"></a>
 
-- Binningen-Bottmingen
+<sup>1</sup> Den Kirchgemeinden obliegen insbesondere folgende Aufgaben:
 
-<sup>2</sup> Deren Rechte, Pflichten, Finanzen und Organe werden in einer Verordnung ge-
+- a. Sie unterstützen die kirchlichen Organe in ihrer Tätigkeit und sorgen für die materiellen Grundlagen der örtlichen Seelsorge und der damit verbundenen sozialen Werke.
+- b. Sie arbeiten mit andern Kirchgemeinden zusammen und fördern die ökumenischen Bestrebungen.
+- c. Sie können im Rahmen des Voranschlages gemäss ihren finanziellen Möglichkeiten seelsorgerliche, soziale und karitative Werke ausserhalb ihres Gebietes unterstützen, soweit dadurch die Erfüllung ihrer eigentlichen Aufgaben nicht beeinträchtigt wird. Diese Beiträge dürfen jährlich 5% des Kirchensteuerertrages des Vorjahres nicht übersteigen.
+- d. Über maximal weitere 5% kann anlässlich der Genehmigung der Rechnung entschieden werden, sofern ein Mehrertrag und keine mittel- und langfristigen Schulden ausgewiesen werden.
+- e. Weitergehende Zuweisungen sind für den Finanzausgleich zwischen den Kirchgemeinden möglich.
+- f. Die Beschlüsse gemäss den Buchstaben d und e bedürfen der 2/3-Mehrheit der an der Kirchgemeindeversammlung anwesenden Stimmberechtigten.
 
-- Birsfelden
+#### § 31 Finanzen, Steuerrecht <a id="art-31"></a>
 
-regelt.
+<sup>1</sup> Die finanziellen Bedürfnisse der Kirchgemeinden werden insbesondere gedeckt durch die Kirchensteuern der natürlichen Personen und durch die Finanzausgleichsbeiträge der Landeskirche.
 
-- Blauen
-- Brislach
-- Burg
+<sup>2</sup> Die Kirchgemeinden erheben von ihren Angehörigen eine Einkommens- und Vermögenssteuer in Prozenten der Staatssteuer (Kirchengesetz § 8 Buchstabe a und § 8a). Der Grundstückgewinn wird nicht besteuert.
 
-#### 5. Die Prüfungskommission
+<sup>3</sup> Weitere Einzelheiten sowie den Finanzausgleich zwischen den Kirchgemeinden regelt eine landeskirchliche Verordnung.
 
-- Dittingen
-- Duggingen
+#### § 32 Steuerverfahren <a id="art-32"></a>
 
-##### § 26 Funktion, Wahl <a id="art-26"></a>
-
-<sup>1</sup> – Ettingen Die Prüfungskommission prüft die Voranschläge, Rechnungen und Amtsberichte der landeskirchlichen Behörden, die Tätigkeit der Hilfsorgane sowie die An- – Frenkendorf-Füllinsdorf träge des Landeskirchenrates mit finanziellen Auswirkungen. Sie erstattet der
-
-- Gelterkinden (umfassend die Einwohnergemeinden Anwil, Buus, Gelterkin-
-
-Synode Bericht und stellt Antrag. den, Hemmiken, Kilchberg, Maisprach, Oltingen, Ormalingen, Rickenbach,
-
-<sup>2</sup> Voranschläge und Rechnungen sind der Prüfungskommission spätestens 6 Rothenfluh, Rünenberg, Tecknau, Wenslingen und Zeglingen) Wochen vor der betreffenden Synode zuzustellen.
-
-<sup>3</sup> Die Prüfungskommission besteht aus 7 Mitgliedern. Sie wird durch die Synode
-
-<sup>1</sup> <sup>Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994.</sup>
-
-<sup>2</sup> <sup>Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994.</sup> aus ihrer Mitte gewählt. Nach Ablauf der Amtsperiode ist mindestens 1 Mitglied Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005.
-
-Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005.
-
-74 - 1.1.2005 11 12
-
-- Grellingen Sie unterstützen die kirchlichen Organe in ihrer Tätigkeit und sorgen für die materiellen Grundlagen der örtlichen Seelsorge und der damit verbundenen
-- Laufen sozialen Werke.
-- Liesberg b. Sie arbeiten mit andern Kirchgemeinden zusammen und fördern die ökume-
-- Liestal (umfassend die Einwohnergemeinden Arisdorf, Bubendorf, Gienischen Bestrebungen.
-
-benach, Hersberg, Lausen, Liestal, Lupsingen, Ramlinsburg, Seltisberg und c. Sie können im Rahmen des Voranschlages gemäss ihren finanziellen Mög- Ziefen) lichkeiten seelsorgerliche, soziale und karitative Werke ausserhalb ihres
-
-- Münchenstein Gebietes unterstützen, soweit dadurch die Erfüllung ihrer eigentlichen Auf-
-- Muttenz gaben nicht beeinträchtigt wird. Diese Beiträge dürfen jährlich 5% des Kir-
-- Nenzlingen chensteuerertrages des Vorjahres nicht übersteigen.
-- Oberwil d. Über maximal weitere 5% kann anlässlich der Genehmigung der Rechnung
-- Pfeffingen entschieden werden, sofern ein Mehrertrag und keine mittel- und langfristigen Schulden ausgewiesen werden.
-- Pratteln-Augst
-- e. Weitergehende Zuweisungen sind für den Finanzausgleich zwischen den
-- Reinach Kirchgemeinden möglich.
-- Roggenburg f. Die Beschlüsse gemäss den Buchstaben d und e bedürfen der 2/3-Mehrheit
-- Röschenz der an der Kirchgemeindeversammlung anwesenden Stimmberechtigten.
-- Schönenbuch
-- Sissach (umfassend die Einwohnergemeinden Böckten, Buckten, Diegten,
-
-<sup>1</sup>
-
-##### § 31 Finanzen, Steuerrecht <a id="art-31"></a>
-
-Diepflingen, Eptingen, Häfelfingen, Itingen, Känerkinden, Läufelfingen, Nusshof, Rümlingen, Sissach, Tenniken, Thürnen, Wintersingen, Wittinsburg <sup>1</sup>  Die finanziellen Bedürfnisse der Kirchgemeinden werden insbesondere gedeckt und Zunzgen) durch die Kirchensteuern der natürlichen Personen und durch die Finanzausgleichsbeiträge der Landeskirche.
-
-- Therwil/Biel-Benken
-
-<sup>2</sup> Die Kirchgemeinden erheben von ihren Angehörigen eine Einkommens- und
-
-- Wahlen Vermögenssteuer in Prozenten der Staatssteuer (Kirchengesetz § 8 Buchstabe
-- Waldenburgertal mit Sitz in Oberdorf (umfassend die Einwohnergemeinden a und § 8a). Der Grundstückgewinn wird nicht besteuert.
-
-Arboldswil, Bennwil, Bretzwil, Hölstein, Lampenberg, Langenbruck, Lauwil,
-
-<sup>3</sup> Weitere Einzelheiten sowie den Finanzausgleich zwischen den Kirchgemeinden Liedertswil, Niederdorf, Oberdorf, Reigoldswil, Titterten und Waldenburg) regelt eine landeskirchliche Verordnung.
-
-- Zwingen
-
-<sup>2</sup> Die Kirchgemeinden können nur durch Verfassungsänderung verändert werden
-
-<sup>2</sup>
-
-##### § 32 Steuerverfahren <a id="art-32"></a>
-
-(Kirchengesetz § 6 Absatz 2). Voraussetzung sind zustimmende Urnenent-
-
-<sup>1</sup> scheide der römisch-katholischen Einwohnerinnen und Einwohner der betroffe- Die Kirchgemeindeversammlung legt den Steuerfuss anlässlich der Beratung nen Einwohner- und Kirchgemeinden. des Voranschlages jährlich fest.
+<sup>1</sup> Die Kirchgemeindeversammlung legt den Steuerfuss anlässlich der Beratung des Voranschlages jährlich fest.
 
 <sup>2</sup> In Familien gemischter Konfessionszugehörigkeit wird die Kirchensteuer anteilmässig erhoben (Kirchengesetz § 8a Absatz 3).
 
-##### § 29 Zweck <a id="art-29"></a>
+<sup>3</sup> Wer aus der Landeskirche austritt, hat die Steuer bis und mit Vorjahr zu entrichten.
 
-<sup>3</sup> Wer aus der Landeskirche austritt, hat die Steuer bis und mit Vorjahr zu ent- Die Kirchgemeinden bezwecken die Förderung der römisch-katholischen Konfesrichten. sion auf ihrem Gebiet.
+### 3.2 Organisation
 
-<sup>1</sup>
+#### 3.2.1 Allgemeines
 
-##### § 30 Aufgaben B. Organisation <a id="art-30"></a>
+##### § 33 Kirchgemeindeordnung <a id="art-33"></a>
 
-Den Kirchgemeinden obliegen insbesondere folgende Aufgaben:
+<sup>1</sup> Die Kirchgemeinde regelt ihre Organisation in einer Kirchgemeindeordnung.
 
-Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994.
+##### § 34 Organe <a id="art-34"></a>
 
-Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. <sup>Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005.</sup>
+<sup>1</sup> Oberstes Organ der Kirchgemeinde sind die Stimmberechtigten. Sie entscheiden an der Kirchgemeindeversammlung oder durch Abstimmung an der Urne.
 
-74 - 1.1.2005 13 14
+<sup>2</sup> Die zu selbständigen Entscheiden befugten Behörden sind der Kirchgemeinderat, der Kirchgemeindepräsident oder die Kirchgemeindepräsidentin sowie die von der Kirchgemeindeversammlung eingesetzten Kommissionen, welchen einzelne, sonst dem Kirchgemeinderat zustehende Befugnisse übertragen sind.
 
-| 1. | Allgemeines | Besoldungsrahmen und die Vergütungen an die Organe. Vorbehalten bleibt § 48. |
-|---|---|---|
+<sup>3</sup> Kontrollorgan der Kirchgemeinde ist die Prüfungskommission.
 
-##### § 33 <sup>1</sup> Kirchgemeindeordnung <a id="art-33"></a>
+<sup>4</sup> Hilfsorgane sind der Aktuar oder die Aktuarin, der Kirchgemeindekassier oder die Kirchgemeindekassierin, das Wahlbüro sowie die von der Kirchgemeindeversammlung oder vom Kirchgemeinderat eingesetzten beratenden Kommissionen.
 
-Die Kirchgemeinde regelt ihre Organisation in einer Kirchgemeindeordnung.
+##### § 35 Anwendbarkeit kantonalen Rechts <a id="art-35"></a>
 
-#### 2. Die einzelnen Organe
+<sup>1</sup> Soweit Verfassung und Verordnungen der Landeskirche nichts anderes bestimmen, gelten für die Organe der Kirchgemeinden sinngemäss die Bestimmungen des kantonalen Gemeindegesetzes[^art_35-1].
 
-##### § 34 Organe § 38 Die Kirchgemeindeversammlung <a id="art-34"></a>
+[^art_35-1]: GS 24.293, SGS 180
 
-<sup>1</sup> <sup>1</sup> Oberstes Organ der Kirchgemeinde sind die Stimmberechtigten. Sie entschei- Die Kirchgemeindeversammlung besteht aus den stimmberechtigten Angehöriden an der Kirchgemeindeversammlung oder durch Abstimmung an der Urne. gen der Kirchgemeinde.
+##### § 36 Wahl, Amtsperiode <a id="art-36"></a>
 
-<sup>2</sup> <sup>1bis</sup> Die zu selbständigen Entscheiden befugten Behörden sind der Kirchgemeinde- Wenn der Pfarrer, der Gemeindeleiter oder die Gemeindeleiterin ausserhalb rat, der Kirchgemeindepräsident oder die Kirchgemeindepräsidentin sowie die der Kirchgemeinde Wohnsitz hat, kann er oder sie mit beratender Stimme und Antragsrecht an der Kirchgemeindeversammlung teilnehmen.<sup>1</sup> von der Kirchgemeindeversammlung eingesetzten Kommissionen, welchen einzelne, sonst dem Kirchgemeinderat zustehende Befugnisse übertragen sind.<sup>2</sup>
+<sup>1</sup> Der Kirchgemeinderat wird im Urnenverfahren oder in der Kirchgemeindeversammlung gewählt. Die übrigen Organe, ausgenommen die vom Kirchgemeinderat eingesetzten beratenden Kommissionen, werden in der Kirchgemeindeversammlung gewählt.
 
-<sup>2</sup> Die von der Kirchgemeindeversammlung beschlossene Kirchgemeindeordnung
+<sup>2</sup> Die Wahlen in der Kirchgemeindeversammlung finden in offener oder geheimer Abstimmung statt. Die Wahlart wird durch die Kirchgemeindeversammlung festgesetzt.
 
-<sup>3</sup> <sup>3</sup> Kontrollorgan der Kirchgemeinde ist die Rechnungsprüfungskommission. und die Reglemente bedürfen der Genehmigung des Landeskirchenrates.
-
-<sup>4</sup> Hilfsorgane sind der Aktuar oder die Aktuarin, der Kirchgemeindekassier oder die Kirchgemeindekassierin, das Wahlbüro sowie die von der Kirchgemeindever-
-
-##### § 39 Fakultatives Referendum <a id="art-39"></a>
-
-sammlung oder vom Kirchgemeinderat eingesetzten beratenden Kommissionen.<sup>4</sup> Ein Beschluss der Kirchgemeindeversammlung wird der Urnenabstimmung unter-
-
-<sup>1</sup> stellt, wenn dies / der Stimmberechtigten innert 30 Tagen unterschriftlich ver-
-
-<sup>10</sup>
-
-##### § 35 <a id="art-35"></a>
-
-Anwendbarkeit kantonalen Rechts langt. Bei mehr als 3000 Stimmberechtigten genügen 300 Unterschriften. Voranschlag, Steuersatz, Rechnungen und Wahlen sind dem Referendum nicht unter- Soweit Verfassung und Verordnungen der Landeskirche nichts anderes bestimstellt. men, gelten für die Organe der Kirchgemeinden sinngemäss die Bestimmungen des kantonalen Gemeindegesetzes .
-
-<sup>5</sup>
-
-<sup>2</sup>
-
-##### § 40 Der Kirchgemeinderat <a id="art-40"></a>
-
-<sup>6</sup> <sup>1</sup>
-
-##### § 36 <a id="art-36"></a>
-
-Wahl, Amtsperiode Der Kirchgemeinderat besteht aus 5 - 7 Mitgliedern. In Kirchgemeinden mit mehreren Pfarreien kann die Mitgliederzahl erhöht werden.<sup>3</sup>
-
-<sup>1</sup> Der Kirchgemeinderat wird im Urnenverfahren oder in der Kirchgemeindever-
-
-<sup>1bis</sup> sammlung gewählt. Die übrigen Organe, ausgenommen die vom Kirchgemeinde- Der Pfarrer, der Gemeindeleiter oder die Gemeindeleiterin gehört dem Kirchrat eingesetzten beratenden Kommissionen, werden in der Kirchgemeindever- gemeinderat von Amtes wegen an, wenn er oder sie in der Kirchgemeinde sammlung gewählt. Wohnsitz hat.<sup>4</sup>
-
-<sup>2</sup> <sup>1ter</sup> Die Wahlen in der Kirchgemeindeversammlung finden in offener oder geheimer Wenn der Pfarrer, der Gemeindeleiter oder die Gemeindeleiterin ausserhalb Abstimmung statt. Die Wahlart wird durch die Kirchgemeindeversammlung der Kirchgemeinde Wohnsitz hat, nimmt er oder sie an den Sitzungen des Kirchfestgesetzt. gemeinderates mit beratender Stimme und Antragsrecht teil. Er oder sie kann eine ständige Stellvertretung mit dieser Aufgabe betrauen.<sup>5</sup>
-
-<sup>3</sup> Die Amtsperiode der Organe, ausgenommen der nicht ständigen Kommissionen, beginnt am 1. Januar vor der Amtsperiode der Synode. <sup>2</sup>  Der Kirchgemeinderat hält in der Regel jeden Monat eine Sitzung ab. Er ist auch einzuberufen, wenn es die Mehrheit der Mitglieder verlangt.<sup>6</sup>
-
-<sup>3</sup> Er ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-
-<sup>7</sup>
+<sup>3</sup> Die Amtsperiode der Organe, ausgenommen der nicht ständigen Kommissionen, beginnt am 1. Januar vor der Amtsperiode der Synode.
 
 ##### § 37 Besoldung und Vergütungen <a id="art-37"></a>
 
-<sup>4</sup> Er schliesst die Verträge mit den Angestellten aufgrund der von der Kirch- Die Kirchgemeindeversammlung entscheidet über die Schaffung von Stellen, den gemeindeversammlung beschlossenen Stellen.
+<sup>1</sup> Die Kirchgemeindeversammlung entscheidet über die Schaffung von Stellen, den Besoldungsrahmen und die Vergütungen an die Organe. Vorbehalten bleiben die Vorschriften gemäss § 20 Absatz 1<sup>bis</sup> Buchstabe a und Absatz 1<sup>ter</sup>.
 
-<sup>1</sup> <sup>Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005.</sup>
+#### 3.2.2 Die einzelnen Organe
 
-| 2 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 1 | Ergänzung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-|---|---|---|---|
-| 3 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 2 | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. |
-| 4 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 3 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-| 5 | GS 24.293, SGS 180 | 4 | Ergänzung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-| Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. | Ergänzung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-| Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
+##### § 38 Die Kirchgemeindeversammlung <a id="art-38"></a>
 
-74 - 1.1.2005 15 16
+<sup>1</sup> Die Kirchgemeindeversammlung besteht aus den stimmberechtigten Angehörigen der Kirchgemeinde.
 
-##### § 41 <a id="art-41"></a>
+<sup>1<sup>bis</sup></sup> Wenn der Pfarrer, der Gemeindeleiter oder die Gemeindeleiterin ausserhalb der Kirchgemeinde Wohnsitz hat, kann er oder sie mit beratender Stimme und Antragsrecht an der Kirchgemeindeversammlung teilnehmen.
 
-Die Kirchgemeindepräsidentin/der Kirchgemeindepräsident können Vereinbarungen abschliessen. Diese bedürfen der Zustimmung der beteiligten Kirchgemeinden. Die Kirchgemeindepräsidentin/der Kirchgemeindepräsident ist die Vorsteherin/der Vorsteher der Kirchgemeinde und vorsitzende Person des Kirchgemeinderates. Sie oder er darf weder der Pastoralkonferenz angehören noch im kirchlichen Dienst stehen. Sie oder er wird aus der Mitte der gewählten Mitglieder des
+<sup>2</sup> Die von der Kirchgemeindeversammlung beschlossene Kirchgemeindeordnung und die Reglemente bedürfen der Genehmigung des Landeskirchenrates.
 
-## VIERTER TEIL: DIE SEELSORGER
+##### § 39 Fakultatives Referendum <a id="art-39"></a>
 
-Kirchgemeinderates durch die Kirchgemeindeversammlung gewählt.
+<sup>1</sup> Ein Beschluss der Kirchgemeindeversammlung wird der Urnenabstimmung unterstellt, wenn dies 1/10 der Stimmberechtigten innert 30 Tagen unterschriftlich verlangt. Bei mehr als 3000 Stimmberechtigten genügen 300 Unterschriften. Voranschlag, Steuersatz, Rechnungen und Wahlen sind dem Referendum nicht unterstellt.
 
-### A. Allgemeines
+##### § 40 Der Kirchgemeinderat <a id="art-40"></a>
 
-<sup>2</sup>
+<sup>1</sup> Der Kirchgemeinderat besteht aus 5 - 7 Mitgliedern. In Kirchgemeinden mit mehreren Pfarreien kann die Mitgliederzahl erhöht werden.
 
-#### § 42 Die Aktuarin/der Aktuar und die Kassierin/der Kassier <a id="art-42"></a>
+<sup>1<sup>bis</sup></sup> Der Pfarrer, der Gemeindeleiter oder die Gemeindeleiterin gehört dem Kirchgemeinderat von Amtes wegen an, wenn er oder sie in der Kirchgemeinde Wohnsitz hat.
 
-<sup>1</sup> Jede Kirchgemeinde bezeichnet eine Aktuarin oder einen Aktuar und eine
+<sup>1<sup>ter</sup></sup> Wenn der Pfarrer, der Gemeindeleiter oder die Gemeindeleiterin ausserhalb der Kirchgemeinde Wohnsitz hat, nimmt er oder sie an den Sitzungen des Kirchgemeinderates mit beratender Stimme und Antragsrecht teil. Er oder sie kann eine ständige Stellvertretung mit dieser Aufgabe betrauen.
 
-<sup>1</sup>
+<sup>2</sup> Der Kirchgemeinderat hält in der Regel jeden Monat eine Sitzung ab. Er ist auch einzuberufen, wenn es die Mehrheit der Mitglieder verlangt.
 
-#### § 46 Seelsorge <a id="art-46"></a>
+<sup>3</sup> Er ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
-Kassierin oder einen Kassier. Die beiden Aufgaben können zusammengelegt Die Seelsorge wird in den Kirchgemeinden und in der Landeskirche durch Seelwerden. Näheres regelt die Kirchgemeindeordnung. sorgende mit kirchlicher Sendung ausgeübt.
+<sup>4</sup> Er schliesst Besoldungsverträge mit den Seelsorgenden sowie Arbeitsverträge mit den Angestellten der Kirchgemeinde aufgrund der von der Kirchgemeindeversammlung beschlossenen Stellen ab.
+
+##### § 41 Die Kirchgemeindepräsidentin/der Kirchgemeindepräsident <a id="art-41"></a>
+
+<sup>1</sup> Die Kirchgemeindepräsidentin/der Kirchgemeindepräsident ist die Vorsteherin/ der Vorsteher der Kirchgemeinde und vorsitzende Person des Kirchgemeinderates. Sie oder er darf weder der Pastoralkonferenz angehören noch sonst im kirchlichen Dienst stehen. Sie oder er wird aus der Mitte der gewählten Mitglieder des Kirchgemeinderates durch die Kirchgemeindeversammlung gewählt.
+
+##### § 42 Die Aktuarin/der Aktuar und die Kassierin/der Kassier <a id="art-42"></a>
+
+<sup>1</sup> Jede Kirchgemeinde bezeichnet eine Aktuarin oder einen Aktuar und eine Kassierin oder einen Kassier. Die beiden Aufgaben können zusammengelegt werden. Näheres regelt die Kirchgemeindeordnung.
 
 <sup>2</sup> Durch Beschluss der Kirchgemeindeversammlung können diese Aufgaben je einem Mitglied des Kirchgemeinderates übertragen werden.
 
-<sup>2</sup>
+##### § 43 Die Prüfungskommission <a id="art-43"></a>
 
-#### § 47 Vorbehalt kirchlichen Rechts <a id="art-47"></a>
+<sup>1</sup> Kontrollorgan der Kirchgemeinde ist die aus 3-5 Mitgliedern bestehende Prüfungskommission, welche von der Kirchgemeindeversammlung gewählt wird.
 
-<sup>1</sup> Für die Wahl und die Anstellung der Seelsorgenden bleiben die Bestimmungen
+<sup>2</sup> Obliegenheiten und Befugnisse der Prüfungskommission entsprechen jenen der Rechnungsprüfungs- und jenen der Geschäftsprüfungskommission der Einwohnergemeinde.
 
-#### § 43 Die Rechnungsprüfungskommission <a id="art-43"></a>
+##### § 44 Das Wahlbüro <a id="art-44"></a>
 
-des kirchlichen Rechts vorbehalten.
+<sup>1</sup> Jede Kirchgemeinde bestellt aus den Stimmberechtigten mindestens 1 Wahlbüro von 3–5 Mitgliedern. Das Wahlbüro konstituiert sich selbst.
 
-<sup>1</sup> Kontrollorgan der Kirchgemeinde ist die aus 3–5 Mitgliedern bestehende Rech-
+<sup>2</sup> Das Wahlbüro hat die Abstimmungen und Wahlen der Landeskirche und der Kirchgemeinde nach dem Urnenverfahren gemäss den Anordnungen des Landeskirchenrates bzw. des Kirchgemeinderates durchzuführen. Für die Ausmittlung und Protokollierung der Ergebnisse gelten sinngemäss die Bestimmungen der kantonalen Gesetzgebung über die politischen Rechte[^art_44-1].
 
-<sup>2</sup> Für die Tätigkeit im innerkirchlichen Bereich unterstehen die Seelsorgenden den nungsprüfungskommission, welche von der Kirchgemeindeversammlung gewählt zuständigen kirchlichen Vorgesetzten. wird. Nach Ablauf einer Amtsdauer ist mindestens 1 Mitglied zu ersetzen.
+<sup>3</sup> Die Aufgaben des Wahlbüros können von den Kirchgemeinden dem Wahlbüro der Einwohnergemeinde abgetreten werden.
 
-<sup>2</sup> Obliegenheiten und Befugnisse der Rechnungsprüfungskommission entspre-
+[^art_44-1]: GS 27.820, SGS 120
 
-<sup>3</sup>
+#### 3.3.3 Zusammenarbeit
 
-#### § 48 Besoldungen <a id="art-48"></a>
+##### § 45 Formen der Zusammenarbeit <a id="art-45"></a>
 
-chen jenen der Rechnungsprüfungskommission der Einwohnergemeinde. Die Landeskirche ordnet die Besoldungen und Ferien der gewählten und angestellten Seelsorgenden in einer Verordnung. Diese regelt auch die Leistungen bei
+<sup>1</sup> Die Kirchgemeinden können zur gemeinsamen Erfüllung bestimmter Aufgaben
 
-#### § 44 Das Wahlbüro <a id="art-44"></a>
+- a. mit anderen Kirchgemeinden Verträge abschliessen;
+- b. mit anderen Kirchgemeinden gemeinsame Kommissionen einsetzen;
+- c. mit anderen Kirchgemeinden Zweckverbände gründen oder bestehenden Zweckverbänden beitreten.
 
-Militärdienst, Krankheit und Unfall sowie das der sozialen Vorsorge dienende
+##### § 45a Gemeinsame Kommissionen <a id="art-45a"></a>
 
-<sup>1</sup> Jede Kirchgemeinde bestellt aus den Stimmberechtigten mindestens 1 Wahlbü- Versicherungswesen. ro von 3–5 Mitgliedern. Das Wahlbüro konstituiert sich selbst.
+<sup>1</sup> Kommissionen mit eigenen Entscheidungsbefugnissen werden zur gemeinsamen Erfüllung bestimmter Aufgaben durch Vertrag zwischen den beteiligten Kirchgemeinden eingerichtet.
 
-<sup>2</sup> Das Wahlbüro hat die Abstimmungen und Wahlen der Landeskirche und der Kirchgemeinde nach dem Urnenverfahren gemäss den Anordnungen des Lan-
+<sup>2</sup> Die gemeinsame Kommission erstattet den Kirchgemeinderäten der beteiligten Kirchgemeinden jährlich über ihre Tätigkeit Bericht.
 
-### B. Die Pfarrer
+<sup>3</sup> Bezüglich Aufsicht durch den Landeskirchenrat sind die gemeinsamen Kommissionen den Kirchgemeinderäten gleichgestellt.
 
-deskirchenrates bzw. des Kirchgemeinderates durchzuführen. Für die Ausmittlung und Protokollierung der Ergebnisse gelten sinngemäss die Bestimmungen
+##### § 45b Zweckverbände <a id="art-45b"></a>
 
-<sup>3</sup> <sup>4</sup> des kantonalen Gesetzes über die politischen Rechte . <sup>4</sup>
+<sup>1</sup> Zweckverbände haben eigene Rechtspersönlichkeit.
+
+<sup>2</sup> Die Statuten des Zweckverbandes und ihre Änderungen bedürfen
+
+- a. der Genehmigung der Kirchgemeindeversammlungen aller beteiligten Kirchgemeinden; das fakultative Referendum bleibt vorbehalten;
+- b. der Genehmigung des Landeskirchenrates.
+
+<sup>3</sup> Kirchgemeinden dürfen Zweckverbänden von ausserkantonalen Kirchgemeinden beitreten.
+
+<sup>4</sup> Ausserkantonale Kirchgemeinden dürfen Zweckverbänden von basellandschaftlichen Kirchgemeinden beitreten.
+
+<sup>5</sup> Für die Organe der Zweckverbände gelten sinngemäss die entsprechenden Bestimmungen der kantonalen Gemeindegesetzgebung.
+
+<sup>6</sup> Bezüglich Aufsicht durch den Landeskirchenrat sind die Zweckverbände den Kirchgemeinden gleichgestellt.
+
+##### § 45c Zusammenarbeit in bischöflich errichteten, überpfarreilichen Seelsorgeräumen <a id="art-45c"></a>
+
+<sup>1</sup> Die Synode kann in einer Verordnung MinimalVorschriften über die Zusammenarbeit der Kirchgemeinden in den bischöflich errichteten, überpfarreilichen Seelsorgeräumen erlassen.
+
+<sup>2</sup> Diese Vorschriften sind für alle Kirchgemeinden verbindlich, sofern die Kirchgemeinden der einzelnen bischöflich errichteten, überpfarreilichen Seelsorgeräume nicht abweichende Regelungen vereinbaren.
+
+## 4 Die Seelsorgenden
+
+### 4.1 Allgemeines
+
+#### § 46 Seelsorge <a id="art-46"></a>
+
+<sup>1</sup> Die Seelsorge wird in den Kirchgemeinden und in der Landeskirche durch Seelsorgende mit kirchlicher Sendung ausgeübt.
+
+#### § 47 Rechtsstellung der Seelsorgenden <a id="art-47"></a>
+
+<sup>1</sup> Die Seelsorgenden stehen zur Landeskirche beziehungsweise zur Kirchgemeinde in einem Besoldungsvertragsverhältnis.
+
+<sup>2</sup> Für die Tätigkeit im kirchlichen Bereich unterstehen sie den zuständigen kirchlichen Vorgesetzten.
+
+<sup>3</sup> Nach Entzug der kirchlichen Sendung leitet der Landeskirchenrat bzw. der Kirchgemeinderat das Verfahren auf Auflösung des Besoldungsvertrages ein. Die Synode regelt das Verfahren.
+
+#### § 48 … <a id="art-48"></a>
+
+### 4.2 Die Pfarrer, Gemeindeleiter und Gemeindeleiterinnen
 
 #### § 49 Wählbarkeit, Wahlart <a id="art-49"></a>
 
-<sup>3</sup> Die Aufgaben des Wahlbüros können von den Kirchgemeinden dem Wahlbüro <sup>1</sup>  Als Pfarrer ist wählbar, wer ein eidgenössisch oder kantonal anerkanntes der Einwohnergemeinde abgetreten werden. Maturitätszeugnis sowie die kirchliche Sendung besitzt. In Ausnahmefällen kann der Landeskirchenrat auf die Erfüllung einzelner Voraussetzungen verzichten
+<sup>1</sup> Als Pfarrer ist wählbar, wer ein eidgenössisch oder kantonal anerkanntes Maturitätszeugnis sowie die kirchliche Sendung besitzt. In Ausnahmefällen kann der Landeskirchenrat auf die Erfüllung einzelner Ausbildungsvoraussetzungen verzichten (Kirchengesetz § 5[^art_49-1]).
 
-<sup>5</sup> (Kirchengesetz § 5).
+<sup>2</sup> Der Pfarrer, bzw. der Gemeindeleiter oder die Gemeindeleiterin, wird nach Vereinbarung mit dem Diözesanbischof auf Vorschlag des Kirchgemeinderates durch die Stimmberechtigten der Kirchgemeinde im Urnenverfahren auf 5 Jahre gewählt.
 
-<sup>2</sup> Der Pfarrer, bzw. der Gemeindeleiter oder die Gemeindeleiterin, wird nach
+<sup>3</sup> Falls nur eine Person zur Wahl vorgeschlagen wird, kann die Kirchgemeindeversammlung in geheimer Abstimmung die Wahl durchführen.
 
-#### 3. Zusammenarbeit
+[^art_49-1]: GS 20.131, SGS 191
 
-Vereinbarung mit dem Diözesanbischof auf Vorschlag des Kirchgemeinderates durch die Stimmberechtigten der Kirchgemeinde im Urnenverfahren auf 5 Jahre
+#### § 50 Bestätigungswahl <a id="art-50"></a>
 
-##### § 45 Zweckvereinbarungen <a id="art-45"></a>
+<sup>1</sup> Je nach Ablauf von 5 Jahren soll über Beibehaltung oder Nichtbeibehaltung des Pfarrers, resp. des Gemeindeleiters oder der Gemeindeleiterin, an der Urne abgestimmt werden, sofern wenigstens 1/20, mindestens aber 25 Stimmberechtigte eine solche Abstimmung spätestens 3 Monate vor Ablauf der Amtsdauer des Pfarrers, resp. des Gemeindeleiters oder der Gemeindeleiterin, schriftlich verlangen (Kirchengesetz § 4)
 
-gewählt.<sup>6</sup> Kirchgemeinden, welche bestimmte Aufgaben gemeinsam erfüllen wollen,
+#### § 51 Rücktritt <a id="art-51"></a>
 
-<sup>1</sup> <sup>Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005.</sup>
+<sup>1</sup> Der Pfarrer, bzw. der Gemeindeleiter oder die Gemeindeleiterin, hat den Rücktritt der Wahlbehörde schriftlich zu erklären. Vorbehalten bleiben die Rechte des Diözesanbischofs.
 
-<sup>2</sup> <sup>Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005.</sup>
+### 4.3
 
-| 1 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 3 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-|---|---|---|---|
-| 2 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 4 | Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. |
-| GS 27.820, SGS 120 | SGS 191 |
-| Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994. | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
+#### § 52 Einsetzung <a id="art-52"></a>
 
-74 - 1.1.2005 17 18
+<sup>1</sup> Die Vikare werden nach Rücksprache mit dem Kirchgemeinderat durch den Diözesanbischof eingesetzt.
 
-Falls nur eine Person zur Wahl vorgeschlagen wird, kann die Kirchgemeindeversammlung in geheimer Abstimmung die Wahl durchführen.<sup>1</sup>
+### 4.4
 
-##### § 54 <sup>1</sup> Beschwerde <a id="art-54"></a>
+#### § 53 Anstellung, Vorbildung <a id="art-53"></a>
 
-<sup>1</sup> Innert 10 Tagen seit Zustellung oder Veröffentlichung können beim Landeskir-
+<sup>1</sup> Die übrigen Seelsorgenden werden durch den Landeskirchenrat bzw. den Kirchgemeinderat angestellt.
 
-##### § 50 <sup>2</sup> <a id="art-50"></a>
+<sup>2</sup> Durch Beschluss der Synode können unter Vorbehalt kirchlichen Rechts die für die Anstellung dieser Seelsorgenden notwendigen Voraussetzungen hinsichtlich Vorbildung festgelegt werden.
 
-Bestätigungswahl chenrat wegen Verletzung von Bundesrecht, kantonalem oder landeskirchlichem Recht angefochten werden: Je nach Ablauf von 5 Jahren soll über Beibehaltung oder Nichtbeibehaltung des
+## 5 Die Rechtsmittel
 
-| Pfarrers, resp. des Gemeindeleiters oder der Gemeindeleiterin, an der Urne | a. | Beschlüsse der Stimmberechtigten und der Behörden der Kirchgemeinden; |
-|---|---|---|
+### § 54 Beschwerde an den Landeskirchenrat <a id="art-54"></a>
 
-abgestimmt werden, sofern wenigstens 1/ , mindestens aber 25 Stimmberechtigb. Beschlüsse der durch Verordnung eingesetzten Spezialbehörden der Lan-
+<sup>1</sup> Innert 10 Tagen seit Zustellung oder Veröffentlichung können beim Landeskirchenrat wegen Verletzung von Bundesrecht, kantonalem oder landeskirchlichem Recht angefochten werden:
 
-<sup>20</sup> te eine solche Abstimmung spätestens 3 Monate vor Ablauf der Amtsdauer des deskirche. Pfarrers, resp. des Gemeindeleiters oder der Gemeindeleiterin, schriftlich ver-
+- a. Beschlüsse der Stimmberechtigten und der Behörden der Kirchgemeinden;
+- a.<sup>bis</sup> Beschlüsse der gemeinsamen Kommissionen mehrerer Kirchgemeinden und der Behörden der Zweckverbände;
+- b. Beschlüsse der durch Verordnung eingesetzten Spezialbehörden der Landeskirche.
 
-<sup>2</sup> <sup>2</sup> Beschwerdeberechtigt: langen (Kirchengesetz § 4) a. ist, wer durch den angefochtenen Beschluss berührt ist und ein schutzwürdiges Interesse an dessen Änderung oder Aufhebung hat;
+<sup>2</sup> Beschwerdeberechtigt:
 
-<sup>3</sup>
+- a. ist, wer durch den angefochtenen Beschluss berührt ist und ein schutzwürdiges Interesse an dessen Änderung oder Aufhebung hat;
+- b. sind ausserdem alle Stimmberechtigte bei Beschlüssen der Kirchgemeindeversammlung.
 
-##### § 51 Rücktritt <a id="art-51"></a>
-
-- b. sind ausserdem alle Stimmberechtigte bei Beschlüssen der Kirchgemeinde-
-
-Der Pfarrer, bzw. der Gemeindeleiter oder die Gemeindeleiterin, kann von seinem versammlung. Amt unter Einhaltung einer Frist von 6 Monaten zurücktreten. Der Rücktritt ist der
-
-<sup>3</sup> <sup>3</sup> Alle Stimmberechtigten können innert 10 Tagen seit der Entdeckung des Wahlbehörde schriftlich zu erklären. Vorbehalten bleiben die Rechte des Diö- Beschwerdegrundes, spätestens aber am zehnten Tage nach der ordnungszesanbischofs. gemässen Veröffentlichung des Ergebnisses, beim Landeskirchenrat Beschwerde erheben:
+<sup>3</sup> Alle Stimmberechtigten können innert 3 Tagen seit der Entdeckung des Beschwerdegrundes, spätestens aber am dritten Tage nach der ordnungsgemässen Veröffentlichung des Ergebnisses unter Vorbehalt von § 54a Absatz 1 beim Landeskirchenrat Beschwerde erheben:
 
 - a. wegen der Verletzung des Stimmrechts,
-
-### Die übrigen Seelsorgenden<sup>4</sup> C.
-
 - b. wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Abstimmungen und Wahlen.
 
-#### 4
+<sup>4</sup> Für das Beschwerdeverfahren werden keine Kosten erhoben. Im Übrigen richtet sich dieses Verfahren sinngemäss nach den Bestimmungen der kantonalen Gesetzgebung über das Verwaltungsverfahren 10 beziehungsweise über die politischen Rechte[^art_54-1].
 
-##### § 52 Einsetzung <a id="art-52"></a>
+<sup>5</sup> Der Landeskirchenrat kann eine Beschwerde als Sprungbeschwerde an die Rekurskommission weiterleiten.
 
-<sup>4</sup> Das Beschwerdeverfahren richtet sich sinngemäss nach den Bestimmungen der Die Vikare werden nach Rücksprache mit dem Kirchgemeinderat durch den kantonalen Gesetze über das Verwaltungsverfahren beziehungsweise über die Diözesanbischof eingesetzt.
+[^art_54-1]: GS 27.820, SGS 120
 
-<sup>5</sup> politischen Rechte .
+### § 54a Beschwerde an die Rekurskommission <a id="art-54a"></a>
 
-##### § 55 <sup>6</sup> Weiterzug D. Die übrigen Seelsorger <a id="art-55"></a>
+<sup>1</sup> Bei der Rekurskommission kann Beschwerde erhoben werden:
 
-<sup>1</sup> Beschlüsse der Stimmberechtigten der Landeskirche sowie letztinstanzliche Beschlüsse der Behörden der Landeskirche können nach den kantonalen Be-
+- a. Gegen Verfügungen und Entscheide des Landeskirchenrates wegen Verletzung von Bundesrecht, kantonalem oder landeskirchlichem Recht,
+- b. gegen Handlungen und Unterlassungen des Landeskirchenrates wegen Verletzung des Stimmrechts und wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Abstimmungen.
 
-<sup>5</sup>
+<sup>2</sup> Die Beschwerde ist einzureichen:
 
-##### § 53 <a id="art-53"></a>
+- a. bei Beschwerden wegen Verletzung des Stimmrechts oder wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Abstimmungen und Wahlen: innert 3 Tagen seit Entdeckung des Beschwerdegrundes beziehungsweise seit der Eröffnung der Verfügung, spätestens jedoch am dritten Tag nach der ordnungsgemässen Veröffentlichung der Ergebnisse;
+- b. in allen übrigen Fällen: innert 10 Tagen seit Zustellung oder Veröffentlichung des angefochtenen Aktes.
 
-Anstellung, Vorbildung stimmungen über die Verwaltungs- und Verfassungsgerichtsbarkeit beim Kan-
+<sup>3</sup> Das Beschwerdeverfahren richtet sich sinngemäss nach den Bestimmungen der kantonalen Gesetzgebung über das Verwaltungsverfahren[^art_54a-1] beziehungsweise über die politischen Rechte[^art_54a-2].
 
-<sup>1</sup> tonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) angefochten werden. Die übrigen Seelsorgenden werden durch den Landeskirchenrat bzw. den Kirchgemeinderat angestellt. <sup>2</sup>  Das Kantonsgericht überprüft die Übereinstimmung des angefochtenen Akts mit
+[^art_54a-1]: GS 29.677, SGS 175
+[^art_54a-2]: GS 27.820, SGS 120
 
-<sup>2</sup> Bundesrecht, kantonalem und landeskirchlichem Recht. Durch Beschluss der Synode können unter Vorbehalt kirchlichen Rechts die für die Anstellung dieser Seelsorgenden notwendigen Voraussetzungen hinsichtlich Vorbildung festgelegt werden.
+### § 55 Weiterzug <a id="art-55"></a>
 
-## SECHSTER TEIL: DIE REVISION
+<sup>1</sup> Beschlüsse der Stimmberechtigten der Landeskirche sowie letztinstanzliche Beschlüsse der Behörden der Landeskirche können nach den kantonalen Bestimmungen über die Verwaltungs- und Verfassungsgerichtsbarkeit beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) angefochten werden.
 
-## FÜNFTER TEIL: DIE RECHTSMITTEL
+<sup>2</sup> Das Kantonsgericht überprüft die Übereinstimmung des angefochtenen Akts mit Bundesrecht, kantonalem und landeskirchlichem Recht.
 
-<sup>1</sup> <sup>Fassung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994.</sup>
+## 6 Die Revision
 
-| 1 | Ergänzung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 2 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-|---|---|---|---|
-| 2 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 3 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
-| 3 | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | 4 | GS, 29.677, SGS 175 |
-| Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | GS 27.820, SGS 120 |
-| Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. | Fassung vom 15. Juni 2004 (GS 35.257), in Kraft seit 1. Januar 2005. |
+### § 56 Voraussetzungen <a id="art-56"></a>
 
-74 - 1.1.2005 19 20
+<sup>1</sup> Die Revision dieser Verfassung kann von der Synode durch die Mehrheit der Abgeordneten beschlossen werden.
 
-### 1 2
-
-#### § 56 <a id="art-56"></a>
-
-Voraussetzungen Mit dem Inkrafttreten dieser Verfassung werden die Verfassung der Römischkatholischen Landeskirche des Kantons Basel-Landschaft vom 10. Oktober 1952
-
-<sup>1</sup> Die Revision dieser Verfassung kann von der Synode durch die Mehrheit der und alle mit der neuen Verfassung in Widerspruch stehenden Bestimmungen lan- Abgeordneten beschlossen werden. deskirchlicher Erlasse aufgehoben.
-
-<sup>2</sup> Die Revision kann ferner von mindestens 1000 Stimmberechtigten unterschrift-
-
-<sup>2</sup> Mit dem Inkrafttreten der Änderungen vom 8. September 1993 sind alle Steulich verlangt werden. Die Synode entscheidet mit einfachem Mehr, ob sie diesem erreglemente der Kirchgemeinden aufgehoben . Begehren entsprechen will oder nicht.
+<sup>2</sup> Die Revision kann ferner von mindestens 1000 Stimmberechtigten unterschriftlich verlangt werden. Die Synode entscheidet mit einfachem Mehr, ob sie diesem Begehren entsprechen will oder nicht.
 
 <sup>3</sup> Lehnt die Synode das Begehren der Stimmberechtigten ab, so ist durch landeskirchliche Abstimmung zu entscheiden, ob die verlangte Revision vorzunehmen ist oder nicht.
 
 <sup>4</sup> Wird das Begehren der Stimmberechtigten in der Abstimmung von der Mehrheit der Stimmenden gutgeheissen, so hat die Synode einen entsprechenden Verfassungstext zu beschliessen.
 
-#### § 57 Verfahren <a id="art-57"></a>
+### § 57 Verfahren <a id="art-57"></a>
 
 <sup>1</sup> Handelt es sich um eine Teilrevision, so hat der Landeskirchenrat den neuen Text mit Bericht und Antrag der Synode zum Beschluss vorzulegen.
 
@@ -725,26 +697,150 @@ Voraussetzungen Mit dem Inkrafttreten dieser Verfassung werden die Verfassung de
 
 <sup>4</sup> Jede Verfassungsrevision unterliegt der landeskirchlichen Urnenabstimmung.
 
-## SIEBTER TEIL: ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+## 7 Übergangs- und Schlussbestimmungen
 
 ### § 58 Inkrafttreten <a id="art-58"></a>
 
-<sup>1</sup> Diese Verfassung wird von der Synode in Kraft gesetzt, wenn die Mehrheit der
-
-<sup>1</sup> <sup>2</sup> Stimmenden ihr zugestimmt hat . Sie bedarf der Genehmigung des Regierungsrates (Kirchengesetz § 2).
+<sup>1</sup> Diese Verfassung wird von der Synode in Kraft gesetzt, wenn die Mehrheit der Stimmenden ihr zugestimmt hat[^art_58-1]. Sie bedarf der Genehmigung[^art_58-2] des Regierungsrates (Kirchengesetz § 2).
 
 <sup>2</sup> Bis zum Erlass der durch die Verfassung bedingten neuen Verordnungen und Reglemente sind die bisherigen Vorschriften sinngemäss anzuwenden.
 
-bis <sup>ter 3</sup>
+[^art_58-1]: In der Abstimmung vom 13. Juni 1976 angenommen und von der Synode am 28. Juni 1976 auf den 1. Juli 1976 in Kraft gesetzt.
+[^art_58-2]: Mit RRB 2681 vom 10. September 1976 genehmigt.
 
-### § 58 und § 58 <a id="art-58-2"></a>
+### § 58<sup>bis</sup> … <a id="art-58bis"></a>
+
+### § 58<sup>ter</sup> … <a id="art-58ter"></a>
 
 ### § 59 Aufhebung bisherigen Rechts <a id="art-59"></a>
 
-<sup>1</sup> <sup>In der Abstimmung vom 13. Juni 1976 angenommen und von der Synode am 28. Juni 1976 auf den 1. Juli 1976 in Kraft</sup> gesetzt.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verfassung werden die Verfassung der Römisch-katholischen Landeskirche des Kantons Basel-Landschaft vom 10. Oktober 1952 und alle mit der neuen Verfassung in Widerspruch stehenden Bestimmungen landeskirchlicher Erlasse aufgehoben.
 
-<sup>1</sup> <sup>In der Abstimmung vom 28. November 1993 angenommen; vom RR am 4. Januar 1994 genehmigt. In Kraft seit 4. Januar</sup> Mit RRB 2681 vom 10. September 1976 genehmigt. <sup>1994.</sup>
+<sup>2</sup> Mit dem Inkrafttreten der Änderungen vom 8. September 1993 sind alle Steuerreglemente der Kirchgemeinden aufgehoben[^art_59-1].
 
-Aufgehoben am 15. Juni 2004 (GS 35.257), mit Wirkung ab 1. Januar 2005. <sup>Ergänzung vom 8. September 1993 (GS 31.541), in Kraft seit 4. Januar 1994.</sup>
+[^art_59-1]: In der Abstimmung vom 28. November 1993 angenommen; vom RR am 4. Januar 1994 genehmigt. In Kraft seit 4. Januar 1994.
 
-74 - 1.1.2005
+GS –
+
+## Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 10.02.1976 | 01.07.1976 | Erlass | Erstfassung | GS – |
+| 08.09.1993 | 04.01.1994 | § 1 Abs. 2 | geändert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 2 Abs. 1 | geändert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 3 | totalrevidiert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 4 Abs. 2 | geändert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 14 | totalrevidiert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 15 | totalrevidiert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 20 | totalrevidiert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 21 Abs. 3 | geändert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | Titel 2.2.6 | geändert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 27 | totalrevidiert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 31 | totalrevidiert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 36 | totalrevidiert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 40 | totalrevidiert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 49 | totalrevidiert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 54 | totalrevidiert | GS 31.541 |
+| 08.09.1993 | 04.01.1994 | § 59 Abs. 2 | eingefügt | GS 31.541 |
+| 15.06.2004 | 01.01.2005 | § 1 Abs. 1 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 1 Abs. 3 | aufgehoben | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 4 Abs. 1 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 4 Abs. 3 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 6 Abs. 1 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 7 Abs. 1 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 9 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 15 Abs. 4 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 16 Abs. 2 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 17 Abs. 2 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 17 Abs. 3 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 18 Abs. 2 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 20 Abs. 1, Bst. f. | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 20 Abs. 1, Bst. m. | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 22 Abs. 2 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 22 Abs. 4 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 22 Abs. 5 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 23 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 28 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 30 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 32 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 33 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 34 Abs. 2 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 34 Abs. 4 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 38 Abs. 1<sup>bis</sup> | eingefügt | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 40 Abs. 1 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 40 Abs. 1<sup>bis</sup> | eingefügt | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 40 Abs. 1<sup>ter</sup> | eingefügt | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 40 Abs. 2 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 42 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 46 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 49 Abs. 2 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 49 Abs. 3 | eingefügt | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 50 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 53 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 54 Abs. 2 | geändert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 55 | totalrevidiert | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 58<sup>bis</sup> | aufgehoben | GS 35.257 |
+| 15.06.2004 | 01.01.2005 | § 58<sup>ter</sup> | aufgehoben | GS 35.257 |
+| 01.12.2011 | 01.01.2013 | Ingress | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 2 Abs. 2 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 5 | totalrevidiert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 6a | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 7 Abs. 2 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 8 | totalrevidiert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 10 | totalrevidiert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 13 Abs. 1, Bst. c. | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 15 Abs. 2 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 15 Abs. 5 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 16 Abs. 2, Bst. a. | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 16 Abs. 2, Bst. c. | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 16 Abs. 2, Bst. d. | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 17 Abs. 5 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 18 Abs. 3 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 19 Abs. 4 | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 20 Abs. 1, Bst. d. | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 20 Abs. 1, Bst. i. | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 20 Abs. 1, Bst. k. | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 20 Abs. 1, Bst. l. | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 20 Abs. 1, Bst. n. | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 20 Abs. 1, Bst. o. | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 20 Abs. 1 <sup>bis</sup> | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 20 Abs. 1 <sup>ter</sup> | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 21 Abs. 1 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 21 Abs. 2 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 22 Abs. 1 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 22 Abs. 3 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 22 Abs. 6 | aufgehoben | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 23 Abs. 2 | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 24 | totalrevidiert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 24 Abs. 1, Bst. k. | aufgehoben | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 24a | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 26 Abs. 1 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 26 Abs. 1<sup>bis</sup> | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 26 Abs. 2 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 27 Abs. 2 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | Titel 2.2.7 | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 27a | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 34 Abs. 3 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 37 | totalrevidiert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 40 Abs. 4 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 41 | totalrevidiert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 43 | totalrevidiert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 44 Abs. 2 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 45 | totalrevidiert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 45a | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 45b | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 45c | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | Titel 4 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 47 | totalrevidiert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 48 | aufgehoben | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | Titel 4.2 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 49 Abs. 1 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 51 | totalrevidiert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | Titel 4.3 | aufgehoben | GS 38.47 |
+| 01.12.2011 | 01.01.2012 | Titel 4.4 | aufgehoben | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 54 | Titel geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 54 Abs. 3 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 54 Abs. 4 | geändert | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 54 Abs. 5 | eingefügt | GS 38.47 |
+| 01.12.2011 | 01.01.2013 | § 54a | eingefügt | GS 38.47 |
