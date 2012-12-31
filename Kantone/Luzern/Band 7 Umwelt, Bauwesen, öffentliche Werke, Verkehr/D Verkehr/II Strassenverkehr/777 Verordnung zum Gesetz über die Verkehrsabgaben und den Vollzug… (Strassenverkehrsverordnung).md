@@ -4,7 +4,7 @@ nr: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 short: "Strassenverkehrsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/777"
-version_date: "2010-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "1986-12-09"
 in_force_since: "2006-05-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 777 Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes (Strassenverkehrsverordnung) 
 
-## vom 9. Dezember 1986* (Stand 1. Januar 2010)
+## vom 9. Dezember 1986* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^vom_9_dezember_1986_stand_1_januar_2010-1] so- wie § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_9_dezember_1986_stand_1_januar_2010-2],[^vom_9_dezember_1986_stand_1_januar_2010-3] auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,[^vom_9_dezember_1986_stand_1_januar_2010-4]
+gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^vom_9_dezember_1986_stand_1_januar_2013-1] so- wie § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_9_dezember_1986_stand_1_januar_2013-2],[^vom_9_dezember_1986_stand_1_januar_2013-3] auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,[^vom_9_dezember_1986_stand_1_januar_2013-4]
 
 beschliesst:
 
-[^vom_9_dezember_1986_stand_1_januar_2010-1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_9_dezember_1986_stand_1_januar_2010-2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_9_dezember_1986_stand_1_januar_2010-3]: Fassung des Ingresses gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
-[^vom_9_dezember_1986_stand_1_januar_2010-4]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2 und 18 die Bezeichnung «Polizei- und Umweltschutzdepartement» durch «Militär-, Polizei- und Umweltschutzdepartement» ersetzt. 
+[^vom_9_dezember_1986_stand_1_januar_2013-1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_9_dezember_1986_stand_1_januar_2013-2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_9_dezember_1986_stand_1_januar_2013-3]: Fassung des Ingresses gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
+[^vom_9_dezember_1986_stand_1_januar_2013-4]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2 und 18 die Bezeichnung «Polizei- und Umweltschutzdepartement» durch «Militär-, Polizei- und Umweltschutzdepartement» ersetzt. 
 
 ## I. Allgemeine Bestimmungen
 
@@ -32,7 +32,7 @@ beschliesst:
 
 <sup>1</sup> Das Strassenverkehrsamt vollzieht das Strassenverkehrsrecht und das Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994, wenn nichts anderes vorgesehen ist.
 
-<sup>2</sup> Die Dienststelle Verkehr und Infrastruktur[^art_1-2] vollzieht die Strassensignalisationsverordnung vom 5. September 1979[^art_1-3] . Besondere Regelungen bleiben vorbehalten. 2
+<sup>2</sup> Die Dienststelle Verkehr und Infrastruktur[^art_1-2] vollzieht die Strassensignalisationsverordnung vom 5. September 1979[^art_1-3]. Besondere Regelungen bleiben vorbehalten. 2
 
 <sup>3</sup> Die Luzerner Polizei[^art_1-4] ist die zuständige Behörde für die Bewilligung von sportlichen Veranstaltungen nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958[^art_1-5].[^art_1-6]
 
@@ -221,7 +221,7 @@ Kleinbeträge Forderungen von weniger als 5 Franken werden nicht in Rechnung ges
 
 [^art_12-1]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
 
-## IV. Medizinische und psychologische Untersuchungen[^iv_medizinische_und_psychologische-1]
+## IV. Medizinische und psychologische Untersuchungen[^iv_medizinische_und_psychologische-1] 
 
 [^iv_medizinische_und_psychologische-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 539).
 
@@ -281,9 +281,9 @@ Durchführung Das Strassenverkehrsamt organisiert den Verkehrsunterricht. Es zie
 
 ### § 16b[^art_16b-1] <a id="art-16b"></a>
 
-Hinterlegung Werden Kontrollschilder hinterlegt, bleiben sie für zwei Jahre auf den Namen des Halters reserviert, sofern nicht unwiderruflich darauf verzichtet wird.
+Hinterlegung Werden Kontrollschilder hinterlegt, bleiben sie für mindestens ein Jahr auf den Namen des Halters reserviert.
 
-[^art_16b-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 539).
+[^art_16b-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 373).
 
 ### § 16c[^art_16c-1] Übertragung <a id="art-16c"></a>
 
@@ -314,7 +314,7 @@ d. bei Firmengründungen, wenn der Gründer sein privates Fahrzeug in die Firma 
 
 #### § 18[^art_18-1] <a id="art-18"></a>
 
-Gemeinden Die Gemeinden sind ausser auf Nationalstrassen [^art_18-2] und Kantonsstrassen[^art_18-3]  sowie in deren Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig, sofern ihnen der Regierungsrat auf Gesuch hin die Kompetenz dazu erteilt hat.
+Gemeinden Die Gemeinden sind ausser auf Nationalstrassen[^art_18-2] und Kantonsstrassen[^art_18-3] sowie in deren Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig, sofern ihnen der Regierungsrat auf Gesuch hin die Kompetenz dazu erteilt hat.
 
 [^art_18-1]: Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 [^art_18-2]: vgl. Bundesbeschluss über das Nationalstrassennetz vom 21.6.1960, SR 725.113.11.
@@ -403,9 +403,9 @@ Ausführung von Verkehrsanordnungen Bei National- und Kantonsstrassen führt die
 
 <sup>1</sup> Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeit- und Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
 
-<sup>2</sup> Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_26d-2]  sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
+<sup>2</sup> Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_26d-2] sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
 
-<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^art_26d-3]  zur Anwendung gelangt.
+<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^art_26d-3] zur Anwendung gelangt.
 
 [^art_26d-1]: Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 [^art_26d-2]: SRL Nr. 681
@@ -417,13 +417,13 @@ Ausführung von Verkehrsanordnungen Bei National- und Kantonsstrassen führt die
 
 [^art_27-1]: Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
 
-## VIII. Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen[^viii_arbeits_und_ruhezeit_der_berufsmäss-1]
+## VIII. Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen[^viii_arbeits_und_ruhezeit_der_berufsmäss-1] 
 
 [^viii_arbeits_und_ruhezeit_der_berufsmäss-1]: Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
 
 ### § 27a[^art_27a-1] <a id="art-27a"></a>
 
-<sup>1</sup> Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995 [^art_27a-2] (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981[^art_27a-3]  (ARV 2).
+<sup>1</sup> Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995[^art_27a-2] (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981[^art_27a-3] (ARV 2).
 
 <sup>2</sup> Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
 
@@ -435,7 +435,7 @@ Ausführung von Verkehrsanordnungen Bei National- und Kantonsstrassen führt die
 
 ### § 28[^art_28-1] <a id="art-28"></a>
 
-Aufhebung bisherigen Rechts Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983[^art_28-2]  wird aufgehoben.
+Aufhebung bisherigen Rechts Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983[^art_28-2] wird aufgehoben.
 
 [^art_28-1]: Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde der bisherige § 17 neu zu § 28. 
 [^art_28-2]: G 1983 253
