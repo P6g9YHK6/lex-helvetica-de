@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [517.11](517.11%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20Schwarzarbeit.md) | Verordnung zur Bundesgesetzgebung über Massnahmen zur Bekämpfung der Schwarzarbeit |  | 2008-01-01 | 2008-01-01 |
+| [517.11](517.11%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20Schwarzarbeit.md) | Verordnung zur Bundesgesetzgebung über Massnahmen zur Bekämpfung der Schwarzarbeit |  | 2008-01-01 | 2013-01-01 |
