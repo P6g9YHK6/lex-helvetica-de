@@ -3,36 +3,38 @@ canton: "LU"
 nr: "9"
 title: "Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige"
 link: "https://srl.lu.ch/app/de/texts_of_law/9"
-version_date: "2010-03-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2009-12-18"
 in_force_since: "2010-03-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# SRL Nr. 9 Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige 
+# Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige
 
-## vom 18. Dezember 2009* (Stand 1. März 2010)
+vom 18.12.2009 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 4 Absatz 1 und 12 Absatz 2d des Ausweisgesetzes vom 22. Juni 2001[^vom_18_dezember_2009_stand_1_märz_2010-1] und die Artikel 9 und 50 Absatz 1 der Ausweisverordnung vom 20. September 2002[^vom_18_dezember_2009_stand_1_märz_2010-2] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die Artikel 4 Absatz 1 und 12 Absatz 2d des Ausweisgesetzes vom 22. Juni 2001[^preamble-1] und die Artikel 9 und 50 Absatz 1 der Ausweisverordnung vom 20. September 2002[^preamble-2],
+
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_18_dezember_2009_stand_1_märz_2010-1]: SR 143.1
-[^vom_18_dezember_2009_stand_1_märz_2010-2]: SR 143.11
+[^preamble-1]: SR [143.1](https://db.clex.ch/link/Bund/143.1/de)
+[^preamble-2]: SR [143.11](https://db.clex.ch/link/Bund/143.11/de)
 
-## I. Allgemeine Bestimmung
+## 1 Allgemeine Bestimmung
 
-### § 1 <a id="art-1"></a>
+### § 1 Zweck <a id="art-1"></a>
 
-Zweck Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (AwG) vom 22. Juni 2001[^art_1-1] und der eidgenössischen Verordnung über die Ausweise für Schweizer Staatsangehörige (VAwG) vom 20. September 2002[^art_1-2] . 2
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (AwG) vom 22. Juni 2001[^art_1-1] und der eidgenössischen Verordnung über die Ausweise für Schweizer Staatsangehörige (VAwG) vom 20. September 2002[^art_1-2].
 
-[^art_1-1]: SR 143.1 Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^art_1-2]: SR 143.11 Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^art_1-1]: SR [143.1](https://db.clex.ch/link/Bund/143.1/de). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^art_1-2]: SR [143.11](https://db.clex.ch/link/Bund/143.11/de). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
-## II. Zuständigkeit und Verfahren
+## 2 Zuständigkeit und Verfahren
 
 ### § 2 Zuständige Behörde <a id="art-2"></a>
 
@@ -48,48 +50,53 @@ Zweck Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Ausweise 
 
 <sup>3</sup> Im Übrigen richtet sich das Antrags- und Ausstellungsverfahren nach den Artikeln 4–9 AwG und 9–14a VAwG.
 
-### § 4 <a id="art-4"></a>
+### § 4 Zusammenarbeit mit den Gemeinden <a id="art-4"></a>
 
-Zusammenarbeit mit den Gemeinden Kann das kantonale Passbüro die Personendaten von antragstellenden Personen nicht mit Hilfe der zugänglichen Register überprüfen, lässt es sie von der Wohnsitzgemeinde oder vom zuständigen Zivilstandsamt überprüfen.
+<sup>1</sup> Kann das kantonale Passbüro die Personendaten von antragstellenden Personen nicht mit Hilfe der zugänglichen Register überprüfen, lässt es sie von der Wohnsitzgemeinde oder vom zuständigen Zivilstandsamt überprüfen.
 
-### § 5 <a id="art-5"></a>
+### § 5 Meldepflicht <a id="art-5"></a>
 
-Meldepflicht Die Strafverfolgungs- und Strafvollzugsbehörden, die Gerichte, die Vormundschaftsbehörden und die für Erwerb und Verlust des Kantons- und Gemeindebürgerrechts zuständigen Behörden erstatten dem kantonalen Passbüro die in Artikel 13 Absatz 1 AwG vorgesehenen Meldungen.
+<sup>1</sup> Die Strafverfolgungs- und Strafvollzugsbehörden, die Gerichte, die Kindes- und Erwachsenenschutzbehörden und die für Erwerb und Verlust des Kantons- und Gemeindebürgerrechts zuständigen Behörden erstatten dem kantonalen Passbüro die in Artikel 13 Absatz 1 AwG vorgesehenen Meldungen.
 
-### § 6 <a id="art-6"></a>
+### § 6 Entzug von Ausweisen <a id="art-6"></a>
 
-Entzug von Ausweisen Der Entzug eines Ausweises wird durch das kantonale Passbüro angeordnet.
+<sup>1</sup> Der Entzug eines Ausweises wird durch das kantonale Passbüro angeordnet.
 
-### § 7 <a id="art-7"></a>
+### § 7 Datenbearbeitung <a id="art-7"></a>
 
-Datenbearbeitung Polizeistelle gemäss Artikel 12 Absatz 2d AwG ist die Luzerner Polizei. 3
+<sup>1</sup> Polizeistelle gemäss Artikel 12 Absatz 2d AwG ist die Luzerner Polizei.
 
-## III. Gebühren und Auslagen
+## 3 Gebühren und Auslagen
 
-### § 8 <a id="art-8"></a>
+### § 8 Gebühren <a id="art-8"></a>
 
-Gebühren Die Gebühren für die Ausstellung von Ausweisen richten sich nach den Vorgaben des Bundes.
+<sup>1</sup> Die Gebühren für die Ausstellung von Ausweisen richten sich nach den Vorgaben des Bundes.
 
-### § 9 <a id="art-9"></a>
+### § 9 Auslagen <a id="art-9"></a>
 
-Auslagen Auslagen im Sinn von Artikel 49 Absatz 2 VAwG werden separat nach den effektiven Kosten berechnet, aber zusammen mit den Gebühren in Rechnung gestellt.
+<sup>1</sup> Auslagen im Sinn von Artikel 49 Absatz 2 VAwG werden separat nach den effektiven Kosten berechnet, aber zusammen mit den Gebühren in Rechnung gestellt.
 
-### § 10 <a id="art-10"></a>
+### § 10 Inkasso <a id="art-10"></a>
 
-Inkasso Die Gebühren und allfällige Auslagen für Ausweise sind bei der persönlichen Vorsprache im kantonalen Passbüro in bar, mit der EC-Karte oder der Postcard zu bezahlen.
+<sup>1</sup> Die Gebühren und allfällige Auslagen für Ausweise sind bei der persönlichen Vorsprache im kantonalen Passbüro in bar, mit der EC-Karte oder der Postcard zu bezahlen.
 
-## IV. Schlussbestimmungen
+## 4 Schlussbestimmungen
 
-### § 11 <a id="art-11"></a>
+### § 11 Aufhebung bisherigen Rechts <a id="art-11"></a>
 
-Aufhebung bisherigen Rechts Die Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige vom 22. November 2002[^art_11-1]  wird aufgehoben.
+<sup>1</sup> Die Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige vom 22. November 2002[^art_11-1] wird aufgehoben.
 
 [^art_11-1]: G 2002 537 (SRL Nr. 9a)
 
-### § 12 <a id="art-12"></a>
+### § 12 Inkrafttreten <a id="art-12"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. März 2010 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. März 2010 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 18. Dezember 2009
+G 2010 4
 
-Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 18.12.2009 | 01.03.2010 | Erlass | Erstfassung | G 2010 4 |
+| 04.12.2012 | 01.01.2013 | § 5 | geändert | G 2012 353 |
