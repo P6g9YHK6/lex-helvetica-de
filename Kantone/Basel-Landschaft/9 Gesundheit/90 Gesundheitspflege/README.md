@@ -22,4 +22,4 @@
 | [902.13](902.13%20Verordnung%20%C3%BCber%20den%20Taxpunktwert%20f%C3%BCr%20die%20Kinder-%20und%20Jugendzahnpflege.md) | Verordnung über den Taxpunktwert für die Kinder- und Jugendzahnpflege |  | 2002-05-01 | 2002-05-01 |
 | [904](904%20Gesetz%20%C3%BCber%20das%20Begr%C3%A4bniswesen.md) | Gesetz über das Begräbniswesen |  | 1983-01-01 | 2009-01-01 |
 | [904.12](904.12%20Vertrag%20%C3%BCber%20die%20Kremation%20von%20Leichen%20aus%20dem%20Kanton%20Basel-Landschaft%20und%20die%20Abdankung%E2%80%A6.md) | Vertrag über die Kremation von Leichen aus dem Kanton Basel-Landschaft und die Abdankung im Krematorium der Stadt Basel |  | 1975-01-28 | 1975-01-28 |
-| [905](905%20Kantonales%20Alkohol-%20und%20Tabakgesetz%20%28KaATG%29.md) | Kantonales Alkohol- und Tabakgesetz | KaATG | 2006-09-24 | 2007-01-01 |
+| [905](905%20Kantonales%20Alkohol-%20und%20Tabakgesetz%20%28KaATG%29.md) | Kantonales Alkohol- und Tabakgesetz | KaATG | 2006-09-24 | 2013-01-01 |
