@@ -11,7 +11,7 @@
 | [941.1](941.1%20Gerichtsgesetz%20%28GerG%29.md) | Gerichtsgesetz | GerG | 2006-01-24 | 2011-01-25 |
 | [941.10](941.10%20Kantonsratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20Richter.md) | Kantonsratsbeschluss über die Zahl der Richter |  | 2005-06-01 | 2008-06-01 |
 | [941.112](941.112%20Verordnung%20%C3%BCber%20die%20Schlichtungsbeh%C3%B6rden.md) | Verordnung über die Schlichtungsbehörden |  | 2003-07-01 | 2009-06-01 |
-| [941.113](941.113%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Verwaltungsrekurskommission.md) | Verordnung über die Organisation der Verwaltungsrekurskommission |  | 2004-10-01 | 2011-01-01 |
+| [941.113](941.113%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Verwaltungsrekurskommission.md) | Verordnung über die Organisation der Verwaltungsrekurskommission |  | 2004-10-01 | 2013-01-01 |
 | [941.114](941.114%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20den%20Gesch%C3%A4ftsgang%20des%20Versicherungsgerichtes.md) | Verordnung über die Organisation und den Geschäftsgang des Versicherungsgerichtes |  | 2005-06-01 | 2011-01-01 |
 | [941.12](941.12%20Gerichtskostenverordnung%20%28GKV%29.md) | Gerichtskostenverordnung | GKV | 2003-07-01 | 2012-03-01 |
 | [941.13](941.13%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nicht%20fest%20angestellten%20Richterinnen%E2%80%A6%20%28Entsch%C3%A4digungsverordnung%29.md) | Verordnung über die Entschädigung der nicht fest angestellten Richterinnen und Richter sowie der Mitglieder der Schlichtungsbehörden (Entschädigungsverordnung) |  | 2003-07-01 | 2009-06-01 |
