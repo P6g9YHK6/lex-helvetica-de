@@ -3,7 +3,7 @@ canton: "LU"
 nr: "687"
 title: "Verordnung über den Gebührenbezug der Gemeinden"
 link: "https://srl.lu.ch/app/de/texts_of_law/687"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2010-11-23"
 in_force_since: "2005-01-01"
@@ -12,30 +12,34 @@ source_format: "pdf"
 
 # Nr. 687 Verordnung über den Gebührenbezug der Gemeinden 
 
-## vom 23. November 2010* (Stand 1. Januar 2011)
+## vom 23. November 2010* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_23_november_2010_stand_1_januar_2011-1] und § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_23_november_2010_stand_1_januar_2011-2], auf Antrag des Finanzdepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_23_november_2010_stand_1_januar_2013-1] und § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_23_november_2010_stand_1_januar_2013-2], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_23_november_2010_stand_1_januar_2011-1]: SRL Nr. 680
-[^vom_23_november_2010_stand_1_januar_2011-2]: SRL Nr. 40
+[^vom_23_november_2010_stand_1_januar_2013-1]: SRL Nr. 680
+[^vom_23_november_2010_stand_1_januar_2013-2]: SRL Nr. 40
 
 ## I. Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### § 1 Inhalt <a id="art-1"></a>
 
-Inhalt Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Einwohner-, der Korporations- und der Kirchgemeinden. Sonderregelungen bleiben vorbehalten.
+<sup>1</sup> Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Einwohner-, der Korporations- und der Kirchgemeinden. Sonderregelungen bleiben vorbehalten.
+
+<sup>2</sup> Sie regelt auch die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Kindes- und Erwachsenenschutzbehörden.[^art_1-1]
+
+[^art_1-1]: Eingefügt durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
 ### § 2 <a id="art-2"></a>
 
-Bezugsberechtigung Die Berechtigung zum Bezug von Gebühren steht den Gemeinden zu. Alle Gebühren und der Ersatz von Auslagen fallen in die Gemeindekasse.
+Bezugsberechtigung Die Berechtigung zum Bezug von Gebühren steht den Gemeinden zu. Alle Gebühren und der Ersatz von Auslagen fallen in die Gemeindekasse. 2
 
 ### § 3 <a id="art-3"></a>
 
-Gebühr nach Zeitaufwand Bemisst sich die Gebühr nach dem Zeitaufwand, kommt grundsätzlich ein Stundenansatz von 60 bis 175 Franken zur Anwendung. Dieser ist von der Qualifikation und der Erfahrung der eingesetzten Mitarbeiterinnen und Mitarbeiter abhängig. 2
+Gebühr nach Zeitaufwand Bemisst sich die Gebühr nach dem Zeitaufwand, kommt grundsätzlich ein Stundenansatz von 60 bis 175 Franken zur Anwendung. Dieser ist von der Qualifikation und der Erfahrung der eingesetzten Mitarbeiterinnen und Mitarbeiter abhängig.
 
 ## II. Gebühren
 
@@ -65,7 +69,9 @@ nahme, Inventarisation, Dienstreise und dergleichen, wenn keine Gebühr für ein
 | 9. | Aktenstudium, Vorbereitung von Sitzungen oder | nach Zeitaufwand |
 |---|---|---|
 
-Beschlüssen, Entwurf von Entscheiden oder Vernehmlassungen, Nachschlagen in Protokollen und Registern usw., wenn keine Gebühr für ein Rechtsgeschäft erhoben wird, 3
+Beschlüssen, Entwurf von Entscheiden oder Ver- 3
+
+nehmlassungen, Nachschlagen in Protokollen und Registern usw., wenn keine Gebühr für ein Rechtsgeschäft erhoben wird,
 
 | 10. | Einlegen der Akten eines erledigten Falles in das | nach Zeitaufwand |
 |---|---|---|
@@ -90,25 +96,28 @@ Archiv, Scanning externer Dokumente, inbegriffen Registrierung usw.
 | Bestattungsbewilligung / Kremationsbewilligung | Fr. | 25.– |
 |---|---|---|
 
-### § 7 Gebühren und Auslagen der Vormundschaftsbehörde <a id="art-7"></a>
+### § 7[^art_7-1] Gebühren und Auslagen der Kindes- und Erwachsenenschutzbehörde <a id="art-7"></a>
 
-- 1. Prüfung und Genehmigung der Rechnung und des Berichts eines Vormundes oder einer Vormundin, eines Beirates oder einer Beirätin oder eines Beistandes oder einer Beiständin: Die Gebühr beträgt generell 1,5‰
+- 1. Genehmigung der Rechnung und Prüfung des Berichts eines Vormundes oder einer Vormundin, eines Beistandes oder einer Beiständin: Die Gebühr beträgt generell 1,5‰
 
 | mindestens | Fr. | 100.– |
 |---|---|---|
-| höchstens | Fr. | 2 300.– |
-| Massgebend ist das Reinvermögen. | . |
-| In besonders umfangreichen und zeitrau- | mindestens | 150.– |
-| benden Fällen kann die generelle Gebühr | höchstens | 3 450.– |
+| höchstens | Fr. | 2 500.– |
 
-bis zum anderthalbfachen Betrag erhöht werden 4
+Massgebend ist das Reinvermögen. In besonders umfangreichen und zeitaufwendigen Fällen kann die generelle 4
 
-Ausfertigung gemäss § 4 Ziffer 3 Kopien gemäss § 4 Ziffer 4
+Gebühr bis zum anderthalbfachen Betrag
 
-| 2. | Übrige Verrichtungen der Vormund- | gemäss § 4 |
-|---|---|---|
+| erhöht werden: | mindestens | Fr. | 150.– |
+|---|---|---|---|
+| höchstens | Fr. | 3 750.– |
+| Ausfertigung | gemäss § 4 Ziffer 3 |
+| Kopien | gemäss § 4 Ziffer 4 |
+| 2. | Übrige Verrichtungen der Kindes- und | gemäss § 4 |
 
-schaftsbehörde
+Erwachsenenschutzbehörde
+
+[^art_7-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
 ### § 8 Gebühren und Auslagen der Teilungsbehörde <a id="art-8"></a>
 
