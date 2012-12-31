@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2012-08-13 |
+| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2013-01-01 |
 | [410.101](410.101%20Regierungsratsbeschluss%20betreffend%20Stichtag%20f%C3%BCr%20die%20Einschulung%E2%80%A6%20%28%C2%A7%2056%20Abs.%201%20Schulgesetz%29.md) | Regierungsratsbeschluss betreffend Stichtag für die Einschulung für die Schuljahre 2011/12 bis 2015/16 (§ 56 Abs. 1 Schulgesetz) |  | 2010-08-08 | 2010-08-08 |
 | [410.110](410.110%20Schulordnung.md) | Schulordnung |  | 2005-08-15 | 2009-08-10 |
 | [410.150](410.150%20%C3%9Cbergangsverordnung%20betreffend%20den%20%C3%9Cbergang%E2%80%A6%20%28%C3%9Cbergangsverordnung%20Schulharmonisierung%29.md) | Übergangsverordnung betreffend den Übergang von der bisherigen Schullaufbahn zur neuen harmonisierten Schullaufbahn | Übergangsverordnung Schulharmonisierung | 2012-02-05 | 2012-02-05 |
