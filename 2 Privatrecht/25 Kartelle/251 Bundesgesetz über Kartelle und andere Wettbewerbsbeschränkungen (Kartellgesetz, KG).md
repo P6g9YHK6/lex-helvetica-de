@@ -3,8 +3,8 @@ sr: "251"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20110101/de"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130101/de"
+version_date: "2013-01-01"
 type: "Bundesgesetz"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Kartellgesetz, KG)
 
-vom 6. Oktober 1995 (Stand am 1. Januar 2011)
+vom 6. Oktober 1995 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -229,7 +229,9 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 <sup>1</sup> Die Wettbewerbskommission ist von den Verwaltungsbehörden unabhängig. Sie kann sich in Kammern mit selbständiger Entscheidungsbefugnis gliedern. Sie kann ein Mitglied des Präsidiums im Einzelfall ermächtigen, dringliche Fälle oder Fälle untergeordneter Bedeutung direkt zu erledigen.
 
-<sup>2</sup> Die Wettbewerbskommission ist administrativ dem Eidgenössischen Volkswirtschaftsdepartement (Departement) zugeordnet.
+<sup>2</sup> Die Wettbewerbskommission ist administrativ dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)[^art_19-1] zugeordnet.
+
+[^art_19-1]: Ausdruck gemäss Ziff. I 6 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt. 
 
 #### Art. 20 Geschäftsreglement <a id="art-20"></a>
 
@@ -287,7 +289,7 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 #### Art. 27 Eröffnung einer Untersuchung <a id="art-27"></a>
 
-<sup>1</sup> Bestehen Anhaltspunkte für eine unzulässige Wettbewerbsbeschränkung, so eröffnet das Sekretariat im Einvernehmen mit einem Mitglied des Präsidiums eine Untersuchung. Eine Untersuchung wird in jedem Fall eröffnet, wenn das Sekretariat von der Wettbewerbskommission oder vom Departement damit beauftragt wird.[^art_27-1]
+<sup>1</sup> Bestehen Anhaltspunkte für eine unzulässige Wettbewerbsbeschränkung, so eröffnet das Sekretariat im Einvernehmen mit einem Mitglied des Präsidiums eine Untersuchung. Eine Untersuchung wird in jedem Fall eröffnet, wenn das Sekretariat von der Wettbewerbskommission oder vom WBF damit beauftragt wird.[^art_27-1]
 
 <sup>2</sup> Die Wettbewerbskommission entscheidet, welche der eröffneten Untersuchungen vorrangig zu behandeln sind.
 
@@ -317,7 +319,7 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 #### Art. 31 Ausnahmsweise Zulassung <a id="art-31"></a>
 
-<sup>1</sup> Hat die Wettbewerbskommission entschieden, dass eine Wettbewerbsbeschränkung unzulässig ist, so können die Beteiligten innerhalb von 30 Tagen beim Departement eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des Entscheides des Bundesrates zu laufen.[^art_31-1]
+<sup>1</sup> Hat die Wettbewerbskommission entschieden, dass eine Wettbewerbsbeschränkung unzulässig ist, so können die Beteiligten innerhalb von 30 Tagen beim WBF eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des Entscheides des Bundesrates zu laufen.[^art_31-1]
 
 <sup>2</sup> Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch innerhalb von 30 Tagen nach Eintritt der Rechtskraft eines Entscheides des Bundesverwaltungsgerichts oder des Bundesgerichts gestellt werden.[^art_31-2]
 
@@ -354,7 +356,7 @@ Wurde ein meldepflichtiger Unternehmenszusammenschluss ohne Meldung vollzogen, s
 
 #### Art. 36 Verfahren der Ausnahmegenehmigung <a id="art-36"></a>
 
-<sup>1</sup> Hat die Wettbewerbskommission den Zusammenschluss untersagt, so können die beteiligten Unternehmen innerhalb von 30 Tagen beim Departement eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Inter-essen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des Entscheides des Bundesrats zu laufen.[^art_36-1]
+<sup>1</sup> Hat die Wettbewerbskommission den Zusammenschluss untersagt, so können die beteiligten Unternehmen innerhalb von 30 Tagen beim WBF eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des Entscheides des Bundesrats zu laufen.[^art_36-1]
 
 <sup>2</sup> Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch innerhalb von 30 Tagen nach Eintritt der Rechtskraft eines Entscheides des Bundesverwaltungsgerichts oder des Bundesgerichts gestellt werden.[^art_36-2]
 
@@ -482,9 +484,9 @@ Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 
 <sup>2</sup> Die Wettbewerbskommission erstattet dem Bundesrat jährlich einen Tätigkeitsbericht.
 
-### 6. Abschnitt: Verwaltungssanktionen[^6_abschnitt_verwaltungssanktionen38-1]
+### 6. Abschnitt: Verwaltungssanktionen[^6_abschnitt_verwaltungssanktionen39-1]
 
-[^6_abschnitt_verwaltungssanktionen38-1]: Ursprünglich vor Art. 50. 
+[^6_abschnitt_verwaltungssanktionen39-1]: Ursprünglich vor Art. 50. 
 
 #### Art. 49a[^art_49a-1] <a id="art-49a"></a>
 
@@ -529,9 +531,9 @@ Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von Urk
 [^art_53-1]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 [^art_53-2]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
-### 7. Abschnitt:[^7_abschnitt_43_gebühren-1] Gebühren
+### 7. Abschnitt:[^7_abschnitt_44_gebühren-1] Gebühren
 
-[^7_abschnitt_43_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^7_abschnitt_44_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 #### Art. 53a <a id="art-53a"></a>
 
@@ -575,19 +577,19 @@ Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftsp
 
 ### Art. 58 Feststellung des Sachverhalts <a id="art-58"></a>
 
-<sup>1</sup> Macht eine Vertragspartei eines internationalen Abkommens geltend, eine Wettbewerbsbeschränkung sei mit dem Abkommen unvereinbar, so kann das Departement das Sekretariat mit einer entsprechenden Vorabklärung beauftragen.
+<sup>1</sup> Macht eine Vertragspartei eines internationalen Abkommens geltend, eine Wettbewerbsbeschränkung sei mit dem Abkommen unvereinbar, so kann das WBF das Sekretariat mit einer entsprechenden Vorabklärung beauftragen.
 
-<sup>2</sup> Das Departement entscheidet auf Antrag des Sekretariats über das weitere Vorgehen. Es hört zuvor die Beteiligten an.
+<sup>2</sup> Das WBF entscheidet auf Antrag des Sekretariats über das weitere Vorgehen. Es hört zuvor die Beteiligten an.
 
 ### Art. 59 Beseitigung von Unvereinbarkeiten <a id="art-59"></a>
 
-<sup>1</sup> Wird bei der Ausführung eines internationalen Abkommens festgestellt, dass eine Wettbewerbsbeschränkung mit dem Abkommen unvereinbar ist, so kann das Departement im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten den Beteiligten eine einvernehmliche Regelung über die Beseitigung der Unvereinbarkeit vorschlagen.
+<sup>1</sup> Wird bei der Ausführung eines internationalen Abkommens festgestellt, dass eine Wettbewerbsbeschränkung mit dem Abkommen unvereinbar ist, so kann das WBF im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten den Beteiligten eine einvernehmliche Regelung über die Beseitigung der Unvereinbarkeit vorschlagen.
 
-<sup>2</sup> Kommt eine einvernehmliche Regelung nicht rechtzeitig zustande und drohen der Schweiz von der Vertragspartei Schutzmassnahmen, so kann das Departement im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung erforderlich sind.
+<sup>2</sup> Kommt eine einvernehmliche Regelung nicht rechtzeitig zustande und drohen der Schweiz von der Vertragspartei Schutzmassnahmen, so kann das WBF im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung erforderlich sind.
 
-## 6a. Kapitel:[^6a_kapitel_45_evaluation-1] Evaluation
+## 6a. Kapitel:[^6a_kapitel_46_evaluation-1] Evaluation
 
-[^6a_kapitel_45_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^6a_kapitel_46_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -631,14 +633,14 @@ Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttr
 
 ### Änderung von Bundesgesetzen
 
-…<sup>51</sup>
+…<sup>52</sup>
 
-<sup>51</sup> Die Änderungen können unter AS 1996 546 konsultiert werden.
+<sup>52</sup> Die Änderungen können unter AS 1996 546 konsultiert werden.
 
 Datum des Inkrafttretens:
 
-alle übrigen Bestimmungen am 1. Juli 199650
+alle übrigen Bestimmungen am 1. Juli 199651
 
-<sup>49</sup> BRB vom 24. Jan. 1996 
+<sup>50</sup> BRB vom 24. Jan. 1996 
 
-<sup>50</sup> V vom 17. Juni 1996 (AS 1996 1805) 
+<sup>51</sup> V vom 17. Juni 1996 (AS 1996 1805) 
