@@ -4,7 +4,7 @@ nr: "880"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung"
 short: "Gesetz über das Sozialversicherungszentrum; SoVZG"
 link: "https://srl.lu.ch/app/de/texts_of_law/880"
-version_date: "2008-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2018-09-10"
 in_force_since: "2003-01-01"
@@ -13,47 +13,46 @@ source_format: "pdf"
 
 # Nr. 880 Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 
 
-## vom 7. September 1992 * (Stand 1. Januar 2008)
+## vom 7. September 1992* (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^vom_7_september_1992_stand_1_januar_2008-1] , nach Einsicht in die Botschaft des Regierungsrates vom 27. März 1992 ,
+gestützt auf Artikel 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^vom_7_september_1992_stand_1_januar_2013-1], nach Einsicht in die Botschaft des Regierungsrates vom 27. März 1992[^vom_7_september_1992_stand_1_januar_2013-2],
 
 beschliesst:
 
-[^vom_7_september_1992_stand_1_januar_2008-1]: SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_7_september_1992_stand_1_januar_2013-1]: SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_7_september_1992_stand_1_januar_2013-2]: GR 1992 600
 
 ## I. Ausgleichskasse
 
 ### 1. Organisation
 
-#### 2
-
-##### § 1 <a id="art-1"></a>
+#### § 1 <a id="art-1"></a>
 
 Rechtsform Unter dem Namen «Ausgleichskasse Luzern», im folgenden Ausgleichskasse genannt, wird eine selbständige Anstalt des öffentlichen Rechts des Kantons Luzern mit eigener Rechtspersönlichkeit als Organ der eidgenössischen Alters- und Hinterlassenenversicherung errichtet. 2
 
-##### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
-Anwendbares Recht Das Bundesrecht über Organisation und Verfahren ist auf die Ausgleichskasse anzuwenden, soweit in diesem Gesetz nichts anderes bestimmt wird. Die §§ 14–16 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-1]  betreffend den Ausstand sind anzuwenden.
+Anwendbares Recht Das Bundesrecht über Organisation und Verfahren ist auf die Ausgleichskasse anzuwenden, soweit in diesem Gesetz nichts anderes bestimmt wird. Die §§ 14–16 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-1] betreffend den Ausstand sind anzuwenden.
 
 [^art_2-1]: SRL Nr. 40
 
-##### § 3 <a id="art-3"></a>
+#### § 3 <a id="art-3"></a>
 
 Sitz Der Sitz der Ausgleichskasse ist Luzern.
 
-##### § 4 Aufgaben <a id="art-4"></a>
+#### § 4 Aufgaben <a id="art-4"></a>
 
 <sup>1</sup> Die Ausgleichskasse nimmt alle Aufgaben wahr, die ihr durch das Bundesrecht übertragen werden.
 
 <sup>2</sup> Der Kanton kann der Ausgleichskasse im Rahmen von Artikel 63 Absatz 4 AHVG kantonale Aufgaben übertragen.
 
-##### § 5 <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
 Aufsicht des Bundes Die Ausgleichskasse erfüllt ihre Aufgaben unter direkter Aufsicht der zuständigen Organe des Bundes.
 
-##### § 6 Aufsicht des Kantons <a id="art-6"></a>
+#### § 6 Aufsicht des Kantons <a id="art-6"></a>
 
 <sup>1</sup> Kantonale Oberaufsichtsbehörde ist der Regierungsrat. Er wählt die Mitglieder der Aufsichtskommission und entscheidet über Beschwerden nach § 70 Absatz 2 des Personalgesetzes[^art_6-1].[^art_6-2]
 
@@ -64,17 +63,17 @@ Aufsicht des Bundes Die Ausgleichskasse erfüllt ihre Aufgaben unter direkter Au
 [^art_6-1]: SRL Nr. 51
 [^art_6-2]: Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
 
-##### § 7 <a id="art-7"></a>
+#### § 7 <a id="art-7"></a>
 
 Organe Organe der Ausgleichskasse sind a. die Aufsichtskommission, b. der Direktor oder die Direktorin, c. die AHV-Zweigstellen, d. die Revisionsstelle. 3
 
-##### § 8 Kostentragung <a id="art-8"></a>
+#### § 8 Kostentragung <a id="art-8"></a>
 
 <sup>1</sup> Die Verwaltungskosten für Bundesaufgaben werden nach Artikel 69 AHVG durch besondere Beiträge der Beitragspflichtigen und durch Zuschüsse des Bundes gedeckt.
 
 <sup>2</sup> Die Kosten für übertragene kantonale Aufgaben sind der Ausgleichskasse vom Kanton zu vergüten.
 
-##### § 9 Haftung und Rückgriff <a id="art-9"></a>
+#### § 9 Haftung und Rückgriff <a id="art-9"></a>
 
 <sup>1</sup> Die Ausgleichskasse haftet für Schäden, welche durch strafbare Handlungen oder infolge absichtlicher oder grobfahrlässiger Missachtung der Vorschriften von Organen oder Personal der Kasse und der AHV-Zweigstellen verursacht worden sind.
 
@@ -84,11 +83,11 @@ Organe Organe der Ausgleichskasse sind a. die Aufsichtskommission, b. der Direkt
 
 <sup>4</sup> Die Organe und das Personal der Ausgleichskasse und der AHV-Zweigstellen haften persönlich für Schäden, die sie dem Kanton, der Einwohnergemeinde oder der Ausgleichskasse widerrechtlich und vorsätzlich oder grobfahrlässig verursacht haben.
 
-<sup>5</sup> Soweit das Bundesrecht keine Regelung enthält, richten sich Zuständigkeit und Verfahren nach dem Haftungsgesetz vom 13. September 1988[^art_9-1] .
+<sup>5</sup> Soweit das Bundesrecht keine Regelung enthält, richten sich Zuständigkeit und Verfahren nach dem Haftungsgesetz vom 13. September 1988[^art_9-1].
 
 [^art_9-1]: SRL Nr. 23
 
-##### § 10 Haftungs- und Reservefonds <a id="art-10"></a>
+#### § 10 Haftungs- und Reservefonds <a id="art-10"></a>
 
 <sup>1</sup> Das Vermögen der ehemaligen Wehrmannsausgleichskasse dient a. als Fonds zur Sicherstellung der Haftung des Kantons nach Artikel 70 AHVG, b. als Reservefonds für besondere Aufwendungen der Ausgleichskasse.
 
@@ -108,13 +107,13 @@ Organe Organe der Ausgleichskasse sind a. die Aufsichtskommission, b. der Direkt
 
 #### § 12 Zusammensetzung <a id="art-12"></a>
 
-<sup>1</sup> Der Aufsichtskommission gehören der Vorsteher oder die Vorsteherin des Gesundheits- und Sozialdepartementes[^art_12-1]  als Präsident oder Präsidentin sowie sechs vom Regierungsrat gewählte Mitglieder an, welche die Beitragspflichtigen und Versicherten angemessen vertreten.
+<sup>1</sup> Der Aufsichtskommission gehören der Vorsteher oder die Vorsteherin des Gesundheits- und Sozialdepartementes sowie sechs vom Regierungsrat gewählte Mitglieder an, welche die Beitragspflichtigen und die Versicherten angemessen vertreten.[^art_12-1]
 
 <sup>2</sup> Der Direktor oder die Direktorin der Ausgleichskasse nimmt an den Sitzungen der Aufsichtskommission und ihrer Ausschüsse mit beratender Stimme teil und kann Anträge stellen.
 
 <sup>3</sup> Mitarbeiter und Mitarbeiterinnen der Ausgleichskasse und der AHV-Zweigstellen können der Aufsichtskommission nicht angehören. 5
 
-[^art_12-1]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde die Bezeichnung «Sozialdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt. 
+[^art_12-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### 3. Leitung und Personal
 
@@ -181,7 +180,7 @@ Leitung Der Direktor oder die Direktorin leitet als geschäftsführendes Organ d
 
 <sup>2</sup> Die Gewährung von Akteneinsicht und der Datenschutz richten sich nach den Vorschriften des Bundesrechts. Dies gilt auch für die übertragenen kantonalen Aufgaben.
 
-<sup>3</sup> Das Datenschutzgesetz vom 2. Juli 1990[^art_20-1]  wird nur angewendet, soweit ihm der Regierungsrat die Ausgleichskasse ausdrücklich unterstellt (§ 3 Unterabsatz c Datenschutzgesetz) und das Bundesrecht keine Bestimmungen enthält.
+<sup>3</sup> Das Datenschutzgesetz vom 2. Juli 1990[^art_20-1] wird nur angewendet, soweit ihm der Regierungsrat die Ausgleichskasse ausdrücklich unterstellt (§ 3 Unterabsatz c Datenschutzgesetz) und das Bundesrecht keine Bestimmungen enthält.
 
 [^art_20-1]: SRL Nr. 38
 
@@ -189,7 +188,7 @@ Leitung Der Direktor oder die Direktorin leitet als geschäftsführendes Organ d
 
 ### § 21 Rechtsschutz und Strafverfahren <a id="art-21"></a>
 
-<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann beim Verwaltungsgericht Beschwerde erhoben werden. Soweit das Bundesrecht keine abweichenden Bestimmungen enthält, ist das Gesetz über die Verwaltungsrechtspflege[^art_21-1]  anzuwenden.
+<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann beim Verwaltungsgericht Beschwerde erhoben werden. Soweit das Bundesrecht keine abweichenden Bestimmungen enthält, ist das Gesetz über die Verwaltungsrechtspflege[^art_21-1] anzuwenden.
 
 <sup>2</sup> Verfolgung und Beurteilung von strafbaren Handlungen nach den Artikeln 87–89 AHVG sind Sache der ordentlichen Strafuntersuchungs- und Gerichtsbehörden. Die rechtskräftigen Urteile und Einstellungsverfügungen sind nach Artikel 90 Absatz 2 AHVG den zuständigen Bundesbehörden zuzustellen.
 
@@ -203,7 +202,7 @@ Beitragserlass Vor Erlass der Mindestbeiträge ist gemäss Artikel 11 Absatz 2 A
 
 [^art_22-1]: Der Zwischentitel «III. Leistungen des Kantons an die Alters- und Hinterlassenenversicherung» sowie § 23 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
 
-### § 23 [^art_23-1] <a id="art-23"></a>
+### § 23[^art_23-1] <a id="art-23"></a>
 
 [^art_23-1]: Der Zwischentitel «III. Leistungen des Kantons an die Alters- und Hinterlassenenversicherung» sowie § 23 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
 
@@ -213,17 +212,16 @@ Beitragserlass Vor Erlass der Mindestbeiträge ist gemäss Artikel 11 Absatz 2 A
 
 Besitzstand Personen, die bisher bei der Ausgleichskasse beamtenrechtlich angestellt waren, haben Anspruch auf Fortführung der beamtenrechtlichen Anstellung bei der Ausgleichskasse.
 
-### 15
+### § 25 <a id="art-25"></a>
 
-#### § 25 <a id="art-25"></a>
-
-Aufhebung bisherigen Rechts Aufgehoben werden a. das Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 10. Mai 1949[^art_25-1] , b. die Verordnung über die Ausgleichskasse des Kantons Luzern vom 7. Juli 1980 .
+Aufhebung bisherigen Rechts Aufgehoben werden a. das Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 10. Mai 1949[^art_25-1], b. die Verordnung über die Ausgleichskasse des Kantons Luzern vom 7. Juli 1980[^art_25-2].
 
 [^art_25-1]: G XIV 147 (SRL Nr. 880)
+[^art_25-2]: G 1980 106 (SRL Nr. 880a)
 
-#### § 26 <a id="art-26"></a>
+### § 26 <a id="art-26"></a>
 
-Inkrafttreten Das Gesetz unterliegt dem fakultativen Referendum[^art_26-1]. Es tritt unter Vorbehalt der Genehmigung des Bundes am 1. Januar 1993 in Kraft[^art_26-2] .
+Inkrafttreten Das Gesetz unterliegt dem fakultativen Referendum[^art_26-1]. Es tritt unter Vorbehalt der Genehmigung des Bundes am 1. Januar 1993 in Kraft[^art_26-2].
 
 Luzern, 7. September 1992
 

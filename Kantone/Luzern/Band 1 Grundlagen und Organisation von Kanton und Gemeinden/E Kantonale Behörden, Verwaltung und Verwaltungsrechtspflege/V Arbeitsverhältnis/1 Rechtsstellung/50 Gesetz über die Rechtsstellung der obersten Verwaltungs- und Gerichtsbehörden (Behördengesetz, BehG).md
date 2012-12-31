@@ -4,7 +4,7 @@ nr: "50"
 title: "Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden"
 short: "Behördengesetz, BehG"
 link: "https://srl.lu.ch/app/de/texts_of_law/50"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "1970-11-17"
 in_force_since: "2003-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 50 Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) 
 
-## vom 17. November 1970* (Stand 1. Januar 2011)
+## vom 17. November 1970* (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 13. Juli 1970[^vom_17_november_1970_stand_1_januar_2011-1],[^vom_17_november_1970_stand_1_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 13. Juli 1970[^vom_17_november_1970_stand_1_januar_2013-1],[^vom_17_november_1970_stand_1_januar_2013-2]
 
 beschliesst:
 
-[^vom_17_november_1970_stand_1_januar_2011-1]: GR 1970 326
-[^vom_17_november_1970_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_17_november_1970_stand_1_januar_2013-1]: GR 1970 326
+[^vom_17_november_1970_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ### § 1[^art_1-1] Geltungsbereich <a id="art-1"></a>
 
@@ -36,11 +36,9 @@ beschliesst:
 [^art_1-2]: SRL Nr. 51
 [^art_1-3]: Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
 
-### § 2 [^art_2-1] <a id="art-2"></a>
+### § 2[^art_2-1] Vollamt, Beschäftigungsgrad <a id="art-2"></a>
 
-Vollamt, Beschäftigungsgrad
-
-<sup>1</sup> Die Regierungsräte stehen im vollamtlichen Staatsdienst. Der Beschäftigungsgrad der Oberrichter sowie der Verwaltungsrichter wird durch den Kantonsrat [^art_2-2]  festgelegt.
+<sup>1</sup> Die Regierungsräte stehen im vollamtlichen Staatsdienst. Der Beschäftigungsgrad der Oberrichter sowie der Verwaltungsrichter wird durch den Kantonsrat[^art_2-2] festgelegt.
 
 <sup>2</sup> Die Behördenmitglieder übernehmen keine anderen Aufgaben, die mit der Arbeitslast oder Stellung ihres Amtes nicht vereinbar sind. 2
 
@@ -53,12 +51,10 @@ Vollamt, Beschäftigungsgrad
 
 <sup>1</sup> Die Behördenmitglieder dürfen keine andere Erwerbstätigkeit ausüben.
 
-<sup>2</sup> Vorbehalten bleiben die Unvereinbarkeitsgründe gemäss der Verfassung sowie die Bestimmungen von § 10 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren[^art_3-2] und § 5 des Gesetzes über die Organisation des Verwaltungsgerichts[^art_3-3].[^art_3-4]
+<sup>2</sup> Vorbehalten bleiben die Unvereinbarkeitsgründe der Verfassung und besonderer Gesetzesbestimmungen.[^art_3-2]
 
 [^art_3-1]: Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173). 
-[^art_3-2]: G 2010 129 (SRL Nr. 260). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_3-3]: SRL Nr. 41. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_3-4]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^art_3-2]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### § 4 <a id="art-4"></a>
 
@@ -71,11 +67,11 @@ Vollamt, Beschäftigungsgrad
 [^art_4-1]: Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkommission» ersetzt. 
 [^art_4-2]: Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173). 
 
-### § 5 [^art_5-1] <a id="art-5"></a>
+### § 5[^art_5-1] <a id="art-5"></a>
 
 - c. Bundesversammlung
 
-<sup>1</sup> Der Schweizerischen Bundesversammlung dürfen nicht mehr als zwei Regierungsräte, zwei Oberrichter und zwei Verwaltungsrichter angehören. [^art_5-2]
+<sup>1</sup> Der Schweizerischen Bundesversammlung dürfen nicht mehr als zwei Regierungsräte, zwei Oberrichter und zwei Verwaltungsrichter angehören.[^art_5-2]
 
 <sup>2</sup> Werden gleichzeitig mehr als zwei Regierungsräte, zwei Oberrichter oder zwei Verwaltungsrichter in die Bundesversammlung gewählt, entscheidet nötigenfalls das Los, wer die Wahl annehmen und gleichzeitig im Regierungsrat, im Obergericht oder im Verwaltungsgericht verbleiben kann.
 
@@ -86,23 +82,25 @@ Vollamt, Beschäftigungsgrad
 
 - d. Behandlung von Unvereinbarkeitsfällen
 
-<sup>1</sup> Der Kantonsrat ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Mitgliedern des Regierungsrates. 3
+<sup>1</sup> Der Kantonsrat ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Mitgliedern des Regierungsrates.
 
-<sup>2</sup> Das betroffene Gericht ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Oberrichtern und Verwaltungsrichtern. § 10 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren und § 5 des Gesetzes über die Organisation des Verwaltungsgerichtes sind anwendbar.[^art_6-2]
+<sup>2</sup> Das betroffene Gericht ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Oberrichtern und Verwaltungsrichtern. § 10 des Gesetzes über die Organisation der Ge- 3
 
-<sup>3</sup> Die Vorschriften des Stimmrechtsgesetzes vom 25. Oktober 1988 [^art_6-3]  über die Behandlung von Unvereinbarkeitsfällen sind sinngemäss anwendbar.
+richte und Behörden in Zivil- und Strafverfahren und § 5 des Gesetzes über die Organisation des Verwaltungsgerichtes sind anwendbar.[^art_6-2]
+
+<sup>3</sup> Die Vorschriften des Stimmrechtsgesetzes vom 25. Oktober 1988[^art_6-3] über die Behandlung von Unvereinbarkeitsfällen sind sinngemäss anwendbar.
 
 [^art_6-1]: Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173). 
 [^art_6-2]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 [^art_6-3]: SRL Nr. 10
 
-### § 7 Eid und Gelübde <a id="art-7"></a>
-
-<sup>19</sup>
+### § 7[^art_7-1] Eid und Gelübde <a id="art-7"></a>
 
 <sup>1</sup> Die Behördenmitglieder leisten vor Amtsantritt den Eid oder das Gelübde vor dem Kantonsrat.
 
 <sup>2</sup> Nach Wiederwahlen ist kein neuer Eid und kein neues Gelübde abzulegen.
+
+[^art_7-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ### § 8 Ausübung des Amtes <a id="art-8"></a>
 
@@ -124,35 +122,34 @@ Vollamt, Beschäftigungsgrad
 
 [^art_9-1]: Aufgehoben durch Haftungsgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 157). 
 
-### § 12 Rechtsschutz <a id="art-12"></a>
+### § 12[^art_12-1] Rechtsschutz <a id="art-12"></a>
 
-<sup>21</sup>
-
-<sup>1</sup> Wird gegen ein Mitglied des Regierungsrates, des Obergerichts oder des Verwaltungsgerichts oder einen Ersatzrichter dieser Gerichte im Zusammenhang mit seiner Amtstätigkeit ein gerichtliches Verfahren eingeleitet oder sieht sich ein Behördenmitglied oder ein Ersatzrichter aus dem gleichen Grund veranlasst, gegen jemanden gerichtlich vorzugehen, kann ihm Rechtsschutz gewährt werden. [^art_12-1]
+<sup>1</sup> Wird gegen ein Mitglied des Regierungsrates, des Obergerichts oder des Verwaltungsgerichts oder einen Ersatzrichter dieser Gerichte im Zusammenhang mit seiner Amtstätigkeit ein gerichtliches Verfahren eingeleitet oder sieht sich ein Behördenmitglied oder ein Ersatzrichter aus dem gleichen Grund veranlasst, gegen jemanden gerichtlich vorzugehen, kann ihm Rechtsschutz gewährt werden.[^art_12-2]
 
 <sup>2</sup> Über die Gewährung und den Umfang des Rechtsschutzes entscheidet die Behörde, der das Behördenmitglied oder der Ersatzrichter angehört.
 
 <sup>3</sup> Die Leistungen des Staates können je nach den Verhältnissen zurückgefordert werden.
 
-<sup>4</sup> …[^art_12-2]
+<sup>4</sup> …[^art_12-3]
 
-[^art_12-1]: Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173). 
-[^art_12-2]: Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+[^art_12-1]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (G XVIII 193).
+[^art_12-2]: Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173). 
+[^art_12-3]: Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
 ### § 13 Besoldung, Nebenansprüche <a id="art-13"></a>
 
 <sup>1</sup> Der Kantonsrat ordnet die Besoldung und die Nebenansprüche der Behördenmitglieder durch Kantonsratsbeschluss.[^art_13-1]
 
-<sup>2</sup> Die Berechnung und Anerkennung der Ansprüche obliegt dem Regierungsrat. Im Streitfall werden sie nach dem Verwaltungsrechtspflegegesetz im Klageverfahren beurteilt. [^art_13-2]
+<sup>2</sup> Die Berechnung und Anerkennung der Ansprüche obliegt dem Regierungsrat. Im Streitfall werden sie nach dem Verwaltungsrechtspflegegesetz im Klageverfahren beurteilt.[^art_13-2]
 
 [^art_13-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 270).
 [^art_13-2]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (G XVIII 193).
 
 ### § 14 Pensionsordnung <a id="art-14"></a>
 
-<sup>1</sup> Der Staat schützt die Behördenmitglieder und ihre Hinterbliebenen gegen die wirtschaftlichen Folgen des Todes, des Alters, der Arbeitsunfähigkeit und des vorzeitigen Ausscheidens aus ihrem Amt infolge Nichtwiederwahl oder Nichtnominierung durch eine besondere Pensionsordnung. Diese gilt auch für den Staatsschreiber[^art_14-1] .
+<sup>1</sup> Der Staat schützt die Behördenmitglieder und ihre Hinterbliebenen gegen die wirtschaftlichen Folgen des Todes, des Alters, der Arbeitsunfähigkeit und des vorzeitigen Ausscheidens aus ihrem Amt infolge Nichtwiederwahl oder Nichtnominierung durch eine besondere Pensionsordnung. Diese gilt auch für den Staatsschreiber[^art_14-1].
 
-<sup>2</sup> ... [^art_14-2]
+<sup>2</sup> …[^art_14-2]
 
 <sup>3</sup> Die Behördenmitglieder leisten dem Staat Beiträge. Ihre Ansprüche aus der Pensionsordnung gelten als wohlerworbene Rechte.
 
@@ -167,21 +164,18 @@ Vollamt, Beschäftigungsgrad
 
 ### § 15 Aufhebung und Änderung von Erlassen <a id="art-15"></a>
 
-<sup>1</sup> Durch dieses Gesetz werden aufgehoben: a. § 60 Absatz 2 und § 61 des Organisationsgesetzes vom 8. März 1899[^art_15-1] , b. Gesetz betreffend die Unvereinbarkeit vom 15. Februar 1911 ,
+<sup>1</sup> Durch dieses Gesetz werden aufgehoben: a. § 60 Absatz 2 und § 61 des Organisationsgesetzes vom 8. März 1899[^art_15-1], b. Gesetz betreffend die Unvereinbarkeit vom 15. Februar 1911[^art_15-2], c. Dekret über die Inkompatibilität und Ausstand bei anonymen oder Aktiengesellschaften vom 10. September 1857[^art_15-3].
 
-<sup>31</sup>
-
-c. Dekret über die Inkompatibilität und Ausstand bei anonymen oder Aktiengesellschaften vom 10. September 1857 [^art_15-2] .
-
-<sup>2</sup> § 1 des Beamtengesetzes vom 28. Juni 1948 [^art_15-3]  soll lauten: «Der erste Teil dieses Gesetzes gilt für alle im öffentlich-rechtlichen Dienst des Staates stehenden Personen mit Ausnahme der Mitglieder des Grossen Rates, des Regierungsrates und des Obergerichts, des Präsidenten der Steuerrekurskommission sowie der Lehrerschaft.»
+<sup>2</sup> § 1 des Beamtengesetzes vom 28. Juni 1948[^art_15-4] soll lauten: «Der erste Teil dieses Gesetzes gilt für alle im öffentlich-rechtlichen Dienst des Staates stehenden Personen mit Ausnahme der Mitglieder des Grossen Rates, des Regierungsrates und des Obergerichts, des Präsidenten der Steuerrekurskommission sowie der Lehrerschaft.»
 
 [^art_15-1]: SRL Nr. 20
-[^art_15-2]: G III 147 und Z I 261
-[^art_15-3]: G XIV 79
+[^art_15-2]: G IX 175
+[^art_15-3]: G III 147 und Z I 261
+[^art_15-4]: G XIV 79
 
 ### § 16 <a id="art-16"></a>
 
-Inkrafttreten Das Gesetz tritt unter Vorbehalt einer Volksabstimmung am 1. Januar 1971 in Kraft. Es ist zu veröffentlichen[^art_16-1] .
+Inkrafttreten Das Gesetz tritt unter Vorbehalt einer Volksabstimmung am 1. Januar 1971 in Kraft. Es ist zu veröffentlichen[^art_16-1].
 
 Luzern, 17. November 1970
 
