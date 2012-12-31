@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [832.10](832.10%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVG%29.md) | Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) | KVG | 1996-01-01 | 2013-01-01 ([AS 2011 725](https://fedlex.data.admin.ch/eli/oc/2011/114)) |
 | [832.102](832.102%20Verordnung%20%C3%BCber%20die%20Krankenversicherung%20%28KVV%29.md) | Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV) | KVV | 1996-01-01 | 2013-01-01 ([AS 2012 4089](https://fedlex.data.admin.ch/eli/oc/2012/474)) |
 | [832.102.15](832.102.15%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Reserven%20in%20der%20sozialen%20Krankenversicherung%20%28ResV-EDI%29.md) | Verordnung des EDI vom 18. Oktober 2011 über die Reserven in der sozialen Krankenversicherung (ResV-EDI) | ResV-EDI | 2012-01-01 | 2012-01-01 ([AS 2011 4767](https://fedlex.data.admin.ch/eli/oc/2011/676)) |
+| [832.102.2](832.102.2%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Datenaustausch%20f%C3%BCr%20die%20Pr%C3%A4mienverbilligung%20%28VDPV-EDI%29.md) | Verordnung des EDI vom 13. November 2012 über den Datenaustausch für die Prämienverbilligung (VDPV-EDI) | VDPV-EDI | 2013-01-01 | 2013-01-01 ([AS 2012 6853](https://fedlex.data.admin.ch/eli/oc/2012/828)) |
 | [832.102.4](832.102.4%20Verordnung%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20Programmen%20zur%20Fr%C3%BCherkennung%20von%20Brustkrebs%20durch%E2%80%A6.md) | Verordnung vom 23. Juni 1999 über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie |  | 1999-07-01 | 1999-07-01 ([AS 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
 | [832.103](832.103%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%20zu%20Lasten%E2%80%A6%20%28VEZL%29.md) | Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (VEZL) | VEZL | 2002-07-04 | 2010-01-01 ([AS 2009 5339](https://fedlex.data.admin.ch/eli/oc/2009/638)) |
 | [832.104](832.104%20Verordnung%20%C3%BCber%20die%20Kostenermittlung%20und%20die%20Leistungserfassung%20durch%20Spit%C3%A4ler%2C%20Geburtsh%C3%A4user%E2%80%A6%20%28VKL%29.md) | Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL) | VKL | 2003-01-01 | 2009-01-01 ([AS 2008 5105](https://fedlex.data.admin.ch/eli/oc/2008/709)) |
