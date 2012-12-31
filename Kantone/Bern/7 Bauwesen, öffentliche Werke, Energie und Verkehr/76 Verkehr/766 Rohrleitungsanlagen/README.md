@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [766.11](766.11%20Kantonale%20Rohrleitungsverordnung%20%28KRLV%29.md) | Kantonale Rohrleitungsverordnung | KRLV | 2006-01-01 | 2010-11-01 |
+| [766.11](766.11%20Kantonale%20Rohrleitungsverordnung%20%28KRLV%29.md) | Kantonale Rohrleitungsverordnung | KRLV | 2006-01-01 | 2013-01-01 |
