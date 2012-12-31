@@ -3,28 +3,26 @@ canton: "LU"
 nr: "37a"
 title: "Verordnung über die Zuordnung der Anstalten zu den Departementen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37a"
-version_date: "2010-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2012-12-04"
 in_force_since: "2003-07-01"
 source_format: "pdf"
 ---
 
-# Nr. 37a Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen 
+# Nr. 37a Verordnung über die Zuordnung der Anstalten zu den Departementen 
 
-## vom 6. Mai 2003* (Stand 1. Januar 2010)
+## vom 4. Dezember 2012* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 3 der Organisationsverordnung vom 22. August 1995[^vom_6_mai_2003_stand_1_januar_2010-1] auf Antrag der Staatskanzlei,
+gestützt auf § 57 des Organisationsgesetzes vom 13. März 1995[^vom_4_dezember_2012_stand_1_januar_2013-1], auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_6_mai_2003_stand_1_januar_2010-1]: SRL Nr. 36
+[^vom_4_dezember_2012_stand_1_januar_2013-1]: SRL Nr. 20
 
-### ,
-
-#### § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
 2
 
@@ -32,28 +30,24 @@ d. Gesundheits- und Sozialdepartement 1. Luzerner Kantonsspital
 
 - 2. Luzerner Psychiatrie
 - 3. Ausgleichskasse Luzern
-- 4. Familienausgleichskasse des Kantons Luzern
-- 5. ...<sup>5</sup>
-- 6. IV-Stelle Luzern <sup>6</sup>
+- 4. IV-Stelle Luzern
+- 5. Familienausgleichskasse des Kantons Luzern
 
-e. Justiz- und Sicherheitsdepartement 1. Gebäudeversicherung des Kantons Luzern
+e. Justiz- und Sicherheitsdepartement 1. Zentralschweizer BVG- und Stiftungsaufsicht
 
-- 2. Stiftung Jugenddorf St. Georg, Bad Knutwil
+- 2. Interkantonale Polizeischule Hitzkirch
+- 3. Gebäudeversicherung Luzern
 
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
-Aufhebung eines Erlasses Der Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen vom 14. August 2000<sup>7</sup>  wird aufgehoben.
+Aufhebung eines Erlasses Der Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen vom 6. Mai 2003<sup>2</sup> wird aufgehoben.
 
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
-Inkrafttreten Der Beschluss tritt am 1. Juli 2003 in Kraft. Er ist zu veröffentlichen.
+Inkrafttreten Die Verordnung tritt am 1. Januar 2013 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 6. Mai 2003
+Luzern, 4. Dezember 2012
 
-Im Namen des Regierungsrates Schultheiss: Margrit Fischer-Willimann Staatsschreiber: Viktor Baumeler
+Im Namen des Regierungsrates Die Präsidentin: Yvonne Schärli-Gerig Der Staatsschreiber: Lukas Gresch-Brunner
 
-<sup>5</sup> <sup>Aufgehoben durch Änderung vom 2. Juni 2009, in Kraft seit dem 1. Januar 2009 (G 2009 177).</sup>
-
-<sup>6</sup> <sup>Fassung gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 182).</sup>
-
-<sup>7</sup> <sup>G 2000 288 (SRL Nr. 37a)</sup>
+<sup>2</sup> <sup>G 2003 135 (SRL Nr. 37a)</sup>
