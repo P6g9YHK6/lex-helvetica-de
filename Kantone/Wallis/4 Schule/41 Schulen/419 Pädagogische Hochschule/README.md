@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -17,9 +17,7 @@
 | [419.107](419.107%20Verordnung%20%C3%BCber%20die%20Ausbildung%20f%C3%BCr%20den%20Unterricht%20auf%20der%20Sekundarstufe%20I%20und-oder%E2%80%A6%20%28VAUS%29.md) | Verordnung über die Ausbildung für den Unterricht auf der Sekundarstufe I und/oder der Sekundarstufe II | VAUS | 2008-03-01 | 2009-08-01 |
 | [419.108](419.108%20Studienreglement%20der%20nebenberuflichen%20Studieng%C3%A4nge%20f%C3%BCr%20die%20Lehrt%C3%A4tigkeit%20an%20den%20Schulen%E2%80%A6.md) | Studienreglement der nebenberuflichen Studiengänge für die Lehrtätigkeit an den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II (Maturitätsschulen) der Pädagogischen Hochschule Wallis |  | 2009-08-01 | 2010-08-01 |
 | [419.110](419.110%20Reglement%20%C3%BCber%20die%20Fachmaturit%C3%A4t%20im%20Berufsfeld%20P%C3%A4dagogik%20des%20Kantons%20Wallis.md) | Reglement über die Fachmaturität im Berufsfeld Pädagogik des Kantons Wallis |  | 2006-08-17 | 2011-08-01 |
-| [419.2](419.2%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zur%20Schaffung%20der%20Fachhochschule%E2%80%A6.md) | Gesetz über den Beitritt zur Interkantonalen Vereinbarung zur Schaffung der Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit |  | 2002-10-01 | 2002-10-01 |
 | [419.20](419.20%20Gesetz%20zur%20Schaffung%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%20und%20Soziale%20Arbeit%20%28FHW-GS%29.md) | Gesetz zur Schaffung der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) |  | 2002-10-01 | 2002-10-01 |
 | [419.200](419.200%20Studienreglement%20f%C3%BCr%20die%20Studieng%C3%A4nge%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%20und%20Soziale%20Arbeit.md) | Studienreglement für die Studiengänge der Fachhochschule Wallis für Gesundheit und Soziale Arbeit |  | 2006-08-01 | 2011-09-19 |
 | [419.201](419.201%20Reglement%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20des%20Personals%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%E2%80%A6%20%28FHW-GS%29.md) | Reglement über das Dienstverhältnis des Personals der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) |  | 2004-10-01 | 2004-10-01 |
 | [419.202](419.202%20Reglement%20%C3%BCber%20die%20Besoldung%20des%20Personals%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%E2%80%A6%20%28FHW-GS%29.md) | Reglement über die Besoldung des Personals der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) |  | 2004-10-01 | 2011-09-01 |
-| [419.4](419.4%20Beitrittsgesetz%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Westschweizer%20Fachhochschule%20f%C3%BCr%20Theater.md) | Beitrittsgesetz zur Interkantonalen Vereinbarung über die Westschweizer Fachhochschule für Theater |  | 2003-09-15 | 2003-09-15 |
