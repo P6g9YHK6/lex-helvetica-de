@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [317.11](317.11%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2001-01-01 | 2001-01-01 |
+| [317.11](317.11%20Zentralschweizer%20Fachhochschul-Vereinbarung%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Vereinbarung | FHZ-Konkordat | 2001-01-01 | 2013-01-01 |
 | [317.111](317.111%20Zentralschweizer%20Fachhochschul-Verordnung%20%28ZFHVo%29.md) | Zentralschweizer Fachhochschul-Verordnung | ZFHVo | 2013-01-01 | 2013-01-01 |
 | [317.112](317.112%20Personalverordnung%20der%20Hochschule%20Luzern%2C%20FH%20Zentralschweiz%20%28PVo-HSLU%29.md) | Personalverordnung der Hochschule Luzern, FH Zentralschweiz | PVo-HSLU | 2013-01-01 | 2013-01-01 |
 | [317.12](317.12%20Konkordat%20%C3%BCber%20die%20p%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
