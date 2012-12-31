@@ -1,39 +1,35 @@
 ---
 canton: "GL"
 nr: "III F/1"
-title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozess ordnung"
-short: "EG StPO)"
+title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
+short: "EG StPO"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.1"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2003-05-04"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
-
-# III F/1
-
-1995
-
-## Einführungsgesetz zur Schweizerischen Strafprozess ordnung und zur Schweizerischen Jugendstrafprozess ordnung 
+# Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung
 
 (EG StPO)
 
+Vom 02.05.2010 (Stand 01.01.2013)
+
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
-### Art. 1 A. Allgemeine Bestimmungen <a id="art-1"></a>
+## 1. Allgemeine Bestimmungen
 
-Gegenstand
+### Art. 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz enthält ausführende Bestimmungen zur Schweizerischen Strafprozessordnung (StPO) und zur Schweizerischen Jugendstrafprozess - ordnung (JStPO).
+<sup>1</sup> Dieses Gesetz enthält ausführende Bestimmungen zur Schweizerischen Strafprozessordnung (StPO) und zur Schweizerischen Jugendstrafprozessordnung (JStPO).
 
 <sup>2</sup> Die Organisation und die Zuständigkeiten der Gerichtsbehörden sind im Gesetz über die Gerichtsorganisation des Kantons Glarus (Gerichtsorganisationsgesetz)[^art_1-1] geregelt.
 
 <sup>3</sup> Vorbehalten bleiben die besonderen Bestimmungen anderer kantonaler Gesetze.
 
-[^art_1-1]: GS III A/2 1.7. 2010–35
+[^art_1-1]: GS [III A/2](https://gesetze.gl.ch/data/III-A.2/de)
 
 ### Art. 2 Widerhandlungen gegen kantonales Strafrecht <a id="art-2"></a>
 
@@ -41,17 +37,18 @@ Gegenstand
 
 <sup>2</sup> Vorbehalten bleiben die besonderen Bestimmungen anderer kantonaler Gesetze.
 
-### Art. 3 Strafverfolgungsbehörden (Art. 12, 15ff. StPO, Art. 6 JStPO) <a id="art-3"></a>
+### Art. 3 Strafverfolgungsbehörden (Art. 12, 15 ff. StPO, Art. 6 JStPO) <a id="art-3"></a>
 
-Strafverfolgungsbehörden des Kantons sind: a. die Kantonspolizei sowie Personen, denen die gesetzlichen Bestimmungen polizeiliche Aufgaben übertragen; b. die Staats- und Jugendanwaltschaft.
+<sup>1</sup> Strafverfolgungsbehörden des Kantons sind:
+
+- a. die Kantonspolizei sowie Personen, denen die gesetzlichen Bestimmungen polizeiliche Aufgaben übertragen;
+- b. die Staats- und Jugendanwaltschaft.
 
 ### Art. 4 Amtliche Verteidigung (Art. 132 StPO) <a id="art-4"></a>
 
-Drei im Anwaltsregister eingetragene Personen nehmen die Aufgaben der amtlichen Verteidigung wahr.
+<sup>1</sup> Drei im Anwaltsregister eingetragene Personen nehmen die Aufgaben der amtlichen Verteidigung wahr.
 
-## III F/1
-
-## B. Kantonspolizei
+## 2. Kantonspolizei
 
 ### Art. 5 Aufgaben <a id="art-5"></a>
 
@@ -61,17 +58,15 @@ Drei im Anwaltsregister eingetragene Personen nehmen die Aufgaben der amtlichen 
 
 <sup>3</sup> Die personal- und organisationsrechtliche Stellung der Kantonspolizei sowie der weiteren polizeilichen Behörden richtet sich nach den allgemeinen personal- und organisationsrechtlichen Bestimmungen und dem Polizeigesetz[^art_5-1], die Strafverfolgungstätigkeit nach der StPO.
 
-[^art_5-1]: GS V A/11/1
+[^art_5-1]: GS [V A /11/1](https://gesetze.gl.ch/data/V-A-.11.1/de)
 
-### Art. 6 <a id="art-6"></a>
-
-Zeugeneinvernahmen, vorläufige Festnahme, Zwangsmassnahmen (Art. 142 Abs. 2, 219 Abs. 5, 198 Abs. 2 StPO)
+### Art. 6 Zeugeneinvernahmen, vorläufige Festnahme, Zwangsmassnahmen (Art. 142 Abs. 2, 219 Abs. 5, 198 Abs. 2 StPO) <a id="art-6"></a>
 
 <sup>1</sup> Angehörige der Kantonspolizei können im Einzelfall mit der Durchführung von Zeugeneinvernahmen beauftragt werden.
 
 <sup>2</sup> Das zuständige Departement bezeichnet die Polizeifunktionäre, die bei einer Übertretung die Festnahme einer Person für länger als drei Stunden anordnen können. Es kann die Befugnisse, Zwangsmassnahmen anzuordnen oder durchzuführen, Polizeifunktionären mit einem bestimmten Dienstgrad oder einer bestimmten Funktion vorbehalten.
 
-## C. Staats- und Jugendanwaltschaft
+## 3. Staats- und Jugendanwaltschaft
 
 ### Art. 7 Organisation und Zuständigkeit <a id="art-7"></a>
 
@@ -83,35 +78,38 @@ Zeugeneinvernahmen, vorläufige Festnahme, Zwangsmassnahmen (Art. 142 Abs. 2, 21
 
 <sup>4</sup> Der Regierungsrat kann der Staats- und Jugendanwaltschaft weitere Aufgaben, die mit ihrer Tätigkeit oder ihren besonderen Sachkenntnissen in Verbindung stehen, übertragen.
 
-## III F/1
-
 ### Art. 8 Übertretungsstrafbehörde (Art. 17 StPO) <a id="art-8"></a>
 
-Die Staats- und Jugendanwaltschaft ist zuständig für die Verfolgung und Beurteilung von Übertretungen.
+<sup>1</sup> Die Staats- und Jugendanwaltschaft ist zuständig für die Verfolgung und Beurteilung von Übertretungen.
 
 ### Art. 9 Stellung <a id="art-9"></a>
 
-Die personal- und organisationsrechtliche Stellung der Staats- und Jugendanwälte sowie der weiteren Angestellten der Staats- und Jugendanwaltschaft richtet sich nach den allgemeinen personal- und organisationsrechtlichen Bestimmungen, soweit in diesem Gesetz nicht davon abgewichen wird.
+<sup>1</sup> Die personal- und organisationsrechtliche Stellung der Staats- und Jugendanwälte sowie der weiteren Angestellten der Staats- und Jugendanwaltschaft richtet sich nach den allgemeinen personal- und organisationsrechtlichen Bestimmungen, soweit in diesem Gesetz nicht davon abgewichen wird.
 
 ### Art. 10 Wahl <a id="art-10"></a>
 
-<sup>1</sup> Die Wahl der Staatsanwälte und Jugendanwälte sowie die Bezeichnung des Ersten Staatsanwaltes erfolgt durch den Landrat; das Wahlverfahren richtet sich nach Artikel 113ff. der Landratsverordnung[^art_10-1].
+<sup>1</sup> Die Wahl der Staatsanwälte und Jugendanwälte sowie die Bezeichnung des Ersten Staatsanwaltes erfolgt durch den Landrat; das Wahlverfahren richtet sich nach Artikel 113 ff. der Landratsverordnung[^art_10-1].
 
 <sup>2</sup> Die Vorgeschlagenen können für beide Funktionen gewählt und sowohl als Staatsanwälte als auch als Jugendanwälte eingesetzt werden.
 
-<sup>3</sup> Der Regierungsrat bezeichnet aus den Reihen der gewählten Staats - anwälte und Jugendanwälte die Leiter der Abteilungen.
+<sup>3</sup> Der Regierungsrat bezeichnet aus den Reihen der gewählten Staatsanwälte und Jugendanwälte die Leiter der Abteilungen.
 
 <sup>4</sup> Des Weiteren ist der Regierungsrat zuständig für die Bestimmung von ausserordentlichen Staatsanwälten und Jugendanwälten in Ausstands- und Verhinderungsfällen oder bei besonderer Geschäftslast.
 
-[^art_10-1]: GS II A/2/3 1.7. 2010–35
+[^art_10-1]: GS [II A /2/3](https://gesetze.gl.ch/data/II-A-.2.3/de)
 
 ### Art. 11 Erster Staatsanwalt <a id="art-11"></a>
 
-<sup>1</sup> Der Erste Staatsanwalt a. führt die Staats- und Jugendanwaltschaft und vertritt diese nach aussen; b. sorgt für eine fachgerechte, einheitliche und gleichmässige Strafverfolgung; c. erlässt generelle Weisungen für die Staats- und Jugendanwaltschaft; d. kann die Zuständigkeit für Verfahren abweichend von der gesetzlichen Regelung festlegen, sofern dies begründet ist; e. vertritt die Staats- und Jugendanwaltschaft in eidgenössischen Verfahren, wobei die Vertretung delegiert werden kann; f. teilt die Fälle zu und beaufsichtigt deren Bearbeitung, wobei zu einzelnen Verfahren konkrete Anweisungen erteilt werden können, insbesondere über die Einleitung, den Abschluss sowie über die Ergreifung von Rechtsmitteln;
+<sup>1</sup> Der Erste Staatsanwalt
 
-## III F/1
-
-g. kann jederzeit Verfahren an sich ziehen oder umteilen; h. regelt die Orientierung der Öffentlichkeit zu hängigen Verfahren.
+- a. führt die Staats- und Jugendanwaltschaft und vertritt diese nach aussen;
+- b. sorgt für eine fachgerechte, einheitliche und gleichmässige Strafverfolgung;
+- c. erlässt generelle Weisungen für die Staats- und Jugendanwaltschaft;
+- d. kann die Zuständigkeit für Verfahren abweichend von der gesetzlichen Regelung festlegen, sofern dies begründet ist;
+- e. vertritt die Staats- und Jugendanwaltschaft in eidgenössischen Verfahren, wobei die Vertretung delegiert werden kann;
+- f. teilt die Fälle zu und beaufsichtigt deren Bearbeitung, wobei zu einzelnen Verfahren konkrete Anweisungen erteilt werden können, insbesondere über die Einleitung, den Abschluss sowie über die Ergreifung von Rechtsmitteln;
+- g. kann jederzeit Verfahren an sich ziehen oder umteilen;
+- h. regelt die Orientierung der Öffentlichkeit zu hängigen Verfahren.
 
 <sup>2</sup> Sodann nimmt der Erste Staatsanwalt diejenigen Aufgaben wahr, die nicht einer anderen Stelle zukommen. Er führt zudem eigene Fälle.
 
@@ -137,23 +135,21 @@ g. kann jederzeit Verfahren an sich ziehen oder umteilen; h. regelt die Orientie
 
 <sup>4</sup> Der Regierungsrat kann gegenüber der Staats- und Jugendanwaltschaft generelle Weisungen über die Wahrnehmung ihrer Aufgaben erteilen.
 
-## III F/1
+## 4. Ergänzende Verfahrensbestimmungen
 
-## D. Ergänzende Verfahrensbestimmungen
-
-### 1. Allgemeines
+### 4.1. Allgemeines
 
 #### Art. 15 Verfahrenssprache (Art. 67 Abs. 1 StPO) <a id="art-15"></a>
 
-Die Verfahrenssprache ist Deutsch.
+<sup>1</sup> Die Verfahrenssprache ist Deutsch.
 
 #### Art. 16 Nationale Rechtshilfe (Art. 44 StPO) <a id="art-16"></a>
 
-Die Strafbehörden können anderen Kantonen in Strafsachen des kantonalen Rechts Rechtshilfe gewähren.
+<sup>1</sup> Die Strafbehörden können anderen Kantonen in Strafsachen des kantonalen Rechts Rechtshilfe gewähren.
 
 #### Art. 17 Internationale Rechtshilfe (Art. 54 StPO) <a id="art-17"></a>
 
-Das Verfahren bei der internationalen Rechtshilfe richtet sich unter dem Vorbehalt abweichender Bestimmungen des Bundesrechts sinngemäss nach der Schweizerischen Strafprozessordnung.
+<sup>1</sup> Das Verfahren bei der internationalen Rechtshilfe richtet sich unter dem Vorbehalt abweichender Bestimmungen des Bundesrechts sinngemäss nach der Schweizerischen Strafprozessordnung.
 
 #### Art. 18 Anzeigepflicht (Art. 302 Abs. 2 StPO) <a id="art-18"></a>
 
@@ -161,9 +157,7 @@ Das Verfahren bei der internationalen Rechtshilfe richtet sich unter dem Vorbeha
 
 <sup>2</sup> Die Anzeigepflicht anderer Behörden und von Privaten richtet sich nach den entsprechenden Sonderbestimmungen.
 
-#### Art. 19 <a id="art-19"></a>
-
-Mitteilungsrechte, Mitteilungspflichten und Zusammenarbeit (Art. 75 Abs. 4 StPO, Art. 31 JStPO)
+#### Art. 19 Mitteilungsrechte, Mitteilungspflichten und Zusammenarbeit (Art. 75 Abs. 4 StPO, Art. 31 JStPO) <a id="art-19"></a>
 
 <sup>1</sup> Die Strafbehörden dürfen die übrigen Behörden des Kantons und dessen Gemeinden sowie anderer Kantone oder des Bundes über ihre Strafverfahren informieren, soweit diese zur Erfüllung ihrer gesetzlichen Aufgabe auf die Informationen angewiesen sind und das öffentliche Interesse an der Information gegenüber den Persönlichkeitsrechten überwiegt.
 
@@ -171,51 +165,48 @@ Mitteilungsrechte, Mitteilungspflichten und Zusammenarbeit (Art. 75 Abs. 4 StPO,
 
 <sup>3</sup> Vorbehalten bleiben Mitteilungsrechte und -pflichten aus Gesetzen des Kantons und des Bundes.
 
-## III F/1
+#### Art. 20 Zustellung durch Veröffentlichung (Art. 88 Abs. 1 StPO) <a id="art-20"></a>
 
-### Art. 20 Zustellung durch Veröffentlichung (Art. 88 Abs. 1 StPO) <a id="art-20"></a>
+<sup>1</sup> Die Zustellung durch Veröffentlichung erfolgt im Amtsblatt.
 
-Die Zustellung durch Veröffentlichung erfolgt im Amtsblatt.
+#### Art. 21 Belohnungen (Art. 211 Abs. 2 StPO) <a id="art-21"></a>
 
-### Art. 21 Belohnungen (Art. 211 Abs. 2 StPO) <a id="art-21"></a>
+<sup>1</sup> Belohnungen können aussetzen:
 
-Belohnungen können aussetzen: a. im Vorverfahren: die Staatsanwaltschaft oder die Jugendanwaltschaft; b. im Hauptverfahren: die Verfahrensleitung des Gerichts.
+- a. im Vorverfahren: die Staatsanwaltschaft oder die Jugendanwaltschaft;
+- b. im Hauptverfahren: die Verfahrensleitung des Gerichts.
 
-### Art. 22 Vollstreckung finanzieller Leistungen (Art. 442 StPO) <a id="art-22"></a>
+#### Art. 22 Vollstreckung finanzieller Leistungen (Art. 442 StPO) <a id="art-22"></a>
 
-Der Regierungsrat bestimmt die zuständigen Behörden für das Inkasso der im Zusammenhang mit der Tätigkeit der Strafverfolgungsbehörden aufzuerlegenden Kosten.
+<sup>1</sup> Der Regierungsrat bestimmt die zuständigen Behörden für das Inkasso der im Zusammenhang mit der Tätigkeit der Strafverfolgungsbehörden aufzuerlegenden Kosten.
 
-### Art. 23 Verwendung von Bussen <a id="art-23"></a>
+#### Art. 23 Verwendung von Bussen <a id="art-23"></a>
 
 <sup>1</sup> Die verhängten Geldstrafen, Bussen und Einziehungen fallen dem Kanton zu (Art. 374 StGB).
 
 <sup>2</sup> Ordnungsbussen, die eine Gemeinde ausfällt, fallen der betreffenden Gemeinde zu.
 
-### Art. 24 <a id="art-24"></a>
-
-Massnahmen zum Schutz von Personen ausserhalb eines Verfahrens (Art. 156 StPO)
+#### Art. 24 Massnahmen zum Schutz von Personen ausserhalb eines Verfahrens (Art. 156 StPO) <a id="art-24"></a>
 
 <sup>1</sup> Die Kantonspolizei ist verantwortlich für Schutzmassnahmen ausserhalb von Verfahren.
 
 <sup>2</sup> Sie informiert weitere Behörden, sofern Schutzmassnahmen zu treffen sind.
 
-### Art. 25 Aussergewöhnliche Todesfälle (Art. 253 StPO) <a id="art-25"></a>
+#### Art. 25 Aussergewöhnliche Todesfälle (Art. 253 StPO) <a id="art-25"></a>
 
 <sup>1</sup> Bei aussergewöhnlichen Todesfällen haben die Polizeiorgane die Staatsanwaltschaft unverzüglich in Kenntnis zu setzen.
 
 <sup>2</sup> Das zuständige Departement stellt zur Durchführung der Legalinspektion im Auftrag der Staatsanwaltschaft entsprechende spezialärztliche Dienste zur Verfügung.
 
-## III F/1
+#### Art. 26 Parlamentarische Immunität (Art. 7 Abs. 2 Bst. a StPO) <a id="art-26"></a>
 
-### Art. 26 Parlamentarische Immunität (Art. 7 Abs. 2 Bst. a StPO) <a id="art-26"></a>
+<sup>1</sup> Mitglieder des Regierungsrates, des Landrates und der Gerichte können wegen ihrer Äusserungen im Landrat oder in dessen Kommissionen strafrechtlich nur verfolgt werden, wenn der Landrat mit einer Mehrheit von zwei Dritteln der anwesenden Mitglieder die Immunität aufhebt.
 
-Mitglieder des Regierungsrates, des Landrates und der Gerichte können wegen ihrer Äusserungen im Landrat oder in dessen Kommissionen strafrechtlich nur verfolgt werden, wenn der Landrat mit einer Mehrheit von zwei Dritteln der anwesenden Mitglieder die Immunität aufhebt.
+#### Art. 27 Ermächtigung (Art. 7 Abs. 2 Bst. b StPO) <a id="art-27"></a>
 
-### Art. 27 Ermächtigung (Art. 7 Abs. 2 Bst. b StPO) <a id="art-27"></a>
+<sup>1</sup> Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen und der Gerichte sowie der Staatsanwälte und Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit die Ermächtigung dazu erteilt.
 
-Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen und der Gerichte sowie der Staatsanwälte und Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit die Ermächtigung dazu erteilt.
-
-### Art. 28 Kaution und Ordnungsbussen <a id="art-28"></a>
+#### Art. 28 Kaution und Ordnungsbussen <a id="art-28"></a>
 
 <sup>1</sup> Der Regierungsrat kann die Polizei- oder Kontrollorgane hinsichtlich der kantonalen Übertretungstatbestände ermächtigen, einer fehlbaren Person eine angemessene Kaution abzunehmen oder bei bestimmten Übertretungen im Einverständnis mit der fehlbaren Person auf der Stelle eine Ordnungsbusse zu erheben.
 
@@ -223,62 +214,71 @@ Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewäh
 
 <sup>3</sup> Der Regierungsrat erlässt zu den Übertretungen des kantonalen Rechts, die durch Ordnungsbussen zu ahnden sind, eine Verordnung, bestimmt darin den Bussenbetrag und regelt das Verfahren.
 
-### 2. Verfahren bei Jugendlichen im Besonderen
+### 4.2. Verfahren bei Jugendlichen im Besonderen
 
 #### Art. 29 Ausschluss und Orientierung der Öffentlichkeit (Art. 14 JStPO) <a id="art-29"></a>
 
-Die Jugendstrafverfahren finden in der Regel unter Ausschluss der Öffentlichkeit statt. Es besteht keine Orientierungspflicht der Öffentlichkeit.
+<sup>1</sup> Die Jugendstrafverfahren finden in der Regel unter Ausschluss der Öffentlichkeit statt. Es besteht keine Orientierungspflicht der Öffentlichkeit.
 
 #### Art. 30 Beizug von Fachpersonen <a id="art-30"></a>
 
-Für Beobachtungs-, Abklärungs-, Begleit- und Vollzugsaufträge können zur Unterstützung Sozialarbeiter und weitere geeignete Fachpersonen beigezogen werden.
+<sup>1</sup> Für Beobachtungs-, Abklärungs-, Begleit- und Vollzugsaufträge können zur Unterstützung Sozialarbeiter und weitere geeignete Fachpersonen beigezogen werden.
 
-## III F/1
+#### Art. 31 Strassenverkehrsvorschriften <a id="art-31"></a>
 
-### Art. 31 Strassenverkehrsvorschriften <a id="art-31"></a>
+<sup>1</sup> Begehen Jugendliche unter 15 Jahren Übertretungen von Strassenverkehrsvorschriften, die bei Jugendlichen über 15 Jahren im Ordnungsbussenverfahren geahndet werden können, kann die Polizei
 
-<sup>1</sup> Begehen Jugendliche unter 15 Jahren Übertretungen von Strassenverkehrsvorschriften, die bei Jugendlichen über 15 Jahren im Ordnungsbussenverfahren geahndet werden können, kann die Polizei a. von der Verzeigung bei der Jugendanwaltschaft absehen und den Jugendlichen auf die Verkehrsübertretung aufmerksam machen, oder b. von der Verzeigung bei der Jugendanwaltschaft absehen, unter der Voraussetzung, dass der Jugendliche an einem bestimmten Tag freiwillig den Verkehrsunterricht besucht.
+- a. von der Verzeigung bei der Jugendanwaltschaft absehen und den Jugendlichen auf die Verkehrsübertretung aufmerksam machen, oder
+- b. von der Verzeigung bei der Jugendanwaltschaft absehen, unter der Voraussetzung, dass der Jugendliche an einem bestimmten Tag freiwillig den Verkehrsunterricht besucht.
 
 <sup>2</sup> Folgt der Jugendliche der Einladung zum Verkehrsunterricht nicht, gibt die Polizei der Jugendanwaltschaft von der Übertretung Kenntnis.
 
-### Art. 32 Straftaten vor dem zehnten Altersjahr (Gefährdungsmeldung) <a id="art-32"></a>
+#### Art. 32 Straftaten vor dem zehnten Altersjahr (Gefährdungsmeldung) <a id="art-32"></a>
 
-Stellen Behörden, insbesondere die Polizei im Laufe eines Verfahrens fest, dass eine Tat von einem Kind unter zehn Jahren begangen worden ist, so benachrichtigen sie die gesetzlichen Vertreter des Kindes. Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so ist auch die Vormundschaftsbehörde oder die für die Jugendhilfe zuständige Verwaltungsbehörde zu benachrichtigen.
+<sup>1</sup> Stellen Behörden, insbesondere die Polizei im Laufe eines Verfahrens fest, dass eine Tat von einem Kind unter zehn Jahren begangen worden ist, so benachrichtigen sie die gesetzlichen Vertreter des Kindes. Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so ist auch die KESB oder die für die Jugendhilfe zuständige Verwaltungsbehörde zu benachrichtigen.
 
-### Art. 33 Zivilforderungen <a id="art-33"></a>
+#### Art. 33 Zivilforderungen <a id="art-33"></a>
 
-Die Zivilforderungen können gestützt auf die Artikel 32 Absatz 3 und 34 Absatz 6 JStPO auf den Zivilweg verwiesen werden.
+<sup>1</sup> Die Zivilforderungen können gestützt auf die Artikel 32 Absatz 3 und 34 Absatz 6 JStPO auf den Zivilweg verwiesen werden.
 
-### Art. 34 Mediationsverfahren <a id="art-34"></a>
+#### Art. 34 Mediationsverfahren <a id="art-34"></a>
 
 <sup>1</sup> Die Untersuchungsbehörden oder Gerichte bestimmen die mit der Mediation betraute Stelle.
 
 <sup>2</sup> Sie erteilen den schriftlichen Auftrag zur Durchführung der Mediation nach vorheriger Anhörung der Beteiligten. Die Durchführungsfrist beträgt in der Regel sechs Monate und kann auf begründeten Antrag der beauftragten Stelle verlängert werden.
 
-<sup>3</sup> Nimmt die jugendliche Person unentschuldigt nicht an der Mediation teil, verweigert sie trotz Mahnung auf andere Weise die Mitarbeit oder begeht sie während der Dauer der Mediation weitere Straftaten, wird der Media - tionsversuch abgebrochen und das Verfahren auf Mitteilung der beauftragten Stelle hin fortgesetzt.
+<sup>3</sup> Nimmt die jugendliche Person unentschuldigt nicht an der Mediation teil, verweigert sie trotz Mahnung auf andere Weise die Mitarbeit oder begeht sie während der Dauer der Mediation weitere Straftaten, wird der Mediationsversuch abgebrochen und das Verfahren auf Mitteilung der beauftragten Stelle hin fortgesetzt.
 
 <sup>4</sup> Die beauftragte Stelle teilt den Untersuchungsbehörden oder Gerichten das Ergebnis einer erfolgreichen Mediation schriftlich mit.
 
-## III F/1
-
 <sup>5</sup> Die Mediation ist gelungen, sobald die zustande gekommene Vereinbarung vollumfänglich erfüllt worden ist.
 
-### Art. 35 Mitteilung an gesetzliche Vertretung und Behörden (Art. 28 JStPO) <a id="art-35"></a>
+#### Art. 35 Mitteilung an gesetzliche Vertretung und Behörden (Art. 28 JStPO) <a id="art-35"></a>
 
 <sup>1</sup> Vor der Einleitung eines Strafverfahrens und insbesondere vor wichtigen Massnahmen, namentlich der Verhaftung, der Anordnung einer vorsorglichen Schutzmassnahme oder einer Begutachtung, sind die sorgeberechtigten Personen unverzüglich in Kenntnis zu setzen. Die Benachrichtigung kann später erfolgen oder unterbleiben, wenn dies zum Erreichen des Verfahrenszweckes notwendig erscheint.
 
-<sup>2</sup> Die Vormundschaftsbehörde sowie weitere Behörden können auf Verlangen oder von Amtes wegen über das Ergebnis der Untersuchung informiert werden, wenn es das öffentliche Interesse oder die Interessen der Jugendlichen erfordern.
+<sup>2</sup> Die KESB sowie weitere Behörden können auf Verlangen oder von Amtes wegen über das Ergebnis der Untersuchung informiert werden, wenn es das öffentliche Interesse oder die Interessen der Jugendlichen erfordern.
 
-### Art. 36 E. Schluss- und Übergangsbestimmungen <a id="art-36"></a>
+## 5. Schluss- und Übergangsbestimmungen
 
-Inkrafttreten
+### Art. 36 Inkrafttreten <a id="art-36"></a>
 
-Das Einführungsgesetz tritt am 1. Januar 2011 in Kraft.
+<sup>1</sup> Das Einführungsgesetz tritt am 1. Januar 2011 in Kraft.
 
 ### Art. 37 Übergangsbestimmung <a id="art-37"></a>
 
-Die Übergangsbestimmungen der Artikel 448–456 StPO sind sinngemäss auf das kantonale Recht anwendbar.
+<sup>1</sup> Die Übergangsbestimmungen der Artikel 448-456 StPO sind sinngemäss auf das kantonale Recht anwendbar.
 
 ### Art. 38 Aufhebung bisherigen Rechts <a id="art-38"></a>
 
-Die Strafprozessordnung vom 2. Mai 1965 des Kantons Glarus wird mit dem Inkrafttreten dieses Gesetzes aufgehoben.
+<sup>1</sup> Die Strafprozessordnung vom 2. Mai 1965 des Kantons Glarus wird mit dem Inkrafttreten dieses Gesetzes aufgehoben.
+
+SBE XI/6 387
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 02.05.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/6 387 |
+| 06.05.2012 | 01.01.2013 | Art. 32 Abs. 1 | geändert | SBE XII/4 282 |
+| 06.05.2012 | 01.01.2013 | Art. 35 Abs. 2 | geändert | SBE XII/4 282 |
