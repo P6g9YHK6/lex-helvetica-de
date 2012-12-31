@@ -21,4 +21,4 @@
 | [642.123](642.123%20Bestimmungen%20f%C3%BCr%20den%20Anschluss%20von%20elektrischen%20Raumheizungen%20im%20Versorgungsgebiet%20des%20EWN.md) | Bestimmungen für den Anschluss von elektrischen Raumheizungen im Versorgungsgebiet des EWN |  | 1999-01-01 | 1999-01-01 |
 | [642.21](642.21%20Konditionen%20f%C3%BCr%20die%20Kunden%20des%20EWN%20%28Konditionen%20EWN%29.md) | Konditionen für die Kunden des EWN | Konditionen EWN | 2003-03-13 | 2009-01-01 |
 | [642.25](642.25%20Preis%20f%C3%BCr%20Naturstrom-Zertifikate%20RegioMix%20%28Preis%20RegioMix%202007%29.md) | Preis für Naturstrom-Zertifikate "RegioMix" (Preis RegioMix 2007) |  | 2006-11-24 | 2007-10-01 |
-| [642.21_Anhang](642.21_Anhang%20Konditionen%20f%C3%BCr%20die%20Kunden%20des%20EWN%20%28Konditionen%20EWN%29%20%28Anhang%29.md) | Konditionen für die Kunden des EWN (Konditionen EWN) (Anhang) |  | 2009-01-01 | 2012-01-01 |
+| [642.21_Anhang](642.21_Anhang%20Konditionen%20f%C3%BCr%20die%20Kunden%20des%20EWN%20%28Konditionen%20EWN%29%20%28Anhang%29.md) | Konditionen für die Kunden des EWN (Konditionen EWN) (Anhang) |  | 2009-01-01 | 2013-01-01 |
