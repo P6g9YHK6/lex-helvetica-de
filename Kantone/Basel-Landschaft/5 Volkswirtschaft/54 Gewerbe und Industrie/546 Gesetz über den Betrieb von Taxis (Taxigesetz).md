@@ -1,0 +1,219 @@
+---
+canton: "BL"
+nr: "546"
+title: "Gesetz über den Betrieb von Taxis"
+short: "Taxigesetz"
+link: "https://bl.clex.ch/app/de/texts_of_law/546"
+version_date: "2013-01-01"
+type: "Gesetz"
+adopted: "2012-09-20"
+in_force_since: "2013-01-01"
+source_format: "lexwork"
+---
+
+# Gesetz über den Betrieb von Taxis
+
+(Taxigesetz)
+
+Vom 20.09.2012 (Stand 01.01.2013)
+
+Der Landrat des Kantons Basel-Landschaft,
+
+gestützt auf die §§ 63 Abs. 1 und 125 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
+
+beschliesst:[^preamble-2]
+
+[^preamble-1]: GS 29.176, SGS [100](https://bl.clex.ch/data/100/de/art63)
+[^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 22. November 2012.
+
+## 1 Geltungsbereich
+
+### § 1 Grundsatz, Zweck <a id="art-1"></a>
+
+<sup>1</sup> Dieses Gesetz regelt das Taxigewerbe und dient dem Schutz der Fahrgäste sowie der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
+
+## 2 Taxigewerbe
+
+## 2.1 Bewilligungsverfahren
+
+### § 2 Bewilligungspflicht <a id="art-2"></a>
+
+<sup>1</sup> Der gewerbsmässige Transport von Personen und/oder Gepäck gegen Entgelt ohne festen Fahrplan oder feste Linienführung durch Motorwagen zum Personentransport mit nicht mehr als 16 Sitzplätzen ausser dem Führersitz ist bewilligungspflichtig.
+
+### § 3 Bewilligungsinhalt <a id="art-3"></a>
+
+<sup>1</sup> Die Bewilligung lautet auf einen bestimmten Betrieb und eine bestimmte natürliche und handlungsfähige Person, welche für die Führung verantwortlich ist. Sie ist persönlich und nicht auf Dritte übertragbar. Die Bewilligung bezeichnet die Anzahl Fahrzeuge.
+
+<sup>2</sup> Die Bewilligung wird in der Regel auf unbeschränkte Zeit erteilt. Sie kann mit Auflagen versehen werden.
+
+### § 4 Voraussetzungen für die Bewilligungserteilung <a id="art-4"></a>
+
+<sup>1</sup> Die Bewilligung wird erteilt, wenn:
+
+- a. die verantwortliche Person Gewähr für eine einwandfreie und gesetzmässige Führung des Betriebes bietet,
+- b. die Firma über einen Geschäftssitz im Kanton Basel-Landschaft oder über eine Taxihalterbewilligung in einem anderen Kanton verfügt,
+- c. ein auf die Firma lautender Telefonanschluss vorhanden ist,
+- d. der erforderliche Raum oder private Abstellplatz für die Unterbringung oder das Abstellen der Fahrzeuge vorhanden ist.
+
+<sup>2</sup> Die Gewähr nach Abs. 1 Bst. a ist in der Regel insbesondere dann nicht gegeben, wenn die verantwortliche Person
+
+- a. persönlich oder mit einer durch sie geführten Firma im Taxigewerbe aus betrieblichen Gründen in Konkurs geraten ist oder gerät oder Verlustscheine vorliegen, oder
+- b. Verstösse gegen straf- oder verwaltungsrechtliche Bestimmungen begangen hat, welche für die Tätigkeit im Taxigewerbe relevant sind, oder
+- c. Taxichauffeurinnen oder Taxichauffeure beschäftigt, bei welchen Verstösse gemäss Abs. 2 Bst. b vorliegen.
+
+## 2.2 Ausübung des Gewerbes
+
+### § 5 Verantwortliche Person <a id="art-5"></a>
+
+<sup>1</sup> Die verantwortliche Person nach § 4 gewährleistet gegenüber den Behörden, Kunden und Dritten, dass der Taxibetrieb jederzeit den gesetzlichen Bestimmungen entsprechend geführt wird.
+
+<sup>2</sup> Neben der verantwortlichen Person sorgen insbesondere die Taxichauffeurinnen und Taxichauffeure, aber auch sämtliche übrigen im Betrieb arbeitenden Personen nach Massgabe ihres Aufgabenbereichs für die Einhaltung der Vorschriften.
+
+### § 6 Ausrüstung der Fahrzeuge <a id="art-6"></a>
+
+<sup>1</sup> Die als Taxi bewilligten Fahrzeuge müssen im Kanton Basel-Landschaft immatrikuliert sein.
+
+<sup>2</sup> Die Fahrzeuge sind deutlich als Taxis zu kennzeichnen. Der Firmenname des Taxibetriebes sowie die Konzessionsnummer sind gut sichtbar am Fahrzeug anzubringen. Im Fahrzeug müssen Name, Adresse und Telefonnummer der Firma sowie die Tarife für die Fahrgäste deutlich sichtbar angebracht sein.
+
+<sup>3</sup> Jedes Taxi muss mit einer Taxameteruhr ausgerüstet sein. Diese hat den Fahrpreis sowie die Taxen für Wartezeiten und weitere Zuschläge gemäss Tarifordnung anzuzeigen. Die Taxameteruhr ist gut sichtbar im Fahrzeug anzubringen und zu beleuchten.
+
+<sup>4</sup> Jedes Taxi muss mit einer Taxilampe versehen sein. Diese muss beleuchtet sein, wenn das Fahrzeug sich im Dienst befindet und der Kundschaft zur Verfügung steht, und unbeleuchtet bleiben, wenn es besetzt oder ausser Dienst ist.
+
+<sup>5</sup> Der Regierungsrat regelt die Einzelheiten.
+
+### § 7 Ausführung von Taxifahrten <a id="art-7"></a>
+
+<sup>1</sup> Jeder Fahrauftrag ist anzunehmen und auszuführen, sofern keine zwingenden Gründe für dessen Ablehnung vorliegen. Das Gepäck ist jeweils mitzunehmen, soweit das Fahrzeug dafür eingerichtet ist.
+
+<sup>2</sup> Nach Bezeichnung des Fahrziels ist die Fahrt auf kürzestem Weg auszuführen, vorbehältlich ausdrücklicher gegenteiliger Weisung des Fahrgastes.
+
+<sup>3</sup> Notfälle gehen jedem anderen Fahrauftrag vor.
+
+<sup>4</sup> Ausser in Notfällen kann die Beförderung von Personen, Tieren und Gegenständen abgelehnt werden, wenn konkret mit Beschädigung oder erheblicher Verunreinigung des Taxis oder mit einer Gefährdung der Taxichauffeurin oder des Taxichauffeurs, namentlich durch offenkundige Aggressivität der Fahrgäste oder Übertragung ansteckender Krankheiten, zu rechnen ist. Der Transport von Blindenführ- und Hilfshunden darf nicht verweigert werden.
+
+### § 8 Aufstellen von Taxis <a id="art-8"></a>
+
+<sup>1</sup> Das Aufstellen von Taxis zur Kundenaufnahme ist nur auf entsprechend gekennzeichneten Standplätzen gestattet.
+
+<sup>2</sup> Es besteht kein Anspruch auf öffentliche Standplätze. Standplätze sind von den Betrieben bereitzustellen und nach den geltenden Richtlinien zu kennzeichnen. Erforderlich ist die schriftliche Einwilligung der Polizei Basel-Landschaft sowie der Gemeinde und:
+
+- a. bei Standplätzen auf öffentlichem Areal eine Bewilligung gemäss Strassengesetz[^art_8-1] oder
+- b. bei Standplätzen auf privatem Areal die schriftliche Einwilligung der Grundeigentümerin oder des Grundeigentümers.
+
+<sup>3</sup> Bei vorübergehender Nichtverwendung, z. B. bei Ruhe- oder Essenszeiten sowie bei Privatfahrten, ist das Taxi deutlich mit einem Schild «Ausser Betrieb» zu kennzeichnen. Nur in diesem Fall darf es auf einem öffentlichen Parkplatz abgestellt werden.
+
+<sup>4</sup> Bei besonderen Anlässen können je nach Bedarf und den vorhandenen Möglichkeiten Standplätze für Taxihalterinnen und Taxihalter gemäss polizeilicher Anweisung bezeichnet werden.
+
+[^art_8-1]: GS 29.252, SGS [430](https://bl.clex.ch/data/430/de)
+
+### § 9 Unzulässige Kundenwerbung <a id="art-9"></a>
+
+<sup>1</sup> Untersagt ist:
+
+- a. das Publikum durch Zurufe oder auf ähnliche Weise zu Taxifahrten anzulocken;
+- b. das Befahren der Strasse ohne bestimmtes Fahrziel, lediglich zur Kundenwerbung.
+
+### § 10 Tarifordnung <a id="art-10"></a>
+
+<sup>1</sup> Die für den Vollzug dieses Gesetzes zuständige Behörde setzt nach Anhörung des Taxihalterverbands die Höchstgrenzen für Fahrpreise, Tarife für Wartezeiten und besondere Dienstleistungen fest.
+
+<sup>2</sup> Diese allgemeinverbindliche Tarifordnung wird veröffentlicht.
+
+### § 11 Fahrtenkontrolle <a id="art-11"></a>
+
+<sup>1</sup> Über sämtliche Taxifahrten ist eine Kontrolle zu führen. Der Regierungsrat und die für den Vollzug zuständigen Behörden regeln die Einzelheiten und insbesondere, welche Angaben diese Fahrtenkontrolle zu enthalten hat.
+
+<sup>2</sup> Die Fahrtenkontrollen sind täglich der verantwortlichen Person (§ 5) zu übergeben und von dieser nach Massgabe der gesetzlichen Fristen aufzubewahren. Sie sind den zuständigen kantonalen Stellen auf Verlangen vorzuweisen oder auszuhändigen.
+
+<sup>3</sup> Die Betriebe sind verpflichtet, Ein- und Austritte von Taxichauffeurinnen und Taxichauffeuren innert 14 Tagen der zuständigen kantonalen Stelle zu melden.
+
+<sup>4</sup> Die Bewilligungs- und Kontrollbehörden können besondere Weisungen erlassen.
+
+## 3 Gebühren
+
+### § 12 Grundsatz <a id="art-12"></a>
+
+<sup>1</sup> Die Bewilligungs- und Kontrollbehörden erheben für sämtliche Tätigkeiten kostendeckende Gebühren.
+
+<sup>2</sup> Gebührenpflichtig wird, wer die Amtshandlung verursacht.
+
+### § 13 Höhe <a id="art-13"></a>
+
+<sup>1</sup> Die Gebühren werden nach Aufwand festgelegt. Eine pauschalierte Abdeckung des Grundaufwandes ist zulässig.
+
+<sup>2</sup> Für Bewilligungen, Kontrollen, Verwaltungsmassnahmen, Entscheide und Dienstleistungen aller Art werden Gebühren von CHF 50–1'000 erhoben.
+
+<sup>3</sup> Der Regierungsrat legt die Gebühren in der Verordnung fest.
+
+## 4 Vollzug
+
+### § 14 Vollzug <a id="art-14"></a>
+
+<sup>1</sup> Der Regierungsrat bezeichnet die für den Vollzug dieses Gesetzes zuständigen Stellen.
+
+<sup>2</sup> Kontrollen können jederzeit und ohne Vorankündigung erfolgen. Die Bewilligungsinhaberinnen bzw. Bewilligungsinhaber sind verpflichtet, den zuständigen Behörden jederzeit Einblick in alle relevanten Unterlagen des Betriebes zu gewähren.
+
+### § 15 Information <a id="art-15"></a>
+
+<sup>1</sup> Die Gerichte melden der Bewilligungsbehörde alle betreffend Taxibetriebe oder Taxichauffeurinnen und Taxichauffeure gefällten Entscheide und Urteile, welche bewilligungsrelevant sein können. Auf Verlangen stellen sie ihr die Verfahrensakten zur Einsicht zur Verfügung.
+
+<sup>2</sup> Die Direktionen informieren sich gegenseitig über alle ihre Entscheide, soweit sie bewilligungsrelevante Aspekte betreffen.
+
+<sup>3</sup> Die Gemeinden informieren die Bewilligungsbehörde über bewilligungsrelevante Vorkommnisse.
+
+## 5 Verwaltungsmassnahmen und Strafen
+
+### § 16 Verwaltungsmassnahmen <a id="art-16"></a>
+
+<sup>1</sup> Wenn die Voraussetzungen gemäss § 4 nicht mehr erfüllt sind, Vorfälle nach § 17 festgestellt werden oder in anderer Weise keine Gewähr für eine einwandfreie Betriebsführung gegeben ist, kann die Bewilligungsbehörde jederzeit und unabhängig vom Ausgang eines allfälligen Strafverfahrens Verwaltungsmassnahmen treffen, namentlich:
+
+- a. persönliche oder betriebliche Auflagen,
+- b. Einschränkung oder Entzug der Bewilligung.
+
+<sup>2</sup> Die Bewilligungsbehörde kann in ihren Verfügungen nach Abs. 1 allfälligen Beschwerden vorsorglich die aufschiebende Wirkung entziehen, wenn ein erhebliches öffentliches Interesse am sofortigen Vollzug besteht, namentlich bei schwerwiegenden Verstössen gegen das Strassenverkehrsgesetz oder arbeitsrechtliche Bestimmungen oder wenn dies zum Schutz der Kundinnen und Kunden unabdingbar ist.
+
+### § 17 Strafen <a id="art-17"></a>
+
+<sup>1</sup> Mit Busse wird bestraft, wer:
+
+- a. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im Besitz einer entsprechenden Bewilligung zu sein;
+- b. die Verpflichtungen nach diesem Gesetz nicht erfüllt;
+- c. die in einer Bewilligung eingeräumten Rechte überschreitet;
+- d. die gestützt auf § 14 Abs. 2 oder § 16 dieses Gesetzes getroffenen Anordnungen missachtet;
+- e. sich den Anordnungen der zuständigen Behörden widersetzt.
+
+<sup>2</sup> Ist die Widerhandlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch für Bussen, Kosten und Abgaben. Im Strafverfahren stehen ihr die Rechte einer Partei zu.
+
+## 6 Schlussbestimmungen
+
+### § 18 Vereinbarungen auf Gegenseitigkeit <a id="art-18"></a>
+
+<sup>1</sup> Der Regierungsrat wird abschliessend ermächtigt, mit ausserkantonalen Behörden Vereinbarungen auf Gegenseitigkeit zu treffen.
+
+### § 19 Hängige Verfahren <a id="art-19"></a>
+
+<sup>1</sup> Ab Inkrafttreten dieses Gesetzes werden alle hängigen Verfahren nach neuem Recht behandelt.
+
+### § 20 Aufhebung bisherigen Rechts <a id="art-20"></a>
+
+<sup>1</sup> Die Verordnung vom 5. Mai 1969[^art_20-1] über den Betrieb von Taxis im Kanton Basel-Landschaft wird aufgehoben.
+
+[^art_20-1]: GS 24.91, SGS 546.1
+
+### § 21 Inkrafttreten <a id="art-21"></a>
+
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^art_21-1].
+
+[^art_21-1]: Vom Regierungsrat am 4. Dezember 2012 auf den 1. Januar 2013 in Kraft gesetzt.
+
+Fundstelle: GS 37.1156
+
+## Anhänge
+
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/5142)
+
+## Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 20.09.2012 | 01.01.2013 | Erlass | Erstfassung | GS 37.1156 |
