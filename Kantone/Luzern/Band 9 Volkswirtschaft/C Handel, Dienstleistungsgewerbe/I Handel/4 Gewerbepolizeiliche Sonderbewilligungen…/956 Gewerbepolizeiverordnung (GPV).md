@@ -4,7 +4,7 @@ nr: "956"
 title: "Gewerbepolizeiverordnung"
 short: "GPV"
 link: "https://srl.lu.ch/app/de/texts_of_law/956"
-version_date: "2010-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "1995-04-04"
 in_force_since: "2005-04-01"
@@ -13,41 +13,42 @@ source_format: "pdf"
 
 # Nr. 956 Gewerbepolizeiverordnung 
 
-## vom 4. April 1995* (Stand 1. Januar 2010)
+## vom 4. April 1995* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9a, 10 Absatz 3, 15 Absatz 2, 17 Absatz 2, 20a Absatz 3 und 22 Absatz 2 des Gewerbepolizeigesetzes vom 23. Januar 1995[^vom_4_april_1995_stand_1_januar_2010-1],[^vom_4_april_1995_stand_1_januar_2010-2] auf Antrag des Polizei- und Umweltschutzdepartementes,
+gestützt auf die §§ 9a, 10 Absatz 3, 15 Absatz 2, 17 Absatz 2, 20a Absatz 3 und 22 Absatz 2 des Gewerbepolizeigesetzes vom 23. Januar 1995[^vom_4_april_1995_stand_1_januar_2013-1],[^vom_4_april_1995_stand_1_januar_2013-2] auf Antrag des Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_4_april_1995_stand_1_januar_2010-1]: SRL Nr. 955
-[^vom_4_april_1995_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38). 
+[^vom_4_april_1995_stand_1_januar_2013-1]: SRL Nr. 955
+[^vom_4_april_1995_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38). 
 
 ## …[^3-1]
 
 [^3-1]: Der Zwischentitel «I. Gewerbe der Reisenden» und § 1 wurden durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38), aufgehoben. 
 
-### § 1 [^art_1-1] <a id="art-1"></a>
+### § 1[^art_1-1] <a id="art-1"></a>
 
 [^art_1-1]: Der Zwischentitel «I. Gewerbe der Reisenden» und § 1 wurden durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38), aufgehoben. 
 
-### § 2 <a id="art-2"></a>
+### § 2[^art_2-1] <a id="art-2"></a>
 
 2
+
+[^art_2-1]: Aufgehoben durch Änderung vom 8. April 2003, in Kraft seit dem 1. Januar 2003 (G 2003 78).
 
 ## II. Ehe- oder Partnerschaftsvermittlung[^ii_ehe_oder_partnerschaftsvermittlung6-1]
 
 [^ii_ehe_oder_partnerschaftsvermittlung6-1]: Eingefügt durch Änderung vom 25. September 2001, in Kraft seit dem 1. Januar 2002 (G 2001 469).
 
-### § 2a Bewilligungs- und Aufsichtsbehörde <a id="art-2a"></a>
+### § 2a[^art_2a-1] <a id="art-2a"></a>
 
-<sup>7</sup>
+Bewilligungs- und Aufsichtsbehörde Die Luzerner Polizei[^art_2a-2] ist zuständig für die Bewilligung zur berufsmässigen Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland. Sie ist überdies Aufsichtsbehörde im Sinn von Artikel 406c Absatz 1 des Schweizerischen Obligationenrechts vom 30. März 1911 (OR)[^art_2a-3].
 
-Die Luzerner Polizei [^art_2a-1] ist zuständig für die Bewilligung zur berufsmässigen Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland. Sie ist überdies Aufsichtsbehörde im Sinn von Artikel 406c Absatz 1 des Schweizerischen Obligationenrechts vom 30. März 1911 (OR)[^art_2a-2] .
-
-[^art_2a-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 2a und 10 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
-[^art_2a-2]: SR 220
+[^art_2a-1]: Eingefügt durch Änderung vom 25. September 2001, in Kraft seit dem 1. Januar 2002 (G 2001 469).
+[^art_2a-2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 2a und 10 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
+[^art_2a-3]: SR 220
 
 ## III. Unterhaltungsgewerbe
 
@@ -67,33 +68,33 @@ Die Luzerner Polizei [^art_2a-1] ist zuständig für die Bewilligung zur berufsm
 
 [^2_jugendschutz_im_filmwesen12-1]: Eingefügt durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
 
-#### § 3a [^art_3a-1] <a id="art-3a"></a>
+#### § 3a[^art_3a-1] Zutrittsalter <a id="art-3a"></a>
 
-Zutrittsalter
+<sup>1</sup> Das Zutrittsalter für Filmvorführungen richtet sich nach den Empfehlungen der schweizerischen Kommission Jugendschutz im Film. Diese Empfehlungen sind verbindlich. Sie werden fortlaufend auf der Internet-Seite des Kommissionssekretariates[^art_3a-2] publiziert.
 
-<sup>1</sup> Zutritt zu Filmvorführungen hat, wer 16 Jahre alt ist.
+<sup>2</sup> Kinder und Jugendliche haben sich über ihr Alter und ihre Identität auszuweisen.
 
-<sup>2</sup> Kinder und Jugendliche unter 16 Jahren haben Zutritt zu Filmvorführungen, wenn a. sie von einer erziehungsberechtigten erwachsenen Person begleitet werden oder b. der Film vom Bildungs- und Kulturdepartement nach § 3b für ihr Alter freigegeben wurde.
+<sup>3</sup> Kinder und Jugendliche, die das Zutrittsalter noch nicht erreicht haben, haben Zutritt zu Filmvorführungen, wenn sie von einer erziehungsberechtigten erwachsenen Person begleitet werden.
 
-<sup>3</sup> Kinder und Jugendliche haben sich über ihr Alter und ihre Identität auszuweisen.
-
-[^art_3a-1]: Eingefügt durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
+[^art_3a-1]: Fassung gemäss Änderung vom 27. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 328).
+[^art_3a-2]: www.jugendundmedien.ch
 
 #### § 3b[^art_3b-1] Filmfreigabe <a id="art-3b"></a>
 
-<sup>1</sup> Das Bildungs- und Kulturdepartement kann geeignete Filme für Kinder und Jugendliche unter 16 Jahren freigeben.
+<sup>1</sup> Das Bildungs- und Kulturdepartement vertritt die Anliegen des Jugendschutzes gegenüber der schweizerischen Kommission Jugendschutz im Film.[^art_3b-2]
 
 <sup>2</sup> Im Rahmen der Filmerziehung kann das Bildungs- und Kulturdepartement für begleitete Schulklassen und Jugendgruppen Filme auch dann freigeben, wenn die Teilnehmerinnen und Teilnehmer das Zutrittsalter noch nicht erreicht haben.
 
 [^art_3b-1]: Eingefügt durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
+[^art_3b-2]: Fassung gemäss Änderung vom 27. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 328).
 
 ## IV. Spiellokale
 
 ### § 4 Bewilligungsgesuch <a id="art-4"></a>
 
-<sup>1</sup> Das Bewilligungsgesuch muss enthalten a. den Namen, das Geburtsdatum, die Adresse und den Heimatort der gesuchstellenden Person, b. bei Kollektiv- und Kommanditgesellschaften sowie juristischen Personen die Namen, die Geburtsdaten, die Adressen und die Heimatorte der zur Vertretung befugten Personen, c. Angaben über die Lage des Lokals, d. Angaben über die Zahl und die Art der Geschicklichkeitsspielgeräte[^art_4-1]  und e. Angaben über die Organisation des Betriebs.
+<sup>1</sup> Das Bewilligungsgesuch muss enthalten a. den Namen, das Geburtsdatum, die Adresse und den Heimatort der gesuchstellenden Person, b. bei Kollektiv- und Kommanditgesellschaften sowie juristischen Personen die Namen, die Geburtsdaten, die Adressen und die Heimatorte der zur Vertretung befugten Personen, c. Angaben über die Lage des Lokals, d. Angaben über die Zahl und die Art der Geschicklichkeitsspielgeräte[^art_4-1] und e. Angaben über die Organisation des Betriebs. 4
 
-<sup>2</sup> Dem Gesuch sind Pläne über die räumliche und technische Einrichtung beizulegen. 4
+<sup>2</sup> Dem Gesuch sind Pläne über die räumliche und technische Einrichtung beizulegen.
 
 [^art_4-1]: Gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38), wurde in den §§ 4, 9 und 11 die Bezeichnung «Unterhaltungsgerät» durch «Geschicklichkeitsspielgerät» ersetzt. 
 
@@ -129,9 +130,9 @@ Raummasse Spiellokale müssen mindestens aufweisen a. eine Grundfläche von 30 m
 
 Ausnahme Die Luzerner Polizei kann im Einzelfall Abweichungen von den §§ 5–9 zulassen, wenn besondere Umstände vorliegen. 5
 
-## V. Geschicklichkeitsspielgeräte[^v_geschicklichkeitsspielgeräte16-1]
+## V. Geschicklichkeitsspielgeräte[^v_geschicklichkeitsspielgeräte18-1]
 
-[^v_geschicklichkeitsspielgeräte16-1]: Fassung gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
+[^v_geschicklichkeitsspielgeräte18-1]: Fassung gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
 
 ### § 11 <a id="art-11"></a>
 
@@ -139,27 +140,21 @@ Bewilligungsgesuch Das Bewilligungsgesuch muss enthalten a. den Namen, das Gebur
 
 ### § 11a[^art_11a-1] <a id="art-11a"></a>
 
-Ausnahmen von der Bewilligungs- und der Steuerpflicht Von der Bewilligungs- und der Steuerpflicht nach dem Gewerbepolizeigesetz vom 23. Januar 1995 sind befreit:
-
-<sup>18</sup>
-
-a. Tischfussballgeräte, b. Billardtische, c. Wurfspielgeräte, d. Kegel- und Bowlingbahnen und e. Kinderspielgeräte.
+Ausnahmen von der Bewilligungs- und der Steuerpflicht Von der Bewilligungs- und der Steuerpflicht nach dem Gewerbepolizeigesetz vom 23. Januar 1995[^art_11a-2] sind befreit: a. Tischfussballgeräte, b. Billardtische, c. Wurfspielgeräte, d. Kegel- und Bowlingbahnen und e. Kinderspielgeräte.
 
 [^art_11a-1]: Eingefügt durch Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
+[^art_11a-2]: SRL Nr. 955. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 12[^art_12-1] Betrieb von Geldspielgeräten <a id="art-12"></a>
 
-<sup>1</sup> In Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes vom 15. September 1997 ist ein Geldspielgerät, in Spiellokalen sind höchs-
-
-<sup>20</sup>
-
-tens fünf Geldspielgeräte gestattet.
+<sup>1</sup> In Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes vom 15. September 1997[^art_12-2] ist ein Geldspielgerät, in Spiellokalen sind höchstens fünf Geldspielgeräte gestattet.
 
 <sup>2</sup> Der Einsatz pro Spiel darf zwei Franken und der Gewinn das 25fache des Einsatzes nicht übersteigen.
 
 <sup>3</sup> Die Vernetzung von mehreren Geldspielgeräten ist verboten.
 
 [^art_12-1]: Fassung gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38).
+[^art_12-2]: SRL Nr. 980
 
 ### § 13 <a id="art-13"></a>
 
@@ -223,7 +218,7 @@ Titel vor § 8 wird aufgehoben.
 
 b. Verordnung über die freiwilligen öffentlichen Versteigerungen vom 28. Mai 1979[^art_19-2]
 
-Ingress gestützt auf Artikel 236 des schweizerischen Obligationenrechts[^art_19-3], Artikel 52 des Schlusstitels des schweizerischen Zivilgesetzbuches[^art_19-4] und § 124 des Gesetzes betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911[^art_19-5] , auf Antrag des Polizei- und Umweltschutzdepartementes,
+Ingress gestützt auf Artikel 236 des schweizerischen Obligationenrechts[^art_19-3], Artikel 52 des Schlusstitels des schweizerischen Zivilgesetzbuches[^art_19-4] und § 124 des Gesetzes betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911[^art_19-5], auf Antrag des Polizei- und Umweltschutzdepartementes,
 
 § 2 Absatz 3 (neu)
 
@@ -237,17 +232,16 @@ Ingress gestützt auf Artikel 236 des schweizerischen Obligationenrechts[^art_19
 [^art_19-4]: SR 210
 [^art_19-5]: SRL Nr. 200
 
-### 28
+### § 20 <a id="art-20"></a>
 
-#### § 20 <a id="art-20"></a>
-
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über Automaten und Spiellokale vom 16. Oktober 1978[^art_20-1] , b. Verordnung über die Patenttaxen der Handelspolizei vom 18. Dezember 1978 , c. Vollziehungsverordnung über die Ausverkäufe und Sonderverkäufe vom 28. Juni 1971 [^art_20-2] , d. Vollziehungsverordnung zu den Gesetzen über die gewerbsmässige Vermittlung im Grundstückverkehr sowie über den gewerbsmässigen Handel mit Gülten und Schuldbriefen vom 6. August 1956 [^art_20-3] .
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über Automaten und Spiellokale vom 16. Oktober 1978[^art_20-1], b. Verordnung über die Patenttaxen der Handelspolizei vom 18. Dezember 1978[^art_20-2], c. Vollziehungsverordnung über die Ausverkäufe und Sonderverkäufe vom 28. Juni 1971[^art_20-3], d. Vollziehungsverordnung zu den Gesetzen über die gewerbsmässige Vermittlung im Grundstückverkehr sowie über den gewerbsmässigen Handel mit Gülten und Schuldbriefen vom 6. August 1956[^art_20-4].
 
 [^art_20-1]: G 1978 118 (SRL Nr. 990)
-[^art_20-2]: V XVIII 158 (SRL Nr. 956)
-[^art_20-3]: V XV 278 (SRL Nr. 967)
+[^art_20-2]: G 1978 207 (SRL Nr. 959)
+[^art_20-3]: V XVIII 158 (SRL Nr. 956)
+[^art_20-4]: V XV 278 (SRL Nr. 967)
 
-#### § 21 <a id="art-21"></a>
+### § 21 <a id="art-21"></a>
 
 Inkrafttreten Die Verordnung tritt am 1. Mai 1995 in Kraft. Sie ist zu veröffentlichen.
 
