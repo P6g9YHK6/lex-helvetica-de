@@ -3,7 +3,7 @@ canton: "LU"
 nr: "201"
 title: "Verordnung über das Zivilstandswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/201"
-version_date: "2010-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2005-07-01"
@@ -12,11 +12,11 @@ source_format: "pdf"
 
 # Nr. 201 Verordnung über das Zivilstandswesen 
 
-## vom 25. September 2001* (Stand 1. Januar 2010)
+## vom 25. September 2001* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_201-1] , auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_201-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
@@ -53,37 +53,36 @@ Räumlichkeiten Die Standortgemeinde des Zivilstandsamtes stellt diesem zweckdie
 [^art_2-1]: SR 210
 [^art_2-2]: Eingefügt durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 383).
 
-### Aufsicht ist die kantonale Aufsichtsbehörde im Zi-
-
-### 8
+### Aufsicht
 
 #### § 3 <a id="art-3"></a>
 
-<sup>1</sup> Das Justiz- und Sicherheitsdepartement[^art_3-1] vilstandswesen.
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement[^art_3-1] ist die kantonale Aufsichtsbehörde im Zivilstandswesen.
 
-2–4 …
+2–4 …[^art_3-2]
 
 [^art_3-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 3, 4 und 6–8 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
+[^art_3-2]: Aufgehoben durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 383). 
 
 ### Weitere Zuständigkeiten und Behörden
 
-### ). 10
+#### § 4[^art_4-1] <a id="art-4"></a>
 
-### 11 ).
+<sup>1</sup> Das Amt für Gemeinden ist zuständig für das Erfassen ausländischer Entscheidungen und Urkunden über den Zivilstand auf Grund von Verfügungen der Aufsichtsbehörde (Art. 2 Abs. 2a ZStV[^art_4-2]).
 
-#### § 4 [^art_4-1] <a id="art-4"></a>
-
-<sup>1</sup> Das Amt für Gemeinden ist zuständig für das Erfassen ausländischer Entscheidungen und Urkunden über den Zivilstand auf Grund von Verfügungen der Aufsichtsbehörde (Art. 2 Abs. 2a ZStV
-
-<sup>2</sup> Der Gemeinderat am Auffindungsort ist über das Auffinden eines Findelkindes zu benachrichtigen (Art. 38 Abs. 1 ZStV
+<sup>2</sup> Der Gemeinderat am Auffindungsort ist über das Auffinden eines Findelkindes zu benachrichtigen (Art. 38 Abs. 1 ZStV[^art_4-3]).
 
 [^art_4-1]: Fassung gemäss Änderung vom 10. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 186).
+[^art_4-2]: SR 211.112.2 (Zivilstandsverordnung vom 28. April 2004)
+[^art_4-3]: SR 211.112.2 (Zivilstandsverordnung vom 28. April 2004)
 
 ### 3
 
-#### § 4a <a id="art-4a"></a>
+#### § 4a[^art_4a-1] <a id="art-4a"></a>
 
 <sup>3</sup> Die Gerichte und die Verwaltungsbehörden legen fest, welches Zivilstandsamt gemäss Absatz 1a oder b für die Beurkundung zuständig ist, und teilen diesem ihr Urteil oder ihre Verfügung nach Eintritt der Rechtskraft mit.
+
+[^art_4a-1]: Eingefügt durch Änderung vom 10. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 186).
 
 ## II. Geschäftsführung
 
@@ -101,15 +100,13 @@ Veröffentlichung von Zivilstandsfällen Zivilstandsfälle werden nur auf Verlan
 
 ## III. Schlussbestimmungen
 
-### wird aufgehoben.
+### § 10 <a id="art-10"></a>
 
-#### § 10 <a id="art-10"></a>
-
-Aufhebung eines Erlasses Die Verordnung über das Zivilstandswesen vom 29. Oktober 1953[^art_10-1]
+Aufhebung eines Erlasses Die Verordnung über das Zivilstandswesen vom 29. Oktober 1953[^art_10-1] wird aufgehoben.
 
 [^art_10-1]: V XIV 910 (SRL Nr. 203)
 
-#### § 11 <a id="art-11"></a>
+### § 11 <a id="art-11"></a>
 
 4
 
@@ -127,7 +124,7 @@ Zivilstandsamtes
 | Amt Willisau | Willisau-Stadt | Alle Gemeinden des Amtes Willisau, somit: |
 |---|---|---|
 
-Alberswil, Altbüron, Altishofen, Dagmersellen, Ebersecken, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil, Hergiswil, Luthern, Menznau, Nebikon, Ohmstal, Pfaffnau, Reiden, Roggliswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell<sup>17</sup>
+Alberswil, Altbüron, Altishofen, Dagmersellen, Ebersecken, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil, Hergiswil, Luthern, Menznau, Nebikon, Pfaffnau, Reiden, Roggliswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell<sup>17</sup>
 
 | Ebikon | Ebikon | Adligenswil, Buchrain, Dierikon, Ebikon, |
 |---|---|---|
@@ -155,19 +152,21 @@ Sempachersee
 | Sursee | Sursee | Beromünster, Büron, Buttisholz, Geuensee, |
 |---|---|---|
 
-Grosswangen, Knutwil, Mauensee, Neudorf, Nottwil, Oberkirch, Pfeffikon, Rickenbach, Schenkon, Schlierbach, Sursee, Triengen<sup>20</sup>
+Grosswangen, Knutwil, Mauensee, Nottwil, Oberkirch, Rickenbach, Schenkon, Schlierbach, Sursee, Triengen<sup>20</sup>
 
-| Wolhusen | Wolhusen | Doppleschwand, Entlebuch, Escholzmatt, Flühli, |
+| Wolhusen | Wolhusen | Doppleschwand, Entlebuch, Escholzmatt- |
 |---|---|---|
 
-Hasle, Marbach, Romoos, Ruswil, Schüpfheim, Werthenstein, Wolhusen
+Marbach, Flühli, Hasle, Romoos, Ruswil, Schüpfheim, Werthenstein, Wolhusen<sup>21</sup>
 
 <sup>16</sup> <sup>Eingefügt durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 383).</sup>
 
-<sup>17</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).</sup>
+<sup>17</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup>
 
 <sup>18</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup>
 
 <sup>19</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).</sup> Der Zivilstandskreis Luzerner Seegemeinden wurde aufgehoben.
 
-<sup>20</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup>
+<sup>20</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup>
+
+<sup>21</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup>
