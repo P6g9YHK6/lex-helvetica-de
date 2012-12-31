@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [571.110](571.110%20Gesundheitsverordnung%20%28GesV%29.md) | Gesundheitsverordnung | GesV | 2004-01-01 | 2011-01-01 |
+| [571.110](571.110%20Gesundheitsverordnung%20%28GesV%29.md) | Gesundheitsverordnung | GesV | 2004-01-01 | 2013-01-01 |
 | [571.111](571.111%20Vollzugsverordnung%20zur%20Gesundheitsverordnung%20%28GesV-VV%29.md) | Vollzugsverordnung zur Gesundheitsverordnung | GesV-VV | 2004-01-01 | 2011-01-01 |
 | [571.211](571.211%20Kantonale%20Vollziehungsverordnung%20zum%20Epidemiengesetz%20und%20zum%20Tuberkulosegesetz.md) | Kantonale Vollziehungsverordnung zum Epidemiengesetz und zum Tuberkulosegesetz |  | 1984-04-27 | 1984-04-27 |
