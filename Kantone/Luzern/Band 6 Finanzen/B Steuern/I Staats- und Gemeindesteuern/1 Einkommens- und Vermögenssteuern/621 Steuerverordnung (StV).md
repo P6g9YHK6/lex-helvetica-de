@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 621 Steuerverordnung 
 
-## vom 12. Dezember 2000* (Stand 1. Januar 2011)
+## vom 12. Dezember 2000* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_1_januar_2011-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_1_januar_2011-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_1_januar_2011-3],[^vom_12_dezember_2000_stand_1_januar_2011-4] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_1_januar_2013-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_1_januar_2013-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_1_januar_2013-3],[^vom_12_dezember_2000_stand_1_januar_2013-4] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2000_stand_1_januar_2011-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_dezember_2000_stand_1_januar_2011-2]: SRL Nr. 645
-[^vom_12_dezember_2000_stand_1_januar_2011-3]: SRL Nr. 647
-[^vom_12_dezember_2000_stand_1_januar_2011-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
+[^vom_12_dezember_2000_stand_1_januar_2013-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_dezember_2000_stand_1_januar_2013-2]: SRL Nr. 645
+[^vom_12_dezember_2000_stand_1_januar_2013-3]: SRL Nr. 647
+[^vom_12_dezember_2000_stand_1_januar_2013-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
 
 ## A. Staatssteuern
 
@@ -42,11 +42,11 @@ beschliesst:
 
 Abschreibungen und Rückstellungen
 
-<sup>1</sup> Die Dienststelle Steuern des Kantons<sup>6</sup>  erlässt für einzelne Gegenstände oder ganze Gruppen von Bestandteilen des Geschäftsvermögens Richtlinien für die Bemessung der Abschreibungen, welche die erfahrungsgemässe Wertverminderung berücksichtigen. Der steuerpflichtigen Person bleibt im Einzelfall der Nachweis einer weitergehenden Wertverminderung vorbehalten.
+<sup>1</sup> Die Dienststelle Steuern des Kantons<sup>6</sup> erlässt für einzelne Gegenstände oder ganze Gruppen von Bestandteilen des Geschäftsvermögens Richtlinien für die Bemessung der Abschreibungen, welche die erfahrungsgemässe Wertverminderung berücksichtigen. Der steuerpflichtigen Person bleibt im Einzelfall der Nachweis einer weitergehenden Wertverminderung vorbehalten.
 
 <sup>2</sup> Preissteigerungen von Anlagegütern kann durch beschleunigte Abschreibung angemessen Rechnung getragen werden.
 
-<sup>3</sup> Die Dienststelle Steuern des Kantons<sup>7</sup>  erlässt Richtlinien über die Bemessung der steuerlich zulässigen Rückstellungen.
+<sup>3</sup> Die Dienststelle Steuern des Kantons<sup>7</sup> erlässt Richtlinien über die Bemessung der steuerlich zulässigen Rückstellungen.
 
 ### 3
 
@@ -80,7 +80,7 @@ Steuersatz bei wirtschaftlicher Zugehörigkeit
 
 [^art_4-1]: Fassung gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409).
 
-#### § 5 [^art_5-1] <a id="art-5"></a>
+#### § 5[^art_5-1] <a id="art-5"></a>
 
 [^art_5-1]: Aufgehoben durch Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
 
@@ -112,17 +112,18 @@ Pauschale für Liegenschaftsunterhaltskosten
 
 <sup>1</sup> Anstelle der tatsächlichen Unterhalts- und Verwaltungskosten kann die steuerpflichtige Person für Liegenschaften des Privatvermögens einen Pauschalabzug geltend machen.
 
-<sup>2</sup> Der zulässige Pauschalabzug beträgt: a. 15 Prozent des Brutto-Mietertrags oder des steuerbaren Mietwerts von Gebäuden, deren Erstellungsjahr zu Beginn der Steuerperiode nicht mehr als zehn Jahre zurückliegt, b. 25 Prozent des Brutto-Mietertrags oder des steuerbaren Mietwerts von Gebäuden, deren Erstellungsjahr zu Beginn der Steuerperiode über zehn Jahre, aber nicht mehr als 25 Jahre zurückliegt, c. ein Drittel des Brutto-Mietertrags oder des steuerbaren Mietwerts der übrigen Gebäude.
+<sup>2</sup> Der zulässige Pauschalabzug beträgt: a. 10 Prozent des Brutto-Mietertrags oder des steuerbaren Mietwerts von Gebäuden, deren Erstellungsjahr zu Beginn der Steuerperiode nicht mehr als zehn Jahre zurückliegt, b. 20 Prozent des Brutto-Mietertrags oder des steuerbaren Mietwerts der übrigen Gebäude.[^art_10-1]
 
 <sup>3</sup> Wird der Gebäudeunterhalt zum Teil von der Mieterschaft oder von Dritten getragen, ohne dass eine entsprechende Gegenleistung erbracht wird, ist der Pauschalabzug für Gebäudeunterhalt angemessen zu kürzen.
 
-<sup>4</sup> Ein Wechsel von der Pauschale zum Abzug der tatsächlichen Kosten ist zulässig, wenn nachgewiesen wird, dass der Pauschalabzug in den letzten sechs Jahren insgesamt sowie in wenigstens vier der letzten sechs Jahre die tatsächlichen Unterhalts- und Verwaltungskosten nicht deckt. Ein Wechsel vom Abzug der tatsächlichen Kosten zur Pauschale ist nicht zulässig.
+<sup>4</sup> Die steuerpflichtige Person kann in jeder Steuerperiode für jede Liegenschaft zwischen dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen.[^art_10-2]
+
+[^art_10-1]: Fassung gemäss Änderung vom 27. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 321).
+[^art_10-2]: Fassung gemäss Änderung vom 27. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 321).
 
 #### 5
 
 ##### § 11 <a id="art-11"></a>
-
-<sup>2</sup> Das Finanzdepartement berücksichtigt bei der Festlegung der Pauschalansätze die Pauschalansätze der direkten Bundessteuer.
 
 #### Krankheits- und Unfallkosten
 
@@ -138,21 +139,18 @@ Pauschale für Liegenschaftsunterhaltskosten
 
 #### Behinderungsbedingte Kosten
 
-#### entstehen, soweit sie nicht durch Dritte 13
-
 ##### § 12a[^art_12a-1] <a id="art-12a"></a>
 
-<sup>1</sup> Als behinderungsbedingte Kosten gelten Auslagen für Mehraufwendungen, die steuerpflichtigen Personen oder von ihnen unterhaltenen Personen durch Behinderungen im Sinne des Behindertengleichstellungsgesetzes getragen werden.
+<sup>1</sup> Als behinderungsbedingte Kosten gelten Auslagen für Mehraufwendungen, die steuerpflichtigen Personen oder von ihnen unterhaltenen Personen durch Behinderungen im Sinne des Behindertengleichstellungsgesetzes[^art_12a-2] entstehen, soweit sie nicht durch Dritte getragen werden.
 
 <sup>2</sup> Das Finanzdepartement erlässt Richtlinien zu den behinderungsbedingten Kosten unter Berücksichtigung der entsprechenden Vollzugsbestimmungen des Bundesrechts.
 
 [^art_12a-1]: Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+[^art_12a-2]: SR 151.3
 
 ##### § 13 <a id="art-13"></a>
 
 6
-
-Erwerbstätigkeit gilt als Erwerbseinkommen der Saldo der Gewinn- und Verlustrechnung nach Vornahme allfälliger steuerlicher Berichtigungen.
 
 <sup>2</sup> Bei der Berechnung des Abzugs sind Ersatzeinkünfte wie zum Beispiel Taggelder der Erwerbsersatzordnung, Invaliden-, Kranken-, Unfall- und Arbeitslosenversicherung dem Erwerbseinkommen gleichgestellt.
 
@@ -186,8 +184,6 @@ Erfüllen beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuu
 
 ##### § 15 <a id="art-15"></a>
 
-<sup>2</sup> Der Geschäftsabschluss kann ausnahmsweise aus sachlichen, wirtschaftlich vertretbaren Gründen verschoben werden.
-
 ### 3. Vermögenssteuer
 
 #### § 16 <a id="art-16"></a>
@@ -210,9 +206,7 @@ Schuldenabzug
 
 <sup>3</sup> Der Abzug von Schulden ist ohne Rücksicht auf deren Fälligkeit zulässig.
 
-#### 18
-
-##### § 18 <a id="art-18"></a>
+#### § 18 <a id="art-18"></a>
 
 Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit Bei Aufnahme der selbständigen Erwerbstätigkeit im letzten Quartal der Steuerperiode bemisst sich das bewegliche Geschäftsvermögen für die Steuerperiode, in der die Erwerbstätigkeit aufgenommen wird, aufgrund der Eingangsbilanz.
 
@@ -220,11 +214,15 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit Bei A
 
 [^art_18-1]: Aufgehoben durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42).
 
-### 4. Steuerberechnung
+### 4. Steuerberechnung[^4_steuerberechnung20-1]
 
-#### § 20a <a id="art-20a"></a>
+[^4_steuerberechnung20-1]: Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+
+#### § 20a[^art_20a-1] <a id="art-20a"></a>
 
 8
+
+[^art_20a-1]: Aufgehoben durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. Januar 2009 (G 2009 339).
 
 #### § 20b[^art_20b-1] <a id="art-20b"></a>
 
@@ -327,11 +325,9 @@ Steuerwertmeldungen Steuerwertmeldungen an ausserkantonale Steuerbehörden sind 
 
 ## V. Inventar
 
-### sinngemäss.
+### § 32 <a id="art-32"></a>
 
-#### § 32 <a id="art-32"></a>
-
-Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^art_32-1]
+Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^art_32-1] sinngemäss.
 
 [^art_32-1]: SR 642.113
 
@@ -341,7 +337,7 @@ Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung 
 
 12
 
-pflichtige Person das Wertschriftenverzeichnis bis zum 31. März der Veranlagungsperiode einreicht.
+<sup>2</sup> Die provisorische oder definitive Verrechnungssteuergutschrift wird ab 1. Juni der Veranlagungsperiode bis zur Fälligkeit der Abgabeforderung verzinst, wenn die steuerpflichtige Person das Wertschriftenverzeichnis bis zum 31. März der Veranlagungsperiode einreicht.
 
 <sup>3</sup> Wird das Wertschriftenverzeichnis nach dem 31. März der Veranlagungsperiode eingereicht, gilt die provisorische oder definitive Verrechnungssteuergutschrift ab Datum der Gutschrift bei der Einwohnergemeinde, frühestens ab 1. Juni der Veranlagungsperiode, als Vorauszahlung, die bis zur Fälligkeit der Abgabeforderung zu verzinsen ist.
 
@@ -369,7 +365,7 @@ Soweit der definitive Rechnungsbetrag bei Fälligkeit der Abgabeforderung oder 3
 
 #### § 37 <a id="art-37"></a>
 
-tragenen Partner, kann die Bezugsbehörde diesen auf das Kontokorrent des überlebenden Ehegatten oder des überlebenden eingetragenen Partners übertragen.[^art_37-1]
+<sup>3</sup> Ergibt eine aufgrund des Todes eines Ehegatten oder eines eingetragenen Partners erstellte Schlussrechnung einen Saldo zugunsten der Ehegatten oder zugunsten der eingetragenen Partner, kann die Bezugsbehörde diesen auf das Kontokorrent des überlebenden Ehegatten oder des überlebenden eingetragenen Partners übertragen.[^art_37-1]
 
 [^art_37-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
@@ -485,49 +481,39 @@ Eröffnung
 
 ## I. Aufhebung und Änderung von Erlassen
 
-### , 36
+### § 52 <a id="art-52"></a>
 
-### 39 .
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986[^art_52-1], b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990[^art_52-2], c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992[^art_52-3], d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975[^art_52-4], e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961[^art_52-5], f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
 
-#### § 52 <a id="art-52"></a>
+- 9. September 1986[^art_52-6],
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986[^art_52-1] , b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990 ,
-
-<sup>34</sup>
-
-c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom ,
-
-- 22. September 1992 [^art_52-2]
-
-d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975 e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961 ,
-
-<sup>37</sup>
-
-f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
-
-- 9. September 1986 [^art_52-3] ,
-
-g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953
+g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953[^art_52-7].
 
 [^art_52-1]: G 1986 161 (SRL Nr. 620a)
-[^art_52-2]: G 1992 298 (SRL Nr. 620c)
-[^art_52-3]: G 1986 154 (SRL Nr. 647a)
+[^art_52-2]: G 1990 508 (SRL Nr. 620b)
+[^art_52-3]: G 1992 298 (SRL Nr. 620c)
+[^art_52-4]: G 1975 58 (SRL Nr. 621)
+[^art_52-5]: V XVI 140 (SRL Nr. 623)
+[^art_52-6]: G 1986 154 (SRL Nr. 647a)
+[^art_52-7]: V XIV 900 (SRL Nr. 661)
 
-### 46 , , 47 48 , 49 .
-
-#### § 53 <a id="art-53"></a>
+### § 53 <a id="art-53"></a>
 
 18
 
-e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994[^art_53-1] , f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995 g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996 i. Sozialhilfeverordnung vom 13. Juli 1990
+e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994[^art_53-1], f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995[^art_53-2], g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995[^art_53-3], h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996[^art_53-4], i. Sozialhilfeverordnung vom 13. Juli 1990[^art_53-5].
 
 [^art_53-1]: SRL Nr. 665
+[^art_53-2]: SRL Nr. 688
+[^art_53-3]: SRL Nr. 866a
+[^art_53-4]: SRL Nr. 875
+[^art_53-5]: SRL Nr. 892a
 
-## ...
+## ...[^52-1]
 
-<sup>50</sup>
+[^52-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
 
-### § 54 [^art_54-1] <a id="art-54"></a>
+### § 54[^art_54-1] <a id="art-54"></a>
 
 [^art_54-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
 
