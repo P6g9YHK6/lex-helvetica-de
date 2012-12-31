@@ -3,7 +3,7 @@ canton: "LU"
 nr: "803"
 title: "Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen"
 link: "https://srl.lu.ch/app/de/texts_of_law/803"
-version_date: "2011-02-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2008-06-10"
 in_force_since: "2008-08-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 803 Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen 
 
-## vom 10. Juni 2008 * (Stand 1. Februar 2011)
+## vom 10. Juni 2008* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 51 Absatz 5 und 52 Absatz 4 des Gesundheitsgesetzes vom 13. September 2005[^vom_10_juni_2008_stand_1_februar_2011-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 51 Absatz 5 und 52 Absatz 4 des Gesundheitsgesetzes vom 13. September 2005[^vom_10_juni_2008_stand_1_januar_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_10_juni_2008_stand_1_februar_2011-1]: SRL Nr. 800
+[^vom_10_juni_2008_stand_1_januar_2013-1]: SRL Nr. 800
 
 ## I. Allgemeine Bestimmungen
 
@@ -70,7 +70,7 @@ beschliesst:
 
 ### § 7 Grundsätze <a id="art-7"></a>
 
-<sup>1</sup> Als Schulärztinnen und -ärzte sowie als Schulzahnärztinnen und -zahnärzte können nur Personen tätig sein, welche im Besitz einer Berufsausübungsbewilligung nach § 16 des Gesundheitsgesetzes vom 13. September 2005[^art_7-1]  sind.
+<sup>1</sup> Als Schulärztinnen und -ärzte sowie als Schulzahnärztinnen und -zahnärzte können nur Personen tätig sein, welche im Besitz einer Berufsausübungsbewilligung nach § 16 des Gesundheitsgesetzes vom 13. September 2005[^art_7-1] sind.
 
 <sup>2</sup> Für die Anstellung der Schulärztinnen und -ärzte sowie der Schulzahnärztinnen und -zahnärzte an den Kantonsschulen und an den kantonalen Sonderschulen und Sonderschulheimen sind die Schulleitungen zuständig. Bei den Privatschulen sind die Schulträger zuständig.
 
@@ -94,7 +94,7 @@ beschliesst:
 
 <sup>2</sup> Die Schulärztinnen und -ärzte a. untersuchen gemäss den Vorgaben von § 16 alle Lernenden, sofern diese nicht den Nachweis erbringen, dass sie sich innerhalb der vergangenen 12 Monate durch ihren 4
 
-privaten Arzt oder ihre private Ärztin haben untersuchen lassen; das Nähere regelt die Dienststelle Gesundheit[^art_10-1]  durch Weisungen, b. führen Einzeluntersuchungen durch, wenn Lehrpersonen, gestützt auf ihre Beobachtungen und im Einverständnis mit den Erziehungsberechtigten beziehungsweise den Lernenden, diese beantragen, c. stehen den Lernenden für eine erste Beratung zur Verfügung, d. beraten in Absprache mit den Hausärztinnen und -ärzten Erziehungsberechtigte und Lehrpersonen von Kindern, die in ihrer Gesundheit gefährdet sind, e. führen nach Anordnung der zuständigen Behörde Schutzimpfungen und andere vorbeugende Massnahmen durch, f. sensibilisieren und beraten Lehrpersonen, Schulleitungen, Schulbehörden und Erziehungsberechtigte in Fragen der Gesundheitserziehung, der Gesundheitsförderung und der Prävention in den Bereichen Sexualität, Sucht, Körperhaltung, Schulhaushygiene, Schulmobiliar und Sportunterricht, g. arbeiten mit den Schulleitungen, den Schuldiensten und den Lehrpersonen zusammen und wirken nach Bedarf am Unterricht und an der Aus- und Weiterbildung der Lehrpersonen mit, h. beurteilen Gesuche um Befreiung vom Sportunterricht für mehr als 3 Monate, i. erstellen am Ende des Schuljahres einen Jahresbericht zuhanden der Dienststelle Gesundheit nach deren Weisung, j. nehmen weitere Aufgaben nach dieser Verordnung und nach den Weisungen der Dienststelle Gesundheit wahr.
+privaten Arzt oder ihre private Ärztin haben untersuchen lassen; das Nähere regelt die Dienststelle Gesundheit[^art_10-1] durch Weisungen, b. führen Einzeluntersuchungen durch, wenn Lehrpersonen, gestützt auf ihre Beobachtungen und im Einverständnis mit den Erziehungsberechtigten beziehungsweise den Lernenden, diese beantragen, c. stehen den Lernenden für eine erste Beratung zur Verfügung, d. beraten in Absprache mit den Hausärztinnen und -ärzten Erziehungsberechtigte und Lehrpersonen von Kindern, die in ihrer Gesundheit gefährdet sind, e. führen nach Anordnung der zuständigen Behörde Schutzimpfungen und andere vorbeugende Massnahmen durch, f. sensibilisieren und beraten Lehrpersonen, Schulleitungen, Schulbehörden und Erziehungsberechtigte in Fragen der Gesundheitserziehung, der Gesundheitsförderung und der Prävention in den Bereichen Sexualität, Sucht, Körperhaltung, Schulhaushygiene, Schulmobiliar und Sportunterricht, g. arbeiten mit den Schulleitungen, den Schuldiensten und den Lehrpersonen zusammen und wirken nach Bedarf am Unterricht und an der Aus- und Weiterbildung der Lehrpersonen mit, h. beurteilen Gesuche um Befreiung vom Sportunterricht für mehr als 3 Monate, i. erstellen am Ende des Schuljahres einen Jahresbericht zuhanden der Dienststelle Gesundheit nach deren Weisung, j. nehmen weitere Aufgaben nach dieser Verordnung und nach den Weisungen der Dienststelle Gesundheit wahr.
 
 [^art_10-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 10, 15 und 18 die Bezeichnung «Kantonsarzt oder Kantonsärztin» durch «Dienststelle Gesundheit» ersetzt. 
 
@@ -102,7 +102,7 @@ privaten Arzt oder ihre private Ärztin haben untersuchen lassen; das Nähere re
 
 <sup>1</sup> Die Schulzahnärztinnen und -zahnärzte haben einen Einführungskurs zu besuchen und sich fortzubilden.
 
-<sup>2</sup> Die Schulzahnärztinnen und -zahnärzte a. untersuchen jährlich einmal während der obligatorischen Schulzeit alle Lernenden, sofern diese nicht den Nachweis erbringen, dass sie sich innerhalb der vergangenen 12 Monate durch ihren privaten Zahnarzt oder ihre private Zahnärztin haben untersuchen lassen, b. unterstützen bei Bedarf die Schulzahnpflegeinstruktorinnen und -instruktoren, c. arbeiten mit den Schulleitungen, den Schuldiensten und den Lehrpersonen zusammen und wirken bei Bedarf am Unterricht und an der Aus- und Weiterbildung der Lehrpersonen mit, d. erstellen am Ende des Schuljahres einen Jahresbericht zuhanden der Dienststelle Gesundheit[^art_11-1]  nach deren Weisung, 5
+<sup>2</sup> Die Schulzahnärztinnen und -zahnärzte a. untersuchen jährlich einmal während der obligatorischen Schulzeit alle Lernenden, sofern diese nicht den Nachweis erbringen, dass sie sich innerhalb der vergangenen 12 Monate durch ihren privaten Zahnarzt oder ihre private Zahnärztin haben untersuchen lassen, b. unterstützen bei Bedarf die Schulzahnpflegeinstruktorinnen und -instruktoren, c. arbeiten mit den Schulleitungen, den Schuldiensten und den Lehrpersonen zusammen und wirken bei Bedarf am Unterricht und an der Aus- und Weiterbildung der Lehrpersonen mit, d. erstellen am Ende des Schuljahres einen Jahresbericht zuhanden der Dienststelle Gesundheit[^art_11-1] nach deren Weisung, 5
 
 e. nehmen weitere Aufgaben nach dieser Verordnung und nach den Weisungen der Dienststelle Gesundheit wahr.
 
@@ -142,7 +142,7 @@ Aufgaben der Schulen Die Schulleitungen und die Lehrpersonen arbeiten mit den Sc
 
 <sup>1</sup> Alle Lernenden werden erstmals im Kindergarten, spätestens aber in der 1. Klasse untersucht. Weitere Untersuchungen werden im 4. und im 8. Schuljahr durchgeführt. An den Sonderschulen und in den Sonderschulheimen sind die besonderen Bedürfnisse der behinderten Lernenden angemessen zu berücksichtigen.
 
-<sup>2</sup> Machen die Lehrpersonen bei einzelnen Kindern Wahrnehmungen, die auf eine gesundheitliche Störung oder Fehlentwicklung schliessen lassen, überweisen sie diese Kinder im Einverständnis mit den Erziehungsberechtigten beziehungsweise dem Kind dem Schularzt oder der Schulärztin oder nach den Bestimmungen der Verordnung über die Schuldienste vom 21. Dezember 1999[^art_16-1]  den Fachpersonen der Schuldienste.
+<sup>2</sup> Machen die Lehrpersonen bei einzelnen Kindern Wahrnehmungen, die auf eine gesundheitliche Störung oder Fehlentwicklung schliessen lassen, überweisen sie diese Kinder im Einverständnis mit den Erziehungsberechtigten beziehungsweise dem Kind dem Schularzt oder der Schulärztin oder nach den Bestimmungen der Verordnung über die Schuldienste vom 21. Dezember 1999[^art_16-1] den Fachpersonen der Schuldienste.
 
 <sup>3</sup> Im Übrigen orientiert die Schulleitung über die Möglichkeit einer individuellen Beratung durch den Schularzt oder die Schulärztin.
 
@@ -152,9 +152,11 @@ Aufgaben der Schulen Die Schulleitungen und die Lehrpersonen arbeiten mit den Sc
 
 <sup>1</sup> Die Behandlung der Lernenden ist nicht Aufgabe der Schulärztinnen und -ärzte. Vorbehalten bleibt § 10 Absatz 2e. Die Wahl des behandelnden Arztes oder der behandelnden Ärztin ist Sache der Erziehungsberechtigten beziehungsweise der Lernenden.
 
-<sup>2</sup> Erweist sich gestützt auf die schulärztliche Untersuchung eine weitergehende Abklärung oder Behandlung als notwendig, nimmt der Schularzt oder die Schulärztin mit den Erziehungsberechtigten beziehungsweise dem oder der Lernenden Kontakt auf. Er oder sie gibt ihnen eine Empfehlung ab.
+<sup>2</sup> Erweist sich gestützt auf die schulärztliche Untersuchung eine weitergehende Abklärung oder Behandlung als notwendig, nimmt der Schularzt oder die Schulärztin mit den Erziehungsberechtigten beziehungsweise dem oder der Lernenden Kontakt auf. Er oder sie gibt ihnen eine Empfehlung ab. 7
 
-<sup>3</sup> Stellt der Schularzt oder die Schulärztin fest, dass die Erziehungsberechtigten beziehungsweise der oder die Lernende der Empfehlung trotz Gefährdung der eigenen Gesundheit oder der Gesundheit Dritter keine Folge leisten, benachrichtigt er oder sie nach Rücksprache mit dem Hausarzt oder der Hausärztin die Vormundschaftsbehörde und beantragt die notwendigen Massnahmen. 7
+<sup>3</sup> Stellt der Schularzt oder die Schulärztin fest, dass die Erziehungsberechtigten beziehungsweise der oder die Lernende der Empfehlung trotz Gefährdung der eigenen Gesundheit oder der Gesundheit Dritter keine Folge leisten, benachrichtigt er oder sie nach Rücksprache mit dem Hausarzt oder der Hausärztin die Kindes- und Erwachsenenschutzbehörde und beantragt die notwendigen Massnahmen.[^art_17-1]
+
+[^art_17-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
 ### § 18 Entschädigung <a id="art-18"></a>
 
@@ -174,13 +176,13 @@ Aufgaben der Schulen Die Schulleitungen und die Lehrpersonen arbeiten mit den Sc
 
 <sup>3</sup> Die Kosten für angeordnete Massnahmen sind durch die Erziehungsberechtigten der Lernenden zu tragen. Vorbehalten bleiben besondere Vereinbarungen.
 
-<sup>4</sup> Die übrigen Kosten sind durch die jeweiligen Auftraggeber zu tragen.
+<sup>4</sup> Die übrigen Kosten sind durch die jeweiligen Auftraggeber zu tragen. 8
 
 ## IV. Schulzahnärztlicher Untersuch und Prophylaxe
 
 ### § 20 Schulzahnärztliche Gesundheitskarte <a id="art-20"></a>
 
-<sup>1</sup> Für alle Lernenden legen die Schulen nach den Weisungen der Dienststelle Gesundheit eine schulzahnärztliche Gesundheitskarte an. Darin tragen die Schulzahnärztinnen und -zahnärzte die Untersuchungsbefunde und allfällige selber durchgeführte Behandlungen ein. 8
+<sup>1</sup> Für alle Lernenden legen die Schulen nach den Weisungen der Dienststelle Gesundheit eine schulzahnärztliche Gesundheitskarte an. Darin tragen die Schulzahnärztinnen und -zahnärzte die Untersuchungsbefunde und allfällige selber durchgeführte Behandlungen ein.
 
 <sup>2</sup> Beim Übertritt in eine andere Schule übergibt der Schulzahnarzt oder die Schulzahnärztin die schulzahnärztliche Gesundheitskarte dem neu zuständigen Schulzahnarzt oder der neu zuständigen Schulzahnärztin.
 
@@ -200,7 +202,7 @@ Untersuch Alle Lernenden werden ab dem Kindergarten, spätestens aber ab der 1. 
 
 <sup>4</sup> Die Schulzahnpflegeinstruktorinnen und -instruktoren werden pro Lektion pauschal mit 45 Franken entschädigt (inkl. Vorbereitung der Lektion, Wegentschädigung und ähnliche Spesen).[^art_22-1]
 
-<sup>5</sup> Die Abrechnung für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a, 12 Absatz 2 und 21 ist der zuständigen Schule einzureichen. Diese stellen die Leistungen der jeweiligen Wohnsitzgemeinde der Lernenden in Rechnung. Die Kosten für die Behandlung sind den Erziehungsberechtigten direkt in Rechnung zu stellen.
+<sup>5</sup> Die Abrechnung für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a, 12 Absatz 2 und 21 ist der zuständigen Schule einzureichen. Diese stellen die Leistungen der jeweiligen Wohnsitzgemeinde der Lernenden in Rechnung. Die Kosten für die Behandlung sind den Erziehungsberechtigten direkt in Rechnung zu stellen. 9
 
 [^art_22-1]: Fassung gemäss Änderung vom 5. September 2008, in Kraft seit dem 1. August 2008 (G 2008 365).
 
@@ -208,7 +210,7 @@ Untersuch Alle Lernenden werden ab dem Kindergarten, spätestens aber ab der 1. 
 
 <sup>1</sup> Die Behandlungskosten sind durch die Erziehungsberechtigten zu tragen.
 
-<sup>2</sup> Bei den Kantonsschulen, den kantonalen Sonderschulen und Sonderschulheimen sowie den Privatschulen sind die Kosten für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a und 21 durch die Wohnortgemeinde der Lernenden zu tragen. 9
+<sup>2</sup> Bei den Kantonsschulen, den kantonalen Sonderschulen und Sonderschulheimen sowie den Privatschulen sind die Kosten für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a und 21 durch die Wohnortgemeinde der Lernenden zu tragen.
 
 <sup>3</sup> Die Kosten für Leistungen nach § 11 Absatz 2c sind durch die Schule zu tragen.
 
@@ -218,7 +220,7 @@ Untersuch Alle Lernenden werden ab dem Kindergarten, spätestens aber ab der 1. 
 
 ### § 24 <a id="art-24"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über den schulärztlichen Dienst und über die Gesundheitserziehung an den Schulen vom 17. August 1993[^art_24-1] , b. Vollziehungsverordnung zum Gesetz über die Schulzahnpflege vom 14. Februar 1947[^art_24-2] , c. Tarif für die Zahnbehandlung der Schüler durch die Schulzahnärzte vom 30. August 1994[^art_24-3] .
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über den schulärztlichen Dienst und über die Gesundheitserziehung an den Schulen vom 17. August 1993[^art_24-1], b. Vollziehungsverordnung zum Gesetz über die Schulzahnpflege vom 14. Februar 1947[^art_24-2], c. Tarif für die Zahnbehandlung der Schüler durch die Schulzahnärzte vom 30. August 1994[^art_24-3].
 
 [^art_24-1]: G 1993 313 (SRL Nr. 545)
 [^art_24-2]: V XIV 24 (SRL Nr. 547)
