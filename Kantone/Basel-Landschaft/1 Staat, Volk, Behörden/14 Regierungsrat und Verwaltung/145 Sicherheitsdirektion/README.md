@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [145.11](145.11%20Dienstordnung%20der%20Sicherheitsdirektion%20%28Do%20SID%29.md) | Dienstordnung der Sicherheitsdirektion | Do SID | 2003-01-01 | 2012-01-01 |
+| [145.11](145.11%20Dienstordnung%20der%20Sicherheitsdirektion%20%28Do%20SID%29.md) | Dienstordnung der Sicherheitsdirektion | Do SID | 2003-01-01 | 2013-01-01 |
 | [145.12](145.12%20Dienstordnung%20des%20Generalsekretariats%20der%20Sicherheitsdirektion.md) | Dienstordnung des Generalsekretariats der Sicherheitsdirektion |  | 2003-09-01 | 2012-10-01 |
 | [145.14](145.14%20Verordnung%20%C3%BCber%20Organisation%20und%20Aus%C3%BCbung%20der%20Schutzaufsicht.md) | Verordnung über Organisation und Ausübung der Schutzaufsicht |  | 1988-07-01 | 1988-07-01 |
 | [145.15](145.15%20Dienstordnung%20des%20Rechtsdienstes%20des%20Regierungsrates.md) | Dienstordnung des Rechtsdienstes des Regierungsrates |  | 2003-10-01 | 2003-10-01 |
