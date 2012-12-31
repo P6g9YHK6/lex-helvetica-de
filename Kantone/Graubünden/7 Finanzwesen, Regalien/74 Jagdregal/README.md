@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [740.000](740.000%20Kantonales%20Jagdgesetz%20%28KJG%29.md) | Kantonales Jagdgesetz | KJG | 2006-06-01 | 2011-06-01 ([GR 2011-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2410/pdf_file)) |
+| [740.000](740.000%20Kantonales%20Jagdgesetz%20%28KJG%29.md) | Kantonales Jagdgesetz | KJG | 2006-06-01 | 2013-01-01 ([GR 2012-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2677/pdf_file)) |
 | [740.010](740.010%20Kantonale%20Jagdverordnung%20%28KJV%29.md) | Kantonale Jagdverordnung | KJV | 2003-12-01 | 2007-01-01 ([GR 2006-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1294/pdf_file)) |
 | [740.020](740.020%20Regierungsr%C3%A4tliche%20Jagdverordnung%20%28RJV%29.md) | Regierungsrätliche Jagdverordnung | RJV | 2005-01-01 | 2011-08-01 ([GR 2011-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2446/pdf_file)) |
 | [740.030](740.030%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20bei%20Jagdrechts%C3%BCbertretungen%20%28OBVJ%29.md) | Verordnung über die Erhebung von Ordnungsbussen bei Jagdrechtsübertretungen | OBVJ | 2004-09-01 | 2011-01-01 ([GR 2010-054](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2299/pdf_file)) |
