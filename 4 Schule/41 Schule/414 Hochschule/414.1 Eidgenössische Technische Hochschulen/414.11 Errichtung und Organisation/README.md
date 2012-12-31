@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,3 @@
 | [414.110.372.1](414.110.372.1%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Organisationsverordnung%20ETHL%29.md) | Verordnung vom 1. März 2004 über die Organisation der Eidgenössischen Technischen Hochschule Lausanne (Organisationsverordnung ETHL) |  | 2004-10-01 | 2004-10-01 ([AS 2005 4723](https://fedlex.data.admin.ch/eli/oc/2005/624)) |
 | [414.110.373.1](414.110.373.1%20Verordnung%20%C3%BCber%20die%20Habilitation%20an%20der%20Eidgen%C3%B6ssischen%E2%80%A6%20%28Habilitationsverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung vom 2. Juni 2004 über die Habilitation an der Eidgenössischen Technischen Hochschule Zürich (Habilitationsverordnung ETH Zürich) |  | 2004-07-01 | 2008-08-01 ([AS 2008 4503](https://fedlex.data.admin.ch/eli/oc/2008/632)) |
 | [414.110.422.3](414.110.422.3%20Verordnung%20%C3%BCber%20die%20Zulassung%20zur%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne.md) | Verordnung vom 8. Mai 1995 über die Zulassung zur Eidgenössischen Technischen Hochschule Lausanne |  | 1995-10-01 | 2012-08-01 ([AS 2012 3777](https://fedlex.data.admin.ch/eli/oc/2012/433)) |
-| [414.119](414.119%20Verordnung%20%C3%BCber%20das%20Immobilienmanagement%20im%20Bereich%E2%80%A6%20%28Immobilienverordnung%20ETH-Bereich%29.md) | Verordnung vom 18. März 1999 über das Immobilienmanagement im Bereich der Eidgenössischen Technischen Hochschulen (Immobilienverordnung ETH-Bereich) |  | 1999-01-01 | 1999-01-01 ([AS 1999 2161](https://fedlex.data.admin.ch/eli/oc/1999/337)) |
