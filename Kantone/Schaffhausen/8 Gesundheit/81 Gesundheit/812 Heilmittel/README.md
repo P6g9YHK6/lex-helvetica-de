@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [812.112](812.112%20Verordnung%20%C3%BCber%20Heilversuche%20und%20wissenschaftliche%20Versuche%20am%20Menschen.md) | Verordnung über Heilversuche und wissenschaftliche Versuche am Menschen |  | 2003-01-01 | 2003-01-01 |
 | [812.113](812.113%20Verwaltungsvereinbarung%20betreffend%20%C3%9Cbernahme%20der%20ethisch-medizinischen%20Begutachtungen%E2%80%A6.md) | Verwaltungsvereinbarung betreffend Übernahme der ethisch-medizinischen Begutachtungen humanmedizinischer Forschungsprojekte zwischen dem Kanton Zürich, vertreten durch die Gesundheitsdirektion und dem Kanton Schaffhausen, vertreten durch den Regierungsrat |  | 2003-01-01 | 2003-01-01 |
 | [812.201](812.201%20Verordnung%20%C3%BCber%20den%20Verkehr%20mit%20Heilmitteln%20%28Heilmittelverordnung%2C%20HMV%29.md) | Verordnung über den Verkehr mit Heilmitteln | Heilmittelverordnung, HMV | 2006-02-01 | 2008-05-01 |
 | [812.202](812.202%20Richtlinien%20der%20Sanit%C3%A4tsdirektion%20f%C3%BCr%20die%20Einrichtung%20und%20Ausstattung%20der%20%C3%B6ffentlichen%20Apotheken%E2%80%A6.md) | Richtlinien der Sanitätsdirektion für die Einrichtung und Ausstattung der öffentlichen Apotheken sowie die Abgabe von Medikamenten |  | 1983-11-01 | 1983-11-01 |
