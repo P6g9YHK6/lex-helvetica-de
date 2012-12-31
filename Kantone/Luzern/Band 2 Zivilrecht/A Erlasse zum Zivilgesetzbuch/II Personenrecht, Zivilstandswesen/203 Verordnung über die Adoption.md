@@ -3,7 +3,7 @@ canton: "LU"
 nr: "203"
 title: "Verordnung über die Adoption"
 link: "https://srl.lu.ch/app/de/texts_of_law/203"
-version_date: "2004-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2014-03-18"
 in_force_since: "2004-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 203 Verordnung über die Adoption 
 
-## vom 25. September 2001* (Stand 1. Januar 2004)
+## vom 25. September 2001* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 8 Absatz 3 und 98 Absatz 2c des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 [^vom_25_september_2001_stand_1_januar_200-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf die §§ 8 Absatz 3 und 98 Absatz 2c des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 [^vom_25_september_2001_stand_1_januar_201-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_25_september_2001_stand_1_januar_200-1]: SRL Nr. 200
+[^vom_25_september_2001_stand_1_januar_201-1]: SRL Nr. 200
 
 ## I. Adoption
 
@@ -31,17 +31,13 @@ beschliesst:
 [^art_1-1]: Fassung gemäss Änderung vom 2. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 377).
 [^art_1-2]: SR 210
 
-### § 2 Abklärung des Sachverhalts <a id="art-2"></a>
+### § 2[^art_2-1] Abklärung des Sachverhalts <a id="art-2"></a>
 
-<sup>1</sup> Die Regierungsstatthalterin oder der Regierungsstatthalter zieht für die Abklärungen die Vormundschaftsbehörde am Wohnsitz der gesuchstellenden Personen oder geeignete Fachpersonen bei.[^art_2-1]
+<sup>1</sup> Die Regierungsstatthalterin oder der Regierungsstatthalter zieht für die Abklärungen die Gemeinde, in welcher die gesuchstellenden Personen Wohnsitz haben, oder geeignete Fachpersonen bei. 2
 
-<sup>2</sup> Die Vormundschaftsbehörde erstattet über das Ergebnis der Abklärungen Bericht und stellt einen Antrag zuhanden der Regierungsstatthalterin oder des Regierungsstatthalters. 2
+<sup>2</sup> Die Gemeinde erstattet über das Ergebnis der Abklärungen Bericht und stellt einen Antrag zuhanden der Regierungsstatthalterin oder des Regierungsstatthalters. Sie wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
 
-Sie wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
-
-<sup>3</sup> Der Gemeinderat kann die Aufgaben der Vormundschaftsbehörde einer Dienststelle der Gemeindeverwaltung übertragen.
-
-[^art_2-1]: Fassung gemäss Änderung vom 2. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 377).
+[^art_2-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
 ## II. Schlussbestimmungen
 
