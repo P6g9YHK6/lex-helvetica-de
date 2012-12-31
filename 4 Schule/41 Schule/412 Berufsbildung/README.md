@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 197](https://img.shields.io/badge/Erlasse-197-A3261F)
+![Erlasse: 198](https://img.shields.io/badge/Erlasse-198-A3261F)
 
 ## Erlasse
 
@@ -195,6 +195,7 @@
 | [412.101.221.85](412.101.221.85%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 5. September 2012 über die berufliche Grundbildung Lebensmitteltechnologin/Lebensmitteltechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2013-01-01 | 2013-01-01 ([AS 2012 6277](https://fedlex.data.admin.ch/eli/oc/2012/741)) |
 | [412.101.221.86](412.101.221.86%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 30. August 2012 über die berufliche Grundbildung Systemgastronomiefachfrau/Systemgastronomiefachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2013-01-01 | 2013-01-01 ([AS 2012 6477](https://fedlex.data.admin.ch/eli/oc/2012/775)) |
 | [412.101.221.87](412.101.221.87%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Forstpraktikerin-Forstpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 15. Oktober 2012 über die berufliche Grundbildung Forstpraktikerin/Forstpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2013-01-01 | 2013-01-01 ([AS 2012 6771](https://fedlex.data.admin.ch/eli/oc/2012/816)) |
+| [412.101.221.88](412.101.221.88%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Lackierassistentin-Lackierassistent%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 24. Oktober 2012 über die berufliche Grundbildung Lackierassistentin/Lackierassistent mit eidgenössischem Berufsattest (EBA) |  | 2013-01-01 | 2013-01-01 ([AS 2012 6979](https://fedlex.data.admin.ch/eli/oc/2012/850)) |
 | [412.101.221.90](412.101.221.90%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Mikromechanikerin-Mikromechaniker%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 13. November 2012 über die berufliche Grundbildung Mikromechanikerin/Mikromechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2013-01-01 | 2013-01-01 ([AS 2012 6773](https://fedlex.data.admin.ch/eli/oc/2012/817)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
