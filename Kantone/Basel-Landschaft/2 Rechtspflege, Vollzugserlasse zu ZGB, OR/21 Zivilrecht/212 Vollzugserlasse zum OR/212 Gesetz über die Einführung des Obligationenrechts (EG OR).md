@@ -4,7 +4,7 @@ nr: "212"
 title: "Gesetz über die Einführung des Obligationenrechts"
 short: "EG OR"
 link: "https://bl.clex.ch/app/de/texts_of_law/212"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2002-10-17"
 in_force_since: "2003-04-01"
@@ -69,9 +69,7 @@ Die Gemeinden können Holzversteigerungen durchführen.
 
 ### § 6 Aufgaben der Bezirksschreiberei <a id="art-6"></a>
 
-Der Bezirksschreiberei obliegen bei der öffentlichen Grundstückversteigerung folgende Aufgaben:
-
-a. Einholung von Bescheinigungen über die auf den Grundstücken haftenden Pfandrechte und anderen dinglichen Rechte;
+Der Bezirksschreiberei obliegen bei der öffentlichen Grundstückversteigerung folgende Aufgaben: a. Einholung von Bescheinigungen über die auf den Grundstücken haftenden Pfandrechte und anderen dinglichen Rechte;
 
 b. Aufstellen der Versteigerungsbedingungen im Einvernehmen mit dem Verkäufer oder der Verkäuferin;
 
@@ -91,11 +89,13 @@ i. Anmeldung des Eigentumswechsels beim Grundbuchamt.
 
 ### § 7 Bekanntgabe der Grundstückversteigerung <a id="art-7"></a>
 
-Die öffentliche Grundstückversteigerung soll rechtzeitig, mindestens 30 Tage vor der Versteigerung im Amtsblatt oder auf andere angemessene Weise bekannt gegeben werden. 3
+Die öffentliche Grundstückversteigerung soll rechtzeitig, mindestens 30 Tage vor der Versteigerung im Amtsblatt oder auf andere angemessene Weise bekannt gegeben werden.
 
 ### § 8 Grundstückversteigerungsverfahren <a id="art-8"></a>
 
-<sup>1</sup> Die Versteigerungsbedingungen und ein Verzeichnis der auf dem Grundstück haftenden Lasten und Rechte liegen ab Publikation der Versteigerung bei der zuständigen Bezirksschreiberei zur Einsichtsnahme auf.
+<sup>1</sup> Die Versteigerungsbedingungen und ein Verzeichnis der auf dem Grundstück 3
+
+haftenden Lasten und Rechte liegen ab Publikation der Versteigerung bei der zuständigen Bezirksschreiberei zur Einsichtsnahme auf.
 
 <sup>2</sup> Der Zuschlag erfolgt nach dreimaligem Aufruf an die Person, welche das höchste Angebot gemacht hat.
 
@@ -103,9 +103,7 @@ Die öffentliche Grundstückversteigerung soll rechtzeitig, mindestens 30 Tage v
 
 ### § 9 Grundstückversteigerungsprotokoll <a id="art-9"></a>
 
-<sup>1</sup> Über jede Grundstückversteigerung ist ein Protokoll anzufertigen, das folgendes enthält:
-
-a. Name des Verkäufers oder der Verkäuferin;
+<sup>1</sup> Über jede Grundstückversteigerung ist ein Protokoll anzufertigen, das folgendes enthält: a. Name des Verkäufers oder der Verkäuferin;
 
 b. Name des Käufers oder der Käuferin;
 
@@ -117,11 +115,13 @@ e. Kaufpreis;
 
 f. Versteigerungsbedingungen.
 
-<sup>2</sup> Bei der Versteigerung von Grundstücken bevormundeter Personen ist im Protokoll auch die Genehmigung des Zuschlags durch die Vormundschaftsbehörde zu vermerken.
+<sup>2</sup> Bei der Versteigerung von Grundstücken, welche die Zustimmung der Kindes- und Erwachsenenschutzbehörde erfordert, ist im Protokoll auch die Genehmigung des Zuschlags durch die Kindes- und Erwachsenenschutzbehörde zu vermerken.[^art_9-1]
 
 <sup>3</sup> Das Protokoll ist von der Leitung der Versteigerung, von der protokollführenden Person und vom Erwerber oder von der Erwerberin zu unterzeichnen.
 
 <sup>4</sup> Das Original des Protokolls ist dem Grundbuchamt zur grundbuchlichen Nachführung einzureichen. Der Verkäufer oder die Verkäuferin sowie der Erwerber oder die Erwerberin erhalten je eine Kopie des Protokolls.
+
+[^art_9-1]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
 
 ## C. Weitere Bestimmungen
 
@@ -185,18 +185,23 @@ Die Eintragungen im Handelsregister sind im Amtsblatt oder auf andere angemessen
 
 <sup>1</sup> Für Verrichtungen und Verfügungen der Verwaltungsbehörden, wie sie im Obligationenrecht und in diesem Gesetz vorgesehen sind, können Gebühren bis zu 10'000 Franken erhoben werden.
 
-<sup>2</sup> [^art_18-1] Der Regierungsrat erlässt einen Gebührentarif .
+<sup>2</sup> Der Regierungsrat erlässt einen Gebührentarif .
 
-<sup>3</sup> …[^art_18-2]
+<sup>1</sup>
 
-[^art_18-1]: SGS 211.71
-[^art_18-2]: Aufgehoben am 12. März 2009 (GS 37.104), mit Wirkung ab 1. Januar 2011.
+<sup>3</sup> …[^art_18-1]
+
+[^art_18-1]: Aufgehoben am 12. März 2009 (GS 37.104), mit Wirkung ab 1. Januar 2011.
 
 ## D. Schlussbestimmungen
 
 ### § 19 Aufhebung bisherigen Rechts <a id="art-19"></a>
 
-<sup>3</sup> Das Gesetz vom 19. November 1981 über die Einführung des Obligationenrechts (EG OR) wird aufgehoben.
+Das Gesetz vom 19. November 1981 über die Einführung des Obligationen-
+
+<sup>3</sup>
+
+rechts (EG OR) wird aufgehoben.
 
 ### § 20 Änderung des Gesetzes über die Einführung des Zivilgesetzbuches <a id="art-20"></a>
 
@@ -231,8 +236,11 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 08.03.2012 | 37.893 | 01.01.2013 | wg. Kindesschutz; EG ZGB |
 | 23.09.2010 | 37.256 | 01.01.2011 | mit EG ZPO |
 | 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
+
+<sup>1</sup> SGS 211.71
 
 <sup>3</sup> GS 28.87, SGS 212
 

@@ -4,47 +4,24 @@ nr: "110"
 title: "Bürgerrechtsgesetz"
 short: "BüG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/110"
-version_date: "2008-07-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2018-04-19"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-# Erlasstitel Bürgerrechtsgesetz
-
-SGS-Nr. 110
-
-GS-Nr. 31.262
-
-Erlassdatum 21. Januar 1993 (Landratsprotokoll nicht elektronisch)
-
-In Kraft seit 1. Januar 1994
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 21.02.2008 | 36.656 | 01.07.2008 |
-| 02.11.2006 | 36.4 | 01.01.2007 | LRV 2006-163 |
-| 22.06.2000 | 33.1372 | 01.01.2001 | LRV 1999-259 |
-| 12.06.1995 | 32.286 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
-
 1
 
-## Bürgerrechtsgesetz
+# Bürgerrechtsgesetz
 
-Vom 21. Januar 1993[^bürgerrechtsgesetz-1]
+Vom 21. Januar 1993[^preamble-1]
 
-GS 31.262
+GS 31.262 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 18 und 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
-[^bürgerrechtsgesetz-1]: In der Volksabstimmung vom 6. Juni 1993 angenommen.
+[^preamble-1]: In der Volksabstimmung vom 6. Juni 1993 angenommen.
 
 ## A. Geltungsbereich
 
@@ -67,6 +44,8 @@ Erwerb und Verlust des Kantons- und Gemeindebürgerrechts richten sich nach dies
 [^art_2-1]: Ergänzung vom 21. Februar 2008 (GS 36.656), in Kraft seit 1. Juli 2008.
 
 ### §§ 3-5[^art_3-1] <a id="art-3"></a> <a id="art-4"></a> <a id="art-5"></a>
+
+2
 
 [^art_3-1]: Aufgehoben am 21. Februar 2008 (GS 36.656), mit Wirkung ab 1. Juli 2008.
 
@@ -94,15 +73,17 @@ b. bei der Einbürgerung von Schweizer Bürgern und Bürgerinnen anderer Kantone
 
 <sup>2</sup> Das Gemeindebürgerrecht wird bei der Einbürgerung von Kantonsbürgern und Kantonsbürgerinnen rechtswirksam mit der Genehmigung der Abstimmung durch den Regierungsrat.
 
-### § 8 Einbezug unmündiger Kinder <a id="art-8"></a>
+### § 8[^art_8-1] Einbezug minderjähriger Kinder <a id="art-8"></a>
 
-In die Einbürgerung werden in der Regel die im Zeitpunkt der Einreichung des Gesuchs unmündigen Kinder der Person einbezogen, die sich um das Bürgerrecht bewirbt.
+In die Einbürgerung werden in der Regel die im Zeitpunkt der Einreichung des Gesuchs minderjährigen Kinder der um das Bürgerrecht sich bewerbenden Person einbezogen.
 
-### § 9 Unmündige, Entmündigte <a id="art-9"></a>
+[^art_8-1]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
 
-<sup>1</sup> Unmündige und Entmündigte können das Gesuch um selbständige Einbürgerung nur durch ihren gesetzlichen Vertreter oder ihre gesetzliche Vertreterin stellen. Über Sechzehnjährige haben zudem ihren eigenen Willen auf Erwerb des Bürgerrechts schriftlich zu erklären.
+### § 9[^art_9-1] Minderjährige, Personen unter umfassender Beistandschaft <a id="art-9"></a>
 
-<sup>2</sup> Bevormundete bedürfen zur Einbürgerung der Zustimmung der vormundschaftlichen Aufsichtsbehörde. 3
+Minderjährige und Personen unter umfassender Beistandschaft können das Gesuch um selbständige Einbürgerung nur durch ihren gesetzlichen Vertreter oder ihre gesetzliche Vertreterin stellen. Über Sechzehnjährige haben zudem ihren eigenen Willen auf Erwerb des Bürgerrechts schriftlich zu erklären. 3
+
+[^art_9-1]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
 
 ## II. Voraussetzungen
 
@@ -135,9 +116,11 @@ In die Einbürgerung werden in der Regel die im Zeitpunkt der Einreichung des Ge
 
 #### § 12 Schweizer Bürger und Bürgerinnen <a id="art-12"></a>
 
-<sup>1</sup> Die Erteilung des Kantons- und Gemeindebürgerrechts setzt den Nachweis voraus, dass die um das Bürgerrecht sich bewerbende Person mit der Einbürgerung nicht mehr als zwei Gemeindebürgerrechte besitzt. 4
+<sup>1</sup> Die Erteilung des Kantons- und Gemeindebürgerrechts setzt den Nachweis voraus, dass die um das Bürgerrecht sich bewerbende Person mit der Einbürgerung nicht mehr als zwei Gemeindebürgerrechte besitzt.
 
-Die um das Bürgerrecht sich bewerbende Person hat einen Anspruch auf Erteilung des Kantonsbürgerrechts, wenn sie im Zeitpunkt der Einreichung des Gesuchs mindestens drei Jahre im Kanton gewohnt hat und die übrigen Voraussetzungen dieses Gesetzes erfüllt.
+<sup>2</sup> Die um das Bürgerrecht sich bewerbende Person hat einen Anspruch auf 4
+
+Erteilung des Kantonsbürgerrechts, wenn sie im Zeitpunkt der Einreichung des Gesuchs mindestens drei Jahre im Kanton gewohnt hat und die übrigen Voraussetzungen dieses Gesetzes erfüllt.
 
 ## III. Verfahren
 
@@ -160,11 +143,7 @@ Die um das Bürgerrecht sich bewerbende Person hat einen Anspruch auf Erteilung 
 
 <sup>3</sup> Liegen die Voraussetzungen zur Einbürgerung vor, erteilt die Justiz-, Polizei- und Militärdirektion die Bewilligung zur Erteilung des Gemeindebürgerrechts und stellt beim Bund Antrag auf Erteilung der eidgenössischen Einbürgerungsbewilligung. Andernfalls stellt sie beim Bund Antrag auf Verweigerung der eidgenössischen Einbürgerungsbewilligung
 
-<sup>4</sup> Der Bürger- bzw. Gemeinderat unterbreitet innert 6 Monaten seit Erteilung der kantonalen Einbürgerungsbewilligung der Bürgergemeindeversammlung das Gesuch mit einem Antrag auf Annahme oder Ablehnung sowie auf Festsetzung der Gebühr für die Erteilung des Gemeindebürgerrechts. Die Bürgergemeindeversammlung entscheidet über das Gesuch und die Gebühr in offener Abstimmung, 5
-
-sofern nicht geheime beschlossen wird. Der Bürger- bzw. Gemeinderat übermittelt innert 30 Tagen der Justiz-, Polizei- und Militärdirektion das Abstimmungsprotokoll und meldet die Höhe der Gebühr und deren Bezahlung. Vorbehalten bleibt Absatz 5.
-
-<sup>5</sup> Ist der Bürger- bzw. Gemeinderat für die Erteilung des Gemeindebürgerrechts zuständig, hat er innert 3 Monaten seit Erteilung der kantonalen Einbürgerungsbewilligung über das Gesuch zu entscheiden und der Justiz-, Polizei- und Militärdirektion seinen Beschluss sowie die Höhe und die Bezahlung der Gebühr bekanntzugeben.
+<sup>4</sup> Der Bürger- bzw. Gemeinderat unterbreitet innert 6 Monaten seit Erteilung der kantonalen Einbürgerungsbewilligung der Bürgergemeindeversammlung das Gesuch mit einem Antrag auf Annahme oder Ablehnung sowie auf Festsetzung der Gebühr für die Erteilung des Gemeindebürgerrechts. Die Bürgergemeindeversammlung entscheidet über das Gesuch und die Gebühr in offener Abstimmung, sofern nicht geheime beschlossen wird. Der Bürger- bzw. Gemeinderat übermittelt innert 30 Tagen der Justiz-, Polizei- und Militärdirektion das Abstimmungsprotokoll und meldet die Höhe der Gebühr und deren Bezahlung. Vorbehalten bleibt Absatz 5. Ist der Bürger- bzw. Gemeinderat für die Erteilung des Gemeindebürgerrechts zuständig, hat er innert 3 Monaten seit Erteilung der kantonalen Einbürgerungsbewilligung über das Gesuch zu entscheiden und der Justiz-, Polizei- und Militärdirektion seinen Beschluss sowie die Höhe und die Bezahlung der Gebühr bekanntzugeben.
 
 <sup>6</sup> Bei Erteilung der eidgenössischen Einbürgerungsbewilligung und des Gemeindebürgerrechts beantragt die Justiz-, Polizei- und Militärdirektion dem Regierungsrat zuhanden des Landrates die Erteilung des Kantonsbürgerrechts sowie die Höhe der zu entrichtenden Gebühr.
 
@@ -186,15 +165,15 @@ sofern nicht geheime beschlossen wird. Der Bürger- bzw. Gemeinderat übermittel
 
 ### §§ 16 und 17 ...[^art_16-1] <a id="art-16"></a> <a id="art-17"></a>
 
-6
-
 [^art_16-1]: Aufgehoben am 22. Juni 2000 (GS 33.1372), mit Wirkung ab 1. Januar 2001.
 
 ## D. Ehrenbürgerrecht
 
 ### § 18 Voraussetzung <a id="art-18"></a>
 
-<sup>1</sup> Die Bürgergemeindeversammlung kann Personen, die sich um das Gemeinwesen besonders verdient gemacht haben, das Ehrenbürgerrecht verleihen.
+<sup>1</sup> Die Bürgergemeindeversammlung kann Personen, die sich um das Gemein- 6
+
+wesen besonders verdient gemacht haben, das Ehrenbürgerrecht verleihen.
 
 <sup>2</sup> Das Ehrenbürgerrecht kann auch einer Person, die das Gemeindebürgerrecht bereits besitzt, verliehen werden.
 
@@ -216,21 +195,19 @@ sofern nicht geheime beschlossen wird. Der Bürger- bzw. Gemeinderat übermittel
 
 Die Entlassung aus dem Gemeinde- oder Kantonsbürgerrecht setzt den Nachweis voraus, dass die um Entlassung ersuchende Person sowie die in die Entlassung einbezogenen Kinder ein anderes Bürgerrecht besitzen.
 
-### § 22 Unmündige, Entmündigte <a id="art-22"></a>
+### § 22[^art_22-1] Minderjährige, Personen unter umfassender Beistandschaft <a id="art-22"></a>
 
-<sup>1</sup> In die Entlassung werden die unmündigen, unter der elterlichen Sorge der entlassenen Person stehenden Kinder einbezogen, über Sechzehnjährige jedoch nur, wenn sie schriftlich zustimmen.[^art_22-1]
+<sup>1</sup> In die Entlassung werden die minderjährigen, unter der elterlichen Sorge der entlassenen Person stehenden Kinder einbezogen, über Sechzehnjährige jedoch nur, wenn sie schriftlich zustimmen.
 
-<sup>2</sup> Für die selbständige Entlassung Unmündiger und Entmündigter gilt § 9 Absatz 1 sinngemäss.
+<sup>2</sup> Für die selbständige Entlassung Minderjähriger und Personen unter umfassender Beistandschaft gilt § 9 sinngemäss.
 
-<sup>3</sup> Bevormundete bedürfen zur Entlassung der Zustimmung der vormundschaftlichen Aufsichtsbehörde. 7
-
-[^art_22-1]: Fassung vom 21. Februar 2008 (GS 36.656), in Kraft seit 1. Juli 2008.
+[^art_22-1]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
 
 ### § 23 Verfahren, Zuständigkeit <a id="art-23"></a>
 
 <sup>1</sup> Das Begehren um Entlassung aus dem Kantons- und Gemeindebürgerrecht oder aus letzterem allein ist schriftlich bei der Justiz-, Polizei- und Militärdirektion einzureichen.
 
-<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Entlassung aus dem Kantons- und Gemeindebürgerrecht sowie für die Entlassung aus dem Schweizer Bürgerrecht. Sie entscheidet nach Anhören des Bürger- bzw. Gemeinderates.
+<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Entlassung aus dem Kantons- und Gemeindebürgerrecht sowie für die Entlassung aus dem Schweizer Bürgerrecht. Sie entscheidet nach Anhören des Bürger- bzw. Gemeinderates. 7
 
 ## F. Gebühren
 
@@ -268,9 +245,7 @@ c. die Entlassung aus dem Kantons- oder Gemeindebürgerrecht sowie aus dem Schwe
 
 d. den Entscheid im Feststellungsverfahren gemäss der eidgenössischen Bürgerrechtsgesetzgebung.
 
-<sup>2</sup> Keine Gebühren werden erhoben für die Erteilung des Kantonsbürgerrechts oder 8
-
-die Genehmigung der Abstimmung betreffend Personen, welchen von einer Gemeinde das Ehrenbürgerrecht verliehen wurde, sowie von deren Angehörigen, die gleichzeitig eingebürgert wurden.
+<sup>2</sup> Keine Gebühren werden erhoben für die Erteilung des Kantonsbürgerrechts oder die Genehmigung der Abstimmung betreffend Personen, welchen von einer Gemeinde das Ehrenbürgerrecht verliehen wurde, sowie von deren Angehörigen, die gleichzeitig eingebürgert wurden.
 
 <sup>3</sup> Die Gebühren bemessen sich nach dem Verwaltungsaufwand. Sie betragen unter Vorbehalt von Absatz 4 maximal 2'000 Fr.
 
@@ -280,7 +255,7 @@ die Genehmigung der Abstimmung betreffend Personen, welchen von einer Gemeinde d
 
 a. Nichterteilung des Kantonsbürgerrechts;
 
-b. Nichtgenehmigung der Abstimmung bezüglich Kantonsbürger und Kantonsbürgerinnen;
+b. Nichtgenehmigung der Abstimmung bezüglich Kantonsbürger und Kantonsbürgerinnen; 8
 
 c. Nichterteilung der kantonalen oder eidgenössischen Einbürgerungsbewilligung;
 
@@ -312,7 +287,7 @@ f. Abschreibung eines Gesuchs, insbesondere infolge Rückzugs.
 
 <sup>2</sup> Dieses regelt die Voraussetzungen, das Verfahren und die Gebühren für die Erteilung des Gemeindebürgerrechts unter Vorbehalt dieses Gesetzes.
 
-<sup>3</sup> Das Reglement bedarf der Genehmigung der Justiz-, Polizei- und Militärdirektion. 9
+<sup>3</sup> Das Reglement bedarf der Genehmigung der Justiz-, Polizei- und Militärdirektion.
 
 ### § 27 Einbürgerungen in Birsfelden <a id="art-27"></a>
 
@@ -324,7 +299,7 @@ f. Abschreibung eines Gesuchs, insbesondere infolge Rückzugs.
 
 ### § 28 Übergangsbestimmung <a id="art-28"></a>
 
-Die beim Inkrafttreten dieses Gesetzes hängigen Verfahren werden nach dem für die betroffenen Personen günstigeren Recht beurteilt.
+Die beim Inkrafttreten dieses Gesetzes hängigen Verfahren werden nach dem für die betroffenen Personen günstigeren Recht beurteilt. 9
 
 ### § 28a[^art_28a-1] Übergangsbestimmung der Änderung vom 22. Juni 2001 <a id="art-28a"></a>
 
@@ -336,7 +311,7 @@ Für die Einbürgerungsverfahren, die beim Inkrafttreten der Änderung vom 22. J
 
 Mit Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das Gesetz vom 3. Juni 1965[^art_29-1] betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts (Bürgerrechts-
 
-<sup>4</sup> gesetz) und das Bürgerrechtsdekret vom 10. Februar 1983 .
+<sup>3</sup> gesetz) und das Bürgerrechtsdekret vom 10. Februar 1983 .
 
 [^art_29-1]: GS 23.174, SGS 110
 
@@ -346,8 +321,37 @@ Der Regierungsrat beschliesst das Inkrafttreten[^art_30-1] dieses Gesetzes.
 
 [^art_30-1]: Vom Regierungsrat am 22. Juni 1993 auf den 1. Januar 1994 in Kraft gesetzt.
 
+## Vademekum
+
+## Erlasstitel Bürgerrechtsgesetz
+
+SGS-Nr. 110
+
+GS-Nr. 31.262
+
+Erlassdatum 21. Januar 1993 (Landratsprotokoll nicht elektronisch)
+
+In Kraft seit 1. Januar 1994
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 08.03.2012 | 37.893 | 01.01.2013 | wg. Kindesschutz; EG ZGB |
+| 21.02.2008 | 36.656 | 01.07.2008 |
+| 02.11.2006 | 36.4 | 01.01.2007 | LRV 2006-163 |
+| 22.06.2000 | 33.1372 | 01.01.2001 | LRV 1999-259 |
+| 12.06.1995 | 32.286 | 01.01.1996 | 2. Lesung; Trakt. 5 |
+| 08.05.1995 | 1. Lesung; Trakt. 5 |
+
 <sup>2</sup> GS 29.276, SGS 100
 
 <sup>1</sup> SR 141.0
 
-<sup>4</sup> GS 28.293, SGS 110.1
+<sup>3</sup> GS 28.293, SGS 110.1
+
+LRV 1994-142; wg. Änderung G Gemeinde

@@ -4,7 +4,7 @@ nr: "310"
 title: "Finanzhaushaltsgesetz"
 short: "FHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/310"
-version_date: "2012-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2017-06-01"
 in_force_since: "2006-01-01"
@@ -47,13 +47,15 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Verfassung
 
 [^art_2-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
-## Rechtsgrundlage[^rechtsgrundlage5-1]
+## Rechtsgrundlage[^rechtsgrundlage1-1]
 
-[^rechtsgrundlage5-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^rechtsgrundlage1-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ### § 3 <a id="art-3"></a>
 
-<sup>1</sup> Alle Ausgaben bedürfen einer rechtlichen Grundlage. Eine rechtliche Grundlage liegt insbesondere vor, wenn eine Ausgabe
+<sup>1</sup> Alle Ausgaben bedürfen einer rechtlichen Grundlage.
+
+<sup>2</sup> Eine rechtliche Grundlage liegt insbesondere vor, wenn eine Ausgabe
 
 a. die Folge der Anwendung zwingender Vorschriften des Bundes ist;
 
@@ -96,9 +98,9 @@ a. rechtliche Grundlage;
 
 b. Nachweis eines öffentlichen Interesses an der Aufgabenerfüllung;
 
-c. Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann;
+c. Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann; d. Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsempfänger;
 
-d. Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsempfänger; e. Nachweis angemessener Eigenleistungen des Subventionsempfängers und Nutzung seiner Ertragsmöglichkeiten.
+e. Nachweis angemessener Eigenleistungen des Subventionsempfängers und Nutzung seiner Ertragsmöglichkeiten.
 
 <sup>3</sup> Die Gewährung von Subventionen kann mit Bedingungen und Auflagen verbunden werden. Subventionsverhältnisse sind so zu gestalten, dass die Aufgabe mit einem Mindestmass an öffentlichen Mitteln und Verwaltungsaufwand erfüllt wird.
 
@@ -134,6 +136,8 @@ d. Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsemp
 [^art_8-1]: Fassung vom 25. Juni 2009 (GS 36.1225), in Kraft seit 1. Januar 2010.
 
 ### § 9[^art_9-1] <a id="art-9"></a>
+
+4
 
 [^art_9-1]: Aufgehoben am 25. Juni 2009 (GS 36.1225), mit Wirkung ab 1. Januar 2010.
 
@@ -185,11 +189,7 @@ d. das Gesamtergebnis.
 
 ### § 13 Finanzvermögen <a id="art-13"></a>
 
-<sup>1</sup> Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne Beeinträchtigung der Erfüllung öffentlicher Verwaltungsaufgaben jederzeit veräussert 5
-
-werden können.
-
-<sup>2</sup> Die Finanzkommission legt aufgrund eines Berichtes des Regierungsrates jährlich den Rahmen für den Erwerb von Aktien im Finanzvermögen fest.[^art_13-1]
+<sup>1</sup> Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne Beeinträchtigung der Erfüllung öffentlicher Verwaltungsaufgaben jederzeit veräussert werden können. Die Finanzkommission legt aufgrund eines Berichtes des Regierungsrates jährlich den Rahmen für den Erwerb von Aktien im Finanzvermögen fest.[^art_13-1]
 
 <sup>3</sup> Der Erwerb von Wertschriften im Finanzvermögen hat ausschliesslich der Kapitalanlage zu dienen.[^art_13-2]
 
@@ -203,7 +203,7 @@ werden können.
 
 <sup>1</sup> Wird Finanzvermögen in das Verwaltungsvermögen übertragen, darf der Übertragungswert den Verkehrswert nicht übersteigen. Bei der Übertragung unbeweglicher Werte gilt der Verkehrswert.[^art_14-1]
 
-<sup>2</sup> Wertschriften und Beteiligungen an Unternehmungen, die vorsorglich über das Finanzvermögen für das Verwaltungsvermögen erworben wurden, sind auf Ende des Rechnungsjahres vom Finanz- ins Verwaltungsvermögen zu übertragen[^art_14-2]. Der Regierungsrat beantragt diese Übertragung einmal jährlich dem Landrat mit besonderer Vorlage. Die fakultative Volksabstimmung bleibt vorbehalten.
+<sup>2</sup> Wertschriften und Beteiligungen an Unternehmungen, die vorsorglich über das Finanzvermögen für das Verwaltungsvermögen erworben wurden, sind auf Ende des Rechnungsjahres vom Finanz- ins Verwaltungsvermögen zu übertragen.[^art_14-2] Der Regierungsrat beantragt diese Übertragung einmal jährlich dem Landrat mit besonderer Vorlage. Die fakultative Volksabstimmung bleibt vorbehalten.
 
 <sup>3</sup> Vermögenswerte, die zur Erfüllung öffentlicher Aufgaben nicht mehr benötigt werden, sind zum Restbuchwert in das Finanzvermögen zurückzuübertragen.
 
@@ -225,20 +225,21 @@ werden können.
 
 <sup>2</sup> Die Entwertung der Aktiven im Verwaltungsvermögen durch Nutzung wird durch Abschreibungen über die angenommene Nutzungsdauer berücksichtigt.
 
-<sup>3</sup> Der Regierungsrat kann für Grundstücke abweichende Regelungen beschliessen. 6
+<sup>3</sup> Der Regierungsrat kann für Grundstücke abweichende Regelungen beschliessen.
 
-Informatik (Hard- und Software), Beiträge für Investitionen an Dritte, Mobilien, Fahrzeuge und Maschinen werden nicht aktiviert.
+<sup>4</sup> Informatik (Hard- und Software), Mobilien, Fahrzeuge und Maschinen werden nicht aktiviert.[^art_15-2] 6
 
-<sup>5</sup> Ist bei einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
+Ist bei einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
 <sup>6</sup> Bei der Abnahme der Staatsrechnung kann der Landrat zusätzliche Abschreibungen auf dem Verwaltungsvermögen genehmigen.
 
 <sup>7</sup> Werden bei gemeinsamen Betrieben mit anderen Kantonen oder Institutionen separate Kostenrechnungen geführt, sind die Vermögenswerte nach betriebswirtschaftlichen Grundsätzen abzuschreiben.
 
-<sup>8</sup> …[^art_15-2]
+<sup>8</sup> …[^art_15-3]
 
 [^art_15-1]: Fassung vom 25. Juni 2009 (GS 36.1225), in Kraft seit 1. Januar 2010.
-[^art_15-2]: Aufgehoben am 17. November 2011 (GS 37.877), mit Wirkung ab 1. Januar 2012.
+[^art_15-2]: Fassung vom 1. November 2012 (GS 38.72), in Kraft seit 1. Januar 2013.
+[^art_15-3]: Aufgehoben am 17. November 2011 (GS 37.877), mit Wirkung ab 1. Januar 2012.
 
 ### § 16[^art_16-1] Bewertung des Fremdkapitals und des Finanzvermögens <a id="art-16"></a>
 
@@ -437,9 +438,11 @@ f. für Überschreitungen der Jahresquoten von Verpflichtungskrediten im Rahmen 
 
 <sup>1</sup> Nicht verwendete Voranschlags- oder Nachtragskredite verfallen am Ende des bis [^art_30-2] Rechnungsjahres. Vorbehalten bleibt Absatz 1 .
 
-<sup>1bis</sup> Die Direktionen dürfen den nicht verwendeten Teil des Personal- und Sachkredits, höchstens aber 10% auf das neue Rechnungsjahr übertragen. Die Kreditübertragungen sind in der Staatsrechnung und sofern möglich im Voranschlag auszuweisen.[^art_30-3] 11
+<sup>1bis</sup> Die Direktionen dürfen den nicht verwendeten Teil des Personal- und Sachkredits, höchstens aber 10% auf das neue Rechnungsjahr übertragen. Die Kreditübertragungen sind in der Staatsrechnung und sofern möglich im Voranschlag auszuweisen.[^art_30-3]
 
-Ein Verpflichtungskredit verfällt, wenn der Zweck erreicht ist oder das Vorhaben aufgegeben wird. Der Landrat kürzt oder hebt Verpflichtungskredite für wesentlich reduzierte oder aufgegebene Vorhaben auf.
+<sup>2</sup> Ein Verpflichtungskredit verfällt, wenn der Zweck erreicht ist oder das Vorhaben 11
+
+aufgegeben wird. Der Landrat kürzt oder hebt Verpflichtungskredite für wesentlich reduzierte oder aufgegebene Vorhaben auf.
 
 [^art_30-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 [^art_30-2]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
@@ -530,9 +533,11 @@ d. bei 105%, wenn der verbleibende Aufwandüberschuss 5% oder mehr der budgetier
 
 <sup>1</sup> Die Staatsrechnung weist die den allgemeinen Staatshaushalt betreffenden Aufwendungen und Erträge (Erfolgsrechnung) und die Ausgaben und Einnahmen (Investitionsrechnung) eines Rechnungsjahres, sowie den Stand und die Zusammensetzung des Vermögens und der Schulden (Bilanz) aus.
 
-<sup>2</sup> Das Dekret bestimmt den Anhang zur Staatsrechnung. 13
+<sup>2</sup> Das Dekret bestimmt den Anhang zur Staatsrechnung.
 
-Für die Erfolgs- und Investitionsrechnung gelten sinngemäss die Vorschriften über den Voranschlag und seine Ergänzungen. Wesentliche Abweichungen vom Voranschlag sind zu begründen.
+<sup>3</sup> Für die Erfolgs- und Investitionsrechnung gelten sinngemäss die Vorschriften 13
+
+über den Voranschlag und seine Ergänzungen. Wesentliche Abweichungen vom Voranschlag sind zu begründen.
 
 [^art_33-1]: Fassung vom 25. Juni 2009 (GS 36.1225), in Kraft seit 1. Januar 2010.
 
@@ -575,11 +580,11 @@ bis [^art_33a-2]
 
 ### § 33e[^art_33e-1] Verfügung, Anzeige, Überblick <a id="art-33e"></a>
 
-<sup>1</sup> Der Kanton zeigt den Einwohnergemeinden einmalige sowie jährlich einmalige Belastungen 30 Tage vorher durch Verfügung an. 14
+<sup>1</sup> Der Kanton zeigt den Einwohnergemeinden einmalige sowie jährlich einmalige Belastungen 30 Tage vorher durch Verfügung an.
 
-Er zeigt die übrigen wiederkehrenden Belastungen den betroffenen Einwohnergemeinden nachvollziehbar dargestellt an.
+<sup>2</sup> Er zeigt die übrigen wiederkehrenden Belastungen den betroffenen Einwohnergemeinden nachvollziehbar dargestellt an. 14
 
-<sup>3</sup> Er übermittelt den Einwohnergemeinden sowie der Kantonalbank zu Beginn des Jahres einen Überblick über die geplanten Zeitpunkte und die ungefähren Gesamthöhen der Gutschriften und Belastungen auf den Zahlungsverkehrskonten.
+Er übermittelt den Einwohnergemeinden sowie der Kantonalbank zu Beginn des Jahres einen Überblick über die geplanten Zeitpunkte und die ungefähren Gesamthöhen der Gutschriften und Belastungen auf den Zahlungsverkehrskonten.
 
 [^art_33e-1]: Ergänzung vom 21. Juni 2007 (GS 36.273), in Kraft seit 1. Januar 2008.
 
@@ -617,13 +622,13 @@ a. Beschlüsse über neue oder zusätzliche einmalige Ausgaben von mehr als 2'00
 
 b. Beschlüsse über neue oder zusätzliche jährlich wiederkehrende Ausgaben von mehr als 500'000 Fr.;
 
-c. Beschlüsse, die eine jährlich wiederkehrende Einnahmenminderung von mehr als 500'000 Fr. zu Folge haben. 15
+c. Beschlüsse, die eine jährlich wiederkehrende Einnahmenminderung von mehr als 500'000 Fr. zu Folge haben.
 
 [^art_34-1]: Ergänzung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ### § 35 Regierungsrat <a id="art-35"></a>
 
-<sup>1</sup> Der Regierungsrat entscheidet insbesondere über:
+<sup>1</sup> Der Regierungsrat entscheidet insbesondere über: 15
 
 a. den Entwurf des Finanzplanes, des Voranschlages, der Nachtragskredite und der Staatsrechnung zuhanden des Landrates;
 
@@ -671,14 +676,13 @@ e.[^art_35-6] die Aspekte der Gesetzmässigkeit, Sparsamkeit, Dringlichkeit, Wir
 
 ### § 36 Finanz- und Kirchendirektion <a id="art-36"></a>
 
-<sup>1</sup> Der Finanz- und Kirchendirektion obliegt insbesondere: 16
+<sup>1</sup> Der Finanz- und Kirchendirektion obliegt insbesondere:
 
-a. die Organisation des gesamten Rechnungswesens, der Belegaufbewahrung
+a. die Organisation des gesamten Rechnungswesens, der Belegaufbewahrung und der Inventarisierung; 16
 
-|  | und der Inventarisierung; |
+| b.<sup>8</sup> | die Ausarbeitung der Jahresplanung mit Jahresprogramm und Voranschlag, des Jahresberichts mit Amtsbericht und Staatsrechnung, Nachtragskreditbegehren und Finanzplan zuhanden des Regierungsrates; |
 |---|---|
-| b.[^art_36-1] | die Ausarbeitung der Jahresplanung mit Jahresprogramm und Voranschlag, des Jahresberichts mit Amtsbericht und Staatsrechnung, Nachtragskreditbegehren und Finanzplan zuhanden des Regierungsrates; |
-| c.[^art_36-2] | die Stellungnahme zu allen finanzwirksamen Anträgen der Direktionen; |
+| c.[^art_36-1] | die Stellungnahme zu allen finanzwirksamen Anträgen der Direktionen; |
 | d. | die Rechnungsführung und der Zahlungsverkehr; sind andere Stellen damit |
 
 beauftragt, nimmt die Finanz- und Kirchendirektion Koordinationsaufgaben wahr;
@@ -693,8 +697,7 @@ h. die Beratung der übrigen Direktionen in Finanzfragen und in Fragen des Rechn
 
 <sup>2</sup> Die Finanz- und Kirchendirektion kann in ihrem Aufgabenbereich Weisungen erlassen. Sie unterstützt die Finanzkontrolle bei der Durchsetzung ihrer Anordnungen.
 
-[^art_36-1]: Fassung vom 28. Oktober 2010 (GS 37.385), in Kraft seit 1. Juli 2011.
-[^art_36-2]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
+[^art_36-1]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
 
 ### § 37 Direktionen, Landeskanzlei und Gerichte <a id="art-37"></a>
 
@@ -710,7 +713,7 @@ d.[^art_37-2] die Bereitstellung der Unterlagen für die Haushaltführung, insbe
 
 e. die Abrechnung und die Rechenschaftsablage über die abgeschlossenen Investitionsvorhaben;
 
-f. die Geltendmachung finanzieller Ansprüche sowie der Entscheid über Gesuche um Stundung bis zu 6 Monaten. 17
+f. die Geltendmachung finanzieller Ansprüche sowie der Entscheid über Gesuche um Stundung bis zu 6 Monaten.
 
 [^art_37-1]: Fassung vom 22. Februar 2001 (GS 34.205), in Kraft seit 1. April 2002.
 [^art_37-2]: Fassung vom 20. Mai 1996 (GS 32.569), in Kraft seit 1. Januar 1997.
@@ -719,11 +722,13 @@ f. die Geltendmachung finanzieller Ansprüche sowie der Entscheid über Gesuche 
 
 ### §§ 38-45[^art_38-1] <a id="art-38"></a> <a id="art-39"></a> <a id="art-40"></a> <a id="art-41"></a> <a id="art-42"></a> <a id="art-43"></a> <a id="art-44"></a> <a id="art-45"></a>
 
+17
+
 [^art_38-1]: Aufgehoben am 10. Dezember 2008 (GS 36.1124), mit Wirkung ab 1. Juli 2009.
 
 ## G. Schlussbestimmungen
 
-### 2
+### 1
 
 #### § 46 Aufhebung bisherigen Rechts <a id="art-46"></a>
 
@@ -775,6 +780,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 01.11.2012 | 38.72 | 01.01.2013 | wg. Investitionsbeiträge |
 | 17.11.2011 | 37.867 | 01.01.2012 | wg. Spitalgesetz |
 | 28.10.2010 | 37.385 | 01.07.2011 | wg. Berichtwesen |
 | 25.06.2009 | 36.1225 | 01.01.2009 01.01.2012* | * § 11 Abs. 4, § 15 Abs. 8 und § 30 Abs. 6 und 7 |
@@ -787,4 +793,4 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 <sup>2</sup> GS 29.276, SGS 100
 
-<sup>2</sup> GS 26.784
+<sup>1</sup> GS 26.784

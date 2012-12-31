@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211](211%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz über die Einführung des Zivilgesetzbuches | EG ZGB | 2005-01-01 | 2012-07-01 |
+| [211](211%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz über die Einführung des Zivilgesetzbuches | EG ZGB | 2005-01-01 | 2013-01-01 |
 | [211.1](211.1%20Dekret%20%C3%BCber%20das%20Zivilstandswesen.md) | Dekret über das Zivilstandswesen |  | 1995-04-01 | 1995-04-01 |
 | [211.2](211.2%20Vertrag%20%C3%BCber%20die%20BVG-%20und%20Stiftungsaufsicht%20beider%20Basel%20%28BVG-und%20Stiftungsaufsichtsvertrag%29.md) | Vertrag über die BVG- und Stiftungsaufsicht beider Basel | BVG-und Stiftungsaufsichtsvertrag | 2012-01-01 | 2012-01-01 |
 | [211.201](211.201%20Ordnung%20%C3%BCber%20die%20Stiftungsaufsicht.md) | Ordnung über die Stiftungsaufsicht |  | 2012-01-01 | 2012-01-01 ([BL 2020.124](https://bl.clex.ch/api/de/change_documents/file_dictionaries/739/pdf_file)) |
