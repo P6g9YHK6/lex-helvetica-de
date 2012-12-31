@@ -28,4 +28,4 @@
 | [28g](28g%20Verordnung%20%C3%BCber%20die%20Steuerstatistik.md) | Verordnung über die Steuerstatistik |  | 2009-04-01 | 2009-04-01 ([LU 2009-18](https://srl.lu.ch/api/de/change_documents/file_dictionaries/505/pdf_file)) |
 | [28h](28h%20Verordnung%20%C3%BCber%20die%20Spitex-Statistik.md) | Verordnung über die Spitex-Statistik |  | 2009-04-01 | 2009-04-01 ([LU 2009-19](https://srl.lu.ch/api/de/change_documents/file_dictionaries/506/pdf_file)) |
 | [28m](28m%20Verordnung%20%C3%BCber%20die%20Errichtung%2C%20Organisation%20und%20Finanzierung%20der%20zentralen%20Statistikstelle.md) | Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle |  | 2008-01-01 | 2011-01-01 ([LU 2010-85](https://srl.lu.ch/api/de/change_documents/file_dictionaries/476/pdf_file)) |
-| [29a](29a%20Geoinformationsverordnung%20%28GIV%29.md) | Geoinformationsverordnung | GIV | 2004-04-01 | 2012-01-01 ([LU 2010-56](https://srl.lu.ch/api/de/change_documents/file_dictionaries/447/pdf_file)) |
+| [29a](29a%20Geoinformationsverordnung%20%28GIV%29.md) | Geoinformationsverordnung | GIV | 2004-04-01 | 2013-01-01 |
