@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [512.11](512.11%20Verordnung%20zur%20eidgen%C3%B6ssischen%20Entsendegesetzgebung.md) | Verordnung zur eidgenössischen Entsendegesetzgebung |  | 2004-01-01 | 2008-11-01 |
+| [512.11](512.11%20Verordnung%20zur%20eidgen%C3%B6ssischen%20Entsendegesetzgebung.md) | Verordnung zur eidgenössischen Entsendegesetzgebung |  | 2004-01-01 | 2013-01-01 |
