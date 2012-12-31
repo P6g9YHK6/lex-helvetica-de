@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [113.11](113.11%20Verordnung%20%C3%BCber%20das%20Einwohnerregister%20%28Einwohnerregisterverordnung%29.md) | Verordnung über das Einwohnerregister | Einwohnerregisterverordnung | 1997-02-01 | 2009-01-15 |
+| [113.11](113.11%20Verordnung%20%C3%BCber%20das%20Einwohnerregister%20%28Einwohnerregisterverordnung%2C%20ERV%29.md) | Verordnung über das Einwohnerregister | Einwohnerregisterverordnung, ERV | 1997-02-01 | 2013-01-01 ([OW OGS 2012, 029 - ABl 2012, 798](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1250/pdf_file)) |
 | [113.111](113.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Daten%20der%20Einwohnerregister.md) | Ausführungsbestimmungen über die Daten der Einwohnerregister |  | 2009-01-15 | 2009-01-15 |
 | [113.123](113.123%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Einwohnerkontrolle.md) | Ausführungsbestimmungen über die Gebühren für die Einwohnerkontrolle |  | 1995-01-01 | 2009-01-01 ([OW OGS 2008, 086 - ABl 2008, 1805](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1114/pdf_file)) |
 | [113.21](113.21%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%E2%80%A6%20%28Verordnung%20zum%20Ausl%C3%A4nderrecht%29.md) | Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz | Verordnung zum Ausländerrecht | 1997-02-01 | 2011-01-01 ([OW OGS 2010, 017 - ABl 2010, 568](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/511/pdf_file)) |
