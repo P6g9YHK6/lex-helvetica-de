@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [212.11](212.11%20Verordnung%20%C3%BCber%20den%20Zivilstandsdienst%20%28VZD%29.md) | Verordnung über den Zivilstandsdienst | VZD | 2000-08-01 | 2013-01-01 ([SO GS 2012, 55](https://bgs.so.ch/api/de/change_documents/file_dictionaries/871/pdf_file)) |
 | [212.151](212.151%20Einf%C3%BChrungsgesetz%20%C3%BCber%20die%20BVG-%20und%20Stiftungsaufsicht%20%28EG%20Stiftungsaufsicht%29.md) | Einführungsgesetz über die BVG- und Stiftungsaufsicht | EG Stiftungsaufsicht | 2012-01-01 | 2012-01-01 |
 | [212.152](212.152%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20Stiftungen%20und%20Vorsorgeeinrichtungen%20%28VASV%29.md) | Verordnung über die Aufsicht über Stiftungen und Vorsorgeeinrichtungen | VASV | 1981-01-01 | 2012-01-01 ([SO GS 2012, 14](https://bgs.so.ch/api/de/change_documents/file_dictionaries/835/pdf_file)) |
+| [212.153](212.153%20Geb%C3%BChrenordnung%20BVG-%20und%20Stiftungsaufsicht%20Kanton%20Solothurn.md) | Gebührenordnung BVG- und Stiftungsaufsicht Kanton Solothurn |  | 2013-01-01 | 2013-01-01 |
