@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [500.000](500.000%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20des%20Kantons%20Graub%C3%BCnden%20%28Gesundheitsgesetz%29.md) | Gesetz über das Gesundheitswesen des Kantons Graubünden | Gesundheitsgesetz | 2006-07-01 | 2012-01-01 ([GR 2011-042](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2476/pdf_file)) |
+| [500.000](500.000%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20des%20Kantons%20Graub%C3%BCnden%20%28Gesundheitsgesetz%29.md) | Gesetz über das Gesundheitswesen des Kantons Graubünden | Gesundheitsgesetz | 2006-07-01 | 2013-01-01 ([GR 2012-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2677/pdf_file)) |
 | [500.010](500.010%20Verordnung%20zum%20Gesundheitsgesetz%20%28VOzGesG%29.md) | Verordnung zum Gesundheitsgesetz | VOzGesG | 2006-04-01 | 2012-01-01 |
 | [500.100](500.100%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Gesundheitsbereich.md) | Verordnung über die Gebühren im Gesundheitsbereich |  | 2004-01-01 | 2011-05-01 ([GR 2011-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2395/pdf_file)) |
 | [500.200](500.200%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%E2%80%A6.md) | Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970 und zu den dazu erlassenen eidgenössischen Verordnungen |  | 1995-02-28 | 2011-01-01 |
