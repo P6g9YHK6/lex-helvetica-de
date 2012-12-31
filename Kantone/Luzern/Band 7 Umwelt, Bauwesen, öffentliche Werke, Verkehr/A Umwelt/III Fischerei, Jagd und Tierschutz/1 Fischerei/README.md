@@ -13,7 +13,7 @@
 | [626](626%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%20Verm%C3%B6gens%20%28Schatzungsgesetz%2C%20SchG%29.md) | Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsgesetz, SchG | 2001-01-01 | 2008-06-03 |
 | [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%E2%80%A6%20%28Schatzungsverordnung%2C%20SchV%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung, SchV | 2001-01-01 | 2008-06-03 |
 | [720](720%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 2004-04-01 | 2011-01-01 ([LU 2010-39](https://srl.lu.ch/api/de/change_documents/file_dictionaries/430/pdf_file)) |
-| [721](721%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2004-04-01 | 2011-01-01 ([LU 2010-83](https://srl.lu.ch/api/de/change_documents/file_dictionaries/474/pdf_file)) |
+| [721](721%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2004-04-01 | 2013-01-01 ([LU 2012-92](https://srl.lu.ch/api/de/change_documents/file_dictionaries/264/pdf_file)) |
 | [722](722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md) | Konkordat betreffend den Fischfang im Hallwyler-See |  | 1904-05-29 | 1904-05-29 |
 | [723](723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [724](724%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
