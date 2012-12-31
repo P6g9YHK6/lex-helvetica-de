@@ -4,7 +4,7 @@ nr: "894"
 title: "Gesetz über soziale Einrichtungen"
 short: "SEG"
 link: "https://srl.lu.ch/app/de/texts_of_law/894"
-version_date: "2008-08-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2007-03-19"
 in_force_since: "2003-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 894 Gesetz über soziale Einrichtungen 
 
-## vom 19. März 2007 * (Stand 1. August 2008)
+## vom 19. März 2007* (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 29. August 2006[^vom_19_märz_2007_stand_1_august_2008-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 29. August 2006[^vom_19_märz_2007_stand_1_januar_2013-1],
 
 beschliesst:
 
-[^vom_19_märz_2007_stand_1_august_2008-1]: GR 2007 181
+[^vom_19_märz_2007_stand_1_januar_2013-1]: GR 2007 181
 
 ## I. Allgemeine Bestimmungen
 
@@ -37,7 +37,7 @@ beschliesst:
 
 b. stationären Einrichtungen sowie Werk-, Beschäftigungs- und Tagesstätten für erwachsene Personen mit Behinderungen, c. stationären Therapie- und Rehabilitationsangebote im Suchtbereich, d. Sonderschulinternate.
 
-<sup>2</sup> Einrichtungen und Bereiche von sozialen Einrichtungen des Straf- und Massnahmenvollzugs für Erwachsene und Jugendliche gemäss der schweizerischen Strafgesetzgebung, Einrichtungen für erwachsene Personen mit Behinderungen, die Leistungen zur beruflichen Eingliederung im Sinn der Artikel 16 und 17 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^art_2-1]  erbringen, und Einrichtungen für Betagte sowie Spitäler und andere medizinisch geleitete Einrichtungen sind nicht soziale Einrichtungen im Sinn dieses Gesetzes.
+<sup>2</sup> Einrichtungen und Bereiche von sozialen Einrichtungen des Straf- und Massnahmenvollzugs für Erwachsene und Jugendliche gemäss der schweizerischen Strafgesetzgebung, Einrichtungen für erwachsene Personen mit Behinderungen, die Leistungen zur beruflichen Eingliederung im Sinn der Artikel 16 und 17 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^art_2-1] erbringen, und Einrichtungen für Betagte sowie Spitäler und andere medizinisch geleitete Einrichtungen sind nicht soziale Einrichtungen im Sinn dieses Gesetzes.
 
 [^art_2-1]: SR 831.20
 
@@ -45,19 +45,18 @@ b. stationären Einrichtungen sowie Werk-, Beschäftigungs- und Tagesstätten f�
 
 ### § 3 <a id="art-3"></a>
 
-Kantonsrat[^art_3-1] Der Kantonsrat  nimmt den Planungsbericht über die sozialen Einrichtungen gemäss § 8
-
-<sup>4</sup>
-
-zur Kenntnis.
+Kantonsrat[^art_3-1] Der Kantonsrat[^art_3-2] nimmt den Planungsbericht über die sozialen Einrichtungen gemäss § 8 zur Kenntnis.
 
 [^art_3-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 3, 5 und 41 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+[^art_3-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 3, 5 und 41 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
 ### § 4 Vollzugsbehörden <a id="art-4"></a>
 
 <sup>1</sup> Das Gesetz wird vollzogen durch a. den Regierungsrat, b. das Gesundheits- und Sozialdepartement, c. die Kommission für soziale Einrichtungen.
 
-<sup>2</sup> Vorbehalten bleiben die Einweisungsbefugnisse der zuständigen Behörden im Sonderschulwesen sowie beim Kindesschutz und im Vormundschaftswesen.
+<sup>2</sup> Vorbehalten bleiben die Einweisungsbefugnisse der zuständigen Behörden im Sonderschulwesen sowie beim Kindes- und beim Erwachsenenschutz.[^art_4-1]
+
+[^art_4-1]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
 
 ### § 5 Regierungsrat <a id="art-5"></a>
 
@@ -195,9 +194,11 @@ Eintritt ohne Kostenübernahmegarantie Erfolgt der Eintritt ohne Kostenübernahm
 
 ### 3. Einweisung
 
-#### § 25 <a id="art-25"></a>
+#### § 25[^art_25-1] <a id="art-25"></a>
 
-Zuständigkeiten Die Zuständigkeit für die Einweisung von betreuungsbedürftigen Personen in soziale Einrichtungen richtet sich nach den Bestimmungen des Kindesschutz-, des Vormundschafts- oder des Schulrechts.
+Zuständigkeiten Die Zuständigkeit für die Einweisung von betreuungsbedürftigen Personen in soziale Einrichtungen richtet sich nach den Bestimmungen des Kindesschutz-, des Erwachsenenschutz- oder des Schulrechts.
+
+[^art_25-1]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
 
 #### § 26 Empfehlung der kantonalen Stelle <a id="art-26"></a>
 
@@ -237,11 +238,7 @@ Streitigkeiten Bei Streitigkeiten über den Bestand von Beitragsforderungen sowi
 
 <sup>1</sup> Das Kostgeld ist ein Beitrag an die Kosten für Verpflegung und Unterkunft der betreuungsbedürftigen Person.
 
-<sup>2</sup> Es ist in folgender Reihenfolge zu tragen: a. von der betreuungsbedürftigen Person, b. von den Eltern (Art. 276 ff. ZGB[^art_31-1] ), c. von den unterstützungspflichtigen Verwandten (Art. 328 ZGB ),
-
-<sup>6</sup>
-
-d. vom unterstützungspflichtigen Gemeinwesen.
+<sup>2</sup> Es ist in folgender Reihenfolge zu tragen: a. von der betreuungsbedürftigen Person, b. von den Eltern (Art. 276 ff. ZGB[^art_31-1], c. von den unterstützungspflichtigen Verwandten (Art. 328 ZGB[^art_31-2], d. vom unterstützungspflichtigen Gemeinwesen.
 
 <sup>3</sup> Sofern eine Behörde die Einweisung in eine anerkannte soziale Einrichtung anordnet, sichert sie der Einrichtung die Bezahlung des Kostgeldes zu und erlässt eine Unterstützungsanzeige an das unterstützungspflichtige Gemeinwesen mit Kopie an das Gesundheits- und Sozialdepartement.
 
@@ -252,6 +249,7 @@ d. vom unterstützungspflichtigen Gemeinwesen.
 <sup>6</sup> Der Regierungsrat legt die Höhe des Kostgeldes nach Anhören der Kommission für soziale Einrichtungen durch Verordnung fest.
 
 [^art_31-1]: SR 210
+[^art_31-2]: SR 210
 
 #### § 32 Selbstbehalt der Gemeinde <a id="art-32"></a>
 
@@ -277,7 +275,7 @@ d. vom unterstützungspflichtigen Gemeinwesen.
 
 <sup>2</sup> Entscheide der Kommission für soziale Einrichtungen können beim Verwaltungsgericht mit Verwaltungsgerichtsbeschwerde angefochten werden.
 
-<sup>3</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_34-1] . 11
+<sup>3</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_34-1]. 11
 
 [^art_34-1]: SRL Nr. 40
 
@@ -299,13 +297,13 @@ Weitergeltung bisherigen Rechts Insoweit und solange neue Vollzugsverordnungen u
 
 ### § 37 <a id="art-37"></a>
 
-Aufhebung des Heimfinanzierungsgesetzes Das Heimfinanzierungsgesetz vom 16. September 1986[^art_37-1]  wird aufgehoben.
+Aufhebung des Heimfinanzierungsgesetzes Das Heimfinanzierungsgesetz vom 16. September 1986[^art_37-1] wird aufgehoben.
 
 [^art_37-1]: G 1986 175 (SRL Nr. 894). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 38 <a id="art-38"></a>
 
-Änderung des Sozialhilfegesetzes Das Sozialhilfegesetz vom 24. Oktober 1989[^art_38-1]  wird wie folgt geändert:
+Änderung des Sozialhilfegesetzes Das Sozialhilfegesetz vom 24. Oktober 1989[^art_38-1] wird wie folgt geändert:
 
 § 71 Absatz 1b
 
@@ -325,7 +323,7 @@ Vorbehalten bleiben der Entzug der Anerkennung und die Schliessung einer anerkan
 
 ### § 40 <a id="art-40"></a>
 
-Aufgabenteilung zwischen Bund und Kantonen Kanton und Gemeinden übernehmen ab Inkrafttreten des Bundesbeschlusses zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 3. Oktober 2003[^art_40-1]  je hälftig die bisherigen Leistungen der Invalidenversicherung an a. Anstalten, Werkstätten und Wohnheime, bis sie über ein genehmigtes Konzept zur Eingliederung invalider Personen im Sinn des Bundesrechts verfügen, mindestens jedoch während dreier Jahre, b. die Sonderschulinternate, bis sie über kantonal genehmigte Sonderschulkonzepte verfügen, mindestens jedoch während dreier Jahre.
+Aufgabenteilung zwischen Bund und Kantonen Kanton und Gemeinden übernehmen ab Inkrafttreten des Bundesbeschlusses zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 3. Oktober 2003[^art_40-1] je hälftig die bisherigen Leistungen der Invalidenversicherung an a. Anstalten, Werkstätten und Wohnheime, bis sie über ein genehmigtes Konzept zur Eingliederung invalider Personen im Sinn des Bundesrechts verfügen, mindestens jedoch während dreier Jahre, b. die Sonderschulinternate, bis sie über kantonal genehmigte Sonderschulkonzepte verfügen, mindestens jedoch während dreier Jahre.
 
 [^art_40-1]: BBl 2003 6591
 
@@ -339,7 +337,7 @@ Aufgabenteilung zwischen Bund und Kantonen Kanton und Gemeinden übernehmen ab I
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^art_42-1]
 
-<sup>2</sup> Das Gesetz unterliegt der Volksabstimmung. [^art_42-2]
+<sup>2</sup> Das Gesetz unterliegt der Volksabstimmung.[^art_42-2]
 
 Luzern, 19. März 2007
 
