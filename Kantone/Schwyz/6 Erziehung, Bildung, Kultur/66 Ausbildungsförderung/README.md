@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [661.110](661.110%20Verordnung%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Verordnung über Ausbildungsbeiträge |  | 2003-07-01 | 2003-07-01 |
-| [661.111](661.111%20Vollzugsverordnung%20zur%20Verordnung%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge |  | 2004-07-01 | 2008-03-20 |
+| [661.110](661.110%20Verordnung%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Verordnung über Ausbildungsbeiträge |  | 2003-07-01 | 2013-01-01 |
+| [661.111](661.111%20Vollzugsverordnung%20zur%20Verordnung%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge |  | 2004-07-01 | 2013-01-01 |
