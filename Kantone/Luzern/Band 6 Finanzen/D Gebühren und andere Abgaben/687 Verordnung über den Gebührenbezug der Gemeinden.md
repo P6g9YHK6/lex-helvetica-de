@@ -3,7 +3,7 @@ canton: "LU"
 nr: "687"
 title: "Verordnung über den Gebührenbezug der Gemeinden"
 link: "https://srl.lu.ch/app/de/texts_of_law/687"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2010-11-23"
 in_force_since: "2005-01-01"
@@ -12,34 +12,40 @@ source_format: "pdf"
 
 # Nr. 687 Verordnung über den Gebührenbezug der Gemeinden 
 
-## vom 23. November 2010* (Stand 1. Januar 2011)
+## vom 23. November 2010* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_23_november_2010_stand_1_januar_2011-1] und § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_23_november_2010_stand_1_januar_2011-2], auf Antrag des Finanzdepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_23_november_2010_stand_1_januar_2013-1] und § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_23_november_2010_stand_1_januar_2013-2], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_23_november_2010_stand_1_januar_2011-1]: SRL Nr. 680
-[^vom_23_november_2010_stand_1_januar_2011-2]: SRL Nr. 40
+[^vom_23_november_2010_stand_1_januar_2013-1]: SRL Nr. 680
+[^vom_23_november_2010_stand_1_januar_2013-2]: SRL Nr. 40
 
 ## I. Allgemeine Bestimmungen
 
 ### § 1 <a id="art-1"></a>
 
-Inhalt Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Einwohner-, der Korporations- und der Kirchgemeinden. Sonderregelungen bleiben vorbehalten.
+Inhalt
+
+<sup>1</sup> Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Einwohner-, der Korporations- und der Kirchgemeinden. Sonderregelungen bleiben vorbehalten.
+
+<sup>2</sup> Sie regelt auch die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Kindes- und Erwachsenenschutzbehörden.[^art_1-1]
+
+[^art_1-1]: Eingefügt durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
 ### § 2 <a id="art-2"></a>
 
-Bezugsberechtigung Die Berechtigung zum Bezug von Gebühren steht den Gemeinden zu. Alle Gebühren und der Ersatz von Auslagen fallen in die Gemeindekasse.
+2
 
 ### § 3 <a id="art-3"></a>
 
-2
+Gebühr nach Zeitaufwand Bemisst sich die Gebühr nach dem Zeitaufwand, kommt grundsätzlich ein Stundenansatz von 60 bis 175 Franken zur Anwendung. Dieser ist von der Qualifikation und der Erfahrung der eingesetzten Mitarbeiterinnen und Mitarbeiter abhängig.
 
 ## II. Gebühren
 
-### 3 Einlegen der Akten eines erledigten Falles in das nach Zeitaufwand Archiv, Scanning externer Dokumente, inbegriffen Registrierung usw. Versenden eines Telefax (inkl. Übertragungsge-
+### 3 nehmlassungen, Nachschlagen in Protokollen und Registern usw., wenn keine Gebühr für ein Rechtsgeschäft erhoben wird, Einlegen der Akten eines erledigten Falles in das nach Zeitaufwand Archiv, Scanning externer Dokumente, inbegriffen Registrierung usw. Versenden eines Telefax (inkl. Übertragungsge-
 
 ### Fr. 2.50 bühr), je Seite Entgegennahme von Geld und Wert- 1‰ sachen zur Hinterlegung, inbegriffen mindestens
 
@@ -49,55 +55,7 @@ Bezugsberechtigung Die Berechtigung zum Bezug von Gebühren steht den Gemeinden 
 
 Allgemeine Gebühren und Auslagen
 
-| 1. | Erlass eines Entscheids, Spruchgebühr | Fr. 200.– | bis | Fr. | 15 000.– |
-|---|---|---|---|---|---|
-| wenn grosse wirtschaftliche Interessen | bis | Fr. | 25 000.– |
-
-auf dem Spiel stehen
-
-| 2. | Schriftliche Auskunftserteilung und | Fr. 120.– | bis | Fr. | 3 450.– |
-|---|---|---|---|---|---|
-
-Stellungnahmen mit erheblichem Aufwand, je nach Aufwand und wirtschaftlicher Bedeutung des Geschäfts, sofern ein Privater gebührenpflichtig ist
-
-| 3. | Ausfertigung (inkl. Zustellung) von | Fr. | 23.– |
-|---|---|---|---|
-
-Schriftstücken wie Entscheiden, Beschlüssen, Eingaben, Inventaren, Protokollen, Briefen, Meldungen u. Ä., pro Seite
-
-| bei Verwendung von Formularen pro Stück | Fr. | 12.– |
-|---|---|---|
-| 4. | Kopien pro Stück | Fr. | –.50 |
-| Farbkopien pro Stück | Fr. | –.70 |
-| 5. | Erstellen einer Abschrift oder eines Auszugs, inklu- | Fr. | 23.– |
-
-sive amtlicher Bescheinigung derselben, für die Seite
-
-| 6. | Ausstellung eines Leumunds- oder Handlungsfähig- | Fr. | 23.– |
-|---|---|---|---|
-
-keitszeugnisses
-
-| Ausstellung von anderen Zeugnissen, Bestätigungen | Fr. | 12.– |
-|---|---|---|
-
-oder Bescheinigungen
-
-| 7. | Erstellung Publikation (für Zeitung, Anschlag, In- | Fr. | 23.– |
-|---|---|---|---|
-
-ternet), pro Seite
-
-| 8. | Teilnahme an einer Sitzung, Augenschein, Einver- | nach Zeitaufwand |
-|---|---|---|
-
-nahme, Inventarisation, Dienstreise und dergleichen, wenn keine Gebühr für ein Rechtsgeschäft erhoben wird, Bei Dienstreisen werden zusätzlich die Fahrtauslagen und übrigen Spesen verrechnet.
-
-| 9. | Aktenstudium, Vorbereitung von Sitzungen oder | nach Zeitaufwand |
-|---|---|---|
-
-Beschlüssen, Entwurf von Entscheiden oder Vernehmlassungen, Nachschlagen in Protokollen und Registern usw., wenn keine Gebühr für ein Rechtsgeschäft erhoben wird, 10.
-
+- 10.
 - 11.
 - 12.
 
@@ -131,18 +89,22 @@ Beschlüssen, Entwurf von Entscheiden oder Vernehmlassungen, Nachschlagen in Pro
 
 Bestattungsbewilligung / Kremationsbewilligung
 
-### Gebühren und Auslagen der Vormundschaftsbehörde
-
-#### § 7 <a id="art-7"></a>
+#### § 7[^art_7-1] <a id="art-7"></a>
 
 4
 
-Ausfertigung gemäss § 4 Ziffer 3 Kopien gemäss § 4 Ziffer 4
+Gebühr bis zum anderthalbfachen Betrag
 
-| 2. | Übrige Verrichtungen der Vormund- | gemäss § 4 |
-|---|---|---|
+| erhöht werden: | mindestens | Fr. | 150.– |
+|---|---|---|---|
+| höchstens | Fr. | 3 750.– |
+| Ausfertigung | gemäss § 4 Ziffer 3 |
+| Kopien | gemäss § 4 Ziffer 4 |
+| 2. | Übrige Verrichtungen der Kindes- und | gemäss § 4 |
 
-schaftsbehörde
+Erwachsenenschutzbehörde
+
+[^art_7-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
 #### § 8 <a id="art-8"></a>
 
@@ -196,7 +158,7 @@ und Kontrolle, für den Posten
 zuzüglich Auslagen 5
 
 - 12. Anstelle der Gebühren gemäss den Ziffern 8–11 kann bei Teilungen eine Gebühr von 1 bis 4 Prozent des teilbaren Nachlassvermögens erhoben werden. Die Höhe richtet sich nach dem Zeitaufwand und der Höhe des Nachlasses.
-- 13. Erbgangsbescheinigung gemäss Artikel 559 des Schweizerischen Zivilgesetzbuches<sup>3</sup>:
+- 13. Erbgangsbescheinigung gemäss Artikel 559 des Schweizerischen Zivilgesetzbuches<sup>5</sup>:
 
 | Gebührenrahmen | Fr. 60.– bis | Fr. | 800.– |
 |---|---|---|---|
@@ -232,7 +194,7 @@ Steigerungsprotokoll Kopien gemäss § 4 Ziffer 4
 | In allen Fällen | mindestens | Fr. | 120.– |
 |---|---|---|---|
 
-<sup>3</sup> <sup>SR 210</sup> 6
+<sup>5</sup> <sup>SR 210</sup> 6
 
 ## III. Schlussbestimmungen
 
