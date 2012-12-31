@@ -3,7 +3,7 @@ canton: "LU"
 nr: "261"
 title: "Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke"
 link: "https://srl.lu.ch/app/de/texts_of_law/261"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Anderes"
 adopted: "2010-05-10"
 in_force_since: "2011-01-01"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 261 Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke 
 
-## vom 10. Mai 2010 * (Stand 1. Januar 2011)
+## vom 10. Mai 2010* (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Luzern,
 
-gestützt auf die §§ 5 und 24 Absatz 2 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_10_mai_2010_stand_1_januar_2011-1], nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009[^vom_10_mai_2010_stand_1_januar_2011-2],
+gestützt auf die §§ 5 und 24 Absatz 2 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_10_mai_2010_stand_1_januar_2013-1], nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009[^vom_10_mai_2010_stand_1_januar_2013-2],
 
 beschliesst:
 
-[^vom_10_mai_2010_stand_1_januar_2011-1]: SRL Nr. 260 (G 2010 129)
-[^vom_10_mai_2010_stand_1_januar_2011-2]: Erscheint in den Verhandlungen des Kantonsrates 2010.
+[^vom_10_mai_2010_stand_1_januar_2013-1]: SRL Nr. 260 (G 2010 129)
+[^vom_10_mai_2010_stand_1_januar_2013-2]: KR 2010 534
 
 ## I. Obergericht
 
@@ -57,7 +57,9 @@ Bezirksgericht Willisau
 
 <sup>1</sup> Das Bezirksgericht Willisau hat seinen Sitz in Willisau.
 
-<sup>2</sup> Der Gerichtsbezirk Willisau umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil, Eich, Entlebuch, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Marbach, Mauensee, Menznau, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell.
+<sup>2</sup> Der Gerichtsbezirk Willisau umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell.[^art_5-1]
+
+[^art_5-1]: Fassung gemäss Änderungen vom 14. Mai 2012 (G 2012 122) bzw. vom 18. Juni 2012 (G 2012 167, 169, 171), in Kraft seit dem 1. Januar 2013. 
 
 ## III. Arbeitsgericht
 
