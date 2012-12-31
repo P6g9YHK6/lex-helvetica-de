@@ -3,7 +3,7 @@ canton: "LU"
 nr: "215"
 title: "Gesetz über das Handänderungs- und Hypothekarwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/215"
-version_date: "1910-08-24"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "1861-06-06"
 in_force_since: "1910-07-05"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 215 Gesetz über das Handänderungs- und Hypothekarwesen 
 
-## vom 6. Juni 1861* (Stand 24. August 1910)
+## vom 6. Juni 1861* (Stand 1. Januar 2013)
 
 Wir Präsident und Grosser Rat des Kantons Luzern,
 
-in Revision der Gesetze über Kauf- und Tauschfertigungen und die Hypothekarinstrumente vom Jahr 1831[^vom_6_juni_1861_stand_24_august_1910-1], auf den Vorschlag des Regierungsrates[^vom_6_juni_1861_stand_24_august_1910-2] und das Gutachten einer von uns niedergesetzten Kommission,
+in Revision der Gesetze über Kauf- und Tauschfertigungen und die Hypothekarinstrumente vom Jahr 1831[^vom_6_juni_1861_stand_1_januar_2013-1], auf den Vorschlag des Regierungsrates[^vom_6_juni_1861_stand_1_januar_2013-2] und das Gutachten einer von uns niedergesetzten Kommission,
 
 beschliessen:
 
-[^vom_6_juni_1861_stand_24_august_1910-1]: Nullband S. 169
-[^vom_6_juni_1861_stand_24_august_1910-2]: GR 1860 13
+[^vom_6_juni_1861_stand_1_januar_2013-1]: Nullband S. 169
+[^vom_6_juni_1861_stand_1_januar_2013-2]: GR 1860 13
 
 ## I. Handänderungswesen
 
@@ -246,21 +246,24 @@ a. Gewöhnliche Gülten
 
 ### § 28 <a id="art-28"></a>
 
-Inhalt Eine Gült muss enthalten: a. den oder die Pfandgeber; falls sie bevormundet sind, müssen die Vormünder (Vögte oder Beistände) mitbenannt werden; b. den Kapitalwert der Verschreibung in Schweizerfranken, in Zahlen und Worten ausgeschrieben; die Verschreibungen sind in runden Summen auszustellen; c. den Zinsfuss, der jedoch fünf vom Hundert nicht übersteigen darf;[^art_28-1] d. das Datum der Anstellung der Gült und die jährliche Verfallzeit der Zinsen. Dieses Datum darf nicht auf bewegliche Feste, sondern muss auf einen bestimmten Monatstag gestellt werden; e. die Art der Aufkündung und Abzahlung; f. die Beschreibung der zu Pfand gegebenen Liegenschaften nach dem Erwerbstitel, mit Angabe des Masses, soweit dies aus den Protokollen ersichtlich ist, der Begrenzungen und der damit verbundenen Rechtsamen und Beschwerden (§ 6 lit. c); bei jedem Gebäude ist die Summe beizusetzen, um welche dasselbe in der Kantonal- Brandassekuranz versichert ist; g. die Bodenzins-, Zehnt- und andere dingliche Lasten; h. alle auf dem Unterpfande allgemein oder speziell vorgehenden Schulden jeglicher Art mit Angabe der Gattung, des Kapitalbetrages und des Anstellungsdatums, jedoch ohne die Namen der jeweiligen Ansprecher; i. die spezifizierte Würdigung oder Schatzung der verschriebenen Güter in Geldwert und der Ertragenheit unter Angabe der Würdiger und des Datums, wann die Würdigung erfolgt (§ 30); 10
+Inhalt Eine Gült muss enthalten: a. den oder die Pfandgeber; falls sie unter umfassender Beistandschaft stehen, müssen die Beistände mitbenannt werden;[^art_28-1] b. den Kapitalwert der Verschreibung in Schweizerfranken, in Zahlen und Worten ausgeschrieben; die Verschreibungen sind in runden Summen auszustellen; c. den Zinsfuss, der jedoch fünf vom Hundert nicht übersteigen darf;[^art_28-2] d. das Datum der Anstellung der Gült und die jährliche Verfallzeit der Zinsen. Dieses Datum darf nicht auf bewegliche Feste, sondern muss auf einen bestimmten Monatstag gestellt werden; e. die Art der Aufkündung und Abzahlung; f. die Beschreibung der zu Pfand gegebenen Liegenschaften nach dem Erwerbstitel, mit Angabe des Masses, soweit dies aus den Protokollen ersichtlich ist, der Begrenzungen und der damit verbundenen Rechtsamen und Beschwerden (§ 6 lit. c); bei jedem Gebäude ist die Summe beizusetzen, um welche dasselbe in der Kantonal- Brandassekuranz versichert ist; g. die Bodenzins-, Zehnt- und andere dingliche Lasten; h. alle auf dem Unterpfande allgemein oder speziell vorgehenden Schulden jeglicher Art mit Angabe der Gattung, des Kapitalbetrages und des Anstellungsdatums, jedoch ohne die Namen der jeweiligen Ansprecher; i. die spezifizierte Würdigung oder Schatzung der verschriebenen Güter in Geldwert und der Ertragenheit unter Angabe der Würdiger und des Datums, wann die Würdigung erfolgt (§ 30); 10
 
 k. das Errichtungsdatum und Siegel und Unterschrift der ausfertigenden Behörde.
 
-[^art_28-1]: Die Änderung vom 1. Juni 1886 (G VII 59) ist im Anhang wiedergegeben.
+[^art_28-1]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
+[^art_28-2]: Die Änderung vom 1. Juni 1886 (G VII 59) ist im Anhang wiedergegeben.
 
 ### § 29 Bedingung und Ort der Errichtung <a id="art-29"></a>
 
-<sup>1</sup> Wer eine Gült errichten lassen will, muss beim Gemeinderatspräsidenten der Gemeinde, in welcher die zu verpfändende Liegenschaft liegt, a. sein Begehren stellen, mit Angabe der Liegenschaft, auf welche, und der Summe, für welche die Gült errichtet werden soll; b. sich erforderlichenfalls über das Eigentum der Liegenschaft sowie über die persönliche Berechtigung zur Verpfändung durch Zeugnis des heimatlichen Gemeinderates ausweisen. Wenn ein Vogt oder Beistand für seinen Klienten eine Gült errichten lassen will, so muss hiezu die Bewilligung des Gemeinderates vom Heimatsorte des Eigentümers schriftlich vorliegen.
+<sup>1</sup> Wer eine Gült errichten lassen will, muss beim Gemeinderatspräsidenten der Gemeinde, in welcher die zu verpfändende Liegenschaft liegt, a. sein Begehren stellen, mit Angabe der Liegenschaft, auf welche, und der Summe, für welche die Gült errichtet werden soll; b. sich erforderlichenfalls über das Eigentum der Liegenschaft sowie über die persönliche Berechtigung zur Verpfändung durch Zeugnis des heimatlichen Gemeinderates ausweisen. Wenn ein Beistand für seinen Klienten eine Gült errichten lassen will, so muss hiezu die Bewilligung des Gemeinderates vom Heimatort des Eigentümers schriftlich vorliegen[^art_29-1].
 
 <sup>2</sup> Der Gemeinderatspräsident hat diese Begehren in ein Register mit fortlaufenden Nummern gehörig einzutragen und dieselben sowie die fernern Ausweise als Belege aufzubewahren.
 
 <sup>3</sup> Wenn die in eine Gült zu verschreibenden Liegenschaften in zwei oder mehreren Gemeindekreisen liegen, so wird der Gültaufsatz von dem Gemeinderat errichtet, in dessen Gemeinde das Wohnhaus oder, in Abgang eines solchen, der grössere Teil der Liegenschaft gelegen ist.
 
 <sup>4</sup> Die Verpfändung ist an dem Gültenprotokolle jeder Gemeinde vorzumerken.
+
+[^art_29-1]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
 
 ### § 30 Würdigung <a id="art-30"></a>
 
@@ -342,7 +345,9 @@ die Ausfertiger der Gült, Gerichtspräsident und Gerichtsschreiber, haften eben
 
 <sup>1</sup> Die Gülten sind von sechs zu sechs Jahren ablösbar. Der Ablösung muss eine Aufkündung vorangehen, zu welcher der Schuldner wie der Ansprecher berechtigt ist. Diese Aufkündung muss, um gültig zu sein, wenigstens sechs Monate vor der Verfallzeit der Gült bei dem Botenweibel, in dessen Kreis das Unterpfand liegt, eingegeben werden.
 
-<sup>2</sup> Der Botenweibel hat alle Aufkündungen in eine Kontrolle zu tragen und dem Betreffenden oder, wenn er eine bevormundete Person ist, dem Vormund, und wenn der Vormund nicht bekannt ist, dem Gemeindeverwalter seines Heimatortes rechtlich zuzustellen. Wohnt derjenige, an den die Zustellung zu verrichten ist, nicht in der Gemeinde, wo das Unterpfand liegt, so hat der Botenweibel des Unterpfandortes sie dem Botenweibel des Wohnortes desselben zur Verrichtung mitzuteilen.
+<sup>2</sup> Der Botenweibel hat alle Aufkündungen in eine Kontrolle einzutragen und dem Betreffenden oder, wenn er eine Person unter umfassender Beistandschaft ist, dem Beistand, und wenn der Beistand nicht bekannt ist, dem Gemeindeverwalter seines Heimatortes rechtlich zuzustellen. Wohnt derjenige, an den die Zustellung zu verrichten ist, nicht in der Gemeinde, wo das Unterpfand liegt, so hat der Botenweibel des Unterpfandortes sie dem Botenweibel des Wohnortes desselben zur Verrichtung mitzuteilen.[^art_42-1]
+
+[^art_42-1]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
 
 ### § 43 <a id="art-43"></a>
 
@@ -737,10 +742,14 @@ I. Es werden hiermit aufgehoben:
 
 len Pfandrechte und für die Formen des Grundstückverkehrs, soweit seine Bestimmungen durch das Zi-
 
-vilgesetzbuch und kantonale Erlasse (wie das EGzGB, Grundbuchverordnung) vorbehalten sind. Das vor-
+vilgesetzbuch und kantonale Erlasse (wie das EGZGB, Grundbuchverordnung) vorbehalten sind. Das
 
-liegende Gesetz wurde am 8. März 1871, 1. Juni 1886, 29. Mai 1901 und am 5. Juli 1910 geändert.
+vorliegende Gesetz wurde am 8. März 1871, 1. Juni 1886, 29. Mai 1901 und am 5. Juli 1910 geän-
 
-Da die jeweiligen Änderungen in vielen Fällen mehrere Paragraphen betreffen, jedoch nicht angegeben
+dert. Da die jeweiligen Änderungen in vielen Fällen mehrere Paragrafen betreffen, jedoch nicht angege-
 
-wurde, welche spezifischen Paragraphen dadurch erfasst werden, sind die Änderungen im Anhang voll-
+ben wurde, welche spezifischen Paragrafen dadurch erfasst werden, sind die Änderungen im Anhang
+
+vollumfänglich wiedergegeben. Die fünfte Änderung vom 13. Dezember 2011, in Kraft seit dem
+
+1\. Januar 2013 (G 2012 45), wurde vollumfänglich in den Erlass integriert.
