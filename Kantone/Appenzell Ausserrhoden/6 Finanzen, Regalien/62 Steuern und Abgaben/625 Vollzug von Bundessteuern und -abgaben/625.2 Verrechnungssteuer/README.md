@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [625.21](625.21%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Verordnung zum Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer |  | 2001-01-01 | 2004-01-01 |
+| [625.21](625.21%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Verordnung zum Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer |  | 2001-01-01 | 2013-01-01 |
