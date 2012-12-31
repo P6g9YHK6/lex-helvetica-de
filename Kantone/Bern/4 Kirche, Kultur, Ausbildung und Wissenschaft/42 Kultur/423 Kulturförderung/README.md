@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [423.11](423.11%20Kulturf%C3%B6rderungsgesetz%20%28KFG%29.md) | Kulturförderungsgesetz | KFG | 2002-01-01 | 2012-01-01 |
+| [423.11](423.11%20Kantonales%20Kulturf%C3%B6rderungsgesetz%20%28KKFG%29.md) | Kantonales Kulturförderungsgesetz | KKFG | 2002-01-01 | 2013-01-01 |
 | [423.411.1](423.411.1%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20kantonalen%20Kulturf%C3%B6rderung%20und%20die%20Kulturkommissionen%20%28OKKV%29.md) | Verordnung über die Organisation der kantonalen Kulturförderung und die Kulturkommissionen | OKKV | 2006-01-01 | 2013-01-01 |
 | [423.412](423.412%20Verordnung%20%C3%BCber%20die%20Teilkonferenz%20Kulturf%C3%B6rderung%20Bern-Mittelland%20%28TKKV%20Bern-Mittelland%29.md) | Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland | TKKV Bern-Mittelland | 2004-01-01 | 2013-01-01 |
 | [423.413](423.413%20Verordnung%20%C3%BCber%20die%20Regionalkonferenz%20Kulturf%C3%B6rderung%20Emmental%20%28RKKV%20Emmental%29.md) | Verordnung über die Regionalkonferenz Kulturförderung Emmental | RKKV Emmental | 2012-06-01 | 2013-01-01 |
