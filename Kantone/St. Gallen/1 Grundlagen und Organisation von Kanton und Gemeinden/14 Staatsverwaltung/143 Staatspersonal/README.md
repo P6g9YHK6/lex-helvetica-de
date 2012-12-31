@@ -12,7 +12,7 @@
 | [143.11](143.11%20Personalverordnung%20%28PersV%29.md) | Personalverordnung | PersV | 2013-01-01 | 2013-01-01 |
 | [143.2](143.2%20Besoldungsverordnung%20%28BesV%29.md) | Besoldungsverordnung | BesV | 2005-07-01 | 2012-06-01 |
 | [143.21](143.21%20Grossratsbeschluss%20%C3%BCber%20die%20Besoldung%20der%20Magistratspersonen.md) | Grossratsbeschluss über die Besoldung der Magistratspersonen |  | 1989-01-01 | 1989-01-01 |
-| [143.23](143.23%20Regierungsbeschluss%20%C3%BCber%20die%20Besoldungsans%C3%A4tze%20f%C3%BCr%20das%20Staatspersonal%20im%20Jahr%202012.md) | Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal im Jahr 2012 |  | 2006-01-01 | 2012-01-01 |
+| [143.23](143.23%20Verordnung%20%C3%BCber%20die%20Bemessung%20des%20Lohns%20des%20Staatspersonals%20im%20Jahr%202013.md) | Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2013 |  | 2006-01-01 | 2013-01-01 |
 | [143.4](143.4%20Erg%C3%A4nzende%20Verordnung%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Mittelschul-Lehrpersonen%20%28EVA-MS%29.md) | Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen | EVA-MS | 2005-08-01 | 2012-06-01 |
 | [143.7](143.7%20Verordnung%20%C3%BCber%20die%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal%20%28VVK%29.md) | Verordnung über die Versicherungskasse für das Staatspersonal | VVK | 2003-01-01 | 2012-01-01 |
 | [143.70](143.70%20Reglement%20%C3%BCber%20die%20Teilliquidation%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Reglement über die Teilliquidation der Versicherungskasse für das Staatspersonal |  | 2012-07-01 | 2012-07-01 |
