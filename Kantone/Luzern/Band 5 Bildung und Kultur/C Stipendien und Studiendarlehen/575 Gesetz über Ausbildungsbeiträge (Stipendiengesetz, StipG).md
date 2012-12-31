@@ -2,9 +2,9 @@
 canton: "LU"
 nr: "575"
 title: "Gesetz über Ausbildungsbeiträge"
-short: "Stipendiengesetz"
+short: "Stipendiengesetz, StipG"
 link: "https://srl.lu.ch/app/de/texts_of_law/575"
-version_date: "2008-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2013-11-04"
 in_force_since: "2003-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 575 Gesetz über Ausbildungsbeiträge (Stipendiengesetz) 
 
-## vom 9. September 2002 * (Stand 1. Januar 2008)
+## vom 9. September 2002* (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 14. Mai 2002[^vom_9_september_2002_stand_1_januar_2008-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Mai 2002[^vom_9_september_2002_stand_1_januar_2013-1],
 
 beschliesst:
 
-[^vom_9_september_2002_stand_1_januar_2008-1]: GR 2002 1016
+[^vom_9_september_2002_stand_1_januar_2013-1]: GR 2002 1016
 
 ## I. Allgemeine Bestimmungen
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ### § 3[^art_3-1] <a id="art-3"></a>
 
-Gesuchsberechtigung Ein Gesuch um Gewährung von Ausbildungsbeiträgen können stellen: a. Schweizer Bürgerinnen und Bürger, b. Ausländerinnen und Ausländer mit Niederlassungsbewilligung in der Schweiz, c. in der Schweiz wohnhafte und von ihr anerkannte Flüchtlinge und Staatenlose, d. Bürgerinnen und Bürger von Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA), soweit sie gemäss den Vorgaben von Artikel 5 des Ausbildungsbeitragsgesetzes des Bundes vom 6. Oktober 2006[^art_3-2]  den Schweizer Bürgerinnen und Bürgern gleichgestellt sind.
+Gesuchsberechtigung Ein Gesuch um Gewährung von Ausbildungsbeiträgen können stellen: a. Schweizer Bürgerinnen und Bürger, b. Ausländerinnen und Ausländer mit Niederlassungsbewilligung in der Schweiz, c. in der Schweiz wohnhafte und von ihr anerkannte Flüchtlinge und Staatenlose, d. Bürgerinnen und Bürger von Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA), soweit sie gemäss den Vorgaben von Artikel 5 des Ausbildungsbeitragsgesetzes des Bundes vom 6. Oktober 2006[^art_3-2] den Schweizer Bürgerinnen und Bürgern gleichgestellt sind.
 
 [^art_3-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 [^art_3-2]: BBI 2006 8379 (SR 416.0)
@@ -68,7 +68,7 @@ Gesuchsberechtigung Ein Gesuch um Gewährung von Ausbildungsbeiträgen können s
 
 ### § 6 Anerkannte Bildungsinstitutionen <a id="art-6"></a>
 
-<sup>1</sup> Anerkannte Bildungsinstitutionen sind a. die öffentlichen Bildungsinstitutionen, b. private Bildungsinstitutionen, soweit sie sich über ein ausreichendes Qualitätssicherungssystem ausweisen können, c. vom Bund anerkannte Bildungsinstitutionen[^art_6-1] .
+<sup>1</sup> Anerkannte Bildungsinstitutionen sind a. die öffentlichen Bildungsinstitutionen, b. private Bildungsinstitutionen, soweit sie sich über ein ausreichendes Qualitätssicherungssystem ausweisen können, c. vom Bund anerkannte Bildungsinstitutionen[^art_6-1].
 
 <sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
 
@@ -76,7 +76,7 @@ Gesuchsberechtigung Ein Gesuch um Gewährung von Ausbildungsbeiträgen können s
 
 ### § 7 Stipendienrechtlicher Wohnsitz <a id="art-7"></a>
 
-<sup>1</sup> Die gesuchstellende Person hat stipendienrechtlichen Wohnsitz im Kanton Luzern, wenn der zivilrechtliche Wohnsitz des derzeitigen oder letzten Inhabers der elterlichen Sorge oder der Sitz der zuletzt zuständigen Vormundschaftsbehörde im Kanton liegt.
+<sup>1</sup> Die gesuchstellende Person hat stipendienrechtlichen Wohnsitz im Kanton Luzern, wenn der zivilrechtliche Wohnsitz des derzeitigen oder letzten Inhabers der elterlichen Sorge oder der Sitz der zuletzt zuständigen Kindes- und Erwachsenenschutzbehörde im Kanton Luzern liegt.[^art_7-1]
 
 <sup>2</sup> Ausserdem haben stipendienrechtlichen Wohnsitz im Kanton Luzern a. Personen mit einem luzernischen Bürgerrecht, deren Eltern nicht in der Schweiz wohnen oder die elternlos im Ausland wohnen und sich zur Ausbildung in der Schweiz befinden; bei Bürgerrechten mehrerer Kantone haben sie nur dann stipendienrechtlichen Wohnsitz im Kanton Luzern, wenn das Luzerner Bürgerrecht zuletzt erworben wurde, b. volljährige Personen, die nach Abschluss der ersten Ausbildung und vor Beginn einer neuen Ausbildung während mindestens zweier Jahre ununterbrochen im Kanton Luzern wohnhaft und gleichzeitig aufgrund eigener Berufstätigkeit finanziell unabhängig waren; einer ersten Ausbildung wird eine mindestens vierjährige vollzeitliche Berufstätigkeit gleichgestellt; als Berufstätigkeit gilt auch die Führung eines Familienhaushalts.
 
@@ -84,13 +84,15 @@ Gesuchsberechtigung Ein Gesuch um Gewährung von Ausbildungsbeiträgen können s
 
 <sup>4</sup> Der einmal erworbene stipendienrechtliche Wohnsitz bleibt bis zur Begründung eines neuen stipendienrechtlichen Wohnsitzes bestehen.
 
+[^art_7-1]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
+
 ### § 8 <a id="art-8"></a>
 
-Unterstützungsberechtigung Unterstützungsberechtigt ist, wer aufgrund seiner Einkommens- und Vermögensverhältnisse unter Zurechnung sonstiger zumutbarer Eigen- und Fremdleistungen für die anerkannten Ausbildungs- und Lebenshaltungskosten nicht voll aufkommen kann.
+Unterstützungsberechtigung Unterstützungsberechtigt ist, wer aufgrund seiner Einkommens- und Vermögensverhältnisse unter Zurechnung sonstiger zumutbarer Eigen- und Fremdleistungen für die anerkannten Ausbildungs- und Lebenshaltungskosten nicht voll aufkommen kann. 4
 
 ### § 9 Mitwirkungspflicht <a id="art-9"></a>
 
-<sup>1</sup> Die gesuchstellende Person ist verpflichtet, der zuständigen Behörde vollständige und wahre Angaben zur Ausbildung und zu ihrer finanziellen Situation zu machen. 4
+<sup>1</sup> Die gesuchstellende Person ist verpflichtet, der zuständigen Behörde vollständige und wahre Angaben zur Ausbildung und zu ihrer finanziellen Situation zu machen.
 
 <sup>2</sup> Sie hat die Pflicht, Änderungen der anspruchsbegründenden Tatsachen unverzüglich zu melden.
 
@@ -120,9 +122,9 @@ Verfahren Der Regierungsrat regelt das Verfahren für die Gesuchseingabe und die
 
 <sup>3</sup> Für Ausbildungen auf der Quartärstufe sowie für die zweite Ausbildung auf der Tertiärstufe werden Darlehen gewährt.
 
-<sup>4</sup> Für Ausbildungen nach dem fünfzigsten Altersjahr werden Darlehen gewährt.
+<sup>4</sup> Für Ausbildungen nach dem fünfzigsten Altersjahr werden Darlehen gewährt. 5
 
-<sup>5</sup> In begründeten Fällen können Darlehen ganz oder teilweise durch Stipendien ersetzt werden. 5
+<sup>5</sup> In begründeten Fällen können Darlehen ganz oder teilweise durch Stipendien ersetzt werden.
 
 #### § 13 <a id="art-13"></a>
 
@@ -156,9 +158,9 @@ Anpassung Ausbildungsbeiträge werden veränderten Verhältnissen der gesuchstel
 
 #### § 18 Ausnahmen <a id="art-18"></a>
 
-<sup>1</sup> In begründeten Fällen kann der darlehensnehmenden Person die Verzinsung vor Abschluss der Ausbildung angelastet werden.
+<sup>1</sup> In begründeten Fällen kann der darlehensnehmenden Person die Verzinsung vor Abschluss der Ausbildung angelastet werden. 6
 
-<sup>2</sup> Die Verzinsung und die Rückzahlung des Darlehens kann in begründeten Fällen durch Verfügung ganz oder teilweise gestundet oder erlassen werden. 6
+<sup>2</sup> Die Verzinsung und die Rückzahlung des Darlehens kann in begründeten Fällen durch Verfügung ganz oder teilweise gestundet oder erlassen werden.
 
 ## III. Bemessung der Ausbildungsbeiträge
 
@@ -196,7 +198,7 @@ Bemessungsgrundsatz Die Ausbildungsbeiträge stellen einen Beitrag an den finanz
 
 <sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig.
 
-<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_22-1] .
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_22-1].
 
 [^art_22-1]: SRL Nr. 40
 
@@ -204,7 +206,7 @@ Bemessungsgrundsatz Die Ausbildungsbeiträge stellen einen Beitrag an den finanz
 
 ### § 23 <a id="art-23"></a>
 
-Aufhebung eines Erlasses Das Gesetz über Ausbildungsbeiträge (Stipendiengesetz) vom 21. Januar 1991[^art_23-1]  wird aufgehoben.
+Aufhebung eines Erlasses Das Gesetz über Ausbildungsbeiträge (Stipendiengesetz) vom 21. Januar 1991[^art_23-1] wird aufgehoben.
 
 [^art_23-1]: K 1991 180 und G 1992 53 (SRL Nr. 575)
 
@@ -216,7 +218,7 @@ Aufhebung eines Erlasses Das Gesetz über Ausbildungsbeiträge (Stipendiengesetz
 
 ### § 25 <a id="art-25"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. August 2003 in Kraft. Es unterliegt dem fakultativen Referendum[^art_25-1] .
+Inkrafttreten Das Gesetz tritt am 1. August 2003 in Kraft. Es unterliegt dem fakultativen Referendum[^art_25-1].
 
 Luzern, 9. September 2002
 
