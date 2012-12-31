@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,5 +22,4 @@
 | [832.112.31](832.112.31%20Verordnung%20des%20EDI%20%C3%BCber%20Leistungen%20in%20der%20obligatorischen%E2%80%A6%20%28Krankenpflege-Leistungsverordnung%2C%20KLV%29.md) | Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) | KLV | 1996-01-01 | 2013-01-01 ([AS 2012 5829](https://fedlex.data.admin.ch/eli/oc/2012/681)) |
 | [832.112.4](832.112.4%20Verordnung%20%C3%BCber%20den%20Bundesbeitrag%20zur%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20%28VPVK%29.md) | Verordnung vom 7. November 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung (VPVK) | VPVK | 2008-01-01 | 2008-01-01 ([AS 2007 6071](https://fedlex.data.admin.ch/eli/oc/2007/805)) |
 | [832.112.5](832.112.5%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20f%C3%BCr%20Rentner%E2%80%A6%20%28VPVKEG%29.md) | Verordnung über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder Norwegen wohnen (VPVKEG) | VPVKEG | 2002-06-01 | 2012-01-01 ([AS 2011 3527](https://fedlex.data.admin.ch/eli/oc/2011/477)) |
-| [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Durchschnittspr%C3%A4mien%202012%20f%C3%BCr%20den%20Anspruch%E2%80%A6%20%282011%29.md) | Verordnung des EDI vom 28. November 2011 über die Preisniveauindizes und die Durchschnittsprämien 2012 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen |  | 2012-01-01 | - |
 | [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Durchschnittspr%C3%A4mien%202013%20f%C3%BCr%20den%20Anspruch%E2%80%A6.md) | Verordnung des EDI vom 7. Dezember 2012 über die Preisniveauindizes und die Durchschnittsprämien 2013 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen |  | 2013-01-01 | 2013-01-01 ([AS 2012 7163](https://fedlex.data.admin.ch/eli/oc/2012/868)) |
