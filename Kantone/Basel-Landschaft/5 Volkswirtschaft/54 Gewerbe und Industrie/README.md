@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [545](545%20Gesetz%20betreffend%20%C3%B6ffentliche%20Filmvorf%C3%BChrungen%20und%20Abgabe%20von%20elektronischen%20Tr%C3%A4germedien.md) | Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien |  | 1980-07-01 | 2013-01-01 |
 | [545.11](545.11%20Verordnung%20zum%20Gesetz%20betreffend%20%C3%B6ffentliche%20Filmvorf%C3%BChrungen%20und%20Abgabe%20von%20elektronischen%E2%80%A6.md) | Verordnung zum Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien |  | 1980-09-01 | 2013-01-01 |
 | [546](546%20Gesetz%20%C3%BCber%20den%20Betrieb%20von%20Taxis%20%28Taxigesetz%29.md) | Gesetz über den Betrieb von Taxis | Taxigesetz | 2013-01-01 | 2013-01-01 |
+| [546.11](546.11%20Verordnung%20zum%20Taxigesetz%20%28VGTaP%29.md) | Verordnung zum Taxigesetz | VGTaP | 2013-01-01 | 2013-01-01 |
 | [546.111](546.111%20Reglement%20%C3%BCber%20die%20Kennzeichnung%20der%20Taxis.md) | Reglement über die Kennzeichnung der Taxis |  | 1976-04-01 | 1976-04-01 |
 | [546.112](546.112%20Taxi-Tarifordnung.md) | Taxi-Tarifordnung |  | 2001-09-01 | 2009-01-01 |
 | [547](547%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20und%20den%20Sonntagsverkauf%20%28Ruhetagsgesetz%2C%20RTG%29.md) | Gesetz über die öffentlichen Ruhetage und den Sonntagsverkauf | Ruhetagsgesetz, RTG | 2005-01-31 | 2011-11-17 |
