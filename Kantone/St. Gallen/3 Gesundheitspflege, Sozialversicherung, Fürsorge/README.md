@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 254](https://img.shields.io/badge/Erlasse-254-A3261F)
+![Erlasse: 255](https://img.shields.io/badge/Erlasse-255-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [35](35%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20sowie%E2%80%A6/) | Alters-, Hinterlassenen- und Invalidenversicherung sowie -hilfe | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="35%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20sowie%E2%80%A6/350%20Allgemein/">350</a> Allgemein (2)<br>📂 <a href="35%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20sowie%E2%80%A6/351%20Allgemein/">351</a> Allgemein (4)<br>📂 <a href="35%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20sowie%E2%80%A6/353%20Invalidenhilfe/">353</a> Invalidenhilfe (2)<br>📂 <a href="35%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20sowie%E2%80%A6/355%20Berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">355</a> Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (5)</details> |
 | [36](36%20Arbeitslosenversicherung%20und%20-hilfe/) | Arbeitslosenversicherung und -hilfe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="36%20Arbeitslosenversicherung%20und%20-hilfe/361%20Arbeitslosenversicherung%20und%20-hilfe/">361</a> Arbeitslosenversicherung und -hilfe (3)</details> |
 | [37](37%20Familienschutz/) | Familienschutz | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="37%20Familienschutz/371%20Kinderzulagen/">371</a> Kinderzulagen (17)<br>📂 <a href="37%20Familienschutz/372%20Elternschaftsbeitr%C3%A4ge/">372</a> Elternschaftsbeiträge (3)</details> |
-| [38](38%20F%C3%BCrsorge%20und%20Heimaufenthalt/) | Fürsorge und Heimaufenthalt | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/381%20%C3%96ffentliche%20F%C3%BCrsorge/">381</a> Öffentliche Fürsorge (17)<br>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/383%20Kantonshilfskasse/">383</a> Kantonshilfskasse (2)<br>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/387%20Heimaufenthalt/">387</a> Heimaufenthalt (1)</details> |
+| [38](38%20F%C3%BCrsorge%20und%20Heimaufenthalt/) | Fürsorge und Heimaufenthalt | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/381%20%C3%96ffentliche%20F%C3%BCrsorge/">381</a> Öffentliche Fürsorge (18)<br>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/383%20Kantonshilfskasse/">383</a> Kantonshilfskasse (2)<br>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/387%20Heimaufenthalt/">387</a> Heimaufenthalt (1)</details> |
