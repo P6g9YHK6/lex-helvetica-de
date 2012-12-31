@@ -2,14 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [213.11](213.11%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20%C3%84nderung%E2%80%A6%20%28F%C3%BCrsorgerische%20Freiheitsentziehung%29.md) | Einführungsgesetz zum Bundesgesetz über die Änderung des Schweizerischen Zivilgesetzbuches (Fürsorgerische Freiheitsentziehung) |  | 1997-05-01 | 2007-01-01 |
-| [213.2](213.2%20Verordnung%20%C3%BCber%20das%20Vormundschaftswesen%20%28Vormundschaftsverordnung%2C%20VormV%29.md) | Verordnung über das Vormundschaftswesen | Vormundschaftsverordnung, VormV | 2002-07-06 | 2008-01-01 |
 | [213.4](213.4%20Gesetz%20%C3%BCber%20die%20familienerg%C3%A4nzende%20Kinderbetreuung%20%28Kinderbetreuungsgesetz%29.md) | Gesetz über die familienergänzende Kinderbetreuung | Kinderbetreuungsgesetz | 2007-01-01 | 2013-01-01 ([ZG 31/162](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/829/pdf_file)) |
 | [213.41](213.41%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Kindern%20zur%20Pflege%20und%20zur%20Adoption.md) | Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption | Pflege- und Adoptionskinderverordnung, PAKV | 2003-01-01 | 2011-01-01 ([ZG 30/166](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/635/pdf_file)) |
 | [213.42](213.42%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20familienerg%C3%A4nzende%20Kinderbetreuung%20%28Kinderbetreuungsverordnung%2C%20KiBeV%29.md) | Verordnung zum Gesetz über die familienergänzende Kinderbetreuung | Kinderbetreuungsverordnung, KiBeV | 2007-01-01 | 2013-01-01 ([ZG 31/182](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1928/pdf_file)) |
