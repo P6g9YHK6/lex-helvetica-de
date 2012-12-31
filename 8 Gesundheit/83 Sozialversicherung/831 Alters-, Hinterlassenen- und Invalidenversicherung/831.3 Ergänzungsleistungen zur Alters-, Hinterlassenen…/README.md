@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Durchschnittspr%C3%A4mien%202010%20der%20Krankenpflegeversicherung%E2%80%A6%20%282009%29.md) | Verordnung des EDI vom 28. Oktober 2009 über die Durchschnittsprämien 2010 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2010-01-01 | 2010-01-01 ([AS 2009 6079](https://fedlex.data.admin.ch/eli/oc/2009/743)) |
 | [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Durchschnittspr%C3%A4mien%202011%20der%20Krankenpflegeversicherung%E2%80%A6%20%282010%29.md) | Verordnung des EDI vom 27. Oktober 2010 über die Durchschnittsprämien 2011 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2011-01-01 | 2011-01-01 ([AS 2010 5833](https://fedlex.data.admin.ch/eli/oc/2010/830)) |
 | [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Durchschnittspr%C3%A4mien%202012%20der%20Krankenpflegeversicherung%E2%80%A6%20%282011%29.md) | Verordnung des EDI vom 25. Oktober 2011 über die Durchschnittsprämien 2012 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2012-01-01 | 2012-01-01 ([AS 2011 5287](https://fedlex.data.admin.ch/eli/oc/2011/762)) |
+| [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Durchschnittspr%C3%A4mien%202013%20der%20Krankenpflegeversicherung%E2%80%A6%20%282012%29.md) | Verordnung des EDI vom 29. Oktober 2012 über die Durchschnittsprämien 2013 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2013-01-01 | 2013-01-01 ([AS 2012 6223](https://fedlex.data.admin.ch/eli/oc/2012/730)) |
 | [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202003%20der%20Krankenpflegeversicherung%E2%80%A6%20%282002%29.md) | Verordnung des EDI vom 25. Oktober 2002 über die kantonalen Durchschnittsprämien 2003 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2003-01-01 | 2003-01-01 ([AS 2002 3668](https://fedlex.data.admin.ch/eli/oc/2002/561)) |
 | [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202004%20der%20Krankenpflegeversicherung%E2%80%A6%20%282003%29.md) | Verordnung des EDI vom 17. November 2003 über die kantonalen Durchschnittsprämien 2004 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2004-01-01 | 2004-01-01 ([AS 2003 4303](https://fedlex.data.admin.ch/eli/oc/2003/640)) |
 | [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202005%20der%20Krankenpflegeversicherung%E2%80%A6%20%282004%29.md) | Verordnung des EDI vom 20. Oktober 2004 über die kantonalen Durchschnittsprämien 2005 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2005-01-01 | 2005-01-01 ([AS 2004 4569](https://fedlex.data.admin.ch/eli/oc/2004/698)) |
