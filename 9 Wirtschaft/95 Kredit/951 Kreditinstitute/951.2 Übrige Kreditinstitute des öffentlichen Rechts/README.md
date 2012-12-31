@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [951.25](951.25%20Bundesgesetz%20%C3%BCber%20die%20Finanzhilfen%20an%20gewerbeorientierte%20B%C3%BCrgschaftsorganisationen.md) | Bundesgesetz über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen |  | 2007-03-15 | 2007-07-15 ([AS 2007 3363](https://fedlex.data.admin.ch/eli/oc/2007/410)) |
-| [951.251](951.251%20Verordnung%20%C3%BCber%20die%20Finanzhilfen%20an%20gewerbeorientierte%20B%C3%BCrgschaftsorganisationen.md) | Verordnung vom 28. Februar 2007 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen |  | 2007-03-15 | 2007-07-15 ([AS 2007 3363](https://fedlex.data.admin.ch/eli/oc/2007/410)) |
+| [951.251](951.251%20Verordnung%20%C3%BCber%20die%20Finanzhilfen%20an%20gewerbeorientierte%20B%C3%BCrgschaftsorganisationen.md) | Verordnung vom 28. Februar 2007 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen |  | 2007-03-15 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
