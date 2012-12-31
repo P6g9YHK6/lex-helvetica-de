@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [122.217](122.217%20Verordnung%20%C3%BCber%20die%20Delegation%20von%20Entscheidkompetenzen.md) | Verordnung über die Delegation von Entscheidkompetenzen |  | 1997-06-27 | 1997-06-27 |
-| [122.218](122.218%20Verordnung%20%C3%BCber%20die%20Delegation%20der%20Unterschriftsberechtigung%20in%20den%20Departementen.md) | Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen |  | 1998-03-01 | 2012-04-01 ([SO GS 2012, 1](https://bgs.so.ch/api/de/change_documents/file_dictionaries/821/pdf_file)) |
+| [122.218](122.218%20Verordnung%20%C3%BCber%20die%20Delegation%20der%20Unterschriftsberechtigung%20in%20den%20Departementen.md) | Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen |  | 1998-03-01 | 2013-01-01 |
