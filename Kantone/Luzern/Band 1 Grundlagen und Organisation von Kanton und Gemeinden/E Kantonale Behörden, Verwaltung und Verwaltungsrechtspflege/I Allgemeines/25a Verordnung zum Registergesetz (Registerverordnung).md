@@ -4,7 +4,7 @@ nr: "25a"
 title: "Verordnung zum Registergesetz"
 short: "Registerverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/25a"
-version_date: "2012-10-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "2010-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 25a Verordnung zum Registergesetz (Registerverordnung) 
 
-## vom 27. November 2009* (Stand 1. Oktober 2012)
+## vom 27. November 2009* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes vom 25. Mai 2009[^vom_27_november_2009_stand_1_oktober_201-1], auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes vom 25. Mai 2009[^vom_27_november_2009_stand_1_januar_2013-1], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_27_november_2009_stand_1_oktober_201-1]: SRL Nr. 25
+[^vom_27_november_2009_stand_1_januar_2013-1]: SRL Nr. 25
 
 ### § 1 <a id="art-1"></a>
 
@@ -31,11 +31,13 @@ Aufbau und Nachführung der kantonalen Einwohnerplattform Die Gemeinden übermit
 
 ### § 2 <a id="art-2"></a>
 
-Nachführung des kantonalen Gebäude- und Wohnungsregisters Folgende Stellen übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten gemäss § 10 Absatz 3 des Registergesetzes zur Nachführung des kantonalen Gebäude- und Wohnungsregisters: a. die Baubewilligungsbehörden der Gemeinden, b. die für die Geoinformation zuständige kantonale Stelle, c. die Gebäudeversicherung des Kantons Luzern.
+Nachführung des kantonalen Gebäude- und Wohnungsregisters Folgende Stellen übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten gemäss § 10 Absatz 3 des Registergesetzes zur Nachführung des kantonalen Gebäude- und Wohnungsregisters: a. die Baubewilligungsbehörden der Gemeinden, b. die für die Geoinformation zuständige kantonale Stelle, c. die Gebäudeversicherung Luzern[^art_2-1]. 2
+
+[^art_2-1]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt. 
 
 ### § 3 <a id="art-3"></a>
 
-Nachführung des kantonalen Betriebs- und Unternehmensregisters Die gemäss Anhang 3 berechtigten Stellen übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten gemäss § 11 Absatz 2 des Registergesetzes zur Nachführung des kantonalen Betriebs- und Unternehmensregisters. 2
+Nachführung des kantonalen Betriebs- und Unternehmensregisters Die gemäss Anhang 3 berechtigten Stellen übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten gemäss § 11 Absatz 2 des Registergesetzes zur Nachführung des kantonalen Betriebs- und Unternehmensregisters.
 
 ### § 4 Zugriff auf die kantonalen Register <a id="art-4"></a>
 
@@ -49,14 +51,14 @@ Nachführung des kantonalen Betriebs- und Unternehmensregisters Die gemäss Anha
 
 <sup>5</sup> Die Zugriffsberechtigungen werden individuell für jene Personen vergeben, die innerhalb der Stelle mit der Erfüllung der entsprechenden gesetzlich verankerten Aufgabe beauftragt sind.
 
-<sup>6</sup> Die zugriffsberechtigten Stellen tragen für die aus einem kantonalen Register bezogenen Daten die Verantwortung für die Einhaltung der Vorschriften über den Datenschutz, insbesondere von § 5a des Datenschutzgesetzes vom 2. Juli 1990[^art_4-1], der Informatikgesetzgebung sowie dieser Verordnung hinsichtlich der Zugriffsberechtigungen.[^art_4-2]
+<sup>6</sup> Die zugriffsberechtigten Stellen tragen für die aus einem kantonalen Register bezogenen Daten die Verantwortung für die Einhaltung der Vorschriften über den Datenschutz, insbesondere von § 5a des Datenschutzgesetzes vom 2. Juli 1990[^art_4-1], der Informatikgesetzgebung sowie dieser Verordnung hinsichtlich der Zugriffsberechtigungen.[^art_4-2] 3
 
 [^art_4-1]: SRL Nr. 38
 [^art_4-2]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 56).
 
 ### § 5 Gebühren <a id="art-5"></a>
 
-<sup>1</sup> Die zentrale Statistikstelle des Kantons erhebt für den Zugriff auf die kantonalen Register eine Gebühr. Es kommt dabei § 4 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle vom 11. Dezember 2007[^art_5-1] zur Anwendung. 3
+<sup>1</sup> Die zentrale Statistikstelle des Kantons erhebt für den Zugriff auf die kantonalen Register eine Gebühr. Es kommt dabei § 4 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle vom 11. Dezember 2007[^art_5-1] zur Anwendung.
 
 <sup>2</sup> Stellen, die gemäss den §§ 1–3 zur Datenlieferung verpflichtet und gleichzeitig in den Anhängen 1–3 als zugriffsberechtigt aufgeführt sind, sind für diejenigen Register, an welche sie Daten liefern müssen, von der Gebühr befreit.
 
@@ -82,11 +84,11 @@ Inkrafttreten Die Verordnung tritt am 1. Januar 2010 in Kraft. Sie ist zu veröf
 
 Luzern, 27. November 2009
 
-Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel 4
+Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel 5
 
-Anhang2[^art_8-1]
+Anhang 1[^art_8-1]
 
-Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung) 5
+Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung) 6
 
 A1-2 Ereignisgruppen
 
@@ -100,17 +102,13 @@ A1-2 Ereignisgruppen
 | F | Sorgerecht, zivilrechtliche Handlungsfähigkeit | Anordnung Massnahme Kindes- und Erwachsenenschutz Aufhebung Massnahme Kindes- und Erwachsenenschutz Wechsel Massnahme Kindes- und Erwachsenenschutz Änderung Sorgerecht |
 | G | Spezial | Konfessionswechsel |
 
-6
+7
 
 A1-3 Zugriffsberechtigung Stellen
 
-| Merkmalsgruppe | Identifikatoren | Ereignisgruppen | Raum Historie Export | Abo |
-|---|---|---|---|---|
-
-Stellen AHVN EGID EWID
-
-| (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) |
+| Stellen | Merkmals-   Identifikatoren gruppe AHVN EGID  EWID | Ereignisgruppen | Raum  Historie Export | Abo | | | | |
 |---|---|---|---|---|---|---|---|---|
+| (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) |
 
 Lustat Statistik Luzern
 
@@ -134,6 +132,9 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 | DS Raumentwicklung, Wirtschaftsförderung und | M7 |  | –<sup>X</sup> | X | B | KT | X |  | –<sup>–</sup> |
 | Geoinformation: Bewilligungs- und Koordinationszentrale |  |  |  |  |  |  |  |  |  |
 | Bildungs- und Kulturdepartement |  |  |  |  |  |  |  |  |  |
+| DS Volksschulbildung | M2 M2 | X X |  | –<sup>–</sup> – | –<sup>A, B, D,</sup> | –<sup>KT</sup> KT | X X | X X | X X |
+| DS Gymnasialbildung | M2 | X |  | – | E, F –<sup>A, B, D,</sup> | KT | X | X | X |
+| DS Berufs- und Weiterbildung |  |  |  |  | E, F |  |  |  |  |
 | DS Berufs- und Weiterbildung: Fachstelle Stipendien | M2 | X |  | –<sup>–</sup> | B bis F | KT | X | X | X |
 | Finanzdepartement |  |  |  |  |  |  |  |  |  |
 | DS Finanzen | M7 |  | –<sup>–</sup> |  | –<sup>A, B</sup> | KT |  | –<sup>–</sup> | – |
@@ -148,6 +149,7 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 | DS wira: Stab Recht | M4 | X |  | –<sup>–</sup> | B, E | KT | X |  | –<sup>–</sup> |
 | DS wira: Arbeitslosenkasse | M3 | X |  | –<sup>–</sup> | B, E | KT | X | X | X |
 | Luzerner Kantonsspital: Krebsregister | M2 | X |  | –<sup>–</sup> | A, B, D, E | KT | X | X | X |
+| Luzerner Kantonsspital: Patientenanmeldung | M5 | X |  | –<sup>–</sup> | A, E | KT |  | –<sup>X</sup> | X |
 | Luzerner Psychiatrie | M5 | X |  | –<sup>–</sup> | A, E | KT |  | –<sup>–</sup> | – |
 | Ausgleichskasse Luzern | M2 | X | X | X | B bis F | KT | X | X | X |
 | IV-Stelle Luzern | M3 | X |  | –<sup>–</sup> | B, E | KT | X | X | X |
@@ -156,11 +158,12 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 | Luzerner Polizei: Kantonales Passbüro | M2 | X | X | X | A, B, E, F | KT | X | X | X |
 | Amt für Migration | M2 | X | X | X | B bis E | KT | X |  | –<sup>–</sup> |
 | Strassenverkehrsamt | M5 | X |  | –<sup>–</sup> | A, B, E | KT | X | X | X |
-| DS Militär, Zivilschutz und Justizvollzug: Militär | M7 | X |  | –<sup>–</sup> | B, D, E | KT |  | –<sup>X</sup> | X |
+| DS Militär, Zivilschutz und Justizvollzug: Militär | M2 | X |  | –<sup>–</sup> | A, B, D, E | KT |  | –<sup>X</sup> | X |
 | DS Militär, Zivilschutz und Justizvollzug: Zivilschutz | M7 | X | X | X | B, D, E | KT |  | –<sup>X</sup> | X |
+| DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und | M2 |  | –<sup>–</sup> |  | –<sup>A bis F</sup> | KT | X | X | – |
+| Bewährungsdienste |  |  |  |  |  |  |  |  |  |
 | Handelsregisteramt | M4 |  | –<sup>–</sup> |  | –<sup>B</sup> | KT | X |  | –<sup>–</sup> |
-| Regierungsstatthalter und -statthalterinnen | M2 | X |  | –<sup>–</sup> | A bis F | KT | X |  | –<sup>–</sup> |
-| Staatsanwaltschaft | M2 | X | X |  | –<sup>B, E</sup> | KT | X |  | –<sup>–</sup> |
+| Staatsanwaltschaft | M2 | X | X |  | –<sup>A, B, E</sup> | KT | X | X | X |
 | Gebäudeversicherung Luzern | M7 |  | –<sup>X</sup> | X | B, E | KT |  | –<sup>–</sup> | – |
 | Gerichte |  |  |  |  |  |  |  |  |  |
 | Obergericht | M2 | X |  | –<sup>–</sup> | B, E | KT | X |  | –<sup>–</sup> |
@@ -170,7 +173,7 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 | Konkursämter | M2 | X |  | –<sup>–</sup> | B, E | KT | X |  | –<sup>–</sup> |
 | Schlichtungsbehörde für Miete und Pacht | M7 | X | X | X | B | KT |  | –<sup>–</sup> | – |
 
-– = keine Berechtigung X = Berechtigung
+– = keine Berechtigung    X = Berechtigung
 
 (1) Merkmalsgruppe gemäss Anhang A1-1
 
@@ -182,24 +185,19 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 
 (5) Bezug von Ereignismeldungen gemäss Anhang A1-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
 
-(6) Raum: Gemeinden erhalten die Zugriffsberechtigung für ihr Gemeindegebiet (GD), kantonale Stellen für den ganzen Kanton (KT)
+(6) Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
 
 (7) Historie: Berechtigung, bisherige Verläufe einer Person auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 
 (8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 
-(9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement 7 8
+(9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement 8
 
-Anhang 2[^art_8-2]
+Anhang 2 [^art_8-2]
 
-Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung) 9
+Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)
 
-Bauprojekte und Baustatistik
-
-| Angaben zu Bauprojekten | X | –<sup>–</sup> | –<sup>–</sup> | – |
-|---|---|---|---|---|
-| Angaben zur Baustatistik | X | –<sup>–</sup> | –<sup>–</sup> | – |
-| – = keine Berechtigung | X = Berechtigung |
+A2-1 Merkmalsgruppen 9
 
 A2-2 Ereignisgruppen
 
@@ -213,17 +211,24 @@ A2-2 Ereignisgruppen
 
 A2-3 Zugriffsberechtigung Stellen
 
-| Merkmalsgruppe | Identifikatoren | Ereignisgruppen | Raum | Historie Export | Abo | | |
+| Merkmals-   Identifikatoren  Ereignis- | Raum  Historie Export | Abo | | | | | |
 |---|---|---|---|---|---|---|---|
-| Stellen | EGID | EWID |
+| gruppe | gruppen |
+| Stellen | EGID   EWID |
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) |
 
 Lustat Statistik Luzern
 
-|  | M1 | X | X | A, B, C | KT | X | X | X |
+| M1 | X | X | A, B, C | KT | X | X | X |
+|---|---|---|---|---|---|---|---|
+
+Zentrale Statistikstelle und registerführende Stelle
+
+Gemeinden
+
+| Baubewilligungsbehörde | M1 | X | X | A, B, C | GD | X | X | X |
 |---|---|---|---|---|---|---|---|---|
-| Zentrale Statistikstelle und registerführende Stelle |  |  |  |  |  |  |  |  |
-| Gemeinden Baubewilligungsbehörde Einwohnerkontrolle | M1 M1 | X X | X X | A, B, C A, B, C | GD GD | X X | X X | X X |
+| Einwohnerkontrolle | M1 | X | X | A, B, C | GD | X | X | X |
 
 Departemente/Dienststellen(DS)/Abteilungen/öffentlich-rechtliche Anstalten
 
@@ -232,20 +237,34 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 | DS Landwirtschaft und Wald | M2 | X | X | A, B | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 | DS Raumentwicklung, Wirtschaftsförderung und | M2 | X | X |  | –<sup>KT</sup> | X | X | – |
-| Geoinformation (rawi): Raumplanung DS rawi: Bewilligungs- und Koordinationszentrale DS rawi: Geoinformation und Vermessung DS Umwelt und Energie | M4 M3 M2 | X X X | X X X | A, B | –<sup>KT</sup> KT –<sup>KT</sup> | X X | X –<sup>X</sup> X | – X – |
+| Geoinformation (rawi): Raumplanung |  |  |  |  |  |  |  |  |
+| DS rawi: Bewilligungs- und Koordinationszentrale | M1 | X | X | A, B, C | KT | X | X | – |
+| DS rawi: Geoinformation und Vermessung | M3 | X | X | A, B | KT |  | –<sup>X</sup> | X |
+| DS Umwelt und Energie | M2 | X | X |  | –<sup>KT</sup> | X | X | – |
 | DS Verkehr und Infrastruktur (vif): Planung Strassen, | M5 | X |  | –<sup>–</sup> | KT |  | –<sup>X</sup> | – |
-| Lärmschutz DS vif: Naturgefahren | M5 | X |  | –<sup>–</sup> | KT |  | –<sup>X</sup> | – |
+| Lärmschutz |  |  |  |  |  |  |  |  |
+| DS vif: Naturgefahren | M5 | X |  | –<sup>–</sup> | KT |  | –<sup>X</sup> | – |
 | Bildungs- und Kulturdepartement |  |  |  |  |  |  |  |  |
-| DS Hochschulbildung und Kultur: | M6 | X |  | –<sup>A</sup> | KT | X | X | X |
-| Denkmalpflege |  |  |  |  |  |  |  |  |
-| Finanzdepartement DS Steuern | M2 | X | X | A, B | KT | X | X | X |
-| Gesundheits- und Sozialdepartement Ausgleichskasse Luzern IV-Stelle Luzern | M2 M4 | X X | X X | A, B | KT –<sup>KT</sup> | X | X –<sup>–</sup> | X – |
+| DS Hochschulbildung und Kultur: Denkmalpflege | M6 | X |  | –<sup>A</sup> | KT | X | X | X |
+| Finanzdepartement |  |  |  |  |  |  |  |  |
+| DS Steuern | M2 | X | X | A, B | KT | X | X | X |
+| Gesundheits- und Sozialdepartement |  |  |  |  |  |  |  |  |
+| Ausgleichskasse Luzern | M2 | X | X | A, B | KT | X | X | X |
+| IV-Stelle Luzern | M4 | X | X |  | –<sup>KT</sup> |  | –<sup>–</sup> | – |
 | DS Lebensmittelkontrolle und Veterinärwesen: | M6 | X | X | A | KT | X | X | – |
 | Veterinärwesen |  |  |  |  |  |  |  |  |
-| Justiz- und Sicherheitsdepartement Luzerner Polizei Amt für Migration DS Militär, Zivilschutz und Justizvollzug: Zivilschutz Gebäudeversicherung Luzern | M4 M4 M5 M2 | X X X X | X X X | –<sup>A</sup> A, B | –<sup>KT</sup> –<sup>KT</sup> KT KT | X | –<sup>–</sup> –<sup>–</sup> –<sup>X</sup> X | – – – X |
-| Gerichte Verwaltungsgericht Grundbuchämter, Leitung Gruppe Grundbuch Konkursämter Schlichtungsbehörde für Miete und Pacht | M4 M4 M4 M4 | X X X X | X X X X | A, B A, B A, B | –<sup>KT</sup> KT KT KT | X X | –<sup>X</sup> –<sup>–</sup> | –<sup>–</sup> X –<sup>–</sup> – |
+| Justiz- und Sicherheitsdepartement |  |  |  |  |  |  |  |  |
+| Luzerner Polizei | M4 | X | X |  | –<sup>KT</sup> |  | –<sup>–</sup> | – |
+| Amt für Migration | M4 | X | X |  | –<sup>KT</sup> |  | –<sup>–</sup> | – |
+| DS Militär, Zivilschutz und Justizvollzug: Zivilschutz | M4 | X |  | –<sup>A</sup> | KT |  | –<sup>X</sup> | X |
+| Gebäudeversicherung Luzern | M2 | X | X | A, B | KT | X | X | X |
+| Gerichte |  |  |  |  |  |  |  |  |
+| Verwaltungsgericht | M4 | X | X |  | –<sup>KT</sup> | X |  | –<sup>–</sup> |
+| Grundbuchämter, Leitung Gruppe Grundbuch | M4 | X | X | A, B | KT |  | –<sup>X</sup> | X |
+| Konkursämter | M4 | X | X | A, B | KT | X |  | –<sup>–</sup> |
+| Schlichtungsbehörde für Miete und Pacht | M4 | X | X | A, B | KT |  | –<sup>–</sup> | – |
 
-– = keine Berechtigung X = Berechtigung
+– = keine Berechtigung    X = Berechtigung
 
 (1) Merkmalsgruppe gemäss Anhang A2-1
 
@@ -255,7 +274,7 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 
 (4) Bezug von Ereignismeldungen gemäss Anhang A2-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
 
-(5) Raum: Gemeinden erhalten die Zugriffsberechtigung für ihr Gemeindegebiet (GD), kantonale Stellen für den ganzen Kanton (KT)
+(5) Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
 
 (6) Historie: Berechtigung, bisherige Verläufe eines Gebäudes oder einer Wohnung auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 
@@ -267,17 +286,22 @@ Anhang 3 [^art_8-3]
 
 Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung) 12
 
-A3-2 Ereignisgruppen
+A3-2     Ereignisgruppen
 
-|  |  |  |  | 13 |
-|---|---|---|---|---|
-| A3-3 Zugriffsberechtigung Stellen Merkmals- | Identifikatoren | Ereignis- | Raum Historie Export | Abo |
-| Stellen | gruppe | gruppen |
+Ereignisse Ereignisgruppen
 
-ENTID BURID EGID
+| A | Unternehmen | Zugang Abgang Andere Mutation |
+|---|---|---|
+| B | Örtliche Einheiten (Arbeitsstätten) | Neueröffnung (ex nihilo) Interkantonaler Zugang, Wegzug Intrakantonaler, intrakommunaler Umzug Zugang, Abgang ausserkantonale örtliche Einheit Mutation ausserkantonale örtliche Einheit Inaktivierung, (Re-)Aktivierung Löschung, physische Lösung Namensänderung Änderung der Rechtsform |
+| C | Übrige | Änderung statistischer und technischer Merkmale |
 
-| (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) |
+13
+
+A3-3    Zugriffsberechtigung Stellen
+
+| Stellen | Merkmalsgruppe | Identifikatoren ENTID BURID EGID | Ereignis-Raum Historie Export  Abo gruppen | | | | | |
 |---|---|---|---|---|---|---|---|---|
+| (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) |
 
 Lustat Statistik Luzern
 
@@ -297,10 +321,7 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 
 | DS Landwirtschaft und Wald | M2 | X | X | X | A, B, C | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|---|
-| DS Raumentwicklung, Wirtschaftsförderung und Geoinformation (rawi): Raumplanung | M5 | X | X | X | A, B | KT | X | X | X |
-| DS rawi: Bewilligungs- und Koordinationszentrale | M3 | X | X | X |  | –<sup>KT</sup> |  | –<sup>–</sup> | – |
-| DS rawi: Volkswirtschaft und Regionalentwicklung | M3 | X | X | X | A, B | KT | X | X | – |
-| DS rawi: Geoinformation und Vermessung DS Umwelt und Energie DS Verkehr und Infrastruktur (vif): Naturgefahren | M5 M3 M4 | X X X | X X X | X X X | A, B A, B | KT KT –<sup>KT</sup> | X | –<sup>X</sup> X –<sup>X</sup> | X – – |
+| DS Raumentwicklung, Wirtschaftsförderung und Geoinformation (rawi): Raumplanung DS rawi: Bewilligungs- und Koordinationszentrale DS rawi: Volkswirtschaft und Regionalentwicklung DS rawi: Geoinformation und Vermessung DS Umwelt und Energie DS Verkehr und Infrastruktur (vif): Naturgefahren | M5 M3 M3 M5 M3 M4 | X X X X X X | X X X X X X | X X X X X X | A, B – A, B A, B A, B | KT KT KT KT KT –<sup>KT</sup> | X X X | X –<sup>–</sup> X –<sup>X</sup> X –<sup>X</sup> | X – – X – – |
 | Bildungs- und Kulturdepartement |  |  |  |  |  |  |  |  |  |
 | DS Berufs- und Weiterbildung | M4 | X | X |  | –<sup>A, B</sup> | KT |  | –<sup>X</sup> | X |
 | Finanzdepartement |  |  |  |  |  |  |  |  |  |
@@ -313,20 +334,19 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 | Veterinärwesen |  |  |  |  |  |  |  |  |  |
 | DS Wirtschaft und Arbeit (wira): Arbeitsämter, RAV | M3 | X | X |  | –<sup>A, B</sup> | KT |  | –<sup>X</sup> | – |
 | DS wira: Stab Recht | M3 | X | X |  | –<sup>A, B</sup> | KT | X |  | –<sup>–</sup> |
-| DS wira: Stab Support DS wira: Arbeitslosenkasse DS wira: Industrie- und Gewerbeaufsicht | M3 M3 M3 | X X X | X X X | – – | –<sup>A, B</sup> A, B | KT KT –<sup>KT</sup> | X | –<sup>X</sup> –<sup>–</sup> | X – –<sup>–</sup> |
-| Ausgleichskasse Luzern | M3 | X | X |  | –<sup>A, B</sup> | KT |  | –<sup>X</sup> | X |
+| DS wira: Stab Support DS wira: Arbeitslosenkasse DS wira: Industrie- und Gewerbeaufsicht Ausgleichskasse Luzern | M3 M3 M3 M3 | X X X X | X X X X | – – – | –<sup>A, B</sup> A, B A, B | KT KT –<sup>KT</sup> KT | X | –<sup>X</sup> –<sup>–</sup> –<sup>X</sup> | X – –<sup>–</sup> X |
 | IV-Stelle Luzern | M3 | X | X |  | –<sup>–</sup> | KT |  | –<sup>X</sup> | – |
 | Justiz- und Sicherheitsdepartement |  |  |  |  |  |  |  |  |  |
 | Luzerner Polizei | M3 | X | X | X | A, B | KT |  | –<sup>–</sup> | – |
 | Amt für Migration | M4 | X | X |  | –<sup>A, B</sup> | KT |  | –<sup>–</sup> | – |
-| Strassenverkehrsamt | M3 | X | X | X | A, B | KT |  | –<sup>–</sup> | – |
+| Strassenverkehrsamt | M3 | X | X | X | A, B | KT |  | –<sup>X</sup> | X |
 | Gerichte |  |  |  |  |  |  |  |  |  |
 | Obergericht | M4 | X | X |  | –<sup>–</sup> | KT | X |  | –<sup>–</sup> |
 | Verwaltungsgericht | M4 | X | X |  | –<sup>–</sup> | KT | X |  | –<sup>–</sup> |
 | Grundbuchämter, Leitung Gruppe Grundbuch | M4 | X | X |  | –<sup>A, B</sup> | KT | X | X | X |
 | Konkursämter | M4 | X | X |  | –<sup>A, B</sup> | KT | X |  | –<sup>–</sup> |
 
-– = keine Berechtigung X = Berechtigung
+– = keine Berechtigung    X = Berechtigung
 
 (1) Merkmalsgruppe gemäss Anhang A3-1
 
@@ -338,7 +358,7 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 
 (5) Bezug von Ereignismeldungen gemäss Anhang A3-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
 
-(6) Raum: Gemeinden erhalten die Zugriffsberechtigung für ihr Gemeindegebiet (GD), kantonale Stellen für den ganzen Kanton (KT)
+(6) Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
 
 (7) Historie: Berechtigung, bisherige Verläufe eines Unternehmens oder Betriebs auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 
@@ -346,20 +366,8 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 
 (9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
 
-[^art_8-1]: Fassung gemäss Änderung vom 18. September 2012, in Kraft seit dem 1. Oktober 2012 (G 2012 235).
-[^art_8-2]: Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 362).
-[^art_8-3]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 56).
+[^art_8-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 333).
+[^art_8-2]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 333).
+[^art_8-3]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 333).
 
-Interkantonaler Zugang, Wegzug
-
-Intrakantonaler, intrakommunaler Umzug
-
-Zugang, Abgang ausserkantonale örtliche Einheit
-
-Mutation ausserkantonale örtliche Einheit
-
-Löschung, physische Lösung
-
-Änderung der Rechtsform
-
-Änderung statistischer und technischer Merkmale
+Bauprojekte und Baustatistik
