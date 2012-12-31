@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [381.3](381.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE |  | 2006-01-01 | 2010-01-26 |
 | [381.30](381.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE |  | 2005-08-30 | 2009-03-17 |
 | [381.31](381.31%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20IVSE.md) | Interkantonale Vereinbarung für soziale Einrichtungen IVSE |  | 2006-01-01 | 2007-09-14 |
+| [381.4](381.4%20Gesetz%20%C3%BCber%20die%20soziale%20Sicherung%20und%20Integration%20von%20Menschen%20mit%20Behinderung%20%28BehG%29.md) | Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung | BehG | 2013-01-01 | 2013-01-01 |
 | [381.917](381.917%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20das%20regionale%20Pflegeheim%20in%20Gossau.md) | Grossratsbeschluss über den Staatsbeitrag an das regionale Pflegeheim in Gossau |  | 1975-01-09 | 1975-01-09 |
 | [381.924](381.924%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20Kirchberg.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims Kirchberg |  | 1988-04-07 | 1988-04-07 |
 | [381.925](381.925%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20Umbau%20und%20Erweiterung%20des%20Alters-%20und%20Pflegeheims%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an Umbau und Erweiterung des Alters- und Pflegeheims Lindenhof in St.Gallen |  | 1990-11-08 | 1990-11-08 |
