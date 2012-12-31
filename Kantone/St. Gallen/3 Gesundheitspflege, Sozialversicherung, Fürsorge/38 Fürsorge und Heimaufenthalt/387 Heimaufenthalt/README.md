@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [387.21](387.21%20Verordnung%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20IVSE.md) | Verordnung zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE |  | 1999-07-01 | 2009-06-01 |
+| [387.21](387.21%20Verordnung%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20IVSE.md) | Verordnung zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE |  | 1999-07-01 | 2013-01-01 |
