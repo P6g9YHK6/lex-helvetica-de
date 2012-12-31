@@ -3,192 +3,153 @@ canton: "BL"
 nr: "545"
 title: "Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien"
 link: "https://bl.clex.ch/app/de/texts_of_law/545"
-version_date: "2007-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2009-10-15"
 in_force_since: "1980-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1 Erlasstitel Filmgesetz
+# Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien
 
-SGS-Nr.
+Vom 15.10.2009 (Stand 01.01.2013)
 
-# Filmgesetz
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der Kantonsverfassung[^preamble-1], beschliesst:[^preamble-2]
 
-GS-Nr. 27.489
+[^preamble-1]: GS 29.276, SGS 100
+[^preamble-2]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 24. Dezember 2009.
 
-Erlassdatum 3. März 1980 (LRV 1979-061)
-
-Vom 3. März 1980<sup>1</sup> In Kraft seit 1. Juli 1980
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), GS 27.489 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr Der Landrat des Kantons Basel-Landschaft beschliesst:
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-## 1. Allgemeine Bestimmungen
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
+## 1 Allgemeines
 
 ### § 1 Zweck <a id="art-1"></a>
 
-Dieses Gesetz hat zum Zweck:
+<sup>1</sup> Dieses Gesetz hat zum Zweck:
 
 - a. die öffentliche Filmvorführung zu regeln,
-- b. die Zulassungsbestimmungen für Kinder und Jugendliche zu geeigneten Filmen festzulegen,
-- c. die Filmkultur zu fördern.
+- b. Zulassungsbestimmungen für Kinder und Jugendliche zu geeigneten Filmen festzulegen,
+- c. Grundsätze zum Schutze der Kinder und Jugendlichen betreffend der Abgabe von elektronischen Trägermedien aufzustellen.
 
-### § 2 Geltungsbereich <a id="art-2"></a>
+## 2 Öffentliche Filmvorführungen
 
-<sup>1</sup> Dieses Gesetz gilt für alle öffentlichen Filmvorführungen.
+### § 2 Begriff der Öffentlichkeit <a id="art-2"></a>
 
-<sup>2</sup> Eine Vorführung gilt als öffentlich, wenn der Kreis der Besucher nicht beschränkt und nicht bestimmbar ist.
+<sup>1</sup> Eine Vorführung gilt als öffentlich, wenn sie nicht nur einem bestimmten, eng begrenzten Personenkreis zugänglich ist.
 
-<sup>3</sup> Um Umgehungen dieses Gesetzes zu verhindern, kann der Regierungsrat auch nichtöffentliche Vorführungen, für die in irgendeiner Form ein Eintrittsgeld verlangt wird, diesem Gesetz unterstellen.
+<sup>2</sup> Um Umgehungen dieses Gesetzes zu verhindern, kann die Sicherheitsdirektion auch nichtöffentliche Vorführungen, für die in irgendeiner Form ein Eintrittsentgelt verlangt wird, diesem Gesetz unterstellen, sofern dies im öffentlichen Interesse geboten erscheint.
 
-## 2. Filmvorführungen
+### § 3 Beschränkung der Filmvorführung <a id="art-3"></a>
 
-### § 3 Betriebsbewilligung <a id="art-3"></a>
+<sup>1</sup> Öffentliche Filmvorführungen sind von 05.00 Uhr bis 01.00 Uhr, in den Nächten auf den Samstag und den Sonntag und vor Feiertagen bis um 02.00 Uhr gestattet.
 
-<sup>1</sup> Regelmässige Filmvorführungen dürfen nur in Räumen und an Standorten stattfinden, die den bau-, feuer- und verkehrspolizeilichen Anforderungen entsprechen.
+<sup>2</sup> Bei besonderen Anlässen oder nach Massgabe der örtlichen Verhältnisse können kürzere oder längere Öffnungszeiten verfügt werden.
 
-<sup>2</sup> Zur Eröffnung und zur Umwandlung von Betrieben der Filmvorführung bedarf es einer Bewilligung der Polizeidirektion.
+### § 4 Zutrittsberechtigung <a id="art-4"></a>
 
-In der Volksabstimmung vom 8. Juni 1980 angenommen.
+<sup>1</sup> Ab dem 16. Altersjahr besteht unter Vorbehalt besonderer Anordnungen der Medienkommission freier Zutritt zu den öffentlichen Filmvorführungen.
 
-78 - 1.1.2007 2
+<sup>2</sup> Kinder und Jugendliche unter 16 Jahren dürfen öffentliche Filmvorführungen besuchen, für die die Medienkommission ein tieferes Zutrittsalter festgesetzt hat.
 
-| Der Regierungsrat legt die Voraussetzungen für die Erteilung und den Entzug | § 9 | Zutrittsberechtigung |
-|---|---|---|
-| der Betriebsbewilligung fest. | 1 |
+<sup>3</sup> Die Medienkommission erklärt nur Filme für Personen unter 16 Jahren zugänglich, die für die betreffende Altersstufe geeignet sind. Nicht geeignet sind Filme, welche die geistig-seelische Entwicklung oder das soziale Verhalten von Kindern und Jugendlichen beeinträchtigen können.
 
-Kindern und Jugendlichen unter 16 Jahren ist der Besuch von Filmvorführungen untersagt. Ausgenommen von diesem Verbot sind begleitete Schulklassen und organisierte, geführte Jugendgruppen sowie 14- und 15jährige in Begleitung ihres
+<sup>4</sup> Die Medienkommission kann in Abweichung zu Absatz 1 das Zutrittsalter auf 18 Jahre erhöhen, wenn die geistig-seelische Entwicklung oder das soziale Verhalten von mehr als 16 und weniger als 18 Jahre alten Personen gefährdet sind.
 
-### § 4 Vorführbewilligung <a id="art-4"></a>
+<sup>5</sup> Im Rahmen einer öffentlichen Filmvorführung dürfen andere Filme, Filmteile oder Vorfilme usw. nur vorgeführt werden, wenn diese für die zugelassene Altersstufe ebenfalls geeignet sind.
 
-gesetzlichen Vertreters.
+### § 5 Tieferes Zutrittsalter in Begleitung einer erziehungsberechtigten Person <a id="art-5"></a>
 
-<sup>1</sup> Zum Vorführen von Filmen bedarf es einer Bewilligung der Polizeidirektion.
+<sup>1</sup> In Begleitung einer erziehungsberechtigten oder von dieser bevollmächtigten erwachsenen Person dürfen Kinder und Jugendliche öffentliche Filmvorführungen besuchen, wenn sie das für den besuchten Film geltende Zutrittsalter nicht um mehr als drei Jahre unterschreiten.
 
-<sup>2</sup> Kinder und Jugendliche unter 16 Jahren dürfen Filmvorführungen besuchen, die
+<sup>2</sup> Die Medienkommission kann in besonderen Fällen das tiefere Zutrittsalter einschränken oder aufheben, wenn dieses die geistig-seelische Entwicklung oder das soziale Verhalten von Kindern oder Jugendlichen gefährdet.
 
-<sup>2</sup> Keiner Bewilligung bedürfen nichtgewerbsmässige Vorführungen, z.B. von von der Filmkommission speziell freigegeben werden. erzieherischen, kirchlichen, wissenschaftlichen, künstlerischen und gemeinnützi-
+### § 6 Kontrollpflicht der Veranstaltenden <a id="art-6"></a>
 
-<sup>3</sup> Filme, zu deren Vorführung Kinder und Jugendliche unter 16 Jahren Zutritt gen Vereinigungen. haben sollen, sind der Filmkommission spätestens 10 Tage vor der Aufführung durch den Veranstalter zu melden.
+<sup>1</sup> Die Veranstaltenden der öffentlichen Filmvorführung müssen das zugelassene Zutrittsalter für jede einzelne öffentliche Filmvorführung am Eingang oder an der Kinokasse gut sichtbar bekannt machen.
 
-### § 5 Voraussetzungen für die Erteilung der Vorführbewilligung <a id="art-5"></a>
+<sup>2</sup> Die Veranstaltenden der öffentlichen Filmvorführung oder ihre beauftragten Angestellten haben in Zweifelsfällen anhand eines Ausweises festzustellen, ob die Besucherinnen und Besucher das festgesetzte Mindestalter erreicht haben.
 
-<sup>1</sup> Die Vorführbewilligung wird einer natürlichen Person erteilt, die handlungsfähig
+<sup>3</sup> Die Veranstaltenden sind für die Einhaltung der Zutrittsbeschränkungen verantwortlich.
 
-### § 10 Kontrolle <a id="art-10"></a>
+## 3 Jugendschutz bei der Abgabe von elektronischen Trägermedien
 
-und die gut beleumundet ist und die für die Leitung des Kinobetriebes oder der
+### § 7 Grundsatz <a id="art-7"></a>
 
-<sup>1</sup> In den Ankündigungen solcher Filme ist anzugeben, für welche Altersstufe die Veranstaltung verantwortlich zeichnet. Filme freigegeben sind. Das Mindestzutrittsalter ist am Eingang oder an der
+<sup>1</sup> Elektronische Trägermedien wie Videofilme, DVDs, Computer-, Konsolen- oder Videospiele und vergleichbare Produkte dürfen an Kinder und Jugendliche nur abgegeben oder zur Verfügung gestellt werden, wenn sie für deren Alter geeignet sind. Ausgenommen davon ist die Abgabe durch die erziehungsberechtigten Personen nach Massgabe der elterlichen Verantwortung.
 
-<sup>2</sup> Die Bewilligung wird befristet erteilt. Der Regierungsrat setzt die Frist fest. Kasse gut sichtbar bekanntzugeben.
+<sup>2</sup> Absatz 1 gilt auch für Vertriebsarten ohne persönlichen Kontakt.
 
-<sup>3</sup> Die Bewilligung kann entzogen werden, wenn die Vorschriften dieses Gesetzes
+### § 8 Altersbeschränkungen <a id="art-8"></a>
 
-<sup>2</sup> Der Veranstalter ist für die Kontrolle der Zutrittsberechtigung verantwortlich. verletzt oder nicht mehr erfüllt sind.
+<sup>1</sup> Bei der gewerbsmässigen oder entgeltlichen Abgabe elektronischer Trägermedien haben sich die abgebenden Personen oder Stellen an die Empfehlungen der Herstellerinnen und Hersteller, die von der Medienkommission anerkannten Bewertungssysteme oder die Beurteilung durch die Medienkommission zu halten. Dasselbe gilt für das öffentliche Aufstellen zum Gebrauch.
 
-### § 6 Gebühren <a id="art-6"></a>
+<sup>2</sup> Für Medienprodukte mit verschiedenen Altersangaben gilt die höchste Altersangabe. Medienprodukte, die keine Altersangaben enthalten, werden wie solche mit der Altersangabe 18 behandelt. Ausgenommen davon sind
 
-## 4. Filmkultur
+- a. klar als solche gekennzeichnete Informations-, Instruktions- und Lehrfilme;
+- b. ältere Filme ohne Altersangabe, sofern keine Beeinträchtigung der geistigseelischen Entwicklung oder des sozialen Verhaltens von Kindern und Jugendlichen zu befürchten ist.
 
-<sup>1</sup> Für die Bewilligung zur Eröffnung und zur Umwandlung von Betrieben der Filmvorführung (Betriebsbewilligung) hat der Gesuchsteller eine dem Aufwand
+<sup>3</sup> Die abgebende Person oder Stelle haben in Zweifelsfällen anhand eines Ausweises festzustellen, ob die Konsumentinnen und Konsumenten das festgesetzte Mindestalter erreicht haben. Kann der Altersnachweis nicht erbracht werden, so ist die Aushändigung des Mediums oder der Zugang dazu zu verweigern.
 
-### § 11 Förderung <a id="art-11"></a>
+## 4 Medienkommission
 
-entsprechende Gebühr von 100 bis 1000 Franken zu entrichten. Allfällige durch die Untersuchung entstandene ausserordentliche Kosten und die Leistung von Der Kanton fördert die Filmerziehung inner- und ausserhalb der öffentlichen Kostenvorschüssen bleiben vorbehalten. Schulen. Er kann Beiträge zur Filmförderung und zur Unterstützung der Filmkultur ausrichten.
+### § 9 Bestand <a id="art-9"></a>
 
-<sup>2</sup> Für die Vorführbewilligung oder deren Erneuerung wird eine Gebühr von 10 bis 200 Franken erhoben.
+<sup>1</sup> Der Regierungsrat wählt eine Medienkommission. Sie besteht aus fünf bis neun Fachpersonen insbesondere aus den Bereichen Pädagogik, Sozialwissenschaften, Kino, Unterhaltungsmedien, Kultur und Recht.
 
-<sup>3</sup> Der Regierungsrat regelt das Verfahren.
+<sup>2</sup> Die Kommission konstituiert sich selbst.
 
-## 5. Filmkommission
+<sup>3</sup> Den Mitgliedern ist zur Wahrnehmung ihrer Aufsichtsfunktion jederzeit Zutritt zu den öffentlich zugänglichen Geschäftsräumen und unentgeltlich zu allen Filmvorführungen zu gewähren. Wird die Kommission gemeinsam mit anderen Kantonen geführt, gilt dies für alle Filmvorführungen in den betreffenden Kantonen.
 
-### § 7 Beschränkung der Filmvorführung <a id="art-7"></a>
+<sup>4</sup> Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über eine gemeinsame Medienkommission definitiv schliessen. Die Vereinbarungen sind zu veröffentlichen. Die Zutrittsrechte gemäss Absatz 3 stehen allen Mitgliedern der gemeinsamen Kommission zu.
 
-| 1 | § 12 | Bestand |
-|---|---|---|
+### § 10 Aufgabenbereich <a id="art-10"></a>
 
-Am Karfreitag, Ostersonntag, Pfingstsonntag, Bettag und Weihnachtstag dürfen keine Filmvorführungen stattfinden. Am Heiligen Abend sind die Kinos von 19 Uhr <sup>1</sup>  Der Regierungsrat wählt eine Filmkommission von 7 Mitgliedern, von denen je an geschlossen zu halten. 1 Mitglied der Erziehungs- und der Polizeidirektion angehört.
+<sup>1</sup> Die Medienkommission ist zuständig für:
 
-<sup>2</sup> Der Regierungsrat kann weitere zeitliche Beschränkungen festlegen. <sup>2</sup> Die Kommission konstituiert sich selbst.
+- a. die Aufsicht über die Einhaltung der Vorschriften dieses Gesetzes;
+- b. die Festlegung von Altersgrenzen gemäss den §§ 4, 5 und 8;
+- c. die Anerkennung von Bewertungssystemen oder Herstellerempfehlungen.
 
-<sup>3</sup> Die Mitglieder haben zum Besuch aller Filmvorführungen im Kanton freien Zutritt. Die Polizeidirektion stellt einen persönlichen Ausweis aus.
+### § 11 Gebühren <a id="art-11"></a>
 
-## 3. Jugendschutz
+<sup>1</sup> Die Medienkommission erhebt für ihre Verfügungen Gebühren. Die Höhe der Gebühren richtet sich nach dem Kostendeckungsprinzip und dem Äquivalenz- und Interessenprinzip und beläuft sich auf 50 - 2'000 Fr. Der Regierungsrat erlässt einen Gebührentarif.
 
-### § 13 Aufgabenbereich <a id="art-13"></a>
+### § 12 Beschwerde <a id="art-12"></a>
 
-### 2
+<sup>1</sup> Gegen Verfügungen der Medienkommission kann innert 10 Tagen ab Zustellung schriftlich und begründet Beschwerde beim Regierungsrat des Kantons Basel-Landschaft erhoben werden.
 
-#### § 8 <a id="art-8"></a>
+<sup>2</sup> Wird die Medienkommission gemeinsam mit anderen Kantonen geführt, bestimmt die Vereinbarung den Rechtsweg.
 
-Grundsatz <sup>1</sup>  Die Filmkommission ist zuständig zur Bewilligung von Filmvorführungen für Kinder und Jugendliche unter 16 Jahren. Filme, welche die geistig-seelische Entwicklung und das soziale Verhalten von
+## 5 Strafbestimmung
 
-<sup>2</sup> Kindern und Jugendlichen beeinträchtigen können, dürfen diesen nicht vorgeführt Sie begutachtet und stellt Antrag an die Polizeidirektion zu: werden. a. Gesuchen um Eröffnung oder Umwandlung von Betrieben der Filmvorführung und um Erteilung der Vorführbewilligung,
+### § 13 Strafbestimmung <a id="art-13"></a>
 
-78 - 1.1.2007 5
+<sup>1</sup> Wer vorsätzlich
 
-| b. | Gesuchen um Aufhebung der zeitlichen Beschränkung der Filmvorführung, | c. | die Kantonale Vollziehungsverordnung vom 27. Mai 1963 zum Bundes- |
-|---|---|---|---|
+- a. die zeitliche Beschränkung gemäss § 3 missachtet,
+- b. gegen die Bestimmungen des Jugendschutzes gemäss den §§ 4 - 8 verstösst,
 
-gesetz über das Filmwesen vom 28. September 1962, c. Verfahren über den Entzug der Betriebs- oder Vorführbewilligung. d. der Regierungsratsbeschluss vom 23. Dezember 1963 betreffend die Gebühren für die Eröffnung und Umwandlung von Betrieben der Filmvorführung.
+## 6 Schlussbestimmungen
 
-<sup>3</sup> Sie unterbreitet der Erziehungsdirektion:
+### § 14 Änderung bestehenden Rechts <a id="art-14"></a>
 
-a. Vorschläge über die Förderung der Filmerziehung innerhalb der öffentlichen
+<sup>1</sup> Das kantonale Alkohol- und Tabakgesetz vom 22. Juni 2006[^art_14-1] wird wie folgt geändert: ...[^art_14-2]
 
-#### § 17 Inkrafttreten <a id="art-17"></a>
+[^art_14-1]: GS 35.1004, SGS 905
+[^art_14-2]: GS 37.1225
 
-Schulen, Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.<sup>3</sup> b. Vorschläge über die Förderung der Filmerziehung ausserhalb der öffentlichen Schulen durch Veranstaltungen, die nicht Erwerbszwecken dienen (Jugend- und Erwachsenenbildung),
+### § 15 Aufhebung bestehenden Rechts <a id="art-15"></a>
 
-c. Vorschläge zur Unterstützung von Institutionen, Organisationen und Veranstaltungen mit filmkulturellen Zielsetzungen,
+<sup>1</sup> Das Filmgesetz vom 3. März 1980[^art_15-1] wird aufgehoben.
 
-d. Vorschläge zur Unterstützung des Filmschaffens von kantonalem und regionalem Interesse,
+[^art_15-1]: GS 27.489, SGS 545
 
-e. Anträge zu Gesuchen um Ausrichtung von Beiträgen zur Förderung der Filmerziehung oder der Filmkultur.
+### § 16 Inkrafttreten <a id="art-16"></a>
 
-#### § 14 Beschwerde <a id="art-14"></a>
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^art_16-1].
 
-Gegen Verfügungen der Filmkommission betreffend Jugendfreigabe von Filmen kann bei der Polizeidirektion Beschwerde erhoben werden.
+[^art_16-1]: Vom Regierungsrat am 18. Dezember 2012 auf den 1. Januar 2013 in Kraft gesetzt.
 
-## 6. Schlussbestimmungen
+GS 37.1225
 
-<sup>1</sup>
+## Anhänge
 
-### § 15 Strafbestimmung <a id="art-15"></a>
-
-Wer vorsätzlich oder fahrlässig
-
-a. Filme vorführt, ohne die erforderliche Bewilligung zu besitzen,
-
-b. die zeitliche Beschränkung der Filmvorführung missachtet,
-
-c. gegen die Bestimmungen des Jugendschutzes gemäss den §§ 8-10 verstösst,
-
-wird mit Busse bestraft.
-
-### § 16 Aufhebung bisherigen Rechts <a id="art-16"></a>
-
-Es werden aufgehoben:
-
-<sup>2</sup> a. das Gesetz vom 14. Mai 1923 betreffend das Kinematographenwesen,
-
-<sup>3</sup> b. das Regulativ vom 8. Juni 1923 betreffend die Gebühren für die Kinematographentheater,
-
-| 1 | Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007. | 1 | GS 22.446 |
-|---|---|---|---|
-| GS 17.17 | GS 22.583 |
-| GS 17.31 | Durch LRB vom 26. Juni 1980 auf den 1. Juli 1980 in Kraft gesetzt. |
-
-78 - 1.1.2007 6
-
-www.bl.ch/lex
+- [Anhang 1: Vademkum](https://bl.clex.ch/api/annex_document_dictionaries/153)
