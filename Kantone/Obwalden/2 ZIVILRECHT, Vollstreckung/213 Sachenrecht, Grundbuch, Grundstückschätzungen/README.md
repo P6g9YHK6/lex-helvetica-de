@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [213.11](213.11%20Vollziehungsverordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VVAV%29.md) | Vollziehungsverordnung über die amtliche Vermessung | VVAV | 2002-01-01 | 2011-09-01 ([OW OGS 2011, 036 - ABl 2011, 1174](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/75/pdf_file)) |
-| [213.111](213.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Abgabe%20von%20Ausz%C3%BCgen%E2%80%A6%20%28Geb%C3%BChrentarif%20AV%29.md) | Ausführungsbestimmungen über die Gebühren für die Abgabe von Auszügen und Auswertungen aus den Daten der amtlichen Vermessung | Gebührentarif AV | 1999-12-01 | 1999-12-01 |
 | [213.31](213.31%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Verordnung betreffend die Viehverpfändung |  | 1986-01-01 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
 | [213.410](213.410%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28AB%20GB%29.md) | Verordnung über das Grundbuch | AB GB | 2005-03-01 | 2011-09-01 |
 | [213.411](213.411%20Stichwortverzeichnis%20der%20Dienstbarkeiten%2C%20Grundlasten%2C%20Vormerkungen%20und%20Anmerkungen%E2%80%A6.md) | Stichwortverzeichnis der Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen mit Erläuterungen |  | 1986-12-09 | 2011-01-01 |
