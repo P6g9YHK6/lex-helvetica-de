@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [165.100](165.100%20Gesetz%20betreffend%20die%20Versicherung%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Kantons%20Basel-Stadt%20bei%E2%80%A6.md) | Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit |  | 2002-05-01 | 2002-05-01 |
+| [165.100](165.100%20Gesetz%20betreffend%20die%20Versicherung%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Kantons%20Basel-Stadt%20bei%E2%80%A6.md) | Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit |  | 2002-05-01 | 2013-01-01 |
