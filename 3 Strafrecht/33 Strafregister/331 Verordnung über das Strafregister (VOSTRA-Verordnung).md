@@ -2,8 +2,8 @@
 sr: "331"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20121201/de"
-version_date: "2012-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20130101/de"
+version_date: "2013-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (VOSTRA-Verordnung)
 
-vom 29. September 2006 (Stand am 1. Dezember 2012)
+vom 29. September 2006 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 
@@ -147,11 +147,17 @@ Nicht eingetragen werden:
 - c. die freisprechenden Urteile, welche einzig eine Veröffentlichung des Urteils (Art. 68 StGB und Art. 50b MStG[^art_9-1], eine Einziehung (Art. 69–72 StGB und Art. 51–52 MStG) oder eine Verwendung zu Gunsten des Geschädigten (Art. 73 StGB und Art. 53 MStG) enthalten;
 - d. die Übertretungen mit Ausnahme derjenigen nach Artikel 3 Absatz 1 Buchstaben c und d;
 - e. die Entscheide, welche: 1. Geldstrafe oder Busse in gemeinnützige Arbeit oder Freiheitsstrafe umwandeln,
-- 2. gemeinnützige Arbeit in Geldstrafe, Busse oder Freiheitsstrafe umwandeln;
+- 2. gemeinnützige Arbeit in Geldstrafe, Busse oder Freiheitsstrafe umwandeln,
+- 3.[^art_9-2] persönliche Leistung in Busse oder Freiheitsentzug umwandeln,
+- 4.[^art_9-3] Busse in persönliche Leistung oder Freiheitsentzug umwandeln,
+- 5.[^art_9-4] Freiheitsentzug in persönliche Leistung umwandeln;
 - f. die Ordnungs- und Disziplinarstrafen;
 - g. die Kostenfolgen eines Urteils.
 
 [^art_9-1]: SR 321.0 
+[^art_9-2]: Eingefügt durch Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013 (AS 2010 5971). 
+[^art_9-3]: Eingefügt durch Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013 (AS 2010 5971). 
+[^art_9-4]: Eingefügt durch Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013 (AS 2010 5971). 
 
 ### Art. 10 Datensätze und Datenbearbeitungsrechte <a id="art-10"></a>
 
@@ -281,72 +287,77 @@ Die Zivilstandsämter und Einwohnerkontrollen sind verpflichtet, den eintragungs
 
 ### Art. 21 Einsichtnahme durch Abrufverfahren <a id="art-21"></a>
 
-<sup>1</sup> Die Einsichtnahme durch ein Abrufverfahren richtet sich nach Artikel 367 Absätze 2 und 4 StGB.
+<sup>1</sup> Die Einsichtnahme durch ein Abrufverfahren richtet sich nach Artikel 367 Absätze 2, 2<sup>bis</sup> und 4 StGB.[^art_21-1]
 
-<sup>2</sup> Überdies kann das Bundesamt für Polizei durch ein Abrufverfahren Einsicht nehmen in Daten über Urteile und hängige Strafverfahren, sofern dies zur Erfüllung folgender Aufgaben nötig ist (Art. 367 Abs. 3 StGB):
+<sup>2</sup> Überdies kann das Bundesamt für Polizei durch ein Abrufverfahren Einsicht nehmen in Daten über Urteile nach Artikel 366 Absätze 1, 2 und 3 Buchstaben a und b StGB sowie hängige Strafverfahren, sofern dies zur Erfüllung folgender Aufgaben nötig ist (Art. 367 Abs. 3 StGB):[^art_21-2]
 
-- a.[^art_21-1] Verhütung von Straftaten nach Artikel 2 Absätze 1 und 2 des Bundesgesetzes vom 21. März 1997[^art_21-2] über Massnahmen zur Wahrung der inneren Sicherheit (BWIS), soweit sie in seinen Zuständigkeitsbereich fällt;
+- a.[^art_21-3] Verhütung von Straftaten nach Artikel 2 Absätze 1 und 2 des Bundesgesetzes vom 21. März 1997[^art_21-4] über Massnahmen zur Wahrung der inneren Sicherheit (BWIS), soweit sie in seinen Zuständigkeitsbereich fällt;
 - b. Vorermittlungen im Zusammenhang mit Straftaten im Sinne der Artikel 336 und 337 StGB;
 - c. Durchführung von Strafverfahren (gerichtspolizeiliche Ermittlungen) im Zusammenhang mit Straftaten im Sinne der Artikel 336 und 337 StGB;
 - d. Informationsvermittlung an Interpol: 1. im Rahmen von eröffneten Strafverfahren,
 - 2. im Rahmen von Vorermittlungen im Zusammenhang mit Straftaten im Sinne der Artikel 336 und 337 StGB,
 - 3. zur Verhütung von Straftaten im Sinne von Artikel 2 Absätze 1 und 2 BWIS;
 - e. gesetzlich vorgesehene Kontrolle des Informationssystems der Bundeskriminalpolizei (Janus);
-- f. Führung der Meldestelle Geldwäscherei;
-- g. Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern nach dem Bundesgesetz vom 26. März 1931[^art_21-3] über Aufenthalt und Niederlassung der Ausländer sowie Vorbereitung von Ausweisungsentscheiden gemäss Artikel 121 Absatz 2 der Bundesverfassung[^art_21-4]; h. Informationsvermittlung an das Europäische Polizeiamt Europol im Sinne von Artikel 355a StGB, sofern diese Daten von Europol für Zwecke gemäss den Buchstaben a und b benötigt werden;
-- i.[^art_21-5] …
+- f. Führung der Meldestelle Geldwäscherei; g. Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern nach dem Bundesgesetz vom 26. März 1931[^art_21-5] über Aufenthalt und Niederlassung der Ausländer sowie Vorbereitung von Ausweisungsentscheiden gemäss Artikel 121 Absatz 2 der Bundesverfassung[^art_21-6];
+- h. Informationsvermittlung an das Europäische Polizeiamt Europol im Sinne von Artikel 355a StGB, sofern diese Daten von Europol für Zwecke gemäss den Buchstaben a und b benötigt werden;
+- i. …[^art_21-7]
 
-<sup>3</sup> Ferner können die für die Einbürgerung auf Stufe Kanton zuständigen kantonalen Behörden durch ein Abrufverfahren Einsicht nehmen in Daten über Urteile und hängige Strafverfahren, soweit dies für die Durchführung von Einbürgerungsverfahren nötig ist (Art. 367 Abs. 3 StGB).[^art_21-6]
+<sup>3</sup> Ferner können die für die Einbürgerung auf Stufe Kanton zuständigen kantonalen Behörden durch ein Abrufverfahren Einsicht nehmen in Daten über Urteile nach Artikel 366 Absätze 1, 2 und 3 Buchstaben a und b StGB sowie hängige Strafverfahren, soweit dies für die Durchführung von Einbürgerungsverfahren nötig ist (Art. 367 Abs. 3 StGB).[^art_21-8]
 
-<sup>4</sup> Ausserdem kann der Nachrichtendienst des Bundes durch ein Abrufverfahren Einsicht in Daten über Urteile und hängige Strafverfahren nehmen, sofern dies zur Erfüllung folgender Aufgaben nötig ist (Art. 367 Abs. 3 StGB):[^art_21-7]
+<sup>4</sup> Ausserdem kann der Nachrichtendienst des Bundes durch ein Abrufverfahren Einsicht in Daten über Urteile nach Artikel 366 Absätze 1, 2 und 3 Buchstaben a und b StGB sowie hängige Strafverfahren nehmen, sofern dies zur Erfüllung folgender Aufgaben nötig ist (Art. 367 Abs. 3 StGB):[^art_21-9]
 
 - a. Verhütung von Straftaten nach Artikel 2 Absätze 1 und 2 BWIS, soweit sie in seinen Zuständigkeitsbereich fällt;
 - b. Informationsvermittlung an das Europäische Polizeiamt (Europol) im Sinne von Artikel 355a StGB, sofern diese Daten von Europol für Zwecke nach Buchstabe a benötigt werden;
 - c. Prüfung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern nach dem Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer sowie Vorbereitung von Ausweisungsentscheiden nach Artikel 121 Absatz 2 der Bundesverfassung;
-- d. Informationsvermittlung an ausländische Sicherheitsbehörden im Rahmen von Unbedenklichkeitsanfragen (Clearing-Anfragen); Daten, deren Weitergabe nicht im Interesse der betroffenen Person ist, können nur mit deren ausdrücklicher Zustimmung weitergegeben werden.[^art_21-8]
+- d. Informationsvermittlung an ausländische Sicherheitsbehörden im Rahmen von Unbedenklichkeitsanfragen (Clearing-Anfragen); Daten, deren Weitergabe nicht im Interesse der betroffenen Person ist, können nur mit deren ausdrücklicher Zustimmung weitergegeben werden.[^art_21-10]
 
-[^art_21-1]: Fassung gemäss Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305). 
-[^art_21-2]: SR 120 
-[^art_21-3]: [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2, 2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005 über die Ausländerinnen und Ausländer (SR 142.20). 
-[^art_21-4]: SR 101 
-[^art_21-5]: Aufgehoben durch Anhang Ziff. 13 der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305). 
-[^art_21-6]: Eingefügt durch Ziff. I der V vom 14. Dez. 2007, in Kraft seit 15. Febr. 2008 (AS 2008 51). 
-[^art_21-7]: Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937). 
-[^art_21-8]: Eingefügt durch Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305). 
+[^art_21-1]: Fassung gemäss Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013 (AS 2010 5971). 
+[^art_21-2]: Fassung gemäss Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013 (AS 2010 5971). 
+[^art_21-3]: Fassung gemäss Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305). 
+[^art_21-4]: SR 120 
+[^art_21-5]: [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2, 2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005 über die Ausländerinnen und Ausländer (SR 142.20). 
+[^art_21-6]: SR 101 
+[^art_21-7]: Aufgehoben durch Anhang Ziff. 13 der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305). 
+[^art_21-8]: Eingefügt durch Ziff. I der V vom 14. Dez. 2007 (AS 2008 51). Fassung gemäss Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013 (AS 2010 5971). 
+[^art_21-9]: Fassung gemäss Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013 (AS 2010 5971). 
+[^art_21-10]: Eingefügt durch Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305). 
 
 ### Art. 22 Auszüge für Schweizer Behörden auf schriftliches Gesuch hin <a id="art-22"></a>
 
-<sup>1</sup> Folgende an VOSTRA nicht angeschlossenen Behörden können die zur Erfüllung der nachstehend genannten Aufgaben nötigen Daten über Urteile als Auszug aus VOSTRA einholen:
+<sup>1</sup> Folgende an VOSTRA nicht angeschlossene Behörden können die zur Erfüllung der nachstehend genannten Aufgaben nötigen Daten über Urteile nach Artikel 366 Absätze 1, 2 und 3 Buchstaben a und b StGB als Auszug aus VOSTRA einholen:[^art_22-1]
 
 - a. die Behörden nach Artikel 367 zur Erfüllung ihrer gesetzlichen Aufgaben Absatz 2 StGB: nach Artikel 365 Absatz 2 StGB;
 - b. die Verwaltungsbehörden des Bundes und der Kantone, die Strafentscheide gestützt auf Bundesrecht fällen: für die Durchführung von Strafverfahren;
 - c. die für die internationale Rechts- für internationale Rechtshilfe- und Aushilfe zuständige Stelle des BJ: lieferungsverfahren;
 - d. die kantonalen und kommunalen   für die Verhängung und Aufhebung Vormundschaftsbehörden: vormundschaftlicher Massnahmen;
 - e. die für den fürsorgerischen Freiheitsentzug zuständigen für die Verhängung und Aufhebung des kantonalen Behörden: fürsorgerischen Freiheitsentzuges;
-- f. die für die Durchführung von für zivile und militärische Sicherheits- Personensicherheitsprüfungen zu- prüfungen im Sinne von Artikel 2 ständigen kantonalen Behörden: Absatz 4 Buchstabe c BWIS[^art_22-1];
+- f. die für die Durchführung von für zivile und militärische Sicherheits- Personensicherheitsprüfungen zu- prüfungen im Sinne von Artikel 2 ständigen kantonalen Behörden: Absatz 4 Buchstabe c BWIS[^art_22-2];
 - g. die für die Begnadigung zuständigen Behörden des Bundes und der für die Durchführung von Begnadigungs- Kantone: verfahren;
-- h. ...[^art_22-2]
+- h. …[^art_22-3]
 - i. die gemäss Artikel 22 Absatz 1 für die Risikobeurteilung von Personen, BWIS für den Personenschutz zu- bei denen Anhaltspunkte bestehen, dass ständige Stelle des Bundes: sie eine Gefahr für schützenswerte Personen im Sinne von Artikel 22 Absatz 1 BWIS darstellen könnten;
-- j.[^art_22-3] die Eidgenössische Revisions- für die Erteilung oder den Entzug von aufsichtsbehörde: Zulassungen von Revisoren und Revisionsexperten sowie die Verhängung von Massnahmen gegenüber natürlichen Personen, die für staatlich beaufsichtigte Revisionsunternehmen tätig sind.
+- j.[^art_22-4] die Eidgenössische Revisions- für die Erteilung oder den Entzug von aufsichtsbehörde: Zulassungen von Revisoren und Revisionsexperten sowie die Verhängung von Massnahmen gegenüber natürlichen Personen, die für staatlich beaufsichtigte Revisionsunternehmen tätig sind.
 
-<sup>1bis</sup> Die kantonale Behörde nach Artikel 316 Absatz 1<sup>bis</sup> des Zivilgesetzbuches[^art_22-4] kann zur Prüfung der Eignung künftiger Adoptiveltern nach Artikel 5 Absatz 6 der Adoptionsverordnung vom 29. Juni 2011[^art_22-5] Daten über Urteile und hängige Strafverfahren als Auszug aus VOSTRA einholen.[^art_22-6]
+<sup>1bis</sup> Die kantonale Behörde nach Artikel 316 Absatz 1<sup>bis</sup> des Zivilgesetzbuches[^art_22-5] kann zur Prüfung der Eignung künftiger Adoptiveltern nach Artikel 5 Absatz 6 der Adoptionsverordnung vom 29. Juni 2011[^art_22-6] Daten über Urteile nach Artikel 366 Absätze 1, 2 und 3 Buchstaben a und b und hängige Strafverfahren als Auszug aus VOSTRA einholen.[^art_22-7]
 
-<sup>2</sup> Die Behörden reichen dazu ein schriftliches Gesuch beim BJ oder bei der kantonalen Koordinationsstelle ein.
+<sup>1ter</sup> Die nicht an VOSTRA angeschlossenen Behörden können zur Erfüllung der in Artikel 367 Absatz 2<sup>bis</sup> StGB genannten Aufgaben einen Auszug über Urteile nach Artikel 366 Absätze 1, 2 und 3 StGB einholen.[^art_22-8]
 
-[^art_22-1]: SR 120 
-[^art_22-2]: Aufgehoben durch Ziff. I der V vom 14. Dez. 2007, mit Wirkung seit 15. Febr. 2008 (AS 2008 51). 
-[^art_22-3]: Eingefügt durch Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071). 
-[^art_22-4]: SR 210 
-[^art_22-5]: SR 211.221.36 
-[^art_22-6]: Eingefügt durch Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
+<sup>2</sup> Die Behörden reichen dazu ein schriftliches Gesuch beim BJ oder bei der kantonalen Koordinationsstelle ein.[^art_22-9]
+
+[^art_22-1]: Fassung gemäss Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013 (AS 2010 5971). 
+[^art_22-2]: SR 120 
+[^art_22-3]: Aufgehoben durch Ziff. I der V vom 14. Dez. 2007, mit Wirkung seit 15. Febr. 2008 (AS 2008 51). 
+[^art_22-4]: Eingefügt durch Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071). 
+[^art_22-5]: SR 210 
+[^art_22-6]: SR 211.221.36 
+[^art_22-7]: Eingefügt durch Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637 5195). 
+[^art_22-8]: Eingefügt durch Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013 (AS 2010 5971, 2011 5195). 
+[^art_22-9]: Fassung gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
 
 ### Art. 23 Auszüge für ausländische Behörden <a id="art-23"></a>
 
 <sup>1</sup> Das BJ gibt den ausländischen Behörden auf deren Ersuchen Registerauszüge ab, sofern ein internationales Übereinkommen, ein Staatsvertrag oder ein formelles Gesetz dies vorsieht oder der ersuchende Staat Gegenrecht hält.
 
-<sup>2</sup> Das EJPD kann Weisungen über die Abgabe von Auszügen an ausländische Behörden erlassen.[^art_23-1]
-
-[^art_23-1]: Fassung gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
+<sup>2</sup> Das EJPD kann Weisungen über die Abgabe von Auszügen an ausländische Behörden erlassen.
 
 ### Art. 24 Auszüge für Privatpersonen <a id="art-24"></a>
 
@@ -483,7 +494,13 @@ Die Verordnung vom 1. Dezember 1999[^art_34-1] über das automatisierte Strafreg
 
 [^art_34-1]: [AS 1999 3509, 2000 2964, 2003 5267 Anhang Ziff. 1, 2004 4813 Anhang Ziff. 9, 2006 939] 
 
-### Art. 35 Inkrafttreten <a id="art-35"></a>
+### Begnadi- Amnestiebegungsbehörhörden den
+
+### A –
+
+### A – A – A – A – A –
+
+#### Art. 35 Inkrafttreten <a id="art-35"></a>
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft. Anhang 1 (Art. 10 Abs. 1)
 
@@ -623,20 +640,20 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft. Anhang 1 (Art. 10 Abs. 1)
 
 6.4 Ersuchende Behörde und Datum des Ersuchens
 
-6.5 Ersuchte ausländische Behörde Anhang 2[^datensätze_und_datenfelder-1] (Art. 8 Abs. 3 und 10 Abs. 2)
+6.5 Ersuchte ausländische Behörde VOSTRA-Verordnung
 
-[^datensätze_und_datenfelder-1]: Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 3 der V vom 4. März 2011 über die Personensicherheitsprüfungen (AS 2011 1031) und Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071). 
+Anhang 2[^datensätze_und_datenfelder-1] (Art. 8 Abs. 3 und 10 Abs. 2)
+
+[^datensätze_und_datenfelder-1]: Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 3 der V vom 4. März 2011 über die Personensicherheitsprüfungen (AS 2011 1031), Ziff. II der V vom 14. Nov. 2012 (AS 2012 6071)  und Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013 (AS 2010 5971). 
 
 ### Berechtigung zur Bearbeitung von Strafregisterdaten durch Bundesbehörden
-
-VOSTRA-Verordnung 331
 
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
 | amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
 | Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
-| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| (FGG 1)  heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
 | Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
 | gister | reich | recht | Rechts- |
 | zuständige | Strafent- | onsaufsichts- |
@@ -644,10 +661,15 @@ VOSTRA-Verordnung 331
 
 derbe-
 
-| den des | fällen | (RAB) | | | | | | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| den des | fällen | (RAB) | | | | | | | | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes | reich |
+| Ehemalige | E | A | A | A | A | A | A | A | A | A | A | A | A | A | A | – |
+
+Namen
+
 | Geburtsdatum,   E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 -ort, -land
 
@@ -673,12 +695,14 @@ Wohnort unbekannt, ohne festen Wohnsitz
 
 vermerk (Zusatzinformationen zur Identifikation von Personen)
 
+22 VOSTRA-Verordnung
+
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
 | amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
 | Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
-| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| (FGG 1)  heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
 | Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
 | gister | reich | recht | Rechts- |
 | zuständige | Strafent- | onsaufsichts- |
@@ -686,10 +710,10 @@ vermerk (Zusatzinformationen zur Identifikation von Personen)
 
 derbe-
 
-| den des | fällen | (RAB) | | | | | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| den des | fällen | (RAB) | | | | | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes | reich |
-| Aufenthaltssta- | E | E | A | E | – A | A | A | A | A | – A | A | A | A | – |
+| Aufenthaltssta- E | E | A | E | – A | A | A | A | A | – A | A | A | A | – |
 
 tus ausländischer Staatsangehöriger
 
@@ -722,12 +746,11 @@ Vorname
 
 | Geburtsdatum | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| VOSTRA-Verordnung | 331 |
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
 | Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
 | amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
 | Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
-| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| (FGG 1)  heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
 | Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
 | gister | reich | recht | Rechts- |
 | zuständige | Strafent- | onsaufsichts- |
@@ -766,12 +789,14 @@ zuständigen Verfahrensleitung verwendete Referenzzeichen
 
 gen
 
+24 VOSTRA-Verordnung
+
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
 | amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
 | Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
-| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| (FGG 1)  heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
 | Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
 | gister | reich | recht | Rechts- |
 | zuständige | Strafent- | onsaufsichts- |
@@ -805,17 +830,12 @@ vorinstanzlichen Urteils und vorinstanzliche Behörde
 
 urteilenden Behörde verwendete Referenzzeichen
 
-| Vollzugskanton  E | A | A | E | A | A | A | A | A | A | A | A | A | A | A | – |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-(Militärurteile) VOSTRA-Verordnung 331
-
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
 | amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
 | Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
-| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| (FGG 1)  heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
 | Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
 | gister | reich | recht | Rechts- |
 | zuständige | Strafent- | onsaufsichts- |
@@ -826,7 +846,12 @@ derbe-
 | den des | fällen | (RAB) | | | | | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes | reich |
+| Vollzugskanton  E | A | A | E | A | A | A | A | A | A | A | A | A | A | A | – |
+
+(Militärurteile)
+
 | In Anwesenheit,  E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 in contumaciam, Strafmandat
 
@@ -855,12 +880,14 @@ tum (Datum oder Zeitraum)
 
 sowie Vollzugsform der Hauptstrafe (unbedingt, teilbedingt, bedingt)
 
+26 VOSTRA-Verordnung
+
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
 | amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
 | Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
-| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| (FGG 1)  heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
 | Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
 | gister | reich | recht | Rechts- |
 | zuständige | Strafent- | onsaufsichts- |
@@ -871,7 +898,7 @@ derbe-
 | den des | fällen | (RAB) | | | | | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes | reich |
-| Bei Geldstrafe:  E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+| Bei Geldstrafe:   E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 
 Anzahl Tagessätze sowie Betrag und Währung des einzelnen Tagessatzes
 
@@ -880,8 +907,8 @@ Anzahl Tagessätze sowie Betrag und Währung des einzelnen Tagessatzes
 
 ter Strafe: Gesamthöhe sowie Höhe des bedingten Teils der Strafe
 
-| Bussenbetrag, | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Bussenbetrag,   E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 -währung, Ersatzfreiheitsstrafe
 
@@ -893,14 +920,14 @@ Probezeit
 | Art der | E | E | A | E | A | A | A | A | A | A | A | E | A | A | A | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-Massnahme VOSTRA-Verordnung 331
+Massnahme
 
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
 | amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
 | Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
-| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| (FGG 1)  heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
 | Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
 | gister | reich | recht | Rechts- |
 | zuständige | Strafent- | onsaufsichts- |
@@ -931,12 +958,14 @@ Weisung oder Bewährungshilfe
 
 sungsregeln
 
+28 VOSTRA-Verordnung
+
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
 | amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
 | Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
-| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| (FGG 1)  heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
 | Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
 | gister | reich | recht | Rechts- |
 | zuständige | Strafent- | onsaufsichts- |
@@ -976,17 +1005,12 @@ tum
 
 gen, nicht vollzogen
 
-| Massnahme | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-(Aufhebung, Änderung oder neue Massnahme) VOSTRA-Verordnung 331
-
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
 | amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
 | Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
-| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| (FGG 1)  heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
 | Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
 | gister | reich | recht | Rechts- |
 | zuständige | Strafent- | onsaufsichts- |
@@ -997,7 +1021,12 @@ derbe-
 | den des | fällen | (RAB) | | | | | | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Bundes | reich |
+| Massnahme | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+
+(Aufhebung, Änderung oder neue Massnahme)
+
 | Dauer der | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 verlängerten Probezeit
 
@@ -1019,6 +1048,25 @@ Rückversetzung oder keine Rückversetzung
 
 | Reststrafe | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+30 VOSTRA-Verordnung
+
+| Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
+| amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
+| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
+| (FGG 1)  heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
+| Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
+| gister | reich | recht | Rechts- |
+| zuständige | Strafent- | onsaufsichts- |
+| Prüfbehör- | Auslän- | scheide | hilfe | behörde |
+
+derbe-
+
+| den des | fällen | (RAB) | | | | | | | | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Bundes | reich |
 | Nachträglich | E | E | A | E | A | A | A | A | A | A | A | E | A | A | E | M |
 
 bedingter Strafvollzug
@@ -1027,23 +1075,6 @@ bedingter Strafvollzug
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 und Amnestie
-
-| Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Bundes- Strafjus- Bundes- Militär- | Personel- Für | Nachrich- Bundes- | Bundes- Bundes- | Vollzugs- Verwal- | Bundes- Bundessicher- Begnadi- Amnes- |
-| amt für   tizbehör- amt für | justiz | les der | Personen- | tendienst amt für | amt | amt für | stelle | tungsbe- | amt | heitsdienst | gungsbe- tiebe- |
-| Justiz | den | Polizei | Armee | sicher- | des | Migration für | Migration für den | hörden des für | (BSD) und | hörden | hörde |
-| (J1) | heitsprü- | Bundes | Migrati- | Zivildienst Bundes, | Justiz | Eidgenössi- |
-| Strafre- | fungen | Asylbe- | on | Bürger- | die | sche Revisi- |
-| gister | reich | recht | Rechts- |
-| zuständige | Strafent- | onsaufsichts- |
-| Prüfbehör- | Auslän- | scheide | hilfe | behörde |
-
-derbe-
-
-| den des | fällen | (RAB) |
-|---|---|---|
-| Bundes | reich |
 
 6\. Datensatz über Ersuchen an ausländische Strafregister
 
@@ -1070,13 +1101,46 @@ Behörde und Datum des Ersuchens
 | Ersuchte | E | E | – E | – – | E | E | – – | – – | – – | – |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-ausländische Behörde VOSTRA-Verordnung 331
-
-Anhang 3[^berechtigung_zur_bearbeitung_von_strafre-1] (Art. 8 Abs. 3 und 10 Abs. 2)
-
-[^berechtigung_zur_bearbeitung_von_strafre-1]: Fassung gemäss Ziff. II der V vom 14. Dez. 2007 (AS 2008 51). Bereinigt gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637). 
+ausländische Behörde Anhang 3<sup>43</sup> (Art. 8 Abs. 3 und 10 Abs. 2)
 
 ### Berechtigung zur Bearbeitung von Strafregisterdaten durch kantonale Behörden
+
+A = Abfrage E = Eintragung (Ersteintragung oder Mutation) inklusive Abfrage M = Meldung ohne Abfrage
+
+| Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | |
+|---|---|---|---|---|---|---|
+| Koordinati- | Strafjustizbe- Strafvoll- | Ausländerbe- Einbürge- | Strassenver- | Vormund- | Für den für- | Nach BWIS44 |
+| onsstellen | hörden | zugsbehörden hörden | rungsbehör- | kehrsämter | schaftsbehör- sorgerischen für Personen- |
+| (KOST) | den | den und | Freiheits- | sicherheits- |
+| auf Stufe | Adoptionsbe- entzug | prüfungen |
+| Kanton | hörden | zuständige | zuständige |
+| Behörden | Behörden |
+
+1\. Datensatz über Personen
+
+| Nummer des Datensatzes | A | A | A | A | A | A | A | A | A |
+|---|---|---|---|---|---|---|---|---|---|
+
+über Personen (fortlaufende Systemnummer)
+
+| Nachname, Geburtsname, | E | E | A | A | A | A | A | A | A |
+|---|---|---|---|---|---|---|---|---|---|
+
+Vorname
+
+| Ehemalige Namen | E | A | A | A | A | A | A | A | A |
+|---|---|---|---|---|---|---|---|---|---|
+| Geburtsdatum, -ort, -staat | E | E | A | A | A | A | A | A | A |
+| Geschlecht | E | E | A | A | A | A | A | A | A |
+| Heimatort, Staats- | E | E | A | A | A | A | A | A | A |
+
+angehörigkeit
+
+<sup>43</sup> Fassung gemäss Ziff. II der V vom 14. Dez. 2007 (AS 2008 51). Bereinigt gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3637).
+
+<sup>44</sup> SR 120
+
+32 VOSTRA-Verordnung
 
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1120,7 +1184,7 @@ Ersuchen an ausländisches Strafregister
 | Datum der Ersterfassung | A | A | A | A | A | A | A | A | A | A | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 
-und der letzten Mutation VOSTRA-Verordnung 331
+und der letzten Mutation
 
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | |
 |---|---|---|---|---|---|---|---|
@@ -1174,6 +1238,8 @@ laufende Systemnummer)
 
 Rechtskraftdatum sowie verurteilende Behörde
 
+34 VOSTRA-Verordnung
+
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Koordinati- | Strafjustizbe- Strafvoll- | Ausländerbe- Einbürge- | Strassenver- | Vormund- | Für den für- | Nach BWIS Begnadi- | Amnestiebe- |
@@ -1220,7 +1286,7 @@ oder Zeitraum)
 | Art und Höhe sowie | E | E | A | A | A | A | A | A | A | A | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 
-Vollzugsform der Hauptstrafe (unbedingt, teilbedingt, bedingt) VOSTRA-Verordnung 331
+Vollzugsform der Hauptstrafe (unbedingt, teilbedingt, bedingt)
 
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1261,15 +1327,17 @@ Untersuchungshaft
 
 oder Bewährungshilfe
 
-| Nebenstrafen | E | E | A | A | A | A | A | A | A | A | – |
+36 VOSTRA-Verordnung
+
+| Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
 | Koordinati- | Strafjustizbe- Strafvoll- | Ausländerbe- Einbürge- | Strassenver- | Vormund- | Für den für- | Nach BWIS Begnadi- | Amnestiebe- |
 | onsstellen | hörden | zugsbehörden hörden | rungsbehör- | kehrsämter | schaftsbehör- sorgerischen für Personen- gungsbehör- | hörden |
 | (KOST) | den | den und | Freiheits- | sicherheits- | den |
 | auf Stufe | Adoptionsbe- entzug | prüfungen |
 | Kanton | hörden | zuständige | zuständige |
 | Behörden | Behörden |
+| Nebenstrafen | E | E | A | A | A | A | A | A | A | A | – |
 | Strafzumessungsregeln | E | E | A | A | A | A | A | A | A | A | – |
 
 5\. Datensatz über nachträgliche Entscheide und Vollzugsentscheide
@@ -1309,19 +1377,19 @@ oder Bewährungshilfe
 
 | Verwarnung | E | E | E | A | A | A | A | A | A | E | M |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Angabe, ob Widerruf | E | E | E | A | A | A | A | A | A | E | M |
-
-oder kein Widerruf VOSTRA-Verordnung 331
-
-| Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|
+| Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |
 | Koordinati- | Strafjustizbe- Strafvoll- | Ausländerbe- Einbürge- | Strassenver- | Vormund- | Für den für- | Nach BWIS Begnadi- | Amnestiebe- |
 | onsstellen | hörden | zugsbehörden hörden | rungsbehör- | kehrsämter | schaftsbehör- sorgerischen für Personen- gungsbehör- | hörden |
 | (KOST) | den | den und | Freiheits- | sicherheits- | den |
 | auf Stufe | Adoptionsbe- entzug | prüfungen |
 | Kanton | hörden | zuständige | zuständige |
 | Behörden | Behörden |
+| Angabe, ob Widerruf | E | E | E | A | A | A | A | A | A | E | M |
+
+oder kein Widerruf
+
 | Angabe, ob Rückversetzung  E | E | E | A | A | A | A | A | A | E | M |
+|---|---|---|---|---|---|---|---|---|---|---|
 
 oder keine Rückversetzung
 
@@ -1362,3 +1430,5 @@ Datum des Ersuchens –
 |---|---|---|---|---|---|---|---|
 
 Behörde
+
+38
