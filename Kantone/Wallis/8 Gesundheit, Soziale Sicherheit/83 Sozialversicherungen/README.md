@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
@@ -29,5 +29,4 @@
 | [832.105](832.105%20Verordnung%20%C3%BCber%20die%20obligatorische%20Krankenversicherung%20und%20die%20individuellen%E2%80%A6%20%28V%C3%BCIPV%29.md) | Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen | VüIPV | 2006-01-01 | 2012-01-01 |
 | [832.106](832.106%20Beschluss%20betreffend%20die%20obligatorische%20Aufnahme%20in%20die%20Krankenversicherung%20gewisser%20Kategorien%E2%80%A6.md) | Beschluss betreffend die obligatorische Aufnahme in die Krankenversicherung gewisser Kategorien von Ausländern |  | 1994-03-02 | 1994-03-02 |
 | [832.110](832.110%20Beschluss%20zur%20Festlegung%20des%20kantonalen%20Anteils%20an%20Spitalleistungen.md) | Beschluss zur Festlegung des kantonalen Anteils an Spitalleistungen |  | 2012-01-01 | 2012-01-01 |
-| [832.111](832.111%20Beschluss%20zur%20Festlegung%20des%20kantonalen%20Anteils%20f%C3%BCr%20die%20Akut-%20und%20%C3%9Cbergangspflege.md) | Beschluss zur Festlegung des kantonalen Anteils für die Akut- und Übergangspflege |  | 2012-01-01 | 2012-01-01 |
 | [832.310](832.310%20Beschluss%20betreffend%20Durchf%C3%BChrung%20der%20Bundesvorschriften%20%C3%BCber%20die%20Gewichtsbezeichnung%20an%20schweren%E2%80%A6.md) | Beschluss betreffend Durchführung der Bundesvorschriften über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken |  | 1936-08-25 | 1936-08-25 |
