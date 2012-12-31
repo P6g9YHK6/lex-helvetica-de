@@ -23,7 +23,7 @@
 | [151.31](151.31%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20politischen%20Gemeinden%20Nesslau%20und%20Krummenau.md) | Gesetz über die Vereinigung der politischen Gemeinden Nesslau und Krummenau |  | 2004-06-29 | 2004-06-29 |
 | [151.32](151.32%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20politischen%20Gemeinden%20Rapperswil%20und%20Jona.md) | Gesetz über die Vereinigung der politischen Gemeinden Rapperswil und Jona |  | 2006-01-24 | 2006-01-24 |
 | [151.51](151.51%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung%20und%20die%20Beglaubigung.md) | Verordnung über die öffentliche Beurkundung und die Beglaubigung |  | 2006-01-01 | 2006-01-01 |
-| [151.53](151.53%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden%20%28FHGV%29.md) | Verordnung über den Finanzhaushalt der Gemeinden | FHGV | 2004-01-01 | 2011-07-01 |
+| [151.53](151.53%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden%20%28FHGV%29.md) | Verordnung über den Finanzhaushalt der Gemeinden | FHGV | 2004-01-01 | 2013-01-01 |
 | [151.57](151.57%20Verordnung%20%C3%BCber%20die%20Gemeindearchive.md) | Verordnung über die Gemeindearchive |  | 1985-01-01 | 1985-01-01 |
 | [151.81](151.81%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20Bezirksgeb%C3%A4udes%20Sargans%20in%20Flums.md) | Grossratsbeschluss über den Neubau des Bezirksgebäudes Sargans in Flums |  | 1985-12-05 | 1985-12-05 |
 | [151.82](151.82%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20Bezirksgeb%C3%A4udes%20Alttoggenburg%20in%20Bazenheid.md) | Grossratsbeschluss über den Neubau des Bezirksgebäudes Alttoggenburg in Bazenheid |  | 1986-06-20 | 1986-06-20 |
