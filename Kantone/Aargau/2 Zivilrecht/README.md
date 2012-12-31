@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [23](23%20Vollstreckung/) | Vollstreckung – Schuldbetreibung und Konkurs | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Vollstreckung/231%20Verfahren/">231</a> Verfahren (2)</details> |
 | [25](25%20Strafrecht/) | Strafrecht – Strafrechtspflege – Opferhilfe | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="25%20Strafrecht/251%20Strafprozess/">251</a> Strafprozess (3)<br>📂 <a href="25%20Strafrecht/253%20Strafvollzug/">253</a> Strafvollzug (6)<br>📂 <a href="25%20Strafrecht/255%20Opferhilfe/">255</a> Opferhilfe (1)</details> |
 | [27](27%20Verwaltungsrechtspflege/) | Verwaltungsrechtspflege | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="27%20Verwaltungsrechtspflege/271%20Verwaltungsrechtspflege/">271</a> Verwaltungsrechtspflege (4)</details> |
-| [29](29%20Advokatur/) | Advokatur – Notariat | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="29%20Advokatur/290%20Anw%C3%A4ltinnen%20und%20Anw%C3%A4lte/">290</a> Anwältinnen und Anwälte – Allgemeines (2)<br>📂 <a href="29%20Advokatur/291%20Anw%C3%A4ltinnen%20und%20Anw%C3%A4lte/">291</a> Anwältinnen und Anwälte – Entschädigung und weitere Bestimmungen (1)<br>📂 <a href="29%20Advokatur/295%20Notariat/">295</a> Notariat (2)</details> |
+| [29](29%20Advokatur/) | Advokatur – Notariat | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="29%20Advokatur/290%20Anw%C3%A4ltinnen%20und%20Anw%C3%A4lte/">290</a> Anwältinnen und Anwälte – Allgemeines (2)<br>📂 <a href="29%20Advokatur/291%20Anw%C3%A4ltinnen%20und%20Anw%C3%A4lte/">291</a> Anwältinnen und Anwälte – Entschädigung und weitere Bestimmungen (1)<br>📂 <a href="29%20Advokatur/295%20Notariat/">295</a> Notariat (3)</details> |
