@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -25,11 +25,12 @@
 | [451.51](451.51%20Bundesbeschluss%20%C3%BCber%20Finanzhilfen%20zur%20Erhaltung%20und%20Pflege%20naturnaher%20Kulturlandschaften.md) | Bundesbeschluss über Finanzhilfen zur Erhaltung und Pflege naturnaher Kulturlandschaften |  | 1991-08-01 | 2011-08-01 ([AS 2010 4999](https://fedlex.data.admin.ch/eli/oc/2010/706)) |
 | [453](453%20Artenschutzverordnung%20%28ASchV%29.md) | Artenschutzverordnung vom 18. April 2007 (ASchV) | ASchV | 2007-07-01 | 2013-01-01 ([AS 2011 533](https://fedlex.data.admin.ch/eli/oc/2011/81)) |
 | [453.1](453.1%20Verordnung%20des%20EVD%20%C3%BCber%20Kontrollen%20im%20Rahmen%E2%80%A6%20%28Artenschutz-Kontrollverordnung%29.md) | Verordnung des EVD über Kontrollen im Rahmen des Artenschutz-Übereinkommens (Artenschutz-Kontrollverordnung) |  | 2007-07-01 | 2012-02-15 ([AS 2012 583](https://fedlex.data.admin.ch/eli/oc/2012/86)) |
+| [453.3](453.3%20Verordnung%20%C3%BCber%20die%20Anerkennung%20wissenschaftlicher%20Einrichtungen%20im%20Rahmen%E2%80%A6.md) | Verordnung vom 20. Oktober 1980 über die Anerkennung wissenschaftlicher Einrichtungen im Rahmen des Artenschutz-Übereinkommens |  | 1981-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [454](454%20Bundesgesetz%20%C3%BCber%20den%20Schweizerischen%20Nationalpark%20im%20Kanton%20Graub%C3%BCnden%20%28Nationalparkgesetz%29.md) | Bundesgesetz vom 19. Dezember 1980 über den Schweizerischen Nationalpark im Kanton Graubünden (Nationalparkgesetz) |  | 1981-04-15 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [455](455%20Tierschutzgesetz%20%28TSchG%29.md) | Tierschutzgesetz vom 16. Dezember 2005 (TSchG) | TSchG | 2008-09-01 | 2011-01-01 ([AS 2010 3267](https://fedlex.data.admin.ch/eli/oc/2010/444)) |
-| [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 23. April 2008 (TSchV) | TSchV | 2008-09-01 | 2012-06-01 ([AS 2012 2777](https://fedlex.data.admin.ch/eli/oc/2012/329)) |
-| [455.109.1](455.109.1%20Verordnung%20des%20EVD%20%C3%BCber%20Ausbildungen%20in%20der%20Tierhaltung%20und%20im%20Umgang%20mit%20Tieren.md) | Verordnung des EVD über Ausbildungen in der Tierhaltung und im Umgang mit Tieren |  | 2008-10-01 | 2008-10-01 ([AS 2008 4303](https://fedlex.data.admin.ch/eli/oc/2008/609)) |
+| [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 23. April 2008 (TSchV) | TSchV | 2008-09-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [455.109.1](455.109.1%20Verordnung%20des%20EDI%20%C3%BCber%20Ausbildungen%20in%20der%20Tierhaltung%E2%80%A6%20%28Tierschutz-Ausbildungsverordnung%2C%20TSchAV%29.md) | Verordnung des EDI vom 5. September 2008 über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (Tierschutz-Ausbildungsverordnung, TSchAV) | TSchAV | 2008-10-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [455.110.1](455.110.1%20Verordnung%20des%20BVET%20%C3%BCber%20die%20Haltung%20von%20Nutztieren%20und%20Haustieren.md) | Verordnung des BVET über die Haltung von Nutztieren und Haustieren |  | 2008-10-01 | 2008-10-01 ([AS 2008 4325](https://fedlex.data.admin.ch/eli/oc/2008/610)) |
 | [455.110.2](455.110.2%20Verordnung%20des%20BVET%20%C3%BCber%20den%20Tierschutz%20beim%20Schlachten%20%28VTSchS%29.md) | Verordnung des BVET über den Tierschutz beim Schlachten (VTSchS) | VTSchS | 2010-12-01 | 2010-12-01 ([AS 2010 4245](https://fedlex.data.admin.ch/eli/oc/2010/615)) |
 | [455.163](455.163%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Haltung%20von%20Versuchstieren%20und%20die%20Erzeugung%E2%80%A6%20%28Tierversuchsverordnung%29.md) | Verordnung des BLV vom 12. April 2010 über die Haltung von Versuchstieren und die Erzeugung gentechnisch veränderter Tiere sowie über die Verfahren bei Tierversuchen (Tierversuchsverordnung) |  | 2010-05-01 | 2010-05-01 ([AS 2010 1479](https://fedlex.data.admin.ch/eli/oc/2010/207)) |
-| [455.61](455.61%20Verordnung%20%C3%BCber%20das%20elektronische%20Informationssystem%20zur%20Verwaltung%20der%20Tierversuche%20%28VerTi-V%29.md) | Verordnung über das elektronische Informationssystem zur Verwaltung der Tierversuche (VerTi-V) | VerTi-V | 2011-01-01 | 2012-01-01 ([AS 2010 3953](https://fedlex.data.admin.ch/eli/oc/2010/563)) |
+| [455.61](455.61%20Verordnung%20%C3%BCber%20das%20elektronische%20Informationssystem%20zur%20Verwaltung%20der%20Tierversuche%20%28VerTi-V%29.md) | Verordnung über das elektronische Informationssystem zur Verwaltung der Tierversuche (VerTi-V) | VerTi-V | 2011-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
