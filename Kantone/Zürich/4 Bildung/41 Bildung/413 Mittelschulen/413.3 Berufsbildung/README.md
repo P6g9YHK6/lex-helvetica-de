@@ -13,7 +13,7 @@
 | [413.311.9](413.311.9%20Verordnung%20%C3%BCber%20die%20Berufsvorbereitungsjahre%202009-2010%20bis%202013-2014.md) | Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014 |  | 2009-04-01 | 2011-08-22 |
 | [413.311.91](413.311.91%20Verordnung%20%C3%BCber%20die%20Zulassung%20zu%20den%20Berufsvorbereitungsjahren%202013-2014%20und%20die%20Anforderungen%E2%80%A6.md) | Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2013/2014 und die Anforderungen an die Lehrpersonen |  | 2009-04-01 | 2011-08-22 |
 | [413.311.95](413.311.95%20Reglement%20%C3%BCber%20die%20Abschlussbeurteilung%20der%20Berufsvorbereitungsjahre%202013-2014.md) | Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2013/2014 |  | 2009-08-17 | 2011-08-22 |
-| [413.312](413.312%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Leistungen%20der%20Berufsbildung%20%28VFin%20BBG%29.md) | Verordnung über die Finanzierung von Leistungen der Berufsbildung | VFin BBG | 2004-08-16 | 2011-01-01 |
+| [413.312](413.312%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Leistungen%20der%20Berufsbildung%20%28VFin%20BBG%29.md) | Verordnung über die Finanzierung von Leistungen der Berufsbildung | VFin BBG | 2004-08-16 | 2013-01-01 |
 | [413.313](413.313%20Verordnung%20%C3%BCber%20den%20Berufsbildungsfonds%20%28VBBF%29.md) | Verordnung über den Berufsbildungsfonds | VBBF | 2011-01-01 | 2011-01-01 |
 | [413.319](413.319%20Verordnung%20%C3%BCber%20die%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung%20%28V%20BSLB%29.md) | Verordnung über die Berufs-, Studien- und Laufbahnberatung | V BSLB | 2005-05-01 | 2005-05-01 |
 | [413.322](413.322%20Disziplinarreglement%20Berufsbildung.md) | Disziplinarreglement Berufsbildung |  | 2004-10-04 | 2011-01-01 |
