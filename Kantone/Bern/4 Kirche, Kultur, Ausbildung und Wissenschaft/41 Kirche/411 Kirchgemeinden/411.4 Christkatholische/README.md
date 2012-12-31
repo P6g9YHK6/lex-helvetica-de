@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.41](411.41%20Grossratsbeschluss%20betreffend%20die%20Umschreibung%20der%20christkatholischen%20Kirchgemeinden%20des%20Kantons%E2%80%A6.md) | Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern |  | 1996-07-01 | 2012-01-01 |
+| [411.41](411.41%20Grossratsbeschluss%20betreffend%20die%20Umschreibung%20der%20christkatholischen%20Kirchgemeinden%20des%20Kantons%E2%80%A6.md) | Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern |  | 1996-07-01 | 2013-01-01 |

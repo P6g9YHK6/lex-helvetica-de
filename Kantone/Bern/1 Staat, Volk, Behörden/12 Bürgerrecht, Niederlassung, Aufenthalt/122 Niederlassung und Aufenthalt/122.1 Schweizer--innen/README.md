@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [122.11](122.11%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20der%20Schweizer%20%28GNA%29.md) | Gesetz über Niederlassung und Aufenthalt der Schweizer | GNA | 1998-01-01 | 2009-01-01 |
-| [122.161](122.161%20Verordnung%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20der%20Schweizer%20%28VNA%29.md) | Verordnung über Niederlassung und Aufenthalt der Schweizer | VNA | 2005-01-01 | 2009-10-01 |
+| [122.161](122.161%20Verordnung%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20der%20Schweizer%20%28VNA%29.md) | Verordnung über Niederlassung und Aufenthalt der Schweizer | VNA | 2005-01-01 | 2013-01-01 |

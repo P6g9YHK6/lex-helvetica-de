@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [162.621](162.621%20Organisationsreglement%20des%20Verwaltungsgerichts%20%28OrR%20VG%29.md) | Organisationsreglement des Verwaltungsgerichts | OrR VG | 2004-11-01 | 2011-01-01 |
+| [162.621](162.621%20Organisationsreglement%20des%20Verwaltungsgerichts%20%28OrR%20VG%29.md) | Organisationsreglement des Verwaltungsgerichts | OrR VG | 2004-11-01 | 2013-01-01 |
 | [162.621.1](162.621.1%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Rechtsprechung%20der%20sozialversicherungsrechtlichen%E2%80%A6%20%28OrR%20SVA%29.md) | Reglement über die Organisation der Rechtsprechung der sozialversicherungsrechtlichen Abteilung des Verwaltungsgerichts des Kantons Bern | OrR SVA | 2011-01-01 | 2011-01-01 ([BE 19-022](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3375/pdf_file)) |
 | [162.621.3](162.621.3%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Rechtsprechung%20der%20Abteilung%20f%C3%BCr%20franz%C3%B6sischsprachige%E2%80%A6%20%28OrR%20CALF%29.md) | Reglement über die Organisation der Rechtsprechung der Abteilung für französischsprachige Geschäfte des Verwaltungsgerichts | OrR CALF | 2011-01-01 | 2011-01-01 ([BE 19-020](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3371/pdf_file)) |
 | [162.622](162.622%20Aufsichtsreglement%20des%20Verwaltungsgerichts%20%28AufsR%20VG%29.md) | Aufsichtsreglement des Verwaltungsgerichts | AufsR VG | 2011-01-01 | 2011-01-01 |
