@@ -3,8 +3,8 @@ sr: "531"
 title: "Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931/20110101/de"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931/20130101/de"
+version_date: "2013-01-01"
 type: "Bundesgesetz"
 adopted: "1982-10-08"
 in_force_since: "1983-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Landesversorgungsgesetz, LVG)
 
-vom 8. Oktober 1982 (Stand am 1. Januar 2011)
+vom 8. Oktober 1982 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -149,21 +149,22 @@ Garantiefonds und ähnliche Einrichtungen
 
 <sup>1</sup> Pflichtlagerverträge können vorsehen, dass die einzelnen Eigentümer von Lagern sich an der Äufnung von Garantiefonds und ähnlichen Einrichtungen ihres Wirtschaftszweiges zur Deckung der Lagerkosten und des Preisverlustes auf den Pflichtlagern beteiligen müssen.
 
-<sup>2</sup> Schaffung, Änderung und Aufhebung solcher Einrichtungen bedürfen der Genehmigung des Eidgenössischen Volkswirtschaftsdepartements (EVD). Werden von den betreffenden Wirtschaftszweigen zur Durchführung Körperschaften gegründet oder herangezogen, so bedürfen auch deren Statuten der Genehmigung des EVD.[^art_10-1]
+<sup>2</sup> Schaffung, Änderung und Aufhebung solcher Einrichtungen bedürfen der Genehmigung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF). Werden von den betreffenden Wirtschaftszweigen zur Durchführung Körperschaften gegründet oder herangezogen, so bedürfen auch deren Statuten der Genehmigung des WBF.[^art_10-1]
 
 <sup>3</sup> Wenn die öffentlichen Interessen es erfordern, dürfen die Statuten von den Vorschriften des Privatrechts über Erwerb und Verlust der Mitgliedschaft sowie über die Beschaffung und Verwendung der Mittel abweichen.
 
-[^art_10-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
+[^art_10-1]: Fassung gemäss Ziff. I 15 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). 
 
 ##### Art. 10a[^art_10a-1] <a id="art-10a"></a>
 
 Einhaltung internationaler Verpflichtungen
 
-<sup>1</sup> Der Bundesrat kann zur Einhaltung internationaler Verpflichtungen die maximal zulässige Höhe der Beiträge an Garantiefonds und ähnliche Einrichtungen vorschreiben. Er kann diese Kompetenz dem EVD übertragen.
+<sup>1</sup> Der Bundesrat kann zur Einhaltung internationaler Verpflichtungen die maximal zulässige Höhe der Beiträge an Garantiefonds und ähnliche Einrichtungen vorschreiben. Er kann diese Kompetenz dem WBF[^art_10a-2] übertragen.
 
 <sup>2</sup> Wird die maximal zulässige Höhe der Garantiefondsbeiträge aufgrund internationaler Abkommen reduziert, so erfolgt der Abbau dieser Beiträge im selben Verhältnis wie die Zölle. In begründeten Fällen kann von dieser Regel abgewichen werden.
 
 [^art_10a-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995 (AS 1995 1794; BBl 1994 IV 950). 
+[^art_10a-2]: Ausdruck gemäss Ziff. I 15 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt. 
 
 ##### Art. 11 <a id="art-11"></a>
 
@@ -232,7 +233,7 @@ Steuern und andere öffentliche Abgaben
 
 Lagerraum
 
-Lassen sich Grundstücke zum Bau von Lagerraum oder Anlagen für Pflichtlagerwaren oder von benötigtem Lagerraum und Anlagen selbst nicht zu angemessenen Bedingungen und auf gütlichem Wege beschaffen, so steht dem Eidgenössischen Volkswirtschaftsdepartement das Enteignungsrecht nach dem Enteignungsgesetz vom 20. Juni 1930[^art_17-1] zu.
+Lassen sich Grundstücke zum Bau von Lagerraum oder Anlagen für Pflichtlagerwaren oder von benötigtem Lagerraum und Anlagen selbst nicht zu angemessenen Bedingungen und auf gütlichem Wege beschaffen, so steht dem WBF das Enteignungsrecht nach dem Enteignungsgesetz vom 20. Juni 1930[^art_17-1] zu.
 
 [^art_17-1]: SR 711 
 
@@ -290,8 +291,7 @@ Massnahmen
 - d. zur Lenkung der Verarbeitung (wie Bestimmung von Herstellungsverfahren, von Verwendungszwecken und Mengen);
 - e. zur Beschränkung der Ausfuhr;
 - f. zur verstärkten Lagerhaltung und zur Verlagerung von Vorräten;
-- g. zur angemessenen Verteilung von Gütern (wie Zuweisung, Kontingentierung, Rationierung, Sperre, Verhütung des Aufkaufs);
-- h. zur Verminderung des Verbrauchs;
+- g. zur angemessenen Verteilung von Gütern (wie Zuweisung, Kontingentierung, Rationierung, Sperre, Verhütung des Aufkaufs); h. zur Verminderung des Verbrauchs;
 - i. zur Sicherstellung von Dienstleistungen, namentlich von Transporten, (wie Einführung der Pflicht zur Dienstleistung, Sicherung von Transportmitteln, Änderung oder Aufhebung von Vorschriften über Betriebs-, Transport-, Fahrplan- und Flugplanpflicht, Bewilligungspflicht für die Veräusserung oder die Stilllegung von Transportmitteln).
 
 <sup>2</sup> Der Bundesrat regelt insbesondere die Verwendung der Pflichtlager.
@@ -352,7 +352,7 @@ Weitere Massnahmen
 
 <sup>3</sup> Für die Geltungsdauer von Vorschriften nach diesem Artikel kann der Bundesrat für die betreffenden Güter und Dienstleistungen die Überwachung der Preise anordnen. Wenn nötig kann er Höchstpreise festsetzen.
 
-<sup>4</sup> Der Bundesrat kann zur Behebung von Mangellagen vorsorglich bereits im Rahmen der ständigen Bereitschaft die Kompetenz zur Freigabe von Pflichtlagern dem EVD übertragen.[^art_28-2]
+<sup>4</sup> Der Bundesrat kann zur Behebung von Mangellagen vorsorglich bereits im Rahmen der ständigen Bereitschaft die Kompetenz zur Freigabe von Pflichtlagern dem WBF übertragen.[^art_28-2]
 
 [^art_28-1]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
 [^art_28-2]: Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261). 
@@ -492,9 +492,9 @@ Zivilgerichte
 
 Die Zivilgerichte beurteilen Streitigkeiten über das Aussonderungsrecht, das Pfandrecht des Bundes an Pflichtlagern und allfällige Ersatzansprüche des Bundes sowie Anfechtungsklagen (Art. 13–15).
 
-## 6. Titel: Strafbestimmungen[^6_titel_strafbestimmungen31-1]
+## 6. Titel: Strafbestimmungen[^6_titel_strafbestimmungen32-1]
 
-[^6_titel_strafbestimmungen31-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen. 
+[^6_titel_strafbestimmungen32-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen. 
 
 ### Art. 42 <a id="art-42"></a>
 
@@ -644,7 +644,7 @@ Anwendbarkeit des Zollgesetzes
 
 Widerhandlungen gegen die Vorschriften dieses Gesetzes über die Einfuhrbewilligungspflicht (Art. 8) und über die Beschränkung der Ausfuhr (Art. 23 und 28) werden nach Massgabe des Zollgesetzes vom 1. Oktober 1925[^art_51-1] bestraft.
 
-[^art_51-1]: SR 631.0 
+[^art_51-1]: [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0). 
 
 ## 7. Titel: Vollzugsbestimmungen
 
@@ -674,7 +674,7 @@ Der Bundesrat kann Massnahmen nach Artikel 23, 24 und 26–28 auch ergreifen, um
 
 Organe des Bundes
 
-<sup>1</sup> Der Bundesrat ernennt einen aus der Wirtschaft stammenden Delegierten für wirtschaftliche Landesversorgung, der dem EVD unterstellt ist. Der Delegierte leitet die gesamte Organisation der wirtschaftlichen Landesversorgung. Er ist für die gesamten Vorbereitungsmassnahmen nach diesem Gesetz verantwortlich.[^art_53-1]
+<sup>1</sup> Der Bundesrat ernennt einen aus der Wirtschaft stammenden Delegierten für wirtschaftliche Landesversorgung, der dem WBF unterstellt ist. Der Delegierte leitet die gesamte Organisation der wirtschaftlichen Landesversorgung. Er ist für die gesamten Vorbereitungsmassnahmen nach diesem Gesetz verantwortlich.[^art_53-1]
 
 <sup>2</sup> Der Vollzug des Gesetzes wird dem Delegierten mit dem Bundesamt und folgenden Bereichen der wirtschaftlichen Landesversorgung übertragen:
 
@@ -747,6 +747,10 @@ Wer beim Vollzug des Gesetzes in einem Bereich oder einer Organisation der Wirts
 
 Änderung bisherigen Rechts
 
+…[^art_59-1]
+
+[^art_59-1]: Die Änderungen können unter AS 1983 931 konsultiert werden. 
+
 ### Art. 60 <a id="art-60"></a>
 
 Aufhebung bisherigen Rechts
@@ -756,7 +760,7 @@ Aufhebung bisherigen Rechts
 <sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes wird der Bundesbeschluss vom 19. Juni 1981[^art_60-3] über die Elektrizitätsversorgung aufgehoben.
 
 [^art_60-1]: [AS 1956 85. AS 1983 949 Art. 1, 1986 811 Art. 1 Abs. 2] 
-[^art_60-2]: Siehe SR 531.02 
+[^art_60-2]: Siehe AS 83 949 
 [^art_60-3]: [AS 1981 1801] 
 
 ### Art. 61 <a id="art-61"></a>
