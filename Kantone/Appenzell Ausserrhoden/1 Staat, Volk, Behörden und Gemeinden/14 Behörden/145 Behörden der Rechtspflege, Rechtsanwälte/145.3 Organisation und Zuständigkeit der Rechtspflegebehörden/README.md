@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [145.31](145.31%20Justizgesetz.md) | Justizgesetz |  | 2011-01-01 | 2011-06-01 |
+| [145.31](145.31%20Justizgesetz.md) | Justizgesetz |  | 2011-01-01 | 2013-01-01 |
