@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,4 @@
 |---|---|---|---|---|
 | [641.71](641.71%20Bundesgesetz%20%C3%BCber%20die%20Reduktion%20der%20CO2-Emissionen%20%28CO2-Gesetz%29.md) | Bundesgesetz vom 23. Dezember 2011 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Gesetz) |  | 2013-01-01 | 2013-01-01 ([AS 2012 6989](https://fedlex.data.admin.ch/eli/oc/2012/855)) |
 | [641.711](641.711%20Verordnung%20%C3%BCber%20die%20Reduktion%20der%20CO2-Emissionen%20%28CO2-Verordnung%29.md) | Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung) |  | 2013-01-01 | 2013-01-01 ([AS 2012 7005](https://fedlex.data.admin.ch/eli/oc/2012/856)) |
-| [641.713](641.713%20Verordnung%20%C3%BCber%20die%20Kompensation%20der%20CO2-Emissionen%E2%80%A6%20%28CO2-Kompensationsverordnung%29.md) | Verordnung vom 24. November 2010 über die Kompensation der CO<sub>2</sub>-Emissionen von fossil-thermischen Kraftwerken (CO<sub>2</sub>-Kompensationsverordnung) |  | 2011-01-01 | 2011-01-01 ([AS 2011 17](https://fedlex.data.admin.ch/eli/oc/2011/6)) |
 | [641.714](641.714%20Verordnung%20%C3%BCber%20die%20Verminderung%20der%20CO2-Emissionen%20von%20Personenwagen.md) | Verordnung vom 16. Dezember 2011 über die Verminderung der CO<sub>2</sub>-Emissionen von Personenwagen |  | 2012-05-01 | 2012-05-01 ([AS 2012 355](https://fedlex.data.admin.ch/eli/oc/2012/24)) |
