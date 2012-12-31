@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [333.111](333.111%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%20und%20Patienten%20%28Patientenverordnung%2C%20PatV%29.md) | Verordnung über die Rechte und Pflichten der Patientinnen und Patienten | Patientenverordnung, PatV | 2010-01-01 | 2010-01-01 |
+| [333.111](333.111%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%20und%20Patienten%20%28Patientenverordnung%2C%20PatV%29.md) | Verordnung über die Rechte und Pflichten der Patientinnen und Patienten | Patientenverordnung, PatV | 2010-01-01 | 2013-01-01 ([AG 2012/6-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/414/pdf_file)) |
