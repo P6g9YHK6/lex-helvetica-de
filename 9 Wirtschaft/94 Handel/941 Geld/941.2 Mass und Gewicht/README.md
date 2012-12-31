@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -32,7 +32,6 @@
 | [941.251](941.251%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20f%C3%BCr%20elektrische%20Energie%20und%20Leistung.md) | Verordnung des EJPD vom 19. März 2006 über Messmittel für elektrische Energie und Leistung |  | 2006-10-30 | 2013-01-01 ([AS 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
 | [941.261](941.261%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%E2%80%A6%20%28Geschwindigkeitsmessmittel-Verordnung%29.md) | Verordnung des EJPD vom 28. November 2008 über Messmittel für Geschwindigkeitskontrollen und Rotlichtüberwachungen im Strassenverkehr (Geschwindigkeitsmessmittel-Verordnung) |  | 2009-03-31 | 2013-01-01 ([AS 2012 7183](https://fedlex.data.admin.ch/eli/oc/2012/874)) |
 | [941.27](941.27%20Bundesgesetz%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Institut%20f%C3%BCr%20Metrologie%20%28EIMG%29.md) | Bundesgesetz vom 17. Juni 2011 über das Eidgenössische Institut für Metrologie (EIMG) | EIMG | 2012-01-01 | 2013-01-01 ([AS 2011 6515](https://fedlex.data.admin.ch/eli/oc/2011/902)) |
-| [941.271](941.271%20Verordnung%20%C3%BCber%20die%20Vorbereitung%20der%20Betriebsaufnahme%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Metrologie.md) | Verordnung vom 16. Dezember 2011 über die Vorbereitung der Betriebsaufnahme des Eidgenössischen Instituts für Metrologie |  | 2012-01-01 | 2012-01-01 ([AS 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
 | [941.272](941.272%20Verordnung%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Institut%20f%C3%BCr%20Metrologie%20%28EIMV%29.md) | Verordnung vom 21. November 2012 über das Eidgenössische Institut für Metrologie (EIMV) | EIMV | 2013-01-01 | 2013-01-01 ([AS 2012 6887](https://fedlex.data.admin.ch/eli/oc/2012/832)) |
 | [941.273](941.273%20Verordnung%20des%20METAS%20%C3%BCber%20sein%20Personal%20%28PV-METAS%29.md) | Verordnung des METAS vom 24. Oktober 2012 über sein Personal (PV-METAS) | PV-METAS | 2013-01-01 | 2013-01-01 ([AS 2012 6893](https://fedlex.data.admin.ch/eli/oc/2012/833)) |
 | [941.298.1](941.298.1%20Verordnung%20%C3%BCber%20die%20Eich-%20und%20Kontrollgeb%C3%BChren%20im%20Messwesen%20%28Eichgeb%C3%BChrenverordnung%2C%20EichGebV%29.md) | Verordnung vom 23. November 2005 über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung, EichGebV) | EichGebV | 2006-01-01 | 2013-01-01 ([AS 2012 7243](https://fedlex.data.admin.ch/eli/oc/2012/879)) |
