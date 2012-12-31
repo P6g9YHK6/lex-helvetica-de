@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -24,5 +24,3 @@
 | [416.118](416.118%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20in%20der%20beruflichen%E2%80%A6.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV); Beitritt des Kantons Solothurn | Berufsfachschulvereinbarung, BFSV | 2002-09-10 | 2007-08-01 ([SO GS 102, 192](https://bgs.so.ch/api/de/change_documents/file_dictionaries/514/pdf_file)) |
 | [416.142](416.142%20Notengebung%20an%20den%20Berufsfachschulen.md) | Notengebung an den Berufsfachschulen |  | 1993-04-30 | 2010-08-01 ([SO GS 105, 129](https://bgs.so.ch/api/de/change_documents/file_dictionaries/715/pdf_file)) |
 | [416.143](416.143%20Festlegung%20der%20Unterrichtssprache%20an%20den%20Berufsschulen.md) | Festlegung der Unterrichtssprache an den Berufsschulen |  | 1990-02-01 | 1990-02-01 |
-| [416.148](416.148%20Behandlung%20von%20Legasthenief%C3%A4llen%20an%20den%20Berufsschulen.md) | Behandlung von Legastheniefällen an den Berufsschulen |  | 1987-05-01 | 1987-05-01 |
-| [416.161](416.161%20Verordnung%20%C3%BCber%20die%20Lehrmeisterkurse.md) | Verordnung über die Lehrmeisterkurse |  | 1991-07-01 | 1991-07-01 |
