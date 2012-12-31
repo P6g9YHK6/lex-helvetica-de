@@ -3,7 +3,7 @@ canton: "LU"
 nr: "28b"
 title: "Statistikverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/28b"
-version_date: "2011-02-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2008-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 28b Statistikverordnung 
 
-## vom 11. Dezember 2007* (Stand 1. Februar 2011)
+## vom 11. Dezember 2007* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 12 Absatz 2, 13 Absätze 1 und 2 sowie 20 Absatz 2 des Statistikgesetzes vom 13. Februar 2006[^vom_11_dezember_2007_stand_1_februar_201-1] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 2 Absatz 2, 12 Absatz 2, 13 Absätze 1 und 2 sowie 20 Absatz 2 des Statistikgesetzes vom 13. Februar 2006[^vom_11_dezember_2007_stand_1_januar_2013-1], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_februar_201-1]: SRL Nr. 28a
+[^vom_11_dezember_2007_stand_1_januar_2013-1]: SRL Nr. 28a
 
 ### § 1 <a id="art-1"></a>
 
@@ -28,16 +28,17 @@ Zweck Diese Verordnung regelt a. die Anwendbarkeit des Statistikgesetzes auf Dri
 
 ### § 2 <a id="art-2"></a>
 
-Anwendbarkeit des Statistikgesetzes auf Dritte Das Statistikgesetz vom 13. Februar 2006[^art_2-1]  ist auch anwendbar auf a. die Gebäudeversicherung des Kantons Luzern, b. die Luzerner Pensionskasse, c. das Luzerner Kantonsspital und die Luzerner Psychiatrie im Rahmen der ihnen vom Kanton übertragenen Aufgaben, 2
+Anwendbarkeit des Statistikgesetzes auf Dritte Das Statistikgesetz vom 13. Februar 2006[^art_2-1] ist auch anwendbar auf a. die Gebäudeversicherung Luzern[^art_2-2], b. die Luzerner Pensionskasse, 2
 
-d. die Wirtschaftsförderung Luzern im Rahmen der ihr vom Kanton übertragenen Aufgaben, e. die Ausgleichskasse Luzern im Rahmen der ihr vom Kanton übertragenen Aufgaben, f. den Verkehrsverbund Luzern[^art_2-2] .
+c. das Luzerner Kantonsspital und die Luzerner Psychiatrie im Rahmen der ihnen vom Kanton übertragenen Aufgaben, d. die Wirtschaftsförderung Luzern im Rahmen der ihr vom Kanton übertragenen Aufgaben, e. die Ausgleichskasse Luzern im Rahmen der ihr vom Kanton übertragenen Aufgaben, f. den Verkehrsverbund Luzern[^art_2-3].
 
 [^art_2-1]: SRL Nr. 28a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_2-2]: Eingefügt durch Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 309). 
+[^art_2-2]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt. 
+[^art_2-3]: Eingefügt durch Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 309). 
 
 ### § 3 <a id="art-3"></a>
 
-Statistische Tätigkeiten Als statistische Tätigkeiten der dem Statistikgesetz unterstellten Organe gelten jene statistischen Tätigkeiten, die einen öffentlichen Charakter haben. Nicht als statistische Tätigkeiten gelten Arbeiten, die ausschliesslich der internen administrativen Aufgabenerfüllung dienen, namentlich Tätigkeiten im Rahmen von Geschäftskontrollen oder von Controllingaufgaben, sowie wissenschaftliche medizinische Studien des Luzerner Kantonsspitals, der Luzerner Psychiatrie und der Dienststelle Gesundheit des Kantons[^art_3-1] .
+Statistische Tätigkeiten Als statistische Tätigkeiten der dem Statistikgesetz unterstellten Organe gelten jene statistischen Tätigkeiten, die einen öffentlichen Charakter haben. Nicht als statistische Tätigkeiten gelten Arbeiten, die ausschliesslich der internen administrativen Aufgabenerfüllung dienen, namentlich Tätigkeiten im Rahmen von Geschäftskontrollen oder von Controllingaufgaben, sowie wissenschaftliche medizinische Studien des Luzerner Kantonsspitals, der Luzerner Psychiatrie und der Dienststelle Gesundheit des Kantons[^art_3-1].
 
 [^art_3-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung «Kantonsärztliche Dienste» durch «Dienststelle Gesundheit des Kantons» ersetzt. 
 
@@ -103,7 +104,7 @@ Zentrale Statistikstelle Die öffentlich-rechtliche Anstalt «Lustat Statistik L
 
 <sup>1</sup> Wer statistische Daten zur Schaffung eines kommerziellen Mehrwertes verwendet, bedarf einer Bewilligung der zentralen Statistikstelle. Die Bewilligung kann mit Bedingungen und Auflagen verknüpft werden. Bedingungen, Auflagen, Gebühren und zusätzliche Vergütungen werden in einer Vereinbarung geregelt.
 
-<sup>2</sup> Die Vereinbarung enthält die Höhe der zusätzlichen Vergütung gemäss § 2 Absatz 2 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle[^art_12-1]  und mindestens folgende Auflagen: a. die Festlegung des Verwendungsumfangs, b. die Verpflichtung, dass
+<sup>2</sup> Die Vereinbarung enthält die Höhe der zusätzlichen Vergütung gemäss § 2 Absatz 2 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle[^art_12-1] und mindestens folgende Auflagen: a. die Festlegung des Verwendungsumfangs, b. die Verpflichtung, dass
 
 - der Inhalt der Daten nicht verändert wird,
 - das kommerziell angebotene Produkt als inoffizielle Publikation bezeichnet wird,
