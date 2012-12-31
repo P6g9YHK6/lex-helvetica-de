@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [10.2911](10.2911%20Interkantonale%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge%20f%C3%BCr%20die%20Jahre%201993-1998%20%28HFSV%29.md) | Interkantonale Vereinbarung über Hochschulbeiträge für die Jahre 1993-1998 | HFSV | 1993-01-01 | 1993-01-01 |
-| [10.2915](10.2915%20Zentralschweizer%20Fachhochschul-vereinbarung%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-vereinbarung | FHZ-Konkordat | 2000-01-01 | 2000-01-01 |
+| [10.2915](10.2915%20Zentralschweizer%20Fachhochschul-Vereinbarung%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Vereinbarung | FHZ-Konkordat | 2000-01-01 | 2013-01-01 |
 | [10.2917](10.2917%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
 | [10.2918](10.2918%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
 | [10.2920](10.2920%20Aufnahmereglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Aufnahmereglement%29.md) | Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Aufnahmereglement | 2005-04-22 | 2008-06-01 |
