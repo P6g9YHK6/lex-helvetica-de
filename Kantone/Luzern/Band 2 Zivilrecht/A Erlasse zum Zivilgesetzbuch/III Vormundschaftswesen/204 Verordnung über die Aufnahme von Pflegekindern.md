@@ -3,7 +3,7 @@ canton: "LU"
 nr: "204"
 title: "Verordnung über die Aufnahme von Pflegekindern"
 link: "https://srl.lu.ch/app/de/texts_of_law/204"
-version_date: "2004-10-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2004-10-01"
@@ -12,38 +12,40 @@ source_format: "pdf"
 
 # Nr. 204 Verordnung über die Aufnahme von Pflegekindern 
 
-## vom 25. September 2001* (Stand 1. Oktober 2004)
+## vom 25. September 2001* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 8 Absatz 3, 33 Absatz 3 und 98 Absatz 2d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_oktober_20-1],[^vom_25_september_2001_stand_1_oktober_20-2] auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf die §§ 8 Absatz 3, 33 Absatz 3 und 98 Absatz 2d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_201-1],[^vom_25_september_2001_stand_1_januar_201-2] auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_25_september_2001_stand_1_oktober_20-1]: SRL Nr. 200
-[^vom_25_september_2001_stand_1_oktober_20-2]: Fassung des Ingresses gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 428). 
+[^vom_25_september_2001_stand_1_januar_201-1]: SRL Nr. 200
+[^vom_25_september_2001_stand_1_januar_201-2]: Fassung des Ingresses gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 428). 
 
 ## I. Behörden und Zuständigkeiten
 
-### § 1 Vormundschaftsbehörde <a id="art-1"></a>
+### § 1[^art_1-1] Gemeinderat <a id="art-1"></a>
 
-<sup>1</sup> Die Vormundschaftsbehörde ist zuständig für a. die Erteilung und den Widerruf der Bewilligungen für Pflegekinder in Familienpflege (Art. 4 und 11 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977, PAVO[^art_1-1][^art_1-2], b. die Entgegennahme der Meldungen über die Aufnahme von Pflegekindern in Tagespflege (Art. 12 PAVO), c. die Erteilung und den Widerruf der Bewilligungen zur Führung von Kinderkrippen, Kinderhorten und dergleichen (Art. 13 Abs. 1b PAVO), d. die Bezeichnung der Aufsichtsperson (Art. 10 PAVO), e. die Aufsicht über die Familien- und Tagespflege, Kinderkrippen, Kinderhorte und dergleichen. 2
+<sup>1</sup> Der Gemeinderat ist zuständig für a. die Erteilung und den Widerruf der Bewilligungen für Pflegekinder in Familienpflege (Art. 316 ZGB[^art_1-2] und Art. 4 und 11 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977, PAVO[^art_1-3], b. die Entgegennahme der Meldungen über die Aufnahme von Pflegekindern in Tagespflege (Art. 12 PAVO), c. die Erteilung und den Widerruf der Bewilligungen zur Führung von Kinderkrippen, Kinderhorten und dergleichen (Art. 13 Abs. 1b PAVO), d. die Bezeichnung der Aufsichtsperson (Art. 10 PAVO), e. die Aufsicht über die Familien- und die Tagespflege, die Kinderkrippen, Kinderhorte und dergleichen (Art. 10, 12 Abs. 2 und 19 PAVO). 2
 
 <sup>2</sup> Der Gemeinderat kann die Erfüllung der Aufgaben nach Absatz 1 einer Dienststelle der Gemeindeverwaltung übertragen.
 
-<sup>3</sup> Die Entscheide der Dienststelle gelten bezüglich des Rechtsschutzes als Entscheide der Vormundschaftsbehörde (§ 35 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch, EGZGB[^art_1-3].
+<sup>3</sup> Die Entscheide der Dienststelle gelten bezüglich des Rechtsschutzes als Entscheide des Gemeinderates (§ 11 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch, EGZGB[^art_1-4].
 
-[^art_1-1]: SR 211.222.338. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^art_1-2]: Fassung des Verordnungstitels gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 428). 
-[^art_1-3]: SRL Nr. 200
+[^art_1-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
+[^art_1-2]: SR 210
+[^art_1-3]: SR 211.222.338. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_1-4]: SRL Nr. 200
 
 ### § 2[^art_2-1] Regierungsstatthalterin oder Regierungsstatthalter des Amtes Luzern <a id="art-2"></a>
 
 <sup>1</sup> Die Regierungsstatthalterin oder der Regierungsstatthalter des Amtes Luzern ist zuständig für die Bewilligung der Pflegekinderaufnahme zum Zweck der späteren Adoption.
 
-<sup>2</sup> Sie oder er zieht für die Abklärung des Sachverhalts die Vormundschaftsbehörde am Wohnort der gesuchstellenden Personen oder geeignete Fachpersonen bei. Die Vormundschaftsbehörde wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
+<sup>2</sup> Sie oder er zieht für die Abklärung die Gemeinde, in welcher die gesuchstellende Person Wohnsitz hat, oder geeignete Fachpersonen bei. Die Gemeinde wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.[^art_2-2]
 
 [^art_2-1]: Fassung gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 428). 
+[^art_2-2]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
 ### § 3 <a id="art-3"></a>
 
@@ -55,7 +57,9 @@ Gesundheits- und Sozialdepartement Das Gesundheits- und Sozialdepartement ist zu
 
 <sup>1</sup> Die Aufgaben der Aufsichtsperson ergeben sich aus Artikel 10 PAVO.
 
-<sup>2</sup> Die Aufsichtsperson erstattet der Vormundschaftsbehörde alle zwei Jahre Bericht und wendet sich unverzüglich an die Vormundschaftsbehörde, wenn besondere Massnahmen erforderlich sind. 3
+<sup>2</sup> Die Aufsichtsperson erstattet der Gemeinde alle zwei Jahre Bericht und wendet sich unverzüglich an diese, wenn besondere Massnahmen erforderlich sind.[^art_4-1] 3
+
+[^art_4-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
 ## III. Heimpflege
 
