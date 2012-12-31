@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [416.1](416.1%20Stipendienverordnung.md) | Stipendienverordnung | Stipendienverordnung | 2005-01-01 | 2010-05-01 |
+| [416.1](416.1%20Stipendienverordnung.md) | Stipendienverordnung | Stipendienverordnung | 2005-01-01 | 2013-01-01 |
