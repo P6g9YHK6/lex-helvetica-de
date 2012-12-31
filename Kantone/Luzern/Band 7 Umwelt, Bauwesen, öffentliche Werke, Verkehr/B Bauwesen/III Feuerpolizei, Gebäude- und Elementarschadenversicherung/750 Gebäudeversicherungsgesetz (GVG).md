@@ -4,40 +4,40 @@ nr: "750"
 title: "Gebäudeversicherungsgesetz"
 short: "GVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/750"
-version_date: "2008-08-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "1976-06-29"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 750 Gebäudeversicherungsgesetz 
+# Nr. 750 Gebäudeversicherungsgesetz 
 
-## vom 29. Juni 1976* (Stand 1. August 2008)
+## vom 29. Juni 1976* (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1976[^vom_29_juni_1976_stand_1_august_2008-1]
+nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1976[^vom_29_juni_1976_stand_1_januar_2013-1],
 
 beschliesst:
 
-[^vom_29_juni_1976_stand_1_august_2008-1]: GR 1976 239
+[^vom_29_juni_1976_stand_1_januar_2013-1]: GR 1976 239
 
 ## I. Rechtsstellung und Organisation
 
-### ,
-
-#### § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
 Rechtsstellung
 
-<sup>1</sup> Die Gebäudeversicherung des Kantons Luzern ist eine vermögensfähige Anstalt des kantonalen öffentlichen Rechts mit Sitz in Luzern.
+<sup>1</sup> Die Gebäudeversicherung Luzern ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit mit Sitz in Luzern.[^art_1-1]
 
 <sup>2</sup> Die Gebäudeversicherung führt eine eigene, von der Staatsverwaltung unabhängige Rechnung.
 
 <sup>3</sup> Für Verbindlichkeiten der Gebäudeversicherung haftet nur deren Vermögen. Eine Haftung des Kantons besteht nicht.
 
-#### § 2 <a id="art-2"></a>
+[^art_1-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+### § 2 <a id="art-2"></a>
 
 2
 
@@ -47,31 +47,23 @@ Rechtsstellung
 
 <sup>1</sup> Der Regierungsrat beaufsichtigt die Gebäudeversicherung.
 
-<sup>2</sup> Es stehen ihm namentlich folgende Aufgaben und Befugnisse zu: a. Er erlässt die Ausführungsbestimmungen zu diesem Gesetz. b. Er wählt die Mitglieder der Verwaltungskommission und die Revisionsstelle.[^art_3-1]
+<sup>2</sup> Es stehen ihm namentlich folgende Aufgaben und Befugnisse zu: a. Er erlässt die Ausführungsbestimmungen zu diesem Gesetz. b. Er wählt die Mitglieder der Verwaltungskommission und die Revisionsstelle.[^art_3-1] c. Er genehmigt den Geschäftsbericht[^art_3-2].
 
 [^art_3-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 292).
+[^art_3-2]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### Verwaltungskommission
-
-### schäftsgang regelmässig Bericht erstatten.
-
-### sowie zuhanden des Regierungsrates und des Kantonsrates den jährlichen Geschäftsbericht.[^sowie_zuhanden_des_regierungsrates_und_d-1]
-
-[^sowie_zuhanden_des_regierungsrates_und_d-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 292).
-
-### weisen.
 
 #### § 4 <a id="art-4"></a>
 
 <sup>1</sup> Die Verwaltungskommission besteht aus fünf bis sieben Mitgliedern.
 
-<sup>2</sup> Mitglied und Vorsitzender ist von Amtes wegen das Mitglied des Regierungsrates, dessen Departement die Gebäudeversicherung zugeteilt ist.
+<sup>2</sup> Der Verwaltungskommission gehört von Amtes wegen das Mitglied des Regierungsrates an, dessen Departement die Gebäudeversicherung zugeteilt ist.[^art_4-1]
 
-<sup>3</sup> Die Verwaltungskommission hat als Aufsichtsorgan der Gebäudeversicherung folgende Aufgaben und Befugnisse: a. Sie überwacht die Geschäftsführung der Direktion und lässt sich über den Ge-
+<sup>3</sup> Die Verwaltungskommission hat als Aufsichtsorgan der Gebäudeversicherung folgende Aufgaben und Befugnisse: a. Sie überwacht die Geschäftsführung der Direktion und lässt sich über den Geschäftsgang regelmässig Bericht erstatten. b. Sie erlässt allgemeine Dienstvorschriften. c. Sie verabschiedet gestützt auf den Bericht der Revisionsstelle die Jahresrechnung sowie zuhanden des Regierungsrates den jährlichen Geschäftsbericht.[^art_4-2] d. Sie besorgt die weitern Geschäfte, welche dieses Gesetz und andere Erlasse ihr zuweisen.
 
-b. Sie erlässt allgemeine Dienstvorschriften. c. Sie verabschiedet gestützt auf den Bericht der Revisionsstelle die Jahresrechnung
-
-d. Sie besorgt die weitern Geschäfte, welche dieses Gesetz und andere Erlasse ihr zu-
+[^art_4-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^art_4-2]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### Direktion
 
@@ -91,13 +83,11 @@ d. Sie besorgt die weitern Geschäfte, welche dieses Gesetz und andere Erlasse i
 
 Mitwirkung staatlicher Institutionen und der Gemeinden Der Regierungsrat ist ermächtigt, staatliche Institutionen und die Gemeinden zur Mitwirkung beim Vollzug dieses Gesetzes zu verpflichten.
 
-### nicht aus-
-
 #### § 8 <a id="art-8"></a>
 
 Verwaltungsrechtspflege
 
-<sup>1</sup> Gegen Entscheide der Direktion ist unter Vorbehalt von Absatz 2 die Verwaltungsbeschwerde an die Verwaltungskommission und gegen deren Entscheide die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Verwaltungsrechtspflegegesetz[^art_8-1] schliesst.
+<sup>1</sup> Gegen Entscheide der Direktion ist unter Vorbehalt von Absatz 2 die Verwaltungsbeschwerde an die Verwaltungskommission und gegen deren Entscheide die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Verwaltungsrechtspflegegesetz[^art_8-1] nicht ausschliesst.
 
 <sup>2</sup> Gegen Entscheide, welche die Versicherungswerte, die Prämien und die Ermittlung von Schäden betreffen, ist die Einsprache und gegen den Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. In diesen Beschwerdefällen steht dem Verwaltungsgericht auch die Ermessenskontrolle zu.
 
@@ -335,9 +325,7 @@ Pflicht zur Minderung des Schadens
 
 Parteirechte im Strafverfahren Die Gebäudeversicherung ist berechtigt, sich am Strafverfahren gegen den Verursacher des Schadens als Privatkläger zu beteiligen.
 
-### bleiben gewahrt.
-
-#### § 41 <a id="art-41"></a>
+### § 41 <a id="art-41"></a>
 
 Auszahlung der Entschädigung
 
@@ -345,7 +333,7 @@ Auszahlung der Entschädigung
 
 <sup>2</sup> Die Gebäudeversicherung kann Teilzahlungen im Rahmen des Baufortschritts leisten.
 
-<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Artikel 822 ZGB[^art_41-1]
+<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Artikel 822 ZGB[^art_41-1] bleiben gewahrt.
 
 [^art_41-1]: SR 210
 
@@ -371,38 +359,17 @@ Massgebendes Recht
 
 <sup>2</sup> Die auf Grund des bisherigen Gesetzes rechtskräftigen Versicherungswerte gelten bis zu einer Neuschätzung weiter.
 
-### ; 12 ; 13 ; ; 14 15 ;
+### § 45[^art_45-1] <a id="art-45"></a>
 
-### neu Gebäudeversicherung Gebäudeversicherung Verwaltungskommission Direktion
+Umbenennungen In den geltenden Erlassen, namentlich in den SRL-Nummern 25, 25a, 28b, 29a, 37a, 38b, 371, 703, 740a, 742a, 746, 914 und 981, werden die Bezeichnungen «kantonale Gebäudeversicherung» und «Gebäudeversicherung des Kantons Luzern», nicht aber «Gebäudeversicherung», durch die Bezeichnung «Gebäudeversicherung Luzern» ersetzt.
 
-#### § 45 <a id="art-45"></a>
+[^art_45-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
-Umbenennungen In den geltenden Erlassen, namentlich im:
-
-- Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom
-- 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911[^art_45-1]
-- Gesetz über den Feuerschutz vom 5. November 1957
-- Baugesetz für die Einwohnergemeinde Luzern vom 13. Dezember 1966
-- Baugesetz des Kantons Luzern vom 15. September 1970
-- Strassengesetz vom 15. September 1964
-
-werden die nachstehenden Bezeichnungen wie folgt ersetzt:
-
-bisher Brandversicherungsanstalt kantonale Brandversicherungsanstalt Aufsichtskommission Verwaltung
-
-[^art_45-1]: SRL Nr. 200
-
-#### § 46 <a id="art-46"></a>
+### § 46 <a id="art-46"></a>
 
 12
 
-c. § 88 des Organisationsgesetzes des Kantons Luzern vom 8. März 1899<sup>18</sup> .
-
-<sup>17</sup> <sup>G XV 152. Änderungen: G XVII 289 und G XVIII 193.</sup>
-
-<sup>18</sup> <sup>SRL Nr. 20</sup> 13
-
-#### § 47 <a id="art-47"></a>
+### § 47 <a id="art-47"></a>
 
 Inkrafttreten Dieses Gesetz tritt am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Referendum.<sup>19</sup>
 

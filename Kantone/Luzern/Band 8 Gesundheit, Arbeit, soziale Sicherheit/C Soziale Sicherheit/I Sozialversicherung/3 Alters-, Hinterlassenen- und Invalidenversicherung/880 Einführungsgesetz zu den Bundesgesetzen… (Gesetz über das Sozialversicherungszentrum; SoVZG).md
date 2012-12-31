@@ -4,42 +4,39 @@ nr: "880"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung"
 short: "Gesetz über das Sozialversicherungszentrum; SoVZG"
 link: "https://srl.lu.ch/app/de/texts_of_law/880"
-version_date: "2008-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2018-09-10"
 in_force_since: "2003-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 880 Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 
+# Nr. 880 Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 
 
-## vom 7. September 1992 * (Stand 1. Januar 2008)
+## vom 7. September 1992* (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^vom_7_september_1992_stand_1_januar_2008-1] , nach Einsicht in die Botschaft des Regierungsrates vom 27. März 1992
+gestützt auf Artikel 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^vom_7_september_1992_stand_1_januar_2013-1], nach Einsicht in die Botschaft des Regierungsrates vom 27. März 1992[^vom_7_september_1992_stand_1_januar_2013-2],
 
 beschliesst:
 
-[^vom_7_september_1992_stand_1_januar_2008-1]: SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_7_september_1992_stand_1_januar_2013-1]: SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_7_september_1992_stand_1_januar_2013-2]: GR 1992 600
 
 ## I. Ausgleichskasse
 
 ### 1. Organisation
 
-#### 2 ,
-
-##### § 1 <a id="art-1"></a>
+#### § 1 <a id="art-1"></a>
 
 2
 
 #### Anwendbares Recht
 
-#### betreffend den Ausstand sind
-
 ##### § 2 <a id="art-2"></a>
 
-Das Bundesrecht über Organisation und Verfahren ist auf die Ausgleichskasse anzuwenden, soweit in diesem Gesetz nichts anderes bestimmt wird. Die §§ 14–16 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-1] anzuwenden.
+Das Bundesrecht über Organisation und Verfahren ist auf die Ausgleichskasse anzuwenden, soweit in diesem Gesetz nichts anderes bestimmt wird. Die §§ 14–16 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-1] betreffend den Ausstand sind anzuwenden.
 
 [^art_2-1]: SRL Nr. 40
 
@@ -90,8 +87,6 @@ Die Ausgleichskasse erfüllt ihre Aufgaben unter direkter Aufsicht der zuständi
 
 #### Haftung und Rückgriff
 
-#### .
-
 ##### § 9 <a id="art-9"></a>
 
 <sup>1</sup> Die Ausgleichskasse haftet für Schäden, welche durch strafbare Handlungen oder infolge absichtlicher oder grobfahrlässiger Missachtung der Vorschriften von Organen oder Personal der Kasse und der AHV-Zweigstellen verursacht worden sind.
@@ -102,7 +97,7 @@ Die Ausgleichskasse erfüllt ihre Aufgaben unter direkter Aufsicht der zuständi
 
 <sup>4</sup> Die Organe und das Personal der Ausgleichskasse und der AHV-Zweigstellen haften persönlich für Schäden, die sie dem Kanton, der Einwohnergemeinde oder der Ausgleichskasse widerrechtlich und vorsätzlich oder grobfahrlässig verursacht haben.
 
-<sup>5</sup> Soweit das Bundesrecht keine Regelung enthält, richten sich Zuständigkeit und Verfahren nach dem Haftungsgesetz vom 13. September 1988[^art_9-1]
+<sup>5</sup> Soweit das Bundesrecht keine Regelung enthält, richten sich Zuständigkeit und Verfahren nach dem Haftungsgesetz vom 13. September 1988[^art_9-1].
 
 [^art_9-1]: SRL Nr. 23
 
@@ -199,7 +194,7 @@ Schweigepflicht, Akteneinsicht und Datenschutz
 
 <sup>2</sup> Die Gewährung von Akteneinsicht und der Datenschutz richten sich nach den Vorschriften des Bundesrechts. Dies gilt auch für die übertragenen kantonalen Aufgaben.
 
-<sup>3</sup> Das Datenschutzgesetz vom 2. Juli 1990[^art_20-1]  wird nur angewendet, soweit ihm der Regierungsrat die Ausgleichskasse ausdrücklich unterstellt (§ 3 Unterabsatz c Datenschutzgesetz) und das Bundesrecht keine Bestimmungen enthält.
+<sup>3</sup> Das Datenschutzgesetz vom 2. Juli 1990[^art_20-1] wird nur angewendet, soweit ihm der Regierungsrat die Ausgleichskasse ausdrücklich unterstellt (§ 3 Unterabsatz c Datenschutzgesetz) und das Bundesrecht keine Bestimmungen enthält.
 
 [^art_20-1]: SRL Nr. 38
 
@@ -209,7 +204,7 @@ Schweigepflicht, Akteneinsicht und Datenschutz
 
 Rechtsschutz und Strafverfahren
 
-<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann beim Verwaltungsgericht Beschwerde erhoben werden. Soweit das Bundesrecht keine abweichenden Bestimmungen enthält, ist das Gesetz über die Verwaltungsrechtspflege[^art_21-1]  anzuwenden.
+<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann beim Verwaltungsgericht Beschwerde erhoben werden. Soweit das Bundesrecht keine abweichenden Bestimmungen enthält, ist das Gesetz über die Verwaltungsrechtspflege[^art_21-1] anzuwenden.
 
 <sup>2</sup> Verfolgung und Beurteilung von strafbaren Handlungen nach den Artikeln 87–89 AHVG sind Sache der ordentlichen Strafuntersuchungs- und Gerichtsbehörden. Die rechtskräftigen Urteile und Einstellungsverfügungen sind nach Artikel 90 Absatz 2 AHVG den zuständigen Bundesbehörden zuzustellen.
 
@@ -223,7 +218,7 @@ Rechtsschutz und Strafverfahren
 
 [^art_22-1]: Der Zwischentitel «III. Leistungen des Kantons an die Alters- und Hinterlassenenversicherung» sowie § 23 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
 
-### § 23 [^art_23-1] <a id="art-23"></a>
+### § 23[^art_23-1] <a id="art-23"></a>
 
 [^art_23-1]: Der Zwischentitel «III. Leistungen des Kantons an die Alters- und Hinterlassenenversicherung» sowie § 23 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
 
@@ -233,12 +228,11 @@ Rechtsschutz und Strafverfahren
 
 Besitzstand Personen, die bisher bei der Ausgleichskasse beamtenrechtlich angestellt waren, haben Anspruch auf Fortführung der beamtenrechtlichen Anstellung bei der Ausgleichskasse.
 
-### 15 .
+### § 25 <a id="art-25"></a>
 
-#### § 25 <a id="art-25"></a>
-
-Aufhebung bisherigen Rechts Aufgehoben werden a. das Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 10. Mai 1949[^art_25-1] , b. die Verordnung über die Ausgleichskasse des Kantons Luzern vom 7. Juli 1980
+Aufhebung bisherigen Rechts Aufgehoben werden a. das Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 10. Mai 1949[^art_25-1], b. die Verordnung über die Ausgleichskasse des Kantons Luzern vom 7. Juli 1980[^art_25-2].
 
 [^art_25-1]: G XIV 147 (SRL Nr. 880)
+[^art_25-2]: G 1980 106 (SRL Nr. 880a)
 
-#### § 26 <a id="art-26"></a>
+### § 26 <a id="art-26"></a>
