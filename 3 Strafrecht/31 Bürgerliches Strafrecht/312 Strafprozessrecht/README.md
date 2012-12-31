@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [312.057](312.057%20Verordnung%20%C3%BCber%20die%20Anlage%20beschlagnahmter%20Verm%C3%B6genswerte.md) | Verordnung vom 3. Dezember 2010 über die Anlage beschlagnahmter Vermögenswerte |  | 2011-01-01 | 2011-01-01 ([AS 2010 6003](https://fedlex.data.admin.ch/eli/oc/2010/863)) |
 | [312.1](312.1%20Schweizerische%20Jugendstrafprozessordnung%20%28Jugendstrafprozessordnung%2C%20JStPO%29.md) | Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO) | JStPO | 2011-01-01 | 2011-01-01 ([AS 2010 1573](https://fedlex.data.admin.ch/eli/oc/2010/226)) |
 | [312.2](312.2%20Bundesgesetz%20%C3%BCber%20den%20ausserprozessualen%20Zeugenschutz%20%28ZeugSG%29.md) | Bundesgesetz vom 23. Dezember 2011 über den ausserprozessualen Zeugenschutz (ZeugSG) | ZeugSG | 2013-01-01 | 2013-01-01 ([AS 2012 6715](https://fedlex.data.admin.ch/eli/oc/2012/814)) |
+| [312.21](312.21%20Verordnung%20%C3%BCber%20den%20ausserprozessualen%20Zeugenschutz%20%28ZeugSV%29.md) | Verordnung vom 7. November 2012 über den ausserprozessualen Zeugenschutz (ZeugSV) | ZeugSV | 2013-01-01 | 2013-01-01 ([AS 2012 6731](https://fedlex.data.admin.ch/eli/oc/2012/815)) |
 | [312.3](312.3%20Verordnung%20%C3%BCber%20die%20Mitteilung%20kantonaler%20Strafentscheide.md) | Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide |  | 2005-01-01 | 2012-01-01 ([AS 2011 4759](https://fedlex.data.admin.ch/eli/oc/2011/674)) |
 | [312.4](312.4%20Bundesgesetz%20%C3%BCber%20die%20Teilung%20eingezogener%20Verm%C3%B6genswerte%20%28TEVG%29.md) | Bundesgesetz vom 19. März 2004 über die Teilung eingezogener Vermögenswerte (TEVG) | TEVG | 2004-08-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [312.5](312.5%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28Opferhilfegesetz%2C%20OHG%29.md) | Bundesgesetz vom 23. März 2007 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) | OHG | 2009-01-01 | 2011-01-01 ([AS 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
