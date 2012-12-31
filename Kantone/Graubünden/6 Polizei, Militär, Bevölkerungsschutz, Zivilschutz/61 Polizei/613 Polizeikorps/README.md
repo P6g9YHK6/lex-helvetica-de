@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [613.000](613.000%20Polizeigesetz%20des%20Kantons%20Graub%C3%BCnden%20%28PolG%29.md) | Polizeigesetz des Kantons Graubünden | PolG | 2005-07-01 | 2011-01-01 ([GR 2010-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2272/pdf_file)) |
+| [613.000](613.000%20Polizeigesetz%20des%20Kantons%20Graub%C3%BCnden%20%28PolG%29.md) | Polizeigesetz des Kantons Graubünden | PolG | 2005-07-01 | 2013-01-01 ([GR 2012-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2677/pdf_file)) |
 | [613.100](613.100%20Polizeiverordnung%20%28PolV%29.md) | Polizeiverordnung | PolV | 2005-07-01 | 2011-07-01 |
 | [613.140](613.140%20Berechnungsans%C3%A4tze%20f%C3%BCr%20die%20Kosten%20der%20Dienstleistungen%E2%80%A6%20%28Polizeikostenverordnung%2C%20PolKostV%29.md) | Berechnungsansätze für die Kosten der Dienstleistungen der Kantonspolizei | Polizeikostenverordnung, PolKostV | 2004-01-01 | 2012-01-01 ([GR 2011-048](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2491/pdf_file)) |
 | [613.150](613.150%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md) | Beitritt des Kantons Graubünden zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 2005-11-01 | 2005-11-01 ([GR 2005-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1114/pdf_file)) |
