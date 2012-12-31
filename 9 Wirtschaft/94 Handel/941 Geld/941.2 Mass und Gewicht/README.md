@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [941.20](941.20%20Bundesgesetz%20%C3%BCber%20das%20Messwesen%20%28Messgesetz%2C%20MessG%29.md) | Bundesgesetz vom 17. Juni 2011 über das Messwesen (Messgesetz, MessG) | MessG | 2013-01-01 | 2013-01-01 ([AS 2012 6235](https://fedlex.data.admin.ch/eli/oc/2012/734)) |
 | [941.201](941.201%20Verordnung%20des%20EJPD%20%C3%BCber%20L%C3%A4ngenmessmittel%20%28LMmV%29.md) | Verordnung des EJPD vom 19. März 2006 über Längenmessmittel (LMmV) | LMmV | 2006-10-30 | 2006-10-30 ([AS 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
+| [941.204](941.204%20Verordnung%20%C3%BCber%20die%20Mengenangabe%20im%20Offenverkauf%20und%20auf%20Fertigpackungen%20%28Mengenangabeverordnung%2C%20MeAV%29.md) | Verordnung vom 5. September 2012 über die Mengenangabe im Offenverkauf und auf Fertigpackungen (Mengenangabeverordnung, MeAV) | MeAV | 2013-01-01 | 2013-01-01 ([AS 2012 5275](https://fedlex.data.admin.ch/eli/oc/2012/607)) |
 | [941.204.1](941.204.1%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Mengenangabe%20im%20Offenverkauf%20und%20auf%20Fertigpackungen%20%28MeAV-EJPD%29.md) | Verordnung des EJPD vom 10. September 2012 über die Mengenangabe im Offenverkauf und auf Fertigpackungen (MeAV-EJPD) | MeAV-EJPD | 2013-01-01 | 2013-01-01 ([AS 2012 5301](https://fedlex.data.admin.ch/eli/oc/2012/608)) |
 | [941.210](941.210%20Messmittelverordnung%20%28MessMV%29.md) | Messmittelverordnung vom 15. Februar 2006 (MessMV) | MessMV | 2006-10-30 | 2012-06-01 ([AS 2012 2887](https://fedlex.data.admin.ch/eli/oc/2012/343)) |
 | [941.210.1](941.210.1%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20f%C3%BCr%20die%20Schallmessung.md) | Verordnung des EJPD vom 24. September 2010 über Messmittel für die Schallmessung |  | 2011-01-01 | 2012-03-15 ([AS 2012 929](https://fedlex.data.admin.ch/eli/oc/2012/154)) |
