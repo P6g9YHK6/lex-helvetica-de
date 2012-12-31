@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [52.1](52.1%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28ZSG%29.md) | Gesetz über den Zivilschutz | ZSG | 2004-01-01 | 2011-01-01 ([FR 2009_123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/649/pdf_file)) |
+| [52.1](52.1%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28ZSG%29.md) | Gesetz über den Zivilschutz | ZSG | 2004-01-01 | 2013-01-01 ([FR 2012_119](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3583/pdf_file)) |
 | [52.11](52.11%20Reglement%20%C3%BCber%20den%20Zivilschutz%20%28ZSR%29.md) | Reglement über den Zivilschutz | ZSR | 2004-01-01 | 2012-01-01 ([FR 2011_149](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3309/pdf_file)) |
 | [52.2](52.2%20Gesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20%28BevSG%29.md) | Gesetz über den Bevölkerungsschutz | BevSG | 2008-01-01 | 2008-01-01 ([FR 2007_135](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1889/pdf_file)) |
 | [52.22](52.22%20Verordnung%20%C3%BCber%20die%20Ausbildung%20und%20die%20%C3%9Cbungen%20der%20f%C3%BCr%20den%20Bev%C3%B6lkerungsschutz%20zust%C3%A4ndigen%20Organe.md) | Verordnung über die Ausbildung und die Übungen der für den Bevölkerungsschutz zuständigen Organe |  | 2010-03-01 | 2010-07-01 |
