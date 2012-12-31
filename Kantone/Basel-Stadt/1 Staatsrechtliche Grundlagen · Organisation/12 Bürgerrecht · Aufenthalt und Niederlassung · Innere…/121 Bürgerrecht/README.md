@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [121.100](121.100%20B%C3%BCrgerrechtsgesetz.md) | Bürgerrechtsgesetz | BüRG | 2001-03-11 | 2012-07-01 |
+| [121.100](121.100%20B%C3%BCrgerrechtsgesetz.md) | Bürgerrechtsgesetz | BüRG | 2001-03-11 | 2013-01-01 |
 | [121.110](121.110%20Verordnung%20zum%20B%C3%BCrgerrechtsgesetz%20%28B%C3%BCRV%29.md) | Verordnung zum Bürgerrechtsgesetz | BüRV | 1998-06-26 | 2012-07-01 |
 | [121.150](121.150%20Geb%C3%BChrenverordnung%20zum%20B%C3%BCrgerrechtsgesetz.md) | Gebührenverordnung zum Bürgerrechtsgesetz |  | 1998-01-01 | 2006-12-10 |
