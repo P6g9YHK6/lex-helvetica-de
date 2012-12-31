@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.112.231](916.112.231%20Verordnung%20des%20WBF%20%C3%BCber%20Zollbeg%C3%BCnstigungen%2C%20Ausbeuteziffern%20und%20Standardrezepturen.md) | Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen |  | 1999-01-01 | 2012-07-01 ([AS 2012 3571](https://fedlex.data.admin.ch/eli/oc/2012/403)) |
+| [916.112.231](916.112.231%20Verordnung%20des%20WBF%20%C3%BCber%20Zollbeg%C3%BCnstigungen%2C%20Ausbeuteziffern%20und%20Standardrezepturen.md) | Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen |  | 1999-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
