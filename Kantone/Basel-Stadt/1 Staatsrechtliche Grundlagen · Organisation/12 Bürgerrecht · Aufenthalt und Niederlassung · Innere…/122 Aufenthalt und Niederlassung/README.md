@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.200](122.200%20Gesetz%20%C3%BCber%20das%20Aufenthaltswesen%20%28Aufenthaltsgesetz%29.md) | Gesetz über das Aufenthaltswesen | Aufenthaltsgesetz | 1998-11-01 | 2012-01-01 |
+| [122.200](122.200%20Gesetz%20%C3%BCber%20das%20Aufenthaltswesen%20%28Aufenthaltsgesetz%29.md) | Gesetz über das Aufenthaltswesen | Aufenthaltsgesetz | 1998-11-01 | 2013-01-01 |
 | [122.300](122.300%20Gesetz%20%C3%BCber%20den%20Vollzug%20der%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht.md) | Gesetz über den Vollzug der Zwangsmassnahmen im Ausländerrecht |  | 1997-02-01 | 2010-05-02 |
 | [122.500](122.500%20Gesetz%20%C3%BCber%20die%20Integration%20der%20Migrationsbev%C3%B6lkerung%20%28Integrationsgesetz%29.md) | Gesetz über die Integration der Migrationsbevölkerung | Integrationsgesetz | 2008-01-01 | 2008-01-01 |
 | [122.510](122.510%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Integration%20der%20Migrationsbev%C3%B6lkerung%20%28Integrationsverordnung%2C%20IntV%29.md) | Verordnung zum Gesetz über die Integration der Migrationsbevölkerung | Integrationsverordnung, IntV | 2008-01-01 | 2009-01-01 |
