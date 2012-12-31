@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [900.1](900.1%20Gesetz%20%C3%BCber%20die%20kantonale%20Wirtschaftspolitik%20%28GkWPol%29.md) | Gesetz über die kantonale Wirtschaftspolitik | GkWPol | 2001-01-01 | 2013-01-01 |
 | [900.101](900.101%20Verordnung%20%C3%BCber%20die%20kantonale%20Wirtschaftspolitik%20%28VkWPol%29.md) | Verordnung über die kantonale Wirtschaftspolitik | VkWPol | 2001-01-01 | 2001-01-01 |
+| [900.150](900.150%20Verordnung%20%C3%BCber%20die%20Schaffung%20der%20Walliser%20Gesellschaft%20zur%20Standortpromotion.md) | Verordnung über die Schaffung der Walliser Gesellschaft zur Standortpromotion |  | 2013-01-01 | 2013-01-01 |
 | [901.1](901.1%20Gesetz%20%C3%BCber%20die%20Regionalpolitik.md) | Gesetz über die Regionalpolitik |  | 2010-01-01 | 2010-01-01 |
 | [901.100](901.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Regionalpolitik.md) | Verordnung zum Gesetz über die Regionalpolitik |  | 2010-01-01 | 2012-01-01 |
