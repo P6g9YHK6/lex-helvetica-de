@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [912.121](912.121%20Beschluss%20des%20Departementes%20des%20Innern%20%C3%BCber%20die%20Zivilstandskreise%20und%20die%20Amtssitze.md) | Beschluss des Departementes des Innern über die Zivilstandskreise und die Amtssitze |  | 2011-01-01 | 2011-01-01 |
 | [912.3](912.3%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Pflege-%20und%20Tagespflegekindern%20%28PKV%29.md) | Verordnung über die Aufnahme von Pflege- und Tagespflegekindern | PKV | 2001-01-01 | 2013-01-01 |
 | [912.4](912.4%20Verordnung%20%C3%BCber%20Kinder-%20und%20Jugendheime%20%28KJV%29.md) | Verordnung über Kinder- und Jugendheime | KJV | 2005-06-01 | 2013-01-01 |
+| [912.5](912.5%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20das%20Kindes-%20und%20Erwachsenenschutzrecht%20%28EG-KES%29.md) | Einführungsgesetz zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht | EG-KES | 2013-01-01 | 2013-01-01 |
