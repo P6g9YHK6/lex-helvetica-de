@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [210.1](210.1%20Gesetz%20betreffend%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches | EG ZGB | 2002-01-01 | 2012-08-01 |
+| [210.1](210.1%20Gesetz%20betreffend%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches | EG ZGB | 2002-01-01 | 2013-01-01 ([OW OGS 2012, 029 - ABl 2012, 798](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1250/pdf_file)) |
 | [210.2](210.2%20Gesetz%20betreffend%20Erg%C3%A4nzung%20des%20Einf%C3%BChrungsgesetzes%20zum%20Schweizerischen%20Zivilgesetzbuch.md) | Gesetz betreffend Ergänzung des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch |  | 1914-04-26 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
 | [210.3](210.3%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung%20%28Beurkundungsgesetz%29.md) | Gesetz über die öffentliche Beurkundung | Beurkundungsgesetz | 2002-07-01 | 2008-01-01 ([OW OGS 2007, 065 - ABl 2007, 1755](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/998/pdf_file)) |
 | [210.31](210.31%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung%20%28Beurkundungsverordnung%2C%20BeurkV%29.md) | Verordnung über die öffentliche Beurkundung | Beurkundungsverordnung, BeurkV | 2002-07-01 | 2002-07-01 ([OW OGS 2002, 017 - ABl 2002, 665](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/417/pdf_file)) |
