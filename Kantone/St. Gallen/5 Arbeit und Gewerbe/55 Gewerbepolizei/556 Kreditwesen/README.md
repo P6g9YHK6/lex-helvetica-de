@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [556.11](556.11%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Konsumkredit.md) | Verordnung zur Bundesgesetzgebung über den Konsumkredit |  | 2004-01-01 | 2004-01-01 |
+| [556.11](556.11%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Konsumkredit.md) | Verordnung zur Bundesgesetzgebung über den Konsumkredit |  | 2004-01-01 | 2013-01-01 |
