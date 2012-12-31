@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -17,9 +17,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.01](811.01%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2011-01-01 |
+| [811.01](811.01%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2013-01-01 |
 | [811.011](811.011%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%E2%80%A6%20%28Patientenrechtsverordnung%2C%20PatV%29.md) | Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen | Patientenrechtsverordnung, PatV | 2003-01-01 | 2010-11-01 |
 | [811.05](811.05%20Verordnung%20%C3%BCber%20Forschungsuntersuchungen%20am%20Menschen%20%28Forschungsverordnung%2C%20FoV%29.md) | Verordnung über Forschungsuntersuchungen am Menschen | Forschungsverordnung, FoV | 2003-08-01 | 2003-08-01 |
-| [811.07](811.07%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Transplantation%E2%80%A6%20%28EV%20Transplantationsgesetz%29.md) | Einführungsverordnung zum Bundesgesetz über die Transplantation von Organen, Geweben und Zellen | EV Transplantationsgesetz | 2007-07-01 | 2011-01-01 |
 | [811.08](811.08%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20hoch%E2%80%A6%20%28IVHSM%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die hoch spezialisierte Medizin (IVHSM) |  | 2009-01-01 | 2009-01-01 |
 | [811.08-1](811.08-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hoch%20spezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hoch spezialisierte Medizin | IVHSM | 2009-01-01 | 2009-01-01 |

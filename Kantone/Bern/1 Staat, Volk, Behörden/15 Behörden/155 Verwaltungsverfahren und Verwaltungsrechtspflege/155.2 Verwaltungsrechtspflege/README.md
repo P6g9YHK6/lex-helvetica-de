@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [155.21](155.21%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRPG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRPG | 2006-07-01 | 2011-01-01 |
+| [155.21](155.21%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRPG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRPG | 2006-07-01 | 2013-01-01 |
