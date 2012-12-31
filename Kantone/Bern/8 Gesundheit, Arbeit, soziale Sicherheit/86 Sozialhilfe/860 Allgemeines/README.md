@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [860.1](860.1%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfegesetz%2C%20SHG%29.md) | Gesetz über die öffentliche Sozialhilfe | Sozialhilfegesetz, SHG | 2006-01-01 | 2012-01-01 |
-| [860.111](860.111%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfeverordnung%2C%20SHV%29.md) | Verordnung über die öffentliche Sozialhilfe | Sozialhilfeverordnung, SHV | 2006-01-01 | 2012-04-01 |
+| [860.1](860.1%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfegesetz%2C%20SHG%29.md) | Gesetz über die öffentliche Sozialhilfe | Sozialhilfegesetz, SHG | 2006-01-01 | 2013-01-01 |
+| [860.111](860.111%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfeverordnung%2C%20SHV%29.md) | Verordnung über die öffentliche Sozialhilfe | Sozialhilfeverordnung, SHV | 2006-01-01 | 2013-01-01 |
 | [860.113](860.113%20Verordnung%20%C3%BCber%20die%20Angebote%20zur%20sozialen%20Integration%20%28ASIV%29.md) | Verordnung über die Angebote zur sozialen Integration | ASIV | 2005-08-01 | 2012-08-01 |
 | [860.611.1](860.611.1%20Direktionsverordnung%20%C3%BCber%20die%20Bemessung%20der%20Sozialhilfeleistungen%20f%C3%BCr%20Personen%20des%20Asylbereichs.md) | Direktionsverordnung über die Bemessung der Sozialhilfeleistungen für Personen des Asylbereichs |  | 2010-07-01 | 2010-07-01 |
