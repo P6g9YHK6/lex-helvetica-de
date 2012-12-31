@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2011-02-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 350 Gesetz über die Luzerner Polizei 
 
-## vom 27. Januar 1998 * (Stand 1. Februar 2011)
+## vom 27. Januar 1998* (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_1_februar_2011-1],[^vom_27_januar_1998_stand_1_februar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997[^vom_27_januar_1998_stand_1_januar_2013-1],[^vom_27_januar_1998_stand_1_januar_2013-2]
 
 beschliesst:
 
-[^vom_27_januar_1998_stand_1_februar_2011-1]: GR 1997 876
-[^vom_27_januar_1998_stand_1_februar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_27_januar_1998_stand_1_januar_2013-1]: GR 1997 876
+[^vom_27_januar_1998_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines
 
@@ -40,32 +40,31 @@ d. sie leistet den Verwaltungs- und Justizbehörden Amts- und Vollzugshilfe, sow
 
 ### § 1a[^art_1a-1] <a id="art-1a"></a>
 
-Vorbehalt der Strafprozessordnungen Für die Tätigkeit der Polizei in der Strafverfolgung und der Strafuntersuchung gelten die Schweizerische Strafprozessordnung vom 5. Oktober 2007 [^art_1a-2] und die Schweizerische Jugendstrafprozessordnung vom 20. März 2009[^art_1a-3] .
+Vorbehalt der Strafprozessordnungen Für die Tätigkeit der Polizei in der Strafverfolgung und der Strafuntersuchung gelten die Schweizerische Strafprozessordnung vom 5. Oktober 2007[^art_1a-2] und die Schweizerische Jugendstrafprozessordnung vom 20. März 2009[^art_1a-3].
 
 [^art_1a-1]: Eingefügt durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 [^art_1a-2]: SR 312.0
 [^art_1a-3]: SR 312.1
 
-### 9
-
-#### § 2 Zusammenarbeit <a id="art-2"></a>
+### § 2 Zusammenarbeit <a id="art-2"></a>
 
 <sup>1</sup> Die Luzerner Polizei arbeitet mit den Gemeinden sowie den Polizeiorganen der andern Kantone, des Bundes und des Auslands zusammen.
 
 <sup>2</sup> Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 2009[^art_2-1], soweit keine besonderen Regelungen bestehen.[^art_2-2]
 
-<sup>3</sup> Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Kantonsrates  und der Stimmberechtigten –, mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein gemeinsames Polizeikorps zu schaffen.
+<sup>3</sup> Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Kantonsrates[^art_2-3] und der Stimmberechtigten –, mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein gemeinsames Polizeikorps zu schaffen.
 
 [^art_2-1]: SRL Nr. 352
 [^art_2-2]: Fassung gemäss Änderung vom 8. November 2010, in Kraft seit dem 13. Januar 2011 (G 2011 21).
+[^art_2-3]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
-#### § 3 [^art_3-1] <a id="art-3"></a>
+### § 3[^art_3-1] <a id="art-3"></a>
 
 Information Die Luzerner Polizei informiert die Öffentlichkeit über ihre Tätigkeit, soweit keine schützenswerten übergeordneten Interessen entgegenstehen.
 
 [^art_3-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-#### § 4 Polizeiliche Daten <a id="art-4"></a>
+### § 4 Polizeiliche Daten <a id="art-4"></a>
 
 <sup>1</sup> Die Luzerner Polizei führt im Rahmen der geltenden Datenschutzgesetzgebung die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben notwendigen Datensammlungen. 3
 
@@ -76,19 +75,18 @@ Information Die Luzerner Polizei informiert die Öffentlichkeit über ihre Täti
 [^art_4-1]: SRL Nr. 354
 [^art_4-2]: Eingefügt durch Änderung vom 8. November 2010, in Kraft seit dem 1. Februar 2011 (G 2011 23).
 
-#### § 4a Abrufverfahren <a id="art-4a"></a>
-
-<sup>13</sup>
+### § 4a[^art_4a-1] Abrufverfahren <a id="art-4a"></a>
 
 <sup>1</sup> Die Gemeinden können der Luzerner Polizei mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für die Erfüllung ihrer Aufgaben erforderlichen Daten bei der Einwohnerkontrolle elektronisch abzurufen.
 
-<sup>2</sup> Der Zugriff kann auf folgende Daten eingeräumt werden: a. Name, b. Vorname, c. Geschlecht, d. Beruf, e. Adresse, f. Zivilstand, g. Staatsangehörigkeit, h. Heimat- und Geburtsort, i. Angaben zum Zuzug und Wegzug (Datum, Ort), j. Geburtsdatum, k. zivilrechtliche Handlungsfähigkeit, l. Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder,[^art_4a-1] m. Name des Arbeitgebers oder der Arbeitgeberin.
+<sup>2</sup> Der Zugriff kann auf folgende Daten eingeräumt werden: a. Name, b. Vorname, c. Geschlecht, d. Beruf, e. Adresse, f. Zivilstand, g. Staatsangehörigkeit, h. Heimat- und Geburtsort, i. Angaben zum Zuzug und Wegzug (Datum, Ort), j. Geburtsdatum, k. zivilrechtliche Handlungsfähigkeit, l. Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder,[^art_4a-2] m. Name des Arbeitgebers oder der Arbeitgeberin.
 
 <sup>3</sup> Folgende Suchkriterien sind zulässig: a. Name, b. Name und Vorname, c. Name und Geburtsdatum, d. Adresse, e. Haushaltsübersicht, f. Suche nach Strassenzügen.
 
 <sup>4</sup> Die Abrufung von Daten wird unter Angabe des Zweckes protokolliert. 4
 
-[^art_4a-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316). 
+[^art_4a-1]: Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).
+[^art_4a-2]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316). 
 
 ## II. Polizeiliches Handeln
 
@@ -132,13 +130,12 @@ Polizeiliche Befugnisse Die Luzerner Polizei trifft zur Erfüllung ihres Auftrag
 
 ### § 10a[^art_10a-1] Vermisstensuche <a id="art-10a"></a>
 
-<sup>1</sup> Das Polizeikommando kann die Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden (Art. 3a Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 ).
-
-<sup>16</sup>
+<sup>1</sup> Das Polizeikommando kann die Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden (Art. 3a Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000[^art_10a-2].
 
 <sup>2</sup> Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes.
 
 [^art_10a-1]: Eingefügt durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^art_10a-2]: SR 780.1
 
 ### § 11 Ausschreibung <a id="art-11"></a>
 
@@ -156,7 +153,7 @@ Polizeiliche Befugnisse Die Luzerner Polizei trifft zur Erfüllung ihres Auftrag
 
 ### § 13 Erkennungsdienstliche Behandlung <a id="art-13"></a>
 
-<sup>1</sup> Die Polizei darf erkennungsdienstliche Massnahmen vornehmen: a. an Personen, deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt, b. an Personen, die wegen eines Verbrechens oder Vergehens zu einer unbedingt zu vollziehenden Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende sichernde Massnahme gemäss Strafgesetzbuch verhängt wurde,[^art_13-1] c. ... [^art_13-2] d. wenn Tatsachen die Annahme rechtfertigen, dass solche Massnahmen zur Aufklärung künftiger Straftaten notwendig sind, e. an Personen, die weg- oder ausgewiesen wurden, sich in Auslieferungshaft befinden oder gegen die ein Einreiseverbot besteht[^art_13-3] .
+<sup>1</sup> Die Polizei darf erkennungsdienstliche Massnahmen vornehmen: a. an Personen, deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt, b. an Personen, die wegen eines Verbrechens oder Vergehens zu einer unbedingt zu vollziehenden Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende sichernde Massnahme gemäss Strafgesetzbuch verhängt wurde,[^art_13-1] c. ...[^art_13-2] d. wenn Tatsachen die Annahme rechtfertigen, dass solche Massnahmen zur Aufklärung künftiger Straftaten notwendig sind, e. an Personen, die weg- oder ausgewiesen wurden, sich in Auslieferungshaft befinden oder gegen die ein Einreiseverbot besteht[^art_13-3].
 
 <sup>2</sup> Erkennungsdienstliche Massnahmen sind insbesondere die Abnahme von Finger- und Handflächenabdrücken, die Feststellung äusserer körperlicher Merkmale, Messungen, fotografische Aufnahmen, Handschriftproben sowie DNA-Analysen.
 
@@ -182,7 +179,7 @@ e. sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zus
 
 ### § 16 Polizeigewahrsam <a id="art-16"></a>
 
-<sup>1</sup> Die Luzerner Polizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn a. sie sich oder andere ernsthaft und unmittelbar gefährden, b. dies zur Verhinderung der unmittelbar bevorstehenden Begehung einer Straftat oder zur Verhinderung der Fortsetzung einer erheblichen Straftat erforderlich ist, c. dies zur Sicherstellung des Vollzuges einer durch die zuständige Instanz angeordneten Wegweisung, Ausweisung oder Auslieferung erforderlich ist[^art_16-1] .
+<sup>1</sup> Die Luzerner Polizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn a. sie sich oder andere ernsthaft und unmittelbar gefährden, b. dies zur Verhinderung der unmittelbar bevorstehenden Begehung einer Straftat oder zur Verhinderung der Fortsetzung einer erheblichen Straftat erforderlich ist, c. dies zur Sicherstellung des Vollzuges einer durch die zuständige Instanz angeordneten Wegweisung, Ausweisung oder Auslieferung erforderlich ist[^art_16-1].
 
 <sup>2</sup> Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in Kenntnis zu setzen, sobald sie ansprechbar ist.
 
@@ -190,9 +187,11 @@ e. sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zus
 
 [^art_16-1]: Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 349). 
 
-### § 17 <a id="art-17"></a>
+### § 17[^art_17-1] <a id="art-17"></a>
 
-Zuführung Unmündiger und Entmündigter Die Luzerner Polizei ist berechtigt, Unmündige oder Entmündigte, die sich der elterlichen oder der behördlichen Aufsicht entzogen haben oder von einem ihnen zugewiesenen Pflegeplatz entwichen sind, den Erziehungsberechtigten oder der zuständigen Behörde zuzuführen. 8
+Zuführung Minderjähriger und von Personen unter umfassender Beistandschaft Die Luzerner Polizei ist berechtigt, Minderjährige oder Personen unter umfassender Beistandschaft, die sich der elterlichen oder behördlichen Aufsicht entzogen haben oder von einem ihnen zugewiesenen Pflegeplatz entwichen sind, den Erziehungsberechtigten oder der zuständigen Behörde zuzuführen. 8
+
+[^art_17-1]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
 
 ### § 18 Fesselung <a id="art-18"></a>
 
@@ -206,9 +205,9 @@ Zuführung Unmündiger und Entmündigter Die Luzerner Polizei ist berechtigt, Un
 
 <sup>2</sup> Widersetzt sich eine Person der angeordneten Wegweisung oder Fernhaltung, verfügt die Luzerner Polizei schriftlich die Wegweisung oder Fernhaltung für höchstens einen Monat.
 
-<sup>3</sup> In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, kann die Luzerner Polizei das Verbot unter Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_19-2]  verfügen.
+<sup>3</sup> In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, kann die Luzerner Polizei das Verbot unter Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_19-2] verfügen.
 
-<sup>4</sup> Die Anfechtung von Entscheiden im Sinn der Absätze 2 und 3 richtet sich unter Vorbehalt dieser Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 [^art_19-3] . Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wirkung zu.
+<sup>4</sup> Die Anfechtung von Entscheiden im Sinn der Absätze 2 und 3 richtet sich unter Vorbehalt dieser Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_19-3]. Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wirkung zu.
 
 [^art_19-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 19).
 [^art_19-2]: SR 311.0
@@ -242,7 +241,7 @@ Zuführung Unmündiger und Entmündigter Die Luzerner Polizei ist berechtigt, Un
 
 <sup>2</sup> …[^art_23-1]
 
-<sup>3</sup> ... [^art_23-2]
+<sup>3</sup> …[^art_23-2]
 
 [^art_23-1]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
 [^art_23-2]: Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
@@ -305,7 +304,7 @@ Bewilligungspflicht Wer gewerbsmässig Bewachungsaufträge ausführt, bedarf ein
 
 <sup>2</sup> Wer gewerbsmässig Bewachungsaufträge ausführt, ist unter Vorbehalt des Zeugnisverweigerungsrechts gemäss den Bestimmungen der Schweizerischen Strafprozessordnung[^art_31-1] zur Zusammenarbeit mit der Luzerner Polizei verpflichtet.[^art_31-2]
 
-<sup>3</sup> Wer ohne Bewilligung gewerbsmässig Bewachungsaufträge ausführt oder den in den Auflagen zur Bewilligung festgehaltenen Pflichten nicht nachkommt, wird, auch bei fahrlässiger Begehung, mit Busse bestraft. [^art_31-3]
+<sup>3</sup> Wer ohne Bewilligung gewerbsmässig Bewachungsaufträge ausführt oder den in den Auflagen zur Bewilligung festgehaltenen Pflichten nicht nachkommt, wird, auch bei fahrlässiger Begehung, mit Busse bestraft.[^art_31-3]
 
 [^art_31-1]: SR 312.0
 [^art_31-2]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
@@ -315,7 +314,7 @@ Bewilligungspflicht Wer gewerbsmässig Bewachungsaufträge ausführt, bedarf ein
 
 ### § 32 <a id="art-32"></a>
 
-<sup>1</sup> Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 1993[^art_32-1] .
+<sup>1</sup> Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 1993[^art_32-1].
 
 <sup>2</sup> Insbesondere kann sie a. für ihre Aufwendungen bei Grossveranstaltungen, die einen aufwendigen Ordnungsdienst, Verkehrsmassnahmen oder Polizeischutz erfordern, von den Veranstalterinnen und Veranstaltern eine Gebühr erheben und b. ausserordentliche Aufwendungen, die bei einem Polizeieinsatz entstehen, namentlich wenn sie vorsätzlich oder grobfahrlässig verursacht werden oder wenn sie in überwiegend privatem Interesse liegen, der Verursacherin oder dem Verursacher in Rechnung stellen.
 
@@ -331,7 +330,7 @@ Bewilligungspflicht Wer gewerbsmässig Bewachungsaufträge ausführt, bedarf ein
 
 ### § 34 <a id="art-34"></a>
 
-Aufhebung eines Erlasses Das Gesetz über die Kantonspolizei vom 1. Dezember 1969[^art_34-1]  wird aufgehoben.
+Aufhebung eines Erlasses Das Gesetz über die Kantonspolizei vom 1. Dezember 1969[^art_34-1] wird aufgehoben.
 
 [^art_34-1]: G XVII 553 (SRL Nr. 350)
 
@@ -339,7 +338,7 @@ Aufhebung eines Erlasses Das Gesetz über die Kantonspolizei vom 1. Dezember 196
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^art_35-1]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. [^art_35-2]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^art_35-2]
 
 Luzern, 27. Januar 1998
 
