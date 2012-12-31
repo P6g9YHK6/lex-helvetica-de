@@ -4,12 +4,14 @@ nr: "850"
 title: "Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe"
 short: "Sozialhilfegesetz, SHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/850"
-version_date: "2010-07-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2001-06-21"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
+
+1
 
 # Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG)
 
@@ -89,7 +91,7 @@ I. Materielle Unterstützungen
 
 <sup>2</sup> Die Unterstützungspflicht der Verwandten wird bei Verwandten in auf- und absteigender Linie berücksichtigt, die sich in günstigen Verhältnissen befinden und für die die Unterstützung nicht unbillig ist.
 
-<sup>3</sup> Als sonstige Leistung Dritter gilt insbesondere der Beistand der anderen Person in einer gefestigten Lebensgemeinschaft. Eine Lebensgemeinschaft gilt dann als gefestigt, wenn sie seit mindestens zwei Jahren besteht oder wenn ihr eines oder mehrere Kinder entsprungen sind.[^art_5-1] 3
+<sup>3</sup> Als sonstige Leistung Dritter gilt insbesondere der Beistand der anderen Person in einer gefestigten Lebensgemeinschaft. Eine Lebensgemeinschaft gilt dann als gefestigt, wenn sie seit mindestens zwei Jahren besteht oder wenn ihr eines oder mehrere Kinder entsprungen sind.[^art_5-1]
 
 [^art_5-1]: Ergänzung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
@@ -97,7 +99,7 @@ I. Materielle Unterstützungen
 
 <sup>1</sup> Unterstützungen werden an die Aufwendungen für den Grundbedarf, eine angemessene Wohnung, obligatorische Versicherungen, medizinische Behandlung und Pflege, Tagesbetreuung, familienstützende Massnahmen sowie an weitere notwendige Aufwendungen gewährt.[^art_6-1]
 
-<sup>2</sup> Unterstützungen werden in der Regel nur an laufende Aufwendungen gewährt. Keine Unterstützungen werden für Schuldensanierungen gewährt sowie für den Besitz, Unterhalt und Be-trieb eines Personenwagens, sofern er nicht aus medizinischen oder beruflichen Gründen benötigt wird.
+<sup>2</sup> Unterstützungen werden in der Regel nur an laufende Aufwendungen gewährt. Keine Unterstützungen werden für Schuldensanierungen gewährt sowie für den Besitz, Unterhalt und Betrieb eines Personenwagens, sofern er nicht aus medizinischen oder beruflichen Gründen benötigt wird.
 
 <sup>3</sup> Der Regierungsrat regelt das Mass der Unterstützungen und stuft sie nach der Grösse des Haushalts ab. Er orientiert sich dabei an den Richtlinien der Schweizerischen Konferenz für Sozialhilfe.
 
@@ -129,7 +131,7 @@ I. Materielle Unterstützungen
 
 <sup>1</sup> Unterstützungen dürfen weder abgetreten, verpfändet, gepfändet, noch mit Steuer- oder anderen Forderungen der Gemeinwesen verrechnet werden.
 
-<sup>2</sup> Jede Abtretung oder Verpfändung ist nichtig. 4
+<sup>2</sup> Jede Abtretung oder Verpfändung ist nichtig.
 
 ### § 11 Pflichten der unterstützten Person <a id="art-11"></a>
 
@@ -137,7 +139,7 @@ I. Materielle Unterstützungen
 
 <sup>2</sup> Sie ist insbesondere verpflichtet,
 
-a. die zur Bemessung der Unterstützung benötigten Auskünfte vollständig und wahrheits-getreu zu geben sowie Einsicht in die zweckdienlichen Unterlagen zu gewähren;
+a. die zur Bemessung der Unterstützung benötigten Auskünfte vollständig und wahrheitsgetreu zu geben sowie Einsicht in die zweckdienlichen Unterlagen zu gewähren;
 
 b. alle ihr möglicherweise zustehenden gesetzlichen oder vertraglichen Ansprüche geltend zu machen und sich so zu verhalten, dass diese nicht verjähren oder verwirken;
 
@@ -145,7 +147,7 @@ c. Forderungen bis zum Umfang der Unterstützung dem unterstützenden Gemeinwese
 
 d. sich um den Erhalt der Arbeitsstelle zu bemühen;
 
-e. sich um eine Erwerbstätigkeit zu bemühen sowie eine angebotene Arbeitsstelle anzu-nehmen, sofern nicht schwerwiegende Gründe entgegenstehen;
+e. sich um eine Erwerbstätigkeit zu bemühen sowie eine angebotene Arbeitsstelle anzunehmen, sofern nicht schwerwiegende Gründe entgegenstehen;
 
 f. ihre Einkünfte sowie die ausgerichtete Unterstützung bestimmungsgemäss zu verwenden;
 
@@ -229,25 +231,28 @@ zungsberechtigte Person einen öffentlich-rechtlichen Vertrag. Dieser umschreibt
 
 ### § 21 Unterstützungen für stationäre Drogentherapien <a id="art-21"></a>
 
-Der Kanton gewährt bedürftigen Personen materielle Unterstützungen für stationäre, freiwillige oder vormundschaftsrechtlich angeordnete Drogentherapien. Die Therapien müssen die Abstinenz und die Rehabilitation zum Ziel haben.
+Der Kanton gewährt bedürftigen Personen materielle Unterstützungen für stationäre, freiwillige oder aufgrund des Kindes- und Erwachsenenschutzrechts angeordnete Drogentherapien[^art_21-1]. Die Therapien müssen die Abstinenz und die Rehabilitation zum Ziel haben.
 
-## E.[^e_2_bevorschussung_und_vollstreckungshil-1] Bevorschussung und Vollstreckungshilfe für Unterhaltsbeiträge
+[^art_21-1]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
+
+## E.[^e_3_bevorschussung_und_vollstreckungshil-1] Bevorschussung und Vollstreckungshilfe für Unterhaltsbeiträge
 
 I. Bevorschussung
 
-[^e_2_bevorschussung_und_vollstreckungshil-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^e_3_bevorschussung_und_vollstreckungshil-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 22 Unterhaltsbeiträge für Kinder <a id="art-22"></a>
 
-<sup>1</sup> Der Kanton bevorschusst Kindern die vormundschaftlich genehmigten oder gerichtlich verfügten Unterhaltsbeiträge, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.
+<sup>1</sup> Der Kanton bevorschusst Kindern die von der Kindesschutzbehörde genehmigten oder gerichtlich verfügten Unterhaltsbeiträge, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.[^art_22-1]
 
 <sup>2</sup> Die Bevorschussung gilt für die im Kanton niedergelassenen Kinder. Sie gilt 7
 
-nicht für dieniedergelassenen Kinder ausländischer Staatsangehörigkeit, deren Unterhaltspflichtige sich im Ausland befinden oder unbekannten Aufenthalts sind.[^art_22-1]
+nicht für dieniedergelassenen Kinder ausländischer Staatsangehörigkeit, deren Unterhaltspflichtige sich im Ausland befinden oder unbekannten Aufenthalts sind.[^art_22-2]
 
 <sup>3</sup> Sie erfolgt längstens bis zum vollendeten 20. Altersjahr.
 
-[^art_22-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^art_22-1]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_22-2]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
 ### § 23 Einschränkungen <a id="art-23"></a>
 
@@ -278,20 +283,18 @@ II.[^art_24-1] Vollstreckungshilfe
 
 ### § 25 Unterhaltsansprüche von Kindern, Ehegatten, eingetragenen Partnern und Partnerinnen[^art_25-1] <a id="art-25"></a>
 
-<sup>1</sup> Der Kanton hilft Kindern mit Niederlassung[^art_25-2] im Kanton bei der Vollstreckung der vormundschaftlich genehmigten oder gerichtlich verfügten Unterhaltsbeiträge, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.
+<sup>1</sup> Der Kanton hilft Kindern mit Niederlassung im Kanton bei der Vollstreckung der von der Kindesschutzbehörde genehmigten oder gerichtlich verfügten Unterhaltsbeiträge, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.[^art_25-2]
 
 <sup>2</sup> Er hilft geschiedenen oder getrennten Ehegatten mit Niederlassung[^art_25-3] im Kanton bei der Vollstreckung der gerichtlich verfügten Unterhaltsansprüche, wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.
 
-<sup>2bis</sup> Absatz 2 gilt auch für Personen in aufgelöster eingetragener Partnerschaft sowie für Partner und Partnerinnen in eingetragener Partnerschaft, deren Ge- 8
+<sup>2bis</sup> Absatz 2 gilt auch für Personen in aufgelöster eingetragener Partnerschaft sowie für Partner und Partnerinnen in eingetragener Partnerschaft, deren Getrenntleben gerichtlich geregelt ist.[^art_25-4] 8
 
-trenntleben gerichtlich geregelt ist.[^art_25-4]
-
-<sup>3</sup> Die Unterhaltspflichtigen sowie die unterhaltsberechtigten Ehegatten oder Partner oder Partnerinnen in guten wirtschaftlichen Verhältnissen sind für die Vollstreckungsgebühren ersatzpflichtig.[^art_25-5]
+Die Unterhaltspflichtigen sowie die unterhaltsberechtigten Ehegatten oder Partner oder Partnerinnen in guten wirtschaftlichen Verhältnissen sind für die Vollstreckungsgebühren ersatzpflichtig.[^art_25-5]
 
 <sup>4</sup> Unterhaltsberechtigte Ehegatten und Partner und Partnerinnen in guten wirtschaftlichen Verhältnissen entrichten im Falle einer erfolgreichen Vollstreckung eine Gebühr für die kantonale Hilfe bei der Vollstreckung ihrer Unterhaltsansprüche (kurz: Inkassogebühr[^art_25-6]. Die Inkassogebühr beträgt höchstens 1'000 Fr.[^art_25-7]
 
 [^art_25-1]: Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
-[^art_25-2]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^art_25-2]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
 [^art_25-3]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 [^art_25-4]: Ergänzung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
 [^art_25-5]: Fassung vom 2. November 2006 (GS 36.9), in Kraft seit 1. Januar 2007.
@@ -326,13 +329,11 @@ Heime, Pflegefamilien und Einrichtungen[^g_jugend_und_behindertenhilfe-1] I.
 
 ### § 27 Kinder und Jugendliche, behinderte Erwachsene <a id="art-27"></a>
 
-<sup>1</sup> Der Kanton sorgt dafür, dass die nötigen Wohnheime für Kinder und Jugendli- 9
+<sup>1</sup> Der Kanton sorgt dafür, dass die nötigen Wohnheime für Kinder und Jugendliche zur Verfügung stehen.
 
-che zur Verfügung stehen.
+<sup>1bis</sup> Er bietet bei der Aufnahme von Kindern und Jugendlichen in Pflegefamilien Beratung sowie Aus- und Weiterbildung an. Er kann diese Aufgabe Privaten übertragen sowie Beiträge an Einrichtungen für Pflegefamilien ausrichten.[^art_27-1] 9
 
-<sup>1bis</sup> Er bietet bei der Aufnahme von Kindern und Jugendlichen in Pflegefamilien Beratung sowie Aus- und Weiterbildung an. Er kann diese Aufgabe Privaten übertragen sowie Beiträge an Einrichtungen für Pflegefamilien ausrichten.[^art_27-1]
-
-<sup>2</sup> Er sorgt dafür, dass die nötigen Heime und Einrichtungen für behinderte Erwachsene zur Verfügung stehen.
+Er sorgt dafür, dass die nötigen Heime und Einrichtungen für behinderte Erwachsene zur Verfügung stehen.
 
 <sup>3</sup> Der Regierungsrat ist zum endgültigen Abschluss von Staatsverträgen über Wohnheime für Kinder- und Jugendliche, über das Pflegekinderwesen sowie über Behinderteneinrichtungen ermächtigt.[^art_27-2]
 
@@ -349,31 +350,33 @@ a. an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten vo
 
 b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in anerkannten, inländischen Pflegefamilien.
 
-<sup>2</sup> Beiträge werden gewährt, wenn die Unterbringung fachlich indiziert oder jugendstrafrechtlich oder vormundschaftsrechtlich angeordnet ist und das Kind oder der Jugendliche zivilrechtlichen Wohnsitz im Kanton hat.
+<sup>2</sup> Beiträge werden gewährt, wenn die Unterbringung fachlich indiziert oder jugendstrafrechtlich oder im Rahmen des Kindesschutzrechts angeordnet ist und das Kind oder der Jugendliche zivilrechtlichen Wohnsitz im Kanton hat.[^art_28-2]
 
-<sup>3</sup> Beiträge werden bis zur Erreichung der Mündigkeit gewährt. Bei wichtigen Gründen können sie darüber hinaus gewährt werden, sofern der Aufenthalt während der Unmündigkeit begonnen hat.
+<sup>3</sup> Beiträge werden bis zur Erreichung der Volljährigkeit gewährt. Bei wichtigen Gründen können sie darüber hinaus gewährt werden, sofern der Aufenthalt während der Minderjährigkeit begonnen hat.[^art_28-3]
 
 [^art_28-1]: Fassung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1. Januar 2007.
+[^art_28-2]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_28-3]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
 
 ### § 28a[^art_28a-1] Kostenbeteiligung <a id="art-28a"></a>
 
 <sup>1</sup> Die Unterhaltspflichtigen haben sich nach Massgabe ihrer finanziellen Leistungskraft sowie mit zweckgerichteten Sozialversicherungsleistungen an den Beiträgen gemäss § 28 zu beteiligen.[^art_28a-2]
 
-<sup>1bis</sup> Die Beteiligungspflicht gemäss Absatz 1 gilt auch für unmündige Jugendliche, die ein eigenes Einkommen erzielen oder die Unterhaltsbeiträge oder Verwandtenunterstützung erhalten, sowie für mündige Jugendliche.[^art_28a-3]
+<sup>1bis</sup> Die Beteiligungspflicht gemäss Absatz 1 gilt auch für minderjährige Jugendliche, die ein eigenes Einkommen erzielen oder die Unterhaltsbeiträge oder Verwandtenunterstützung erhalten, sowie für volljährige Jugendliche.[^art_28a-3]
 
 <sup>2</sup> Der Regierungsrat legt eine obere Beteiligungsgrenze fest.
 
 [^art_28a-1]: Ergänzung vom 26. Januar 2006 (GS 35.1013), in Kraft seit 1. Januar 2007.
 [^art_28a-2]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
-[^art_28a-3]: Ergänzung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
+[^art_28a-3]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
 
 ### § 29 Behindertenhilfe <a id="art-29"></a>
 
-10
+<sup>1</sup> Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und Betreuungskosten in anerkannten Heimen, sofern sie keine oder reduzierte Ergänzungsleistungen erhalten und ihre finanzielle Leistungskraft nicht ausreicht.[^art_29-1]
 
-Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und Betreuungskosten in anerkannten Heimen, sofern sie keine oder reduzierte Ergänzungsleistungen erhalten und ihre finanzielle Leistungskraft nicht ausreicht.[^art_29-1]
+<sup>1</sup> <sup>bis</sup>  Er kann die Beiträge, die er wegen eines Einkünfte- oder Vermögenswerte- 10
 
-<sup>1</sup> <sup>bis</sup>  Er kann die Beiträge, die er wegen eines Einkünfte- oder Vermögenswerteverzichts auszurichten hat, bei den Begünstigten zurückfordern. Der zulässige Umfang der Rückforderung nimmt in demjenigen Mass ab, wie die Bundesgesetzgebung über die Ergänzungsleistungen die Abnahme der Anrechnung von verzichteten Einkünften und Vermögenswerten regelt.[^art_29-2]
+verzichts auszurichten hat, bei den Begünstigten zurückfordern. Der zulässige Umfang der Rückforderung nimmt in demjenigen Mass ab, wie die Bundesgesetzgebung über die Ergänzungsleistungen die Abnahme der Anrechnung von verzichteten Einkünften und Vermögenswerten regelt.[^art_29-2]
 
 <sup>2</sup> Er kann an anerkannte Werkstätten, Wohnheime und Tagesstätten gemäss der Bundesgesetzgebung über die Institutionen zur Förderung der Eingliederung von invaliden Personen sowie an andere, anerkannte Behinderteneinrichtungen Planungs-, Bau- und Betriebsbeiträge ausrichten.[^art_29-3]
 
@@ -381,9 +384,9 @@ Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und Be
 [^art_29-2]: Ergänzung vom 21. Juni 2007 (GS 36.371), in Kraft seit 1. Januar 2008.
 [^art_29-3]: Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
 
-## Anerkennung im Bereich der Jugendhilfe[^anerkennung_im_bereich_der_jugendhilfe4-1]
+## Anerkennung im Bereich der Jugendhilfe[^anerkennung_im_bereich_der_jugendhilfe3-1]
 
-[^anerkennung_im_bereich_der_jugendhilfe4-1]: Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
+[^anerkennung_im_bereich_der_jugendhilfe3-1]: Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
 
 ### § 30 <a id="art-30"></a>
 
@@ -406,19 +409,19 @@ Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und Be
 
 ### § 31 Im Bereich der Unterstützung bedürftiger Personen <a id="art-31"></a>
 
-<sup>1</sup> Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger Personen. Vorbehalten bleibt § 33. 11
+<sup>1</sup> Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger Personen. Vorbehalten bleibt § 33.
 
-Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen, die in ihr Niederlassung haben und im Kanton weilen. Vorbehalten bleibt die Wei-
+<sup>2</sup> Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen, die in ihr Niederlassung haben und im Kanton weilen. Vorbehalten bleibt die Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes .
 
-<sup>1</sup> [^art_31-1] terbelastung der Kosten aufgrund des Zuständigkeitsgesetzes .
+<sup>7</sup> [^art_31-1]
 
 <sup>3</sup> [^art_31-2] Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen,
 
 a. die im Kanton weilen und in keiner Gemeinde Niederlassung haben;
 
-b. für die der Kanton aufgrund des Zuständigkeitsgesetzes vergütungspflichtig ist.
+b. für die der Kanton aufgrund des Zuständigkeitsgesetzes vergütungspflichtig ist. 11
 
-<sup>4</sup> …[^art_31-3]
+…[^art_31-3]
 
 [^art_31-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 [^art_31-2]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
@@ -442,16 +445,21 @@ d. kann Erstaufnahmeheime führen.
 
 ### § 33 Im Bereich der Rückerstattung und der Verwandtenunterstützung <a id="art-33"></a>
 
-<sup>1</sup> [^art_33-1] Die Niederlassungsgemeinde vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund Leistungen Dritter.
+<sup>1</sup> Die Niederlassungsgemeinde vollzieht die Bestimmungen über die Rück-
+
+<sup>2</sup>
+
+erstattung von Unterstützungen aufgrund Leistungen Dritter.
 
 <sup>2</sup> Der Kanton vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund wirtschaftlicher Verhältnisse sowie die Bestimmungen über die Verwandtenunterstützung.
 
-<sup>3</sup> Er richtet die vereinnahmten Beträge nach Einbehalt einer Aufwandspauschale
+<sup>3</sup> Er richtet die vereinnahmten Beträge nach Einbehalt einer Aufwandspauschale der Niederlassungsgemeinde aus. Die Aufwandspauschale für eine Rück-
 
-<sup>6</sup> der Niederlassungsgemeinde aus. Die Aufwandspauschale für eine Rückerstattung aufgrund wirtschaftlicher Verhältnisse beträgt höchstens 5'000 Fr., diejenige für eine Verwandtenunterstützung höchstens 2'000 Fr.[^art_33-2] 12
+<sup>3</sup>
 
-[^art_33-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
-[^art_33-2]: Fassung vom 23. Juni 2005 (GS 35.688), in Kraft seit 1. Januar 2006.
+erstattung aufgrund wirtschaftlicher Verhältnisse beträgt höchstens 5'000 Fr., diejenige für eine Verwandtenunterstützung höchstens 2'000 Fr.[^art_33-1]
+
+[^art_33-1]: Fassung vom 23. Juni 2005 (GS 35.688), in Kraft seit 1. Januar 2006.
 
 ### § 34 Im Bereich der Eingliederung unterstützungsberechtigter Personen <a id="art-34"></a>
 
@@ -463,9 +471,9 @@ d. kann Erstaufnahmeheime führen.
 
 ### § 35 Im Bereich der Unterstützungen für stationäre Drogentherapien <a id="art-35"></a>
 
-<sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Unterstützungen für stationäre Drogentherapien und trägt die damit zusammenhängenden Kosten. Vorbehalten bleibt Absatz 2.
+<sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Unterstützungen für stationäre Drogentherapien und trägt die damit zusammenhängenden Kosten. Vorbehalten bleibt Absatz 2. 12
 
-<sup>2</sup> Die Niederlassungsgemeinde[^art_35-1] vergütet dem Kanton einen Viertel seiner Kosten für die Unterstützungen für eine stationäre Drogentherapie.
+Die Niederlassungsgemeinde[^art_35-1] vergütet dem Kanton einen Viertel seiner Kosten für die Unterstützungen für eine stationäre Drogentherapie.
 
 [^art_35-1]: Fassung vom 26. November 2009 (GS 37.62), in Kraft seit 1. Juli 2010.
 
@@ -493,7 +501,7 @@ d. kann Erstaufnahmeheime führen.
 
 ### § 38 Schweigepflicht <a id="art-38"></a>
 
-Private, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen betraut sind, unterstehen gegenüber Dritten derselben Schweigepflicht wie die Behördemitglieder und die Mitarbeiterinnen und Mitarbeiter von Kanton und Gemeinden. 13
+Private, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen betraut sind, unterstehen gegenüber Dritten derselben Schweigepflicht wie die Behördemitglieder und die Mitarbeiterinnen und Mitarbeiter von Kanton und Gemeinden.
 
 ### § 39 Verfügungen und Einsprache <a id="art-39"></a>
 
@@ -509,7 +517,9 @@ Private, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen
 
 <sup>1</sup> Das Einspracheverfahren ist kostenlos.
 
-<sup>2</sup> Das dem Einspracheverfahren nachfolgende Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 1988[^rechtspflege-1] kostenlos.[^rechtspflege-2]
+<sup>2</sup> Das dem Einspracheverfahren nachfolgende Beschwerdeverfahren ist unter 13
+
+Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 1988[^rechtspflege-1] kostenlos.[^rechtspflege-2]
 
 <sup>3</sup> Die Kosten der unentgeltlichen Rechtspflege gehen
 
@@ -538,7 +548,7 @@ Die Gemeinden können privaten Sozialinstitutionen Beiträge ausrichten.
 
 <sup>2</sup> Er sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem Vollzug dieses Gesetzes betraut sind.
 
-<sup>3</sup> Kanton und Gemeinden bekämpfen den Missbrauch von Sozialhilfe. 14
+<sup>3</sup> Kanton und Gemeinden bekämpfen den Missbrauch von Sozialhilfe.
 
 ### § 43[^art_43-1] <a id="art-43"></a>
 
@@ -548,7 +558,7 @@ Die Gemeinden können privaten Sozialinstitutionen Beiträge ausrichten.
 
 ### § 44 Änderung des Einführungsgesetzes zur AHV und IV <a id="art-44"></a>
 
-Das Einführungsgesetz vom 22. September 1994[^art_44-1] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird wie folgt geändert: ...[^art_44-2]
+Das Einführungsgesetz vom 22. September 1994[^art_44-1] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird wie folgt geändert: ...[^art_44-2] 14
 
 [^art_44-1]: GS 31.882, SGS 831
 [^art_44-2]: GS 34.154
@@ -590,36 +600,35 @@ Das Gesetz vom 7. Februar 1974[^art_49-1] über die Staats- und Gemeindesteuern 
 
 ### § 50 Aufhebung bisherigen Rechts <a id="art-50"></a>
 
-Es werden aufgehoben: 15
+Es werden aufgehoben:
 
-a. das Gesetz vom 24. September 1951[^art_50-1] über die Kinder- und Erziehungsheime;
+<sup>11</sup> a. das Gesetz vom 24. September 1951 über die Kinder- und Erziehungsheime;
 
-b. das Gesetz vom 29. April 1965[^art_50-2] betreffend das Fürsorgewesen für Alkoholgefährdete;
+b. das Gesetz vom 29. April 1965[^art_50-1] betreffend das Fürsorgewesen für Alkoholgefährdete;
 
-<sup>3</sup> c. das Dekret vom 27. September 1965 über das Fürsorgewesen für Alkoholgefährdete;
+<sup>13</sup> c. das Dekret vom 27. September 1965 über das Fürsorgewesen für Alkoholgefährdete;
 
-<sup>4</sup> d. das Fürsorgegesetz vom 6. Mai 1974 ;
+<sup>14</sup> d. das Fürsorgegesetz vom 6. Mai 1974 ;
 
-<sup>5</sup> e. das Fürsorgedekret vom 17. April 1975 ;
+<sup>15</sup> e. das Fürsorgedekret vom 17. April 1975 ;
 
-f. die Verordnung von 17. Oktober 1983[^art_50-3] über die Bevorschussung von Alimenten;
+f. die Verordnung von 17. Oktober 1983[^art_50-2] über die Bevorschussung von Alimenten; 15
 
-g. die Verordnung vom 27. Mai 1997[^art_50-4] über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
+g. die Verordnung vom 27. Mai 1997[^art_50-3] über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
 
-h. §13 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973[^art_50-5] zur AHV und IV,
+h. §13 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973[^art_50-4] zur AHV und IV,
 
-<sup>9</sup> i. § 16a Absatz 4 des Spitalgesetzes vom 24. Juni 1976 ;
+<sup>3</sup> i. § 16a Absatz 4 des Spitalgesetzes vom 24. Juni 1976 ;
 
-k. § 22 Satz 2 des Gesetzes vom 7. Januar 1980[^art_50-6] über die Erbschafts- und die Schenkungssteuer.
+k. § 22 Satz 2 des Gesetzes vom 7. Januar 1980[^art_50-5] über die Erbschafts- und die Schenkungssteuer.
 
-[^art_50-1]: GS 20.352, SGS 855
-[^art_50-2]: GS 23.164, SGS 852
-[^art_50-3]: GS 28.514, SGS 851.2
-[^art_50-4]: GS 32.822, SGS 837.11
-[^art_50-5]: GS 25.130, SGS 833
-[^art_50-6]: GS 27.476, SGS 334
+[^art_50-1]: GS 23.164, SGS 852
+[^art_50-2]: GS 28.514, SGS 851.2
+[^art_50-3]: GS 32.822, SGS 837.11
+[^art_50-4]: GS 25.130, SGS 833
+[^art_50-5]: GS 27.476, SGS 334
 
-### 11
+### 5
 
 #### § 51 Inkrafttreten <a id="art-51"></a>
 
@@ -629,11 +638,11 @@ Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes . Er kann ein gesta
 
 <sup>1</sup> Die §§ 16 - 19 und 34 gelten nur während 7 Jahren seit In-Kraft-Treten der
 
-<sup>12</sup> [^art_52-1] Änderung vom 22. Juni 2006 .
+<sup>6</sup> [^art_52-1] Änderung vom 22. Juni 2006 .
 
 <sup>2</sup> Der Kanton prüft während der Geltungsdauer die Wirksamkeit dieser Bestimmungen.
 
-<sup>3</sup> Der Regierungsrat regelt die Methode der Wirksamkeitsprüfung und legt die Indikatoren der Zielerreichung fest.[^art_52-2] 16
+<sup>3</sup> Der Regierungsrat regelt die Methode der Wirksamkeitsprüfung und legt die Indikatoren der Zielerreichung fest.[^art_52-2]
 
 [^art_52-1]: Fassung vom 22. Juni 2006 (GS 35.969), in Kraft seit 1. Januar 2007.
 [^art_52-2]: Ergänzung vom 22. Juni 2006 (GS 35.969), in Kraft seit 1. Januar 2007.
@@ -658,6 +667,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 08.03.2012 | 37.893 | 01.01.2013 | wg. Kindesschutz; EG ZGB |
 | 26.11.2009 | 37.62 | 01.07.2010 |
 | 25.06.2009 | 36.1180 | 01.01.2010 | Mit Finanzhaushaltsgesetz |
 | 21.02.2008 | 36.690 | 01.09.2008 | LRV 2007-274 |
@@ -673,16 +683,18 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 <sup>3</sup> SR 431.02
 
-<sup>1</sup> SR 851.1
+<sup>7</sup> SR 851.1
 
-<sup>3</sup> GS 23.183, SGS 852.1
+<sup>11</sup> GS 20.352, SGS 855
 
-<sup>4</sup> GS 25.568, SGS 851
+<sup>13</sup> GS 23.183, SGS 852.1
 
-<sup>5</sup> GS 25.829, SGS 851.1
+<sup>14</sup> GS 25.568, SGS 851
 
-<sup>9</sup> GS 26.187, SGS 930
+<sup>15</sup> GS 25.829, SGS 851.1
 
-<sup>11</sup> Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
+<sup>3</sup> GS 26.187, SGS 930
 
-<sup>12</sup> In Kraft seit 1. Januar 2007.
+<sup>5</sup> Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
+
+<sup>6</sup> In Kraft seit 1. Januar 2007.

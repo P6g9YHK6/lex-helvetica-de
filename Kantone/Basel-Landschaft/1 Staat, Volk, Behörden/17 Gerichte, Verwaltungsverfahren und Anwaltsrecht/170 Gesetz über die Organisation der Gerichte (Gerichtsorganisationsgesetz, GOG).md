@@ -4,7 +4,7 @@ nr: "170"
 title: "Gesetz über die Organisation der Gerichte"
 short: "Gerichtsorganisationsgesetz, GOG"
 link: "https://bl.clex.ch/app/de/texts_of_law/170"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2001-02-22"
 in_force_since: "2006-08-01"
@@ -60,22 +60,27 @@ b. das Strafgericht;
 
 c. das Jugendgericht;
 
-d. das Zwangsmassnahmengericht. ...[^art_3-2]
+d. das Zwangsmassnahmengericht.
 
-II. Allgemeine Organisation, Zuständigkeit
+<sup>2</sup> ...[^art_3-2] II. Allgemeine Organisation, Zuständigkeit
 
 [^art_3-1]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
 [^art_3-2]: Aufgehoben am 23. September 2010 (GS 37.266), mit Wirkung ab 1. Januar 2011.
 
-### § 4 Allgemeine Organisation, Zahl der Gerichtskammern und Gerichtsmitglieder <a id="art-4"></a>
+### § 4 Allgemeine Organisation, Zahl der Gerichtsmitglieder, Zuständigkeit[^art_4-1] <a id="art-4"></a>
 
-<sup>1</sup> Jedes Gericht besteht aus dem Präsidium oder mehreren Präsidien sowie mit Ausnahme des Zwangsmassnahmengerichts aus dem Vizepräsidium oder mehreren Vizepräsidien und aus den Richterinnen und Richtern.[^art_4-1]
+<sup>1</sup> Jedes Gericht besteht aus dem Präsidium oder mehreren Präsidien sowie mit Ausnahme des Zwangsmassnahmengerichts aus dem Vizepräsidium oder mehreren Vizepräsidien und aus den Richterinnen und Richtern.[^art_4-2]
+
+1 bis  In Einzelfällen kann das Gerichtspräsidium einem Mitglied des Gerichts mit seinem Einverständnis präsidiale Funktionen übertragen.[^art_4-3]
 
 <sup>2</sup> Jedem Gericht ist eine Gerichtskanzlei beigegeben.
 
-<sup>3</sup> Der Landrat legt auf Antrag des Kantonsgerichts die Zahl der Gerichtskammern, der Präsidien und der Richterinnen und Richter fest.
+<sup>3</sup> Der Landrat legt auf Antrag der Gerichtskonferenz die Zahl der Präsidien und deren maximales Gesamtpensum sowie die Zahl der Richterinnen und Richter fest. Im Übrigen konstituieren sich die Gerichte selbst. Vorbehalten bleiben die Bestimmungen des Dekrets über die Organisation und die Spruchkörper der Gerichte.[^art_4-4]
 
-[^art_4-1]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
+[^art_4-1]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
+[^art_4-2]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
+[^art_4-3]: Ergänzung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
+[^art_4-4]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
 ### § 5 Ausserordentliche Mitglieder der Gerichte <a id="art-5"></a>
 
@@ -101,19 +106,26 @@ b. die Motivierung und Ausfertigung der Urteile und Beschlüsse des Gerichts.
 
 Die örtliche und die sachliche Zuständigkeit der Gerichte bestimmen sich nach den Prozessordnungen und nach den anderen Gesetzen. 3
 
-III. Kantonsgericht
+III. Kantonsgericht, Gerichtsleitung[^art_7-1]
+
+[^art_7-1]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
 ### § 8 Stellung <a id="art-8"></a>
 
 <sup>1</sup> Das Kantonsgericht ist die oberste rechtsprechende Behörde des Kantons.
 
-<sup>2</sup> Es übt die Aufsicht über die Gerichte aus und vertritt diese im Verkehr nach aussen.[^art_8-1]
+<sup>2</sup> …[^art_8-1]
 
-<sup>3</sup> Das Kantonsgericht untersteht der Oberaufsicht des Parlamentes. Über seine Amtsführung erstattet es dem Landrat jährlich Bericht.
+<sup>3</sup> Das Kantonsgericht untersteht der Oberaufsicht des Parlamentes.[^art_8-2]
 
-[^art_8-1]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
+[^art_8-1]: Aufgehoben am 21. Juni 2012 (GS 37.1049), mit Wirkung ab 1. Januar 2013.
+[^art_8-2]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
-### § 9 Grundzüge der Organisation <a id="art-9"></a>
+## Organisation der Spruchkörper[^organisation_der_spruchkörper4-1]
+
+[^organisation_der_spruchkörper4-1]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
+
+### § 9 <a id="art-9"></a>
 
 <sup>1</sup> Das Kantonsgericht besteht aus Abteilungen, die sich in die Kammern und die Präsidien gliedern.
 
@@ -123,113 +135,102 @@ III. Kantonsgericht
 
 <sup>4</sup> Der Landrat regelt das Weitere.
 
-### § 10 Gesamtgericht <a id="art-10"></a>
+### § 10[^art_10-1] Organe der Gerichtsleitung <a id="art-10"></a>
 
-<sup>1</sup> Die Abteilungspräsidien und die übrigen Mitglieder des Kantonsgerichts bilden das Gesamtgericht.
+<sup>1</sup> Die Organe der Gerichtsleitung sind die Gerichtskonferenz, die Geschäftsleitung der Gerichte (nachfolgend Geschäftsleitung) und die Gerichtsverwaltung.
 
-<sup>2</sup> Der Landrat wählt aus der Mitte der Abteilungspräsidien für die Dauer einer Amtsperiode das Präsidium und das Vizepräsidium des Gesamtgerichts.
+<sup>2</sup> Die Gerichtskonferenz und die Geschäftsleitung entscheiden mit der Mehrheit der Stimmenden. Bei Stimmengleichheit gibt das Präsidium des Kantonsgerichts den Stichentscheid.
 
-<sup>3</sup> Das Präsidium des Kantonsgerichts vertritt das Gesamtgericht nach aussen und leitet dessen Sitzungen. Im Falle der Verhinderung wird es durch das Vizepräsidium oder, wenn auch dieses verhindert ist, durch ein Abteilungspräsidium vertreten.
+<sup>3</sup> Das Präsidium des Kantonsgerichts vertritt die Gerichtskonferenz sowie die Geschäftsleitung nach aussen und leitet deren Sitzungen. Im Falle der Verhinderung wird es durch das Vizepräsidium oder, wenn auch dieses verhindert ist, durch ein anderes Mitglied der Geschäftsleitung vertreten.
 
-<sup>4</sup> Das Gesamtgericht nimmt folgende Aufgaben wahr:
+<sup>4</sup> Der Landrat wählt aus der Mitte der Abteilungspräsidien für die Dauer einer Amtsperiode das Präsidium und das Vizepräsidium des Kantonsgerichts.
 
-a. es bestellt aus seiner Mitte für die Dauer einer Amtsperiode seine Abteilungen, wobei die fachlichen Kenntnisse der Mitglieder des Kantonsgerichts für die Einteilung in die Abteilungen angemessen zu berücksichtigen sind;
+<sup>5</sup> Die Präsidien der erstinstanzlichen Gerichte, die nebenamtlichen Kantonsrichterinnen und Kantonsrichter und die nebenamtlichen Richterinnen und Richter der erstinstanzlichen Gerichte wählen ihre Vertretung in die Gerichtskonferenz bzw. in die Geschäftsleitung aus ihrer Mitte für die Dauer einer Amtsperiode mit der Mehrheit der Stimmenden.
 
-b. es wählt für die Dauer einer Amtsperiode die Mitglieder des Ausschusses;
+<sup>6</sup> Die Abteilungspräsidien wählen für die Dauer einer Amtsperiode aus ihrer Mitte ihre Vertretung in die Geschäftsleitung und die zwei Ersatzmitglieder mit Ausnahme des Kantonsgerichtspräsidiums und des Kantonsgerichtsvizepräsidiums. 4
 
-c.[^art_10-1] es erlässt den Gebührentarif für die Gerichte;
+[^art_10-1]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
-d. es beschliesst über besonders wichtige Vernehmlassungen und Verwaltungsangelegenheiten, die jedes Gerichtsmitglied persönlich berühren, sowie über Anträge an den Landrat.
+### § 11[^art_11-1] Gerichtskonferenz <a id="art-11"></a>
 
-<sup>5</sup> Damit das Gesamtgericht gültig entscheiden kann, müssen mindestens zwei Drittel der ordentlichen Mitglieder anwesend sein. 4
+<sup>1</sup> Die Gerichtskonferenz besteht aus den Abteilungspräsidien des Kantonsgerichts, vier Präsidien der erstinstanzlichen Gerichte, zwei nebenamtlichen Kantonsrichterinnen oder Kantonsrichtern und zwei nebenamtlichen Mitgliedern erstinstanzlicher Gerichte.
 
-Das Gesamtgericht entscheidet mit der Mehrheit der Stimmenden. Bei Stimmengleichheit gibt das Präsidium des Kantonsgerichts den Stichentscheid.
+<sup>2</sup> Die Gerichtskonferenz nimmt folgende Aufgaben wahr:
 
-[^art_10-1]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
+a. sie erlässt die Verordnung über die Gebühren der Gerichte, die Verordnung über die Tarife im unentgeltlichen Mediationsverfahren und das Gerichtsverwaltungsreglement;
 
-### § 11 Ausschuss <a id="art-11"></a>
+b. sie erlässt auf Antrag der Anwaltsaufsichtskommission die Tarifordnung für die Anwältinnen und Anwälte;
 
-<sup>1</sup> Das Präsidium, das Vizepräsidium und je ein Mitglied der Abteilungen des Kantonsgerichts bilden den Ausschuss.
+c. sie verabschiedet Vorlagen an den Landrat sowie Vernehmlassungen über Verfassungs-, Gesetzes- bzw. Dekretsänderungen, welche die Gerichtsorganisation betreffen;
 
-<sup>2</sup> Der Ausschuss nimmt folgende Aufgaben wahr:
+d. sie behandelt weitere Geschäfte von übergeordneter Tragweite, welche ihr von der Geschäftsleitung vorgelegt werden.
 
-a. er beurteilt Beschwerden gegen Verfügungen einer gerichtlichen Anstellungsbehörde (§ 71 Personalgesetz);
+[^art_11-1]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
-b. er beurteilt Beschwerden gegen Disziplinarentscheide des Landrates, des Regierungsrates und der Geschäftsleitung des Kantonsgerichts (§ 72 Personalgesetz).
+### § 12[^art_12-1] Geschäftsleitung <a id="art-12"></a>
 
-<sup>3</sup> Der Ausschuss tagt nur in voller Besetzung.
+<sup>1</sup> Die Geschäftsleitung besteht aus einem Präsidium aus jeder Abteilung des Kantonsgerichts, sowie einem Mitglied und einem Ersatzmitglied aus dem Kreise der erstinstanzlichen Präsidien.
 
-<sup>4</sup> Der Ausschuss entscheidet mit der Mehrheit der Stimmenden. Bei Stimmengleichheit gibt das Präsidium des Kantonsgerichts den Stichentscheid.
+<sup>2</sup> Die Geschäftsleitung übt die Aufsicht über die erstinstanzlichen Gerichte aus und vertritt die Gerichte unter Einbezug der betroffenen Präsidien im Verkehr nach aussen.
 
-### § 12 Geschäftsleitung <a id="art-12"></a>
+<sup>3</sup> Sie ist zuständig für alle nicht in § 11 aufgeführten Angelegenheiten der Gerichtskonferenz und nimmt insbesondere folgende Aufgaben wahr:
 
-<sup>1</sup> Die Geschäftsleitung des Kantonsgerichts besteht aus den Abteilungspräsidien. Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber und die Leiterin oder der Leiter Justizverwaltung des Kantonsgerichts gehören der Geschäftsleitung mit beratender Stimme und Antragsrecht an.
+a. sie nimmt die ihr in diesem Gesetz übertragenen Anstellungen vor;
 
-<sup>2</sup> Die Geschäftsleitung wird vom Präsidium des Kantonsgerichts geleitet.
+b. sie reiht nach vorgängiger Anhörung die erstinstanzlichen Gerichtspräsidien gestützt auf den Einreihungsplan und die Modellumschreibungen in eine Lohnklasse ein und weist ihnen eine Anlauf- oder Erfahrungsstufe zu;
 
-<sup>3</sup> Die Geschäftsleitung nimmt insbesondere folgende Aufgaben wahr:
+c. sie erstellt den Voranschlag der Gerichte zu Handen des Regierungsrates und des Landrates und erstellt die Stellenpläne;
 
-a. sie nimmt die ihr in diesem Gesetz übertragenen Wahlen und Anstellungen vor;
+d. sie erlässt bei Uneinigkeit Regeln über die Zuweisung der Geschäfte innerhalb der Gerichte;
 
-b. sie reiht die erstinstanzlichen Gerichtspräsidien gestützt auf den Einreihungsplan in eine Lohnklasse ein und weist ihnen eine Anlauf- oder Erfahrungsstufe zu;
+e. sie bereitet die Geschäfte der Gerichtskonferenz vor;
 
-c. sie ist für die Geschäfts- und Personalführung innerhalb des Kantonsgerichts verantwortlich und bezeichnet die leitende Gerichtsschreiberin oder den leitenden Gerichtsschreiber des Kantonsgerichts;
+f. sie schlägt dem Landrat die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes vom 20. Mai 1996[^art_12-2] über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts zur Wahl vor; g. sie führt unter Ausschluss des Mitglieds aus dem Kreis der erstinstanzlichen Gerichtspräsidien die jährlichen Inspektionen bei den erstinstanzlichen Gerichten durch, zu welchen sie die übrigen Abteilungspräsidien des Kantonsgerichts beiziehen kann, und ergreift nötigenfalls die erforderlichen Massnahmen;
 
-d.[^art_12-1] sie erstellt den Voranschlag der Gerichte zu Handen des Regierungsrates und des Landrates;
+h. sie verabschiedet jährlich den Amtsbericht der Gerichte zuhanden des Landrates;
 
-e. sie ist für die Einteilung der Kammern der Gerichte und deren Besetzung zuständig;
+i. sie wählt die Mitglieder der Anwaltsaufsichtskommission und erlässt auf deren Antrag das Prüfungsreglement sowie die Verordnung über die Gebühren zum Anwaltsgesetz.
 
-f. sie erlässt Regeln über die Zuweisung der Geschäfte innerhalb der Gerichte;
+<sup>4</sup> Sie hört vorgängig die betroffenen Gerichte an.
 
-g. sie erlässt das Geschäftsreglement der Gerichte;
+<sup>5</sup> Die Geschäftsleitung kann den Gerichten in administrativen Belangen verbindliche Weisungen erteilen.
 
-h. sie erlässt das Reglement über die Justizverwaltung durch das Kantonsgericht. 5
+[^art_12-1]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
+[^art_12-2]: GS 32.581, SGS 112
 
-i.[^art_12-2] sie schlägt dem Landrat die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichtes zur Wahl vor.
+### § 13[^art_13-1] Gerichtsverwaltung <a id="art-13"></a>
 
-<sup>4</sup> Sie hört vorgängig die betroffenen Gerichte an.[^art_12-3]
+<sup>1</sup> Der Geschäftsleitung ist eine Leiterin oder ein Leiter der Gerichtsverwaltung und eine Erste Gerichtsschreiberin oder ein Erster Gerichtsschreiber unterstellt.
 
-<sup>5</sup> Die Geschäftsleitung kann den richterlichen Behörden verbindliche Weisungen über die Geschäftsführung erteilen.
+<sup>2</sup> Diese nehmen mit beratender Stimme und Antragsrecht in der Regel an den Sitzungen der Geschäftsleitung und der Gerichtskonferenz teil.
 
-<sup>6</sup> Die Geschäftsleitung entscheidet mit der Mehrheit der Stimmenden. Bei Stimmengleichheit gibt das Präsidium des Kantonsgerichts den Stichentscheid.
+<sup>3</sup> Die Gerichtsverwaltung
 
-[^art_12-1]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
-[^art_12-2]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
-[^art_12-3]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
+a. bereitet die Geschäfte der Gerichtskonferenz und der Geschäftsleitung vor und amtet als deren Sekretariat;
 
-### § 13 Leiterin / Leiter Justizverwaltung <a id="art-13"></a>
+b. erledigt die weiteren ihr von der Gerichtskonferenz und der Geschäftsleitung zugewiesenen Aufgaben.
 
-<sup>1</sup> Der Geschäftsleitung des Kantonsgerichts ist eine Leiterin oder ein Leiter Justizverwaltung unterstellt.
+<sup>4</sup> Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber bereitet die juristischen Geschäfte der Gerichtskonferenz und der Geschäftsleitung vor und verfasst insbesondere Vernehmlassungs- und Mitberichtsvorlagen sowie Vorlagen an den Landrat.
 
-<sup>2</sup> Die Leiterin oder der Leiter Justizverwaltung
+[^art_13-1]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
-a. bereitet die Geschäfte der Geschäftsleitung vor und amtet als deren Sekretärin beziehungsweise Sekretär, und
-
-b. erledigt die weiteren ihr beziehungsweise ihm von der Geschäftsleitung zugewiesenen Aufgaben der Justizverwaltung.
-
-### § 14 Übertragung präsidialer Funktionen <a id="art-14"></a>
-
-<sup>1</sup> Die Abteilungspräsidien sind soweit erforderlich zur Aushilfe in anderen Abteilungen verpflichtet.
-
-<sup>2</sup> In Einzelfällen können einem Mitglied der Abteilung mit seinem Einverständnis präsidiale Funktionen übertragen werden.
-
-<sup>3</sup> Die Geschäftsleitung des Kantonsgerichts trifft die erforderlichen Anordnungen.
-
-### § 15 Vereinfachtes Verfahren <a id="art-15"></a>
-
-Ist ein Rechtsmittel offensichtlich unzulässig oder offensichtlich unbegründet, entscheidet die sachlich zuständige Instanz des Kantonsgerichts bei Einstimmigkeit ohne Durchführung einer Parteiverhandlung und begründet das Urteil summarisch.
+### §§ 14 und 15 [^art_14-1] <a id="art-14"></a> <a id="art-15"></a>
 
 IV. Bezirksgerichte
 
+[^art_14-1]: Aufgehoben am 21. Juni 2012 (GS 37.1049), mit Wirkung ab 1. Januar 2013.
+
 ### § 16 Gerichtsbezirke <a id="art-16"></a>
 
-<sup>1</sup> Der Kanton ist in folgende 6 Gerichtsbezirke eingeteilt: a. den Gerichtsbezirk Arlesheim mit Sitz des Gerichts in Arlesheim,
+<sup>1</sup> Der Kanton ist in folgende 6 Gerichtsbezirke eingeteilt:
+
+a. den Gerichtsbezirk Arlesheim mit Sitz des Gerichts in Arlesheim,
 
 b. den Gerichtsbezirk Laufen mit Sitz des Gerichts in Laufen,
 
 c. den Gerichtsbezirk Liestal mit Sitz des Gerichts in Liestal,
 
-d. den Gerichtsbezirk Sissach mit Sitz des Gerichts in Sissach,
+d. den Gerichtsbezirk Sissach mit Sitz des Gerichts in Sissach, 6
 
 e. den Gerichtsbezirk Gelterkinden mit Sitz des Gerichts in Gelterkinden,
 
@@ -267,16 +268,13 @@ Der Kanton ist in folgende 15 Friedensrichterkreise eingeteilt:
 | 6 | Birsfelden, umfassend die Gemeinden Birsfelden und Muttenz, |
 | 7 | Oberwil, umfassend die Gemeinden Biel-Benken, Ettingen, Oberwil und Therwil, |
 | 8 | Laufen, umfassend die Gemeinden Blauen, Brislach, Burg im Leimental, Dittingen, Duggingen, Grellingen, Laufen, Liesberg, Nenzlingen, Roggenburg, Röschenz, Wahlen und Zwingen, |
+| 9 | Liestal, umfassend die Gemeinden Lausen und Liestal, |
 
-7
-
-9 Liestal, umfassend die Gemeinden Lausen und Liestal,
-
-10\. Bubendorf, umfassend die Gemeinden Bubendorf, Lupsingen, Ramlinsburg, Seltisberg und Ziefen,
+<sup>10.</sup> Bubendorf, umfassend die Gemeinden Bubendorf, Lupsingen, Ramlinsburg, Seltisberg und Ziefen,
 
 11\. Frenkendorf, umfassend die Gemeinden Arisdorf, Frenkendorf, Füllinsdorf, Giebenach und Hersberg,
 
-12\. Pratteln, umfassend die Gemeinden Augst und Pratteln,
+12\. Pratteln, umfassend die Gemeinden Augst und Pratteln, 7
 
 13\. Sissach, umfassend die Gemeinden Böckten, Buckten, Diepflingen, Häfelfingen, Itingen, Känerkinden, Läufelfingen, Nusshof, Rümlingen, Sissach, Tenniken, Thürnen, Wintersingen, Wittinsburg und Zunzgen,
 
@@ -302,7 +300,7 @@ VI. Strafgericht
 
 <sup>2</sup> Die Fünferkammern tagen mit dem Präsidium und 4 Richterinnen und Richtern. Die Dreierkammern tagen mit dem Präsidium und 2 Richterinnen und Richtern.
 
-<sup>3</sup> Die Fünferkammern und die Dreierkammern ergänzen sich durch die übrigen Richterinnen und Richter. 8
+<sup>3</sup> Die Fünferkammern und die Dreierkammern ergänzen sich durch die übrigen Richterinnen und Richter.
 
 bis [^art_20-2]
 
@@ -316,14 +314,14 @@ bis [^art_20-2]
 
 <sup>1</sup> Das Jugendgericht besteht aus einer Gerichtskammer mit einem Präsidium und vier Richterinnen und Richtern.
 
-<sup>2</sup> Das Präsidium des Jugendgerichts wird den Präsidien des Strafgerichts übertragen; diese Funktion wird als zur Aufgabe gehörend bezeichnet.
+<sup>2</sup> Das Präsidium des Jugendgerichts wird den Präsidien des Strafgerichts übertragen; diese Funktion wird als zur Aufgabe gehörend bezeichnet. 8
 
 VII. [^art_20a-2] Zwangsmassnahmengericht
 
 [^art_20a-1]: Ergänzung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
 [^art_20a-2]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
 
-### 5
+### 3
 
 #### § 21 [^art_21-1] Organisation und Zusammensetzung <a id="art-21"></a>
 
@@ -356,7 +354,7 @@ IX. Weitere Gerichte
 
 #### § 23 Vollzug neuer Bundesgesetze <a id="art-23"></a>
 
-Der Landrat ist zuständig, die für den Vollzug neuer Bundesgesetze notwendigen richterlichen Behörden des Kantons zu bezeichnen und das Verfahren zu regeln. 9
+Der Landrat ist zuständig, die für den Vollzug neuer Bundesgesetze notwendigen richterlichen Behörden des Kantons zu bezeichnen und das Verfahren zu regeln.
 
 X. Justizverwaltung
 
@@ -366,7 +364,7 @@ X. Justizverwaltung
 
 a. die Anstellung der Mitarbeiterinnen und Mitarbeiter des Gerichts;
 
-b. die Geschäfts- und Personalführung innerhalb des Gerichts;
+b. die Geschäfts- und Personalführung innerhalb des Gerichts; 9
 
 c. die Einteilung der Kammern und Abteilungen, deren Besetzung sowie die Zuweisung der Geschäfte;
 
@@ -402,15 +400,15 @@ I. Wahlen und Anstellungen, Unvereinbarkeit, Offenlegung der Interessenbindungen
 
 a. die Präsidien und die Mitglieder der Bezirksgerichte;
 
-b. die Friedensrichterinnen und Friedensrichter. 10
+b. die Friedensrichterinnen und Friedensrichter.
 
-Der Landrat wählt:
+<sup>2</sup> Der Landrat wählt:
 
 a. das Präsidium und das Vizepräsidium des Kantonsgerichts;
 
 b. die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder des Kantonsgerichts;
 
-c.[^art_31-1] die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und Enteignungsgerichts sowie die Mitglieder des Strafgerichts, des Jugendgerichts, und des Steuer- und Enteignungsgerichts.
+c.[^art_31-1] die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und Enteignungsgerichts sowie die Mitglieder des Strafgerichts, des Jugendgerichts, und des Steuer- und Enteignungsgerichts. 10
 
 d. die ausserordentlichen Präsidien, die ausserordentlichen Vizepräsidien und die ausserordentlichen Mitglieder der Gerichte.
 
@@ -426,9 +424,9 @@ e.[^art_31-2] auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzel
 
 ### § 32 [^art_32-1] Zuständigkeit für Anstellungen <a id="art-32"></a>
 
-<sup>1</sup> Die Geschäftsleitung des Kantonsgerichts stellt an:
+<sup>1</sup> Die Geschäftsleitung stellt an:[^art_32-2]
 
-a. die Leiterin oder den Leiter der Justizverwaltung;
+<sup>5</sup> a. die Leiterin oder den Leiter der Gerichtsverwaltung und die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber;
 
 b. die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter des Kantonsgerichts;
 
@@ -437,6 +435,7 @@ c. die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeit
 <sup>2</sup> Die Geschäftsleitung des Kantonsgerichts kann die Zuständigkeit zur Anstellung der in Absatz 1 Buchstaben b-c genannten Personen auf das betreffende Gericht übertragen.
 
 [^art_32-1]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
+[^art_32-2]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
 ### § 33 Wahl- und Anstellungsvoraussetzungen <a id="art-33"></a>
 
@@ -446,18 +445,22 @@ c. die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeit
 
 a. die Präsidien und Vizepräsidien der Gerichte mit Ausnahme der Vizepräsidien der Bezirksgerichte;
 
-b. die Gerichtsschreiberinnen und Gerichtsschreiber; 11
+b. die Gerichtsschreiberinnen und Gerichtsschreiber;
 
 c.[^art_33-2] die Jugendanwältinnen und Jugendanwälte
 
 [^art_33-1]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
-[^art_33-2]: SR 272
+[^art_33-2]: Ergänzung vom 23. September 2010 (GS 37.266), in Kraft seit 1. Januar 2011.
 
 ### § 34 Unvereinbarkeit <a id="art-34"></a>
 
 <sup>1</sup> …[^art_34-1]
 
-<sup>2</sup> Die Mitglieder des Steuergerichts dürfen nicht gleichzeitig dem Landrat, dem Regierungsrat, einer Abteilung des Kantonsgerichts, die Verfassungs- und Verwaltungssachen zu beurteilen hat, oder einem Gemeinderat angehören oder ein Vollamt in der Staats-, Bezirks- oder Gemeindeverwaltung bekleiden.
+<sup>2</sup> Die Mitglieder des Steuergerichts dürfen nicht gleichzeitig dem Landrat, dem Regierungsrat, einer Abteilung des Kantonsgerichts, die Verfassungs- und 11
+
+Verwaltungssachen zu beurteilen hat, oder einem Gemeinderat angehören oder ein Vollamt in der Staats-, Bezirks- oder Gemeindeverwaltung bekleiden.
+
+2 bis  Werden die Präsidien oder Vizepräsidien der erstinstanzlichen Gerichte als Ersatzrichterinnen und Ersatzrichter beim Kantonsgericht eingesetzt, dürfen sie nicht im gleichen Rechtsgebiet tätig sein.[^art_34-2]
 
 <sup>3</sup> Mitarbeiterinnen und Mitarbeiter des Kantons und der Gemeinden können nicht in eine Abteilung des Kantonsgerichts Einsitz nehmen, die Verfassungs- und Verwaltungssachen zu beurteilen hat.
 
@@ -466,6 +469,7 @@ c.[^art_33-2] die Jugendanwältinnen und Jugendanwälte
 <sup>5</sup> Die Unvereinbarkeitsvorschriften anderer Gesetze bleiben vorbehalten.
 
 [^art_34-1]: Aufgehoben am 12. März 2009 (GS 37.98), mit Wirkung ab 1. Januar 2011.
+[^art_34-2]: Ergänzung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
 ### § 35 Offenlegung der Interessenbindungen <a id="art-35"></a>
 
@@ -489,11 +493,9 @@ II. Ausstand
 
 ### § 36 [^art_36-1] Ausschlussgründe <a id="art-36"></a>
 
-<sup>1</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber 12
+<sup>1</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber sind, soweit es sich nicht um zivil- oder strafrechtliche Verfahren handelt, von der Ausübung ihres Amtes ausgeschlossen:[^art_36-2]
 
-sind, soweit es sich nicht um zivil- oder strafrechtliche Verfahren handelt, von der Ausübung ihres Amtes ausgeschlossen:[^art_36-2]
-
-a. bei eigener Beteiligung, das heisst in eigener Sache oder in einer Sache, von deren Behandlung oder Entscheid die betreffende Person einen Vorteil oder Nachteil zu erwarten hat;
+a. bei eigener Beteiligung, das heisst in eigener Sache oder in einer Sache, von deren Behandlung oder Entscheid die betreffende Person einen Vorteil oder Nachteil zu erwarten hat; 12
 
 b. in Sachen der Ehegattin oder des Ehegatten sowie der eingetragenen Partnerin oder des eingetragenen Partners, auch wenn die Ehe oder die eingetragene Partnerschaft durch Tod oder Scheidung bzw. gerichtlich aufgelöst ist, der oder des Verlobten und der Lebenspartnerin oder des Lebenspartners;
 
@@ -503,7 +505,7 @@ d. in Sachen einer juristischen Person, der die betreffende Person als Mitglied 
 
 e. wenn sie in der Streitsache als Zeuginnen oder Zeugen einvernommen worden sind, über die Streitsache ein Gutachten ausgestellt haben, in der Streitsache an einem Entscheid unterer Instanzen mitgewirkt haben oder als Vertreterinnen, Vertreter oder Bevollmächtigte in der Streitsache gehandelt haben;
 
-f. wenn sie als vormundschaftliche Verantwortungsträgerinnen oder Verantwortungsträger oder in anderer Eigenschaft die Handlung, deren Gültigkeit bestritten wird, vorgenommen haben.
+f.[^art_36-3] wenn sie als Verantwortungsträgerinnen oder Verantwortungsträger im Kindes- und Erwachsenenschutz oder in anderer Eigenschaft die Handlung, deren Gültigkeit bestritten wird, vorgenommen haben.
 
 <sup>2</sup> Für Strafverfahren gelten die Vorschriften der Schweizerischen Strafprozess-
 
@@ -511,11 +513,12 @@ f. wenn sie als vormundschaftliche Verantwortungsträgerinnen oder Verantwortung
 
 <sup>3</sup> Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozess-
 
-<sup>3</sup> [^art_36-3] ordnung .
+<sup>3</sup> [^art_36-4] ordnung .
 
 [^art_36-1]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
 [^art_36-2]: Fassung vom 23. September 2010 (GS 37.259), in Kraft seit 1. Januar 2011.
-[^art_36-3]: Ergänzung vom 23. September 2010 (GS 37.259), in Kraft seit 1. Januar 2011.
+[^art_36-3]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_36-4]: Ergänzung vom 23. September 2010 (GS 37.259), in Kraft seit 1. Januar 2011.
 
 ### § 37 Ablehnungsgründe <a id="art-37"></a>
 
@@ -525,7 +528,7 @@ a.[^art_37-1] in Sachen einer juristischen Person, deren Mitglied sie selbst, ih
 
 b. wenn zwischen ihnen und einer Partei Freundschaft, Feindschaft oder ein Pflicht- oder Abhängigkeitsverhältnis besteht;
 
-c. wenn andere Umstände vorliegen, die geeignet sind, sie als befangen erscheinen zu lassen. 13
+c. wenn andere Umstände vorliegen, die geeignet sind, sie als befangen erscheinen zu lassen.
 
 [^art_37-1]: Fassung vom 2. November 2006 (GS 36.5), in Kraft seit 1. Januar 2007.
 
@@ -533,7 +536,7 @@ c. wenn andere Umstände vorliegen, die geeignet sind, sie als befangen erschein
 
 <sup>1</sup> Ist streitig, ob ein Ausschlussgrund besteht, oder wird ein Ablehnungsgrund geltend gemacht, entscheidet
 
-a. der betreffende Spruchkörper des Gerichts über den Ausstand von Richterinnen und Richtern sowie von Gerichtsschreiberinnen und Gerichtsschreibern, unter Ausschluss der betroffenen Gerichtsperson;
+a. der betreffende Spruchkörper des Gerichts über den Ausstand von Richterinnen und Richtern sowie von Gerichtsschreiberinnen und Gerichtsschreibern, unter Ausschluss der betroffenen Gerichtsperson; 13
 
 bis [^art_38-1] a. sofern der Ausstand des ganzen Spruchkörpers in Frage steht:
 
@@ -550,9 +553,11 @@ d.[^art_38-4] das Präsidium der Abteilung Zivilrecht des Kantonsgerichts über 
 
 ...[^art_38-5] e.
 
-<sup>2</sup> Gegen den Entscheid über den Ausstand in einem erstinstanzlichen Verfahren kann innert 10 Tagen seit Eröffnung beim Kantonsgericht Beschwerde erhoben werden. Die Beschwerde hat keine aufschiebende Wirkung. Für Zivilverfahren gilt
+<sup>2</sup> Gegen den Entscheid über den Ausstand in einem erstinstanzlichen Verfahren kann innert 10 Tagen seit Eröffnung beim Kantonsgericht Beschwerde erhoben werden. Die Beschwerde hat keine aufschiebende Wirkung. Für Zivilverfahren gilt ergänzend die Schweizerische Zivilprozessordnung . Zuständig für die
 
-<sup>6</sup> ergänzend die Schweizerische Zivilprozessordnung . Zuständig für die Beurteilung ist die Abteilung Verfassungs- und Verwaltungsrecht.[^art_38-6]
+<sup>6</sup>
+
+Beurteilung ist die Abteilung Verfassungs- und Verwaltungsrecht.[^art_38-6]
 
 [^art_38-1]: Ergänzung vom 23. September 2010 (GS 37.259), in Kraft seit 1. Januar 2011.
 [^art_38-2]: Ergänzung vom 23. September 2010 (GS 37.259), in Kraft seit 1. Januar 2011.
@@ -567,11 +572,9 @@ d.[^art_38-4] das Präsidium der Abteilung Zivilrecht des Kantonsgerichts über 
 
 <sup>2</sup> Befindet sich die Mehrzahl der Mitglieder eines Bezirksgerichts im Ausstand, erklärt die Geschäftsleitung des Kantonsgerichts ein anderes Bezirksgericht für zuständig.
 
-<sup>3</sup> Reichen zur vollständigen Besetzung des Strafgerichts, des Jugendgerichts oder des Steuer- und Enteignungsgerichts in einem bestimmten Verfahren die 14
+<sup>3</sup> Reichen zur vollständigen Besetzung des Strafgerichts, des Jugendgerichts oder des Steuer- und Enteignungsgerichts in einem bestimmten Verfahren die Mitglieder des betreffenden Gerichts nicht aus, wählt der Landrat die weiteren Richterinnen und Richter.[^art_39-1]
 
-Mitglieder des betreffenden Gerichts nicht aus, wählt der Landrat die weiteren Richterinnen und Richter.[^art_39-1]
-
-<sup>4</sup> Befinden sich sämtliche Mitglieder des Kantonsgerichts im Ausstand, wählt der Landrat aus den Präsidien und Vizepräsidien und, soweit erforderlich, aus den übrigen Mitgliedern der erstinstanzlichen Gerichte ein besonderes Kantonsgericht.
+<sup>4</sup> Befinden sich sämtliche Mitglieder des Kantonsgerichts im Ausstand, wählt der Landrat aus den Präsidien und Vizepräsidien und, soweit erforderlich, aus den übrigen Mitgliedern der erstinstanzlichen Gerichte ein besonderes Kantonsgericht. 14
 
 III. Verhandlungen vor den Gerichten
 
@@ -613,19 +616,20 @@ b. in Verfassungs- und Verwaltungssachen.
 
 <sup>2</sup> In Verfahren gemäss § 40 Absatz 2 sind nur die Parteien zu den Urteilsberatungen zugelassen.
 
-<sup>3</sup> Nicht öffentlich und unter Ausschluss der Parteien finden die Urteilsberatungen in folgenden Verfahren statt: 15
+<sup>3</sup> Nicht öffentlich und unter Ausschluss der Parteien finden die Urteilsberatungen in folgenden Verfahren statt:
 
 a. in Strafsachen;
 
-b. in Sachen fürsorgerischer Freiheitsentziehung, Kindesschutzmassnahmen, Entmündigung und Beiratschaft;
+b.[^art_41-1] auf dem Gebiet der fürsorgerischen Unterbringung, in Sachen Nachbetreuung und ambulante Massnahmen sowie Massnahmen des Kindes- und Erwachsenenschutzes;
 
 c. in Sozialversicherungssachen nach Massgabe des Bundesrechts.
 
-<sup>4</sup> Das Gericht kann in Einzelfällen durch besonderen Beschluss in weiteren Verfahren die Urteilsberatung nicht öffentlich und unter Ausschluss der Parteien durchführen, sofern wichtige Gründe dies gebieten.
+<sup>4</sup> Das Gericht kann in Einzelfällen durch besonderen Beschluss in weiteren Verfahren die Urteilsberatung nicht öffentlich und unter Ausschluss der Parteien durchführen, sofern wichtige Gründe dies gebieten. 15
 
-<sup>5</sup> In Zivilsachen werden die schriftlich eröffneten Entscheide der Öffentlichkeit zugänglich gemacht. Die Geschäftsleitung des Kantonsgerichts regelt die Art und Weise der Zugänglichmachung.[^art_41-1]
+In Zivilsachen werden die schriftlich eröffneten Entscheide der Öffentlichkeit zugänglich gemacht. Die Geschäftsleitung des Kantonsgerichts regelt die Art und Weise der Zugänglichmachung.[^art_41-2]
 
-[^art_41-1]: Ergänzung vom 23. September 2010 (GS 37.259), in Kraft seit 1. Januar 2011.
+[^art_41-1]: Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_41-2]: Ergänzung vom 23. September 2010 (GS 37.259), in Kraft seit 1. Januar 2011.
 
 ### § 42 Unzulässige Beeinflussung der Gerichtsmitglieder <a id="art-42"></a>
 
@@ -653,14 +657,14 @@ b. sie von der Sitzung ausschliessen und soweit nötig von der Polizei wegführe
 
 <sup>6</sup> Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozess-
 
-<sup>4</sup> [^art_43-2] ordnung . 16
+<sup>4</sup> [^art_43-2] ordnung .
 
 [^art_43-1]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
 [^art_43-2]: Ergänzung vom 23. September 2010 (GS 37.259), in Kraft seit 1. Januar 2011.
 
 #### § 44 Zurückweisung von Eingaben <a id="art-44"></a>
 
-Die Präsidien weisen schriftliche Eingaben mit ungebührlichem Inhalt unter Ansetzung einer kurzen Nachfrist zur Änderung zurück, verbunden mit der Androhung der Sanktion für den Widerhandlungsfall. Erfolgen innert der Nachfrist die verlangten Änderungen nicht, gilt die Eingabe als zurückgezogen.
+Die Präsidien weisen schriftliche Eingaben mit ungebührlichem Inhalt unter Ansetzung einer kurzen Nachfrist zur Änderung zurück, verbunden mit der Androhung der Sanktion für den Widerhandlungsfall. Erfolgen innert der Nachfrist die verlangten Änderungen nicht, gilt die Eingabe als zurückgezogen. 16
 
 V. Medien
 
@@ -686,13 +690,17 @@ VII. Gerichtsentscheid, Urteilsbegründung
 
 <sup>1</sup> Das Gericht muss zur Verhandlung, Beratung und Entscheidung vollzählig anwesend sein.
 
-<sup>2</sup> In Zivilsachen kann mit Einwilligung aller Parteien ein rechtsgültiges Urteil auch dann erlassen werden, wenn das Gericht nicht vollzählig anwesend ist. 17
+<sup>2</sup> In Zivilsachen kann mit Einwilligung aller Parteien ein rechtsgültiges Urteil auch dann erlassen werden, wenn das Gericht nicht vollzählig anwesend ist.
+
+<sup>3</sup> An Verhandlungen der Einzelrichterinnen und Einzelrichter für Zwangsmassnahmen im Ausländerrecht ist die Teilnahme einer Gerichtsschreiberin oder eines Gerichtsschreibers nicht zwingend erforderlich.[^art_47-1]
+
+[^art_47-1]: Ergänzung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
 #### § 48 Äusserungs- und Stimmpflicht, Reihenfolge der Wortmeldungen <a id="art-48"></a>
 
-<sup>1</sup> Jede Richterin und jeder Richter ist verpflichtet, sich zur Sache zu äussern und das Stimmrecht auszuüben.
+<sup>1</sup> Jede Richterin und jeder Richter ist verpflichtet, sich zur Sache zu äussern und das Stimmrecht auszuüben. 17
 
-<sup>2</sup> Bei den Beratungen erteilt die Präsidentin oder der Präsident einer Richterin oder einem Richter das Wort. Anschliessend findet freies Wortbegehren statt, wobei in erster Linie denjenigen das Wort zu erteilen ist, die einen Gegenantrag stellen wollen.
+Bei den Beratungen erteilt die Präsidentin oder der Präsident einer Richterin oder einem Richter das Wort. Anschliessend findet freies Wortbegehren statt, wobei in erster Linie denjenigen das Wort zu erteilen ist, die einen Gegenantrag stellen wollen.
 
 <sup>3</sup> Die Präsidentin oder der Präsident äussert ihre beziehungsweise seine Meinung zuletzt, ausser sie oder er will einen Gegenantrag stellen.
 
@@ -712,9 +720,10 @@ VIII. [^art_50-1]
 
 #### § 51 [^art_51-1] <a id="art-51"></a>
 
-IX. Gebühren und Entschädigungen, Kostenrechnungen
+IX. Gebühren und Entschädigungen, Kostenrechnungen, Nachzahlungspflicht[^art_51-2]
 
 [^art_51-1]: Aufgehoben am 12. März 2009 (GS 37.98), mit Wirkung ab 1. Januar 2011.
+[^art_51-2]: Fassung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
 #### § 52 Gebühren und Entschädigungen <a id="art-52"></a>
 
@@ -726,15 +735,15 @@ IX. Gebühren und Entschädigungen, Kostenrechnungen
 
 a. die Akten umfangreich sind,
 
-b. komplizierte rechtliche oder tatsächliche Verhältnisse vorliegen, 18
+b. komplizierte rechtliche oder tatsächliche Verhältnisse vorliegen,
 
 c. der Streitwert besonders hoch ist,
 
 d. Strafsachen mit zivilen Adhäsionsklagen verbunden werden.
 
-<sup>4</sup> Das Kantonsgericht erlässt einen Gebührentarif.
+<sup>4</sup> Das Kantonsgericht erlässt einen Gebührentarif. 18
 
-<sup>5</sup> Jedes Gericht bestimmt im Einzelfall selbständig die Entschädigung der Zeuginnen, Zeugen, Sachverständigen und Auskunftspersonen.
+Jedes Gericht bestimmt im Einzelfall selbständig die Entschädigung der Zeuginnen, Zeugen, Sachverständigen und Auskunftspersonen.
 
 [^art_52-1]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
 [^art_52-2]: Fassung vom 12. März 2009 (GS 37.98), in Kraft seit 1. Januar 2011.
@@ -745,6 +754,26 @@ Kostenrechnungen abgeschlossener Verfahren sind Verfügungen im Sinne von Artike
 
 [^art_53-1]: SR 281.1 
 [^art_53-2]: SR 281.22 
+
+#### § 53a[^art_53a-1] Nachzahlungspflicht <a id="art-53a"></a>
+
+<sup>1</sup> Eine Partei, der die unentgeltliche Rechtspflege gewährt oder eine amtliche Verteidigung bestellt wurde, ist zur Nachzahlung verpflichtet, sobald sie dazu in der Lage ist.
+
+<sup>2</sup> Der Anspruch verjährt zehn Jahre nach Abschluss des Verfahrens.
+
+<sup>3</sup> Zuständig für die Anordnung der Nachzahlung ist das Präsidium, welches die unentgeltliche Rechtspflege oder die amtliche Verteidigung bewilligt hatte.
+
+<sup>4</sup> Wenn die unentgeltliche Rechtspflege oder die amtliche Verteidigung auch für das gerichtliche Beschwerde- oder Berufungsverfahren bewilligt wurde, entscheidet das Präsidium der zuständigen Abteilung des Kantonsgerichts über die Nachzahlungsforderung in allen Instanzen.
+
+<sup>5</sup> Wurde im Strafverfahren für das Untersuchungsverfahren die amtliche Verteidigung bzw. die unentgeltliche Rechtspflege bewilligt, entscheidet das Präsidium des verfahrensabschliessenden Gerichts über die Nachzahlungsforderung aus der Untersuchung und den gerichtlichen Instanzen.
+
+<sup>6</sup> Wurden im Untersuchungsverfahren Zahlungen geleistet, sind diese an die Staatsanwaltschaft zurückzuerstatten.
+
+<sup>7</sup> Gegen die Anordnung der Nachzahlung können dieselben Rechtsmittel ergriffen werden, die gegen die Verweigerung der unentgeltlichen Rechtspflege oder der amtlichen Verteidigung gegeben sind.
+
+<sup>8</sup> Die Gerichtsverwaltung trifft die Abklärungen betreffend Nachzahlungen. Sie erhält Auskünfte aus den Steuerakten, sofern ein berechtigtes Interesse vorliegt, und kann die benötigten Daten mittels eines Abrufverfahrens beziehen. Der Regierungsrat regelt die Einzelheiten. 19
+
+[^art_53a-1]: Ergänzung vom 21. Juni 2012 (GS 37.1049), in Kraft seit 1. Januar 2013.
 
 ## D. Aufhebung und Änderung bisherigen Rechts
 
@@ -770,7 +799,7 @@ Der Landratsbeschluss vom 15. November 1971[^3_landratsbeschluss_betreffend_die_
 
 ### 4. Gesetz betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs
 
-Das Gesetz vom 28. Juni 1897[^4_gesetz_betreffend_änderungen_in_der_or-1] betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs wird aufgehoben. 19
+Das Gesetz vom 28. Juni 1897[^4_gesetz_betreffend_änderungen_in_der_or-1] betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs wird aufgehoben.
 
 [^4_gesetz_betreffend_änderungen_in_der_or-1]: GS 14.388, SGS 171
 
@@ -785,7 +814,7 @@ Das Einführungsgesetz vom 27. November 1997[^1_einführungsgesetz_zum_gleichste
 
 ### 2. Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht
 
-Das Kantonale Gesetz vom 20. Mai 1996[^2_kantonales_gesetz_über_die_zwangsmassn-1] über die Zwangsmassnahmen im Ausländerrecht vom wird wie folgt geändert: ...[^2_kantonales_gesetz_über_die_zwangsmassn-2]
+Das Kantonale Gesetz vom 20. Mai 1996[^2_kantonales_gesetz_über_die_zwangsmassn-1] über die Zwangsmassnahmen im Ausländerrecht vom wird wie folgt geändert: ...[^2_kantonales_gesetz_über_die_zwangsmassn-2] 20
 
 [^2_kantonales_gesetz_über_die_zwangsmassn-1]: GS 32.581, SGS 112
 [^2_kantonales_gesetz_über_die_zwangsmassn-2]: GS 34.179
@@ -820,27 +849,22 @@ Das Dekret vom 6. Juni 1983[^6_dekret_zum_verwaltungsorganisationsges-1] zum Ver
 
 ### 7. Personalgesetz
 
-Das Gesetz vom 25. September 1997 über die Arbeitsverhältnisse der Mit-
+Das Gesetz vom 25. September 1997[^7_personalgesetz-1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^7_personalgesetz-2]
 
-<sup>13</sup>
-
-arbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^7_personalgesetz-1] 20
-
-[^7_personalgesetz-1]: GS 34.183
+[^7_personalgesetz-1]: GS 32.1008, SGS 150
+[^7_personalgesetz-2]: GS 34.183
 
 ### 8. Gesetz über den Ombudsman
 
-Das Gesetz vom 23. Juni 1988[^8_gesetz_über_den_ombudsman-1] über den Ombudsman wird wie folgt geändert: ...[^8_gesetz_über_den_ombudsman-2]
+<sup>11</sup> Das Gesetz vom 23. Juni 1988 über den Ombudsman wird wie folgt geändert: ...[^8_gesetz_über_den_ombudsman-1]
 
-[^8_gesetz_über_den_ombudsman-1]: GS 29.704, SGS 160
-[^8_gesetz_über_den_ombudsman-2]: GS 34.185
+[^8_gesetz_über_den_ombudsman-1]: GS 34.185
 
 ### 9. Verwaltungsverfahrensgesetz
 
-Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^9_verwaltungsverfahrensgesetz-1] wird wie folgt geändert: ...[^9_verwaltungsverfahrensgesetz-2]
+<sup>13</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 wird wie folgt geändert: ...[^9_verwaltungsverfahrensgesetz-1] 21
 
-[^9_verwaltungsverfahrensgesetz-1]: GS 29.677, SGS 175
-[^9_verwaltungsverfahrensgesetz-2]: GS 34.186
+[^9_verwaltungsverfahrensgesetz-1]: GS 34.186
 
 ### 10. Gemeindegesetz
 
@@ -858,15 +882,16 @@ Das Gesetz vom 30. Mai 1911[^11_einführungsgesetz_zum_zgb-1] über die Einführ
 
 ### 12. Einführungsgesetz zum Obligationenrecht
 
-<sup>9</sup> Das Gesetz vom 19. November 1981 über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: [^12_einführungsgesetz_zum_obligationenrec-1]
+<sup>5</sup> Das Gesetz vom 19. November 1981 über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: [^12_einführungsgesetz_zum_obligationenrec-1]
 
 [^12_einführungsgesetz_zum_obligationenrec-1]: GS 34.188
 
 ### 13. Notariatsgesetz
 
-<sup>11</sup> Das Notariatsgesetz vom 28. September 1997 wird wie folgt geändert: ...[^13_notariatsgesetz-1]
+Das Notariatsgesetz vom 28. September 1997[^13_notariatsgesetz-1] wird wie folgt geändert: ...[^13_notariatsgesetz-2]
 
-[^13_notariatsgesetz-1]: GS 34.188
+[^13_notariatsgesetz-1]: GS 33.98, SGS 217
+[^13_notariatsgesetz-2]: GS 34.188
 
 ### 14. Zivilprozessordnung
 
@@ -877,13 +902,14 @@ Das Gesetz vom 21. September 1961[^14_zivilprozessordnung-1] betreffend die Zivi
 
 ### 15. Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen
 
-Das Gesetz vom 22. März 1995[^15_gesetz_über_die_behörden_und_das_verf-1] über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen wird wie folgt 21
+Das Gesetz vom 22. März 1995[^15_gesetz_über_die_behörden_und_das_verf-1] über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen wird wie folgt geändert: ...[^15_gesetz_über_die_behörden_und_das_verf-2]
 
 [^15_gesetz_über_die_behörden_und_das_verf-1]: GS 32.210, SGS 223
+[^15_gesetz_über_die_behörden_und_das_verf-2]: GS 34.193
 
 ### 16. Einführungsgesetz zum SchKG
 
-Das Gesetz vom 19. September 1996[^16_einführungsgesetz_zum_schkg-1] betreffend die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert: ...[^16_einführungsgesetz_zum_schkg-2]
+Das Gesetz vom 19. September 1996[^16_einführungsgesetz_zum_schkg-1] betreffend die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert: ...[^16_einführungsgesetz_zum_schkg-2] 22
 
 [^16_einführungsgesetz_zum_schkg-1]: GS 32.753, SGS 233
 [^16_einführungsgesetz_zum_schkg-2]: GS 34.193
@@ -925,7 +951,7 @@ Das Gesetz vom 16. Dezember 1993[^21_verwaltungsprozessordnung-1] über die Verf
 
 ### 22. Finanzhaushaltsgesetz
 
-<sup>14</sup> Das Finanzhaushaltsgesetz vom 18. Juni 1987 wird wie folgt geändert: ...[^22_finanzhaushaltsgesetz-1] 22
+<sup>11</sup> Das Finanzhaushaltsgesetz vom 18. Juni 1987 wird wie folgt geändert: ...[^22_finanzhaushaltsgesetz-1]
 
 [^22_finanzhaushaltsgesetz-1]: GS 34.205
 
@@ -938,7 +964,7 @@ Das Gesetz vom 7. Februar 1974[^23_steuer_und_finanzgesetz-1] über die Staats- 
 
 ### 24. Dekret zum Steuer- und Finanzgesetz
 
-Das Dekret zum Steuer- und Finanzgesetz vom 19. September 1974[^24_dekret_zum_steuer_und_finanzgesetz-1] wird wie folgt geändert: ...[^24_dekret_zum_steuer_und_finanzgesetz-2]
+Das Dekret zum Steuer- und Finanzgesetz vom 19. September 1974[^24_dekret_zum_steuer_und_finanzgesetz-1] wird wie folgt geändert: ...[^24_dekret_zum_steuer_und_finanzgesetz-2] 23
 
 [^24_dekret_zum_steuer_und_finanzgesetz-1]: GS 25.541, SGS 331.1
 [^24_dekret_zum_steuer_und_finanzgesetz-2]: GS 34.207
@@ -952,10 +978,13 @@ Das Dekret vom 13. März 1967[^25_dekret_zum_bundesgesetz_über_die_verr-1] zum 
 
 ### 26. Sachversicherungsgesetz
 
-Das Gesetz vom 12. Januar 1981[^26_sachversicherungsgesetz-1] über die Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...[^26_sachversicherungsgesetz-2]
+Das Gesetz vom 12. Januar 1981 über die Versicherung von Gebäuden, Grund-
 
-[^26_sachversicherungsgesetz-1]: GS 27.690, SGS 350
-[^26_sachversicherungsgesetz-2]: GS 34.208
+<sup>3</sup>
+
+stücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...[^26_sachversicherungsgesetz-1]
+
+[^26_sachversicherungsgesetz-1]: GS 34.208
 
 ### 27. Raumplanungs- und Baugesetz
 
@@ -966,9 +995,10 @@ Das Raumplanungs- und Baugesetz (RBG) vom 8. Januar 1998[^27_raumplanungs_und_ba
 
 ### 28. Enteignungsgesetz
 
-<sup>11</sup> Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...[^28_enteignungsgesetz-1]
+Das Gesetz vom 19. Juni 1950[^28_enteignungsgesetz-1] über die Enteignung wird wie folgt geändert: ...[^28_enteignungsgesetz-2]
 
-[^28_enteignungsgesetz-1]: GS 34.208
+[^28_enteignungsgesetz-1]: GS 20.169, SGS 410
+[^28_enteignungsgesetz-2]: GS 34.208
 
 ### 29. Gesetz über den Wasserbau und die Nutzung der Gewässer
 
@@ -979,9 +1009,10 @@ Das Gesetz vom 2. September 1974[^29_gesetz_über_den_wasserbau_und_die_nut-1] �
 
 ### 30. Wirtschaftsgesetz
 
-Das Gesetz vom 26. Februar 1959[^30_wirtschaftsgesetz-1] über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie folgt 23
+Das Gesetz vom 26. Februar 1959[^30_wirtschaftsgesetz-1] über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie folgt geändert: ...[^30_wirtschaftsgesetz-2]
 
 [^30_wirtschaftsgesetz-1]: GS 21.425, SGS 540
+[^30_wirtschaftsgesetz-2]: GS 34.211
 
 ### 31. Dekret zum Wirtschaftsgesetz
 
@@ -992,10 +1023,9 @@ Das Dekret vom 30. April 1959[^31_dekret_zum_wirtschaftsgesetz-1] zum Wirtschaft
 
 ### 32. Gesetz über die Berufsbildung
 
-Das Gesetz vom 10. Juni 1985[^32_gesetz_über_die_berufsbildung-1] über die Berufsbildung wird wie folgt geändert: ...[^32_gesetz_über_die_berufsbildung-2]
+<sup>15</sup> Das Gesetz vom 10. Juni 1985 über die Berufsbildung wird wie folgt geändert: ...[^32_gesetz_über_die_berufsbildung-1] 24
 
-[^32_gesetz_über_die_berufsbildung-1]: GS 29.124, SGS 681
-[^32_gesetz_über_die_berufsbildung-2]: GS 34.211
+[^32_gesetz_über_die_berufsbildung-1]: GS 34.211
 
 ### 33. Polizeigesetz
 
@@ -1027,7 +1057,7 @@ Das Einführungsgesetz vom 22. September 1994[^36_einführungsgesetz_zum_ahvg_iv
 
 ### 37. Ergänzungsleistungsgesetz
 
-Das Ergänzungsleistungsgesetz vom 15. Februar 1973[^37_ergänzungsleistungsgesetz-1] zur AHV und IV wird wie folgt geändert: ...[^37_ergänzungsleistungsgesetz-2] 24
+Das Ergänzungsleistungsgesetz vom 15. Februar 1973[^37_ergänzungsleistungsgesetz-1] zur AHV und IV wird wie folgt geändert: ...[^37_ergänzungsleistungsgesetz-2]
 
 [^37_ergänzungsleistungsgesetz-1]: GS 25.130, SGS 833
 [^37_ergänzungsleistungsgesetz-2]: GS 34.213
@@ -1041,17 +1071,15 @@ Das Gesetz vom 25. März 1999[^38_arbeitslosenversicherungsgesetz-1] über die A
 
 ### 39. Kinderzulagengesetz
 
-Das Kinderzulagengesetz vom 5. Juni 1978[^39_kinderzulagengesetz-1] wird wie folgt geändert: ...[^39_kinderzulagengesetz-2]
+<sup>13</sup> Das Kinderzulagengesetz vom 5. Juni 1978 wird wie folgt geändert: ...[^39_kinderzulagengesetz-1]
 
-[^39_kinderzulagengesetz-1]: GS 26.806, SGS 838
-[^39_kinderzulagengesetz-2]: GS 34.213
+[^39_kinderzulagengesetz-1]: GS 34.213
 
 ### 40. Spitalgesetz
 
-Das Spitalgesetz vom 24. Juni 1976[^40_spitalgesetz-1] wird wie folgt geändert: ...[^40_spitalgesetz-2]
+<sup>15</sup> Das Spitalgesetz vom 24. Juni 1976 wird wie folgt geändert: ...[^40_spitalgesetz-1] 25
 
-[^40_spitalgesetz-1]: GS 26.187, SGS 930
-[^40_spitalgesetz-2]: GS 34.214
+[^40_spitalgesetz-1]: GS 34.214
 
 ## E. Schlussbestimmungen
 
@@ -1059,7 +1087,7 @@ Das Spitalgesetz vom 24. Juni 1976[^40_spitalgesetz-1] wird wie folgt geändert:
 
 Der Landrat erlässt die ausführenden Bestimmungen zu diesem Gesetz im Dekret.
 
-### 7
+### 1
 
 #### § 57 Inkrafttreten <a id="art-57"></a>
 
@@ -1085,6 +1113,8 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 21.06.2012 | 37.1049 | 01.01.2013 |
+| 08.03.2012 | 37.893 | 01.01.2013 | wg. Kindesschutz; EG ZGB |
 | 23.09.2010 | 37.276 | 01.01.2011 | mit Polizeigesetz |
 | 23.09.2010 | 37.266 | 01.01.2011 | mit EG JStPO |
 | 23.09.2010 | 37.256 | 01.01.2011 | mit EG ZPO |
@@ -1095,18 +1125,32 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 | 03.11.2005 | 35.881 | 01.01.2006 |
 | 22.05.2003 | 34.1121 | 01.04.2006 | LRV 2002-238 |
 
-<sup>5</sup> SR 312.0
+<sup>3</sup> SR 312.0
 
 <sup>2</sup> SR 312.0
 
+<sup>3</sup> SR 272
+
+<sup>6</sup> SR 272
+
 <sup>2</sup> SR 312.0
 
-<sup>13</sup> GS 32.1008, SGS 150
+<sup>4</sup> SR 272
 
-<sup>9</sup> GS 28.87, SGS 212
+<sup>11</sup> GS 29.704, SGS 160
 
-<sup>11</sup> GS 33.98, SGS 217
+<sup>13</sup> GS 29.677, SGS 175
 
-<sup>14</sup> GS 29.492, SGS 310
+<sup>5</sup> GS 28.87, SGS 212
 
-<sup>7</sup> Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
+<sup>11</sup> GS 29.492, SGS 310
+
+<sup>3</sup> GS 27.690, SGS 350
+
+<sup>15</sup> GS 29.124, SGS 681
+
+<sup>13</sup> GS 26.806, SGS 838
+
+<sup>15</sup> GS 26.187, SGS 930
+
+<sup>1</sup> Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
