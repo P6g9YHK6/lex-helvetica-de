@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [261](261%20Gesetz%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen%20%28Strafvollzugsgesetz%2C%20StVG%29.md) | Gesetz über den Vollzug von Strafen und Massnahmen | Strafvollzugsgesetz, StVG | 2007-01-01 | 2011-01-01 |
+| [261](261%20Gesetz%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen%20%28Strafvollzugsgesetz%2C%20StVG%29.md) | Gesetz über den Vollzug von Strafen und Massnahmen | Strafvollzugsgesetz, StVG | 2007-01-01 | 2013-01-01 |
 | [261.2](261.2%20Konkordat%20der%20Kantone%20der%20Nordwest-%20und%20Innerschweiz%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen |  | 1959-03-04 | 2008-01-01 |
 | [261.31](261.31%20Verordnung%20%C3%BCber%20die%20Kosten%20des%20Straf-%20und%20Massnahmenvollzugs%20sowie%20von%20Untersuchungsgefangenen.md) | Verordnung über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen |  | 2003-07-01 | 2013-01-01 |
 | [261.41](261.41%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmevollzug.md) | Verordnung über den Straf- und Massnahmevollzug |  | 2002-02-01 | 2012-01-01 |
