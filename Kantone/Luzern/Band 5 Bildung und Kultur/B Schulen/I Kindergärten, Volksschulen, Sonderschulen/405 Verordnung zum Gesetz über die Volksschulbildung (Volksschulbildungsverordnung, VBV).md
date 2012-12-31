@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2012-08-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 405 Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) 
 
-## vom 16. Dezember 2008* (Stand 1. August 2012)
+## vom 16. Dezember 2008* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_16_dezember_2008_stand_1_august_2012-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_16_dezember_2008_stand_1_januar_2013-1], auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_16_dezember_2008_stand_1_august_2012-1]: SRL Nr. 400a
+[^vom_16_dezember_2008_stand_1_januar_2013-1]: SRL Nr. 400a
 
 ## I. Schulorganisatorische Bestimmungen
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>5</sup> Beim integrierten Modell werden die Stammklassen niveauübergreifend geführt.
 
-<sup>6</sup> Die Lernenden des Niveaus D werden gemäss den Bestimmungen der Verordnung über die Förderangebote vom 12. April 2011[^art_3c-2]  integrativ im Niveau C unterrichtet.
+<sup>6</sup> Die Lernenden des Niveaus D werden gemäss den Bestimmungen der Verordnung über die Förderangebote vom 12. April 2011[^art_3c-2] integrativ im Niveau C unterrichtet.
 
 [^art_3c-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
 [^art_3c-2]: SRL Nr. 406 (G 2011 135)
@@ -127,7 +127,7 @@ Schulkreise Der Gemeinderat legt auf Antrag der Schulpflege die Schulkreise für
 
 Wohnort Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_5-1] gilt der Aufenthaltsort der Lernenden.
 
-[^art_5-1]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. 
+[^art_5-1]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 6 Eröffnung und Schliessung von Klassen und Zuteilung der Lernenden <a id="art-6"></a>
 
@@ -151,7 +151,7 @@ Wohnort Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. Mä
 
 <sup>1</sup> Die Klassengrössen betragen a. für Kindergartenklassen mindestens 12 und höchstens 22 Lernende, b. für Basisstufenklassen mindestens 16 und höchstens 24 Lernende, c. für Klassen der Primarschule mindestens 15 und höchstens 22 Lernende, d. für Klassen der Niveaus A und B der Sekundarschule mindestens 15 und höchstens 24 Lernende, e. für Klassen des Niveaus C der Sekundarschule mindestens 12 und höchstens 20 Lernende, f. für Stammklassen im integrierten Modell mindestens 15 und höchstens 22 Lernende, g. bei Halbklassenunterricht in den Fächern Technisches Gestalten und Hauswirtschaft mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12 Lernende.[^art_7-2] 5
 
-<sup>2</sup> Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 2007[^art_7-3] .
+<sup>2</sup> Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 2007[^art_7-3].
 
 <sup>3</sup> 3. bis 6. Klassen der Primarschule mit 20 und mehr Lernenden erhalten eine zusätzliche Lektion für den Fremdsprachenunterricht.
 
@@ -272,11 +272,13 @@ Disziplinartatbestand Gegen Lernende können Disziplinarmassnahmen verfügt werd
 
 <sup>2</sup> Beim Time-out sorgt die Schule für eine angemessene Betreuung und Beschäftigung der Lernenden. Die Dienststelle Volksschulbildung erlässt Weisungen.
 
-<sup>3</sup> Der Schulausschluss dauert in der Regel höchstens sechs Schulwochen pro Schuljahr. Über einen vollständigen Ausschluss von mehr als zwei Wochen wird die zuständige Vormundschaftsbehörde informiert.
+<sup>3</sup> Der Schulausschluss dauert in der Regel höchstens sechs Schulwochen pro Schuljahr. Über einen vollständigen Ausschluss von mehr als zwei Wochen wird die zuständige Kindes- und Erwachsenenschutzbehörde informiert.[^art_18-1]
 
 <sup>4</sup> Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren. Bei Disziplinarmassnahmen gemäss Absatz 1 d–h sind die Erziehungsberechtigten ebenfalls anzuhören.
 
 <sup>5</sup> Ist ein sofortiger Schulausschluss angezeigt, kann von einer vorgängigen Anhörung abgesehen werden. Die Anhörung ist so bald als möglich nachzuholen.
+
+[^art_18-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
 ### § 19 Zuständigkeit und Verfahren <a id="art-19"></a>
 
@@ -397,7 +399,7 @@ Spitalschulen Besuchen Lernende während eines längeren Spitalaufenthalts den U
 
 ### § 32 <a id="art-32"></a>
 
-Rechtsmittel Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung und des Gesetzes über die Verwaltungsrechtspflege[^art_32-1]  schriftlich und begründet Beschwerde geführt werden.
+Rechtsmittel Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung und des Gesetzes über die Verwaltungsrechtspflege[^art_32-1] schriftlich und begründet Beschwerde geführt werden.
 
 [^art_32-1]: SRL Nr. 40
 
@@ -415,7 +417,7 @@ Rechtsmittel Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach de
 
 ### § 34 <a id="art-34"></a>
 
-Aufhebung eines Erlasses Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) vom 21. Dezember 1999[^art_34-1]  wird aufgehoben.
+Aufhebung eines Erlasses Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) vom 21. Dezember 1999[^art_34-1] wird aufgehoben.
 
 [^art_34-1]: G 1999 369 (SRL Nr. 405)
 
