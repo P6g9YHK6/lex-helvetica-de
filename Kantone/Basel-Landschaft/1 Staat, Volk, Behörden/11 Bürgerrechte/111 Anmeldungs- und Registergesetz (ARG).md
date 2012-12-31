@@ -4,45 +4,26 @@ nr: "111"
 title: "Anmeldungs- und Registergesetz"
 short: "ARG"
 link: "https://bl.clex.ch/app/de/texts_of_law/111"
-version_date: "2009-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2008-06-19"
 in_force_since: "1972-07-01"
 source_format: "pdf"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-# Erlasstitel Anmeldungs- und Registergesetz (ARG)
-
-SGS-Nr. 111
-
-GS-Nr. 36.0752
-
-Erlassdatum 19. Juni 2008
-
-In Kraft seit 1. Januar 2009
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-
 1
 
-## Anmeldungs- und Registergesetz (ARG)
+# Anmeldungs- und Registergesetz (ARG)
 
-Vom 19. Juni 2008[^anmeldungs_und_registergesetz_arg-1]
+Vom 19. Juni 2008[^preamble-1]
 
-GS 36.0752
+GS 36.0752 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
 
 <sup>2</sup> Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
-[^anmeldungs_und_registergesetz_arg-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. August 2008.
+[^preamble-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. August 2008.
 
 ## A. Allgemeine Bestimmungen
 
@@ -50,11 +31,13 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
 
 Dieses Gesetz regelt
 
-<sup>3</sup> a. den Vollzug des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) sowie der darauf beruhenden Bundeserlasse;
+a. den Vollzug des Bundesgesetzes vom 23. Juni 2006[^art_1-1] über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) sowie der darauf beruhenden Bundeserlasse;
 
 b. die An-, Um- und Abmeldungspflicht natürlicher Personen bei Niederlassung oder Aufenthalt in der Einwohnergemeinde;
 
 c. die Führung eines kantonalen Personenregisters.
+
+[^art_1-1]: SR 431.02
 
 ### § 2 Einwohnerregister <a id="art-2"></a>
 
@@ -66,13 +49,17 @@ c. die Führung eines kantonalen Personenregisters.
 
 <sup>3</sup> Zusätzlich enthält es von jeder niedergelassenen Person die Daten zu folgenden Merkmalen:
 
-a. Eltern und Kinder mit jeweils amtlichem Namen, Vornamen und Geburtsdatum;
+a. ...[^art_2-1]
 
-b. familienrechtliche Beziehungen zu den Personen im selben Haushalt. Auf Wunsch der verzeichneten Person enthält es zudem die Daten zu folgenden Merkmalen:
+b. familienrechtliche Beziehungen zu den Personen im selben Haushalt.
+
+<sup>4</sup> Auf Wunsch der verzeichneten Person enthält es zudem die Daten zu folgenden Merkmalen: 2
 
 a. Anrede und Titel;
 
 b. Name und Adresse derjenigen Person, die im Ereignisfall benachrichtigt werden soll.
+
+[^art_2-1]: Aufgehoben am 10. Februar 2011 (wg. GS 37.1165), mit Wirkung ab 1. Januar 2013.
 
 ### § 3 Bekanntgabe von Einwohnerregisterdaten an Private <a id="art-3"></a>
 
@@ -93,6 +80,10 @@ e. Wohnadresse und Zustelladresse.
 <sup>3</sup> Sie gibt nach Merkmalen geordnete Daten gemäss Absatz 1 über mehrere verzeichnete Personen bekannt, sofern die gesuchstellende Person die Daten für schützenswerte ideelle Zwecke verwendet.
 
 <sup>4</sup> Sie macht die im Einwohnerregister verzeichneten Personen namentlich bei deren An- oder Ummeldung auf die Möglichkeit der Datensperrung gemäss der kantonalen Gesetzgebung über den Datenschutz aufmerksam.
+
+<sup>5</sup> Für mündliche Auskünfte sowie persönlich ausgehändigte einfache Computerausdrucke aus dem Einwohnerregister werden keine Gebühren erhoben.[^art_3-1]
+
+[^art_3-1]: Ergänzung vom 10. Februar 2011 (wg. GS 37.1165), in Kraft seit 1. Januar 2013.
 
 ## B. Meldungen
 
@@ -140,7 +131,9 @@ Bei der An-, Um- und Abmeldung bietet die Gemeindeverwaltung den Personen Adress
 
 <sup>3</sup> Es hat zum Zweck,
 
-a. den Einwohnerinnen und Einwohnern sowie den Grundeigentümerinnen und Grundeigentümern Personen- und Adressangaben an staatliche Stellen zu vereinfachen, b. den eidgenössischen, kantonalen und kommunalen Stellen die zur Erfüllung ihrer gesetzlichen Aufgaben erforderlichen Personendaten aktualisiert bereit zu stellen,
+a. den Einwohnerinnen und Einwohnern sowie den Grundeigentümerinnen und Grundeigentümern Personen- und Adressangaben an staatliche Stellen zu vereinfachen, 4
+
+b. den eidgenössischen, kantonalen und kommunalen Stellen die zur Erfüllung ihrer gesetzlichen Aufgaben erforderlichen Personendaten aktualisiert bereit zu stellen,
 
 c. im Ereignisfall aktuelle Personendaten abfragen zu können.
 
@@ -180,11 +173,13 @@ c. Handelsregisternummer, sofern vorhanden.
 
 <sup>2</sup> Der Regierungsrat regelt die Datenmeldungen der kantonalen Stellen an das kantonale Personenregister.
 
-<sup>3</sup> Die Datenmeldungen erfolgen innert eines Arbeitstages seit Kenntnis der Daten sowie in der vom Regierungsrat festgelegten elektronischen Form. 5
+<sup>3</sup> Die Datenmeldungen erfolgen innert eines Arbeitstages seit Kenntnis der Daten sowie in der vom Regierungsrat festgelegten elektronischen Form.
 
 ### § 12 Datenmeldungen des Personenregisters <a id="art-12"></a>
 
-<sup>1</sup> Das kantonale Personenregister meldet den einwohnerregisterführenden Stellen innerhalb und ausserhalb des Kantons die Einwohnerregisterdaten zu- und wegziehender Personen.
+<sup>1</sup> Das kantonale Personenregister meldet den einwohnerregisterführenden 5
+
+Stellen innerhalb und ausserhalb des Kantons die Einwohnerregisterdaten zu- und wegziehender Personen.
 
 <sup>2</sup> Es meldet den Bundesstellen die bundesrechtlich verlangten Daten.
 
@@ -196,7 +191,7 @@ c. Handelsregisternummer, sofern vorhanden.
 
 ### § 14 Abfrage <a id="art-14"></a>
 
-<sup>1</sup> Kantonale und kommunale Stellen dürfen diejenigen Daten im kantonalen Personenregister abfragen oder sich systematisch melden lassen, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+<sup>1</sup> Kantonale und kommunale Stellen dürfen diejenigen Daten im kantonalen Personenregister abfragen oder sich systematisch melden lassen, für deren Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes[^art_14-1] erfüllt sind.[^art_14-2]
 
 <sup>2</sup> Als kantonale und kommunale Stellen gelten:
 
@@ -216,21 +211,30 @@ g. die Geschäftsstelle des Tarifverbundes Nordwestschweiz,
 
 h. die Verwaltungen der Einwohnergemeinden,
 
+bis [^art_14-3] h . die Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckverbände der Einwohnergemeinden,
+
 i. die Verwaltungen der Bürgergemeinden,
+
+i <sup>bis</sup> . [^art_14-4] die Verwaltungen der Zweckverbände der Bürgergemeinden,
 
 j. die Verwaltungen der Kirchgemeinden der Landeskirchen.
 
 <sup>3</sup> Der Regierungsrat legt in der Verordnung die Abfrageberechtigungen im Einzelnen fest.
 
+[^art_14-1]: GS 37.1165, SGS 162
+[^art_14-2]: Fassung vom 10. Februar 2011 (wg. GS 37.1165), in Kraft seit 1. Januar 2013.
+[^art_14-3]: Ergänzung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_14-4]: Ergänzung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
+
 ### § 15 Systematische Verwendung der Identifikatoren <a id="art-15"></a>
 
-Abfrageberechtigte Stellen dürfen zur Erfüllung ihrer gesetzlichen Aufgaben den kantonalen Personenidentifikator sowie die Versichertennummer systematisch verwenden, wenn zu dieser die Bedingungen des Bundesrechts erfüllt sind.
+Abfrageberechtigte Stellen dürfen zur Erfüllung ihrer gesetzlichen Aufgaben den kantonalen Personenidentifikator sowie die Versichertennummer systematisch verwenden, wenn zu dieser die Bedingungen des Bundesrechts erfüllt sind. 6
 
 ### § 16 Datenschutz <a id="art-16"></a>
 
-<sup>1</sup> Alle Tätigkeiten unterstehen der kantonalen Gesetzgebung über den Datenschutz. 6
+<sup>1</sup> Alle Tätigkeiten unterstehen der kantonalen Gesetzgebung über den Datenschutz.
 
-Die zuständige Direktion erstellt für den Betrieb des kantonalen Personenregisters ein Datenschutz- und -sicherheitskonzept, das anerkannten Standards entspricht.
+<sup>2</sup> Die zuständige Direktion erstellt für den Betrieb des kantonalen Personenregisters ein Datenschutz- und -sicherheitskonzept, das anerkannten Standards entspricht.
 
 ### § 17 Kosten <a id="art-17"></a>
 
@@ -288,11 +292,30 @@ Das Gesetz vom 20. März 1972[^art_22-1] über Niederlassung und Aufenthalt wird
 
 <sup>2</sup> Es ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
 
+## Vademekum
+
+## Erlasstitel Anmeldungs- und Registergesetz (ARG)
+
+SGS-Nr. 111
+
+GS-Nr. 36.0752
+
+Erlassdatum 19. Juni 2008
+
+In Kraft seit 1. Januar 2009
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 08.03.2012 | 37.893 | 01.01.2013 | wg. Kindesschutz; EG ZGB |
+| 10.02.2011 | 37.1165 | 01.01.2013 | wg. G Informations- und Datenschutz |
+
 <sup>2</sup> GS 29.276, SGS 100
-
-<sup>3</sup> SR 431.02
-
-<sup>4</sup> SR 431.02
 
 <sup>1</sup> GS 24.293, SGS 180
 
