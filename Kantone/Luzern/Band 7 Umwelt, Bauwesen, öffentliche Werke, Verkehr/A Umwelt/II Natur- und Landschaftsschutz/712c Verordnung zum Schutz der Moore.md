@@ -3,7 +3,7 @@ canton: "LU"
 nr: "712c"
 title: "Verordnung zum Schutz der Moore"
 link: "https://srl.lu.ch/app/de/texts_of_law/712c"
-version_date: "2012-03-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "1999-11-02"
 in_force_since: "2005-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 712c Verordnung zum Schutz der Moore 
 
-## vom 2. November 1999* (Stand 1. März 2012)
+## vom 2. November 1999* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_2_november_1999_stand_1_märz_2012-1] , auf Antrag des Justizdepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_2_november_1999_stand_1_januar_2013-1], auf Antrag des Justizdepartementes,
 
 beschliesst:
 
-[^vom_2_november_1999_stand_1_märz_2012-1]: SRL Nr. 709a
+[^vom_2_november_1999_stand_1_januar_2013-1]: SRL Nr. 709a
 
 ## I. Allgemeine Bestimmungen
 
@@ -34,19 +34,19 @@ beschliesst:
 
 ### § 2 Geschützte Gebiete <a id="art-2"></a>
 
-<sup>1</sup> Geschützt werden alle Moore, die von nationaler[^art_2-1] oder von regionaler[^art_2-2]  Bedeutung sind. Ebenfalls unter Schutz stehen die Flächen, die an solche Moore grenzen (Pufferzonen). Diese Moore und Pufferzonen sind in den Schutzplänen M1–M3, M5–M19 und 2
+<sup>1</sup> Geschützt werden alle Moore, die von nationaler[^art_2-1] oder von regionaler[^art_2-2] Bedeutung sind. Ebenfalls unter Schutz stehen die Flächen, die an solche Moore grenzen (Pufferzonen). Diese Moore und Pufferzonen sind in den Schutzplänen M1–M3, M5–M19 und 2
 
 M22 im Massstab 1:5000 vom 2. November 1999, im Schutzplan M21 im Massstab 1:2500 vom 30. April 2004, im Schutzplan M20 im Massstab 1:5000 vom 27. Januar 2012 sowie im Schutzplan M4 im Massstab 1:2000 vom 26. August 2008 eingezeichnet.[^art_2-3]
 
 <sup>2</sup> Die im Plan M20 mit «Alg» bezeichneten Flächen sind geschützte Amphibienlaichgebiete.
 
-<sup>3</sup> Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Gemeinden Ballwil, Entlebuch, Escholzmatt, Flühli, Hasle, Hohenrain, Marbach, Root und Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden, und in der Dienststelle Landwirtschaft und Wald[^art_2-4] zur Einsicht auf.[^art_2-5]
+<sup>3</sup> Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Gemeinden Ballwil, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Hohenrain, Root und Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden, und in der Dienststelle Landwirtschaft und Wald[^art_2-4] zur Einsicht auf.[^art_2-5]
 
 [^art_2-1]: Vgl. die eidgenössischen Verordnungen SR 451.32 und SR 451.33.
 [^art_2-2]: Die Inventare über die Moore von regionaler Bedeutung liegen auf den Kanzleien der betroffenen Gemeinden und bei der Dienststelle Landwirtschaft und Wald auf. 
 [^art_2-3]: Fassung gemäss Änderung vom 27. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 62). Ausgenommen ist das Grundstück Nr. 648, GB Root (Schutzplan M20), für welches die Änderung am 1. Dezember 2014 in Kraft tritt. 
 [^art_2-4]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 5, 11 und 16–18 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
-[^art_2-5]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_2-5]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
 
 ### § 3 Zoneneinteilung <a id="art-3"></a>
 
@@ -83,7 +83,7 @@ b. Terrain- und Bodenveränderungen vorzunehmen, namentlich 1. Torf und Lehm zu 
 - 3. zu entwässern oder andere Massnahmen zu treffen, die den Wasserhaushalt verändern,
 - 4. Böden zu pflügen oder anderweitig zu bearbeiten,
 - 5. Pflanzenbestände ganz oder teilweise zu roden oder anderweitig zum Absterben zu bringen,
-- 6. Stoffe oder Erzeugnisse im Sinn der Stoffverordnung vom 9. Juni 1986[^art_4-1]  auszubringen, soweit nicht eine leichte Düngung nach § 9 gestattet ist,
+- 6. Stoffe oder Erzeugnisse im Sinn der Stoffverordnung vom 9. Juni 1986[^art_4-1] auszubringen, soweit nicht eine leichte Düngung nach § 9 gestattet ist,
 - 7. Gartenbau zu betreiben.
 
 [^art_4-1]: SR 814.013
@@ -100,7 +100,7 @@ b. Terrain- und Bodenveränderungen vorzunehmen, namentlich 1. Torf und Lehm zu 
 
 <sup>5</sup> Wird die Pflege oder die Bewirtschaftung der geschützten Flächen vernachlässigt, kann der Kanton Ersatzmassnahmen treffen.
 
-<sup>6</sup> Die Grundeigentümerinnen und Grundeigentümer müssen die nach § 28 Absatz 3 des Gesetzes über den Natur- und Landschaftsschutz[^art_5-1]  erforderlichen Massnahmen dulden. 4
+<sup>6</sup> Die Grundeigentümerinnen und Grundeigentümer müssen die nach § 28 Absatz 3 des Gesetzes über den Natur- und Landschaftsschutz[^art_5-1] erforderlichen Massnahmen dulden. 4
 
 [^art_5-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -108,7 +108,7 @@ b. Terrain- und Bodenveränderungen vorzunehmen, namentlich 1. Torf und Lehm zu 
 
 #### § 6 Zone ohne Bewirtschaftung <a id="art-6"></a>
 
-<sup>1</sup> In der Zone ohne Bewirtschaftung sind alle Nutzungen land- und forstwirtschaftlicher Art, alle Erholungsaktivitäten unter Vorbehalt von Artikel 699 ZGB[^art_6-1]  und alle Sportaktivitäten und dergleichen verboten.
+<sup>1</sup> In der Zone ohne Bewirtschaftung sind alle Nutzungen land- und forstwirtschaftlicher Art, alle Erholungsaktivitäten unter Vorbehalt von Artikel 699 ZGB[^art_6-1] und alle Sportaktivitäten und dergleichen verboten.
 
 <sup>2</sup> In den Schutzzonen für Rauhfusshühner (in den Plänen schwarz umrandete Flächen) ist die Aneignung wildwachsender Beeren, Pilze und dergleichen im Sinn von Artikel 699 ZGB verboten.
 
@@ -194,7 +194,7 @@ Düngen In der Zone mit leichter Düngung kann alle zwei Jahre gut verrotteter M
 
 #### § 15 <a id="art-15"></a>
 
-Pflegebeiträge und Abgeltung von Mindererträgen Die Beiträge an die Aufwendungen für die Pflege und die Abgeltung von Mindererträgen aufgrund von Schutzmassnahmen nach dieser Verordnung richten sich nach den Bestimmungen des Gesetzes über den Natur- und Landschaftsschutz und dessen Verordnung[^art_15-1] .
+Pflegebeiträge und Abgeltung von Mindererträgen Die Beiträge an die Aufwendungen für die Pflege und die Abgeltung von Mindererträgen aufgrund von Schutzmassnahmen nach dieser Verordnung richten sich nach den Bestimmungen des Gesetzes über den Natur- und Landschaftsschutz und dessen Verordnung[^art_15-1].
 
 [^art_15-1]: SRL Nr. 710
 
@@ -234,7 +234,7 @@ Pflegebeiträge und Abgeltung von Mindererträgen Die Beiträge an die Aufwendun
 
 ### § 19 Wiederherstellung des ursprünglichen Zustandes <a id="art-19"></a>
 
-<sup>1</sup> Bauten, Anlagen und Bodenveränderungen nach § 4, die nach dem 1. Juni 1983 in Moorbiotopen von nationaler Bedeutung[^art_19-1]  erstellt oder vorgenommen wurden, müssen abgebrochen oder rückgängig gemacht werden, wenn sie den Schutzzielen widersprechen und nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz entsprechen, rechtskräftig bewilligt worden sind. 8
+<sup>1</sup> Bauten, Anlagen und Bodenveränderungen nach § 4, die nach dem 1. Juni 1983 in Moorbiotopen von nationaler Bedeutung[^art_19-1] erstellt oder vorgenommen wurden, müssen abgebrochen oder rückgängig gemacht werden, wenn sie den Schutzzielen widersprechen und nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz entsprechen, rechtskräftig bewilligt worden sind. 8
 
 <sup>2</sup> Der ursprüngliche Zustand ist wieder herzustellen.
 
