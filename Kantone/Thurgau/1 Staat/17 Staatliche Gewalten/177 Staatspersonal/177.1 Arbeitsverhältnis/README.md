@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [177.112](177.112%20Rechtsstellungsverordnung%20%28RSV%29.md) | Rechtsstellungsverordnung | RSV | 2006-01-01 | 2012-01-01 |
+| [177.112](177.112%20Rechtsstellungsverordnung%20%28RSV%29.md) | Rechtsstellungsverordnung | RSV | 2006-01-01 | 2013-01-01 |
