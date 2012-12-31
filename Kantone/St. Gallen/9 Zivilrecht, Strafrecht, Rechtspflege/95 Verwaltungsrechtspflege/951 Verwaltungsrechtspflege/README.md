@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [951.1](951.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRP%29.md) | Gesetz über die Verwaltungsrechtspflege | VRP | 2005-01-01 | 2012-09-01 |
+| [951.1](951.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRP%29.md) | Gesetz über die Verwaltungsrechtspflege | VRP | 2005-01-01 | 2013-01-01 |
