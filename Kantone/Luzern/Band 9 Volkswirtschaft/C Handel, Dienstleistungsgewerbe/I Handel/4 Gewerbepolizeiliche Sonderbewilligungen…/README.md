@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [956](956%20Gewerbepolizeiverordnung%20%28GPV%29.md) | Gewerbepolizeiverordnung | GPV | 2005-04-01 | 2010-01-01 |
+| [956](956%20Gewerbepolizeiverordnung%20%28GPV%29.md) | Gewerbepolizeiverordnung | GPV | 2005-04-01 | 2013-01-01 ([LU 2012-94](https://srl.lu.ch/api/de/change_documents/file_dictionaries/266/pdf_file)) |
 | [958a](958a%20Verordnung%20%C3%BCber%20das%20Sammeln%20von%20Gaben%20und%20den%20Verkauf%20von%20Abzeichen%20%28Sammelverordnung%29.md) | Verordnung über das Sammeln von Gaben und den Verkauf von Abzeichen | Sammelverordnung | 2004-07-01 | 2010-01-01 |
