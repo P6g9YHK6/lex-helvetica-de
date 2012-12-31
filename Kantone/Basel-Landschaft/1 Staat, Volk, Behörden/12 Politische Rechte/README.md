@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [120](120%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28GpR%29.md) | Gesetz über die politischen Rechte | GpR | 2006-08-01 | 2011-01-01 |
+| [120](120%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28GpR%29.md) | Gesetz über die politischen Rechte | GpR | 2006-08-01 | 2013-01-01 |
 | [120.11](120.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28Vo%20GpR%29.md) | Verordnung zum Gesetz über die politischen Rechte | Vo GpR | 2006-08-01 | 2009-09-01 |
