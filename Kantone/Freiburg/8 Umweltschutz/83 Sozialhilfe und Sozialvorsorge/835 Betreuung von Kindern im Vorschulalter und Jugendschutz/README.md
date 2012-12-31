@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [835.1](835.1%20Gesetz%20%C3%BCber%20die%20familienerg%C3%A4nzenden%20Tagesbetreuungseinrichtungen%20%28FBG%29.md) | Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen | FBG | 1997-01-01 | 2013-01-01 ([FR 2012_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3433/pdf_file)) |
-| [835.11](835.11%20Reglement%20%C3%BCber%20die%20familienerg%C3%A4nzenden%20Tagesbetreuungseinrichtungen%20%28FBR%29.md) | Reglement über die familienergänzenden Tagesbetreuungseinrichtungen | FBR | 1997-01-01 | 2012-01-01 ([FR 2011_090](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3191/pdf_file)) |
+| [835.11](835.11%20Reglement%20%C3%BCber%20die%20familienerg%C3%A4nzenden%20Tagesbetreuungseinrichtungen%20%28FBR%29.md) | Reglement über die familienergänzenden Tagesbetreuungseinrichtungen | FBR | 1997-01-01 | 2013-01-01 ([FR 2012_094](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3531/pdf_file)) |
 | [835.5](835.5%20Jugendgesetz.md) | Jugendgesetz | JuG | 2007-01-01 | 2013-01-01 ([FR 2012_052](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3437/pdf_file)) |
 | [835.51](835.51%20Jugendreglement%20%28JuR%29.md) | Jugendreglement | JuR | 2009-04-01 | 2011-10-01 ([FR 2011_090](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3191/pdf_file)) |
