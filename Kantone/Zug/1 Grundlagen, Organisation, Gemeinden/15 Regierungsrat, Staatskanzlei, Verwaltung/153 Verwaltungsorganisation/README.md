@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [153.715](153.715%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Direktion%20des%20Innern%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Direktionssekretariat |  | 2004-02-13 | 2012-01-01 ([ZG 31/89](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/789/pdf_file)) |
 | [153.716](153.716%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Direktion%20des%20Innern%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Befugnissen der Direktion des Innern im Bereich des Denkmalschutzes und der Archäologie an das Amt für Denkmalpflege und Archäologie |  | 2008-07-01 | 2012-01-01 ([ZG 31/96](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/796/pdf_file)) |
 | [153.717](153.717%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Direktion%20des%20Innern%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich der individuellen Kostenübernahmegarantien |  | 2011-08-01 | 2011-08-01 ([ZG 31/63](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/764/pdf_file)) |
+| [153.718](153.718%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Entscheidungsbefugnis%20der%20Direktion%20des%20Innern%20%C3%BCber%20Antr%C3%A4ge%E2%80%A6.md) | Verfügung über die Delegation der Entscheidungsbefugnis der Direktion des Innern über Anträge zur Sperrung von Personenangaben aus dem Grundbuch im Internet und zum Vollzug der Sperrung an das Grundbuch- und Vermessungsamt |  | 2013-01-01 | 2013-01-01 ([ZG 2013/003](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1931/pdf_file)) |
 | [153.721](153.721%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20in%20der%20Direktion%20f%C3%BCr%20Bildung%20und%20Kultur.md) | Verfügung über die Delegation von Entscheidbefugnissen in der Direktion für Bildung und Kultur |  | 2007-03-01 | 2012-07-01 ([ZG 31/139](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/690/pdf_file)) |
 | [153.731](153.731%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Volkswirtschaftsdirektion%20an%20das%20Amt%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Amt für Wirtschaft und Arbeit |  | 2005-01-01 | 2010-05-01 ([ZG 30/114](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/583/pdf_file)) |
 | [153.732](153.732%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Befugnis%20f%C3%BCr%20verfahrensleitende%20Verf%C3%BCgungen%E2%80%A6.md) | Verfügung über die Delegation der Befugnis für verfahrensleitende Verfügungen der Volkswirtschaftsdirektion in Verwaltungs- und Beschwerdeverfahren |  | 2005-09-26 | 2005-09-26 ([ZG 28/127](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/132/pdf_file)) |
