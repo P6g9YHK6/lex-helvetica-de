@@ -4,7 +4,7 @@ nr: "750"
 title: "Gebäudeversicherungsgesetz"
 short: "GVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/750"
-version_date: "2008-08-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "1976-06-29"
 in_force_since: "2002-01-01"
@@ -13,53 +13,57 @@ source_format: "pdf"
 
 # Nr. 750 Gebäudeversicherungsgesetz 
 
-## vom 29. Juni 1976* (Stand 1. August 2008)
+## vom 29. Juni 1976* (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1976[^vom_29_juni_1976_stand_1_august_2008-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1976[^vom_29_juni_1976_stand_1_januar_2013-1],
 
 beschliesst:
 
-[^vom_29_juni_1976_stand_1_august_2008-1]: GR 1976 239
+[^vom_29_juni_1976_stand_1_januar_2013-1]: GR 1976 239
 
 ## I. Rechtsstellung und Organisation
 
 ### § 1 Rechtsstellung <a id="art-1"></a>
 
-<sup>1</sup> Die Gebäudeversicherung des Kantons Luzern ist eine vermögensfähige Anstalt des kantonalen öffentlichen Rechts mit Sitz in Luzern.
+<sup>1</sup> Die Gebäudeversicherung Luzern ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit mit Sitz in Luzern.[^art_1-1]
 
 <sup>2</sup> Die Gebäudeversicherung führt eine eigene, von der Staatsverwaltung unabhängige Rechnung.
 
 <sup>3</sup> Für Verbindlichkeiten der Gebäudeversicherung haftet nur deren Vermögen. Eine Haftung des Kantons besteht nicht.
 
+[^art_1-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
 ### § 2 Kantonsrat[^art_2-1] <a id="art-2"></a>
 
-<sup>1</sup> Die Gebäudeversicherung steht unter der Oberaufsicht des Kantonsrates[^art_2-2] .
+<sup>1</sup> Die Gebäudeversicherung steht unter der Oberaufsicht des Kantonsrates[^art_2-2].
 
-<sup>2</sup> Dieser genehmigt den Geschäftsbericht.[^art_2-3] 2
+<sup>2</sup> ...[^art_2-3] 2
 
 [^art_2-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 [^art_2-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
-[^art_2-3]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 292).
+[^art_2-3]: Aufgehoben durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### § 3 Regierungsrat <a id="art-3"></a>
 
 <sup>1</sup> Der Regierungsrat beaufsichtigt die Gebäudeversicherung.
 
-<sup>2</sup> Es stehen ihm namentlich folgende Aufgaben und Befugnisse zu: a. Er erlässt die Ausführungsbestimmungen zu diesem Gesetz. b. Er wählt die Mitglieder der Verwaltungskommission und die Revisionsstelle.[^art_3-1]
+<sup>2</sup> Es stehen ihm namentlich folgende Aufgaben und Befugnisse zu: a. Er erlässt die Ausführungsbestimmungen zu diesem Gesetz. b. Er wählt die Mitglieder der Verwaltungskommission und die Revisionsstelle.[^art_3-1] c. Er genehmigt den Geschäftsbericht[^art_3-2].
 
 [^art_3-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 292).
+[^art_3-2]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### § 4 Verwaltungskommission <a id="art-4"></a>
 
 <sup>1</sup> Die Verwaltungskommission besteht aus fünf bis sieben Mitgliedern.
 
-<sup>2</sup> Mitglied und Vorsitzender ist von Amtes wegen das Mitglied des Regierungsrates, dessen Departement die Gebäudeversicherung zugeteilt ist.
+<sup>2</sup> Der Verwaltungskommission gehört von Amtes wegen das Mitglied des Regierungsrates an, dessen Departement die Gebäudeversicherung zugeteilt ist.[^art_4-1]
 
-<sup>3</sup> Die Verwaltungskommission hat als Aufsichtsorgan der Gebäudeversicherung folgende Aufgaben und Befugnisse: a. Sie überwacht die Geschäftsführung der Direktion und lässt sich über den Geschäftsgang regelmässig Bericht erstatten. b. Sie erlässt allgemeine Dienstvorschriften. c. Sie verabschiedet gestützt auf den Bericht der Revisionsstelle die Jahresrechnung sowie zuhanden des Regierungsrates und des Kantonsrates den jährlichen Geschäftsbericht.[^art_4-1] d. Sie besorgt die weitern Geschäfte, welche dieses Gesetz und andere Erlasse ihr zuweisen.
+<sup>3</sup> Die Verwaltungskommission hat als Aufsichtsorgan der Gebäudeversicherung folgende Aufgaben und Befugnisse: a. Sie überwacht die Geschäftsführung der Direktion und lässt sich über den Geschäftsgang regelmässig Bericht erstatten. b. Sie erlässt allgemeine Dienstvorschriften. c. Sie verabschiedet gestützt auf den Bericht der Revisionsstelle die Jahresrechnung sowie zuhanden des Regierungsrates den jährlichen Geschäftsbericht.[^art_4-2] d. Sie besorgt die weitern Geschäfte, welche dieses Gesetz und andere Erlasse ihr zuweisen.
 
-[^art_4-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 292).
+[^art_4-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^art_4-2]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### § 5 Direktion <a id="art-5"></a>
 
@@ -71,9 +75,10 @@ beschliesst:
 
 <sup>1</sup> Die Revisionsstelle kann aus einer oder mehreren Personen oder aus einer juristischen Person bestehen.
 
-<sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung den gesetzlichen Anforderungen entsprechen, und erstattet der Verwaltungskommission zuhanden des Regierungsrates und des Kantonsrates schriftlich Bericht. 3
+<sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung den gesetzlichen Anforderungen entsprechen, und erstattet der Verwaltungskommission zuhanden des Regierungsrates schriftlich Bericht.[^art_6-2] 3
 
 [^art_6-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 292).
+[^art_6-2]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### § 7 <a id="art-7"></a>
 
@@ -81,7 +86,7 @@ Mitwirkung staatlicher Institutionen und der Gemeinden Der Regierungsrat ist erm
 
 ### § 8 Verwaltungsrechtspflege <a id="art-8"></a>
 
-<sup>1</sup> Gegen Entscheide der Direktion ist unter Vorbehalt von Absatz 2 die Verwaltungsbeschwerde an die Verwaltungskommission und gegen deren Entscheide die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Verwaltungsrechtspflegegesetz[^art_8-1]  nicht ausschliesst.
+<sup>1</sup> Gegen Entscheide der Direktion ist unter Vorbehalt von Absatz 2 die Verwaltungsbeschwerde an die Verwaltungskommission und gegen deren Entscheide die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Verwaltungsrechtspflegegesetz[^art_8-1] nicht ausschliesst.
 
 <sup>2</sup> Gegen Entscheide, welche die Versicherungswerte, die Prämien und die Ermittlung von Schäden betreffen, ist die Einsprache und gegen den Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. In diesen Beschwerdefällen steht dem Verwaltungsgericht auch die Ermessenskontrolle zu.
 
@@ -311,7 +316,7 @@ Parteirechte im Strafverfahren Die Gebäudeversicherung ist berechtigt, sich am 
 
 <sup>2</sup> Die Gebäudeversicherung kann Teilzahlungen im Rahmen des Baufortschritts leisten.
 
-<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Artikel 822 ZGB[^art_41-1]  bleiben gewahrt.
+<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Artikel 822 ZGB[^art_41-1] bleiben gewahrt.
 
 [^art_41-1]: SR 210
 
@@ -333,36 +338,15 @@ Ablehnungsgründe Die Gebäudeversicherung kann ein Entschädigungsbegehren ganz
 
 <sup>2</sup> Die auf Grund des bisherigen Gesetzes rechtskräftigen Versicherungswerte gelten bis zu einer Neuschätzung weiter.
 
-### § 45 <a id="art-45"></a>
+### § 45[^art_45-1] <a id="art-45"></a>
 
-Umbenennungen In den geltenden Erlassen, namentlich im:
+Umbenennungen In den geltenden Erlassen, namentlich in den SRL-Nummern 25, 25a, 28b, 29a, 37a, 38b, 371, 703, 740a, 742a, 746, 914 und 981, werden die Bezeichnungen «kantonale Gebäudeversicherung» und «Gebäudeversicherung des Kantons Luzern», nicht aber «Gebäudeversicherung», durch die Bezeichnung «Gebäudeversicherung Luzern» ersetzt.
 
-- Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom
-- 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911[^art_45-1] ;
-- Gesetz über den Feuerschutz vom 5. November 1957[^art_45-2] ;
-- Baugesetz für die Einwohnergemeinde Luzern vom 13. Dezember 1966[^art_45-3] ;
-- Baugesetz des Kantons Luzern vom 15. September 1970[^art_45-4] ;
-- Strassengesetz vom 15. September 1964[^art_45-5] ;
-
-werden die nachstehenden Bezeichnungen wie folgt ersetzt:
-
-| bisher | neu |
-|---|---|
-| Brandversicherungsanstalt kantonale Brandversicherungsanstalt | Gebäudeversicherung Gebäudeversicherung |
-| Aufsichtskommission | Verwaltungskommission |
-| Verwaltung | Direktion |
-
-[^art_45-1]: SRL Nr. 200
-[^art_45-2]: SRL Nr. 740
-[^art_45-3]: SRL Nr. 737
-[^art_45-4]: SRL Nr. 735
-[^art_45-5]: SRL Nr. 755
+[^art_45-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### § 46 <a id="art-46"></a>
 
-Aufhebung bisherigen Rechts Durch dieses Gesetz werden aufgehoben: a. das Gesetz über die Brandversicherungsanstalt vom 17. Juli 1922[^art_46-1] ; b. das Gesetz über die Versicherung der Elementarschäden an Gebäuden vom 9. Oktober 1956[^art_46-2] ; 12
-
-c. § 88 des Organisationsgesetzes des Kantons Luzern vom 8. März 1899[^art_46-3] . 13
+Aufhebung bisherigen Rechts Durch dieses Gesetz werden aufgehoben: a. das Gesetz über die Brandversicherungsanstalt vom 17. Juli 1922[^art_46-1]; b. das Gesetz über die Versicherung der Elementarschäden an Gebäuden vom 9. Oktober 1956[^art_46-2]; c. § 88 des Organisationsgesetzes des Kantons Luzern vom 8. März 1899[^art_46-3]. 12
 
 [^art_46-1]: G X 368. Änderungen: G XI 487, G XVIII 193 und G XVIII 298.
 [^art_46-2]: G XV 152. Änderungen: G XVII 289 und G XVIII 193.
