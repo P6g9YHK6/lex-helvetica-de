@@ -4,7 +4,7 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -524,11 +524,10 @@ b. an der Urne, sofern die Gemeindeordnung keine Wahl in der Gemeindeversammlung
 
 - 1. Fürsorgebehörde (Mitglieder),
 - 2. Gesundheitsbehörde (Mitglieder),
-- 3. Gemeindeammänner und Betreibungsbeamte, c. durch die Gemeindeversammlung, sofern die Gemeindeordnung keine Urnenwahl vorsieht:
-- 1. Vormundschaftsbehörde (Mitglieder),
-- 2. übrige Kommissionen mit selbstständigen Verwaltungsbefugnissen (Mitglieder),
-- 3. Wahlbüro (Mitglieder),
-- 4.<sup>25</sup> die von den Stimmberechtigten zu wählenden Mitglieder der Organe eines Zweckverbandes, vorbehältlich abweichender Bestimmungen des Zweckverbandes.
+- 3. Gemeindeammänner und Betreibungsbeamte, c. durch die Gemeindeversammlung, sofern die Gemeindeordnung keine Urnenwahl vorsieht:<sup>29</sup>
+- 1. übrige Kommissionen mit selbstständigen Verwaltungsbefugnissen (Mitglieder),
+- 2. Wahlbüro (Mitglieder),
+- 3.<sup>25</sup> die von den Stimmberechtigten zu wählenden Mitglieder der Organe eines Zweckverbandes, vorbehältlich abweichender Bestimmungen des Zweckverbandes.
 
 <sup>2</sup> Für folgende Organe kann die Gemeindeordnung die Wahl oder Ernennung durch die Gemeindevorsteherschaft vorsehen:
 
@@ -2014,3 +2013,5 @@ g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .[^c_das_gesetz_betre
 <sup>27</sup> Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 
 <sup>28</sup> Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+
+<sup>29</sup> Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
