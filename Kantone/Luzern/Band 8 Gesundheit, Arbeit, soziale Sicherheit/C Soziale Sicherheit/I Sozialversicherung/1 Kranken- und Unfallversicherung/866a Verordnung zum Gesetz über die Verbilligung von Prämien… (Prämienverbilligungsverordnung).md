@@ -4,7 +4,7 @@ nr: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/866a"
-version_date: "2012-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "1995-12-12"
 in_force_since: "2002-06-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 866a Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) 
 
-## vom 12. Dezember 1995* (Stand 1. Januar 2012)
+## vom 12. Dezember 1995* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absatz 2 und 20 Absatz 2 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^vom_12_dezember_1995_stand_1_januar_2012-1],[^vom_12_dezember_1995_stand_1_januar_2012-2] auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absatz 2 und 20 Absatz 2 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^vom_12_dezember_1995_stand_1_januar_2013-1],[^vom_12_dezember_1995_stand_1_januar_2013-2] auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_1995_stand_1_januar_2012-1]: SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_dezember_1995_stand_1_januar_2012-2]: Fassung des Ingresses gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 381). 
+[^vom_12_dezember_1995_stand_1_januar_2013-1]: SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_dezember_1995_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 381). 
 
 ## I. Allgemeine Bestimmung
 
@@ -62,18 +62,14 @@ Leistungen bei mehreren Ansprüchen Prämienverbilligungen gemäss § 2a sind vo
 
 ### § 3[^art_3-1] Anrechenbare Prämien <a id="art-3"></a>
 
-<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken:
+<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: 3
 
-|  | 3 |
-|---|---|
-| a. Prämienregion 1: Erwachsene junge Erwachsene Kinder | 3948.– 3516.– 924.– |
-| b. Prämienregion 2: Erwachsene junge Erwachsene Kinder | 3684.– 3276.– 876.– |
-| c. Prämienregion 3: Erwachsene junge Erwachsene Kinder | 3516.– 3120.– 828.–[^art_3-2] |
+a. Prämienregion 1: Erwachsene 3972.– junge Erwachsene 3552.– Kinder 900.– b. Prämienregion 2: Erwachsene 3696.– junge Erwachsene 3324.– Kinder 828.– c. Prämienregion 3: Erwachsene 3540.– junge Erwachsene 3156.– Kinder 792.–[^art_3-2]
 
 <sup>2</sup> Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die obligatorische Krankenpflegeversicherung.
 
 [^art_3-1]: Fassung gemäss Änderung vom 17. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 382).
-[^art_3-2]: Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 420).
+[^art_3-2]: Fassung gemäss Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 423).
 
 ### § 4 Letzte rechtskräftige Steuerveranlagung[^art_4-1] <a id="art-4"></a>
 
@@ -98,7 +94,7 @@ Leistungen bei mehreren Ansprüchen Prämienverbilligungen gemäss § 2a sind vo
 
 ### § 6[^art_6-1] Bezüger von Sozialhilfe <a id="art-6"></a>
 
-<sup>1</sup> Obligatorisch Versicherte haben insoweit Anspruch auf die volle Vergütung der Richtprämien nach § 3 Absatz 1 dieser Verordnung, als sie wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1, 29 Absatz 1 und 61 Absatz 1 des Sozialhilfegesetzes vom 24. Oktober 1989 [^art_6-2] oder Mutterschaftsbeihilfe gemäss § 54 des Sozialhilfegesetzes beziehen.[^art_6-3]
+<sup>1</sup> Obligatorisch Versicherte haben insoweit Anspruch auf die volle Vergütung der Richtprämien nach § 3 Absatz 1 dieser Verordnung, als sie wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1, 29 Absatz 1 und 61 Absatz 1 des Sozialhilfegesetzes vom 24. Oktober 1989[^art_6-2] oder Mutterschaftsbeihilfe gemäss § 54 des Sozialhilfegesetzes beziehen.[^art_6-3]
 
 <sup>2</sup> Die zuständige Sozialbehörde meldet der Ausgleichskasse Beginn und Ende der wirtschaftlichen Sozialhilfe bzw. der Mutterschaftsbeihilfe. Gleichzeitig beantragt sie die Drittauszahlung im Sinn von § 16 Absatz 1a des Prämienverbilligungsgesetzes.
 
@@ -112,11 +108,11 @@ Leistungen bei mehreren Ansprüchen Prämienverbilligungen gemäss § 2a sind vo
 
 ### § 6a[^art_6a-1] Obligatorisch Versicherte mit Familienangehörigen in EG-Staaten <a id="art-6a"></a>
 
-<sup>1</sup> Schweizer Staatsangehörige und Angehörige eines EG-Staates, welche die Voraussetzungen von § 5 des Prämienverbilligungsgesetzes erfüllen, können mit einem Zusatzblatt zur ordentlichen Anmeldung für sich und ihre in einem EG-Staat wohnhaften, nicht erwerbstätigen Familienangehörigen, die beim gleichen Krankenversicherer obligatorisch versichert sind, einen Gesamtanspruch auf Prämienverbilligung nach Artikel 65a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^art_6a-2]  (KVG) geltend machen. Das Verfahren richtet sich nach § 12 des Prämienverbilligungsgesetzes.
+<sup>1</sup> Schweizer Staatsangehörige und Angehörige eines EG-Staates, welche die Voraussetzungen von § 5 des Prämienverbilligungsgesetzes erfüllen, können mit einem Zusatzblatt zur ordentlichen Anmeldung für sich und ihre in einem EG-Staat wohnhaften, nicht erwerbstätigen Familienangehörigen, die beim gleichen Krankenversicherer obligatorisch versichert sind, einen Gesamtanspruch auf Prämienverbilligung nach Artikel 65a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^art_6a-2] (KVG) geltend machen. Das Verfahren richtet sich nach § 12 des Prämienverbilligungsgesetzes.
 
 <sup>2</sup> Der Gesamtanspruch wird unter Vorbehalt der folgenden Bestimmungen nach den allgemeinen Vorschriften des Prämienverbilligungsgesetzes berechnet. Fehlen kantonale Vorschriften, sind die Regeln der Prämienverbilligung nach Artikel 66a KVG als subsidiäres Recht anwendbar.
 
-<sup>3</sup> Die vom Bund festgelegten Durchschnittsprämien der EG-Staaten gelten als Richtprämien für Personen, die in EG-Staaten wohnen. Ausländische Einkommen und Vermögen werden aufgrund der Regeln der Prämienverbilligung nach Artikel 66a KVG angerechnet. Vermögen, das nicht belegt wird, kann aufgrund des Kapitalertrags in sinngemässer Anwendung von Artikel 28 Absatz 2 der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947[^art_6a-3]  festgelegt werden. 5
+<sup>3</sup> Die vom Bund festgelegten Durchschnittsprämien der EG-Staaten gelten als Richtprämien für Personen, die in EG-Staaten wohnen. Ausländische Einkommen und Vermögen werden aufgrund der Regeln der Prämienverbilligung nach Artikel 66a KVG angerechnet. Vermögen, das nicht belegt wird, kann aufgrund des Kapitalertrags in sinngemässer Anwendung von Artikel 28 Absatz 2 der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947[^art_6a-3] festgelegt werden. 5
 
 <sup>4</sup> Der Gesamtanspruch wird in der Regel dem zuständigen Krankenversicherer in der Schweiz ausbezahlt. Ausnahmsweise kann die Auszahlung an die in der Schweiz wohnhafte Person oder an berechtigte Dritte in der Schweiz erfolgen, wenn die zweckmässige Verwendung der Mittel gewährleistet ist.
 
@@ -153,7 +149,7 @@ Ausschluss der Auszahlung Liegt der gesamte Anspruch auf Prämienverbilligung un
 
 ### § 7a[^art_7a-1] <a id="art-7a"></a>
 
-Meldung an die Dienststelle Steuern des Kantons[^art_7a-2] Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 [^art_7a-3] meldet die Ausgleichskasse der Dienststelle Steuern des Kantons[^art_7a-4]  diejenigen Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
+Meldung an die Dienststelle Steuern des Kantons[^art_7a-2] Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990[^art_7a-3] meldet die Ausgleichskasse der Dienststelle Steuern des Kantons[^art_7a-4] diejenigen Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
 
 [^art_7a-1]: Eingefügt durch Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
 [^art_7a-2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 
