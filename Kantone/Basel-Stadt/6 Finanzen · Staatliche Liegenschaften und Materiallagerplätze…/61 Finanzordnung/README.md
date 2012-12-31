@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [610.100](610.100%20Gesetz%20%C3%BCber%20den%20kantonalen%20Finanzhaushalt%20%28Finanzhaushaltgesetz%29.md) | Gesetz über den kantonalen Finanzhaushalt | Finanzhaushaltgesetz | 2003-11-02 | 2012-04-01 |
 | [610.110](610.110%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20kantonalen%20Finanzhaushalt%20%28Finanzhaushaltverordnung%29.md) | Verordnung zum Gesetz über den kantonalen Finanzhaushalt | Finanzhaushaltverordnung | 2004-08-08 | 2012-04-01 |
+| [610.150](610.150%20Verordnung%20%C3%BCber%20das%20zentrale%20Forderungsinkasso%20%28Inkassoverordnung%2C%20InkaV%29.md) | Verordnung über das zentrale Forderungsinkasso | Inkassoverordnung, InkaV | 2013-01-01 | 2013-01-01 |
 | [610.200](610.200%20Finanz-%20und%20Verwaltungskontrollgesetz%20%28FVKG%29.md) | Finanz- und Verwaltungskontrollgesetz | FVKG | 2005-02-27 | 2012-04-01 |
 | [610.500](610.500%20Subventionsgesetz%20%28StBG%29.md) | Subventionsgesetz | StBG | 1998-01-01 | 1998-01-01 |
