@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.600](172.600%20Verwaltungsverfahrensgesetz%20%28VerwVG%29.md) | Verwaltungsverfahrensgesetz | VerwVG | 2003-04-27 | 2012-08-01 |
+| [172.600](172.600%20Verwaltungsverfahrensgesetz%20%28VerwVG%29.md) | Verwaltungsverfahrensgesetz | VerwVG | 2003-04-27 | 2013-01-01 |
