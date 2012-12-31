@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [141.1](141.1%20Gesetz%20%C3%BCber%20das%20Walliser%20B%C3%BCrgerrecht.md) | Gesetz über das Walliser Bürgerrecht |  | 1995-05-01 | 2013-01-01 |
 | [141.100](141.100%20Reglement%20betreffend%20den%20Vollzug%20des%20Gesetzes%20%C3%BCber%20das%20Walliser%20B%C3%BCrgerrecht.md) | Reglement betreffend den Vollzug des Gesetzes über das Walliser Bürgerrecht |  | 1995-05-01 | 2008-01-01 |
 | [142.1](142.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder%20%28EGAuG%29.md) | Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer | EGAuG | 2013-01-01 | 2013-01-01 |
+| [142.100](142.100%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder%20%28VEGAuG%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer | VEGAuG | 2013-01-01 | 2013-01-01 |
 | [142.102](142.102%20Verordnung%20%C3%BCber%20die%20Integration%20der%20Ausl%C3%A4nder%20und%20die%20Bek%C3%A4mpfung%20des%20Rassismus.md) | Verordnung über die Integration der Ausländer und die Bekämpfung des Rassismus |  | 2005-01-01 | 2005-01-01 |
 | [142.104](142.104%20Reglement%20%C3%BCber%20die%20Festsetzung%20der%20fremdenpolizeilichen%20Geb%C3%BChren%20und%20den%20Verteilungsmodus%E2%80%A6.md) | Reglement über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus zwischen Kanton und Gemeinden |  | 2003-01-01 | 2011-01-24 |
 | [142.250](142.250%20Beschluss%20%C3%BCber%20die%20beratende%20Kommission%20f%C3%BCr%20H%C3%A4rtef%C3%A4lle%20im%20Ausl%C3%A4nderbereich.md) | Beschluss über die beratende Kommission für Härtefälle im Ausländerbereich |  | 2010-12-24 | 2010-12-24 |
