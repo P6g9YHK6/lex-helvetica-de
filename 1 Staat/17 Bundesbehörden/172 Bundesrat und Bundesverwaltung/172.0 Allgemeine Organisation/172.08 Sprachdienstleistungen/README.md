@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.081](172.081%20Verordnung%20%C3%BCber%20das%20%C3%9Cbersetzungswesen%20in%20der%20allgemeinen%20Bundesverwaltung.md) | Verordnung vom 19. Juni 1995 über das Übersetzungswesen in der allgemeinen Bundesverwaltung |  | 1995-07-01 | 2010-07-01 ([AS 2010 2653](https://fedlex.data.admin.ch/eli/oc/2010/355)) |
+| [172.081](172.081%20Verordnung%20%C3%BCber%20die%20Sprachdienste%20der%20Bundesverwaltung%20%28Sprachdiensteverordnung%2C%20SpDV%29.md) | Verordnung vom 14. November 2012 über die Sprachdienste der Bundesverwaltung (Sprachdiensteverordnung, SpDV) | SpDV | 2013-01-01 | 2013-01-01 ([AS 2012 6457](https://fedlex.data.admin.ch/eli/oc/2012/771)) |
