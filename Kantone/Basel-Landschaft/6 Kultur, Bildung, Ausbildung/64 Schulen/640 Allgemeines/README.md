@@ -22,6 +22,6 @@
 | [640.51](640.51%20Verordnung%20%C3%BCber%20die%20spezielle%20F%C3%B6rderung%20von%20sportbegabten%20Jugendlichen.md) | Verordnung über die spezielle Förderung von sportbegabten Jugendlichen |  | 2004-08-01 | 2008-11-01 |
 | [640.61](640.61%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20die%20Br%C3%BCckenangebote.md) | Verordnung über die Aufnahme in die Brückenangebote |  | 2006-02-25 | 2006-02-25 |
 | [640.65](640.65%20Verordnung%20%C3%BCber%20die%20BerufsWegBereitung%20%28BWB%29.md) | Verordnung über die BerufsWegBereitung | BWB | 2011-05-01 | 2011-05-01 |
-| [640.71](640.71%20Verordnung%20f%C3%BCr%20die%20Sonderschulung%20%28Verordnung%20Sonderp%C3%A4dagogik%2C%20Vo%20SoP%C3%A4%29.md) | Verordnung für die Sonderschulung | Verordnung Sonderpädagogik, Vo SoPä | 2005-01-01 | 2012-08-01 |
+| [640.71](640.71%20Verordnung%20f%C3%BCr%20die%20Sonderschulung%20%28Verordnung%20Sonderp%C3%A4dagogik%2C%20Vo%20SoP%C3%A4%29.md) | Verordnung für die Sonderschulung | Verordnung Sonderpädagogik, Vo SoPä | 2005-01-01 | 2013-01-01 |
 | [640.81](640.81%20Verordnung%20%C3%BCber%20den%20F%C3%B6rderunterricht%20in%20Sprachentwicklung%20und%20Kommunikation.md) | Verordnung über den Förderunterricht in Sprachentwicklung und Kommunikation |  | 2004-08-01 | 2012-01-01 |
 | [640.91](640.91%20Verordnung%20%C3%BCber%20die%20Fachkommission%20Schulbauplanung.md) | Verordnung über die Fachkommission Schulbauplanung |  | 2006-12-05 | 2006-12-05 |
