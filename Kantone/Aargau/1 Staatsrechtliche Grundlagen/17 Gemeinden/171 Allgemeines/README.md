@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [171.100](171.100%20Gesetz%20%C3%BCber%20die%20Einwohnergemeinden%20%28Gemeindegesetz%29.md) | Gesetz über die Einwohnergemeinden | Gemeindegesetz | 2006-01-01 | 2012-05-01 |
+| [171.100](171.100%20Gesetz%20%C3%BCber%20die%20Einwohnergemeinden%20%28Gemeindegesetz%29.md) | Gesetz über die Einwohnergemeinden | Gemeindegesetz | 2006-01-01 | 2013-01-01 ([AG 2013/7-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/529/pdf_file)) |
 | [171.150](171.150%20Verwaltungsvereinbarung%20%C3%BCber%20die%20interkantonalen%20Gemeindeverb%C3%A4nde%20zwischen%20den%20Kantonen%20Aargau%E2%80%A6.md) | Verwaltungsvereinbarung über die interkantonalen Gemeindeverbände zwischen den Kantonen Aargau und Luzern |  | 1984-11-01 | 1984-11-01 |
 | [171.200](171.200%20Gesetz%20%C3%BCber%20die%20Ortsb%C3%BCrgergemeinden%20%28Ortsb%C3%BCrgergemeindegesetz%2C%20OBGG%29.md) | Gesetz über die Ortsbürgergemeinden | Ortsbürgergemeindegesetz, OBGG | 1999-03-01 | 1999-03-01 ([AG 2013/7-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/529/pdf_file)) |
 | [171.251](171.251%20Verordnung%20%C3%BCber%20die%20Forstreservefonds%20der%20Ortsb%C3%BCrgergemeinden%E2%80%A6%20%28Forstreserveverordnung%29.md) | Verordnung über die Forstreservefonds der Ortsbürgergemeinden, der Korporationen und der Gerechtigkeiten | Forstreserveverordnung | 1982-01-01 | 1982-01-01 |
