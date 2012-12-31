@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VIII D/5/1](VIII%20D-5-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Familienzulagen.md) | Einführungsgesetz zum Bundesgesetz über Familienzulagen |  | 2004-01-01 | 2012-01-01 |
-| [VIII D/5/2](VIII%20D-5-2%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Familienzulagen%20%28VVO%20EG%20FamZG%29.md) | Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über Familienzulagen | VVO EG FamZG | 2004-01-01 | 2009-01-01 |
+| [VIII D/5/2](VIII%20D-5-2%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Familienzulagen%20%28VVO%20EG%20FamZG%29.md) | Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über Familienzulagen | VVO EG FamZG | 2004-01-01 | 2013-01-01 ([GL XII/5 Nr. 17](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/18/pdf_file)) |
 | [VIII D/5/3](VIII%20D-5-3%20Beschluss%20%C3%BCber%20die%20H%C3%B6he%20der%20Kinderzulage%20f%C3%BCr%20Arbeitnehmer.md) | Beschluss über die Höhe der Kinderzulage für Arbeitnehmer |  | 2004-01-01 | 2008-01-01 |
