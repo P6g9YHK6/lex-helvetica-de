@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [241](241%20Bundesgesetz%20gegen%20den%20unlauteren%20Wettbewerb%20%28UWG%29.md) | Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG) | UWG | 1988-03-01 | 2012-07-01 ([AS 2011 4909](https://fedlex.data.admin.ch/eli/oc/2011/703)) |
+| [241](241%20Bundesgesetz%20gegen%20den%20unlauteren%20Wettbewerb%20%28UWG%29.md) | Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG) | UWG | 1988-03-01 | 2013-01-01 ([AS 2012 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)) |
 | [241.3](241.3%20Verordnung%20%C3%BCber%20das%20Klagerecht%20des%20Bundes%20im%20Rahmen%20des%20Bundesgesetzes%20gegen%20den%20unlauteren%E2%80%A6.md) | Verordnung vom 12. Oktober 2011 über das Klagerecht des Bundes im Rahmen des Bundesgesetzes gegen den unlauteren Wettbewerb |  | 2012-04-01 | 2012-04-01 ([AS 2011 4913](https://fedlex.data.admin.ch/eli/oc/2011/704)) |
