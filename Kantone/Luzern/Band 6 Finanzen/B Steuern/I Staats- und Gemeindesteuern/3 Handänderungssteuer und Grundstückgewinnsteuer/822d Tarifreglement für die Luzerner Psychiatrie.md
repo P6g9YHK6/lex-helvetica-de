@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11690"
-version_date: "2012-01-01"
+version_date: "2013-01-01"
 type: "Reglement"
 in_force_since: "2008-02-01"
 source_format: "pdf"
@@ -11,16 +11,16 @@ source_format: "pdf"
 
 # Nr. 822d Tarifreglement für die Luzerner Psychiatrie 
 
-## vom 18. Januar 2008* (Stand 1. Januar 2012)
+## vom 18. Januar 2008* (Stand 1. Januar 2013)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_januar_2012-1],[^vom_18_januar_2008_stand_1_januar_2012-2]
+gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_januar_2013-1],[^vom_18_januar_2008_stand_1_januar_2013-2]
 
 beschliesst:
 
-[^vom_18_januar_2008_stand_1_januar_2012-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_18_januar_2008_stand_1_januar_2012-2]: Fassung des Ingresses gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408). 
+[^vom_18_januar_2008_stand_1_januar_2013-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_18_januar_2008_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -52,9 +52,9 @@ Versicherungsdeckung und Kostengutsprache
 
 <sup>1</sup> Jeder Patient und jede Patientin hat bei Klinikeintritt beziehungsweise beim Beginn der ambulanten Behandlung einen aktuellen Versicherungsausweis und einen gültigen persönlichen Ausweis mitzubringen. Als persönlicher Ausweis gilt die Identitätskarte, der Ausländerausweis oder die Aufenthaltsbewilligung.
 
-<sup>2</sup> Die Verwaltung der Luzerner Psychiatrie (im Folgenden Verwaltung genannt) meldet den Klinikeintritt beziehungsweise den Beginn der ambulanten Behandlung und die Behandlungsklasse umgehend dem Versicherer gemäss dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^art_4-1] .
+<sup>2</sup> Die Verwaltung der Luzerner Psychiatrie (im Folgenden Verwaltung genannt) meldet den Klinikeintritt beziehungsweise den Beginn der ambulanten Behandlung und die Behandlungsklasse umgehend dem Versicherer gemäss dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^art_4-1].
 
-<sup>3</sup> Patientinnen und Patienten, für die ein anderer Kostenträger, wie zum Beispiel ein Versicherer gemäss dem Bundesgesetz über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG) vom 2. April 1908 [^art_4-2] , aufkommen muss, haben rechtzeitig vor dem Klinikeintritt beziehungsweise vor Beginn der ambulanten Behandlung eine entsprechende schriftliche Kostengutsprache einzuholen. Sie ist so bald als möglich, spätestens beim Klinikeintritt beziehungsweise beim Beginn der ambulanten Behandlung, der Verwaltung einzureichen.
+<sup>3</sup> Patientinnen und Patienten, für die ein anderer Kostenträger, wie zum Beispiel ein Versicherer gemäss dem Bundesgesetz über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG) vom 2. April 1908[^art_4-2], aufkommen muss, haben rechtzeitig vor dem Klinikeintritt beziehungsweise vor Beginn der ambulanten Behandlung eine entsprechende schriftliche Kostengutsprache einzuholen. Sie ist so bald als möglich, spätestens beim Klinikeintritt beziehungsweise beim Beginn der ambulanten Behandlung, der Verwaltung einzureichen.
 
 <sup>3</sup> <sup>SR 832.10</sup>
 
@@ -62,8 +62,8 @@ Versicherungsdeckung und Kostengutsprache
 
 <sup>4</sup> Vorbehalten bleiben besondere vertragliche Vereinbarungen mit Versicherern, behördliche Einweisungen und Notfälle.
 
-[^art_4-1]: Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14 und 15.  
-[^art_4-2]: Wird der grundversicherte Patient oder die grundversicherte Patientin auf eigenes Begehren auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in Rechnung gestellt.  
+[^art_4-1]: Bei einer spezialisierten psychiatrischen Langzeitbehandlung wird dem Patienten oder der Patientin der Tarif gemäss Absatz 1 abzüglich der von den Versicherern und der vom zuständigen Kanton bezahlten Beiträge in Rechnung gestellt. 8 
+[^art_4-2]: Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.  
 
 ### § 5 <a id="art-5"></a>
 
@@ -133,7 +133,7 @@ In Härtefällen kann die Direktion auf begründetes Gesuch hin Zahlungserleicht
 
 #### § 13 <a id="art-13"></a>
 
-<sup>2</sup> Rechtskräftige Verfügungen sind gestützt auf § 207 Absatz 2 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_13-1]  vollstreckbaren gerichtlichen Urteilen gleichgestellt.
+<sup>2</sup> Rechtskräftige Verfügungen sind gestützt auf § 207 Absatz 2 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_13-1] vollstreckbaren gerichtlichen Urteilen gleichgestellt.
 
 [^art_13-1]: SRL Nr. 40
 
@@ -143,21 +143,11 @@ In Härtefällen kann die Direktion auf begründetes Gesuch hin Zahlungserleicht
 
 #### § 14 <a id="art-14"></a>
 
-Tagespauschalen
-
-<sup>1</sup> Für Selbstzahler und Selbstzahlerinnen der allgemeinen Abteilung gelten folgende Tagespauschalen: a. Wohnsitz in der Schweiz Akutpsychiatrie Fr.   660.– spezialisierte psychiatrische Langzeitbehandlung Fr.   520.– Übergangsheim Berghof Fr.   290.– Kinder- und Jugendpsychiatrie (ohne Schulgeld) Fr.   820.– b. Wohnsitz im Ausland Akutpsychiatrie Fr.   860.– spezialisierte psychiatrische Langzeitbehandlung Fr.   680.– Übergangsheim Berghof Fr.   380.– Kinder- und Jugendpsychiatrie (ohne Schulgeld) Fr. 1070.–[^art_14-1]
-
-<sup>2</sup> Mit den Tagespauschalen gemäss Absatz 1 sind die Kosten für Verpflegung und Unterkunft, Krankenpflege, ärztliche Behandlung sowie diagnostische und therapeutische Leistungen abgegolten.
-
-<sup>3</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
-
-[^art_14-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408 und G 2012 12). 
+6
 
 #### § 15 <a id="art-15"></a>
 
-6
-
-b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen, d. Schulkosten.
+<sup>1</sup> Zu den Tagespauschalen gemäss § 14 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen, d. Schulkosten.
 
 <sup>2</sup> Die zusätzlichen Kosten werden von der Direktion im Einzelfall festgelegt.
 
@@ -200,8 +190,6 @@ Anwendbare Taxen
 8
 
 ### § 21 <a id="art-21"></a>
-
-Zusätzliche Kosten
 
 <sup>1</sup> Zu den Tagespauschalen gemäss § 20 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen.
 
@@ -255,24 +243,25 @@ Festlegung der Kosten im Einzelfall
 
 Leistungen des Drop-in
 
-<sup>1</sup> Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 44.–. Darin eingeschlossen sind die Medikamente.
+<sup>1</sup> Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 88.–. Darin eingeschlossen sind die Medikamente.[^art_26-2]
 
 <sup>2</sup> Für die methadongestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 26.–. Darin eingeschlossen sind die Medikamente.
 
 [^art_26-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408 und G 2012 12). 
+[^art_26-2]: Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 404).
 
 #### § 27[^art_27-1] <a id="art-27"></a>
 
-10
+Leistungen der Tageskliniken 10
 
-[^art_27-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408).
+[^art_27-1]: Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 404).
+
+#### § 27a[^art_27a-1] <a id="art-27a"></a>
+
+Leistungen der gemeindeintegrierten Akutpsychiatrie Für Leistungen der gemeindeintegrierten Akutpsychiatrie (GiA) gilt eine Tagespauschale von Fr. 578.–.
+
+[^art_27a-1]: Eingefügt durch Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 404).
 
 ## V. Schlussbestimmungen
 
 ### § 28 <a id="art-28"></a>
-
-Inkrafttreten Das Reglement tritt am 1. Februar 2008 in Kraft. Es ist zu veröffentlichen.
-
-St. Urban, 18. Januar 2008
-
-Im Namen des Spitalrates der Luzerner Psychiatrie Der Präsident: Walter Bachmann Der Sekretär: Thomas Lemp

@@ -3,7 +3,7 @@ canton: "LU"
 nr: "771a"
 title: "Reglement über die Wasserversorgung in St. Urban"
 link: "https://www.lexfind.ch/fe/de/tol/11823"
-version_date: "2012-07-01"
+version_date: "2013-01-01"
 type: "Reglement"
 in_force_since: "2012-07-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 771a Reglement über die Wasserversorgung in St. Urban 
 
-## vom 15. Juni 2012* (Stand 1. Juli 2012)
+## vom 15. Juni 2012* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 53 Absatz 3 des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003[^vom_15_juni_2012_stand_1_juli_2012-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf § 53 Absatz 3 des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003[^vom_15_juni_2012_stand_1_januar_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_15_juni_2012_stand_1_juli_2012-1]: SRL Nr. 770
+[^vom_15_juni_2012_stand_1_januar_2013-1]: SRL Nr. 770
 
 ## I. Allgemeine Bestimmungen
 
@@ -41,21 +41,19 @@ Zweck und Inhalt
 
 Pflicht zum Wasserbezug Wasserbezügerinnen und -bezüger gemäss § 2 sind verpflichtet, das Trinkwasser von der Wasserversorgungsanlage St. Urban zu beziehen. Keine Bezugspflicht besteht bei Bauten und Anlagen, die bereits an eine andere Wasserversorgungsanlage angeschlossen sind oder für die Wasser aus eigener Quelle bezogen wird.
 
-### (WNVG) und dieses Reglements.
-
-#### § 4 <a id="art-4"></a>
+### § 4 <a id="art-4"></a>
 
 Zuständigkeiten
 
 <sup>1</sup> Der Kanton ist Eigentümer der Wasserversorgungsanlage St. Urban.
 
-<sup>2</sup> Die Luzerner Psychiatrie (im Folgenden Betreiberin genannt) betreibt die Wasserversorgungsanlage St. Urban im Auftrag des Kantons im Rahmen des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003[^art_4-1] Die Betreiberin ist ermächtigt, die zur Erfüllung ihrer Aufgaben notwendigen hoheitlichen Befugnisse auszuüben.
+<sup>2</sup> Die Luzerner Psychiatrie (im Folgenden Betreiberin genannt) betreibt die Wasserversorgungsanlage St. Urban im Auftrag des Kantons im Rahmen des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003[^art_4-1] (WNVG) und dieses Reglements. Die Betreiberin ist ermächtigt, die zur Erfüllung ihrer Aufgaben notwendigen hoheitlichen Befugnisse auszuüben.
 
 <sup>3</sup> Das Gesundheits- und Sozialdepartement übt die Aufsicht über die Wasserversorgungsanlage St. Urban aus, soweit nicht eine andere Instanz zuständig ist.
 
 [^art_4-1]: SRL Nr. 770. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-#### § 5 <a id="art-5"></a>
+### § 5 <a id="art-5"></a>
 
 Gesetzliches Pfandrecht Für Forderungen aus den Wasserbezugsverhältnissen und für die Kosten der Wiederherstellung des rechtmässigen Zustands besteht nach § 50 WNVG ein gesetzliches Pfandrecht.
 
@@ -83,7 +81,7 @@ Versorgungspflicht
 
 <sup>1</sup> Die Betreiberin gibt dauernd Trink-, Brauch- und Löschwasser unter genügendem Druck, in ausreichender Menge und in einwandfreier Qualität ab. Das Trinkwasser hat den Anforderungen der Lebensmittelgesetzgebung zu genügen.
 
-<sup>2</sup> Der Betriebsdruck hat so hoch zu sein, dass das gesamte Versorgungsgebiet der Wasserversorgungsanlage St. Urban für den häuslichen Gebrauch bedient werden kann und der Brandschutz durch Hydrantenanlagen nach den Bedingungen der kantonalen Gebäudeversicherung gewährleistet ist. Davon ausgenommen sind Liegenschaften, die direkt an eine Quellwasserleitung angeschlossen sind und damit ausserhalb des Drucksystems der Wasserversorgungsanlage St. Urban liegen.
+<sup>2</sup> Der Betriebsdruck hat so hoch zu sein, dass das gesamte Versorgungsgebiet der Wasserversorgungsanlage St. Urban für den häuslichen Gebrauch bedient werden kann und der Brandschutz durch Hydrantenanlagen nach den Bedingungen der Gebäudeversicherung Luzern[^art_8-1] gewährleistet ist. Davon ausgenommen sind Liegenschaften, die direkt an eine Quellwasserleitung angeschlossen sind und damit ausserhalb des Drucksystems der Wasserversorgungsanlage St. Urban liegen.
 
 <sup>3</sup> Die Betreiberin kann von der Versorgung absehen, wenn die Abgabe grösserer Mengen Wasser Mehrkosten verursacht, die der Wasserbezüger oder die Wasserbezügerin nicht übernimmt.
 
@@ -91,11 +89,13 @@ Versorgungspflicht
 
 <sup>5</sup> Die Betreiberin ist nicht verpflichtet, besonderen Komfortanforderungen, wie Härte, Temperatur und konstantem Druck des Wassers, Rechnung zu tragen.
 
+[^art_8-1]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde in den §§ 8 und 20 die Bezeichnung «kantonale Gebäudeversicherung» durch «Gebäudeversicherung Luzern» ersetzt. 
+
 ### § 9 <a id="art-9"></a>
 
 Versorgungsumfang 4
 
-b. bei bestehenden Bauten und Anlagen mit einer qualitativ oder quantitativ ungenügenden Eigenversorgung, c. bei neuen standortgebundenen Bauten und Anlagen, wenn ein öffentliches Interesse dafür besteht. Die dadurch entstehenden Kosten trägt der Wasserbezüger oder die Wasserbezügerin.
+<sup>2</sup> Soweit dies mit verhältnismässigem Aufwand möglich ist, kann die Betreiberin die Wasserversorgung ausserhalb der Bauzonen vorsehen a. in geschlossenen Siedlungsgebieten, b. bei bestehenden Bauten und Anlagen mit einer qualitativ oder quantitativ ungenügenden Eigenversorgung, c. bei neuen standortgebundenen Bauten und Anlagen, wenn ein öffentliches Interesse dafür besteht. Die dadurch entstehenden Kosten trägt der Wasserbezüger oder die Wasserbezügerin.
 
 ### § 10 <a id="art-10"></a>
 
@@ -112,6 +112,10 @@ Rechtsnatur Das Verhältnis der Betreiberin zu den Wasserbezügerinnen und -bez�
 #### § 12 <a id="art-12"></a>
 
 Bewilligungspflicht
+
+<sup>3</sup> Wird gleichzeitig ein Baubewilligungsverfahren durchgeführt, sind die beiden Verfahren zu koordinieren.
+
+<sup>4</sup> Die Bewilligung kann mit Bedingungen und Auflagen versehen werden.
 
 ### Wasserabonnement
 
@@ -145,6 +149,8 @@ Bei einer Handänderung geht das Wasserabonnement auf den Zeitpunkt des Nutzen- 
 
 6
 
+<sup>3</sup> Der bisherige Wasserbezüger oder die bisherige Wasserbezügerin trägt die Kosten für die Abtrennung des Hausanschlusses.
+
 ## V. Wasserversorgungsanlagen
 
 ### 1. Allgemeines
@@ -171,6 +177,10 @@ b. Öffentliche Leitungen und Sonderbauwerke
 
 Erstellung, Unterhalt und Erneuerung 7
 
+<sup>2</sup> Die öffentlichen Leitungen sind gemäss dem kommunalen Erschliessungsrichtplan zu erstellen.
+
+<sup>3</sup> Die öffentlichen Leitungen sind so nahe an die erschlossenen Grundstücke heranzuführen, dass der Hydrantenlöschschutz gemäss den Vorschriften der Gebäudeversicherung Luzern gewährleistet ist.
+
 <sup>4</sup> Grundeigentümerinnen und -eigentümer haben das Durchleitungsrecht für die Hauptleitungen und die Kabel einzuräumen. Diese bleiben Eigentum des Kantons.
 
 <sup>5</sup> Grundeigentümerinnen und -eigentümer sind verpflichtet, das Anbringen und Versetzen von Hydranten, Absperrschiebern und Hinweistafeln zu dulden. Diese Anlagen sind stets zugänglich und frei zu halten. Allfällige daraus entstehende Schäden werden durch die Betreiberin behoben. Hydranten, Absperrschieber und Hinweistafeln bleiben Eigentum des Kantons.
@@ -195,9 +205,11 @@ Einbau, Unterhalt und Ersatz
 
 <sup>1</sup> Die Abgabe des Wassers und die Rechnungsstellung erfolgen nach dem Verbrauch, der durch einen Wasserzähler festgestellt wird. Die Wasserzähler werden durch einen von der Betreiberin beauftragen konzessionierten Sanitärinstallateur eingebaut, unterhalten und ersetzt. Die Wasserzähler bleiben Eigentum des Kantons.
 
-<sup>2</sup> Nebenzähler können für die Messung von Wasser eingebaut werden, welches nicht in die Schmutzwasserkanalisation eingeleitet wird (Ställe, Gärtnereien) oder dessen Verwendung Abwasser erzeugt, das besonders behandelt werden muss. Nebenzähler werden den Wasserbezügerinnen und -bezügern gesondert in Rechnung gestellt.
+<sup>2</sup> Nebenzähler können für die Messung von Wasser eingebaut werden, welches nicht in die Schmutzwasserkanalisation eingeleitet wird (Ställe, Gärtnereien) oder dessen Ver- 8
 
-<sup>3</sup> Der Wasserzähler ist frostsicher einzubauen. Vor und hinter dem Wasserzähler sind Absperrarmaturen anzubringen. 8
+wendung Abwasser erzeugt, das besonders behandelt werden muss. Nebenzähler werden den Wasserbezügerinnen und -bezügern gesondert in Rechnung gestellt.
+
+<sup>3</sup> Der Wasserzähler ist frostsicher einzubauen. Vor und hinter dem Wasserzähler sind Absperrarmaturen anzubringen.
 
 #### § 23 <a id="art-23"></a>
 
@@ -223,19 +235,15 @@ Revision und Störungen
 
 a. Allgemeines
 
-#### § 25 <a id="art-25"></a>
-
-Bestandteile privater Wasserversorgungsanlagen
-
-<sup>1</sup> Die privaten Wasserversorgungsanlagen umfassen die Hausanschlussleitungen und die Hausinstallationen.
-
-<sup>2</sup> Die Hausanschlussleitung umfasst die Zuleitung ab der öffentlichen Leitung inklusive Absperrschieber bis und mit Wasserzähler im Gebäudeinnern. Die Betreiberin bestimmt den Ort der Abzweigung von der Versorgungsleitung sowie die Lage der Absperrschieber.
-
-<sup>3</sup> Zu den Hausinstallationen zählen alle Leitungen und Einrichtungen im Gebäudeinnern nach dem Wasserzähler.
-
 #### 9
 
+##### § 25 <a id="art-25"></a>
+
+#### Erstellung, Unterhalt und Erneuerung
+
 ##### § 26 <a id="art-26"></a>
+
+<sup>1</sup> Die Wasserbezügerinnen und -bezüger tragen die Kosten für die Erstellung, den Unterhalt und die Erneuerung der privaten Wasserversorgungsanlagen.
 
 <sup>2</sup> Hausanschlussleitungen, Absperrschieber und Wasserzähler dürfen nur durch Mitarbeitende der Betreiberin oder von ihr beauftragte Dritte erstellt, unterhalten und erneuert werden.
 
@@ -293,19 +301,16 @@ Anschluss- und Brandschutzgebühren
 
 ### Baubeiträge
 
-### verlangen.
-
-### 7 .
-
 #### § 32 <a id="art-32"></a>
 
 <sup>1</sup> Die Betreiberin kann zusätzlich zu den Anschlussgebühren Beiträge im Sinn der §§ 109 ff. des Planungs- und Baugesetzes von bis zu 100 Prozent der Gesamtkosten erheben.
 
-<sup>2</sup> Bei Gebäuden, die im Hydrantenbereich (100 m) liegen, kann die Betreiberin Beiträge an die Kosten der Neuerstellung und Erweiterung von Hydranten im Sinn von § 97 des Gesetzes über den Feuerschutz vom 5. November 1957[^art_32-1]
+<sup>2</sup> Bei Gebäuden, die im Hydrantenbereich (100 m) liegen, kann die Betreiberin Beiträge an die Kosten der Neuerstellung und Erweiterung von Hydranten im Sinn von § 97 des Gesetzes über den Feuerschutz vom 5. November 1957[^art_32-1] verlangen.
 
-<sup>3</sup> Die Aufteilung der Kosten erfolgt nach dem Perimeterverfahren gemäss der Verordnung über die Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 1969
+<sup>3</sup> Die Aufteilung der Kosten erfolgt nach dem Perimeterverfahren gemäss der Verordnung über die Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 1969[^art_32-2].
 
 [^art_32-1]: SRL Nr. 740
+[^art_32-2]: SRL Nr. 732
 
 ### Wasserzins
 
@@ -347,11 +352,9 @@ Fälligkeit
 
 ## VII. Rechtsschutz
 
-### und gegen
+### § 38 <a id="art-38"></a>
 
-#### § 38 <a id="art-38"></a>
-
-<sup>1</sup> Gegen Entscheide der Betreiberin betreffend Gebühren und Beiträge ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_38-1] Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig.
+<sup>1</sup> Gegen Entscheide der Betreiberin betreffend Gebühren und Beiträge ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_38-1] und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig.
 
 <sup>2</sup> Im Übrigen kann gegen alle in Anwendung dieses Reglementes erlassenen Entscheide Verwaltungsgerichtsbeschwerde erhoben werden.
 
