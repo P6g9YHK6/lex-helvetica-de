@@ -4,66 +4,42 @@ nr: "151"
 title: "Verordnung über die Gemeinden im Kanton Luzern"
 short: "GV"
 link: "https://srl.lu.ch/app/de/texts_of_law/151"
-version_date: "2010-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2009-02-13"
 in_force_since: "2009-03-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 151 Verordnung über die Gemeinden im Kanton Luzern 
+# Verordnung über die Gemeinden im Kanton Luzern
 
-## vom 13. Februar 2009* (Stand 1. Januar 2010)
+(GV)
+
+vom 13.02.2009 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 3 Absatz 4 des Gemeindegesetzes vom 4. Mai 2004[^vom_13_februar_2009_stand_1_januar_2010-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf § 3 Absatz 4 des Gemeindegesetzes vom 4. Mai 2004[^preamble-1],
+
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_13_februar_2009_stand_1_januar_2010-1]: SRL Nr. 150
+[^preamble-1]: SRL Nr. [150](https://srl.lu.ch/data/150/de)
 
-## I.[^i_2-1]
+## § 1 <a id="art-1"></a>
 
-Im Kanton Luzern bestehen folgende Gemeinden: 2
+<sup>1</sup> Im Kanton Luzern bestehen folgende Gemeinden: Adligenswil, Alberswil, Aesch, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Doppleschwand, Ebersecken, Ebikon, Egolzwil, Eich, Emmen, Entlebuch, Ermensee, Eschenbach, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Gisikon, Greppen, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Knutwil, Kriens, Luthern, Luzern, Malters, Mauensee, Meggen, Meierskappel, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Rain, Reiden, Rickenbach, Roggliswil, Römerswil, Romoos, Root, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sempach, Sursee, Triengen, Udligenswil, Ufhusen, Vitznau, Wauwil, Weggis, Werthenstein, Wikon, Willisau, Wolhusen, Zell.
 
-| Adligenswil | Greppen | Pfeffikon |
-|---|---|---|
-| Alberswil | Grossdietwil | Rain |
-| Aesch | Grosswangen | Reiden |
-| Altbüron | Hasle | Rickenbach |
-| Altishofen | Hergiswil | Roggliswil |
-| Altwis | Hildisrieden | Römerswil |
-| Ballwil | Hitzkirch | Romoos |
-| Beromünster | Hochdorf | Root |
-| Buchrain | Hohenrain | Rothenburg |
-| Büron | Honau | Ruswil |
-| Buttisholz | Horw | Schenkon |
-| Dagmersellen | Inwil | Schlierbach |
-| Dierikon | Knutwil | Schongau |
-| Doppleschwand | Kriens | Schötz |
-| Ebersecken | Luthern | Schüpfheim |
-| Ebikon | Luzern | Schwarzenberg |
-| Egolzwil | Malters | Sempach |
-| Eich | Marbach | Sursee |
-| Emmen | Mauensee | Triengen |
-| Entlebuch | Meggen | Udligenswil |
-| Ermensee | Meierskappel | Ufhusen |
-| Eschenbach | Menznau | Vitznau |
-| Escholzmatt | Nebikon | Wauwil |
-| Ettiswil | Neudorf | Weggis |
-| Fischbach | Neuenkirch | Werthenstein |
-| Flühli | Nottwil | Wikon |
-| Gettnau | Oberkirch | Willisau |
-| Geuensee | Ohmstal | Wolhusen |
-| Gisikon | Pfaffnau | Zell |
+## § 2 <a id="art-2"></a>
 
-[^i_2-1]: Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
+<sup>1</sup> Die Verordnung tritt am 1. März 2009 in Kraft. Sie ist zu veröffentlichen.
 
-## II.
+G 2009 53
 
-Die Verordnung tritt am 1. März 2009 in Kraft. Sie ist zu veröffentlichen.
+## Änderungstabelle - nach Beschlussdatum
 
-Luzern, 13. Februar 2009
-
-Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 13.02.2009 | 01.03.2009 | Erlass | Erstfassung | G 2009 53 |
+| 04.12.2012 | 01.01.2013 | § 1 | geändert | G 2012 349 |
