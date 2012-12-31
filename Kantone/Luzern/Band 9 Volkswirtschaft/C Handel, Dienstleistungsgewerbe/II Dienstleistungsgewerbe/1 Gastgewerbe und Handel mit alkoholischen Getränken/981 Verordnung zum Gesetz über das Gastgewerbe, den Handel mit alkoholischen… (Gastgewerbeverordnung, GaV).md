@@ -2,9 +2,9 @@
 canton: "LU"
 nr: "981"
 title: "Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
-short: "Gastgewerbeverordnung"
+short: "Gastgewerbeverordnung, GaV"
 link: "https://srl.lu.ch/app/de/texts_of_law/981"
-version_date: "2010-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "1998-01-30"
 in_force_since: "2004-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 981 Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) 
 
-## vom 30. Januar 1998* (Stand 1. Januar 2010)
+## vom 30. Januar 1998* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 des Gastgewerbegesetzes vom 15. September 1997[^vom_30_januar_1998_stand_1_januar_2010-1] , auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf § 36 des Gastgewerbegesetzes vom 15. September 1997[^vom_30_januar_1998_stand_1_januar_2013-1], auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_30_januar_1998_stand_1_januar_2010-1]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_30_januar_1998_stand_1_januar_2013-1]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Zuständigkeit
 
@@ -39,9 +39,9 @@ Luzerner Polizei[^art_1-1] Die Luzerner Polizei ist Bewilligungsinstanz im Sinn 
 
 höchstens 18 Mitgliedern. Die Mitglieder der Kommission amten als Prüfungsexpertinnen und -experten.
 
-<sup>2</sup> Das Justiz- und Sicherheitsdepartement[^art_2-1]  kann bei Bedarf für einzelne Prüfungstage Ersatzexpertinnen und -experten ernennen.
+<sup>2</sup> Das Justiz- und Sicherheitsdepartement[^art_2-1] kann bei Bedarf für einzelne Prüfungstage Ersatzexpertinnen und -experten ernennen.
 
-<sup>3</sup> Für die Mitglieder der Prüfungskommission gelten sinngemäss die Ausstandsgründe des § 14 des Gesetzes über die Verwaltungsrechtspflege[^art_2-2] .
+<sup>3</sup> Für die Mitglieder der Prüfungskommission gelten sinngemäss die Ausstandsgründe des § 14 des Gesetzes über die Verwaltungsrechtspflege[^art_2-2].
 
 [^art_2-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden die Bezeichnungen «Volkswirtschaftsdepartement» bzw. «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
 [^art_2-2]: SRL Nr. 40
@@ -112,7 +112,7 @@ Bekanntgabe der Prüfungsergebnisse Den Kandidatinnen und Kandidaten wird das Be
 
 <sup>1</sup> Der Nachweis ausreichender Kenntnisse gilt als erbracht durch a. Ausweise oder Zeugnisse anderer Kantone, wenn diese aufgrund einer Prüfung ausgestellt wurden und alle Bereiche des öffentlichen Rechts gemäss § 10 Absatz 1 des Gesetzes geprüft wurden, 4
 
-b. vom Justiz- und Sicherheitsdepartement[^art_9-1]  anerkannte Ausweise oder Zeugnisse gastgewerblicher Fachschulen.
+b. vom Justiz- und Sicherheitsdepartement[^art_9-1] anerkannte Ausweise oder Zeugnisse gastgewerblicher Fachschulen.
 
 <sup>2</sup> In nicht geprüften Bereichen des öffentlichen Rechts gemäss § 10 Absatz 1 des Gesetzes ist für die Anerkennung der Ausweise oder Zeugnisse eine Ergänzungsprüfung zu bestehen.
 
@@ -176,7 +176,7 @@ Vorbehalt für bestehende Betriebe Für bewilligungspflichtige Umbauten und Erwe
 
 ### § 18 <a id="art-18"></a>
 
-Rechtsverweis Für die räumlich-technischen Voraussetzungen gelten im übrigen die Bestimmungen des kantonalen Planungs- und Baugesetzes[^art_18-1] . 6
+Rechtsverweis Für die räumlich-technischen Voraussetzungen gelten im übrigen die Bestimmungen des kantonalen Planungs- und Baugesetzes[^art_18-1]. 6
 
 [^art_18-1]: SRL Nr. 735
 
@@ -246,18 +246,19 @@ c. soweit notwendig der Nachweis der gastgewerblichen Kenntnisse gemäss § 11 A
 
 ### § 27 Vernehmlassungen <a id="art-27"></a>
 
-<sup>1</sup> Gesuche um Erteilung einer Bewilligung für Einzelanlässe gemäss § 6 Absatz 1e des Gesetzes werden in der Regel der zuständigen Gemeinde und der Gebäudeversicherung des Kantons Luzern zur Stellungnahme unterbreitet.[^art_27-1]
+<sup>1</sup> Gesuche um Erteilung einer Bewilligung für Einzelanlässe gemäss § 6 Absatz 1e des Gesetzes werden in der Regel der zuständigen Gemeinde und der Gebäudeversicherung Luzern[^art_27-1] zur Stellungnahme unterbreitet.[^art_27-2]
 
 <sup>2</sup> Gesuche um Erteilung einer Bewilligung für Neu- und Umbauten gastgewerblicher Betriebe werden in der Regel dem kantonalen Lebensmittelinspektorat zur Stellungnahme unterbreitet.
 
-<sup>3</sup> Gesuche um Bewilligung einer dauernden Ausnahme von der Schliessungszeit gemäss § 25 Absatz 1 des Gesetzes sind der Gemeinde zur Vernehmlassung zu unterbreiten.[^art_27-2]
+<sup>3</sup> Gesuche um Bewilligung einer dauernden Ausnahme von der Schliessungszeit gemäss § 25 Absatz 1 des Gesetzes sind der Gemeinde zur Vernehmlassung zu unterbreiten.[^art_27-3]
 
-[^art_27-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_27-1]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt. 
 [^art_27-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_27-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-## VII. Testkäufe[^vii_testkäufe14-1]
+## VII. Testkäufe[^vii_testkäufe15-1]
 
-[^vii_testkäufe14-1]: Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
+[^vii_testkäufe15-1]: Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
 
 ### § 27a[^art_27a-1] Vorbereitung und Durchführung von Testkäufen <a id="art-27a"></a>
 
@@ -275,7 +276,7 @@ Amtsdauer der bisherigen Wirteprüfungskommission Die nach bisherigem Recht gew�
 
 ### § 29 <a id="art-29"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Wirtschaftsgesetz vom 30. Dezember 1974[^art_29-1] , b. Reglement über die Wirteprüfungen vom 28. Dezember 1981[^art_29-2] , c. Verordnung zum Gesetz über das Tanzen und die Fasnacht vom 26. Mai 1987[^art_29-3] .
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Wirtschaftsgesetz vom 30. Dezember 1974[^art_29-1], b. Reglement über die Wirteprüfungen vom 28. Dezember 1981[^art_29-2], c. Verordnung zum Gesetz über das Tanzen und die Fasnacht vom 26. Mai 1987[^art_29-3].
 
 [^art_29-1]: VXIII 973 (SRL Nr. 981)
 [^art_29-2]: G 1982 12 (SRL Nr. 982)
