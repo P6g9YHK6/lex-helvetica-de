@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.31](410.31%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Vereinigung%20von%20Schulgemeinden%20und%20Politischen%20Gemeinden.md) | Verordnung des Regierungsrates über die Vereinigung von Schulgemeinden und Politischen Gemeinden |  | 2006-01-01 | 2006-01-01 |
+| [410.31](410.31%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Vereinigung%20von%20Schulgemeinden%20und%20Politischen%20Gemeinden.md) | Verordnung des Regierungsrates über die Vereinigung von Schulgemeinden und Politischen Gemeinden |  | 2006-01-01 | 2013-01-01 |
