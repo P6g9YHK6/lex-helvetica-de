@@ -3,46 +3,44 @@ canton: "LU"
 nr: "290a"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 link: "https://srl.lu.ch/app/de/texts_of_law/290a"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2003-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 290a Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs 
+# Nr. 290a Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs 
 
-## vom 17. Dezember 2010 * (Stand 1. Januar 2011)
+## vom 17. Dezember 2010* (Stand 1. Januar 2013)
 
 Das Obergericht des Kantons Luzern,
 
-gestützt auf die §§ 10 und 16 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^vom_17_dezember_2010_stand_1_januar_2011-1] ,
+gestützt auf die §§ 10 und 16 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^vom_17_dezember_2010_stand_1_januar_2013-1],
 
 beschliesst:
 
-[^vom_17_dezember_2010_stand_1_januar_2011-1]: SRL Nr. 290. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_17_dezember_2010_stand_1_januar_2013-1]: SRL Nr. 290. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Konkursämter
 
 ### 1. Organisationsform
 
-#### § 1 <a id="art-1"></a>
+#### § 1[^art_1-1] <a id="art-1"></a>
 
 2
 
+[^art_1-1]: Fassung gemäss Änderung vom 28. August 2012, in Kraft seit dem 1. Januar 2013 (G 2012 229).
+
 ### 2. Konkursämter im Sportelsystem
 
-#### .
+#### § 2 <a id="art-2"></a>
 
-##### § 2 <a id="art-2"></a>
-
-Gebührenbezug Die Konkursbeamtinnen und -beamten führen das Konkursamt auf eigene Rechnung. Sie beziehen die Gebühren gemäss Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^art_2-1]
+Gebührenbezug Die Konkursbeamtinnen und -beamten führen das Konkursamt auf eigene Rechnung. Sie beziehen die Gebühren gemäss Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^art_2-1].
 
 [^art_2-1]: SR 281.35. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-#### ausgerichtet.
-
-##### § 3 <a id="art-3"></a>
+#### § 3 <a id="art-3"></a>
 
 Zulagen
 
@@ -50,13 +48,13 @@ Zulagen
 
 <sup>2</sup> Die ausserordentlichen Gebühren nach Artikel 1 Absatz 2 GebV SchKG sowie die Gebühren für anspruchsvolle Verfahren nach Artikel 47 GebV SchKG sowie die Auslagen sind nicht zulagenberechtigt.
 
-<sup>3</sup> Es werden keine Sozialzulagen gemäss § 37 Personalgesetz[^art_3-1]
+<sup>3</sup> Es werden keine Sozialzulagen gemäss § 37 Personalgesetz[^art_3-1] ausgerichtet.
 
 <sup>4</sup> Beim Nachweis einer nicht angemessenen Jahresentschädigung kann das Obergericht im Einzelfall eine Erhöhung der Zulage gemäss Absatz 1 bewilligen.
 
 [^art_3-1]: SRL Nr. 51
 
-##### § 4 <a id="art-4"></a>
+#### § 4 <a id="art-4"></a>
 
 Abrechnung Die Abrechnung der zulagenberechtigten Gebühren ist von der unteren kantonalen Aufsichtsbehörde über Schuldbetreibung und Konkurs zu kontrollieren. Die Auszahlung erfolgt über ein staatlich geführtes Konkursamt.
 
@@ -80,12 +78,10 @@ dauer verursacht, aber erst nach deren Ablauf bekannt und angemeldet werden (Nac
 
 ## IV. Schlussbestimmungen
 
-### wird aufgehoben.
+### § 7 <a id="art-7"></a>
 
-#### § 7 <a id="art-7"></a>
-
-Aufhebung eines Erlasses Die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 11. November 1996[^art_7-1]
+Aufhebung eines Erlasses Die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 11. November 1996[^art_7-1] wird aufgehoben.
 
 [^art_7-1]: G 1996 343 (SRL Nr. 290a)
 
-#### § 8 <a id="art-8"></a>
+### § 8 <a id="art-8"></a>
