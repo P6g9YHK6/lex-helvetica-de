@@ -3,7 +3,7 @@ canton: "LU"
 nr: "503"
 title: "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte"
 link: "https://srl.lu.ch/app/de/texts_of_law/503"
-version_date: "2012-03-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "1995-11-24"
 in_force_since: "2004-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 503 Verordnung über die Benützung kantonaler Schulanlagen durch Dritte 
 
-## vom 24. November 1995* (Stand 1. März 2012)
+## vom 24. November 1995* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_24_november_1995_stand_1_märz_2012-1] , auf Antrag des Erziehungs- und Kulturdepartementes und des Baudepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_24_november_1995_stand_1_januar_2013-1], auf Antrag des Erziehungs- und Kulturdepartementes und des Baudepartementes,
 
 beschliesst:
 
-[^vom_24_november_1995_stand_1_märz_2012-1]: SRL Nr. 680
+[^vom_24_november_1995_stand_1_januar_2013-1]: SRL Nr. 680
 
 ### § 1[^art_1-1] Grundsatz und Geltungsbereich <a id="art-1"></a>
 
@@ -28,7 +28,7 @@ beschliesst:
 
 <sup>2</sup> Als Dritte gelten alle Personen, die kantonale Schulanlagen nicht für die vorgesehenen Schulzwecke nutzen.
 
-<sup>3</sup> Werden Schulanlagen durch kantonale Amtsstellen und Organe benützt, richten sich die Ansätze für die Benützung nach den Vorgaben der Dienststelle Immobilien[^art_1-2] .
+<sup>3</sup> Werden Schulanlagen durch kantonale Amtsstellen und Organe benützt, richten sich die Ansätze für die Benützung nach den Vorgaben der Dienststelle Immobilien[^art_1-2].
 
 [^art_1-1]: Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
 [^art_1-2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 1 und 11 die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt. 
@@ -106,7 +106,7 @@ Gebührenerhebung Die zuständige Schulleitung erhebt die Gebühren.
 
 <sup>1</sup> Entscheide der Schulleitung über die Benützung von Schulanlagen durch Dritte können beim Finanzdepartement nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_12-1] angefochten werden.[^art_12-2]
 
-<sup>2</sup> Entscheide über die Gebührenfestsetzung sind gemäss den § 22 und 27 des Gebührengesetzes[^art_12-3]  anfechtbar.
+<sup>2</sup> Entscheide über die Gebührenfestsetzung sind gemäss den § 22 und 27 des Gebührengesetzes[^art_12-3] anfechtbar.
 
 [^art_12-1]: SRL Nr. 40
 [^art_12-2]: Fassung gemäss Änderung vom 28. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 425).
@@ -114,13 +114,9 @@ Gebührenerhebung Die zuständige Schulleitung erhebt die Gebühren.
 
 ### § 13 <a id="art-13"></a>
 
-Aufhebung eines Erlasses Das Reglement über die Benützung von Räumen und Einrichtungen der Kantonsschulen sowie der kantonalen Seminarien durch Vereine, Gesellschaften usw. vom 9. Oktober 1975[^art_13-1]  wird aufgehoben.
+Aufhebung eines Erlasses Das Reglement über die Benützung von Räumen und Einrichtungen der Kantonsschulen sowie der kantonalen Seminarien durch Vereine, Gesellschaften usw. vom 9. Oktober 1975[^art_13-1] wird aufgehoben.
 
 [^art_13-1]: Das Reglement (SRL Nr. 503) wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.
-
-### Fr.
-
-### Fr.
 
 ### Fr.
 
@@ -227,73 +223,17 @@ Sportvereine, kulturelle Vereine und gemeinnützige Organisationen haben bei ein
 
 9
 
-Anhang 3[^gebührentarif_für_die_dauerbenützung_kan-1]
+Anhang 3<sup>14</sup>
 
-[^gebührentarif_für_die_dauerbenützung_kan-1]: Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
+<sup>14</sup> Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 368). 10
 
-## Gebührentarif für die Benützung der Räume der HSW Luzern 
+Anhang 4 <sup>15</sup>
 
-| 1. | Räume | pro Lektion | |
-|---|---|---|---|
-| Auditorium | 200 | Plätze | 250.– |
-| EDV-Raum | 25 | Plätze | 80.– |
-| Plenum | 27 | Plätze | 40.– |
-| Forum | 50 | Plätze | 80.– |
-| Gruppenraum | bis 15 | Plätze | 30.– |
-| Sitzungsraum | 25 | Plätze | 35.– |
-| Kommunikationsraum | 28 | Plätze | 35.– |
-| 2. | Zusätzliche Geräte, Betriebsunterstützung | pro Lektion[^gebührentarif_für_die_benützung_der_räum-1] |
-| Beamer im Auditorium | 80.– |
-| Mobiler Beamer | 50.– |
-| Video-/Daten-Rückprojektor (gross) | 50.– |
-| Diaprojektor | 20.– |
-| Dia-Überblendprojektor im Auditorium | 80.– |
-| TV-/Video-Anlage | 20.– |
-| Tonband | pauschal | 20.– |
-| zusätzlicher Hellraumprojektor | pauschal | 20.– |
-| Techniker/Betriebsdienst | pro Stunde | 90.– |
-| Techniker/Installation Informatik | pro Stunde | 150.– |
+<sup>15</sup> Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 368). 11
 
-Eine Lektion dauert 45 Minuten. Für die Benützung der Räume und zusätzlicher Geräte während mehrerer Lektionen sowie ausserhalb der Unterrichtszeiten können reduzierte Ansätze vereinbart werden. 10
+Anhang 5 [^gebührentarif_für_die_dauerbenützung_kan-1]
 
-Anhang 4 [^gebührentarif_für_die_benützung_der_räum-2]
-
-[^gebührentarif_für_die_benützung_der_räum-1]: plus 7,6 % MwSt
-[^gebührentarif_für_die_benützung_der_räum-2]: Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
-
-## Gebührentarif für die Benützung der Räume der HTA Luzern 
-
-| 1. | Räume | pro Halbtag | |
-|---|---|---|---|
-| Besprechungsraum klein | 14 | Plätze | 40.– |
-| Besprechungsraum gross | 50 | Plätze | 140.– |
-| Auditorium klein | 72 | Plätze | 200.– |
-| Auditorium gross | 172 | Plätze | 440.– |
-| Hörsaal klein | 52 | Plätze | 145.– |
-| Hörsaal gross | 72 | Plätze | 200.– |
-| Unterrichtszimmer | 20 bis 36 | Plätze | 75.– bis 100.– |
-
-Unterrichtszimmer/Hörsaal mit
-
-| Videoanschluss und Beamer | 24 bis 40 | Plätze | 130.– bis 200.– |
-|---|---|---|---|
-| PC-Raum | 18 bis 37 | Plätze | 135.– bis 280.– |
-| Informatikraum | 8 bis 16 | Plätze | 80.– bis 200.– |
-| Medienraum | 30 | Plätze | 300.– |
-| 2. | Zusätzliche Geräte, Betriebsunterstützung | pro Halbtag |
-| zusätzlicher Hellraumprojektor | 15.– |
-| Diaprojektor | 15.– |
-| Beamer (Dr.-Josef-Mäder-Saal) | 300.– |
-| Mobiler Beamer | 50.– |
-| TV-/Video-Anlage | 50.– |
-| Techniker Informatik | pro Stunde | 80.– |
-| Übrige Techniker/Hausdienst | pro Stunde | 60.– |
-
-11
-
-Anhang 5 [^gebührentarif_für_die_benützung_der_räum-3]
-
-[^gebührentarif_für_die_benützung_der_räum-3]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 8).
+[^gebührentarif_für_die_dauerbenützung_kan-1]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 8).
 
 ## Gebührentarif für die Benützung der Räume der PHZ Luzern 
 
