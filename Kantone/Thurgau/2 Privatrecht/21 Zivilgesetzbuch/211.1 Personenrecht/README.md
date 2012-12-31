@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.111](211.111%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20das%20Zivilstandswesen.md) | Verordnung des Regierungsrates über das Zivilstandswesen |  | 2005-07-01 | 2011-01-01 |
+| [211.111](211.111%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20das%20Zivilstandswesen.md) | Verordnung des Regierungsrates über das Zivilstandswesen |  | 2005-07-01 | 2013-01-01 |
