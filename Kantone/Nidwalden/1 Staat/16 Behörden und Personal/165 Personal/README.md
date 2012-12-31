@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [165.1](165.1%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentlichrechtliche%20Arbeitsverh%C3%A4ltnis%20%28Personalgesetz%2C%20PersG%29.md) | Gesetz über das öffentlichrechtliche Arbeitsverhältnis | Personalgesetz, PersG | 2006-03-01 | 2010-05-01 |
+| [165.1](165.1%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentlichrechtliche%20Arbeitsverh%C3%A4ltnis%20%28Personalgesetz%2C%20PersG%29.md) | Gesetz über das öffentlichrechtliche Arbeitsverhältnis | Personalgesetz, PersG | 2006-03-01 | 2013-01-01 |
 | [165.111](165.111%20Vollzugsverordnung%20zum%20Personalgesetz%20%28Personalverordnung%29.md) | Vollzugsverordnung zum Personalgesetz | Personalverordnung | 2006-07-01 | 2009-09-15 |
 | [165.112](165.112%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Arbeitszeit%20%28Arbeitszeitverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Arbeitszeit | Arbeitszeitverordnung | 1999-01-01 | 2010-12-01 |
 | [165.113](165.113%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung | Entlöhnungsverordnung, EntlV | 2003-01-01 | 2012-01-01 |
