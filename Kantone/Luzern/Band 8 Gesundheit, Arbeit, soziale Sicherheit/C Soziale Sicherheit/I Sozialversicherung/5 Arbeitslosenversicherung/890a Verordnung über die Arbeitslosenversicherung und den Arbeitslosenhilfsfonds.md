@@ -3,7 +3,7 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2010-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
@@ -12,27 +12,27 @@ source_format: "pdf"
 
 # Nr. 890a Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds 
 
-## vom 5. November 2002 * (Stand 1. Januar 2010)
+## vom 5. November 2002* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1, 2 und 3 Absatz 4 des Gesetzes über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^vom_5_november_2002_stand_1_januar_2010-1] , auf Antrag des Wirtschaftsdepartementes,
+gestützt auf die §§ 1, 2 und 3 Absatz 4 des Gesetzes über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^vom_5_november_2002_stand_1_januar_2013-1], auf Antrag des Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_5_november_2002_stand_1_januar_2010-1]: SRL Nr. 890
+[^vom_5_november_2002_stand_1_januar_2013-1]: SRL Nr. 890
 
 ## I. Vollzug der Arbeitslosenversicherung
 
 ### § 1 Dienststelle Wirtschaft und Arbeit[^art_1-1] <a id="art-1"></a>
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit ist die Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982 [^art_1-2] (AVIG) und die zuständige Dienststelle gemäss dem Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^art_1-3].[^art_1-4]
+<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit ist die Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982[^art_1-2] (AVIG) und die zuständige Dienststelle gemäss dem Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^art_1-3].[^art_1-4]
 
 <sup>2</sup> Neben der Erfüllung der ihr durch das Bundesgesetz übertragenen Aufgaben ist die Dienststelle Wirtschaft und Arbeit zuständig für[^art_1-5] a. die Aufsicht über die Gemeindearbeitsämter, b. die vertragliche Regelung der Zusammenarbeit zwischen den privaten Stellenvermittlungen und den regionalen Arbeitsvermittlungszentren, 2
 
-c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR[^art_1-6] , d. die Koordination der Tätigkeiten der tripartiten Kommission[^art_1-7] .
+c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR[^art_1-6], d. die Koordination der Tätigkeiten der tripartiten Kommission[^art_1-7].
 
-<sup>3</sup> Die Dienststelle Wirtschaft und Arbeit[^art_1-8]  informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
+<sup>3</sup> Die Dienststelle Wirtschaft und Arbeit[^art_1-8] informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
 
 [^art_1-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250).
 [^art_1-2]: SR 837.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -51,18 +51,18 @@ Arbeitsvermittlungsregionen Der Kanton ist in fünf Arbeitsvermittlungsregionen 
 |---|---|
 | b.  Arbeitsvermittlungsregion II a: | bestehend aus den Gemeinden Aesch, Altwis, Ballwil, Emmen, Ermensee, Eschenbach, Hitzkirch, Hochdorf, Hohenrain, Inwil, Ortsteil Littau der Gemeinde Luzern, Rain, Römerswil, Rothenburg, Schongau[^art_2-2] |
 | c.  Arbeitsvermittlungsregion II b: | bestehend aus den Gemeinden Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Greppen, Honau, Horw, Kriens, Meggen, Meierskappel, Root, Udligenswil, Vitznau, Weggis[^art_2-3] |
-| d.  Arbeitsvermittlungsregion III: | bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon[^art_2-4] |
-| e.  Arbeitsvermittlungsregion IV: | bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Her- |
+| d.  Arbeitsvermittlungsregion III: | bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon[^art_2-4] |
+| e.  Arbeitsvermittlungsregion IV: | bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau, |
 
 3
 
-giswil, Luthern, Malters, Marbach, Menznau, Ohmstal, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau, Zell[^art_2-5]
+Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau, Zell[^art_2-5]
 
 [^art_2-1]: Fassung gemäss Änderung vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 319).
 [^art_2-2]: Fassung gemäss Änderung vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 319).
 [^art_2-3]: Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. April 2007 (G 2007 40).
-[^art_2-4]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
-[^art_2-5]: Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
+[^art_2-4]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
+[^art_2-5]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
 
 ### § 3 Regionale Arbeitsvermittlungszentren <a id="art-3"></a>
 
@@ -107,13 +107,13 @@ Tripartite Kommission Der Regierungsrat wählt die tripartite Kommission und ihr
 
 ### § 7 <a id="art-7"></a>
 
-Aufhebung eines Erlasses Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996[^art_7-1]  wird aufgehoben.
+Aufhebung eines Erlasses Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996[^art_7-1] wird aufgehoben.
 
 [^art_7-1]: G 1996 157 (SRL Nr. 890a)
 
 ### § 8 <a id="art-8"></a>
 
-Inkrafttreten Die Verordnung tritt vorbehältlich der Genehmigung des Bundes[^art_8-1]  am 1. Dezember 2002 in Kraft. Sie ist zu veröffentlichen.
+Inkrafttreten Die Verordnung tritt vorbehältlich der Genehmigung des Bundes[^art_8-1] am 1. Dezember 2002 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 5. November 2002
 
