@@ -2,16 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [156](156%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Gemeinden%20Littau%20und%20Luzern.md) | Kantonsratsbeschluss über die Genehmigung der Vereinigung der Gemeinden Littau und Luzern |  | 2008-06-22 | 2008-06-22 |
-| [157](157%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Berom%C3%BCnster%20und%20Schwarzenbach.md) | Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach |  | 2004-01-01 | 2008-08-01 |
-| [158](158%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Kulmerau%2C%20Triengen%20und%20Wilihof.md) | Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof |  | 2004-07-10 | 2008-08-01 |
-| [159](159%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Herlisberg%20und%20R%C3%B6merswil.md) | Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil |  | 2004-07-10 | 2008-08-01 |
 | [192](192%20Dekret%20%C3%BCber%20die%20Genehmigung%20der%20Verfassung%20der%20evangelisch-reformierten%20Kirche%20des%20Kantons%20Luzern.md) | Dekret über die Genehmigung der Verfassung der evangelisch-reformierten Kirche des Kantons Luzern |  | 1969-09-16 | 1969-09-16 |
 | [710](710%20Natur-%20und%20Landschaftsschutzverordnung%20%28NLV%29.md) | Natur- und Landschaftsschutzverordnung | NLV | 2004-04-01 | 2010-01-01 ([LU 2009-107](https://srl.lu.ch/api/de/change_documents/file_dictionaries/594/pdf_file)) |
 | [711](711%20Verordnung%20zum%20Schutz%20des%20Baldegger-%20und%20des%20Hallwilersees%20und%20ihrer%20Ufer.md) | Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer |  | 2005-05-23 | 2010-01-01 ([LU 2009-107](https://srl.lu.ch/api/de/change_documents/file_dictionaries/594/pdf_file)) |
@@ -21,14 +17,6 @@
 | [715](715%20Verordnung%20betreffend%20den%20Pflanzenschutz.md) | Verordnung betreffend den Pflanzenschutz |  | 2004-04-01 | 2010-01-01 |
 | [716](716%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Pilatusgebiet.md) | Verordnung über den Pflanzenschutz im Pilatusgebiet |  | 2004-04-01 | 2010-01-01 |
 | [717](717%20Verordnung%20zum%20Schutz%20der%20Hecken%2C%20Feldgeh%C3%B6lze%20und%20Uferbestockungen.md) | Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen |  | 2004-04-01 | 2010-01-01 |
-| [156a](156a%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Gemeinden%20Gelfingen%2C%20H%C3%A4mikon%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinigung der Gemeinden Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz |  | 2008-06-22 | 2008-06-22 |
-| [156b](156b%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Gemeinden%20Triengen%20und%20Winikon.md) | Kantonsratsbeschluss über die Genehmigung der Vereinigung der Gemeinden Triengen und Winikon |  | 2008-06-22 | 2008-06-22 |
-| [157a](157a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Willisau-Land%20und%20Willisau-Stadt.md) | Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt |  | 2006-01-01 | 2008-08-01 |
-| [157b](157b%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Buchs%2C%20Dagmersellen%20und%20Uffikon.md) | Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon |  | 2006-01-01 | 2008-08-01 |
-| [158a](158a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Langnau%2C%20Reiden%20und%20Richenthal.md) | Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und Richenthal |  | 2006-01-01 | 2008-08-01 |
-| [158b](158b%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Hohenrain%20und%20Lieli.md) | Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli |  | 2007-01-01 | 2008-08-01 |
-| [159a](159a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Ettiswil%20und%20Kottwil.md) | Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil |  | 2006-01-01 | 2008-08-01 |
-| [159b](159b%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Berom%C3%BCnster%20und%20Gunzwil.md) | Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Gunzwil |  | 2009-01-01 | 2009-01-01 |
 | [709a](709a%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLG%29.md) | Gesetz über den Natur- und Landschaftsschutz | NLG | 2004-04-01 | 2008-01-01 ([LU 2007-22](https://srl.lu.ch/api/de/change_documents/file_dictionaries/797/pdf_file)) |
 | [711b](711b%20Verordnung%20zum%20Schutze%20des%20Mauensees%20und%20seiner%20Ufer.md) | Verordnung zum Schutze des Mauensees und seiner Ufer |  | 2004-04-01 | 2010-01-01 |
 | [711c](711c%20Verordnung%20zum%20Schutz%20des%20Sempachersees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Sempachersees und seiner Ufer |  | 2004-04-01 | 2010-03-01 ([LU 2010-10](https://srl.lu.ch/api/de/change_documents/file_dictionaries/401/pdf_file)) |
@@ -47,4 +35,4 @@
 | [714c](714c%20Verordnung%20zum%20Schutze%20der%20Chestenenweid%20in%20der%20Gemeinde%20Weggis.md) | Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis |  | 2004-04-01 | 2010-01-01 |
 | [715c](715c%20Verordnung%20zum%20Schutz%20der%20Pilze.md) | Verordnung zum Schutz der Pilze |  | 2004-04-01 | 2010-01-01 |
 | [716a](716a%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Rigigebiet.md) | Verordnung über den Pflanzenschutz im Rigigebiet |  | 2004-04-01 | 2010-01-01 |
-| [777a](777a%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zum%20Erlass%20von%20Verkehrsanordnungen.md) | Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen |  | 2006-10-01 | 2010-01-01 |
+| [777a](777a%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zum%20Erlass%20von%20Verkehrsanordnungen.md) | Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen |  | 2006-10-01 | 2013-01-01 |
