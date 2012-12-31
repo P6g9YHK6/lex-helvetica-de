@@ -4,40 +4,33 @@ nr: "905"
 title: "Kantonales Alkohol- und Tabakgesetz"
 short: "KaATG"
 link: "https://bl.clex.ch/app/de/texts_of_law/905"
-version_date: "2007-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "2006-06-22"
 in_force_since: "2006-09-24"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1 2
+# Kantonales Alkohol- und Tabakgesetz
 
-# Kantonales Alkohol- und Tabakgesetz (KaATG) § 4 Übergangsfrist
+(KaATG)
 
-Für die Umsetzung des Verbotes des Verkaufs über Automaten nach § 2 Absatz 2 gilt eine Übergangsfrist bis 31. Dezember 2009.
+Vom 22.06.2006 (Stand 01.01.2013)
 
-Vom 22. Juni 2006<sup>1</sup>
+Der Landrat des Kantons Basel-Landschaft,
 
-## § 5 Strafbestimmungen <a id="art-5"></a>
+gestützt auf [§ 63 Abs. 1 und § 111](https://bl.clex.ch/data/100/de/art63) der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
-Wer gegen dieses Gesetz verstösst, wird mit Busse bestraft.
+beschliesst:[^preamble-2]
 
-## 1
+[^preamble-1]: GS 29.276, SGS 100
+[^preamble-2]: In der Volksabstimmung vom 24. September 2006 angenommen.
 
-### § 6 Inkrafttreten <a id="art-6"></a>
+## § 1 Geltungsbereich und Zweck <a id="art-1"></a>
 
-GS 35.1004 – Vademekum dieses Erlasses Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes .
+<sup>1</sup> In Ergänzung der bundesrechtlichen Vorschriften regelt dieses Gesetz zum Schutz der Jugend den Verkauf von Tabakwaren sowie die Werbung für alkoholische Getränke und Tabakwaren.
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 und § 111
-
-<sup>2</sup> der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
-
-### § 1 Geltungsbereich und Zweck <a id="art-1"></a>
-
-In Ergänzung der bundesrechtlichen Vorschriften regelt dieses Gesetz zum Schutz der Jugend den Verkauf von Tabakwaren sowie die Werbung für alkoholische Getränke und Tabakwaren.
-
-### § 2 Verkauf von Tabakwaren <a id="art-2"></a>
+## § 2 Verkauf von Tabakwaren <a id="art-2"></a>
 
 <sup>1</sup> Der Verkauf von Tabakwaren an Minderjährige ist verboten. Das Verkaufspersonal ist berechtigt, und bei Zweifeln über die Volljährigkeit der Kunden verpflichtet, das Alter mittels einer Ausweisprüfung zu kontrollieren.
 
@@ -45,39 +38,34 @@ In Ergänzung der bundesrechtlichen Vorschriften regelt dieses Gesetz zum Schutz
 
 <sup>3</sup> Die Volkswirtschafts- und Sanitätsdirektion kontrolliert die Verkaufsstellen und kann dazu Testkäufe durch Minderjährige vornehmen lassen.
 
-### § 3 Werbung für alkoholische Getränke und Tabakwaren <a id="art-3"></a>
+## § 3 Werbung für alkoholische Getränke und Tabakwaren <a id="art-3"></a>
 
 <sup>1</sup> Die Plakatwerbung für Tabakwaren und alkoholische Getränke ist verboten:
 
-a. auf öffentlichem Grund,
-
-b. an und in öffentlichen Zwecken dienenden Gebäuden und Gebäudeteilen sowie auf ihren Arealen und
-
-c. auf Anlagen, welche im Besitz des Kantons, der Gemeinden oder öffentlichrechtlicher Körperschaften und Anstalten sind.
+- a. auf öffentlichem Grund,
+- b. an und in öffentlichen Zwecken dienenden Gebäuden und Gebäudeteilen sowie auf ihren Arealen und
+- c. auf Anlagen, welche im Besitz des Kantons, der Gemeinden oder öffentlich-rechtlicher Körperschaften und Anstalten sind.
 
 <sup>2</sup> Die Plakatwerbung für Tabakwaren und alkoholische Getränke, ausgenommen für Bier und Wein, ist auf privatem Grund untersagt, wenn sie von öffentlichem Grund aus sichtbar ist.
 
-<sup>1</sup> <sup>In der Volksabstimmung vom 24. September 2006 angenommen.</sup> GS 29.276, SGS 100 <sup>Vom Regierungsrat am 17. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.</sup>
+<sup>3</sup> Werbung für Tabakwaren und alkoholische Getränke ist verboten in öffentlichen Filmvorführungen, die für Kinder und Jugendliche unter 16 Jahren freigegeben sind.
 
-78 - 1.1.2007 78 - 1.1.2007
+## § 4 Übergangsfrist <a id="art-4"></a>
 
-## Vademekum
+<sup>1</sup> Für die Umsetzung des Verbotes des Verkaufs über Automaten nach § 2 Abs. 2 gilt eine Übergangsfrist bis 31. Dezember 2009.
 
-## Erlasstitel Kantonales Alkohol- und Tabakgesetz (KaATG)
+## § 5 Strafbestimmungen <a id="art-5"></a>
 
-SGS-Nr. 905
+<sup>1</sup> Wer gegen dieses Gesetz verstösst, wird mit Busse bestraft.
 
-GS-Nr. 35.1004
+## § 6 Inkrafttreten <a id="art-6"></a>
 
-Erlassdatum 22. Juni 2006 (LRV 2005-004)
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^art_6-1].
 
-In Kraft seit 1. Januar 2007
+[^art_6-1]: Vom Regierungsrat am 17. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
+GS 35.1004
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+## Anhänge
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/5348)
