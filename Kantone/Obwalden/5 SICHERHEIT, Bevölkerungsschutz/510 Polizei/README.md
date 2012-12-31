@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [510.1](510.1%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2002-01-01 | 2011-01-01 |
+| [510.1](510.1%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2002-01-01 | 2013-01-01 ([OW OGS 2012, 029 - ABl 2012, 798](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1250/pdf_file)) |
 | [510.111](510.111%20Ausf%C3%BChrungsbestimmungen%20zum%20Polizeigesetz%20%28AB%20PolG%29.md) | Ausführungsbestimmungen zum Polizeigesetz | AB PolG | 2005-01-01 | 2011-01-01 ([OW OGS 2010, 054 - ABl 2010, 1699](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/548/pdf_file)) |
 | [510.112](510.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Kosten%20f%C3%BCr%20Polizeidienste%20%28AB%20KfP%29.md) | Ausführungsbestimmungen über Kosten für Polizeidienste | AB KfP | 2006-01-01 | 2012-01-01 ([OW OGS 2011, 063 - ABl 2011, 1971](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/102/pdf_file)) |
 | [510.114](510.114%20Verwaltungsvereinbarung%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Polizeiaufgaben%20im%20Gebiet%20der%20Luftseilbahn%E2%80%A6.md) | Verwaltungsvereinbarung über die Übernahme der Polizeiaufgaben im Gebiet der Luftseilbahn Sörenberg–Brienzer Rothorn AG |  | 1994-03-01 | 1994-03-01 ([OW OGS 1995, 008 - LB XXIII, 034](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1405/pdf_file)) |
