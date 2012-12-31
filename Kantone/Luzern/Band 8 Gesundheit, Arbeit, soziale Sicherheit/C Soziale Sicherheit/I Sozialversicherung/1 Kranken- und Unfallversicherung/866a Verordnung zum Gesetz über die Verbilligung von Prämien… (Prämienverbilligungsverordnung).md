@@ -4,7 +4,7 @@ nr: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/866a"
-version_date: "2012-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "1995-12-12"
 in_force_since: "2002-06-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 866a Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) 
 
-## vom 12. Dezember 1995* (Stand 1. Januar 2012)
+## vom 12. Dezember 1995* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absatz 2 und 20 Absatz 2 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^vom_12_dezember_1995_stand_1_januar_2012-1],[^vom_12_dezember_1995_stand_1_januar_2012-2] auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absatz 2 und 20 Absatz 2 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^vom_12_dezember_1995_stand_1_januar_2013-1],[^vom_12_dezember_1995_stand_1_januar_2013-2] auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_1995_stand_1_januar_2012-1]: SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_dezember_1995_stand_1_januar_2012-2]: Fassung des Ingresses gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 381). 
+[^vom_12_dezember_1995_stand_1_januar_2013-1]: SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_dezember_1995_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 381). 
 
 ## I. Allgemeine Bestimmung
 
@@ -36,13 +36,11 @@ beschliesst:
 
 [^ii_anspruch_auf_prämienverbilligung4-1]: Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
 
-### § 2 <a id="art-2"></a>
+### § 2[^art_2-1] <a id="art-2"></a>
 
-Genereller Anspruch
+Genereller Anspruch Ein Anspruch auf Prämienverbilligung besteht, soweit die anrechenbaren Prämien 16,5 Prozent des steuerbaren Einkommens zuzüglich 10 Prozent des steuerbaren Vermögens übersteigen.
 
-<sup>5</sup>
-
-Ein Anspruch auf Prämienverbilligung besteht, soweit die anrechenbaren Prämien 16,5 Prozent des steuerbaren Einkommens zuzüglich 10 Prozent des steuerbaren Vermögens übersteigen.
+[^art_2-1]: Fassung gemäss Änderung vom 30. November 2010, in Kraft seit dem 1. Januar 2011 (G 2010 306).
 
 ### § 2a[^art_2a-1] <a id="art-2a"></a>
 
@@ -56,7 +54,7 @@ Prämienverbilligung für Kinder und junge Erwachsene
 [^art_2a-2]: SR 836.2
 [^art_2a-3]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 470).
 
-### § 2b [^art_2b-1] <a id="art-2b"></a>
+### § 2b[^art_2b-1] <a id="art-2b"></a>
 
 Leistungen bei mehreren Ansprüchen Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 festgesetzt werden, abzuziehen.
 
@@ -68,7 +66,7 @@ Leistungen bei mehreren Ansprüchen Prämienverbilligungen gemäss § 2a sind vo
 
 3
 
-a. Prämienregion 1: Erwachsene 3948.– junge Erwachsene 3516.– Kinder 924.– b. Prämienregion 2: Erwachsene 3684.– junge Erwachsene 3276.– Kinder 876.– c. Prämienregion 3: Erwachsene 3516.– junge Erwachsene 3120.– Kinder 828.–<sup>11</sup>
+a. Prämienregion 1: Erwachsene 3972.– junge Erwachsene 3552.– Kinder 900.– b. Prämienregion 2: Erwachsene 3696.– junge Erwachsene 3324.– Kinder 828.– c. Prämienregion 3: Erwachsene 3540.– junge Erwachsene 3156.– Kinder 792.–<sup>11</sup>
 
 <sup>2</sup> Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die obligatorische Krankenpflegeversicherung.
 
@@ -78,7 +76,7 @@ a. Prämienregion 1: Erwachsene 3948.– junge Erwachsene 3516.– Kinder 924.�
 
 Letzte rechtskräftige Steuerveranlagung<sup>12</sup>
 
-<sup>1</sup> Die Ausgleichskasse berücksichtigt in Fällen gemäss § 7 Absatz 3 des Prämienverbilligungsgesetzes auch rechtskräftige Steuerveranlagungen für vorangehende Veranlagungsperioden mit Auswirkungen auf das Jahr, für das Prämienverbilligung beansprucht wird (Anspruchsjahr). <sup>13</sup>
+<sup>1</sup> Die Ausgleichskasse berücksichtigt in Fällen gemäss § 7 Absatz 3 des Prämienverbilligungsgesetzes auch rechtskräftige Steuerveranlagungen für vorangehende Veranlagungsperioden mit Auswirkungen auf das Jahr, für das Prämienverbilligung beansprucht wird (Anspruchsjahr).<sup>13</sup>
 
 <sup>2</sup> Bei mehreren Veranlagungsverfügungen mit gleichem Datum ist diejenige massgebend, die den jüngeren Veranlagungszeitraum vor dem Anspruchsjahr betrifft.
 
@@ -88,11 +86,11 @@ Letzte rechtskräftige Steuerveranlagung<sup>12</sup>
 
 Abstellen auf die wirtschaftliche Leistungsfähigkeit
 
-<sup>1</sup> Wird mit dem Abstellen auf die Steuerwerte der letzten rechtskräftigen Steuerveranlagung der Zweck der Prämienverbilligung nicht erreicht, sind beim Entscheid die tatsächlichen Einkommens- und Vermögensverhältnisse zu berücksichtigen. Vorbehalten bleibt § 6 dieser Verordnung. <sup>15</sup>
+<sup>1</sup> Wird mit dem Abstellen auf die Steuerwerte der letzten rechtskräftigen Steuerveranlagung der Zweck der Prämienverbilligung nicht erreicht, sind beim Entscheid die tatsächlichen Einkommens- und Vermögensverhältnisse zu berücksichtigen. Vorbehalten bleibt § 6 dieser Verordnung.<sup>15</sup>
 
-<sup>2</sup> Die zuständige Steuerbehörde meldet der Ausgleichskasse Sachverhalte im Sinn von Absatz 1 und macht die notwendigen Berechnungen. <sup>16</sup>
+<sup>2</sup> Die zuständige Steuerbehörde meldet der Ausgleichskasse Sachverhalte im Sinn von Absatz 1 und macht die notwendigen Berechnungen.<sup>16</sup>
 
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 420).</sup>
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 423).</sup>
 
 <sup>12</sup> <sup>Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001</sup> (G 2000 430).
 
@@ -108,7 +106,7 @@ Abstellen auf die wirtschaftliche Leistungsfähigkeit
 
 Bezüger von Sozialhilfe
 
-<sup>1</sup> Obligatorisch Versicherte haben insoweit Anspruch auf die volle Vergütung der Richtprämien nach § 3 Absatz 1 dieser Verordnung, als sie wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1, 29 Absatz 1 und 61 Absatz 1 des Sozialhilfegesetzes vom 24. Oktober 1989 <sup>18</sup> oder Mutterschaftsbeihilfe gemäss § 54 des Sozialhilfegesetzes beziehen.<sup>19</sup>
+<sup>1</sup> Obligatorisch Versicherte haben insoweit Anspruch auf die volle Vergütung der Richtprämien nach § 3 Absatz 1 dieser Verordnung, als sie wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1, 29 Absatz 1 und 61 Absatz 1 des Sozialhilfegesetzes vom 24. Oktober 1989<sup>18</sup> oder Mutterschaftsbeihilfe gemäss § 54 des Sozialhilfegesetzes beziehen.<sup>19</sup>
 
 <sup>2</sup> Die zuständige Sozialbehörde meldet der Ausgleichskasse Beginn und Ende der wirtschaftlichen Sozialhilfe bzw. der Mutterschaftsbeihilfe. Gleichzeitig beantragt sie die Drittauszahlung im Sinn von § 16 Absatz 1a des Prämienverbilligungsgesetzes.
 
@@ -116,15 +114,15 @@ Bezüger von Sozialhilfe
 
 ### 5
 
-#### § 6a <sup>22</sup> <a id="art-6a"></a>
+#### § 6a<sup>22</sup> <a id="art-6a"></a>
 
 Obligatorisch Versicherte mit Familienangehörigen in EG-Staaten
 
-<sup>1</sup> Schweizer Staatsangehörige und Angehörige eines EG-Staates, welche die Voraussetzungen von § 5 des Prämienverbilligungsgesetzes erfüllen, können mit einem Zusatzblatt zur ordentlichen Anmeldung für sich und ihre in einem EG-Staat wohnhaften, nicht erwerbstätigen Familienangehörigen, die beim gleichen Krankenversicherer obligatorisch versichert sind, einen Gesamtanspruch auf Prämienverbilligung nach Artikel 65a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 <sup>23</sup>  (KVG) geltend machen. Das Verfahren richtet sich nach § 12 des Prämienverbilligungsgesetzes.
+<sup>1</sup> Schweizer Staatsangehörige und Angehörige eines EG-Staates, welche die Voraussetzungen von § 5 des Prämienverbilligungsgesetzes erfüllen, können mit einem Zusatzblatt zur ordentlichen Anmeldung für sich und ihre in einem EG-Staat wohnhaften, nicht erwerbstätigen Familienangehörigen, die beim gleichen Krankenversicherer obligatorisch versichert sind, einen Gesamtanspruch auf Prämienverbilligung nach Artikel 65a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994<sup>23</sup> (KVG) geltend machen. Das Verfahren richtet sich nach § 12 des Prämienverbilligungsgesetzes.
 
 <sup>2</sup> Der Gesamtanspruch wird unter Vorbehalt der folgenden Bestimmungen nach den allgemeinen Vorschriften des Prämienverbilligungsgesetzes berechnet. Fehlen kantonale Vorschriften, sind die Regeln der Prämienverbilligung nach Artikel 66a KVG als subsidiäres Recht anwendbar.
 
-<sup>3</sup> Die vom Bund festgelegten Durchschnittsprämien der EG-Staaten gelten als Richtprämien für Personen, die in EG-Staaten wohnen. Ausländische Einkommen und Vermögen werden aufgrund der Regeln der Prämienverbilligung nach Artikel 66a KVG angerechnet. Vermögen, das nicht belegt wird, kann aufgrund des Kapitalertrags in sinngemässer Anwendung von Artikel 28 Absatz 2 der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947<sup>24</sup>  festgelegt werden.
+<sup>3</sup> Die vom Bund festgelegten Durchschnittsprämien der EG-Staaten gelten als Richtprämien für Personen, die in EG-Staaten wohnen. Ausländische Einkommen und Vermögen werden aufgrund der Regeln der Prämienverbilligung nach Artikel 66a KVG angerechnet. Vermögen, das nicht belegt wird, kann aufgrund des Kapitalertrags in sinngemässer Anwendung von Artikel 28 Absatz 2 der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947<sup>24</sup> festgelegt werden.
 
 <sup>17</sup> <sup>Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 364).</sup>
 
@@ -138,7 +136,7 @@ Obligatorisch Versicherte mit Familienangehörigen in EG-Staaten
 
 <sup>22</sup> <sup>Eingefügt durch Änderung vom 14. Mai 2002, in Kraft seit dem 1. Juni 2002 (G 2002 142).</sup>
 
-<sup>23</sup> <sup>SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
+<sup>23</sup> <sup>SR 832.10</sup><sup>. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
 
 <sup>24</sup> <sup>SR 831.101</sup>
 
@@ -171,17 +169,14 @@ Angehörige von EFTA-Staaten Für Angehörige von EFTA-Staaten und ihre Familien
 
 [^art_7-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 470).
 
-### [^meldet_die_ausgleichskasse_der_dienst-1] meldet die Ausgleichskasse der Dienst-
+### § 7a[^art_7a-1] <a id="art-7a"></a>
 
-[^meldet_die_ausgleichskasse_der_dienst-1]: SR 642.11
-
-#### § 7a[^art_7a-1] <a id="art-7a"></a>
-
-Meldung an die Dienststelle Steuern des Kantons[^art_7a-2] Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 stelle Steuern des Kantons[^art_7a-3]  diejenigen Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
+Meldung an die Dienststelle Steuern des Kantons[^art_7a-2] Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990[^art_7a-3] meldet die Ausgleichskasse der Dienststelle Steuern des Kantons[^art_7a-4] diejenigen Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
 
 [^art_7a-1]: Eingefügt durch Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
 [^art_7a-2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 
-[^art_7a-3]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 
+[^art_7a-3]: SR 642.11
+[^art_7a-4]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 
 
 ## V. Schlussbestimmungen
 
