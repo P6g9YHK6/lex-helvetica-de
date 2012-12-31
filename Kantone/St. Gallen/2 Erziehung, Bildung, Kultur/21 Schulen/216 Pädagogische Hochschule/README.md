@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [216.0](216.0%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20St.Gallen%20%28GPHSG%29.md) | Gesetz über die Pädagogische Hochschule St.Gallen | GPHSG | 2006-04-01 | 2012-04-24 |
-| [216.11](216.11%20Personalverordnung%20der%20P%C3%A4dagogischen%20Hochschule%20des%20Kantons%20St.Gallen.md) | Personalverordnung der Pädagogischen Hochschule des Kantons St.Gallen |  | 2003-08-01 | 2012-09-01 |
+| [216.11](216.11%20Personalverordnung%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Personalverordnung der Pädagogischen Hochschule St.Gallen |  | 2003-08-01 | 2013-01-01 |
 | [216.12](216.12%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Bewerberinnen%20und%20Bewerbern%20ohne%20eine%20gymnasiale%20Maturit%C3%A4t%E2%80%A6.md) | Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne eine gymnasiale Maturität zum Studiengang Kindergarten- und Primarstufe der Pädagogischen Hochschule des Kantons St.Gallen |  | 2002-08-01 | 2009-09-01 |
 | [216.13](216.13%20Geb%C3%BChrentarif%20der%20P%C3%A4dagogischen%20Hochschule%20des%20Kantons%20St.Gallen.md) | Gebührentarif der Pädagogischen Hochschule des Kantons St.Gallen |  | 2003-05-01 | 2007-09-01 |
 | [216.14](216.14%20Studienordnung%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Studienordnung der Pädagogischen Hochschule St.Gallen |  | 2007-09-01 | 2012-09-01 |
