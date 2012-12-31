@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.1](741.1%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2004-02-01 | 2012-07-01 |
+| [741.1](741.1%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2004-02-01 | 2013-01-01 |
 | [741.11](741.11%20Ausf%C3%BChrungsreglement%20zum%20Strassengesetz%20%28ARStrG%29.md) | Ausführungsreglement zum Strassengesetz | ARStrG | 2003-01-01 | 2012-07-01 |
 | [741.16](741.16%20Tarif%20f%C3%BCr%20die%20Ben%C3%BCtzung%20der%20Kanalisationen%20der%20Kantonsstrassen%20f%C3%BCr%20die%20Abwasserableitung.md) | Tarif für die Benützung der Kanalisationen der Kantonsstrassen für die Abwasserableitung |  | 1993-01-01 | 1993-01-01 |
 | [741.17](741.17%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20der%20Gemeinde%20Freiburg%20im%20Bereich%20Strasse.md) | Verordnung über die Zuständigkeit der Gemeinde Freiburg im Bereich Strasse |  | 2012-06-01 | 2012-06-01 ([FR 2012_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3419/pdf_file)) |
