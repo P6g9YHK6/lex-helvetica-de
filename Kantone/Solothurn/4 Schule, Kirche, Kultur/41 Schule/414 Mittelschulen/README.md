@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [414.4](414.4%20Sch%C3%BCler/) | Schüler | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="414.4%20Sch%C3%BCler/414.44%20Aufnahme%2C%20Promotion%2C%20Entlassung/">414.44</a> Aufnahme, Promotion, Entlassung (3)<br>📂 <a href="414.4%20Sch%C3%BCler/414.47%20Schlusspr%C3%BCfungen/">414.47</a> Schlussprüfungen (3)<br>📂 <a href="414.4%20Sch%C3%BCler/414.48%20Absenzen-%20und%20Disziplinarwesen/">414.48</a> Absenzen- und Disziplinarwesen (3)</details> |
+| [414.4](414.4%20Sch%C3%BCler/) | Schüler | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="414.4%20Sch%C3%BCler/414.44%20Aufnahme%2C%20Promotion%2C%20Entlassung/">414.44</a> Aufnahme, Promotion, Entlassung (1)<br>📂 <a href="414.4%20Sch%C3%BCler/414.47%20Schlusspr%C3%BCfungen/">414.47</a> Schlussprüfungen (1)<br>📂 <a href="414.4%20Sch%C3%BCler/414.48%20Absenzen-%20und%20Disziplinarwesen/">414.48</a> Absenzen- und Disziplinarwesen (3)</details> |
 | [414.6](414.6%20Unterricht/) | Unterricht | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.6%20Unterricht/414.619.2%20Stundentafel%20der%201.%20bis%203.%20Gymnasialklassen%20des%20Gymnasiums%20Solothurn.md">414.619.2</a> Stundentafel der 1. bis 3. Gymnasialklassen des Gymnasiums Solothurn<br>📄 <a href="414.6%20Unterricht/414.619.3%20Stundentafel%20der%201.%20bis%203.%20Gymnasialklassen%20des%20Gymnasiums%20Olten.md">414.619.3</a> Stundentafel der 1. bis 3. Gymnasialklassen des Gymnasiums Olten<br>📄 <a href="414.6%20Unterricht/414.62%20Verordnung%20%C3%BCber%20die%20Unterrichtssprache%20an%20den%20Mittelschulen.md">414.62</a> Verordnung über die Unterrichtssprache an den Mittelschulen<br>📄 <a href="414.6%20Unterricht/414.651%20Verordnung%20%C3%BCber%20den%20Religionsunterricht%20an%20den%20Kantonsschulen.md">414.651</a> Verordnung über den Religionsunterricht an den Kantonsschulen<br>📄 <a href="414.6%20Unterricht/414.675%20Wintersportlager%20der%20Kantonsschulen%20Olten%20und%20Solothurn.md">414.675</a> Wintersportlager der Kantonsschulen Olten und Solothurn<br>📄 <a href="414.6%20Unterricht/414.691%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Studienwochen%20an%20den%20Kantonsschulen.md">414.691</a> Verordnung über die Durchführung von Studienwochen an den Kantonsschulen<br>📄 <a href="414.6%20Unterricht/414.694.2%20Verordnung%20%C3%BCber%20die%20Abschlussreisen%20der%20Klassen%20der%20Kantonsschulen%20Olten%20und%20Solothurn.md">414.694.2</a> Verordnung über die Abschlussreisen der Klassen der Kantonsschulen Olten und Solothurn</details> |
 | [414.7](414.7%20Schulanlagen/) | Schulanlagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.7%20Schulanlagen/414.71%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Schulr%C3%A4umen%20und%20Schulanlagen%20der%20Kantons-%20und%20Berufsschulen.md">414.71</a> Verordnung über die Benützung von Schulräumen und Schulanlagen der Kantons- und Berufsschulen</details> |
 
