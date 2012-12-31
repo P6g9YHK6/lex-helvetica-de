@@ -3,28 +3,28 @@ sr: "842"
 title: "Bundesgesetz vom 21. März 2003 über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG)"
 short: "WFG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20130101/de"
+version_date: "2013-01-01"
 type: "Bundesgesetz"
 adopted: "2003-03-21"
 in_force_since: "2003-10-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Bundesgesetz über die Förderung von preisgünstigem Wohnraum 
+# Bundesgesetz über die Förderung von preisgünstigem Wohnraum
 
-## (Wohnraumförderungsgesetz, WFG)
+(Wohnraumförderungsgesetz, WFG)
 
-vom 21. März 2003 (Stand am 13. Juni 2006)
+vom 21. März 2003 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 108 der Bundesverfassung[^wohnraumförderungsgesetz_wfg-1], nach Einsicht in die Botschaft des Bundesrates vom 27. Februar 2002[^wohnraumförderungsgesetz_wfg-2],
+gestützt auf Artikel 108 der Bundesverfassung[^preamble-1], nach Einsicht in die Botschaft des Bundesrates vom 27. Februar 2002[^preamble-2],
 
 beschliesst:
 
-[^wohnraumförderungsgesetz_wfg-1]: SR 101 
-[^wohnraumförderungsgesetz_wfg-2]: BBl 2002 2829 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [BBl **2002** 2829](https://fedlex.data.admin.ch/eli/fga/2002/399)
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -67,7 +67,9 @@ Bei der Förderung ist darauf zu achten, dass:
 
 <sup>1</sup> Die Förderung richtet sich im Rahmen der bewilligten Kredite nach dem ausgewiesenen Bedarf an preisgünstigem Wohnraum.
 
-<sup>2</sup> Das Eidgenössische Volkswirtschaftsdepartement (Departement) kann nach den Bedürfnissen des Wohnungsmarktes Prioritäten festlegen.
+<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^art_6-1] kann nach den Bedürfnissen des Wohnungsmarktes Prioritäten festlegen.
+
+[^art_6-1]: Ausdruck gemäss Ziff. I 24 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 ([AS **2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 ### Art. 7 Erneuerung von bestehendem Wohnraum <a id="art-7"></a>
 
@@ -85,7 +87,7 @@ Der Bundesrat legt die besonderen Bedingungen fest, unter denen Bundeshilfe für
 
 <sup>2</sup> Wird die Auskunftspflicht verletzt, so gelangen die verwaltungsrechtlichen Sanktionen nach Artikel 40 des Subventionsgesetzes zur Anwendung.
 
-[^art_9-1]: SR 616.1 
+[^art_9-1]: [SR **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
 ## 2. Abschnitt: Preisgünstige Mietwohnungen
 
@@ -100,9 +102,7 @@ Zur Förderung werden eingesetzt:
 - a. zinslose oder zinsgünstige Darlehen;
 - b. Bürgschaften.
 
-### Art. 12[^art_12-1] <a id="art-12"></a>
-
-Zinslose oder zinsgünstige Darlehen
+### Art. 12[^art_12-1] Zinslose oder zinsgünstige Darlehen <a id="art-12"></a>
 
 <sup>1</sup> Das Bundesamt kann den Eigentümerinnen und Eigentümern sowie den Baurechtsberechtigten von Mietwohnungen Darlehen ausrichten, wenn:
 
@@ -125,7 +125,7 @@ Zinslose oder zinsgünstige Darlehen
 
 <sup>5</sup> Sie sind zu amortisieren.
 
-[^art_12-1]: Sistiert durch Ziff. I 14 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, vom 1. Jan. 2005 bis 31. Dez. 2008 (AS 2004 1633 1647; BBl 2003 5615). 
+[^art_12-1]: Sistiert durch Ziff. I 14 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, vom 1. Jan. 2005 bis 31. Dez. 2008 ([AS **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [BBl **2003** 5615](https://fedlex.data.admin.ch/eli/fga/2003/887)).
 
 ### Art. 13 Nebenkosten <a id="art-13"></a>
 
@@ -137,7 +137,7 @@ Die Eigentümerinnen und Eigentümer sowie die Baurechtsberechtigten sind verpfl
 
 ### Art. 15 Überprüfung der Voraussetzungen für die Zinsvergünstigung <a id="art-15"></a>
 
-<sup>1</sup> Die zuständigen Stellen überprüfen die Einhaltung der massgebenden Einkommens-, Vermögens- und Belegungsvorschriften.
+<sup>1</sup> Die zuständigen Stellen überprüfen die Einhaltung der massgebenden Einkommens‑, Vermögens- und Belegungsvorschriften.
 
 <sup>2</sup> Die Mieterinnen und Mieter haben ihnen die entsprechenden Auskünfte zu erteilen.
 
@@ -175,7 +175,7 @@ Die Eigentümerinnen und Eigentümer sowie die Baurechtsberechtigten sind verpfl
 
 <sup>2</sup> Zur Sicherung der Zweckerhaltung hat der Bund während dieser Zeit ein Kaufs- und Vorkaufsrecht in der Höhe des jeweiligen Ertragswertes, der bei zweckentsprechender Vermietung erzielt werden kann.
 
-<sup>3</sup> Das Zweckentfremdungsverbot sowie das damit verbundene Kaufs- und Vorkaufsrecht sind als öffentlich-rechtliche Eigentumsbeschränkungen im Grundbuch anzumerken.
+<sup>3</sup> Das Zweckentfremdungsverbot sowie das damit verbundene Kaufs- und Vorkaufs-recht sind als öffentlich-rechtliche Eigentumsbeschränkungen im Grundbuch anzumerken.
 
 <sup>4</sup> Kaufs- und Vorkaufsrecht können den Kantonen, Gemeinden sowie Organisationen des gemeinnützigen Wohnungsbaus abgetreten werden.
 
@@ -196,9 +196,7 @@ Zur Förderung werden eingesetzt:
 - a. zinslose oder zinsgünstige Darlehen;
 - b. Rückbürgschaften.
 
-### Art. 24[^art_24-1] <a id="art-24"></a>
-
-Zinslose oder zinsgünstige Darlehen
+### Art. 24[^art_24-1] Zinslose oder zinsgünstige Darlehen <a id="art-24"></a>
 
 <sup>1</sup> Das Bundesamt kann für Wohneigentum grundpfändlich sicherzustellende Darlehen ausrichten.
 
@@ -208,7 +206,7 @@ Zinslose oder zinsgünstige Darlehen
 
 <sup>4</sup> Das Bundesamt legt die Höhe der Pauschalbeträge fest.
 
-[^art_24-1]: Sistiert durch Ziff. I 14 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, vom 1. Jan. 2005 bis 31. Dez. 2008 (AS 2004 1633 1647; BBl 2003 5615). 
+[^art_24-1]: Sistiert durch Ziff. I 14 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, vom 1. Jan. 2005 bis 31. Dez. 2008 ([AS **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [BBl **2003** 5615](https://fedlex.data.admin.ch/eli/fga/2003/887)).
 
 ### Art. 25 Bemessung der Zinsvergünstigung <a id="art-25"></a>
 
@@ -386,7 +384,7 @@ Die Bundesversammlung beschliesst mit einfachem Bundesbeschluss zeitlich befrist
 
 ### Art. 48 Evaluation <a id="art-48"></a>
 
-Der Bundesrat sorgt für die wissenschaftliche Evaluation der Massnahmen nach diesem Gesetz. Das Departement erstattet nach Abschluss der Evaluation dem Bundesrat Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
+Der Bundesrat sorgt für die wissenschaftliche Evaluation der Massnahmen nach diesem Gesetz. Das WBF erstattet nach Abschluss der Evaluation dem Bundesrat Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
 
 ### Art. 49 Eidgenössische Kommission für Wohnungswesen <a id="art-49"></a>
 
@@ -396,7 +394,8 @@ Der Bundesrat sorgt für die wissenschaftliche Evaluation der Massnahmen nach di
 
 - a. berät den Bundesrat in Fragen des Wohnungswesens;
 - b. verfolgt die Auswirkungen dieses Gesetzes;
-- c. beobachtet die Entwicklung des Wohnungsmarktes; d. unterbreitet dem Bundesrat und dem Departement Vorschläge für Gesetzesänderungen und für die Vollzugstätigkeit.
+- c. beobachtet die Entwicklung des Wohnungsmarktes;
+- d. unterbreitet dem Bundesrat und dem WBF Vorschläge für Gesetzesänderungen und für die Vollzugstätigkeit.
 
 <sup>3</sup> Das Sekretariat der Kommission wird durch das Bundesamt geführt.
 
@@ -416,13 +415,13 @@ Der Bundesrat sorgt für die wissenschaftliche Evaluation der Massnahmen nach di
 
 <sup>2</sup> Personen, die gegen Absatz 1 oder gegen die Artikel 37 und 38 des Subventionsgesetzes vom 5. Oktober 1990[^art_51-1] verstossen, können von der Gewährung von Bundeshilfen nach diesem Gesetz oder nach anderen Erlassen des Bundes ausgeschlossen oder bei der Vergabe von Arbeiten des Bundes gesperrt werden.
 
-[^art_51-1]: SR 616.1 
+[^art_51-1]: [SR **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
 ### Art. 52 Strafbestimmungen <a id="art-52"></a>
 
 Für Vergehen, für die Erschleichung eines Vorteils und für die Strafverfolgung gelten die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 1990[^art_52-1].
 
-[^art_52-1]: SR 616.1 
+[^art_52-1]: [SR **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
 ### Art. 53 Ausserordentliche Massnahmen <a id="art-53"></a>
 
@@ -440,13 +439,13 @@ Ist die Empfängerin oder der Empfänger der Bundeshilfe nicht mehr in der Lage,
 
 <sup>4</sup> Für die Überprüfung der Nebenkosten sind die Schlichtungsbehörden nach dem Obligationenrecht[^art_54-1] zuständig.
 
-[^art_54-1]: SR 220 
+[^art_54-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ### Art. 55 Gesuchsbehandlung durch beauftragte Dritte <a id="art-55"></a>
 
 Werden Gesuche nach den Artikeln 24, 26, 36 und 37 durch beauftragte Dritte behandelt, so richtet sich das Verfahren nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^art_55-1].
 
-[^art_55-1]: SR 616.1 
+[^art_55-1]: [SR **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
 ### Art. 56 Rechtsschutz <a id="art-56"></a>
 
@@ -456,11 +455,11 @@ Werden Gesuche nach den Artikeln 24, 26, 36 und 37 durch beauftragte Dritte beha
 
 <sup>3</sup> Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-[^art_56-1]: Aufgehoben durch Anhang Ziff. 116 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
+[^art_56-1]: Aufgehoben durch Anhang Ziff. 116 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### Art. 57[^art_57-1] <a id="art-57"></a>
 
-[^art_57-1]: Aufgehoben durch Anhang Ziff. 116 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
+[^art_57-1]: Aufgehoben durch Anhang Ziff. 116 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ## 9. Abschnitt: Schlussbestimmungen
 
@@ -468,12 +467,11 @@ Werden Gesuche nach den Artikeln 24, 26, 36 und 37 durch beauftragte Dritte beha
 
 Folgende Erlasse werden aufgehoben:
 
-<sup>1.</sup> Das Bundesgesetz vom 19. März 1965[^art_58-1] über Massnahmen zur Förderung des Wohnungsbaus.
+- 1. Das Bundesgesetz vom 19. März 1965[^art_58-1] über Massnahmen zur Förderung des Wohnungsbaus.
+- 2. Der Bundesbeschluss vom 11. März 1971[^art_58-2] über die zusätzliche Finanzierung des Wohnungsbaus.
 
-<sup>2.</sup> Der Bundesbeschluss vom 11. März 1971[^art_58-2] über die zusätzliche Finanzierung des Wohnungsbaus.
-
-[^art_58-1]: [AS 1966 433, 1970 891, 1973 448 1116, 1977 2249 Ziff. I 622, 1991 362 Ziff. 2 415, 1992 288 Anhang Ziff. 40] 
-[^art_58-2]: [AS 1971 347] 
+[^art_58-1]: [[AS **1966** 433](https://fedlex.data.admin.ch/eli/oc/1966/433_449_449); [**1970** 891](https://fedlex.data.admin.ch/eli/oc/1970/891_891_891); [**1973** 448](https://fedlex.data.admin.ch/eli/oc/1973/448_448_448), [1116](https://fedlex.data.admin.ch/eli/oc/1973/1116_1116_1115); [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)Ziff. I, 622; [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)Ziff. 2, 415; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Anhang Ziff. 40]
+[^art_58-2]: [[AS **1971** 347](https://fedlex.data.admin.ch/eli/oc/1971/347_348_348)]
 
 ### Art. 59 Übergangsbestimmungen <a id="art-59"></a>
 
@@ -493,16 +491,20 @@ Folgende Erlasse werden aufgehoben:
 - b. weitere beteiligte Gläubiger einen wesentlichen Forderungsverzicht leisten;
 - c. die Eigentümerin oder der Eigentümer neue Mittel zur Finanzierung einsetzt.
 
-[^art_59-1]: SR 843 
+[^art_59-1]: [SR **843**](https://fedlex.data.admin.ch/eli/cc/1975/498_498_498)
 
 ### Art. 60 Altrechtlich gewährte Darlehen <a id="art-60"></a>
 
 Mit Inkrafttreten dieses Gesetzes verwaltet das Bundesamt die Darlehen, die gestützt auf den Bundesbeschluss vom 7. Oktober 1947[^art_60-1] über Wohnungsfürsorge für Bundespersonal gewährt wurden.
 
-[^art_60-1]: [BS 10 964; AS 1958 93. BBl 1994 III 895 Ziff. I 1] 
+[^art_60-1]: [BS **10** 964; [AS **1958** 93](https://fedlex.data.admin.ch/eli/oc/1958/93_93_97). [BBl **1994** III 895](https://fedlex.data.admin.ch/eli/fga/1994/3_895_884_821)Ziff. I 1]
 
 ### Art. 61 Referendum und Inkrafttreten <a id="art-61"></a>
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Oktober 2003[^art_61-1]
+
+[^art_61-1]: BRB vom 19. Aug. 2003
