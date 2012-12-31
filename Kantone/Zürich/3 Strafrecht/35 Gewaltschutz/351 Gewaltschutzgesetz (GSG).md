@@ -4,7 +4,7 @@ nr: "351"
 title: "Gewaltschutzgesetz"
 short: "GSG"
 link: "https://www.lexfind.ch/fe/de/tol/23422"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 in_force_since: "2007-04-01"
 source_format: "pdf"
@@ -195,13 +195,15 @@ b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
 ### Informations- und Mitteilungspflichten
 
-#### § 15. <a id="art-15"></a>
+#### § 15.[^art_15-1] <a id="art-15"></a>
 
-<sup>1</sup> Leben Unmündige im Haushalt der gefährdeten oder gefährdenden Person, so teilt die Polizei die angeordneten Schutzmassnahmen der zuständigen Vormundschaftsbehörde mit.
+<sup>1</sup> Leben Minderjährige im Haushalt der gefährdeten oder gefährdenden Person, so teilt die Polizei die angeordneten Schutzmassnahmen der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) mit.
 
 <sup>2</sup> Die Polizei informiert die gefährdete und die gefährdende Person über das weitere Verfahren und die spezialisierten Beratungsstellen. Sie übermittelt die Verfügung, mit der die Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen je einer Beratungsstelle für gefährdete und gefährdende Personen.
 
-<sup>3</sup> Die polizeilichen und haftrichterlichen Akten werden den Organen der Vormundschaftsbehörden und der Zivilrechtspflege auf Anfrage zugestellt.
+<sup>3</sup> Die polizeilichen und haftrichterlichen Akten werden der KESB und den Organen der Zivilrechtspflege auf Anfrage zugestellt.
+
+[^art_15-1]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 
 ### Beratungsstellen
 
@@ -209,7 +211,7 @@ b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
 <sup>1</sup> Der Kanton bezeichnet spezialisierte Beratungsstellen für gefährdende und gefährdete Personen und unterstützt die Tätigkeit dieser Organisationen.
 
-<sup>2</sup> Nach einer Mitteilung gemäss § 15 Abs. 2 nimmt die Beratungsstelle mit den gefährdeten und den gefährdenden Personen umgehend Kontakt auf. Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.
+<sup>2</sup> Nach einer Mitteilung gemäss § 15 Abs. 2 nimmt die Beratungsstelle mit den gefährdeten und den gefährdenden Personen umgehend Kontakt auf. Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.
 
 ### Interventionsstelle
 
@@ -235,7 +237,6 @@ b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
 #### § 19. <a id="art-19"></a>
 
-Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^art_19-1] wird wie folgt geändert: . . .[^art_19-2]
+Das Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie folgt geändert: . . .[^art_19-1]
 
-[^art_19-1]: LS 211.1.
-[^art_19-2]: Text siehe OS 61, 445.
+[^art_19-1]: Text siehe OS 61, 445.
