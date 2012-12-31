@@ -3,68 +3,66 @@ canton: "LU"
 nr: "854"
 title: "Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis"
 link: "https://srl.lu.ch/app/de/texts_of_law/854"
-version_date: "1990-02-01"
+version_date: "2013-01-01"
 type: "Anderes"
 adopted: "2020-11-10"
 in_force_since: "1990-02-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-## Nr. 854 Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis 
+# Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis
 
-## vom 26. Januar 1990 * (Stand 1. Februar 1990)
+vom 26.01.1990 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 359, 359a und 360 OR in der Fassung gemäss Bundesgesetz über die Revision des Zehnten Titels des Schweizerischen Obligationenrechts (Der Arbeitsvertrag) vom 25. Juni 1971[^vom_26_januar_1990_stand_1_februar_1990-1] ,
+gestützt auf die Artikel 359, 359a und 360 OR in der Fassung gemäss Bundesgesetz über die Revision des Zehnten Titels des Schweizerischen Obligationenrechts (Der Arbeitsvertrag) vom 25. Juni 1971[^preamble-1],
 
 stellt folgenden Normalarbeitsvertrag (NAV) auf:
 
-[^vom_26_januar_1990_stand_1_februar_1990-1]: SR 220. Bei den Hinweisen auf das OR in den folgenden Paragrafen und ihren Sachüberschriften wird auf diese Rechtsgrundlage nicht besonders hingewiesen. 
+[^preamble-1]: SR [220](https://db.clex.ch/link/Bund/220/de). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
-## I. Für vollbeschäftigte Arbeitnehmer
+## 1 Für vollbeschäftigte Arbeitnehmer
 
-### verhältnis einem besonderen Normalarbeitsvertrag unterstellt ist,
+### § 1 Geltungsbereich <a id="art-1"></a>
 
-### Kantone oder der Gemeinden, einem besonderen Normalarbeitsvertrag oder einem Gesamtarbeitsvertrag unterstellt sind.
+<sup>1</sup> Der Normalarbeitsvertrag gilt für das ganze Gebiet des Kantons Luzern.
 
-#### § 1 <a id="art-1"></a>
+<sup>2</sup> Sein Inhalt ist massgeblich, soweit nicht zwischen den Vertragsparteien rechtlich zulässige Abweichungen schriftlich vereinbart worden sind.
 
-2
+<sup>3</sup> Der Normalarbeitsvertrag wird angewendet auf alle Arbeitsverhältnisse zwischen Arbeitnehmern beiderlei Geschlechts (nachstehend Arbeitnehmer genannt), die ausschliesslich oder überwiegend hauswirtschaftliche Arbeiten in einem privaten, einem Geschäfts- oder einem Kollektivhaushalt (Heim, Pension, Anstalt, Krankenhaus usw.) verrichten, und ihren Arbeitgebern. Volontär- und Au-pair-Verhältnisse sind eingeschlossen, wenn nichts anderes vereinbart ist. Reglemente von Kollektivhaushalten müssen mindestens den Anforderungen dieses Normalarbeitsvertrages entsprechen.
 
-<sup>4</sup> Der Normalarbeitsvertrag gilt nicht a. für hauswirtschaftliche Arbeitsverhältnisse in der Landwirtschaft, wenn das Arbeits-
+<sup>4</sup> Der Normalarbeitsvertrag gilt nicht
 
-b. für amtlich anerkannte Haushaltlehrverhältnisse, c. für hauswirtschaftliche Arbeitnehmer, die dem öffentlichen Recht des Bundes, der
+- a. für hauswirtschaftliche Arbeitsverhältnisse in der Landwirtschaft, wenn das Arbeitsverhältnis einem besonderen Normalarbeitsvertrag unterstellt ist,
+- b. für amtlich anerkannte Haushaltlehrverhältnisse,
+- c. für hauswirtschaftliche Arbeitnehmer, die dem öffentlichen Recht des Bundes, der Kantone oder der Gemeinden, einem besonderen Normalarbeitsvertrag oder einem Gesamtarbeitsvertrag unterstellt sind.
 
-### Entstehung des Arbeitsverhältnisses
+### § 2 Entstehung des Arbeitsverhältnisses <a id="art-2"></a>
 
-#### § 2 <a id="art-2"></a>
+<sup>1</sup> Das Arbeitsverhältnis gemäss Normalarbeitsvertrag entsteht, wenn der Arbeitnehmer sich zur Leistung von Arbeit im Dienst des Arbeitgebers und der Arbeitgeber sich zur Entrichtung eines Lohnes verpflichtet.
 
-Das Arbeitsverhältnis gemäss Normalarbeitsvertrag entsteht, wenn der Arbeitnehmer sich zur Leistung von Arbeit im Dienst des Arbeitgebers und der Arbeitgeber sich zur Entrichtung eines Lohnes verpflichtet.
+### § 3 Vergütung bei persönlicher Vorstellung <a id="art-3"></a>
 
-### Vergütung bei persönlicher Vorstellung
+<sup>1</sup> Veranlasst der Arbeitgeber vor Vertragsabschluss, dass der Arbeitnehmer sich persönlich vorstellt, hat dieser Anrecht auf eine Vergütung der Fahrkosten, wenn diese Leistung nicht schriftlich wegbedungen worden ist.
 
-#### § 3 <a id="art-3"></a>
-
-Veranlasst der Arbeitgeber vor Vertragsabschluss, dass der Arbeitnehmer sich persönlich vorstellt, hat dieser Anrecht auf eine Vergütung der Fahrkosten, wenn diese Leistung nicht schriftlich wegbedungen worden ist.
-
-### Pflichten des Arbeitgebers
-
-#### § 4 <a id="art-4"></a>
+### § 4 Pflichten des Arbeitgebers <a id="art-4"></a>
 
 <sup>1</sup> Der Arbeitgeber hat die Persönlichkeit des Arbeitnehmers zu achten und auf dessen Gesundheit gebührend Rücksicht zu nehmen. Das gilt insbesondere gegenüber jugendlichen Arbeitnehmern unter 18 Jahren.
 
 <sup>2</sup> Der Arbeitnehmer hat die erforderlichen Schutzmassnahmen gegen Unfallgefahr vorzukehren.
 
-### 3
+### § 5 Pflichten des Arbeitnehmers <a id="art-5"></a>
 
-#### § 5 <a id="art-5"></a>
+<sup>1</sup> Der Arbeitnehmer hat die ihm übertragenen Arbeiten sorgfältig auszuführen. Er hat sich an die Hausordnung zu halten und ist nach Treu und Glauben zur Verschwiegenheit verpflichtet.
+
+<sup>2</sup> Der Arbeitnehmer ist für den Schaden verantwortlich, den er dem Arbeitgeber absichtlich oder fahrlässig zufügt.
+
+<sup>3</sup> Das Mass der Sorgfalt, für das der Arbeitnehmer einzustehen hat, bestimmt sich nach dem einzelnen Arbeitsverhältnis, unter Berücksichtigung des Berufsrisikos, des Bildungsgrades oder der Fachkenntnisse, die zu der Arbeit verlangt werden, sowie der Fähigkeiten und Eigenschaften des Arbeitnehmers, die der Arbeitgeber gekannt hat oder hätte kennen müssen.
 
 <sup>4</sup> Die Ersatzpflicht bei unbedeutenden Schäden besteht nur im Wiederholungsfall und ist auf die Hälfte eines monatlichen Barlohnes beschränkt. Die entsprechende Forderung darf vom Arbeitgeber nur bei der auf die Entdeckung des Schadens folgenden Lohnzahlung geltend gemacht werden.
 
-### Arbeitszeit und Ruhepause
-
-#### § 6 <a id="art-6"></a>
+### § 6 Arbeitszeit und Ruhepause <a id="art-6"></a>
 
 <sup>1</sup> Die tägliche Arbeitszeit beträgt höchstens neun Stunden. Sie endet in der Regel spätestens um 19.30 Uhr. Die wöchentliche Arbeitszeit darf in der Regel 45 Stunden nicht überschreiten. Essenszeit und Arbeiten für persönliche Bedürfnisse werden nicht als Arbeitszeit angerechnet.
 
@@ -72,9 +70,7 @@ Veranlasst der Arbeitgeber vor Vertragsabschluss, dass der Arbeitnehmer sich per
 
 <sup>3</sup> Jugendlichen Arbeitnehmern ist eine zusammenhängende Ruhezeit von mindestens zehn Stunden zu gewähren.
 
-### Überstundenarbeit
-
-#### § 7 <a id="art-7"></a>
+### § 7 Überstundenarbeit <a id="art-7"></a>
 
 <sup>1</sup> Im Einverständnis mit dem Arbeitgeber kann der Arbeitnehmer die Überstundenarbeit durch Freizeit von mindestens gleicher Dauer ausgleichen.
 
@@ -82,9 +78,15 @@ Veranlasst der Arbeitgeber vor Vertragsabschluss, dass der Arbeitnehmer sich per
 
 <sup>3</sup> Der Arbeitgeber hat eine einwandfreie Kontrolle der Überstunden zu führen. Die Überstunden sind am Ende jeden Monats abzurechnen. Sie sind im Verlauf der nächsten drei Monate durch Freizeit auszugleichen.
 
-#### § 8 <a id="art-8"></a>
+### § 8 Freizeit <a id="art-8"></a>
 
-4
+<sup>1</sup> Der Arbeitnehmer hat jede Woche Anspruch auf einen ganzen und einen halben freien Tag ohne Verpflichtung zur Arbeitsbereitschaft am Abend. Der ganze freie Tag soll, wenn möglich, am Sonntag gewährt werden.
+
+<sup>2</sup> Wo die Verhältnisse die Freigabe des ganzen Sonntags nicht regelmässig erlauben, wird ein bestimmter anderer Wochentag als wöchentlicher Ruhetag eingeräumt.
+
+<sup>3</sup> Wird ein Arbeitnehmer an einem gesetzlich anerkannten Feiertag, der nicht auf einen Sonntag fällt, beansprucht, ist ihm zusätzlich ein freier Tag zu gewähren.
+
+<sup>4</sup> Am Sonntag und an gesetzlichen Feiertagen ist die Arbeit auf das dringend Notwendige zu beschränken.
 
 <sup>5</sup> Mit Zustimmung des Arbeitnehmers können ausnahmsweise mehrere freie Halbtage zusammengelegt oder es können für einen ganzen freien Tag zwei freie Halbtage gewährt werden.
 
@@ -96,17 +98,13 @@ Veranlasst der Arbeitgeber vor Vertragsabschluss, dass der Arbeitnehmer sich per
 
 <sup>9</sup> Der Arbeitgeber hat Rücksicht zu nehmen auf die Bestrebungen des Arbeitnehmers, an Bildungsveranstaltungen teilzunehmen.
 
-### Feriendauer
-
-#### § 9 <a id="art-9"></a>
+### § 9 Feriendauer <a id="art-9"></a>
 
 <sup>1</sup> Der Arbeitgeber hat dem Arbeitnehmer jedes Dienstjahr wenigstens vier Wochen, dem Arbeitnehmer bis zum vollendeten 20. Altersjahr wenigstens fünf Wochen Ferien zu gewähren. Bei Erreichung des 50. Altersjahres oder nach zehn Dienstjahren beim gleichen Arbeitgeber sind fünf Wochen Ferien zu gewähren.
 
 <sup>2</sup> Für ein unvollständiges Dienstjahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im betreffenden Dienstjahr zu gewähren.
 
-### Ferienkürzung
-
-#### § 10 <a id="art-10"></a>
+### § 10 Ferienkürzung <a id="art-10"></a>
 
 <sup>1</sup> Ist der Arbeitnehmer durch sein Verschulden während eines Dienstjahres insgesamt um mehr als einen Monat an der Arbeitsleistung verhindert, kann der Arbeitgeber die Ferien für jeden vollen Monat der Verhinderung um einen Zwölftel kürzen.
 
@@ -114,15 +112,13 @@ Veranlasst der Arbeitgeber vor Vertragsabschluss, dass der Arbeitnehmer sich per
 
 <sup>3</sup> Die Ferien dürfen vom Arbeitgeber auch nicht gekürzt werden, wenn eine Arbeitnehmerin wegen Schwangerschaft und Niederkunft bis zu zwei Monaten an der Arbeitsleistung verhindert ist.
 
-### 5
+### § 11 Zusammenhang und Zeitpunkt der Ferien <a id="art-11"></a>
 
-#### § 11 <a id="art-11"></a>
+<sup>1</sup> Die Ferien sind in der Regel im Verlauf des betreffenden Dienstjahres zu gewähren; wenigstens zwei Ferienwochen müssen zusammenhängen.
 
 <sup>2</sup> Der Zeitpunkt der Ferien wird frühzeitig im gegenseitigen Einvernehmen festgesetzt, wobei auf die beidseitigen Bedürfnisse gebührend Rücksicht zu nehmen ist. Die Zeit, während der sich der Arbeitnehmer mit dem Arbeitgeber auf Reisen oder in den Ferien befindet, gilt ohne besondere Abmachung nicht als Ferien.
 
-### Lohn für Ferienzeit
-
-#### § 12 <a id="art-12"></a>
+### § 12 Lohn für Ferienzeit <a id="art-12"></a>
 
 <sup>1</sup> Der Arbeitgeber hat dem Arbeitnehmer für die Ferien den gesamten darauf entfallenden Barlohn und die Entschädigung für ausfallenden Naturallohn zu entrichten.
 
@@ -130,9 +126,7 @@ Veranlasst der Arbeitgeber vor Vertragsabschluss, dass der Arbeitnehmer sich per
 
 <sup>3</sup> Leistet der Arbeitnehmer während der Ferien entgeltliche Arbeit für einen Dritten und werden dadurch die berechtigten Interessen des Arbeitgebers verletzt, kann dieser den Ferienlohn verweigern und bereits bezahlten Ferienlohn zurückverlangen.
 
-### Lohn
-
-#### § 13 <a id="art-13"></a>
+### § 13 Lohn <a id="art-13"></a>
 
 <sup>1</sup> Der Arbeitnehmer hat Anspruch auf Lohn.
 
@@ -140,23 +134,31 @@ Veranlasst der Arbeitgeber vor Vertragsabschluss, dass der Arbeitnehmer sich per
 
 <sup>3</sup> Er besteht in der Regel aus Barlohn und Naturallohn.
 
-### Barlohn
-
-#### § 14 <a id="art-14"></a>
+### § 14 Barlohn <a id="art-14"></a>
 
 <sup>1</sup> Der Barlohn ist der Teil des Lohnes, der dem Arbeitnehmer bar ausbezahlt wird.
 
 <sup>2</sup> Wird keine Vereinbarung über den Barlohn getroffen, gilt ein Barlohn, der den üblichen Ansätzen nach Alter und beruflicher Erfahrung des Arbeitnehmers entspricht und den Anforderungen der Stelle angemessen ist, als vereinbart.
 
-#### § 15 <a id="art-15"></a>
+### § 15 Naturallohn <a id="art-15"></a>
 
-6
+<sup>1</sup> Der Naturallohn setzt sich aus der Gewährung von Unterkunft und Verpflegung und der Besorgung der Wäsche zusammen.
 
-#### § 16 <a id="art-16"></a>
+<sup>2</sup> Der ordentliche Naturallohn umfasst gesunde und ausreichende Verpflegung, ein eigenes Zimmer, das abschliessbar, wohnlich eingerichtet, gut beleuchtet und heizbar ist und den gesundheitlichen Anforderungen genügt, sowie eine ausreichende Wasch- und Badegelegenheit.
 
-Lohnanspruch bei Verhinderung der Arbeitsleistung
+<sup>3</sup> Wird der Naturallohn nicht oder nicht vollständig gewährt, tritt an seine Stelle eine entsprechende Barentschädigung nach den Ansätzen der AHV.
 
-<sup>1</sup> Wird der Arbeitnehmer aus Gründen, die in seiner Person liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes, ohne sein Verschulden an der Arbeitsleistung verhindert, hat ihm der Arbeitgeber, sofern das Arbeitsverhältnis mehr als drei Monate gedauert hat oder zum vornherein für mehr als drei Monate eingegangen worden ist, den Barlohn zusammen mit einer Vergütung für ausgefallenen Naturallohn wie folgt zu entrichten: nach Beendigung der Probezeit im 1. Dienstjahr während drei Wochen, ab dem 2. Dienstjahr während eines Monats, ab dem 4. Dienstjahr während zweier Monate, ab dem 6. Dienstjahr während dreier Monate, ab dem 11. Dienstjahr während vier Monaten, ab dem 16. Dienstjahr während fünf Monaten, ab dem 21. Dienstjahr während sechs Monaten.
+### § 16 Lohnanspruch bei Verhinderung der Arbeitsleistung <a id="art-16"></a>
+
+<sup>1</sup> Wird der Arbeitnehmer aus Gründen, die in seiner Person liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes, ohne sein Verschulden an der Arbeitsleistung verhindert, hat ihm der Arbeitgeber, sofern das Arbeitsverhältnis mehr als drei Monate gedauert hat oder zum vornherein für mehr als drei Monate eingegangen worden ist, den Barlohn zusammen mit einer Vergütung für ausgefallenen Naturallohn wie folgt zu entrichten:
+
+- a. nach Beendigung der Probezeit im 1. Dienstjahr während drei Wochen,
+- b. ab dem 2. Dienstjahr während eines Monats,
+- c. ab dem 4. Dienstjahr während zweier Monate,
+- d. ab dem 6. Dienstjahr während dreier Monate,
+- e. ab dem 11. Dienstjahr während vier Monaten,
+- f. ab dem 16. Dienstjahr während fünf Monaten,
+- g. ab dem 21. Dienstjahr während sechs Monaten.
 
 <sup>2</sup> Bei Schwangerschaft und Niederkunft der Arbeitnehmerin hat der Arbeitgeber den Lohn im gleichen Umfang zu entrichten.
 
@@ -164,21 +166,19 @@ Lohnanspruch bei Verhinderung der Arbeitsleistung
 
 <sup>4</sup> Die Lohnzahlung wird bei Krankheit oder Unfall ausgesetzt oder gekürzt, wenn die Arbeitsunfähigkeit nachweisbar ganz oder teilweise auf Krankheit oder Unfallfolgen zurückgeht, die bei Stellenantritt vorhanden waren.
 
-#### § 17 <a id="art-17"></a>
-
-Pflege und ärztliche Behandlung bei Hausgemeinschaft
+### § 17 Pflege und ärztliche Behandlung bei Hausgemeinschaft <a id="art-17"></a>
 
 <sup>1</sup> Wird der Arbeitnehmer durch Krankheit, Unfall, Schwangerschaft und Niederkunft an der Arbeitsleistung verhindert, sorgt der Arbeitgeber im Einvernehmen mit dem Arbeitnehmer für die Beiziehung eines Arztes und kommt für die Pflege und ärztliche Behandlung auf. Es gelten die gleichen Fristen wie bei der Lohnzahlungspflicht bei Verhinderung der Arbeitsleistung (§ 16 Abs. 1).
 
-<sup>2</sup> Hat der Arbeitgeber die von ihm zu übernehmenden Prämien an die in Betracht fallende Versicherung geleistet, geht seine Verpflichtung nur so weit, als nicht die Versicherung aufkommt. 7
+<sup>2</sup> Hat der Arbeitgeber die von ihm zu übernehmenden Prämien an die in Betracht fallende Versicherung geleistet, geht seine Verpflichtung nur so weit, als nicht die Versicherung aufkommt.
 
-#### § 18 <a id="art-18"></a>
+### § 18 Krankenversicherung <a id="art-18"></a>
 
-Krankenversicherung
+<sup>1</sup> Der Arbeitgeber hat dafür zu sorgen, dass der Arbeitnehmer gegen die wirtschaftlichen Folgen von Krankheit versichert ist. Die Wahl des Versicherungsträgers ist Sache der direkten Verständigung zwischen Arbeitgeber und Arbeitnehmer. Ist eine solche nicht möglich, bestimmt der Arbeitnehmer die Kasse. Hat der Arbeitgeber, der nach Absprache die Krankenversicherung abschliessen sollte, keine oder eine ungenügende Krankenversicherung abgeschlossen, hat er die nachfolgend aufgeführten Leistungen selbst zu erbringen. Es sind folgende Leistungen zu versichern:
 
-<sup>1</sup> Der Arbeitgeber hat dafür zu sorgen, dass der Arbeitnehmer gegen die wirtschaftlichen Folgen von Krankheit versichert ist. Die Wahl des Versicherungsträgers ist Sache der direkten Verständigung zwischen Arbeitgeber und Arbeitnehmer. Ist eine solche nicht möglich, bestimmt der Arbeitnehmer die Kasse. Hat der Arbeitgeber, der nach Absprache die Krankenversicherung abschliessen sollte, keine oder eine ungenügende Krankenversicherung abgeschlossen, hat er die nachfolgend aufgeführten Leistungen selbst zu erbringen. Es sind folgende Leistungen zu versichern: a. ärztliche Behandlung und Arznei, b. Spitalkosten in der allgemeinen Abteilung öffentlicher Krankenanstalten, c. ein pro Arbeitsjahr einmal aufgeschobenes Krankentaggeld in der Höhe von 80 Prozent des bei Versicherungsbeginn vereinbarten Bar- und Naturallohnes ab dem
-
-- 31. Krankheitstag. Die Versicherung hat Taggeld für höchstens 720 Tage innerhalb von 900 aufeinanderfolgenden Tagen zu umfassen, auch wenn das Arbeitsverhältnis vor Krankheitsende aufgelöst wird. Die Versicherung für Krankentaggeld ist stets der eingetretenen Lohnentwicklung anzupassen.
+- a. ärztliche Behandlung und Arznei,
+- b. Spitalkosten in der allgemeinen Abteilung öffentlicher Krankenanstalten,
+- c. ein pro Arbeitsjahr einmal aufgeschobenes Krankentaggeld in der Höhe von 80 Prozent des bei Versicherungsbeginn vereinbarten Bar- und Naturallohnes ab dem 31. Krankheitstag. Die Versicherung hat Taggeld für höchstens 720 Tage innerhalb von 900 aufeinanderfolgenden Tagen zu umfassen, auch wenn das Arbeitsverhältnis vor Krankheitsende aufgelöst wird. Die Versicherung für Krankentaggeld ist stets der eingetretenen Lohnentwicklung anzupassen.
 
 <sup>2</sup> Für Schwangerschaft und Niederkunft hat die Versicherung die gleichen Leistungen wie bei Krankheit zu umfassen, sofern die Versicherte bis zum Tag ihrer Niederkunft während wenigstens 270 Tagen versichert gewesen ist.
 
@@ -188,42 +188,45 @@ Krankenversicherung
 
 <sup>5</sup> Die Prämien der Krankenversicherung gehen mindestens zur Hälfte zu Lasten des Arbeitgebers.
 
-#### § 19 <a id="art-19"></a>
+### § 19 Unfallversicherung <a id="art-19"></a>
 
-Unfallversicherung Der Arbeitgeber hat den Arbeitnehmer obligatorisch gemäss den Bestimmungen des Bundesgesetzes über die Unfallversicherung (UVG)[^art_19-1]  gegen Berufsunfälle, Berufskrankheiten und Nichtberufsunfälle zu versichern. Die Prämien für die obligatorische Versicherung gegen Berufsunfälle und Berufskrankheiten gehen zu Lasten des Arbeitgebers, die Prämien für die obligatorische Nichtberufsunfallversicherung zu Lasten des Arbeitnehmers. Abweichende Vereinbarungen zugunsten des Arbeitnehmers bleiben vorbehalten.
+<sup>1</sup> Der Arbeitgeber hat den Arbeitnehmer obligatorisch gemäss den Bestimmungen des Bundesgesetzes über die Unfallversicherung (UVG)[^art_19-1] gegen Berufsunfälle, Berufskrankheiten und Nichtberufsunfälle zu versichern. Die Prämien für die obligatorische Versicherung gegen Berufsunfälle und Berufskrankheiten gehen zu Lasten des Arbeitgebers, die Prämien für die obligatorische Nichtberufsunfallversicherung zu Lasten des Arbeitnehmers. Abweichende Vereinbarungen zugunsten des Arbeitnehmers bleiben vorbehalten.
 
-<sup>2</sup> <sup>SR 832.20</sup> 8
+[^art_19-1]: SR [832.20](https://db.clex.ch/link/Bund/832.20/de)
 
-[^art_19-1]: Nach Ablauf der Probezeit kann im ersten Dienstjahr gegenseitig schriftlich oder mündlich auf Monatsende gekündigt werden, unter Einhaltung einer Kündigungsfrist von einem Monat. Hat das Arbeitsverhältnis mehr als ein Jahr gedauert, beträgt die Kündigungsfrist zwei Monate und ab dem zehnten Dienstjahr drei Monate. Wer kündigt, muss auf Verlangen der anderen Vertragspartei die Kündigung schriftlich begründen. 
+### § 20 Berufliche Vorsorge <a id="art-20"></a>
 
-### Berufliche Vorsorge
+<sup>1</sup> Der Arbeitgeber versichert die der obligatorischen beruflichen Vorsorge unterstellten Arbeitnehmer nach den Bestimmungen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^art_20-1] bei einer registrierten Vorsorgeeinrichtung. Über das BVG[^art_20-2] hinausgehende Vereinbarungen zugunsten des Arbeitnehmers bleiben vorbehalten.
 
-### hinausgehende Vereinbarungen zugunsten des Arbeitnehmers
+[^art_20-1]: SR [831.40](https://db.clex.ch/link/Bund/831.40/de)
+[^art_20-2]: SR [831.40](https://db.clex.ch/link/Bund/831.40/de)
 
-#### § 20 <a id="art-20"></a>
-
-Der Arbeitgeber versichert die der obligatorischen beruflichen Vorsorge unterstellten Arbeitnehmer nach den Bestimmungen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^art_20-1] bei einer registrierten Vorsorgeeinrichtung. Über das BVG[^art_20-2] bleiben vorbehalten.
-
-[^art_20-1]: SR 831.40
-[^art_20-2]: SR 831.40
-
-### Andere Sozialversicherungen
-
-#### § 21 <a id="art-21"></a>
+### § 21 Andere Sozialversicherungen <a id="art-21"></a>
 
 <sup>1</sup> Der Arbeitgeber hat mit der zuständigen Ausgleichskasse über die gesetzlichen Beiträge an die AHV/IV/EO und ALV abzurechnen. Die Beiträge gehen je zur Hälfte zu Lasten des Arbeitgebers und des Arbeitnehmers. Abweichende Vereinbarungen zugunsten des Arbeitnehmers bleiben vorbehalten.
 
 <sup>2</sup> Der Arbeitgeber hat mit der zuständigen Stelle über weitere obligatorische Sozialversicherungsbeiträge abzurechnen. Soweit eine Beteiligung des Arbeitnehmers gesetzlich vorgesehen ist, bleiben abweichende Vereinbarungen zugunsten des Arbeitnehmers vorbehalten.
 
-#### § 22 <a id="art-22"></a>
+### § 22 Kündigung <a id="art-22"></a>
 
-9
+<sup>1</sup> Die ersten vier Wochen nach Stellenantritt gelten als Probezeit, in der es jeder Vertragspartei freisteht, das Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von sieben Tagen aufzulösen.
 
-#### § 23 <a id="art-23"></a>
+<sup>2</sup> Nach Ablauf der Probezeit kann im ersten Dienstjahr gegenseitig schriftlich oder mündlich auf Monatsende gekündigt werden, unter Einhaltung einer Kündigungsfrist von einem Monat. Hat das Arbeitsverhältnis mehr als ein Jahr gedauert, beträgt die Kündigungsfrist zwei Monate und ab dem zehnten Dienstjahr drei Monate. Wer kündigt, muss auf Verlangen der anderen Vertragspartei die Kündigung schriftlich begründen.
 
-Kündigung zur Unzeit
+<sup>3</sup> Die Kündigung muss am letzten Arbeitstag des Kündigungsmonats der anderen Vertragspartei zugegangen sein.
 
-<sup>1</sup> Nach Ablauf der Probezeit darf der Arbeitgeber das Arbeitsverhältnis nicht kündigen, a. während der Arbeitnehmer schweizerischen obligatorischen Militärdienst, Zivilschutzdienst, Militärischen Frauendienst oder Rotkreuzdienst leistet und, sofern die Dienstleistung mehr als zwölf Tage dauert, während vier Wochen vorher und nachher, b. während der Arbeitnehmer ohne eigenes Verschulden durch Krankheit oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert ist, und zwar im ersten Dienstjahr während 30 Tagen, ab zweitem bis und mit fünftem Dienstjahr während 90 Tagen und ab sechstem Dienstjahr während 180 Tagen, c. während die Arbeitnehmerin schwanger ist und in den 16 Wochen nach der Niederkunft, d. während der Arbeitnehmer mit Zustimmung des Arbeitgebers an einer von der zuständigen Bundesbehörde angeordneten Dienstleistung für eine Hilfsaktion im Ausland teilnimmt.
+<sup>4</sup> Der Arbeitnehmer verlässt die Stelle am letzten Tag der Kündigungsfrist; fällt dieser auf einen Sonntag oder Feiertag, kann der Arbeitnehmer die Stelle am vorangehenden Werktag verlassen.
+
+<sup>5</sup> Die fristlose Auflösung des Arbeitsverhältnisses aus wichtigen Gründen (Art. 337 OR) und wegen Lohngefährdung (Art. 337a OR) bleibt vorbehalten. Die fristlose Vertragsauflösung ist schriftlich zu begründen, wenn die andere Vertragspartei es verlangt. Die fristlose Entlassung eines minderjährigen oder unter umfassender Beistandschaft stehenden Arbeitnehmers ist seinem gesetzlichen Vertreter vorgängig anzuzeigen.
+
+### § 23 Kündigung zur Unzeit <a id="art-23"></a>
+
+<sup>1</sup> Nach Ablauf der Probezeit darf der Arbeitgeber das Arbeitsverhältnis nicht kündigen,
+
+- a. während der Arbeitnehmer schweizerischen obligatorischen Militärdienst, Zivilschutzdienst, Militärischen Frauendienst oder Rotkreuzdienst leistet und, sofern die Dienstleistung mehr als zwölf Tage dauert, während vier Wochen vorher und nachher,
+- b. während der Arbeitnehmer ohne eigenes Verschulden durch Krankheit oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert ist, und zwar im ersten Dienstjahr während 30 Tagen, ab zweitem bis und mit fünftem Dienstjahr während 90 Tagen und ab sechstem Dienstjahr während 180 Tagen,
+- c. während die Arbeitnehmerin schwanger ist und in den 16 Wochen nach der Niederkunft,
+- d. während der Arbeitnehmer mit Zustimmung des Arbeitgebers an einer von der zuständigen Bundesbehörde angeordneten Dienstleistung für eine Hilfsaktion im Ausland teilnimmt.
 
 <sup>2</sup> Die Kündigung, die während einer der in Absatz 1 festgesetzten Sperrfristen erklärt wird, ist nichtig; ist dagegen die Kündigung vor Beginn einer solchen Frist erfolgt, aber die Kündigungsfrist bis dahin noch nicht abgelaufen, wird deren Ablauf unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt.
 
@@ -231,17 +234,13 @@ Kündigung zur Unzeit
 
 <sup>4</sup> Nach Ablauf der Probezeit darf der Arbeitnehmer das Arbeitsverhältnis nicht kündigen, wenn ein Vorgesetzter, dessen Funktionen er auszuüben vermag, oder der Arbeitgeber selbst wegen der in Absatz 1a angeführten Dienstleistungen an der Ausübung der Tätigkeit verhindert ist und der Arbeitnehmer dessen Tätigkeit während der Verhinderung zu übernehmen hat. Die Absätze 2 und 3 sind entsprechend anzuwenden.
 
-#### § 24 <a id="art-24"></a>
-
-Ungerechtfertigte Entlassung
+### § 24 Ungerechtfertigte Entlassung <a id="art-24"></a>
 
 <sup>1</sup> Entlässt der Arbeitgeber den Arbeitnehmer ohne wichtigen Grund und ohne Einhaltung der Kündigungsfrist oder verweigert er ihm den Stellenantritt, hat der Arbeitnehmer Anspruch auf den Barlohn und die Vergütung für die entfallenen Naturalien für die Zeit bis zum Ablauf der Kündigungsfrist sowie auf Ersatz weiteren Schadens.
 
-<sup>2</sup> Der Arbeitnehmer muss sich auf den Lohn anrechnen lassen, was er wegen Verhinderung an der Arbeitsleistung erspart oder durch anderweitige Arbeit erworben oder zu erwerben absichtlich unterlassen hat. 10
+<sup>2</sup> Der Arbeitnehmer muss sich auf den Lohn anrechnen lassen, was er wegen Verhinderung an der Arbeitsleistung erspart oder durch anderweitige Arbeit erworben oder zu erwerben absichtlich unterlassen hat.
 
-#### § 25 <a id="art-25"></a>
-
-Ungerechtfertigter Nichtantritt oder Verlassen der Arbeitsstelle
+### § 25 Ungerechtfertigter Nichtantritt oder Verlassen der Arbeitsstelle <a id="art-25"></a>
 
 <sup>1</sup> Tritt der Arbeitnehmer ohne wichtigen Grund die Arbeitsstelle nicht an oder verlässt er sie fristlos, hat der Arbeitgeber Anspruch auf eine Entschädigung, die einem Viertel des Lohnes für einen Monat entspricht; ausserdem hat er Anspruch auf Ersatz weiteren Schadens.
 
@@ -249,47 +248,51 @@ Ungerechtfertigter Nichtantritt oder Verlassen der Arbeitsstelle
 
 <sup>3</sup> Erlischt der Anspruch auf Entschädigung nicht durch Verrechnung, ist er durch Klage oder Betreibung innert 30 Tagen seit dem Nichtantritt oder Verlassen der Arbeitsstelle geltend zu machen; andernfalls ist der Anspruch verwirkt.
 
-#### § 26 <a id="art-26"></a>
-
-Zeugnis
+### § 26 Zeugnis <a id="art-26"></a>
 
 <sup>1</sup> Der Arbeitnehmer kann jederzeit vom Arbeitgeber ein Zeugnis verlangen, das sich über die Art und Dauer des Arbeitsverhältnisses sowie über seine Leistungen und sein Verhalten ausspricht.
 
 <sup>2</sup> Auf besonderes Verlangen des Arbeitnehmers hat sich das Zeugnis auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
 
-#### § 27 <a id="art-27"></a>
+### § 27 Abgangsentschädigung <a id="art-27"></a>
 
-Abgangsentschädigung Endigt das Arbeitsverhältnis nach 20 oder mehr Dienstjahren und ist der Arbeitnehmer mindestens 50 Jahre alt, hat er Anrecht auf eine Abgangsentschädigung, die dem Lohn für mindestens sechs Monate entspricht.
+<sup>1</sup> Endigt das Arbeitsverhältnis nach 20 oder mehr Dienstjahren und ist der Arbeitnehmer mindestens 50 Jahre alt, hat er Anrecht auf eine Abgangsentschädigung, die dem Lohn für mindestens sechs Monate entspricht.
 
-## II. Für nicht vollbeschäftigte hauswirtschaftliche Arbeitnehmer 
+## 2 Für nicht vollbeschäftigte hauswirtschaftliche Arbeitnehmer
 
 ### § 28 <a id="art-28"></a>
 
-11
+<sup>1</sup> Nicht vollbeschäftigte hauswirtschaftliche Arbeitnehmer im Sinn dieses Normalarbeitsvertrages sind alle Teilzeitangestellten, die regelmässig, aber nicht vollbeschäftigt in einem privaten, einem Geschäfts- oder einem Kollektivhaushalt als Halbtags-Hausangestellte, Spetterin (Stundenfrau), Raumpflegerin, Lingeriehilfe, Glätterin, Flickerin, Näherin usw. arbeiten. Diese Bezeichnungen gelten auch für männliche Teilzeitangestellte.
 
-<sup>2</sup> Für die hauswirtschaftlichen Teilzeitangestellten gelten sinngemäss die Bestimmungen des Teils I dieses Normalarbeitsvertrages für vollbeschäftigte hauswirtschaftliche Arbeitnehmer, insbesondere über den Geltungsbereich §   1 Absätze 1 und 4c, die Entstehung des Arbeitsverhältnisses §   2, die Pflichten des Arbeitgebers §   4, die Pflichten des Arbeitnehmers §   5, die Freizeit §   8, die Ferien §§ 9, 10, 11, 12, den Lohnanspruch bei Verhinderung der Arbeitsleistung § 16,
+<sup>2</sup> Für die hauswirtschaftlichen Teilzeitangestellten gelten sinngemäss die Bestimmungen des Teils I dieses Normalarbeitsvertrages für vollbeschäftigte hauswirtschaftliche Arbeitnehmer, insbesondere über
 
-| die Versicherungen: | Krankenversicherung | § 18, |
-|---|---|---|
-| Unfallversicherung | § 19, |
-| Berufliche Vorsorge | § 20, |
-| AHV, IV, EO, ALV | § 21, |
-| die Kündigung: | Probezeit | § 22 Absatz 1, |
-| Austritt | § 22 Absatz 4, |
-| fristlose Auflösung | § 22 Absatz 5, |
-| die Kündigung zur Unzeit | § 23, |
-| die ungerechtfertigte Entlassung | § 24, |
-| den ungerechtfertigten Nichtantritt oder das Verlassen der Ar- | § 25, |
+- a. den Geltungsbereich · § 1 Absätze 1 und 4c,
+- b. die Entstehung des Arbeitsverhältnisses · § 2,
+- c. die Pflichten des Arbeitgebers · § 4,
+- d. die Pflichten des Arbeitnehmers · § 5,
+- e. die Freizeit · § 8,
+- f. die Ferien · §§ 9, 10, 11, 12,
+- g. den Lohnanspruch bei Verhinderung der Arbeitsleistung · § 16,
+- h. die Versicherungen:
+  - 1. Krankenversicherung · § 18,
+  - 2. Unfallversicherung · § 19,
+  - 3. Berufliche Vorsorge · § 20,
+  - 4. AHV, IV, EO, ALV · § 21,
+- i. die Kündigung:
+  - 1. Probezeit · § 22 Absatz 1,
+  - 2. Austritt · § 22 Absatz 4,
+  - 3. fristlose Auflösung · § 22 Absatz 5,
+- k. die Kündigung zur Unzeit · § 23,
+- l. die ungerechtfertigte Entlassung · § 24,
+- m. den ungerechtfertigten Nichtantritt oder das Verlassen der Arbeitsstelle · § 25,
+- n. das Zeugnis · § 26,
+- o. die Abgangsentschädigung · § 27.
 
-beitsstelle das Zeugnis § 26, die Abgangsentschädigung § 27.
+### § 29 Arbeitszeit <a id="art-29"></a>
 
-### § 29 <a id="art-29"></a>
+<sup>1</sup> Die Arbeitszeit ist zu vereinbaren.
 
-Arbeitszeit Die Arbeitszeit ist zu vereinbaren.
-
-### § 30 <a id="art-30"></a>
-
-Lohn
+### § 30 Lohn <a id="art-30"></a>
 
 <sup>1</sup> Der Arbeitgeber hat dem Arbeitnehmer Stunden-, Wochen- oder Monatslohn zu bezahlen. Die Lohnart ist vor Stellenantritt zu vereinbaren. Wird keine Vereinbarung getroffen, gilt der Monatslohn als vereinbart.
 
@@ -299,34 +302,34 @@ Lohn
 
 <sup>4</sup> Bei Stundenlohn entfällt ein besonderer Lohnzuschlag für Überstunden.
 
-<sup>5</sup> Allfälliger Naturallohn ist zu vereinbaren, namentlich, ob und welche Hauptmahlzeiten vom Arbeitgeber gewährt werden. Wird keine Vereinbarung getroffen, ist zu vermuten, dass die Arbeit ausschliesslich durch Barlohn entschädigt wird. 12
+<sup>5</sup> Allfälliger Naturallohn ist zu vereinbaren, namentlich, ob und welche Hauptmahlzeiten vom Arbeitgeber gewährt werden. Wird keine Vereinbarung getroffen, ist zu vermuten, dass die Arbeit ausschliesslich durch Barlohn entschädigt wird.
 
 <sup>6</sup> Wird der Naturallohn nicht oder nicht vollständig gewährt, tritt an seine Stelle eine entsprechende Entschädigung nach den Ansätzen der AHV.
 
-### § 31 <a id="art-31"></a>
-
-Kündigung und Beendigung des Arbeitsverhältnisses
+### § 31 Kündigung und Beendigung des Arbeitsverhältnisses <a id="art-31"></a>
 
 <sup>1</sup> Ein Arbeitsverhältnis, das auf unbestimmte Zeit eingegangen worden ist, kann jederzeit unter Einhaltung einer Kündigungsfrist von zwei Wochen beendet werden. Hat das Arbeitsverhältnis länger als ein Jahr gedauert, beträgt die Kündigungsfrist einen Monat.
 
 <sup>2</sup> Ist das Arbeitsverhältnis auf eine bestimmte Zeit eingegangen worden, endigt es ohne Kündigung mit dem Ablauf dieser Zeit.
 
-## III. Schlussbestimmungen
+## 3 Schlussbestimmungen
 
-### § 32 <a id="art-32"></a>
+### § 32 Aushändigung des Normalarbeitsvertrages <a id="art-32"></a>
 
-Aushändigung des Normalarbeitsvertrages Der Arbeitgeber hat dem Arbeitnehmer ein Exemplar dieses Normalarbeitsvertrages auszuhändigen.
+<sup>1</sup> Der Arbeitgeber hat dem Arbeitnehmer ein Exemplar dieses Normalarbeitsvertrages auszuhändigen.
 
-### § 33 <a id="art-33"></a>
+### § 33 Vorbehalt des Gesetzes <a id="art-33"></a>
 
-Vorbehalt des Gesetzes Die zwingenden und ergänzenden Vorschriften des Obligationenrechts sowie die Vorschriften des öffentlichen Rechts bleiben vorbehalten.
+<sup>1</sup> Die zwingenden und ergänzenden Vorschriften des Obligationenrechts sowie die Vorschriften des öffentlichen Rechts bleiben vorbehalten.
 
-### wird aufgehoben.
+### § 34 Aufhebung eines Erlasses <a id="art-34"></a>
 
-#### § 34 <a id="art-34"></a>
-
-Aufhebung eines Erlasses Der Normalarbeitsvertrag vom 22. Dezember 1972[^art_34-1]
+<sup>1</sup> Der Normalarbeitsvertrag vom 22. Dezember 1972[^art_34-1] wird aufgehoben.
 
 [^art_34-1]: V XVIII 568 (SRL Nr. 854)
 
-#### § 35 <a id="art-35"></a>
+### § 35 Inkrafttreten <a id="art-35"></a>
+
+<sup>1</sup> Dieser Normalarbeitsvertrag tritt am 1. Februar 1990 in Kraft. Er ist zu veröffentlichen.
+
+G 1990 321

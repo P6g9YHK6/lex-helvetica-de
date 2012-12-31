@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [800](800%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2012-01-01 ([LU 2011-58](https://srl.lu.ch/api/de/change_documents/file_dictionaries/357/pdf_file)) |
-| [803](803%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20und%20die%20Schulzahnpflege%20an%20den%20kantonalen%20Schulen%E2%80%A6.md) | Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen |  | 2008-08-01 | 2011-02-01 ([LU 2011-9](https://srl.lu.ch/api/de/change_documents/file_dictionaries/308/pdf_file)) |
+| [803](803%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20und%20die%20Schulzahnpflege%20an%20den%20kantonalen%20Schulen%E2%80%A6.md) | Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen |  | 2008-08-01 | 2013-01-01 ([LU 2012-100](https://srl.lu.ch/api/de/change_documents/file_dictionaries/272/pdf_file)) |
 | [804](804%20Beschluss%20%C3%BCber%20den%20Betreiber%20des%20kantonalen%20Krebsregisters.md) | Beschluss über den Betreiber des kantonalen Krebsregisters |  | 2010-06-01 | 2010-06-01 ([LU 2010-31](https://srl.lu.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [800a](800a%20Spitalgesetz.md) | Spitalgesetz |  | 2007-07-01 | 2012-01-01 ([LU 2011-58](https://srl.lu.ch/api/de/change_documents/file_dictionaries/357/pdf_file)) |
 | [800b](800b%20Verordnung%20zum%20Spitalgesetz.md) | Verordnung zum Spitalgesetz |  | 2007-07-01 | 2012-01-01 ([LU 2011-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/366/pdf_file)) |
