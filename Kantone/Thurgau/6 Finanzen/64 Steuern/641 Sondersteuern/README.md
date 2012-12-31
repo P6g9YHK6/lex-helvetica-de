@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [641.2](641.2%20Hundegesetz.md) | Hundegesetz | HundeG | 2006-01-01 | 2013-01-01 |
 | [641.21](641.21%20Hundeverordnung.md) | Hundeverordnung | HundeV | 2005-01-01 | 2008-01-01 |
 | [641.8](641.8%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20Schenkungssteuer%20%28ESchG%29.md) | Gesetz über die Erbschafts- und Schenkungssteuer | ESchG | 2006-01-01 | 2013-01-01 |
+| [641.81](641.81%20Erbschafts-%20und%20Schenkungssteuerverordnung%20%28ESchV%29.md) | Erbschafts- und Schenkungssteuerverordnung | ESchV | 2013-01-01 | 2013-01-01 |
