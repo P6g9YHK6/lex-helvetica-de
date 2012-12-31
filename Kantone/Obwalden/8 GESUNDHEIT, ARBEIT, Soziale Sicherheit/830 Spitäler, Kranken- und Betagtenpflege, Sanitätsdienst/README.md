@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -20,5 +20,6 @@
 | [830.521](830.521%20Regierungsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20hoch%E2%80%A6.md) | Regierungsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die hoch spezialisierte Medizin |  | 2008-07-01 | 2008-07-01 |
 | [830.611](830.611%20Taxordnung%20des%20Kantonsspitals.md) | Taxordnung des Kantonsspitals |  | 2005-07-01 | 2010-01-01 |
 | [830.612](830.612%20Tarif%20des%20Kantonsspitals%20f%C3%BCr%20den%20Rettungsdienst.md) | Tarif des Kantonsspitals für den Rettungsdienst |  | 2005-09-01 | 2005-09-01 |
-| [830.711](830.711%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Personen%20in%20wirtschaftlicher%20Notlage.md) | Reglement über den Fonds für Personen in wirtschaftlicher Notlage |  | 1999-01-01 | 2007-06-01 |
+| [830.711](830.711%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beitr%C3%A4ge%20des%20Kantons%20an%20die%20Organisationen%20der%20Hilfe%20und%20Pflege%E2%80%A6.md) | Ausführungsbestimmungen über die Beiträge des Kantons an die Organisationen der Hilfe und Pflege zu Hause |  | 2013-01-01 | 2013-01-01 ([OW OGS 2012, 055 - ABl 2012, 1682](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3812/pdf_file)) |
+| [830.711](830.711%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Personen%20in%20wirtschaftlicher%20Notlage%20%281999%29.md) | Reglement über den Fonds für Personen in wirtschaftlicher Notlage |  | 1999-01-01 | - |
 | [831.111](831.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beitr%C3%A4ge%20des%20Kantons%20an%20die%20Organisationen%20der%20Hilfe%20und%20Pflege%E2%80%A6.md) | Ausführungsbestimmungen über die Beiträge des Kantons an die Organisationen der Hilfe und Pflege zu Hause |  | 2008-01-01 | 2008-01-01 |
