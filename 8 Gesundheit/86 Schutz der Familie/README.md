@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [861](861%20Bundesgesetz%20%C3%BCber%20Finanzhilfen%20f%C3%BCr%20familienerg%C3%A4nzende%20Kinderbetreuung%20%28KBFHG%29.md) | Bundesgesetz vom 4. Oktober 2002 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHG) |  | 2003-02-01 | 2011-02-01 ([AS 2011 307](https://fedlex.data.admin.ch/eli/oc/2011/47)) |
 | [861.1](861.1%20Verordnung%20%C3%BCber%20Finanzhilfen%20f%C3%BCr%20familienerg%C3%A4nzende%20Kinderbetreuung.md) | Verordnung vom 9. Dezember 2002 über Finanzhilfen für familienergänzende Kinderbetreuung |  | 2003-02-01 | 2011-02-01 ([AS 2011 189](https://fedlex.data.admin.ch/eli/oc/2011/30)) |
+| [861.2](861.2%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Priorit%C3%A4tenordnung%20im%20Bereich%20Finanzhilfen%20f%C3%BCr%20familienerg%C3%A4nzende%E2%80%A6.md) | Verordnung des EDI vom 6. Dezember 2012 über die Prioritätenordnung im Bereich Finanzhilfen für familienergänzende Kinderbetreuung |  | 2013-01-01 | 2013-01-01 ([AS 2012 7169](https://fedlex.data.admin.ch/eli/oc/2012/870)) |
