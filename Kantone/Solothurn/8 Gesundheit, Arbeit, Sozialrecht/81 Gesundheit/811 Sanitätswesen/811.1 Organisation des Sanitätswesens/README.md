@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.11](811.11%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1996-01-01 | 2012-04-01 |
+| [811.11](811.11%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1996-01-01 | 2013-01-01 ([SO GS 2012, 52](https://bgs.so.ch/api/de/change_documents/file_dictionaries/884/pdf_file)) |
 | [811.12](811.12%20Vollzugsverordnung%20zum%20Gesundheitsgesetz%20%28GesV%29.md) | Vollzugsverordnung zum Gesundheitsgesetz | GesV | 1992-05-01 | 2007-07-01 |
 | [811.13](811.13%20Verordnung%20%C3%BCber%20die%20Amtei%C3%A4rzte%20und%20Amtei%C3%A4rztinnen.md) | Verordnung über die Amteiärzte und Amteiärztinnen |  | 2004-10-01 | 2004-10-01 |
 | [811.14](811.14%20Verordnung%20zum%20Schutz%20vor%20Passivrauchen.md) | Verordnung zum Schutz vor Passivrauchen |  | 2009-07-01 | 2010-05-01 ([SO GS 105, 14](https://bgs.so.ch/api/de/change_documents/file_dictionaries/686/pdf_file)) |
