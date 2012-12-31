@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [176.1](176.1%20Anwaltsgesetz%20%28AnwG%29.md) | Anwaltsgesetz | AnwG | 2002-08-01 | 2013-01-01 |
-| [176.11](176.11%20Verordnung%20des%20Obergerichts%20zum%20Anwaltsgesetz%20%28AnwV%29.md) | Verordnung des Obergerichts zum Anwaltsgesetz | AnwV | 2011-01-01 | 2012-01-01 |
+| [176.11](176.11%20Verordnung%20des%20Obergerichts%20zum%20Anwaltsgesetz%20%28Anwaltsverordnung%2C%20AnwV%29.md) | Verordnung des Obergerichts zum Anwaltsgesetz | Anwaltsverordnung, AnwV | 2011-01-01 | 2013-01-01 |
 | [176.31](176.31%20Verordnung%20des%20Obergerichts%20%C3%BCber%20den%20Anwaltstarif%20f%C3%BCr%20Zivil-%20und%20Strafsachen%20%28AnwT%29.md) | Verordnung des Obergerichts über den Anwaltstarif für Zivil- und Strafsachen | AnwT | 2011-01-01 | 2011-01-01 |
 | [176.61](176.61%20Verordnung%20des%20Verwaltungsgerichtes%20%C3%BCber%20den%20Anwaltstarif%20f%C3%BCr%20Streitigkeiten%20vor%E2%80%A6.md) | Verordnung des Verwaltungsgerichtes über den Anwaltstarif für Streitigkeiten vor dem Verwaltungsgericht, dem Versicherungsgericht, der Enteignungskommission und den Rekurskommissionen |  | 2009-10-01 | 2009-10-01 |
