@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IX E/1/2"
 title: "Verordnung zum kantonalen Waldgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-E.1.2"
-version_date: "2006-05-07"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum kantonalen Waldgesetz
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.01.2013)
 
 Der Regierungsrat,
 
@@ -29,9 +29,9 @@ verordnet:
 
 <sup>2</sup> Es ist zudem zuständige Behörde nach der Bundesgesetzgebung über den Wald und für alle Fragen zuständig, soweit in den kantonalen Erlassen über den Wald keine andere Behörde bezeichnet ist.
 
-## Art. 2 Abteilung Wald <a id="art-2"></a>
+## Art. 2 Abteilung Wald und Naturgefahren <a id="art-2"></a>
 
-<sup>1</sup> Die Abteilung Wald nimmt alle Aufgaben wahr, die im kantonalen Waldgesetz der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind.
+<sup>1</sup> Die Abteilung Wald und Naturgefahren nimmt alle Aufgaben wahr, die im kantonalen Waldgesetz der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind.
 
 <sup>2</sup> Sie ist zudem das Organ der staatlichen Aufsicht über den Wald im Sinne des kantonalen Waldgesetzes.
 
@@ -46,3 +46,5 @@ SBE IX/7 414
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 414 |
+| 11.12.2012 | 01.01.2013 | Art. 2 | Sachüberschrift geänd. | SBE XII/5 |
+| 11.12.2012 | 01.01.2013 | Art. 2 Abs. 1 | geändert | SBE XII/5 |
