@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [331.11](331.11%20Verordnung%20zum%20Steuergesetz.md) | Verordnung zum Steuergesetz |  | 2006-01-01 | 2013-01-01 |
 | [331.12](331.12%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bewertung%20der%20Aktien%20f%C3%BCr%20die%20Verm%C3%B6gensbesteuerung.md) | Regierungsratsbeschluss über die Bewertung der Aktien für die Vermögensbesteuerung |  | 1975-01-01 | 1975-01-01 |
 | [331.13](331.13%20Regierungsratsverordnung%20%C3%BCber%20das%20Verfahren%20f%C3%BCr%20die%20Katasterneusch%C3%A4tzung%201983.md) | Regierungsratsverordnung über das Verfahren für die Katasterneuschätzung 1983 |  | 1982-02-01 | 1982-02-01 |
+| [331.14](331.14%20Verordnung%20%C3%BCber%20die%20Nachbesteuerung%20von%20Bausparkapital.md) | Verordnung über die Nachbesteuerung von Bausparkapital |  | 2013-01-01 | 2013-01-01 |
 | [331.15](331.15%20Regierungsratsbeschluss%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Regierungsratsbeschluss über die pauschale Steueranrechnung |  | 2005-01-01 | 2005-01-01 |
 | [331.16](331.16%20Verordnung%20zur%20Quellensteuer.md) | Verordnung zur Quellensteuer |  | 2003-01-01 | 2012-01-01 |
 | [331.17](331.17%20Verordnung%20%C3%BCber%20die%20Besteuerung%20der%20Liquidationsgewinne%20bei%20definitiver%20Aufgabe%20der%20selbst%C3%A4ndigen%E2%80%A6.md) | Verordnung über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbständigen Erwerbstätigkeit |  | 2011-01-01 | 2011-01-01 |
