@@ -3,24 +3,24 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2010-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 890a Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds 
+# Nr. 890a Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds 
 
-## vom 5. November 2002 * (Stand 1. Januar 2010)
+## vom 5. November 2002* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1, 2 und 3 Absatz 4 des Gesetzes über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^vom_5_november_2002_stand_1_januar_2010-1] , auf Antrag des Wirtschaftsdepartementes,
+gestützt auf die §§ 1, 2 und 3 Absatz 4 des Gesetzes über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^vom_5_november_2002_stand_1_januar_2013-1], auf Antrag des Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_5_november_2002_stand_1_januar_2010-1]: SRL Nr. 890
+[^vom_5_november_2002_stand_1_januar_2013-1]: SRL Nr. 890
 
 ## I. Vollzug der Arbeitslosenversicherung
 
@@ -28,9 +28,9 @@ beschliesst:
 
 2
 
-c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR<sup>7</sup> , d. die Koordination der Tätigkeiten der tripartiten Kommission <sup>8</sup> .
+c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR<sup>7</sup>, d. die Koordination der Tätigkeiten der tripartiten Kommission<sup>8</sup>.
 
-<sup>3</sup> Die Dienststelle Wirtschaft und Arbeit <sup>9</sup>  informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
+<sup>3</sup> Die Dienststelle Wirtschaft und Arbeit<sup>9</sup> informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
 
 ### § 2 <a id="art-2"></a>
 
@@ -54,12 +54,12 @@ Buchrain, Dierikon, Ebikon, Gisikon, Greppen, Honau, Horw, Kriens, Meggen, Meier
 | d. | Arbeitsvermittlungsregion III: | bestehend aus den Gemeinden Altishofen, |
 |---|---|---|
 
-Beromünster, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon<sup>13</sup>
+Beromünster, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon<sup>13</sup>
 
 | e. | Arbeitsvermittlungsregion IV: | bestehend aus den Gemeinden Alberswil, |
 |---|---|---|
 
-Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Her-
+Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau,
 
 <sup>7</sup> <sup>SR 220</sup>
 
@@ -73,9 +73,9 @@ Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli
 
 <sup>12</sup> <sup>Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. April 2007 (G 2007 40).</sup>
 
-<sup>13</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup> 3
+<sup>13</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup> 3
 
-giswil, Luthern, Malters, Marbach, Menznau, Ohmstal, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau, Zell<sup>14</sup>
+Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau, Zell<sup>14</sup>
 
 ### § 3 <a id="art-3"></a>
 
@@ -98,11 +98,11 @@ b. Sie können Versicherte zum Besuch von Kursen zur Umschulung, Weiterbildung o
 
 d. Sie treffen Anordnungen zur Erleichterung der Beratung und Kontrolle (Art. 25 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983<sup>16</sup> [AVIV]).<sup>17</sup> e. Sie sind zuständig für die monatliche Erhebung der Kontrolldaten gemäss Artikel 23 Absatz 1 AVIV und die Abmeldung der Versicherten von der Arbeitsvermittlung.
 
-<sup>14</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).</sup>
+<sup>14</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup>
 
 <sup>15</sup> <sup>Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250).</sup>
 
-<sup>16</sup> <sup>SR 837.02. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.</sup>
+<sup>16</sup> <sup>SR 837.02</sup><sup>. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.</sup>
 
 <sup>17</sup> <sup>Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250).</sup> 4
 
@@ -118,18 +118,16 @@ Tripartite Kommission Der Regierungsrat wählt die tripartite Kommission und ihr
 
 [^18-1]: Der Zwischentitel «II. Arbeitslosenhilfsfonds» und § 6 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250), aufgehoben. 
 
-### § 6 [^art_6-1] <a id="art-6"></a>
+### § 6[^art_6-1] <a id="art-6"></a>
 
 [^art_6-1]: Der Zwischentitel «II. Arbeitslosenhilfsfonds» und § 6 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250), aufgehoben. 
 
 ## III. Schlussbestimmungen
 
-### wird aufge-
+### § 7 <a id="art-7"></a>
 
-#### § 7 <a id="art-7"></a>
-
-Aufhebung eines Erlasses Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996[^art_7-1] hoben.
+Aufhebung eines Erlasses Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996[^art_7-1] wird aufgehoben.
 
 [^art_7-1]: G 1996 157 (SRL Nr. 890a)
 
-#### § 8 <a id="art-8"></a>
+### § 8 <a id="art-8"></a>
