@@ -20,7 +20,7 @@
 | [26a](26a%20Informatikverordnung.md) | Informatikverordnung |  | 2008-08-01 | 2010-01-01 ([LU 2009-73](https://srl.lu.ch/api/de/change_documents/file_dictionaries/560/pdf_file)) |
 | [26b](26b%20Verordnung%20%C3%BCber%20die%20Informatiksicherheit%20%28Informatiksicherheitsverordnung%29.md) | Verordnung über die Informatiksicherheit | Informatiksicherheitsverordnung | 2010-03-01 | 2012-03-01 ([LU 2012-2](https://srl.lu.ch/api/de/change_documents/file_dictionaries/174/pdf_file)) |
 | [28a](28a%20Statistikgesetz.md) | Statistikgesetz |  | 2006-07-01 | 2009-08-01 ([LU 2009-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/547/pdf_file)) |
-| [28b](28b%20Statistikverordnung.md) | Statistikverordnung |  | 2008-01-01 | 2011-02-01 |
+| [28b](28b%20Statistikverordnung.md) | Statistikverordnung |  | 2008-01-01 | 2013-01-01 |
 | [28c](28c%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20statistische%20Dienstleistungen%E2%80%A6%20%28Geb%C3%BChrenverordnung%20Lustat%29.md) | Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle | Gebührenverordnung Lustat | 2008-01-01 | 2008-01-01 ([LU 2007-90](https://srl.lu.ch/api/de/change_documents/file_dictionaries/863/pdf_file)) |
 | [28d](28d%20Verordnung%20%C3%BCber%20die%20Bev%C3%B6lkerungsstatistik.md) | Verordnung über die Bevölkerungsstatistik |  | 2007-04-01 | 2011-01-01 ([LU 2011-61](https://srl.lu.ch/api/de/change_documents/file_dictionaries/360/pdf_file)) |
 | [28e](28e%20Verordnung%20%C3%BCber%20die%20kantonale%20Einwohnerbefragung.md) | Verordnung über die kantonale Einwohnerbefragung |  | 2009-07-01 | 2009-07-01 ([LU 2009-46](https://srl.lu.ch/api/de/change_documents/file_dictionaries/533/pdf_file)) |
