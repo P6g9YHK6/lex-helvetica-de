@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -31,6 +31,7 @@
 | [941.27](941.27%20Bundesgesetz%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Institut%20f%C3%BCr%20Metrologie%20%28EIMG%29.md) | Bundesgesetz vom 17. Juni 2011 über das Eidgenössische Institut für Metrologie (EIMG) | EIMG | 2012-01-01 | 2013-01-01 ([AS 2011 6515](https://fedlex.data.admin.ch/eli/oc/2011/902)) |
 | [941.271](941.271%20Verordnung%20%C3%BCber%20die%20Vorbereitung%20der%20Betriebsaufnahme%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Metrologie.md) | Verordnung vom 16. Dezember 2011 über die Vorbereitung der Betriebsaufnahme des Eidgenössischen Instituts für Metrologie |  | 2012-01-01 | 2012-01-01 ([AS 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
 | [941.272](941.272%20Verordnung%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Institut%20f%C3%BCr%20Metrologie%20%28EIMV%29.md) | Verordnung vom 21. November 2012 über das Eidgenössische Institut für Metrologie (EIMV) | EIMV | 2013-01-01 | 2013-01-01 ([AS 2012 6887](https://fedlex.data.admin.ch/eli/oc/2012/832)) |
+| [941.273](941.273%20Verordnung%20des%20METAS%20%C3%BCber%20sein%20Personal%20%28PV-METAS%29.md) | Verordnung des METAS vom 24. Oktober 2012 über sein Personal (PV-METAS) | PV-METAS | 2013-01-01 | 2013-01-01 ([AS 2012 6893](https://fedlex.data.admin.ch/eli/oc/2012/833)) |
 | [941.281.1](941.281.1%20Verordnung%20%C3%BCber%20die%20technischen%20Vorschriften%20betreffend%20die%20Mengenangaben%20auf%20industriellen%E2%80%A6.md) | Verordnung vom 12. Juni 1998 über die technischen Vorschriften betreffend die Mengenangaben auf industriellen Fertigpackungen |  | 1998-07-01 | 2003-08-03 ([AS 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.292](941.292%20Verordnung%20%C3%BCber%20die%20Aufgaben%20und%20Befugnisse%20der%20Kantone%20im%20Messwesen.md) | Verordnung vom 15. Februar 2006 über die Aufgaben und Befugnisse der Kantone im Messwesen |  | 2006-10-30 | 2006-10-30 ([AS 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
 | [941.293](941.293%20Eichstellenverordnung.md) | Eichstellenverordnung vom 15. Februar 2006 |  | 2006-10-30 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
