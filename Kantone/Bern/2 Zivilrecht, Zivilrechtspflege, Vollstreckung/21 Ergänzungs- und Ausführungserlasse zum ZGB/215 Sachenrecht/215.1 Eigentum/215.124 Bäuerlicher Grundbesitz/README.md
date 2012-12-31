@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [215.124.1](215.124.1%20Gesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Boden-%20und%20Pachtrecht%20%28BPG%29.md) | Gesetz über das bäuerliche Boden- und Pachtrecht | BPG | 1998-01-01 | 2010-01-01 |
+| [215.124.1](215.124.1%20Gesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Boden-%20und%20Pachtrecht%20%28BPG%29.md) | Gesetz über das bäuerliche Boden- und Pachtrecht | BPG | 1998-01-01 | 2013-01-01 |
