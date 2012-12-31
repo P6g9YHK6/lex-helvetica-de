@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [821.22.11](821.22.11%20Verordnung%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel.md) | Verordnung über die Betäubungsmittel |  | 1979-03-16 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [821.22.11](821.22.11%20Verordnung%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel.md) | Verordnung über die Betäubungsmittel |  | 1979-03-16 | 2013-01-01 ([FR 2012_129](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3603/pdf_file)) |
