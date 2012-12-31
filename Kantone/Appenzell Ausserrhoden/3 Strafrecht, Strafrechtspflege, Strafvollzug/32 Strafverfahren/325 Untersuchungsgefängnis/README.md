@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [325.1](325.1%20Verordnung%20%C3%BCber%20das%20Kantonale%20Gef%C3%A4ngnis%20sowie%20die%20%C3%BCbrigen%20Haftzellen.md) | Verordnung über das Kantonale Gefängnis sowie die übrigen Haftzellen |  | 1981-03-31 | 2007-09-11 |
+| [325.1](325.1%20Verordnung%20%C3%BCber%20das%20Kantonale%20Gef%C3%A4ngnis%20sowie%20die%20%C3%BCbrigen%20Haftzellen.md) | Verordnung über das Kantonale Gefängnis sowie die übrigen Haftzellen |  | 1981-03-31 | 2013-01-01 |
