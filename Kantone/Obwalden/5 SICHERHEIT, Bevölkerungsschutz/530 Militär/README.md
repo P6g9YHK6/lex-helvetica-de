@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [530.111](530.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Milit%C3%A4rverwaltung.md) | Ausführungsbestimmungen über die Militärverwaltung |  | 2005-01-01 | 2007-01-01 |
+| [530.111](530.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Milit%C3%A4rverwaltung.md) | Ausführungsbestimmungen über die Militärverwaltung |  | 2005-01-01 | 2013-01-01 ([OW OGS 2012, 060 - ABl 2012, 1995](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3817/pdf_file)) |
 | [530.41](530.41%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wehrpflichtersatz.md) | Vollziehungsverordnung zum Bundesgesetz über den Wehrpflichtersatz |  | 2005-01-01 | 2005-01-01 ([OW OGS 2004, 054 - ABl 2004, 1175](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/704/pdf_file)) |
