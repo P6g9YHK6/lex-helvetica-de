@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 199](https://img.shields.io/badge/Erlasse-199-A3261F)
+![Erlasse: 198](https://img.shields.io/badge/Erlasse-198-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [412.101.220.08](412.101.220.08%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6.md) | Verordnung des SBFI vom 7. Dezember 2004 über die berufliche Grundbildung Restaurationsangestellte/Restaurationsangestellter |  | 2005-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.09](412.101.220.09%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau-Fachmann%20Hauswirtschaft.md) | Verordnung des SBFI vom 20. Dezember 2004 über die berufliche Grundbildung Fachfrau/Fachmann Hauswirtschaft |  | 2005-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.10](412.101.220.10%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Informatiker-Informatikerin.md) | Verordnung des SBFI vom 13. Dezember 2004 über die berufliche Grundbildung Informatiker/Informatikerin |  | 2005-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [412.101.220.12](412.101.220.12%20Verordnung%20des%20BBT%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des BBT vom 30. März 2005 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Schuhtechnologen und des Lehrplans für den beruflichen Unterricht |  | 2007-01-01 | 2007-01-01 ([AS 2005 2251](https://fedlex.data.admin.ch/eli/oc/2005/382)) |
 | [412.101.220.13](412.101.220.13%20Verordnung%20des%20BBT%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des BBT vom 30. März 2005 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Schuhmodelleure und des Lehrplans für den beruflichen Unterricht |  | 2007-01-01 | 2007-01-01 ([AS 2005 2253](https://fedlex.data.admin.ch/eli/oc/2005/383)) |
 | [412.101.220.14](412.101.220.14%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Betreuung-Fachmann%20Betreuung.md) | Verordnung des SBFI vom 16. Juni 2005 über die berufliche Grundbildung Fachfrau Betreuung/Fachmann Betreuung |  | 2005-07-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.15](412.101.220.15%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Podologin-Podologe%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 26. September 2012 über die berufliche Grundbildung Podologin/Podologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2013-01-01 | 2013-01-01 ([AS 2012 6475](https://fedlex.data.admin.ch/eli/oc/2012/774)) |
