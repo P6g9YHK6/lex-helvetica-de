@@ -3,7 +3,7 @@ canton: "LU"
 nr: "682"
 title: "Verordnung über den Gebührenbezug der Luzerner Polizei"
 link: "https://srl.lu.ch/app/de/texts_of_law/682"
-version_date: "2012-09-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2003-06-10"
 in_force_since: "2005-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 682 Verordnung über den Gebührenbezug der Luzerner Polizei 
 
-## vom 10. Juni 2003* (Stand 1. September 2012)
+## vom 10. Juni 2003* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 32 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^vom_10_juni_2003_stand_1_september_2012-1] , auf Antrag des Sicherheitsdepartementes,
+gestützt auf § 32 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^vom_10_juni_2003_stand_1_januar_2013-1], auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_10_juni_2003_stand_1_september_2012-1]: SRL Nr. 350
+[^vom_10_juni_2003_stand_1_januar_2013-1]: SRL Nr. 350
 
 ### § 1 Geltungsbereich <a id="art-1"></a>
 
@@ -42,7 +42,7 @@ c. Dienstleistungen zugunsten von Drittpersonen oder Organisationen für aussero
 
 ### § 3 Rechtsverweis <a id="art-3"></a>
 
-<sup>1</sup> Fälligkeit, Verzugszins, Stundung, Ermässigung und Erlass von Gebühren und Auslagen richten sich nach dem Gebührengesetz vom 14. September 1993[^art_3-1] .
+<sup>1</sup> Fälligkeit, Verzugszins, Stundung, Ermässigung und Erlass von Gebühren und Auslagen richten sich nach dem Gebührengesetz vom 14. September 1993[^art_3-1].
 
 <sup>2</sup> Für die Ermässigung und den Erlass von Gebühren und Auslagen sind zuständig: a. bis 5000 Franken die Luzerner Polizei, b. über 5000 Franken das Justiz- und Sicherheitsdepartement.
 
@@ -87,65 +87,103 @@ Gebühren für zusätzliche Leistungen Die Gebühren für zusätzliche Leistunge
 
 4
 
-b. Tatbestandsaufnahmen/fotografische Aufnahmen Videoaufnahmen/Repromasterarbeiten/Piktrostat/ Datensicherung EDV
+b. Tatbestandsaufnahmen/fotografische Aufnahmen/ Videoaufnahmen/Repromasterarbeiten/Piktrostat/ Datensicherung EDV
 
 | 1.  Planaufnahmen für Unfall-, Verkehrs- und Tatortsituationen | Fr. 200.– bis | Fr.    400.–[^art_6-2] |
 |---|---|---|
 | 2.  Plankopien | Fr.   50.– bis | Fr.    120.– |
 | 3.  Skizzen | Fr.   40.– bis | Fr.    100.– |
-| 4. | Extraanfertigungen von Plänen | Arbeitsaufwand gemäss § 5 Unterabsatz a |
-
-für Versicherungen
-
+| 4. | Extraanfertigungen von Plänen | Arbeitsaufwand gemäss § 5 |
+| für Versicherungen | Unterabsatz a |  |
 | 5.  Fotoaufnahmen (Print-, Videoprint-, Repro-, Polaroid-, Piktro- und Radaraufnahmen) |  | Fr.      25.– |
-|---|---|---|
 | 6.  ...[^art_6-3] |  |  |
 | 7.  Videoaufnahmen bei Tatortsituationen, Verkehrsunfällen, Rekonstruktionen usw. | Fr. 200.– bis | Fr. 1 800.– |
 | 8.  ...[^art_6-4] |  |  |
-| 9.  CD-Rohling |  | Fr.      20.– |
-| 10.  ...[^art_6-5] |  |  |
-| 11.  DVD-Rohling |  | Fr.      50.– |
-| 12.  Tonband- und Minikassetten | effektiver Aufwand |  |
-| 13.  Datensicherung/Auswertung RAG | Fr.   50.– bis | Fr.    200.–[^art_6-6] |
-| 14.  Erstellen von Phasenplänen | pro Std. | Fr.    100.– |
-| 15.  Auswertung von Fahrtschreibereinlageblättern erstes Blatt jedes weitere Blatt |  | Fr.      50.– Fr.      10.– |
-| c. Expertisen/Gutachten/Analysen 1.  Mofa-Expertisen 2.  daktyloskopische Gutachten 3.  Mikrountersuchungen 4.  Labor-Drogentest 5.  Fotoaufnahmen (Print-, Videoprint-, Repro-, Polaroid-, Piktro- und Radaraufnahmen) 6.  Ausweis-Echtheitsprüfung | Fr.   60.– bis Fr. 300.– bis Fr.   60.– bis Fr.   30.– bis Fr. 100.– bis | Fr.    120.–[^art_6-7] Fr.    800.– Fr.    700.– Fr.      50.– Fr.      25.– Fr.    500.– |
-|  |  | 5 |
-| 7.  Schuhspuren-Indizienbeweisverfahren pro Angehörigen oder Angehörige der Polizei und Stunde |  | Fr.    100.– |
-| 8.  ...[^art_6-8] |  |  |
-| 9.  Beurteilung der Ladungssicherung | Fr.   50.– bis | Fr.    200.–[^art_6-9] |
-| 10.  Gutachten und Analysen im Umweltschutzbereich | Fr. 100.– bis | Fr. 2 000.–[^art_6-10] |
-| d. Kopien von Berichten, Rapporten und Anzeigen 1.  1 bis 5 Seiten (inklusive Versandkosten) 2.  jede weitere Seite 3.  schriftliche Bestätigungen für Versicherungen 4.  Ausländerversicherung für Unfallrapport 5.  Zusätzliche Unterlagen gemäss § 6 Unterabsatz b, Rapporte, Berichte und Anzeigen zuhanden der Straf-, Untersuchungs-, Gerichts- und Verwaltungsbehörden sind mit den für das Verfahren notwendigen Kopien kostenlos abzugeben. |  | Fr.      30.– Fr.        2.– Fr.      30.– Fr.      30.– |
-| e. Technische Geräte 1.  Alkoholtest mit Alkoholgerät 2.  ...[^art_6-11] 3.  ...[^art_6-12] 4.  Installation von Alarmanlagen 5.  Metallsuchgerät 6.  Diebesfallen 7.  Einsatz von Tauchgeräten 8.  Materialersatz 9.  Drogenkonsum-Schnelltest | Fr.   70.– bis Fr.   40.– bis Fr.   40.– bis effektive Kosten | Fr.      50.–[^art_6-13] Fr.    500.– Fr.      40.– Fr.    500.– Fr.    700.– Fr.      80.–[^art_6-14] |
-| f. ...[^art_6-15] |  |  |
+| 9.  ...[^art_6-5] |  |  |
+| 10.  ...[^art_6-6] |  |  |
+| 11.  ...[^art_6-7] |  |  |
+| 12.  ...[^art_6-8] |  |  |
+| 13. | Datensicherung/Auswertung RAG | Arbeitsaufwand gemäss § 5 |
 
-6
+Unterabsatz a[^art_6-9]
 
-g. Absperrmaterial und Signaltafeln, leihweise Abgabe pro Tag und Stück (ohne Transport und Arbeitsaufwand):
+| 14. | Erstellen von Phasenplänen | Arbeitsaufwand gemäss § 5 |
+|---|---|---|
+
+Unterabsatz a[^art_6-10]
+
+| 15. | Auswertung von Fahrtschreiber- | Arbeitsaufwand gemäss § 5 |
+|---|---|---|
+| Aufzeichnungen | Unterabsatz a[^art_6-11] |
+| c. Expertisen/Gutachten/Analysen | Arbeitsaufwand gemäss § 5 |
+|  | Unterabsatz a[^art_6-12] |  |
+| d. Kopien von Berichten, Rapporten und Anzeigen 1.  1 bis 5 Seiten (inklusive Versandkosten) 2.  jede weitere Seite |  | Fr.      30.– Fr.        2.– |
+
+5
+
+| 3. | schriftliche Bestätigungen für Versiche- | Fr.      30.– |
+|---|---|---|
+
+rungen
+
+- 4. ...[^art_6-13]
+- 5. ...[^art_6-14]
+
+e. Technische Geräte
+
+| 1. | Alkoholtest mit Alkoholgerät | Fr.      50.–[^art_6-15] | |
+|---|---|---|---|
+| 2. | ...[^art_6-16] |
+| 3. | ...[^art_6-17] |
+| 4. | Installation von Alarmanlagen | Fr.   70.– bis | Fr.    500.– |
+| 5. | Metallsuchgerät | Fr.      40.– |
+| 6. | Diebesfallen | Fr.   40.– bis | Fr.    500.– |
+| 7. | Einsatz von Tauchgeräten | Fr.   40.– bis | Fr.    700.– |
+| 8. | Materialersatz | effektive Kosten |
+| 9. | Drogenkonsum-Schnelltest | Fr.      80.–[^art_6-18] |
+
+f. ...[^art_6-19] g. Absperrmaterial und Signaltafeln, leihweise Abgabe pro Tag und Stück (ohne Transport und Arbeitsaufwand):
 
 | 1.  Absperrmaterial |  | Fr.        3.– |
 |---|---|---|
 | 2.  Signalisationsmaterial usw. |  | Fr.        2.50 |
 | 3.  Vauban-Barrieren, Scherengitter |  | Fr.        5.– |
 | 4.  In besonderen Fällen können Pauschalen vereinbart werden. |  |  |
-| h. Diverses 1.  Ölbindemittel 2.  Feuerlöscher (Verbrauch/Beschädigung) 3.  Platzgebühr für beschlagnahmte Fahrzeuge: – Personenwagen – für die ersten 7 Tage – ab dem 8. Tag – Motorfahrrad/Motorrad oder Fahrrad – für die ersten 7 Tage – ab dem 8. Tag Für angebrochene Monate ist eine ganze Monatsgebühr zu bezahlen.[^art_6-16] 4.  Materiallagerungen (wie Holz, Waren usw.) pro Tag und m<sup>2</sup> benutzte Fläche 5.  Waagegebühren auf mobilen Anlagen: – dynamische Vorprobe – statische Rad-/Achslastwägung 6.  Benützung des Videobefragungsraumes 7.  Benützung des Videobefragungsraumes, inkl. technische Betreuung | pro Kilo effektive Kosten pro Tag pro Monat pro Tag pro Monat pro Halbtag pro Halbtag | Fr.        6.– Fr.      10.– Fr.      80.– Fr.        5.– Fr.      40.– Fr.        1.– Fr.      20.– Fr.      50.– Fr.      75.– Fr.    150.– |
+| h. Diverses 1.  Ölbindemittel 2.  Feuerlöscher (Verbrauch/Beschädigung) 3.  Platzgebühr für beschlagnahmte Fahrzeuge: – Personenwagen – für die ersten 7 Tage – ab dem 8. Tag – Motorfahrrad/Motorrad oder Fahrrad – für die ersten 7 Tage – ab dem 8. Tag | pro Kilo effektive Kosten pro Tag pro Monat pro Tag pro Monat | Fr.        6.– Fr.      10.– Fr.      80.– Fr.        5.– Fr.      40.– |
+
+6
+
+Für angebrochene Monate ist eine ganze Monatsgebühr zu bezahlen.[^art_6-20]
+
+| 4.[^art_6-21] Materiallagerungen (wie Holz, Waren usw.) – Grundgebühr – zusätzlich pro Tag und pro m<sup>2</sup> benutzte Fläche, pro Tag jedoch mindestens | Fr.        1.– Fr.      50.– Fr.        1.– Fr.        1.– |
+|---|---|
+| 5.  Waagegebühren auf mobilen Anlagen: – dynamische Vorprobe – statische Rad-/Achslastwägung | Fr.      20.– Fr.      50.– |
+| 6.  Benützung des Videobefragungsraumes pro Halbtag | Fr.    100.–[^art_6-22] |
+| 7.  Benützung des Videobefragungsraumes, pro Halbtag inkl. technischer Betreuung | Fr.    200.–[^art_6-23] |
 
 [^art_6-1]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
 [^art_6-2]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
 [^art_6-3]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 [^art_6-4]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-[^art_6-5]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369). 
-[^art_6-6]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
-[^art_6-7]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
-[^art_6-8]: Aufgehoben durch Änderung vom 10. November 2009,in Kraft seit dem 1. Januar 2010 (G2009 369).
-[^art_6-9]: Eingefügt durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
-[^art_6-10]: Eingefügt durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
-[^art_6-11]: Aufgehoben durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529). 
-[^art_6-12]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369). 
-[^art_6-13]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
-[^art_6-14]: Eingefügt durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
-[^art_6-15]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369). 
-[^art_6-16]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-5]: Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-6]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
+[^art_6-7]: Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-8]: Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-9]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-10]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-11]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-12]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-13]: Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-14]: Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-15]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-16]: Aufgehoben durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529). 
+[^art_6-17]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369). 
+[^art_6-18]: Eingefügt durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-19]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369). 
+[^art_6-20]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+[^art_6-21]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-22]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_6-23]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 
 ### § 7 Gebühren für Alarmnet und andere Alarmanlagen <a id="art-7"></a>
 
@@ -153,13 +191,16 @@ g. Absperrmaterial und Signaltafeln, leihweise Abgabe pro Tag und Stück (ohne T
 
 | mindestens höchstens | Fr.    200.– Fr. 2 000.– |
 |---|---|
-| b.[^art_7-2] | Jährliche Gebühr für den Anschluss an Alarmnet |
-| 1. Grundgebühr inklusive eines Alarmkriteriums | Fr.    650.– |
-| 2. für jedes weitere Alarmkriterium | Fr.    200.– |
-|  | 7 |
+| b.[^art_7-2] Jährliche Gebühr für den Anschluss an Alarmnet 1. Grundgebühr inklusive eines Alarmkriteriums 2. für jedes weitere Alarmkriterium | Fr.    650.– Fr.    200.– |
 | c.  Änderung des Alarmdispositivs und der technischadministrativen Unterlagen, nach Zeitaufwand, höchstens | Fr.    500.– |
 | d.  Gebühr bei Fehlalarmen, die das Ausrücken der Polizei zur Folge haben, insbesondere infolge von Bedienungsfehlern, Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion usw. | Fr.    350.– |
-| e.[^art_7-3] Gebühr bei Fehlalarmen, die das Ausrücken des Polizei- Löschpiketts zur Folge haben, insbesondere infolge von Bedienungsfehlern, Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion sowie von Anlagedefekten: 1. erster Alarm pro Kriterium/Anlage im Jahr 2. zweiter Alarm pro Kriterium/Anlage im Jahr 3. jeder weitere Alarm pro Kriterium/Anlage im Jahr | Fr.    300.– Fr.    500.– Fr.    800.– |
+| e.[^art_7-3] Gebühr bei Fehlalarmen, die das Ausrücken des Polizei- Löschpiketts zur Folge haben, insbesondere infolge von Bedienungsfehlern, Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion sowie von Anlagedefekten: |  |
+
+7
+
+- 1. erster Alarm pro Kriterium/Anlage im Jahr Fr.    300.–
+- 2. zweiter Alarm pro Kriterium/Anlage im Jahr Fr.    500.–
+- 3. jeder weitere Alarm pro Kriterium/Anlage im Jahr Fr.    800.–
 
 <sup>2</sup> Die Gebühr und die Bedingungen gemäss Absatz 1d gelten auch bei Fehlalarmen von Anlagen, die der Alarmempfangszentrale Alarmnet der Polizei nicht angeschlossen sind, sowie von akustischen und optischen Anlagen aufgrund Meldungen Dritter, sofern diese das Ausrücken der Polizei zur Folge haben.
 
@@ -171,24 +212,34 @@ g. Absperrmaterial und Signaltafeln, leihweise Abgabe pro Tag und Stück (ohne T
 
 ### § 8 Gebühren für die Kontrolle von Arbeits- und Ruhezeiten <a id="art-8"></a>
 
-<sup>1</sup> Die Gebühren für die Betriebskontrollen nach den eidgenössischen Verordnungen ARV1[^art_8-1] und ARV2[^art_8-2]  betragen:
+<sup>1</sup> Die Gebühren für die Betriebskontrollen nach den eidgenössischen Verordnungen ARV1[^art_8-1] und ARV2[^art_8-2] betragen:
 
 | a.  Grundgebühr mit Wegpauschale | Fr.    120.– |
 |---|---|
 | b.  Zuschlag pro Person, die ein Fahrzeug führt und kontrolliert wird | Fr.        5.– |
 
-<sup>2</sup> Nachkontrollen werden nach Arbeitsaufwand in Rechnung gestellt. Der Stundenansatz beträgt Fr. 100.–.
+<sup>2</sup> Nachkontrollen werden nach Arbeitsaufwand in Rechnung gestellt. Der Stundenansatz richtet sich nach § 5 Unterabsatz a.[^art_8-3]
 
-<sup>3</sup> Die Gebühr für die Behandlung eines Gesuchs um Befreiung von der Führung des Arbeitsbuches oder um Befreiung von der Führung der Aufstellung über die Arbeits-, Lenk- und Ruhezeit oder um Erneuerung der Befreiung beträgt (nebst den Gebühren nach Absatz 1 für eine allenfalls erforderliche Betriebskontrolle) pro Person, die ein Fahrzeug führt Fr.    50.– 8
+<sup>3</sup> Die Gebühr für die Behandlung eines Gesuchs um Befreiung von der Führung des Arbeitsbuches oder um Befreiung von der Führung der Aufstellung über die Arbeits-, Lenk- und Ruhezeit oder um Erneuerung der Befreiung beträgt (nebst den Gebühren nach Absatz 1 für eine allenfalls erforderliche Betriebskontrolle) pro Person, die ein Fahrzeug führt Fr.    100.–[^art_8-4]
 
 [^art_8-1]: SR 822.221
 [^art_8-2]: SR 822.222
+[^art_8-3]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+[^art_8-4]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+
+### § 8a[^art_8a-1] <a id="art-8a"></a>
+
+Gebühr für polizeilichen Gewahrsam wegen Trunkenheit Personen, die zu ihrer Ausnüchterung in polizeilichen Gewahrsam genommen werden, haben eine Gebühr von 300 Franken zu bezahlen.
+
+[^art_8a-1]: Eingefügt durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 
 ### § 9 Auslagen <a id="art-9"></a>
 
 <sup>1</sup> Neben den Gebühren sind die Auslagen in Rechnung zu stellen.
 
-<sup>2</sup> Zu den Auslagen gehören: a. Auslagen der Angehörigen der Polizei, auf deren Entschädigung diese Anspruch haben, b. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten der Feuerwehr beim Einsatz von hydraulischen Rettungsgeräten zur Bergung von Personen, c. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten Dritter.
+<sup>2</sup> Zu den Auslagen gehören: a. Auslagen der Angehörigen der Polizei, auf deren Entschädigung diese Anspruch haben, 8
+
+b. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten der Feuerwehr beim Einsatz von hydraulischen Rettungsgeräten zur Bergung von Personen, c. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten Dritter.
 
 ### § 10 <a id="art-10"></a>
 
@@ -206,7 +257,7 @@ Rechnungsstellung in Strafuntersuchungs-, Gerichts- und Verwaltungsverfahren Rec
 
 ### § 12 <a id="art-12"></a>
 
-Aufhebung bisherigen Rechts Die Verordnung über den Gebührenbezug der Kantonspolizei vom 15. Dezember 1998[^art_12-1] wird aufgehoben. 9
+Aufhebung bisherigen Rechts Die Verordnung über den Gebührenbezug der Kantonspolizei vom 15. Dezember 1998[^art_12-1] wird aufgehoben.
 
 [^art_12-1]: G 1998 548 (SRL Nr. 682)
 
