@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [941.20](941.20%20Bundesgesetz%20%C3%BCber%20das%20Messwesen%20%281977%29.md) | Bundesgesetz vom 9. Juni 1977 über das Messwesen |  | 1978-01-01 | 2011-01-01 ([AS 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
 | [941.201](941.201%20Verordnung%20des%20EJPD%20%C3%BCber%20L%C3%A4ngenmessmittel%20%28LMmV%29.md) | Verordnung des EJPD vom 19. März 2006 über Längenmessmittel (LMmV) | LMmV | 2006-10-30 | 2006-10-30 ([AS 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
+| [941.204.1](941.204.1%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Mengenangabe%20im%20Offenverkauf%20und%20auf%20Fertigpackungen%20%28MeAV-EJPD%29.md) | Verordnung des EJPD vom 10. September 2012 über die Mengenangabe im Offenverkauf und auf Fertigpackungen (MeAV-EJPD) | MeAV-EJPD | 2013-01-01 | 2013-01-01 ([AS 2012 5301](https://fedlex.data.admin.ch/eli/oc/2012/608)) |
 | [941.210](941.210%20Messmittelverordnung%20%28MessMV%29.md) | Messmittelverordnung vom 15. Februar 2006 (MessMV) | MessMV | 2006-10-30 | 2012-06-01 ([AS 2012 2887](https://fedlex.data.admin.ch/eli/oc/2012/343)) |
 | [941.210.1](941.210.1%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20f%C3%BCr%20die%20Schallmessung.md) | Verordnung des EJPD vom 24. September 2010 über Messmittel für die Schallmessung |  | 2011-01-01 | 2012-03-15 ([AS 2012 929](https://fedlex.data.admin.ch/eli/oc/2012/154)) |
 | [941.210.2](941.210.2%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20zur%20Bestimmung%E2%80%A6%20%28Alkoholbestimmungsverordnung%2C%20AlkBestV%29.md) | Verordnung des EJPD vom 5. Oktober 2010 über Messmittel zur Bestimmung des Alkoholgehaltes und der Alkoholmenge (Alkoholbestimmungsverordnung, AlkBestV) | AlkBestV | 2011-01-01 | 2011-01-01 ([AS 2010 4595](https://fedlex.data.admin.ch/eli/oc/2010/664)) |
