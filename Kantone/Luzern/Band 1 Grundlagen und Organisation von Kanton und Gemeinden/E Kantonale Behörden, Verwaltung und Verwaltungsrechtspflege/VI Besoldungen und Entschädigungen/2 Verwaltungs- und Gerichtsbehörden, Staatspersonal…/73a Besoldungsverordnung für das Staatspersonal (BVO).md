@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2012-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 # Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. Januar 2012)
+## vom 24. September 2002* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -78,7 +78,7 @@ Lohnband Für jede Lohnklasse besteht ein Lohnband, welches sich aus den folgend
 
 <sup>7</sup> <sup>Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).</sup>
 
-<sup>8</sup> <sup>SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.</sup>
+<sup>8</sup> <sup>SRL Nr. 73</sup><sup>. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.</sup>
 
 <sup>9</sup> <sup>Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der</sup> Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
 
@@ -154,9 +154,9 @@ Lohnband Für jede Lohnklasse besteht ein Lohnband, welches sich aus den folgend
 
 [^art_12a-1]: Eingefügt durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
-#### § 13 <a id="art-13"></a>
+### Funktionszulage
 
-Funktionszulage
+#### § 13 <a id="art-13"></a>
 
 <sup>1</sup> Den Angestellten kann eine Funktionszulage zugesprochen werden, wenn ihnen Arbeiten übertragen werden, die nicht mit ihrer Stelle verbunden sind.
 
@@ -166,29 +166,27 @@ Funktionszulage
 
 <sup>4</sup> Anhang 5 zu dieser Verordnung regelt die Funktionszulagen, die unabhängig von der Person und vom eigentlichen Aufgabenbereich der Angestellten für die Ausübung besonderer Funktionen zugesprochen werden.
 
+### Ausserordentliche Zulage zur Gewinnung oder Erhaltung
+
 #### § 13a[^art_13a-1] <a id="art-13a"></a>
 
-Ausserordentliche Zulage zur Gewinnung oder Erhaltung Wird einem oder einer Angestellten eine ausserordentliche unbefristete Zulage zur Gewinnung oder Erhaltung zugesprochen, prüft die zuständige Behörde jährlich, ob die entsprechenden Voraussetzungen noch erfüllt sind.
+Wird einem oder einer Angestellten eine ausserordentliche unbefristete Zulage zur Gewinnung oder Erhaltung zugesprochen, prüft die zuständige Behörde jährlich, ob die entsprechenden Voraussetzungen noch erfüllt sind.
 
 [^art_13a-1]: Eingefügt durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
+### 7
+
 #### § 14[^art_14-1] <a id="art-14"></a>
-
-Leistungszulage
-
-<sup>1</sup> Die Leistungszulage wird insbesondere ausgerichtet für a. besonders anforderungs- und erfolgreiche Projektarbeit, b. ausserordentlich gute Leistungen, die nicht bereits mit der individuellen Lohnanpassung abgegolten sind.
-
-<sup>2</sup> Leistungszulagen gemäss Absatz 1a können jederzeit ausgerichtet werden. Diejenigen gemäss Absatz 1b werden jährlich zum Zeitpunkt der individuellen Lohnanpassung ausgerichtet. Sie sind Bestandteil der vom Regierungsrat für individuelle Lohnanpassungen gesprochenen Mittel.
 
 [^art_14-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
 ## III. Sozialzulagen
 
-### 7
+### § 15[^art_15-1] <a id="art-15"></a>
 
-#### § 15[^art_15-1] <a id="art-15"></a>
+Besondere Sozialzulage
 
-<sup>24.</sup> März 2006[^art_15-2] (FamZG) haben. Die besondere Sozialzulage wird auch ausgerichtet, wenn die oder der Angestellte das minimale jährliche Erwerbseinkommen gemäss Artikel 13 Absatz 3 FamZG nicht erzielt.
+<sup>1</sup> Die Angestellten haben Anspruch auf eine besondere Sozialzulage in der Höhe von 250 Franken pro Monat, sofern sie einen Anspruch auf mindestens eine Kinder- oder Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^art_15-2] (FamZG) haben. Die besondere Sozialzulage wird auch ausgerichtet, wenn die oder der Angestellte das minimale jährliche Erwerbseinkommen gemäss Artikel 13 Absatz 3 FamZG nicht erzielt.
 
 <sup>2</sup> Für Angestellte mit im Ausland wohnhaften Kindern gilt die bundesrechtliche Lösung für die Ausrichtung von Familienzulagen sinngemäss.
 
@@ -205,17 +203,17 @@ Leistungszulage
 
 ### § 16 <a id="art-16"></a>
 
-Allgemeines
-
-<sup>1</sup> Die Vergütungen für Überstunden, Nacht- und Sonntagsarbeit sowie Pikettdienst werden grundsätzlich aufgrund der erbrachten, abgerechneten Leistung ausgerichtet.
-
-<sup>2</sup> Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen zusprechen.
+8
 
 <sup>3</sup> Die Departemente, die Staatskanzlei und die Gerichte können Vergütungen für gleichartige Tätigkeiten von Gruppen von Angestellten durch Weisung festlegen. Zuvor ist die Stellungnahme der Dienststelle Personal einzuholen.
 
-### § 17 <a id="art-17"></a>
+### Vergütung für Überstunden
 
-8
+#### § 17 <a id="art-17"></a>
+
+<sup>1</sup> Die Vergütung für eine Überstunde gemäss § 17 der Personalverordnung errechnet sich aus der auf eine Stunde umgerechneten Besoldung und einem Zuschlag von 25 Prozent.
+
+<sup>2</sup> Vergütungen für Überstunden sind nicht kumulierbar mit den Zeitgutschriften für Nachtarbeit.
 
 ### Vergütungen für Nacht- und Sonntagsarbeit
 
@@ -231,21 +229,17 @@ Allgemeines
 
 <sup>5</sup> Zur Sicherstellung des Dienstbetriebs können Zeitgutschriften mit 16,667 Prozent Zuschlag auf die auf eine Stunde umgerechnete Besoldung vergütet werden.
 
-### Vergütungen für Pikettdienst
+### 9
 
 #### § 19 <a id="art-19"></a>
 
-<sup>1</sup> Pikettdienst im Sinn von Erreichbarkeit, welche nur gelegentlich zu einem effektiven Arbeitseinsatz führt, wird pro Stunde mit 3 Franken vergütet.
-
-<sup>2</sup> Pikettdienst, welcher einen Einsatz am Arbeitsplatz innert 30 Minuten gewährleistet, wird pro Stunde mit 6 Franken vergütet.
-
-<sup>3</sup> Pikettdienst am Arbeitsplatz, welcher einen sofortigen Einsatz ermöglicht, wird pro Stunde mit 10 Franken vergütet.
-
-<sup>4</sup> Erfolgt ein Arbeitseinsatz, werden während der entsprechenden Zeit anstelle der Vergütung für den Pikettdienst die Vergütungen für Nacht- und Sonntagsarbeit sowie allenfalls für Überstunden ausgerichtet. Für Arbeitseinsätze wird die effektive Arbeitszeit, mindestens aber 30 Minuten pro Einsatz vergütet. Die Zeit für den Arbeitsweg zählt in diesen Fällen als Arbeitszeit. Kurze Auskünfte gelten nicht als Arbeitseinsatz.
-
-### 9
-
 #### § 20 <a id="art-20"></a>
+
+Vergütung für Verbesserungsvorschläge
+
+<sup>1</sup> Einzelne oder mehrere Angestellte gemeinsam können Vorschläge zur Verbesserung der Organisation oder von Arbeitsabläufen an die zuständige Behörde einreichen.
+
+<sup>2</sup> Die zuständige Behörde kann einzelnen oder einer Gruppe von Angestellten eine Vergütung von maximal 1000 Franken zusprechen. Auf Antrag der zuständigen Behörde kann das zuständige Departement, die Staatskanzlei oder das zuständige oberste Gericht den Angestellten eine Vergütung von maximal 2000 Franken zusprechen.
 
 #### § 21[^art_21-1] <a id="art-21"></a>
 
@@ -263,17 +257,19 @@ Allgemeines
 
 <sup>3</sup> Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spesenersatz zusprechen.
 
-<sup>4</sup> Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die Dienststelle Personal erlässt dazu eine Wegleitung.
+<sup>4</sup> Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die oberste Verwaltungsbehörde des Gemeinwesens regelt die Zuständigkeiten für den Erlass von diesbezüglichen Weisungen. Vor Erlass einer Weisung ist die Stellungnahme der Dienststelle Personal einzuholen.[^art_22-1]
+
+[^art_22-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 380).
 
 ### § 23 <a id="art-23"></a>
 
-Ersatz der Kosten für die öffentlichen Verkehrsmittel
-
-<sup>1</sup> Müssen Angestellte eine Dienstreise unternehmen, werden ihnen in der Regel die Kosten für die Reise mit dem öffentlichen Verkehrsmittel ersetzt.
+10
 
 <sup>2</sup> Die Kosten der ersten Klasse werden ersetzt, wenn die Fahrt mit dem öffentlichen Verkehrsmittel länger als 30 Minuten dauert. Andernfalls werden die Kosten der zweiten Klasse ersetzt. Angestellte, die aufgrund eines speziellen Weiterbildungsvertrages an einen Ausbildungsort reisen, sowie Auszubildende und Praktikantinnen und Praktikanten erhalten die Kosten der zweiten Klasse ersetzt.
 
 <sup>3</sup> Angestellten, die regelmässig Dienstreisen unternehmen, werden die Kosten für ein Halbtaxabonnement und die verbilligten Fahrkarten ersetzt.
+
+### Ersatz der Kosten für ein Privatfahrzeug
 
 ### Fr. –.65/km
 
@@ -287,13 +283,16 @@ Ersatz der Kosten für die öffentlichen Verkehrsmittel
 
 #### § 24 <a id="art-24"></a>
 
-10
+<sup>1</sup> Ist die Benützung der öffentlichen Verkehrsmittel oder eines Fahrzeugs einer Carsharing-Firma nicht möglich oder wirtschaftlich nicht vertretbar, werden den Angestellten die Kosten für die Benützung eines Privatfahrzeuges ersetzt.
 
-<sup>2</sup> Die Kosten für die Benützung eines Autos sowie anderer Privatfahrzeuge werden wie folgt ersetzt: Auto Motorräder bis 125 cm<sup>3</sup> Motorräder mit mehr als 125 cm<sup>3</sup> Mofas Velos
+<sup>2</sup> Die Kosten für die Benützung eines Autos sowie anderer Privatfahrzeuge werden wie folgt ersetzt: Auto Motorräder bis 125 cm[^art_24-1] Motorräder mit mehr als 125 cm[^art_24-2] Mofas Velos
 
 <sup>3</sup> Kosten für den Arbeitsweg und Parkgebühren am Arbeitsort werden nicht vergütet. Bei einer Dienstreise ist nur die kürzestmögliche Wegstrecke anrechenbar. Parkkosten, die auf einer Dienstreise anfallen, werden vergütet. Für die Privatfahrzeuge auf Dienstreisen besteht eine vom Kanton abgeschlossene Vollkaskoversicherung.
 
 <sup>4</sup> Muss das Privatfahrzeug regelmässig für Dienstreisen mitgebracht werden, kann die zuständige Behörde in begründeten Fällen für die Kosten des Arbeitsweges und die Parkkosten eine pauschale Entschädigung zusprechen.
+
+[^art_24-1]: Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte berufliche Tätigkeiten bezeichnen, für die eine pauschale Kanzleientschädigung von 60 Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser Tätigkeiten kein Arbeitsraum zur Verfügung steht. 
+[^art_24-2]: Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte berufliche Tätigkeiten bezeichnen, für die eine pauschale Kanzleientschädigung von 60 Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser Tätigkeiten kein Arbeitsraum zur Verfügung steht. 
 
 ### Ersatz der Kosten für auswärtige Verpflegung
 
@@ -303,45 +302,21 @@ Ersatz der Kosten für die öffentlichen Verkehrsmittel
 
 <sup>2</sup> Die zuständige Behörde verfügt den Ersatz der belegten höheren Auslagen, wenn die Angestellten glaubhaft machen, dass sie sich am Ort, wo sie sich aufhalten mussten, zum Ansatz gemäss Absatz 1 nicht verpflegen konnten.
 
-### Ersatz der Kosten für auswärtige Übernachtung
+### 11
 
 #### § 26 <a id="art-26"></a>
 
-Müssen die Angestellten aus dienstlichen Gründen ausserhalb ihres Wohnortes übernachten, werden ihnen die Kosten für die auswärtige Übernachtung im Rahmen einer Mittelklasseunterkunft ersetzt. Legen sie keinen Beleg vor, erhalten sie für die Übernachtung (inkl. Frühstück) eine Pauschale von 60 Franken pro Übernachtung.
-
-### Kleiderentschädigung
-
 #### § 27 <a id="art-27"></a>
 
-Die Angestellten haben Anspruch auf eine angemessene Kleiderentschädigung, wenn sie a. Dienstkleider tragen müssen, insbesondere aus Gründen der Arbeitssicherheit oder Arbeitshygiene, und diese nicht vom Gemeinwesen bezahlt werden, b. Zivilkleider tragen und diese wegen der besonderen Arbeit und unvermeidbar regelmässig ausserordentlich stark abgenützt oder verschmutzt werden, c. zur Ausübung ihrer beruflichen Tätigkeit spezielle Zivilkleider tragen müssen.
+Kleiderentschädigung Die Angestellten haben Anspruch auf eine angemessene Kleiderentschädigung, wenn sie a. Dienstkleider tragen müssen, insbesondere aus Gründen der Arbeitssicherheit oder Arbeitshygiene, und diese nicht vom Gemeinwesen bezahlt werden, b. Zivilkleider tragen und diese wegen der besonderen Arbeit und unvermeidbar regelmässig ausserordentlich stark abgenützt oder verschmutzt werden, c. zur Ausübung ihrer beruflichen Tätigkeit spezielle Zivilkleider tragen müssen.
 
-#### § 28 <a id="art-28"></a>
+§§ 28 und 29[^art_27-1]
 
-11
-
-#### § 29 <a id="art-29"></a>
-
-Büroentschädigung
-
-<sup>1</sup> Die Angestellten haben Anspruch auf eine Büroentschädigung von 200 bis 2000 Franken pro Jahr, wenn ihnen keine zusätzlichen Kosten entstehen, obschon das Gemeinwesen für die Erfüllung der Dienstpflichten keinen Arbeitsraum zur Verfügung stellt.
-
-<sup>2</sup> Bei der Festsetzung der Höhe der Büroentschädigung sind insbesondere zu berücksichtigen: a. die zeitliche Dauer und Häufigkeit der Benützung, b. die Nachteile für die Angestellten und ihre Familie, wie Publikumsverkehr in der eigenen Wohnung.
-
-<sup>3</sup> Der Ansatz von Absatz 1 kann angemessen erhöht werden, wenn die Angestellten technische Hilfsmittel oder zusätzliches Hilfspersonal im Sinn von § 30 Absatz 2c oder d zur Verfügung stellen.
-
-<sup>4</sup> Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte berufliche Tätigkeiten bezeichnen, für die eine pauschale Büroentschädigung von 5 Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser Tätigkeiten kein Arbeitsraum zur Verfügung steht und auch kein Anspruch auf eine Kanzleientschädigung besteht.
+[^art_27-1]: Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 380). 
 
 #### § 30 <a id="art-30"></a>
 
-Kanzleientschädigung
-
-<sup>1</sup> Die Angestellten haben Anspruch auf eine angemessene Kanzleientschädigung, wenn ihnen notwendigerweise Kosten dadurch entstehen, dass ihnen das Gemeinwesen keinen Arbeitsraum zur Verfügung stellt.
-
-<sup>2</sup> Bei der Festsetzung der Höhe der Kanzleientschädigung ist der auf die Erfüllung der Dienstpflichten entfallende Teil der allgemeinen Geschäftsunkosten der Angestellten zu beachten. Insbesondere sind zu berücksichtigen: a. die Benützung von eigenen Geschäftsräumen, b. die Benützung von eigenen technischen Hilfsmitteln, c. die Erledigung von Sekretariatsarbeiten durch eigene Hilfskräfte.
-
-<sup>3</sup> Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte berufliche Tätigkeiten bezeichnen, für die eine pauschale Kanzleientschädigung von 60 Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser Tätigkeiten kein Arbeitsraum zur Verfügung steht.
-
-<sup>4</sup> Die den Angestellten auszurichtende Kanzleientschädigung darf nicht höher sein als deren tatsächliche, anteilmässige Geschäftsunkosten. Die zuständige Behörde kann Einsicht in die Unterlagen über die Geschäftsunkosten verlangen und die in Absatz 3 vorgesehenen Pauschalspesen im Einzelfall kürzen. 12
+12
 
 ## VI. Bewertung und Verrechnung von Naturalleistungen 
 
@@ -369,11 +344,9 @@ Abfindung
 
 Dienstaltersgeschenk Stellt die zuständige Behörde fest, dass der Bezug des Dienstaltersgeschenks nicht in Form von Urlaub möglich ist, ist [^art_33-1]⁄<sup>48</sup> der Jahresbesoldung pro fünf Tage Dauer eines Dienstaltersgeschenks auszurichten.
 
-[^art_33-1]: Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 188927 unpfändbaren Betrag fest. 
+[^art_33-1]: Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 188931 unpfändbaren Betrag fest. 
 
-### 13
-
-### Leistungen im Todesfall
+### 13 Leistungen im Todesfall
 
 #### § 34 <a id="art-34"></a>
 
