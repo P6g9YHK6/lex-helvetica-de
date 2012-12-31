@@ -29,7 +29,7 @@
 | [415.41](415.41%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung | FHV | 2005-08-01 | 2005-08-01 ([OW OGS 2005, 046 - ABl 2005, 998](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/792/pdf_file)) |
 | [415.411](415.411%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Fachhochschulvereinbarung |  | 1999-03-26 | 1999-03-26 |
 | [415.412](415.412%20Regierungsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20ab%202005.md) | Regierungsratsbeschluss über den Beitritt zur Interkantonalen Fachhochschulvereinbarung ab 2005 |  | 2004-09-07 | 2004-09-07 |
-| [415.42](415.42%20Zentralschweizer%20Fachhochschul-Vereinbarung.md) | Zentralschweizer Fachhochschul-Vereinbarung |  | 2001-01-01 | 2001-01-01 |
+| [415.42](415.42%20Zentralschweizer%20Fachhochschul-Vereinbarung.md) | Zentralschweizer Fachhochschul-Vereinbarung |  | 2001-01-01 | 2013-01-01 ([OW OGS 2012, 016 - ABl 2012, 469](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1237/pdf_file)) |
 | [415.421](415.421%20Zentralschweizer%20Fachhochschul-Verordnung%20%28ZFHVo%29.md) | Zentralschweizer Fachhochschul-Verordnung | ZFHVo | 2000-11-30 | 2000-11-30 |
 | [415.51](415.51%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [415.511](415.511%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Fachschulvereinbarung |  | 1999-11-25 | 1999-11-25 |
