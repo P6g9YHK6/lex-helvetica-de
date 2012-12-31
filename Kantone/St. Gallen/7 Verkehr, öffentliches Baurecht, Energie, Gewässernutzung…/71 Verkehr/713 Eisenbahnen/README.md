@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [713.1](713.1%20Einf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Eisenbahngesetz.md) | Einführungsgesetz zum eidgenössischen Eisenbahngesetz |  | 2005-01-01 | 2012-01-01 |
+| [713.1](713.1%20Einf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Eisenbahngesetz.md) | Einführungsgesetz zum eidgenössischen Eisenbahngesetz |  | 2005-01-01 | 2013-01-01 |
 | [713.11](713.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Eisenbahngesetz.md) | Verordnung zum Einführungsgesetz zum eidgenössischen Eisenbahngesetz |  | 2005-01-01 | 2012-01-01 |
 | [713.3](713.3%20Verordnung%20%C3%BCber%20das%20Verbot%20des%20Frachtg%C3%BCterverkehrs%20an%20Sonn-%20und%20Feiertagen.md) | Verordnung über das Verbot des Frachtgüterverkehrs an Sonn- und Feiertagen |  | 1952-02-05 | 1952-02-05 |
 | [713.81](713.81%20Kantonsratsbeschluss%20%C3%BCber%20die%20S-Bahn%20St.Gallen%202013.md) | Kantonsratsbeschluss über die S-Bahn St.Gallen 2013 |  | 2010-09-27 | 2010-09-27 |
