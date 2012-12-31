@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [414.3](414.3%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1999-03-01 | 2011-12-01 |
 | [414.30](414.30%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2002-10-21 | 2002-10-21 |
+| [414.7](414.7%20Interkantonale%20Vereinbarung%20der%20Fachhochschule%20der%20Westschweiz%20%28HES-SO%29.md) | Interkantonale Vereinbarung der Fachhochschule der Westschweiz | HES-SO | 2013-01-01 | 2013-01-01 |
 | [414.71](414.71%20Interkantonale%20Fachhochschulvereinbarung%20ab%202005%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung ab 2005 | FHV | 2005-01-01 | 2005-01-01 |
 | [414.73](414.73%20Ausf%C3%BChrungsgesetz%20%C3%BCber%20die%20Fachhochschule%20Wallis%20%28FH-Wallis%29.md) | Ausführungsgesetz über die Fachhochschule Wallis (FH-Wallis) |  | 2000-02-01 | 2012-09-01 |
 | [414.733](414.733%20Reglement%20%C3%BCber%20die%20Verwertung%20und%20Nutzung%20der%20Forschungsergebnisse%20der%20FH-Wallis%E2%80%A6%20%28RGEVHES%29.md) | Reglement über die Verwertung und Nutzung der Forschungsergebnisse der FH-Wallis und der FHW-GS | RGEVHES | 2007-01-01 | 2010-01-01 |
