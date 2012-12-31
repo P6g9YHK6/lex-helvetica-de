@@ -3,8 +3,8 @@ sr: "241"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/de"
-version_date: "2012-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/de"
+version_date: "2013-01-01"
 type: "Bundesgesetz"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (UWG)
 
-vom 19. Dezember 1986 (Stand am 1. Juli 2012)
+vom 19. Dezember 1986 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -207,9 +207,7 @@ Klageberechtigung von Kunden und Organisationen sowie des Bundes[^art_10-1]
 
 #### Art. 11 Klagen gegen den Geschäftsherrn <a id="art-11"></a>
 
-Ist der unlautere Wettbewerb von Arbeitnehmern oder anderen Hilfspersonen bei dienstlichen oder geschäftlichen Verrichtungen begangen worden, so kann auch gegen den Geschäftsherrn nach Artikel 9 Absätze 1 und 2 geklagt werden. …[^art_11-1]
-
-[^art_11-1]: Gliederungstitel aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
+Ist der unlautere Wettbewerb von Arbeitnehmern oder anderen Hilfspersonen bei dienstlichen oder geschäftlichen Verrichtungen begangen worden, so kann auch gegen den Geschäftsherrn nach Artikel 9 Absätze 1 und 2 geklagt werden.
 
 #### Art. 12 und 13[^art_12-1] <a id="art-12"></a> <a id="art-13"></a>
 
@@ -240,9 +238,19 @@ Beweislastumkehr
 
 <sup>2</sup> Der Bundesrat regelt die Bekanntgabe von Preisen und Trinkgeldern.
 
-<sup>3</sup> Für messbare Güter und Leistungen gelten zudem die Bestimmungen von Artikel 11 des Bundesgesetzes vom 9. Juni 1977[^art_16-1] über das Messwesen.
+<sup>3</sup> …[^art_16-1]
 
-[^art_16-1]: SR 941.20 
+[^art_16-1]: Aufgehoben durch Art. 26 des Messgesetzes vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013). 
+
+### Art. 16a[^art_16a-1] <a id="art-16a"></a>
+
+Grundpreisbekanntgabe für messbare Waren und Dienstleistungen
+
+<sup>1</sup> Für messbare Waren und Dienstleistungen, die dem Konsumenten zum Kauf angeboten werden, sind Menge und Preis anzugeben und deren Vergleichbarkeit durch Grundpreisbekanntgabe zu gewährleisten.
+
+<sup>2</sup> Der Bundesrat kann Vorschriften erlassen, deren Einhaltung von der Pflicht zur Grundpreisbekanntgabe befreit.
+
+[^art_16a-1]: Eingefügt durch Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013). 
 
 ### Art. 17 Preisbekanntgabe in der Werbung <a id="art-17"></a>
 
@@ -322,28 +330,30 @@ Unlauterer Wettbewerb
 <sup>3</sup> Der Bund hat im Verfahren die Rechte eines Privatklägers.[^art_23-3]
 
 [^art_23-1]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983). 
-[^art_23-2]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459). 
+[^art_23-2]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
 [^art_23-3]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
 ### Art. 24 Verletzung der Pflicht zur Preisbekanntgabe an Konsumenten <a id="art-24"></a>
 
 <sup>1</sup> Wer vorsätzlich:
 
-- a. die Pflicht zur Preisbekanntgabe (Art. 16) verletzt;
+- a.[^art_24-1] die Pflicht zur Preisbekanntgabe (Art. 16) oder zur Grundpreisbekanntgabe (Art. 16a) verletzt;
 - b. den Vorschriften über die Preisbekanntgabe in der Werbung (Art. 17) zuwiderhandelt;
 - c. in irreführender Weise Preise bekannt gibt (Art. 18);
 - d. die Auskunftspflicht im Zusammenhang mit der Preisbekanntgabe (Art. 19) verletzt;
-- e. den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe (Art. 16 und 20) zuwiderhandelt,
+- e.[^art_24-2] den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe oder die Grundpreisbekanntgabe (Art. 16, 16a und 20) zuwiderhandelt,
 
-wird mit Busse bis zu 20 000 Franken bestraft.[^art_24-1]
+wird mit Busse bis zu 20 000 Franken bestraft.[^art_24-3]
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
-[^art_24-1]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459). 
+[^art_24-1]: Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013). 
+[^art_24-2]: Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013). 
+[^art_24-3]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
 
 ### Art. 25[^art_25-1] <a id="art-25"></a>
 
-[^art_25-1]: Aufgehoben durch Ziff. I des BG vom 24. März 1995 (AS 1995 4086; BBl 1994 III 442). 
+[^art_25-1]: Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. Nov. 1995 (AS 1995 4086; BBl 1994 III 442). 
 
 ### Art. 26 Widerhandlungen in Geschäftsbetrieben <a id="art-26"></a>
 
@@ -355,9 +365,10 @@ Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen s
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>2</sup> Die kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausführung der Bundesanwaltschaft und dem Eidgenössischen Volkswirtschaftsdepartement mit.[^art_27-1]
+<sup>2</sup> Die kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausführung der Bundesanwaltschaft und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^art_27-1] mit.[^art_27-2]
 
-[^art_27-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^art_27-1]: Ausdruck gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). 
+[^art_27-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
 ## 5. Kapitel: Schlussbestimmungen
 
@@ -373,6 +384,6 @@ Das Bundesgesetz vom 30. September 1943[^art_28-1] über den unlauteren Wettbewe
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 198850
+Datum des Inkrafttretens: 1. März 198853
 
-<sup>50</sup> BRB vom 14. Dez. 1987 
+<sup>53</sup> BRB vom 14. Dez. 1987 
