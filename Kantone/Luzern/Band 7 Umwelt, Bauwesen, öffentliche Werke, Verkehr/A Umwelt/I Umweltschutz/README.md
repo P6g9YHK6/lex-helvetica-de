@@ -26,4 +26,4 @@
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
 | [701a](701a%20Smog-Verordnung.md) | Smog-Verordnung |  | 2007-01-01 | 2010-01-01 |
 | [703a](703a%20Verordnung%20%C3%BCber%20die%20Verminderung%20der%20Phosphorbelastung%20der%20Mittellandseen%20durch%20die%20Landwirtschaft.md) | Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft |  | 2004-04-01 | 2011-05-01 ([LU 2011-78](https://srl.lu.ch/api/de/change_documents/file_dictionaries/377/pdf_file)) |
-| [771a](771a%20Reglement%20%C3%BCber%20die%20Wasserversorgung%20in%20St.%20Urban.md) | Reglement über die Wasserversorgung in St. Urban |  | 2012-07-01 | 2012-07-01 |
+| [771a](771a%20Reglement%20%C3%BCber%20die%20Wasserversorgung%20in%20St.%20Urban.md) | Reglement über die Wasserversorgung in St. Urban |  | 2012-07-01 | 2013-01-01 |

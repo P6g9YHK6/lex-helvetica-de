@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Erlasse
 
@@ -22,11 +22,12 @@
 | [539i](539i%20Rahmenreglement%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Universit%C3%A4t%20Luzern.md) | Rahmenreglement für die Weiterbildung an der Universität Luzern |  | 2007-01-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [540a](540a%20Reglement%20der%20Fakult%C3%A4t%20III%20f%C3%BCr%20Rechtswissenschaft%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%29.md) | Reglement der Fakultät III für Rechtswissenschaft der Universität Luzern | Fakultätsreglement | 2006-01-01 | 2007-08-01 ([LU 2007-4](https://srl.lu.ch/api/de/change_documents/file_dictionaries/779/pdf_file)) |
 | [540b](540b%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20III%20f%C3%BCr%20Rechtswissenschaft%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern |  | 2006-10-01 | 2012-02-01 ([LU 2011-42](https://srl.lu.ch/api/de/change_documents/file_dictionaries/341/pdf_file)) |
-| [540c](540c%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%C2%ABHaftpflicht-%20und%20Versicherungsrecht%C2%BB%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatsstudiengang «Haftpflicht- und Versicherungsrecht» an der Universität Luzern |  | 2008-04-15 | 2008-04-15 |
+| [540c](540c%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%C2%ABHaftpflicht-%20und%20Versicherungsrecht%C2%BB%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatsstudiengang «Haftpflicht- und Versicherungsrecht» an der Universität Luzern |  | 2008-04-15 | 2013-01-01 |
 | [540d](540d%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABJudikative%C2%BB.md) | Reglement über den Zertifikatslehrgang «Judikative» |  | 2009-01-01 | 2009-01-01 ([LU 2008-119](https://srl.lu.ch/api/de/change_documents/file_dictionaries/668/pdf_file)) |
 | [540e](540e%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABAgrarrecht%C2%BB.md) | Reglement über den Zertifikatslehrgang «Agrarrecht» |  | 2011-02-01 | 2011-02-01 ([LU 2010-95](https://srl.lu.ch/api/de/change_documents/file_dictionaries/486/pdf_file)) |
 | [540f](540f%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Zertifikatsstudiengang%20Mediation.md) | Studien- und Prüfungsordnung für den Zertifikatsstudiengang Mediation |  | 2011-02-01 | 2011-02-01 |
 | [540g](540g%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%C2%ABUnternehmensf%C3%BChrung%20und%20Recht%20f%C3%BCr%20Verwaltungsr%C3%A4te%C2%BB.md) | Reglement über den Zertifikatsstudiengang «Unternehmensführung und Recht für Verwaltungsräte» |  | 2012-01-01 | 2012-01-01 |
+| [540h](540h%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%C2%ABInternationales%20Logistik-%2C%20Transport-%20und%20Vertriebsrecht%E2%80%A6.md) | Reglement über den Zertifikatsstudiengang «Internationales Logistik-, Transport- und Vertriebsrecht (CAS Cargo)» |  | 2013-01-01 | 2013-01-01 |
 | [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2004-10-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
