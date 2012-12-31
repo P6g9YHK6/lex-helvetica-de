@@ -4,7 +4,7 @@ nr: "38b"
 title: "Kantonale Datenschutzverordnung"
 short: "KDSV"
 link: "https://srl.lu.ch/app/de/texts_of_law/38b"
-version_date: "2010-01-01"
+version_date: "2013-01-01"
 type: "Verordnung"
 adopted: "1991-02-26"
 in_force_since: "2005-10-01"
@@ -13,20 +13,20 @@ source_format: "pdf"
 
 # Nr. 38b Verordnung zum Datenschutzgesetz 
 
-## vom 26. Februar 1991* (Stand 1. Januar 2010)
+## vom 26. Februar 1991* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 3 Absatz 1c, 7 Absatz 2, 10 Absatz 3, 12a Absatz 3 und 20 des Datenschutzgesetzes vom 2. Juli 1990[^vom_26_februar_1991_stand_1_januar_2010-1],[^vom_26_februar_1991_stand_1_januar_2010-2]
+gestützt auf die §§ 3 Absatz 1c, 7 Absatz 2, 10 Absatz 3, 12a Absatz 3 und 20 des Datenschutzgesetzes vom 2. Juli 1990[^vom_26_februar_1991_stand_1_januar_2013-1],[^vom_26_februar_1991_stand_1_januar_2013-2]
 
 beschliesst:
 
-[^vom_26_februar_1991_stand_1_januar_2010-1]: SRL Nr. 38
-[^vom_26_februar_1991_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 4. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 291). 
+[^vom_26_februar_1991_stand_1_januar_2013-1]: SRL Nr. 38
+[^vom_26_februar_1991_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 4. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 291). 
 
 ### § 1 <a id="art-1"></a>
 
-Unbefugtes Bearbeiten Das Bearbeiten von Personendaten ist unbefugt, wenn es gegen die Bestimmungen des Datenschutzgesetzes[^art_1-1] , gegen geschriebenes und ungeschriebenes Verfassungsrecht des Bundes und des Kantons oder gegen die übrige Rechtsordnung verstösst.
+Unbefugtes Bearbeiten Das Bearbeiten von Personendaten ist unbefugt, wenn es gegen die Bestimmungen des Datenschutzgesetzes[^art_1-1], gegen geschriebenes und ungeschriebenes Verfassungsrecht des Bundes und des Kantons oder gegen die übrige Rechtsordnung verstösst.
 
 [^art_1-1]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -46,19 +46,11 @@ Personengesellschaften Personengesellschaften des Handelsrechts sind die Kollekt
 
 ### Verhältnismässigkeit des Bearbeitens
 
-### lung der öffentlichen Aufgabe zu ermöglichen oder unter Vorbehalt von § 5 Absatz 2b des Datenschutzgesetzes zu erleichtern, und werden, welche die Persönlichkeit der betroffenen Person möglichst schonen.
-
 #### § 5 <a id="art-5"></a>
 
-Das Bearbeiten von Personendaten ist verhältnismässig, wenn a. die Form des Bearbeitens und der Inhalt der Personendaten geeignet sind, die Erfül-
-
-b. von verschiedenen in Frage kommenden Formen und Personendaten jene gewählt
+Das Bearbeiten von Personendaten ist verhältnismässig, wenn a. die Form des Bearbeitens und der Inhalt der Personendaten geeignet sind, die Erfüllung der öffentlichen Aufgabe zu ermöglichen oder unter Vorbehalt von § 5 Absatz 2b des Datenschutzgesetzes zu erleichtern, und b. von verschiedenen in Frage kommenden Formen und Personendaten jene gewählt werden, welche die Persönlichkeit der betroffenen Person möglichst schonen.
 
 ### Datensicherung
-
-### .
-
-### 7
 
 #### § 6 <a id="art-6"></a>
 
@@ -66,11 +58,12 @@ b. von verschiedenen in Frage kommenden Formen und Personendaten jene gewählt
 
 <sup>2</sup> Die Organe bestimmen die zum Bearbeiten von Daten befugten Personen und deren Zugriffsrecht.
 
-<sup>3</sup> Beim Einsatz von Mitteln der Informatik richtet sich die Datensicherung nach den Vorschriften der Informatik-Verordnung[^art_6-1]
+<sup>3</sup> Beim Einsatz von Mitteln der Informatik richtet sich die Datensicherung nach den Vorschriften der Informatik-Verordnung[^art_6-1].
 
-<sup>4</sup> Jede Bearbeitung von Daten von verknüpften Datenbanken ist zu protokollieren. Die Zugriffsprotokolle sind mindestens ein Jahr aufzubewahren. Sie dürfen nur vom Beauftragten für den Datenschutz oder bei Verdacht auf Verstoss gegen Normen der Rechtsordnung von der untersuchenden Stelle eingesehen werden.
+<sup>4</sup> Jede Bearbeitung von Daten von verknüpften Datenbanken ist zu protokollieren. Die Zugriffsprotokolle sind mindestens ein Jahr aufzubewahren. Sie dürfen nur vom Beauftragten für den Datenschutz oder bei Verdacht auf Verstoss gegen Normen der Rechtsordnung von der untersuchenden Stelle eingesehen werden.[^art_6-2]
 
 [^art_6-1]: SRL Nr. 26a
+[^art_6-2]: Eingefügt durch Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 443).
 
 ### 3
 
@@ -78,11 +71,9 @@ b. von verschiedenen in Frage kommenden Formen und Personendaten jene gewählt
 
 ### Bekanntgeben von Personendaten zur Veröffentlichung
 
-### .
-
 #### § 8 <a id="art-8"></a>
 
-<sup>1</sup> Zur Veröffentlichung von Personendaten dürfen bekanntgegeben werden: a. für Adressbücher und ähnliche Nachschlagewerke: Name, Vorname, Titel, Firma und Adresse von Personen und Personengesellschaften sowie deren Eigentum an Grundstücken am Wohnort oder Sitz; b. für das Verzeichnis der Fahrzeughalter[^art_8-1] und Schiffshalter: Name, Vorname oder Firma und Adresse von Inhabern eines Kontrollschildes;[^art_8-2] c. für den Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke: Name, Vorname, Titel, Beruf, Geburtsjahr, Adresse, Heimatort sowie Funktion von Personen, die im öffentlichen Dienst stehen oder gestanden haben; d. für Zeitschriften und andere periodische Veröffentlichungen und Mitteilungen: Personendaten im Zusammenhang mit Geburten, Todesfällen, Verkündungen und Trauungen nach Massgabe der Verordnung über das Zivilstandswesen[^art_8-3]
+<sup>1</sup> Zur Veröffentlichung von Personendaten dürfen bekanntgegeben werden: a. für Adressbücher und ähnliche Nachschlagewerke: Name, Vorname, Titel, Firma und Adresse von Personen und Personengesellschaften sowie deren Eigentum an Grundstücken am Wohnort oder Sitz; b. für das Verzeichnis der Fahrzeughalter[^art_8-1] und Schiffshalter: Name, Vorname oder Firma und Adresse von Inhabern eines Kontrollschildes;[^art_8-2] c. für den Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke: Name, Vorname, Titel, Beruf, Geburtsjahr, Adresse, Heimatort sowie Funktion von Personen, die im öffentlichen Dienst stehen oder gestanden haben; d. für Zeitschriften und andere periodische Veröffentlichungen und Mitteilungen: Personendaten im Zusammenhang mit Geburten, Todesfällen, Verkündungen und Trauungen nach Massgabe der Verordnung über das Zivilstandswesen[^art_8-3].
 
 <sup>2</sup> Vorbehalten bleiben die Sperre von Personendaten gemäss § 11 Absatz 4 des Datenschutzgesetzes und andere rechtmässig zugelassene Ausnahmen von der Veröffentlichung.
 
@@ -114,11 +105,11 @@ b. von verschiedenen in Frage kommenden Formen und Personendaten jene gewählt
 
 Kurzfristig geführt wird eine Datensammlung, wenn sie auf die Dauer von höchstens drei Monaten angelegt und nach Ablauf der Dauer in jedem Fall aufgelöst wird.
 
-### Auskunft über Personendaten der Polizei zu stellen.
+### Auskunft über Personendaten der Polizei
 
 #### § 11 <a id="art-11"></a>
 
-<sup>1</sup> Das Gesuch der betroffenen Person um Auskunft über Personendaten der Polizei ist schriftlich beim Kommando der Luzerner Polizei[^art_11-1]
+<sup>1</sup> Das Gesuch der betroffenen Person um Auskunft über Personendaten der Polizei ist schriftlich beim Kommando der Luzerner Polizei[^art_11-1] zu stellen.
 
 <sup>2</sup> Soweit die Auskunft im Sinn von § 19 Absatz 2 des Gesetzes verweigert wird, kann der Entscheid dahin lauten, dass keine Personendaten bearbeitet werden, über die Auskunft zu erteilen ist.
 
