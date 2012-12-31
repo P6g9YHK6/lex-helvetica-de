@@ -4,988 +4,721 @@ nr: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 short: "Einführungsgesetz zum Zivilgesetzbuch; EG ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.1"
-version_date: "2012-01-01"
+version_date: "2013-01-01"
 type: "Gesetz"
 adopted: "1911-05-07"
 in_force_since: "2002-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# III B/1/1
+# Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus
 
-## Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus
+(Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-## (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
+Vom 07.05.1911 (Stand 01.01.2013)
 
-## Vom 7. Mai 1911 (Stand 1. Januar 2012)
+(Erlassen von der Landsgemeinde am 7. Mai 1911)
 
-## (Erlassen von der Landsgemeinde am 7. Mai 1911)
+## 1. Zuständige Behörden und Verfahren
 
-### 1. Zuständige Behörden und Verfahren
+### 1.1. Gerichtsbehörden[^1_zuständige_behörden_und_verfahren-1]
 
-#### 1.1. Gerichtsbehörden1)
+[^1_zuständige_behörden_und_verfahren-1]: Bereinigt durch LBK
 
-##### Art. 1 * <a id="art-1"></a>
+#### Art. 1 <a id="art-1"></a>
 
-### 1 Zuständigkeit und Verfahren richten sich nach der Zivilprozessordnung2) und dem Gerichtsorganisationsgesetz3).
+<sup>1</sup> Zuständigkeit und Verfahren richten sich, unter Vorbehalt von bundesrechtlichen Bestimmungen insbesondere der Zivilprozessordnung, nach dem Gerichtsorganisationsgesetz und dem Verwaltungsrechtspflegegesetz.
 
-#### Art. 2 * …… <a id="art-2"></a>
+#### Art. 2–8b … <a id="art-2"></a>
 
-#### Art. 2a * …… <a id="art-2a"></a>
+### 1.2. Verwaltungsbehörden[^art_2-1]
 
-#### Art. 2b * …… <a id="art-2b"></a>
+[^art_2-1]: Bereinigt durch LBK
 
-#### Art. 3 * …… <a id="art-3"></a>
+#### Art. 9 <a id="art-9"></a>
 
-#### Art. 4 * …… <a id="art-4"></a>
+<sup>1</sup> Kindes- und Erwachsenenschutzbehörde im Sinne des Schweizerischen Zivilgesetzbuches ist die kantonale Kindes- und Erwachsenenschutzbehörde gemäss den Artikeln 63a ff. dieses Gesetzes.
 
-#### Art. 5 * …… <a id="art-5"></a>
+#### Art. 9a <a id="art-9a"></a>
 
-#### Art. 6 * …… <a id="art-6"></a>
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist für alle Aufgaben zuständig, die durch das Schweizerische Zivilgesetzbuch oder ein anderes Gesetz der Kindes- und Erwachsenenschutzbehörde übertragen werden.
 
-#### Art. 7 * …… <a id="art-7"></a>
+<sup>2</sup> Sie ist auch in all jenen Fällen zuständige Behörde, in denen in den Bereichen Kindesrecht (7. und 8. Titel Art. 252 ff. ZGB) und Erwachsenenschutz (3. Abteilung Art. 360 ff. ZGB) eine kantonale Behörde als zuständig erklärt wird und keine abweichende Regelung im Bundesrecht oder im kantonalen Recht besteht.
 
-#### Art. 8 * …… <a id="art-8"></a>
+<sup>3</sup> Ferner obliegen der Kindesschutzbehörde folgende Verrichtungen:
 
-#### Art. 8a * …… <a id="art-8a"></a>
+- 1. Bewilligung zur Aufnahme eines Pflegekindes zum Zwecke einer späteren Adoption und Beaufsichtigung (Art. 316 Abs. 1 und 1<sup>bis</sup> ZGB);
+- 2. Vorkehrungen wegen geistig behinderter oder an einer psychischen Störung leidender Hausgenossen (Art. 333 Abs. 3 ZGB).
 
-#### Art. 8b * …… <a id="art-8b"></a>
+<sup>4</sup> Soweit nichts anders vorgesehen ist, nimmt die Kindes- und Erwachsenenschutzbehörde die erbrechtlichen Aufgaben wahr, die das Bundesrecht der zuständigen Behörde zuweist.
 
-1\) Bereinigt durch LBK 2) GS III C/1 3) GS III A/2
+#### Art. 9b <a id="art-9b"></a>
 
-## LB 4 1
+<sup>1</sup> Für den Vollzug des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) gelten folgende Zuständigkeiten:
 
-## III B/1/1
+- 1. die Kindes- und Erwachsenenschutzbehörde ist zentrale Behörde für das Haager Kindesschutzübereinkommen und das Haager Erwachsenenschutzübereinkommen (Art. 2 Abs. 1 BG-KKE); sie ist auch Vollstreckungsbehörde bei Kindesrückführungen (Art. 12 Abs. 1 BG-KKE);
+- 2. zuständiges kantonales Gericht für die Beurteilung von Rückführungsgesuchen, einschliesslich der Massnahmen zum Schutz von Kindern (Art. 7 Abs. 1 BG-KKE), ist das Obergericht.
 
-### 1.2. Verwaltungsbehörden1)
+#### Art. 10 <a id="art-10"></a>
 
-#### Art. 9 * <a id="art-9"></a>
+<sup>1</sup> Die Kantonspolizei ist zuständig für: ZGB
 
-### 1 Vormundschaftsbehörde im Sinne des Schweizerischen Zivilgesetzbuches ist die kantonale Vormundschaftsbehörde (Vormundschaftsbehörde) gemäss den Artikeln 63a ff. dieses Gesetzes.
+- 1. Art. 720 und 720a, Entgegennahme von Fundanzeigen einschliesslich solchen betreffend Tiere;
+- 2. Art. 721, Aufbewahrung und Versteigerung gefundener Sachen.
 
-#### Art. 9a * <a id="art-9a"></a>
+#### Art. 11 <a id="art-11"></a>
 
-### 1 Die Vormundschaftsbehörde ist zuständig für Vorkehrungen bei pflichtwidrigem Verhalten der Eltern gemäss den Artikeln 44 ff. dieses Gesetzes sowie für Vorkehrungen gemäss den Artikeln 66 ff. dieses Gesetzes.
+<sup>1</sup> Das Betreibungs- und Konkursamt ist zuständig für: ZGB
 
-### 2 Ferner obliegen der Vormundschaftsbehörde folgende Verrichtungen: ZGB
-
-### 1. Art. 287 Abs. 1, Genehmigung von Unterhaltsverträgen; 1a. * …… Art. 316, Absatz 1 und 1bis Pflegekinderaufsicht; 1b. 1c. Art. 333 Abs. 2 und 3, Vorkehrungen wegen geisteskranker oder geistesschwacher Hausgenossen; 1d. Art. 490, Aufnahme des Inventars bei Nacherbeneinsetzung;
-
-### 2. Art. 504, 505 und 512, Aufbewahrung von letztwilligen Verfügungen und von Erbverträgen;
-
-### 3. Art. 550–555, amtliches Begehren um Verschollenerklärung;
-
-### 4. Art. 551, Massregeln zu Sicherung des Erbganges2);
-
-### 5. Art. 517, 556–559, Eröffnung letztwilliger Verfügungen;
-
-### 6. Art. 609 Abs. 1, Mitwirkung bei der Teilung;
-
-### 7. Art. 763, Aufnahme des Inventars bei Nutzniessung.
-
-### 3 Die Vormundschaftsbehörde kann einzelne ihrer Aufgaben besonderen Kommissionen oder einzelnen Mitgliedern übertragen.
-
-### 4 Die letztwilligen Verfügungen (Ziff. 2) können bei der Einwohnerkontrolle der Gemeinde offen oder verschlossen abgegeben werden. Der Empfang ist zu bescheinigen. Über Ein- und Ausgang der Urkunden führt die Einwohnerkontrolle ein besonderes Verzeichnis. Sie ist für die richtige Aufbewahrung verantwortlich. Bei Wegzug aus den Gemeinden sollen hinterlegte letztwillige Verfügungen den Berechtigten bei der Abmeldung mitgegeben werden.
-
-#### Art. 10 * <a id="art-10"></a>
-
-### 1 Die Kantonspolizei ist zuständig für: ZGB
-
-### 1. * Art. 720 und 720a, Entgegennahme von Fundanzeigen einschliesslich solchen betreffend Tiere;
-
-### 2. Art. 721, Aufbewahrung und Versteigerung gefundener Sachen.
-
-1\) Bereinigt durch LBK 2) Bereinigt durch LBK
-
-## III B/1/1
-
-### Art. 11 * <a id="art-11"></a>
-
-### 1 Das Betreibungs- und Konkursamt ist zuständig für: ZGB
-
-### 1. Art. 910, Anordnung der öffentlichen Aufforderung zur Einlösung des Versatzpfandes und Verkauf des Versatzpfandes.
+- 1. Art. 910, Anordnung der öffentlichen Aufforderung zur Einlösung des Versatzpfandes und Verkauf des Versatzpfandes.
 
 #### Art. 12 <a id="art-12"></a>
 
-### 1 Der Gemeinderat der Ortsgemeinde ist in folgenden Fällen zuständig: ZGB
+<sup>1</sup> Der Gemeinderat der Wohnsitzgemeinde ist in folgenden Fällen zuständig: ZGB
 
-### 1. Art. 84, Aufsicht über Stiftungen, die der Gemeinde angehören;
+- 1. Art. 84, Aufsicht über Stiftungen, die der Gemeinde angehören;
+- 2.–3. …
+- 4. Art. 259 Abs. 2 Ziff. 3 und 260a Abs. 1, Klage auf Anfechtung der Anerkennung der Vaterschaft;
+- 5.–6. …
 
-### 2. * ……
-
-### 3. * ……
-
-### 4. * Art. 259 Abs. 2 Ziff. 3 und 260a Abs. 1, Klage auf Anfechtung der Anerkennung der Vaterschaft;
-
-### 5. * ……
-
-### 6. ……
-
-#### Art. 13 <a id="art-13"></a>
-
-### 1 Der Gemeinderat des Heimatortes ist zuständig für: ZGB
-
-### 1. * ……
-
-### 2. * ……
-
-### 3. * Art. 259 Abs. 2 Ziff. 3 und 260a Abs. 1, Klage auf Anfechtung der Anerkennung der Vaterschaft.
-
-### 2 …… *
-
-### 3 …… *
+#### Art. 13 … <a id="art-13"></a>
 
 #### Art. 14 <a id="art-14"></a>
 
-### 1 Das Grundbuchamt verfügt in folgenden Fällen: ZGB
+<sup>1</sup> Das Grundbuchamt verfügt in folgenden Fällen: ZGB
 
-### 1. Art. 833 und 834, Verlegung der Pfandhaft und Anzeige der Schuldübernahme1);
+- 1. Art. 833 und 834, Verlegung der Pfandhaft und Anzeige der Schuldübernahme[^art_14-1];
+- 2. Art. 852, Verlegung der Gülten;
+- 3. Art. 861 Abs. 2, Zahlungen des Grundpfandschuldners;
+- 4. Art. 882, Überwachung der Auslosungen.
 
-### 2. Art. 852, Verlegung der Gülten;
-
-### 3. Art. 861 Abs. 2, Zahlungen des Grundpfandschuldners;
-
-### 4. Art. 882, Überwachung der Auslosungen.
+[^art_14-1]: Bereinigt durch LBK
 
 #### Art. 15 <a id="art-15"></a>
 
-### 1 Der Regierungsrat ist zuständige Behörde in folgenden Fällen: ZGB
+<sup>1</sup> Der Regierungsrat ist zuständige Behörde in folgenden Fällen: ZGB
 
-### 1. * ……
+- 1.–2. …
+- 3. Art. 78, Klage auf Aufhebung eines Vereins;
+- 4.–11. …
+- 12. Art. 702, Anordnungen betreffend Heimatschutz;
+- 13.–15. …
+- 16. Art. 885, Ermächtigung zur Annahme von Viehverpfändungen;
+- 17. Art. 907, Bewilligung zum Betriebe des Pfandleihgewerbes;
+- 18. [^art_15-1]
+- 19. [^art_15-2]
+- 20. …
 
-### 2. * …… Art. 78, Klage auf Aufhebung eines Vereins; 3.
+[^art_15-1]: Gestrichen durch LBK, weil die in Frage kommenden Art. 916 und 918 ZGB durch Art. 52 des BG vom 25. Juni 1930 über die Ausgabe von Pfandbriefen aufgehoben wurden.
+[^art_15-2]: Weggelassen durch LBK, siehe EG OR Art. 10 Ziff. 1 (GS [III B/2/1](https://gesetze.gl.ch/data/III-B.2.1/de))
 
-### 4. * ……
+#### Art. 15a <a id="art-15a"></a>
 
-### 5. * ……
+<sup>1</sup> Das zuständige Departement anerkennt die Ehe- und Familienberatungsstellen (Art. 171 ZGB) und fällt auf Antrag der Kindes- und Erwachsenenschutzbehörde Entscheide über Adoptionen (Art. 268 Abs. 1 ZGB).
 
-### 6. * …… 6a. * ……
+#### Art. 15b <a id="art-15b"></a>
 
-1\) Bereinigt durch LBK
+<sup>1</sup> Der Regierungsrat bezeichnet die für die Bewilligung von Namensänderungen (Art. 30 Abs. 1 und 2 ZGB) zuständige kantonale Verwaltungsbehörde.
 
-## III B/1/1
+<sup>2</sup> Das Gesuch der Brautleute, von der Trauung an den Namen der Ehefrau als Familiennamen zu führen, ist beim kantonalen Zivilstandsamt anzubringen. Solche Gesuche sind unverzüglich an die zuständige kantonale Verwaltungsbehörde weiterzuleiten.
 
-### 7. * ……
+<sup>3</sup> Der Regierungsrat bezeichnet die kantonale Verwaltungsbehörde, die für die Einreichung der Eheungültigkeitsklage sowie der Klage auf Ungültigkeit der eingetragenen Partnerschaft von Amtes wegen zuständig ist.
 
-### 8. * ……
+#### Art. 15c <a id="art-15c"></a>
 
-### 9. * ……
+<sup>1</sup> Die Aufsicht über Stiftungen, die mehreren Gemeinden oder dem Kanton angehören sowie über Personalvorsorgeeinrichtungen wird vom zuständigen Departement wahrgenommen. Dieses ist auch zuständig für die Änderung von Zweck und Organisation sowie für die Aufhebung von Stiftungen. Es klagt auf Aufhebung einer Stiftung wegen eines widerrechtlich oder unsittlich gewordenen Zwecks.
 
-### 10. * ……
+<sup>2</sup> Stiftungen, welche ihrer Bestimmung nach unter die Aufsicht der Gemeinde fallen, können mit Einwilligung des Stiftungsrates und des zuständigen Gemeinderates auch der Aufsicht des Kantons unterstellt werden.
 
-### 11. * ……
+<sup>3</sup> Das zuständige Departement als kantonale Aufsichtsbehörde ist Oberaufsichtsbehörde für Stiftungen, die unter Aufsicht der Gemeinde stehen.
 
-### 12. Art. 702, Anordnungen betreffend Heimatschutz;
+<sup>4</sup> Der Regierungsrat bezeichnet das zuständige Departement und erlässt die notwendigen Ausführungsbestimmungen und einen Gebührentarif[^art_15c-1]. Die zu erhebenden Gebühren orientieren sich am Aufwand und am Vermögen der zu kontrollierenden Einrichtungen.
 
-### 13. * ……
+<sup>5</sup> Die in den Absätzen 1 und 3 genannten Funktionen und Tätigkeiten können vom Landrat im Rahmen einer interkantonalen Vereinbarung auch einer Aufsichtsbehörde eines anderen Kantons oder einer gemeinsamen Einrichtung des öffentlichen Rechts übertragen werden.
 
-### 14. * ……
+[^art_15c-1]: GS [III B/4](https://gesetze.gl.ch/data/III-B.4/de)
 
-### 15. * ……
+#### Art. 16 … <a id="art-16"></a>
 
-### 16. Art. 885, Ermächtigung zur Annahme von Viehverpfändungen;
+#### Art. 17 <a id="art-17"></a>
 
-### 17. Art. 907, Bewilligung zum Betriebe des Pfandleihgewerbes;
+<sup>1</sup> Unter Vorbehalt der nachfolgenden Abweichungen bestimmt sich der Rechtsschutz gegen Verfügungen der Verwaltungsbehörden gemäss den Artikeln 9 ff. nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^art_17-1].
 
-### 18. 1)
+<sup>2</sup> Das Beschwerderecht gegen Verfügungen des Betreibungs- und Konkursamtes gemäss Artikel 11 richtet sich nach dem kantonalen Einführungsgesetz über Schuldbetreibung und Konkurs[^art_17-2].
 
-### 19. 2)
+<sup>3</sup> In Fällen von Artikel 12 Ziffer 4 besteht keine Beschwerdemöglichkeit.
 
-### 20. * ……
+<sup>4</sup> Der Rechtsschutz gegen Verfügungen der Kindes- und Erwachsenenschutzbehörde im Kindes- und Erwachsenenschutzrecht wie auch das Erbrecht richtet sich nach Artikel 67.
 
-#### Art. 15a * <a id="art-15a"></a>
+<sup>4a–5</sup> …
 
-### 1 Die vormundschaftliche Aufsichtsbehörde (Art. 63e) ist zuständig für: ZGB
+[^art_17-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+[^art_17-2]: GS III D/1
 
-### 1. Art. 287 Abs. 2 und 288 Abs. 2 Bst. a, Genehmigung von Unterhaltsverträgen; Art. 311, Entziehung der elterlichen Sorge; 2.
+#### Art. 17a–17c … <a id="art-17a"></a>
 
-### 3. Art. 313, Massnahmen bei veränderten Verhältnissen.
+#### Art. 18 <a id="art-18"></a>
 
-### 2 Das vom Regierungsrat bezeichnete Departement ist zuständig für: ZGB
+<sup>1</sup> Die Landesschatzungskommission ist für die Festsetzung von Schadenersatz und Entschädigung in jenen Fällen zuständig, in denen die Ersatzpflicht nach öffentlichem Recht anerkannt oder durch Entscheid festgestellt ist und nicht ausdrücklich eine andere Behörde als zuständig erklärt wird; sie ist namentlich in den Fällen von Artikel 711 und 712 des Schweizerischen Zivilgesetzbuches sowie Artikel 156, 163, 181, 192, 208, 209 und 226 dieses Gesetzes zuständig.
 
-### 1. Art. 268 Abs. 1, Entscheid über Adoptionen; Art. 171, Anerkennung von Ehe- und Familienberatungsstellen. 2.
+<sup>2</sup> Die Festsetzung von Schadenersatz und Entschädigung nach Privatrecht, namentlich in nachbarrechtlichen Streitigkeiten, bleibt dem Zivilrichter vorbehalten, insbesondere in den Fällen von Artikel 691- 695, 700, 701, 706, 709, 710 und 736 des Schweizerischen Zivilgesetzbuches sowie Artikel 139, 139a, 140 und 212 dieses Gesetzes.
 
-#### Art. 15b * <a id="art-15b"></a>
+<sup>3</sup> Gegen den Schatzungsentscheid der Landesschatzungskommission kann binnen 30 Tagen Verwaltungsgerichtsbeschwerde geführt werden. Das Verwaltungsgericht kann auch die Angemessenheit prüfen.
 
-### 1 Der Regierungsrat bezeichnet die für die Bewilligung von Namensänderungen (Art. 30 Abs. 1 und 2 ZGB) zuständige kantonale Verwaltungsbehörde.
+## 2. Organisatorische Bestimmungen und kantonales Zivilrecht
 
-### 2 Das Gesuch der Brautleute, von der Trauung an den Namen der Ehefrau als Familiennamen zu führen, ist beim kantonalen Zivilstandsamt anzubringen. Solche Gesuche sind unverzüglich an die zuständige kantonale Verwaltungsbehörde weiterzuleiten. *
+### 2.1. Allgemeine Bestimmungen
 
-### 3 Der Regierungsrat bezeichnet die kantonale Verwaltungsbehörde, die für die Einreichung der Eheungültigkeitsklage sowie der Klage auf Ungültigkeit der eingetragenen Partnerschaft von Amtes wegen zuständig ist. *
+#### 2.1.1.
 
-1\) Gestrichen durch LBK, weil die in Frage kommenden Art. 916 und 918 ZGB durch
+##### Art. 19–25 … <a id="art-19"></a> <a id="art-20"></a> <a id="art-21"></a> <a id="art-22"></a> <a id="art-23"></a> <a id="art-24"></a> <a id="art-25"></a>
 
-## Art. 52 des BG vom 25. Juni 1930 über die Ausgabe von Pfandbriefen aufgehoben wurden. <a id="art-52"></a>
+#### 2.1.2. Veröffentlichung
 
-2\) Weggelassen durch LBK, siehe EG OR Art. 10 Ziff. 1 (GS III B/2/1)
+##### Art. 26 <a id="art-26"></a>
 
-## III B/1/1
+<sup>1</sup> Die durch das Zivilgesetzbuch und dieses Gesetz vorgeschriebenen öffentlichen Bekanntmachungen, Aufforderungen und Auskündungen haben im kantonalen Amtsblatt zu erfolgen, soweit der Bund nicht eine andere Form vorschreibt.
 
-### Art. 15c * <a id="art-15c"></a>
+<sup>2</sup> Wo es die Verhältnisse rechtfertigen, soll ausserdem eine angemessene Auskündung in andern zweckdienlichen Blättern stattfinden.
 
-### 1 Die Aufsicht über Stiftungen, die mehreren Gemeinden oder dem Kanton angehören sowie über Personalvorsorgeeinrichtungen wird vom zuständigen Departement wahrgenommen. Dieses ist auch zuständig für die Änderung von Zweck und Organisation sowie für die Aufhebung von Stiftungen. Es klagt auf Aufhebung einer Stiftung wegen eines widerrechtlich oder unsittlich gewordenen Zwecks. *
+<sup>3</sup> In den Fällen der Artikel 36, 555, 558, 662 und Artikel 43 SchlT ZGB muss die Auskündung im Amtsblatt zweimal, im Falle von Artikel 582 dreimal erfolgen.
 
-### 2 Stiftungen, welche ihrer Bestimmung nach unter die Aufsicht der Gemeinde fallen, können mit Einwilligung des Stiftungsrates und des zuständigen Gemeinderates auch der Aufsicht des Kantons unterstellt werden.
+##### Art. 27 <a id="art-27"></a>
 
-### 3 Das zuständige Departement als kantonale Aufsichtsbehörde ist Oberaufsichtsbehörde für Stiftungen, die unter Aufsicht der Gemeinde stehen. *
+<sup>1</sup> Die im Zivilgesetzbuch vorgeschriebene Veröffentlichung im schweizerischen Handelsamtsblatt bleibt vorbehalten, ebenso die Befugnis der zuständigen Kantons- und Gemeindebehörden zu weitern Auskündungen.
 
-### 4 Der Regierungsrat bezeichnet das zuständige Departement und erlässt die notwendigen Ausführungsbestimmungen und einen Gebührentarif1). Die zu erhebenden Gebühren orientieren sich am Aufwand und am Vermögen der zu kontrollierenden Einrichtungen. *
+### 2.2. Personenrecht
 
-### 5 Die in den Absätzen 1 und 3 genannten Funktionen und Tätigkeiten können vom Landrat im Rahmen einer interkantonalen Vereinbarung auch einer Aufsichtsbehörde eines anderen Kantons oder einer gemeinsamen Einrichtung des öffentlichen Rechts übertragen werden.
+#### 2.2.1. Bürgerliche Ehrenfähigkeit
 
-#### Art. 16 * …… <a id="art-16"></a>
+##### Art. 28 … <a id="art-28"></a>
 
-#### Art. 17 * <a id="art-17"></a>
+#### 2.2.2. Zivilstandswesen (Art. 40 ZGB)
 
-### 1 Unter Vorbehalt der nachfolgenden Abweichungen bestimmt sich der Rechtsschutz gegen Verfügungen der Verwaltungsbehörden gemäss den Artikeln 9 ff. nach den Bestimmungen des Verwaltungsrechtspflegegesetzes2).
+##### Art. 29 <a id="art-29"></a>
 
-### 2 Das Beschwerderecht gegen Verfügungen des Betreibungs- und Konkursamtes gemäss Artikel 11 richtet sich nach dem kantonalen Einführungsgesetz über Schuldbetreibung und Konkurs3).
+<sup>1</sup> Der Kanton bildet einen einzigen Zivilstandskreis.
 
-### 3 In den Fällen der Artikel 12 Ziffern 4 und 13 besteht keine Beschwerdemöglichkeit.
+<sup>2</sup> Der Kanton führt das Zivilstandsamt.
 
-### 4 Gegen Verfügungen der Vormundschaftsbehörde gemäss Artikel 9a Absatz 2 Ziffern 1, 1b und 1c kann binnen 30 Tagen beim für das Sozialwesen zuständigen Departement Beschwerde geführt werden. Die Beschwerdeentscheide unterliegen der Beschwerde an das Verwaltungsgericht. * 4a Bei Verfügungen der Vormundschaftsbehörde nach Artikel 9a Absatz 2 Ziffern 1d-7 richtet sich der Rechtsschutz nach Artikel 119c. *
+<sup>3</sup> Der Regierungsrat erlässt eine Verordnung über die Organisation des Zivilstandsamtes und dessen Beaufsichtigung sowie weitere Ausführungsbestimmungen im Rahmen des Bundesrechts.[^art_29-1]
 
-1\) GS III B/4 2) GS III G/1 3) GS III D/1
+[^art_29-1]: GS [III B/5](https://gesetze.gl.ch/data/III-B.5/de)
 
-## III B/1/1
+##### Art. 30–31 … <a id="art-30"></a> <a id="art-31"></a>
 
-### 5 Der Rechtsschutz gegen Verfügungen der Vormundschaftsbehörde gemäss den Artikeln 44 ff. und 66 ff. richtet sich nach den Artikeln 67 und 67a. *
+##### Art. 32 <a id="art-32"></a>
 
-#### Art. 17a * …… <a id="art-17a"></a>
+<sup>1</sup> Das zuständige Departement ist Aufsichtsbehörde über das kantonale Zivilstandswesen. Der Regierungsrat bezeichnet das zuständige Departement und erlässt die notwendigen Ausführungsbestimmungen. Er kann Aufgaben der Aufsichtsbehörde auf eine dem Departement nachgeordnete Verwaltungsbehörde übertragen.
 
-#### Art. 17b * …… <a id="art-17b"></a>
+<sup>2</sup> Die Aufsichtsbehörde ist zuständig für Disziplinarmassnahmen bei Amtspflichtverletzungen der auf dem Zivilstandsamt tätigen Personen.
 
-#### Art. 17c * …… <a id="art-17c"></a>
+##### Art. 32a <a id="art-32a"></a>
 
-#### Art. 18 * <a id="art-18"></a>
+<sup>1</sup> Der Rechtsschutz gegenüber Amtshandlungen der Zivilstandsbeamten richtet sich nach der eidgenössischen Zivilstandsverordnung. Erste Beschwerdeinstanz ist das zuständige Departement (Aufsichtsbehörde), zweite und letzte kantonale Instanz das Verwaltungsgericht. Die Beschwerde frist beträgt jeweils 30 Tage.
 
-### 1 Die Landesschatzungskommission ist für die Festsetzung von Schadenersatz und Entschädigung in jenen Fällen zuständig, in denen die Ersatzpflicht nach öffentlichem Recht anerkannt oder durch Entscheid festgestellt ist und nicht ausdrücklich eine andere Behörde als zuständig erklärt wird; sie ist namentlich in den Fällen von Artikel 711 und 712 des Schweizerischen Zivilgesetzbuches sowie Artikel 156, 163, 181, 192, 208, 209 und 226 dieses Gesetzes zuständig.
+<sup>2</sup> Der Rechtsschutz gegenüber erstinstanzlichen Entscheiden des zuständigen Departements richtet sich nach dem Verwaltungsrechtspflegegesetz.
 
-### 2 Die Festsetzung von Schadenersatz und Entschädigung nach Privatrecht, namentlich in nachbarrechtlichen Streitigkeiten, bleibt dem Zivilrichter vorbehalten, insbesondere in den Fällen von Artikel 691- 695, 700, 701, 706, 709, 710 und 736 des Schweizerischen Zivilgesetzbuches sowie Artikel 139, 139a, 140 und 212 dieses Gesetzes. *
-
-### 3 Gegen den Schatzungsentscheid der Landesschatzungskommission kann binnen 30 Tagen Verwaltungsgerichtsbeschwerde geführt werden. Das Verwaltungsgericht kann auch die Angemessenheit prüfen.
-
-### 2. Organisatorische Bestimmungen und kantonales Zivilrecht
-
-#### 2.1. Allgemeine Bestimmungen
-
-##### 2.1.1. …… *
-
-###### Art. 19 * …… <a id="art-19"></a>
-
-###### Art. 20 * …… <a id="art-20"></a>
-
-###### Art. 21 * …… <a id="art-21"></a>
-
-###### Art. 22 * …… <a id="art-22"></a>
-
-## III B/1/1
-
-### Art. 23 * …… <a id="art-23"></a>
-
-### Art. 24 * …… <a id="art-24"></a>
-
-### Art. 25 * …… <a id="art-25"></a>
-
-### 2.1.2. Veröffentlichung
-
-#### Art. 26 <a id="art-26"></a>
-
-### 1 Die durch das Zivilgesetzbuch und dieses Gesetz vorgeschriebenen öffentlichen Bekanntmachungen, Aufforderungen und Auskündungen haben im kantonalen Amtsblatt zu erfolgen, soweit der Bund nicht eine andere Form vorschreibt.
-
-### 2 Wo es die Verhältnisse rechtfertigen, soll ausserdem eine angemessene Auskündung in andern zweckdienlichen Blättern stattfinden.
-
-### 3 In den Fällen der Artikel 36, 555, 558, 662 und Artikel 43 SchlT ZGB muss die Auskündung im Amtsblatt zweimal, im Falle von Artikel 582 dreimal erfolgen.
-
-#### Art. 27 <a id="art-27"></a>
-
-### 1 Die im Zivilgesetzbuch vorgeschriebene Veröffentlichung im schweizerischen Handelsamtsblatt bleibt vorbehalten, ebenso die Befugnis der zuständigen Kantons- und Gemeindebehörden zu weitern Auskündungen.
-
-#### 2.2. Personenrecht
-
-##### 2.2.1. Bürgerliche Ehrenfähigkeit
-
-###### Art. 28 * …… <a id="art-28"></a>
-
-##### 2.2.2. Zivilstandswesen (Art. 40 ZGB)
-
-###### Art. 29 * <a id="art-29"></a>
-
-### 1 Der Kanton bildet einen einzigen Zivilstandskreis.
-
-### 2 Der Kanton führt das Zivilstandsamt.
-
-### 3 Der Regierungsrat erlässt eine Verordnung über die Organisation des Zivilstandsamtes und dessen Beaufsichtigung sowie weitere Ausführungsbestimmungen im Rahmen des Bundesrechts.1)
-
-1\) GS III B/5
-
-## III B/1/1
-
-### Art. 30 * …… <a id="art-30"></a>
-
-### Art. 31 * …… <a id="art-31"></a>
-
-### Art. 32 * <a id="art-32"></a>
-
-### 1 Das zuständige Departement ist Aufsichtsbehörde über das kantonale Zivilstandswesen. Der Regierungsrat bezeichnet das zuständige Departement und erlässt die notwendigen Ausführungsbestimmungen. Er kann Aufgaben der Aufsichtsbehörde auf eine dem Departement nachgeordnete Verwaltungsbehörde übertragen. *
-
-### 2 Die Aufsichtsbehörde ist zuständig für Disziplinarmassnahmen bei Amtspflichtverletzungen der auf dem Zivilstandsamt tätigen Personen.
-
-#### Art. 32a * <a id="art-32a"></a>
-
-### 1 Der Rechtsschutz gegenüber Amtshandlungen der Zivilstandsbeamten richtet sich nach der eidgenössischen Zivilstandsverordnung. Erste Beschwerdeinstanz ist das zuständige Departement (Aufsichtsbehörde), zweite und letzte kantonale Instanz das Verwaltungsgericht. Die Beschwerde frist beträgt jeweils 30 Tage.
-
-### 2 Der Rechtsschutz gegenüber erstinstanzlichen Entscheiden des zuständigen Departements richtet sich nach dem Verwaltungsrechtspflegegesetz.
-
-#### Art. 33 * …… <a id="art-33"></a>
+##### Art. 33 … <a id="art-33"></a>
 
 #### 2.2.3. Körperschaften des kantonalen Rechts (Art. 59 Abs. 3 ZGB)
 
 ##### Art. 34 <a id="art-34"></a>
 
-### 1 Rechtsamegemeinden, Allmeindgenossenschaften, Saaten-, Wald-, Alp-, Schatz-, Brunnen-, Hydranten-, Weg-, Wasserrechts-, Fluss-, Runsen- und Grabenkorporationen und dergleichen verbleiben unter den Bestimmungen des kantonalen Rechts.
+<sup>1</sup> Rechtsamegemeinden, Allmeindgenossenschaften, Saaten-, Wald-, Alp-, Schatz-, Brunnen-, Hydranten-, Weg-, Wasserrechts-, Fluss-, Runsen- und Grabenkorporationen und dergleichen verbleiben unter den Bestimmungen des kantonalen Rechts.
 
-### 2 Sie erhalten die juristische Persönlichkeit durch die Genehmigung ihrer Statuten seitens des zuständigen Departements ohne Eintragung in das Handelsregister. *
+<sup>2</sup> Sie erhalten die juristische Persönlichkeit durch die Genehmigung ihrer Statuten seitens des zuständigen Departements ohne Eintragung in das Handelsregister.
 
-### 3 Diese Bestimmung gilt auch für schon bestehende Korporationen.
+<sup>3</sup> Diese Bestimmung gilt auch für schon bestehende Korporationen.
 
-#### Art. 35 * <a id="art-35"></a>
+##### Art. 35 <a id="art-35"></a>
 
-### 1 Das zuständige Departement kann die bei ihm nachgesuchte Genehmigung der Statuten nur insofern verweigern, a. als die Korporation einen unerlaubten, unsittlichen oder die öffentliche Wohlfahrt gefährdenden Zweck verfolgt;
+<sup>1</sup> Das zuständige Departement kann die bei ihm nachgesuchte Genehmigung der Statuten nur insofern verweigern,
 
-## III B/1/1
+- a. als die Korporation einen unerlaubten, unsittlichen oder die öffentliche Wohlfahrt gefährdenden Zweck verfolgt;
+- b. die Statuten Bestimmungen enthalten, welche der Bundes- oder Kantonsverfassung, bestehenden Gesetzen oder allgemein anerkannten Rechtsgrundsätzen zuwider laufen.
 
-## b. die Statuten Bestimmungen enthalten, welche der Bundes- oder Kantonsverfassung, bestehenden Gesetzen oder allgemein anerkannten Rechtsgrundsätzen zuwider laufen.
+##### Art. 36 … <a id="art-36"></a>
 
-### Art. 36 * …… <a id="art-36"></a>
+##### Art. 37 <a id="art-37"></a>
 
-### Art. 37 <a id="art-37"></a>
+<sup>1</sup> Soweit nicht Spezialgesetze oder die Statuten einer Korporation etwas anderes vorschreiben, wird angenommen, dass für Forderungen an die Korporation bloss ihr Vermögen, nicht aber dasjenige der einzelnen Mitglieder hafte und dass diese nicht berechtigt seien, Teilung des Korporationsgutes und Ausscheidung ihres Anteils zu verlangen.
 
-### 1 Soweit nicht Spezialgesetze oder die Statuten einer Korporation etwas anderes vorschreiben, wird angenommen, dass für Forderungen an die Korporation bloss ihr Vermögen, nicht aber dasjenige der einzelnen Mitglieder hafte und dass diese nicht berechtigt seien, Teilung des Korporationsgutes und Ausscheidung ihres Anteils zu verlangen.
+##### Art. 38 <a id="art-38"></a>
 
-#### Art. 38 <a id="art-38"></a>
+<sup>1</sup> Beschlüsse einer Korporation, welche über den Bereich ihres Zweckes hinausgehen oder in statutenwidriger Form geschehen oder in wohlerworbene Rechte einzelner Mitglieder eingreifen, können von der Minderheit bestritten werden.
 
-### 1 Beschlüsse einer Korporation, welche über den Bereich ihres Zweckes hinausgehen oder in statutenwidriger Form geschehen oder in wohlerworbene Rechte einzelner Mitglieder eingreifen, können von der Minderheit bestritten werden.
+<sup>2</sup> Eine derartige Bestreitung ist innerhalb Monatsfrist bei dem zuständigen Vermittleramte oder, falls dafür in den Statuten ein Schiedsgericht vorgesehen ist, durch Einreichung des Rechtsbegehrens beim Schiedsgericht bzw. durch Zustellung des Rechtsbegehrens an die Gegenpartei mit der Aufforderung zum Abschluss des Schiedsvertrages, gemäss den Bestimmungen der Zivilprozessordnung, anhängig zu machen.[^art_38-1]
 
-### 2 Eine derartige Bestreitung ist innerhalb Monatsfrist bei dem zuständigen Vermittleramte oder, falls dafür in den Statuten ein Schiedsgericht vorgesehen ist, durch Einreichung des Rechtsbegehrens beim Schiedsgericht bzw. durch Zustellung des Rechtsbegehrens an die Gegenpartei mit der Aufforderung zum Abschluss des Schiedsvertrages, gemäss den Bestimmungen der Zivilprozessordnung, anhängig zu machen.1)
+[^art_38-1]: Bereinigt durch LBK
 
-#### Art. 39 <a id="art-39"></a>
+##### Art. 39 <a id="art-39"></a>
 
-### 1 Sofern nicht gesetzliche Bestimmungen entgegenstehen, kann eine Korporation, unter Beobachtung der in den Statuten enthaltenen Vorschriften, durch Mehrheitsbeschluss sich auflösen. Die Minderheit kann den Auflösungsbeschluss nach Anleitung des Artikels 38 bestreiten, falls ihre eigenen oder öffentlichen Interessen dadurch gefährdet werden.
+<sup>1</sup> Sofern nicht gesetzliche Bestimmungen entgegenstehen, kann eine Korporation, unter Beobachtung der in den Statuten enthaltenen Vorschriften, durch Mehrheitsbeschluss sich auflösen. Die Minderheit kann den Auflösungsbeschluss nach Anleitung des Artikels 38 bestreiten, falls ihre eigenen oder öffentlichen Interessen dadurch gefährdet werden.
 
-#### Art. 40 <a id="art-40"></a>
+##### Art. 40 <a id="art-40"></a>
 
-### 1 Im Falle der Auflösung einer Korporation sind für die Verwendung ihres Vermögens die Statuten massgebend. Enthalten diese darüber keine Bestimmung, so fällt das Korporationsvermögen, sofern die Korporation für einen Gemeindezweck gegründet oder vorzüglich im Interesse der Bürger oder Einwohner einer bestimmten Gemeinde gelegen war, der Gemeinde, wenn sie einen andern öffentlichen Zweck hatte, dem Kanton zu. In allen andern Fällen wird das Vermögen unter die Mitglieder verteilt, und zwar, wo Teilrechte bestehen, nach Massgabe derselben, sonst nach der Kopfzahl.
+<sup>1</sup> Im Falle der Auflösung einer Korporation sind für die Verwendung ihres Vermögens die Statuten massgebend. Enthalten diese darüber keine Bestimmung, so fällt das Korporationsvermögen, sofern die Korporation für einen Gemeindezweck gegründet oder vorzüglich im Interesse der Bürger oder Einwohner einer bestimmten Gemeinde gelegen war, der Gemeinde, wenn sie einen andern öffentlichen Zweck hatte, dem Kanton zu. In allen andern Fällen wird das Vermögen unter die Mitglieder verteilt, und zwar, wo Teilrechte bestehen, nach Massgabe derselben, sonst nach der Kopfzahl.
 
-1\) Bereinigt durch LBK
+##### Art. 41 <a id="art-41"></a>
 
-## III B/1/1
+<sup>1</sup> Fällt ein Korporationsvermögen nach Artikel 40 einer Gemeinde oder dem Kanton anheim, so soll es denjenigen Gütern einverleibt werden, deren Bestimmung dem Zwecke der aufgelösten Korporation am nächsten verwandt ist.
 
-### Art. 41 <a id="art-41"></a>
+### 2.3. Familienrecht
 
-### 1 Fällt ein Korporationsvermögen nach Artikel 40 einer Gemeinde oder dem Kanton anheim, so soll es denjenigen Gütern einverleibt werden, deren Bestimmung dem Zwecke der aufgelösten Korporation am nächsten verwandt ist.
+#### 2.3.1. Güterrechtsregister (Art. 251 ZGB)
 
-#### 2.3. Familienrecht
+##### Art. 42 <a id="art-42"></a>
 
-##### 2.3.1. Güterrechtsregister (Art. 251 ZGB)
-
-###### Art. 42 * <a id="art-42"></a>
-
-### 1 Das Güterrechtsregister nach Artikel 251 ZGB in der Fassung vom 10. Dezember 1907 liegt beim Handelsregister zur Einsichtnahme auf, welches auch die Erklärungen nach Artikel 9 SchlT entgegennimmt.
+<sup>1</sup> Das Güterrechtsregister nach Artikel 251 ZGB in der Fassung vom 10. Dezember 1907 liegt beim Handelsregister zur Einsichtnahme auf, welches auch die Erklärungen nach Artikel 9 SchlT entgegennimmt.
 
 #### 2.3.2. Eltern- und Kindesrecht (Art. 273 ff. ZGB)
 
 ##### Art. 43 <a id="art-43"></a>
 
-### 1 Den Sozialbehörden bleiben die ihnen durch das Gesetz über die öffentliche Sozialhilfe1) eingeräumten Befugnisse der Sozialhilfe für Kinder, die selbst unterstützt werden, oder deren Eltern Unterstützungen beziehen, auch in dem Falle vorbehalten, in dem Eltern die elterliche Gewalt nicht entzogen worden ist. *
+<sup>1</sup> Den Sozialhilfestellen bleiben die ihnen durch das Gesetz über die öffentliche Sozialhilfe eingeräumten Befugnisse der Sozialhilfe für Kinder, die selbst unterstützt werden, oder deren Eltern Unterstützungen beziehen, auch in den Fällen vorbehalten, in denen Eltern die elterliche Gewalt nicht entzogen worden ist.
 
-### 2 Dies gilt auch dann, wenn die Eltern auf die Unterstützung der Kinder verzichten wollen, bevor deren Erziehung und richtige Ausbildung zum selbst ständigen Lebenserwerb beendigt ist.
+<sup>2</sup> Dies gilt auch dann, wenn die Eltern auf die Unterstützung der Kinder verzichten wollen, bevor deren Erziehung und richtige Ausbildung zum selbst ständigen Lebenserwerb beendigt ist.
 
-### 3 Den Eltern bleibt das Beschwerderecht an das für das Sozialwesen zuständige Departement und gegen dessen Entscheid an das Verwaltungsgericht gewahrt. *
+<sup>3</sup> Den Eltern bleibt das Beschwerderecht an das zuständige Departement und gegen dessen Entscheid an das Verwaltungsgericht gewahrt.
 
-#### Art. 44 * <a id="art-44"></a>
+##### Art. 44 <a id="art-44"></a>
 
-### 1 Die Anzeige in Fällen der Gefährdung des Kindeswohles im Sinne der Artikel 307 ff. und der Artikel 324 ff. ZGB kann bei der Vormundschaftsbehörde, beim kantonalen Sozialamt oder bei der vormundschaftlichen Aufsichtsbehörde erfolgen. *
+<sup>1</sup> Die Anzeige in Fällen der Gefährdung des Kindeswohles im Sinne der Artikel 307 ff. und 324 ff. ZGB kann bei der Kindes- und Erwachsenenschutzbehörde oder bei den Vollzugsorganen der Sozialhilfe erfolgen.
 
-### 2 Anzeigepflichtig sind alle öffentlichen Angestellten, namentlich Polizei beamte, die in Ausübung ihres Amtes von einem solchen Falle Kenntnis erhalten, sowie unter den gleichen Voraussetzungen Sozial- und Schulbehörden, Geistliche und Lehrpersonen, Gerichtsbehörden und Ärzte. Die Berechtigung zur Anzeige steht jedermann zu. *
+<sup>2</sup> Anzeigepflichtig sind alle öffentlichen Angestellten, namentlich Polizeibeamte, die in Ausübung ihres Amtes von einem solchen Falle Kenntnis erhalten, sowie unter den gleichen Voraussetzungen Sozial- und Schulbehörden, Geistliche und Lehrpersonen, Gerichtsbehörden und Ärzte. Die Berechtigung zur Anzeige steht jedermann zu.
 
-1\) GS VIII E/21/3
+##### Art. 45–48 … <a id="art-45"></a> <a id="art-46"></a> <a id="art-47"></a> <a id="art-48"></a>
 
-## III B/1/1
+##### Art. 49 <a id="art-49"></a>
 
-### Art. 45 * <a id="art-45"></a>
+<sup>1</sup> Die durch die Anordnungen der Kindes- und Erwachsenenschutzbehörde entstehenden Kosten für Unterhalt und Erziehung eines Kindes tragen in erster Linie die Eltern und, wenn diese dazu nicht im Stande sind, das Kind (Art. 276 und 277 ZGB).
 
-### 1 Die Vormundschaftsbehörde hat von Amtes wegen einzuschreiten, sobald ihr ein Fall der Gefährdung des Kindeswohles (Art. 307 und 324 ZGB) zur Kenntnis kommt. *
+<sup>2</sup> Das Kindesvermögen ist erforderlichenfalls zur Sicherstellung der Versorgungskosten in Vermögensverwaltung zu nehmen (Art. 324 und 325 ZGB).
 
-### 2 Insbesondere trifft sie auch die geeigneten Vorkehrungen, wenn Eltern es unterlassen, körperlich oder geistig gebrechlichen Kindern eine angemessene Ausbildung zu verschaffen (Art. 302 ZGB). *
+<sup>3</sup> Würde das Kind mangels eigener Mittel in Not geraten, so sind die Verwandten unterstützungspflichtig (Art. 328 und 329 ZGB).
 
-#### Art. 46 <a id="art-46"></a>
+##### Art. 50 <a id="art-50"></a>
 
-### 1 Die Vormundschaftsbehörde stellt den Sachverhalt fest, insbesondere durch Befragung derjenigen Personen, die über die Verhältnisse Auskunft geben können. *
+<sup>1</sup> Können die nötigen Kosten weder durch die Eltern noch vom Kind bezahlt werden, so werden sie subsidiär gemäss den Bestimmungen des Gesetzes über die öffentliche Sozialhilfe von der Sozialhilfe übernommen.
 
-### 2 Zu dieser Untersuchung können Ärzte, Lehrpersonen und Geistliche als Sachverständige beigezogen werden. *
+##### Art. 50a–53 … <a id="art-50a"></a>
 
-### 3 Den Eltern ist, soweit möglich, Gelegenheit zur Verantwortung zu geben.
+##### Art. 53a <a id="art-53a"></a>
 
-### 4 Wo es geboten erscheint, trifft die Vormundschaftsbehörde vor dem Entscheide vor sorgliche Massnahmen. *
+<sup>1</sup> Die Aufsicht über die Kindes- und Erwachsenenschutzbehörde als zuständige Pflegekinderaufsicht richtet sich nach der Verordnung des Bundesrates vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und zur Adoption. Das zuständige Departement erlässt hierüber ergänzende Weisungen.
 
-#### Art. 47 * <a id="art-47"></a>
-
-### 1 Wird von der Vormundschaftsbehörde die Wegnahme eines Kindes angeordnet (Art. 310 ZGB), so ist diesem regelmässig ein Beistand zu bestellen (Art. 308 ff. ZGB).
-
-#### Art. 48 <a id="art-48"></a>
-
-### 1 Von der Art der Erledigung des Falles ist dem Anzeiger schriftlich Kenntnis zu geben.
-
-### 2 Gegen die Verfügung der Vormundschaftsbehörde sowie wegen Verschleppung von Kinderschutzfällen steht jedermann, der ein Interesse daran hat, das Beschwerderecht zu (Art. 420 ZGB und Art. 67 dieses Gesetzes). *
-
-#### Art. 49 <a id="art-49"></a>
-
-### 1 Die durch die Anordnungen der Vormundschaftsbehörde entstehenden Kosten für Unterhalt und Erziehung eines Kindes tragen in erster Linie die Eltern und, wenn diese dazu nicht im Stande sind, das Kind (Art. 276 und 277 ZGB). *
-
-### 2 Das Kindesvermögen ist erforderlichenfalls zur Sicherstellung der Versorgungskosten in vormundschaftliche Verwaltung zu nehmen (Art. 324 und 
-
-### 325 ZGB). *
-
-### 3 Würde das Kind mangels eigener Mittel in Not geraten, so sind die Verwandten unterstützungspflichtig (Art. 328 und 329 ZGB).
-
-## III B/1/1
-
-### Art. 50 <a id="art-50"></a>
-
-### 1 Sind die nötigen Kosten auch auf diese Weise nicht erhältlich und kann nicht anders geholfen werden, so sind sie gemäss den Bestimmungen des Gesetzes über die öffentliche Sozialhilfe von den zuständigen Sozialbehörden gutzusprechen. *
-
-### 2 Erziehungsbeiträge, die jemand vor dem vollendeten 20. Altersjahr bezogen hat, dürfen vom Unterstützten selbst nicht zurückgefordert werden. *
-
-### 3 …… *
-
-#### Art. 50a * …… <a id="art-50a"></a>
-
-#### Art. 51 * …… <a id="art-51"></a>
-
-#### Art. 52 <a id="art-52-2"></a>
-
-### 1 Die Entziehung der elterlichen Sorge erfolgt in den Fällen von Artikel 311 ZGB durch die vormundschaftliche Aufsichtsbehörde (Art. 15a Abs. 1 Ziff. 2) auf Bericht und Antrag der Vormundschaftsbehörde, und in den Fällen von Artikel 312 ZGB durch diese selber. *
-
-### 2 Das Verfahren richtet sich nach den Bestimmungen der Artikel 70-74. *
-
-#### Art. 53 * …… <a id="art-53"></a>
-
-#### Art. 53a * <a id="art-53a"></a>
-
-### 1 Zuständig für die Pflegekinderaufsicht ist die Vormundschaftsbehörde. *
-
-### 2 Zuständig für die Bewilligung zur Aufnahme eines Pflegekindes zum Zwecke einer späteren Adoption und die Beaufsichtigung ist ebenfalls die Vormundschaftsbehörde (Art. 9a Abs. 2 Ziff. 1b). *
-
-### 3 Die Aufsicht richtet sich im Übrigen nach der Verordnung des Bundesrates vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und zur Adoption. Das zuständige Departement erlässt hierüber ergänzende Weisungen. *
-
-#### Art. 53b * …… <a id="art-53b"></a>
-
-#### Art. 53c * <a id="art-53c"></a>
-
-### 1 Das Rechtsmittelverfahren richtet sich nach Artikel 67 dieses Gesetzes so- wie nach dem Gesetz über die Verwaltungsrechtspflege.
+##### Art. 53b–53c … <a id="art-53b"></a>
 
 #### 2.3.3. Vaterschaftsklage (Art. 307–327 ZGB)
 
-##### Art. 54 * …… <a id="art-54"></a>
+##### Art. 54–62 … <a id="art-54"></a> <a id="art-55"></a> <a id="art-56"></a> <a id="art-57"></a> <a id="art-58"></a> <a id="art-59"></a> <a id="art-60"></a> <a id="art-61"></a> <a id="art-62"></a>
 
-## III B/1/1
+##### Art. 63 <a id="art-63"></a>
 
-### Art. 55 …… <a id="art-55"></a>
+<sup>1</sup> Jeder Anspruch über ein Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses ist vom Gericht den beteiligten Zivilstandsämtern und der Kindes- und Erwachsenenschutzbehörde zur Kenntnis zu bringen (vgl. Art. 309 ZGB).
 
-### Art. 56 * …… <a id="art-56"></a>
+#### 2.3.4. Kindes- und Erwachsenenschutz
 
-### Art. 57 * …… <a id="art-57"></a>
+##### 2.3.4.1. Organisation
 
-### Art. 58 * …… <a id="art-58"></a>
+###### Art. 63a <a id="art-63a"></a>
 
-### Art. 59 * …… <a id="art-59"></a>
+<sup>1</sup> Die Behörden des Kindes- und Erwachsenenschutzrechts sind:
 
-### Art. 60 * …… <a id="art-60"></a>
+- a. die Kindes- und Erwachsenenschutzbehörde;
+- b. die Aufsichtsbehörde;
+- c. die Beschwerdeinstanz.
 
-### Art. 61 * …… <a id="art-61"></a>
+###### Art. 63b <a id="art-63b"></a>
 
-### Art. 62 * …… <a id="art-62"></a>
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist eine interdisziplinär zusammengesetzte Fachbehörde. Ihr angegliedert sind unterstützende Dienste.
 
-### Art. 63 * <a id="art-63"></a>
+<sup>2</sup> Sie besteht aus der Präsidentin oder dem Präsidenten, zwei ständigen und drei bis fünf weiteren Mitgliedern. Die Dreierbesetzung ist die ordentliche, die Fünferbesetzung die ausserordentliche.
 
-### 1 Jeder Anspruch über ein Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses ist vom Gericht den beteiligten Zivilstandsämtern und der Vormundschaftsbehörde zur Kenntnis zu bringen (vgl. Art. 309 ZGB).
+<sup>3</sup> Der Präsidentin oder dem Präsidenten obliegt die Leitung der unterstützenden Dienste in administrativer, fachlicher und personeller Hinsicht.
 
-#### 2.3.4. Vormundschaftsordnung (Art. 360 ff. ZGB)
+<sup>4</sup> Der Regierungsrat erlässt Vorschriften über die fachlichen Anforderungen an die Mitglieder der Kindes- und Erwachsenenschutzbehörde.
 
-## 2.3.4.1a. Die vormundschaftlichen Behörden *
+###### Art. 63ba <a id="art-63ba"></a>
 
-### Art. 63a * <a id="art-63a"></a>
+<sup>1</sup> Die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde üben ihre Tätigkeit hauptamtlich aus. Der Präsident oder die Präsidentin kann vollamtlich beschäftigt werden.
 
-### 1 Die vormundschaftlichen Behörden sind: a. die Vormundschaftsbehörde und b. die vormundschaftliche Aufsichtsbehörde.
+<sup>2</sup> Die weiteren Mitglieder üben ihr Amt nebenamtlich aus.
 
-#### Art. 63b * <a id="art-63b"></a>
+<sup>3</sup> Die Entschädigung der ständigen Mitglieder erfolgt nach Massgabe der Lohnverordnung. Die weiteren Mitglieder beziehen Sitzungsgelder.
 
-### 1 Die Vormundschaftsbehörde ist eine Fachbehörde und besteht aus dem Präsidenten oder der Präsidentin und vier weiteren Mitgliedern.
+###### Art. 63bb <a id="art-63bb"></a>
 
-### 2 Neben den fünf Mitgliedern bezeichnet die Wahlbehörde fünf Ersatzmitglieder.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde regelt die Protokollführung. Diese hat beratende Stimme.
 
-### 3 Die administrative Betreuung obliegt dem kantonalen Sozialamt. Der Regierungsrat regelt die Einzelheiten.
+###### Art. 63bc <a id="art-63bc"></a>
 
-## III B/1/1
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde kann Dritte, namentlich die Sozialen Dienste, mit der Abklärung oder Begutachtung beauftragen oder bei diesen Auskünfte einholen.
 
-### Art. 63c * <a id="art-63c"></a>
+###### Art. 63c <a id="art-63c"></a>
 
-### 1 Die Mitglieder und Ersatzmitglieder der Vormundschaftsbehörde können nicht zugleich Mitglied oder Mitarbeiter oder Mitarbeiterin des Verwaltungsgerichts, der vormundschaftlichen Aufsichtsbehörde oder des kantonalen Sozialamtes sein.
+<sup>1</sup> Die Mitglieder und Ersatzmitglieder der Kindes- und Erwachsenenschutzbehörde können nicht zugleich Mitglied oder Mitarbeitende des Verwaltungsgerichts, der Aufsichtsbehörde oder bei den Vollzugsorganen der Sozialhilfe sein.
 
-#### Art. 63d * <a id="art-63d"></a>
+###### Art. 63d <a id="art-63d"></a>
 
-### 1 Wahlbehörde für die Mitglieder und Ersatzmitglieder der Vormundschaftsbehörde ist der Regierungsrat. Er bezeichnet den Präsidenten oder die Präsidentin sowie einen ersten und einen zweiten Vizepräsidenten oder eine erste und zweite Vizepräsidentin.
+<sup>1</sup> Der Regierungsrat wählt die Präsidentin oder den Präsidenten, die beiden ständigen sowie die weiteren Mitglieder. Im Übrigen konstituiert sich die Behörde selbst.
 
-### 2 Der Landrat regelt die Entschädigung des Präsidenten oder der Präsidentin sowie der Mitglieder und Ersatzmitglieder der Vormundschaftsbehörde.
+###### Art. 63e <a id="art-63e"></a>
 
-#### Art. 63e * <a id="art-63e"></a>
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist fachlich unabhängig und an keine Weisungen gebunden.
 
-### 1 Einzige vormundschaftliche Aufsichtsbehörde ist das für das Sozialwesen zuständige Departement.
+<sup>2</sup> Einzige Aufsichtsbehörde gemäss Artikel 441 ZGB ist das zuständige Departement.
 
-## 2.3.4.1b. Zuständigkeiten *
+##### 2.3.4.1b.
 
-## 2.3.4.1b.1. Vormundschaft und Beistandschaft *
+###### 2.3.4.1b.1.
 
-### Art. 64 * <a id="art-64"></a>
+###### Art. 64 <a id="art-64"></a>
 
-### 1 Die Vormundschaftsbehörde (Art. 63a Bst. a) ist für alle Aufgaben zuständig, die ihr das Schweizerische Zivilgesetzbuch oder ein anderes Gesetz überträgt. *
+<sup>1</sup> Der Regierungsrat erlässt weitere Bestimmungen zur Organisation der Kindes- und Erwachsenenschutzbehörde sowie zum Verfahren vor der Kindes- und Erwachsenenschutzbehörde.
 
-### 2 Sie ist auch in all jenen Fällen zuständige Behörde, in denen in den Bereichen Kindesrecht (7. und 8. Titel Art. 252 ff. ZGB) und Vormundschaft (3. Abteilung Art. 360 ff. ZGB) eine kantonale Behörde als zuständig erklärt wird und keine abweichende Regelung im Bundesrecht oder im kantonalen Recht besteht. *
+###### Art. 65 <a id="art-65"></a>
 
-### 3 Die Vormundschaftsbehörde regelt ihre Geschäftsführung selber, insbesondere Fragen der Zeichnungsberechtigung und der Protokollführung.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde entscheidet grundsätzlich in Dreierbesetzung.
 
-#### Art. 65 * …… <a id="art-65"></a>
+<sup>2</sup> Folgende Entscheide sind in Fünferbesetzung zu fällen:
 
-#### Art. 66 * <a id="art-66"></a>
+- 1. Sorgerechts- und Obhutsentzug gegen den Willen eines sorgeberechtigten Elternteils (Art. 310 ZGB);
+- 2. handlungsfähigkeitseinschränkende Erwachsenenschutzmassnahmen (Art. 394 Abs. 2, 396, 397 und 398 ZGB);
+- 3. elterliche Sorge einschränkende Kindesschutzmassnahmen (Art. 308 Abs. 3 ZGB).
 
-### 1 Die Vormundschaftsbehörde ordnet die Entmündigung und die Bevormundung an (Art. 296, 368 Abs. 1, 369 Abs. 1, 370, 371 Abs. 1 und 372 ZGB) und ernennt den Vormund. Sie entscheidet über die Aufhebung der Vormundschaft gemäss Artikel 433 Absatz 1 ZGB. *
+<sup>3</sup> Im Übrigen kann jedes ständige Mitglied im Einzelfall eine Entscheidung in Fünferbesetzung verlangen.
 
-## III B/1/1
+<sup>4</sup> In dringlichen Fällen fällt das verfahrensleitende ständige Mitglied und bei dessen Verhinderung die Präsidentin oder der Präsident die notwendigen Beschlüsse alleine (Art. 445 Abs. 2 ZGB).
 
-### 2 Die Vormundschaftsbehörde ordnet die Beistandschaft und Beiratschaft (Art. 392 ff. ZGB) an. Sie entscheidet über deren Aufhebung gemäss Artikel 439 f. ZGB.
+<sup>5</sup> Folgende Geschäfte kann die Behörde einem einzelnen ständigen Mitglied übertragen:
 
-## 2.3.4.1b.2. Fürsorgerischer Freiheitsentzug *
+- 1. Gewährung der Vollstreckungshilfe, soweit das kantonale Recht hierfür nicht eine andere Behörde für zuständig erklärt (Art. 131 und 290 ZGB);
+- 2. Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht sowie beim Eheschutzgericht (Art. 134 Abs. 1 ZGB);
+- 3. Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 und 287 ZGB);
+- 4. Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 f. ZPO);
+- 5. Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2 ZGB);
+- 6. Übertragung der elterlichen Sorge an anderen Elternteil auf gemeinsamen Antrag (Art. 298 Abs. 3 ZGB);
+- 7. Übertragung der gemeinsamen elterlichen Sorge auf gemeinsamen Antrag (Art. 298a Abs. 1 ZGB);
+- 8. Entgegennahme des Kindesvermögensinventars (Art. 318 Abs. 2 ZGB) und Anordnung der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2 ZGB);
+- 9. Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB);
+- 10. Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB);
+- 11. Auslegung und Ergänzung des Vorsorgeauftrags (Art. 364 ZGB), Abklärung, ob ein Vorsorgeauftrag besteht (Art. 363 Abs. 1 ZGB), Prüfung der Kündigung eines Vorsorgeauftrags (Art. 367 Abs. 1 ZGB);
+- 12. Zustimmung zu Rechtshandlungen des Ehegatten und des eingetragenen Partners/der eingetragenen Partnerin im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
+- 13. Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 ZGB);
+- 14. Aufnahme eines Inventars (Art. 405 Abs. 2 ZGB) und Anordnung zur Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 3 ZGB);
+- 15. Bericht- und Rechnungsprüfung (Art. 415 Abs. 1 und 2 und 425 Abs. 2 ZGB);
+- 16. Mitteilung eingeschränkter oder entzogener Handlungsfähigkeit an Schuldner (Art. 452 Abs. 2 ZGB);
+- 17. Gewährung des Akteneinsichtsrechts und entsprechende Einschränkung (Art. 449b ZGB);
+- 18. Meldung an das Zivilstandsamt bezüglich umfassender Beistandschaft und Vorsorgeauftrag (Art. 449c ZGB);
+- 19. Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 Ziff. 3 ZGB);
+- 20. Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
+- 21. erbrechtlichen Aufgaben gemäss Artikel 9a Absatz 4 EG ZGB.
 
-### Art. 66a * <a id="art-66a"></a>
+###### Art. 66 … <a id="art-66"></a>
 
-### 1 Zuständig für den fürsorgerischen Freiheitsentzug ist die Vormundschaftsbehörde.
+###### 2.3.4.2b Fürsorgerischer Freiheitsentzug
 
-### 2 Falls eine unmittelbare Gefahr für die betroffene Person, für ihre Angehörigen oder für Dritte besteht oder die Person psychisch krank ist (Art. 397Abs. 2 ZGB), können die zur selbstständigen Berufsausübung im Kanton zugelassenen Ärzte sowie Chefärzte, leitende Ärzte und Oberärzte in kantonalen Heilanstalten vorsorglich einen fürsorgerischen Freiheitsentzug aussprechen. Vorbehalten bleiben die Befugnisse des Vormundes im Sinne von Artikel 405a Absatz 1 ZGB.
+###### 2.3.4.2b.1. Ärztliche Anordnung
 
-#### Art. 66b * <a id="art-66b"></a>
+###### Art. 66a <a id="art-66a"></a>
 
-### 1 Jeder von einem fürsorgerischen Freiheitsentzug betroffenen Person ist vor dem Entscheid Gelegenheit zu geben, sich mündlich zur geplanten Anstaltseinweisung zu äussern.
+<sup>1</sup> Die im Kanton über eine Bewilligung zur selbstständigen Berufsausübung verfügenden Ärztinnen und Ärzte der Grundversorgung oder der Psychiatrie sowie die zuständige Ärztin oder der zuständige Arzt der überweisenden Einrichtung können eine fürsorgerische Unterbringung anordnen, jedoch höchstens für sechs Wochen.
 
-### 2 In den Fällen unmittelbarer Gefahr gemäss Artikel 66a Absatz 2 kann die Anhörung nach der Anstaltseinweisung erfolgen. *
+<sup>2</sup> Hält die ärztliche Leitung der Einrichtung eine längere Unterbringung für notwendig, stellt sie der Kindes- und Erwachsenenschutzbehörde einen begründeten Antrag. Diese entscheidet unverzüglich.
 
-### 3 Bei Psychischkranken bedarf der fürsorgerische Freiheitsentzug des Beizuges eines Sachverständigen.
+<sup>3</sup> Zum Erlass eines vollstreckbaren Unterbringungsentscheides nach Artikel 427 Absatz 2 ZGB sind die Kindes- und Erwachsenenschutzbehörde oder Ärztinnen und Ärzte, die über einen Facharzttitel in Psychiatrie und Psychotherapie oder Kinder- und Jugendpsychiatrie und -psychotherapie verfügen, zuständig.
 
-#### Art. 66c * <a id="art-66c"></a>
+<sup>4</sup> Für die Verlegung einer untergebrachten Person in eine andere Einrichtung ist kein neues Einweisungsverfahren erforderlich. Die Zuständigkeit für den Verlegungsentscheid richtet sich nach der Zuständigkeit für die Entlassung aus der Einrichtung. Beruht die Unterbringung auf einem Entscheid der Kindes- und Erwachsenenschutzbehörde, teilt die ärztliche Leitung der Einrichtung dieser die Verlegung mit.
 
-### 1 Jeder fürsorgerische Freiheitsentzug gemäss Artikel 66a Absatz 2 ist der Vormundschaftsbehörde unverzüglich mitzuteilen.
+<sup>5</sup> Jede fürsorgerische Unterbringung ist von der verfügenden Stelle der Kindes- und Erwachsenenschutzbehörde mitzuteilen.
 
-### 2 Bestätigt die Vormundschaftsbehörde den fürsorgerischen Freiheitsentzug nicht innert zehn Tagen, so fällt er dahin.
+<sup>6</sup> Ist die Einrichtung nicht selbst für die Entlassung zuständig, stellt die ärztliche Leitung der Einrichtung der Kindes- und Erwachsenenschutzbehörde einen begründeten Entlassungsantrag, sobald die Voraussetzungen für die Unterbringung nicht mehr erfüllt sind. Diese entscheidet unverzüglich.
 
-#### Art. 66d * <a id="art-66d"></a>
+###### 2.3.4.2b.2. Ambulante Massnahmen
 
-### 1 Der fürsorgerische Freiheitsentzug ist der betroffenen Person oder ihrem Vertreter schriftlich zu eröffnen. Eine Mitteilung hat ebenfalls an die Anstalt, in welche die betroffene Person eingewiesen wird, zu erfolgen.
+###### Art. 66b <a id="art-66b"></a>
 
-### 2 Der Entscheid hat die Gründe des fürsorgerischen Freiheitsentzuges im Sinne von Artikel 397 ZGB zu enthalten.
+<sup>1</sup> Ambulante Massnahmen können angeordnet werden
 
-### 3 Sofern dem Entscheid aufschiebende Wirkung zukommen soll, hat dies der Entscheid anzuordnen.
+- a. für die Entlassung aus einer fürsorgerischen Unterbringung (Nachbetreuung),
+- b. zur Vermeidung einer fürsorgerischen Unterbringung.
 
-## III B/1/1
+<sup>2</sup> Zulässig sind insbesondere Massnahmen, wie:
 
-### 4 Die betroffene Person ist schriftlich darauf hinzuweisen, dass sie oder eine ihr nahe stehende Person innert zehn Tagen seit Eröffnung des Entscheides ein Begehren um gerichtliche Beurteilung stellen kann. *
+- a. Weisungen bezüglich Aufenthalt, Berufsausübung und Verhalten,
+- b. Anordnung einer medizinisch indizierten Behandlung,
+- c. Anordnung einer medizinisch indizierten Medikamenteneinnahme,
+- d. Anordnung, sich alkoholischer Getränke und anderer Suchtmittel zu enthalten und dies gegebenenfalls mittels entsprechender Untersuchungen nachzuweisen,
+- e. Meldepflicht bei einer Fachstelle oder Behörde,
+- f. Regelung der Betreuung.
 
-#### Art. 66e * <a id="art-66e"></a>
+###### Art. 66c <a id="art-66c"></a>
 
-### 1 Ein fürsorgerischer Freiheitsentzug kann durch Beschluss der Vormundschaftsbehörde, oder durch Verfügung des Präsidenten oder der Präsidentin oder eines Vizepräsidenten oder einer Vizepräsidentin erfolgen.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ordnet ambulante Massnahmen an, gestützt auf
 
-### 2 Präsidialverfügungen bedürfen der Bestätigung durch die Gesamtbehörde innert zehn Tagen, ansonsten sie dahinfallen.
+- a. einen begründeten Antrag der ärztlichen Leitung der Einrichtung, wenn diese für die Entlassung der betroffenen Person zuständig ist,
+- b. einen Bericht der ärztlichen Leitung der Einrichtung, wenn die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig ist.
 
-## 2.3.4.1c. Rechtsschutz *
+###### Art. 66d <a id="art-66d"></a>
 
-## 2.3.4.1c.1. Vormundschaft *
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde überwacht die Einhaltung der angeordneten Massnahmen.
 
-### Art. 67 * <a id="art-67"></a>
+<sup>2</sup> Sie hebt diese auf, wenn ihr Zweck erreicht ist oder nicht erreicht werden kann.
 
-### 1 Gegen Verfügungen der Vormundschaftsbehörde kann unter Vorbehalt von Artikel 67a bei der Aufsichtsbehörde Beschwerde geführt werden (Art. 420 Abs. 2 ZGB). *
+<sup>3</sup> Ambulante Massnahmen dauern längstens zwei Jahre. Eine erneute Anordnung ist zulässig.
 
-### 2 Erstinstanzliche Entscheide und Beschwerdeentscheide der Aufsichtsbehörde unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht. *
+###### 2.3.4.2b.3. Nachbetreuung
 
-### 3 In allen diesen Fällen beträgt die Beschwerdefrist zehn Tage seit Mitteilung des Entscheides. *
+###### Art. 66e <a id="art-66e"></a>
 
-## 2.3.4.1c.2. Fürsorgerischer Freiheitsentzug *
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde stellt für jede Person, die aus der fürsorgerischen Unterbringung entlassen wird, eine angemessene Nachbetreuung sicher. Sie holt vorgängig einen Bericht der ärztlichen Leitung ein.
 
-### Art. 67a * <a id="art-67a"></a>
+<sup>2</sup> Die Nachbetreuung bezweckt die nachhaltige Stabilisierung des Gesundheitszustandes und die Vermeidung von Rückfällen.
 
-### 1 Gegen Verfügungen gemäss Artikel 66e oder eines Arztes nach Artikel 66a Absatz 2 über den fürsorgerischen Freiheitsentzug kann die betroffene oder eine ihr nahe stehende Person beim Verwaltungsgericht Beschwerde erheben. Das Verwaltungsgericht hat umfassende Prüfungsbefugnis. Der Beschwerdeführer oder die Beschwerdeführerin kann insbesondere auch die Unangemessenheit des angefochtenen Entscheides geltend machen (Art. 107 Abs. 2 Bst. f Verwaltungsrechtspflegegesetz).
+<sup>3</sup> Die Bestimmungen über die ambulanten Massnahmen sind sinngemäss anzuwenden.
 
-### 2 Die Beschwerdefrist beträgt zehn Tage und beginnt für die betroffene Person mit der schriftlichen Eröffnung zu laufen.
+##### 2.3.4.1c. Rechtsschutz
 
-### 3 Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, richten sich sowohl das erstinstanzliche Verfahren des fürsorgerischen Freiheitsentzuges wie auch das Beschwerdeverfahren nach dem Verwaltungsrechtspflegegesetz.
+###### 2.3.4.1c.1.
 
-## III B/1/1
+###### Art. 67 <a id="art-67"></a>
 
-### 2.3.4.2. Verfahren
+<sup>1</sup> Gegen Entscheide der Kindes- und Erwachsenenschutzbehörde und gegen ärztliche Verfügungen im Sinne von Artikel 66a Absätze 1 und 3 EG ZGB kann beim Verwaltungsgericht Beschwerde geführt werden (Art. 450 ZGB).
 
-#### 2.3.4.2.1. Allgemeine Verfahrensordnung
+###### 2.3.4.1c.2.
 
-##### Art. 68 * <a id="art-68"></a>
+###### Art. 67a … <a id="art-67a"></a>
 
-### 1 Das Bevormundungsverfahren richtet sich unter Vorbehalt der folgenden Abweichungen nach dem Verwaltungsrechtspflegegesetz.
+##### 2.3.4.2. Verfahren
 
-#### Art. 69 * <a id="art-69"></a>
+###### 2.3.4.2.1. Allgemeine Verfahrensordnung
 
-### 1 Die Zivilstandsbeamten, Verwaltungsbehörden und Gerichte haben der Vormundschaftsbehörde Anzeige zu machen, sobald sie in ihrer Amtstätigkeit von dem Eintritt eines Bevormundungsfalles wegen Unmündigkeit, Geisteskrankheit oder Geistesschwäche (Art. 368 und 369 ZGB) Kenntnis erhalten.
+###### Art. 68 <a id="art-68"></a>
 
-### 2 Diese Anzeigepflicht liegt auch den nächsten Verwandten ob, und ausserdem muss die Vormundschaftsbehörde wenn nötig von sich aus ein schreiten.
+<sup>1</sup> Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde richtet sich unter Vorbehalt der folgenden Abweichungen nach dem Verwaltungsrechtspflegegesetz soweit es nicht durch das Bundesrecht geregelt wird. Subsidiär gelangt die ZPO zur Anwendung.
 
-### 3 In Fällen von Freiheitsstrafen (Art. 371 ZGB) hat die Staats- und Jugendanwaltschaft im Erwachsenenstrafrecht der Vormundschaftsbehörde die nötige Mitteilung zu machen. *
+###### Art. 69 <a id="art-69"></a>
 
-#### Art. 70 * <a id="art-70"></a>
+<sup>1</sup> Die Meldepflicht gemäss Artikel 443 Absatz 2 ZGB obliegt auch den Verwandten in gerader Linie wie auch in Seitenlinie ersten und zweiten Grades.
 
-### 1 Die zu bevormundende Person ist von der Vormundschaftsbehörde vorgängig der Bevormundung nach Möglichkeit anzuhören. *
+###### Art. 70–74 … <a id="art-70"></a> <a id="art-71"></a> <a id="art-72"></a> <a id="art-73"></a> <a id="art-74"></a>
 
-### 2 Erachtet die Vormundschaftsbehörde das persönliche Erscheinen für notwendig und erscheint die zu bevormundende Person trotz gehöriger Vorladung nicht, so kann sie wegen Ungehorsams bestraft werden. Wo es die Umstände rechtfertigen, ordnet die Vormundschaftsbehörde die polizeiliche Zuführung gemäss den Vorschriften des Verwaltungsrechtspflegegesetzes an.
+###### 2.3.4.2.2. Beistandspersonen
 
-### 3 Erscheint die zu bevormundende Person trotz gehöriger Vorladung zum zweiten Mal nicht vor der Vormundschaftsbehörde und ist die polizeiliche Zuführung unangebracht oder erfolglos, entscheidet die Vormundschaftsbehörde aufgrund der Akten.
+###### Art. 75 … <a id="art-75"></a>
 
-#### Art. 71 * <a id="art-71"></a>
+###### Art. 76 <a id="art-76"></a>
 
-### 1 Die Bevormundung einer mündigen Person ist dieser und auch den Antragstellern und Interessenten von der Vormundschaftsbehörde schriftlich und begründet anzuzeigen. Bei unbekannt Abwesenden gilt die Auskündigung der Bevormundung im Amtsblatt gemäss Artikel 375 ZGB und Artikel 77 dieses Gesetzes als Anzeige.
+<sup>1</sup> Als Beiständin oder Beistand kann jede natürliche Person ernannt werden, welche die für die vorgesehenen Aufgaben notwendigen persönlichen und fachlichen Voraussetzungen erfüllt (Art. 400 ZGB).
 
-## III B/1/1
+<sup>2</sup> Betreuungs- und Verwaltungsmandate, welche die Kindes- und Erwachsenenschutzbehörde nicht einer geeigneten Privatperson gemäss Absatz 1 überträgt, können Berufsbeiständinnen und Berufsbeiständen übertragen werden.
 
-### Art. 72 * …… <a id="art-72"></a>
+<sup>3</sup> Berufsbeiständinnen und Berufsbeistände werden nach den Bestimmungen des kantonalen Personalrechts angestellt, soweit sie nicht im Auftragsverhältnis arbeiten.
 
-### Art. 73 * …… <a id="art-73"></a>
+##### 2.3.4.3.
 
-### Art. 74 * …… <a id="art-74"></a>
+###### Art. 77–82 … <a id="art-77"></a> <a id="art-78"></a> <a id="art-79"></a> <a id="art-80"></a> <a id="art-81"></a> <a id="art-82"></a>
 
-### 2.3.4.2.2. Weitere Bestimmungen
+###### Art. 83 ...... <a id="art-83"></a>
 
-#### Art. 75 * <a id="art-75"></a>
+###### Art. 84 … <a id="art-84"></a>
 
-### 1 Ausser den in Artikel 383 ZGB bezeichneten Personen können das Amt eines Vormundes die Mitglieder des Regierungsrates sowie die Präsidenten des Ober-, des Verwaltungs- und des Kantonsgerichtes ablehnen.
+###### Art. 85 <a id="art-85"></a>
 
-#### Art. 76 <a id="art-76"></a>
+<sup>1</sup> Die Rechnung der Beiständin oder des Beistands muss alle Einnahmen und Ausgaben während der Rechnungsperiode enthalten, mit den erforderlichen Belegen versehen sein und den Bestand des verwalteten Vermögens ausweisen.
 
-### 1 In allen Fällen, in denen geeignete Einzelvormünder nicht vorhanden sind, insbesondere bei schutzbedürftigen Kindern, bei Kindern nicht miteinander verheirateter Eltern oder vermögenslosen und zugleich verwaisten Kindern ist die Vormundschaft unter Vorbehalt der Artikel 309, 380 und 381 ZGB von Amtes wegen einer ausserhalb der Vormundschaftsbehörde stehenden Person oder einem Amtsvormund zu übertragen. *
+###### Art. 86–90 … <a id="art-86"></a> <a id="art-87"></a> <a id="art-88"></a> <a id="art-89"></a> <a id="art-90"></a>
 
-### 2 In den hiezu geeigneten Fällen wird der Amtsvormund auch zum Beistand ernannt (Art. 283 und 284 ZGB).
+###### 2.3.4.2.3. Weitere Bestimmungen
 
-#### 2.3.4.3. Pflichten der Vormundschaft
+###### Art. 91 <a id="art-91"></a>
 
-##### Art. 77 * <a id="art-77"></a>
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde legt die Entschädigung und den Spesenersatz der Beiständinnen und Beistände fest.
 
-### 1 Die Bevormundung, deren Aufhebung sowie Änderungen in der Person des Vormundes sind durch die Vormundschaftsbehörde im Amtsblatt zu veröffentlichen und für Nichtkantonsbürger ausserdem durch ein amtliches Blatt der Heimat bekanntzumachen (Art. 375 und 435 Abs. 1 ZGB).
+<sup>2</sup> Können Entschädigung und Spesenersatz nicht oder nur teilweise aus dem Vermögen der betroffenen Person bezahlt werden, so sind die Kosten vom Staat zu übernehmen.
 
-#### Art. 78 * <a id="art-78"></a>
+<sup>3</sup> Der Regierungsrat erlässt die weiteren erforderlichen Bestimmungen über die Berufsbeistandschaft, die Entschädigung der Beiständinnen und Beistände, sowie die Entschädigung der Vorsorgebeauftragten.
 
-### 1 Innerhalb vier Wochen nach Übernahme der Vormundschaft oder wenn die Verhältnisse diese Frist als zu kurz erscheinen lassen, bis zu einem von der Vormundschaftsbehörde anzusetzenden Zeitpunkte, ist über das zu verwaltende Vermögen durch den Vormund und einen Vertreter der Vormundschaftsbehörde ein Inventar aufzunehmen.
+###### Art. 92 <a id="art-92"></a>
 
-### 2 Die Aufnahme eines öffentlichen Inventars im Sinne von Artikel 398 Absatz 3 ZGB erfolgt durch den Vormund und einen Vertreter der Vormundschaftsbehörde entsprechend den Vorschriften über das öffentliche Inventar des Erbrechtes (Art. 580 ff. ZGB und Art. 114 ff. dieses Gesetzes).
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde erhebt für ihre Amtshandlungen Gebühren.
 
-## III B/1/1
+<sup>2</sup> Der Landrat erlässt einen Gebührentarif[^art_92-1]. Die Höhe der Gebühren richtet sich nach dem Umfang und dem Schwierigkeitsgrad der Verrichtung.
 
-### Art. 79 * 1) <a id="art-79"></a>
+[^art_92-1]: GS [III B/7/1](https://gesetze.gl.ch/data/III-B.7.1/de)
 
-### 1 Der Vormund ist verpflichtet, das Vermögen der bevormundeten Person sorgfältig zu verwalten.
+###### Art. 93–94 … <a id="art-93"></a> <a id="art-94"></a>
 
-### 2 Bares Geld hat der Vormund bei einer Bank, die dem Bundesgesetz über Banken und Sparkassen unterstellt ist, zinstragend anzulegen.
+###### Art. 95 <a id="art-95"></a>
 
-### 3 Wertschriften, Schmuck und andere Kostbarkeiten, wichtige Dokumente und dergleichen sind unter der Aufsicht der Vormundschaftsbehörde bei einer Bank im Sinne von Absatz 2 aufzubewahren.
+<sup>1</sup> Das Verfahren zur Geltendmachung von Verantwortlichkeitsansprüchen und der Rückgriff des Kantons auf Behördenmitglieder, die einen Schaden verursacht haben, richten sich nach dem Staatshaftungsgesetz vom 5. Mai 1991.
 
-#### Art. 80 * …… <a id="art-80"></a>
+###### Art. 96–97 … <a id="art-96"></a> <a id="art-97"></a>
 
-#### Art. 81 * <a id="art-81"></a>
+##### 2.3.4.4.*
 
-### 1 Öffentliche Versteigerungen von Grundstücken Bevormundeter müssen wenigstens acht Tage vor ihrer Abhaltung im Amtsblatt bekannt gemacht werden und in Gegenwart und unter Mitwirkung von mindestens einem Mitglied der Vormundschaftsbehörde stattfinden.
+###### Art. 98–102 … <a id="art-98"></a> <a id="art-99"></a> <a id="art-100"></a> <a id="art-101"></a> <a id="art-102"></a>
 
-#### Art. 82 * <a id="art-82"></a>
+### 2.4. Erbrecht
 
-### 1 Der Vormund hat über seine Verwaltung genaue und pünktliche Rechnung zu führen und in der Regel alle zwei Jahre bei der Vormundschaftsbehörde Rechenschaft abzulegen.
+#### 2.4.1. Erbrecht des Gemeinwesens (Art. 466 ZGB)
 
-### 2 Die Vormundschaftsbehörde kann die Rechnungsablage auch in kürzeren Terminen anordnen und jederzeit Prüfungen der gesamten Rechnungsführung und des Vermögensbestandes vornehmen.
+##### Art. 103 <a id="art-103"></a>
 
-#### Art. 83 * <a id="art-83"></a>
-
-### 1 Die Vormundschaftsbehörde lässt sich periodisch vom Vormund über die persönlichen Verhältnisse des Bevormundeten Bericht erstatten.
-
-### 2 Sie bestimmt den Zeitpunkt und die Perioden der Berichterstattung unter besonderer Berücksichtigung der persönlichen Verhältnisse der bevormundeten Person. *
-
-#### Art. 84 <a id="art-84"></a>
-
-### 1 Ist der Bevormundete urteilsfähig und mindestens 16 Jahre alt, so soll er, soweit tunlich, zur Rechnungsablegung zugezogen werden (Art. 413 Abs. 3 ZGB).
-
-1\) Über die Aufbewahrung und Verwaltung der Sparhefte bevormundeter Personen
-
-## vgl. LRB 19. 5. 1915 (GS III B/1/3). – Es ist sämtlichen Banken auf dem Gebiet des Kantons Glarus die Annahme von Wertsachen zur Aufbewahrung gestattet, sofern sie dem Eidgenössischen Bankengesetz unterstellt sind. Als «Bank» gelten der Hauptsitz einer kantonalen oder Filialen von inner- und ausserkantonalen Geldinstitutionen. (B des RR vom 2. Juli 2002)
-
-## III B/1/1
-
-### Art. 85 <a id="art-85"></a>
-
-### 1 Die Rechnung des Vormundes muss alle Einnahmen und Ausgaben während der Rechnungsperiode enthalten, mit den erforderlichen Belegen versehen sein und den Bestand des Mündelvermögens ausweisen.
-
-### 2 Die Aufsichtsbehörde ist befugt, über die Rechnungsführung nähere Vorschriften zu erlassen und die nötigen Formulare aufzustellen. *
-
-#### Art. 86 * <a id="art-86"></a>
-
-### 1 Die Genehmigung der Rechnung ist Sache der Vormundschaftsbehörde. Der Entscheid kann auf dem gewöhnlichen Beschwerdeweg (Art. 420 Abs. 2 ZGB und Art. 67 dieses Gesetzes) angefochten werden.
-
-#### Art. 87 * <a id="art-87"></a>
-
-### 1 Die Aufsichtsbehörde erlässt Bestimmungen über die Einzelheiten der Rechnungsprüfung durch die Vormundschaftsbehörde und der Vermögensverwaltung durch den Vormund sowie über die Inventarisierung des Vermögens.
-
-#### Art. 88 * <a id="art-88"></a>
-
-### 1 Bei der ersten Eintragung von Vermögensinventarien sowie bei den jeweiligen Rechnungsablagen hat die Vormundschaftsbehörde genau zu unter suchen, ob sämtliche Schuldposten gehörig gesichert seien, und wenn dieses nicht der Fall wäre, dem Vormunde die erforderlichen Aufträge zu erteilen (vgl. Art. 402 ZGB).
-
-### 2 Hat das Vermögen durch Erbschaft, Kauf, Tausch oder auf andere Weise sich verändert oder haben neue Schulden gemacht werden müssen, so ist davon ausdrücklich Vormerk zu nehmen.
-
-#### Art. 89 * …… <a id="art-89"></a>
-
-#### Art. 90 * …… <a id="art-90"></a>
-
-#### Art. 91 * <a id="art-91"></a>
-
-### 1 Der Vormund und der Beistand haben Anspruch auf eine Entschädigung, die ihnen die Vormundschaftsbehörde je nach der Schwierigkeit und Weitläufigkeit der Verwaltung sowie der Sozialhilfe und je nach den Vermögensverhältnissen des Bevormundeten und Verbeiständeten bestimmen wird (Art. 416 und 417 Abs. 2 ZGB).
-
-### 2 Der Kanton entschädigt einen privaten Vormund oder Beistand eines bedürftigen Bevormundeten oder Verbeiständeten. *
-
-### 3 Die Aufsichtsbehörde erlässt Richtlinien für die Festlegung der Entschädigung.
-
-## III B/1/1
-
-### Art. 92 * <a id="art-92"></a>
-
-### 1 Die Vormundschaftsbehörde erhebt für ihre Amtshandlungen Gebühren.
-
-### 2 Der Landrat erlässt einen Gebührentarif1). Die Höhe der Gebühren richtet sich nach dem Umfang und dem Schwierigkeitsgrad der Verrichtung.
-
-#### Art. 93 * …… <a id="art-93"></a>
-
-#### Art. 94 * …… <a id="art-94"></a>
-
-#### Art. 95 * <a id="art-95"></a>
-
-### 1 Die vermögensrechtliche Verantwortlichkeit der vormundschaftlichen Organe und Behörden richtet sich nach dem Staatshaftungsgesetz vom 5. Mai 19912).
-
-#### Art. 96 * <a id="art-96"></a>
-
-### 1 Die Aufhebung der Vormundschaft erfolgt nach dem gleichen Verfahren wie die Anordnung der Vormundschaft (Art. 66 -71 dieses Gesetzes).
-
-#### Art. 97 <a id="art-97"></a>
-
-### 1 Zu der Schlussrechnung (Art. 451ff. ZGB) sollen der von der Bevormundung Entlassene oder seine Erben beigezogen werden.
-
-#### 2.3.4.4. Familienvormundschaft
-
-##### Art. 98 * <a id="art-98"></a>
-
-### 1 Begehren um Anordnung der Familienvormundschaft (Art. 362-366 ZGB) sind der Vormundschaftsbehörde einzureichen.
-
-### 2 Die Vormundschaftsbehörde hat das Gesuch nach Befragung des Bevormundeten und der nächsten Verwandten, gegebenenfalls auch des Ehegatten zuhanden der Aufsichtsbehörde zu begutachten. *
-
-#### Art. 99 * <a id="art-99"></a>
-
-### 1 Ist die Familienvormundschaft gestattet worden, so wird unter Mitwirkung der Familie und eines Mitgliedes der Vormundschaftsbehörde ein genaues Inventar aufgenommen, von jenen Personen unterzeichnet und dem zuständigen Departement vorgelegt. Wenn dieses das Inventar in Ordnung findet, so ist das Original der Familie zurückzustellen und eine Abschrift bei den Akten der Aufsichtsbehörde aufzubewahren.
-
-1\) GS III B/7/1 2) GS II F/2
-
-## III B/1/1
-
-### Art. 100 <a id="art-100"></a>
-
-### 1 Der Vormund hat dem Familienrat (Art. 362 ZGB) alljährlich Rechenschaft abzulegen.
-
-#### Art. 101 * <a id="art-101"></a>
-
-### 1 Je das zweite Jahr hat der Vormund auch der Aufsichtsbehörde die Vermögensrechnung zur Prüfung vorzulegen.
-
-### 2 Der Familienrat ist verpflichtet, der Aufsichtsbehörde jeweils Anzeige zu machen, ob die jährliche Rechnungsstellung erfolgt sei. Auch in der Zwischenzeit hat jener Bericht zu erstatten, wenn das Vermögen im Stande oder in der Anlage erhebliche Änderungen erlitten hat.
-
-### 3 Erfolgen diese Berichterstattungen nicht rechtzeitig, so hat die Aufsichtsbehörde dieselben unter Androhung einer Ordnungsbusse auf einen neu zu bestimmenden Termin einzufordern, und wenn auch diese Frist erfolglos bleibt, auf Aufhebung der Familienvormundschaft anzutragen.
-
-#### Art. 102 * <a id="art-102"></a>
-
-### 1 Die Aufhebung der Familienvormundschaft (Art. 366 ZGB) erfolgt durch die Aufsichtsbehörde. *
-
-### 2 Hört die Familienvormundschaft auf, so ist auf den Zeitpunkt ihres Erlöschens gemäss Artikel 99 ein zweites Inventar über den Vermögens bestand des Bevormundeten aufzunehmen.
-
-### 3 Wird die Familienvormundschaft in eine ordentliche Vormundschaft verwandelt, so hat die Vormundschaftsbehörde nach Artikel 78 das Inventar aufzunehmen.
-
-#### 2.4. Erbrecht
-
-##### 2.4.1. Erbrecht des Gemeinwesens (Art. 466 ZGB)
-
-###### Art. 103 * <a id="art-103"></a>
-
-### 1 Hinterlässt der Erblasser keine erbberechtigten Personen, so fällt die Erbschaft an den Kanton bzw. die vom Regierungsrat zu bezeichnenden kantonalen sozialen Zwecke. *
+<sup>1</sup> Hinterlässt der Erblasser keine erbberechtigten Personen, so fällt die Erbschaft an den Kanton bzw. die vom Regierungsrat zu bezeichnenden kantonalen sozialen Zwecke.
 
 #### 2.4.2. Pflichtteilanspruch der Geschwister (Art. 471 und 472 ZGB)
 
-##### Art. 104 * …… <a id="art-104"></a>
+##### Art. 104 … <a id="art-104"></a>
 
-## III B/1/1
+#### 2.4.3. Kantonale Zuständigkeiten
 
-### 2.4.3. Kantonale Zuständigkeiten *
+##### Art. 104a <a id="art-104a"></a>
 
-#### Art. 104a * <a id="art-104a"></a>
+<sup>1</sup> Der Regierungsrat regelt die administrative Betreuung der Kindes- und Erwachsenenschutzbehörde durch die kantonale Verwaltung in den erbrechtlichen Belangen.
 
-### 1 Soweit nichts anders vorgesehen ist, nimmt die Vormundschaftsbehörde (Art. 63a) die erbrechtlichen Aufgaben wahr, die das Bundesrecht der zuständigen Behörde zuweist.
+<sup>2</sup> Der Regierungsrat kann die Erfüllung der erbrechtlichen Aufgaben einer Verwaltungseinheit übertragen.
 
-### 2 Der Regierungsrat regelt die administrative Betreuung der Vormundschaftsbehörde durch die kantonale Verwaltung in den erbrechtlichen Belangen.
+<sup>3</sup> Die letztwilligen Verfügungen und Erbverträge können bei der Einwohnerkontrolle der Gemeinde offen oder verschlossen abgegeben werden. Der Empfang ist zu bescheinigen. Über Ein- und Ausgang der Urkunden führt die Einwohnerkontrolle ein besonderes Verzeichnis. Sie ist für die richtige Aufbewahrung verantwortlich. Bei Wegzug aus der Gemeinde sollen hinterlegte letztwillige Verfügungen und Erbverträge den Berechtigten bei der Abmeldung mitgegeben werden. Bei Todesfällen sind sie der zuständigen Behörde zur Eröffnung einzureichen.
 
-### 3 Der Regierungsrat kann die Erfüllung der erbrechtlichen Aufgaben einer Verwaltungseinheit übertragen.
+<sup>4</sup> Vorsorgeaufträge können bei der Kindes- und Erwachsenenschutzbehörde hinterlegt werden (Art. 361 Abs. 3 ZGB).
 
-#### 2.4.4. Sicherung des Erbganges (Art. 551 ff. ZGB) *
+#### 2.4.4. Sicherung des Erbganges (Art. 551 ff. ZGB)
 
-##### Art. 105 * <a id="art-105"></a>
+##### Art. 105 <a id="art-105"></a>
 
-### 1 Die zuständige Amtsstelle hat der Vormundschaftsbehörde von jedem Todes fall Kenntnis zu geben.
+<sup>1</sup> Die zuständige Amtsstelle hat der Kindes- und Erwachsenenschutzbehörde von jedem Todesfall Kenntnis zu geben.
 
-### 2 Hält die Vormundschaftsbehörde irgendwelche gesetzlichen Sicherungsmassregeln für erforderlich oder werden solche anbegehrt, so ordnet es diese für den Erbgang an.
+<sup>2</sup> Hält die Kindes- und Erwachsenenschutzbehörde irgendwelche gesetzlichen Sicherungsmassregeln für erforderlich oder werden solche anbegehrt, so ordnet sie diese für den Erbgang an (Art. 551 ZGB).
 
-#### Art. 106 <a id="art-106"></a>
+##### Art. 106 <a id="art-106"></a>
 
-### 1 Die Erbschaft ist ohne Verzug unter Siegel (Art. 551 und 552 ZGB) zu legen, wenn die Erben unbekannt oder wenn bekannte Erben dauernd und ohne Vertretung abwesend sind.
+<sup>1</sup> Die Erbschaft ist ohne Verzug bei begründetem Interesse unter Siegel (Art. 552 ZGB) zu legen, wenn die Erben unbekannt oder wenn bekannte Erben dauernd und ohne Vertretung abwesend sind.
 
-#### Art. 107 <a id="art-107"></a>
+##### Art. 107 <a id="art-107"></a>
 
-### 1 Das in den Fällen von Artikel 553 ZGB aufzunehmende Inventar soll ein genaues Verzeichnis der Erbschaftsgegenstände unter Angabe der Schätzung sowie der Schulden des Erblassers enthalten.
+<sup>1</sup> Das in den Fällen von Artikel 553 ZGB aufzunehmende Inventar soll ein genaues Verzeichnis der Erbschaftsgegenstände des Erblassers enthalten.
 
-#### Art. 108 * <a id="art-108"></a>
+##### Art. 108 <a id="art-108"></a>
 
-### 1 Die Siegelung und die Aufnahme des Inventars werden von der Vormundschaftsbehörde angeordnet und durchgeführt.
+<sup>1</sup> Die Siegelung und die Aufnahme des Inventars werden von der Kindes- und Erwachsenenschutzbehörde angeordnet.
 
-### 2 Die Vormundschaftsbehörde ordnet auch in Fällen von Artikel 554 ZGB die Erbschaftsverwaltung an, erlässt die in Artikel 555 ZGB vorgesehenen öffentlichen Aufforderungen und trifft allfällige weitere Massregeln zur Sicherung des Erbganges.
+<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde ordnet auch in Fällen von Artikel 554 ZGB die Erbschaftsverwaltung an, erlässt die in Artikel 555 ZGB vorgesehenen öffentlichen Aufforderungen und trifft allfällige weitere Massregeln zur Sicherung des Erbganges.
 
-## III B/1/1
+##### Art. 109 <a id="art-109"></a>
 
-### Art. 109 * <a id="art-109"></a>
+<sup>1</sup> Bei der Siegelung muss ein Mitglied der Kindes- und Erwachsenenschutzbehörde oder eine Person aus der betreuenden Verwaltungseinheit in leitender Stellung mitwirken; über die Siegelung ist ein Protokoll aufzunehmen.
 
-### 1 Bei der Siegelung muss ein Mitglied der Vormundschaftsbehörde oder eine Person aus der betreuenden Verwaltungseinheit in leitender Stellung mitwirken; über die Siegelung ist ein Protokoll aufzunehmen.
+##### Art. 110 <a id="art-110"></a>
 
-#### Art. 110 * <a id="art-110"></a>
+<sup>1</sup> Letztwillige Verfügungen hat die Kindes- und Erwachsenenschutzbehörde zu eröffnen (Art. 556–559 ZGB).
 
-### 1 Letztwillige Verfügungen hat die Vormundschaftsbehörde zu eröffnen (Art. 556-559 ZGB).
+<sup>2</sup> Sind Willensvollstrecker bestellt worden, so hat ihnen die Kindes- und Erwachsenenschutzbehörde sofort Mitteilung zu machen und bei Annahme des Auftrages die im Gesetz vorgesehenen Verrichtungen und Befugnisse zu übertragen (vgl. Art. 517 und 518 ZGB).
 
-### 2 Sind Willensvollstrecker bestellt worden, so hat ihnen die Vormundschaftsbehörde sofort Mitteilung zu machen und bei Annahme des Auftrages die im Gesetz vorgesehenen Verrichtungen und Befugnisse zu übertragen (vgl. Art. 517 und 518 ZGB).
+#### 2.4.5. Ausschlagung der Erbschaft (Vgl. Art. 566 ff. ZGB)
 
-#### 2.4.5. Ausschlagung der Erbschaft (Vgl. Art. 566 ff. ZGB) *
+##### Art. 111 <a id="art-111"></a>
 
-##### Art. 111 * <a id="art-111"></a>
+<sup>1</sup> Die Ausschlagung einer Erbschaft ist beim Kantonsgerichtspräsidenten zu erklären.
 
-### 1 Die Ausschlagung einer Erbschaft ist beim Kantonsgerichtspräsidenten zu erklären.
+<sup>2</sup> Der Kantonsgerichtspräsident führt das in Artikel 570 ZGB vorgeschriebene Protokoll.
 
-### 2 Der Kantonsgerichtspräsident führt das in Artikel 570 ZGB vorgeschriebene Protokoll.
+##### Art. 112 <a id="art-112"></a>
 
-#### Art. 112 <a id="art-112"></a>
+<sup>1</sup> Jede Person, welche eine Erbschaft auszuschlagen beabsichtigt, hat dem Kantonsgerichtspräsidenten den Nachweis darüber zu leisten, dass sie erb berechtigt ist.
 
-### 1 Jede Person, welche eine Erbschaft auszuschlagen beabsichtigt, hat dem Kantonsgerichtspräsidenten den Nachweis darüber zu leisten, dass sie erb berechtigt ist. *
+<sup>2</sup> Für die gesetzlichen Erben erfolgt dieser Nachweis durch zivilstandsamtliche Akten, für die eingesetzten Erben durch Vorlage der Verfügungen des Erblassers.[^art_112-1]
 
-### 2 Für die gesetzlichen Erben erfolgt dieser Nachweis durch zivilstandsamtliche Akten, für die eingesetzten Erben durch Vorlage der Verfügungen des Erblassers.1)
+<sup>3</sup> …
 
-### 3 Für bevormundete Erben hat die Vormundschaftsbehörde die Ausschlagung zu erklären. Hiefür ist die Zustimmung der Aufsichtsbehörde beizubringen (Art. 422 Ziff. 5 ZGB und Art. 63e dieses Gesetzes). *
+[^art_112-1]: Bereinigt durch LBK
 
-#### 2.4.6. Öffentliches Inventar (Art. 580 ff. ZGB) *
+#### 2.4.6. Öffentliches Inventar (Art. 580 ff. ZGB)
 
-##### Art. 113 * <a id="art-113"></a>
+##### Art. 113 <a id="art-113"></a>
 
-### 1 Das Begehren um ein öffentliches Inventar (Art. 580 ZGB) ist beim Kantonsgerichtspräsidenten einzureichen, welcher der Vormundschaftsbehörde hievon Anzeige macht.
+<sup>1</sup> Das Begehren um ein öffentliches Inventar (Art. 580 ZGB) ist beim Kantonsgerichtspräsidenten einzureichen, welcher der Kindes- und Erwachsenenschutzbehörde hievon Anzeige macht.
 
-1\) Bereinigt durch LBK
+##### Art. 114 <a id="art-114"></a>
 
-## III B/1/1
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde oder ein von ihr bestellter Sachverwalter hat nach Eingang der Anzeige die Inventarisierung (Art. 581 ZGB) in der Regel binnen spätestens dreier Monate zu vollenden. Falls erforderlich, beauftragt sie einen Sachwalter zur Verwaltung der Erbschaft.
 
-### Art. 114 <a id="art-114"></a>
+##### Art. 115 <a id="art-115"></a>
 
-### 1 Die Vormundschaftsbehörde oder ein von ihr bestellter Sachverwalter hat nach Eingang der Anzeige sofort die Verwaltung der Erbschaft zu übernehmen, bis zu der Erklärung der Erben (Art. 587 und 588 ZGB) fortzuführen und die Inventarisierung (Art. 581 ZGB) in der Regel binnen spätestens dreier Monate zu vollenden. *
+<sup>1</sup> Der Rechnungsruf (Art. 582 ZGB) ist dreimal - zweimal nacheinander und das dritte Mal nach Ablauf von zwei Wochen seit der zweiten Bekanntgabe im kantonalen Amtsblatt und, wo es notwendig erscheint, auch in ausserkantonalen Auskündungsblättern, durch welche die mutmasslichen Gläubiger am ehesten Kenntnis erhalten, zu veröffentlichen.
 
-### 2 Fahrnisgegenstände, die leicht entwendet werden können, bares Geld und Wertpapiere sind nach ihrer Aufzeichnung in sichere Verwahrung zu bringen.
+<sup>2</sup> Die Eingabefrist ist auf sechs Wochen, vom Tage der ersten Auskündung an gerechnet, anzusetzen.
 
-### 3 Fahrnisgegenstände, deren Aufbewahrung Kosten oder Schaden verursacht, können vom Sachverwalter öffentlich versteigert werden.
+<sup>3</sup> Die Eingaben sind schriftlich einzureichen.
 
-### 4 Grundstücke können mit Einwilligung sämtlicher Erben veräussert werden.
+<sup>4</sup> Innert Monatsfrist kann die inventarisierte Forderung eingesehen und nötigenfalls die Korrektur verlangt werden.
 
-### 5 Für die Fortsetzung eines Gewerbes sind die erforderlichen Anordnungen zu treffen, wenn eine Unterbrechung des Gewerbebetriebes der Erbschaft zum Nachteil gereichen könnte.
+##### Art. 116 <a id="art-116"></a>
 
-#### Art. 115 <a id="art-115"></a>
+<sup>1</sup> Über Fristverlängerungsgesuche im Sinne von Artikel 587 ZGB entscheidet der Kantonsgerichtspräsident.
 
-### 1 Der Rechnungsruf (Art. 582 ZGB) ist dreimal - zweimal nacheinander und das dritte Mal nach Ablauf von zwei Wochen seit der zweiten Bekanntgabe im kantonalen Amtsblatt und, wo es notwendig erscheint, auch in ausserkantonalen Auskündungsblättern, durch welche die mutmasslichen Gläubiger am ehesten Kenntnis erhalten, zu veröffentlichen.
+<sup>2</sup> Die Fristverlängerung kommt den säumigen Gläubigern nicht zustatten.
 
-### 2 Die Eingabefrist ist auf sechs Wochen, vom Tage der ersten Auskündung an gerechnet, anzusetzen.
+##### Art. 117 … <a id="art-117"></a>
 
-### 3 Die Eingaben sind schriftlich einzureichen.
+##### Art. 118 <a id="art-118"></a>
 
-### 4 Jedem Ansprecher ist auf sein Verlangen und auf Kosten der Erbschaft eine Bescheinigung über die erfolgte Anmeldung einzuhändigen.
+<sup>1</sup> Die Bestimmung über das öffentliche Inventar (Art. 113-117 dieses Gesetzes) finden sinngemässe Anwendung auf den Rechnungsruf gemäss Artikel 592 ZGB.
 
-#### Art. 116 <a id="art-116"></a>
+#### 2.4.7. Bescheinigung auf Auskunft
 
-### 1 Über Fristverlängerungsgesuche im Sinne von Artikel 587 ZGB entscheidet der Kantonsgerichtspräsident. *
+##### Art. 118a <a id="art-118a"></a>
 
-### 2 Die Fristverlängerung kommt den säumigen Gläubigern nicht zustatten.
+<sup>1</sup> Auf Verlangen eines Erben stellt die Kindes- und Erwachsenenschutzbehörde eine Bescheinigung aus, die diesen berechtigt, namentlich bei Banken und Behörden Auskünfte über die Zusammensetzung des Nachlasses einzuholen.
 
-#### Art. 117 * <a id="art-117"></a>
+#### 2.4.8. Erbschaftsteilung
 
-### 1 Die Kosten der Durchführung des öffentlichen Inventars und die von der Vormundschaftsbehörde oder Sachwaltern zu beziehenden Gebühren (vgl. Art. 240) werden von der Erbschaft und, wo diese nicht ausreicht, von den Erben getragen, die das Inventar verlangt haben.
+##### Art. 119 <a id="art-119"></a>
 
-#### Art. 118 <a id="art-118"></a>
+<sup>1</sup> Die in Artikel 609 Absatz 1 ZGB vorgesehene behördliche Mitwirkung erfolgt durch die Kindes- und Erwachsenenschutzbehörde.
 
-### 1 Die Bestimmung über das öffentliche Inventar (Art. 113-117 dieses Gesetzes) finden sinngemässe Anwendung auf den Rechnungsruf gemäss Artikel 592 ZGB.
+<sup>2</sup> Die hiefür der Kindes- und Erwachsenenschutzbehörde oder ihren Angestellten zu bezahlenden Gebühren hat der gesuchstellende Gläubiger zu tragen.
 
-## III B/1/1
+##### Art. 119a–119b … <a id="art-119a"></a>
 
-### 2.4.7. Erbschaftsteilung *
+#### 2.4.9. Rechtsschutz
 
-#### Art. 119 * <a id="art-119"></a>
+##### Art. 119c <a id="art-119c"></a>
 
-### 1 Die in Artikel 609 Absatz 1 ZGB vorgesehene behördliche Mitwirkung erfolgt durch die Vormundschaftsbehörde.
+<sup>1</sup> Der Rechtsschutz richtet sich nach Artikel 67.
 
-### 2 Die hiefür der Vormundschaftsbehörde oder ihren Angestellten zu bezahlenden Gebühren hat der gesuchstellende Gläubiger zu tragen.
+### 2.5. Sachenrecht
 
-#### Art. 119a * <a id="art-119a"></a>
+#### 2.5.1. Bestandteile und Zugehör, herrenlose Sachen[^2_5_sachenrecht-1] (Vgl. Art. 642–645 und 664 ZGB)
 
-### 1 Die Feststellung des Anrechnungswertes landwirtschaftlicher Gewerbe gemäss Artikel 620 ZGB erfolgt durch die zuständigen Organe gemäss dem Gesetz betreffend die Einführung des Bundesgesetzes über die Entschuldung landwirtschaftlicher Heimwesen1).
+[^2_5_sachenrecht-1]: Überschrift bereinigt durch LBK
 
-#### Art. 119b * …… <a id="art-119b"></a>
+##### Art. 120 <a id="art-120"></a>
 
-#### 2.4.8. Rechtsschutz *
+<sup>1</sup> Bestandteil einer unbeweglichen Sache ist alles, was zu ihrem Bestande gehört und ohne ihre Zerstörung oder Beschädigung oder Veränderung nicht abgetrennt werden kann (Art. 642 ZGB). Nach Ortsgebrauch sind namentlich Bestandteile:
 
-##### Art. 119c * <a id="art-119c"></a>
+- a. die im Boden stehenden Mauern und Einfriedungen;
+- b. alles, was in einem Gebäude niet- und nagelfest ist;
+- c. die in die Wand eingelassenen Schränke, Spiegel, Bilder;
+- d. die in den Boden eingebauten oder mit einer Feuermauer in feste Verbindung gebrachten Öfen oder Herde;
+- e. die mit dem Gebäude baulich verbundenen Einrichtungen wie Wasserwerke, Triebwerke, Maschinen, Aufzüge, elektrische Leitungen, Kessel, Ventilatoren, Röhrenleitungen u. dgl.
 
-### 1 Gegen Verfügungen der Vormundschaftsbehörde im Dritten Titel des Schweizerischen Zivilgesetzbuches (Erbrecht) kann binnen 30 Tagen beim vom Regierungsrat bezeichneten Departement Beschwerde geführt werden.
+##### Art. 121 <a id="art-121"></a>
 
-### 2 Beschwerdeentscheide des zuständigen Departements unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht.
+<sup>1</sup> Zugehör von Liegenschaften sind unter den Voraussetzungen des Artikels 644 ZGB, sofern die fraglichen, an sich beweglichen Gegenstände zugleich dem Eigentümer der Liegenschaft gehören, nach Ortsgebrauch:
 
-### 3 Vorbehalten bleiben besondere Bestimmungen des Bundesrechts.
-
-#### 2.5. Sachenrecht
-
-##### 2.5.1. Bestandteile und Zugehör, herrenlose Sachen2) (Vgl. Art. 642–645 und 664 ZGB)
-
-###### Art. 120 <a id="art-120"></a>
-
-### 1 Bestandteil einer unbeweglichen Sache ist alles, was zu ihrem Bestande gehört und ohne ihre Zerstörung oder Beschädigung oder Veränderung nicht abgetrennt werden kann (Art. 642 ZGB). Nach Ortsgebrauch sind namentlich Bestandteile: a. die im Boden stehenden Mauern und Einfriedungen; b. alles, was in einem Gebäude niet- und nagelfest ist;
-
-1\) Aufgehoben und ersetzt durch EG zum BG über das bäuerliche Bodenrecht, LG
-
-### 1. Mai 1994 per 1. Juli 1994 (GS IX D/2/1)
-
-2\) Überschrift bereinigt durch LBK
-
-## III B/1/1
-
-## c. die in die Wand eingelassenen Schränke, Spiegel, Bilder; d. die in den Boden eingebauten oder mit einer Feuermauer in feste Verbindung gebrachten Öfen oder Herde; e. die mit dem Gebäude baulich verbundenen Einrichtungen wie Wasserwerke, Triebwerke, Maschinen, Aufzüge, elektrische Leitungen, Kessel, Ventilatoren, Röhrenleitungen u. dgl.
-
-### Art. 121 <a id="art-121"></a>
-
-### 1 Zugehör von Liegenschaften sind unter den Voraussetzungen des Artikels 644 ZGB, sofern die fraglichen, an sich beweglichen Gegenstände zugleich dem Eigentümer der Liegenschaft gehören, nach Ortsgebrauch: die zu einem Gebäude oder einer Einfriedung gehörenden Schlüssel a. und Leitern; b. die Türen, Fenster, Vorfenster, Fensterläden, Vorhangstangen, Rollvorhänge (Storen), Gas- und elektrische Leuchter; die mit dem Gebäude nicht fest verbundenen Öfen, namentlich Tragöc. fen und Herde; d. die Badeöfen, Badewannen, Waschherde, Waschtröge und Brunnentröge; die Ziegel, Dachplatten, Bretter, Stickel, Stützpfähle usw., die zur orde. nungsgemässen Instandhaltung der Gebäude und Liegenschaften bestimmt sind; f. abgepasster Bodenbelag (wie Linoleum u. dgl.); Fasslager, Gestelle u. dgl.; g. h. Löschgerätschaften; i. der auf dem Grundstück vorhandene und daselbst erzeugte Dünger; k. die zum Betriebe eines Gewerbes oder einer Fabrik dienenden und ihrer Konstruktion nach für das Werk berechneten Vorrichtungen, wie Spinnstühle nebst Spindeln und Spulen, mechanische Webstühle, Stickmaschinen, Mahlgänge, bewegliche Kessel und Standen u. dgl.
+- a. die zu einem Gebäude oder einer Einfriedung gehörenden Schlüssel und Leitern;
+- b. die Türen, Fenster, Vorfenster, Fensterläden, Vorhangstangen, Rollvorhänge (Storen), Gas- und elektrische Leuchter;
+- c. die mit dem Gebäude nicht fest verbundenen Öfen, namentlich Tragöfen und Herde;
+- d. die Badeöfen, Badewannen, Waschherde, Waschtröge und Brunnentröge;
+- e. die Ziegel, Dachplatten, Bretter, Stickel, Stützpfähle usw., die zur ordnungsgemässen Instandhaltung der Gebäude und Liegenschaften bestimmt sind;
+- f. abgepasster Bodenbelag (wie Linoleum u. dgl.);
+- g. Fasslager, Gestelle u. dgl.;
+- h. Löschgerätschaften;
+- i. der auf dem Grundstück vorhandene und daselbst erzeugte Dünger;
+- k. die zum Betriebe eines Gewerbes oder einer Fabrik dienenden und ihrer Konstruktion nach für das Werk berechneten Vorrichtungen, wie Spinnstühle nebst Spindeln und Spulen, mechanische Webstühle, Stickmaschinen, Mahlgänge, bewegliche Kessel und Standen u. dgl.
 
 #### 2.5.2. Nachbarrecht
 
@@ -993,1089 +726,969 @@ source_format: "pdf"
 
 ###### Art. 121a <a id="art-121a"></a>
 
-### 1 Das Eigentum an dem der Kultur nicht fähigen Lande wie Felsen, Schutthalden, Firnen und Gletschern und den daraus entspringenden Quellen steht unter Vorbehalt anderweitigen Nachweises im Sinne von Artikel 664 ZGB den Tagwen bzw. den Ortsgemeinden zu.
+<sup>1</sup> Das Eigentum an dem der Kultur nicht fähigen Lande wie Felsen, Schutthalden, Firnen und Gletschern und den daraus entspringenden Quellen steht unter Vorbehalt anderweitigen Nachweises im Sinne von Artikel 664 ZGB den Tagwen bzw. den Ortsgemeinden zu.
 
-#### Art. 122 * …… <a id="art-122"></a>
+###### Art. 122–126 … <a id="art-122"></a> <a id="art-123"></a> <a id="art-124"></a> <a id="art-125"></a> <a id="art-126"></a>
 
-## III B/1/1
+###### Art. 127 <a id="art-127"></a>
 
-### Art. 123 * …… <a id="art-123"></a>
+<sup>1</sup> Soweit die Errichtung oder Ausbesserung von Bauwerken das Betreten oder die vorübergehende Inanspruchnahme des nachbarlichen Bodens unentbehrlich macht, muss sich der Nachbar diese gegen vorherige Anzeige und vollen Ersatz des Schadens gefallen lassen.
 
-### Art. 124 * …… <a id="art-124"></a>
+###### Art. 128 … <a id="art-128"></a>
 
-### Art. 125 * …… <a id="art-125"></a>
+###### Art. 129 <a id="art-129"></a>
 
-### Art. 126 * …… <a id="art-126"></a>
+<sup>1</sup> Die frei stehende Ablagerung von Holz und andern Gegenständen und das Anbringen körperlicher Vorrichtungen bis auf eine Höhe von 2 Metern darf nur in einer Entfernung von 50 Zentimetern, und, wenn sie vor Fensteröffnungen und Gärten zu stehen kommen, nur in einer Entfernung von 90 Zentimetern vom nachbarlichen Grundeigentum stattfinden.
 
-### Art. 127 <a id="art-127"></a>
+<sup>2</sup> …
 
-### 1 Soweit die Errichtung oder Ausbesserung von Bauwerken das Betreten oder die vorübergehende Inanspruchnahme des nachbarlichen Bodens unentbehrlich macht, muss sich der Nachbar diese gegen vorherige Anzeige und vollen Ersatz des Schadens gefallen lassen.
+###### Art. 129<sup>bis</sup>–129<sup>ter</sup> … <a id="art-129bis"></a>
 
-#### Art. 128 * …… <a id="art-128"></a>
+##### 2.5.2.2. Pflanzungen (Art. 687 und 688 ZGB)
 
-#### Art. 129 <a id="art-129"></a>
+###### Art. 130 <a id="art-130"></a>
 
-### 1 Die frei stehende Ablagerung von Holz und andern Gegenständen und das Anbringen körperlicher Vorrichtungen bis auf eine Höhe von 2 Metern darf nur in einer Entfernung von 50 Zentimetern, und, wenn sie vor Fensteröffnungen und Gärten zu stehen kommen, nur in einer Entfernung von 90 Zentimetern vom nachbarlichen Grundeigentum stattfinden.
+<sup>1</sup> Vorbehältlich der Bestimmungen über Waldungen (Art. 13) darf der Eigentümer eines Grundstückes Bäume nicht näher als in einer Entfernung von 4,2 Metern von der Grenze des nachbarlichen Eigentums pflanzen und aufwachsen lassen.
 
-### 2 …… *
+<sup>2</sup> Hievon sind einzig ausgenommen niedere Gartenbäume und Gesträuche, welche jedoch auf Verlangen des Nachbars alljährlich im Herbst bis auf 4,2 Meter Höhe zurückgeschnitten werden müssen.
 
-#### Art. 129bis *…… <a id="art-129bis"></a>
+###### Art. 131 <a id="art-131"></a>
 
-#### Art. 129ter * …… <a id="art-129ter"></a>
+<sup>1</sup> Bei Wiederverjüngung oder Anpflanzung von Wald auf bisherigem Waldboden ist gegenüber Gebäuden, Gärten, Äckern und Wiesen eine Entfernung von 3 Metern von der Grenze des nachbarlichen Eigentums innezuhalten.
 
-#### 2.5.2.2. Pflanzungen (Art. 687 und 688 ZGB)
+<sup>2</sup> Bei Neuanlagen von Wald auf bisher landwirtschaftlich genutztem Boden sind gegenüber Gebäuden, Gärten, Äckern und Wiesen Pflanzabstände von 15 Metern von der Grenze des nachbarlichen Eigentums innezuhalten.
 
-##### Art. 130 <a id="art-130"></a>
+<sup>3</sup> Gegenüber andern Waldgrundstücken, Weiden und Alpen bestehen keine Beschränkungen und dürfen Waldanlagen bis an die Grenze sich erstrecken.
 
-### 1 Vorbehältlich der Bestimmungen über Waldungen (Art. 13) darf der Eigentümer eines Grundstückes Bäume nicht näher als in einer Entfernung von 4,2 Metern von der Grenze des nachbarlichen Eigentums pflanzen und aufwachsen lassen.
+<sup>4</sup> Im Bereich von öffentlichen Windschutzanlagen kann das für den Wald zuständige Departement diese Pflanzabstände angemessen verkürzen.
 
-### 2 Hievon sind einzig ausgenommen niedere Gartenbäume und Gesträuche, welche jedoch auf Verlangen des Nachbars alljährlich im Herbst bis auf 4,2 Meter Höhe zurückgeschnitten werden müssen.
+###### Art. 132 <a id="art-132"></a>
 
-## III B/1/1
+<sup>1</sup> In Bezug auf die Kantonsstrassen bleiben die Bestimmungen der Artikel 79 und 80 des Strassengesetzes[^art_132-1] vorbehalten[^art_132-2].
 
-### Art. 131 * <a id="art-131"></a>
+[^art_132-1]: GS [VII C/11/1](https://gesetze.gl.ch/data/VII-C.11.1/de)
+[^art_132-2]: Bereinigt durch LBK
 
-### 1 Bei Wiederverjüngung oder Anpflanzung von Wald auf bisherigem Waldboden ist gegenüber Gebäuden, Gärten, Äckern und Wiesen eine Entfernung von 3 Metern von der Grenze des nachbarlichen Eigentums innezuhalten.
+###### Art. 133 <a id="art-133"></a>
 
-### 2 Bei Neuanlagen von Wald auf bisher landwirtschaftlich genutztem Boden sind gegenüber Gebäuden, Gärten, Äckern und Wiesen Pflanzabstände von 
+<sup>1</sup> Das Klagerecht über zu nahes Setzen und Aufwachsenlassen von Bäumen oder Waldungen (Art. 130 und 131) verjährt mit dem Ablauf von fünf Jahren, nachdem der Baum oder die Waldung angepflanzt worden oder von selbst aufgekommen ist.
 
-### 15 Metern von der Grenze des nachbarlichen Eigentums innezuhalten.
+<sup>2</sup> Auf Pflanzungen, welche vor dem Inkrafttreten des abgeänderten Artikels 131 bestanden haben, finden die neuen Pflanzdistanzen keine Anwendung.
 
-### 3 Gegenüber andern Waldgrundstücken, Weiden und Alpen bestehen keine Beschränkungen und dürfen Waldanlagen bis an die Grenze sich erstrecken.
+###### Art. 134 <a id="art-134"></a>
 
-### 4 Im Bereich von öffentlichen Windschutzanlagen kann das für den Wald zuständige Departement diese Pflanzabstände angemessen verkürzen. *
+<sup>1</sup> Bäume oder Waldungen, welche von Alters her oder infolge Duldung des Nachbars (Art. 133) eine geringere als die gesetzliche Entfernung haben, werden zwar in ihrem Bestande geschützt, wenn sie aber abgehen oder geschlagen werden, so tritt für die Neuanpflanzung oder Wiederverjüngung die Vorschrift der Artikel 130 und 131 ein.
 
-#### Art. 132 <a id="art-132"></a>
+###### Art. 135 <a id="art-135"></a>
 
-### 1 In Bezug auf die Kantonsstrassen bleiben die Bestimmungen der Artikel 79 und 80 des Strassengesetzes1) vorbehalten2).
+<sup>1</sup> Das Übergreifen von Ästen und Wurzeln fruchttragender Bäume ist zu gestatten (vgl. Art. 688 ZGB).
 
-#### Art. 133 <a id="art-133"></a>
+<sup>2</sup> Die in ein benachbartes Grundstück hinüberragenden oder hinübergefallenen Früchte gehören dem Eigentümer des Grundstückes und des Baumes je zur Hälfte.
 
-### 1 Das Klagerecht über zu nahes Setzen und Aufwachsenlassen von Bäumen oder Waldungen (Art. 130 und 131) verjährt mit dem Ablauf von fünf Jahren, nachdem der Baum oder die Waldung angepflanzt worden oder von selbst aufgekommen ist.
+<sup>3</sup> Einzig wenn ein Fruchtbaum auf eine Strasse, ein Gewässer, eine Allmeind oder ein Saatengut einer Gemeinde hinüberragt, so gehören alle Früchte dem Eigentümer des Grundstückes, auf welchem der Baum steht.
 
-### 2 Auf Pflanzungen, welche vor dem Inkrafttreten des abgeänderten Artikels 131 bestanden haben, finden die neuen Pflanzdistanzen keine Anwendung. *
+##### 2.5.2.3. Wegrechte (Art. 694–696 ZGB)[^art_135-1]
 
-#### Art. 134 * <a id="art-134"></a>
+[^art_135-1]: Bereinigt durch LBK
 
-### 1 Bäume oder Waldungen, welche von Alters her oder infolge Duldung des Nachbars (Art. 133) eine geringere als die gesetzliche Entfernung haben, werden zwar in ihrem Bestande geschützt, wenn sie aber abgehen oder geschlagen werden, so tritt für die Neuanpflanzung oder Wiederverjüngung die Vorschrift der Artikel 130 und 131 ein.
+###### Art. 136 <a id="art-136"></a>
 
-#### Art. 135 <a id="art-135"></a>
+<sup>1</sup> Über die Pflicht zur Einräumung eines Notweges (Fuss-, Fahr- und Tränkewegrechtes) nach den Artikeln 694 und 695 ZGB entscheidet der Richter unter Beobachtung folgender Grundsätze und Bestimmungen:
 
-### 1 Das Übergreifen von Ästen und Wurzeln fruchttragender Bäume ist zu gestatten (vgl. Art. 688 ZGB).
+- a. jeder Grundeigentümer soll sich soweit als möglich seines Eigentums bedienen und auf fremden Grund und Boden nur den unschädlichsten, in der Regel den kürzesten Weg suchen;
+- b. wenn früher bestandene Wegrechte durch Rechtbote oder auf andere Weise verwirkt worden sind, so sollen so viel als möglich die alten Wege wieder benutzt werden;
+- c. wenn ein Zugang oder eine Zufahrt infolge der Teilung einer Liegenschaft verlorengegangen ist, so sind zunächst die aus dieser Teilung hervorgegangenen Grundstücke pflichtig, einander gegenseitig Steg und Weg zu geben;
+- d. der abtretungspflichtige Eigentümer hat Anspruch auf vollen Ersatz aller ihm durch die Einräumung eines Wegrechtes erwachsenden Nachteile.
 
-### 2 Die in ein benachbartes Grundstück hinüberragenden oder hinübergefallenen Früchte gehören dem Eigentümer des Grundstückes und des Baumes je zur Hälfte.
+<sup>2</sup> Sofern der Richter den beklagten Grundeigentümer zur Einräumung der verlangten Rechte anhält, so setzt er im gleichen Verfahren auch die zu leistende volle Entschädigung fest.
 
-1\) GS VII C/11/1 2) Bereinigt durch LBK
+###### Art. 137–137a … <a id="art-137"></a>
 
-## III B/1/1
+###### Art. 138 <a id="art-138"></a>
 
-### 3 Einzig wenn ein Fruchtbaum auf eine Strasse, ein Gewässer, eine Allmeind oder ein Saatengut einer Gemeinde hinüberragt, so gehören alle Früchte dem Eigentümer des Grundstückes, auf welchem der Baum steht.
+<sup>1</sup> Für Holz, welches beim Abschlag vermöge der örtlichen Lage naturgemäss, vom Stocke gerade abwärts, auf benachbarte Grundstücke fällt, besteht über diese, falls sich in der Nähe keine andern, berechtigten Holzritte befinden, ohne weiteres ein gesetzliches Reistrecht (Art. 219 dieses Gesetzes).
 
-#### 2.5.2.3. Wegrechte (Art. 694–696 ZGB)1)
+<sup>2</sup> Abweichungen von diesem Grundsatz sind nur dann anzuerkennen, wenn sie durch Urkunden bewiesen werden.
 
-##### Art. 136 <a id="art-136"></a>
+###### Art. 139 <a id="art-139"></a>
 
-### 1 Über die Pflicht zur Einräumung eines Notweges (Fuss-, Fahr- und Tränkewegrechtes) nach den Artikeln 694 und 695 ZGB entscheidet der Richter unter Beobachtung folgender Grundsätze und Bestimmungen: a. jeder Grundeigentümer soll sich soweit als möglich seines Eigentums bedienen und auf fremden Grund und Boden nur den unschädlichsten, in der Regel den kürzesten Weg suchen; b. wenn früher bestandene Wegrechte durch Rechtbote oder auf andere Weise verwirkt worden sind, so sollen so viel als möglich die alten Wege wieder benutzt werden; c. wenn ein Zugang oder eine Zufahrt infolge der Teilung einer Liegenschaft verlorengegangen ist, so sind zunächst die aus dieser Teilung hervorgegangenen Grundstücke pflichtig, einander gegenseitig Steg und Weg zu geben; d. der abtretungspflichtige Eigentümer hat Anspruch auf vollen Ersatz aller ihm durch die Einräumung eines Wegrechtes erwachsenden Nachteile.
+<sup>1</sup> Der Eigentümer einer Waldung, welche keine oder nur unzweckmässige und für das Holz schädliche Transportrechte besitzt, ist befugt, von den Eigentümern der benachbarten Grundstücke die Einräumung von Holztransportrechten, sei es mittelst Reisten, Schlittnen, sei es mittelst besonderer Vorrichtungen wie Drahtseile, Holzleitungen usw., gegen volle Entschädigung zu verlangen.
 
-### 2 Sofern der Richter den beklagten Grundeigentümer zur Einräumung der verlangten Rechte anhält, so setzt er im gleichen Verfahren auch die zu leistende volle Entschädigung fest.
+<sup>2</sup> Die Einräumung solcher Rechte kann sowohl für vorübergehenden Holztransport im einzelnen Falle als auch bleibend für alle Zukunft nachgesucht und bewilligt werden. Immerhin darf das Holzreisten nur gemäss Artikel 219 dieses Gesetzes stattfinden.
 
-#### Art. 137 * …… <a id="art-137"></a>
+<sup>3</sup> Über die Pflicht zur Einräumung der bezeichneten Rechte entscheidet die zuständige zivilgerichtliche Behörde.
 
-#### Art. 137a * …… <a id="art-137a"></a>
+<sup>4</sup> …
 
-#### Art. 138 <a id="art-138"></a>
+<sup>5</sup> Wo es sich um Einräumung bleibender Rechte handelt, kann der Waldeigentümer auf ihm zustehende Transportrechte verzichten, und es ist dies, wenn dadurch für den abtretungspflichtigen Grundeigentümer eine wesentliche Entlastung eintritt, angemessen zu berücksichtigen.
 
-### 1 Für Holz, welches beim Abschlag vermöge der örtlichen Lage naturgemäss, vom Stocke gerade abwärts, auf benachbarte Grundstücke fällt, besteht über diese, falls sich in der Nähe keine andern, berechtigten Holzritte befinden, ohne weiteres ein gesetzliches Reistrecht (Art. 219 dieses Gesetzes).
+<sup>6</sup> Bei Einräumung bleibender Rechte hat der Richter, soweit es nach den örtlichen Verhältnissen als tunlich erscheint, die Breite der den neuen Rechten dienstbaren Bodenfläche zu bestimmen und die Gesamtentschädigung, sowohl für die Einräumung der Rechte als auch für deren künftige gesetzliche Benützung, festzusetzen.
 
-### 2 Abweichungen von diesem Grundsatz sind nur dann anzuerkennen, wenn sie durch Urkunden bewiesen werden.
+<sup>7</sup> Bei bloss vorübergehenden oder nur für einzelne Fälle eingeräumten Rechten hat der Richter lediglich die Entschädigung für die Einräumung dieser Rechte zu bestimmen. Entsteht dann durch deren Ausübung für das in Anspruch genommene Grundeigentum Schaden, so ist der Waldeigentümer ersatzpflichtig; der Schaden wird im Nichteinigungsfalle durch den Richter festgesetzt.
 
-1\) Bereinigt durch LBK
+###### Art. 139a <a id="art-139a"></a>
 
-## III B/1/1
+<sup>1</sup> Den Eigentümern von Bergliegenschaften, von Wald, Weiden und Alpen, welche keine oder nur eine unzweckmässige Verbindung mit dem Talboden haben, kann der Zivilrichter das Recht gewähren, für Seilanlagen andere Grundstücke gegen volle Entschädigung in Anspruch zu nehmen.
 
-### Art. 139 <a id="art-139"></a>
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Artikels 139.
 
-### 1 Der Eigentümer einer Waldung, welche keine oder nur unzweckmässige und für das Holz schädliche Transportrechte besitzt, ist befugt, von den Eigentümern der benachbarten Grundstücke die Einräumung von Holztransportrechten, sei es mittelst Reisten, Schlittnen, sei es mittelst besonderer Vorrichtungen wie Drahtseile, Holzleitungen usw., gegen volle Entschädigung zu verlangen.
+###### Art. 140 <a id="art-140"></a>
 
-### 2 Die Einräumung solcher Rechte kann sowohl für vorübergehenden Holztransport im einzelnen Falle als auch bleibend für alle Zukunft nachgesucht und bewilligt werden. Immerhin darf das Holzreisten nur gemäss Artikel 219 dieses Gesetzes stattfinden.
+<sup>1</sup> Wenn infolge eingetretener Winterskälte oder aus ähnlichen Gründen der Eigentümer eines Grundstückes seine gewöhnliche Tränke vorübergehend nicht benutzen kann, so ist er befugt, sein Vieh auf dem unschädlichsten Wege zur Tränke zu treiben, auch wenn ihm ein besonderes Recht nicht zusteht (vgl. Art. 709 ZGB).
 
-### 3 Über die Pflicht zur Einräumung der bezeichneten Rechte entscheidet die zuständige zivilgerichtliche Behörde. *
+<sup>2</sup> Der Eigentümer desjenigen Grundstückes, über welches das Vieh getrieben wird, hat Anspruch auf billige Entschädigung, welche nötigenfalls durch den Zivilrichter endgültig festzustellen ist.
 
-### 4 …… *
+##### 2.5.2.4. Einfriedung (Art. 697 und 698 ZGB)
 
-### 5 Wo es sich um Einräumung bleibender Rechte handelt, kann der Waldeigentümer auf ihm zustehende Transportrechte verzichten, und es ist dies, wenn dadurch für den abtretungspflichtigen Grundeigentümer eine wesentliche Entlastung eintritt, angemessen zu berücksichtigen.
+###### Art. 141 <a id="art-141"></a>
 
-### 6 Bei Einräumung bleibender Rechte hat der Richter, soweit es nach den örtlichen Verhältnissen als tunlich erscheint, die Breite der den neuen Rechten dienstbaren Bodenfläche zu bestimmen und die Gesamtentschädigung, sowohl für die Einräumung der Rechte als auch für deren künftige gesetzliche Benützung, festzusetzen. *
+<sup>1</sup> Alle liegenden Gründe zu Berg und Tal sollen einander halben Fried geben. Es sind demnach alle gemeinschaftlichen Friedmauern, Friedhäge und Friedgräben, sofern nicht durch Urteil, Rechtsgeschäft oder unvordenkliche Übung etwas anderes festgestellt ist, von beiden Anstössern je zur Hälfte zu erstellen und zu unterhalten.
 
-### 7 Bei bloss vorübergehenden oder nur für einzelne Fälle eingeräumten Rechten hat der Richter lediglich die Entschädigung für die Einräumung dieser Rechte zu bestimmen. Entsteht dann durch deren Ausübung für das in Anspruch genommene Grundeigentum Schaden, so ist der Waldeigentümer ersatzpflichtig; der Schaden wird im Nichteinigungsfalle durch den Richter festgesetzt. *
+<sup>2</sup> Bei offenen Holzritten und den sog. Winterlucketen besteht die Friedpflicht jeweilen nur vom 15. März bis 11. November.
 
-#### Art. 139a * <a id="art-139a"></a>
+###### Art. 142 <a id="art-142"></a>
 
-### 1 Den Eigentümern von Bergliegenschaften, von Wald, Weiden und Alpen, welche keine oder nur eine unzweckmässige Verbindung mit dem Talboden haben, kann der Zivilrichter das Recht gewähren, für Seilanlagen andere Grundstücke gegen volle Entschädigung in Anspruch zu nehmen. *
+<sup>1</sup> Wer durch Nichterfüllung der Friedpflicht eine Schädigung des Nachbars durch sie veranlasst, ist gehalten, ihm allen daraus entstehenden Schaden zu ersetzen.
 
-### 2 Das Verfahren richtet sich nach den Bestimmungen des Artikels 139.
+###### Art. 143 <a id="art-143"></a>
 
-#### Art. 140 <a id="art-140"></a>
+<sup>1</sup> Mangels anderweitiger Verständigung hat jeder Eigentümer den ihm obliegenden Fried auf seinem Boden zu erstellen.
 
-### 1 Wenn infolge eingetretener Winterskälte oder aus ähnlichen Gründen der Eigentümer eines Grundstückes seine gewöhnliche Tränke vorübergehend nicht benutzen kann, so ist er befugt, sein Vieh auf dem unschädlichsten Wege zur Tränke zu treiben, auch wenn ihm ein besonderes Recht nicht zusteht (vgl. Art. 709 ZGB).
+<sup>2</sup> Mauern und Holzwände, die als Fried zweier Grundstücke erstellt werden, dürfen ohne beiderseitiges Einverständnis die Höhe von 1,5 Metern, Grünhäge die Höhe von 1,2 Metern nicht übersteigen. Grünhäge sollen, wenn der Anstösser es verlangt, jährlich ordentlich beschnitten werden.
 
-## III B/1/1
+###### Art. 144 <a id="art-144"></a>
 
-### 2 Der Eigentümer desjenigen Grundstückes, über welches das Vieh getrieben wird, hat Anspruch auf billige Entschädigung, welche nötigenfalls durch den Zivilrichter endgültig festzustellen ist. *
+<sup>1</sup> Häge, die Menschen oder Tiere gefährden, wie z. B. Stacheldrahthäge, sind an Strassen und Wegen verboten. Gegen nachbarliche Grundstücke sind sie nur mit Einwilligung des Nachbars gestattet.
 
-#### 2.5.2.4. Einfriedung (Art. 697 und 698 ZGB)
+###### Art. 145 <a id="art-145"></a>
 
-##### Art. 141 <a id="art-141"></a>
+<sup>1</sup> Zum Behufe des Zuschneidens der Grenzhäge und der Ausbesserung von Grenzmauern darf der Eigentümer nötigenfalls den Boden des Nachbars betreten, nachdem er diesen davon in Kenntnis gesetzt hat. Entsteht Schaden, so hat er Ersatz zu leisten.
 
-### 1 Alle liegenden Gründe zu Berg und Tal sollen einander halben Fried geben. Es sind demnach alle gemeinschaftlichen Friedmauern, Friedhäge und Friedgräben, sofern nicht durch Urteil, Rechtsgeschäft oder unvordenkliche Übung etwas anderes festgestellt ist, von beiden Anstössern je zur Hälfte zu erstellen und zu unterhalten. *
+#### 2.5.3. Recht auf Zutritt und Abwehr (Art. 699 ZGB)
 
-### 2 Bei offenen Holzritten und den sog. Winterlucketen besteht die Friedpflicht jeweilen nur vom 15. März bis 11. November.
+##### Art. 146 <a id="art-146"></a>
 
-#### Art. 142 <a id="art-142"></a>
+<sup>1</sup> …
 
-### 1 Wer durch Nichterfüllung der Friedpflicht eine Schädigung des Nachbars durch sie veranlasst, ist gehalten, ihm allen daraus entstehenden Schaden zu ersetzen.
+<sup>2</sup> Wald- und Weidegebiete, auch solche, die nicht im Eigentum einer Gemeinde oder Korporation stehen, dürfen zur Ausübung des Skisportes betreten und befahren werden.
 
-#### Art. 143 <a id="art-143"></a>
+<sup>3</sup> Wer zum Schutze der Kulturen ein Verbot erlassen will, hat sich an den Kantonsgerichtspräsidenten zu wenden, welcher das Verbot mit Bussenbestimmung feststellt und die Auskündung im Amtsblatt anordnet.[^art_146-1]
 
-### 1 Mangels anderweitiger Verständigung hat jeder Eigentümer den ihm obliegenden Fried auf seinem Boden zu erstellen.
+[^art_146-1]: Bisheriger Art. 146 Abs. 3 weggelassen durch LBK, da nach Art. 5 StPO (GS [III F/1](https://gesetze.gl.ch/data/III-F.1/de)) heute der Einzelrichter in Strafsachen zuständig ist.
 
-### 2 Mauern und Holzwände, die als Fried zweier Grundstücke erstellt werden, dürfen ohne beiderseitiges Einverständnis die Höhe von 1,5 Metern, Grünhäge die Höhe von 1,2 Metern nicht übersteigen. Grünhäge sollen, wenn der Anstösser es verlangt, jährlich ordentlich beschnitten werden.
+##### Art. 147 <a id="art-147"></a>
 
-#### Art. 144 <a id="art-144"></a>
+<sup>1</sup> Das Betreten fremden Wies- und Weidelandes sowie des Waldes ist zur Ausübung der Jagd gestattet, soweit dies ohne nennenswerte Schädigung des Grundeigentümers geschehen kann. Für entstandenen Schaden ist Ersatz zu leisten.
 
-### 1 Häge, die Menschen oder Tiere gefährden, wie z. B. Stacheldrahthäge, sind an Strassen und Wegen verboten. Gegen nachbarliche Grundstücke sind sie nur mit Einwilligung des Nachbars gestattet.
+#### 2.5.4. Enteignung[^art_147-1]
 
-#### Art. 145 <a id="art-145"></a>
-
-### 1 Zum Behufe des Zuschneidens der Grenzhäge und der Ausbesserung von Grenzmauern darf der Eigentümer nötigenfalls den Boden des Nachbars betreten, nachdem er diesen davon in Kenntnis gesetzt hat. Entsteht Schaden, so hat er Ersatz zu leisten.
-
-## III B/1/1
-
-### 2.5.3. Recht auf Zutritt und Abwehr (Art. 699 ZGB)
-
-#### Art. 146 <a id="art-146"></a>
-
-### 1 …… *
-
-### 2 Wald- und Weidegebiete, auch solche, die nicht im Eigentum einer Gemeinde oder Korporation stehen, dürfen zur Ausübung des Skisportes betreten und befahren werden. *
-
-### 3 Wer zum Schutze der Kulturen ein Verbot erlassen will, hat sich an den Kantonsgerichtspräsidenten zu wenden, welcher das Verbot mit Bussenbestimmung feststellt und die Auskündung im Amtsblatt anordnet.1) *
-
-#### Art. 147 * <a id="art-147"></a>
-
-### 1 Das Betreten fremden Wies- und Weidelandes sowie des Waldes ist zur Ausübung der Jagd gestattet, soweit dies ohne nennenswerte Schädigung des Grundeigentümers geschehen kann. Für entstandenen Schaden ist Ersatz zu leisten.
-
-#### 2.5.4. Enteignung2)
+[^art_147-1]: Die Verweisung auf Art. 702 ZGB, die in Klammern unter dem Titel «D. Enteignung» stand, wurde als unzutreffend von der LBK weggelassen.
 
 ##### Art. 148 <a id="art-148"></a>
 
-### 1 Jeder Grundeigentümer ist pflichtig, dem Kanton und den Gemeinden für nachfolgende Zwecke das erforderliche Eigentum (Boden, Gebäude und Rechte) abzutreten: a. * zur Anlage neuer oder zur Korrektion und Verbreiterung bestehender Strassen und zur Erstellung anderer dem Verkehr dienender Anlagen, sofern für diese letzteren die eidgenössische Konzession erteilt worden ist; b. zur Korrektion von Flüssen, Bächen und Runsen sowie zur Anlegung oder Verbesserung von Landungsplätzen an der Linth, am Walensee und Klöntalersee; c. zur Ausführung neuer oder zur Erweiterung schon bestehender Staats- oder öffentlichen Zwecken dienender Gemeindegebäude; d. zu den für den Strassenunterhalt erforderlichen Kiesgruben und andern Kiesbezugsstellen sowie zu Ablagerungsplätzen und der Zu- und Abfuhr; e. * zur Verlegung bestehender und zur Errichtung neuer öffentlicher Brunnen und Wasserleitungen sowie zur Errichtung von Anlagen und Schutzzonen, die im Interesse des Gewässerschutzes geboten sind; f. zur Anlage neuer oder zur Erweiterung bestehender Friedhöfe;
+<sup>1</sup> Jeder Grundeigentümer ist pflichtig, dem Kanton und den Gemeinden für nachfolgende Zwecke das erforderliche Eigentum (Boden, Gebäude und Rechte) abzutreten:
 
-1\) Bisheriger Art. 146 Abs. 3 weggelassen durch LBK, da nach Art. 5 StPO (GS III F/1)
+- a. zur Anlage neuer oder zur Korrektion und Verbreiterung bestehender Strassen und zur Erstellung anderer dem Verkehr dienender Anlagen, sofern für diese letzteren die eidgenössische Konzession erteilt worden ist;
+- b. zur Korrektion von Flüssen, Bächen und Runsen sowie zur Anlegung oder Verbesserung von Landungsplätzen an der Linth, am Walensee und Klöntalersee;
+- c. zur Ausführung neuer oder zur Erweiterung schon bestehender Staats- oder öffentlichen Zwecken dienender Gemeindegebäude;
+- d. zu den für den Strassenunterhalt erforderlichen Kiesgruben und andern Kiesbezugsstellen sowie zu Ablagerungsplätzen und der Zu- und Abfuhr;
+- e. zur Verlegung bestehender und zur Errichtung neuer öffentlicher Brunnen und Wasserleitungen sowie zur Errichtung von Anlagen und Schutzzonen, die im Interesse des Gewässerschutzes geboten sind;
+- f. zur Anlage neuer oder zur Erweiterung bestehender Friedhöfe;
+- g. zur Sicherung gegen Feuer- und Wasserschaden;
+- h. zur Anlage neuer oder zur Erweiterung bestehender Turnplätze für den Schulbetrieb;
+- i. zur Erstellung und zum Betrieb von Luftseilbahnen und Skiliften sowie zur Sicherung von Skipisten, Skiabfahrten und Ski-Übungsgelände vor Überbauung;
+- k. für Massnahmen im Interesse des Natur- und Heimatschutzes.[^art_148-1]
 
-## heute der Einzelrichter in Strafsachen zuständig ist.
+[^art_148-1]: Die Aufzählung ist nicht abschliessend. Weitere Enteignungsbestimmungen befinden sich z.B. im Baugesetz und im Strassenverkehrsgesetz sowie in weiteren Gesetzen.
 
-2\) Die Verweisung auf Art. 702 ZGB, die in Klammern unter dem Titel «D. Enteignung»
+##### Art. 149 <a id="art-149"></a>
 
-## stand, wurde als unzutreffend von der LBK weggelassen.
+<sup>1</sup> Über die Zulässigkeit der Enteignung oder das Vorliegen eines enteignungsähnlichen Tatbestandes (materielle Enteignung) entscheidet der Regierungsrat unter Vorbehalt der Beschwerde an das Verwaltungsgericht.
 
-## III B/1/1
+<sup>2</sup> Dabei kann er, je nach der Beschaffenheit des Falles, die öffentliche Auflage der Pläne, Bauvorschriften usw. anordnen und durch Auskündung im Amtsblatt Verwirkungsfristen für Geltendmachung der Einsprache gegen die Enteignung festsetzen.
 
-## g. zur Sicherung gegen Feuer- und Wasserschaden; h. * zur Anlage neuer oder zur Erweiterung bestehender Turnplätze für den Schulbetrieb; i. * zur Erstellung und zum Betrieb von Luftseilbahnen und Skiliften sowie zur Sicherung von Skipisten, Skiabfahrten und Ski-Übungsgelände vor Überbauung; k. * für Massnahmen im Interesse des Natur- und Heimatschutzes.1)
+##### Art. 150 <a id="art-150"></a>
 
-### Art. 149 <a id="art-149"></a>
+<sup>1</sup> Die Landsgemeinde kann auch Gesellschaften oder Privaten, welche ein im öffentlichen Interesse liegendes Werk ausführen wollen, die Befugnis einräumen, die Abtretung des hiefür erforderlichen Eigentums zu verlangen.
 
-### 1 Über die Zulässigkeit der Enteignung oder das Vorliegen eines enteignungsähnlichen Tatbestandes (materielle Enteignung) entscheidet der Regierungsrat unter Vorbehalt der Beschwerde an das Verwaltungsgericht. *
+<sup>2</sup> Für die Enteignung im Sinne der Artikel 163 und 180 sowie anderweitiger Spezialbestimmungen dieses Gesetzes regeln sich die Befugnisse nach den dort enthaltenen nähern Vorschriften.
 
-### 2 Dabei kann er, je nach der Beschaffenheit des Falles, die öffentliche Auflage der Pläne, Bauvorschriften usw. anordnen und durch Auskündung im Amtsblatt Verwirkungsfristen für Geltendmachung der Einsprache gegen die Enteignung festsetzen. *
+<sup>3</sup> Vorbehalten bleibt das Enteignungsrecht des Bundes.[^art_150-1]
 
-#### Art. 150 <a id="art-150"></a>
+[^art_150-1]: Bereinigt durch die LBK
 
-### 1 Die Landsgemeinde kann auch Gesellschaften oder Privaten, welche ein im öffentlichen Interesse liegendes Werk ausführen wollen, die Befugnis einräumen, die Abtretung des hiefür erforderlichen Eigentums zu verlangen.
+##### Art. 151 <a id="art-151"></a>
 
-### 2 Für die Enteignung im Sinne der Artikel 163 und 180 sowie anderweitiger Spezialbestimmungen dieses Gesetzes regeln sich die Befugnisse nach den dort enthaltenen nähern Vorschriften.
+<sup>1</sup> Der Abtretungspflichtige hat Anspruch auf volle Entschädigung für das abzutretende Eigentum und für alle Nachteile, die infolge der Enteignung an dem ihm verbleibenden Eigentum entstehen, wobei die Unfreiwilligkeit der Abtretung angemessen zu würdigen ist.
 
-### 3 Vorbehalten bleibt das Enteignungsrecht des Bundes.2)
+##### Art. 152 <a id="art-152"></a>
 
-#### Art. 151 <a id="art-151"></a>
+<sup>1</sup> Wenn von einem Eigentum ein solcher Teil abgetreten werden muss, ohne welchen der Rest nicht mehr seiner Bestimmung gemäss benutzbar ist, so kann der Abtretungspflichtige die Enteignung des ganzen Eigentums verlangen.
 
-### 1 Der Abtretungspflichtige hat Anspruch auf volle Entschädigung für das abzutretende Eigentum und für alle Nachteile, die infolge der Enteignung an dem ihm verbleibenden Eigentum entstehen, wobei die Unfreiwilligkeit der Abtretung angemessen zu würdigen ist.
+##### Art. 153 <a id="art-153"></a>
 
-#### Art. 152 <a id="art-152"></a>
+<sup>1</sup> Anspruch auf volle Entschädigung besteht auch für solches Eigentum, dessen Enteignung zwar nicht verlangt wird, das aber infolge des neuen Unternehmens nicht mehr in bisheriger Weise benutzt werden kann oder sonst in irgendeiner Art benachteiligt wird.
 
-### 1 Wenn von einem Eigentum ein solcher Teil abgetreten werden muss, ohne welchen der Rest nicht mehr seiner Bestimmung gemäss benutzbar ist, so kann der Abtretungspflichtige die Enteignung des ganzen Eigentums verlangen.
+##### Art. 154 <a id="art-154"></a>
 
-1\) Die Aufzählung ist nicht abschliessend. Weitere Enteignungsbestimmungen befin-
+<sup>1</sup> Bei der Ausmittlung der Entschädigung sind diejenigen Vorteile voll in Abrechnung zu bringen, die für den Abtretungspflichtigen eine Befreiung von besondern Lasten in sich schliessen, die ihm bisher obgelegen haben.
 
-## den sich z.B. im Baugesetz und im Strassenverkehrsgesetz sowie in weiteren Gesetzen.
+<sup>2</sup> Auch solche Vorteile sind angemessen zu berücksichtigen, die infolge der Enteignung und des auszuführenden Werkes sich für das Eigentum des Abtretungspflichtigen ergeben.
 
-2\) Bereinigt durch die LBK
+##### Art. 155 <a id="art-155"></a>
 
-## III B/1/1
+<sup>1</sup> Bei der Enteignung von Wasserkräften kann auf Verlangen des Abtretungspflichtigen die Entschädigung ganz oder teilweise durch Zuweisung von elektrischer Kraft geleistet werden.
 
-### Art. 153 <a id="art-153"></a>
+##### Art. 156 <a id="art-156"></a>
 
-### 1 Anspruch auf volle Entschädigung besteht auch für solches Eigentum, dessen Enteignung zwar nicht verlangt wird, das aber infolge des neuen Unternehmens nicht mehr in bisheriger Weise benutzt werden kann oder sonst in irgendeiner Art benachteiligt wird.
+<sup>1</sup> Die im Falle der Enteignung zu leistende volle Entschädigung wird, wenn eine gütliche Verständigung nicht erzielt werden kann, durch die Landesschatzungskommission festgesetzt.
 
-#### Art. 154 <a id="art-154"></a>
+##### Art. 157 <a id="art-157"></a>
 
-### 1 Bei der Ausmittlung der Entschädigung sind diejenigen Vorteile voll in Abrechnung zu bringen, die für den Abtretungspflichtigen eine Befreiung von besondern Lasten in sich schliessen, die ihm bisher obgelegen haben.
+<sup>1</sup> In dringlichen Fällen ist der Enteigner berechtigt, die Abtretung sofort nach dem Entscheid der Landesschatzungskommission zu verlangen, sofern der Schätzungsentscheid über den Gegenstand der Enteignung genügenden Aufschluss erteilt oder die Entschädigung auch nach dem Übergang des Eigentums an den Enteigner sich mit Sicherheit feststellen lässt.
 
-### 2 Auch solche Vorteile sind angemessen zu berücksichtigen, die infolge der Enteignung und des auszuführenden Werkes sich für das Eigentum des Abtretungspflichtigen ergeben.
+<sup>2</sup> Ein solches Begehren ist bei der ersten Schätzungsverhandlung zu stellen und wird von der Landesschatzungskommission endgültig entschieden. Auf Begehren des Abtretungspflichtigen hat der Enteigner eine von der Landesschatzungskommission erster Instanz zu bestimmende Sicherheit zu leisten.
 
-#### Art. 155 <a id="art-155"></a>
+##### Art. 158 <a id="art-158"></a>
 
-### 1 Bei der Enteignung von Wasserkräften kann auf Verlangen des Abtretungspflichtigen die Entschädigung ganz oder teilweise durch Zuweisung von elektrischer Kraft geleistet werden.
+<sup>1</sup> Dem Enteigner steht das Recht zu, innert einer von der Landesschatzungskommission in jedem einzelnen Falle zu bestimmenden Frist von seinem Begehren abzustehen.
 
-#### Art. 156 * <a id="art-156"></a>
-
-### 1 Die im Falle der Enteignung zu leistende volle Entschädigung wird, wenn eine gütliche Verständigung nicht erzielt werden kann, durch die Landesschatzungskommission festgesetzt.
-
-#### Art. 157 <a id="art-157"></a>
-
-### 1 In dringlichen Fällen ist der Enteigner berechtigt, die Abtretung sofort nach dem Entscheid der Landesschatzungskommission zu verlangen, sofern der Schätzungsentscheid über den Gegenstand der Enteignung genügenden Aufschluss erteilt oder die Entschädigung auch nach dem Übergang des Eigentums an den Enteigner sich mit Sicherheit feststellen lässt. *
-
-### 2 Ein solches Begehren ist bei der ersten Schätzungsverhandlung zu stellen und wird von der Landesschatzungskommission endgültig entschieden. Auf Begehren des Abtretungspflichtigen hat der Enteigner eine von der Landesschatzungskommission erster Instanz zu bestimmende Sicherheit zu leisten. *
-
-#### Art. 158 <a id="art-158"></a>
-
-### 1 Dem Enteigner steht das Recht zu, innert einer von der Landesschatzungskommission in jedem einzelnen Falle zu bestimmenden Frist von seinem Begehren abzustehen.
-
-## III B/1/1
-
-### 2 Die im Falle eines solchen Rücktrittes vom Enteigner an den Abtretungspflichtigen zu leistende Kostenvergütung wird gleichzeitig bei Bestimmung der Rücktrittsfrist von der Landesschatzungskommission festgesetzt.
+<sup>2</sup> Die im Falle eines solchen Rücktrittes vom Enteigner an den Abtretungspflichtigen zu leistende Kostenvergütung wird gleichzeitig bei Bestimmung der Rücktrittsfrist von der Landesschatzungskommission festgesetzt.
 
 #### 2.5.5. Heimatschutz (Art. 702 ZGB)
 
-##### Art. 159 * …… <a id="art-159"></a>
+##### Art. 159–160 … <a id="art-159"></a> <a id="art-160"></a>
 
-## bis *……
+#### 2.5.6. Bodenverbesserungen (Art. 703 ZGB)
 
-### Art. 159 <a id="art-159-2"></a>
+##### Art. 161 <a id="art-161"></a>
 
-### Art. 160 * …… <a id="art-160"></a>
+<sup>1</sup> Wenn Bodenverbesserungen, wie sie in Artikel 703 ZGB bezeichnet sind, angestrebt werden und eine gütliche Einigung nicht erfolgt, haben die Gesuchsteller dem Regierungsrat Plan und Kostenberechnung einzureichen, die über den Umfang und die Durchführung des Unternehmens sowie über das einzubeziehende Grundeigentum Aufschluss geben.
 
-### 2.5.6. Bodenverbesserungen (Art. 703 ZGB)
+<sup>2</sup> Der Regierungsrat legt diese Akten in der Regierungskanzlei auf und erlässt, soweit es durch die Verhältnisse geboten erscheint, im Amtsblatt eine Aufforderung zur Anmeldung der Einsprachen gegen das Unternehmen selbst und die Beteiligungspflicht. Die Frist für die bezeichnete Anmeldung beträgt 30 Tage. Spätere Einsprachen werden nicht mehr berücksichtigt.
 
-#### Art. 161 <a id="art-161"></a>
+<sup>3</sup> Falls eine Auskündung im Amtsblatt nicht stattfindet, sind die Beteiligten schriftlich aufzufordern.
 
-### 1 Wenn Bodenverbesserungen, wie sie in Artikel 703 ZGB bezeichnet sind, angestrebt werden und eine gütliche Einigung nicht erfolgt, haben die Gesuchsteller dem Regierungsrat Plan und Kostenberechnung einzureichen, die über den Umfang und die Durchführung des Unternehmens sowie über das einzubeziehende Grundeigentum Aufschluss geben.
+##### Art. 162 <a id="art-162"></a>
 
-### 2 Der Regierungsrat legt diese Akten in der Regierungskanzlei auf und erlässt, soweit es durch die Verhältnisse geboten erscheint, im Amtsblatt eine Aufforderung zur Anmeldung der Einsprachen gegen das Unternehmen selbst und die Beteiligungspflicht. Die Frist für die bezeichnete Anmeldung beträgt 30 Tage. Spätere Einsprachen werden nicht mehr berücksichtigt. *
+<sup>1</sup> Der Regierungsrat erledigt die eingelangten Einsprachen und verweist sie, soweit sie privatrechtlicher Natur sind, an den Richter, unter Ansetzung einer angemessenen Verwirkungsfrist für den Fall der Unterlassung der Klage.
 
-### 3 Falls eine Auskündung im Amtsblatt nicht stattfindet, sind die Beteiligten schriftlich aufzufordern.
+<sup>2</sup> Nach Erledigung der Einsprachen entscheidet der Regierungsrat über die Genehmigung des Unternehmens und über die Beitrittspflicht.
 
-#### Art. 162 <a id="art-162"></a>
+<sup>3</sup> Die Genehmigung ist auszusprechen, wenn die Bedingungen zu einer zweckmässigen Ausführung vorliegen und die Kosten des Unternehmens mit seinem Nutzen im Einklange stehen.
 
-### 1 Der Regierungsrat erledigt die eingelangten Einsprachen und verweist sie, soweit sie privatrechtlicher Natur sind, an den Richter, unter Ansetzung einer angemessenen Verwirkungsfrist für den Fall der Unterlassung der Klage. *
+<sup>4</sup> Unter diesen Voraussetzungen können auch Unternehmen genehmigt werden, wenn ihnen weniger als die Mehrheit der beteiligten Grundeigentümer zugestimmt hat oder wenn den Zustimmenden weniger als die Hälfte des beteiligten Bodens gehört (Art. 703 Abs. 3 ZGB).
 
-### 2 Nach Erledigung der Einsprachen entscheidet der Regierungsrat über die Genehmigung des Unternehmens und über die Beitrittspflicht. *
+##### Art. 163 <a id="art-163"></a>
 
-### 3 Die Genehmigung ist auszusprechen, wenn die Bedingungen zu einer zweckmässigen Ausführung vorliegen und die Kosten des Unternehmens mit seinem Nutzen im Einklange stehen.
+<sup>1</sup> Erscheint es notwendig, so ordnet der Regierungsrat die Bildung einer Korporation an, welcher sämtliche beteiligten Grundeigentümer beizutreten haben.
 
-### 4 Unter diesen Voraussetzungen können auch Unternehmen genehmigt werden, wenn ihnen weniger als die Mehrheit der beteiligten Grundeigentümer zugestimmt hat oder wenn den Zustimmenden weniger als die Hälfte des beteiligten Bodens gehört (Art. 703 Abs. 3 ZGB). *
+<sup>2</sup> Bei der Korporationsbildung ernennt der Regierungsrat einen vorläufigen Vorstand von mindestens drei Mitgliedern. Dieser hat binnen zwei Monaten der Korporationsversammlung einen Statutenentwurf vorzulegen, bei dessen Beratung die Mehrheit der erschienenen Mitglieder entscheidet.
 
-## III B/1/1
+<sup>3</sup> Die Genehmigung der Statuten ist Sache des Regierungsrates.
 
-### Art. 163 <a id="art-163"></a>
+<sup>4</sup> Der Regierungsrat ist ferner befugt, alle für das Unternehmen nötigen Enteignungsrechte zu bewilligen. Die Entschädigungen werden durch die Landesschatzungskommission festgesetzt.
 
-### 1 Erscheint es notwendig, so ordnet der Regierungsrat die Bildung einer Korporation an, welcher sämtliche beteiligten Grundeigentümer beizutreten haben.
+<sup>5</sup> Die Verteilung der Kosten erfolgt nach der Grösse des Nutzens, welcher der pflichtigen Liegenschaft aus dem Unternehmen entsteht, und dem Werte der Liegenschaft sowie unter Berücksichtigung einer allfällig dauernden Mehrbelastung gegenüber dem bisherigen Zustand.
 
-### 2 Bei der Korporationsbildung ernennt der Regierungsrat einen vorläufigen Vorstand von mindestens drei Mitgliedern. Dieser hat binnen zwei Monaten der Korporationsversammlung einen Statutenentwurf vorzulegen, bei dessen Beratung die Mehrheit der erschienenen Mitglieder entscheidet.
+##### Art. 164 <a id="art-164"></a>
 
-### 3 Die Genehmigung der Statuten ist Sache des Regierungsrates.
+<sup>1</sup> Alle Streitigkeiten, die sich aus dem Unternehmen unter den Beteiligten ergeben, werden auf dem Verwaltungswege in erster Instanz durch das für den betreffenden Fachbereich zuständige Departement entschieden. Der Rechtsschutz gegen die Departementsentscheide richtet sich nach dem Verwaltungsrechtspflegegesetz.
 
-### 4 Der Regierungsrat ist ferner befugt, alle für das Unternehmen nötigen Enteignungsrechte zu bewilligen. Die Entschädigungen werden durch die Landesschatzungskommission festgesetzt.
+<sup>2</sup> Über die Verpflichtungen aus dem Unternehmen der Mitglieder von Korporationen gemäss Artikel 163 entscheidet das zuständige Korporationsorgan durch Verfügung. Diese Verfügungen können nach Massgabe des Verwaltungsrechtspflegegesetzes beim für den betreffenden Fachbereich zuständigen Departement angefochten werden. Die Beschwerdenentscheide des Departements unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht.
 
-### 5 Die Verteilung der Kosten erfolgt nach der Grösse des Nutzens, welcher der pflichtigen Liegenschaft aus dem Unternehmen entsteht, und dem Werte der Liegenschaft sowie unter Berücksichtigung einer allfällig dauernden Mehrbelastung gegenüber dem bisherigen Zustand.
+##### Art. 165 <a id="art-165"></a>
 
-#### Art. 164 * <a id="art-164"></a>
-
-### 1 Alle Streitigkeiten, die sich aus dem Unternehmen unter den Beteiligten ergeben, werden auf dem Verwaltungswege in erster Instanz durch das für den betreffenden Fachbereich zuständige Departement entschieden. Der Rechtsschutz gegen die Departementsentscheide richtet sich nach dem Verwaltungsrechtspflegegesetz.
-
-### 2 Über die Verpflichtungen aus dem Unternehmen der Mitglieder von Korporationen gemäss Artikel 163 entscheidet das zuständige Korporationsorgan durch Verfügung. Diese Verfügungen können nach Massgabe des Verwaltungsrechtspflegegesetzes beim für den betreffenden Fachbereich zuständigen Departement angefochten werden. Die Beschwerdenentscheide des Departements unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht.
-
-#### Art. 165 <a id="art-165"></a>
-
-### 1 Die weitergehenden Bestimmungen dieses Gesetzes über die obligatorische Bildung von Fluss-, Bach- und Runsenkorporationen (Art. 182, 200, 201 und 202) werden vorbehalten.
+<sup>1</sup> Die weitergehenden Bestimmungen dieses Gesetzes über die obligatorische Bildung von Fluss-, Bach- und Runsenkorporationen (Art. 182, 200, 201 und 202) werden vorbehalten.
 
 #### 2.5.7. Wasserrechte
 
-##### Art. 166 * <a id="art-166"></a>
+##### Art. 166 <a id="art-166"></a>
 
-### 1 Die Oberaufsicht über die Gewässer, einschliesslich das Grundwasser, steht, vorbehältlich den Bestimmungen des Bundes, dem Kanton zu.
+<sup>1</sup> Die Oberaufsicht über die Gewässer, einschliesslich das Grundwasser, steht, vorbehältlich den Bestimmungen des Bundes, dem Kanton zu.
 
-## III B/1/1
+##### Art. 167 <a id="art-167"></a>
 
-### Art. 167 * <a id="art-167"></a>
+<sup>1</sup> Die ganze oder teilweise Ableitung des Abflusses einer Quelle oder von Grundwasser bedarf der Bewilligung des für den Gewässerschutz zuständigen Departements:
 
-### 1 Die ganze oder teilweise Ableitung des Abflusses einer Quelle oder von Grundwasser bedarf der Bewilligung des für den Gewässerschutz zuständigen Departements: a. wenn und soweit das Wasser für den landwirtschaftlichen, häuslichen oder gewerblichen Bedarf der Einwohner einer Ortschaft, eines Dorfes oder einer Hofsiedlung oder einer Gruppe von Anliegern bisher benutzt wurde und notwendig ist; b. wenn das Wasser für die Erhaltung der Fruchtbarkeit eines Grundstückkomplexes unentbehrlich ist; c. wenn der Wasserstand oder Wasserlauf eines Baches oder Flusses in erheblicher Weise nachteilig beeinflusst würde; d. wenn die Ableitung über die Kantonsgrenze erfolgen soll.
+- a. wenn und soweit das Wasser für den landwirtschaftlichen, häuslichen oder gewerblichen Bedarf der Einwohner einer Ortschaft, eines Dorfes oder einer Hofsiedlung oder einer Gruppe von Anliegern bisher benutzt wurde und notwendig ist;
+- b. wenn das Wasser für die Erhaltung der Fruchtbarkeit eines Grundstückkomplexes unentbehrlich ist;
+- c. wenn der Wasserstand oder Wasserlauf eines Baches oder Flusses in erheblicher Weise nachteilig beeinflusst würde;
+- d. wenn die Ableitung über die Kantonsgrenze erfolgen soll.
 
-### 2 Die Bewilligung kann an sichernde Bedingungen geknüpft werden; die Energie- und Gewässerschutzgesetzgebung1) bleiben vorbehalten. *
+<sup>2</sup> Die Bewilligung kann an sichernde Bedingungen geknüpft werden; die Energie- und Gewässerschutzgesetzgebung[^art_167-1] bleiben vorbehalten.
 
-#### Art. 168 <a id="art-168"></a>
+[^art_167-1]: GS [VII E](https://gesetze.gl.ch/data/VII-E/de); [VIII B/2](https://gesetze.gl.ch/data/VIII-B.2/de)
 
-### 1 Die aufgrund der bestehenden Gesetze wohlerworbenen Wasserrechte bleiben auch in Zukunft gewährleistet.
+##### Art. 168 <a id="art-168"></a>
 
-#### Art. 169 <a id="art-169"></a>
+<sup>1</sup> Die aufgrund der bestehenden Gesetze wohlerworbenen Wasserrechte bleiben auch in Zukunft gewährleistet.
 
-### 1 Das Wasser der Quellen, die auf einem Grundstück entspringen, und Bäche, die dasselbe durchfliessen, werden, solange das Wasser auf dem Grundstück verbleibt, als zu demselben gehörig angesehen (vgl. Art. 704 Abs. 1 ZGB).
+##### Art. 169 <a id="art-169"></a>
 
-#### Art. 169a * …… <a id="art-169a"></a>
+<sup>1</sup> Das Wasser der Quellen, die auf einem Grundstück entspringen, und Bäche, die dasselbe durchfliessen, werden, solange das Wasser auf dem Grundstück verbleibt, als zu demselben gehörig angesehen (vgl. Art. 704 Abs. 1 ZGB).
 
-#### Art. 170 * <a id="art-170"></a>
+##### Art. 169a … <a id="art-169a"></a>
 
-### 1 Bei Flüssen und Bächen, die an ihren beiden Ufern die Liegenschaften verschiedener Eigentümer bespülen, ist jeder Ufereigentümer berechtigt, für gewerbliche Zwecke die vorhandene Wasserkraft zur Hälfte zu benützen, sofern nicht wohlerworbene Rechte eine andere Verteilung begründen. Ein Ufereigentümer kann über das ihm von Gesetzes wegen zustehende Wasserrecht als selbstständiges Recht verfügen.
+##### Art. 170 <a id="art-170"></a>
 
-### 2 Solange und soweit indessen die jedem Ufereigentümer zustehende Hälfte des Wassers weder von ihm selbst noch aufgrund einer Verfügung von Dritten genutzt wird, ist weder dieser Ufereigentümer noch ein Dritterwerber befugt, den jenseitigen Ufereigentümer an der Nutzung daran zu hindern.
+<sup>1</sup> Bei Flüssen und Bächen, die an ihren beiden Ufern die Liegenschaften verschiedener Eigentümer bespülen, ist jeder Ufereigentümer berechtigt, für gewerbliche Zwecke die vorhandene Wasserkraft zur Hälfte zu benützen, sofern nicht wohlerworbene Rechte eine andere Verteilung begründen. Ein Ufereigentümer kann über das ihm von Gesetzes wegen zustehende Wasserrecht als selbstständiges Recht verfügen.
 
-1\) GS VII E; VIII B/2
+<sup>2</sup> Solange und soweit indessen die jedem Ufereigentümer zustehende Hälfte des Wassers weder von ihm selbst noch aufgrund einer Verfügung von Dritten genutzt wird, ist weder dieser Ufereigentümer noch ein Dritterwerber befugt, den jenseitigen Ufereigentümer an der Nutzung daran zu hindern.
 
-## III B/1/1
+<sup>3</sup> Der solchenfalls begünstigte gegenüberliegende Ufereigentümer ist verpflichtet, zwecks Sicherung der Rechte des ihm das Wasser überlassenden Ufereigentümers oder des Dritterwerbers, diesem auf Verlangen einen Revers auszustellen.
 
-### 3 Der solchenfalls begünstigte gegenüberliegende Ufereigentümer ist verpflichtet, zwecks Sicherung der Rechte des ihm das Wasser überlassenden Ufereigentümers oder des Dritterwerbers, diesem auf Verlangen einen Revers auszustellen.
+##### Art. 171 <a id="art-171"></a>
 
-#### Art. 171 <a id="art-171"></a>
+<sup>1</sup> Gegen die Errichtung eines neuen Wasserwerkes kann von den Eigentümern älterer Wasserwerke und von den Eigentümern von Wasserrechten an dem nämlichen Gewässer Einsprache erhoben werden, wenn sie durch jenes an der bisherigen Benutzung des Wassers verhindert oder ihre Rechte in erheblichem Masse benachteiligt würden.
 
-### 1 Gegen die Errichtung eines neuen Wasserwerkes kann von den Eigentümern älterer Wasserwerke und von den Eigentümern von Wasserrechten an dem nämlichen Gewässer Einsprache erhoben werden, wenn sie durch jenes an der bisherigen Benutzung des Wassers verhindert oder ihre Rechte in erheblichem Masse benachteiligt würden.
+<sup>2</sup> Es ist hiebei vor allem der Grundsatz festzuhalten, dass zum Schaden vorhandener Etablissemente das Wasser oberhalb nicht abgeleitet oder zurückbehalten und unterhalb nicht durch neue Vorrichtungen gestaut werden darf. Auch sind die älteren Wasserwerke bei ihren hergebrachten Befugnissen zu schützen, ohne Rücksicht darauf, ob letztere für das betriebene Gewerbe als unumgänglich nötig erscheinen.
 
-### 2 Es ist hiebei vor allem der Grundsatz festzuhalten, dass zum Schaden vorhandener Etablissemente das Wasser oberhalb nicht abgeleitet oder zurückbehalten und unterhalb nicht durch neue Vorrichtungen gestaut werden darf. Auch sind die älteren Wasserwerke bei ihren hergebrachten Befugnissen zu schützen, ohne Rücksicht darauf, ob letztere für das betriebene Gewerbe als unumgänglich nötig erscheinen.
+##### Art. 172 <a id="art-172"></a>
 
-#### Art. 172 <a id="art-172"></a>
+<sup>1</sup> Der Eigentümer eines oberhalb an einem Flusse oder Bache liegenden Grundstückes ist zur Einsprache berechtigt, wenn dasselbe von einem unterhalb errichteten Wasserwerke durch Rückschwellung gefährdet wird.
 
-### 1 Der Eigentümer eines oberhalb an einem Flusse oder Bache liegenden Grundstückes ist zur Einsprache berechtigt, wenn dasselbe von einem unterhalb errichteten Wasserwerke durch Rückschwellung gefährdet wird.
+<sup>2</sup> Ebenso ist der Eigentümer eines unterhalb liegenden Grundstückes befugt, Einsprache zu erheben, wenn er von einem oberhalb errichteten Wasserwerk, sonstigen wasserbaulichen Einrichtungen oder irgendwelchen Vorkehrungen durch Entzug oder Zuleitung oder Verunreinigung des Wassers, eingeschlossen das Grundwasser, in seinen Wassernutzungsrechten oder an seinem Grundeigentum geschädigt wird.
 
-### 2 Ebenso ist der Eigentümer eines unterhalb liegenden Grundstückes befugt, Einsprache zu erheben, wenn er von einem oberhalb errichteten Wasserwerk, sonstigen wasserbaulichen Einrichtungen oder irgendwelchen Vorkehrungen durch Entzug oder Zuleitung oder Verunreinigung des Wassers, eingeschlossen das Grundwasser, in seinen Wassernutzungsrechten oder an seinem Grundeigentum geschädigt wird. *
+##### Art. 173 <a id="art-173"></a>
 
-#### Art. 173 * <a id="art-173"></a>
+<sup>1</sup> Bei der Beurteilung von Streitigkeiten, die sich aus der Erhebung des Einspruches gemäss den Artikeln 171 und 172 ergeben, ist der Richter ermächtigt, durch Anordnung näherer Ausscheidung und Feststellung bestimmter Schranken die beiderseitigen rechtlichen Interessen miteinander auszugleichen.
 
-### 1 Bei der Beurteilung von Streitigkeiten, die sich aus der Erhebung des Einspruches gemäss den Artikeln 171 und 172 ergeben, ist der Richter ermächtigt, durch Anordnung näherer Ausscheidung und Feststellung bestimmter Schranken die beiderseitigen rechtlichen Interessen miteinander auszugleichen.
+##### Art. 174 <a id="art-174"></a>
 
-#### Art. 174 <a id="art-174"></a>
+<sup>1</sup> Der Regierungsrat ist ermächtigt, die nötigen Anordnungen dafür zu treffen, dass das Wasser nicht widerrechtlich zurückgehalten wird.
 
-### 1 Der Regierungsrat ist ermächtigt, die nötigen Anordnungen dafür zu treffen, dass das Wasser nicht widerrechtlich zurückgehalten wird.
+##### Art. 175–176a … <a id="art-175"></a>
 
-#### Art. 175 * …… <a id="art-175"></a>
+##### Art. 177 <a id="art-177"></a>
 
-## III B/1/1
+<sup>1</sup> Ausser der in Artikel 711 ZGB ausgesprochenen Pflicht zur Abtretung von Quellen, Brunnen oder Bächen, die dem Eigentümer von keinem oder im Verhältnis zu ihrer Verwertbarkeit von ganz geringem Nutzen sind, und ausser dem Recht auf Durchleitung aus Nachbarrecht, gemäss Artikel 691 ZGB, können auf dem Wege der Enteignung gegen volle Entschädigung für im öffentlichen Wohl liegende Unternehmungen erworben werden:
 
-### Art. 176 * …… <a id="art-176"></a>
+- a. Wasserkräfte und Wasserwerke nebst baulichen Anlagen sowie das für die Nutzbarmachung oder Übertragung der Kraft an einen andern Ort erforderliche Grundeigentum und andere Rechte;
+- b. Grundeigentum und andere Rechte für weitere Anlagen zur Gewinnung, Übertragung und Verteilung von Energie;
+- c. Wasser für Speisung vorhandener oder zu errichtender öffentlicher Brunnen, Wasserversorgungs- und damit verbundener Wasserwerkanlagen von Gemeinden und Brunnenkorporationen sowie das Recht der Zu- und Ableitung.
 
-### Art. 176a * …… <a id="art-176a"></a>
+<sup>2</sup> Das für die Gebäude und die Bewerbung einer Liegenschaft unentbehrliche Trink- und Brauchwasser für Menschen und Vieh ist von der Abtretungspflicht ausgeschlossen und den Berechtigten von Amtes wegen vorzubehalten. Das Wasserquantum wird durch den Regierungsrat bestimmt.
 
-### Art. 177 <a id="art-177"></a>
+<sup>3</sup> Der Entscheid über Streitigkeiten privatrechtlicher Natur bleibt Sache der zuständigen Gerichte.
 
-### 1 Ausser der in Artikel 711 ZGB ausgesprochenen Pflicht zur Abtretung von Quellen, Brunnen oder Bächen, die dem Eigentümer von keinem oder im Verhältnis zu ihrer Verwertbarkeit von ganz geringem Nutzen sind, und ausser dem Recht auf Durchleitung aus Nachbarrecht, gemäss Artikel 691 ZGB, können auf dem Wege der Enteignung gegen volle Entschädigung für im öffentlichen Wohl liegende Unternehmungen erworben werden: * Wasserkräfte und Wasserwerke nebst baulichen Anlagen sowie das a. für die Nutzbarmachung oder Übertragung der Kraft an einen andern Ort erforderliche Grundeigentum und andere Rechte; b. Grundeigentum und andere Rechte für weitere Anlagen zur Gewinnung, Übertragung und Verteilung von Energie; c. Wasser für Speisung vorhandener oder zu errichtender öffentlicher Brunnen, Wasserversorgungs- und damit verbundener Wasserwerkanlagen von Gemeinden und Brunnenkorporationen sowie das Recht der Zu- und Ableitung.
+##### Art. 178 <a id="art-178"></a>
 
-### 2 Das für die Gebäude und die Bewerbung einer Liegenschaft unentbehrliche Trink- und Brauchwasser für Menschen und Vieh ist von der Abtretungspflicht ausgeschlossen und den Berechtigten von Amtes wegen vorzubehalten. Das Wasserquantum wird durch den Regierungsrat bestimmt.
+<sup>1</sup> Die Befugnis, die in Artikel 177 Buchstabe bezeichnete Enteignung zu verlangen, die dadurch erworbenen Rechte zu benützen oder weiter zu begeben, steht zunächst dem Kanton zu.
 
-### 3 Der Entscheid über Streitigkeiten privatrechtlicher Natur bleibt Sache der zuständigen Gerichte.
+<sup>2</sup> Will der Kanton von seinem Vorrecht keinen Gebrauch machen, so können die Gemeinden, und wenn auch die Gemeinden darauf verzichten, Gesellschaften und Private die Enteignung nachsuchen.
 
-#### Art. 178 <a id="art-178"></a>
+<sup>3</sup> Bei der Entscheidung über verschiedene einander entgegenstehende Enteignungsgesuche von Privaten und Gesellschaften ist denjenigen, welche den öffentlichen Interessen mehr entsprechen, der Vorzug zu geben.
 
-### 1 Die Befugnis, die in Artikel 177 Buchstabe bezeichnete Enteignung zu verlangen, die dadurch erworbenen Rechte zu benützen oder weiter zu begeben, steht zunächst dem Kanton zu.
+##### Art. 179 <a id="art-179"></a>
 
-### 2 Will der Kanton von seinem Vorrecht keinen Gebrauch machen, so können die Gemeinden, und wenn auch die Gemeinden darauf verzichten, Gesellschaften und Private die Enteignung nachsuchen.
+<sup>1</sup> Die Entscheidung, ob der Kanton von der Enteignung (Art. 177 Bst. a) für sich Gebrauch machen will oder nicht, fällt in die Kompetenz der Landsgemeinde.[^art_179-1]
 
-### 3 Bei der Entscheidung über verschiedene einander entgegenstehende Enteignungsgesuche von Privaten und Gesellschaften ist denjenigen, welche den öffentlichen Interessen mehr entsprechen, der Vorzug zu geben.
+[^art_179-1]: Vgl. dazu LG vom 5. Mai 1918 über Verwertung von Wasserkräften im Kanton Glarus (GS [VII B/531/1](https://gesetze.gl.ch/data/VII-B.531.1/de)).
 
-## III B/1/1
+##### Art. 180 <a id="art-180"></a>
 
-### Art. 179 1) <a id="art-179"></a>
+<sup>1</sup> Über die Zulässigkeit der Enteignung zugunsten von Gemeinden, Gesellschaften, Korporationen oder Privaten entscheidet der Regierungsrat unter Vorbehalt der Beschwerde an das Verwaltungsgericht.
 
-### 1 Die Entscheidung, ob der Kanton von der Enteignung (Art. 177 Bst. a) für sich Gebrauch machen will oder nicht, fällt in die Kompetenz der Landsgemeinde.
+<sup>2</sup> Zum Zwecke der Anmeldung der Einsprachen gegen die Enteignung und der Rechtsansprüche auf Entschädigung hat vor dem Entscheid die öffentliche Plan- und Projektauflage, verbunden mit einer Aufforderung im Amtsblatt, stattzufinden.
 
-#### Art. 180 * <a id="art-180"></a>
+##### Art. 181 <a id="art-181"></a>
 
-### 1 Über die Zulässigkeit der Enteignung zugunsten von Gemeinden, Gesellschaften, Korporationen oder Privaten entscheidet der Regierungsrat unter Vorbehalt der Beschwerde an das Verwaltungsgericht.
+<sup>1</sup> Der Regierungsrat teilt die bei ihm nach Artikel 180 Absatz 2 gemachten Anmeldungen dem Enteigner mit, und dieser hat, sofern er den einen oder andern Rechtsanspruch bestreiten will, solchen zur gerichtlichen Austragung zu bringen.
 
-### 2 Zum Zwecke der Anmeldung der Einsprachen gegen die Enteignung und der Rechtsansprüche auf Entschädigung hat vor dem Entscheid die öffentliche Plan- und Projektauflage, verbunden mit einer Aufforderung im Amtsblatt, stattzufinden.
+<sup>2</sup> Bestehen keine rechtlichen Differenzen oder sind solche gerichtlich ausgetragen, so entscheidet der Regierungsrat über die Zulässigkeit der Enteignung.
 
-#### Art. 181 <a id="art-181"></a>
+<sup>3</sup> Werden bloss Entschädigungsansprüche geltend gemacht oder sind die gegen die Enteignung gemachten Einsprachen und die sonstigen streitigen Rechtsansprüche erledigt, so hat der Enteigner die Entschädigungen durch die Landesschatzungskommission feststellen zu lassen. Für die Ermittlung der Entschädigung sind die Artikel 151-158 dieses Gesetzes massgebend.
 
-### 1 Der Regierungsrat teilt die bei ihm nach Artikel 180 Absatz 2 gemachten Anmeldungen dem Enteigner mit, und dieser hat, sofern er den einen oder andern Rechtsanspruch bestreiten will, solchen zur gerichtlichen Austragung zu bringen.
+##### Art. 182 <a id="art-182"></a>
 
-### 2 Bestehen keine rechtlichen Differenzen oder sind solche gerichtlich ausgetragen, so entscheidet der Regierungsrat über die Zulässigkeit der Enteignung.
+<sup>1</sup> Wenn die Anlage von Wassersammlern oder die Erstellung anderer Einrichtungen zur Ausnützung von Wasserkräften mehreren Eigentümern von Wasserwerken einen erheblichen Vorteil gewährt, so kann der Regierungsrat, unter Vorbehalt des Beschwerderechts an das Verwaltungsgericht, auf Antrag von Beteiligten die Bildung von Korporationen anordnen.
 
-### 3 Werden bloss Entschädigungsansprüche geltend gemacht oder sind die gegen die Enteignung gemachten Einsprachen und die sonstigen streitigen Rechtsansprüche erledigt, so hat der Enteigner die Entschädigungen durch die Landesschatzungskommission feststellen zu lassen. Für die Ermittlung der Entschädigung sind die Artikel 151-158 dieses Gesetzes massgebend. *
+<sup>2</sup> Zur Teilnahme an einer solchen Korporation dürfen Eigentümer von bestehenden Wasserwerken auch gegen ihren Willen angehalten werden, sofern und in dem Masse, als ihnen wirkliche Vorteile daraus erwachsen. Die Leistung wird in dem Zeitpunkte fällig, in welchem die vermehrte Wasserkraft von dem Eigentümer benützt wird. Die gleiche Verpflichtung tritt auch für nachträglich errichtete Wasserwerke ein.
 
-#### Art. 182 <a id="art-182"></a>
+<sup>3</sup> Anstände oder Streitigkeiten über die Verpflichtung zur Beteiligung sowie über die Notwendigkeit von Einrichtungen und deren Beschaffenheit und Benützung entscheidet der Regierungsrat aufgrund des Gutachtens von Sachverständigen.
 
-### 1 Wenn die Anlage von Wassersammlern oder die Erstellung anderer Einrichtungen zur Ausnützung von Wasserkräften mehreren Eigentümern von Wasserwerken einen erheblichen Vorteil gewährt, so kann der Regierungsrat, unter Vorbehalt des Beschwerderechts an das Verwaltungsgericht, auf Antrag von Beteiligten die Bildung von Korporationen anordnen. *
+<sup>4</sup> Ebenso ist die Genehmigung der Statuten solcher Korporationen Sache des Regierungsrates.
 
-### 2 Zur Teilnahme an einer solchen Korporation dürfen Eigentümer von bestehenden Wasserwerken auch gegen ihren Willen angehalten werden, sofern und in dem Masse, als ihnen wirkliche Vorteile daraus erwachsen. Die Leistung wird in dem Zeitpunkte fällig, in welchem die vermehrte Wasserkraft von dem Eigentümer benützt wird. Die gleiche Verpflichtung tritt auch für nachträglich errichtete Wasserwerke ein.
+<sup>5</sup> Anstände oder Streitigkeiten über den Umfang der Beteiligung unter den Korporationsmitgliedern sowie über die Auslegung der Statuten entscheidet der Richter.
 
-1\) Vgl. dazu LG vom 5. Mai 1918 über Verwertung von Wasserkräften im Kanton Gla-
+##### Art. 183 <a id="art-183"></a>
 
-## rus (GS VII B/531/1).
+<sup>1</sup> Unterbrechungen im Betriebe von Wasserwerken durch die Ausführung von Bauten im öffentlichen Interesse berechtigen nur dann zu Entschädigungsforderungen, wenn den betreffenden Wasserwerksbesitzern dadurch erheblicher Schaden erwächst.
 
-## III B/1/1
+<sup>2</sup> Streitigkeiten darüber entscheidet der Richter.
 
-### 3 Anstände oder Streitigkeiten über die Verpflichtung zur Beteiligung sowie über die Notwendigkeit von Einrichtungen und deren Beschaffenheit und Benützung entscheidet der Regierungsrat aufgrund des Gutachtens von Sachverständigen.
+##### Art. 184 <a id="art-184"></a>
 
-### 4 Ebenso ist die Genehmigung der Statuten solcher Korporationen Sache des Regierungsrates.
+<sup>1</sup> Wird durch die Korrektion eines Gewässers die Kraft bestehender Wasserwerke erheblich vermehrt und diese Kraftvermehrung von ihnen benützt, so sind die Eigentümer der Wasserwerke pflichtig, einen verhältnismässigen Beitrag an die Kosten der Korrektion und des Unterhaltes zu leisten.
 
-### 5 Anstände oder Streitigkeiten über den Umfang der Beteiligung unter den Korporationsmitgliedern sowie über die Auslegung der Statuten entscheidet der Richter.
+<sup>2</sup> Anstände über den Grundsatz und über die Höhe dieses Beitrages entscheidet der Richter unter Zuzug von Sachverständigen.
 
-#### Art. 183 <a id="art-183"></a>
+##### Art. 185 <a id="art-185"></a>
 
-### 1 Unterbrechungen im Betriebe von Wasserwerken durch die Ausführung von Bauten im öffentlichen Interesse berechtigen nur dann zu Entschädigungsforderungen, wenn den betreffenden Wasserwerksbesitzern dadurch erheblicher Schaden erwächst.
+<sup>1</sup> Den Gemeinden und Brunnenkorporationen bleibt im Interesse ihrer Löschanstalten das Recht vorbehalten, das zu gewerblichen Zwecken dienende Wasser zur Speisung von Hydranten oder andern Löscheinrichtungen unentgeltlich in Anspruch zu nehmen sowie speziell auch Löscheinrichtungen mit Wasserwerken, Kanälen, Wassersammlern, Leitungen u. dgl. zweckentsprechend in Verbindung zu setzen und bei Brandfällen und amtlich angeordneten Proben zu benützen.
 
-### 2 Streitigkeiten darüber entscheidet der Richter.
+##### Art. 186 <a id="art-186"></a>
 
-#### Art. 184 <a id="art-184"></a>
+<sup>1</sup> Der Regierungsrat ist ermächtigt, einen vollständigen Kataster sämtlicher Wasserwerke anfertigen zu lassen.
 
-### 1 Wird durch die Korrektion eines Gewässers die Kraft bestehender Wasserwerke erheblich vermehrt und diese Kraftvermehrung von ihnen benützt, so sind die Eigentümer der Wasserwerke pflichtig, einen verhältnismässigen Beitrag an die Kosten der Korrektion und des Unterhaltes zu leisten.
+<sup>2</sup> Darin sollen die Fixpunkte für die Schwellberechtigung (Wassermarken), die Beschreibung der Schwellvorrichtungen und der Motoren sowie alle andern Bestimmungen, welche zur Kontrolle der Wasserwerke dienen, aufgenommen werden.
 
-### 2 Anstände über den Grundsatz und über die Höhe dieses Beitrages entscheidet der Richter unter Zuzug von Sachverständigen.
+##### Art. 187 <a id="art-187"></a>
 
-#### Art. 185 <a id="art-185"></a>
+<sup>1</sup> Einrichtungen, welche erstellt worden sind, ohne dass die Vorschriften dieses Gesetzes erfüllt wurden, müssen auf Verlangen des Regierungsrates beseitigt werden.
 
-### 1 Den Gemeinden und Brunnenkorporationen bleibt im Interesse ihrer Löschanstalten das Recht vorbehalten, das zu gewerblichen Zwecken dienende Wasser zur Speisung von Hydranten oder andern Löscheinrichtungen unentgeltlich in Anspruch zu nehmen sowie speziell auch Löscheinrichtungen mit Wasserwerken, Kanälen, Wassersammlern, Leitungen u. dgl. zweckentsprechend in Verbindung zu setzen und bei Brandfällen und amtlich angeordneten Proben zu benützen.
+<sup>2</sup> Überdies haftet der betreffende Eigentümer für allen daraus entstehenden Schaden.
 
-#### Art. 186 <a id="art-186"></a>
+##### Art. 188 <a id="art-188"></a>
 
-### 1 Der Regierungsrat ist ermächtigt, einen vollständigen Kataster sämtlicher Wasserwerke anfertigen zu lassen.
-
-### 2 Darin sollen die Fixpunkte für die Schwellberechtigung (Wassermarken), die Beschreibung der Schwellvorrichtungen und der Motoren sowie alle andern Bestimmungen, welche zur Kontrolle der Wasserwerke dienen, aufgenommen werden.
-
-## III B/1/1
-
-### Art. 187 <a id="art-187"></a>
-
-### 1 Einrichtungen, welche erstellt worden sind, ohne dass die Vorschriften dieses Gesetzes erfüllt wurden, müssen auf Verlangen des Regierungsrates beseitigt werden.
-
-### 2 Überdies haftet der betreffende Eigentümer für allen daraus entstehenden Schaden.
-
-#### Art. 188 * <a id="art-188"></a>
-
-### 1 Die Nichtbeachtung oder Übertretung der Artikel 174, 175 und 187 dieses Gesetzes werden mit Busse bestraft.
+<sup>1</sup> Die Nichtbeachtung oder Übertretung der Artikel 174, 175 und 187 dieses Gesetzes werden mit Busse bestraft.
 
 #### 2.5.8. Wuhrpflicht und Offenhaltung der Wasserläufe
 
-##### Art. 189 * <a id="art-189"></a>
+##### Art. 189 <a id="art-189"></a>
 
-### 1 Die Wuhrpflicht und der Schutz der Ufer an Flüssen, Bächen und Runsen liegt auf dem Grundeigentum, und zwar, wenn nicht durch Rechtsgeschäft oder Spruch zuständiger Behörden etwas anderes festgesetzt ist, zunächst auf denjenigen Liegenschaften und Bauwerken, welche unmittelbar an jene Gewässer anstossen. *
+<sup>1</sup> Die Wuhrpflicht und der Schutz der Ufer an Flüssen, Bächen und Runsen liegt auf dem Grundeigentum, und zwar, wenn nicht durch Rechtsgeschäft oder Spruch zuständiger Behörden etwas anderes festgesetzt ist, zunächst auf denjenigen Liegenschaften und Bauwerken, welche unmittelbar an jene Gewässer anstossen.
 
-### 2 In zweiter Linie werden, wenn eine billige Lastenverteilung dies erfordert, die Eigentümer von Liegenschaften und Bauwerken herangezogen, welche durch die zu erstellenden Schutzbauten vor Beschädigungen bewahrt werden sollen.
+<sup>2</sup> In zweiter Linie werden, wenn eine billige Lastenverteilung dies erfordert, die Eigentümer von Liegenschaften und Bauwerken herangezogen, welche durch die zu erstellenden Schutzbauten vor Beschädigungen bewahrt werden sollen.
 
-#### Art. 190 <a id="art-190"></a>
+##### Art. 190 <a id="art-190"></a>
 
-### 1 Geben infolge von Überschwemmungen oder aus andern Gründen Korporationen oder Private das Eigentumsrecht an ihren wuhrpflichtigen Liegenschaften auf, so geht es mit der Wuhrpflicht auf diejenigen Tagwen oder Gemeinden über, in deren Huben die Liegenschaft gelegen ist. Der Tagwen oder die Gemeinde ist daher berechtigt, zum Voraus gegen bedeutende Entwertung einer solchen wuhrpflichtigen Liegenschaft, z.B. durch Holzschläge, Einsprache zu erheben.
+<sup>1</sup> Geben infolge von Überschwemmungen oder aus andern Gründen Korporationen oder Private das Eigentumsrecht an ihren wuhrpflichtigen Liegenschaften auf, so geht es mit der Wuhrpflicht auf diejenigen Tagwen oder Gemeinden über, in deren Huben die Liegenschaft gelegen ist. Der Tagwen oder die Gemeinde ist daher berechtigt, zum Voraus gegen bedeutende Entwertung einer solchen wuhrpflichtigen Liegenschaft, z.B. durch Holzschläge, Einsprache zu erheben.
 
-#### Art. 191 <a id="art-191"></a>
+##### Art. 191 <a id="art-191"></a>
 
-### 1 Wenn Landstrassen an Flüsse, Bäche oder Runsen zu liegen kommen, so kann deshalb der Kanton nicht für Wuhrpflichten in Anspruch genommen werden, sondern diese lasten fortwährend auf denjenigen Liegenschaften, denen sie früher oblagen.
+<sup>1</sup> Wenn Landstrassen an Flüsse, Bäche oder Runsen zu liegen kommen, so kann deshalb der Kanton nicht für Wuhrpflichten in Anspruch genommen werden, sondern diese lasten fortwährend auf denjenigen Liegenschaften, denen sie früher oblagen.
 
-## III B/1/1
+##### Art. 192 <a id="art-192"></a>
 
-### Art. 192 <a id="art-192"></a>
+<sup>1</sup> So lange die Korrektion der Linth nach dem genehmigten Linthplane oder die Korrektion eines andern Gewässers nach einem genehmigten Plane innert den Grenzen des von dem Flusse bisher beherrschten Gebietes ausgeführt werden kann, wird keine Entschädigung geleistet, sondern es geht das allfällig ausser die Wuhrlinie fallende Land mit Rechten und Beschwerden an die links- und rechtsseitigen Anstösser über.
 
-### 1 So lange die Korrektion der Linth nach dem genehmigten Linthplane oder die Korrektion eines andern Gewässers nach einem genehmigten Plane innert den Grenzen des von dem Flusse bisher beherrschten Gebietes ausgeführt werden kann, wird keine Entschädigung geleistet, sondern es geht das allfällig ausser die Wuhrlinie fallende Land mit Rechten und Beschwerden an die links- und rechtsseitigen Anstösser über.
+<sup>2</sup> Muss dagegen das bisherige Flussbett verlassen und von beiden Seiten oder auch nur von der einen Seite nutzbringender Boden zum Zwecke der Durchführung der Korrektion abgetreten werden, so hat der Kanton den oder die Anstösser, welche urbarisierten Boden verlieren, in angemessener Weise zu entschädigen.
 
-### 2 Muss dagegen das bisherige Flussbett verlassen und von beiden Seiten oder auch nur von der einen Seite nutzbringender Boden zum Zwecke der Durchführung der Korrektion abgetreten werden, so hat der Kanton den oder die Anstösser, welche urbarisierten Boden verlieren, in angemessener Weise zu entschädigen.
+<sup>3</sup> Sind noch in gutem baulichem Zustande befindliche alte Wuhre abzubrechen und zu ersetzen, so ist hiefür gleichfalls eine angemessene Entschädigung zu leisten.
 
-### 3 Sind noch in gutem baulichem Zustande befindliche alte Wuhre abzubrechen und zu ersetzen, so ist hiefür gleichfalls eine angemessene Entschädigung zu leisten.
+<sup>4</sup> In allen diesen Fällen sind die Vorteile, welche dem einen oder beiden Anstössern durch die Flusskorrektion erwachsen, in billige Berücksichtigung zu ziehen.
 
-### 4 In allen diesen Fällen sind die Vorteile, welche dem einen oder beiden Anstössern durch die Flusskorrektion erwachsen, in billige Berücksichtigung zu ziehen.
+<sup>5</sup> Die Entschädigung wird in Würdigung aller im Spezialfalle zu berücksichtigenden Verhältnisse durch die Landesschatzungskommission festgesetzt.
 
-### 5 Die Entschädigung wird in Würdigung aller im Spezialfalle zu berücksichtigenden Verhältnisse durch die Landesschatzungskommission festgesetzt. *
+##### Art. 193 <a id="art-193"></a>
 
-#### Art. 193 <a id="art-193"></a>
+<sup>1</sup> Wo der Uferschutz in Niederholz, Erlen, Weiden usw. besteht oder dadurch verstärkt ist, darf die Nutzung nur allmählich stattfinden, so dass stets genügender Nachwuchs bleibt.
 
-### 1 Wo der Uferschutz in Niederholz, Erlen, Weiden usw. besteht oder dadurch verstärkt ist, darf die Nutzung nur allmählich stattfinden, so dass stets genügender Nachwuchs bleibt.
+##### Art. 194 <a id="art-194"></a>
 
-#### Art. 194 <a id="art-194"></a>
+<sup>1</sup> Wo das Bedürfnis vorliegt, sind von den Wuhrpflichtigen genügende, für die allgemeine Sicherheit Gewähr bietende Wuhrungen zu erstellen und zu unterhalten.
 
-### 1 Wo das Bedürfnis vorliegt, sind von den Wuhrpflichtigen genügende, für die allgemeine Sicherheit Gewähr bietende Wuhrungen zu erstellen und zu unterhalten.
+<sup>2</sup> An der Linth sind die Wuhrungen bei Neubauten und Umbauten nach dem genehmigten Linthplan zu erstellen.
 
-### 2 An der Linth sind die Wuhrungen bei Neubauten und Umbauten nach dem genehmigten Linthplan zu erstellen.
+<sup>3</sup> [^art_194-1]
 
-3 1)
+<sup>4–5</sup> …
 
-### 4 …… *
+[^art_194-1]: Abs. 3 von der LBK weggelassen (vgl. Memorial 1951 S. 61 Kommentar zu §§ 194<sup>bis</sup>,199, 212 und dazu den Text von Art. 194<sup>bis</sup>).
 
-### 5 …… *
+##### Art. 194a <a id="art-194a"></a>
 
-#### Art. 194a * <a id="art-194a"></a>
+<sup>1</sup> Wuhrpflichtige Anstösser, Tagwen oder Gemeinden sowie Korporationen sind, wenn sie neue Wuhre anbringen oder bestehende umbauen wollen, verpflichtet, dies beim zuständigen Departement anzumelden.
 
-### 1 Wuhrpflichtige Anstösser, Tagwen oder Gemeinden sowie Korporationen sind, wenn sie neue Wuhre anbringen oder bestehende umbauen wollen, verpflichtet, dies beim zuständigen Departement anzumelden.
+<sup>2</sup> Der für die Ausführung des Bauvorhabens erforderliche Plan bedarf der Genehmigung durch das zuständige Departement.
 
-1\) Abs. 3 von der LBK weggelassen (vgl. Memorial 1951 S. 61 Kommentar zu §§ 194-
+<sup>3</sup> Abweichungen vom genehmigten Plan sind nur mit Zustimmung des zuständigen Departements zulässig.
 
-## bis,199, 212 und dazu den Text von Art. 194bis).
+##### Art. 195 <a id="art-195"></a>
 
-## III B/1/1
+<sup>1</sup> Erscheinen bereits bestehende Vorrichtungen gefährdend für die allgemeine Sicherheit des oberhalb, daneben oder unterhalb liegenden Landes, so ist das zuständige Departement ermächtigt, verbindliche Weisungen über deren Beseitigung oder über die Anbringung sichernder Vorkehrungen zu erteilen, immerhin in dem Sinne, dass dadurch die Benützung der Wasserkräfte in bisher berechtigtem Umfange nicht geschmälert werden soll.
 
-### 2 Der für die Ausführung des Bauvorhabens erforderliche Plan bedarf der Genehmigung durch das zuständige Departement.
+##### Art. 196 <a id="art-196"></a>
 
-### 3 Abweichungen vom genehmigten Plan sind nur mit Zustimmung des zuständigen Departements zulässig.
+<sup>1</sup> Die Reinigung der Fluss-, Bach- und Runsbetten von Material jeder Art, das den Abfluss des Wassers hemmt, liegt den beidseitigen Anstössern sowie den Eigentümern der durch allfällige Überschwemmungen zunächst bedrohten Liegenschaften und Bauwerken ob.
 
-#### Art. 195 * <a id="art-195"></a>
+<sup>2</sup> Zur Reinigung oder zur Leistung eines verhältnismässigen Beitrages an die Kosten sind auch die Eigentümer von Wasserwerken verpflichtet, deren Einrichtungen ganz oder teilweise die Ursache der Ablagerung von Material im Flussbett bilden.
 
-### 1 Erscheinen bereits bestehende Vorrichtungen gefährdend für die allgemeine Sicherheit des oberhalb, daneben oder unterhalb liegenden Landes, so ist das zuständige Departement ermächtigt, verbindliche Weisungen über deren Beseitigung oder über die Anbringung sichernder Vorkehrungen zu erteilen, immerhin in dem Sinne, dass dadurch die Benützung der Wasserkräfte in bisher berechtigtem Umfange nicht geschmälert werden soll.
+<sup>3</sup> Über Anstände entscheidet die zuständige kantonale Verwaltungsbehörde.
 
-#### Art. 196 <a id="art-196"></a>
+##### Art. 197 <a id="art-197"></a>
 
-### 1 Die Reinigung der Fluss-, Bach- und Runsbetten von Material jeder Art, das den Abfluss des Wassers hemmt, liegt den beidseitigen Anstössern so- wie den Eigentümern der durch allfällige Überschwemmungen zunächst bedrohten Liegenschaften und Bauwerken ob. *
+<sup>1</sup> Die Flinsen, Erdrutschungen, Runsen, Wild- und Waldbäche, welche allgemeinen Schaden und Nachteil drohen, sollen, soweit die Öffentlichkeit es gestattet und die hiefür erforderlichen Mittel es möglich machen, verbaut, auf zweckentsprechende Weise sichergestellt und die Runstel offen gehalten werden.
 
-### 2 Zur Reinigung oder zur Leistung eines verhältnismässigen Beitrages an die Kosten sind auch die Eigentümer von Wasserwerken verpflichtet, deren Einrichtungen ganz oder teilweise die Ursache der Ablagerung von Material im Flussbett bilden.
+##### Art. 198 <a id="art-198"></a>
 
-### 3 Über Anstände entscheidet die zuständige kantonale Verwaltungsbehörde. *
+<sup>1</sup> Die Pflicht zu der in Artikel 197 ausgesprochenen Verbauung und Sicherstellung liegt:
 
-#### Art. 197 <a id="art-197"></a>
+- a. auf den Gemeinden oder Tagwen, in deren Huben solche Flinsen, Erdrutschungen, Wild- und Waldbäche ihren Ursprung und Verlauf haben;
+- b. auf den Besitzern derjenigen Liegenschaften und Bauwerken, welche von den Flinsen, Erdrutschungen usw. direkt begrenzt oder indirekt gefährdet sind.
 
-### 1 Die Flinsen, Erdrutschungen, Runsen, Wild- und Waldbäche, welche allgemeinen Schaden und Nachteil drohen, sollen, soweit die Öffentlichkeit es gestattet und die hiefür erforderlichen Mittel es möglich machen, verbaut, auf zweckentsprechende Weise sichergestellt und die Runstel offen gehalten werden.
+##### Art. 199 <a id="art-199"></a>
 
-#### Art. 198 <a id="art-198"></a>
+<sup>1</sup> Grössere Verbauungen und alle Wuhren, für die eine planmässige Anlage erforderlich erscheint, müssen nach dem vom zuständigen Departement genehmigten Plan ausgeführt werden (Art. 194a Abs. 2 und 3).
 
-### 1 Die Pflicht zu der in Artikel 197 ausgesprochenen Verbauung und Sicherstellung liegt: a. auf den Gemeinden oder Tagwen, in deren Huben solche Flinsen, Erdrutschungen, Wild- und Waldbäche ihren Ursprung und Verlauf haben; b. * auf den Besitzern derjenigen Liegenschaften und Bauwerken, welche von den Flinsen, Erdrutschungen usw. direkt begrenzt oder indirekt gefährdet sind.
+<sup>2</sup> Blosse Ergänzungsarbeiten, Ausbesserungen und Ausräumungen von Fluss-, Bach- und Runsbetten stehen unter der Aufsicht der zuständigen kantonalen Verwaltungsbehörde, soweit diese Arbeiten das Mass des gewöhnlichen Unterhalts überschreiten oder dafür ein Kantonsbeitrag beansprucht wird.
 
-## III B/1/1
+##### Art. 200 <a id="art-200"></a>
 
-### Art. 199 * <a id="art-199"></a>
+<sup>1</sup> Wenn die nach den Artikeln 189, 196 und 197 erforderlichen Wuhrungen, Verbauungen und Ausräumungen der Wasserläufe nicht ohne weiteres von den Verpflichteten oder von den Gemeinden ausgeführt werden und wenn das öffentliche Interesse es erheischt, oder wo es der Natur der Sache nach wünschbar erscheint, haben alle Verpflichteten eine Korporation zu bilden.
 
-### 1 Grössere Verbauungen und alle Wuhren, für die eine planmässige Anlage erforderlich erscheint, müssen nach dem vom zuständigen Departement genehmigten Plan ausgeführt werden (Art. 194a Abs. 2 und 3).
+<sup>2</sup> Die Beteiligungspflicht richtet sich nach der Grösse und nach dem Werte der Liegenschaften und Bauwerke sowie nach der ihnen voraussichtlich drohenden Gefahr, wobei ähnliche, bereits auf einzelnen Grundstücken haftende Lasten oder Dienstbarkeiten angemessen zu berücksichtigen sind.
 
-### 2 Blosse Ergänzungsarbeiten, Ausbesserungen und Ausräumungen von Fluss-, Bach- und Runsbetten stehen unter der Aufsicht der zuständigen kantonalen Verwaltungsbehörde, soweit diese Arbeiten das Mass des gewöhnlichen Unterhalts überschreiten oder dafür ein Kantonsbeitrag beansprucht wird.
+##### Art. 201 <a id="art-201"></a>
 
-#### Art. 200 <a id="art-200"></a>
+<sup>1</sup> Der grundsätzliche Entscheid über die Korporationsbildung steht dem Regierungsrat unter Vorbehalt des Beschwerderechts an das Verwaltungsgericht zu.
 
-### 1 Wenn die nach den Artikeln 189, 196 und 197 erforderlichen Wuhrungen, Verbauungen und Ausräumungen der Wasserläufe nicht ohne weiteres von den Verpflichteten oder von den Gemeinden ausgeführt werden und wenn das öffentliche Interesse es erheischt, oder wo es der Natur der Sache nach wünschbar erscheint, haben alle Verpflichteten eine Korporation zu bilden.
+<sup>2</sup> Die Beteiligungspflicht der Gemeinden oder Tagwen, ohne Rücksicht auf deren Grundbesitz, gemäss Artikel 198 Buchstabe a dieses Gesetzes, findet keine Anwendung auf Linth, Sernf und Löntsch.
 
-### 2 Die Beteiligungspflicht richtet sich nach der Grösse und nach dem Werte der Liegenschaften und Bauwerke sowie nach der ihnen voraussichtlich drohenden Gefahr, wobei ähnliche, bereits auf einzelnen Grundstücken haftende Lasten oder Dienstbarkeiten angemessen zu berücksichtigen sind. *
+##### Art. 202 <a id="art-202"></a>
 
-#### Art. 201 * <a id="art-201"></a>
+<sup>1</sup> Die nähere Ausmittlung des Umfanges der Beteiligung ist Sache des zuständigen Korporationsorgans. Es teilt sie den Betroffenen unter Ansetzung einer Einsprachefrist von 30 Tagen mit.
 
-### 1 Der grundsätzliche Entscheid über die Korporationsbildung steht dem Regierungsrat unter Vorbehalt des Beschwerderechts an das Verwaltungsgericht zu. *
+<sup>2</sup> Wird Einsprache erhoben, so führt das zuständige Korporationsorgan eine Einspracheverhandlung durch, an welcher eine Vertretung des Gemeinderates zum Zwecke der Vermittlung teilnimmt. Kommt keine Einigung zustande, fällt das zuständige Korporationsorgan den Einspracheentscheid.
 
-### 2 Die Beteiligungspflicht der Gemeinden oder Tagwen, ohne Rücksicht auf deren Grundbesitz, gemäss Artikel 198 Buchstabe a dieses Gesetzes, findet keine Anwendung auf Linth, Sernf und Löntsch.
+<sup>3</sup> Der Rechtsschutz gegen Einspracheentscheide richtet sich nach Artikel 204.
 
-#### Art. 202 * <a id="art-202"></a>
+##### Art. 203 <a id="art-203"></a>
 
-### 1 Die nähere Ausmittlung des Umfanges der Beteiligung ist Sache des zuständigen Korporationsorgans. Es teilt sie den Betroffenen unter Ansetzung einer Einsprachefrist von 30 Tagen mit.
+<sup>1</sup> An die Kosten der in den Artikeln 189, 196 und 197 dieses Gesetzes geforderten Sicherungsarbeiten, sofern sie das Mass des gewöhnlichen Unterhaltes erheblich übersteigen, kann die gemäss dem Finanzhaushaltgesetz[^art_203-1] zuständige Behörde einen den Verhältnissen entsprechenden Beitrag leisten.
 
-### 2 Wird Einsprache erhoben, so führt das zuständige Korporationsorgan eine Einspracheverhandlung durch, an welcher eine Vertretung des Gemeinderates zum Zwecke der Vermittlung teilnimmt. Kommt keine Einigung zustande, fällt das zuständige Korporationsorgan den Einspracheentscheid.
+[^art_203-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
 
-### 3 Der Rechtsschutz gegen Einspracheentscheide richtet sich nach Artikel 204.
+##### Art. 204 <a id="art-204"></a>
 
-## III B/1/1
+<sup>1</sup> Über die Verpflichtungen der Mitglieder von Korporationen gemäss Artikel 200 entscheidet das zuständige Korporationsorgan durch Verfügung. Diese Verfügungen können nach Massgabe des Verwaltungsrechtspflegegesetzes beim zuständigen Departement angefochten werden. Die Beschwerdeentscheide des Departements unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht.
 
-### Art. 203 * <a id="art-203"></a>
+##### Art. 205 <a id="art-205"></a>
 
-### 1 An die Kosten der in den Artikeln 189, 196 und 197 dieses Gesetzes geforderten Sicherungsarbeiten, sofern sie das Mass des gewöhnlichen Unterhaltes erheblich übersteigen, kann die gemäss dem Finanzhaushaltgesetz1) zuständige Behörde einen den Verhältnissen entsprechenden Beitrag leisten.
+<sup>1</sup> In Fällen, in denen die Voraussetzungen für die Korporationsbildung fehlen, aber doch Massnahmen zum Schutze gegen Flinsen, Erdrutschungen, Runsen, Bäche und Flüsse nötig sind, kann das zuständige Departement die Pflichtigen hiezu anhalten und den Umfang der Pflicht feststellen. Der Rechtsschutz gegen die Departementsentscheide richtet sich nach dem Verwaltungsrechtspflegegesetz.
 
-#### Art. 204 * <a id="art-204"></a>
+##### Art. 206 <a id="art-206"></a>
 
-### 1 Über die Verpflichtungen der Mitglieder von Korporationen gemäss Artikel 200 entscheidet das zuständige Korporationsorgan durch Verfügung. Diese Verfügungen können nach Massgabe des Verwaltungsrechtspflegegesetzes beim zuständigen Departement angefochten werden. Die Beschwerdeentscheide des Departements unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht.
+<sup>1</sup> Das Recht zum Bezuge von Steinen, Kies, Sand und Schlamm aus dem Bette der Seen, Flüsse, Bäche und Runsen, soweit dies ohne nachteilige Folgen ausgeübt werden kann, steht zu:
 
-#### Art. 205 * <a id="art-205"></a>
+- a. den unterhaltspflichtigen Anstössern;
+- b. den Wuhrpflichtigen;
+- c. dem Kanton und den Gemeinden für öffentliche Bauten und für den Unterhalt der Strassen und Brücken, gegen Entschädigung für Zu- und Abfuhr an die Grundeigentümer.
 
-### 1 In Fällen, in denen die Voraussetzungen für die Korporationsbildung fehlen, aber doch Massnahmen zum Schutze gegen Flinsen, Erdrutschungen, Runsen, Bäche und Flüsse nötig sind, kann das zuständige Departement die Pflichtigen hiezu anhalten und den Umfang der Pflicht feststellen. Der Rechtsschutz gegen die Departementsentscheide richtet sich nach dem Verwaltungsrechtspflegegesetz.
+<sup>2</sup> Über Anstände entscheidet die zuständige kantonale Verwaltungsbehörde.
 
-#### Art. 206 <a id="art-206"></a>
+<sup>3</sup> Vorbehalten bleiben die gewässerschutzrechtlichen Bestimmungen.
 
-### 1 Das Recht zum Bezuge von Steinen, Kies, Sand und Schlamm aus dem Bette der Seen, Flüsse, Bäche und Runsen, soweit dies ohne nachteilige Folgen ausgeübt werden kann, steht zu: a. den unterhaltspflichtigen Anstössern; b. den Wuhrpflichtigen; c. dem Kanton und den Gemeinden für öffentliche Bauten und für den Unterhalt der Strassen und Brücken, gegen Entschädigung für Zu- und Abfuhr an die Grundeigentümer.
+##### Art. 207 <a id="art-207"></a>
 
-### 2 Über Anstände entscheidet die zuständige kantonale Verwaltungsbehörde. *
+<sup>1</sup> Der Regierungsrat ist ermächtigt, über das Flössen in den Gewässern polizeiliche Bestimmungen aufzustellen.
 
-### 3 Vorbehalten bleiben die gewässerschutzrechtlichen Bestimmungen. *
+<sup>2</sup> Das Flössen von Holz von mehr als 1 Meter Länge ist untersagt.
 
-#### Art. 207 <a id="art-207"></a>
+<sup>3</sup> Im Falle des Bedürfnisses kann auch längeres Holz bis auf die nächstgelegenen Auszugplätze geflösst werden.
 
-### 1 Der Regierungsrat ist ermächtigt, über das Flössen in den Gewässern polizeiliche Bestimmungen aufzustellen.
+##### Art. 208 <a id="art-208"></a>
 
-### 2 Das Flössen von Holz von mehr als 1 Meter Länge ist untersagt.
+<sup>1</sup> Bei drohender Gefahr infolge von Hochwasser, Runsausbrüchen oder andern ausserordentlichen Naturereignissen sind der Kanton, die Gemeinden und die Verpflichteten zum sofortigen Bezuge von Holz und anderem für Not- und Sicherungsarbeiten nötigem Material an dienlicher Stelle sowie zum Transport und zur Ablagerung von Material befugt, gegen billige Entschädigung, die im Streitfalle von der Landesschatzungskommission festgesetzt wird.
 
-### 3 Im Falle des Bedürfnisses kann auch längeres Holz bis auf die nächstgelegenen Auszugplätze geflösst werden.
+##### Art. 209 <a id="art-209"></a>
 
-1\) GS VI A/1/2
+<sup>1</sup> Die Gemeinden, Tagwen, Korporationen oder Privaten sind verpflichtet, den für Vornahme von Sicherungsarbeiten oder Korrektionen erforderlichen Boden sowie Material jeder Art und alle für Ablagerung und Zu- und Abfuhr nötigen Rechte dauernd oder zeitweise abzutreten, gegen billige Entschädigung, die im Streitfalle von der Landesschatzungskommission festgesetzt wird.
 
-## III B/1/1
+##### Art. 210 <a id="art-210"></a>
 
-### Art. 208 * <a id="art-208"></a>
+<sup>1</sup> In Fällen, in denen zur Abwendung von Gefahr sofortige Verfügungen notwendig erscheinen, kann die zuständige kantonale Verwaltungsbehörde die erforderlichen Arbeiten auf Kosten der Pflichtigen ausführen, wenn diese entweder daran verhindert sind oder auf geschehene Aufforderung nicht Folge geleistet haben.
 
-### 1 Bei drohender Gefahr infolge von Hochwasser, Runsausbrüchen oder andern ausserordentlichen Naturereignissen sind der Kanton, die Gemeinden und die Verpflichteten zum sofortigen Bezuge von Holz und anderem für Not- und Sicherungsarbeiten nötigem Material an dienlicher Stelle sowie zum Transport und zur Ablagerung von Material befugt, gegen billige Entschädigung, die im Streitfalle von der Landesschatzungskommission festgesetzt wird.
+##### Art. 211 … <a id="art-211"></a>
 
-#### Art. 209 * <a id="art-209"></a>
+##### Art. 212 <a id="art-212"></a>
 
-### 1 Die Gemeinden, Tagwen, Korporationen oder Privaten sind verpflichtet, den für Vornahme von Sicherungsarbeiten oder Korrektionen erforderlichen Boden sowie Material jeder Art und alle für Ablagerung und Zu- und Abfuhr nötigen Rechte dauernd oder zeitweise abzutreten, gegen billige Entschädigung, die im Streitfalle von der Landesschatzungskommission festgesetzt wird.
+<sup>1</sup> Das Hineinwerfen und Ablagern von Material jeder Art in Flüsse und Bäche ist untersagt.
 
-#### Art. 210 * <a id="art-210"></a>
+<sup>2</sup> Die Abfuhr von aus Schneebruch auf Strassen und öffentlichen Plätzen herrührendem Schnee und Eis in Gewässer ist gestattet, soweit dadurch keine nachteilige Hemmung des Wasserlaufes, keine Beeinträchtigung des Uferschutzes oder der Wasserrechte und keine Verunreinigung des Genuss zwecken dienenden Wassers erfolgt.
 
-### 1 In Fällen, in denen zur Abwendung von Gefahr sofortige Verfügungen notwendig erscheinen, kann die zuständige kantonale Verwaltungsbehörde die erforderlichen Arbeiten auf Kosten der Pflichtigen ausführen, wenn diese entweder daran verhindert sind oder auf geschehene Aufforderung nicht Folge geleistet haben.
+<sup>3</sup> …
 
-#### Art. 211 * …… <a id="art-211"></a>
+<sup>4</sup> Sofern hiedurch Wasserbezugs- oder Tränkrechte benachteiligt werden, sind diese Nachteile zu vergüten. Im Streitfall entscheidet der Zivilrichter.
 
-#### Art. 212 <a id="art-212"></a>
+##### Art. 213 <a id="art-213"></a>
 
-### 1 Das Hineinwerfen und Ablagern von Material jeder Art in Flüsse und Bäche ist untersagt.
+<sup>1</sup> Die Missachtung der Artikel 193, 194, 194a, 195, 206, 207 und 212 wird mit Busse bestraft.
 
-### 2 Die Abfuhr von aus Schneebruch auf Strassen und öffentlichen Plätzen herrührendem Schnee und Eis in Gewässer ist gestattet, soweit dadurch keine nachteilige Hemmung des Wasserlaufes, keine Beeinträchtigung des Uferschutzes oder der Wasserrechte und keine Verunreinigung des Genuss zwecken dienenden Wassers erfolgt.
+#### 2.5.9. Inhalt der Grunddienstbarkeiten (Art. 738–740a ZGB)
 
-### 3 …… *
+##### Art. 214 <a id="art-214"></a>
 
-### 4 Sofern hiedurch Wasserbezugs- oder Tränkrechte benachteiligt werden, sind diese Nachteile zu vergüten. Im Streitfall entscheidet der Zivilrichter. *
+<sup>1</sup> Alle rechtmässig bestehenden Fusswege sollen offen gehalten bleiben. Über Landesfusswege darf jedermann gehen, über besondere Fusswege aber nur, wer hiezu das Recht hat. Der Grundeigentümer ist pflichtig, den Fussweg so weit in gutem Zustand zu erhalten, als er über seinen Boden läuft.
 
-#### Art. 213 * <a id="art-213"></a>
+##### Art. 215 <a id="art-215"></a>
 
-### 1 Die Missachtung der Artikel 193, 194, 194a, 195, 206, 207 und 212 wird mit Busse bestraft.
+<sup>1</sup> Im Fusswegrechte ist die Befugnis enthalten, Lasten über den Weg zu tragen. Gleichwohl ist der belastete Eigentümer nicht verpflichtet, die Bäume längs des Fussweges weiter zu stutzen, als es zu ungehinderter Ausübung des Rechtes erforderlich ist.
 
-## III B/1/1
+##### Art. 216 <a id="art-216"></a>
 
-### 2.5.9. Inhalt der Grunddienstbarkeiten (Art. 738–740a ZGB) *
+<sup>1</sup> Bei einem Viehfahrwegrecht spricht im Zweifelsfalle die Vermutung dafür, dass darin nur das Recht, gefangenes (festgehaltenes), nicht aber ungefangenes (frei laufendes) Vieh über den Fahrweg zu treiben, begriffen sei. Ebenso wird ein Tränkwegrecht nicht als im Fahrwegrecht enthalten angesehen.
 
-#### Art. 214 <a id="art-214"></a>
+##### Art. 217 <a id="art-217"></a>
 
-### 1 Alle rechtmässig bestehenden Fusswege sollen offen gehalten bleiben. Über Landesfusswege darf jedermann gehen, über besondere Fusswege aber nur, wer hiezu das Recht hat. Der Grundeigentümer ist pflichtig, den Fussweg so weit in gutem Zustand zu erhalten, als er über seinen Boden läuft.
+<sup>1</sup> Die gewohnten Tränkwege können von den Berechtigten zur Winterszeit bis zum 27. April und zur Herbstzeit, wenn sich das Vieh im Gras befindet, vom 11. Oktober an befahren werden. Wer indessen auf seinem eigenen Gute oder bei einer gemeinsamen Tränke hinlängliches Wasser besitzt, oder wer auf seinem Gute zugeführtes Heu aufätzt, soll nur bis zum 27. März durch die Tränkwege zu fahren befugt sein.
 
-#### Art. 215 <a id="art-215"></a>
+<sup>2</sup> Beschlagene Pferde sollen immer gebunden zur Tränke geführt werden.
 
-### 1 Im Fusswegrechte ist die Befugnis enthalten, Lasten über den Weg zu tragen. Gleichwohl ist der belastete Eigentümer nicht verpflichtet, die Bäume längs des Fussweges weiter zu stutzen, als es zu ungehinderter Ausübung des Rechtes erforderlich ist.
+##### Art. 218 <a id="art-218"></a>
 
-#### Art. 216 <a id="art-216"></a>
+<sup>1</sup> Der Winterweg (Fahrweg während des Winters) darf vom 23. November bis zum 27. März benutzt werden. Jeder Eigentümer, über dessen Liegenschaft ein Winterweg führt, ist pflichtig, ihn in gutem Zustande zu unterhalten, damit jedermann sicher darauf gehen und fahren kann.
 
-### 1 Bei einem Viehfahrwegrecht spricht im Zweifelsfalle die Vermutung dafür, dass darin nur das Recht, gefangenes (festgehaltenes), nicht aber ungefangenes (frei laufendes) Vieh über den Fahrweg zu treiben, begriffen sei. Ebenso wird ein Tränkwegrecht nicht als im Fahrwegrecht enthalten angesehen.
+<sup>2</sup> Wo die Winterwege über Gräben und Runsen führen, sind die belasteten Eigentümer pflichtig, sichere Brücken darüber zu erstellen, und wo zwei Eigentümer an Gräben oder Runsen zusammenstossen, muss die Brücke von beiden gemeinsam gemacht werden.
 
-#### Art. 217 <a id="art-217"></a>
+<sup>3</sup> Wenn bei gelinder Witterung der Boden weder gefroren noch mit Schnee bedeckt ist und die Eigentümer der belasteten Güter durch Wagenfuhren beträchtlich geschädigt würden, ist der Kantonsgerichtspräsident befugt, während dieser gelinden Witterung die Winterwege schliessen zu lassen; jedoch soll auch in diesem Falle jeder Gutbewerber mit Heu, Stroh, Dünger und Holz für seinen Gebrauch ab der Landstrasse auf sein Gut fahren können.
 
-### 1 Die gewohnten Tränkwege können von den Berechtigten zur Winterszeit bis zum 27. April und zur Herbstzeit, wenn sich das Vieh im Gras befindet, vom 11. Oktober an befahren werden. Wer indessen auf seinem eigenen Gute oder bei einer gemeinsamen Tränke hinlängliches Wasser besitzt, oder wer auf seinem Gute zugeführtes Heu aufätzt, soll nur bis zum 27. März durch die Tränkwege zu fahren befugt sein.
+##### Art. 219 <a id="art-219"></a>
 
-### 2 Beschlagene Pferde sollen immer gebunden zur Tränke geführt werden.
+<sup>1</sup> Das Holzreistrecht darf in den Alpen vom 11. Oktober, in den obern an die Waldungen anstossenden Weiden vom 28. Oktober und in den übrigen Weiden und Bodengütern vom 23. November hinweg bis 15. März auf den gewohnten Holzritten ausgeübt werden, jedoch nur, wenn der Boden gefroren oder mit Schnee bedeckt ist.
 
-#### Art. 218 <a id="art-218"></a>
+<sup>2</sup> Schadenersatzbegehren aus Holzreisten entscheidet der Zivilrichter.
 
-### 1 Der Winterweg (Fahrweg während des Winters) darf vom 23. November bis zum 27. März benutzt werden. Jeder Eigentümer, über dessen Liegenschaft ein Winterweg führt, ist pflichtig, ihn in gutem Zustande zu unterhalten, damit jedermann sicher darauf gehen und fahren kann.
+<sup>3</sup> An denjenigen Orten, wo die Holzritte über Strassen oder Wege führen, soll nur im Notfalle gereistet werden und, wenn solches geschieht, so müssen diejenigen, welche reisten, genugsame Wächter aufstellen, welche die durchgehenden Personen warnen und den obern das Zeichen geben, dass sie aufhören zu reisten. Wer dies unterlässt, soll nicht allein zum Ersatz des Schadens angehalten, sondern zudem in eine Busse von 30 bis 100 Franken verfällt werden.
 
-### 2 Wo die Winterwege über Gräben und Runsen führen, sind die belasteten Eigentümer pflichtig, sichere Brücken darüber zu erstellen, und wo zwei Eigentümer an Gräben oder Runsen zusammenstossen, muss die Brücke von beiden gemeinsam gemacht werden.
+##### Art. 220 <a id="art-220"></a>
 
-## III B/1/1
+<sup>1</sup> Wer das Weidrecht auf der Liegenschaft eines andern besitzt, darf den dort wachsenden Grasnutzen nur mit seinem Vieh aufätzen, ihn aber nicht von Hand gewinnen.
 
-### 3 Wenn bei gelinder Witterung der Boden weder gefroren noch mit Schnee bedeckt ist und die Eigentümer der belasteten Güter durch Wagenfuhren beträchtlich geschädigt würden, ist der Kantonsgerichtspräsident befugt, während dieser gelinden Witterung die Winterwege schliessen zu lassen; jedoch soll auch in diesem Falle jeder Gutbewerber mit Heu, Stroh, Dünger und Holz für seinen Gebrauch ab der Landstrasse auf sein Gut fahren können. *
+<sup>2</sup> Will der Waldeigentümer durch Ansäen oder durch Anpflanzen die Wiederverjüngung einer abgeholzten Waldstelle fördern, so darf ihn der Weideberechtigte daran nicht hindern.
 
-#### Art. 219 <a id="art-219"></a>
+##### Art. 221 <a id="art-221"></a>
 
-### 1 Das Holzreistrecht darf in den Alpen vom 11. Oktober, in den obern an die Waldungen anstossenden Weiden vom 28. Oktober und in den übrigen Weiden und Bodengütern vom 23. November hinweg bis 15. März auf den gewohnten Holzritten ausgeübt werden, jedoch nur, wenn der Boden gefroren oder mit Schnee bedeckt ist.
+<sup>1</sup> Der Eigentümer eines Waldes wird durch das Holzhaurecht, welches einem andern für bestimmte Zwecke (Bau, Brand, Zäunung usw.) darin zusteht, an der freien Verfügung nur insoweit gehindert, als er den zur Befriedigung des jeweiligen Bedarfes des Berechtigten erforderlichen Bestand nicht schwächen darf. Wird hiefür in ausreichendem Masse gesorgt, so kann der Eigentümer des Waldes darüber hinaus nach seinem Belieben Holz fällen.
 
-### 2 Schadenersatzbegehren aus Holzreisten entscheidet der Zivilrichter. *
+##### Art. 222 <a id="art-222"></a>
 
-### 3 An denjenigen Orten, wo die Holzritte über Strassen oder Wege führen, soll nur im Notfalle gereistet werden und, wenn solches geschieht, so müssen diejenigen, welche reisten, genugsame Wächter aufstellen, welche die durchgehenden Personen warnen und den obern das Zeichen geben, dass sie aufhören zu reisten. Wer dies unterlässt, soll nicht allein zum Ersatz des Schadens angehalten, sondern zudem in eine Busse von 30 bis 100 Franken verfällt werden.
+<sup>1</sup> Wenn die Ausübung eines Holzhaurechtes an die Bedingung geknüpft ist, dass der Berechtigte auf seiner Liegenschaft nicht genug eigenes Holz besitze, so darf er seine eigene Waldung nicht anders als für die Bedürfnisse der Liegenschaft benutzen. Durch Verzichtleistung auf die ihm zustehende Dienstbarkeit kann er sich jedoch von dieser Beschränkung seines Eigentums befreien.
 
-#### Art. 220 <a id="art-220"></a>
+##### Art. 223 <a id="art-223"></a>
 
-### 1 Wer das Weidrecht auf der Liegenschaft eines andern besitzt, darf den dort wachsenden Grasnutzen nur mit seinem Vieh aufätzen, ihn aber nicht von Hand gewinnen.
+<sup>1</sup> Der Eigentümer von Bäumen, deren Laubstreue und Abholz ein anderer zu beziehen berechtigt ist, darf ohne dessen Zustimmung nur abgehende Bäume fällen, welche keinen erheblichen Streueertrag mehr liefern.
 
-### 2 Will der Waldeigentümer durch Ansäen oder durch Anpflanzen die Wiederverjüngung einer abgeholzten Waldstelle fördern, so darf ihn der Weideberechtigte daran nicht hindern.
-
-#### Art. 221 <a id="art-221"></a>
-
-### 1 Der Eigentümer eines Waldes wird durch das Holzhaurecht, welches einem andern für bestimmte Zwecke (Bau, Brand, Zäunung usw.) darin zusteht, an der freien Verfügung nur insoweit gehindert, als er den zur Befriedigung des jeweiligen Bedarfes des Berechtigten erforderlichen Bestand nicht schwächen darf. Wird hiefür in ausreichendem Masse gesorgt, so kann der Eigentümer des Waldes darüber hinaus nach seinem Belieben Holz fällen.
-
-## III B/1/1
-
-### Art. 222 <a id="art-222"></a>
-
-### 1 Wenn die Ausübung eines Holzhaurechtes an die Bedingung geknüpft ist, dass der Berechtigte auf seiner Liegenschaft nicht genug eigenes Holz besitze, so darf er seine eigene Waldung nicht anders als für die Bedürfnisse der Liegenschaft benutzen. Durch Verzichtleistung auf die ihm zustehende Dienstbarkeit kann er sich jedoch von dieser Beschränkung seines Eigentums befreien.
-
-#### Art. 223 <a id="art-223"></a>
-
-### 1 Der Eigentümer von Bäumen, deren Laubstreue und Abholz ein anderer zu beziehen berechtigt ist, darf ohne dessen Zustimmung nur abgehende Bäume fällen, welche keinen erheblichen Streueertrag mehr liefern.
-
-#### Art. 224 …… <a id="art-224"></a>
+##### Art. 224 … <a id="art-224"></a>
 
 #### 2.5.10. Grundpfandrecht (Art. 793 ff. ZGB)
 
-##### Art. 225 …… <a id="art-225"></a>
+##### Art. 225 … <a id="art-225"></a>
 
 ##### Art. 226 <a id="art-226"></a>
 
-### 1 Die Vorschriften des Zivilgesetzbuches betreffend die einseitige Ablösung von Grundpfandrechten (Art. 828-830 ZGB) sind für den Kanton Glarus anwendbar.
+<sup>1</sup> Die Vorschriften des Zivilgesetzbuches betreffend die einseitige Ablösung von Grundpfandrechten (Art. 828-830 ZGB) sind für den Kanton Glarus anwendbar.
 
-### 2 Der Betrag der Ablösungssumme kann auf Begehren der sämtlichen Gläubiger durch amtliche Schätzung festgesetzt werden. Diese erfolgt durch die Landesschatzungskommission. *
+<sup>2</sup> Der Betrag der Ablösungssumme kann auf Begehren der sämtlichen Gläubiger durch amtliche Schätzung festgesetzt werden. Diese erfolgt durch die Landesschatzungskommission.
 
-#### Art. 227 * <a id="art-227"></a>
+##### Art. 227 <a id="art-227"></a>
 
-### 1 Ein gesetzliches Grundpfandrecht besteht ohne Eintragung in das Grundbuch (vgl. Art. 836 ZGB):
+<sup>1</sup> Ein gesetzliches Grundpfandrecht besteht ohne Eintragung in das Grundbuch (vgl. Art. 836 ZGB):
 
-### 1. * zugunsten der kantonalen Gebäude- und Kulturschadenversicherung für die von den Eigentümern geschuldeten zwei letzten zur Zeit der Konkurseröffnung oder des Pfandverwertungsbegehrens verfallenen Prämien und für die Prämie des laufenden Jahres;
+- 1. zugunsten der kantonalen Gebäude- und Kulturschadenversicherung für die von den Eigentümern geschuldeten zwei letzten zur Zeit der Konkurseröffnung oder des Pfandverwertungsbegehrens verfallenen Prämien und für die Prämie des laufenden Jahres;
+- 2. zugunsten des Kantons und der Gemeinden auf den im Kanton Glarus liegenden Grundstücken für die Staats-, die Grundstückgewinn-, die Erbschafts- und Schenkungssteuer, die kantonale Bausteuer und die Gemeindesteuern sowie für die Kosten der ersatzweisen Wiederherstellung des gesetzmässigen Zustandes nach dem Raumentwicklungs- und Baugesetz;
+- 3. zugunsten des Kantons für die Rückerstattung von Kantonsbeiträgen an bauliche Massnahmen gemäss Artikel 39 des Sozialhilfegesetzes wegen Zweckentfremdung.
 
-### 2. * zugunsten des Kantons und der Gemeinden auf den im Kanton Glarus liegenden Grundstücken für die Staats-, die Grundstückgewinn-, die Erbschafts- und Schenkungssteuer, die kantonale Bausteuer und die Gemeindesteuern sowie für die Kosten der ersatzweisen Wiederherstellung des gesetzmässigen Zustandes nach dem Raumentwicklungs- und Baugesetz;
+<sup>2</sup> Nicht im Grundbuch eingetragene, gesetzliche Grundpfandrechte von über 1000 Franken, die nicht binnen vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens jedoch binnen zweier Jahre seit der Entstehung der Forderung in das Grundbuch eingetragen werden, können nach Ablauf der Eintragungsfrist Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht mehr entgegengehalten werden.
 
-## III B/1/1
+##### Art. 227a <a id="art-227a"></a>
 
-### 3. * zugunsten des Kantons für die Rückerstattung von Kantonsbeiträgen an bauliche Massnahmen gemäss Artikel 39 des Sozialhilfegesetzes wegen Zweckentfremdung.
+<sup>1</sup> Der Anspruch auf Errichtung eines gesetzlichen Grundpfandrechtes auf den Liegenschaften der Pflichtigen durch Eintragung im Grundbuch besteht zugunsten des Kantons, der Gemeinden und der öffentlich-rechtlichen Korporationen für verfallene Beiträge an die Kosten der Erstellung, der Korrektion, des Unterhaltes und der Erweiterung von Strassen, Wegen, Bodenverbesserungen, Anlagen von Wassersammlern, Einrichtungen zur Ausnützung von Wasserkräften, Wuhrungen, Verbauungen, Entwässerungen und ähnlichen öffentlichen oder gemeinsamen Unternehmungen.
 
-### 2 Nicht im Grundbuch eingetragene, gesetzliche Grundpfandrechte von über
+<sup>2</sup> Die Eintragung des Pfandrechtes muss spätestens vier Monate nach der Fälligkeit des Beitrages erfolgen.
 
-### 1000 Franken, die nicht binnen vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens jedoch binnen zweier Jahre seit der Entstehung der Forderung in das Grundbuch eingetragen werden, können nach Ablauf der Eintragungsfrist Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht mehr entgegengehalten werden. *
+##### Art. 228 <a id="art-228"></a>
 
-#### Art. 227a * <a id="art-227a"></a>
+<sup>1</sup> Die gesetzlichen Pfandrechte nach den Artikeln 227 und 227a gehen mit Ausnahme derjenigen nach Artikel 227 Absatz 1 Ziffer 3 allen andern eingetragenen Pfandrechten vor.
 
-### 1 Der Anspruch auf Errichtung eines gesetzlichen Grundpfandrechtes auf den Liegenschaften der Pflichtigen durch Eintragung im Grundbuch besteht zugunsten des Kantons, der Gemeinden und der öffentlich-rechtlichen Korporationen für verfallene Beiträge an die Kosten der Erstellung, der Korrektion, des Unterhaltes und der Erweiterung von Strassen, Wegen, Bodenverbesserungen, Anlagen von Wassersammlern, Einrichtungen zur Ausnützung von Wasserkräften, Wuhrungen, Verbauungen, Entwässerungen und ähnlichen öffentlichen oder gemeinsamen Unternehmungen. *
+<sup>2</sup> Untereinander gehen die gesetzlichen Pfandrechte nach Artikel 227 Absatz 1 Ziffer 1 den übrigen gesetzlichen Pfandrechten vor. Die gesetzlichen Pfandrechte nach den Artikeln 227 Absatz 1 Ziffer 2 und 227a stehen untereinander im gleichen Rang und haben den gleichen Anspruch auf Befriedigung aus dem Pfand.
 
-### 2 Die Eintragung des Pfandrechtes muss spätestens vier Monate nach der Fälligkeit des Beitrages erfolgen. *
-
-#### Art. 228 * <a id="art-228"></a>
-
-### 1 Die gesetzlichen Pfandrechte nach den Artikeln 227 und 227a gehen mit Ausnahme derjenigen nach Artikel 227 Absatz 1 Ziffer 3 allen andern eingetragenen Pfandrechten vor.
-
-### 2 Untereinander gehen die gesetzlichen Pfandrechte nach Artikel 227 Absatz 1 Ziffer 1 den übrigen gesetzlichen Pfandrechten vor. Die gesetzlichen Pfandrechte nach den Artikeln 227 Absatz 1 Ziffer 2 und 227a stehen untereinander im gleichen Rang und haben den gleichen Anspruch auf Befriedigung aus dem Pfand.
-
-#### Art. 229 * …… <a id="art-229"></a>
+##### Art. 229 … <a id="art-229"></a>
 
 #### 2.5.11. Fahrnispfandrecht (Art. 884 ff. ZGB)
 
 ##### 2.5.11.1. Pfandrecht für Spareinlagen (Art. 57 SchlT ZGB)
 
-###### Art. 230 * …… <a id="art-230"></a>
+###### Art. 230–231 … <a id="art-230"></a> <a id="art-231"></a>
 
-###### Art. 231 * …… <a id="art-231"></a>
+##### 2.5.11.2. Viehverpfändung (Art. 885 ZGB)
 
-## III B/1/1
+###### Art. 232 <a id="art-232"></a>
 
-### 2.5.11.2. Viehverpfändung (Art. 885 ZGB)
+<sup>1</sup> Zuständige Behörde für die in Artikel 885 ZGB vorgesehene, an Geldinstitute und Genossenschaften zu erteilende Ermächtigung, Forderungen durch Viehverpfändung zu sichern, ist der Regierungsrat.
 
-#### Art. 232 <a id="art-232"></a>
+<sup>2</sup> Diesem sind auch die Statuten und Reglemente der Geldinstitute und Genossenschaften zur Genehmigung einzureichen.
 
-### 1 Zuständige Behörde für die in Artikel 885 ZGB vorgesehene, an Geldinstitute und Genossenschaften zu erteilende Ermächtigung, Forderungen durch Viehverpfändung zu sichern, ist der Regierungsrat.
+<sup>3</sup> Das Verschreibungsprotokoll wird, nach Ortsgemeinden, von den Betreibungsbeamten geführt. Es soll jedem, der ein berechtigtes Interesse nachweist, zur Einsicht offen stehen.
 
-### 2 Diesem sind auch die Statuten und Reglemente der Geldinstitute und Genossenschaften zur Genehmigung einzureichen.
+##### 2.5.11.3. Pfandleihgewerbe
 
-### 3 Das Verschreibungsprotokoll wird, nach Ortsgemeinden, von den Betreibungsbeamten geführt. Es soll jedem, der ein berechtigtes Interesse nachweist, zur Einsicht offen stehen. *
+###### Art. 233 <a id="art-233"></a>
 
-#### 2.5.11.3. Pfandleihgewerbe
+<sup>1</sup> Die Bewilligung zur Betreibung des Pfandleihgewerbes (Art. 907 ff. ZGB) soll vom Regierungsrat nur an öffentliche Anstalten des Kantons oder der Gemeinden sowie an gemeinnützige Unternehmungen erteilt werden.
 
-##### Art. 233 <a id="art-233"></a>
-
-### 1 Die Bewilligung zur Betreibung des Pfandleihgewerbes (Art. 907 ff. ZGB) soll vom Regierungsrat nur an öffentliche Anstalten des Kantons oder der Gemeinden sowie an gemeinnützige Unternehmungen erteilt werden.
-
-### 2 Gebühren zuhanden des Kantons sollen nicht erhoben werden.
+<sup>2</sup> Gebühren zuhanden des Kantons sollen nicht erhoben werden.
 
 #### 2.5.12. Grundbuch (Art. 942–977 ZGB)
 
 ##### Art. 234 <a id="art-234"></a>
 
-### 1 Die Anlage des Grundbuchamtes erfolgt nach Ortsgemeinden.
+<sup>1</sup> Die Anlage des Grundbuchamtes erfolgt nach Ortsgemeinden.
 
-#### Art. 235 * <a id="art-235"></a>
+##### Art. 235 <a id="art-235"></a>
 
-### 1 Für den ganzen Kanton Glarus besteht ein Grundbuchamt. *
+<sup>1</sup> Für den ganzen Kanton Glarus besteht ein Grundbuchamt.
 
-#### Art. 235a * <a id="art-235a"></a>
+##### Art. 235a <a id="art-235a"></a>
 
-### 1 Der Regierungsrat regelt in einer Verordnung, ob und inwieweit:
+<sup>1</sup> Der Regierungsrat regelt in einer Verordnung, ob und inwieweit:
 
-### 1. elektronische Auszüge aus dem Papiergrundbuch, Tagebuch, den Hilfsregistern und den Belegen angeboten werden;
+- 1. elektronische Auszüge aus dem Papiergrundbuch, Tagebuch, den Hilfsregistern und den Belegen angeboten werden;
+- 2. der elektronische Geschäftsverkehr angeboten wird.
 
-### 2. der elektronische Geschäftsverkehr angeboten wird.
+##### Art. 236 <a id="art-236"></a>
 
-#### Art. 236 * <a id="art-236"></a>
+<sup>1</sup> Das vom Regierungsrat bezeichnete Departement ist die kantonale Aufsichtsbehörde über das Grundbuchamt. Es unterstellt dessen Geschäftsführung einer regelmässigen Aufsicht und Prüfung, trifft die nötigen Massnahmen zur Beseitigung von Missständen und ahndet Amtspflichtverletzungen der Angestellten des Grundbuchamtes.
 
-### 1 Das vom Regierungsrat bezeichnete Departement ist die kantonale Aufsichtsbehörde über das Grundbuchamt. Es unterstellt dessen Geschäftsführung einer regelmässigen Aufsicht und Prüfung, trifft die nötigen Massnahmen zur Beseitigung von Missständen und ahndet Amtspflichtverletzungen der Angestellten des Grundbuchamtes.
+##### Art. 237 <a id="art-237"></a>
 
-## III B/1/1
+<sup>1</sup> Die vermögensrechtliche Verantwortlichkeit im Zusammenhang mit der Grundbuchführung richtet sich nach dem Staatshaftungsgesetz.
 
-### Art. 237 * <a id="art-237"></a>
+##### Art. 238 <a id="art-238"></a>
 
-### 1 Die vermögensrechtliche Verantwortlichkeit im Zusammenhang mit der Grundbuchführung richtet sich nach dem Staatshaftungsgesetz.
+<sup>1</sup> Die Kosten der Grundbuchführung trägt der Kanton.
 
-#### Art. 238 <a id="art-238"></a>
+<sup>2</sup> Vorbehalten bleiben die nach Artikel 954 ZGB zu erhebenden Gebühren (Art. 240 dieses Gesetzes).
 
-### 1 Die Kosten der Grundbuchführung trägt der Kanton.
+##### Art. 238a <a id="art-238a"></a>
 
-### 2 Vorbehalten bleiben die nach Artikel 954 ZGB zu erhebenden Gebühren (Art. 240 dieses Gesetzes).
+<sup>1</sup> Die Grundeigentümer sind verpflichtet, die Durchführung von Vermessungsarbeiten öffentlicher Vermessungswerke auf ihrem Gebiete zu dulden sowie öffentliche Vermessungszeichen, wie Signale, Höhenpunkte usw. errichten und in ihrer Lage unverändert bestehen zu lassen.
 
-#### Art. 238a <a id="art-238a"></a>
+<sup>2</sup> Der dem Grundeigentümer durch Vornahme der Vermessungsarbeiten, die Errichtung, den Bestand und Unterhalt der Zeichen entstehende nachweisbare Schaden ist zu vergüten.
 
-### 1 Die Grundeigentümer sind verpflichtet, die Durchführung von Vermessungsarbeiten öffentlicher Vermessungswerke auf ihrem Gebiete zu dulden sowie öffentliche Vermessungszeichen, wie Signale, Höhenpunkte usw. errichten und in ihrer Lage unverändert bestehen zu lassen.
+<sup>3</sup> Über den Betrag entscheidet das Grundbuchamt.
 
-### 2 Der dem Grundeigentümer durch Vornahme der Vermessungsarbeiten, die Errichtung, den Bestand und Unterhalt der Zeichen entstehende nachweisbare Schaden ist zu vergüten.
+##### Art. 239 <a id="art-239"></a>
 
-### 3 Über den Betrag entscheidet das Grundbuchamt. *
+<sup>1</sup> Der Landrat ist ermächtigt, in den Schranken der Bundesgesetzgebung allfällig weiter nötig erscheinende Verordnungen und Reglemente zu erlassen.
 
-#### Art. 239 * <a id="art-239"></a>
+##### Art. 239a <a id="art-239a"></a>
 
-### 1 Der Landrat ist ermächtigt, in den Schranken der Bundesgesetzgebung allfällig weiter nötig erscheinende Verordnungen und Reglemente zu erlassen.
+<sup>1</sup> Von Strafverfolgungs- und Gerichtsbehörden erlassene Kanzleisperren nach kantonalem Prozessrecht sind im Grundbuch anzumerken und im Eigentümerverzeichnis zu erwähnen. Sie schliessen im Umfang der Anordnung jede Verfügung über das Grundstück aus.
 
-#### Art. 239a * <a id="art-239a"></a>
+##### Art. 239b <a id="art-239b"></a>
 
-### 1 Von Strafverfolgungs- und Gerichtsbehörden erlassene Kanzleisperren nach kantonalem Prozessrecht sind im Grundbuch anzumerken und im Eigentümerverzeichnis zu erwähnen. Sie schliessen im Umfang der Anordnung jede Verfügung über das Grundstück aus.
+<sup>1</sup> Der Regierungsrat wird ermächtigt weitere Anmerkungstatbestände gestützt auf Artikel 129 der eidgenössischen Verordnung betreffend das Grundbuch zu erlassen.
 
-#### Art. 239b * <a id="art-239b"></a>
-
-### 1 Der Regierungsrat wird ermächtigt weitere Anmerkungstatbestände gestützt auf Artikel 129 der eidgenössischen Verordnung betreffend das Grundbuch zu erlassen.
-
-### 2 Er erstellt eine Liste mit allen Anmerkungstatbeständen und teilt sie dem Bund mit.
-
-## III B/1/1
+<sup>2</sup> Er erstellt eine Liste mit allen Anmerkungstatbeständen und teilt sie dem Bund mit.
 
 ### 2.6. Gebühren und Entschädigungen
 
 #### Art. 240 <a id="art-240"></a>
 
-### 1 Soweit nicht bereits Bestimmungen bestehen, ist der Landrat befugt, auf Grundlage des Schweizerischen Zivilgesetzbuches und dieses Einführungsgesetzes einen Gebührentarif aufzustellen.
+<sup>1</sup> Soweit nicht bereits Bestimmungen bestehen, ist der Landrat befugt, auf Grundlage des Schweizerischen Zivilgesetzbuches und dieses Einführungsgesetzes einen Gebührentarif aufzustellen.
 
-### 2 Darin ist zu bestimmen, welche Gebühren dem Kanton, den Gemeinden oder den in Anspruch genommenen Personen als Entschädigung zufallen. *
+<sup>2</sup> Darin ist zu bestimmen, welche Gebühren dem Kanton, den Gemeinden oder den in Anspruch genommenen Personen als Entschädigung zufallen.
 
-### 3. Übergangsbestimmungen
+## 3. Übergangsbestimmungen
 
-#### 3.1. Personenrecht *
+### 3.1. Personenrecht
 
-##### Art. 240a * <a id="art-240a"></a>
+#### Art. 240a <a id="art-240a"></a>
 
-### 1 Die Beschwerdeverfahren im Zivilstandswesen, welche zum Zeitpunkt des Inkrafttretens von Artikel 32a hängig sind, richten sich nach dem neuen Recht.
+<sup>1</sup> Die Beschwerdeverfahren im Zivilstandswesen, welche zum Zeitpunkt des Inkrafttretens von Artikel 32a hängig sind, richten sich nach dem neuen Recht.
 
-### 2 Ist ein Beschwerdeverfahren betreffend Amtshandlungen der Zivilstandsbeamten zum Zeitpunkt des Inkrafttretens von Artikel 32a aufgrund des bisherigen Rechts beim Regierungsrat hängig, so fällt dieser den Beschwerdeentscheid, welcher jedoch gemäss Artikel 32a Absatz 1 beim Verwaltungsgericht angefochten werden kann.
+<sup>2</sup> Ist ein Beschwerdeverfahren betreffend Amtshandlungen der Zivilstandsbeamten zum Zeitpunkt des Inkrafttretens von Artikel 32a aufgrund des bisherigen Rechts beim Regierungsrat hängig, so fällt dieser den Beschwerdeentscheid, welcher jedoch gemäss Artikel 32a Absatz 1 beim Verwaltungsgericht angefochten werden kann.
 
-#### 3.2. Eheliches Güterrecht *
+### 3.2. Eheliches Güterrecht
 
-##### Art. 241 <a id="art-241"></a>
+#### Art. 241 <a id="art-241"></a>
 
-### 1 Die nach § 233 des kantonalen Bürgerlichen Gesetzbuches errichteten gegenseitigen Testamente unter Ehegatten gelten, wenn von ihnen bei dem nach Inkrafttreten des Zivilgesetzbuches erfolgten Absterbens des einen Ehegatten gemeinsame Nachkommen vorhanden sind, als Verfügungen von Todes wegen im Sinne von Artikel 473 ZGB, und es kommen ihnen ausschliesslich die diesen beigelegten Rechtswirkungen zu.
+<sup>1</sup> Die nach § 233 des kantonalen Bürgerlichen Gesetzbuches errichteten gegenseitigen Testamente unter Ehegatten gelten, wenn von ihnen bei dem nach Inkrafttreten des Zivilgesetzbuches erfolgten Absterbens des einen Ehegatten gemeinsame Nachkommen vorhanden sind, als Verfügungen von Todes wegen im Sinne von Artikel 473 ZGB, und es kommen ihnen ausschliesslich die diesen beigelegten Rechtswirkungen zu.
 
-### 2 Die dadurch begründete Nutzniessung regelt sich nach den Artikeln 745-
-
-### 781 ZGB.
+<sup>2</sup> Die dadurch begründete Nutzniessung regelt sich nach den Artikeln 745-781 ZGB.
 
 #### Art. 242 <a id="art-242"></a>
 
-### 1 Das gegenseitige Testament kann jederzeit durch gemeinsame Erklärung beider Ehegatten aufgehoben werden.
+<sup>1</sup> Das gegenseitige Testament kann jederzeit durch gemeinsame Erklärung beider Ehegatten aufgehoben werden.
 
-### 2 Nach Inkrafttreten des Zivilgesetzbuches ist jeder Ehegatte befugt, seine in dem gegenseitigen Testament enthaltene letztwillige Verfügung auch einseitig zu widerrufen, womit das Testament für beide Ehegatten kraftlos wird.
+<sup>2</sup> Nach Inkrafttreten des Zivilgesetzbuches ist jeder Ehegatte befugt, seine in dem gegenseitigen Testament enthaltene letztwillige Verfügung auch einseitig zu widerrufen, womit das Testament für beide Ehegatten kraftlos wird.
 
-## III B/1/1
+<sup>3</sup> Diese Erklärungen, sowohl die gemeinsamen als auch die einseitigen, sind beim Gemeindeschreiber des Wohnortes abzugeben und von den Ehegatten zu unterzeichnen. Der Gemeindeschreiber übermittelt die Erklärungen, mit Beglaubigung der Unterschriften, dem Regierungsrate, welcher die Aufhebung des Testamentes ausspricht und davon beiden Ehegatten Kenntnis gibt.
 
-### 3 Diese Erklärungen, sowohl die gemeinsamen als auch die einseitigen, sind beim Gemeindeschreiber des Wohnortes abzugeben und von den Ehegatten zu unterzeichnen. Der Gemeindeschreiber übermittelt die Erklärungen, mit Beglaubigung der Unterschriften, dem Regierungsrate, welcher die Aufhebung des Testamentes ausspricht und davon beiden Ehegatten Kenntnis gibt.
-
-### 4 Nach Aufhebung des Testamentes ist nach Inkrafttreten des Zivilgesetzbuches das neue Recht massgebend.
+<sup>4</sup> Nach Aufhebung des Testamentes ist nach Inkrafttreten des Zivilgesetzbuches das neue Recht massgebend.
 
 #### Art. 243 <a id="art-243"></a>
 
-### 1 Einseitige Testamente von Ehegatten (vgl. § 233 Abs. 2 des kantonalen Bürgerlichen Gesetzbuches) werden mit dem Inkrafttreten des Zivilgesetzbuches unwirksam, und es ist der Überlebende von diesem Zeitpunkt an befugt, die Erbansprüche in vollem Umfange nach Artikel 462 ZGB geltend zu machen.
+<sup>1</sup> Einseitige Testamente von Ehegatten (vgl. § 233 Abs. 2 des kantonalen Bürgerlichen Gesetzbuches) werden mit dem Inkrafttreten des Zivilgesetzbuches unwirksam, und es ist der Überlebende von diesem Zeitpunkt an befugt, die Erbansprüche in vollem Umfange nach Artikel 462 ZGB geltend zu machen.
 
-### 2 Ebenso fallen die gegenseitigen Testamente von Ehegatten als unwirksam dahin, wenn von diesen bei dem nach Inkrafttreten des Zivilgesetzbuches erfolgten Absterben des einen Ehegatten keine gemeinsamen Nachkommen vorhanden sind. In solchen Fällen regelt sich das Erbrecht ebenfalls vollständig nach Artikel 462 ZGB.
+<sup>2</sup> Ebenso fallen die gegenseitigen Testamente von Ehegatten als unwirksam dahin, wenn von diesen bei dem nach Inkrafttreten des Zivilgesetzbuches erfolgten Absterben des einen Ehegatten keine gemeinsamen Nachkommen vorhanden sind. In solchen Fällen regelt sich das Erbrecht ebenfalls vollständig nach Artikel 462 ZGB.
 
 #### Art. 244 <a id="art-244"></a>
 
-### 1 Die Rechte des überlebenden Ehegatten und der Erben, hergeleitet aus einem nach § 233 des kantonalen Bürgerlichen Gesetzbuches erfolgten gegenseitigen oder einseitigen Testament, welches vor dem Inkrafttreten des Zivilgesetzbuches durch das Ableben des andern Ehegatten wirksam geworden ist, richten sich auch unter dem neuen Rechte nach dem kantonalen Bürgerlichen Gesetzbuch (vgl. Art. 15 SchlT ZGB).
+<sup>1</sup> Die Rechte des überlebenden Ehegatten und der Erben, hergeleitet aus einem nach § 233 des kantonalen Bürgerlichen Gesetzbuches erfolgten gegenseitigen oder einseitigen Testament, welches vor dem Inkrafttreten des Zivilgesetzbuches durch das Ableben des andern Ehegatten wirksam geworden ist, richten sich auch unter dem neuen Rechte nach dem kantonalen Bürgerlichen Gesetzbuch (vgl. Art. 15 SchlT ZGB).
 
 #### Art. 245 <a id="art-245"></a>
 
-### 1 Die Vorschriften des Bürgerlichen Gesetzbuches des Kantons Glarus über das eheliche Güterrecht (§§ 122-161), soweit sie das güterrechtliche Verhältnis der Ehegatten unter sich betreffen und nicht durch zwingende Bestimmungen des neuen Rechtes aufgehoben sind, bleiben für die vor dem 1. Januar 1912 geschlossenen Ehen im Sinne von Artikel 9 Schlusstitel ZGB in Kraft.
+<sup>1</sup> Die Vorschriften des Bürgerlichen Gesetzbuches des Kantons Glarus über das eheliche Güterrecht (§§ 122-161), soweit sie das güterrechtliche Verhältnis der Ehegatten unter sich betreffen und nicht durch zwingende Bestimmungen des neuen Rechtes aufgehoben sind, bleiben für die vor dem 1. Januar 1912 geschlossenen Ehen im Sinne von Artikel 9 Schlusstitel ZGB in Kraft.
 
 #### Art. 245a <a id="art-245a"></a>
 
-### 1 Die Ehegatten können indessen ihre Rechtsverhältnisse unter sich dem neuen Rechte unterstellen, indem sie beim Güterrechtsregisteramt des Kantons Glarus eine gemeinsame schriftliche Erklärung darüber einreichen.
+<sup>1</sup> Die Ehegatten können indessen ihre Rechtsverhältnisse unter sich dem neuen Rechte unterstellen, indem sie beim Güterrechtsregisteramt des Kantons Glarus eine gemeinsame schriftliche Erklärung darüber einreichen.
 
-### 2 Solche Erklärungen sind von beiden Ehegatten eigenhändig zu unterzeichnen und die Unterschriften amtlich zu beglaubigen.
+<sup>2</sup> Solche Erklärungen sind von beiden Ehegatten eigenhändig zu unterzeichnen und die Unterschriften amtlich zu beglaubigen.
 
-## III B/1/1
+<sup>3</sup> Das Güterrechtsregisteramt hat ein besonderes Verzeichnis über die Erklärungen zu führen und ihren Eingang zu bescheinigen.
 
-### 3 Das Güterrechtsregisteramt hat ein besonderes Verzeichnis über die Erklärungen zu führen und ihren Eingang zu bescheinigen.
+### 3.3. Nachbarrecht
 
-#### 3.3. Nachbarrecht *
+#### Art. 246 <a id="art-246"></a>
 
-##### Art. 246 <a id="art-246"></a>
+<sup>1</sup> Die durch Artikel 144 verbotenen Häge sind innert sechs Monaten nach Inkrafttreten dieses Gesetzes zu entfernen.
 
-### 1 Die durch Artikel 144 verbotenen Häge sind innert sechs Monaten nach Inkrafttreten dieses Gesetzes zu entfernen.
+### 3.4. Grunddienstbarkeiten
 
-#### 3.4. Grunddienstbarkeiten *
+#### Art. 247 <a id="art-247"></a>
 
-##### Art. 247 <a id="art-247"></a>
+<sup>1</sup> Die jetzt bestehenden Eigentumsrechte an Bäumen auf fremdem Boden werden auch für die Zukunft gewährleistet, wenn nachgewiesen werden kann, dass sie einem andern als dem Eigentümer von Grund und Boden zugehören; sie müssen aber zu diesem Zwecke als Dienstbarkeit in das Grundbuch eingetragen werden.
 
-### 1 Die jetzt bestehenden Eigentumsrechte an Bäumen auf fremdem Boden werden auch für die Zukunft gewährleistet, wenn nachgewiesen werden kann, dass sie einem andern als dem Eigentümer von Grund und Boden zugehören; sie müssen aber zu diesem Zwecke als Dienstbarkeit in das Grundbuch eingetragen werden.
+<sup>2</sup> Bei natürlichem Abgange oder sonstiger Beseitigung der Bäume sind diese Rechte ohne weiteres aufgehoben (vgl. Art. 20 Schlusstitel ZGB).
 
-### 2 Bei natürlichem Abgange oder sonstiger Beseitigung der Bäume sind diese Rechte ohne weiteres aufgehoben (vgl. Art. 20 Schlusstitel ZGB).
+### 3.5. Grundpfandrechte
 
-#### 3.5. Grundpfandrechte *
+#### Art. 248 <a id="art-248"></a>
 
-##### Art. 248 <a id="art-248"></a>
+<sup>1</sup> Die beim Inkrafttreten des ZGB bestehenden Pfandverschreibungen bleiben bis zur Umwandlung in eine Grundpfandart des neuen Rechts, längstens bis zum 1. Januar 1924, nach bisherigem Recht in Kraft (vgl. Art. 22 Schlusstitel ZGB).
 
-### 1 Die beim Inkrafttreten des ZGB bestehenden Pfandverschreibungen bleiben bis zur Umwandlung in eine Grundpfandart des neuen Rechts, längstens bis zum 1. Januar 1924, nach bisherigem Recht in Kraft (vgl. Art. 22 Schlusstitel ZGB).
+<sup>2</sup> In Bezug auf die feste Pfandstelle wird das neue Recht sofort allgemein wirksam (vgl. Art. 813 und 814 sowie Art. 30 Schlusstitel ZGB).
 
-### 2 In Bezug auf die feste Pfandstelle wird das neue Recht sofort allgemein wirksam (vgl. Art. 813 und 814 sowie Art. 30 Schlusstitel ZGB).
+#### Art. 249 <a id="art-249"></a>
 
-#### Art. 249 * <a id="art-249"></a>
-
-### 1 Die noch in Kraft stehenden Pfandverschreibungen nach altem Recht werden ohne weiteres und in allen Teilen dem Inhaberschuldbrief des neuen Rechtes gleichgestellt (vgl. Art. 33 Schlusstitel ZGB). Als Zinstag gilt der 
-
-### 11. November.
+<sup>1</sup> Die noch in Kraft stehenden Pfandverschreibungen nach altem Recht werden ohne weiteres und in allen Teilen dem Inhaberschuldbrief des neuen Rechtes gleichgestellt (vgl. Art. 33 Schlusstitel ZGB). Als Zinstag gilt der 11. November.
 
 #### Art. 249a <a id="art-249a"></a>
 
-### 1 Vom 1. Januar 1924 an steht es dem Schuldner oder Gläubiger frei, Pfandverschreibungen, die noch nach altem Recht ausgestellt sind, in Schuldbriefe nach neuem Recht umwandeln und neu ausfertigen zu lassen.
+<sup>1</sup> Vom 1. Januar 1924 an steht es dem Schuldner oder Gläubiger frei, Pfandverschreibungen, die noch nach altem Recht ausgestellt sind, in Schuldbriefe nach neuem Recht umwandeln und neu ausfertigen zu lassen.
 
-## III B/1/1
+<sup>2</sup> Die Pfandverschreibungen sind dem Grundbuchamt mit einer Erklärung einzureichen. Das Grundbuchamt kann die amtliche Beglaubigung der Unterschriften verlangen.
 
-### 2 Die Pfandverschreibungen sind dem Grundbuchamt mit einer Erklärung einzureichen. Das Grundbuchamt kann die amtliche Beglaubigung der Unterschriften verlangen.
+<sup>3</sup> Die Kosten solcher Neuausfertigungen tragen die Gesuchsteller.
 
-### 3 Die Kosten solcher Neuausfertigungen tragen die Gesuchsteller.
+### 3.6. Grundbuchrecht
 
-#### 3.6. Grundbuchrecht *
+#### Art. 250 <a id="art-250"></a>
 
-##### Art. 250 <a id="art-250"></a>
+<sup>1</sup> Die bestehenden, nach Ortsgemeinden angelegten Grundbücher werden als Grundbuch im Sinne des schweizerischen Zivilgesetzbuches (Art. 942-977) erklärt.
 
-### 1 Die bestehenden, nach Ortsgemeinden angelegten Grundbücher werden als Grundbuch im Sinne des schweizerischen Zivilgesetzbuches (Art. 942- 977) erklärt.
+<sup>2</sup> Diese Bücher und die mit ihnen im Zusammenhang stehenden Pfand- und Handänderungsprotokolle sind nach Massgabe derjenigen Verordnungen zu führen, die der Bundesrat darüber erlässt.
 
-### 2 Diese Bücher und die mit ihnen im Zusammenhang stehenden Pfand- und Handänderungsprotokolle sind nach Massgabe derjenigen Verordnungen zu führen, die der Bundesrat darüber erlässt.
-
-### 3 Das Grundbuch kann mit elektronischer Datenverarbeitung geführt werden. Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen. *
+<sup>3</sup> Das Grundbuch kann mit elektronischer Datenverarbeitung geführt werden. Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
 
 #### Art. 251 <a id="art-251"></a>
 
-### 1 Im bestehenden Grundbuch sind alle durch Gesetz und Verordnungen geforderten Einträge in zweckdienlicher Weise vorzumerken.
+<sup>1</sup> Im bestehenden Grundbuch sind alle durch Gesetz und Verordnungen geforderten Einträge in zweckdienlicher Weise vorzumerken.
 
-### 2 Innert einer vom Regierungsrat zu bestimmenden Frist sind die Grundbücher ortsgemeindeweise neu anzulegen.
+<sup>2</sup> Innert einer vom Regierungsrat zu bestimmenden Frist sind die Grundbücher ortsgemeindeweise neu anzulegen.
 
-### 3 Mit der Neuanlage des Grundbuches ist die öffentliche Aufforderung zur Anmeldung der dinglichen Rechte zu verbinden.
+<sup>3</sup> Mit der Neuanlage des Grundbuches ist die öffentliche Aufforderung zur Anmeldung der dinglichen Rechte zu verbinden.
 
-### 4 Der Landrat ist ermächtigt, über das dabei und bei Bereinigung der dinglichen Rechte einzuschlagende Verfahren die nötigen Verordnungen zu erlassen, deren Vollziehung Sache des Regierungsrates ist.
+<sup>4</sup> Der Landrat ist ermächtigt, über das dabei und bei Bereinigung der dinglichen Rechte einzuschlagende Verfahren die nötigen Verordnungen zu erlassen, deren Vollziehung Sache des Regierungsrates ist.
 
 #### Art. 252 <a id="art-252"></a>
 
-### 1 …… *
+<sup>1</sup> …
 
-### 2 Der Vermessung hat eine genaue Vermarkung der Grundstücke vorauszugehen, deren Kosten die Grundeigentümer zu tragen haben.
+<sup>2</sup> Der Vermessung hat eine genaue Vermarkung der Grundstücke vorauszugehen, deren Kosten die Grundeigentümer zu tragen haben.
 
-### 3 Die Kosten der Vermarkung der Talgebiete fallen ganz zu Lasten der Grundeigentümer; an die Kosten der Vermarkung der Berggebiete leistet der Kanton einen Beitrag von 20 Prozent in denjenigen Fällen, in denen der Bund einen ausserordentlichen Beitrag an die Vermarkungskosten gewährt. *
+<sup>3</sup> Die Kosten der Vermarkung der Talgebiete fallen ganz zu Lasten der Grundeigentümer; an die Kosten der Vermarkung der Berggebiete leistet der Kanton einen Beitrag von 20 Prozent in denjenigen Fällen, in denen der Bund einen ausserordentlichen Beitrag an die Vermarkungskosten gewährt.
 
-## III B/1/1
-
-### 3.7. Aufhebung und Änderung kantonalen Rechts *
+### 3.7. Aufhebung und Änderung kantonalen Rechts
 
 #### Art. 253 <a id="art-253"></a>
 
-### 1 Mit dem Inkrafttreten des schweizerischen Zivilgesetzbuches und dieses Einführungsgesetzes werden alle damit im Widerspruch stehenden Bestimmungen kantonaler Gesetze und Verordnungen als kraftlos erklärt. I. Insbesondere werden vollständig aufgehoben: Gesetz über die obligatorische Bildung von Korporationen zum Schut- 1. ze gegen Flinsen, Erdrutschungen, Runsen, Wild- und Waldbäche vom 
+<sup>1</sup> Mit dem Inkrafttreten des schweizerischen Zivilgesetzbuches und dieses Einführungsgesetzes werden alle damit im Widerspruch stehenden Bestimmungen kantonaler Gesetze und Verordnungen als kraftlos erklärt.
 
-### 4. Mai 1890;
+I. Insbesondere werden vollständig aufgehoben:
 
-### 2. Gesetz betreffend die polizeiliche Aufsicht über die öffentlichen Gewässer und den Uferschutz vom 4. Mai 1890;
+- 1. Gesetz über die obligatorische Bildung von Korporationen zum Schutze gegen Flinsen, Erdrutschungen, Runsen, Wild- und Waldbäche vom 4. Mai 1890;
+- 2. Gesetz betreffend die polizeiliche Aufsicht über die öffentlichen Gewässer und den Uferschutz vom 4. Mai 1890;
+- 3. Verordnung betreffend die Wegnahme von Sand am Walensee vom 9. August 1859;
+- 4. vom Gesetz über Forderungen und Verträge die §§ 7 und 8[^art_253-1];
+- 5. Kantonales Einführungsgesetz zum Bundesgesetz betreffend Feststellung und Beurkundung des Zivilstandes und die Ehe vom 29. September 1875;
+- 6. Bürgerliches Gesetzbuch des Kantons Glarus mit allen Änderungen, vorbehältlich des Artikels 245 des Einführungsgesetzes;
+- 7. Gesetz über Handänderung von Liegenschaften durch Kauf oder Tausch vom 3. Mai 1885;
+- 8. Verordnung über die Fertigung von Kaufbriefen, bei denen Bevogtete beteiligt sind, vom 29. Mai 1839;
+- 9. Gesetz über Abtretung von Eigentum auf den Rieterwiesen zum Zwecke der Erbauung von Kommunikationsstrassen von 1849;
+- 10. Gesetz betreffend die Benützung der Gewässer vom 8. Mai 1892;
+- 11. Gesetz über die Errichtung neuer Pfandbriefe von 1842;
+- 12. Beschluss betreffend die Rechtsfolgen der Nichteinreichung von Pfandtiteln zur amtlichen Vormerkung der auf dieselben bezüglichen Handänderungen resp. des Eigentumsüberganges vom 13. Mai 1885;
+- 13. Gesetz über Todeserklärungen vom 27. Mai 1877;
+- 14. Gesetz über die Abtretung von Wasser an Gemeinden und Brunnen-Korporationen für öffentliche Brunnen, Wasserversorgungs- und Wasserwerks-Anlagen vom 10. Mai 1896;
+- 15. Vollziehungsverordnung zu diesem Gesetz vom 17. September 1896;
+- 16. Gesetz über Rechnungsrüfe vom 2. Mai 1897, soweit es sich darin um Todesfälle und Bevogtigungen handelt;
+- 17. Beschluss betreffend Erhebung von Gebühren für die Trauung auswärtiger Brautleute vom 5. Januar 1896;
+- 18. Die Artikel 61, 62, 64 und 65 des kantonalen Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 6. Mai 1906 (vgl. Art. 58 Schlusstitel ZGB, resp. die abgeänderten Art. 111, 219 vierte Klasse, und 135 des Bundesgesetzes über Schuldbetreibung und Konkurs).
 
-### 3. Verordnung betreffend die Wegnahme von Sand am Walensee vom
+<sup>2</sup> II. Geändert werden:
 
-### 9. August 1859; vom Gesetz über Forderungen und Verträge die §§ 7 und 81); 4. Kantonales Einführungsgesetz zum Bundesgesetz betreffend Feststel- 5. lung und Beurkundung des Zivilstandes und die Ehe vom 29. September 1875;
+- 1. Artikel 19 Absatz 2 der Kantonsverfassung, gemäss den Artikeln 328-330 ZGB;
+- 2. Artikel 21 der Verordnung über die Organisation und Geschäftsführung des Regierungsrates und seiner Direktionen vom 15. Juni 1887 (Art. 15 Ziff. 15 dieses Gesetzes);
+- 3. Artikel 29 des Strassengesetzes vom 6. Mai 1883; er wird ersetzt durch Artikel 122 dieses Gesetzes[^art_253-2];
+- 4. einzelne Bestimmungen der Zivilprozessordnung vom 5. Mai 1895. Solange eine Revision der Zivilprozessordnung nicht stattfindet und soweit dieses Gesetz keine Regelung enthält, finden für das in Artikel 6 dieses Gesetzes vorgesehene Verfahren bei Partei-Verhandlungen vor dem Zivilgerichtspräsidenten die Artikel 265-269 der Zivilprozessordnung entsprechende Anwendung.
+- 5. Artikel 3 des Gesetzes betreffend das Armenwesen vom 3. Mai 1903, gemäss Artikel 328-330 ZGB und die Artikel 4 des genannten Armengesetzes nach Artikel 12 Ziffer 4 dieses Gesetzes.
 
-### 6. Bürgerliches Gesetzbuch des Kantons Glarus mit allen Änderungen, vorbehältlich des Artikels 245 des Einführungsgesetzes;
+[^art_253-1]: Durch Art. 43 EG OR wurde das erwähnte G vollständig aufgehoben.
+[^art_253-2]: Art. 122 aufgehoben (LG 3. Mai 1925)
 
-### 7. Gesetz über Handänderung von Liegenschaften durch Kauf oder Tausch vom 3. Mai 1885;
+### 3.8. Schlussbestimmungen
 
-### 8. Verordnung über die Fertigung von Kaufbriefen, bei denen Bevogtete beteiligt sind, vom 29. Mai 1839;
+#### Art. 254 <a id="art-254"></a>
 
-### 9. Gesetz über Abtretung von Eigentum auf den Rieterwiesen zum Zwecke der Erbauung von Kommunikationsstrassen von 1849;
+<sup>1</sup> Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 
-### 10. Gesetz betreffend die Benützung der Gewässer vom 8. Mai 1892; Gesetz über die Errichtung neuer Pfandbriefe von 1842; 11.
+<sup>2</sup> Stellt sich das Bedürfnis heraus, die Bestimmungen über Wasserrechte (Art. 166 ff. dieses Gesetzes) zu ändern, so ist eine solche Änderung, soweit es sich um sachlich schon vor Erlass dieses Einführungsgesetzes und im Zeitpunkte einer allfälligen Änderung länger als drei Jahre bestandene Vorschriften handelt, jederzeit zulässig und findet die in Artikel 46 letzter Satz der Kantonsverfassung bestimmte Frist von drei Jahren keine Anwendung.
 
-### 12. Beschluss betreffend die Rechtsfolgen der Nichteinreichung von Pfandtiteln zur amtlichen Vormerkung der auf dieselben bezüglichen Handänderungen resp. des Eigentumsüberganges vom 13. Mai 1885; Gesetz über Todeserklärungen vom 27. Mai 1877; 13.
+#### Art. 254a <a id="art-254a"></a>
 
-### 14. Gesetz über die Abtretung von Wasser an Gemeinden und Brunnen- Korporationen für öffentliche Brunnen, Wasserversorgungs- und Wasserwerks-Anlagen vom 10. Mai 1896; Vollziehungsverordnung zu diesem Gesetz vom 17. September 1896; 15.
+<sup>1</sup> Zuständige Behörde für die Entgegennahme von Begehren um Wiederannahme des früheren Kantons- und Gemeindebürgerrechtes nach Artikel 8b SchlT ZGB ist das kantonale Zivilstandsinspektorat.
 
-### 16. Gesetz über Rechnungsrüfe vom 2. Mai 1897, soweit es sich darin um Todesfälle und Bevogtigungen handelt;
+#### Art. 255 <a id="art-255"></a>
 
-### 17. Beschluss betreffend Erhebung von Gebühren für die Trauung auswärtiger Brautleute vom 5. Januar 1896;
+<sup>1</sup> Der Landrat erhält die Befugnis, allfällig noch erforderliche Verordnungen zur Einführung des schweizerischen Zivilgesetzbuches zu erlassen.
 
-1\) Durch Art. 43 EG OR wurde das erwähnte G vollständig aufgehoben.
+<sup>2</sup> Im Übrigen ist der Regierungsrat mit der Vollziehung dieses Gesetzes beauftragt.
 
-## III B/1/1
+### 3.9. Schlussbestimmungen zu den Änderungen vom 6. Mai 2007
 
-### 18. Die Artikel 61, 62, 64 und 65 des kantonalen Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 6. Mai 1906 (vgl. Art. 58 Schlusstitel ZGB, resp. die abgeänderten Art. 111, 219 vierte Klasse, und 135 des Bundesgesetzes über Schuldbetreibung und Konkurs).
+#### 3.9.1.
 
-### 2 II. Geändert werden:
+##### Art. 256 … <a id="art-256"></a>
 
-### 1. Artikel 19 Absatz 2 der Kantonsverfassung, gemäss den Artikeln 328-
+#### 3.9.2.
 
-### 330 ZGB;
+##### Art. 257 … <a id="art-257"></a>
 
-### 2. Artikel 21 der Verordnung über die Organisation und Geschäftsführung des Regierungsrates und seiner Direktionen vom 15. Juni 1887 (Art. 15 Ziff. 15 dieses Gesetzes);
+#### 3.9.3.
 
-### 3. Artikel 29 des Strassengesetzes vom 6. Mai 1883; er wird ersetzt durch Artikel 122 dieses Gesetzes1);
+##### Art. 258 … <a id="art-258"></a>
 
-### 4. einzelne Bestimmungen der Zivilprozessordnung vom 5. Mai 1895. Solange eine Revision der Zivilprozessordnung nicht stattfindet und soweit dieses Gesetz keine Regelung enthält, finden für das in Artikel 6 dieses Gesetzes vorgesehene Verfahren bei Partei-Verhandlungen vor dem Zivilgerichtspräsidenten die Artikel 265-269 der Zivilprozessordnung entsprechende Anwendung.
+#### 3.9.4 ......
 
-### 5. Artikel 3 des Gesetzes betreffend das Armenwesen vom 3. Mai 1903, gemäss Artikel 328-330 ZGB und die Artikel 4 des genannten Armengesetzes nach Artikel 12 Ziffer 4 dieses Gesetzes.
+##### Art. 259 ...... <a id="art-259"></a>
 
-#### 3.8. Schlussbestimmungen *
+#### 3.9.5.
 
-##### Art. 254 <a id="art-254"></a>
+##### Art. 260 ...... <a id="art-260"></a>
 
-### 1 Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
+#### 3.9.6.
 
-### 2 Stellt sich das Bedürfnis heraus, die Bestimmungen über Wasserrechte (Art. 166 ff. dieses Gesetzes) zu ändern, so ist eine solche Änderung, soweit es sich um sachlich schon vor Erlass dieses Einführungsgesetzes und im Zeitpunkte einer allfälligen Änderung länger als drei Jahre bestandene Vorschriften handelt, jederzeit zulässig und findet die in Artikel 46 letzter Satz der Kantonsverfassung bestimmte Frist von drei Jahren keine Anwendung.
+##### Art. 261 … <a id="art-261"></a>
 
-#### Art. 254a * <a id="art-254a"></a>
-
-### 1 Zuständige Behörde für die Entgegennahme von Begehren um Wiederannahme des früheren Kantons- und Gemeindebürgerrechtes nach Artikel 8b SchlT ZGB ist das kantonale Zivilstandsinspektorat.
-
-1\) Art. 122 aufgehoben (LG 3. Mai 1925)
-
-## III B/1/1
-
-### Art. 255 <a id="art-255"></a>
-
-### 1 Der Landrat erhält die Befugnis, allfällig noch erforderliche Verordnungen zur Einführung des schweizerischen Zivilgesetzbuches zu erlassen.
-
-### 2 Im Übrigen ist der Regierungsrat mit der Vollziehung dieses Gesetzes beauftragt.
-
-#### 3.9. Schlussbestimmungen zu den Änderungen vom 6. Mai 2007 *
-
-##### 3.9.1. Übergang Amtsführung und Mandate *
-
-###### Art. 256 * <a id="art-256"></a>
-
-### 1 Die von den örtlichen Vormundschaftsbehörden geführten Mandate sind bis zur Übergabe an die kantonale Vormundschaftsbehörde weiterzuführen.
-
-### 2 Ab 1. Januar 2008 ist die kantonale Vormundschaftsbehörde für alle Fälle zuständig, die bei den örtlichen Vormundschaftsbehörden geführt wurden oder bei ihnen hängig sind. Die kantonale Vormundschaftsbehörde tritt in alle Verfahren einschliesslich Rechtsmittelverfahren ein, die noch nicht abgeschlossen sind. Alle Rechtshandlungen der örtlichen Vormundschaftsbehörden behalten ihre Gültigkeit.
-
-### 3 Das für das Sozialwesen zuständige Departement erlässt die erforderlichen technischen Bestimmungen für einen reibungslosen Übergang der Amtsführung und der Mandate.
-
-#### 3.9.2. Genehmigung Mandatsberichte und Mandatsrechnungen per
-
-### 31. Dezember 2007 *
-
-#### Art. 257 * <a id="art-257"></a>
-
-### 1 Die kantonale Vormundschaftsbehörde ist zuständig für die Genehmigung aller Mandatsberichte und Mandatsrechnungen, die per 31. Dezember 2007 zu erstellen sind.
-
-### 2 Die Mitglieder der örtlichen Vormundschaftsbehörden sind verpflichtet, der kantonalen Vormundschaftsbehörde auch nach dem 31. Dezember 2007 alle Auskünfte zu erteilen, die zur Beurteilung der Amtsführung erforderlich sind.
-
-#### 3.9.3. Übergabe von letztwilligen Verfügungen *
-
-##### Art. 258 * <a id="art-258"></a>
-
-### 1 Die Ortsgemeinden haben sicherzustellen, dass letztwillige Verfügungen, die bei ihren örtlichen Vormundschaftsbehörden hinterlegt sind, sicher den Einwohnerkontrollen übergeben werden. Das zuständige Departement kann die erforderlichen Weisungen erlassen.
-
-## III B/1/1
-
-### 3.9.4. Information der Betroffenen *
-
-#### Art. 259 * <a id="art-259"></a>
-
-### 1 Die zuständigen kommunalen Behörden sorgen für eine rechtzeitige Information der Betroffenen.
-
-#### 3.9.5. Bestandesprüfungen *
-
-##### Art. 260 * <a id="art-260"></a>
-
-### 1 Das Departement erlässt die erforderlichen Weisungen, die nötig sind, um die Bestände von verwalteten Vermögen per 31. Dezember 2007 lückenlos zu belegen. Das zuständige Departement kann alle notwendigen Kontrollen und Prüfungen anordnen.
-
-#### 3.9.6. Weitere Bestimmungen *
-
-##### Art. 261 * <a id="art-261"></a>
-
-### 1 Der Regierungsrat ist ermächtigt, weitere Bestimmungen für einen einwandfreien Übergang des Vormundschaftswesens von den Gemeinden auf den Kanton zu erlassen. Technische Belange obliegen dem zuständigen Departement.
-
-## III B/1/1
+LB 4 1
 
 ## Änderungstabelle - Nach Beschluss
 
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
-| 03.05.1925 | 01.01.1926 | Art. 122 | aufgehoben | LB 5 241 |
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 04.05.1930 | 04.05.1930 | Art. 159bis | eingefügt | LB 5 432 |
+| 07.05.1911 | 01.01.1912 | Erlass | Erstfassung | LB 4 1 |
+| 03.05.1925 | 01.01.1926 | Art. 122 | aufgehoben | LB 5 241 |
+| 04.05.1930 | 04.05.1930 | Art. 159<sup>bis</sup> | eingefügt | LB 5 432 |
 | 04.05.1930 | 04.05.1930 | Art. 252 Abs. 3 | eingefügt | LB 5 433 |
 | 06.05.1934 | 06.05.1934 | Art. 139a | totalrevidiert | LB 5 433 |
-| 28.04.1935 | 28.04.1935 | Art. 129bis | eingefügt | LB 5 432 |
-| 28.04.1935 | 28.04.1935 | Art. 129ter | eingefügt | LB 5 432 |
+| 28.04.1935 | 28.04.1935 | Art. 129<sup>bis</sup> | eingefügt | LB 5 432 |
+| 28.04.1935 | 28.04.1935 | Art. 129<sup>ter</sup> | eingefügt | LB 5 432 |
 | 03.05.1936 | 01.01.1937 | Art. 230 | aufgehoben | LB 5 71 |
 | 03.05.1936 | 01.01.1937 | Art. 231 | aufgehoben | LB 5 71 |
 | 08.05.1938 | 08.05.1938 | Art. 2 | totalrevidiert | N 2 74, 77 |
@@ -2107,27 +1720,17 @@ source_format: "pdf"
 | 06.05.1951 | 06.05.1951 | Art. 199 | totalrevidiert | N 15 854 |
 | 06.05.1951 | 06.05.1951 | Art. 200 Abs. 2 | geändert | N 15 854 |
 | 06.05.1951 | 06.05.1951 | Art. 201 | totalrevidiert | N 15 854 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 06.05.1951 | 06.05.1951 | Art. 212 Abs. 3 | geändert | N 15 854 |
-|---|---|---|---|---|
 | 04.05.1952 | 04.05.1952 | Art. 123 | aufgehoben | N 16 882 |
 | 04.05.1952 | 04.05.1952 | Art. 124 | totalrevidiert | N 16 882 |
 | 04.05.1952 | 04.05.1952 | Art. 125 | aufgehoben | N 16 882 |
 | 04.05.1952 | 04.05.1952 | Art. 126 | aufgehoben | N 16 882 |
 | 04.05.1952 | 04.05.1952 | Art. 128 | aufgehoben | N 16 882 |
 | 04.05.1952 | 04.05.1952 | Art. 129 Abs. 2 | aufgehoben | N 16 882 |
-| 04.05.1952 | 04.05.1952 | Art. 129bis | aufgehoben | N 16 882 |
-| 04.05.1952 | 04.05.1952 | Art. 129ter | aufgehoben | N 16 882 |
+| 04.05.1952 | 04.05.1952 | Art. 129<sup>bis</sup> | aufgehoben | N 16 882 |
+| 04.05.1952 | 04.05.1952 | Art. 129<sup>ter</sup> | aufgehoben | N 16 882 |
 | 04.05.1952 | 04.05.1952 | Art. 159 | aufgehoben | N 16 882 |
-
-### Art. 159<sup>bis</sup> <a id="art-159bis"></a>
-
-| 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 | |
-|---|---|---|---|---|
+| 04.05.1952 | 04.05.1952 | Art. 159<sup>bis</sup> | aufgehoben | N 16 882 |
 | 04.05.1952 | 04.05.1952 | Art. 160 | aufgehoben | N 16 882 |
 | 05.05.1957 | 05.05.1957 | Art. 176a | totalrevidiert | N 21 1264 |
 | 04.05.1958 | 04.05.1958 | Art. 131 | totalrevidiert | N 22 1329 |
@@ -2135,7 +1738,7 @@ source_format: "pdf"
 | 04.05.1958 | 04.05.1958 | Art. 134 | totalrevidiert | N 22 1329 |
 | 06.05.1962 | 06.05.1962 | Art. 249 | totalrevidiert | N 26 1696 |
 | 05.05.1963 | 05.05.1963 | Art. 89 Abs. 3 | geändert | N 27 1769 |
-| 01.05.1966 | 01.05.1966 | Art. 50 Abs. 3 | aufgehoben | N 30 2134 |
+| 01.05.1966 | 01.05.1966 | Art. 50 | totalrevidiert | N 30 2134 |
 | 05.05.1968 | 01.07.1971 | Art. 1 | totalrevidiert | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 2 | totalrevidiert | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 2a | eingefügt | N 35 2578 |
@@ -2158,19 +1761,13 @@ source_format: "pdf"
 | 05.05.1968 | 01.07.1971 | Art. 15 Abs. 1, 14. | aufgehoben | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 17 | totalrevidiert | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 18 | totalrevidiert | N 35 2578 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 05.05.1968 | 01.07.1971 | Art. 31 Abs. 3 | geändert | N 35 2578 |
-|---|---|---|---|---|
 | 05.05.1968 | 01.07.1971 | Art. 54 | totalrevidiert | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 55 Abs. 3 | geändert | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 57 | totalrevidiert | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 58 | totalrevidiert | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 59 | totalrevidiert | N 35 2578 |
-| 05.05.1968 | 01.07.1971 | Art. 64 Abs. 1 | geändert | N 35 2578 |
+| 05.05.1968 | 01.07.1971 | Art. 64 | totalrevidiert | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 68 | totalrevidiert | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 69 | totalrevidiert | N 35 2578 |
 | 05.05.1968 | 01.07.1971 | Art. 70 Abs. 1 | geändert | N 35 2578 |
@@ -2205,13 +1802,7 @@ source_format: "pdf"
 | 21.05.1978 | 01.01.1979 | Art. 4 Abs. 1, 15. | geändert | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 4 Abs. 1, 15a. | eingefügt | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 6 Abs. 1, 1a. | eingefügt | SBE I/5 122 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 21.05.1978 | 01.01.1979 | Art. 7 Abs. 1, 14. | geändert | SBE I/5 122 |
-|---|---|---|---|---|
 | 21.05.1978 | 01.01.1979 | Art. 7 Abs. 1, 15. | aufgehoben | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 7 Abs. 1, 17. | geändert | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 7 Abs. 1, 18. | geändert | SBE I/5 122 |
@@ -2234,8 +1825,7 @@ source_format: "pdf"
 | 21.05.1978 | 01.01.1979 | Art. 47 | totalrevidiert | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 49 Abs. 1 | geändert | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 49 Abs. 2 | geändert | SBE I/5 122 |
-| 21.05.1978 | 01.01.1979 | Art. 50 Abs. 2 | geändert | SBE I/5 122 |
-| 21.05.1978 | 01.01.1979 | Art. 50 Abs. 3 | eingefügt | SBE I/5 122 |
+| 21.05.1978 | 01.01.1979 | Art. 50 | totalrevidiert | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 51 | totalrevidiert | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 52 Abs. 1 | geändert | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 52 Abs. 2 | geändert | SBE I/5 122 |
@@ -2250,23 +1840,16 @@ source_format: "pdf"
 | 21.05.1978 | 01.01.1979 | Art. 63 | totalrevidiert | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 66 Abs. 1 | geändert | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 76 Abs. 1 | geändert | SBE I/5 122 |
-| 21.05.1978 | 01.01.1979 | Art. 83 Abs. 2 | geändert | SBE I/5 122 |
 | 21.05.1978 | 01.01.1979 | Art. 227 | totalrevidiert | SBE I/5 122 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 21.05.1978 | 01.04.1978 | Art. 252 Abs. 1 | geändert | SBE I/5 122 |
-|---|---|---|---|---|
 | 04.05.1980 | 01.01.1981 | Art. 66 | totalrevidiert | SBE I/11 355, 356 |
-| 04.05.1980 | 04.05.1980 | Art. 67 Abs. 3 | eingefügt | SBE I/11 355, 356 |
+| 04.05.1980 | 04.05.1980 | Art. 67 | totalrevidiert | SBE I/11 355, 356 |
 | 04.05.1980 | 04.05.1980 | Art. 169a Abs. 4 | eingefügt | SBE I/11, 355, 356 |
 | 04.05.1980 | 04.05.1980 | Art. 176a | totalrevidiert | SBE I/11, 355, 356 |
 | 03.05.1981 | 01.07.1981 | Art. 19 Abs. 1, d. | eingefügt | SBE II/1 36 |
 | 05.05.1985 | 05.05.1985 | Art. 6 Abs. 1, 7. | eingefügt | SBE II/9 417 |
 | 05.05.1985 | 05.05.1985 | Art. 7 Abs. 1, 1. | geändert | SBE II/9 419 |
-| 04.05.1986 | 01.01.1987 | Art. 50 Abs. 3 | geändert | SBE III/1 22 |
+| 04.05.1986 | 01.01.1987 | Art. 50 | totalrevidiert | SBE III/1 22 |
 | 03.05.1987 | 01.10.1987 | Art. 7 Abs. 1, 20. | aufgehoben | SBE III/3 196 |
 | 03.05.1987 | 01.10.1987 | Art. 8b | aufgehoben | SBE III/3 196 |
 | 03.05.1987 | 01.10.1987 | Art. 15 Abs. 1, 11. | aufgehoben | SBE III/3 196 |
@@ -2299,13 +1882,7 @@ source_format: "pdf"
 | 03.05.1987 | 01.10.1987 | Art. 139 Abs. 7 | geändert | SBE III/3 196 |
 | 03.05.1987 | 01.10.1987 | Art. 139a Abs. 1 | geändert | SBE III/3 196 |
 | 03.05.1987 | 01.10.1987 | Art. 140 Abs. 2 | geändert | SBE III/3 196 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 03.05.1987 | 01.10.1987 | Art. 149 Abs. 1 | geändert | SBE III/3 196 |
-|---|---|---|---|---|
 | 03.05.1987 | 01.10.1987 | Art. 149 Abs. 2 | geändert | SBE III/3 196 |
 | 03.05.1987 | 01.10.1987 | Art. 156 | totalrevidiert | SBE III/3 196 |
 | 03.05.1987 | 01.10.1987 | Art. 157 Abs. 1 | geändert | SBE III/3 196 |
@@ -2346,13 +1923,7 @@ source_format: "pdf"
 | 03.05.1987 | 01.01.1988 | Art. 7 Abs. 2 | geändert | SBE III/3 241 |
 | 03.05.1987 | 01.01.1988 | Art. 7 Abs. 3 | geändert | SBE III/3 241 |
 | 03.05.1987 | 01.01.1988 | Art. 9 | totalrevidiert | SBE III/3 241 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 03.05.1987 | 01.01.1988 | Art. 15 Abs. 1, 2. | aufgehoben | SBE III/3 241 |
-|---|---|---|---|---|
 | 03.05.1987 | 01.01.1988 | Art. 15 Abs. 1, 6a. | geändert | SBE III/3 241 |
 | 03.05.1987 | 01.01.1988 | Art. 15 Abs. 1, 20. | aufgehoben | SBE III/3 241 |
 | 03.05.1987 | 01.01.1988 | Art. 15a | totalrevidiert | SBE III/3 241 |
@@ -2393,17 +1964,11 @@ source_format: "pdf"
 | 03.05.1987 | 01.10.1987 | Art. 177 Abs. 1 | geändert | SBE III/3 260 |
 | 03.05.1987 | 01.10.1987 | Art. 188 | totalrevidiert | SBE III/3 260 |
 | 05.05.1991 | 01.01.1992 | Art. 32 | totalrevidiert | SBE V/1 1 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 05.05.1991 | 01.01.1992 | Art. 95 | totalrevidiert | SBE V/1 1 |
-|---|---|---|---|---|
 | 05.05.1991 | 01.01.1992 | Art. 237 | totalrevidiert | SBE V/1 1 |
 | 02.05.1993 | 01.07.1994 | Art. 9 | totalrevidiert | SBE V/5 269 |
 | 02.05.1993 | 01.07.1994 | Art. 9a | eingefügt | SBE V/5 269 |
-| 02.05.1993 | 01.07.1994 | Art. 64 Abs. 2 | geändert | SBE V/5 269 |
+| 02.05.1993 | 01.07.1994 | Art. 64 | totalrevidiert | SBE V/5 269 |
 | 02.05.1993 | 01.07.1994 | Art. 65 | totalrevidiert | SBE V/5 269 |
 | 02.05.1993 | 01.07.1994 | Art. 74 | totalrevidiert | SBE V/5 269 |
 | 02.05.1993 | 01.07.1994 | Art. 89 Abs. 1 | geändert | SBE V/5 269 |
@@ -2417,8 +1982,7 @@ source_format: "pdf"
 | 02.05.1993 | 01.07.1994 | Art. 227a Abs. 1 | geändert | SBE V/5 269 |
 | 02.05.1993 | 01.07.1994 | Art. 232 Abs. 3 | geändert | SBE V/5 269 |
 | 07.05.1995 | 01.01.1996 | Art. 43 Abs. 1 | geändert | SBE VI/1 75 |
-| 07.05.1995 | 01.01.1996 | Art. 50 Abs. 1 | geändert | SBE VI/1 75 |
-| 07.05.1995 | 01.01.1996 | Art. 50 Abs. 3 | aufgehoben | SBE VI/1 75 |
+| 07.05.1995 | 01.01.1996 | Art. 50 | totalrevidiert | SBE VI/1 75 |
 | 07.05.1995 | 01.01.1996 | Art. 50a | aufgehoben | SBE VI/1 75 |
 | 07.05.1995 | 01.01.1996 | Art. 53b | aufgehoben | SBE VI/1 75 |
 | 07.05.1995 | 01.01.1996 | Art. 169a | aufgehoben | SBE VI/1 83 |
@@ -2440,18 +2004,12 @@ source_format: "pdf"
 | 07.05.2000 | 07.05.2000 | Art. 1 | totalrevidiert | SBE VII/5 156 |
 | 07.05.2000 | 07.05.2000 | Art. 6 Abs. 1, 1a. | geändert | SBE VII/5 156 |
 | 07.05.2000 | 07.05.2000 | Art. 6 Abs. 1, 1b. | eingefügt | SBE VII/5 156 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 07.05.2000 | 07.05.2000 | Art. 7 Abs. 1, 8. | geändert | SBE VII/5 156 |
-|---|---|---|---|---|
 | 07.05.2000 | 07.05.2000 | Art. 7 Abs. 1, 8a. | eingefügt | SBE VII/5 156 |
 | 07.05.2000 | 07.05.2000 | Art. 7 Abs. 1, 9. | aufgehoben | SBE VII/5 156 |
 | 07.05.2000 | 07.05.2000 | Art. 7 Abs. 1, 10. | geändert | SBE VII/5 156 |
 | 07.05.2000 | 07.05.2000 | Art. 7 Abs. 1, 11. | geändert | SBE VII/5 156 |
-| 07.05.2000 | 07.05.2000 | Art. 9a Abs. 2, 1a. | aufgehoben | SBE VII/5 156 |
+| 07.05.2000 | 07.05.2000 | Art. 9a | totalrevidiert | SBE VII/5 156 |
 | 07.05.2000 | 07.05.2000 | Art. 10 Abs. 1, 1. | aufgehoben | SBE VII/5 156 |
 | 07.05.2000 | 07.05.2000 | Art. 12 Abs. 1, 2. | aufgehoben | SBE VII/5 156 |
 | 07.05.2000 | 07.05.2000 | Art. 12 Abs. 1, 3. | aufgehoben | SBE VII/5 156 |
@@ -2487,13 +2045,7 @@ source_format: "pdf"
 | 05.05.2002 | 01.07.2002 | Art. 31 | aufgehoben | SBE VIII/4 195 |
 | 05.05.2002 | 01.07.2002 | Art. 32 | totalrevidiert | SBE VIII/4 195 |
 | 05.05.2002 | 01.07.2002 | Art. 32a | totalrevidiert | SBE VIII/4 195 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 05.05.2002 | 01.07.2002 | Art. 33 | aufgehoben | SBE VIII/4 195 |
-|---|---|---|---|---|
 | 05.05.2002 | 01.07.2002 | Art. 22 Abs. 2 | aufgehoben | SBE VIII/4 254 |
 | 05.05.2002 | 01.07.2002 | Art. 44 Abs. 2 | geändert | SBE VIII/4 254 |
 | 05.05.2002 | 01.07.2002 | Art. 46 Abs. 2 | geändert | SBE VIII/4 254 |
@@ -2524,23 +2076,15 @@ source_format: "pdf"
 | 07.05.2006 | 07.05.2006 | Art. 43 Abs. 3 | geändert | SBE X/1 24 |
 | 07.05.2006 | 07.05.2006 | Art. 44 Abs. 1 | geändert | SBE X/1 24 |
 | 07.05.2006 | 07.05.2006 | Art. 52 Abs. 1 | geändert | SBE X/1 24 |
-| 07.05.2006 | 07.05.2006 | Art. 53a Abs. 2 | geändert | SBE X/1 24 |
-| 07.05.2006 | 07.05.2006 | Art. 53a Abs. 3 | geändert | SBE X/1 24 |
+| 07.05.2006 | 07.05.2006 | Art. 53a | totalrevidiert | SBE X/1 24 |
 | 07.05.2006 | 07.05.2006 | Art. 64 | totalrevidiert | SBE X/1 24 |
-| 07.05.2006 | 07.05.2006 | Art. 67 Abs. 1 | geändert | SBE X/1 24 |
-| 07.05.2006 | 07.05.2006 | Art. 67 Abs. 2 | geändert | SBE X/1 24 |
+| 07.05.2006 | 07.05.2006 | Art. 67 | totalrevidiert | SBE X/1 24 |
 | 07.05.2006 | 07.05.2006 | Art. 72 Abs. 2 | geändert | SBE X/1 24 |
 | 07.05.2006 | 07.05.2006 | Art. 74 | totalrevidiert | SBE X/1 24 |
 | 07.05.2006 | 07.05.2006 | Art. 75 | totalrevidiert | SBE X/1 24 |
 | 07.05.2006 | 07.05.2006 | Art. 93 | totalrevidiert | SBE X/1 24 |
 | 07.05.2006 | 07.05.2006 | Art. 94 Abs. 2 | geändert | SBE X/1 24 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 07.05.2006 | 07.05.2006 | Art. 94 Abs. 3 | geändert | SBE X/1 24 |
-|---|---|---|---|---|
 | 07.05.2006 | 07.05.2006 | Art. 94 Abs. 4 | geändert | SBE X/1 24 |
 | 07.05.2006 | 07.05.2006 | Art. 98 Abs. 2 | geändert | SBE X/1 24 |
 | 07.05.2006 | 07.05.2006 | Art. 99 | totalrevidiert | SBE X/1 24 |
@@ -2581,13 +2125,7 @@ source_format: "pdf"
 | 06.05.2007 | 01.01.2008 | Art. 19 | aufgehoben | SBE X/5 274 |
 | 06.05.2007 | 01.01.2008 | Art. 20 | aufgehoben | SBE X/5 274 |
 | 06.05.2007 | 01.01.2008 | Art. 21 | aufgehoben | SBE X/5 274 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 06.05.2007 | 01.01.2008 | Art. 22 | aufgehoben | SBE X/5 274 |
-|---|---|---|---|---|
 | 06.05.2007 | 01.01.2008 | Art. 23 | aufgehoben | SBE X/5 274 |
 | 06.05.2007 | 01.01.2008 | Art. 24 | aufgehoben | SBE X/5 274 |
 | 06.05.2007 | 01.01.2008 | Art. 25 | aufgehoben | SBE X/5 274 |
@@ -2606,13 +2144,12 @@ source_format: "pdf"
 | 06.05.2007 | 01.01.2008 | Art. 47 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 48 Abs. 2 | geändert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 49 Abs. 1 | geändert | SBE X/5 300 |
-| 06.05.2007 | 01.01.2008 | Art. 50 Abs. 1 | geändert | SBE X/5 300 |
+| 06.05.2007 | 01.01.2008 | Art. 50 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 52 Abs. 1 | geändert | SBE X/5 300 |
-| 06.05.2007 | 01.01.2008 | Art. 53a Abs. 1 | geändert | SBE X/5 300 |
-| 06.05.2007 | 01.01.2008 | Art. 53a Abs. 2 | geändert | SBE X/5 300 |
+| 06.05.2007 | 01.01.2008 | Art. 53a | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 55 Abs. 1 | geändert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 63 | totalrevidiert | SBE X/5 300 |
-| 06.05.2007 | 01.01.2008 | Titel 2.3.4.1a. | eingefügt | SBE X/5 300 |
+| 06.05.2007 | 01.01.2008 | Titel 2.3.4.1. | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 63a | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 63b | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 63c | eingefügt | SBE X/5 300 |
@@ -2623,18 +2160,12 @@ source_format: "pdf"
 | 06.05.2007 | 01.01.2008 | Art. 64 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 65 | aufgehoben | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 66 | totalrevidiert | SBE X/5 300 |
-| 06.05.2007 | 01.01.2008 | Titel 2.3.4.1b.2. | eingefügt | SBE X/5 300 |
+| 06.05.2007 | 01.01.2008 | Titel 2.3.4.2b | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 66a | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 66b Abs. 2 | geändert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 66c | totalrevidiert | SBE X/5 300 |
-| 06.05.2007 | 01.01.2008 | Art. 66d Abs. 4 | geändert | SBE X/5 300 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
+| 06.05.2007 | 01.01.2008 | Art. 66d | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 66e | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|---|
 | 06.05.2007 | 01.01.2008 | Titel 2.3.4.1c. | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Titel 2.3.4.1c.1. | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 67 | totalrevidiert | SBE X/5 300 |
@@ -2654,7 +2185,7 @@ source_format: "pdf"
 | 06.05.2007 | 01.01.2008 | Art. 81 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 82 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 83 | totalrevidiert | SBE X/5 300 |
-| 06.05.2007 | 01.01.2008 | Art. 85 Abs. 2 | geändert | SBE X/5 300 |
+| 06.05.2007 | 01.01.2008 | Art. 85 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 86 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 87 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 88 | totalrevidiert | SBE X/5 300 |
@@ -2675,13 +2206,7 @@ source_format: "pdf"
 | 06.05.2007 | 01.01.2008 | Titel 2.4.4. | geändert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 105 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 108 | totalrevidiert | SBE X/5 300 |
-
-## III B/1/1
-
-## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
-
 | 06.05.2007 | 01.01.2008 | Art. 109 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|---|
 | 06.05.2007 | 01.01.2008 | Art. 110 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Titel 2.4.5. | geändert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 112 Abs. 3 | geändert | SBE X/5 300 |
@@ -2689,9 +2214,9 @@ source_format: "pdf"
 | 06.05.2007 | 01.01.2008 | Art. 113 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 114 Abs. 1 | geändert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 117 | totalrevidiert | SBE X/5 300 |
-| 06.05.2007 | 01.01.2008 | Titel 2.4.7. | eingefügt | SBE X/5 300 |
-| 06.05.2007 | 01.01.2008 | Art. 119 | totalrevidiert | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Titel 2.4.8. | eingefügt | SBE X/5 300 |
+| 06.05.2007 | 01.01.2008 | Art. 119 | totalrevidiert | SBE X/5 300 |
+| 06.05.2007 | 01.01.2008 | Titel 2.4.9. | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 119c | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Titel 3.9. | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Titel 3.9.1. | eingefügt | SBE X/5 300 |
@@ -2700,7 +2225,7 @@ source_format: "pdf"
 | 06.05.2007 | 01.01.2008 | Art. 257 | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Titel 3.9.3. | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 258 | eingefügt | SBE X/5 300 |
-| 06.05.2007 | 01.01.2008 | Titel 3.9.4. | eingefügt | SBE X/5 300 |
+| 06.05.2007 | 01.01.2008 | Titel 3.9.4 | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 259 | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Titel 3.9.5. | eingefügt | SBE X/5 300 |
 | 06.05.2007 | 01.01.2008 | Art. 260 | eingefügt | SBE X/5 300 |
@@ -2708,7 +2233,7 @@ source_format: "pdf"
 | 06.05.2007 | 01.01.2008 | Art. 261 | eingefügt | SBE X/5 300 |
 | 02.05.2010 | 01.01.2011 | Art. 252 Abs. 1 | aufgehoben | SBE XI/5 350 |
 | 02.05.2010 | 01.07.2011 | Art. 227 Abs. 1, 2. | geändert | SBE XI/5 378 |
-| 02.05.2010 | 01.01.2011 | Art. 69 Abs. 3 | geändert | SBE XI/6 400 |
+| 02.05.2010 | 01.01.2011 | Art. 69 | totalrevidiert | SBE XI/6 400 |
 | 06.05.2012 | 01.01.2012 | Art. 141 Abs. 1 | geändert | SBE XII/4 233 |
 | 06.05.2012 | 01.01.2012 | Art. 189 Abs. 1 | geändert | SBE XII/4 233 |
 | 06.05.2012 | 01.01.2012 | Titel 2.5.9. | geändert | SBE XII/4 233 |
@@ -2722,1807 +2247,123 @@ source_format: "pdf"
 | 06.05.2012 | 01.01.2012 | Art. 235a | eingefügt | SBE XII/4 233 |
 | 06.05.2012 | 01.01.2012 | Art. 236 | totalrevidiert | SBE XII/4 233 |
 | 06.05.2012 | 01.01.2012 | Art. 239b | eingefügt | SBE XII/4 233 |
-
-## III B/1/1
-
-## Änderungstabelle - Nach Artikel
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-### Art. 1 <a id="art-1-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 1 <a id="art-1-3"></a>
-
-| 21.05.1978 | 01.01.1979 | totalrevidiert | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 1 <a id="art-1-4"></a>
-
-| 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 1 <a id="art-1-5"></a>
-
-| 07.05.2000 | 07.05.2000 | totalrevidiert | SBE VII/5 156 |
-|---|---|---|---|
-
-### Art. 1 <a id="art-1-6"></a>
-
-| 06.05.2001 | 01.01.2002 | totalrevidiert | SBE VIII/1 1 |
-|---|---|---|---|
-
-### Art. 2 <a id="art-2-2"></a>
-
-| 08.05.1938 | 08.05.1938 | totalrevidiert | N 2 74, 77 |
-|---|---|---|---|
-
-### Art. 2 <a id="art-2-3"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 2 <a id="art-2-4"></a>
-
-| 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 1 | |
-|---|---|---|---|---|
-| Art. 2 Abs. 1 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 2 Abs. 4 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-
-### Art. 2a <a id="art-2a-2"></a>
-
-| 05.05.1968 | 01.07.1971 | eingefügt | N 35 2578 |
-|---|---|---|---|
-
-### Art. 2a <a id="art-2a-3"></a>
-
-| 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 2a <a id="art-2a-4"></a>
-
-| 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 1 |
-|---|---|---|---|
-
-### Art. 2b <a id="art-2b-2"></a>
-
-| 05.05.1968 | 01.07.1971 | eingefügt | N 35 2578 |
-|---|---|---|---|
-
-### Art. 2b <a id="art-2b-3"></a>
-
-| 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 1 | |
-|---|---|---|---|---|
-| Art. 2b Abs. 1 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 2b Abs. 1, 15a. | 21.05.1978 | 01.01.1979 | eingefügt | SBE I/5 122 |
-
-### Art. 3 <a id="art-3-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 3 <a id="art-3-3"></a>
-
-| 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 1 |
-|---|---|---|---|
-
-### Art. 4 <a id="art-4-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 4 <a id="art-4-3"></a>
-
-| 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 1 | |
-|---|---|---|---|---|
-| Art. 4 Abs. 1 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 4 Abs. 1, 15. | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 4 Abs. 1, 15a. | 21.05.1978 | 01.01.1979 | eingefügt | SBE I/5 122 |
-
-### Art. 5 <a id="art-5-2"></a>
-
-| 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 1 |
-|---|---|---|---|
-
-### Art. 6 <a id="art-6-2"></a>
-
-| 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 1 | |
-|---|---|---|---|---|
-| Art. 6 Abs. 1 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 6 Abs. 1, 1a. | 21.05.1978 | 01.01.1979 | eingefügt | SBE I/5 122 |
-| Art. 6 Abs. 1, 1a. | 07.05.2000 | 07.05.2000 | geändert | SBE VII/5 156 |
-| Art. 6 Abs. 1, 1b. | 07.05.2000 | 07.05.2000 | eingefügt | SBE VII/5 156 |
-| Art. 6 Abs. 1, 4. | 05.05.1968 | 01.07.1971 | aufgehoben | N 35 2578 |
-| Art. 6 Abs. 1, 5. | 05.05.1968 | 01.07.1971 | aufgehoben | N 35 2578 |
-| Art. 6 Abs. 1, 6. | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-| Art. 6 Abs. 1, 7. | 05.05.1985 | 05.05.1985 | eingefügt | SBE II/9 417 |
-| Art. 6 Abs. 2 | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-| Art. 6 Abs. 3 | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-| Art. 6 Abs. 3 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-| Art. 6 Abs. 4 | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-|---|---|---|---|---|
-
-### Art. 7 <a id="art-7-2"></a>
-
-| 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 1 | |
-|---|---|---|---|---|
-| Art. 7 Abs. 1, 1. | 05.05.1985 | 05.05.1985 | geändert | SBE II/9 419 |
-| Art. 7 Abs. 1, 1. | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 7 Abs. 1, 4. | 05.05.1968 | 01.07.1971 | aufgehoben | N 35 2578 |
-| Art. 7 Abs. 1, 8. | 07.05.2000 | 07.05.2000 | geändert | SBE VII/5 156 |
-| Art. 7 Abs. 1, 8a. | 07.05.2000 | 07.05.2000 | eingefügt | SBE VII/5 156 |
-| Art. 7 Abs. 1, 9. | 07.05.2000 | 07.05.2000 | aufgehoben | SBE VII/5 156 |
-| Art. 7 Abs. 1, 10. | 07.05.2000 | 07.05.2000 | geändert | SBE VII/5 156 |
-| Art. 7 Abs. 1, 11. | 07.05.2000 | 07.05.2000 | geändert | SBE VII/5 156 |
-| Art. 7 Abs. 1, 12. | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 7 Abs. 1, 13. | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 7 Abs. 1, 13a. | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 7 Abs. 1, 14. | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 7 Abs. 1, 15. | 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
-| Art. 7 Abs. 1, 16. | 06.05.1973 | 01.04.1973 | geändert | N 37 2780 |
-| Art. 7 Abs. 1, 17. | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 7 Abs. 1, 18. | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 7 Abs. 1, 18a. | 21.05.1978 | 01.01.1979 | eingefügt | SBE I/5 122 |
-| Art. 7 Abs. 1, 18b. | 21.05.1978 | 01.01.1979 | eingefügt | SBE I/5 122 |
-| Art. 7 Abs. 1, 20. | 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 196 |
-| Art. 7 Abs. 1, 24. | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-| Art. 7 Abs. 1, 25. | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-| Art. 7 Abs. 2 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 7 Abs. 3 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-
-### Art. 8 <a id="art-8-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 8 <a id="art-8-3"></a>
-
-| 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 1 |
-|---|---|---|---|
-
-### Art. 8a <a id="art-8a-2"></a>
-
-| 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 1 |
-|---|---|---|---|
-
-### Art. 8b <a id="art-8b-2"></a>
-
-| 21.05.1978 | 01.01.1979 | eingefügt | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 8b <a id="art-8b-3"></a>
-
-| 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 9 <a id="art-9-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 9 <a id="art-9-3"></a>
-
-| 21.05.1978 | 01.01.1979 | totalrevidiert | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 9 <a id="art-9-4"></a>
-
-| 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 9 <a id="art-9-5"></a>
-
-| 02.05.1993 | 01.07.1994 | totalrevidiert | SBE V/5 269 |
-|---|---|---|---|
-
-### Art. 9 <a id="art-9-6"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 9a <a id="art-9a-2"></a>
-
-| 02.05.1993 | 01.07.1994 | eingefügt | SBE V/5 269 |
-|---|---|---|---|
-
-### Art. 9a <a id="art-9a-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 9a Abs. 2, 1a. | 07.05.2000 | 07.05.2000 | aufgehoben | SBE VII/5 156 |
-
-### Art. 10 <a id="art-10-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 10 Abs. 1, 1. | 07.05.2000 | 07.05.2000 | aufgehoben | SBE VII/5 156 |
-
-### Art. 11 <a id="art-11-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-| Art. 12 Abs. 1, 2. | 07.05.2000 | 07.05.2000 | aufgehoben | SBE VII/5 156 |
-|---|---|---|---|---|
-| Art. 12 Abs. 1, 3. | 07.05.2000 | 07.05.2000 | aufgehoben | SBE VII/5 156 |
-| Art. 12 Abs. 1, 4. | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 12 Abs. 1, 5. | 05.05.1968 | 01.07.1971 | aufgehoben | N 35 2578 |
-| Art. 13 Abs. 1, 1. | 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
-| Art. 13 Abs. 1, 2. | 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
-| Art. 13 Abs. 1, 3. | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 13 Abs. 2 | 07.05.2000 | 07.05.2000 | aufgehoben | SBE VII/5 156 |
-| Art. 13 Abs. 3 | 07.05.2000 | 07.05.2000 | aufgehoben | SBE VII/5 156 |
-| Art. 15 Abs. 1, 1. | 07.05.2000 | 07.05.2000 | aufgehoben | SBE VII/5 156 |
-| Art. 15 Abs. 1, 2. | 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 |
-| Art. 15 Abs. 1, 4. | 06.05.2001 | 06.05.2001 | aufgehoben | SBE VII/9 446 |
-| Art. 15 Abs. 1, 5. | 06.05.2001 | 06.05.2001 | aufgehoben | SBE VII/9 446 |
-| Art. 15 Abs. 1, 6. | 07.05.2000 | 07.05.2000 | aufgehoben | SBE VII/5 156 |
-| Art. 15 Abs. 1, 6a. | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 15 Abs. 1, 6a. | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 24 |
-| Art. 15 Abs. 1, 7. | 06.05.1973 | 01.04.1973 | geändert | N 37 2780 |
-| Art. 15 Abs. 1, 7. | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 24 |
-| Art. 15 Abs. 1, 8. | 06.05.1973 | 01.04.1973 | aufgehoben | N 37 2780 |
-| Art. 15 Abs. 1, 9. | 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
-| Art. 15 Abs. 1, 10. | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 300 |
-| Art. 15 Abs. 1, 11. | 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 196 |
-| Art. 15 Abs. 1, 13. | 05.05.1968 | 01.07.1971 | aufgehoben | N 35 2578 |
-| Art. 15 Abs. 1, 14. | 05.05.1968 | 01.07.1971 | aufgehoben | N 35 2578 |
-| Art. 15 Abs. 1, 15. | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 24 |
-| Art. 15 Abs. 1, 20. | 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 |
-
-### Art. 15a <a id="art-15a-2"></a>
-
-| 06.05.1973 | 01.04.1973 | eingefügt | N 37 2780 |
-|---|---|---|---|
-
-### Art. 15a <a id="art-15a-3"></a>
-
-| 21.05.1978 | 01.01.1979 | totalrevidiert | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 15a <a id="art-15a-4"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 15a <a id="art-15a-5"></a>
-
-| 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 15a <a id="art-15a-6"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 15a <a id="art-15a-7"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 15b <a id="art-15b-2"></a>
-
-| 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 15b <a id="art-15b-3"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 15b Abs. 2 | 07.05.2000 | 07.05.2000 | geändert | SBE VII/5 156 |
-| Art. 15b Abs. 3 | 07.05.2000 | 07.05.2000 | eingefügt | SBE VII/5 156 |
-| Art. 15b Abs. 3 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 2 |
-
-### Art. 15c <a id="art-15c-2"></a>
-
-| 06.05.2001 | 06.05.2001 | eingefügt | SBE VII/9 446 | |
-|---|---|---|---|---|
-| Art. 15c Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 15c Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 15c Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-### Art. 16 <a id="art-16-2"></a>
-
-| 06.05.2001 | 06.05.2001 | aufgehoben | SBE VII/9 446 |
-|---|---|---|---|
-
-### Art. 17 <a id="art-17-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 17 <a id="art-17-3"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 17 <a id="art-17-4"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 17 Abs. 4 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 17 Abs. 4a | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-| Art. 17 Abs. 5 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-
-### Art. 17a <a id="art-17a-2"></a>
-
-| 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 17b <a id="art-17b-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 17b <a id="art-17b-3"></a>
-
-| 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 17c <a id="art-17c-2"></a>
-
-| 06.05.2001 | 06.05.2001 | eingefügt | SBE VII/9 446 |
-|---|---|---|---|
-
-### Art. 17c <a id="art-17c-3"></a>
-
-| 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 18 <a id="art-18-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 18 <a id="art-18-3"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 | |
-|---|---|---|---|---|
-| Art. 18 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Titel 2.1.1. | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 274 |
-
-### Art. 19 <a id="art-19-2"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 274 | |
-|---|---|---|---|---|
-| Art. 19 Abs. 1, a. | 06.05.1973 | 01.04.1973 | geändert | N 37 2780 |
-| Art. 19 Abs. 1, a. | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 19 Abs. 1, b. | 06.05.1951 | 06.05.1951 | geändert | N 15 854 |
-| Art. 19 Abs. 1, b. | 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
-| Art. 19 Abs. 1, d. | 03.05.1981 | 01.07.1981 | eingefügt | SBE II/1 36 |
-
-### Art. 20 <a id="art-20-2"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 274 |
-|---|---|---|---|
-
-### Art. 21 <a id="art-21-2"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 274 |
-|---|---|---|---|
-
-### Art. 22 <a id="art-22-2"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 274 | |
-|---|---|---|---|---|
-| Art. 22 Abs. 2 | 05.05.2002 | 01.07.2002 | aufgehoben | SBE VIII/4 254 |
-
-### Art. 23 <a id="art-23-2"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 274 | |
-|---|---|---|---|---|
-| Art. 23 Abs. 2 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 23 Abs. 3 | 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
-
-### Art. 24 <a id="art-24-2"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 274 |
-|---|---|---|---|
-
-### Art. 25 <a id="art-25-2"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 274 |
-|---|---|---|---|
-
-### Art. 28 <a id="art-28-2"></a>
-
-| 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 29 <a id="art-29-2"></a>
-
-| 01.05.1977 | 01.01.1979 | totalrevidiert | SBE I/2 34 |
-|---|---|---|---|
-
-### Art. 29 <a id="art-29-3"></a>
-
-| 07.05.2000 | 07.05.2000 | totalrevidiert | SBE VII/5 156 |
-|---|---|---|---|
-
-### Art. 29 <a id="art-29-4"></a>
-
-| 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 195 |
-|---|---|---|---|
-
-### Art. 30 <a id="art-30-2"></a>
-
-| 01.05.1977 | 01.01.1979 | totalrevidiert | SBE I/2 34 |
-|---|---|---|---|
-
-### Art. 30 <a id="art-30-3"></a>
-
-| 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 195 |
-|---|---|---|---|
-
-### Art. 30 <a id="art-30-4"></a>
-
-| 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 30 Abs. 4 | 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 |
-
-### Art. 31 <a id="art-31-2"></a>
-
-| 05.05.2002 | 01.07.2002 | aufgehoben | SBE VIII/4 195 | |
-|---|---|---|---|---|
-| Art. 31 Abs. 2 | 05.05.1996 | 01.01.1997 | geändert | SBE VI/3 225 |
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-| Art. 31 Abs. 3 | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-|---|---|---|---|---|
-| Art. 31 Abs. 3 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-| Art. 31 Abs. 3 | 07.05.2000 | 07.05.2000 | geändert | SBE VII/5 156 |
-
-### Art. 32 <a id="art-32-2"></a>
-
-| 05.05.1991 | 01.01.1992 | totalrevidiert | SBE V/1 1 |
-|---|---|---|---|
-
-### Art. 32 <a id="art-32-3"></a>
-
-| 07.05.2000 | 07.05.2000 | totalrevidiert | SBE VII/5 156 |
-|---|---|---|---|
-
-### Art. 32 <a id="art-32-4"></a>
-
-| 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 195 | |
-|---|---|---|---|---|
-| Art. 32 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 32a <a id="art-32a-2"></a>
-
-| 03.05.1998 | 04.09.1998 | eingefügt | SBE VII/1 27 |
-|---|---|---|---|
-
-### Art. 32a <a id="art-32a-3"></a>
-
-| 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 195 |
-|---|---|---|---|
-
-### Art. 32a <a id="art-32a-4"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 33 <a id="art-33-2"></a>
-
-| 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 33 <a id="art-33-3"></a>
-
-| 07.05.2000 | 07.05.2000 | totalrevidiert | SBE VII/5 156 |
-|---|---|---|---|
-
-### Art. 33 <a id="art-33-4"></a>
-
-| 05.05.2002 | 01.07.2002 | aufgehoben | SBE VIII/4 195 | |
-|---|---|---|---|---|
-| Art. 34 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 35 <a id="art-35-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 36 <a id="art-36-2"></a>
-
-| 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 42 <a id="art-42-2"></a>
-
-| 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 | |
-|---|---|---|---|---|
-| Art. 43 Abs. 1 | 07.05.1995 | 01.01.1996 | geändert | SBE VI/1 75 |
-| Art. 43 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 43 Abs. 3 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 43 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 44 <a id="art-44-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 44 Abs. 1 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 44 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 44 Abs. 2 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 254 |
-
-### Art. 45 <a id="art-45-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 45 Abs. 1 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 45 Abs. 2 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 46 Abs. 1 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 46 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 46 Abs. 2 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 254 |
-| Art. 46 Abs. 4 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-
-### Art. 47 <a id="art-47-2"></a>
-
-| 21.05.1978 | 01.01.1979 | totalrevidiert | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 47 <a id="art-47-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 48 Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 49 Abs. 1 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 49 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 49 Abs. 2 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 50 Abs. 1 | 07.05.1995 | 01.01.1996 | geändert | SBE VI/1 75 |
-| Art. 50 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 50 Abs. 2 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-| Art. 50 Abs. 3 | 01.05.1966 | 01.05.1966 | aufgehoben | N 30 2134 |
-|---|---|---|---|---|
-| Art. 50 Abs. 3 | 21.05.1978 | 01.01.1979 | eingefügt | SBE I/5 122 |
-| Art. 50 Abs. 3 | 04.05.1986 | 01.01.1987 | geändert | SBE III/1 22 |
-| Art. 50 Abs. 3 | 07.05.1995 | 01.01.1996 | aufgehoben | SBE VI/1 75 |
-
-### Art. 50a <a id="art-50a-2"></a>
-
-| 07.05.1995 | 01.01.1996 | aufgehoben | SBE VI/1 75 |
-|---|---|---|---|
-
-### Art. 51 <a id="art-51-2"></a>
-
-| 21.05.1978 | 01.01.1979 | totalrevidiert | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 51 <a id="art-51-3"></a>
-
-| 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 | |
-|---|---|---|---|---|
-| Art. 52 Abs. 1 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 52 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 52 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 52 Abs. 2 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 52 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-
-### Art. 53 <a id="art-53-2"></a>
-
-| 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 | |
-|---|---|---|---|---|
-| Art. 53 Abs. 1 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 53 Abs. 2 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 53 Abs. 2 | 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 196 |
-
-### Art. 53a <a id="art-53a-2"></a>
-
-| 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 | |
-|---|---|---|---|---|
-| Art. 53a Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 53a Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 53a Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 53a Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 53b <a id="art-53b-2"></a>
-
-| 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 53b <a id="art-53b-3"></a>
-
-| 07.05.1995 | 01.01.1996 | aufgehoben | SBE VI/1 75 |
-|---|---|---|---|
-
-### Art. 53c <a id="art-53c-2"></a>
-
-| 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 54 <a id="art-54-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 54 <a id="art-54-3"></a>
-
-| 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 | |
-|---|---|---|---|---|
-| Art. 55 Abs. 1 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 55 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 55 Abs. 2 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 55 Abs. 2 | 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 |
-| Art. 55 Abs. 3 | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-| Art. 55 Abs. 3 | 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 |
-
-### Art. 56 <a id="art-56-2"></a>
-
-| 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 57 <a id="art-57-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 57 <a id="art-57-3"></a>
-
-| 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 58 <a id="art-58-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 58 <a id="art-58-3"></a>
-
-| 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 59 <a id="art-59-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 59 <a id="art-59-3"></a>
-
-| 21.05.1978 | 01.01.1979 | totalrevidiert | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 59 <a id="art-59-4"></a>
-
-| 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 60 <a id="art-60-2"></a>
-
-| 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
-|---|---|---|---|
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-### Art. 61 <a id="art-61-2"></a>
-
-| 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 62 <a id="art-62-2"></a>
-
-| 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 63 <a id="art-63-2"></a>
-
-| 21.05.1978 | 01.01.1979 | totalrevidiert | SBE I/5 122 |
-|---|---|---|---|
-
-### Art. 63 <a id="art-63-3"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 63 <a id="art-63-4"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 2.3.4.1a. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 63a <a id="art-63a-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 63b <a id="art-63b-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 63c <a id="art-63c-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 63d <a id="art-63d-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 63e <a id="art-63e-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 2.3.4.1b. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-| Titel 2.3.4.1b.1. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 64 <a id="art-64-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 64 <a id="art-64-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 64 Abs. 1 | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-| Art. 64 Abs. 2 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 269 |
-
-### Art. 65 <a id="art-65-2"></a>
-
-| 07.05.1950 | 07.05.1950 | totalrevidiert | N 14 814 |
-|---|---|---|---|
-
-### Art. 65 <a id="art-65-3"></a>
-
-| 02.05.1993 | 01.07.1994 | totalrevidiert | SBE V/5 269 |
-|---|---|---|---|
-
-### Art. 65 <a id="art-65-4"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 66 <a id="art-66-2"></a>
-
-| 04.05.1980 | 01.01.1981 | totalrevidiert | SBE I/11 355, 356 |
-|---|---|---|---|
-
-### Art. 66 <a id="art-66-3"></a>
-
-| 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 66 <a id="art-66-4"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 66 Abs. 1 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Titel 2.3.4.1b.2. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 66a <a id="art-66a-2"></a>
-
-| 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 66a <a id="art-66a-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 66b <a id="art-66b-2"></a>
-
-| 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 | |
-|---|---|---|---|---|
-| Art. 66b Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-
-### Art. 66c <a id="art-66c-2"></a>
-
-| 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 66c <a id="art-66c-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 66d <a id="art-66d-2"></a>
-
-| 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 | |
-|---|---|---|---|---|
-| Art. 66d Abs. 4 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-
-### Art. 66e <a id="art-66e-2"></a>
-
-| 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 |
-|---|---|---|---|
-
-### Art. 66e <a id="art-66e-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 2.3.4.1c. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-| Titel 2.3.4.1c.1. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 67 <a id="art-67-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 67 <a id="art-67-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 67 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 67 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-| Art. 67 Abs. 3 | 04.05.1980 | 04.05.1980 | eingefügt | SBE I/11 355, 356 |
-|---|---|---|---|---|
-| Titel 2.3.4.1c.2. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 67a <a id="art-67a-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 67a <a id="art-67a-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 68 <a id="art-68-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 68 <a id="art-68-3"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 69 <a id="art-69-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 69 <a id="art-69-3"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 69 <a id="art-69-4"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 69 Abs. 3 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 400 |
-
-### Art. 70 <a id="art-70-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 70 <a id="art-70-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 70 Abs. 1 | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-
-### Art. 71 <a id="art-71-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 71 <a id="art-71-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 72 <a id="art-72-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 72 <a id="art-72-3"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 72 <a id="art-72-4"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 72 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 73 <a id="art-73-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 73 <a id="art-73-3"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 74 <a id="art-74-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 74 <a id="art-74-3"></a>
-
-| 02.05.1993 | 01.07.1994 | totalrevidiert | SBE V/5 269 |
-|---|---|---|---|
-
-### Art. 74 <a id="art-74-4"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 74 <a id="art-74-5"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 75 <a id="art-75-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 75 <a id="art-75-3"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 76 Abs. 1 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 76 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-
-### Art. 77 <a id="art-77-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 77 <a id="art-77-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 78 <a id="art-78-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 79 <a id="art-79-2"></a>
-
-| 07.05.1950 | 07.05.1950 | totalrevidiert | N 14 814 |
-|---|---|---|---|
-
-### Art. 79 <a id="art-79-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 80 <a id="art-80-2"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 81 <a id="art-81-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 82 <a id="art-82-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 83 <a id="art-83-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 83 Abs. 2 | 21.05.1978 | 01.01.1979 | geändert | SBE I/5 122 |
-| Art. 85 Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-
-### Art. 86 <a id="art-86-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-### Art. 87 <a id="art-87-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 88 <a id="art-88-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 89 <a id="art-89-2"></a>
-
-| 07.05.1950 | 07.05.1950 | totalrevidiert | N 14 814 |
-|---|---|---|---|
-
-### Art. 89 <a id="art-89-3"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 89 Abs. 1 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 269 |
-| Art. 89 Abs. 3 | 05.05.1963 | 05.05.1963 | geändert | N 27 1769 |
-
-### Art. 90 <a id="art-90-2"></a>
-
-| 07.05.1950 | 07.05.1950 | totalrevidiert | N 14 814 |
-|---|---|---|---|
-
-### Art. 90 <a id="art-90-3"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 90 Abs. 1 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 269 |
-| Art. 90 Abs. 2 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 269 |
-| Art. 90 Abs. 4 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 269 |
-
-### Art. 91 <a id="art-91-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 91 <a id="art-91-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 91 Abs. 2 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 269 |
-
-### Art. 92 <a id="art-92-2"></a>
-
-| 01.05.1949 | 01.05.1949 | totalrevidiert | N 13 771 |
-|---|---|---|---|
-
-### Art. 92 <a id="art-92-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 93 <a id="art-93-2"></a>
-
-| 07.05.1950 | 07.05.1950 | totalrevidiert | N 14 814 |
-|---|---|---|---|
-
-### Art. 93 <a id="art-93-3"></a>
-
-| 02.05.1993 | 01.07.1994 | totalrevidiert | SBE V/5 269 |
-|---|---|---|---|
-
-### Art. 93 <a id="art-93-4"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 93 <a id="art-93-5"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 94 <a id="art-94-2"></a>
-
-| 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 94 Abs. 1 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 269 |
-| Art. 94 Abs. 2 | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-| Art. 94 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 94 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 94 Abs. 4 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 269 |
-| Art. 94 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 95 <a id="art-95-2"></a>
-
-| 05.05.1991 | 01.01.1992 | totalrevidiert | SBE V/1 1 |
-|---|---|---|---|
-
-### Art. 96 <a id="art-96-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 98 <a id="art-98-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 98 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 99 <a id="art-99-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 99 <a id="art-99-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 101 <a id="art-101-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 101 <a id="art-101-3"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 102 <a id="art-102-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 102 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 103 <a id="art-103-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 103 Abs. 1 | 03.05.1987 | 01.01.1988 | geändert | SBE III/3 241 |
-
-### Art. 104 <a id="art-104-2"></a>
-
-| 01.05.1977 | 01.01.1978 | totalrevidiert | SBE I/2 34 |
-|---|---|---|---|
-
-### Art. 104 <a id="art-104-3"></a>
-
-| 03.05.1987 | 01.01.1988 | aufgehoben | SBE III/3 241 |
-|---|---|---|---|
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-| Titel 2.4.3. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-|---|---|---|---|---|
-
-### Art. 104a <a id="art-104a-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 2.4.4. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-
-### Art. 105 <a id="art-105-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 108 <a id="art-108-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 109 <a id="art-109-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 110 <a id="art-110-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 2.4.5. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-
-### Art. 111 <a id="art-111-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 112 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 112 Abs. 3 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 112 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 112 Abs. 3 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Titel 2.4.6. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-
-### Art. 113 <a id="art-113-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Art. 114 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
-| Art. 116 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 117 <a id="art-117-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 2.4.7. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 119 <a id="art-119-2"></a>
-
-| 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 119a <a id="art-119a-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 119a <a id="art-119a-3"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 119b <a id="art-119b-2"></a>
-
-| 05.05.1968 | 01.07.1971 | aufgehoben | N 35 2578 | |
-|---|---|---|---|---|
-| Titel 2.4.8. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 119c <a id="art-119c-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-|---|---|---|---|
-
-### Art. 122 <a id="art-122-2"></a>
-
-| 03.05.1925 | 01.01.1926 | aufgehoben | LB 5 241 |
-|---|---|---|---|
-
-### Art. 123 <a id="art-123-2"></a>
-
-| 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 |
-|---|---|---|---|
-
-### Art. 124 <a id="art-124-2"></a>
-
-| 04.05.1952 | 04.05.1952 | totalrevidiert | N 16 882 |
-|---|---|---|---|
-
-### Art. 125 <a id="art-125-2"></a>
-
-| 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 |
-|---|---|---|---|
-
-### Art. 126 <a id="art-126-2"></a>
-
-| 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 |
-|---|---|---|---|
-
-### Art. 128 <a id="art-128-2"></a>
-
-| 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 | |
-|---|---|---|---|---|
-| Art. 129 Abs. 2 | 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 |
-
-### Art. 129<sup>bis</sup> <a id="art-129bis-2"></a>
-
-| 28.04.1935 | 28.04.1935 | eingefügt | LB 5 432 |
-|---|---|---|---|
-
-### Art. 129<sup>bis</sup> <a id="art-129bis-3"></a>
-
-| 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 |
-|---|---|---|---|
-
-### Art. 129<sup>ter</sup> <a id="art-129ter-2"></a>
-
-| 28.04.1935 | 28.04.1935 | eingefügt | LB 5 432 |
-|---|---|---|---|
-
-### Art. 129<sup>ter</sup> <a id="art-129ter-3"></a>
-
-| 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 |
-|---|---|---|---|
-
-### Art. 131 <a id="art-131-2"></a>
-
-| 04.05.1958 | 04.05.1958 | totalrevidiert | N 22 1329 |
-|---|---|---|---|
-
-### Art. 131 <a id="art-131-3"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 | |
-|---|---|---|---|---|
-| Art. 131 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 133 Abs. 2 | 04.05.1958 | 04.05.1958 | eingefügt | N 22 1329 |
-
-### Art. 134 <a id="art-134-2"></a>
-
-| 04.05.1958 | 04.05.1958 | totalrevidiert | N 22 1329 |
-|---|---|---|---|
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-### Art. 137 <a id="art-137-2"></a>
-
-| 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 137a <a id="art-137a-2"></a>
-
-| 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 196 | |
-|---|---|---|---|---|
-| Art. 139 Abs. 3 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 139 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 139 Abs. 4 | 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 196 |
-| Art. 139 Abs. 6 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 139 Abs. 7 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-
-### Art. 139a <a id="art-139a-2"></a>
-
-| 06.05.1934 | 06.05.1934 | totalrevidiert | LB 5 433 | |
-|---|---|---|---|---|
-| Art. 139a Abs. 1 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 139a Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 140 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 140 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 141 Abs. 1 | 06.05.2012 | 01.01.2012 | geändert | SBE XII/4 233 |
-| Art. 146 Abs. 1 | 07.05.1995 | 01.07.1995 | aufgehoben | SBE VI/1 97 |
-| Art. 146 Abs. 2 | 02.05.1971 | 01.07.1971 | eingefügt | N 35 2588 |
-| Art. 146 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 147 <a id="art-147-2"></a>
-
-| 01.05.1977 | 01.01.1978 | totalrevidiert | SBE I/2 34 | |
-|---|---|---|---|---|
-| Art. 148 Abs. 1, a. | 08.05.1938 | 08.05.1938 | geändert | N 2 74, 77 |
-| Art. 148 Abs. 1, e. | 02.05.1976 | 01.07.1976 | geändert | N 40 3015 |
-| Art. 148 Abs. 1, h. | 08.05.1938 | 08.05.1938 | eingefügt | N 2 74, 77 |
-| Art. 148 Abs. 1, i. | 02.05.1971 | 01.07.1971 | eingefügt | N 35 2588 |
-| Art. 148 Abs. 1, k. | 02.05.1971 | 01.07.1971 | eingefügt | N 35 2588 |
-| Art. 149 Abs. 1 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 149 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-
-### Art. 156 <a id="art-156-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 | |
-|---|---|---|---|---|
-| Art. 157 Abs. 1 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 157 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-
-### Art. 159 <a id="art-159-3"></a>
-
-| 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 |
-|---|---|---|---|
-
-### Art. 159<sup>bis</sup> <a id="art-159bis-2"></a>
-
-| 04.05.1930 | 04.05.1930 | eingefügt | LB 5 432 |
-|---|---|---|---|
-
-### Art. 159<sup>bis</sup> <a id="art-159bis-3"></a>
-
-| 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 |
-|---|---|---|---|
-
-### Art. 160 <a id="art-160-2"></a>
-
-| 04.05.1952 | 04.05.1952 | aufgehoben | N 16 882 | |
-|---|---|---|---|---|
-| Art. 161 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 162 Abs. 1 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 162 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 162 Abs. 4 | 05.05.1968 | 01.07.1971 | geändert | N 35 2578 |
-
-### Art. 164 <a id="art-164-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 164 <a id="art-164-3"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 166 <a id="art-166-2"></a>
-
-| 04.05.1947 | 04.05.1947 | totalrevidiert | N 11 665 |
-|---|---|---|---|
-
-### Art. 167 <a id="art-167-2"></a>
-
-| 06.05.1951 | 06.05.1951 | totalrevidiert | N 15 854 |
-|---|---|---|---|
-
-### Art. 167 <a id="art-167-3"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 167 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 260 |
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-### Art. 169a <a id="art-169a-2"></a>
-
-| 04.05.1947 | 04.05.1947 | eingefügt | N 11 665 |
-|---|---|---|---|
-
-### Art. 169a <a id="art-169a-3"></a>
-
-| 07.05.1995 | 01.01.1996 | aufgehoben | SBE VI/1 83 | |
-|---|---|---|---|---|
-| Art. 169a Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 260 |
-| Art. 169a Abs. 3 | 11.05.1975 | 01.07.1975 | geändert | N 39 2923 |
-| Art. 169a Abs. 4 | 04.05.1980 | 04.05.1980 | eingefügt | SBE I/11, 355, 356 |
-| Art. 169a Abs. 4 | 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 260 |
-
-### Art. 170 <a id="art-170-2"></a>
-
-| 06.05.1951 | 06.05.1951 | totalrevidiert | N 15 854 | |
-|---|---|---|---|---|
-| Art. 172 Abs. 2 | 04.05.1947 | 04.05.1947 | geändert | N 11 665 |
-| Art. 172 Abs. 2 | 06.05.1951 | 06.05.1951 | geändert | N 15 854 |
-
-### Art. 173 <a id="art-173-2"></a>
-
-| 06.05.1951 | 06.05.1951 | totalrevidiert | N 15 854 |
-|---|---|---|---|
-
-### Art. 175 <a id="art-175-2"></a>
-
-| 06.05.1951 | 06.05.1951 | totalrevidiert | N 15 854 |
-|---|---|---|---|
-
-### Art. 175 <a id="art-175-3"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 260 |
-|---|---|---|---|
-
-### Art. 175 <a id="art-175-4"></a>
-
-| 07.05.1995 | 01.01.1996 | aufgehoben | SBE VI/1 83 |
-|---|---|---|---|
-
-### Art. 176 <a id="art-176-2"></a>
-
-| 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 260 |
-|---|---|---|---|
-
-### Art. 176a <a id="art-176a-2"></a>
-
-| 06.05.1951 | 06.05.1951 | totalrevidiert | N 15 854 |
-|---|---|---|---|
-
-### Art. 176a <a id="art-176a-3"></a>
-
-| 05.05.1957 | 05.05.1957 | totalrevidiert | N 21 1264 |
-|---|---|---|---|
-
-### Art. 176a <a id="art-176a-4"></a>
-
-| 04.05.1980 | 04.05.1980 | totalrevidiert | SBE I/11, 355, 356 |
-|---|---|---|---|
-
-### Art. 176a <a id="art-176a-5"></a>
-
-| 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 260 | |
-|---|---|---|---|---|
-| Art. 177 Abs. 1 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 260 |
-
-### Art. 180 <a id="art-180-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 | |
-|---|---|---|---|---|
-| Art. 181 Abs. 3 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 182 Abs. 1 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-
-### Art. 188 <a id="art-188-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 188 <a id="art-188-3"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 260 |
-|---|---|---|---|
-
-### Art. 189 <a id="art-189-2"></a>
-
-| 06.05.1951 | 06.05.1951 | totalrevidiert | N 15 854 | |
-|---|---|---|---|---|
-| Art. 189 Abs. 1 | 06.05.2012 | 01.01.2012 | geändert | SBE XII/4 233 |
-| Art. 192 Abs. 5 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 194 Abs. 4 | 06.05.1951 | 06.05.1951 | aufgehoben | N 15 854 |
-| Art. 194 Abs. 5 | 06.05.1951 | 06.05.1951 | aufgehoben | N 15 854 |
-
-### Art. 194a <a id="art-194a-2"></a>
-
-| 06.05.1951 | 06.05.1951 | totalrevidiert | N 15 854 |
-|---|---|---|---|
-
-### Art. 194a <a id="art-194a-3"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 195 <a id="art-195-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 196 Abs. 1 | 06.05.1951 | 06.05.1951 | geändert | N 15 854 |
-| Art. 196 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 198 Abs. 1, b. | 06.05.1951 | 06.05.1951 | geändert | N 15 854 |
-
-### Art. 199 <a id="art-199-2"></a>
-
-| 06.05.1951 | 06.05.1951 | totalrevidiert | N 15 854 |
-|---|---|---|---|
-
-### Art. 199 <a id="art-199-3"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 200 Abs. 2 | 06.05.1951 | 06.05.1951 | geändert | N 15 854 |
-
-### Art. 201 <a id="art-201-2"></a>
-
-| 06.05.1951 | 06.05.1951 | totalrevidiert | N 15 854 | |
-|---|---|---|---|---|
-| Art. 201 Abs. 1 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-
-### Art. 202 <a id="art-202-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-### Art. 202 <a id="art-202-3"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 203 <a id="art-203-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 204 <a id="art-204-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 205 <a id="art-205-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 206 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 206 Abs. 3 | 07.05.1995 | 01.01.1996 | eingefügt | SBE VI/1 83 |
-
-### Art. 208 <a id="art-208-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 209 <a id="art-209-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
-|---|---|---|---|
-
-### Art. 210 <a id="art-210-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 211 <a id="art-211-2"></a>
-
-| 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 211 Abs. 1 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 211 Abs. 2 | 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 196 |
-| Art. 212 Abs. 3 | 06.05.1951 | 06.05.1951 | geändert | N 15 854 |
-| Art. 212 Abs. 3 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 24 |
-| Art. 212 Abs. 4 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 212 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-
-### Art. 213 <a id="art-213-2"></a>
-
-| 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 | |
-|---|---|---|---|---|
-| Titel 2.5.9. | 06.05.2012 | 01.01.2012 | geändert | SBE XII/4 233 |
-| Art. 218 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 219 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-| Art. 226 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-
-### Art. 227 <a id="art-227-2"></a>
-
-| 10.05.1970 | 10.05.1970 | totalrevidiert | N 34 2312 |
-|---|---|---|---|
-
-### Art. 227 <a id="art-227-3"></a>
-
-| 21.05.1978 | 01.01.1979 | totalrevidiert | SBE I/5 122 | |
-|---|---|---|---|---|
-| Art. 227 Abs. 1, 1. | 06.05.2012 | 01.01.2012 | geändert | SBE XII/4 233 |
-| Art. 227 Abs. 1, 2. | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 378 |
-| Art. 227 Abs. 1, 2. | 06.05.2012 | 01.01.2012 | geändert | SBE XII/4 233 |
-| Art. 227 Abs. 1, 3. | 11.05.1975 | 11.05.1975 | eingefügt | N 39 2923 |
-| Art. 227 Abs. 1, 3. | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Art. 227 Abs. 1, 3. | 06.05.2012 | 01.01.2012 | geändert | SBE XII/4 233 |
-| Art. 227 Abs. 2 | 06.05.2012 | 01.01.2012 | eingefügt | SBE XII/4 233 |
-
-### Art. 227a <a id="art-227a-2"></a>
-
-| 04.05.1941 | 04.05.1941 | eingefügt | N 5 197 | |
-|---|---|---|---|---|
-| Art. 227a Abs. 1 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 269 |
-| Art. 227a Abs. 2 | 06.05.2012 | 01.01.2012 | geändert | SBE XII/4 233 |
-
-### Art. 228 <a id="art-228-2"></a>
-
-| 06.05.2012 | 01.01.2012 | totalrevidiert | SBE XII/4 233 |
-|---|---|---|---|
-
-### Art. 229 <a id="art-229-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 229 <a id="art-229-3"></a>
-
-| 06.05.2012 | 01.01.2012 | aufgehoben | SBE XII/4 233 | |
-|---|---|---|---|---|
-| Art. 229 Abs. 3 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-
-### Art. 230 <a id="art-230-2"></a>
-
-| 03.05.1936 | 01.01.1937 | aufgehoben | LB 5 71 |
-|---|---|---|---|
-
-### Art. 231 <a id="art-231-2"></a>
-
-| 03.05.1936 | 01.01.1937 | aufgehoben | LB 5 71 | |
-|---|---|---|---|---|
-| Art. 232 Abs. 3 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 269 |
-
-### Art. 235 <a id="art-235-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-## III B/1/1
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
-| Art. 235 Abs. 1 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 254 |
-|---|---|---|---|---|
-
-### Art. 235a <a id="art-235a-2"></a>
-
-| 06.05.2012 | 01.01.2012 | eingefügt | SBE XII/4 233 |
-|---|---|---|---|
-
-### Art. 236 <a id="art-236-2"></a>
-
-| 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 254 |
-|---|---|---|---|
-
-### Art. 236 <a id="art-236-3"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 236 <a id="art-236-4"></a>
-
-| 06.05.2012 | 01.01.2012 | totalrevidiert | SBE XII/4 233 |
-|---|---|---|---|
-
-### Art. 237 <a id="art-237-2"></a>
-
-| 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
-|---|---|---|---|
-
-### Art. 237 <a id="art-237-3"></a>
-
-| 05.05.1991 | 01.01.1992 | totalrevidiert | SBE V/1 1 |
-|---|---|---|---|
-
-### Art. 237 <a id="art-237-4"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 | |
-|---|---|---|---|---|
-| Art. 238a Abs. 3 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
-
-### Art. 239 <a id="art-239-2"></a>
-
-| 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
-|---|---|---|---|
-
-### Art. 239a <a id="art-239a-2"></a>
-
-| 06.05.2001 | 01.01.2002 | eingefügt | SBE VIII/1 1 |
-|---|---|---|---|
-
-### Art. 239b <a id="art-239b-2"></a>
-
-| 06.05.2012 | 01.01.2012 | eingefügt | SBE XII/4 233 | |
-|---|---|---|---|---|
-| Art. 240 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
-| Titel 3.1. | 03.05.1998 | 04.09.1998 | geändert | SBE VII/1 27 |
-
-### Art. 240a <a id="art-240a-2"></a>
-
-| 03.05.1998 | 04.09.1998 | eingefügt | SBE VII/1 27 | |
-|---|---|---|---|---|
-| Titel 3.2. | 03.05.1998 | 04.09.1998 | geändert | SBE VII/1 27 |
-| Titel 3.3. | 03.05.1998 | 04.09.1998 | geändert | SBE VII/1 27 |
-| Titel 3.4. | 03.05.1998 | 04.09.1998 | geändert | SBE VII/1 27 |
-| Titel 3.5. | 03.05.1998 | 04.09.1998 | geändert | SBE VII/1 27 |
-
-### Art. 249 <a id="art-249-2"></a>
-
-| 06.05.1962 | 06.05.1962 | totalrevidiert | N 26 1696 | |
-|---|---|---|---|---|
-| Titel 3.6. | 03.05.1998 | 04.09.1998 | geändert | SBE VII/1 27 |
-| Art. 250 Abs. 3 | 02.05.1999 | 20.02.2001 | eingefügt | SBE VII/3 112 |
-| Art. 252 Abs. 1 | 21.05.1978 | 01.04.1978 | geändert | SBE I/5 122 |
-| Art. 252 Abs. 1 | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/5 350 |
-| Art. 252 Abs. 3 | 04.05.1930 | 04.05.1930 | eingefügt | LB 5 433 |
-| Titel 3.7. | 03.05.1998 | 04.09.1998 | geändert | SBE VII/1 27 |
-| Titel 3.8. | 03.05.1998 | 04.09.1998 | eingefügt | SBE VII/1 27 |
-
-### Art. 254a <a id="art-254a-2"></a>
-
-| 03.05.1987 | 01.01.1988 | eingefügt | SBE III/3 241 | |
-|---|---|---|---|---|
-| Titel 3.9. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-| Titel 3.9.1. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 256 <a id="art-256-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 3.9.2. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 257 <a id="art-257-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 3.9.3. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 258 <a id="art-258-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 3.9.4. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 259 <a id="art-259-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 3.9.5. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 260 <a id="art-260-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 | |
-|---|---|---|---|---|
-| Titel 3.9.6. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-
-### Art. 261 <a id="art-261-2"></a>
-
-| 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 300 |
-|---|---|---|---|
-
-## III B/1/1
+| 06.05.2012 | 01.01.2013 | Art. 1 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 9 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 9a | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 9b | eingefügt | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 12 Abs. 1 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 13 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 15a | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 17 Abs. 3 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 17 Abs. 4 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 17 Abs. 4a | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 17 Abs. 5 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 43 Abs. 1 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 44 Abs. 1 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 45 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 46 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 47 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 48 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 49 Abs. 1 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 49 Abs. 2 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 50 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 52 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 53a | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 53c | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 55 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 63 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.3.4. | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.3.4.1. | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 63a | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 63b | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 63ba | eingefügt | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 63bb | eingefügt | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 63bc | eingefügt | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 63c | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 63d | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 63e | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.3.4.1b. | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.3.4.1b.1. | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 64 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 65 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 66 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.3.4.2b.1. | eingefügt | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 66a | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 66b | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 66c | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 66d | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.3.4.2b.3. | eingefügt | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 66e | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 67 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 68 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 69 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 70 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 71 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.3.4.2.2. | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 75 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 76 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.3.4.3. | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 77 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 78 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 79 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 81 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 82 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 83 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 84 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 85 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 86 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 87 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 88 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 91 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 92 Abs. 1 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 95 Abs. 1 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 96 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 97 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.3.4.4.* | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 98 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 99 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 100 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 101 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 102 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 104a | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 105 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 106 Abs. 1 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 107 Abs. 1 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 108 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 109 Abs. 1 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 110 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 112 Abs. 3 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 113 Abs. 1 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 114 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2012 | Art. 115 Abs. 4 | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 117 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.4.7. | eingefügt | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 118a | eingefügt | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.4.8. | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 119 | totalrevidiert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 119a | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 2.4.9. | geändert | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 119c | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 3.9.1. | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 256 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 3.9.2. | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 257 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 3.9.3. | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 258 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 3.9.4 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 259 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 3.9.5. | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 260 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Titel 3.9.6. | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 261 | aufgehoben | SBE XII/4 268 |
+| 06.05.2012 | 01.01.2013 | Art. 43 Abs. 1 | geändert | SBE XII/4 288 |
+| 06.05.2012 | 01.01.2013 | Art. 43 Abs. 3 | geändert | SBE XII/4 288 |
+| 06.05.2012 | 01.01.2013 | Art. 44 Abs. 1 | geändert | SBE XII/4 288 |
+| 06.05.2012 | 01.01.2013 | Art. 63b Abs. 3 | geändert | SBE XII/4 288 |
+| 06.05.2012 | 01.01.2013 | Art. 63c | totalrevidiert | SBE XII/4 288 |
+| 06.05.2012 | 01.01.2013 | Titel 2.3.4.2b.2. | eingefügt | SBE XII4 268 |
+| 23.10.2012 | 01.01.2013 | Art. 43 Abs. 1 | geändert | SBE XII/5 |
+| 23.10.2012 | 01.01.2013 | Art. 43 Abs. 3 | geändert | SBE XII/5 |
+| 23.10.2012 | 01.01.2013 | Art. 44 Abs. 1 | geändert | SBE XII/5 |
+| 23.10.2012 | 01.01.2013 | Art. 63b Abs. 3 | geändert | SBE XII/5 |
+| 23.10.2012 | 01.01.2013 | Art. 63c | totalrevidiert | SBE XII/5 |
