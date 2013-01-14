@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
+![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
 
 ## Bereiche
 
@@ -31,4 +31,5 @@
 |---|---|---|---|---|
 | [900.000](900.000%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Wirtschaft%20%28Wirtschaftsf%C3%B6rderungsgesetz%2C%20WFG%29.md) | Gesetz über die Förderung der Wirtschaft | Wirtschaftsförderungsgesetz, WFG | 2005-04-24 | 2005-04-24 |
 | [900.010](900.010%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Wirtschaft%20%28Wirtschaftsf%C3%B6rderungsverordnung%2C%20WFV%29.md) | Verordnung über die Förderung der Wirtschaft | Wirtschaftsförderungsverordnung, WFV | 2005-10-31 | 2005-10-31 |
+| [900.011](900.011%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Fonds%20Wirtschaftsf%C3%B6rderung%20Landwirtschaft.md) | Standeskommissionsbeschluss über den Fonds Wirtschaftsförderung Landwirtschaft |  | 2013-01-15 | 2013-01-15 |
 | [900.300](900.300%20Landsgemeindebeschluss%20betreffend%20Erteilung%20eines%20Kredites%20f%C3%BCr%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%E2%80%A6.md) | Landsgemeindebeschluss betreffend Erteilung eines Kredites für den Erwerb von Grundstücken durch den Kanton |  | 2005-04-24 | 2005-04-24 |
