@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [BaB 152.100](BaB%20152.100%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgergemeinderates%20der%20Stadt%20Basel.md) | Geschäftsordnung des Bürgergemeinderates der Stadt Basel |  | 2005-09-06 | 2013-01-15 |
-| [BaB 152.110](BaB%20152.110%20Ausf%C3%BChrungsbestimmungen%20zur%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgergemeinderates%20der%20Stadt%20Basel.md) | Ausführungsbestimmungen zur Geschäftsordnung des Bürgergemeinderates der Stadt Basel |  | 2005-09-06 | 2011-09-06 |
+| [BaB 152.110](BaB%20152.110%20Ausf%C3%BChrungsbestimmungen%20zur%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgergemeinderates%20der%20Stadt%20Basel.md) | Ausführungsbestimmungen zur Geschäftsordnung des Bürgergemeinderates der Stadt Basel |  | 2005-09-06 | 2013-01-15 |
