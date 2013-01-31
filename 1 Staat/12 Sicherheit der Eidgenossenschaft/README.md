@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [120](120%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28BWIS%29.md) | Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) | BWIS | 1998-07-01 | 2012-07-16 ([AS 2012 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)) |
 | [120.1](120.1%20Verordnung%20betreffend%20die%20Ausdehnung%20der%20Auskunftspflichten%20und%20des%20Melderechts%20von%20Beh%C3%B6rden%E2%80%A6.md) | Verordnung vom 7. November 2001 betreffend die Ausdehnung der Auskunftspflichten und des Melderechts von Behörden, Amtsstellen und Organisationen zur Gewährleistung der inneren und äusseren Sicherheit |  | 2001-11-08 | 2010-01-01 ([AS 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [120.2](120.2%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28VWIS%29.md) | Verordnung vom 27. Juni 2001 über Massnahmen zur Wahrung der inneren Sicherheit (VWIS) | VWIS | 2001-08-01 | 2010-01-01 ([AS 2009 5093](https://fedlex.data.admin.ch/eli/oc/2009/593)) |
-| [120.253](120.253%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Zugriffsberechtigungen%20f%C3%BCr%20das%20Informationssystem%20HOOGAN.md) | Verordnung des EJPD vom 14. März 2009 über die Zugriffsberechtigungen für das Informationssystem HOOGAN |  | 2009-04-01 | 2009-04-01 ([AS 2009 1067](https://fedlex.data.admin.ch/eli/oc/2009/164)) |
 | [120.31](120.31%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Datenfelder%20und%20Zugriffsberechtigungen%20ISIS.md) | Verordnung des EJPD vom 16. Januar 2007 über die Datenfelder und Zugriffsberechtigungen ISIS |  | 2007-02-15 | 2009-06-02 ([AS 2009 2433](https://fedlex.data.admin.ch/eli/oc/2009/298)) |
 | [120.4](120.4%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV%29.md) | Verordnung vom 4. März 2011 über die Personensicherheitsprüfungen (PSPV) | PSPV | 2011-04-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [120.421](120.421%20Verordnung%20der%20Bundeskanzlei%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-BK%29.md) | Verordnung der Bundeskanzlei vom 30. November 2011 über die Personensicherheitsprüfungen (PSPV-BK) | PSPV-BK | 2012-01-01 | 2012-01-01 ([AS 2011 6077](https://fedlex.data.admin.ch/eli/oc/2011/838)) |
