@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.191.01](0.191.01%20Wiener%20%C3%9Cbereinkommen%20%C3%BCber%20diplomatische%20Beziehungen%20%281961%29.md) | Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen |  | 1964-04-24 | 2009-05-26 ([AS 2009 3183](https://fedlex.data.admin.ch/eli/oc/2009/405)) |
+| [0.191.01](0.191.01%20Wiener%20%C3%9Cbereinkommen%20%C3%BCber%20diplomatische%20Beziehungen%20%281961%29.md) | Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen |  | 1964-04-24 | 2013-02-01 ([AS 2013 473](https://fedlex.data.admin.ch/eli/oc/2013/93)) |
 | [0.191.011](0.191.011%20Fakultativprotokoll%20zum%20Wiener%20%C3%9Cbereinkommen%20%C3%BCber%20diplomatische%20Beziehungen%20betreffend%E2%80%A6%20%281961%29.md) | Fakultativprotokoll vom 18. April 1961 zum Wiener Übereinkommen über diplomatische Beziehungen betreffend die obligatorische Beilegung von Streitigkeiten |  | 1964-04-24 | 2009-05-26 ([AS 2009 3185](https://fedlex.data.admin.ch/eli/oc/2009/406)) |
 | [0.191.012](0.191.012%20Fakultativprotokoll%20%C3%BCber%20den%20Erwerb%20der%20Staatsangeh%C3%B6rigkeit%20zum%20Wiener%20%C3%9Cbereinkommen%E2%80%A6%20%281961%29.md) | Fakultativprotokoll vom 18. April 1961 über den Erwerb der Staatsangehörigkeit zum Wiener Übereinkommen über diplomatische Beziehungen |  | 1992-07-12 | 2009-05-26 ([AS 2009 3187](https://fedlex.data.admin.ch/eli/oc/2009/407)) |
 | [0.191.02](0.191.02%20Wiener%20%C3%9Cbereinkommen%20%C3%BCber%20konsularische%20Beziehungen%20%281963%29.md) | Wiener Übereinkommen vom 24. April 1963 über konsularische Beziehungen |  | 1967-03-19 | 2010-04-08 ([AS 2010 1621](https://fedlex.data.admin.ch/eli/oc/2010/234)) |
