@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [810.1](810.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2011-01-01 ([OW OGS 2010, 075 - ABl 2010, 2306](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/569/pdf_file)) |
 | [810.11](810.11%20Verordnung%20%C3%BCber%20%C3%B6ffentliche%20Badeanstalten%20und%20weitere%20Einrichtungen.md) | Verordnung über öffentliche Badeanstalten und weitere Einrichtungen |  | 1992-01-01 | 1992-01-01 |
-| [810.12](810.12%20Verordnung%20%C3%BCber%20eine%20Fachstelle%20f%C3%BCr%20Gesellschaftsfragen.md) | Verordnung über eine Fachstelle für Gesellschaftsfragen |  | 2011-01-01 | 2011-01-01 |
+| [810.12](810.12%20Verordnung%20%C3%BCber%20eine%20Fachstelle%20f%C3%BCr%20Gesellschaftsfragen.md) | Verordnung über eine Fachstelle für Gesellschaftsfragen |  | 2011-01-01 | 2013-02-01 ([OW OGS 2012, 069 - ABl 2012, 2125](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3826/pdf_file)) |
 | [810.13](810.13%20Kantonsratsbeschluss%20%C3%BCber%20die%20Leistungsvereinbarung%20zur%20Finanzierung%20der%20Kontakt%E2%80%A6%20%28ehemals%20Fixerraum%29.md) | Kantonsratsbeschluss über die Leistungsvereinbarung zur Finanzierung der Kontakt- und Anlaufstelle K+A (ehemals Fixerraum) |  | 2012-01-01 | 2012-01-01 ([OW OGS 2011, 083 - ABl 2011, 2183](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/122/pdf_file)) |
