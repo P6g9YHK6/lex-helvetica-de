@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [672.1](672.1%20Bundesbeschluss%20%C3%BCber%20die%20Erm%C3%A4chtigung%20des%20Bundesrates%20zum%20Austausch%20von%20Gegenrechtserkl%C3%A4rungen%E2%80%A6.md) | Bundesbeschluss vom 1. Oktober 1952 über die Ermächtigung des Bundesrates zum Austausch von Gegenrechtserklärungen betreffend die Besteuerung von Unternehmungen der Seeschifffahrt, der Binnenschifffahrt und der Luftfahrt |  | 1953-01-10 | 1953-01-10 ([AS 1953 1](https://fedlex.data.admin.ch/eli/oc/1953/1_1_1)) |
+| [672.2](672.2%20Bundesgesetz%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20zwischenstaatlichen%20Abkommen%20des%20Bundes%20zur%20Vermeidung%E2%80%A6.md) | Bundesgesetz vom 22. Juni 1951 über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung |  | 1951-01-01 | 2013-02-01 ([AS 2013 231](https://fedlex.data.admin.ch/eli/oc/2013/31)) |
 | [672.201](672.201%20Verordnung%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Verordnung über die pauschale Steueranrechnung |  | 1967-09-01 | 2009-01-01 ([AS 2008 5073](https://fedlex.data.admin.ch/eli/oc/2008/703)) |
 | [672.201.1](672.201.1%20Verordnung%201%20des%20EFD%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Verordnung 1 des EFD vom 6. Dezember 1967 über die pauschale Steueranrechnung |  | 1968-01-01 | 2013-01-01 ([AS 2012 5983](https://fedlex.data.admin.ch/eli/oc/2012/702)) |
 | [672.201.3](672.201.3%20Verordnung%202%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Verordnung 2 vom 12. Februar 1973 über die pauschale Steueranrechnung |  | 1973-03-01 | 1982-01-01 ([AS 1981 1999](https://fedlex.data.admin.ch/eli/oc/1981/1999_1999_1999)) |
