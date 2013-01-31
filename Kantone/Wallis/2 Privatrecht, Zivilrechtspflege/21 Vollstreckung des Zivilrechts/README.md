@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [211.605](211.605%20Verordnung%20%C3%BCber%20Geoinformation.md) | Verordnung über Geoinformation |  | 2006-07-01 | 2006-07-01 |
 | [211.610](211.610%20Verordnung%20betreffend%20die%20Grundbucheinf%C3%BChrung%20im%20Kanton%20Wallis.md) | Verordnung betreffend die Grundbucheinführung im Kanton Wallis |  | 1966-11-01 | 2012-02-03 |
 | [211.611](211.611%20Kantonale%20Grundbuchverordnung%20%28kGBV%29.md) | Kantonale Grundbuchverordnung | kGBV | 2006-01-01 | 2009-01-01 |
+| [211.612](211.612%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20informatisierten%20Grundbuchs.md) | Verordnung über die Führung des informatisierten Grundbuchs |  | 2013-02-01 | 2013-02-01 |
 | [211.613](211.613%20Beschluss%20betreffend%20das%20Stockwerkeigentum.md) | Beschluss betreffend das Stockwerkeigentum |  | 1966-11-01 | 1966-11-01 |
