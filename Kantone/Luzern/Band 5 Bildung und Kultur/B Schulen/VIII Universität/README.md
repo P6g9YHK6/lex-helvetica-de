@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Erlasse
 
@@ -49,5 +49,6 @@
 | [542k](542k%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20zweisprachigen%20Masterstudiengang%20Master%20of%20Arts%20in%20History%20at%E2%80%A6.md) | Studien- und Prüfungsordnung für den zweisprachigen Masterstudiengang Master of Arts in History at the Universities of Lucerne and Neuchâtel |  | 2010-09-01 | 2010-09-01 ([LU 2010-61](https://srl.lu.ch/api/de/change_documents/file_dictionaries/452/pdf_file)) |
 | [542l](542l%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%28Certificate%20of%20Advanced%20Studies%29%20Philosophie%20%2B%20Medizin%E2%80%A6.md) | Reglement über den Zertifikatsstudiengang (Certificate of Advanced Studies) Philosophie + Medizin an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern |  | 2011-01-01 | 2011-01-01 ([LU 2010-93](https://srl.lu.ch/api/de/change_documents/file_dictionaries/484/pdf_file)) |
 | [542m](542m%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Joint-Degree-Masterstudiengang%20%C2%ABMaster%20of%20Arts%20in%20Public%E2%80%A6.md) | Studien- und Prüfungsordnung für den Joint-Degree-Masterstudiengang «Master of Arts in Public Opinion and Survey Methodology» |  | 2012-09-01 | 2012-09-01 |
+| [542o](542o%20Reglement%20%C3%BCber%20den%20Master%20of%20Advanced%20Studies%20in%20Philosophie%20%2B%20Medizin%20an%20der%20Fakult%C3%A4t%20II%E2%80%A6.md) | Reglement über den Master of Advanced Studies in Philosophie + Medizin an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern |  | 2013-02-01 | 2013-02-01 ([LU 2013-10](https://srl.lu.ch/api/de/change_documents/file_dictionaries/154/pdf_file)) |
 | [543a](543a%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
 | [543b](543b%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2006-02-09 | 2006-02-09 |
