@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
 
 ## Bereiche
 
@@ -23,6 +23,7 @@
 | [0.353.3](0.353.3%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20des%20Terrorismus%20%281977%29.md) | Europäisches Übereinkommen vom 27. Januar 1977 zur Bekämpfung des Terrorismus |  | 1983-08-20 | 2009-01-05 ([AS 2009 603](https://fedlex.data.admin.ch/eli/oc/2009/106)) |
 | [0.353.913.61](0.353.913.61%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%E2%80%A6%20%28mit%20Bemerkungen%29.md) | Vertrag vom 13. November 1969 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung (mit Bemerkungen) |  | 1977-01-01 | 2002-03-01 ([AS 1977 85](https://fedlex.data.admin.ch/eli/oc/1977/85_85_85)) |
 | [0.353.914.0](0.353.914.0%20Notenaustausch-5.%20Dezember%201994%20mit%20Antigua%20und%20Barbuda%20zur%20Best%C3%A4tigung%20der%20Weitergeltung%E2%80%A6%20%281994%29.md) | Notenaustausch vom 29. März 1993/5. Dezember 1994 zwischen der Schweiz und Antigua und Barbuda zur Bestätigung der Weitergeltung des Auslieferungsvertrags vom 26. November 1880 und des Zusatzabkommens vom 19. Dezember 1934 zwischen der Schweiz und Grossbritannien |  | 1994-12-05 | 1994-12-05 ([AS 1995 3703](https://fedlex.data.admin.ch/eli/oc/1995/3703_3703_3703)) |
+| [0.353.915.4](0.353.915.4%20Auslieferungsvertrag%20mit%20der%20Argentinischen%20Republik%20%281906%29.md) | Auslieferungsvertrag vom 21. November 1906 zwischen der Schweiz und der Argentinischen Republik |  | 1912-01-09 | 2013-02-16 ([AS 2013 503](https://fedlex.data.admin.ch/eli/oc/2013/96)) |
 | [0.353.915.8](0.353.915.8%20Auslieferungsvertrag%20mit%20Australien%20%281988%29.md) | Auslieferungsvertrag vom 29. Juli 1988 zwischen der Schweiz und Australien |  | 1991-01-01 | 1991-01-01 ([AS 1990 1648](https://fedlex.data.admin.ch/eli/oc/1990/1648_1648_1648)) |
 | [0.353.916.31](0.353.916.31%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%E2%80%A6%20%281972%29.md) | Vertrag vom 13. Juni 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung |  | 1974-12-14 | 1974-12-14 ([AS 1974 1996](https://fedlex.data.admin.ch/eli/oc/1974/1996_1996_1996)) |
 | [0.353.916.5](0.353.916.5%20Notenaustausch%20%C3%BCber%20die%20Anwendung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%E2%80%A6%20%281992%29.md) | Notenaustausch vom 9./14. September 1992 über die Anwendung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Bahamas |  | 1992-09-14 | 1992-09-14 ([AS 1992 1846](https://fedlex.data.admin.ch/eli/oc/1992/1846_1846_1846)) |
