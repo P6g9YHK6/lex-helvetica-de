@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Erlasse
 
@@ -76,5 +76,6 @@
 | [731.150.197](731.150.197%20Bebauungsplan%20197%20-%20Basel%20St.%20Jakob-Strasse-Singerstrasse-Zeughausstrasse-Areal%20City%20Gate%20%28BP%20197%29.md) | Bebauungsplan 197: Basel St. Jakob-Strasse / Singerstrasse / Zeughausstrasse / Areal City Gate | BP 197 | 2011-06-26 | 2011-06-26 |
 | [731.150.198](731.150.198%20Bebauungsplan%20198%20-%20Basel%20Altes%E2%80%A6%20%28BP%20198%29.md) | Bebauungsplan 198: Basel Altes Kinderspital-Areal / Alemannengasse / Burgweg / Schaffhauserrheinweg / Römergasse | BP 198 | 2011-07-24 | 2011-07-24 |
 | [731.150.200](731.150.200%20Bebauungsplan%20200%20-%20Basel%20Novartis%20Campus%20%28BP%20200%29.md) | Bebauungsplan 200: Basel Novartis Campus | BP 200 | 2012-06-03 | 2012-06-03 |
+| [731.150.202](731.150.202%20Bebauungsplan%20202%20-%20Basel%20Vorderer%20Jakobsberg%20%28BP%20202%29.md) | Bebauungsplan 202: Basel Vorderer Jakobsberg | BP 202 | 2013-02-24 | 2013-02-24 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
