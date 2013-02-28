@@ -18,4 +18,4 @@
 | [702.12](702.12%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20zum%20Vollzug%20der%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Verordnung über die Zuständigkeiten zum Vollzug der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2007-01-01 | 2010-01-01 |
 | [702.14](702.14%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2010-01-01 |
 | [703.11](703.11%20Verordnung%20%C3%BCber%20das%20Halten%20gef%C3%A4hrlicher%20Tiere.md) | Verordnung über das Halten gefährlicher Tiere |  | 2004-07-01 | 2004-07-01 |
-| [704.11](704.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition.md) | Verordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition |  | 1999-02-01 | 1999-02-01 |
+| [704.11](704.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition.md) | Verordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition |  | 1999-02-01 | 2013-03-01 |
