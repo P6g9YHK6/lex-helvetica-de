@@ -4,7 +4,7 @@ nr: "III B/7/1"
 title: "Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht"
 short: "Gebührentarif ZGB, GebT ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.7.1"
-version_date: "2012-01-01"
+version_date: "2013-03-01"
 type: "Dekret"
 adopted: "2022-02-09"
 in_force_since: "2006-05-07"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht
 
-Vom 16.02.1949 (Stand 01.01.2012)
+Vom 16.02.1949 (Stand 01.03.2013)
 
 (Erlassen vom Landrat am 16. Februar 1949)
 
@@ -229,30 +229,28 @@ Vom 16.02.1949 (Stand 01.01.2012)
 
 <sup>2</sup> Falls ein Geschäft einen besonders hohen Zeit- oder Kostenaufwand erfordert, können diese Gebühren bis auf das Doppelte erhöht werden; der Entscheid darüber ist zu begründen.
 
-### Art. 40 Kindes- und Erwachsenenschutzwesen[^art_39-1] und Erbrecht <a id="art-40"></a>
+### Art. 40 … <a id="art-40"></a>
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde erhebt folgende, sich am Aufwand und am betreffenden Vermögen orientierende Gebühren:
+### Art. 40a Kindes- und Erwachsenenschutzrecht und Erbrecht <a id="art-40a"></a>
 
-- a. für die Berichts- und Rechnungsprüfung zwischen 100 und 1000 Franken;
-- b. für die Ausstellung der Kindes- und Erwachsenenschutz-Ernennungsurkunde oder die Einsetzung eines Willensvollstreckers 50 Franken;
-- c. für Vermögensverwaltungen unbekannt abwesender Erben (Art. 548 Abs. 1 ZGB) pro Jahr:
-  - 1. bis 5000 Franken Vermögen 50 Franken,
-  - 2. über 5000 Franken Vermögen bis max. 2 Prozent;
-- d. …
-- e. für die Empfangsbescheinigung, die Kontrolle sowie die Eintragung von letztwilligen Verfügungen und Bürgscheinen in die entsprechenden Verzeichnisse für jedes Aktenstück 40 Franken;
-- f. für die Eröffnung einer letztwilligen Verfügung 50–300 Franken, unter besonderer Verrechnung der Spesen und Auslagen und der weiteren Verrichtungen gemäss vorliegendem Tarif;
-- g. für Erbbescheinigungen: Grundtaxe 50 Franken (kann bei ausgewiesenem Aufwand bis 100 Fr. erhöht werden), Zuschlag pro Erbe oder Nutzniesser 5 Franken;
-- h. für jede Bescheinigung oder Abschrift pro Seite 20 Franken;
-- i. für jede Kopie mit eingeholter Beglaubigung 25 Franken.
+<sup>1</sup> Die Kosten der Kindes- und Erwachsenenschutzbehörde (KESB) bestehen aus den Gebühren für die amtliche Tätigkeit und allfälligen Barauslagen:
 
-<sup>2</sup> Bei der Erbschaftsverwaltung, der Durchführung des öffentlichen Inventars, der Mitwirkung bei der Erbschaftsteilung und der Vornahme der amtlichen Liquidation beträgt die Entschädigung je nach Bedeutung des Geschäftes und Umfang der Bemühungen:
+- a. Spruchgebühr für Beschlüsse und Verfügungen der KESB 200 Franken pro Erlass;
+- b. Verfahrensleitende Beschlüsse und Verfügungen der KESB 100 Franken pro Erlass;
+- c. Gebühr für Anhörungen durch die KESB 200 Franken pro Anhörung;
+- d. Abklärungen durch KESB-Mitglieder oder unterstützende Dienste sowie Nachlasssicherung und Erbenermittlung 80 Franken pro Stunde;
+- e. Prüfung und Abnahme von Rechenschaftsberichten ohne Vermögen 100 Franken;
+- f. Prüfung und Abnahme von Rechenschaftsberichten bei Vermögen über 20'000 Franken 100–5'000 Franken;
+- g. Ausfertigung von Amtsausweisen, Bescheinigungen der KESB, namentlich in Erbschaftssachen 30 Franken pro Exemplar;
+- h. Eröffnung letztwilliger Verfügungen 100–300 Franken;
+- i. Erbschaftsverwaltungen 200–10'000 Franken;
+- j. Hinterlegung von Patientenverfügungen und Vorsorgeaufträgen 50 Franken pro Person;
+- k. Pauschalgebühr für allgemeinen Verwaltungsaufwand 80 Franken pro Erlass;
+- l. Gutachten, Barauslagen nach Aufwand.
 
-- a. bei Erbschaften bis 10 000 Franken 100–500 Franken,
-- b. bei Erbschaften über 10 000 Franken bis 2 Prozent des Nettonachlasses.
+<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde kann auf Antrag oder von Amtes wegen, namentlich auf Grund der wirtschaftlichen Verhältnisse der Betroffenen, auf die Erhebung einer Gebühr ganz oder teilweise verzichten.
 
-<sup>3</sup> Die Kindes- und Erwachsenenschutzbehörde kann in besonderen Fällen auf die Erhebung einer Gebühr verzichten. In besonders aufwändigen Fällen kann sie die Gebühren auf das Doppelte des Maximalansatzes erhöhen.
-
-[^art_39-1]: Terminologische Anpassung Sachüberschrift, Abs. 1 Ingress und Bst. b (statt "Vormundschaft..."; per 1.1.2013)
+<sup>3</sup> Im Übrigen gilt die Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege.
 
 ### Art. 41 Grundbuchwesen <a id="art-41"></a>
 
@@ -432,3 +430,5 @@ N 13 772
 | 26.11.2008 | 01.01.2009 | Art. 37 | aufgehoben | SBE XI/1 51 |
 | 07.12.2011 | 01.01.2012 | Art. 18 | totalrevidiert | SBE XII/3 219 |
 | 07.12.2011 | 01.01.2012 | Art. 41 | totalrevidiert | SBE XII/3 219 |
+| 20.02.2013 | 01.03.2013 | Art. 40 | aufgehoben | SBE 2013 08 |
+| 20.02.2013 | 01.03.2013 | Art. 40a | eingefügt | SBE 2013 08 |
