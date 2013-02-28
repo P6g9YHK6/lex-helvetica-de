@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [310](310%20Finanzhaushaltsgesetz%20%28FHG%29.md) | Finanzhaushaltsgesetz | FHG | 2006-01-01 | 2013-01-01 |
 | [310.1](310.1%20Dekret%20zum%20Finanzhaushaltsgesetz.md) | Dekret zum Finanzhaushaltsgesetz |  | 1997-10-01 | 2012-01-01 |
-| [310.11](310.11%20Verordnung%20zum%20Finanzhaushaltsgesetz%20%28Vo%20FHG%29.md) | Verordnung zum Finanzhaushaltsgesetz | Vo FHG | 1997-01-01 | 2010-10-01 |
+| [310.11](310.11%20Verordnung%20zum%20Finanzhaushaltsgesetz%20%28Vo%20FHG%29.md) | Verordnung zum Finanzhaushaltsgesetz | Vo FHG | 1997-01-01 | 2013-03-01 |
 | [310.13](310.13%20Verordnung%20zur%20Steuerung%20der%20Finanzstruktur.md) | Verordnung zur Steuerung der Finanzstruktur |  | 2009-04-01 | 2009-04-01 |
 | [310.14](310.14%20Verordnung%20%C3%BCber%20die%20Bewertung%20und%20Abschreibung%20des%20Verwaltungsverm%C3%B6gens.md) | Verordnung über die Bewertung und Abschreibung des Verwaltungsvermögens |  | 2010-10-01 | 2010-10-01 |
 | [311](311%20Finanzkontrollgesetz%20Basel-Landschaft.md) | Finanzkontrollgesetz Basel-Landschaft |  | 2009-07-01 | 2009-07-01 |
