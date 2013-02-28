@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [920.14](920.14%20Verordnung%20%C3%BCber%20die%20Tierzucht%20%28TZV%29.md) | Verordnung über die Tierzucht | TZV | 2000-01-01 | 2000-01-01 |
 | [920.15](920.15%20Kantonale%20%C3%96ko-Qualit%C3%A4tsverordnung%20%28K%C3%96QV%29.md) | Kantonale Öko-Qualitätsverordnung | KÖQV | 2003-02-18 | 2009-04-01 |
 | [920.16](920.16%20Kantonale%20Weinverordnung%20%28kWeinV%29.md) | Kantonale Weinverordnung | kWeinV | 2013-03-01 | 2013-03-01 |
+| [920.161](920.161%20Verordnung%20%C3%BCber%20zugelassene%20Rebsorten%20%28RebV%29.md) | Verordnung über zugelassene Rebsorten | RebV | 2013-03-01 | 2013-03-01 |
