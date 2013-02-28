@@ -4,7 +4,7 @@ nr: "243"
 title: "Notariatsgebührenverordnung"
 short: "NotGebV"
 link: "https://www.lexfind.ch/fe/de/tol/23069"
-version_date: "2009-07-01"
+version_date: "2013-03-01"
 type: "Verordnung"
 in_force_since: "2003-07-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 Der Kantonsrat,
 
-nach Einsichtnahme in die Anträge des Regierungsrates vom 2. Juli 2008[^preamble-2], gestützt auf § 36 Abs. 1 des Notariatsgesetzes vom 9. Juni 1985[^preamble-3], und der Kommission für Wirtschaft und Abgaben vom 16. Dezember 2008[^preamble-4],
+nach Einsichtnahme in die Anträge des Regierungsrates vom 2. Juli 2008[^preamble-2], gestützt auf § 36 Abs. 1 des Notariatsgesetzes vom 9. Juni 1985[^preamble-3], und der Kommission für Wirtschaft und Abgaben vom 16. Dezember 2008[^preamble-4],
 
 beschliesst:
 
@@ -63,7 +63,12 @@ c. Registereinträge als Ergebnis eines Bereinigungsverfahrens, vorbehalten blei
 
 d. die Umlegung von land- und forstwirtschaftlichen Grundstücken zur Schaffung von grösseren Bewirtschaftungseinheiten, sofern mindestens fünf Grundeigentümerinnen oder Grundeigentümer beteiligt sind,
 
-e. die Anmerkung von Lagefixpunkten und öffentlichen Gewässern.
+e. die Anmerkung von Lagefixpunkten und öffentlichen Gewässern,
+
+f.[^art_4-1] Sicherstellungen von Darlehen und Guthaben infolge Umwandlung früherer Investitionsbeiträge und Darlehen des Kantons und der Gemeinden im Sinne von §§ 28–30 des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 2011[^art_4-2].
+
+[^art_4-1]: Eingefügt durch B vom 24. September 2012 (OS 68, 65; ABl 2011, 3128). In Kraft seit 1. März 2013.
+[^art_4-2]: LS 813.20.
 
 ## Mehrere Abwicklungsarten
 
@@ -89,7 +94,7 @@ Das Notariat setzt den Verkehrswert fest, wenn die Gebühr nach diesem zu berech
 
 ### § 8. <a id="art-8"></a>
 
-<sup>1</sup> Berechnet sich eine Gebühr nach dem Arbeitsaufwand, beträgt der Stundenansatz Fr. 180, soweit nicht im Anhang für einzelne Amtshandlungen andere Ansätze festgelegt sind.
+<sup>1</sup> Berechnet sich eine Gebühr nach dem Arbeitsaufwand, beträgt der Stundenansatz Fr. 180, soweit nicht im Anhang für einzelne Amtshandlungen andere Ansätze festgelegt sind.
 
 <sup>2</sup> Die Finanzdirektion passt die Stundenansätze der Teuerung an, wenn sich der Landesindex der Konsumentenpreise seit der letzten Anpassung um mindestens 7% erhöht hat. Die Beträge werden auf- oder abgerundet.
 
@@ -153,13 +158,13 @@ a. diese nicht erhältlich sind oder
 
 b. ihr Inkasso mit Schwierigkeiten verbunden ist.
 
-<sup>2</sup> Die Kosten für die Durchführung von Verfahren nach Ziff. 3 des Anhangs sind dem Notariat von der Person, die das Begehren stellt, auf Verlangen vorzuschiessen.
+<sup>2</sup> Die Kosten für die Durchführung von Verfahren nach Ziff. 3 des Anhangs sind dem Notariat von der Person, die das Begehren stellt, auf Verlangen vorzuschiessen.
 
 ## Zahlungsfrist, Verzugszins
 
 ### § 15. <a id="art-15"></a>
 
-<sup>1</sup> Das Notariat stellt die Gebühren und Auslagen mit Abschluss der Amtshandlung in Rechnung. Für Beträge bis zu Fr. 500 kann Barzahlung verlangt werden.
+<sup>1</sup> Das Notariat stellt die Gebühren und Auslagen mit Abschluss der Amtshandlung in Rechnung. Für Beträge bis zu Fr. 500 kann Barzahlung verlangt werden.
 
 <sup>2</sup> Es mahnt die Schuldnerin oder den Schuldner nach Ablauf der Zahlungsfrist von 30 Tagen. Ab Datum der Mahnung wird Verzugszins von 5% geschuldet.
 
@@ -241,10 +246,8 @@ Enthält ein zu beurkundendes Rechtsgeschäft weitere damit im Zusammenhang steh
 
 | 1.2.1 | Errichtung und Erhöhung | 2.3.1 |
 |---|---|---|
-| von der Pfandsumme oder vom Erhöhungsbetrag | 1‰ |
-| mindestens | 100 |
 
-Ansatz/Fr.
+von der Pfandsumme oder vom Erhöhungsbetrag 1‰ mindestens 100 Ansatz/Fr.
 
 | 1.2.2 | Errichtung und Erhöhung von Pfandrechten | 2.3.2 |
 |---|---|---|
@@ -450,7 +453,7 @@ Ansatz/Fr.
 
 #### 2.8 Einführung des Grundbuchs
 
-2.8.1 Bereinigung der Rechtsverhältnisse, sofern damit eine Neufassung von Dienstbarkeiten, Grundlasten und angemerkten Rechtsverhältnissen oder die Eintragung bereits bestehender dinglicher Rechte (Art. 43 SchlT ZGB<sup>6</sup>) verbunden ist, inbegriffen die Einvernahme der Grundeigentümerin oder des Grundeigentümers und die Protokollführung pro Grundstück 50–250
+2.8.1 Bereinigung der Rechtsverhältnisse, sofern damit eine Neufassung von Dienstbarkeiten, Grundlasten und angemerkten Rechtsverhältnissen oder die Eintragung bereits bestehender dinglicher Rechte (Art. 43 SchlT ZGB<sup>7</sup>) verbunden ist, inbegriffen die Einvernahme der Grundeigentümerin oder des Grundeigentümers und die Protokollführung pro Grundstück 50–250
 
 2.8.2 Sühnverhandlung inbegriffen Protokollführung, Weisung und Amtsbericht oder Ausarbeitung eines Vergleichs. Es wird die gleiche Gebühr wie im Sühnverfahren vor der Friedensrichterin oder dem Friedensrichter erhoben.
 
@@ -524,9 +527,9 @@ der Ehegatten bzw. der eingetragenen Partnerinnen oder Partner 150–1000
 
 4.4.3 Gesellschaftsrechtliche Beurkundungen
 
-4.4.3.1 Gründung oder Kapitalerhöhung einer AG oder GmbH vom Kapital oder vom Erhöhungsbetrag 1‰ –  für Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR<sup>7</sup> im Rahmen von 500–15 000 –  für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR<sup>7</sup> im Rahmen von 500–10 000 –  für die übrigen Gesellschaften im Rahmen von 500–5000
+4.4.3.1 Gründung oder Kapitalerhöhung einer AG oder GmbH vom Kapital oder vom Erhöhungsbetrag 1‰ –  für Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR<sup>8</sup> im Rahmen von 500–15 000 –  für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR<sup>8</sup> im Rahmen von 500–10 000 –  für die übrigen Gesellschaften im Rahmen von 500–5000
 
-4.4.3.2 Übrige gesellschaftsrechtliche Urkunden, wie Statutenänderung, Feststellungen usw. vom Kapital 0,2–0,5‰ –  Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR<sup>7</sup> im Rahmen von 250–7500 –  für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR<sup>7</sup> im Rahmen von 250–5000 –  für die übrigen Gesellschaften im Rahmen von 250–2500 Für Geschäfte mit geringerer Bedeutung setzt die Finanzdirektion die Höchstbeträge bis auf 40% herab.
+4.4.3.2 Übrige gesellschaftsrechtliche Urkunden, wie Statutenänderung, Feststellungen usw. vom Kapital 0,2–0,5‰ –  Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR<sup>8</sup> im Rahmen von 250–7500 –  für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR<sup>8</sup> im Rahmen von 250–5000 –  für die übrigen Gesellschaften im Rahmen von 250–2500 Für Geschäfte mit geringerer Bedeutung setzt die Finanzdirektion die Höchstbeträge bis auf 40% herab.
 
 4.4.4 Wechselprotest
 
