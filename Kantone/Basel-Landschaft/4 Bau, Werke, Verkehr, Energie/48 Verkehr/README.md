@@ -15,7 +15,7 @@
 | [481.11](481.11%20Verordnung%20zum%20Strassenverkehrsgesetz%20Basel-Landschaft.md) | Verordnung zum Strassenverkehrsgesetz Basel-Landschaft |  | 2012-09-01 | 2012-09-01 |
 | [481.12](481.12%20Verordnung%20%C3%BCber%20Reklamen.md) | Verordnung über Reklamen |  | 1997-01-01 | 1997-01-01 |
 | [481.15](481.15%20Regierungsratsverordnung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Regierungsratsverordnung über Ordnungsbussen im Strassenverkehr |  | 1980-10-01 | 2012-01-01 |
-| [481.16](481.16%20Verordnung%20%C3%BCber%20Betriebswegweiser%2C%20andere%20besondere%20Wegweiser%20und%20Hinweissignale.md) | Verordnung über Betriebswegweiser, andere besondere Wegweiser und Hinweissignale |  | 1997-01-01 | 2007-01-01 |
+| [481.16](481.16%20Verordnung%20%C3%BCber%20Betriebswegweiser%2C%20andere%20besondere%20Wegweiser%20und%20Hinweissignale.md) | Verordnung über Betriebswegweiser, andere besondere Wegweiser und Hinweissignale |  | 1997-01-01 | 2013-03-01 |
 | [481.5](481.5%20Vereinbarung%20betreffend%20die%20Motorfahrzeugpr%C3%BCfstation%20beider%20Basel.md) | Vereinbarung betreffend die Motorfahrzeugprüfstation beider Basel |  | 1979-01-09 | 1979-01-09 |
 | [481.51](481.51%20Vereinbarung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Motorfahrzeugpr%C3%BCfstation%20beider%20Basel.md) | Vereinbarung über die Gebühren der Motorfahrzeugprüfstation beider Basel |  | 2005-01-01 | 2010-04-01 |
 | [481.52](481.52%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%2C%20Basel-Landschaft%20und%20Aargau%20%C3%BCber%20die%20Durchf%C3%BChrung%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau über die Durchführung der amtlichen Nachkontrollen von Fahrzeugen |  | 1997-07-01 | 1997-07-01 |
