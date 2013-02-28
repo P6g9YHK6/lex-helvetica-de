@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [362.14](362.14%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Pflegeleistungen.md) | Verordnung über die Finanzierung von Pflegeleistungen |  | 2011-01-01 | 2013-01-01 |
 | [365](365%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 2013-01-01 |
 | [365.11](365.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Verordnung zum Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 2010-01-01 |
+| [365.13](365.13%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen%20%28Stipendien-Konkordat%29.md) | Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen | Stipendien-Konkordat | 2013-03-01 | 2013-03-01 |
 | [365.21](365.21%20Verordnung%20%C3%BCber%20die%20Handschin-Stiftung.md) | Verordnung über die Handschin-Stiftung |  | 1999-09-07 | 1999-09-07 |
 | [365.31](365.31%20Reglement%20f%C3%BCr%20die%20Verwaltung%20der%20Wehrli-Stiftung%20des%20Birsecks.md) | Reglement für die Verwaltung der Wehrli-Stiftung des Birsecks |  | 1978-05-09 | 2010-02-09 |
 | [365.511](365.511%20Weisung%20%C3%BCber%20die%20Staatsbeitr%C3%A4ge%20an%20die%20Fortbildungskurse%20f%C3%BCr%20Lehrer%20an%20den%20basellandschaftlichen%E2%80%A6.md) | Weisung über die Staatsbeiträge an die Fortbildungskurse für Lehrer an den basellandschaftlichen Volksschulen und Kindergärten |  | 1987-02-10 | 1987-02-10 |
