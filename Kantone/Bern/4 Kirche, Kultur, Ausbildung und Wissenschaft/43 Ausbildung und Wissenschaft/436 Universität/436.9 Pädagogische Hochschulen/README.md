@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [436.911.15](436.911.15%20Studienreglement%20f%C3%BCr%20die%20Weiterbildungslehrg%C3%A4nge%20Certificates%20of%20Advanced%20Studies%20%28CAS%29%E2%80%A6%20%28DAS%29.md) | Studienreglement vom 1. Juni 2010 für die Weiterbildungslehrgänge Certificates of Advanced Studies (CAS) und Diplomas of Advanced Studies (DAS) |  | 2010-06-01 | 2011-08-01 |
 | [436.911.17](436.911.17%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Dienstleistungen%20f%C3%BCr%20Dritte%20sowie%20die%20Kanzlei%E2%80%A6.md) | Reglement über die Gebühren für die Dienstleistungen für Dritte sowie die Kanzlei- und Bearbeitungsgebühren der deutschsprachigen Pädagogischen Hochschule |  | 2011-05-27 | 2011-08-01 |
 | [436.911.18](436.911.18%20Studienreglement%20f%C3%BCr%20den%20Weiterbildungslehrgang%20Master%20of%20Advanced%20Studies%20%28MAS%29%E2%80%A6.md) | Studienreglement vom 29. Juni 2009 für den Weiterbildungslehrgang Master of Advanced Studies (MAS) in Bildungsmanagement sowie für die Certificates of Advanced Studies (CAS) in Schulen leiten und führen und in Schul- und Qualitätsentwicklung und das Diploma of Advanced Studies (DAS) in Schulleitung |  | 2009-06-29 | 2011-08-01 |
+| [436.911.19](436.911.19%20Studienreglement%20von%2016.%20August%202011%20f%C3%BCr%20die%20Grundkurse%20SAB%20f%C3%BCr%20Mitarbeitende%20in%20Gemeinde%E2%80%A6.md) | Studienreglement von 16. August 2011 für die Grundkurse SAB für Mitarbeitende in Gemeinde- oder Schulbibliotheken |  | 2011-08-16 | 2013-03-01 |
 | [436.911.2](436.911.2%20Reglement%20%C3%BCber%20den%20Lehrauftrag%20der%20Dozierenden%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über den Lehrauftrag der Dozierenden der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
 | [436.911.3](436.911.3%20Reglement%20%C3%BCber%20die%20Funktionszulagen%20f%C3%BCr%20Dozierende%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Funktionszulagen für Dozierende der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
 | [436.911.9](436.911.9%20Reglement%20%C3%BCber%20die%20Rekurskommission%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Rekurskommission der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
