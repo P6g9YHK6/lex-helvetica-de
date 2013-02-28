@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [866.2.12](866.2.12%20Verordnung%20%C3%BCber%20die%20Zuteilung%20der%20ausl%C3%A4ndischen%20Arbeitskr%C3%A4fte.md) | Verordnung über die Zuteilung der ausländischen Arbeitskräfte |  | 2003-01-01 | 2012-08-01 ([FR 2012_058](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3459/pdf_file)) |
-| [866.2.16](866.2.16%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Erteilung%20von%20Arbeitsbewilligungen%20an%20Ausl%C3%A4nder.md) | Verordnung über die Gebühren für die Erteilung von Arbeitsbewilligungen an Ausländer |  | 2004-06-01 | 2008-01-01 ([FR 2007_124](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1115/pdf_file)) |
+| [866.2.16](866.2.16%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Erteilung%20von%20Arbeitsbewilligungen%20an%20Ausl%C3%A4nder.md) | Verordnung über die Gebühren für die Erteilung von Arbeitsbewilligungen an Ausländer |  | 2004-06-01 | 2013-03-01 ([FR 2013_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3631/pdf_file)) |
