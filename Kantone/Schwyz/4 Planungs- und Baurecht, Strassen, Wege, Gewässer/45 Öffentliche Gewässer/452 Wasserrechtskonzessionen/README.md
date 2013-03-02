@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -29,6 +29,7 @@
 | [452.430.1](452.430.1%20Erg%C3%A4nzung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%20Schwyz%20an%20die%20Elektrizit%C3%A4tswerk%20des%20Bezirkes%E2%80%A6.md) | Ergänzung der Wasserrechtsverleihung des Bezirkes Schwyz an die Elektrizitätswerk des Bezirkes Schwyz AG zur Ausnützung der Wasserkräfte der Muota |  | 1961-05-07 | 1961-05-07 |
 | [452.510](452.510%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%20Schwyz%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirkes Schwyz an die Aktiengesellschaft «Elektrizitätswerk des Bezirkes Schwyz» zur Ausnützung der Wasserkräfte der Muota oberhalb Sahli |  | 1958-10-27 | 1958-10-27 |
 | [452.510.1](452.510.1%20Wasserrechtsverleihung%20des%20Bezirkes%20Schwyz%20an%20das%20Elektrizit%C3%A4tswerk%20des%20Bezirkes%20Schwyz%20AG%E2%80%A6.md) | Wasserrechtsverleihung des Bezirkes Schwyz an das Elektrizitätswerk des Bezirkes Schwyz AG zur Ausnützung der Wasserkräfte der Muota oberhalb Sahli |  | 1958-05-04 | 1958-05-04 |
+| [452.520.1](452.520.1%20Konzession%20zur%20Nutzung%20der%20Wasserkraft%20der%20Steineraa%20in%20Steinen.md) | Konzession zur Nutzung der Wasserkraft der Steineraa in Steinen |  | 2013-03-03 | 2013-03-03 |
 | [452.610](452.610%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Konzessions%C3%BCbertragung%20f%C3%BCr%20die%20Nutzung%E2%80%A6%20%28EWS%29.md) | Kantonsratsbeschluss über die Genehmigung der Konzessionsübertragung für die Nutzung der Wasserkraft an der Muota und Seewern in der Gefällsstufe zwischen dem Einlauf der Seewern in die Muota beim Langensteg und dem Beginn des Unterwasserkanals in die Muota von der Holcim AG auf das Elektrizitätswerk Schwyz (EWS) |  | 1960-06-28 | 2007-06-27 |
 | [452.610.1](452.610.1%20Ab%C3%A4nderung%20der%20Wasserrechtskonzession%20des%20Bezirkes%20Schwyz%20an%20die%20Firma%20K.%20H%C3%BCrlimann%20S%C3%B6hne%20AG%E2%80%A6.md) | Abänderung der Wasserrechtskonzession des Bezirkes Schwyz an die Firma K. Hürlimann Söhne AG, Brunnen, zur Ausnützung der Wasserkräfte der Muota |  | 1959-07-27 | 1959-07-27 |
 | [452.650](452.650%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirks%20Gersau%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirks Gersau an die Camenzind + Co. AG, Spinnerei, Gersau, zur Nutzung der Wasserkraft des Teuffibaches in Gersau |  | 2007-06-27 | 2007-06-27 |
