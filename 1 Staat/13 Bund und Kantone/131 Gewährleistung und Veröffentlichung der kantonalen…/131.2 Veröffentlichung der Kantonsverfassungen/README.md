@@ -31,6 +31,6 @@
 | [131.229](131.229%20Verfassung%20von%20Republik%20und%20Kanton%20Tessin.md) | Verfassung von Republik und Kanton Tessin, vom 14. Dezember 1997 |  | 1998-01-01 | 2006-06-12 |
 | [131.231](131.231%20Verfassung%20des%20Kantons%20Waadt.md) | Verfassung des Kantons Waadt, vom 14. April 2003 |  | 2003-04-14 | 2012-03-06 |
 | [131.232](131.232%20Verfassung%20des%20Kantons%20Wallis.md) | Verfassung des Kantons Wallis, vom 8. März 1907 |  | 1907-06-02 | 2008-06-12 |
-| [131.233](131.233%20Verfassung%20von%20Republik%20und%20Kanton%20Neuenburg.md) | Verfassung von Republik und Kanton Neuenburg, vom 24. September 2000 |  | 2002-01-01 | 2011-09-29 |
+| [131.233](131.233%20Verfassung%20von%20Republik%20und%20Kanton%20Neuenburg.md) | Verfassung von Republik und Kanton Neuenburg, vom 24. September 2000 |  | 2002-01-01 | 2013-03-11 |
 | [131.234](131.234%20Verfassung%20der%20Republik%20und%20des%20Kantons%20Genf.md) | Verfassung der Republik und des Kantons Genf, vom 24. Mai 1847 |  | 1847-05-25 | 2013-03-11 |
 | [131.235](131.235%20Verfassung%20der%20Republik%20und%20des%20Kantons%20Jura.md) | Verfassung der Republik und des Kantons Jura, vom 20. März 1977 |  | 1977-03-20 | 2012-03-06 |
