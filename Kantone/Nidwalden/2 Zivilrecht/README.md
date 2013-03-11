@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Zivilgesetzbuch/) | Zivilgesetzbuch | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilgesetzbuch/211%20Allgemeines/">211</a> Allgemeines (8)<br>📂 <a href="21%20Zivilgesetzbuch/214%20Grundbuch%20und%20Hypothekarwesen/">214</a> Grundbuch und Hypothekarwesen (12)</details> |
+| [21](21%20Zivilgesetzbuch/) | Zivilgesetzbuch | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilgesetzbuch/211%20Allgemeines/">211</a> Allgemeines (9)<br>📂 <a href="21%20Zivilgesetzbuch/214%20Grundbuch%20und%20Hypothekarwesen/">214</a> Grundbuch und Hypothekarwesen (12)</details> |
 | [22](22%20Obligationenrecht/) | Obligationenrecht | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Obligationenrecht/221%20Allgemeines/">221</a> Allgemeines (3)<br>📂 <a href="22%20Obligationenrecht/223%20Normalarbeitsvertr%C3%A4ge/">223</a> Normalarbeitsverträge (2)</details> |
 | [23](23%20Datenschutz%20und%20Registerharmonisierung/) | Datenschutz und Registerharmonisierung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="23%20Datenschutz%20und%20Registerharmonisierung/232.1%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28Kantonales%20Datenschutzgesetz%2C%20kDSG%29.md">232.1</a> Gesetz über den Datenschutz<br>📄 <a href="23%20Datenschutz%20und%20Registerharmonisierung/232.12%20Vereinbarung%20des%20Kantons%20Schwyz%20mit%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20die%20Zusammenarbeit%20bei%E2%80%A6.md">232.12</a> Vereinbarung des Kantons Schwyz mit den Kantonen Obwalden und Nidwalden über die Zusammenarbeit bei der Aufsicht im Datenschutz<br>📄 <a href="23%20Datenschutz%20und%20Registerharmonisierung/232.2%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20amtlicher%20Register.md">232.2</a> Gesetz über die Harmonisierung amtlicher Register<br>📄 <a href="23%20Datenschutz%20und%20Registerharmonisierung/232.21%20Vollzugsverordnung%20zum%20kantonalen%20Registerharmonisierungsgesetz.md">232.21</a> Vollzugsverordnung zum kantonalen Registerharmonisierungsgesetz</details> |
 | [25](25%20Strafrecht/) | Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="25%20Strafrecht/251.1%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20%28%C3%9Cbertretungsstrafgesetz%2C%20%C3%9CStG%29.md">251.1</a> Gesetz über das kantonale Strafrecht</details> |
