@@ -3,7 +3,7 @@ canton: "GL"
 nr: "II C/1/2"
 title: "Verordnung über den Vollzug der Lohnverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/7203"
-version_date: "2011-06-01"
+version_date: "2013-03-19"
 type: "Verordnung"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Vollzugsverordnung zur Lohnverordnung
 
-Vom 2. Juli 2009 (Stand 1. Juni 2011)
+Vom 2. Juli 2009 (Stand 19. März 2013)
 
 Der Regierungsrat,
 
@@ -41,13 +41,17 @@ Abrechnungskreise
 
 <sup>2</sup> Die Lohnbandzuordnungen aller Funktionen ergeben den Einreihungsplan.
 
-<sup>3</sup> Verändert sich das Anforderungsprofil einer Funktion in beachtenswertem Masse, wird die Lohnbandzuordnung dieser Funktion auf Antrag der Leitung der zuständigen Hauptabteilung (Verwaltung), des zuständigen Gerichtspräsidiums (Gerichte) überprüft. *
+<sup>3</sup> Verändert sich das Anforderungsprofil einer Funktion in beachtenswertem Masse, wird deren Lohnbandzuordnung von der Hauptabteilung Personal und Organisation zuhanden der Anstellungsinstanz überprüft. *
 
-<sup>4</sup> Ändert sich für eine Funktion der erforderliche Bildungsabschluss, so können allfällige Anpassungen der Lohnbandzuordnung frühestens auf den Zeitpunkt erfolgen, in dem mehr als zwei Drittel der Personen mit der betreffenden Funktion über die neue Ausbildung verfügt. Ändern sich mit den erforderlichen Bildungsvoraussetzungen gleichzeitig und beachtenswert auch die beruflichen Anforderungen, gilt das ordentliche Verfahren.
+<sup>4</sup> In der ersten Jahreshälfte beschlossene Anpassungen der Lohnbandzuordnung werden ab 1. Juli dieses Jahres wirksam, später beschlossene Anpassungen ab Beginn des folgenden Kalenderjahres. In besonderen Fällen können Ausnahmen beschlossen werden. *
 
-<sup>5</sup> Anpassungen der Lohnbandzuordnung erfolgen in der Regel auf Beginn des nächsten Kalenderjahres.
+<sup>5</sup> Ändert sich für eine Funktion nur der verlangte Ausbildungsabschluss, erfolgt eine allfällige Anpassung der Lohnbandzuordnung frühestens auf den Zeitpunkt, ab dem mehr als zwei Drittel der die Funktion ausübenden Personen über die neue Ausbildung verfügen. *
+
+<sup>6</sup> Bei der Neubesetzung von Funktionen, welche langjährig durch eine Einzelperson ausgeübt worden sind, wird die Lohnbandzuordnung auf jeden Fall überprüft. Das Ergebnis ist Grundlage des neuen Anstellungsvertrages. *
 
 ## II C/1/2
+
+<sup>7</sup> Der Regierungsrat bzw. die Verwaltungskommission der Gerichte genehmigt die Anpassung der Lohnbandzuordnungen. *
 
 ### Art. 4 Funktionsbewertungen <a id="art-4"></a>
 
@@ -83,6 +87,8 @@ Abrechnungskreise
 
 <sup>1</sup> Auf den 1. Januar 2010 werden die Funktionen auf der Basis der geltenden Funktionsbewertungen (Grundlohnklassen) in die Lohnbänder überführt.
 
+## II C/1/2
+
 ### Art. 8 Inkrafttreten <a id="art-8"></a>
 
 <sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 2010 in Kraft.
@@ -98,6 +104,11 @@ Abrechnungskreise
 | 10.05.2011 | 01.06.2011 | Art. 4 Abs. 3 | geändert | SBE XII/2 122 |
 | 10.05.2011 | 01.06.2011 | Art. 5 Abs. 3 | geändert | SBE XII/2 122 |
 | 10.05.2011 | 01.06.2011 | Art. 6 Abs. 2 | geändert | SBE XII/2 122 |
+| 19.03.2013 | 19.03.2013 | Art. 3 Abs. 3 | geändert | SBE 2013 11 |
+| 19.03.2013 | 19.03.2013 | Art. 3 Abs. 4 | geändert | SBE 2013 11 |
+| 19.03.2013 | 19.03.2013 | Art. 3 Abs. 5 | geändert | SBE 2013 11 |
+| 19.03.2013 | 19.03.2013 | Art. 3 Abs. 6 | eingefügt | SBE 2013 11 |
+| 19.03.2013 | 19.03.2013 | Art. 3 Abs. 7 | eingefügt | SBE 2013 11 |
 
 ## II C/1/2
 
@@ -110,6 +121,11 @@ Abrechnungskreise
 
 | Art. 3 Abs. 3 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
 |---|---|---|---|---|
+| Art. 3 Abs. 3 | 19.03.2013 | 19.03.2013 | geändert | SBE 2013 11 |
+| Art. 3 Abs. 4 | 19.03.2013 | 19.03.2013 | geändert | SBE 2013 11 |
+| Art. 3 Abs. 5 | 19.03.2013 | 19.03.2013 | geändert | SBE 2013 11 |
+| Art. 3 Abs. 6 | 19.03.2013 | 19.03.2013 | eingefügt | SBE 2013 11 |
+| Art. 3 Abs. 7 | 19.03.2013 | 19.03.2013 | eingefügt | SBE 2013 11 |
 | Art. 4 Abs. 3 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
 | Art. 5 Abs. 3 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
 | Art. 6 Abs. 2 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
