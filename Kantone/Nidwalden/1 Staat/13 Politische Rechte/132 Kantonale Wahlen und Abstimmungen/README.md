@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [132.1](132.1%20Gesetz%20%C3%BCber%20die%20Verh%C3%A4ltniswahl%20des%20Landrates%20%28Proporzgesetz%3B%20PropG%29.md) | Gesetz über die Verhältniswahl des Landrates | Proporzgesetz; PropG | 1997-06-15 | 2009-09-01 |
 | [132.11](132.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verh%C3%A4ltniswahl%20des%20Landrates%20%28Proporzverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Verhältniswahl des Landrates | Proporzverordnung | 1981-11-13 | 2009-09-01 |
-| [132.12](132.12%20Regierungsratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20in%20jeder%20politischen%20Gemeinde%20zu%20w%C3%A4hlenden%20Mitglieder%E2%80%A6.md) | Regierungsratsbeschluss über die Zahl der in jeder politischen Gemeinde zu wählenden Mitglieder des Landrates |  | 2005-03-08 | 2009-03-24 |
+| [132.12](132.12%20Regierungsratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20in%20jeder%20politischen%20Gemeinde%20zu%20w%C3%A4hlenden%20Mitglieder%E2%80%A6.md) | Regierungsratsbeschluss über die Zahl der in jeder politischen Gemeinde zu wählenden Mitglieder des Landrates |  | 2005-03-08 | 2013-03-20 |
 | [132.2](132.2%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20im%20Kanton%20%28Wahl-%20und%20Abstimmungsgesetz%2C%20WAG%29.md) | Gesetz über die politischen Rechte im Kanton | Wahl- und Abstimmungsgesetz, WAG | 2002-09-01 | 2013-01-01 |
