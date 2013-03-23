@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [RiB 111.100](RiB%20111.100%20Gemeindeordnung%20der%20B%C3%BCrgergemeinde%20Riehen.md) | Gemeindeordnung der Bürgergemeinde Riehen |  | 2010-07-04 | 2010-07-04 |
+| [RiB 111.100](RiB%20111.100%20Gemeindeordnung%20der%20B%C3%BCrgergemeinde%20Riehen.md) | Gemeindeordnung der Bürgergemeinde Riehen |  | 2010-07-04 | 2013-03-24 |
