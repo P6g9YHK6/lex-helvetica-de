@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [173.730](173.730%20Vereinbarung%20%C3%BCber%20die%20Pastoration%20und%20die%20Steuerpflicht%20der%20auf%20dem%20Gebiet%20des%20Hofes%20Ruggisberg%E2%80%A6.md) | Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Ruggisberg wohnhaften Katholiken |  | 1984-01-16 | 1984-01-16 |
 | [173.731](173.731%20Vereinbarung%20%C3%BCber%20die%20Pastoration%20und%20die%20Steuerpflicht%20der%20auf%20dem%20Gebiet%20des%20Hofes%20Raach%E2%80%A6.md) | Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Raach wohnhaften Katholiken |  | 1984-01-16 | 1984-01-16 |
 | [173.732](173.732%20Vereinbarung%20%C3%BCber%20die%20Pastoration%2C%20die%20Mitgliedschaft%20und%20die%20Steuerpflicht%20der%20im%20Ortsteil%20Freidorf%E2%80%A6.md) | Vereinbarung über die Pastoration, die Mitgliedschaft und die Steuerpflicht der im Ortsteil Freidorf der politischen Gemeinde Roggwil wohnhaften Angehörigen der Katholischen Kirchgemeinde Arbon |  | 2000-01-01 | 2000-01-01 |
+| [173.733](173.733%20Konkordat%20zwischen%20dem%20Kanton%20Appenzell%20I.%20Rh.%20und%20dem%20Katholischen%20Konfessionsteil%20des%20Kantons%E2%80%A6.md) | Konkordat zwischen dem Kanton Appenzell I. Rh. und dem Katholischen Konfessionsteil des Kantons St.Gallen über die staatskirchenrechtliche Stellung von in Oberegg wohnhaften Angehörigen katholischer Pfarreien im Kanton St.Gallen |  | 2013-03-25 | 2013-03-25 |
 | [173.74](173.74%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20von%20Beschl%C3%BCssen%20des%20Katholischen%20Administrationsrates%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung von Beschlüssen des Katholischen Administrationsrates betreffend organisatorische Änderungen bei Kirchgemeinden und Kapellgenossenschaften |  | 1969-05-27 | 1969-05-27 |
 | [173.75](173.75%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20von%20Beschl%C3%BCssen%20des%20Katholischen%20Administrationsrates%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung von Beschlüssen des Katholischen Administrationsrates betreffend die Gründung der Kirchgemeinde Sennwald sowie die Aufhebung der Kapellgenossenschaften Freienbach und Hard |  | 1970-03-03 | 1970-03-03 |
 | [173.76](173.76%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20von%20Beschl%C3%BCssen%20des%20Katholischen%20Administrationsrates%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung von Beschlüssen des Katholischen Administrationsrates betreffend die Grenzbereinigung der Kirchgemeinden Lenggenwil und Niederhelfenschwil sowie die Aufhebung der Kapellgenossenschaft Lienz |  | 1972-04-25 | 1972-04-25 |
