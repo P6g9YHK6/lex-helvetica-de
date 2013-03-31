@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO, BVOS"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2013-01-01"
+version_date: "2013-04-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. Januar 2013)
+## vom 24. September 2002* (Stand 1. April 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_januar_201-1],[^vom_24_september_2002_stand_1_januar_201-2] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_april_2013-1],[^vom_24_september_2002_stand_1_april_2013-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_januar_201-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_januar_201-2]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
+[^vom_24_september_2002_stand_1_april_2013-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_april_2013-2]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -264,8 +264,8 @@ Ausserordentliche Zulage zur Gewinnung oder Erhaltung Wird einem oder einer Ange
 
 <sup>4</sup> Muss das Privatfahrzeug regelmässig für Dienstreisen mitgebracht werden, kann die zuständige Behörde in begründeten Fällen für die Kosten des Arbeitsweges und die Parkkosten eine pauschale Entschädigung zusprechen.
 
-[^art_24-1]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^art_24-2]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^art_24-1]: SRL Nr. 845
+[^art_24-2]: SRL Nr. 845
 
 ### § 25 Ersatz der Kosten für auswärtige Verpflegung <a id="art-25"></a>
 
@@ -2394,21 +2394,21 @@ Besonderes: Besonderes:
 
 Anhang 2[^2_umschreibung_der_funktionen-17]
 
-[^2_umschreibung_der_funktionen-1]: SRL Nr. 845
+[^2_umschreibung_der_funktionen-1]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
 [^2_umschreibung_der_funktionen-2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-3]: SRL Nr. 845
+[^2_umschreibung_der_funktionen-3]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
 [^2_umschreibung_der_funktionen-4]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-5]: SRL Nr. 845
+[^2_umschreibung_der_funktionen-5]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
 [^2_umschreibung_der_funktionen-6]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
 [^2_umschreibung_der_funktionen-7]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-8]: SRL Nr. 845
+[^2_umschreibung_der_funktionen-8]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
 [^2_umschreibung_der_funktionen-9]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-10]: SRL Nr. 845
+[^2_umschreibung_der_funktionen-10]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
 [^2_umschreibung_der_funktionen-11]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
 [^2_umschreibung_der_funktionen-12]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-13]: SRL Nr. 845
+[^2_umschreibung_der_funktionen-13]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
 [^2_umschreibung_der_funktionen-14]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-15]: SRL Nr. 845
+[^2_umschreibung_der_funktionen-15]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
 [^2_umschreibung_der_funktionen-16]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-17]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
@@ -2511,17 +2511,16 @@ Justiz- und Sicherheitsdepartement
 | – Schatzungsexperte oder -expertin in der Tierseuchenbekämpfung | Fr.   53.–/Std. |
 | – Präsident oder Präsidentin der Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen | Fr.   84.–/Std. |
 | – Mitglieder der Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen | Fr.   63.–/Std. |
-| – Mitglieder der Fachkommission gemäss Psychotherapeutenverordnung, die nebst dieser nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind |  |
-| (für besondere Arbeiten ausserhalb der Sitzungen) | Fr.   74.–/Std. |
+| – ...[^2_besondere_regelungen-1] |  |
 | – Bieneninspektor oder -inspektorin für amtliche Tätigkeiten inklusive Sitzungen mit Ausnahme des Ausstellens von |  |
 | Verkehrsscheinen | Fr.   53.–/Std. |
-| – Hilfskräfte des Bieneninspektors oder der Bieneninspektorin für Tätigkeiten nach der Kantonalen Tierseuchenverordnung[^2_besondere_regelungen-1] | Fr.   42.–/Std. |
+| – Hilfskräfte des Bieneninspektors oder der Bieneninspektorin für Tätigkeiten nach der Kantonalen Tierseuchenverordnung[^2_besondere_regelungen-2] | Fr.   42.–/Std. |
 | – Fürsorgearzt oder -ärztin der Sozialberatungszentren | gemäss geltendem Krankenkassentarif |
-| – Präsident oder Präsidentin der Beschwerdestelle zur Spitalaufnahme | Fr. 100.–/Std.[^2_besondere_regelungen-2] |
-| – Mitglieder der Beschwerdestelle zur Spitalaufnahme | Fr.   80.–/Std.[^2_besondere_regelungen-3] |
+| – Präsident oder Präsidentin der Beschwerdestelle zur Spitalaufnahme | Fr. 100.–/Std.[^2_besondere_regelungen-3] |
+| – Mitglieder der Beschwerdestelle zur Spitalaufnahme | Fr.   80.–/Std.[^2_besondere_regelungen-4] |
 |  | 101 |
 | – Mitglieder der Kinderschutzgruppe, die nebst dieser nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind |  |
-| (für besondere Arbeiten ausserhalb der Sitzungen) | Fr.   74.–/Std.[^2_besondere_regelungen-4] |
+| (für besondere Arbeiten ausserhalb der Sitzungen) | Fr.   74.–/Std.[^2_besondere_regelungen-5] |
 | Bau-, Umwelt- und Wirtschaftsdepartement |  |
 | – Präsident oder Präsidentin der Kostenverteilerkommission für Landzusammenlegungen | Fr.   63.–/Std. |
 | – Sekretär oder Sekretärin der Kostenverteilerkommission für Landzusammenlegungen | Fr.   58.–/Std. |
@@ -2544,10 +2543,11 @@ Justiz- und Sicherheitsdepartement
 | – Mitglieder der kantonalen Schätzungskommission nach Enteignungsgesetz | Fr. 105.–/Std. |
 | – Sekretär oder Sekretärin der kantonalen Schätzungskommission nach Enteignungsgesetz | Fr.   68.–/Std. |
 
-[^2_besondere_regelungen-1]: SRL Nr. 845
-[^2_besondere_regelungen-2]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_besondere_regelungen-1]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_besondere_regelungen-2]: SRL Nr. 845
 [^2_besondere_regelungen-3]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_besondere_regelungen-4]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
+[^2_besondere_regelungen-4]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_besondere_regelungen-5]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
 
 ### 3. Generelle Anpassung
 
