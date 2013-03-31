@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [170.310](170.310%20Regierungs-%20und%20Verwaltungsorganisationsverordnung%20%28RVOV%29.md) | Regierungs- und Verwaltungsorganisationsverordnung | RVOV | 2007-01-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
 | [170.340](170.340%20Verordnung%20betreffend%20die%20%C3%9Cbertragung%20von%20Befugnissen%20der%20Regierung%20auf%20die%20Departemente%E2%80%A6.md) | Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen |  | 1998-10-27 | 2012-11-01 ([GR 2012-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2599/pdf_file)) |
 | [170.360](170.360%20Geb%C3%BChrenverordnung%20f%C3%BCr%20die%20Standeskanzlei.md) | Gebührenverordnung für die Standeskanzlei |  | 1998-07-01 | 1998-07-01 |
+| [170.375](170.375%20Verordnung%20betreffend%20Auslagenersatz%20und%20Geschenkannahme.md) | Verordnung betreffend Auslagenersatz und Geschenkannahme |  | 2013-04-01 | 2013-04-01 ([GR 2013-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2734/pdf_file)) |
 | [170.380](170.380%20Gesetz%20%C3%BCber%20die%20Geh%C3%A4lter%20und%20die%20berufliche%20Vorsorge%20der%20Mitglieder%20der%20Regierung%20%28GGVR%29.md) | Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der Regierung | GGVR | 1994-09-29 | 2007-01-01 ([GR 2007-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1429/pdf_file)) |
 | [170.400](170.400%20Gesetz%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Mitarbeitenden%20des%20Kantons%20Graub%C3%BCnden%20%28Personalgesetz%2C%20PG%29.md) | Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden | Personalgesetz, PG | 2006-01-01 | 2012-03-01 ([GR 2012-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2536/pdf_file)) |
 | [170.410](170.410%20Personalverordnung%20%28PV%29.md) | Personalverordnung | PV | 2006-01-01 | 2011-01-01 ([GR 2011-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2380/pdf_file)) |
