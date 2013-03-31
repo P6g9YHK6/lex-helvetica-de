@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2013-01-01"
+version_date: "2013-04-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. Januar 2013)
+## vom 24. September 2002* (Stand 1. April 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_januar_201-1],[^vom_24_september_2002_stand_1_januar_201-2] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_april_2013-1],[^vom_24_september_2002_stand_1_april_2013-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_januar_201-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_januar_201-2]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
+[^vom_24_september_2002_stand_1_april_2013-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_april_2013-2]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -346,7 +346,9 @@ Dienstaltersgeschenk Stellt die zuständige Behörde fest, dass der Bezug des Di
 
 [^art_33-1]: Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 188931 unpfändbaren Betrag fest. 
 
-### 13 Leistungen im Todesfall
+### 13
+
+### Leistungen im Todesfall
 
 #### § 34 <a id="art-34"></a>
 
@@ -2435,20 +2437,22 @@ Gesundheits- und Sozialdepartement
 - Schatzungsexperte oder -expertin in der Tierseuchenbekämpfung Fr.   53.–/Std.
 - Präsident oder Präsidentin der Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen Fr.   84.–/Std.
 - Mitglieder der Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen Fr.   63.–/Std.
-- Mitglieder der Fachkommission gemäss Psychotherapeutenverordnung, die nebst dieser nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) Fr.   74.–/Std.
+- ...<sup>2</sup>
 - Bieneninspektor oder -inspektorin für amtliche Tätigkeiten inklusive Sitzungen mit Ausnahme des Ausstellens von Verkehrsscheinen Fr.   53.–/Std.
-- Hilfskräfte des Bieneninspektors oder der Bieneninspektorin für Tätigkeiten nach der Kantonalen Tierseuchenverordnung<sup>2</sup> Fr.   42.–/Std.
+- Hilfskräfte des Bieneninspektors oder der Bieneninspektorin für Tätigkeiten nach der Kantonalen Tierseuchenverordnung<sup>3</sup> Fr.   42.–/Std.
 - Fürsorgearzt oder -ärztin der Sozialberatungszentren gemäss geltendem Krankenkassentarif
-- Präsident oder Präsidentin der Beschwerdestelle Fr. 100.–/Std.<sup>3</sup> zur Spitalaufnahme
-- Mitglieder der Beschwerdestelle zur Spitalaufnahme Fr.   80.–/Std.<sup>4</sup>
+- Präsident oder Präsidentin der Beschwerdestelle Fr. 100.–/Std.<sup>4</sup> zur Spitalaufnahme
+- Mitglieder der Beschwerdestelle zur Spitalaufnahme Fr.   80.–/Std.<sup>5</sup>
 
-<sup>2</sup> <sup>SRL Nr. 845</sup>
+<sup>2</sup> <sup>Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013</sup> (G 2013 164).
 
-<sup>3</sup> <sup>Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar</sup> 2012 (G 2011 340).
+<sup>3</sup> <sup>SRL Nr. 845</sup>
 
-<sup>4</sup> <sup>Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar</sup> 2012 (G 2011 340). 101
+<sup>4</sup> <sup>Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar</sup> 2012 (G 2011 340).
 
-- Mitglieder der Kinderschutzgruppe, die nebst dieser nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) Fr.   74.–/Std.<sup>5</sup>
+<sup>5</sup> <sup>Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar</sup> 2012 (G 2011 340). 101
+
+- Mitglieder der Kinderschutzgruppe, die nebst dieser nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) Fr.   74.–/Std.<sup>6</sup>
 
 Bau-, Umwelt- und Wirtschaftsdepartement
 
@@ -2475,7 +2479,7 @@ Gerichte
 
 Die Stundenansätze entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen der gewährten generellen Lohnanpassungen.
 
-<sup>5</sup> <sup>Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 318). 102 103
+<sup>6</sup> <sup>Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 318). 102 103
 
 Anhang 4<sup>1</sup>
 
