@@ -23,5 +23,5 @@
 | [212.473.82](212.473.82%20Verordnung%20%C3%BCber%20die%20Sch%C3%A4tzung%20des%20landwirtschaftlichen%20Ertragswertes.md) | Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes |  | 1996-01-01 | 1996-01-01 |
 | [212.473.91](212.473.91%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Nachf%C3%BChrung%20der%20Vermessungswerke.md) | Gebührentarif für die Nachführung der Vermessungswerke |  | 1975-01-01 | 1975-01-01 |
 | [212.474.1](212.474.1%20Grundbuchinspektorat%20des%20Kantons%20Solothurn.md) | Grundbuchinspektorat des Kantons Solothurn |  | 1957-10-04 | 1957-10-04 |
-| [212.477.1](212.477.1%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VaV-SO%29.md) | Verordnung über die amtliche Vermessung | VaV-SO | 1997-04-01 | 2004-05-01 |
+| [212.477.1](212.477.1%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VaV-SO%29.md) | Verordnung über die amtliche Vermessung | VaV-SO | 1997-04-01 | 2013-04-01 ([SO GS 2012, 88](https://bgs.so.ch/api/de/change_documents/file_dictionaries/900/pdf_file)) |
 | [212.477.2](212.477.2%20Amtliche%20Vermessung%20-%20Unterteilung%20des%20Kantonsgebietes%20in%20Nachf%C3%BChrungskreise.md) | Amtliche Vermessung: Unterteilung des Kantonsgebietes in Nachführungskreise |  | 1997-03-04 | 1997-03-04 |
