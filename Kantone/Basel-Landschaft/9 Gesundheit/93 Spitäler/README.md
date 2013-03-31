@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [930.132](930.132%20Vertrag%20f%C3%BCr%20die%20ambulante%20Behandlung%20%28Spitaltaxvertrag%20ambulant%29.md) | Vertrag für die ambulante Behandlung | Spitaltaxvertrag ambulant | 2006-01-01 | 2006-01-01 |
 | [930.133](930.133%20Vertrag%20f%C3%BCr%20die%20station%C3%A4re%20Behandlung%20von%20grundversicherten%20Patienten%20%28Spitaltaxvertrag%20station%C3%A4r%29.md) | Vertrag für die stationäre Behandlung von grundversicherten Patienten | Spitaltaxvertrag stationär | 2006-01-01 | 2008-01-01 |
 | [930.134](930.134%20Vertrag%20f%C3%BCr%20die%20Physio-%20und%20Ergotherapie%2C%20Logop%C3%A4die%20und%20Ern%C3%A4hrungsberatung.md) | Vertrag für die Physio- und Ergotherapie, Logopädie und Ernährungsberatung |  | 2002-01-01 | 2002-01-01 |
-| [930.15](930.15%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patienten%20in%20den%20kantonalen%E2%80%A6%20%28Patientenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Patienten in den kantonalen Krankenanstalten | Patientenverordnung | 1998-10-01 | 2008-04-01 |
 | [930.16](930.16%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Chef%C3%A4rztinnen%20und%20Chef%C3%A4rzte%E2%80%A6%20%28Kaderarztverordnung%29.md) | Verordnung über die Rechte und Pflichten der Chefärztinnen und Chefärzte und der Leitenden Ärztinnen und Leitenden Ärzte der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste mit vergütungsberechtigter Nebentätigkeit | Kaderarztverordnung | 2008-01-01 | 2008-01-01 |
 | [930.17](930.17%20Verordnung%20%C3%BCber%20die%20Bewirtschaftung%20der%20Kaderarztfonds%20der%20Kantonsspit%C3%A4ler%E2%80%A6%20%28Kaderarztfondsverordnung%29.md) | Verordnung über die Bewirtschaftung der Kaderarztfonds der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste | Kaderarztfondsverordnung | 2008-01-01 | 2008-01-01 |
 | [932.4](932.4%20Staatsvertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%E2%80%A6%20%28Kinderspitalvertrag%29.md) | Staatsvertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitäts-Kinderspital beider Basel | Kinderspitalvertrag | 2003-07-01 | 2013-01-01 |
