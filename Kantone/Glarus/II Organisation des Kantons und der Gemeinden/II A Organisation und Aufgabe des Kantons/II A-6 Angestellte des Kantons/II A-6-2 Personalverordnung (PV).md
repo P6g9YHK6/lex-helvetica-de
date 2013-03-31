@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2013-01-01"
+version_date: "2013-04-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Personalverordnung
 
-Vom 12.12.2006 (Stand 01.01.2013)
+Vom 12.12.2006 (Stand 01.04.2013)
 
 Der Regierungsrat,
 
@@ -184,41 +184,7 @@ beschliesst:
 
 ## 4. Zusätzliche Entschädigungen, Spesen
 
-### Art. 16 Grundsatz <a id="art-16"></a>
-
-<sup>1</sup> Bei dienstlichen Verrichtungen haben Mitarbeiterinnen und Mitarbeiter Anspruch auf Entschädigung der effektiven Reise-, Verpflegungs- und Übernachtungsspesen sowie auf Ersatz weiterer geschäftlich begründeter Auslagen. Für weitere geschäftlich begründete Auslagen (Geschenke bei Stellenantritt und bei Pensionierung) steht den Departementsvorstehern (inkl. Ratsschreiber und Obergerichtspräsident) ein jährlich zu budgetierender Betrag (übriger Personalaufwand) zur Verfügung.
-
-<sup>2</sup> Auslagen mit überwiegend nicht dienstlichem Charakter, wie Kosten für Geschenke (z. B. Geburtstag, Hochzeit, Niederkunft), Pausenverpflegung (z.B. Kaffee) und dergleichen, können nicht geltend gemacht werden.
-
-<sup>3</sup> Auslagen müssen grundsätzlich nachgewiesen werden; eine Vergütung kann nur geltend gemacht werden, wenn Kosten angefallen sind.
-
-### Art. 17 Verpflegungspauschale <a id="art-17"></a>
-
-<sup>1</sup> Für jede auswärts eingenommene Hauptmahlzeit (Mittag- und/oder Nachtessen) kann eine Verpflegungspauschale von 25 Franken geltend gemacht werden.
-
-### Art. 18 Reiseentschädigung <a id="art-18"></a>
-
-<sup>1</sup> Für Reisen werden die Fahrspesen für die Bahn 2. Klasse vergütet.
-
-<sup>2</sup> Kadermitarbeiterinnen und -mitarbeiter (Hauptabteilungs-/Abteilungsleiter) werden die Fahrspesen für die Bahn 1. Klasse vergütet; dies gilt auch bei Begleitung von Personen, die 1. Klasse reisen.
-
-<sup>3</sup> Es ist ein Halbtax-Abonnement zu lösen, wenn damit die gesamten Reiseentschädigungen reduziert werden können.
-
-<sup>4</sup> Ist die Reise mit den öffentlichen Verkehrsmitteln sehr umständlich oder reisen mehrere Personen zusammen, werden bei Benützung eines privaten Motorfahrzeugs 60 Rappen pro Kilometer vergütet.
-
-<sup>5</sup> Bei Benützung des privaten Motorfahrzeugs für berufliche Fahrten besteht eine Dienstfahrtenkasko.
-
-### Art. 19 Übernachtung <a id="art-19"></a>
-
-<sup>1</sup> Für Übernachtungen inklusive Morgenessen werden die effektiven Auslagen vergütet, soweit sich diese in angemessenem Rahmen halten.
-
-### Art. 20 Auslandreise <a id="art-20"></a>
-
-<sup>1</sup> Bei Reisen ins Ausland können die tatsächlichen Auslagen verrechnet werden, sofern nicht ein besonderer Tagesansatz festgelegt wird.
-
-### Art. 21 Spesenrechnung <a id="art-21"></a>
-
-<sup>1</sup> Die Spesenrechnungen sind vierteljährlich auf einem besonderen Formular dem Personaldienst einzureichen.
+### Art. 16–21 … <a id="art-16"></a> <a id="art-17"></a> <a id="art-18"></a> <a id="art-19"></a> <a id="art-20"></a> <a id="art-21"></a>
 
 ## 5. Arbeitsverhinderung, Lohnfortzahlung
 
@@ -469,3 +435,9 @@ SBE X/3 142
 | 28.08.2012 | 01.01.2013 | Art. 26 Abs. 1, c. | geändert | SBE XII/5 |
 | 28.08.2012 | 01.01.2013 | Art. 31 Abs. 2 | geändert | SBE XII/5 |
 | 28.08.2012 | 01.09.2012 | Art. 39 Abs. 1 | geändert | SBE XII/5 |
+| 19.03.2013 | 01.04.2013 | Art. 16 | aufgehoben | SBE 2013 10 |
+| 19.03.2013 | 01.04.2013 | Art. 17 | aufgehoben | SBE 2013 10 |
+| 19.03.2013 | 01.04.2013 | Art. 18 | aufgehoben | SBE 2013 10 |
+| 19.03.2013 | 01.04.2013 | Art. 19 | aufgehoben | SBE 2013 10 |
+| 19.03.2013 | 01.04.2013 | Art. 20 | aufgehoben | SBE 2013 10 |
+| 19.03.2013 | 01.04.2013 | Art. 21 | aufgehoben | SBE 2013 10 |
