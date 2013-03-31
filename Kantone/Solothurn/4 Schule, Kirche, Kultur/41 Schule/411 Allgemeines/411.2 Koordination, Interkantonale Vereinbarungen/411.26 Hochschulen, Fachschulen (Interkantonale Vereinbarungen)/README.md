@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.261](411.261%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
+| [411.261](411.261%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 2013-04-01 ([SO GS 2011, 70](https://bgs.so.ch/api/de/change_documents/file_dictionaries/907/pdf_file)) |
 | [411.261.1](411.261.1%20Beitritt%20zur%20interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Beitritt zur interkantonalen Universitätsvereinbarung vom 20. Februar 1997 |  | 1999-01-01 | 1999-01-01 |
 | [411.262](411.262%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge.md) | Gesetz über den Beitritt zur Interkantonalen Vereinbarung über Hochschulbeiträge |  | 1980-12-04 | 1980-12-04 |
 | [411.263](411.263%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 1999-10-01 | 1999-10-01 |
