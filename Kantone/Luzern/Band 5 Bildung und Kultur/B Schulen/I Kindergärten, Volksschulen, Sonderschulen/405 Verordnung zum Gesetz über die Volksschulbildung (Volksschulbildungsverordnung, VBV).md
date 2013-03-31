@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2013-01-01"
+version_date: "2013-04-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 405 Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) 
 
-## vom 16. Dezember 2008* (Stand 1. Januar 2013)
+## vom 16. Dezember 2008* (Stand 1. April 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_16_dezember_2008_stand_1_januar_2013-1], auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_16_dezember_2008_stand_1_april_2013-1], auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_16_dezember_2008_stand_1_januar_2013-1]: SRL Nr. 400a
+[^vom_16_dezember_2008_stand_1_april_2013-1]: SRL Nr. 400a
 
 ## I. Schulorganisatorische Bestimmungen
 
@@ -104,12 +104,12 @@ Schuljahr
 
 <sup>1</sup> Die Niveaufächer werden in Jahrgangsgruppen geführt.
 
-<sup>2</sup> Bei weniger als 6 Lernenden pro Niveau können die Niveaus A und B binnendifferenziert gemeinsam unterrichtet oder es kann die Lektionenzahl reduziert werden.[^art_3d-2]
+<sup>2</sup> Bei weniger als 6 Lernenden im Niveau A oder im Niveau B können die beiden Niveaus binnendifferenziert gemeinsam unterrichtet oder es kann die Lektionenzahl in den Niveaugruppen reduziert werden.[^art_3d-2]
 
 <sup>3</sup> Deutsch kann auch bei mehr als 6 Lernenden binnendifferenziert unterrichtet werden.
 
 [^art_3d-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
-[^art_3d-2]: Fassung gemäss Änderung vom 6. März 2012, in Kraft seit dem 1. August 2012 (G 2012 74).
+[^art_3d-2]: Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 59).
 
 ### Mindestgrössen für die Modellwahl der Sekundarschule
 
@@ -356,37 +356,40 @@ Elemente des Qualitätsmanagements
 
 Externe Evaluation
 
-<sup>1</sup> Die Dienststelle Volksschulbildung führt alle vier Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch.
+<sup>1</sup> Die Dienststelle Volksschulbildung führt alle fünf Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch.[^art_25-1]
 
 <sup>2</sup> Die Schulleitung stellt der Dienststelle Volksschulbildung die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen für die Durchführung der externen Evaluation.
 
-<sup>3</sup> Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse.
+<sup>3</sup> Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse. Der Bericht ist zu veröffentlichen. Die Dienststelle entscheidet über den Inhalt und die Form der Veröffentlichung.[^art_25-2]
 
 <sup>4</sup> Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Schulpflege einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist.
 
+[^art_25-1]: Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 59).
+[^art_25-2]: Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 59).
+
 ## VII. Finanzielles
 
-### § 26 <a id="art-26"></a>
+### § 26[^art_26-1] <a id="art-26"></a>
 
-Berechnungsgrundlagen der Kantonsbeiträge Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des Vorjahres massgebend.
+Berechnungsgrundlagen der Kantonsbeiträge
+
+<sup>1</sup> Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten der drei letzten verfügbaren Jahre von der Dienststelle Volksschulbildung jährlich neu berechnet.
+
+<sup>2</sup> Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des Vorjahres massgebend.
+
+[^art_26-1]: Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 59).
 
 ### § 27 <a id="art-27"></a>
 
-Kantonsbeiträge
+12
 
-<sup>1</sup> Die Kantonsbeiträge werden an die Wohnortsgemeinden der Lernenden, welche eine öffentliche Schule besuchen, ausgerichtet.
-
-<sup>2</sup> Für Lernende, die auf das zweite Semester des Schuljahres in den Kindergarten oder die Basisstufe eintreten, wird den Wohnortsgemeinden die Hälfte des jährlichen Kantonsbeitrages ausgerichtet.[^art_27-1]
-
-<sup>3</sup> Die Beiträge werden monatlich ausgezahlt.
-
-[^art_27-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162). Der bisherige Absatz 2 wurde neu zu Absatz 3. 
+### Beiträge an schul- und familienergänzende Tagesstrukturen
 
 ### 1 Anteil 8 Anteile 5 Anteile 6 Anteile
 
 #### § 28 <a id="art-28"></a>
 
-12
+<sup>1</sup> Der Kanton leistet Beiträge an schul- und familienergänzende Tagesstrukturen in Form von Beiträgen an die zur Verfügung stehenden und durchschnittlich belegten Plätze (Stichtag 1. September), sofern die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung sowie die gemeinsam von der Dienststelle Volksschulbildung und dem Verband Luzerner Gemeinden erlassenen Richtlinien eingehalten werden.
 
 <sup>2</sup> Die Beiträge werden als Pauschalen geleistet. Die Pauschale für alle vier Betreuungselemente der schul- und familienergänzenden Tagesstrukturen umfasst 20 Anteile und wird wie folgt auf die einzelnen Elemente aufgeteilt:
 
@@ -409,19 +412,15 @@ Kantonsbeiträge
 
 [^art_29-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
 
-### Beiträge an private Anbieterinnen
+### 13
 
 #### § 30 <a id="art-30"></a>
 
-<sup>1</sup> Der Kanton kann Privatschulen auf Gesuch hin Beiträge ausrichten.
-
-<sup>2</sup> Die jährlichen Kantonsbeiträge an Privatschulen betragen pro Lernende und Lernenden a. der Kindergartenstufe höchstens 1200 Franken, b. der Primarstufe höchstens 1600 Franken, c. der Sekundarstufe I höchstens 2000 Franken.
-
 <sup>3</sup> Beiträge können gewährt werden, wenn die Privatschule a. einem öffentlichen Bedürfnis entspricht und die Volksschule entlastet, b. die in der Betriebsbewilligung aufgeführten Auflagen erfüllt, c. während mindestens vier Jahren nach Erteilung der Betriebsbewilligung erfolgreich tätig war.
 
-### 13
-
 #### § 31 <a id="art-31"></a>
+
+Spitalschulen Besuchen Lernende während eines längeren Spitalaufenthalts den Unterricht in einer Spitalschule, welche nicht als Sonderschule anerkannt ist, übernehmen der Kanton und die Wohnortsgemeinde die Kosten für den Unterricht gemäss der Kostenaufteilung für Regelklassen im Volksschulbereich.
 
 ## VIII. Schlussbestimmungen
 
@@ -447,8 +446,12 @@ Rechtsmittel Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach de
 
 ### § 34 <a id="art-34"></a>
 
-Aufhebung eines Erlasses Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) vom 21. Dezember 1999[^art_34-1] wird aufgehoben.
-
-[^art_34-1]: G 1999 369 (SRL Nr. 405)
+14
 
 ### § 35 <a id="art-35"></a>
+
+Inkrafttreten Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 16. Dezember 2008
+
+Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Markus Hodel
