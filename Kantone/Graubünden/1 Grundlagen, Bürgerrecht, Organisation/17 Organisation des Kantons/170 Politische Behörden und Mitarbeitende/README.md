@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [170.410](170.410%20Personalverordnung%20%28PV%29.md) | Personalverordnung | PV | 2006-01-01 | 2011-01-01 ([GR 2011-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2380/pdf_file)) |
 | [170.415](170.415%20Arbeitszeitverordnung%20%28AzV%29.md) | Arbeitszeitverordnung | AzV | 2004-12-01 | 2012-12-01 ([GR 2012-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2611/pdf_file)) |
 | [170.420](170.420%20Verordnung%20f%C3%BCr%20die%20nebenamtlichen%20Mitarbeitenden%20des%20Kantons%20Graub%C3%BCnden.md) | Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden |  | 1992-01-01 | 2008-07-01 ([GR 2008-024](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1789/pdf_file)) |
+| [170.430](170.430%20Reglement%20%C3%BCber%20die%20vorzeitige%20Alterspensionierung%20%28VP-Reglement%29.md) | Reglement über die vorzeitige Alterspensionierung | VP-Reglement | 2013-04-01 | 2013-04-01 ([GR 2013-006](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2731/pdf_file)) |
 | [170.450](170.450%20Gesetz%20%C3%BCber%20die%20Kantonale%20Pensionskasse%20Graub%C3%BCnden%20%28PKG%29.md) | Gesetz über die Kantonale Pensionskasse Graubünden | PKG | 2006-01-01 | 2009-09-01 ([GR 2009-036](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1999/pdf_file)) |
 | [170.480](170.480%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20nichtversicherte%20Risiken%20der%20kantonalen%20Verwaltungs-%20und%20Schulbetriebe%E2%80%A6.md) | Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe sowie der Psychiatrischen Dienste Graubünden |  | 1999-10-26 | 2009-01-01 ([GR 2011-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2365/pdf_file)) |
 | [170.500](170.500%20Verordnung%20%C3%BCber%20den%20Einsatz%20der%20Informatik%20in%20der%20Verwaltung%20Graub%C3%BCnden%20%28Informatik-Verordnung%2C%20InfV%29.md) | Verordnung über den Einsatz der Informatik in der Verwaltung Graubünden | Informatik-Verordnung, InfV | 2001-07-01 | 2011-06-01 ([GR 2011-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2404/pdf_file)) |
