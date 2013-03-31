@@ -21,7 +21,7 @@
 | [150.11](150.11%20Verordnung%20zum%20Personalgesetz%20%28Personalverordnung%29.md) | Verordnung zum Personalgesetz | Personalverordnung | 2005-07-01 | 2013-01-01 |
 | [151.11](151.11%20Verordnung%20%C3%BCber%20den%20Sozialplan.md) | Verordnung über den Sozialplan |  | 2012-07-01 | 2012-07-01 |
 | [153.11](153.11%20Verordnung%20zur%20Arbeitszeit.md) | Verordnung zur Arbeitszeit |  | 2004-01-01 | 2013-01-01 |
-| [153.12](153.12%20Verordnung%20%C3%BCber%20die%20Lohnanspr%C3%BCche%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20bei%20Arbeitsunf%C3%A4higkeit%E2%80%A6.md) | Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls |  | 2002-12-01 | 2010-01-01 |
+| [153.12](153.12%20Verordnung%20%C3%BCber%20die%20Lohnanspr%C3%BCche%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20bei%20Arbeitsunf%C3%A4higkeit%E2%80%A6.md) | Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls |  | 2002-12-01 | 2013-04-01 |
 | [153.13](153.13%20Verordnung%20%C3%BCber%20den%20Elternurlaub.md) | Verordnung über den Elternurlaub |  | 2005-07-01 | 2011-05-01 |
 | [153.15](153.15%20Verordnung%20%C3%BCber%20den%20Auslagenersatz.md) | Verordnung über den Auslagenersatz |  | 2005-01-01 | 2012-05-01 |
 | [153.17](153.17%20Verordnung%20%C3%BCber%20die%20Lohnzahlung%20beim%20Einsatz%20im%20Rahmen%20von%20%C3%B6ffentlichen%E2%80%A6%20%28%C3%96ffentlichkeitsdiensten%29.md) | Verordnung über die Lohnzahlung beim Einsatz im Rahmen von öffentlichen Dienstleistungen (Öffentlichkeitsdiensten) | Öffentlichkeitsdiensten | 2002-12-01 | 2007-03-01 |
