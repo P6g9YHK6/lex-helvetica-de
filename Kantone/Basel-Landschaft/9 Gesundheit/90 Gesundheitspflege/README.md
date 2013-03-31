@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [901.115](901.115%20Reglement%20%C3%BCber%20die%20Kontrolle%20der%20hygienischen%20Flusswasserqualit%C3%A4t%20bei%20gut%20frequentierten%20Badepl%C3%A4tzen.md) | Reglement über die Kontrolle der hygienischen Flusswasserqualität bei gut frequentierten Badeplätzen |  | 1990-06-15 | 1990-06-15 |
 | [901.12](901.12%20Regierungsratsbeschluss%20betreffend%20Ruhegehalt%20der%20Hebammen.md) | Regierungsratsbeschluss betreffend Ruhegehalt der Hebammen |  | 1959-04-07 | 1959-04-07 |
 | [901.31](901.31%20Vereinbarung%20%C3%BCber%20die%20Einsetzung%20einer%20gemeinsamen%20Ethikkommission%20der%20Kantone%20Basel-Stadt%E2%80%A6.md) | Vereinbarung über die Einsetzung einer gemeinsamen Ethikkommission der Kantone Basel-Stadt und Basel-Landschaft | Vereinbarung Ethikkommission beider Basel | 2004-10-01 | 2004-10-01 |
+| [901.32](901.32%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20einer%20unabh%C3%A4ngigen%20Instanz%20gem%C3%A4ss%20Artikel%2013%E2%80%A6.md) | Verordnung über die Bezeichnung einer unabhängigen Instanz gemäss Artikel 13 des Transplantationsgesetzes |  | 2013-04-01 | 2013-04-01 |
 | [901.41](901.41%20Verordnung%20%C3%BCber%20die%20Alkohol-%20und%20Drogentherapien%20%28ADV%29.md) | Verordnung über die Alkohol- und Drogentherapien | ADV | 2003-07-01 | 2013-01-01 |
 | [902](902%20Kinder-%20und%20Jugendzahnpflegegesetz.md) | Kinder- und Jugendzahnpflegegesetz |  | 1997-08-11 | 1997-08-11 |
 | [902.11](902.11%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Kinder-%20und%20Jugendzahnpflegegesetzes%20und%20von%20zwei%E2%80%A6.md) | Verordnung über die Inkraftsetzung des Kinder- und Jugendzahnpflegegesetzes vom 19. September 1996 und von zwei Dekretsänderungen |  | 1996-12-31 | 1996-12-31 |
