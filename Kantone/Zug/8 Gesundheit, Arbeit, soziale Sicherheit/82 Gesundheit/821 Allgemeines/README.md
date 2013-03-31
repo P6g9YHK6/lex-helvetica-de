@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [821.1](821.1%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20im%20Kanton%20Zug%20%28Gesundheitsgesetz%3B%20GesG%29.md) | Gesetz über das Gesundheitswesen im Kanton Zug | Gesundheitsgesetz; GesG | 2006-01-01 | 2013-01-01 |
-| [821.11](821.11%20Verordnung%20%C3%BCber%20das%20Gesundheitswesen%20im%20Kanton%20Zug%20%28Gesundheitsverordnung%2C%20GesV%29.md) | Verordnung über das Gesundheitswesen im Kanton Zug | Gesundheitsverordnung, GesV | 2004-05-01 | 2013-01-01 ([ZG 31/177](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1592/pdf_file)) |
+| [821.11](821.11%20Verordnung%20%C3%BCber%20das%20Gesundheitswesen%20im%20Kanton%20Zug%20%28Gesundheitsverordnung%2C%20GesV%29.md) | Verordnung über das Gesundheitswesen im Kanton Zug | Gesundheitsverordnung, GesV | 2004-05-01 | 2013-04-01 ([ZG 2013/010](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2196/pdf_file)) |
 | [821.13](821.13%20Verordnung%20%C3%BCber%20das%20Krebsregister.md) | Verordnung über das Krebsregister |  | 2011-01-01 | 2011-01-01 ([ZG 30/192](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/661/pdf_file)) |
 | [821.15](821.15%20Reglement%20%C3%BCber%20die%20Ambulanten%20Psychiatrischen%20Dienste.md) | Reglement über die Ambulanten Psychiatrischen Dienste |  | 2006-04-01 | 2006-04-01 |
 | [821.17](821.17%20Meldestelle%20gem%C3%A4ss%20Art.%2010%20Abs.%202%20des%20Sterilisationsgesetzes%20Verf%C3%BCgung%20der%20Gesundheitsdirektion.md) | Meldestelle gemäss Art. 10 Abs. 2 des Sterilisationsgesetzes Verfügung der Gesundheitsdirektion |  | 2005-04-27 | 2005-04-27 ([ZG 28/98](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/103/pdf_file)) |
