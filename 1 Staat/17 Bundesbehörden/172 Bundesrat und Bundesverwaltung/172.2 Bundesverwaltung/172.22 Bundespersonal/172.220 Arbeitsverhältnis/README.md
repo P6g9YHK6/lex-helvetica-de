@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [172.220.111.343.1](172.220.111.343.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Bewertung%20der%20besonderen%20Funktionen%E2%80%A6%20%28Funktionsbewertungsverordnung%20VBS%29.md) | Verordnung des VBS vom 21. Juni 2005 über die Bewertung der besonderen Funktionen im VBS (Funktionsbewertungsverordnung VBS) |  | 2005-07-01 | 2007-01-01 ([AS 2006 5275](https://fedlex.data.admin.ch/eli/oc/2006/798)) |
 | [172.220.111.343.2](172.220.111.343.2%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Bewertung%20der%20besonderen%20Funktionen%E2%80%A6%20%28Funktionenbewertungsverordnung%20EDI%29.md) | Verordnung des EDI vom 28. März 2002 über die Bewertung der besonderen Funktionen im EDI (Funktionenbewertungsverordnung EDI) |  | 2002-04-01 | 2003-07-01 ([AS 2003 2128](https://fedlex.data.admin.ch/eli/oc/2003/312)) |
 | [172.220.111.343.3](172.220.111.343.3%20Verordnung%20des%20EDA%20zur%20Bundespersonalverordnung%20%28VBPV-EDA%29.md) | Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) | VBPV-EDA | 2002-10-01 | 2012-09-01 ([AS 2012 4245](https://fedlex.data.admin.ch/eli/oc/2012/506)) |
+| [172.220.111.35](172.220.111.35%20Verordnung%20%C3%BCber%20die%20Pensionierung%20von%20Angeh%C3%B6rigen%20der%20besonderen%20Personalkategorien%20%28VPABP%29.md) | Verordnung vom 20. Februar 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien (VPABP) | VPABP | 2013-04-01 | 2013-04-01 ([AS 2013 771](https://fedlex.data.admin.ch/eli/oc/2013/154)) |
 | [172.220.111.4](172.220.111.4%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20des%20Bundespersonals%20%28BPDV%29.md) | Verordnung vom 26. Oktober 2011 über den Schutz von Personendaten des Bundespersonals (BPDV) | BPDV | 2012-01-01 | 2012-01-01 ([AS 2011 5589](https://fedlex.data.admin.ch/eli/oc/2011/786)) |
 | [172.220.111.5](172.220.111.5%20Verordnung%20%C3%BCber%20die%20Stellen-%20und%20Personalbewirtschaftung%20im%20Rahmen%20von%20Entlastungsprogrammen%E2%80%A6.md) | Verordnung vom 10. Juni 2004 über die Stellen- und Personalbewirtschaftung im Rahmen von Entlastungsprogrammen und Reorganisationen |  | 2004-07-01 | 2011-01-01 ([AS 2010 5799](https://fedlex.data.admin.ch/eli/oc/2010/822)) |
 | [172.220.111.6](172.220.111.6%20Verordnung%20%C3%BCber%20die%20auf%20Amtsdauer%20gew%C3%A4hlten%20Angestellten%20%28Amtsdauerverordnung%29.md) | Verordnung vom 17. Oktober 2001 über die auf Amtsdauer gewählten Angestellten (Amtsdauerverordnung) |  | 2002-01-01 | 2011-01-01 ([AS 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
