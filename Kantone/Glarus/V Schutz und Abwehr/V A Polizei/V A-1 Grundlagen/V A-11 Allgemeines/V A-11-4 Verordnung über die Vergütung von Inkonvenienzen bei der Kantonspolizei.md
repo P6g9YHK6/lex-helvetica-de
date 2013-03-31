@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V A/11/4"
 title: "Verordnung über die Vergütung von Inkonvenienzen bei der Kantonspolizei"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.4"
-version_date: "2009-01-01"
+version_date: "2013-04-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2009-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Vergütung von Inkonvenienzen bei der Kantonspolizei
 
-Vom 16.12.2008 (Stand 01.01.2009)
+Vom 16.12.2008 (Stand 01.04.2013)
 
 Der Regierungsrat,
 
@@ -27,6 +27,8 @@ verordnet:
 <sup>1</sup> Diese Verordnung regelt die Vergütungen, die der Kanton seinen Polizeifunktionären und Sicherheitsassistenten für besondere Leistungen zusätzlich zum Lohn ausbezahlt.
 
 <sup>2</sup> Polizeifunktionäre und Sicherheitsassistenten bei denen diese besonderen Leistungen im Lohn abgegolten werden, haben keinen Anspruch auf zusätzliche Vergütungen.
+
+<sup>3</sup> Bei regelmässiger und während einer gewissen Dauer erfolgten Abend- und Nachtarbeit sowie Arbeit an Sonn- und Feiertagen gemäss Artikel 2, Pikettdienst gemäss Artikel 3 sowie Schichtdienst auf der Einsatzzentrale gemäss Artikel 4 werden die Vergütungen anteilsmässig auch während den Ferien, bei Dienstleistungen in der Armee, sowie bei Krankheit, bei Unfall bis max. 14 Wochen und bei Mutterschaftsurlaub ausgerichtet.
 
 ## Art. 2 Abend- und Nachtarbeit, Arbeit an Sonn- und Feiertagen <a id="art-2"></a>
 
@@ -101,3 +103,4 @@ SBE XI/1 64
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | SBE XI/1 64 |
+| 23.04.2013 | 01.04.2013 | Art. 1 Abs. 3 | eingefügt | SBE 2013 14 |
