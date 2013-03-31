@@ -3,7 +3,7 @@ canton: "LU"
 nr: "426"
 title: "Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung"
 link: "https://www.lexfind.ch/fe/de/tol/10112"
-version_date: "2007-01-01"
+version_date: "2013-04-01"
 type: "Anderes"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -11,17 +11,17 @@ source_format: "pdf"
 
 # Nr. 426 Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung 
 
-## vom 22. März 2005 * (Stand 1. Januar 2007)
+## vom 22. März 2005* (Stand 1. April 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_22_märz_2005_stand_1_januar_2007-1] sowie auf § 48 Absätze 5 und 6 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_22_märz_2005_stand_1_januar_2007-2],[^vom_22_märz_2005_stand_1_januar_2007-3] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_22_märz_2005_stand_1_april_2013-1] sowie auf § 48 Absätze 5 und 6 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_22_märz_2005_stand_1_april_2013-2],[^vom_22_märz_2005_stand_1_april_2013-3] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_22_märz_2005_stand_1_januar_2007-1]: SRL Nr. 680
-[^vom_22_märz_2005_stand_1_januar_2007-2]: SRL Nr. 430
-[^vom_22_märz_2005_stand_1_januar_2007-3]: Fassung des Ingresses gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 471). 
+[^vom_22_märz_2005_stand_1_april_2013-1]: SRL Nr. 680
+[^vom_22_märz_2005_stand_1_april_2013-2]: SRL Nr. 430
+[^vom_22_märz_2005_stand_1_april_2013-3]: Fassung des Ingresses gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 471). 
 
 ### § 1 Grundsatz <a id="art-1"></a>
 
@@ -35,10 +35,10 @@ beschliesst:
 
 <sup>2</sup> Die Gebühren für ein Beratungsgespräch betragen pro Stunde:
 
-- Normaltarif (inkl. MWSt.) Fr. 80.–
-- Erwachsene in der Erst- oder einer Vollzeitausbildung (inkl. MWSt.) Fr. 40.–[^art_2-1]
+- Normaltarif (inkl. MWSt.) Fr. 120.–
+- Erwachsene in der Erst- oder einer Vollzeitausbildung (inkl. MWSt.) Fr.   80.–[^art_2-1]
 
-[^art_2-1]: Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 471).
+[^art_2-1]: Fassung gemäss Änderung 15. Januar 2013, in Kraft seit dem 1. April 2013 (G 2013 32).
 
 ### § 3 <a id="art-3"></a>
 
