@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -31,3 +31,4 @@
 | [RiE 731.150.179](RiE%20731.150.179%20Bebauungsplan%20179%20-%20Riehen%20L%C3%B6rracherstrasse%20Nr.%20153%20-%20163%20%28BP%20179%29.md) | Bebauungsplan 179: Riehen Lörracherstrasse Nr. 153 - 163 | BP 179 | 2007-05-30 | 2007-05-30 |
 | [RiE 731.150.181](RiE%20731.150.181%20Bebauungsplan%20181%20-%20Riehen%20Bosenhaldenweg-Steingrubenweg%20%28BP%20181%29.md) | Bebauungsplan 181: Riehen Bosenhaldenweg / Steingrubenweg | BP 181 | 2007-09-24 | 2007-09-24 |
 | [RiE 731.150.199](RiE%20731.150.199%20Bebauungsplan%20199%20-%20Riehen%20Areal%20an%20der%20S-Bahn-Haltestelle%20Niederholz%20%28BP%20199%29.md) | Bebauungsplan 199: Riehen Areal an der S-Bahn-Haltestelle Niederholz | BP 199 | 2012-01-29 | 2012-01-29 |
+| [RiE 731.150.201](RiE%20731.150.201%20Bebauungsplan%20201%20-%20Riehen%20Kohlistieg-R%C3%BCchligweg-Rauracherstrasse%20%28Parzellen%20RD%20770%20und%202095%2C%20BP%20201%29.md) | Bebauungsplan 201: Riehen Kohlistieg / Rüchligweg / Rauracherstrasse (Parzellen RD 770 und 2095) | BP 201 | 2013-04-05 | 2013-04-05 |
