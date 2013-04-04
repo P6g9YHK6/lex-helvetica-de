@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.211.112.112](0.211.112.112%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Ausstellung%20mehrsprachiger%20Ausz%C3%BCge%20aus%20Zivilstandsregistern%20%281976%29.md) | Übereinkommen vom 8. September 1976 über die Ausstellung mehrsprachiger Auszüge aus Zivilstandsregistern |  | 1990-04-18 | 2009-05-06 ([AS 2009 3147](https://fedlex.data.admin.ch/eli/oc/2009/390)) |
 | [0.211.112.12](0.211.112.12%20Abkommen%20%C3%BCber%20die%20kostenfreie%20Abgabe%20und%20Wegfall%20der%20Beglaubigung%20von%20Zivilstandsurkunden%20%281957%29.md) | Abkommen vom 26. September 1957 über die kostenfreie Abgabe und Wegfall der Beglaubigung von Zivilstandsurkunden (mit Anhang) |  | 1960-12-01 | 2013-04-04 ([AS 2013 1073](https://fedlex.data.admin.ch/eli/oc/2013/236)) |
 | [0.211.112.13](0.211.112.13%20%C3%9Cbereinkommen%20betreffend%20die%20Erweiterung%20der%20Zust%C3%A4ndigkeit%20der%20Beh%C3%B6rden%2C%20die%20zur%20Entgegennahme%E2%80%A6%20%281961%29.md) | Übereinkommen vom 14. September 1961 betreffend die Erweiterung der Zuständigkeit der Behörden, die zur Entgegennahme von Anerkennungen ausserehelicher Kinder befugt sind |  | 1964-05-29 | 1990-04-01 ([AS 1990 603](https://fedlex.data.admin.ch/eli/oc/1990/603_603_603)) |
+| [0.211.112.14](0.211.112.14%20%C3%9Cbereinkommen%20betreffend%20die%20Entscheidungen%20%C3%BCber%20die%20Berichtigung%20von%20Eintr%C3%A4gen%E2%80%A6%20%28Zivilstandsregistern%29.md) | Übereinkommen vom 10. September 1964 betreffend die Entscheidungen über die Berichtigung von Einträgen in Personenstandsbüchern (Zivilstandsregistern) (mit Anhängen) |  | 1966-04-06 | 2013-04-05 ([AS 2013 1075](https://fedlex.data.admin.ch/eli/oc/2013/237)) |
 | [0.211.112.15](0.211.112.15%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Ausstellung%20von%20Ehef%C3%A4higkeitszeugnissen%20%281980%29.md) | Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen (mit Anhang) |  | 1990-06-01 | 2004-09-13 ([AS 2005 997](https://fedlex.data.admin.ch/eli/oc/2005/114)) |
 | [0.211.112.413.6](0.211.112.413.6%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20den%20Verzicht%20auf%E2%80%A6%20%28mit%20Protokoll%20und%20Anlage%29.md) | Abkommen vom 4. November 1985 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über den Verzicht auf die Beglaubigung und über den Austausch von Zivilstandsurkunden/Personenstandsurkunden sowie über die Beschaffung von Ehefähigkeitszeugnissen (mit Protokoll und Anlage) |  | 1988-07-01 | 1988-07-01 ([AS 1988 1179](https://fedlex.data.admin.ch/eli/oc/1988/1179_1179_1179)) |
 | [0.211.112.416.3](0.211.112.416.3%20Vereinbarung%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20den%20Verzicht%20auf%20die%20Beglaubigung%E2%80%A6%20%281962%29.md) | Vereinbarung vom 26. April 1962 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Verzicht auf die Beglaubigung und über den Austausch von Zivilstandsurkunden/Personenstandsurkunden sowie über die Beschaffung von Ehefähigkeitszeugnissen (mit Anlagen) |  | 1963-02-01 | 1976-08-24 ([AS 1976 1705](https://fedlex.data.admin.ch/eli/oc/1976/1705_1705_1705)) |
