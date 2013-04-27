@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [101.000](101.000%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh%20%28KV%29.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh. | KV | 2005-04-24 | 2012-04-29 |
+| [101.000](101.000%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh%20%28KV%29.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh. | KV | 2005-04-24 | 2013-04-28 |
