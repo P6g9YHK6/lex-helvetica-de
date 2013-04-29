@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [713.11](713.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Eisenbahngesetz.md) | Verordnung zum Einführungsgesetz zum eidgenössischen Eisenbahngesetz |  | 2005-01-01 | 2012-01-01 |
 | [713.3](713.3%20Verordnung%20%C3%BCber%20das%20Verbot%20des%20Frachtg%C3%BCterverkehrs%20an%20Sonn-%20und%20Feiertagen.md) | Verordnung über das Verbot des Frachtgüterverkehrs an Sonn- und Feiertagen |  | 1952-02-05 | 1952-02-05 |
 | [713.81](713.81%20Kantonsratsbeschluss%20%C3%BCber%20die%20S-Bahn%20St.Gallen%202013.md) | Kantonsratsbeschluss über die S-Bahn St.Gallen 2013 |  | 2010-09-27 | 2010-09-27 |
+| [713.82](713.82%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20der%20Durchmesserlinie%E2%80%A6.md) | Kantonsratsbeschluss über die Beteiligung an der Finanzierung der Durchmesserlinie Appenzell–St.Gallen–Trogen der Appenzeller Bahnen AG |  | 2013-04-30 | 2013-04-30 |
 | [713.91](713.91%20Grossratsbeschluss%20betreffend%20die%20Rickenbahn%20und%20die%20Bodensee-Toggenburg-Bahn.md) | Grossratsbeschluss betreffend die Rickenbahn und die Bodensee-Toggenburg-Bahn |  | 1907-01-25 | 1907-01-25 |
 | [713.93](713.93%20Grossratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Grossratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Bodensee-Toggenburg-Bahn |  | 1989-11-09 | 1989-11-09 |
 | [713.94](713.94%20Grossratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Grossratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Bodensee-Toggenburg-Bahn |  | 1995-07-20 | 1995-07-20 |
