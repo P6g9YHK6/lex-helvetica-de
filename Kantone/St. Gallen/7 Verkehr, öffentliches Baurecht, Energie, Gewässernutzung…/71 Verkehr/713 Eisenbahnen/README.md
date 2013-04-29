@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [713.991](713.991%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2010 |  | 2010-06-15 | 2010-06-15 |
 | [713.992](713.992%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2011 |  | 2011-08-09 | 2011-08-09 |
 | [713.993](713.993%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2012 |  | 2012-06-26 | 2012-06-26 |
+| [713.994](713.994%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Kantonsratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Schweizerischen Südostbahn AG für das Jahr 2013 |  | 2013-04-30 | 2013-04-30 |
