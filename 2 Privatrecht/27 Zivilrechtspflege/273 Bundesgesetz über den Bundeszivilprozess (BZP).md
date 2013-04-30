@@ -3,17 +3,17 @@ sr: "273"
 title: "Bundesgesetz vom 4. Dezember 1947 über den Bundeszivilprozess"
 short: "BZP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20100101/de"
-version_date: "2010-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20130501/de"
+version_date: "2013-05-01"
 type: "Bundesgesetz"
 adopted: "1947-12-04"
 in_force_since: "1948-07-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Bundesgesetz über den Bundeszivilprozess 
+# Bundesgesetz über den Bundeszivilprozess
 
-vom 4. Dezember 1947 (Stand am 1. Januar 2010)
+vom 4. Dezember 1947 (Stand am 1. Mai 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -21,31 +21,33 @@ gestützt auf die Artikel 106–114 der Bundesverfassung[^preamble-1],[^preamble
 
 beschliesst:
 
-[^preamble-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101). 
-[^preamble-2]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719 2724; BBl 1999 9518 9606). 
-[^preamble-3]: BBl 1947 I 989 
+[^preamble-1]: [BS **1** 3; [AS **1981** 1243](https://fedlex.data.admin.ch/eli/oc/1981/1243_1243_1243)]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [[BBl **1999** 8633](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454)] Art. 188–191*c*) der BV vom 18. April 1999 ([SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-2]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 ([AS **2000** 2719](https://fedlex.data.admin.ch/eli/oc/2000/453); [BBl **1999** 9518](https://fedlex.data.admin.ch/eli/fga/1999/1_9518_8857_8431)[9606](https://fedlex.data.admin.ch/eli/fga/1999/1_9606_8940_8512)).
+[^preamble-3]: [BBl **1947** I 989](https://fedlex.data.admin.ch/eli/fga/1947/1_989_1001_767)
 
-## Erster Titel: Anwendungsbereich des Gesetzes und Zuständigkeit 
+## Erster Titel: Anwendungsbereich des Gesetzes und Zuständigkeit
 
-### Art. 1[^art_1-1] <a id="art-1"></a>
+### Anwendungsbereich
 
-Anwendungs- [^art_1-2] Dieses Gesetz regelt das Verfahren in den vom Bundesgericht als bereich einziger Instanz auf Klage zu beurteilenden Streitsachen, die in Artikel 120 des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_1-3] (BGG) angeführt sind.
+#### Art. 1[^art_1-1] <a id="art-1"></a>
+
+<sup>1</sup> Dieses Gesetz regelt das Verfahren in den vom Bundesgericht als einziger Instanz auf Klage zu beurteilenden Streitsachen, die in Artikel 120 des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_1-2] (BGG) angeführt sind.
 
 <sup>2</sup> Es wird ergänzt durch die Vorschriften des ersten, zweiten und sechsten Kapitels des BGG, soweit die folgenden Bestimmungen nicht Abweichendes enthalten.
 
-[^art_1-1]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
-[^art_1-2]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101). 
-[^art_1-3]: SR 173.110 
+[^art_1-1]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_1-2]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
-### Art. 2 <a id="art-2"></a>
+### Zuständigkeit
 
-Zuständigkeit [^art_2-1] Die Klage beim Bundesgericht setzt voraus, dass nach eidgenössischem oder kantonalem Recht ein Gerichtsstand in der Schweiz begründet ist.
+#### Art. 2 <a id="art-2"></a>
 
-<sup>2</sup> Die Vereinbarung eines Gerichtsstandes in der Schweiz bindet das Bundesgericht nicht; es kann die Klage von Amtes wegen zurückweisen. Hat jedoch eine Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder eine Niederlassung in der Schweiz oder ist nach dem Bundesgesetz vom 18. Dezember 1987[^art_2-2] über das Internationale Privatrecht auf den Streitgegenstand schweizerisches Recht anzuwenden, so ist das Bundesgericht zur Annahme der Klage verpflichtet.[^art_2-3]
+<sup>1</sup> Die Klage beim Bundesgericht setzt voraus, dass nach eidgenössischem oder kantonalem Recht ein Gerichtsstand in der Schweiz begründet ist.
 
-[^art_2-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101). 
-[^art_2-2]: SR 291 
-[^art_2-3]: Fassung gemäss Ziff. II 3 des Anhangs zum IPRG vom 18. Dez. 1987, in Kraft seit 1. Jan. 1989 (SR 291). 
+<sup>2</sup> Die Vereinbarung eines Gerichtsstandes in der Schweiz bindet das Bundesgericht nicht; es kann die Klage von Amtes wegen zurückweisen. Hat jedoch eine Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder eine Niederlassung in der Schweiz oder ist nach dem Bundesgesetz vom 18. Dezember 1987[^art_2-1] über das Internationale Privatrecht auf den Streitgegenstand schweizerisches Recht anzuwenden, so ist das Bundesgericht zur Annahme der Klage verpflichtet.[^art_2-2]
+
+[^art_2-1]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_2-2]: Fassung gemäss Ziff. II 3 des Anhangs zum IPRG vom 18. Dez. 1987, in Kraft seit 1. Jan. 1989 ([AS **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776); [BBl **1983** I 263](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)).
 
 ## Zweiter Titel: Allgemeine Grundsätze des Verfahrens
 
@@ -65,7 +67,7 @@ Zuständigkeit [^art_2-1] Die Klage beim Bundesgericht setzt voraus, dass nach e
 
 <sup>2</sup> Nötigenfalls ordnet der Richter Übersetzung an.
 
-[^art_4-1]: Fassung gemäss Anhang Ziff. II 2 des Sprachengesetzes vom 5. Okt. 2007, in Kraft seit 1. Jan. 2010 (SR 441.1). 
+[^art_4-1]: Fassung gemäss Anhang Ziff. II 2 des Sprachengesetzes vom 5. Okt. 2007, in Kraft seit 1. Jan. 2010 ([AS **2009** 6605](https://fedlex.data.admin.ch/eli/oc/2009/821); [BBl **2006** 8977](https://fedlex.data.admin.ch/eli/fga/2006/1175)[9047](https://fedlex.data.admin.ch/eli/fga/2006/1177)).
 
 ### Instruktionsrichter
 
@@ -77,8 +79,8 @@ Zuständigkeit [^art_2-1] Die Klage beim Bundesgericht setzt voraus, dass nach e
 
 <sup>3</sup> Zu Zeugeneinvernahmen, Augenschein und Parteiverhör ist ein zweiter Richter beizuziehen.
 
-[^art_5-1]: SR 173.110 
-[^art_5-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
+[^art_5-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_5-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### Aussetzen und Ruhen des Verfahrens
 
@@ -110,7 +112,7 @@ Zuständigkeit [^art_2-1] Die Klage beim Bundesgericht setzt voraus, dass nach e
 
 <sup>2</sup> Das gerichtliche Aktenheft mit den Schriftsätzen der Parteien, den Vollmachten ihrer Vertreter, den richterlichen Verfügungen und Mitteilungen, den Protokollen und der Urteilsausfertigung ist zu archivieren.
 
-## Dritter Titel: Zeitbestimmung, Zustellung, Säumnis und Wiederherstellung 
+## Dritter Titel: Zeitbestimmung, Zustellung, Säumnis und Wiederherstellung
 
 ### Fristen und Vorladungen
 
@@ -162,7 +164,7 @@ Der Richter bestimmt die Fristen, soweit nicht das Gesetz sie festlegt, und erl�
 
 <sup>3</sup> Über das Gesuch entscheidet der Instruktionsrichter, wenn er die versäumte Prozesshandlung verfügt hat, sonst das Gericht.
 
-## Vierter Titel: Parteien und am Rechtsstreite beteiligte Dritte 
+## Vierter Titel: Parteien und am Rechtsstreite beteiligte Dritte
 
 ### Prozessfähigkeit
 
@@ -212,9 +214,9 @@ Die Partei kann insoweit selbständig Prozess führen als sie handlungsfähig is
 
 <sup>3</sup> Prozesshandlungen, die von einem nicht bevollmächtigten Vertreter vorgenommen wurden und vom Vertretenen nicht genehmigt werden, sind von Amtes wegen nichtig zu erklären. Die Kosten des Verfahrens sind dem Vertreter aufzuerlegen.
 
-[^art_18-1]: SR 173.110 
-[^art_18-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
-[^art_18-3]: SR 220 
+[^art_18-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_18-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_18-3]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ## Fünfter Titel: Schriftenwechsel
 
@@ -230,7 +232,7 @@ Die Partei kann insoweit selbständig Prozess führen als sie handlungsfähig is
 
 #### Art. 20[^art_20-1] <a id="art-20"></a>
 
-[^art_20-1]: Aufgehoben durch Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.110). 
+[^art_20-1]: Aufgehoben durch Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 ([AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### Rechtshängigkeit
 
@@ -258,15 +260,11 @@ Die Klageschrift hat zu enthalten:
 - b. das Rechtsbegehren des Klägers;
 - c. die Angaben, die für die Zuständigkeit des Bundesgerichts erheblich sind;
 - d. die klar gefasste Darstellung der Tatsachen, die das Rechtsbegehren begründen (Art. 19);
-- e. die genaue Angabe der Beweismittel für jede Tatsache, unter Beifügung der Verzeichnisnummern der Beilagen (Buchst. f);
+- e. die genaue Angabe der Beweismittel für jede Tatsache, unter Beifügung der Verzeichnisnummern der Beilagen (Buchst. *f*);
 - f. das nummerierte Verzeichnis der Beilagen;
 - g. das Datum und die Unterschrift des Verfassers.
 
-### Klagenhäufung
-
-### 1. objektive
-
-### 2. subjektive (Streitgenossen)
+### Klagenhäufung 1. objektive 2. subjektive (Streitgenossen)
 
 #### Art. 24 <a id="art-24"></a>
 
@@ -279,23 +277,23 @@ Die Klageschrift hat zu enthalten:
 
 <sup>3</sup> Der Richter kann jederzeit verbundene Klagen trennen, wenn er es für zweckmässig hält.
 
-#### Feststellungsklage
+### Feststellungsklage
 
-##### Art. 25 <a id="art-25"></a>
+#### Art. 25 <a id="art-25"></a>
 
-Auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältnisses kann geklagt werden, wenn der Kläger ein rechtliches Inter-esse an sofortiger Feststellung hat.
+Auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältnisses kann geklagt werden, wenn der Kläger ein rechtliches Interesse an sofortiger Feststellung hat.
 
-#### Klageänderung
+### Klageänderung
 
-##### Art. 26 <a id="art-26"></a>
+#### Art. 26 <a id="art-26"></a>
 
 <sup>1</sup> Das Rechtsbegehren kann in der Weise geändert werden, dass ein anderer oder weiterer Anspruch erhoben wird, der mit dem bisher geltendgemachten im Zusammenhang steht.
 
 <sup>2</sup> Neues tatsächliches Vorbringen zur Begründung der geänderten Klage unterliegt den Beschränkungen des Artikels 19 Absätze 2 und 3.
 
-#### Rücknahme der Klage
+### Rücknahme der Klage
 
-##### Art. 27 <a id="art-27"></a>
+#### Art. 27 <a id="art-27"></a>
 
 <sup>1</sup> Der Kläger kann die Klage vor Zustellung an den Beklagten zurücknehmen. Der Instruktionsrichter macht ihn darauf aufmerksam, wenn sich die Klage infolge Prozessmangels als unzulässig erweist.
 
@@ -303,20 +301,20 @@ Auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältnisses ka
 
 <sup>3</sup> Nach der Zustellung bedarf die Rücknahme der Klage der Zustimmung des Beklagten; ohne diese ist sie als Abstand auszulegen. Vorbehalten bleibt Artikel 73 Absatz 3.
 
-#### Zustellung der Klage
+### Zustellung der Klage
 
-##### Art. 28 <a id="art-28"></a>
+#### Art. 28 <a id="art-28"></a>
 
 <sup>1</sup> Die Klage wird dem Beklagten unter Ansetzung einer Frist zur Beantwortung zugestellt.
 
 <sup>2</sup> Stellt der Beklagte das Begehren um Sicherstellung der Parteikosten nach Artikel 62 Absatz 2 BGG[^art_28-1], so wird der Lauf der Antwortfrist unterbrochen.[^art_28-2] Wird das Begehren abgewiesen oder die Sicherheit geleistet, so setzt der Richter eine neue Antwortfrist an.
 
-[^art_28-1]: SR 173.110 
-[^art_28-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
+[^art_28-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_28-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-#### Klageantwort
+### Klageantwort
 
-##### Art. 29 <a id="art-29"></a>
+#### Art. 29 <a id="art-29"></a>
 
 Die Klageantwort hat zu enthalten:
 
@@ -324,39 +322,39 @@ Die Klageantwort hat zu enthalten:
 - b. die Anträge in der Sache;
 - c. die Widerklage, wenn der Beklagte eine solche erheben will (Art. 31);
 - d. die Antwort auf das Klageanbringen und die tatsächliche Begründung der Anträge in klar gefasster Darstellung (Art. 19). Die Begründung der Widerklage kann mit der Antwort verbunden oder gesondert angeschlossen werden;
-- e. die genaue Angabe der Beweis- und Gegenbeweismittel für jede Tatsache unter Beifügung der Verzeichnisnummern der Beilagen (Buchst. f), sowie die Einwendungen gegen die vom Kläger angerufenen Beweismittel;
+- e. die genaue Angabe der Beweis- und Gegenbeweismittel für jede Tatsache unter Beifügung der Verzeichnisnummern der Beilagen (Buchst. *f)*, sowie die Einwendungen gegen die vom Kläger angerufenen Beweismittel;
 - f. das nummerierte Verzeichnis der Beilagen;
 - g. das Datum und die Unterschrift des Verfassers.
 
-#### Beschränkung der Antwort
+### Beschränkung der Antwort
 
-##### Art. 30 <a id="art-30"></a>
+#### Art. 30 <a id="art-30"></a>
 
 <sup>1</sup> Der Instruktionsrichter kann verfügen, dass die Antwort sich auf Einwendungen gegen die prozessuale Zulässigkeit der Klage beschränke, wenn erhebliche Zweifel gegen diese bestehen oder der Beklagte ohne Verzug nach Zustellung der Klage ernsthafte Gründe dagegen vorbringt.
 
 <sup>2</sup> Erweist sich nachträglich die Voraussetzung der Beschränkung als unbegründet, so ist der Schriftenwechsel zu vervollständigen.
 
-#### Widerklage
+### Widerklage
 
-##### Art. 31 <a id="art-31"></a>
+#### Art. 31 <a id="art-31"></a>
 
 <sup>1</sup> Widerklage ist zulässig für Ansprüche, die vom Bundesgericht als einziger Instanz auf Klage zu beurteilen sind.[^art_31-1] Der Gegenanspruch muss mit dem Klageanspruch in rechtlichem Zusammenhang stehen oder beide Ansprüche müssen verrechenbar sein.
 
 <sup>2</sup> Die Widerklage bleibt bestehen, auch wenn die Klage dahinfällt.
 
-[^art_31-1]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
+[^art_31-1]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-#### Weiterer Schriftenwechsel
+### Weiterer Schriftenwechsel
 
-##### Art. 32 <a id="art-32"></a>
+#### Art. 32 <a id="art-32"></a>
 
-<sup>1</sup> Die Antwort wird dem Kläger zugestellt unter Ansetzung einer Frist zur Beantwortung der Widerklage, wenn eine solche erhoben worden ist. Die Artikel 28 und 29 Buchstaben a, b, d-g sind entsprechend anwendbar.
+<sup>1</sup> Die Antwort wird dem Kläger zugestellt unter Ansetzung einer Frist zur Beantwortung der Widerklage, wenn eine solche erhoben worden ist. Die Artikel 28 und 29 Buchstaben *a*, *b*, *d-g* sind entsprechend anwendbar.
 
 <sup>2</sup> Eine schriftliche Replik ist einzuholen, wenn sie zur Erklärung des Klägers über das Vorbringen der Antwort geboten erscheint. Unter entsprechender Voraussetzung kann dem Beklagten Frist zur Duplik angesetzt werden.
 
-#### Urkundenbeilage, Bezeichnung der Beweismittel
+### Urkundenbeilage, Bezeichnung der Beweismittel
 
-##### Art. 33 <a id="art-33"></a>
+#### Art. 33 <a id="art-33"></a>
 
 <sup>1</sup> Die Partei hat die Urkunden, auf die sie sich zum Beweise beruft, und bei Berufung auf öffentliche Register beglaubigte Auszüge daraus geheftet und nummeriert der Rechtsschrift beizulegen. Vorbehalten bleibt Erlass der Vorlage gemäss Artikel 53. In umfangreichen Beilagen sind die angerufenen Stellen kenntlich zu machen.
 
@@ -430,39 +428,40 @@ Der Richter würdigt die Beweise nach freier Überzeugung. Er wägt mit das Verh
 
 Zur Sicherung gefährdeter Beweise trifft der Instruktionsrichter die geeigneten Vorkehren. Beweissicherung vor Einreichung der Klage ist Sache der kantonalen Gerichtsbarkeit.
 
-### 2. Beweismittel a. Zeugen 
+### 2. Beweismittel
 
-#### Zeugnisverweigerungsrecht
+#### a. Zeugen
 
-##### Art. 42 <a id="art-42"></a>
+##### Zeugnisverweigerungsrecht
+
+###### Art. 42 <a id="art-42"></a>
 
 <sup>1</sup> Das Zeugnis kann verweigert werden:
 
-- a.[^art_42-1] von folgenden Personen, wenn die Beantwortung der Frage sie der Gefahr der strafgerichtlichen Verfolgung oder einer schweren Benachteiligung der Ehre aussetzen kann oder ihnen einen unmittelbaren vermögensrechtlichen Schaden verursachen würde:
-- 1. dem Zeugen, seinem Ehegatten, seiner eingetragenen Partnerin, seinem eingetragenen Partner oder einer Person, mit der er eine faktische Lebensgemeinschaft führt,
-- 2. Verwandten oder Verschwägerten des Zeugen in gerader Linie und im zweiten Grad der Seitenlinie;
-
-a<sup>bis</sup>.[^art_42-2] von Personen, gegen die nach Artikel 27<sup>bis</sup> des Strafgesetzbuches[^art_42-3] für die Verweigerung des Zeugnisses keine Strafen oder prozessualen Massnahmen verhängt werden dürfen;
-
+  von folgenden Personen, wenn die Beantwortung der Frage sie der Gefahr der strafgerichtlichen Verfolgung oder einer schweren Benachteiligung der Ehre aussetzen kann oder ihnen einen unmittelbaren vermögensrechtlichen Schaden verursachen würde:
+  - 1. dem Zeugen, seinem Ehegatten, seiner eingetragenen Partnerin, seinem eingetragenen Partner oder einer Person, mit der er eine faktische Lebensgemeinschaft führt,
+  - 2. Verwandten oder Verschwägerten des Zeugen in gerader Linie und im zweiten Grad der Seitenlinie;
+- a.[^art_42-1]
+- a<sup>bis</sup>.[^art_42-2] von Personen, gegen die nach Artikel 27<sup>bis</sup> des Strafgesetzbuches[^art_42-3] für die Verweigerung des Zeugnisses keine Strafen oder prozessualen Massnahmen verhängt werden dürfen;
 - b. von den in Artikel 321 Ziffer 1 des Strafgesetzbuches genannten Personen über Tatsachen, die nach dieser Vorschrift unter das Berufsgeheimnis fallen, sofern der Berechtigte nicht in die Offenbarung des Geheimnisses eingewilligt hat.
 
 <sup>2</sup> Die Offenbarung anderer Berufsgeheimnisse sowie eines Geschäftsgeheimnisses kann der Richter dem Zeugen erlassen, wenn dessen Interesse an der Geheimhaltung auch bei Berücksichtigung der Sicherungsmassnahmen gemäss Artikel 38 das Interesse des Beweisführers an der Preisgabe überwiegt.
 
 <sup>3</sup> Für die Zeugnispflicht von Beamten über Wahrnehmungen in Ausübung ihres Amtes sind die einschränkenden Vorschriften des Verwaltungsrechtes des Bundes und der Kantone massgebend.
 
-[^art_42-1]: Fassung gemäss Anhang Ziff. 15 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231). 
-[^art_42-2]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr. 2001 (AS 2001 118 120; BBl 1999 7966). 
-[^art_42-3]: SR 311.0. Heute: nach Art. 28a. 
+[^art_42-1]: Fassung gemäss Anhang Ziff. 15 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 ([AS **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [BBl **2003** 1288](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+[^art_42-2]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr. 2001 ([AS **2001** 118](https://fedlex.data.admin.ch/eli/oc/2001/22); [BBl **1999** 7966](https://fedlex.data.admin.ch/eli/fga/1999/1_7966_7188_6829)).
+[^art_42-3]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799). Heute: nach Art. 28a.
 
-#### Zeugenvorladung
+##### Zeugenvorladung
 
-##### Art. 43 <a id="art-43"></a>
+###### Art. 43 <a id="art-43"></a>
 
 In der Zeugenvorladung ist der Gegenstand der Einvernahme summarisch zu bezeichnen. Auf den Entschädigungsanspruch des Zeugen und die Folgen unentschuldigten Ausbleibens ist hinzuweisen.
 
-#### Ausbleiben des Zeugen
+##### Ausbleiben des Zeugen
 
-##### Art. 44 <a id="art-44"></a>
+###### Art. 44 <a id="art-44"></a>
 
 <sup>1</sup> Beruft sich der Zeuge auf das Recht der Zeugnisverweigerung, so hat er gleichwohl der Vorladung zu folgen, sofern diese nicht ausdrücklich widerrufen worden ist.
 
@@ -472,55 +471,55 @@ In der Zeugenvorladung ist der Gegenstand der Einvernahme summarisch zu bezeichn
 
 <sup>4</sup> Über das Recht zur Verweigerung des Zeugnisses und die Ungehorsamsstrafe befindet der Instruktionsrichter, in der Hauptverhandlung das Gericht.
 
-[^art_44-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
+[^art_44-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches ([SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)) in der Fassung des BG vom 13. Dez. 2002 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979) zu interpretieren beziehungsweise umzurechnen.
 
-#### Einvernahme
+##### Einvernahme
 
-##### Art. 45 <a id="art-45"></a>
+###### Art. 45 <a id="art-45"></a>
 
 <sup>1</sup> Jeder Zeuge wird in Abwesenheit der später abzuhörenden einvernommen. Bei Widerspruch der Aussagen kann er andern Zeugen gegenübergestellt werden.
 
 <sup>2</sup> Der Zeuge soll gegebenenfalls auf das Recht der Zeugnisverweigerung aufmerksam gemacht werden; er soll zur wahrheitsgemässen Aussage ermahnt und auf die strafrechtlichen Folgen des falschen Zeugnisses gemäss Artikel 307 des Strafgesetzbuches[^art_45-1] hingewiesen werden.
 
-[^art_45-1]: SR 311.0 
+[^art_45-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-#### Fragerecht
+##### Fragerecht
 
-##### Art. 46 <a id="art-46"></a>
+###### Art. 46 <a id="art-46"></a>
 
 Der Zeuge wird durch den Richter einvernommen. Die Parteien erhalten Gelegenheit, Erläuterungs- und Ergänzungsfragen zu beantragen, über deren Zulässigkeit der Richter entscheidet.
 
-#### Rogatorische Einvernahme
+##### Rogatorische Einvernahme
 
-##### Art. 47 <a id="art-47"></a>
+###### Art. 47 <a id="art-47"></a>
 
 Zur Vermeidung unverhältnismässig hoher Kosten kann die Einvernahme des Zeugen dem Richter des Wohnortes übertragen werden. Er führt sie in den Formen des kantonalen Prozessrechts durch.
 
-#### Zeugengeld
+##### Zeugengeld
 
-##### Art. 48 <a id="art-48"></a>
+###### Art. 48 <a id="art-48"></a>
 
 Der Zeuge hat Anspruch auf Ersatz der notwendigen Reiseauslagen. Erleidet er durch die Zeitversäumnis eine Einbusse an seinem Arbeitserwerb, so ist er auch hierfür zu entschädigen, und zwar vollständig, wenn er darauf angewiesen ist, sonst nach billigem Ermessen des Richters.
 
-#### Schriftliche Auskunft
+##### Schriftliche Auskunft
 
-##### Art. 49 <a id="art-49"></a>
+###### Art. 49 <a id="art-49"></a>
 
 Der Richter kann von Amtsstellen und ausnahmsweise auch von Privatpersonen schriftliche Auskunft einziehen. Er befindet nach freiem Ermessen, ob sie zum Beweise tauglich ist oder der Bekräftigung durch gerichtliches Zeugnis bedarf.
 
-### b. Urkunden
+#### b. Urkunden
 
-#### Editionspflicht der Partei
+##### Editionspflicht der Partei
 
-##### Art. 50 <a id="art-50"></a>
+###### Art. 50 <a id="art-50"></a>
 
 <sup>1</sup> Die Partei ist verpflichtet, die in ihren Händen befindlichen Urkunden dem Richter vorzulegen. Bestreitet sie den Besitz einer Urkunde, so kann sie gemäss Artikel 64 über ihren Verbleib zur Aussage unter Straffolge verhalten werden.
 
 <sup>2</sup> Weigert sich die Partei, die Urkunde vorzulegen oder über deren Verbleib Auskunft zu geben, oder hat sie die Urkunde absichtlich beseitigt oder untauglich gemacht, so würdigt der Richter dieses Verhalten nach Artikel 40.
 
-#### Editionspflicht Dritter
+##### Editionspflicht Dritter
 
-##### Art. 51 <a id="art-51"></a>
+###### Art. 51 <a id="art-51"></a>
 
 <sup>1</sup> Dritte sind verpflichtet, die in ihren Händen befindlichen Urkunden dem Richter vorzulegen. Sie sind dieser Verpflichtung enthoben, wenn die Urkunden sich auf Tatsachen beziehen, über die sie als Zeugen gemäss Artikel 42 die Aussage verweigern könnten. Ist die Verweigerung nur in Bezug auf einzelne Teile einer Urkunde begründet, die durch Versiegelung oder auf andere Weise der Einsicht entzogen werden können, so besteht die Verpflichtung zur Vorlegung unter dieser Sicherung.
 
@@ -530,35 +529,44 @@ Der Richter kann von Amtsstellen und ausnahmsweise auch von Privatpersonen schri
 
 <sup>4</sup> Für die Vorlegung der Urkunden öffentlicher Verwaltungen des Bundes und der Kantone bleiben deren besondere Vorschriften vorbehalten.
 
-#### Art und Weise der Edition
+##### Anwaltliche Korrespondenz
 
-##### Art. 52 <a id="art-52"></a>
+###### Art. 51*a*[^art_51a-1] <a id="art-51a"></a>
+
+Die Editionspflicht erstreckt sich nicht auf die Herausgabe von Unterlagen aus dem Verkehr der Partei oder einer Drittperson mit ihrem Anwalt, wenn dieser nach dem Anwaltsgesetz vom 23. Juni 2000[^art_51a-2] zur Vertretung vor schweizerischen Gerichten berechtigt ist.
+
+[^art_51a-1]: Eingefügt durch Ziff. I 5 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 ([AS **2013** 847](https://fedlex.data.admin.ch/eli/oc/2013/177); [BBl **2011** 8181](https://fedlex.data.admin.ch/eli/fga/2011/1435)).
+[^art_51a-2]: [SR **935.61**](https://fedlex.data.admin.ch/eli/cc/2002/153)
+
+##### Art und Weise der Edition
+
+###### Art. 52 <a id="art-52"></a>
 
 <sup>1</sup> Die Urkunde ist im Original, in beglaubigter Abschrift, in Fotokopie oder elektronischer Kopie vorzulegen. Der Richter kann das Original verlangen.[^art_52-1]
 
 <sup>2</sup> Die Teile, die nicht dem Beweise dienen, können mit Ermächtigung des Richters durch Versiegeln oder auf andere Weise der Einsicht des Richters und der Parteien entzogen werden.
 
-[^art_52-1]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
+[^art_52-1]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-#### Besichtigung an Ort und Stelle
+##### Besichtigung an Ort und Stelle
 
-##### Art. 53 <a id="art-53"></a>
+###### Art. 53 <a id="art-53"></a>
 
 In Urkunden, deren Vorlegung bei Gericht infolge ihrer Beschaffenheit nicht tunlich ist oder deren Herausgabe berechtigte Interessen verletzen würde, kann an Ort und Stelle Einsicht genommen werden.
 
-#### Bestreitung der Echtheit
+##### Bestreitung der Echtheit
 
-##### Art. 54 <a id="art-54"></a>
+###### Art. 54 <a id="art-54"></a>
 
 <sup>1</sup> Ist die Echtheit einer Urkunde bestritten und sind Zweifel daran begründet, so ist darüber Beweis anzuordnen.
 
 <sup>2</sup> Ist die Fälschung einer Urkunde Gegenstand eines Strafverfahrens, so kann der Richter bis zu dessen Erledigung den Rechtsstreit einstellen.
 
-### c. Augenschein
+#### c. Augenschein
 
-#### Verpflichtung zur Duldung
+##### Verpflichtung zur Duldung
 
-##### Art. 55 <a id="art-55"></a>
+###### Art. 55 <a id="art-55"></a>
 
 <sup>1</sup> Die Partei ist verpflichtet, an ihrer Person und an den in ihrem Gewahrsam stehenden Sachen den Augenschein zu dulden. Ihre Weigerung würdigt der Richter nach Artikel 40.
 
@@ -566,9 +574,9 @@ In Urkunden, deren Vorlegung bei Gericht infolge ihrer Beschaffenheit nicht tunl
 
 <sup>3</sup> Kann die zu besichtigende Sache vor Gericht gebracht werden, so ist sie wie eine Urkunde vorzulegen.
 
-#### Durchführung
+##### Durchführung
 
-##### Art. 56 <a id="art-56"></a>
+###### Art. 56 <a id="art-56"></a>
 
 <sup>1</sup> Der Richter zieht nach Bedürfnis die Zeugen und Sachverständigen zum Augenschein bei.
 
@@ -576,65 +584,65 @@ In Urkunden, deren Vorlegung bei Gericht infolge ihrer Beschaffenheit nicht tunl
 
 <sup>3</sup> Die Parteien sind von der Teilnahme ausgeschlossen, wenn die Geheimniswahrung gemäss Artikel 38 Satz 2 oder die Natur der Besichtigung es verlangen.
 
-### d. Sachverständige
+#### d. Sachverständige
 
-#### Aufgabe
+##### Aufgabe
 
-##### Art. 57 <a id="art-57"></a>
+###### Art. 57 <a id="art-57"></a>
 
 <sup>1</sup> Sind zur Aufklärung des Sachverhaltes Fachkenntnisse erforderlich, so zieht der Richter einen oder mehrere Sachverständige als Gehilfen bei. Sie beteiligen sich nach seiner Anordnung an der Instruktion des Prozesses und begutachten die ihnen vom Richter vorgelegten Fragen.
 
 <sup>2</sup> Der Richter gibt den Parteien Gelegenheit, sich zu den Fragen an die Sachverständigen zu äussern und Abänderungs- und Ergänzungsanträge zu stellen.
 
-#### Ernennung
+##### Ernennung
 
-##### Art. 58 <a id="art-58"></a>
+###### Art. 58 <a id="art-58"></a>
 
 <sup>1</sup> Für Sachverständige gelten die Ausstandsgründe nach Artikel 34 BGG[^art_58-1] sinngemäss.[^art_58-2]
 
 <sup>2</sup> Die Parteien erhalten Gelegenheit, vor der Ernennung von Sachverständigen Einwendungen gegen die in Aussicht Genommenen vorzubringen.
 
-[^art_58-1]: SR 173.110 
-[^art_58-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
+[^art_58-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_58-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-#### Pflichten
+##### Pflichten
 
-##### Art. 59 <a id="art-59"></a>
+###### Art. 59 <a id="art-59"></a>
 
 <sup>1</sup> Der Sachverständige hat nach bestem Wissen und Gewissen zu amten und sich der strengsten Unparteilichkeit zu befleissen. Auf diese Pflicht ist er bei der Ernennung aufmerksam zu machen.
 
 <sup>2</sup> Ungehörige Erfüllung des angenommenen Auftrages zieht Ordnungsbusse gemäss Artikel 33 Absatz 1 BGG[^art_59-1] nach sich.[^art_59-2]
 
-[^art_59-1]: SR 173.110 
-[^art_59-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
+[^art_59-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_59-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-#### Gutachten
+##### Gutachten
 
-##### Art. 60 <a id="art-60"></a>
+###### Art. 60 <a id="art-60"></a>
 
 <sup>1</sup> Der Sachverständige erstattet sein Gutachten mit Begründung entweder schriftlich innert zu bestimmender Frist oder in mündlicher Verhandlung zu Protokoll. Mehrere Sachverständige verfassen das schriftliche Gutachten gemeinsam, wenn ihre Ansichten übereinstimmen, sonst gesondert. Entspricht das Gutachten den Anforderungen, so ist den Parteien eine Abschrift zuzustellen. Sie erhalten Gelegenheit, Erläuterung und Ergänzung oder eine neue Begutachtung zu beantragen.
 
 <sup>2</sup> Der Richter stellt die ihm notwendig erscheinenden Erläuterungs- und Ergänzungsfragen in mündlicher Verhandlung oder zu schriftlicher Beantwortung. Er kann andere Sachverständige beiziehen, wenn er das Gutachten für ungenügend hält. Artikel 58 ist anwendbar.
 
-#### Entschädigung
+##### Entschädigung
 
-##### Art. 61 <a id="art-61"></a>
+###### Art. 61 <a id="art-61"></a>
 
 Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen sowie auf ein Honorar nach freiem Ermessen des Richters.
 
-### e. Parteiverhör
+#### e. Parteiverhör
 
-#### Durchführung
+##### Durchführung
 
-##### Art. 62 <a id="art-62"></a>
+###### Art. 62 <a id="art-62"></a>
 
 <sup>1</sup> Die Partei kann zum Beweise einer Tatsache dem Verhör unterzogen werden. Kommt eine Wahrnehmung beider Parteien in Betracht, so sollen beide verhört werden.
 
 <sup>2</sup> Die Parteien sind vor dem Verhör zur Wahrheit zu ermahnen und darauf aufmerksam zu machen, dass sie zur Beweisaussage unter Straffolge angehalten werden können. Artikel 46 ist entsprechend anwendbar.
 
-#### Parteistellung im Verhör
+##### Parteistellung im Verhör
 
-##### Art. 63 <a id="art-63"></a>
+###### Art. 63 <a id="art-63"></a>
 
 <sup>1</sup> Führt die Partei den Prozess durch ihren gesetzlichen Vertreter, so ist sie selbst zu verhören, wenn sie urteilsfähig ist und eigene Wahrnehmungen gemacht hat, sonst der Vertreter.
 
@@ -642,19 +650,19 @@ Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen sowie auf ein H
 
 <sup>3</sup> Im Prozess der Konkursmasse kann sowohl der Konkursverwalter als auch der Gemeinschuldner als Partei verhört werden.
 
-#### Beweisaussage unter Straffolge
+##### Beweisaussage unter Straffolge
 
-##### Art. 64 <a id="art-64"></a>
+###### Art. 64 <a id="art-64"></a>
 
 <sup>1</sup> Der Richter kann eine Partei zur Beweisaussage unter Straffolge über bestimmte Tatsachen verhalten, wenn er es nach dem Ergebnis des einfachen Parteiverhörs für geboten erachtet.
 
 <sup>2</sup> Vor dem nochmaligen Verhör ist die Partei neuerdings zur Wahrheit zu ermahnen. Die Straffolgen der falschen Aussage gemäss Artikel 306 des Strafgesetzbuches[^art_64-1] sind ihr bekanntzugeben.
 
-[^art_64-1]: SR 311.0 
+[^art_64-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-#### Würdigung
+##### Würdigung
 
-##### Art. 65 <a id="art-65"></a>
+###### Art. 65 <a id="art-65"></a>
 
 <sup>1</sup> Der Richter würdigt den Beweiswert der Parteiaussage nach freiem Ermessen.
 
@@ -702,8 +710,8 @@ Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen sowie auf ein H
 
 <sup>3</sup> Die Parteien sollen vor dem Urteil ein spezifiziertes Verzeichnis ihrer Kostenforderung einreichen.
 
-[^art_69-1]: SR 173.110 
-[^art_69-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
+[^art_69-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_69-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### Urteilseröffnung
 
@@ -759,7 +767,7 @@ Wird ein Rechtsstreit gegenstandslos oder fällt er mangels rechtlichen Interess
 
 Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld verpflichten, werden nach dem Bundesgesetz vom 11. April 1889[^art_75-1] über Schuldbetreibung- und Konkurs vollstreckt.
 
-[^art_75-1]: SR 281.1 
+[^art_75-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ### Urteile auf Tun und Unterlassen
 
@@ -771,8 +779,8 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>3</sup> Der berechtigten Partei bleibt vorbehalten, statt der zwangsweisen Durchführung oder Fortführung der Vollstreckung oder nach erfolgloser Vollstreckung Schadenersatz wegen Nichterfüllung zu verlangen.
 
-[^art_76-1]: SR 311.0 
-[^art_76-2]: Heute: gemäss den Art. 30-33. 
+[^art_76-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_76-2]: Heute: gemäss den Art. 30–33.
 
 ### Realvollstreckung
 
@@ -792,7 +800,7 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>2</sup> Betrifft die Willenserklärung ein im Grundbuch einzutragendes Recht, so erteilt der Richter im Urteil die Ermächtigung zur Eintragung im Sinne der Artikel 18 und 19 der Verordnung vom 22. Februar 1910[^art_78-1] betreffend das Grundbuch.
 
-[^art_78-1]: SR 211.432.1 
+[^art_78-1]: [SR **211.432.1**](https://fedlex.data.admin.ch/eli/cc/2011/667)
 
 ## Elfter Titel: Vorsorgliche Verfügungen
 
@@ -807,7 +815,7 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>2</sup> Ausgeschlossen ist die vorsorgliche Verfügung zur Sicherung von Forderungen, die dem Bundesgesetz vom 11. April 1889[^art_79-1] über Schuldbetreibung- und Konkurs unterliegen.
 
-[^art_79-1]: SR 281.1 
+[^art_79-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ### Zuständigkeit
 
@@ -857,7 +865,7 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>3</sup> Eine bestellte Sicherheit ist erst freizugeben, wenn feststeht, dass eine Schadenersatzklage nicht erhoben wird. Bei Ungewissheit kann der Richter Frist zur Klage setzen.
 
-### Vorbehalt besonderer
+### Vorbehalt besonderer Vorschriften
 
 #### Art. 85 <a id="art-85"></a>
 
@@ -871,7 +879,7 @@ Die besondern Vorschriften anderer Bundesgesetze über vorsorgliche Verfügungen
 
 Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_86-1] ist aufgehoben, soweit er die Revision von Zivilurteilen des Bundesgerichts als einziger Instanz betrifft.
 
-[^art_86-1]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 
+[^art_86-1]: [BS **3** 531; [AS **1948** 485](https://fedlex.data.admin.ch/eli/oc/1948/485_473_421)Art. 86, [**1955** 871](https://fedlex.data.admin.ch/eli/oc/1955/871_893_899)Art. 118, [**1959** 902](https://fedlex.data.admin.ch/eli/oc/1959/902_931_921), [**1969** 737](https://fedlex.data.admin.ch/eli/oc/1969/737_757_755)Art. 80 Bst. *b* [767](https://fedlex.data.admin.ch/eli/oc/1969/767_787_784), [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)Ziff. II 3 [862](https://fedlex.data.admin.ch/eli/oc/1977/862_862_862)Art. 52 Ziff. 2 [1323](https://fedlex.data.admin.ch/eli/oc/1977/1323_1323_1323)Ziff. III, [**1978** 688](https://fedlex.data.admin.ch/eli/oc/1978/688_688_688)Art. 88 Ziff. 3 [1450](https://fedlex.data.admin.ch/eli/oc/1978/1450_1450_1450), [**1979** 42](https://fedlex.data.admin.ch/eli/oc/1979/42_42_42), [**1980** 31](https://fedlex.data.admin.ch/eli/oc/1980/31_31_31)Ziff. IV [1718](https://fedlex.data.admin.ch/eli/oc/1980/1718_1718_1718)Art. 52 Ziff. 2 [1819](https://fedlex.data.admin.ch/eli/oc/1980/1819_1819_1819)Art. 12 Abs. 1, [**1982** 1676](https://fedlex.data.admin.ch/eli/oc/1982/1676_1676_1676)Anhang Ziff. 13, [**1983** 1886](https://fedlex.data.admin.ch/eli/oc/1983/1886_1886_1886)Art. 36 Ziff. 1, [**1986** 926](https://fedlex.data.admin.ch/eli/oc/1986/926_926_926)Art. 59 Ziff. 1, [**1987** 226](https://fedlex.data.admin.ch/eli/oc/1987/226_226_226)Ziff. II 1 [1665](https://fedlex.data.admin.ch/eli/oc/1987/1665_1665_1665)Ziff. II, [**1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)Anhang Ziff. II 1, [**1989** 504](https://fedlex.data.admin.ch/eli/oc/1989/504_504_504)Art. 33 Bst. *a*, [**1990** 938](https://fedlex.data.admin.ch/eli/oc/1990/938_938_938)Ziff. III Abs. 5, [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288), [**1993** 274](https://fedlex.data.admin.ch/eli/oc/1993/274_274_274)Art. 75 Ziff. 1 [1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945)Anhang Ziff. 1, [**1995** 1227](https://fedlex.data.admin.ch/eli/oc/1995/1227_1227_1227)Anhang Ziff. 3 [4093](https://fedlex.data.admin.ch/eli/oc/1995/4093_4093_4093)Anhang Ziff. 4, [**1996** 508](https://fedlex.data.admin.ch/eli/oc/1996/508_508_508)Art. 36 [750](https://fedlex.data.admin.ch/eli/oc/1996/750_750_750)Art. 17 [1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445)Anhang Ziff. 2 [1498](https://fedlex.data.admin.ch/eli/oc/1996/1498_1498_1498)Anhang Ziff. 2, [**1997** 1155](https://fedlex.data.admin.ch/eli/oc/1997/1155_1155_1155)Anhang Ziff. 6 [2465](https://fedlex.data.admin.ch/eli/oc/1997/2465_2465_2465)Anhang Ziff. 5, [**1998** 2847](https://fedlex.data.admin.ch/eli/oc/1998/2847_2847_2847)Anhang Ziff. 3 [3033](https://fedlex.data.admin.ch/eli/oc/1998/3033_3033_3033)Anhang Ziff. 2, [**1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149)Anhang Ziff. 1 [3071](https://fedlex.data.admin.ch/eli/oc/1999/472)Ziff. I 2, [**2000** 273](https://fedlex.data.admin.ch/eli/oc/2000/54)Anhang Ziff. 6 [416](https://fedlex.data.admin.ch/eli/oc/2000/92)Ziff. I 2 [505](https://fedlex.data.admin.ch/eli/oc/2000/95)Ziff. I 1 [2355](https://fedlex.data.admin.ch/eli/oc/2000/374)Anhang Ziff. 1 [2719](https://fedlex.data.admin.ch/eli/oc/2000/453), [**2001** 114](https://fedlex.data.admin.ch/eli/oc/2001/21)Ziff. I 4 [894](https://fedlex.data.admin.ch/eli/oc/2001/123)Art. 40 Ziff. 3 [1029](https://fedlex.data.admin.ch/eli/oc/2001/150)Art. 11 Abs. 2, [**2002** 863](https://fedlex.data.admin.ch/eli/oc/2002/153)Art. 35 [1904](https://fedlex.data.admin.ch/eli/oc/2002/283)Art. 36 Ziff. 1 [2767](https://fedlex.data.admin.ch/eli/oc/2002/408)Ziff. II [3988](https://fedlex.data.admin.ch/eli/oc/2002/639)Anhang Ziff. 1, [**2003** 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)Anhang Ziff. 7 [3543](https://fedlex.data.admin.ch/eli/oc/2003/510)Anhang Ziff. II 4 Bst. *a* [4557](https://fedlex.data.admin.ch/eli/oc/2003/674)Anhang Ziff. II 1, [**2004** 1985](https://fedlex.data.admin.ch/eli/oc/2004/221)Anhang Ziff. II 1 [4719](https://fedlex.data.admin.ch/eli/oc/2004/723)Anhang Ziff. II 1, [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)Anhang Ziff. 7. [AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218)Art. 131 Abs. 1]
 
 ### Inkrafttreten
 
@@ -883,18 +891,7 @@ Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_86-1] ist 
 
 <sup>3</sup> Hängige Verfahren werden nach dem bisherigen Gesetze zu Ende geführt. Die Artikel 3, 19 und 26 des neuen Gesetzes finden jedoch sinngemässe Anwendung.
 
-[^art_87-1]: [AS II 77, III 183 Art. 2 Ziff. 10, 28 129 Art. 227 Abs. 1 Ziff. 5; BS 3 531 Art. 165] 
+Datum des Inkrafttretens: 1. Juli 1948[^art_87-2]
 
-Datum des Inkrafttretens: 1. Juli 194838
-
-<sup>38</sup> BRB vom 1. Mai 1947 (AS 1948 507) 
-
-<sup>1979</sup> 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 
-
-<sup>1992</sup> 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 
-
-<sup>1997</sup> 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 
-
-<sup>2003</sup> 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
-
-<sup>2004</sup> 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1] 
+[^art_87-1]: [AS **II** 77, **III** 183 Art. 2 Ziff. 10, **28** 129 Art. 227 Abs. 1 Ziff. 5; BS **3** 531 Art. 165]
+[^art_87-2]: BRB vom 1. Mai 1947
