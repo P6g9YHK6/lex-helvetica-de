@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "101"
 title: "Verfassung des Kantons Zürich"
 link: "https://www.lexfind.ch/fe/de/tol/21736"
-version_date: "2011-01-01"
+version_date: "2013-05-01"
 type: "Verfassung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -315,7 +315,7 @@ c. nicht offensichtlich undurchführbar ist.
 
 ##### Art. 30 <a id="art-30"></a>
 
-<sup>1</sup> Der Kantonsrat kann einer Initiative oder der Vorlage, die er auf Grund einer Volksinitiative ausgearbeitet hat, in der Volksabstimmung einen Gegenvorschlag gegenüberstellen. Dieser muss die gleiche Rechtsform haben wie die Hauptvorlage.
+<sup>1</sup> Der Kantonsrat kann einer Initiative oder der Vorlage, die er aufgrund einer Volksinitiative ausgearbeitet hat, in der Volksabstimmung einen Gegenvorschlag gegenüberstellen. Dieser muss die gleiche Rechtsform haben wie die Hauptvorlage.
 
 <sup>2</sup> Arbeitet der Kantonsrat einen Gegenvorschlag aus, so findet die Volksabstimmung innert 36 Monaten nach Einreichung der Initiative statt.
 
@@ -325,7 +325,7 @@ c. nicht offensichtlich undurchführbar ist.
 
 <sup>1</sup> Unterstützen 60 Mitglieder des Kantonsrates eine Behörden- oder eine Einzelinitiative vorläufig, so wird sie dem Regierungsrat zu Bericht und Antrag überwiesen.
 
-<sup>2</sup> Kommt die vorläufige Unterstützung nicht zu Stande oder findet die Initiative in der Beratung über den Antrag der Regierung keine Mehrheit im Kantonsrat, so ist die Initiative gescheitert.
+<sup>2</sup> Kommt die vorläufige Unterstützung nicht zustande oder findet die Initiative in der Beratung über den Antrag der Regierung keine Mehrheit im Kantonsrat, so ist die Initiative gescheitert.
 
 ### C. Volksabstimmungen
 
@@ -392,13 +392,9 @@ b. zusätzlich zur ganzen Vorlage auch über einzelne Bestimmungen abstimmen zu 
 
 <sup>2</sup> Findet keine Volksabstimmung statt, so gilt die vom Kantonsrat verabschiedete Hauptvorlage.
 
-#### Referendum mit Gegenvorschlag von Stimmberechtigten
+##### Art. 35[^art_35-1] <a id="art-35"></a>
 
-##### Art. 35 <a id="art-35"></a>
-
-<sup>1</sup> 3000 Stimmberechtigte können das Referendum ergreifen, indem sie zu einer Vorlage innert 60 Tagen nach ihrer amtlichen Veröffentlichung einen ausformulierten Gegenvorschlag einreichen.
-
-<sup>2</sup> Der Kantonsrat nimmt zu diesem Gegenvorschlag Stellung.
+[^art_35-1]: Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
 
 #### Konkurrierende Vorlagen
 
@@ -426,9 +422,9 @@ Gelangen zwei Vorlagen zur Abstimmung, die sich gegenseitig ausschliessen, so k�
 
 a. die Ausübung der Volksrechte;
 
-b. die Einschränkung verfassungsmässiger Rechte; c. Organisation und Aufgaben der Behörden;
+b. die Einschränkung verfassungsmässiger Rechte;
 
-d. Voraussetzungen und Bemessungsgrundlagen von Steuern und anderen Abgaben, mit Ausnahme von Gebühren in geringer Höhe;
+c. Organisation und Aufgaben der Behörden; d. Voraussetzungen und Bemessungsgrundlagen von Steuern und anderen Abgaben, mit Ausnahme von Gebühren in geringer Höhe;
 
 e. Zweck, Art und Umfang staatlicher Leistungen;
 
@@ -716,7 +712,7 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 ##### Art. 66 <a id="art-66"></a>
 
-<sup>1</sup> Der Regierungsrat bestimmt auf Grund einer langfristigen Betrachtung die Ziele und die Mittel seiner Regierungspolitik.
+<sup>1</sup> Der Regierungsrat bestimmt aufgrund einer langfristigen Betrachtung die Ziele und die Mittel seiner Regierungspolitik.
 
 <sup>2</sup> Er bringt diese zu Beginn jeder Amtsperiode dem Kantonsrat zur Kenntnis.
 
@@ -1446,7 +1442,7 @@ Bei einer teilweisen Änderung der Verfassung muss die Einheit der Materie gewah
 
 #### Art. 134 <a id="art-134"></a>
 
-<sup>1</sup> Das Volk entscheidet auf Grund einer Volksinitiative oder eines Beschlusses des Kantonsrates, ob eine Totalrevision der Verfassung einzuleiten sei.
+<sup>1</sup> Das Volk entscheidet aufgrund einer Volksinitiative oder eines Beschlusses des Kantonsrates, ob eine Totalrevision der Verfassung einzuleiten sei.
 
 <sup>2</sup> Es entscheidet gleichzeitig, ob der Kantonsrat oder ein vom Volk gewählter Verfassungsrat die Vorlage ausarbeiten soll.
 
@@ -1539,3 +1535,7 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 <sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^art_145-1].
 
 [^art_145-1]: LS 131.1.
+
+### Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 131)
+
+Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
