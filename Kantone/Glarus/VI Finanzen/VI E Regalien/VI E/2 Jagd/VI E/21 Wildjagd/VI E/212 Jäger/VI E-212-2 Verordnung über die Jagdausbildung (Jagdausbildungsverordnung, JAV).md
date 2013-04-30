@@ -4,149 +4,235 @@ nr: "VI E/212/2"
 title: "Verordnung über die Jagdausbildung"
 short: "Jagdausbildungsverordnung, JAV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.212.2"
-version_date: "2006-05-07"
+version_date: "2013-05-01"
 type: "Verordnung"
 adopted: "2013-04-02"
 in_force_since: "2006-05-07"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung über die Jagdausbildung
 
-# VI E/212/2
+(Jagdausbildungsverordnung)
 
-1997
+Vom 02.04.2013 (Stand 01.05.2013)
 
-## Verordnung über den Jagdlehrgang
+Der Regierungsrat,
 
-(Vom 10. Februar 1997)
+gestützt auf Artikel 7 Absatz 1 des Gesetzes vom 6. Mai 1979 über die Jagd und den Schutz wildlebender Säugetiere und Vögel und Artikel 4 der Verordnung vom 27. Juni 1990 zum kantonalen Jagdgesetz,
 
-## Der Regierungsrat,
+beschliesst:
 
-gestützt auf Artikel 4 Absatz 3 der Verordnung vom 27. Juni 1990 zum kantonalen Jagdgesetz (Jagdverordnung)[^der_regierungsrat-1],
+## 1. Allgemeines
 
-[^der_regierungsrat-1]: GS VI E/211/2 7.5.2006–30/31
+### Art. 1 Zweck <a id="art-1"></a>
 
-## beschliesst:
+<sup>1</sup> Der Jagdlehrgang vermittelt den Absolvierenden (Jagdlehrgängern) die erforderlichen jagdlichen Kenntnisse und Fähigkeiten zur Ausübung einer nachhaltigen, weidgerechten Jagd.
 
-### Art. 1* Funktionsbezeichnung <a id="art-1"></a>
+<sup>2</sup> Die Eignungsprüfung für Jagende (Jägerprüfung) gibt Aufschluss, ob die Absolvierenden die erforderlichen schiesstechnischen, praktischen und theoretischen Fähigkeiten zur Ausübung einer nachhaltigen, weidgerechten Jagd besitzen (Jagdfähigkeit).
 
-Die in dieser Verordnung aufgeführten Funktionen beziehen sich stets auf beide Geschlechter.
+<sup>3</sup> Der Jagdlehrgang wie die Eignungsprüfung sind neuen Erkenntnissen so anzupassen, dass die erlangte Jagdfähigkeit sowohl national wie international möglichst anerkannt wird.
 
-### Art. 2 Zweck <a id="art-2"></a>
+### Art. 2 Kursleitung Jagdlehrgang <a id="art-2"></a>
 
-Der Jagdlehrgang soll dem Anwärter für die Eignungsprüfung für Jäger die erforderlichen jagdlichen Kenntnisse und Fähigkeiten vermitteln.
+<sup>1</sup> Das zuständige Departement wählt einen Obmann sowie die Kursleiter für den Jagdlehrgang für eine Amtsdauer von vier Jahren. Diese bilden die Kursleitung.
 
-### Art. 3* Zulassung <a id="art-3"></a>
+<sup>2</sup> Die Kursleitung ist zuständig für die Organisation und Durchführung des Jagdlehrganges.
 
-<sup>1</sup> Zum Jagdlehrgang werden Personen zugelassen: a. die im Kanton Glarus wohnhaft sind; b. welche in jenem Jahr mindestens das 18. Altersjahr vollenden, in welchem der Jagdlehrgang beginnt; c. auf die keine Verweigerungsgründe gemäss Artikel 3 der Jagdverordnung zutreffen; d. die sich über den Abschluss einer Unfallversicherung sowie einer Haftpflichtversicherung gemäss Artikel 2 Absatz 1 Buchstabe c der Jagdverordnung ausweisen können.
+### Art. 3 Jägerprüfungskommission <a id="art-3"></a>
 
-<sup>2</sup> Ausserhalb des Kantons Glarus wohnhafte Personen können in begründeten Fällen und im Einverständnis der Jagdbehörde des Wohnortkantons zum Jagdlehrgang zugelassen werden.
+<sup>1</sup> Das zuständige Departement wählt einen Präsidenten und mindestens fünf Prüfungsexperten für eine Amtsdauer von vier Jahren. Sie bilden die Jägerprüfungskommission.
 
-### Art. 4* Teilnahmepflicht <a id="art-4"></a>
+<sup>2</sup> Die Jägerprüfungskommission ist zuständig für die Organisation und Durchführung der Eignungsprüfung für Jäger.
 
-<sup>1</sup> Der Jagdlehrgang ist für alle Patentbewerber obligatorisch, a. welche die Eignungsprüfung für Jäger des Kantons Glarus oder eine vom Regierungsrat des Kantons Glarus als gleichwertig anerkannte Jägerprüfung noch nie abgelegt und bestanden haben und nicht im Besitze
+### Art. 4 Abteilung Jagd und Fischerei <a id="art-4"></a>
 
-## VI E/212/2
+<sup>1</sup> Die Abteilung Jagd und Fischerei überwacht den Jagdlehrgang und die Jägerprüfung.
 
-des Fähigkeitsausweises oder eines entsprechenden Nachweises sind, wobei Bewerber, die in den Jahren 1955 bis und mit 1964 das glarnerische Jagdpatent während mindestens vier Jahren besassen und seit 1965 die Jagd im Kanton Glarus nicht mehr als zehn aufeinanderfolgende Jahre unterbrochen hatten, von der Ablegung der Eignungsprüfung befreit sind; b. welchen wegen Übertretungen von Jagdbestimmungen wiederholt die Jagdberechtigung gemäss Artikel 46 Absatz 2 der Jagdverordnung entzogen wurde; c. welchen wegen Vergehen gemäss Artikel 20 des Bundesgesetzes die Jagdberechtigung entzogen wurde.
+<sup>2</sup> In Fällen, die in dieser Verordnung nicht geregelt sind, entscheiden der Obmann in Belangen des Jagdlehrganges und der Präsident der Prüfungskommission in Belangen der Eignungsprüfung. Die Abteilung Jagd und Fischerei wird darüber schriftlich orientiert.
 
-<sup>2</sup> Wenn begründete Zweifel über das Vorhandensein der erforderlichen jagdlichen Fähigkeiten bestehen, kann die Jagd- und Fischereiverwaltung den Jagdpatentbezug von einer erneuten Absolvierung des Jagdlehrganges und dem Bestehen der Jägerprüfung abhängig machen.
+### Art. 5 Finanzierung Jagdlehrgang <a id="art-5"></a>
 
-<sup>3</sup> Personen, die gemäss Absatz 1 Buchstaben b und c zur Ablegung des Jagdlehrganges und der Eignungsprüfung verpflichtet wurden, werden erst nach Ablauf der Entzugsfrist zum Jagdlehrgang zugelassen.
+<sup>1</sup> Der Jagdlehrgang muss finanziell selbsttragend sein. Er wird mit den Kursgeldern finanziert.
 
-### Art. 5* Anmeldung, Anmeldegebühr <a id="art-5"></a>
+<sup>2</sup> Folgende Leistungen werden mit den Kursgeldern bezahlt:
 
-<sup>1</sup> Der Anmeldetermin für den Jagdlehrgang wird jeweils im Dezember im Amtsblatt ausgeschrieben.
+- a. Entschädigungen für den Obmann, die Kursleiter und Ausbildner;
+- b. Spesen des Obmanns, der Kursleiter und Ausbildner;
+- c. Weiterbildung des Obmanns, der Kursleiter und Ausbildner;
+- d. Infrastruktur und Kursmaterial für den Jagdlehrgang;
+- e. Beschaffung des Lehrmittels bzw. der Kursunterlagen;
+- f. andere Aufwendungen, die im Zusammenhang mit dem Jagdlehrgang stehen.
 
-<sup>2</sup> Die Anmeldung ist bis spätestens 31. Januar unter Verwendung des von der Jagd- und Fischereiverwaltung zu beziehenden Anmeldeformulars an die erwähnte Amtsstelle einzureichen. Diese prüft, ob die Voraussetzungen für die Teilnahme am Jagdlehrgang erfüllt sind.
+<sup>3</sup> Die Kursleitung führt die Rechnung des Jagdlehrgangs und legt diese der Abteilung Jagd und Fischerei zur Genehmigung vor.
 
-<sup>3</sup> Ausserhalb des Kantons wohnhafte Bewerber haben der Anmeldung eine amtliche Bescheinigung des Wohnortkantons beizufügen, aus der hervorgeht, dass sie die nötigen Voraussetzungen gemäss Artikel 3 der Jagdverordnung erfüllen und dass die zuständige Jagdbehörde mit der Absolvierung des Jagdlehrganges im Kanton Glarus einverstanden ist.
+<sup>4</sup> Die Kursleitung legt die Höhe des Kursgeldes fest.
 
-<sup>4</sup> Der Kandidat hat auf dem Anmeldeformular zu bescheinigen, dass gegen ihn keine Verweigerungsgründe gemäss Artikel 3 der Jagdverordnung vorliegen.
+### Art. 6 Finanzierung Jägerprüfung <a id="art-6"></a>
 
-<sup>5</sup> Die Anmeldegebühr wird vom Departement für Bau und Umwelt (Departement) festgesetzt und ist bis 31. Januar der Staatskasse des Kantons Glarus zu überweisen.
+<sup>1</sup> Die Jägerprüfung muss finanziell selbsttragend sein. Sie wird mit den Prüfungsgebühren finanziert.
 
-### Art. 6 Jagdlehrgang, Lehrstoff <a id="art-6"></a>
+<sup>2</sup> Folgende Leistungen werden mit den Prüfungsgebühren bezahlt:
 
-<sup>1</sup> Der Jagdlehrgang besteht aus zwei obligatorischen praktischen und einem theoretischen Ausbildungsteil.
+- a. Entschädigungen für die Prüfungsexperten;
+- b. Spesen für die Prüfungsexperten;
+- c. Weiterbildung der Prüfungsexperten;
+- d. Infrastruktur und Prüfungsmaterial für die Jägerprüfung;
+- e. andere Aufwendungen, die im Zusammenhang mit der Jägerprüfung stehen.
 
-## VI E/212/2
+<sup>3</sup> Die Jägerprüfungskommission führt die Rechnung der Jägerprüfung und legt diese der Abteilung Jagd und Fischerei zur Genehmigung vor.
 
-<sup>2</sup> Der erste praktische Ausbildungsteil (Umfang etwa zwölf Stunden) beginnt im Frühjahr und umfasst: a. Orientierung über Sinn und Zweck der Jägerprüfung und deren Organisation; b. Waffenkunde, praktischer Teil; c. Sicherheitsbestimmungen; d. Waffenhandhabung; e. Distanzenschätzen; Übungsschiessen.
+<sup>4</sup> Die Prüfungskommission legt die Höhe der Gebühren für die Jägerprüfung und die Teilprüfungen fest.
 
-## f.
+## 2. Jagdlehrgang
 
-Teilnehmer, welche im ersten praktischen Ausbildungsteil mehr als ein Versäumnis aufweisen, müssen den Jagdlehrgang abbrechen.
+### Art. 7 Anmeldung und Zulassung <a id="art-7"></a>
 
-<sup>3</sup> Der zweite praktische Ausbildungsteil (Umfang etwa 100 Stunden) beginnt nach der praktischen Prüfung im Juni und umfasst: a. Begleitung eines Wildhüters auf zwei Tagestouren ausserhalb der Jagdzeit für Wildbeobachtungen, Fährten- und Spurenlesen sowie Ansprechen des Wildes; b. Begleitung eines Einzeljägers oder einer Jagdgruppe an mindestens je einem Jagdtag der Hochwild- und Niederwildjagd zur Beobachtung des Jagdbetriebes; c. Aufbrechen des Wildes; d. Behandlung von erlegtem Wild, Decken und Trophäen; e. Wildschaden und Wildschadenverhütung; Biotophege;
+<sup>1</sup> Die Ausschreibung für den Jagdlehrgang erfolgt jeweils im Dezember im Amtsblatt. Die Anmeldung hat an die Abteilung Jagd und Fischerei zu erfolgen. Diese prüft, ob die Voraussetzungen für die Teilnahme am Jagdlehrgang erfüllt sind.
 
-## f.
+<sup>2</sup> Es wird eine Anmeldegebühr erhoben. Das Departement setzt die Höhe fest.
 
-g. Wildfutterbeschaffung; h. Futterstellenbetreuung; Schweisshundekurs;
+<sup>3</sup> Ausserhalb des Kantons wohnhafte Bewerber haben der Anmeldung eine amtliche Bescheinigung des Wohnortkantons beizufügen, welche Erfüllung der Voraussetzungen gemäss Artikel 3 der Jagdverordnung und Einverständnis der zuständigen ausserkantonalen Jagdbehörde mit der Absolvierung des Jagdlehrganges im Kanton Glarus belegt.
 
-## i.
+<sup>4</sup> Zum Jagdlehrgang werden Personen zugelassen,
 
-Instruktion Rehkitzrettung.
+- a. welche in jenem Jahr mindestens das 18. Altersjahr vollenden, in welchem der Jagdlehrgang beginnt;
+- b. auf die keine Verweigerungsgründe gemäss Artikel 3 der Jagdverordnung zutreffen;
+- c. die sich über den Abschluss einer Unfallversicherung sowie einer Haftpflichtversicherung für Jäger gemäss Artikel 2 Absatz 1 Buchstabe c der Jagdverordnung ausweisen.
 
-## k.
+<sup>5</sup> Personen, die gemäss Artikel 46 der Jagdverordnung den Jagdlehrgang erneut absolvieren, werden erst nach Ablauf der Entzugsfrist der Jagdberechtigung zum Jagdlehrgang zugelassen.
 
-Teilnehmer, welche im zweiten praktischen Ausbildungsteil mehr als zwei Versäumnisse aufweisen, müssen den Jagdlehrgang abbrechen.
+<sup>6</sup> Der Jagdlehrgang wird durchgeführt, wenn mindestens zehn angemeldete Personen die Zulassungskriterien erfüllen.
 
-<sup>4</sup> Die Teilnehmer des zweiten praktischen Ausbildungsteiles haben bei einer allfälligen Notfütterung die vom kantonalen Hegeobmann festgelegten Arbeitsstunden zu leisten. Bei Nichterfüllung der geforderten Leistungen wird der Teilnehmer vom Jagdlehrgang ausgeschlossen.
+### Art. 8 Jagdlehrgang und Lehrstoff <a id="art-8"></a>
 
-<sup>5</sup> Der theoretische Ausbildungsteil (Vorbereitung zur theoretischen Prüfung) mit etwa 25 Stunden beginnt im März des zweiten Lehrjahres und umfasst: a. Waffenkunde: Sicherheitsvorschriften, theoretischer Teil, Waffenart, Munition, Schiesskunde, erlaubte und verbotene Jagdwaffen und -geräte; b. Jagdrecht: eidgenössische und kantonale Jagdgesetzgebung; c. Wildkunde: Erkennungsmerkmale, Körperbau, Fortpflanzungszeiten, Zahnlehre, Altersmerkmale, Lebensweise, Krankheiten usw.; d. Jagdkunde: Jagdausübung, Wildschutz, Wildhege, Populationsdynamik, Waldkunde;
+<sup>1</sup> Der Jagdlehrgang besteht aus einem obligatorischen praktischen und einem freiwilligen theoretischen Ausbildungsteil und dauert rund 18 Monate. Der Lehrstoff umfasst mindestens den Inhalt des Lehrbuches «Jagen in der Schweiz».
 
-## VI E/212/2
+<sup>2</sup> Der praktische obligatorische Ausbildungsteil (Umfang etwa 120 Std.) umfasst:
 
-e. Jagdhundehaltung und -führung: Jagdhunderassen und ihre Verwendung, Haltung und Pflege, Hundekrankheiten, Abrichtung und Führung.
+- a. Waffenkunde, praktischer Teil;
+- b. Sicherheitsbestimmungen;
+- c. Waffenhandhabung;
+- d. Distanzen schätzen;
+- e. Übungsschiessen;
+- f. Begleitung eines Wildhüters auf zwei Tagestouren ausserhalb der Jagdzeit für Wildbeobachtungen, Fährten- und Spurenlesen sowie Ansprechen des Wildes;
+- g. Wildbrethygiene (Aufbrechen und Behandlung von erlegtem Wild);
+- h. Behandlung von Decken und Trophäen;
+- i. Wildschaden und Wildschadenverhütung;
+- j. Biotophege;
+- k. Schweisshundekurs;
+- l. Instruktion Rehkitzrettung und selbstständige Rehkitzrettung.
 
-### Art. 7 Leistungsheft <a id="art-7"></a>
+<sup>3</sup> Weisen Absolvierende mehr als zwei Versäumnisse im praktischen Ausbildungsteil auf, so gilt dieser Teil als nicht erfüllt und der Jagdlehrgang muss unterbrochen werden.
 
-<sup>1</sup> Das Leistungsheft wird den Jagdlehrgängern von der Jagd- und Fischereiverwaltung abgegeben und ist an den Instruktionstagen auf sich zu tragen.
+<sup>4</sup> Die Absolvierenden haben bei einer allfälligen Notfütterung die vom kantonalen Hegeobmann festgelegten Arbeitsstunden zu leisten. Bei Nichterfüllung der geforderten Leistungen werden sie vom Jagdlehrgang ausgeschlossen.
 
-<sup>2</sup> Die Leistungen der Jagdlehrgänger werden von den zuständigen Ausbildnern im Leistungsheft eingetragen.
+<sup>5</sup> Der fakultative theoretische Ausbildungsteil (etwa 30 Std.) umfasst folgende Fächer:
 
-### Art. 8* Zuständigkeit <a id="art-8"></a>
+- a. Waffenkunde: gesetzliche Grundlagen, Sicherheitsvorschriften, Waffenarten, Munition, Schiesskunde, erlaubte und verbotene Jagdwaffen und -geräte, Optik;
+- b. Jagdrecht: eidgenössische und kantonale Jagdgesetzgebung;
+- c. Wildtierbiologie und Wildtierökologie: Systematik, Artenkenntnisse, Körperbau, Fortpflanzungszeiten, Altersmerkmale, Lebensweise, Wildtierkrankheiten, Grundlagen der Ökologie, Zusammenspiel von Umwelt, Lebensraum und Wildtier, Populations-dynamik usw.;
+- d. Jagdkunde: Jagdgeschichte, Jagdmethoden, Wildbrethygiene, Hege und Lebensraum-aufwertung, Notfütterung, Wildtiermanagement und Jagdplanung, Waldkunde;
+- e. Jagdhunde: Jagdhunderassen und ihre Verwendung, Haltung und Pflege, Hundekrank-heiten, Abrichtung und Führung, Nachsuchewesen.
 
-<sup>1</sup> Das Departement entscheidet aufgrund der eingegangenen Anmeldungen über die Durchführung des Jagdlehrganges.
+<sup>6</sup> Die Teilnahme an den praktischen Ausbildungstagen und am theoretischen Ausbildungsteil wird in einem Leistungsheft testiert.
 
-<sup>2</sup> Es beaufsichtigt den Jagdlehrgang.
+### Art. 9 Unterbruch des Jagdlehrgangs <a id="art-9"></a>
 
-<sup>3</sup> Als Kontrollorgane stehen ihm die Jagd- und Fischereiverwaltung sowie die von der Abteilung Wald bezeichneten Mitarbeiter zur Verfügung.
+<sup>1</sup> Wird der Jagdlehrgang freiwillig oder aufgrund von Versäumnissen unterbrochen und wollen Absolvierende zu einem späteren Zeitpunkt den Jagdlehrgang fortsetzen, müssen sie sich in jedem Fall erneut gemäss Artikel 7 anmelden.
 
-<sup>4</sup> Das Departement bestimmt den Obmann und die verantwortlichen Kursleiter.
+<sup>2</sup> Erfolgt die erneute Anmeldung für den nächstfolgenden Jagdlehrgang, werden ihnen das entrichtete Kursgeld und die Prüfungsgebühren sowie die geleisteten Stunden des obligatorischen praktischen Ausbildungsteils und abgelegte Teilprüfungen angerechnet. Erfolgt die Anmeldung später, sind Kursgeld und Prüfungsgebühren erneut zu entrichten und der gesamte Jagdlehrgang sowie die Teilprüfungen zu wiederholen.
 
-### Art. 9* Durchführende Organe <a id="art-9"></a>
+## 3. Eignungsprüfung
 
-<sup>1</sup> Der erste praktische Ausbildungsteil gemäss Artikel 6 Absatz 2 Buchstabe a wird vom Obmann des Jagdlehrganges organisiert und durchgeführt, Buchstaben b–f von den glarnerischen Jagdvereinen.
+### Art. 10 Jägerprüfung und Fähigkeitsausweis <a id="art-10"></a>
 
-<sup>2</sup> Der zweite praktische Ausbildungsteil gemäss Artikel 6 Absatz 3 Buchstabe a wird von der Jagd- und Fischereiverwaltung, Buchstaben c und d von den Jagdvereinen, Buchstabe e von den Forstorganen, Buchstabe f vom Naturschutz, Buchstaben g, h und k von der Hegekommission und Buchstabe i von der Hundekommission organisiert und durchgeführt. Für die Begleitung eines Einzeljägers oder einer Jagdgruppe gemäss Artikel 6 Absatz3 Buchstabe b hat derJagdlehrgangsteilnehmer selber besorgt zu sein.
+<sup>1</sup> Die Jägerprüfung wird aufgeteilt in eine praktische und eine theoretische Teilprüfung. Sie gilt als bestanden, wenn beide Teilprüfungen bestanden sind. Nicht bestandene Teilprüfungen können bei deren nächsten regulären Durchführung wiederholt werden; bei späteren Wiederholungen müssen beide Teilprüfungen wiederholt werden.
 
-<sup>3</sup> Die Organisation und Durchführung des theoretischen Ausbildungsteiles gemäss Artikel 6 Absatz 5 Buchstabe a obliegt den Jagdvereinen, Buchstaben b, c und d der Jagd- und Fischereiverwaltung und Buchstabe e der Hundekommission.
+<sup>2</sup> Die praktische Teilprüfung wird während dem Jagdlehrgang zweimal durchgeführt: einmal in der ersten Hälfte und einmal am Ende des Jagdlehrgangs. Wird die Prüfung in der ersten Hälfte nicht bestanden, kann sie am Ende des Jagdlehrgangs wiederholt werden. Die Gebühr für diese Teilprüfung muss erneut entrichtet werden.
 
-### Art. 10* Kursplan und Kursgeld <a id="art-10"></a>
+<sup>3</sup> Die theoretische Teilprüfung findet am Ende des Jagdlehrgangs statt.
 
-<sup>1</sup> Für die Organisation und Durchführung des Jagdlehrganges haben die Teilnehmer ein angemessenes Kursgeld zu entrichten. Dasselbe wird jeweils von den zuständigen Kursleitern eingezogen.
+<sup>4</sup> Prüfungskandidaten, die während einer Teilprüfung verbotene Hilfsmittel einsetzen, werden sofort suspendiert. Diese Teilprüfung kann bei der nächsten regulären Jägerprüfung wiederholt werden.
 
-## VI E/212/2
+<sup>5</sup> Nach bestandener Jägerprüfung wird der Fähigkeitsausweis für Jäger des Kantons Glarus abgegeben. Dieser ist vorbehältlich von Artikel 46 Absätze 2, 3 und 5 der Jagdverordnung unbeschränkt gültig.
 
-<sup>2</sup> Kursplan und Höhe des Kursgeldes sind vom Departement zu genehmigen.
+### Art. 11 Anmeldung und Zulassung <a id="art-11"></a>
 
-<sup>3</sup> Nach Beendigung des jeweiligen Ausbildungsteils wird die Abrechnung vom Departement geprüft.
+<sup>1</sup> Mit der Anmeldung zum Jagdlehrgang sind die Absolvierenden automatisch für die Eignungsprüfung für Jäger angemeldet.
 
-<sup>4</sup> Der Jagdlehrgang muss finanziell selbsttragend sein.
+<sup>2</sup> Zur praktischen Teilprüfung werden nur Absolvierende zugelassen, welche die Ausbildungsteile gemäss Artikel 8 Absatz 2 Buchstaben a – e erfüllt haben. Zur theoretischen Teilprüfung werden sie nur zugelassen, wenn sie den gesamten obligatorischen praktischen Ausbildungsteil erfüllt haben (Art. 8 Abs. 2 und 3).
 
-### Art. 11 <a id="art-11"></a>
+<sup>3</sup> Für Wiederholungen von Teilprüfungen ist vorbehältlich von Artikel 9 Absatz 2 eine erneute Anmeldung gemäss Artikel 7 erforderlich.
 
-Leistungsausweis
+### Art. 12 Praktische Teilprüfung <a id="art-12"></a>
 
-Der Jagdlehrgang gilt als bestanden, wenn die verlangten Leistungen im Leistungsheft durch die Kursleitung ausgewiesen sind.
+<sup>1</sup> An der praktischen Teilprüfung werden vier Fächer geprüft:
 
-### Art. 12* <a id="art-12"></a>
+- a. Waffenhandhabung Büchse, Sicherheitsbestimmungen und Distanzen schätzen;
+- b. Waffenhandhabung Flinte, Sicherheitsbestimmungen und Distanzen schätzen;
+- c. Schiessprogramm Kugelschuss;
+- d. Schiessprogramm Schrotschuss.
 
-Inkrafttreten
+<sup>2</sup> Die Schiessprogramme sind mit Jagdwaffen gemäss Artikel 19 der Jagdverordnung zu absolvieren. Die Waffenkontrollkarte muss auf Verlangen vorgewiesen werden.
 
-<sup>1</sup> Diese Verordnung tritt am 1. März 1997 in Kraft.
+<sup>3</sup> Die Schiessprogramme dürfen erst nach Bestehen der beiden Fächer «Waffenhandhabung Büchse» und «Waffenhandhabung Flinte» (Abs. 1 Bst. a und b) absolviert werden.
 
-<sup>2</sup> Das Reglement vom 26. November 1990 über den Jagdlehrgang wird damit aufgehoben.
+<sup>4</sup> Das Schiessprogramm «Kugelschuss stehende Scheibe» wird auf die stehende Gams- oder Rehscheibe geschossen. Im Weiteren gilt:
+
+- a.. Distanz: 100 Meter
+- b. Munition: Mindestkaliber 7mm
+- c. Stellungen: sitzend, kniend, stehend, freihändig oder angestrichen
+- d. Probeschüsse: keine
+- e. gültige Schüsse: 6
+- f. Anzahl Patronen: es darf maximal 1 Patrone geladen werden
+- g. Zeit: maximal 1 Minute pro Schuss
+- h. Bedingung: 6 Treffer im Trefferfeld 8 – 10
+
+<sup>5</sup> Das Schiessprogramm «Schrotschuss» wird auf den laufenden Hasen geschossen, links und rechts laufend. Im Weiteren gilt:
+
+- a. Distanz: 35 Meter
+- b. Munition: Schrotdurchmesser 3,5 mm (keine Magnumpatronen, 1050 bar)
+- c. Stellung: stehend frei, Auslösung des Hasen durch den Schützen im Jagdanschlag
+- d. Probeschüsse: keine
+- e. gültige Schüsse: 6 Einzelschüsse; keine Doubletten
+- f. Anzahl Patronen: es dürfen maximal 2 Patronen geladen werden
+- g. Bedingung: 4 Treffer; Treffer bei einer dreiteiligen Kipphasenanlage: Kopfklappe geöffnet oder mindestens zwei geöffnete Klappen
+
+<sup>6</sup> Bei Nichterfüllen der Schiessprogramme können diese am gleichen Tag innerhalb der von der Prüfungskommission festgesetzten Schiesszeit einmal wiederholt werden.
+
+<sup>7</sup> Die praktische Teilprüfung ist bestanden, wenn alle vier Fächer bestanden sind. Wird ein Fach nicht bestanden, sind alle vier Fächer an der nächsten regulären praktischen Teilprüfung zu wiederholen.
+
+### Art. 13 Theoretische Teilprüfung <a id="art-13"></a>
+
+<sup>1</sup> In der theoretischen Teilprüfung werden die Fächer gemäss Artikel 8 Absatz 5 mündlich während maximal 30 Minuten pro Fach von einem Mitglied der Jägerprüfungskommission geprüft.
+
+<sup>2</sup> Es werden folgende Noten erteilt: 1 = gut; 2 = genügend; 3 = ungenügend.
+
+<sup>3</sup> Die theoretische Teilprüfung ist bestanden, wenn alle Fächer bestanden sind (Noten 1 und 2). Werden maximal zwei Fächer nicht bestanden (Note 3), können diese frühestens bei der nächsten regulären theoretischen Teilprüfung wiederholt werden. Werden drei oder mehr Fächer nicht bestanden, sind alle Fächer an der nächsten regulären theoretischen Teilprüfung zu wiederholen.
+
+### Art. 14 Ausstand <a id="art-14"></a>
+
+<sup>1</sup> Der Ausstand von Mitgliedern der Jägerprüfungskommission richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^art_14-1].
+
+[^art_14-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+
+## 4. Schlussbestimmungen
+
+### Art. 15 Rechtsschutz <a id="art-15"></a>
+
+<sup>1</sup> Der Rechtsschutz gegen Entscheide der Prüfungskommission richtet sich nach dem Verwaltungsrechtspflegegesetz.
+
+### Art. 16 Aufhebung bisherigen Rechts <a id="art-16"></a>
+
+<sup>1</sup> Die Verordnung vom 10. Februar 1997 über die Eignungsprüfung für Jäger und die Verordnung vom 10. Februar 1997 über den Jagdlehrgang werden aufgehoben.
+
+### Art. 17 Übergangsbestimmung <a id="art-17"></a>
+
+<sup>1</sup> Der Jagdlehrgang 2012/2013 wird nach den bisherigen Verordnungen zu Ende geführt.
+
+### Art. 18 Inkrafttreten <a id="art-18"></a>
+
+<sup>1</sup> Die Verordnung tritt am 1. Mai 2013 in Kraft.
+
+SBE 2013 12
