@@ -4,7 +4,7 @@ nr: "806"
 title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
 short: "GbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/806"
-version_date: "2012-04-01"
+version_date: "2013-05-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
@@ -13,27 +13,27 @@ source_format: "pdf"
 
 # Nr. 806 Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten 
 
-## vom 28. April 2009* (Stand 1. April 2012)
+## vom 28. April 2009* (Stand 1. Mai 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 36, 37 Absatz 1d, 38 Absatz 3, 39 Absatz 1, 40 und 58 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_april_2012-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 36, 37 Absatz 1d, 38 Absatz 3, 39 Absatz 1, 40 und 58 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_mai_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_april_2009_stand_1_april_2012-1]: SRL Nr. 800
+[^vom_28_april_2009_stand_1_mai_2013-1]: SRL Nr. 800
 
 ## I. Allgemeine Bestimmungen
 
 ### § 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Die Verordnung a. bestimmt die nichtuniversitären, anderen Berufe im Gesundheitswesen gemäss § 36 des Gesundheitsgesetzes vom 13. September 2005[^art_1-1] , die eine Berufsausübungsbewilligung gemäss § 16 Absatz 1 dieses Gesetzes benötigen, regelt die fachlichen Anforderungen für diese Berufsausübungsbewilligungen und legt die mit der Berufsausübung verbundenen besonderen Rechte und Pflichten fest, b. regelt die Einzelheiten für die Betriebe im Gesundheitswesen gemäss § 37 Absatz 1d des Gesundheitsgesetzes. 2
+<sup>1</sup> Die Verordnung a. bestimmt die nichtuniversitären, anderen Berufe im Gesundheitswesen gemäss § 36 des Gesundheitsgesetzes vom 13. September 2005[^art_1-1], die eine Berufsausübungsbewilligung gemäss § 16 Absatz 1 dieses Gesetzes benötigen, regelt die fachlichen Anforderungen für diese Berufsausübungsbewilligungen und legt die mit der Berufsausübung verbundenen besonderen Rechte und Pflichten fest, b. regelt die Einzelheiten für die Betriebe im Gesundheitswesen gemäss § 37 Absatz 1d des Gesundheitsgesetzes. 2
 
-<sup>2</sup> Die fachlich selbständige und gewerbsmässige Ausübung der Akupunktur und nicht bewilligungspflichtiger Tätigkeiten durch Personen, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte oder Tierärztinnen und -ärzte sind, richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^art_1-2] .
+<sup>2</sup> Die fachlich selbständige und gewerbsmässige Ausübung der Akupunktur und nicht bewilligungspflichtiger Tätigkeiten durch Personen, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte oder Tierärztinnen und -ärzte sind, richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^art_1-2].
 
-<sup>3</sup> Die fachlich selbständige und gewerbsmässige Ausübung der Psychotherapie durch Personen, die nicht Ärztinnen und Ärzte sind, richtet sich nach der Psychotherapeutenverordnung vom 9. Dezember 2008[^art_1-3] .
+<sup>3</sup> Die fachlich selbständige und gewerbsmässige Ausübung der Psychotherapie durch Personen, die nicht Ärztinnen und Ärzte sind, richtet sich nach der Psychotherapeutenverordnung vom 9. Dezember 2008[^art_1-3].
 
-<sup>4</sup> Die Einzelheiten über die Betriebsbewilligungen für öffentliche Apotheken, Versandapotheken, Privatapotheken, Spitalapotheken und Apotheken von Heimen und anderen Institutionen sowie für Drogerien und Betriebe, die Blut und Blutprodukte nur lagern, sind in der Heilmittelverordnung vom 28. April 2009[^art_1-4]  geregelt.
+<sup>4</sup> Die Einzelheiten über die Betriebsbewilligungen für öffentliche Apotheken, Versandapotheken, Privatapotheken, Spitalapotheken und Apotheken von Heimen und anderen Institutionen sowie für Drogerien und Betriebe, die Blut und Blutprodukte nur lagern, sind in der Heilmittelverordnung vom 28. April 2009[^art_1-4] geregelt.
 
 [^art_1-1]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: SRL Nr. 806b
@@ -48,7 +48,7 @@ Tätigkeitsbereich Die in dieser Verordnung für die anderen bewilligungspflicht
 
 <sup>1</sup> Eröffnung, Verlegung und Aufgabe der Praxis oder des Betriebes sind der zuständigen Behörde gemäss § 11 rechtzeitig zu melden.
 
-<sup>2</sup> Berufsleute gemäss § 11 haben übertragbare Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970[^art_3-1] und von Seuchen nach dem Tierseuchengesetz vom 1. Juli 1966[^art_3-2]  sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden.
+<sup>2</sup> Berufsleute gemäss § 11 haben übertragbare Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970[^art_3-1] und von Seuchen nach dem Tierseuchengesetz vom 1. Juli 1966[^art_3-2] sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden.
 
 <sup>3</sup> Sie haben bei anderen festgestellten Krankheiten, die einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, die Personen, die sie aufsuchen, an einen Arzt oder eine Ärztin, an einen Zahnarzt oder eine Zahnärztin oder einen Tierarzt oder eine Tierärztin zu verweisen.
 
@@ -120,7 +120,7 @@ c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über and
 
 #### § 13 Bewilligungsvoraussetzungen <a id="art-13"></a>
 
-<sup>1</sup> Eine Bewilligung als Augenoptiker oder -optikerin erhält, wer a. den eidgenössische Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte Augenoptikerin oder b. das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder als Optometrist FH oder Optometristin FH erworben hat[^art_13-1] .
+<sup>1</sup> Eine Bewilligung als Augenoptiker oder -optikerin erhält, wer a. den eidgenössische Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte Augenoptikerin oder b. das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder als Optometrist FH oder Optometristin FH erworben hat[^art_13-1].
 
 <sup>2</sup> Ausländische Fähigkeitsausweise werden berücksichtigt, wenn sie vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannt sind.
 
@@ -136,9 +136,11 @@ c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über and
 
 <sup>4</sup> Der Inhaber oder die Inhaberin der Bewilligung darf nicht mehr als ein Augenoptikergeschäft in verantwortlicher Leitung führen.
 
-#### § 15 <a id="art-15"></a>
+#### § 15[^art_15-1] <a id="art-15"></a>
 
-Ausbildungspraktikum Augenoptikerinnen und Augenoptiker, die das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder ein Fähigkeitszeugnis als eidgenössisch diplomierter Orthoptist HF oder als eidgenössisch diplomierte Orthoptistin HF erwerben wollen, dürfen unter der Verantwortung von Augenoptikerinnen und Augenoptikern mit einer Bewilligung gemäss § 13 Absatz 1b Brillengläser bestimmen und Kontaktlinsen anpassen.
+Ausbildungspraktikum Augenoptikerinnen und Augenoptiker, die das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder als Optometrist FH oder Optometristin FH erwerben wollen, dürfen unter der Verantwortung von Augenoptikerinnen und Augenoptikern mit einer Bewilligung gemäss § 13 Absatz 1b Brillengläser bestimmen und Kontaktlinsen anpassen.
+
+[^art_15-1]: Fassung gemäss Änderung vom 16. April 2013, in Kraft seit dem 1. Mai 2013 (G 2013 162).
 
 ### 3. Dentalhygieniker oder -hygienikerin
 
@@ -148,7 +150,7 @@ Bewilligungsvoraussetzungen Eine Bewilligung als Dentalhygieniker oder -hygienik
 
 #### § 17 Tätigkeitsbereich <a id="art-17"></a>
 
-<sup>1</sup> Die Bewilligung berechtigt dazu, a. Zahnreinigungen und Zahnsteinentfernungen sowie lokale Fluoridierungen vorzunehmen, b.  Patientinnen und Patienten über Mundhygiene und Prophylaxe zu beraten und anzuleiten, c. im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der Dienststelle Gesundheit[^art_17-1]  bezeichnet werden.
+<sup>1</sup> Die Bewilligung berechtigt dazu, a. Zahnreinigungen und Zahnsteinentfernungen sowie lokale Fluoridierungen vorzunehmen, b.  Patientinnen und Patienten über Mundhygiene und Prophylaxe zu beraten und anzuleiten, c. im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der Dienststelle Gesundheit[^art_17-1] bezeichnet werden.
 
 <sup>2</sup> Dentalhygienische Leistungen, welche über den Tätigkeitsbereich von Absatz 1 hinausgehen, insbesondere paradontaltherapeutische Leistungen, dürfen vom Dentalhygieniker oder von der Dentalhygienikerin nur auf Verordnung eines zugelassenen 7
 
@@ -182,20 +184,20 @@ Bewilligungsvoraussetzungen Eine Bewilligung als Drogist oder Drogistin erhält,
 
 #### § 21 Bewilligungsvoraussetzungen <a id="art-21"></a>
 
-<sup>1</sup> Eine Bewilligung als Entbindungshelfer oder Hebamme erhält, wer a. den eidgenössischen Fähigkeitsausweis als diplomierter Entbindungshelfer HF oder als diplomierte Hebamme HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und c. eine zweijährige praktische Tätigkeit bei einem Entbindungshelfer oder einer Hebamme, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^art_21-1]  zugelassen ist, in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Entbindungshelfers oder einer Hebamme nachweist.
+<sup>1</sup> Eine Bewilligung als Entbindungshelfer oder Hebamme erhält, wer a. den eidgenössischen Fähigkeitsausweis als diplomierter Entbindungshelfer HF oder als diplomierte Hebamme HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und c. eine zweijährige praktische Tätigkeit bei einem Entbindungshelfer oder einer Hebamme, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^art_21-1] zugelassen ist, in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Entbindungshelfers oder einer Hebamme nachweist.
 
-<sup>2</sup> Hebammen und Entbindungshelfern, die ihren Beruf während dreier Jahre nicht mehr ausgeübt haben, wird die selbständige Berufsausübung erst nach einer Fortbildung bewilligt, die von der Dienststelle Gesundheit[^art_21-2]  festgelegt wird.
+<sup>2</sup> Hebammen und Entbindungshelfern, die ihren Beruf während dreier Jahre nicht mehr ausgeübt haben, wird die selbständige Berufsausübung erst nach einer Fortbildung bewilligt, die von der Dienststelle Gesundheit[^art_21-2] festgelegt wird.
 
 <sup>3</sup> Die Dienststelle Gesundheit kann die Bewilligung auf die Betreuung während der Schwangerschaft und auf die Wochenbettpflege beschränken.
 
-[^art_21-1]: SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen. 
+[^art_21-1]: SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 [^art_21-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 21, 23 und 24 die Bezeichnung «Kantonsarzt oder Kantonsärztin» durch «Dienststelle Gesundheit» ersetzt. 
 
 #### § 22 Tätigkeitsbereich <a id="art-22"></a>
 
 <sup>1</sup> Die Bewilligung berechtigt dazu, a. Schwangere zu betreuen und zu beraten, b. Geburten vorzubereiten und zu leiten, c. Dammrisse zu versorgen, sofern die Fachkenntnisse vorhanden sind, d. Wöchnerinnen und Neugeborene zu pflegen, e. im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der Dienststelle Gesundheit bezeichnet werden.
 
-<sup>2</sup> Hebammen und Entbindungshelfer haben a. bei Komplikationen während der Schwangerschaft, der Geburt oder des Wochenbetts einen Arzt oder eine Ärztin beizuziehen, b. Patientinnen und Patienten in Notfällen in ein Spital einzuweisen, c. der Dienststelle Gesundheit jährlich die betreuten Geburten zu melden[^art_22-1] . 9
+<sup>2</sup> Hebammen und Entbindungshelfer haben a. bei Komplikationen während der Schwangerschaft, der Geburt oder des Wochenbetts einen Arzt oder eine Ärztin beizuziehen, b. Patientinnen und Patienten in Notfällen in ein Spital einzuweisen, c. der Dienststelle Gesundheit jährlich die betreuten Geburten zu melden[^art_22-1]. 9
 
 [^art_22-1]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 
@@ -205,7 +207,7 @@ Fortbildung Hebammen und Entbindungshelfer, die ihren Beruf fachlich selbständi
 
 #### § 24 <a id="art-24"></a>
 
-Befreiung vom Berufsgeheimnis Zuständig für die Befreiung der Hebammen und Entbindungshelfer vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^art_24-1]  ist die Dienststelle Gesundheit.
+Befreiung vom Berufsgeheimnis Zuständig für die Befreiung der Hebammen und Entbindungshelfer vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^art_24-1] ist die Dienststelle Gesundheit.
 
 [^art_24-1]: SR 311.0
 
@@ -231,7 +233,7 @@ Bewilligungsvoraussetzungen Eine Bewilligung als Ernähungsberater oder -berater
 
 #### § 28 <a id="art-28"></a>
 
-Tätigkeitsbereich Die Bewilligung berechtigt, nach ärztlicher Anordnung Patientinnen und Patienten mit Krankheiten gemäss Artikel 9b der eidgenössischen Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September 1995[^art_28-1]  zu beraten.
+Tätigkeitsbereich Die Bewilligung berechtigt, nach ärztlicher Anordnung Patientinnen und Patienten mit Krankheiten gemäss Artikel 9b der eidgenössischen Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September 1995[^art_28-1] zu beraten.
 
 [^art_28-1]: SR 832.112.31
 
@@ -267,7 +269,7 @@ Tätigkeitsbereich Die Bewilligung berechtigt dazu, passive physikalische Heilan
 
 #### § 34 <a id="art-34"></a>
 
-Bewilligungsvoraussetzungen Eine Bewilligung als Osteopath oder Osteopathin erhält, wer das interkantonale Diplom gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom 23. November 2006[^art_34-1]  erworben hat.
+Bewilligungsvoraussetzungen Eine Bewilligung als Osteopath oder Osteopathin erhält, wer das interkantonale Diplom gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom 23. November 2006[^art_34-1] erworben hat.
 
 [^art_34-1]: vgl. www.gdk-cds.ch in der Rubrik «Bildung»
 
@@ -327,7 +329,7 @@ Bewilligungsvoraussetzungen Eine Bewilligung als Podologe oder Podologin erhält
 
 <sup>1</sup> Eine Bewilligung als Rettungssanitäter oder -sanitäterin erhält, wer a. den eidgenössischen Fähigkeitsausweis als diplomierter Rettungssanitäter HF oder als diplomierte Rettungssanitäterin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat.
 
-<sup>2</sup> Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen zur Anerkennung von Rettungsdiensten[^art_42-1]  erfüllen.
+<sup>2</sup> Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen zur Anerkennung von Rettungsdiensten[^art_42-1] erfüllen.
 
 [^art_42-1]: vgl. www.ivr.ch
 
@@ -365,7 +367,7 @@ Strafbestimmungen Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2�
 
 ### § 48 <a id="art-48"></a>
 
-Aufhebung bisherigen Rechts Folgende Erlasse werden aufgehoben: a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985[^art_48-1] , b. Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom 27. Februar 1970[^art_48-2] , c. Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember 2008[^art_48-3] .
+Aufhebung bisherigen Rechts Folgende Erlasse werden aufgehoben: a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985[^art_48-1], b. Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom 27. Februar 1970[^art_48-2], c. Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember 2008[^art_48-3].
 
 [^art_48-1]: G 1985 203 (SRL Nr. 806)
 [^art_48-2]: V XVII 840 (SRL Nr. 813)
