@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [410.1](410.1%20Bildungsgesetz%20%28BiG%29.md) | Bildungsgesetz | BiG | 2004-10-01 | 2010-07-01 |
-| [410.11](410.11%20Synodalverordnung.md) | Synodalverordnung |  | 2004-06-15 | 2012-08-01 |
+| [410.11](410.11%20Synodalverordnung.md) | Synodalverordnung |  | 2004-06-15 | 2013-05-01 |
 | [410.13](410.13%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20R%C3%A4umlichkeiten%2C%20Anlagen%20und%20Einrichtungen%E2%80%A6%20%28Schulraumverordnung%29.md) | Verordnung über die Benützung von Räumlichkeiten, Anlagen und Einrichtungen kantonaler Schulen durch Dritte | Schulraumverordnung | 1998-08-01 | 1998-08-01 |
 | [410.3](410.3%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Schulkoordination |  | 1971-06-06 | 1971-06-06 |
 | [410.31](410.31%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%E2%80%A6%20%28HarmoS-Konkordat%29.md) | Gesetz über den Beitritt zur interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS-Konkordat | 2009-08-01 | 2009-08-01 |
