@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130101/de"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130501/de"
+version_date: "2013-05-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Januar 2013)
+vom 18. Dezember 1987 (Stand am 1. Mai 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1715,11 +1715,6 @@ Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des Haager Übe
 
 <sup>3</sup> Für Klagen aus Verantwortlichkeit infolge öffentlicher Ausgabe von Beteiligungspapieren und Anleihen sind ausserdem die schweizerischen Gerichte am Ausgabeort zuständig. Diese Zuständigkeit kann durch eine Gerichtsstandsvereinbarung nicht ausgeschlossen werden.
 
-<sup>4</sup> Für Stimmrechtssuspendierungsklagen nach dem Börsengesetz vom 24. März 1995[^art_151-1] sind die schweizerischen Gerichte am Sitz der Zielgesellschaft zuständig.[^art_151-2]
-
-[^art_151-1]: SR 954.1 
-[^art_151-2]: Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
-
 #### 2. Haftung für ausländische Gesellschaften
 
 ##### Art. 152 <a id="art-152"></a>
@@ -2628,8 +2623,10 @@ Geschehen in Den Haag am 5. Juli 2006 in englischer und französischer Sprache, 
 
 <sup>1994</sup> 1634 Ziff. I 8.1 2876, 1995 146 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999 2262 Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (SR 142.31). 
 
-Datum des Inkrafttretens: 1. Januar 198997
+<sup>58</sup> Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008 (AS 2010 1739; BBl 2006 7221). Aufgehoben durch Ziff. II 2 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873). 
 
-<sup>97</sup> BRB vom 27. Okt. 1988 
+Datum des Inkrafttretens: 1. Januar 198996
 
-<sup>104</sup> Die Änderungen können unter AS 1988 1776 konsultiert werden.
+<sup>96</sup> BRB vom 27. Okt. 1988 
+
+<sup>103</sup> Die Änderungen können unter AS 1988 1776 konsultiert werden.
