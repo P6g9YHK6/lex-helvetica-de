@@ -4,7 +4,7 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2013-01-01"
+version_date: "2013-05-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -535,7 +535,7 @@ b. die Mitglieder und die Präsidentin oder der Präsident des Gemeinderates und
 
 c. die Friedensrichterinnen und Friedensrichter.
 
-<sup>2</sup> Soweit vorhanden und nicht aus Mitgliedern des Gemeinderates bestehend werden die in § 40 Abs. 1 lit. b und c genannten Organe durch den Grossen Gemeinderat gewählt. Die Gemeindeordnung kann die Urnenwahl vorschreiben.
+<sup>2</sup> Soweit vorhanden und nicht aus Mitgliedern des Gemeinderates bestehend, werden die in § 40 Abs. 1 lit. b und c genannten Organe durch den Grossen Gemeinderat gewählt. Die Gemeindeordnung kann die Urnenwahl vorschreiben.
 
 <sup>3</sup> § 40 Abs. 2 ist auch in Gemeinden mit Grossem Gemeinderat anwendbar.
 
@@ -737,9 +737,9 @@ b. von eidgenössischen oder kantonalen Abstimmungen einerseits und Erneuerungsw
 
 a. ab endgültiger Verabschiedung einer Vorlage durch den Kantonsrat, wenn diese dem obligatorischen Referendum untersteht,
 
-b. ab Feststellung des Zustandekommens eines fakultativen Referendums,
+b. ab Feststellung des Zustandekommens eines fakultativen Referendums.
 
-c. ab Stellungnahme des Kantonsrates zu einem Volksreferendum mit Gegenvorschlag von Stimmberechtigten.
+c. . . .[^n31]
 
 <sup>2</sup> Die Fristvorgaben der §§ 132 und 137 sowie von Art. 37 Abs. 2 KV[^n5] bleiben vorbehalten.
 
@@ -823,7 +823,7 @@ d. das Ergebnis der Schlussabstimmung des Parlaments, eine allfällige Abstimmun
 
 <sup>2</sup> In Gemeinden ohne Grossen Gemeinderat werden neben den Angaben gemäss Abs. 1 lit. a und c die wesentlichen Vor- und Nachteile der Vorlage sowie die Anträge des Gemeinderates und der Rechnungsprüfungskommission in den Beleuchtenden Bericht aufgenommen.
 
-<sup>3</sup> Der Beleuchtende Bericht wird in der Regel von der Exekutive verfasst. Das Parlament kann dies seiner Geschäftsleitung übertragen oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1 lit. b oder mit der Stellungnahme zu einem Referendum mit Gegenvorschlag von Stimmberechtigten beauftragen.[^n21]
+<sup>3</sup> Der Beleuchtende Bericht wird in der Regel von der Exekutive verfasst. Das Parlament kann dies seiner Geschäftsleitung übertragen oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1 lit. b beauftragen.[^n30]
 
 <sup>4</sup> Ehrverletzende, offensichtlich wahrheitswidrige oder zu lange Äusserungen in der Stellungnahme gemäss Abs. 1 lit. c kann die wahlleitende Behörde ändern oder zurückweisen.
 
@@ -1702,9 +1702,9 @@ a. bei Initiativen in der Form des ausgearbeiteten Entwurfs: Zustimmung oder Abl
 
 ### Gegenstand, Urheberschaft, Fristen
 
-#### § 140.[^n21] <a id="art-140"></a>
+#### § 140.[^n30] <a id="art-140"></a>
 
-Gegenstand, Urheberschaft und Fristen des Referendums bestimmen sich nach Art. 32, 33 und 35 KV[^n5].
+Gegenstand, Urheberschaft und Fristen des Referendums bestimmen sich nach Art. 32 und 33 KV[^n5].
 
 ### Dringliche Inkraftsetzung
 
@@ -1712,13 +1712,13 @@ Gegenstand, Urheberschaft und Fristen des Referendums bestimmen sich nach Art. 3
 
 Unter den Voraussetzungen von Art. 37 Abs. 1 KV[^n5] kann der Kantonsrat ein Gesetz sofort oder auf ein späteres Datum in Kraft setzen.
 
-### Einfaches Volksreferendum[^n21]
+### Volksreferendum
 
 ### a. Unterschriften
 
-#### § 142.[^n21] <a id="art-142"></a>
+#### § 142. <a id="art-142"></a>
 
-<sup>1</sup> Die Unterschriftenlisten für ein einfaches Volksreferendum enthalten folgende Angaben:
+<sup>1</sup> Die Unterschriftenlisten für ein Volksreferendum enthalten folgende Angaben:[^n30]
 
 a. die Gemeinde, in der die unterzeichnenden Personen ihren politischen Wohnsitz haben,
 
@@ -1734,67 +1734,19 @@ c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftens
 
 ### b. Zustandekommen
 
-#### § 143.[^n21] <a id="art-143"></a>
+#### § 143.[^n30] <a id="art-143"></a>
 
-<sup>1</sup> Die Prüfung der Unterzeichnungen und das Zustandekommen eines einfachen Volksreferendums richten sich nach den entsprechenden Bestimmungen über die Volksinitiative.
+<sup>1</sup> Die Prüfung der Unterzeichnungen und das Zustandekommen eines Volksreferendums richten sich nach den entsprechenden Bestimmungen über die Volksinitiative.
 
 <sup>2</sup> Die Direktion stellt innert drei Monaten nach Einreichung der Unterschriftenlisten fest, ob das Referendum zustande gekommen ist. Der Entscheid wird veröffentlicht.
 
-<sup>3</sup> Das Zustandekommen eines einfachen Volksreferendums wird nicht geprüft, wenn gegen die betreffende Vorlage ein Kantonsratsreferendum, ein Gemeindereferendum oder ein Referendum mit Gegenvorschlag von Stimmberechtigten zustande gekommen ist.
+<sup>3</sup> Das Zustandekommen eines Volksreferendums wird nicht geprüft, wenn gegen die betreffende Vorlage ein Kantonsratsreferendum oder ein Gemeindereferendum zustande gekommen ist.
 
-#### Referendum mit Gegenvorschlag
-
-### a. Allgemeines
-
-#### § 143 a.[^n20] <a id="art-143a"></a>
-
-<sup>1</sup> Das Referendum mit Gegenvorschlag von Stimmberechtigten gemäss Art. 35 KV[^n5] kann gegen Vorlagen des Kantonsrates ergriffen werden, die dem fakultativen Referendum unterstehen. Es ist ausgeschlossen bei Gegenvorschlägen des Kantonsrates zu Volksinitiativen, wenn diese nur bedingt zurückgezogen worden sind.
-
-<sup>2</sup> Die Bestimmungen über das einfache Volksreferendum gelten auch für das Referendum mit Gegenvorschlag, soweit nichts Abweichendes geregelt ist.
-
-<sup>3</sup> Für die rechtsetzungstechnische Bereinigung des Gegenvorschlags gilt § 129 sinngemäss.
-
-### b. Listen
-
-#### § 143 b.[^n20] <a id="art-143b"></a>
-
-<sup>1</sup> Die Unterschriftenlisten enthalten die Angaben gemäss § 142 Abs. 1, ferner
-
-a. einen Titel,
-
-b. den Wortlaut der anders zu fassenden Bestimmungen sowie die Bezeichnung der Bestimmungen der Vorlage des Kantonsrates, die unverändert bleiben oder aufgehoben werden sollen,
-
-c. eine kurze Begründung.
-
-<sup>2</sup> Spätestens zu Beginn der Unterschriftensammlung reicht das Referendumskomitee der Direktion eine Unterschriftenliste ein.
-
-<sup>3</sup> Das Referendumskomitee kann der Direktion die Unterschriftenliste zur Vorprüfung im Sinne von § 124 einreichen. Das Ergebnis der Vorprüfung bindet später entscheidende Instanzen nicht.
-
-### c. Zustandekommen und Gültigkeit
-
-#### § 143 c.[^n20] <a id="art-143c"></a>
-
-<sup>1</sup> Eine stimmberechtigte Person kann verschiedene Referenden mit Gegenvorschlag wie auch ein einfaches Referendum unterzeichnen.
-
-<sup>2</sup> Die Unterschriftenzahlen der einzelnen Referenden werden nicht zusammengezählt.
-
-<sup>3</sup> Für die Gültigkeit eines Referendums mit Gegenvorschlag gelten im Übrigen die Bestimmungen über Volksinitiativen sinngemäss.
-
-### d. Stellungnahme
-
-#### § 143 d.[^n20] <a id="art-143d"></a>
-
-<sup>1</sup> Der Regierungsrat erstattet dem Kantonsrat innert vier Monaten nach Einreichung des Referendums mit Gegenvorschlag Bericht und Antrag über dessen Gültigkeit und Inhalt.
-
-<sup>2</sup> Der Kantonsrat entscheidet innert weiteren drei Monaten über die Gültigkeit des Referendums und beschliesst eine Abstimmungsempfehlung zuhanden der Stimmberechtigten.
-
-<sup>3</sup> Hält er den Gegenvorschlag für vollständig ungültig, gilt das Begehren als einfaches Volksreferendum.
-
-<sup>4</sup> Der Kantonsrat kann auf die von ihm verabschiedete Vorlage nicht zurückkommen.
+§§ 143 a–143 d.[^n31]
 
 #### Gemeindereferendum
 
-##### § 143 e.[^n20] <a id="art-143e"></a>
+##### § 143 a.[^n20][^n32] <a id="art-143a"></a>
 
 Die Direktion stellt innert einem Monat nach Einreichung eines Gemeindereferendums fest, ob es zustande gekommen ist, und veröffentlicht den Entscheid.
 
@@ -1914,6 +1866,10 @@ g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .[^n13]
 
 Üben Personen am Datum des Inkrafttretens dieser Gesetzesänderung Ämter aus, die aufgrund dieser Gesetzesänderung unvereinbar sind, so dürfen sie diese weiterhin bekleiden, längstens bis zum Ablauf der ordentlichen Amtsdauer eines der beiden Ämter.
 
+### Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 133)
+
+Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
+
 [^n1]: OS 58, 289.
 [^n2]: In Kraft seit 1. Januar 2005 (OS 59, 194). Vom Bund genehmigt am 5. Dezember 2003.
 [^n3]: ABl 2002, 1507.
@@ -1922,12 +1878,19 @@ g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .[^n13]
 [^n6]: LS 131.1.
 [^n7]: LS 175.2.
 [^n8]: LS 182.1.
+
 [^n9]: SR 101.
+
 [^n10]: SR 161.1.
+
 [^n11]: SR 161.5.
+
 [^n12]: SR 311.0.
+
 [^n13]: Text siehe OS 58, 289.
+
 [^n14]: Eingefügt durch G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
+
 [^n15]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
 
 [^n16]: Fassung gemäss G vom 25. Oktober 2004 (OS 60, 68). In Kraft seit 1. April 2005 (OS 60, 70).
@@ -1957,3 +1920,9 @@ g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .[^n13]
 [^n28]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 
 [^n29]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+
+[^n30]: Fassung gemäss G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In Kraft seit 1. Mai 2013.
+
+[^n31]: Aufgehoben durch G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In Kraft seit 1. Mai 2013.
+
+[^n32]: Nummerierung gemäss G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In Kraft seit 1. Mai 2013.
