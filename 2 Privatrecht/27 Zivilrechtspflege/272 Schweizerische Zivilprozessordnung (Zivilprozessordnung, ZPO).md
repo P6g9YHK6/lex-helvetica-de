@@ -3,8 +3,8 @@ sr: "272"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20130101/de"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20130501/de"
+version_date: "2013-05-01"
 type: "Bundesgesetz"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. Januar 2013)
+vom 19. Dezember 2008 (Stand am 1. Mai 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -330,11 +330,9 @@ Für die Beurteilung adhäsionsweise geltend gemachter Zivilansprüche bleibt di
 
 Für Klagen aus gesellschaftsrechtlicher Verantwortlichkeit ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Sitz der Gesellschaft zuständig.
 
-###### Art. 41 Stimmrechtssuspendierungsklagen <a id="art-41"></a>
+###### Art. 41[^art_41-1] <a id="art-41"></a>
 
-Für Stimmrechtssuspendierungsklagen nach dem Börsengesetz vom 24. März 1995[^art_41-1] ist das Gericht am Sitz der Zielgesellschaft zuständig.
-
-[^art_41-1]: SR 954.1 
+[^art_41-1]: Aufgehoben durch Ziff. II 1 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6875). 
 
 ###### Art. 42 Fusionen, Spaltungen, Umwandlungen und Vermögensübertragungen <a id="art-42"></a>
 
@@ -1296,14 +1294,16 @@ Ist eine juristische Person Partei, so werden ihre Organe im Beweisverfahren wie
 <sup>1</sup> Die Parteien und Dritte sind zur Mitwirkung bei der Beweiserhebung verpflichtet. Insbesondere haben sie:
 
 - a. als Partei, als Zeugin oder als Zeuge wahrheitsgemäss auszusagen;
-- b. Urkunden herauszugeben; ausgenommen ist die anwaltliche Korrespondenz, soweit sie die berufsmässige Vertretung einer Partei oder einer Drittperson betrifft;
+- b.[^art_160-1] Urkunden herauszugeben; ausgenommen sind Unterlagen aus dem Verkehr einer Partei oder einer Drittperson mit einer Anwältin oder einem Anwalt, die oder der zur berufsmässigen Vertretung berechtigt ist, oder mit einer Patentanwältin oder einem Patentanwalt im Sinne von Artikel 2 des Patentanwaltsgesetzes vom 20. März 2009[^art_160-2];
 - c. einen Augenschein an Person oder Eigentum durch Sachverständige zu dulden.
 
-<sup>2</sup> Über die Mitwirkungspflicht einer minderjährigen Person entscheidet das Gericht nach seinem Ermessen.[^art_160-1] Es berücksichtigt dabei das Kindeswohl.
+<sup>2</sup> Über die Mitwirkungspflicht einer minderjährigen Person entscheidet das Gericht nach seinem Ermessen.[^art_160-3] Es berücksichtigt dabei das Kindeswohl.
 
 <sup>3</sup> Dritte, die zur Mitwirkung verpflichtet sind, haben Anspruch auf eine angemessene Entschädigung.
 
-[^art_160-1]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_160-1]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181). 
+[^art_160-2]: SR 935.62 
+[^art_160-3]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
 
 ###### Art. 161 Aufklärung <a id="art-161"></a>
 
@@ -1339,7 +1339,8 @@ Verweigert eine Partei die Mitwirkung unberechtigterweise, so berücksichtigt di
 <sup>1</sup> Jede Mitwirkung können verweigern:
 
 - a. wer mit einer Partei verheiratet ist oder war oder eine faktische Lebensgemeinschaft führt;
-- b. wer mit einer Partei gemeinsame Kinder hat; c. wer mit einer Partei in gerader Linie oder in der Seitenlinie bis und mit dem dritten Grad verwandt oder verschwägert ist;
+- b. wer mit einer Partei gemeinsame Kinder hat;
+- c. wer mit einer Partei in gerader Linie oder in der Seitenlinie bis und mit dem dritten Grad verwandt oder verschwägert ist;
 - d. die Pflegeeltern, die Pflegekinder und die Pflegegeschwister einer Partei;
 - e.[^art_165-1] die für eine Partei zur Vormundschaft oder zur Beistandschaft eingesetzte Person.
 
@@ -1446,9 +1447,14 @@ Das Gericht kann einer sachverständigen Zeugin oder einem sachverständigen Zeu
 
 ###### Art. 176 Protokoll <a id="art-176"></a>
 
-<sup>1</sup> Die Aussagen werden in ihrem wesentlichen Inhalt zu Protokoll genommen und von der Zeugin oder dem Zeugen unterzeichnet. Zu Protokoll genommen werden auch abgelehnte Ergänzungsfragen der Parteien, wenn dies eine Partei verlangt.
+<sup>1</sup> Die Aussagen werden in ihrem wesentlichen Inhalt zu Protokoll genommen, der Zeugin oder dem Zeugen vorgelesen oder zum Lesen vorgelegt und von der Zeugin oder dem Zeugen unterzeichnet. Zu Protokoll genommen werden auch abgelehnte Ergänzungsfragen der Parteien, wenn dies eine Partei verlangt.[^art_176-1]
 
 <sup>2</sup> Die Aussagen können zusätzlich auf Tonband, auf Video oder mit anderen geeigneten technischen Hilfsmitteln aufgezeichnet werden.
+
+<sup>3</sup> Werden die Aussagen während einer Verhandlung mit technischen Hilfsmitteln nach Absatz 2 aufgezeichnet, so kann das Gericht oder das einvernehmende Gerichtsmitglied darauf verzichten, der Zeugin oder dem Zeugen das Protokoll vorzulesen oder zum Lesen vorzulegen und von der Zeugin oder dem Zeugen unterzeichnen zu lassen. Die Aufzeichnungen werden zu den Akten genommen und zusammen mit dem Protokoll aufbewahrt.[^art_176-2]
+
+[^art_176-1]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^art_176-2]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719). 
 
 ##### 3. Abschnitt: Urkunde
 
@@ -1614,14 +1620,14 @@ Das Schlichtungsverfahren entfällt:
 - b. bei Klagen über den Personenstand;
 - c. im Scheidungsverfahren;
 - d. im Verfahren zur Auflösung der eingetragenen Partnerschaft;
-- e. bei folgenden Klagen aus dem SchKG[^art_198-1]: 1. Aberkennungsklage (Art. 83 Abs. 2 SchKG),
-- 2. Feststellungsklage (Art. 85a SchKG),
+- e. bei folgenden Klagen aus dem SchKG[^art_198-1]: 1. Aberkennungsklage (Art. 83 Abs. 2 SchKG), 2. Feststellungsklage (Art. 85a SchKG),
 - 3. Widerspruchsklage (Art. 106–109 SchKG),
 - 4. Anschlussklage (Art. 111 SchKG),
 - 5. Aussonderungs- und Admassierungsklage (Art. 242 SchKG),
 - 6. Kollokationsklage (Art. 148 und 250 SchKG),
 - 7. Klage auf Feststellung neuen Vermögens (Art. 265a SchKG),
-- 8. Klage auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG); f. bei Streitigkeiten, für die nach den Artikeln 5 und 6 dieses Gesetzes eine einzige kantonale Instanz zuständig ist;
+- 8. Klage auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG);
+- f. bei Streitigkeiten, für die nach den Artikeln 5 und 6 dieses Gesetzes eine einzige kantonale Instanz zuständig ist;
 - g. bei der Hauptintervention, der Widerklage und der Streitverkündungsklage;
 - h. wenn das Gericht Frist für eine Klage gesetzt hat.
 
@@ -1684,8 +1690,7 @@ Das Schlichtungsverfahren entfällt:
 <sup>3</sup> Nicht persönlich erscheinen muss und sich vertreten lassen kann, wer:
 
 - a. ausserkantonalen oder ausländischen Wohnsitz hat;
-- b. wegen Krankheit, Alter oder anderen wichtigen Gründen verhindert ist;
-- c. in Streitigkeiten nach Artikel 243 als Arbeitgeber beziehungsweise als Versicherer eine angestellte Person oder als Vermieter die Liegenschaftsverwaltung delegiert, sofern diese zum Abschluss eines Vergleichs schriftlich ermächtigt sind.
+- b. wegen Krankheit, Alter oder anderen wichtigen Gründen verhindert ist; c. in Streitigkeiten nach Artikel 243 als Arbeitgeber beziehungsweise als Versicherer eine angestellte Person oder als Vermieter die Liegenschaftsverwaltung delegiert, sofern diese zum Abschluss eines Vergleichs schriftlich ermächtigt sind.
 
 <sup>4</sup> Die Gegenpartei ist über die Vertretung vorgängig zu orientieren.
 
@@ -1844,7 +1849,8 @@ Das ordentliche Verfahren wird mit Einreichung der Klage eingeleitet.
 
 <sup>2</sup> Mit der Klage sind folgende Beilagen einzureichen:
 
-- a. eine Vollmacht bei Vertretung; b. gegebenenfalls die Klagebewilligung oder die Erklärung, dass auf das Schlichtungsverfahren verzichtet werde;
+- a. eine Vollmacht bei Vertretung;
+- b. gegebenenfalls die Klagebewilligung oder die Erklärung, dass auf das Schlichtungsverfahren verzichtet werde;
 - c. die verfügbaren Urkunden, welche als Beweismittel dienen sollen;
 - d. ein Verzeichnis der Beweismittel.
 
@@ -3075,7 +3081,7 @@ Nicht direkt vollstreckbar sind Urkunden über Leistungen:
 
 Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG[^art_349-1].
 
-[^art_349-1]: SR 281.1 
+[^art_349-1]: SR 281.1
 
 ##### Art. 350 Urkunde über eine andere Leistung <a id="art-350"></a>
 
@@ -3103,7 +3109,7 @@ Die gerichtliche Beurteilung der geschuldeten Leistung bleibt in jedem Fall vorb
 
 <sup>2</sup> Die Parteien können die Geltung dieses Teils durch eine ausdrückliche Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft ausschliessen und die Anwendung der Bestimmungen des zwölften Kapitels des IPRG vereinbaren. Die Erklärung bedarf der Form gemäss Artikel 358.
 
-[^art_353-1]: SR 291 
+[^art_353-1]: SR 291
 
 #### Art. 354 Schiedsfähigkeit <a id="art-354"></a>
 
@@ -3412,7 +3418,7 @@ Mit der Eröffnung hat der Schiedsspruch die Wirkung eines rechtskräftigen und 
 
 <sup>2</sup> Für das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_389-1], soweit dieses Kapitel nichts anderes bestimmt.
 
-[^art_389-1]: SR 173.110 
+[^art_389-1]: SR 173.110
 
 ##### Art. 390 Beschwerde an das kantonale Gericht <a id="art-390"></a>
 
@@ -3472,7 +3478,7 @@ Die Rechtsmittelinstanz kann den Schiedsspruch nach Anhörung der Parteien an da
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
-[^art_396-1]: SR 0.101 
+[^art_396-1]: SR 0.101
 
 ##### Art. 397 Fristen <a id="art-397"></a>
 
@@ -3520,23 +3526,27 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz wird in Anha
 
 ### 3. Titel: Übergangsbestimmungen
 
-#### Art. 404 Weitergelten des bisherigen Rechts <a id="art-404"></a>
+#### 1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008[^1_kapitel_übergangsbestimmungen_vom_19_d-1]
+
+[^1_kapitel_übergangsbestimmungen_vom_19_d-1]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719). 
+
+##### Art. 404 Weitergelten des bisherigen Rechts <a id="art-404"></a>
 
 <sup>1</sup> Für Verfahren, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, gilt das bisherige Verfahrensrecht bis zum Abschluss vor der betroffenen Instanz.
 
 <sup>2</sup> Die örtliche Zuständigkeit bestimmt sich nach dem neuen Recht. Eine bestehende Zuständigkeit nach dem alten Recht bleibt erhalten.
 
-#### Art. 405 Rechtsmittel <a id="art-405"></a>
+##### Art. 405 Rechtsmittel <a id="art-405"></a>
 
 <sup>1</sup> Für die Rechtsmittel gilt das Recht, das bei der Eröffnung des Entscheides in Kraft ist.
 
 <sup>2</sup> Für die Revision von Entscheiden, die unter dem bisherigen Recht eröffnet worden sind, gilt das neue Recht.
 
-#### Art. 406 Gerichtsstandsvereinbarung <a id="art-406"></a>
+##### Art. 406 Gerichtsstandsvereinbarung <a id="art-406"></a>
 
 Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach dem Recht, das zur Zeit ihres Abschlusses gegolten hat.
 
-#### Art. 407 Schiedsgerichtsbarkeit <a id="art-407"></a>
+##### Art. 407 Schiedsgerichtsbarkeit <a id="art-407"></a>
 
 <sup>1</sup> Die Gültigkeit von Schiedsvereinbarungen, die vor Inkrafttreten dieses Gesetzes geschlossen wurden, beurteilt sich nach dem für sie günstigeren Recht.
 
@@ -3545,6 +3555,16 @@ Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach dem Recht, d
 <sup>3</sup> Für die Rechtsmittel gilt das Recht, das bei der Eröffnung des Schiedsspruches in Kraft ist.
 
 <sup>4</sup> Für Verfahren vor den nach Artikel 356 zuständigen staatlichen Gerichten, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, gilt das bisherige Recht.
+
+#### 2. Kapitel:[^2_kapitel_105-1]
+
+[^2_kapitel_105-1]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719). 
+
+##### Übergangsbestimmung zur Änderung vom 28. September 2012
+
+###### Art. 407a <a id="art-407a"></a>
+
+In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses Gesetzes rechtshängig sind, gilt für Verfahrenshandlungen ab dem Zeitpunkt des Inkrafttretens das neue Recht.
 
 ### 4. Titel: Referendum und Inkrafttreten
 
@@ -3708,7 +3728,7 @@ Adhäsionsklage ................................................................
 
 Gesellschaftsrecht ........................................................................ Art. 40
 
-Stimmrechtssuspendierungsklagen .............................................. Art. 41
+Aufgehoben .................................................................................. Art. 41
 
 Fusionen, Spaltungen, Umwandlungen und Vermögensübertragungen .............................................................................. Art. 42
 
@@ -4648,6 +4668,10 @@ Koordinationsbestimmungen ..................................................... 
 
 ### 3. Titel: Übergangsbestimmungen
 
+#### 1. Kapitel: Übergangsbestimmungen vom
+
+##### 19. Dezember 2008
+
 Weitergelten des bisherigen Rechts ............................................ Art. 404
 
 Rechtsmittel ................................................................................ Art. 405
@@ -4656,14 +4680,20 @@ Gerichtsstandsvereinbarung .....................................................
 
 Schiedsgerichtsbarkeit ................................................................ Art. 407
 
+#### 2. Kapitel: Übergangsbestimmung zur Änderung vom
+
+##### 28. September 2012
+
+.................................................................................................. Art. 407a
+
 ### 4. Titel: Referendum und Inkrafttreten
 
 .................................................................................................... Art. 408
 
-Datum des Inkrafttreten: 1. Januar 2011100
+Datum des Inkrafttreten: 1. Januar 2011106
 
-<sup>100</sup> BRB vom 31. März 2010
+<sup>106</sup> BRB vom 31. März 2010
 
-<sup>102</sup> Die Änderungen können unter AS 2010 1739 konsultiert werden.
+<sup>108</sup> Die Änderungen können unter AS 2010 1739 konsultiert werden.
 
-<sup>107</sup> Die Änderungen können unter AS 2010 1739 konsultiert werden.
+<sup>113</sup> Die Änderungen können unter AS 2010 1739 konsultiert werden.
