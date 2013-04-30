@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VI E/212/2](VI%20E-212-2%20Verordnung%20%C3%BCber%20die%20Jagdausbildung%20%28Jagdausbildungsverordnung%29.md) | Verordnung über die Jagdausbildung | Jagdausbildungsverordnung | 2006-05-07 | 2013-05-01 ([GL 2013 12](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/39/pdf_file)) |
-| [VI E/212/3](VI%20E-212-3%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20Jagdhunden%20%28Jagdhundeverordnung%29.md) | Verordnung über die Verwendung von Jagdhunden | Jagdhundeverordnung | 2006-05-07 | 2009-01-01 |
+| [VI E/212/3](VI%20E-212-3%20Verordnung%20%C3%BCber%20die%20Jagdhunde%20%28Jagdhundeverordnung%29.md) | Verordnung über die Jagdhunde | Jagdhundeverordnung | 2006-05-07 | 2013-05-01 ([GL 2013 13](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/45/pdf_file)) |
