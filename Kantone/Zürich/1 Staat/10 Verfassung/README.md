@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [101](101%20Verfassung%20des%20Kantons%20Z%C3%BCrich.md) | Verfassung des Kantons Zürich |  | 2006-01-01 | 2011-01-01 |
+| [101](101%20Verfassung%20des%20Kantons%20Z%C3%BCrich.md) | Verfassung des Kantons Zürich |  | 2006-01-01 | 2013-05-01 |
