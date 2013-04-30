@@ -4,142 +4,108 @@ nr: "VI E/212/3"
 title: "Verordnung über die Jagdhunde"
 short: "Jagdhundeverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.212.3"
-version_date: "2009-01-01"
+version_date: "2013-05-01"
 type: "Verordnung"
 adopted: "2013-04-02"
 in_force_since: "2006-05-07"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung über die Jagdhunde
 
-# VI E/212/3
+(Jagdhundeverordnung)
 
-2003
-
-## Verordnung über die Verwendung von Jagdhunden
-
-(Vom 17. Juni 2003)
+Vom 02.04.2013 (Stand 01.05.2013)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 7 des Kantonalen Jagdgesetzes vom 6. Mai 1979[^verordnung_über_die_verwendung_von_jagdh-1] und Artikel 30 Absatz 3 der Kantonalen Jagdverordnung[^verordnung_über_die_verwendung_von_jagdh-2],
+gestützt auf Artikel 7 des Kantonalen Jagdgesetzes vom 6. Mai 1979 und Artikel 30 Absatz 3 der Kantonalen Jagdverordnung vom 27. Juni 1990 sowie auf Artikel 2 Absatz 2bis Buchstabe b der eidgenössischen Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel,
 
 beschliesst:
 
-[^verordnung_über_die_verwendung_von_jagdh-1]: GS VI E/211/1
-[^verordnung_über_die_verwendung_von_jagdh-2]: GS VI E/211/2 1.7. 2009–34
+## Art. 1 Zweck <a id="art-1"></a>
 
-### Art. 1* <a id="art-1"></a>
+<sup>1</sup> Diese Verordnung regelt das Jagdhundewesen und den Vollzug der Bundesbestimmungen in diesem Bereich.
 
-Funktionsbezeichnung
+## Art. 2 Organisation <a id="art-2"></a>
 
-Die in dieser Verordnung aufgeführten Funktionen gelten stets für beide Geschlechter.
+<sup>1</sup> Das zuständige Departement wählt eine Jagdhundekommission mit mindestens sieben Mitgliedern, wovon mindestens ein Vertreter der Wildhut. Die Jagdhundekommission legt die interne Organisation selber fest.
 
-### Art. 2 <a id="art-2"></a>
+<sup>2</sup> Die Jagdhundekommission hat folgende Aufgaben:
 
-Jagdhunderassen
+- a. Beratung der Abteilung Jagd und Fischerei in Fragen betreffend Jagdhunde;
+- b. Sicherstellung der Ausbildung und Weiterbildung der Schweisshundeführer;
+- c. Erlass von Prüfungsvorschriften für jagdliche Prüfungen für Jagdhunde;
+- d. Organisation und Durchführung von Prüfungen für Jagdhunde;
+- e. Organisation und Sicherstellung des Pikettdienstes für die Nachsuche während der ordentlichen Jagd in Zusammenarbeit mit der Abteilung Jagd und Fischerei;
+- f. Organisation und Durchführung weiterer Aktivitäten im Zusammenhang mit dem Jagdhundewesen.
 
-Als Jagdhunde gelten alle in der Schweiz durch die entsprechenden Fachverbände anerkannten Jagdhunderassen sowie Mischlinge innerhalb dieser Rassen.
+## Art. 3 Finanzierung <a id="art-3"></a>
 
-### Art. 3 <a id="art-3"></a>
+<sup>1</sup> Für die Jagdhundekommission und das Nachsuchewesen wird ein jährlicher Zuschlag von maximal 10 Prozent der einfachen Grundtaxe des Jahrespatentes erhoben.
 
-Grundsätze des Gebrauchs der Jagdhunde
+<sup>2</sup> Die Jagdhundekommission legt der Abteilung Jagd und Fischerei die Jahresrechnung zur Genehmigung vor.
 
-<sup>1</sup> Zur lauten Jagd dürfen alle spur- und fährtenlauten Lauf-, Stöber- und Erdhunde sowie Mischlinge innerhalb dieser Rassen verwendet werden.
+## Art. 4 Jagdhunde <a id="art-4"></a>
 
-<sup>2</sup> Für die Zulassung von Jagdhunden zur Nachsuche gilt Artikel 7.
+<sup>1</sup> Als Jagdhunde gelten alle in der Schweiz durch die entsprechenden Fachverbände (Fédération Cynologique Internationale FCI, Arbeitsgemeinschaft für das Jagdhundewesen AGJ) anerkannten Jagdhunderassen sowie Mischlinge innerhalb dieser Rassen.
 
-<sup>3</sup> Vorstehhunde und Apportierhunde (Retriever) sind als Jagdgebrauchshunde zugelassen, sofern sie erfolgreich eine Gebrauchshundeprüfung bestanden haben.
+<sup>2</sup> Für die laute Jagd dürfen alle spur- und fährtenlauten Lauf-, Stöber- und Erdhunde sowie Mischlinge innerhalb dieser Rassen verwendet werden. Hunde anderer Jagdhunderassen müssen hierfür eine entsprechende Gebrauchshundeprüfung oder Verbandsstöberprüfung bestanden und dabei auch den Spur- und Fährtenlaut nachgewiesen haben.
 
-<sup>4</sup> Die Jagd- und Fischereiverwaltung kann die Verwendung von ungeeigneten Jagdhunden im Einzelfall verbieten. In Zweifelsfällen kann sie von Amtes wegen oder auf Gesuch des Halters hin eine Eignungsprüfung anordnen.
+<sup>3</sup> Hunde, die für Nachsuchen, das Vorstehen, das Apportieren, die Baujagd oder bei Spezialjagden auf Wildschweine eingesetzt werden, müssen entsprechende Prüfungen gemäss den Vorgaben der Technischen Kommission für das Jagdhundewesen (TKJ), der AGJ oder der entsprechenden Rasseclubs abgelegt haben. Über die Anerkennung anderer Prüfungen, z.B. Naturleistungszeichen, entscheidet die Abteilung Jagd und Fischerei.
 
-### Art. 4 <a id="art-4"></a>
+<sup>4</sup> Andere Hunderassen als in Absatz 1 aufgeführt, dürfen nicht auf der Jagd mitgeführt oder für jagdliche Handlungen eingesetzt werden.
 
-Organisierte Übungen und Prüfungen
+<sup>5</sup> Die Abteilung Jagd und Fischerei kann einzelne Jagdhunde bei deren missbräuchlicher Verwendung oder einzelne ungeeignete Jagdhunde verbieten. In Zweifelsfällen kann sie von Amtes wegen oder auf Gesuch des Halters hin eine Eignungsprüfung anordnen.
 
-Organisierte Übungen und Prüfungen für Jagdhunde, welche der allgemeinen Ausbildung der Jagdhunde dienen, bedürfen einer Bewilligung der Jagd- und Fischereiverwaltung.
+## Art. 5 Ausbildung und Übungen <a id="art-5"></a>
 
-## VI E/212/3
+<sup>1</sup> Hunde, die jünger als 15 Monate sind, dürfen zu Ausbildungszwecken zum Apportieren oder Nachsuchen von beschossenem und verletztem Wild eingesetzt werden, vorausgesetzt, dass ein anderer ausgebildeter und entsprechend geprüfter Hund vor Ort ist.
 
-### Art. 5* <a id="art-5"></a>
+<sup>2</sup> Die Ausbildung an lebenden Tieren muss im Rahmen der Tierschutzgesetzgebung des Bundes und des Kantons erfolgen. Jede Übung an lebenden Tieren muss von der Abteilung Jagd und Fischerei bewilligt und dem Kantonstierarzt gemeldet werden.
 
-Schweissprüfung
+<sup>3</sup> Organisierte Übungen für Jagdhunde, welche der allgemeinen Ausbildung der Jagdhunde dienen, bedürfen einer Bewilligung der Abteilung Jagd und Fischerei.
 
-<sup>1</sup> Zur Schweissprüfung auf der künstlichen Fährte sind alle zur Jagd erlaubten Hunde zugelassen.
+## Art. 6 Prüfungen <a id="art-6"></a>
 
-<sup>2</sup> Zulassung: Zur Schweissprüfung werden nur Hunde mit einem Mindest - alter von zwölf Monaten zugelassen.
+<sup>1</sup> Es werden Gehorsamsprüfungen und Schweissprüfungen durchgeführt. Die Durchführung der Schweissprüfungen auf der 500-Meter- und der 1000-Meter-Fährte erfolgen auf der Basis der Vorschriften der TKJ.
 
-<sup>3</sup> Die Schweissprüfung für die Nachsuche gilt als bestanden, wenn der Hund eine 500 Meter lange Übernachtfährte gemäss den Richtlinien der Schweizerischen Kynologischen Gesellschaft erfolgreich ausgearbeitet hat. Die bestandene Schweissprüfung ist vier Jahre lang gültig.
+<sup>2</sup> Es können weitere jagdliche Prüfungen für Jagdhunde auf der Basis der Vorschriften der TKJ oder der Rasseclubs durchgeführt werden.
 
-<sup>4</sup> Die Zulasssung zum Pikettdienst für mindestens vierjährige Hunde erfordert eine bestandene Prüfung auf der 1000-Meter-Fährte mit mindestens 20 Stunden Stehzeit gemäss den Richtlinien der Schweizerischen Kynolo - gischen Gesellschaft. Der Ausweis über diese Schweissprüfung ist auf Lebzeit des Hundes gültig.
+<sup>3</sup> Die Durchführung von Prüfungen für Jagdhunde bedarf einer Bewilligung der Abteilung Jagd und Fischerei. Prüfungen an lebenden Tieren müssen zusätzlich dem Kantonstierarzt gemeldet werden.
 
-<sup>5</sup> Eine Kopie des Prüfungsausweises ist beim Lösen des Jagdpatentes der Jagd- und Fischereiverwaltung einzureichen.
+## Art. 7 Nachsuchen und Pikettdienst <a id="art-7"></a>
 
-### Art. 6* <a id="art-6"></a>
+<sup>1</sup> Nachsuchen auf verletztes Wild während der ordentlichen Jagd werden grundsätzlich im Rahmen des Pikettdienstes durchgeführt.
 
-Gehorsamsprüfung
+<sup>2</sup> Für die Zulassung zum Pikettdienst für Nachsuchen muss das Gespann mindestens eine bestandene Schweissprüfung nach dieser Verordnung vorweisen. Für vierjährige oder ältere Hunde muss das Gespann eine bestandene Schweissprüfung auf der 1000-Meter-Fährte vorweisen.
 
-<sup>1</sup> Appell: Der frei umherlaufende Hund soll auf Zuruf oder Pfiff zu seinem Führer eilen und sich möglichst unaufgefordert setzen und an die Halsung nehmen lassen.
+<sup>3</sup> Die Jagdhundekommission kann mit Genehmigung der Abteilung Jagd und Fischerei weitere Bestimmungen über die Zulassung zum Pikettdienst erlassen.
 
-<sup>2</sup> Leinenführigkeit: Der Hund hat seinem Führer ohne wiederholte Einweisung frei oder an der Führerleine, ohne am Riemen zu zerren, an der linken Seite bei Fuss zu folgen. Dieser Prüfungsteil ist in verschiedenen Tempi und mit Anhalten auch in Stangenhölzern vorzunehmen, die der Führer mehrmals hart seitlich links oder rechts zu passieren hat. Dabei darf sich der Hund weder am Riemen verfangen noch den Führer behindern.
+<sup>4</sup> Nichtjagdberechtigte können sich für den Pikettdienst bei der Abteilung Jagd und Fischerei anmelden, sofern sie mindestens über eine bestandene praktische Jägerprüfung (Schiessprüfung) sowie über eine gültige Jagdhaftpflichtversicherung verfügen. Sie sind dann berechtigt, für Nachsuchen eine Jagdwaffe gemäss den kantonalen jagdrechtlichen Bestimmungen zu führen.
 
-<sup>3</sup> Ablegen: Die Dauer des Ablegens beträgt 15 Minuten. Der Hund darf frei oder am Riemen, mit oder ohne jagdlichen Gegenstand, abgelegt werden. Dabei darf sich der Hund setzen, aber weder unruhig oder laut werden noch sich gar abzuschneiden versuchen. Bei Schussabgabe muss sich der Hund ebenfalls still verhalten und so lange ruhig am Platz verbleiben bis ihn der Führer abholt. Bei gleichzeitiger Prüfung mehrerer Hunde ist darauf zu achten, dass sich die abgelegten Hunde nach Möglichkeit nicht sehen können.
+<sup>5</sup> Über jede Nachsuche ist, unabhängig vom Ergebnis, gemäss den Vorgaben der Abteilung Jagd und Fischerei ein Protokoll durch den Hundeführer zu erstellen.
 
-<sup>4</sup> Beurteilung: Die prüfenden Richter führen das Ergebnis in einem Prüfungsbericht auf. Die Gehorsamsprüfung gilt als bestanden, wenn die vorstehenden Anforderungen gemäss Prüfungsprogramm erfüllt worden sind. Das Nichtbestehen einer Prüfung wird dem Hundeführer sofort mündlich eröffnet und begründet.
+<sup>6</sup> Hundeführer, die ihren Verpflichtungen nicht nachkommen oder ihre Funktion missbrauchen, können von der Abteilung Jagd und Fischerei vom Pikettdienst ausgeschlossen werden.
 
-## VI E/212/3
+## Art. 8 Führen von Hunden auf der Jagd <a id="art-8"></a>
 
-<sup>5</sup> Ausweis: Jedem Führer wird über die Gehorsamsprüfung ein Prüfungsausweis abgegeben oder in der Ahnentafel eine entsprechende Eintragung gemacht.
+<sup>1</sup> Jagdhunde, die älter als 15 Monate sind, dürfen während der Hochwildjagd, der Steinwildjagd und der Herbstjagd nur mitgeführt werden, wenn sie eine Gehorsamsprüfung nach dieser Verordnung oder eine vergleichbare Prüfung bestanden haben. Jüngere Hunde dürfen auch ohne eine solche Prüfung mitgeführt werden.
 
-### Art. 7 <a id="art-7"></a>
+<sup>2</sup> Hundeführer müssen jederzeit die Nachweise über bestandene Prüfungen und das Alter des Hundes vorzeigen können.
 
-Nachsuchen
+<sup>3</sup> Während der Jagdzeit sind alle Jagdhunde immer an der Führerleine zu führen. Dies gilt auch für Hunde, die von Drittpersonen zur Jagdbeihilfe gemäss Artikel 24 der Verordnung zum kantonalen Jagdgesetz geführt werden. Ausgenommen sind Hunde auf der lauten Jagd (inkl. Stöbern und Vorstehen), der Baujagd, der Wasservogeljagd (Apportieren) und Hunde auf der Nachsuche.
 
-<sup>1</sup> Zur Nachsuche dürfen nur gemäss den Artikeln 5 und 6 geprüfte Jagdhunde eingesetzt werden.
+## Art. 9 Übergangsbestimmungen <a id="art-9"></a>
 
-<sup>2</sup> Für Jagdhunde bis zu zwölf Monaten und bei Jagdhunden ab dem zehnten Lebensjahr, die bereits mindestens drei Schweissprüfungen erfolgreich absolviert haben, kann die Jagd- und Fischereiverwaltung die Bewilligung zum Mitführen erteilen und sie vom Pikettdienst befreien.
+<sup>1</sup> Hunde, die für die Baujagd oder bei Spezialjagden auf Wildschweine eingesetzt werden, müssen nur dann eine entsprechende Prüfung vorweisen, wenn sie nach dem 31. Dezember 2012 geboren wurden.
 
-<sup>3</sup> Bei missbräuchlicher Verwendung von Jagdhunden kann die Jagd- und Fischereiverwaltung den jagdlichen Einsatz (eingeschlossen die Nachsuche) und das Mitführen der Jagdhunde für eine angemessene Zeitdauer unter - sagen.
+## Art. 10 Aufhebung bisherigen Rechts <a id="art-10"></a>
 
-### Art. 8* <a id="art-8"></a>
+<sup>1</sup> Die Verordnung vom 17. Juni 2003 über die Verwendung von Jagdhunden wird aufgehoben.
 
-Obliegenheiten der Hundeführer
+## Art. 11 Inkrafttreten <a id="art-11"></a>
 
-<sup>1</sup> Die Voraussetzung zum Führen eines Jagdhundes während der Jagdzeit ist die erfolgreiche Absolvierung einer Gehorsamsprüfung gemäss Artikel 6, bzw. vergleichbarer Prüfungen.
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 2013 in Kraft.
 
-<sup>2</sup> Grundsätzlich sind alle zugelassenen Hunde während der Jagdzeit an der Leine zu führen.
-
-<sup>3</sup> Es dürfen nur jene Jagdberechtigten einen Hund führen, die einmal mit einem Jagdhund eine Gehorsamsprüfung bestanden haben. Diese Bestimmung gilt für diejenige Zeit, in welcher die Verwendung von lautjagenden Hunden untersagt ist.
-
-<sup>4</sup> Jagdberechtigte sind verpflichtet, geprüfte Jagdhunde, welche sie als Begleithund oder zur Nachsuche während der Jagdzeit führen wollen, beim Lösen des Patentes anzugeben. Eine Kopie des Prüfungsausweises ist dabei der Jagd- und Fischereiverwaltung unaufgefordert einzureichen.
-
-<sup>5</sup> Nichtjagdberechtigte, die sich mit einem geprüften Jagdhund zur Nach - suche zur Verfügung stellen wollen, haben dies bis zum 31. Juli der Jagd- und Fischereiverwaltung unter Beilage einer Kopie des Prüfungsausweises zu melden; sie sind ebenfalls im jährlichen Jägerverzeichnis mit einem entsprechenden Vermerk aufzuführen.
-
-<sup>6</sup> Nichtjagdberechtigte sind berechtigt, für Nachsuchen eine Jagdwaffe gemäss den kantonalen, jagdrechtlichen Bestimmungen zu führen, sofern sie eine Eignungsprüfung für Jäger oder mindestens die praktische Prüfung bestanden haben und sich über eine den gesetzlichen Anforderungen entsprechende Jagdhaftpflichtversicherung ausweisen können. Eine Kopie des
-
-## VI E/212/3
-
-Fähigkeitsausweises für Jäger und des Versicherungsnachweises sind der Jagd- und Fischereiverwaltung ebenfalls rechtzeitig einzureichen.
-
-<sup>7</sup> Nachsuchen dürfen nur von einem Hundeführer eingeleitet und durch - geführt werden, der selbst mindestens ein Mal mit einem Hund an einer Gehorsams- und an einer Schweissprüfung erfolgreich teilgenommen hat.
-
-<sup>8</sup> Über jede Nachsuche ist, unabhängig vom Ergebnis, ein Protokoll durch den Hundeführer zu erstellen.
-
-<sup>9</sup> Die Hundeführer sind verpflichtet, jede durchgeführte Nachsuche unter Verwendung des offiziellen Meldeformulars bis spätestens 31. Januar des folgenden Jahres an die Jagd- und Fischereiverwaltung oder an den Präsidenten der Jagdhundekommission einzusenden.
-
-### Art. 9* <a id="art-9"></a>
-
-Übergangsbestimmungen
-
-<sup>1</sup> Die vorstehenden Bestimmungen gelten für Hunde, welche im Jahr 2004 zum ersten Mal an einer Gehorsams- und Schweissprüfung teilnehmen, oder wenn die Gültigkeitsdauer der letztmals abgelegten Prüfung vor Inkraft - treten dieser Verordnung ausläuft.
-
-<sup>2</sup> Betreffend aller anderer Hunde gelten diese Bestimmungen ab jenem Zeitpunkt, in welchem die Gültigkeitsdauer der letztmals abgelegten Prüfung ausläuft. Davon ausgenommen sind Hunde, für welche beim Inkrafttreten dieses  Reglements eine erfolgreich bestandene Schweissprüfung auf der 1000-Meter-Fährte ausgewiesen werden kann, sowie jene, die bereits drei Mal erfolgreich eine Schweissprüfung auf der 500-Meter- oder 1000-Meter- Fährte bestanden haben und mindestens im zehnten Lebensjahr stehen.
-
-### Art. 10* <a id="art-10"></a>
-
-Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
-
-<sup>2</sup> Das gleichlautende Reglement vom 17. Juni 1997 wird damit aufgehoben.
+SBE 2013 13
