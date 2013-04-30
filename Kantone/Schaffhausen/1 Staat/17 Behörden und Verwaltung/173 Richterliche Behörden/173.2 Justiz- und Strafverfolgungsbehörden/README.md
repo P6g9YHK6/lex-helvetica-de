@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [173.200](173.200%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2011-01-01 | 2013-01-01 |
+| [173.200](173.200%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2011-01-01 | 2013-05-01 |
 | [173.201](173.201%20Verordnung%20%C3%BCber%20die%20Friedensrichterkreise.md) | Verordnung über die Friedensrichterkreise |  | 2000-07-28 | 2011-01-01 |
