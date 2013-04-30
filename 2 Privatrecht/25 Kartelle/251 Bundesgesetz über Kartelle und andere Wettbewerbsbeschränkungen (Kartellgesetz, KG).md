@@ -3,8 +3,8 @@ sr: "251"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130101/de"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130501/de"
+version_date: "2013-05-01"
 type: "Bundesgesetz"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Kartellgesetz, KG)
 
-vom 6. Oktober 1995 (Stand am 1. Januar 2013)
+vom 6. Oktober 1995 (Stand am 1. Mai 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -399,9 +399,10 @@ Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20
 
 #### Art. 40 Auskunftspflicht <a id="art-40"></a>
 
-Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach Artikel 16 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_40-1].
+Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach den Artikeln 16 und 17 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_40-1] [^art_40-2].
 
 [^art_40-1]: SR 172.021 
+[^art_40-2]: Fassung des zweiten Satzes gemäss Ziff. I 3 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181). 
 
 #### Art. 41 Amtshilfe <a id="art-41"></a>
 
@@ -484,9 +485,9 @@ Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 
 <sup>2</sup> Die Wettbewerbskommission erstattet dem Bundesrat jährlich einen Tätigkeitsbericht.
 
-### 6. Abschnitt: Verwaltungssanktionen[^6_abschnitt_verwaltungssanktionen39-1]
+### 6. Abschnitt: Verwaltungssanktionen[^6_abschnitt_verwaltungssanktionen40-1]
 
-[^6_abschnitt_verwaltungssanktionen39-1]: Ursprünglich vor Art. 50. 
+[^6_abschnitt_verwaltungssanktionen40-1]: Ursprünglich vor Art. 50. 
 
 #### Art. 49a[^art_49a-1] <a id="art-49a"></a>
 
@@ -531,9 +532,9 @@ Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von Urk
 [^art_53-1]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 [^art_53-2]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
-### 7. Abschnitt:[^7_abschnitt_44_gebühren-1] Gebühren
+### 7. Abschnitt:[^7_abschnitt_45_gebühren-1] Gebühren
 
-[^7_abschnitt_44_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^7_abschnitt_45_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 #### Art. 53a <a id="art-53a"></a>
 
@@ -587,9 +588,9 @@ Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftsp
 
 <sup>2</sup> Kommt eine einvernehmliche Regelung nicht rechtzeitig zustande und drohen der Schweiz von der Vertragspartei Schutzmassnahmen, so kann das WBF im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung erforderlich sind.
 
-## 6a. Kapitel:[^6a_kapitel_46_evaluation-1] Evaluation
+## 6a. Kapitel:[^6a_kapitel_47_evaluation-1] Evaluation
 
-[^6a_kapitel_46_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^6a_kapitel_47_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -633,14 +634,14 @@ Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttr
 
 ### Änderung von Bundesgesetzen
 
-…<sup>52</sup>
+…<sup>53</sup>
 
-<sup>52</sup> Die Änderungen können unter AS 1996 546 konsultiert werden.
+<sup>53</sup> Die Änderungen können unter AS 1996 546 konsultiert werden.
 
 Datum des Inkrafttretens:
 
-alle übrigen Bestimmungen am 1. Juli 199651
+alle übrigen Bestimmungen am 1. Juli 199652
 
-<sup>50</sup> BRB vom 24. Jan. 1996 
+<sup>51</sup> BRB vom 24. Jan. 1996 
 
-<sup>51</sup> V vom 17. Juni 1996 (AS 1996 1805) 
+<sup>52</sup> V vom 17. Juni 1996 (AS 1996 1805) 
