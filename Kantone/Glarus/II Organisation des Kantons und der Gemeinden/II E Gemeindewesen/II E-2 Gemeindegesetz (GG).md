@@ -4,7 +4,7 @@ nr: "II E/2"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-E.2"
-version_date: "2013-01-01"
+version_date: "2013-05-05"
 type: "Gesetz"
 adopted: "2025-05-04"
 in_force_since: "2002-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gemeindegesetz
 
-Vom 03.05.1992 (Stand 01.01.2013)
+Vom 03.05.1992 (Stand 05.05.2013)
 
 Die Landsgemeinde,
 
@@ -277,7 +277,7 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder des Gemeinderates, der Schulkommission und weiterer exekutiver Behörden, die Gemeindeschreiberin oder der Gemeindeschreiber, die Finanzverwalterin oder der Finanzverwalter und weitere leitende Gemeindeangestellte können nicht dem Gemeindeparlament angehören.
 
-<sup>2</sup> Die Angestellten der Gemeinden, Zweckverbände, Betriebe und Anstalten können nicht ihrer Vorsteherschaft angehören.
+<sup>2</sup> Die Angestellten und die Lehrpersonen der Gemeinden, Zweckverbände, Betriebe und Anstalten können nicht ihrer Vorsteherschaft angehören.
 
 <sup>3</sup> Eltern und Kinder, Geschwister, Ehegatten, Personen in eingetragener Partnerschaft, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Behörde der Gemeinde oder des Zweckverbandes angehören.
 
@@ -1515,3 +1515,4 @@ SBE V/3 134
 | 01.05.2011 | 01.01.2012 | Art. 99 | totalrevidiert | SBE XII/2 88 |
 | 06.05.2012 | 01.01.2013 | Art. 21 Abs. 2 | geändert | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 77 Abs. 2 | geändert | SBE XII/4 282 |
+| 05.05.2013 | 05.05.2013 | Art. 34 Abs. 2 | geändert | SBE 2013 21 |
