@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2012-05-01"
+version_date: "2013-05-06"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -283,7 +283,13 @@ Bei Nachträgen für Investitionsausgaben gilt Abs. 2 sinngemäss.
 
 <sup>2</sup> Liegt am 1. Januar kein Budget vor, ist der Regierungsrat ermächtigt, die für die ordentliche und wirtschaftliche Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen.
 
+<sup>3</sup> Weist der Kantonsrat den Budgetentwurf zurück, so hat der Regierungsrat dem Kantonsrat einen überarbeiteten Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.[^art_19-2]
+
+<sup>4</sup> Lehnt der Kantonsrat das Budget in der Schlussabstimmung ab, so hat der Regierungsrat dem Kantonsrat einen neuen Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.[^art_19-3]
+
 [^art_19-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+[^art_19-2]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
+[^art_19-3]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
 
 ### 3. Nachtragskredite und Kreditüberschreitungen
 
@@ -315,9 +321,7 @@ a. bei dringlichen Vorhaben, wenn der Aufschub für den Kanton nachteilige Folge
 
 b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 
-c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
-
-d. für durchlaufende Beiträge,
+c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts, d. für durchlaufende Beiträge,
 
 e. für Abschreibungen sowie Wertberichtigungen.
 
