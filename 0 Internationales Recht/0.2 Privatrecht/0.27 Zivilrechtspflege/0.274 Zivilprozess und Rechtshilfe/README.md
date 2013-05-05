@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.274.12](0.274.12%20%C3%9Cbereinkunft%20betreffend%20Zivilprozessrecht%20%281954%29.md) | Übereinkunft vom 1. März 1954 betreffend Zivilprozessrecht |  | 1957-07-05 | 2009-06-15 ([AS 2009 3637](https://fedlex.data.admin.ch/eli/oc/2009/454)) |
+| [0.274.12](0.274.12%20%C3%9Cbereinkunft%20betreffend%20Zivilprozessrecht%20%281954%29.md) | Übereinkunft vom 1. März 1954 betreffend Zivilprozessrecht |  | 1957-07-05 | 2013-05-06 ([AS 2013 1477](https://fedlex.data.admin.ch/eli/oc/2013/344)) |
 | [0.274.131](0.274.131%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Zustellung%20gerichtlicher%20und%20aussergerichtlicher%20Schriftst%C3%BCcke%20im%20Ausland%E2%80%A6%20%281965%29.md) | Übereinkommen vom 15. November 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen (mit Anhang) |  | 1995-01-01 | 2011-04-27 ([AS 2011 2291](https://fedlex.data.admin.ch/eli/oc/2011/317)) |
 | [0.274.132](0.274.132%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Beweisaufnahme%20im%20Ausland%20in%20Zivil-%20oder%20Handelssachen%20%281970%29.md) | Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen |  | 1995-01-01 | 2011-10-31 ([AS 2012 101](https://fedlex.data.admin.ch/eli/oc/2012/11)) |
 | [0.274.133](0.274.133%20%C3%9Cbereinkommen%20%C3%BCber%20den%20internationalen%20Zugang%20zur%20Rechtspflege%20%281980%29.md) | Übereinkommen vom 25. Oktober 1980 über den internationalen Zugang zur Rechtspflege (mit Anhang) |  | 1995-01-01 | 2009-05-29 ([AS 2009 3641](https://fedlex.data.admin.ch/eli/oc/2009/456)) |
