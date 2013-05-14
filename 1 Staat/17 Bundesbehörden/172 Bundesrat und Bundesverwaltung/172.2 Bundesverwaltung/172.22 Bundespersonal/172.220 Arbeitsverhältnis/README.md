@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [172.220.111.31](172.220.111.31%20Verordnung%20des%20EFD%20zur%20Bundespersonalverordnung%20%28VBPV%29.md) | Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV) | VBPV | 2002-01-01 | 2013-01-01 ([AS 2012 6973](https://fedlex.data.admin.ch/eli/oc/2012/847)) |
 | [172.220.111.310.1](172.220.111.310.1%20Verordnung%20des%20EDA%20%C3%BCber%20die%20den%20Bundesangestellten%20bei%20ihrem%20Einsatz%20in%20internationalen%E2%80%A6.md) | Verordnung des EDA vom 8. März 2002 über die den Bundesangestellten bei ihrem Einsatz in internationalen Organisationen ausgerichteten Leistungen |  | 2002-01-01 | 2002-01-01 ([AS 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Verordnung%20des%20VBS%20%C3%BCber%20das%20milit%C3%A4rische%20Personal%20%28V%20Mil%20Pers%29.md) | Verordnung des VBS vom 9. Dezember 2003 über das militärische Personal (V Mil Pers) | V Mil Pers | 2004-01-01 | 2012-01-01 ([AS 2011 6109](https://fedlex.data.admin.ch/eli/oc/2011/846)) |
+| [172.220.111.331](172.220.111.331%20Verordnung%20des%20VBS%20%C3%BCber%20die%20K%C3%BCrzung%20der%20Lohnfortzahlung%20im%20Vorruhestandsurlaub.md) | Verordnung des VBS vom 25. April 2013 über die Kürzung der Lohnfortzahlung im Vorruhestandsurlaub |  | 2013-05-15 | 2013-05-15 ([AS 2013 1249](https://fedlex.data.admin.ch/eli/oc/2013/278)) |
 | [172.220.111.341](172.220.111.341%20Verordnung%20%C3%BCber%20Reallohnerh%C3%B6hungen%20f%C3%BCr%20das%20Bundespersonal.md) | Verordnung vom 18. Juni 2008 über Reallohnerhöhungen für das Bundespersonal |  | 2008-07-01 | 2008-07-01 ([AS 2008 2919](https://fedlex.data.admin.ch/eli/oc/2008/402)) |
 | [172.220.111.342.1](172.220.111.342.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Zulagen%20im%20Flug-%20und%20Fallschirmsprungdienst%E2%80%A6%20%28Flugzulagenverordnung%20VBS%29.md) | Verordnung des VBS vom 15. Mai 2003 über die Zulagen im Flug- und Fallschirmsprungdienst des VBS (Flugzulagenverordnung VBS) |  | 2003-06-01 | 2008-07-01 ([AS 2008 2741](https://fedlex.data.admin.ch/eli/oc/2008/383)) |
 | [172.220.111.342.3](172.220.111.342.3%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Abgeltung%20der%20Betriebsfeuerwehrdienste%20von%20Angestellten%20des%20VBS.md) | Verordnung des VBS vom 5. September 2006 über die Abgeltung der Betriebsfeuerwehrdienste von Angestellten des VBS |  | 2006-10-01 | 2006-10-01 ([AS 2006 3855](https://fedlex.data.admin.ch/eli/oc/2006/574)) |
