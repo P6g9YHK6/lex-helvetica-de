@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [411.108](411.108%20Beschluss%20%C3%BCber%20die%20Pensenteilung%20in%20den%20Primarschulen%20des%20Kantons%20Wallis.md) | Beschluss über die Pensenteilung in den Primarschulen des Kantons Wallis |  | 1985-02-08 | 1985-02-08 |
 | [411.2](411.2%20Gesetz%20%C3%BCber%20die%20Orientierungsschule%20%28GOS%29.md) | Gesetz über die Orientierungsschule | GOS | 1987-07-24 | 2011-08-01 |
 | [411.200](411.200%20Verordnung%20%C3%BCber%20die%20%C3%BCberregionalen%20Strukturen%20der%20Orientierungsschule.md) | Verordnung über die überregionalen Strukturen der Orientierungsschule |  | 2004-09-03 | 2012-09-01 |
-| [411.250](411.250%20Verordnung%20%C3%BCber%20die%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung.md) | Verordnung über die Berufs-, Studien- und Laufbahnberatung |  | 2012-08-01 | 2012-08-01 |
 | [411.3](411.3%20Gesetz%20%C3%BCber%20die%20Sonderschulung%20%28GSS%29.md) | Gesetz über die Sonderschulung | GSS | 2001-06-01 | 2011-01-01 |
 | [411.300](411.300%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Hilfs-%20und%20Sonderschulen%20%28VGSS%29.md) | Ausführungsreglement zum Gesetz über die Hilfs- und Sonderschulen | VGSS | 2001-06-01 | 2008-11-07 |
 | [411.35](411.35%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2009-04-01 | 2009-04-01 |
