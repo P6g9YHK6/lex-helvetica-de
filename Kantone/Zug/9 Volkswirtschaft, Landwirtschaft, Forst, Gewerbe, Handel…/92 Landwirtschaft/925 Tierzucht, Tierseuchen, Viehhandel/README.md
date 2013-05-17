@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [925.11](925.11%20Vollziehungsverordnung%20zum%20eidgen%C3%B6ssischen%20Tierseuchengesetz.md) | Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz |  | 1999-01-01 | 2012-01-01 ([ZG 31/20](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/722/pdf_file)) |
+| [925.11](925.11%20Vollziehungsverordnung%20zum%20eidgen%C3%B6ssischen%20Tierseuchengesetz.md) | Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz |  | 1999-01-01 | 2013-05-18 ([ZG 2013/019](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2205/pdf_file)) |
 | [925.16](925.16%20Gesetz%20%C3%BCber%20den%20Entsch%C3%A4digungsfonds%20f%C3%BCr%20Tierverluste.md) | Gesetz über den Entschädigungsfonds für Tierverluste |  | 2006-01-01 | 2012-07-01 ([ZG 31/137](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/688/pdf_file)) |
 | [925.161](925.161%20Verordnung%20%C3%BCber%20den%20Entsch%C3%A4digungsfonds%20f%C3%BCr%20Tierverluste.md) | Verordnung über den Entschädigungsfonds für Tierverluste |  | 1999-01-01 | 2012-10-01 ([ZG 31/158](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/700/pdf_file)) |
 | [925.21](925.21%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1967-09-18 | 1967-09-18 |
