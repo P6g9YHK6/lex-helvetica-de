@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [258.100](258.100%20Gesetz%20%C3%BCber%20die%20Begnadigung%20%28Begnadigungsgesetz%29.md) | Gesetz über die Begnadigung | Begnadigungsgesetz | 2005-01-01 | 2008-03-01 |
+| [258.100](258.100%20Gesetz%20%C3%BCber%20die%20Begnadigung%20%28Begnadigungsgesetz%29.md) | Gesetz über die Begnadigung | Begnadigungsgesetz | 2005-01-01 | 2013-05-26 |
 | [258.200](258.200%20Gesetz%20%C3%BCber%20den%20Justizvollzug%20%28Justizvollzugsgesetz%2C%20JVG%29.md) | Gesetz über den Justizvollzug | Justizvollzugsgesetz, JVG | 2008-03-01 | 2011-01-01 |
 | [258.210](258.210%20Verordnung%20%C3%BCber%20den%20Justizvollzug%20%28Justizvollzugsverordnung%2C%20JVV%29.md) | Verordnung über den Justizvollzug | Justizvollzugsverordnung, JVV | 2010-01-24 | 2010-01-24 |
 | [258.300](258.300%20Konkordat%20der%20Kantone%20der%20Nordwest-%20und%20Innerschweiz%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen |  | 1960-07-01 | 2008-01-01 |
