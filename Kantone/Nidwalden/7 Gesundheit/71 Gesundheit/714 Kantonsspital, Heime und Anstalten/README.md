@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -18,5 +18,6 @@
 | [714.31](714.31%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Beitragsleistung%20an%20station%C3%A4re%E2%80%A6%20%28Heimbeitragsverordnung%2C%20HBV%29.md) | Vollzugsverordnung zum Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden | Heimbeitragsverordnung, HBV | 2005-01-01 | 2011-01-01 |
 | [714.325](714.325%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%20von%20Patientinnen%20und%20Patienten%20aus%20dem%20Kanton%E2%80%A6.md) | Vereinbarung über die Aufnahme und Behandlung von Patientinnen und Patienten aus dem Kanton Nidwalden in der psychiatrischen Abteilung am Kantonsspital Obwalden |  | 2006-07-01 | 2006-07-01 |
 | [714.327](714.327%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%20von%20Patienten%20aus%20dem%20Kanton%20Nidwalden%20im%20Kinder%E2%80%A6.md) | Vereinbarung über die Aufnahme und Behandlung von Patienten aus dem Kanton Nidwalden im Kinder- und Jugendpsychiatrischen Dienst des Kantons Luzern |  | 1993-01-01 | 1993-01-01 |
+| [714.341](714.341%20Landratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Leistungsvereinbarung%20betreffend%20F%C3%BChrung%20einer%E2%80%A6.md) | Landratsbeschluss über die Genehmigung der Leistungsvereinbarung betreffend Führung einer Spezialabteilung für Menschen mit einer Demenzerkrankung zwischen dem Kanton Nidwalden und dem Alters- und Pflegeheim Nidwalden |  | 2013-05-29 | 2013-05-29 |
 | [714.349](714.349%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Behinderten-Wohnheim%20Nidwalden%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Behinderten-Wohnheim Nidwalden betreffend die Leistung von Betriebskostenbeiträgen für die Betreuung von Hilfebedürftigen aus Nidwalden |  | 1989-08-01 | 1989-08-01 |
 | [714.31_Anhang](714.31_Anhang%20Vollzugsverordnung%20zum%20Gesetz%E2%80%A6%20%28Anhang%20-%20Tarif%20der%20R%C3%BCckerstattungspflicht%2C%20Heimbeitragsverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden (Anhang: Tarif der Rückerstattungspflicht) | Heimbeitragsverordnung | 2005-01-01 | 2005-01-01 |
