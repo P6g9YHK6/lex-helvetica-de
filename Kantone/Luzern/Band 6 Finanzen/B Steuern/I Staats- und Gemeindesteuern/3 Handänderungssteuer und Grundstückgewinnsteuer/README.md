@@ -8,14 +8,14 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [225](225%20Grundbuch-Gesetz%20%28GBG%29.md) | Grundbuch-Gesetz | GBG | 2006-01-01 | 2011-01-01 |
+| [225](225%20Grundbuch-Gesetz%20%28GBG%29.md) | Grundbuch-Gesetz | GBG | 2006-01-01 | 2013-06-01 |
 | [467](467%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20Akademie%20f%C3%BCr%20Erwachsenenbildung%20in%20Luzern.md) | Reglement über die Diplomierung an der Akademie für Erwachsenenbildung in Luzern |  | 1993-12-01 | 2008-01-20 |
 | [645](645%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HStG%29.md) | Gesetz über die Handänderungssteuer | HStG | 2005-01-01 | 2011-01-01 ([LU 2009-75](https://srl.lu.ch/api/de/change_documents/file_dictionaries/562/pdf_file)) |
 | [647](647%20Gesetz%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20%28GGStG%29.md) | Gesetz über die Grundstückgewinnsteuer | GGStG | 2005-01-01 | 2011-01-01 ([LU 2009-75](https://srl.lu.ch/api/de/change_documents/file_dictionaries/562/pdf_file)) |
 | [820](820%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Luzerner%20Kantonsspitals%20%28Spitalverordnung%29.md) | Reglement über die Organisation des Luzerner Kantonsspitals | Spitalverordnung | 2006-04-01 | 2012-01-01 |
 | [822](822%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Luzerner%20Psychiatrie.md) | Reglement über die Organisation der Luzerner Psychiatrie |  | 2008-01-01 | 2013-01-01 |
-| [882](882%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Invalidenversicherung.md) | Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung |  | 2003-01-01 | 2013-01-01 |
-| [225a](225a%20Verordnung%20zur%20Einf%C3%BChrung%20neuen%20Bundesrechts%20im%20Grundbuchwesen.md) | Verordnung zur Einführung neuen Bundesrechts im Grundbuchwesen |  | 2012-01-01 | 2012-01-01 |
+| [882](882%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Invalidenversicherung.md) | Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung |  | 2003-01-01 | 2013-06-01 |
+| [225a](225a%20Verordnung%20zur%20Einf%C3%BChrung%20neuen%20Bundesrechts%20im%20Grundbuchwesen.md) | Verordnung zur Einführung neuen Bundesrechts im Grundbuchwesen |  | 2012-01-01 | 2013-06-01 |
 | [820a](820a%20Personalreglement%20f%C3%BCr%20das%20Luzerner%20Kantonsspital%20%28Personalreglement%20LUKS%29.md) | Personalreglement für das Luzerner Kantonsspital | Personalreglement LUKS | 2005-01-01 | 2013-01-01 |
 | [820b](820b%20Reglement%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%20und%20Patienten%E2%80%A6%20%28Patientenreglement%20LUKS%29.md) | Reglement über die Rechte und Pflichten der Patientinnen und Patienten des Luzerner Kantonsspitals | Patientenreglement LUKS | 1969-01-01 | 2013-01-01 |
 | [820c](820c%20Finanzreglement%20des%20Luzerner%20Kantonsspitals.md) | Finanzreglement des Luzerner Kantonsspitals |  | 2008-01-01 | 2010-09-16 |
