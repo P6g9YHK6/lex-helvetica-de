@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [28](28%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20den%20Regierungsrat%E2%80%A6%20%28Informationsrichtlinien%29.md) | Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 2004-01-01 | 2010-06-01 |
 | [154](154%20Verordnung%20%C3%BCber%20die%20finanzielle%20Unterst%C3%BCtzung%20von%20Gemeindeentwicklungsprojekten.md) | Verordnung über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten |  | 2002-10-01 | 2008-01-01 |
-| [266](266%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20das%20Obergericht%20des%20Kantons%20Luzern%20%28GOOG%29.md) | Geschäftsordnung für das Obergericht des Kantons Luzern | GOOG | 2006-01-01 | 2011-01-01 |
 | [360](360%20Beschluss%20%C3%BCber%20die%20Neuumschreibung%20der%20Rekrutierungskreise%20des%20Kantons%20Luzern.md) | Beschluss über die Neuumschreibung der Rekrutierungskreise des Kantons Luzern |  | 1952-07-01 | 1952-07-01 |
 | [416](416%20Verordnung%20%C3%BCber%20die%20kantonale%20Sportf%C3%B6rderung.md) | Verordnung über die kantonale Sportförderung |  | 2006-01-01 | 2012-05-01 |
 | [602](602%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden.md) | Verordnung über den Finanzhaushalt der Gemeinden |  | 2005-01-01 | 2011-01-01 |
@@ -20,10 +19,10 @@
 | [703](703%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser.md) | Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | Kantonale Gewässerschutzverordnung, KGSchV | 2006-01-01 | 2013-01-01 |
 | [704](704%20Vereinbarung%20%C3%BCber%20gemeinsame%20Gew%C3%A4sserschutzvorkehren%20f%C3%BCr%20den%20Vierwaldst%C3%A4ttersee.md) | Vereinbarung über gemeinsame Gewässerschutzvorkehren für den Vierwaldstättersee |  | 1987-02-10 | 1987-02-10 |
 | [705](705%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Bereich%20des%20Umweltschutzes%20und%20des%20Gew%C3%A4sserschutzes.md) | Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes |  | 2004-01-01 | 2013-01-01 ([LU 2012-58](https://srl.lu.ch/api/de/change_documents/file_dictionaries/230/pdf_file)) |
-| [733](733%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28%C3%B6BG%29.md) | Gesetz über die öffentlichen Beschaffungen | öBG | 2005-08-01 | 2010-07-01 |
+| [733](733%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28%C3%B6BG%29.md) | Gesetz über die öffentlichen Beschaffungen | öBG | 2005-08-01 | 2013-06-01 |
 | [767](767%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Sondernutzung%20der%20%C3%B6ffentlichen%20Gew%C3%A4sser.md) | Gebührentarif für die Sondernutzung der öffentlichen Gewässer |  | 2003-07-01 | 2003-07-01 |
-| [26c](26c%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20Informatikmitteln%20am%20Arbeitsplatz.md) | Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz |  | 2010-03-01 | 2010-03-01 |
+| [26c](26c%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20Informatikmitteln%20am%20Arbeitsplatz.md) | Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz |  | 2010-03-01 | 2013-06-01 |
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
 | [701a](701a%20Smog-Verordnung.md) | Smog-Verordnung |  | 2007-01-01 | 2010-01-01 |
 | [703a](703a%20Verordnung%20%C3%BCber%20die%20Verminderung%20der%20Phosphorbelastung%20der%20Mittellandseen%20durch%20die%20Landwirtschaft.md) | Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft |  | 2004-04-01 | 2011-05-01 ([LU 2011-78](https://srl.lu.ch/api/de/change_documents/file_dictionaries/377/pdf_file)) |
-| [771a](771a%20Reglement%20%C3%BCber%20die%20Wasserversorgung%20in%20St.%20Urban.md) | Reglement über die Wasserversorgung in St. Urban |  | 2012-07-01 | 2013-01-01 |
+| [771a](771a%20Reglement%20%C3%BCber%20die%20Wasserversorgung%20in%20St.%20Urban.md) | Reglement über die Wasserversorgung in St. Urban |  | 2012-07-01 | 2013-06-01 |
