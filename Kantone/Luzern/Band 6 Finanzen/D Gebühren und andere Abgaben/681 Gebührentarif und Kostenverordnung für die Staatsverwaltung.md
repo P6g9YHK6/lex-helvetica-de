@@ -3,7 +3,7 @@ canton: "LU"
 nr: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 link: "https://srl.lu.ch/app/de/texts_of_law/681"
-version_date: "2010-01-01"
+version_date: "2013-06-01"
 type: "Anderes"
 adopted: "1982-05-28"
 in_force_since: "2006-10-01"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 681 Gebührentarif und Kostenverordnung für die Staatsverwaltung 
 
-## vom 28. Mai 1982* (Stand 1. Januar 2010)
+## vom 28. Mai 1982* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_28_mai_1982_stand_1_januar_2010-1] sowie § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_28_mai_1982_stand_1_januar_2010-2],[^vom_28_mai_1982_stand_1_januar_2010-3] auf Antrag des Finanzdepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_28_mai_1982_stand_1_juni_2013-1] sowie § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_28_mai_1982_stand_1_juni_2013-2],[^vom_28_mai_1982_stand_1_juni_2013-3] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_28_mai_1982_stand_1_januar_2010-1]: SRL Nr. 680
-[^vom_28_mai_1982_stand_1_januar_2010-2]: SRL Nr. 40
-[^vom_28_mai_1982_stand_1_januar_2010-3]: Fassung des Ingresses gemäss Änderung vom 17. Juni 1994, in Kraft seit dem 1. Juli 1994 (G 1994 117). 
+[^vom_28_mai_1982_stand_1_juni_2013-1]: SRL Nr. 680
+[^vom_28_mai_1982_stand_1_juni_2013-2]: SRL Nr. 40
+[^vom_28_mai_1982_stand_1_juni_2013-3]: Fassung des Ingresses gemäss Änderung vom 17. Juni 1994, in Kraft seit dem 1. Juli 1994 (G 1994 117). 
 
 ## I. Regierungsrat und Staatskanzlei[^i_regierungsrat_und_staatskanzlei4-1]
 
@@ -32,9 +32,9 @@ beschliesst:
 
 Gebührenansätze Die Gebühren für Entscheide des Regierungsrates sowie für Verrichtungen der Staatskanzlei betragen:
 
-<sup>1.</sup> Spruchgebühr für einen Entscheid des Re-
+<sup>1.</sup> Spruchgebühr für einen Entscheid des
 
-| gierungsrates Fr. 200.– bis | Fr. 25000.– |
+| Regierungsrates Fr. 200.– bis | Fr. 25000.– |
 |---|---|
 | Bei grossen wirtschaftlichen Interessen der |  |
 | Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf | Fr. 50000.– |
@@ -47,7 +47,12 @@ Gebührenansätze Die Gebühren für Entscheide des Regierungsrates sowie für V
 | je Seite für die weitern Kopien, je Seite | Fr.          2.30 Fr.          –.35 |
 |---|---|
 | 4.  Rechtskraftbescheinigungen | Fr.        35.– |
-| 5.  Anbringen einer Apostille im Sinn der Artikel 3 ff. des Internationalen Haager Übereinkommens zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung vom 5. Oktober 1961[^art_1-2] | Fr.        30.– |
+| 5.  Anbringen einer Apostille im Sinn der |  |
+
+Artikel 3 ff. des Internationalen Haager Übereinkommens zur Befreiung ausländischer öffentlicher Urkunden von der
+
+| Beglaubigung vom 5. Oktober 1961[^art_1-2] | Fr.        30.– |
+|---|---|
 | 6.  Übrige Legalisationen | Fr.        30.– |
 | 7.  Apostillen und Legalisationen in Adoptions- und Alimentenverfahren | Fr.        10.– |
 | 8.  Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde Fr.   55.– bis | Fr.      275.– |
@@ -102,8 +107,12 @@ Gebührenansätze Die Regierungsstatthalter beziehen folgende Gebühren:
 
 | 1.  Spruchgebühr für einen Entscheid Fr. 200.– bis Bei grossen wirtschaftlichen Interessen der Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf | Fr. 15000.– Fr. 30000.– |
 |---|---|
-| 2.  Für die Ausfertigung eines Entscheids, das Erstellen von Abschriften, Auszügen, Kopien, die Ausstellung von Rechtskraftbescheinigungen und das Versenden von Telefaxen gelten die Bestimmungen von § 2 |  |
-| 3.  Für Zustimmungen und Genehmigungen Fr.   70.– bis | Fr.      700.– |
+| 2.  Für die Ausfertigung eines Entscheids, das Erstellen von Abschriften, Auszügen, Kopien, die Ausstellung von Rechtskraftbescheinigungen und das Versenden von Telefaxen gelten die Bestimmungen von |  |
+
+§ 2
+
+| 3. | Für Zustimmungen und Genehmigungen | Fr.   70.– | bis | Fr.      700.– |
+|---|---|---|---|---|
 
 [^art_4-1]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 444).
 
@@ -113,15 +122,17 @@ Gebührenansätze Die Regierungsstatthalter beziehen folgende Gebühren:
 
 ### § 4a[^art_4a-1] Entschädigung für das Erscheinen vor Behörden und Sachverständigen <a id="art-4a"></a>
 
-<sup>1</sup> Wird einer Partei eine Parteientschädigung zugesprochen, hat sie für jedes notwendige Erscheinen vor Behörden oder Sachverständigen Anspruch auf die für Zeugen in der Kostenverordnung für das Verwaltungsgericht und die seiner Aufsicht unterstellten Instanzen vorgesehene Entschädigung.
+<sup>1</sup> Wird einer Partei eine Parteientschädigung zugesprochen, hat sie für jedes notwendige Erscheinen vor Behörden oder Sachverständigen Anspruch auf die für Zeugen in der Justiz-Kostenverordnung vom 26. März 2013[^art_4a-2] vorgesehene Entschädigung.[^art_4a-3]
 
 <sup>2</sup> Als notwendig gilt das Erscheinen der Partei a. wenn sie die Sache selbst vertritt, b. wenn sie zum persönlichen Erscheinen verhalten ist.
 
 [^art_4a-1]: Eingefügt durch Änderung vom 2. Juni 1992, in Kraft seit dem 1. Juli 1992 (G 1992 187).
+[^art_4a-2]: SRL Nr. 265
+[^art_4a-3]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 ### § 4b[^art_4b-1] Entschädigung für Kosten der berufsmässigen Vertretung <a id="art-4b"></a>
 
-<sup>1</sup> Die Kosten der berufsmässigen Vertretung, für die gemäss § 201 des Gesetzes über die Verwaltungsrechtspflege[^art_4b-2]  der obsiegenden Partei eine angemessene Entschädigung oder Vergütung zuzusprechen ist, umfassen das Honorar und die Auslagen. 5
+<sup>1</sup> Die Kosten der berufsmässigen Vertretung, für die gemäss § 201 des Gesetzes über die Verwaltungsrechtspflege[^art_4b-2] der obsiegenden Partei eine angemessene Entschädigung oder Vergütung zuzusprechen ist, umfassen das Honorar und die Auslagen. 5
 
 <sup>2</sup> Das Honorar entschädigt den Parteivertreter für die Verrichtungen, die unmittelbar mit der Vertretung oder Verbeiständung der Partei im Verfahren vor der Behörde zusammenhängen, namentlich für die Instruktion, die Eingaben an die Behörde, die Teilnahme an den Verhandlungen und die Abschriften von Eingaben oder Belegen für seinen eigenen Bedarf. Für die Rechnungsstellung kann keine Vergütung verlangt werden.
 
@@ -180,7 +191,7 @@ Inkassogebühren Bei überdurchschnittlichem Aufwand im Mahnungs- und Inkassowes
 
 ### § 7 <a id="art-7"></a>
 
-Aufhebung bisherigen Rechts Durch diesen Gebührentarif werden alle widersprechenden Bestimmungen aufgehoben, insbesondere die Verordnung über die Gebühren der Staatsverwaltung (Gebührentarif) vom 23. August 1965[^art_7-1] . 7
+Aufhebung bisherigen Rechts Durch diesen Gebührentarif werden alle widersprechenden Bestimmungen aufgehoben, insbesondere die Verordnung über die Gebühren der Staatsverwaltung (Gebührentarif) vom 23. August 1965[^art_7-1]. 7
 
 [^art_7-1]: V XVI 1116
 
