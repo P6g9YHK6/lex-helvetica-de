@@ -4,7 +4,7 @@ nr: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsgesetz, PVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/866"
-version_date: "2012-10-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1995-01-24"
 in_force_since: "2003-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 866 Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) 
 
-## vom 24. Januar 1995* (Stand 1. Oktober 2012)
+## vom 24. Januar 1995* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994[^vom_24_januar_1995_stand_1_oktober_2012-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994[^vom_24_januar_1995_stand_1_juni_2013-1],
 
 beschliesst:
 
-[^vom_24_januar_1995_stand_1_oktober_2012-1]: GR 1994 1201
+[^vom_24_januar_1995_stand_1_juni_2013-1]: GR 1994 1201
 
 ## I. Zweck, Aufsicht und Organisation
 
@@ -86,7 +86,7 @@ Einkommensverhältnissen verbilligt werden. Bei unteren und mittleren Einkommen 
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere den Prozentsatz des steuerbaren Einkommens und die Einzelheiten der Verbilligung von Prämien für Kinder und junge Erwachsene, durch Verordnung. Er legt die Berechnung der Prämienverbilligung jährlich nach Massgabe der verfügbaren Mittel fest. Er hört die Gemeinden vorher in geeigneter Weise an. Die für die Prämienverbilligung zur Verfügung stehenden Beiträge des Kantons sind jährlich mindestens dem Landesindex der Konsumentenpreise anzupassen.[^art_7-2]
 
-<sup>3</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss kantonalem Steuergesetz [^art_7-3] . Liegt die Steuerveranlagung mehr als drei Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen.
+<sup>3</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss kantonalem Steuergesetz[^art_7-3]. Liegt die Steuerveranlagung mehr als drei Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen.
 
 <sup>4</sup> Personen, die keine Steuererklärung einreichen, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
 
@@ -102,18 +102,18 @@ Einkommensverhältnissen verbilligt werden. Bei unteren und mittleren Einkommen 
 
 <sup>2</sup> Anrechenbare Prämien von Personen, die Ergänzungsleistungen zur AHV/IV beziehen, werden voll vergütet, sofern die Voraussetzungen von § 5 Absatz 3 erfüllt sind. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12–18 finden keine Anwendung.
 
-<sup>3</sup> Anrechenbare Prämien von Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes[^art_8-1] beziehen, werden voll vergütet. Der Anspruch besteht rückwirkend auch für die Zeit, für welche die versicherte Person gestützt auf Artikel 64a Absatz 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^art_8-2]  betrieben wurde. 5
+<sup>3</sup> Anrechenbare Prämien von Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes[^art_8-1] beziehen, werden voll vergütet. Der Anspruch besteht rückwirkend auch für die Zeit, für welche die versicherte Person gestützt auf Artikel 64a Absatz 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^art_8-2] betrieben wurde. 5
 
 Die §§ 12–18 finden keine Anwendung. Diese Regelung gilt nicht für hilfsbedürftige vorläufig aufgenommene Personen und für hilfsbedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden.[^art_8-3]
 
-<sup>4</sup> In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen Eltern wohnen, haben mit diesen zusammen einen gemeinsamen Anspruch auf Prämienverbilligung im Sinn von § 5 Absatz 2. Der Anspruch wird aufgrund der Einkommen und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer Eltern berechnet. [^art_8-4]
+<sup>4</sup> In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen Eltern wohnen, haben mit diesen zusammen einen gemeinsamen Anspruch auf Prämienverbilligung im Sinn von § 5 Absatz 2. Der Anspruch wird aufgrund der Einkommen und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer Eltern berechnet.[^art_8-4]
 
 [^art_8-1]: SRL Nr. 892
 [^art_8-2]: SR 832.10
 [^art_8-3]: Fassung gemäss Änderung vom 7. November 2011, in Kraft seit dem 1. Oktober 2012 (G 2012 85).
 [^art_8-4]: Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wird zu Absatz 4. 
 
-### § 8a [^art_8a-1] <a id="art-8a"></a>
+### § 8a[^art_8a-1] <a id="art-8a"></a>
 
 Änderung der Verhältnisse Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit dem 1. Januar des Jahres, für das Prämienverbilligung beansprucht wird, wesentlich geändert, wird die Prämienverbilligung auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst.
 
@@ -131,17 +131,18 @@ Die §§ 12–18 finden keine Anwendung. Diese Regelung gilt nicht für hilfsbed
 
 <sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes und durch die Beiträge des Kantons finanziert. Die Beiträge des Kantons werden zu 50 Prozent von den Gemeinden getragen.[^art_10-1]
 
-<sup>2</sup> Das Gesundheits- und Sozialdepartement macht die Bundesbeiträge geltend. 6
+<sup>2</sup> Das Gesundheits- und Sozialdepartement[^art_10-2] macht die Bundesbeiträge geltend. 6
 
-<sup>3</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern[^art_10-2].[^art_10-3]
+<sup>3</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern[^art_10-3].[^art_10-4]
 
 [^art_10-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
-[^art_10-2]: Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt. 
-[^art_10-3]: Gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 267), wurde Absatz 1 neu gefasst und Absatz 3 eingefügt. 
+[^art_10-2]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde die Bezeichnung «Gesundheitsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt. 
+[^art_10-3]: Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt. 
+[^art_10-4]: Gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 267), wurde Absatz 1 neu gefasst und Absatz 3 eingefügt. 
 
-### § 10a [^art_10a-1] <a id="art-10a"></a>
+### § 10a[^art_10a-1] <a id="art-10a"></a>
 
-Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringlichen Prämien und Kostenbeteiligungen durch die Gemeinden richtet sich nach § 5 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998 [^art_10a-2] .
+Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringlichen Prämien und Kostenbeteiligungen durch die Gemeinden richtet sich nach § 5 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_10a-2].
 
 [^art_10a-1]: Eingefügt durch Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
 [^art_10a-2]: SRL Nr. 865
@@ -158,12 +159,13 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 
 <sup>1</sup> Personen, die Anspruch auf Prämienverbilligung erheben, haben bei der zuständigen AHV-Zweigstelle das Anmeldeformular und im Fall von § 6 Absatz 1 den Nachweis über die für die Krankenpflege-Grundversicherung geschuldeten Prämien einzureichen sowie die Auskünfte oder Ermächtigungen nach § 13 Absatz 1 zu erteilen.[^art_12-1]
 
-<sup>2</sup> Die Anmeldung ist zusammen mit den nötigen Unterlagen bis Ende April bei der AHV-Zweigstelle der Gemeinde einzureichen, in der die versicherten Personen am 1. Januar des Jahres, für das der Anspruch geltend gemacht wird, ihren steuerrechtlichen Wohnsitz hatten. 7
+<sup>2</sup> Die Anmeldung ist zusammen mit den nötigen Unterlagen bis Ende April bei der AHV-Zweigstelle der Gemeinde einzureichen, in der die versicherten Personen am 1. Januar des Jahres, für das der Anspruch geltend gemacht wird, ihren steuerrechtlichen Wohnsitz hatten.[^art_12-2] 7
 
-<sup>3</sup> Wird das Gesuch nach Ablauf der Frist gemäss Absatz 2 eingereicht, werden nur diejenigen Prämien verbilligt, die nach der Gesuchstellung fällig werden.[^art_12-2]
+<sup>3</sup> Wird das Gesuch nach Ablauf der Frist gemäss Absatz 2 eingereicht, werden nur diejenigen Prämien verbilligt, die nach der Gesuchstellung fällig werden.[^art_12-3]
 
 [^art_12-1]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
-[^art_12-2]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
+[^art_12-2]: Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130).
+[^art_12-3]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
 
 ### § 13 Auskunfts- und Schweigepflicht <a id="art-13"></a>
 
@@ -194,7 +196,7 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 
 <sup>1</sup> Zur Gewährleistung der zweckmässigen Verwendung der Prämienbeiträge können a. Behörden, Amtsstellen, Sozialdienste, Angehörige oder Dritte, welche Prämien der obligatorischen Krankenpflegeversicherung von Versicherten übernehmen, oder b. Krankenversicherer, bei denen fällige Prämien für die obligatorische Krankenpflegeversicherung einzelner Versicherter ausstehen, bei der Ausgleichskasse die Drittauszahlung des Anspruchs im Einzelfall beantragen.[^art_16-1]
 
-<sup>2</sup> Eine Drittauszahlung gemäss Absatz 1 kann nur erfolgen, wenn durch Dritte bezahlte Prämien, Vorschüsse auf Prämien oder aber ausstehende Prämien nachgewiesen sind. Krankenversicherer können ein Gesuch um Drittauszahlung stellen, bevor sie gegen den Schuldner oder die Schuldnerin das Vollstreckungsverfahren einleiten. [^art_16-2]
+<sup>2</sup> Eine Drittauszahlung gemäss Absatz 1 kann nur erfolgen, wenn durch Dritte bezahlte Prämien, Vorschüsse auf Prämien oder aber ausstehende Prämien nachgewiesen sind. Krankenversicherer können ein Gesuch um Drittauszahlung stellen, bevor sie gegen den Schuldner oder die Schuldnerin das Vollstreckungsverfahren einleiten.[^art_16-2]
 
 <sup>3</sup> Eine Drittauszahlung auf Wunsch der anspruchsberechtigten Personen kann erfolgen, wenn dies ohne Mehraufwendungen möglich ist und der zweckmässigen Verwendung der Mittel dient.
 
@@ -231,7 +233,7 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 
 <sup>3</sup> Die direkte Auszahlung an die zuständigen Versicherer ist zulässig. Die dafür notwendigen Daten dürfen an die Versicherer weitergegeben werden. Diese bringen die Prämienverbilligung von den Prämien des laufenden Jahres in Abzug und weisen sie gegenüber den Versicherten im Einzelfall aus.[^art_20-1]
 
-<sup>4</sup> Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, sind weder Vergütungs- noch Verzugszinsen geschuldet. [^art_20-2]
+<sup>4</sup> Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, sind weder Vergütungs- noch Verzugszinsen geschuldet.[^art_20-2]
 
 [^art_20-1]: Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wird zu Absatz 4. 
 [^art_20-2]: Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wird zu Absatz 4. 
@@ -248,11 +250,12 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 
 ### § 22 Rechtsschutz <a id="art-22"></a>
 
-<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann innert 30 Tagen seit Zustellung bei der Ausgleichskasse zuhanden des Verwaltungsgerichts Beschwerde eingereicht werden.
+<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann innert 30 Tagen seit Zustellung bei der Ausgleichskasse zuhanden des Kantonsgerichtes[^art_22-1] Beschwerde eingereicht werden.
 
-<sup>2</sup> Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_22-1] .
+<sup>2</sup> Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_22-2].
 
-[^art_22-1]: SRL Nr. 40
+[^art_22-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
+[^art_22-2]: SRL Nr. 40
 
 ### § 23 Strafbestimmungen <a id="art-23"></a>
 
@@ -266,7 +269,7 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 
 ### § 24 <a id="art-24"></a>
 
-Änderung eines Erlasses Das Steuergesetz vom 27. Mai 1946[^art_24-1]  wird wie folgt geändert:
+Änderung eines Erlasses Das Steuergesetz vom 27. Mai 1946[^art_24-1] wird wie folgt geändert:
 
 § 22 Ziffer 10 (neu)
 
@@ -284,7 +287,7 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 
 ### § 26 <a id="art-26"></a>
 
-Inkrafttreten Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes am 1. April 1995 in Kraft[^art_26-1]. Es unterliegt dem fakultativen Referendum[^art_26-2] .
+Inkrafttreten Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes am 1. April 1995 in Kraft[^art_26-1]. Es unterliegt dem fakultativen Referendum[^art_26-2].
 
 Luzern, 24. Januar 1995
 
