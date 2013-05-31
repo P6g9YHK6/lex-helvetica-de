@@ -4,7 +4,7 @@ nr: "327"
 title: "Verordnung über den Justizvollzug"
 short: "JVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/327"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2016-03-24"
 in_force_since: "1975-05-01"
@@ -13,14 +13,14 @@ source_format: "pdf"
 
 # Nr. 327 Verordnung über den Justizvollzug 
 
-## vom 12. Dezember 2006* (Stand 1. Januar 2013)
+## vom 12. Dezember 2006* (Stand 1. Juni 2013)
 
-Der Regierungsrat des Kantons Luzern, gestützt auf die §§ 287<sup>ter</sup> Absatz 2, 287<sup>quater</sup> Absatz 1 und 287<sup>quinquies</sup> des Gesetzes über den Straf- und Massnahmenvollzug vom 3. Juni 1957[^vom_12_dezember_2006_stand_1_januar_2013-1],[^vom_12_dezember_2006_stand_1_januar_2013-2] auf Antrag des Justiz- und Sicherheitsdepartementes,
+Der Regierungsrat des Kantons Luzern, gestützt auf die §§ 287<sup>ter</sup> Absatz 2, 287<sup>quater</sup> Absatz 1 und 287<sup>quinquies</sup> des Gesetzes über den Straf- und Massnahmenvollzug vom 3. Juni 1957[^vom_12_dezember_2006_stand_1_juni_2013-1],[^vom_12_dezember_2006_stand_1_juni_2013-2] auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2006_stand_1_januar_2013-1]: SRL Nr. 305
-[^vom_12_dezember_2006_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358). 
+[^vom_12_dezember_2006_stand_1_juni_2013-1]: SRL Nr. 305
+[^vom_12_dezember_2006_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358). 
 
 ## I. Allgemeines
 
@@ -67,9 +67,10 @@ Die Dienststelle Militär, Zivilschutz und Justizvollzug ist mit ihren Abteilung
 
 #### § 5[^art_5-1] <a id="art-5"></a>
 
-Strafbefehle des Jugendanwalts oder der Jugendanwältin sowie Urteile des Jugendgerichtes und des Obergerichtes im Bereich des Jugendstrafrechts werden von der Jugendanwaltschaft vollzogen.
+Strafbefehle des Jugendanwalts oder der Jugendanwältin sowie Urteile des Jugendgerichtes und des Kantonsgerichtes[^art_5-2] im Bereich des Jugendstrafrechts werden von der Jugendanwaltschaft vollzogen.
 
 [^art_5-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^art_5-2]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde in den §§ 5, 32, 36 und 46 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
 
 ### Vollzugseinrichtungen
 
@@ -249,7 +250,7 @@ Kostentragung
 
 <sup>1</sup> Die verurteilte Person beteiligt sich an den Kosten des tageweisen Vollzuges mit einem Betrag von 30 Franken pro Vollzugstag.
 
-<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Obergerichtes zum Existenzminimum.
+<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Kantonsgerichtes zum Existenzminimum.
 
 ### 3. Halbgefangenschaft
 
@@ -281,7 +282,7 @@ Kostentragung
 
 <sup>1</sup> Erzielt die verurteilte Person während des Vollzuges der Freiheitsstrafe in der Form der Halbgefangenschaft mit ihrer Arbeit einen Lohn, hat sie für den Vollzug einen Kostenbeitrag von 30 Franken zu leisten.
 
-<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Obergerichtes zum Existenzminimum.
+<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Kantonsgerichtes zum Existenzminimum.
 
 #### § 37 <a id="art-37"></a>
 
@@ -856,7 +857,7 @@ Einstellung und Beendigung der gemeinnützigen Arbeit
 
 29
 
-b. Verordnung betreffend die Anordnung von Untersuchungshaft und die Anklageerhebung in Strafverfahren vom 21. Dezember 2004<sup>33</sup>, c. Kantonale Verordnung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen vom 21. Januar 2005<sup>34</sup>, d. Beschluss über die Bekanntgabe von Wirtshausverboten vom 19. Juli 1971<sup>35</sup>, e. Verordnung über den Strafvollzug vom 6. September 1968<sup>36</sup>, f. Verordnung über den Vollzug kurzfristiger Freiheitsstrafen vom 7. April 1975<sup>37</sup>, g. Verordnung über den Vollzug kurzer Freiheitsstrafen durch gemeinnützige Arbeit vom 24. September 1991<sup>38</sup>, h. Verordnung über den Strafvollzug in Halbfreiheit vom 5. Februar 1979<sup>39</sup>, i. Reglement für das Haft- und Untersuchungsgefängnis Grosshof in Kriens vom 8. November 1968<sup>40</sup>, j. Beschluss über die Aufsichtskommission Haft- und Untersuchungsgefängnis Grosshof vom 18. Juni 1999<sup>41</sup>, k. Verordnung über die Schutzaufsicht für Erwachsene vom 7. April 1975<sup>42</sup>.
+b. Verordnung betreffend die Anordnung von Untersuchungshaft und die Anklageerhebung in Strafverfahren vom 21. Dezember 2004<sup>34</sup>, c. Kantonale Verordnung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen vom 21. Januar 2005<sup>35</sup>, d. Beschluss über die Bekanntgabe von Wirtshausverboten vom 19. Juli 1971<sup>36</sup>, e. Verordnung über den Strafvollzug vom 6. September 1968<sup>37</sup>, f. Verordnung über den Vollzug kurzfristiger Freiheitsstrafen vom 7. April 1975<sup>38</sup>, g. Verordnung über den Vollzug kurzer Freiheitsstrafen durch gemeinnützige Arbeit vom 24. September 1991<sup>39</sup>, h. Verordnung über den Strafvollzug in Halbfreiheit vom 5. Februar 1979<sup>40</sup>, i. Reglement für das Haft- und Untersuchungsgefängnis Grosshof in Kriens vom 8. November 1968<sup>41</sup>, j. Beschluss über die Aufsichtskommission Haft- und Untersuchungsgefängnis Grosshof vom 18. Juni 1999<sup>42</sup>, k. Verordnung über die Schutzaufsicht für Erwachsene vom 7. April 1975<sup>43</sup>.
 
 #### § 109 <a id="art-109"></a>
 
@@ -866,22 +867,22 @@ Luzern, 12. Dezember 2006
 
 Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler
 
-<sup>33</sup> <sup>G 2004 639 (SRL Nr. 305c)</sup>
+<sup>34</sup> <sup>G 2004 639 (SRL Nr. 305c)</sup>
 
-<sup>34</sup> <sup>G 2005 12 (SRL Nr. 305d)</sup>
+<sup>35</sup> <sup>G 2005 12 (SRL Nr. 305d)</sup>
 
-<sup>35</sup> <sup>V XVIII 179 (SRL Nr. 317)</sup>
+<sup>36</sup> <sup>V XVIII 179 (SRL Nr. 317)</sup>
 
-<sup>36</sup> <sup>V XVII 560 (SRL Nr. 326)</sup>
+<sup>37</sup> <sup>V XVII 560 (SRL Nr. 326)</sup>
 
-<sup>37</sup> <sup>G 1975 87 (SRL Nr. 327)</sup>
+<sup>38</sup> <sup>G 1975 87 (SRL Nr. 327)</sup>
 
-<sup>38</sup> <sup>G 1991 278 (SRL Nr. 327a)</sup>
+<sup>39</sup> <sup>G 1991 278 (SRL Nr. 327a)</sup>
 
-<sup>39</sup> <sup>G 1979 10 (SRL Nr. 328)</sup>
+<sup>40</sup> <sup>G 1979 10 (SRL Nr. 328)</sup>
 
-<sup>40</sup> <sup>V XVII 590 (SRL Nr. 330)</sup>
+<sup>41</sup> <sup>V XVII 590 (SRL Nr. 330)</sup>
 
-<sup>41</sup> <sup>G 1999 203 (SRL Nr. 331)</sup>
+<sup>42</sup> <sup>G 1999 203 (SRL Nr. 331)</sup>
 
-<sup>42</sup> <sup>G 1975 91 (SRL Nr. 333)</sup>
+<sup>43</sup> <sup>G 1975 91 (SRL Nr. 333)</sup>
