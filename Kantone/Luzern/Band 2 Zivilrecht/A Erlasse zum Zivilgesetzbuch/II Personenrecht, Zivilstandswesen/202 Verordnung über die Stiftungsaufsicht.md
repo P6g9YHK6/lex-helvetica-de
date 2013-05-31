@@ -3,7 +3,7 @@ canton: "LU"
 nr: "202"
 title: "Verordnung über die Stiftungsaufsicht"
 link: "https://srl.lu.ch/app/de/texts_of_law/202"
-version_date: "2006-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2006-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 202 Verordnung über die Stiftungsaufsicht 
 
-## vom 25. September 2001* (Stand 1. Januar 2006)
+## vom 25. September 2001* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 98 Absatz 2b des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_200-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf § 98 Absatz 2b des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_juni_2013-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_25_september_2001_stand_1_januar_200-1]: SRL Nr. 200
+[^vom_25_september_2001_stand_1_juni_2013-1]: SRL Nr. 200
 
 ## I. Geltungsbereich
 
@@ -41,9 +41,10 @@ beschliesst:
 
 <sup>2</sup> Das Handelsregisteramt leitet einen Satz der Stiftungsunterlagen an die von ihm als zuständig erachtete Aufsichtsbehörde weiter. Die Behörde bestätigt die Aufsichtsübernahme schriftlich.
 
-<sup>3</sup> Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt das Handelsregisteramt Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt die als zuständig erachtete Aufsichtsbehörde die Aufsichtsübernahme ab, unterbreitet das Handelsregisteramt die Angelegenheit dem Obergericht zum Entscheid.[^art_2-1]
+<sup>3</sup> Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt das Handelsregisteramt Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt die als zuständig erachtete Aufsichtsbehörde die Aufsichtsübernahme ab, unterbreitet das Handelsregisteramt die Angelegenheit dem Kantonsgericht[^art_2-1] zum Entscheid.[^art_2-2]
 
-[^art_2-1]: Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
+[^art_2-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
+[^art_2-2]: Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
 
 ### § 3 Aufgaben der Aufsichtsbehörde <a id="art-3"></a>
 
