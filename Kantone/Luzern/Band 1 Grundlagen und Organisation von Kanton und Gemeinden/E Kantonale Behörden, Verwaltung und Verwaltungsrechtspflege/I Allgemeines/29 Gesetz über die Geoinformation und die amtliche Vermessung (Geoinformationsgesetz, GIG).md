@@ -4,7 +4,7 @@ nr: "29"
 title: "Gesetz über die Geoinformation und die amtliche Vermessung"
 short: "Geoinformationsgesetz, GIG"
 link: "https://srl.lu.ch/app/de/texts_of_law/29"
-version_date: "2008-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2003-09-08"
 in_force_since: "2006-07-01"
@@ -13,21 +13,20 @@ source_format: "pdf"
 
 # Nr. 29 Gesetz über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) 
 
-## vom 8. September 2003* (Stand 1. Januar 2008)
+## vom 8. September 2003* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^vom_8_september_2003_stand_1_januar_2008-1] , nach Einsicht in die Botschaft des Regierungsrates vom 20. Dezember 2002 ,
+gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^vom_8_september_2003_stand_1_juni_2013-1], nach Einsicht in die Botschaft des Regierungsrates vom 20. Dezember 2002[^vom_8_september_2003_stand_1_juni_2013-2],
 
 beschliesst:
 
-[^vom_8_september_2003_stand_1_januar_2008-1]: SR 210
+[^vom_8_september_2003_stand_1_juni_2013-1]: SR 210
+[^vom_8_september_2003_stand_1_juni_2013-2]: GR 2006 65
 
 ## I. Allgemeine Bestimmungen
 
-### 2
-
-#### § 1 Zweck und Inhalt <a id="art-1"></a>
+### § 1 Zweck und Inhalt <a id="art-1"></a>
 
 <sup>1</sup> Dieses Gesetz bezweckt die Sicherstellung einer nachhaltigen und geordneten Erhebung und Nutzung raumbezogener Daten.
 
@@ -39,19 +38,19 @@ beschliesst:
 
 <sup>5</sup> Es schafft die Voraussetzungen für die Zusammenarbeit zwischen Bund, Kantonen und Gemeinden. 2
 
-#### § 2 Unterstellte Behörden <a id="art-2"></a>
+### § 2 Unterstellte Behörden <a id="art-2"></a>
 
 <sup>1</sup> Dem Gesetz sind die Behörden des Kantons und der Gemeinden sowie die Personen unterstellt, die mit öffentlichen Aufgaben betraut sind, soweit nicht besondere Regelungen vorgehen.
 
 <sup>2</sup> Der Regierungsrat kann einzelne Verwaltungsorgane vom Geltungsbereich ausnehmen.
 
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
 Begriffe Im Anwendungsbereich dieses Gesetzes gelten folgende Begriffsbestimmungen: a. Daten verwalten heisst Daten erfassen, pflegen, aktualisieren, verfügbar machen und sichern. b. Raumbezogene Daten beschreiben mit einem bestimmten Zeitbezug die Ausdehnung und die Eigenschaften bestimmter Räume und Objekte, insbesondere hinsichtlich Lage, Beschaffenheit, Nutzung und Rechtsverhältnissen. Sie werden in ihrer Gesamtheit als Geoinformation bezeichnet. Sie können rechtliche Wirkungen haben.[^art_3-1] c. Datensätze sind Daten, die einheitlich strukturiert sind und ein oder mehrere Themen betreffen. d. Datenmodelle sind digitale Abbildungen der Wirklichkeit. Sie legen die Struktur des Datenangebots und die Ordnungskriterien zur Darstellung der Daten fest. e. Datenbanken sind nach bestimmten Kriterien geordnete Sammlungen von Datensätzen. f. Geografische Informationssysteme (GIS) sind digitale Systeme, mit denen raumbezogene Daten erfasst, analysiert, geordnet, verknüpft, modelliert und gespeichert werden. g. Als amtliche Vermessungen gelten die zur Anlage und Führung des Grundbuchs vom Bund anerkannten Vermessungen. h. Inhaber oder Inhaberin einer Datensammlung ist jenes Organ, das über den Zweck und den Inhalt einer Datensammlung entscheidet.
 
 [^art_3-1]: Fassung gemäss Statistikgesetz vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 66).
 
-#### § 4 Regierungsrat <a id="art-4"></a>
+### § 4 Regierungsrat <a id="art-4"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt die Organisations- und Vollzugsvorschriften, soweit sie zum Vollzug des Bundesrechts und dieses Gesetzes notwendig sind.
 
@@ -61,13 +60,13 @@ Begriffe Im Anwendungsbereich dieses Gesetzes gelten folgende Begriffsbestimmung
 
 <sup>4</sup> Er erlässt Weisungen über Datenmodelle und Schnittstellen für raumbezogene Daten, insbesondere für Planungen von Richt- und Nutzungsplänen, Strassen- und Baulinienplänen sowie Entwässerungs- und Leitungsplänen.
 
-#### § 5 Zuständiges Departement <a id="art-5"></a>
+### § 5 Zuständiges Departement <a id="art-5"></a>
 
 <sup>1</sup> Das zuständige Departement hat die Aufsicht über die Verwaltung der raumbezogenen Daten und den Vollzug der amtlichen Vermessung.
 
 <sup>2</sup> Das zuständige Departement a. erlässt die für den Vollzug notwendigen Weisungen, b. erteilt der Dienststelle gemäss § 6 den Leistungsauftrag und legt darin die Art und Weise der Auftragserfüllung fest, c. stellt die Zusammenarbeit mit Bund, Kantonen und Gemeinden sicher, d. genehmigt das Vermessungswerk, womit dessen Bestandteile die Eigenschaft öffentlicher Urkunden erlangen.
 
-#### § 6 Zuständige kantonale Dienststelle <a id="art-6"></a>
+### § 6 Zuständige kantonale Dienststelle <a id="art-6"></a>
 
 <sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichnete kantonale Dienststelle, im Folgenden Dienststelle genannt, verwaltet kantonale raumbezogene Daten. Sie leitet, koordiniert und überwacht die Arbeiten betreffend die Geoinformation und die amtliche Vermessung.
 
@@ -79,25 +78,25 @@ Begriffe Im Anwendungsbereich dieses Gesetzes gelten folgende Begriffsbestimmung
 
 <sup>5</sup> Sie entscheidet erstinstanzlich bezüglich der kantonalen raumbezogenen Daten, insbesondere über die Daten der amtlichen Vermessung, soweit keine andere Zuständigkeit festgelegt ist.
 
-#### § 6a[^art_6a-1] <a id="art-6a"></a>
+### § 6a[^art_6a-1] <a id="art-6a"></a>
 
 Zuständige Stelle der Gemeinde Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat. 4
 
 [^art_6a-1]: Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-#### § 7 Dienstleistungen <a id="art-7"></a>
+### § 7 Dienstleistungen <a id="art-7"></a>
 
 <sup>1</sup> Die Dienststelle kann Dienstleistungen für Gemeinden und Dritte erbringen. Sie stellt dafür grundsätzlich auf der Basis der Vollkosten Rechnung.
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere. Er kann auch marktgerechte Preise vorsehen.
 
-#### § 8 Verknüpfung raumbezogener Daten <a id="art-8"></a>
+### § 8 Verknüpfung raumbezogener Daten <a id="art-8"></a>
 
 <sup>1</sup> Raumbezogene Daten dürfen in einem geografischen Informationssystem miteinander verknüpft werden, wenn öffentliche Interessen, insbesondere der Schutz der Polizeigüter, dies gebieten.
 
 <sup>2</sup> Besteht die Gefahr, dass durch Verknüpfungen von Daten Personen ohne grösseren Aufwand bestimmbar sind, gelten die Vorschriften des Bundes und des Kantons über den Datenschutz.
 
-#### § 9 Datenschutz <a id="art-9"></a>
+### § 9 Datenschutz <a id="art-9"></a>
 
 <sup>1</sup> Werden Personendaten bearbeitet, gelten die Vorschriften des Bundes und des Kantons über den Datenschutz. Der Inhaber oder die Inhaberin einer Datensammlung hat dafür Gewähr zu leisten, dass er oder sie die datenschutzrechtlichen Bestimmungen einhält.
 
@@ -107,17 +106,17 @@ Zuständige Stelle der Gemeinde Sofern die Gemeinde in ihren rechtsetzenden Erla
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere.
 
-#### § 10 Öffentlichkeit und Abgabe von Daten <a id="art-10"></a>
+### § 10 Öffentlichkeit und Abgabe von Daten <a id="art-10"></a>
 
 <sup>1</sup> Raumbezogene Daten sind unter Vorbehalt besonderer Regelungen öffentlich. Sie können in digitalisierter Form veröffentlicht und abgegeben werden. Die Dienststelle kann die Abgabe mit Bedingungen und Auflagen verbinden. Sie trifft die geeigneten Massnahmen zur Verhinderung einer missbräuchlichen Verwendung.
 
 <sup>2</sup> Der Regierungsrat kann dazu Einzelheiten regeln. 5
 
-#### § 11 <a id="art-11"></a>
+### § 11 <a id="art-11"></a>
 
 Datenbezug Wer kantonale raumbezogene Daten verwendet oder bearbeitet, hat die entsprechenden Weisungen einzuhalten, insbesondere jene über die Datenmodelle und die Schnittstellen.
 
-#### § 12 Gewerbliche Verwendung und Verwertung; Zugriff auf Daten <a id="art-12"></a>
+### § 12 Gewerbliche Verwendung und Verwertung; Zugriff auf Daten <a id="art-12"></a>
 
 <sup>1</sup> Die Dienststelle bewilligt die gewerbliche Verwendung und Verwertung der kantonalen raumbezogenen Daten. Sie kann die Abgabe mit Bedingungen und Auflagen verbinden. Vorbehalten bleibt das Bundesrecht.
 
@@ -127,7 +126,7 @@ Datenbezug Wer kantonale raumbezogene Daten verwendet oder bearbeitet, hat die e
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere.
 
-#### § 13 <a id="art-13"></a>
+### § 13 <a id="art-13"></a>
 
 Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszeichen
 
@@ -135,11 +134,11 @@ Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszei
 
 <sup>2</sup> Grenz- und Vermessungszeichen können im Grundbuch angemerkt werden.
 
-#### § 14 <a id="art-14"></a>
+### § 14 <a id="art-14"></a>
 
-Vergabe öffentlicher Aufträge Aufträge zur Beschaffung raumbezogener Daten werden nach dem Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998[^art_14-1]  vergeben. 6
+Vergabe öffentlicher Aufträge Aufträge zur Beschaffung raumbezogener Daten werden nach dem Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998[^art_14-1] vergeben. 6
 
-[^art_14-1]: SRL Nr. 733 
+[^art_14-1]: SRL Nr. 733
 
 ## II. Geografisches Informationssystem
 
@@ -221,23 +220,22 @@ Zweck Die Daten der amtlichen Vermessung dienen als Grundlage für den Aufbau un
 
 <sup>2</sup> Das zuständige Departement schliesst mit dem Bund Leistungsaufträge und Leistungsvereinbarungen ab.
 
-### 7
-
-#### § 26 Bereinigung von Kantons- und Gemeindegrenzen <a id="art-26"></a>
+### § 26 Bereinigung von Kantons- und Gemeindegrenzen <a id="art-26"></a>
 
 <sup>1</sup> Für Verträge über Grenzbereinigungen zwischen den Kantonen ist der Regierungsrat zuständig.
 
 <sup>2</sup> Für Verträge über Grenzbereinigungen zwischen den Gemeinden sind diese zuständig. Die beteiligten Grundeigentümerinnen und -eigentümer sind anzuhören.[^art_26-1]
 
-<sup>3</sup> Die entsprechenden Beschlüsse der Gemeinden können innert 20 Tagen seit Beschlussfassung mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
+<sup>3</sup> Die entsprechenden Beschlüsse der Gemeinden können innert 20 Tagen seit Beschlussfassung mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.[^art_26-2]
 
 <sup>4</sup> Der Regierungsrat genehmigt die Grenzbereinigungen und entscheidet in streitigen Fällen.
 
 <sup>5</sup> Der Regierungsrat regelt das Nähere.
 
 [^art_26-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_26-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-#### § 27 Beschädigung von Grenz- und Vermessungszeichen <a id="art-27"></a>
+### § 27 Beschädigung von Grenz- und Vermessungszeichen <a id="art-27"></a>
 
 <sup>1</sup> Bevor Arbeiten ausgeführt werden, bei denen Grenz- oder Vermessungszeichen unsichtbar gemacht oder beschädigt werden könnten, ist die von der Dienststelle bezeichnete Stelle zu benachrichtigen. Diese veranlasst die nötigen Vorkehren.
 
@@ -245,7 +243,7 @@ Zweck Die Daten der amtlichen Vermessung dienen als Grundlage für den Aufbau un
 
 <sup>3</sup> Die Verursacherinnen und Verursacher tragen die Kosten der Rekonstruktion von Grenz- und Vermessungszeichen. Soweit nicht festgestellt werden kann, wer die Veränderung oder Beschädigung verursacht hat, tragen die beteiligten Grundeigentümerinnen und -eigentümer die Kosten.
 
-#### § 28 Einspracheverfahren <a id="art-28"></a>
+### § 28 Einspracheverfahren <a id="art-28"></a>
 
 <sup>1</sup> Nach Abschluss einer Ersterhebung oder einer Erneuerung, bei der Grundeigentümerinnen und -eigentümer in ihren Rechten berührt sind, führt die Dienststelle ein Auflage- und Einspracheverfahren durch, damit offensichtliche Fehler bei der Grenzziehung bereinigt werden können.
 
@@ -255,13 +253,13 @@ Zweck Die Daten der amtlichen Vermessung dienen als Grundlage für den Aufbau un
 
 <sup>4</sup> Vorbehalten bleiben Grenzstreitigkeiten, die von Zivilgerichten nach der Zivilprozessordnung beurteilt werden.
 
-#### § 29 Vereinfachtes Verfahren <a id="art-29"></a>
+### § 29 Vereinfachtes Verfahren <a id="art-29"></a>
 
 <sup>1</sup> Werden offensichtlich keine schutzwürdigen privaten Interessen Dritter und keine wesentlichen öffentlichen Interessen berührt, kann die Dienststelle auf die öffentliche Bekanntmachung und Auflage verzichten.
 
 <sup>2</sup> Den betroffenen Grundeigentümerinnen und -eigentümern ist Gelegenheit zu geben, im Sinn von § 28 Absatz 3 Einsprache zu erheben.
 
-#### § 30 Übertragung von Aufgaben an die Gemeinden <a id="art-30"></a>
+### § 30 Übertragung von Aufgaben an die Gemeinden <a id="art-30"></a>
 
 <sup>1</sup> Der Regierungsrat kann die Durchführung der amtlichen Vermessung durch öffentlichrechtlichen Vertrag den Gemeinden übertragen. Die Gemeinden handeln in diesem Fall in eigenem Namen und auf eigene Kosten, soweit nicht die verursachenden Personen oder die Grundeigentümerinnen und -eigentümer die Kosten tragen. Sie vereinnahmen die vom Regierungsrat festgelegten Gebühren.
 
@@ -271,7 +269,7 @@ Zweck Die Daten der amtlichen Vermessung dienen als Grundlage für den Aufbau un
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere. 10
 
-#### § 31 <a id="art-31"></a>
+### § 31 <a id="art-31"></a>
 
 Pfandrecht Für die Kosten der amtlichen Vermessung und der Anordnungen gemäss § 24 Absatz 2 besteht an den betreffenden Grundstücken ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit.
 
@@ -307,7 +305,7 @@ Pfandrecht Für die Kosten der amtlichen Vermessung und der Anordnungen gemäss 
 
 <sup>1</sup> Die gebührenpflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen. Gegen den Entscheid kann innert 30 Tagen Einsprache erhoben werden.
 
-<sup>2</sup> Im Übrigen gilt das Gebührengesetz vom 14. September 1993[^art_36-1] .
+<sup>2</sup> Im Übrigen gilt das Gebührengesetz vom 14. September 1993[^art_36-1].
 
 <sup>3</sup> Für Streitigkeiten über privatrechtliche Vergütungen gelten die Verfahrensvorschriften des Zivilprozessrechts.
 
@@ -317,19 +315,21 @@ Pfandrecht Für die Kosten der amtlichen Vermessung und der Anordnungen gemäss 
 
 ### § 37 <a id="art-37"></a>
 
-Verfahren Soweit das Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_37-1]  (VRG).
+Verfahren Soweit das Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_37-1] (VRG).
 
 [^art_37-1]: SRL Nr. 40
 
 ### § 38 <a id="art-38"></a>
 
-Rechtsmittel Gegen Entscheide nach den §§ 6 Absatz 5, 10, 12, 24 Absatz 2, 26 Absatz 4, 27 Absatz 3 und 28 dieses Gesetzes und gegen Einspracheentscheide über Gebühren ist die Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
+Rechtsmittel Gegen Entscheide nach den §§ 6 Absatz 5, 10, 12, 24 Absatz 2, 26 Absatz 4, 27 Absatz 3 und 28 dieses Gesetzes und gegen Einspracheentscheide über Gebühren ist die Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) an das Kantonsgericht[^art_38-1] zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
+
+[^art_38-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
 
 ### § 39 Verletzung von Schutzrechten <a id="art-39"></a>
 
-<sup>1</sup> Mit Busse[^art_39-1]  wird bestraft, wer geschützte GIS-Datenbanken ohne Berechtigung vorsätzlich oder fahrlässig a. unter einer falschen oder einer andern als der vom Inhaber oder der Inhaberin der Daten bestimmten Bezeichnung verwendet, b. veröffentlicht oder ändert, c. zur Schaffung einer GIS-Datenbank zweiter Hand verwendet, d. auf irgendeine Weise herstellt, anbietet, veräussert oder sonst wie verbreitet. 12
+<sup>1</sup> Mit Busse[^art_39-1] wird bestraft, wer geschützte GIS-Datenbanken ohne Berechtigung vorsätzlich oder fahrlässig a. unter einer falschen oder einer andern als der vom Inhaber oder der Inhaberin der Daten bestimmten Bezeichnung verwendet, b. veröffentlicht oder ändert, c. zur Schaffung einer GIS-Datenbank zweiter Hand verwendet, d. auf irgendeine Weise herstellt, anbietet, veräussert oder sonst wie verbreitet. 12
 
-<sup>2</sup> Mit Busse[^art_39-2]  wird bestraft, wer sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten GIS-Datenbanken anzugeben.
+<sup>2</sup> Mit Busse[^art_39-2] wird bestraft, wer sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten GIS-Datenbanken anzugeben.
 
 [^art_39-1]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
 [^art_39-2]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
@@ -338,7 +338,7 @@ Rechtsmittel Gegen Entscheide nach den §§ 6 Absatz 5, 10, 12, 24 Absatz 2, 26 
 
 ### § 40 <a id="art-40"></a>
 
-Aufhebung bisherigen Rechts Das Dekret über die Grundbuchvermessung vom 18. Februar 1930[^art_40-1]  wird aufgehoben.
+Aufhebung bisherigen Rechts Das Dekret über die Grundbuchvermessung vom 18. Februar 1930[^art_40-1] wird aufgehoben.
 
 [^art_40-1]: G XI 187 (SRL Nr. 240)
 
@@ -373,7 +373,7 @@ Vollzug Insoweit und solange die neuen Anwendungs- und Ausführungsbestimmungen 
 
 ### § 44 <a id="art-44"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum[^art_44-1] .
+Inkrafttreten Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum[^art_44-1].
 
 Luzern, 8. September 2003
 
