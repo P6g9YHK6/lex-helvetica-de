@@ -3,7 +3,7 @@ canton: "LU"
 nr: "26c"
 title: "Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz"
 link: "https://www.lexfind.ch/fe/de/tol/11766"
-version_date: "2010-03-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 in_force_since: "2010-03-01"
 source_format: "pdf"
@@ -11,17 +11,17 @@ source_format: "pdf"
 
 # Nr. 26c Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz 
 
-## vom 10. Dezember 2002* (Stand 1. März 2010)
+## vom 10. Dezember 2002* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 20 des Informatikgesetzes vom 7. März 2005[^vom_10_dezember_2002_stand_1_märz_2010-1] sowie § 81 des Personalgesetzes vom 26. Juni 2001[^vom_10_dezember_2002_stand_1_märz_2010-2],[^vom_10_dezember_2002_stand_1_märz_2010-3] auf Antrag des Finanzdepartementes sowie des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf § 20 des Informatikgesetzes vom 7. März 2005[^vom_10_dezember_2002_stand_1_juni_2013-1] sowie § 81 des Personalgesetzes vom 26. Juni 2001[^vom_10_dezember_2002_stand_1_juni_2013-2],[^vom_10_dezember_2002_stand_1_juni_2013-3] auf Antrag des Finanzdepartementes sowie des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_10_dezember_2002_stand_1_märz_2010-1]: SRL Nr. 26
-[^vom_10_dezember_2002_stand_1_märz_2010-2]: G 2002 305 (SRL Nr. 51)
-[^vom_10_dezember_2002_stand_1_märz_2010-3]: Fassung des Ingresses gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29). 
+[^vom_10_dezember_2002_stand_1_juni_2013-1]: SRL Nr. 26
+[^vom_10_dezember_2002_stand_1_juni_2013-2]: G 2002 305 (SRL Nr. 51)
+[^vom_10_dezember_2002_stand_1_juni_2013-3]: Fassung des Ingresses gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -33,23 +33,20 @@ Zweck
 
 <sup>2</sup> Sie hat zum Zweck, die sensitiven Datenbestände zu schützen, den sicheren und wirtschaftlichen Einsatz der Informatikmittel zu gewährleisten sowie die Persönlichkeitsrechte der Anwenderinnen und Anwender zu wahren.
 
-### 5
-
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
 2
 
 Funktionsfähigkeit, die Vertraulichkeit und die Verfügbarkeit der Informatikmittel betroffen sind, unterstehen ihr auch die Behördenmitglieder.[^art_2-1]
 
-<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die im Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen sowie die Universität.
+<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die im Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen sowie die Universität.[^art_2-2]
 
 <sup>3</sup> Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit sie Informatikmittel des Kantons Luzern benutzen.
 
 [^art_2-1]: Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
+[^art_2-2]: Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
 
-### 8 .
-
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
 Begriffe
 
@@ -57,10 +54,11 @@ Begriffe
 
 <sup>2</sup> Der Begriff der Informatikmittel sowie die Organisation und die Verantwortung für die Informatik richten sich nach dem Informatikgesetz vom 7. März 2005[^art_3-1].[^art_3-2]
 
-<sup>3</sup> Der Begriff der Personendaten richtet sich nach dem Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990
+<sup>3</sup> Der Begriff der Personendaten richtet sich nach dem Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_3-3].
 
 [^art_3-1]: SRL Nr. 26
 [^art_3-2]: Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
+[^art_3-3]: SRL Nr. 38
 
 ## II. Grundsätze
 
@@ -93,19 +91,19 @@ Grundsätze
 [^art_6-1]: Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
 [^art_6-2]: Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
 
-### § 7 <a id="art-7"></a>
+### § 7[^art_7-1] <a id="art-7"></a>
 
 4
 
-### .
+[^art_7-1]: Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
 
-#### § 8 <a id="art-8"></a>
+### § 8 <a id="art-8"></a>
 
 Missbrauch der Informatikmittel
 
 <sup>1</sup> Missbräuchlich ist jede Verwendung der Informatikmittel, die a. gegen diese Verordnung verstösst, b. gegen andere Bestimmungen der Rechtsordnung verstösst, c. Rechte Dritter verletzt.
 
-<sup>2</sup> Missbräuchlich sind insbesondere folgende Handlungen: a. Einrichten, Anschliessen oder Installation nicht bewilligter Informatikmittel, b. Manipulation von Informatikmitteln des Kantons, c. Vorkehrungen zur Störung des Betriebs von Computern oder Netzwerken, d. Erstellen, Speichern, Ausführen und Verbreiten von Fernsteuerungs-, Spionage- und Virenprogrammen (z.B. Viren, Trojanische Pferde, Würmer oder Scripte), e. Versendung von E-Mails in Täuschungs- oder Belästigungsabsicht und private Massenversendungen, f. Zugreifen auf Daten mit rassistischem, sexistischem oder pornografischem Inhalt sowie deren Erfassung, Verarbeitung, Speicherung und Übermittlung, soweit die Handlungen nicht im Rahmen eines dienstlichen Auftrags erfolgen,[^art_8-1] g. widerrechtliches Kopieren von Daten oder Software jeglicher Art, h. widerrechtliches Bereitstellen und Verbreiten von urheberrechtlich geschützten Werken jeglicher Art (insbesondere Filme, Musik und Fotos)[^art_8-2]
+<sup>2</sup> Missbräuchlich sind insbesondere folgende Handlungen: a. Einrichten, Anschliessen oder Installation nicht bewilligter Informatikmittel, b. Manipulation von Informatikmitteln des Kantons, c. Vorkehrungen zur Störung des Betriebs von Computern oder Netzwerken, d. Erstellen, Speichern, Ausführen und Verbreiten von Fernsteuerungs-, Spionage- und Virenprogrammen (z.B. Viren, Trojanische Pferde, Würmer oder Scripte), e. Versendung von E-Mails in Täuschungs- oder Belästigungsabsicht und private Massenversendungen, f. Zugreifen auf Daten mit rassistischem, sexistischem oder pornografischem Inhalt sowie deren Erfassung, Verarbeitung, Speicherung und Übermittlung, soweit die Handlungen nicht im Rahmen eines dienstlichen Auftrags erfolgen,[^art_8-1] g. widerrechtliches Kopieren von Daten oder Software jeglicher Art, h. widerrechtliches Bereitstellen und Verbreiten von urheberrechtlich geschützten Werken jeglicher Art (insbesondere Filme, Musik und Fotos)[^art_8-2].
 
 [^art_8-1]: Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
 [^art_8-2]: Eingefügt durch Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
@@ -118,13 +116,13 @@ Missbrauch der Informatikmittel
 
 <sup>4</sup> Es werden folgende Daten protokolliert: a. Internetzugriffe: Benutzername, aufgerufene Internet-Adressen, Zugriffszeit, Zugriffsdauer, Grösse der heruntergeladenen Dateien, b. E-Mail-Verkehr: Absenderadresse, Empfängeradresse, Betreffzeile, Datum, Zeit, Grösse des E-Mails und allfälliger Attachments, c. Datensammlungen: Benutzername, Zugriffszeit und personenbezogenes Merkmal, d. Zugriffe auf Informationen, die als «geheim» gekennzeichnet sind.<sup>17</sup>
 
-<sup>5</sup> Personenbezogene Protokolldaten sind während sechs Monaten aufzubewahren und anschliessend zu vernichten. Zu den Protokolldaten haben ausschliesslich die dazu speziell autorisierten Systemverantwortlichen Zugang. <sup>18</sup>
+<sup>5</sup> Personenbezogene Protokolldaten sind während sechs Monaten aufzubewahren und anschliessend zu vernichten. Zu den Protokolldaten haben ausschliesslich die dazu speziell autorisierten Systemverantwortlichen Zugang.<sup>18</sup>
 
-<sup>6</sup> Der Inhalt von E-Mails und Attachments darf ohne Zustimmung der betroffenen Anwenderinnen und Anwender nicht gelesen werden. <sup>19</sup>
+<sup>6</sup> Der Inhalt von E-Mails und Attachments darf ohne Zustimmung der betroffenen Anwenderinnen und Anwender nicht gelesen werden.<sup>19</sup>
 
-<sup>7</sup> Der Leiter oder die Leiterin der Dienstelle Informatik beantragt bei dem oder der Datenschutzbeauftragten die Bewilligung der Autorisation der Systemverantwortlichen nach Absatz 5 und § 10 Absatz 1. <sup>20</sup>
+<sup>7</sup> Der Leiter oder die Leiterin der Dienstelle Informatik beantragt bei dem oder der Datenschutzbeauftragten die Bewilligung der Autorisation der Systemverantwortlichen nach Absatz 5 und § 10 Absatz 1.<sup>20</sup>
 
-### § 10 <sup>21</sup> <a id="art-10"></a>
+### § 10<sup>21</sup> <a id="art-1021"></a>
 
 Sicherheit, Funktionsfähigkeit, Vertraulichkeit und Verfügbarkeit der Informatikmittel
 
@@ -133,8 +131,6 @@ Sicherheit, Funktionsfähigkeit, Vertraulichkeit und Verfügbarkeit der Informat
 <sup>2</sup> Die Protokolldaten sind in anonymisierter Form auszuwerten. Rückschlüsse auf bestimmte Anwenderinnen und Anwender dürfen nicht möglich sein.
 
 <sup>3</sup> Werden Störungen festgestellt, welche die technische Sicherheit, die Funktionsfähigkeit, die Vertraulichkeit oder die Verfügbarkeit der Informatikmittel ernsthaft gefährden, dürfen die Protokolldaten ausnahmsweise personenbezogen ausgewertet werden, sofern dies zur Störungsbehebung unumgänglich ist. Der oder die Organisations- und Informatikbeauftragte informiert die betroffenen Anwenderinnen und Anwender unverzüglich über Tatsache und Umfang der personenbezogenen Auswertung.
-
-<sup>4</sup> Bei personenbezogenen Auswertungen hat der Leiter oder die Leiterin der Dienststelle Informatik die vorgängige Einwilligung der nach § 11 Absatz 1 zuständigen Behörde
 
 <sup>17</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).</sup>
 
@@ -146,7 +142,7 @@ Sicherheit, Funktionsfähigkeit, Vertraulichkeit und Verfügbarkeit der Informat
 
 <sup>21</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).</sup> 6
 
-einzuholen und dieser sowie der oder dem Datenschutzbeauftragten nachträglich Bericht über die durchgeführte Untersuchung und die allenfalls getroffenen Massnahmen zu erstatten. Kann die Einwilligung vorgängig nicht eingeholt werden, darf die Auswertung durchgeführt werden, sofern die Gewährleistung der technischen Sicherheit, der Funktionsfähigkeit, der Vertraulichkeit und der Verfügbarkeit der Informatikmittel keinen Aufschub erlaubt.
+<sup>4</sup> Bei personenbezogenen Auswertungen hat der Leiter oder die Leiterin der Dienststelle Informatik die vorgängige Einwilligung der nach § 11 Absatz 1 zuständigen Behörde einzuholen und dieser sowie der oder dem Datenschutzbeauftragten nachträglich Bericht über die durchgeführte Untersuchung und die allenfalls getroffenen Massnahmen zu erstatten. Kann die Einwilligung vorgängig nicht eingeholt werden, darf die Auswertung durchgeführt werden, sofern die Gewährleistung der technischen Sicherheit, der Funktionsfähigkeit, der Vertraulichkeit und der Verfügbarkeit der Informatikmittel keinen Aufschub erlaubt.
 
 ### 7
 
@@ -154,7 +150,7 @@ einzuholen und dieser sowie der oder dem Datenschutzbeauftragten nachträglich B
 
 Vollzug
 
-<sup>1</sup> Für die Überprüfung des Vollzugs dieser Verordnung mittels Auswertung der Protokolldaten sind die Departementssekretärinnen und -sekretäre, der Staatsschreiber oder die Staatsschreiberin und die Präsidentinnen und Präsidenten des Obergerichtes und des Verwaltungsgerichtes zuständig.
+<sup>1</sup> Für die Überprüfung des Vollzugs dieser Verordnung mittels Auswertung der Protokolldaten sind die Departementssekretärinnen und -sekretäre, der Staatsschreiber oder die Staatsschreiberin und der Präsident oder die Präsidentin des Kantonsgerichtes zuständig.<sup>23</sup>
 
 <sup>2</sup> Die gemäss Absatz 1 zuständige Behörde kann beim Leiter oder der Leiterin der Dienststelle Informatik mittels der in § 9 erwähnten Protokolldaten anonyme Plausibilitätskontrollen (Stichproben) über eine jeweils beschränkte Benutzungsdauer durchführen lassen, um den Vollzug dieser Verordnung zu überprüfen.
 
@@ -165,6 +161,8 @@ Vollzug
 <sup>5</sup> Die Auswertungsresultate werden ausschliesslich der gemäss Absatz 1 zuständigen Behörde bekannt gegeben und sind streng vertraulich zu behandeln. Diese informiert die von der Auswertung der Protokolle betroffenen Personen über die sie betreffenden Ergebnisse der Auswertung, ausser wenn eine solche Information im Rahmen eines Ermittlungs- oder Strafverfahrens erfolgt und die Strafprozessordnung darauf Anwendung findet.
 
 <sup>22</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).</sup>
+
+<sup>23</sup> <sup>Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).</sup>
 
 ## V. Schlussbestimmungen
 
