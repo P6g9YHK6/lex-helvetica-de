@@ -4,7 +4,7 @@ nr: "27"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 short: "Publikationsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/27"
-version_date: "2008-08-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1984-03-20"
 in_force_since: "2003-07-01"
@@ -13,21 +13,19 @@ source_format: "pdf"
 
 # Nr. 27 Gesetz über die amtlichen Veröffentlichungen (Publikationsgesetz) 
 
-## vom 20. März 1984* (Stand 1. August 2008)
+## vom 20. März 1984* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983[^vom_20_märz_1984_stand_1_august_2008-1]
+nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983[^vom_20_märz_1984_stand_1_juni_2013-1],
 
 beschliesst:
 
-[^vom_20_märz_1984_stand_1_august_2008-1]: GR 1983 356
+[^vom_20_märz_1984_stand_1_juni_2013-1]: GR 1983 356
 
 ## I. Allgemeines
 
-### ,
-
-#### § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
 Amtliche Veröffentlichungen
 
@@ -37,11 +35,11 @@ Amtliche Veröffentlichungen
 
 <sup>3</sup> In Notfällen genügt eine vorläufige Bekanntmachung des wesentlichen Inhalts durch Anschlag, Mitteilung an die Medien oder auf andere Weise.
 
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
 2
 
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
 Wirkung Mit dem Tag der amtlichen Veröffentlichung gilt deren Inhalt als bekannt.
 
@@ -93,7 +91,9 @@ a. Veröffentlichung der Erlasse mit rechtsetzendem Inhalt
 
 4
 
-b. die Gesetze und Konkordate sowie Dekrete, soweit diese auch Rechtssätze enthalten, welche in der Volksabstimmung angenommen wurden oder gegen die das Referendum innert der gesetzten Frist nicht zustande kam, c. die übrigen Erlasse rechtsetzenden Inhalts des Kantonsrates, des Regierungsrates, des Erziehungsrates, des Obergerichts und des Verwaltungsgerichts.
+b. die Gesetze und Konkordate sowie Dekrete, soweit diese auch Rechtssätze enthalten, welche in der Volksabstimmung angenommen wurden oder gegen die das Referendum innert der gesetzten Frist nicht zustande kam, c. die übrigen Erlasse rechtsetzenden Inhalts des Kantonsrates, des Regierungsrates, des Erziehungsrates und des Kantonsgerichtes[^art_9-1].
+
+[^art_9-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden die Bezeichnungen «Obergericht» und «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 #### Erscheinungsweise
 
@@ -127,6 +127,8 @@ c. Veröffentlichung einer Auswahl von Entscheiden der obersten Gerichts- und Ve
 
 ##### § 13 <a id="art-13"></a>
 
+<sup>2</sup> In den Luzerner Gerichts- und Verwaltungsentscheiden können auch Weisungen veröffentlicht werden.
+
 ##### § 14 <a id="art-14"></a>
 
 Erscheinungsweise
@@ -139,15 +141,15 @@ Erscheinungsweise
 
 ### 3. Redaktion, Herausgabe und Verbreitung des Luzerner Kantonsblattes und dessen Beilagen 
 
-#### § 15 <a id="art-15"></a>
+#### § 15[^art_15-1] <a id="art-15"></a>
 
 Redaktion
 
-<sup>1</sup> Der Staatskanzlei obliegt, unter Vorbehalt der Absätze 2 und 3, die Gesamtredaktion des Luzerner Kantonsblattes und dessen Beilagen.
+<sup>1</sup> Der Staatskanzlei obliegt, unter Vorbehalt von Absatz 2, die Gesamtredaktion des Luzerner Kantonsblattes und dessen Beilagen.
 
-<sup>2</sup> Dem Obergericht obliegt die Redaktion des gerichtlichen Teils des Luzerner Kantonsblattes und der zu veröffentlichenden Entscheide aus seinem Zuständigkeitsbereich.
+<sup>2</sup> Dem Kantonsgericht obliegt die Redaktion des gerichtlichen Teils des Luzerner Kantonsblattes und der zu veröffentlichenden Entscheide aus seinem Zuständigkeitsbereich.
 
-<sup>3</sup> Dem Verwaltungsgericht obliegt die Redaktion der zu veröffentlichenden Entscheide aus seinem Zuständigkeitsbereich.
+[^art_15-1]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
 #### § 16 <a id="art-16"></a>
 
@@ -164,6 +166,8 @@ Herausgabe
 #### § 17 <a id="art-17"></a>
 
 6
+
+<sup>2</sup> In den Gastgewerbebetrieben ist das Luzerner Kantonsblatt, ohne Beilagen, zur Einsicht aufzulegen.
 
 ## III. Verzeichnis und Herausgabe der geltenden Erlasse 
 
@@ -185,7 +189,7 @@ Herausgabe
 
 <sup>2</sup> Ändert sich die Bezeichnung eines Verwaltungsorgans oder dessen Zuordnung zu einem Departement aufgrund von Organisationsentscheiden des Regierungsrates, passt die Staatskanzlei die Bezeichnungen in den Einzelausgaben der Erlasse an. Eine formelle Änderung der entsprechenden Erlasse ist nicht erforderlich.[^art_19-1]
 
-<sup>3</sup> Die Departemente wirken bei der Nachführung von Erlassen ihres Zuständigkeitsbereichs mit. Sie melden die neuen Bezeichnungen und Zuordnungen umgehend der Staatskanzlei. [^art_19-2]
+<sup>3</sup> Die Departemente wirken bei der Nachführung von Erlassen ihres Zuständigkeitsbereichs mit. Sie melden die neuen Bezeichnungen und Zuordnungen umgehend der Staatskanzlei.[^art_19-2]
 
 [^art_19-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3. 
 [^art_19-2]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3. 
@@ -193,6 +197,8 @@ Herausgabe
 #### 7
 
 ##### § 20 <a id="art-20"></a>
+
+<sup>2</sup> In den Einzelausgaben werden die Fundstellen der Veröffentlichung des Grunderlasses und aller Änderungen mit dem Datum ihres Inkrafttretens als Fussnoten angemerkt. Im Anhang werden alle Änderungen chronologisch verzeichnet.
 
 <sup>3</sup> In den Einzelausgaben können zur Erleichterung der Rechtsanwendung erläuternde Hinweise als Fussnoten aufgenommen werden. Die Einzelausgaben können mit einem Sachregister versehen werden.
 
@@ -232,7 +238,7 @@ Redaktion Die Redaktion der Rechtssammlungen obliegt der Staatskanzlei.
 
 ### § 25 <a id="art-25"></a>
 
-Aufhebung bisherigen Rechts Durch dieses Gesetz wird das Gesetz über die amtlichen Bekanntmachungen vom 30. aufgehoben. Mai 1883[^art_25-1]
+Aufhebung bisherigen Rechts Durch dieses Gesetz wird das Gesetz über die amtlichen Bekanntmachungen vom 30. Mai 1883[^art_25-1] aufgehoben.
 
 [^art_25-1]: G VII 10 und Z I 328
 
