@@ -3,50 +3,56 @@ canton: "LU"
 nr: "772"
 title: "Kantonales Stromversorgungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/772"
-version_date: "2012-06-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2011-12-12"
 in_force_since: "1902-12-05"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 772 Kantonales Stromversorgungsgesetz 
+# Kantonales Stromversorgungsgesetz
 
-## vom 12. Dezember 2011* (Stand 1. Juni 2012)
+vom 12.12.2011 (Stand 01.06.2013)
 
 Der Kantonsrat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 2011[^vom_12_dezember_2011_stand_1_juni_2012-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 2011[^preamble-1],
 
 beschliesst:
 
-[^vom_12_dezember_2011_stand_1_juni_2012-1]: KR 2011 1142
+[^preamble-1]: KR 2011 1142
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### § 1 Gegenstand <a id="art-1"></a>
 
-Gegenstand Das Gesetz regelt den Vollzug des Bundesgesetzes über die Stromversorgung (Stromversorgungsgesetz) vom 23. März 2007[^art_1-1]  und legt die kantonalen Ziele, Zuständigkeiten und Instrumente im Bereich der Stromversorgung fest.
+<sup>1</sup> Das Gesetz regelt den Vollzug des Bundesgesetzes über die Stromversorgung (Stromversorgungsgesetz) vom 23. März 2007[^art_1-1] und legt die kantonalen Ziele, Zuständigkeiten und Instrumente im Bereich der Stromversorgung fest.
 
-[^art_1-1]: SR 734.7
+[^art_1-1]: SR [734.7](https://db.clex.ch/link/Bund/734.7/de)
 
 ### § 2 Grundsatz und Ziele <a id="art-2"></a>
 
 <sup>1</sup> Kanton und Gemeinden setzen sich im Rahmen ihrer Möglichkeiten für eine sichere, ausreichende, wirtschaftliche und umweltverträgliche Versorgung des Kantonsgebietes mit Elektrizität ein.
 
-<sup>2</sup> Anzustreben sind dabei insbesondere: a. die Stärkung der Wettbewerbsfähigkeit der Luzerner Wirtschaft und die Vermeidung von Benachteiligungen für die Wirtschaft und die Regionen des Kantons, b. die sparsame und effiziente Elektrizitätsverwendung, c. die Förderung der Produktion und der Einspeisung von Strom aus erneuerbaren Energieträgern und Abwärme, d. der Einsatz von Technologien, die dem Stand der Technik entsprechen und wirtschaftlich sind, e. die Förderung der Forschung, der Aus- und Weiterbildung sowie der Beratung. 2
+<sup>2</sup> Anzustreben sind dabei insbesondere:
+
+- a. die Stärkung der Wettbewerbsfähigkeit der Luzerner Wirtschaft und die Vermeidung von Benachteiligungen für die Wirtschaft und die Regionen des Kantons,
+- b. die sparsame und effiziente Elektrizitätsverwendung,
+- c. die Förderung der Produktion und der Einspeisung von Strom aus erneuerbaren Energieträgern und Abwärme,
+- d. der Einsatz von Technologien, die dem Stand der Technik entsprechen und wirtschaftlich sind,
+- e. die Förderung der Forschung, der Aus- und Weiterbildung sowie der Beratung.
 
 <sup>3</sup> Kanton und Gemeinden berücksichtigen bei ihren Tätigkeiten die Ziele dieses Gesetzes und arbeiten für dessen Vollzug mit betroffenen Organisationen zusammen.
 
-### § 3 <a id="art-3"></a>
+### § 3 Zuständigkeit <a id="art-3"></a>
 
-Zuständigkeit Die vom Regierungsrat bezeichnete Dienststelle nimmt die Aufgaben und Befugnisse aus diesem Gesetz wahr, soweit nachfolgend nicht eine andere Behörde als zuständig erklärt wird.
+<sup>1</sup> Die vom Regierungsrat bezeichnete Dienststelle nimmt die Aufgaben und Befugnisse aus diesem Gesetz wahr, soweit nachfolgend nicht eine andere Behörde als zuständig erklärt wird.
 
-## II. Netzgebiete, Leistungsaufträge
+## 2 Netzgebiete, Leistungsaufträge
 
 ### § 4 Netzgebiete <a id="art-4"></a>
 
-<sup>1</sup> Der Regierungsrat teilt nach Anhörung der Netzbetreiber und der Netzeigentümer so- wie der Gemeinden den Netzbetreibern flächendeckend die Netzgebiete für das Verteilnetz zu.
+<sup>1</sup> Der Regierungsrat teilt nach Anhörung der Netzbetreiber und der Netzeigentümer sowie der Gemeinden den Netzbetreibern flächendeckend die Netzgebiete für das Verteilnetz zu.
 
 <sup>2</sup> Er berücksichtigt dabei die Eigentumsverhältnisse an den Elektrizitätsnetzen und allfällige vertragliche Regelungen über den Netzbetrieb.
 
@@ -56,11 +62,17 @@ Zuständigkeit Die vom Regierungsrat bezeichnete Dienststelle nimmt die Aufgaben
 
 ### § 5 Leistungsaufträge <a id="art-5"></a>
 
-<sup>1</sup> Der Regierungsrat kann den Netzbetreibern Leistungsaufträge erteilen, namentlich für a. die Sicherstellung der Versorgungssicherheit im Netzbereich, insbesondere mit Massnahmen zur Bewältigung von ausserordentlichen Lagen, b. die Steigerung der Effizienz und die Sparsamkeit der Elektrizitätsverwendung sowie die Förderung der Stromproduktion aus erneuerbaren Energien, c. die Sicherstellung der öffentlichen Beleuchtung, d. die Erbringung von Energiedienstleistungen, e. den Einsatz von Technologien, die dem Stand der Technik entsprechen und wirtschaftlich sind.
+<sup>1</sup> Der Regierungsrat kann den Netzbetreibern Leistungsaufträge erteilen, namentlich für
 
-<sup>2</sup> Die Einzelheiten eines Leistungsauftrags können auch in einer Vereinbarung mit den Netzbetreibern festgelegt werden. 3
+- a. die Sicherstellung der Versorgungssicherheit im Netzbereich, insbesondere mit Massnahmen zur Bewältigung von ausserordentlichen Lagen,
+- b. die Steigerung der Effizienz und die Sparsamkeit der Elektrizitätsverwendung sowie die Förderung der Stromproduktion aus erneuerbaren Energien,
+- c. die Sicherstellung der öffentlichen Beleuchtung,
+- d. die Erbringung von Energiedienstleistungen,
+- e. den Einsatz von Technologien, die dem Stand der Technik entsprechen und wirtschaftlich sind.
 
-## III. Anschlusspflichten
+<sup>2</sup> Die Einzelheiten eines Leistungsauftrags können auch in einer Vereinbarung mit den Netzbetreibern festgelegt werden.
+
+## 3 Anschlusspflichten
 
 ### § 6 Anschlusspflicht innerhalb des Netzgebietes <a id="art-6"></a>
 
@@ -70,45 +82,53 @@ Zuständigkeit Die vom Regierungsrat bezeichnete Dienststelle nimmt die Aufgaben
 
 ### § 7 Anschlusspflicht ausserhalb des Netzgebietes <a id="art-7"></a>
 
-<sup>1</sup> Netzbetreiber können verpflichtet werden, auch Endverbraucher ausserhalb ihres Netzgebietes an das Elektrizitätsnetz anzuschliessen, wenn a. die Versorgung auf andere Weise nicht möglich oder wirtschaftlich nicht zumutbar ist und b. der Anschluss für den Netzbetreiber technisch und betrieblich möglich und wirtschaftlich tragbar ist.
+<sup>1</sup> Netzbetreiber können verpflichtet werden, auch Endverbraucher ausserhalb ihres Netzgebietes an das Elektrizitätsnetz anzuschliessen, wenn
+
+- a. die Versorgung auf andere Weise nicht möglich oder wirtschaftlich nicht zumutbar ist und
+- b. der Anschluss für den Netzbetreiber technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 
 <sup>2</sup> Der Netzbetreiber, in dessen Netzgebiet sich der Endverbraucher befindet, wird im Umfang der Verpflichtung des Netzbetreibers gemäss Absatz 1 von seiner Anschlusspflicht befreit.
 
 ### § 8 Anschluss ausserhalb der Bauzone <a id="art-8"></a>
 
-<sup>1</sup> Endverbraucher ausserhalb der Bauzone, die nach dem Bundesrecht keinen Anspruch auf Anschluss an das Elektrizitätsnetz haben, sind vom Netzbetreiber an das Netz anzuschliessen, wenn a. dem Endverbraucher eine Selbstversorgung nicht zumutbar ist und b. der Anschluss für den Netzbetreiber technisch und betrieblich möglich und wirtschaftlich tragbar ist.
+<sup>1</sup> Endverbraucher ausserhalb der Bauzone, die nach dem Bundesrecht keinen Anspruch auf Anschluss an das Elektrizitätsnetz haben, sind vom Netzbetreiber an das Netz anzuschliessen, wenn
 
-<sup>2</sup> Endverbraucher ausserhalb der Bauzone tragen die Kosten für die Erstellung der Anschlussleitung ab dem bestehenden Elektrizitätsnetz und für eine allfällig erforderliche Netzverstärkung. Die Kosten für Unterhalt und Ersatz von Anschlussleitungen sind vom Netzbetreiber zu tragen. Sind diese unverhältnismässig hoch, hat sich der Endverbraucher daran zu beteiligen. 4
+- a. dem Endverbraucher eine Selbstversorgung nicht zumutbar ist und
+- b. der Anschluss für den Netzbetreiber technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 
-## IV. Netznutzungstarife, Stromeinkauf und -produktion, Konzessionsgebühren 
+<sup>2</sup> Endverbraucher ausserhalb der Bauzone tragen die Kosten für die Erstellung der Anschlussleitung ab dem bestehenden Elektrizitätsnetz und für eine allfällig erforderliche Netzverstärkung. Die Kosten für Unterhalt und Ersatz von Anschlussleitungen sind vom Netzbetreiber zu tragen. Sind diese unverhältnismässig hoch, hat sich der Endverbraucher daran zu beteiligen.
 
-### § 9 <a id="art-9"></a>
+## 4 Netznutzungstarife, Stromeinkauf und ‑produktion, Konzessionsgebühren
 
-Netznutzungstarife Der Regierungsrat trifft nach Anhörung der Gemeinden, der Netzbetreiber und weiterer interessierter Kreise Massnahmen zur Angleichung unverhältnismässiger Unterschiede der Netznutzungstarife.
+### § 9 Netznutzungstarife <a id="art-9"></a>
 
-### § 10 <a id="art-10"></a>
+<sup>1</sup> Der Regierungsrat trifft nach Anhörung der Gemeinden, der Netzbetreiber und weiterer interessierter Kreise Massnahmen zur Angleichung unverhältnismässiger Unterschiede der Netznutzungstarife.
 
-Stromeinkauf und -produktion Kanton und Gemeinden können, gegebenenfalls zusammen mit Dritten, zum Zwecke des Stromeinkaufs oder der Stromproduktion eine öffentlich-rechtliche oder privatrechtliche Organisation bilden oder sich an einer solchen beteiligen.
+### § 10 Stromeinkauf und -produktion <a id="art-10"></a>
 
-### § 11 <a id="art-11"></a>
+<sup>1</sup> Kanton und Gemeinden können, gegebenenfalls zusammen mit Dritten, zum Zwecke des Stromeinkaufs oder der Stromproduktion eine öffentlich-rechtliche oder privatrechtliche Organisation bilden oder sich an einer solchen beteiligen.
 
-Konzessionsgebühren Kanton und Gemeinden können für die Sondernutzung des öffentlichen Grundes durch Infrastrukturanlagen der Elektrizitätsversorgung Gebühren erheben.
+### § 11 Konzessionsgebühren <a id="art-11"></a>
 
-## V. Schlussbestimmungen
+<sup>1</sup> Kanton und Gemeinden können für die Sondernutzung des öffentlichen Grundes durch Infrastrukturanlagen der Elektrizitätsversorgung Gebühren erheben.
 
-### § 12 <a id="art-12"></a>
+## 5 Schlussbestimmungen
 
-Rechtsschutz Gestützt auf dieses Gesetz ergangene Entscheide können mit Beschwerde beim Verwaltungsgericht angefochten werden.
+### § 12 Rechtsschutz <a id="art-12"></a>
+
+<sup>1</sup> Gestützt auf dieses Gesetz ergangene Entscheide können mit Beschwerde beim Kantonsgericht[^art_12-1] angefochten werden.
+
+[^art_12-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 
 ### § 13 Strafbestimmungen <a id="art-13"></a>
 
-<sup>1</sup> Die wiederholte Verletzung von Leistungsaufträgen gemäss § 5 Absatz 1 dieses Gesetzes und die Missachtung der Anschlusspflichten gemäss den §§ 6, 7 Absatz 1 und 8 Absatz 1 dieses Gesetzes und der sich darauf stützenden Entscheide werden mit Busse bis zu 100000 Franken bestraft.
+<sup>1</sup> Die wiederholte Verletzung von Leistungsaufträgen gemäss § 5 Absatz 1 dieses Gesetzes und die Missachtung der Anschlusspflichten gemäss den §§ 6, 7 Absatz 1 und 8 Absatz 1 dieses Gesetzes und der sich darauf stützenden Entscheide werden mit Busse bis zu 100 000 Franken bestraft.
 
 <sup>2</sup> Ist mit der Übertretung ein finanzieller Vorteil verbunden, wird dies als Strafschärfungsgrund berücksichtigt. Handelt der Täter aus Gewinnsucht, muss die Höhe der Busse mindestens dem erzielten Vorteil gleichkommen.
 
 <sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>4</sup> Werden die Widerhandlungen mit Wirkung für eine juristische Person begangen, wird diese gebüsst. Die Bestrafung der handelnden Organe und ihrer Vertreterinnen und Vertreter bleibt vorbehalten. 5
+<sup>4</sup> Werden die Widerhandlungen mit Wirkung für eine juristische Person begangen, wird diese gebüsst. Die Bestrafung der handelnden Organe und ihrer Vertreterinnen und Vertreter bleibt vorbehalten.
 
 ### § 14 Inkrafttreten <a id="art-14"></a>
 
@@ -116,9 +136,13 @@ Rechtsschutz Gestützt auf dieses Gesetz ergangene Entscheide können mit Beschw
 
 <sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^art_14-2]
 
-Luzern, 12. Dezember 2011
-
-Im Namen des Kantonsrates Der Präsident: Leo Müller Der Staatsschreiber: Markus Hodel
-
 [^art_14-1]: Der Regierungsrat setzte das Gesetz am 1. Mai 2012 auf den 1. Juni 2012 in Kraft (K 2012 1432).
 [^art_14-2]: Die Referendumsfrist lief am 15. Februar 2012 unbenützt ab (K 2012 445).
+
+K 2011 3379 | G 2012 101
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 12.12.2011 | 01.06.2012 | Erlass | Erstfassung | K 2011 3379 \| G 2012 101 |
