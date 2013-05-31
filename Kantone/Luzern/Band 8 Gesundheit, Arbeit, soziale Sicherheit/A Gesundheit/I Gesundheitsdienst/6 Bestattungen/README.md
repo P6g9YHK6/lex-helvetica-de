@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [840](840%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md) | Verordnung über das Bestattungswesen |  | 2005-01-01 | 2011-01-01 ([LU 2010-83](https://srl.lu.ch/api/de/change_documents/file_dictionaries/474/pdf_file)) |
+| [840](840%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md) | Verordnung über das Bestattungswesen |  | 2005-01-01 | 2013-06-01 |
