@@ -4,7 +4,7 @@ nr: "226a"
 title: "Verordnung über die Führung des Grundbuchs mittels Informatik"
 short: "IT-Grundbuch-Verordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/226a"
-version_date: "2012-12-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "1996-12-13"
 in_force_since: "2005-07-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 226a Verordnung über die Führung des Grundbuchs mittels Informatik (IT-Grundbuch-Verordnung) 
 
-## vom 13. Dezember 1996* (Stand 1. Dezember 2012)
+## vom 13. Dezember 1996* (Stand 1. Juni 2013)
 
 Das Obergericht des Kantons Luzern,
 
-in Ausführung des § 21 des Grundbuch-Gesetzes vom 14. Juli 1930[^vom_13_dezember_1996_stand_1_dezember_20-1] und gestützt auf die Grundbuchverordnung (GBV) vom 23. September 2011[^vom_13_dezember_1996_stand_1_dezember_20-2],[^vom_13_dezember_1996_stand_1_dezember_20-3]
+in Ausführung des § 21 des Grundbuch-Gesetzes vom 14. Juli 1930[^vom_13_dezember_1996_stand_1_juni_2013-1] und gestützt auf die Grundbuchverordnung (GBV) vom 23. September 2011[^vom_13_dezember_1996_stand_1_juni_2013-2],[^vom_13_dezember_1996_stand_1_juni_2013-3]
 
 beschliesst:
 
-[^vom_13_dezember_1996_stand_1_dezember_20-1]: SRL Nr. 225
-[^vom_13_dezember_1996_stand_1_dezember_20-2]: SR 211.432.1
-[^vom_13_dezember_1996_stand_1_dezember_20-3]: Fassung des Ingresses gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Dezember 2012 (G 2012 241). 
+[^vom_13_dezember_1996_stand_1_juni_2013-1]: SRL Nr. 225
+[^vom_13_dezember_1996_stand_1_juni_2013-2]: SR 211.432.1
+[^vom_13_dezember_1996_stand_1_juni_2013-3]: Fassung des Ingresses gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Dezember 2012 (G 2012 241). 
 
 ### § 1[^art_1-1] <a id="art-1"></a>
 
@@ -47,9 +47,10 @@ In einem Hilfsregister dürfen auch dinglich oder real obligatorisch berechtigte
 
 #### § 4[^art_4-1] <a id="art-4"></a>
 
-Das Obergericht erlässt eine Weisung darüber, ob Miteigentumsanteile an Grundstücken von Ehegatten oder eingetragenen Partnern sowie an Autoabstellplätzen und dergleichen als Grundstücke im informatisierten Grundbuch aufzunehmen sind.
+Das Kantonsgericht[^art_4-2] erlässt eine Weisung darüber, ob Miteigentumsanteile an Grundstücken von Ehegatten oder eingetragenen Partnern sowie an Autoabstellplätzen und dergleichen als Grundstücke im informatisierten Grundbuch aufzunehmen sind.
 
 [^art_4-1]: Fassung gemäss Änderung vom 9. Juni 2009, in Kraft seit dem 11. Oktober 2009 (G 2009 281).
+[^art_4-2]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 4, 6, 6a, 7 und 8 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
 
 ### Datenbezug
 
@@ -63,7 +64,7 @@ Das Obergericht erlässt eine Weisung darüber, ob Miteigentumsanteile an Grunds
 
 #### § 6[^art_6-1] <a id="art-6"></a>
 
-<sup>1</sup> Das Obergericht entscheidet über den Zugriff auf Daten des informatisierten Grundbuchs aufgrund eines von der Leitung Gruppe Grundbuch geprüften schriftlichen und begründeten Gesuchs.[^art_6-2]
+<sup>1</sup> Das Kantonsgericht entscheidet über den Zugriff auf Daten des informatisierten Grundbuchs aufgrund eines von der Leitung Gruppe Grundbuch geprüften schriftlichen und begründeten Gesuchs.[^art_6-2]
 
 <sup>2</sup> Der Datenzugriff erfolgt in dem von der Grundbuchverordnung vorgesehenen Rahmen.
 
@@ -74,7 +75,7 @@ Das Obergericht erlässt eine Weisung darüber, ob Miteigentumsanteile an Grunds
 
 #### § 6a[^art_6a-1] <a id="art-6a"></a>
 
-Das Obergericht entscheidet über die Veröffentlichung von Grundbuchdaten im Internet in dem von der Grundbuchverordnung vorgesehenen Rahmen.
+Das Kantonsgericht entscheidet über die Veröffentlichung von Grundbuchdaten im Internet in dem von der Grundbuchverordnung vorgesehenen Rahmen.
 
 [^art_6a-1]: Eingefügt durch Änderung vom 9. Juni 2009, in Kraft seit dem 11. Oktober 2009 (G 2009 281).
 
@@ -82,18 +83,24 @@ Das Obergericht entscheidet über die Veröffentlichung von Grundbuchdaten im In
 
 3
 
-#### § 8<sup>15</sup> <a id="art-815"></a>
+GBV), und der Datenbezüger oder die Datenbezügerin kein berechtigtes Interesse nach Artikel 970 Absatz 2 ZGB<sup>14</sup> nachweist.<sup>15</sup>
 
-Systemänderungen Beabsichtigte wesentliche Änderungen des IT-Grundbuch-Systems sind vom Obergericht dem Eidgenössischen Amt für Grundbuch- und Bodenrecht zu melden.
+#### § 8<sup>16</sup> <a id="art-816"></a>
+
+Systemänderungen Beabsichtigte wesentliche Änderungen des IT-Grundbuch-Systems sind vom Kantonsgericht dem Eidgenössischen Amt für Grundbuch- und Bodenrecht zu melden.
 
 #### § 9 <a id="art-9"></a>
 
-Inkrafttreten Diese Verordnung tritt nach der Genehmigung durch den Bund<sup>16</sup> mit der Veröffentlichung in Kraft.
+Inkrafttreten Diese Verordnung tritt nach der Genehmigung durch den Bund<sup>17</sup> mit der Veröffentlichung in Kraft.
 
 Luzern, 13. Dezember 1996
 
 Im Namen des Obergerichts Der Präsident: Wey Der Gerichtsschreiber: Meier
 
-<sup>15</sup> <sup>Fassung gemäss Änderung vom 9. Juni 2009, in Kraft seit dem 11. Oktober 2009 (G 2009 281).</sup>
+<sup>14</sup> <sup>SR 210</sup>
 
-<sup>16</sup> <sup>Vom Bund genehmigt am 27. Januar 1997.</sup>
+<sup>15</sup> <sup>Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Dezember 2012 (G 2012 241).</sup>
+
+<sup>16</sup> <sup>Fassung gemäss Änderung vom 9. Juni 2009, in Kraft seit dem 11. Oktober 2009 (G 2009 281).</sup>
+
+<sup>17</sup> <sup>Vom Bund genehmigt am 27. Januar 1997.</sup>
