@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -26,4 +26,5 @@
 | [153.13](153.13%20Verordnung%20%C3%BCber%20den%20Elternurlaub.md) | Verordnung über den Elternurlaub |  | 2005-07-01 | 2011-05-01 |
 | [153.15](153.15%20Verordnung%20%C3%BCber%20den%20Auslagenersatz.md) | Verordnung über den Auslagenersatz |  | 2005-01-01 | 2012-05-01 |
 | [153.17](153.17%20Verordnung%20%C3%BCber%20die%20Lohnzahlung%20beim%20Einsatz%20im%20Rahmen%20von%20%C3%B6ffentlichen%E2%80%A6%20%28%C3%96ffentlichkeitsdiensten%29.md) | Verordnung über die Lohnzahlung beim Einsatz im Rahmen von öffentlichen Dienstleistungen (Öffentlichkeitsdiensten) | Öffentlichkeitsdiensten | 2002-12-01 | 2007-03-01 |
+| [153.18](153.18%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Mandaten%20an%20unselbst%C3%A4ndig%20Erwerbende.md) | Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende |  | 2013-06-01 | 2013-06-01 |
 | [155.11](155.11%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtungen%20w%C3%A4hrend%20der%20Ausbildung.md) | Verordnung über die Vergütungen während der Ausbildung |  | 2004-08-01 | 2012-01-01 |
