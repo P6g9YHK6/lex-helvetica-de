@@ -4,7 +4,7 @@ nr: "894"
 title: "Gesetz über soziale Einrichtungen"
 short: "SEG"
 link: "https://srl.lu.ch/app/de/texts_of_law/894"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2007-03-19"
 in_force_since: "2003-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 894 Gesetz über soziale Einrichtungen 
 
-## vom 19. März 2007* (Stand 1. Januar 2013)
+## vom 19. März 2007* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 29. August 2006[^vom_19_märz_2007_stand_1_januar_2013-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 29. August 2006[^vom_19_märz_2007_stand_1_juni_2013-1],
 
 beschliesst:
 
-[^vom_19_märz_2007_stand_1_januar_2013-1]: GR 2007 181
+[^vom_19_märz_2007_stand_1_juni_2013-1]: GR 2007 181
 
 ## I. Allgemeine Bestimmungen
 
