@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [650](650%20Gesetz%20%C3%BCber%20Abgaben%20und%20Beitr%C3%A4ge%20im%20Tourismus%20%28Tourismusgesetz%29.md) | Gesetz über Abgaben und Beiträge im Tourismus | Tourismusgesetz | 2001-01-01 | 2013-06-01 |
-| [652](652%20Gesetz%20betreffend%20die%20teilweise%20Ab%C3%A4nderung%20des%20Steuergesetzes.md) | Gesetz betreffend die teilweise Abänderung des Steuergesetzes vom 30. November 1892 |  | 2005-01-01 | 2011-01-01 ([LU 2009-75](https://srl.lu.ch/api/de/change_documents/file_dictionaries/562/pdf_file)) |
+| [652](652%20Gesetz%20betreffend%20die%20teilweise%20Ab%C3%A4nderung%20des%20Steuergesetzes.md) | Gesetz betreffend die teilweise Abänderung des Steuergesetzes vom 30. November 1892 |  | 2005-01-01 | 2013-06-01 |
