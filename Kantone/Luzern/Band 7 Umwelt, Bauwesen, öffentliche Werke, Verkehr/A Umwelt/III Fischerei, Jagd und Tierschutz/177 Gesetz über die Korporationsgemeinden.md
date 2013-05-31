@@ -3,7 +3,7 @@ canton: "LU"
 nr: "177"
 title: "Gesetz über die Korporationsgemeinden"
 link: "https://www.lexfind.ch/fe/de/tol/10632"
-version_date: "2008-08-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -11,16 +11,16 @@ source_format: "pdf"
 
 # Nr. 177 Gesetz über die Korporationsgemeinden 
 
-## vom 9. Oktober 1962* (Stand 1. August 2008)
+## vom 9. Oktober 1962* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Antrag des Regierungsrates[^vom_9_oktober_1962_stand_1_august_2008-1] und den Bericht einer Kommission,[^vom_9_oktober_1962_stand_1_august_2008-2]
+auf den Antrag des Regierungsrates[^vom_9_oktober_1962_stand_1_juni_2013-1] und den Bericht einer Kommission,[^vom_9_oktober_1962_stand_1_juni_2013-2]
 
 beschliesst:
 
-[^vom_9_oktober_1962_stand_1_august_2008-1]: GR 1959 45
-[^vom_9_oktober_1962_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_9_oktober_1962_stand_1_juni_2013-1]: GR 1959 45
+[^vom_9_oktober_1962_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Abschnitt: Allgemeine Organisation
 
@@ -28,24 +28,23 @@ beschliesst:
 
 [^i_abschnitt_allgemeine_organisation-1]: Die Zwischentitel «1. Die Einwohnergemeinden», «2. Die Bürgergemeinden», «3. Die Kirchgemeinden» und die §§ 1–38 wurden durch das Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), aufgehoben. 
 
-### §§ 1–15 [^1_15_4-1]
+### §§ 1–15[^1_154-1]
 
-[^1_15_4-1]: Die Zwischentitel «1. Die Einwohnergemeinden», «2. Die Bürgergemeinden», «3. Die Kirchgemeinden» und die §§ 1–38 wurden durch das Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), aufgehoben. 
+…[^1_154-2] 2
 
-### …
-
-2
+[^1_154-1]: Die Zwischentitel «1. Die Einwohnergemeinden», «2. Die Bürgergemeinden», «3. Die Kirchgemeinden» und die §§ 1–38 wurden durch das Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), aufgehoben. 
+[^1_154-2]: Die Zwischentitel «1. Die Einwohnergemeinden», «2. Die Bürgergemeinden», «3. Die Kirchgemeinden» und die §§ 1–38 wurden durch das Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), aufgehoben. 
 
 ### §§ 16–24b[^16_24b6-1]
 
-… [^16_24b6-2]
+…[^16_24b6-2]
 
 [^16_24b6-1]: Die Zwischentitel «1. Die Einwohnergemeinden», «2. Die Bürgergemeinden», «3. Die Kirchgemeinden» und die §§ 1–38 wurden durch das Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), aufgehoben. 
 [^16_24b6-2]: Die Zwischentitel «1. Die Einwohnergemeinden», «2. Die Bürgergemeinden», «3. Die Kirchgemeinden» und die §§ 1–38 wurden durch das Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), aufgehoben. 
 
-### §§ 25–38 [^25_38_8-1]
+### §§ 25–38[^25_388-1]
 
-[^25_38_8-1]: Die Zwischentitel «1. Die Einwohnergemeinden», «2. Die Bürgergemeinden», «3. Die Kirchgemeinden» und die §§ 1–38 wurden durch das Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), aufgehoben. 
+[^25_388-1]: Die Zwischentitel «1. Die Einwohnergemeinden», «2. Die Bürgergemeinden», «3. Die Kirchgemeinden» und die §§ 1–38 wurden durch das Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), aufgehoben. 
 
 #### 4. Die Korporationsgemeinden
 
@@ -147,9 +146,7 @@ Beamte und Angestellte Die Wahl von Beamten und Angestellten richtet sich nach d
 
 [^5_gemeinsame_bestimmungen14-1]: Gesamter Abschnitt (§§ 45a–60) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind. 
 
-##### § 45a Rechtsetzung <a id="art-45a"></a>
-
-<sup>15</sup>
+##### § 45a[^art_45a-1] Rechtsetzung <a id="art-45a"></a>
 
 <sup>1</sup> Die Gemeinden ordnen für ihren Aufgabenbereich in den Schranken des ihnen übergeordneten Rechts durch allgemeine Vorschriften (Rechtssätze) die Rechte und Pflichten, ihre Organisation und das Verfahren vor den Behörden. 5
 
@@ -162,6 +159,8 @@ Beamte und Angestellte Die Wahl von Beamten und Angestellten richtet sich nach d
 <sup>2.</sup> Vollzugsvorschriften;
 
 <sup>3.</sup> Hausordnungen für Heime und andere verwaltungsinterne Vorschriften.
+
+[^art_45a-1]: Eingefügt durch Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 
 ##### § 46[^art_46-1] Gemeindeinitiative <a id="art-46"></a>
 
@@ -237,7 +236,7 @@ Ist es der Gemeindebehörde nicht möglich, eine Gemeindeinitiative fristgemäss
 
 - b. Beschlussfassung[^art_48-1]
 
-<sup>1</sup> Die Gemeindebehörde ist beschlussfähig, wenn die absolute Mehrheit der Mitglieder anwesend ist. [^art_48-2]
+<sup>1</sup> Die Gemeindebehörde ist beschlussfähig, wenn die absolute Mehrheit der Mitglieder anwesend ist.[^art_48-2]
 
 <sup>2</sup> Die Mitglieder der Gemeindebehörde, mit Einschluss des Vorsitzenden, sind zur Stimmabgabe verpflichtet.
 
@@ -354,68 +353,67 @@ Gemeindewappen Die Gemeindewappen sind geschützt. Ihre Abänderung bedarf der B
 
 [^ii_abschnitt_sonderorganisation33-1]: Gesamter Abschnitt (§§ 61–63) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind. 
 
-### § 61 Verfahren <a id="art-61"></a>
-
-<sup>34</sup>
+### § 61[^art_61-1] Verfahren <a id="art-61"></a>
 
 <sup>1</sup> Die Gemeinden können sich durch Gemeindeordnungen eine Sonderorganisation geben.
 
 <sup>2</sup> Gemeindeordnungen sind durch die Stimmberechtigten zu beschliessen.
 
-<sup>3</sup> Gemeindeordnungen, welche die Rechte der Stimmberechtigten einschränken, bedürfen der Genehmigung des Kantonsrates[^art_61-1] , andere Gemeindeordnungen der Genehmigung des Regierungsrates.
+<sup>3</sup> Gemeindeordnungen, welche die Rechte der Stimmberechtigten einschränken, bedürfen der Genehmigung des Kantonsrates[^art_61-2], andere Gemeindeordnungen der Genehmigung des Regierungsrates.
 
-[^art_61-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 61, 65c und 90 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+[^art_61-1]: Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
+[^art_61-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 61, 65c und 90 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
 ### § 62 Zulässiger Inhalt <a id="art-62"></a>
 
 <sup>1</sup> Die Sonderorganisation darf von der in diesem Gesetz festgelegten allgemeinen Organisation der Gemeinden und den Zuständigkeitsregelungen abweichen, wenn die Grundsätze eines rechtsstaatlich-demokratischen Gemeinwesens gewahrt sind und die ordnungsgemässe Erfüllung der Gemeindeaufgaben gewährleistet bleibt.[^art_62-1]
 
-<sup>2</sup> Für Gemeindeinitiativen gilt folgendes: a. Von § 46 Abs. 1 und 2 (Gegenstand und Form) und § 46d (Anwendbarkeit des Stimmrechtsgesetzes) darf die Sonderorganisation nicht abweichen. b. In Gemeinden ohne Gemeindeparlament darf die Sonderorganisation von § 46a (Erwahrung und Erledigung von Gemeindeinitiativen) nicht abweichen. c. In Gemeinden mit Gemeindeparlament ist dieses zuständig für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Zustimmung, Annahme, Ablehnung und 11
+<sup>2</sup> Für Gemeindeinitiativen gilt folgendes: a. Von § 46 Abs. 1 und 2 (Gegenstand und Form) und § 46d (Anwendbarkeit des Stimmrechtsgesetzes) darf die Sonderorganisation nicht abweichen. b. In Gemeinden ohne Gemeindeparlament darf die Sonderorganisation von § 46a (Erwahrung und Erledigung von Gemeindeinitiativen) nicht abweichen. 11
 
-Gegenentwurf). Das Verfahren ist sinngemäss nach den Vorschriften des Kantonsratsgesetzes[^art_62-2] zu ordnen.[^art_62-3]
+c. In Gemeinden mit Gemeindeparlament ist dieses zuständig für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Zustimmung, Annahme, Ablehnung und Gegenentwurf). Das Verfahren ist sinngemäss nach den Vorschriften des Kantonsratsgesetzes[^art_62-2] zu ordnen.[^art_62-3]
 
-<sup>3</sup> Von anderen kantonalen Vorschriften darf die Sonderorganisation abweichen, soweit Abweichungen vorbehalten sind. [^art_62-4]
+<sup>3</sup> Von anderen kantonalen Vorschriften darf die Sonderorganisation abweichen, soweit Abweichungen vorbehalten sind.[^art_62-4]
 
 [^art_62-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 [^art_62-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt. 
 [^art_62-3]: Gemäss Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251), wurde ein neuer Absatz 2 eingefügt; gleichzeitig wurde der bisherige Absatz 2 neu zu Absatz 3. 
 [^art_62-4]: Gemäss Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251), wurde ein neuer Absatz 2 eingefügt; gleichzeitig wurde der bisherige Absatz 2 neu zu Absatz 3. 
 
-### 44
-
-#### § 63 Befugnisse der Stimmberechtigten <a id="art-63"></a>
+### § 63 Befugnisse der Stimmberechtigten <a id="art-63"></a>
 
 <sup>1</sup> Die Befugnisse der Stimmberechtigten dürfen in einer Gemeindeordnung ausgeweitet werden. Sie dürfen nur eingeschränkt werden, soweit sie an ein Gemeindeparlament (Einwohnerrat, Grosser Bürgerrat usw.) übertragen sind, dessen Mitgliederzahl den Verhältnissen der Gemeinde angemessen ist und dessen Mitglieder in den Einwohner- und Bürgergemeinden im Verhältniswahlverfahren gewählt werden.[^art_63-1]
 
 <sup>2</sup> Den Stimmberechtigten müssen in jedem Fall vorbehalten bleiben:
 
-<sup>1.</sup> Wahl der Mitglieder der Gemeindebehörde sowie aus ihrer Mitte Wahl des Präsidenten und, falls nicht alle Mitglieder im vollamtlichen Gemeindedienst stehen, der Inhaber von Vollämtern;[^art_63-2] 2. obligatorisches Referendum bei Beschlüssen des Gemeindeparlaments betreffend Änderung oder Aufhebung der Gemeindeordnung; [^art_63-3] 3. fakultatives und obligatorisches Referendum bei Beschlüssen des Gemeindeparlaments über die Festsetzung des Voranschlages und des Steuerfusses, die Bewilligung von Nachtragskrediten und Sonderkrediten, den Erlass von Rechtssätzen unter Vorbehalt der Verordnungsbefugnisse und über andere Geschäfte, wenn ihr finanzieller Wert die Limite gemäss § 2 Abs. 2, § 17 Abs. 2, § 28 Abs. 2, § 37 Abs. 2 so- wie § 40 Abs. 2 oder einen von den Stimmberechtigten festgesetzten höheren Wert übersteigt; [^art_63-4] 4. Gemeindeinitiativen im Sinne von § 46 Abs. 1 und 2 sowie § 62 Abs. 2a.
+<sup>1.</sup> Wahl der Mitglieder der Gemeindebehörde sowie aus ihrer Mitte Wahl des Präsidenten und, falls nicht alle Mitglieder im vollamtlichen Gemeindedienst stehen, der Inhaber von Vollämtern;[^art_63-2] 2. obligatorisches Referendum bei Beschlüssen des Gemeindeparlaments betreffend Änderung oder Aufhebung der Gemeindeordnung;[^art_63-3] 3. fakultatives und obligatorisches Referendum bei Beschlüssen des Gemeindeparlaments über die Festsetzung des Voranschlages und des Steuerfusses, die Bewilligung von Nachtragskrediten und Sonderkrediten, den Erlass von Rechtssätzen unter Vorbehalt der Verordnungsbefugnisse und über andere Geschäfte, wenn ihr finanzieller Wert die Limite gemäss § 2 Abs. 2, § 17 Abs. 2, § 28 Abs. 2, § 37 Abs. 2 so- wie § 40 Abs. 2 oder einen von den Stimmberechtigten festgesetzten höheren Wert übersteigt;[^art_63-4] 4. Gemeindeinitiativen im Sinne von § 46 Abs. 1 und 2 sowie § 62 Abs. 2a.[^art_63-5]
 
-<sup>3</sup> Wo ein Gemeindeparlament besteht, sind die Wahlen und Sachabstimmungen der Stimmberechtigten im Urnenverfahren durchzuführen. 12
+<sup>3</sup> Wo ein Gemeindeparlament besteht, sind die Wahlen und Sachabstimmungen der Stimmberechtigten im Urnenverfahren durchzuführen.[^art_63-6] 12
 
 [^art_63-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 [^art_63-2]: Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 [^art_63-3]: Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 [^art_63-4]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
+[^art_63-5]: Ziffer 4 in der Fassung gemäss Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 
+[^art_63-6]: Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 
-## III. Abschnitt: Zusammenarbeit der Gemeinden [^iii_abschnitt_zusammenarbeit_der_gemeind-1],[^iii_abschnitt_zusammenarbeit_der_gemeind-2]
+## III. Abschnitt: Zusammenarbeit der Gemeinden [^iii_abschnitt_zusammenarbeit_der_gemeind-1][^iii_abschnitt_zusammenarbeit_der_gemeind-2]
 
 [^iii_abschnitt_zusammenarbeit_der_gemeind-1]: Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 [^iii_abschnitt_zusammenarbeit_der_gemeind-2]: Gesamter Abschnitt (§§ 64–65t) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind. 
 
-### 1. Gemeindeverträge [^1_gemeindeverträge_48-1]
+### 1. Gemeindeverträge[^1_gemeindeverträge48-1]
 
-[^1_gemeindeverträge_48-1]: Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
+[^1_gemeindeverträge48-1]: Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 
-#### § 64 Gegenstand und Rechtsnatur <a id="art-64"></a>
-
-<sup>49</sup>
+#### § 64[^art_64-1] Gegenstand und Rechtsnatur <a id="art-64"></a>
 
 <sup>1</sup> Die Gemeinden können unter sich oder mit anderen Gemeinwesen im Rahmen des kantonalen und eidgenössischen Rechts Gemeindeverträge abschliessen, um kommunale oder regionale Aufgaben gemeinsam zu lösen.
 
 <sup>2</sup> Gemeindeverträge unterstehen dem öffentlichen Recht. Ergänzend ist das Bundeszivilrecht sinngemäss anzuwenden.
 
 <sup>3</sup> Die §§ 64a und 64b gelten für die anderen beteiligten Gemeinwesen sinngemäss.
+
+[^art_64-1]: Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 
 #### § 64a[^art_64a-1] Vertragsinhalt besonderer Art <a id="art-64a"></a>
 
@@ -437,30 +435,30 @@ Gegenentwurf). Das Verfahren ist sinngemäss nach den Vorschriften des Kantonsra
 
 #### § 64b[^art_64b-1] Zustandekommen <a id="art-64b"></a>
 
-<sup>1</sup> Die Gemeindeverträge werden von den Gemeindebehörden schriftlich unter dem Vorbehalt der erforderlichen Genehmigungen abgeschlossen.
+<sup>1</sup> Die Gemeindeverträge werden von den Gemeindebehörden schriftlich unter dem Vorbehalt der erforderlichen Genehmigungen abgeschlossen. 13
 
-<sup>2</sup> Die Gemeindeverträge bedürfen der Genehmigung durch die Stimmberechtigten der einzelnen Gemeinde, wenn sie: 13
+<sup>2</sup> Die Gemeindeverträge bedürfen der Genehmigung durch die Stimmberechtigten der einzelnen Gemeinde, wenn sie:
 
-1\. für die Gemeinde Ausgaben zur Folge haben, welche die Ausgabenbefugnis der Gemeindebehörde übersteigen;
+<sup>1.</sup> für die Gemeinde Ausgaben zur Folge haben, welche die Ausgabenbefugnis der Gemeindebehörde übersteigen;
 
 <sup>2.</sup> Rechtssätze enthalten oder anwendbar erklären, für deren Erlass gemeindeintern die Stimmberechtigten zuständig wären.
 
-<sup>3</sup> Gemeindeverträge, welche einer Vertragsgemeinde Entscheidbefugnisse übertragen, bedürfen der Genehmigung des Justiz- und Sicherheitsdepartementes[^art_64b-2] . Im übrigen sind die Vorschriften über die Genehmigung von Beschlüssen der Stimmberechtigten sinngemäss anzuwenden.
+<sup>3</sup> Gemeindeverträge, welche einer Vertragsgemeinde Entscheidbefugnisse übertragen, bedürfen der Genehmigung des Justiz- und Sicherheitsdepartementes[^art_64b-2]. Im übrigen sind die Vorschriften über die Genehmigung von Beschlüssen der Stimmberechtigten sinngemäss anzuwenden.
 
 [^art_64b-1]: Eingefügt durch Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 [^art_64b-2]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 64b und 86–88 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
 
-### 2. Gemeindeverbände [^2_gemeindeverbände_53-1]
+### 2. Gemeindeverbände[^2_gemeindeverbände53-1]
 
-[^2_gemeindeverbände_53-1]: Eingefügt durch Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
+[^2_gemeindeverbände53-1]: Eingefügt durch Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 
-#### § 65 Rechtsnatur und Zweckbestimmung <a id="art-65"></a>
-
-<sup>54</sup>
+#### § 65[^art_65-1] Rechtsnatur und Zweckbestimmung <a id="art-65"></a>
 
 <sup>1</sup> Gemeinden können zur gemeinsamen Lösung von kommunalen oder regionalen Aufgaben Gemeindeverbände bilden.
 
 <sup>2</sup> Die Gemeindeverbände sind Körperschaften des kantonalen öffentlichen Rechts.
+
+[^art_65-1]: Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 
 #### § 65a[^art_65a-1] Statuten <a id="art-65a"></a>
 
@@ -486,11 +484,9 @@ Gegenentwurf). Das Verfahren ist sinngemäss nach den Vorschriften des Kantonsra
 
 <sup>10.</sup> Ausscheiden von Verbandsgemeinden;
 
-<sup>11.</sup> Dauer und Auflösung des Gemeindeverbandes.
+<sup>11.</sup> Dauer und Auflösung des Gemeindeverbandes. 14
 
-<sup>2</sup> Statutenänderungen, die den Aufgabenbereich des Gemeindeverbandes, den Kreis der beteiligten Gemeinden, ihre finanziellen Leistungen und ihre Mitspracherechte betref- 14
-
-fen, erfordern zu ihrer Annahme in der Volksabstimmung neben der Mehrheit der gültig Stimmenden das einfache Mehr der Verbandsgemeinden. Die Statuten können anstelle des einfachen ein qualifiziertes Mehr oder die Einstimmigkeit der Verbandsgemeinden vorschreiben.
+<sup>2</sup> Statutenänderungen, die den Aufgabenbereich des Gemeindeverbandes, den Kreis der beteiligten Gemeinden, ihre finanziellen Leistungen und ihre Mitspracherechte betreffen, erfordern zu ihrer Annahme in der Volksabstimmung neben der Mehrheit der gültig Stimmenden das einfache Mehr der Verbandsgemeinden. Die Statuten können anstelle des einfachen ein qualifiziertes Mehr oder die Einstimmigkeit der Verbandsgemeinden vorschreiben.
 
 <sup>3</sup> Die Statuten können für bestimmte Geschäfte vorschreiben, dass die Beschlüsse der Delegiertenversammlung ein qualifiziertes Mehr und die Beschlüsse der Stimmberechtigten neben der Mehrheit der gültig Stimmenden die Mehrheit der Verbandsgemeinden erfordern.
 
@@ -732,11 +728,12 @@ Unvereinbarkeit Niemand kann gleichzeitig dem Vorstand und der Kontrollstelle an
 
 [^3_gemeinsame_bestimmungen75-1]: Eingefügt durch Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 
-#### § 65s [^art_65s-1] <a id="art-65s"></a>
+#### § 65s[^art_65s-1] <a id="art-65s"></a>
 
-Streitsachen Sofern nach der Rechtsordnung keine Verwaltungsbehörde zum Entscheid befugt ist, beurteilt das Verwaltungsgericht im Klageverfahren öffentlich-rechtliche Streitsachen, die sich aus einem Gemeindevertrag oder wegen Verbandsangelegenheiten eines Gemeindeverbandes ergeben.
+Streitsachen Sofern nach der Rechtsordnung keine Verwaltungsbehörde zum Entscheid befugt ist, beurteilt das Kantonsgericht[^art_65s-2] im Klageverfahren öffentlich-rechtliche Streitsachen, die sich aus einem Gemeindevertrag oder wegen Verbandsangelegenheiten eines Gemeindeverbandes ergeben.
 
 [^art_65s-1]: Eingefügt durch Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
+[^art_65s-2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 #### § 65t[^art_65t-1] Interkantonale Verhältnisse <a id="art-65t"></a>
 
@@ -757,17 +754,17 @@ Streitsachen Sofern nach der Rechtsordnung keine Verwaltungsbehörde zum Entsche
 [^iv_abschnitt_finanzhaushalt_der_gemeinde-1]: Als Rechtsgrundlage für die Einführung des neuen Rechnungsmodells für den Haushalt des Kantons Luzern und der luzernischen Gemeinden beschloss der Grosse Rat am 22. Juni 1987 eine Teilrevision des Gemeindegesetzes. Die bisherigen Bestimmungen über den Gemeindehaushalt im IV. Abschnitt des Gemeindegesetzes umfassten 18 Paragraphen (§§ 66–83). Dieser Abschnitt wurde bei der Änderung vom 22. Juni 1987 unter dem Titel «IV. Finanzhaushalt der Gemeinden» vollständig neu gegliedert und gefasst. Um eine Verschiebung der Paragraphen in diesem und allen folgenden Abschnitten zu vermeiden, wurden Paragraphen mit Ordnungsnummern und der Bezeichnung a (§§ 69a, 70a, 71a, 72a und 79a) aufgenommen. Diese Paragraphen unterscheiden sich jedoch gesetzestechnisch nicht von den Paragraphen, die bloss mit Ordnungsnummern gekennzeichnet sind. 
 [^iv_abschnitt_finanzhaushalt_der_gemeinde-2]: Gesamter Abschnitt (§§ 66–83) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind. 
 
-### 1. Allgemeines [^1_allgemeines_80-1]
+### 1. Allgemeines[^1_allgemeines81-1]
 
-[^1_allgemeines_80-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1978 13).
+[^1_allgemeines81-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1978 13).
 
-#### § 66 Geltungsbereich <a id="art-66"></a>
-
-<sup>81</sup>
+#### § 66[^art_66-1] Geltungsbereich <a id="art-66"></a>
 
 <sup>1</sup> Die Vorschriften über den Finanzhaushalt der Gemeinden gelten für die Einwohner- und Bürgergemeinden, Kirchgemeinden, Korporationsgemeinden und sinngemäss für die Gemeindeverbände und Anstalten öffentlichen Rechts der Gemeinden.
 
 <sup>2</sup> Der Regierungsrat kann einzelne Gemeindearten, Verbände und Anstalten von der Verpflichtung gemäss Abs. 1 ausnehmen.
+
+[^art_66-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1978 13).
 
 #### § 67[^art_67-1] Grundsätze <a id="art-67"></a>
 
@@ -785,15 +782,14 @@ Streitsachen Sofern nach der Rechtsordnung keine Verwaltungsbehörde zum Entsche
 
 [^art_67-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1978 13).
 
-### 2. Finanzordnung[^2_finanzordnung83-1]
+### 2. Finanzordnung[^2_finanzordnung84-1]
 
-<sup>84</sup> a. Grundsätze und Begriffe
+a. Grundsätze und Begriffe[^2_finanzordnung84-2]
 
-[^2_finanzordnung83-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
+[^2_finanzordnung84-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
+[^2_finanzordnung84-2]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-#### § 68 Gliederung der Gemeinderechnung <a id="art-68"></a>
-
-<sup>85</sup>
+#### § 68[^art_68-1] Gliederung der Gemeinderechnung <a id="art-68"></a>
 
 <sup>1</sup> Die Gemeinderechnung ist wie folgt gegliedert: a. Verwaltungsrechnung; b. Bestandesrechnung.
 
@@ -804,6 +800,8 @@ Streitsachen Sofern nach der Rechtsordnung keine Verwaltungsbehörde zum Entsche
 <sup>4</sup> Die Rechnungen von Spezialfinanzierungen sind in die Gemeinderechnung einzugliedern. Spezialfinanzierungen betreffen besondere Aufgabenbereiche, deren Aufwand und Ausgaben vollständig durch zweckgebundene Erträge und Einnahmen finanziert werden.
 
 <sup>5</sup> Der Regierungsrat erlässt für die Gemeinden Weisungen über die Gestaltung der Gemeinderechnungen. Er entscheidet überdies über Ausnahmen von den Grundsätzen gemäss Abs. 1–4.
+
+[^art_68-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
 #### § 69[^art_69-1] Laufende Rechnung und Investitionsrechnung <a id="art-69"></a>
 
@@ -830,9 +828,7 @@ b. Kredite[^art_69a-2]
 [^art_69a-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 [^art_69a-2]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-#### § 70 [^art_70-1] <a id="art-70"></a>
-
-Begriff des Kredites und Grundsätze
+#### § 70[^art_70-1] Begriff des Kredites und Grundsätze <a id="art-70"></a>
 
 <sup>1</sup> Kredit bedeutet Bewilligung eines Aufwandes oder einer Ausgabe. Jeder Aufwand und jede Ausgabe bedürfen eines Kredites.
 
@@ -901,9 +897,7 @@ c. Voranschlag[^art_72a-2]
 [^art_72a-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 [^art_72a-2]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-#### § 73 Einteilung und Inhalt <a id="art-73"></a>
-
-<sup>96</sup>
+#### § 73[^art_73-1] Einteilung und Inhalt <a id="art-73"></a>
 
 <sup>1</sup> Der Voranschlag umfasst den Aufwand und den Ertrag der Laufenden Rechnung sowie die Ausgaben und Einnahmen der Investitionsrechnung. Für die Darstellung sind die Weisungen des Regierungsrates massgebend.
 
@@ -913,13 +907,12 @@ c. Voranschlag[^art_72a-2]
 
 <sup>4</sup> Der Voranschlag der Investitionsrechnung ist so festzusetzen, dass sich für die Laufende Rechnung aus der Verzinsung und Abschreibung der Nettoinvestitionen eine tragbare Belastung ergibt.
 
-d. Gemeinderechnung[^art_73-1]
+d. Gemeinderechnung[^art_73-2]
 
 [^art_73-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
+[^art_73-2]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-#### § 74 Allgemeines <a id="art-74"></a>
-
-<sup>98</sup>
+#### § 74[^art_74-1] Allgemeines <a id="art-74"></a>
 
 <sup>1</sup> Bei der Rechnungsablage sind die Laufende Rechnung und die Investitionsrechnung gleich darzustellen wie beim Voranschlag.
 
@@ -928,6 +921,8 @@ d. Gemeinderechnung[^art_73-1]
 <sup>3</sup> Die Aktiven und Passiven, insbesondere die Grundstücke, die Wertschriften, das Fremdkapital und die Rückstellungen, sind in Form besonderer Übersichten zu belegen, soweit sich deren Zusammensetzung nicht bereits aus der Bestandesrechnung ergibt.
 
 <sup>4</sup> Wesentliche Abweichungen zwischen Voranschlag und Rechnung sind schriftlich zu begründen.
+
+[^art_74-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
 #### § 75[^art_75-1] Bewertung und Abschreibung der Aktiven <a id="art-75"></a>
 
@@ -960,27 +955,28 @@ e. Finanzplanung[^art_77-2]
 [^art_77-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 [^art_77-2]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-#### § 78 Auftrag und Inhalt <a id="art-78"></a>
-
-<sup>103</sup>
+#### § 78[^art_78-1] Auftrag und Inhalt <a id="art-78"></a>
 
 <sup>1</sup> Die Gemeindebehörde erstellt periodisch einen Finanzplan, der Auskunft zu geben hat über: a. die mittelfristige Entwicklung des Gemeindehaushaltes unter Einschluss der Belastungen aus geplanten Investitionen; b. die geplanten Investitionen; c. den Finanzbedarf und dessen Deckung.
 
 <sup>2</sup> Die Gemeindebehörde hat die Stimmberechtigten über den Finanzplan in geeigneter Form zu informieren. 28
 
-### 3. Organisation und Verfahren[^3_organisation_und_verfahren104-1]
+[^art_78-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-<sup>105</sup> a. Rechnungskommission
+### 3. Organisation und Verfahren[^3_organisation_und_verfahren105-1]
 
-[^3_organisation_und_verfahren104-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
+a. Rechnungskommission[^3_organisation_und_verfahren105-2]
 
-#### § 79 Wahl, Unvereinbarkeit <a id="art-79"></a>
+[^3_organisation_und_verfahren105-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
+[^3_organisation_und_verfahren105-2]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-<sup>106</sup>
+#### § 79[^art_79-1] Wahl, Unvereinbarkeit <a id="art-79"></a>
 
 <sup>1</sup> Die Stimmberechtigten wählen zu Beginn der Amtsdauer eine aus mindestens drei Mitgliedern bestehende Rechnungskommission und deren Präsidenten. Die Mitglieder der Gemeindebehörde, Gemeindebeamte und Gemeindeangestellte sind nicht wählbar.
 
 <sup>2</sup> Die Unvereinbarkeits- und Ausstandsbestimmungen, die gemäss Verfassung und Gesetz für die Behörden gelten, sind auch für die Rechnungskommissionen massgebend, ferner für diese im Verhältnis zur Gemeindebehörde.
+
+[^art_79-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
 #### § 79a[^art_79a-1] Aufgaben und Stellung <a id="art-79a"></a>
 
@@ -1001,13 +997,9 @@ b. Verfahren beim Voranschlag[^art_79a-2]
 [^art_79a-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 [^art_79a-2]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-#### § 80 <a id="art-80"></a>
+#### § 80[^art_80-1] <a id="art-80"></a>
 
-Erstellung, Prüfung, Beschlussfassung, Festsetzung des Steuerfusses, Wei-
-
-<sup>109</sup>
-
-terleitung
+Erstellung, Prüfung, Beschlussfassung, Festsetzung des Steuerfusses, Weiterleitung
 
 <sup>1</sup> Die Stimmberechtigten beschliessen alljährlich spätestens im April den Voranschlag. Beschliessen sie ihn nach dem 1. Januar, darf die Gemeindebehörde bis zur Beschlussfassung keinen freibestimmbaren Aufwand und keine freibestimmbaren Ausgaben tätigen. Vorbehalten bleibt § 71a Abs. 2c und d.
 
@@ -1020,6 +1012,8 @@ terleitung
 <sup>5</sup> Bei der Beratung des Voranschlages durch die Gemeindeversammlung ist über Anträge, die keinen von der Gemeindebehörde vorgeschlagenen Voranschlagsposten betreffen oder die den Voranschlag oder das Gemeindevermögen in erheblicher Weise verändern würden, nur abzustimmen, wenn sie mindestens zehn Tage vor der Versammlung schriftlich beim Präsidenten der Gemeindebehörde eingereicht worden sind.
 
 <sup>6</sup> Die Gemeindebehörde leitet den von den Stimmberechtigten beschlossenen Voranschlag an den Regierungsstatthalter weiter. 30
+
+[^art_80-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
 #### § 81[^art_81-1] <a id="art-81"></a>
 
@@ -1038,9 +1032,7 @@ c. Verfahren bei der Gemeinderechnung[^art_81-2]
 [^art_81-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 [^art_81-2]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-#### § 82 [^art_82-1] <a id="art-82"></a>
-
-Übergabe, Prüfung, Beschlussfassung, Weiterleitung
+#### § 82[^art_82-1] Übergabe, Prüfung, Beschlussfassung, Weiterleitung <a id="art-82"></a>
 
 <sup>1</sup> Die Gemeindebehörde legt den Stimmberechtigten alljährlich spätestens im April die Gemeinderechnung zur Genehmigung vor. In Gemeinden, in welchen der Voranschlag vor Jahresbeginn beschlossen wird, ist die Gemeinderechnung spätestens im Juni vorzulegen.
 
@@ -1061,9 +1053,7 @@ d. Rechnungsablage über Sonder- und Zusatzkredite[^art_82-2]
 [^art_82-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 [^art_82-2]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-#### § 83 [^art_83-1] <a id="art-83"></a>
-
-Verfahren
+#### § 83[^art_83-1] Verfahren <a id="art-83"></a>
 
 <sup>1</sup> Die Abrechnungen über die Beanspruchung der Sonder- und Zusatzkredite sind den Stimmberechtigten in der Regel spätestens zwei Jahre nach Vollendung des Werkes zu unterbreiten. Wird der Kredit bei der Bewilligung in seiner Höhe definitiv und abschliessend festgelegt, ist keine Abrechnung vorzulegen. Ferner kann auf eine separate Rechnungsablage verzichtet werden, wenn die Abwicklung des Kredites in einem Rechnungsjahr erfolgt und sich die Kreditbeanspruchung aus der Ablage der Gemeinderechnung ergibt.
 
@@ -1077,21 +1067,19 @@ Verfahren
 
 [^art_83-1]: Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
-## V. Abschnitt: Staatliche Aufsicht[^v_abschnitt_staatliche_aufsicht115-1]
+## V. Abschnitt: Staatliche Aufsicht[^v_abschnitt_staatliche_aufsicht116-1]
 
-[^v_abschnitt_staatliche_aufsicht115-1]: Gesamter Abschnitt (§§ 84–91) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind. 
+[^v_abschnitt_staatliche_aufsicht116-1]: Gesamter Abschnitt (§§ 84–91) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind. 
 
 ### § 84 Grundsatz <a id="art-84"></a>
 
 <sup>1</sup> Die Gemeinden und ihre Behörden stehen im Rahmen der Verfassung und der Gesetze unter der Aufsicht des Staates.
 
-<sup>2</sup> Aufsichtsbehörden sind der Regierungsstatthalter, die sachlich zuständigen Departemente[^art_84-1]  und der Regierungsrat.
+<sup>2</sup> Aufsichtsbehörden sind der Regierungsstatthalter, die sachlich zuständigen Departemente[^art_84-1] und der Regierungsrat.
 
 [^art_84-1]: Gemäss Departementsgesetz vom 30. März 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 64), wurde der Ausdruck «Gemeindedepartement» durch «die sachlich zuständigen Departemente» ersetzt. 
 
-### § 85 Regierungsstatthalter <a id="art-85"></a>
-
-<sup>117</sup>
+### § 85[^art_85-1] Regierungsstatthalter <a id="art-85"></a>
 
 - a. Prüfung des Voranschlags und der Rechnung
 
@@ -1099,9 +1087,10 @@ Verfahren
 
 <sup>2</sup> Ergibt die Prüfung der Gemeinderechnung Mängel, hält sie der Regierungsstatthalter in einem Bericht fest, der den Stimmberechtigten bei der nächsten Rechnungsablage zu eröffnen ist. Sind die Mängel erheblich, weist er die Rechnung zur Verbesserung an die Gemeinde zurück. Die verbesserte Rechnung wird unverzüglich den Stimmberechtigten vorgelegt.
 
-<sup>3</sup> …[^art_85-1]
+<sup>3</sup> …[^art_85-2]
 
-[^art_85-1]: Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257). 
+[^art_85-1]: Fassung gemäss Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
+[^art_85-2]: Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257). 
 
 ### § 86 <a id="art-86"></a>
 
@@ -1111,18 +1100,18 @@ Verfahren
 
 <sup>2</sup> Der Regierungsstatthalter erstattet dem Justiz- und Sicherheitsdepartement und dem Finanzdepartement Bericht über die Geschäftsführung der Gemeinden und ihrer Behörden und liefert ihnen die statistischen Angaben für den Staatsverwaltungsbericht.[^art_86-1]
 
-<sup>3</sup> In der Zwischenzeit untersucht der Regierungsstatthalter die Geschäftsführung einer Gemeinde, wenn er es als angezeigt erachtet oder wenn er vom Justiz- und Sicherheitsdepartement und Finanzdepartement [^art_86-2]  damit beauftragt wird.
+<sup>3</sup> In der Zwischenzeit untersucht der Regierungsstatthalter die Geschäftsführung einer Gemeinde, wenn er es als angezeigt erachtet oder wenn er vom Justiz- und Sicherheitsdepartement und Finanzdepartement[^art_86-2] damit beauftragt wird.
 
 [^art_86-1]: Fassung gemäss Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
 [^art_86-2]: Gemäss Departementsgesetz vom 30. März 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 64), wurde der Ausdruck «Gemeindedepartement» durch «Justizdepartement und Finanzdepartement» ersetzt. 
 
-### § 87 Besondere Massnahmen <a id="art-87"></a>
-
-<sup>121</sup>
+### § 87[^art_87-1] Besondere Massnahmen <a id="art-87"></a>
 
 <sup>1</sup> Zur Gewährleistung einer ordnungsgemässen Buch- und Geschäftsführung kann der Regierungsstatthalter den Gemeindebehörden und Rechnungskommissionen die erforderlichen Weisungen erteilen.
 
 <sup>2</sup> Stellt der Regierungsstatthalter Unregelmässigkeiten oder Missstände fest, so erlässt er die nötigen Verfügungen. In wichtigen Angelegenheiten unterrichtet er unverzüglich das Justiz- und Sicherheitsdepartement und das Finanzdepartement.
+
+[^art_87-1]: Fassung gemäss Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
 
 ### § 88 Justiz- und Sicherheitsdepartement <a id="art-88"></a>
 
@@ -1150,28 +1139,28 @@ Verfahren
 
 <sup>3</sup> Die Aufsichtstätigkeit des Regierungsstatthalters wird durch diese Massnahme nicht berührt.
 
-### 125
+### § 91 Gemeindebeschwerde[^art_91-1] <a id="art-91"></a>
 
-#### § 91 Gemeindebeschwerde[^art_91-1] <a id="art-91"></a>
+<sup>1</sup> Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Stimmberechtigten und Behörden der Gemeinden und Gemeindeverbände beim Regierungsrat durch die Gemeindebeschwerde angefochten werden.[^art_91-2]
 
-<sup>1</sup> Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Stimmberechtigten und Behörden der Gemeinden und Gemeindeverbände beim Regierungsrat durch die Gemeindebeschwerde angefochten werden. [^art_91-2]
+<sup>2</sup> Die Beschwerdefrist beträgt zehn Tage seit der angefochtenen Volksabstimmung oder seit Zustellung oder öffentlicher Bekanntgabe des angefochtenen Beschlusses.[^art_91-3]
 
-<sup>2</sup> Die Beschwerdefrist beträgt zehn Tage seit der angefochtenen Volksabstimmung oder seit Zustellung oder öffentlicher Bekanntgabe des angefochtenen Beschlusses.
+<sup>3</sup> Die Gemeindebeschwerde hat nur aufschiebende Wirkung, wenn sie der Regierungsrat oder das instruierende Departement anordnet.[^art_91-4]
 
-<sup>3</sup> Die Gemeindebeschwerde hat nur aufschiebende Wirkung, wenn sie der Regierungsrat oder das instruierende Departement anordnet. [^art_91-3]
+<sup>4</sup> Mit der Gemeindebeschwerde können gerügt werden: a. unrichtige oder unvollständige Feststellung des Sachverhalts; b. unrichtige Rechtsanwendung, einschliesslich Überschreitung und Missbrauch des Ermessens; c. schwerwiegende Beeinträchtigung des Finanzhaushalts der Gemeinde oder des Zweckverbandes.[^art_91-5]
 
-<sup>4</sup> Mit der Gemeindebeschwerde können gerügt werden: a. unrichtige oder unvollständige Feststellung des Sachverhalts; b. unrichtige Rechtsanwendung, einschliesslich Überschreitung und Missbrauch des Ermessens; c. schwerwiegende Beeinträchtigung des Finanzhaushalts der Gemeinde oder des Zweckverbandes.[^art_91-4]
-
-<sup>5</sup> Im übrigen ist das Verwaltungsrechtspflegegesetz sinngemäss anwendbar. Die Verwaltungsgerichtsbeschwerde ist unzulässig. 35
+<sup>5</sup> Im übrigen ist das Verwaltungsrechtspflegegesetz sinngemäss anwendbar. Die Verwaltungsgerichtsbeschwerde ist unzulässig.[^art_91-6] 35
 
 [^art_91-1]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
 [^art_91-2]: Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 [^art_91-3]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
 [^art_91-4]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
+[^art_91-5]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
+[^art_91-6]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
 
-## VI. Abschnitt: Schlussbestimmungen[^vi_abschnitt_schlussbestimmungen129-1]
+## VI. Abschnitt: Schlussbestimmungen[^vi_abschnitt_schlussbestimmungen130-1]
 
-[^vi_abschnitt_schlussbestimmungen129-1]: Gesamter Abschnitt (§§ 92–94) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind. 
+[^vi_abschnitt_schlussbestimmungen130-1]: Gesamter Abschnitt (§§ 92–94) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind. 
 
 ### § 92 <a id="art-92"></a>
 
@@ -1179,28 +1168,27 @@ Verfahren
 
 <sup>2</sup> Sonderorganisationen, die mit diesem Gesetz in Widerspruch stehen, sind bis 31. Dezember 1963 zu revidieren und dem Grossen Rat zur Genehmigung zu unterbreiten.
 
-### 133 134
-
-#### § 93 Aufhebung von Gesetzen <a id="art-93"></a>
+### § 93 Aufhebung von Gesetzen <a id="art-93"></a>
 
 <sup>1</sup> Mit diesem Gesetz werden alle widersprechenden Bestimmungen aufgehoben, insbesondere:
 
-<sup>1.</sup> der Fünfte Titel des Organisationsgesetzes vom 8. März 1899[^art_93-1], mit Ausnahme der §§ 170 Abs. 2, 172, 173, 174 Abs. 1 und 2, 175, 176, 208 Abs. 3, 215 Abs. 2 und 226;[^art_93-2] 2. das Gesetz vom 25. November 1929 betreffend die Abänderung der §§ 221, 225 und 231 des Organisationsgesetzes vom 8. März 1899 hinsichtlich der Kirchgemeinden ;
+<sup>1.</sup> der Fünfte Titel des Organisationsgesetzes vom 8. März 1899[^art_93-1], mit Ausnahme der §§ 170 Abs. 2, 172, 173, 174 Abs. 1 und 2, 175, 176, 208 Abs. 3, 215 Abs. 2 und 226;[^art_93-2] 2. das Gesetz vom 25. November 1929 betreffend die Abänderung der §§ 221, 225 und 231 des Organisationsgesetzes vom 8. März 1899 hinsichtlich der Kirchgemeinden[^art_93-3];
 
-<sup>132</sup>
+<sup>3.</sup> der § 58 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^art_93-4].
 
-3\. der § 58 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch .
-
-<sup>2</sup> Das Gesetz über die Verteilung der Gemeindegüter vom 24. Mai 1837 wird aufgehoben. 36
+<sup>2</sup> Das Gesetz über die Verteilung der Gemeindegüter vom 24. Mai 1837[^art_93-5] wird aufgehoben. 36
 
 [^art_93-1]: SRL Nr. 20
 [^art_93-2]: Fassung gemäss Änderung vom 26. Oktober 1964, in Kraft seit dem 1. Januar 1965 (G XVI 588).
+[^art_93-3]: SRL Nr. 20
+[^art_93-4]: SRL Nr. 200
+[^art_93-5]: Nullband 50 und Z IV 162
 
-#### § 94 Inkrafttreten <a id="art-94"></a>
+### § 94 Inkrafttreten <a id="art-94"></a>
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Januar 1963 in Kraft.
 
-<sup>2</sup> Es ist vom Regierungsrat zu veröffentlichen[^art_94-1]  und zu vollziehen.
+<sup>2</sup> Es ist vom Regierungsrat zu veröffentlichen[^art_94-1] und zu vollziehen.
 
 Luzern, 9. Oktober 1962
 
