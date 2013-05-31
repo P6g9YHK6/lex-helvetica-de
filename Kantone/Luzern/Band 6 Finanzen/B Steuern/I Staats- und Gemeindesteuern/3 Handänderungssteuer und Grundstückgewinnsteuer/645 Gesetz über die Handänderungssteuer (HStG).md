@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2011-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 645 Gesetz über die Handänderungssteuer 
 
-## vom 28. Juni 1983* (Stand 1. Januar 2011)
+## vom 28. Juni 1983* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 15. Oktober 1982[^vom_28_juni_1983_stand_1_januar_2011-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 15. Oktober 1982[^vom_28_juni_1983_stand_1_juni_2013-1],
 
 beschliesst:
 
-[^vom_28_juni_1983_stand_1_januar_2011-1]: GR 1982 905
+[^vom_28_juni_1983_stand_1_juni_2013-1]: GR 1982 905
 
 ## I. Steuerhoheit, Steuerobjekt und Steuerpflicht
 
@@ -33,7 +33,7 @@ Steuerhoheit Der Staat Luzern und die Einwohnergemeinden erheben nach Massgabe d
 
 Steuerbegründende Handänderungen Als Handänderungen, die der Handänderungssteuer unterliegen, gelten:
 
-<sup>1.</sup> der Übergang des Eigentums an einem Grundstück im Sinn von Artikel 655 Absatz 2 ZGB[^art_2-1] , 2. die Änderung im Personenbestand von Gesamthandverhältnissen, die Veränderung der Anteilsrechte sowie die Aufhebung des Gesamteigentums, 3. der Übergang der wirtschaftlichen Verfügungsmacht über ein Grundstück, namentlich durch:
+<sup>1.</sup> der Übergang des Eigentums an einem Grundstück im Sinn von Artikel 655 Absatz 2 ZGB[^art_2-1], 2. die Änderung im Personenbestand von Gesamthandverhältnissen, die Veränderung der Anteilsrechte sowie die Aufhebung des Gesamteigentums, 3. der Übergang der wirtschaftlichen Verfügungsmacht über ein Grundstück, namentlich durch:
 
 - a. die Veräusserung von Beteiligungen an Immobiliengesellschaften,[^art_2-2] 2
 - b. die Übertragung eines Kaufrechts und den Eintritt in einen Kauf- oder Kaufvorvertrag. Als Handänderung gilt auch der Verzicht auf die Rechte aus Kaufrechts-, Kauf- oder Kaufvorvertrag, sofern dadurch beabsichtigt wird, einem Dritten den Erwerb des Eigentums am Grundstück zu ermöglichen, und das Eigentum in der Folge auf diesen übertragen wird,
@@ -85,7 +85,7 @@ Steuermass Die Handänderungssteuer beträgt 1½ Prozent des Handänderungswerts
 
 stück, das eine landwirtschaftliche Ertragswertschatzung aufweist, in der Bauzone, ist die Steuer vom Verkehrswert zu ermitteln.[^art_7-1]
 
-<sup>3</sup> Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB[^art_7-2] , so ist die Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu berechnen. Vorbehalten bleibt § 3 Ziffer 2.
+<sup>3</sup> Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB[^art_7-2], so ist die Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu berechnen. Vorbehalten bleibt § 3 Ziffer 2.
 
 <sup>4</sup> Neben dem Erwerbspreis zu erbringende Sachleistungen sind zum Verkehrswert, wiederkehrende Leistungen zum Barwert anzurechnen.
 
@@ -116,7 +116,7 @@ Sonderfälle Bei Handänderungen gemäss § 2 Ziffer 3b ist die Steuer vom verei
 
 <sup>4</sup> Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Handänderungssteuer zuständige Stelle der Gemeinde der Gemeinderat.[^art_10-4]
 
-<sup>5</sup> Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des Steuergesetzes[^art_10-5]  sinngemäss.
+<sup>5</sup> Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des Steuergesetzes[^art_10-5] sinngemäss.
 
 [^art_10-1]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 [^art_10-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
@@ -190,18 +190,19 @@ Revision Für die Revision sind die Bestimmungen des Steuergesetzes sinngemäss 
 
 ### § 18 Einsprache und Verwaltungsgerichtsbeschwerde <a id="art-18"></a>
 
-<sup>1</sup> Gegen Entscheide der Veranlagungsbehörde ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes[^art_18-1] und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.[^art_18-2]
+<sup>1</sup> Gegen Entscheide der Veranlagungsbehörde ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes[^art_18-1] und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht[^art_18-2] steht auch die Ermessenskontrolle zu.[^art_18-3]
 
-<sup>2</sup> Der Erwerber, der Regierungsstatthalter und die Dienststelle Steuern des Kantons[^art_18-3] sind zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt.[^art_18-4]
+<sup>2</sup> Der Erwerber, der Regierungsstatthalter und die Dienststelle Steuern des Kantons[^art_18-4] sind zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt.[^art_18-5]
 
 <sup>3</sup> Die Rechtsmittelfristen betragen 30 Tage.
 
 <sup>4</sup> Wenn im Beschwerdeverfahren der Kanton und die veranlagende Gemeinde unterliegen, so haben sie grundsätzlich die Verfahrenskosten zu tragen.
 
 [^art_18-1]: SRL Nr. 40
-[^art_18-2]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
-[^art_18-3]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 18 und 26 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 
-[^art_18-4]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+[^art_18-2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
+[^art_18-3]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+[^art_18-4]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 18 und 26 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 
+[^art_18-5]: Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
 ## VI. Steuerbezug
 
@@ -296,16 +297,16 @@ Abrechnung Die Gemeinden haben jeweils am Schluss des Jahres dem Regierungsstatt
 
 ### § 28 <a id="art-28"></a>
 
-Aufhebung bestehenden Rechts Mit Inkrafttreten dieses Gesetzes werden aufgehoben: a. Gesetz betreffend die Handänderungsgebühren vom 30. November 1897[^art_28-1] , b. Verordnung über den Bezug der Handänderungsgebühren vom 11. Februar 1898[^art_28-2] .
+Aufhebung bestehenden Rechts Mit Inkrafttreten dieses Gesetzes werden aufgehoben: a. Gesetz betreffend die Handänderungsgebühren vom 30. November 1897[^art_28-1], b. Verordnung über den Bezug der Handänderungsgebühren vom 11. Februar 1898[^art_28-2].
 
 [^art_28-1]: G VIII 22 und Z II 669
 [^art_28-2]: VII 397 und Z II 672
 
 ### § 29 Änderung bestehenden Rechts <a id="art-29"></a>
 
-<sup>1</sup> § 29 des Grundbuch-Gesetzes vom 14. Juli 1930[^art_29-1]  erhält folgende Fassung: Die Grundbuchämter dürfen keine Grundbucheintragungen vornehmen, bevor der Ausweis über die Bezahlung oder die Sicherstellung der geschuldeten Handänderungssteuer geleistet ist.
+<sup>1</sup> § 29 des Grundbuch-Gesetzes vom 14. Juli 1930[^art_29-1] erhält folgende Fassung: Die Grundbuchämter dürfen keine Grundbucheintragungen vornehmen, bevor der Ausweis über die Bezahlung oder die Sicherstellung der geschuldeten Handänderungssteuer geleistet ist.
 
-<sup>2</sup> In folgenden Bestimmungen ist der Begriff «Handänderungsgebühren» durch den Begriff «Handänderungssteuern» zu ersetzen: a. § 63 des Enteignungsgesetzes vom 29. Juni 1970[^art_29-2] , b. § 1 Absatz 1d des Gesetzes über den direkten Finanzausgleich vom 29. Juni 1970[^art_29-3] .
+<sup>2</sup> In folgenden Bestimmungen ist der Begriff «Handänderungsgebühren» durch den Begriff «Handänderungssteuern» zu ersetzen: a. § 63 des Enteignungsgesetzes vom 29. Juni 1970[^art_29-2], b. § 1 Absatz 1d des Gesetzes über den direkten Finanzausgleich vom 29. Juni 1970[^art_29-3].
 
 [^art_29-1]: SRL Nr. 225
 [^art_29-2]: SRL Nr. 730
@@ -323,7 +324,7 @@ Aufhebung bestehenden Rechts Mit Inkrafttreten dieses Gesetzes werden aufgehoben
 
 ### § 30 <a id="art-30"></a>
 
-Inkrafttreten Dieses Gesetz tritt am 1. Januar 1984 in Kraft. Es ist zu veröffentlichen und unterliegt dem fakultativen Referendum[^art_30-1] .
+Inkrafttreten Dieses Gesetz tritt am 1. Januar 1984 in Kraft. Es ist zu veröffentlichen und unterliegt dem fakultativen Referendum[^art_30-1].
 
 Luzern, 28. Juni 1983
 
