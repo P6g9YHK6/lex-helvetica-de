@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -22,8 +22,10 @@
 | [413.16](413.16%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Technik%20und%20Gestaltung%20%28HFTG%2C%20Reglement%20STZ%29.md) | Reglement über die Höhere Fachschule für Technik und Gestaltung (HFTG) | Reglement STZ | 2002-01-01 | 2007-09-01 ([ZG 29/64](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/306/pdf_file)) |
 | [413.17](413.17%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20Landwirtschaft%20%28Reglement%20HFLW%29.md) | Reglement über die Höhere Fachschule Landwirtschaft | Reglement HFLW | 2012-08-01 | 2012-08-01 ([ZG 31/148](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/693/pdf_file)) |
 | [413.18](413.18%20Kantonsratsbeschluss%20betreffend%20Beteiligung%20des%20Kantons%20am%20Weiterbildungsinstitut%20f%C3%BCr%20Energie%E2%80%A6%20%28WERZ%29.md) | Kantonsratsbeschluss betreffend Beteiligung des Kantons am Weiterbildungsinstitut für Energie- und Rohstoff-Rückgewinnung Zug (WERZ) |  | 2010-02-06 | 2010-02-06 ([ZG 30/97](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/567/pdf_file)) |
+| [413.19](413.19%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2013-06-01 | 2013-06-01 ([ZG 2013/021](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2207/pdf_file)) |
 | [413.30](413.30%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BSFV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BSFV) | Berufsfachschulvereinbarung, BSFV | 2007-08-01 | 2007-08-01 ([ZG 2026/039](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3273/pdf_file)) |
 | [413.41](413.41%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |  | 1992-01-30 | 1992-02-07 |
 | [413.14-A1](413.14-A1%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Wirtschaft%20%28Anhang%2C%20Reglement%20HFW%29.md) | Reglement über die Höhere Fachschule für Wirtschaft (Anhang) | Reglement HFW | 2002-01-01 | 2002-01-01 |
+| [413.19-A1](413.19-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%E2%80%A6%20%28HFSV%29.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2013-06-01 | 2013-06-01 ([ZG 2013/021](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2207/pdf_file)) |
 | [413.41-A1](413.41-A1%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28Anhang%201%20%E2%80%A6.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (Anhang 1: Beiträge der Stiftungsmitglieder an die Baukosten) |  | 1992-02-07 | 1992-02-07 |
 | [413.41-A2](413.41-A2%20Kantonsratsbeschluss%20betreffend%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |  | 1992-01-30 | 1992-01-30 |
