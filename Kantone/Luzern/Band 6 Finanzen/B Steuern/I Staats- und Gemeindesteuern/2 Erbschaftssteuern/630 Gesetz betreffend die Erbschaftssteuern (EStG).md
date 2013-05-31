@@ -4,7 +4,7 @@ nr: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 short: "EStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/630"
-version_date: "2011-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1908-05-27"
 in_force_since: "2002-01-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 630 Gesetz betreffend die Erbschaftssteuern 
 
-## vom 27. Mai 1908* (Stand 1. Januar 2011)
+## vom 27. Mai 1908* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-in teilweiser Abänderung des Finanzgesetzes vom 9. März 1859[^vom_27_mai_1908_stand_1_januar_2011-1], des Armengesetzes vom 21. November 1889[^vom_27_mai_1908_stand_1_januar_2011-2] und der Erziehungsgesetze vom 26. September 1879 und 29. November 1898[^vom_27_mai_1908_stand_1_januar_2011-3] ,
+in teilweiser Abänderung des Finanzgesetzes vom 9. März 1859[^vom_27_mai_1908_stand_1_juni_2013-1], des Armengesetzes vom 21. November 1889[^vom_27_mai_1908_stand_1_juni_2013-2] und der Erziehungsgesetze vom 26. September 1879 und 29. November 1898[^vom_27_mai_1908_stand_1_juni_2013-3],
 
 beschliesst:
 
-[^vom_27_mai_1908_stand_1_januar_2011-1]: G III 231 und Z II 341
-[^vom_27_mai_1908_stand_1_januar_2011-2]: G VII 102
-[^vom_27_mai_1908_stand_1_januar_2011-3]: G VI 314. Änderung: G VIII 26.
+[^vom_27_mai_1908_stand_1_juni_2013-1]: G III 231 und Z II 341
+[^vom_27_mai_1908_stand_1_juni_2013-2]: G VII 102
+[^vom_27_mai_1908_stand_1_juni_2013-3]: G VI 314. Änderung: G VIII 26.
 
 ### § 1 <a id="art-1"></a>
 
@@ -109,7 +109,7 @@ Der Erbschaftssteuer unterliegen auch Fideikommisse, Familienstiftungen und ähn
 
 ### § 11[^art_11-1] <a id="art-11"></a>
 
-<sup>1</sup> Von der Entrichtung der Erbschaftssteuer sind befreit: a. Vermächtnisse und Schenkungen zu öffentlichen, gemeinnützigen, kirchlichen und Armenzwecken; b. Vermächtnisse, Schenkungen, Nutzniessungen und Leibrenten von Dienstherrschaften zugunsten ihrer Dienstboten und von Arbeitgebern zugunsten ihrer Arbeitnehmer, soweit sie den Kapitalwert von Fr. 2000.– nicht übersteigen. Der diese Summe übersteigende Betrag ist mit 6% erbschaftssteuerpflichtig; c. Vermächtnisse und Schenkungen an Unfall-, Kranken- und Pensionskassen; d. Erbteile, Vermächtnisse und Schenkungen, welche den Betrag von Fr. 1000.– nicht übersteigen, sofern der Bedachte nicht ein Vermögen von über Fr. 10 000.– oder einen Erwerb von über Fr. 4000.– versteuert, e. Erbteile, Vermächtnisse und Schenkungen an den Ehegatten sowie an den eingetragenen Partner[^art_11-2] .
+<sup>1</sup> Von der Entrichtung der Erbschaftssteuer sind befreit: a. Vermächtnisse und Schenkungen zu öffentlichen, gemeinnützigen, kirchlichen und Armenzwecken; b. Vermächtnisse, Schenkungen, Nutzniessungen und Leibrenten von Dienstherrschaften zugunsten ihrer Dienstboten und von Arbeitgebern zugunsten ihrer Arbeitnehmer, soweit sie den Kapitalwert von Fr. 2000.– nicht übersteigen. Der diese Summe übersteigende Betrag ist mit 6% erbschaftssteuerpflichtig; c. Vermächtnisse und Schenkungen an Unfall-, Kranken- und Pensionskassen; d. Erbteile, Vermächtnisse und Schenkungen, welche den Betrag von Fr. 1000.– nicht übersteigen, sofern der Bedachte nicht ein Vermögen von über Fr. 10 000.– oder einen Erwerb von über Fr. 4000.– versteuert, e. Erbteile, Vermächtnisse und Schenkungen an den Ehegatten sowie an den eingetragenen Partner[^art_11-2].
 
 <sup>2</sup> …[^art_11-3]
 
@@ -141,14 +141,15 @@ Jede Umgehung der Erbschaftssteuerpflicht hat den doppelten Bezug des entfallene
 
 <sup>3</sup> Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Erbschaftssteuern zuständige Stelle der Gemeinde der Gemeinderat.
 
-<sup>4</sup> Gegen die Veranlagung der Gemeinde ist die Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+<sup>4</sup> Gegen die Veranlagung der Gemeinde ist die Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht[^art_15-2] steht auch die Ermessenskontrolle zu.
 
-<sup>5</sup> Die Gemeinde hat die Veranlagungs- und die Einspracheentscheide auch der Dienststelle Steuern des Kantons[^art_15-2]  und dem Regierungsstatthalter zuzustellen. Diese sind zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt.
+<sup>5</sup> Die Gemeinde hat die Veranlagungs- und die Einspracheentscheide auch der Dienststelle Steuern des Kantons[^art_15-3] und dem Regierungsstatthalter zuzustellen. Diese sind zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt.
 
 <sup>6</sup> Die Rechtsmittelfristen betragen 30 Tage.
 
 [^art_15-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-[^art_15-2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 15 und 16 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 
+[^art_15-2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
+[^art_15-3]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 15 und 16 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt. 
 
 ### § 16 <a id="art-16"></a>
 
@@ -166,7 +167,7 @@ Jede Umgehung der Erbschaftssteuerpflicht hat den doppelten Bezug des entfallene
 
 ### § 17 <a id="art-17"></a>
 
-Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 1859[^art_17-1], § 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 1879[^art_17-2] und § 99 des Erziehungsgesetzes vom 29. November 1898[^art_17-3] sowie die einschlägigen Bestimmungen des § 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 1889[^art_17-4]  aufgehoben.
+Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 1859[^art_17-1], § 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 1879[^art_17-2] und § 99 des Erziehungsgesetzes vom 29. November 1898[^art_17-3] sowie die einschlägigen Bestimmungen des § 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 1889[^art_17-4] aufgehoben.
 
 [^art_17-1]: G III 231 und Z II 341
 [^art_17-2]: G VI 314
@@ -175,7 +176,7 @@ Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 1859
 
 ### § 18 <a id="art-18"></a>
 
-<sup>1</sup> Dieses Gesetz ist urschriftlich ins Staatsarchiv niederzulegen und – vorbehältlich einer allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung[^art_18-1]  und Vollziehung mitzuteilen.
+<sup>1</sup> Dieses Gesetz ist urschriftlich ins Staatsarchiv niederzulegen und – vorbehältlich einer allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung[^art_18-1] und Vollziehung mitzuteilen.
 
 <sup>2</sup> Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt.[^art_18-2]
 
