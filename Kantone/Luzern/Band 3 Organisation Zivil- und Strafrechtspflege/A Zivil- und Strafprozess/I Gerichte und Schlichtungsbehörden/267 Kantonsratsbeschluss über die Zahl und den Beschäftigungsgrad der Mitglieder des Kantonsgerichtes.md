@@ -1,0 +1,53 @@
+---
+canton: "LU"
+nr: "267"
+title: "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Mitglieder des Kantonsgerichtes"
+link: "https://srl.lu.ch/app/de/texts_of_law/267"
+version_date: "2013-06-01"
+type: "Anderes"
+adopted: "2012-05-14"
+in_force_since: "2004-11-29"
+source_format: "lexwork"
+---
+
+# Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Mitglieder des Kantonsgerichtes
+
+vom 14.05.2012 (Stand 01.06.2013)
+
+Der Kantonsrat des Kantons Luzern,
+
+gestützt auf § 14 Absatz 2 des Justizgesetzes vom 10. Mai 2010[^preamble-1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 6. Dezember 2011[^preamble-2],
+
+beschliesst:
+
+[^preamble-1]: SRL Nr. [260](https://srl.lu.ch/data/260/de)
+[^preamble-2]: KR 2012 213
+
+## § 1 Zahl und Beschäftigungsgrad der Richterinnen und Richter <a id="art-1"></a>
+
+<sup>1</sup> Die Zahl und der Beschäftigungsgrad der Richterinnen und Richter des Kantonsgerichtes wird wie folgt festgesetzt:
+
+- a. 17 vollamtliche Richterinnen und Richter,
+- b. 7 hauptamtliche Richterinnen und Richter mit einem Beschäftigungsgrad von je 50 Prozent,
+- c. 10–20 Ersatzrichterinnen und -richter,
+- d. 20–25 Fachrichterinnen und -richter.
+
+## § 2 Aufhebung von Erlassen <a id="art-2"></a>
+
+<sup>1</sup> Die folgenden Erlasse werden aufgehoben:
+
+- a. Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts vom 25. Juni 1996[^art_2-1],
+- b. der Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richterinnen und Richter sowie die Zahl der Ersatzrichterinnen und -richter des Obergerichts vom 29. November 2004[^art_2-2].
+
+[^art_2-1]: G 1996 181 (SRL Nr. 42)
+[^art_2-2]: G 2004 550 (SRL Nr. 267)
+
+## § 3 Inkrafttreten <a id="art-3"></a>
+
+<sup>1</sup> Der Beschluss tritt zusammen mit dem Gesetz über die Schaffung des Kantonsgerichtes[^art_3-1] am 1. Juni 2013 in Kraft. Er ist zu veröffentlichen.
+
+[^art_3-1]: G 2012 189
+
+K 2012 1529 | G 2012 203
