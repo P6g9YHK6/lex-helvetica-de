@@ -4,7 +4,7 @@ nr: "VII A/2/3"
 title: "Verordnung zum Einführungsgesetz zum Geoinformationsgesetz"
 short: "Kantonale Geoinformationsverordnung, kGeoIV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.3"
-version_date: "2012-09-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2012-08-21"
 in_force_since: "2012-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Geoinformationsverordnung, kGeoIV)
 
-Vom 21.08.2012 (Stand 01.09.2012)
+Vom 21.08.2012 (Stand 01.06.2013)
 
 Der Regierungsrat,
 
@@ -305,6 +305,8 @@ beschliesst:
 
 <sup>1</sup> Die sachbereichsübergreifenden Geodienste dürfen mit dem elektronischen Grundbuch-Informationssystem verknüpft werden, sofern die Zugriffsberechtigungen des Grundbuchs eingehalten werden.
 
+<sup>1a</sup> Die sachbereichsübergreifenden Geodienste dürfen innerhalb der kantonalen und kommunalen Verwaltungsbehörden mit der Sammlung der Personendaten verknüpft und für die Verwaltungstätigkeit genutzt werden, sofern die Zugriffsberechtigungen für diese Personendaten eingehalten werden. Diese Regelung betrifft Name, Vorname, Aliasname, Allianzname, Zustelladresse, eidgenössischer Gebäudeidentifikator (EGID) und eidgenössischer Wohnungsidentifikator (EWID).
+
 <sup>2</sup> Die Geodienste des Kantons dürfen mit Zustimmung der Fachstelle Geoinformation mit Geoportalen und Geodiensten anderer staatlicher und privater Institutionen vernetzt werden.
 
 ### Art. 34 Rechtswirkungen der Geodienste <a id="art-34"></a>
@@ -373,12 +375,16 @@ SBE XII/5
 
 ## Anhänge
 
-- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/13)
-- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/14)
-- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/15)
+- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/74)
+- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/75)
+- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/76)
 
 ## Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.08.2012 | 01.09.2012 | Erlass | Erstfassung | SBE XII/5 |
+| 14.05.2013 | 01.06.2013 | Art. 33 Abs. 1a | eingefügt | SBE 2013 26 |
+| 14.05.2013 | 01.06.2013 | Anhang 1 | Inhalt geändert | SBE 2013 26 |
+| 14.05.2013 | 01.06.2013 | Anhang 2 | Inhalt geändert | SBE 2013 26 |
+| 14.05.2013 | 01.06.2013 | Anhang 3 | Inhalt geändert | SBE 2013 26 |
