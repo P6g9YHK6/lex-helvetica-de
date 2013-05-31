@@ -4,7 +4,7 @@ nr: "29"
 title: "Gesetz über die Geoinformation und die amtliche Vermessung"
 short: "Geoinformationsgesetz, GIG"
 link: "https://srl.lu.ch/app/de/texts_of_law/29"
-version_date: "2008-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2003-09-08"
 in_force_since: "2006-07-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 29 Gesetz über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) 
 
-## vom 8. September 2003* (Stand 1. Januar 2008)
+## vom 8. September 2003* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^vom_8_september_2003_stand_1_januar_2008-1] , nach Einsicht in die Botschaft des Regierungsrates vom 20. Dezember 2002[^vom_8_september_2003_stand_1_januar_2008-2] ,
+gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^vom_8_september_2003_stand_1_juni_2013-1], nach Einsicht in die Botschaft des Regierungsrates vom 20. Dezember 2002[^vom_8_september_2003_stand_1_juni_2013-2],
 
 beschliesst:
 
-[^vom_8_september_2003_stand_1_januar_2008-1]: SR 210
-[^vom_8_september_2003_stand_1_januar_2008-2]: GR 2006 65
+[^vom_8_september_2003_stand_1_juni_2013-1]: SR 210
+[^vom_8_september_2003_stand_1_juni_2013-2]: GR 2006 65
 
 ## I. Allgemeine Bestimmungen
 
@@ -136,9 +136,9 @@ Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszei
 
 ### § 14 <a id="art-14"></a>
 
-Vergabe öffentlicher Aufträge Aufträge zur Beschaffung raumbezogener Daten werden nach dem Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998[^art_14-1]  vergeben. 6
+Vergabe öffentlicher Aufträge Aufträge zur Beschaffung raumbezogener Daten werden nach dem Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998[^art_14-1] vergeben. 6
 
-[^art_14-1]: SRL Nr. 733 
+[^art_14-1]: SRL Nr. 733
 
 ## II. Geografisches Informationssystem
 
@@ -305,7 +305,7 @@ Pfandrecht Für die Kosten der amtlichen Vermessung und der Anordnungen gemäss 
 
 <sup>1</sup> Die gebührenpflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen. Gegen den Entscheid kann innert 30 Tagen Einsprache erhoben werden.
 
-<sup>2</sup> Im Übrigen gilt das Gebührengesetz vom 14. September 1993[^art_36-1] .
+<sup>2</sup> Im Übrigen gilt das Gebührengesetz vom 14. September 1993[^art_36-1].
 
 <sup>3</sup> Für Streitigkeiten über privatrechtliche Vergütungen gelten die Verfahrensvorschriften des Zivilprozessrechts.
 
@@ -315,19 +315,21 @@ Pfandrecht Für die Kosten der amtlichen Vermessung und der Anordnungen gemäss 
 
 ### § 37 <a id="art-37"></a>
 
-Verfahren Soweit das Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_37-1]  (VRG).
+Verfahren Soweit das Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_37-1] (VRG).
 
 [^art_37-1]: SRL Nr. 40
 
 ### § 38 <a id="art-38"></a>
 
-Rechtsmittel Gegen Entscheide nach den §§ 6 Absatz 5, 10, 12, 24 Absatz 2, 26 Absatz 4, 27 Absatz 3 und 28 dieses Gesetzes und gegen Einspracheentscheide über Gebühren ist die Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
+Rechtsmittel Gegen Entscheide nach den §§ 6 Absatz 5, 10, 12, 24 Absatz 2, 26 Absatz 4, 27 Absatz 3 und 28 dieses Gesetzes und gegen Einspracheentscheide über Gebühren ist die Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) an das Kantonsgericht[^art_38-1] zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
+
+[^art_38-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
 
 ### § 39 Verletzung von Schutzrechten <a id="art-39"></a>
 
-<sup>1</sup> Mit Busse[^art_39-1]  wird bestraft, wer geschützte GIS-Datenbanken ohne Berechtigung vorsätzlich oder fahrlässig a. unter einer falschen oder einer andern als der vom Inhaber oder der Inhaberin der Daten bestimmten Bezeichnung verwendet, b. veröffentlicht oder ändert, c. zur Schaffung einer GIS-Datenbank zweiter Hand verwendet, d. auf irgendeine Weise herstellt, anbietet, veräussert oder sonst wie verbreitet. 12
+<sup>1</sup> Mit Busse[^art_39-1] wird bestraft, wer geschützte GIS-Datenbanken ohne Berechtigung vorsätzlich oder fahrlässig a. unter einer falschen oder einer andern als der vom Inhaber oder der Inhaberin der Daten bestimmten Bezeichnung verwendet, b. veröffentlicht oder ändert, c. zur Schaffung einer GIS-Datenbank zweiter Hand verwendet, d. auf irgendeine Weise herstellt, anbietet, veräussert oder sonst wie verbreitet. 12
 
-<sup>2</sup> Mit Busse[^art_39-2]  wird bestraft, wer sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten GIS-Datenbanken anzugeben.
+<sup>2</sup> Mit Busse[^art_39-2] wird bestraft, wer sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten GIS-Datenbanken anzugeben.
 
 [^art_39-1]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
 [^art_39-2]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
@@ -336,7 +338,7 @@ Rechtsmittel Gegen Entscheide nach den §§ 6 Absatz 5, 10, 12, 24 Absatz 2, 26 
 
 ### § 40 <a id="art-40"></a>
 
-Aufhebung bisherigen Rechts Das Dekret über die Grundbuchvermessung vom 18. Februar 1930[^art_40-1]  wird aufgehoben.
+Aufhebung bisherigen Rechts Das Dekret über die Grundbuchvermessung vom 18. Februar 1930[^art_40-1] wird aufgehoben.
 
 [^art_40-1]: G XI 187 (SRL Nr. 240)
 
@@ -371,7 +373,7 @@ Vollzug Insoweit und solange die neuen Anwendungs- und Ausführungsbestimmungen 
 
 ### § 44 <a id="art-44"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum[^art_44-1] .
+Inkrafttreten Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum[^art_44-1].
 
 Luzern, 8. September 2003
 
