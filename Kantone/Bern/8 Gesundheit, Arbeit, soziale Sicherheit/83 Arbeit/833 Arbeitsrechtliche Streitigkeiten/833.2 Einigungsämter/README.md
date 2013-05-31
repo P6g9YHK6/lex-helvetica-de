@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [833.21](833.21%20Gesetz%20%C3%BCber%20die%20Einigungs%C3%A4mter%20%28EAG%29.md) | Gesetz über die Einigungsämter | EAG | 2004-01-01 | 2011-01-01 |
+| [833.21](833.21%20Gesetz%20%C3%BCber%20das%20Einigungsamt%20%28EAG%29.md) | Gesetz über das Einigungsamt | EAG | 2004-01-01 | 2013-06-01 |
