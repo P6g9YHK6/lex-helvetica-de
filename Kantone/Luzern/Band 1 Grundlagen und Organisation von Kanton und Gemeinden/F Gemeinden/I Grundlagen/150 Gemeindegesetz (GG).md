@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2011-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 150 Gemeindegesetz 
 
-## vom 4. Mai 2004* (Stand 1. Januar 2011)
+## vom 4. Mai 2004* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003[^vom_4_mai_2004_stand_1_januar_2011-1],[^vom_4_mai_2004_stand_1_januar_2011-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003[^vom_4_mai_2004_stand_1_juni_2013-1],[^vom_4_mai_2004_stand_1_juni_2013-2]
 
 beschliesst:
 
-[^vom_4_mai_2004_stand_1_januar_2011-1]: GR 2004 403
-[^vom_4_mai_2004_stand_1_januar_2011-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_4_mai_2004_stand_1_juni_2013-1]: GR 2004 403
+[^vom_4_mai_2004_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -108,7 +108,7 @@ b. Gemeinde ohne Gemeindeparlament
 
 4
 
-<sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988[^art_9-1]  durchzuführen.
+<sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988[^art_9-1] durchzuführen.
 
 [^art_9-1]: Gemeinden, welche die Grundsätze der WOV für die ganze Verwaltung oder Teile davon anwenden, beachten für jene Teile, die sie nach WOV führen, den Grundsatz der Wirksamkeit. Sie können vom Bruttoprinzip und vom Grundsatz der Spezifikation abweichen. 
 
@@ -226,19 +226,17 @@ Der Gemeinderat erstellt jährlich einen Finanz- und Aufgabenplan gemäss § 73 
 
 ### 4. Schulpflege
 
-#### .
-
-##### § 21 <a id="art-21"></a>
+#### § 21 <a id="art-21"></a>
 
 Aufgaben, Mitgliederzahl
 
-<sup>1</sup> Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_21-1]
+<sup>1</sup> Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_21-1].
 
 <sup>2</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Mitgliederzahl der Schulpflege.
 
-[^art_21-1]: SRL Nr. 400a 
+[^art_21-1]: SRL Nr. 400a
 
-##### § 22 <a id="art-22"></a>
+#### § 22 <a id="art-22"></a>
 
 Wahl
 
@@ -332,7 +330,7 @@ Grundsätze
 
 ##### § 33 <a id="art-33"></a>
 
-Sicherung und Benutzung des Archivguts Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003[^art_33-1] .
+Sicherung und Benutzung des Archivguts Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003[^art_33-1].
 
 [^art_33-1]: SRL Nr. 585
 
@@ -346,13 +344,11 @@ Sicherung und Benutzung des Archivguts Für die Sicherung und Benutzung des Arch
 
 #### Unvereinbarkeiten
 
-#### wegen Verwandtschaft und Schwä-
-
 ##### § 34 <a id="art-34"></a>
 
 <sup>1</sup> Unvereinbar in einer Person ist ein Amt a. im Rechnungsprüfungsorgan oder in der Controlling-Kommission mit einem Amt im Gemeinderat oder einer Anstellung bei der Gemeinde, b. als Gemeindeschreiber oder -schreiberin mit einem Amt im Gemeinderat, c. in der Schulpflege mit einem Amt im Gemeinderat unter Vorbehalt von § 22 Absatz 2, d. im Gemeindeparlament mit einem Amt im Gemeinderat.
 
-<sup>2</sup> Die Unvereinbarkeiten gemäss Staatsverfassung[^art_34-1] gerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling- Kommission gegenüber dem Gemeinderat.
+<sup>2</sup> Die Unvereinbarkeiten gemäss Staatsverfassung[^art_34-1] wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling- Kommission gegenüber dem Gemeinderat.
 
 <sup>3</sup> Die Gemeinde kann in einem rechtsetzenden Erlass weitere Unvereinbarkeitsgründe vorsehen.
 
@@ -512,7 +508,7 @@ Statuten
 
 <sup>3</sup> Sofern die Stimmberechtigten Organ sind, ist in den Statuten das Initiativ- und Referendumsrecht gegen Beschlüsse der Delegiertenversammlung vorzusehen und zu regeln.
 
-<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches<sup>15</sup>  über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
+<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches<sup>15</sup> über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
 
 #### § 52 <a id="art-52"></a>
 
@@ -584,21 +580,19 @@ Einleitung des Verfahrens Die Stimmberechtigten oder die Gemeinderäte der betei
 
 #### Mitwirkung des Kantons
 
-#### 17
-
-#### 18
-
 ##### § 61 <a id="art-61"></a>
 
 <sup>1</sup> Die in der Verfassung vorgesehenen Mitwirkungsrechte des Kantons bleiben vorbehalten.
 
 <sup>2</sup> Von den Stimmberechtigten der beteiligten Gemeinden beschlossene Vereinigungen und Teilungen von Gemeinden können nicht vor der Genehmigung durch den Kantonsrat in Kraft treten.[^art_61-1]
 
-<sup>3</sup> Der Kantonsrat erteilt die Genehmigung durch Kantonsratsbeschluss. Er verweigert die Genehmigung, wenn die Vereinigung oder die Teilung unzweckmässig ist.
+<sup>3</sup> Der Kantonsrat erteilt die Genehmigung durch Kantonsratsbeschluss. Er verweigert die Genehmigung, wenn die Vereinigung oder die Teilung unzweckmässig ist.[^art_61-2]
 
-<sup>4</sup> Eine Gemeinde kann dem Kantonsrat einen Antrag auf Vereinigung oder Teilung nach § 74 Absatz 3 der Kantonsverfassung zur Beschlussfassung vorlegen. Der Kantonsrat entscheidet durch Dekret. Können sich die betroffenen Gemeinden bei der weiteren Regelung der Ausgestaltung und der Nebenfolgen der Vereinigung oder Teilung nicht einigen, beschliesst der Kantonsrat diese auf Antrag des Regierungsrates durch Kantonsratsbeschluss.
+<sup>4</sup> Eine Gemeinde kann dem Kantonsrat einen Antrag auf Vereinigung oder Teilung nach § 74 Absatz 3 der Kantonsverfassung zur Beschlussfassung vorlegen. Der Kantonsrat entscheidet durch Dekret. Können sich die betroffenen Gemeinden bei der weiteren Regelung der Ausgestaltung und der Nebenfolgen der Vereinigung oder Teilung nicht einigen, beschliesst der Kantonsrat diese auf Antrag des Regierungsrates durch Kantonsratsbeschluss.[^art_61-3]
 
 [^art_61-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 16).
+[^art_61-2]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 16).
+[^art_61-3]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 8. Februar 2009 (G 2009 16).
 
 #### Rechtsnachfolge
 
@@ -656,7 +650,7 @@ Einleitung des Verfahrens Die Stimmberechtigten oder die Gemeinderäte der betei
 
 #### § 67 <a id="art-67"></a>
 
-Begriff Bei Veränderungen im Gemeindegebiet werden Gemeindegrenzen neu verlegt, ohne dass Gemeinden neu gegründet oder aufgelöst werden. Vorbehalten bleiben die Bestimmungen zur Grenzbereinigung gemäss Geoinformationsgesetz vom 8. September 2003[^art_67-1] .
+Begriff Bei Veränderungen im Gemeindegebiet werden Gemeindegrenzen neu verlegt, ohne dass Gemeinden neu gegründet oder aufgelöst werden. Vorbehalten bleiben die Bestimmungen zur Grenzbereinigung gemäss Geoinformationsgesetz vom 8. September 2003[^art_67-1].
 
 [^art_67-1]: SRL Nr. 29
 
@@ -864,13 +858,11 @@ Finanzkennzahlen
 
 <sup>2</sup> Er legt in Zusammenarbeit mit dem Verband Luzerner Gemeinden für alle Finanzkennzahlen Bandbreiten fest, innerhalb deren eine gesunde Entwicklung des Finanzhaushalts sicherzustellen ist.
 
-#### berechnet die Finanzkennzahlen und veröffentlicht sie in
-
 ##### § 92 <a id="art-92"></a>
 
 Gemeindefinanzstatistik
 
-<sup>1</sup> Die Lustat Statistik Luzern[^art_92-1] der Gemeindefinanzstatistik.
+<sup>1</sup> Die Lustat Statistik Luzern[^art_92-1] berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
 
 <sup>2</sup> Die Gemeinden sind verpflichtet, der Lustat Statistik Luzern die dafür notwendigen Daten zu übermitteln.
 
@@ -1016,7 +1008,7 @@ Verfahren vor dem Regierungsrat
 
 Gemeindebeschwerde
 
-<sup>1</sup> Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Verwaltungsgericht mit Gemeindebeschwerde angefochten werden.
+<sup>1</sup> Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Kantonsgericht[^art_109-1] mit Gemeindebeschwerde angefochten werden.
 
 <sup>2</sup> Zur Einreichung der Gemeindebeschwerde gegen einen Beschluss ist befugt, wer ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
 
@@ -1028,13 +1020,15 @@ Gemeindebeschwerde
 
 <sup>6</sup> Im Übrigen ist das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 sinngemäss anwendbar. Die Verwaltungsgerichtsbeschwerde ist unzulässig.
 
+[^art_109-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
+
 ## VIII. Schlussbestimmungen
 
 ### 35
 
 #### § 110 <a id="art-110"></a>
 
-gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
+in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
 
 ### Landeskirchen
 
@@ -1062,11 +1056,11 @@ gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginn
 
 Für die Einführung der Anlagebuchhaltung gemäss § 88 und des Kostenausweises gemäss § 77 gilt eine Übergangsfrist bis spätestens 1. Januar 2009.
 
-### Aufhebung eines Erlasses wird aufgehoben.
+### Aufhebung eines Erlasses
 
 #### § 115 <a id="art-115"></a>
 
-Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003[^art_115-1]
+Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003[^art_115-1] wird aufgehoben.
 
 [^art_115-1]: G 2003 265 (SRL Nr. 156)
 
@@ -1074,54 +1068,44 @@ Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Verein
 
 36
 
-b. Stimmrechtsgesetz vom 25. Oktober 1988<sup>30</sup> , c. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>31</sup> , d. Gemeindegesetz vom 9. Oktober 1962 ,
-
-<sup>32</sup>
-
-e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>33</sup> , f. Beurkundungsgesetz vom 18. September 1973 ,
-
-<sup>34</sup>
-
-g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>35</sup> , h. Gesetz über die Volksschulbildung vom 22. März 1999 ,
-
-<sup>36</sup>
-
-i. Gesetz über die Schulzahnpflege vom 15. Mai 1946 <sup>37</sup> , j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 <sup>38</sup> , k. Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996 <sup>39</sup> , l. Sozialhilfegesetz vom 24. Oktober 1989 <sup>40</sup> .
+b. Stimmrechtsgesetz vom 25. Oktober 1988<sup>31</sup>, c. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972<sup>32</sup>, d. Gemeindegesetz vom 9. Oktober 1962<sup>33</sup>, e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964<sup>34</sup>, f. Beurkundungsgesetz vom 18. September 1973<sup>35</sup>, g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913<sup>36</sup>, h. Gesetz über die Volksschulbildung vom 22. März 1999<sup>37</sup>, i. Gesetz über die Schulzahnpflege vom 15. Mai 1946<sup>38</sup>, j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003<sup>39</sup>, k. Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996<sup>40</sup>, l. Sozialhilfegesetz vom 24. Oktober 1989<sup>41</sup>.
 
 #### § 117 <a id="art-117"></a>
 
 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>41</sup>
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>42</sup>
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum. <sup>42</sup>
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.<sup>43</sup>
 
 Luzern, 4. Mai 2004
 
 Im Namen des Grossen Rates Der Präsident: Hans Lustenberger Der Staatsschreiber: Viktor Baumeler
 
-<sup>30</sup> <sup>SRL Nr. 10</sup>
+<sup>30</sup> <sup>SRL Nr. 2</sup>
 
-<sup>31</sup> <sup>SRL Nr. 40</sup>
+<sup>31</sup> <sup>SRL Nr. 10</sup>
 
-<sup>32</sup> <sup>G XVI 273 (SRL Nr. 150)</sup>
+<sup>32</sup> <sup>SRL Nr. 40</sup>
 
-<sup>33</sup> <sup>SRL Nr. 187</sup>
+<sup>33</sup> <sup>G XVI 273 (SRL Nr. 150)</sup>
 
-<sup>34</sup> <sup>SRL Nr. 255</sup>
+<sup>34</sup> <sup>SRL Nr. 187</sup>
 
-<sup>35</sup> <sup>SRL Nr. 260</sup>
+<sup>35</sup> <sup>SRL Nr. 255</sup>
 
-<sup>36</sup> <sup>SRL Nr. 400a</sup>
+<sup>36</sup> <sup>SRL Nr. 260</sup>
 
-<sup>37</sup> <sup>SRL Nr. 546</sup>
+<sup>37</sup> <sup>SRL Nr. 400a</sup>
 
-<sup>38</sup> <sup>SRL Nr. 770</sup>
+<sup>38</sup> <sup>SRL Nr. 546</sup>
 
-<sup>39</sup> <sup>SRL Nr. 775</sup>
+<sup>39</sup> <sup>SRL Nr. 770</sup>
 
-<sup>40</sup> <sup>SRL Nr. 892</sup>
+<sup>40</sup> <sup>SRL Nr. 775</sup>
 
-<sup>41</sup> <sup>Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft</sup> (K 2004 2202).
+<sup>41</sup> <sup>SRL Nr. 892</sup>
 
-<sup>42</sup> <sup>Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).</sup>
+<sup>42</sup> <sup>Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft</sup> (K 2004 2202).
+
+<sup>43</sup> <sup>Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).</sup>
