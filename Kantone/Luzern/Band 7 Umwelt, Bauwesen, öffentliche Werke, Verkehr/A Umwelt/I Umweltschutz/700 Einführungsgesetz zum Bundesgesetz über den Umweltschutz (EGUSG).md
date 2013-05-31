@@ -4,7 +4,7 @@ nr: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 short: "EGUSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/700"
-version_date: "2008-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1998-03-30"
 in_force_since: "2002-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 700 Einführungsgesetz zum Bundesgesetz über den Umweltschutz 
 
-## vom 30. März 1998* (Stand 1. Januar 2008)
+## vom 30. März 1998* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die Artikel 36 und 65 Absatz 1 des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz) vom 7. Oktober 1983[^vom_30_märz_1998_stand_1_januar_2008-1] , nach Einsicht in die Botschaft des Regierungsrates vom 27. Juni 1997[^vom_30_märz_1998_stand_1_januar_2008-2] ,
+gestützt auf die Artikel 36 und 65 Absatz 1 des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz) vom 7. Oktober 1983[^vom_30_märz_1998_stand_1_juni_2013-1], nach Einsicht in die Botschaft des Regierungsrates vom 27. Juni 1997[^vom_30_märz_1998_stand_1_juni_2013-2],
 
 beschliesst:
 
-[^vom_30_märz_1998_stand_1_januar_2008-1]: SR 814
-[^vom_30_märz_1998_stand_1_januar_2008-2]: GR 1997 912
+[^vom_30_märz_1998_stand_1_juni_2013-1]: SR 814
+[^vom_30_märz_1998_stand_1_juni_2013-2]: GR 1997 912
 
 ## I. Allgemeine Zuständigkeitsordnung
 
@@ -155,13 +155,11 @@ Massnahmen Die zuständige kantonale Behörde kann Grossemittenten, deren Anlage
 
 ### § 16 Aufgaben der Gemeinden <a id="art-16"></a>
 
-<sup>1</sup> Die Gemeinden ergreifen die notwendigen Massnahmen gegen schädlichen oder lästigen Lärm, soweit dieser nicht von Anlagen im Sinn des Umweltschutzgesetzes[^art_16-1]  ausgeht.
+<sup>1</sup> Die Gemeinden ergreifen die notwendigen Massnahmen gegen schädlichen oder lästigen Lärm, soweit dieser nicht von Anlagen im Sinn des Umweltschutzgesetzes[^art_16-1] ausgeht.
 
-<sup>2</sup> Sie vollziehen unter Vorbehalt von § 17 die bundesrechtlichen Vorschriften über a. die Errichtung und Änderung ortsfester Anlagen, b. die Baubewilligung in lärmbelasteten Gebieten, c. den Schallschutz an neuen Gebäuden und bei wesentlichen Umbauten.
+<sup>2</sup> Sie vollziehen unter Vorbehalt von § 17 die bundesrechtlichen Vorschriften über a. die Errichtung und Änderung ortsfester Anlagen, b. die Baubewilligung in lärmbelasteten Gebieten, c. den Schallschutz an neuen Gebäuden und bei wesentlichen Umbauten. 6
 
-<sup>3</sup> Sie stellen Gesuche um Bewilligung der Erschliessung von Bauzonen und von Bau-, Gestaltungs- und Bebauungsplänen in lärmbelasteten Gebieten sowie Gesuche um Be- 6
-
-willigung der Errichtung oder Änderung ortsfester Anlagen der zuständigen kantonalen Behörde zur Stellungnahme zu.
+<sup>3</sup> Sie stellen Gesuche um Bewilligung der Erschliessung von Bauzonen und von Bau-, Gestaltungs- und Bebauungsplänen in lärmbelasteten Gebieten sowie Gesuche um Bewilligung der Errichtung oder Änderung ortsfester Anlagen der zuständigen kantonalen Behörde zur Stellungnahme zu.
 
 <sup>4</sup> Sie begrenzen und kontrollieren die Emissionen neuer oder wesentlich geänderter Anlagen.
 
@@ -179,7 +177,7 @@ Aufgaben der Strassenverwaltungsbehörden Bei der Errichtung oder Änderung von 
 
 ### § 19[^art_19-1] Aufgaben des Regierungsrates <a id="art-19"></a>
 
-<sup>1</sup> Der Regierungsrat erstellt Mehrjahrespläne für sanierungsbedürftige Strassen oder Strassenabschnitte. Ziel ist, die von Strassenverkehrsanlagen verursachten Lärmimmissionen so zu reduzieren, dass sie den Vorschriften des Umweltschutzrechtes genügen. Die Mehrjahrespläne und das Bauprogramm für die Kantonsstrassen gemäss Strassengesetz vom 21. März 1995[^art_19-2]  sind aufeinander abzustimmen.
+<sup>1</sup> Der Regierungsrat erstellt Mehrjahrespläne für sanierungsbedürftige Strassen oder Strassenabschnitte. Ziel ist, die von Strassenverkehrsanlagen verursachten Lärmimmissionen so zu reduzieren, dass sie den Vorschriften des Umweltschutzrechtes genügen. Die Mehrjahrespläne und das Bauprogramm für die Kantonsstrassen gemäss Strassengesetz vom 21. März 1995[^art_19-2] sind aufeinander abzustimmen.
 
 <sup>2</sup> Die Gemeinden melden sanierungsbedürftige Gemeindestrassen oder Abschnitte davon, die in die Mehrjahrespläne aufgenommen werden sollen.
 
@@ -230,7 +228,7 @@ Einzugsgebiete, Zuweisung Der Regierungsrat kann nach Anhören der Betroffenen f
 
 #### § 25 Projektbewilligung für Deponien und Abfallanlagen <a id="art-25"></a>
 
-<sup>1</sup> Projekte von Deponien und Anlagen zur thermischen Behandlung von Abfällen bedürfen einer Bewilligung des Regierungsrates. Mit dieser Bewilligung werden zugleich alle erforderlichen Bewilligungen kantonaler Behörden, wie des Raumplanungs-, des Forst-, des Verkehrs-, des Wasser-, des Strassen- und des Gewässerschutzrechts, sowie das Enteignungsrecht nach dem kantonalen Enteignungsgesetz vom 29. Juni 1970[^art_25-1]  erteilt.
+<sup>1</sup> Projekte von Deponien und Anlagen zur thermischen Behandlung von Abfällen bedürfen einer Bewilligung des Regierungsrates. Mit dieser Bewilligung werden zugleich alle erforderlichen Bewilligungen kantonaler Behörden, wie des Raumplanungs-, des Forst-, des Verkehrs-, des Wasser-, des Strassen- und des Gewässerschutzrechts, sowie das Enteignungsrecht nach dem kantonalen Enteignungsgesetz vom 29. Juni 1970[^art_25-1] erteilt.
 
 <sup>2</sup> Der Regierungsrat regelt das Bewilligungsverfahren in der Verordnung.
 
@@ -364,13 +362,14 @@ Vollzugsinstrumente Im Vollzug können die Behörden mittels Verfügung, Vertrag
 
 <sup>1</sup> Der Regierungsrat regelt das Verfahren der Umweltverträglichkeitsprüfung und bestimmt die zuständige Prüfbehörde, soweit dies das Bundesrecht zulässt.
 
-<sup>2</sup> Sofern nicht ausdrücklich etwas anderes geregelt ist, gilt die Einsprachebefugnis nach dem Planungs- und Baugesetz vom 7. März 1989[^art_43-1] . Verwaltungsgerichtsbeschwerde kann beim Verwaltungsgericht nur einreichen, wer rechtzeitig Einsprache erhoben hat.
+<sup>2</sup> Sofern nicht ausdrücklich etwas anderes geregelt ist, gilt die Einsprachebefugnis nach dem Planungs- und Baugesetz vom 7. März 1989[^art_43-1]. Verwaltungsgerichtsbeschwerde kann beim Kantonsgericht[^art_43-2] nur einreichen, wer rechtzeitig Einsprache erhoben hat.
 
 <sup>3</sup> Der Regierungsrat regelt die öffentliche Auflage und die Fristen des Verfahrens.
 
 <sup>4</sup> Im Rahmen des Verfahrens wird auch die Übereinstimmung mit dem kantonalen und dem kommunalen Umweltrecht überprüft. 13
 
 [^art_43-1]: SRL Nr. 735
+[^art_43-2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 43 und 48 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 ### § 44 <a id="art-44"></a>
 
@@ -404,9 +403,9 @@ Gebühren Der Kanton und die Gemeinden beziehen Gebühren für Bewilligungen, Ko
 
 ### § 48 Rechtsmittel <a id="art-48"></a>
 
-<sup>1</sup> Gegen Entscheide über Entschädigungen und Gebühren ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_48-1]  und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+<sup>1</sup> Gegen Entscheide über Entschädigungen und Gebühren ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_48-1] und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
 
-<sup>2</sup> Bei allen anderen Entscheiden richtet sich das Beschwerdeverfahren nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_48-2] .
+<sup>2</sup> Bei allen anderen Entscheiden richtet sich das Beschwerdeverfahren nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_48-2].
 
 [^art_48-1]: SRL Nr. 40
 [^art_48-2]: SRL Nr. 40
@@ -419,15 +418,15 @@ Anpassungen Die Gemeinden erlassen innert drei Jahren nach Inkrafttreten dieses 
 
 ### § 50 <a id="art-50"></a>
 
-Aufhebung bisherigen Rechts Das Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom 6. März 1989[^art_50-1]  wird aufgehoben.
+Aufhebung bisherigen Rechts Das Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom 6. März 1989[^art_50-1] wird aufgehoben.
 
 [^art_50-1]: G 1989 197 (SRL Nr. 700a)
 
 ### § 51 Inkrafttreten <a id="art-51"></a>
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten[^art_51-1] .
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten[^art_51-1].
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum[^art_51-2] .
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum[^art_51-2].
 
 Luzern, 30. März 1998
 
