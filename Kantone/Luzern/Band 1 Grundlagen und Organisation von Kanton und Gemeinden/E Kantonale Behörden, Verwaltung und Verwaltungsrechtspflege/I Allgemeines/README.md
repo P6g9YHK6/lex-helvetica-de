@@ -13,7 +13,7 @@
 | [23](23%20Haftungsgesetz%20%28HG%29.md) | Haftungsgesetz | HG | 2003-01-01 | 2013-06-01 |
 | [24](24%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Gleichstellung%20von%20Frau%20und%20Mann.md) | Gesetz über die Förderung der Gleichstellung von Frau und Mann |  | 1995-01-01 | 2007-07-01 |
 | [25](25%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20amtlicher%20Register%20%28Registergesetz%29.md) | Gesetz über die Harmonisierung amtlicher Register | Registergesetz | 2009-08-01 | 2013-01-01 |
-| [26](26%20Informatikgesetz.md) | Informatikgesetz |  | 2005-07-01 | 2007-01-01 ([LU 2006-59](https://srl.lu.ch/api/de/change_documents/file_dictionaries/944/pdf_file)) |
+| [26](26%20Informatikgesetz.md) | Informatikgesetz |  | 2005-07-01 | 2013-06-01 |
 | [27](27%20Gesetz%20%C3%BCber%20die%20amtlichen%20Ver%C3%B6ffentlichungen%20%28Publikationsgesetz%2C%20PubG%29.md) | Gesetz über die amtlichen Veröffentlichungen | Publikationsgesetz, PubG | 2003-07-01 | 2013-06-01 ([LU 2012-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/232/pdf_file)) |
 | [29](29%20Gesetz%20%C3%BCber%20die%20Geoinformation%20und%20die%20amtliche%20Vermessung%20%28Geoinformationsgesetz%2C%20GIG%29.md) | Gesetz über die Geoinformation und die amtliche Vermessung | Geoinformationsgesetz, GIG | 2006-07-01 | 2008-01-01 ([LU 2007-22](https://srl.lu.ch/api/de/change_documents/file_dictionaries/797/pdf_file)) |
 | [25a](25a%20Verordnung%20zum%20Registergesetz%20%28Registerverordnung%29.md) | Verordnung zum Registergesetz | Registerverordnung | 2010-01-01 | 2013-06-01 ([LU 2013-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/130/pdf_file)) |
