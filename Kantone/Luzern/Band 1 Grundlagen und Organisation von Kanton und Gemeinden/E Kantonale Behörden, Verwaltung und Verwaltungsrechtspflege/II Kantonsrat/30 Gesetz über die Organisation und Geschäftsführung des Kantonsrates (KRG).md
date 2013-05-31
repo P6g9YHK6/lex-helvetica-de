@@ -4,7 +4,7 @@ nr: "30"
 title: "Gesetz über die Organisation und Geschäftsführung des Kantonsrates"
 short: "KRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/30"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1976-06-28"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 30 Gesetz über die Organisation und Geschäftsführung des Kantonsrates (Kantonsratsgesetz) 
 
-## vom 28. Juni 1976* (Stand 1. Januar 2013)
+## vom 28. Juni 1976* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975[^vom_28_juni_1976_stand_1_januar_2013-1],[^vom_28_juni_1976_stand_1_januar_2013-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975[^vom_28_juni_1976_stand_1_juni_2013-1],[^vom_28_juni_1976_stand_1_juni_2013-2]
 
 beschliesst:
 
-[^vom_28_juni_1976_stand_1_januar_2013-1]: GR 1975 323
-[^vom_28_juni_1976_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_28_juni_1976_stand_1_juni_2013-1]: GR 1975 323
+[^vom_28_juni_1976_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Wahl und Konstituierung[^i_wahl_und_konstituierung3-1]
 
@@ -201,14 +201,15 @@ Aufgaben des Präsidenten Der Präsident sorgt für die ordnungsgemässe Erledig
 
 <sup>1</sup> Der Präsident und der Vizepräsident des Kantonsrates bilden zusammen mit den Fraktionspräsidenten die Geschäftsleitung. Der Staatsschreiber nimmt mit beratender Stimme an den Sitzungen teil.
 
-<sup>2</sup> Nach Bedarf werden die Präsidenten der Kommissionen, die Mitglieder des Regierungsrates und die Präsidenten des Obergerichts und des Verwaltungsgerichts zu den Sitzungen eingeladen. Sie haben beratende Stimme.[^art_20-2] 7
+<sup>2</sup> Nach Bedarf werden die Präsidenten der Kommissionen, die Mitglieder des Regierungsrates und der Präsident des Kantonsgerichtes[^art_20-2] zu den Sitzungen eingeladen. Sie haben beratende Stimme.[^art_20-3] 7
 
-<sup>3</sup> Die Geschäftsleitung a. fördert die Zusammenarbeit und die gegenseitige Information zwischen Ratspräsident, Kommissionen, Fraktionen, Regierungsrat, Obergericht und Verwaltungsgericht,[^art_20-3] b. koordiniert die Arbeiten der Kommissionen, c. nimmt die längerfristige Planung der Sessionsschwerpunkte vor, d. legt nach Rücksprache mit dem Regierungsrat die Traktandenliste fest, e. stellt Antrag auf Zuweisung der Sachgeschäfte an die ständigen Kommissionen oder auf Bestellung einer Spezialkommission, f. bereitet die Wahlgeschäfte vor, g. besorgt die weiteren Geschäfte, die ihr das Kantonsratsgesetz[^art_20-4] und die Geschäftsordnung zuweisen.
+<sup>3</sup> Die Geschäftsleitung a. fördert die Zusammenarbeit und die gegenseitige Information zwischen Ratspräsident, Kommissionen, Fraktionen, Regierungsrat, und Kantonsgericht,[^art_20-4] b. koordiniert die Arbeiten der Kommissionen, c. nimmt die längerfristige Planung der Sessionsschwerpunkte vor, d. legt nach Rücksprache mit dem Regierungsrat die Traktandenliste fest, e. stellt Antrag auf Zuweisung der Sachgeschäfte an die ständigen Kommissionen oder auf Bestellung einer Spezialkommission, f. bereitet die Wahlgeschäfte vor, g. besorgt die weiteren Geschäfte, die ihr das Kantonsratsgesetz[^art_20-5] und die Geschäftsordnung zuweisen.
 
 [^art_20-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Juni 1999 (G 1999 76).
-[^art_20-2]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+[^art_20-2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 20, 27b, 31c, 31d, 31e, 31g, 32a, 55, 68, 76 und 77 die Bezeichnungen «Obergericht und Verwaltungsgericht» sowie «oberste Gerichtsbehörden» durch «Kantonsgericht» ersetzt. 
 [^art_20-3]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-[^art_20-4]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt. 
+[^art_20-4]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+[^art_20-5]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt. 
 
 ### 3. Kommissionen
 
@@ -262,27 +263,30 @@ Aufgaben des Präsidenten Der Präsident sorgt für die ordnungsgemässe Erledig
 
 13\. März 1995[^art_24-2] kantonale Aufgaben übertragen sind, sowie aussenstehende Sachverständige beiziehen. Diese haben beratende Stimme.[^art_24-3]
 
-<sup>3</sup> Bei der Vorberatung der Finanzhaushaltgeschäfte sowie der Jahresberichte und der besonderen Berichte des Obergerichts und des Verwaltungsgerichts nehmen die zuständigen Gerichtspräsidenten in der Regel an den Kommissionssitzungen teil, soweit sie betroffen sind. Sie haben Antragsrecht und beratende Stimme.[^art_24-4]
+<sup>3</sup> Der Präsident des Kantonsgerichtes nimmt in der Regel an den Kommissionssitzungen teil a.  bei der Vorberatung von Finanzhaushaltgeschäften des Kantonsgerichtes, b.  bei der Vorberatung der Jahresberichte und der besonderen Berichte des Kantonsgerichtes, c.  bei der Vorberatung von Erlassen, die hauptsächlich die Organisation des Kantonsgerichtes oder der ihm unterstellten Gerichte und Behörden betreffen. Er hat Antragsrecht und beratende Stimme.[^art_24-4]
 
-<sup>4</sup> Bei weitern Sachgeschäften, die das Obergericht oder das Verwaltungsgericht betreffen, können Vertreter dieser Gerichte mit beratender Stimme beigezogen werden.[^art_24-5]
+<sup>4</sup> Bei weiteren Sachgeschäften, die das Kantonsgericht oder die ihm unterstellten Gerichte und Behörden betreffen, kann der Präsident des Kantonsgerichtes mit beratender Stimme beigezogen werden.[^art_24-5]
 
 [^art_24-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 [^art_24-2]: SRL Nr. 20. Auf dieses Gesetz wird im Folgenden nicht mehr hingwiesen.
 [^art_24-3]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
-[^art_24-4]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
-[^art_24-5]: Gemäss Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurde Absatz 3 neu gefasst und Absatz 4 eingefügt. 
+[^art_24-4]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
+[^art_24-5]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
 #### § 25 Informationsrechte im allgemeinen <a id="art-25"></a>
 
 <sup>1</sup> Die Kommissionen können im Rahmen ihres Auftrages nach Anhören des zuständigen Departementsvorstehers: a. vom Regierungsrat Berichte und Unterlagen verlangen, b. die Akten einsehen, worauf die vom Regierungsrat vorgelegten Beratungsunterlagen Bezug nehmen, c. Sachbearbeiter der Verwaltung zum Geschäft befragen, d. Besichtigungen in der Verwaltung vornehmen,[^art_25-1] e. für Geschäfte, deren Beurteilung besondere Kenntnisse erfordert, aussenstehende Sachverständige beiziehen, f. Vertreter interessierter Kreise anhören.
 
-<sup>2</sup> Soweit bei rechtlich selbständigen Organisationen, denen gemäss § 45 des Organisationsgesetzes kantonale Aufgaben übertragen sind, die Informationen des Regierungsrates und der Verwaltung nicht genügen, können die Kommissionen Mitglieder von deren strategischen Leitungsorganen befragen. Diese können sich durch weitere Personen begleiten oder ausnahmsweise vertreten lassen.[^art_25-2]
+<sup>2</sup> Soweit bei rechtlich selbständigen Organisationen, denen gemäss § 45 des Organisationsgesetzes kantonale Aufgaben übertragen sind, die Informationen des Regierungsrates und der Verwaltung nicht genügen, können die Kommissionen Mitglieder von deren strategischen Leitungsorganen befragen. Diese können sich durch weitere Personen begleiten oder ausnahmsweise vertreten lassen.[^art_25-2] 10
 
-<sup>3</sup> Der Departementsvorsteher ist berechtigt, an der Befragung von Mitarbeitern seines Departementes, von Sachverständigen und von Mitgliedern der Leitungsorgane teilzunehmen, Fragen zu stellen und ergänzende Auskünfte zu erteilen.[^art_25-3] 10
+<sup>3</sup> Der Departementsvorsteher ist berechtigt, an der Befragung von Mitarbeitern seines Departementes, von Sachverständigen und von Mitgliedern der Leitungsorgane teilzunehmen, Fragen zu stellen und ergänzende Auskünfte zu erteilen.[^art_25-3]
+
+<sup>4</sup> Die Bestimmungen der Absätze 1 und 3 gelten sinngemäss für das Kantonsgericht und die ihm unterstellten Gerichte und Behörden. Der Präsident des Kantonsgerichtes ist vor der Einholung von Informationen nach Absatz 1 anzuhören.[^art_25-4]
 
 [^art_25-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 [^art_25-2]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247). Der bisherige Absatz 2 wurde neu zu Absatz 3. 
 [^art_25-3]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^art_25-4]: Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189 und G 2012 260). 
 
 #### § 26 <a id="art-26"></a>
 
@@ -294,13 +298,16 @@ Informationsrechte bei Rechnungsprüfungen Kommissionen, denen die Prüfung von 
 
 <sup>2</sup> Soweit bei rechtlich selbständigen Organisationen, denen gemäss § 45 des Organisationsgesetzes kantonale Aufgaben übertragen sind, die Informationen des Regierungsrates und der Verwaltung nicht genügen, können die Kommissionsausschüsse Mitglieder von deren strategischen Leitungsorganen befragen. Diese können sich durch weitere Personen begleiten oder ausnahmsweise vertreten lassen.[^art_27-2]
 
-<sup>3</sup> Kommissionsausschüsse, welche Rechnungen zu prüfen haben, können im Rahmen ihres Prüfungsauftrages überdies: a. den Vorsteher und die Beamten der Finanzkontrolle zu den Beratungen beiziehen und zu den Rechnungen befragen, b. die Revisionsberichte der Finanzkontrolle, die Berichte der Dienststellen über die Erledigung der Beanstandungen und die Buchungsbelege einsehen.
+<sup>3</sup> Kommissionsausschüsse, welche Rechnungen zu prüfen haben, können im Rahmen ihres Prüfungsauftrages überdies: a. den Vorsteher und die Beamten der Finanzkontrolle zu den Beratungen beiziehen und zu den Rechnungen befragen, b. die Revisionsberichte der Finanzkontrolle, die Berichte der Dienststellen über die Erledigung der Beanstandungen und die Buchungsbelege einsehen. 11
 
-<sup>4</sup> Der Departementsvorsteher ist berechtigt, an der Befragung von Mitarbeitern seines Departementes und von Mitgliedern der Leitungsorgane teilzunehmen, Fragen zu stellen und ergänzende Auskünfte zu erteilen.[^art_27-3] 11
+<sup>4</sup> Der Departementsvorsteher ist berechtigt, an der Befragung von Mitarbeitern seines Departementes und von Mitgliedern der Leitungsorgane teilzunehmen, Fragen zu stellen und ergänzende Auskünfte zu erteilen.[^art_27-3]
+
+<sup>5</sup> Die Bestimmungen der Absätze 1, 3 und 4 gelten sinngemäss für das Kantonsgericht und die ihm unterstellten Gerichte und Behörden. Der Präsident des Kantonsgerichtes ist vor der Einholung von Informationen nach Absatz 1 anzuhören.[^art_27-4]
 
 [^art_27-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 [^art_27-2]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247). Die bisherigen Absätze 2 und 3 wurden neu zu den Absätzen 3 und 4. 
 [^art_27-3]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^art_27-4]: Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189 und G 2012 260). 
 
 #### § 27a[^art_27a-1] Prüftätigkeit der Aufsichts- und Kontrollkommission <a id="art-27a"></a>
 
@@ -310,23 +317,27 @@ Informationsrechte bei Rechnungsprüfungen Kommissionen, denen die Prüfung von 
 
 <sup>3</sup> Ausnahmsweise hat die Kommission die Befugnis, im Rahmen ihres Auftrags a. ohne vorgängige Anhörung des zuständigen Departementsvorstehers Angestellte der Verwaltung und Mitglieder von Leitungsorganen der rechtlich selbständigen Organisationen, denen gemäss § 45 des Organisationsgesetzes kantonale Aufgaben übertragen sind, zu befragen und Besichtigungen in der Verwaltung vorzunehmen, b. ohne Beisein des zuständigen Departementsvorstehers Angestellte der Verwaltung und Mitglieder der Leitungsorgane von Organisationen, denen kantonale Aufgaben übertragen sind, zu befragen. Die Ausschüsse verfügen über diese Befugnis nur nach Entscheid der Kommission.
 
+<sup>4</sup> Im Rahmen ihres Auftrags können die Aufsichts- und Kontrollkommission oder ihre Ausschüsse überdies Befragungen und Besichtigungen im Kantonsgericht und bei den Gerichten und Behörden, die dem Kantonsgericht unterstellt sind, durchführen. Die Absätze 1–3 gelten sinngemäss.[^art_27a-2]
+
 [^art_27a-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^art_27a-2]: Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
 #### § 27b[^art_27b-1] Berichterstattung der Aufsichts- und Kontrollkommission <a id="art-27b"></a>
 
-<sup>1</sup> Die Aufsichts- und Kontrollkommission und ihre Ausschüsse unterbreiten ihre Feststellungen und Empfehlungen dem Regierungsrat und, soweit diese die Gerichte und die ihnen unterstellten Behörden betreffen, dem Obergericht und dem Verwaltungsgericht.
+<sup>1</sup> Die Aufsichts- und Kontrollkommission und ihre Ausschüsse unterbreiten ihre Feststellungen und Empfehlungen dem Regierungsrat und, soweit diese die Gerichte und die ihnen unterstellten Behörden betreffen, dem Kantonsgericht. 12
 
-<sup>2</sup> Beim Vorgehen nach § 27a Absatz 3 gibt die Aufsichts- und Kontrollkommission dem zuständigen Departementsvorsteher spätestens vor Abschluss der Abklärungen Gelegenheit zur Stellungnahme. Der zuständige Departementsvorsteher ist berechtigt, Ergänzungsfragen zu stellen.
+<sup>2</sup> Beim Vorgehen nach § 27a Absatz 3 gibt die Aufsichts- und Kontrollkommission dem zuständigen Departementsvorsteher spätestens vor Abschluss der Abklärungen Gelegenheit zur Stellungnahme. Der zuständige Departementsvorsteher ist berechtigt, Ergänzungsfragen zu stellen. Diese Rechte stehen sinngemäss auch dem Präsidenten des Kantonsgerichtes zu.[^art_27b-2]
 
 <sup>3</sup> Die Kommission erstattet dem Kantonsrat unter Wahrung des Amtsgeheimnisses Bericht über ihre Oberaufsichtstätigkeit. Der Kantonsrat nimmt davon Kenntnis.
 
 <sup>4</sup> Eine Berichterstattung ist unter Wahrung des Amtsgeheimnisses auch an andere Kommissionen möglich.
 
 [^art_27b-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^art_27b-2]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Juni 2013 (G 2012 247 und G 2012 260). 
 
 #### § 28 Amtsgeheimnis <a id="art-28"></a>
 
-<sup>1</sup> Die Befugnis, Mitglieder des Regierungsrates und Mitarbeiter der kantonalen Verwaltung gegenüber Kommissionen und Kommissionsausschüssen für Befragungen und für die Herausgabe von Akten gemäss den §§ 25–27a vom Amtsgeheimnis zu entbinden, steht dem Regierungsrat zu.[^art_28-1] 12
+<sup>1</sup> Die Befugnis, Mitglieder des Regierungsrates und Mitarbeiter der kantonalen Verwaltung gegenüber Kommissionen und Kommissionsausschüssen für Befragungen und für die Herausgabe von Akten gemäss den §§ 25–27a vom Amtsgeheimnis zu entbinden, steht dem Regierungsrat zu.[^art_28-1]
 
 <sup>2</sup> Der Regierungsrat darf am Amtsgeheimnis nur festhalten, soweit die Geheimhaltung zur Wahrung überwiegender öffentlicher Interessen, zum Schutze der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren geboten ist.
 
@@ -334,12 +345,17 @@ Informationsrechte bei Rechnungsprüfungen Kommissionen, denen die Prüfung von 
 
 <sup>4</sup> Die Kommissionsmitglieder und die andern Teilnehmer sind ihrerseits in Bezug auf vorgelegte Verwaltungsakten und Äusserungen von Behördemitgliedern und Mitarbeitern der kantonalen Verwaltung an das Amtsgeheimnis gebunden. Der Regierungsrat oder der zuständige Departementsvorsteher bestimmt im Einzelfall, was Gegenstand des Amtsgeheimnisses bildet.[^art_28-2]
 
+<sup>5</sup> Für die Befragungen im Kantonsgericht und bei Gerichten und Behörden, die ihm unterstellt sind, und für die Aktenherausgabe gelten die Bestimmungen der Absätze 1–4 sinngemäss; zuständig ist der Präsident des Kantonsgerichtes.[^art_28-3]
+
 [^art_28-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 [^art_28-2]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^art_28-3]: Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
 #### § 29 Sitzungsgeheimnis <a id="art-29"></a>
 
-<sup>1</sup> Die Kommissionsmitglieder und die übrigen Sitzungsteilnehmer sind unter Vorbehalt der folgenden Einschränkungen befugt, sich in Wort und Schrift über die Kommissionsverhandlungen zu äussern: a. Sie haben das Amtsgeheimnis zu wahren (§ 28). b. Sie dürfen den Mitteilungen des beauftragten Kommissionsmitgliedes nicht vorgreifen (§ 30). c. Sie dürfen nicht bekanntgeben, wie andere Sitzungsteilnehmer Stellung bezogen haben.
+<sup>1</sup> Die Kommissionsmitglieder und die übrigen Sitzungsteilnehmer sind unter Vorbehalt der folgenden Einschränkungen befugt, sich in Wort und Schrift über die Kommissionsverhandlungen zu äussern: a. Sie haben das Amtsgeheimnis zu wahren (§ 28). 13
+
+b. Sie dürfen den Mitteilungen des beauftragten Kommissionsmitgliedes nicht vorgreifen (§ 30). c. Sie dürfen nicht bekanntgeben, wie andere Sitzungsteilnehmer Stellung bezogen haben.
 
 <sup>2</sup> Die Kommissionsmitglieder dürfen unter Wahrung des Amtsgeheimnisses (§ 28) ihre Fraktion über die Kommissionsverhandlungen informieren.
 
@@ -351,7 +367,7 @@ Informationsrechte bei Rechnungsprüfungen Kommissionen, denen die Prüfung von 
 
 <sup>2</sup> Auf Anfrage erteilt der Kommissionspräsident den akkreditierten Berichterstattern Auskunft über die Beratungsergebnisse und die wesentlichen Entscheidungsgründe.
 
-<sup>3</sup> Die Sprecher der Kommissionen schweigen über geheime und vertrauliche Mitteilungen und geben die Stellungnahme einzelner Sitzungsteilnehmer nicht bekannt. 13
+<sup>3</sup> Die Sprecher der Kommissionen schweigen über geheime und vertrauliche Mitteilungen und geben die Stellungnahme einzelner Sitzungsteilnehmer nicht bekannt.
 
 #### § 31 Verwendung der Kommissionsprotokolle <a id="art-31"></a>
 
@@ -359,7 +375,7 @@ Informationsrechte bei Rechnungsprüfungen Kommissionen, denen die Prüfung von 
 
 <sup>2</sup> Nach Erledigung des Geschäftes (einschliesslich Referendum und Volksabstimmung) kann die Staatskanzlei im Einvernehmen mit dem zuständigen Departement die Benützung der Kommissionsprotokolle zum Zwecke der Rechtsanwendung und für wissenschaftliche Arbeiten gestatten.[^art_31-1]
 
-<sup>3</sup> Die Benützer schweigen über geheime und vertrauliche Mitteilungen und geben die Stellungnahme einzelner Mitglieder nicht bekannt.
+<sup>3</sup> Die Benützer schweigen über geheime und vertrauliche Mitteilungen und geben die Stellungnahme einzelner Mitglieder nicht bekannt. 14
 
 [^art_31-1]: Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 85).
 
@@ -375,9 +391,7 @@ Informationsrechte bei Rechnungsprüfungen Kommissionen, denen die Prüfung von 
 
 <sup>3</sup> Der Antrag auf Einsetzung einer Untersuchungskommission ist schriftlich beim Präsidenten einzureichen. Er wird in der Regel für die nächste Session traktandiert.
 
-<sup>4</sup> Stimmt der Kantonsrat der Einsetzung einer Untersuchungskommission zu, bestimmt er nach Anhören des Regierungsrates auf Antrag der Geschäftsleitung in einem besonderen Kantonsratsbeschluss[^art_31a-3] die Mitglieder und den Präsidenten der Kommission, legt 14
-
-deren Auftrag fest und bezeichnet das Sekretariat. Alle Fraktionen müssen in der Untersuchungskommission vertreten sein.[^art_31a-4]
+<sup>4</sup> Stimmt der Kantonsrat der Einsetzung einer Untersuchungskommission zu, bestimmt er nach Anhören des Regierungsrates auf Antrag der Geschäftsleitung in einem besonderen Kantonsratsbeschluss[^art_31a-3] die Mitglieder und den Präsidenten der Kommission, legt deren Auftrag fest und bezeichnet das Sekretariat. Alle Fraktionen müssen in der Untersuchungskommission vertreten sein.[^art_31a-4]
 
 <sup>5</sup> Die Einsetzung einer parlamentarischen Untersuchungskommission hindert nicht die Durchführung anderer rechtlich geordneter Verfahren, namentlich von Disziplinarverfahren, soweit die Arbeit der Untersuchungskommission dadurch nicht erschwert oder verunmöglicht wird.
 
@@ -390,7 +404,9 @@ deren Auftrag fest und bezeichnet das Sekretariat. Alle Fraktionen müssen in de
 
 <sup>1</sup> Die Untersuchungskommission bestimmt die für ihre Ermittlungen erforderlichen verfahrensmässigen und personellen Vorkehren.
 
-<sup>2</sup> Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege, soweit das vorliegende Gesetz nichts anderes bestimmt. Artikel 292 des Schweizerischen Strafgesetzbuches[^art_31b-2] ist anwendbar.
+<sup>2</sup> Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege, soweit das vorliegende 15
+
+Gesetz nichts anderes bestimmt. Artikel 292 des Schweizerischen Strafgesetzbuches[^art_31b-2] ist anwendbar.
 
 <sup>3</sup> Richtet sich die Untersuchung ganz oder vorwiegend gegen eine bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
 
@@ -399,25 +415,25 @@ deren Auftrag fest und bezeichnet das Sekretariat. Alle Fraktionen müssen in de
 
 #### § 31c[^art_31c-1] Amtsgeheimnis <a id="art-31c"></a>
 
-<sup>1</sup> Bei Begehren um Auskunft oder Aktenherausgabe und bei Einvernahmen durch die Untersuchungskommission ist nicht erforderlich, dass die Mitglieder des Kantonsrates, des Regierungsrates und der obersten Gerichtsbehörden sowie Personen aus Verwaltung oder Gerichten vom Amtsgeheimnis entbunden werden. Aktenherausgabe und Aussagen können nicht mit dem Hinweis auf das Amtsgeheimnis verweigert werden.
+<sup>1</sup> Bei Begehren um Auskunft oder Aktenherausgabe und bei Einvernahmen durch die Untersuchungskommission ist nicht erforderlich, dass die Mitglieder des Kantonsrates, des Regierungsrates und des Kantonsgerichtes sowie Personen aus Verwaltung oder Gerichten vom Amtsgeheimnis entbunden werden. Aktenherausgabe und Aussagen können nicht mit dem Hinweis auf das Amtsgeheimnis verweigert werden.
 
-<sup>2</sup> Die Untersuchungskommission bestimmt nach Anhören des Regierungsrates oder der obersten Gerichtsbehörden, welche Aktenstücke oder Äusserungen dem Amtsgeheimnis nicht oder nicht mehr unterstehen.
+<sup>2</sup> Die Untersuchungskommission bestimmt nach Anhören des Regierungsrates oder des Kantonsgerichtes, welche Aktenstücke oder Äusserungen dem Amtsgeheimnis nicht oder nicht mehr unterstehen.
 
 [^art_31c-1]: Eingefügt durch Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
 
 #### § 31d[^art_31d-1] <a id="art-31d"></a>
 
-Besondere Auskunftspflichten Mitglieder des Kantonsrates, des Regierungsrates und der obersten Gerichtsbehörden sowie Personen aus Verwaltung und Gerichten sind verpflichtet, der Untersuchungskommission über Wahrnehmungen bezüglich des Untersuchungsgegenstands, die sie in Ausübung ihres Dienstes gemacht haben und die ihre dienstlichen Obliegenheiten 15
-
-betreffen, wahrheitsgemäss Auskunft zu erteilen und allfällige Akten zu nennen, die den Gegenstand der Untersuchung betreffen.
+Besondere Auskunftspflichten Mitglieder des Kantonsrates, des Regierungsrates und des Kantonsgerichtes sowie Personen aus Verwaltung und Gerichten sind verpflichtet, der Untersuchungskommission über Wahrnehmungen bezüglich des Untersuchungsgegenstands, die sie in Ausübung ihres Dienstes gemacht haben und die ihre dienstlichen Obliegenheiten betreffen, wahrheitsgemäss Auskunft zu erteilen und allfällige Akten zu nennen, die den Gegenstand der Untersuchung betreffen.
 
 [^art_31d-1]: Eingefügt durch Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
 
 #### § 31e[^art_31e-1] Betroffene <a id="art-31e"></a>
 
-<sup>1</sup> Mitglieder des Kantonsrates, des Regierungsrates und der obersten Gerichtsbehörden, Personen aus Verwaltung und Gerichten sowie Dritte, die durch die Untersuchung in ihren Interessen unmittelbar betroffen sind, haben das Recht, den Befragungen von Zeugen, Auskunftspersonen und Sachverständigen beizuwohnen und Ergänzungsfragen zu stellen, an Augenscheinen teilzunehmen und in die herausgegebenen Akten, Gutachten und Einvernahmeprotokolle der Untersuchungskommission Einsicht zu nehmen.
+<sup>1</sup> Mitglieder des Kantonsrates, des Regierungsrates und des Kantonsgerichtes, Personen aus Verwaltung und Gerichten sowie Dritte, die durch die Untersuchung in ihren Interessen unmittelbar betroffen sind, haben das Recht, den Befragungen von Zeugen, Auskunftspersonen und Sachverständigen beizuwohnen und Ergänzungsfragen zu stellen, an Augenscheinen teilzunehmen und in die herausgegebenen Akten, Gutachten und Einvernahmeprotokolle der Untersuchungskommission Einsicht zu nehmen.
 
-<sup>2</sup> Die Untersuchungskommission kann ihnen die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es im Interesse der laufenden Untersuchung unerlässlich ist und sich die Untersuchung nicht ausdrücklich gegen sie richtet. Auf die betreffenden Beweismittel kann nur dann abgestellt werden, wenn ihr wesentlicher Inhalt den betroffenen Personen eröffnet und ihnen Gelegenheit geboten worden ist, sich dazu zu äussern und Gegenbeweismittel zu bezeichnen.
+<sup>2</sup> Die Untersuchungskommission kann ihnen die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es im Interesse der laufenden Untersuchung unerlässlich ist und sich die Untersuchung nicht ausdrücklich gegen sie richtet. Auf die 16
+
+betreffenden Beweismittel kann nur dann abgestellt werden, wenn ihr wesentlicher Inhalt den betroffenen Personen eröffnet und ihnen Gelegenheit geboten worden ist, sich dazu zu äussern und Gegenbeweismittel zu bezeichnen.
 
 <sup>3</sup> Nach Abschluss der Ermittlungen und vor der Berichterstattung an den Kantonsrat ist den Personen, denen gegenüber Vorwürfe erhoben werden, Gelegenheit zu geben, sich dazu vor der Untersuchungskommission zu äussern. Die Vorwürfe und ihre Begründung sind ihnen in geeigneter Weise bekanntzugeben.
 
@@ -431,11 +447,11 @@ betreffen, wahrheitsgemäss Auskunft zu erteilen und allfällige Akten zu nennen
 
 [^art_31f-1]: Eingefügt durch Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
 
-#### § 31g[^art_31g-1] Stellung der obersten Gerichtsbehörden <a id="art-31g"></a>
+#### § 31g[^art_31g-1] Stellung des Kantonsgerichtes <a id="art-31g"></a>
 
-<sup>1</sup> Soweit die Untersuchung Behörden oder Personen solcher Behörden betrifft, welche der Aufsicht der obersten Gerichtsbehörden unterstehen, kommen diesen gegenüber der Untersuchungskommission die gleichen Rechte wie den Betroffenen zu. Die obersten Gerichtsbehörden können sich vertreten lassen. 16
+<sup>1</sup> Soweit die Untersuchung Behörden oder Personen solcher Behörden betrifft, welche der Aufsicht des Kantonsgerichtes unterstehen, kommen diesen gegenüber der Untersuchungskommission die gleichen Rechte wie den Betroffenen zu. Das Kantonsgericht kann sich vertreten lassen.
 
-<sup>2</sup> Die obersten Gerichtsbehörden haben das Recht, sich vor der Untersuchungskommission und in einem Bericht zuhanden des Kantonsrates zu den Schlussergebnissen der Untersuchung zu äussern.
+<sup>2</sup> Das Kantonsgericht hat das Recht, sich vor der Untersuchungskommission und in einem Bericht zuhanden des Kantonsrates zu den Schlussergebnissen der Untersuchung zu äussern.
 
 [^art_31g-1]: Eingefügt durch Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
 
@@ -443,13 +459,13 @@ betreffen, wahrheitsgemäss Auskunft zu erteilen und allfällige Akten zu nennen
 
 <sup>1</sup> Nach Abschluss der Untersuchung unterbreitet die Untersuchungskommission dem Kantonsrat Bericht und Antrag.
 
-<sup>2</sup> Der Kantonsrat stellt mit Beschluss die Untersuchung ein und löst die Untersuchungskommission auf.
+<sup>2</sup> Der Kantonsrat stellt mit Beschluss die Untersuchung ein und löst die Untersuchungskommission auf. 17
 
 [^art_31h-1]: Eingefügt durch Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
 
-### 5. Parlamentsdienste[^5_parlamentsdienste62-1]
+### 5. Parlamentsdienste[^5_parlamentsdienste68-1]
 
-[^5_parlamentsdienste62-1]: Fassung gemäss Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
+[^5_parlamentsdienste68-1]: Fassung gemäss Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
 
 #### § 32[^art_32-1] Sekretariat des Kantonsrates und der Geschäftsleitung <a id="art-32"></a>
 
@@ -467,7 +483,7 @@ betreffen, wahrheitsgemäss Auskunft zu erteilen und allfällige Akten zu nennen
 
 <sup>2</sup> Er arbeitet nach den Weisungen der zuständigen Kommission.
 
-<sup>3</sup> Der Kommissionendienst verkehrt direkt mit den obersten Gerichtsbehörden und den Departementen. Die angegangenen Stellen sind im Rahmen der §§ 25 ff. zur Auskunft und zur Mitarbeit verpflichtet.
+<sup>3</sup> Der Kommissionendienst verkehrt direkt mit dem Kantonsgericht und den Departementen. Die angegangenen Stellen sind im Rahmen der §§ 25 ff. zur Auskunft und zur Mitarbeit verpflichtet.
 
 [^art_32a-1]: Eingefügt durch Änderung vom 1. Februar 1999, in Kraft seit dem 1. Juni 1999 (G 1999 76).
 
@@ -475,7 +491,7 @@ betreffen, wahrheitsgemäss Auskunft zu erteilen und allfällige Akten zu nennen
 
 - b. Wahl
 
-Die zuständige Behörde wählt die Mitarbeiter des Kommissionendienstes. Die Wahl bedarf der Bestätigung durch die Geschäftsleitung. 17
+Die zuständige Behörde wählt die Mitarbeiter des Kommissionendienstes. Die Wahl bedarf der Bestätigung durch die Geschäftsleitung.
 
 [^art_32b-1]: Eingefügt durch Änderung vom 1. Februar 1999, in Kraft seit dem 1. Juni 1999 (G 1999 76).
 
@@ -483,7 +499,7 @@ Die zuständige Behörde wählt die Mitarbeiter des Kommissionendienstes. Die Wa
 
 - c. Aufgaben
 
-Der Kommissionendienst erfüllt insbesondere folgende Aufgaben: a. Er plant, organisiert und koordiniert die Kommissionssitzungen, b. er besorgt die Sekretariatsgeschäfte, c. er führt das Protokoll nach Weisungen der Kommission,[^art_32c-2] d. er beschafft und archiviert Dokumente und wertet sie aus,[^art_32c-3] e. er berät die Kommissionen in fachlichen und Verfahrensfragen[^art_32c-4].
+Der Kommissionendienst erfüllt insbesondere folgende Aufgaben: a. Er plant, organisiert und koordiniert die Kommissionssitzungen, b. er besorgt die Sekretariatsgeschäfte, c. er führt das Protokoll nach Weisungen der Kommission,[^art_32c-2] d. er beschafft und archiviert Dokumente und wertet sie aus,[^art_32c-3] e. er berät die Kommissionen in fachlichen und Verfahrensfragen[^art_32c-4]. 18
 
 [^art_32c-1]: Eingefügt durch Änderung vom 1. Februar 1999, in Kraft seit dem 1. Juni 1999 (G 1999 76).
 [^art_32c-2]: Gemäss Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde ein neuer Unterabsatz c eingefügt. Die bisherigen Unterabsätze c und d wurden zu den Unterabsätzen d und e. 
@@ -510,7 +526,7 @@ Unterstützung der Redaktionskommission Die Staatskanzlei erfüllt für die Reda
 
 <sup>2</sup> Von schriftlichen Berichten des Rechtskonsulenten geht eine Ausfertigung an den Regierungsrat.
 
-<sup>3</sup> Der zuständige Departementsvorsteher ist berechtigt, an der Befragung des Rechtskonsulenten teilzunehmen, selber Fragen zu stellen und ergänzende Auskünfte zu erteilen. 18
+<sup>3</sup> Der zuständige Departementsvorsteher ist berechtigt, an der Befragung des Rechtskonsulenten teilzunehmen, selber Fragen zu stellen und ergänzende Auskünfte zu erteilen.
 
 [^art_33-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Juni 1999 (G 1999 76).
 
@@ -524,7 +540,9 @@ Dokumentationsdienst Der Dokumentationsdienst der Staatskanzlei steht den Mitgli
 
 #### § 35 Sessionen <a id="art-35"></a>
 
-<sup>1</sup> Der Kantonsrat wird vom Präsidenten unter Angabe der Beratungsgegenstände zu einer Session einberufen: a. auf Beschluss des Kantonsrates, b. wenn es die Geschäftsleitung als notwendig erachtet,[^art_35-1] c. auf Verlangen von wenigstens 30 Mitgliedern,[^art_35-2] d. auf Verlangen des Regierungsrates.
+<sup>1</sup> Der Kantonsrat wird vom Präsidenten unter Angabe der Beratungsgegenstände zu einer Session einberufen: a. auf Beschluss des Kantonsrates, b. wenn es die Geschäftsleitung als notwendig erachtet,[^art_35-1] c. auf Verlangen von wenigstens 30 Mitgliedern,[^art_35-2] 19
+
+d. auf Verlangen des Regierungsrates.
 
 <sup>2</sup> Die Ratsmitglieder und der Regierungsrat richten das Einberufungsbegehren schriftlich an den Präsidenten unter Angabe der Beratungsgegenstände.
 
@@ -540,7 +558,7 @@ Dokumentationsdienst Der Dokumentationsdienst der Staatskanzlei steht den Mitgli
 
 <sup>2</sup> Ausser in zeitlich dringenden Fällen sollen die Ratsmitglieder die Beratungsunterlagen spätestens mit der Einladung erhalten.
 
-<sup>3</sup> Soweit die Akten zu den Geschäften des Kantonsrates den Mitgliedern nicht zugestellt werden, liegen sie während der Sessionen bei der Staatskanzlei zur Einsicht auf. 19
+<sup>3</sup> Soweit die Akten zu den Geschäften des Kantonsrates den Mitgliedern nicht zugestellt werden, liegen sie während der Sessionen bei der Staatskanzlei zur Einsicht auf.
 
 #### § 37 Teilnahmepflicht der Ratsmitglieder <a id="art-37"></a>
 
@@ -556,7 +574,7 @@ Dokumentationsdienst Der Dokumentationsdienst der Staatskanzlei steht den Mitgli
 
 <sup>2</sup> Im Zweifelsfall lässt der Präsident die Zahl der anwesenden Mitglieder feststellen.
 
-<sup>3</sup> Wenn das Abzählen ergibt, dass der Rat nicht beschlussfähig ist, lässt der Präsident durch Namensaufruf die Anwesenden ermitteln.
+<sup>3</sup> Wenn das Abzählen ergibt, dass der Rat nicht beschlussfähig ist, lässt der Präsident durch Namensaufruf die Anwesenden ermitteln. 20
 
 [^art_38-1]: Fassung gemäss Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 359).
 
@@ -566,20 +584,19 @@ Teilnahme der Mitglieder des Regierungsrates Die Mitglieder des Regierungsrates 
 
 [^art_39-1]: Fassung gemäss Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
 
-#### § 39a[^art_39a-1] Mitwirkung der obersten Gerichtsbehörden <a id="art-39a"></a>
+#### § 39a[^art_39a-1] Mitwirkung des Kantonsgerichtes <a id="art-39a"></a>
 
-<sup>1</sup> Die betreffenden Präsidenten der obersten Gerichtsbehörden nehmen an den Sitzungen des Kantonsrates über Finanzhaushaltsgeschäfte und über die Jahresberichte sowie die besonderen Berichte des Obergerichts oder des Verwaltungsgerichts teil. Sie haben Antragsrecht und beratende Stimme.[^art_39a-2]
+<sup>1</sup> Der Präsident des Kantonsgerichtes nimmt teil an den Sitzungen des Kantonsrates a.  über Finanzhaushaltgeschäfte, b.  über die Jahresberichte und die besonderen Berichte des Kantonsgerichtes, c.  über Gesetzgebungsgeschäfte, die hauptsächlich die Organisation des Kantonsgerichtes oder der ihm unterstellten Gerichte und Behörden betreffen. Er hat Antragsrecht und beratende Stimme.
 
-<sup>2</sup> Der Kantonsrat kann in weitern Fällen die Präsidenten der obersten Gerichtsbehörden zu seinen Sitzungen mit beratender Stimme beiziehen. 20
+<sup>2</sup> Der Kantonsrat kann den Präsidenten des Kantonsgerichtes mit beratender Stimme in weiteren Fällen zu seinen Sitzungen beiziehen.
 
-[^art_39a-1]: Eingefügt durch Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
-[^art_39a-2]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+[^art_39a-1]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
 #### § 39b[^art_39b-1] <a id="art-39b"></a>
 
-Immunität Die Mitglieder des Kantonsrates und des Regierungsrates sowie die Präsidenten der obersten Gerichtsbehörden können wegen Äusserungen in den Verhandlungen des Kantonsrates und seiner Kommissionen strafrechtlich nicht zur Verantwortung gezogen werden.
+Immunität Die Mitglieder des Kantonsrates und des Regierungsrates sowie der Präsident des Kantonsgerichtes können wegen Äusserungen in den Verhandlungen des Kantonsrates und seiner Kommissionen strafrechtlich nicht zur Verantwortung gezogen werden.
 
-[^art_39b-1]: Eingefügt durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^art_39b-1]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
 #### § 40 Zuhörer <a id="art-40"></a>
 
@@ -591,7 +608,7 @@ Immunität Die Mitglieder des Kantonsrates und des Regierungsrates sowie die Pr�
 
 #### § 41 Bild- und Tonaufnahmen <a id="art-41"></a>
 
-<sup>1</sup> Bild- und Tonaufnahmen von Verhandlungen des Kantonsrates sind nur mit Bewilligung des Präsidenten gestattet.
+<sup>1</sup> Bild- und Tonaufnahmen von Verhandlungen des Kantonsrates sind nur mit Bewilligung des Präsidenten gestattet. 21
 
 <sup>2</sup> Der Präsident kann ohne Bewilligung hergestellte Bild- und Tonaufnahmen beschlagnahmen lassen.
 
@@ -605,7 +622,7 @@ Immunität Die Mitglieder des Kantonsrates und des Regierungsrates sowie die Pr�
 
 <sup>1</sup> Zur Wahrung wichtiger staatlicher Interessen oder zum Schutze der Persönlichkeit können zwei Drittel der stimmenden Ratsmitglieder die geheime Beratung eines Geschäftes beschliessen.[^art_43-1]
 
-<sup>2</sup> Wird geheime Beratung beantragt, so haben sich die Zuhörer und Presseberichterstatter von der Tribüne zu entfernen. 21
+<sup>2</sup> Wird geheime Beratung beantragt, so haben sich die Zuhörer und Presseberichterstatter von der Tribüne zu entfernen.
 
 <sup>3</sup> Die Tribüne wird wieder geöffnet, wenn der Kantonsrat die geheime Beratung abgelehnt oder beendet hat.
 
@@ -615,13 +632,14 @@ Immunität Die Mitglieder des Kantonsrates und des Regierungsrates sowie die Pr�
 
 #### § 44 Form der Zuweisung <a id="art-44"></a>
 
-<sup>1</sup> Sachgeschäfte werden beim Kantonsrat anhängig gemacht: a. von seinen Mitgliedern und Kommissionen durch parlamentarische Vorstösse, b. vom Regierungsrat durch Botschaften und Berichte, c. vom Obergericht und vom Verwaltungsgericht durch die Jahresberichte[^art_44-1].
+<sup>1</sup> Sachgeschäfte werden beim Kantonsrat anhängig gemacht: a. von seinen Mitgliedern und Kommissionen durch parlamentarische Vorstösse, b. vom Regierungsrat durch Botschaften und Berichte, c. vom Kantonsgericht durch Berichte[^art_44-1].
 
-<sup>2</sup> Das Obergericht, das Verwaltungsgericht, die Gemeinden und andere öffentlichrechtliche Organisationen unterbreiten dem Kantonsrat Geschäfte, die seiner Genehmigung bedürfen, durch Vermittlung des Regierungsrates.
+<sup>2</sup> Das Kantonsgericht, die Gemeinden und andere öffentlich-rechtliche Organisationen unterbreiten dem Kantonsrat Geschäfte, die seiner Genehmigung bedürfen, durch Vermittlung des Regierungsrates.[^art_44-2]
 
-<sup>3</sup> Vorbehalten bleiben die besondern Vorschriften über die Einreichung von Bürgerrechtsgesuchen, Begnadigungsgesuchen und Petitionen.
+<sup>3</sup> Vorbehalten bleiben die besondern Vorschriften über die Einreichung von Bürgerrechtsgesuchen, Begnadigungsgesuchen und Petitionen. 22
 
-[^art_44-1]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+[^art_44-1]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
+[^art_44-2]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
 #### § 45 Botschaften des Regierungsrates <a id="art-45"></a>
 
@@ -629,10 +647,13 @@ Immunität Die Mitglieder des Kantonsrates und des Regierungsrates sowie die Pr�
 
 <sup>2</sup> Die Begründung hat in der Regel Angaben zu enthalten über a. die rechtlichen und planerischen Grundlagen, b. die Vereinbarkeit mit dem übergeordneten Recht, namentlich den Grundsätzen der Kantonsverfassung über die staatliche Aufgabenerfüllung und die Aufgabenteilung zwischen Kanton und Gemeinden, c. den Vernehmlassungsentwurf, das Vernehmlassungsverfahren, das Ergebnis der Vernehmlassung und dessen Beurteilung durch den Regierungsrat, d. die finanzielle Tragbarkeit, die Wirksamkeit, die Wirtschaftlichkeit und die Kostenfolgen, e. die Auswirkungen auf Gesellschaft, Wirtschaft und Umwelt sowie die Folgen für die Gemeinden und das Personal, f. den Vollzug.[^art_45-1]
 
-<sup>3</sup> Der Kantonsrat kann vom Regierungsrat Berichte zur Ergänzung von Botschaften verlangen.[^art_45-2] 22
+<sup>3</sup> Botschaften, die hauptsächlich die Organisation des Kantonsgerichtes oder der ihm unterstellten Gerichte und Behörden betreffen, sind in Zusammenarbeit mit dem Kantonsgericht auszuarbeiten.[^art_45-2]
+
+<sup>4</sup> Der Kantonsrat kann vom Regierungsrat Berichte zur Ergänzung von Botschaften verlangen.[^art_45-3]
 
 [^art_45-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde ein neuer Absatz 2 eingefügt und der bisherige Absatz 2 wurde zu Absatz 3. 
-[^art_45-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde ein neuer Absatz 2 eingefügt und der bisherige Absatz 2 wurde zu Absatz 3. 
+[^art_45-2]: Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). Der bisherige Absatz 3 wurde neu zu Absatz 4. 
+[^art_45-3]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde ein neuer Absatz 2 eingefügt und der bisherige Absatz 2 wurde zu Absatz 3. 
 
 #### § 46 Geschäftsverzeichnis <a id="art-46"></a>
 
@@ -644,7 +665,9 @@ Immunität Die Mitglieder des Kantonsrates und des Regierungsrates sowie die Pr�
 
 #### § 47[^art_47-1] Rechtsformen zur Erledigung der Sachgeschäfte <a id="art-47"></a>
 
-<sup>1</sup> Der Kantonsrat erledigt seine Sachgeschäfte in der Form von: a. Verfassungsänderungen (Teil- oder Totalrevisionen), b. Gesetzen (§ 45 Abs. 1 der Kantonsverfassung), c. Dekreten, d. Kantonsratsbeschlüssen.
+<sup>1</sup> Der Kantonsrat erledigt seine Sachgeschäfte in der Form von: a. Verfassungsänderungen (Teil- oder Totalrevisionen), b. Gesetzen (§ 45 Abs. 1 der Kantonsverfassung), c. Dekreten, 23
+
+d. Kantonsratsbeschlüssen.
 
 <sup>2</sup> Beschlüsse, die nicht in der Form von Verfassungsänderungen und Gesetzen gefasst werden, aber dennoch dem obligatorischen oder fakultativen Referendum unterliegen, werden als Dekrete bezeichnet.
 
@@ -664,7 +687,7 @@ Freie Beschlussfassung Die Sachgeschäfte unterliegen der freien Beschlussfassun
 
 #### § 49 <a id="art-49"></a>
 
-Freies Mandat Die Mitglieder stimmen ohne verbindliche Instruktion nach ihrem freien Entschluss. 23
+Freies Mandat Die Mitglieder stimmen ohne verbindliche Instruktion nach ihrem freien Entschluss.
 
 #### § 49a[^art_49a-1] Offenlegung von Interessenbindungen <a id="art-49a"></a>
 
@@ -674,7 +697,7 @@ Freies Mandat Die Mitglieder stimmen ohne verbindliche Instruktion nach ihrem fr
 
 <sup>3</sup> Die Staatskanzlei führt ein öffentliches Register der Interessenbindungen.
 
-<sup>4</sup> Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches zur Wahrung des Berufsgeheimnisses.
+<sup>4</sup> Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches zur Wahrung des Berufsgeheimnisses. 24
 
 [^art_49a-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
@@ -696,7 +719,7 @@ Rückweisung von Sachgeschäften sowie Erledigung von Sachgeschäften und Anträ
 
 <sup>1</sup> In Sachgeschäften stimmt der Kantonsrat offen ab. Über die Annahme oder Verwerfung einer Vorlage ist jedoch geheim abzustimmen, wenn dies in der Geschäftsordnung vorgeschrieben oder im Einzelfall beschlossen wird.
 
-<sup>2</sup> Die offene Abstimmung ist unter Namensaufruf durchzuführen, wenn ein Drittel der stimmenden Ratsmitglieder einem solchen Antrag zustimmt.[^art_51-1] 24
+<sup>2</sup> Die offene Abstimmung ist unter Namensaufruf durchzuführen, wenn ein Drittel der stimmenden Ratsmitglieder einem solchen Antrag zustimmt.[^art_51-1]
 
 <sup>3</sup> Wahlen vollzieht der Kantonsrat durch geheime Stimmabgabe.
 
@@ -717,7 +740,9 @@ Rückweisung von Sachgeschäften sowie Erledigung von Sachgeschäften und Anträ
 
 <sup>1</sup> Bei Stimmengleichheit wird die Abstimmung oder der Wahlgang wiederholt.
 
-<sup>2</sup> Wenn sich erneut Stimmengleichheit ergibt, gelten folgende Regeln: a. Bei offenen Abstimmungen und offenen Wahlen steht dem Präsidenten der Stichentscheid zu. Der Präsident kann seine Stimmabgabe kurz begründen. b. Bei geheimen Wahlen entscheidet das Los. c. Bei geheimen Abstimmungen gilt die Vorlage als abgelehnt.
+<sup>2</sup> Wenn sich erneut Stimmengleichheit ergibt, gelten folgende Regeln: 25
+
+a. Bei offenen Abstimmungen und offenen Wahlen steht dem Präsidenten der Stichentscheid zu. Der Präsident kann seine Stimmabgabe kurz begründen. b. Bei geheimen Wahlen entscheidet das Los. c. Bei geheimen Abstimmungen gilt die Vorlage als abgelehnt.
 
 ### 4. Ausstand
 
@@ -729,9 +754,9 @@ Ausstandspflicht im allgemeinen Bei Sachgeschäften, welche bestimmte natürlich
 
 #### § 55 Ausstandspflicht bei Aufsichtsgeschäften <a id="art-55"></a>
 
-<sup>1</sup> Die Angehörigen von Mitgliedern des Regierungsrates treten in Ausstand bei der Behandlung der Rechenschaftsberichte des Regierungsrates, des Jahresberichts und der Abrechnungen über Sonderkredite.[^art_55-1] 25
+<sup>1</sup> Die Angehörigen von Mitgliedern des Regierungsrates treten in Ausstand bei der Behandlung der Rechenschaftsberichte des Regierungsrates, des Jahresberichts und der Abrechnungen über Sonderkredite.[^art_55-1]
 
-<sup>2</sup> Bei der Behandlung des Rechenschaftsberichtes des Obergerichts und des Verwaltungsgerichts treten die Angehörigen von Mitgliedern des betreffenden Gerichts in Ausstand.
+<sup>2</sup> Bei der Behandlung des Rechenschaftsberichtes des Kantonsgerichtes treten die Angehörigen von Mitgliedern des Gerichts in Ausstand.
 
 <sup>3</sup> Die ausstandspflichtigen Angehörigen werden nach § 14 Absatz 1b des Verwaltungsrechtspflegegesetzes bestimmt.
 
@@ -747,7 +772,7 @@ Geschäfte ohne Ausstandspflicht Bei Geschäften, die den ganzen Kanton, Kantons
 
 #### § 57 Protokoll und Ratsberichte <a id="art-57"></a>
 
-<sup>1</sup> Die Verhandlungen des Kantonsrates werden in einem Protokoll festgehalten, das namentlich die Anträge und die Beschlüsse wiedergibt.
+<sup>1</sup> Die Verhandlungen des Kantonsrates werden in einem Protokoll festgehalten, das namentlich die Anträge und die Beschlüsse wiedergibt. 26
 
 <sup>2</sup> Die Staatskanzlei veröffentlicht über die Verhandlungen des Kantonsrates gedruckte Berichte.
 
@@ -755,13 +780,13 @@ Geschäfte ohne Ausstandspflicht Bei Geschäften, die den ganzen Kanton, Kantons
 
 Veröffentlichung der Beschlüsse Die Staatskanzlei veröffentlicht, soweit erforderlich, die Beschlüsse des Kantonsrates.
 
-### 6. Anfechtbarkeit der Beschlüsse[^6_anfechtbarkeit_der_beschlüsse95-1]
+### 6. Anfechtbarkeit der Beschlüsse[^6_anfechtbarkeit_der_beschlüsse102-1]
 
-[^6_anfechtbarkeit_der_beschlüsse95-1]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurden der Zwischentitel sowie § 58a eingefügt. 
+[^6_anfechtbarkeit_der_beschlüsse102-1]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurden der Zwischentitel sowie § 58a eingefügt. 
 
 #### § 58a[^art_58a-1] <a id="art-58a"></a>
 
-Die Beschlüsse des Kantonsrates sind endgültig, soweit in der Gesetzgebung nichts anderes vorgesehen ist. 26
+Die Beschlüsse des Kantonsrates sind endgültig, soweit in der Gesetzgebung nichts anderes vorgesehen ist.
 
 [^art_58a-1]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurden der Zwischentitel sowie § 58a eingefügt. 
 
@@ -777,7 +802,7 @@ Die Beschlüsse des Kantonsrates sind endgültig, soweit in der Gesetzgebung nic
 
 <sup>3</sup> Der Regierungsrat informiert die zuständige Kommission periodisch über die Vorbereitung von Verordnungen zu kantonalen Gesetzen. Die Kommission kann verlangen, dass ihr der Entwurf zur Konsultation unterbreitet wird.[^art_59-1]
 
-<sup>4</sup> Bei der ersten Beratung von Gesetzen legt der Regierungsrat der Kommission in der Regel den zugehörigen Verordnungsentwurf vor.[^art_59-2]
+<sup>4</sup> Bei der ersten Beratung von Gesetzen legt der Regierungsrat der Kommission in der Regel den zugehörigen Verordnungsentwurf vor.[^art_59-2] 27
 
 [^art_59-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 [^art_59-2]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
@@ -794,7 +819,7 @@ Zweite Beratung von Verfassungsänderungen und Gesetzen Die zweite Beratung von 
 
 <sup>2</sup> Bei der Veröffentlichung von Gesetzen und Dekreten sind der Ablauf der Referendumsfrist sowie die Zahl der erforderlichen Unterschriften und Begehren der Gemeinden anzugeben.
 
-<sup>3</sup> Vor der Volksabstimmung und vor Ablauf der Referendumsfrist tritt kein Gesetz oder Dekret in Kraft. 27
+<sup>3</sup> Vor der Volksabstimmung und vor Ablauf der Referendumsfrist tritt kein Gesetz oder Dekret in Kraft.
 
 [^art_61-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
@@ -814,7 +839,7 @@ Aufzählung Parlamentarische Vorstösse sind die folgenden Geschäfte: a. Einzel
 
 <sup>2</sup> Parlamentarische Vorstösse, die nicht die richtige Form aufweisen, weist der Präsident zurück.
 
-<sup>3</sup> In streitigen Fällen entscheidet das Büro.
+<sup>3</sup> In streitigen Fällen entscheidet das Büro. 28
 
 [^art_63-1]: Fassung gemäss Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
 
@@ -828,7 +853,7 @@ Erledigung ohne Behandlung Motionen, Postulate und Anfragen, die innert vier Jah
 
 <sup>1</sup> Bei der Einreichung einer Motion, eines Postulats oder einer Anfrage kann der Unterzeichner die dringliche Behandlung beantragen.[^art_64-1]
 
-<sup>2</sup> Der Kantonsrat stimmt in der gleichen Session über den Antrag ab. Die Annahme erfordert eine Mehrheit von zwei Dritteln der stimmenden Ratsmitglieder.[^art_64-2] 28
+<sup>2</sup> Der Kantonsrat stimmt in der gleichen Session über den Antrag ab. Die Annahme erfordert eine Mehrheit von zwei Dritteln der stimmenden Ratsmitglieder.[^art_64-2]
 
 <sup>3</sup> Wenn der Kantonsrat dringliche Behandlung beschliesst, ist der parlamentarische Vorstoss an der gleichen Session zu behandeln.
 
@@ -849,7 +874,7 @@ Inhalt Die Einzelinitiative enthält den Entwurf einer Verfassungsänderung, ein
 
 <sup>2</sup> Wenn der Regierungsrat der Vorberatung der Einzelinitiative durch eine Kommission zustimmt und niemand aus der Mitte des Rates sie ablehnt, bestellt der Kantonsrat die Kommission.
 
-<sup>3</sup> Wird der Kommissionsbestellung opponiert, so erhält zunächst der Initiant das Wort zur Begründung, worauf der Kantonsrat nach Diskussion abstimmt. Der Kantonsrat bestellt die Kommission, wenn sich ein Drittel der stimmenden Ratsmitglieder dafür ausspricht. Wird die Kommissionsbestellung abgelehnt, so ist die Einzelinitiative erledigt.
+<sup>3</sup> Wird der Kommissionsbestellung opponiert, so erhält zunächst der Initiant das Wort zur Begründung, worauf der Kantonsrat nach Diskussion abstimmt. Der Kantonsrat bestellt die Kommission, wenn sich ein Drittel der stimmenden Ratsmitglieder dafür ausspricht. Wird die Kommissionsbestellung abgelehnt, so ist die Einzelinitiative erledigt. 29
 
 <sup>4</sup> Die Kommission erstattet über das Ergebnis ihrer Beratung einen Bericht, den sie zusammen mit ihrem allfälligen Gegenentwurf dem Regierungsrat zur Stellungnahme überweist.
 
@@ -861,19 +886,17 @@ c. Motion und Postulat
 
 #### § 67 Inhalt der Motion <a id="art-67"></a>
 
-<sup>1</sup> Die Motion enthält einen Auftrag an die zuständige Behörde, dem Kantonsrat eine der folgenden Beratungsunterlagen zu unterbreiten: a. Botschaft und Entwurf zu einer Verfassungsänderung, einem Gesetz, einem Dekret oder einem Kantonsratsbeschluss, 29
-
-b. besondern Planungsbericht, c. besondern Rechenschaftsbericht.
+<sup>1</sup> Die Motion enthält einen Auftrag an die zuständige Behörde, dem Kantonsrat eine der folgenden Beratungsunterlagen zu unterbreiten: a. Botschaft und Entwurf zu einer Verfassungsänderung, einem Gesetz, einem Dekret oder einem Kantonsratsbeschluss, b. besondern Planungsbericht, c. besondern Rechenschaftsbericht.
 
 <sup>2</sup> Für die Ausführung des Auftrages kann die Motion angemessene Fristen vorsehen.
 
 #### § 68 <a id="art-68"></a>
 
-Inhalt des Postulates Das Postulat kann enthalten: a. Den Auftrag an den Regierungsrat, zu prüfen, ob dem Kantonsrat Botschaft und Entwurf zu einer Verfassungsänderung, einem Gesetz, einem Dekret oder einem Kantonsratsbeschluss vorzulegen seien, b. die Anregung an den Regierungsrat, in einer Angelegenheit seines Zuständigkeitsbereiches in bestimmter Weise vorzugehen, c. die Anregung an das Obergericht oder das Verwaltungsgericht, in einer Angelegenheit, die den Geschäftsgang im Bereiche ihrer Zuständigkeit und Aufsicht betrifft, in bestimmter Weise vorzugehen.
+Inhalt des Postulates Das Postulat kann enthalten: a. Den Auftrag an den Regierungsrat, zu prüfen, ob dem Kantonsrat Botschaft und Entwurf zu einer Verfassungsänderung, einem Gesetz, einem Dekret oder einem Kantonsratsbeschluss vorzulegen seien, b. die Anregung an den Regierungsrat, in einer Angelegenheit seines Zuständigkeitsbereiches in bestimmter Weise vorzugehen, c. die Anregung an das Kantonsgericht, in einer Angelegenheit, die den Geschäftsgang im Bereiche seiner Zuständigkeit und Aufsicht betrifft, in bestimmter Weise vorzugehen.
 
 #### § 68a[^art_68a-1] <a id="art-68a"></a>
 
-Gliederung der Motionen und Postulate Motionen und Postulate sind kurz abzufassen. Sie sind mit einer separaten Begründung zu versehen.
+Gliederung der Motionen und Postulate Motionen und Postulate sind kurz abzufassen. Sie sind mit einer separaten Begründung zu versehen. 30
 
 [^art_68a-1]: Eingefügt durch Änderung vom 19. Juni 1995, in Kraft seit dem 1. September 1995 (G 1995 297).
 
@@ -891,7 +914,7 @@ Gliederung der Motionen und Postulate Motionen und Postulate sind kurz abzufasse
 
 <sup>1</sup> Die erheblich erklärte Motion verpflichtet die beauftragte Behörde, dem Kantonsrat die verlangte Beratungsunterlage innert der festgesetzten Frist vorzulegen.
 
-<sup>2</sup> Das erheblich erklärte Postulat verpflichtet die beauftragte Behörde zur Prüfung und Berichterstattung. 30
+<sup>2</sup> Das erheblich erklärte Postulat verpflichtet die beauftragte Behörde zur Prüfung und Berichterstattung.
 
 #### § 71 Berichterstattung <a id="art-71"></a>
 
@@ -903,7 +926,7 @@ Gliederung der Motionen und Postulate Motionen und Postulate sind kurz abzufasse
 
 #### § 72[^art_72-1] <a id="art-72"></a>
 
-Erledigterklärung Erheblich erklärte Motionen und Postulate, die erfüllt oder nicht mehr weiterzubearbeiten sind, erklärt der Kantonsrat bei der Beratung der periodischen Rechenschaftsberichte als erledigt.
+Erledigterklärung Erheblich erklärte Motionen und Postulate, die erfüllt oder nicht mehr weiterzubearbeiten sind, erklärt der Kantonsrat bei der Beratung der periodischen Rechenschaftsberichte als erledigt. 31
 
 d. Anfrage[^art_72-2]
 
@@ -920,7 +943,7 @@ Inhalt Mit der Anfrage wird vom Regierungsrat Auskunft über eine Angelegenheit 
 
 <sup>1</sup> Anfragen beantwortet der Regierungsrat in der Regel schriftlich. Mündliche Beantwortung durch den zuständigen Departementsvorsteher ist jedoch zulässig.
 
-<sup>2</sup> Eine Diskussion findet statt, sofern der Kantonsrat nichts anderes beschliesst. 31
+<sup>2</sup> Eine Diskussion findet statt, sofern der Kantonsrat nichts anderes beschliesst.
 
 e. Bemerkungen
 
@@ -934,9 +957,9 @@ Bemerkungen sind kurze Feststellungen und Anregungen zu Planungs- und Rechenscha
 
 #### § 76 Überweisung <a id="art-76"></a>
 
-<sup>1</sup> Bemerkungen, die unwidersprochen bleiben, überweist der Kantonsrat ohne Abstimmung an den Regierungsrat, das Obergericht oder das Verwaltungsgericht.
+<sup>1</sup> Bemerkungen, die unwidersprochen bleiben, überweist der Kantonsrat ohne Abstimmung an den Regierungsrat oder das Kantonsgericht.
 
-<sup>2</sup> Sie werden zusammen mit dem Beschluss des Kantonsrates zu den Planungs- und Rechenschaftsberichten, zum Voranschlag und zum Jahresbericht veröffentlicht. Vorbehalten bleibt § 79a.[^art_76-1]
+<sup>2</sup> Sie werden zusammen mit dem Beschluss des Kantonsrates zu den Planungs- und Rechenschaftsberichten, zum Voranschlag und zum Jahresbericht veröffentlicht. Vorbehalten bleibt § 79a.[^art_76-1] 32
 
 [^art_76-1]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
 
@@ -946,7 +969,7 @@ Bemerkungen sind kurze Feststellungen und Anregungen zu Planungs- und Rechenscha
 
 <sup>1</sup> Zu den Planungsberichten im Sinn dieses Gesetzes gehören: a. das Legislaturprogramm (§ 78),[^art_77-1] b. der Aufgaben- und Finanzplan (§ 78a),[^art_77-2] c. die besonderen Planungsberichte des Regierungsrates über die Vorbereitung wichtiger Sachgeschäfte des Kantonsrates[^art_77-3].
 
-<sup>2</sup> Zu den Rechenschaftsberichten im Sinn dieses Gesetzes gehören: a. die periodischen Rechenschaftsberichte des Regierungsrates, des Obergerichts und des Verwaltungsgerichts (§ 80), b. die besonderen Rechenschaftsberichte des Regierungsrates, des Obergerichts und des Verwaltungsgerichts[^art_77-4]. 32
+<sup>2</sup> Zu den Rechenschaftsberichten im Sinn dieses Gesetzes gehören: a. die periodischen Rechenschaftsberichte des Regierungsrates und des Kantonsgerichtes (§ 80), b. die besonderen Rechenschaftsberichte des Regierungsrates und des Kantonsgerichtes[^art_77-4].
 
 [^art_77-1]: Fassung gemäss Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
 [^art_77-2]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
@@ -961,7 +984,9 @@ Bemerkungen sind kurze Feststellungen und Anregungen zu Planungs- und Rechenscha
 
 <sup>3</sup> Der Aufbau des Legislaturprogramms orientiert sich an den Hauptaufgaben und Aufgabenbereichen gemäss § 9 Absatz 1 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^art_78-2].[^art_78-3]
 
-<sup>4</sup> Zu jedem Aufgabenbereich enthält das Legislaturprogramm insbesondere a. eine Umfeldanalyse b. die Hauptziele c. die strategischen Massnahmen und Projekte.[^art_78-4]
+<sup>4</sup> Zu jedem Aufgabenbereich enthält das Legislaturprogramm insbesondere a. eine Umfeldanalyse 33
+
+b. die Hauptziele c. die strategischen Massnahmen und Projekte.[^art_78-4]
 
 <sup>5</sup> Der Regierungsrat orientiert den Kantonsrat im Jahresbericht über den Vollzug des Legislaturprogramms.
 
@@ -976,9 +1001,7 @@ Bemerkungen sind kurze Feststellungen und Anregungen zu Planungs- und Rechenscha
 
 <sup>2</sup> Der Aufgaben- und Finanzplan zeigt pro Aufgabenbereich die erwartete Entwicklung der Finanzen und Leistungen im Voranschlagsjahr und in drei weiteren Planjahren auf.
 
-<sup>3</sup> Der Aufgaben- und Finanzplan enthält insbesondere a. die Analyse der Ausgangslage, b. die Veränderungen gegenüber dem Aufgaben- und Finanzplan des Vorjahres, c. die Planung der Aufgaben und Finanzen mit einem Bericht zu den Hauptaufgaben und den politischen Leistungsaufträgen in den Aufgabenbereichen, d. die Planrechnungen und die konsolidierten Planrechnungen und 33
-
-e. Erläuterungen.
+<sup>3</sup> Der Aufgaben- und Finanzplan enthält insbesondere a. die Analyse der Ausgangslage, b. die Veränderungen gegenüber dem Aufgaben- und Finanzplan des Vorjahres, c. die Planung der Aufgaben und Finanzen mit einem Bericht zu den Hauptaufgaben und den politischen Leistungsaufträgen in den Aufgabenbereichen, d. die Planrechnungen und die konsolidierten Planrechnungen und e. Erläuterungen.
 
 <sup>4</sup> Der Regierungsrat orientiert den Kantonsrat im Jahresbericht über die Einhaltung des Aufgaben- und Finanzplans.
 
@@ -996,7 +1019,7 @@ e. Erläuterungen.
 
 <sup>1</sup> Zu einzelnen Teilen von Planungsberichten können die Ratsmitglieder die Absicht des Regierungsrates bekräftigen oder ein abweichendes Vorgehen empfehlen.
 
-<sup>2</sup> Über Postulate und Bemerkungen zu einzelnen Teilen von Planungsberichten beschliesst der Kantonsrat in der Regel vor der Stellungnahme gemäss Absatz 3.
+<sup>2</sup> Über Postulate und Bemerkungen zu einzelnen Teilen von Planungsberichten beschliesst der Kantonsrat in der Regel vor der Stellungnahme gemäss Absatz 3. 34
 
 <sup>3</sup> Von den Planungsberichten nimmt der Kantonsrat in zustimmendem Sinn, in ablehnendem Sinn oder ohne Stellungnahme Kenntnis. Vorbehalten bleiben Bestimmungen, die eine andere Behandlung vorsehen.[^art_79-2]
 
@@ -1010,24 +1033,18 @@ e. Erläuterungen.
 
 <sup>1</sup> Die vom Kantonsrat beschlossenen Bemerkungen werden dem Legislaturprogramm und dem Aufgaben- und Finanzplan als Anhang beigefügt.
 
-<sup>2</sup> Der Regierungsrat informiert den Kantonsrat mit dem nächsten Aufgaben- und Finanzplan über die Behandlung der Bemerkungen. 34
+<sup>2</sup> Der Regierungsrat informiert den Kantonsrat mit dem nächsten Aufgaben- und Finanzplan über die Behandlung der Bemerkungen.
 
 [^art_79a-1]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
 
-#### § 80[^art_80-1] Rechenschaftsberichte[^art_80-2] <a id="art-80"></a>
+#### § 80[^art_80-1] Rechenschaftsberichte <a id="art-80"></a>
 
-<sup>1</sup> Der Regierungsrat unterbreitet dem Kantonsrat den Jahresbericht gemäss § 18 des Gesetzes über die Steuerung der Finanzen und Leistungen[^art_80-3] mit der Jahresrechnung. Er übernimmt darin die vom Obergericht, vom Verwaltungsgericht und von der Finanzkontrolle zuhanden des Kantonsrates erstellten Berichte.[^art_80-4]
+<sup>1</sup> Der Regierungsrat unterbreitet dem Kantonsrat den Jahresbericht gemäss § 18 des Gesetzes über die Steuerung der Finanzen und Leistungen[^art_80-2] mit der Jahresrechnung. Er übernimmt darin die vom Kantonsgericht und von der Finanzkontrolle zuhanden des Kantonsrates erstellten Berichte.
 
-<sup>2</sup> …[^art_80-5]
+<sup>2</sup> Der Kantonsrat kann sich vom Regierungsrat und vom Kantonsgericht besondere Rechenschaftsberichte über bestimmte Gegenstände ihrer Geschäftsführung vorlegen lassen.
 
-<sup>3</sup> Der Kantonsrat kann sich von diesen Behörden besondere Rechenschaftsberichte über bestimmte Gegenstände ihrer Geschäftsführung vorlegen lassen.[^art_80-6]
-
-[^art_80-1]: Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 85).
-[^art_80-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Sachüberschrift neu gefasst und der Absatz 3 eingefügt. 
-[^art_80-3]: SRL Nr. 600 (G 2010 252)
-[^art_80-4]: Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
-[^art_80-5]: Aufgehoben durch Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
-[^art_80-6]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Sachüberschrift neu gefasst und der Absatz 3 eingefügt. 
+[^art_80-1]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
+[^art_80-2]: SRL Nr. 600
 
 #### § 80a[^art_80a-1] Stellungnahme zu Rechenschaftsberichten <a id="art-80a"></a>
 
@@ -1035,19 +1052,19 @@ e. Erläuterungen.
 
 <sup>2</sup> Zu Rechenschaftsberichten nimmt der Kantonsrat Stellung, indem er sie genehmigt, sie nur teilweise genehmigt oder nicht genehmigt.
 
-<sup>3</sup> Von besonderen Rechenschaftsberichten kann der Kantonsrat überdies ohne Stellungnahme Kenntnis nehmen.
+<sup>3</sup> Von besonderen Rechenschaftsberichten kann der Kantonsrat überdies ohne Stellungnahme Kenntnis nehmen. 35
 
 [^art_80a-1]: Eingefügt durch Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 85).
 
-### 4. Voranschlag[^4_voranschlag137-1]
+### 4. Voranschlag[^4_voranschlag140-1]
 
-[^4_voranschlag137-1]: Eingefügt durch Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
+[^4_voranschlag140-1]: Eingefügt durch Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
 
 #### § 80b[^art_80b-1] Beschluss des Kantonsrates <a id="art-80b"></a>
 
 <sup>1</sup> Der Kantonsrat beschliesst mit dem Voranschlag die Leistungen des Kantons und deren Finanzierung für ein Kalenderjahr.
 
-<sup>2</sup> Die weiteren Angaben zum Voranschlagsjahr dienen lediglich der Information. 35
+<sup>2</sup> Die weiteren Angaben zum Voranschlagsjahr dienen lediglich der Information.
 
 <sup>3</sup> Der Kantonsrat kann mit Motionen oder Postulaten Änderungen des Umfangs und der Qualität der Leistungen sowie der Gliederung der Aufgabenbereiche verlangen. Vorstösse, die auf den Voranschlag des nächsten Jahres Einfluss haben sollen und keine Verfassungs- oder Gesetzesänderungen bedingen, sind bis spätestens Ende Februar des dem Voranschlag vorangehenden Jahres einzureichen.
 
@@ -1072,7 +1089,7 @@ e. Erläuterungen.
 
 #### § 81[^art_81-1] <a id="art-81"></a>
 
-Form der Genehmigung Über die Genehmigung von Verträgen nach den §§ 23 Unterabsatz c und 24 Unterabsatz c der Kantonsverfassung beschliesst der Kantonsrat durch Dekret.
+Form der Genehmigung Über die Genehmigung von Verträgen nach den §§ 23 Unterabsatz c und 24 Unterabsatz c der Kantonsverfassung beschliesst der Kantonsrat durch Dekret. 36
 
 [^art_81-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
@@ -1080,7 +1097,7 @@ Form der Genehmigung Über die Genehmigung von Verträgen nach den §§ 23 Unter
 
 <sup>1</sup> Erlasse, die der Genehmigung des Kantonsrates bedürfen, können erst mit der Genehmigung in Kraft treten.
 
-<sup>2</sup> Wenn der genehmigungsbedürftige Erlass übergeordnetem Recht widerspricht oder offensichtlich unzweckmässig ist, verweigert der Kantonsrat die Genehmigung, oder er erteilt sie nur unter dem Vorbehalt, dass die Mängel beseitigt werden. 36
+<sup>2</sup> Wenn der genehmigungsbedürftige Erlass übergeordnetem Recht widerspricht oder offensichtlich unzweckmässig ist, verweigert der Kantonsrat die Genehmigung, oder er erteilt sie nur unter dem Vorbehalt, dass die Mängel beseitigt werden.
 
 <sup>3</sup> Wenn Mängel nach Absatz 2 nur einzelne Teile betreffen und der Erlass auch ohne diese Teile sich zweckmässig vollziehen lässt, genehmigt der Kantonsrat den Erlass mit Ausnahme der mangelhaften Teile.
 
@@ -1094,21 +1111,21 @@ Frist zur Durchführung der Volksabstimmung Die Volksabstimmung ist beim obligat
 
 [^art_82a-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurden der Zwischentitel sowie § 82a eingefügt. Die bisherigen §§ 82a–j wurden zu den §§ 82 b–k. 
 
-### 7. Verfassungs- und Gesetzesinitiativen[^7_verfassungs_und_gesetzesinitiativen145-1]
+### 7. Verfassungs- und Gesetzesinitiativen[^7_verfassungs_und_gesetzesinitiativen148-1]
 
-[^7_verfassungs_und_gesetzesinitiativen145-1]: Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 
+[^7_verfassungs_und_gesetzesinitiativen148-1]: Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 
 
 #### § 82b[^art_82b-1] Aufgabe des Regierungsrates <a id="art-82b"></a>
 
 <sup>1</sup> Innert einem Jahr, seit das Zustandekommen einer Verfassungsinitiative (Teilrevision der Staatsverfassung) oder einer Gesetzesinitiative veröffentlicht wurde (§ 135 des Stimmrechtsgesetzes), unterbreitet der Regierungsrat dem Kantonsrat Botschaft und Entwurf für dessen Stellungnahme.
 
-<sup>2</sup> Beantragt der Regierungsrat die Ablehnung einer Initiative, kann er dem Kantonsrat einen Gegenentwurf unterbreiten.
+<sup>2</sup> Beantragt der Regierungsrat die Ablehnung einer Initiative, kann er dem Kantonsrat einen Gegenentwurf unterbreiten. 37
 
 [^art_82b-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurden der Zwischentitel sowie § 82a eingefügt. Die bisherigen §§ 82a–j wurden zu den §§ 82 b–k. 
 
 #### § 82c[^art_82c-1] Stellungnahme des Kantonsrates <a id="art-82c"></a>
 
-<sup>1</sup> Der Kantonsrat nimmt mit einem Kantonsratsbeschluss zur Verfassungs- oder Gesetzesinitiative wie folgt Stellung: a. Erweist sich die Initiative als rechtswidrig oder eindeutig undurchführbar (§ 145 des Stimmrechtsgesetzes), erklärt er sie ganz oder teilweise als ungültig. b. Soweit die Initiative gültig ist, kann er sie annehmen oder ablehnen. 37
+<sup>1</sup> Der Kantonsrat nimmt mit einem Kantonsratsbeschluss zur Verfassungs- oder Gesetzesinitiative wie folgt Stellung: a. Erweist sich die Initiative als rechtswidrig oder eindeutig undurchführbar (§ 145 des Stimmrechtsgesetzes), erklärt er sie ganz oder teilweise als ungültig. b. Soweit die Initiative gültig ist, kann er sie annehmen oder ablehnen.
 
 <sup>2</sup> Die formulierte Initiative kann er wie eine eigene Vorlage redaktionell bereinigen. Inhaltliche Änderungen sind nicht zulässig.
 
@@ -1137,7 +1154,7 @@ Nimmt der Kantonsrat eine formulierte Verfassungs- oder Gesetzesinitiative an, u
 
 #### § 82f[^art_82f-1] <a id="art-82f"></a>
 
-Vorgehen nach Ablehnung einer Initiative ohne Gegenentwurf Lehnt der Kantonsrat eine Verfassungs- oder Gesetzesinitiative ab und verzichtet er auf einen Gegenentwurf, wird sie der Volksabstimmung unterbreitet.
+Vorgehen nach Ablehnung einer Initiative ohne Gegenentwurf Lehnt der Kantonsrat eine Verfassungs- oder Gesetzesinitiative ab und verzichtet er auf einen Gegenentwurf, wird sie der Volksabstimmung unterbreitet. 38
 
 [^art_82f-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurden der Zwischentitel sowie § 82a eingefügt. Die bisherigen §§ 82a–j wurden zu den §§ 82 b–k. 
 
@@ -1145,7 +1162,7 @@ Vorgehen nach Ablehnung einer Initiative ohne Gegenentwurf Lehnt der Kantonsrat 
 
 <sup>1</sup> Der Gegenentwurf enthält eine von der Initiative abweichende Regelung der gleichen Materie.
 
-<sup>2</sup> Er ist als Verfassungsänderung oder Gesetz zu verabschieden, kann jedoch eine andere Rechtsform aufweisen, als es die Initiative verlangt. 38
+<sup>2</sup> Er ist als Verfassungsänderung oder Gesetz zu verabschieden, kann jedoch eine andere Rechtsform aufweisen, als es die Initiative verlangt.
 
 [^art_82g-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurden der Zwischentitel sowie § 82a eingefügt. Die bisherigen §§ 82a–j wurden zu den §§ 82 b–k. 
 
@@ -1163,9 +1180,9 @@ Verlängerung der Fristen Lassen sich die Fristen der §§ 82b–82h nicht einha
 
 [^art_82i-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
-### 8. Totalrevision der Kantonsverfassung[^8_totalrevision_der_kantonsverfassung155-1]
+### 8. Totalrevision der Kantonsverfassung[^8_totalrevision_der_kantonsverfassung158-1]
 
-[^8_totalrevision_der_kantonsverfassung155-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+[^8_totalrevision_der_kantonsverfassung158-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
 #### § 82j[^art_82j-1] <a id="art-82j"></a>
 
@@ -1175,14 +1192,14 @@ Aufgabe des Regierungsrates Der Regierungsrat unterbreitet dem Kantonsrat nach d
 
 #### § 82k[^art_82k-1] Stellungnahme des Kantonsrates <a id="art-82k"></a>
 
-Der Kantonsrat nimmt mit einem Kantonsratsbeschluss zur Volksinitiative auf Einleitung der Totalrevision der Kantonsverfassung wie folgt Stellung:[^art_82k-2] a. Erweist sich die Initiative als rechtswidrig (§ 145 Stimmrechtsgesetz), erklärt er sie ganz oder teilweise als ungültig. b. Soweit die Initiative gültig ist, kann er sie annehmen oder ablehnen.
+Der Kantonsrat nimmt mit einem Kantonsratsbeschluss zur Volksinitiative auf Einleitung der Totalrevision der Kantonsverfassung wie folgt Stellung:[^art_82k-2] a. Erweist sich die Initiative als rechtswidrig (§ 145 Stimmrechtsgesetz), erklärt er sie ganz oder teilweise als ungültig. b. Soweit die Initiative gültig ist, kann er sie annehmen oder ablehnen. 39
 
 [^art_82k-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurden der Zwischentitel sowie § 82a eingefügt. Die bisherigen §§ 82a–j wurden zu den §§ 82 b–k. 
 [^art_82k-2]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
 #### § 82l[^art_82l-1] <a id="art-82l"></a>
 
-Frist zur Durchführung der Volksabstimmung Die Einleitung der Totalrevision ist dem Volk innert sechs Monaten seit dem Beschluss des Kantonsrates oder seiner Stellungnahme zur Volksinitiative zur Abstimmung zu unterbreiten. 39
+Frist zur Durchführung der Volksabstimmung Die Einleitung der Totalrevision ist dem Volk innert sechs Monaten seit dem Beschluss des Kantonsrates oder seiner Stellungnahme zur Volksinitiative zur Abstimmung zu unterbreiten.
 
 [^art_82l-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
@@ -1204,13 +1221,13 @@ Der Regierungsrat kann Volksabstimmungen über Grundsatzfragen mit oder ohne Var
 
 <sup>1</sup> Der vom Kantonsrat angenommene Entwurf der neuen Verfassung wird dem Volk unterbreitet. Er kann als Ganzes oder in Teilen, mit oder ohne Varianten zu einzelnen Bestimmungen, zur Abstimmung vorgelegt werden.
 
-<sup>2</sup> Lehnt das Volk den Entwurf der neuen Verfassung oder Entwürfe von Teilen ab, legt der Regierungsrat dem Kantonsrat einen abgeänderten Verfassungsentwurf zur Beratung vor. Der vom Kantonsrat angenommene Entwurf wird dem Volk unterbreitet. Wird dieser Entwurf, der als Ganzes, mit oder ohne Varianten zu einzelnen Bestimmungen, zur Abstimmung vorzulegen ist, vom Volk erneut abgelehnt, ist die Totalrevision der Verfassung gescheitert.
+<sup>2</sup> Lehnt das Volk den Entwurf der neuen Verfassung oder Entwürfe von Teilen ab, legt der Regierungsrat dem Kantonsrat einen abgeänderten Verfassungsentwurf zur Beratung vor. Der vom Kantonsrat angenommene Entwurf wird dem Volk unterbreitet. Wird dieser Entwurf, der als Ganzes, mit oder ohne Varianten zu einzelnen Bestimmungen, zur Abstimmung vorzulegen ist, vom Volk erneut abgelehnt, ist die Totalrevision der Verfassung gescheitert. 40
 
 [^art_82o-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
-### 9. Petition[^9_petition163-1]
+### 9. Petition[^9_petition166-1]
 
-[^9_petition163-1]: Fassung gemäss Stimmrechtsgesetz, Änderung vom 29. Juni 1993, in Kraft seit dem 1. Januar 1994 (G 1993 353). 
+[^9_petition166-1]: Fassung gemäss Stimmrechtsgesetz, Änderung vom 29. Juni 1993, in Kraft seit dem 1. Januar 1994 (G 1993 353). 
 
 #### § 83 <a id="art-83"></a>
 
@@ -1220,9 +1237,7 @@ Begriff Als Petitionen werden Eingaben von Behörden und Privatpersonen behandel
 
 <sup>1</sup> An den Kantonsrat gerichtete Petitionen sind bei der Staatskanzlei einzureichen.
 
-<sup>2</sup> Eine Eingabe wird nicht als Petition behandelt: 40
-
-a. wenn der Unterzeichner offensichtlich nicht urteilsfähig ist, b. wenn sie den Anstand verletzt oder Beleidigungen enthält, c. wenn sie keine bestimmten Begehren oder Beanstandungen enthält, d. wenn der Kantonsrat beschlossen hat, in einer Angelegenheit auf weitere Petitionen nicht mehr einzutreten und die neue Petition wieder den gleichen Gegenstand betrifft, ohne neue wesentliche Gesichtspunkte zu enthalten.
+<sup>2</sup> Eine Eingabe wird nicht als Petition behandelt: a. wenn der Unterzeichner offensichtlich nicht urteilsfähig ist, b. wenn sie den Anstand verletzt oder Beleidigungen enthält, c. wenn sie keine bestimmten Begehren oder Beanstandungen enthält, d. wenn der Kantonsrat beschlossen hat, in einer Angelegenheit auf weitere Petitionen nicht mehr einzutreten und die neue Petition wieder den gleichen Gegenstand betrifft, ohne neue wesentliche Gesichtspunkte zu enthalten.
 
 <sup>3</sup> Die Behandlung der Petitionen ordnet der Kantonsrat in seiner Geschäftsordnung.
 
@@ -1240,7 +1255,7 @@ a. wenn der Unterzeichner offensichtlich nicht urteilsfähig ist, b. wenn sie de
 
 <sup>1</sup> Der Präsident des Kantonsrates, die Fraktions- und die Kommissionspräsidenten beziehen neben dem Sitzungsgeld und der Reisespesenvergütung eine Zulage.[^art_86-1]
 
-<sup>2</sup> Ratsmitgliedern, welche besondere Aufgaben erfüllen (wie Untersuchungen, Prüfung umfangreicher Akten oder Ausarbeiten von Berichten), kann das Büro eine Sonderentschädigung festsetzen.
+<sup>2</sup> Ratsmitgliedern, welche besondere Aufgaben erfüllen (wie Untersuchungen, Prüfung umfangreicher Akten oder Ausarbeiten von Berichten), kann das Büro eine Sonderentschädigung festsetzen. 41
 
 [^art_86-1]: Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 250).
 
@@ -1252,7 +1267,7 @@ Fraktionsentschädigungen Die Fraktionen erhalten an ihre administrativen Aufwen
 
 ### § 87 <a id="art-87"></a>
 
-Ergänzende Vorschriften Der Kantonsrat ordnet durch Kantonsratsbeschluss den Betrag, die nähern Voraussetzungen und die Auszahlung der Entschädigungen. 41
+Ergänzende Vorschriften Der Kantonsrat ordnet durch Kantonsratsbeschluss den Betrag, die nähern Voraussetzungen und die Auszahlung der Entschädigungen.
 
 ### § 88[^art_88-1] <a id="art-88"></a>
 
@@ -1260,9 +1275,9 @@ Streitige Entschädigungsansprüche Bei streitigen Entschädigungsansprüchen is
 
 [^art_88-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
-## VI. Geschäftsordnung[^vi_geschäftsordnung168-1]
+## VI. Geschäftsordnung[^vi_geschäftsordnung171-1]
 
-[^vi_geschäftsordnung168-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurden der Zwischentitel sowie § 88a eingefügt. 
+[^vi_geschäftsordnung171-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurden der Zwischentitel sowie § 88a eingefügt. 
 
 ### § 88a[^art_88a-1] <a id="art-88a"></a>
 
@@ -1276,14 +1291,12 @@ Der Kantonsrat regelt das Nähere zum Beratungsverfahren und zu den anderen rats
 
 <sup>1</sup> Das Gesetz  über die Entschädigung der Mitglieder des Grossen Rates vom 30. Januar 1962[^art_89-1] wird aufgehoben.
 
-<sup>2</sup> Gemäss Anhang[^art_89-2], der Bestandteil dieses Gesetzes bildet, werden geltende Gesetze geändert.
+<sup>2</sup> Gemäss Anhang[^art_89-2], der Bestandteil dieses Gesetzes bildet, werden geltende Gesetze geändert. 42
 
 [^art_89-1]: G XVI 217
 [^art_89-2]: Die Gesetzesänderungen, die der Grosse Rat am 28. Juni 1976 zusammen mit dem Grossratsgesetz beschlossen hat, bilden gemäss § 89 Absatz 2 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. September 1976 in der Gesetzessammlung veröffentlicht wurde (G 1976 135). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet. 
 
 ### §§ 90–92[^art_90-1] <a id="art-90"></a> <a id="art-91"></a> <a id="art-92"></a>
-
-42
 
 [^art_90-1]: Aufgehoben durch Finanzhaushaltgesetz vom 13. September 1977, in Kraft seit dem 1. Januar 1978 (SRL Nr. 600). 
 
