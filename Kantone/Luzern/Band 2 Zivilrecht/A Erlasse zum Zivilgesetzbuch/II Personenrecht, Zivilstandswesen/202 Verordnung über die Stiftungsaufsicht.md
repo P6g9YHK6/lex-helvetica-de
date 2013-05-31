@@ -3,7 +3,7 @@ canton: "LU"
 nr: "202"
 title: "Verordnung über die Stiftungsaufsicht"
 link: "https://srl.lu.ch/app/de/texts_of_law/202"
-version_date: "2006-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2006-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 202 Verordnung über die Stiftungsaufsicht 
 
-## vom 25. September 2001* (Stand 1. Januar 2006)
+## vom 25. September 2001* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 98 Absatz 2b des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_januar_200-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf § 98 Absatz 2b des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^vom_25_september_2001_stand_1_juni_2013-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_25_september_2001_stand_1_januar_200-1]: SRL Nr. 200
+[^vom_25_september_2001_stand_1_juni_2013-1]: SRL Nr. 200
 
 ## I. Geltungsbereich
 
@@ -41,13 +41,13 @@ beschliesst:
 
 <sup>2</sup> Das Handelsregisteramt leitet einen Satz der Stiftungsunterlagen an die von ihm als zuständig erachtete Aufsichtsbehörde weiter. Die Behörde bestätigt die Aufsichtsübernahme schriftlich.
 
-<sup>3</sup> Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt das Handelsregisteramt Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt die als zuständig erachtete Aufsichtsbehörde die Aufsichtsübernahme ab, unterbreitet das Handelsregisteramt die Angelegenheit dem Obergericht zum Entscheid.<sup>4</sup>
+<sup>3</sup> Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt das Handelsregisteramt Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt die als zuständig erachtete Aufsichtsbehörde die Aufsichtsübernahme ab, unterbreitet das Handelsregisteramt die Angelegenheit dem Kantonsgericht<sup>4</sup> zum Entscheid.<sup>5</sup>
 
 ### § 3 <a id="art-3"></a>
 
 Aufgaben der Aufsichtsbehörde
 
-<sup>1</sup> Die Aufsichtsbehörde prüft a. die Organisation (Art. 83 ZGB<sup>5</sup>), b. die Vermögensverwendung (Art. 84 Abs. 2 und 84a ZGB), c. die Anlage des Stiftungsvermögens nach den Grundsätzen einer soliden Kapitalanlage, namentlich der Sicherheit, der Rendite, des Risikoausgleichs und der Liquidität, d. die Übereinstimmung der vom Stiftungsrat erlassenen Statuten und Reglemente mit der Stiftungsurkunde, e. die Gesuche von Stiftungen um Befreiung von der Pflicht, eine Revisionsstelle zu bezeichnen (Art. 83a Abs. 4 ZGB).<sup>6</sup>
+<sup>1</sup> Die Aufsichtsbehörde prüft a. die Organisation (Art. 83 ZGB<sup>6</sup>), b. die Vermögensverwendung (Art. 84 Abs. 2 und 84a ZGB), c. die Anlage des Stiftungsvermögens nach den Grundsätzen einer soliden Kapitalanlage, namentlich der Sicherheit, der Rendite, des Risikoausgleichs und der Liquidität, d. die Übereinstimmung der vom Stiftungsrat erlassenen Statuten und Reglemente mit der Stiftungsurkunde, e. die Gesuche von Stiftungen um Befreiung von der Pflicht, eine Revisionsstelle zu bezeichnen (Art. 83a Abs. 4 ZGB).<sup>7</sup>
 
 <sup>2</sup> Sie beschliesst Urkundenänderungen von untergeordneter Bedeutung wie insbesondere die Änderung der Mitgliederzahl von Organen, der Vertretung der Stiftung nach aussen, des Namens und des Sitzes. Ausgenommen sind Änderungen nach § 9.
 
@@ -57,15 +57,17 @@ Aufgaben der Aufsichtsbehörde
 
 Aufsichtsmittel
 
-<sup>1</sup> Zur Erfüllung ihrer Aufgaben trifft die Aufsichtsbehörde die erforderlichen Massnahmen. Insbesondere kann sie a. Weisungen erteilen, b. Expertisen anordnen, c. Geschäftsführung und Rechnungswesen am Sitz der Stiftung kontrollieren, d. Entscheide der Stiftungsorgane aufheben oder ändern, e. Stiftungsorgane ermahnen, verwarnen oder abberufen, f. eine kommissarische Verwaltung einsetzen, g. die Anordnung einer Verwaltungsbeistandschaft (Art. 393 Ziff. 4 ZGB) beantragen, h. Vollstreckungsmassnahmen nach § 211 ff. des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972<sup>7</sup> verfügen.
+<sup>1</sup> Zur Erfüllung ihrer Aufgaben trifft die Aufsichtsbehörde die erforderlichen Massnahmen. Insbesondere kann sie a. Weisungen erteilen, b. Expertisen anordnen, c. Geschäftsführung und Rechnungswesen am Sitz der Stiftung kontrollieren, d. Entscheide der Stiftungsorgane aufheben oder ändern, e. Stiftungsorgane ermahnen, verwarnen oder abberufen, f. eine kommissarische Verwaltung einsetzen, g. die Anordnung einer Verwaltungsbeistandschaft (Art. 393 Ziff. 4 ZGB) beantragen, h. Vollstreckungsmassnahmen nach § 211 ff. des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972<sup>8</sup> verfügen.
 
-<sup>4</sup> <sup>Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).</sup>
+<sup>4</sup> <sup>Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Be-</sup> zeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 
-<sup>5</sup> <sup>SR 210</sup><sup>. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
+<sup>5</sup> <sup>Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).</sup>
 
-<sup>6</sup> <sup>Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).</sup>
+<sup>6</sup> <sup>SR 210</sup><sup>. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
 
-<sup>7</sup> <sup>SRL Nr. 40</sup>
+<sup>7</sup> <sup>Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).</sup>
+
+<sup>8</sup> <sup>SRL Nr. 40</sup>
 
 <sup>2</sup> Die Aufsichtsbehörde kann von sich aus oder auf Anzeige Dritter jederzeit vom Stiftungsrat Auskunft und die Herausgabe sachdienlicher Unterlagen verlangen.
 
