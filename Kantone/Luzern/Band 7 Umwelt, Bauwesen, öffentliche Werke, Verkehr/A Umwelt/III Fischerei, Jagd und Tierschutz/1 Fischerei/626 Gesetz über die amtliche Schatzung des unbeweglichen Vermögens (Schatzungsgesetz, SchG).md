@@ -4,7 +4,7 @@ nr: "626"
 title: "Gesetz über die amtliche Schatzung des unbeweglichen Vermögens"
 short: "Schatzungsgesetz, SchG"
 link: "https://www.lexfind.ch/fe/de/tol/9787"
-version_date: "2008-06-03"
+version_date: "2013-06-01"
 type: "Gesetz"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -12,26 +12,27 @@ source_format: "pdf"
 
 # Nr. 626 Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) 
 
-## vom 27. Juni 1961* (Stand 3. Juni 2008)
+## vom 27. Juni 1961* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Vorschlag des Regierungsrates[^vom_27_juni_1961_stand_3_juni_2008-1]  und den Bericht einer Kommission,
+auf den Vorschlag des Regierungsrates[^vom_27_juni_1961_stand_1_juni_2013-1] und den Bericht einer Kommission,
 
 beschliesst:
 
-[^vom_27_juni_1961_stand_3_juni_2008-1]: GR 1960 202
+[^vom_27_juni_1961_stand_1_juni_2013-1]: GR 1960 202
 
 ## I. Allgemeine Bestimmungen
 
 ### § 1 <a id="art-1"></a>
 
-Sachlicher Geltungsbereich[^art_1-1] Nach diesem Gesetz werden ermittelt:[^art_1-2] 1. der Katasterwert als Grundlage für den Steuerwert des unbeweglichen Vermögens (§§ 3–25);[^art_1-3] 2. die nach dem Bundesgesetz über das bäuerliche Bodenrecht (BGBB) [^art_1-4] zu ermittelnden Grundstückwerte und Anrechnungswerte des Betriebsinventars;[^art_1-5] 3. die folgenden im Schweizerischen Zivilgesetzbuch[^art_1-6]  vorgesehenen Werte: 2
+Sachlicher Geltungsbereich[^art_1-1] Nach diesem Gesetz werden ermittelt:[^art_1-2] 1. der Katasterwert als Grundlage für den Steuerwert des unbeweglichen Vermögens (§§ 3–25);[^art_1-3] 2. die nach dem Bundesgesetz über das bäuerliche Bodenrecht (BGBB)[^art_1-4] zu ermittelnden Grundstückwerte und Anrechnungswerte des Betriebsinventars;[^art_1-5] 2
 
-- a. der für die Erbteilung massgebende Anrechnungswert der Grundstücke (Art. 617 und 618 ZGB);
+3\. die folgenden im Schweizerischen Zivilgesetzbuch[^art_1-6] vorgesehenen Werte: a. der für die Erbteilung massgebende Anrechnungswert der Grundstücke (Art. 617 und 618 ZGB);
+
 - b. die Belastungsgrenze für die Errichtung von Gülten (Art. 848 ZGB);[^art_1-7]
-- c. der durchschnittliche Jahresertrag eines landwirtschaftlichen Gewerbes oder Grundstücks bei Bildung einer Ertragsgemeinderschaft (Art. 347 ZGB)[^art_1-8] ;
-- d. die Belastungsgrenze für die Errichtung von Gülten (Art. 848 ZGB)[^art_1-9] ;
+- c. der durchschnittliche Jahresertrag eines landwirtschaftlichen Gewerbes oder Grundstücks bei Bildung einer Ertragsgemeinderschaft (Art. 347 ZGB)[^art_1-8];
+- d. die Belastungsgrenze für die Errichtung von Gülten (Art. 848 ZGB)[^art_1-9];
 
 <sup>4.</sup> der Verkehrswert des unbeweglichen Vermögens, sofern er von einer kantonalen oder kommunalen Behörde verlangt wird. Ausgeschlossen sind Fälle, in denen ein Enteignungsverfahren eingeleitet werden kann.[^art_1-10]
 
@@ -94,9 +95,9 @@ Begriff Der Wert des unbeweglichen Vermögens wird durch eine amtliche Schatzung
 
 <sup>1</sup> Die Katasterschatzung wird unter Vorbehalt von Absatz 2 von Amtes wegen durchgeführt.
 
-<sup>2</sup> Nur auf Antrag des Eigentümers oder einer Behörde werden geschätzt: a. unproduktiver Boden; b. Liegenschaften des Bundes, des Kantons und der Gemeinden, die unmittelbar öffentlichen Zwecken dienen, wie Verwaltungsgebäude, Schulhäuser, öffentliche Strassen, Wege und Plätze, Brücken; c. Liegenschaften und Bauten, die ausschliesslich kirchlichen Zwecken dienen, wie Kirchen, Kapellen, Klostergebäude; d. Friedhöfe; e. dem Bahnbetrieb dienende Anlagen der Schweizerischen Bundesbahnen; 4
+<sup>2</sup> Nur auf Antrag des Eigentümers oder einer Behörde werden geschätzt: a. unproduktiver Boden; b. Liegenschaften des Bundes, des Kantons und der Gemeinden, die unmittelbar öffentlichen Zwecken dienen, wie Verwaltungsgebäude, Schulhäuser, öffentliche Strassen, Wege und Plätze, Brücken; c. Liegenschaften und Bauten, die ausschliesslich kirchlichen Zwecken dienen, wie Kirchen, Kapellen, Klostergebäude; 4
 
-f. militärische Anlagen.
+d. Friedhöfe; e. dem Bahnbetrieb dienende Anlagen der Schweizerischen Bundesbahnen; f. militärische Anlagen.
 
 #### § 8 Neuschatzung <a id="art-8"></a>
 
@@ -125,13 +126,11 @@ f. militärische Anlagen.
 
 <sup>1</sup> Erweist sich ein Katasterwert wegen Nichtbeachtung wesentlicher Tatsachen oder infolge unrichtiger Rechtsanwendung in erheblichem Mass als unrichtig, so ist er neu festzusetzen.
 
-<sup>2</sup> Der neue Katasterwert wird in Kraft gesetzt auf den Zeitpunkt der Eröffnung des Verfahrens.
+<sup>2</sup> Der neue Katasterwert wird in Kraft gesetzt auf den Zeitpunkt der Eröffnung des Verfahrens. 5
 
 #### § 11 Allgemeine Anpassung der Katasterwerte <a id="art-11"></a>
 
-<sup>1</sup> Wenn der Wert des unbeweglichen Vermögens sich allgemein wesentlich verändert, können die Katasterwerte ohne Neuschatzung den neuen Verhältnissen angepasst wer- 5
-
-den, wobei darauf Rücksicht zu nehmen ist, wie weit die einzelnen Katasterwerte den neuen Verhältnissen schon entsprechen.
+<sup>1</sup> Wenn der Wert des unbeweglichen Vermögens sich allgemein wesentlich verändert, können die Katasterwerte ohne Neuschatzung den neuen Verhältnissen angepasst werden, wobei darauf Rücksicht zu nehmen ist, wie weit die einzelnen Katasterwerte den neuen Verhältnissen schon entsprechen.
 
 <sup>2</sup> Die allgemeine Anpassung der Katasterwerte erfolgt gestützt auf ein Dekret, das dem fakultativen Referendum unterliegt.
 
@@ -272,11 +271,9 @@ Anwendbares Recht Auf die bundesrechtlichen Schatzungen (§ 1 Ziff. 2 und 3) fin
 
 #### § 30 Schatzungsbehörden[^art_30-1] <a id="art-30"></a>
 
-<sup>1</sup> Der Regierungsrat teilt den Kanton in Schatzungskreise ein.
+<sup>1</sup> Der Regierungsrat teilt den Kanton in Schatzungskreise ein. 9
 
-<sup>2</sup> Die Schatzungen werden unter Vorbehalt von Absatz 3 durch Kommissionen oder Einzelschätzer vorgenommen, die vom Regierungsrat für die Amtsdauer der administrati- 9
-
-ven Behörden gewählt werden. Die Gemeinde wählt Sachverständige, die bei den Schatzungen mitwirken; wählbar sind auch Mitglieder des Gemeinderates.[^art_30-2]
+<sup>2</sup> Die Schatzungen werden unter Vorbehalt von Absatz 3 durch Kommissionen oder Einzelschätzer vorgenommen, die vom Regierungsrat für die Amtsdauer der administrativen Behörden gewählt werden. Die Gemeinde wählt Sachverständige, die bei den Schatzungen mitwirken; wählbar sind auch Mitglieder des Gemeinderates.[^art_30-2]
 
 <sup>3</sup> Der Regierungsrat kann durch Verordnung auch der Abteilung Immobilienbewertung der Dienststelle Steuern und der Gebäudeversicherung Schatzungsaufgaben übertragen.[^art_30-3]
 
@@ -306,15 +303,13 @@ ven Behörden gewählt werden. Die Gemeinde wählt Sachverständige, die bei den
 
 <sup>1</sup> Parteien sind bei der Katasterschatzung der Eigentümer, der Nutzniesser und, soweit sie Einsprache oder Beschwerde erheben, die Gemeinde und die Dienststelle Steuern.[^art_33-1]
 
-<sup>2</sup> Bei den bundesrechtlichen Schatzungen bestimmt sich die Parteistellung nach dem Bundesrecht.
+<sup>2</sup> Bei den bundesrechtlichen Schatzungen bestimmt sich die Parteistellung nach dem Bundesrecht. 10
 
 [^art_33-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 #### § 34 Auskunftspflicht <a id="art-34"></a>
 
-<sup>1</sup> Die Amtsstellen des Kantons und der Gemeinden haben den am Schatzungsverfahren beteiligten Behörden und Amtsstellen auf ihr Verlangen Einsicht in sachdienliche Unter- 10
-
-lagen zu gewähren. Sie können vom Regierungsrat verhalten werden, bestimmte von ihm bezeichnete Tatsachen von sich aus kostenlos zu melden.[^art_34-1]
+<sup>1</sup> Die Amtsstellen des Kantons und der Gemeinden haben den am Schatzungsverfahren beteiligten Behörden und Amtsstellen auf ihr Verlangen Einsicht in sachdienliche Unterlagen zu gewähren. Sie können vom Regierungsrat verhalten werden, bestimmte von ihm bezeichnete Tatsachen von sich aus kostenlos zu melden.[^art_34-1]
 
 <sup>2</sup> Die Parteien haben den beteiligten Schatzungsbehörden und Amtsstellen die gewünschten sachdienlichen Auskünfte zu erteilen. Sie haben auf Verlangen ihre Angaben glaubhaft zu machen und den Augenscheinsverhandlungen beizuwohnen.
 
@@ -344,13 +339,11 @@ Mitwirkung der Gebäudeversicherung Die Gebäudeversicherung stellt der Abteilun
 
 #### § 38 Eröffnung des Schatzungsverfahrens <a id="art-38"></a>
 
-<sup>1</sup> Die Katasterschatzung erfolgt von Amtes wegen oder auf Antrag, die übrigen Schatzungen werden auf Antrag vorgenommen.[^art_38-1]
+<sup>1</sup> Die Katasterschatzung erfolgt von Amtes wegen oder auf Antrag, die übrigen Schatzungen werden auf Antrag vorgenommen.[^art_38-1] 11
 
 <sup>2</sup> Das Begehren um Vornahme einer Schatzung ist schriftlich bei der Abteilung Immobilienbewertung der Dienststelle Steuern einzureichen. Vorbehalten bleibt § 36 Absatz 1.
 
-<sup>3</sup> Sind die Voraussetzungen für die Vornahme einer Schatzung erfüllt, so beauftragt die Abteilung Immobilienbewertung der Dienststelle Steuern die zuständige Behörde mit 11
-
-der Schatzung oder führt diese nach § 30 Absatz 3 selber durch. Die Parteien erhalten ein Doppel des Schatzungsauftrages.
+<sup>3</sup> Sind die Voraussetzungen für die Vornahme einer Schatzung erfüllt, so beauftragt die Abteilung Immobilienbewertung der Dienststelle Steuern die zuständige Behörde mit der Schatzung oder führt diese nach § 30 Absatz 3 selber durch. Die Parteien erhalten ein Doppel des Schatzungsauftrages.
 
 [^art_38-1]: Fassung gemäss Landwirtschaftsgesetz vom 12. September 1995, in Kraft seit dem1. Januar 1996 (G 1995 421). 
 
@@ -368,11 +361,12 @@ der Schatzung oder führt diese nach § 30 Absatz 3 selber durch. Die Parteien e
 
 #### § 42[^art_42-1] Rechtsmittel <a id="art-42"></a>
 
-<sup>1</sup> Gegen den Entscheid der Schatzungsbehörde ist die Einsprache und gegen den Einspracheentscheid die Beschwerde an das Verwaltungsgericht zulässig. Ausgenommen sind die Fälle des § 1 Ziffer 4.
+<sup>1</sup> Gegen den Entscheid der Schatzungsbehörde ist die Einsprache und gegen den Einspracheentscheid die Beschwerde an das Kantonsgericht[^art_42-2] zulässig. Ausgenommen sind die Fälle des § 1 Ziffer 4.
 
-<sup>2</sup> In Beschwerdefällen steht dem Verwaltungsgericht auch die Ermessenskontrolle zu.
+<sup>2</sup> In Beschwerdefällen steht dem Kantonsgericht auch die Ermessenskontrolle zu.
 
 [^art_42-1]: Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+[^art_42-2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 42 und 51 die Bezeichnungen «Verwaltungsgericht» und «Obergericht» durch «Kantonsgericht» ersetzt. 
 
 #### § 43[^art_43-1] <a id="art-43"></a>
 
@@ -384,11 +378,11 @@ der Schatzung oder führt diese nach § 30 Absatz 3 selber durch. Die Parteien e
 
 #### § 45 Grundlage für die Pfandhaftverteilung[^art_45-1] <a id="art-45"></a>
 
-<sup>1</sup> Die Gemeinde ist zuständig für die Aufteilung des Katasterwertes zuhanden des Grundbuchamtes bei Teilverkauf oder Zerstückelung eines Grundstücks gemäss Artikel 833 Absatz 1 ZGB [^art_45-2].[^art_45-3]
+<sup>1</sup> Die Gemeinde ist zuständig für die Aufteilung des Katasterwertes zuhanden des Grundbuchamtes bei Teilverkauf oder Zerstückelung eines Grundstücks gemäss Artikel 833 Absatz 1 ZGB[^art_45-2].[^art_45-3] 12
 
 <sup>2</sup> Der Eigentümer, der Nutzniesser und die Abteilung Immobilienbewertung der Dienststelle Steuern können gegen die Schatzungsverteilung Einsprache und gegen den Einspracheentscheid Verwaltungsgerichtsbeschwerde erheben.[^art_45-4]
 
-<sup>3</sup> Die Gemeinde kann die Schatzungsverteilung der Abteilung Immobilienbewertung der Dienststelle Steuern übertragen. In diesem Fall ist die Gemeinde einsprache- und beschwerdeberechtigt.[^art_45-5] 12
+<sup>3</sup> Die Gemeinde kann die Schatzungsverteilung der Abteilung Immobilienbewertung der Dienststelle Steuern übertragen. In diesem Fall ist die Gemeinde einsprache- und beschwerdeberechtigt.[^art_45-5]
 
 [^art_45-1]: Fassung gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 [^art_45-2]: SR 210
@@ -410,11 +404,11 @@ der Schatzung oder führt diese nach § 30 Absatz 3 selber durch. Die Parteien e
 
 <sup>1</sup> Die Katasterschatzung ist unter Vorbehalt der nachstehenden Ausnahmen für den Eigentümer gebührenfrei.
 
-<sup>2</sup> Der Eigentümer hat für die Katasterschatzung eine Gebühr zu entrichten: a. wenn seine Anträge im Einsprache- oder Beschwerdeverfahren[^art_47-1]  ganz oder teilweise abgewiesen werden oder wenn er die angefochtene Schatzung anerkennt; b. wenn auf sein Begehren die Schatzung in einem beschleunigten Verfahren durchgeführt wird;[^art_47-2] c. wenn gestützt auf § 7 Absatz 2 auf sein Begehren der Katasterwert festgesetzt wird[^art_47-3] .
+<sup>2</sup> Der Eigentümer hat für die Katasterschatzung eine Gebühr zu entrichten: a. wenn seine Anträge im Einsprache- oder Beschwerdeverfahren[^art_47-1] ganz oder teilweise abgewiesen werden oder wenn er die angefochtene Schatzung anerkennt; b. wenn auf sein Begehren die Schatzung in einem beschleunigten Verfahren durchgeführt wird;[^art_47-2] c. wenn gestützt auf § 7 Absatz 2 auf sein Begehren der Katasterwert festgesetzt wird[^art_47-3]. 13
 
-<sup>3</sup> Die Parteien haben für Schatzungen nach dem Zivilgesetzbuch und dem Bundesgesetz über das bäuerliche Bodenrecht [^art_47-4] (§ 1 Ziff. 2 und 3 sowie § 45) eine Gebühr zu entrichten, desgleichen die gesuchstellende Behörde für Verkehrswertschatzungen (§ 1 Ziff. 4).[^art_47-5]
+<sup>3</sup> Die Parteien haben für Schatzungen nach dem Zivilgesetzbuch und dem Bundesgesetz über das bäuerliche Bodenrecht[^art_47-4] (§ 1 Ziff. 2 und 3 sowie § 45) eine Gebühr zu entrichten, desgleichen die gesuchstellende Behörde für Verkehrswertschatzungen (§ 1 Ziff. 4).[^art_47-5]
 
-<sup>4</sup> Die Abteilung Immobilienbewertung der Dienststelle Steuern und die Gemeinden erheben für Auskünfte, Gewährung von Akteneinsicht und Auszüge eine Gebühr.[^art_47-6] 13
+<sup>4</sup> Die Abteilung Immobilienbewertung der Dienststelle Steuern und die Gemeinden erheben für Auskünfte, Gewährung von Akteneinsicht und Auszüge eine Gebühr.[^art_47-6]
 
 [^art_47-1]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde der Ausdruck «Rekursverfahren» durch «Beschwerdeverfahren» ersetzt. 
 [^art_47-2]: Gemäss Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125), wurden Absatz 2b und Absatz 3 neu gefasst sowie Absatz 2c eingefügt. 
@@ -431,7 +425,7 @@ der Schatzung oder führt diese nach § 30 Absatz 3 selber durch. Die Parteien e
 
 <sup>3</sup> Die Spruchgebühren gemäss Absatz 2b und c können im Einzelfall je nach Arbeitsaufwand um höchstens 25 Prozent erhöht oder herabgesetzt werden.
 
-<sup>4</sup> Alle Gebühren, ausgenommen die in § 47 Absatz 4 vorgesehenen Gebühren der Gemeinden, fallen in die Staatskasse.[^art_48-8]
+<sup>4</sup> Alle Gebühren, ausgenommen die in § 47 Absatz 4 vorgesehenen Gebühren der Gemeinden, fallen in die Staatskasse.[^art_48-8] 14
 
 <sup>5</sup> Näheres regelt der Regierungsrat durch Verordnung. Er ist insbesondere befugt, die Ansätze gemäss den Absätzen 1 und 2 der Geldwertveränderung anzupassen.
 
@@ -448,7 +442,7 @@ der Schatzung oder führt diese nach § 30 Absatz 3 selber durch. Die Parteien e
 
 <sup>1</sup> Von den Kosten der Katasterschatzung tragen die Gemeinden neben ihren Aufwendungen auch die Aufwendungen für die Tätigkeit ihrer Sachverständigen.[^art_49-2]
 
-<sup>2</sup> Der Staat trägt alle übrigen Kosten des Schatzungswesens. 14
+<sup>2</sup> Der Staat trägt alle übrigen Kosten des Schatzungswesens.
 
 [^art_49-1]: Fassung gemäss Änderung vom 24. Juni 1980, in Kraft seit dem 1. Januar 1981 (G 1980 123).
 [^art_49-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
@@ -461,7 +455,7 @@ der Schatzung oder führt diese nach § 30 Absatz 3 selber durch. Die Parteien e
 
 ### § 51 Abänderung des Gesetzes betreffend die Einführung des ZGB <a id="art-51"></a>
 
-<sup>1</sup> § 105 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911[^art_51-1]  wird aufgehoben.
+<sup>1</sup> § 105 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911[^art_51-1] wird aufgehoben.
 
 <sup>2</sup> § 84 dieses Gesetzes soll lauten:
 
@@ -477,23 +471,21 @@ der Schatzung oder führt diese nach § 30 Absatz 3 selber durch. Die Parteien e
 
 <sup>2</sup> Die Entscheide der Kommission können innert 30 Tagen durch Klage beim ordentlichen Richter angefochten werden. Ein Sühneversuch findet nicht statt.
 
-<sup>3</sup> Die in den Artikeln 347, 617–620 und 625 ZGB vorgesehenen Schatzungen werden nach den Vorschriften des Schatzungsgesetzes durchgeführt.
+<sup>3</sup> Die in den Artikeln 347, 617–620 und 625 ZGB vorgesehenen Schatzungen werden nach den Vorschriften des Schatzungsgesetzes durchgeführt. 15
 
 <sup>3</sup> § 85 dieses Gesetzes soll lauten: b. Organisation
 
 <sup>1</sup> Die Kommissionen für bäuerliches Erbrecht verhandeln und entscheiden in Dreierbesetzung.
 
-<sup>2</sup> Das Obergericht wählt für die Amtsdauer der gerichtlichen Behörden den Präsidenten, ein ständiges Mitglied und zwei Ersatzmänner.
+<sup>2</sup> Das Kantonsgericht wählt für die Amtsdauer der gerichtlichen Behörden den Präsidenten, ein ständiges Mitglied und zwei Ersatzmänner.
 
 <sup>3</sup> Das dritte Mitglied wird von Fall zu Fall vom Gemeinderat jener Gemeinde ernannt, in der das landwirtschaftliche Gewerbe gelegen ist.
 
-<sup>4</sup> Das Obergericht regelt das Verfahren durch Verordnung.
+<sup>4</sup> Das Kantonsgericht regelt das Verfahren durch Verordnung.
 
 [^art_51-1]: SRL Nr. 200
 
 ### § 52[^art_52-1] <a id="art-52"></a>
-
-15
 
 [^art_52-1]: Aufgehoben durch Änderung vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 
@@ -501,7 +493,7 @@ der Schatzung oder führt diese nach § 30 Absatz 3 selber durch. Die Parteien e
 
 <sup>1</sup> Die Absätze 2–5 von § 50 des Gesetzes treten auf den 1. September 1961 in Kraft, die übrigen Bestimmungen auf den 1. Januar 1962.
 
-<sup>2</sup> Das Gesetz ist zu veröffentlichen[^art_53-1] .
+<sup>2</sup> Das Gesetz ist zu veröffentlichen[^art_53-1].
 
 Luzern, 27. Juni 1961
 

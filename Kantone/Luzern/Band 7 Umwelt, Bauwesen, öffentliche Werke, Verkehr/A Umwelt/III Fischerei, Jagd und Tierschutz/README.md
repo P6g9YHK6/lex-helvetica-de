@@ -15,7 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [177](177%20Gesetz%20%C3%BCber%20die%20Korporationsgemeinden.md) | Gesetz über die Korporationsgemeinden |  | 2005-01-01 | 2008-08-01 |
+| [177](177%20Gesetz%20%C3%BCber%20die%20Korporationsgemeinden.md) | Gesetz über die Korporationsgemeinden |  | 2005-01-01 | 2013-06-01 |
 | [209](209%20Gesetz%20%C3%BCber%20die%20Betreuung%20Erwachsener%20%28BetrG%29.md) | Gesetz über die Betreuung Erwachsener | BetrG | 2002-01-01 | 2013-01-01 |
 | [746](746%20Kaminfegertarif.md) | Kaminfegertarif |  | 1996-03-01 | 2013-01-01 |
 | [372b](372b%20Verordnung%20zur%20Einf%C3%BChrung%20des%20am%2017.%20Juni%202011%20ge%C3%A4nderten%20Bundesgesetzes%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%E2%80%A6.md) | Verordnung zur Einführung des am 17. Juni 2011 geänderten Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz |  | 2012-01-01 | 2012-01-01 |
