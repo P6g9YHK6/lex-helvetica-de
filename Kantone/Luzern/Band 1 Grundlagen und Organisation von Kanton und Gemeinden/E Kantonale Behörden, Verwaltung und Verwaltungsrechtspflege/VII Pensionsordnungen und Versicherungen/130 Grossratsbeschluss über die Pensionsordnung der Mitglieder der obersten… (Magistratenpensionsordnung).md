@@ -4,7 +4,7 @@ nr: "130"
 title: "Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers"
 short: "Magistratenpensionsordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/130"
-version_date: "2008-08-01"
+version_date: "2013-06-01"
 type: "Anderes"
 adopted: "2003-03-31"
 in_force_since: "2003-07-01"
@@ -13,32 +13,34 @@ source_format: "pdf"
 
 # Nr. 130 Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers (Magistratenpensionsordnung) 
 
-## vom 31. März 2003* (Stand 1. August 2008)
+## vom 31. März 2003* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf § 14 des Behördengesetzes vom 17. November 1970[^vom_31_märz_2003_stand_1_august_2008-1] , nach Einsicht in die Botschaft des Regierungsrates vom 14. Februar 2003[^vom_31_märz_2003_stand_1_august_2008-2] ,
+gestützt auf § 14 des Behördengesetzes vom 17. November 1970[^vom_31_märz_2003_stand_1_juni_2013-1], nach Einsicht in die Botschaft des Regierungsrates vom 14. Februar 2003[^vom_31_märz_2003_stand_1_juni_2013-2],
 
 beschliesst:
 
-[^vom_31_märz_2003_stand_1_august_2008-1]: SRL Nr. 50
-[^vom_31_märz_2003_stand_1_august_2008-2]: GR 2003 403
+[^vom_31_märz_2003_stand_1_juni_2013-1]: SRL Nr. 50
+[^vom_31_märz_2003_stand_1_juni_2013-2]: GR 2003 403
 
 ## I. Allgemeines
 
 ### § 1 <a id="art-1"></a>
 
-Geltungsbereich Die Pensionsordnung gilt für die aktiven und die ehemaligen Mitglieder des Regierungsrates, des Obergerichts und des Verwaltungsgerichts sowie für den Staatsschreiber oder die Staatsschreiberin (Magistratspersonen). Sie gilt nicht für die Ersatz- und die Fachrichterinnen und -richter.
+Geltungsbereich Die Pensionsordnung gilt für die aktiven und die ehemaligen Mitglieder des Regierungsrates und des Kantonsgerichtes[^art_1-1] sowie für den Staatsschreiber oder die Staatsschreiberin (Magistratspersonen). Sie gilt nicht für die Ersatz- und die Fachrichterinnen und -richter.
+
+[^art_1-1]: Gemäss Beschluss über die Änderung von Parlamentsverordnungen im Zusammenhang mit der Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 205), wurde die Bezeichnung «Obergericht und Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 ### § 2 Versicherung bei der Luzerner Pensionskasse <a id="art-2"></a>
 
 <sup>1</sup> Die Magistratspersonen sind bei der Luzerner Pensionskasse versichert.
 
-<sup>2</sup> Der anrechenbare Jahresverdienst im Sinn von § 8 der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999[^art_2-1]  entspricht dem massgebenden Lohn nach dem Bun- 2
+<sup>2</sup> Der anrechenbare Jahresverdienst im Sinn von § 8 der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999[^art_2-1] entspricht dem massgebenden Lohn nach dem Bun- 2
 
-desgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^art_2-2] , vermindert um Lohnbestandteile, die nur gelegentlich anfallen.
+desgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^art_2-2], vermindert um Lohnbestandteile, die nur gelegentlich anfallen.
 
-<sup>3</sup> Die Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 findet Anwendung, soweit dieser Kantonsratsbeschluss[^art_2-3]  keine besonderen Bestimmungen enthält.
+<sup>3</sup> Die Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 findet Anwendung, soweit dieser Kantonsratsbeschluss[^art_2-3] keine besonderen Bestimmungen enthält.
 
 [^art_2-1]: SRL Nr. 131. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 [^art_2-2]: SR 831.10
@@ -98,7 +100,7 @@ Ende der Ansprüche auf ordentliche Sonderleistungen Die Ansprüche auf ordentli
 
 <sup>1</sup> Der Regierungsrat vollzieht diesen Kantonsratsbeschluss und erlässt die erforderlichen Verfügungen.
 
-<sup>2</sup> Das Verfahren und die Rechtspflege richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_11-1] .
+<sup>2</sup> Das Verfahren und die Rechtspflege richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_11-1].
 
 [^art_11-1]: SRL Nr. 40
 
@@ -114,7 +116,7 @@ den Betrag der unter bisherigem Recht bezogenen freizügigkeitsähnlichen Leistu
 
 <sup>2</sup> Kann eine Magistratsperson bis zum Erreichen des Rentenalters der Luzerner Pensionskasse nicht mindestens acht Amtsjahre zurücklegen, hat sie pro mögliches Amtsjahr einen anteilsmässigen Anspruch von 12,5 Prozent der Eintrittsleistung gemäss Absatz 1.
 
-<sup>3</sup> Die Zahlungen des Kantons gemäss den Absätzen 1 oder 2 entsprechen mindestens den Austrittsgeldern der Magistratspersonen per 30. Juni 2003 gemäss § 18 des Grossratsbeschlusses über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers vom 17. November 1970[^art_12-1] .
+<sup>3</sup> Die Zahlungen des Kantons gemäss den Absätzen 1 oder 2 entsprechen mindestens den Austrittsgeldern der Magistratspersonen per 30. Juni 2003 gemäss § 18 des Grossratsbeschlusses über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers vom 17. November 1970[^art_12-1].
 
 <sup>4</sup> Die Zahlungen gemäss den Absätzen 1 bis 3 erfolgen mit Valuta 30. Juni 2003 bei jedem Versicherungs- oder Freizügigkeitsfall sowie anteilsmässig beim Bezug freizügigkeitsähnlicher Leistungen. Der Kanton Luzern und die Luzerner Pensionskasse schliessen einen entsprechenden Darlehensvertrag ab. Die Beträge werden ab 1. Juli 2003 zu vier Prozent verzinst.
 
@@ -130,7 +132,7 @@ den Betrag der unter bisherigem Recht bezogenen freizügigkeitsähnlichen Leistu
 
 ### § 14 Aufhebung bisherigen Rechts <a id="art-14"></a>
 
-<sup>1</sup> Der Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers vom 17. November 1970[^art_14-1]  wird aufgehoben.
+<sup>1</sup> Der Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers vom 17. November 1970[^art_14-1] wird aufgehoben.
 
 <sup>2</sup> § 15 bleibt vorbehalten.
 
