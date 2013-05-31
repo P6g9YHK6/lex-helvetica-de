@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [168.11](168.11%20Kantonales%20Anwaltsgesetz%20%28KAG%29.md) | Kantonales Anwaltsgesetz | KAG | 2000-07-01 | 2011-01-01 |
+| [168.11](168.11%20Kantonales%20Anwaltsgesetz%20%28KAG%29.md) | Kantonales Anwaltsgesetz | KAG | 2000-07-01 | 2013-06-01 |
