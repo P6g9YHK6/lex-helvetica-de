@@ -3,7 +3,7 @@ canton: "LU"
 nr: "771a"
 title: "Reglement über die Wasserversorgung in St. Urban"
 link: "https://www.lexfind.ch/fe/de/tol/11823"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Reglement"
 in_force_since: "2012-07-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 771a Reglement über die Wasserversorgung in St. Urban 
 
-## vom 15. Juni 2012* (Stand 1. Januar 2013)
+## vom 15. Juni 2012* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 53 Absatz 3 des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003[^vom_15_juni_2012_stand_1_januar_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf § 53 Absatz 3 des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003[^vom_15_juni_2012_stand_1_juni_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_15_juni_2012_stand_1_januar_2013-1]: SRL Nr. 770
+[^vom_15_juni_2012_stand_1_juni_2013-1]: SRL Nr. 770
 
 ## I. Allgemeine Bestimmungen
 
@@ -328,13 +328,15 @@ Schuldner oder Schuldnerin Schuldner oder Schuldnerin der Gebühren und Beiträg
 
 ### § 38 <a id="art-38"></a>
 
-<sup>1</sup> Gegen Entscheide der Betreiberin betreffend Gebühren und Beiträge ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_38-1] und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig.
+<sup>1</sup> Gegen Entscheide der Betreiberin betreffend Gebühren und Beiträge ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_38-1] und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig.[^art_38-2]
 
-<sup>2</sup> Im Übrigen kann gegen alle in Anwendung dieses Reglementes erlassenen Entscheide Verwaltungsgerichtsbeschwerde erhoben werden.
+<sup>2</sup> Im Übrigen kann gegen alle in Anwendung dieses Reglementes erlassenen Entscheide Verwaltungsgerichtsbeschwerde beim Kantonsgericht erhoben werden.[^art_38-3]
 
 <sup>3</sup> Auf die Beschwerden finden die Vorschriften des Gesetzes über die Verwaltungsrechtspflege Anwendung.
 
 [^art_38-1]: SRL Nr. 40
+[^art_38-2]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
+[^art_38-3]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 ## VIII. Übergangs- und Schlussbestimmungen
 
