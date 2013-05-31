@@ -4,7 +4,7 @@ nr: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 short: "Strassenverkehrsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/777"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "1986-12-09"
 in_force_since: "2006-05-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 777 Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes (Strassenverkehrsverordnung) 
 
-## vom 9. Dezember 1986* (Stand 1. Januar 2013)
+## vom 9. Dezember 1986* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^vom_9_dezember_1986_stand_1_januar_2013-1] so- wie § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_9_dezember_1986_stand_1_januar_2013-2],[^vom_9_dezember_1986_stand_1_januar_2013-3] auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,[^vom_9_dezember_1986_stand_1_januar_2013-4]
+gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^vom_9_dezember_1986_stand_1_juni_2013-1] so- wie § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_9_dezember_1986_stand_1_juni_2013-2],[^vom_9_dezember_1986_stand_1_juni_2013-3] auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,[^vom_9_dezember_1986_stand_1_juni_2013-4]
 
 beschliesst:
 
-[^vom_9_dezember_1986_stand_1_januar_2013-1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_9_dezember_1986_stand_1_januar_2013-2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_9_dezember_1986_stand_1_januar_2013-3]: Fassung des Ingresses gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
-[^vom_9_dezember_1986_stand_1_januar_2013-4]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2 und 18 die Bezeichnung «Polizei- und Umweltschutzdepartement» durch «Militär-, Polizei- und Umweltschutzdepartement» ersetzt. 
+[^vom_9_dezember_1986_stand_1_juni_2013-1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_9_dezember_1986_stand_1_juni_2013-2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_9_dezember_1986_stand_1_juni_2013-3]: Fassung des Ingresses gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
+[^vom_9_dezember_1986_stand_1_juni_2013-4]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2 und 18 die Bezeichnung «Polizei- und Umweltschutzdepartement» durch «Militär-, Polizei- und Umweltschutzdepartement» ersetzt. 
 
 ## I. Allgemeine Bestimmungen
 
@@ -380,12 +380,13 @@ Einsprachen Über Einsprachen nach Artikel 106 Absatz 1 der Strassensignalisatio
 
 #### § 26a[^art_26a-1] Beschwerden <a id="art-26a"></a>
 
-<sup>1</sup> Verkehrsanordnungen und Einspracheentscheide können beim Verwaltungsgericht angefochten werden.[^art_26a-2]
+<sup>1</sup> Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht[^art_26a-2] angefochten werden.[^art_26a-3]
 
 <sup>2</sup> Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der Gemeinden anzufechten.
 
 [^art_26a-1]: Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
-[^art_26a-2]: Fassung gemäss Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541).
+[^art_26a-2]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
+[^art_26a-3]: Fassung gemäss Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541).
 
 #### § 26b[^art_26b-1] <a id="art-26b"></a>
 
@@ -405,15 +406,13 @@ Ausführung von Verkehrsanordnungen Bei National- und Kantonsstrassen führt die
 
 <sup>2</sup> Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_26d-2] sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
 
-<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^art_26d-3] zur Anwendung gelangt.
+<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^art_26d-3] zur Anwendung gelangt. 12
 
 [^art_26d-1]: Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 [^art_26d-2]: SRL Nr. 681
 [^art_26d-3]: SRL Nr. 40
 
 #### § 27[^art_27-1] <a id="art-27"></a>
-
-12
 
 [^art_27-1]: Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
 
