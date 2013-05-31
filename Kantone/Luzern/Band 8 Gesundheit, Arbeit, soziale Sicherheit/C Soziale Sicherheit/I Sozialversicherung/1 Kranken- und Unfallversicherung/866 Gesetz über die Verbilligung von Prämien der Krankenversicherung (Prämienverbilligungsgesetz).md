@@ -4,7 +4,7 @@ nr: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/866"
-version_date: "2012-10-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1995-01-24"
 in_force_since: "2003-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 866 Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) 
 
-## vom 24. Januar 1995* (Stand 1. Oktober 2012)
+## vom 24. Januar 1995* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994[^vom_24_januar_1995_stand_1_oktober_2012-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994[^vom_24_januar_1995_stand_1_juni_2013-1],
 
 beschliesst:
 
-[^vom_24_januar_1995_stand_1_oktober_2012-1]: GR 1994 1201
+[^vom_24_januar_1995_stand_1_juni_2013-1]: GR 1994 1201
 
 ## I. Zweck, Aufsicht und Organisation
 
@@ -49,7 +49,7 @@ Aufgaben der Ausgleichskasse
 
 <sup>3</sup> Aufgabe der Ausgleichskasse ist es insbesondere, a. die Ansprüche im Einzelfall festzusetzen, b. die Prämienbeiträge auszuzahlen sowie bei der Budgetierung und Abrechnung mit dem Kanton mitzuwirken, c. Verfügungen zu erlassen und im Rechtsmittelverfahren mitzuwirken, d. die AHV-Zweigstellen zu instruieren und zu beaufsichtigen, e. mit den Krankenversicherern sowie mit Behörden anderer Kantone und des Bundes zu verkehren, f. nichtversicherte Personen im Rahmen des bundesrechtlichen Obligatoriums der Krankenversicherung einem vom Regierungsrat bestimmten Versicherer zuzuweisen.
 
-[^art_3-1]: Das Gesundheits- und Sozialdepartement
+[^art_3-1]: Das Gesundheits- und Sozialdepartement14 macht die Bundesbeiträge geltend.
 
 ### 3
 
@@ -97,7 +97,7 @@ Einkommensverhältnissen verbilligt werden. Bei unteren und mittleren Einkommen 
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere den Prozentsatz des steuerbaren Einkommens und die Einzelheiten der Verbilligung von Prämien für Kinder und junge Erwachsene, durch Verordnung. Er legt die Berechnung der Prämienverbilligung jährlich nach Massgabe der verfügbaren Mittel fest. Er hört die Gemeinden vorher in geeigneter Weise an. Die für die Prämienverbilligung zur Verfügung stehenden Beiträge des Kantons sind jährlich mindestens dem Landesindex der Konsumentenpreise anzupassen.<sup>6</sup>
 
-<sup>3</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss kantonalem Steuergesetz <sup>7</sup> . Liegt die Steuerveranlagung mehr als drei Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen.
+<sup>3</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss kantonalem Steuergesetz<sup>7</sup>. Liegt die Steuerveranlagung mehr als drei Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen.
 
 <sup>4</sup> Personen, die keine Steuererklärung einreichen, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
 
@@ -107,8 +107,6 @@ Einkommensverhältnissen verbilligt werden. Bei unteren und mittleren Einkommen 
 
 ### 5
 
-### 11
-
 #### § 8 <a id="art-8"></a>
 
 Sonderfälle
@@ -117,7 +115,7 @@ Sonderfälle
 
 <sup>2</sup> Anrechenbare Prämien von Personen, die Ergänzungsleistungen zur AHV/IV beziehen, werden voll vergütet, sofern die Voraussetzungen von § 5 Absatz 3 erfüllt sind. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12–18 finden keine Anwendung.
 
-<sup>3</sup> Anrechenbare Prämien von Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes<sup>8</sup> beziehen, werden voll vergütet. Der Anspruch besteht rückwirkend auch für die Zeit, für welche die versicherte Person gestützt auf Artikel 64a Absatz 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994<sup>9</sup>  betrieben wurde.
+<sup>3</sup> Anrechenbare Prämien von Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes<sup>8</sup> beziehen, werden voll vergütet. Der Anspruch besteht rückwirkend auch für die Zeit, für welche die versicherte Person gestützt auf Artikel 64a Absatz 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994<sup>9</sup> betrieben wurde.
 
 <sup>6</sup> <sup>Fassung gemäss Änderung vom 25. Januar 2010, in Kraft seit dem 1. Juli 2011 (G 2011 185).</sup>
 
@@ -127,17 +125,18 @@ Sonderfälle
 
 <sup>9</sup> <sup>SR 832.10</sup> Die §§ 12–18 finden keine Anwendung. Diese Regelung gilt nicht für hilfsbedürftige vorläufig aufgenommene Personen und für hilfsbedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden.[^art_8-1]
 
-<sup>4</sup> In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen Eltern wohnen, haben mit diesen zusammen einen gemeinsamen Anspruch auf Prämienverbilligung im Sinn von § 5 Absatz 2. Der Anspruch wird aufgrund der Einkommen und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer Eltern berechnet.
+<sup>4</sup> In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen Eltern wohnen, haben mit diesen zusammen einen gemeinsamen Anspruch auf Prämienverbilligung im Sinn von § 5 Absatz 2. Der Anspruch wird aufgrund der Einkommen und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer Eltern berechnet.[^art_8-2]
 
 [^art_8-1]: Fassung gemäss Änderung vom 7. November 2011, in Kraft seit dem 1. Oktober 2012 (G 2012 85).
-
-### 12
+[^art_8-2]: Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wird zu Absatz 4. 
 
 ### Änderung der Verhältnisse
 
-#### § 8a <a id="art-8a"></a>
+#### § 8a[^art_8a-1] <a id="art-8a"></a>
 
 Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit dem 1. Januar des Jahres, für das Prämienverbilligung beansprucht wird, wesentlich geändert, wird die Prämienverbilligung auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst.
+
+[^art_8a-1]: Eingefügt durch Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
 
 ### Kontrolle der obligatorischen Krankenversicherung
 
@@ -158,13 +157,12 @@ Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhält
 [^art_10-1]: Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt. 
 [^art_10-2]: Gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 267), wurde Absatz 1 neu gefasst und Absatz 3 eingefügt. 
 
-### 18 .
+#### § 10a[^art_10a-1] <a id="art-10a"></a>
 
-#### § 10a [^art_10a-1] <a id="art-10a"></a>
-
-Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringlichen Prämien und Kostenbeteiligungen durch die Gemeinden richtet sich nach § 5 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998
+Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringlichen Prämien und Kostenbeteiligungen durch die Gemeinden richtet sich nach § 5 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_10a-2].
 
 [^art_10a-1]: Eingefügt durch Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
+[^art_10a-2]: SRL Nr. 865
 
 ## III. Verfahren
 
@@ -213,17 +211,16 @@ Information
 
 ### Drittauszahlung
 
-### 25
-
 #### § 16 <a id="art-16"></a>
 
 <sup>1</sup> Zur Gewährleistung der zweckmässigen Verwendung der Prämienbeiträge können a. Behörden, Amtsstellen, Sozialdienste, Angehörige oder Dritte, welche Prämien der obligatorischen Krankenpflegeversicherung von Versicherten übernehmen, oder b. Krankenversicherer, bei denen fällige Prämien für die obligatorische Krankenpflegeversicherung einzelner Versicherter ausstehen, bei der Ausgleichskasse die Drittauszahlung des Anspruchs im Einzelfall beantragen.[^art_16-1]
 
-<sup>2</sup> Eine Drittauszahlung gemäss Absatz 1 kann nur erfolgen, wenn durch Dritte bezahlte Prämien, Vorschüsse auf Prämien oder aber ausstehende Prämien nachgewiesen sind. Krankenversicherer können ein Gesuch um Drittauszahlung stellen, bevor sie gegen den Schuldner oder die Schuldnerin das Vollstreckungsverfahren einleiten.
+<sup>2</sup> Eine Drittauszahlung gemäss Absatz 1 kann nur erfolgen, wenn durch Dritte bezahlte Prämien, Vorschüsse auf Prämien oder aber ausstehende Prämien nachgewiesen sind. Krankenversicherer können ein Gesuch um Drittauszahlung stellen, bevor sie gegen den Schuldner oder die Schuldnerin das Vollstreckungsverfahren einleiten.[^art_16-2]
 
 <sup>3</sup> Eine Drittauszahlung auf Wunsch der anspruchsberechtigten Personen kann erfolgen, wenn dies ohne Mehraufwendungen möglich ist und der zweckmässigen Verwendung der Mittel dient.
 
 [^art_16-1]: Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130).
+[^art_16-2]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
 
 ### Berechnung, Mitteilung und Anzeige
 
@@ -251,8 +248,6 @@ Information
 
 ### Auszahlung und Verzinsung
 
-### 28
-
 #### § 20 <a id="art-20"></a>
 
 <sup>1</sup> Ist gegen die Mitteilung keine Einsprache erhoben worden oder eine Verfügung in Rechtskraft erwachsen, veranlasst die Ausgleichskasse die Auszahlung der Prämienverbilligung.
@@ -261,9 +256,10 @@ Information
 
 <sup>3</sup> Die direkte Auszahlung an die zuständigen Versicherer ist zulässig. Die dafür notwendigen Daten dürfen an die Versicherer weitergegeben werden. Diese bringen die Prämienverbilligung von den Prämien des laufenden Jahres in Abzug und weisen sie gegenüber den Versicherten im Einzelfall aus.[^art_20-1]
 
-<sup>4</sup> Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, sind weder Vergütungs- noch Verzugszinsen geschuldet.
+<sup>4</sup> Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, sind weder Vergütungs- noch Verzugszinsen geschuldet.[^art_20-2]
 
 [^art_20-1]: Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wird zu Absatz 4. 
+[^art_20-2]: Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wird zu Absatz 4. 
 
 #### § 21 <a id="art-21"></a>
 
@@ -273,27 +269,26 @@ Information
 
 ## IV. Schlussbestimmungen
 
-### .
-
-#### § 22 <a id="art-22"></a>
+### § 22 <a id="art-22"></a>
 
 Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann innert 30 Tagen seit Zustellung bei der Ausgleichskasse zuhanden des Verwaltungsgerichts Beschwerde eingereicht werden.
+<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann innert 30 Tagen seit Zustellung bei der Ausgleichskasse zuhanden des Kantonsgerichtes[^art_22-1] Beschwerde eingereicht werden.
 
-<sup>2</sup> Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_22-1]
+<sup>2</sup> Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_22-2].
 
-[^art_22-1]: SRL Nr. 40
+[^art_22-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
+[^art_22-2]: SRL Nr. 40
 
 ### 11
 
 #### § 23 <a id="art-23"></a>
 
-### Änderung eines Erlasses wird wie folgt geändert:
+### Änderung eines Erlasses
 
 #### § 24 <a id="art-24"></a>
 
-Das Steuergesetz vom 27. Mai 1946[^art_24-1]
+Das Steuergesetz vom 27. Mai 1946[^art_24-1] wird wie folgt geändert:
 
 § 22 Ziffer 10 (neu)
 
