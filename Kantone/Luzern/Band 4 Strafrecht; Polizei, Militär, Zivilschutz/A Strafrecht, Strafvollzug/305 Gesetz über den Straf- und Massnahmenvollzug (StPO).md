@@ -4,7 +4,7 @@ nr: "305"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 short: "StPO"
 link: "https://srl.lu.ch/app/de/texts_of_law/305"
-version_date: "2011-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2015-09-14"
 in_force_since: "2006-09-01"
@@ -13,35 +13,33 @@ source_format: "pdf"
 
 # Nr. 305 Gesetz über den Straf- und Massnahmenvollzug 
 
-## vom 3. Juni 1957 * (Stand 1. Januar 2011)
+## vom 3. Juni 1957* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Vorschlag des Regierungsrates[^vom_3_juni_1957_stand_1_januar_2011-1]  und den Bericht einer Kommission,
+auf den Vorschlag des Regierungsrates[^vom_3_juni_1957_stand_1_juni_2013-1] und den Bericht einer Kommission,
 
 beschliesst:
 
-[^vom_3_juni_1957_stand_1_januar_2011-1]: GR 1954 19
+[^vom_3_juni_1957_stand_1_juni_2013-1]: GR 1954 19
 
 ## ...[^2-1]
 
 [^2-1]: Die Zwischentitel «Erster Abschnitt: Allgemeiner Teil» bis und mit «Vierter Abschnitt: Das Verfahren gegen Jugendliche; IV. Titel: Rechtsmittel» wurden aufgehoben durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-## §§ 1–228<sup>bis</sup>
+## §§ 1–228<sup>bis</sup>[^1_228bis3-1]
 
-<sup>3</sup>
+[^1_228bis3-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-## V. Titel: Der Vollzug von Schutzmassnahmen und Strafen
+## V. Titel: Der Vollzug von Schutzmassnahmen und Strafen[^v_titel_der_vollzug_von_schutzmassnahmen-1] 
 
-<sup>4</sup>
+[^v_titel_der_vollzug_von_schutzmassnahmen-1]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-### § 229 [^art_229-1] <a id="art-229"></a>
-
-Zuständigkeit[^art_229-2]
+### § 229[^art_229-1] Zuständigkeit[^art_229-2] <a id="art-229"></a>
 
 <sup>1</sup> Die zuständige kantonale Behörde vollzieht die Schutzmassnahmen nach den 2
 
-Art. 12-15 JStG[^art_229-3]  und die Strafen nach den Art. 22–25 JStG.
+Art. 12-15 JStG[^art_229-3] und die Strafen nach den Art. 22–25 JStG.
 
 <sup>2</sup> Sie bestimmt gemäss Art. 27 Abs. 5 JStG die Begleitperson des Jugendlichen.
 
@@ -53,13 +51,11 @@ Art. 12-15 JStG[^art_229-3]  und die Strafen nach den Art. 22–25 JStG.
 
 [^8-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-## VI. Titel: Kosten
+## VI. Titel: Kosten[^vi_titel_kosten9-1]
 
-<sup>9</sup>
+[^vi_titel_kosten9-1]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-### § 230 [^art_230-1] <a id="art-230"></a>
-
-Verfahrenskosten
+### § 230[^art_230-1] Verfahrenskosten <a id="art-230"></a>
 
 <sup>1</sup> Der Jugendliche, welcher zu einer Strafe oder einer Schutzmassnahme verurteilt oder von einer gerichtlichen Verfügung betroffen wird, hat die Kosten des Verfahrens zu tragen. Wenn die Umstände es rechtfertigen, können die Kosten den Eltern ganz oder teilweise überbunden oder diese für die Kosten solidarisch haftbar erklärt werden.
 
@@ -67,25 +63,21 @@ Verfahrenskosten
 
 [^art_230-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-### 17
-
-#### § 230<sup>bis</sup>[^art_230-2] Vollzugskosten <a id="art-230bis"></a>
+### § 230<sup>bis</sup>[^art_230-2] Vollzugskosten <a id="art-230bis"></a>
 
 <sup>1</sup> Die Kosten des Vollzuges von Strafen gegenüber Jugendlichen trägt der Staat.
 
 <sup>2</sup> Die Kosten des Vollzuges von Schutzmassnahmen tragen in nachstehender Reihenfolge:
 
-<sup>1.</sup> die Eltern (Art. 276 ff. ZGB[^art_230-3] );
+<sup>1.</sup> die Eltern (Art. 276 ff. ZGB[^art_230-3];
 
 <sup>2.</sup> der Jugendliche;
 
 <sup>3.</sup> der Staat.[^art_230-4]
 
-<sup>3</sup> Wird während des Strafverfahrens eine vorsorgliche Unterbringung oder eine besondere Behandlung verfügt, so gelten deren Kosten als Vollzugskosten, sofern das Endurteil eine Schutzmassnahme anordnet, andernfalls als Verfahrenskosten.
+<sup>3</sup> Wird während des Strafverfahrens eine vorsorgliche Unterbringung oder eine besondere Behandlung verfügt, so gelten deren Kosten als Vollzugskosten, sofern das Endurteil eine Schutzmassnahme anordnet, andernfalls als Verfahrenskosten. 3
 
-<sup>4</sup> Ausserordentliche Kosten, die mit dem eigentlichen Strafvollzug in keinem unmittelbaren Zusammenhang stehen und die der Staat nicht aufgrund besonderer Gesetzesvor- 3
-
-schriften zu tragen hat, wie Kosten für Pflege und Aufenthalt in Spitälern oder psychiatrischen Kliniken oder für zahnärztliche Behandlung, sind gemäss Abs. 2 zu verlegen.
+<sup>4</sup> Ausserordentliche Kosten, die mit dem eigentlichen Strafvollzug in keinem unmittelbaren Zusammenhang stehen und die der Staat nicht aufgrund besonderer Gesetzesvorschriften zu tragen hat, wie Kosten für Pflege und Aufenthalt in Spitälern oder psychiatrischen Kliniken oder für zahnärztliche Behandlung, sind gemäss Abs. 2 zu verlegen.
 
 <sup>5</sup> und <sup>6</sup>...[^art_230-5]
 
@@ -94,42 +86,44 @@ schriften zu tragen hat, wie Kosten für Pflege und Aufenthalt in Spitälern ode
 [^art_230-4]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst und die Absätze 5 und 6 wurden aufgehoben. 
 [^art_230-5]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst und die Absätze 5 und 6 wurden aufgehoben. 
 
-### ...
+### ...[^15-1]
 
-<sup>15</sup>
+[^15-1]: Die Zwischentitel «Sechster Abschnitt: Die Rechtsmittel» bis und mit «Neunter Abschnitt: Die Verfahrenskosten und Entschädigungen» wurden aufgehoben durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-### §§ 231–285k [^231_285k_16-1]
+### §§ 231–285k[^231_285k16-1]
 
-[^231_285k_16-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^231_285k16-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-### Zehnter Abschnitt: Die Vollstreckung des Urteils
+### Zehnter Abschnitt: Die Vollstreckung des Urteils[^zehnter_abschnitt_die_vollstreckung_des_-1]
+
+[^zehnter_abschnitt_die_vollstreckung_des_-1]: Der frühere neunte Abschnitt wurde zum zehnten Abschnitt, gemäss G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406). 
 
 ## I. Titel: Die Meldung an die Vollzugsbehörde
 
-### 19
-
-#### § 286 Zustellung des Urteils <a id="art-286"></a>
+### § 286 Zustellung des Urteils <a id="art-286"></a>
 
 <sup>1</sup> Ein rechtskräftiges Urteil oder eine gerichtliche Verfügung, welche den Vollzug anordnet, ist unverzüglich im Doppel der zuständigen kantonalen Behörde zuzustellen.[^art_286-1]
 
-<sup>2</sup> Hat das Gericht den Entzug des Lernfahr- oder Führerausweises nach Art. 67b StGB verfügt, so hat es das Urteil im Weiteren der für die Anordnung oder Aufhebung von Administrativmassnahmen zuständigen Behörde zuzustellen.[^art_286-2]
+<sup>2</sup> Hat das Gericht den Entzug des Lernfahr- oder Führerausweises nach Art. 67b StGB[^art_286-2] verfügt, so hat es das Urteil im Weiteren der für die Anordnung oder Aufhebung von Administrativmassnahmen zuständigen Behörde zuzustellen.[^art_286-3]
 
-<sup>3</sup> Das Obergericht erlässt über die Meldepflicht die nötigen Weisungen. 4
+<sup>3</sup> Das Kantonsgericht[^art_286-4] erlässt über die Meldepflicht die nötigen Weisungen. 4
 
 [^art_286-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
-[^art_286-2]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+[^art_286-2]: SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_286-3]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+[^art_286-4]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 286, 295, 302 und 317 die Bezeichnungen «Obergericht» und «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
-## II. Titel: Allgemeines[^ii_titel_allgemeines21-1]
+## II. Titel: Allgemeines[^ii_titel_allgemeines22-1]
 
-[^ii_titel_allgemeines21-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+[^ii_titel_allgemeines22-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-### § 287 Behörden <a id="art-287"></a>
+### § 287[^art_287-1] <a id="art-287"></a>
 
-<sup>22</sup>
+Behörden Die zuständige kantonale Behörde nimmt alle Aufgaben wahr, für welche nach Bundesrecht der Kanton zuständig ist.
 
-Die zuständige kantonale Behörde nimmt alle Aufgaben wahr, für welche nach Bundesrecht der Kanton zuständig ist.
+[^art_287-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-### § 287<sup>bis</sup>[^art_287-1] Gericht <a id="art-287bis"></a>
+### § 287<sup>bis</sup>[^art_287-2] Gericht <a id="art-287bis"></a>
 
 <sup>1</sup> Soweit das Bundesrecht in Vollzugsangelegenheiten eine Beurteilung durch ein Gericht vorsieht, ist die richterliche Behörde zuständig, welche kantonal letztinstanzlich entschieden hat. Vorbehalten bleiben anders lautende besondere Bestimmungen des Bundesrechts oder des kantonalen Rechts.
 
@@ -137,9 +131,9 @@ Die zuständige kantonale Behörde nimmt alle Aufgaben wahr, für welche nach Bu
 
 <sup>3</sup> Ist gemäss den Absätzen 1 und 2 ein Gericht für den Vollzug zuständig, entscheidet der Einzelrichter, ausser in Fällen von stationären Massnahmen sowie bei Verwahrungen.
 
-[^art_287-1]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+[^art_287-2]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-### § 287<sup>ter</sup>[^art_287-2] Fachkommission <a id="art-287ter"></a>
+### § 287<sup>ter</sup>[^art_287-3] Fachkommission <a id="art-287ter"></a>
 
 <sup>1</sup> Der Regierungsrat wählt auf vier Jahre eine Kommission nach den Art. 62d Abs. 2 und 64b Abs. 2 StGB.
 
@@ -147,25 +141,25 @@ Die zuständige kantonale Behörde nimmt alle Aufgaben wahr, für welche nach Bu
 
 <sup>3</sup> Die Kommission beurteilt zuhanden der zuständigen kantonalen Behörde die Frage der Gemeingefährlichkeit von Verurteilten im Sinn von Art. 75a StGB.
 
-[^art_287-2]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+[^art_287-3]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-### § 287<sup>quater</sup>[^art_287-3] Verordnung <a id="art-287quater"></a>
+### § 287<sup>quater</sup>[^art_287-4] Verordnung <a id="art-287quater"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt eine Verordnung über den Strafvollzug.
 
 <sup>2</sup> Er kann mit andern Kantonen Vereinbarungen treffen über die Mitbenutzung von luzernischen Strafanstalten und über den Vollzug luzernischer Urteile in ausserkantonalen Anstalten. 5
 
-[^art_287-3]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+[^art_287-4]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-### § 287<sup>quinquies</sup>[^art_287-4] Disziplinarwesen <a id="art-287quinquies"></a>
+### § 287<sup>quinquies</sup>[^art_287-5] Disziplinarwesen <a id="art-287quinquies"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt für den Straf- und Massnahmenvollzug ein Disziplinarrecht.
 
 <sup>2</sup> Er umschreibt die Disziplinartatbestände, bestimmt die Sanktionen und deren Zumessung und regelt das Verfahren.
 
-[^art_287-4]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+[^art_287-5]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-### § 287<sup>sexies</sup>[^art_287-5] Kostenbeteiligung gemäss Art. 380 StGB <a id="art-287sexies"></a>
+### § 287<sup>sexies</sup>[^art_287-6] Kostenbeteiligung gemäss Art. 380 StGB <a id="art-287sexies"></a>
 
 <sup>1</sup> Die verurteilte Person hat sich an den Kosten des Straf- und Massnahmenvollzuges im Rahmen des Art. 380 StGB in angemessener Weise zu beteiligen.
 
@@ -173,25 +167,25 @@ Die zuständige kantonale Behörde nimmt alle Aufgaben wahr, für welche nach Bu
 
 <sup>3</sup> Verweigert die verurteilte Person in einer Vollzugsinstitution die ihr zugewiesene und zumutbare Arbeit, kann sie verhalten werden, sich nach Massgabe ihrer finanziellen Verhältnisse in angemessener Weise an den persönlichen Ausgaben zu beteiligen.
 
-[^art_287-5]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+[^art_287-6]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-## III. Titel: Der Vollzug von Bussen, Geldstrafen, gemeinnütziger Arbeit und Freiheitsstrafen[^iii_titel_der_vollzug_von_bussen_geldstr-1]
+## III. Titel: Der Vollzug von Bussen, Geldstrafen, gemeinnütziger Arbeit und Freiheitsstrafen[^iii_titel_der_vollzug_von_bussen_geldstr-1] 
 
 [^iii_titel_der_vollzug_von_bussen_geldstr-1]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
-### § 288 Behörde <a id="art-288"></a>
+### § 288[^art_288-1] <a id="art-288"></a>
 
-<sup>29</sup>
+Behörde Die zuständige kantonale Behörde vollzieht a. Bussen; b. Geldstrafen im Sinn von Art. 35 StGB; c. gemeinnützige Arbeit; d. Freiheitsstrafen.
 
-Die zuständige kantonale Behörde vollzieht a. Bussen; b. Geldstrafen im Sinn von Art. 35 StGB; c. gemeinnützige Arbeit; d. Freiheitsstrafen.
+[^art_288-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-### § 288<sup>bis</sup>[^art_288-1] Ersatzfreiheitsstrafe und Umwandlung von gemeinnütziger Arbeit <a id="art-288bis"></a>
+### § 288<sup>bis</sup>[^art_288-2] Ersatzfreiheitsstrafe und Umwandlung von gemeinnütziger Arbeit <a id="art-288bis"></a>
 
 <sup>1</sup> Die zuständige kantonale Behörde stellt der richterlichen Behörde Antrag auf Erlass einer Ersatzfreiheitsstrafe, falls die Geldstrafe oder die Busse nicht durch eine richterliche Behörde verfügt worden ist.
 
 <sup>2</sup> Sie kann unter den Voraussetzungen von Art. 39 und 107 StGB auch Antrag auf Umwandlung der gemeinnützigen Arbeit in eine Geld- oder Freiheitsstrafe stellen. 6
 
-[^art_288-1]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+[^art_288-2]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 
 ### § 289[^art_289-1] Antritt und Aufschub von Freiheitsstrafen <a id="art-289"></a>
 
@@ -254,17 +248,17 @@ Probezeit und Erteilung von Weisungen Die zuständige kantonale Behörde a. legt
 
 ### § 295[^art_295-1] Rechtsschutz <a id="art-295"></a>
 
-<sup>1</sup> Gegen Entscheide der zuständigen kantonalen Behörde, welche in Anwendung von kantonalem Recht ergehen, kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden. Gegen den Beschwerdeentscheid ist die Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht zulässig.
+<sup>1</sup> Gegen Entscheide der zuständigen kantonalen Behörde, welche in Anwendung von kantonalem Recht ergehen, kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden. Gegen den Beschwerdeentscheid ist die Verwaltungsgerichtsbeschwerde beim Kantonsgericht zulässig.
 
-<sup>2</sup> Gegen Entscheide der zuständigen kantonalen Behörde, welche in Anwendung von Bundesrecht ergehen, kann innert 20 Tagen Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht geführt werden. 8
+<sup>2</sup> Gegen Entscheide der zuständigen kantonalen Behörde, welche in Anwendung von Bundesrecht ergehen, kann innert 20 Tagen Verwaltungsgerichtsbeschwerde beim Kantonsgericht geführt werden. 8
 
 [^art_295-1]: Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
-## IV. Titel: Der Vollzug von therapeutischen, sichernden und anderen Massnahmen sowie der Verwahrung[^iv_titel_der_vollzug_von_therapeutischen-1]
+## IV. Titel: Der Vollzug von therapeutischen, sichernden und anderen Massnahmen sowie der Verwahrung[^iv_titel_der_vollzug_von_therapeutischen-1] 
 
 [^iv_titel_der_vollzug_von_therapeutischen-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-### § 296 [^art_296-1] <a id="art-296"></a>
+### § 296[^art_296-1] <a id="art-296"></a>
 
 Behörde Die zuständige kantonale Behörde a. vollzieht die therapeutischen Massnahmen nach Art. 59 ff. StGB und die Verwahrung nach Art. 64 ff. StGB, soweit nicht Vollzugsaufgaben von Bundesrechts wegen der zuständigen richterlichen Behörde obliegen; b. entscheidet über die bedingte Entlassung aus dem Massnahmenvollzug und setzt die Dauer der Probezeit fest; c. stellt dem Gericht gegebenenfalls gemäss Art. 62c Abs. 4 StGB Antrag auf Verwahrung; d. informiert die Vormundschaftsbehörde, falls sie bei Aufhebung der Massnahme eine vormundschaftliche Massnahme für angezeigt hält.
 
@@ -312,35 +306,35 @@ Anstalten und Institutionen Die zuständige kantonale Behörde bestimmt die Anst
 [^art_301-2]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 1 neu gefasst und die Absätze 3 und 4 wurden aufgehoben. 
 [^art_301-3]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 1 neu gefasst und die Absätze 3 und 4 wurden aufgehoben. 
 
-### ...
+### ...[^49-1]
 
-<sup>48</sup>
+[^49-1]: Aufgehoben durch G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406).
 
-#### 52
+#### § 302[^art_302-1] Rechtsschutz <a id="art-302"></a>
 
-##### § 302 Rechtsschutz <a id="art-302"></a>
+<sup>1</sup> Gegen Entscheide der zuständigen kantonalen Behörde, welche in Anwendung von kantonalem Recht ergehen, kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden. Gegen den Beschwerdeentscheid ist die Verwaltungsgerichtsbeschwerde beim Kantonsgericht zulässig. 10
 
-<sup>49</sup>
+<sup>2</sup> Gegen Entscheide der zuständigen kantonalen Behörde, welche in Anwendung von Bundesrecht ergehen, kann innert 20 Tagen Verwaltungsgerichtsbeschwerde beim Kantonsgericht geführt werden.
 
-<sup>1</sup> Gegen Entscheide der zuständigen kantonalen Behörde, welche in Anwendung von kantonalem Recht ergehen, kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden. Gegen den Beschwerdeentscheid ist die Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht zulässig. 10
+[^art_302-1]: Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
-<sup>2</sup> Gegen Entscheide der zuständigen kantonalen Behörde, welche in Anwendung von Bundesrecht ergehen, kann innert 20 Tagen Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht geführt werden.
+### ...[^51-1]
 
-### ...[^50-1]
+[^51-1]: Aufgehoben durch G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406).
 
-[^50-1]: Aufgehoben durch G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406).
+### §§ 303–309[^303_30952-1]
 
-### §§ 303–309 [^303_309_51-1]
+[^303_30952-1]: Aufgehoben durch G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406).
 
-[^303_309_51-1]: Aufgehoben durch G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406).
+## VI. Titel: Der Vollzug von Entscheidungen über Zivilansprüche, Kosten und Ersatzforderungen[^vi_titel_der_vollzug_von_entscheidungen_-1] 
 
-## VI. Titel: Der Vollzug von Entscheidungen über Zivilansprüche, Kosten und Ersatzforderungen
+[^vi_titel_der_vollzug_von_entscheidungen_-1]: Fassung des Titels gemäss Änderung vom 26. Juni 1989, in Kraft seit dem 1. Januar 1990 (G 1989 285). 
 
-### § 310 Zivilansprüche, Kosten und Ersatzforderungen [^art_310-1] <a id="art-310"></a>
+### § 310 Zivilansprüche, Kosten und Ersatzforderungen[^art_310-1] <a id="art-310"></a>
 
-<sup>1</sup> Entscheidungen über Zivilansprüche, Kosten und Ersatzforderungen nach Art. 71 Abs. 1 StGB werden nach den Bestimmungen der Zivilprozessordnung und des Bundesgesetzes über Schuldbetreibung und Konkurs [^art_310-2] vollstreckt. Vorbehalten bleibt Art. 73 StGB.[^art_310-3]
+<sup>1</sup> Entscheidungen über Zivilansprüche, Kosten und Ersatzforderungen nach Art. 71 Abs. 1 StGB werden nach den Bestimmungen der Zivilprozessordnung und des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_310-2] vollstreckt. Vorbehalten bleibt Art. 73 StGB.[^art_310-3]
 
-<sup>2</sup> Die zuständige kantonale Behörde besorgt den Einzug der dem Staat zugesprochenen Zivilansprüche und Ersatzforderungen und ist auch für allfällige Reduktionen und Erlasse zuständig. [^art_310-4]
+<sup>2</sup> Die zuständige kantonale Behörde besorgt den Einzug der dem Staat zugesprochenen Zivilansprüche und Ersatzforderungen und ist auch für allfällige Reduktionen und Erlasse zuständig.[^art_310-4]
 
 <sup>3</sup> Beschlagnahmtes entfremdetes Gut wird dem Berechtigten nach Massgabe des Urteils ausgehändigt.
 
@@ -353,36 +347,34 @@ Anstalten und Institutionen Die zuständige kantonale Behörde bestimmt die Anst
 
 <sup>1</sup> Die Kostenforderung des Staates oder eines Privatgläubigers verjährt in zehn Jahren.[^art_311-1]
 
-<sup>2</sup> Verjährt die ausgefällte Strafe nach längerer Zeit, so gelten die Vorschriften der Art. 99 ff. StGB. 11
+<sup>2</sup> Verjährt die ausgefällte Strafe nach längerer Zeit, so gelten die Vorschriften der Art. 99 ff. StGB.[^art_311-2] 11
 
 [^art_311-1]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+[^art_311-2]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
 ## VII. Titel: Die Vollstreckungsverjährung
 
-### 61
-
-#### § 312 Verfahren <a id="art-312"></a>
+### § 312 Verfahren <a id="art-312"></a>
 
 <sup>1</sup> Die zuständige kantonale Behörde prüft, ob die gesetzlichen Voraussetzungen des Vollzuges gegeben sind.[^art_312-1]
 
-<sup>2</sup> Die Einrede, dass das Urteil wegen Verjährung oder aus andern Gründen nicht vollstreckbar sei, kann vom Verurteilten oder von seinem gesetzlichen Vertreter durch schriftliche oder mündliche Erklärung bei der zuständigen kantonalen Behörde erhoben werden. [^art_312-2]
+<sup>2</sup> Die Einrede, dass das Urteil wegen Verjährung oder aus andern Gründen nicht vollstreckbar sei, kann vom Verurteilten oder von seinem gesetzlichen Vertreter durch schriftliche oder mündliche Erklärung bei der zuständigen kantonalen Behörde erhoben werden.[^art_312-2]
 
-<sup>3</sup> Die zuständige kantonale Behörde kann ein Gutachten des Staatsanwaltes einholen.
+<sup>3</sup> Die zuständige kantonale Behörde kann ein Gutachten des Staatsanwaltes einholen.[^art_312-3]
 
-<sup>4</sup> Wer mit der Einsprache abgewiesen wird, trägt die Kosten und kann bei Trölerei in eine Ordnungsbusse im Sinn von § 51 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 [^art_312-3] verfällt werden.[^art_312-4]
+<sup>4</sup> Wer mit der Einsprache abgewiesen wird, trägt die Kosten und kann bei Trölerei in eine Ordnungsbusse im Sinn von § 51 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_312-4] verfällt werden.[^art_312-5]
 
 [^art_312-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 [^art_312-2]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
-[^art_312-3]: SRL Nr. 40
-[^art_312-4]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^art_312-3]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+[^art_312-4]: SRL Nr. 40
+[^art_312-5]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-## VIII. Titel: Bewährungshilfe, Strafregister
+## VIII. Titel: Bewährungshilfe, Strafregister[^viii_titel_bewährungshilfe_strafregister-1]
 
-<sup>64</sup>
+[^viii_titel_bewährungshilfe_strafregister-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-### § 313 [^art_313-1] <a id="art-313"></a>
-
-Bewährungshilfe
+### § 313[^art_313-1] Bewährungshilfe <a id="art-313"></a>
 
 <sup>1</sup> Die Aufgaben der Bewährungshilfe werden durch die zuständige kantonale Behörde wahrgenommen.
 
@@ -396,7 +388,7 @@ Strafregister Der Regierungsrat regelt den Vollzug der Art. 365–371 StGB über
 
 [^art_314-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-### Elfter Abschnitt: Die Aufhebung der Strafen und der Straffolgen[^elfter_abschnitt_die_aufhebung_der_straf-1]
+### Elfter Abschnitt: Die Aufhebung der Strafen und der Straffolgen[^elfter_abschnitt_die_aufhebung_der_straf-1] 
 
 [^elfter_abschnitt_die_aufhebung_der_straf-1]: Der frühere zehnte Abschnitt wurde zum elften Abschnitt, gemäss G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406). 
 
@@ -404,7 +396,7 @@ Strafregister Der Regierungsrat regelt den Vollzug der Art. 365–371 StGB über
 
 ### § 315[^art_315-1] Zuständigkeit, Verfahren <a id="art-315"></a>
 
-<sup>1</sup> Der Kantonsrat ist kantonale Begnadigungsbehörde. Er entscheidet über Begnadigungsgesuche endgültig. [^art_315-2]
+<sup>1</sup> Der Kantonsrat ist kantonale Begnadigungsbehörde. Er entscheidet über Begnadigungsgesuche endgültig.[^art_315-2]
 
 <sup>2</sup> Er ordnet das Begnadigungsverfahren in seiner Geschäftsordnung.
 
@@ -421,11 +413,11 @@ Strafsachen des kantonalen Rechts Die Art. 381–383 StGB gelten sinngemäss auc
 
 ### § 317[^art_317-1] Zuständigkeit <a id="art-317"></a>
 
-<sup>1</sup> Zuständig zur Stundung oder zum Erlass von Verfahrenskosten nach Artikel 425 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO) [^art_317-2]  ist die Verfahrensleitung der Behörde, welche als letzte entscheidende Instanz die Verfahrenskosten festgelegt hat. 13
+<sup>1</sup> Zuständig zur Stundung oder zum Erlass von Verfahrenskosten nach Artikel 425 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)[^art_317-2] ist die Verfahrensleitung der Behörde, welche als letzte entscheidende Instanz die Verfahrenskosten festgelegt hat. 13
 
 <sup>2</sup> Ist das Verfahren vor Inkrafttreten der StPO von einem Amtsstatthalter oder einem Untersuchungsrichter abgeschlossen worden, ist das Gesuch bei der Oberstaatsanwaltschaft einzureichen.
 
-<sup>3</sup> Hat die Kriminal- und Anklagekommission die Verfahrenskosten festgelegt, ist das Gesuch beim Obergericht (Beschwerdeinstanz nach Art. 20 StPO) einzureichen.
+<sup>3</sup> Hat die Kriminal- und Anklagekommission die Verfahrenskosten festgelegt, ist das Gesuch beim Kantonsgericht (Beschwerdeinstanz nach Art. 20 StPO) einzureichen.
 
 [^art_317-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 [^art_317-2]: SR 312.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -434,55 +426,57 @@ Strafsachen des kantonalen Rechts Die Art. 381–383 StGB gelten sinngemäss auc
 
 [^art_318-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-### § 319 [^art_319-1] <a id="art-319"></a>
+### § 319[^art_319-1] <a id="art-319"></a>
 
 [^art_319-1]: Aufgehoben durch Änderung vom 11. März 1997, in Kraft seit dem 1. Juli 1997 (G 1997 111).
 
-### ...
+### ...[^76-1]
 
-<sup>75</sup>
+[^76-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-### §§ 320 und 321 [^320_und_321_76-1]
+### §§ 320 und 321[^320_und_32177-1]
 
-[^320_und_321_76-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+[^320_und_32177-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-### ...
+### ...[^78-1]
 
-<sup>77</sup>
+[^78-1]: Der Zwischentitel «Zwölfter Abschnitt: Die Aufsicht des Obergerichtes und der Kriminal- und Anklagekommission» wurde aufgehoben durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-#### § 322 [^art_322-1] <a id="art-322"></a>
+#### § 322[^art_322-1] <a id="art-322"></a>
 
 [^art_322-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-### ...
+### ...[^80-1]
 
-<sup>79</sup>
+[^80-1]: Der Zwischentitel «Dreizehnter Abschnitt: Verwaltungsrechtliche Bestimmungen» wurde aufgehoben durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-#### § 323 <a id="art-323"></a>
+#### § 323[^art_323-1] <a id="art-323"></a>
 
 14
 
-#### 82
+[^art_323-1]: Aufgehoben durch Gesundheitsgesetz vom 13. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 445). 
 
-##### § 324[^art_324-1] <a id="art-324"></a>
+#### § 324[^art_324-1] <a id="art-324"></a>
 
 [^art_324-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-### Vierzehnter Abschnitt: Schlussbestimmungen
+### Vierzehnter Abschnitt: Schlussbestimmungen[^vierzehnter_abschnitt_schlussbestimmunge-1]
 
-#### §§ 325–327 [^325_327_83-1]
+[^vierzehnter_abschnitt_schlussbestimmunge-1]: Der frühere dreizehnte Abschnitt wurde zum vierzehnten Abschnitt, gemäss G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406). 
 
-[^325_327_83-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+#### §§ 325–327[^325_32784-1]
 
-##### § 327<sup>bis</sup> <a id="art-327bis"></a>
+[^325_32784-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
-<sup>84</sup>
+##### § 327<sup>bis</sup>[^art_327-1] <a id="art-327bis"></a>
 
-##### § 327<sup>ter</sup> Übergangsrecht zur Finanzreform 08 <a id="art-327ter"></a>
+[^art_327-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 
-<sup>85</sup>
+##### § 327<sup>ter</sup>[^art_327-2] Übergangsrecht zur Finanzreform 08 <a id="art-327ter"></a>
 
 Die unterstützungspflichtigen Gemeinden haben die von den Institutionen des Straf- und Massnahmenvollzuges erbrachten Leistungen nach den §§ 230<sup>bis</sup>, 290 und 301 subsidiär zu tragen, soweit die Leistungen vor dem 1. Januar 2008 erbracht worden sind.
+
+[^art_327-2]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 
 ##### § 328 Aufhebung bisherigen Rechts <a id="art-328"></a>
 
@@ -490,18 +484,18 @@ Die unterstützungspflichtigen Gemeinden haben die von den Institutionen des Str
 
 <sup>2</sup> Insbesondere sind aufgehoben:
 
-<sup>1.</sup> das Gesetz über das Strafrechtsverfahren vom 7. Juni 1865[^art_328-1] ;
+<sup>1.</sup> das Gesetz über das Strafrechtsverfahren vom 7. Juni 1865[^art_328-1];
 
-<sup>2.</sup> §§ 60–197, 199 und 201 des Gesetzes über die Einführung des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 im Kanton Luzern, vom 18. Dezember 1940 [^art_328-2] ;
+<sup>2.</sup> §§ 60–197, 199 und 201 des Gesetzes über die Einführung des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 im Kanton Luzern, vom 18. Dezember 1940[^art_328-2];
 
-<sup>3.</sup> das Gesetz über das Strafverfahren in Ehr- und Kreditstreitsachen vom 9. März 1938, soweit es noch in Kraft war ;
+<sup>3.</sup> das Gesetz über das Strafverfahren in Ehr- und Kreditstreitsachen vom 9. März 1938, soweit es noch in Kraft war[^art_328-3];
 
-<sup>88</sup>
-
-4\. das Gesetz über die Freiheit der Presse vom 25. Oktober 1848 . 15
+<sup>4.</sup> das Gesetz über die Freiheit der Presse vom 25. Oktober 1848[^art_328-4]. 15
 
 [^art_328-1]: G IV 251 und Z IV 780
 [^art_328-2]: G XII 290
+[^art_328-3]: G XII 170
+[^art_328-4]: G I 160 und Z III 457
 
 ##### § 329 Inkrafttreten <a id="art-329"></a>
 
