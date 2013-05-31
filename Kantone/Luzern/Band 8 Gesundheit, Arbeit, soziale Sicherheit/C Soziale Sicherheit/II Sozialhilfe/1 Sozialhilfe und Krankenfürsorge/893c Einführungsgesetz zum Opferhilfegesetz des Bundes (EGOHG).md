@@ -4,42 +4,44 @@ nr: "893c"
 title: "Einführungsgesetz zum Opferhilfegesetz des Bundes"
 short: "EGOHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/893c"
-version_date: "2010-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2009-09-14"
 in_force_since: "1993-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 893c Einführungsgesetz zum Opferhilfegesetz des Bundes 
+# Einführungsgesetz zum Opferhilfegesetz des Bundes
 
-## vom 14. September 2009 * (Stand 1. Januar 2010)
+(EGOHG)
+
+vom 14.09.2009 (Stand 01.06.2013)
 
 Der Kantonsrat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 17. März 2009[^vom_14_september_2009_stand_1_januar_201-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 17. März 2009[^preamble-1],
 
 beschliesst:
 
-[^vom_14_september_2009_stand_1_januar_201-1]: Erscheint in den Verhandlungen des Kantonsrates 2009.
+[^preamble-1]: KR 2009 1196
 
-## I. Zweck
+## 1 Zweck
 
 ### § 1 <a id="art-1"></a>
 
-Das Gesetz stellt den Vollzug des Bundesrechts über die Hilfe an Opfer von Straftaten sicher. Es bestimmt die zuständigen Stellen und Behörden und regelt das anwendbare Verfahren.
+<sup>1</sup> Das Gesetz stellt den Vollzug des Bundesrechts über die Hilfe an Opfer von Straftaten sicher. Es bestimmt die zuständigen Stellen und Behörden und regelt das anwendbare Verfahren.
 
-## II. Beratungsstellen
+## 2 Beratungsstellen
 
 ### § 2 Angebot <a id="art-2"></a>
 
-<sup>1</sup> Der Regierungsrat bezeichnet eine oder mehrere fachlich selbständige Beratungsstellen gemäss Artikel 9 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007[^art_2-1] . Er koordiniert das Angebot und regelt das Nähere.
+<sup>1</sup> Der Regierungsrat bezeichnet eine oder mehrere fachlich selbständige Beratungsstellen gemäss Artikel 9 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007[^art_2-1]. Er koordiniert das Angebot und regelt das Nähere.
 
-<sup>2</sup> Er kann die Aufgaben der Beratungsstellen kantonalen Dienststellen oder privaten oder öffentlich-rechtlichen Institutionen übertragen. Er kann ihnen Leistungsaufträge erteilen und mit ihnen Verwaltungsvereinbarungen abschliessen. 2
+<sup>2</sup> Er kann die Aufgaben der Beratungsstellen kantonalen Dienststellen oder privaten oder öffentlich-rechtlichen Institutionen übertragen. Er kann ihnen Leistungsaufträge erteilen und mit ihnen Verwaltungsvereinbarungen abschliessen.
 
 <sup>3</sup> Überträgt er Aufgaben der Beratungsstellen privaten oder öffentlich-rechtlichen Institutionen, legt er die Beiträge an diese in eigener Kompetenz endgültig fest.
 
-[^art_2-1]: SR 312.5. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_2-1]: SR [312.5](https://db.clex.ch/link/Bund/312.5/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 3 Aufgaben <a id="art-3"></a>
 
@@ -53,7 +55,7 @@ Das Gesetz stellt den Vollzug des Bundesrechts über die Hilfe an Opfer von Stra
 
 <sup>2</sup> Die Beratungsstellen stellen dem Gesundheits- und Sozialdepartement alle Daten zur Verfügung, die für die Planung des Angebots und die Aufsichtstätigkeit erforderlich sind.
 
-## III. Vermittelte Leistungen
+## 3 Vermittelte Leistungen
 
 ### § 5 Soforthilfe Dritter <a id="art-5"></a>
 
@@ -61,17 +63,22 @@ Das Gesetz stellt den Vollzug des Bundesrechts über die Hilfe an Opfer von Stra
 
 <sup>2</sup> Auf Begehren der Opfer oder ihrer Angehörigen erlassen die Beratungsstellen Verfügungen betreffend die Soforthilfe Dritter.
 
-<sup>3</sup> Überträgt der Regierungsrat Aufgaben der Beratungsstellen privaten oder öffentlichrechtlichen Institutionen, so kann er durch Verordnung festlegen, bis zu welchem Maximalbetrag die beauftragte Stelle Soforthilfe Dritter vermitteln und deren Kosten übernehmen darf. Bei höheren Beträgen entscheidet die Dienststelle Soziales und Gesellschaft.
+<sup>3</sup> Überträgt der Regierungsrat Aufgaben der Beratungsstellen privaten oder öffentlich-rechtlichen Institutionen, so kann er durch Verordnung festlegen, bis zu welchem Maximalbetrag die beauftragte Stelle Soforthilfe Dritter vermitteln und deren Kosten übernehmen darf. Bei höheren Beträgen entscheidet die Dienststelle Soziales und Gesellschaft.
 
-### § 6 <a id="art-6"></a>
+### § 6 Längerfristige Hilfe Dritter <a id="art-6"></a>
 
-Längerfristige Hilfe Dritter Die Dienststelle Soziales und Gesellschaft entscheidet über den Kostenbeitrag des Kantons an die längerfristige Hilfe Dritter im Sinn von Artikel 16 des Opferhilfegesetzes. Sie erlässt auf Gesuch des Opfers oder seiner Angehörigen hin eine Verfügung. 3
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft entscheidet über den Kostenbeitrag des Kantons an die längerfristige Hilfe Dritter im Sinn von Artikel 16 des Opferhilfegesetzes. Sie erlässt auf Gesuch des Opfers oder seiner Angehörigen hin eine Verfügung.
 
-## IV. Entschädigung und Genugtuung
+## 4 Entschädigung und Genugtuung
 
-### § 7 <a id="art-7"></a>
+### § 7 Zuständigkeit <a id="art-7"></a>
 
-Zuständigkeit Die Dienststelle Soziales und Gesellschaft entscheidet über a. Gesuche um Entschädigung im Sinn der Artikel 19 und 20 des Opferhilfegesetzes, b. Gesuche um Entschädigungsvorschuss im Sinn von Artikel 21 des Opferhilfegesetzes, c. Gesuche um Genugtuung im Sinn der Artikel 22 und 23 des Opferhilfegesetzes, d. Rückerstattungen von Vorschüssen.
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft entscheidet über
+
+- a. Gesuche um Entschädigung im Sinn der Artikel 19 und 20 des Opferhilfegesetzes,
+- b. Gesuche um Entschädigungsvorschuss im Sinn von Artikel 21 des Opferhilfegesetzes,
+- c. Gesuche um Genugtuung im Sinn der Artikel 22 und 23 des Opferhilfegesetzes,
+- d. Rückerstattungen von Vorschüssen.
 
 ### § 8 Rückerstattung des Vorschusses <a id="art-8"></a>
 
@@ -79,63 +86,74 @@ Zuständigkeit Die Dienststelle Soziales und Gesellschaft entscheidet über a. G
 
 <sup>2</sup> Der Anspruch auf Rückerstattung des Vorschusses erlischt, wenn er nicht innerhalb eines Jahres seit Kenntnis vom Eintritt der Rechtskraft eines abweisenden Entscheids über ein Entschädigungsgesuch geltend gemacht wird, jedoch spätestens zehn Jahre nach der Gewährung des Vorschusses.
 
-## V. Kostenregelung
+## 5 Kostenregelung
 
-### § 9 <a id="art-9"></a>
+### § 9 Kostentragung <a id="art-9"></a>
 
-Kostentragung Soweit sie nicht von anderen Kostenpflichtigen zu decken sind, trägt der Kanton die Kosten der Opferhilfe, namentlich a. die Kosten für die Leistungen der Beratungsstellen und für die Soforthilfe Dritter, b. die von der Dienststelle Soziales und Gesellschaft festgesetzten Kostenbeiträge für längerfristige Hilfe Dritter, c. die Kosten der Entschädigungen, der Entschädigungsvorschüsse und für Genugtuungsleistungen.
+<sup>1</sup> Soweit sie nicht von anderen Kostenpflichtigen zu decken sind, trägt der Kanton die Kosten der Opferhilfe, namentlich
+
+- a. die Kosten für die Leistungen der Beratungsstellen und für die Soforthilfe Dritter,
+- b. die von der Dienststelle Soziales und Gesellschaft festgesetzten Kostenbeiträge für längerfristige Hilfe Dritter,
+- c. die Kosten der Entschädigungen, der Entschädigungsvorschüsse und für Genugtuungsleistungen.
 
 ### § 10 Regress <a id="art-10"></a>
 
 <sup>1</sup> Hat der Kanton gestützt auf das Opferhilfegesetz finanzielle Leistungen erbracht, macht die Dienststelle Soziales und Gesellschaft gestützt auf Artikel 7 des Opferhilfegesetzes die Ansprüche gegenüber dem Täter oder der Täterin und weiteren Haftpflichtigen geltend.
 
-<sup>2</sup> Der Kanton verzichtet auf die Geltendmachung der Ansprüche, sofern eine der Voraussetzungen nach Artikel 7 Absatz 3 des Opferhilfegesetzes erfüllt ist. 4
+<sup>2</sup> Der Kanton verzichtet auf die Geltendmachung der Ansprüche, sofern eine der Voraussetzungen nach Artikel 7 Absatz 3 des Opferhilfegesetzes erfüllt ist.
 
-## VI. Verfahren
+## 6 Verfahren
 
 ### § 11 Rechtsmittel <a id="art-11"></a>
 
-<sup>1</sup> Entscheide der Beratungsstellen sowie der Dienststelle Soziales und Gesellschaft nach den §§ 5, 6 und 7 können mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden.
+<sup>1</sup> Entscheide der Beratungsstellen sowie der Dienststelle Soziales und Gesellschaft nach den §§ 5, 6 und 7 können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht[^art_11-1] angefochten werden.
 
-<sup>2</sup> Das Verwaltungsgericht prüft auch das Ermessen.
+<sup>2</sup> Das Kantonsgericht prüft auch das Ermessen.
 
-### § 12 <a id="art-12"></a>
+[^art_11-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 
-Anwendbares Recht Auf das Verfahren sind die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_12-1]  anzuwenden, soweit das Opferhilferecht des Bundes und dieses Gesetz nichts anderes bestimmen.
+### § 12 Anwendbares Recht <a id="art-12"></a>
 
-[^art_12-1]: SRL Nr. 40
+<sup>1</sup> Auf das Verfahren sind die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_12-1] anzuwenden, soweit das Opferhilferecht des Bundes und dieses Gesetz nichts anderes bestimmen.
 
-### § 13 <a id="art-13"></a>
+[^art_12-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-Akteneinsicht Soweit der Dienststelle Soziales und Gesellschaft nach § 7 Entscheidungskompetenz zukommt, ist sie befugt, die Akten von Strafverfolgungsbehörden und Gerichten einzusehen.
+### § 13 Akteneinsicht <a id="art-13"></a>
 
-## VII. Schlussbestimmungen
+<sup>1</sup> Soweit der Dienststelle Soziales und Gesellschaft nach § 7 Entscheidungskompetenz zukommt, ist sie befugt, die Akten von Strafverfolgungsbehörden und Gerichten einzusehen.
 
-### § 14 <a id="art-14"></a>
+## 7 Schlussbestimmungen
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang geändert: a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_14-1] , b. Gesetz über die Strafprozessordnung vom 3. Juni 1957[^art_14-2] .
+### § 14 Änderung von Erlassen <a id="art-14"></a>
 
-[^art_14-1]: SRL Nr. 40
-[^art_14-2]: SRL Nr. 305
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang geändert:
 
-### § 15 <a id="art-15"></a>
+- a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_14-1],
+- b. Gesetz über die Strafprozessordnung vom 3. Juni 1957[^art_14-2].
 
-Aufhebung eines Erlasses Das Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten (Einführungsgesetz zum Opferhilfegesetz, EGOHG) vom 22. März 1993[^art_15-1]  wird aufgehoben.
+[^art_14-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
+[^art_14-2]: SRL Nr. [305](https://srl.lu.ch/data/305/de)
+
+### § 15 Aufhebung eines Erlasses <a id="art-15"></a>
+
+<sup>1</sup> Das Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten (Einführungsgesetz zum Opferhilfegesetz, EGOHG) vom 22. März 1993[^art_15-1] wird aufgehoben.
 
 [^art_15-1]: G 1993 201 (SRL Nr. 893c)
 
-### § 16 <a id="art-16"></a>
+### § 16 Hängige Verfahren <a id="art-16"></a>
 
-Hängige Verfahren Für Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, gelten die bisherigen Bestimmungen. 5
+<sup>1</sup> Für Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, gelten die bisherigen Bestimmungen.
 
-### § 17 <a id="art-17"></a>
+### § 17 Inkrafttreten <a id="art-17"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 2010 in Kraft. Es unterliegt dem fakultativen Referendum.[^art_17-1]
-
-Luzern, 14. September 2009
-
-Im Namen des Kantonsrates Der Präsident: Adrian Borgula Der Staatsschreiber: Markus Hodel
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2010 in Kraft. Es unterliegt dem fakultativen Referendum.[^art_17-1]
 
 [^art_17-1]: Die Referendumsfrist lief am 18. November 2009 unbenützt ab (K 2009 3217).
 
-\* K 2009 2563 und G 2009 362; Abkürzung EGOHG
+K 2009 2563 | G 2009 362
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 14.09.2009 | 01.01.2010 | Erlass | Erstfassung | K 2009 2563 \| G 2009 362 |
