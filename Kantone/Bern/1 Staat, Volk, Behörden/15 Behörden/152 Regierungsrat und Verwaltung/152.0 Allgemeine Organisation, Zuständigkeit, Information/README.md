@@ -19,4 +19,4 @@
 | [152.05](152.05%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20amtlicher%20Register%20%28RegG%29.md) | Gesetz über die Harmonisierung amtlicher Register | RegG | 2007-07-01 | 2013-01-01 |
 | [152.051](152.051%20Verordnung%20%C3%BCber%20die%20Harmonisierung%20amtlicher%20Register%20%28RegV%29.md) | Verordnung über die Harmonisierung amtlicher Register | RegV | 2008-06-01 | 2013-01-01 |
 | [152.061](152.061%20Verordnung%20%C3%BCber%20den%20Repr%C3%A4sentationskredit%20des%20Regierungsrates.md) | Verordnung über den Repräsentationskredit des Regierungsrates |  | 1998-01-01 | 2010-01-01 |
-| [152.072](152.072%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann%20%28EG%20GlG%29.md) | Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann | EG GlG | 2005-07-01 | 2011-01-01 |
+| [152.072](152.072%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann%20%28EG%20GlG%29.md) | Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann | EG GlG | 2005-07-01 | 2013-06-01 |
