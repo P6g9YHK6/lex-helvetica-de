@@ -3,39 +3,37 @@ canton: "LU"
 nr: "666"
 title: "Verordnung zum Bundesgesetz über die Verrechnungssteuer"
 link: "https://srl.lu.ch/app/de/texts_of_law/666"
-version_date: "2007-07-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 666 Verordnung zum Bundesgesetz über die Verrechnungssteuer 
+# Nr. 666 Verordnung zum Bundesgesetz über die Verrechnungssteuer 
 
-## vom 12. Dezember 2000* (Stand 1. Juli 2007)
+## vom 12. Dezember 2000* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 35 und 73 Absatz 1 des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965[^vom_12_dezember_2000_stand_1_juli_2007-1] , auf Antrag des Finanzdepartementes,
+gestützt auf die Artikel 35 und 73 Absatz 1 des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965[^vom_12_dezember_2000_stand_1_juni_2013-1], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2000_stand_1_juli_2007-1]: SR 642.21
+[^vom_12_dezember_2000_stand_1_juni_2013-1]: SR 642.21
 
 ## I. Behörden
 
-### , wenn die eidgenössische
-
-#### § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
 2
 
-g. die Festsetzung und die Geltendmachung von Rückleistungen nach Artikel 58 Absatz 1 des Bundesgesetzes über die Verrechnungssteuer[^art_1-1] Steuerverwaltung eine vorsorgliche Kürzung vorgenommen hat, h. die Erhebung von verwaltungsrechtlichen Klagen nach Artikel 58 Absatz 4 des Bundesgesetzes über die Verrechnungssteuer, i. die Führung des Registers über die bewilligten Rückerstattungen nach Artikel 67 Absatz 3 der Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer[^art_1-2] , k. die Rückerstattung der Verrechnungssteuer in Fällen der ergänzenden ordentlichen Veranlagung nach § 122 des Steuergesetzes.
+g. die Festsetzung und die Geltendmachung von Rückleistungen nach Artikel 58 Absatz 1 des Bundesgesetzes über die Verrechnungssteuer[^art_1-1], wenn die eidgenössische Steuerverwaltung eine vorsorgliche Kürzung vorgenommen hat, h. die Erhebung von verwaltungsrechtlichen Klagen nach Artikel 58 Absatz 4 des Bundesgesetzes über die Verrechnungssteuer, i. die Führung des Registers über die bewilligten Rückerstattungen nach Artikel 67 Absatz 3 der Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer[^art_1-2], k. die Rückerstattung der Verrechnungssteuer in Fällen der ergänzenden ordentlichen Veranlagung nach § 122 des Steuergesetzes.
 
 [^art_1-1]: SR 642.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: SR 642.211
 
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
 Einwohnergemeinde
 
@@ -45,9 +43,11 @@ Einwohnergemeinde
 
 <sup>3</sup> Mehrere Einwohnergemeinden können diese Aufgaben gemeinsam erfüllen.
 
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
-Rekurskommission Rekurskommission ist das Verwaltungsgericht.
+Rekurskommission Rekurskommission ist das Kantonsgericht[^art_3-1].
+
+[^art_3-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 ## II. Steuerrückerstattung
 
@@ -119,7 +119,7 @@ Rückforderung der zurückerstatteten Verrechnungssteuer Hat die eidgenössische
 
 ### § 13 <a id="art-13"></a>
 
-Aufhebung eines Erlasses Die Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 9. Januar 1967[^art_13-1]  wird aufgehoben.
+Aufhebung eines Erlasses Die Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 9. Januar 1967[^art_13-1] wird aufgehoben.
 
 [^art_13-1]: V XVII 299 (SRL Nr. 666)
 
