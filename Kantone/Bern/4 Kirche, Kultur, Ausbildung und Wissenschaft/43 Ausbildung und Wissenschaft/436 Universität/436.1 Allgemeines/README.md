@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [436.111.1](436.111.1%20Verordnung%20%C3%BCber%20die%20Universit%C3%A4t.md) | Verordnung über die Universität | UniV | 2006-09-01 | 2013-01-01 |
 | [436.111.2](436.111.2%20Statut%20der%20Universit%C3%A4t%20Bern%20%28Universit%C3%A4tsstatut%3B%20UniSt%29.md) | Statut der Universität Bern | Universitätsstatut; UniSt | 2006-05-01 | 2011-08-01 |
 | [436.111.3](436.111.3%20Direktionsverordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Promotion%20und%20die%20Habilitation%E2%80%A6%20%28GebDV%20PHab%29.md) | Direktionsverordnung über die Gebühren für die Promotion und die Habilitation an der Universität Bern | GebDV PHab | 2011-02-01 | 2011-02-01 |
+| [436.111.4](436.111.4%20Direktionsverordnung%20%C3%BCber%20das%20Verfahren%20zur%20Wahl%20oder%20Anstellung%20der%20Mitglieder%E2%80%A6%20%28ULDV%29.md) | Direktionsverordnung über das Verfahren zur Wahl oder Anstellung der Mitglieder der Universitätsleitung | ULDV | 2013-06-01 | 2013-06-01 |
