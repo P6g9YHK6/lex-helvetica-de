@@ -4,7 +4,7 @@ nr: "2"
 title: "Bürgerrechtsgesetz"
 short: "BRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/2"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2017-05-15"
 in_force_since: "2005-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 2 Bürgerrechtsgesetz 
 
-## vom 21. November 1994* (Stand 1. Januar 2013)
+## vom 21. November 1994* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaften des Regierungsrates vom 15. Dezember 1992 und vom 3. Mai 1994[^vom_21_november_1994_stand_1_januar_2013-1],[^vom_21_november_1994_stand_1_januar_2013-2]
+nach Einsicht in die Botschaften des Regierungsrates vom 15. Dezember 1992 und vom 3. Mai 1994[^vom_21_november_1994_stand_1_juni_2013-1],[^vom_21_november_1994_stand_1_juni_2013-2]
 
 beschliesst:
 
-[^vom_21_november_1994_stand_1_januar_2013-1]: GR 1993 98 und 1994 765
-[^vom_21_november_1994_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_21_november_1994_stand_1_juni_2013-1]: GR 1993 98 und 1994 765
+[^vom_21_november_1994_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Gemeinsame Bestimmungen
 
@@ -316,9 +316,10 @@ Akteneinsicht Die Gesuchsteller und Gesuchstellerinnen sowie die in die Einbürg
 
 <sup>1</sup> Gegen Entscheide der Gemeindeversammlung, des Gemeindeparlaments, des Gemeinderates, des Korporationsrates oder einer Kommission gemäss § 30 ist die Verwaltungsbeschwerde an den Regierungsrat zulässig.
 
-<sup>2</sup> Entscheide des Justiz- und Sicherheitsdepartementes und Beschwerdeentscheide des Regierungsrates sind mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht anfechtbar.
+<sup>2</sup> Entscheide des Justiz- und Sicherheitsdepartementes und Beschwerdeentscheide des Regierungsrates sind mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht[^art_35-2] anfechtbar.
 
 [^art_35-1]: Fassung gemäss Änderung des Gesetzes über die Verwaltungsrechtspflege vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333). 
+[^art_35-2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 ### § 36 <a id="art-36"></a>
 
