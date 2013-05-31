@@ -4,7 +4,7 @@ nr: "131"
 title: "Verordnung über die Luzerner Pensionskasse"
 short: "VoLUPK"
 link: "https://srl.lu.ch/app/de/texts_of_law/131"
-version_date: "2010-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "1999-05-11"
 in_force_since: "2006-08-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 131 Verordnung über die Luzerner Pensionskasse 
 
-## vom 11. Mai 1999* (Stand 1. Januar 2010)
+## vom 11. Mai 1999* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 63 Absatz 4 des Personalgesetzes vom 26. Juni 2001[^vom_11_mai_1999_stand_1_januar_2010-1],[^vom_11_mai_1999_stand_1_januar_2010-2] auf Antrag des Finanzdepartementes,
+gestützt auf § 63 Absatz 4 des Personalgesetzes vom 26. Juni 2001[^vom_11_mai_1999_stand_1_juni_2013-1],[^vom_11_mai_1999_stand_1_juni_2013-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_11_mai_1999_stand_1_januar_2010-1]: SRL Nr. 51
-[^vom_11_mai_1999_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 15. April 2003, in Kraft seit dem 1. Juli 2003 (G 2003 82). 
+[^vom_11_mai_1999_stand_1_juni_2013-1]: SRL Nr. 51
+[^vom_11_mai_1999_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 15. April 2003, in Kraft seit dem 1. Juli 2003 (G 2003 82). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -66,7 +66,7 @@ beschliesst:
 [^art_1-7]: SR 831.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-8]: SR 831.42. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-9]: SR 831.10
-[^art_1-10]: SR 831.20 
+[^art_1-10]: SR 831.20
 [^art_1-11]: SR 211.231
 [^art_1-12]: Eingefügt durch Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2007 (G 2006 10).
 
@@ -121,9 +121,9 @@ Zweck Die Kasse bezweckt die berufliche Vorsorge der Mitglieder gegen die wirtsc
 
 <sup>1</sup> Das Mitglied kann die Risikoversicherung nach der Beendigung der obligatorischen Versicherung durch einen Vertrag mit der Kasse für längstens zwei Jahre weiterführen.[^art_6-1] 5
 
-<sup>2</sup> Die Bestimmungen dieser Verordnung finden auf die freiwillige Risikoversicherung sinngemäss Anwendung. Es gelten folgende Abweichungen: a. Das Altersguthaben bleibt bei der Kasse und wird verzinst. Es erfolgen keine Altersgutschriften. b. Das Mitglied bezahlt für die freiwillige Risikoversicherung einen Beitrag, der dem Arbeitgeber- und dem Mitgliederbeitrag für Risiko und Verwaltung, erhöht um einen allfälligen Mitgliederbeitrag für die Sanierung (§ 43a), entspricht.[^art_6-2] c. Die versicherte Besoldung vor dem Wegfall der Versicherungspflicht wird unverändert weitergeführt.[^art_6-3] d. Als mutmasslich entgangener Verdienst im Sinn von § 16 Absätze 1 und 2 gilt der Betrag, welcher der Berechnung der versicherten Besoldung zugrunde liegt[^art_6-4] .
+<sup>2</sup> Die Bestimmungen dieser Verordnung finden auf die freiwillige Risikoversicherung sinngemäss Anwendung. Es gelten folgende Abweichungen: a. Das Altersguthaben bleibt bei der Kasse und wird verzinst. Es erfolgen keine Altersgutschriften. b. Das Mitglied bezahlt für die freiwillige Risikoversicherung einen Beitrag, der dem Arbeitgeber- und dem Mitgliederbeitrag für Risiko und Verwaltung, erhöht um einen allfälligen Mitgliederbeitrag für die Sanierung (§ 43a), entspricht.[^art_6-2] c. Die versicherte Besoldung vor dem Wegfall der Versicherungspflicht wird unverändert weitergeführt.[^art_6-3] d. Als mutmasslich entgangener Verdienst im Sinn von § 16 Absätze 1 und 2 gilt der Betrag, welcher der Berechnung der versicherten Besoldung zugrunde liegt[^art_6-4].
 
-<sup>3</sup> Die freiwillige Risikoversicherung endet a. mit dem Bezug von Versicherungsleistungen, b. mit der Vollendung des 65. Lebensjahres,[^art_6-5] c. mit dem Ablauf der vereinbarten Vertragszeit,[^art_6-6] d. wenn das Mitglied bei einer anderen Vorsorgeeinrichtung erneut der obligatorischen Versicherungspflicht untersteht oder[^art_6-7] e. wenn das Mitglied selbständig erwerbstätig ist[^art_6-8] .
+<sup>3</sup> Die freiwillige Risikoversicherung endet a. mit dem Bezug von Versicherungsleistungen, b. mit der Vollendung des 65. Lebensjahres,[^art_6-5] c. mit dem Ablauf der vereinbarten Vertragszeit,[^art_6-6] d. wenn das Mitglied bei einer anderen Vorsorgeeinrichtung erneut der obligatorischen Versicherungspflicht untersteht oder[^art_6-7] e. wenn das Mitglied selbständig erwerbstätig ist[^art_6-8].
 
 <sup>4</sup> Bei der Beendigung der freiwilligen Risikoversicherung wird die Freizügigkeitsleistung ausgerichtet. § 39 findet Anwendung. Wird das Mitglied bei der Kasse wieder obligatorisch versichert, wird das Altersguthaben weitergeführt.[^art_6-9]
 
@@ -184,7 +184,7 @@ Zweck Die Kasse bezweckt die berufliche Vorsorge der Mitglieder gegen die wirtsc
 
 <sup>2</sup> Die Arbeitgeber haben der Kasse alle Mitglieder und die Daten zu melden, die zur Führung der Alterskonten, zur Berechnung von Beiträgen und Leistungen sowie zur Erfüllung der Informationspflichten gemäss FZG erforderlich sind.
 
-<sup>3</sup> Das Bildungs- und Kulturdepartement[^art_9-1]  teilt der Kasse anstelle der Gemeinden alle Löhne mit, die von Lehr- oder Fachpersonen von Schuldiensten verdient werden.
+<sup>3</sup> Das Bildungs- und Kulturdepartement[^art_9-1] teilt der Kasse anstelle der Gemeinden alle Löhne mit, die von Lehr- oder Fachpersonen von Schuldiensten verdient werden.
 
 <sup>4</sup> Die Kasse informiert die Mitglieder jährlich nach den bundesrechtlichen Vorschriften, insbesondere über die im Versicherungsfall zu erwartenden Leistungen.[^art_9-2]
 
@@ -345,7 +345,7 @@ Der anwendbare Umwandlungssatz wird entsprechend dem beim Rücktritt erreichten 
 
 #### § 25[^art_25-1] AHV-Ersatzrente bis zum vollendeten 62. Lebensjahr <a id="art-25"></a>
 
-<sup>1</sup> Das Mitglied, das eine Altersrente der Kasse bezieht, hat bis zum vollendeten 62. Lebensjahr Anspruch auf eine AHV-Ersatzrente in der Höhe von höchstens 80 Prozent der maximalen, vollen, ungekürzten AHV-Altersrente. Die AHV-Ersatzrente wird auf Gesuch hin ab Beginn der Altersrente ausgerichtet und bleibt bis zum vollendeten 62. Lebensjahr unverändert.
+<sup>1</sup> Das Mitglied, das eine Altersrente der Kasse bezieht, hat bis zum vollendeten 62. Lebensjahr Anspruch auf eine AHV-Ersatzrente in der Höhe von höchstens 80 Pro-zent der maximalen, vollen, ungekürzten AHV-Altersrente. Die AHV-Ersatzrente wird auf Gesuch hin ab Beginn der Altersrente ausgerichtet und bleibt bis zum vollendeten 62. Lebensjahr unverändert.
 
 <sup>2</sup> Das Mitglied trägt die Kosten der vor dem vollendeten 62. Lebensjahr bezogenen AHV-Ersatzrenten in der Form einer dauernden Kürzung der Alters- und der Hinterlassenenleistungen. Die Kasse zieht die Kosten der kapitalisierten AHV-Ersatzrenten, die bis zum vollendeten 62. Lebensjahr bezogen werden können, vom Altersguthaben ab.
 
@@ -762,7 +762,7 @@ Aufgaben Die Mitgliederversammlung hat folgende Aufgaben: a. Wahl von sieben Vor
 
 #### § 58[^art_58-1] <a id="art-58"></a>
 
-Aufsichtsbehörden Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) übt gemäss dem Konkordat vom 19. April 2004[^art_58-2]  die Aufsicht im Sinne des BVG aus.
+Aufsichtsbehörden Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) übt gemäss dem Konkordat vom 19. April 2004[^art_58-2] die Aufsicht im Sinne des BVG aus.
 
 [^art_58-1]: Fassung gemäss Verordnung über die Stiftungsaufsicht, Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404). 
 [^art_58-2]: SRL Nr. 200a
@@ -799,17 +799,19 @@ Beschlüsse Die Kasse erlässt über die Feststellung, Begründung, Änderung od
 
 ### § 63 Verwaltungsgerichtliche Klage <a id="art-63"></a>
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt Streitigkeiten zwischen der Kasse, Arbeitgebern und Anspruchsberechtigten aus beruflicher Vorsorge als Klageinstanz. Vorbehalten bleibt die Zuständigkeit der Aufsichtsbehörde gemäss Artikel 62 BVG.
+<sup>1</sup> Das Kantonsgericht[^art_63-1] beurteilt Streitigkeiten zwischen der Kasse, Arbeitgebern und Anspruchsberechtigten aus beruflicher Vorsorge als Klageinstanz. Vorbehalten bleibt die Zuständigkeit der Aufsichtsbehörde gemäss Artikel 62 BVG.
 
 <sup>2</sup> Vor der Einreichung der Klage soll die klagende Person der Kasse die Klagebegehren und die Gründe schriftlich mitteilen. Die Kasse nimmt innert 30 Tagen zu den Klagebegehren Stellung.
+
+[^art_63-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 ## VI. Übergangs- und Schlussbestimmungen
 
 ### § 64 Aufhebung und Änderungen von Erlassen <a id="art-64"></a>
 
-<sup>1</sup> Folgende Erlasse werden aufgehoben: a. Verordnung über die Lehrerpensionskasse des Kantons Luzern vom 3. Januar 1989[^art_64-1] , b. Verordnung über die Kantonale Pensionskasse Luzern vom 3. Januar 1989[^art_64-2] .
+<sup>1</sup> Folgende Erlasse werden aufgehoben: a. Verordnung über die Lehrerpensionskasse des Kantons Luzern vom 3. Januar 1989[^art_64-1], b. Verordnung über die Kantonale Pensionskasse Luzern vom 3. Januar 1989[^art_64-2].
 
-<sup>2</sup> Anhang 8 zur Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989[^art_64-3] , Vergütungen für staatliche Kommissionen, wird wie folgt geändert: Ziffer 2e wird aufgehoben.
+<sup>2</sup> Anhang 8 zur Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989[^art_64-3], Vergütungen für staatliche Kommissionen, wird wie folgt geändert: Ziffer 2e wird aufgehoben.
 
 [^art_64-1]: G 1989 36 (SRL Nr. 140)
 [^art_64-2]: G 1989 13 (SRL Nr. 132)
@@ -823,9 +825,9 @@ Beschlüsse Die Kasse erlässt über die Feststellung, Begründung, Änderung od
 
 ### § 66 Garantie der erworbenen Rechte <a id="art-66"></a>
 
-<sup>1</sup> Die Kassen berechnen für jedes aktive Mitglied der Kantonalen Pensionskasse Luzern und der Lehrerpensionskasse des Kantons Luzern per 31. Dezember 1999 die Freizügigkeitsleistung und schreiben ihm diese per 1. Januar 2000 als eingebrachte Freizügigkeitsleistung gut. Bei der Berechnung der Freizügigkeitsleistung erfolgt kein Abzug auf den von den Arbeitgebern geleisteten Eintrittsgeldern.
+<sup>1</sup> Die Kassen berechnen für jedes aktive Mitglied der Kantonalen Pensionskasse Luzern und der Lehrerpensionskasse des Kantons Luzern per 31. Dezember 1999 die Freizügigkeitsleistung und schreiben ihm diese per 1. Januar 2000 als eingebrachte Freizügigkeitsleistung gut. Bei der Berechnung der Freizügigkeitsleistung erfolgt kein Abzug auf den von den Arbeitgebern geleisteten Eintrittsgeldern. 30
 
-<sup>2</sup> Die Schuldkonti gemäss § 38 Absatz 3 der Verordnungen über die Kantonale Pensionskasse Luzern[^art_66-1] und über die Lehrerpensionskasse des Kantons Luzern vom 3. Januar 1989[^art_66-2]  werden weitergeführt. 30
+<sup>2</sup> Die Schuldkonti gemäss § 38 Absatz 3 der Verordnungen über die Kantonale Pensionskasse Luzern[^art_66-1] und über die Lehrerpensionskasse des Kantons Luzern vom 3. Januar 1989[^art_66-2] werden weitergeführt.
 
 [^art_66-1]: SRL Nr. 132
 [^art_66-2]: SRL Nr. 140
@@ -838,7 +840,7 @@ Kompensation der Herabsetzung des Umwandlungssatzes Die Herabsetzung des Umwandl
 
 <sup>1</sup> Der Kanton übernimmt per 31. Dezember 1999 folgende Verpflichtungen: a. Erhöhung der Altersgutschriften samt Zins um 50 Prozent, b. positive Differenzen aus dem Betrag gemäss Artikel 17 FZG und dem Altersguthaben, c. Wiedereintrittsgutschriften samt Zins, d. kapitalisierte Teuerungszulagen auf den laufenden Renten, e. positiver oder negativer Saldo der Sonderrechnungen für die Altersleistungen und für die Anpassung der Renten an die Preisentwicklung, f. Fehlbetrag gemäss Liquidationsbilanz, g. Kosten des Ausgleichs der Deckungsgrade der Kassen gemäss § 71 Absatz 2.
 
-<sup>2</sup> Die Beträge gemäss Absatz 1 werden vom Kanton: a. während der Jahre 2000 und 2001 mit 4 Prozent verzinst, b. ab dem Jahr 2002 bis zur vollständigen Tilgung der Schuld in der Form von jährli- . chen nachschüssigen Annuitäten (Zins 4 Prozent) bezahlt[^art_68-1]
+<sup>2</sup> Die Beträge gemäss Absatz 1 werden vom Kanton: a. während der Jahre 2000 und 2001 mit 4 Prozent verzinst, b. ab dem Jahr 2002 bis zur vollständigen Tilgung der Schuld in der Form von jährlichen nachschüssigen Annuitäten (Zins 4 Prozent) bezahlt[^art_68-1].
 
 [^art_68-1]: Fassung gemäss Änderung vom 4. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 175).
 
@@ -892,7 +894,7 @@ Fusion der Lehrerpensionskasse des Kantons Luzern und der Kantonalen Pensionskas
 
 ### § 72b[^art_72b-1] Übergangsbestimmungen zu den Änderungen auf den 1. Januar 2006 <a id="art-72b"></a>
 
-<sup>1</sup> Für die Mitglieder, die seit dem 31. Dezember 2005 ununterbrochen bei der Kasse versichert sind, gelten vom 1. Januar 2006 bis 31. Dezember 2007 die Umwandlungssätze für Altersrenten gemäss Anhang[^art_72b-2] .
+<sup>1</sup> Für die Mitglieder, die seit dem 31. Dezember 2005 ununterbrochen bei der Kasse versichert sind, gelten vom 1. Januar 2006 bis 31. Dezember 2007 die Umwandlungssätze für Altersrenten gemäss Anhang[^art_72b-2].
 
 <sup>2</sup> Der Umwandlungssatz im Zeitpunkt des tatsächlichen Altersrücktrittes von Mitgliedern mit Jahrgang 1947 und älter, welche seit dem 31. Dezember 2005 ununterbrochen bei der Kasse versichert sind, darf nicht tiefer sein als der Umwandlungssatz, der bei einem Altersrücktritt auf den 31. Dezember 2005 anwendbar gewesen wäre. 33
 
