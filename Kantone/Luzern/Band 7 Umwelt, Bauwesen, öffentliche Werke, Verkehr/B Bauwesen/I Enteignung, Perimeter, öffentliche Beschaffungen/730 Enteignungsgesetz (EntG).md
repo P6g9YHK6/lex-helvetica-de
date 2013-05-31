@@ -4,7 +4,7 @@ nr: "730"
 title: "Enteignungsgesetz"
 short: "EntG"
 link: "https://srl.lu.ch/app/de/texts_of_law/730"
-version_date: "2012-09-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1970-06-29"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 730 Enteignungsgesetz 
 
-## vom 29. Juni 1970* (Stand 1. September 2012)
+## vom 29. Juni 1970* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1969[^vom_29_juni_1970_stand_1_september_2012-1],[^vom_29_juni_1970_stand_1_september_2012-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1969[^vom_29_juni_1970_stand_1_juni_2013-1],[^vom_29_juni_1970_stand_1_juni_2013-2]
 
 beschliesst:
 
-[^vom_29_juni_1970_stand_1_september_2012-1]: GR 1969 390
-[^vom_29_juni_1970_stand_1_september_2012-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_29_juni_1970_stand_1_juni_2013-1]: GR 1969 390
+[^vom_29_juni_1970_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## Erster Abschnitt: Geltungsbereich
 
@@ -330,20 +330,19 @@ IX. Einigungsverhandlung Das Bau-, Umwelt- und Wirtschaftsdepartement kann den E
 
 <sup>1</sup> Der Kantonsrat[^art_38-1] wählt auf die Amtsdauer der richterlichen Behörden eine Schätzungskommission, bestehend aus einem Präsidenten, einem Vizepräsidenten, sieben Mitgliedern und sieben Ersatzmitgliedern. Er kann bei Bedarf einen weiteren Vizepräsidenten wählen.[^art_38-2]
 
-<sup>2</sup> Das Verwaltungsgericht[^art_38-3] wählt nach Bedarf einen oder mehrere Sekretäre.
+<sup>2</sup> Das Kantonsgericht[^art_38-3] wählt nach Bedarf einen oder mehrere Sekretäre.
 
-<sup>3</sup> Die Schätzungskommission steht unter der Aufsicht des Verwaltungsgerichtes[^art_38-4].
+<sup>3</sup> Die Schätzungskommission steht unter der Aufsicht des Kantonsgerichtes.
 
 [^art_38-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 38 und 40a die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 [^art_38-2]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-[^art_38-3]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde der Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt. 
-[^art_38-4]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde der Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt. 
+[^art_38-3]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 38, 38a, 39, 40a, 41, 58, 59, 87 und 89 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 ### § 38a[^art_38a-1] <a id="art-38a"></a>
 
 - b. Vereidigung
 
-<sup>1</sup> Der Präsident der Schätzungskommission legt den Amtseid oder das Amtsgelübde vor dem Verwaltungsgericht ab.
+<sup>1</sup> Der Präsident der Schätzungskommission legt den Amtseid oder das Amtsgelübde vor dem Kantonsgericht ab.
 
 <sup>2</sup> Der Vizepräsident, die Mitglieder, die Ersatzmitglieder und die Sekretäre der Schätzungskommission legen den Amtseid oder das Amtsgelübde vor dem Präsidenten ab.
 
@@ -362,21 +361,20 @@ IX. Einigungsverhandlung Das Bau-, Umwelt- und Wirtschaftsdepartement kann den E
 
 <sup>2</sup> Für den Ausstand gelten die Vorschriften des Verwaltungsrechtspflegegesetzes mit folgenden Abweichungen: a. Der Präsident gibt den Parteien die Zusammensetzung der Schätzungskommission bekannt und weist darauf hin, dass sie Ausstandsgründe bei ihm innert 10 Tagen geltend machen können. b. Über Ausstandsbegehren entscheidet der Präsident. Liegen gegen ihn selber Ausstandsbegehren vor, so entscheidet der Vizepräsident oder bei dessen Verhinderung das amtsälteste Mitglied der Schätzungskommission.[^art_39-2]
 
-<sup>3</sup> Sind sowohl der Präsident wie der Vizepräsident an der Ausübung ihres Amtes verhindert, so ernennt das Verwaltungsgericht[^art_39-3] einen Stellvertreter.
+<sup>3</sup> Sind sowohl der Präsident wie der Vizepräsident an der Ausübung ihres Amtes verhindert, so ernennt das Kantonsgericht einen Stellvertreter.
 
 <sup>4</sup> Im Einverständnis der Parteien entscheidet der Präsident der Schätzungskommission allein. Für die Weiterziehung gelten die §§ 41, 58 und 59.
 
 [^art_39-1]: Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 [^art_39-2]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde Absatz 2 neu gefasst, und in Absatz 3 wurde der Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt. 
-[^art_39-3]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde Absatz 2 neu gefasst, und in Absatz 3 wurde der Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt. 
 
 ### § 40 <a id="art-40"></a>
 
 - d. Zuständigkeit[^art_40-1]
 
-<sup>1</sup> Die Schätzungskommission entscheidet über: a. Art und Höhe der Entschädigung (§§ 16 ff.); b. Begehren um Ausdehnung der Enteignung (§§ 12 und 13) und um Abtrennung von Bestandteilen und Zugehör (§ 11); c. Zueignung und ihre Nebenfolgen (§ 14); d. nachträgliche Entschädigungsforderungen (§ 55); e. Entschädigungsbegehren bei Verzicht auf die Enteignung (§ 15); f. Entschädigungsbegehren aus dem Enteignungsbann (§ 33); g. Begehren um vorzeitige Besitzeseinweisung und die damit verbundenen Leistungen (§ 52); h. Rückforderungsrecht des Enteigneten und die damit zusammenhängenden Begehren (§ 75); i. alle anderen Begehren, die der Schätzungskommission in diesem Gesetz oder durch Vereinbarung zum Entscheid übertragen werden. 13
+<sup>1</sup> Die Schätzungskommission entscheidet über: a. Art und Höhe der Entschädigung (§§ 16 ff.); b. Begehren um Ausdehnung der Enteignung (§§ 12 und 13) und um Abtrennung von Bestandteilen und Zugehör (§ 11); c. Zueignung und ihre Nebenfolgen (§ 14); d. nachträgliche Entschädigungsforderungen (§ 55); e. Entschädigungsbegehren bei Verzicht auf die Enteignung (§ 15); f. Entschädigungsbegehren aus dem Enteignungsbann (§ 33); g. Begehren um vorzeitige Besitzeseinweisung und die damit verbundenen Leistungen (§ 52); h. Rückforderungsrecht des Enteigneten und die damit zusammenhängenden Begehren (§ 75); i. alle anderen Begehren, die der Schätzungskommission in diesem Gesetz oder durch Vereinbarung zum Entscheid übertragen werden.
 
-<sup>2</sup> Sind der Schätzungskommission in anderen Gesetzen weitere Aufgaben übertragen, so gelten, unter Vorbehalt abweichender Vorschriften, sinngemäss die Bestimmungen dieses Gesetzes.
+<sup>2</sup> Sind der Schätzungskommission in anderen Gesetzen weitere Aufgaben übertragen, so gelten, unter Vorbehalt abweichender Vorschriften, sinngemäss die Bestimmungen dieses Gesetzes. 13
 
 <sup>3</sup> Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid ist rekursfähig[^art_40-2].
 
@@ -385,7 +383,7 @@ IX. Einigungsverhandlung Das Bau-, Umwelt- und Wirtschaftsdepartement kann den E
 
 ### § 40a[^art_40a-1] Leistungsauftrag <a id="art-40a"></a>
 
-<sup>1</sup> Die Schätzungskommission gibt sich jährlich einen Leistungsauftrag. Dieser ist vom Verwaltungsgericht zu genehmigen.
+<sup>1</sup> Die Schätzungskommission gibt sich jährlich einen Leistungsauftrag. Dieser ist vom Kantonsgericht zu genehmigen.
 
 <sup>2</sup> Der Leistungsauftrag umfasst insbesondere a. die zu erbringenden Leistungen; b. die bei jeder Leistung zu erreichenden Ziele und Leistungszahlen; c. das zur Verfügung stehende Globalbudget; d. die allgemeinen Rahmenbedingungen.
 
@@ -401,7 +399,7 @@ Controlling Die Schätzungskommission nimmt das Controlling eigenständig wahr.
 
 ### § 41[^art_41-1] <a id="art-41"></a>
 
-Verwaltungsgericht Die Entscheide der Schätzungskommission können mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden.
+Kantonsgericht Die Entscheide der Schätzungskommission können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden.
 
 [^art_41-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -467,7 +465,7 @@ Vereinbarungen, die nach der Erteilung des Enteignungsrechtes, aber ausserhalb d
 
 Verwaltungsrechtspflegegesetz Soweit dieses Gesetz das Schätzungsverfahren nicht selber ordnet, sind die Vorschriften des Verwaltungsrechtspflegegesetzes ergänzend anwendbar.
 
-[^art_50-1]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem I. Januar 1973 (SRL Nr. 40).
+[^art_50-1]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
 ### § 51 <a id="art-51"></a>
 
@@ -553,7 +551,7 @@ rechtigten, so ist der Vergleich ihm gegenüber nur dann wirksam, wenn er ihn un
 
 <sup>4</sup> Der Präsident kann über alle oder einzelne Streitpunkte einen Schriftenwechsel anordnen, wobei der Enteignete als Kläger aufzutreten hat. Der Präsident bestimmt den Umfang des Schriftenwechsels und die Fristen.
 
-### § 58[^art_58-1] IV. Besondere Vorschriften für das Verfahren vor Verwaltungsgericht <a id="art-58"></a>
+### § 58[^art_58-1] IV. Besondere Vorschriften für das Verfahren vor Kantonsgericht <a id="art-58"></a>
 
 - 1. Rechtsmittel allgemein
 
@@ -561,7 +559,7 @@ rechtigten, so ist der Vergleich ihm gegenüber nur dann wirksam, wenn er ihn un
 
 <sup>2</sup> Für das Verfahren gelten die Vorschriften des Verwaltungsrechtspflegegesetzes, soweit § 59 und die Bestimmungen dieses Abschnittes nichts Abweichendes vorschreiben.
 
-[^art_58-1]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem I. Januar 1973 (SRL Nr. 40).
+[^art_58-1]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
 ### § 59[^art_59-1] <a id="art-59"></a>
 
@@ -573,11 +571,11 @@ rechtigten, so ist der Vergleich ihm gegenüber nur dann wirksam, wenn er ihn un
 
 <sup>3</sup> Neue Begehren sind zulässig, soweit sie nachweisbar nicht schon vor der Schätzungskommission gestellt werden konnten.
 
-<sup>4</sup> Hat nur eine Partei Verwaltungsgerichtsbeschwerde eingereicht, so kann die Gegenpartei innert 10 Tagen seit Empfang der Beschwerdeschrift beim Verwaltungsgericht schriftlich Anträge stellen, wie wenn sie selbständig den Weiterzug erklärt hätte. Die Begründung dieser Anschlussbeschwerde ist mit der Vernehmlassung zur Hauptbeschwerde zu verbinden. Die Anschlussbeschwerde fällt dahin, wenn die Hauptbeschwerde zurückgezogen oder wenn nicht darauf eingetreten wird.
+<sup>4</sup> Hat nur eine Partei Verwaltungsgerichtsbeschwerde eingereicht, so kann die Gegenpartei innert 10 Tagen seit Empfang der Beschwerdeschrift beim Kantonsgericht schriftlich Anträge stellen, wie wenn sie selbständig den Weiterzug erklärt hätte. Die Begründung dieser Anschlussbeschwerde ist mit der Vernehmlassung zur Hauptbeschwerde zu verbinden. Die Anschlussbeschwerde fällt dahin, wenn die Hauptbeschwerde zurückgezogen oder wenn nicht darauf eingetreten wird.
 
-<sup>5</sup> Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu. 19
+<sup>5</sup> Dem Kantonsgericht steht auch die Ermessenskontrolle zu. 19
 
-[^art_59-1]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem I. Januar 1973 (SRL Nr. 40).
+[^art_59-1]: Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 [^art_59-2]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
 ## Sechster Abschnitt: Der Vollzug
@@ -780,7 +778,7 @@ c. des Verfahrens auf Festsetzung der Entschädigung.
 
 <sup>2</sup> Wer enteignet werden soll, kann mit den Verfahrenskosten ganz oder teilweise belastet werden, wenn er mutwillig prozessiert, insbesondere wenn er unverhältnismässig mehr verlangt, als ihm für den Fall einer gütlichen Einigung angeboten oder von der Schätzungskommission zugesprochen worden ist.
 
-<sup>3</sup> Wird Entschädigung wegen enteignungsähnlicher Eigentumsbeschränkung geltend gemacht, so trägt die Verfahrenskosten a. im Schätzungsverfahren das beteiligte Gemeinwesen, es sei denn, der Ansprecher prozessiere mutwillig; b. im Beschwerdeverfahren vor dem Verwaltungsgericht die Partei, welche nach den Vorschriften des Verwaltungsrechtspflegegesetzes kostenpflichtig ist.
+<sup>3</sup> Wird Entschädigung wegen enteignungsähnlicher Eigentumsbeschränkung geltend gemacht, so trägt die Verfahrenskosten a. im Schätzungsverfahren das beteiligte Gemeinwesen, es sei denn, der Ansprecher prozessiere mutwillig; b. im Beschwerdeverfahren vor dem Kantonsgericht die Partei, welche nach den Vorschriften des Verwaltungsrechtspflegegesetzes kostenpflichtig ist.
 
 <sup>4</sup> Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes.
 
@@ -814,9 +812,7 @@ d. § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoi
 
 <sup>1</sup> Der Regierungsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt die Entschädigungen und anderen Vergütungen für den Präsidenten, die Mitglieder und die Sekretäre der Schätzungskommission fest.
 
-<sup>2</sup> Das Verwaltungsgericht[^art_89-1] erlässt eine Verordnung über das Kanzlei- und Rechnungswesen der Schätzungskommission.
-
-[^art_89-1]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde der Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt.  
+<sup>2</sup> Das Kantonsgericht erlässt eine Verordnung über das Kanzlei- und Rechnungswesen der Schätzungskommission.
 
 ### § 89a[^art_89a-1] III. Amtsdauer bei den Erneuerungswahlen 2013 <a id="art-89a"></a>
 
