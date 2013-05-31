@@ -2,58 +2,68 @@
 canton: "LU"
 nr: "282"
 title: "Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen"
-short: "APV, AnwPV"
+short: "APV"
 link: "https://srl.lu.ch/app/de/texts_of_law/282"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2002-05-16"
 in_force_since: "2002-06-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 282 Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen 
+# Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen
 
-## vom 16. Mai 2002* (Stand 1. Januar 2013)
+(APV)
+
+vom 16.05.2002 (Stand 01.06.2013)
 
 Das Obergericht des Kantons Luzern,
 
-gestützt auf die §§ 3 Absatz 4, 4, 19 und 20 des Gesetzes über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002[^vom_16_mai_2002_stand_1_januar_2013-1],
+gestützt auf die §§ 3 Absatz 4, 4, 19 und 20 des Gesetzes über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002[^preamble-1],
 
 beschliesst:
 
-[^vom_16_mai_2002_stand_1_januar_2013-1]: SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^preamble-1]: SRL Nr. [280](https://srl.lu.ch/data/280/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## I. Geltungsbereich und allgemeine Bestimmungen
+## 1 Geltungsbereich und allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### § 1 Geltungsbereich <a id="art-1"></a>
 
-Geltungsbereich Die Verordnung regelt a. das Anwaltspraktikum, b. die Anwaltsprüfung, c. die Eignungsprüfung, d. das Prüfungsgespräch, e. die Prüfungsgebühren.
+<sup>1</sup> Die Verordnung regelt
+
+- a. das Anwaltspraktikum,
+- b. die Anwaltsprüfung,
+- c. die Eignungsprüfung,
+- d. das Prüfungsgespräch,
+- e. die Prüfungsgebühren.
 
 ### § 2 Zuständige Behörden <a id="art-2"></a>
 
-<sup>1</sup> Die Präsidentin oder der Präsident der Prüfungskommission entscheidet über Gesuche um Zulassung zum Anwaltspraktikum, zur Anwaltsprüfung, zur Eignungsprüfung und zum Prüfungsgespräch.[^art_2-1] 2
+<sup>1</sup> Die Präsidentin oder der Präsident der Prüfungskommission entscheidet über Gesuche um Zulassung zum Anwaltspraktikum, zur Anwaltsprüfung, zur Eignungsprüfung und zum Prüfungsgespräch.
 
 <sup>2</sup> Die Prüfungskommission führt die Anwaltsprüfung, die Eignungsprüfung und das Prüfungsgespräch durch.
 
 <sup>3</sup> Sie erteilt das Anwaltspatent.
 
-[^art_2-1]: Fassung gemäss Änderung vom 14. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 429).
+### § 3 Allgemeine Verfahrensvorschriften <a id="art-3"></a>
 
-### § 3 <a id="art-3"></a>
+<sup>1</sup> Soweit diese Verordnung oder übergeordnetes Recht keine besonderen Vorschriften enthält, findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_3-1] sinngemäss Anwendung.
 
-Allgemeine Verfahrensvorschriften Soweit diese Verordnung oder übergeordnetes Recht keine besonderen Vorschriften enthält, findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_3-1] sinngemäss Anwendung.
+[^art_3-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-[^art_3-1]: SRL Nr. 40
-
-## II. Anwaltspraktikum
+## 2 Anwaltspraktikum
 
 ### § 4 Zulassung <a id="art-4"></a>
 
-<sup>1</sup> Wer im Kanton Luzern ein Anwaltspraktikum absolvieren will, hat der Präsidentin oder dem Präsidenten der Prüfungskommission unter Angabe der vollständigen Personalien ein schriftliches Gesuch einzureichen.[^art_4-1]
+<sup>1</sup> Wer im Kanton Luzern ein Anwaltspraktikum absolvieren will, hat der Präsidentin oder dem Präsidenten der Prüfungskommission unter Angabe der vollständigen Personalien ein schriftliches Gesuch einzureichen.
 
-<sup>2</sup> Dem Gesuch sind beizulegen: a. ein Ausweis über den Erwerb des Lizentiates in Rechtswissenschaften einer schweizerischen Hochschule oder eines gleichwertigen Hochschuldiploms eines Staates, der mit der Schweiz die gegenseitige Anerkennung vereinbart hat, b. eine Bescheinigung der Handlungsfähigkeit, c. ein Auszug aus dem Strafregister, d. ein Auszug aus dem Betreibungsregister, e. eine kurze Darstellung des Lebenslaufs.
+<sup>2</sup> Dem Gesuch sind beizulegen:
 
-[^art_4-1]: Fassung gemäss Änderung vom 14. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 429).
+- a. ein Ausweis über den Erwerb des Lizentiates in Rechtswissenschaften einer schweizerischen Hochschule oder eines gleichwertigen Hochschuldiploms eines Staates, der mit der Schweiz die gegenseitige Anerkennung vereinbart hat,
+- b. eine Bescheinigung der Handlungsfähigkeit,
+- c. ein Auszug aus dem Strafregister,
+- d. ein Auszug aus dem Betreibungsregister,
+- e. eine kurze Darstellung des Lebenslaufs.
 
 ### § 5 Gestaltung <a id="art-5"></a>
 
@@ -61,11 +71,9 @@ Allgemeine Verfahrensvorschriften Soweit diese Verordnung oder übergeordnetes R
 
 <sup>2</sup> Die Praktikantin oder der Praktikant ist während mindestens neun Monaten bei einer registrierten Anwältin oder einem registrierten Anwalt auszubilden.
 
-<sup>3</sup> Während der restlichen Zeit können die Praktikantinnen und Praktikanten bei einem Gericht, der Staatsanwaltschaft, einer Strafuntersuchungsbehörde, einem Grundbuch- oder Konkursamt oder bei einem Rechtsdienst der kantonalen Verwaltung ausgebildet werden. 3
+<sup>3</sup> Während der restlichen Zeit können die Praktikantinnen und Praktikanten bei einem Gericht, der Staatsanwaltschaft, einer Strafuntersuchungsbehörde, einem Grundbuch- oder Konkursamt oder bei einem Rechtsdienst der kantonalen Verwaltung ausgebildet werden.
 
-<sup>4</sup> Die Präsidentin oder der Präsident der Prüfungskommission kann aus wichtigen Gründen eine andere Gestaltung des Anwaltspraktikums bewilligen. Einzelheiten der Praktikumsgestaltung regelt die Prüfungskommission in Richtlinien.[^art_5-1]
-
-[^art_5-1]: Fassung gemäss Änderung vom 14. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 429).
+<sup>4</sup> Die Präsidentin oder der Präsident der Prüfungskommission kann aus wichtigen Gründen eine andere Gestaltung des Anwaltspraktikums bewilligen. Einzelheiten der Praktikumsgestaltung regelt die Prüfungskommission in Richtlinien.
 
 ### § 6 Verlängerung <a id="art-6"></a>
 
@@ -73,11 +81,9 @@ Allgemeine Verfahrensvorschriften Soweit diese Verordnung oder übergeordnetes R
 
 <sup>2</sup> Nicht als Absenz gilt die Absolvierung eines Wiederholungs- oder Ergänzungskurses im Militärdienst und von analogen Diensten im Zivilschutz.
 
-### § 7[^art_7-1] <a id="art-7"></a>
+### § 7 Meldepflicht <a id="art-7"></a>
 
-Meldepflicht Die Praktikantinnen und Praktikanten haben der Präsidentin oder dem Präsidenten der Prüfungskommission den Beginn des Praktikums, den Wechsel der Stelle und Adressänderungen schriftlich mitzuteilen.
-
-[^art_7-1]: Fassung gemäss Änderung vom 14. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 429).
+<sup>1</sup> Die Praktikantinnen und Praktikanten haben der Präsidentin oder dem Präsidenten der Prüfungskommission den Beginn des Praktikums, den Wechsel der Stelle und Adressänderungen schriftlich mitzuteilen.
 
 ### § 8 Vertretungsbefugnis <a id="art-8"></a>
 
@@ -89,19 +95,20 @@ Meldepflicht Die Praktikantinnen und Praktikanten haben der Präsidentin oder de
 
 <sup>1</sup> Für die bei Gerichten und anderen staatlichen Behörden auszubildenden Praktikantinnen und Praktikanten schliesst die Dienststelle Personal[^art_9-1] schriftliche Verträge ab. In den Verträgen sind insbesondere die Arbeitszeit, die Probezeit, der Lohnanspruch, die Sozialzulagen, die Ferien, die Lohnfortzahlung und die Versicherungen zu regeln.
 
-<sup>2</sup> Über die Höhe der Entschädigung und bei Bedarf über andere Bereiche des Praktikums erlässt das Obergericht separate Richtlinien.
+<sup>2</sup> Über die Höhe der Entschädigung und bei Bedarf über andere Bereiche des Praktikums erlässt das Kantonsgericht[^art_9-2] separate Richtlinien.
 
-<sup>3</sup> Der Praktikumsvertrag mit den Anwältinnen und Anwälten kann frei gestaltet werden. 4
+<sup>3</sup> Der Praktikumsvertrag mit den Anwältinnen und Anwälten kann frei gestaltet werden.
 
-[^art_9-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
+[^art_9-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
+[^art_9-2]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 9, 10, 12 und 14 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 
-## III. Anwaltsprüfung
+## 3 Anwaltsprüfung
 
 ### § 10 Wahl der Prüfungskommission <a id="art-10"></a>
 
-<sup>1</sup> Das Obergericht wählt die Prüfungskommission und bezeichnet das Präsidium, das Vizepräsidium und einen Ausschuss.
+<sup>1</sup> Das Kantonsgericht wählt die Prüfungskommission und bezeichnet das Präsidium, das Vizepräsidium und einen Ausschuss.
 
-<sup>2</sup> Das Obergericht kann für eine Prüfungssession ausserordentliche Mitglieder bestellen.
+<sup>2</sup> Das Kantonsgericht kann für eine Prüfungssession ausserordentliche Mitglieder bestellen.
 
 ### § 11 Abnahme der Prüfung <a id="art-11"></a>
 
@@ -111,24 +118,29 @@ Meldepflicht Die Praktikantinnen und Praktikanten haben der Präsidentin oder de
 
 ### § 12 Präsidium <a id="art-12"></a>
 
-<sup>1</sup> Die Präsidentin oder der Präsident vertritt die Kommission nach aussen, namentlich auch gegenüber dem Obergericht.
+<sup>1</sup> Die Präsidentin oder der Präsident vertritt die Kommission nach aussen, namentlich auch gegenüber dem Kantonsgericht.
 
 <sup>2</sup> Sie oder er führt in der Regel den Vorsitz bei den Prüfungssessionen. Der Vorsitz kann der Vizepräsidentin oder dem Vizepräsidenten oder einem anderen Mitglied der Prüfungskommission übertragen werden.
 
-### § 13 <a id="art-13"></a>
+### § 13 Aktuariat <a id="art-13"></a>
 
-Aktuariat Die Aktuarin oder der Aktuar übernehmen die Aufgaben, die das Präsidium ihr oder ihm zuweist. Namentlich ist die Aktuarin oder der Aktuar verantwortlich für a. die Organisation der schriftlichen Prüfung und die Wahrnehmung der Aufsicht, b. die Organisation der mündlichen Prüfung, c. die Gewährung der Akteneinsicht, d. die Auszahlung der Entschädigungen durch die kantonale Gerichtskasse.
+<sup>1</sup> Die Aktuarin oder der Aktuar übernehmen die Aufgaben, die das Präsidium ihr oder ihm zuweist. Namentlich ist die Aktuarin oder der Aktuar verantwortlich für
+
+- a. die Organisation der schriftlichen Prüfung und die Wahrnehmung der Aufsicht,
+- b. die Organisation der mündlichen Prüfung,
+- c. die Gewährung der Akteneinsicht,
+- d. die Auszahlung der Entschädigungen durch die kantonale Gerichtskasse.
 
 ### § 14 Prüfungstermine, Zulassung <a id="art-14"></a>
 
-<sup>1</sup> Die Anwaltsprüfung wird in der Regel dreimal pro Jahr durchgeführt. Die Termine werden im Luzerner Kantonsblatt publiziert.[^art_14-1]
+<sup>1</sup> Die Anwaltsprüfung wird in der Regel dreimal pro Jahr durchgeführt. Die Termine werden im Luzerner Kantonsblatt publiziert.
 
-<sup>2</sup> Gesuche um Zulassung zur Anwaltsprüfung sind dem Obergericht in der Regel bis Ende November, Ende März oder Ende Juli einzureichen. Vorbehalten bleiben andere, im Kantonsblatt bekannt gegebene Termine.[^art_14-2] 5
+<sup>2</sup> Gesuche um Zulassung zur Anwaltsprüfung sind dem Kantonsgericht in der Regel bis Ende November, Ende März oder Ende Juli einzureichen. Vorbehalten bleiben andere, im Kantonsblatt bekannt gegebene Termine.
 
-<sup>3</sup> Dem Gesuch sind beizulegen: a. die Ausweise über das Anwaltspraktikum, b. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
+<sup>3</sup> Dem Gesuch sind beizulegen:
 
-[^art_14-1]: Fassung gemäss Änderung vom 23. März 2010, in Kraft seit dem 28. März 2010 (G 2010 59).
-[^art_14-2]: Fassung gemäss Änderung vom 23. März 2010, in Kraft seit dem 28. März 2010 (G 2010 59).
+- a. die Ausweise über das Anwaltspraktikum,
+- b. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
 
 ### § 15 Prüfungsteile <a id="art-15"></a>
 
@@ -142,11 +154,23 @@ Aktuariat Die Aktuarin oder der Aktuar übernehmen die Aufgaben, die das Präsid
 
 <sup>1</sup> Die Kandidatinnen und Kandidaten haben sich in ausreichendem Mass über die theoretischen und die praktischen juristischen Kenntnisse auszuweisen. Die Prüfung ist grundsätzlich auf die Tätigkeit der Anwältin oder des Anwalts ausgerichtet.
 
-<sup>2</sup> Massgebende Gesichtspunkte für die Bewertung der Kenntnisse nach Absatz 1 sind a. das juristische Wissen und Denkvermögen, b. die Qualität der Analyse von Sachverhalten, c. die logische und systematische Bearbeitung der gestellten Aufgabe, d. die sprachlichen Fähigkeiten, e. die Brauchbarkeit der Arbeit für den Auftraggeber.
+<sup>2</sup> Massgebende Gesichtspunkte für die Bewertung der Kenntnisse nach Absatz 1 sind
+
+- a. das juristische Wissen und Denkvermögen,
+- b. die Qualität der Analyse von Sachverhalten,
+- c. die logische und systematische Bearbeitung der gestellten Aufgabe,
+- d. die sprachlichen Fähigkeiten,
+- e. die Brauchbarkeit der Arbeit für den Auftraggeber.
 
 ### § 17 Prüfungsfächer <a id="art-17"></a>
 
-<sup>1</sup> Prüfungsfächer sind a. eidgenössisches und kantonales Privatrecht, b. eidgenössisches und kantonales Zivilprozess- und Schuldbetreibungs- und Konkursrecht, c. eidgenössisches und kantonales Straf- und Strafprozessrecht, d. eidgenössisches und kantonales Staats- und Verwaltungsrecht, e. Anwaltsrecht.
+<sup>1</sup> Prüfungsfächer sind
+
+- a. eidgenössisches und kantonales Privatrecht,
+- b. eidgenössisches und kantonales Zivilprozess- und Schuldbetreibungs- und Konkursrecht,
+- c. eidgenössisches und kantonales Straf- und Strafprozessrecht,
+- d. eidgenössisches und kantonales Staats- und Verwaltungsrecht,
+- e. Anwaltsrecht.
 
 <sup>2</sup> Zu den einzelnen Prüfungsfächern gehören auch das massgebende internationale Recht (Staatsverträge) und das interkantonale Recht (Konkordate).
 
@@ -154,7 +178,7 @@ Aktuariat Die Aktuarin oder der Aktuar übernehmen die Aufgaben, die das Präsid
 
 <sup>1</sup> In den einzelnen Prüfungsfächern können Fragen aus allen Rechtsbereichen gestellt werden.
 
-<sup>2</sup> Die Prüfungskommission bezeichnet in einer Richtlinie diejenigen Rechtsbereiche und Erlasse, bei denen in den einzelnen Prüfungsfächern das Schwergewicht liegt. 6
+<sup>2</sup> Die Prüfungskommission bezeichnet in einer Richtlinie diejenigen Rechtsbereiche und Erlasse, bei denen in den einzelnen Prüfungsfächern das Schwergewicht liegt.
 
 ### § 19 Hilfsmittel <a id="art-19"></a>
 
@@ -166,9 +190,7 @@ Aktuariat Die Aktuarin oder der Aktuar übernehmen die Aufgaben, die das Präsid
 
 <sup>1</sup> Die einzelnen Prüfungen des schriftlichen Teils und des mündlichen Teils werden von der Prüfungskommission als bestanden oder als nicht bestanden erklärt. Noten werden nicht erteilt.
 
-<sup>2</sup> Die Prüfungskommission qualifiziert aufgrund einer Gesamtbewertung überdurchschnittliche Prüfungsergebnisse mit dem Prädikat «mit gutem Erfolg» oder dem Prädikat «mit sehr gutem Erfolg».[^art_20-1]
-
-[^art_20-1]: Fassung gemäss Änderung vom 23. März 2010, in Kraft seit dem 28. März 2010 (G 2010 59).
+<sup>2</sup> Die Prüfungskommission qualifiziert aufgrund einer Gesamtbewertung überdurchschnittliche Prüfungsergebnisse mit dem Prädikat «mit gutem Erfolg» oder dem Prädikat «mit sehr gutem Erfolg».
 
 ### § 21 Schriftlicher Teil <a id="art-21"></a>
 
@@ -184,7 +206,7 @@ Aktuariat Die Aktuarin oder der Aktuar übernehmen die Aufgaben, die das Präsid
 
 <sup>1</sup> Die Präsidentin oder der Präsident bezeichnet für jede Klausurarbeit eine Hauptexpertin oder einen Hauptexperten und eine Nebenexpertin oder einen Nebenexperten.
 
-<sup>2</sup> Erklären diese die Klausurarbeit übereinstimmend als bestanden, hat es dabei sein Bewenden. In allen anderen Fällen ist die Klausurarbeit der gesamten Prüfungskommission zu unterbreiten. 7
+<sup>2</sup> Erklären diese die Klausurarbeit übereinstimmend als bestanden, hat es dabei sein Bewenden. In allen anderen Fällen ist die Klausurarbeit der gesamten Prüfungskommission zu unterbreiten.
 
 ### § 23 Mündlicher Teil <a id="art-23"></a>
 
@@ -210,31 +232,36 @@ Aktuariat Die Aktuarin oder der Aktuar übernehmen die Aufgaben, die das Präsid
 
 <sup>1</sup> Wer den schriftlichen Teil der Prüfung nicht besteht, hat Anspruch auf Einsicht in die eigenen Prüfungsakten.
 
-<sup>2</sup> Das Recht auf Akteneinsicht umfasst a. die Prüfungsaufgabe, b. die Prüfungsarbeit, c. das Lösungs- oder Bewertungskonzept.
+<sup>2</sup> Das Recht auf Akteneinsicht umfasst
+
+- a. die Prüfungsaufgabe,
+- b. die Prüfungsarbeit,
+- c. das Lösungs- oder Bewertungskonzept.
 
 ### § 27 Patenterteilung <a id="art-27"></a>
 
 <sup>1</sup> Die Prüfungskommission erteilt das Anwaltspatent den Kandidatinnen und Kandidaten, welche die Anwaltsprüfung bestanden haben.
 
-<sup>2</sup> Sie erhalten nach ihrer Wahl eine Patenturkunde oder eine Bescheinigung über die Erteilung des Anwaltspatentes. 8
+<sup>2</sup> Sie erhalten nach ihrer Wahl eine Patenturkunde oder eine Bescheinigung über die Erteilung des Anwaltspatentes.
 
-## IV. Eignungsprüfung
+## 4 Eignungsprüfung
 
-### § 28 <a id="art-28"></a>
+### § 28 Bundesgesetz <a id="art-28"></a>
 
-Bundesgesetz Die Zulassung zur Eignungsprüfung und ihr Gegenstand richten sich nach Artikel 31 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000[^art_28-1].
+<sup>1</sup> Die Zulassung zur Eignungsprüfung und ihr Gegenstand richten sich nach Artikel 31 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000[^art_28-1].
 
-[^art_28-1]: SR 935.61. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_28-1]: SR [935.61](https://db.clex.ch/link/Bund/935.61/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 29 Zulassung <a id="art-29"></a>
 
-<sup>1</sup> Wer eine Eignungsprüfung ablegen will, hat der Präsidentin oder dem Präsidenten der Prüfungskommission ein schriftliches Gesuch einzureichen.[^art_29-1]
+<sup>1</sup> Wer eine Eignungsprüfung ablegen will, hat der Präsidentin oder dem Präsidenten der Prüfungskommission ein schriftliches Gesuch einzureichen.
 
-<sup>2</sup> Dem Gesuch sind beizulegen a. die nach Artikel 31 Absatz 1 BGFA erforderlichen Bescheinigungen, b. eine Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse.
+<sup>2</sup> Dem Gesuch sind beizulegen
+
+- a. die nach Artikel 31 Absatz 1 BGFA erforderlichen Bescheinigungen,
+- b. eine Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse.
 
 <sup>3</sup> Bestehen Zweifel an der Erfüllung der Zulassungsvoraussetzungen, können weitere Bescheinigungen eingeholt und Abklärungen getroffen werden.
-
-[^art_29-1]: Fassung gemäss Änderung vom 14. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 429).
 
 ### § 30 Prüfungstermine <a id="art-30"></a>
 
@@ -248,23 +275,24 @@ Bundesgesetz Die Zulassung zur Eignungsprüfung und ihr Gegenstand richten sich 
 
 <sup>2</sup> Besonderes Gewicht ist bei allen Prüfungsfächern auf das kantonale Recht zu legen.
 
-<sup>3</sup> Die Eignungsprüfung kann zweimal wiederholt werden. 9
+<sup>3</sup> Die Eignungsprüfung kann zweimal wiederholt werden.
 
-## V. Prüfungsgespräch
+## 5 Prüfungsgespräch
 
-### § 32 <a id="art-32"></a>
+### § 32 Bundesgesetz <a id="art-32"></a>
 
-Bundesgesetz Die Zulassung zum Prüfungsgespräch und sein Gegenstand richten sich nach Artikel 30 Absatz 1b und Artikel 32 BGFA.
+<sup>1</sup> Die Zulassung zum Prüfungsgespräch und sein Gegenstand richten sich nach Artikel 30 Absatz 1b und Artikel 32 BGFA.
 
 ### § 33 Zulassung <a id="art-33"></a>
 
-<sup>1</sup> Bewerberinnen und Bewerber, welche seit mindestens drei Jahren in der öffentlichen Liste aufgeführt sind, können bei der Präsidentin oder dem Präsidenten der Prüfungskommission ein schriftliches Gesuch um Zulassung zum Prüfungsgespräch einreichen.[^art_33-1]
+<sup>1</sup> Bewerberinnen und Bewerber, welche seit mindestens drei Jahren in der öffentlichen Liste aufgeführt sind, können bei der Präsidentin oder dem Präsidenten der Prüfungskommission ein schriftliches Gesuch um Zulassung zum Prüfungsgespräch einreichen.
 
-<sup>2</sup> Dem Gesuch sind beizulegen a. eine Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse, b. eine Bescheinigung über die Tätigkeit im schweizerischen Recht.
+<sup>2</sup> Dem Gesuch sind beizulegen
+
+- a. eine Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse,
+- b. eine Bescheinigung über die Tätigkeit im schweizerischen Recht.
 
 <sup>3</sup> § 29 Absatz 3 findet sinngemäss Anwendung.
-
-[^art_33-1]: Fassung gemäss Änderung vom 14. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 429).
 
 ### § 34 Prüfungstermine <a id="art-34"></a>
 
@@ -278,7 +306,7 @@ Bundesgesetz Die Zulassung zum Prüfungsgespräch und sein Gegenstand richten si
 
 <sup>2</sup> Es dauert in der Regel zwei Stunden und kann einmal wiederholt werden.
 
-## VI. Prüfungsgebühren
+## 6 Prüfungsgebühren
 
 ### § 36 Gebühr für die Anwaltsprüfung und die Eignungsprüfung <a id="art-36"></a>
 
@@ -286,7 +314,7 @@ Bundesgesetz Die Zulassung zum Prüfungsgespräch und sein Gegenstand richten si
 
 <sup>2</sup> Wird die schriftliche Prüfung trotz Zulassung nicht angetreten, geht ein Betrag von 200 Franken an die Unkosten. Wird die mündliche Prüfung nicht angetreten, verfällt die ganze Gebühr.
 
-<sup>3</sup> Wird die schriftliche Prüfung nicht bestanden und auf eine Wiederholung verzichtet, erhält die Kandidatin oder der Kandidat 500 Franken zurückerstattet. 10
+<sup>3</sup> Wird die schriftliche Prüfung nicht bestanden und auf eine Wiederholung verzichtet, erhält die Kandidatin oder der Kandidat 500 Franken zurückerstattet.
 
 <sup>4</sup> Für die Wiederholung der ganzen schriftlichen Prüfung hat die Kandidatin oder der Kandidat 1000 Franken zu bezahlen. Ist die schriftliche Prüfung nur teilweise zu wiederholen, beträgt die Prüfungsgebühr 500 Franken.
 
@@ -298,11 +326,13 @@ Bundesgesetz Die Zulassung zum Prüfungsgespräch und sein Gegenstand richten si
 
 <sup>2</sup> Verzichtet die Bewerberin oder der Bewerber auf die Durchführung des Prüfungsgesprächs, geht ein Betrag von 200 Franken an die Unkosten.
 
-### § 38 <a id="art-38"></a>
+### § 38 Weitere Gebühren und Kosten <a id="art-38"></a>
 
-Weitere Gebühren und Kosten Für die übrigen in Anwendung dieser Verordnung erforderlichen Amtshandlungen richten sich die Kosten und Gebühren nach der Kostenverordnung des Obergerichts.
+<sup>1</sup> Für die übrigen in Anwendung dieser Verordnung erforderlichen Amtshandlungen richten sich die Kosten und Gebühren nach der Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justiz-Kostenverordnung)[^art_38-1].
 
-## VII. Schlussbestimmungen
+[^art_38-1]: SRL Nr. 265
+
+## 7 Schlussbestimmungen
 
 ### § 39 Übergangsordnung für die Anwaltsprüfungen <a id="art-39"></a>
 
@@ -310,7 +340,11 @@ Weitere Gebühren und Kosten Für die übrigen in Anwendung dieser Verordnung er
 
 <sup>2</sup> Hat eine Kandidatin oder ein Kandidat den schriftlichen Teil der Anwaltsprüfung nach bisherigem Recht nicht bestanden, so gilt für die Wiederholung des schriftlichen Teils unter Vorbehalt von Absatz 3 das neue Recht.
 
-<sup>3</sup> Im Einzelnen gilt für den Umfang der zu wiederholenden Prüfung Folgendes: a. Hätte die Kandidatin oder der Kandidat nach altem Recht die ganze schriftliche Prüfung wiederholen müssen, so muss in jedem Fall die ganze schriftliche Prüfung nach neuem Recht absolviert werden. b. Hat die Kandidatin oder der Kandidat nach bisheriger Prüfungsordnung eines der Fächer «eidgenössisches und kantonales Privatrecht» oder «eidgenössisches und kantonales Zivilprozessrecht sowie Schuldbetreibungs- und Konkursrecht» mit der Qualifikation «gut» oder besser bestanden, so muss die Klausurarbeit gemäss § 17 Absatz 1a und b nicht wiederholt werden, sofern die Arbeit der Kandidatin oder des Kandidaten im anderen Fach nach alter Prüfungsordnung mit «genügend» oder besser qualifiziert wurde. c. Hat die Kandidatin oder der Kandidat nach bisheriger Prüfungsordnung das Fach «eidgenössisches und kantonales Strafrecht und Strafprozessrecht» oder das Fach «eidgenössisches und kantonales Staats- und Verwaltungsrecht» mit der Qualifikation «gut» oder besser bestanden, so muss die entsprechende Klausurarbeit nicht wiederholt werden. 11
+<sup>3</sup> Im Einzelnen gilt für den Umfang der zu wiederholenden Prüfung Folgendes:
+
+- a. Hätte die Kandidatin oder der Kandidat nach altem Recht die ganze schriftliche Prüfung wiederholen müssen, so muss in jedem Fall die ganze schriftliche Prüfung nach neuem Recht absolviert werden.
+- b. Hat die Kandidatin oder der Kandidat nach bisheriger Prüfungsordnung eines der Fächer «eidgenössisches und kantonales Privatrecht» oder «eidgenössisches und kantonales Zivilprozessrecht sowie Schuldbetreibungs- und Konkursrecht» mit der Qualifikation «gut» oder besser bestanden, so muss die Klausurarbeit gemäss § 17 Absatz 1a und b nicht wiederholt werden, sofern die Arbeit der Kandidatin oder des Kandidaten im anderen Fach nach alter Prüfungsordnung mit «genügend» oder besser qualifiziert wurde.
+- c. Hat die Kandidatin oder der Kandidat nach bisheriger Prüfungsordnung das Fach «eidgenössisches und kantonales Strafrecht und Strafprozessrecht» oder das Fach «eidgenössisches und kantonales Staats- und Verwaltungsrecht» mit der Qualifikation «gut» oder besser bestanden, so muss die entsprechende Klausurarbeit nicht wiederholt werden.
 
 ### § 40 Inkrafttreten <a id="art-40"></a>
 
@@ -318,9 +352,7 @@ Weitere Gebühren und Kosten Für die übrigen in Anwendung dieser Verordnung er
 
 <sup>2</sup> Die Verordnung über die Prüfung der Rechtsanwälte vom 17. Juni 1982[^art_40-1] und das Reglement für die Anwaltsprüfungen im Kanton Luzern vom 5. August 1983[^art_40-2] werden aufgehoben. Vorbehalten bleibt § 39.
 
-Luzern, 16. Mai 2002
-
-Im Namen des Obergerichts Der Präsident: Michael Kreienbühl Der Kanzleichef: Marco Meier
-
 [^art_40-1]: G 1982 189 (SRL Nr. 282)
 [^art_40-2]: Dieses Reglement wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.
+
+G 2002 155
