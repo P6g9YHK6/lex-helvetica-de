@@ -3,7 +3,7 @@ canton: "LU"
 nr: "26"
 title: "Informatikgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/26"
-version_date: "2007-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2005-03-07"
 in_force_since: "2005-07-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 26 Informatikgesetz 
 
-## vom 7. März 2005* (Stand 1. Januar 2007)
+## vom 7. März 2005* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Januar 2004[^vom_7_märz_2005_stand_1_januar_2007-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 27. Januar 2004[^vom_7_märz_2005_stand_1_juni_2013-1],
 
 beschliesst:
 
-[^vom_7_märz_2005_stand_1_januar_2007-1]: GR 2005 22
+[^vom_7_märz_2005_stand_1_juni_2013-1]: GR 2005 22
 
 ## I. Allgemeine Bestimmungen
 
@@ -62,9 +62,9 @@ Zweck Dieses Gesetz legt die Organisation der Informatik fest und regelt den Ein
 
 <sup>2</sup> Der Informatikeinsatz muss wirtschaftlich sein, der Erfüllung der öffentlichen Aufgaben dienen und den Bedürfnissen der Benutzerinnen und Benutzer entsprechen.
 
-<sup>3</sup> Techniken, die geeignet sind, aus Daten oder Personendaten besonders schützenswerte Personendaten oder Persönlichkeitsprofile herzustellen, dürfen nur dann eingesetzt werden, wenn die Voraussetzungen gemäss § 5 Absatz 2 des Datenschutzgesetzes[^art_4-1]  erfüllt sind. 3
+<sup>3</sup> Techniken, die geeignet sind, aus Daten oder Personendaten besonders schützenswerte Personendaten oder Persönlichkeitsprofile herzustellen, dürfen nur dann eingesetzt werden, wenn die Voraussetzungen gemäss § 5 Absatz 2 des Datenschutzgesetzes[^art_4-1] erfüllt sind. 3
 
-[^art_4-1]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.  
+[^art_4-1]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## II. Zentrale Datenbanken und Abrufverfahren
 
@@ -74,9 +74,11 @@ Zweck Dieses Gesetz legt die Organisation der Informatik fest und regelt den Ein
 
 <sup>2</sup> Die Errichtung und der Betrieb zentraler Datenbanken setzen eine zwischen den angeschlossenen Organen und dem Betreiber abgeschlossene und durch die zuständigen Behörden genehmigte Leistungsvereinbarung voraus. Diese regelt mindestens folgende Punkte: a. Struktur der zentralen Datenbank, b. Inhalt der Datenbank insbesondere in Bezug auf Personendaten, c. verwendete Techniken, einschliesslich Entwicklung und Wartung, d. Zugriffsverwaltung, e. Sicherheits- und Datenlöschkonzept, f. Standort der Hardware, g. Kontrollrechte und -pflichten, h. Verantwortlichkeiten, i. Publikation gemäss § 10.
 
-<sup>3</sup> Der Regierungsrat kann, nachdem er die Stellungnahme des oder der Beauftragten für den Datenschutz eingeholt hat, vor Inkrafttreten eines formellen Gesetzes eine zentrale Datenbank mit besonders schützenswerten Personendaten oder Persönlichkeitsprofilen während einer einmaligen befristeten Zeitspanne von höchstens fünf Jahren bewilligen, wenn a. die Aufgaben, die diese Bearbeitung erforderlich machen, in einem formellen Gesetz geregelt sind, b. ausreichende Massnahmen zur Verhinderung von Persönlichkeitsverletzungen getroffen werden, c. die praktische Umsetzung einer Datenbearbeitung vor Inkrafttreten eines formellen Gesetzes zwingend eine Testphase erfordert und d. die Zustimmung des zuständigen obersten Gerichtes vorliegt für den Fall, dass an der zentralen Datenbank ausschliesslich Organe des kantonalen Gerichtswesens beteiligt sind.
+<sup>3</sup> Der Regierungsrat kann, nachdem er die Stellungnahme des oder der Beauftragten für den Datenschutz eingeholt hat, vor Inkrafttreten eines formellen Gesetzes eine zentrale Datenbank mit besonders schützenswerten Personendaten oder Persönlichkeitsprofilen während einer einmaligen befristeten Zeitspanne von höchstens fünf Jahren bewilligen, wenn a. die Aufgaben, die diese Bearbeitung erforderlich machen, in einem formellen Gesetz geregelt sind, b. ausreichende Massnahmen zur Verhinderung von Persönlichkeitsverletzungen getroffen werden, c. die praktische Umsetzung einer Datenbearbeitung vor Inkrafttreten eines formellen Gesetzes zwingend eine Testphase erfordert und d. die Zustimmung des Kantonsgerichtes[^art_5-1] vorliegt für den Fall, dass an der zentralen Datenbank ausschliesslich Organe des kantonalen Gerichtswesens beteiligt sind.
 
 <sup>4</sup> Wird eine zentrale Datenbank gestützt auf eine Bewilligung gemäss Absatz 3 betrieben, orientieren die an der zentralen Datenbank angeschlossenen Organe den Regierungsrat jährlich über den Stand der Projektarbeiten und über die Notwendigkeit der Weiterführung des Betriebs. 4
+
+[^art_5-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 5 und 17 die Bezeichnungen «zuständiges oberstes Gericht» und «oberste Gerichte» durch «Kantonsgericht» ersetzt. 
 
 ### § 6 Betreiber <a id="art-6"></a>
 
@@ -168,7 +170,7 @@ Abrufverfahren Teil II dieses Gesetzes ist auf die Errichtung und den Betrieb vo
 
 <sup>2</sup> Der Regierungsrat bezeichnet die Organe der Informatik und bestimmt deren grundsätzliche Aufgaben, Funktionen und Zuständigkeiten.
 
-<sup>3</sup> Die Departementsinformatik ist unter Berücksichtigung der strategischen Vorgabe der Konzerninformatik Sache der Departemente, der Staatskanzlei sowie der obersten Gerichte.
+<sup>3</sup> Die Departementsinformatik ist unter Berücksichtigung der strategischen Vorgabe der Konzerninformatik Sache der Departemente, der Staatskanzlei sowie des Kantonsgerichtes.
 
 ## V. Informatiksicherheit
 
@@ -206,7 +208,7 @@ Abrufverfahren Teil II dieses Gesetzes ist auf die Errichtung und den Betrieb vo
 
 ### § 22 <a id="art-22"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_22-1]  geändert: a. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_22-2] , b. Gesetz über die Kantonspolizei vom 27. Januar 1998[^art_22-3] .
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_22-1] geändert: a. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_22-2], b. Gesetz über die Kantonspolizei vom 27. Januar 1998[^art_22-3].
 
 [^art_22-1]: Die Erlassänderungen, die der Grosse Rat am 7. März 2005 zusammen mit dem Informatikgesetz beschlossen hat, bilden gemäss § 22 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Mai 2005 in der Gesetzessammlung veröffentlicht wurde (G 2005 96). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
 [^art_22-2]: SRL Nr. 38
@@ -222,14 +224,14 @@ Abrufverfahren Teil II dieses Gesetzes ist auf die Errichtung und den Betrieb vo
 
 <sup>4</sup> Der oder die Beauftragte für den Datenschutz organisiert den Datenschutzunterricht. Dieser kann durch Dritte erteilt werden.
 
-<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches[^art_23-2] . 10
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches[^art_23-2]. 10
 
 [^art_23-1]: Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 [^art_23-2]: SR 311.0
 
 ### § 24 <a id="art-24"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Juli 2005 in Kraft. Es unterliegt dem fakultativen Referendum[^art_24-1] .
+Inkrafttreten Das Gesetz tritt am 1. Juli 2005 in Kraft. Es unterliegt dem fakultativen Referendum[^art_24-1].
 
 Luzern, 7. März 2005
 
