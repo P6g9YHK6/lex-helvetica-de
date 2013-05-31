@@ -2,9 +2,9 @@
 canton: "LU"
 nr: "732"
 title: "Verordnung über Grundeigentümer-Beiträge an öffentliche Werke"
-short: "Perimeterverordnung"
+short: "Perimeterverordnung, PV"
 link: "https://srl.lu.ch/app/de/texts_of_law/732"
-version_date: "2008-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "1969-10-16"
 in_force_since: "2005-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 732 Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) 
 
-## vom 16. Oktober 1969* (Stand 1. Januar 2008)
+## vom 16. Oktober 1969* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 112 des Planungs- und Baugesetzes (PBG) vom 7. März 1989[^vom_16_oktober_1969_stand_1_januar_2008-1] , auf Antrag des Baudepartementes, [^vom_16_oktober_1969_stand_1_januar_2008-2]
+gestützt auf § 112 des Planungs- und Baugesetzes (PBG) vom 7. März 1989[^vom_16_oktober_1969_stand_1_juni_2013-1], auf Antrag des Baudepartementes,[^vom_16_oktober_1969_stand_1_juni_2013-2]
 
 beschliesst:
 
-[^vom_16_oktober_1969_stand_1_januar_2008-1]: SRL Nr. 735
-[^vom_16_oktober_1969_stand_1_januar_2008-2]: Fassung des Ingresses gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164). 
+[^vom_16_oktober_1969_stand_1_juni_2013-1]: SRL Nr. 735
+[^vom_16_oktober_1969_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164). 
 
 ## Erster Abschnitt: Geltungsbereich
 
@@ -30,13 +30,12 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung gilt für Grundeigentümer-Beiträge an öffentliche Werke von Gemeinden, Gemeindeverbänden und Genossenschaften, soweit nicht abweichende gesetzliche Vorschriften bestehen.[^art_1-1]
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen der kantonalen Bodenverbesserungsverordnung .
-
-<sup>4</sup>
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen der kantonalen Bodenverbesserungsverordnung[^art_1-2].
 
 [^art_1-1]: Fassung gemäss Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608).
+[^art_1-2]: SRL Nr. 921
 
-### § 2 [^art_2-1] <a id="art-2"></a>
+### § 2[^art_2-1] <a id="art-2"></a>
 
 Beiträge an private Werke Für die Verteilung der Kosten privater Werke (Privatstrassen und private Güterstrassen im Sinn des Strassengesetzes, private Anlagen im Sinn der Bodenverbesserungsverord- 2
 
@@ -69,9 +68,7 @@ nung) auf die interessierten Grundeigentümer können die zuständigen Instanzen
 [^art_5-1]: Gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164), wurde Absatz 1 neu gefasst, Absatz 2 aufgehoben, und der bisherige Absatz 3 wurde zu Absatz 2. 
 [^art_5-2]: Gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164), wurde Absatz 1 neu gefasst, Absatz 2 aufgehoben, und der bisherige Absatz 3 wurde zu Absatz 2. 
 
-#### § 6 [^art_6-1] <a id="art-6"></a>
-
-Zuständigkeit
+#### § 6[^art_6-1] Zuständigkeit <a id="art-6"></a>
 
 <sup>1</sup> Die Gemeinde fasst im Einzelfall nach Massgabe des kantonalen und kommunalen Rechts darüber Beschluss, in welchem Umfang die Kosten von ihr getragen werden und wie gross der Kostenanteil ist, der gesamthaft von den Beitragspflichtigen zu leisten ist. Als Kosten gelten dabei die nach Abzug allfälliger Leistungen von Bund, Kanton usw. verbleibenden Kosten.
 
@@ -85,20 +82,20 @@ Zuständigkeit
 
 - 1. Grundlagen
 
-Grundlagen für die Berechnung der Höhe des einzelnen Beitrags bilden a. die Fläche, der Katasterwert, der Gebäudeversicherungswert oder ein anderes geeignetes Grundmass, b. die Klassenzahl des von der Gemeinde als beitragspflichtig erachteten Grundstücks oder Grundstückteils[^art_7-2] .
+Grundlagen für die Berechnung der Höhe des einzelnen Beitrags bilden a. die Fläche, der Katasterwert, der Gebäudeversicherungswert oder ein anderes geeignetes Grundmass, b. die Klassenzahl des von der Gemeinde als beitragspflichtig erachteten Grundstücks oder Grundstückteils[^art_7-2].
 
 [^art_7-1]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164).
 [^art_7-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-#### § 8 <a id="art-8"></a>
+#### § 8[^art_8-1] <a id="art-8"></a>
 
 - a. Grundmass
-
-<sup>11</sup>
 
 <sup>1</sup> Die Gemeinde legt für die Beitragsberechnung beim einzelnen Werk dasjenige Grundmass fest, das eine sachgerechte Verteilung der Beitragspflicht ermöglicht.
 
 <sup>2</sup> Entstehen den interessierten Grundstücken aus dem öffentlichen Werk verschiedenartige Sondervorteile, kann die Gemeinde entsprechende Kostengruppen bilden. Für einzelne Kostengruppen können unterschiedliche Grundmasse festgelegt werden. 4
+
+[^art_8-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 #### § 9[^art_9-1] <a id="art-9"></a>
 
@@ -142,42 +139,39 @@ d. insbesondere bei Wasserbauprojekten:
 
 [^art_9-1]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164).
 
-#### 15
-
-##### § 10 <a id="art-10"></a>
+#### § 10 <a id="art-10"></a>
 
 - 2. Art der Berechnung
 
 <sup>1</sup> Der Zahlenwert des Grundmasses (§ 8) des beitragspflichtigen Grundstücks oder Grundstückteils multipliziert mit der Klassenzahl (§ 9) ergibt die Anzahl Teilereinheiten. Die so errechnete anteilmässige Beitragspflicht des Grundstücks kann als Prozentzahl dargestellt werden.[^art_10-1]
 
-<sup>2</sup> Weichen ähnlich interessierte Grundstücke in der anteilmässigen Beitragspflicht erheblich voneinander ab und können diese Abweichungen auch mit der Wahl eines anderen Grundmasses nicht beseitigt werden, ist die Anzahl Teilereinheiten so zu korrigieren, dass eine gerechte Aufteilung der Beitragspflicht entsteht. Entsprechende Korrekturen im Kostenverteiler sind zu begründen. [^art_10-2]
+<sup>2</sup> Weichen ähnlich interessierte Grundstücke in der anteilmässigen Beitragspflicht erheblich voneinander ab und können diese Abweichungen auch mit der Wahl eines anderen Grundmasses nicht beseitigt werden, ist die Anzahl Teilereinheiten so zu korrigieren, dass eine gerechte Aufteilung der Beitragspflicht entsteht. Entsprechende Korrekturen im Kostenverteiler sind zu begründen.[^art_10-2]
 
-<sup>3</sup> Der von den Kosten des öffentlichen Werkes auf die beitragspflichtigen Grundstücke gesamthaft entfallende Anteil dividiert durch die Gesamtzahl der Teilereinheiten aller Grundstücke oder Grundstückteile ergibt den pro Teilereinheit zu leistenden Beitrag.
+<sup>3</sup> Der von den Kosten des öffentlichen Werkes auf die beitragspflichtigen Grundstücke gesamthaft entfallende Anteil dividiert durch die Gesamtzahl der Teilereinheiten aller Grundstücke oder Grundstückteile ergibt den pro Teilereinheit zu leistenden Beitrag.[^art_10-3]
 
-<sup>4</sup> Der pro Teilereinheit zu leistende Beitrag multipliziert mit der Anzahl Teilereinheiten des Grundstückes ergibt den pro Grundstück oder Grundstückteil zu bezahlenden Beitrag. [^art_10-3]
+<sup>4</sup> Der pro Teilereinheit zu leistende Beitrag multipliziert mit der Anzahl Teilereinheiten des Grundstückes ergibt den pro Grundstück oder Grundstückteil zu bezahlenden Beitrag.[^art_10-4]
 
 [^art_10-1]: Gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164), wurde Absatz 1 neu gefasst, Absatz 2 eingefügt, und die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. 
 [^art_10-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 [^art_10-3]: Gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164), wurde Absatz 1 neu gefasst, Absatz 2 eingefügt, und die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. 
+[^art_10-4]: Gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164), wurde Absatz 1 neu gefasst, Absatz 2 eingefügt, und die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. 
 
-##### § 11 <a id="art-11"></a>
+#### § 11 <a id="art-11"></a>
 
 - 3. Andere Beitragsberechnung
 
 <sup>1</sup> Die Gemeinde kann die Höhe der Beiträge auf andere Weise berechnen, sofern alle Beteiligten einverstanden sind.[^art_11-1]
 
-<sup>2</sup> Sind die Eigentümer beitragspflichtiger Grundstücke Mitglieder einer Genossenschaft gemäss den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (EGZGB) [^art_11-2], so genügt die Zustimmung der Mehrheit der Genossenschaftsmitglieder. Die Genossenschaftsstatuten können vorsehen, dass für diesen Beschluss ein qualifiziertes Mehr notwendig ist.[^art_11-3]
+<sup>2</sup> Sind die Eigentümer beitragspflichtiger Grundstücke Mitglieder einer Genossenschaft gemäss den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (EGZGB)[^art_11-2], so genügt die Zustimmung der Mehrheit der Genossenschaftsmitglieder. Die Genossenschaftsstatuten können vorsehen, dass für diesen Beschluss ein qualifiziertes Mehr notwendig ist.[^art_11-3] 6
 
-<sup>3</sup> Stimmen alle Beteiligten dem Ergebnis der anteilmässigen Beitragsberechnung unterschriftlich zu, so hat diese Vereinbarung die Wirkungen eines rechtskräftigen Kosten- 6
-
-verteilers im Sinn der §§ 20 ff. Die Vereinbarung ist von der Gemeinde zu genehmigen.[^art_11-4]
+<sup>3</sup> Stimmen alle Beteiligten dem Ergebnis der anteilmässigen Beitragsberechnung unterschriftlich zu, so hat diese Vereinbarung die Wirkungen eines rechtskräftigen Kostenverteilers im Sinn der §§ 20 ff. Die Vereinbarung ist von der Gemeinde zu genehmigen.[^art_11-4]
 
 [^art_11-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 [^art_11-2]: SRL Nr. 200
 [^art_11-3]: Fassung gemäss Änderung vom 25. September 2001, in Kraft seit dem 1. Januar 2002 (G 2001 469). 
 [^art_11-4]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-##### § 12 Entstehen <a id="art-12"></a>
+#### § 12 Entstehen <a id="art-12"></a>
 
 <sup>1</sup> Die Beitragspflicht entsteht mit der Inbetriebnahme des Werkes oder, im Falle von § 14, mit der Inbetriebnahme einzelner Etappen.
 
@@ -185,20 +179,19 @@ verteilers im Sinn der §§ 20 ff. Die Vereinbarung ist von der Gemeinde zu gene
 
 [^art_12-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-##### § 12a Nachträgliche Beitragspflicht <a id="art-12a"></a>
-
-<sup>22</sup>
+#### § 12a[^art_12a-1] Nachträgliche Beitragspflicht <a id="art-12a"></a>
 
 <sup>1</sup> Erwachsen später weiteren Grundstücken Vorteile aus einem öffentlichen Werk oder ändern sich bei einem beitragspflichtigen Grundstück die für die Beitragsberechnung massgebenden Verhältnisse wesentlich (Neubauten oder bauliche Veränderungen, Änderung der Nutzungsvorschriften usw.), so ist die Beitragspflicht für die Baukosten nachträglich angemessen festzulegen.
 
-<sup>2</sup> Die Gemeinde stellt nach den Vorschriften der §§ 20 ff. einen neuen Kostenverteiler auf, der im Sinn von § 21 allen Eigentümern von beitragspflichtigen Grundstücken mitzuteilen ist. Gegenstand des Einspracheverfahrens bilden die neue Abgrenzung des beitragspflichtigen Gebiets und die Höhe der anteilmässigen Beitragspflicht der neu beurteilten Grundstücke.[^art_12a-1]
+<sup>2</sup> Die Gemeinde stellt nach den Vorschriften der §§ 20 ff. einen neuen Kostenverteiler auf, der im Sinn von § 21 allen Eigentümern von beitragspflichtigen Grundstücken mitzuteilen ist. Gegenstand des Einspracheverfahrens bilden die neue Abgrenzung des beitragspflichtigen Gebiets und die Höhe der anteilmässigen Beitragspflicht der neu beurteilten Grundstücke.[^art_12a-2]
 
 <sup>3</sup> Der nachträgliche Beitrag, der von den Eigentümern der neu beurteilten Grundstücke an die Baukosten zu bezahlen ist, vermindert sich für jedes Jahr, das seit Inbetriebnahme des öffentlichen Werks verflossen ist, um fünf Prozent. Bereits bezahlte Baukostenbeiträge sind ohne Zins und nicht indexiert in Abzug zu bringen.
 
-<sup>4</sup> Die Gemeinde hat die ihr aus der nachträglichen Beitragspflicht zufliessenden Beträge nach Massgabe des seinerzeitigen Kostenverteilers auf die bisher beitragspflichtigen Grundeigentümer zu verteilen. Beträge von weniger als 100 Franken pro Berechtigten bleiben der Gemeinde für Erschliessungsaufwendungen. Vorbehalten bleibt § 31.[^art_12a-2] 7
+<sup>4</sup> Die Gemeinde hat die ihr aus der nachträglichen Beitragspflicht zufliessenden Beträge nach Massgabe des seinerzeitigen Kostenverteilers auf die bisher beitragspflichtigen Grundeigentümer zu verteilen. Beträge von weniger als 100 Franken pro Berechtigten bleiben der Gemeinde für Erschliessungsaufwendungen. Vorbehalten bleibt § 31.[^art_12a-3] 7
 
-[^art_12a-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_12a-1]: Der am 11. Mai 1973, in Kraft seit dem 1. Juni 1973 (V XVIII 657), eingefügte § 12bis wurde durch Änderung vom 13. Juli 1981 (G 1981 112) neu als § 12a bezeichnet und gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164), neu gefasst. 
 [^art_12a-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_12a-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ### §§ 12b–12c[^12b_12c25-1]
 
@@ -232,15 +225,13 @@ Etappenweiser Bezug der Beiträge Wird der Bau eines öffentlichen Werkes etappe
 
 #### § 17[^art_17-1] <a id="art-17"></a>
 
-Pfandrecht Die Gemeinde hat für ihre Beitragsforderungen ein gesetzliches Pfandrecht, soweit es in den einschlägigen Gesetzen vorgesehen ist.
+Pfandrecht Die Gemeinde hat für ihre Beitragsforderungen ein gesetzliches Pfandrecht, soweit es in den einschlägigen Gesetzen vorgesehen ist. 8
 
 [^art_17-1]: Fassung gemäss Änderung vom 25. September 2001, in Kraft seit dem 1. Januar 2002 (G 2001 469). 
 
 #### § 18 <a id="art-18"></a>
 
-Rechtsöffnungstitel Die rechtskräftige Beitragsverfügung (Rechnung) bildet in Verbindung mit dem rechtskräftigen Kostenverteiler einen definitiven Rechtsöffnungstitel gemäss Art. 80 Abs. 2 8
-
-des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_18-1] und § 22 Abs. 1 lit. c des kantonalen Anwendungsgesetzes[^art_18-2] .
+Rechtsöffnungstitel Die rechtskräftige Beitragsverfügung (Rechnung) bildet in Verbindung mit dem rechtskräftigen Kostenverteiler einen definitiven Rechtsöffnungstitel gemäss Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_18-1] und § 22 Abs. 1 lit. c des kantonalen Anwendungsgesetzes[^art_18-2].
 
 [^art_18-1]: SR 281.1
 [^art_18-2]: SRL Nr. 290
@@ -265,11 +256,9 @@ des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_18-1] und § 22 Abs. 
 
 <sup>4.</sup> vollständige Beitragstabelle mit folgenden Kolonnen: beitragspflichtiges Grundstück, Eigentümer, Zahlenwert des Grundmasses, Klasse, Anzahl Teilereinheiten, mutmasslicher Beitrag oder prozentuale Beitragspflicht;[^art_20-2] 5. Hinweis auf eine allfällige Planauflage gemäss § 21 Abs. 2;
 
-<sup>6.</sup> Hinweis auf das Einspracherecht gemäss § 22.
+<sup>6.</sup> Hinweis auf das Einspracherecht gemäss § 22. 9
 
-<sup>2</sup> Die beitragspflichtig erklärten Grundstücke oder Grundstückteile sind in einem Beitragsplan (Situationsplan) deutlich zu kennzeichnen. Die Gemeinde kann bei öffentlichen Werken wie Güterstrassen in nicht vermessenen Gebieten ausserhalb des Bauge- 9
-
-bietes von der Ausarbeitung eines Beitragsplanes absehen, wenn für die Beitragsberechnung nicht auf die Grundstückfläche abgestellt wird und der Kreis der beitragspflichtigen Grundstücke sonstwie eindeutig feststellbar ist.[^art_20-3]
+<sup>2</sup> Die beitragspflichtig erklärten Grundstücke oder Grundstückteile sind in einem Beitragsplan (Situationsplan) deutlich zu kennzeichnen. Die Gemeinde kann bei öffentlichen Werken wie Güterstrassen in nicht vermessenen Gebieten ausserhalb des Baugebietes von der Ausarbeitung eines Beitragsplanes absehen, wenn für die Beitragsberechnung nicht auf die Grundstückfläche abgestellt wird und der Kreis der beitragspflichtigen Grundstücke sonstwie eindeutig feststellbar ist.[^art_20-3]
 
 [^art_20-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 [^art_20-2]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164).
@@ -283,7 +272,7 @@ bietes von der Ausarbeitung eines Beitragsplanes absehen, wenn für die Beitrags
 
 [^art_21-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-#### § 22 [^art_22-1] <a id="art-22"></a>
+#### § 22[^art_22-1] <a id="art-22"></a>
 
 Einsprache Die Grundeigentümer können gegen die Abgrenzung des beitragspflichtigen Gebietes sowie gegen die Höhe der anteilmässigen Beitragspflicht innert 30 Tagen seit Zustellung des Kostenverteilers Einsprache im Sinne des Verwaltungsrechtspflegegesetzes erheben.
 
@@ -291,53 +280,48 @@ Einsprache Die Grundeigentümer können gegen die Abgrenzung des beitragspflicht
 
 #### § 23 Eintritt der Rechtskraft; Rechtsmittel[^art_23-1] <a id="art-23"></a>
 
-<sup>1</sup> Die im Kostenverteiler festgelegte anteilmässige Beitragspflicht wird, soweit sie nicht mit Einsprache angefochten worden ist, mit dem Ablauf der Einsprachefrist rechtskräftig; vorbehalten bleibt Abs. 4. [^art_23-2]
+<sup>1</sup> Die im Kostenverteiler festgelegte anteilmässige Beitragspflicht wird, soweit sie nicht mit Einsprache angefochten worden ist, mit dem Ablauf der Einsprachefrist rechtskräftig; vorbehalten bleibt Abs. 4.[^art_23-2]
 
-<sup>2</sup> Über die Einsprachen, die nicht auf gütlichem Wege erledigt werden können, entscheidet die für die Aufstellung des Kostenverteilers zuständige Stelle der Gemeinde. Wird die Höhe der anteilmässigen Beitragspflicht eines Dritten angefochten, so ist dieser vor dem Entscheid anzuhören; der Entscheid ist auch ihm mitzuteilen. [^art_23-3]
+<sup>2</sup> Über die Einsprachen, die nicht auf gütlichem Wege erledigt werden können, entscheidet die für die Aufstellung des Kostenverteilers zuständige Stelle der Gemeinde. Wird die Höhe der anteilmässigen Beitragspflicht eines Dritten angefochten, so ist dieser vor dem Entscheid anzuhören; der Entscheid ist auch ihm mitzuteilen.[^art_23-3]
 
-<sup>3</sup> Gegen den Einspracheentscheid kann innert 30 Tagen Verwaltungsgerichtsbeschwerde eingereicht werden. [^art_23-4]
+<sup>3</sup> Gegen den Einspracheentscheid kann innert 30 Tagen Verwaltungsgerichtsbeschwerde beim Kantonsgericht eingereicht werden.[^art_23-4] 10
 
-<sup>4</sup> Die entscheidende Instanz hebt den Kostenverteiler von Amtes wegen ganz oder teilweise auf, wenn a. der Einsprache- oder Beschwerdeentscheid wesentliche Änderungen in der anteilmässigen Beitragspflicht ergibt, die im Vergleich zu den nicht angefochtenen Beitragspflichten zu erheblichen Ungerechtigkeiten führen; 10
-
-b. sich bei der Beurteilung der Einsprache oder der Verwaltungsgerichtsbeschwerde ergibt, dass bei Erlass des Kostenverteilers Verfahrensgrundsätze in erheblicher Weise verletzt worden sind.[^art_23-5]
+<sup>4</sup> Die entscheidende Instanz hebt den Kostenverteiler von Amtes wegen ganz oder teilweise auf, wenn a. der Einsprache- oder Beschwerdeentscheid wesentliche Änderungen in der anteilmässigen Beitragspflicht ergibt, die im Vergleich zu den nicht angefochtenen Beitragspflichten zu erheblichen Ungerechtigkeiten führen; b. sich bei der Beurteilung der Einsprache oder der Verwaltungsgerichtsbeschwerde ergibt, dass bei Erlass des Kostenverteilers Verfahrensgrundsätze in erheblicher Weise verletzt worden sind.[^art_23-5]
 
 [^art_23-1]: Fassung gemäss Änderung vom 11. Mai 1973, in Kraft seit dem 1. Juni 1973 (V XVIII 657).
 [^art_23-2]: Gemäss Änderung vom 13. Juli 1981, in Kraft seit dem 1. August 1981 (G 1981 112), wurde Absatz 1 neu gefasst und Absatz 4 eingefügt. 
 [^art_23-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-[^art_23-4]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_23-4]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 [^art_23-5]: Gemäss Änderung vom 13. Juli 1981, in Kraft seit dem 1. August 1981 (G 1981 112), wurde Absatz 1 neu gefasst und Absatz 4 eingefügt. 
 
-#### 45
+#### § 24[^art_24-1] Beitragsverfügung (Rechnung); Rechtsmittel <a id="art-24"></a>
 
-##### § 24 [^art_24-1] <a id="art-24"></a>
+<sup>1</sup> Die Gemeinde stellt den Eigentümern gestützt auf die im Kostenverteiler festgelegte anteilmässige Beitragspflicht die Beitragsverfügung (Rechnung) zu.[^art_24-2]
 
-Beitragsverfügung (Rechnung); Rechtsmittel
-
-<sup>1</sup> Die Gemeinde stellt den Eigentümern gestützt auf die im Kostenverteiler festgelegte anteilmässige Beitragspflicht die Beitragsverfügung (Rechnung) zu. [^art_24-2]
-
-<sup>2</sup> Gegen die Beitragsverfügung kann innert 30 Tagen Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen den Einspracheentscheid innert gleicher Frist Verwaltungsgerichtsbeschwerde eingereicht werden. [^art_24-3]
+<sup>2</sup> Gegen die Beitragsverfügung kann innert 30 Tagen Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen den Einspracheentscheid innert gleicher Frist Verwaltungsgerichtsbeschwerde eingereicht werden.[^art_24-3]
 
 [^art_24-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 [^art_24-2]: Nach § 28 Abs. 2 erlässt bei öffentlichen Werken von Genossenschaften der Vorstand der Genossenschaft die Beitragsverfügung (Rechnung), sofern die Statuten nichts anderes vorschreiben. 
 [^art_24-3]: Wird die Beitragsverfügung im Sinne der Fussnote 25 vom Vorstand der Genossenschaft erlassen, ist die Einsprache beim Vorstand einzureichen. 
 
-## Dritter Abschnitt: Beiträge an öffentliche Werke von Gemeindeverbänden und Genossenschaften
+## Dritter Abschnitt: Beiträge an öffentliche Werke von Gemeindeverbänden und Genossenschaften[^dritter_abschnitt_beiträge_an_öffentlich-1] 
 
-### 47
+[^dritter_abschnitt_beiträge_an_öffentlich-1]: Fassung gemäss Änderung vom 13. Juli 1981, in Kraft seit dem 1. August 1981 (G 1981 112).
 
-#### § 25 Bildung von Gemeindeverbänden <a id="art-25"></a>
+### § 25[^art_25-1] <a id="art-25"></a>
 
-<sup>46</sup>
+Bildung von Gemeindeverbänden Die Gemeinden können sich gemäss den §§ 48 ff. des Gemeindegesetzes[^art_25-2] zum gemeinsamen Bau, Unterhalt und Betrieb von öffentlichen Werken zu Gemeindeverbänden zusammenschliessen.
 
-Die Gemeinden können sich gemäss den §§ 48 ff. des Gemeindegesetzes zum gemeinsamen Bau, Unterhalt und Betrieb von öffentlichen Werken zu Gemeindeverbänden zusammenschliessen.
+[^art_25-1]: Fassung gemäss Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608).
+[^art_25-2]: SRL Nr. 150. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-#### § 26 Bildung von Genossenschaften <a id="art-26"></a>
+### § 26 Bildung von Genossenschaften <a id="art-26"></a>
 
-<sup>1</sup> Obliegen Bau, Betrieb und Unterhalt eines öffentlichen Werkes einer Mehrzahl von Grundeigentümern, so haben sich diese zu einer Genossenschaft nach den §§ 17 ff. EGZGB[^art_26-1] zusammenzuschliessen. Ist ein freiwilliger Zusammenschluss nicht möglich, erfolgt die Genossenschaftsgründung durch Beschluss der Gemeinde.[^art_26-2]
+<sup>1</sup> Obliegen Bau, Betrieb und Unterhalt eines öffentlichen Werkes einer Mehrzahl von Grundeigentümern, so haben sich diese zu einer Genossenschaft nach den §§ 17 ff. 11
 
-<sup>2</sup> Die Mitgliedschaft beruht auf der Bau-, Betriebs- und Unterhaltspflicht. Jedes beitragspflichtige Grundstück oder jeder Grundstückteil ergibt eine Mitgliedschaft und eine Stimme; sind jedoch mehrere beitragspflichtige Grundstücke in einer Hand vereinigt, so 11
+EGZGB[^art_26-1] zusammenzuschliessen. Ist ein freiwilliger Zusammenschluss nicht möglich, erfolgt die Genossenschaftsgründung durch Beschluss der Gemeinde.[^art_26-2]
 
-hat deren Eigentümer nur eine Stimme, sofern die Statuten nicht etwas anderes vorsehen. Das Nähere ist in den Genossenschafts-Statuten zu regeln.
+<sup>2</sup> Die Mitgliedschaft beruht auf der Bau-, Betriebs- und Unterhaltspflicht. Jedes beitragspflichtige Grundstück oder jeder Grundstückteil ergibt eine Mitgliedschaft und eine Stimme; sind jedoch mehrere beitragspflichtige Grundstücke in einer Hand vereinigt, so hat deren Eigentümer nur eine Stimme, sofern die Statuten nicht etwas anderes vorsehen. Das Nähere ist in den Genossenschafts-Statuten zu regeln.
 
 <sup>3</sup> Bis die Genossenschaft sich konstituiert hat, trifft die Gemeinde die zur Erfüllung des Genossenschaftszweckes erforderlichen Massnahmen.[^art_26-3]
 
@@ -345,13 +329,13 @@ hat deren Eigentümer nur eine Stimme, sofern die Statuten nicht etwas anderes v
 [^art_26-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 [^art_26-3]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-#### § 27 [^art_27-1] <a id="art-27"></a>
+### § 27[^art_27-1] <a id="art-27"></a>
 
 Beitragspflicht und Verfahren Sind Bau, Betrieb und Unterhalt eines öffentlichen Werkes Aufgabe eines Gemeindeverbandes oder einer Genossenschaft, so gelten für die Beitragspflicht und das Verfahren die Vorschriften des zweiten Abschnittes, soweit der dritte Abschnitt nicht abweichende Vorschriften enthält.
 
 [^art_27-1]: Fassung gemäss Änderung vom 13. Juli 1981, in Kraft seit dem 1. August 1981 (G 1981 112).
 
-#### § 28[^art_28-1] Zuständigkeit <a id="art-28"></a>
+### § 28[^art_28-1] Zuständigkeit <a id="art-28"></a>
 
 <sup>1</sup> Bei öffentlichen Werken von Gemeindeverbänden üben die gemäss Statuten zuständigen Organe die im zweiten Abschnitt der Gemeinde übertragenen Befugnisse aus.
 
@@ -359,23 +343,23 @@ Beitragspflicht und Verfahren Sind Bau, Betrieb und Unterhalt eines öffentliche
 
 [^art_28-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
-#### § 29 Sondervorschriften für Werke von Genossenschaften <a id="art-29"></a>
+### § 29 Sondervorschriften für Werke von Genossenschaften <a id="art-29"></a>
 
 - 1. Baubeginn
 
 <sup>1</sup> Mit dem Bau des Werkes darf nicht begonnen werden, bevor das Projekt genehmigt, allfällige Leistungen von Bund und Kanton zugesichert und die anteilmässige Beitragspflicht rechtskräftig festgelegt sind.
 
-<sup>2</sup> In dringenden Fällen kann der Regierungsrat die vorzeitige Inangriffnahme der Arbeiten bewilligen oder von sich aus anordnen.
+<sup>2</sup> In dringenden Fällen kann der Regierungsrat die vorzeitige Inangriffnahme der Arbeiten bewilligen oder von sich aus anordnen. 12
 
-#### § 30 <a id="art-30"></a>
+### § 30 <a id="art-30"></a>
 
 - 2. Entstehen der Beitragspflicht
 
 <sup>1</sup> Die Beitragspflicht entsteht, sobald sie anteilmässig rechtskräftig festgelegt ist.
 
-<sup>2</sup> Der Vorstand der Genossenschaft kann nach Massgabe des Baufortschrittes Akontozahlungen verlangen. 12
+<sup>2</sup> Der Vorstand der Genossenschaft kann nach Massgabe des Baufortschrittes Akontozahlungen verlangen.
 
-#### § 31[^art_31-1] <a id="art-31"></a>
+### § 31[^art_31-1] <a id="art-31"></a>
 
 - 3. Verwendung nachträglicher Beiträge
 
@@ -387,30 +371,29 @@ Die Genossenschaft hat darüber Beschluss zu fassen, ob die ihr auf Grund der na
 
 ### § 32[^art_32-1] Rechtsmittel <a id="art-32"></a>
 
-<sup>1</sup> Gegen Einspracheentscheide der Gemeinde (§§ 23 Abs. 2 und 24 Abs. 2) kann innert 30Tagen Verwaltungsgerichtsbeschwerde eingereicht werden. Gegen die übrigen Entscheide der Gemeinde, ausgenommen Beschlüsse der Stimmberechtigten und des Gemeindeparlaments (§ 6), ist die Verwaltungsbeschwerde an den Regierungsrat zulässig.
+<sup>1</sup> Gegen Einspracheentscheide der Gemeinde (§§ 23 Abs. 2 und 24 Abs. 2) kann innert 30 Tagen Verwaltungsgerichtsbeschwerde beim Kantonsgericht eingereicht werden. Gegen die übrigen Entscheide der Gemeinde, ausgenommen Beschlüsse der Stimmberechtigten und des Gemeindeparlaments (§ 6), ist die Verwaltungsbeschwerde an den Regierungsrat zulässig.[^art_32-2]
 
-<sup>2</sup> Beschlüsse der Stimmberechtigten und des Gemeindeparlaments (§ 6) können mit Gemeindebeschwerde im Sinne von § 109 des Gemeindegesetzes[^art_32-2]  beim Regierungsrat angefochten werden.
+<sup>2</sup> Beschlüsse der Stimmberechtigten und des Gemeindeparlaments (§ 6) können mit Gemeindebeschwerde im Sinne von § 109 des Gemeindegesetzes beim Regierungsrat angefochten werden.
 
 [^art_32-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-[^art_32-2]: SRL Nr. 150
+[^art_32-2]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 ### § 33 Geltung der neuen Vorschriften <a id="art-33"></a>
 
-<sup>1</sup> Für alle nach Inkrafttreten dieser Verordnung aufzustellenden Kostenverteiler gelten die Vorschriften dieser Verordnung, auch wenn die Beschlussfassung über Erstellung und Finanzierung des öffentlichen Werks noch unter altem Recht erfolgte. Die Bestimmungen über die Beitragsberechnung in den §§ 7 und 8 in der Fassung vom 9. August 1994 gelten nicht für die nachträgliche Festlegung der Beitragspflicht einzelner Grundstücke im Sinn der §§ 12 und 19.[^art_33-1]
+<sup>1</sup> Für alle nach Inkrafttreten dieser Verordnung aufzustellenden Kostenverteiler gelten die Vorschriften dieser Verordnung, auch wenn die Beschlussfassung über Erstellung und Finanzierung des öffentlichen Werks noch unter altem Recht erfolgte. Die Bestimmungen über die Beitragsberechnung in den §§ 7 und 8 in der Fassung vom 9. August 1994 gelten nicht für die nachträgliche Festlegung der Beitragspflicht einzelner Grundstücke im Sinn der §§ 12 und 19.[^art_33-1] 13
 
-<sup>2</sup> Die bei Inkrafttreten dieser Verordnung bereits vorhandenen Mitleidenheitstabellen und andern Berechnungen der anteilmässigen Beitragspflicht bleiben grundsätzlich unverändert bestehen. Die Gemeinde kann aber als Grundlage für die Beitragsberechnung den Katasterwert durch ein anderes Grundmass ersetzen, sofern dies eine gerechtere Verteilung der Beitragspflicht auf die einzelnen Grundstücke ermöglicht; bei Beitragspflichten an öffentliche Werke einer Genossenschaft bedarf es hiefür eines Antrags der Genossenschaft. Für das Verfahren gelten die §§ 20 ff. 13
+<sup>2</sup> Die bei Inkrafttreten dieser Verordnung bereits vorhandenen Mitleidenheitstabellen und andern Berechnungen der anteilmässigen Beitragspflicht bleiben grundsätzlich unverändert bestehen. Die Gemeinde kann aber als Grundlage für die Beitragsberechnung den Katasterwert durch ein anderes Grundmass ersetzen, sofern dies eine gerechtere Verteilung der Beitragspflicht auf die einzelnen Grundstücke ermöglicht; bei Beitragspflichten an öffentliche Werke einer Genossenschaft bedarf es hiefür eines Antrags der Genossenschaft. Für das Verfahren gelten die §§ 20 ff.[^art_33-2]
 
 <sup>3</sup> Die Vorschriften über die Neufestsetzung der Beitragspflicht (§ 19) gelten auch für Mitleidenheitstabellen und andere Berechnungen der anteilmässigen Beitragspflicht, die vor Inkrafttreten dieser Verordnung aufgestellt wurden.
 
 [^art_33-1]: Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. September 1994 (G 1994 164).
+[^art_33-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ### § 34 Bisheriges Recht <a id="art-34"></a>
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere die Verordnung betreffend die Beitragspflichten im Wasser- und Strassenbau vom 22. Oktober 1913[^art_34-1] und die §§ 60–65 der kantonalen Bodenverbesserungsverordnung vom 21. Juli 1966 / 3. April 1967[^art_34-2] .
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere die Verordnung betreffend die Beitragspflichten im Wasser- und Strassenbau vom 22. Oktober 1913[^art_34-1] und die §§ 60–65 der kantonalen Bodenverbesserungsverordnung vom 21. Juli 1966 / 3. April 1967[^art_34-2].
 
-<sup>2</sup> 60 der kantonalen Bodenverbesserungsverordnung erhält folgenden neuen Wortlaut:
-
-<sup>60</sup>
+<sup>2</sup> 60 der kantonalen Bodenverbesserungsverordnung[^art_34-3] erhält folgenden neuen Wortlaut:
 
 Kostenverteilung
 
@@ -420,6 +403,7 @@ Kostenverteilung
 
 [^art_34-1]: V IX 214
 [^art_34-2]: V XVII 167
+[^art_34-3]: V XVII 167
 
 ### § 35 <a id="art-35"></a>
 
