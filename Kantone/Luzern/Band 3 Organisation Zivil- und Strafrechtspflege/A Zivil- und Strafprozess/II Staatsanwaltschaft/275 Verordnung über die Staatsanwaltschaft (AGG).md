@@ -4,7 +4,7 @@ nr: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 short: "AGG"
 link: "https://srl.lu.ch/app/de/texts_of_law/275"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2010-12-14"
 in_force_since: "2008-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 275 Verordnung über die Staatsanwaltschaft 
 
-## vom 14. Dezember 2010* (Stand 1. Januar 2013)
+## vom 14. Dezember 2010* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_14_dezember_2010_stand_1_januar_2013-1], auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^vom_14_dezember_2010_stand_1_januar_2013-2] und auf Artikel 14 Absatz 2 der Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006[^vom_14_dezember_2010_stand_1_januar_2013-3], auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_14_dezember_2010_stand_1_juni_2013-1], auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^vom_14_dezember_2010_stand_1_juni_2013-2] und auf Artikel 14 Absatz 2 der Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006[^vom_14_dezember_2010_stand_1_juni_2013-3], auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_14_dezember_2010_stand_1_januar_2013-1]: SRL Nr. 260 (G 2010 129)
-[^vom_14_dezember_2010_stand_1_januar_2013-2]: SR 311.0
-[^vom_14_dezember_2010_stand_1_januar_2013-3]: SR 331
+[^vom_14_dezember_2010_stand_1_juni_2013-1]: SRL Nr. 260 (G 2010 129)
+[^vom_14_dezember_2010_stand_1_juni_2013-2]: SR 311.0
+[^vom_14_dezember_2010_stand_1_juni_2013-3]: SR 331
 
 ## I. Gliederung und Leitung
 
@@ -163,7 +163,9 @@ a. das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Ve
 
 <sup>2</sup> Im Übrigen erstattet die Staatsanwaltschaft dem Justiz- und Sicherheitsdepartement im Rahmen des Controllings Bericht über die Erfüllung des Leistungsauftrags. Das Justiz- und Sicherheitsdepartement kann weitere Berichte verlangen.
 
-<sup>3</sup> Der Oberstaatsanwalt oder die Oberstaatsanwältin stellt den Jahresbericht auch dem Obergericht zu.
+<sup>3</sup> Der Oberstaatsanwalt oder die Oberstaatsanwältin stellt den Jahresbericht auch dem Kantonsgericht[^art_16-1] zu.
+
+[^art_16-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
 
 ## VI. Information der Öffentlichkeit
 
