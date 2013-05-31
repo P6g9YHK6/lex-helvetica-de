@@ -3,42 +3,46 @@ canton: "LU"
 nr: "727"
 title: "Verordnung über die Abschätzung von Wildschaden"
 link: "https://srl.lu.ch/app/de/texts_of_law/727"
-version_date: "2011-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "1976-03-22"
 in_force_since: "1976-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 727 Verordnung über die Abschätzung von Wildschaden 
+# Verordnung über die Abschätzung von Wildschaden
 
-## vom 22. März 1976* (Stand 1. Januar 2011)
+vom 22.03.1976 (Stand 01.06.2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 63 des Gesetzes über Jagd und Vogelschutz vom 21. März 1960[^vom_22_märz_1976_stand_1_januar_2011-1] , auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf § 63 des Gesetzes über Jagd und Vogelschutz vom 21. März 1960[^preamble-1],
+
+auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_22_märz_1976_stand_1_januar_2011-1]: SRL Nr. 725
+[^preamble-1]: SRL Nr. [725](https://srl.lu.ch/data/725/de)
 
-## I. Verfahren
+## 1 Verfahren
 
-### § 1[^art_1-1] <a id="art-1"></a>
+### § 1 Örtliche Zuständigkeit <a id="art-1"></a>
 
-Örtliche Zuständigkeit Zuständig zur erstinstanzlichen Abschätzung von Wildschaden ist die Schätzungskommission des Bezirksgerichtskreises, in dem das betroffene Grundstück liegt.
+<sup>1</sup> Zuständig zur erstinstanzlichen Abschätzung von Wildschaden ist die Schätzungskommission des Bezirksgerichtskreises, in dem das betroffene Grundstück liegt.
 
-[^art_1-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+### § 2 Einleitung des Verfahrens <a id="art-2"></a>
 
-### § 2 <a id="art-2"></a>
+<sup>1</sup> Das Schätzungsverfahren wird eingeleitet, indem der Geschädigte den behaupteten Schaden beim Obmann der Schätzungskommission mündlich oder schriftlich geltend macht.
 
-Einleitung des Verfahrens Das Schätzungsverfahren wird eingeleitet, indem der Geschädigte den behaupteten Schaden beim Obmann der Schätzungskommission mündlich oder schriftlich geltend macht.
+### § 3 Inhalt der Schadenanmeldung <a id="art-3"></a>
 
-### § 3 <a id="art-3"></a>
+<sup>1</sup> Bei der Anmeldung des Schadens sind anzugeben:
 
-Inhalt der Schadenanmeldung Bei der Anmeldung des Schadens sind anzugeben: a. der Name des Geschädigten, b. der Name des Jagdpächters, bei einer Mehrzahl von Jagdpächtern (Jagdgesellschaft) der Name desjenigen, der ins Recht gefasst werden soll, c. der Schadenort, 2
-
-d. der Forderungsbetrag, e. sofern der Streitwert mehr als Fr. 100.– beträgt, der Name des vom Geschädigten zu ernennenden Kommissionsmitgliedes.
+- a. der Name des Geschädigten,
+- b. der Name des Jagdpächters, bei einer Mehrzahl von Jagdpächtern (Jagdgesellschaft) der Name desjenigen, der ins Recht gefasst werden soll,
+- c. der Schadenort,
+- d. der Forderungsbetrag,
+- e. sofern der Streitwert mehr als Fr. 100.– beträgt, der Name des vom Geschädigten zu ernennenden Kommissionsmitgliedes.
 
 ### § 4 Bestellung der Schätzungskommission <a id="art-4"></a>
 
@@ -46,17 +50,17 @@ d. der Forderungsbetrag, e. sofern der Streitwert mehr als Fr. 100.– beträgt,
 
 <sup>2</sup> Kommt der Jagdpächter der Aufforderung nicht nach, so ernennt der Obmann selber das Mitglied.
 
-<sup>3</sup> Wird ein nichtständiges Mitglied gestützt auf die §§ 14 und 15 des Verwaltungsrechtspflegegesetzes[^art_4-1]  mit Erfolg abgelehnt, so ist der Partei, die es ernannt hat, Gelegenheit zu geben, ein anderes Mitglied zu ernennen.
+<sup>3</sup> Wird ein nichtständiges Mitglied gestützt auf die §§ 14 und 15 des Verwaltungsrechtspflegegesetzes[^art_4-1] mit Erfolg abgelehnt, so ist der Partei, die es ernannt hat, Gelegenheit zu geben, ein anderes Mitglied zu ernennen.
 
-[^art_4-1]: SRL Nr. 40
+[^art_4-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-### § 5 <a id="art-5"></a>
+### § 5 Ort und Zeitpunkt der Verhandlung <a id="art-5"></a>
 
-Ort und Zeitpunkt der Verhandlung Die Verhandlung hat, sofern nicht besondere Gründe gegeben sind, bei Streitigkeiten bis zu Fr. 100.– innert zehn Tagen nach Geltendmachung des Schadens, bei Streitigkeiten über Fr. 100.– innert zehn Tagen nach Bestellung der Schätzungskommission am Schadenort stattzufinden.
+<sup>1</sup> Die Verhandlung hat, sofern nicht besondere Gründe gegeben sind, bei Streitigkeiten bis zu Fr. 100.– innert zehn Tagen nach Geltendmachung des Schadens, bei Streitigkeiten über Fr. 100.– innert zehn Tagen nach Bestellung der Schätzungskommission am Schadenort stattzufinden.
 
-### § 6 <a id="art-6"></a>
+### § 6 Vorladung der Parteien <a id="art-6"></a>
 
-Vorladung der Parteien Die Parteien sind zum persönlichen Erscheinen vorzuladen.
+<sup>1</sup> Die Parteien sind zum persönlichen Erscheinen vorzuladen.
 
 ### § 7 Zweite Verhandlung <a id="art-7"></a>
 
@@ -70,7 +74,7 @@ Vorladung der Parteien Die Parteien sind zum persönlichen Erscheinen vorzuladen
 
 ### § 8 Entscheid <a id="art-8"></a>
 
-<sup>1</sup> Der Entscheid über den geschuldeten Schadenersatz wird gestützt auf die Schadenmeldung, die mündlichen Parteianbringen an der Verhandlung und die Ergebnisse des Au-genscheins gefällt. 3
+<sup>1</sup> Der Entscheid über den geschuldeten Schadenersatz wird gestützt auf die Schadenmeldung, die mündlichen Parteianbringen an der Verhandlung und die Ergebnisse des Augenscheins gefällt.
 
 <sup>2</sup> Über allfällige Gegenforderungen des Jagdpächters gegen den Geschädigten ist nicht zu befinden.
 
@@ -88,13 +92,11 @@ Vorladung der Parteien Die Parteien sind zum persönlichen Erscheinen vorzuladen
 
 <sup>3</sup> Wird der Entscheid mündlich eröffnet und erklären beide Parteien unterschriftlich die Annahme, so kann von einer schriftlichen Mitteilung abgesehen werden.
 
-### § 11[^art_11-1] <a id="art-11"></a>
+### § 11 Verwaltungsgerichtsbeschwerde <a id="art-11"></a>
 
-Verwaltungsgerichtsbeschwerde Gegen den Entscheid der Schätzungskommission kann innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde erhoben werden.
+<sup>1</sup> Gegen den Entscheid der Schätzungskommission kann innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde beim Kantonsgericht erhoben werden.
 
-[^art_11-1]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
-
-## II. Grundsätze für die Schadenabschätzung
+## 2 Grundsätze für die Schadenabschätzung
 
 ### § 12 Schaden in Feldern, Wiesen und Gärten <a id="art-12"></a>
 
@@ -102,32 +104,38 @@ Verwaltungsgerichtsbeschwerde Gegen den Entscheid der Schätzungskommission kann
 
 <sup>2</sup> Bei Berechnung des reinen Schadens ist mitzuberücksichtigen, was nach den Grundsätzen einer ordentlichen Bewirtschaftung durch Wiederanbau noch im gleichen Jahr eingebracht werden kann; kann alles eingebracht werden, so sind die Auslagen und die Arbeit für den Wiederanbau als Schaden zu berechnen.
 
-<sup>3</sup> Für die Einsparung der Besorgungs- und Erntekosten kann ein angemessener Abzug gemacht werden. 4
+<sup>3</sup> Für die Einsparung der Besorgungs- und Erntekosten kann ein angemessener Abzug gemacht werden.
 
 <sup>4</sup> Erscheint ein Wachstum der beschädigten Kulturen noch möglich, so haben bei der ersten Abschätzung sowohl der Geschädigte als auch der Jagdpächter das Recht, eine zweite Abschätzung zur Zeit der Reife zu verlangen. In diesem Falle ist die ausgemittelte Schadensumme bloss vorzumerken. Bei der endgültigen Festsetzung des Schadens ist der Minderwert nach den zur Zeit der Ernte gültigen Durchschnittspreisen zu berechnen.
 
-### § 13 <a id="art-13"></a>
+### § 13 Schaden an Obstbäumen <a id="art-13"></a>
 
-Schaden an Obstbäumen Ist zu erwarten, dass der beschädigte Baum abstirbt oder verkrüppelt, so soll der ganze Wert des Baumes entschädigt werden. Ist dagegen bloss ein Zuwachsverlust vorauszusehen, so soll der Schadenersatz einem Teil des Baumwertes entsprechen.
+<sup>1</sup> Ist zu erwarten, dass der beschädigte Baum abstirbt oder verkrüppelt, so soll der ganze Wert des Baumes entschädigt werden. Ist dagegen bloss ein Zuwachsverlust vorauszusehen, so soll der Schadenersatz einem Teil des Baumwertes entsprechen.
 
-### § 14 <a id="art-14"></a>
+### § 14 Schaden an Waldbäumen <a id="art-14"></a>
 
-Schaden an Waldbäumen Können die beschädigten Bäume, Jungwüchse oder andere Pflanzungen den Schaden voraussichtlich ohne bleibenden Nachteil ausheilen, so ist der Schadenersatz nach der erforderlichen Erholungszeit zu bemessen. Kann dagegen der Schaden voraussichtlich nicht geheilt werden, so ist der Minderwert zu ersetzen. Bei Totalschaden ist der volle Wert unter Abzug des Holzwertes zu ersetzen.
+<sup>1</sup> Können die beschädigten Bäume, Jungwüchse oder andere Pflanzungen den Schaden voraussichtlich ohne bleibenden Nachteil ausheilen, so ist der Schadenersatz nach der erforderlichen Erholungszeit zu bemessen. Kann dagegen der Schaden voraussichtlich nicht geheilt werden, so ist der Minderwert zu ersetzen. Bei Totalschaden ist der volle Wert unter Abzug des Holzwertes zu ersetzen.
 
-### § 15 <a id="art-15"></a>
+### § 15 Milderung der Ersatzpflicht <a id="art-15"></a>
 
-Milderung der Ersatzpflicht Die Unterlassung der Meldung von besonders schutzwürdigen Pflanzungen und Jungwald durch den Grundbesitzer ist bei der Bemessung des Schadenersatzes zugunsten des Jagdpächters angemessen zu berücksichtigen (§ 38 des Jagdgesetzes[^art_15-1] ).
+<sup>1</sup> Die Unterlassung der Meldung von besonders schutzwürdigen Pflanzungen und Jungwald durch den Grundbesitzer ist bei der Bemessung des Schadenersatzes zugunsten des Jagdpächters angemessen zu berücksichtigen (§ 38 des Jagdgesetzes[^art_15-1]).
 
-[^art_15-1]: SRL Nr. 725
+[^art_15-1]: SRL Nr. [725](https://srl.lu.ch/data/725/de)
 
-## III. Inkrafttreten
+## 3 Inkrafttreten
 
 ### § 16 <a id="art-16"></a>
 
-Die Verordnung tritt am 1. April 1976 in Kraft und ersetzt die Verordnung des Obergerichtes über die Abschätzung von Wildschaden vom 20. Dezember 1961[^art_16-1] . Sie ist zu veröffentlichen.
-
-Luzern, 22. März 1976
-
-Im Namen des Regierungsrates Der Schultheiss: Gut Der Staatsschreiber-Stellvertreter: Buchs
+<sup>1</sup> Die Verordnung tritt am 1. April 1976 in Kraft und ersetzt die Verordnung des Obergerichtes über die Abschätzung von Wildschaden vom 20. Dezember 1961[^art_16-1]. Sie ist zu veröffentlichen.
 
 [^art_16-1]: V XVI 321
+
+G 1976 42
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 22.03.1976 | 01.04.1976 | Erlass | Erstfassung | G 1976 42 |
+| 14.12.2010 | 01.01.2011 | § 1 | geändert | G 2010 358 |
+| 30.04.2013 | 01.06.2013 | § 11 | geändert | G 2013 187 |

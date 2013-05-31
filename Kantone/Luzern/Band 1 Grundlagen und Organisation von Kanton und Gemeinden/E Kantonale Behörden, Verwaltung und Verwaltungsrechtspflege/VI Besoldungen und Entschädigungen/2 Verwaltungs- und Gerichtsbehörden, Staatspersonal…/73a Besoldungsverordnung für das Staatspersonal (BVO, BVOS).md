@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO, BVOS"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2013-04-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. April 2013)
+## vom 24. September 2002* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_april_2013-1],[^vom_24_september_2002_stand_1_april_2013-2] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_juni_2013-1],[^vom_24_september_2002_stand_1_juni_2013-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_april_2013-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_april_2013-2]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
+[^vom_24_september_2002_stand_1_juni_2013-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -399,7 +399,7 @@ a. Allgemeine und Führungsfunktionen b. Betreuung und Beratung c. Gesundheit d.
 
 18 Funktionsraster: alle Funktionskategorien Funktionsraster: alle Funktionskategorien
 
-| FG | Funktion | Klassen [^2_umschreibung_der_funktionen-1] [^2_umschreibung_der_funktionen-2] [^2_umschreibung_der_funktionen-3] [^2_umschreibung_der_funktionen-4] [^2_umschreibung_der_funktionen-5] [^2_umschreibung_der_funktionen-6] 7 8 9 10 11 12 13 14 15 16 17 <sup>18</sup> |
+| FG | Funktion | Klassen [^2_umschreibung_der_funktionen-1] [^2_umschreibung_der_funktionen-2] [^2_umschreibung_der_funktionen-3] [^2_umschreibung_der_funktionen-4] [^2_umschreibung_der_funktionen-5] [^2_umschreibung_der_funktionen-6] [^2_umschreibung_der_funktionen-7] 8 9 10 11 12 13 14 15 16 17 <sup>18</sup> |
 |---|---|---|
 | III | Assistenzfunktionen Hauswirtschaft und Restauration | 1-4 |
 | III | Assistenzfunktionen Handwerk und Technik | 1-4 |
@@ -443,7 +443,7 @@ FG Funktionsgruppe 19
 
 Funktionsraster: a. Allgemeine und Führungsfunktionen Funktionsraster: a. Allgemeine und Führungsfunktionen
 
-| FG | Funktion | Klassen [^2_umschreibung_der_funktionen-7] [^2_umschreibung_der_funktionen-8] [^2_umschreibung_der_funktionen-9] [^2_umschreibung_der_funktionen-10] [^2_umschreibung_der_funktionen-11] [^2_umschreibung_der_funktionen-12] 7 8 9 10 11 12 13 14 15 16 17 <sup>18</sup> |
+| FG | Funktion | Klassen [^2_umschreibung_der_funktionen-8] [^2_umschreibung_der_funktionen-9] [^2_umschreibung_der_funktionen-10] [^2_umschreibung_der_funktionen-11] [^2_umschreibung_der_funktionen-12] [^2_umschreibung_der_funktionen-13] [^2_umschreibung_der_funktionen-14] 8 9 10 11 12 13 14 15 16 17 <sup>18</sup> |
 |---|---|---|
 | III | Büroassistenz | 2-5 |
 | III | Sachbearbeitung | 5-8 |
@@ -464,7 +464,7 @@ Funktionskette Büroassistenz
 | Ausführung einfacher administrativer Routinearbeiten nach konkreten Anweisungen wie: – Ablage von Dokumenten – Kopieren von Dokumenten – Erledigung von einfachen Sortier-, Zusammentrag- und Versandarbeiten – Holen und Bringen von Post-sendungen | Wie LK 2, jedoch zusätzlich: – Erledigung von einfacher Korrespondenz nach Vorlage – Erledigung von einfachen Anfragen – Erteilung von einfachen Auskünften – Erfassen von Daten |
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
-| – Ausbildung und Einarbeitung, [^2_umschreibung_der_funktionen-13]⁄[^2_umschreibung_der_funktionen-14] Jahr – gewisse Praxiskenntnisse | Wie LK 2, jedoch zusätzlich: – Ausbildung und Einarbeitung, 1[^2_umschreibung_der_funktionen-15]⁄[^2_umschreibung_der_funktionen-16] Jahre – gewisse Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Abteilung |
+| – Ausbildung und Einarbeitung, [^2_umschreibung_der_funktionen-15]⁄[^2_umschreibung_der_funktionen-16] Jahr – gewisse Praxiskenntnisse | Wie LK 2, jedoch zusätzlich: – Ausbildung und Einarbeitung, 1[^2_umschreibung_der_funktionen-17]⁄[^2_umschreibung_der_funktionen-18] Jahre – gewisse Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Abteilung |
 | Besonderes: | Besonderes: |
 | – gewisse psychische Beanspruchung – gewisse physische Beanspruchung – teilweise leicht erschwerende | Wie LK 2, jedoch zusätzlich: – gewisse Beanspruchung der Sinnesorgane |
 | Umgebungseinflüsse |  |
@@ -743,7 +743,7 @@ Funktionskette Führungsfunktionen mit mehreren Fachbereichen
 
 38 Funktionsraster: b. Betreuung und Beratung Funktionsraster: b. Betreuung und Beratung
 
-| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-17] | [^2_umschreibung_der_funktionen-18] | [^2_umschreibung_der_funktionen-19] | [^2_umschreibung_der_funktionen-20] | [^2_umschreibung_der_funktionen-21] | [^2_umschreibung_der_funktionen-22] | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
+| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-19] | [^2_umschreibung_der_funktionen-20] | [^2_umschreibung_der_funktionen-21] | [^2_umschreibung_der_funktionen-22] | [^2_umschreibung_der_funktionen-23] | [^2_umschreibung_der_funktionen-24] | [^2_umschreibung_der_funktionen-25] | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | III | Betreuungsassistenz | 4-5 |
 | III | Mitarbeit Betreuung und Beratung | 5-8 |
@@ -884,7 +884,7 @@ Besonderes:
 
 Funktionsraster: c. Gesundheit Funktionsraster: c. Gesundheit
 
-| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-23] | [^2_umschreibung_der_funktionen-24] | [^2_umschreibung_der_funktionen-25] | [^2_umschreibung_der_funktionen-26] | [^2_umschreibung_der_funktionen-27] | [^2_umschreibung_der_funktionen-28] | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
+| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-26] | [^2_umschreibung_der_funktionen-27] | [^2_umschreibung_der_funktionen-28] | [^2_umschreibung_der_funktionen-29] | [^2_umschreibung_der_funktionen-30] | [^2_umschreibung_der_funktionen-31] | [^2_umschreibung_der_funktionen-32] | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | III | Pflege- und Betreuungsassistenz | 2-4 |
 | III | Pflege und Betreuung mit Fähigkeitszeugnis | 5-6 |
@@ -908,7 +908,7 @@ Funktionskette Pflege- und Betreuungsassistenz
 | Bereich Hauswirtschaft und Pflege: – Ausführung von Reinigungsarbeiten unter Berücksichtigung der Hygienevorschriften – Begleitung von Patienten und Bewohnerinnen | der Patienten und Bewohnerinnen unter Anleitung Erledigung vielseitiger einfacher Tätigkeiten im Bereich Hauswirtschaft und Sterilisation – Erledigung spezieller Reinigungsarbeiten |
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
-| – Einführung am Arbeitsplatz, [^2_umschreibung_der_funktionen-29]⁄[^2_umschreibung_der_funktionen-30] Jahr – gewisse Praxiskenntnisse – gewisse Körpergewandtheit und Handfertigkeit | – Grundkurs Pflege – erweiterte Praxiskenntnisse – erhebliche Körpergewandtheit und Handfertigkeit |
+| – Einführung am Arbeitsplatz, [^2_umschreibung_der_funktionen-33]⁄[^2_umschreibung_der_funktionen-34] Jahr – gewisse Praxiskenntnisse – gewisse Körpergewandtheit und Handfertigkeit | – Grundkurs Pflege – erweiterte Praxiskenntnisse – erhebliche Körpergewandtheit und Handfertigkeit |
 | Besonderes: | Besonderes: |
 | – gewisse physische Beanspruchung – teilweise erschwerende Umgebungseinflüsse – häufig unregelmässige Arbeitszeit | – gewisse psychische Beanspruchung – erhebliche physische Beanspruchung – teilweise leicht erschwerende Umgebungseinflüsse – häufig unregelmässige Arbeitszeit |
 
@@ -1275,7 +1275,7 @@ Besonderes:
 
 Funktionsraster: d. Infrastruktur, Handwerk und Technik Funktionsraster: d. Infrastruktur, Handwerk und Technik
 
-| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-31] | [^2_umschreibung_der_funktionen-32] | [^2_umschreibung_der_funktionen-33] | [^2_umschreibung_der_funktionen-34] | [^2_umschreibung_der_funktionen-35] | [^2_umschreibung_der_funktionen-36] | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
+| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-35] | [^2_umschreibung_der_funktionen-36] | [^2_umschreibung_der_funktionen-37] | [^2_umschreibung_der_funktionen-38] | [^2_umschreibung_der_funktionen-39] | [^2_umschreibung_der_funktionen-40] | [^2_umschreibung_der_funktionen-41] | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | III | Assistenzfunktionen Hauswirtschaft und Restauration | 1-4 |
 | III | Hauswirtschaft und Restauration | 4-7 |
@@ -1297,7 +1297,7 @@ Funktionskette Assistenzfunktionen Hauswirtschaft und Restauration
 | Bereich Hausdienst (Reinigung), Textilpflege, Restauration: – Reinigungsarbeiten aller Art – Bedienung von Maschinen wie Geschirrspüler,Waschmaschine – Erledigung von einfachen Küchenarbeiten wie Rüsten, Mithilfe bei der Essensausgabe | Tätigkeiten nach konkreten Anweisungen: – Erledigung spezieller Reinigungsarbeiten z.B. in Operationsräumen, Intensivstationen – Ausführung einfacher Textilpflegearbeiten wie Bügeln, Flickarbeiten – Mitwirkung in der Küche beim Anrichten von Tellern |
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
-| – Ausbildung und Einarbeitung, [^2_umschreibung_der_funktionen-37]⁄[^2_umschreibung_der_funktionen-38] Jahr – gewisse Praxiskenntnisse – gewisse Körpergewandtheit, | Wie LK 1, jedoch zusätzlich: – Ausbildung und Einarbeitung, [^2_umschreibung_der_funktionen-39]⁄[^2_umschreibung_der_funktionen-40] Jahr – erweiterte Praxiskenntnisse |
+| – Ausbildung und Einarbeitung, [^2_umschreibung_der_funktionen-42]⁄[^2_umschreibung_der_funktionen-43] Jahr – gewisse Praxiskenntnisse – gewisse Körpergewandtheit, | Wie LK 1, jedoch zusätzlich: – Ausbildung und Einarbeitung, [^2_umschreibung_der_funktionen-44]⁄[^2_umschreibung_der_funktionen-45] Jahr – erweiterte Praxiskenntnisse |
 | Hand- und Fingerfertigkeit |  |
 | Besonderes: | Besonderes: |
 | – erhebliche physische Beanspruchung | wie LK 1 |
@@ -1313,7 +1313,7 @@ Funktionskette Assistenzfunktionen Hauswirtschaft und Restauration
 | Ausführung vielseitiger einfacher Tätigkeiten im Bereich Textilpflege, Restauration nach konkreten Anweisungen: – Erledigung vielseitiger Textilpflegearbeiten wie Näharbeiten, spezielle Reinigung – Zubereitung von Menübestandteilen – Erledigung von anspruchsvollen Serviceaufgaben (Bankette, Gäste usw.), Bedienung und Abrechnung der Kasse – Erledigung von einfachen administrativen Tätigkeiten | Wie LK 3, jedoch zusätzlich: Erledigung vielseitiger, relativ schwieriger Tätigkeiten im Bereich Textilpflege, wie Koordination der Tätigkeiten, schwierige Näharbeiten – Zubereitung der warmen Mahlzeiten – Erledigung von verschiedenen einfachen administrativen Tätigkeiten |
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
-| – Ausbildung und Einarbeitung, 1 Jahr – erweiterte Praxiskenntnisse – gewisse bzw. erhebliche (Bereich Textilpflege) Hand- und Fingerfertigkeit | Wie LK 3, jedoch zusätzlich: – Ausbildung und Einarbeitung, 1[^2_umschreibung_der_funktionen-41]⁄[^2_umschreibung_der_funktionen-42] Jahre – erhebliche Praxiskenntnisse |
+| – Ausbildung und Einarbeitung, 1 Jahr – erweiterte Praxiskenntnisse – gewisse bzw. erhebliche (Bereich Textilpflege) Hand- und Fingerfertigkeit | Wie LK 3, jedoch zusätzlich: – Ausbildung und Einarbeitung, 1[^2_umschreibung_der_funktionen-46]⁄[^2_umschreibung_der_funktionen-47] Jahre – erhebliche Praxiskenntnisse |
 | Besonderes: | Besonderes: |
 | – erhebliche physische Beanspruchung | wie LK 3 |
 | – teilweise erschwerende Umgebungseinflüsse |  |
@@ -1441,7 +1441,7 @@ Funktionskette Assistenzfunktionen Handwerk und Technik
 | Ausführung von sehr einfachen manuellen Tätigkeiten im Bereich Gartenbau, Landwirtschaft,Tiefbau,Waldbewirtschaftung,Werkstätten usw. nach konkreten Anweisungen: – Reinigungsarbeiten aller Art – Erledigung einfacher Unterhalts- und Pflegearbeiten an Geräten, Anlagen, Kulturen und im Wald | Wie LK 1, jedoch zusätzlich: – sehr schmutzige Reinigungsarbeiten – Ausführung von einfachen manuellen Tätigkeiten – Erledigung einfacher Unterhaltsarbeiten an Fahrzeugen, Maschinen, Geräten usw. – Erledigung einfacher Lager- und Speditionsaufgaben |
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
-| – Ausbildung und Einarbeitung, [^2_umschreibung_der_funktionen-43]⁄[^2_umschreibung_der_funktionen-44] Jahr – erhebliche Körpergewandtheit und Handfertigkeit | Wie LK 1, jedoch zusätzlich: – Ausbildung und Einarbeitung, [^2_umschreibung_der_funktionen-45]⁄[^2_umschreibung_der_funktionen-46] Jahr – gewisse Praxiskenntnisse |
+| – Ausbildung und Einarbeitung, [^2_umschreibung_der_funktionen-48]⁄[^2_umschreibung_der_funktionen-49] Jahr – erhebliche Körpergewandtheit und Handfertigkeit | Wie LK 1, jedoch zusätzlich: – Ausbildung und Einarbeitung, [^2_umschreibung_der_funktionen-50]⁄[^2_umschreibung_der_funktionen-51] Jahr – gewisse Praxiskenntnisse |
 | Besonderes: | Besonderes: |
 | – hohe physische Beanspruchung | wie LK 1 |
 | – oft erschwerende Umgebungseinflüsse – teilweise unregelmässige Arbeitszeit | (Bei technischen Aufgaben sind die Beanspruchungen und die Umgebungseinflüsse weniger ausgeprägt.) |
@@ -1454,7 +1454,7 @@ Funktionskette Assistenzfunktionen Handwerk und Technik
 | Ausführung von vielseitigen einfachen manuellen Tätigkeiten im Bereich Gartenbau, Landwirtschaft,Tiefbau, Waldbewirtschaftung,Werkstätten usw. oder von vielseitigen technischen Tätigkeiten im Bereich Labor usw. nach konkreten Anweisungen: – Erledigung vielseitiger Unterhalts- und Pflegearbeiten – Lenkung eines LKW-Fahrzeuges – Ausführung einfacher Laborarbeiten | Wie LK 3, jedoch zusätzlich: – Ausführung vielseitiger, relativ schwieriger Tätigkeiten – Lenkung eines LKW-Fahrzeuges mit spezieller Ladung, Hebevorrichtung oder Anhänger – fachliche Anleitung einer sehr kleinen Gruppe von Mitarbeitenden z.B. aus dem Unterhaltsdienst |
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
-| – Ausbildung und Einführung am Arbeitsplatz, 1 Jahr – erweiterte Praxiskenntnisse – erhebliche Körpergewandtheit und | Wie LK 3, jedoch zusätzlich: – Ausbildung und Einführung am Arbeitsplatz, 1[^2_umschreibung_der_funktionen-47]⁄[^2_umschreibung_der_funktionen-48] Jahre – erhebliche Praxiskenntnisse |
+| – Ausbildung und Einführung am Arbeitsplatz, 1 Jahr – erweiterte Praxiskenntnisse – erhebliche Körpergewandtheit und | Wie LK 3, jedoch zusätzlich: – Ausbildung und Einführung am Arbeitsplatz, 1[^2_umschreibung_der_funktionen-52]⁄[^2_umschreibung_der_funktionen-53] Jahre – erhebliche Praxiskenntnisse |
 | Handfertigkeit bzw. Fingerfertigkeit |  |
 | (Bereich Labor) |  |
 | Besonderes: | Besonderes: |
@@ -1571,7 +1571,7 @@ Funktionskette Technische Sachbearbeitung
 
 Funktionsraster: e. Öffentliche Sicherheit Funktionsraster: e. Öffentliche Sicherheit
 
-| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-49] | [^2_umschreibung_der_funktionen-50] | [^2_umschreibung_der_funktionen-51] | [^2_umschreibung_der_funktionen-52] | [^2_umschreibung_der_funktionen-53] | [^2_umschreibung_der_funktionen-54] | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
+| FG | Funktion | Klassen | [^2_umschreibung_der_funktionen-54] | [^2_umschreibung_der_funktionen-55] | [^2_umschreibung_der_funktionen-56] | [^2_umschreibung_der_funktionen-57] | [^2_umschreibung_der_funktionen-58] | [^2_umschreibung_der_funktionen-59] | [^2_umschreibung_der_funktionen-60] | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | III | Allgemeiner Polizeidienst | 5-8 |
 | III | Leitung Dienst- oder Fachgruppe Polizei | 8-10 |
@@ -1588,7 +1588,7 @@ Funktionskette Allgemeiner Polizeidienst
 | Absolvieren einer einjährigen theoretischen und praktischen Polizeiausbildung in den Bereichen Sicherheits-, Verkehrs- und Kriminalpolizei an der Zentralschweizer Polizeischule (ZSPS) gemäss Lehrplan | Erstinterventionen in einfacheren Situationen mit Vor- und Nachbereitung: – Bearbeitung von strafbaren Handlungen – Informationsbeschaffung, Rapportierung,Verzeigung (Ermittlung und Erhebung) – Mithilfe bei Erstinterventionen in schwierigen Situationen – Betreuung und Beratung der Bevölkerung in polizeilichen Belangen (Patrouillendienst, Schalterdienst) |
 | Ausbildung, Praxiskenntnisse, | Ausbildung, Praxiskenntnisse, |
 | Fertigkeiten: | Fertigkeiten: |
-| – abgeschlossene Berufslehre als Vorbildung oder gleichwertige Ausbildung (Aufnahmebedingungen gemäss Richtlinien der Luzerner Polizei[^2_umschreibung_der_funktionen-55]) | – Berufslehre und abgeschlossene Polizeiausbildung – erweiterte Praxiskenntnisse – gewisse Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle – erhebliche Körpergewandtheit und Handfertigkeit |
+| – abgeschlossene Berufslehre als Vorbildung oder gleichwertige Ausbildung (Aufnahmebedingungen gemäss Richtlinien der Luzerner Polizei[^2_umschreibung_der_funktionen-61]) | – Berufslehre und abgeschlossene Polizeiausbildung – erweiterte Praxiskenntnisse – gewisse Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle – erhebliche Körpergewandtheit und Handfertigkeit |
 | Besonderes: | Besonderes: |
 |  | – erhebliche psychische Beanspruchung – gewisse physische Beanspruchung – teilweise sehr erschwerende Umgebungseinflüsse – unregelmässige und beschränkt planbare Arbeitszeit |
 
@@ -1731,7 +1731,7 @@ Funktionskette Leitung Teilbereich Polizei
 
 96 97
 
-Anhang 2[^2_umschreibung_der_funktionen-56]
+Anhang 2[^2_umschreibung_der_funktionen-62]
 
 [^2_umschreibung_der_funktionen-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-2]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
@@ -1739,56 +1739,62 @@ Anhang 2[^2_umschreibung_der_funktionen-56]
 [^2_umschreibung_der_funktionen-4]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
 [^2_umschreibung_der_funktionen-5]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
 [^2_umschreibung_der_funktionen-6]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
-[^2_umschreibung_der_funktionen-7]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-8]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
-[^2_umschreibung_der_funktionen-9]: SRL Nr. 845
-[^2_umschreibung_der_funktionen-10]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-7]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
+[^2_umschreibung_der_funktionen-8]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-9]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-10]: SRL Nr. 845
 [^2_umschreibung_der_funktionen-11]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-12]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
-[^2_umschreibung_der_funktionen-13]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-14]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-12]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-13]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
+[^2_umschreibung_der_funktionen-14]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 [^2_umschreibung_der_funktionen-15]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-16]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
 [^2_umschreibung_der_funktionen-17]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^2_umschreibung_der_funktionen-18]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
-[^2_umschreibung_der_funktionen-19]: SRL Nr. 845
-[^2_umschreibung_der_funktionen-20]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-21]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-22]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
-[^2_umschreibung_der_funktionen-23]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-24]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
-[^2_umschreibung_der_funktionen-25]: SRL Nr. 845
-[^2_umschreibung_der_funktionen-26]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-27]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-28]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
-[^2_umschreibung_der_funktionen-29]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-30]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
-[^2_umschreibung_der_funktionen-31]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-32]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
-[^2_umschreibung_der_funktionen-33]: SRL Nr. 845
-[^2_umschreibung_der_funktionen-34]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-35]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-36]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
-[^2_umschreibung_der_funktionen-37]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-19]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-20]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-21]: SRL Nr. 845
+[^2_umschreibung_der_funktionen-22]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-23]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-24]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
+[^2_umschreibung_der_funktionen-25]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
+[^2_umschreibung_der_funktionen-26]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-27]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-28]: SRL Nr. 845
+[^2_umschreibung_der_funktionen-29]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-30]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-31]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
+[^2_umschreibung_der_funktionen-32]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
+[^2_umschreibung_der_funktionen-33]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-34]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-35]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-36]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-37]: SRL Nr. 845
 [^2_umschreibung_der_funktionen-38]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-39]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-40]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
-[^2_umschreibung_der_funktionen-41]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-42]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
-[^2_umschreibung_der_funktionen-43]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-44]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-45]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-46]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
-[^2_umschreibung_der_funktionen-47]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-48]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
-[^2_umschreibung_der_funktionen-49]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-50]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
-[^2_umschreibung_der_funktionen-51]: SRL Nr. 845
-[^2_umschreibung_der_funktionen-52]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-53]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
-[^2_umschreibung_der_funktionen-54]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
-[^2_umschreibung_der_funktionen-55]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2_umschreibung_der_funktionen-56]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+[^2_umschreibung_der_funktionen-39]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-40]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
+[^2_umschreibung_der_funktionen-41]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
+[^2_umschreibung_der_funktionen-42]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-43]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-44]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-45]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-46]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-47]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-48]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-49]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-50]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-51]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-52]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-53]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-54]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-55]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
+[^2_umschreibung_der_funktionen-56]: SRL Nr. 845
+[^2_umschreibung_der_funktionen-57]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-58]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
+[^2_umschreibung_der_funktionen-59]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
+[^2_umschreibung_der_funktionen-60]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
+[^2_umschreibung_der_funktionen-61]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^2_umschreibung_der_funktionen-62]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
 ## Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen 
 
@@ -1903,12 +1909,11 @@ Justiz- und Sicherheitsdepartement
 | – Präsident oder Präsidentin der Kostenverteilerkommission für Landzusammenlegungen | Fr.   63.–/Std. |
 | – Sekretär oder Sekretärin der Kostenverteilerkommission für Landzusammenlegungen | Fr.   58.–/Std. |
 | – Sekretär oder Sekretärin der Schätzungskommission für die Zusammenlegung von Land und Wald | Fr.   58.–/Std. |
-| Gerichte |  |
-| – Ersatzrichterinnen und -richter des Obergerichts | Fr. 105.–/Std. |
+| Gerichte[^2_besondere_regelungen-6] |  |
+| – Ersatzrichterinnen und -richter des Kantonsgerichtes | Fr. 105.–/Std. |
+| – Fachrichterinnen und -richter des Kantonsgerichtes | Fr. 105.–/Std. |
 | – Mitglieder und Ersatzmitglieder der Aufsichtsbehörde über die Anwältinnen und Anwälte | Fr. 105.–/Std. |
 | – Mitglieder und Ersatzmitglieder der Aufsichtsbehörde über die Urkundspersonen | Fr. 105.–/Std. |
-| – nebenamtliche Fachrichterinnen und -richter des Verwaltungsgerichts | Fr. 105.–/Std. |
-| – Ersatzrichterinnen und -richter des Verwaltungsgerichts | Fr. 105.–/Std. |
 | – Präsident oder Präsidentin der Schlichtungsbehörde |  |
 | Miete und Pacht | Fr.   84.–/Std. |
 | – nichtparitätische Mitglieder der Schlichtungsbehörde |  |
@@ -1916,9 +1921,9 @@ Justiz- und Sicherheitsdepartement
 | – paritätische Mitglieder der Schlichtungsbehörde |  |
 | Miete und Pacht | Fr.   63.–/Std. |
 | – paritätische Mitglieder der Schlichtungsbehörde Arbeit | Fr.   63.–/Std. |
-| – paritätische Mitglieder der Schlichtungsbehörde |  |
-| Gleichstellung | Fr.   63.–/Std. |
-| – Mitglieder der kantonalen Schätzungskommission nach Enteignungsgesetz | Fr. 105.–/Std. |
+| – paritätische Mitglieder der Schlichtungsbehörde Gleichstellung | Fr.   63.–/Std. |
+| – Mitglieder der kantonalen Schätzungskommission nach |  |
+| Enteignungsgesetz | Fr. 105.–/Std. |
 | – Sekretär oder Sekretärin der kantonalen Schätzungskommission nach Enteignungsgesetz | Fr.   68.–/Std. |
 
 [^2_besondere_regelungen-1]: Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013 (G 2013 164). 
@@ -1926,6 +1931,7 @@ Justiz- und Sicherheitsdepartement
 [^2_besondere_regelungen-3]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
 [^2_besondere_regelungen-4]: Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 340). 
 [^2_besondere_regelungen-5]: Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012 (G 2012 318). 
+[^2_besondere_regelungen-6]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 ### 3. Generelle Anpassung
 
