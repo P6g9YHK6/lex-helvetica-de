@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [271.1](271.1%20Einf%C3%BChrungsgesetz%20zur%20Zivilprozessordnung%2C%20zur%20Strafprozessordnung%E2%80%A6%20%28EG%20ZSJ%29.md) | Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung | EG ZSJ | 2005-01-01 | 2013-01-01 |
+| [271.1](271.1%20Einf%C3%BChrungsgesetz%20zur%20Zivilprozessordnung%2C%20zur%20Strafprozessordnung%E2%80%A6%20%28EG%20ZSJ%29.md) | Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung | EG ZSJ | 2005-01-01 | 2013-06-01 |
