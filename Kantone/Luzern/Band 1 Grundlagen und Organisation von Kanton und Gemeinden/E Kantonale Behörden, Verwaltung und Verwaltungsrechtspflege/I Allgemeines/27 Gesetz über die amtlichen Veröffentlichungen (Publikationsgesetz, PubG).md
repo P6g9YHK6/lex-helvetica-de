@@ -4,7 +4,7 @@ nr: "27"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 short: "Publikationsgesetz, PubG"
 link: "https://srl.lu.ch/app/de/texts_of_law/27"
-version_date: "2008-08-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1984-03-20"
 in_force_since: "2003-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 27 Gesetz über die amtlichen Veröffentlichungen (Publikationsgesetz) 
 
-## vom 20. März 1984* (Stand 1. August 2008)
+## vom 20. März 1984* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983[^vom_20_märz_1984_stand_1_august_2008-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983[^vom_20_märz_1984_stand_1_juni_2013-1],
 
 beschliesst:
 
-[^vom_20_märz_1984_stand_1_august_2008-1]: GR 1983 356
+[^vom_20_märz_1984_stand_1_juni_2013-1]: GR 1983 356
 
 ## I. Allgemeines
 
@@ -51,21 +51,20 @@ Wirkung Mit dem Tag der amtlichen Veröffentlichung gilt deren Inhalt als bekann
 
 Zweck Das Luzerner Kantonsblatt dient als allgemeines Publikationsorgan für die amtlichen Veröffentlichungen im Kanton.
 
-#### 5
-
-##### § 5 Inhalt <a id="art-5"></a>
+#### § 5 Inhalt <a id="art-5"></a>
 
 <sup>1</sup> Das Luzerner Kantonsblatt besteht aus einem amtlichen Teil und aus einem Inseratenteil.
 
-<sup>2</sup> Im amtlichen Teil des Luzerner Kantonsblattes werden veröffentlicht: a. die vom Kantonsrat[^art_5-1]  beschlossenen Verfassungsänderungen, b. die vom Kantonsrat [^art_5-2]  beschlossenen Gesetze, Konkordate und Dekrete mit Angabe der Referendumsfrist, c. Kantonsratsbeschlüsse, die gestützt auf besonderen Beschluss des Kantonsrates zu veröffentlichen sind, [^art_5-3] d. Mitteilungen und Berichte über weitere Geschäfte des Kantonsrates  von allgemeinem Interesse, e. Beschlüsse des Regierungsrates, der Gerichtsbehörden und der kantonalen Verwaltung, soweit die Veröffentlichung vorgeschrieben ist, f. weitere Mitteilungen des Regierungsrates, der Gerichtsbehörden und der kantonalen Verwaltung, soweit die Veröffentlichung vorgeschrieben oder von allgemeinem Interesse ist, g. Beschlüsse der Gemeinden und Landeskirchen, soweit deren Veröffentlichung im Luzerner Kantonsblatt vorgeschrieben ist, h. weitere Mitteilungen der Gemeinden und der Landeskirchen von allgemeinem Interesse, 3
+<sup>2</sup> Im amtlichen Teil des Luzerner Kantonsblattes werden veröffentlicht: a. die vom Kantonsrat[^art_5-1] beschlossenen Verfassungsänderungen, b. die vom Kantonsrat[^art_5-2] beschlossenen Gesetze, Konkordate und Dekrete mit Angabe der Referendumsfrist, c. Kantonsratsbeschlüsse, die gestützt auf besonderen Beschluss des Kantonsrates zu veröffentlichen sind,[^art_5-3] d. Mitteilungen und Berichte über weitere Geschäfte des Kantonsrates[^art_5-4] von allgemeinem Interesse, e. Beschlüsse des Regierungsrates, der Gerichtsbehörden und der kantonalen Verwaltung, soweit die Veröffentlichung vorgeschrieben ist, f. weitere Mitteilungen des Regierungsrates, der Gerichtsbehörden und der kantonalen Verwaltung, soweit die Veröffentlichung vorgeschrieben oder von allgemeinem Interesse ist, g. Beschlüsse der Gemeinden und Landeskirchen, soweit deren Veröffentlichung im Luzerner Kantonsblatt vorgeschrieben ist, h. weitere Mitteilungen der Gemeinden und der Landeskirchen von allgemeinem Interesse, 3
 
 i. Mitteilungen von Bundesbehörden und ausserkantonalen Behörden auf deren Gesuch hin.
 
 [^art_5-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 5, 8, 9, 11 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 [^art_5-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 5, 8, 9, 11 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 [^art_5-3]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 254).
+[^art_5-4]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 5, 8, 9, 11 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 
-##### § 6 Erscheinungsweise <a id="art-6"></a>
+#### § 6 Erscheinungsweise <a id="art-6"></a>
 
 <sup>1</sup> Das Luzerner Kantonsblatt erscheint in der Regel jede Woche am Samstag.
 
@@ -73,7 +72,7 @@ i. Mitteilungen von Bundesbehörden und ausserkantonalen Behörden auf deren Ges
 
 <sup>3</sup> Zu jedem Jahrgang wird ein Sachregister erstellt.
 
-##### § 7 Publikationsgebühren <a id="art-7"></a>
+#### § 7 Publikationsgebühren <a id="art-7"></a>
 
 <sup>1</sup> Die Staatskanzlei erhebt für die amtlichen Veröffentlichungen im Luzerner Kantonsblatt Gebühren.
 
@@ -97,7 +96,9 @@ a. Veröffentlichung der Erlasse mit rechtsetzendem Inhalt
 
 <sup>2</sup> Die Gesetzessammlung des Kantons Luzern enthält a. die Verfassung sowie die Verfassungsänderungen, welche in der Volksabstimmung angenommen wurden, 4
 
-b. die Gesetze und Konkordate sowie Dekrete, soweit diese auch Rechtssätze enthalten, welche in der Volksabstimmung angenommen wurden oder gegen die das Referendum innert der gesetzten Frist nicht zustande kam, c. die übrigen Erlasse rechtsetzenden Inhalts des Kantonsrates, des Regierungsrates, des Erziehungsrates, des Obergerichts und des Verwaltungsgerichts.
+b. die Gesetze und Konkordate sowie Dekrete, soweit diese auch Rechtssätze enthalten, welche in der Volksabstimmung angenommen wurden oder gegen die das Referendum innert der gesetzten Frist nicht zustande kam, c. die übrigen Erlasse rechtsetzenden Inhalts des Kantonsrates, des Regierungsrates, des Erziehungsrates und des Kantonsgerichtes[^art_9-1].
+
+[^art_9-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden die Bezeichnungen «Obergericht» und «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 #### § 10 Erscheinungsweise <a id="art-10"></a>
 
@@ -123,9 +124,11 @@ c. Veröffentlichung einer Auswahl von Entscheiden der obersten Gerichts- und Ve
 
 #### § 13 Bezeichnung und Inhalt <a id="art-13"></a>
 
-<sup>1</sup> Unter dem Titel «Luzerner Gerichts- und Verwaltungsentscheide» (LGVE) wird eine Auswahl von Entscheiden der obersten Gerichts- und Verwaltungsbehörden (Obergericht, Verwaltungsgericht und Regierungsrat) veröffentlicht.
+<sup>1</sup> Unter dem Titel «Luzerner Gerichts- und Verwaltungsentscheide» (LGVE) wird eine Auswahl von Entscheiden der obersten Gerichts- und Verwaltungsbehörden (Kantonsgericht und Regierungsrat) veröffentlicht.[^art_13-1] 5
 
-<sup>2</sup> In den Luzerner Gerichts- und Verwaltungsentscheiden können auch Weisungen veröffentlicht werden. 5
+<sup>2</sup> In den Luzerner Gerichts- und Verwaltungsentscheiden können auch Weisungen veröffentlicht werden.
+
+[^art_13-1]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
 #### § 14 Erscheinungsweise <a id="art-14"></a>
 
@@ -137,13 +140,13 @@ c. Veröffentlichung einer Auswahl von Entscheiden der obersten Gerichts- und Ve
 
 ### 3. Redaktion, Herausgabe und Verbreitung des Luzerner Kantonsblattes und dessen Beilagen 
 
-#### § 15 Redaktion <a id="art-15"></a>
+#### § 15[^art_15-1] Redaktion <a id="art-15"></a>
 
-<sup>1</sup> Der Staatskanzlei obliegt, unter Vorbehalt der Absätze 2 und 3, die Gesamtredaktion des Luzerner Kantonsblattes und dessen Beilagen.
+<sup>1</sup> Der Staatskanzlei obliegt, unter Vorbehalt von Absatz 2, die Gesamtredaktion des Luzerner Kantonsblattes und dessen Beilagen.
 
-<sup>2</sup> Dem Obergericht obliegt die Redaktion des gerichtlichen Teils des Luzerner Kantonsblattes und der zu veröffentlichenden Entscheide aus seinem Zuständigkeitsbereich.
+<sup>2</sup> Dem Kantonsgericht obliegt die Redaktion des gerichtlichen Teils des Luzerner Kantonsblattes und der zu veröffentlichenden Entscheide aus seinem Zuständigkeitsbereich.
 
-<sup>3</sup> Dem Verwaltungsgericht obliegt die Redaktion der zu veröffentlichenden Entscheide aus seinem Zuständigkeitsbereich.
+[^art_15-1]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
 #### § 16 Herausgabe <a id="art-16"></a>
 
@@ -157,9 +160,9 @@ c. Veröffentlichung einer Auswahl von Entscheiden der obersten Gerichts- und Ve
 
 #### § 17 Auflage zur Einsicht <a id="art-17"></a>
 
-<sup>1</sup> Die Staatskanzlei, das Staatsarchiv und die Gemeinden legen das Luzerner Kantonsblatt und dessen Beilagen zur Einsicht auf. Die Gemeinden bewahren das Luzerner Kantonsblatt und dessen Beilagen während mindestens zehn Jahren auf.[^art_17-1]
+<sup>1</sup> Die Staatskanzlei, das Staatsarchiv und die Gemeinden legen das Luzerner Kantonsblatt und dessen Beilagen zur Einsicht auf. Die Gemeinden bewahren das Luzerner Kantonsblatt und dessen Beilagen während mindestens zehn Jahren auf.[^art_17-1] 6
 
-<sup>2</sup> In den Gastgewerbebetrieben ist das Luzerner Kantonsblatt, ohne Beilagen, zur Einsicht aufzulegen. 6
+<sup>2</sup> In den Gastgewerbebetrieben ist das Luzerner Kantonsblatt, ohne Beilagen, zur Einsicht aufzulegen.
 
 [^art_17-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
@@ -181,16 +184,16 @@ c. Veröffentlichung einer Auswahl von Entscheiden der obersten Gerichts- und Ve
 
 <sup>2</sup> Ändert sich die Bezeichnung eines Verwaltungsorgans oder dessen Zuordnung zu einem Departement aufgrund von Organisationsentscheiden des Regierungsrates, passt die Staatskanzlei die Bezeichnungen in den Einzelausgaben der Erlasse an. Eine formelle Änderung der entsprechenden Erlasse ist nicht erforderlich.[^art_19-1]
 
-<sup>3</sup> Die Departemente wirken bei der Nachführung von Erlassen ihres Zuständigkeitsbereichs mit. Sie melden die neuen Bezeichnungen und Zuordnungen umgehend der Staatskanzlei. [^art_19-2]
+<sup>3</sup> Die Departemente wirken bei der Nachführung von Erlassen ihres Zuständigkeitsbereichs mit. Sie melden die neuen Bezeichnungen und Zuordnungen umgehend der Staatskanzlei.[^art_19-2]
 
 [^art_19-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3. 
 [^art_19-2]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3. 
 
 #### § 20 Erscheinungsweise <a id="art-20"></a>
 
-<sup>1</sup> Die Einzelausgaben der geltenden Erlasse erscheinen in Broschürenform.
+<sup>1</sup> Die Einzelausgaben der geltenden Erlasse erscheinen in Broschürenform. 7
 
-<sup>2</sup> In den Einzelausgaben werden die Fundstellen der Veröffentlichung des Grunderlasses und aller Änderungen mit dem Datum ihres Inkrafttretens als Fussnoten angemerkt. Im Anhang werden alle Änderungen chronologisch verzeichnet. 7
+<sup>2</sup> In den Einzelausgaben werden die Fundstellen der Veröffentlichung des Grunderlasses und aller Änderungen mit dem Datum ihres Inkrafttretens als Fussnoten angemerkt. Im Anhang werden alle Änderungen chronologisch verzeichnet.
 
 <sup>3</sup> In den Einzelausgaben können zur Erleichterung der Rechtsanwendung erläuternde Hinweise als Fussnoten aufgenommen werden. Die Einzelausgaben können mit einem Sachregister versehen werden.
 
@@ -230,7 +233,7 @@ Redaktion Die Redaktion der Rechtssammlungen obliegt der Staatskanzlei.
 
 ### § 25 <a id="art-25"></a>
 
-Aufhebung bisherigen Rechts Durch dieses Gesetz wird das Gesetz über die amtlichen Bekanntmachungen vom 30. aufgehoben. Mai 1883[^art_25-1]
+Aufhebung bisherigen Rechts Durch dieses Gesetz wird das Gesetz über die amtlichen Bekanntmachungen vom 30. Mai 1883[^art_25-1] aufgehoben.
 
 [^art_25-1]: G VII 10 und Z I 328
 
@@ -240,7 +243,7 @@ Aufhebung bisherigen Rechts Durch dieses Gesetz wird das Gesetz über die amtlic
 
 ### § 27 <a id="art-27"></a>
 
-Inkrafttreten Dieses Gesetz tritt am 1. Juli 1984 in Kraft. Es unterliegt dem fakultativen Referendum[^art_27-1] .
+Inkrafttreten Dieses Gesetz tritt am 1. Juli 1984 in Kraft. Es unterliegt dem fakultativen Referendum[^art_27-1].
 
 Luzern, 20. März 1984
 
