@@ -3,24 +3,24 @@ canton: "LU"
 nr: "667"
 title: "Verordnung über die pauschale Steueranrechnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/667"
-version_date: "2008-08-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 667 Verordnung über die pauschale Steueranrechnung 
+# Nr. 667 Verordnung über die pauschale Steueranrechnung 
 
-## vom 25. September 2001* (Stand 1. August 2008)
+## vom 25. September 2001* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 15 der Verordnung des Bundes über die pauschale Steueranrechnung vom 22. August 1967[^vom_25_september_2001_stand_1_august_200-1] , auf Antrag des Finanzdepartementes,
+gestützt auf Artikel 15 der Verordnung des Bundes über die pauschale Steueranrechnung vom 22. August 1967[^vom_25_september_2001_stand_1_juni_2013-1], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_25_september_2001_stand_1_august_200-1]: SR 672.201
+[^vom_25_september_2001_stand_1_juni_2013-1]: SR 672.201
 
 ## I. Behörden
 
@@ -32,7 +32,9 @@ e. die Abrechnung mit der Eidgenössischen Steuerverwaltung und den Einwohnergem
 
 ### § 2 <a id="art-2"></a>
 
-Rekurskommission Rekurskommission ist das Verwaltungsgericht.
+Rekurskommission Rekurskommission ist das Kantonsgericht[^art_2-1].
+
+[^art_2-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 ## II. Verfahren
 
@@ -60,12 +62,10 @@ Aufteilung Der gemäss Artikel 20 der Verordnung des Bundes über die pauschale 
 
 ## III. Schlussbestimmungen
 
-### wird aufge-
+### § 7 <a id="art-7"></a>
 
-#### § 7 <a id="art-7"></a>
-
-Aufhebung eines Erlasses Die Verordnung über die pauschale Steueranrechnung vom 17. Juni 1968[^art_7-1] hoben.
+Aufhebung eines Erlasses Die Verordnung über die pauschale Steueranrechnung vom 17. Juni 1968[^art_7-1] wird aufgehoben.
 
 [^art_7-1]: V XVII 510 (SRL Nr. 667)
 
-#### § 8 <a id="art-8"></a>
+### § 8 <a id="art-8"></a>
