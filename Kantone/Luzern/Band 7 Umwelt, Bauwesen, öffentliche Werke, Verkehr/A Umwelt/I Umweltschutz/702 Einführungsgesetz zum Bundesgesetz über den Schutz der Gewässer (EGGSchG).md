@@ -4,7 +4,7 @@ nr: "702"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "EGGSchG"
 link: "https://srl.lu.ch/app/de/texts_of_law/702"
-version_date: "2010-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1997-01-27"
 in_force_since: "2003-07-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 702 Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer 
 
-## vom 27. Januar 1997* (Stand 1. Januar 2010)
+## vom 27. Januar 1997* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_27_januar_1997_stand_1_januar_2010-1] , nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996[^vom_27_januar_1997_stand_1_januar_2010-2] ,
+gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^vom_27_januar_1997_stand_1_juni_2013-1], nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996[^vom_27_januar_1997_stand_1_juni_2013-2],
 
 beschliesst:
 
-[^vom_27_januar_1997_stand_1_januar_2010-1]: SR 814.20
-[^vom_27_januar_1997_stand_1_januar_2010-2]: GR 1996 404
+[^vom_27_januar_1997_stand_1_juni_2013-1]: SR 814.20
+[^vom_27_januar_1997_stand_1_juni_2013-2]: GR 1996 404
 
 ## I. Gegenstand
 
@@ -36,7 +36,7 @@ Dieses Gesetz stellt den Vollzug des Bundesrechts über den Schutz der Gewässer
 
 <sup>1</sup> Der Kanton vollzieht das Gewässerschutzrecht des Bundes, soweit dieses Gesetz nicht die Gemeinde für den Vollzug als zuständig erklärt.
 
-<sup>2</sup> Der Regierungsrat bezeichnet eine Gewässerschutzfachstelle im Sinn von Artikel 49 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)[^art_2-1] . 2
+<sup>2</sup> Der Regierungsrat bezeichnet eine Gewässerschutzfachstelle im Sinn von Artikel 49 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)[^art_2-1]. 2
 
 <sup>3</sup> Er erlässt Verordnungen und Richtlinien, soweit sie für den Vollzug des Bundesrechts und dieses Gesetzes notwendig sind.
 
@@ -250,7 +250,7 @@ Berücksichtigung der Belastungsgrenzen von Gewässern Bei der Wasserversorgung 
 
 ### § 29 Alarmierung, Schadenbekämpfung <a id="art-29"></a>
 
-<sup>1</sup> Wer eine Gewässerverunreinigung verursacht oder einen Zustand schafft, der zu einer Gewässerverunreinigung führen könnte, hat unverzüglich der Luzerner Polizei[^art_29-1]  Meldung zu erstatten. 10
+<sup>1</sup> Wer eine Gewässerverunreinigung verursacht oder einen Zustand schafft, der zu einer Gewässerverunreinigung führen könnte, hat unverzüglich der Luzerner Polizei[^art_29-1] Meldung zu erstatten. 10
 
 <sup>2</sup> Der Verursacher trifft die zur Vermeidung, Eindämmung und Behebung des Schadens erforderlichen Sofortmassnahmen.
 
@@ -320,7 +320,7 @@ Pfandrecht Für die Abgaben und Gebühren gemäss den §§ 31 ff. besteht an den
 
 ### § 37 <a id="art-37"></a>
 
-Enteignung Soweit das GSchG oder dieses Gesetz auf die Enteignung verweist, ist das kantonale Enteignungsgesetz vom 29. Juni 1970[^art_37-1]  massgebend.
+Enteignung Soweit das GSchG oder dieses Gesetz auf die Enteignung verweist, ist das kantonale Enteignungsgesetz vom 29. Juni 1970[^art_37-1] massgebend.
 
 [^art_37-1]: SRL Nr. 730
 
@@ -334,17 +334,18 @@ Enteignung Soweit das GSchG oder dieses Gesetz auf die Enteignung verweist, ist 
 
 ### § 39 Rechtsmittel <a id="art-39"></a>
 
-<sup>1</sup> Gegen Entscheide über Beiträge und Gebühren ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_39-1]  und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+<sup>1</sup> Gegen Entscheide über Beiträge und Gebühren ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_39-1] und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht[^art_39-2] steht auch die Ermessenskontrolle zu.
 
-<sup>2</sup> … [^art_39-2]
+<sup>2</sup> …[^art_39-3]
 
 <sup>3</sup> Gegen Planungsentscheide der zuständigen Behörde ist die Verwaltungsbeschwerde an den Regierungsrat zulässig. Der Regierungsrat entscheidet endgültig.
 
-<sup>4</sup> Gegen die übrigen Entscheide der zuständigen kommunalen und kantonalen Stellen ist die Verwaltungsgerichtsbeschwerde zulässig.[^art_39-3] 13
+<sup>4</sup> Gegen die übrigen Entscheide der zuständigen kommunalen und kantonalen Stellen ist die Verwaltungsgerichtsbeschwerde zulässig.[^art_39-4] 13
 
 [^art_39-1]: SRL Nr. 40
-[^art_39-2]: Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Absatz 2 aufgehoben und Absatz 4 neu gefasst. 
+[^art_39-2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 [^art_39-3]: Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Absatz 2 aufgehoben und Absatz 4 neu gefasst. 
+[^art_39-4]: Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Absatz 2 aufgehoben und Absatz 4 neu gefasst. 
 
 ## XII. Übergangs- und Schlussbestimmungen
 
@@ -356,13 +357,13 @@ Enteignung Soweit das GSchG oder dieses Gesetz auf die Enteignung verweist, ist 
 
 ### § 41 <a id="art-41"></a>
 
-Abgeltungen nach dem bisherigen Recht Abgeltungen, die der Kanton gemäss dem Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 14. Mai 1974[^art_41-1]  bis zum Inkrafttreten des neuen Gesetzes zu leisten hat, unterliegen den Bestimmungen des alten Rechts.
+Abgeltungen nach dem bisherigen Recht Abgeltungen, die der Kanton gemäss dem Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 14. Mai 1974[^art_41-1] bis zum Inkrafttreten des neuen Gesetzes zu leisten hat, unterliegen den Bestimmungen des alten Rechts.
 
 [^art_41-1]: G XVIII 455 (SRL Nr. 702 alt)
 
 ### § 42 <a id="art-42"></a>
 
-Änderung von Erlassen Folgende Gesetze werden gemäss Anhang[^art_42-1]  geändert: a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911[^art_42-2] , b. Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom 6. März 1989[^art_42-3] , c. Gesetz über die Nutzung des Grundwassers vom 14. September 1965[^art_42-4] , d. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979[^art_42-5] , e. Wasserversorgungsgesetz vom 20. September 1971[^art_42-6] .
+Änderung von Erlassen Folgende Gesetze werden gemäss Anhang[^art_42-1] geändert: a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911[^art_42-2], b. Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom 6. März 1989[^art_42-3], c. Gesetz über die Nutzung des Grundwassers vom 14. September 1965[^art_42-4], d. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979[^art_42-5], e. Wasserversorgungsgesetz vom 20. September 1971[^art_42-6].
 
 [^art_42-1]: Die Erlassänderungen, die der Grosse Rat am 27. Januar 1997 zusammen mit dem Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer beschlossen hat, bilden gemäss § 42 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. Oktober 1997 in der Gesetzessammlung veröffentlicht wurde (G 1997 309). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
 [^art_42-2]: SRL Nr. 200
