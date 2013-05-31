@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [385](385%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe |  | 2003-07-01 | 2011-01-01 ([LU 2010-83](https://srl.lu.ch/api/de/change_documents/file_dictionaries/474/pdf_file)) |
+| [385](385%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe |  | 2003-07-01 | 2013-06-01 ([LU 2013-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/130/pdf_file)) |
 | [41](41%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Verwaltungsgerichts%20%28VGOG%29%20%282006%29.md) | Gesetz über die Organisation des Verwaltungsgerichts | VGOG | 2006-01-01 | 2011-01-01 |
 | [42](42%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20den%20Besch%C3%A4ftigungsgrad%20der%20Richter%20und%20Richterinnen%20sowie%E2%80%A6.md) | Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts |  | 1997-01-01 | 2009-06-01 |
 | [43](43%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20das%20Verwaltungsgericht%20des%20Kantons%20Luzern.md) | Geschäftsordnung für das Verwaltungsgericht des Kantons Luzern |  | 2006-01-01 | 2010-04-01 |
