@@ -4,7 +4,7 @@ nr: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsgesetz, PVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/866"
-version_date: "2012-10-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1995-01-24"
 in_force_since: "2003-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 866 Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) 
 
-## vom 24. Januar 1995* (Stand 1. Oktober 2012)
+## vom 24. Januar 1995* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994[^vom_24_januar_1995_stand_1_oktober_2012-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994[^vom_24_januar_1995_stand_1_juni_2013-1],
 
 beschliesst:
 
-[^vom_24_januar_1995_stand_1_oktober_2012-1]: GR 1994 1201
+[^vom_24_januar_1995_stand_1_juni_2013-1]: GR 1994 1201
 
 ## I. Zweck, Aufsicht und Organisation
 
@@ -86,7 +86,7 @@ Einkommensverhältnissen verbilligt werden. Bei unteren und mittleren Einkommen 
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere den Prozentsatz des steuerbaren Einkommens und die Einzelheiten der Verbilligung von Prämien für Kinder und junge Erwachsene, durch Verordnung. Er legt die Berechnung der Prämienverbilligung jährlich nach Massgabe der verfügbaren Mittel fest. Er hört die Gemeinden vorher in geeigneter Weise an. Die für die Prämienverbilligung zur Verfügung stehenden Beiträge des Kantons sind jährlich mindestens dem Landesindex der Konsumentenpreise anzupassen.[^art_7-2]
 
-<sup>3</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss kantonalem Steuergesetz[^art_7-3] . Liegt die Steuerveranlagung mehr als drei Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen.
+<sup>3</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss kantonalem Steuergesetz[^art_7-3]. Liegt die Steuerveranlagung mehr als drei Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen.
 
 <sup>4</sup> Personen, die keine Steuererklärung einreichen, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
 
@@ -102,7 +102,7 @@ Einkommensverhältnissen verbilligt werden. Bei unteren und mittleren Einkommen 
 
 <sup>2</sup> Anrechenbare Prämien von Personen, die Ergänzungsleistungen zur AHV/IV beziehen, werden voll vergütet, sofern die Voraussetzungen von § 5 Absatz 3 erfüllt sind. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12–18 finden keine Anwendung.
 
-<sup>3</sup> Anrechenbare Prämien von Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes[^art_8-1] beziehen, werden voll vergütet. Der Anspruch besteht rückwirkend auch für die Zeit, für welche die versicherte Person gestützt auf Artikel 64a Absatz 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^art_8-2]  betrieben wurde. 5
+<sup>3</sup> Anrechenbare Prämien von Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes[^art_8-1] beziehen, werden voll vergütet. Der Anspruch besteht rückwirkend auch für die Zeit, für welche die versicherte Person gestützt auf Artikel 64a Absatz 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^art_8-2] betrieben wurde. 5
 
 Die §§ 12–18 finden keine Anwendung. Diese Regelung gilt nicht für hilfsbedürftige vorläufig aufgenommene Personen und für hilfsbedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden.[^art_8-3]
 
@@ -131,7 +131,7 @@ Die §§ 12–18 finden keine Anwendung. Diese Regelung gilt nicht für hilfsbed
 
 <sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes und durch die Beiträge des Kantons finanziert. Die Beiträge des Kantons werden zu 50 Prozent von den Gemeinden getragen.[^art_10-1]
 
-<sup>2</sup> Das Gesundheits- und Sozialdepartement[^art_10-2]  macht die Bundesbeiträge geltend. 6
+<sup>2</sup> Das Gesundheits- und Sozialdepartement[^art_10-2] macht die Bundesbeiträge geltend. 6
 
 <sup>3</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern[^art_10-3].[^art_10-4]
 
@@ -142,7 +142,7 @@ Die §§ 12–18 finden keine Anwendung. Diese Regelung gilt nicht für hilfsbed
 
 ### § 10a[^art_10a-1] <a id="art-10a"></a>
 
-Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringlichen Prämien und Kostenbeteiligungen durch die Gemeinden richtet sich nach § 5 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_10a-2] .
+Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringlichen Prämien und Kostenbeteiligungen durch die Gemeinden richtet sich nach § 5 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_10a-2].
 
 [^art_10a-1]: Eingefügt durch Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
 [^art_10a-2]: SRL Nr. 865
@@ -250,11 +250,12 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 
 ### § 22 Rechtsschutz <a id="art-22"></a>
 
-<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann innert 30 Tagen seit Zustellung bei der Ausgleichskasse zuhanden des Verwaltungsgerichts Beschwerde eingereicht werden.
+<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann innert 30 Tagen seit Zustellung bei der Ausgleichskasse zuhanden des Kantonsgerichtes[^art_22-1] Beschwerde eingereicht werden.
 
-<sup>2</sup> Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_22-1] .
+<sup>2</sup> Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_22-2].
 
-[^art_22-1]: SRL Nr. 40
+[^art_22-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
+[^art_22-2]: SRL Nr. 40
 
 ### § 23 Strafbestimmungen <a id="art-23"></a>
 
@@ -268,7 +269,7 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 
 ### § 24 <a id="art-24"></a>
 
-Änderung eines Erlasses Das Steuergesetz vom 27. Mai 1946[^art_24-1]  wird wie folgt geändert:
+Änderung eines Erlasses Das Steuergesetz vom 27. Mai 1946[^art_24-1] wird wie folgt geändert:
 
 § 22 Ziffer 10 (neu)
 
@@ -286,7 +287,7 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 
 ### § 26 <a id="art-26"></a>
 
-Inkrafttreten Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes am 1. April 1995 in Kraft[^art_26-1]. Es unterliegt dem fakultativen Referendum[^art_26-2] .
+Inkrafttreten Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes am 1. April 1995 in Kraft[^art_26-1]. Es unterliegt dem fakultativen Referendum[^art_26-2].
 
 Luzern, 24. Januar 1995
 
