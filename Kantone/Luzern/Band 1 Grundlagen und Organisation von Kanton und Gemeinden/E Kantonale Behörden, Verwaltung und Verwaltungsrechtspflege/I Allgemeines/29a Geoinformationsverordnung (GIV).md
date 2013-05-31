@@ -4,7 +4,7 @@ nr: "29a"
 title: "Geoinformationsverordnung"
 short: "GIV"
 link: "https://srl.lu.ch/app/de/texts_of_law/29a"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2004-02-13"
 in_force_since: "2004-04-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 29a Geoinformationsverordnung 
 
-## vom 13. Februar 2004* (Stand 1. Januar 2013)
+## vom 13. Februar 2004* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 4, 7 Absatz 2, 9 Absatz 4, 10 Absatz 2, 12 Absatz 4, 16 Absatz 3, 17 Absatz 3, 18 Absatz 4, 19 Absatz 2, 21 Absatz 2, 24 Absatz 3, 26 Absatz 5, 30 Absatz 4, 33 Absatz 2 und 34 Absatz 4 des Geoinformationsgesetzes vom 8. September 2003[^vom_13_februar_2004_stand_1_januar_2013-1],[^vom_13_februar_2004_stand_1_januar_2013-2] auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+gestützt auf die §§ 4, 7 Absatz 2, 9 Absatz 4, 10 Absatz 2, 12 Absatz 4, 16 Absatz 3, 17 Absatz 3, 18 Absatz 4, 19 Absatz 2, 21 Absatz 2, 24 Absatz 3, 26 Absatz 5, 30 Absatz 4, 33 Absatz 2 und 34 Absatz 4 des Geoinformationsgesetzes vom 8. September 2003[^vom_13_februar_2004_stand_1_juni_2013-1],[^vom_13_februar_2004_stand_1_juni_2013-2] auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_13_februar_2004_stand_1_januar_2013-1]: SRL Nr. 29
-[^vom_13_februar_2004_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 354). 
+[^vom_13_februar_2004_stand_1_juni_2013-1]: SRL Nr. 29
+[^vom_13_februar_2004_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 354). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -208,9 +208,10 @@ Grundbuchliche Erledigung Nach der grundbuchlichen Erledigung der Mutation ersta
 
 <sup>2</sup> Die Dienststelle sorgt für die Bestandesaufnahme und lässt die entsprechenden Pläne erstellen. 9
 
-<sup>3</sup> Sie führt eine Planauflage und ein Einspracheverfahren durch und setzt den Perimeter in einem Entscheid fest. Gegen den Entscheid ist im Sinn von § 38 des Geoinformationsgesetzes die Verwaltungsgerichtsbeschwerde an das Obergericht zulässig.
+<sup>3</sup> Sie führt eine Planauflage und ein Einspracheverfahren durch und setzt den Perimeter in einem Entscheid fest. Gegen den Entscheid ist im Sinn von § 38 des Geoinformationsgesetzes die Verwaltungsgerichtsbeschwerde an das Kantonsgericht[^art_25-2] zulässig.
 
 [^art_25-1]: SR 210
+[^art_25-2]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
 
 #### § 26 Aufbewahrung von Bestandteilen der amtlichen Vermessung <a id="art-26"></a>
 
@@ -240,11 +241,9 @@ Grundbuchliche Erledigung Nach der grundbuchlichen Erledigung der Mutation ersta
 
 <sup>2</sup> Im Einzelnen melden den Nachführungsgeometerinnen und -geometern a. die Grundbuchverwalterinnen und -verwalter 1. die im Grundbuch vollzogenen Mutationen,
 
-- 2. die im Grundbuch eingetragenen Handänderungen von Grundstücken,
+- 2. die im Grundbuch eingetragenen Handänderungen von Grundstücken, 10
 
-b. die Baubehörden Bewilligungen und die Vollendung von Bauten und Anlagen, 10
-
-c. die Gebäudeversicherung Luzern[^art_30-1] Änderungen der Gebäudeversicherungsnummern, d. die jeweils zuständigen Behörden 1. Änderungen an kulturtechnischen Bauten, Strassen, Wegen und anderen Objekten der Bodenbedeckung,
+b. die Baubehörden Bewilligungen und die Vollendung von Bauten und Anlagen, c. die Gebäudeversicherung Luzern[^art_30-1] Änderungen der Gebäudeversicherungsnummern, d. die jeweils zuständigen Behörden 1. Änderungen an kulturtechnischen Bauten, Strassen, Wegen und anderen Objekten der Bodenbedeckung,
 
 - 2. Änderungen von Strassennamen und -nummerierungen,
 - 3. Änderungen am Waldwegnetz, Rodungen, Aufforstungen, Waldfeststellungen,
@@ -457,9 +456,9 @@ Auskünfte Für das Erteilen von Auskünften kann nach dem tatsächlichen Aufwan
 
 Weitere Auslagen Weitere Auslagen (Porto, Telefon usw.) sind gesondert zu vergüten.
 
-### 4. Rechnungstellung und Gebührenbezug[^4_rechnungstellung_und_gebührenbezug18-1]
+### 4. Rechnungstellung und Gebührenbezug[^4_rechnungstellung_und_gebührenbezug19-1]
 
-[^4_rechnungstellung_und_gebührenbezug18-1]: Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012 (G 2010 232). 
+[^4_rechnungstellung_und_gebührenbezug19-1]: Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012 (G 2010 232). 
 
 #### § 55[^art_55-1] Rechnungstellung <a id="art-55"></a>
 
@@ -545,11 +544,11 @@ Im Namen des Regierungsrats Der Schultheiss: Kurt Meyer Der Staatsschreiber: Vik
 
 Anhang
 
-## I. Nachführungskreise[^i_nachführungskreise35-1]
+## I. Nachführungskreise[^i_nachführungskreise36-1]
 
 Der Kanton ist in die folgenden Nachführungskreise eingeteilt: a. Nachführungskreis Mitte, bestehend aus den Gemeinden Adligenswil, Ebikon, Emmen, Horw, Kriens, Luzern, b. Nachführungskreis Ost, bestehend aus den Gemeinden Aesch, Altwis, Ballwil, Buchrain, Dierikon, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Meggen, Meierskappel, Root, Rothenburg, Rain, Römerswil, Schongau, Udligenswil, Vitznau, Weggis, c. Nachführungskreis Nord, bestehend aus den Gemeinden Beromünster, Büron, Buttisholz, Eich, Geuensee, Grosswangen, Hildisrieden, Knutwil, Mauensee, Neuenkirch, Nottwil, Oberkirch, Rickenbach, Schenkon, Schlierbach, Sempach, Sursee, Triengen, d. Nachführungskreis West, bestehend aus den Gemeinden Alberswil, Altbüron, Altishofen, Dagmersellen, Ebersecken, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil, Hergiswil, Luthern, Menznau, Nebikon, Pfaffnau, Reiden, Roggliswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell, e. Nachführungskreis Süd, bestehend aus den Gemeinden Doppleschwand, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Malters, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Werthenstein, Wolhusen.
 
-[^i_nachführungskreise35-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
+[^i_nachführungskreise36-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
 
 ## II. Bearbeitungsgebühren
 
@@ -569,6 +568,6 @@ Die Bearbeitungsgebühr für den Bezug einzelner Bestandteile der amtlichen Verm
 
 Die Preise für die Bescheinigung der Richtigkeit der Pläne der amtlichen Vermessung betragen 20 Franken bei Rechnungstellung mit der Datenlieferung, 50 Franken bei nachträglicher Rechnungstellung.
 
-## III. ...[^iii_36-1]
+## III. ...[^iii_37-1]
 
-[^iii_36-1]: Gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012 (G 2010 232), wurde Teil III «Reiseentschädigung der Nachführungsgeometerinnen und -geometer» aufgehoben. 
+[^iii_37-1]: Gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012 (G 2010 232), wurde Teil III «Reiseentschädigung der Nachführungsgeometerinnen und -geometer» aufgehoben. 
