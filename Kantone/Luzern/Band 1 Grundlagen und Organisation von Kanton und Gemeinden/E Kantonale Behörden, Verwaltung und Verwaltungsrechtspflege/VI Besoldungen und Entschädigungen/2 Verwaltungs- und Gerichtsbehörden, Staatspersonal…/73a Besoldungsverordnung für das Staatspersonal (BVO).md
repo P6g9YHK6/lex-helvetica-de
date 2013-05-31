@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2013-04-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. April 2013)
+## vom 24. September 2002* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_april_2013-1],[^vom_24_september_2002_stand_1_april_2013-2] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_juni_2013-1],[^vom_24_september_2002_stand_1_juni_2013-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_april_2013-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_april_2013-2]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
+[^vom_24_september_2002_stand_1_juni_2013-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_24_september_2002_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -2460,13 +2460,12 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 - Sekretär oder Sekretärin der Kostenverteilerkommission für Landzusammenlegungen Fr.   58.–/Std.
 - Sekretär oder Sekretärin der Schätzungskommission für die Zusammenlegung von Land und Wald Fr.   58.–/Std.
 
-Gerichte
+Gerichte<sup>7</sup>
 
-- Ersatzrichterinnen und -richter des Obergerichts Fr. 105.–/Std.
+- Ersatzrichterinnen und -richter des Kantonsgerichtes Fr. 105.–/Std.
+- Fachrichterinnen und -richter des Kantonsgerichtes Fr. 105.–/Std.
 - Mitglieder und Ersatzmitglieder der Aufsichtsbehörde über die Anwältinnen und Anwälte Fr. 105.–/Std.
 - Mitglieder und Ersatzmitglieder der Aufsichtsbehörde über die Urkundspersonen Fr. 105.–/Std.
-- nebenamtliche Fachrichterinnen und -richter des Verwaltungsgerichts Fr. 105.–/Std.
-- Ersatzrichterinnen und -richter des Verwaltungsgerichts Fr. 105.–/Std.
 - Präsident oder Präsidentin der Schlichtungsbehörde Miete und Pacht Fr.   84.–/Std.
 - nichtparitätische Mitglieder der Schlichtungsbehörde Miete und Pacht Fr.   74.–/Std.
 - paritätische Mitglieder der Schlichtungsbehörde Miete und Pacht Fr.   63.–/Std.
@@ -2479,7 +2478,9 @@ Gerichte
 
 Die Stundenansätze entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen der gewährten generellen Lohnanpassungen.
 
-<sup>6</sup> <sup>Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 318). 102 103
+<sup>6</sup> <sup>Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 318).
+
+<sup>7</sup> <sup>Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).</sup> 102 103
 
 Anhang 4<sup>1</sup>
 

@@ -3,32 +3,32 @@ canton: "LU"
 nr: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 link: "https://srl.lu.ch/app/de/texts_of_law/681"
-version_date: "2010-01-01"
+version_date: "2013-06-01"
 type: "Anderes"
 adopted: "1982-05-28"
 in_force_since: "2006-10-01"
 source_format: "pdf"
 ---
 
-## Nr. 681 Gebührentarif und Kostenverordnung für die Staatsverwaltung 
+# Nr. 681 Gebührentarif und Kostenverordnung für die Staatsverwaltung 
 
-## vom 28. Mai 1982* (Stand 1. Januar 2010)
+## vom 28. Mai 1982* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_28_mai_1982_stand_1_januar_2010-1] sowie § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_28_mai_1982_stand_1_januar_2010-2],[^vom_28_mai_1982_stand_1_januar_2010-3] auf Antrag des Finanzdepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_28_mai_1982_stand_1_juni_2013-1] sowie § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_28_mai_1982_stand_1_juni_2013-2],[^vom_28_mai_1982_stand_1_juni_2013-3] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_28_mai_1982_stand_1_januar_2010-1]: SRL Nr. 680
-[^vom_28_mai_1982_stand_1_januar_2010-2]: SRL Nr. 40
-[^vom_28_mai_1982_stand_1_januar_2010-3]: Fassung des Ingresses gemäss Änderung vom 17. Juni 1994, in Kraft seit dem 1. Juli 1994 (G 1994 117). 
+[^vom_28_mai_1982_stand_1_juni_2013-1]: SRL Nr. 680
+[^vom_28_mai_1982_stand_1_juni_2013-2]: SRL Nr. 40
+[^vom_28_mai_1982_stand_1_juni_2013-3]: Fassung des Ingresses gemäss Änderung vom 17. Juni 1994, in Kraft seit dem 1. Juli 1994 (G 1994 117). 
 
 ## I. Regierungsrat und Staatskanzlei[^i_regierungsrat_und_staatskanzlei4-1]
 
 [^i_regierungsrat_und_staatskanzlei4-1]: Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 421).
 
-### § 1 <a id="art-1"></a>
+### § 1[^art_1-1] <a id="art-1"></a>
 
 2
 
@@ -36,9 +36,9 @@ beschliesst:
 
 | 4. | Rechtskraftbescheinigungen | Fr.        35.– |
 |---|---|---|
-| 5. | Anbringen einer Apostille im Sinn der Ar- |
+| 5. | Anbringen einer Apostille im Sinn der |
 
-tikel 3 ff. des Internationalen Haager Übereinkommens zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung vom 5. Oktober 1961<sup>6</sup> Fr.        30.–
+Artikel 3 ff. des Internationalen Haager Übereinkommens zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung vom 5. Oktober 1961<sup>6</sup> Fr.        30.–
 
 | 6. | Übrige Legalisationen | Fr.        30.– |
 |---|---|---|
@@ -46,13 +46,15 @@ tikel 3 ff. des Internationalen Haager Übereinkommens zur Befreiung ausländisc
 | ons- und Alimentenverfahren | Fr.        10.– |
 | 8. | Schriftliche Auskunftserteilung und Stel- |
 
-lungnahmen mit erheblichem Aufwand, wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitauf-
+lungnahmen mit erheblichem Aufwand, wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeit-
 
-| wand, pro Stunde | Fr.   55.– | bis | Fr.      275.– |
+| aufwand, pro Stunde | Fr.   55.– | bis | Fr.      275.– |
 |---|---|---|---|
 | 9. | Versenden eines Telefax, je Seite | Fr.          2.30 |
 
 Dazu kommt die Telekommunikations- Übertragungsgebühr
+
+[^art_1-1]: Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 444).
 
 ## II. Departemente und Dienststellen
 
@@ -77,9 +79,9 @@ Bei grossen wirtschaftlichen Interessen der Parteien kann die Spruchgebühr ange
 | höchstens | Fr.   2500.– |
 | 6. | Schriftliche Auskunftserteilung und Stel- |
 
-lungnahmen mit erheblichem Aufwand, wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitauf-
+lungnahmen mit erheblichem Aufwand, wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeit-
 
-| wand, pro Stunde | Fr.   55.– | bis | Fr.      275.– |
+| aufwand, pro Stunde | Fr.   55.– | bis | Fr.      275.– |
 |---|---|---|---|
 | 7. | Versenden eines Telefax, je Seite | Fr.          2.30 |
 
@@ -133,15 +135,17 @@ Gebührenansätze Die Regierungsstatthalter beziehen folgende Gebühren:
 
 [^v_parteientschädigung10-1]: Eingefügt durch Änderung vom 2. Juni 1992, in Kraft seit dem 1. Juli 1992 (G 1992 187). Die bisherigen Zwischentitel V.–VII. wurden neu zu den Zwischentiteln VI.–VIII. 
 
-### § 4a [^art_4a-1] <a id="art-4a"></a>
+### § 4a[^art_4a-1] <a id="art-4a"></a>
 
 Entschädigung für das Erscheinen vor Behörden und Sachverständigen
 
-<sup>1</sup> Wird einer Partei eine Parteientschädigung zugesprochen, hat sie für jedes notwendige Erscheinen vor Behörden oder Sachverständigen Anspruch auf die für Zeugen in der Kostenverordnung für das Verwaltungsgericht und die seiner Aufsicht unterstellten Instanzen vorgesehene Entschädigung.
+<sup>1</sup> Wird einer Partei eine Parteientschädigung zugesprochen, hat sie für jedes notwendige Erscheinen vor Behörden oder Sachverständigen Anspruch auf die für Zeugen in der Justiz-Kostenverordnung vom 26. März 2013[^art_4a-2] vorgesehene Entschädigung.[^art_4a-3]
 
 <sup>2</sup> Als notwendig gilt das Erscheinen der Partei a. wenn sie die Sache selbst vertritt, b. wenn sie zum persönlichen Erscheinen verhalten ist.
 
 [^art_4a-1]: Eingefügt durch Änderung vom 2. Juni 1992, in Kraft seit dem 1. Juli 1992 (G 1992 187).
+[^art_4a-2]: SRL Nr. 265
+[^art_4a-3]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 ### 5
 

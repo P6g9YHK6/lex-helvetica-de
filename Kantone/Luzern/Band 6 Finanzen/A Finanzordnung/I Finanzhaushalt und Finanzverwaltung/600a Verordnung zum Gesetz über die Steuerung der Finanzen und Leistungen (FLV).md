@@ -4,7 +4,7 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 600a Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen 
 
-## vom 17. Dezember 2010* (Stand 1. Januar 2013)
+## vom 17. Dezember 2010* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2, 33 Absatz 2, 44 Absätze 2 und 4 sowie 48 Absatz 2 des Gesetzes über die Steuerung von Finanzen und Leistungen vom 13. September 2010[^vom_17_dezember_2010_stand_1_januar_2013-1],[^vom_17_dezember_2010_stand_1_januar_2013-2] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2, 33 Absatz 2, 44 Absätze 2 und 4 sowie 48 Absatz 2 des Gesetzes über die Steuerung von Finanzen und Leistungen vom 13. September 2010[^vom_17_dezember_2010_stand_1_juni_2013-1],[^vom_17_dezember_2010_stand_1_juni_2013-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_17_dezember_2010_stand_1_januar_2013-1]: SRL Nr. 600
-[^vom_17_dezember_2010_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 6. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 389). 
+[^vom_17_dezember_2010_stand_1_juni_2013-1]: SRL Nr. 600
+[^vom_17_dezember_2010_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 6. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 389). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -58,15 +58,13 @@ Schulden
 
 [^art_3-1]: SRL Nr. 600 (G 2010 252). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-#### 3
+#### § 4 <a id="art-4"></a>
 
-##### § 4 <a id="art-4"></a>
-
-##### § 5 <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
 Mittelfristiger Ausgleich Massgebend für den fünfjährigen Berechnungszeitraum für den mittelfristigen Rechnungsausgleich gemäss § 6 des Gesetzes sind a. der Voranschlagsentwurf (n), b. der für das laufende Jahr festgesetzte Voranschlag (n–1), c. die Jahresrechnung des vorausgegangenen Jahres (n–2), d. die Planrechnungen der zwei folgenden Jahre gemäss Aufgaben- und Finanzplan (n+1, n+2).
 
-##### § 6 <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
 Kennzahlen
 
@@ -86,7 +84,9 @@ Verfahren
 
 #### § 8[^art_8-1] <a id="art-8"></a>
 
-Gesundheit 5 Soziale Sicherheit 6 Verkehr 7 Umweltschutz und Raumordnung 8 Volkswirtschaft 9 Finanzen und Steuern
+4
+
+Kultur, Sport und Freizeit, Kirche 4 Gesundheit 5 Soziale Sicherheit 6 Verkehr 7 Umweltschutz und Raumordnung 8 Volkswirtschaft 9 Finanzen und Steuern
 
 [^art_8-1]: Fassung gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235).
 
@@ -108,9 +108,11 @@ Verfahren
 
 <sup>1</sup> Der Regierungsrat beschliesst auf Antrag des Finanzdepartementes jährlich die Vorgaben für die Erstellung des Voranschlagsentwurfs.
 
-<sup>2</sup> Das Obergericht, das Verwaltungsgericht und die Finanzkontrolle erstellen ihre Globalbudgets nach dem gleichen Verfahren wie die Organisationseinheiten der Verwaltung. Bei inhaltlichen Differenzen stellen der Regierungsrat, die Gerichte oder die Finanzkontrolle ihre unterschiedlichen Positionen im Voranschlagsentwurf kurz dar.
+<sup>2</sup> Das Kantonsgericht und die Finanzkontrolle erstellen ihre Globalbudgets nach dem gleichen Verfahren wie die Organisationseinheiten der Verwaltung. Bei inhaltlichen Differenzen stellen der Regierungsrat, das Kantonsgericht oder die Finanzkontrolle ihre unterschiedlichen Positionen im Voranschlagsentwurf kurz dar.[^art_10-1]
 
 <sup>3</sup> Das Finanzdepartement koordiniert die Erstellung des Voranschlags.
+
+[^art_10-1]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 #### 5
 
@@ -308,15 +310,21 @@ Beteiligungsstrategie
 
 ##### § 27f[^art_27f-1] <a id="art-27f"></a>
 
-12
+<sup>1</sup> Das Anforderungsprofil des Regierungsrates für das strategische Leitungsorgan von Organisationen mit kantonaler Beteiligung kann sich auf das Gesamtgremium, die einzelnen Mitglieder oder das Präsidium im Besonderen beziehen.
+
+<sup>2</sup> Kriterien zur Festlegung des Anforderungsprofils sind a. die für die Organisation relevante Fach- und Methodenkompetenz bezüglich Branche, Finanzen, Recht und Personal, b. Führungserfahrung, c. zeitliche Flexibilität und Verfügbarkeit, d. Unabhängigkeit, e. Sozialkompetenz und Integrität, f. Diversität der Mitglieder zur Begünstigung eines kritischen Gedankenaustausches im Interesse einer nachhaltig erfolgreichen Unternehmensführung.
+
+<sup>3</sup> Interessenkonflikte sind möglichst zu vermeiden. Sie sind vor einer Wahl offenzulegen.
 
 [^art_27f-1]: Eingefügt durch Änderung vom 6. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 389).
 
+#### Geschäftsberichte
+
 ##### § 27g[^art_27g-1] <a id="art-27g"></a>
 
-Geschäftsberichte
+12
 
-<sup>1</sup> Bei Organisationen von grosser Bedeutung oder mit hohem Risiko, deren Geschäftsberichte der Regierungsrat gemäss § 20h Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen zur Kenntnis nimmt, verfasst das Finanzdepartement einen Mitbericht zum Geschäftsbericht.
+Finanzen und Leistungen zur Kenntnis nimmt, verfasst das Finanzdepartement einen Mitbericht zum Geschäftsbericht.
 
 <sup>2</sup> Die übrigen Geschäftsberichte nehmen die fachlich zuständigen Departemente zur Kenntnis.
 
@@ -344,8 +352,6 @@ Begriffe
 
 ##### § 29 <a id="art-29"></a>
 
-<sup>3</sup> Ist dasselbe Organ für freibestimmbare und gebundene Ausgaben zuständig, werden die Ausgaben im gleichen Beschluss bewilligt. Sind verschiedene Organe zuständig, beschliesst das Organ mit der niedrigsten Ausgabenkompetenz die Ausgabe in seinem Zuständigkeitsbereich unter dem Vorbehalt der Zustimmung der übrigen Organe und stellt diesen gleichzeitig Antrag auf Bewilligung der Ausgaben.
-
 ##### § 30 <a id="art-30"></a>
 
 Bestimmung der Ausgabenhöhe
@@ -358,13 +364,13 @@ Bestimmung der Ausgabenhöhe
 
 #### § 31 <a id="art-31"></a>
 
-Erläuterungen zu Ausgabenbewilligungen Die jeweiligen Erläuterungen zu den Anträgen für Ausgabenbewilligungen durch Kantonsrat, Regierungsrat, Obergericht und Verwaltungsgericht enthalten: a. die genaue Umschreibung des Gegenstandes, b. die Kreditsumme, c. die Rechtsgrundlage, d. die beanspruchte Voranschlagsposition oder die Vormerkung im Aufgaben- und Finanzplan, e. die rechtliche Qualifikation der Ausgabe (freibestimmbar oder gebunden), f. die zu belastenden Konti, g. weitere Angaben, wie Nutzungsdauer oder betriebliche, personelle oder indirekte Folgeaufwendungen und -erträge.
+Erläuterungen zu Ausgabenbewilligungen Die jeweiligen Erläuterungen zu den Anträgen für Ausgabenbewilligungen durch Kantonsrat, Regierungsrat und Kantonsgericht enthalten:[^art_31-1] a. die genaue Umschreibung des Gegenstandes, b. die Kreditsumme, c. die Rechtsgrundlage, d. die beanspruchte Voranschlagsposition oder die Vormerkung im Aufgaben- und Finanzplan, e. die rechtliche Qualifikation der Ausgabe (freibestimmbar oder gebunden), f. die zu belastenden Konti, g. weitere Angaben, wie Nutzungsdauer oder betriebliche, personelle oder indirekte Folgeaufwendungen und -erträge.
+
+[^art_31-1]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 #### § 32 <a id="art-32"></a>
 
 14
-
-<sup>2</sup> Die Dienststellen beschliessen über a. freibestimmbare Ausgaben bis 100000 Franken, b. gebundene Ausgaben bis 1000000 Franken.
 
 <sup>3</sup> Die Dienststelle Immobilien und die Dienststelle Verkehr und Infrastruktur können zusätzlich über freibestimmbare Ausgaben bis 500000 Franken beschliessen.
 
@@ -374,7 +380,9 @@ Erläuterungen zu Ausgabenbewilligungen Die jeweiligen Erläuterungen zu den Ant
 
 <sup>1</sup> Der Regierungsrat entscheidet über a. die Führung eines Prozesses, wenn der Streitwert über 100000 Franken liegt, b. den Abschluss eines Vergleichs, wenn die Verpflichtung des Kantons über 100000 Franken liegt, c. die Unterzeichnung eines Verzichts auf Erhebung der Verjährungseinrede, wenn der potenzielle Streitwert über 100000 Franken liegt.
 
-<sup>2</sup> In den übrigen Fällen entscheiden die Departemente, die Staatskanzlei sowie das Obergericht und das Verwaltungsgericht in ihrem Aufgabenbereich.
+<sup>2</sup> In den übrigen Fällen entscheiden die Departemente, die Staatskanzlei und das Kantonsgericht in ihrem Aufgabenbereich.[^art_33-1]
+
+[^art_33-1]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 #### Form der Ausgabenbewilligung
 
@@ -494,6 +502,8 @@ Folgende Aktivierungen erfordern die Zustimmung des Finanzdepartementes: a. imma
 
 18
 
+<sup>4</sup> Das Finanzdepartement erlässt Weisungen zur Nutzungsdauer je Anlagekategorie.
+
 #### Rückstellungen
 
 ##### § 49 <a id="art-49"></a>
@@ -516,35 +526,37 @@ Folgende Aktivierungen erfordern die Zustimmung des Finanzdepartementes: a. imma
 
 <sup>3</sup> Bei einer Überdeckung besteht ein wirtschaftlicher Nutzen, wenn es zulässig und beabsichtigt ist, diese zur Senkung der Arbeitgeberbeiträge einzusetzen oder ausserhalb von reglementarischen Leistungen für einen anderen wirtschaftlichen Nutzen des Arbeitgebers zu verwenden.
 
-#### 19
-
 ##### § 51 <a id="art-51"></a>
+
+19
 
 b. Erfolgsrechnung
 
-#### Staatssteuerertrag
-
 ##### § 52 <a id="art-52"></a>
+
+Staatssteuerertrag
 
 <sup>1</sup> Der in der Erfolgsrechnung des Jahres n ausgewiesene Staatssteuerertrag setzt sich zusammen aus den zu veranlagenden Einkommens- und Vermögenssteuern natürlicher Personen sowie den Gewinn- und Kapitalsteuern juristischer Personen gemäss Absatz 2 und den im Rechnungsjahr n vereinnahmten Quellen-, Nach- und Strafsteuern sowie den Sondersteuern auf Kapitalauszahlungen.
 
 <sup>2</sup> Die zu veranlagenden und in der Erfolgsrechnung n auszuweisenden Staatssteuern setzen sich zusammen aus a. den im Jahr n den natürlichen und juristischen Personen für die Steuerperiode n in Rechnung gestellten Steuern, b. den in den Jahren n+1 bis n+4 zu erwartenden Nach- und Rückträgen für die Steuerperiode n; diese Nach- und Rückträge ergeben sich aus dem Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren n–7 bis n; liegt das geschätzte Wachstum des nationalen Bruttoinlandprodukts im Jahr n mindestens 0,5 Prozentpunkte unter dem Durchschnitt der Jahre n–8 bis n–1, sind die zu erwartenden Nach- und Rückträge tiefer anzusetzen, c. der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nach- und Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n, d. den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4.
 
-#### Ausserordentlicher Aufwand und Ertrag
-
 ##### § 53 <a id="art-53"></a>
+
+Ausserordentlicher Aufwand und Ertrag
 
 <sup>1</sup> Ausserordentlicher Aufwand und ausserordentlicher Ertrag gelten ab 3 Millionen Franken als wesentlich.
 
-<sup>2</sup> Die Departemente, die Staatskanzlei, das Obergericht und das Verwaltungsgericht melden dem Finanzdepartement Ereignisse, die für eine Verbuchung als ausserordentlichen Aufwand oder Ertrag in Betracht kommen.
+<sup>2</sup> Die Departemente, die Staatskanzlei und das Kantonsgericht melden dem Finanzdepartement Ereignisse, die für eine Verbuchung als ausserordentlichen Aufwand oder Ertrag in Betracht kommen.<sup>21</sup>
 
 <sup>3</sup> Das Finanzdepartement entscheidet, ob die Voraussetzungen für eine Verbuchung im ausserordentlichen Ergebnis gegeben sind, und nimmt gegebenenfalls die Verbuchung als ausserordentlichen Aufwand oder Ertrag vor.
+
+<sup>21</sup> <sup>Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).</sup> 20
 
 c. Geldflussrechnung
 
 ##### § 54 <a id="art-54"></a>
 
-20
+<sup>1</sup> Die Geldflussrechnung zeigt die Ursachen der Veränderung der flüssigen und der geldnahen Mittel.
 
 <sup>2</sup> Der Geldfluss aus betrieblicher Tätigkeit wird nach der indirekten Methode ermittelt.
 
@@ -553,6 +565,8 @@ c. Geldflussrechnung
 <sup>4</sup> Mit dem Geldfluss aus Finanzierungstätigkeit wird die Bildung und Rückzahlung von kurz- und langfristigen Finanzverbindlichkeiten ohne die passivierten Investitionsbeiträge aufgezeigt.
 
 d. Anhang der Jahresrechnung
+
+#### 21
 
 ##### § 55 <a id="art-55"></a>
 
@@ -564,13 +578,11 @@ Zusätzliche Angaben
 
 ### 3. Konsolidierte Rechnung
 
-#### 21
+#### § 56 <a id="art-56"></a>
 
-##### § 56 <a id="art-56"></a>
+Inhalt des Anhangs Der Anhang zur konsolidierten Rechnung enthält mindestens a. die Bezeichnung des für die Rechnungslegung angewandten Regelwerkes und begründete Abweichungen, b. eine Zusammenfassung der Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze, c. ein Faktenblatt je konsolidierte Einheit, mit Ausnahme der in der Jahresrechnung enthaltenen Einheiten, d. die Anzahl Vollzeitstellen sowie die Zahl der Auszubildenden in einem Lehrverhältnis und der Praktikantinnen und Praktikanten.
 
-d. die Anzahl Vollzeitstellen sowie die Zahl der Auszubildenden in einem Lehrverhältnis und der Praktikantinnen und Praktikanten.
-
-##### § 57 <a id="art-57"></a>
+#### § 57 <a id="art-57"></a>
 
 Konsolidierungsmethode
 
