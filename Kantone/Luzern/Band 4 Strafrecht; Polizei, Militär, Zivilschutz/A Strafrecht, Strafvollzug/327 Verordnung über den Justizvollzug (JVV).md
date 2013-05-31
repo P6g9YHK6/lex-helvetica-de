@@ -4,7 +4,7 @@ nr: "327"
 title: "Verordnung über den Justizvollzug"
 short: "JVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/327"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2016-03-24"
 in_force_since: "1975-05-01"
@@ -13,14 +13,14 @@ source_format: "pdf"
 
 # Nr. 327 Verordnung über den Justizvollzug 
 
-## vom 12. Dezember 2006* (Stand 1. Januar 2013)
+## vom 12. Dezember 2006* (Stand 1. Juni 2013)
 
-Der Regierungsrat des Kantons Luzern, gestützt auf die §§ 287<sup>ter</sup> Absatz 2, 287<sup>quater</sup> Absatz 1 und 287<sup>quinquies</sup> des Gesetzes über den Straf- und Massnahmenvollzug vom 3. Juni 1957[^vom_12_dezember_2006_stand_1_januar_2013-1],[^vom_12_dezember_2006_stand_1_januar_2013-2] auf Antrag des Justiz- und Sicherheitsdepartementes,
+Der Regierungsrat des Kantons Luzern, gestützt auf die §§ 287<sup>ter</sup> Absatz 2, 287<sup>quater</sup> Absatz 1 und 287<sup>quinquies</sup> des Gesetzes über den Straf- und Massnahmenvollzug vom 3. Juni 1957[^vom_12_dezember_2006_stand_1_juni_2013-1],[^vom_12_dezember_2006_stand_1_juni_2013-2] auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2006_stand_1_januar_2013-1]: SRL Nr. 305
-[^vom_12_dezember_2006_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358). 
+[^vom_12_dezember_2006_stand_1_juni_2013-1]: SRL Nr. 305
+[^vom_12_dezember_2006_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358). 
 
 ## I. Allgemeines
 
@@ -71,9 +71,10 @@ Dienststelle Militär, Zivilschutz und Justizvollzug Die Dienststelle Militär, 
 
 ### § 5[^art_5-1] <a id="art-5"></a>
 
-Jugendanwaltschaft Strafbefehle des Jugendanwalts oder der Jugendanwältin sowie Urteile des Jugendgerichtes und des Obergerichtes im Bereich des Jugendstrafrechts werden von der Jugendanwaltschaft vollzogen.
+Jugendanwaltschaft Strafbefehle des Jugendanwalts oder der Jugendanwältin sowie Urteile des Jugendgerichtes und des Kantonsgerichtes[^art_5-2] im Bereich des Jugendstrafrechts werden von der Jugendanwaltschaft vollzogen.
 
 [^art_5-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^art_5-2]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde in den §§ 5, 32, 36 und 46 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
 
 ### § 6 Vollzugseinrichtungen <a id="art-6"></a>
 
@@ -247,7 +248,7 @@ Widerruf Die Vollzugs- und Bewährungsdienste widerrufen die Bewilligung für de
 
 <sup>1</sup> Die verurteilte Person beteiligt sich an den Kosten des tageweisen Vollzuges mit einem Betrag von 30 Franken pro Vollzugstag.
 
-<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Obergerichtes zum Existenzminimum.
+<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Kantonsgerichtes zum Existenzminimum.
 
 ### 3. Halbgefangenschaft
 
@@ -273,7 +274,7 @@ a. die Voraussetzungen für den besonderen Vollzug nicht mehr erfüllt sind, b. 
 
 <sup>1</sup> Erzielt die verurteilte Person während des Vollzuges der Freiheitsstrafe in der Form der Halbgefangenschaft mit ihrer Arbeit einen Lohn, hat sie für den Vollzug einen Kostenbeitrag von 30 Franken zu leisten.
 
-<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Obergerichtes zum Existenzminimum.
+<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Kantonsgerichtes zum Existenzminimum.
 
 #### § 37 Lohn und Unfallversicherung <a id="art-37"></a>
 
@@ -341,7 +342,7 @@ d. die Sozialversicherungsbeiträge, e. durch die Krankenkasse nicht gedeckte Ge
 
 <sup>1</sup> Die verurteilte Person beteiligt sich an den Kosten des Arbeits- oder des Arbeits- und Wohnexternates mit einem Beitrag von 30 Franken pro Vollzugstag.
 
-<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Obergerichtes zum Existenzminimum. 13
+<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Kantonsgerichtes zum Existenzminimum. 13
 
 ## V. Massnahmenvollzug, Verwahrung und Fachkommission 
 
