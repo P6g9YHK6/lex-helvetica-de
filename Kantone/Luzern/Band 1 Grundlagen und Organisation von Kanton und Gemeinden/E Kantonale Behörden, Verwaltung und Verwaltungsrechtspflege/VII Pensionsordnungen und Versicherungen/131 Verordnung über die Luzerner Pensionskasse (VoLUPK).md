@@ -4,7 +4,7 @@ nr: "131"
 title: "Verordnung über die Luzerner Pensionskasse"
 short: "VoLUPK"
 link: "https://srl.lu.ch/app/de/texts_of_law/131"
-version_date: "2010-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "1999-05-11"
 in_force_since: "2006-08-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 131 Verordnung über die Luzerner Pensionskasse 
 
-## vom 11. Mai 1999* (Stand 1. Januar 2010)
+## vom 11. Mai 1999* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 63 Absatz 4 des Personalgesetzes vom 26. Juni 2001[^vom_11_mai_1999_stand_1_januar_2010-1],[^vom_11_mai_1999_stand_1_januar_2010-2] auf Antrag des Finanzdepartementes,
+gestützt auf § 63 Absatz 4 des Personalgesetzes vom 26. Juni 2001[^vom_11_mai_1999_stand_1_juni_2013-1],[^vom_11_mai_1999_stand_1_juni_2013-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_11_mai_1999_stand_1_januar_2010-1]: SRL Nr. 51
-[^vom_11_mai_1999_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 15. April 2003, in Kraft seit dem 1. Juli 2003 (G 2003 82). 
+[^vom_11_mai_1999_stand_1_juni_2013-1]: SRL Nr. 51
+[^vom_11_mai_1999_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 15. April 2003, in Kraft seit dem 1. Juli 2003 (G 2003 82). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -32,10 +32,10 @@ beschliesst:
 
 2
 
-| d. | Personal | Arbeitnehmerinnen und Arbeitnehmer, die zu ei- |
+| d. | Personal | Arbeitnehmerinnen und Arbeitnehmer, die zu |
 |---|---|---|
 
-nem Arbeitgeber in einem öffentlich-rechtlichen oder in einem privatrechtlichen Dienstverhältnis stehen e. Mitglieder
+einem Arbeitgeber in einem öffentlich-rechtlichen oder in einem privatrechtlichen Dienstverhältnis stehen e. Mitglieder
 
 - aktive Mitglieder versicherungspflichtiges Personal der Arbeitgeber
 - pensionierte Mitglie- ehemaliges Personal, das von der Kasse Versicheder rungsleistungen bezieht[^art_1-1]
@@ -107,7 +107,7 @@ vom 19. Juni 1959[^art_1-2]
 <sup>2</sup> Personen, die in einer eingetragenen Partnerschaft gemäss Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004[^art_1-3] leben, haben die gleichen Rechte und Pflichten wie Ehegatten. Begriffe wie Ehe, Ehegatten, Witwe und Witwer oder verheiratet gelten für die eingetragene Partnerschaft sinngemäss.[^art_1-4]
 
 [^art_1-1]: Werden Sanierungsbeiträge erhoben, hat der Vorstand dafür zu sorgen, dass die aktiven Mitglieder in der Form einer Minderverzinsung der Altersguthaben gegenüber dem BVG-Mindestzinssatz einen zusätzlichen Beitrag zur Behebung der -Unterdeckung leisten. Das Ausmass der Minderverzinsung ist so festzulegen, dass der Sanierungsbeitrag und die Minderverzinsung der Altersguthaben der aktiven Mitglieder zusammen gleich 
-[^art_1-2]: SR 831.20 
+[^art_1-2]: SR 831.20
 [^art_1-3]: SR 211.231
 [^art_1-4]: Eingefügt durch Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2007 (G 2006 10).
 
@@ -157,7 +157,7 @@ Beginn und Ende der Mitgliedschaft
 
 <sup>3</sup> Die obligatorische Versicherung endet mit dem Arbeitsverhältnis oder gegebenenfalls mit dem Ende der Lohnfortzahlung, wenn kein Anspruch auf Versicherungsleistungen entsteht.<sup>21</sup>
 
-<sup>4</sup> Bis zum Beginn eines neuen Vorsorgeverhältnisses, längstens aber während eines Monats nach dem Ende der Mitgliedschaft, besteht ohne Beitragspflicht noch die Risikoversicherung. <sup>22</sup>
+<sup>4</sup> Bis zum Beginn eines neuen Vorsorgeverhältnisses, längstens aber während eines Monats nach dem Ende der Mitgliedschaft, besteht ohne Beitragspflicht noch die Risikoversicherung.<sup>22</sup>
 
 #### § 6 <a id="art-6"></a>
 
@@ -177,11 +177,11 @@ Freiwillige Risikoversicherung
 
 <sup>22</sup> <sup>Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).</sup> 5
 
-<sup>2</sup> Die Bestimmungen dieser Verordnung finden auf die freiwillige Risikoversicherung sinngemäss Anwendung. Es gelten folgende Abweichungen: a. Das Altersguthaben bleibt bei der Kasse und wird verzinst. Es erfolgen keine Altersgutschriften. b. Das Mitglied bezahlt für die freiwillige Risikoversicherung einen Beitrag, der dem Arbeitgeber- und dem Mitgliederbeitrag für Risiko und Verwaltung, erhöht um einen allfälligen Mitgliederbeitrag für die Sanierung (§ 43a), entspricht.<sup>24</sup> c. Die versicherte Besoldung vor dem Wegfall der Versicherungspflicht wird unverändert weitergeführt. <sup>25</sup> d. Als mutmasslich entgangener Verdienst im Sinn von § 16 Absätze 1 und 2 gilt der Betrag, welcher der Berechnung der versicherten Besoldung zugrunde liegt <sup>26</sup> .
+<sup>2</sup> Die Bestimmungen dieser Verordnung finden auf die freiwillige Risikoversicherung sinngemäss Anwendung. Es gelten folgende Abweichungen: a. Das Altersguthaben bleibt bei der Kasse und wird verzinst. Es erfolgen keine Altersgutschriften. b. Das Mitglied bezahlt für die freiwillige Risikoversicherung einen Beitrag, der dem Arbeitgeber- und dem Mitgliederbeitrag für Risiko und Verwaltung, erhöht um einen allfälligen Mitgliederbeitrag für die Sanierung (§ 43a), entspricht.<sup>24</sup> c. Die versicherte Besoldung vor dem Wegfall der Versicherungspflicht wird unverändert weitergeführt.<sup>25</sup> d. Als mutmasslich entgangener Verdienst im Sinn von § 16 Absätze 1 und 2 gilt der Betrag, welcher der Berechnung der versicherten Besoldung zugrunde liegt<sup>26</sup>.
 
-<sup>3</sup> Die freiwillige Risikoversicherung endet a. mit dem Bezug von Versicherungsleistungen, b. mit der Vollendung des 65. Lebensjahres,<sup>27</sup> c. mit dem Ablauf der vereinbarten Vertragszeit, <sup>28</sup> d. wenn das Mitglied bei einer anderen Vorsorgeeinrichtung erneut der obligatorischen Versicherungspflicht untersteht oder <sup>29</sup> e. wenn das Mitglied selbständig erwerbstätig ist <sup>30</sup> .
+<sup>3</sup> Die freiwillige Risikoversicherung endet a. mit dem Bezug von Versicherungsleistungen, b. mit der Vollendung des 65. Lebensjahres,<sup>27</sup> c. mit dem Ablauf der vereinbarten Vertragszeit,<sup>28</sup> d. wenn das Mitglied bei einer anderen Vorsorgeeinrichtung erneut der obligatorischen Versicherungspflicht untersteht oder<sup>29</sup> e. wenn das Mitglied selbständig erwerbstätig ist<sup>30</sup>.
 
-<sup>4</sup> Bei der Beendigung der freiwilligen Risikoversicherung wird die Freizügigkeitsleistung ausgerichtet. § 39 findet Anwendung. Wird das Mitglied bei der Kasse wieder obligatorisch versichert, wird das Altersguthaben weitergeführt. <sup>31</sup>
+<sup>4</sup> Bei der Beendigung der freiwilligen Risikoversicherung wird die Freizügigkeitsleistung ausgerichtet. § 39 findet Anwendung. Wird das Mitglied bei der Kasse wieder obligatorisch versichert, wird das Altersguthaben weitergeführt.<sup>31</sup>
 
 #### § 7 <a id="art-7"></a>
 
@@ -221,13 +221,13 @@ Anrechenbarer Jahresverdienst
 
 <sup>1</sup> Der anrechenbare Jahresverdienst ist der massgebende Lohn gemäss AHVG, vermindert um Lohnbestandteile, die nur gelegentlich anfallen. Der Vorstand umschreibt die nur gelegentlich anfallenden Lohnbestandteile in einer Weisung.<sup>34</sup>
 
-<sup>2</sup> Der anrechenbare Jahresverdienst entspricht höchstens dem maximalen Lohn gemäss Besoldungsordnung für das Staatspersonal. Abweichende Vorschriften in Gesetzen oder Verordnungen bleiben im Rahmen des Maximalbetrags von Artikel 79c BVG vorbehalten. Bei Arbeitsverhältnissen von unter zwölf Monaten Dauer gilt die entsprechende Jahresbesoldung als anrechenbarer Jahresverdienst. Der anrechenbare Jahresverdienst für die Chef-, Co-Chef- und Leitenden Ärztinnen und Ärzte des Luzerner Kantonsspitals und der Luzerner Psychiatrie beträgt höchstens 230000 Franken. <sup>35</sup>
+<sup>2</sup> Der anrechenbare Jahresverdienst entspricht höchstens dem maximalen Lohn gemäss Besoldungsordnung für das Staatspersonal. Abweichende Vorschriften in Gesetzen oder Verordnungen bleiben im Rahmen des Maximalbetrags von Artikel 79c BVG vorbehalten. Bei Arbeitsverhältnissen von unter zwölf Monaten Dauer gilt die entsprechende Jahresbesoldung als anrechenbarer Jahresverdienst. Der anrechenbare Jahresverdienst für die Chef-, Co-Chef- und Leitenden Ärztinnen und Ärzte des Luzerner Kantonsspitals und der Luzerner Psychiatrie beträgt höchstens 230000 Franken.<sup>35</sup>
 
-<sup>3</sup> Die Kasse setzt den anrechenbaren Jahresverdienst aufgrund der Arbeitgebermeldung für ein Kalenderjahr zum Voraus fest. Fehlen genügende Anhaltspunkte über die Höhe des zukünftigen anrechenbaren Jahresverdienstes, entscheidet die Verwaltung nach Ermessen. Sie kann den Jahresverdienst pauschal nach dem Durchschnittsverdienst der jeweiligen Berufsgruppe festsetzen. <sup>36</sup>
+<sup>3</sup> Die Kasse setzt den anrechenbaren Jahresverdienst aufgrund der Arbeitgebermeldung für ein Kalenderjahr zum Voraus fest. Fehlen genügende Anhaltspunkte über die Höhe des zukünftigen anrechenbaren Jahresverdienstes, entscheidet die Verwaltung nach Ermessen. Sie kann den Jahresverdienst pauschal nach dem Durchschnittsverdienst der jeweiligen Berufsgruppe festsetzen.<sup>36</sup>
 
 <sup>4</sup> Bei Lohnänderungen wird der anrechenbare Jahresverdienst wie folgt angepasst: a. bei Personen mit festen Pensen erfolgt die Anpassung auf den Beginn des folgenden Monats, b. bei Personen mit schwankenden Pensen erfolgt die Anpassung grundsätzlich auf den Beginn des folgenden Jahres. Eine sofortige Anpassung erfolgt, wenn es wahrscheinlich ist, dass sich der anrechenbare Jahresverdienst für längere Zeit (d.h. für über sechs Monate) und in erheblichem Mass (d.h. über 20%) verändern wird. Die Kasse kann mit angeschlossenen Arbeitgebern abweichende Regelungen vereinbaren.<sup>37</sup>
 
-<sup>5</sup> Erwerbseinkommen, das nicht bei einem Arbeitgeber im Sinn der Verordnung erzielt wird, kann nicht versichert werden. <sup>38</sup>
+<sup>5</sup> Erwerbseinkommen, das nicht bei einem Arbeitgeber im Sinn der Verordnung erzielt wird, kann nicht versichert werden.<sup>38</sup>
 
 <sup>33</sup> <sup>Gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545), wurde</sup> Absatz 1 neu gefasst und Absatz 3 eingefügt.
 
@@ -257,31 +257,30 @@ Anrechenbarer Jahresverdienst
 
 ### Auskunfts- und Meldepflicht
 
-### teilt der Kasse anstelle der Gemeinden alle
-
-### 41
-
 #### § 9 <a id="art-9"></a>
 
 <sup>1</sup> Die Anspruchsberechtigten oder bei deren Verhinderung ihre Angehörigen haben der Kasse oder deren Vertrauensarzt über alle Angelegenheiten, die das Versicherungsverhältnis berühren, wahrheitsgetreu Auskunft zu geben. Sie haben Veränderungen von sich aus zu melden und die Kasse zur Einsicht in die Akten anderer Sozialversicherungsträger zu ermächtigen. Bei einer Meldepflichtverletzung kann die Kasse unter den vom Bundesrecht vorgesehenen Voraussetzungen die Sistierung oder die Rückerstattung der Versicherungsleistungen anordnen.
 
 <sup>2</sup> Die Arbeitgeber haben der Kasse alle Mitglieder und die Daten zu melden, die zur Führung der Alterskonten, zur Berechnung von Beiträgen und Leistungen sowie zur Erfüllung der Informationspflichten gemäss FZG erforderlich sind.
 
-<sup>3</sup> Das Bildungs- und Kulturdepartement[^art_9-1] Löhne mit, die von Lehr- oder Fachpersonen von Schuldiensten verdient werden.
+<sup>3</sup> Das Bildungs- und Kulturdepartement[^art_9-1] teilt der Kasse anstelle der Gemeinden alle Löhne mit, die von Lehr- oder Fachpersonen von Schuldiensten verdient werden.
 
-<sup>4</sup> Die Kasse informiert die Mitglieder jährlich nach den bundesrechtlichen Vorschriften, insbesondere über die im Versicherungsfall zu erwartenden Leistungen.
+<sup>4</sup> Die Kasse informiert die Mitglieder jährlich nach den bundesrechtlichen Vorschriften, insbesondere über die im Versicherungsfall zu erwartenden Leistungen.[^art_9-2]
 
 [^art_9-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Erziehungs- und Kulturdepartement» bzw. «Bildungsdepartement» durch die Bezeichnung «Bildungs- und Kulturdepartement» ersetzt. 
+[^art_9-2]: Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
 
-#### § 10 <a id="art-10"></a>
+#### § 10[^art_10-1] <a id="art-10"></a>
 
 8
+
+[^art_10-1]: Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
 
 #### § 11[^art_11-1] <a id="art-11"></a>
 
 Entscheide der Organe der AHV/IV
 
-<sup>1</sup> Die zuständigen Organe der Alters-, Hinterlassenen- und Invalidenversicherung (AHV/IV) stellen der Kasse die Entscheide zu, welche die Invalidenleistungen der ihnen gemeldeten Anspruchsberechtigten betreffen. Diese sind unter den im Bundesrecht geregelten Voraussetzungen für die Kasse verbindlich. [^art_11-2]
+<sup>1</sup> Die zuständigen Organe der Alters-, Hinterlassenen- und Invalidenversicherung (AHV/IV) stellen der Kasse die Entscheide zu, welche die Invalidenleistungen der ihnen gemeldeten Anspruchsberechtigten betreffen. Diese sind unter den im Bundesrecht geregelten Voraussetzungen für die Kasse verbindlich.[^art_11-2]
 
 <sup>2</sup> Die Kasse prüft die Entscheide und ergreift gegen rechtswidrige Verfügungen die erforderlichen Rechtsmittel, sofern deren Bindungswirkung zu unrichtigen Kassenleistungen führen würde.
 
@@ -300,7 +299,7 @@ Entstehung und Untergang des Anspruchs
 
 <sup>1</sup> Der Anspruch auf Versicherungsleistungen entsteht, wenn das Mitglied beim Altersrücktritt, beim Tod oder beim Eintritt der Arbeitsunfähigkeit, deren Ursache zur Invalidität oder zum Tod geführt hat, bei der Kasse versichert war. Die Leistungen werden auf Gesuch ausgerichtet.[^art_12-1]
 
-<sup>2</sup> Der Anspruch entsteht zu Beginn des Monats, welcher dem Eintritt des versicherten Ereignisses folgt. Er erlischt am Monatsende nach dem Tod des oder der Anspruchsberechtigten. [^art_12-2]
+<sup>2</sup> Der Anspruch entsteht zu Beginn des Monats, welcher dem Eintritt des versicherten Ereignisses folgt. Er erlischt am Monatsende nach dem Tod des oder der Anspruchsberechtigten.[^art_12-2]
 
 <sup>3</sup> Besondere Bestimmungen für einzelne Versicherungsleistungen bleiben vorbehalten.
 
@@ -309,15 +308,14 @@ Entstehung und Untergang des Anspruchs
 
 #### 9
 
-#### 48
-
 ##### § 13 <a id="art-13"></a>
 
 <sup>2</sup> Die Kasse richtet anstelle einer Rente eine Kapitalabfindung aus, wenn die Alters- oder die Invalidenrente weniger als 10 Prozent, die Witwen-/Witwerrente beziehungsweise die Partnerrente weniger als 6 Prozent oder die Waisenrente weniger als 2 Prozent der minimalen, vollen ungekürzten AHV-Altersrente beträgt.[^art_13-1]
 
-<sup>3</sup> Die Leistungen werden in den ersten zehn Tagen des Monats ausgerichtet. Bei der erstmaligen Festsetzung werden die Leistungen frühestens fällig, wenn der Anspruch entstanden ist und die Kasse über alle Unterlagen zu deren Berechnung und Ausrichtung verfügt.
+<sup>3</sup> Die Leistungen werden in den ersten zehn Tagen des Monats ausgerichtet. Bei der erstmaligen Festsetzung werden die Leistungen frühestens fällig, wenn der Anspruch entstanden ist und die Kasse über alle Unterlagen zu deren Berechnung und Ausrichtung verfügt.[^art_13-2]
 
 [^art_13-1]: Fassung gemäss Änderung vom 1. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 386).
+[^art_13-2]: Eingefügt durch Änderung vom 1. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 386).
 
 #### Maximalbetrag zur Verfügung des Mitglieds
 
@@ -455,7 +453,7 @@ AHV-Ersatzrente bis zum vollendeten 62. Lebensjahr
 
 AHV-Ersatzrente nach dem vollendeten 62. Lebensjahr<sup>58</sup>
 
-<sup>1</sup> Das Mitglied, das eine ganze Altersrente der Kasse bezieht, hat ab dem vollendeten 62. Lebensjahr Anspruch auf eine ganze AHV-Ersatzrente. Diese beträgt 8 Prozent der maximalen, vollen, ungekürzten AHV-Altersrente pro volles Beitragsjahr in der Kasse, höchstens aber 80 Prozent. Wurde der anrechenbare Jahresverdienst vor der Entstehung des Anspruchs gemäss den §§ 25 und 26 durch eine Teilzeitarbeit erzielt, besteht die ganze AHV-Ersatzrente in einem diesem Beschäftigungsgrad entsprechenden, anteilsmässigen Anspruch. Als Beschäftigungsgrad gilt der durchschnittliche Beschäftigungsgrad des Mitglieds während der letzten Jahre, höchstens während der letzten zehn Jahre, vor dem Altersrentenbezug. <sup>59</sup>
+<sup>1</sup> Das Mitglied, das eine ganze Altersrente der Kasse bezieht, hat ab dem vollendeten 62. Lebensjahr Anspruch auf eine ganze AHV-Ersatzrente. Diese beträgt 8 Prozent der maximalen, vollen, ungekürzten AHV-Altersrente pro volles Beitragsjahr in der Kasse, höchstens aber 80 Prozent. Wurde der anrechenbare Jahresverdienst vor der Entstehung des Anspruchs gemäss den §§ 25 und 26 durch eine Teilzeitarbeit erzielt, besteht die ganze AHV-Ersatzrente in einem diesem Beschäftigungsgrad entsprechenden, anteilsmässigen Anspruch. Als Beschäftigungsgrad gilt der durchschnittliche Beschäftigungsgrad des Mitglieds während der letzten Jahre, höchstens während der letzten zehn Jahre, vor dem Altersrentenbezug.<sup>59</sup>
 
 <sup>2</sup> Die bezugsberechtigte Person einer Teil-Altersrente hat Anspruch auf eine ihrer Alters- Rentenberechtigung entsprechende Teil-AHV-Ersatzrente.
 
@@ -501,13 +499,11 @@ Witwen-/Witwerrente
 
 <sup>4</sup> Der Anspruch erlischt mit der Verheiratung oder mit dem Tod der anspruchsberechtigten Person. Diese oder deren Hinterlassene haben der Kasse das Erlöschen des Anspruchs zu melden. Die Kasse kann von Amtes wegen Abklärungen treffen. Unrechtmässig bezogene Leistungen sind zurückzuerstatten.<sup>64</sup>
 
-<sup>5</sup> Hat die verwitwete Person keinen Rentenanspruch gemäss Absatz 1 oder 2, wird ihr eine einmalige Abfindung in der Höhe von drei Jahresrenten gemäss Absatz 3 ausgerichtet. Beim Tod eines aktiven Mitglieds entspricht die Abfindung mindestens dem Todesfallkapital gemäss § 31. <sup>65</sup>
+<sup>5</sup> Hat die verwitwete Person keinen Rentenanspruch gemäss Absatz 1 oder 2, wird ihr eine einmalige Abfindung in der Höhe von drei Jahresrenten gemäss Absatz 3 ausgerichtet. Beim Tod eines aktiven Mitglieds entspricht die Abfindung mindestens dem Todesfallkapital gemäss § 31.<sup>65</sup>
 
-##### § 28a <a id="art-28a"></a>
+##### § 28a<sup>66</sup> <a id="art-28a"></a>
 
 Partnerrente
-
-<sup>66</sup>
 
 <sup>1</sup> Die überlebende Lebenspartnerin oder der überlebende Lebenspartner des verstorbenen Mitglieds hat Anspruch auf eine Rente gemäss § 28 Absatz 3, wenn diese Person folgende Voraussetzungen gemeinsam erfüllt: a. Sie hat mit dem verstorbenen Mitglied mindestens ein gemeinsames Kind mit Anspruch auf Waisenrente. b. Sie und das Mitglied waren nicht verwandt und beim Tod des Mitglieds unverheiratet. c. Sie hat mit dem Mitglied während der letzten fünf Jahre bis zu seinem Tod ununterbrochen in einer partnerschaftlichen Lebensgemeinschaft zusammengelebt. d. Sie hat mit dem verstorbenen Mitglied einen Partnerschaftsvertrag mit gegenseitiger Beistandspflicht abgeschlossen. e. Sie hat keine anderen Ansprüche auf Witwen- oder Witwerrente aus beruflicher Vorsorge. f. Sie reicht der Kasse innert dreier Monate seit dem Tod des Mitglieds das Gesuch um die Ausrichtung der Partnerrente ein und weist nach, dass alle Anspruchsvoraussetzungen erfüllt sind.
 
@@ -595,7 +591,7 @@ b. auf eine dreiviertel Invalidenrente, wenn es mindestens zu 60 Prozent invalid
 
 <sup>3</sup> Der Anspruch auf Invalidenleistungen beginnt mit dem Anspruch auf Rentenleistungen der Invalidenversicherung, frühestens mit dem Ende der Lohnzahlung, der Lohnfortzahlung oder der Krankentaggeldzahlung in der Höhe von mindestens 80 Prozent des Lohnes. Die Taggeldversicherung muss vom Arbeitgeber mindestens zur Hälfte finanziert worden sein.<sup>73</sup>
 
-##### § 35 <sup>74</sup> <a id="art-35"></a>
+##### § 35<sup>74</sup> <a id="art-3574"></a>
 
 Höhe der Invalidenrente
 
@@ -651,9 +647,9 @@ a. Freizügigkeitsleistungen
 
 <sup>3</sup> Der Mindestbetrag gemäss Artikel 17 FZG entspricht a. den Eintrittsleistungen des Mitglieds samt Zins, b. den vom Mitglied bezahlten Beiträgen für Altersleistungen samt Zins, erhöht um einen Zuschlag von 4 Prozent pro Lebensjahr ab dem massgebenden Alter 20, höchstens um 100 Prozent.<sup>80</sup>
 
-<sup>4</sup> Im Fall einer Teilliquidation der Kasse wegen Kündigung eines Anschlussvertrages durch einen angeschlossenen Arbeitgeber wird der versicherungstechnische Fehlbetrag von der Austrittsleistung anteilmässig abgezogen (Art. 53d Abs. 3 BVG). Der Vorstand regelt die Voraussetzungen und das Verfahren in einem speziellen Reglement über die Teilliquidation. <sup>81</sup>
+<sup>4</sup> Im Fall einer Teilliquidation der Kasse wegen Kündigung eines Anschlussvertrages durch einen angeschlossenen Arbeitgeber wird der versicherungstechnische Fehlbetrag von der Austrittsleistung anteilmässig abgezogen (Art. 53d Abs. 3 BVG). Der Vorstand regelt die Voraussetzungen und das Verfahren in einem speziellen Reglement über die Teilliquidation.<sup>81</sup>
 
-<sup>5</sup> Die Freizügigkeitsleistung wird ab dem Austritt des Mitglieds mit dem BVG- Mindestzinssatz verzinst. Die Kasse entrichtet ab dem 31. Tag, nachdem sie alle notwendigen Angaben zur Überweisung der fälligen Freizügigkeitsleistung erhalten hat, den bundesrechtlich vorgeschriebenen Verzugszins. Die Verzugszinspflicht beginnt frühestens 30 Tage nach dem Austritt. <sup>82</sup>
+<sup>5</sup> Die Freizügigkeitsleistung wird ab dem Austritt des Mitglieds mit dem BVG- Mindestzinssatz verzinst. Die Kasse entrichtet ab dem 31. Tag, nachdem sie alle notwendigen Angaben zur Überweisung der fälligen Freizügigkeitsleistung erhalten hat, den bundesrechtlich vorgeschriebenen Verzugszins. Die Verzugszinspflicht beginnt frühestens 30 Tage nach dem Austritt.<sup>82</sup>
 
 #### § 40 <a id="art-40"></a>
 
@@ -811,7 +807,7 @@ Allgemeine Aufgaben
 
 [^art_49-1]: Aufgehoben durch Änderung vom 1. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 386).
 
-#### § 50 <a id="art-50"></a>
+#### § 50[^art_50-1] <a id="art-50"></a>
 
 26
 
@@ -821,6 +817,8 @@ c. Bei der Wahl gelten folgende Altersbeschränkungen:
 - Höchstens zwei Mitglieder haben das ordentliche Rentenalter der Kasse überschritten, aber das 68. Lebensjahr noch nicht vollendet.
 
 <sup>3</sup> Sechs Personen, darunter die Präsidentin oder der Präsident und ein Mitglied des Vorstandsausschusses, werden vom Regierungsrat bestimmt. Die Gemeinden und die angeschlossenen Arbeitgeber sollen im Vorstand angemessen vertreten sein.
+
+[^art_50-1]: Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
 
 #### § 51 <a id="art-51"></a>
 
@@ -856,7 +854,7 @@ Aufgaben Die Mitgliederversammlung hat folgende Aufgaben: a. Wahl von sieben Vor
 
 Mitgliederversammlung
 
-<sup>1</sup> Die Mitgliederversammlung wird einberufen für Wahlen und bei Änderungen der Verordnung gemäss § 54 Unterabsatz b. [^art_55-2]
+<sup>1</sup> Die Mitgliederversammlung wird einberufen für Wahlen und bei Änderungen der Verordnung gemäss § 54 Unterabsatz b.[^art_55-2]
 
 <sup>2</sup> Die Mitgliederversammlung findet auf Beschluss des Vorstandes oder auf Verlangen von 5 Prozent der Mitglieder statt.
 
@@ -883,7 +881,7 @@ Einberufung und Durchführung
 
 #### § 58[^art_58-1] <a id="art-58"></a>
 
-Aufsichtsbehörden Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) übt gemäss dem Konkordat vom 19. April 2004 [^art_58-2]  die Aufsicht im Sinne des BVG aus.
+Aufsichtsbehörden Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) übt gemäss dem Konkordat vom 19. April 2004[^art_58-2] die Aufsicht im Sinne des BVG aus.
 
 [^art_58-1]: Fassung gemäss Verordnung über die Stiftungsaufsicht, Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404). 
 [^art_58-2]: SRL Nr. 200a
@@ -922,25 +920,27 @@ Verfahren Das Gesetz über die Verwaltungsrechtspflege wird sinngemäss angewend
 
 Verwaltungsgerichtliche Klage
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt Streitigkeiten zwischen der Kasse, Arbeitgebern und Anspruchsberechtigten aus beruflicher Vorsorge als Klageinstanz. Vorbehalten bleibt die Zuständigkeit der Aufsichtsbehörde gemäss Artikel 62 BVG.
+<sup>1</sup> Das Kantonsgericht[^art_63-1] beurteilt Streitigkeiten zwischen der Kasse, Arbeitgebern und Anspruchsberechtigten aus beruflicher Vorsorge als Klageinstanz. Vorbehalten bleibt die Zuständigkeit der Aufsichtsbehörde gemäss Artikel 62 BVG.
 
 <sup>2</sup> Vor der Einreichung der Klage soll die klagende Person der Kasse die Klagebegehren und die Gründe schriftlich mitteilen. Die Kasse nimmt innert 30 Tagen zu den Klagebegehren Stellung.
 
+[^art_63-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
+
 ## VI. Übergangs- und Schlussbestimmungen
 
-### 107 . 108 ,
-
-#### § 64 <a id="art-64"></a>
+### § 64 <a id="art-64"></a>
 
 Aufhebung und Änderungen von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden aufgehoben: a. Verordnung über die Lehrerpensionskasse des Kantons Luzern vom 3. Januar 1989[^art_64-1] , b. Verordnung über die Kantonale Pensionskasse Luzern vom 3. Januar 1989
+<sup>1</sup> Folgende Erlasse werden aufgehoben: a. Verordnung über die Lehrerpensionskasse des Kantons Luzern vom 3. Januar 1989[^art_64-1], b. Verordnung über die Kantonale Pensionskasse Luzern vom 3. Januar 1989[^art_64-2].
 
-<sup>2</sup> Anhang 8 zur Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989 Vergütungen für staatliche Kommissionen, wird wie folgt geändert: Ziffer 2e wird aufgehoben.
+<sup>2</sup> Anhang 8 zur Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989[^art_64-3], Vergütungen für staatliche Kommissionen, wird wie folgt geändert: Ziffer 2e wird aufgehoben.
 
 [^art_64-1]: G 1989 36 (SRL Nr. 140)
+[^art_64-2]: G 1989 13 (SRL Nr. 132)
+[^art_64-3]: SRL Nr. 73a
 
-#### § 65 <a id="art-65"></a>
+### § 65 <a id="art-65"></a>
 
 Geltung des bisherigen Rechts
 
@@ -948,9 +948,14 @@ Geltung des bisherigen Rechts
 
 <sup>2</sup> Die Versicherungsleistungen nach bisherigem Recht werden ab dem 1. Januar 2000 der Preisentwicklung nach neuem Recht angepasst.
 
-#### § 66 <a id="art-66"></a>
+### § 66 <a id="art-66"></a>
 
 30
+
+<sup>2</sup> Die Schuldkonti gemäss § 38 Absatz 3 der Verordnungen über die Kantonale Pensionskasse Luzern[^art_66-1] und über die Lehrerpensionskasse des Kantons Luzern vom 3. Januar 1989[^art_66-2] werden weitergeführt.
+
+[^art_66-1]: SRL Nr. 132
+[^art_66-2]: SRL Nr. 140
 
 ### Kompensation der Herabsetzung des Umwandlungssatzes
 
@@ -960,13 +965,11 @@ Die Herabsetzung des Umwandlungssatzes wird durch eine 9-prozentige Erhöhung de
 
 ### Verpflichtungen des Kantons
 
-### .
-
 #### § 68 <a id="art-68"></a>
 
 <sup>1</sup> Der Kanton übernimmt per 31. Dezember 1999 folgende Verpflichtungen: a. Erhöhung der Altersgutschriften samt Zins um 50 Prozent, b. positive Differenzen aus dem Betrag gemäss Artikel 17 FZG und dem Altersguthaben, c. Wiedereintrittsgutschriften samt Zins, d. kapitalisierte Teuerungszulagen auf den laufenden Renten, e. positiver oder negativer Saldo der Sonderrechnungen für die Altersleistungen und für die Anpassung der Renten an die Preisentwicklung, f. Fehlbetrag gemäss Liquidationsbilanz, g. Kosten des Ausgleichs der Deckungsgrade der Kassen gemäss § 71 Absatz 2.
 
-<sup>2</sup> Die Beträge gemäss Absatz 1 werden vom Kanton: a. während der Jahre 2000 und 2001 mit 4 Prozent verzinst, b. ab dem Jahr 2002 bis zur vollständigen Tilgung der Schuld in der Form von jährlichen nachschüssigen Annuitäten (Zins 4 Prozent) bezahlt[^art_68-1]
+<sup>2</sup> Die Beträge gemäss Absatz 1 werden vom Kanton: a. während der Jahre 2000 und 2001 mit 4 Prozent verzinst, b. ab dem Jahr 2002 bis zur vollständigen Tilgung der Schuld in der Form von jährlichen nachschüssigen Annuitäten (Zins 4 Prozent) bezahlt[^art_68-1].
 
 [^art_68-1]: Fassung gemäss Änderung vom 4. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 175).
 
@@ -1000,17 +1003,17 @@ Wahrung der kollektiven Rechte
 
 <sup>2</sup> Weisen eine oder beide Kassen per 31. Dezember 1999 einen Deckungsgrad von über 100 Prozent aus, so wird der tiefere dem höheren Deckungsgrad angeglichen. Der Kanton bezahlt den zur Erhöhung erforderlichen Betrag im Sinn von § 68 Absatz 1g. 32
 
-### Übergangsbestimmung zu § 5 der Verordnung über die Lehrerpensionskasse des Kantons Luzern
-
 #### § 72 <a id="art-72"></a>
+
+Übergangsbestimmung zu § 5 der Verordnung über die Lehrerpensionskasse des Kantons Luzern
 
 <sup>1</sup> § 5 der Verordnung über die Lehrerpensionskasse des Kantons Luzern vom 3. Januar 1989 bleibt für jene Personen in Kraft, die am 31. Dezember 1999 nichtschulische Erwerbseinkommen bei der Lehrerpensionskasse des Kantons Luzern versichert haben.
 
 <sup>2</sup> Das versicherte Einkommen aus der nichtschulischen Erwerbstätigkeit kann jedoch frankenmässig nicht erhöht werden.
 
-### Übergangsbestimmungen zu den Änderungen auf den 1. Januar 2005
+#### § 72a<sup>113</sup> <a id="art-72a"></a>
 
-#### § 72a[^art_72a-1] <a id="art-72a"></a>
+Übergangsbestimmungen zu den Änderungen auf den 1. Januar 2005
 
 <sup>1</sup> Auf Invalidenrenten, die für einen Invaliditätsgrad von 40 oder mehr Prozent ausgerichtet werden, findet das neue Recht Anwendung. Sie werden gleich angepasst wie die Renten der eidgenössischen Invalidenversicherung. Ganze Invalidenrenten werden jedoch nur reduziert, wenn der Invaliditätsgrad unter 66,66 Prozent sinkt.
 
@@ -1018,13 +1021,17 @@ Wahrung der kollektiven Rechte
 
 <sup>3</sup> § 6 Absatz 3e findet auf die vor dem 1. Januar 2005 abgeschlossenen Versicherungsverträge keine Anwendung.
 
-[^art_72a-1]: Eingefügt durch Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+#### § 72b<sup>114</sup> Übergangsbestimmungen zu den Änderungen auf den 1. Januar 2006 <a id="art-72b"></a>
 
-### Übergangsbestimmungen zu den Änderungen auf den 1. Januar 2006
+<sup>1</sup> Für die Mitglieder, die seit dem 31. Dezember 2005 ununterbrochen bei der Kasse versichert sind, gelten vom 1. Januar 2006 bis 31. Dezember 2007 die Umwandlungssätze für Altersrenten gemäss Anhang<sup>115</sup>.
 
-#### § 72b[^art_72b-1] <a id="art-72b"></a>
+<sup>2</sup> Der Umwandlungssatz im Zeitpunkt des tatsächlichen Altersrücktrittes von Mitgliedern mit Jahrgang 1947 und älter, welche seit dem 31. Dezember 2005 ununterbrochen bei der Kasse versichert sind, darf nicht tiefer sein als der Umwandlungssatz, der bei einem Altersrücktritt auf den 31. Dezember 2005 anwendbar gewesen wäre.
 
-33
+<sup>113</sup> <sup>Eingefügt durch Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).</sup>
+
+<sup>114</sup> <sup>Eingefügt durch Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).</sup>
+
+<sup>115</sup> <sup>Gemäss Änderung vom 1. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 386), wurde</sup> dieser Anhang aufgehoben. 33
 
 <sup>3</sup> Bei der Berechnung einer im Jahr 2006 beginnenden Invalidenrente werden die gemäss § 35 Absatz 2b für die Jahre 2007 und später fehlenden Altersgutschriften wie folgt gutgeschrieben:
 
@@ -1034,9 +1041,7 @@ Massgebendes Alter <sup>Prozente der versicherten Besoldung</sup> 25–29 10,7% 
 
 <sup>5</sup> Die am 1. Januar 2006 ruhenden Witwer- oder Witwenrenten leben gemäss § 28 Absatz 4 in der Fassung vom 11. Mai 1999 wieder auf. Im Übrigen richten sie sich nach neuem Recht.
 
-[^art_72b-1]: Eingefügt durch Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
-
-#### § 72c<sup>115</sup> <a id="art-72c"></a>
+#### § 72c<sup>116</sup> <a id="art-72c"></a>
 
 Übergangsbestimmungen zu den Änderungen auf den 1. Januar 2010
 
@@ -1050,15 +1055,15 @@ Massgebendes Alter <sup>Prozente der versicherten Besoldung</sup> 25–29 10,7% 
 
 <sup>5</sup> Die Berechnung der Alters-Kinderrente richtet sich nach dem bisherigen Recht über Ansprüche auf Altersleistungen, die bis zum 1. Januar 2010 entstanden sind.
 
-<sup>115</sup> <sup>Eingefügt durch Änderung vom 1. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 386).</sup> 34
+<sup>116</sup> <sup>Eingefügt durch Änderung vom 1. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 386).</sup> 34
 
 #### § 73 <a id="art-73"></a>
 
 Inkrafttreten
 
-<sup>1</sup> Die Verordnung tritt mit der dem Grossen Rat beantragten Änderung von § 83 des Personalgesetzes über die neue Luzerner Pensionskasse in Kraft.<sup>116</sup>
+<sup>1</sup> Die Verordnung tritt mit der dem Grossen Rat beantragten Änderung von § 83 des Personalgesetzes über die neue Luzerner Pensionskasse in Kraft.<sup>117</sup>
 
-<sup>2</sup> Die Genehmigung der §§ 43, 44, 68, 69 und 71 durch den Grossen Rat bleibt vorbehalten. <sup>117</sup>
+<sup>2</sup> Die Genehmigung der §§ 43, 44, 68, 69 und 71 durch den Grossen Rat bleibt vorbehalten.<sup>118</sup>
 
 <sup>3</sup> Diese Verordnung ist zu veröffentlichen.
 
@@ -1066,9 +1071,9 @@ Luzern, 11. Mai 1999
 
 Im Namen des Regierungsrates Der Schultheiss: Kurt Meyer Der Staatsschreiber: Viktor Baumeler
 
-<sup>116</sup> <sup>Diese Änderung des Personalgesetzes vom 25. Oktober 1999 (K 1999 2674) trat nach dem unbe-</sup> nützten Ablauf der Referendumsfrist (K 1999 3423) am 1. Januar 2000 in Kraft.
+<sup>117</sup> <sup>Diese Änderung des Personalgesetzes vom 25. Oktober 1999 (K 1999 2674) trat nach dem unbe-</sup> nützten Ablauf der Referendumsfrist (K 1999 3423) am 1. Januar 2000 in Kraft.
 
-<sup>117</sup> <sup>Der Grosse Rat genehmigte diese Paragraphen am 25. Oktober 1999 (K 1999 2676).</sup> 35 36
+<sup>118</sup> <sup>Der Grosse Rat genehmigte diese Paragraphen am 25. Oktober 1999 (K 1999 2676).</sup> 35 36
 
 Anhang 1<sup>1</sup>
 
