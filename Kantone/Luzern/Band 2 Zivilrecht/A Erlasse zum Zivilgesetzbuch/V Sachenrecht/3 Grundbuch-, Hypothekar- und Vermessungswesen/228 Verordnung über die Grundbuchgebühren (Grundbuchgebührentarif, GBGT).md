@@ -4,7 +4,7 @@ nr: "228"
 title: "Verordnung über die Grundbuchgebühren"
 short: "Grundbuchgebührentarif, GBGT"
 link: "https://srl.lu.ch/app/de/texts_of_law/228"
-version_date: "2007-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2015-05-18"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 228 Verordnung über die Grundbuchgebühren (Grundbuchgebührentarif) 
 
-## vom 12. April 2005 * (Stand 1. Januar 2007)
+## vom 12. April 2005* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 954 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^vom_12_april_2005_stand_1_januar_2007-1] sowie die §§ 23 Absatz 6 und 35 des Grundbuch-Gesetzes vom 14. Juli 1930[^vom_12_april_2005_stand_1_januar_2007-2], auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf Artikel 954 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^vom_12_april_2005_stand_1_juni_2013-1] sowie die §§ 23 Absatz 6 und 35 des Grundbuch-Gesetzes vom 14. Juli 1930[^vom_12_april_2005_stand_1_juni_2013-2], auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_12_april_2005_stand_1_januar_2007-1]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_april_2005_stand_1_januar_2007-2]: SRL Nr. 225. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_april_2005_stand_1_juni_2013-1]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_april_2005_stand_1_juni_2013-2]: SRL Nr. 225. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 1 <a id="art-1"></a>
 
@@ -118,7 +118,7 @@ des Katasterwertes der Liegenschaft oder des Baurechtsgrundstückes, mindestens 
 
 4
 
-von der Summe der Entschädigungen, jedoch höchstens vom zwanzigfachen Betrag einer Jahresleistung berechnet.
+Grundlage für die Berechnung bildet die vereinbarte Gegenleistung. Bei zeitlich wiederkehrenden Leistungen wird die Gebühr von der Summe der Entschädigungen, jedoch höchstens vom zwanzigfachen Betrag einer Jahresleistung berechnet.
 
 - 2. Wird ein Gebäude durch den Baurechtgeber oder die Baurechtgeberin mitveräussert, so ist zusätzlich die Gebühr für die Eigentumsänderung gemäss § 2 geschuldet, soweit diese nicht nach Ziffer 1 erhoben wurde.
 - 3. Für die Verlängerung eines Baurechts wird die Gebühr analog den obigen Ansätzen berechnet.
@@ -153,12 +153,12 @@ Entsteht eine leere Pfandstelle von Gesetzes wegen infolge Löschung oder Vermin
 Grundlage für die Berechnung bilden die neuen Eintragungen.
 
 - 3. Für die Zusammenlegung von Pfandrechten beträgt die Gebühr: – Beträge bis Fr. 20000.– gebührenfrei, – Beträge über Fr. 20000.– je Pfandrecht Fr.       30.– Die Gebühr berechnet sich von der höheren Anzahl anrechenbarer Pfandpositionen, beträgt aber mindestens Fr.       30.– für jede Neueintragung.
-- 4. Für die Reduktion der Pfandsumme, die Änderung des Zinsfusses, die Eintragung oder die Änderung einer Bemerkung zu den Grundpfandeinträgen, sofern sie nicht die Folge eines Grundbucheintrages sind, beträgt die Gebühr je Fr.       30.–
+- 4. Für die Reduktion der Pfandsumme, die Änderung des Zinsfusses, die Eintragung oder die Änderung einer Bemerkung zu den Grundpfandeinträgen, sofern sie nicht die Folge eines Grundbucheintrages sind, beträgt die Gebühr je Fr.       30.– 5
 
 | 5. | Bei der Pfandverlegung beträgt die Gebühr für jedes Pfandrecht | Fr.       30.– |
 |---|---|---|
 
-Beim Pfandaustausch, bei der Pfandeinsetzung und bei der Verteilung der Pfandhaft beträgt die Gebühr für jedes Pfandrecht Fr.       30.– 5
+Beim Pfandaustausch, bei der Pfandeinsetzung und bei der Verteilung der Pfandhaft beträgt die Gebühr für jedes Pfandrecht Fr.       30.–
 
 - 6. Für Rang- und/oder Vorgangsänderungen beträgt die Gebühr für jedes Pfandrecht Fr.       30.–
 - 7. Für die Pfandvermehrung oder die Pfandentlassung beträgt die Gebühr für jedes Pfandrecht Fr.       20.– höchstens aber Fr.     400.–
@@ -178,6 +178,14 @@ Ist im Pfandtitel mehr als ein Grundstück als Unterpfand eingesetzt, ist für j
 
 - 2. Für einen Auszug aus dem Grundbuch über die Eintragung einer Grundpfandverschreibung (Art. 825 ZGB) beträgt die Gebühr inkl. Porto Fr.       45.– Ist im Auszug mehr als ein Grundstück als Unterpfand eingesetzt, ist für jedes weitere Grundstück ein Zuschlag von Fr.       10.– zu berechnen; die Gebühr beträgt pro Auszug höchstens Fr.       75.–
 
+### Für jedes weitere Grundstück wird ein Zuschlag von
+
+### Fr. 10.– erhoben, höchstens jedoch insgesamt
+
+### Fr. 300.– Sind mehrere Personen als Vormerkungsberechtigte vorzumerken, wird für die zweite und jede weitere Person ein Zuschlag von
+
+### Fr. 10.–
+
 ### erhoben. Die Löschung einer Vormerkung ist gebührenfrei.
 
 #### § 11 <a id="art-11"></a>
@@ -186,8 +194,8 @@ Vormerkungen
 
 - 1. Für die Vormerkung eines Kaufs- oder Rückkaufsrechts beträgt die Gebühr Fr.     200.–
 - 2. Für die Vormerkung einer Verfügungsbeschränkung oder einer vorläufigen Eintragung (Art. 960 und 961 ZGB) sowie deren Änderung beträgt die Gebühr Fr.       20.–
-- 3. Für die Eintragung oder Änderung der übrigen Vormerkungen beträgt die Gebühr Fr.       50.– Für jedes weitere Grundstück wird ein Zuschlag von Fr.       10.– erhoben, höchstens jedoch insgesamt Fr.     300.–
-- 4. Sind mehrere Personen als Vormerkungsberechtigte vorzumerken, wird für die zweite und jede weitere Person ein Zuschlag von Fr.       10.– 6
+- 3. Für die Eintragung oder Änderung der übrigen Vormerkungen beträgt die Gebühr Fr.       50.– 6
+- 4.
 - 5.
 
 ### Anmerkungen Für die Eintragung oder Änderung einer Anmerkung beträgt die Gebühr
@@ -222,7 +230,7 @@ Vormerkungen
 
 ### Auskunftserteilung und sonstige Verrichtungen
 
-### 7
+### 7 Mitteilungen und Auskünfte, welche die kantonalen Amtsstellen und die Gemeinden für die Erledigung ihrer Aufgaben benötigen, sind gebührenfrei.
 
 #### § 14 <a id="art-14"></a>
 
@@ -255,21 +263,25 @@ Befinden sich die Grundstücke in mehreren Grundbuchkreisen, sind die Gebühren 
 
 #### § 18 <a id="art-18"></a>
 
-<sup>1</sup> Gegen die Berechnung der Gebühren und Auslagen kann innert 30 Tagen seit der Mitteilung beim Obergericht Beschwerde geführt werden.
+<sup>1</sup> Gegen die Berechnung der Gebühren und Auslagen kann innert 30 Tagen seit der Mitteilung beim Kantonsgericht[^art_18-1] Beschwerde geführt werden.
 
 <sup>2</sup> Bei der Mitteilung der Gebührenrechnung sind die Beschwerdeinstanz und die Beschwerdefrist anzugeben.
+
+[^art_18-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
 
 #### § 19 <a id="art-19"></a>
 
 8
 
+<sup>2</sup> Bei einer Enteignung nach eidgenössischem Recht dürfen für den Eigentumsübergang nur Kanzleigebühren (Ersatz der Auslagen, Schreibgebühren sowie ein mässiges Entgelt für die Überprüfung der Anmeldung) bezogen werden.
+
 #### § 20 <a id="art-20"></a>
 
 Schlussbestimmungen
 
-<sup>1</sup> Die Verordnung über die Grundbuchgebühren (Grundbuchgebührentarif) vom 17. März 1992<sup>7</sup> wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Grundbuchgebühren (Grundbuchgebührentarif) vom 17. März 1992<sup>8</sup> wird aufgehoben.
 
-<sup>2</sup> Für die vor dem 1. Mai 2005 erfolgten Anmeldungen gilt die Verordnung über die Grundbuchgebühren (Grundbuchgebührentarif) vom 17. März 1992<sup>8</sup>.
+<sup>2</sup> Für die vor dem 1. Mai 2005 erfolgten Anmeldungen gilt die Verordnung über die Grundbuchgebühren (Grundbuchgebührentarif) vom 17. März 1992<sup>9</sup>.
 
 <sup>3</sup> Die Verordnung tritt am 1. Mai 2005 in Kraft. Sie ist zu veröffentlichen.
 
@@ -277,6 +289,6 @@ Luzern, 12. April 2005
 
 Im Namen des Regierungsrates Der Schultheiss: Max Pfister Der Staatsschreiber: Viktor Baumeler
 
-<sup>7</sup> <sup>G 1992 113 (SRL Nr. 228)</sup>
-
 <sup>8</sup> <sup>G 1992 113 (SRL Nr. 228)</sup>
+
+<sup>9</sup> <sup>G 1992 113 (SRL Nr. 228)</sup>
