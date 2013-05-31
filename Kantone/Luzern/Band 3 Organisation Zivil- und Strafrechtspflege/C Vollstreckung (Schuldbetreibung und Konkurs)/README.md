@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [290](290%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EGSchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EGSchKG | 2002-06-01 | 2011-01-01 ([LU 2010-39](https://srl.lu.ch/api/de/change_documents/file_dictionaries/430/pdf_file)) |
+| [290](290%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EGSchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EGSchKG | 2002-06-01 | 2013-06-01 |
 | [291](291%20Vollziehungs-Beschluss%20zu%20den%20Artikeln%2029%2C%2036%20und%2037%20des%20Bundesgesetzes%20%C3%BCber%20die%20Banken%E2%80%A6.md) | Vollziehungs-Beschluss zu den Artikeln 29, 36 und 37 des Bundesgesetzes über die Banken und Sparkassen vom 8. November 1934 |  | 1935-01-05 | 2013-06-01 ([LU 2013-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/130/pdf_file)) |
 | [296](296%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Adligenswil%20und%20Ebikon-Dierikon%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Betreibungskreise Adligenswil und Ebikon/Dierikon zu einem Betreibungskreis |  | 1993-01-01 | 1993-01-01 |
 | [297](297%20Beschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Udligenswil%20und%20Meierskappel%20zu%20einem%E2%80%A6.md) | Beschluss über die Vereinigung der Betreibungskreise Udligenswil und Meierskappel zu einem Betreibungskreis |  | 1997-04-20 | 1997-04-20 |
