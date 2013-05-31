@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [798](798%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20zust%C3%A4ndigen%20Beh%C3%B6rden%20beim%20Vollzug%20des%20Bundesgesetzes%E2%80%A6.md) | Verordnung über die Bezeichnung der zuständigen Behörden beim Vollzug des Bundesgesetzes über die Luftfahrt vom 21. Dezember 1948 und der eidgenössischen Vollziehungsverordnung vom 5. Juli 1950 |  | 1953-12-01 | 2011-01-01 ([LU 2010-83](https://srl.lu.ch/api/de/change_documents/file_dictionaries/474/pdf_file)) |
+| [798](798%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20zust%C3%A4ndigen%20Beh%C3%B6rden%20beim%20Vollzug%20des%20Bundesgesetzes%E2%80%A6.md) | Verordnung über die Bezeichnung der zuständigen Behörden beim Vollzug des Bundesgesetzes über die Luftfahrt vom 21. Dezember 1948 und der eidgenössischen Vollziehungsverordnung vom 5. Juli 1950 |  | 1953-12-01 | 2013-06-01 |
