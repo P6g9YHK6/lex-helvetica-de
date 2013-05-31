@@ -4,7 +4,7 @@ nr: "890"
 title: "Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 short: "AVAHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/890"
-version_date: "2008-08-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2000-01-18"
 in_force_since: "2004-04-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 890 Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds 
 
-## vom 18. Januar 2000 * (1. August 2008)
+## vom 18. Januar 2000* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999[^vom_18_januar_2000_1_august_2008-1],[^vom_18_januar_2000_1_august_2008-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999[^vom_18_januar_2000_stand_1_juni_2013-1],[^vom_18_januar_2000_stand_1_juni_2013-2]
 
 beschliesst:
 
-[^vom_18_januar_2000_1_august_2008-1]: GR 1999 1574
-[^vom_18_januar_2000_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_18_januar_2000_stand_1_juni_2013-1]: GR 1999 1574
+[^vom_18_januar_2000_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Vollzug der Arbeitslosenversicherung
 
@@ -34,7 +34,7 @@ Regierungsrat Der Regierungsrat legt die Arbeitsvermittlungsregionen in einer Ve
 
 #### § 2[^art_2-1] Kantonale Behörde <a id="art-2"></a>
 
-<sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle ist die Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung[^art_2-2]  (Bundesgesetz). Sie erfüllt die ihr durch das Bundesgesetz übertragenen Aufgaben. 2
+<sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle ist die Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung[^art_2-2] (Bundesgesetz). Sie erfüllt die ihr durch das Bundesgesetz übertragenen Aufgaben. 2
 
 <sup>2</sup> Der Regierungsrat kann der zuständigen Dienststelle weitere Aufgaben zuweisen.
 
@@ -67,7 +67,7 @@ Regierungsrat Der Regierungsrat legt die Arbeitsvermittlungsregionen in einer Ve
 
 #### § 5 Arbeitsämter der Gemeinden <a id="art-5"></a>
 
-<sup>1</sup> Zuständige Amtsstellen im Sinn von Artikel 20 Absätze 1, 2 und 4 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983 (AVIV)[^art_5-1]  sind die Arbeitsämter der Gemeinden.
+<sup>1</sup> Zuständige Amtsstellen im Sinn von Artikel 20 Absätze 1, 2 und 4 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983 (AVIV)[^art_5-1] sind die Arbeitsämter der Gemeinden.
 
 <sup>2</sup> Die Arbeitsämter der Gemeinden erbringen gegenüber den Versicherten administrative Hilfestellungen bei der Anmeldung zur Arbeitsvermittlung und bei der Datenerhebung für die Bezugsberechtigung. Sie leiten die erforderlichen Unterlagen nach den Anord- 3
 
@@ -132,9 +132,9 @@ Ausrichtung von Beiträgen Über die Ausrichtung von Beiträgen aus dem Arbeitsl
 
 <sup>2</sup> Der Regierungsrat beschliesst je nach Arbeitsmarktlage über die Erhebung und die Höhe der Beiträge. Der Beitrag beträgt pro Arbeitnehmerin oder Arbeitnehmer und Monat mindestens 50 Rappen und höchstens 1 Franken. Die Erhebung der Arbeitgeberbeiträge wird sistiert, wenn der Fonds die Höhe von 5 Millionen Franken erreicht.
 
-<sup>3</sup> Der Kantonsrat[^art_12-1]  kann die Grenze für die Sistierung der Beitragserhebung durch Dekret anders festlegen.
+<sup>3</sup> Der Kantonsrat[^art_12-1] kann die Grenze für die Sistierung der Beitragserhebung durch Dekret anders festlegen.
 
-<sup>4</sup> Reichen die Mittel des Fonds für die Finanzierung der Massnahmen nach § 9 Absatz 2 nicht aus, kann der Kantonsrat[^art_12-2]  die Arbeitgeberbeiträge durch Dekret erhöhen. 5
+<sup>4</sup> Reichen die Mittel des Fonds für die Finanzierung der Massnahmen nach § 9 Absatz 2 nicht aus, kann der Kantonsrat[^art_12-2] die Arbeitgeberbeiträge durch Dekret erhöhen. 5
 
 [^art_12-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
 [^art_12-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
@@ -165,17 +165,19 @@ Ausrichtung von Beiträgen Über die Ausrichtung von Beiträgen aus dem Arbeitsl
 
 <sup>1</sup> Gegen alle in Anwendung dieses Gesetzes erlassenen Verfügungen kann innert 30 Tagen Einsprache erhoben werden.
 
-<sup>2</sup> Die Einspracheentscheide sind innert 30 Tagen beim Verwaltungsgericht mit Verwaltungsgerichtsbeschwerde anfechtbar. 6
+<sup>2</sup> Die Einspracheentscheide sind innert 30 Tagen beim Kantonsgericht[^art_16-1] mit Verwaltungsgerichtsbeschwerde anfechtbar. 6
+
+[^art_16-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 ### § 17 <a id="art-17"></a>
 
-Aufhebung eines Erlasses Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988[^art_17-1]  wird aufgehoben.
+Aufhebung eines Erlasses Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988[^art_17-1] wird aufgehoben.
 
 [^art_17-1]: G 1988 69 (SRL Nr. 890)
 
 ### § 18 Inkrafttreten <a id="art-18"></a>
 
-<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes[^art_18-1]  am 1. April 2000 in Kraft.
+<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes[^art_18-1] am 1. April 2000 in Kraft.
 
 <sup>2</sup> Es unterliegt dem fakultativen Referendum.[^art_18-2]
 
