@@ -4,25 +4,25 @@ nr: "890"
 title: "Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 short: "AVAHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/890"
-version_date: "2008-08-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2000-01-18"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-## Nr. 890 Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds 
+# Nr. 890 Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds 
 
-## vom 18. Januar 2000 * (1. August 2008)
+## vom 18. Januar 2000* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999[^vom_18_januar_2000_1_august_2008-1],[^vom_18_januar_2000_1_august_2008-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999[^vom_18_januar_2000_stand_1_juni_2013-1],[^vom_18_januar_2000_stand_1_juni_2013-2]
 
 beschliesst:
 
-[^vom_18_januar_2000_1_august_2008-1]: GR 1999 1574
-[^vom_18_januar_2000_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_18_januar_2000_stand_1_juni_2013-1]: GR 1999 1574
+[^vom_18_januar_2000_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Vollzug der Arbeitslosenversicherung
 
@@ -102,9 +102,11 @@ Zusätzlich zu den in Artikel 19 des Bundesgesetzes genannten Feiertagen besteht
 
 [^art_7-1]: Der Zwischentitel «3. Finanzierung arbeitsmarktlicher Massnahmen» sowie § 8 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
 
-#### § 8 <a id="art-8"></a>
+#### § 8[^art_8-1] <a id="art-8"></a>
 
 4
+
+[^art_8-1]: Der Zwischentitel «3. Finanzierung arbeitsmarktlicher Massnahmen» sowie § 8 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
 
 ## II. Arbeitslosenhilfsfonds
 
@@ -164,22 +166,22 @@ Erhebung und Überweisung der Arbeitgeberbeiträge
 
 ### § 17 <a id="art-17"></a>
 
-Aufhebung eines Erlasses Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988<sup>15</sup>  wird aufgehoben.
+Aufhebung eines Erlasses Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988<sup>16</sup> wird aufgehoben.
 
 ### § 18 <a id="art-18"></a>
 
 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes<sup>16</sup>  am 1. April 2000 in Kraft.
+<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes<sup>17</sup> am 1. April 2000 in Kraft.
 
-<sup>2</sup> Es unterliegt dem fakultativen Referendum. <sup>17</sup>
+<sup>2</sup> Es unterliegt dem fakultativen Referendum.<sup>18</sup>
 
 Luzern, 18. Januar 2000
 
 Im Namen des Grossen Rates Der Präsident: Ruedy Scheidegger Der Staatsschreiber: Viktor Baumeler
 
-<sup>15</sup> <sup>G 1988 69 (SRL Nr. 890)</sup>
+<sup>16</sup> <sup>G 1988 69 (SRL Nr. 890)</sup>
 
-<sup>16</sup> <sup>Vom Bund genehmigt am 9. März 2000.</sup>
+<sup>17</sup> <sup>Vom Bund genehmigt am 9. März 2000.</sup>
 
-<sup>17</sup> <sup>Die Referendumsfrist lief am 22. März 2000 unbenützt ab (K 2000 787).</sup>
+<sup>18</sup> <sup>Die Referendumsfrist lief am 22. März 2000 unbenützt ab (K 2000 787).</sup>
