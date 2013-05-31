@@ -4,7 +4,7 @@ nr: "228"
 title: "Verordnung über die Grundbuchgebühren"
 short: "Grundbuchgebührentarif, GBGT"
 link: "https://srl.lu.ch/app/de/texts_of_law/228"
-version_date: "2007-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2015-05-18"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 228 Verordnung über die Grundbuchgebühren (Grundbuchgebührentarif) 
 
-## vom 12. April 2005 * (Stand 1. Januar 2007)
+## vom 12. April 2005* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 954 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^vom_12_april_2005_stand_1_januar_2007-1] sowie die §§ 23 Absatz 6 und 35 des Grundbuch-Gesetzes vom 14. Juli 1930[^vom_12_april_2005_stand_1_januar_2007-2], auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf Artikel 954 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^vom_12_april_2005_stand_1_juni_2013-1] sowie die §§ 23 Absatz 6 und 35 des Grundbuch-Gesetzes vom 14. Juli 1930[^vom_12_april_2005_stand_1_juni_2013-2], auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_12_april_2005_stand_1_januar_2007-1]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_april_2005_stand_1_januar_2007-2]: SRL Nr. 225. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_april_2005_stand_1_juni_2013-1]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_april_2005_stand_1_juni_2013-2]: SRL Nr. 225. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 1 <a id="art-1"></a>
 
@@ -85,9 +85,9 @@ des Katasterwertes der Liegenschaft oder des Baurechtsgrundstückes, mindestens 
 
 ### § 7 Selbständiges und dauerndes Baurecht <a id="art-7"></a>
 
-- 1. Für die Eintragung eines selbständigen und dauernden Baurechts wird die Hälfte der Gebühr gemäss § 2 bezogen, mindestens aber Fr.     300.– Grundlage für die Berechnung bildet die vereinbarte Gegenleistung. Bei zeitlich wiederkehrenden Leistungen wird die Gebühr 4
+- 1. Für die Eintragung eines selbständigen und dauernden Baurechts wird die Hälfte der Gebühr gemäss § 2 bezogen, mindestens aber Fr.     300.– 4
 
-von der Summe der Entschädigungen, jedoch höchstens vom zwanzigfachen Betrag einer Jahresleistung berechnet.
+Grundlage für die Berechnung bildet die vereinbarte Gegenleistung. Bei zeitlich wiederkehrenden Leistungen wird die Gebühr von der Summe der Entschädigungen, jedoch höchstens vom zwanzigfachen Betrag einer Jahresleistung berechnet.
 
 - 2. Wird ein Gebäude durch den Baurechtgeber oder die Baurechtgeberin mitveräussert, so ist zusätzlich die Gebühr für die Eigentumsänderung gemäss § 2 geschuldet, soweit diese nicht nach Ziffer 1 erhoben wurde.
 - 3. Für die Verlängerung eines Baurechts wird die Gebühr analog den obigen Ansätzen berechnet.
@@ -118,12 +118,12 @@ Entsteht eine leere Pfandstelle von Gesetzes wegen infolge Löschung oder Vermin
 Grundlage für die Berechnung bilden die neuen Eintragungen.
 
 - 3. Für die Zusammenlegung von Pfandrechten beträgt die Gebühr: – Beträge bis Fr. 20000.– gebührenfrei, – Beträge über Fr. 20000.– je Pfandrecht Fr.       30.– Die Gebühr berechnet sich von der höheren Anzahl anrechenbarer Pfandpositionen, beträgt aber mindestens Fr.       30.– für jede Neueintragung.
-- 4. Für die Reduktion der Pfandsumme, die Änderung des Zinsfusses, die Eintragung oder die Änderung einer Bemerkung zu den Grundpfandeinträgen, sofern sie nicht die Folge eines Grundbucheintrages sind, beträgt die Gebühr je Fr.       30.–
+- 4. Für die Reduktion der Pfandsumme, die Änderung des Zinsfusses, die Eintragung oder die Änderung einer Bemerkung zu den Grundpfandeinträgen, sofern sie nicht die Folge eines Grundbucheintrages sind, beträgt die Gebühr je Fr.       30.– 5
 
 | 5. | Bei der Pfandverlegung beträgt die Gebühr für jedes Pfandrecht | Fr.       30.– |
 |---|---|---|
 
-Beim Pfandaustausch, bei der Pfandeinsetzung und bei der Verteilung der Pfandhaft beträgt die Gebühr für jedes Pfandrecht Fr.       30.– 5
+Beim Pfandaustausch, bei der Pfandeinsetzung und bei der Verteilung der Pfandhaft beträgt die Gebühr für jedes Pfandrecht Fr.       30.–
 
 - 6. Für Rang- und/oder Vorgangsänderungen beträgt die Gebühr für jedes Pfandrecht Fr.       30.–
 - 7. Für die Pfandvermehrung oder die Pfandentlassung beträgt die Gebühr für jedes Pfandrecht Fr.       20.– höchstens aber Fr.     400.–
@@ -145,11 +145,11 @@ Ist im Pfandtitel mehr als ein Grundstück als Unterpfand eingesetzt, ist für j
 
 - 1. Für die Vormerkung eines Kaufs- oder Rückkaufsrechts beträgt die Gebühr Fr.     200.–
 - 2. Für die Vormerkung einer Verfügungsbeschränkung oder einer vorläufigen Eintragung (Art. 960 und 961 ZGB) sowie deren Änderung beträgt die Gebühr Fr.       20.–
-- 3. Für die Eintragung oder Änderung der übrigen Vormerkungen beträgt die Gebühr Fr.       50.– Für jedes weitere Grundstück wird ein Zuschlag von Fr.       10.– erhoben, höchstens jedoch insgesamt Fr.     300.–
-- 4. Sind mehrere Personen als Vormerkungsberechtigte vorzumerken, wird für die zweite und jede weitere Person ein Zuschlag von Fr.       10.– 6
+- 3. Für die Eintragung oder Änderung der übrigen Vormerkungen beträgt die Gebühr Fr.       50.– 6
 
-erhoben.
+Für jedes weitere Grundstück wird ein Zuschlag von Fr.       10.– erhoben, höchstens jedoch insgesamt Fr.     300.–
 
+- 4. Sind mehrere Personen als Vormerkungsberechtigte vorzumerken, wird für die zweite und jede weitere Person ein Zuschlag von Fr.       10.– erhoben.
 - 5. Die Löschung einer Vormerkung ist gebührenfrei.
 
 ### § 12 Anmerkungen <a id="art-12"></a>
@@ -168,7 +168,9 @@ erhoben.
 
 - 1. Für eine Auskunftserteilung und sonstige Verrichtungen, die in diesem Tarif nicht aufgeführt sind, z.B. Vorprüfungen, Abweisungen, Nachforschungen, beträgt die Gebühr je nach zeitlichem Aufwand Fr. 20.– bis Fr.   1000.–
 - 2. Bei Grundbuchauszügen beträgt die Gebühr inkl. Porto Fr.       45.– Wird der Auszug für mehr als ein Grundstück ausgestellt, ist für jedes weitere Grundstück ein Zuschlag von Fr.       10.– zu entrichten. Für Teilauszüge wird die Gebühr anteilsmässig bezogen.
-- 3. Für Schreiben, Bescheinigungen und Kopien beträgt die Gebühr je nach Zeit- und Materialaufwand Fr. 10.– bis Fr.     500.– Mitteilungen und Auskünfte, welche die kantonalen Amtsstellen und die Gemeinden für die Erledigung ihrer Aufgaben benötigen, sind gebührenfrei. 7
+- 3. Für Schreiben, Bescheinigungen und Kopien beträgt die Gebühr je nach Zeit- und Materialaufwand Fr. 10.– bis Fr.     500.– 7
+
+Mitteilungen und Auskünfte, welche die kantonalen Amtsstellen und die Gemeinden für die Erledigung ihrer Aufgaben benötigen, sind gebührenfrei.
 
 ### § 15 Aufbewahrung von Geld und Pfandtiteln <a id="art-15"></a>
 
@@ -189,15 +191,17 @@ Anteilmässiger Bezug Befinden sich die Grundstücke in mehreren Grundbuchkreise
 
 ### § 18 Beschwerde <a id="art-18"></a>
 
-<sup>1</sup> Gegen die Berechnung der Gebühren und Auslagen kann innert 30 Tagen seit der Mitteilung beim Obergericht Beschwerde geführt werden.
+<sup>1</sup> Gegen die Berechnung der Gebühren und Auslagen kann innert 30 Tagen seit der Mitteilung beim Kantonsgericht[^art_18-1] Beschwerde geführt werden.
 
 <sup>2</sup> Bei der Mitteilung der Gebührenrechnung sind die Beschwerdeinstanz und die Beschwerdefrist anzugeben.
 
+[^art_18-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
+
 ### § 19 Gebührenfreiheit <a id="art-19"></a>
 
-<sup>1</sup> Keine Gebühren sind zu beziehen: a. für Eintragungen, die mit Bodenverbesserungen oder mit Bodenaustausch zum Zwecke der Abrundung landwirtschaftlicher Betriebe zusammenhängen (Art. 954 Abs. 2 ZGB), b. für Eintragungen, die infolge einer Kantonsgrenzenregulierung notwendig werden, c. für Änderungen aufgrund einer amtlichen Mitteilung wie Umkartierungen, Gebäudeversicherungsnummern, Schatzungen usw.
+<sup>1</sup> Keine Gebühren sind zu beziehen: a. für Eintragungen, die mit Bodenverbesserungen oder mit Bodenaustausch zum Zwecke der Abrundung landwirtschaftlicher Betriebe zusammenhängen (Art. 954 Abs. 2 ZGB), b. für Eintragungen, die infolge einer Kantonsgrenzenregulierung notwendig werden, c. für Änderungen aufgrund einer amtlichen Mitteilung wie Umkartierungen, Gebäudeversicherungsnummern, Schatzungen usw. 8
 
-<sup>2</sup> Bei einer Enteignung nach eidgenössischem Recht dürfen für den Eigentumsübergang nur Kanzleigebühren (Ersatz der Auslagen, Schreibgebühren sowie ein mässiges Entgelt für die Überprüfung der Anmeldung) bezogen werden. 8
+<sup>2</sup> Bei einer Enteignung nach eidgenössischem Recht dürfen für den Eigentumsübergang nur Kanzleigebühren (Ersatz der Auslagen, Schreibgebühren sowie ein mässiges Entgelt für die Überprüfung der Anmeldung) bezogen werden.
 
 ### § 20 Schlussbestimmungen <a id="art-20"></a>
 
