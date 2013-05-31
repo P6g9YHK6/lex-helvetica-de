@@ -4,7 +4,7 @@ nr: "758a"
 title: "Weggesetz"
 short: "WegG"
 link: "https://srl.lu.ch/app/de/texts_of_law/758a"
-version_date: "2008-08-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1990-10-23"
 in_force_since: "2004-04-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 758a Weggesetz 
 
-## vom 23. Oktober 1990* (Stand 1. August 2008)
+## vom 23. Oktober 1990* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 23. Juni 1989[^vom_23_oktober_1990_stand_1_august_2008-1],[^vom_23_oktober_1990_stand_1_august_2008-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 23. Juni 1989[^vom_23_oktober_1990_stand_1_juni_2013-1],[^vom_23_oktober_1990_stand_1_juni_2013-2]
 
 beschliesst:
 
-[^vom_23_oktober_1990_stand_1_august_2008-1]: GR 1989 848
-[^vom_23_oktober_1990_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_23_oktober_1990_stand_1_juni_2013-1]: GR 1989 848
+[^vom_23_oktober_1990_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Fuss- und Wanderwege
 
@@ -39,7 +39,7 @@ Kommunaler Erschliessungsrichtplan Der kommunale Erschliessungsrichtplan gemäss
 
 #### § 2[^art_2-1] Richtplan für das Wanderwegnetz <a id="art-2"></a>
 
-<sup>1</sup> Die Regionalplanungsverbände erlassen einen regionalen Richtplan für das Wanderwegnetz im Sinn von Artikel 3 des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985 (FWG) [^art_2-2]. Die betroffenen Gemeinden sind an der Planung zu beteiligen.[^art_2-3] 2
+<sup>1</sup> Die Regionalplanungsverbände erlassen einen regionalen Richtplan für das Wanderwegnetz im Sinn von Artikel 3 des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985 (FWG)[^art_2-2]. Die betroffenen Gemeinden sind an der Planung zu beteiligen.[^art_2-3] 2
 
 <sup>2</sup> Gemeinden, die keinem Regionalplanungsverband angehören, haben für ihr Gebiet einen Richtplan für das Wanderwegnetz zu erlassen. Sie können auch einen gemeinsamen Richtplan für ihre Gebiete erlassen oder sich einem Regionalplanungsverband zum Erlass eines gemeinsamen Richtplans anschliessen. Dabei sind die Bestimmungen des Gemeindegesetzes über die Zusammenarbeit der Gemeinden anzuwenden.
 
@@ -68,7 +68,7 @@ Kommunaler Erschliessungsrichtplan Der kommunale Erschliessungsrichtplan gemäss
 
 <sup>2</sup> Übernehmen Strassen zugleich die Aufgabe von Fuss- und Wanderwegen, erstrecken sich die Aufgaben der Gemeinden so weit, als die Strassen dafür in Anspruch genommen werden.
 
-<sup>3</sup> Vorbehalten bleiben a. besondere Rechtsverhältnisse, b. die Bestimmungen des Strassengesetzes[^art_6-1]  über Wege, die Bestandteile einer Strasse sind.
+<sup>3</sup> Vorbehalten bleiben a. besondere Rechtsverhältnisse, b. die Bestimmungen des Strassengesetzes[^art_6-1] über Wege, die Bestandteile einer Strasse sind.
 
 [^art_6-1]: SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -108,7 +108,7 @@ Kommunaler Erschliessungsrichtplan Der kommunale Erschliessungsrichtplan gemäss
 
 <sup>1</sup> Fuss- und Wanderwege dürfen nur gebaut oder wesentlich geändert werden, wenn ein Wegprojekt bewilligt worden ist. 4
 
-<sup>2</sup> Eine Projektbewilligung erübrigt sich, wenn ein Baubewilligungsverfahren nach dem Planungs- und Baugesetz oder ein Projektbewilligungsverfahren nach dem Strassengesetz oder dem Wasserbaugesetz[^art_11-2]  durchgeführt wird.
+<sup>2</sup> Eine Projektbewilligung erübrigt sich, wenn ein Baubewilligungsverfahren nach dem Planungs- und Baugesetz oder ein Projektbewilligungsverfahren nach dem Strassengesetz oder dem Wasserbaugesetz[^art_11-2] durchgeführt wird.
 
 [^art_11-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 [^art_11-2]: SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -194,11 +194,11 @@ Ersatzkosten Werden öffentliche Fuss- und Wanderwege aufgehoben oder ersetzt, s
 
 <sup>1</sup> Sind Radwege Bestandteile einer Strasse, gelten die Vorschriften des Strassengesetzes.
 
-<sup>2</sup> In den übrigen Fällen können die Gemeinden Radwege bauen. Für den Bau und die Finanzierung dieser Radwege gelten sinngemäss die Vorschriften über die Wanderwege, für den Unterhalt der Radwege sinngemäss die Vorschriften über die Fusswege. Die Kennzeichnung richtet sich nach den Vorschriften des Strassenverkehrsrechts[^art_22-1] .
+<sup>2</sup> In den übrigen Fällen können die Gemeinden Radwege bauen. Für den Bau und die Finanzierung dieser Radwege gelten sinngemäss die Vorschriften über die Wanderwege, für den Unterhalt der Radwege sinngemäss die Vorschriften über die Fusswege. Die Kennzeichnung richtet sich nach den Vorschriften des Strassenverkehrsrechts[^art_22-1].
 
 <sup>3</sup> Die Gemeinden können bis zu 65 Prozent des Gemeindeanteils der Bau-, Änderungs- und Unterhaltskosten den interessierten Liegenschaftseigentümern nach dem Perimeterverfahren überbinden.
 
-[^art_22-1]: Vgl. Signalisationsverordnung (SR 714.21) sowie Strassenverkehrsverordnung (SRL Nr. 777).
+[^art_22-1]: Vgl. Signalisationsverordnung (SR 741.21) sowie Strassenverkehrsverordnung (SRL Nr. 777).
 
 ## III. Übrige öffentliche Wege
 
@@ -274,15 +274,16 @@ Gemeingebrauch Die öffentlichen Wege dürfen im Rahmen ihrer Zweckbestimmung, i
 
 ### § 31[^art_31-1] <a id="art-31"></a>
 
-Rechtsmittel Alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse können innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
+Rechtsmittel Alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse können innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht[^art_31-2] angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
 
 [^art_31-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
+[^art_31-2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 ### § 32[^art_32-1] Einsprache- und Beschwerdebefugnis <a id="art-32"></a>
 
-<sup>1</sup> Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt: a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben, b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der 9
+<sup>1</sup> Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt: a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben, 9
 
-Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört, c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes so- wie bei Fuss- und Wanderwegen beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen, d. andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder Fuss-, Wander-, Rad- oder Reitwegen im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder Belange der Wege berührt werden, e. andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
+b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört, c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes so- wie bei Fuss- und Wanderwegen beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen, d. andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder Fuss-, Wander-, Rad- oder Reitwegen im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder Belange der Wege berührt werden, e. andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
 
 <sup>2</sup> Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben, a. wer sich am Einspracheverfahren als Partei beteiligt hat oder b. wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen Interessen betroffen ist.
 
@@ -296,7 +297,7 @@ Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimm
 
 <sup>3</sup> Der Regierungsrat erlässt Vollzugsvorschriften.
 
-<sup>4</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes regelt, ist die zuständige Stelle der Gemeinde der Gemeinderat.[^art_33-2]
+<sup>4</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes regelt, ist die zuständige Stelle der Gemeinde der Gemeinderat.[^art_33-2] 10
 
 [^art_33-1]: Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 [^art_33-2]: Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
@@ -305,7 +306,7 @@ Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimm
 
 ### § 34 <a id="art-34"></a>
 
-Gesetzesänderungen Das Enteignungsgesetz[^art_34-1], das Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) und das Strassengesetz werden gemäss Anhang[^art_34-2]  geändert. 10
+Gesetzesänderungen Das Enteignungsgesetz[^art_34-1], das Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) und das Strassengesetz werden gemäss Anhang[^art_34-2] geändert.
 
 [^art_34-1]: SRL Nr. 730
 [^art_34-2]: Die Gesetzesänderungen, die der Grosse Rat am 23. Oktober 1990 zusammen mit dem Weggesetz beschlossen hat, bilden gemäss § 34 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Januar 1991 in der Gesetzessammlung veröffentlicht wurde (G 1991 15). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
@@ -320,7 +321,7 @@ Gesetzesänderungen Das Enteignungsgesetz[^art_34-1], das Gesetz über den Wasse
 
 ### § 36 <a id="art-36"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum[^art_36-1] .
+Inkrafttreten Das Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum[^art_36-1].
 
 Luzern, 23. Oktober 1990
 
