@@ -4,7 +4,7 @@ nr: "31"
 title: "Geschäftsordnung des Kantonsrates"
 short: "GOKR"
 link: "https://srl.lu.ch/app/de/texts_of_law/31"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Dekret"
 adopted: "2015-03-16"
 in_force_since: "2006-01-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 31 Geschäftsordnung für den Kantonsrat 
 
-## vom 28. Juni 1976* (Stand 1. Januar 2013)
+## vom 28. Juni 1976* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 11 Absatz 2 und 88a des Kantonsratsgesetzes vom 28. Juni 1976[^vom_28_juni_1976_stand_1_januar_2013-1],[^vom_28_juni_1976_stand_1_januar_2013-2] nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975[^vom_28_juni_1976_stand_1_januar_2013-3],
+gestützt auf die §§ 11 Absatz 2 und 88a des Kantonsratsgesetzes vom 28. Juni 1976[^vom_28_juni_1976_stand_1_juni_2013-1],[^vom_28_juni_1976_stand_1_juni_2013-2] nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975[^vom_28_juni_1976_stand_1_juni_2013-3],
 
 beschliesst:
 
-[^vom_28_juni_1976_stand_1_januar_2013-1]: SRL Nr. 30
-[^vom_28_juni_1976_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264). 
-[^vom_28_juni_1976_stand_1_januar_2013-3]: GR 1975 323
+[^vom_28_juni_1976_stand_1_juni_2013-1]: SRL Nr. 30
+[^vom_28_juni_1976_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264). 
+[^vom_28_juni_1976_stand_1_juni_2013-3]: GR 1975 323
 
 ## I. Vereidigungen
 
@@ -103,12 +103,10 @@ Sitzungsunterlagen
 
 ##### § 8[^art_8-1] <a id="art-8"></a>
 
-Der Aufsichts- und Kontrollkommission sowie der Planungs- und Finanzkommission können nicht angehören:[^art_8-2] a. ausstandspflichtige Angehörige von Mitgliedern des Regierungsrates, des Obergerichts und des Verwaltungsgerichts (§ 14 Abs. 1b des Gesetzes über die Verwaltungsrechtspflege[^art_8-3]); b. Ersatzrichter des Obergerichts, Ersatzrichter und Fachrichter des Verwaltungsgerichts; c. Mitglieder von Behörden, die der Aufsicht des Obergerichts oder des Verwaltungsgerichts unterstehen; d. vom Regierungsrat, vom Obergericht oder vom Verwaltungsgericht gewählte Beamte und Angestellte; e. Mitglieder von Leitungsorganen von rechtlich selbständigen Organisationen des privaten Rechts, an denen der Kanton eine Mehrheitsbeteiligung hält[^art_8-4].
+Der Aufsichts- und Kontrollkommission sowie der Planungs- und Finanzkommission können nicht angehören: a. ausstandspflichtige Angehörige von Mitgliedern des Regierungsrates und des Kantonsgerichtes (§ 14 Abs. 1b des Gesetzes über die Verwaltungsrechtspflege[^art_8-2]), b. Mitglieder von Behörden, die der Aufsicht des Kantonsgerichtes unterstehen, c. vom Regierungsrat und vom Kantonsgericht gewählte Angestellte.
 
-[^art_8-1]: Fassung gemäss Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
-[^art_8-2]: Fassung des Einleitungssatzes gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137). 
-[^art_8-3]: SRL Nr. 40
-[^art_8-4]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 265).
+[^art_8-1]: Fassung gemäss Beschluss über die Änderung von Parlamentsverordnungen im Zusammenhang mit der Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 205). 
+[^art_8-2]: SRL Nr. 40
 
 #### Aufgaben der Aufsichts- und Kontrollkommission
 
@@ -121,26 +119,22 @@ Der Aufsichts- und Kontrollkommission sowie der Planungs- und Finanzkommission k
 [^art_9-1]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 265).
 [^art_9-2]: SRL Nr. 30
 
-#### 5
+#### Aufgaben der Planungs- und Finanzkommission
 
 ##### § 10[^art_10-1] <a id="art-10"></a>
 
+<sup>1</sup> Die Planungs- und Finanzkommission hat insbesondere den Aufgaben- und Finanzplan, den Voranschlag, die Nachtragskredite, den Jahresbericht mit der Jahresrechnung und die weiteren Rechnungen sowie die Beteiligungsstrategie und den Bericht über die Umsetzung der Beteiligungsstrategie vorzuberaten.[^art_10-2]
+
+<sup>2</sup> Sie kann für Abklärungen die Finanzkontrolle oder aussenstehende Sachverständige beiziehen.
+
 [^art_10-1]: Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
+[^art_10-2]: Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 265).
 
-#### Aufgaben der anderen ständigen Kommissionen[^aufgaben_der_anderen_ständigen_kommissio-1]
-
-[^aufgaben_der_anderen_ständigen_kommissio-1]: Gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137), wurden die Sachüberschrift und Absatz 1 neu gefasst. 
+#### 5
 
 ##### § 10a[^art_10a-1] <a id="art-10a"></a>
 
-<sup>1</sup> Die anderen ständigen Kommissionen beraten die Geschäfte ihres Sachbereichs vor, soweit diese nicht in den Zuständigkeitsbereich der Planungs- und Finanzkommission oder der Aufsichts- und Kontrollkommission fallen.[^art_10a-2]
-
-<sup>2</sup> Petitionen werden von der staatspolitischen Kommission vorberaten.
-
-<sup>3</sup> Begnadigungsgesuche werden von der Kommission Justiz und Sicherheit vorberaten.
-
 [^art_10a-1]: Eingefügt durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
-[^art_10a-2]: Gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137), wurden die Sachüberschrift und Absatz 1 neu gefasst. 
 
 #### Mitberichte und Zusammenarbeit
 
@@ -167,17 +161,21 @@ Der Aufsichts- und Kontrollkommission sowie der Planungs- und Finanzkommission k
 
 [^art_10c-1]: Eingefügt durch Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
 
+#### Information im Kantonsrat
+
 ##### § 10d[^art_10d-1] <a id="art-10d"></a>
 
-6
+<sup>1</sup> Die Kommissionen können den Kantonsrat über kommissionsinterne Angelegenheiten informieren.
 
 <sup>2</sup> Sie stellen der Geschäftsleitung Antrag auf Traktandierung.
 
 [^art_10d-1]: Eingefügt durch Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
 
+#### Öffentliche Kommissionssitzungen
+
 ##### § 10e[^art_10e-1] <a id="art-10e"></a>
 
-Öffentliche Kommissionssitzungen Die Kommissionen können Anhörungen öffentlich abhalten.
+Die Kommissionen können Anhörungen öffentlich abhalten.
 
 [^art_10e-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264).
 
@@ -185,9 +183,11 @@ Der Aufsichts- und Kontrollkommission sowie der Planungs- und Finanzkommission k
 
 [^art_11-1]: Aufgehoben durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
 
-## §§ 12–13a[^12_13a34-1]
+## §§ 12–13a[^12_13a32-1]
 
-[^12_13a34-1]: Aufgehoben durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
+6
+
+[^12_13a32-1]: Aufgehoben durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
 
 ### 3. Spezialkommissionen
 
@@ -201,15 +201,19 @@ Bestellung Der Kantonsrat kann für die Vorberatung von Sachgeschäften ausnahms
 
 [^art_15-1]: Aufgehoben durch Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
 
-### 4. Sekretariat[^4_sekretariat37-1]
+### 4. Sekretariat[^4_sekretariat35-1]
 
-[^4_sekretariat37-1]: Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
+[^4_sekretariat35-1]: Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 290).
 
-#### 7
+#### § 15a[^art_15a-1] <a id="art-15a"></a>
 
-##### § 15a[^art_15a-1] <a id="art-15a"></a>
+<sup>1</sup> Der Kommissionendienst unterstützt gemäss § 32c des Kantonsratsgesetzes[^art_15a-2] die Kommissionen bei ihrer Arbeit.
+
+<sup>2</sup> …[^art_15a-3]
 
 [^art_15a-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Juni 1999 (G 1999 79).
+[^art_15a-2]: SRL Nr. 30
+[^art_15a-3]: Aufgehoben durch Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
 
 ## III. Allgemeine Verfahrensordnung
 
@@ -221,17 +225,13 @@ Sessionsdaten Die Geschäftsleitung legt vor Beginn des Kalenderjahres im Einver
 
 [^art_16-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Juni 1999 (G 1999 79).
 
-#### § 17 <a id="art-17"></a>
+#### 7
 
-Sessionsdauer
+##### § 17 <a id="art-17"></a>
 
-<sup>1</sup> Eine Session dauert in der Regel zwei Tage (Montag und Dienstag).
+#### Fraktions- und Ratssitzungen
 
-<sup>2</sup> Vorbehalten bleiben abweichende Beschlüsse des Kantonsrates.
-
-#### § 18 <a id="art-18"></a>
-
-Fraktions- und Ratssitzungen
+##### § 18 <a id="art-18"></a>
 
 <sup>1</sup> Der Vormittag des ersten Sitzungstages einer Session steht in der Regel für die Fraktionssitzungen zur Verfügung.
 
@@ -239,33 +239,37 @@ Fraktions- und Ratssitzungen
 
 <sup>3</sup> Vorbehalten bleiben abweichende Beschlüsse des Kantonsrates.
 
-#### § 19 <a id="art-19"></a>
+#### Ort der Sitzungen
 
-Ort der Sitzungen Der Kantonsrat tagt in der Regel im Kantonsratssaal in Luzern.[^art_19-1]
+##### § 19 <a id="art-19"></a>
+
+Der Kantonsrat tagt in der Regel im Kantonsratssaal in Luzern.[^art_19-1]
 
 [^art_19-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264).
 
-#### § 20 <a id="art-20"></a>
+#### Einberufung
 
-8
+##### § 20 <a id="art-20"></a>
 
-#### § 21 <a id="art-21"></a>
+<sup>1</sup> Das Einladungsschreiben mit der Traktandenliste und Angabe des Sitzungsbeginns ist spätestens am zehnten Tag vor der Session an die Mitglieder zu versenden.
 
-Präsenzliste
+<sup>2</sup> Die Sitzungstage und die traktandierten Geschäfte werden im Luzerner Kantonsblatt bekanntgegeben.[^art_20-1]
+
+<sup>3</sup> Wenn ausserordentliche Umstände die sofortige Behandlung eines Geschäftes verlangen, kann der Kantonsrat ohne Einhaltung der Einladungsfrist einberufen werden.
+
+[^art_20-1]: Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).
+
+#### Präsenzliste
+
+##### § 21 <a id="art-21"></a>
 
 <sup>1</sup> Die Mitglieder haben sich innert einer Stunde seit Sitzungsbeginn in die Präsenzliste einzutragen.
 
 <sup>2</sup> Wer mehr als eine Stunde nach Sitzungsbeginn eintrifft, hat sich bei einem Stimmenzähler in die Präsenzliste einzutragen.
 
-#### § 22 <a id="art-22"></a>
+##### § 22 <a id="art-22"></a>
 
-Gottesdienste
-
-<sup>1</sup> Für den Kantonsrat findet ein ökumenischer Gottesdienst statt: a. im Jahr der Neuwahl vor der konstituierenden Sitzung; b. in den übrigen Jahren am zweiten Sitzungstag der Mai-Session.
-
-<sup>2</sup> Am zweiten Tag der November-Session findet in der Kirche zu St. Franz Xaver ein katholischer und in der Lukaskirche ein evangelisch-reformierter Gottesdienst statt.
-
-<sup>3</sup> Die Mitglieder werden zu den Gottesdiensten eingeladen.
+8
 
 ### 2. Traktandenliste
 
@@ -285,9 +289,9 @@ Inhalt, Festsetzung, Verbindlichkeit
 [^art_23-2]: Gemäss Änderung vom 19. Juni 1995, in Kraft seit dem 1. September 1995 (G 1995 385), wurde Absatz 3 eingefügt und der bisherige Absatz 3 wurde zu Absatz 4. 
 [^art_23-3]: Gemäss Änderung vom 19. Juni 1995, in Kraft seit dem 1. September 1995 (G 1995 385), wurde Absatz 3 eingefügt und der bisherige Absatz 3 wurde zu Absatz 4. 
 
-#### 9
+#### § 24[^art_24-1] <a id="art-24"></a>
 
-##### § 24[^art_24-1] <a id="art-24"></a>
+Nicht traktandierte Geschäfte Geschäfte, die auf der Traktandenliste nicht angekündigt wurden, dürfen nur behandelt werden, wenn zwei Drittel der stimmenden Ratsmitglieder der Behandlung zustimmen.
 
 [^art_24-1]: Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).
 
@@ -299,17 +303,13 @@ a. Allgemeine Diskussionsordnung
 
 Parlamentarischer Anstand Die Mitglieder halten sich an die Regeln des parlamentarischen Anstandes und vermeiden beleidigende und verletzende Äusserungen.
 
-#### § 26 <a id="art-26"></a>
+#### 9
 
-Ordnungs- und Sachanträge
+##### § 26 <a id="art-26"></a>
 
-<sup>1</sup> Ordnungsanträge betreffen das Beratungsverfahren wie Eintreten oder Nichteintreten, Rückweisung, Schluss der Diskussion, Vorgehen bei Abstimmungen, Rückkommen, Handhabung der Geschäftsordnung, Unterbrechen oder Schluss der Sitzung.
+#### Worterteilung
 
-<sup>2</sup> Sachanträge haben die Änderung, Annahme oder Verwerfung einer Vorlage zum Gegenstand.
-
-#### § 27 <a id="art-27"></a>
-
-Worterteilung
+##### § 27 <a id="art-27"></a>
 
 <sup>1</sup> Wer zum Beratungsgegenstand sprechen will, meldet sich nach Eröffnung der Diskussion beim Präsidenten.
 
@@ -319,17 +319,19 @@ Worterteilung
 
 <sup>4</sup> Der Kommissionsberichterstatter, der Sprecher des Regierungsrates sowie Mitglieder, die einen Ordnungsantrag stellen wollen, erhalten das Wort sofort, wenn sie es verlangen.
 
-#### § 28 <a id="art-28"></a>
+#### Wiederholtes Wortbegehren
 
-Wiederholtes Wortbegehren
+##### § 28 <a id="art-28"></a>
 
 <sup>1</sup> Mitglieder, die schon zweimal zur gleichen Sache gesprochen haben, erhalten das Wort erst nach den Rednern, die noch nicht oder erst einmal gesprochen haben.
 
 <sup>2</sup> Diese Vorschrift gilt nicht: a. für kurze Richtigstellungen und kurze persönliche Erklärungen; b. für Ordnungsanträge; c. für den Kommissionsberichterstatter und den Sprecher des Regierungsrates.
 
-#### § 29 <a id="art-29"></a>
+#### Voten
 
-10
+##### § 29 <a id="art-29"></a>
+
+<sup>1</sup> Die Mitglieder sprechen stehend von ihren Plätzen aus.
 
 <sup>2</sup> Die Anredeformel lautet: «Herr Präsident! Meine Damen und Herren!» oder «Frau Präsidentin! Meine Damen und Herren!»[^art_29-1]
 
@@ -343,13 +345,9 @@ Wiederholtes Wortbegehren
 
 Der Kantonsrat kann die Redezeit beschränken.
 
-#### Schluss der Diskussion
-
 ##### § 31 <a id="art-31"></a>
 
-<sup>1</sup> Wenn niemand mehr das Wort begehrt, erklärt der Präsident die Diskussion als geschlossen.
-
-<sup>2</sup> Wird Schluss der Diskussion beantragt, können neue Redner sich erst wieder melden, wenn dieser Ordnungsantrag verworfen wird.
+10
 
 <sup>3</sup> Über den Ordnungsantrag auf Schluss der Diskussion wird erst abgestimmt, wenn die angemeldeten Redner gesprochen oder auf das Wort verzichtet haben.
 
@@ -363,21 +361,23 @@ Der Kantonsrat kann die Redezeit beschränken.
 
 <sup>2</sup> Das Mitglied kann gegen den Wortentzug durch eine kurze Erklärung Einsprache erheben. Der Kantonsrat entscheidet darüber sofort ohne Diskussion.
 
-#### 11
+#### Protokollerklärungen
 
 ##### § 33 <a id="art-33"></a>
+
+<sup>1</sup> Mitglieder, die bei der Behandlung eines Wahl- oder Sachgeschäftes in Minderheit versetzt wurden, können einzeln oder gemeinsam als gegensätzliche Meinungsäusserung eine kurze Protokollerklärung abgeben. Dieses Recht steht auch dem Regierungsrat zu.
+
+<sup>2</sup> Die Mitglieder, gegen die sich die Protokollerklärung der Minderheit richtet, können in einer kurzen Protokollerklärung darauf antworten.
+
+<sup>3</sup> Mündliche Protokollerklärungen sind sofort nach der Beschlussfassung abzugeben; schriftliche sind vor Sessionsschluss dem Präsidenten einzureichen, der sie sofort eröffnet. Das Recht zu einer Gegenerklärung nach Absatz 2 bleibt in jedem Fall gewährleistet.
 
 <sup>4</sup> Wenn eine Protokollerklärung nicht kurz gehalten ist oder den parlamentarischen Anstand verletzt, kann der Kantonsrat ihre Aufnahme in das Protokoll ablehnen.
 
 b. Beratung von Berichten und Entwürfen
 
-#### Beratungsgrundlagen
+#### 11
 
 ##### § 34 <a id="art-34"></a>
-
-<sup>1</sup> Bei der Beratung von Verfassungsänderungen, Gesetzen, Dekreten und andern Beschlüssen des Kantonsrates bildet der durch die Kommission bereinigte und angenommene Text die Beratungsgrundlage.
-
-<sup>2</sup> Die Kommissionsanträge sind dem Kantonsrat schriftlich vorzulegen.
 
 #### Eintretensdebatte
 
@@ -397,9 +397,15 @@ b. Beratung von Berichten und Entwürfen
 
 <sup>2</sup> Die einzelnen Teile werden aufgerufen. Den Text von Entwürfen kann der Kantonsrat verlesen lassen.
 
+#### Einzelberatung von Entwürfen
+
 ##### § 37 <a id="art-37"></a>
 
-12
+<sup>1</sup> Bei der Einzelberatung von Entwürfen können zu den einzelnen Teilen Sachanträge gestellt werden. Diese sind dem Präsidenten auf Verlangen schriftlich einzureichen.
+
+<sup>2</sup> Der als Beratungsgrundlage dienende Text gilt unter dem Vorbehalt von Rückkommensbeschlüssen und der Schlussabstimmung als angenommen, soweit dazu keine anderslautenden Sachanträge gestellt werden.
+
+<sup>3</sup> Die Kommission kann verlangen, dass ihr Sachanträge zur Prüfung überwiesen werden.
 
 #### Rückkommen
 
@@ -411,13 +417,9 @@ b. Beratung von Berichten und Entwürfen
 
 <sup>3</sup> Wenn der Kantonsrat Rückkommen beschliesst, wird die Einzelberatung des aufgegriffenen Teils wieder aufgenommen.
 
-#### Schlussabstimmung
-
 ##### § 39 <a id="art-39"></a>
 
-<sup>1</sup> In der Schlussabstimmung wird über die endgültige Annahme oder Verwerfung des Entwurfs, wie er in der Einzelberatung bereinigt wurde, als Ganzes abgestimmt.
-
-<sup>2</sup> Vorbehalten bleiben die Vorschriften über die zweimalige Beratung und die redaktionelle Bereinigung (§§ 61–65).
+12
 
 c. Abstimmungsverfahren
 
@@ -443,23 +445,19 @@ c. Abstimmungsverfahren
 
 <sup>2</sup> Nach Erledigung der Änderungsanträge wird über die Hauptanträge, lautend auf Annahme oder Streichung des bereinigten Textes, abgestimmt.
 
-#### 13
+#### Abstimmung über mehrere Anträge gleicher Art
 
 ##### § 43 <a id="art-43"></a>
 
-obsiegende Antrag jeweils einem andern Antrag gegenübergestellt, bis einer angenommen ist.
+<sup>1</sup> Sind zum gleichen Gegenstand mehr als zwei Anträge der gleichen Art gestellt (wie gleichgeordnete Änderungsanträge oder Hauptanträge), so wird über alle Anträge in aufeinanderfolgenden Eventualabstimmungen paarweise abgestimmt. Dabei wird der obsiegende Antrag jeweils einem andern Antrag gegenübergestellt, bis einer angenommen ist.
 
 <sup>2</sup> Wenn sich bei einer Abstimmung ein Kommissionsantrag und anderseits der Antrag des Regierungsrates oder eines Ratsmitgliedes gegenüberstehen, wird zuerst über den Kommissionsantrag abgestimmt.
 
 <sup>3</sup> Wenn sich bei einer Abstimmung ein Antrag des Regierungsrates und der Antrag eines Ratsmitgliedes gegenüberstehen, wird zuerst über den Antrag des Regierungsrates abgestimmt.
 
-#### Stimmabgabe
+#### 13
 
 ##### § 44 <a id="art-44"></a>
-
-<sup>1</sup> Zur offenen Stimmabgabe erheben sich die dem Antrag zustimmenden Mitglieder von den Sitzen.
-
-<sup>2</sup> Die Stimmabgabe bei einer Abstimmung bindet das Ratsmitglied nicht bei den nachfolgenden Abstimmungen.
 
 #### Feststellen des Mehrs
 
@@ -481,9 +479,11 @@ obsiegende Antrag jeweils einem andern Antrag gegenübergestellt, bis einer ange
 
 [^art_46-1]: Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).
 
+#### Geheime Abstimmung
+
 ##### § 47 <a id="art-47"></a>
 
-14
+Für geheime Abstimmungen gelten sinngemäss die Vorschriften über die Wahlen.
 
 d. Wahlverfahren
 
@@ -497,21 +497,17 @@ d. Wahlverfahren
 
 <sup>3</sup> In den Kandidatenlisten kann der Wähler vorgedruckte Kandidatennamen streichen und selber Namen von Kandidaten eintragen.
 
-#### Stimmabgabe
-
 ##### § 49 <a id="art-49"></a>
 
-<sup>1</sup> Die Stimmabgabe ist ohne Unterbrechung zu vollziehen.
-
-<sup>2</sup> Die Stimmenzähler lassen den anwesenden Mitgliedern die Stimmzettel austeilen und melden ihre Anzahl dem Präsidenten, der sie eröffnet.
+14
 
 <sup>3</sup> Die ausgefüllten Stimmzettel werden mit den Urnen wieder eingesammelt und den Stimmenzählern übergeben.
 
 <sup>4</sup> Jedes Mitglied darf beim gleichen Wahlgang nur einen Stimmzettel abgeben.
 
-#### Ermittlung der Wahlergebnisse
-
 ##### § 50 <a id="art-50"></a>
+
+Ermittlung der Wahlergebnisse
 
 <sup>1</sup> Die Stimmenzähler bilden unter dem Vorsitz des Vizepräsidenten das Wahlbüro.
 
@@ -519,9 +515,15 @@ d. Wahlverfahren
 
 <sup>3</sup> Werden gleichzeitig verschiedene Wahlen vorgenommen, ist im ersten Wahlgang für jede Wahl das absolute Mehr aus den für sie abgegebenen gültigen Stimmen gesondert zu ermitteln. Stimmzettel mit Rubriken für mehrere Wahlen können beim Auszählen getrennt werden.
 
-#### 15
-
 ##### § 51 <a id="art-51"></a>
+
+Erster und zweiter Wahlgang
+
+<sup>1</sup> Wenn im ersten Wahlgang niemand oder weniger Kandidaten, als zu wählen sind, das absolute Mehr erreichen, wird sofort ein zweiter Wahlgang durchgeführt.
+
+<sup>2</sup> Beim zweiten Wahlgang entscheidet die höhere Stimmenzahl (relatives Mehr).
+
+<sup>3</sup> Wenn bei Stimmengleichheit das Los entscheidet, wird es vom Präsidenten in Anwesenheit des Büros gezogen.
 
 ##### § 52[^art_52-1] <a id="art-52"></a>
 
@@ -536,11 +538,9 @@ Offene Wahlen Für offene Wahlen gelten sinngemäss die Vorschriften über das A
 
 ### 4. Ausstand
 
-#### § 54 <a id="art-54"></a>
+#### 15
 
-Erledigung der Ausstandsfälle
-
-<sup>1</sup> Für die Dauer der Behandlung eines Geschäftes, für das ein Ausstandsgrund zutrifft, verlässt das ausstandspflichtige Mitglied den Saal.
+##### § 54 <a id="art-54"></a>
 
 <sup>2</sup> Der Ausstand ist dem Präsidenten zu melden und im Protokoll zu vermerken.
 
@@ -558,25 +558,21 @@ Gliederung des Ratsprotokolls, Sachregister
 
 <sup>3</sup> Für jeden Jahresband wird ein Sachregister erstellt.
 
-#### 17
-
-##### § 56 <a id="art-56"></a>
+#### § 56 <a id="art-56"></a>
 
 16
 
-b. die folgenden Beratungsunterlagen im Wortlaut: Entwürfe zu Verfassungsänderungen, Gesetzen, Dekreten und Kantonsratsbeschlüssen<sup>53</sup> Botschaften des Regierungsrates Planungsberichte besondere Rechenschaftsberichte parlamentarische Vorstösse c. die Handhabung der Geschäftsordnung: Ordnungsanträge und ihre Erledigung durch Abstimmung oder Rückzug Ordnungsrufe d. die Behandlung der Sachgeschäfte: Bezeichnung des Geschäftes alle Anträge Verlauf der Beratung und Beschlussfassung: Redner, Inhalt der Voten nach Absatz 2, Erledigung der Anträge durch Abstimmung oder Rückzug bei offenen Abstimmungen die Stimmenzahlen, sofern diese ermittelt werden bei geheimen Abstimmungen: die Zahl der ausgeteilten, eingegangenen, leeren, ungültigen und gültigen Stimmzettel; das massgebende Mehr; Inhalt der Stimmzettel; Abstimmungsergebnis Beschlüsse, die nicht in der Gesetzessammlung oder im Kantonsblatt veröffentlicht werden, im endgültigen, bereinigten Wortlaut e. die Behandlung der Wahlgeschäfte: Bezeichnung des Geschäftes alle Vorschläge Verlauf der Beratung: Redner und Inhalt der Voten nach Absatz 2 für jeden Wahlgang: die Zahl der ausgeteilten, eingegangenen, leeren, ungültigen und gültigen Stimmzettel; das massgebende Mehr; die Stimmenzahlen der Kandidaten die Gewählten f. die Kommissionsbestellungen g. die Vereidigungen h. Protokollerklärungen und Gegenerklärungen, persönliche Erklärungen und Richtigstellungen i. weitere Angaben, die von Bedeutung sind.
+bei geheimen Abstimmungen: die Zahl der ausgeteilten, eingegangenen, leeren, ungültigen und gültigen Stimmzettel; das massgebende Mehr; Inhalt der Stimmzettel; Abstimmungsergebnis Beschlüsse, die nicht in der Gesetzessammlung oder im Kantonsblatt veröffentlicht werden, im endgültigen, bereinigten Wortlaut e. die Behandlung der Wahlgeschäfte: Bezeichnung des Geschäftes alle Vorschläge Verlauf der Beratung: Redner und Inhalt der Voten nach Absatz 2 für jeden Wahlgang: die Zahl der ausgeteilten, eingegangenen, leeren, ungültigen und gültigen Stimmzettel; das massgebende Mehr; die Stimmenzahlen der Kandidaten die Gewählten f. die Kommissionsbestellungen g. die Vereidigungen h. Protokollerklärungen und Gegenerklärungen, persönliche Erklärungen und Richtigstellungen i. weitere Angaben, die von Bedeutung sind.
 
 <sup>2</sup> Vom Inhalt der Voten sind ausser den Anträgen festzuhalten: a. Empfehlungen wie Ablehnung oder Gutheissung von gestellten Anträgen b. die Begründung, soweit sie zum Verständnis der Anträge und Empfehlungen notwendig ist.
 
-<sup>53</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den</sup> §§ 56, 61, 62, 64 und 65 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
+<sup>3</sup> Vom Inhalt der Voten zu parlamentarischen Vorstössen sind nur die Anträge sowie die Empfehlungen zu gestellten Anträgen festzuhalten.<sup>52</sup>
 
-<sup>3</sup> Vom Inhalt der Voten zu parlamentarischen Vorstössen sind nur die Anträge sowie die Empfehlungen zu gestellten Anträgen festzuhalten.[^art_56-1]
-
-[^art_56-1]: Eingefügt durch Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).
-
-#### Unterzeichnung und Genehmigung der Ratsprotokolle
+#### 17
 
 ##### § 57 <a id="art-57"></a>
+
+Unterzeichnung und Genehmigung der Ratsprotokolle
 
 <sup>1</sup> Der Protokollführer bestätigt auf dem Ratsprotokoll mit seiner Unterschrift dessen Richtigkeit und Vollständigkeit.
 
@@ -588,9 +584,11 @@ b. die folgenden Beratungsunterlagen im Wortlaut: Entwürfe zu Verfassungsänder
 
 <sup>5</sup> Der Präsident oder Vizepräsident unterzeichnet mit einem weitern Mitglied des Büros die genehmigten Ratsprotokolle.
 
-#### Ausfertigungen des Ratsprotokolls
+<sup>52</sup> <sup>Eingefügt durch Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).</sup>
 
 ##### § 58 <a id="art-58"></a>
+
+Ausfertigungen des Ratsprotokolls
 
 <sup>1</sup> Die Staatskanzlei erstellt vom Ratsprotokoll mindestens drei Ausfertigungen.
 
@@ -598,9 +596,9 @@ b. die folgenden Beratungsunterlagen im Wortlaut: Entwürfe zu Verfassungsänder
 
 <sup>3</sup> Eine Protokollausfertigung geht an das Staatsarchiv.
 
-#### Ratsberichte
-
 ##### § 59 <a id="art-59"></a>
+
+Ratsberichte
 
 <sup>1</sup> Die Staatskanzlei veröffentlicht unter dem Titel «Verhandlungen des Kantonsrates des Kantons Luzern» gedruckte Ratsberichte.
 
@@ -608,7 +606,15 @@ b. die folgenden Beratungsunterlagen im Wortlaut: Entwürfe zu Verfassungsänder
 
 ##### § 60 <a id="art-60"></a>
 
-18
+Kommissionsprotokolle
+
+<sup>1</sup> Die Kommissionsprotokolle sind sinngemäss nach § 56 zu verfassen.
+
+<sup>2</sup> Die Mitglieder der Kommission erhalten eine Ausfertigung des Kommissionsprotokolls; die andern Ratsmitglieder können die Kommissionsprotokolle einsehen.
+
+<sup>3</sup> Die Präsidenten von Fraktionen, die in einer Kommission nicht vertreten sind, erhalten ein Protokoll.[^art_60-1]
+
+[^art_60-1]: Eingefügt durch Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).
 
 ## IV. Sachgeschäfte
 
@@ -616,19 +622,11 @@ b. die folgenden Beratungsunterlagen im Wortlaut: Entwürfe zu Verfassungsänder
 
 #### § 61 <a id="art-61"></a>
 
-Abschluss der ersten Beratung
+18
 
-<sup>1</sup> Die erste Beratung von Verfassungsänderungen und Gesetzen wird durch eine Gesamtabstimmung über den in der Einzelberatung bereinigten Entwurf abgeschlossen.
+#### Redaktionelle Überprüfung
 
-<sup>2</sup> Wird das Ergebnis der ersten Beratung in der Gesamtabstimmung verworfen, ist das Geschäft erledigt.
-
-<sup>3</sup> Wird das Ergebnis der ersten Beratung in der Gesamtabstimmung angenommen, geht es an die Kommission zur Vorbereitung der zweiten Beratung.
-
-<sup>4</sup> Diese Vorschriften gelten auch für Dekrete und Kantonsratsbeschlüsse, die der Kantonsrat einer zweiten Beratung unterstellt.
-
-#### § 62[^art_62-1] <a id="art-62"></a>
-
-Redaktionelle Überprüfung
+##### § 62[^art_62-1] <a id="art-62"></a>
 
 <sup>1</sup> Die redaktionelle Überprüfung durch die Redaktionskommission umfasst die sprachliche und gesetzestechnische Überprüfung sowie die abschliessende Bereinigung von Verfassungsänderungen und Gesetzen.
 
@@ -640,15 +638,19 @@ Redaktionelle Überprüfung
 
 [^art_62-1]: Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).
 
-#### 19
+#### Organisation der Redaktionskommission
 
 ##### § 63[^art_63-1] <a id="art-63"></a>
 
+<sup>1</sup> Die Redaktionskommission zieht in der Regel den Präsidenten der Kommission, welche das Geschäft vorbereitet, und den Departementssekretär des zuständigen Departementes bei.
+
+<sup>2</sup> Das Sekretariat der Redaktionskommission obliegt der Staatskanzlei.
+
 [^art_63-1]: Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).
 
-##### § 64[^art_64-1] <a id="art-64"></a>
+#### Anträge der Redaktionskommission
 
-Anträge der Redaktionskommission
+##### § 64[^art_64-1] <a id="art-64"></a>
 
 <sup>1</sup> Die Redaktionskommission unterbreitet ihre Anträge zum Ergebnis der zweiten Beratung oder zu Dekreten und Kantonsratsbeschlüssen vor der Schlussabstimmung mündlich oder schriftlich dem Kantonsrat.
 
@@ -656,15 +658,9 @@ Anträge der Redaktionskommission
 
 [^art_64-1]: Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).
 
+#### 19
+
 ##### § 65 <a id="art-65"></a>
-
-Schlussabstimmung
-
-<sup>1</sup> Das redaktionell bereinigte Ergebnis der zweiten Beratung oder von Dekreten und Kantonsratsbeschlüssen bildet den Gegenstand der Schlussabstimmung.[^art_65-1]
-
-<sup>2</sup> Der Präsident gibt den Zeitpunkt der Schlussabstimmung rechtzeitig bekannt.
-
-[^art_65-1]: Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).
 
 ### 2. Parlamentarische Vorstösse
 
@@ -680,13 +676,18 @@ Eröffnung des Eingangs, Zustellung des Textes
 
 #### § 67[^art_67-1] <a id="art-67"></a>
 
-20
+Behandlung der Motionen und Postulate
+
+<sup>1</sup> Der Regierungsrat gibt auf der Traktandenliste seine Anträge zu Motionen und Postulaten bekannt. Die Begründung der Anträge wird den Ratsmitgliedern in der Regel schriftlich zugestellt. Sie enthält auch Angaben über absehbare Kostenfolgen und den Personalbedarf.[^art_67-2]
+
+<sup>2</sup> Bei der Behandlung von Motionen und Postulaten erhält zuerst der Motionär bzw. Postulant das Wort zur Begründung, worauf der Vertreter des Regierungsrates dessen Stellungnahme bekanntgibt. Wenn der Regierungsrat sich zur Entgegennahme bereit erklärt und niemand aus der Mitte des Rates Ablehnung beantragt, ist die Motion oder das Postulat erheblich erklärt. Eine weitere Diskussion findet nur statt, wenn der Kantonsrat sie beschliesst.
 
 <sup>3</sup> Wenn der Regierungsrat sich zur Entgegennahme bereit erklärt und auf eine mündliche Stellungnahme verzichtet, und wenn auch der Motionär bzw. Postulant das Wort zur Begründung nicht verlangt und niemand aus der Mitte des Rates Ablehnung beantragt, ist die Motion oder das Postulat erheblich erklärt. Eine weitere Diskussion findet nur statt, wenn der Kantonsrat sie beschliesst.
 
 <sup>4</sup> Wird Ablehnung beantragt, stimmt der Kantonsrat nach erfolgter Diskussion darüber ab, ob die Motion oder das Postulat erheblich zu erklären ist.
 
 [^art_67-1]: Fassung gemäss Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 101).
+[^art_67-2]: Fassung gemäss Änderung vom 19. Juni 1995, in Kraft seit dem 1. September 1995 (G 1995 385).
 
 #### § 68[^art_68-1] <a id="art-68"></a>
 
@@ -700,6 +701,8 @@ Behandlung der Anfragen
 
 #### § 69[^art_69-1] <a id="art-69"></a>
 
+20
+
 [^art_69-1]: Aufgehoben durch Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 137).
 
 ### 3. Begnadigungsgesuche
@@ -712,17 +715,23 @@ Behandlungsfrist
 
 <sup>2</sup> Später eingereichte oder aus einem andern Grund nicht behandlungsfähige Begnadigungsgesuche werden für die nächste Session zurückgestellt.
 
-#### 21
+#### § 71[^art_71-1] <a id="art-71"></a>
 
-##### § 71[^art_71-1] <a id="art-71"></a>
+Anträge der Kommission Justiz und Sicherheit
+
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement[^art_71-2] setzt die rechtzeitig eingereichten Begnadigungsgesuche mit den Akten (Strafprozedur mit Urteil, Bericht der Anstaltsleitung über das Verhalten des Gesuchstellers im Strafvollzug, vom Gesuchsteller eingereichte Beweisurkunden) bei den Mitgliedern der Kommission Justiz und Sicherheit in Zirkulation.[^art_71-3]
+
+<sup>2</sup> Die Kommission Justiz und Sicherheit stellt im Kantonsrat zu jedem Begnadigungsgesuch schriftlich Antrag.
 
 <sup>3</sup> Die Anträge der Kommission Justiz und Sicherheit werden den Ratsmitgliedern von der Staatskanzlei spätestens drei Tage vor der Session zugestellt.
 
 [^art_71-1]: Fassung gemäss Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
+[^art_71-2]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
+[^art_71-3]: Fassung gemäss Änderung vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 278).
 
-#### Gegenanträge
+#### § 72[^art_72-1] <a id="art-72"></a>
 
-##### § 72[^art_72-1] <a id="art-72"></a>
+Gegenanträge
 
 <sup>1</sup> Zu den Anträgen der Kommission Justiz und Sicherheit können die Ratsmitglieder und der Regierungsrat spätestens bis zum Schluss der ersten Sitzung der Session beim Präsidenten des Kantonsrates schriftlich Gegenanträge einreichen.
 
@@ -730,17 +739,15 @@ Behandlungsfrist
 
 [^art_72-1]: Fassung gemäss Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
 
-#### Erledigung ohne Beratung
+#### 21
 
 ##### § 73[^art_73-1] <a id="art-73"></a>
 
-Anträge der Kommission Justiz und Sicherheit, zu denen kein Gegenantrag gestellt wird, gelten ohne Beratung und Abstimmung als angenommen.
-
 [^art_73-1]: Fassung gemäss Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
 
-#### Beratung durch den Kantonsrat
-
 ##### § 74 <a id="art-74"></a>
+
+Beratung durch den Kantonsrat
 
 <sup>1</sup> Begnadigungsgesuche, zu denen Gegenanträge eingereicht wurden, behandelt der Kantonsrat an der letzten Sitzung einer Session nach den ordentlichen Verfahrensvorschriften.
 
@@ -750,23 +757,22 @@ Anträge der Kommission Justiz und Sicherheit, zu denen kein Gegenantrag gestell
 
 ##### § 75 <a id="art-75"></a>
 
-22
+Sperrfrist
+
+<sup>1</sup> Die Sperrfrist, innert welcher der Gesuchsteller ein abgelehntes Begnadigungsgesuch nicht erneuern darf (Art. 395 Abs. 3 StGB[^art_75-1]), kann auf Antrag der Kommission Justiz und Sicherheit (§ 71) oder bei der Beratung durch den Kantonsrat (§ 74) festgesetzt werden.[^art_75-2]
+
+<sup>2</sup> Wenn der Gesuchsteller vor Ablauf der Sperrfrist sein Begnadigungsgesuch erneuert und keine wesentlichen neuen Begnadigungsgründe geltend macht, schickt ihm das Justiz- und Sicherheitsdepartement[^art_75-3] das Gesuch unter Angabe des Grundes zurück.[^art_75-4]
+
+[^art_75-1]: SR 311.0
+[^art_75-2]: Fassung gemäss Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 361).
+[^art_75-3]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
+[^art_75-4]: Fassung gemäss Änderung vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 278).
 
 ### 4. Petitionen
 
 #### § 76 <a id="art-76"></a>
 
-Erledigung durch Büro oder Präsident
-
-<sup>1</sup> Der Präsident prüft nach § 84 des Kantonsratsgesetzes[^art_76-1], ob der Kantonsrat eine Eingabe als Petition zu behandeln habe.
-
-<sup>2</sup> Wenn der Präsident findet, eine Eingabe sei nicht als Petition zu behandeln, unterbreitet er sie dem Büro zum Entscheid. Ein ablehnender Entscheid ist endgültig.
-
-<sup>3</sup> Ist der Kantonsrat für die Behandlung einer Petition nicht zuständig, überweist sie der Präsident an die zuständige Instanz.
-
-<sup>4</sup> Wenn das rechtserhebliche Interesse an der Behandlung einer Petition wegfällt, namentlich infolge Rückzuges, erklärt sie der Präsident als erledigt.
-
-[^art_76-1]: SRL Nr. 30
+22
 
 #### § 77[^art_77-1] <a id="art-77"></a>
 
@@ -788,16 +794,26 @@ Erledigung durch den Kantonsrat
 
 <sup>3</sup> Der Kantonsrat erledigt die Petition, indem er seinerseits nach § 76 vorgeht oder die Petition mit oder ohne Stellungnahme zur Kenntnis nimmt.
 
-#### 23
+#### § 79 <a id="art-79"></a>
 
-##### § 79 <a id="art-79"></a>
+Mitteilung an Petitionäre
+
+<sup>1</sup> Die Staatskanzlei teilt dem Unterzeichner der Petition oder seinen Vertretern mit, wie die Petition erledigt worden ist.
+
+<sup>2</sup> Die Mitteilung kann unterbleiben: a. soweit die Adressen der Unterzeichner oder Vertreter fehlen oder nicht genügen; b. soweit die Zustellung ins Ausland erfolgen müsste; c. wenn die Petition eine grössere Anzahl von Unterschriften aufweist und kein Vertreter bezeichnet ist.
 
 ## V. Schlussbestimmungen
 
 ### § 80 <a id="art-80"></a>
 
-Aufhebung bisherigen Rechts Die Geschäftsordnung für den Grossen Rat des Kantons Luzern vom 13. Juli 1936, mit Änderungen vom 4. Juni 1957 und 4. März 1969,[^art_80-1] wird aufgehoben.
-
-[^art_80-1]: G XII 13. Änderungen: G XV 314 und G XVIII 562.
+23
 
 ### § 81 <a id="art-81"></a>
+
+Inkrafttreten Diese Geschäftsordnung tritt am 1. Januar 1977 gleichzeitig mit dem Grossratsgesetz vom 28. Juni 1976<sup>75</sup> in Kraft.
+
+Luzern, 28. Juni 1976
+
+Im Namen des Grossen Rates Der Präsident: Hans Hägi Die Sekretäre: Kurt Stalder, Hanspeter Brutschin
+
+<sup>75</sup> <sup>SRL Nr. 30</sup>
