@@ -4,7 +4,7 @@ nr: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/600"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 600 Gesetz über die Steuerung der Finanzen und Leistungen 
 
-## vom 13. September 2010* (Stand 1. Januar 2013)
+## vom 13. September 2010* (Stand 1. Juni 2013)
 
 Der Kantonsrat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 2010[^vom_13_september_2010_stand_1_januar_201-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 2010[^vom_13_september_2010_stand_1_juni_2013-1],
 
 beschliesst:
 
-[^vom_13_september_2010_stand_1_januar_201-1]: KR 2010 1265
+[^vom_13_september_2010_stand_1_juni_2013-1]: KR 2010 1265
 
 ## I. Allgemeine Bestimmungen
 
@@ -118,13 +118,15 @@ a. Festsetzung
 
 <sup>1</sup> Der Kantonsrat beschliesst mit dem Voranschlag (Budget) die Leistungen des Kantons und deren Finanzierung für ein Kalenderjahr.
 
-<sup>2</sup> Der Entwurf des Voranschlags ist Bestandteil des Aufgaben- und Finanzplans und entspricht dessen erstem Planjahr. Der Regierungsrat übernimmt darin die vom Obergericht, vom Verwaltungsgericht und von der Finanzkontrolle zuhanden des Kantonsrates beantragten Globalbudgets.
+<sup>2</sup> Der Entwurf des Voranschlags ist Bestandteil des Aufgaben- und Finanzplans und entspricht dessen erstem Planjahr. Der Regierungsrat übernimmt darin die vom Kantonsgericht[^art_11-1] und von der Finanzkontrolle zuhanden des Kantonsrates beantragten Globalbudgets.
+
+[^art_11-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 11, 16 und 23 die Bezeichnung «Obergericht und/oder Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 #### § 12 Inhalt <a id="art-12"></a>
 
-<sup>1</sup> Der Voranschlag enthält für jeden Aufgabenbereich a. einen politischen Leistungsauftrag und b. je einen Voranschlagskredit in der Erfolgsrechnung und in der Investitionsrechnung.
+<sup>1</sup> Der Voranschlag enthält für jeden Aufgabenbereich a. einen politischen Leistungsauftrag und b. je einen Voranschlagskredit in der Erfolgsrechnung und in der Investitionsrechnung. 5
 
-<sup>2</sup> DieVoranschlagskredite der Erfolgsrechnung werden als Saldo des Aufwandes und des Ertrags festgesetzt (Globalbudget). Aufwand und Ertrag werden separat ausgewiesen. 5
+<sup>2</sup> DieVoranschlagskredite der Erfolgsrechnung werden als Saldo des Aufwandes und des Ertrags festgesetzt (Globalbudget). Aufwand und Ertrag werden separat ausgewiesen.
 
 <sup>3</sup> Die Voranschlagskredite der Investitionsrechnung umfassen die Investitionsausgaben. Die Investitionseinnahmen werden separat ausgewiesen.
 
@@ -150,11 +152,11 @@ Nachtragskredit Enthält der Voranschlag für ein Vorhaben keinen ausreichenden 
 
 #### § 16 Bewilligte Kreditüberschreitung <a id="art-16"></a>
 
-<sup>1</sup> Der Regierungsrat, das Obergericht und das Verwaltungsgericht können in folgenden Fällen eine Kreditüberschreitung bewilligen: a. wenn das Bundesrecht, ein kantonales Gesetz oder ein rechtskräftiger Entscheid eines Gerichtes eine Ausgabe unmittelbar vorschreiben oder eine andere unumgängliche Leistungspflicht besteht, b. bei dringlichen Vorhaben aufgrund unvorhersehbarer Ereignisse, wenn der Aufschub für den Kanton nachteilige Folgen hätte, c. für durchlaufende Beiträge, d. für Abschreibungen und Wertberichtigungen nach § 47.
+<sup>1</sup> Der Regierungsrat und das Kantonsgericht können in folgenden Fällen eine Kreditüberschreitung bewilligen: a. wenn das Bundesrecht, ein kantonales Gesetz oder ein rechtskräftiger Entscheid eines Gerichtes eine Ausgabe unmittelbar vorschreiben oder eine andere unumgängliche Leistungspflicht besteht, b. bei dringlichen Vorhaben aufgrund unvorhersehbarer Ereignisse, wenn der Aufschub für den Kanton nachteilige Folgen hätte, c. für durchlaufende Beiträge, d. für Abschreibungen und Wertberichtigungen nach § 47.
 
-<sup>2</sup> Die Kreditüberschreitung ist nur zulässig, wenn eine Kompensation innerhalb des bewilligten Voranschlagskredites unverhältnismässig wäre.
+<sup>2</sup> Die Kreditüberschreitung ist nur zulässig, wenn eine Kompensation innerhalb des bewilligten Voranschlagskredites unverhältnismässig wäre. 6
 
-<sup>3</sup> Kreditüberschreitungen sind dem Kantonsrat mit dem Jahresbericht zur Genehmigung zu unterbreiten. 6
+<sup>3</sup> Kreditüberschreitungen sind dem Kantonsrat mit dem Jahresbericht zur Genehmigung zu unterbreiten.
 
 #### § 17 Kreditübertragung <a id="art-17"></a>
 
@@ -180,9 +182,9 @@ Nachtragskredit Enthält der Voranschlag für ein Vorhaben keinen ausreichenden 
 
 <sup>1</sup> Die Departemente, die Gerichte und die Staatskanzlei erstellen pro Aufgabenbereich eine mehrjährige, in der Regel vierjährige Leistungsplanung.
 
-<sup>2</sup> Sie geben ihren Organisationseinheiten im Rahmen ihrer rechtlichen Zuständigkeiten einen betrieblichen Leistungsauftrag. Dieser konkretisiert die mehrjährige Leistungsplanung, den Aufgaben- und Finanzplan und den Voranschlag auf Stufe Leistungsgruppen und Leistungen.
+<sup>2</sup> Sie geben ihren Organisationseinheiten im Rahmen ihrer rechtlichen Zuständigkeiten einen betrieblichen Leistungsauftrag. Dieser konkretisiert die mehrjährige Leistungsplanung, den Aufgaben- und Finanzplan und den Voranschlag auf Stufe Leistungsgruppen und Leistungen. 7
 
-<sup>3</sup> Für die betriebliche Führung wird eine Kosten-, Leistungs- und Erlösrechnung geführt. 7
+<sup>3</sup> Für die betriebliche Führung wird eine Kosten-, Leistungs- und Erlösrechnung geführt.
 
 <sup>4</sup> Die Departemente, die Gerichte und die Staatskanzlei sorgen für ein stufengerechtes Qualitätsmanagement.
 
@@ -262,9 +264,9 @@ Ziele der Steuerung Die Steuerung dient a. der Wahrung der Eignerinteressen, b. 
 
 [^art_20h-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
-### 8. Beitragscontrolling[^8_beitragscontrolling14-1]
+### 8. Beitragscontrolling[^8_beitragscontrolling15-1]
 
-[^8_beitragscontrolling14-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^8_beitragscontrolling15-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 #### § 20i[^art_20i-1] Leistungsvereinbarung <a id="art-20i"></a>
 
@@ -308,9 +310,9 @@ Berichterstattung Die Berichterstattung über das Beitragscontrolling und die Er
 
 #### § 23 Ausgabenbewilligung <a id="art-23"></a>
 
-<sup>1</sup> Die Ausgabenbewilligung erfolgt a. bei freibestimmbaren Ausgaben ab 3 Millionen Franken durch Bewilligung eines Sonderkredites durch den Kantonsrat, b. bei freibestimmbaren Ausgaben unter 3 Millionen Franken und bei gebundenen Ausgaben durch Beschluss des Regierungsrates, des Ober- oder des Verwaltungsgerichtes. 11
+<sup>1</sup> Die Ausgabenbewilligung erfolgt a. bei freibestimmbaren Ausgaben ab 3 Millionen Franken durch Bewilligung eines Sonderkredites durch den Kantonsrat, b. bei freibestimmbaren Ausgaben unter 3 Millionen Franken und bei gebundenen Ausgaben durch Beschluss des Regierungsrates oder des Kantonsgerichtes. 11
 
-<sup>2</sup> Der Regierungsrat, das Obergericht und das Verwaltungsgericht können ihre Ausgabenbefugnisse in bestimmtem Ausmass an die ihnen unterstellten Organisationseinheiten übertragen.
+<sup>2</sup> Der Regierungsrat und das Kantonsgericht können ihre Ausgabenbefugnisse in bestimmtem Ausmass an die ihnen unterstellten Organisationseinheiten übertragen.
 
 #### § 24 Einheit der Materie <a id="art-24"></a>
 
@@ -340,11 +342,11 @@ Wiederkehrende Ausgaben Bei wiederkehrenden Ausgaben ist vom Gesamtbetrag der ei
 
 <sup>2</sup> Ein Sonderkredit ist vor dem Eingehen von Verpflichtungen einzuholen.
 
-<sup>3</sup> Der Mittelbedarf für Sonderkredite ist in den jeweiligen Voranschlag einzustellen. 12
+<sup>3</sup> Der Mittelbedarf für Sonderkredite ist in den jeweiligen Voranschlag einzustellen.
 
 #### § 28 Zusatzkredit <a id="art-28"></a>
 
-<sup>1</sup> Reicht ein Sonderkredit nicht aus, ist beim Kantonsrat unter Vorbehalt von Absatz 2 rechtzeitig ein Zusatzkredit einzuholen.
+<sup>1</sup> Reicht ein Sonderkredit nicht aus, ist beim Kantonsrat unter Vorbehalt von Absatz 2 rechtzeitig ein Zusatzkredit einzuholen. 12
 
 <sup>2</sup> Zusatzkredite brauchen nicht verlangt zu werden: a. für teuerungsbedingte Mehrausgaben, b.  für gebundene Ausgaben, c.  für nicht voraussehbare freibestimmbare Ausgaben, mit denen eine mit Sonderkredit bewilligte Kreditsumme bis zu 10 Prozent, aber höchstens um 1 Million Franken überschritten wird.
 
@@ -364,7 +366,7 @@ Wiederkehrende Ausgaben Bei wiederkehrenden Ausgaben ist vom Gesamtbetrag der ei
 
 <sup>2</sup> Wurde für das Vorhaben vorgängig ein Projektierungskredit bewilligt, ist dieser zusammen mit dem Sonderkredit abzurechnen.
 
-<sup>3</sup> Ein nicht beanspruchter Sonderkredit verfällt. 13
+<sup>3</sup> Ein nicht beanspruchter Sonderkredit verfällt.
 
 ## IV. Rechnungslegung
 
@@ -372,7 +374,7 @@ Wiederkehrende Ausgaben Bei wiederkehrenden Ausgaben ist vom Gesamtbetrag der ei
 
 #### § 31 <a id="art-31"></a>
 
-Zweck Die Rechnungslegung vermittelt ein umfassendes, die tatsächlichen Verhältnisse wiedergebendes Bild der Vermögens-, Finanz- und Ertragslage des Kantons.
+Zweck Die Rechnungslegung vermittelt ein umfassendes, die tatsächlichen Verhältnisse wiedergebendes Bild der Vermögens-, Finanz- und Ertragslage des Kantons. 13
 
 #### § 32 <a id="art-32"></a>
 
@@ -394,7 +396,7 @@ Grundsätze Die Rechnungslegung folgt den Grundsätzen der Verständlichkeit, de
 
 #### § 35 <a id="art-35"></a>
 
-Inhalt Die Jahresrechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. die Investitionsrechnung, d. den Eigenkapitalnachweis, e. die Geldflussrechnung, f. den Anhang. 14
+Inhalt Die Jahresrechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. die Investitionsrechnung, d. den Eigenkapitalnachweis, e. die Geldflussrechnung, f. den Anhang.
 
 #### § 36 Bilanz <a id="art-36"></a>
 
@@ -404,7 +406,7 @@ Inhalt Die Jahresrechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. die 
 
 <sup>3</sup> Das Verwaltungsvermögen umfasst die Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen.
 
-<sup>4</sup> Das Finanzvermögen umfasst alle übrigen Vermögenswerte.
+<sup>4</sup> Das Finanzvermögen umfasst alle übrigen Vermögenswerte. 14
 
 <sup>5</sup> Das Fremdkapital umfasst laufende Verbindlichkeiten, kurz- und langfristige Finanzverbindlichkeiten, kurz- und langfristige Rückstellungen, passive Rechnungsabgrenzungen und Fonds, die nicht dem eigenen Recht unterstehen.
 
@@ -428,7 +430,7 @@ Inhalt Die Jahresrechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. die 
 
 #### § 39 <a id="art-39"></a>
 
-Eigenkapitalnachweis Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals auf. 15
+Eigenkapitalnachweis Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals auf.
 
 #### § 40 <a id="art-40"></a>
 
@@ -436,7 +438,9 @@ Geldflussrechnung Die Geldflussrechnung informiert über die Herkunft und die Ve
 
 #### § 41 <a id="art-41"></a>
 
-Anhang Der Anhang der Jahresrechnung a. führt das für die Rechnungslegung angewandte Regelwerk samt Abweichungen auf, b. fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze, zusammen, c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten, d. enthält einen Beteiligungsspiegel und einen Bericht über die Eventualverpflichtungen, e. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage des Kantons von Bedeutung sind.
+Anhang Der Anhang der Jahresrechnung a. führt das für die Rechnungslegung angewandte Regelwerk samt Abweichungen auf, b. fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze, zusammen, c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten, 15
+
+d. enthält einen Beteiligungsspiegel und einen Bericht über die Eventualverpflichtungen, e. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage des Kantons von Bedeutung sind.
 
 ### 3. Konsolidierte Rechnung
 
@@ -448,7 +452,7 @@ Anhang Der Anhang der Jahresrechnung a. führt das für die Rechnungslegung ange
 
 #### § 43 <a id="art-43"></a>
 
-Inhalt der konsolidierten Rechnung Die konsolidierte Rechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. den Eigenkapitalnachweis, d. die Geldflussrechnung, e. den Anhang. 16
+Inhalt der konsolidierten Rechnung Die konsolidierte Rechnung umfasst a. die Bilanz, b. die Erfolgsrechnung, c. den Eigenkapitalnachweis, d. die Geldflussrechnung, e. den Anhang.
 
 #### § 44 Konsolidierungsmethode <a id="art-44"></a>
 
@@ -456,7 +460,7 @@ Inhalt der konsolidierten Rechnung Die konsolidierte Rechnung umfasst a. die Bil
 
 <sup>2</sup> Der Regierungsrat kann für konsolidierte Organisationen Vorschriften über die Rechnungslegung erlassen.
 
-<sup>3</sup> Die konsolidierte Rechnung wird nach den gleichen Rechnungslegungsgrundsätzen erstellt wie die Jahresrechnung.
+<sup>3</sup> Die konsolidierte Rechnung wird nach den gleichen Rechnungslegungsgrundsätzen erstellt wie die Jahresrechnung. 16
 
 <sup>4</sup> Für die Bewertung von Anteilen an Organisationen, auf die ein massgeblicher Einfluss besteht, die gemeinschaftlich geführt werden oder die gemäss § 42 Absatz 2 von der Konsolidierung ausgenommen sind, kann der Regierungsrat vorschreiben, dass das anteilige Eigenkapital und der anteilige Erfolg von Beteiligungen in der konsolidierten Rechnung abzubilden sind.
 
@@ -478,13 +482,15 @@ Inhalt der konsolidierten Rechnung Die konsolidierte Rechnung umfasst a. die Bil
 
 <sup>1</sup> Anlagen des Verwaltungsvermögens, die durch Nutzung einer Wertminderung unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer linear abgeschrieben.
 
-<sup>2</sup> Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt. 17
+<sup>2</sup> Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
 ## V. Zuständigkeiten
 
 ### § 48 Regierungsrat <a id="art-48"></a>
 
-<sup>1</sup> Der Regierungsrat ist insbesondere zuständig für a. den Aufgaben- und Finanzplan mit dem Entwurf des Voranschlags, b. den Jahresbericht mit der Jahresrechnung, c. die Bewirtschaftung der Anlagen des Finanzvermögens, einschliesslich des Erwerbs und der Veräusserung von Grundstücken, d. die Zweckänderung von Verwaltungsvermögen, e. die Umwandlung von nicht mehr benötigtem Verwaltungsvermögen in Finanzvermögen; vorbehalten bleibt die Entwidmung durch Aufhebung eines Beschlusses im Kompetenzbereich des Kantonsrates, f. den Abschluss von Programmvereinbarungen mit dem Bund.
+<sup>1</sup> Der Regierungsrat ist insbesondere zuständig für a. den Aufgaben- und Finanzplan mit dem Entwurf des Voranschlags, b. den Jahresbericht mit der Jahresrechnung, 17
+
+c. die Bewirtschaftung der Anlagen des Finanzvermögens, einschliesslich des Erwerbs und der Veräusserung von Grundstücken, d. die Zweckänderung von Verwaltungsvermögen, e. die Umwandlung von nicht mehr benötigtem Verwaltungsvermögen in Finanzvermögen; vorbehalten bleibt die Entwidmung durch Aufhebung eines Beschlusses im Kompetenzbereich des Kantonsrates, f. den Abschluss von Programmvereinbarungen mit dem Bund.
 
 <sup>2</sup> Er erlässt eine Vollzugsverordnung zu diesem Gesetz.
 
