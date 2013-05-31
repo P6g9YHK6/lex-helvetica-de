@@ -3,7 +3,7 @@ canton: "LU"
 nr: "739"
 title: "Reklameverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/739"
-version_date: "2011-02-15"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "1997-06-03"
 in_force_since: "2006-03-01"
@@ -12,18 +12,18 @@ source_format: "pdf"
 
 # Nr. 739 Reklameverordnung 
 
-## vom 3. Juni 1997* (Stand 15. Februar 2011)
+## vom 3. Juni 1997* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 106 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^vom_3_juni_1997_stand_15_februar_2011-1], die Artikel 99 und 100 der Signalisationsverordnung vom 5. September 1979[^vom_3_juni_1997_stand_15_februar_2011-2] sowie § 116 des Planungs- und Baugesetzes vom 7. März 1989[^vom_3_juni_1997_stand_15_februar_2011-3],[^vom_3_juni_1997_stand_15_februar_2011-4] auf Antrag des Baudepartementes,
+gestützt auf Artikel 106 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^vom_3_juni_1997_stand_1_juni_2013-1], die Artikel 99 und 100 der Signalisationsverordnung vom 5. September 1979[^vom_3_juni_1997_stand_1_juni_2013-2] sowie § 116 des Planungs- und Baugesetzes vom 7. März 1989[^vom_3_juni_1997_stand_1_juni_2013-3],[^vom_3_juni_1997_stand_1_juni_2013-4] auf Antrag des Baudepartementes,
 
 beschliesst:
 
-[^vom_3_juni_1997_stand_15_februar_2011-1]: SR 741.01
-[^vom_3_juni_1997_stand_15_februar_2011-2]: SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^vom_3_juni_1997_stand_15_februar_2011-3]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_3_juni_1997_stand_15_februar_2011-4]: Fassung des Ingresses gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34). 
+[^vom_3_juni_1997_stand_1_juni_2013-1]: SR 741.01
+[^vom_3_juni_1997_stand_1_juni_2013-2]: SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^vom_3_juni_1997_stand_1_juni_2013-3]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_3_juni_1997_stand_1_juni_2013-4]: Fassung des Ingresses gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Die Vorschriften dieser Verordnung gelten für alle Reklamen im Freien.
 
-<sup>2</sup> Vorbehalten bleiben die Vorschriften der Signalisationsverordnung für Strassenreklamen und der Verordnung über die technischen Anforderungen an Strassenfahrzeuge vom 19. Juni 1995[^art_2-1]  für Reklamen an Fahrzeugen. 2
+<sup>2</sup> Vorbehalten bleiben die Vorschriften der Signalisationsverordnung für Strassenreklamen und der Verordnung über die technischen Anforderungen an Strassenfahrzeuge vom 19. Juni 1995[^art_2-1] für Reklamen an Fahrzeugen. 2
 
 [^art_2-1]: SR 741.41
 
@@ -117,7 +117,7 @@ b. eine massstäbliche Skizze oder Fotomontage mit Angaben über Art, Ausführun
 
 #### § 11[^art_11-1] Entscheid <a id="art-11"></a>
 
-<sup>1</sup> Die Bewilligungsbehörde entscheidet über das Reklamegesuch, sobald die Stellungnahmen der interessierten kantonalen Dienststellen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist. Vorbehalten bleiben die Vorschriften zur Koordination bei Baubewilligungsverfahren nach dem Planungs- und Baugesetz und bei Projektbewilligungsverfahren nach dem Strassengesetz vom 21. März 1995 [^art_11-2], nach dem Weggesetz vom 23. Oktober 1990[^art_11-3] und nach dem Wasserbaugesetz vom 30. Januar 1979[^art_11-4] sowie weitere Bewilligungen, insbesondere nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 (§ 29)[^art_11-5] .
+<sup>1</sup> Die Bewilligungsbehörde entscheidet über das Reklamegesuch, sobald die Stellungnahmen der interessierten kantonalen Dienststellen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist. Vorbehalten bleiben die Vorschriften zur Koordination bei Baubewilligungsverfahren nach dem Planungs- und Baugesetz und bei Projektbewilligungsverfahren nach dem Strassengesetz vom 21. März 1995[^art_11-2], nach dem Weggesetz vom 23. Oktober 1990[^art_11-3] und nach dem Wasserbaugesetz vom 30. Januar 1979[^art_11-4] sowie weitere Bewilligungen, insbesondere nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 (§ 29)[^art_11-5].
 
 <sup>2</sup> Soweit die Bewilligungsbehörde in den ausdrücklich vorgesehenen Fällen Ausnahmen von den Vorschriften dieser Verordnung oder von den bundesrechtlichen Vorschriften bewilligen will, hat sie dies in der Bewilligung, nötigenfalls mit Bedingungen und Auflagen, ausdrücklich festzuhalten.
 
@@ -150,7 +150,9 @@ b. eine massstäbliche Skizze oder Fotomontage mit Angaben über Art, Ausführun
 
 #### § 14 <a id="art-14"></a>
 
-Gegen alle in Anwendung dieser Verordnung getroffenen Entscheide kann innert 20 Tagen seit Zustellung beim Verwaltungsgericht Verwaltungsgerichtsbeschwerde eingereicht werden. 6
+Gegen alle in Anwendung dieser Verordnung getroffenen Entscheide kann innert 20 Tagen seit Zustellung beim Kantonsgericht[^art_14-1] Verwaltungsgerichtsbeschwerde eingereicht werden. 6
+
+[^art_14-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
 
 ## III. Zulässigkeit und Ausgestaltung der Reklamen
 
@@ -219,7 +221,7 @@ Reklamen an Autobahnen und Autostrassen Für Reklamen im Bereich von Autobahnen 
 
 ### § 22[^art_22-1] <a id="art-22"></a>
 
-Aufsicht Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_22-2]  übt die Aufsicht über das Reklamewesen aus.
+Aufsicht Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_22-2] übt die Aufsicht über das Reklamewesen aus.
 
 [^art_22-1]: Fassung gemäss Änderung der Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
 [^art_22-2]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt. 
@@ -234,7 +236,7 @@ Aufsicht Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_22-2]  übt die Aufsi
 
 <sup>1</sup> Wer den Bestimmungen dieser Verordnung oder einer gestützt auf diese Verordnung erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
 
-<sup>2</sup> Die Bewilligungsbehörde hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_24-1]  für die Wiederherstellung des rechtmässigen Zustands zu sorgen.
+<sup>2</sup> Die Bewilligungsbehörde hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_24-1] für die Wiederherstellung des rechtmässigen Zustands zu sorgen.
 
 [^art_24-1]: SRL Nr. 40
 
@@ -256,7 +258,7 @@ Aufsicht Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_22-2]  übt die Aufsi
 
 ### § 27 <a id="art-27"></a>
 
-Aufhebung bisherigen Rechts Die Reklameverordnung des Kantons Luzern vom 8. September 1975[^art_27-1]  wird aufgehoben.
+Aufhebung bisherigen Rechts Die Reklameverordnung des Kantons Luzern vom 8. September 1975[^art_27-1] wird aufgehoben.
 
 [^art_27-1]: G 1975 165 (SRL Nr. 739)
 
