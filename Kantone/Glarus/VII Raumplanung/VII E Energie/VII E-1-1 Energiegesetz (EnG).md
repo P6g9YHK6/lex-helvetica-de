@@ -4,7 +4,7 @@ nr: "VII E/1/1"
 title: "Energiegesetz"
 short: "EnG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.1"
-version_date: "2011-07-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2001-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Energiegesetz
 
-Vom 07.05.2000 (Stand 01.07.2011)
+Vom 07.05.2000 (Stand 01.06.2013)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -54,9 +54,11 @@ Vom 07.05.2000 (Stand 01.07.2011)
 
 ### Art. 5 Anlagen zur Energiegewinnung <a id="art-5"></a>
 
-<sup>1</sup> Die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von elektrischer Energie oder die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von Energie mit einer thermischen Leistung von mehr als 1000 kW bedarf einer Bewilligung des Regierungsrates. Er kann die Bewilligungskompetenz für Anlagen bis zu einer bestimmten elektrischen Leistung an das zuständige Departement delegieren.
+<sup>1</sup> Die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von elektrischer Energie bedarf einer Bewilligung des Regierungsrates. Er kann die Bewilligungskompetenz für Anlagen bis zu einer bestimmten elektrischen Leistung an das zuständige Departement delegieren.
 
-<sup>2</sup> Der Bewilligungspflicht sind alle Arten der Energiegewinnung unterstellt, insbesondere die Energiegewinnung aus der Tiefe, dem Boden, dem Grundwasser, den stehenden und fliessenden Gewässern, der Luft, aus Biomasse und der Sonne.
+<sup>1a</sup> Die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von Energie mit einer thermischen Leistung von mehr als 1000 kW bedarf einer Bewilligung des Regierungsrates.
+
+<sup>2</sup> Der Bewilligungspflicht sind alle Arten der Energiegewinnung unterstellt, insbesondere die Energiegewinnung aus der Tiefe, dem Boden, dem Grundwasser, den stehenden und fliessenden Gewässern, der Luft, aus Biomasse und der Sonne. Ausgenommen sind Photovoltaikanlagen bis 50 kW.
 
 <sup>3</sup> Vor der Bewilligungserteilung holt die Bewilligungsbehörde die Stellungnahme der Standortgemeinde ein; sie nimmt im öffentlichen Interesse liegende Auflagen in die Bewilligung auf. Die Bewilligung wird erteilt, wenn die Anlage den Zielsetzungen dieses Gesetzes entspricht und keine überwiegenden öffentlichen Interessen entgegenstehen.
 
@@ -543,3 +545,6 @@ SBE VII/5 161
 | 02.05.2010 | 01.07.2011 | Art. 58 Abs. 4 | geändert | SBE XI/5 380 |
 | 02.05.2010 | 01.07.2011 | Art. 58 Abs. 5 | geändert | SBE XI/5 380 |
 | 02.05.2010 | 01.07.2011 | Art. 58 Abs. 6 | geändert | SBE XI/5 380 |
+| 05.05.2013 | 01.06.2013 | Art. 5 Abs. 1 | geändert | SBE 2013 18 |
+| 05.05.2013 | 01.06.2013 | Art. 5 Abs. 1a | eingefügt | SBE 2013 18 |
+| 05.05.2013 | 01.06.2013 | Art. 5 Abs. 2 | geändert | SBE 2013 18 |
