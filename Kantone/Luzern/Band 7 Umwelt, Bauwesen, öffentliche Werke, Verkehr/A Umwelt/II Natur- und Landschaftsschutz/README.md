@@ -17,7 +17,7 @@
 | [715](715%20Verordnung%20betreffend%20den%20Pflanzenschutz.md) | Verordnung betreffend den Pflanzenschutz |  | 2004-04-01 | 2010-01-01 |
 | [716](716%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Pilatusgebiet.md) | Verordnung über den Pflanzenschutz im Pilatusgebiet |  | 2004-04-01 | 2010-01-01 |
 | [717](717%20Verordnung%20zum%20Schutz%20der%20Hecken%2C%20Feldgeh%C3%B6lze%20und%20Uferbestockungen.md) | Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen |  | 2004-04-01 | 2010-01-01 |
-| [709a](709a%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLG%29.md) | Gesetz über den Natur- und Landschaftsschutz | NLG | 2004-04-01 | 2008-01-01 ([LU 2007-22](https://srl.lu.ch/api/de/change_documents/file_dictionaries/797/pdf_file)) |
+| [709a](709a%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLG%29.md) | Gesetz über den Natur- und Landschaftsschutz | NLG | 2004-04-01 | 2013-06-01 |
 | [711b](711b%20Verordnung%20zum%20Schutze%20des%20Mauensees%20und%20seiner%20Ufer.md) | Verordnung zum Schutze des Mauensees und seiner Ufer |  | 2004-04-01 | 2010-01-01 |
 | [711c](711c%20Verordnung%20zum%20Schutz%20des%20Sempachersees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Sempachersees und seiner Ufer |  | 2004-04-01 | 2010-03-01 ([LU 2010-10](https://srl.lu.ch/api/de/change_documents/file_dictionaries/401/pdf_file)) |
 | [711d](711d%20Verordnung%20zum%20Schutz%20des%20Rotsees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Rotsees und seiner Ufer |  | 2004-04-01 | 2013-06-01 ([LU 2013-30](https://srl.lu.ch/api/de/change_documents/file_dictionaries/128/pdf_file)) |
