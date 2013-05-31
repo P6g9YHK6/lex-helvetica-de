@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [841.1](841.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%E2%80%A6%20%28Kantonales%20Jagdgesetz%2C%20kJSG%29.md) | Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Kantonales Jagdgesetz, kJSG | 1972-04-30 | 2011-01-01 |
-| [841.11](841.11%20Vollzugsverordnung%20zum%20kantonalen%20Jagdgesetz%20%28Kantonale%20Jagdverordnung%2C%20kJSV%29.md) | Vollzugsverordnung zum kantonalen Jagdgesetz | Kantonale Jagdverordnung, kJSV | 2000-10-01 | 2009-07-07 |
+| [841.11](841.11%20Vollzugsverordnung%20zum%20kantonalen%20Jagdgesetz%20%28Kantonale%20Jagdverordnung%2C%20kJSV%29.md) | Vollzugsverordnung zum kantonalen Jagdgesetz | Kantonale Jagdverordnung, kJSV | 2000-10-01 | 2013-06-01 |
 | [841.111](841.111%20Jagdbetriebsvorschriften%202013.md) | Jagdbetriebsvorschriften 2013 |  | 1964-11-02 | 2013-05-28 |
 | [841.12](841.12%20Vollzugsverordnung%20%C3%BCber%20den%20Jagdlehrgang%20und%20die%20Jagdpr%C3%BCfung%20%28Jagdpr%C3%BCfungsverordnung%29.md) | Vollzugsverordnung über den Jagdlehrgang und die Jagdprüfung | Jagdprüfungsverordnung | 2008-06-15 | 2008-06-15 |
 | [841.121](841.121%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Luzern%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise |  | 1967-01-01 | 1967-01-01 |
@@ -21,3 +21,4 @@
 | [841.11_Anhang_1](841.11_Anhang_1%20Vollzugsverordnung%E2%80%A6%20%28Anhang%201%20-%20Ordnungsbussen%20und%20Wertersatz%2C%20Kantonale%20Jagdverordnung%2C%20kJSV%29.md) | Vollzugsverordnung zum kantonalen Jagdgesetz (Anhang 1: Ordnungsbussen und Wertersatz) | Kantonale Jagdverordnung, kJSV | 2008-06-15 | 2008-06-15 |
 | [841.11_Anhang_2](841.11_Anhang_2%20Vollzugsverordnung%20zum%20kantonalen%20Jagdgesetz%20%28Anhang%202%20-%20Wertersatz%2C%20Kantonale%20Jagdverordnung%2C%20kJSV%29.md) | Vollzugsverordnung zum kantonalen Jagdgesetz (Anhang 2: Wertersatz) | Kantonale Jagdverordnung, kJSV | 2008-06-15 | 2008-06-15 |
 | [841.15_Anhang](841.15_Anhang%20Verordnung%20%C3%BCber%20die%20Wildruhegebiete%20%28Anhang%29.md) | Verordnung über die Wildruhegebiete (Anhang) |  | 2009-07-07 | 2010-06-29 |
+| [841.16_Anhang](841.16_Anhang%20Verordnung%20%C3%BCber%20die%20zeitlich%20befristeten%20Wildschutzgebiete%20%28Anhang%2C%20WSGV%29.md) | Verordnung über die zeitlich befristeten Wildschutzgebiete (Anhang) | WSGV | 2013-06-01 | 2013-06-01 |
