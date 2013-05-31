@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [225](225%20Grundbuch-Gesetz%20%28GBG%29.md) | Grundbuch-Gesetz | GBG | 2006-01-01 | 2013-06-01 |
 | [467](467%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20Akademie%20f%C3%BCr%20Erwachsenenbildung%20in%20Luzern.md) | Reglement über die Diplomierung an der Akademie für Erwachsenenbildung in Luzern |  | 1993-12-01 | 2008-01-20 |
-| [645](645%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HStG%29.md) | Gesetz über die Handänderungssteuer | HStG | 2005-01-01 | 2011-01-01 ([LU 2009-75](https://srl.lu.ch/api/de/change_documents/file_dictionaries/562/pdf_file)) |
+| [645](645%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HStG%29.md) | Gesetz über die Handänderungssteuer | HStG | 2005-01-01 | 2013-06-01 |
 | [647](647%20Gesetz%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20%28GGStG%29.md) | Gesetz über die Grundstückgewinnsteuer | GGStG | 2005-01-01 | 2011-01-01 ([LU 2009-75](https://srl.lu.ch/api/de/change_documents/file_dictionaries/562/pdf_file)) |
 | [820](820%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Luzerner%20Kantonsspitals%20%28Spitalverordnung%29.md) | Reglement über die Organisation des Luzerner Kantonsspitals | Spitalverordnung | 2006-04-01 | 2012-01-01 |
 | [822](822%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Luzerner%20Psychiatrie.md) | Reglement über die Organisation der Luzerner Psychiatrie |  | 2008-01-01 | 2013-01-01 |
