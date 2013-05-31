@@ -4,346 +4,496 @@ nr: "263"
 title: "Geschäftsordnung für das Kantonsgericht des Kantons Luzern"
 short: "GOKG"
 link: "https://srl.lu.ch/app/de/texts_of_law/263"
-version_date: "2008-08-01"
+version_date: "2013-06-01"
 type: "Anderes"
 adopted: "2013-03-26"
 in_force_since: "2008-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 263 Gesetz über die Schlichtungsbehörde für Miete und Pacht 
+# Geschäftsordnung für das Kantonsgericht des Kantons Luzern
 
-## vom 27. Juni 1994* (Stand 1. August 2008)
+(GOKG)
 
-Der Grosse Rat des Kantons Luzern,
+vom 26.03.2013 (Stand 01.06.2013)
 
-nach Einsicht in die Botschaft des Regierungsrates vom 8. Mai 1992[^vom_27_juni_1994_stand_1_august_2008-1],[^vom_27_juni_1994_stand_1_august_2008-2]
+Das Kantonsgericht des Kantons Luzern,
+
+gestützt auf § 20 des Justizgesetzes vom 10. Mai 2010[^preamble-1],
 
 beschliesst:
 
-[^vom_27_juni_1994_stand_1_august_2008-1]: GR 1992 752
-[^vom_27_juni_1994_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^preamble-1]: SRL Nr. [260](https://srl.lu.ch/data/260/de), in der Fassung vom 14. Mai 2012 (G 2012 189). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## I. Allgemeines
+## 1 Leitung und Verwaltung
 
-### § 1 <a id="art-1"></a>
+### § 1 Präsident oder Präsidentin des Kantonsgerichtes <a id="art-1"></a>
 
-Inhalt Das Gesetz regelt die Zuständigkeit der Schlichtungsbehörde bei Streitigkeiten aus Miete und nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen sowie das zugehörige Verfahren, insbesondere a. die Organisation der Schlichtungsbehörde, b. die Beratung durch die Schlichtungsbehörde, c. das Einigungsverfahren vor der Schlichtungsbehörde, d. das Verfahren vor der Schlichtungsbehörde als Entscheidsinstanz, e. das Verfahren vor der Schlichtungsbehörde als Schiedsgericht.
+<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsgerichtes steht dem Gesamtgericht, der Geschäftsleitung und der Präsidentenkonferenz vor.
 
-### § 2 <a id="art-2"></a>
+<sup>2</sup> Er oder sie ist zuständig für
 
-2
+- a. die Vertretung der Gerichte und der dem Kantonsgericht unterstehenden Dienststellen nach aussen, insbesondere gegenüber dem Kantonsrat und dem Regierungsrat,
+- b. die Besorgung der von der Geschäftsleitung zugewiesenen Geschäfte,
+- c. den Erlass von Kosten (§ 97 Abs. 2a Justizgesetz [JusG], § 205 Abs. 2 Gesetz über die Verwaltungsrechtspflege[^art_1-1] [VRG]),
+- d. die Gewährung von Akteneinsicht ausserhalb hängiger Verfahren,
+- e. die Vereidigungen, soweit von der Rechtsordnung vorgesehen.
 
-b. die §§ 44–56 über die Parteien, c. die §§ 74–78 über Zustellungen und Vorladungen, d. die §§ 79–83 über die Fristen, e. die §§ 90 und 91 Absatz 1 über die Wiederherstellung.
+<sup>3</sup> Er oder sie kann für die vom Gesamtgericht, von der Geschäftsleitung oder der Präsidentenkonferenz zu behandelnden Geschäfte Berichterstattende ernennen. Er oder sie bestimmt unter Vorbehalt von § 7 Absatz 2, ob ein solches Geschäft auf schriftlichem Weg erledigt wird.
 
-## II. Organisation der Schlichtungsbehörde
+[^art_1-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### im Zu-
+### § 2 Vizepräsident oder Vizepräsidentin des Kantonsgerichtes <a id="art-2"></a>
 
-#### § 3 <a id="art-3"></a>
+<sup>1</sup> Der Vizepräsident oder die Vizepräsidentin vertritt und unterstützt den Präsidenten oder die Präsidentin des Kantonsgerichtes.
 
-Sitz und Aufgaben
+<sup>2</sup> Er oder sie besorgt die vom Präsidenten oder von der Präsidentin des Kantonsgerichtes oder von der Geschäftsleitung zugewiesenen Geschäfte.
 
-<sup>1</sup> Im Kanton Luzern besteht eine Schlichtungsbehörde mit Sitz in Luzern.
+<sup>3</sup> Er oder sie wird im eigenen Verhinderungsfall durch das der erweiterten Geschäftsleitung angehörende Mitglied des Gesamtgerichtes (§§ 3 Abs. 2, 6 Abs. 4) vertreten.
 
-<sup>2</sup> Sie erfüllt alle Aufgaben, die ihr das schweizerische Obligationenrecht (OR)[^art_3-1] sammenhang mit der Ordnung der Miete und der nichtlandwirtschaftlichen Pacht von Wohn- und Geschäftsräumen überträgt.
+### § 3 Geschäftsleitung: Zusammensetzung <a id="art-3"></a>
 
-<sup>3</sup> Sie ist Hinterlegungsstelle gemäss Artikel 259g Absatz 1 OR und genehmigt die Formulare zur Mitteilung von Kündigungen und Mietzinserhöhungen (Art. 266l Abs. 2 und 269d Abs. 1 OR).
+<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsgerichtes bildet mit dem Vizepräsidenten oder der Vizepräsidentin die Geschäftsleitung. Der Generalsekretär oder die Generalsekretärin wirkt beratend mit und verfügt über das Antragsrecht.
 
-[^art_3-1]: SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>2</sup> Bei Stimmengleichheit wird die Geschäftsleitung um ein weiteres Mitglied des Gesamtgerichtes erweitert (§ 6 Abs. 4).
 
-#### § 4 <a id="art-4"></a>
+<sup>3</sup> Die Mitglieder der Geschäftsleitung gehören nicht derselben Abteilung an und präsidieren keine Abteilung.
 
-Zusammensetzung
+### § 4 Geschäftsleitung: Zuständigkeit <a id="art-4"></a>
 
-<sup>1</sup> Soweit das Gesetz nichts anderes bestimmt, amtet die Schlichtungsbehörde in Dreierbesetzung, bestehend aus dem Präsidenten oder einem Vizepräsidenten und je einem Mitglied als Interessenvertreter der Vermieter und der Mieter.
+<sup>1</sup> Die Geschäftsleitung erfüllt alle Führungsaufgaben und besorgt die Geschäfte der Gerichtsverwaltung und der Aufsicht, die keinem anderen Organ zugewiesen sind. Bestimmte Geschäfte kann sie allgemein oder fallweise dem Präsidenten oder der Präsidentin des Kantonsgerichtes, dem Vizepräsidenten oder der Vizepräsidentin, dem Generalsekretär oder der Generalsekretärin beziehungsweise deren Stellvertretung zur Erledigung übertragen.
 
-<sup>2</sup> Der Präsident und bei seiner Verhinderung ein Vizepräsident bezeichnet im Einzelfall die Mitglieder der Schlichtungsbehörde.
+<sup>2</sup> Sie ist insbesondere zuständig für
 
-#### § 5[^art_5-1] <a id="art-5"></a>
+- a. die Berichterstattung gegenüber dem Kantonsrat,
+- b. die Wahl der Gerichtsschreiberinnen und -schreiber,
+- c. die Zuteilung der Gerichtsschreiberinnen und -schreiber zu den Abteilungen und die Festsetzung ihrer Arbeitspensen,
+- d. die Erteilung von Urlaub an die Gerichtsschreiberinnen und -schreiber sowie deren Beförderung,
+- e. den Leistungsauftrag und die Überwachung seiner Erfüllung,
+- f. den Ausgleich der Geschäftslast zwischen den Abteilungen (§ 13 Abs. 4),
+- g. die Wahl des oder der Informationsbeauftragten (§ 11),
+- h. die Genehmigung der Wahl der Leitungen der ORIG und des FRG sowie des oder der OIB (§ 10 Abs. 1b, c und d),
+- i. die Vernehmlassungen zu Gesetzgebungsvorlagen und anderen Projekten,
+- j. die Genehmigung von Projektanträgen und die Koordination des Projektportfolios,
+- k. das Globalbudget und die Finanzplanung,
+- l. die Zuweisung der finanziellen Mittel an die unterstellten Gruppen und Dienststellen,
+- m. die Führung der unterstellten Gruppen, insbesondere die Genehmigung ihrer Geschäftsordnungen, Reglemente und Beschlüsse, soweit es die Rechtsordnung vorsieht,
+- n. die Dienst- und Fachaufsicht über die unterstellten Gerichte und Schlichtungsbehörden,
+- o. die Wahl
+  - 1. der Präsidentinnen und Präsidenten sowie der Leiterinnen und Leiter der unterstellten Gruppen,
+  - 2. der Grundbuchverwalterinnen und -verwalter sowie der Konkursbeamtinnen und -beamten, einschliesslich ihrer Stellvertretungen,
+  - 3. der Mitglieder der Aufsichtsbehörden und Prüfungskommissionen, einschliesslich ihrer Präsidien,
+  - 4. von ausserordentlichen Staatsanwältinnen und -anwälten, von ausserordentlichen Jugendanwältinnen und -anwälten sowie von ausserordentlichen Mitgliedern der dem Kantonsgericht unterstehenden Gerichte und Behörden,
+- p. die Festsetzung der Besoldung
+  - 1. der erstinstanzlichen Richterinnen und Richter,
+  - 2. der Friedensrichterinnen und -richter,
+  - 3. der Präsidentinnen und Präsidenten der Schlichtungsbehörden Miete und Pacht sowie ihrer Mitglieder, soweit diese nicht im Stundenlohn entschädigt werden,
+  - 4. des Leiters und der Leiterin Grundbuch, der Grundbuchverwalterinnen und ‑verwalter sowie ihrer Stellvertretungen,
+  - 5. der Konkursbeamtinnen und -beamten,
+- q. die anderen personalrechtlichen Entscheide über die dem Kantonsgericht unterstellten Gerichte und Behörden, soweit sie nicht delegiert wurden oder keine andere rechtliche Zuständigkeit besteht,
+- r. die Entscheide über die Zulassung zu den Fähigkeitsprüfungen im Justizwesen und über deren Erlass, soweit es die Rechtsordnung vorsieht,
+- s. die Gewährung von Rechtsschutz nach § 12 des Behördengesetzes vom 17. November 1970[^art_4-1].
 
-Wahl Der Regierungsrat wählt den Präsidenten, einen oder mehrere Vizepräsidenten sowie auf Vorschlag von Verbänden und andern Organisationen, die hauptsächlich die Interessen der Vermieter oder der Mieter wahrnehmen, je sechs bis zehn Mitglieder der Schlichtungsbehörde.
+<sup>3</sup> Im Fall von Absatz 2b entscheidet die Geschäftsleitung unter Einbezug der beteiligten Abteilungen und in den Fällen von Absatz 2c–f nach Anhörung der Abteilungspräsidien. Diese wirken im Fall von Absatz 2i mit, soweit ihr Geschäftskreis betroffen ist.
 
-[^art_5-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 81).
+<sup>4</sup> Für die Ausübung der Fachaufsicht (Abs. 2n) zieht die Geschäftsleitung den Präsidenten oder die Präsidentin und bei Bedarf weitere Mitglieder der sachzuständigen Abteilung bei.
 
-### 3
+[^art_4-1]: SRL Nr. [50](https://srl.lu.ch/data/50/de)
 
-#### § 6 <a id="art-6"></a>
+### § 5 Präsidentenkonferenz <a id="art-5"></a>
 
-#### § 7 <a id="art-7"></a>
+<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsgerichtes bildet zusammen mit den Abteilungs- und Kammerpräsidien die Präsidentenkonferenz. Der Generalsekretär oder die Generalsekretärin wird bei Bedarf zur Beratung beigezogen.
 
-Geschäftsordnung Der Regierungsrat erlässt eine Geschäftsordnung für die Schlichtungsbehörde.
+<sup>2</sup> Die Präsidentenkonferenz ist zuständig für
 
-## III. Verfahren vor der Schlichtungsbehörde
+- a. die Koordination der Rechtsprechung unter den Abteilungen,
+- b. die Zuteilung von Streitsachen, sofern darüber Uneinigkeit besteht oder wenn sie in den Geschäftskreis mehrerer Abteilungen fallen,
+- c. die Definition von Qualitätsanforderungen in der Rechtsprechung,
+- d. den Erlass von Richtlinien für die Gestaltung, Redaktion, Anonymisierung und Publikation der Urteile und Entscheide,
+- e. den Erlass von Richtlinien für die juristische Weiterbildung.
 
-### 1. Beratung
+<sup>3</sup> Im Fall von Absatz 2b entscheiden die Präsidentinnen und Präsidenten der betroffenen Abteilungen nach Massgabe der Rechtsfrage, auf der das Schwergewicht der Entscheidung liegt. Bei Stimmenparität entscheidet der Präsident oder die Präsidentin des Kantonsgerichtes.
 
-#### § 8 <a id="art-8"></a>
+<sup>4</sup> Mindestens zwei Präsidentinnen oder Präsidenten einer Abteilung oder einer Kammer können die Einberufung der Präsidentenkonferenz bewirken.
 
-<sup>1</sup> Der Präsident, die Vizepräsidenten oder die Mitarbeiter der Schlichtungsbehörde beraten die Parteien in Miet- und Pachtfragen.
+### § 6 Gesamtgericht: Zuständigkeit <a id="art-6"></a>
 
-<sup>2</sup> Die Beratung kann auch an den andern Amtshauptorten durchgeführt werden. Orte und Zeiten der Beratung werden öffentlich bekanntgemacht.
+<sup>1</sup> Das Gesamtgericht ist von Gesetzes wegen zuständig für
 
-### 2. Einigungsverfahren
+- a. den Erlass der Geschäftsordnung des Kantonsgerichtes und der weiteren rechtsetzenden Verordnungen,
+- b. die Wahl des Generalsekretärs oder der Generalsekretärin und seiner oder ihrer Stellvertretung,
+- c. die Wahlvorschläge zuhanden des Kantonsrates für das Präsidium des Kantonsgerichtes und für die Ersatzrichterinnen und -richter,
+- d. die Konstituierung des Kantonsgerichtes.
 
-#### § 9 <a id="art-9"></a>
+<sup>2</sup> Ferner ist das Gesamtgericht zuständig für:
 
-Einigungsversuch
+- a. die Änderung des Beschäftigungsgrades gemäss § 14 Absatz 4 JusG,
+- b. die Bewilligung von Nebenbeschäftigungen von Kantonsrichterinnen und -richtern,
+- c. den Erlass von Richtlinien über die Bestellung der Spruchkörper und die Einsetzung der Instruktionsrichterinnen und -richter,
 
-<sup>1</sup> Wird eine Kündigung angefochten, die Erstreckung von Miet- oder Pachtverhältnissen beantragt oder die Herausgabe hinterlegter Mietzinse verlangt, führt die Schlichtungsbehörde den Einigungsversuch durch.[^art_9-1]
+<sup>3</sup> Die Konstituierung des Gesamtgerichtes findet in der Regel nach der Gesamterneuerungswahl des Kantonsgerichtes und nach Ergänzungswahlen für den Rest der Amtsdauer statt.
 
-<sup>2</sup> In allen andern Fällen versucht der Präsident oder ein Vizepräsident eine Einigung. Kommt keine Einigung zustande, führt die Schlichtungsbehörde in Dreierbesetzung einen Einigungsversuch durch, soweit die Parteien nicht darauf verzichten.
+<sup>4</sup> Im Rahmen der Konstituierung bestellt das Gesamtgericht die einzelnen Abteilungen (§ 13) und wählt deren Präsidien aus dem Kreis der vollamtlichen Richterinnen und Richter. Es wählt den Richter oder die Richterin für die erweiterte Geschäftsleitung und seine beziehungsweise ihre Stellvertretung (§ 3 Abs. 2).
 
-[^art_9-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 81).
+### § 7 Gesamtgericht: Einberufung und Beschlussfassung <a id="art-7"></a>
 
-#### § 10 <a id="art-10"></a>
+<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsgerichtes unterbreitet dem Gesamtgericht die Geschäfte aus dessen Zuständigkeitsbereich. Er oder sie erlässt die Einladungen mindestens fünf Arbeitstage vor der Sitzung schriftlich unter Angabe der Traktanden.
 
-Gesuch
+<sup>2</sup> Beschlüsse auf schriftlichem Wege sind möglich, sofern nicht ein Mitglied des Gesamtgerichtes binnen bestimmter Frist ausdrücklich eine Sitzung verlangt.
 
-<sup>1</sup> Das Gesuch um ein Einigungsverfahren ist schriftlich bei der Schlichtungsbehörde einzureichen. In besondern Fällen kann das Gesuch mündlich gestellt werden.
+<sup>3</sup> Im Rahmen der Zuständigkeit des Gesamtgerichtes können die Unterbreitung eines Geschäftes an dieses erwirken:
 
-<sup>2</sup> Das Gesuch hat ein Rechtsbegehren zu enthalten.
+- a. zwei Abteilungspräsidentinnen oder -präsidenten,
+- b. die Mehrheit der Richterinnen und Richter einer Abteilung,
+- c. mindestens fünf Mitglieder des Gesamtgerichtes.
 
-#### § 11 <a id="art-11"></a>
+<sup>4</sup> Die Beschlussfassung erfordert die Anwesenheit von mindestens 16 Mitgliedern des Gesamtgerichtes. Auf Antrag von mindestens drei Mitgliedern erfolgt die Abstimmung oder Wahl geheim.
 
-4
+<sup>5</sup> Ein Beschluss kommt mit der Mehrheit der Stimmen zustande. Stimmenthaltungen sowie leere und ungültige Stimmen fallen ausser Betracht. Bei Stimmengleichheit wird die Abstimmung einmal wiederholt. Bei erneutem Gleichstand gibt die Stimme des Präsidenten oder der Präsidentin des Kantonsgerichtes den Ausschlag.
 
-<sup>2</sup> Die Schlichtungsbehörde kann die Parteien auffordern, innert Frist ergänzende Unterlagen einzureichen.
+<sup>6</sup> Bei Wahlen entscheidet das absolute, ab dem dritten Wahlgang das relative Mehr. Stimmenthaltungen sowie leere und ungültige Stimmen fallen ausser Betracht. Bei Stimmengleichheit entscheidet das Los.
 
-<sup>3</sup> Kommt eine Partei dieser Aufforderung nicht nach, kann sie gemäss § 30 als kostenpflichtig erklärt werden.[^art_11-1]
+### § 8 Abteilungspräsident oder -präsidentin <a id="art-8"></a>
 
-[^art_11-1]: Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 81).
+<sup>1</sup> Die Abteilungspräsidentinnen und -präsidenten führen ihre Abteilungen in personeller und organisatorischer Hinsicht.
 
-#### Rechtshängigkeit
+<sup>2</sup> Sie sind insbesondere zuständig für
 
-##### § 12 <a id="art-12"></a>
+- a. die Massnahmen zur effizienten Geschäftserledigung,
+- b. das Controlling innerhalb der Abteilung,
+- c. die Auswahl der Urteile und Entscheide für die Publikation.
 
-<sup>1</sup> Die Streitigkeit wird mit der Einreichung des Gesuchs rechtshängig.
+<sup>3</sup> Wo eine Abteilung in Kammern unterteilt ist, führt der Abteilungspräsident oder die Abteilungspräsidentin eine Kammer und behält die Gesamtverantwortung für die Abteilung. Die Abteilung wählt einen Präsidenten oder eine Präsidentin für die Führung der anderen Kammer. Dieser oder diese übernimmt die vom Abteilungspräsidium übertragenen Aufgaben.
 
-<sup>2</sup> Das Gesuch gilt als eingereicht, wenn es der Schlichtungsbehörde oder der schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben ist.
+<sup>4</sup> Die Präsidentinnen und Präsidenten werden vom amtsältesten Mitglied ihrer Abteilung oder Kammer vertreten. Ist eine Abteilung in Kammern unterteilt, wird der Abteilungspräsident oder die Abteilungspräsidentin in dieser Funktion durch das Präsidium der anderen Kammer vertreten.
 
-#### Aufschiebende Wirkung
+### § 9 Generalsekretär oder Generalsekretärin <a id="art-9"></a>
 
-##### § 13 <a id="art-13"></a>
+<sup>1</sup> Der Generalsekretär oder die Generalsekretärin bereitet die dem Präsidium des Kantonsgerichtes, der Geschäftsleitung und dem Gesamtgericht obliegenden Geschäfte vor und setzt deren Beschlüsse und Weisungen um.
 
-Die Kündigungsanfechtung und das Begehren um Erstreckung des Miet- oder Pachtverhältnisses haben aufschiebende Wirkung.
+<sup>2</sup> Er oder sie führt die zentralen Dienste und sorgt für deren effizienten Einsatz. Dies geschieht mit Rücksicht auf die Bedürfnisse der Abteilungen und in Absprache mit ihren Präsidien.
 
-#### Vorprüfung
+<sup>3</sup> Im Einzelnen ist der Generalsekretär oder die Generalsekretärin zuständig für
 
-##### § 14 <a id="art-14"></a>
+- a. sämtliche Personalentscheide im Bereich der zentralen Dienste unter Vorbehalt von § 4 Absatz 2h,
+- b. die Vertretung des Kantonsgerichtes im eigenen Zuständigkeitsbereich oder gemäss Ermächtigung durch das Präsidium des Kantonsgerichtes,
+- c. die Verfügung über die finanziellen Mittel im eigenen Zuständigkeitsbereich,
+- d. die Veröffentlichung von Erlassen, Entscheidungen und Weisungen,
+- e. das betriebliche Berichtswesen (Reporting),
+- f. das Controlling, soweit es nicht der Geschäftsleitung und den Abteilungspräsidien obliegt,
+- g. den Erlass von Weisungen für die zentralen Dienste,
+- h. den Internetauftritt der Gerichte,
+- i. den Entscheid über Gesuche um Rechtspraktika am Kantonsgericht,
+- j. die Bewilligung der Prozessführung nach § 96 Absatz 2 JusG und § 205a VRG,
+- k. die Koordination der unterstellten Gruppen in administrativen Belangen.
 
-Erachtet sich die Schlichtungsbehörde als unzuständig, fällt sie einen Erledigungsentscheid in sinngemässer Anwendung des § 103 ZPO.
+<sup>4</sup> Der Generalsekretär oder die Generalsekretärin untersteht der Geschäftsleitung. Er oder sie wird durch eine Stellvertretung unterstützt und kann an diese bestimmte Aufgaben und Befugnisse übertragen.
 
-#### Vorladung zur Verhandlung
+### § 10 Zentrale Dienste <a id="art-10"></a>
 
-##### § 15 <a id="art-15"></a>
+<sup>1</sup> Zu den zentralen Diensten gehören
 
-Die Schlichtungsbehörde lädt die Parteien zur Verhandlung vor. Sie teilt der Gegenpartei spätestens mit der Vorladung die Rechtsbegehren des Gesuchstellers mit.
+- a. das Personalwesen,
+- b. die Organisation und Informatik Gerichte (ORIG),
+- c. der oder die Organisations- und Informatikbeauftragte (OIB),
+- d. das Finanz- und Rechnungswesen Gerichte (FRG),
+- e. die Kanzlei,
+- f. der Weibeldienst,
+- g. die Bibliothek,
+- h. das Archiv,
+- i. der Bereich Gebäude, Mobiliar und Material,
+- j. die Sicherheit.
 
-#### 5
+<sup>2</sup> Die ORIG gewährleistet für das Kantonsgericht und die ihm unterstellten Gerichte und Dienststellen eine funktionierende Informatikinfrastruktur und die Unterstützung der Anwenderinnen und Anwender. Sie führt Informatik- und Organisationsprojekte nach den Vorgaben der Geschäftsleitung.
 
-##### § 16[^art_16-1] <a id="art-16"></a>
+<sup>3</sup> Das FRG besorgt das Rechnungswesen des Kantonsgerichtes und die zentrale Administration im Finanzbereich für die ihm unterstellten Gerichte und Dienststellen.
 
-[^art_16-1]: Fassung gemäss Änderung vom 16. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 271).
+<sup>4</sup> ORIG und FRG können für die unterstellten Gerichte und Dienststellen fachtechnische Weisungen erlassen.
 
-#### Persönliches Erscheinen
+### § 11 Informationsbeauftragter oder -beauftragte <a id="art-11"></a>
 
-##### § 16a[^art_16a-1] <a id="art-16a"></a>
+<sup>1</sup> Der oder die Informationsbeauftragte (InfoB)
 
-<sup>1</sup> Die Parteien haben persönlich vor der Schlichtungsbehörde zu erscheinen.
+- a. berät das Kantonsgericht und die ihm unterstellten Gerichte und Dienststellen in allen Informations- und Medienfragen,
+- b. ist Kontaktperson zu den Medien für das gesamte Gerichtswesen,
+- c. besorgt die Information nach aussen und innerhalb des Gerichtswesens,
+- d. berät den Generalsekretär oder die Generalsekretärin bezüglich des Internetauftritts des Kantonsgerichtes und der unterstellten Gerichte und Dienststellen.
 
-<sup>2</sup> Lässt sich eine Partei vertreten, kann sie bei Vorliegen besonderer Gründe von der persönlichen Erscheinungspflicht entbunden werden.
+<sup>2</sup> Er oder sie untersteht dem Präsidium des Kantonsgerichtes.
 
-[^art_16a-1]: Eingefügt durch Änderung vom 16. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 271).
+<sup>3</sup> In den öffentlichkeitswirksamen Angelegenheiten versorgen die Beteiligten den Informationsbeauftragten oder die Informationsbeauftragte mit den erforderlichen Angaben.
 
-#### Ausbleiben der Parteien
+## 2 Rechtspflege
 
-##### § 17 <a id="art-17"></a>
+### § 12 Abteilungen und Kammern <a id="art-12"></a>
 
-<sup>1</sup> Erscheint der Gesuchsteller ohne genügende Entschuldigung nicht, wird das Verfahren durch Erledigungsentscheid beendet. Erscheint die Gegenpartei ohne genügende Entschuldigung nicht, gilt der Einigungsversuch als gescheitert.
+<sup>1</sup> Das Kantonsgericht gliedert sich für die Rechtsprechung in vier Abteilungen.
 
-<sup>2</sup> Die nichterschienene Partei wird gemäss § 30 kostenpflichtig.
+<sup>2</sup> Die Abteilung kann die weitere Unterteilung in Kammern beschliessen.
 
-#### Verhandlung
+### § 13 Konstituierung und Geschäftslastenausgleich <a id="art-13"></a>
 
-##### § 18 <a id="art-18"></a>
+<sup>1</sup> Die Richterinnen und Richter werden einer Abteilung zugeteilt. In besonderen Fällen können Richterinnen oder Richter einer anderen Abteilung für die Beurteilung beigezogen werden.
 
-Die Verhandlung ist nicht öffentlich.
+<sup>2</sup> Als besondere Fälle gelten namentlich Ausstand, Vakanzen und rechtsgebietsübergreifende Streitsachen.
 
-#### Verhandlungsprotokoll und Weisungsschein
+<sup>3</sup> Den Abteilungen werden die Fälle gemäss den §§ 14 ff. nach Rechtsgebieten zugeteilt. Über die Zuweisung von Rechtsgebieten zu allfälligen Kammern entscheidet die Abteilung.
 
-##### § 19 <a id="art-19"></a>
+<sup>4</sup> Bei ausserordentlicher Belastung einer Abteilung können im Rahmen des Geschäftslastenausgleichs einzelne Fälle oder ganze Rechtsgebiete auf eine andere Abteilung übertragen werden. Die Übertragung ganzer Rechtsgebiete wird in der Regel für die Dauer eines Jahres beschlossen und im Kantonsblatt publiziert.
 
-<sup>1</sup> Die Schlichtungsbehörde führt über den Einigungsversuch ein Protokoll in sinngemässer Anwendung des § 193 ZPO.
+### § 14 Erste Abteilung <a id="art-14"></a>
 
-<sup>2</sup> Wird zwischen den Parteien eine Einigung erzielt, ist sie in ihrem vollen Wortlaut in das Protokoll aufzunehmen und von den Parteien sowie vom verfahrensleitenden Präsidenten oder Vizepräsidenten zu unterzeichnen. Die Parteien erhalten einen Auszug aus dem Protokoll.
+<sup>1</sup> Die erste Abteilung erledigt
 
-<sup>3</sup> Kommt keine Einigung zustande, ist dies im Protokoll zu vermerken. Der verfahrensleitende Präsident oder Vizepräsident stellt den Weisungsschein aus, soweit die Schlichtungsbehörde nicht einen Entscheid zu fällen hat.
+- a. Rechtsmittelverfahren im Zivilrecht, mit Ausnahme des Familienrechts,
+- b. Verfahren als einzige kantonale Instanz im Zivilrecht, mit Ausnahme des Familienrechts,
+- c. Entscheide als Beschwerdeinstanz nach den Artikeln 956a und 956b ZGB[^art_14-1],
+- d. Verfahren als oberes Gericht in Schiedsgerichtssachen (Art. 356 Abs. 1 ZPO[^art_14-2]),
+- e. Beschwerdeverfahren im Strafrecht,
+- f. Revisionen im Strafrecht gegen Entscheide der zweiten Abteilung,
+- g. Rechtsmittelverfahren im Schuldbetreibungs- und Konkursrecht,
+- h. die Aufgaben der Aufsichtsbehörden im Schuldbetreibungs- und Konkursrecht sowie im Grundbuchrecht, vorbehältlich § 4 Absatz 2m,
+- i. Verwaltungsgerichtsbeschwerden im Zivilrecht, mit Ausnahme des Familienrechts,
+- j. Verwaltungsgerichtsbeschwerden gegen Entscheide der Aufsichtsbehörden über die Anwälte sowie über die Notare,
+- k. Verwaltungsgerichtsbeschwerden gegen Entscheide betreffend Fähigkeitsprüfungen im Justizwesen,
+- l. Verwaltungsgerichtsbeschwerden gegen Entscheide betreffend Opferhilfeleistungen,
+- m. Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich.
 
-<sup>4</sup> Ausführungen der Parteien, die nicht zu protokollieren sind, dürfen im nachfolgenden Prozess nicht berücksichtigt werden.
+[^art_14-1]: SR [210](https://db.clex.ch/link/Bund/210/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_14-2]: SR [272](https://db.clex.ch/link/Bund/272/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-##### § 20 <a id="art-20"></a>
+### § 15 Zweite Abteilung <a id="art-15"></a>
 
-6
+<sup>1</sup> Die zweite Abteilung erledigt:
 
-### 3. Entscheidsverfahren
+- a. Rechtsmittelverfahren im Familienrecht,
+- b. Verfahren als einzige Instanz im Familienrecht,
+- c. Berufungsverfahren im Strafrecht,
+- d. die übrigen Revisionen im Strafrecht,
+- e. selbständige nachträgliche Entscheide (Art. 363 ff. StPO[^art_15-1]),
+- f. Verwaltungsgerichtsbeschwerden betreffend Strafvollzug,
+- g. die Aufgaben der Fachaufsicht über die Staatsanwaltschaft,
+- h. Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich,
+- i. Entscheide, die nicht einer anderen Abteilung zugewiesen sind.
 
-#### § 21 <a id="art-21"></a>
+[^art_15-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-Einleitung Soweit die Schlichtungsbehörde Entscheide zu fällen hat, leitet sie unmittelbar nach dem gescheiterten Einigungsversuch das entsprechende Verfahren ein.
+### § 16 Dritte Abteilung <a id="art-16"></a>
 
-#### § 22 <a id="art-22"></a>
+<sup>1</sup> Die dritte Abteilung erledigt Verwaltungsgerichtsbeschwerden und verwaltungsrechtliche Klagen betreffend
 
-Verhandlung
+- a. Streitsachen des eidgenössischen und des kantonalen Sozialversicherungsrechts,
+- b. Streitsachen aus der Verbilligung der Krankenkassenprämien,
+- c. Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich.
 
-<sup>1</sup> Soweit notwendig, lädt die Schlichtungsbehörde die Parteien zu einer weiteren Verhandlung vor.
+<sup>2</sup> Der Präsident oder die Präsidentin der dritten Abteilung präsidiert das Schiedsgericht gemäss Artikel 27bis IVG[^art_16-1], Artikel 89 KVG[^art_16-2] und Artikel 57 UVG[^art_16-3]. Im Verhinderungsfall überträgt er oder sie diese Aufgabe an einen anderen Richter oder eine andere Richterin.
 
-<sup>2</sup> Für das Erscheinen und die Vertretung der Parteien gelten die §§ 16 und 16a.[^art_22-1]
+[^art_16-1]: SR [831.20](https://db.clex.ch/link/Bund/831.20/de)
+[^art_16-2]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
+[^art_16-3]: SR [832.20](https://db.clex.ch/link/Bund/832.20/de)
 
-<sup>3</sup> Die Verhandlung ist nicht öffentlich.
+### § 17 Vierte Abteilung <a id="art-17"></a>
 
-[^art_22-1]: Fassung gemäss Änderung vom 16. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 271).
+<sup>1</sup> Die vierte Abteilung erledigt Verwaltungsgerichtsbeschwerden und verwaltungsrechtliche Klagen, die nicht den anderen Abteilungen zugewiesen sind.
 
-#### § 23 <a id="art-23"></a>
+### § 18 Erlassprüfung <a id="art-18"></a>
 
-Ausbleiben der Parteien
+<sup>1</sup> Die Prüfung von Erlassen nach § 188 VRG erfolgt durch die dritte und die vierte Abteilung. Den Vorsitz führt der Präsident oder die Präsidentin derjenigen Abteilung, in deren Geschäftskreis die Materie des zu prüfenden Erlasses fällt.
 
-<sup>1</sup> Erscheint der Gesuchsteller ohne genügende Entschuldigung nicht, wird das Verfahren durch Erledigungsentscheid beendet.
+<sup>2</sup> Beide Abteilungen bestimmen im Anschluss an die Konstituierung aus ihren Reihen zwei weitere Richterinnen oder Richter, die bei der Erlassprüfung eingesetzt werden.
 
-<sup>2</sup> Erscheint die Gegenpartei ohne genügende Entschuldigung nicht, wird gemäss § 25 entschieden.
+<sup>3</sup> Im Regelfall wirken bei der Erlassprüfung fünf Richterinnen und Richter mit. Drei davon gehören der Abteilung an, in deren Geschäftskreis die Materie des zu prüfenden Erlasses fällt.
 
-#### § 23a[^art_23a-1] <a id="art-23a"></a>
+<sup>4</sup> Offensichtlich unbegründete oder unzulässige Prüfungsanträge können in Dreierbesetzung erledigt werden, wovon zwei der Abteilung angehören, in deren Geschäftskreis die Materie des zu prüfenden Erlasses fällt. Auf Antrag eines mitwirkenden Richters oder einer mitwirkenden Richterin wird in Fünferbesetzung geurteilt.
 
-Unentgeltlicher Rechtsbeistand
+### § 19 Abteilung und Einzelrichter <a id="art-19"></a>
 
-<sup>1</sup> Eine Partei kann beim Präsidenten oder bei einem Vizepräsidenten die Bestellung eines unentgeltlichen Rechtsbeistands im Sinn des § 135 ZPO verlangen, wenn a. ihr die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die Verfahrenskosten aufzubringen, b. das Verfahren nicht aussichtslos erscheint, c. ein Rechtsbeistand trotz Offizialtätigkeit der Schlichtungsbehörde zur gehörigen Führung des Verfahrens benötigt wird.
+<sup>1</sup> Entscheide werden in einer Abteilung gefällt, soweit übergeordnetes Recht nicht den Einzelrichter oder die Einzelrichterin vorsieht.
 
-<sup>2</sup> Zuständigkeit und Verfahren richten sich sinngemäss nach den §§ 132 ff. ZPO.
+<sup>2</sup> Jedes Mitglied des Gesamtgerichtes kann als Einzelrichter oder -richterin amten.
 
-[^art_23a-1]: Eingefügt durch Änderung vom 16. Juni 2003, in Kraft seit dem 1. Oktober 2003 (G 2003 271).
+<sup>3</sup> In besonderen Fällen kann der Einzelrichter oder die Einzelrichterin die Streitsache der Abteilung zur Behandlung unterbreiten. Er oder sie entscheidet, ob ein besonderer Fall vorliegt.
 
-#### 7
+<sup>4</sup> Als besondere Fälle gelten namentlich
 
-##### § 24 <a id="art-24"></a>
+- a. die Beurteilung von grundlegenden Rechtsfragen,
+- b. die Beurteilung von Fällen mit grosser Tragweite,
+- c. Praxisänderungen.
 
-##### § 25 <a id="art-25"></a>
+### § 20 Besetzung von Abteilung und Kammer <a id="art-20"></a>
 
-Entscheid
+<sup>1</sup> Die Abteilung oder die Kammer entscheidet in Dreierbesetzung.
 
-<sup>1</sup> Die Schlichtungsbehörde entscheidet aufgrund der Akten, der Vorbringen der Parteien und allfälliger eigener Abklärungen.
+<sup>2</sup> In den besonderen Fällen gemäss § 19 Absatz 4 wird die Abteilung oder die Kammer auf fünf Mitglieder ergänzt:
 
-<sup>2</sup> Das Verhalten der Parteien im Verfahren, namentlich die Verweigerung der Mitwirkung bei der Sachverhaltsermittlung, kann mitberücksichtigt werden.
+- a. auf Anordnung des Abteilungspräsidenten oder der Abteilungspräsidentin beziehungsweise des Kammerpräsidenten oder der Kammerpräsidentin,
+- b. auf Verlangen eines mitwirkenden Richters oder einer mitwirkenden Richterin.
 
-<sup>3</sup> Der Entscheid ist kurz zu begründen.
+<sup>3</sup> Ob ein besonderer Fall vorliegt, entscheidet im Streitfall die Abteilung oder die Kammer in Dreierbesetzung.
 
-##### § 26 <a id="art-26"></a>
+### § 21 Arten der Verfahrensleitung und Befugnisse <a id="art-21"></a>
 
-Eröffnung
+<sup>1</sup> Die Abteilungen entscheiden sich zu Beginn der Amtsperiode für die umfassende oder die geteilte Verfahrensleitung.
 
-<sup>1</sup> Der Entscheid wird den Parteien in der Regel mündlich eröffnet.
+<sup>2</sup> Die umfassende Verfahrensleitung obliegt ausschliesslich dem Instruktionsrichter oder der Instruktionsrichterin, und zwar ab der Einsetzung (§ 25 Abs. 2) in allen Verfahrensphasen.
 
-<sup>2</sup> Der Entscheid ist schriftlich auszufertigen und unter Hinweis auf die Möglichkeit eines Weiterzugs an den Richter gemäss § 35 Absatz 1b zuzustellen.
+<sup>3</sup> Die geteilte Verfahrensleitung obliegt nach Zuweisung des Falles zum Referat bis zu dessen Zirkulation dem Instruktionsrichter oder der Instruktionsrichterin, in den übrigen Verfahrensphasen dem Präsidenten oder der Präsidentin der Abteilung oder Kammer.
 
-### 4. Schiedsgerichtsverfahren
+<sup>4</sup> Die Verfahrensleitung umfasst insbesondere die folgenden präsidialen Befugnisse
 
-#### .
+- a. die Massnahmen nach § 22 Absätze 1 und 2,
+- b. die Einsetzung von Ersatz- und Fachrichterinnen und -richtern (§§ 23 und 24),
+- c. die Leitung der Verhandlung und der Beratung (§§ 27 und 29),
+- d. die Kontrolle und die Unterzeichnung der Urteile und Entscheide (§§ 30 und 32).
 
-##### § 27 <a id="art-27"></a>
+<sup>5</sup> Mit der Verfahrensleitung gehen die präsidialen Befugnisse auf den Instruktionsrichter oder die Instruktionsrichterin über.
 
-Verweis Für das Verfahren vor der Schlichtungsbehörde als Schiedsgericht gilt das Konkordat über die Schiedsgerichtsbarkeit[^art_27-1]
+### § 22 Zuständigkeit für verfahrensleitende Massnahmen <a id="art-22"></a>
 
-[^art_27-1]: SRL Nr. 260d
+<sup>1</sup> Der Präsident oder die Präsidentin erlässt die prozessleitenden Verfügungen. Darunter fallen unter anderem Verfügungen über die Intervention (Art. 73 ZPO), die Beiladung (§ 20 VRG), die Sicherheitsleistung (Art. 99 ZPO), die Sistierung (Art. 126 ZPO, § 41 VRG), die unentgeltliche Rechtspflege (Art. 119 f. ZPO, Art. 136 f. StPO, § 204 VRG) und die Protokollberichtigung (Art. 235 Abs. 3 ZPO).
 
-##### § 28 <a id="art-28"></a>
+<sup>2</sup> Er oder sie ist zudem zuständig für Entscheide betreffend
 
-Einigungsversuch
+- a. vorsorgliche Massnahmen nach Rechtshängigkeit des Hauptverfahrens, einschliesslich der vorsorglichen Beweisführung (Art. 158 und Art. 261 ff. ZPO ), der vorsorglichen Verfügungen in dringenden Fällen (§ 45 VRG) und der Vorkehren zur Beweissicherung nach Einleitung des Verfahrens (§ 58 Abs. 1 VRG),
+- b. aufschiebende Wirkung (Art. 325 Abs. 2 ZPO, § 131 VRG), die Bewilligung der vorzeitigen Vollstreckung (Art. 315 Abs. 2 ZPO) und die Einstellung des Vollzugs im Revisionsverfahren (§ 178 VRG),
+- c. Streitverkündung (Art. 81 ZPO).
 
-<sup>1</sup> Dem Schiedsgerichtsverfahren hat in jedem Fall ein Einigungsversuch gemäss § 9 Absatz 2 voranzugehen.
+<sup>3</sup> In besonderen Fällen kann die Abteilung oder die Kammer anstelle des Präsidenten oder der Präsidentin entscheiden.
 
-<sup>2</sup> Das Gesuch um ein Einigungsverfahren ist gemäss § 10 bei der Schlichtungsbehörde einzureichen.
+<sup>4</sup> Im Rahmen des übergeordneten Rechts können in bestimmten Rechtsgebieten, Fallgruppen oder Verfahrensarten einzelne Teile der Verfahrensleitung, namentlich standardisierte Verfügungen in der Anfangsphase des Verfahrens und im Verlauf des ordentlichen Schriftenwechsels, direkt an die Gerichtskanzlei delegiert werden.
 
-### 5. Kosten
+<sup>5</sup> Ebenso können bestimmte Teile der Verfahrensleitung und -instruktion an Gerichtsschreiberinnen und -schreiber übertragen werden.
 
-#### § 29 <a id="art-29"></a>
+<sup>6</sup> Für bestimmte Instruktionshandlungen kann anstelle eines Gerichtsschreibers oder einer Gerichtsschreiberin oder in Ergänzung dazu ein Rechtspraktikant oder eine Rechtspraktikantin oder ein Mitarbeiter oder eine Mitarbeiterin der Gerichtskanzlei beigezogen werden.
 
-Grundsatz Das Verfahren vor der Schlichtungsbehörde ist kostenlos.
+### § 23 Fachrichterinnen und -richter <a id="art-23"></a>
 
-#### § 30 <a id="art-30"></a>
+<sup>1</sup> Der Präsident oder die Präsidentin kann Fachrichterinnen und -richter in den Spruchkörper aufnehmen, wenn die Behandlung des Streitfalls deren Sachkunde erfordert.
 
-8
+### § 24 Ersatzrichterinnen und -richter <a id="art-24"></a>
 
-<sup>2</sup> Die Bemessung dieser Kosten richtet sich nach den für das Vermittlungsverfahren vor dem Friedensrichter geltenden Ansätzen der Verordnung über die Kosten in den Zivil- und Strafverfahren (Kostenverordnung)[^art_30-1] .
+<sup>1</sup> Der Präsident oder die Präsidentin kann Ersatzrichterinnen und -richter als Referierende oder als Mitrichtende mitwirken lassen, wenn namentlich wegen Ausstands oder Vakanzen keine voll- oder hauptamtlichen Richterinnen und Richter der betreffenden Abteilung zur Verfügung stehen oder wenn es zur Bewältigung der Geschäftslast erforderlich ist.
 
-[^art_30-1]: SRL Nr. 265
+<sup>2</sup> Ersatzrichterinnen und -richter üben in der Regel keine einzelrichterliche Tätigkeit aus. Verfahrensleitung und -instruktion können ihnen fallweise oder für bestimmte Fallgruppen übertragen werden.
 
-### 6. Rechtsmittel
+### § 25 Geschäftseingang <a id="art-25"></a>
 
-#### § 31 <a id="art-31"></a>
+<sup>1</sup> Jedes neue Geschäft wird von der Kanzlei in der Geschäftskontrolle eingetragen und ohne Verzug dem Präsidium der zuständigen Abteilung oder Kammer vorgelegt.
 
-Nichtigkeitsbeschwerde Gegen Entscheide der Schlichtungsbehörde kann beim Obergericht Nichtigkeitsbeschwerde nach § 265 ZPO erhoben werden, soweit das Gesetz nicht etwas anderes bestimmt oder ein Weiterzug gemäss § 35 Absatz 1b an den Richter möglich ist.
+<sup>2</sup> Bei der umfassenden Verfahrensleitung kann das Geschäft gemäss einem bestimmten Schlüssel direkt dem Instruktionsrichter oder der Instruktionsrichterin vorgelegt werden.
 
-#### § 32 <a id="art-32"></a>
+### § 26 Referat <a id="art-26"></a>
 
-Aufsichtsbeschwerde Gegen Mitglieder und Mitarbeiter der Schlichtungsbehörde kann wegen verweigerter oder verzögerter Amtshandlung oder ungebührlicher Behandlung in einem Verfahren beim Obergericht Aufsichtsbeschwerde nach § 286 ZPO erhoben werden.
+<sup>1</sup> Das Referat wird in der Regel schriftlich abgefasst.
 
-## IV. Verfahren vor richterlichen Instanzen
+<sup>2</sup> Es enthält
 
-### 1. Zuständigkeit
+- a. in wesentlichen Zügen den Sachverhalt,
+- b. soweit notwendig die Beweiswürdigung,
+- c. die rechtliche Würdigung,
+- d. den Antrag.
 
-#### 9
+### § 27 Verhandlungen <a id="art-27"></a>
 
-##### § 33 <a id="art-33"></a>
+<sup>1</sup> Der Präsident oder die Präsidentin leitet die Verhandlungen und ordnet sitzungspolizeiliche Massnahmen an.
 
-### 2. Besonderheiten des Gerichtsverfahrens
+<sup>2</sup> Er oder sie ordnet die Ausübung des Rechts der Parteien auf Akteneinsicht.
 
-#### § 34 <a id="art-34"></a>
+<sup>3</sup> Die Akten mit dem Referat sind mindestens zehn Tage vor den Verhandlungen zuhanden der mitwirkenden Richterinnen und Richter bereitzustellen. Bei umfangreichen Geschäften kann der Präsident oder die Präsidentin eine frühere Auflegung anordnen.
 
-Verfahrensart Das Verfahren, das vor dem erstinstanzlichen Richter und der Rechtsmittelinstanz Anwendung findet, richtet sich nach der ZPO. Abweichende Bestimmungen dieses Gesetzes bleiben vorbehalten.
+<sup>4</sup> Die Richterinnen und Richter sowie die Gerichtsschreiberinnen und Gerichtsschreiber tragen dem Anlass angepasste Kleidung.
 
-#### § 35 <a id="art-35"></a>
+### § 28 Entscheidungsarten <a id="art-28"></a>
 
-Einleitung erstinstanzlicher Prozesse
+<sup>1</sup> Die Geschäfte werden, mit Ausnahme der strafrechtlichen Berufungen mit Verhandlungen, in der Regel auf dem Zirkularweg entschieden.
 
-<sup>1</sup> Der Prozess wird eingeleitet a. durch Einreichung einer Klage gemäss den §§ 69 und 70 ZPO innert 30 Tagen nach dem Einigungsversuch vor der Schlichtungsbehörde oder nach unbenütztem Ablauf der Offenhaltungsfrist des Protokolls, b. durch Einreichung einer als Rechtsschrift gemäss den §§ 69 und 70 ZPO verfassten Weiterzugserklärung innert 30 Tagen seit Zustellung des Entscheids der Schlichtungsbehörde.
+<sup>2</sup> Das Geschäft ist an einer Sitzung zu beraten,
 
-<sup>2</sup> Die Fristen werden durch Gerichtsferien nicht verlängert.
+- a. wenn Meinungsverschiedenheiten nicht auf dem Zirkularweg behoben werden können,
+- b. wenn es der Verfahrensleiter oder die Verfahrensleiterin anordnet,
+- c. wenn es ein Richter oder eine Richterin beantragt.
 
-#### § 36 <a id="art-36"></a>
+### § 29 Beratung <a id="art-29"></a>
 
-Widerklage
+<sup>1</sup> Bei der Beratung stellt der Instruktionsrichter oder die Instruktionsrichterin seinen oder ihren Antrag. Anschliessend äussert sich jeder Richter und jede Richterin der Reihe nach und stellt einen allfälligen Gegenantrag. Der Präsident oder die Präsidentin der Abteilung oder Kammer spricht zuletzt, sofern er oder sie mitwirkt.
 
-<sup>1</sup> Der Beklagte kann Widerklage erheben, soweit es sich um Ansprüche gleicher Art aus dem Miet- oder nichtlandwirtschaftlichen Pachtrecht handelt und diese bereits im Einigungsverfahren vor der Schlichtungsbehörde geltend gemacht wurden.
+<sup>2</sup> Der Gerichtsschreiber oder die Gerichtsschreiberin hat beratende Stimme.
 
-<sup>2</sup> Die Widerklage ist ausgeschlossen, wenn der Beklagte keine Klageantwort einreicht.
+<sup>3</sup> Die Beratung kann aus triftigen Gründen abgebrochen und an einer späteren Sitzung fortgesetzt werden.
 
-#### § 37 <a id="art-37"></a>
+<sup>4</sup> Verlangt niemand mehr das Wort, lässt der Präsident oder die Präsidentin abstimmen. Die Richterinnen und Richter sind zur Stimmabgabe verpflichtet.
 
-Aufschiebende Wirkung
+### § 30 Abfassung der Urteile und Entscheide <a id="art-30"></a>
 
-<sup>1</sup> Die Kündigungsanfechtung und Begehren um Erstreckung des Miet- und Pachtverhältnisses haben aufschiebende Wirkung.
+<sup>1</sup> Der Präsident oder die Präsidentin trägt die Verantwortung für die Ausfertigung der Urteile und Entscheide.
 
-<sup>2</sup> Der Richter kann die aufschiebende Wirkung entziehen, wenn die Begehren offensichtlich unzulässig sind.
+<sup>2</sup> Bei geteilter Verfahrensleitung ist der Entwurf des Gerichtsschreibers oder der Gerichtsschreiberin vorgängig dem Instruktionsrichter oder der Instruktionsrichterin zur Prüfung vorzulegen.
 
-## V. Schlussbestimmungen
+<sup>3</sup> Jeder mitwirkende Richter und jede mitwirkende Richterin kann verlangen, dass ihm oder ihr die Begründung zur Genehmigung vorzulegen ist.
 
-### § 38 <a id="art-38"></a>
+<sup>4</sup> Verfahrensleitende Verfügungen, Beweisverfügungen und andere Zwischenentscheide können in Briefform ergehen.
 
-10
+<sup>5</sup> Im Übrigen sind die Richtlinien der Präsidentenkonferenz gemäss § 5 Absatz 2d zu beachten.
 
-### § 39 <a id="art-39"></a>
+## 3 Spezielle Bestimmungen
 
-Hängige Verfahren
+### § 31 Stellvertretung <a id="art-31"></a>
 
-<sup>1</sup> Die Zuständigkeit einer Instanz, bei welcher ein Verfahren im Zeitpunkt des Inkrafttretens des Gesetzes rechtshängig ist, besteht nach bisherigem Recht fort. Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre Wirkung.
+<sup>1</sup> Es vertritt bei Verhinderung, soweit die Geschäftsordnung keine Stellvertretung vorsieht oder bestimmte Geschäfte nicht delegiert wurden,
 
-<sup>2</sup> Im übrigen wird dieses Gesetz auch auf Verfahren angewendet, die im Zeitpunkt des Inkrafttretens rechtshängig sind.
+- a. den Vizepräsidenten oder die Vizepräsidentin: das vom Gesamtgericht gewählte Mitglied der Geschäftsleitung und danach dessen Stellvertretung gemäss § 6 Absatz 4,
+- b. die Stellvertretung des Generalsekretärs oder der Generalsekretärin: der Assistent oder die Assistentin des Generalsekretariats und danach der dienstälteste Gerichtsschreiber oder die dienstälteste Gerichtsschreiberin,
+- c. die Leitung FRG: der Generalsekretär oder die Generalsekretärin und danach deren Stellvertretung,
+- d. den oder die InfoB: der Generalsekretär oder die Generalsekretärin und danach deren Stellvertretung.
 
-### § 40 <a id="art-40"></a>
+<sup>2</sup> Es vertreten sich gegenseitig, soweit das Geschäft nicht an eine andere Person delegiert wurde:
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt dem fakultativen Referendum<sup>19</sup> .
+- a. der oder die OIB und die Leitung ORIG; bei deren Verhinderung vertreten der Generalsekretär oder die Generalsekretärin und danach deren Stellvertretung die ORIG,
+- b. in der Verfahrensleitung bei Einzelrichterentscheiden die Richterinnen und Richter derselben Abteilung und bei Abteilungsentscheiden die Richterinnen und Richter des eingesetzten Spruchkörpers,
+- c. die Gerichtsschreiberinnen und -schreiber derselben Abteilung.
 
-Luzern, 27. Juni 1994
+### § 32 Unterschriftsberechtigung <a id="art-32"></a>
 
-Im Namen des Grossen Rates Der Präsident: Anton F. Steffen Der Staatsschreiber: Viktor Baumeler
+<sup>1</sup> In ihrem Zuständigkeitsbereich zeichnen einzeln:
 
-<sup>19</sup> <sup>Die Referendumsfrist lief am 23. September 1994 unbenützt ab (K 1994 2746).</sup>
+- a. der Präsident oder die Präsidentin des Kantonsgerichtes,
+- b. der Generalsekretär oder die Generalsekretärin,
+- c. der oder die OIB,
+- d. die Leitung ORIG,
+- e. der oder die InfoB,
+- f. die Leitung FRG.
+
+<sup>2</sup> Für das Gesamtgericht zeichnen der Präsident oder die Präsidentin des Kantonsgerichtes und der Generalsekretär oder die Generalsekretärin gemeinsam.
+
+<sup>3</sup> Für die Geschäftsleitung zeichnen der Präsident oder die Präsidentin und der Vizepräsident oder die Vizepräsidentin des Kantonsgerichtes einzeln.
+
+<sup>4</sup> Für Finanzgeschäfte bleiben abweichende Bestimmungen des internen Kontrollsystems (IKS) vorbehalten.
+
+<sup>5</sup> Verfahrensleitende Verfügungen sowie weitere Zwischenentscheide und Erledigterklärungen werden vom Präsidenten oder von der Präsidentin oder in deren Auftrag von einem Gerichtsschreiber oder einer Gerichtsschreiberin oder einem oder einer Mitarbeitenden der Kanzlei unterzeichnet.
+
+<sup>6</sup> Der Präsident oder die Präsidentin beziehungsweise der Einzelrichter oder die Einzelrichterin unterzeichnet die Urteile und Entscheide in der Regel gemeinsam mit einem Gerichtsschreiber oder einer Gerichtsschreiberin.
+
+<sup>7</sup> Vernehmlassungen an das Bundesgericht werden vom Präsidenten oder von der Präsidentin beziehungsweise vom Instruktionsrichter oder von der Instruktionsrichterin unterzeichnet.
+
+### § 33 Bild- und Tonaufnahmen <a id="art-33"></a>
+
+<sup>1</sup> Bild- und Tonaufnahmen von Gerichtsverhandlungen, einschliesslich gerichtlicher Beweisvorkehren ausserhalb des Gerichtsgebäudes, durch Parteien oder Dritte sind untersagt.
+
+<sup>2</sup> Der Generalsekretär oder die Generalsekretärin kann Bild- und Tonaufnahmen im Gerichtsgebäude ausserhalb der Gerichtsverhandlungen gestatten, wenn keine Gefahr der Verletzung von Persönlichkeitsrechten besteht.
+
+## 4 Schlussbestimmungen
+
+### § 34 Aufhebung von Erlassen <a id="art-34"></a>
+
+<sup>1</sup> Die Geschäftsordnung für das Verwaltungsgericht des Kantons Luzern vom 16. Mai 1973[^art_34-1] und die Geschäftsordnung für das Obergericht des Kantons Luzern vom 24. Juni 2010[^art_34-2] werden aufgehoben.
+
+[^art_34-1]: V XVIII 660 (SRL Nr. 43)
+[^art_34-2]: G 2010 317 (SRL Nr. 266)
+
+### § 35 Inkrafttreten <a id="art-35"></a>
+
+<sup>1</sup> Die Geschäftsordnung tritt am 1. Juni 2013 in Kraft.[^art_35-1] Sie ist zu veröffentlichen.
+
+[^art_35-1]: Nach Inkrafttreten des Gesetzes über die Schaffung des Kantonsgerichtes vom 14. Mai 2012 durch das Kantonsgericht bestätigt am 10. Juni 2013.
+
+G 2013 101
