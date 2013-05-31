@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [140.32](140.32%20Verordnung%20%C3%BCber%20die%20Anh%C3%B6rung%20der%20Gemeinden.md) | Verordnung über die Anhörung der Gemeinden |  | 2006-07-01 | 2006-07-01 |
 | [140.51](140.51%20Verordnung%20%C3%BCber%20die%20Informatik%20%28Informatikverordnung%29.md) | Verordnung über die Informatik | Informatikverordnung | 2003-01-01 | 2003-01-01 |
 | [140.551](140.551%20Benutzungsreglement%20Informatik-Mittel.md) | Benutzungsreglement Informatik-Mittel |  | 2003-01-01 | 2006-09-01 |
+| [140.61](140.61%20Verordnung%20%C3%BCber%20das%20%C3%9Cbersetzungswesen.md) | Verordnung über das Übersetzungswesen |  | 2013-06-01 | 2013-06-01 |
