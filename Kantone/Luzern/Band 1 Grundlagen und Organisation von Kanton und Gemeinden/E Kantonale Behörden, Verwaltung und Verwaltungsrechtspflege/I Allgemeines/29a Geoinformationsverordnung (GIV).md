@@ -4,7 +4,7 @@ nr: "29a"
 title: "Geoinformationsverordnung"
 short: "GIV"
 link: "https://srl.lu.ch/app/de/texts_of_law/29a"
-version_date: "2013-01-01"
+version_date: "2013-06-01"
 type: "Verordnung"
 adopted: "2004-02-13"
 in_force_since: "2004-04-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 29a Geoinformationsverordnung 
 
-## vom 13. Februar 2004* (Stand 1. Januar 2013)
+## vom 13. Februar 2004* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 4, 7 Absatz 2, 9 Absatz 4, 10 Absatz 2, 12 Absatz 4, 16 Absatz 3, 17 Absatz 3, 18 Absatz 4, 19 Absatz 2, 21 Absatz 2, 24 Absatz 3, 26 Absatz 5, 30 Absatz 4, 33 Absatz 2 und 34 Absatz 4 des Geoinformationsgesetzes vom 8. September 2003[^vom_13_februar_2004_stand_1_januar_2013-1],[^vom_13_februar_2004_stand_1_januar_2013-2] auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+gestützt auf die §§ 4, 7 Absatz 2, 9 Absatz 4, 10 Absatz 2, 12 Absatz 4, 16 Absatz 3, 17 Absatz 3, 18 Absatz 4, 19 Absatz 2, 21 Absatz 2, 24 Absatz 3, 26 Absatz 5, 30 Absatz 4, 33 Absatz 2 und 34 Absatz 4 des Geoinformationsgesetzes vom 8. September 2003[^vom_13_februar_2004_stand_1_juni_2013-1],[^vom_13_februar_2004_stand_1_juni_2013-2] auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_13_februar_2004_stand_1_januar_2013-1]: SRL Nr. 29
-[^vom_13_februar_2004_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 354). 
+[^vom_13_februar_2004_stand_1_juni_2013-1]: SRL Nr. 29
+[^vom_13_februar_2004_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 354). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -244,7 +244,9 @@ Sind bei der Änderung von Kantons- und Gemeindegrenzen Eigentumsübertragungen 
 
 ##### § 25 <a id="art-25"></a>
 
-<sup>3</sup> Sie führt eine Planauflage und ein Einspracheverfahren durch und setzt den Perimeter in einem Entscheid fest. Gegen den Entscheid ist im Sinn von § 38 des Geoinformationsgesetzes die Verwaltungsgerichtsbeschwerde an das Obergericht zulässig.
+<sup>3</sup> Sie führt eine Planauflage und ein Einspracheverfahren durch und setzt den Perimeter in einem Entscheid fest. Gegen den Entscheid ist im Sinn von § 38 des Geoinformationsgesetzes die Verwaltungsgerichtsbeschwerde an das Kantonsgericht[^art_25-1] zulässig.
+
+[^art_25-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
 
 ##### § 26 <a id="art-26"></a>
 
@@ -276,7 +278,7 @@ Aufbewahrung von Bestandteilen der amtlichen Vermessung
 
 10
 
-c. die Gebäudeversicherung Luzern<sup>9</sup> Änderungen der Gebäudeversicherungsnummern, d. die jeweils zuständigen Behörden 1. Änderungen an kulturtechnischen Bauten, Strassen, Wegen und anderen Objekten der Bodenbedeckung,
+b. die Baubehörden Bewilligungen und die Vollendung von Bauten und Anlagen, c. die Gebäudeversicherung Luzern<sup>10</sup> Änderungen der Gebäudeversicherungsnummern, d. die jeweils zuständigen Behörden 1. Änderungen an kulturtechnischen Bauten, Strassen, Wegen und anderen Objekten der Bodenbedeckung,
 
 - 2. Änderungen von Strassennamen und -nummerierungen,
 - 3. Änderungen am Waldwegnetz, Rodungen, Aufforstungen, Waldfeststellungen,
@@ -284,7 +286,7 @@ c. die Gebäudeversicherung Luzern<sup>9</sup> Änderungen der Gebäudeversicher
 
 e. die Werkeigentümerinnen und -eigentümer Veränderungen von Starkstromfreileitungen und von Rohrleitungen im Sinn von Artikel 6 Absatz 2 VAV.
 
-<sup>3</sup> Mit der Erteilung der Baubewilligung wird die zuständige Nachführungsgeometerin oder der zuständige Nachführungsgeometer mit der Nachführung beauftragt. Die Grundeigentümerinnen und -eigentümer im Zeitpunkt der Ausführung der Nachführungsarbeiten tragen die Kosten dafür.<sup>10</sup>
+<sup>3</sup> Mit der Erteilung der Baubewilligung wird die zuständige Nachführungsgeometerin oder der zuständige Nachführungsgeometer mit der Nachführung beauftragt. Die Grundeigentümerinnen und -eigentümer im Zeitpunkt der Ausführung der Nachführungsarbeiten tragen die Kosten dafür.<sup>11</sup>
 
 <sup>4</sup> Der Baubewilligung gleichgestellt werden andere Bewilligungen, die raumrelevante Vorhaben betreffen, namentlich Bewilligungen für Strassen- oder Wasserbauprojekte. Die Gesuchstellerinnen oder -steller tragen die Kosten dafür.
 
@@ -304,9 +306,9 @@ Meldungen der Nachführungsgeometerinnen und -geometer
 
 <sup>2</sup> Die kantonalen Behörden erhalten Meldungen bei Veränderungen in ihrem Sachbereich.
 
-<sup>9</sup> <sup>Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde</sup> die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt.
+<sup>10</sup> <sup>Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde</sup> die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt.
 
-<sup>10</sup> <sup>Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012</sup> (G 2010 232).
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012</sup> (G 2010 232).
 
 <sup>3</sup> Die Nachführungsgeometerinnen und -geometer übermitteln dem Grundbuchamt und den Gemeinden periodisch die neuen Pläne für das Grundbuch oder den Datensatz mit dem aktuellen Zustand.
 
@@ -396,7 +398,7 @@ Datengebühren ausserhalb der amtlichen Vermessung
 
 14
 
-<sup>2</sup> Die Datengebühren für Auszüge mit den vollständigen Datensätzen in digitaler Form betragen pro Hektare: a. für den erstmaligen Bezug 100 Franken innerhalb und 4 Franken ausserhalb der Bauzonen, b. für weitere Bezüge derselben Daten (Abonnement) jährlich 10 Franken innerhalb und 40 Rappen ausserhalb der Bauzonen, für Mitglieder der Mitgliedergruppen A und B des Vereins Raumdatenpool Kanton Luzern jährlich 5 Franken innerhalb und 20 Rappen ausserhalb der Bauzonen<sup>13</sup>.
+<sup>2</sup> Die Datengebühren für Auszüge mit den vollständigen Datensätzen in digitaler Form betragen pro Hektare: a. für den erstmaligen Bezug 100 Franken innerhalb und 4 Franken ausserhalb der Bauzonen, b. für weitere Bezüge derselben Daten (Abonnement) jährlich 10 Franken innerhalb und 40 Rappen ausserhalb der Bauzonen, für Mitglieder der Mitgliedergruppen A und B des Vereins Raumdatenpool Kanton Luzern jährlich 5 Franken innerhalb und 20 Rappen ausserhalb der Bauzonen<sup>14</sup>.
 
 <sup>3</sup> Die Datengebühren für reduzierte Datensätze in digitaler Form betragen in Prozenten der Gebühr nach Absatz 2: a. 25 Prozent als Mindestgebühr, eingeschlossen der Bezug der Daten der Informationsebenen Fixpunkte, Nomenklatur sowie administrative und technische Einteilungen, und zusätzlich b. 25 Prozent für Daten der Informationsebene Liegenschaften, c. 25 Prozent für Gebäude-Daten (einschliesslich Adressen) der Informationsebene Bodenbedeckung, d. 25 Prozent für die übrigen Daten der Informationsebene Bodenbedeckung sowie die Daten der Informationsebenen Einzelobjekte/Linienelemente und Rohrleitungen.
 
@@ -412,11 +414,11 @@ Datengebühren ausserhalb der amtlichen Vermessung
 
 #### 15
 
-##### § 42<sup>14</sup> <a id="art-4214"></a>
+##### § 42<sup>15</sup> <a id="art-4215"></a>
 
-<sup>13</sup> <sup>Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 354).</sup>
+<sup>14</sup> <sup>Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 354).</sup>
 
-<sup>14</sup> <sup>Aufgehoben durch Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012</sup> (G 2010 232).
+<sup>15</sup> <sup>Aufgehoben durch Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012</sup> (G 2010 232).
 
 ##### § 43[^art_43-1] <a id="art-43"></a>
 
@@ -510,9 +512,9 @@ Auskünfte Für das Erteilen von Auskünften kann nach dem tatsächlichen Aufwan
 
 Weitere Auslagen Weitere Auslagen (Porto, Telefon usw.) sind gesondert zu vergüten.
 
-### 4. Rechnungstellung und Gebührenbezug[^4_rechnungstellung_und_gebührenbezug18-1]
+### 4. Rechnungstellung und Gebührenbezug[^4_rechnungstellung_und_gebührenbezug19-1]
 
-[^4_rechnungstellung_und_gebührenbezug18-1]: Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012 (G 2010 232). 
+[^4_rechnungstellung_und_gebührenbezug19-1]: Fassung gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012 (G 2010 232). 
 
 #### § 55[^art_55-1] <a id="art-55"></a>
 
@@ -546,11 +548,11 @@ Rechnungstellung
 
 19
 
-g. Reglement über die Nachführung der Grundbuchvermessung im Kanton Luzern vom 12. Juni 1958<sup>28</sup>, h. Regulativ für den Kantonsgeometer vom 21. Dezember 1911<sup>29</sup>, i. Regulativ für die Vermessungskommissionen der Grundbuchvermessung vom 26. Oktober 1933<sup>30</sup>, j. Verordnung über die Honorarordnung für die Nachführung der amtlichen Vermessung vom 16. Februar 2001<sup>31</sup>.
+g. Reglement über die Nachführung der Grundbuchvermessung im Kanton Luzern vom 12. Juni 1958<sup>29</sup>, h. Regulativ für den Kantonsgeometer vom 21. Dezember 1911<sup>30</sup>, i. Regulativ für die Vermessungskommissionen der Grundbuchvermessung vom 26. Oktober 1933<sup>31</sup>, j. Verordnung über die Honorarordnung für die Nachführung der amtlichen Vermessung vom 16. Februar 2001<sup>32</sup>.
 
 ### § 59 <a id="art-59"></a>
 
-Änderung der Planungs- und Bauverordnung Die Planungs- und Bauverordnung vom 27. November 2001<sup>32</sup> wird wie folgt geändert:
+Änderung der Planungs- und Bauverordnung Die Planungs- und Bauverordnung vom 27. November 2001<sup>33</sup> wird wie folgt geändert:
 
 § 4 Verfahren
 
@@ -564,25 +566,25 @@ g. Reglement über die Nachführung der Grundbuchvermessung im Kanton Luzern vom
 
 Übergangsbestimmungen
 
-<sup>1</sup> ...<sup>33</sup>
+<sup>1</sup> ...<sup>34</sup>
 
 <sup>2</sup> Solange keine Online-Verbindungen zwischen den Grundbuchämtern, den Gemeinden und den Nachführungsgeometerinnen und -geometern bestehen, führen diese die Handänderungen nach und stellen dem Kanton dafür Rechnung nach den Ansätzen der HO33.
 
-<sup>3</sup> ...<sup>34</sup>
+<sup>3</sup> ...<sup>35</sup>
 
-<sup>28</sup> <sup>V XV 705 (SRL Nr. 244)</sup>
+<sup>29</sup> <sup>V XV 705 (SRL Nr. 244)</sup>
 
-<sup>29</sup> <sup>V IX 48 (SRL Nr. 245)</sup>
+<sup>30</sup> <sup>V IX 48 (SRL Nr. 245)</sup>
 
-<sup>30</sup> <sup>V XI 151 (SRL Nr. 246)</sup>
+<sup>31</sup> <sup>V XI 151 (SRL Nr. 246)</sup>
 
-<sup>31</sup> <sup>G 2001 57 (SRL Nr. 247)</sup>
+<sup>32</sup> <sup>G 2001 57 (SRL Nr. 247)</sup>
 
-<sup>32</sup> <sup>SRL Nr. 736</sup>
+<sup>33</sup> <sup>SRL Nr. 736</sup>
 
-<sup>33</sup> <sup>Aufgehoben durch Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012</sup> (G 2010 232).
+<sup>34</sup> <sup>Aufgehoben durch Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012</sup> (G 2010 232).
 
-<sup>34</sup> <sup>Aufgehoben durch Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012</sup> (G 2010 232). 20
+<sup>35</sup> <sup>Aufgehoben durch Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012</sup> (G 2010 232). 20
 
 ### 21 Anhang
 
@@ -594,11 +596,11 @@ Luzern, 13. Februar 2004
 
 Im Namen des Regierungsrats Der Schultheiss: Kurt Meyer Der Staatsschreiber: Viktor Baumeler
 
-## I. Nachführungskreise[^i_nachführungskreise35-1]
+## I. Nachführungskreise[^i_nachführungskreise36-1]
 
 Der Kanton ist in die folgenden Nachführungskreise eingeteilt: a. Nachführungskreis Mitte, bestehend aus den Gemeinden Adligenswil, Ebikon, Emmen, Horw, Kriens, Luzern, b. Nachführungskreis Ost, bestehend aus den Gemeinden Aesch, Altwis, Ballwil, Buchrain, Dierikon, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Meggen, Meierskappel, Root, Rothenburg, Rain, Römerswil, Schongau, Udligenswil, Vitznau, Weggis, c. Nachführungskreis Nord, bestehend aus den Gemeinden Beromünster, Büron, Buttisholz, Eich, Geuensee, Grosswangen, Hildisrieden, Knutwil, Mauensee, Neuenkirch, Nottwil, Oberkirch, Rickenbach, Schenkon, Schlierbach, Sempach, Sursee, Triengen, d. Nachführungskreis West, bestehend aus den Gemeinden Alberswil, Altbüron, Altishofen, Dagmersellen, Ebersecken, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil, Hergiswil, Luthern, Menznau, Nebikon, Pfaffnau, Reiden, Roggliswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell, e. Nachführungskreis Süd, bestehend aus den Gemeinden Doppleschwand, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Malters, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Werthenstein, Wolhusen.
 
-[^i_nachführungskreise35-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
+[^i_nachführungskreise36-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
 
 ## II. Bearbeitungsgebühren
 
@@ -618,6 +620,6 @@ Die Bearbeitungsgebühr für den Bezug einzelner Bestandteile der amtlichen Verm
 
 Die Preise für die Bescheinigung der Richtigkeit der Pläne der amtlichen Vermessung betragen 20 Franken bei Rechnungstellung mit der Datenlieferung, 50 Franken bei nachträglicher Rechnungstellung.
 
-## III. ...[^iii_36-1]
+## III. ...[^iii_37-1]
 
-[^iii_36-1]: Gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012 (G 2010 232), wurde Teil III «Reiseentschädigung der Nachführungsgeometerinnen und -geometer» aufgehoben. 
+[^iii_37-1]: Gemäss Änderung vom 28. September 2010, in Kraft seit dem 1. Januar 2012 (G 2010 232), wurde Teil III «Reiseentschädigung der Nachführungsgeometerinnen und -geometer» aufgehoben. 
