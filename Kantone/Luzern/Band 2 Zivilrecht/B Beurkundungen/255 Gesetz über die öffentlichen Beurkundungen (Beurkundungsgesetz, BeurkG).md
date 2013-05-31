@@ -4,7 +4,7 @@ nr: "255"
 title: "Gesetz über die öffentlichen Beurkundungen"
 short: "Beurkundungsgesetz, BeurkG"
 link: "https://srl.lu.ch/app/de/texts_of_law/255"
-version_date: "2011-01-01"
+version_date: "2013-06-01"
 type: "Gesetz"
 adopted: "1973-09-18"
 in_force_since: "2005-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 255 Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) 
 
-## vom 18. September 1973* (Stand 1. Januar 2011)
+## vom 18. September 1973* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 9. Oktober 1972[^vom_18_september_1973_stand_1_januar_201-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 9. Oktober 1972[^vom_18_september_1973_stand_1_juni_2013-1],
 
 beschliesst:
 
-[^vom_18_september_1973_stand_1_januar_201-1]: GR 1972 797
+[^vom_18_september_1973_stand_1_juni_2013-1]: GR 1972 797
 
 ## I. Begriffsbestimmungen und Organisation
 
@@ -72,11 +72,12 @@ i. Protestbefugnis bedeutet die Befugnis zur Aufnahme des Protestes beim Wechsel
 
 <sup>2</sup> Zugelassen werden Inhaber eines kantonalen Anwaltspatentes oder des luzernischen Fähigkeitszeugnisses als Gemeindeschreiber.
 
-<sup>3</sup> Das Obergericht wählt für eine Amtsdauer von vier Jahren eine Prüfungskommission von fünf Mitgliedern, darunter wenigstens zwei Notare, sowie Ersatzmitglieder.[^art_6-1]
+<sup>3</sup> Das Kantonsgericht[^art_6-1] wählt für eine Amtsdauer von vier Jahren eine Prüfungskommission von fünf Mitgliedern, darunter wenigstens zwei Notare, sowie Ersatzmitglieder.[^art_6-2]
 
-<sup>4</sup> Das Obergericht bestimmt alles Nähere durch Verordnung.
+<sup>4</sup> Das Kantonsgericht bestimmt alles Nähere durch Verordnung.
 
-[^art_6-1]: Fassung gemäss Gesetz über die Gerichtsorganisation, Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99). 
+[^art_6-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 6, 8, 9, 12, 15, 16, 56, 60a, 62 und 63 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
+[^art_6-2]: Fassung gemäss Gesetz über die Gerichtsorganisation, Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99). 
 
 ### § 7 <a id="art-7"></a>
 
@@ -90,7 +91,7 @@ i. Protestbefugnis bedeutet die Befugnis zur Aufnahme des Protestes beim Wechsel
 
 - d. Beeidigung
 
-<sup>1</sup> Die Notare haben vor dem Obergericht den Eid oder das Gelübde abzulegen.
+<sup>1</sup> Die Notare haben vor dem Kantonsgericht den Eid oder das Gelübde abzulegen.
 
 <sup>2</sup> Der Kantonsrat legt die Eides- und Gelübdeformel durch Verordnung fest.[^art_8-1] 4
 
@@ -105,7 +106,7 @@ i. Protestbefugnis bedeutet die Befugnis zur Aufnahme des Protestes beim Wechsel
 
 <sup>1</sup> Die Ernennung zum Notar wird im Kantonsblatt veröffentlicht.
 
-<sup>2</sup> Das Obergericht führt ein Verzeichnis der Notare.
+<sup>2</sup> Das Kantonsgericht führt ein Verzeichnis der Notare.
 
 ### § 10 <a id="art-10"></a>
 
@@ -123,7 +124,7 @@ Protestbeamte Protestbeamte sind: a. …[^art_11-1] b. die im Amte stehenden Gem
 
 ### § 12 Siegel, Stempel <a id="art-12"></a>
 
-<sup>1</sup> Die Notare führen ein Siegel oder einen Stempel, die vom Obergericht zu beziehen sind.
+<sup>1</sup> Die Notare führen ein Siegel oder einen Stempel, die vom Kantonsgericht zu beziehen sind.
 
 <sup>2</sup> Beglaubigungsbeamte und Protestbeamte verwenden das Amtssiegel oder den Amtsstempel.
 
@@ -156,9 +157,9 @@ d. mit ihrem dauernden Entzug nach § 58 Abs. 2d; e. mit dem Eintritt der Zahlun
 
 - c. Verfahren
 
-<sup>1</sup> Das Obergericht regelt durch Verordnung das Verfahren beim Erlöschen, bei der Suspendierung sowie bei der Wiedererteilung der Beurkundungsbefugnis.
+<sup>1</sup> Das Kantonsgericht regelt durch Verordnung das Verfahren beim Erlöschen, bei der Suspendierung sowie bei der Wiedererteilung der Beurkundungsbefugnis.
 
-<sup>2</sup> Wenn Behörden und Beamte des Kantons oder der Gemeinden bei ihrer Amtstätigkeit Tatumstände feststellen, die für das Erlöschen oder die Suspendierung der Beurkundungsbefugnis bedeutsam sind, haben sie das der Aufsichtsbehörde über die Urkundspersonen ohne Verzug mitzuteilen.[^art_15-1]
+<sup>2</sup> Wenn Behörden und Beamte des Kantons oder der Gemeinden bei ihrer Amtstätigkeit Tatumstände feststellen, die für das Erlöschen oder die Suspendierung der Beurkundungsbefugnis bedeutsam sind, haben sie das der Aufsichtsbehörde über die Urkundspersonen ohne Verzug mitzuteilen.[^art_15-1] 6
 
 [^art_15-1]: Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
 
@@ -166,9 +167,9 @@ d. mit ihrem dauernden Entzug nach § 58 Abs. 2d; e. mit dem Eintritt der Zahlun
 
 - d. Aufbewahrungs- und Ablieferungspflicht
 
-<sup>1</sup> Der Notar ist auch nach Erlöschen der Beurkundungsbefugnis zur gehörigen Aufbewahrung des Protokollbuches und der Aktensammlung verpflichtet. Nötigenfalls kann die Aufsichtsbehörde die Ablieferung an das Obergericht verfügen. 6
+<sup>1</sup> Der Notar ist auch nach Erlöschen der Beurkundungsbefugnis zur gehörigen Aufbewahrung des Protokollbuches und der Aktensammlung verpflichtet. Nötigenfalls kann die Aufsichtsbehörde die Ablieferung an das Kantonsgericht verfügen.
 
-<sup>2</sup> Wenn die Beurkundungsbefugnis erlischt oder suspendiert wird, hat der Notar Siegel oder Stempel dem Obergericht abzuliefern.
+<sup>2</sup> Wenn die Beurkundungsbefugnis erlischt oder suspendiert wird, hat der Notar Siegel oder Stempel dem Kantonsgericht abzuliefern.
 
 <sup>3</sup> Die gleichen Pflichten obliegen den Erben eines verstorbenen Notars.
 
@@ -196,9 +197,9 @@ d. mit ihrem dauernden Entzug nach § 58 Abs. 2d; e. mit dem Eintritt der Zahlun
 
 ### § 19 Verschwiegenheit <a id="art-19"></a>
 
-<sup>1</sup> Die Urkundsperson und ihre Hilfspersonen haben über ihre Tätigkeit und über Wahrnehmungen, welche sie dabei machen, Verschwiegenheit zu wahren.
+<sup>1</sup> Die Urkundsperson und ihre Hilfspersonen haben über ihre Tätigkeit und über Wahrnehmungen, welche sie dabei machen, Verschwiegenheit zu wahren. 7
 
-<sup>2</sup> Von der Urkundsperson erstellte öffentliche Urkunden sowie Abschriften, Auszüge und andere Wiedergaben von öffentlichen Urkunden dürfen nur Berechtigten herausgegeben werden, zur Aktensammlung gehörende Belege nur in Abschrift. 7
+<sup>2</sup> Von der Urkundsperson erstellte öffentliche Urkunden sowie Abschriften, Auszüge und andere Wiedergaben von öffentlichen Urkunden dürfen nur Berechtigten herausgegeben werden, zur Aktensammlung gehörende Belege nur in Abschrift.
 
 <sup>3</sup> Vorbehalten bleiben die Editionspflicht und die Zeugnispflicht in einem amtlichen Verfahren.
 
@@ -221,9 +222,9 @@ d. mit ihrem dauernden Entzug nach § 58 Abs. 2d; e. mit dem Eintritt der Zahlun
 - 4. Ehegatten oder eingetragene Partner von Geschwistern des eigenen Ehegatten oder des eigenen eingetragenen Partners;
 - 5. Adoptiveltern oder Adoptivkinder; Pflegeeltern oder Pflegekinder;[^art_21-1]
 
-d. ihr Arbeitgeber; e. eine juristische Person des privaten Rechtes, deren leitendem Organ (Stiftungsrat, Vorstand, Verwaltung usw.) oder deren Kontrollstelle eine der in diesem Absatz genannten Personen angehört; 8
+d. ihr Arbeitgeber; 8
 
-f. eine juristische Person des öffentlichen Rechtes, deren Verwaltungsorgan oder deren Kontrollstelle eine der in diesem Absatz genannten Personen angehört; g. eine Kollektiv- oder Kommanditgesellschaft, welcher eine der in diesem Absatz genannten Personen angehört.
+e. eine juristische Person des privaten Rechtes, deren leitendem Organ (Stiftungsrat, Vorstand, Verwaltung usw.) oder deren Kontrollstelle eine der in diesem Absatz genannten Personen angehört; f. eine juristische Person des öffentlichen Rechtes, deren Verwaltungsorgan oder deren Kontrollstelle eine der in diesem Absatz genannten Personen angehört; g. eine Kollektiv- oder Kommanditgesellschaft, welcher eine der in diesem Absatz genannten Personen angehört.
 
 <sup>2</sup> Der auf einer Ehe oder einer eingetragenen Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung weiter bestehen.[^art_21-2]
 
@@ -246,11 +247,11 @@ Ausschliessung bei Ziehungen Der Notar darf bei der Beurkundung nach § 45 nicht
 
 <sup>1</sup> Zeugen, Sachverständige und Übersetzer müssen handlungsfähig sein und die zur Wahrnehmung nötigen Sinne besitzen.
 
-<sup>2</sup> Sie dürfen zu den Parteien und ihren Stellvertretern nicht in einer der in den §§ 21–23 angeführten Beziehungen stehen.
+<sup>2</sup> Sie dürfen zu den Parteien und ihren Stellvertretern nicht in einer der in den §§ 21–23 angeführten Beziehungen stehen. 9
 
 <sup>3</sup> Der Übersetzer kann gleichzeitig Zeuge oder Sachverständiger sein.
 
-<sup>4</sup> Abweichende Bestimmungen des Bundesrechtes bleiben vorbehalten. 9
+<sup>4</sup> Abweichende Bestimmungen des Bundesrechtes bleiben vorbehalten.
 
 ### § 25 Feststellung der Identität <a id="art-25"></a>
 
@@ -276,11 +277,11 @@ Feststellung der erforderlichen Fähigkeiten Die Urkundsperson hat sich über di
 
 <sup>2</sup> Der Notar hat namentlich den Willen der Parteien zu ermitteln, sie über die Form und rechtliche Tragweite des Geschäftes zu belehren, ihnen die zur Entschlussfassung nötigen Aufschlüsse zu erteilen, auf die Beseitigung von Widersprüchen und Unklarheiten zu dringen und dafür zu sorgen, dass der Wille der Parteien klar und vollständig zum Ausdruck kommt.
 
-<sup>3</sup> Diese Pflichten gelten auch dann, wenn dem Notar eine vorbereitete Urkunde vorgelegt wird.
+<sup>3</sup> Diese Pflichten gelten auch dann, wenn dem Notar eine vorbereitete Urkunde vorgelegt wird. 10
 
 ### § 29 Anmeldungen und Mitteilungen <a id="art-29"></a>
 
-<sup>1</sup> Der Notar hat von ihm beurkundete Rechtsgeschäfte, welche Grundstücke betreffen, von Amtes wegen ohne Verzug beim Grundbuchamt anzumelden, wenn die Urkundsparteien nichts anderes vereinbaren.[^art_29-1] 10
+<sup>1</sup> Der Notar hat von ihm beurkundete Rechtsgeschäfte, welche Grundstücke betreffen, von Amtes wegen ohne Verzug beim Grundbuchamt anzumelden, wenn die Urkundsparteien nichts anderes vereinbaren.[^art_29-1]
 
 <sup>2</sup> Müssen Rechtsgeschäfte bei einer andern Amtsstelle angemeldet oder müssen Rechtsgeschäfte von einer Behörde genehmigt oder bewilligt werden, so hat der Notar die Urkundsparteien hierüber zu unterrichten.
 
@@ -526,13 +527,13 @@ Verfahren mit blinder Urkundspartei Ist eine Urkundspartei blind, so ist sinngem
 
 ### § 56 Aufsichtsbehörde <a id="art-56"></a>
 
-<sup>1</sup> Aufsichtsbehörde über die Urkundspersonen ist eine vom Obergericht für eine Amtsperiode von vier Jahren gewählte Kommission, bestehend aus fünf Mitgliedern und vier Ersatzmitgliedern.
+<sup>1</sup> Aufsichtsbehörde über die Urkundspersonen ist eine vom Kantonsgericht für eine Amtsperiode von vier Jahren gewählte Kommission, bestehend aus fünf Mitgliedern und vier Ersatzmitgliedern.
 
-<sup>2</sup> Den Vorsitz führt ein vom Obergericht bezeichnetes Mitglied.[^art_56-1]
+<sup>2</sup> Den Vorsitz führt ein vom Kantonsgericht bezeichnetes Mitglied.[^art_56-1]
 
 <sup>3</sup> Je ein Mitglied und ein Ersatzmitglied ist aus den als Notare tätigen Anwälten und Gemeindeschreibern zu wählen. Dem Luzerner Notarenverband steht das Vorschlagsrecht zu.[^art_56-2]
 
-<sup>4</sup> Der Aktuar ist vom Obergericht aus der Mitte seiner Gerichtsschreiber zu bezeichnen.
+<sup>4</sup> Der Aktuar ist vom Kantonsgericht aus der Mitte seiner Gerichtsschreiber zu bezeichnen.
 
 [^art_56-1]: Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
 [^art_56-2]: Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
@@ -565,13 +566,13 @@ Verfahren mit blinder Urkundspartei Ist eine Urkundspartei blind, so ist sinngem
 
 Disziplinarverfahren Das Verfahren in Disziplinarsachen ist durch Verordnung zu regeln.
 
-## VII. Rechtsschutz[^vii_rechtsschutz32-1]
+## VII. Rechtsschutz[^vii_rechtsschutz33-1]
 
-[^vii_rechtsschutz32-1]: Eingefügt durch Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+[^vii_rechtsschutz33-1]: Eingefügt durch Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
 
 ### § 60a[^art_60a-1] <a id="art-60a"></a>
 
-<sup>1</sup> Gegen die in Anwendung dieses Gesetzes ergangenen Entscheide ist die Verwaltungsgerichtsbeschwerde an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu, ausgenommen bei Beschwerden gegen Prüfungsentscheide.[^art_60a-2] 20
+<sup>1</sup> Gegen die in Anwendung dieses Gesetzes ergangenen Entscheide ist die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu, ausgenommen bei Beschwerden gegen Prüfungsentscheide.[^art_60a-2] 20
 
 <sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_60a-3].
 
@@ -596,7 +597,7 @@ Vorbehalte Vorbehalten bleiben die Bestimmungen der kantonalen Bodenverbesserung
 
 ### § 62 Übergangsrecht <a id="art-62"></a>
 
-<sup>1</sup> Wer beim Inkrafttreten dieses Gesetzes nach § 6 Abs. 1 Ziff. 2 und 4 des Gesetzes über die öffentlichen Beurkundungen vom 8. Mai 1944[^art_62-1] Urkundsperson ist, wird Notar, sofern er die vom neuen Recht verlangte Sicherheit leistet und dem Obergericht mitteilt, die Beurkundungsbefugnis behalten zu wollen.
+<sup>1</sup> Wer beim Inkrafttreten dieses Gesetzes nach § 6 Abs. 1 Ziff. 2 und 4 des Gesetzes über die öffentlichen Beurkundungen vom 8. Mai 1944[^art_62-1] Urkundsperson ist, wird Notar, sofern er die vom neuen Recht verlangte Sicherheit leistet und dem Kantonsgericht mitteilt, die Beurkundungsbefugnis behalten zu wollen.
 
 <sup>2</sup> Erfolgen Sicherheitsleistung und Mitteilung nicht innert dreier Monate seit Inkrafttreten dieses Gesetzes, so erlischt die Beurkundungsbefugnis.
 
@@ -608,7 +609,7 @@ Vorbehalte Vorbehalten bleiben die Bestimmungen der kantonalen Bodenverbesserung
 
 ### § 63 Vollzug <a id="art-63"></a>
 
-<sup>1</sup> Das Obergericht ordnet alles Weitere durch Verordnung.
+<sup>1</sup> Das Kantonsgericht ordnet alles Weitere durch Verordnung.
 
 <sup>2</sup> Vorschriften der Verordnung, welche weitergehende Erfordernisse für den Inhalt der öffentlichen Urkunden oder das bei der Beurkundung einzuschlagende Verfahren enthalten, als sie sich aus diesem Gesetz oder dem Bundesrecht ergeben, haben Ordnungscharakter.
 
