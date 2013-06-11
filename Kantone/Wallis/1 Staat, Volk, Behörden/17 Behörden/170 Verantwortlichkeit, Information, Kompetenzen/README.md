@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,8 @@
 |---|---|---|---|---|
 | [170.1](170.1%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20der%20%C3%B6ffentlichen%20Gemeinwesen%20und%20ihrer%20Amtstr%C3%A4ger.md) | Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger |  | 1979-01-01 | 2011-01-01 |
 | [170.2](170.2%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%20und%20die%20Archivierung%20%28GIDA%29.md) | Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung | GIDA | 2011-01-01 | 2011-09-01 |
-| [170.200](170.200%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%E2%80%A6%20%28ARGIDA%29.md) | Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung | ARGIDA | 2011-01-01 | 2011-01-01 |
+| [170.200](170.200%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%E2%80%A6%20%28ARGIDA%29%20%282011%29.md) | Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung | ARGIDA | 2011-01-01 | - |
+| [170.200](170.200%20Beschluss%20%C3%BCber%20die%20Funktionsweise%20der%20Aufsichtsbeh%C3%B6rde%20f%C3%BCr%20Datenschutz%20und%20%C3%96ffentlichkeit.md) | Beschluss über die Funktionsweise der Aufsichtsbehörde für Datenschutz und Öffentlichkeit |  | 2013-06-12 | 2013-06-12 |
 | [170.3](170.3%20Gesetz%20%C3%BCber%20die%20Beteiligung%20des%20Staates%20an%20juristischen%20Personen%20und%20anderen%20Einrichtungen%20%28GBetSt%29.md) | Gesetz über die Beteiligung des Staates an juristischen Personen und anderen Einrichtungen | GBetSt | 2012-01-01 | 2012-01-01 |
 | [170.30](170.30%20Reglement%20%C3%BCber%20den%20Vollzug%20und%20das%20Controlling%20betreffend%20die%20Beteiligung%20des%20Staates%E2%80%A6%20%28RBetSt%29.md) | Reglement über den Vollzug und das Controlling betreffend die Beteiligung des Staates an juristischen Personen und anderen Einrichtungen | RBetSt | 2012-01-01 | 2012-01-01 |
 | [170.5](170.5%20Reglement%20%C3%BCber%20das%20Amtsblatt%20%28RAbl%29.md) | Reglement über das Amtsblatt | RAbl | 2000-01-01 | 2000-01-01 |
