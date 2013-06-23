@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [VII B/532/19](VII%20B-532-19%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Linth%20in%20Mitl%C3%B6di%E2%80%A6%20%28Seidendruckerei%29.md) | Konzession für die Ausnützung der Wasserkraft der Linth in Mitlödi zwischen der Ennetlinthbrücke und dem Linthkrumm (Seidendruckerei) |  | 2011-12-06 | 2011-12-06 |
 | [VII B/532/2](VII%20B-532-2%20Erneuerung%20der%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Sernf%20zwischen%20Engi-Vorderdorf%E2%80%A6.md) | Erneuerung der Konzession vom 10. Oktober 1928 für die Ausnützung der Wasserkraft des Sernf zwischen Engi-Vorderdorf und der Au in Schwanden |  | 1989-06-28 | 2012-01-03 |
 | [VII B/532/20](VII%20B-532-20%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Sernf%20bzw.%20der%20Linth%E2%80%A6%20%28Konzession%20Doppelpower%29.md) | Konzession für die Ausnützung der Wasserkraft des Sernf bzw. der Linth zwischen der Au in Schwanden und dem Linthkrumm in Mitlödi | Konzession Doppelpower | 2013-04-27 | 2013-04-27 ([GL 2013 06](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/43/pdf_file)) |
+| [VII B/532/21](VII%20B-532-21%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Brummbaches%20zwischen%20den%20H%C3%B6henkoten%201450%20und%201250%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des Brummbaches zwischen den Höhenkoten 1450 und 1250 m ü.M. in Braunwald |  | 2013-06-24 | 2013-06-24 |
 | [VII B/532/4](VII%20B-532-4%20Konzessionserteilung%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Luchsingerbaches.md) | Konzessionserteilung zur Ausnützung der Wasserkraft des Luchsingerbaches |  | 1989-06-28 | 2013-02-06 |
 | [VII B/532/5](VII%20B-532-5%20Erteilung%20einer%20Nachkonzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Luchsingerbaches%20%286.2.2013%29.md) | Erteilung einer Nachkonzession zur Ausnützung der Wasserkräfte des Luchsingerbaches | 6.2.2013 | 2003-09-24 | 2013-02-06 ([GL 2013 04](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/41/pdf_file)) |
 | [VII B/532/6](VII%20B-532-6%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20F%C3%A4tschbaches%20von%20der%20Kantonsgrenze%20%28Uri%29%20bis%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth |  | 1989-06-28 | 1989-06-28 |
