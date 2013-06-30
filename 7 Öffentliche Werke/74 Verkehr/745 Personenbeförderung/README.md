@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [745.1](745.1%20Bundesgesetz%20%C3%BCber%20die%20Personenbef%C3%B6rderung%20%28Personenbef%C3%B6rderungsgesetz%2C%20PBG%29.md) | Bundesgesetz vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG) | PBG | 2010-01-01 | 2012-12-01 ([AS 2012 5619](https://fedlex.data.admin.ch/eli/oc/2012/656)) |
+| [745.1](745.1%20Bundesgesetz%20%C3%BCber%20die%20Personenbef%C3%B6rderung%20%28Personenbef%C3%B6rderungsgesetz%2C%20PBG%29.md) | Bundesgesetz vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG) | PBG | 2010-01-01 | 2013-07-01 ([AS 2013 1603](https://fedlex.data.admin.ch/eli/oc/2013/375)) |
 | [745.11](745.11%20Verordnung%20%C3%BCber%20die%20Personenbef%C3%B6rderung%20%28VPB%29.md) | Verordnung vom 4. November 2009 über die Personenbeförderung (VPB) | VPB | 2010-01-01 | 2010-01-01 ([AS 2009 6027](https://fedlex.data.admin.ch/eli/oc/2009/739)) |
 | [745.13](745.13%20Fahrplanverordnung%20%28FPV%29.md) | Fahrplanverordnung vom 4. November 2009 (FPV) | FPV | 2010-01-01 | 2010-01-01 ([AS 2009 6055](https://fedlex.data.admin.ch/eli/oc/2009/740)) |
 | [745.16](745.16%20Verordnung%20%C3%BCber%20die%20Abgeltung%20des%20regionalen%20Personenverkehrs%20%28ARPV%29.md) | Verordnung vom 11. November 2009 über die Abgeltung des regionalen Personenverkehrs (ARPV) | ARPV | 2010-01-01 | 2010-01-01 ([AS 2009 6061](https://fedlex.data.admin.ch/eli/oc/2009/741)) |
