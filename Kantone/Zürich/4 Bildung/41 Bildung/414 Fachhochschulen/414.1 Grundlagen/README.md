@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [414.10](414.10%20Fachhochschulgesetz%20%28FaHG%29.md) | Fachhochschulgesetz | FaHG | 2007-06-01 | 2010-07-01 |
 | [414.101](414.101%20Verordnung%20zum%20Fachhochschulgesetz%20%28VFaHG%29.md) | Verordnung zum Fachhochschulgesetz | VFaHG | 2009-08-01 | 2009-08-01 |
 | [414.102](414.102%20Finanzverordnung%20der%20Z%C3%BCrcher%20Fachhochschule%20%28FVF%29.md) | Finanzverordnung der Zürcher Fachhochschule | FVF | 2012-01-01 | 2012-01-01 |
-| [414.109.2](414.109.2%20%C3%9Cbergangsordnung%20f%C3%BCr%20die%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Übergangsordnung für die Zürcher Hochschule der Künste |  | 2007-06-01 | 2007-06-01 |
 | [414.112](414.112%20Personalverordnung%20der%20Z%C3%BCrcher%20Fachhochschule%20%28PVF%29.md) | Personalverordnung der Zürcher Fachhochschule | PVF | 2001-12-01 | 2009-07-01 |
 | [414.112.163](414.112.163%20Verordnung%20%C3%BCber%20besondere%20Personalkategorien%20an%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Verordnung über besondere Personalkategorien an der Zürcher Hochschule der Künste |  | 2009-08-01 | 2009-08-01 |
 | [414.112.2](414.112.2%20Reglement%20%C3%BCber%20den%20Titel%20der%20Professorin%20oder%20des%20Professors%20an%20der%20Z%C3%BCrcher%20Fachhochschule.md) | Reglement über den Titel der Professorin oder des Professors an der Zürcher Fachhochschule |  | 2001-12-01 | 2010-09-01 |
