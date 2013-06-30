@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [875](875%20Ausf%C3%BChrungsbestimmungen%20der%20ZBSA%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge |  | 2006-01-01 | 2012-01-01 ([LU 2011-71](https://srl.lu.ch/api/de/change_documents/file_dictionaries/370/pdf_file)) |
+| [875](875%20Ausf%C3%BChrungsbestimmungen%20der%20ZBSA%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge |  | 2006-01-01 | 2013-07-01 ([LU 2013-93](https://srl.lu.ch/api/de/change_documents/file_dictionaries/74/pdf_file)) |
