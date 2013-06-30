@@ -3,7 +3,7 @@ canton: "LU"
 nr: "875"
 title: "Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge"
 link: "https://srl.lu.ch/app/de/texts_of_law/875"
-version_date: "2012-01-01"
+version_date: "2013-07-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2005-09-16"
 in_force_since: "2006-01-01"
@@ -12,26 +12,36 @@ source_format: "pdf"
 
 # Nr. 875 Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge 
 
-## vom 16. September 2005* (Stand 1. Januar 2012)
+## vom 16. September 2005* (Stand 1. Juli 2013)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
 
-gestützt auf Art. 61 Abs. 1 in Verbindung mit Art. 97 Abs. 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^vom_16_september_2005_stand_1_januar_201-1] sowie Art. 6 Unterabs. k des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht vom 19. April 2004[^vom_16_september_2005_stand_1_januar_201-2] ,
+gestützt auf Art. 61 Abs. 1 in Verbindung mit Art. 97 Abs. 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^vom_16_september_2005_stand_1_juli_2013-1] sowie Art. 6 Unterabs. k des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht vom 19. April 2004[^vom_16_september_2005_stand_1_juli_2013-2],
 
 beschliesst:
 
-[^vom_16_september_2005_stand_1_januar_201-1]: SR 831.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_16_september_2005_stand_1_januar_201-2]: SRL Nr. 200a.
+[^vom_16_september_2005_stand_1_juli_2013-1]: SR 831.40
+[^vom_16_september_2005_stand_1_juli_2013-2]: SRL Nr. 200a
 
 ## I. Geltungsbereich, Aufsichtsbehörde
 
-### § 1 <a id="art-1"></a>
+### § 1[^art_1-1] <a id="art-1"></a>
 
 2
 
-### § 2 <a id="art-2"></a>
+c. Freizügigkeitsstiftungen (Art. 10 Abs. 3 FZV[^art_1-2]), d. Säule-3a-Stiftungen (Art. 1 Abs. 1 lit. b und Abs. 3 BVV 3[^art_1-3]).
 
-Aufsichtsbehörde Die Aufsicht über die Vorsorgeeinrichtungen im Sinne von Art. 61 Abs. 1 BVG wird von der Geschäftsstelle des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet) ausgeübt.
+<sup>2</sup> Die Ausführungsbestimmungen sind nicht anwendbar auf Stiftungen, die unter Aufsicht des Bundes stehen (Art. 64a Abs. 2 BVG).
+
+[^art_1-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
+[^art_1-2]: SR 831.425
+[^art_1-3]: SR 831.461.3
+
+### § 2[^art_2-1] <a id="art-2"></a>
+
+Aufsichtsbehörde Aufsichtsbehörde über die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, ist im Sinn von Art. 61 Abs. 1 BVG die Geschäftsstelle des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet).
+
+[^art_2-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
 
 ## II. Aufgaben der Aufsichtsbehörde
 
@@ -45,75 +55,110 @@ Aufgaben im Allgemeinen
 
 <sup>3</sup> Die Aufsichtsbehörde kann die zur Erfüllung ihrer Aufgaben erforderlichen Weisungen und Richtlinien erlassen.
 
-### § 4 <a id="art-4"></a>
-
-Prüfung der Berichterstattung Die Aufsichtsbehörde prüft die Tätigkeitsberichte und Jahresrechnungen der Vorsorgeeinrichtungen und nimmt davon mittels Verfügung Kenntnis. Im Rahmen ihrer Kontrolle und der gesetzlichen Arbeitsteilung nimmt sie auch Einsicht in die Berichte der Kontrollstellen und der Experten für berufliche Vorsorge sowie in die Protokolle der Vorsorgeeinrichtungen. Sie ist befugt, weitere sachdienliche Unterlagen einzuverlangen.
-
 ### 3
 
+#### § 4[^art_4-1] <a id="art-4"></a>
+
+Prüfung der Berichterstattung
+
+[^art_4-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
+
+### Aufsichtsmittel
+
+### gen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, sowie an die Revisionsstellen und die Experten für berufliche Vorsorge,[^gen_und_der_einrichtungen_die_nach_ihrem-1]
+
+[^gen_und_der_einrichtungen_die_nach_ihrem-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
+
+### einrichtung oder der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge
+
+### dient[^dient-1].
+
+[^dient-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
+
 #### § 5 <a id="art-5"></a>
+
+Stellt die Aufsichtsbehörde Mängel fest, trifft sie die zur Behebung erforderlichen Massnahmen. Zu diesem Zweck stehen ihr insbesondere folgende Aufsichtsmittel zur Verfügung: a. die Erteilung von verbindlichen Weisungen an die Organe der Vorsorgeeinrichtun-
+
+b. die Ermahnung, die Verwarnung und die Abberufung von Organen, c. die Einsetzung einer amtlichen Verwaltung,[^art_5-1] d. die Einsetzung einer ausserordentlichen Revisionsstelle,[^art_5-2] e. die Aufhebung und Änderung von Entscheiden der Organe, f. die Anordnung von Expertisen, g. die Ersatzvornahme, h. die Verhängung von Ordnungsbussen bis zu 4000 Franken, i. die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz der Vorsorge-
+
+[^art_5-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
+[^art_5-2]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
 
 ### Änderung der Stiftungsurkunde
 
 #### § 6 <a id="art-6"></a>
 
-<sup>1</sup> Die Aufsichtsbehörde entscheidet auf Antrag des zuständigen Organs der Vorsorgeeinrichtung über die Änderungen der Stiftungsurkunde. Ihr Entscheid hat konstitutive Wirkung.
+<sup>1</sup> Die Aufsichtsbehörde entscheidet auf Antrag des zuständigen Organs der Vorsorgeeinrichtung oder der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient, über die Änderungen der Stiftungsurkunde. Ihr Entscheid hat konstitutive Wirkung.[^art_6-1]
 
 <sup>2</sup> Die Änderungen werden auf Veranlassung der Aufsichtsbehörde im Handelsregister eingetragen.
 
-### Reglementsprüfung prüft die Auf-
+[^art_6-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
 
 #### § 7 <a id="art-7"></a>
 
-<sup>1</sup> Gestützt auf Art. 62 Abs. 1a BVG und Art. 89<sup>bis</sup> Abs. 6 Ziff. 12 ZGB[^art_7-1] sichtsbehörde im Sinne einer generell-abstrakten Normenkontrolle die reglementarischen Bestimmungen und deren Änderungen und nimmt davon Kenntnis. Sie kann die Korrektur oder Aufhebung von gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen.
+4
 
-<sup>2</sup> Gemäss Art. 53b Abs. 2 BVG prüft die Aufsichtsbehörde die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren zur Teilliquidation einer Vorsorgeeinrichtung und genehmigt diese durch Verfügung. Ihr Entscheid hat konstitutive Wirkung.
+### Aufhebung der Vorsorgeeinrichtung und der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient; Vermögensübertragung und Liquidation[^aufhebung_der_vorsorgeeinrichtung_und_de-1]
 
-[^art_7-1]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-### Aufhebung der Vorsorgeeinrichtung, Vermögensübertragung und Liquidation
+[^aufhebung_der_vorsorgeeinrichtung_und_de-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
 
 #### § 8 <a id="art-8"></a>
 
-<sup>1</sup> Beschlüsse betreffend die globale Vermögensübertragung auf einen anderen Rechtsträger oder betreffend die Vermögensaufteilung sowie Beschlüsse über die Liquidation und die Fusion von Vorsorgeeinrichtungen bedürfen vor ihrem Vollzug der Genehmigung der Aufsichtsbehörde und soweit erforderlich der Eintragung des Übertragungsvertrages im Handelsregister.
+<sup>1</sup> Beschlüsse betreffend die globale Vermögensübertragung auf einen anderen Rechtsträger oder betreffend die Vermögensaufteilung sowie Beschlüsse über die Liquidation und die Fusion von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, bedürfen vor ihrem Vollzug der Genehmigung der Aufsichtsbehörde und soweit erforderlich der Eintragung des Übertragungsvertrages im Handelsregister.[^art_8-1]
 
 <sup>2</sup> Die Aufsichtsbehörde stellt die Aufhebung einer Stiftung fest, wenn ihr Zweck unerreichbar geworden ist (Art. 88 Abs. 1 ZGB).
 
-#### § 9 <a id="art-9"></a>
+[^art_8-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
 
-4
+### Beschwerden betreffend Informationsrechte
 
-#### § 10 <a id="art-10"></a>
+#### § 9[^art_9-1] <a id="art-9"></a>
 
-Entscheide der Aufsichtsbehörde
+Die Aufsichtsbehörde beurteilt als Beschwerdeinstanz Streitigkeiten betreffend das Recht der versicherten Person auf Informationen gemäss Art. 65a (Transparenz) und Art. 86b Abs. 2 BVG (Information der Versicherten). Dieses Verfahren ist gemäss Art. 62 Abs. 1 lit. e BVG für die Versicherten in der Regel kostenlos.
 
-<sup>1</sup> Die Aufsichtsbehörde verfügt von Gesetzes wegen insbesondere a. die Aufsichtsübernahme und die Entlassung von Vorsorgeeinrichtungen aus der Aufsicht, b. die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen Register für berufliche Vorsorge, c. die Änderung und Löschung im jeweiligen kantonalen Register für berufliche Vorsorge, d. die Genehmigung des Schlussberichtes von im jeweiligen kantonalen Register zu löschenden Vorsorgeeinrichtungen, e. die Änderung von Stiftungsurkunden, f. den Zusammenschluss und die Aufhebung mit und ohne Liquidation von Vorsorgeeinrichtungen, g. die Genehmigung des Verteilungsplans bei der Gesamtliquidation einer Vorsorgeeinrichtung (Art. 53c BVG), h. die Genehmigung der reglementarischen Bestimmungen über die Teilliquidation (Art. 53b Abs. 2 BVG), i. behördliche Massnahmen zur Behebung von Mängeln.
-
-<sup>2</sup> Die Aufsichtsbehörde beurteilt ausserdem als Beschwerdeinstanz a. Anfechtungen der Rechtmässigkeit von reglementarischen Bestimmungen (Normenkontrolle), b. Streitigkeiten betreffend das Recht der versicherten Person auf Informationen.
-
-## III. Aufgaben der Vorsorgeeinrichtungen
-
-### § 11 <a id="art-11"></a>
-
-Grundsatz Die Organe der Vorsorgeeinrichtungen erfüllen die ihnen durch Gesetz, Verordnungen, Stiftungsurkunde und weitere Bestimmungen (Reglemente, aufsichtsbehördliche Weisungen) zugewiesenen Aufgaben.
+[^art_9-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
 
 ### 5
 
-#### § 12 <a id="art-12"></a>
+#### § 10 <a id="art-10"></a>
 
-#### § 13 <a id="art-13"></a>
+h. die Genehmigung der reglementarischen Bestimmungen über die Teilliquidation (Art. 53b Abs. 2 BVG), i. behördliche Massnahmen zur Behebung von Mängeln.
 
-Reglemente
+<sup>2</sup> Die Aufsichtsbehörde beurteilt ausserdem als Beschwerdeinstanz a. Anfechtungen der Rechtmässigkeit von reglementarischen Bestimmungen (Normenkontrolle), b. Streitigkeiten betreffend das Recht der versicherten Person auf Informationen.
 
-<sup>1</sup> Die Vorsorgeeinrichtungen reichen der Aufsichtsbehörde ihre reglementarischen Bestimmungen und deren Änderungen unmittelbar nach dem Erlass durch das Organ unaufgefordert und in doppelter Ausfertigung inklusive Beschlussprotokoll zur Prüfung und Kenntnisnahme ein.
+## III. Aufgaben der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen[^iii_aufgaben_der_vorsorgeeinrichtungen_u-1] 
+
+[^iii_aufgaben_der_vorsorgeeinrichtungen_u-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
+
+### § 11[^art_11-1] <a id="art-11"></a>
+
+Grundsatz Die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, erfüllen die ihnen durch Gesetz, Verordnungen, Stiftungsurkunde und weitere Bestimmungen (Reglemente, aufsichtsbehördliche Weisungen) zugewiesenen Aufgaben.
+
+[^art_11-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
+
+### § 12 <a id="art-12"></a>
+
+Jährliche Berichterstattung
+
+<sup>1</sup> Die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, haben der Aufsichtsbehörde alljährlich ohne Verzug, jedoch spätestens sechs Monate nach Abschluss des Geschäftsjahres, die vollständigen Berichterstattungsunterlagen einzureichen.[^art_12-1]
+
+<sup>2</sup> Die Aufsichtsbehörde legt die Anforderungen an die Berichterstattung in Richtlinien fest.
+
+[^art_12-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
+
+### § 13 <a id="art-13"></a>
+
+6
 
 <sup>2</sup> Bei der Aufhebung von Reglementen oder einzelnen Bestimmungen ist der Aufsichtsbehörde das entsprechende Beschlussprotokoll des Organs zuzustellen.
 
 ## IV. Rechtspflege
 
-### § 14 <a id="art-14"></a>
+### § 14[^art_14-1] <a id="art-14"></a>
 
-Entscheide der Aufsichtsbehörde Gegen Entscheide der Aufsichtsbehörde können die Betroffenen bei der Eidgenössischen Beschwerdekommission BVG Beschwerde führen (Art. 74 Abs. 2a BVG und Art. 89<sup>bis</sup> Abs. 6 Ziff. 19 ZGB).
+Entscheide der Aufsichtsbehörde Gegen Entscheide der Aufsichtsbehörde können die Betroffenen beim Bundesverwaltungsgericht Beschwerde führen (Art. 74 Abs. 1 BVG und Art. 89a Abs. 6 Ziff. 19 ZGB).
+
+[^art_14-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
 
 ### § 15 <a id="art-15"></a>
 
@@ -129,15 +174,15 @@ Grundsatz
 
 <sup>2</sup> Die Gebühren decken die Kosten und bestehen aus a. einer jährlichen Aufsichtsgebühr, b. Gebühren für Verfügungen und Dienstleistungen.
 
-<sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen in Rechnung gestellt.
+<sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen und den Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, in Rechnung gestellt.[^art_16-1]
 
-### § 17 <a id="art-17"></a>
+[^art_16-1]: Fassung gemäss Änderung vom 17. Mai 2013, in Kraft seit dem 1. Juli 2013 (G 2013 574).
 
-6
+### 7
 
-<sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
+#### § 17 <a id="art-17"></a>
 
-### § 17a[^art_17a-1] <a id="art-17a"></a>
+#### § 17a[^art_17a-1] <a id="art-17a"></a>
 
 Weiterbelastung der von der Oberaufsicht erhobenen Aufsichtsabgabe
 
