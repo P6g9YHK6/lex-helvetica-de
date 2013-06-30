@@ -4,7 +4,7 @@ nr: "820a"
 title: "Personalreglement für das Luzerner Kantonsspital"
 short: "Personalreglement LUKS"
 link: "https://www.lexfind.ch/fe/de/tol/11145"
-version_date: "2013-01-01"
+version_date: "2013-07-01"
 type: "Reglement"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 820a Personalreglement für das Luzerner Kantonsspital 
 
-## vom 20. November 2007* (Stand 1. Januar 2013)
+## vom 20. November 2007* (Stand 1. Juli 2013)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_januar_2013-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_juli_2013-1],
 
 beschliesst:
 
-[^vom_20_november_2007_stand_1_januar_2013-1]: SRL Nr. 800a
+[^vom_20_november_2007_stand_1_juli_2013-1]: SRL Nr. 800a
 
 ## I. Allgemeine Bestimmung
 
@@ -61,21 +61,21 @@ Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitend
 
 <sup>3</sup> Bei Teilzeitbeschäftigung, Beendigung oder Nichterneuerung des Arbeitsverhältnisses wegen Arbeitsunfähigkeit und beim Altersrücktritt besteht ein anteilsmässiger Anspruch auf das Dienstaltersgeschenk.
 
-### § 4a[^art_4a-1] Ruhezeit (in Kraft ab dem 1. Juli 2013) <a id="art-4a"></a>
+### § 4a[^art_4a-1] Ruhezeit <a id="art-4a"></a>
 
 <sup>1</sup> Den Angestellten ist eine tägliche Ruhezeit von mindestens elf aufeinanderfolgenden Stunden zu gewähren.
 
 <sup>2</sup> Die Ruhezeit kann einmal in der Woche bis auf acht Stunden herabgesetzt werden, sofern die Dauer von elf Stunden im Durchschnitt von zwei Wochen eingehalten wird. 4
 
-[^art_4a-1]: Eingefügt durch Änderung vom 8. November 2012, in Kraft ab dem 1. Juli 2013 (G 2012 312).
+[^art_4a-1]: Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Juli 2013 (G 2012 312).
 
-### § 4b[^art_4b-1] Nachtarbeit (in Kraft ab dem 1. Juli 2013) <a id="art-4b"></a>
+### § 4b[^art_4b-1] Nachtarbeit <a id="art-4b"></a>
 
 <sup>1</sup> Die Angestellten dürfen während maximal sieben aufeinanderfolgenden Nächten für Nachtarbeit eingesetzt werden. Ein Einsatz, der Nachtarbeit umfasst, darf mit Einschluss der Pausen den Zeitraum von 13 Stunden nicht überschreiten.
 
 <sup>2</sup> Die Ruhezeit nach geleisteter Nachtarbeit beträgt 11 Stunden. Im Anschluss an zwei bis fünf Tage Nachtarbeit ist den Angestellten eine ununterbrochene Ruhezeit von 48 Stunden und nach sechs bis sieben Tagen Nachtarbeit eine Ruhezeit von 83 Stunden zu gewähren.
 
-[^art_4b-1]: Eingefügt durch Änderung vom 8. November 2012, in Kraft ab dem 1. Juli 2013 (G 2012 312).
+[^art_4b-1]: Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Juli 2013 (G 2012 312).
 
 ### § 4c[^art_4c-1] <a id="art-4c"></a>
 
