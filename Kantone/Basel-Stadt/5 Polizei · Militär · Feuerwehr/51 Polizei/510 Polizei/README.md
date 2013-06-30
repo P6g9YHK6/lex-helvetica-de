@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [510.100](510.100%20Gesetz%20betreffend%20die%20Kantonspolizei%20des%20Kantons%20Basel-Stadt%20%28Polizeigesetz%2C%20PolG%20%5B1%5D%29.md) | Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt | Polizeigesetz, PolG [1] | 1999-07-01 | 2013-05-26 |
+| [510.100](510.100%20Gesetz%20betreffend%20die%20Kantonspolizei%20des%20Kantons%20Basel-Stadt%20%28Polizeigesetz%2C%20PolG%20%5B1%5D%29.md) | Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt | Polizeigesetz, PolG [1] | 1999-07-01 | 2013-07-01 |
 | [510.110](510.110%20Verordnung%20betreffend%20die%20Kantonspolizei%20des%20Kantons%20Basel-Stadt%20%28Polizeiverordnung%2C%20PolV%29.md) | Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt | Polizeiverordnung, PolV | 2001-11-25 | 2011-05-22 |
 | [510.200](510.200%20Vereinbarung%20%C3%BCber%20die%20grenz%C3%BCberschreitenden%20polizeilichen%20T%C3%A4tigkeiten%20in%20den%20Kantonen%E2%80%A6.md) | Vereinbarung über die grenzüberschreitenden polizeilichen Tätigkeiten in den Kantonen Basel-Landschaft und Basel-Stadt |  | 1983-02-01 | 1983-02-01 |
 | [510.300](510.300%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-02-01 | 1996-02-01 |
