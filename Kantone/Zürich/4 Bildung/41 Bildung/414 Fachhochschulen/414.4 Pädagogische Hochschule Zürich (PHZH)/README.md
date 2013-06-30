@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -22,7 +22,6 @@
 | [414.414](414.414%20Reglement%20%C3%BCber%20die%20Pr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Prüfungen an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2009-09-14 |
 | [414.414.2](414.414.2%20Reglement%20betreffend%20Erg%C3%A4nzungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement betreffend Ergänzungsstudien an der Pädagogischen Hochschule Zürich |  | 2007-08-01 | 2012-01-01 |
 | [414.414.5](414.414.5%20Reglement%20f%C3%BCr%20den%20Instrumental-%20und%20Sologesangsunterricht%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement für den Instrumental- und Sologesangsunterricht an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2009-09-01 |
-| [414.415](414.415%20%C3%9Cbergangsordnung%20zum%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Übergangsordnung zum Gesetz über die Pädagogische Hochschule |  | 2002-06-12 | 2002-06-12 |
 | [414.416.3](414.416.3%20Verordnung%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%20der%20Volksschule%20%28BLVV%29.md) | Verordnung über die Berufseinführung der Lehrpersonen der Volksschule | BLVV | 2002-10-01 | 2012-08-01 |
 | [414.417](414.417%20Reglement%20Erwerb%20eines%20zus%C3%A4tzlichen%20Stufendiploms%20%28gem%C3%A4ss%20den%20Richtlinien%20der%20EDK%20f%C3%BCr%20die%20Anrechnung%E2%80%A6.md) | Reglement Erwerb eines zusätzlichen Stufendiploms (gemäss den Richtlinien der EDK für die Anrechnung bereits erbrachter Studienleistungen vom 31. März und 25. August 2004) |  | 2006-10-23 | 2006-10-23 |
 | [414.417.1](414.417.1%20Reglement%20zum%20Zusatzdiplom%20Grundstufe%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zum Zusatzdiplom Grundstufe an der Pädagogischen Hochschule Zürich |  | 2007-09-01 | 2007-09-01 |
