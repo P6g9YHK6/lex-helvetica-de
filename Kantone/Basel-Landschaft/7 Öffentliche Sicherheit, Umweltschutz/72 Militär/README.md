@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.12](721.12%20Verordnung%20%C3%BCber%20das%20milit%C3%A4rische%20Disziplinarwesen.md) | Verordnung über das militärische Disziplinarwesen |  | 2005-10-01 | 2005-10-01 |
+| [721.12](721.12%20Verordnung%20%C3%BCber%20das%20milit%C3%A4rische%20Disziplinarwesen.md) | Verordnung über das militärische Disziplinarwesen |  | 2005-10-01 | 2013-07-01 |
