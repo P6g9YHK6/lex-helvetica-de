@@ -4,7 +4,7 @@ nr: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsgesetz, PVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/866"
-version_date: "2013-06-01"
+version_date: "2013-07-01"
 type: "Gesetz"
 adopted: "1995-01-24"
 in_force_since: "2003-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 866 Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) 
 
-## vom 24. Januar 1995* (Stand 1. Juni 2013)
+## vom 24. Januar 1995* (Stand 1. Juli 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994[^vom_24_januar_1995_stand_1_juni_2013-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994[^vom_24_januar_1995_stand_1_juli_2013-1],
 
 beschliesst:
 
-[^vom_24_januar_1995_stand_1_juni_2013-1]: GR 1994 1201
+[^vom_24_januar_1995_stand_1_juli_2013-1]: GR 1994 1201
 
 ## I. Zweck, Aufsicht und Organisation
 
@@ -35,9 +35,13 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat übt die Oberaufsicht über die Durchführung des Gesetzes aus und erlässt die dazu notwendigen Vorschriften.
 
-<sup>2</sup> Aufgabe des Regierungsrates ist es insbesondere, a. die Richtprämien nach § 6 Absatz 2 festzusetzen, b. die Berechnung der Prämienverbilligung gemäss § 7 Absatz 1 festzulegen, c. das Verfahren nach § 7 Absatz 4 für Fälle, in denen die Steuerwerte den wirtschaftlichen Verhältnissen offensichtlich nicht entsprechen, zu regeln, 2
+<sup>2</sup> Aufgabe des Regierungsrates ist es insbesondere, a. die Richtprämien gemäss § 6 festzusetzen,[^art_2-1] b. die Berechnung der Prämienverbilligung gemäss § 7 Absatz 3 festzulegen,[^art_2-2] 2
 
-d. mit Krankenversicherern Vereinbarungen zu treffen zur Erfassung nichtversicherter Personen im Rahmen des bundesrechtlichen Versicherungsobligatoriums, e. minimale Limiten für Leistungen, die nach § 20 Absatz 2 nicht ausbezahlt werden müssen, festzulegen.
+c. das Verfahren nach § 7 Absatz 6 für Fälle zu regeln, in denen die Steuerwerte offensichtlich nicht den wirtschaftlichen Verhältnissen entsprechen,[^art_2-3] d. mit Krankenversicherern Vereinbarungen zu treffen zur Erfassung nichtversicherter Personen im Rahmen des bundesrechtlichen Versicherungsobligatoriums, e. minimale Limiten für Leistungen, die nach § 20 Absatz 2 nicht ausbezahlt werden müssen, festzulegen.
+
+[^art_2-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
+[^art_2-2]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
+[^art_2-3]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
 ### § 3 Aufgaben der Ausgleichskasse <a id="art-3"></a>
 
@@ -45,20 +49,23 @@ d. mit Krankenversicherern Vereinbarungen zu treffen zur Erfassung nichtversiche
 
 <sup>2</sup> Die Ausgleichskasse nimmt alle Aufgaben wahr, die der Bund dem Kanton im Zusammenhang mit der Durchführung der individuellen Prämienverbilligung sowie mit der Überwachung des bundesrechtlichen Obligatoriums für die Krankenversicherung überträgt.
 
-<sup>3</sup> Aufgabe der Ausgleichskasse ist es insbesondere, a. die Ansprüche im Einzelfall festzusetzen, b. die Prämienbeiträge auszuzahlen sowie bei der Budgetierung und Abrechnung mit dem Kanton mitzuwirken, c. Verfügungen zu erlassen und im Rechtsmittelverfahren mitzuwirken, d. die AHV-Zweigstellen zu instruieren und zu beaufsichtigen, e. mit den Krankenversicherern sowie mit Behörden anderer Kantone und des Bundes zu verkehren, f. nichtversicherte Personen im Rahmen des bundesrechtlichen Obligatoriums der Krankenversicherung einem vom Regierungsrat bestimmten Versicherer zuzuweisen.
+<sup>3</sup> Aufgabe der Ausgleichskasse ist es insbesondere, a. die Gesuche um Prämienverbilligung entgegenzunehmen, b. die Ansprüche im Einzelfall festzusetzen, c. die Prämienverbilligung direkt an die Krankenversicherer auszuzahlen sowie bei der Budgetierung und Abrechnung mit dem Kanton mitzuwirken, d. Verfügungen zu erlassen und im Rechtsmittelverfahren mitzuwirken, e. die AHV-Zweigstellen zu instruieren und zu beaufsichtigen, f. mit den Krankenversicherern sowie mit Behörden anderer Kantone und des Bundes zu verkehren, g. mit den Krankenversicherern die Daten gemäss Artikel 65 Absatz 2 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_3-3] auszutauschen, h. nichtversicherte Personen im Rahmen des bundesrechtlichen Obligatoriums der Krankenversicherung einem vom Regierungsrat bestimmten Krankenversicherer zuzuweisen.[^art_3-4]
 
 [^art_3-1]: SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_3-2]: Gemäss Mitteilung des Eidgenössischen Departements des Innern vom 18. April 1995 bedarf das Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 keiner Genehmigung durch den Bund, weil es nicht in direktem Zusammenhang mit der Durchführung der obligatorischen Krankenversicherung steht. 
+[^art_3-3]: SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-4]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
 ### § 4 Aufgaben der AHV-Zweigstellen <a id="art-4"></a>
 
-<sup>1</sup> Die AHV-Zweigstellen nehmen die in den Gemeinden anfallenden Aufgaben aus diesem Gesetz unter Aufsicht und nach Weisung der Ausgleichskasse wahr. Die Einwohnergemeinden tragen die damit verbundenen Verwaltungskosten.
+<sup>1</sup> Die AHV-Zweigstellen nehmen die in den Gemeinden anfallenden Aufgaben aus diesem Gesetz unter Aufsicht und nach Weisung der Ausgleichskasse wahr. Die Einwohnergemeinden tragen die damit verbundenen Verwaltungskosten. 3
 
-<sup>2</sup> Aufgabe der AHV-Zweigstellen ist es insbesondere, a. die Bevölkerung angemessen zu informieren und allgemeine Auskünfte im Einzelfall zu erteilen, b. die Gesuche für Prämienverbilligung entgegenzunehmen und zu registrieren sowie bei der Kontrolle des bundesrechtlichen Versicherungsobligatoriums mitzuwirken, 3
-
-c. die persönlichen Angaben der Versicherten zu prüfen und unvollständig ausgefüllte Gesuche gemäss § 15 zu ergänzen, d. weitere Aufgaben nach Weisung der Ausgleichskasse zu erfüllen.
+<sup>2</sup> Aufgabe der AHV-Zweigstellen ist es insbesondere, a. die Bevölkerung angemessen zu informieren und allgemeine Auskünfte im Einzelfall zu erteilen, b. bei der Kontrolle des bundesrechtlichen Versicherungsobligatoriums mitzuwirken,[^art_4-1] c. ...[^art_4-2] d. weitere Aufgaben nach Weisung der Ausgleichskasse zu erfüllen.
 
 <sup>3</sup> Die Aufsichtskommission für die Ausgleichskasse kann in begründeten Fällen bewilligen, dass Gemeinden die Aufgaben der AHV-Zweigstelle an eine Gemeindestelle für Krankenversicherung übertragen, wenn die Aufsichts- und Weisungsrechte der Ausgleichskasse sowie die ordnungsgemässe Durchführung des Gesetzes gewährleistet sind. Organe der Sozialhilfe dürfen nicht herangezogen werden.
+
+[^art_4-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
+[^art_4-2]: Aufgehoben durch Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
 ## II. Prämienverbilligung und obligatorische Krankenversicherung 
 
@@ -68,56 +75,59 @@ c. die persönlichen Angaben der Versicherten zu prüfen und unvollständig ausg
 
 <sup>2</sup> Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung, der bei getrennter Auszahlung nach Anzahl der berechtigten Personen aufgeteilt wird. Eine Teilzahlung darf in keinem Fall die anrechenbare Prämie der berechtigten Person übersteigen.
 
-<sup>3</sup> Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Jahres, für welches Prämienverbilligung beansprucht wird. Vorbehalten bleibt § 8a.[^art_5-1]
+<sup>3</sup> Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Jahres, für welches Prämienverbilligung beansprucht wird. Für Personen, die aus dem Ausland zuziehen, sind die persönlichen und familiären Verhältnisse im Zeitpunkt des Zuzuges massgebend. Vorbehalten bleibt § 8a.[^art_5-1]
 
-[^art_5-1]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
+[^art_5-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
-### § 6 Anrechenbare Prämien <a id="art-6"></a>
+### § 6[^art_6-1] <a id="art-6"></a>
 
-<sup>1</sup> Bei der Festsetzung der Prämienverbilligung sind unter Vorbehalt von Absatz 2 die im Kalenderjahr geschuldeten Prämien der Krankenpflege-Grundversicherung anrechenbar.
+Anrechenbare Prämien Für die Berechnung des Anspruchs auf Prämienverbilligung sind die Richtprämien massgebend, die der Regierungsrat pro Kalenderjahr festsetzt. Dabei orientiert sich der Regierungsrat an den Prämien der Krankenpflege-Grundversicherung. 4
 
-<sup>2</sup> Der Regierungsrat kann generelle Richtprämien für die Berechnung des Anspruchs auf Prämienverbilligung festlegen. Dabei orientiert er sich an den Prämien für die Krankenpflege-Grundversicherung.
+[^art_6-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
 ### § 7[^art_7-1] Anspruch auf Prämienverbilligung im Allgemeinen <a id="art-7"></a>
 
-<sup>1</sup> Anspruch auf Prämienverbilligung besteht unter Vorbehalt von Absatz 4, soweit die anrechenbaren Prämien einen bestimmten Prozentsatz des steuerbaren Einkommens zuzüglich 10 Prozent des steuerbaren Vermögens der anspruchsberechtigten Personen übersteigen. Die Prämien für Kinder und junge Erwachsene können unabhängig von den 4
+<sup>1</sup> Anspruch auf Prämienverbilligung besteht unter Vorbehalt von Absatz 6, soweit die Richtprämien einen bestimmten Prozentsatz des massgebenden Einkommens übersteigen. Die Prämien für Kinder und junge Erwachsene können unabhängig von den Einkommensverhältnissen verbilligt werden. Bei unteren und mittleren Einkommen sind die Prämien für Kinder und junge Erwachsene in Ausbildung um mindestens 50 Prozent zu verbilligen.
 
-Einkommensverhältnissen verbilligt werden. Bei unteren und mittleren Einkommen sind die Prämien für Kinder und junge Erwachsene in Ausbildung um mindestens 50 Prozent zu verbilligen.
+<sup>2</sup> Zur Bestimmung des massgebenden Einkommens im Sinn von Absatz 1 ist vom Nettoeinkommen gemäss der Steuerveranlagung auszugehen. Als Nettoeinkommen gelten die um die Aufwendungen nach den §§ 33–39 sowie 40 Absatz 1a–g des Steuergesetzes vom 22. November 1999[^art_7-2] verminderten steuerbaren Einkünfte. Hinzuzuzählen sind a. die Einkäufe in die berufliche Vorsorge und die Arbeitnehmeranteile der Beiträge von Selbständigerwerbenden an die berufliche Vorsorge im Sinn von § 40 Absatz 1d des Steuergesetzes, soweit sie einen durch Verordnung festzusetzenden Pauschalbetrag übersteigen, b. Beiträge an anerkannte Formen der Selbstvorsorge gemäss § 40 Absatz 1e des Steuergesetzes, c. verrechenbare Geschäftsverluste aus Vorjahren gemäss § 38 des Steuergesetzes, d. die im vereinfachten Abrechnungsverfahren versteuerten Einkünfte gemäss § 59a des Steuergesetzes, e. 10 Prozent des Reinvermögens; als Reinvermögen gilt das Vermögen vor Abzug der steuerfreien Beträge gemäss § 52 des Steuergesetzes. Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten (§ 40 Abs. 1h Steuergesetz) sowie ein Pauschalbetrag für Kinder und junge Erwachsene in Ausbildung.
 
-<sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere den Prozentsatz des steuerbaren Einkommens und die Einzelheiten der Verbilligung von Prämien für Kinder und junge Erwachsene, durch Verordnung. Er legt die Berechnung der Prämienverbilligung jährlich nach Massgabe der verfügbaren Mittel fest. Er hört die Gemeinden vorher in geeigneter Weise an. Die für die Prämienverbilligung zur Verfügung stehenden Beiträge des Kantons sind jährlich mindestens dem Landesindex der Konsumentenpreise anzupassen.[^art_7-2]
+<sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung, insbesondere den Prozentsatz des massgebenden Einkommens, den Pauschalabzug für Kinder und junge Erwachsene in Ausbildung, den Pauschalbetrag gemäss Absatz 2a und die Einzelheiten der Verbilligung von Prämien für Kinder und junge Erwachsene. Er kann den Prozentsatz des massgebenden Einkommens je nach Einkommenshöhe linear oder progressiv ausgestalten. Der Regierungsrat legt die Berechnung der Prämienverbilligung jährlich nach Massgabe der verfügbaren Mittel fest. Er hört die Gemeinden vorher in geeigneter Weise an. 5
 
-<sup>3</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss kantonalem Steuergesetz[^art_7-3]. Liegt die Steuerveranlagung mehr als drei Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen.
+<sup>4</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss Steuergesetz. Liegt die Steuerveranlagung mehr als vier Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen. Bei Personen, die aus dem Ausland zuziehen, ist die erste rechtsgültige Steuerveranlagung oder die Festsetzung des Quellensteuereinkommens des Zuzugsjahres abzuwarten.
 
-<sup>4</sup> Personen, die keine Steuererklärung einreichen, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
+<sup>5</sup> Personen, die keine Steuererklärung einreichen, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
 
-<sup>5</sup> Wird mit dem Abstellen auf die Steuerwerte der letzten rechtskräftigen Steuerveranlagung der Zweck der Prämienverbilligung offensichtlich nicht erreicht, können beim Entscheid die tatsächlichen Einkommens- und Vermögensverhältnisse berücksichtigt werden. Dies ist insbesondere der Fall, wenn steuerrechtlich bedingte Vorteile die tatsächliche wirtschaftliche Leistungsfähigkeit der gesuchstellenden Person offensichtlich verfälschen. Für Änderungen nach dem Entscheid bleibt § 8a vorbehalten.
+<sup>6</sup> Wird mit dem Abstellen auf die Steuerwerte der letzten rechtskräftigen Steuerveranlagung der Zweck der Prämienverbilligung offensichtlich nicht erreicht, können beim Entscheid die tatsächlichen Einkommens- und Vermögensverhältnisse berücksichtigt werden. Dies ist insbesondere der Fall, wenn steuerrechtlich bedingte Vorteile die tatsächliche wirtschaftliche Leistungsfähigkeit der gesuchstellenden Person offensichtlich verfälschen. Für Änderungen nach dem Entscheid bleibt § 8a vorbehalten.
 
-[^art_7-1]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
-[^art_7-2]: Fassung gemäss Änderung vom 25. Januar 2010, in Kraft seit dem 1. Juli 2011 (G 2011 185).
-[^art_7-3]: SRL Nr. 620
+<sup>7</sup> Die Prämienverbilligung darf die im Kalenderjahr geschuldeten Prämien für die Krankenpflege-Grundversicherung nicht übersteigen.
+
+[^art_7-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
+[^art_7-2]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 8 Sonderfälle <a id="art-8"></a>
 
 <sup>1</sup> Der Anspruch von Personen, die an der Quelle besteuert werden, wird aufgrund von 75 Prozent des der Quellensteuer zugrundeliegenden Einkommens berechnet.
 
-<sup>2</sup> Anrechenbare Prämien von Personen, die Ergänzungsleistungen zur AHV/IV beziehen, werden voll vergütet, sofern die Voraussetzungen von § 5 Absatz 3 erfüllt sind. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12–18 finden keine Anwendung.
+<sup>2</sup> Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Verbilligung der vollen Durchschnittsprämie gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^art_8-1], sofern die Voraussetzungen von § 5 Absätze 1 und 3 erfüllt sind. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12, 13 Absatz 1, 14, 15 und 17 Absatz 1 finden keine Anwendung.[^art_8-2]
 
-<sup>3</sup> Anrechenbare Prämien von Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes[^art_8-1] beziehen, werden voll vergütet. Der Anspruch besteht rückwirkend auch für die Zeit, für welche die versicherte Person gestützt auf Artikel 64a Absatz 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^art_8-2] betrieben wurde. 5
+<sup>3</sup> Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes vom 28. Oktober 1983[^art_8-3] beziehen, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen und für hilfebedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden.[^art_8-4] 6
 
-Die §§ 12–18 finden keine Anwendung. Diese Regelung gilt nicht für hilfsbedürftige vorläufig aufgenommene Personen und für hilfsbedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden.[^art_8-3]
+<sup>4</sup> In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen Eltern wohnen, haben mit diesen zusammen einen gemeinsamen Anspruch auf Prämienverbilligung im Sinn von § 5 Absatz 2. Der Anspruch wird aufgrund der Einkommen und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer Eltern berechnet.[^art_8-5]
 
-<sup>4</sup> In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen Eltern wohnen, haben mit diesen zusammen einen gemeinsamen Anspruch auf Prämienverbilligung im Sinn von § 5 Absatz 2. Der Anspruch wird aufgrund der Einkommen und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer Eltern berechnet.[^art_8-4]
+[^art_8-1]: SR 831.30
+[^art_8-2]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
+[^art_8-3]: SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_8-4]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
+[^art_8-5]: Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wird zu Absatz 4. 
 
-[^art_8-1]: SRL Nr. 892
-[^art_8-2]: SR 832.10
-[^art_8-3]: Fassung gemäss Änderung vom 7. November 2011, in Kraft seit dem 1. Oktober 2012 (G 2012 85).
-[^art_8-4]: Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wird zu Absatz 4. 
+### § 8a[^art_8a-1] Änderung der Verhältnisse <a id="art-8a"></a>
 
-### § 8a[^art_8a-1] <a id="art-8a"></a>
+<sup>1</sup> Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit dem 1. Januar des Jahres, für das Prämienverbilligung beansprucht wird, wesentlich geändert, wird die Prämienverbilligung auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst.
 
-Änderung der Verhältnisse Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit dem 1. Januar des Jahres, für das Prämienverbilligung beansprucht wird, wesentlich geändert, wird die Prämienverbilligung auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst.
+<sup>2</sup> Das Gesuch um Erhöhung der Prämienverbilligung ist spätestens am letzten Tag des Jahres einzureichen, für das eine Änderung der Verhältnisse geltend gemacht wird. Wird die Frist nicht eingehalten, wird die Änderung erst ab dem Jahr berücksichtigt, in dem das Gesuch eingereicht wurde.[^art_8a-2]
 
 [^art_8a-1]: Eingefügt durch Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
+[^art_8a-2]: Eingefügt durch Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
 ### § 9 Kontrolle der obligatorischen Krankenversicherung <a id="art-9"></a>
 
@@ -131,7 +141,7 @@ Die §§ 12–18 finden keine Anwendung. Diese Regelung gilt nicht für hilfsbed
 
 <sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes und durch die Beiträge des Kantons finanziert. Die Beiträge des Kantons werden zu 50 Prozent von den Gemeinden getragen.[^art_10-1]
 
-<sup>2</sup> Das Gesundheits- und Sozialdepartement[^art_10-2] macht die Bundesbeiträge geltend. 6
+<sup>2</sup> Das Gesundheits- und Sozialdepartement[^art_10-2] macht die Bundesbeiträge geltend. 7
 
 <sup>3</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern[^art_10-3].[^art_10-4]
 
@@ -142,30 +152,34 @@ Die §§ 12–18 finden keine Anwendung. Diese Regelung gilt nicht für hilfsbed
 
 ### § 10a[^art_10a-1] <a id="art-10a"></a>
 
-Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringlichen Prämien und Kostenbeteiligungen durch die Gemeinden richtet sich nach § 5 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_10a-2].
-
-[^art_10a-1]: Eingefügt durch Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
-[^art_10a-2]: SRL Nr. 865
+[^art_10a-1]: Aufgehoben durch Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
 ## III. Verfahren
+
+### § 10a[^art_10a-2] <a id="art-10a-2"></a>
+
+Grundsatz Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren bei Gesuchen um Prämienverbilligung nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^art_10a-3].
+
+[^art_10a-2]: Eingefügt durch Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
+[^art_10a-3]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 11 Information <a id="art-11"></a>
 
 <sup>1</sup> Die Ausgleichskasse und die AHV-Zweigstellen sorgen zusammen mit den Krankenversicherern für eine angemessene Information der Bevölkerung über die Möglichkeit der Prämienverbilligung.
 
-<sup>2</sup> Die Krankenversicherer haben ihren Versicherten im Kanton Luzern den für die Prämienverbilligung benötigten Ausweis über die Prämie der Krankenpflege-Grundversicherung kostenlos zuzustellen.
+<sup>2</sup> …[^art_11-1]
 
-### § 12 Anmeldung und Mitwirkungspflicht <a id="art-12"></a>
+[^art_11-1]: Aufgehoben durch Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
-<sup>1</sup> Personen, die Anspruch auf Prämienverbilligung erheben, haben bei der zuständigen AHV-Zweigstelle das Anmeldeformular und im Fall von § 6 Absatz 1 den Nachweis über die für die Krankenpflege-Grundversicherung geschuldeten Prämien einzureichen sowie die Auskünfte oder Ermächtigungen nach § 13 Absatz 1 zu erteilen.[^art_12-1]
+### § 12[^art_12-1] Anmeldung und Mitwirkungspflicht <a id="art-12"></a>
 
-<sup>2</sup> Die Anmeldung ist zusammen mit den nötigen Unterlagen bis Ende April bei der AHV-Zweigstelle der Gemeinde einzureichen, in der die versicherten Personen am 1. Januar des Jahres, für das der Anspruch geltend gemacht wird, ihren steuerrechtlichen Wohnsitz hatten.[^art_12-2] 7
+<sup>1</sup> Personen, die Anspruch auf Prämienverbilligung erheben, haben bei der Ausgleichskasse das Anmeldeformular einzureichen sowie die Auskünfte oder Ermächtigungen nach § 13 Absatz 1 zu erteilen.
 
-<sup>3</sup> Wird das Gesuch nach Ablauf der Frist gemäss Absatz 2 eingereicht, werden nur diejenigen Prämien verbilligt, die nach der Gesuchstellung fällig werden.[^art_12-3]
+<sup>2</sup> Die Anmeldung ist zusammen mit den nötigen Unterlagen spätestens Ende Oktober des Vorjahres vor dem Jahr, für das Anspruch auf Prämienverbilligung geltend gemacht wird, einzureichen.
 
-[^art_12-1]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
-[^art_12-2]: Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130).
-[^art_12-3]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
+<sup>3</sup> Wird das Gesuch erst im Jahr, für das Anspruch auf Prämienverbilligung geltend gemacht wird, eingereicht, werden nur diejenigen Prämien verbilligt, die nach der Gesuchstellung fällig werden. 8
+
+[^art_12-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
 ### § 13 Auskunfts- und Schweigepflicht <a id="art-13"></a>
 
@@ -173,95 +187,85 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 
 <sup>2</sup> Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinden, die Krankenversicherer sowie Stellen oder Personen, die anspruchsberechtigte Personen unterstützen, sind verpflichtet, den zuständigen Organen kostenlos die erforderlichen Auskünfte zu erteilen und die nötigen Unterlagen einzureichen.
 
-<sup>3</sup> Alle Personen, die mit der Durchführung dieses Gesetzes betraut sind, haben über ihre Wahrnehmungen Verschwiegenheit zu bewahren. Artikel 50 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ist sinngemäss anwendbar.
+<sup>3</sup> Die Krankenversicherer haben der Ausgleichskasse folgende Daten mitzuteilen: a. die bundesrechtlich vorgeschriebenen Daten, b. die Prämien der Krankenpflege-Grundversicherung, die für versicherte Personen mit Wohnsitz im Kanton geschuldet sind.[^art_13-1]
 
-### § 14 Prüfung der Anmeldung <a id="art-14"></a>
+<sup>4</sup> Alle Personen, die mit der Durchführung dieses Gesetzes betraut sind, haben über ihre Wahrnehmungen Verschwiegenheit zu bewahren. Artikel 33 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts ist anwendbar.[^art_13-2]
 
-<sup>1</sup> Die AHV-Zweigstelle prüft die eingereichten Anmeldungen auf Vollständigkeit, kontrolliert die Personalien und lässt durch das zuständige Steueramt die für die Berechnung des Anspruchs erforderlichen Steuerwerte eintragen und bestätigen.
+[^art_13-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
+[^art_13-2]: Eingefügt durch Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
-<sup>2</sup> Sie veranlasst die notwendigen Ergänzungen und zusätzlichen Abklärungen. Zu diesem Zweck kann sie die erforderlichen Daten von der Steuerdatenbank gemäss § 135 des Steuergesetzes[^art_14-1] beschaffen. Sie leitet die geprüften und allenfalls ergänzten Anmeldungen mit den nötigen Hinweisen an die Ausgleichskasse weiter. Dabei stellt sie der Ausgleichskasse die Daten auch in elektronischer Form zur Verfügung.[^art_14-2]
+### § 14[^art_14-1] <a id="art-14"></a>
 
-[^art_14-1]: SRL Nr. 620
-[^art_14-2]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
+Prüfung und Ergänzung der Anmeldung Die Ausgleichskasse prüft die Anmeldungen auf Vollständigkeit. Sie kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^art_14-2] und von der Steuerdatenbank gemäss § 135 des Steuergesetzes beschaffen.
+
+[^art_14-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
+[^art_14-2]: SRL Nr. 25
 
 ### § 15 Ergänzende Abklärungen <a id="art-15"></a>
 
-<sup>1</sup> Die Ausgleichskasse veranlasst die im Einzelfall nötigen zusätzlichen Abklärungen, die von der AHV-Zweigstelle nicht vorgenommen werden konnten. Sie setzt eine angemessene Nachfrist.
+<sup>1</sup> Die Ausgleichskasse veranlasst die im Einzelfall nötigen zusätzlichen Abklärungen. Sie setzt eine angemessene Nachfrist.[^art_15-1]
 
-<sup>2</sup> Werden die für die Beurteilung des Anspruchs erforderlichen zusätzlichen Auskünfte oder Ermächtigungen nach § 13 Absatz 1 nicht fristgemäss erteilt, ist der Anspruch auf Prämienverbilligung verwirkt. 8
+<sup>2</sup> Werden die für die Beurteilung des Anspruchs erforderlichen zusätzlichen Auskünfte oder Ermächtigungen nach § 13 Absatz 1 nicht fristgemäss erteilt, ist der Anspruch auf Prämienverbilligung verwirkt.
 
-<sup>3</sup> Die Ausgleichskasse hat die Nachfrist durch Verfügung festzusetzen und dabei ausdrücklich auf die bei Ablauf der Nachfrist eintretende Verwirkung des Anspruchs hinzuweisen.
+<sup>3</sup> Die Ausgleichskasse hat die Nachfrist durch Verfügung festzusetzen und dabei ausdrücklich auf die bei Ablauf der Nachfrist eintretende Verwirkung des Anspruchs hinzuweisen. 9
 
-### § 16 Drittauszahlung <a id="art-16"></a>
+[^art_15-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
-<sup>1</sup> Zur Gewährleistung der zweckmässigen Verwendung der Prämienbeiträge können a. Behörden, Amtsstellen, Sozialdienste, Angehörige oder Dritte, welche Prämien der obligatorischen Krankenpflegeversicherung von Versicherten übernehmen, oder b. Krankenversicherer, bei denen fällige Prämien für die obligatorische Krankenpflegeversicherung einzelner Versicherter ausstehen, bei der Ausgleichskasse die Drittauszahlung des Anspruchs im Einzelfall beantragen.[^art_16-1]
+### § 16[^art_16-1] <a id="art-16"></a>
 
-<sup>2</sup> Eine Drittauszahlung gemäss Absatz 1 kann nur erfolgen, wenn durch Dritte bezahlte Prämien, Vorschüsse auf Prämien oder aber ausstehende Prämien nachgewiesen sind. Krankenversicherer können ein Gesuch um Drittauszahlung stellen, bevor sie gegen den Schuldner oder die Schuldnerin das Vollstreckungsverfahren einleiten.[^art_16-2]
+[^art_16-1]: Aufgehoben durch Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
-<sup>3</sup> Eine Drittauszahlung auf Wunsch der anspruchsberechtigten Personen kann erfolgen, wenn dies ohne Mehraufwendungen möglich ist und der zweckmässigen Verwendung der Mittel dient.
+### § 17[^art_17-1] Entscheid und Meldungen <a id="art-17"></a>
 
-[^art_16-1]: Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130).
-[^art_16-2]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
+<sup>1</sup> Die Ausgleichskasse entscheidet über den Anspruch auf Prämienverbilligung mit Verfügung. Wird ein Gesuch gutgeheissen, teilt sie den anspruchsberechtigten Personen die Höhe der Prämienverbilligung mit.
 
-### § 17 Berechnung, Mitteilung und Anzeige <a id="art-17"></a>
+<sup>2</sup> Die Ausgleichskasse meldet den zuständigen Krankenversicherern ab Januar des Jahres, für das Anspruch auf Prämienverbilligung geltend gemacht wird, periodisch die für die Direktauszahlung bundesrechtlich vorgeschriebenen Daten. Bezieht eine Person wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes, geht eine Kopie der Meldung an die zuständige Gemeinde.
 
-<sup>1</sup> Die Ausgleichskasse berechnet die Prämienverbilligung aufgrund der geprüften und allenfalls ergänzten Anmeldungen.
+<sup>3</sup> Der Krankenversicherer teilt der Ausgleichskasse innert einer vom Regierungsrat festzusetzenden Frist mit, ob er die Meldung einer bei ihm versicherten Person zuordnen kann. Die Mitteilung enthält die bundesrechtlich vorgeschriebenen Daten. Innerhalb einer vom Regierungsrat festzusetzenden Frist meldet der Krankenversicherer der Ausgleichskasse zudem wesentliche Änderungen im Verhältnis zwischen ihm und der versicherten Person.
 
-<sup>2</sup> Sie teilt den anspruchsberechtigten Personen die Höhe und die Auszahlungsart mit. Gleichzeitig zeigt sie den Institutionen sowie den Personen, die eine Drittauszahlung nach § 16 beanspruchen, die bevorstehende Auszahlung an.[^art_17-1]
+[^art_17-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
-[^art_17-1]: Fassung gemäss Änderung vom 19. Juni 2006, in Kraft seit dem 1. Januar 2007 (G 2006 201).
+### §§ 18 und 19[^art_18-1] <a id="art-18"></a> <a id="art-19"></a>
 
-### § 18 Einsprache <a id="art-18"></a>
+[^art_18-1]: Aufgehoben durch Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
-<sup>1</sup> Die anspruchsberechtigten Personen können innert 10 Tagen seit Erhalt der Mitteilung bei der Ausgleichskasse begründete Einsprache erheben, wenn sie mit der Berechnung des Anspruchs oder mit der vorgesehenen Auszahlung nicht einverstanden sind.
+### § 20[^art_20-1] Auszahlung und Verzinsung <a id="art-20"></a>
 
-<sup>2</sup> Die zuständige AHV-Zweigstelle sowie Institutionen und Personen, die eine Drittauszahlung gemäss § 16 verlangt haben, teilen der Ausgleichskasse offenkundige Mängel innert 10 Tagen nach Erhalt einer Anzeige mit. 9
+<sup>1</sup> Ist gegen die Verfügung gemäss § 17 Absatz 1 keine Einsprache erhoben worden oder ist eine Verfügung in Rechtskraft erwachsen, veranlasst die Ausgleichskasse die Auszahlung der Prämienverbilligung an den jeweiligen Krankenversicherer.
 
-### § 19 Verfügung <a id="art-19"></a>
+<sup>2</sup> Die Auszahlung erfolgt bargeldlos. Der Regierungsrat kann die Auszahlung geringfügiger Beträge ausschliessen.
 
-<sup>1</sup> Die Ausgleichskasse erlässt eine Verfügung, wenn a. keine Prämienverbilligung ausgerichtet werden kann, b. über eine Einsprache entschieden werden muss, c. die Prämienverbilligung ganz oder teilweise an Dritte ausbezahlt wird, d. zu Unrecht ausgerichtete Leistungen zurückgefordert werden, e. dies von anspruchsberechtigten Personen verlangt wird, f. nach Bundesrecht obligatorisch zu versichernde Personen einem Krankenversicherer zugewiesen werden müssen.
+<sup>3</sup> Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, sind weder Vergütungs- noch Verzugszinsen geschuldet.
 
-<sup>2</sup> Vom Erlass einer Verfügung kann abgesehen werden, wenn gegen eine Mitteilung keine Einsprache erhoben oder eine Einsprache einvernehmlich erledigt wurde.
+<sup>4</sup> Die Krankenversicherer legen der Ausgleichskasse die Jahresrechnung über die erhaltenen Zahlungen für die Prämienverbilligung bis zu einem durch den Regierungsrat zu bestimmenden Termin vor. Der Inhalt der Jahresrechnung richtet sich nach dem Bundesrecht. 10
 
-<sup>3</sup> Die Verfügung ist den Betroffenen sowie den Personen und Institutionen, die Einsprache erhoben haben, zuzustellen.
+<sup>5</sup> Die Ausgleichskasse hat den jeweiligen Krankenversicherern periodisch Zusammenstellungen der bei ihnen versicherten Personen zu liefern, die Prämienverbilligung erhalten haben. Die Zusammenstellungen haben die Daten gemäss § 13 Absatz 3a zu enthalten.
 
-### § 20 Auszahlung und Verzinsung <a id="art-20"></a>
-
-<sup>1</sup> Ist gegen die Mitteilung keine Einsprache erhoben worden oder eine Verfügung in Rechtskraft erwachsen, veranlasst die Ausgleichskasse die Auszahlung der Prämienverbilligung.
-
-<sup>2</sup> Die individuelle Auszahlung der Prämienverbilligung erfolgt in der Regel im Laufe des Bestimmungsjahres bargeldlos in einem Betrag. Der Regierungsrat kann die Auszahlung geringfügiger Beträge ausschliessen.
-
-<sup>3</sup> Die direkte Auszahlung an die zuständigen Versicherer ist zulässig. Die dafür notwendigen Daten dürfen an die Versicherer weitergegeben werden. Diese bringen die Prämienverbilligung von den Prämien des laufenden Jahres in Abzug und weisen sie gegenüber den Versicherten im Einzelfall aus.[^art_20-1]
-
-<sup>4</sup> Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, sind weder Vergütungs- noch Verzugszinsen geschuldet.[^art_20-2]
-
-[^art_20-1]: Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wird zu Absatz 4. 
-[^art_20-2]: Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. August 1998 (G 1998 130), wurde Absatz 3 eingefügt. Der bisherige Absatz 3 wird zu Absatz 4. 
+[^art_20-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
 ### § 21 Rückerstattung <a id="art-21"></a>
 
-<sup>1</sup> Leistungen aufgrund dieses Gesetzes, die zu Unrecht ausgerichtet wurden, sind von der Ausgleichskasse bei den Personen, Behörden oder Institutionen, welche sie bezogen haben, zurückzufordern.
+<sup>1</sup> Leistungen aufgrund dieses Gesetzes, die zu Unrecht ausgerichtet wurden, sind durch die Ausgleichskasse vom Krankenversicherer zurückzufordern, dem sie ausbezahlt wurden.[^art_21-1]
 
-<sup>2</sup> Der Rückforderungsanspruch verjährt innert eines Jahres nach dem Zeitpunkt, in dem die Ausgleichskasse vom Sachverhalt Kenntnis erhielt. 10
+<sup>2</sup> Der Rückforderungsanspruch verjährt innert eines Jahres nach dem Zeitpunkt, in dem die Ausgleichskasse vom Sachverhalt Kenntnis erhielt.
 
 <sup>3</sup> Der Rückforderungsanspruch verwirkt in der Regel fünf Jahre nach der Auszahlung. Wurde die unrechtmässige Auszahlung durch eine strafbare Handlung verursacht, für welche eine längere strafrechtliche Verjährungsfrist gilt, ist diese Frist auch für die Verwirkung des Anspruchs auf Rückforderung der Prämienverbilligung massgebend.
 
+[^art_21-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
+
 ## IV. Schlussbestimmungen
 
-### § 22 Rechtsschutz <a id="art-22"></a>
+### § 22[^art_22-1] <a id="art-22"></a>
 
-<sup>1</sup> Gegen Verfügungen der Ausgleichskasse kann innert 30 Tagen seit Zustellung bei der Ausgleichskasse zuhanden des Kantonsgerichtes[^art_22-1] Beschwerde eingereicht werden.
+Das Recht auf Einsprache und Beschwerde richtet sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts.
 
-<sup>2</sup> Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_22-2].
-
-[^art_22-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
-[^art_22-2]: SRL Nr. 40
+[^art_22-1]: Fassung gemäss Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
 ### § 23 Strafbestimmungen <a id="art-23"></a>
 
-<sup>1</sup> Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch[^art_23-1] vorliegt, wird bestraft, wer[^art_23-2] a. sich durch unwahre oder unvollständige Angaben oder in anderer Weise der Versicherungspflicht ganz oder teilweise entzieht, b. durch unwahre oder unvollständige Angaben oder in anderer Weise für sich oder andere Leistungen nach diesem Gesetz, die ihm nicht zukommen, erwirkt, c. als Durchführungsorgan im Sinn dieses Gesetzes seine Pflichten, namentlich die Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht.
+<sup>1</sup> Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch[^art_23-1] vorliegt, wird bestraft, wer[^art_23-2] a. sich durch unwahre oder unvollständige Angaben oder in anderer Weise der Versicherungspflicht ganz oder teilweise entzieht, b. durch unwahre oder unvollständige Angaben oder in anderer Weise für sich oder andere Leistungen nach diesem Gesetz, die ihm nicht zukommen, erwirkt, c. als Durchführungsorgan im Sinn dieses Gesetzes seine Pflichten, namentlich die Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht. 11
 
-<sup>2</sup> Mit Busse wird bestraft, wer[^art_23-3] a. in Verletzung der Auskunftspflicht unwahre Auskunft erteilt oder die Auskunft verweigert, b. sich der Auskunftspflicht nach § 13 entzieht. 11
+<sup>2</sup> Mit Busse wird bestraft, wer[^art_23-3] a. in Verletzung der Auskunftspflicht unwahre Auskunft erteilt oder die Auskunft verweigert, b. sich der Auskunftspflicht nach § 13 entzieht.
 
 [^art_23-1]: SR 311.0
 [^art_23-2]: Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
@@ -284,6 +288,16 @@ Uneinbringliche Prämien und Kostenbeteiligungen Die Übernahme von uneinbringli
 <sup>2</sup> Die Anmeldefrist kann aus wichtigen Gründen bis zum 31. Juli 1995 verlängert werden.
 
 <sup>3</sup> Ansprüche, die nach Ablauf der Fristen angemeldet werden, sind verwirkt.
+
+### § 25a[^art_25a-1] Übergangsbestimmung der Änderung vom 28. Januar 2013 <a id="art-25a"></a>
+
+<sup>1</sup> Der Regierungsrat kann die Aufgabe, die Gesuche um Prämienverbilligung entgegenzunehmen, durch Verordnung den AHV-Zweigstellen übertragen. In diesem Fall regelt er das Verfahren, insbesondere die damit verbundenen Aufgaben der AHV-Zweigstellen.
+
+<sup>2</sup> Die Prämienverbilligung für das Jahr 2013 wird nach bisherigem Recht durchgeführt.
+
+<sup>3</sup> Verfahren, die im Zeitpunkt des Inkrafttretens der Änderung vom 28. Januar 2013 beim Kantonsgericht hängig sind, sind nach bisherigem Verfahrensrecht zu erledigen. 12
+
+[^art_25a-1]: Eingefügt durch Änderung vom 28. Januar 2013, in Kraft seit dem 1. Juli 2013 (G 2013 149).
 
 ### § 26 <a id="art-26"></a>
 
