@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130501/de"
-version_date: "2013-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130701/de"
+version_date: "2013-07-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Mai 2013)
+vom 18. Dezember 1987 (Stand am 1. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -485,13 +485,11 @@ Eine im Ausland ausgesprochene Verschollen- oder Todeserklärung wird in der Sch
 
 #### II. Anwendbares Recht
 
-##### Art. 44 <a id="art-44"></a>
+##### Art. 44[^art_44-1] <a id="art-44"></a>
 
-<sup>1</sup> Die materiell-rechtlichen Voraussetzungen der Eheschliessung in der Schweiz unterstehen schweizerischem Recht.
+Die Eheschliessung in der Schweiz untersteht schweizerischem Recht.
 
-<sup>2</sup> Sind die Voraussetzungen nach schweizerischem Recht nicht erfüllt, so kann die Ehe zwischen Ausländern geschlossen werden, wenn sie den Voraussetzungen des Heimatrechts eines der Brautleute entspricht.
-
-<sup>3</sup> Die Form der Eheschliessung in der Schweiz untersteht schweizerischem Recht.
+[^art_44-1]: Fassung gemäss Ziff. I 5 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185). 
 
 #### III. Eheschliessung im Ausland
 
@@ -506,13 +504,19 @@ Eine im Ausland ausgesprochene Verschollen- oder Todeserklärung wird in der Sch
 [^art_45-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1). 
 [^art_45-2]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288). 
 
-#### IV. Volljährigkeit
+#### IV. Ungültigerklärung der Ehe
 
 ##### Art. 45a[^art_45a-1] <a id="art-45a"></a>
 
-Minderjährige mit Wohnsitz in der Schweiz werden mit der Eheschliessung in der Schweiz oder mit der Anerkennung der im Ausland geschlossenen Ehe volljährig.
+<sup>1</sup> Für Klagen auf Ungültigerklärung der Ehe sind die schweizerischen Gerichte am Wohnsitz eines Ehegatten oder, wenn ein Wohnsitz in der Schweiz fehlt, am Eheschliessungsort oder am Heimatort eines Ehegatten zuständig.
 
-[^art_45a-1]: Eingefügt durch Ziff. II 2 des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169). Fassung gemäss Anhang Ziff. 13 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+<sup>2</sup> Die Klage untersteht schweizerischem Recht.
+
+<sup>3</sup> Für vorsorgliche Massnahmen und Nebenfolgen gelten die Artikel 62–64 sinngemäss.
+
+<sup>4</sup> Ausländische Entscheidungen, welche die Ungültigkeit einer Ehe feststellen, werden in der Schweiz anerkannt, wenn sie im Staat ergangen sind, in dem die Ehe geschlossen wurde. Ist die Klage durch einen Ehegatten eingereicht worden, gilt Artikel 65 sinngemäss.
+
+[^art_45a-1]: Eingefügt durch Ziff. II 2 des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169). Fassung gemäss Ziff. I 5 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185). 
 
 ### 2. Abschnitt: Wirkungen der Ehe im Allgemeinen
 
@@ -631,8 +635,9 @@ Der Ehevertrag ist formgültig, wenn er dem auf den Ehevertrag anwendbaren Recht
 
 ##### Art. 58 <a id="art-58"></a>
 
-<sup>1</sup> Ausländische Entscheidungen über güterrechtliche Verhältnisse werden in der Schweiz anerkannt: a. wenn sie im Wohnsitzstaat des beklagten Ehegatten ergangen sind oder wenn sie dort anerkannt werden;
+<sup>1</sup> Ausländische Entscheidungen über güterrechtliche Verhältnisse werden in der Schweiz anerkannt:
 
+- a. wenn sie im Wohnsitzstaat des beklagten Ehegatten ergangen sind oder wenn sie dort anerkannt werden;
 - b. wenn sie im Wohnsitzstaat des klagenden Ehegatten ergangen sind oder dort anerkannt werden, vorausgesetzt, der beklagte Ehegatte hatte seinen Wohnsitz nicht in der Schweiz;
 - c. wenn sie im Staat, dessen Recht nach diesem Gesetz anwendbar ist, ergangen sind oder wenn sie dort anerkannt werden, oder
 - d. wenn sie Grundstücke betreffen und am Ort der gelegenen Sache ergangen sind oder dort anerkannt werden.
@@ -708,33 +713,36 @@ Haben die Ehegatten keinen Wohnsitz in der Schweiz und ist einer von ihnen Schwe
 - b. wenn der beklagte Ehegatte sich der Zuständigkeit des ausländischen Gerichts vorbehaltlos unterworfen hat, oder
 - c. wenn der beklagte Ehegatte mit der Anerkennung der Entscheidung in der Schweiz einverstanden ist.
 
-#### Kapitel 3a:[^kapitel_3a_27_eingetragene_partnerschaft-1] Eingetragene Partnerschaft
+## 3a. Kapitel:[^3a_kapitel_28_eingetragene_partnerschaft-1] Eingetragene Partnerschaft[^3a_kapitel_28_eingetragene_partnerschaft-2]
 
-[^kapitel_3a_27_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288). 
+[^3a_kapitel_28_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004 (AS 
+[^3a_kapitel_28_eingetragene_partnerschaft-2]: Fassung gemäss Ziff. I 5 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185). 
 
-##### I. Anwendung des dritten Kapitels
+### I. Anwendung des dritten
 
-###### Art. 65a <a id="art-65a"></a>
+#### Art. 65a[^art_65a-1] <a id="art-65a"></a>
 
-Die Bestimmungen des dritten Kapitels gelten für die eingetragene Partnerschaft sinngemäss, mit Ausnahme der Artikel 43 Absatz 2 und 44 Absatz 2.
+Die Bestimmungen des dritten Kapitels gelten für die eingetragene Partnerschaft sinngemäss, mit Ausnahme von Artikel 43 Absatz 2.
 
-##### II. Zuständigkeit am Eintragungsort bei Auflösung
+[^art_65a-1]: Fassung gemäss Ziff. I 5 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185). 
 
-###### Art. 65b <a id="art-65b"></a>
+### II. Zuständigkeit am Eintragungsort bei Auflösung
+
+#### Art. 65b <a id="art-65b"></a>
 
 Haben die Partnerinnen oder Partner keinen Wohnsitz in der Schweiz und ist keine oder keiner von ihnen Schweizer Bürger, so sind für Klagen oder Begehren betreffend Auflösung der eingetragenen Partnerschaft die schweizerischen Gerichte am Eintragungsort zuständig, wenn es unmöglich oder unzumutbar ist, die Klage oder das Begehren am Wohnsitz einer der Personen zu erheben.
 
-##### III. Anwendbares Recht
+### III. Anwendbares Recht
 
-###### Art. 65c <a id="art-65c"></a>
+#### Art. 65c <a id="art-65c"></a>
 
 <sup>1</sup> Kennt das nach den Bestimmungen des dritten Kapitels anwendbare Recht keine Regeln über die eingetragene Partnerschaft, so ist schweizerisches Recht anwendbar; vorbehalten bleibt Artikel 49.
 
 <sup>2</sup> Zusätzlich zu den in Artikel 52 Absatz 2 bezeichneten Rechten können die Partnerinnen oder Partner das Recht des Staates wählen, in dem die Partnerschaft eingetragen worden ist.
 
-##### IV. Entscheidungen oder Massnahmen des Eintragungsstaats
+### IV. Entscheidungen oder Massnahmen des Eintragungsstaats
 
-###### Art. 65d <a id="art-65d"></a>
+#### Art. 65d <a id="art-65d"></a>
 
 Ausländische Entscheidungen oder Massnahmen werden in der Schweiz anerkannt, wenn:
 
@@ -1062,7 +1070,9 @@ Für Klagen auf Rückführung von Kulturgut nach Artikel 9 des Kulturgütertrans
 
 ### II. Anwendbares Recht
 
-#### Art. 99 <a id="art-99"></a>
+#### 1. Grundstücke
+
+##### Art. 99 <a id="art-99"></a>
 
 <sup>1</sup> Dingliche Rechte an Grundstücken unterstehen dem Recht am Ort der gelegenen Sache.
 
@@ -1094,7 +1104,7 @@ Rechtsgeschäftlicher Erwerb und Verlust dinglicher Rechte an Sachen im Transit 
 
 <sup>3</sup> Dem gutgläubigen Dritten kann der Bestand eines solchen Eigentumsvorbehalts nicht entgegengehalten werden.
 
-##### d. Eigentumsvorbehalt an Sachen, die ausgeführt werden
+##### d. Eigentumsvorbehalt an
 
 ###### Art. 103 <a id="art-103"></a>
 
@@ -1142,16 +1152,16 @@ Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeu
 
 <sup>1</sup> Ausländische Entscheidungen über dingliche Rechte an Grundstücken werden in der Schweiz anerkannt, wenn sie im Staat, in dem sie liegen, ergangen sind oder wenn sie dort anerkannt werden.
 
-<sup>2</sup> Ausländische Entscheidungen über dingliche Rechte an beweglichen Sachen werden in der Schweiz anerkannt:
+<sup>2</sup> Ausländische Entscheidungen über dingliche Rechte an beweglichen Sachen werden in der Schweiz anerkannt: a. wenn sie im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz hat; oder
 
-- a. wenn sie im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz hat; oder b. wenn sie im Staat, in dem die Sache liegt, ergangen sind, sofern der Beklagte dort seinen gewöhnlichen Aufenthalt hatte.
+- b. wenn sie im Staat, in dem die Sache liegt, ergangen sind, sofern der Beklagte dort seinen gewöhnlichen Aufenthalt hatte.
 - c. …[^art_108-1]
 
 [^art_108-1]: Aufgehoben durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, mit Wirkung seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). 
 
-## 7a. Kapitel:[^7a_kapitel_38_intermediärverwahrte_wertp-1] Intermediärverwahrte Wertpapiere
+## 7a. Kapitel:[^7a_kapitel_41_intermediärverwahrte_wertp-1] Intermediärverwahrte Wertpapiere
 
-[^7a_kapitel_38_intermediärverwahrte_wertp-1]: Eingefügt durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, in Kraft seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). Seit Inkrafttreten der 108a‒108d gilt das «Haager Übereinkommen vom 5. Juli 2006 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung» bis zum völkerrechtlichen Inkrafttreten als autonomes schweizerisches Recht (AS 2011 1771). Siehe den Text des Übereink. in Anhang 2 hiernach. 
+[^7a_kapitel_41_intermediärverwahrte_wertp-1]: Eingefügt durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, in Kraft seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). Seit Inkrafttreten der 108a‒108d gilt das «Haager Übereinkommen vom 5. Juli 2006 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung» bis zum völkerrechtlichen Inkrafttreten als autonomes schweizerisches Recht (AS 2011 1771). Siehe den Text des Übereink. in Anhang 2 hiernach. 
 
 ### I. Begriff
 
@@ -1629,9 +1639,9 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 [^art_149-1]: Fassung gemäss Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
 
-## 9a. Kapitel:[^9a_kapitel_55_trusts-1] Trusts
+## 9a. Kapitel:[^9a_kapitel_58_trusts-1] Trusts
 
-[^9a_kapitel_55_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551). 
+[^9a_kapitel_58_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551). 
 
 ### I. Begriff
 
@@ -2623,10 +2633,12 @@ Geschehen in Den Haag am 5. Juli 2006 in englischer und französischer Sprache, 
 
 <sup>1994</sup> 1634 Ziff. I 8.1 2876, 1995 146 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999 2262 Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (SR 142.31). 
 
-<sup>58</sup> Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008 (AS 2010 1739; BBl 2006 7221). Aufgehoben durch Ziff. II 2 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873). 
+Sachen, die aus-
 
-Datum des Inkrafttretens: 1. Januar 198996
+<sup>61</sup> Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008 (AS 2010 1739; BBl 2006 7221). Aufgehoben durch Ziff. II 2 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873). 
 
-<sup>96</sup> BRB vom 27. Okt. 1988 
+Datum des Inkrafttretens: 1. Januar 198999
 
-<sup>103</sup> Die Änderungen können unter AS 1988 1776 konsultiert werden.
+<sup>99</sup> BRB vom 27. Okt. 1988 
+
+<sup>106</sup> Die Änderungen können unter AS 1988 1776 konsultiert werden.
