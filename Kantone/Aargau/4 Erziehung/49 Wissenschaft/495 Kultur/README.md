@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [495.235](495.235%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Habsburg.md) | Museum Aargau Benutzungs- und Gebührenreglement Schloss Habsburg |  | 2013-07-01 | 2013-07-01 ([AG 2013/3-08](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/493/pdf_file)) |
 | [495.237](495.237%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Lenzburg.md) | Museum Aargau Benutzungs- und Gebührenreglement Schloss Lenzburg |  | 2013-07-01 | 2013-07-01 ([AG 2013/3-09](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/494/pdf_file)) |
 | [495.239](495.239%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Hallwyl.md) | Museum Aargau Benutzungs- und Gebührenreglement Schloss Hallwyl |  | 2013-07-01 | 2013-07-01 ([AG 2013/3-10](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/495/pdf_file)) |
+| [495.241](495.241%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Legion%C3%A4rspfad.md) | Museum Aargau Benutzungs- und Gebührenreglement Legionärspfad |  | 2013-07-01 | 2013-07-01 ([AG 2013/3-11](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/496/pdf_file)) |
 | [495.351](495.351%20Verordnung%20%C3%BCber%20die%20Verwaltung%20und%20Benutzung%20der%20Klosterkirche%20Wettingen.md) | Verordnung über die Verwaltung und Benutzung der Klosterkirche Wettingen | V Klosterkirche und Klosterhalbinsel Wettingen | 2005-09-01 | 2005-09-01 ([AG 2022/05-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1612/pdf_file)) |
