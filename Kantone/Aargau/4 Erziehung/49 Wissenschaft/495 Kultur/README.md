@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [495.223](495.223%20Aargauer%20Kunsthaus%20Benutzungs-%20und%20Geb%C3%BChrenreglement.md) | Aargauer Kunsthaus Benutzungs- und Gebührenreglement |  | 2009-10-23 | 2010-01-01 ([AG 2025/08-17](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1914/pdf_file)) |
 | [495.225](495.225%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Aargauer%20Kantonsbibliothek.md) | Benutzungs- und Gebührenreglement Aargauer Kantonsbibliothek |  | 2009-10-23 | 2010-01-01 |
 | [495.233](495.233%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Wildegg.md) | Museum Aargau Benutzungs- und Gebührenreglement Schloss Wildegg |  | 2013-07-01 | 2013-07-01 ([AG 2013/3-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/492/pdf_file)) |
+| [495.235](495.235%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Habsburg.md) | Museum Aargau Benutzungs- und Gebührenreglement Schloss Habsburg |  | 2013-07-01 | 2013-07-01 ([AG 2013/3-08](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/493/pdf_file)) |
 | [495.351](495.351%20Verordnung%20%C3%BCber%20die%20Verwaltung%20und%20Benutzung%20der%20Klosterkirche%20Wettingen.md) | Verordnung über die Verwaltung und Benutzung der Klosterkirche Wettingen | V Klosterkirche und Klosterhalbinsel Wettingen | 2005-09-01 | 2005-09-01 ([AG 2022/05-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1612/pdf_file)) |
