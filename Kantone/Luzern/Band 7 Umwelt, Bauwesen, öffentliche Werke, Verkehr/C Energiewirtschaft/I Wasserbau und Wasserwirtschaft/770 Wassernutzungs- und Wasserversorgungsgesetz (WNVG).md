@@ -4,7 +4,7 @@ nr: "770"
 title: "Wassernutzungs- und Wasserversorgungsgesetz"
 short: "WNVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/770"
-version_date: "2009-01-01"
+version_date: "2013-07-01"
 type: "Gesetz"
 adopted: "2003-01-20"
 in_force_since: "2005-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 770 Wassernutzungs- und Wasserversorgungsgesetz 
 
-## vom 20. Januar 2003* (Stand 1. Januar 2009)
+## vom 20. Januar 2003* (Stand 1. Juli 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 18. Juni 2002[^vom_20_januar_2003_stand_1_januar_2009-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 18. Juni 2002[^vom_20_januar_2003_stand_1_juli_2013-1],
 
 beschliesst:
 
-[^vom_20_januar_2003_stand_1_januar_2009-1]: GR 2002 1732
+[^vom_20_januar_2003_stand_1_juli_2013-1]: GR 2002 1732
 
 ## I. Allgemeine Bestimmungen
 
@@ -85,7 +85,7 @@ Private Wasservorkommen Privat sind alle Wasservorkommen, die nicht unter § 3 A
 
 <sup>4</sup> Der Regierungsrat kann in der Verordnung Ausnahmen von der Konzessionspflicht festlegen.
 
-<sup>5</sup> Vorbehalten bleiben a.  die Nutzung von Quellwasser nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907[^art_7-1] , b. die Nutzungen nach den §§ 55 ff. 4
+<sup>5</sup> Vorbehalten bleiben a.  die Nutzung von Quellwasser nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907[^art_7-1], b. die Nutzungen nach den §§ 55 ff. 4
 
 [^art_7-1]: SR 210
 
@@ -109,7 +109,7 @@ Verfahren Auf das Verfahren finden die nachstehenden §§ 10, 15 und 17–25 sin
 
 <sup>2</sup> Das Departement prüft, ob die Gesuchsunterlagen für die Beurteilung genügen. Der Regierungsrat regelt das Nähere.
 
-<sup>3</sup> Das Konzessionsverfahren ist mit den übrigen Verfahren, namentlich dem Bewilligungsverfahren für Bauten und Anlagen nach dem Planungs- und Baugesetz vom 7. März 1989[^art_10-1] , zu koordinieren.
+<sup>3</sup> Das Konzessionsverfahren ist mit den übrigen Verfahren, namentlich dem Bewilligungsverfahren für Bauten und Anlagen nach dem Planungs- und Baugesetz vom 7. März 1989[^art_10-1], zu koordinieren.
 
 [^art_10-1]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -146,7 +146,7 @@ Verfahren Auf das Verfahren finden die nachstehenden §§ 10, 15 und 17–25 sin
 
 <sup>2</sup> Eine Konzession setzt voraus, dass a. die gesetzlichen Vorschriften, insbesondere über den Schutz der Wasservorkommen, eingehalten werden, b. der vorgesehenen Nutzung keine überwiegenden öffentlichen und privaten Interessen entgegenstehen, c. bei einer Wasserentnahme der Bedarf an der Nutzung des Wassers ausgewiesen ist.
 
-<sup>3</sup> Mit der Erteilung der Konzession ist zugleich über alle weiteren in der gleichen Sache erforderlichen Bewilligungen kantonaler Behörden zu entscheiden, einschliesslich des Erlasses von Schutzzonen nach dem Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991[^art_14-1] . Ausnahmsweise kann das Verfahren so aufgeteilt werden, dass eine Konzession vor den weiteren Bewilligungen erteilt wird, wobei diese ausdrücklich vorzubehalten sind.
+<sup>3</sup> Mit der Erteilung der Konzession ist zugleich über alle weiteren in der gleichen Sache erforderlichen Bewilligungen kantonaler Behörden zu entscheiden, einschliesslich des Erlasses von Schutzzonen nach dem Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991[^art_14-1]. Ausnahmsweise kann das Verfahren so aufgeteilt werden, dass eine Konzession vor den weiteren Bewilligungen erteilt wird, wobei diese ausdrücklich vorzubehalten sind.
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
 
@@ -216,7 +216,7 @@ Sicherungs- und Wiederherstellungsarbeiten Sofern nichts anderes festgelegt ist,
 
 #### § 25 <a id="art-25"></a>
 
-Ergänzende Anwendung Die Ausnützung der Wasserkraft richtet sich ergänzend nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916[^art_25-1] .
+Ergänzende Anwendung Die Ausnützung der Wasserkraft richtet sich ergänzend nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916[^art_25-1].
 
 [^art_25-1]: SR 721.80
 
@@ -228,9 +228,11 @@ Nutzungsgebühr und Wasserzins Inhaber und Inhaberinnen von Bewilligungen und Ko
 
 #### § 27 Nutzungsgebühr für Wasserentnahmen <a id="art-27"></a>
 
-<sup>1</sup> Die Nutzungsgebühr für Wasserentnahmen beträgt 30 Rappen bis 4 Franken pro Minutenliter der Leistung der Entnahmevorrichtung.
+<sup>1</sup> Die Nutzungsgebühr für Wasserentnahmen beträgt 1 bis 8 Franken pro Minutenliter der Leistung der Entnahmevorrichtung.[^art_27-1]
 
 <sup>2</sup> Wasserentnahmen bis 50 Minutenliter oder maximal 15000 Kubikmeter im Jahr sind von der Nutzungsgebühr befreit.
+
+[^art_27-1]: Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Juli 2013 (G 2013 227).
 
 #### § 28 <a id="art-28"></a>
 
@@ -272,7 +274,7 @@ Wasserzins für die Ausnützung der Wasserkraft Für die Ausnützung der Wasserk
 
 #### § 32 Versorgungsumfang <a id="art-32"></a>
 
-<sup>1</sup> Die Versorgung ist innerhalb der Bauzonen im Sinn des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_32-1]  zu erfüllen.
+<sup>1</sup> Die Versorgung ist innerhalb der Bauzonen im Sinn des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_32-1] zu erfüllen.
 
 <sup>2</sup> Sie kann auch ausserhalb der Bauzonen vorgesehen werden, soweit dies mit verhältnismässigem Aufwand möglich ist.
 
@@ -314,7 +316,7 @@ Wasserzins für die Ausnützung der Wasserkraft Für die Ausnützung der Wasserk
 
 <sup>2</sup> Durchleitungsrechte sind rechtlich zu sichern. Der Regierungsrat kann das Enteignungsrecht erteilen.
 
-<sup>3</sup> Der Brandschutz durch Hydrantenanlagen oder andere Löscheinrichtungen richtet sich nach dem Gesetz über den Feuerschutz vom 5. November 1957[^art_37-1] .
+<sup>3</sup> Der Brandschutz durch Hydrantenanlagen oder andere Löscheinrichtungen richtet sich nach dem Gesetz über den Feuerschutz vom 5. November 1957[^art_37-1].
 
 [^art_37-1]: SRL Nr. 740
 
@@ -344,7 +346,7 @@ Wasserzins für die Ausnützung der Wasserkraft Für die Ausnützung der Wasserk
 
 <sup>5</sup> Bestehen in einer Gemeinde mehrere Versorgungsträger, obliegt ihr die Koordination. Wo es das öffentliche Interesse erfordert, sorgt sie dafür, dass gemeinsame Anlagen erstellt und betrieben werden. Der Regierungsrat kann das Enteignungsrecht erteilen.[^art_40-3]
 
-<sup>6</sup> Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004 [^art_40-4] und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962[^art_40-5] .[^art_40-6]
+<sup>6</sup> Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004[^art_40-4] und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962[^art_40-5] .[^art_40-6]
 
 [^art_40-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 [^art_40-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
@@ -393,7 +395,7 @@ b. Anlagen zu erstellen oder zu unterhalten sind, an denen vorwiegend eine Gemei
 
 <sup>3</sup> Das zuständige Departement entscheidet im Streitfall. 14
 
-<sup>4</sup> Im Übrigen gilt das Enteignungsgesetz vom 29. Juni 1970[^art_45-1]
+<sup>4</sup> Im Übrigen gilt das Enteignungsgesetz vom 29. Juni 1970[^art_45-1].
 
 [^art_45-1]: SRL Nr. 730
 
@@ -448,7 +450,7 @@ besteht für die Dauer von zwei Jahren seit Fälligkeit an den betreffenden Grun
 
 <sup>1</sup> Die kantonalen Behörden erheben für besondere Dienstleistungen (Stellungnahmen, Auskünfte usw.) und Entscheide Gebühren gemäss der kantonalen Gebührengesetzgebung.
 
-<sup>2</sup> Die Gebührenerhebung und der Rechtsschutz richten sich nach den Bestimmungen des Gebührengesetzes vom 14. September 1993[^art_52-1] , soweit nicht das Gesetz über die Verwaltungsrechtspflege zur Anwendung gelangt.
+<sup>2</sup> Die Gebührenerhebung und der Rechtsschutz richten sich nach den Bestimmungen des Gebührengesetzes vom 14. September 1993[^art_52-1], soweit nicht das Gesetz über die Verwaltungsrechtspflege zur Anwendung gelangt.
 
 [^art_52-1]: SRL Nr. 680
 
@@ -485,13 +487,17 @@ besteht für die Dauer von zwei Jahren seit Fälligkeit an den betreffenden Grun
 
 <sup>2</sup> Die zuständige Behörde passt das Verzeichnis der anerkannten Nutzungen innerhalb von fünf Jahren an. Bei wesentlichen Änderungen erlässt sie nötigenfalls einen beschwerdefähigen Entscheid.
 
-### § 57 Verwaltungsgebühr <a id="art-57"></a>
+### § 57[^art_57-1] Verwaltungsgebühr <a id="art-57"></a>
 
 <sup>1</sup> Die Inhaber und Inhaberinnen von anerkannten Wassernutzungen gemäss § 55 unterliegen der Nutzungsgebühr und dem Wasserzins (§ 26) nicht. Sie haben eine jährliche Verwaltungsgebühr zu entrichten.
 
-<sup>2</sup> Die Gebühr beläuft sich auf 100 bis 8000 Franken für jede anerkannte Wassernutzung.
+<sup>2</sup> Die Verwaltungsgebühr für anerkannte Grundwasserfassungen und -nutzungen gemäss § 55 Absatz 1a beträgt 4 Franken pro Minutenliter der anerkannten Leistung der Entnahmevorrichtung, mindestens jedoch 100 Franken.
 
-<sup>3</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+<sup>3</sup> Die Verwaltungsgebühr für anerkannte Wasserkraftnutzungen gemäss § 55 Absatz 1b beläuft sich auf 100 bis 8000 Franken.
+
+<sup>4</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+
+[^art_57-1]: Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Juli 2013 (G 2013 227).
 
 ### § 58 <a id="art-58"></a>
 
@@ -507,7 +513,7 @@ Ablauf unbefristeter Bewilligungen und Konzessionen für Wassernutzungen
 
 <sup>2</sup> Die zuständige Behörde stellt die Nutzungsgebühren und den Wasserzins (§§ 26 ff.) sowie die Verwaltungsgebühren (§ 57) ab dem Inkrafttreten des Gesetzes in Rechnung. Die gebührenpflichtige Person kann innert 30 Tagen seit Zustellung der Rechnung einen beschwerdefähigen Entscheid verlangen. Gegen den Entscheid kann innert 30 Tagen Einsprache erhoben werden.
 
-<sup>3</sup> Im Übrigen gilt das kantonale Gebührengesetz[^art_59-1] .
+<sup>3</sup> Im Übrigen gilt das kantonale Gebührengesetz[^art_59-1]. 18
 
 [^art_59-1]: SRL Nr. 680
 
@@ -515,16 +521,14 @@ Ablauf unbefristeter Bewilligungen und Konzessionen für Wassernutzungen
 
 ### § 60 <a id="art-60"></a>
 
-Aufhebung von Gesetzen Folgende Gesetze werden aufgehoben: a. Gesetz über die Nutzung des Grundwassers vom 14. September 1965[^art_60-1] , 18
-
-b. Wasserversorgungsgesetz vom 20. September 1971[^art_60-2]
+Aufhebung von Gesetzen Folgende Gesetze werden aufgehoben: a. Gesetz über die Nutzung des Grundwassers vom 14. September 1965[^art_60-1], b. Wasserversorgungsgesetz vom 20. September 1971[^art_60-2].
 
 [^art_60-1]: G XVI 672 (SRL Nr. 769)
 [^art_60-2]: G XVIII 112 (SRL Nr. 770)
 
 ### § 61 <a id="art-61"></a>
 
-Änderung von Gesetzen Folgende Gesetze werden gemäss Anhang[^art_61-1]  geändert: a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_61-2] , b. Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^art_61-3] , c. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979[^art_61-4] .
+Änderung von Gesetzen Folgende Gesetze werden gemäss Anhang[^art_61-1] geändert: a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_61-2], b. Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^art_61-3], c. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979[^art_61-4].
 
 [^art_61-1]: Die Erlassänderungen, die der Grosse Rat am 20. Januar 2003 zusammen mit dem Wassernutzungs- und Wasserversorgungsgesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Juni 2003 in der Gesetzessammlung veröffentlicht wurde (G 2003 181). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
 [^art_61-2]: SRL Nr. 40
