@@ -3,60 +3,65 @@ canton: "LU"
 nr: "740c"
 title: "Verordnung über die Einteilung der Kaminfegerkreise"
 link: "https://www.lexfind.ch/fe/de/tol/11343"
-version_date: "2013-01-01"
+version_date: "2013-07-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 740c Verordnung über die Einteilung der Kaminfegerkreise 
+# Nr. 740c Verordnung über die Einteilung der Kaminfegerkreise
 
-## vom 28. September 1993* (Stand 1. Januar 2013)
+## vom 28. September 1993 (Stand 1. Juli 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 130 Absatz 1 des Gesetzes über den Feuerschutz vom 5. November 1957[^vom_28_september_1993_stand_1_januar_201-1], beschliesst:
+gestützt auf § 130 Absatz 1 des Gesetzes über den Feuerschutz vom 5. November 1957[^vom_28_september_1993_stand_1_juli_2013-1],
 
-[^vom_28_september_1993_stand_1_januar_201-1]: SRL Nr. 740
+beschliesst:
 
-### § 1[^art_1-1] <a id="art-1"></a>
+[^vom_28_september_1993_stand_1_juli_2013-1]: SRL Nr. 740 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 1993 368 
+
+### § 1 * <a id="art-1"></a>
 
 2
 
-Stadt Luzern Südlicher Teil des linken Ufers mit der Grenze Obergrundstrasse– Sälistrasse–im Bergli–Sälihalde–Gigeliwald Kreis 6 Gemeinde Emmen (nur Teil südlich der Seetalstrasse von Zollhaus bis Ende Schwanderhofstrasse) Stadt Luzern Westlicher Teil des linken Ufers mit der Grenze Kasernenplatz– Hirschengraben–Obergrundstrasse–Sälistrasse–im Bergli–Sälihalde– Gigeliwald sowie Ortsteil Littau<sup>3</sup> Kreis 7 Gemeinden Greppen, Meggen, Udligenswil, Vitznau, Weggis, Enklave Stadt Luzern am Bürgenstock Kreis 8 Gemeinden Malters, Schwarzenberg, Kriens (nur Postkreis Obernau und Teilgebiet mit der Grenze Obernauerstrasse–Wichlernstrasse), Werthenstein (nur Postkreis Schachen) Kreis 9 Gemeinde Emmen (ausgenommen Teil südlich der Seetalstrasse von Zollhaus bis Ende Schwanderhofstrasse) Kreis 10 Gemeinden Ballwil, Gisikon, Hochdorf, Hohenrain, Honau und Inwil<sup>4</sup> Kreis 11 Gemeinden Buchrain, Dierikon, Ebikon, Meierskappel und Root Kreis 12 Gemeinden Aesch, Altwis, Ermensee, Eschenbach, Hitzkirch, Rain, Römerswil und Schongau<sup>5</sup> Kreis 13 Gemeinden Beromünster, Büron, Eich, Rickenbach und Schlierbach<sup>6</sup> Kreis 14 Gemeinden Geuensee, Nottwil, Oberkirch, Schenkon und Sursee Kreis 15 Gemeinden Hildisrieden, Neuenkirch, Rothenburg und Sempach Kreis 16 Gemeinden Buttisholz, Ruswil und Wolhusen Kreis 17 Aufgehoben Kreis 18 Gemeinden Hergiswil, Menznau und Willisau<sup>7</sup> Kreis 19 Gemeinden Alberswil, Ettiswil, Fischbach, Gettnau, Grossdietwil (ohne Enklaven), Luthern, Ufhusen und Zell<sup>8</sup> Kreis 20 Gemeinden Egolzwil, Grosswangen, Mauensee, Nebikon, Schötz und Wauwil Kreis 21 Gemeinden Knutwil, Reiden (ohne Gemeindeteil Richenthal), Triengen und Wikon<sup>9</sup> Kreis 22 Gemeinden Altbüron, Altishofen, Dagmersellen, Ebersecken, Pfaffnau, Reiden (Gemeindeteil Richenthal) und Roggliswil sowie die beiden Enklaven der Gemeinde Grossdietwil<sup>10</sup>
+i. Kreis 9: Gemeinde Emmen k. Kreis 10: aufgehoben l. Kreis 11: Gemeinden Buchrain, Dierikon, Ebikon, Gisikon, Honau, Inwil, Meierskappel und Root m. Kreis 12: Gemeinden Aesch, Altwis, Ballwil, Ermensee, Eschenbach, Hitzkirch, Hochdorf, Hohenrain, Römerswil und Schongau n. * Kreis 13: Gemeinden Beromünster, Büron, Eich, Rickenbach und Schlierbach o. Kreis 14: Gemeinden Geuensee, Nottwil, Oberkirch, Schenkon und Sursee p. Kreis 15: Gemeinden Hildisrieden, Neuenkirch, Rain, Rothenburg und Sempach q. Kreis 16: Gemeinden Buttisholz, Ruswil und Wolhusen r. Kreis 17: aufgehoben s. Kreis 18: Gemeinden Hergiswil, Menznau und Willisau t. * Kreis 19: Gemeinden Alberswil, Ettiswil, Fischbach, Gettnau, Grossdietwil (ohne Enklaven), Luthern, Ufhusen und Zell u. Kreis 20: Gemeinden Egolzwil, Grosswangen, Mauensee, Nebikon, Schötz und Wauwil v. Kreis 21: Gemeinden Knutwil, Reiden (ohne Gemeindeteil Richenthal), Triengen und Wikon w. Kreis 22: Gemeinden Altbüron, Altishofen, Dagmersellen, Ebersecken, Pfaffnau, Reiden (Gemeindeteil Richenthal) und Roggliswil sowie die beiden Enklaven der Gemeinde Grossdietwil x. Kreis 23: Gemeinden Doppleschwand, Entlebuch, Hasle, Romoos und Werthenstein (ausgenommen Postkreis Schachen) y. * Kreis 24: Gemeinden Escholzmatt-Marbach, Flühli und Schüpfheim z. Kreis 25: aufgehoben
 
-<sup>3</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).</sup>
+### §
 
-<sup>4</sup> <sup>Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).</sup>
+2 Aufhebung bisherigen Rechts
 
-<sup>5</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup>
+<sup>1</sup> Der Beschluss des Regierungsrates über die Kaminfegerkreise vom 28. Juni 1985<sup>2</sup> wird aufgehoben.
 
-<sup>6</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup>
+### §
 
-<sup>7</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).</sup>
+3 Inkrafttreten
 
-<sup>8</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup>
+<sup>1</sup> Die Verordnung tritt am 1. Oktober 1993 in Kraft. Sie ist zu veröffentlichen.
 
-<sup>9</sup> <sup>Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).</sup>
+<sup>2</sup> <sup>Der Beschluss wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.</sup> 3
 
-<sup>10</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).</sup> 3
+Änderungstabelle - nach Paragraf
 
-Kreis 23 Gemeinden Doppleschwand, Entlebuch, Hasle, Romoos und Werthenstein (ausgenommen Postkreis Schachen) Kreis 24 Gemeinden Escholzmatt-Marbach, Flühli und Schüpfheim<sup>11</sup> Kreis 25 Aufgehoben
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 28.09.1993 | 01.10.1993 | Erstfassung | G 1993 368 |
 
-[^art_1-1]: Fassung gemäss Änderung vom 14. Juni 2005, in Kraft seit dem 1. Juli 2005 (G 2005 145).
+### § 1 <sup>08.05.2012</sup> <sup>01.07.2013</sup> <sup>geändert</sup> <sup>G 2012 113</sup> <a id="art-1"></a>
 
-### § 2 <a id="art-2"></a>
+| § 1 Abs. 1, n. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
+|---|---|---|---|---|
+| § 1 Abs. 1, t. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
+| § 1 Abs. 1, y. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
 
-Aufhebung bisherigen Rechts Der Beschluss des Regierungsrates über die Kaminfegerkreise vom 28. Juni 1985<sup>12</sup> wird aufgehoben.
+4
 
-### § 3 <a id="art-3"></a>
+Änderungstabelle - nach Beschlussdatum
 
-Inkrafttreten Die Verordnung tritt am 1. Oktober 1993 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 28. September 1993
-
-Im Namen des Regierungsrates Der Schultheiss: Huber Der Staatsschreiber: Baumeler
-
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 249).</sup>
-
-<sup>12</sup> <sup>Der Beschluss wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.</sup>
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 28.09.1993 | 01.10.1993 | Erlass | Erstfassung | G 1993 368 |
+| 08.05.2012 | 01.07.2013 | § 1 | geändert | G 2012 113 |
+| 04.12.2012 | 01.01.2013 | § 1 Abs. 1, n. | geändert | G 2012 349 |
+| 04.12.2012 | 01.01.2013 | § 1 Abs. 1, t. | geändert | G 2012 349 |
+| 04.12.2012 | 01.01.2013 | § 1 Abs. 1, y. | geändert | G 2012 349 |
