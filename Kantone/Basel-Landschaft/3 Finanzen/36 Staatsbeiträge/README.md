@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -31,3 +31,4 @@
 | [369.11](369.11%20Verordnung%20%C3%BCber%20den%20Swisslos%20Sportfonds.md) | Verordnung über den Swisslos Sportfonds |  | 2004-04-01 | 2011-01-01 |
 | [369.12](369.12%20Verordnung%20%C3%BCber%20den%20Baselbieter%20Sportpreis%20und%20die%20Anerkennungs%E2%80%A6%20%28Sportpreisverordnung%29.md) | Verordnung über den Baselbieter Sportpreis und die Anerkennungs- und Förderpreise für den Leistungs-, Breiten-, Gesundheits- und Vereinssport | Sportpreisverordnung | 2004-04-01 | 2004-04-01 |
 | [369.13](369.13%20Verordnung%20%C3%BCber%20den%20Preis%20f%C3%BCr%20anwendungsorientierte%20Forschung.md) | Verordnung über den Preis für anwendungsorientierte Forschung |  | 2004-09-01 | 2004-09-01 |
+| [369.14](369.14%20Verordnung%20%C3%BCber%20den%20Preis%20f%C3%BCr%20Baselbieter%20Freiwilligenarbeit%20im%20Sozialbereich.md) | Verordnung über den Preis für Baselbieter Freiwilligenarbeit im Sozialbereich |  | 2013-07-01 | 2013-07-01 |
