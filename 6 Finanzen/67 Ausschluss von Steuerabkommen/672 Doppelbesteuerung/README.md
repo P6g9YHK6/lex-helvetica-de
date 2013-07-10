@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Erlasse
 
@@ -45,6 +45,7 @@
 | [672.942.3](672.942.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Indien |  | 2011-10-07 | 2011-10-07 ([AS 2011 4615](https://fedlex.data.admin.ch/eli/oc/2011/660)) |
 | [672.946.3](672.946.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Japan |  | 2011-12-30 | 2011-12-30 ([AS 2011 6379](https://fedlex.data.admin.ch/eli/oc/2011/890)) |
 | [672.951.8](672.951.8%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Zusatzabkommens%20zur%20%C3%84nderung%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Zusatzabkommens zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Luxemburg |  | 2010-11-19 | 2010-11-19 ([AS 2010 5691](https://fedlex.data.admin.ch/eli/oc/2010/806)) |
+| [672.951.80](672.951.80%20Bundesbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20des%20Doppelbesteuerungsabkommens%20mit%20Luxemburg.md) | Bundesbeschluss vom 23. Dezember 2011 über eine Ergänzung des Doppelbesteuerungsabkommens zwischen der Schweiz und Luxemburg |  | 2013-07-11 | 2013-07-11 ([AS 2013 2467](https://fedlex.data.admin.ch/eli/oc/2013/519)) |
 | [672.954.5](672.954.5%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Doppelbesteuerungsabkommens%20mit%20Malta.md) | Bundesbeschluss vom 16. März 2012 über die Genehmigung eines Doppelbesteuerungsabkommens zwischen der Schweiz und Malta |  | 2012-07-06 | 2012-07-06 ([AS 2012 4107](https://fedlex.data.admin.ch/eli/oc/2012/480)) |
 | [672.956.3](672.956.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Mexiko |  | 2010-12-23 | 2010-12-23 ([AS 2010 6367](https://fedlex.data.admin.ch/eli/oc/2010/891)) |
 | [672.959.8](672.959.8%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Norwegen sowie des dazugehörigen Briefwechsels |  | 2010-12-22 | 2010-12-22 ([AS 2011 195](https://fedlex.data.admin.ch/eli/oc/2011/31)) |
