@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Erlasse
 
@@ -34,6 +34,7 @@
 | [414.31](414.31%20Zentralschweizer%20Fachhochschul-Vereinbarung%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011 | FHZ-Konkordat | 2000-02-05 | 2013-01-01 ([ZG 31/171](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/840/pdf_file)) |
 | [414.311](414.311%20Zentralschweizer%20Fachhochschul-Verordnung.md) | Zentralschweizer Fachhochschul-Verordnung |  | 2013-01-01 | 2013-01-01 ([ZG 2014/026](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2294/pdf_file)) |
 | [414.361](414.361%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
+| [414.361.1](414.361.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Aufhebung%20des%20PHZ-Konkordats%20per%2031.%20Juli%202013.md) | Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013 |  | 2013-08-01 | 2013-08-01 ([ZG 31/66](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/766/pdf_file)) |
 | [414.362](414.362%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-08-11 | 2001-08-11 |
 | [414.363](414.363%20Verordnung%20%C3%BCber%20Forschung%2C%20Entwicklung%20und%20Dienstleistungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Forschung, Entwicklung, Dienstleistungen | 2005-09-02 | 2005-09-02 |
 | [414.364](414.364%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Studierenden%E2%80%A6%20%28PHZ-Studierendenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz | PHZ-Studierendenverordnung | 2004-09-03 | 2009-04-02 |
