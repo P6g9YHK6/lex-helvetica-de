@@ -3,156 +3,219 @@ canton: "LU"
 nr: "539g"
 title: "Reglement über die wissenschaftlichen Assistentinnen und Assistenten an der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/539g"
-version_date: "2005-08-01"
+version_date: "2013-08-01"
 type: "Reglement"
 adopted: "2013-02-22"
 in_force_since: "2005-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-## Nr. 539g Reglement über die Wissenschaftlichen Mitarbeiterinnen und Mitarbeiter an der Universität Luzern 
+# Reglement über die wissenschaftlichen Assistentinnen und Assistenten an der Universität Luzern
 
-## vom 29. Juni 2005 * (Stand 1. August 2005)
+vom 22.02.2013 (Stand 01.08.2013)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1e des Universitätsgesetzes vom 17. Januar 2000[^vom_29_juni_2005_stand_1_august_2005-1] auf Antrag des Senats,
+gestützt auf § 16 Absatz 1e des Universitätsgesetzes vom 17. Januar 2000[^preamble-1],
+
+auf Antrag des Senats,
 
 beschliesst:
 
-[^vom_29_juni_2005_stand_1_august_2005-1]: SRL Nr. 539
+[^preamble-1]: SRL Nr. [539](https://srl.lu.ch/data/539/de)
 
-## I. Allgemeines
+## 1 Allgemeines
 
-### ,
+### § 1 Geltungsbereich <a id="art-1"></a>
 
-#### § 1 <a id="art-1"></a>
+<sup>1</sup> Dieses Reglement gilt für die wissenschaftlichen Assistentinnen und Assistenten der Universität Luzern gemäss § 30 Absätze 2 und 3 des Statuts der Universität Luzern vom 12. Dezember 2001[^art_1-1]. Werden durch die Regelungen auch drittmittelfinanzierte Forschungsmitarbeiterinnen und -mitarbeiter betroffen, sind die entsprechenden Bestimmungen analog anwendbar.
 
-2
+<sup>2</sup> Es regelt das Anstellungsverhältnis und konkretisiert die Rechte und Pflichten, wie sie sich aus dem kantonalen Personalrecht ergeben.
 
-#### § 2 <a id="art-2"></a>
+<sup>3</sup> Für Hilfsassistentinnen und -assistenten sowie wissenschaftliche Hilfskräfte gelten die Bestimmungen des Personalrechts.
 
-Grundsatz
+[^art_1-1]: SRL Nr. [539c](https://srl.lu.ch/data/539c/de)
 
-<sup>1</sup> Das Reglement orientiert sich im Grundsatz am Anspruch des Leitbildes der Universität Luzern[^art_2-1] , die akademischen Nachwuchskräfte zu fördern durch hohe Anforderungen, die Schaffung von Freiräumen, die Ermöglichung der Mitwirkung an Lehre und Forschung, die Übertragung von Verantwortung und die Erleichterung von Mobilität.
+### § 2 Grundsatz <a id="art-2"></a>
+
+<sup>1</sup> Das Reglement orientiert sich im Grundsatz am Anspruch des Leitbildes der Universität Luzern[^art_2-1], die akademischen Nachwuchskräfte zu fördern durch hohe Anforderungen, die Schaffung von Freiräumen, die Ermöglichung der Mitwirkung an Lehre und Forschung, die Übertragung von Verantwortung und die Erleichterung von Mobilität.
 
 <sup>2</sup> Der Realisierung der Chancengleichheit der Geschlechter ist durch geeignete Massnahmen besonders Rechnung zu tragen.
 
-[^art_2-1]: Das Leitbild der Universität Luzern wurde am 27. Juni 2001 auf Antrag des Senats durch den Universitätsrat genehmigt. 
+[^art_2-1]: Das Leitbild der Universität Luzern wurde am 27. Juni 2001 auf Antrag des Senats durch den Universitätsrat genehmigt.
 
-## II. Anstellungsverhältnis
+## 2 Anstellungsverhältnis
 
-### § 3 <a id="art-3"></a>
+### § 3 Anstellung <a id="art-3"></a>
 
-Anstellung Die Anstellung erfolgt durch die Rektorin oder den Rektor auf Vorschlag der Fakultät.
+<sup>1</sup> Die Anstellung erfolgt durch die Rektorin oder den Rektor auf Vorschlag der Fakultät.
 
-### § 4 <a id="art-4"></a>
+### § 4 Dauer <a id="art-4"></a>
 
-Dauer
+<sup>1</sup> Die Anstellungsdauer von wissenschaftlichen Assistentinnen und Assistenten beträgt drei bis fünf Jahre. In begründeten Ausnahmefällen kann mit der Zustimmung der Dekanin oder des Dekans eine kürzere oder längere Anstellungsdauer vereinbart werden.
 
-<sup>1</sup> Das Anstellungsverhältnis von Assistentinnen und Assistenten ist auf fünf Jahre befristet.
+<sup>2</sup> Die Anstellungsdauer von wissenschaftlichen Oberassistentinnen und Oberassistenten beträgt drei bis fünf Jahre. Eine Verlängerung ist gemäss § 5 Absatz 2 möglich. In begründeten Ausnahmefällen kann mit der Zustimmung der Dekanin oder des Dekans eine kürzere oder längere Anstellungsdauer vereinbart werden.
 
-<sup>2</sup> Bei Forschungsmitarbeitenden gilt die vereinbarte Projektdauer.
+<sup>3</sup> Bei Forschungsmitarbeitenden gilt die vereinbarte Projektdauer.
 
-<sup>3</sup> Promovierte wissenschaftliche Mitarbeiterinnen und Mitarbeiter werden für maximal fünf Jahre als Oberassistentinnen und Oberassistenten angestellt. Eine Verlängerung ist nur gemäss § 5 Absatz 2 möglich.
+### § 5 Erneute Anstellung <a id="art-5"></a>
 
-### 3
+<sup>1</sup> Wissenschaftliche Assistentinnen und Assistenten können, wenn die Frist ihrer ersten Anstellung abgelaufen ist und sie innerhalb dieser Frist promoviert wurden, auf gemeinsamen Antrag der Professorin oder des Professors und der -wissenschaftlichen Assistentin oder des wissenschaftlichen Assistenten für maximal die gleiche Dauer als wissenschaftliche Oberassistentin oder als wissenschaftlicher Oberassistent angestellt werden, ohne dass die Stelle zur Bewerbung ausgeschrieben wird.
 
-#### § 5 <a id="art-5"></a>
+<sup>2</sup> Wissenschaftliche Oberassistentinnen und Oberassistenten, welche die Habilitation innerhalb der Anstellungsdauer von fünf Jahren fertig erstellt haben, können für maximal zwei weitere Jahre angestellt werden.
 
-fünf Jahren als Oberassistentin oder Oberassistent angestellt werden, ohne dass die Stelle zur Bewerbung ausgeschrieben wird.
+<sup>3</sup> Wissenschaftliche Assistentinnen und Assistenten, die vor Ablauf ihrer Anstellung promoviert wurden, können entweder das bisherige Anstellungsverhältnis bis zum Ablauf der vorgesehenen Frist unverändert weiterführen oder auf gemeinsamen Antrag der Professorin oder des Professors und der wissenschaftlichen Assistentin oder des wissenschaftlichen Assistenten vorzeitig für die Dauer von maximal fünf Jahren als wissenschaftliche Oberassistentin oder als wissenschaftlicher Oberassistent angestellt werden, ohne dass die Stelle zur Bewerbung ausgeschrieben wird.
 
-### Stellenbesetzung
+### § 6 Stellenbesetzung <a id="art-6"></a>
 
-#### § 6 <a id="art-6"></a>
+<sup>1</sup> Die zu besetzenden Stellen von wissenschaftlichen Assistentinnen und Assistenten werden in der Regel öffentlich zur Bewerbung ausgeschrieben.
 
-<sup>1</sup> Die zu besetzenden Stellen von Wissenschaftlichen Mitarbeiterinnen und Mitarbeitern werden in der Regel öffentlich zur Bewerbung ausgeschrieben.
+<sup>2</sup> Voraussetzungen für die Anstellung von wissenschaftlichen Assistentinnen und Assistenten sind eine gute wissenschaftliche Qualifikation (akademische Abschlussprüfung in Form eines Diploms, eines Masters oder eines gleichwertigen Titels) sowie die persönliche Eignung.
 
-<sup>2</sup> Voraussetzungen für die Anstellung von Assistentinnen und Assistenten sind eine gute wissenschaftliche Qualifikation (akademische Abschlussprüfung in Form eines Diploms, eines Masters oder eines gleichwertigen Titels) sowie die persönliche Eignung.
+<sup>3</sup> Voraussetzungen für die Anstellung von wissenschaftlichen Oberassistentinnen und Oberassistenten sind die Promotion sowie die persönliche Eignung.
 
-<sup>3</sup> Voraussetzungen für die Anstellung von Oberassistentinnen und Oberassistenten sind die Promotion sowie die persönliche Eignung.
+### § 7 Anstellungs- und Ausbildungsabsprache <a id="art-7"></a>
 
-### Anstellungs- und Ausbildungsabsprache
+<sup>1</sup> Zu Beginn der Anstellung werden in einer schriftlichen Absprache zwischen der oder dem direkten Vorgesetzten und der wissenschaftlichen Assistentin oder dem wissenschaftlichen Assistenten die Aufgaben, die Gestaltung der Arbeitszeit, die Ausbildungsziele, die Forschungsziele, die Betreuungsmodalitäten und die Förderungsmassnahmen festgehalten. In dieser Anstellungs- und Ausbildungsabsprache werden die in den §§ 15–19 aufgeführten Aufgaben und Ansprüche der wissenschaftlichen Assistentinnen und Assistenten konkretisiert und erweitert.
 
-#### § 7 <a id="art-7"></a>
+<sup>2</sup> Diese Anstellungs- und Ausbildungsabsprache wird bei Anstellungsbeginn von beiden Parteien unterzeichnet. Besteht keine gültig unterzeichnete Anstellungs- und Ausbildungsabsprache, gelten die inhaltlichen Regelungen des vorliegenden Reglements.
 
-<sup>1</sup> Zu Beginn der Anstellung werden in einer schriftlichen Absprache zwischen der oder dem Vorgesetzten und der Wissenschaftlichen Mitarbeiterin oder dem Wissenschaftlichen Mitarbeiter die Pflichten, die Gestaltung der Arbeitszeit, die Ausbildungsziele, die Forschungsziele und die Betreuungsmodalitäten festgehalten.
+<sup>3</sup> Vor der definitiven Ausfertigung der Anstellungs- und Ausbildungsabsprache ist der zukünftigen wissenschaftlichen Assistentin oder dem zukünftigen wissenschaftlichen Assistenten dieses Reglement zuzustellen.
 
-<sup>2</sup> Die Anstellungs- und Ausbildungsabsprache wird anlässlich des Mitarbeitergesprächs überprüft und bei Bedarf angepasst.
+<sup>4</sup> Die Anstellungs- und Ausbildungsabsprache wird anlässlich der Laufbahngespräche bei Bedarf angepasst und neu vereinbart, namentlich wenn
 
-### Arbeitszeit
+- a. die wissenschaftliche Assistentin oder der wissenschaftliche Assistent eine neue Qualifikation erworben hat, die für die Ausübung der Tätigkeit im Rahmen der Anstellung relevant ist,
+- b. eine qualitative oder quantitative Veränderung der Aufgaben, der Ansprüche oder beider Bereiche vereinbart wird.
 
-#### § 8 <a id="art-8"></a>
+### § 8 Besonders zu berücksichtigende Aspekte <a id="art-8"></a>
+
+<sup>1</sup> Bei der Festlegung der Inhalte der Anstellungs- und Ausbildungsabsprache werden die Qualifikationen und die anzustrebenden Qualifikationsziele der wissenschaftlichen Assistentinnen und Assistenten berücksichtigt.
+
+<sup>2</sup> Ebenso wird der Förderung der Gleichstellung von Frau und Mann sowie der Situation von Personen mit Familienpflichten Rechnung getragen.
+
+### § 9 Weitere Förderungsmassnahmen <a id="art-9"></a>
+
+<sup>1</sup> Die Anstellungs- und Ausbildungsabsprache kann weitere Angaben darüber enthalten, wie die wissenschaftliche Assistentin oder der wissenschaftliche Assistent gefördert werden soll, namentlich zur wissenschaftlichen, zur didaktischen und zur allgemeinen Weiterbildung gemäss den §§ 20–23.
+
+### § 10 Laufbahngespräche <a id="art-10"></a>
+
+<sup>1</sup> Die Anstellungs- und Ausbildungsabsprache enthält Angaben darüber, in welchen Zeitabständen zwischen der wissenschaftlichen Assistentin oder dem wissenschaftlichen Assistenten und der vorgesetzten Person die berufliche Situation, die Leistung sowie die weiteren Qualifikationsziele und -schritte der wissenschaftlichen Assistentinnen und Assistenten besprochen werden. Solche Laufbahngespräche sind mindestens jedes Jahr durchzuführen; sie schliessen das Beurteilungs- und Fördergespräch gemäss § 60 des Personalgesetzes vom 26. Juni 2001[^art_10-1] ein; diese Gespräche sind schriftlich zu dokumentieren.
+
+[^art_10-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
+
+### § 11 Vorgehen im Falle von Uneinigkeiten und Verstössen <a id="art-11"></a>
+
+<sup>1</sup> Im Falle von Uneinigkeiten zwischen der wissenschaftlichen Assistentin oder dem wissenschaftlichen Assistenten und der vorgesetzten Person über den Inhalt der zu erstellenden oder anzupassenden Anstellungs- und Ausbildungsabsprache oder im Falle von Verstössen gegen die getroffenen Abmachungen kann die universitäre Ombudsstelle und bis zu deren Errichtung die von der Fakultät bezeichnete Anlaufstelle zur Beratung beigezogen werden. Alternativ kann die kantonale Schlichtungsstelle angegangen werden.
+
+<sup>2</sup> Auf Wunsch der wissenschaftlichen Assistentin oder des wissenschaftlichen Assistenten können auch allfällige Betreuerinnen oder Betreuer ihrer oder seiner wissenschaftlichen Arbeit zur Beratung beigezogen werden.
+
+<sup>3</sup> Bei Nichteinhaltung von Vereinbarungen mit der Ombudsstelle kann jede der betroffenen Personen an die Dekanin oder den Dekan gelangen. Die Beschwerdemöglichkeiten nach den allgemeinen Bestimmungen bleiben vorbehalten.
+
+### § 12 Arbeitszeit <a id="art-12"></a>
 
 <sup>1</sup> Das Anstellungspensum beträgt in der Regel 50 Stellenprozente eines Vollpensums.
 
 <sup>2</sup> Die Gestaltung der Arbeitszeit wird mit der oder dem Vorgesetzten im Rahmen der Anstellungs- und Ausbildungsabsprache schriftlich vereinbart.
 
-<sup>3</sup> Die Arbeitszeit wird flexibel gestaltet. Zeitlich befristete höhere Arbeitsbelastungen werden durch entsprechende Freizeit, in der Regel in der vorlesungsfreien Zeit, kompensiert.
+<sup>3</sup> Die Arbeitszeit wird flexibel gestaltet. Der Ausgleich der in der Anstellungs- und Ausbildungsabsprache vereinbarten Arbeitsanteile in Forschung, Lehre und weiteren Aufgaben soll in der Regel innerhalb eines akademischen Jahres erfolgen, spätestens jedoch im darauffolgenden Jahr.
 
 <sup>4</sup> Bei der Ausgestaltung der Arbeitszeit wird auf Personen mit Betreuungspflichten Rücksicht genommen. Die Universität sorgt im Rahmen ihrer Möglichkeiten für den Zugang zu Krippenplätzen.
 
-#### § 9 <a id="art-9"></a>
+### § 13 Mehrfachanstellungen <a id="art-13"></a>
 
-4
+<sup>1</sup> Bei Mehrfachanstellungen von wissenschaftlichen Assistentinnen und Assistenten wird für die Festlegung der Arbeitszeitanteile für Forschung und Lehre der gesamte Anstellungsumfang berücksichtigt.
 
-## III. Rechte und Pflichten
+<sup>2</sup> Erfolgt eine Teilzeitanstellung einer wissenschaftlichen Assistentin oder eines wissenschaftlichen Assistenten in Ergänzung zu einer Drittmittelanstellung, in deren Rahmen Arbeitszeit für die eigene Forschungsarbeit vereinbart ist, kann in der ergänzenden Anstellung von der Festlegung der Arbeitszeitanteile für Forschung und Lehre abgewichen werden. Dabei ist unter Berücksichtigung des gesamten Anstellungsumfangs den Bestimmungen der §§ 15–19 sinngemäss Rechnung zu tragen.
 
-### § 10 <a id="art-10"></a>
+### § 14 Besoldung <a id="art-14"></a>
 
-Pflichten
+<sup>1</sup> Die Besoldung der wissenschaftlichen Assistentinnen und Assistenten richtet sich nach der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_14-1].
 
-<sup>1</sup> Die Pflichten der Wissenschaftlichen Mitarbeiterinnen und Mitarbeiter werden in der Anstellungs- und Ausbildungsabsprache schriftlich vereinbart.
+<sup>2</sup> Bei drittmittelfinanzierten Anstellungen gilt die von der Drittmittelvergabestelle zugesprochene Besoldung.
 
-<sup>2</sup> Die Assistentinnen und Assistenten werden namentlich für folgende Aufgabenbereiche eingesetzt: a. Mithilfe bei der Lehrtätigkeit, b. bei genügender Qualifizierung eigenverantwortliche Lehrtätigkeit, c. Lehrmittelherstellung, d. Betreuung der Studierenden, e. Prüfungsaufsicht, -beisitz und Korrekturarbeiten, f. Mitarbeit in der fakultären und universitären Selbstverwaltung, g. Mitarbeit bei Forschungstätigkeiten und -projekten der zuständigen Professorin oder des zuständigen Professors, h. Verfassen von Publikationen in eigener oder in Koautorschaft mit der Professorin oder dem Professor, i. Mitarbeit bei der Planung und Organisation universitätsinterner Veranstaltungen (Tagungen u.Ä.).
+[^art_14-1]: SRL Nr. [73a](https://srl.lu.ch/data/73a/de)
 
-<sup>3</sup> Die Oberassistentinnen und -assistenten werden namentlich für folgende Aufgabenbereiche eingesetzt: a. eigenverantwortliche Lehr- und Forschungstätigkeit, b. Lehrmittelherstellung, c. Betreuung der Studierenden, d. Mitarbeit in der fakultären und universitären Selbstverwaltung, e. Verfassen von Publikationen in eigener oder in Koautorschaft mit der Professorin oder dem Professor, f. Planung und Organisation universitätsinterner Veranstaltungen (Tagungen u.Ä.), g. Lancierung von Forschungsprojekten, h. Mitarbeit bei Forschungs- und Lehrtätigkeiten der Professorin oder des Professors.
+## 3 Aufgaben und Ansprüche
 
-<sup>4</sup> Die drittmittelfinanzierten Forschungsmitarbeiterinnen und -mitarbeiter werden in ihrer Arbeitszeit nur für die Aufgabenbereiche gemäss Finanzierung eingesetzt. Werden sie für universitäre oder fakultäre Aufgaben herangezogen, erhalten sie eine besondere Entschädigung.
+### § 15 Aufgaben <a id="art-15"></a>
 
-### 5
+<sup>1</sup> Die Aufgaben der wissenschaftlichen Assistentinnen und Assistenten werden in der Anstellungs- und Ausbildungsabsprache schriftlich vereinbart.
 
-#### § 11 <a id="art-11"></a>
+<sup>2</sup> Assistierende und Oberassistierende werden für folgende Aufgabenbereiche eingesetzt:
 
-#### § 12 <a id="art-12"></a>
+- a. Lehre und Forschung gemäss den §§ 16–18,
+- b. Lehrmittelherstellung,
+- c. Betreuung der Studierenden,
+- d. Prüfungsaufsicht, -beisitz und Korrekturarbeiten,
+- e. Mitarbeit in der Selbstverwaltung der Universität und der Fakultät,
+- f. Mitarbeit bei Forschungs- und Lehrtätigkeiten der zuständigen Professorin oder des zuständigen Professors,
+- g. Verfassen von Publikationen in eigener oder in Koautorschaft mit der Professorin oder dem Professor,
+- h. Planung und Organisation universitätsinterner Veranstaltungen (Tagungen u.Ä.),
+- i. Lancierung von Forschungsprojekten.
 
-Beurteilungs- und Fördergespräch Mindestens einmal pro Jahr findet ein Beurteilungs- und Fördergespräch statt.
+<sup>3</sup> Diese Aufgaben erfolgen, abhängig von Qualifikation und Erfahrung, selbständig oder als Mithilfe des oder der Vorgesetzten.
 
-#### § 13 <a id="art-13"></a>
+<sup>4</sup> Die drittmittelfinanzierten Forschungsmitarbeiterinnen und -mitarbeiter können für fakultäre Aufgaben herangezogen werden, soweit dies mit den Anstellungsbedingungen der finanzierenden Institutionen vereinbar ist. Ein allfälliger weitergehender Beizug ist besonders zu entschädigen.
 
-Koautorschaft
+### § 16 Lehre <a id="art-16"></a>
 
-<sup>1</sup> Die Koautorschaft und die Autorschaft werden von den Fakultäten und der Universität Luzern gefördert.
+<sup>1</sup> Wissenschaftlichen Assistentinnen und Assistenten können unter Berücksichtigung ihrer Qualifikationsziele Lehraufgaben und andere Tätigkeiten im Zusammenhang mit der Lehre übertragen werden.
 
-<sup>2</sup> Bei wissenschaftlichen Publikationen sind alle Personen als Autorinnen und Autoren zu nennen, welche einen eigenständigen wissenschaftlichen Beitrag verfasst haben.
+<sup>2</sup> Wissenschaftliche Oberassistentinnen und Oberassistenten haben Anspruch darauf, in ihrem Anstellungsumfang selbständig Lehre zu halten.
+
+<sup>3</sup> Der Gesamtumfang der Lehraufgaben darf zwei Drittel der Arbeitszeit gemäss Anstellungsverfügung nicht übersteigen, vorbehältlich § 17.
+
+<sup>4</sup> Die Fakultäten schaffen für die Lehre von wissenschaftlichen Assistentinnen und Assistenten geeignete Veranstaltungsformen wie Übungen, Blockveranstaltungen oder geregelte Vorlesungsvertretungen. Dabei berücksichtigen sie die Qualifizierungsmöglichkeiten des akademischen Nachwuchses durch Lehre. Zudem wird die Möglichkeit geschaffen, die Lehrveranstaltungen evaluieren zu lassen.
+
+<sup>5</sup> In der Anstellungs- und Ausbildungsabsprache können weitere Rechte und Pflichten im Bereich der Lehre vereinbart werden.
+
+### § 17 Zusätzliche Lehraufträge <a id="art-17"></a>
+
+<sup>1</sup> Die Fakultäten können den wissenschaftlichen Assistentinnen und Assistenten in Ausnahmefällen zusätzliche Lehraufträge erteilen.
+
+<sup>2</sup> Diese Lehraufträge werden als zusätzliches Pensum vergütet. Es gelten die Honoraransätze für Lehrpersonen.
+
+<sup>3</sup> Sämtliche Lehrpensen von drittmittelfinanzierten wissenschaftlichen Forschungsmitarbeiterinnen und -mitarbeitern werden zusätzlich zur bereits bestehenden Anstellung vergütet.
+
+### § 18 Forschung und Lehre <a id="art-18"></a>
+
+<sup>1</sup> In der Anstellungsverfügung wird ein Arbeitszeitanteil bestimmt, der für eigene wissenschaftliche Forschung sowie für eigene Lehre bestimmt ist. Dieser Umfang ist so zu bemessen, dass bis zum Ende der vorgesehenen Anstellungsdauer ein wesentlicher Qualifikationsschritt gemacht werden kann und beträgt mindestens 30 Prozent der Arbeitszeit.
+
+<sup>2</sup> Doktorierende und Habilitierende widmen sich in dieser Zeit ihrer eigenen wissenschaftlichen Arbeit. Arbeit an der Professur wird angerechnet, wenn sie der eigenen Qualifikationsarbeit dient. Angerechnet werden auch Koautorschaften, die in einem fachnahen Gebiet erfolgen.
+
+<sup>3</sup> In der Anstellungs- und Ausbildungsabsprache können innerhalb dieses Rahmens weitere Rechte und Pflichten im Bereich der Forschung vereinbart werden.
+
+### § 19 Autorschaft und Koautorschaft <a id="art-19"></a>
+
+<sup>1</sup> Die Autorschaft und die Koautorschaft werden von der vorgesetzten Person, den Fakultäten und der Universität Luzern in Absprache mit der wissenschaftlichen Assistentin oder dem wissenschaftlichen Assistenten ermöglicht.
+
+<sup>2</sup> Bei wissenschaftlichen Publikationen sind alle Personen als Autorinnen und Autoren zu nennen, welche einen eigenständigen wissenschaftlichen Beitrag geleistet haben.
 
 <sup>3</sup> Die Bestimmungen des Urheberrechts bleiben vorbehalten.
 
-## IV. Förderungsmassnahmen
+## 4 Förderungsmassnahmen
 
-### § 14 <a id="art-14"></a>
-
-Wissenschaftliche Weiterbildung
+### § 20 Wissenschaftliche Weiterbildung <a id="art-20"></a>
 
 <sup>1</sup> Die wissenschaftliche Weiterbildung wird von der Universität als integrierender Teil der Nachwuchsförderung betrachtet.
 
-<sup>2</sup> Pro Kalenderjahr wird auf Antrag und im Rahmen der finanziellen Möglichkeiten der Universität über das Fakultätsbudget mindestens eine wissenschaftliche Weiterbildung (vorzugsweise aktiv, z.B. durch ein Referat) finanziell unterstützt, wobei mindestens 20 Prozent der direkten Kosten von den Antragstellerinnen und Antragstellern selbst zu tragen sind. Betragen die Kosten (Besoldung, Bildungskosten, Spesen) mehr als 5000 Franken, wird eine Weiterbildungsvereinbarung abgeschlossen. Nach den Veranstaltungen ist ein Kurzbericht zuhanden der Professur und des Dekanats von mindestens einer halben A4-Seite zu erstellen.
+<sup>2</sup> Pro Kalenderjahr wird auf Antrag und im Rahmen der finanziellen Möglichkeiten der Universität über das Fakultätsbudget mindestens eine wissenschaftliche Weiterbildung (vorzugsweise aktiv, z.B. durch ein Referat) finanziell unterstützt, wobei -maximal 20 Prozent der direkten Kosten von den Antragstellerinnen und Antragstellern selbst zu tragen sind. Betragen die Kosten (Besoldung, Bildungskosten, Spesen) mehr als 5000 Franken, wird eine Weiterbildungsvereinbarung abgeschlossen. Nach den Veranstaltungen ist ein Kurzbericht zuhanden der Professur und des Dekanats von mindestens einer halben A4-Seite zu erstellen.
 
 <sup>3</sup> Die Teilnahme wird mindestens zur Hälfte als Arbeitszeit angerechnet.
 
 <sup>4</sup> Die wissenschaftliche Weiterbildung von drittmittelfinanzierten Forschungsmitarbeitenden wird durch die Leitung des Forschungsprojekts geregelt und muss im Rahmen des Projektbudgets finanziert werden.
 
-### § 15 <a id="art-15"></a>
+### § 21 Didaktische Weiterbildung <a id="art-21"></a>
 
-6
+<sup>1</sup> Die Universität und die Fakultäten bieten didaktische Weiterbildungsprogramme an, die den Bedürfnissen der wissenschaftlichen Assistentinnen und Assistenten angepasst sind.
 
-<sup>4</sup> Die Teilnahme wird mindestens zur Hälfte als Arbeitszeit angerechnet.
+<sup>2</sup> Die internen und externen didaktischen Weiterbildungen werden von der Universität Luzern im Rahmen der finanziellen Möglichkeiten über die Fakultätsbudgets finanziert.
 
-<sup>5</sup> Die didaktische Weiterbildung von drittmittelfinanzierten Forschungsmitarbeitenden wird durch die Leitung des Forschungsprojekts geregelt und muss im Rahmen des Projektbudgets finanziert werden.
+<sup>3</sup> Wissenschaftliche Assistentinnen und Assistenten, die in der Lehre tätig sind, sind zur Teilnahme an der didaktischen Weiterbildung verpflichtet. Die Teilnahme wird mindestens zur Hälfte als Arbeitszeit angerechnet.
 
-### Allgemeine Weiterbildung
+<sup>4</sup> Die didaktische Weiterbildung von drittmittelfinanzierten Forschungsmitarbeitenden wird durch die Leitung des Forschungsprojekts geregelt und muss im Rahmen des Projektbudgets finanziert werden.
 
-#### § 16 <a id="art-16"></a>
+### § 22 Allgemeine Weiterbildung <a id="art-22"></a>
 
 <sup>1</sup> Die allgemeine Weiterbildung dient dem Erwerb oder der Erweiterung von berufsrelevanten Fähigkeiten.
 
@@ -162,70 +225,48 @@ Wissenschaftliche Weiterbildung
 
 <sup>4</sup> Die allgemeine Weiterbildung von drittmittelfinanzierten Forschungsmitarbeitenden wird durch die Leitung des Forschungsprojekts geregelt und muss im Rahmen des Projektbudgets finanziert werden.
 
-### Forschung
+### § 23 Präsentation der Leistungen und Projekte <a id="art-23"></a>
 
-#### § 17 <a id="art-17"></a>
+<sup>1</sup> Die Leistungen der wissenschaftlichen Assistentinnen und Assistenten werden im Jahresbericht der Universität Luzern in geeigneter Form dargestellt.
 
-Den Wissenschaftlichen Mitarbeiterinnen und Mitarbeitern wird für die eigene wissenschaftliche Forschung Arbeitszeit zugesprochen, soweit sie nicht als Koautorinnen oder als Koautoren an wissenschaftlichen Arbeiten der vorgesetzten Professorin oder des vorgesetzten Professors mitwirken können.
+<sup>2</sup> Die wissenschaftlichen Leistungen und Projekte der wissenschaftlichen Assistentinnen und Assistenten können in Absprache mit ihren Vorgesetzten auf den Webseiten der Universität präsentiert werden.
 
-### Lehraufträge
+## 5 Beendigung des Anstellungsverhältnisses
 
-#### § 18 <a id="art-18"></a>
+### § 24 Beendigung des befristeten Anstellungsverhältnisses <a id="art-24"></a>
 
-<sup>1</sup> Die Fakultäten können den Wissenschaftlichen Mitarbeiterinnen und Mitarbeitern Lehraufträge erteilen.
+<sup>1</sup> Das befristete Anstellungsverhältnis endet ohne Kündigung mit Ablauf der Befristung oder durch Beendigung im gegenseitigen Einvernehmen.
 
-<sup>2</sup> Die Lehraufträge können in das Anstellungsverhältnis integriert oder als zusätzliches Pensum vergütet werden. Es gelten die Honoraransätze für Lehrpersonen.
+<sup>2</sup> Die Universität kann ein Anstellungsverhältnis mit einer Frist von drei Monaten kündigen, wenn die wissenschaftliche Assistentin oder der wissenschaftliche Assistent das Dissertationsprojekt abbricht. Die entsprechende Kündigungsmöglichkeit besteht im Fall des Abbruchs des Habilitationsprojekts durch eine wissenschaftliche Oberassistentin oder einen wissenschaftlichen Oberassistenten.
 
-<sup>3</sup> Lehrpensen von drittmittelfinanzierten Wissenschaftlichen Mitarbeiterinnen und Mitarbeitern werden zusätzlich zur bereits bestehenden Anstellung vergütet.
+<sup>3</sup> Die Anstellung von drittmittelfinanzierten Forschungsmitarbeitenden wird bei vorzeitigem Wegfall der Fremdfinanzierung aufgelöst. Bei Bekanntwerden des vorzeitigen Wegfalls der Fremdfinanzierung wird die wissenschaftliche Assistentin oder der wissenschaftliche Assistent darüber unverzüglich in Kenntnis gesetzt.
 
-### 7
-
-#### § 19 <a id="art-19"></a>
-
-## V. Beendigung des Anstellungsverhältnisses
-
-### § 20 <a id="art-20"></a>
-
-Beendigung des befristeten Anstellungsverhältnisses
-
-<sup>1</sup> Das befristete Anstellungsverhältnis endet ohne Kündigung spätestens mit Ablauf der Befristung.
-
-<sup>2</sup> Die Anstellung von Assistentinnen und Assistenten wird bei Abbruch des Dissertationsprojektes in der Regel bis zum Ende des akademischen Studienjahres aufgelöst.
-
-<sup>3</sup> Die Anstellung von Oberassistentinnen und -assistenten wird bei Abbruch des Habilitationsprojektes in der Regel bis Ende des akademischen Studienjahres aufgelöst.
-
-<sup>4</sup> Die Anstellung von drittmittelfinanzierten Forschungsmitarbeitenden wird bei vorzeitigem Wegfall der Fremdfinanzierung aufgelöst.
-
-### § 21 <a id="art-21"></a>
-
-Beendigung durch Kündigung
+### § 25 Beendigung durch Kündigung durch die wissenschaftliche Assistentin oder den wissenschaftlichen Assistenten <a id="art-25"></a>
 
 <sup>1</sup> Die Kündigung hat schriftlich an die Rektorin oder den Rektor zu erfolgen.
 
 <sup>2</sup> Die Kündigungsfrist beträgt drei Monate. Vorbehalten bleibt eine Beendigung im gegenseitigen Einvernehmen.
 
-### § 22 <a id="art-22"></a>
+### § 26 Beendigung im gegenseitigen Einvernehmen <a id="art-26"></a>
 
-Beendigung im gegenseitigen Einvernehmen Das Anstellungsverhältnis kann jederzeit im gegenseitigen Einvernehmen beendet werden.
+<sup>1</sup> Das Anstellungsverhältnis kann jederzeit im gegenseitigen Einvernehmen beendet werden.
 
-### § 23 <a id="art-23"></a>
+### § 27 Arbeitszeugnis <a id="art-27"></a>
 
-Arbeitszeugnis
-
-<sup>1</sup> Die Wissenschaftlichen Mitarbeiterinnen und Mitarbeiter erhalten auf die Beendigung des Anstellungsverhältnisses hin ein qualifiziertes Arbeitszeugnis durch die Universität ausgestellt, verfasst durch die direkte Vorgesetzte oder den direkten Vorgesetzten.
+<sup>1</sup> Die wissenschaftlichen Assistentinnen und Assistenten erhalten auf die Beendigung des Anstellungsverhältnisses hin ein qualifiziertes Arbeitszeugnis durch die Universität ausgestellt, verfasst durch die direkte Vorgesetzte oder den direkten Vorgesetzten.
 
 <sup>2</sup> Auf Verlangen wird ein Zwischenzeugnis ausgestellt.
 
-## VI. Schlussbestimmungen
+## 6 Schlussbestimmungen
 
-### § 24 <a id="art-24"></a>
+### § 28 Aufhebung eines Erlasses <a id="art-28"></a>
 
-8
+<sup>1</sup> Das Reglement über die Wissenschaftlichen Mitarbeiterinnen und Mitarbeiter an der Universität Luzern vom 29. Juni 2005[^art_28-1] wird aufgehoben.
 
-### § 25 <a id="art-25"></a>
+[^art_28-1]: G 2005 242 (SRL Nr. 539g)
 
-Inkrafttreten Das Reglement tritt am 1. August 2005 in Kraft. § 5 Absatz 2 des Reglements tritt vorbehältlich des Erlasses von Sonderbestimmungen zum Personalrecht für die Universität Luzern durch den Regierungsrat in Kraft. Das Reglement ist zu veröffentlichen.
+### § 29 Inkrafttreten <a id="art-29"></a>
 
-Luzern, 29. Juni 2005
+<sup>1</sup> Dieses Reglement tritt am 1. August 2013 in Kraft. Es ist zu veröffentlichen.
 
-Im Namen des Universitätsrates Der Präsident: Dr. Anton Schwingruber Der Rektor: Prof. Dr. Markus Ries
+G 2013 205
