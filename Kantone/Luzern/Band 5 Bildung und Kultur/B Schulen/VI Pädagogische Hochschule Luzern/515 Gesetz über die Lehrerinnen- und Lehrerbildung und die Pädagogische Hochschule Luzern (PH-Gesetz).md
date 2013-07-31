@@ -4,295 +4,335 @@ nr: "515"
 title: "Gesetz über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern"
 short: "PH-Gesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/515"
-version_date: "2002-01-01"
+version_date: "2013-08-01"
 type: "Gesetz"
 adopted: "2012-12-10"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 515 Konkordat über die Pädagogische Hochschule Zentralschweiz (PHZ-Konkordat) 
+# Nr. 515 Gesetz über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern (PH-Gesetz) 
 
-## vom 15. Dezember 2000 * (Stand 1. Januar 2002)
+## vom 10. Dezember 2012* (Stand 1. August 2013)
+
+Der Kantonsrat des Kantons Luzern,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 29. Mai 2012[^vom_10_dezember_2012_stand_1_august_2013-1],
+
+beschliesst:
+
+[^vom_10_dezember_2012_stand_1_august_2013-1]: KR 2012 1560
 
 ## I. Allgemeines
 
-### Art. 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
-Zweck
+Grundsätze 2
 
-<sup>1</sup> Mit diesem Konkordat begründen die Kantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug die Pädagogische Hochschule Zentralschweiz als Kompetenzzentrum für die Grundausbildung der Lehrerinnen und Lehrer, für Weiterbildungen und Zusatzausbildungen, angewandte Forschung und Entwicklung sowie Dienstleistungen im Bildungsbereich.
+### § 2 <a id="art-2"></a>
 
-<sup>2</sup> Mit dem Konkordat regeln die Konkordatskantone die Zuständigkeit für die Diplomierung und Zertifizierung aller Ausbildungen, Weiterbildungen und Zusatzqualifikationen für Lehrerinnen und Lehrer.
+Einbettung der Lehrerinnen- und Lehrerbildung Die Lehrerinnen- und Lehrerbildung ist wie folgt in das Bildungswesen eingebettet:
 
-### Art. 2 <a id="art-2"></a>
+## II. Bildungsziele
 
-Rechtsnatur, Name und Sitz
+### § 3 <a id="art-3"></a>
 
-<sup>1</sup> Die Pädagogische Hochschule Zentralschweiz (PHZ) ist eine öffentlich-rechtliche Anstalt der Konkordatskantone mit eigener Rechtspersönlichkeit.
+Allgemeines Bildungsziel
 
-<sup>2</sup> Sitz der Pädagogischen Hochschule Zentralschweiz ist Luzern.
+<sup>1</sup> Ziel der Bildung ist die dauernde, gezielte und systematische Förderung des Wissens, des Könnens, der ethisch begründeten Handlungsorientierung, der Gemeinschaftsfähigkeit, der Lernfähigkeit und der Lernbereitschaft des Einzelnen im Hinblick auf eine sinnvolle Gestaltung des Lebens.
 
-### Art. 3 <a id="art-3"></a>
+<sup>2</sup> Bildung fördert die Reflexions-, Handlungs- und Entwicklungsfähigkeit der einzelnen Menschen, ihrer Gemeinschaften und der Gesellschaft.
 
-2
-
-a. bildet Lehrerinnen und Lehrer für die Volksschule aus; die Ausbildung ist praxis- und wissenschaftsorientiert zu gestalten; b. übernimmt Aufgaben im Bereich der Berufseinführung und bietet Weiterbildung und Zusatzausbildungen für Lehrerinnen und Lehrer aller Stufen an; c. kann weitere Ausbildungsaufgaben übernehmen für Berufe, welche dem Lehrberuf nahestehen; d. betreibt berufsfeldbezogene angewandte Forschung und Entwicklung; e. unterstützt die Konkordatskantone und die Bildungsdirektoren-Konferenz Zentralschweiz sowie weitere interessierte Kantone, Schulträger und Bildungsinstitutionen der Zentralschweiz bei der Weiterentwicklung des Bildungswesens, in der Bearbeitung pädagogischer Fragen sowie bei der Zusammenarbeit in Bildungsfragen auf regionaler und schweizerischer Ebene; f. erbringt Dienstleistungen für die Region, einzelne Kantone, Schulträger, Lehrpersonen und Dritte; g. wirkt mit bei der Qualifizierung und der Weiterbildung der in ihrem Bereich tätigen Dozentinnen und Dozenten und weiterer Bildungsfachleute.
-
-### Art. 4 <a id="art-4"></a>
-
-Teilschulen
-
-<sup>1</sup> Die Pädagogische Hochschule Zentralschweiz besteht aus Teilschulen in den Kantonen Luzern, Schwyz und Zug.
-
-<sup>2</sup> Die Teilschulen werden vom Standortkanton selbst oder im Auftrag des Standortkantons von einer privaten Trägerschaft geführt.
-
-<sup>3</sup> Absatz 1 kann mit Mehrheitsbeschluss des Konkordatsrates sowie mit Zustimmung des Parlaments des betreffenden Standortkantons geändert werden.
+<sup>3</sup> Sie befähigt Menschen, Leistungen zu erbringen, Eigenverantwortung zu übernehmen, das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin zu bewähren.
 
 ### 3
 
-#### Art. 5 <a id="art-5"></a>
+#### § 4 <a id="art-4"></a>
 
-Vertragliche Einbindung der Teilschulen
+Ziele der Lehrerinnen- und Lehrerbildung
 
-<sup>1</sup> Der Konkordatsrat schliesst mit dem Regierungsrat des Standortkantons jeder Teilschule einen Vertrag ab. Darin werden namentlich vereinbart und geregelt: a. die Trägerschaft der Teilschule; b. das Leistungsangebot der Teilschule; c. die Pflichten des Standortkantons und der Teilschule gegenüber der Pädagogischen Hochschule Zentralschweiz und ihren Organen; d. die Rechte des Standortkantons und der Trägerschaft der Teilschule in der Pädagogischen Hochschule Zentralschweiz und ihren Organen; e. die Grundsätze der finanziellen Abgeltung der am Ausbildungsstandort erbrachten Leistungen.
+## III. Pädagogische Hochschule Luzern
 
-<sup>2</sup> Der Standortkanton kann Aufträge an private Institutionen erteilen. Der Regierungsrat des Standortkantons regelt solche Aufträge in einem Vertrag mit der privaten Trägerschaft.
+## 1. Allgemeines
 
-### Institute
+### § 5 <a id="art-5"></a>
 
-#### Art. 6 <a id="art-6"></a>
+Rechtsform und Leistungsvereinbarung
 
-<sup>1</sup> Die Pädagogische Hochschule Zentralschweiz und ihre Teilschulen können für einzelne Aufgabengebiete Institute führen oder sich an Instituten beteiligen.
+<sup>1</sup> Die Pädagogische Hochschule Luzern (im Folgenden: pädagogische Hochschule) ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Luzern.
 
-<sup>2</sup> Der Konkordatsrat regelt das Nähere, insbesondere Trägerschaft, Tätigkeit, Finanzierung und Organisation eines Instituts.
+<sup>2</sup> Sie plant, regelt und führt ihre Angelegenheiten gestützt auf eine Leistungsvereinbarung im Rahmen von Verfassung und Gesetz.
 
-### Zusammenarbeit mit anderen Institutionen
+<sup>3</sup> Sie legt ihre Organisation in einem Statut fest, soweit dieses Gesetz keine Vorgaben macht.
 
-#### Art. 7 <a id="art-7"></a>
+### § 6 <a id="art-6"></a>
 
-<sup>1</sup> Die Pädagogische Hochschule Zentralschweiz und ihre Teilschulen arbeiten mit der Fachhochschule Zentralschweiz, mit anderen Pädagogischen Hochschulen sowie mit Universitäten zusammen. Sie können insbesondere mit anderen Hochschulen gemeinsame Institute führen, Studierenden anderer Hochschulen gemeinsam mit den eigenen Studierenden Lehrveranstaltungen anbieten, gemeinsam Dozierende anstellen, gemeinsame Forschungs- und Entwicklungsprojekte durchführen und die Infrastruktur gemeinsam nutzen.
+Aufgaben 4
 
-<sup>2</sup> Eine dauernde Übertragung von wesentlichen Teilaufgaben an Universitäten, andere Hochschulen oder Dritte ist durch einen Vertrag zu regeln, welcher der Genehmigung durch den Konkordatsrat bedarf.
+### § 7 <a id="art-7"></a>
 
-### Personal
+Forschungs- und Lehrfreiheit
 
-#### Art. 8 <a id="art-8"></a>
+<sup>1</sup> Die Freiheit von Forschung und Lehre ist gewährleistet.
 
-<sup>1</sup> Für die Teilschulen gilt unter dem Vorbehalt von Absatz 2 das Personalrecht des Standortkantons, für die Direktion das Personalrecht des Sitzkantons.
+<sup>2</sup> Die pädagogische Hochschule trifft Vorkehrungen, um die ethische Verantwortung der Wissenschaft sicherzustellen.
 
-<sup>2</sup> Der Konkordatsrat regelt für die Schulleitungen und die Dozierenden aller Teilschulen in einer Verordnung: a. die Anforderungen an deren berufliche Qualifikation; er berücksichtigt dabei die Anforderungen der Anerkennungsreglemente der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen; b. die Unterrichtsverpflichtung und den beruflichen Auftrag; c. die Entlöhnung; er orientiert sich hierfür am Lohnsystem des Kantons Luzern.
+### § 8 <a id="art-8"></a>
 
-<sup>3</sup> Die Bestimmungen der Verordnung gemäss Absatz 2 gelten auch für private Institutionen gemäss Artikel 5 Absatz 2. Diese haben die Verordnungsbestimmungen in ihre privatrechtliche Regelung des Anstellungsverhältnisses zu integrieren.
+Zusammenarbeit
 
-<sup>4</sup> Bei der Übernahme von Lehrpersonal bestehender Lehrerinnen- und Lehrerseminare wird bei der Entlöhnung der Besitzstand gewahrt.
+<sup>1</sup> Die pädagogische Hochschule arbeitet in ihrem Aufgabenbereich mit den Volksschulen, den Gymnasien, den Schulen der Berufsbildung, der Universität Luzern, der Hochschule Luzern (Fachhochschule Zentralschweiz), der Zentral- und Hochschulbibliothek, anderen pädagogischen Hochschulen sowie mit weiteren Institutionen, Organisationen und interessierten Dritten zusammen.
 
-#### Art. 9 <a id="art-9"></a>
+<sup>2</sup> Sie fördert den Austausch von Wissenschafterinnen und Wissenschaftern sowie von Studierenden.
 
-4
+## 2. Kantonale Behörden
 
-### Zulassung zum Studium
+### § 9 <a id="art-9"></a>
 
-#### Art. 10 <a id="art-10"></a>
-
-<sup>1</sup> Der Konkordatsrat regelt die Zulassung zum Studium im Rahmen der Anforderungen der Anerkennungsreglemente der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen.
-
-<sup>2</sup> Der Konkordatsrat kann für einzelne oder mehrere Studiengänge mangels Aufnahmekapazität befristete Zulassungsbeschränkungen erlassen, wenn a. die finanziellen Möglichkeiten eine Verbesserung der Aufnahmekapazität nicht zulassen und b. ein ordnungsgemässes Studium nicht sichergestellt ist sowie c. die Pädagogische Hochschule Zentralschweiz geeignete Massnahmen zur Vermeidung der Beschränkung ergriffen hat.
-
-<sup>3</sup> Bei Zulassungsbeschränkungen entscheidet die Eignung der Studienanwärterinnen und -anwärter. Diese wird vor Aufnahme des Studiums oder im Verlaufe des ersten Studienjahres durch ein vom Konkordatsrat festgelegtes Eignungs- und Vorprüfungsverfahren abgeklärt.
-
-<sup>4</sup> Melden sich für einen Studiengang einer Teilschule mehr Studierende an, als aufgrund der Ausbildungskapazität aufgenommen werden können, können Studierende einer anderen Teilschule zugeteilt werden. Der Konkordatsrat regelt das Verfahren und die Kriterien.
-
-### Regelung von Diplomen und Zertifikaten
-
-#### Art. 11 <a id="art-11"></a>
-
-<sup>1</sup> Der Konkordatsrat regelt für die Konkordatskantone abschliessend alle Ausbildungen, Weiterbildungen und Zusatzqualifikationen für Lehrerinnen und Lehrer der Vorschulstufe, der Primarstufe, der Sekundarstufen I und II sowie den Bereich der Sonderschulung, soweit diese nicht in die Zuständigkeit des Bundes fallen.
-
-<sup>2</sup> Er erlässt Verordnungen über die Studiengänge, in denen insbesondere der Studienabschluss mit Diplomen, Zertifikaten und Ausweisen, die Anerkennung ausländischer Abschlüsse sowie bereits erbrachter Studienleistungen geregelt werden.
-
-<sup>3</sup> Er berücksichtigt dabei die Anforderungen der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen.
-
-<sup>4</sup> Alle Diplome und Zertifikate, welche gestützt auf die Verordnungen des Konkordatsrates ausgestellt werden, sind von den Konkordatskantonen anerkannt.
-
-<sup>5</sup> Die Anerkennung weiterer in- und ausländischer Ausbildungsabschlüsse durch die kantonal zuständigen Behörden bleibt vorbehalten.
+Kantonsrat Der Kantonsrat a. beschliesst mit dem Voranschlag den politischen Leistungsauftrag für den Aufgabenbereich Hochschulbildung, b. beschliesst mit dem Voranschlag das Globalbudget für den Aufgabenbereich Hochschulbildung, c. genehmigt den Beitritt zur Interkantonalen Fachhochschulvereinbarung sowie zu weiteren interkantonalen Verträgen und Verträgen mit rechtsetzendem Inhalt, soweit nicht der Regierungsrat allein für den Abschluss zuständig ist, d. nimmt den Geschäftsbericht der pädagogischen Hochschule zur Kenntnis.
 
 ### 5
 
-#### Art. 12 <a id="art-12"></a>
+#### § 10 <a id="art-10"></a>
 
-<sup>2</sup> Die Semester- und die Prüfungsgebühren sowie die weiteren Gebühren tragen zur Deckung der Kosten bei und sind so zu bemessen, dass sie den Zugang zu den Studien nicht beeinträchtigen.
+Regierungsrat
 
-<sup>3</sup> Für die Abklärung der Eignung von Studienanwärterinnen und -anwärtern können Gebühren erhoben werden.
+<sup>2</sup> Übersteigt die Nachfrage nach Ausbildungsplätzen den mittelfristig prognostizierten Bedarf an Lehrerinnen und Lehrern, kann der Regierungsrat die Zahl der Ausbildungsplätze pro Studiengang beschränken. Die Beschränkung muss anlässlich des Abschlusses der mehrjährigen Leistungsvereinbarung überprüft und allenfalls erneuert werden.
 
-<sup>4</sup> Der Konkordatsrat regelt das Nähere und die Höhe der Studiengebühren in einer Verordnung.
+#### § 11 <a id="art-11"></a>
 
-## II. Organe und Zuständigkeiten
+Bildungs- und Kulturdepartement Das Bildungs- und Kulturdepartement a. genehmigt die von der pädagogischen Hochschule erlassenen Studienreglemente, b. genehmigt das Leitbild und die Strategie der pädagogischen Hochschule, c. schliesst mit der pädagogischen Hochschule die mehrjährige Leistungsvereinbarung ab, d. erteilt der pädagogischen Hochschule den jährlichen Leistungsauftrag mit Finanzierungsbeschluss, e. genehmigt das vom Rat der pädagogischen Hochschule beschlossene jährliche Hochschulbudget und die von diesem festgelegte Zahl der zur Verfügung stehenden Ausbildungsplätze pro Studiengang.
 
-### Art. 13 <a id="art-13"></a>
+## 3. Organe
 
-Organe Organe der Pädagogischen Hochschule Zentralschweiz sind: a. der Konkordatsrat; b. die Direktion; c. der Beirat; d. die Geschäftsprüfungskommission.
+### § 12 <a id="art-12"></a>
 
-### Art. 14 <a id="art-14"></a>
+Organe
 
-Konkordatsrat
+<sup>1</sup> Organe der pädagogischen Hochschule sind a. der Rat der pädagogischen Hochschule (PH-Rat), b. die Rektorin oder der Rektor, c. die Hochschulleitung.
 
-<sup>1</sup> Der Konkordatsrat ist die oberste vollziehende Konkordatsbehörde. Er besteht aus den für die Bildung zuständigen Regierungsmitgliedern der Konkordatskantone.
+<sup>2</sup> Das Statut der pädagogischen Hochschule kann weitere Organe vorsehen.
 
-<sup>2</sup> Die Stellvertretung und Mandatierung der Mitglieder des Konkordatsrates ist Aufgabe der einzelnen Regierungen der Konkordatskantone.
+### § 13 <a id="art-13"></a>
 
-<sup>3</sup> Der Konkordatsrat konstituiert und organisiert sich selbst. Zur Wahrnehmung seiner Aufgaben verfügt er über ein Sekretariat und die erforderlichen Dienste.
+Rat der pädagogischen Hochschule 6
 
-### Art. 15 <a id="art-15"></a>
+<sup>3</sup> Vom Regierungsrat werden in den PH-Rat gewählt: a. ein Mitglied der Zentralschweizer Bildungsdirektorenkonferenz, b. ein oder zwei Vertreterinnen oder Vertreter der Luzerner Volksschulen, c. ein Vertreter oder eine Vertreterin aus den Bildungswissenschaften, der oder die über ausgewiesene Kenntnisse in der Lehrerinnen- und Lehrerbildung verfügt, d. je ein Vertreter oder eine Vertreterin aus Wirtschaft und Gesellschaft.
 
-6
+<sup>4</sup> Mit beratender Stimme nehmen an den Sitzungen teil: a. der Vorsteher oder die Vorsteherin der für die Hochschulbildung zuständigen Dienststelle, b. der Vorsteher oder die Vorsteherin der für die Volksschulbildung zuständigen Dienststelle.
 
-f. entscheidet über die Zusammenarbeit mit anderen Institutionen gemäss Artikel 7 Absatz 2; g. genehmigt das Konzept für die Qualitätssicherung und -entwicklung an der PHZ; h. genehmigt den periodischen Leistungsbericht zuhanden der Regierungen der Konkordatskantone und der Geschäftsprüfungskommission; i. überprüft alle vier Jahre den Vollzug des PHZ-Konkordats und unterbreitet den Regierungen der Konkordatskantone Vorschläge zur Verbesserung des Vollzugs oder zur Änderung des Konkordats;
+<sup>5</sup> Die vom Regierungsrat berufenen Mitglieder werden für eine Amtsdauer von vier Jahren gewählt. Der Regierungsrat kann von ihm gewählte Mitglieder aus wichtigen Gründen abberufen.
 
-Rechtsetzung j. erlässt das Statut der PHZ, in dem insbesondere die Organisation, Einzelheiten zur Finanzierung und zum Rechnungswesen, die Zuständigkeiten der Direktion sowie jene der Schulleitungen der Teilschulen geregelt sind; k. erlässt eine Verordnung über das Lehrpersonal gemäss Artikel 8; l. erlässt eine Verordnung über die Rechte und Pflichten der Studierenden; m. erlässt auf Antrag der Direktion Zulassungsbeschränkungen gemäss Artikel 10 Absatz 2; n. erlässt die Verordnungen über die Diplome und Zertifikate im Sinne von Artikel 11 und genehmigt die Studienpläne;
-
-Verwaltung und Finanzen o. wählt den Direktor oder die Direktorin der PHZ; p. regelt Tätigkeit, Finanzierung und Organisation der Institute gemäss Artikel 6; q. genehmigt die Jahresrechnungen der Institutionen in der Trägerschaft der PHZ; r. trifft Entscheide, welche die Organisation und Entwicklung der PHZ als Ganzes betreffen; s. entscheidet über Fragen, die nicht in die Zuständigkeit eines anderen Organs fallen.
-
-<sup>2</sup> Beschlüsse gemäss lit. b, c, d und j erfordern Einstimmigkeit, solche in den übrigen Zuständigkeitsbereichen das einfache Mehr der Mitglieder des Konkordatsrates.
-
-### Art. 16 <a id="art-16"></a>
-
-Direktion
-
-<sup>1</sup> Die Direktion ist das operative Leitungsorgan der Pädagogischen Hochschule Zentralschweiz.
-
-<sup>2</sup> Die Organisation und die Aufgaben der Direktion werden im Statut der Pädagogischen Hochschule Zentralschweiz geregelt. Der Konkordatsrat überträgt der Direktion insbesondere alle jene Vollzugsaufgaben, welche für die Sicherstellung der Kohärenz der PHZ notwendig sind.
+<sup>6</sup> Der Vorsteher oder die Vorsteherin des Bildungs- und Kulturdepartementes hat das Präsidium des PH-Rates inne. Im Übrigen konstituiert sich der PH-Rat selbst.
 
 ### 7
 
-#### Art. 17 <a id="art-17"></a>
+#### § 14 <a id="art-14"></a>
 
-Beirat
+Aufgaben und Zuständigkeiten des PH-Rates
 
-<sup>1</sup> Der Beirat ist ein beratendes Organ für die Direktion und den Konkordatsrat der Pädagogischen Hochschule Zentralschweiz. Er wird vom Konkordatsrat gewählt und hat sieben bis neun Mitglieder.
+<sup>1</sup> Dem PH-Rat obliegt die strategische Leitung der pädagogischen Hochschule. Er a. erlässt ein Statut für die pädagogische Hochschule, b. beschliesst das Leitbild und die Strategie der pädagogischen Hochschule, c. beantragt dem Bildungs- und Kulturdepartement den Abschluss der mehrjährigen Leistungsvereinbarung, d. beantragt dem Bildungs- und Kulturdepartement die Erteilung des jährlichen Leistungsauftrags mit Finanzierungsbeschluss, e. erlässt Rahmen- und Budgetvorgaben zuhanden des Rektors oder der Rektorin, f. beschliesst das jährliche Hochschulbudget, g. legt anhand der Kapazitäten fest, wie viele Ausbildungsplätze pro Studiengang zur Verfügung stehen, h. erlässt einheitliche Rahmenvorgaben zur Organisation, i. regelt die Anforderungen für die Erteilung von Professorentiteln, soweit er diese Zuständigkeit nicht auf ein anderes Organ übertragen hat, j. erlässt Studienreglemente, soweit er diese Zuständigkeit nicht auf ein anderes Organ übertragen hat, k. schliesst im Rahmen seiner Entscheidungs- und Finanzkompetenzen Vereinbarungen mit Dritten ab, l. wählt den Rektor oder die Rektorin und genehmigt auf Antrag des Rektors oder der Rektorin die Wahl der Mitglieder der Hochschulleitung.
 
-<sup>2</sup> Organisation und Aufgaben des Beirates werden im Statut der Pädagogischen Hochschule Zentralschweiz geregelt.
+<sup>2</sup> Das Statut und die Reglemente der pädagogischen Hochschule sind in der Gesetzessammlung des Kantons Luzern zu veröffentlichen.
 
-#### Art. 18 <a id="art-18"></a>
+#### § 15 <a id="art-15"></a>
 
-Geschäftsprüfungskommission
+Rektor oder Rektorin
 
-<sup>1</sup> Die Parlamente der Konkordatskantone wählen aus dem Kreise ihrer Mitglieder und für die Dauer ihrer jeweiligen Legislaturperiode je zwei Mitglieder in die Geschäftsprüfungskommission der Pädagogischen Hochschule Zentralschweiz.
+<sup>1</sup> Der Rektor oder die Rektorin hat die operative Leitung der pädagogischen Hochschule inne und vertritt sie gegen aussen. Er oder sie nimmt alle Funktionen und Aufgaben der pädagogischen Hochschule wahr, welche die Schule als Ganze betreffen und keinem anderen Organ zugewiesen sind.
 
-<sup>2</sup> Die Geschäftsprüfungskommission konstituiert sich selbst.
+<sup>2</sup> Der Rektor oder die Rektorin regelt die eigene Stellvertretung.
 
-<sup>3</sup> Sie prüft im Rahmen der Oberaufsicht den Vollzug des Konkordats und erstattet den Parlamenten der Konkordatskantone Bericht.
+#### § 16 <a id="art-16"></a>
 
-<sup>4</sup> Sie besitzt Einsichtsrecht in die Protokolle, Vereinbarungen und Rechnungen der PHZ und kann die Präsidentin bzw. den Präsidenten des Konkordatsrates sowie die Direktion der PHZ anhören.
+Hochschulleitung
 
-## III. Finanzierung
+<sup>1</sup> Die Hochschulleitung unterstützt den Rektor oder die Rektorin bei der Führung der pädagogischen Hochschule. Sie sorgt insbesondere für die Erfüllung der Leistungsvereinbarung und die wirtschaftliche Verwendung der Mittel.
 
-### Art. 19 <a id="art-19"></a>
+<sup>2</sup> Die Hochschulleitung wird von der Rektorin oder dem Rektor in wichtigen Bildungs-, Forschungs- und Entwicklungs-, Dienstleistungs-, Personal- und Finanzangelegenheiten konsultiert.
 
-Allgemeine Bestimmungen
+<sup>3</sup> Sie bereitet in ihrem Aufgabenbereich die Geschäfte des PH-Rates vor.
 
-<sup>1</sup> Die Pädagogische Hochschule Zentralschweiz, ihre Teilschulen und Institute führen einheitliche Kostenrechnungen, die es erlauben, die Finanzierungsbestimmungen dieses Konkordats zu vollziehen. Dem Konkordatsrat und seinen Diensten steht jederzeit die volle Einsicht in diese Kostenrechnungen zu.
+<sup>4</sup> Sie setzt sich aus dem Rektor oder der Rektorin, den Leitenden der Leistungsbereiche und dem Leiter oder der Leiterin der Verwaltung zusammen. Im Statut können weitere Personen als Mitglieder der Hochschulleitung bestimmt werden.
 
-<sup>2</sup> Weitere Einzelheiten der Finanzierung können im Statut der Pädagogischen Hochschule Zentralschweiz oder in den Verträgen mit den Teilschulen gemäss Artikel 5 geregelt werden. Dazu gehört insbesondere auch die Festlegung der Zahlungstermine und der Akontozahlungen.
+<sup>5</sup> Das Nähere wird im Statut festgelegt.
 
-### Art. 20 <a id="art-20"></a>
+## 4. Studierende
+
+### § 17 <a id="art-17"></a>
 
 8
 
-<sup>4</sup> Die Kosten der Weiterbildungsangebote werden den Kantonen nach Abzug der Erträge aus allfälligen Beiträgen der Teilnehmenden nach Massgabe der Nutzung der Angebote in Rechnung gestellt. Die Rechnungsstellung richtet sich nach dem Arbeitsort der Teilnehmenden.
+### § 18 <a id="art-18"></a>
 
-### Art. 21 <a id="art-21"></a>
+Studienleistungen und Abschlüsse
 
-Finanzierung der Studiengänge (Grund- und Zusatzausbildungen)
+<sup>1</sup> Die pädagogische Hochschule legt in einem Reglement fest, welche Anforderungen für den Abschluss eines Angebots zu erfüllen sind.
 
-<sup>1</sup> Die Konkordatskantone tragen die Betriebskosten sowie die darin eingeschlossenen Raumkosten und betrieblichen Investitionskosten der Teilschulen der Pädagogischen Hochschule Zentralschweiz mittels einer im Voraus festgelegten Kostenabgeltungspauschale. Diese setzt sich aus Einzelpauschalen zusammen, die für jeden Studiengang pro Studierende und Studierenden errechnet werden. Bevor die Kostenabgeltungspauschale ermittelt wird, sind die Erlöse, die Studiengebühren sowie allfällige Beiträge des Bundes und Dritter abzuziehen.
+<sup>2</sup> Sie regelt das Nähere zu den Studienleistungen und den Abschlüssen in einem Reglement.
 
-<sup>2</sup> Für Studiengänge, die an mehreren Teilschulen angeboten werden, orientiert sich die von den Konkordatskantonen zu finanzierende Einzelpauschale an der kostengünstigsten Teilschule. Für Teilschulen, welche während der Laufzeit der Leistungsvereinbarung einen höheren Finanzbedarf haben, kann der Standortkanton eine Ergänzungspauschale festsetzen. Diese Ergänzungspauschale wird für alle Studierenden dieser Teilschule vom Standortkanton getragen.
+### § 19 <a id="art-19"></a>
 
-<sup>3</sup> In die Kostenabgeltungspauschale wird ein Risikozuschlag einberechnet, damit Betriebskapital gebildet werden kann, das dem Ausgleich von Fehlbeträgen dient.
+Vereinigung der Studierenden
 
-<sup>4</sup> Der Standortkanton jeder Teilschule entrichtet einen Standortvorausanteil von 12 Prozent der Kostenabgeltungspauschale nach Absatz 1, der abgezogen wird, bevor den Konkordatskantonen Rechnung gestellt wird.
+<sup>1</sup> Die Studierenden der pädagogischen Hochschule, welche eine Grundausbildung absolvieren, bilden die Vereinigung der Studierenden. Sie können auf die Mitgliedschaft verzichten.
 
-<sup>5</sup> Den Konkordatskantonen wird jährlich nach Massgabe der Kostenabgeltungspauschale pro Studiengang und der jeweiligen Anzahl der Studierenden mit Wohnsitz im jeweiligen Kanton Rechnung gestellt. Der Wohnsitz wird nach den Bestimmungen der Interkantonalen Fachhochschulvereinbarung bestimmt.
+<sup>2</sup> Die Vereinigung der Studierenden ist eine öffentlich-rechtliche Körperschaft des kantonalen Rechts mit eigener Rechtspersönlichkeit.
 
-<sup>6</sup> Die Kostenabgeltungspauschale wird zusammen mit der Leistungsvereinbarung im Voraus für eine bestimmte Periode festgelegt. Sie berücksichtigt die Entwicklung der Teilschulen nach dem Entwicklungsplan und die Teuerung.
+<sup>3</sup> Sie bezweckt die Mitsprache bei der Fortentwicklung der pädagogischen Hochschule und vertritt gegenüber der Hochschule die Anliegen und Interessen der Studierenden. Die Vereinigung kann den Studierenden und weiteren Angehörigen der pädagogischen Hochschule Dienstleistungen und kulturelle Veranstaltungen anbieten.
 
-## IV. Rechtspflege
+<sup>4</sup> Die Vereinigung der Studierenden gibt sich eine Ordnung, die von der pädagogischen Hochschule zu genehmigen ist. Ihre Mitsprache und Vertretung in den Organen der pädagogischen Hochschule ist gewährleistet und wird durch die Hochschule geregelt.
+
+### § 20 <a id="art-20"></a>
+
+Disziplinarwesen
+
+<sup>1</sup> Gegen Studierende, die gegen Bestimmungen oder Anweisungen der pädagogischen Hochschule verstossen, können von der Schule Disziplinarmassnahmen verfügt werden.
+
+<sup>2</sup> Die strengste Disziplinarmassnahme ist der Ausschluss von der pädagogischen Hochschule. Die pädagogische Hochschule regelt das Nähere in einem Reglement.
+
+## 5. Mitarbeitende
 
 ### 9
 
-#### Art. 22 <a id="art-22"></a>
+#### § 21 <a id="art-21"></a>
 
-<sup>3</sup> Verfügungen und Entscheide der Pädagogischen Hochschule Zentralschweiz oder von Teilschulen über öffentlich-rechtliche Ansprüche sind im Sinne der Bundesgesetzgebung über Schuldbetreibung und Konkurs vollstreckbaren Urteilen gleichgestellt, sobald sie in Rechtskraft erwachsen sind.
+<sup>3</sup> Für das Personal der pädagogischen Hochschule gilt das Personal- und Besoldungsrecht des Kantons Luzern. Um den hochschulspezifischen Verhältnissen Rechnung zu tragen, kann der Regierungsrat auf Antrag des PH-Rates besondere personal- und besoldungsrechtliche Bestimmungen erlassen.
 
-### Titelschutz
+## 6. Planung und Finanzen
 
-#### Art. 23 <a id="art-23"></a>
+### § 22 <a id="art-22"></a>
 
-<sup>1</sup> Wer eine gestützt auf dieses Konkordat geregelte Ausbildung mit einem Diplom oder Zertifikat abschliesst, ist zum Führen des entsprechenden Titels berechtigt.
+Übergeordnetes Recht Die pädagogische Hochschule ist dem Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^art_22-1] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
-<sup>2</sup> Ein unrechtmässiger Titel wird durch die Instanz entzogen, die ihn verliehen hat.
+[^art_22-1]: SRL Nr. 600
 
-<sup>3</sup> Wer einen durch dieses Konkordat geschützten Titel führt, ohne dazu berechtigt zu sein, oder wer einen Titel verwendet, der den Eindruck erweckt, er habe eine entsprechende anerkannte Ausbildung abgeschlossen, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.
+### § 23 <a id="art-23"></a>
 
-### Rechtsmittel
+Finanzierung
 
-### Verwaltungsbe-
+<sup>1</sup> Die pädagogische Hochschule finanziert ihre Aufwendungen mit a. den Finanzierungsbeiträgen des Kantons, b. den Beiträgen gestützt auf interkantonale Vereinbarungen, c. Gebühren und einer Abgabe für soziale, kulturelle und sportliche Einrichtungen, d. sonstigen Erträgen und Drittmitteln.
 
-### 2 des
+<sup>2</sup> Der Regierungsrat regelt das Nähere durch Verordnung.
 
-#### Art. 24 <a id="art-24"></a>
+### § 24 <a id="art-24"></a>
 
-<sup>1</sup> Gegen Entscheide, welche die Rechtsstellung der Studierenden betreffen und die von Organen der Pädagogischen Hochschule Zentralschweiz oder einer Teilschule gestützt auf dieses Konkordat oder dessen Folgeerlasse getroffen werden, wie namentlich die Zulassung zur PHZ und das Bestehen der Diplomprüfungen, kann gestützt auf das Verwaltungsrechtspflegegesetz des Kantons Luzern vom 3. Juli 1972[^art_24-1] schwerde beim zuständigen Departement des Kantons Luzern geführt werden.
+Finanzierungsbeiträge des Kantons 10
 
-<sup>2</sup> Gegen Entscheide des zuständigen Departementes des Kantons Luzern ist die Verwaltungsgerichtsbeschwerde zulässig, sofern sie das Verwaltungsrechtspflegegesetz Kantons Luzern nicht ausschliesst. Das Verfahren richtet sich nach den Bestimmungen dieses Gesetzes.
+### Beteiligungscontrolling
 
-<sup>3</sup> Im Übrigen gilt die Verwaltungsrechtspflegegesetzgebung des Sitzkantons für Entscheide von Organen der PHZ sowie jene des Standortkantons für Entscheide von Organen der Teilschulen.
+#### § 25 <a id="art-25"></a>
 
-[^art_24-1]: SRL Nr. 40
+<sup>1</sup> Die pädagogische Hochschule hat dem Bildungs- und Kulturdepartement alle für das Beteiligungscontrolling erforderlichen Unterlagen bereitzustellen.
 
-#### Art. 25 <a id="art-25"></a>
+<sup>2</sup> Das Nähere wird in der mehrjährigen Leistungsvereinbarung festgelegt.
 
-10
+### Grundsätze des Finanz- und Rechnungswesens
+
+#### § 26 <a id="art-26"></a>
+
+<sup>1</sup> Die pädagogische Hochschule wird nach anerkannten betriebswirtschaftlichen Grundsätzen geführt. Sie verfügt über die notwendigen Instrumente, insbesondere über eine Finanzbuchhaltung, eine Kosten- und Leistungsrechnung sowie eine rollende Finanzplanung.
+
+<sup>2</sup> Für die Rechnungslegung sind vom Finanzdepartement bestimmte, allgemein anerkannte Standards anzuwenden.
+
+### Eigenkapital
+
+#### § 27 <a id="art-27"></a>
+
+<sup>1</sup> Die pädagogische Hochschule kann aus dem Jahresgewinn Eigenkapital bilden. Das Eigenkapital dient der Deckung von Verlusten.
+
+<sup>2</sup> Das Eigenkapital darf höchstens zehn Prozent des jährlichen Bruttoaufwandes der pädagogischen Hochschule erreichen. Darüber hinausgehende Gewinne gehen an den Kanton.
+
+### Mehrjährige Leistungsvereinbarung
+
+#### § 28 <a id="art-28"></a>
+
+Die mehrjährige Leistungsvereinbarung wird in der Regel für vier Jahre abgeschlossen. Sie bestimmt die mittelfristigen Entwicklungsschwerpunkte und Leistungsziele und hält die geplanten Finanzierungsbeiträge des Kantons fest.
+
+### Jährlicher Leistungsauftrag mit Finanzierungsbeschluss
+
+#### § 29 <a id="art-29"></a>
+
+<sup>1</sup> Der jährliche Leistungsauftrag mit Finanzierungsbeschluss konkretisiert die mehrjährige Leistungsvereinbarung.
+
+<sup>2</sup> Im ersten Jahr einer Vereinbarungsperiode wird der Leistungsauftrag mit dem Abschluss der mehrjährigen Leistungsvereinbarung erteilt.
+
+### Bauliche Infrastruktur
+
+### 11
+
+#### § 30 <a id="art-30"></a>
+
+<sup>3</sup> Übersteigt das Mietzinsvolumen aus Mietverträgen mit Dritten einen vom Regierungsrat bestimmten jährlichen Gesamtbetrag, ist für den Vertragsabschluss die Zustimmung des Regierungsrates notwendig. Davon ausgenommen sind Mietverträge, für welche bereits eine Ausgabenbewilligung des Kantonsrates oder des Regierungsrates vorliegt.
+
+#### § 31 <a id="art-31"></a>
+
+Studiengebühren
+
+<sup>1</sup> Studierende und Hörerinnen und Hörer der pädagogischen Hochschule haben Schul-, Prüfungs- und weitere Gebühren zu entrichten.
+
+<sup>2</sup> Die Studiengebühren tragen zur Deckung der Kosten bei. Die Höhe der Gebühren für die Grundausbildungen und die Vorbereitungskurse orientiert sich an den Studiengebühren vergleichbarer Hochschulen der Schweiz. Die Studiengebühren für die übrigen Ausbildungsangebote sind in der Regel kostendeckend zu bemessen.
+
+<sup>3</sup> Die Studiengebühren für ausländische Studierende können so festgelegt werden, dass die Einnahmen pro Studierenden und Studierende die gleiche Höhe erreichen wie bei den inländischen Studierenden.
+
+<sup>4</sup> Der Regierungsrat regelt das Nähere durch Verordnung.
+
+#### § 32 <a id="art-32"></a>
+
+Sonstige Gebühren und Abgabe für Einrichtungen
+
+<sup>1</sup> Die pädagogische Hochschule kann für ihre übrigen Leistungen weitere Gebühren erheben. Sie sind in der Regel kostendeckend zu bemessen.
+
+<sup>2</sup> Die pädagogische Hochschule kann für soziale, kulturelle und sportliche Einrichtungen von den Studierenden eine Abgabe erheben. Diese beträgt maximal zehn Prozent der Studiengebühr, die inländische Studierende für eine Grundausbildung zu entrichten haben.
+
+<sup>3</sup> Das Nähere wird im Statut und in einem Reglement geregelt.
+
+## IV. Rechtspflege
+
+### § 33 <a id="art-33"></a>
+
+Titelschutz 12
+
+### § 34 <a id="art-34"></a>
+
+Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide, die gestützt auf dieses Gesetz und seine Ausführungsbestimmungen getroffen werden, kann innert 20 Tagen seit Zustellung beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
+
+<sup>2</sup> Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_34-1] nicht ausschliesst.
+
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
+
+<sup>4</sup> Vorbehalten sind die besonderen Bestimmungen für personalrechtliche und Gebührenentscheide.
+
+[^art_34-1]: SRL Nr. 40
 
 ## V. Schlussbestimmungen
 
-### Art. 26 <a id="art-26"></a>
+### § 35 <a id="art-35"></a>
 
-Beitritt zum Konkordat
+Aufhebung eines Erlasses Das Gesetz über die Hochschule des Kantons Luzern in der Pädagogischen Hochschule Zentralschweiz vom 10. September 2001[^art_35-1] wird aufgehoben.
 
-<sup>1</sup> Der Beitritt zum Konkordat wird der Bildungsdirektoren-Konferenz Zentralschweiz gegenüber erklärt, welche dem Bundesrat Mitteilung macht.
+[^art_35-1]: G 2002 93 (SRL Nr. 519)
 
-<sup>2</sup> Mit Zustimmung der Regierungen der Konkordatskantone können weitere Kantone dem Konkordat beitreten.
+### § 36 <a id="art-36"></a>
 
-### Art. 27 <a id="art-27"></a>
+Änderung von Erlassen 13
 
-Übergangsbestimmung zur Aufbauphase des Konkordats
+### § 37 <a id="art-37"></a>
 
-<sup>1</sup> Bis zur Betriebsaufnahme der Studiengänge werden die Aufbaukosten der Pädagogischen Hochschule Zentralschweiz von den Konkordatskantonen im Rahmen eines auf Antrag der Bildungsdirektoren-Konferenz Zentralschweiz von den Regierungen der Konkordatskantone zu genehmigenden Budgets getragen.
+Übergangsbestimmungen
 
-<sup>2</sup> Der Konkordatsrat legt fest, von welchem Zeitpunkt an ein Studiengang gemäss den Bestimmungen von Artikel 21 finanziert wird.
+<sup>1</sup> Soweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die am 30. Juli 2013 für die Lehrerinnen- und Lehrerbildung im Kanton Luzern massgebenden Erlasse als Vollzugsbestimmungen sinngemäss, sofern sie diesem Gesetz nicht widersprechen.
 
-<sup>3</sup> Der Betrieb der auslaufenden Lehrerinnen- und Lehrerseminare bleibt in der Zuständigkeit der bisherigen Trägerschaft und ist von diesem Konkordat nicht betroffen.
+<sup>2</sup> Studierende, die unter dem Konkordatsrecht der Pädagogischen Hochschule Zentralschweiz in die Luzerner Hochschule aufgenommen wurden, gelten auch unter dem neuen Recht als aufgenommen.
 
-### Art. 28 <a id="art-28"></a>
+### § 38 <a id="art-38"></a>
 
-Überprüfung der Zusammenarbeit mit der Fachhochschule Zentralschweiz
+Inkrafttreten Das Gesetz tritt am 1. August 2013 in Kraft. Es unterliegt dem fakultativen Referendum<sup>13</sup>.
 
-<sup>1</sup> Fünf Jahre nach Betriebsaufnahme der Pädagogischen Hochschule Zentralschweiz und ihrer Teilschulen erstattet der Konkordatsrat in Absprache mit dem Konkordatsrat der Fachhochschule Zentralschweiz den Regierungen der Konkordatskantone Bericht über die Zusammenarbeit zwischen der Pädagogischen Hochschule und der Fachhochschule.
+Luzern, 10. Dezember 2012
 
-<sup>2</sup> Im Rahmen dieses Berichts ist insbesondere zu prüfen, ob Konkordat und Organe von Pädagogischer Hochschule und Fachhochschule zusammenzuführen seien oder ob allenfalls andere Zuordnungen von Fachbereichen zu einer der beiden Hochschulen geeignet sind, die Zusammenarbeit zu fördern.
+Im Namen des Kantonsrates Die Präsidentin: Trix Dettling Schwarz Der Staatsschreiber: Lukas Gresch-Brunner
 
-### Art. 29 <a id="art-29"></a>
-
-11
-
-### Art. 30 <a id="art-30"></a>
-
-Inkrafttreten des Konkordats
-
-<sup>1</sup> Dieses Konkordat kann in Kraft gesetzt werden, sobald ihm alle Kantone der Zentralschweiz beigetreten sind.
-
-<sup>2</sup> Die Bildungsdirektoren-Konferenz Zentralschweiz legt den Zeitpunkt des Inkrafttretens fest.<sup>3</sup>
-
-<sup>3</sup> <sup>Nach dem Beitritt aller Zentralschweizer Kantone setzte die Bildungsdirektoren-Konferenz Zentral-</sup> schweiz das Konkordat am 14. Dezember 2001 auf den 1. Januar 2002 in Kraft.
+<sup>13</sup> <sup>Die Referendumsfrist lief am 13. Februar 2013 unbenützt ab (K 2013 451).</sup>

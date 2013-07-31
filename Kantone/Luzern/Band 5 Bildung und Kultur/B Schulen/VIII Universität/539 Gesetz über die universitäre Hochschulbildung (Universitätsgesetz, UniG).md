@@ -4,30 +4,28 @@ nr: "539"
 title: "Gesetz über die universitäre Hochschulbildung"
 short: "Universitätsgesetz, UniG"
 link: "https://srl.lu.ch/app/de/texts_of_law/539"
-version_date: "2011-01-01"
+version_date: "2013-08-01"
 type: "Gesetz"
 adopted: "2000-01-17"
 in_force_since: "2000-10-01"
 source_format: "pdf"
 ---
 
-## Nr. 539 Gesetz über die universitäre Hochschulbildung (Universitätsgesetz) 
+# Nr. 539 Gesetz über die universitäre Hochschulbildung (Universitätsgesetz) 
 
-## vom 17. Januar 2000 * (Stand 1. Januar 2011)
+## vom 17. Januar 2000* (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999[^vom_17_januar_2000_stand_1_januar_2011-1]
+nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999[^vom_17_januar_2000_stand_1_august_2013-1],
 
 beschliesst:
 
-[^vom_17_januar_2000_stand_1_januar_2011-1]: GR 1999 1535
+[^vom_17_januar_2000_stand_1_august_2013-1]: GR 1999 1535
 
 ## I. Allgemeines
 
-### ,
-
-#### § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
 Grundsatz
 
@@ -35,7 +33,7 @@ Grundsatz
 
 <sup>2</sup> Sie plant, regelt und führt ihre Angelegenheiten aufgrund eines Leistungsauftrags im Rahmen von Verfassung und Gesetz.
 
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
 2
 
@@ -49,13 +47,15 @@ Allgemeines Bildungsziel
 
 <sup>2</sup> Bildung fördert die Reflexions-, Handlungs- und Entwicklungsfähigkeit der einzelnen Menschen, ihrer Gemeinschaften und der Gesellschaft.
 
-<sup>3</sup> Sie befähigt Menschen, Leistungen zu erbringen, das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin zu bewähren.
+<sup>3</sup> Sie befähigt Menschen, Leistungen zu erbringen, Eigenverantwortung zu übernehmen, das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin zu bewähren.[^art_3-1]
+
+[^art_3-1]: Fassung gemäss PH-Gesetz vom 10. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2013 133).
 
 ### 3
 
 #### § 4 <a id="art-4"></a>
 
-e. fördert sie die Gleichstellung von Frau und Mann.
+d. bietet sie wissenschaftliche Weiterbildung an, fördert den wissenschaftlichen Nachwuchs, beteiligt sich an der Lehrerinnen- und Lehrerbildung, erbringt Dienstleistungen, die im Zusammenhang mit ihrer Bildungs- und Forschungsaufgabe stehen und sorgt für den Wissenstransfer in Wirtschaft und Gesellschaft, e. fördert sie die Gleichstellung von Frau und Mann.
 
 #### § 5 <a id="art-5"></a>
 
@@ -79,15 +79,11 @@ Zusammenarbeit
 
 ### § 7 <a id="art-7"></a>
 
-Kantonsrat[^art_7-1] Der Kantonsrat a. nimmt den Jahresbericht und den Entwicklungsplan zur Kenntnis, b. genehmigt den politischen Leistungsauftrag, der die von der Universität zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel (Globalbudget) umschreibt, c. bewilligt mit einem Globalbudget die Ausgaben für den Betrieb und die betrieblichen Investitionskosten der Universität, d. beschliesst den Beitritt zur Interkantonalen Universitätsvereinbarung sowie zu weiteren Konkordaten, soweit nicht der Regierungsrat zuständig ist.
-
-[^art_7-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 7, 8, 16 und 28 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+4
 
 ### § 8 <a id="art-8"></a>
 
-4
-
-d. genehmigt den Finanzplan sowie den Entwicklungsplan, e. beantragt beim Kantonsrat die Genehmigung des politischen Leistungsauftrags und die Bewilligung des Globalbudgets.
+Regierungsrat Der Regierungsrat a. erlässt die zum Vollzug dieses Gesetzes erforderlichen Regelungen, soweit nicht andere Organe dazu ermächtigt sind, b. erteilt auf Antrag des Universitätsrates den Leistungsauftrag mit dem Globalbudget, c. genehmigt den Jahresbericht, d. genehmigt den Finanzplan sowie den Entwicklungsplan, e. beantragt beim Kantonsrat die Genehmigung des politischen Leistungsauftrags und die Bewilligung des Globalbudgets.
 
 ## IV. Organisation der Universität
 
@@ -105,17 +101,17 @@ Fakultäten
 
 <sup>3</sup> Sie gliedern sich in Seminare und Institute.
 
-### § 11 <a id="art-11"></a>
-
-Seminare
-
-<sup>1</sup> Seminare sind Organisationseinheiten der einzelnen Fächer oder Fachbereiche. Sie nehmen die Interessen ihrer Fachbereiche wahr und sorgen für deren Präsentation.
-
-<sup>2</sup> Die Seminarleitung ist verantwortlich für die Zusammenarbeit in Lehre, Studien- und Forschungsorganisation sowie für thematische Schwerpunktsetzungen.
-
 ### 5
 
+#### § 11 <a id="art-11"></a>
+
 #### § 12 <a id="art-12"></a>
+
+Institute
+
+<sup>1</sup> Institute sind Organisationseinheiten zur Wahrnehmung besonderer Forschungs-, Lehr- und Dienstleistungsaufgaben.
+
+<sup>2</sup> Sie werden in der Regel einer Fakultät zugeordnet. Eine Zuordnung zu mehreren Fakultäten ist möglich.
 
 #### § 13 <a id="art-13"></a>
 
@@ -129,21 +125,13 @@ Organe Organe der Universität sind a. der Universitätsrat, b. die Rektorin ode
 
 ### § 15 <a id="art-15"></a>
 
-Universitätsrat
-
-<sup>1</sup> Der Universitätsrat ist das strategische Führungsorgan der Universität.
-
-<sup>2</sup> Dem Universitätsrat gehören die Vorsteherin oder der Vorsteher des zuständigen Departementes, vier bis acht vom Regierungsrat gewählte Persönlichkeiten aus Wissenschaft, Wirtschaft, Kultur und Gesellschaft sowie mit beratender Stimme die Rektorin oder der Rektor der Universität an. Universitätspersonal und Studierende sind nicht wählbar.
-
-<sup>3</sup> Die Amtsdauer der vom Regierungsrat gewählten Mitglieder beträgt vier Jahre. Die Wiederwahl ist zweimal möglich.
-
-<sup>4</sup> Der Universitätsrat konstituiert sich selbst.
-
-### § 16 <a id="art-16"></a>
-
 6
 
-g. erlässt auf Antrag des Senats Ausbildungs-, Promotions- und Prüfungsrecht sowie die Lehrpläne und Studienordnungen der einzelnen Fakultäten, h. erlässt Rahmen- und Budgetvorgaben zuhanden der Rektorin oder des Rektors, i. errichtet auf Antrag des Senats Organisationseinheiten oder hebt sie auf, k. genehmigt die Berufung von Professorinnen und Professoren, l. gewährleistet das Controlling sowie die Qualität der Universität und verfasst den periodischen Jahresbericht, m. schliesst im Rahmen seiner Entscheids- und Finanzkompetenzen Vereinbarungen mit Dritten ab.
+### Aufgaben und Zuständigkeiten des Universitätsrates
+
+#### § 16 <a id="art-16"></a>
+
+<sup>1</sup> Der Universitätsrat a. beantragt dem Regierungsrat die Erteilung des Leistungsauftrags, die Verabschiedung des Globalbudgets zuhanden des Kantonsrates sowie die Genehmigung des Finanz- und Entwicklungsplans, b. beschliesst auf Antrag des Senats das jährliche Budget und die strategische Reserve für die Schwerpunktsetzung in Forschung und Lehre im Rahmen des Globalbudgets, c. genehmigt die Jahresrechnung der Universität und das Leitbild der Universität sowie die Leitbilder der einzelnen Fakultäten, d. erlässt auf Antrag des Senats ein Universitätsstatut, e. erlässt einheitliche Rahmenvorgaben zur Organisation der Fakultäten, f. beschliesst über die Neuerrichtung von Studiengängen, g. erlässt auf Antrag des Senats Ausbildungs-, Promotions- und Prüfungsrecht sowie die Lehrpläne und Studienordnungen der einzelnen Fakultäten, h. erlässt Rahmen- und Budgetvorgaben zuhanden der Rektorin oder des Rektors, i. errichtet auf Antrag des Senats Organisationseinheiten oder hebt sie auf, k. genehmigt die Berufung von Professorinnen und Professoren, l. gewährleistet das Controlling sowie die Qualität der Universität und verfasst den periodischen Jahresbericht, m. schliesst im Rahmen seiner Entscheids- und Finanzkompetenzen Vereinbarungen mit Dritten ab.
 
 <sup>2</sup> Das Universitätsstatut und die übrigen Erlasse sind in der Gesetzessammlung des Kantons Luzern zu veröffentlichen.
 
@@ -157,21 +145,21 @@ g. erlässt auf Antrag des Senats Ausbildungs-, Promotions- und Prüfungsrecht s
 
 <sup>3</sup> In der betrieblichen Leitung der Universität wird die Rektorin oder der Rektor durch eine Verwaltungsdirektorin oder einen Verwaltungsdirektor unterstützt.
 
-### Senat
+### 7
 
 #### § 18 <a id="art-18"></a>
-
-<sup>1</sup> Der Senat steht der Rektorin oder dem Rektor als Führungs- und Koordinationsorgan zur Seite.
-
-<sup>2</sup> Er setzt sich zusammen aus der Rektorin oder dem Rektor, der Dekanin oder dem Dekan jeder Fakultät, der Verwaltungsdirektorin oder dem Verwaltungsdirektor und je einer Vertreterin oder einem Vertreter der Professorinnen und Professoren, der wissenschaftlichen Mitarbeiterinnen und Mitarbeiter und der Studierenden.
 
 <sup>3</sup> Der Senat beruft Professorinnen und Professoren und unterstützt und berät die Rektorin oder den Rektor in wichtigen Studien-, Forschungs- und Entwicklungs- sowie Dienstleistungs-, Personal- und Finanzangelegenheiten. Er bereitet die Geschäfte des Universitätsrates vor und stellt entsprechend Antrag.
 
 <sup>4</sup> Das Nähere über die Aufgaben wird im Universitätsstatut festgelegt.
 
-### 7
-
 #### § 19 <a id="art-19"></a>
+
+Dekanin oder Dekan
+
+<sup>1</sup> Die Dekanin oder der Dekan hat die operative Leitung der Fakultät inne.
+
+<sup>2</sup> Sie oder er wird durch die zuständige Fakultätsversammlung gewählt. Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist möglich.
 
 <sup>3</sup> Das Nähere über die Aufgaben wird im Universitätsstatut festgelegt.
 
@@ -197,15 +185,19 @@ Zulassung
 
 ### § 22 <a id="art-22"></a>
 
-Zulassungsbeschränkungen
-
-<sup>1</sup> Der Universitätsrat kann für einzelne Fakultäten oder einzelne Studiengänge bei mangelnder Aufnahmekapazität befristete Zulassungsbeschränkungen erlassen, wenn die finanziellen Möglichkeiten eine Erhöhung der Aufnahmekapazität nicht zulassen, ein ordnungsgemässes Studium nicht sichergestellt ist und die Universität geeignete Massnahmen zur Vermeidung der Beschränkung ergriffen hat.
+8
 
 <sup>2</sup> Bei Zulassungsbeschränkung entscheidet die Eignung der Studienanwärterinnen und - anwärter. Die Eignung wird vor der Aufnahme des Studiums durch ein vom Universitätsrat festgelegtes Eignungsverfahren und nach dem Studienbeginn durch Vorprüfungen abgeklärt.
 
 ### § 23 <a id="art-23"></a>
 
-8
+Organisation der Studierenden
+
+<sup>1</sup> Die immatrikulierten Studierenden der Universität bilden eine öffentlich-rechtliche Körperschaft des kantonalen Rechts. Studierende, die dieser Körperschaft nicht angehören wollen, teilen dies der Rektorin oder dem Rektor schriftlich mit.
+
+<sup>2</sup> Die Vereinigung der Studierenden gibt sich eine eigene Ordnung, die vom Universitätsrat zu genehmigen ist.
+
+<sup>3</sup> Die Mitsprache und die Vertretung in Universitätsorganen wird im Universitätsstatut geregelt.
 
 ## VII. Universitätspersonal
 
@@ -217,35 +209,26 @@ Grundsatz
 
 <sup>2</sup> Für das Universitätspersonal gilt grundsätzlich das Personal- und Besoldungsrecht des Kantons Luzern. Um den universitären Verhältnissen Rechnung zu tragen, kann der Regierungsrat auf Antrag des Universitätsrates besondere personalrechtliche Bestimmungen erlassen.
 
-### § 25 <a id="art-25"></a>
+### 9
 
-Urheberrecht
-
-<sup>1</sup> Die Rechte an urheberrechtlich geschützten Werken, die das Universitätspersonal im Rahmen seines Leistungsauftrags schafft, gehen auf die Universität über. Davon ausgenommen sind Rechte an wissenschaftlichen Publikationen, die in jedem Fall Eigentum der Urheberin oder des Urhebers bleiben.
-
-<sup>2</sup> Bei der Nutzung und dem Transfer von urheberrechtlich geschützten Werken sind die Interessen der beteiligten Mitarbeiterinnen und Mitarbeiter angemessen zu berücksichtigen.
-
-<sup>3</sup> Das Nähere wird im Universitätsstatut festgelegt.
+#### § 25 <a id="art-25"></a>
 
 ## VIII. Planung und Finanzen
 
 ### § 25a[^art_25a-1] <a id="art-25a"></a>
 
-Übergeordnetes Recht Die Universität ist dem Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010  und den Ausführungserlassen des Regierungsrates zu diesem Ge-
-
-<sup>5</sup>
-
-setz unterstellt.
+Übergeordnetes Recht Die Universität ist dem Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^art_25a-2] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
 [^art_25a-1]: Eingefügt durch Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252). 
+[^art_25a-2]: SRL Nr. 600 (G 2010 252)
 
-### 9
+### § 26 <a id="art-26"></a>
 
-#### § 26 <a id="art-26"></a>
+Hochschulplanung Die Universität erstellt einen Entwicklungs- und Finanzplan mit den Zielen und Schwerpunkten von Forschung, Lehre und Dienstleistungen.
 
-### Finanzierung
+### § 27 <a id="art-27"></a>
 
-#### § 27 <a id="art-27"></a>
+Finanzierung
 
 <sup>1</sup> Die Betriebs- und die betrieblichen Investitionskosten der Universität werden durch Beiträge des Kantons Luzern, durch Subventionen des Bundes, durch interkantonale und private Mittel und durch Eigenleistungen der Universität finanziert.
 
@@ -255,29 +238,31 @@ setz unterstellt.
 
 <sup>4</sup> In die Kostenabgeltungs-Pauschale wird ein Risikozuschlag einberechnet, damit Eigenkapital gebildet werden kann, welches dem Ausgleich von Fehlbeträgen dient.
 
-### Globalbudget
+### § 28 <a id="art-28"></a>
 
-#### § 28 <a id="art-28"></a>
+Globalbudget Der Kantonsrat bewilligt mit einem Globalbudget die Ausgaben für den Betrieb und die betrieblichen Investitionskosten der Universität.
 
-Der Kantonsrat bewilligt mit einem Globalbudget die Ausgaben für den Betrieb und die betrieblichen Investitionskosten der Universität.
+### § 29 <a id="art-29"></a>
 
-### Drittmittel und Dienstleistungen
-
-#### § 29 <a id="art-29"></a>
-
-<sup>1</sup> Der Universitätsrat regelt die Grundsätze für den Einsatz von Drittmitteln und für Dienstleistungen zugunsten Dritter.
+10
 
 <sup>2</sup> Dienstleistungen sind wettbewerbsgerecht, in der Regel mindestens kostendeckend, in Rechnung zu stellen.
 
 <sup>3</sup> Die finanzielle Unterstützung der Universität durch Dritte und das Erbringen von Dienstleistungen zugunsten Dritter dürfen die Freiheit von Forschung und Lehre nicht beeinträchtigen.
 
-#### § 30 <a id="art-30"></a>
+### § 30 <a id="art-30"></a>
 
-10
+Studiengebühren
+
+<sup>1</sup> Die immatrikulierten Studierenden sowie die Hörerinnen und Hörer haben der Universität Studiengebühren zu entrichten.
+
+<sup>2</sup> Die Immatrikulations- und Prüfungsgebühren sowie die weiteren Gebühren tragen zur Deckung der Kosten bei und sind so bemessen, dass sie den Zugang zu den Studien nicht beeinträchtigen und im schweizerischen Vergleich konkurrenzfähig sind.
+
+<sup>3</sup> Für die Abklärung der Eignung von Studienanwärterinnen und -anwärtern können Gebühren erhoben werden.
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere und die Höhe der Studiengebühren auf Antrag des Universitätsrates in einer Verordnung.
 
-#### § 31 <a id="art-31"></a>
+### § 31 <a id="art-31"></a>
 
 Benutzungsgebühren
 
@@ -295,34 +280,37 @@ Disziplinarbestimmungen
 
 <sup>2</sup> Bei schweren oder wiederholten Verstössen gegen die Disziplinarordnung kann der Ausschluss von der Universität verfügt werden.
 
-### § 33 <a id="art-33"></a>
-
-Titelschutz
-
-<sup>1</sup> Ein unrechtmässig erworbener Titel wird durch die Instanz entzogen, die ihn verliehen hat.
-
-<sup>2</sup> Vorbehalten bleiben die strafrechtlichen Bestimmungen über die unbefugte Führung akademischer Titel.
-
 ### 11
+
+#### § 33 <a id="art-33"></a>
 
 #### § 34 <a id="art-34"></a>
 
+Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide der Universitätsorgane kann beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
+
+<sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege[^art_34-1] nicht ausschliesst.
+
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_34-2].
+
+[^art_34-1]: SRL Nr. 40
+[^art_34-2]: SRL Nr. 40
+
 ## X. Schlussbestimmungen
 
-### werden aufgeho-
-
-#### § 35 <a id="art-35"></a>
+### § 35 <a id="art-35"></a>
 
 Aufhebung von Bestimmungen
 
-<sup>1</sup> Die §§ 56 und 123 des Erziehungsgesetzes vom 28. Oktober 1953[^art_35-1] ben.
+<sup>1</sup> Die §§ 56 und 123 des Erziehungsgesetzes vom 28. Oktober 1953[^art_35-1] werden aufgehoben.
 
 <sup>2</sup> Die §§ 1–5, 88, 126, 127, 141, 142, 146, 147, 147<sup>bis</sup>, 149 und 151 des Erziehungsgesetzes werden aufgehoben, soweit sie die universitäre Hochschulbildung betreffen.
 
 [^art_35-1]: SRL Nr. 400
 
-#### § 36 <a id="art-36"></a>
+### § 36 <a id="art-36"></a>
 
 Übergangsbestimmungen Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz nicht widersprechen.
 
-#### § 37 <a id="art-37"></a>
+### § 37 <a id="art-37"></a>
