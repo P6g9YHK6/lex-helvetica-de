@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/4/10"
 title: "Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule"
 link: "https://www.lexfind.ch/fe/de/tol/7046"
-version_date: "2011-08-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 in_force_since: "2002-08-01"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule
 
-Vom 16. September 1996 (Stand 1. August 2011)
+Vom 16. September 1996 (Stand 1. August 2013)
 
 Der Regierungsrat,
 
@@ -111,7 +111,7 @@ Repetition
 
 <sup>1</sup> Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
 
-<sup>2</sup> Auf der Unterstufe bzw. von der 3. bis 6. Klasse darf höchstens je einmal repetiert werden. Das 11. Schuljahr kann nicht dreimal absolviert werden. *
+<sup>2</sup> Auf der Unterstufe bzw. von der 3. bis 6. Klasse darf höchstens je einmal repetiert werden. Das 11. Schuljahr kann nicht dreimal absolviert werden. Provisorisch promovierte Lernende der 1. Klasse, die am Ende des Schuljahres die Promotionsbedingungen nicht erfüllen, dürfen die 1. Klasse nicht wiederholen. *
 
 <sup>3</sup> Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
 
@@ -129,11 +129,11 @@ Repetition
 
 <sup>1</sup> Ein Wechsel des Grundlagenfachs Latein zu Englisch kann während der 3. und 4. Klasse auf ein schriftliches, begründetes Gesuch hin durch die Schulleitung jeweils auf Ende eines Semesters bewilligt werden.
 
+## IV B/4/10
+
 <sup>2</sup> Am Ende des ersten Semesters der 4. Klasse kann ein Wechsel des Schwerpunktfaches auf ein schriftliches, begründetes Gesuch hin durch die Schulleitung bewilligt werden.
 
 <sup>3</sup> Nach der 4. Klasse ist ein Wechsel des Schwerpunktfachs unzulässig, es sei denn, er werde durch eine Repetition erzwungen.
-
-## IV B/4/10
 
 <sup>4</sup> Ergänzungs- und Integrationsfach können nur infolge einer Repetition gewechselt werden.
 
@@ -165,7 +165,9 @@ Repetition
 
 <sup>1</sup> Dieses Reglement tritt auf den 12. August 1996 in Kraft und ersetzt alle bisher gültigen Vorschriften, insbesondere das Promotionsreglement vom 14. November 1989 für die Maturitätsabteilungen der Kantonsschule.
 
-#### Art. 15 * <a id="art-15"></a>
+## IV B/4/10
+
+### Art. 15 * <a id="art-15"></a>
 
 Übergangsbestimmung zur Änderung vom 28. Juni 2011
 
@@ -230,6 +232,7 @@ Repetition
 | 28.06.2011 | 01.08.2011 | Art. 7 Abs. 2 | geändert | SBE XII/2 146 |
 | 28.06.2011 | 01.08.2011 | Art. 7 Abs. 4 | geändert | SBE XII/2 146 |
 | 28.06.2011 | 01.08.2011 | Art. 15 | totalrevidiert | SBE XII/2 146 |
+| 04.07.2013 | 01.08.2013 | Art. 7 Abs. 2 | geändert | SBE 2013 38 |
 
 ## IV B/4/10
 
@@ -293,6 +296,7 @@ Repetition
 
 | Art. 7 Abs. 2 | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
 |---|---|---|---|---|
+| Art. 7 Abs. 2 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 38 |
 | Art. 7 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
 
 ### Art. 15 <sup>15.05.2001</sup> <sup>14.08.2011</sup> aufgehoben SBE VIII/2 87 <a id="art-15-2"></a>
