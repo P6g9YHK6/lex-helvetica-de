@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [453.111](453.111%20Verordnung%20%C3%BCber%20die%20Aargauische%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene%20%28V%20AME%29.md) | Verordnung über die Aargauische Maturitätsschule für Erwachsene | V AME | 2005-08-01 | 2010-08-01 |
+| [453.111](453.111%20Verordnung%20%C3%BCber%20die%20Aargauische%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene%20%28V%20AME%29.md) | Verordnung über die Aargauische Maturitätsschule für Erwachsene | V AME | 2005-08-01 | 2013-08-01 |
 | [453.151](453.151%20Verordnung%20%C3%BCber%20die%20Promotion%2C%20die%20Maturit%C3%A4tspr%C3%BCfung%20und%20die%20Erlangung%20der%20Maturit%C3%A4t%E2%80%A6%20%28VPAME%29.md) | Verordnung über die Promotion, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene | VPAME | 2005-09-01 | 2011-08-01 ([AG 2016/3-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/959/pdf_file)) |
 | [453.153](453.153%20Verordnung%20%C3%BCber%20die%20Passerelle%20Berufsmatur%20%E2%80%93%20universit%C3%A4re%20Hochschulen%20%28Passerellenverordnung%29.md) | Verordnung über die Passerelle Berufsmatur – universitäre Hochschulen | Passerellenverordnung | 2007-08-01 | 2010-08-01 ([AG 2013/7-16](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/544/pdf_file)) |
 | [453.163](453.163%20Verordnung%20%C3%BCber%20den%20Vorkurs%20P%C3%A4dagogik%20%28V%20Vorkurs%20P%C3%A4dagogik%29.md) | Verordnung über den Vorkurs Pädagogik | V Vorkurs Pädagogik | 2003-08-01 | 2010-08-01 ([AG 2015/2-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/850/pdf_file)) |
