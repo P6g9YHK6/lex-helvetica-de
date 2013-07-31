@@ -3,7 +3,7 @@ canton: "LU"
 nr: "503"
 title: "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte"
 link: "https://srl.lu.ch/app/de/texts_of_law/503"
-version_date: "2013-01-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 adopted: "1995-11-24"
 in_force_since: "2004-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 503 Verordnung über die Benützung kantonaler Schulanlagen durch Dritte 
 
-## vom 24. November 1995* (Stand 1. Januar 2013)
+## vom 24. November 1995* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_24_november_1995_stand_1_januar_2013-1], auf Antrag des Erziehungs- und Kulturdepartementes und des Baudepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_24_november_1995_stand_1_august_2013-1], auf Antrag des Erziehungs- und Kulturdepartementes und des Baudepartementes,
 
 beschliesst:
 
-[^vom_24_november_1995_stand_1_januar_2013-1]: SRL Nr. 680
+[^vom_24_november_1995_stand_1_august_2013-1]: SRL Nr. 680
 
 ### § 1[^art_1-1] <a id="art-1"></a>
 
@@ -129,7 +129,7 @@ Das Reglement über die Benützung von Räumen und Einrichtungen der Kantonsschu
 
 ### Anhang 2 [^anhang_2-1]
 
-[^anhang_2-1]: Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
+[^anhang_2-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2012 385).
 
 #### § 14 <a id="art-14"></a>
 
@@ -139,23 +139,25 @@ Anhang 1<sup>12</sup>
 
 ## Gebührentarif für die Benützung kantonaler Schulanlagen 
 
-1\. Schulzimmer (Benützung bis 4 Stunden) Fr. Schulzimmer bis 25 Arbeitsplätze (inkl. Hellraum- und Diaprojektor) 45.– jedes zusätzliche gleich grosse Schulzimmer (Benützung zur gleichen Zeit) 35.– Schulzimmer ab 26 Arbeitsplätze (inkl. Hellraum- und Diaprojektor) 65.– jedes zusätzliche gleich grosse Schulzimmer (Benützung zur gleichen Zeit) 55.– Informatikzimmer bis 15 Arbeitsplätze (inkl. Informatikausstattung, ohne Demonstrationsmaterial) 130.– Informatikzimmer ab 16 Arbeitsplätze (inkl. Informatikausstattung, ohne Demonstrationsmaterial) 220.– Fachzimmer für naturwissenschaftliche Fächer (inkl. Ausstattung) 65.– Fachraum für Hauswirtschaft, Handarbeit oder Werken (inkl. Ausstattung) 90.– Sprachlabor (inkl. Ausstattung) 110.– Schulküche 165.– Konferenz- und Sitzungszimmer 90.– Bei der Benützung für je weitere 4 Stunden ermässigen sich diese Gebühren um jeweils 25 Prozent.
+1\. Schulzimmer (Benützung bis 4 Stunden) <sup>Fr.</sup> Schulzimmer bis 25 Arbeitsplätze (inkl. Hellraum- und Diaprojektor) 60.– jedes zusätzliche gleich grosse Schulzimmer (Benützung zur gleichen Zeit) 45.– Schulzimmer ab 26 Arbeitsplätze (inkl. Hellraum- und Diaprojektor) 85.– jedes zusätzliche gleich grosse Schulzimmer (Benützung zur gleichen Zeit) 70.– Informatikzimmer bis 15 Arbeitsplätze (inkl. Informatikausstattung, ohne Demonstrationsmaterial) 160.– Informatikzimmer ab 16 Arbeitsplätze (inkl. Informatikausstattung, ohne Demonstrationsmaterial) 260.– Fachzimmer für naturwissenschaftliche Fächer (inkl. Ausstattung) 85.– Fachraum für Hauswirtschaft, Handarbeit oder Werken (inkl. Ausstattung) 110.– Sprachlabor (inkl. Ausstattung) 135.– Schulküche 200.– Konferenz- und Sitzungszimmer 110.– Bei der Benützung für je weitere 4 Stunden ermässigen sich diese Gebühren um jeweils 25 Prozent.
 
-2\. Säle (Benützung bis 4 Stunden) Hörsaal bis 75 Arbeitsplätze (inkl. Hellraum- und Diaprojektor) 90.– Hörsaal ab 76 Arbeitsplätze (inkl. Hellraum- und Diaprojektor) 130.– Zeichensaal 65.– Singsaal 65.– Aula bis 200 Sitzplätze, ohne Bühne 165.– Aula bis 200 Sitzplätze, mit Bühne 220.– Aula ab 201 Sitzplätze, ohne Bühne 325.– Aula ab 201 Sitzplätze, mit Bühne 435.– Bühne klein 110.– Bühne gross 220.–
+2\. Säle (Benützung bis 4 Stunden) Hörsaal bis 75 Arbeitsplätze (inkl. Hellraum- und Diaprojektor) 110.– Hörsaal ab 76 Arbeitsplätze (inkl. Hellraum- und Diaprojektor) 160.– Zeichensaal 85.– Singsaal 85.– Aula bis 200 Sitzplätze, ohne Bühne 200.– Aula bis 200 Sitzplätze, mit Bühne 260.– Aula ab 201 Sitzplätze, ohne Bühne 375.– Aula ab 201 Sitzplätze, mit Bühne 500.–
 
-<sup>12</sup> <sup>Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).</sup> 6
+<sup>12</sup> <sup>Fassung gemäss Änderung vom 16. April 2013, in Kraft seit dem 1. August 2013 (G 2013 158).</sup> 6
 
-Mensa/Kantine 220.– Foyer 165.– andere Säle 165.– Bei der Benützung für je weitere 4 Stunden ermässigen sich diese Gebühren um jeweils 25 Prozent.
+Fr. Bühne klein 135.– Bühne gross 260.– Mensa/Kantine 260.– Foyer 200.– andere Säle 200.– Bei der Benützung für je weitere 4 Stunden ermässigen sich diese Gebühren um jeweils 25 Prozent.
 
-3\. Turn- und Sporthallen (inkl. Garderoben/Duschen) Benützung bis 2 Stunden 90.– Benützung 2–4 Stunden 155.– Benützung 4–8 Stunden 260.– Kraftraum, pro 2 Stunden 65.–
+3\. Turn- und Sporthallen (inkl. Garderoben/Duschen) Benützung bis 2 Stunden 110.– Benützung 2–4 Stunden 190.– Benützung 4–8 Stunden 300.– Kraftraum, pro 2 Stunden 85.–
 
-4\. Schwimmhallen (inkl. Garderobe/Duschen) Benützung bis 2 Stunden 110.– Benützung 2–4 Stunden 195.– Benützung 4–8 Stunden 350.–
+4\. Schwimmhallen (inkl. Garderoben/Duschen) Benützung bis 2 Stunden 135.– Benützung 2–4 Stunden 235.– Benützung 4–8 Stunden 400.–
 
-5\. Aussensportanlagen (inkl. Garderoben/Duschen) Rasenspielfeld, Benützung bis 2 Stunden 90.– Rasenspielfeld, Benützung 2–4 Stunden 155.– Rasenspielfeld, Benützung 4–8 Stunden 260.– Leichtathletikanlage inkl. Rundbahn, Benützung bis 2 Stunden 90.– Leichtathletikanlage inkl. Rundbahn, Benützung 2–4 Stunden 155.– Leichtathletikanlage inkl. Rundbahn, Benützung 4–8 Stunden 260.– gesamte Sportanlage der Kantonsschule Luzern, Benützung bis 4 Stunden 650.– gesamte Sportanlage der Kantonsschule Luzern, Benützung 4–8 Stunden 1200.–
+5\. Aussensportanlagen (inkl. Garderoben/Duschen) Rasenspielfeld, Benützung bis 2 Stunden 110.– Rasenspielfeld, Benützung 2–4 Stunden 190.– Rasenspielfeld, Benützung 4–8 Stunden 300.– Leichtathletikanlage inkl. Rundbahn, Benützung bis 2 Stunden 110.– Leichtathletikanlage inkl. Rundbahn, Benützung 2–4 Stunden 190.– Leichtathletikanlage inkl. Rundbahn, Benützung 4–8 Stunden 300.– gesamte Sportanlage der Kantonsschule Luzern, Benützung bis 4 Stunden 750.– gesamte Sportanlage der Kantonsschule Luzern, Benützung 4–8 Stunden 1400.–
 
-6\. Apparate und Ausstattungsgegenstände (zusätzlich zu den Raumgebühren, wenn nicht ausdrücklich in diesen inbegriffen) Orgel 90.– Konzertflügel (Instrumentenstimmung zu Lasten der benutzenden Person) 55.– Klavier (Instrumentenstimmung zu Lasten der benutzenden Person) 35.– Musikabspielgeräte 25.– bis 35.– Beschallungsanlage (Aula) 110.– Computer (inkl. Drucker) 65.– Projektionsgeräte 35.– bis 65.– TV-/Video-Anlage 55.– Weitere Geräte und Anlagen nach spezieller Vereinbarung. 7
+6\. Apparate und Aussengegenstände (zusätzlich zu den Raumgebühren, wenn nicht ausdrücklich in diesen inbegriffen) Orgel 110.– Konzertflügel (Instrumentenstimmung zu Lasten der benützenden Person) 70.– Klavier (Instrumentenstimmung zu Lasten der benützenden Person) 45.– Musikabspielgeräte 30.– bis 45.– Beschallungsanlage (Aula) 135.– Computer (inkl. Drucker) 85.– 7
 
-7\. Zuschläge Erhebt die gesuchstellende Person von den benützenden oder besuchenden Personen Eintrittsgelder oder betreibt sie während der Benützungsdauer einen Wirtschaftsbetrieb, wird ein Zuschlag bis Fr. 1000.– pro Tag erhoben. Wird mit der Benützung ein kommerzieller Zweck verfolgt, wird ein Zuschlag bis Fr. 5500.– pro Tag erhoben. Aufwendungen für umfangreiche Vorbereitungs- und Abräumarbeiten, für die Apparatebedienung und für die Anwesenheit des Hauswarts nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden pro Stunde mit Fr. 55.– in Rechnung gestellt. 8
+Fr. Projektionsanlage 45.– bis 85.– TV-/Video-Anlage 70.– Weitere Geräte und Anlagen nach spezieller Vereinbarung.
+
+7\. Zuschläge Erhebt die gesuchstellende Person von den benützenden oder besuchenden Personen Eintrittsgelder oder betreibt sie während der Benützungsdauer einen Wirtschaftsbetrieb, wird ein Zuschlag bis Fr. 1000.– pro Tag erhoben. Wird mit der Benützung ein kommerzieller Zweck verfolgt, wird ein Zuschlag bis Fr. 5500.– pro Tag erhoben. Aufwendungen für umfangreiche Vorbereitungs- und Abräumarbeiten, für die Apparatebedienung und für die Anwesenheit des Hauswarts nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden pro Stunde mit Fr. 70.– in Rechnung gestellt. 8
 
 ## Gebührentarif für die Dauerbenützung kantonaler Schulanlagen durch Sportvereine, kulturelle Vereine und gemeinnützige Organisationen 
 
