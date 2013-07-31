@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [410.131](410.131%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Schuldienste.md) | Ausführungsbestimmungen über die Schuldienste |  | 2010-01-01 | 2010-01-01 ([OW OGS 2009, 060 - ABl 2009, 2209](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1213/pdf_file)) |
 | [410.132](410.132%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Sonderp%C3%A4dagogik%20in%20den%20Bereichen%20Sonderschulung%20und%20F%C3%B6rderangebote.md) | Ausführungsbestimmungen über die Sonderpädagogik in den Bereichen Sonderschulung und Förderangebote |  | 2011-01-01 | 2011-01-01 ([OW OGS 2010, 083 - ABl 2010, 2371](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/577/pdf_file)) |
 | [410.133](410.133%20Ausf%C3%BChrungsbestimmungen%20zur%20Verordnung%20%C3%BCber%20Leistungsangebote%20in%20den%20Bereichen%20Sozialp%C3%A4dagogik%E2%80%A6.md) | Ausführungsbestimmungen zur Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung |  | 2011-01-01 | 2011-01-01 ([OW OGS 2010, 082 - ABl 2010, 2367](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/576/pdf_file)) |
+| [410.134](410.134%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beteiligung%20der%20Erziehungsberechtigten%E2%80%A6%20%281.%20bis%203.%20Klasse%29.md) | Ausführungsbestimmungen über die Beteiligung der Erziehungsberechtigten an den Kosten der Volksschule und der Kantonsschule (1. bis 3. Klasse) |  | 2013-08-01 | 2013-08-01 ([OW OGS 2012, 057 - ABl 2012, 1806](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3814/pdf_file)) |
 | [410.2](410.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 ([OW OGS 1971, 099 - LB XII, 280](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3209/pdf_file)) |
 | [410.21](410.21%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über die Schulkoordination |  | 1971-01-22 | 1971-01-22 |
 | [410.3](410.3%20Regionales%20Schulabkommen%20Zentralschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Zentralschweiz | RSZ | 2003-08-01 | 2012-08-01 ([OW OGS 2012, 034 - ABl 2012, 828](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1255/pdf_file)) |
