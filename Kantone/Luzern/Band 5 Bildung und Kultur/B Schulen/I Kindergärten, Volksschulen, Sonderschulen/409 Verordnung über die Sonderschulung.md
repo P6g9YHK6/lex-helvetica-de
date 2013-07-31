@@ -3,7 +3,7 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2013-01-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
@@ -12,16 +12,16 @@ source_format: "pdf"
 
 # Nr. 409 Verordnung über die Sonderschulung 
 
-## vom 11. Dezember 2007* (Stand 1. Januar 2013)
+## vom 11. Dezember 2007* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_januar_2013-1],[^vom_11_dezember_2007_stand_1_januar_2013-2] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_11_dezember_2007_stand_1_august_2013-1],[^vom_11_dezember_2007_stand_1_august_2013-2] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_januar_2013-1]: SRL Nr. 400a
-[^vom_11_dezember_2007_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
+[^vom_11_dezember_2007_stand_1_august_2013-1]: SRL Nr. 400a
+[^vom_11_dezember_2007_stand_1_august_2013-2]: Fassung des Ingresses gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -331,7 +331,10 @@ Grundsatz Die Kosten der Sonderschulung und der präventiven Massnahmen werden j
 
 <sup>2</sup> Sind für die Einhaltung der maximalen Klassengrösse besondere Massnahmen notwendig, wird eine zusätzliche Pauschale bis zur Höhe von zwei Lektionen ausgerichtet.
 
+<sup>3</sup> Wird die maximale Klassengrösse überschritten, wird pro Kind eine zusätzliche Lektion abgegolten. Es werden maximal 4 Lektionen entschädigt.[^art_30a-2]
+
 [^art_30a-1]: Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012 (G 2012 231). 
+[^art_30a-2]: Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. August 2013 (G 2012 231).
 
 ### § 31[^art_31-1] <a id="art-31"></a>
 
