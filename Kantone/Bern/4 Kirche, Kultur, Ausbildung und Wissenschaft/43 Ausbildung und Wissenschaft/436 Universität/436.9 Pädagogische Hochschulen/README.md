@@ -2,16 +2,17 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [436.91](436.91%20Gesetz%20%C3%BCber%20die%20deutschsprachige%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die deutschsprachige Pädagogische Hochschule | PHG | 2005-09-01 | 2011-08-01 |
-| [436.911](436.911%20Verordnung%20%C3%BCber%20die%20deutschsprachige%20P%C3%A4dagogische%20Hochschule%20%28PHV%29.md) | Verordnung über die deutschsprachige Pädagogische Hochschule | PHV | 2006-09-01 | 2012-01-01 |
+| [436.91](436.91%20Gesetz%20%C3%BCber%20die%20deutschsprachige%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die deutschsprachige Pädagogische Hochschule | PHG | 2005-09-01 | 2013-08-01 |
+| [436.911](436.911%20Verordnung%20%C3%BCber%20die%20deutschsprachige%20P%C3%A4dagogische%20Hochschule%20%28PHV%29.md) | Verordnung über die deutschsprachige Pädagogische Hochschule | PHV | 2006-09-01 | 2013-08-01 |
 | [436.911.0](436.911.0%20Statut%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule%20%28PHSt%29.md) | Statut der deutschsprachigen Pädagogischen Hochschule | PHSt | 2005-09-01 | 2011-08-01 |
 | [436.911.10](436.911.10%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Praxislehrkr%C3%A4ften%20mit%20Grundauftrag%20f%C3%BCr%20die%20gleichzeitige%E2%80%A6.md) | Reglement vom 13. Dezember 2005 über die Entschädigung von Praxislehrkräften mit Grundauftrag für die gleichzeitige Betreuung von mehreren Studierenden sowie für die teilzeitliche Betreuung von Studierenden |  | 2005-12-13 | 2005-12-13 |
+| [436.911.11](436.911.11%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20das%20Fachdiplomstudium%20Sekundarstufe%20I.md) | Studien- und Prüfungsreglement vom 22. November 2005 für das Fachdiplomstudium Sekundarstufe I |  | 2005-11-22 | 2013-08-01 |
 | [436.911.12](436.911.12%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Weiterbildungsangebote%20f%C3%BCr%20Lehrkr%C3%A4fte%20und%20Dritte.md) | Reglement vom 19. September 2006 über die Gebühren für die Weiterbildungsangebote für Lehrkräfte und Dritte |  | 2006-09-19 | 2011-08-01 |
 | [436.911.13](436.911.13%20Reglement%20%C3%BCber%20die%20Delegation%20von%20Personalbefugnissen%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement vom 26. September 2006 über die Delegation von Personalbefugnissen der deutschsprachigen Pädagogischen Hochschule |  | 2006-09-26 | 2007-01-01 |
 | [436.911.15](436.911.15%20Studienreglement%20f%C3%BCr%20die%20Weiterbildungslehrg%C3%A4nge%20Certificates%20of%20Advanced%20Studies%20%28CAS%29%E2%80%A6%20%28DAS%29.md) | Studienreglement vom 1. Juni 2010 für die Weiterbildungslehrgänge Certificates of Advanced Studies (CAS) und Diplomas of Advanced Studies (DAS) |  | 2010-06-01 | 2011-08-01 |
@@ -20,4 +21,9 @@
 | [436.911.19](436.911.19%20Studienreglement%20von%2016.%20August%202011%20f%C3%BCr%20die%20Grundkurse%20SAB%20f%C3%BCr%20Mitarbeitende%20in%20Gemeinde%E2%80%A6.md) | Studienreglement von 16. August 2011 für die Grundkurse SAB für Mitarbeitende in Gemeinde- oder Schulbibliotheken |  | 2011-08-16 | 2013-03-01 |
 | [436.911.2](436.911.2%20Reglement%20%C3%BCber%20den%20Lehrauftrag%20der%20Dozierenden%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über den Lehrauftrag der Dozierenden der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
 | [436.911.3](436.911.3%20Reglement%20%C3%BCber%20die%20Funktionszulagen%20f%C3%BCr%20Dozierende%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Funktionszulagen für Dozierende der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
+| [436.911.5](436.911.5%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20den%20Studiengang%20Vorschulstufe%20und%20Primarstufe.md) | Studien- und Prüfungsreglement für den Studiengang Vorschulstufe und Primarstufe |  | 2013-08-01 | 2013-08-01 |
+| [436.911.6](436.911.6%20Studienreglement%20f%C3%BCr%20das%20Bachelor-%20und%20Masterstudium%20Sekundarstufe%20I.md) | Studienreglement für das Bachelor- und Masterstudium Sekundarstufe I |  | 2013-08-01 | 2013-08-01 |
+| [436.911.61](436.911.61%20Studienreglement%20f%C3%BCr%20das%20Masterstudium%20Stufenerweiterung%20Sekundarstufe%20I.md) | Studienreglement für das Masterstudium Stufenerweiterung Sekundarstufe I |  | 2013-08-01 | 2013-08-01 |
+| [436.911.7](436.911.7%20Studienreglement%20f%C3%BCr%20den%20Studiengang%20Sekundarstufe%20II.md) | Studienreglement für den Studiengang Sekundarstufe II |  | 2013-08-01 | 2013-08-01 |
+| [436.911.8](436.911.8%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20den%20Studiengang%20Schulische%20Heilp%C3%A4dagogik.md) | Studien- und Prüfungsreglement für den Studiengang Schulische Heilpädagogik |  | 2013-08-01 | 2013-08-01 |
 | [436.911.9](436.911.9%20Reglement%20%C3%BCber%20die%20Rekurskommission%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Rekurskommission der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
