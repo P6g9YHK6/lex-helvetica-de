@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2013-04-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 52 Verordnung zum Personalgesetz (Personalverordnung) 
 
-## vom 24. September 2002* (Stand 1. April 2013)
+## vom 24. September 2002* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_april_2013-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_april_2013-2],[^vom_24_september_2002_stand_1_april_2013-3] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_august_201-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_august_201-2],[^vom_24_september_2002_stand_1_august_201-3] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_april_2013-1]: SRL Nr. 51
-[^vom_24_september_2002_stand_1_april_2013-2]: SRL Nr. 38
-[^vom_24_september_2002_stand_1_april_2013-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316). 
+[^vom_24_september_2002_stand_1_august_201-1]: SRL Nr. 51
+[^vom_24_september_2002_stand_1_august_201-2]: SRL Nr. 38
+[^vom_24_september_2002_stand_1_august_201-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -788,13 +788,15 @@ Berechnung der Soll-Arbeitszeit Für die Festsetzung der Besoldung der Lehrperso
 
 <sup>2</sup> Die generellen Entlastungen werden im Anhang 2 zu dieser Verordnung geregelt. 31
 
-#### § 81 Altersentlastung <a id="art-81"></a>
+#### § 81[^art_81-1] Altersentlastung <a id="art-81"></a>
 
-<sup>1</sup> Für Lehrpersonen, die mit Stichtag 31. Juli das 55. Altersjahr erfüllt haben, vermindert sich die Unterrichtsverpflichtung ohne Reduktion der Besoldung um 5 Prozent, für Lehrpersonen, die mit Stichtag 31. Juli das 60. Altersjahr erfüllt haben, um 10 Prozent.
+<sup>1</sup> Lehrpersonen erhalten ab dem Schuljahr, in dem sie das 50. Altersjahr erfüllen, eine Altersentlastung, die einer Woche der jährlichen Soll-Arbeitszeit entspricht. Ab dem Schuljahr, in dem sie das 60. Altersjahr erfüllen, erhalten sie eine Altersentlastung, die zwei Wochen der jährlichen Soll-Arbeitszeit entspricht.
 
-<sup>2</sup> Lehrpersonen mit Teilpensen erhalten die Altersentlastung anteilsmässig, sofern ihre Unterrichtsverpflichtung mindestens 50 Prozent eines Vollpensums beträgt.
+<sup>2</sup> Bei Stellvertretungsaufträgen, die bis zu vier Monate dauern, besteht kein Anspruch auf Altersentlastung.
 
-<sup>3</sup> Eine nicht beanspruchte Altersentlastung wird nicht vergütet.
+<sup>3</sup> Über die Ausgestaltung und den Bezug der Altersentlastung entscheidet die zuständige Behörde gestützt auf Weisungen. Die Weisungen für die Volksschule werden von der Dienststelle Volksschulbildung in Zusammenarbeit mit der Dienststelle Personal erlassen. Für die kantonalen Schulen erlässt die Dienststelle Personal die Weisungen in Zusammenarbeit mit den zuständigen Dienststellen des Bildungs- und Kulturdepartementes.
+
+[^art_81-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2012 377).
 
 #### § 82 Ferien <a id="art-82"></a>
 
@@ -909,7 +911,7 @@ Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhal
 
 [^b_kantonale_schulen_der_sekundarstufe_i_-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
-## C. Brückenangebote[^c_brückenangebote_68-1]
+## C. Brückenangebote[^c_brückenangebote_69-1]
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -921,7 +923,7 @@ Entlastung für
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-[^c_brückenangebote_68-1]: Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
+[^c_brückenangebote_69-1]: Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
 ## D. Kantonale Schulen der Sekundarstufe II[^d_kantonale_schulen_der_sekundarstufe_ii-1]
 
@@ -938,16 +940,16 @@ Die wöchentliche Unterrichtsverpflichtung beträgt für
 
 Entlastung für
 
-- Klassenlehrpersonen an Berufsfachschulen <sup>1</sup>⁄<sup>4</sup> Lektion pro Woche und Klasse
 - Klassenlehrpersonen an Berufsmittelschulen <sup>1</sup>⁄<sup>4</sup> Lektion pro Woche und Klasse
 - Klassenlehrpersonen an Fachmittelschulen <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse
 - Klassenlehrpersonen an Obergymnasien 1 Lektion pro Woche und Klasse (3. Klasse)
 - Klassenlehrpersonen an Obergymnasien <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse (4. bis 6. Klasse)
-- Klassenlehrpersonen an Kurzzeitgymnasien <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse (2. bis 4. Klasse)
+- Klassenlehrpersonen an Kurzzeitgymnasien <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse[^d_kantonale_schulen_der_sekundarstufe_ii-2] (2. bis 4. Klasse)
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest. 36
 
 [^d_kantonale_schulen_der_sekundarstufe_ii-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
+[^d_kantonale_schulen_der_sekundarstufe_ii-2]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2012 377).
 
 ## E. Kantonale Schulen der Tertiärstufe
 
@@ -963,7 +965,7 @@ Anhang 2
 
 ## Entlastungen an kantonalen Schulen (§ 80)
 
-## A. Kantonsschulen[^a_kantonsschulen_70-1]
+## A. Kantonsschulen[^a_kantonsschulen_72-1]
 
 Schulleitungen an Kantonsschulen:
 
@@ -1006,7 +1008,7 @@ Abteilungsleiterinnen und -leiter, Fachvorstände:
 
 Die Entlastung wird im Einzelfall von der Schulleitung festgelegt. 38
 
-[^a_kantonsschulen_70-1]: Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 
+[^a_kantonsschulen_72-1]: Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 
 
 ## B. Berufsschulen
 
