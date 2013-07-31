@@ -4,7 +4,7 @@ nr: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 short: "Sozialhilfegesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3"
-version_date: "2013-01-01"
+version_date: "2013-08-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfegesetz)
 
-Vom 07.05.1995 (Stand 01.01.2013)
+Vom 07.05.1995 (Stand 01.08.2013)
 
 Die Landsgemeinde,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>3</sup> Das zuständige Departement ist in den übrigen Fällen befugt, gegenüber in- und ausländischen Gerichts- und Verwaltungsbehörden Auskünfte aus den Sozialhilfeakten zu erteilen oder eine nachgeordnete Vollzugsbehörde dazu zu ermächtigen, soweit ein überwiegendes öffentliches Interesse besteht.
 
-[^art_5-1]: GS [III G/1](https://gesetze.gl.ch/data/III%C2%A0G.1/de)
+[^art_5-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
 
 ### Art. 6 Zuständigkeit <a id="art-6"></a>
 
@@ -337,17 +337,17 @@ beschliesst:
 
 #### Art. 34 Grundsatz <a id="art-34"></a>
 
-<sup>1</sup> Der Kanton fördert und koordiniert die Jugend- und Familienhilfe.
+<sup>1</sup> Der Kanton hat Kindern und Jugendlichen, für deren Unterhalt weder Eltern noch unterstützungspflichtige Verwandte aufzukommen vermögen, eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende Förderung und Ausbildung zu ermöglichen.
 
-<sup>2</sup> Der Kanton hat Kindern und Jugendlichen, für deren Unterhalt weder Eltern noch unterstützungspflichtige Verwandte aufzukommen vermögen, eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende Förderung und Ausbildung zu ermöglichen.
+<sup>2</sup> Er fördert und koordiniert die weitere Jugend- und Familienhilfe.
 
-#### Art. 35 Beratung <a id="art-35"></a>
+#### Art. 35 Leistungen, Zusammenarbeit <a id="art-35"></a>
 
-<sup>1</sup> Die zuständigen Sozialhilfestellen informieren und beraten Behörden und Privatpersonen in Fragen der Jugend- und Familienhilfe.
+<sup>1</sup> Die zuständigen Sozialhilfestellen beraten, begleiten und unterstützen in Fragen der Jugend- und Familienhilfe, namentlich auch im Bereich Schulsozialarbeit.
 
-<sup>2</sup> Sie arbeiten dabei mit den öffentlichen und privaten Institutionen der Jugend- und Familienhilfe zusammen.
+<sup>2</sup> Sie arbeiten mit den öffentlichen und privaten Institutionen der Jugend- und Familienhilfe und den Schulen zusammen. Der Kanton kann solche gemeinnützigen Organisationen unterstützen.
 
-<sup>3</sup> Sie sind berechtigt und verpflichtet, bei Feststellung von Gefährdungen des Kindswohles bei der zuständigen Amtsstelle Anzeige zu erstatten.
+<sup>3</sup> Die zuständigen Sozialhilfestellen sind berechtigt und verpflichtet, bei Feststellung von Gefährdungen des Kindswohles bei der zuständigen Amtsstelle Anzeige zu erstatten.
 
 #### Art. 36 Inkassohilfe; Bevorschussung <a id="art-36"></a>
 
@@ -361,11 +361,11 @@ beschliesst:
 
 [^art_36-1]: GS [VIII E/21/10](https://gesetze.gl.ch/data/VIII-E.21.10/de)
 
-#### Art. 37 Ausserschulische Jugendarbeit, ergänzende Jugend- und Familienhilfe <a id="art-37"></a>
+#### Art. 37 Offene Jugendarbeit <a id="art-37"></a>
 
-<sup>1</sup> Der Kanton kann die ausserschulische Jugendarbeit sowie die ergänzende Jugend- und Familienhilfe gemeinnütziger, privater oder öffentlicher Organisationen unterstützen.
+<sup>1</sup> Offene Jugendarbeit ist Aufgabe der Gemeinden.
 
-<sup>2</sup> Eine Beitragsgewährung setzt voraus, dass die betreffenden Organisationen angemessene Eigenleistungen erbringen und nicht wesentliche anderweitige Unterstützungen erhalten.
+<sup>2</sup> …
 
 ### 4.2. Betagten- und Behindertenhilfe
 
@@ -655,3 +655,12 @@ SBE VI/1 59
 | 06.05.2012 | 01.01.2013 | Art. 64 | aufgehoben | SBE XII/4 283 |
 | 06.05.2012 | 01.01.2013 | Art. 66 | aufgehoben | SBE XII/4 283 |
 | 06.05.2012 | 01.01.2013 | Art. 67 | aufgehoben | SBE XII/4 283 |
+| 06.05.2012 | 01.08.2013 | Art. 34 Abs. 1 | geändert | SBE XII/4 287 |
+| 06.05.2012 | 01.08.2013 | Art. 34 Abs. 2 | geändert | SBE XII/4 287 |
+| 06.05.2012 | 01.08.2013 | Art. 35 | Sachüberschrift geänd. | SBE XII/4 287 |
+| 06.05.2012 | 01.08.2013 | Art. 35 Abs. 1 | geändert | SBE XII/4 287 |
+| 06.05.2012 | 01.08.2013 | Art. 35 Abs. 2 | geändert | SBE XII/4 287 |
+| 06.05.2012 | 01.08.2013 | Art. 35 Abs. 3 | geändert | SBE XII/4 287 |
+| 06.05.2012 | 01.08.2013 | Art. 37 | Sachüberschrift geänd. | SBE XII/4 287 |
+| 06.05.2012 | 01.08.2013 | Art. 37 Abs. 1 | geändert | SBE XII/4 287 |
+| 06.05.2012 | 01.08.2013 | Art. 37 Abs. 2 | aufgehoben | SBE XII/4 287 |
