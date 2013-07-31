@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [363.11](363.11%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Leistungs-%20und%20Qualit%C3%A4tsanforderungen%E2%80%A6%20%28DNA-Analyselabor-Verordnung%20EJPD%29.md) | Verordnung des EJPD vom 29. Juni 2005 über die Leistungs- und Qualitätsanforderungen für forensische DNA-Analyselabors (DNA-Analyselabor-Verordnung EJPD) |  | 2005-08-01 | 2005-08-01 ([AS 2005 3341](https://fedlex.data.admin.ch/eli/oc/2005/486)) |
 | [364](364%20Bundesgesetz%20%C3%BCber%20die%20Anwendung%20polizeilichen%20Zwangs%20und%20polizeilicher%E2%80%A6%20%28Zwangsanwendungsgesetz%2C%20ZAG%29.md) | Bundesgesetz vom 20. März 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG) | ZAG | 2009-01-01 | 2011-01-01 ([AS 2010 3267](https://fedlex.data.admin.ch/eli/oc/2010/444)) |
 | [364.3](364.3%20Verordnung%20%C3%BCber%20die%20Anwendung%20polizeilichen%20Zwangs%20und%20polizeilicher%E2%80%A6%20%28Zwangsanwendungsverordnung%2C%20ZAV%29.md) | Verordnung vom 12. November 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsverordnung, ZAV) | ZAV | 2009-01-01 | 2009-01-01 ([AS 2008 5475](https://fedlex.data.admin.ch/eli/oc/2008/760)) |
+| [366.1](366.1%20Verordnung%20%C3%BCber%20das%20Nationale%20Zentralb%C3%BCro%20Interpol%20Bern%20%28Interpol-Verordnung%29.md) | Verordnung vom 21. Juni 2013 über das Nationale Zentralbüro Interpol Bern (Interpol-Verordnung) |  | 2013-08-01 | 2013-08-01 ([AS 2013 2201](https://fedlex.data.admin.ch/eli/oc/2013/466)) |
