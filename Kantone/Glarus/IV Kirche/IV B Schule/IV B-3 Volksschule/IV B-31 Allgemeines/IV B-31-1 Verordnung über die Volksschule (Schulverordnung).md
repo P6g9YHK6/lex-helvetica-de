@@ -4,7 +4,7 @@ nr: "IV B/31/1"
 title: "Verordnung über die Volksschule"
 short: "Schulverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.31.1"
-version_date: "2011-08-01"
+version_date: "2013-08-01"
 type: "Dekret"
 adopted: "2009-12-23"
 in_force_since: "2004-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über die Volksschule
 
-Vom 23.12.2009 (Stand 01.08.2011)
+Vom 23.12.2009 (Stand 01.08.2013)
 
 Der Landrat,
 
@@ -58,6 +58,7 @@ verordnet:
 <sup>1</sup> Die Klassengrösse beträgt auf den folgenden Stufen
 
 - a. im Kindergarten: minimal 16, maximal 24
+- a1. Basisstufe: minimal 20, maximal 26
 - b. auf der Primarstufe
   - 1. 1-klassige Abteilungen: minimal 16, maximal 24
   - 2. 2-klassige Abteilungen: minimal 16, maximal 22
@@ -85,6 +86,16 @@ verordnet:
 <sup>3</sup> Ein Gesuch der Erziehungsberechtigten im Sinne von Artikel 43 Absatz 2 Bildungsgesetz ist bei der Schulleitung einzureichen. Diese veranlasst allenfalls nötige Abklärungen und stellt der Schulkommission sodann Antrag.
 
 <sup>4</sup> Falls die geografischen Verhältnisse dies erfordern, kann die Schulkommission Kinder auf Gesuch der Erziehungsberechtigten vom ersten Jahr der Schulpflicht ganz oder teilweise dispensieren.
+
+### Art. 7a Basisstufe <a id="art-7a"></a>
+
+<sup>1</sup> Die Basisstufe ist ein integratives Organisationsmodell der Eingangsstufe, welches den Kindergarten und die ersten beiden Primarschuljahre verbindet.
+
+<sup>2</sup> Jede Gemeinde entscheidet über die Bildung von Basisstufen auf ihrem Gebiet.
+
+<sup>3</sup> In den Klassen der Basisstufe werden Kinder in der Regel während vier Jahren gemeinsam unterrichtet.
+
+<sup>4</sup> Die Lehrpersonen unterrichten gemeinsam (Teamteaching) und decken grundsätzlich die gesamte schulische Förderung der Lernenden ab.
 
 ## 2. Sonderschulung
 
@@ -242,4 +253,6 @@ SBE XI/4 290
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 23.12.2009 | 01.08.2011 | Erlass | Erstfassung | SBE XI/4 290 |
+| 24.10.2012 | 01.08.2013 | Art. 6 Abs. 1, a1. | eingefügt | SBE XII/5 |
+| 24.10.2012 | 01.08.2013 | Art. 7a | eingefügt | SBE XII/5 |
 | 24.10.2012 | 01.01.2013 | Art. 16 Abs. 1 | geändert | SBE XII/5 |
