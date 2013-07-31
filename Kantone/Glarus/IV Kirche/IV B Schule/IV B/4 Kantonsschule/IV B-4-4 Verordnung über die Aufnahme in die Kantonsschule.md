@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/4/4"
 title: "Verordnung über die Aufnahme in die Kantonsschule"
 link: "https://www.lexfind.ch/fe/de/tol/6932"
-version_date: "2006-04-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Aufnahmereglement der Kantonsschule
 
-Vom 6. Juni 1995 (Stand 1. April 2006)
+Vom 6. Juni 1995 (Stand 1. August 2013)
 
 Der Regierungsrat,
 
@@ -53,7 +53,7 @@ erlässt folgendes Reglement:
 
 <sup>2</sup> Der Eintritt in die 3. Klasse der Maturitätsschule setzt die Absolvierung der 2. Klasse der Sekundarschule oder eine gleichwertige Ausbildung voraus.
 
-<sup>3</sup> Der Eintritt in die 4. Klasse der Fachmittelschule (FMS) setzt die Absolvierung der 3. Klasse der Sekundar- bzw. Realschule oder eine gleichwertige Ausbildung voraus. *
+<sup>3</sup> Der Eintritt in die 4. Klasse der Fachmittelschule (FMS) setzt die Absolvierung der 3. Klasse der Sekundarschule oder eine gleichwertige Ausbildung voraus. *
 
 ### Art.
 
@@ -107,11 +107,11 @@ erlässt folgendes Reglement:
 
 6 Aufnahmeprüfung
 
-<sup>1</sup> Schriftliche Prüfungsfächer für die 1. Klasse sind Deutsch und Mathematik. Die mündliche Prüfung besteht in einem Gespräch, dessen frei wählbares Thema aus dem Bereich Mensch und Umwelt durch die Wahlarbeit festgelegt wird.
+<sup>1</sup> Schriftliche Prüfungsfächer für die 1. und die 3. Klasse sind Deutsch und Mathematik. Die mündliche Prüfung besteht in einem Gespräch, dessen wählbares Thema aus dem Bereich Mensch und Umwelt, Musik, Bildnerisches Gestalten oder Sport durch die Wahlarbeit festgelegt wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. *
 
-<sup>2</sup> Schriftliche Prüfungsfächer für die 3. Klasse sind Deutsch und Mathematik. Die mündliche Prüfung besteht in einem Gespräch, dessen frei wählbares Thema aus dem Bereich Mensch und Umwelt oder Französisch durch die Wahlarbeit festgelegt wird.
+<sup>2</sup> …… *
 
-<sup>3</sup> Schriftlich geprüft wird für die FMS in Deutsch und in einem Aufnahmetest. Die mündliche Prüfung besteht in einem Gespräch, dessen frei wählbares Thema aus dem Bereich Mensch und Umwelt oder Mathematik durch die Wahlarbeit festgelegt wird. *
+<sup>3</sup> Schriftlich geprüft wird für die FMS in Deutsch und in einem Aufnahmetest. Die mündliche Prüfung besteht in einem Gespräch, dessen wählbares Thema aus dem Bereich Mensch und Umwelt, Musik, Bildnerisches Gestalten oder Sport durch die Wahlarbeit festgelegt wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. *
 
 <sup>4</sup> Die Wahlarbeit wird nicht benotet.
 
@@ -119,9 +119,11 @@ erlässt folgendes Reglement:
 
 7 Anmeldung; Durchführung der Aufnahmeprüfung
 
-<sup>1</sup> Der Anmeldetermin ist Ende Februar und wird rechtzeitig im Amtsblatt des Kantons Glarus bekanntgegeben. Mit der Anmeldung ist die Beurteilung der abgebenden Stufe (Art. 5) sowie die schriftliche Wahlarbeit (Art. 6) einzureichen.
+<sup>1</sup> Der Anmeldetermin ist Mitte Februar und wird rechtzeitig im Amtsblatt des Kantons Glarus bekanntgegeben. Mit der Anmeldung ist die Beurteilung der abgebenden Stufe (Art. 5) sowie die schriftliche Wahlarbeit (Art. 6) einzureichen. *
 
-<sup>2</sup> Die Aufnahmeprüfung findet Ende März statt. Sie ist nicht öffentlich. Die Durchführung erfolgt gemeinsam durch Lehrkräfte der Kantonsschule und der abgebenden Stufen.
+<sup>2</sup> Die Aufnahmeprüfung findet Mitte bis Ende März statt. Sie ist nicht öffentlich. Die Durchführung erfolgt in der Regel gemeinsam durch Lehrkräfte der Kantonsschule und der abgebenden Stufen. *
+
+<sup>3</sup> Die Aufnahmeprüfung ist für Schülerinnen und Schüler mit Wohnsitz im Kanton Glarus grundsätzlich kostenlos. Bei Doppelanmeldungen (Gymnasium / FMS) sowie bei Ausserkantonalen wird jedoch mit der Anmeldung eine Prüfungsgebühr von 200 Franken erhoben. *
 
 ### Art.
 
@@ -143,19 +145,15 @@ erlässt folgendes Reglement:
 
 ### Art.
 
-10 Übertritt aus staatlich anerkannten Mittelschulen
+10 Übertritt *
 
-<sup>1</sup> Promovierte Schülerinnen und Schüler aus staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die entsprechende Klasse der Kantonsschule aufgenommen.
+<sup>1</sup> Schülerinnen und Schüler aus staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen. *
 
-<sup>2</sup> Nicht promovierte Schülerinnen und Schüler aus staatlich anerkannten Mittelschulen haben die Klasse zu repetieren.
+<sup>2</sup> Die Schulleitung kann auch einer Aufnahme zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist. *
 
-<sup>3</sup> Entscheidungsinstanz ist die Schulleitung.
+<sup>3</sup> …… *
 
-### Art.
-
-11 Weitere Fälle
-
-<sup>1</sup> In allen anderen Fällen entscheidet die Schulleitung über die Aufnahme.
+### Art. 11 * …… <a id="art-11"></a>
 
 ### Art.
 
@@ -214,6 +212,18 @@ erlässt folgendes Reglement:
 | 18.10.2005 | 01.01.2006 | Art. 8a Abs. 4 | geändert | SBE IX/5 260 |
 | 18.10.2005 | 01.01.2006 | Art. 8a Abs. 5 | eingefügt | SBE IX/5 260 |
 | 23.10.2007 | 01.04.2006 | Art. 8a | aufgehoben | SBE X/6 370 |
+| 04.07.2013 | 01.08.2013 | Art. 3 Abs. 3 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 6 Abs. 1 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 6 Abs. 2 | aufgehoben | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 6 Abs. 3 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 7 Abs. 1 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 7 Abs. 2 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 7 Abs. 3 | eingefügt | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 10 | Sachüberschrift geänd. | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 10 Abs. 1 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 10 Abs. 2 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 10 Abs. 3 | aufgehoben | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 11 | aufgehoben | SBE 2013 30 |
 
 ## IV B/4/4
 
@@ -223,6 +233,7 @@ erlässt folgendes Reglement:
 |---|---|---|---|---|
 | Art. 3 Abs. 1 | 18.10.2005 | 01.01.2006 | geändert | SBE IX/5 260 |
 | Art. 3 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
+| Art. 3 Abs. 3 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
 
 ### Art. 4 <sup>18.10.2005</sup> <sup>01.01.2006</sup> <sup>totalrevidiert</sup> <sup>SBE IX/5 260</sup> <a id="art-4"></a>
 
@@ -237,8 +248,14 @@ erlässt folgendes Reglement:
 
 ### Art. 5a <sup>18.10.2005</sup> <sup>01.01.2006</sup> <sup>eingefügt</sup> <sup>SBE IX/5 260</sup> <a id="art-5a"></a>
 
-| Art. 6 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
+| Art. 6 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
 |---|---|---|---|---|
+| Art. 6 Abs. 2 | 04.07.2013 | 01.08.2013 | aufgehoben | SBE 2013 30 |
+| Art. 6 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
+| Art. 6 Abs. 3 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 7 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 7 Abs. 2 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 7 Abs. 3 | 04.07.2013 | 01.08.2013 | eingefügt | SBE 2013 30 |
 
 ### Art. 8a <sup>14.12.2004</sup> <sup>01.01.2005</sup> <sup>eingefügt</sup> <sup>SBE IX/3 181</sup> <a id="art-8a"></a>
 
@@ -248,5 +265,14 @@ erlässt folgendes Reglement:
 |---|---|---|---|---|
 | Art. 8a Abs. 4 | 18.10.2005 | 01.01.2006 | geändert | SBE IX/5 260 |
 | Art. 8a Abs. 5 | 18.10.2005 | 01.01.2006 | eingefügt | SBE IX/5 260 |
+
+### Art. 10 <sup>04.07.2013</sup> <sup>01.08.2013</sup> <sup>Sachüberschrift geänd.</sup> <sup>SBE 2013 30</sup> <a id="art-10"></a>
+
+| Art. 10 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+|---|---|---|---|---|
+| Art. 10 Abs. 2 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 10 Abs. 3 | 04.07.2013 | 01.08.2013 | aufgehoben | SBE 2013 30 |
+
+### Art. 11 <sup>04.07.2013</sup> <sup>01.08.2013</sup> <sup>aufgehoben</sup> <sup>SBE 2013 30</sup> <a id="art-11"></a>
 
 ### Art. 13 <sup>22.06.2004</sup> <sup>01.08.2004</sup> <sup>totalrevidiert</sup> <sup>SBE IX/2 133</sup> <a id="art-13"></a>
