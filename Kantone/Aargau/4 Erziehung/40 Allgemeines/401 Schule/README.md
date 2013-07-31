@@ -2,12 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [401.100](401.100%20Schulgesetz.md) | Schulgesetz |  | 2006-01-01 | 2013-01-01 |
-| [401.115](401.115%20Verordnung%20zur%20geleiteten%20Schule.md) | Verordnung zur geleiteten Schule |  | 2006-01-01 | 2011-01-01 |
-| [401.231](401.231%20Verordnung%20%C3%BCber%20die%20Angleichung%20des%20Beginns%20der%20Amtsdauer%20der%20im%20Erziehungswesen%20t%C3%A4tigen%E2%80%A6.md) | Verordnung über die Angleichung des Beginns der Amtsdauer der im Erziehungswesen tätigen Kommissionen an den Schuljahresbeginn |  | 1993-03-16 | 1993-03-16 |
+| [401.100](401.100%20Schulgesetz.md) | Schulgesetz |  | 2006-01-01 | 2013-08-01 |
+| [401.115](401.115%20Verordnung%20zur%20geleiteten%20Schule.md) | Verordnung zur geleiteten Schule |  | 2006-01-01 | 2013-08-01 |
