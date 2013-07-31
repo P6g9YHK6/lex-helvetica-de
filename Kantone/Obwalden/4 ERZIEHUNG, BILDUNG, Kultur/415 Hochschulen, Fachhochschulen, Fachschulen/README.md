@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -14,18 +14,6 @@
 | [415.312](415.312%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Universitätsvereinbarung |  | 1998-01-29 | 1998-01-29 |
 | [415.32](415.32%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 ([OW OGS 2001, 052 - ABl 2001, 864](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/367/pdf_file)) |
 | [415.321](415.321%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-01-29 | 2001-01-29 |
-| [415.33](415.33%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
-| [415.331](415.331%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Pädagogische Hochschule Zentralschweiz |  | 2001-06-29 | 2001-06-29 |
-| [415.332](415.332%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
-| [415.333](415.333%20Aufnahmereglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Aufnahmereglement%29.md) | Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Aufnahmereglement | 2005-04-22 | 2011-10-01 |
-| [415.334](415.334%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2012-09-01 |
-| [415.335](415.335%20Studien-%20und%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Pr%C3%BCfungsreglement%29.md) | Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Prüfungsreglement | 2006-01-01 | 2011-01-01 |
-| [415.336](415.336%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
-| [415.337](415.337%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Studierenden%E2%80%A6%20%28PHZ-Studierendenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz | PHZ-Studierendenverordnung | 2004-09-03 | 2009-04-02 |
-| [415.338](415.338%20Verordnung%20%C3%BCber%20Forschung%2C%20Entwicklung%20und%20Dienstleistungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Forschung - Entwicklung - Dienstleistungen | 2005-09-02 | 2009-04-02 |
-| [415.339](415.339%20Verordnung%20%C3%BCber%20Weiterbildung%20und%20Zusatzausbildungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz.md) | Verordnung über Weiterbildung und Zusatzausbildungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Weiterbildung - Zusatzausbildungen | 2006-01-01 | 2009-04-02 |
-| [415.340](415.340%20Verordnung%20%C3%BCber%20die%20Zusatzqualifikation%20von%20Kindergartenlehrpersonen%20f%C3%BCr%20den%20Unterricht%E2%80%A6.md) | Verordnung über die Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule |  | 2009-04-02 | 2009-04-02 |
-| [415.341](415.341%20Reglement%20f%C3%BCr%20das%20Nachdiplomstudium%20f%C3%BCr%20Dozierende%E2%80%A6%20%28Reglement%20NDS%20f%C3%BCr%20Dozierende%20an%20PH%29.md) | Reglement für das Nachdiplomstudium für Dozierende an Pädagogischen Hochschulen | Reglement NDS für Dozierende an PH | 2009-04-02 | 2009-04-02 |
 | [415.41](415.41%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung | FHV | 2005-08-01 | 2005-08-01 ([OW OGS 2005, 046 - ABl 2005, 998](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/792/pdf_file)) |
 | [415.411](415.411%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Fachhochschulvereinbarung |  | 1999-03-26 | 1999-03-26 |
 | [415.412](415.412%20Regierungsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20ab%202005.md) | Regierungsratsbeschluss über den Beitritt zur Interkantonalen Fachhochschulvereinbarung ab 2005 |  | 2004-09-07 | 2004-09-07 |
@@ -36,6 +24,4 @@
 | [415.51](415.51%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [415.511](415.511%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Fachschulvereinbarung |  | 1999-11-25 | 1999-11-25 |
 | [415.331a](415.331a%20Kantonsratsbeschluss%20%C3%BCber%20den%20Austritt%20aus%20dem%20PHZ-Konkordat%20oder%20dessen%20Aufhebung.md) | Kantonsratsbeschluss über den Austritt aus dem PHZ-Konkordat oder dessen Aufhebung |  | 2011-07-01 | 2011-07-01 |
-| [415.33a](415.33a%20Vereinbarung%20der%20Kantone%20Uri%2C%20Schwyz%2C%20Obwalden%2C%20Nidwalden%20und%20Zug%20%C3%BCber%20die%20Aufhebung%20des%20Konkordats%E2%80%A6.md) | Vereinbarung der Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug über die Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz |  | 2011-02-10 | 2011-02-10 |
-| [415.33b](415.33b%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Aufhebung%20des%20Konkordats%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%E2%80%A6.md) | Vereinbarung über den Vollzug der Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz |  | 2011-02-10 | 2011-02-10 |
 | [415.420a](415.420a%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Zentralschweizer%20Fachhochschul-Vereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Zentralschweizer Fachhochschul-Vereinbarung |  | 2012-03-15 | 2012-03-15 |
