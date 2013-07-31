@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [421.015](421.015%20Verordnung%20f%C3%BCr%20die%20F%C3%BChrung%20und%20Organisation%20der%20Volksschul-Oberstufe.md) | Verordnung für die Führung und Organisation der Volksschul-Oberstufe |  | 1998-12-01 | 1998-12-01 |
 | [421.020](421.020%20Verordnung%20zur%20Organisation%20von%20Kleinklassen.md) | Verordnung zur Organisation von Kleinklassen |  | 2004-10-01 | 2004-10-01 |
 | [421.025](421.025%20Verordnung%20%C3%BCber%20Beitragsleistungen%20f%C3%BCr%20Schulleitungen%20%28Schulleitungsverordnung%29.md) | Verordnung über Beitragsleistungen für Schulleitungen | Schulleitungsverordnung | 2009-03-01 | 2009-03-01 |
+| [421.030](421.030%20Verordnung%20%C3%BCber%20weiter%20gehende%20Tagesstrukturen%20%28Tagesstrukturverordnung%29.md) | Verordnung über weiter gehende Tagesstrukturen | Tagesstrukturverordnung | 2013-08-01 | 2013-08-01 ([GR 2013-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2728/pdf_file)) |
 | [421.050](421.050%20Verordnung%20%C3%BCber%20den%20Schulpsychologischen%20Dienst%20im%20Kanton%20Graub%C3%BCnden.md) | Verordnung über den Schulpsychologischen Dienst im Kanton Graubünden |  | 2004-03-01 | 2013-01-01 |
 | [421.070](421.070%20Verordnung%20%C3%BCber%20die%20W%C3%A4hlbarkeit%20von%20Lehrpersonen%20f%C3%BCr%20Kleinklassen%2C%20Realschulen%20und%20Sekundarschulen%E2%80%A6.md) | Verordnung über die Wählbarkeit von Lehrpersonen für Kleinklassen, Realschulen und Sekundarschulen sowie von Fachlehrpersonen |  | 2001-08-01 | 2001-08-01 |
 | [421.080](421.080%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Volksschullehrpersonen%20und%20Kindergartenlehrpersonen%20im%20Kanton%E2%80%A6%20%28LBV%29.md) | Verordnung über die Besoldung der Volksschullehrpersonen und Kindergartenlehrpersonen im Kanton Graubünden | LBV | 2005-08-01 | 2009-08-01 |
