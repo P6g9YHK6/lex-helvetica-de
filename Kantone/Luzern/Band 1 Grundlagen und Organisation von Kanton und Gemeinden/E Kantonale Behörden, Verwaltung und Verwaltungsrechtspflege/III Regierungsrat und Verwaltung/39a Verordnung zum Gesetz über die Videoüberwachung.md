@@ -3,49 +3,55 @@ canton: "LU"
 nr: "39a"
 title: "Verordnung zum Gesetz über die Videoüberwachung"
 link: "https://srl.lu.ch/app/de/texts_of_law/39a"
-version_date: "2012-01-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 adopted: "2011-09-27"
 in_force_since: "2012-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 39a Verordnung zum Gesetz über die Videoüberwachung 
+# Verordnung zum Gesetz über die Videoüberwachung
 
-## vom 27. September 2011* (Stand 1. Januar 2012)
+vom 27.09.2011 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 1c, 4 Absatz 1 und 5 Absatz 4 des Gesetzes über die Videoüberwachung vom 20. Juni 2011[^vom_27_september_2011_stand_1_januar_201-1] , auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 2 Absatz 1c, 4 Absatz 1 und 5 Absatz 4 des Gesetzes über die Videoüberwachung vom 20. Juni 2011[^preamble-1],
+
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_27_september_2011_stand_1_januar_201-1]: SRL Nr. 39
+[^preamble-1]: SRL Nr. [39](https://srl.lu.ch/data/39/de)
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
 ### § 1 Unterstellte Gemeinwesen <a id="art-1"></a>
 
-<sup>1</sup> Das Gesetz über die Videoüberwachung vom 20. Juni 2011[^art_1-1]  und diese Verordnung gelten für den Kanton sowie die Einwohner-, Kirch- und Korporationsgemeinden.
+<sup>1</sup> Das Gesetz über die Videoüberwachung vom 20. Juni 2011[^art_1-1] und diese Verordnung gelten für den Kanton sowie die Einwohner-, Kirch- und Korporationsgemeinden.
 
-<sup>2</sup> Zusätzlich sind die Universität Luzern, das Luzerner Kantonsspital und die Luzerner Psychiatrie dem Gesetz über die Videoüberwachung und dieser Verordnung unterstellt.
+<sup>2</sup> Zusätzlich sind die Universität Luzern, die Pädagogische Hochschule Luzern, das Luzerner Kantonsspital und die Luzerner Psychiatrie dem Gesetz über die Videoüberwachung und dieser Verordnung unterstellt.
 
-<sup>3</sup> Im kommunalen Bereich kann die zuständige Gemeindebehörde weitere Gemeinwesen gemäss § 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_1-2]  dem Gesetz über die Videoüberwachung und dieser Verordnung unterstellen.
+<sup>3</sup> Im kommunalen Bereich kann die zuständige Gemeindebehörde weitere Gemeinwesen gemäss § 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_1-2] dem Gesetz über die Videoüberwachung und dieser Verordnung unterstellen.
 
-[^art_1-1]: SRL Nr. 39. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_1-2]: SRL Nr. 40
+[^art_1-1]: SRL Nr. [39](https://srl.lu.ch/data/39/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-2]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-### § 2 <a id="art-2"></a>
+### § 2 Einsatz <a id="art-2"></a>
 
-Einsatz Beim Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten müssen die Grundsätze der Verhältnismässigkeit gemäss § 5 der Verordnung zum Datenschutzgesetz vom 26. Februar 1991[^art_2-1]  beachtet werden. 2
+<sup>1</sup> Beim Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten müssen die Grundsätze der Verhältnismässigkeit gemäss § 5 der Verordnung zum Datenschutzgesetz vom 26. Februar 1991[^art_2-1] beachtet werden.
 
-[^art_2-1]: SRL Nr. 38b. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_2-1]: SRL Nr. [38b](https://srl.lu.ch/data/38b/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 ### § 3 Anordnung von Videoüberwachungen durch den Kanton <a id="art-3"></a>
 
 <sup>1</sup> Das Justiz- und Sicherheitsdepartement ordnet den Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten an, die durch kantonale Organe oder Organe von Gemeinwesen gemäss § 1 Absatz 2 betrieben werden sollen, und führt eine öffentliche Liste über die Standorte und die Einsatzorte der Geräte.
 
-<sup>2</sup> Der Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten kann insbesondere angeordnet werden, wenn a. an den entsprechenden öffentlich zugänglichen Orten innerhalb eines Jahres vor der Anordnung Straftaten begangen wurden und mit weiteren Straftaten zu rechnen ist, b. Anhaltspunkte dafür bestehen, dass durch den Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten Straftaten verhindert werden können, c. Bedarf dafür besteht, dass das Bildmaterial in Straf-, Zivil- oder Verwaltungsverfahren zur Ahndung von Straftaten oder zur Durchsetzung von Ansprüchen aus Straftaten verwendet werden kann.
+<sup>2</sup> Der Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten kann insbesondere angeordnet werden, wenn
+
+- a. an den entsprechenden öffentlich zugänglichen Orten innerhalb eines Jahres vor der Anordnung Straftaten begangen wurden und mit weiteren Straftaten zu rechnen ist,
+- b. Anhaltspunkte dafür bestehen, dass durch den Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten Straftaten verhindert werden können,
+- c. Bedarf dafür besteht, dass das Bildmaterial in Straf-, Zivil- oder Verwaltungsverfahren zur Ahndung von Straftaten oder zur Durchsetzung von Ansprüchen aus Straftaten verwendet werden kann.
 
 <sup>3</sup> Vor der Anordnung von Videoüberwachungen sind andere, weniger in die Persönlichkeit eingreifende Massnahmen zu prüfen und gegebenenfalls anzuordnen. Die Geräte sind so einzustellen, dass nur überwacht werden kann, was dem Schutzzweck dient.
 
@@ -59,35 +65,29 @@ Einsatz Beim Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten müss
 
 <sup>3</sup> Das anordnende Organ überprüft periodisch, ob die Videoüberwachung noch erforderlich ist.
 
-### § 5 <a id="art-5"></a>
+### § 5 Datensicherung <a id="art-5"></a>
 
-Datensicherung Die aufgezeichneten Personendaten sind gemäss § 6 der Verordnung zum Datenschutzgesetz zu sichern. Das verantwortliche Organ im Sinn von § 4 Absatz 3 des Gesetzes über die Videoüberwachung instruiert diejenigen Personen entsprechend, die Zugang zu den Daten haben. 3
+<sup>1</sup> Die aufgezeichneten Personendaten sind gemäss § 6 der Verordnung zum Datenschutzgesetz zu sichern. Das verantwortliche Organ im Sinn von § 4 Absatz 3 des Gesetzes über die Videoüberwachung instruiert diejenigen Personen entsprechend, die Zugang zu den Daten haben.
 
-### § 6 <a id="art-6"></a>
+### § 6 Vernichtung der Aufzeichnungen <a id="art-6"></a>
 
-Vernichtung der Aufzeichnungen Die Vernichtung der Aufzeichnungen nach Ablauf der Frist gemäss § 5 Absatz 3 des Gesetzes über die Videoüberwachung ist zu automatisieren.
+<sup>1</sup> Die Vernichtung der Aufzeichnungen nach Ablauf der Frist gemäss § 5 Absatz 3 des Gesetzes über die Videoüberwachung ist zu automatisieren.
 
-## II. Schlussbestimmungen
+## 2 Schlussbestimmungen
 
-### § 7 <a id="art-7"></a>
+### § 7 Änderung von Erlassen[^2_schlussbestimmungen-1] <a id="art-7"></a>
 
-Änderung von Erlassen Folgende Erlasse werden geändert:
+[^2_schlussbestimmungen-1]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
 
-a. Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 2006[^art_7-1]
+### § 8 Inkrafttreten <a id="art-8"></a>
 
-§ 37 Absätze 2 und 3 werden aufgehoben.
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2012 in Kraft. Sie ist zu veröffentlichen.
 
-b. Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001[^art_7-2]
+G 2011 276
 
-§ 45b Absätze 2 und 3 werden aufgehoben.
+## Änderungstabelle - nach Beschlussdatum
 
-[^art_7-1]: SRL Nr. 432
-[^art_7-2]: SRL Nr. 502
-
-### § 8 <a id="art-8"></a>
-
-Inkrafttreten Die Verordnung tritt am 1. Januar 2012 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 27. September 2011
-
-Im Namen des Regierungsrates Der Präsident: Marcel Schwerzmann Der Staatsschreiber: Markus Hodel
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 27.09.2011 | 01.01.2012 | Erlass | Erstfassung | G 2011 276 |
+| 21.05.2013 | 01.08.2013 | § 1 Abs. 2 | geändert | G 2013 266 |

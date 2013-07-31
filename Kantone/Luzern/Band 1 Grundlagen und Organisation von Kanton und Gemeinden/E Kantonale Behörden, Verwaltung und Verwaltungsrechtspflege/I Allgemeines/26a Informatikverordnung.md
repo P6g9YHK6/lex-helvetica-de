@@ -3,7 +3,7 @@ canton: "LU"
 nr: "26a"
 title: "Informatikverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/26a"
-version_date: "2010-01-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 adopted: "2016-06-17"
 in_force_since: "2008-08-01"
@@ -12,43 +12,43 @@ source_format: "pdf"
 
 # Nr. 26a Informatikverordnung 
 
-## vom 1. Juli 2008* (Stand 1. Januar 2010)
+## vom 1. Juli 2008* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom 7. März 2005[^vom_1_juli_2008_stand_1_januar_2010-1] sowie § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_1_juli_2008_stand_1_januar_2010-2] , auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom 7. März 2005[^vom_1_juli_2008_stand_1_august_2013-1] sowie § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_1_juli_2008_stand_1_august_2013-2], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_1_juli_2008_stand_1_januar_2010-1]: SRL Nr. 26
-[^vom_1_juli_2008_stand_1_januar_2010-2]: SRL Nr. 38
+[^vom_1_juli_2008_stand_1_august_2013-1]: SRL Nr. 26
+[^vom_1_juli_2008_stand_1_august_2013-2]: SRL Nr. 38
 
 ## I. Anwendungsbereich
 
 ### § 1 <a id="art-1"></a>
 
-Zweck Diese Verordnung regelt die Informatikorganisation. Vorbehalten bleiben einschlägige Bestimmungen des Datenschutzes, namentlich die Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002[^art_1-1] und die Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches vom 23. April 1996[^art_1-2] .
+Zweck Diese Verordnung regelt die Informatikorganisation. Vorbehalten bleiben einschlägige Bestimmungen des Datenschutzes, namentlich die Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002[^art_1-1] und die Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches vom 23. April 1996[^art_1-2].
 
-[^art_1-1]: SRL Nr. 38c
+[^art_1-1]: SRL Nr. 26c (bis 28. Februar 2009 Nr. 38c)
 [^art_1-2]: SRL Nr. 39b
 
 ### § 2 Geltungsbereich <a id="art-2"></a>
 
 <sup>1</sup> Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte.
 
-<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Lu- 2
+<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Sta- 2
 
-zerner Psychiatrie), die im Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen sowie die Universität.[^art_2-1]
+tistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität.[^art_2-1]
 
 <sup>3</sup> Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
 
-[^art_2-1]: Fassung gemäss Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 309). 
+[^art_2-1]: Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 266).
 
 ## II. Allgemeines
 
 ### § 3 <a id="art-3"></a>
 
-Begriffe Die Begriffe Informatik und Informatikmittel richten sich nach dem Informatikgesetz vom 7. März 2005[^art_3-1] . Darunter fällt insbesondere auch die Telefonie.
+Begriffe Die Begriffe Informatik und Informatikmittel richten sich nach dem Informatikgesetz vom 7. März 2005[^art_3-1]. Darunter fällt insbesondere auch die Telefonie.
 
 [^art_3-1]: SRL Nr. 26. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -184,7 +184,7 @@ Zuständigkeit Die DIN und die Organisations- und Informatikbeauftragten der Dep
 
 ### § 27 <a id="art-27"></a>
 
-Aufhebung eines Erlasses Die Informatikverordnung vom 10. Dezember 2002[^art_27-1]  wird aufgehoben.
+Aufhebung eines Erlasses Die Informatikverordnung vom 10. Dezember 2002[^art_27-1] wird aufgehoben.
 
 [^art_27-1]: G 2002 625 (SRL Nr. 39)
 
