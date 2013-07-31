@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.471.12](414.471.12%20Reglement%20%C3%BCber%20die%20Fachmaturit%C3%A4ten.md) | Reglement über die Fachmaturitäten |  | 2007-08-01 | 2010-08-01 |
+| [414.471.12](414.471.12%20Reglement%20%C3%BCber%20die%20Fachmaturit%C3%A4ten.md) | Reglement über die Fachmaturitäten |  | 2007-08-01 | 2013-08-01 ([SO GS 2012, 77](https://bgs.so.ch/api/de/change_documents/file_dictionaries/874/pdf_file)) |
