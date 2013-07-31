@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [515](515%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 ([LU 2002-13](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1441/pdf_file)) |
+| [515](515%20Gesetz%20%C3%BCber%20die%20Lehrerinnen-%20und%20Lehrerbildung%20und%20die%20P%C3%A4dagogische%20Hochschule%20Luzern%20%28PH-Gesetz%29.md) | Gesetz über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern | PH-Gesetz | 2002-01-01 | 2013-08-01 ([LU 2013-20](https://srl.lu.ch/api/de/change_documents/file_dictionaries/110/pdf_file)) |
 | [516](516%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 ([LU 2002-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1507/pdf_file)) |
 | [517](517%20Aufnahmereglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Aufnahmereglement%29.md) | Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Aufnahmereglement | 2006-08-01 | 2011-10-01 |
 | [519](519%20Gesetz%20%C3%BCber%20die%20Hochschule%20des%20Kantons%20Luzern%20in%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz.md) | Gesetz über die Hochschule des Kantons Luzern in der Pädagogischen Hochschule Zentralschweiz |  | 2002-01-01 | 2002-01-01 |
