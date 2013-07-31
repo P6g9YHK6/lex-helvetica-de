@@ -3,7 +3,7 @@ canton: "LU"
 nr: "26c"
 title: "Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz"
 link: "https://www.lexfind.ch/fe/de/tol/11766"
-version_date: "2013-06-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 in_force_since: "2010-03-01"
 source_format: "pdf"
@@ -11,17 +11,17 @@ source_format: "pdf"
 
 # Nr. 26c Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz 
 
-## vom 10. Dezember 2002* (Stand 1. Juni 2013)
+## vom 10. Dezember 2002* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 20 des Informatikgesetzes vom 7. März 2005[^vom_10_dezember_2002_stand_1_juni_2013-1] sowie § 81 des Personalgesetzes vom 26. Juni 2001[^vom_10_dezember_2002_stand_1_juni_2013-2],[^vom_10_dezember_2002_stand_1_juni_2013-3] auf Antrag des Finanzdepartementes sowie des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf § 20 des Informatikgesetzes vom 7. März 2005[^vom_10_dezember_2002_stand_1_august_2013-1] sowie § 81 des Personalgesetzes vom 26. Juni 2001[^vom_10_dezember_2002_stand_1_august_2013-2],[^vom_10_dezember_2002_stand_1_august_2013-3] auf Antrag des Finanzdepartementes sowie des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_10_dezember_2002_stand_1_juni_2013-1]: SRL Nr. 26
-[^vom_10_dezember_2002_stand_1_juni_2013-2]: G 2002 305 (SRL Nr. 51)
-[^vom_10_dezember_2002_stand_1_juni_2013-3]: Fassung des Ingresses gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29). 
+[^vom_10_dezember_2002_stand_1_august_2013-1]: SRL Nr. 26
+[^vom_10_dezember_2002_stand_1_august_2013-2]: G 2002 305 (SRL Nr. 51)
+[^vom_10_dezember_2002_stand_1_august_2013-3]: Fassung des Ingresses gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -37,12 +37,12 @@ beschliesst:
 
 Funktionsfähigkeit, die Vertraulichkeit und die Verfügbarkeit der Informatikmittel betroffen sind, unterstehen ihr auch die Behördenmitglieder.[^art_2-1]
 
-<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die im Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen sowie die Universität.[^art_2-2]
+<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität.[^art_2-2]
 
 <sup>3</sup> Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit sie Informatikmittel des Kantons Luzern benutzen.
 
 [^art_2-1]: Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
-[^art_2-2]: Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
+[^art_2-2]: Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 266).
 
 ### § 3 Begriffe <a id="art-3"></a>
 
