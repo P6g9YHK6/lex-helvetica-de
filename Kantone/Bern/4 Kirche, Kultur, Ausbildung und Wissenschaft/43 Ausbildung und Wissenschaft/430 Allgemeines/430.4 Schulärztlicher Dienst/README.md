@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [430.41](430.41%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20%28SDV%29.md) | Verordnung über den schulärztlichen Dienst | SDV | 2006-01-01 | 2013-01-01 |
+| [430.41](430.41%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20%28SDV%29.md) | Verordnung über den schulärztlichen Dienst | SDV | 2006-01-01 | 2013-08-01 |
