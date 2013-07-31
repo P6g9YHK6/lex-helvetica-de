@@ -2,15 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [210.100](210.100%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20Partnerschaftsgesetz%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz | EG ZGB | 2003-09-01 | 2013-01-01 |
-| [210.113](210.113%20Verordnung%20%C3%BCber%20die%20Stiftungsaufsicht.md) | Verordnung über die Stiftungsaufsicht |  | 2003-01-01 | 2013-01-01 |
-| [210.117](210.117%20%C3%9Cbergangsverordnung%20zur%20BVG-%20und%20Stiftungsaufsicht%20im%20Kanton%20Aargau.md) | Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau |  | 2011-08-01 | 2012-07-01 |
+| [210.100](210.100%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20Partnerschaftsgesetz%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz | EG ZGB | 2003-09-01 | 2013-08-01 |
 | [210.118](210.118%20Gesch%C3%A4ftsreglement%20der%20BVG-%20und%20Stiftungsaufsicht%20Aargau%20%28Gesch%C3%A4ftsreglement%20BVSA%29.md) | Geschäftsreglement der BVG- und Stiftungsaufsicht Aargau | Geschäftsreglement BVSA | 2011-11-21 | 2011-11-21 ([AG 2012/1-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/10/pdf_file)) |
 | [210.119](210.119%20Personalreglement%20der%20BVG-%20und%20Stiftungsaufsicht%20Aargau%20%28Personalreglement%20BVSA%29.md) | Personalreglement der BVG- und Stiftungsaufsicht Aargau | Personalreglement BVSA | 2011-11-21 | 2011-11-21 ([AG 2012/1-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/12/pdf_file)) |
 | [210.120](210.120%20Geb%C3%BChrenordnung%20BVSA.md) | Gebührenordnung BVSA | Gebührenordnung BVSA | 2013-01-01 | 2013-01-01 ([AG 2012/5-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/400/pdf_file)) |
