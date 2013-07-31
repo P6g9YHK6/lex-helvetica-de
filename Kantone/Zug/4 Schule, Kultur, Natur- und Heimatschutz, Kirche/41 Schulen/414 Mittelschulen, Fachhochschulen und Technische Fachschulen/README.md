@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Erlasse
 
@@ -47,5 +47,6 @@
 | [414.376](414.376%20Reglement%20f%C3%BCr%20das%20Nachdiplomstudium%20f%C3%BCr%20Dozierende%E2%80%A6%20%28Reglement%20NDS%20f%C3%BCr%20Dozierende%20an%20PH%29.md) | Reglement für das Nachdiplomstudium für Dozierende an Pädagogischen Hochschulen | Reglement NDS für Dozierende an PH | 2009-04-02 | 2009-05-16 |
 | [414.31-A1](414.31-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Zentralschweizer%E2%80%A6%20%28FHZ-Konkordat%29.md) | Kantonsratsbeschluss betreffend Beitritt zur Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011 | FHZ-Konkordat | 2000-02-05 | 2013-01-01 ([ZG 31/171](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/840/pdf_file)) |
 | [414.361.1-A1](414.361.1-A1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Aufhebung%20des%20PHZ-Konkordats%20per%2031.%20Juli%202013%20%28Anhang%201%20%E2%80%A6.md) | Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013 (Anhang 1: Vereinbarung der Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug über die Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz) |  | 2013-08-01 | 2013-08-01 ([ZG 31/66](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/766/pdf_file)) |
+| [414.361.1-A2](414.361.1-A2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Aufhebung%20des%20PHZ-Konkordats%20per%2031.%20Juli%202013%20%28Anhang%202%20%E2%80%A6.md) | Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013 (Anhang 2: Vereinbarung über den Vollzug der Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz |  | 2013-08-01 | 2013-08-01 ([ZG 31/66](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/766/pdf_file)) |
 | [414.362-A1](414.362-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik, Zürich |  | 2001-08-11 | 2001-08-11 ([ZG 27/38](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1030/pdf_file)) |
 | [414.374-A1](414.374-A1%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28Anhang%2C%20PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz (Anhang) | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
