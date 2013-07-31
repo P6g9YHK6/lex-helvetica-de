@@ -3,7 +3,7 @@ canton: "LU"
 nr: "421"
 title: "Verordnung über das kantonale Bibliotheksangebot"
 link: "https://srl.lu.ch/app/de/texts_of_law/421"
-version_date: "2011-09-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 adopted: "2007-11-30"
 in_force_since: "2008-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 421 Verordnung über das kantonale Bibliotheksangebot 
 
-## vom 30. November 2007* (Stand 1. September 2011)
+## vom 30. November 2007* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Absatz 6 des Bibliotheksgesetzes vom 10. September 2007[^vom_30_november_2007_stand_1_september_2-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 2 Absatz 6 des Bibliotheksgesetzes vom 10. September 2007[^vom_30_november_2007_stand_1_august_2013-1], auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_30_november_2007_stand_1_september_2-1]: G 2007 370 (SRL Nr. 420)
+[^vom_30_november_2007_stand_1_august_2013-1]: G 2007 370 (SRL Nr. 420)
 
 ## I. Zentral- und Hochschulbibliothek
 
@@ -64,13 +64,16 @@ Grundsatz In der Zentral- und Hochschulbibliothek Luzern sind die Bestände der 
 
 #### § 5 Bibliothekskommission <a id="art-5"></a>
 
-<sup>1</sup> Die Bibliothekskommission besteht aus 9–13 Mitgliedern. Die Korporationsgemeinde Luzern hat Anspruch auf höchstens zwei Vertreterinnen und Vertreter, die Universität Luzern, die Fachhochschule Zentralschweiz und die Pädagogische Hochschule Zentralschweiz haben Anrecht auf mindestens je eine Vertretung. Mit Ausnahme der von der Korporationsgemeinde gestellten Mitglieder werden diese vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt. 3
+<sup>1</sup> Die Bibliothekskommission besteht aus 9–13 Mitgliedern. Die Korporationsgemeinde Luzern hat Anspruch auf höchstens zwei Vertreterinnen und Vertreter, die Universität Luzern, die Hochschule Luzern und die Pädagogische Hochschule Luzern haben Anrecht auf mindestens je eine Vertretung. Mit Ausnahme der von der Korporationsge- 3
+
+meinde gestellten Mitglieder werden diese vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt.[^art_5-1]
 
 <sup>2</sup> Der Regierungsrat bestimmt die Präsidentin oder den Präsidenten der Bibliothekskommission.
 
-<sup>3</sup> Die Bibliothekskommission hat insbesondere folgende Aufgaben: a. Sie berät und unterstützt die Leitung der Bibliothek in deren Belangen, b. sie nimmt gegenüber dem Bildungs- und Kulturdepartement und der Dienststelle Hochschulbildung und Kultur[^art_5-1]  Stellung zu Fragen der Zentral- und Hochschulbibliothek.
+<sup>3</sup> Die Bibliothekskommission hat insbesondere folgende Aufgaben: a. Sie berät und unterstützt die Leitung der Bibliothek in deren Belangen, b. sie nimmt gegenüber dem Bildungs- und Kulturdepartement und der Dienststelle Hochschulbildung und Kultur[^art_5-2] Stellung zu Fragen der Zentral- und Hochschulbibliothek.
 
-[^art_5-1]: Gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235), wurde in den §§ 5 und 6 die Bezeichnung «Dienststelle Hochschulbildung, Kultur und Sport» durch «Dienststelle Hochschulbildung und Kultur» ersetzt. 
+[^art_5-1]: Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 266).
+[^art_5-2]: Gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235), wurde in den §§ 5 und 6 die Bezeichnung «Dienststelle Hochschulbildung, Kultur und Sport» durch «Dienststelle Hochschulbildung und Kultur» ersetzt. 
 
 #### § 6 Leitung <a id="art-6"></a>
 
@@ -142,7 +145,7 @@ Bildungsangebote Das Bildungs- und Kulturdepartement sorgt nach Massgabe der ver
 
 ### § 15 <a id="art-15"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Zentral- und Hochschulbibliothek Luzern vom 4. September 2001[^art_15-1] , b. Verordnung über die Gemeinde- und Regionalbibliotheken vom 23. Juni 1978[^art_15-2] , c. Verordnung über die Schulbibliotheken vom 18. Mai 1995[^art_15-3] .
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Zentral- und Hochschulbibliothek Luzern vom 4. September 2001[^art_15-1], b. Verordnung über die Gemeinde- und Regionalbibliotheken vom 23. Juni 1978[^art_15-2], c. Verordnung über die Schulbibliotheken vom 18. Mai 1995[^art_15-3].
 
 [^art_15-1]: G 2001 292 (SRL Nr. 589)
 [^art_15-2]: G 1978 71 (SRL Nr. 590)
