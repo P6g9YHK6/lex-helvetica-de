@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2013-04-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 52 Verordnung zum Personalgesetz (Personalverordnung) 
 
-## vom 24. September 2002* (Stand 1. April 2013)
+## vom 24. September 2002* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_april_2013-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_april_2013-2],[^vom_24_september_2002_stand_1_april_2013-3] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_august_201-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_august_201-2],[^vom_24_september_2002_stand_1_august_201-3] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_april_2013-1]: SRL Nr. 51
-[^vom_24_september_2002_stand_1_april_2013-2]: SRL Nr. 38
-[^vom_24_september_2002_stand_1_april_2013-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316). 
+[^vom_24_september_2002_stand_1_august_201-1]: SRL Nr. 51
+[^vom_24_september_2002_stand_1_august_201-2]: SRL Nr. 38
+[^vom_24_september_2002_stand_1_august_201-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -827,15 +827,17 @@ Arbeitszeit und Unterrichtsverpflichtung
 
 #### § 80 <a id="art-80"></a>
 
-#### § 81 <a id="art-81"></a>
+#### § 81[^art_81-1] <a id="art-81"></a>
 
 Altersentlastung
 
-<sup>1</sup> Für Lehrpersonen, die mit Stichtag 31. Juli das 55. Altersjahr erfüllt haben, vermindert sich die Unterrichtsverpflichtung ohne Reduktion der Besoldung um 5 Prozent, für Lehrpersonen, die mit Stichtag 31. Juli das 60. Altersjahr erfüllt haben, um 10 Prozent.
+<sup>1</sup> Lehrpersonen erhalten ab dem Schuljahr, in dem sie das 50. Altersjahr erfüllen, eine Altersentlastung, die einer Woche der jährlichen Soll-Arbeitszeit entspricht. Ab dem Schuljahr, in dem sie das 60. Altersjahr erfüllen, erhalten sie eine Altersentlastung, die zwei Wochen der jährlichen Soll-Arbeitszeit entspricht.
 
-<sup>2</sup> Lehrpersonen mit Teilpensen erhalten die Altersentlastung anteilsmässig, sofern ihre Unterrichtsverpflichtung mindestens 50 Prozent eines Vollpensums beträgt.
+<sup>2</sup> Bei Stellvertretungsaufträgen, die bis zu vier Monate dauern, besteht kein Anspruch auf Altersentlastung.
 
-<sup>3</sup> Eine nicht beanspruchte Altersentlastung wird nicht vergütet.
+<sup>3</sup> Über die Ausgestaltung und den Bezug der Altersentlastung entscheidet die zuständige Behörde gestützt auf Weisungen. Die Weisungen für die Volksschule werden von der Dienststelle Volksschulbildung in Zusammenarbeit mit der Dienststelle Personal erlassen. Für die kantonalen Schulen erlässt die Dienststelle Personal die Weisungen in Zusammenarbeit mit den zuständigen Dienststellen des Bildungs- und Kulturdepartementes.
+
+[^art_81-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2012 377).
 
 #### § 82 <a id="art-82"></a>
 
@@ -891,7 +893,7 @@ Befristete Arbeitsverhältnisse Anstellungsverhältnisse aus der Zeit vor Inkraf
 
 33
 
-Anhang 1<sup>56</sup>
+Anhang 1<sup>57</sup>
 
 ## Unterrichtsverpflichtungen (§ 77 Absatz 3)
 
@@ -910,56 +912,56 @@ Lehrpersonen für die Kleinklassen und Sonderschulen)
 
 Lehrpersonen für die Werk- und Sonderschulen)
 
-| – | Lehrpersonen für die Fächer Technisches | 29 Lektionen zu 45 Minuten57 |
+| – | Lehrpersonen für die Fächer Technisches | 29 Lektionen zu 45 Minuten58 |
 |---|---|---|
 
-Gestalten, Hauswirtschaft und Sport – ...<sup>58</sup>
+Gestalten, Hauswirtschaft und Sport – ...<sup>59</sup>
 
-| – | Lehrpersonen in Gruppen- und Einzelunterricht | 29 Lektionen zu 45 Minuten59 |
+| – | Lehrpersonen in Gruppen- und Einzelunterricht | 29 Lektionen zu 45 Minuten60 |
 |---|---|---|
-| – | Lehrpersonen für Integrative Förderung auf | 29 Lektionen zu 45 Minuten60 |
+| – | Lehrpersonen für Integrative Förderung auf | 29 Lektionen zu 45 Minuten61 |
 
 Primar- und Kindergartenstufe
 
-| – | Lehrpersonen für Integrative Förderung auf | 28 Lektionen zu 45 Minuten61 |
+| – | Lehrpersonen für Integrative Förderung auf | 28 Lektionen zu 45 Minuten62 |
 |---|---|---|
 
 Sekundarstufe I
 
-| – | Lehrpersonen für die Musikschule | 28 Lektionen zu 60 Minuten62 |
+| – | Lehrpersonen für die Musikschule | 28 Lektionen zu 60 Minuten63 |
 |---|---|---|
-| – | Lehrpersonen für Musik und Bewegung | 29 Lektionen zu 45 Minuten63 |
+| – | Lehrpersonen für Musik und Bewegung | 29 Lektionen zu 45 Minuten64 |
 | – | Für Fachpersonen der schulischen Dienste beträgt |
 
-der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.<sup>64</sup>
+der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.<sup>65</sup>
 
-Entlastung für Klassenlehrpersonen der 5. und der 6. 2 Lektionen pro Woche<sup>65</sup> Primarklassen und der Sekundarklassen des Niveaus C
+Entlastung für Klassenlehrpersonen der 5. und der 6. 2 Lektionen pro Woche<sup>66</sup> Primarklassen und der Sekundarklassen des Niveaus C
 
-<sup>56</sup> <sup>Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen</sup> der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
+<sup>57</sup> <sup>Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen</sup> der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
 
-<sup>57</sup> <sup>Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).</sup>
+<sup>58</sup> <sup>Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).</sup>
 
-<sup>58</sup> <sup>Aufgehoben durch Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).</sup>
+<sup>59</sup> <sup>Aufgehoben durch Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).</sup>
 
-<sup>59</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).</sup>
+<sup>60</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).</sup>
 
-<sup>60</sup> <sup>Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
-
-<sup>61</sup> <sup>Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
+<sup>61</sup> <sup>Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
 
 <sup>62</sup> <sup>Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
 
-<sup>63</sup> <sup>Eingefügt durch Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).</sup>
+<sup>63</sup> <sup>Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
 
-<sup>64</sup> <sup>Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bis-</sup> herige 8. Strich zum 10. Strich.
+<sup>64</sup> <sup>Eingefügt durch Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).</sup>
 
-<sup>65</sup> <sup>Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).</sup> 34
+<sup>65</sup> <sup>Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bis-</sup> herige 8. Strich zum 10. Strich.
 
-Entlastung für die übrigen Klassenlehrpersonen 1 Lektion pro Woche<sup>66</sup>
+<sup>66</sup> <sup>Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).</sup> 34
+
+Entlastung für die übrigen Klassenlehrpersonen 1 Lektion pro Woche<sup>67</sup>
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-## B. Kantonale Schulen der Sekundarstufe I<sup>67</sup>
+## B. Kantonale Schulen der Sekundarstufe I<sup>68</sup>
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -987,7 +989,7 @@ Entlastung für
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-## C. Brückenangebote<sup>68</sup>
+## C. Brückenangebote<sup>69</sup>
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -998,15 +1000,15 @@ Brückenangeboten
 
 Entlastung für – Klassenlehrpersonen an Brückenangeboten – kombinierte Angebote <sup>1</sup>/<sup>4</sup> Lektion pro Woche und Klasse – schulische Angebote 1 Lektion pro Woche und Klasse
 
-<sup>66</sup> <sup>Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).</sup>
+<sup>67</sup> <sup>Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).</sup>
 
-<sup>67</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
+<sup>68</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
 
-<sup>68</sup> <sup>Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 35
+<sup>69</sup> <sup>Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 35
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-## D. Kantonale Schulen der Sekundarstufe II<sup>69</sup>
+## D. Kantonale Schulen der Sekundarstufe II<sup>70</sup>
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
@@ -1036,9 +1038,8 @@ Erwachsene
 
 Entlastung für
 
-| – | Klassenlehrpersonen an Berufsfachschulen | 1⁄4 Lektion pro Woche und Klasse |
-|---|---|---|
 | – | Klassenlehrpersonen an Berufsmittelschulen | 1⁄4 Lektion pro Woche und Klasse |
+|---|---|---|
 | – | Klassenlehrpersonen an Fachmittelschulen | 1⁄2 Lektion pro Woche und Klasse |
 | – | Klassenlehrpersonen an Obergymnasien | 1 Lektion pro Woche und Klasse |
 
@@ -1049,14 +1050,16 @@ Entlastung für
 
 (4. bis 6. Klasse)
 
-| – | Klassenlehrpersonen an Kurzzeitgymnasien | 1⁄2 Lektion pro Woche und Klasse |
+| – | Klassenlehrpersonen an Kurzzeitgymnasien | 1⁄2 Lektion pro Woche und Klasse71 |
 |---|---|---|
 
 (2. bis 4. Klasse)
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-<sup>69</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 36
+<sup>70</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
+
+<sup>71</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2012 377).</sup> 36
 
 ## E. Kantonale Schulen der Tertiärstufe
 
@@ -1072,7 +1075,7 @@ Anhang 2
 
 ## Entlastungen an kantonalen Schulen (§ 80)
 
-## A. Kantonsschulen<sup>70</sup>
+## A. Kantonsschulen<sup>72</sup>
 
 Schulleitungen an Kantonsschulen:
 
@@ -1115,7 +1118,7 @@ Abteilungsleiterinnen und -leiter, Fachvorstände:
 
 Die Entlastung wird im Einzelfall von der Schulleitung festgelegt.
 
-<sup>70</sup> <sup>Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der</sup> Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 38
+<sup>72</sup> <sup>Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der</sup> Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 38
 
 ## B. Berufsschulen
 
@@ -1147,15 +1150,15 @@ Schulleitung
 
 1<sup>3</sup>⁄<sup>8</sup> Lektionen – pro Klasse
 
-Integrative Förderung, integrative Sonderschulung, Tagesstrukturen, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung erlässt Richtlinien.<sup>71</sup>
+Integrative Förderung, integrative Sonderschulung, Tagesstrukturen, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung erlässt Richtlinien.<sup>73</sup>
 
-Sonderfunktionen (Schulpool) <sup>72</sup>
+Sonderfunktionen (Schulpool) <sup>74</sup>
 
 | – | pro Klasse | 3/4 | Lektion |
 |---|---|---|---|
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
 
-<sup>71</sup> <sup>Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
+<sup>73</sup> <sup>Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
 
-<sup>72</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
+<sup>74</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
