@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2011-08-01"
+version_date: "2013-08-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 400a Gesetz über die Volksschulbildung 
 
-## vom 22. März 1999 * (Stand 1. August 2011)
+## vom 22. März 1999* (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_august_2011-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_august_2013-1],
 
 beschliesst:
 
-[^vom_22_märz_1999_stand_1_august_2011-1]: GR 1997 1383
+[^vom_22_märz_1999_stand_1_august_2013-1]: GR 1997 1383
 
 ## I. Allgemeines
 
@@ -31,7 +31,7 @@ Geltungsbereich Dieses Gesetz regelt die Kindergartenstufe, die Primarstufe, die
 
 ### § 2 <a id="art-2"></a>
 
-Einbettung der Volksschulbildung Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet:[^art_2-1] 2
+Einbettung der Volksschulbildung Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet:[^art_2-1]
 
 [^art_2-1]: Fassung der Grafik gemäss Beschluss über die Änderung des Gesetzes über die Gymnasialbildung sowie des Gesetzes über die Berufsbildung und die Weiterbildung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3). 
 
@@ -47,15 +47,15 @@ Grundsatz Die öffentliche Volksschule ist politisch und konfessionell neutral.
 
 <sup>2</sup> Bildung fördert die Reflexions-, Handlungs- und Entwicklungsfähigkeit der einzelnen Menschen, ihrer Gemeinschaften und der Gesellschaft.
 
-<sup>3</sup> Sie befähigt Menschen, Leistungen zu erbringen, das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin zu bewähren.
+<sup>3</sup> Sie befähigt Menschen, Leistungen zu erbringen, Eigenverantwortung zu übernehmen, das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin zu bewähren.[^art_4-1]
+
+[^art_4-1]: Fassung gemäss PH-Gesetz vom 10. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2013 133).
 
 ### § 5 Ziele der Volksschule <a id="art-5"></a>
 
 <sup>1</sup> Die Volksschule vermittelt den Lernenden Grundwissen, Grundfertigkeiten und Grundhaltungen und fördert die Entwicklung vielseitiger Interessen.
 
-<sup>2</sup> Die Volksschule a. trägt durch die Förderung geistiger, seelischer und körperlicher Kräfte zur ganzheitlichen Entwicklung der Persönlichkeit bei, 3
-
-b. richtet sich – ausgehend von der christlichen, abendländischen und demokratischen Überlieferung – nach Grundsätzen und Werten wie Freiheit, Gerechtigkeit, Toleranz, Solidarität und Chancengleichheit und führt zu ihnen hin, c. fördert die Achtung und Verantwortung gegenüber sich selbst, den Mitmenschen und der Mitwelt sowie die Gleichstellung von Frau und Mann und das Verständnis für Religionen und Kulturen und weckt die Bereitschaft und die Fähigkeit, Konflikte gewaltfrei auszutragen und zu lösen, d. vermittelt den Lernenden jene Kenntnisse und Fertigkeiten, die es ihnen ermöglichen, ihre Lebenssituationen zu gestalten und zu bewältigen sowie die Grundlage für die spätere berufliche Ausbildung, für den Besuch weiterführender Schulen und die persönliche Lebensgestaltung zu schaffen, e. fördert die Fähigkeit zu selbständigem, lebenslangem Lernen, indem sie die Neugier und die Freude am Lernen wachhält, die Eigeninitiative begünstigt und das kritische Urteilsvermögen schärft, f. weckt das Interesse und den Willen, sich auf allen Ebenen an der Gestaltung eines dem Gemeinwohl dienenden Staates zu beteiligen.
+<sup>2</sup> Die Volksschule a. trägt durch die Förderung geistiger, seelischer und körperlicher Kräfte zur ganzheitlichen Entwicklung der Persönlichkeit bei, b. richtet sich – ausgehend von der christlichen, abendländischen und demokratischen Überlieferung – nach Grundsätzen und Werten wie Freiheit, Gerechtigkeit, Toleranz, Solidarität und Chancengleichheit und führt zu ihnen hin, c. fördert die Achtung und Verantwortung gegenüber sich selbst, den Mitmenschen und der Mitwelt sowie die Gleichstellung von Frau und Mann und das Verständnis für Religionen und Kulturen und weckt die Bereitschaft und die Fähigkeit, Konflikte gewaltfrei auszutragen und zu lösen, d. vermittelt den Lernenden jene Kenntnisse und Fertigkeiten, die es ihnen ermöglichen, ihre Lebenssituationen zu gestalten und zu bewältigen sowie die Grundlage für die spätere berufliche Ausbildung, für den Besuch weiterführender Schulen und die persönliche Lebensgestaltung zu schaffen, e. fördert die Fähigkeit zu selbständigem, lebenslangem Lernen, indem sie die Neugier und die Freude am Lernen wachhält, die Eigeninitiative begünstigt und das kritische Urteilsvermögen schärft, f. weckt das Interesse und den Willen, sich auf allen Ebenen an der Gestaltung eines dem Gemeinwohl dienenden Staates zu beteiligen.
 
 <sup>3</sup> Die Volksschule nimmt ergänzend zu Familie und Erziehungsberechtigten auf partnerschaftliche Weise den gemeinsamen Erziehungsauftrag wahr und berücksichtigt dabei die gesellschaftlichen Einflüsse.
 
@@ -102,7 +102,7 @@ b. richtet sich – ausgehend von der christlichen, abendländischen und demokra
 
 <sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005[^art_9-1]. Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.[^art_9-2]
 
-[^art_9-1]: SRL Nr. 800 
+[^art_9-1]: SRL Nr. 800
 [^art_9-2]: Fassung gemäss Gesundheitsgesetz vom 13. September 2005, in Kraft seit dem 1. Januar 2008 (G 2005 445). 
 
 ## IV. Lernende
@@ -182,9 +182,9 @@ Begriff Lernende sind Schülerinnen und Schüler, die a. obligatorisch den Kinde
 
 ### § 18 <a id="art-18"></a>
 
-Begriff Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des Schweizerischen Zivilgesetzbuchs[^art_18-1]  berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten. 8
+Begriff Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des Schweizerischen Zivilgesetzbuchs[^art_18-1] berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten. 8
 
-[^art_18-1]: SR 210 
+[^art_18-1]: SR 210
 
 ### § 19 Mitwirkung <a id="art-19"></a>
 
@@ -410,9 +410,9 @@ b. erlässt die Leitideen und Lehrpläne für die einzelnen Stufen, Unterrichtsb
 
 [^art_39-1]: Fassung gemäss Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
 
-## §§ 40–42[^40_4230-1]
+## §§ 40–42[^40_4231-1]
 
-[^40_4230-1]: Aufgehoben durch Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
+[^40_4231-1]: Aufgehoben durch Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
 
 ### § 43[^art_43-1] <a id="art-43"></a>
 
@@ -588,11 +588,9 @@ Förderung der Zusatzangebote Der Kanton kann Zusatzangebote zur Volksschule, di
 
 ### § 62[^art_62-1] Kantonsbeiträge <a id="art-62"></a>
 
-<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 25 Pro-zent der gesamten im Kanton entstehenden Betriebskosten.[^art_62-2]
+<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 25 Pro-zent der gesamten im Kanton entstehenden Betriebskosten.[^art_62-2] 22
 
-<sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-Kopf- Beiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule und der 22
-
-Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen.[^art_62-3]
+<sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-Kopf- Beiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule und der Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen.[^art_62-3]
 
 <sup>3</sup> An die Kosten der Sonderschulung gemäss § 7 entrichtet der Kanton Staatsbeiträge im Umfang von 50 Prozent der Betriebskosten. Den Trägerinnen von privaten Sonderschulen richtet er seinen Anteil in Form von Beiträgen pro Lernende oder Lernenden und pro Schultag aus.[^art_62-4]
 
@@ -622,9 +620,9 @@ Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und fa
 
 <sup>1</sup> Gegen Entscheide der Lehrpersonen und der Fachpersonen der schulischen Dienste, der Schulleitung, der Leitung von Förderangeboten, der Leitung schulischer Dienste, der Schulpflege und der zuständigen Dienststelle kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden.[^art_64-1] 23
 
-<sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege[^art_64-2]  nicht ausschliesst.
+<sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege[^art_64-2] nicht ausschliesst.
 
-<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_64-3] .
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_64-3].
 
 [^art_64-1]: Fassung gemäss Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
 [^art_64-2]: SRL Nr. 40
@@ -634,9 +632,9 @@ Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und fa
 
 ### § 65 Aufhebung des Erziehungsgesetzes <a id="art-65"></a>
 
-<sup>1</sup> Das Erziehungsgesetz vom 28. Oktober 1953[^art_65-1]  wird aufgehoben.
+<sup>1</sup> Das Erziehungsgesetz vom 28. Oktober 1953[^art_65-1] wird aufgehoben.
 
-<sup>2</sup> Der Regierungsrat bestimmt, welche Teile des Erziehungsgesetzes[^art_65-2]  weiter gelten, falls dieses Gesetz nicht zusammen mit den übrigen Bereichsgesetzen in Kraft tritt.
+<sup>2</sup> Der Regierungsrat bestimmt, welche Teile des Erziehungsgesetzes[^art_65-2] weiter gelten, falls dieses Gesetz nicht zusammen mit den übrigen Bereichsgesetzen in Kraft tritt.
 
 <sup>3</sup> Besondere Bestimmungen in den übrigen Bereichsgesetzen bleiben vorbehalten.
 
@@ -645,7 +643,7 @@ Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und fa
 
 ### § 66 <a id="art-66"></a>
 
-Änderung des Gemeindegesetzes Das Gemeindegesetz vom 9. Oktober 1962[^art_66-1]  wird wie folgt geändert:
+Änderung des Gemeindegesetzes Das Gemeindegesetz vom 9. Oktober 1962[^art_66-1] wird wie folgt geändert:
 
 § 2 Absatz 1a Ziffer 4 (neu) sowie 1b Ziffer 2
 
@@ -660,7 +658,7 @@ Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und fa
 
 <sup>1</sup> Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den Bestimmungen des Gesetzes über die Volksschulbildung.
 
-<sup>2</sup> Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes[^art_66-2]  alle vier Jahre, zusammen mit den übrigen Gemeindebehörden.
+<sup>2</sup> Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes[^art_66-2] alle vier Jahre, zusammen mit den übrigen Gemeindebehörden.
 
 <sup>3</sup> Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen an. 24
 
@@ -708,4 +706,4 @@ schulische Dienste (Besuch nach Bedarf)
 
 schul- und familienergänzende Tagesstrukturen (Besuch nach Bedarf)
 
-<sup>32</sup> Aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
+<sup>33</sup> Aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
