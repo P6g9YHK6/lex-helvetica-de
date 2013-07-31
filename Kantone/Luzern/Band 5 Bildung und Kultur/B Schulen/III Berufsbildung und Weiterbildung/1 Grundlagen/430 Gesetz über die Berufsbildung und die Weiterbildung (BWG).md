@@ -4,42 +4,44 @@ nr: "430"
 title: "Gesetz über die Berufsbildung und die Weiterbildung"
 short: "BWG"
 link: "https://srl.lu.ch/app/de/texts_of_law/430"
-version_date: "2011-01-01"
+version_date: "2013-08-01"
 type: "Gesetz"
 adopted: "2005-09-12"
 in_force_since: "2006-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 430 Gesetz über die Berufsbildung und die Weiterbildung 
+# Gesetz über die Berufsbildung und die Weiterbildung
 
-## vom 12. September 2005 * (Stand 1. Januar 2011)
+(BWG)
+
+vom 12.09.2005 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 26. Oktober 2004[^vom_12_september_2005_stand_1_januar_201-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 26. Oktober 2004[^preamble-1],
 
 beschliesst:
 
-[^vom_12_september_2005_stand_1_januar_201-1]: GR 2005 934
+[^preamble-1]: GR 2005 934
 
-## I. Allgemeines
+## 1 Allgemeines
 
 ### § 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Das Gesetz dient dem Vollzug des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^art_1-1]  und regelt die berufliche Grundbildung, die höhere Berufsbildung und die berufsorientierte Weiterbildung für sämtliche Berufsbereiche ausserhalb der Hochschulen.
+<sup>1</sup> Das Gesetz dient dem Vollzug des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^art_1-1] und regelt die berufliche Grundbildung, die höhere Berufsbildung und die berufsorientierte Weiterbildung für sämtliche Berufsbereiche ausserhalb der Hochschulen.
 
-<sup>2</sup> Es regelt auch die allgemeine Weiterbildung, wobei die Bestimmungen der Teile IV, V und VII für Angebote von privatrechtlichen Trägerschaften nur zur Anwendung gelangen können, wenn diese staatlich gefördert werden.
+<sup>2</sup> Es regelt auch die allgemeine Weiterbildung, wobei die Bestimmungen der Teile 4, 5 und 7 für Angebote von privatrechtlichen Trägerschaften nur zur Anwendung gelangen können, wenn diese staatlich gefördert werden.
 
-[^art_1-1]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-1]: SR [412.10](https://db.clex.ch/link/Bund/412.10/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### § 2 <a id="art-2"></a>
+### § 2 Einbettung der Berufsbildung und der Weiterbildung <a id="art-2"></a>
 
-Einbettung der Berufsbildung und der Weiterbildung Die Berufsbildung und die Weiterbildung sind wie folgt in das Bildungswesen eingebettet:[^art_2-1] 2
+<sup>1</sup> Die Berufsbildung und die Weiterbildung sind wie folgt in das Bildungswesen eingebettet:
 
-[^art_2-1]: Fassung der Grafik gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3). 
+Grafik gemäss Anhang 1
 
-## II. Bildungsziele
+## 2 Bildungsziele
 
 ### § 3 Allgemeines Bildungsziel <a id="art-3"></a>
 
@@ -47,31 +49,34 @@ Einbettung der Berufsbildung und der Weiterbildung Die Berufsbildung und die Wei
 
 <sup>2</sup> Bildung fördert die Reflexions-, Handlungs- und Entwicklungsfähigkeit der einzelnen Menschen, ihrer Gemeinschaften und der Gesellschaft.
 
-<sup>3</sup> Sie befähigt Menschen, Leistungen zu erbringen, das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin zu bewähren.
+<sup>3</sup> Sie befähigt Menschen, Leistungen zu erbringen, Eigenverantwortung zu übernehmen, das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin zu bewähren.
 
 ### § 4 Ziele der beruflichen Grundbildung <a id="art-4"></a>
 
 <sup>1</sup> Die berufliche Grundbildung vermittelt die zur Berufsausübung notwendigen Kenntnisse und Fähigkeiten sowie eine erweiterte Allgemeinbildung. Sie schafft auf dem Weg über die Berufsmaturität die Voraussetzungen für das Studium an einer Fachhochschule.
 
-<sup>2</sup> Die berufliche Grundbildung soll a. die Lernenden befähigen, die Aufgaben, die sich ihnen während der Ausbildung und in der späteren beruflichen Tätigkeit stellen, eigenständig zu bewältigen, b. die Lernenden darin unterstützen, die sich in Familie, Staat und Gesellschaft stellenden Aufgaben eigenständig und verantwortungsbewusst zu bewältigen und zu gestalten, 3
+<sup>2</sup> Die berufliche Grundbildung soll
 
-c. das Verantwortungsbewusstsein der Lernenden gegenüber sich selbst, der Mitwelt und der Gesellschaft sowie die Toleranz in einer multikulturellen Gesellschaft fördern, d. die Bereitschaft und die Fähigkeit zu lebenslangem Lernen fördern und entwickeln.
+- a. die Lernenden befähigen, die Aufgaben, die sich ihnen während der Ausbildung und in der späteren beruflichen Tätigkeit stellen, eigenständig zu bewältigen,
+- b. die Lernenden darin unterstützen, die sich in Familie, Staat und Gesellschaft stellenden Aufgaben eigenständig und verantwortungsbewusst zu bewältigen und zu gestalten,
+- c. das Verantwortungsbewusstsein der Lernenden gegenüber sich selbst, der Mitwelt und der Gesellschaft sowie die Toleranz in einer multikulturellen Gesellschaft fördern,
+- d. die Bereitschaft und die Fähigkeit zu lebenslangem Lernen fördern und entwickeln.
 
-### § 5 <a id="art-5"></a>
+### § 5 Ziele der höheren Berufsbildung <a id="art-5"></a>
 
-Ziele der höheren Berufsbildung Die höhere Berufsbildung vermittelt, vertieft und erweitert Kenntnisse und Fähigkeiten im Hinblick auf die Übernahme von anspruchsvollen Führungs- oder Fachfunktionen.
+<sup>1</sup> Die höhere Berufsbildung vermittelt, vertieft und erweitert Kenntnisse und Fähigkeiten im Hinblick auf die Übernahme von anspruchsvollen Führungs- oder Fachfunktionen.
 
-### § 6 <a id="art-6"></a>
+### § 6 Ziele der Weiterbildung <a id="art-6"></a>
 
-Ziele der Weiterbildung[^art_6-1] Die berufsorientierte und die allgemeine Weiterbildung vermitteln, erneuern, vertiefen und erweitern Kenntnisse und Fähigkeiten, die im Sinn des lebenslangen Lernens zur Bewältigung der sich rasch wandelnden Anforderungen von Gesellschaft und Wirtschaft und zu deren Mitgestaltung notwendig sind.
+<sup>1</sup> Die berufsorientierte und die allgemeine Weiterbildung vermitteln, erneuern, vertiefen und erweitern Kenntnisse und Fähigkeiten, die im Sinn des lebenslangen Lernens zur Bewältigung der sich rasch wandelnden Anforderungen von Gesellschaft und Wirtschaft und zu deren Mitgestaltung notwendig sind.
 
-[^art_6-1]: Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
-
-## III. Gliederung der Berufsbildung und der Weiterbildung 
+## 3 Gliederung der Berufsbildung und der Weiterbildung
 
 ### § 7 Übersicht über die Berufsbildung und die Weiterbildung <a id="art-7"></a>
 
-<sup>1</sup> Die Berufsbildung und die Weiterbildung gliedern sich wie folgt: 4
+<sup>1</sup> Die Berufsbildung und die Weiterbildung gliedern sich wie folgt:
+
+Grafik gemäss Anhang 2
 
 <sup>2</sup> Die Inhalte der Brückenangebote, der Berufslehren, der eidgenössischen Berufs- und der höheren Fachprüfungen, der höheren Fachschulen und der berufsorientierten Weiterbildung richten sich nach dem Bundesrecht.
 
@@ -79,11 +84,14 @@ Ziele der Weiterbildung[^art_6-1] Die berufsorientierte und die allgemeine Weite
 
 ### § 8 Fachmittelschulen <a id="art-8"></a>
 
-<sup>1</sup> Die Fachmittelschulen im Sinn dieses Gesetzes umfassen a. die Handelsmittelschulen und andere Vollzeitschulen nach Bundesrecht und b. die nichtgymnasialen Vollzeitschulen der Sekundarstufe II, welche die Anforderungen des Anerkennungsreglementes der Konferenz der kantonalen Erziehungsdirektoren[^art_8-1]  erfüllen.
+<sup>1</sup> Die Fachmittelschulen im Sinn dieses Gesetzes umfassen
+
+- a. die Handelsmittelschulen und andere Vollzeitschulen nach Bundesrecht und
+- b. die nichtgymnasialen Vollzeitschulen der Sekundarstufe II, welche die Anforderungen des Anerkennungsreglementes der Konferenz der kantonalen Erziehungsdirektoren[^art_8-1] erfüllen.
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
-[^art_8-1]: vgl. www.edk.ch, Sammlung der Rechtsgrundlagen, 4.3.1.2
+[^art_8-1]: vgl. [Sammlung der Rechtsgrundlagen der EDK](http://www.edk.ch), Nr. 4.3.1.2
 
 ### § 9 Allgemeine Weiterbildung <a id="art-9"></a>
 
@@ -93,19 +101,23 @@ Ziele der Weiterbildung[^art_6-1] Die berufsorientierte und die allgemeine Weite
 
 ### § 10 Förderangebote <a id="art-10"></a>
 
-<sup>1</sup> Die Förderangebote dienen der bestmöglichen Ausbildung der Lernenden der beruflichen Grundbildung, die a. zu weitergehenden Leistungen fähig sind oder b. dem beruflichen und dem allgemeinbildenden Unterricht nicht zu folgen vermögen.
+<sup>1</sup> Die Förderangebote dienen der bestmöglichen Ausbildung der Lernenden der beruflichen Grundbildung, die
+
+- a. zu weitergehenden Leistungen fähig sind oder
+- b. dem beruflichen und dem allgemeinbildenden Unterricht nicht zu folgen vermögen.
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
 ### § 11 Schulische Dienste <a id="art-11"></a>
 
-<sup>1</sup> Die folgenden schulischen Dienste stehen den Lernenden der beruflichen Grundbildung bei Bedarf zur Verfügung: a. Schulberatung,[^art_11-1] b. Berufs- und Studienberatung.
+<sup>1</sup> Die folgenden schulischen Dienste stehen den Lernenden der beruflichen Grundbildung bei Bedarf zur Verfügung:
 
-<sup>2</sup> Der Regierungsrat regelt das Nähere in einer Verordnung. 5
+- a. Schulberatung,
+- b. Berufs- und Studienberatung.
 
-[^art_11-1]: Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+<sup>2</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
-## IV. Lernende
+## 4 Lernende
 
 ### § 12 Begriff <a id="art-12"></a>
 
@@ -131,11 +143,17 @@ Ziele der Weiterbildung[^art_6-1] Die berufsorientierte und die allgemeine Weite
 
 ### § 14 Ausbildung und Weiterbildung <a id="art-14"></a>
 
-<sup>1</sup> Die Ausbildung und die Weiterbildung a. erfolgen auf der Grundlage des aktuellen Wissensstandes und der Berufspraxis, aufbauend auf den Zielen der Volksschule, b. orientieren sich an zeitgemässen Unterrichts- und Lernformen und c. sind auf die Entwicklung von eigenständigen Persönlichkeiten ausgerichtet.
+<sup>1</sup> Die Ausbildung und die Weiterbildung
 
-<sup>2</sup> Lernende haben a. an den Bildungsangeboten gemäss den Anforderungen der Bildungsinstitution teilzunehmen, 6
+- a. erfolgen auf der Grundlage des aktuellen Wissensstandes und der Berufspraxis, aufbauend auf den Zielen der Volksschule,
+- b. orientieren sich an zeitgemässen Unterrichts- und Lernformen und
+- c. sind auf die Entwicklung von eigenständigen Persönlichkeiten ausgerichtet.
 
-b. angemessene Verantwortung für den eigenen Lernprozess und Mitverantwortung für die Lerngemeinschaft zu tragen, c. sich aktiv für das Erreichen der Bildungsziele einzusetzen.
+<sup>2</sup> Lernende haben
+
+- a. an den Bildungsangeboten gemäss den Anforderungen der Bildungsinstitution teilzunehmen,
+- b. angemessene Verantwortung für den eigenen Lernprozess und Mitverantwortung für die Lerngemeinschaft zu tragen,
+- c. sich aktiv für das Erreichen der Bildungsziele einzusetzen.
 
 ### § 15 Beurteilung und Beratung <a id="art-15"></a>
 
@@ -155,15 +173,15 @@ b. angemessene Verantwortung für den eigenen Lernprozess und Mitverantwortung f
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
-### § 17 <a id="art-17"></a>
+### § 17 Information und Mitsprache <a id="art-17"></a>
 
-Information und Mitsprache Die Bildungsinstitutionen informieren die Lernenden über schulische und weitere Fragen der Aus- und Weiterbildung und räumen ihnen angemessene Mitspracherechte ein.
+<sup>1</sup> Die Bildungsinstitutionen informieren die Lernenden über schulische und weitere Fragen der Aus- und Weiterbildung und räumen ihnen angemessene Mitspracherechte ein.
 
-### § 18 <a id="art-18"></a>
+### § 18 Nachholbildung <a id="art-18"></a>
 
-Nachholbildung Für Erwachsene ohne Berufsbildungsabschluss werden Angebote bereitgestellt, die es ihnen ermöglichen, qualifizierende Abschlüsse nachzuholen. 7
+<sup>1</sup> Für Erwachsene ohne Berufsbildungsabschluss werden Angebote bereitgestellt, die es ihnen ermöglichen, qualifizierende Abschlüsse nachzuholen.
 
-## V. Lehrpersonen und Fachpersonen der schulischen Dienste 
+## 5 Lehrpersonen und Fachpersonen der schulischen Dienste
 
 ### § 19 Begriffe und beruflicher Auftrag <a id="art-19"></a>
 
@@ -191,7 +209,7 @@ Nachholbildung Für Erwachsene ohne Berufsbildungsabschluss werden Angebote bere
 
 ### § 21 Gestaltung und Weiterentwicklung der Bildungsinstitution <a id="art-21"></a>
 
-<sup>1</sup> Die Lehrpersonen wirken bei der Gestaltung und Weiterentwicklung der Bildungsinstitution mit und beteiligen sich an besonderen Schulaktivitäten. 8
+<sup>1</sup> Die Lehrpersonen wirken bei der Gestaltung und Weiterentwicklung der Bildungsinstitution mit und beteiligen sich an besonderen Schulaktivitäten.
 
 <sup>2</sup> Sie wirken in den Organen der Bildungsinstitution, denen sie angehören oder in die sie gewählt wurden, mit.
 
@@ -215,13 +233,13 @@ Nachholbildung Für Erwachsene ohne Berufsbildungsabschluss werden Angebote bere
 
 ### § 24 Zusammenarbeit <a id="art-24"></a>
 
-<sup>1</sup> Die Lehrpersonen arbeiten mit den Lernenden, den anderen Lehrpersonen, der Schulleitung und den Organen der Trägerschaft, in der beruflichen Grundbildung überdies mit den Berufsbildnerinnen und Berufsbildnern in den Lehrbetrieben, den Organisationen der Arbeitswelt, den Erziehungsberechtigten, der zuständigen Dienststelle[^art_24-1]  und den schulischen Diensten zusammen.
+<sup>1</sup> Die Lehrpersonen arbeiten mit den Lernenden, den anderen Lehrpersonen, der Schulleitung und den Organen der Trägerschaft, in der beruflichen Grundbildung überdies mit den Berufsbildnerinnen und Berufsbildnern in den Lehrbetrieben, den Organisationen der Arbeitswelt, den Erziehungsberechtigten, der zuständigen Dienststelle[^art_24-1] und den schulischen Diensten zusammen.
 
-<sup>2</sup> Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der Zusammenarbeit wie die Lehrpersonen. 9
+<sup>2</sup> Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der Zusammenarbeit wie die Lehrpersonen.
 
-[^art_24-1]: Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen und gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde in den §§ 24, 28, 33 und 34 die Bezeichnung «Amt für Berufsbildung» durch «zuständige Dienststelle» ersetzt. Die Änderung trat am 20. Januar 2008 in Kraft (G 2007 383).  
+[^art_24-1]: Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen und gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde in den §§ 24, 28, 33 und 34 die Bezeichnung «Amt für Berufsbildung» durch «zuständige Dienststelle» ersetzt. Die Änderung trat am 20. Januar 2008 in Kraft (G 2007 383).
 
-## VI. Berufsbildnerinnen und Berufsbildner
+## 6 Berufsbildnerinnen und Berufsbildner
 
 ### § 25 Begriff und beruflicher Auftrag <a id="art-25"></a>
 
@@ -243,11 +261,11 @@ Nachholbildung Für Erwachsene ohne Berufsbildungsabschluss werden Angebote bere
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
-### § 28 <a id="art-28"></a>
+### § 28 Zusammenarbeit <a id="art-28"></a>
 
-Zusammenarbeit Die Berufsbildnerinnen und Berufsbildner arbeiten mit den Lehrpersonen, der Schulleitung, den Organisationen der Arbeitswelt, den Erziehungsberechtigten, der zuständigen Dienststelle und den schulischen Diensten zusammen.
+<sup>1</sup> Die Berufsbildnerinnen und Berufsbildner arbeiten mit den Lehrpersonen, der Schulleitung, den Organisationen der Arbeitswelt, den Erziehungsberechtigten, der zuständigen Dienststelle und den schulischen Diensten zusammen.
 
-## VII. Organisation
+## 7 Organisation
 
 ### § 29 Aufgaben <a id="art-29"></a>
 
@@ -255,7 +273,7 @@ Zusammenarbeit Die Berufsbildnerinnen und Berufsbildner arbeiten mit den Lehrper
 
 <sup>2</sup> Er ist für die Gestaltung und den Vollzug der Angebote der Berufsbildung gemäss den eidgenössischen Vorgaben verantwortlich.
 
-<sup>3</sup> Er kann öffentlich-rechtliche und private Trägerschaften mit der Führung von Bildungsinstitutionen der Berufsbildung beauftragen. 10
+<sup>3</sup> Er kann öffentlich-rechtliche und private Trägerschaften mit der Führung von Bildungsinstitutionen der Berufsbildung beauftragen.
 
 <sup>4</sup> Der Kanton arbeitet beim Vollzug dieses Gesetzes und des Bundesgesetzes über die Berufsbildung mit dem Bund, den anderen Kantonen und den Organisationen der Arbeitswelt zusammen.
 
@@ -281,20 +299,19 @@ Zusammenarbeit Die Berufsbildnerinnen und Berufsbildner arbeiten mit den Lehrper
 
 ### § 32 Trägerschaften <a id="art-32"></a>
 
-<sup>1</sup> Das Angebot des Kantons in der Berufsbildung umfasst Brückenangebote, Berufsfachschulen, Berufsmittelschulen, Fachmittelschulen, höhere Fachschulen sowie die Schulberatung und die Berufs-, Studien- und Laufbahnberatung.[^art_32-1]
+<sup>1</sup> Das Angebot des Kantons in der Berufsbildung umfasst Brückenangebote, Berufsfachschulen, Berufsmittelschulen, Fachmittelschulen, höhere Fachschulen sowie die Schulberatung und die Berufs-, Studien- und Laufbahnberatung.
 
-<sup>2</sup> Der Kanton erbringt das Angebot der beruflichen Grundbildung in der Regel in eigener Trägerschaft; er kann es auch durch öffentlich-rechtliche oder privatrechtliche Dritte erbringen lassen. 11
+<sup>2</sup> Der Kanton erbringt das Angebot der beruflichen Grundbildung in der Regel in eigener Trägerschaft; er kann es auch durch öffentlich-rechtliche oder privatrechtliche Dritte erbringen lassen.
 
 <sup>3</sup> Bildungsinstitutionen, die Vorbereitungskurse für Berufs- und höhere Fachprüfungen anbieten, und höhere Fachschulen werden von privatrechtlichen Dritten und vom Kanton getragen.
 
 <sup>4</sup> Das Angebot der berufsorientierten und der allgemeinen Weiterbildung wird in erster Linie durch privatrechtliche Trägerschaften erbracht. Der Kanton ergänzt das Angebot durch seine Bildungsinstitutionen subsidiär und sorgt für gute Rahmenbedingungen.
 
-<sup>5</sup> Der Kantonsrat[^art_32-2]  beschliesst über die Errichtung und Aufhebung kantonaler Berufsfachschulen, Fachmittelschulen und höherer Fachschulen.
+<sup>5</sup> Der Kantonsrat[^art_32-1] beschliesst über die Errichtung und Aufhebung kantonaler Berufsfachschulen, Fachmittelschulen und höherer Fachschulen.
 
 <sup>6</sup> Der Kantonsrat kann sich die Aufhebung von Angeboten zur Genehmigung unterbreiten lassen.
 
-[^art_32-1]: Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
-[^art_32-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 32 und 47 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt. 
+[^art_32-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 32 und 47 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 
 ### § 33 Leistungsaufträge <a id="art-33"></a>
 
@@ -314,7 +331,7 @@ Zusammenarbeit Die Berufsbildnerinnen und Berufsbildner arbeiten mit den Lehrper
 
 ### § 35 Qualifikationsverfahren <a id="art-35"></a>
 
-<sup>1</sup> Die Qualifikationsverfahren in der beruflichen Grundbildung richten sich nach den Anforderungen des Bundes. 12
+<sup>1</sup> Die Qualifikationsverfahren in der beruflichen Grundbildung richten sich nach den Anforderungen des Bundes.
 
 <sup>2</sup> Das Bildungs- und Kulturdepartement ist für die Durchführung der Qualifikationsverfahren verantwortlich.
 
@@ -324,60 +341,75 @@ Zusammenarbeit Die Berufsbildnerinnen und Berufsbildner arbeiten mit den Lehrper
 
 <sup>5</sup> Für die übrigen Bereiche der Berufsbildung regeln die Trägerschaften die Qualifikationsverfahren im Rahmen der Rechtsordnung.
 
-## VIII. Organe
+## 8 Organe
 
-### § 36 <a id="art-36"></a>
+### § 36 Regierungsrat <a id="art-36"></a>
 
-Regierungsrat Der Regierungsrat a. erlässt die zum Vollzug dieses Gesetzes und des Bundesgesetzes über die Berufsbildung erforderlichen Regelungen, b. strukturiert das Schulsystem gestützt auf die bundesrechtlichen Vorgaben und die Ergebnisse der schweizerischen und der regionalen Schulkoordination, c. …[^art_36-1] d. …[^art_36-2]
+<sup>1</sup> Der Regierungsrat
 
-[^art_36-1]: Aufgehoben durch Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
-[^art_36-2]: Aufgehoben durch Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+- a. erlässt die zum Vollzug dieses Gesetzes und des Bundesgesetzes über die Berufsbildung erforderlichen Regelungen,
+- b. strukturiert das Schulsystem gestützt auf die bundesrechtlichen Vorgaben und die Ergebnisse der schweizerischen und der regionalen Schulkoordination,
+- c . …
+- d . …
 
-### § 37 <a id="art-37"></a>
+### § 37 Bildungs- und Kulturdepartement <a id="art-37"></a>
 
-Bildungs- und Kulturdepartement Das Bildungs- und Kulturdepartement a. ist verantwortlich dafür, dass die Brückenangebote, die Berufsfachschulen, die Berufsmittelschulen, die Fachmittelschulen und die kantonalen höheren Fachschulen ihre Ziele erreichen, b. ist verantwortlich für die Weiterentwicklung der Berufsbildung, c. …[^art_37-1] d. legt die Rahmenbedingungen für das Bildungscontrolling fest und ordnet aufsichtsrechtliche Massnahmen an,[^art_37-2] e. …[^art_37-3] f. beantragt dem Regierungsrat geeignete Massnahmen bei Ungleichgewichten auf dem Lehrstellenmarkt, 13
+<sup>1</sup> Das Bildungs- und Kulturdepartement
 
-g. …[^art_37-4] h. berät den Regierungsrat in allen Fragen der beruflichen Aus- und Weiterbildung.
+- a. ist verantwortlich dafür, dass die Brückenangebote, die Berufsfachschulen, die Berufsmittelschulen, die Fachmittelschulen und die kantonalen höheren Fachschulen ihre Ziele erreichen,
+- b. ist verantwortlich für die Weiterentwicklung der Berufsbildung,
+- c . …
+- d. legt die Rahmenbedingungen für das Bildungscontrolling fest und ordnet aufsichtsrechtliche Massnahmen an,
+- e . …
+- f. beantragt dem Regierungsrat geeignete Massnahmen bei Ungleichgewichten auf dem Lehrstellenmarkt,
+- g . …
+- h. berät den Regierungsrat in allen Fragen der beruflichen Aus- und Weiterbildung.
 
-[^art_37-1]: Gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3), wurde Unterabsatz d neu gefasst und die Unterabsätze c, e und g wurden aufgehoben. 
-[^art_37-2]: Gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3), wurde Unterabsatz d neu gefasst und die Unterabsätze c, e und g wurden aufgehoben. 
-[^art_37-3]: Gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3), wurde Unterabsatz d neu gefasst und die Unterabsätze c, e und g wurden aufgehoben. 
-[^art_37-4]: Gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3), wurde Unterabsatz d neu gefasst und die Unterabsätze c, e und g wurden aufgehoben. 
+### § 38 Zuständige Dienststelle <a id="art-38"></a>
 
-### § 38[^art_38-1] <a id="art-38"></a>
+<sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle
 
-Zuständige Dienststelle Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle a. ist zuständig für alle Vollzugsaufgaben im Bereich der Berufsbildung und der Weiterbildung, welche durch Gesetz oder Verordnung des Bundes oder des Kantons nicht andern Organen übertragen sind, b. sorgt für die Erbringung des kantonalen Angebots in der Berufsbildung, c. trifft geeignete Massnahmen für die Qualitätssicherung und -entwicklung, d. beaufsichtigt die Lehrverhältnisse und die Bildungsinstitutionen der beruflichen Grundbildung und der höheren Berufsbildung, e. betreibt ein aktives Lehrstellenmarketing und fördert Lehrbetriebsverbunde sowie andere überbetriebliche Zusammenarbeitsformen, f. berät die Lernenden, die Lehrbetriebe, die Bildungsinstitutionen und das Bildungs- und Kulturdepartement in allen Fragen der Berufs- und der Weiterbildung, g. arbeitet mit den Bildungsinstitutionen, den Organisationen der Arbeitswelt und den Lehrbetrieben zusammen, h. fördert und koordiniert die Weiterbildung in enger Zusammenarbeit mit den Anbieterinnen, i. trifft geeignete Massnahmen für die Nachholbildung von Erwachsenen, j. sorgt für die ausreichende Information und Beratung der Bevölkerung über das Berufs- und Weiterbildungsangebot im Kanton.
+- a. ist zuständig für alle Vollzugsaufgaben im Bereich der Berufsbildung und der Weiterbildung, welche durch Gesetz oder Verordnung des Bundes oder des Kantons nicht andern Organen übertragen sind,
+- b. sorgt für die Erbringung des kantonalen Angebots in der Berufsbildung,
+- c. trifft geeignete Massnahmen für die Qualitätssicherung und -entwicklung,
+- d. beaufsichtigt die Lehrverhältnisse und die Bildungsinstitutionen der beruflichen Grundbildung und der höheren Berufsbildung,
+- e. betreibt ein aktives Lehrstellenmarketing und fördert Lehrbetriebsverbunde sowie andere überbetriebliche Zusammenarbeitsformen,
+- f. berät die Lernenden, die Lehrbetriebe, die Bildungsinstitutionen und das Bildungs- und Kulturdepartement in allen Fragen der Berufs- und der Weiterbildung,
+- g. arbeitet mit den Bildungsinstitutionen, den Organisationen der Arbeitswelt und den Lehrbetrieben zusammen,
+- h. fördert und koordiniert die Weiterbildung in enger Zusammenarbeit mit den Anbieterinnen,
+- i. trifft geeignete Massnahmen für die Nachholbildung von Erwachsenen,
+- j. sorgt für die ausreichende Information und Beratung der Bevölkerung über das Berufs- und Weiterbildungsangebot im Kanton.
 
-[^art_38-1]: Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
-
-### § 39[^art_39-1] <a id="art-39"></a>
-
-[^art_39-1]: Aufgehoben durch Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+### § 39 … <a id="art-39"></a>
 
 ### § 40 Schulleitung <a id="art-40"></a>
 
 <sup>1</sup> Jede schulische Bildungsinstitution der beruflichen Grundbildung sowie jede weitere vom Kanton geführte Schule hat eine Schulleitung, die für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Bildungsinstitution im Rahmen der Gesetzgebung, des Leitbildes und des Leistungsauftrages verantwortlich ist.
 
-<sup>2</sup> Die Schulleitung a. gestaltet und verwaltet die Angebote der Bildungsinstitution und fördert deren Entwicklung, b. fördert die Zusammenarbeit und koordiniert die Tätigkeiten in der Bildungsinstitution, 14
+<sup>2</sup> Die Schulleitung
 
-c. unterstützt im Rahmen ihrer Möglichkeiten die Lernenden und die Lehrpersonen in schulischen und persönlichen Belangen und Bildungsfragen, d. informiert innerhalb der Bildungsinstitution und betreibt Öffentlichkeitsarbeit, e. ist verantwortlich für die Qualitätssicherung und -entwicklung in allen Bereichen, f. ist verantwortlich für die Beurteilung der Lehrpersonen, g. …[^art_40-1] h. vertritt die Bildungsinstitution nach aussen, i. bildet sich weiter, j. …[^art_40-2]
+- a. gestaltet und verwaltet die Angebote der Bildungsinstitution und fördert deren Entwicklung,
+- b. fördert die Zusammenarbeit und koordiniert die Tätigkeiten in der Bildungsinstitution,
+- c. unterstützt im Rahmen ihrer Möglichkeiten die Lernenden und die Lehrpersonen in schulischen und persönlichen Belangen und Bildungsfragen,
+- d. informiert innerhalb der Bildungsinstitution und betreibt Öffentlichkeitsarbeit,
+- e. ist verantwortlich für die Qualitätssicherung und -entwicklung in allen Bereichen,
+- f. ist verantwortlich für die Beurteilung der Lehrpersonen,
+- g. …
+- h. vertritt die Bildungsinstitution nach aussen,
+- i. bildet sich weiter,
+- j. …
 
 <sup>3</sup> Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Bildungsinstitution beteiligten Personen, Gremien und Behörden angemessen ein.
 
 <sup>4</sup> Die Schulleitung arbeitet mit den an der Berufsbildung beteiligten Partnern zusammen und berücksichtigt deren Anliegen bei der Ausgestaltung der Bildungsangebote.
 
-[^art_40-1]: Aufgehoben durch Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
-[^art_40-2]: Aufgehoben durch Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+### § 41 … <a id="art-41"></a>
 
-### § 41[^art_41-1] <a id="art-41"></a>
+## 9 Private Anbieterinnen
 
-[^art_41-1]: Aufgehoben durch Gesetz über die Aufhebung der Kommission für Erziehungs- und Bildungsfragen vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 188). 
+### § 42 Begriff <a id="art-42"></a>
 
-## IX. Private Anbieterinnen
-
-### § 42 <a id="art-42"></a>
-
-Begriff Private Anbieterinnen sind Bildungsinstitutionen im Bereich der Berufsbildung und der Weiterbildung mit einer privaten Trägerschaft.
+<sup>1</sup> Private Anbieterinnen sind Bildungsinstitutionen im Bereich der Berufsbildung und der Weiterbildung mit einer privaten Trägerschaft.
 
 ### § 43 Grundsätze <a id="art-43"></a>
 
@@ -389,15 +421,19 @@ Begriff Private Anbieterinnen sind Bildungsinstitutionen im Bereich der Berufsbi
 
 ### § 44 Pflichten <a id="art-44"></a>
 
-<sup>1</sup> Private Anbieterinnen haben die vom Kanton festgelegten Leistungsaufträge zu erfüllen. 15
+<sup>1</sup> Private Anbieterinnen haben die vom Kanton festgelegten Leistungsaufträge zu erfüllen.
 
-<sup>2</sup> Wurde ein Leistungsauftrag erteilt, kann der Kanton a. Bestimmungen dieses Gesetzes als anwendbar erklären, b. eine angemessene Vertretung in den Trägerschaftsorganen beanspruchen, c. die Trägerschaft zur Beteiligung an der staatlichen Planung und Weiterentwicklung der Berufsbildung oder der Weiterbildung verpflichten.
+<sup>2</sup> Wurde ein Leistungsauftrag erteilt, kann der Kanton
 
-### § 45 <a id="art-45"></a>
+- a. Bestimmungen dieses Gesetzes als anwendbar erklären,
+- b. eine angemessene Vertretung in den Trägerschaftsorganen beanspruchen,
+- c. die Trägerschaft zur Beteiligung an der staatlichen Planung und Weiterentwicklung der Berufsbildung oder der Weiterbildung verpflichten.
 
-Aufsicht Das Bildungs- und Kulturdepartement kann für private Anbieterinnen, die gegen Bestimmungen der eidgenössischen oder der kantonalen Gesetzgebung über die Berufsbildung und die Weiterbildung verstossen, eine Aufsicht anordnen und gegen Missbräuche in der Werbung und bei der Abgabe von Ausweisen und Diplomen einschreiten.
+### § 45 Aufsicht <a id="art-45"></a>
 
-## X. Finanzen
+<sup>1</sup> Das Bildungs- und Kulturdepartement kann für private Anbieterinnen, die gegen Bestimmungen der eidgenössischen oder der kantonalen Gesetzgebung über die Berufsbildung und die Weiterbildung verstossen, eine Aufsicht anordnen und gegen Missbräuche in der Werbung und bei der Abgabe von Ausweisen und Diplomen einschreiten.
+
+## 10 Finanzen
 
 ### § 46 Kostentragung <a id="art-46"></a>
 
@@ -413,27 +449,27 @@ Aufsicht Das Bildungs- und Kulturdepartement kann für private Anbieterinnen, di
 
 <sup>3</sup> An weitere Angebote und Einrichtungen der übrigen Bildungsinstitutionen, insbesondere im Bereich der berufsorientierten Weiterbildung, können Beiträge im Rahmen der verfügbaren Kredite entrichtet werden.
 
-<sup>4</sup> Der Regierungsrat regelt das Nähere in einer Verordnung. 16
+<sup>4</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
 ### § 48 Schulgelder und Gebühren <a id="art-48"></a>
 
-<sup>1</sup> Die Lernenden in Brückenangeboten und in der beruflichen Grundbildung entrichten Gebühren für persönliche Lehrmittel und Materialien.
+<sup>1</sup> Die Lernenden in der beruflichen Grundbildung entrichten Gebühren für persönliche Lehrmittel und Materialien.
 
-<sup>2</sup> Die Lernenden an Fachmittelschulen entrichten Schulgelder sowie Gebühren für persönliche Lehrmittel und Materialien.
+<sup>2</sup> Die Lernenden in Brückenangeboten und an Fachmittelschulen entrichten Schulgelder sowie Gebühren für persönliche Lehrmittel und Materialien.
 
 <sup>3</sup> Die Lernenden in der höheren Berufsbildung und in der Weiterbildung entrichten Schul- oder Kursgelder und Prüfungsgebühren sowie weitere Gebühren.
 
-<sup>4</sup> In den kantonalen oder in kantonalem Auftrag tätigen Fachmittelschulen und Bildungsinstitutionen der höheren Berufsbildung tragen die Schulgelder und Gebühren zur Tragung der Kosten bei. Sie sind so zu bemessen, dass sie den Zugang zu den Bildungsangeboten nicht beeinträchtigen. In der Weiterbildung sind sie in der Regel kostendeckend.
+<sup>4</sup> In den kantonalen oder in kantonalem Auftrag tätigen Brückenangeboten, Fachmittelschulen und Bildungsinstitutionen der höheren Berufsbildung tragen die Schulgelder und Gebühren zur Deckung der Kosten bei. Sie sind so zu bemessen, dass sie den Zugang zu den Bildungsinstitutionen nicht beeinträchtigen. In der Weiterbildung sind sie in der Regel kostendeckend.
 
 <sup>5</sup> Die Information und Beratung der Jugendlichen durch die Berufs- und Studienberatung ist unentgeltlich. Für Erwachsene können Gebühren verlangt werden.
 
 <sup>6</sup> Der Regierungsrat und die Trägerschaften erlassen die Gebührentarife in ihrem Zuständigkeitsbereich.
 
-### § 49 <a id="art-49"></a>
+### § 49 Beiträge <a id="art-49"></a>
 
-Beiträge Der Regierungsrat regelt die Beiträge der Lehrbetriebe und die Beiträge für Lernende aus anderen Kantonen. Er schliesst mit anderen Kantonen Vereinbarungen über Schulgeldbeiträge ab.
+<sup>1</sup> Der Regierungsrat regelt die Beiträge der Lehrbetriebe und die Beiträge für Lernende aus anderen Kantonen. Er schliesst mit anderen Kantonen Vereinbarungen über Schulgeldbeiträge ab.
 
-## XI. Disziplinar- und Rechtsmittelbestimmungen
+## 11 Disziplinar- und Rechtsmittelbestimmungen
 
 ### § 50 Disziplinarbestimmungen <a id="art-50"></a>
 
@@ -443,23 +479,27 @@ Beiträge Der Regierungsrat regelt die Beiträge der Lehrbetriebe und die Beitr�
 
 ### § 51 Rechtsmittel <a id="art-51"></a>
 
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit Abschlussprüfungen in der beruflichen Grundbildung kann innert 20 Tagen beim prüfenden Organ schriftlich Einsprache erhoben werden. 17
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit Abschlussprüfungen in der beruflichen Grundbildung kann innert 20 Tagen beim prüfenden Organ schriftlich Einsprache erhoben werden.
 
 <sup>2</sup> Gegen Entscheide von kantonalen sowie in kantonalem Auftrag tätigen Bildungsinstitutionen und deren Organen sowie gegen Einspracheentscheide kann innert 20 Tagen beim Bildungs- und Kulturdepartement schriftlich Verwaltungsbeschwerde erhoben werden.
 
-<sup>3</sup> Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_51-1]  nicht ausschliesst.
+<sup>3</sup> Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_51-1] nicht ausschliesst.
 
 <sup>4</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 
-[^art_51-1]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_51-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## XII. Schlussbestimmungen
+## 12 Schlussbestimmungen
 
-### § 52 <a id="art-52"></a>
+### § 52 Änderung von Erlassen <a id="art-52"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_52-1]  geändert: a. Erziehungsgesetz vom 28. Oktober 1953[^art_52-2] , b. Gesetz über die Volksschulbildung vom 22. März 1999[^art_52-3] , c. Kantonales Landwirtschaftsgesetz vom 12. September 1995[^art_52-4] .
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^art_52-1] geändert:
 
-[^art_52-1]: Die Erlassänderungen, die der Grosse Rat am 12. September 2005 zusammen mit dem Gesetz über die Berufsbildung und die Weiterbildung beschlossen hat, bilden gemäss § 52 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 24. Juni 2006 in der Gesetzessammlung veröffentlicht wurde (G 2006 114). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
+- a. Erziehungsgesetz vom 28. Oktober 1953[^art_52-2],
+- b. Gesetz über die Volksschulbildung vom 22. März 1999[^art_52-3],
+- c. Kantonales Landwirtschaftsgesetz vom 12. September 1995[^art_52-4].
+
+[^art_52-1]: Die Erlassänderungen, die der Grosse Rat am 12. September 2005 zusammen mit dem Gesetz über die Berufsbildung und die Weiterbildung beschlossen hat, bilden gemäss § 52 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 24. Juni 2006 in der Gesetzessammlung veröffentlicht wurde (G 2006 114). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
 [^art_52-2]: SRL Nr. 400. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_52-3]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_52-4]: SRL Nr. 902
@@ -472,13 +512,11 @@ Beiträge Der Regierungsrat regelt die Beiträge der Lehrbetriebe und die Beitr�
 
 <sup>3</sup> Die §§ 6 Absatz 1 und 10 Unterabsatz c des Gesetzes über die Volksschulbildung vom 22. März 1999 über die 10. Schuljahre kommen bis zum 31. Juli 2006 zur Anwendung.
 
-<sup>4</sup> Gemeinden, aus denen Lernende eine kantonale oder in kantonalem Auftrag tätige Fachmittelschule besuchen, leisten dem Schulträger für jeden Lernenden und jede Ler- 18
+<sup>4</sup> Gemeinden, aus denen Lernende eine kantonale oder in kantonalem Auftrag tätige Fachmittelschule besuchen, leisten dem Schulträger für jeden Lernenden und jede Lernende einen Beitrag an die Kosten. Der Regierungsrat regelt die Höhe dieses Beitrags in einer Verordnung und legt im Rahmen der Aufgabenreform zwischen dem Kanton und den Gemeinden den Zeitpunkt der Aufhebung dieser Bestimmung fest.
 
-nende einen Beitrag an die Kosten. Der Regierungsrat regelt die Höhe dieses Beitrags in einer Verordnung und legt im Rahmen der Aufgabenreform zwischen dem Kanton und den Gemeinden den Zeitpunkt der Aufhebung dieser Bestimmung fest.
+### § 54 Übernahme der städtischen Mittelschulen <a id="art-54"></a>
 
-### § 54 <a id="art-54"></a>
-
-Übernahme der städtischen Mittelschulen Der Regierungsrat wird abschliessend ermächtigt, die Trägerschaft für die städtischen Mittelschulen (Diplommittelschule und Handelsdiplomschule) zu übernehmen und die entsprechenden Liegenschaften zu erwerben oder für deren Benützung mit der Stadt Luzern Mietverträge abzuschliessen.
+<sup>1</sup> Der Regierungsrat wird abschliessend ermächtigt, die Trägerschaft für die städtischen Mittelschulen (Diplommittelschule und Handelsdiplomschule) zu übernehmen und die entsprechenden Liegenschaften zu erwerben oder für deren Benützung mit der Stadt Luzern Mietverträge abzuschliessen.
 
 ### § 55 Inkrafttreten <a id="art-55"></a>
 
@@ -486,11 +524,37 @@ nende einen Beitrag an die Kosten. Der Regierungsrat regelt die Höhe dieses Bei
 
 <sup>2</sup> Das Gesetz unterliegt der Volksabstimmung.[^art_55-2]
 
-Luzern, 12. September 2005
+[^art_55-1]: Der Regierungsrat setzte das Gesetz über die Berufsbildung und die Weiterbildung am 6. Juni 2006 auf den 1. August 2006 in Kraft (K 2006 1373).
+[^art_55-2]: In der Volksabstimmung vom 21. Mai 2006 wurde das Gesetz über die Berufsbildung und die Weiterbildung angenommen (K 2006 1265).
 
-Im Namen des Grossen Rates Die Präsidentin: Bernadette Schaller-Kurmann Der Staatsschreiber: Viktor Baumeler
+K 2005 2243 | G 2006 97
 
-[^art_55-1]: Der Regierungsrat setzte das Gesetz über die Berufsbildung und die Weiterbildung am 6. Juni 2006 auf den 1. August 2006 in Kraft (K 2006 1373). 
-[^art_55-2]: In der Volksabstimmung vom 21. Mai 2006 wurde das Gesetz über die Berufsbildung und die Weiterbildung angenommen (K 2006 1265). 
+## Anhänge
 
-\* K 2005 2243 und G 2006 97; Abkürzung BWG
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/169)
+- [Anhang 2: Grafik § 7](https://srl.lu.ch/api/annex_document_dictionaries/170)
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 12.09.2005 | 01.08.2006 | Erlass | Erstfassung | K 2005 2243 \| G 2006 97 |
+| 06.11.2007 | 20.01.2008 | § 2 Abs. 1 | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 6 | Titel geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 11 Abs. 1, a. | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 32 Abs. 1 | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 36 Abs. 1, c . | aufgehoben | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 36 Abs. 1, d . | aufgehoben | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 37 Abs. 1, c . | aufgehoben | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 37 Abs. 1, d. | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 37 Abs. 1, e . | aufgehoben | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 37 Abs. 1, g . | aufgehoben | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 38 | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 39 | aufgehoben | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 40 Abs. 2, g. | aufgehoben | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 40 Abs. 2, j. | aufgehoben | G 2008 3 |
+| 10.05.2010 | 01.01.2011 | § 41 | aufgehoben | G 2010 188 |
+| 10.12.2012 | 01.08.2013 | § 3 Abs. 3 | geändert | G 2013 133 |
+| 11.03.2013 | 01.08.2013 | § 48 Abs. 1 | geändert | G 2013 225 |
+| 11.03.2013 | 01.08.2013 | § 48 Abs. 2 | geändert | G 2013 225 |
+| 11.03.2013 | 01.08.2013 | § 48 Abs. 4 | geändert | G 2013 225 |
