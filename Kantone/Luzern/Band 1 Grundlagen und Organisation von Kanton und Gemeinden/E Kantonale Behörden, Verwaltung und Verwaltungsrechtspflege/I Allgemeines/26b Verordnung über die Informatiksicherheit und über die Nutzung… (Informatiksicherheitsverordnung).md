@@ -4,7 +4,7 @@ nr: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 short: "Informatiksicherheitsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/26b"
-version_date: "2012-03-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 adopted: "2016-11-22"
 in_force_since: "2010-03-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 26b Verordnung über die Informatiksicherheit 
 
-## vom 2. Februar 2010* (Stand 1. März 2012)
+## vom 2. Februar 2010* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 19 Absatz 3 des Informatikgesetzes vom 7. März 2005[^vom_2_februar_2010_stand_1_märz_2012-1] und § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_2_februar_2010_stand_1_märz_2012-2] , auf Antrag des Finanzdepartementes,
+gestützt auf § 19 Absatz 3 des Informatikgesetzes vom 7. März 2005[^vom_2_februar_2010_stand_1_august_2013-1] und § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_2_februar_2010_stand_1_august_2013-2], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_2_februar_2010_stand_1_märz_2012-1]: SRL Nr. 26
-[^vom_2_februar_2010_stand_1_märz_2012-2]: SRL Nr. 38
+[^vom_2_februar_2010_stand_1_august_2013-1]: SRL Nr. 26
+[^vom_2_februar_2010_stand_1_august_2013-2]: SRL Nr. 38
 
 ## I. Zweck und Geltungsbereich
 
@@ -38,27 +38,27 @@ Gegenstand und Zweck
 
 2
 
-<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die im Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen sowie die Universität.
+tistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität.[^art_2-1]
 
 <sup>3</sup> Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
 
+[^art_2-1]: Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 266).
+
 ## II. Allgemeine Bestimmungen
 
-### 4 .
-
-### 5 .
-
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
 Begriffe
 
-<sup>1</sup> Der Begriff «Informatikmittel» richtet sich nach dem Informatikgesetz vom 7. März 2005[^art_3-1] .
+<sup>1</sup> Der Begriff «Informatikmittel» richtet sich nach dem Informatikgesetz vom 7. März 2005[^art_3-1].
 
-<sup>2</sup> Die Begriffe «Personendaten», «besonders schützenswerte Personendaten», «Inhaber einer Datensammlung», «Bearbeiten von Personendaten» sowie «Organ» richten sich nach dem Datenschutzgesetz vom 2. Juli 1990
+<sup>2</sup> Die Begriffe «Personendaten», «besonders schützenswerte Personendaten», «Inhaber einer Datensammlung», «Bearbeiten von Personendaten» sowie «Organ» richten sich nach dem Datenschutzgesetz vom 2. Juli 1990[^art_3-2].
 
-<sup>3</sup> Der Begriff «Informationen» richtet sich nach der Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002
+<sup>3</sup> Der Begriff «Informationen» richtet sich nach der Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002[^art_3-3].
 
 [^art_3-1]: SRL Nr. 26. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-2]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-3]: SRL Nr. 26c (bis 28. Februar 2009 Nr. 38c). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen. 
 
 ### 3
 
@@ -212,19 +212,19 @@ Protokollierung
 
 ## V. Schlussbestimmungen
 
-### wird aufgehoben.
+### § 21 <a id="art-21"></a>
 
-#### § 21 <a id="art-21"></a>
-
-Aufhebung bisherigen Recht Die Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches vom 23. April 1996[^art_21-1]
+Aufhebung bisherigen Recht Die Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches vom 23. April 1996[^art_21-1] wird aufgehoben.
 
 [^art_21-1]: G 1996 65 (SRL Nr. 39b)
 
-#### § 22 <a id="art-22"></a>
+### § 22[^art_22-1] <a id="art-22"></a>
 
 8
 
-#### § 23 <a id="art-23"></a>
+[^art_22-1]: Fassung gemäss Änderung vom 17. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 3).
+
+### § 23 <a id="art-23"></a>
 
 Inkrafttreten Die Verordnung tritt am 1. März 2010 in Kraft. Sie ist zu veröffentlichen.
 
