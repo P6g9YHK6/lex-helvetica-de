@@ -3,103 +3,102 @@ canton: "LU"
 nr: "91"
 title: "Verordnung über Vergütungen im Bildungswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/91"
-version_date: "2013-01-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 adopted: "2001-12-04"
 in_force_since: "2004-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 91 Verordnung über Vergütungen im Bildungswesen 
+# Verordnung über Vergütungen im Bildungswesen
 
-## vom 4. Dezember 2001* (Stand 1. Januar 2013)
+vom 04.12.2001 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni 2001 [^vom_4_dezember_2001_stand_1_januar_2013-1], [^vom_4_dezember_2001_stand_1_januar_2013-2] auf Antrag des Bildungsdepartementes,
+gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^preamble-1],
+
+auf Antrag des Bildungsdepartementes,
 
 beschliesst:
 
-[^vom_4_dezember_2001_stand_1_januar_2013-1]: SRL Nr. 51
-[^vom_4_dezember_2001_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408). 
+[^preamble-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
 
-## I. Geltungsbereich
+## 1 Geltungsbereich
 
-### § 1[^art_1-1] <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
-Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates sowie die Entschädigungen bei Diplom- und Zertifikatsprüfungen und für Expertentätigkeit.
+<sup>1</sup> Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates und des Rates der pädagogischen Hochschule (PH-Rat) sowie die Entschädigungen bei Diplom- und Zertifikatsprüfungen und für Expertentätigkeit.
 
-[^art_1-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
+## 2 Vergütungen
 
-## II. Vergütungen
+### § 2 … <a id="art-2"></a>
 
-### § 2[^art_2-1] <a id="art-2"></a>
+### § 3 Universitätsrat und PH-Rat <a id="art-3"></a>
 
-2
+<sup>1</sup> Die Mitglieder des Universitätsrates und des PH-Rates werden pro Kalenderjahr pauschal mit 5000 Franken inklusive Spesen entschädigt.
 
-[^art_2-1]: Aufgehoben durch Änderung vom 1. Oktober 2010, in Kraft seit dem 1. Januar 2011 (G 2010 240).
+### § 4 … <a id="art-4"></a>
 
-### § 3 <a id="art-3"></a>
-
-Universitätsrat Die Mitglieder des Universitätsrates werden pro Kalenderjahr mit pauschal 5000 Franken inklusive Spesen entschädigt.
-
-### § 4[^art_4-1] <a id="art-4"></a>
-
-[^art_4-1]: Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
-
-### § 5[^art_5-1] Diplomprüfungen, Expertentätigkeit <a id="art-5"></a>
+### § 5 Diplomprüfungen, Expertentätigkeit <a id="art-5"></a>
 
 <sup>1</sup> Im Zusammenhang mit Diplom- und Zertifikatsprüfungen sowie Expertentätigkeit werden folgende Vergütungen ausgerichtet:
 
-| – Expertinnen und Experten | pro Stunde | Fr. 50.– |
-|---|---|---|
-| – Examinatorinnen und Examinatoren, | pro Stunde | Fr. 40.– |
+- a. Expertinnen und Experten: pro Stunde Fr. 50.–
+- b. Examinatorinnen und Examinatoren, Korrektorinnen und Korrektoren: pro Stunde Fr. 40.–
 
-Korrektorinnen und Korrektoren
+<sup>2</sup> In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 50 Franken.
 
-<sup>2</sup> In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 50 Franken.[^art_5-2]
-
-<sup>3</sup> …[^art_5-3]
+<sup>3</sup> …
 
 <sup>4</sup> Mitglieder der Schulleitung und Lehrpersonen im Haupt- oder Vollamt beziehen für ihre Mitarbeit an Aufnahme-, Diplom- und anderen Prüfungen ihrer Schule keine Vergütungen.
 
-[^art_5-1]: Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408).
-[^art_5-2]: Fassung gemäss Änderung vom 3. April 2012, rückwirkend in Kraft seit dem 1. Februar 2012 (G 2012 97). 
-[^art_5-3]: Aufgehoben durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 6).
+### § 6 Spesenersatz <a id="art-6"></a>
 
-### § 6 <a id="art-6"></a>
+<sup>1</sup> Der Spesenersatz richtet sich nach der Besoldungsverordnung für das Staatspersonal[^art_6-1].
 
-Spesenersatz Der Spesenersatz richtet sich nach der Besoldungsverordnung für das Staatspersonal[^art_6-1].
+[^art_6-1]: SRL Nr. [73a](https://srl.lu.ch/data/73a/de)
 
-[^art_6-1]: SRL Nr. 73a
-
-### § 7[^art_7-1] Abrechnung <a id="art-7"></a>
+### § 7 Abrechnung <a id="art-7"></a>
 
 <sup>1</sup> Die Vergütungen sind dem Bildungs- und Kulturdepartement semesterweise in Rechnung zu stellen. Prüfungsentschädigungen nach § 5 sind nach Abschluss der Prüfung und nach Überweisung der Prüfungs- und Diplomgebühren geltend zu machen.
 
-<sup>2</sup> Alle Guthaben aus zu vergütenden Tätigkeiten sind spätestens bis zum 20. Dezember des laufenden Jahres abzurechnen. 3
+<sup>2</sup> Alle Guthaben aus zu vergütenden Tätigkeiten sind spätestens bis zum 20. Dezember des laufenden Jahres abzurechnen.
 
-…[^art_7-2]
+## 3
 
-[^art_7-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
-[^art_7-2]: Der Zwischentitel «III. Sonderregelungen» und die §§ 8–9 wurden durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408), aufgehoben. 
+### § 8 … <a id="art-8"></a>
 
-### §§ 8–9[^art_8-1] <a id="art-8"></a> <a id="art-9"></a>
+### § 9 … <a id="art-9"></a>
 
-[^art_8-1]: Der Zwischentitel «III. Sonderregelungen» und die §§ 8–9 wurden durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408), aufgehoben. 
+## 4 Schlussbestimmungen
 
-## IV. Schlussbestimmungen
+### § 10 Aufhebung bisherigen Rechts <a id="art-10"></a>
 
-### § 10 <a id="art-10"></a>
-
-Aufhebung bisherigen Rechts Die Verordnung über Vergütungen im Erziehungswesen vom 9. Mai 1986 [^art_10-1] wird aufgehoben.
+<sup>1</sup> Die Verordnung über Vergütungen im Erziehungswesen vom 9. Mai 1986[^art_10-1] wird aufgehoben.
 
 [^art_10-1]: G 1986 56 (SRL Nr. 91)
 
-### § 11 <a id="art-11"></a>
+### § 11 Inkrafttreten <a id="art-11"></a>
 
-Inkrafttreten Die Verordnung tritt rückwirkend auf den 1. Dezember 2000 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt rückwirkend auf den 1. Dezember 2000 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 4. Dezember 2001
+G 2001 422
 
-Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 04.12.2001 | 01.12.2000 | Erlass | Erstfassung | G 2001 422 |
+| 16.12.2003 | 01.01.2004 | Ingress | geändert | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | § 5 | geändert | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | Titel 3 | aufgehoben | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | § 8 | aufgehoben | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | § 9 | aufgehoben | G 2003 408 |
+| 01.10.2010 | 01.01.2011 | § 2 | aufgehoben | G 2010 240 |
+| 17.01.2012 | 01.02.2012 | § 5 Abs. 3 | aufgehoben | G 2012 6 |
+| 03.04.2012 | 01.02.2012 | § 5 Abs. 2 | geändert | G 2012 97 |
+| 04.12.2012 | 01.01.2013 | § 4 | aufgehoben | G 2012 347 |
+| 04.12.2012 | 01.01.2013 | § 7 | geändert | G 2012 347 |
+| 02.07.2013 | 01.08.2013 | § 1 | geändert | G 2013 293 |
+| 02.07.2013 | 01.08.2013 | § 3 | geändert | G 2013 293 |
