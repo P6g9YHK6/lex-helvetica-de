@@ -17,7 +17,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.111](416.111%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28GBB%29.md) | Gesetz über die Berufsbildung | GBB | 1996-08-01 | 2012-01-01 ([SO GS 2011, 24](https://bgs.so.ch/api/de/change_documents/file_dictionaries/791/pdf_file)) |
-| [416.112](416.112%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28VBB%29.md) | Verordnung über die Berufsbildung | VBB | 1997-08-01 | 2013-01-01 ([SO GS 2012, 54](https://bgs.so.ch/api/de/change_documents/file_dictionaries/870/pdf_file)) |
+| [416.112](416.112%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28VBB%29.md) | Verordnung über die Berufsbildung | VBB | 1997-08-01 | 2013-08-01 ([SO GS 2013, 3](https://bgs.so.ch/api/de/change_documents/file_dictionaries/905/pdf_file)) |
 | [416.112.1](416.112.1%20Gesch%C3%A4ftsreglement%20der%20Beschwerdekommission%20der%20Berufsbildung.md) | Geschäftsreglement der Beschwerdekommission der Berufsbildung |  | 2010-01-01 | 2012-05-01 ([SO GS 2012, 22](https://bgs.so.ch/api/de/change_documents/file_dictionaries/823/pdf_file)) |
 | [416.113](416.113%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung über die Berufsmaturität | Berufsmaturitätsverordnung | 2003-01-01 | 2009-01-01 |
 | [416.116](416.116%20Einf%C3%BChrung%20neuer%20Formen%20der%20Berufsbildung%20im%20Kanton%20Solothurn.md) | Einführung neuer Formen der Berufsbildung im Kanton Solothurn |  | 1997-07-02 | 1997-07-02 |
