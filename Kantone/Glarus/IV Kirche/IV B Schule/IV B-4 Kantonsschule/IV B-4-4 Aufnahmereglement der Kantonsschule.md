@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/4/4"
 title: "Aufnahmereglement der Kantonsschule"
 link: "https://www.lexfind.ch/fe/de/tol/6932"
-version_date: "2006-04-01"
+version_date: "2013-08-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -13,29 +13,23 @@ source_format: "pdf"
 
 ## Aufnahmereglement der Kantonsschule
 
-Vom 6. Juni 1995 (Stand 1. April 2006)
+## Vom 6. Juni 1995 (Stand 1. August 2013)
 
-Der Regierungsrat,
-
-gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule[^aufnahmereglement_der_kantonsschule-1],
-
-erlässt folgendes Reglement:
-
-[^aufnahmereglement_der_kantonsschule-1]: GS IV B/4/2 SBE VI/1 98
+## Der Regierungsrat, gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule1), erlässt folgendes Reglement:
 
 ### 1. Allgemeine Bestimmungen
 
 #### Art. 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Die folgenden Bestimmungen gelten für alle Aufnahmen in die Kantonsschule gemäss den Artikeln 6 und 7 der Schulordnung.
+### 1 Die folgenden Bestimmungen gelten für alle Aufnahmen in die Kantonsschule gemäss den Artikeln 6 und 7 der Schulordnung.
 
 #### Art. 2 Aufnahmeberechtigung <a id="art-2"></a>
 
-<sup>1</sup> Anspruch auf Aufnahme in die Kantonsschule haben Schülerinnen und Schüler mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen gemäss diesem Reglement erfüllen.
+### 1 Anspruch auf Aufnahme in die Kantonsschule haben Schülerinnen und Schüler mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen gemäss diesem Reglement erfüllen.
 
-<sup>2</sup> Auswärtige Schülerinnen und Schüler, welche die Aufnahmebedingungen erfüllen, können aufgenommen werden, soweit dies die Klassengrössen erlauben. Sind weniger Plätze als auswärtige Bewerberinnen und Bewerber vorhanden, erfolgt die Auswahl aufgrund der Eignung.
+### 2 Auswärtige Schülerinnen und Schüler, welche die Aufnahmebedingungen erfüllen, können aufgenommen werden, soweit dies die Klassengrössen erlauben. Sind weniger Plätze als auswärtige Bewerberinnen und Bewerber vorhanden, erfolgt die Auswahl aufgrund der Eignung.
 
-<sup>3</sup> Vorbehalten bleiben anderslautende kantonale Vereinbarungen.
+### 3 Vorbehalten bleiben anderslautende kantonale Vereinbarungen.
 
 ### 2. Aufnahmebedingungen und Aufnahmeverfahren
 
@@ -43,139 +37,136 @@ erlässt folgendes Reglement:
 
 ##### Art. 3 Vorbildung <a id="art-3"></a>
 
-<sup>1</sup> Der Eintritt in die 1. Klasse des Untergymnasiums erfolgt aus der 6. Klasse der Primarschule. *
+### 1 Der Eintritt in die 1. Klasse des Untergymnasiums erfolgt aus der 6. Klasse der Primarschule. *
 
-<sup>2</sup> Der Eintritt in die 3. Klasse der Maturitätsschule setzt die Absolvierung der 2. Klasse der Sekundarschule oder eine gleichwertige Ausbildung voraus.
+### 2 Der Eintritt in die 3. Klasse der Maturitätsschule setzt die Absolvierung der
 
-<sup>3</sup> Der Eintritt in die 4. Klasse der Fachmittelschule (FMS) setzt die Absolvierung der 3. Klasse der Sekundar- bzw. Realschule oder eine gleichwertige Ausbildung voraus. *
+### 2. Klasse der Sekundarschule oder eine gleichwertige Ausbildung voraus.
 
-##### Art. 4 * <a id="art-4"></a>
+### 3 Der Eintritt in die 4. Klasse der Fachmittelschule (FMS) setzt die Absolvierung der 3. Klasse der Sekundarschule oder eine gleichwertige Ausbildung voraus. *
 
-Eignung für die Unterstufe des Gymnasiums
+#### Art. 4 * Eignung für die Unterstufe des Gymnasiums <a id="art-4"></a>
 
-<sup>1</sup> Für die Eignungsanforderungen sind die Lehrpläne und die zugelassenen Lehrmittel der glarnerischen Schulen massgebend.
+### 1 Für die Eignungsanforderungen sind die Lehrpläne und die zugelassenen Lehrmittel der glarnerischen Schulen massgebend.
 
-## IV B/4/4
+1\) GS IV B/4/2
 
-<sup>2</sup> Die Eignungsbewertung besteht zu zwei Teilen aus einer Beurteilung der abgebenden Schule und zu fünf Teilen aus einer Aufnahmeprüfung.
-
-<sup>3</sup> Die Anforderungen sind erfüllt, wenn bei einer möglichen Gesamtpunktezahl von 42 mindestens 30 Punkte erreicht werden.
-
-### Art. 4a * <a id="art-4a"></a>
-
-Eignung für die 3. Klasse des Gymnasiums und die Fachmittelschule
-
-<sup>1</sup> Für die Eignungsanforderungen sind die Lehrpläne und die zugelassenen Lehrmittel der glarnerischen Schulen massgebend.
-
-<sup>2</sup> Die Eignungsbewertung besteht zu gleichen Teilen aus einer Beurteilung der abgebenden Schule und einer Aufnahmeprüfung.
-
-<sup>3</sup> Die Anforderungen sind erfüllt, wenn bei einer möglichen Gesamtpunktezahl von 36 mindestens 27 Punkte erreicht werden.
-
-### Art. 5 * <a id="art-5"></a>
-
-Beurteilung der abgebenden Schule für die Unterstufe des Gymnasiums
-
-<sup>1</sup> Die Lernenden bringen aus der abgebenden Schule eine Beurteilung der Fachleistung mit.
-
-<sup>2</sup> Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses.
-
-<sup>3</sup> Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. Über Einzelheiten entscheidet die Schulleitung. *
-
-### Art. 5a * <a id="art-5a"></a>
-
-Beurteilung der abgebenden Schule für die 3. Klasse des Gymnasiums und die Fachmittelschule
-
-<sup>1</sup> Die Schülerinnen und Schüler bringen aus der abgebenden Schule eine Beurteilung mit, die sich aus den drei Noten für a. Fachleistung, b. Arbeitsverhalten, c. Schüler-/Schülerinnenpersönlichkeit zu gleichen Teilen zusammensetzt.
-
-<sup>2</sup> Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses. Dabei zählen im Bereich Mathematik nur die Noten in Arithmetik/Algebra und Geometrie, im musisch-handwerklichen Bereich lediglich die Noten in Musik/Singen, Zeichnen und Sport.
-
-<sup>3</sup> Die Note «Arbeitsverhalten» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens die Einstellung zum Lernen.
-
-<sup>4</sup> Die Note «Schüler-/Schülerinnenpersönlichkeit» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens vor allem Sozialverhalten und Motivation.
+## SBE VI/1 98
 
 ## IV B/4/4
 
-<sup>5</sup> Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. Über Einzelheiten entscheidet die Schulleitung.
+### 2 Die Eignungsbewertung besteht zu zwei Teilen aus einer Beurteilung der abgebenden Schule und zu fünf Teilen aus einer Aufnahmeprüfung.
 
-### Art. 6 Aufnahmeprüfung <a id="art-6"></a>
+### 3 Die Anforderungen sind erfüllt, wenn bei einer möglichen Gesamtpunktezahl von 42 mindestens 30 Punkte erreicht werden.
 
-<sup>1</sup> Schriftliche Prüfungsfächer für die 1. Klasse sind Deutsch und Mathematik. Die mündliche Prüfung besteht in einem Gespräch, dessen frei wählbares Thema aus dem Bereich Mensch und Umwelt durch die Wahlarbeit festgelegt wird.
+#### Art. 4a * Eignung für die 3. Klasse des Gymnasiums und die Fachmittelschule <a id="art-4a"></a>
 
-<sup>2</sup> Schriftliche Prüfungsfächer für die 3. Klasse sind Deutsch und Mathematik. Die mündliche Prüfung besteht in einem Gespräch, dessen frei wählbares Thema aus dem Bereich Mensch und Umwelt oder Französisch durch die Wahlarbeit festgelegt wird.
+### 1 Für die Eignungsanforderungen sind die Lehrpläne und die zugelassenen Lehrmittel der glarnerischen Schulen massgebend.
 
-<sup>3</sup> Schriftlich geprüft wird für die FMS in Deutsch und in einem Aufnahmetest. Die mündliche Prüfung besteht in einem Gespräch, dessen frei wählbares Thema aus dem Bereich Mensch und Umwelt oder Mathematik durch die Wahlarbeit festgelegt wird. *
+### 2 Die Eignungsbewertung besteht zu gleichen Teilen aus einer Beurteilung der abgebenden Schule und einer Aufnahmeprüfung.
 
-<sup>4</sup> Die Wahlarbeit wird nicht benotet.
+### 3 Die Anforderungen sind erfüllt, wenn bei einer möglichen Gesamtpunktezahl von 36 mindestens 27 Punkte erreicht werden.
 
-### Art. 7 Anmeldung; Durchführung der Aufnahmeprüfung <a id="art-7"></a>
+#### Art. 5 * Beurteilung der abgebenden Schule für die Unterstufe des Gymnasiums <a id="art-5"></a>
 
-<sup>1</sup> Der Anmeldetermin ist Ende Februar und wird rechtzeitig im Amtsblatt des Kantons Glarus bekanntgegeben. Mit der Anmeldung ist die Beurteilung der abgebenden Stufe (Art. 5) sowie die schriftliche Wahlarbeit (Art. 6) einzureichen.
+### 1 Die Lernenden bringen aus der abgebenden Schule eine Beurteilung der Fachleistung mit.
 
-<sup>2</sup> Die Aufnahmeprüfung findet Ende März statt. Sie ist nicht öffentlich. Die Durchführung erfolgt gemeinsam durch Lehrkräfte der Kantonsschule und der abgebenden Stufen.
+### 2 Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses.
 
-### Art. 8 Entscheidungsinstanz <a id="art-8"></a>
+### 3 Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. Über Einzelheiten entscheidet die Schulleitung. *
 
-<sup>1</sup> Über die Aufnahme entscheidet die Schulleitung.
+#### Art. 5a * Beurteilung der abgebenden Schule für die 3. Klasse des Gymnasiums und die Fachmittelschule <a id="art-5a"></a>
 
-### Art. 8a * <a id="art-8a"></a>
+### 1 Die Schülerinnen und Schüler bringen aus der abgebenden Schule eine Beurteilung mit, die sich aus den drei Noten für a. Fachleistung, b. Arbeitsverhalten, c. Schüler-/Schülerinnenpersönlichkeit zu gleichen Teilen zusammensetzt.
 
-……
+### 2 Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses. Dabei zählen im Bereich Mathematik nur die Noten in Arithmetik/Algebra und Geometrie, im musisch-handwerklichen Bereich lediglich die Noten in Musik/Singen, Zeichnen und Sport.
 
-### Art. 9 Besondere Umstände <a id="art-9"></a>
+### 3 Die Note «Arbeitsverhalten» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens die Einstellung zum Lernen.
 
-<sup>1</sup> Bei Vorliegen ausserordentlicher und begründeter Umstände kann die Schulleitung Aufnahmen trotz Nichterfüllung der Aufnahmebedingungen bewilligen. Über solche Fälle ist dem Kantonsschulrat Bericht zu erstatten.
+### 4 Die Note «Schüler-/Schülerinnenpersönlichkeit» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens vor allem Sozialverhalten und Motivation.
+
+## IV B/4/4
+
+### 5 Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. Über Einzelheiten entscheidet die Schulleitung.
+
+#### Art. 6 Aufnahmeprüfung <a id="art-6"></a>
+
+### 1 Schriftliche Prüfungsfächer für die 1. und die 3. Klasse sind Deutsch und Mathematik. Die mündliche Prüfung besteht in einem Gespräch, dessen wählbares Thema aus dem Bereich Mensch und Umwelt, Musik, Bildnerisches Gestalten oder Sport durch die Wahlarbeit festgelegt wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. *
+
+### 2 …… *
+
+### 3 Schriftlich geprüft wird für die FMS in Deutsch und in einem Aufnahmetest. Die mündliche Prüfung besteht in einem Gespräch, dessen wählbares Thema aus dem Bereich Mensch und Umwelt, Musik, Bildnerisches Gestalten oder Sport durch die Wahlarbeit festgelegt wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. *
+
+### 4 Die Wahlarbeit wird nicht benotet.
+
+#### Art. 7 Anmeldung; Durchführung der Aufnahmeprüfung <a id="art-7"></a>
+
+### 1 Der Anmeldetermin ist Mitte Februar und wird rechtzeitig im Amtsblatt des Kantons Glarus bekanntgegeben. Mit der Anmeldung ist die Beurteilung der abgebenden Stufe (Art. 5) sowie die schriftliche Wahlarbeit (Art. 6) einzureichen. *
+
+### 2 Die Aufnahmeprüfung findet Mitte bis Ende März statt. Sie ist nicht öffentlich. Die Durchführung erfolgt in der Regel gemeinsam durch Lehrkräfte der Kantonsschule und der abgebenden Stufen. *
+
+### 3 Die Aufnahmeprüfung ist für Schülerinnen und Schüler mit Wohnsitz im Kanton Glarus grundsätzlich kostenlos. Bei Doppelanmeldungen (Gymnasium / FMS) sowie bei Ausserkantonalen wird jedoch mit der Anmeldung eine Prüfungsgebühr von 200 Franken erhoben. *
+
+#### Art. 8 Entscheidungsinstanz <a id="art-8"></a>
+
+### 1 Über die Aufnahme entscheidet die Schulleitung.
+
+#### Art. 8a * …… <a id="art-8a"></a>
+
+#### Art. 9 Besondere Umstände <a id="art-9"></a>
+
+### 1 Bei Vorliegen ausserordentlicher und begründeter Umstände kann die Schulleitung Aufnahmen trotz Nichterfüllung der Aufnahmebedingungen bewilligen. Über solche Fälle ist dem Kantonsschulrat Bericht zu erstatten.
 
 ## IV B/4/4
 
 ### 2.2. Ausserordentliche Aufnahme
 
-#### Art. 10 Übertritt aus staatlich anerkannten Mittelschulen <a id="art-10"></a>
+#### Art. 10 Übertritt * <a id="art-10"></a>
 
-<sup>1</sup> Promovierte Schülerinnen und Schüler aus staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die entsprechende Klasse der Kantonsschule aufgenommen.
+### 1 Schülerinnen und Schüler aus staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen. *
 
-<sup>2</sup> Nicht promovierte Schülerinnen und Schüler aus staatlich anerkannten Mittelschulen haben die Klasse zu repetieren.
+### 2 Die Schulleitung kann auch einer Aufnahme zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist. *
 
-<sup>3</sup> Entscheidungsinstanz ist die Schulleitung.
+### 3 …… *
 
-#### Art. 11 Weitere Fälle <a id="art-11"></a>
-
-<sup>1</sup> In allen anderen Fällen entscheidet die Schulleitung über die Aufnahme.
+#### Art. 11 * …… <a id="art-11"></a>
 
 #### Art. 12 Letztes Schuljahr <a id="art-12"></a>
 
-<sup>1</sup> Eine Aufnahme nach Beginn des letzten Schuljahres ist nicht möglich.
+### 1 Eine Aufnahme nach Beginn des letzten Schuljahres ist nicht möglich.
 
 ### 3. Definitive Aufnahme
 
 #### Art. 13 * <a id="art-13"></a>
 
-<sup>1</sup> Die ordentliche Aufnahme in die 1. und 3. Klasse sowie in die FMS erfolgt definitiv.
+### 1 Die ordentliche Aufnahme in die 1. und 3. Klasse sowie in die FMS erfolgt definitiv.
 
 ### 4. Schlussbestimmungen
 
 #### Art. 14 Ausführungsvorschriften <a id="art-14"></a>
 
-<sup>1</sup> Der Kantonsschulrat erlässt die zum Vollzug dieses Reglements notwendigen Vorschriften, insbesondere betreffend die Durchführung der Aufnahmeprüfung.
+### 1 Der Kantonsschulrat erlässt die zum Vollzug dieses Reglements notwendigen Vorschriften, insbesondere betreffend die Durchführung der Aufnahmeprüfung.
 
 #### Art. 15 Rechtsschutz <a id="art-15"></a>
 
-<sup>1</sup> Gegen Aufnahmeentscheide, gestützt auf dieses Reglement, kann binnen zehn Tagen beim Kantonsschulrat Beschwerde erhoben werden.
+### 1 Gegen Aufnahmeentscheide, gestützt auf dieses Reglement, kann binnen zehn Tagen beim Kantonsschulrat Beschwerde erhoben werden.
 
-<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz nach der Schulordnung und dem Verwaltungsrechtspflegegesetz[^art_15-1].
-
-[^art_15-1]: GS III G/1
+### 2 Im Übrigen richtet sich der Rechtsschutz nach der Schulordnung und dem Verwaltungsrechtspflegegesetz1).
 
 #### Art. 16 Inkrafttreten; Aufhebung bisherigen Rechts <a id="art-16"></a>
 
-<sup>1</sup> Das vorliegende Reglement tritt am 1. August 1995 in Kraft. Es ersetzt alle bisher gültigen Vorschriften, insbesondere das Aufnahmereglement der Kantonsschule vom 21. November 1989.
+### 1 Das vorliegende Reglement tritt am 1. August 1995 in Kraft. Es ersetzt alle bisher gültigen Vorschriften, insbesondere das Aufnahmereglement der Kantonsschule vom 21. November 1989.
+
+1\) GS III G/1
 
 ## IV B/4/4
 
-Änderungstabelle - Nach Beschluss
+## Änderungstabelle - Nach Beschluss
 
-| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
-|---|---|---|---|---|
+## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
+
 | 13.06.2000 | 01.08.2000 | Art. 5 | totalrevidiert | SBE VII/5 191 |
+|---|---|---|---|---|
 | 22.06.2004 | 01.08.2004 | Art. 3 Abs. 3 | geändert | SBE IX/2 133 |
 | 22.06.2004 | 01.08.2004 | Art. 5 Abs. 3 | geändert | SBE IX/2 133 |
 | 22.06.2004 | 01.08.2004 | Art. 6 Abs. 3 | geändert | SBE IX/2 133 |
@@ -190,39 +181,90 @@ Beurteilung der abgebenden Schule für die 3. Klasse des Gymnasiums und die Fach
 | 18.10.2005 | 01.01.2006 | Art. 8a Abs. 4 | geändert | SBE IX/5 260 |
 | 18.10.2005 | 01.01.2006 | Art. 8a Abs. 5 | eingefügt | SBE IX/5 260 |
 | 23.10.2007 | 01.04.2006 | Art. 8a | aufgehoben | SBE X/6 370 |
+| 04.07.2013 | 01.08.2013 | Art. 3 Abs. 3 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 6 Abs. 1 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 6 Abs. 2 | aufgehoben | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 6 Abs. 3 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 7 Abs. 1 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 7 Abs. 2 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 7 Abs. 3 | eingefügt | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 10 | Sachüberschrift geänd. | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 10 Abs. 1 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 10 Abs. 2 | geändert | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 10 Abs. 3 | aufgehoben | SBE 2013 30 |
+| 04.07.2013 | 01.08.2013 | Art. 11 | aufgehoben | SBE 2013 30 |
 
 ## IV B/4/4
 
-Änderungstabelle - Nach Artikel
+## Änderungstabelle - Nach Artikel
 
-| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
-|---|---|---|---|---|
+## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
+
 | Art. 3 Abs. 1 | 18.10.2005 | 01.01.2006 | geändert | SBE IX/5 260 |
+|---|---|---|---|---|
 | Art. 3 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
+| Art. 3 Abs. 3 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
 
-### Art. 4 <sup>18.10.2005</sup> <sup>01.01.2006</sup> <sup>totalrevidiert</sup> <sup>SBE IX/5 260</sup> <a id="art-4-2"></a>
+### Art. 4 <a id="art-4-2"></a>
 
-### Art. 4a <sup>18.10.2005</sup> <sup>01.01.2006</sup> <sup>eingefügt</sup> <sup>SBE IX/5 260</sup> <a id="art-4a-2"></a>
+| 18.10.2005 | 01.01.2006 | totalrevidiert | SBE IX/5 260 |
+|---|---|---|---|
 
-### Art. 5 <sup>13.06.2000</sup> <sup>01.08.2000</sup> <sup>totalrevidiert</sup> <sup>SBE VII/5 191</sup> <a id="art-5-2"></a>
+### Art. 4a <a id="art-4a-2"></a>
 
-### Art. 5 <sup>18.10.2005</sup> <sup>01.01.2006</sup> <sup>totalrevidiert</sup> <sup>SBE IX/5 260</sup> <a id="art-5-3"></a>
+| 18.10.2005 | 01.01.2006 | eingefügt | SBE IX/5 260 |
+|---|---|---|---|
 
+### Art. 5 <a id="art-5-2"></a>
+
+| 13.06.2000 | 01.08.2000 | totalrevidiert | SBE VII/5 191 |
+|---|---|---|---|
+
+### Art. 5 <a id="art-5-3"></a>
+
+| 18.10.2005 | 01.01.2006 | totalrevidiert | SBE IX/5 260 | |
+|---|---|---|---|---|
 | Art. 5 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
+
+### Art. 5a <a id="art-5a-2"></a>
+
+| 18.10.2005 | 01.01.2006 | eingefügt | SBE IX/5 260 | |
 |---|---|---|---|---|
-
-### Art. 5a <sup>18.10.2005</sup> <sup>01.01.2006</sup> <sup>eingefügt</sup> <sup>SBE IX/5 260</sup> <a id="art-5a-2"></a>
-
+| Art. 6 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 6 Abs. 2 | 04.07.2013 | 01.08.2013 | aufgehoben | SBE 2013 30 |
 | Art. 6 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
+| Art. 6 Abs. 3 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 7 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 7 Abs. 2 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 7 Abs. 3 | 04.07.2013 | 01.08.2013 | eingefügt | SBE 2013 30 |
+
+### Art. 8a <a id="art-8a-2"></a>
+
+| 14.12.2004 | 01.01.2005 | eingefügt | SBE IX/3 181 |
+|---|---|---|---|
+
+### Art. 8a <a id="art-8a-3"></a>
+
+| 23.10.2007 | 01.04.2006 | aufgehoben | SBE X/6 370 | |
 |---|---|---|---|---|
-
-### Art. 8a <sup>14.12.2004</sup> <sup>01.01.2005</sup> <sup>eingefügt</sup> <sup>SBE IX/3 181</sup> <a id="art-8a-2"></a>
-
-### Art. 8a <sup>23.10.2007</sup> <sup>01.04.2006</sup> <sup>aufgehoben</sup> <sup>SBE X/6 370</sup> <a id="art-8a-3"></a>
-
 | Art. 8a Abs. 2 | 18.10.2005 | 01.01.2006 | geändert | SBE IX/5 260 |
-|---|---|---|---|---|
 | Art. 8a Abs. 4 | 18.10.2005 | 01.01.2006 | geändert | SBE IX/5 260 |
 | Art. 8a Abs. 5 | 18.10.2005 | 01.01.2006 | eingefügt | SBE IX/5 260 |
 
-### Art. 13 <sup>22.06.2004</sup> <sup>01.08.2004</sup> <sup>totalrevidiert</sup> <sup>SBE IX/2 133</sup> <a id="art-13-2"></a>
+### Art. 10 <a id="art-10-2"></a>
+
+| 04.07.2013 | 01.08.2013 | Sachüberschrift geänd. | SBE 2013 30 | |
+|---|---|---|---|---|
+| Art. 10 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 10 Abs. 2 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 10 Abs. 3 | 04.07.2013 | 01.08.2013 | aufgehoben | SBE 2013 30 |
+
+### Art. 11 <a id="art-11-2"></a>
+
+| 04.07.2013 | 01.08.2013 | aufgehoben | SBE 2013 30 |
+|---|---|---|---|
+
+### Art. 13 <a id="art-13-2"></a>
+
+| 22.06.2004 | 01.08.2004 | totalrevidiert | SBE IX/2 133 |
+|---|---|---|---|
