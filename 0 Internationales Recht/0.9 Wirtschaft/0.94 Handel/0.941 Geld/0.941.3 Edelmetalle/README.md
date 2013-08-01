@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [0.941.333.2](0.941.333.2%20Briefwechsel%20mit%20Spanien%20betreffend%20die%20Punzierung%20der%20Edelmetalle%20%281935%29.md) | Briefwechsel vom 30. Oktober 1935 zwischen der Schweiz und Spanien betreffend die Punzierung der Edelmetalle |  | 1935-11-01 | 1935-11-01 ([AS 1989 251](https://fedlex.data.admin.ch/eli/oc/1989/251_251_251)) |
 | [0.941.334.91](0.941.334.91%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20gegenseitige%20Anerkennung%E2%80%A6%20%281987%29.md) | Abkommen vom 2. Juni 1987 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die gegenseitige Anerkennung der amtlichen Stempel auf Edelmetallwaren |  | 1989-05-01 | 1989-05-01 ([AS 1989 549](https://fedlex.data.admin.ch/eli/oc/1989/549_549_549)) |
 | [0.941.345.4](0.941.345.4%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20gegenseitige%20Anerkennung%20der%20Stempel%20auf%E2%80%A6%20%281970%29.md) | Abkommen vom 15. Januar 1970 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die gegenseitige Anerkennung der Stempel auf Edelmetallwaren (mit Anhang) |  | 1974-03-30 | 1974-03-30 ([AS 1974 751](https://fedlex.data.admin.ch/eli/oc/1974/751_752_752)) |
+| [0.941.366.5](0.941.366.5%20Abkommen%20zwischen%20dem%20Bundesrat%20der%20Schweizerischen%20Eidgenossenschaft%20und%20der%20Regierung%E2%80%A6%20%282011%29.md) | Abkommen vom 14. Dezember 2011 zwischen dem Bundesrat der Schweizerischen Eidgenossenschaft und der Regierung der Russischen Föderation über die gegenseitige Anerkennung amtlicher Stempel auf Edelmetallwaren der Uhrenindustrie |  | 2013-08-02 | 2013-08-02 ([AS 2013 2377](https://fedlex.data.admin.ch/eli/oc/2013/499)) |
