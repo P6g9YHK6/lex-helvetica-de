@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [732.46](732.46%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Wattwil%20%282.%20Etappe%29.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Wattwil (2. Etappe) |  | 2010-01-26 | 2010-01-26 |
 | [732.47](732.47%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20B%C3%BCtschwil.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Bütschwil |  | 2010-01-26 | 2010-01-26 |
 | [732.48](732.48%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Br%C3%BCcke%20Pf%C3%A4fers%E2%80%93Valens.md) | Kantonsratsbeschluss über den Bau der Brücke Pfäfers–Valens |  | 2011-04-19 | 2011-04-19 |
+| [732.49](732.49%20Kantonsratsbeschluss%20%C3%BCber%20die%20Kapazit%C3%A4tsanpassung%20der%20Kantonsstrasse%20Nr.%208%2C%20Wil%E2%80%A6.md) | Kantonsratsbeschluss über die Kapazitätsanpassung der Kantonsstrasse Nr. 8, Wil, Georg-Renner-Strasse–Flawiler Strasse–Toggenburger Strasse |  | 2013-08-06 | 2013-08-06 |
