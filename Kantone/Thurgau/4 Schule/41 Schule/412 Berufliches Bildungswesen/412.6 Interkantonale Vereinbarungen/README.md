@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.611](412.611%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20Schul%E2%80%A6%20%28Berufsschulvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung | Berufsschulvereinbarung | 2002-08-01 | 2002-08-01 |
 | [412.612](412.612%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II | Regionales Schulabkommen | 2001-08-01 | 2001-08-01 |
 | [412.613](412.613%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2007-08-06 | 2007-08-07 |
 | [412.615](412.615%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2008-01-01 |
