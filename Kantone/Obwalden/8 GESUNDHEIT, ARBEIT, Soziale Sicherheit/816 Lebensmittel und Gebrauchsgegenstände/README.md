@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,9 +10,6 @@
 |---|---|---|---|---|
 | [816.11](816.11%20Vollziehungsverordnung%20zum%20Lebensmittelgesetz.md) | Vollziehungsverordnung zum Lebensmittelgesetz |  | 2004-01-01 | 2011-01-01 ([OW OGS 2010, 076 - ABl 2010, 2319](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/570/pdf_file)) |
 | [816.2](816.2%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2009-01-01 ([OW OGS 2008, 083 - ABl 2008, 1790](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1111/pdf_file)) |
-| [816.21](816.21%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2004-01-01 |
-| [816.22](816.22%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtrag%20zum%20Konkordat%20betreffend%20das%20Laboratorium%E2%80%A6%20%28Veterin%C3%A4rdienst%29.md) | Kantonsratsbeschluss über einen Nachtrag zum Konkordat betreffend das Laboratorium der Urkantone (Veterinärdienst) |  | 2003-11-27 | 2003-11-27 |
-| [816.23](816.23%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtrag%20zum%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone%E2%80%A6.md) | Kantonsratsbeschluss über einen Nachtrag zum Konkordat betreffend das Laboratorium der Urkantone (Vereinheitlichung der Veterinärgesetzgebung) |  | 2008-10-23 | 2008-10-23 |
 | [816.261](816.261%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20D%C3%BCnger-Verordnung.md) | Vereinbarung über den Vollzug der Dünger-Verordnung |  | 2002-06-25 | 2002-06-25 |
 | [816.262](816.262%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Gefahrengutbeauftragtenverordnung.md) | Vereinbarung über den Vollzug der Gefahrengutbeauftragtenverordnung |  | 2003-01-01 | 2003-01-01 |
 | [816.263](816.263%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Bewilligung%20von%20K%C3%A4lteanlagen%20gem%C3%A4ss%20Stoffverordnung.md) | Vereinbarung über den Vollzug der Bewilligung von Kälteanlagen gemäss Stoffverordnung |  | 2004-07-01 | 2004-07-01 |
