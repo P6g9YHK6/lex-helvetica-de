@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,5 @@
 | [410.180](410.180%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1987-04-23 | 1987-04-23 |
 | [410.200](410.200%20Ordnung%20f%C3%BCr%20die%20Festlegung%20und%20Ver%C3%A4nderung%20der%20Anzahl%20Unterrichtslektionen%20f%C3%BCr%20die%20vom%20Kanton%E2%80%A6.md) | Ordnung für die Festlegung und Veränderung der Anzahl Unterrichtslektionen für die vom Kanton geführten Schulen |  | 2006-04-02 | 2009-08-10 |
 | [410.300](410.300%20Ordnung%20%C3%BCber%20die%20%C3%9Cberschreitung%20der%20gesetzlichen%20Klassengr%C3%B6ssen.md) | Ordnung über die Überschreitung der gesetzlichen Klassengrössen |  | 1978-10-25 | 1978-10-25 |
-| [410.400](410.400%20Verordnung%20%C3%BCber%20Anmeldefristen%20bei%20Sch%C3%BCleraufnahmen.md) | Verordnung über Anmeldefristen bei Schüleraufnahmen |  | 2000-07-01 | 2000-07-01 |
 | [410.500](410.500%20Ordnung%20f%C3%BCr%20den%20Religionsunterricht.md) | Ordnung für den Religionsunterricht |  | 2003-08-11 | 2012-08-13 |
 | [410.600](410.600%20Verordnung%20betreffend%20Verwaltung%20und%20Verwendung%20des%20Schulfonds%20der%20Primarschule%20Kleinbasel.md) | Verordnung betreffend Verwaltung und Verwendung des Schulfonds der Primarschule Kleinbasel |  | 2001-09-09 | 2011-08-15 |
