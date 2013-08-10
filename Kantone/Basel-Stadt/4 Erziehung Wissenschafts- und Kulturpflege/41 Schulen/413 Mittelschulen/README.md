@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -22,7 +22,6 @@
 | [413.740](413.740%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20IMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Informatikmittelschule | Promotionsverordnung IMS | 2002-08-12 | 2009-08-10 |
 | [413.750](413.750%20Verordnung%20%C3%BCber%20die%20Bestehensnormen%20des%20Eidgen%C3%B6ssischen%20F%C3%A4higkeitszeugnisses%E2%80%A6%20%28Pr%C3%BCfungsverordnung%20IMS%29.md) | Verordnung über die Bestehensnormen des Eidgenössischen Fähigkeitszeugnisses und der kaufmännischen Berufsmaturität an der Informatikmittelschule Basel | Prüfungsverordnung IMS | 2004-08-09 | 2009-12-03 |
 | [413.760](413.760%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20KVS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Kaufmännischen Vorbereitungsschule | Promotionsverordnung KVS | 1999-08-09 | 2009-12-03 |
-| [413.770](413.770%20Verordnung%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Kaufm%C3%A4nnischen%E2%80%A6%20%28Pr%C3%BCfungsverordnung%20KVS%29.md) | Verordnung über die Abschlussprüfungen an der Kaufmännischen Vorbereitungsschule | Prüfungsverordnung KVS | 2001-08-13 | 2009-12-03 |
 | [413.800](413.800%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Gymnasien%20%28Aufnahmeverordnung%20Gymnasien%29.md) | Verordnung über die Aufnahmebedingungen der Gymnasien | Aufnahmeverordnung Gymnasien | 2003-12-14 | 2009-08-10 |
 | [413.810](413.810%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Lernbeurteilungsverordnung%20Gymnasien%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen sowie die Lernberichte an den Gymnasien Basel-Stadt | Lernbeurteilungsverordnung Gymnasien | 2002-10-31 | 2011-08-15 |
 | [413.820](413.820%20Verordnung%20betreffend%20die%20Maturit%C3%A4tspr%C3%BCfungen%20im%20Kanton%20Basel-Stadt%20%28Maturit%C3%A4tspr%C3%BCfungsverordnung%2C%20MPV%29.md) | Verordnung betreffend die Maturitätsprüfungen im Kanton Basel-Stadt | Maturitätsprüfungsverordnung, MPV | 2004-12-05 | 2011-08-15 |
