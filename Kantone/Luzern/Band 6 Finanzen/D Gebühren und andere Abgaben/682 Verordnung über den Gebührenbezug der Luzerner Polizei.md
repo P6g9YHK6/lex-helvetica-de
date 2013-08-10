@@ -3,7 +3,7 @@ canton: "LU"
 nr: "682"
 title: "Verordnung über den Gebührenbezug der Luzerner Polizei"
 link: "https://srl.lu.ch/app/de/texts_of_law/682"
-version_date: "2013-01-01"
+version_date: "2013-08-11"
 type: "Verordnung"
 adopted: "2003-06-10"
 in_force_since: "2005-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 682 Verordnung über den Gebührenbezug der Luzerner Polizei 
 
-## vom 10. Juni 2003* (Stand 1. Januar 2013)
+## vom 10. Juni 2003* (Stand 11. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 32 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^vom_10_juni_2003_stand_1_januar_2013-1], auf Antrag des Sicherheitsdepartementes,
+gestützt auf § 32 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^vom_10_juni_2003_stand_11_august_2013-1], auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_10_juni_2003_stand_1_januar_2013-1]: SRL Nr. 350
+[^vom_10_juni_2003_stand_11_august_2013-1]: SRL Nr. 350
 
 ### § 1 Geltungsbereich <a id="art-1"></a>
 
@@ -56,9 +56,10 @@ c. Dienstleistungen zugunsten von Drittpersonen oder Organisationen für aussero
 
 <sup>3</sup> Spezielle Vereinbarungen mit privaten Veranstaltern sind mit Genehmigung des Justiz- und Sicherheitsdepartementes möglich.
 
-<sup>4</sup> Bei Veranstaltungen, bei denen Gewalt an Personen oder Sachen verübt wird, können dem Veranstalter und den übrigen Verursachern je nach ihrem Störeranteil die vollen Kosten für Polizeieinsätze in Rechnung gestellt werden. Dabei beträgt der Anteil des Veranstalters in der Regel 40 Prozent der Kosten. Je nach getroffenen Vorkehrungen zur Verhinderung von Gewaltausübung und der Einhaltung der Bewilligungsauflagen kann sein Anteil erhöht oder reduziert werden. Bei Erfüllung sämtlicher Sorgfaltspflichten zur Verhinderung von Gewaltausübung hat er keine Kosten zu tragen. 3
+<sup>4</sup> ...[^art_4-2] 3
 
 [^art_4-1]: Fassung gemäss Änderung vom 5. Juni 2012, in Kraft seit dem 1. September 2012 (G 2012 128).
+[^art_4-2]: Aufgehoben gemäss Urteil des Verwaltungsgerichtes des Kantons Luzern vom 7. Mai 2013 im Rahmen eines Normenprüfungsverfahrens (K 2013 2428 und G 2013 392), in Kraft seit dem 11. August 2013. 
 
 ### § 4a[^art_4a-1] <a id="art-4a"></a>
 
@@ -141,7 +142,9 @@ Unterabsatz a[^art_6-10]
 | Aufzeichnungen | Unterabsatz a[^art_6-11] |
 | c. Expertisen/Gutachten/Analysen | Arbeitsaufwand gemäss § 5 |
 
-Unterabsatz a[^art_6-12] d. Kopien von Berichten, Rapporten und Anzeigen
+Unterabsatz a[^art_6-12] 5
+
+d. Kopien von Berichten, Rapporten und Anzeigen
 
 | 1. | 1 bis 5 Seiten (inklusive Versand- | Fr.      30.– |
 |---|---|---|
@@ -150,11 +153,7 @@ kosten)
 
 | 2. | jede weitere Seite | Fr.        2.– |
 |---|---|---|
-
-5
-
 | 3. | schriftliche Bestätigungen für Versiche- | Fr.      30.– |
-|---|---|---|
 
 rungen
 
@@ -195,13 +194,13 @@ zeuge: – Personenwagen
 |---|---|---|
 | – ab dem 8. Tag | pro Monat | Fr.      80.– |
 
+6
+
 – Motorfahrrad/Motorrad oder Fahrrad
 
 | – für die ersten 7 Tage | pro Tag | Fr.        5.– |
 |---|---|---|
 | – ab dem 8. Tag | pro Monat | Fr.      40.– |
-
-6
 
 Für angebrochene Monate ist eine ganze Monatsgebühr zu bezahlen.[^art_6-20]
 
@@ -221,7 +220,7 @@ inkl. technischer Betreuung
 [^art_6-1]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
 [^art_6-2]: Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
 [^art_6-3]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-[^art_6-4]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
+[^art_6-4]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369). 
 [^art_6-5]: Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 [^art_6-6]: Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 [^art_6-7]: Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
@@ -256,7 +255,9 @@ administrativen Unterlagen, nach Zeitaufwand, höchstens
 | d. | Gebühr bei Fehlalarmen, die das Ausrücken der Polizei zur | Fr.    350.– |
 |---|---|---|
 
-Folge haben, insbesondere infolge von Bedienungsfehlern, Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion usw. e.[^art_7-3] Gebühr bei Fehlalarmen, die das Ausrücken des Polizei- Löschpiketts zur Folge haben, insbesondere infolge von Bedienungsfehlern, Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion sowie von Anlagedefekten: 7
+Folge haben, insbesondere infolge von Bedienungsfehlern, Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion usw. 7
+
+e.[^art_7-3] Gebühr bei Fehlalarmen, die das Ausrücken des Polizei- Löschpiketts zur Folge haben, insbesondere infolge von Bedienungsfehlern, Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion sowie von Anlagedefekten:
 
 - 1. erster Alarm pro Kriterium/Anlage im Jahr Fr.    300.–
 - 2. zweiter Alarm pro Kriterium/Anlage im Jahr Fr.    500.–
@@ -291,7 +292,7 @@ wird
 
 ### § 8a[^art_8a-1] <a id="art-8a"></a>
 
-Gebühr für polizeilichen Gewahrsam wegen Trunkenheit Personen, die zu ihrer Ausnüchterung in polizeilichen Gewahrsam genommen werden, haben eine Gebühr von 300 Franken zu bezahlen.
+Gebühr für polizeilichen Gewahrsam wegen Trunkenheit Personen, die zu ihrer Ausnüchterung in polizeilichen Gewahrsam genommen werden, haben eine Gebühr von 300 Franken zu bezahlen. 8
 
 [^art_8a-1]: Eingefügt durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 
@@ -299,9 +300,7 @@ Gebühr für polizeilichen Gewahrsam wegen Trunkenheit Personen, die zu ihrer Au
 
 <sup>1</sup> Neben den Gebühren sind die Auslagen in Rechnung zu stellen.
 
-<sup>2</sup> Zu den Auslagen gehören: a. Auslagen der Angehörigen der Polizei, auf deren Entschädigung diese Anspruch haben, 8
-
-b. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten der Feuerwehr beim Einsatz von hydraulischen Rettungsgeräten zur Bergung von Personen, c. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten Dritter.
+<sup>2</sup> Zu den Auslagen gehören: a. Auslagen der Angehörigen der Polizei, auf deren Entschädigung diese Anspruch haben, b. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten der Feuerwehr beim Einsatz von hydraulischen Rettungsgeräten zur Bergung von Personen, c. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten Dritter.
 
 ### § 10 <a id="art-10"></a>
 
@@ -319,7 +318,7 @@ Rechnungsstellung in Strafuntersuchungs-, Gerichts- und Verwaltungsverfahren Rec
 
 ### § 12 <a id="art-12"></a>
 
-Aufhebung bisherigen Rechts Die Verordnung über den Gebührenbezug der Kantonspolizei vom 15. Dezember 1998[^art_12-1] wird aufgehoben.
+Aufhebung bisherigen Rechts Die Verordnung über den Gebührenbezug der Kantonspolizei vom 15. Dezember 1998[^art_12-1] wird aufgehoben. 9
 
 [^art_12-1]: G 1998 548 (SRL Nr. 682)
 
