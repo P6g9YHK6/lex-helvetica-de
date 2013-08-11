@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,9 @@
 | [216.24](216.24%20Reglement%20%C3%BCber%20die%20Zwischenpr%C3%BCfung%20an%20der%20P%C3%A4dagogischen%20Hochschule%20des%20Kantons%20St.Gallen.md) | Reglement über die Zwischenprüfung an der Pädagogischen Hochschule des Kantons St.Gallen |  | 2007-09-01 | 2010-03-01 |
 | [216.25](216.25%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20des%20Kantons%20St.Gallen.md) | Reglement über die Diplomprüfungen an der Pädagogischen Hochschule des Kantons St.Gallen |  | 2008-09-01 | 2010-03-01 |
 | [216.26](216.26%20Reglement%20%C3%BCber%20den%20Studiengang%20f%C3%BCr%20Lehrpersonen%20f%C3%BCr%20allgemein%20bildenden%20Unterricht%E2%80%A6.md) | Reglement über den Studiengang für Lehrpersonen für allgemein bildenden Unterricht an Berufsfachschulen |  | 2012-09-01 | 2012-09-01 |
+| [216.260](216.260%20Reglement%20%C3%BCber%20den%20Diplom-Studiengang%20f%C3%BCr%20Lehrpersonen%20f%C3%BCr%20allgemeinbildenden%20Unterricht%E2%80%A6.md) | Reglement über den Diplom-Studiengang für Lehrpersonen für allgemeinbildenden Unterricht an Berufsfachschulen |  | 2013-08-12 | 2013-08-12 |
 | [216.27](216.27%20Reglement%20%C3%BCber%20den%20Studiengang%20f%C3%BCr%20Lehrpersonen%20f%C3%BCr%20berufskundlichen%20Unterricht%20an%20Berufsfachschulen%E2%80%A6.md) | Reglement über den Studiengang für Lehrpersonen für berufskundlichen Unterricht an Berufsfachschulen und an höheren Fachschulen |  | 2012-09-01 | 2012-09-01 |
+| [216.270](216.270%20Reglement%20%C3%BCber%20den%20Diplom-Studiengang%20f%C3%BCr%20Lehrpersonen%20f%C3%BCr%20berufskundlichen%20Unterricht%E2%80%A6.md) | Reglement über den Diplom-Studiengang für Lehrpersonen für berufskundlichen Unterricht an Berufsfachschulen und für Lehrpersonen für Unterricht an höheren Fachschulen |  | 2013-08-12 | 2013-08-12 |
 | [216.31](216.31%20Reglement%20f%C3%BCr%20den%20Master%20of%20Advanced%20Studies%20in%20Berufsp%C3%A4dagogik.md) | Reglement für den Master of Advanced Studies in Berufspädagogik |  | 2008-05-01 | 2008-05-01 |
 | [216.32](216.32%20Reglement%20f%C3%BCr%20den%20Weiterbildungslehrgang%20%C2%ABDiploma%20of%20Advanced%20Studies%20in%20Musikalischer%20Grundschule%C2%BB.md) | Reglement für den Weiterbildungslehrgang «Diploma of Advanced Studies in Musikalischer Grundschule» |  | 2008-09-01 | 2008-09-01 |
 | [216.33](216.33%20Reglement%20f%C3%BCr%20den%20Master%20of%20Advanced%20Studies%20in%20Allgemeinbildung%20f%C3%BCr%20Unterricht%20an%20Berufsfachschulen.md) | Reglement für den Master of Advanced Studies in Allgemeinbildung für Unterricht an Berufsfachschulen |  | 2009-05-01 | 2009-05-01 |
