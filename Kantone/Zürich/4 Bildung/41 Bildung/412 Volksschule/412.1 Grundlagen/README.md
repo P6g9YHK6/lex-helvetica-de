@@ -18,7 +18,7 @@
 | [412.105](412.105%20Finanzverordnung%20zum%20Volksschulgesetz.md) | Finanzverordnung zum Volksschulgesetz |  | 2008-01-01 | 2012-08-01 |
 | [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Sonderschulung%20%28VFiSo%29.md) | Verordnung über die Finanzierung der Sonderschulung | VFiSo | 2008-01-01 | 2012-08-01 |
 | [412.106.1](412.106.1%20Reglement%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Sonderschulen.md) | Reglement über die Aufsicht über die Sonderschulen |  | 2009-08-17 | 2012-08-01 |
-| [412.121.31](412.121.31%20Reglement%20%C3%BCber%20die%20Ausstellung%20der%20Schulzeugnisse%20%28Zeugnisreglement%29.md) | Reglement über die Ausstellung der Schulzeugnisse | Zeugnisreglement | 2005-08-15 | 2010-08-16 |
+| [412.121.31](412.121.31%20Reglement%20%C3%BCber%20die%20Ausstellung%20der%20Schulzeugnisse%20%28Zeugnisreglement%29.md) | Reglement über die Ausstellung der Schulzeugnisse | Zeugnisreglement | 2005-08-15 | 2013-08-19 |
 | [412.138.1](412.138.1%20Reglement%20%C3%BCber%20den%20Abschluss%20Sekundarstufe%20I%20f%C3%BCr%20Erwachsene.md) | Reglement über den Abschluss Sekundarstufe I für Erwachsene |  | 2004-01-01 | 2011-11-01 |
 | [412.14](412.14%20Lehrmittelverordnung%20f%C3%BCr%20die%20Volksschule.md) | Lehrmittelverordnung für die Volksschule |  | 2003-08-18 | 2012-08-01 |
 | [412.141](412.141%20Verordnung%20%C3%BCber%20den%20Lehrmittelverlag.md) | Verordnung über den Lehrmittelverlag |  | 1998-09-01 | 1998-09-01 |
