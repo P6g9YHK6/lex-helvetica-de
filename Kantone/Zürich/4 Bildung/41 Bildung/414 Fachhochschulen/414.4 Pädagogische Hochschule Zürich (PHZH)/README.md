@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [414.410.1](414.410.1%20Weisung%20zu%20den%20Professuren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu den Professuren an der Pädagogischen Hochschule Zürich |  | 2011-12-01 | 2011-12-01 |
 | [414.410.2](414.410.2%20Weisung%20zum%20Umgang%20mit%20geistigem%20Eigentum%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich |  | 2008-06-01 | 2008-09-01 |
 | [414.410.3](414.410.3%20Weisung%20zur%20Benutzung%20der%20Bibliothek%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zur Benutzung der Bibliothek der Pädagogischen Hochschule Zürich |  | 2013-01-01 | 2013-01-01 |
-| [414.410.5](414.410.5%20Weisung%20%C3%BCber%20Drittmittel%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung über Drittmittel an der Pädagogischen Hochschule Zürich |  | 2011-10-01 | 2011-10-01 |
 | [414.411.9](414.411.9%20Weisung%20zur%20externen%20Nutzung%20von%20R%C3%A4umen%20und%20Anlagen%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zur externen Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich |  | 2003-01-01 | 2012-12-01 |
 | [414.412](414.412%20Reglement%20%C3%BCber%20die%20Zulassung%20f%C3%BCr%20das%20Studium%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich |  | 2005-01-01 | 2010-09-01 |
 | [414.412.1](414.412.1%20Reglement%20zur%20Eignungsabkl%C3%A4rung%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zur Eignungsabklärung an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2008-06-01 |
