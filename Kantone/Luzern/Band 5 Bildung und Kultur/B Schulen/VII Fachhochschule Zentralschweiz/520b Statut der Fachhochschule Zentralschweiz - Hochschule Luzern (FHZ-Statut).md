@@ -1,0 +1,559 @@
+---
+canton: "LU"
+nr: "520b"
+title: "Statut der Fachhochschule Zentralschweiz - Hochschule Luzern"
+short: "FHZ-Statut"
+link: "https://srl.lu.ch/app/de/texts_of_law/520b"
+version_date: "2013-09-01"
+type: "Anderes"
+adopted: "2021-08-26"
+in_force_since: "2001-01-01"
+source_format: "pdf"
+---
+
+# Nr. 520b Statut der Fachhochschule Zentralschweiz – Hochschule Luzern (FHZ-Statut) 
+
+## vom 7. Juni 2013* (Stand 1. September 2013)
+
+Der Fachhochschulrat,
+
+gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_1_september_2013-1],
+
+beschliesst:
+
+[^vom_7_juni_2013_stand_1_september_2013-1]: SRL Nr. 520
+
+## I. Allgemeines
+
+### Art. 1 <a id="art-1"></a>
+
+Gegenstand Dieses Statut regelt die Organisation und die Zuständigkeiten der Hochschule Luzern sowie die Mitwirkung ihrer Angehörigen.
+
+### Art. 2 <a id="art-2"></a>
+
+Mission, Vision, Strategie und Werterahmen Der Fachhochschulrat genehmigt auf Antrag der Rektorin oder des Rektors im Rahmen des Leistungsauftrags die Mission, die Vision, die gesamthochschulische Strategie sowie den Werterahmen der Hochschule Luzern.
+
+### Art. 3 Fachliche und wissenschaftliche Integrität <a id="art-3"></a>
+
+<sup>1</sup> Alle Angehörigen der Hochschule Luzern achten bei der Weiterentwicklung und beim Austausch von Wissen auf Offenheit, Selbstdisziplin, selbstkritisches Urteil und ethische Reflexion. 2
+
+<sup>2</sup> Forschende an der Hochschule Luzern wahren die wissenschaftliche Integrität und halten sich an die Regeln der guten wissenschaftlichen Praxis.
+
+### Art. 4 <a id="art-4"></a>
+
+Ausbildung Die Hochschule Luzern bildet Studierende im Rahmen von praxisorientierten Bachelor- und Masterstudiengängen für eine qualifizierte Tätigkeit in Berufen aus, welche die Anwendung und Weiterentwicklung wissenschaftlicher Erkenntnisse und Methoden oder die Fähigkeit zur künstlerischen Gestaltung erfordern, und vermittelt ihnen Allgemeinbildung und grundlegendes Fach- und pädagogisches Wissen.
+
+### Art. 5 Weiterbildung <a id="art-5"></a>
+
+<sup>1</sup> Zur Ergänzung der Bachelor- und Masterstudiengänge bietet die Hochschule Luzern Weiterbildungsveranstaltungen an, namentlich solche, die mit einem Master of Advanced Studies (MAS), einem Diploma of Advanced Studies (DAS), einem Certificate of Advanced Studies (CAS) oder einem Executive MBA abgeschlossen werden können.
+
+<sup>2</sup> Die Hochschule Luzern bietet zudem Weiterbildungskurse und Seminare an.
+
+### Art. 6[^art_6-1] <a id="art-6"></a>
+
+Regelung der Aus- und Weiterbildung Die Aus- und Weiterbildung an der Hochschule Luzern, namentlich die Rechte und Pflichten der Studierenden, die Disziplinarmassnahmen, die Kernkompetenzen in der Lehre und weitere Zuständigkeiten, werden unter Berücksichtigung des übergeordneten Rechts in den Studienordnungen für die Aus- und Weiterbildung sowie den Studienreglementen der Departemente geregelt.
+
+[^art_6-1]: Fassung gemäss Änderung vom 4. September 2013, in Kraft seit dem 1. September 2013.
+
+### Art. 7 Anwendungsorientierte Forschung und Entwicklung <a id="art-7"></a>
+
+<sup>1</sup> Die Hochschule Luzern führt in ihren Tätigkeitsbereichen anwendungsorientierte Forschungs- und Entwicklungsarbeiten durch.
+
+<sup>2</sup> Als Schnittstelle zwischen Praxis und Wissenschaft fördert sie die Innovation in ihren Tätigkeitsbereichen und integriert die Forschungsergebnisse in die Ausbildung.
+
+<sup>3</sup> Die Forschung und Entwicklung an der Hochschule Luzern wird periodisch evaluiert.
+
+### Art. 8 <a id="art-8"></a>
+
+Dienstleistungen für Dritte Die Hochschule Luzern erbringt im Rahmen personeller und sachlicher Möglichkeiten Dienstleistungen für Dritte. 3
+
+## II. Organisation
+
+1\. Allgemeines
+
+### Art. 9 <a id="art-9"></a>
+
+<sup>1</sup> Der Fachhochschulrat legt die Organisation der Hochschule Luzern fest und regelt die Kompetenzenordnung in Bezug auf die Führungsorgane und -personen der Hochschule Luzern gemäss den nachfolgenden Bestimmungen sowie Anhang 1.
+
+<sup>2</sup> Soweit in diesem Statut nichts anderes explizit geregelt ist, richten sich die Zeichnungsberechtigungen und Prozessvorgaben nach dem Unterschriftsreglement der Hochschule Luzern.
+
+<sup>2.</sup> Hochschulleitung
+
+### Art. 10 Aufgaben und Kompetenzen <a id="art-10"></a>
+
+<sup>1</sup> Die Hochschulleitung steht für die multidisziplinäre Kultur der Hochschule Luzern ein.
+
+<sup>2</sup> Die Hochschulleitung a. nimmt als operatives Führungsorgan der Hochschule Luzern die ihr zugewiesenen Aufgaben wahr und b. wirkt bei Entscheidungen des Fachhochschulrates sowie der Rektorin oder des Rektors mit entsprechend der Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern gemäss Anhang 1.
+
+### Art. 11 Organisation <a id="art-11"></a>
+
+<sup>1</sup> Die Mitglieder der Hochschulleitung sind a. die Rektorin oder der Rektor der Hochschule Luzern, b. die Direktorinnen und Direktoren der Departemente, c. die Verwaltungsdirektorin oder der Verwaltungsdirektor, d. die Leiterin oder der Leiter Marketing und Kommunikation.
+
+<sup>2</sup> Die Rektorin oder der Rektor leitet als Vorsitzende oder Vorsitzender die Sitzungen der Hochschulleitung.
+
+<sup>3</sup> Die Leiterin oder der Leiter Marketing und Kommunikation nimmt an den Sitzungen mit beratender Stimme teil. Die Rektorin oder der Rektor kann weitere Personen beratend beiziehen.
+
+<sup>4</sup> Die Hochschulleitung legt ihr Geschäftsreglement fest. Die Beschlüsse der Hochschulleitung werden protokolliert. Die Sitzungen der Hochschulleitung sind nicht öffentlich. 4
+
+3\. Rektorat
+
+### Art. 12 Aufgaben und Kompetenzen der Rektorin oder des Rektors <a id="art-12"></a>
+
+<sup>1</sup> Der Rektorin oder dem Rektor obliegt die Gesamtleitung der Hochschule Luzern sowie deren Vertretung gegen aussen. Die Rektorin oder der Rektor hat folgende Kernaufgaben und Kompetenzen sowie die damit verbundenen Weisungsrechte: a. die Hochschule Luzern im Rahmen des Rechts, der Mission und Vision, der Strategie sowie des Werterahmens der Hochschule Luzern wie auch der Entwicklungsplanung und des Leistungsauftrags sowie der verfügbaren finanziellen Mittel zu leiten, b. die Zusammenarbeit mit anderen Hochschulen und Institutionen und den Austausch von Wissen und Technologie mit der Wissenschaft, der Gesellschaft, der Wirtschaft und der Kultur zu fördern, c. die Hochschule Luzern in kantonalen, interkantonalen, nationalen und internationalen Gremien zu vertreten, d. die interdisziplinäre Zusammenarbeit unter den Departementen sowie die Koordination ihrer Tätigkeiten zu fördern, e. die Departemente, Finanzen und Services sowie die Stabs- und Supportdienste der Hochschule Luzern zu führen, f. die Geschäfte des Fachhochschulrates vorzubereiten und dessen Sekretariat zu führen, g. den Vorsitz der Hochschulleitung auszuüben, h. die Finanzen der Departemente zu beaufsichtigen und bei Verlust oder bei wesentlichen Veränderungen der Kapitalstruktur, insbesondere bei einem Minusbestand des Eigenkapitals, Massnahmen zu ergreifen, i. Findungskommissionen im Rahmen wichtiger Anstellungsverfahren zu bestimmen und in ihnen mitzuwirken.
+
+<sup>2</sup> Im Übrigen richten sich die Kompetenzen und Aufgaben der Rektorin oder des Rektors nach der Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern gemäss Anhang 1.
+
+<sup>3</sup> Die Rektorin oder der Rektor kann ihre oder seine Kompetenzen und Aufgaben delegieren.
+
+### Art. 13 Stabsdienste des Rektorates <a id="art-13"></a>
+
+<sup>1</sup> Die Stabsdienste des Rektorates unterstützen die Rektorin oder den Rektor bei allen Aufgaben, sofern diese nicht anderen Organen oder Personen übertragen sind. Die Rektorin oder der Rektor kann Aufgaben an die Stabsdienste delegieren und weitere Personen beratend beiziehen.
+
+<sup>2</sup> Die Stabsdienste erbringen zudem zwecks Einhaltung geltenden Rechts und von Vorgaben von Bund und Kantonen sowie zur Qualitätssicherung und Qualitätsentwicklung der Hochschule Luzern Dienstleistungen für Organe und Führungspersonen der Hochschule Luzern. 5
+
+### Art. 14 Qualitätsmanagement <a id="art-14"></a>
+
+<sup>1</sup> Die Hochschule Luzern sorgt für die Erfassung, Sicherung und Verbesserung der Qualität bei der Erfüllung ihres Leistungsauftrags, für die Qualitätssicherung bei der Weiterbildung der Mitarbeitenden sowie bei der Erfüllung der Leitungs- und Verwaltungsaufgaben und der Öffentlichkeitsarbeit.
+
+<sup>2</sup> Die Qualitätssicherung orientiert sich an bereichsspezifischen und international anerkannten Massstäben.
+
+### Art. 15 Marketing und Kommunikation <a id="art-15"></a>
+
+<sup>1</sup> Der Supportdienst Marketing und Kommunikation steht unter der Leitung der Rektorin oder des Rektors der Hochschule Luzern. Die Organisation von Marketing und Kommunikation ist von der Rektorin oder vom Rektor zu genehmigen.
+
+<sup>2</sup> Die Dienstleistungen von Marketing und Kommunikation stehen allen Organisationseinheiten zwecks Sicherung strategiekonformer Positionierung und Profilierung der Hochschule Luzern durch professionelle Kommunikation und Medienarbeit sowie durch kontinuierliche Markenführung zur Verfügung.
+
+<sup>3</sup> Die Entscheidungskompetenzen von Marketing und Kommunikation richten sich nach der Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern gemäss Anhang 1.
+
+### Art. 16 <a id="art-16"></a>
+
+Leitung Marketing und Kommunikation Die Leiterin oder der Leiter Marketing und Kommunikation trägt die Verantwortung für das Erscheinungsbild und die Kommunikation der Hochschule Luzern. Sie oder er übt im Auftrag der Rektorin oder des Rektors folgende Aufgaben aus: a. Leitung und Organisation von Marketing und Kommunikation, b. Vertretung von Marketing und Kommunikation intern sowie gegenüber Dritten, c. Erfüllung der ihr oder ihm von der Rektorin oder vom Rektor oder in der Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern gemäss Anhang 1 übertragenen Aufgaben.
+
+<sup>4.</sup> Departemente
+
+### Art. 17 <a id="art-17"></a>
+
+Departemente der Hochschule Luzern Im Zentrum der Leistungserbringung der Hochschule Luzern stehen ihre fachorientierten Departemente, nämlich a. Hochschule Luzern - Technik und Architektur, b. Hochschule Luzern - Wirtschaft, c. Hochschule Luzern - Soziale Arbeit, 6
+
+d. Hochschule Luzern - Design und Kunst, e. Hochschule Luzern - Musik.
+
+### Art. 18 Organisation <a id="art-18"></a>
+
+<sup>1</sup> Die Organisation der Departemente liegt in der Verantwortung der Direktorinnen und Direktoren. Die Direktorinnen und Direktoren können ihre Departemente in Institute oder Abteilungen unterteilen sowie Kompetenzzentren bilden.
+
+<sup>2</sup> Die Organisation der Departemente ist von der Rektorin oder vom Rektor zu genehmigen.
+
+### Art. 19 Direktorinnen und Direktoren <a id="art-19"></a>
+
+<sup>1</sup> Die Direktorinnen und Direktoren sind für die operative Leitung der Departemente im Rahmen der Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern gemäss Anhang 1 zuständig. Zur Erfüllung ihrer Aufgaben werden sie von Departementsleitungen unterstützt. Insbesondere haben sie a. ihr Departement im Rahmen des Rechts, der Mission und Vision, der Hochschul- und der Departementsstrategie sowie des Werterahmens wie auch der Entwicklungsplanung und des Leistungsauftrags und der verfügbaren finanziellen Mittel zu organisieren und zu leiten, b. die Entwicklung ihres Departementes zu planen und zu fördern, c. ihr Departement nach innen und aussen zu vertreten, namentlich die Zusammenarbeit mit anderen Departementen sowie mit Dritten zu pflegen und zu fördern, d. die Anstellungsverfahren für ihre Mitarbeitenden, insbesondere für Mitarbeitende mit Leitungsfunktionen und Dozierende, zu führen, e. die Weiterbildung ihrer Mitarbeitenden sicherzustellen, f. das Qualitätsmanagement zu führen, g. die Studienreglemente zu erlassen, h. alle Aufgaben auf Stufe Departement wahrzunehmen, die keinem anderen Organ übertragen sind.
+
+<sup>2</sup> Die Direktorinnen und Direktoren erstatten der Rektorin oder dem Rektor regelmässig Bericht.
+
+<sup>3</sup> Die Beschlüsse der Direktorinnen und Direktoren sind genehmigungspflichtig, soweit die Bestimmungen dieses Statuts eine Genehmigung vorsehen. 7
+
+5\. Finanzen und Services
+
+### Art. 20 <a id="art-20"></a>
+
+Aufgaben Finanzen und Services erbringt Dienstleistungen für die gesamte Hochschule Luzern und stellt die administrativen und technischen Betriebsabläufe durch fachkompetente Abteilungen sicher.
+
+### Art. 21 Leitung <a id="art-21"></a>
+
+<sup>1</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist für die operative Leitung von Finanzen und Services im Rahmen der Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern gemäss Anhang 1 zuständig. Insbesondere hat sie oder er a. Finanzen und Services im Rahmen des Rechts, der Mission und Vision, der Hochschulstrategie sowie des Werterahmens und der verfügbaren finanziellen Mittel zu organisieren und zu leiten, b. die Entwicklung von Finanzen und Services zu planen und zu fördern, c. Finanzen und Services nach innen und aussen zu vertreten, namentlich die Zusammenarbeit mit den Departementen sowie mit Dritten zu pflegen und zu fördern, d. die Anstellungsverfahren für Mitarbeitende mit Leitungsfunktionen zu führen, e. die Weiterbildung Mitarbeitender sicherzustellen, f. das Qualitätsmanagement zu überwachen, g. alle Aufgaben für Finanzen und Services wahrzunehmen, die keinem anderen Organ und keiner anderen Führungsperson übertragen sind.
+
+<sup>2</sup> Die Veraltungsdirektorin oder der Verwaltungsdirektor erstattet der Rektorin oder dem Rektor regelmässig Bericht. Die Beschlüsse der Verwaltungsdirektorin oder des Verwaltungsdirektors sind genehmigungspflichtig, soweit die Bestimmungen dieses Statuts eine Genehmigung vorsehen.
+
+<sup>3</sup> Die Organisation von Finanzen und Services ist von der Rektorin oder vom Rektor zu genehmigen.
+
+<sup>6.</sup> Ressorts
+
+### Art. 22 <a id="art-22"></a>
+
+Ressorts der Hochschule Luzern Die Hochschule Luzern verfügt über folgende Ressorts: a. Ausbildung, b. Forschung und Entwicklung, c. Weiterbildung. 8
+
+### Art. 23 Organisation und Aufgaben <a id="art-23"></a>
+
+<sup>1</sup> Die Ressorts werden von einem Mitglied der Hochschulleitung geleitet, welches gleichzeitig die Leitung eines Departementes innehat. Im Übrigen organisieren sich die Ressorts selbst.
+
+<sup>2</sup> Die Ressortleitenden sind insbesondere verantwortlich für a. die Entwicklung und Umsetzung der Ressortstrategie und der Ressortziele, b. die Koordination der Ressortaktivitäten und den Erfahrungsaustausch unter den Departementen, c. die Sicherstellung ressortrelevanter Informationen in der Ressortkonferenz, d. die Vertretung des Ressorts in der Hochschulleitung sowie gegenüber der Rektorin oder dem Rektor, e. die ressortspezifische Interessensvertretung nach aussen, f. die ressortspezifische Tätigkeit ausserhalb der Hochschule Luzern.
+
+<sup>3</sup> Die Ressortleitenden lassen die Organisation und die Mandate der Ressorts von der Hochschulleitung genehmigen und erstatten dieser mindestens einmal jährlich Bericht. Im Übrigen gilt die Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern gemäss Anhang 1.
+
+<sup>7.</sup> Bereiche
+
+### Art. 24 <a id="art-24"></a>
+
+<sup>1</sup> Für die Koordination von Aufgaben der Gesamthochschule kann die Hochschulleitung Bereiche festlegen sowie deren Leistungsaufträge und Leitungspersonen bestimmen. Im Übrigen organisieren sich die Bereiche selbst.
+
+<sup>2</sup> Die Bereichsleitenden sind insbesondere verantwortlich für a. die Entwicklung und Umsetzung der Bereichsstrategie und der Bereichsziele, b. die Koordination der Bereichsaktivitäten und den Erfahrungsaustausch unter den Departementen, c. die Sicherstellung bereichsrelevanter Informationen, d. die Vertretung des Bereichs in der Hochschulleitung sowie gegenüber der Rektorin oder dem Rektor, e. die bereichsspezifische Interessensvertretung und Tätigkeit ausserhalb der Hochschule Luzern.
+
+<sup>3</sup> Die Bereichsleitenden lassen die Organisationen und Mandate der Bereiche von der Hochschulleitung genehmigen und erstatten dieser mindestens einmal jährlich Bericht. Im Übrigen gilt die Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern gemäss Anhang 1. 9
+
+8\. Beiräte
+
+### Art. 25 Wahl und Zusammensetzungen <a id="art-25"></a>
+
+<sup>1</sup> Die Departemente bestimmen einen Beirat, dessen Mitglieder von der Departementsleitung jeweils für eine Amtszeit von vier Jahren gewählt werden.
+
+<sup>2</sup> Als Beiräte werden Persönlichkeiten aus Politik, Gesellschaft, Wirtschaft, Wissenschaft oder Kultur mit Berufserfahrung in den Fachgebieten des jeweiligen Departementes gewählt.
+
+<sup>3</sup> Die Departemente können die Funktion des Beirats an rechtlich selbständige Organisationen übertragen.
+
+### Art. 26 Aufgaben <a id="art-26"></a>
+
+<sup>1</sup> Die Beiräte begleiten und unterstützen die Departemente fachkompetent bei der Wahrnehmung ihrer Aufgaben, namentlich in Bezug auf das Leistungsangebot und dessen bedarfsgerechte Weiterentwicklung.
+
+<sup>2</sup> Im Einzelnen kommen den Beiräten folgende Aufgaben zu: Sie a. beraten die Departemente bei der operativen Planung und Umsetzung des Leistungsangebots, b. evaluieren gemeinsam mit den Departementen die Umsetzungsergebnisse und unterbreiten ihnen Vorschläge für Massnahmen, c. pflegen in ihren Fachgebieten Kontakte zu Wissenschaft, Wirtschaft, Kultur und Gesellschaft, d. lassen sich von den Departementen regelmässig über das Angebot, die Organisation und den Betrieb informieren, e. können zur Bearbeitung bestimmter Themen im Rahmen der zur Verfügung stehenden finanziellen Mittel Arbeitsgruppen einsetzen.
+
+### Art. 27 <a id="art-27"></a>
+
+Entschädigung Die Mitglieder der Beiräte werden von den Departementen entschädigt. Die Höhe der Entschädigung wird von der Hochschulleitung bestimmt. 10
+
+## III. Angehörige der Hochschule Luzern
+
+1\. Allgemeines
+
+### Art. 28 Recht auf Information und Mitwirkung <a id="art-28"></a>
+
+<sup>1</sup> Die Angehörigen der Hochschule Luzern sind in ihren Aufgabenbereichen über die Belange der Hochschule Luzern sach- und zeitgerecht zu informieren.
+
+<sup>2</sup> Beim Erlass und beim Vollzug von Regelungen ist dem Recht auf Information und Mitwirkung Rechnung zu tragen.
+
+<sup>2.</sup> Mitarbeitende
+
+### Art. 29 <a id="art-29"></a>
+
+Rechte und Pflichten Der Fachhochschulrat regelt im Statut die Information und die Mitwirkung der Mitarbeitenden der Hochschule Luzern. Die Regelung der übrigen Rechte und Pflichten der Mitarbeitenden sind Gegenstand des Personalrechts der Hochschule Luzern, soweit das einschlägige Recht des Sitzkantons keine Anwendung findet.
+
+### Art. 30 Mitwirkung <a id="art-30"></a>
+
+<sup>1</sup> Die Hochschule Luzern fördert die Mitwirkung ihrer Mitarbeitenden.
+
+<sup>2</sup> Die Mitarbeitenden wirken primär stufengerecht in den vertikalen und horizontalen Arbeitsprozessen der Hochschule Luzern mit. Sie werden dabei in fachliche und organisatorische Aufgaben, namentlich im Rahmen des individuellen Leistungsauftrags, sowie in den Gremien der Kompetenzzentren, der Institute und der Ressorts und bei Konferenzen und Klausuren miteinbezogen.
+
+<sup>3</sup> Die Mitarbeitenden können zudem in den Mitwirkungsorganen der Hochschule Luzern institutionell mitwirken.
+
+### Art. 31 Mitwirkungsorgane <a id="art-31"></a>
+
+<sup>1</sup> Die Mitwirkungsorgane der Hochschule Luzern sind der Mitwirkungsrat auf Stufe Gesamthochschule und die Mitwirkungskommissionen der Departemente sowie von Rektorat und Services.
+
+<sup>2</sup> Die Rechte und Pflichten sowie die Formen der Mitwirkung dieser Mitwirkungsorgane sind im Anhang 2 dieses Statuts geregelt. 11
+
+### Art. 32 Mitwirkungsrat <a id="art-32"></a>
+
+<sup>1</sup> Der Mitwirkungsrat vertritt die Anliegen und Interessen aller Mitarbeitenden der Hochschule Luzern in der Gesamthochschule.
+
+<sup>2</sup> Der Mitwirkungsrat setzt sich aus den Delegierten der Mitwirkungskommissionen der Departemente sowie von Rektorat und Services zusammen. Der Mitwirkungsrat organisiert sich unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern so- wie aller Mitarbeitendenkategorien selber. Das Organisationsreglement ist von der Rektorin oder vom Rektor zu genehmigen.
+
+### Art. 33 Mitwirkungskommissionen <a id="art-33"></a>
+
+<sup>1</sup> Die Mitwirkungskommissionen vertreten die Anliegen und Interessen der Mitarbeitenden eines Departementes sowie von Rektorat und Services.
+
+<sup>2</sup> Pro Departement sowie für Rektorat und Services wird je eine Mitwirkungskommission eingesetzt, die sich aus mindestens fünf Vertreterinnen und Vertretern aller Mitarbeitendenkategorien zusammensetzt. Im Übrigen organisieren sich die Mitwirkungskommissionen nach gleichen Grundsätzen selber. Die Organisationsreglemente sind von der Direktorin oder vom Direktor zu genehmigen.
+
+### Art. 34 <a id="art-34"></a>
+
+Entschädigung der Mitglieder der Mitwirkungsorgane Die Tätigkeit Mitarbeitender in den Mitwirkungsorganen kann wie folgt an die jährliche Arbeitszeit angerechnet werden: a. das Präsidium des Mitwirkungsrates mit pauschal 50 Stunden, b. das Präsidium einer Mitwirkungskommission mit pauschal 50 Stunden, c. bei allen übrigen Mitgliedern des Mitwirkungsrates oder einer Mitwirkungskommission mit pauschal 30 Stunden.
+
+### Art. 35 Sozialpartner <a id="art-35"></a>
+
+<sup>1</sup> Die Hochschule Luzern pflegt die Sozialpartnerschaft mit dem Dozierendenverband und den Personalverbänden und hört sie zu hochschulspezifischen personalrechtlichen Fragen sowohl auf Stufe Departement wie auf Stufe Gesamthochschule im Rahmen von Vernehmlassungen und Aussprachen mit der Rektorin oder dem Rektor sowie der Präsidentin oder dem Präsidenten des Fachhochschulrates an.
+
+<sup>2</sup> Die Sozialpartner können ihre Vertretungen in die Mitwirkungsorgane der Hochschule Luzern wählen lassen. Ein Anspruch auf Vertretung besteht nicht. 12
+
+3\. Studierende
+
+### Art. 36 <a id="art-36"></a>
+
+Rechte und Pflichten Der Fachhochschulrat regelt im Statut die Information und die Mitwirkung der Studierenden der Hochschule Luzern. Auf die Regelung der übrigen Rechte und Pflichten der Studierenden findet Artikel 6 Anwendung.
+
+### Art. 37 Grundsätze <a id="art-37"></a>
+
+<sup>1</sup> Die Hochschule Luzern fördert die Mitwirkung ihrer Studierenden.
+
+<sup>2</sup> Die Studierenden wirken primär in den ordentlichen vertikalen und horizontalen studienbezogenen Arbeitsprozessen der Hochschule Luzern mit.
+
+<sup>3</sup> Die Studierenden können zudem in den Mitwirkungsorganen der Hochschule Luzern institutionell mitwirken.
+
+### Art. 38 Mitwirkungsorgane <a id="art-38"></a>
+
+<sup>1</sup> Die Mitwirkungsorgane der Hochschule Luzern sind der Studierendenrat auf Stufe Gesamthochschule und die Studierendenvertretungen der Departemente.
+
+<sup>2</sup> Rechte und Pflichten sowie die Formen der Mitwirkung dieser Mitwirkungsorgane sind im Anhang 3 dieses Statuts geregelt.
+
+### Art. 39 Studierendenrat <a id="art-39"></a>
+
+<sup>1</sup> Der Studierendenrat vertritt die Anliegen und Interessen aller Studierenden der Hochschule Luzern im Rahmen der Gesamthochschule.
+
+<sup>2</sup> Der Studierendenrat setzt sich aus fünf Mitgliedern zusammen, nämlich den Delegierten der Studierendenvertretungen der Departemente. Der Studierendenrat organisiert sich unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern sowie des Diversity-Grundsatzes selber.
+
+### Art. 40 Studierendenvertretungen <a id="art-40"></a>
+
+<sup>1</sup> Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Wirtschaft, Technik und Architektur, Design und Kunst, Soziale Arbeit und Musik ein.
+
+<sup>2</sup> Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens fünf Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber. 13
+
+### Art. 41 <a id="art-41"></a>
+
+Anerkennung durch die Hochschule Luzern Der Studierendenrat und die Studierendenvertretungen werden durch die Hochschule Luzern mit der Genehmigung ihrer normativen Grundlagen, namentlich ihrer Statuten und Organisationsreglemente, von der Rektorin oder vom Rektor anerkannt.
+
+### Art. 42 Entschädigung <a id="art-42"></a>
+
+<sup>1</sup> Die Tätigkeit von Studierenden in den Mitwirkungsorganen wird monetär oder mit Credits entschädigt.
+
+<sup>2</sup> Der Rektor bestimmt die Art und den Umfang der Entschädigung für das Präsidium und die Mitglieder des Studierendenrates.
+
+<sup>3</sup> Die Departemente bestimmen die Art und den Umfang der Entschädigung für das Präsidium und die Mitglieder der Studierendenvertretungen.
+
+## IV. Schlussbestimmungen
+
+### A
+
+### A
+
+### A
+
+### M A
+
+### M A
+
+### M Durch die Hochschulleitung werden die strukturellen Rahmenbedingungen festgelegt, innerhalb deren sich die Abteilungen/Einheiten der HSLU selbständig organisieren können. K E
+
+### Die Anstellungen der Rektorin/des Rektors, der Direktoren sowie der Dozierenden sind in der Personalverordnung geregelt. Die Mitwirkung wird im Rahmen der Beratungen der Findungskommission gewährleistet. Durch den Fachhochschulrat werden die strukturellen Rahmenbedingungen festgelegt (Statut), innerhalb deren sich die Departemente/Abteilungen/Einheiten der HSLU selbständig organisieren können. Delegation eines Mitglieds in die Findungskommission, vorausgesetzt, dass ein HSL-Mitglied und ein Mitglied des Mitwirkungsrates der Mitarbeitenden delegiert wird. Delegation eines Mitglieds in die Findungskommission, vorausgesetzt, dass auch ein Mitglied der Mitwirkungskommission der Mitarbeitenden delegiert wird.
+
+#### Art. 43 <a id="art-43"></a>
+
+Das Statut der Hochschule Luzern tritt am 1. September 2013 in Kraft. Es ist zu veröffentlichen.
+
+Luzern, 7. Juni 2013
+
+Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Die Leiterin des Rechtsdienstes: Marija Bucher-Djordjevic 14 15
+
+Anhang 1 Leiter/in M&K
+
+Verwaltungsdirektor/in A
+
+Direktor/in A
+
+Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern 16
+
+Leiter/in M&K
+
+| E* | E* | E |
+|---|---|---|
+
+Verwaltungsdirektor/in
+
+| E* | E* | E |
+|---|---|---|
+
+Direktor/in
+
+| E* | E* | E | A A E* E* E* | E |
+|---|---|---|---|---|
+
+R-/GSA- <sup>Leiter/in</sup>
+
+| E* A | E* | A | M M M K M M M |
+|---|---|---|---|
+
+HSL
+
+| M M M | M | M | M G M M M E | M | E | M | M K M | M |
+|---|---|---|---|---|---|---|---|---|
+
+Rektor/in E*
+
+| A A A G E | A G G | G E E | E | A | G | G A | A | A A A | A |
+|---|---|---|---|---|---|---|---|---|---|
+
+FHR
+
+| A  E* | E* | E* | | | |
+|---|---|---|---|---|---|
+| A | E | G | E | A A | E |
+
+KR
+
+| E G E | G | E E G | K |
+|---|---|---|---|
+
+Organisation Ressorts / gesamthochschulische Aufgaben (Bereiche) Prozesse Ressorts / gesamthochschulische Aufgaben (Bereiche) 2.4 Entwicklungs- und Finanzplan / Leistungsauftrag Jahresziele Ressorts, gesamthochschulische Aufgaben Erteilung und Erfüllung mehrjähriger Leistungsauftrag <sup>Berichterstattung zum mehrjährigen Leistungsauftrag</sup> Prozesse innerhalb Organisationseinheiten <sup>Festlegung interdisziplinäre Schwerpunkte</sup> Neuer Bachelor- oder Masterstudiengang Jahresziele Departemente, F&S, M&K Jährlicher Tätigkeitsbericht der HSLU Prozesse HSLU (OE-übergreifend) <sup>Genehmigung der Jahresrechnung</sup> Rollende 4-jährige Finanzplanung Entwicklungs- und Finanzplan Organisation Supportdienste Organisation Departemente Zusprache Förderbeiträge Organisation Stabsdienste <sup>Forschungsschwerpunkte</sup> <sup>Richtlinien Förderbeiträge</sup> 4. Leistungserbringung Neues MAS-Programm <sup>Neues DAS-Programm</sup> <sup>Neues CAS-Programm</sup> 5. Berichterstattung Organisation  HSLU <sup>6.1 Finanzplanung</sup> Organisation F&S
+
+- 3. Organisation
+
+Zielvorgaben <sup>6. Finanzen</sup> Aufgabe 17
+
+Leiter/in M&K E <sup>E</sup>
+
+Verwaltungsdirektor/in
+
+| M M M | M | E | M | M | | | | |
+|---|---|---|---|---|---|---|---|---|
+| A | A A A A | A | E | A | E | A A | E | A E |
+
+Direktor/in
+
+| M | E* E* | E* | M M | | | |
+|---|---|---|---|---|---|---|
+| A | A | E E | A | K | E K | K |
+
+Leiter/in R-/GSA-
+
+| HSL | M1 M1 | M1 | | | |
+|---|---|---|---|---|---|
+| M M M M M | M |
+| K | E | K K | E | E | E |
+
+Rektor/in
+
+| E A | E A A E A A | G G E | M | A G E E E A | K | A A | K | K |
+|---|---|---|---|---|---|---|---|---|
+
+FHR
+
+| A A | A A | E | M A E E | K E | A A |
+|---|---|---|---|---|---|
+| KR | G |
+| E | E E | E E | E E |
+
+Raumbeschaffung/Miete inkl. Umbau (> CHF 200'000 Jahresmiete)
+
+| Grobbudget Departemente, F&S, Support- und Stabsdienste | Operative HR-Konzepte und Service-Level-Agreement (SLA) | IT-Konzept inkl. Service-Level-Agreements und Datenschutz |
+|---|---|---|
+
+Bildung und Auflösung Rückstellungen Departemente Auflösung freie Reserven  > CHF 250'000 pro Jahr) <sup>Auflösung freie Reserven  < CHF 250'000 pro Jahr)</sup> Bildung und Auflösung Rückstellungen Rektorat Langfristige strategische Infrastrukturplanung 6.3 Budget und Rechnung Departemente <sup>Hausdienst Service-Level-Agreement (SLA)</sup> Mitglieder Hochschulleitung mit Stimmrecht Mitglieder und Präsident/in des FHR Abteilungs-, Instituts-, Stabsleiter/in 6.2 Budget und Rechnung HSLU <sup>Budgetierungsmethodik/-vorgaben</sup> Jahresabschluss Departemente Rechnungslegungsgrundsätze Vizedirektor/in Departemente Ausserordentliche Beiträge <sup>Reglement Professorentitel</sup> HR-Richtlinien (operativ)
+
+| Jahresabschluss HSLU | 8. Übrige Ressourcen | Infrastruktur-Richtlinien |
+|---|---|---|
+
+8.2 I+K-Technologien Budget Departemente 8.1 Infrastruktur <sup>Raumverwaltung</sup> Revisionsstelle
+
+| Budget HSLU | Mitarbeitende Leiter/in M&K | IT-Richtlinien |
+|---|---|---|
+
+- 7. Personal
+
+Aufgabe <sup>Rektor/in</sup> 18
+
+Abschluss bringt. Muss dieser Entscheid aber noch von einem anderen Organ genehmigt werden, dann ist der rechtsverbindliche Akt die Genehmigung und nicht der Entscheid. Mit anderen Worten bedarf es für die Rechtsverbindlichkeit eines Leiter/in M&K A <sup>A</sup> <sup>A</sup> <sup>A</sup> <sup>E</sup> <sup>A</sup> <sup>E</sup> <sup>M</sup> <sup>A</sup> <sup>Ein Entscheid ist im Normalfall der Akt, mit dem das Organ oder die Behörde, die dafür zuständig ist bzw. die entsprechende Kompetenz hat, eine ganz bestimmte Angelegenheit mit</sup><sup>rechtsverbindlicher Wirkung</sup><sup>“entscheidet” bzw. zum</sup> Entscheidet der Rektor/die Rektorin gegen die Mehrheit der Hochschulleitung, so begründet er/sie den Entscheid schriftlich und informiert den Fachhochschulrat. Dieser Grundsatz gilt analog auch auf Stufe Departementsleitung. Verwaltungsdirektor/in
+
+| A E | A | E |
+|---|---|---|
+
+Direktor/in
+
+| K | K K | K | E |
+|---|---|---|---|
+
+R-/GSA- <sup>Leiter/in</sup>
+
+HSL
+
+| M | M | M | M E E M | M | K | M | M |
+|---|---|---|---|---|---|---|---|
+
+Rektor/in
+
+| E K | A | A E K | A | E K E K | E | E | A |
+|---|---|---|---|---|---|---|---|
+
+FHR
+
+| E | E | E | K | E |
+|---|---|---|---|---|
+
+KR
+
+“normalen” Entscheides manchmal zusätzlich der Entscheids-Genehmigung. Die Abgrenzung Entscheid - Genehmigung bedeutet Folgendes: Jahresplan Marketing und Kommunikation (Basis und Profilierung)
+
+- 9. Controlling, Qualitätsmanagement und Risk Management Operative Reglemente, Ordnungen und Weisungen HSLU
+
+Operative Marketing- und Kommunikations-Konzepte Neukonzept Corporate Design und Wording Operatives Controllingkonzept HSLU <sup>10. Marketing und Kommunikation</sup> Qualitätsmanagementsystem HSLU <sup>Operatives Konzept Marktforschung</sup> 11. Operative Reglemente HSLU Konzepte Riskmanagement / IKS Risk-Management-Richtlinien 12. Kompetenzenregelung 9.2 Qualitätsmanagement Operatives Konzept CRM
+
+| 9.3 Risk-Management | Detaillierter Jahresplan | Kompetenzenregelung |
+|---|---|---|
+| Controlling-Richtlinien | Führungsgrundsatz: |
+
+Krisenkommunikation Produkt-Marketing 9.1 Controlling IKS-Richtlinien Richtlinien Aufgabe 19
+
+Anhang 2 ter/innen Mitarbei-
+
+| K | K | K | K |
+|---|---|---|---|
+| I | I | I I |
+
+kommis<sup>-</sup> Mitwir- <sup>kungs-</sup> sion <sup>A/K</sup> M
+
+| K  K | K | K | K | K | K |
+|---|---|---|---|---|---|
+| I | I | I | I |
+
+Ressortleitung Departemente / Rektorat und Services A <sup>K</sup>
+
+bzw. Bereichs- und Abteilungsleitung Departements-, e*
+
+| K  K | A | A | K |
+|---|---|---|---|
+
+Rechte und Pflichten sowie Formen der Mitwirkung der Mitarbeitenden 20
+
+Um die inflationäre und damit unübersichtliche Verwendung dieses Kürzels im Diagramm zu verhindern, wird die Pflicht zur Information namentlich im Hinblick auf die Mitwirkungsgremien sowie die Mitarbeitenden Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts <sup>Entscheidungsrecht bei Sachgeschäften</sup> <sup>mit Genehmigungsvorbehalt durch die übergeordnete Instanz</sup> Recht eines Gremiums auf Stellung eines Antrags zuhanden des jeweils übergeordneten Entschei- <sup>Entscheidungsrecht</sup> <sup>bei Sachgeschäften gemäss den Entscheidungsregeln im jeweiligen Entschei-</sup> Pflicht zur mündlichen oder schriftlichen Konsultation eines Gremiums oder Personenkreises Pflicht zur rechtzeitigen Information eines Gremiums oder Personenkreises
+
+<sup>2</sup>
+
+Recht auf Genehmigung eines Entscheides einer unterstellten Instanz allgemein aufgeführt. Es versteht sich von selbst, dass die Linien- und Querschnittsgremien bei allen relevanten Geschäften informiert werden. Beschreibung der Mitwirkungsform dungsgremiums dungsgremium
+
+Abk.
+
+| M | e* | G |
+|---|---|---|
+| A | K | E |
+
+I
+
+genehmigungspflichtiger Mitwirkungsform Genehmigung Konsultation Information
+
+| Legende: | Entscheid | Entscheid |
+|---|---|---|
+
+Mitarbeit Antrag 21
+
+Anhang 3 Studierende K M
+
+<sup>3</sup> <sup>9</sup>
+
+| I | I I I I I | I I I | I | I | I |
+|---|---|---|---|---|---|
+
+Studierendenvertretung A/K <sup>M</sup> M
+
+| M | 2 | 8 | | |
+|---|---|---|---|---|
+| K | K | K | K | K |
+
+I  <sup>I</sup>
+
+Bereichs- und Abteilungs- Departements-, bzw. leitung
+
+| Departemente | M | M |
+|---|---|---|
+| K  A A | K |
+
+Rechte und Pflichten sowie Formen der Mitwirkung der Studierenden 22
+
+Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts Recht eines Gremiums auf Stellung eines Antrags zuhanden des jeweils übergeordneten Entschei- Pflicht zur mündlichen oder schriftlichen Konsultation eines Gremiums oder Personenkreises Pflicht zur rechtzeitigen Information eines Gremiums oder Personenkreises Entscheid unter Genehmigungsvorbehalt des übergeordneten Organs <sup>Recht auf Genehmigung eines Entscheides einer unterstellten Instanz</sup> Entscheidungskompetenz/Erlasskompetenz Beschreibung der Mitwirkungsform dungsgremiums
+
+Abk. e* M <sup>G</sup>
+
+| A | K | E |
+|---|---|---|
+
+I
+
+genehmigungspflichtiger Mitwirkungsform Genehmigung Konsultation Information
+
+| Legende: | Entscheid | Entscheid |
+|---|---|---|
+
+Mitarbeit Antrag
