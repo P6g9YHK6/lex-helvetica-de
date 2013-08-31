@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [417.030](417.030%20Verordnung%20%C3%BCber%20die%20Besoldung%20des%20Personals%20der%20Lehranstalten%20des%20Kantons%20Wallis%20f%C3%BCr%20eine%20h%C3%B6here%E2%80%A6.md) | Verordnung über die Besoldung des Personals der Lehranstalten des Kantons Wallis für eine höhere Berufsausbildung |  | 2005-01-01 | 2011-09-01 |
 | [417.10](417.10%20Gesetz%20%C3%BCber%20den%20Beitrag%20der%20Standortgemeinden%20an%20die%20Bildungs-%20und%20Forschungsinstitutionen%E2%80%A6%20%28GBSG%29.md) | Gesetz über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe | GBSG | 2000-04-01 | 2012-01-01 |
 | [417.101](417.101%20Studienreglement%20f%C3%BCr%20die%20Studieng%C3%A4nge%20der%20Fachhochschule%20Wallis.md) | Studienreglement für die Studiengänge der Fachhochschule Wallis |  | 2005-10-15 | 2012-09-17 |
-| [417.104](417.104%20Beschluss%20%C3%BCber%20die%20Schulgelder%2C%20welche%20von%20Studenten%20der%20h%C3%B6heren%20Berufsfachschulen%20erhoben%20werden.md) | Beschluss über die Schulgelder, welche von Studenten der höheren Berufsfachschulen erhoben werden |  | 2003-09-01 | 2010-10-01 |
 | [417.22](417.22%20Gesetz%20%C3%BCber%20die%20Schaffung%20eines%20sozialp%C3%A4dagogischen%20Ausbildungszentrums.md) | Gesetz über die Schaffung eines sozialpädagogischen Ausbildungszentrums |  | 1989-02-01 | 2012-09-01 |
 | [417.4](417.4%20Weiterbildungsgesetz%20%28WBG%29.md) | Weiterbildungsgesetz | WBG | 2001-07-01 | 2001-07-01 |
 | [417.400](417.400%20Beschluss%20%C3%BCber%20die%20Modalit%C3%A4ten%20der%20Finanzierung%20f%C3%BCr%20den%20Erhalt%20eines%20Titels%20der%20beruflichen%E2%80%A6.md) | Beschluss über die Modalitäten der Finanzierung für den Erhalt eines Titels der beruflichen Grundbildung für Erwachsene |  | 2011-01-01 | 2011-01-01 |
