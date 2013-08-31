@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.11](721.11%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2003-06-07 | 2013-01-01 ([ZG 31/132](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/7/pdf_file)) |
+| [721.11](721.11%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2003-06-07 | 2013-09-01 ([ZG 2013/037](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2231/pdf_file)) |
 | [721.111](721.111%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20%28V%20PBG%29.md) | Verordnung zum Planungs- und Baugesetz | V PBG | 2004-08-28 | 2012-07-01 ([ZG 31/138](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/689/pdf_file)) |
 | [721.252](721.252%20Kantonsratsbeschluss%20betreffend%20Rahmenkredit%20und%20Verfahren%20f%C3%BCr%20die%20Planung%20von%20kantonalen%20Hochbauten.md) | Kantonsratsbeschluss betreffend Rahmenkredit und Verfahren für die Planung von kantonalen Hochbauten |  | 1992-09-24 | 2007-01-01 |
 | [721.51](721.51%20Submissionsgesetz%20%28SubG%29.md) | Submissionsgesetz | SubG | 2005-10-01 | 2005-10-01 ([ZG 28/128](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/133/pdf_file)) |
