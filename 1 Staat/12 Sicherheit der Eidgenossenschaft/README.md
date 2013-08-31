@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [120.423](120.423%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-VBS%29.md) | Verordnung des VBS vom 12. März 2012 über die Personensicherheitsprüfungen (PSPV-VBS) | PSPV-VBS | 2012-04-01 | 2012-04-01 ([AS 2012 1161](https://fedlex.data.admin.ch/eli/oc/2012/172)) |
 | [120.424](120.424%20Verordnung%20des%20EDA%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-EDA%29.md) | Verordnung des EDA vom 14. August 2012 über die Personensicherheitsprüfungen (PSPV-EDA) | PSPV-EDA | 2012-09-01 | 2012-09-01 ([AS 2012 4241](https://fedlex.data.admin.ch/eli/oc/2012/505)) |
 | [120.425](120.425%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-UVEK%29.md) | Verordnung des UVEK vom 15. Februar 2013 über die Personensicherheitsprüfungen (PSPV-UVEK) | PSPV-UVEK | 2013-04-01 | 2013-04-01 ([AS 2013 765](https://fedlex.data.admin.ch/eli/oc/2013/153)) |
+| [120.426](120.426%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-EJPD%29.md) | Verordnung des EJPD vom 26. Juni 2013 über die Personensicherheitsprüfungen (PSPV-EJPD) | PSPV-EJPD | 2013-09-01 | 2013-09-01 ([AS 2013 2633](https://fedlex.data.admin.ch/eli/oc/2013/531)) |
 | [120.52](120.52%20Verordnung%20%C3%BCber%20verwaltungspolizeiliche%20Massnahmen%20des%20Bundesamtes%20f%C3%BCr%20Polizei%E2%80%A6%20%28VVMH%29.md) | Verordnung vom 4. Dezember 2009 über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH) | VVMH | 2010-01-01 | 2013-02-01 ([AS 2013 1](https://fedlex.data.admin.ch/eli/oc/2013/1)) |
 | [120.6](120.6%20Verordnung%20%C3%BCber%20die%20finanziellen%20Leistungen%20an%20die%20Kantone%20zur%20Wahrung%E2%80%A6%20%28BWIS-Abgeltungsverordnung%29.md) | Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung) |  | 2000-01-01 | 2010-01-01 ([AS 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [120.72](120.72%20Verordnung%20%C3%BCber%20das%20Sicherheitswesen%20in%20Bundesverantwortung%20%28VSB%29.md) | Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB) | VSB | 2001-08-01 | 2008-10-01 ([AS 2008 4295](https://fedlex.data.admin.ch/eli/oc/2008/606)) |
