@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,3 @@
 | [50.2115](50.2115%20Reglement%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Schifffahrt%20und%20des%20Surfersports.md) | Reglement über die Beschränkung der Schifffahrt und des Surfersports |  | 2003-11-01 | 2003-11-01 |
 | [50.2211](50.2211%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Schifffahrt%20auf%20dem%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee |  | 1998-07-01 | 1998-07-01 |
 | [50.2331](50.2331%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Bereich%20der%20Schiffahrt.md) | Reglement über die Gebühren im Bereich der Schiffahrt |  | 1997-01-01 | 1997-01-01 |
-| [50.2513](50.2513%20F%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Schiffsregisters.md) | Führung des eidgenössischen Schiffsregisters |  | 1939-04-06 | 1939-04-06 |
