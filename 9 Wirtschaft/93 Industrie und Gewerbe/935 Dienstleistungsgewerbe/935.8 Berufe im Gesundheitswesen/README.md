@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [935.81](935.81%20Bundesgesetz%20%C3%BCber%20die%20Psychologieberufe%20%28Psychologieberufegesetz%2C%20PsyG%29.md) | Bundesgesetz vom 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz, PsyG) | PsyG | 2012-05-01 | 2013-09-01 ([AS 2013 2417](https://fedlex.data.admin.ch/eli/oc/2013/509)) |
-| [935.811](935.811%20Verordnung%20%C3%BCber%20die%20Psychologieberufe%20%28Psychologieberufeverordnung%2C%20PsyV%2C%20PsyBV%29.md) | Verordnung vom 15. März 2013 über die Psychologieberufe (Psychologieberufeverordnung, PsyV) | PsyBV | 2013-04-01 | 2013-04-01 ([AS 2013 917](https://fedlex.data.admin.ch/eli/oc/2013/186)) |
+| [935.811](935.811%20Verordnung%20%C3%BCber%20die%20Psychologieberufe%20%28Psychologieberufeverordnung%2C%20PsyV%2C%20PsyBV%29.md) | Verordnung vom 15. März 2013 über die Psychologieberufe (Psychologieberufeverordnung, PsyV) | PsyBV | 2013-04-01 | 2013-09-01 |
 | [935.816.2](935.816.2%20Gesch%C3%A4ftsreglement%20der%20Psychologieberufekommission%20%28PsyKo-Reglement%29.md) | Geschäftsreglement vom 14. Mai 2012 der Psychologieberufekommission (PsyKo-Reglement) |  | 2013-05-01 | 2013-05-01 ([AS 2013 1069](https://fedlex.data.admin.ch/eli/oc/2013/235)) |
