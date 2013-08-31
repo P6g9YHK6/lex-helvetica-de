@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,4 @@
 |---|---|---|---|---|
 | [60.2111](60.2111%20Veterin%C3%A4rverordnung%20%28KTSV%29.md) | Veterinärverordnung | KTSV | 2004-01-01 | 2012-11-01 |
 | [60.2113](60.2113%20Reglement%20zur%20kantonalen%20Tierseuchenverordnung%20%28KTSR%29.md) | Reglement zur kantonalen Tierseuchenverordnung | KTSR | 2001-01-01 | 2001-01-01 |
-| [60.2115](60.2115%20Reglement%20%C3%BCber%20die%20Schutzimpfung%20gegen%20den%20Rauschbrand.md) | Reglement über die Schutzimpfung gegen den Rauschbrand |  | 1991-03-01 | 1991-03-01 |
 | [60.2131](60.2131%20Reglement%20%C3%BCber%20die%20Viehs%C3%B6mmerung%20%28Alpfahrtsvorschriften%29.md) | Reglement über die Viehsömmerung | Alpfahrtsvorschriften | 2001-05-01 | 2012-03-01 |
