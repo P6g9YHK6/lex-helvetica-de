@@ -4,7 +4,7 @@ nr: "II A/3/2"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsgesetz; RVOG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.2"
-version_date: "2012-01-01"
+version_date: "2013-09-01"
 type: "Gesetz"
 adopted: "2004-05-02"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsgesetz; RVOG)
 
-Vom 02.05.2004 (Stand 01.01.2012)
+Vom 02.05.2004 (Stand 01.09.2013)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2004)
 
@@ -88,6 +88,8 @@ Vom 02.05.2004 (Stand 01.01.2012)
 <sup>1</sup> In dringenden Fällen kann ein Beschluss auf dem Zirkulationsweg, telefonisch oder auf ähnliche Weise gefasst werden, wenn die Abhaltung einer Sitzung innert nützlicher Frist nicht möglich ist. Hierzu muss die Meinung aller erreichbaren Regierungsmitglieder eingeholt werden.
 
 <sup>2</sup> Ein gültiger Beschluss setzt die Mitwirkung von wenigstens drei Mitgliedern voraus. Artikel 9 Absätze 3 und 4 sind anwendbar.
+
+<sup>3</sup> Im Falle von Katastrophen, Notlagen, Gewalt unterhalb der Kriegsschwelle und bewaffneten Konflikten bleiben abweichende Bestimmungen des Gesetzes über den Bevölkerungsschutz und seiner Ausführungsbestimmungen vorbehalten.
 
 ### Art. 11 Landammann oder Frau Landammann <a id="art-11"></a>
 
@@ -289,3 +291,4 @@ SBE IX/2 113
 | 02.05.2004 | 07.05.2006 | Erlass | Erstfassung | SBE IX/2 113 |
 | 07.05.2006 | 07.05.2006 | Art. 35 Abs. 1 | geändert | SBE X/1 22 |
 | 01.05.2011 | 01.01.2012 | Art. 3 Abs. 3 | geändert | SBE XII/2 88 |
+| 06.05.2012 | 01.09.2013 | Art. 10 Abs. 3 | eingefügt | SBE XII/4 243 |
