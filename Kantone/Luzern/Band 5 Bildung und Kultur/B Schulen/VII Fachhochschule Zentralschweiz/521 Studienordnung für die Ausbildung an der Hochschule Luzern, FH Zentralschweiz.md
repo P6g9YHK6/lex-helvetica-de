@@ -3,378 +3,421 @@ canton: "LU"
 nr: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/521"
-version_date: "2012-07-13"
+version_date: "2013-09-01"
 type: "Anderes"
 adopted: "2014-06-13"
 in_force_since: "2005-10-01"
 source_format: "pdf"
 ---
 
-# Nr. 521 Aufnahme- und Prüfungsordnung für die Ausbildung an der Hochschule Luzern (FH Zentralschweiz) 
+# Nr. 521 Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 2. September 2011* (Stand 13. Juli 2012)
+## vom 4. September 2013* (Stand 1. September 2013)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf Artikel 11 Unterabsatz e des Zentralschweizer Fachhochschul-Konkordats (FHZ-Konkordat) vom 2. Juli 1999[^vom_2_september_2011_stand_13_juli_2012-1],
+gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_4_september_2013_stand_1_september_2-1],
 
 beschliesst:
 
-[^vom_2_september_2011_stand_13_juli_2012-1]: SRL Nr. 520
+[^vom_4_september_2013_stand_1_september_2-1]: SRL Nr. 520
 
-## I. Allgemeine Bestimmungen
+## I. Allgemeines
 
 ### Art. 1 <a id="art-1"></a>
 
 2
 
-### Anerkennung von Studienleistungen und ausländischen Abschlüssen
+## II. Zulassungs- und Anerkennungsvoraussetzungen
 
-#### Art. 2 <a id="art-2"></a>
+### Art. 2 <a id="art-2"></a>
 
-<sup>1</sup> Die Departemente regeln in ihren Studienreglementen die Anerkennung bereits erbrachter Studienleistungen an anderen in- und ausländischen Hochschulen, die Anerkennung anderweitig erbrachter schulischer und/oder praktischer Leistungen sowie die Anerkennung ausländischer Abschlüsse unter Berücksichtigung internationalen und nationalen Rechts.
+Zulassungsvoraussetzungen
 
-<sup>2</sup> Die Departemente der Hochschule Luzern fördern die Mobilität durch den Abschluss von Vereinbarungen mit universitären und nichtuniversitären Hochschulen des In- und Auslandes.
+<sup>1</sup> In Anwendung bundesrechtlicher und interkantonaler Zulassungsvorschriften legt die Hochschule Luzern die Voraussetzungen für die Zulassung zum Studium in dieser Studienordnung sowie in den Anhängen 1 bis 5 fest. Die Departemente sind für die Durchführung der Zulassungsverfahren zuständig.
 
-<sup>3</sup> Die Departemente regeln in den Studienreglementen die Anerkennung und Anrechnung von Modulen, die an anderen Departementen der Hochschule Luzern besucht wurden. Dies gilt insbesondere für die unter der Bezeichnung «Interdisziplinäres Studienangebot der Hochschule Luzern» angebotenen Module, die von den Studierenden aller Departemente der Hochschule Luzern besucht werden können.
+<sup>2</sup> Wer an der Hochschule Luzern oder an einer anderen Fachhochschule wegen Nichterbringens von Leistungsnachweisen oder wegen Nichteinhaltens von Prüfungsvorschriften endgültig abgewiesen worden ist, wird in einem gleichartigen Studiengang der Hochschule Luzern nicht zum Studium zugelassen.
 
-### ECTS
+### Art. 3 <a id="art-3"></a>
 
-#### Art. 3 <a id="art-3"></a>
+Anerkennung von Studienleistungen und ausländischen Abschlüssen
 
-Das European Credit Transfer and Accumulation System (ECTS) dient der Leistungsbewertung, der Erfassung und Akkumulierung des an der Hochschule Luzern erbrachten Studienaufwands sowie dem Transfer und der Anerkennung von an anderen Hochschulen erbrachten Studienleistungen im Rahmen der Mobilität der Studierenden.
+<sup>1</sup> Die Departemente der Hochschule Luzern fördern die Mobilität der Studierenden durch den Abschluss von Vereinbarungen mit Hochschulen des In- und Auslandes.
+
+<sup>2</sup> Sie regeln in den Studienreglementen die Anerkennung und die Anrechnung von a. bereits erbrachten Studienleistungen an anderen in- und ausländischen Hochschulen, anderweitig erbrachten schulischen oder praktischen Leistungen sowie ausländischen Abschlüssen unter Berücksichtigung internationalen und nationalen Rechts; sowie von b. Modulen, die in anderen Studiengängen des gleichen Departementes oder an anderen Departementen der Hochschule Luzern besucht wurden, unter besonderer Berücksichtigung der interdisziplinären Studienangebote der Hochschule Luzern.
+
+## III. Zuständigkeiten
+
+### Art. 4 <a id="art-4"></a>
+
+Fachhochschulrat Der Fachhochschulrat genehmigt a. die Ausbildungskonzepte neuer Studiengänge, b. die Studienreglemente und Kooperationsvereinbarungen der Departemente gemäss Artikel 1 Absatz 2.
 
 ### 3
 
-### hervorragend sehr gut gut befriedigend ausreichend nicht bestanden (Verbesserung erforderlich) nicht bestanden
-
-#### Art. 4 <a id="art-4"></a>
-
-b.  mit den absoluten ECTS-Bewertungen: A B C D E FX F oder c. mit ECTS-Bewertungen und numerischen Noten oder d.  mit ECTS-Bewertungen und der Qualifikation «bestanden» oder «nicht bestanden», wobei diese Bewertungen weiter differenziert werden können.
-
-<sup>2</sup> Bei Kooperations-Masterstudiengängen mit internationaler Beteiligung kann in begründeten Fällen von den Bewertungen gemäss Absatz 1 abgewichen werden.
-
 #### Art. 5 <a id="art-5"></a>
 
-Studienaufwand Der Studienaufwand gemäss dem ECTS wird wie folgt ausgewiesen: a. jeder Lern- und Bewertungseinheit wird eine Anzahl ECTS-Credits zugeordnet, b. ein ECTS-Credit entspricht einem Studienaufwand von 30 Stunden, wobei ein Vollzeit-Studienjahr einem Pensum von 1800 Stunden beziehungsweise 60 ECTS- Credits entspricht, c. jede und jeder Studierende erhält pro bestandene Lern- und Bewertungseinheit die im Voraus festgelegte Anzahl ECTS-Credits gemäss den Bestimmungen der Studienreglemente der Departemente, wobei entweder alle festgelegten ECTS-Credits oder gar keine vergeben werden.
+Insbesondere hat sie oder er folgende Aufgaben: a. Verabschiedung der Studienreglemente für die Bachelor- und Masterstudiengänge, b. Abschluss von Kooperationsvereinbarungen für die Bachelor- und Masterstudiengänge, c. Entscheid über die Erteilung der Bachelor- und Masterdiplome, d. Sicherstellung einer hochstehenden Qualität der Ausbildung.
 
-## II. Organe
+<sup>2</sup> Die Direktorin oder der Direktor legt im Studienreglement die operativen Zuständigkeiten innerhalb des Departementes entsprechend der jeweiligen Organisationsstruktur fest.
+
+## IV. Ausbildung
+
+## 1. Struktur der Ausbildung
 
 ### Art. 6 <a id="art-6"></a>
 
-Fachhochschulrat Der Fachhochschulrat genehmigt a. die Ausbildungskonzepte neuer Studiengänge und b. die Studienreglemente der Departemente.
+Module
+
+<sup>1</sup> Die Ausbildung an der Hochschule Luzern ist in Module gegliedert. Jedem Modul wird gemäss dem «European Credit Transfer and Accumulation System» (ECTS) eine bestimmte Anzahl Credits zugeordnet, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
+
+<sup>2</sup> Für das Bestehen eines Moduls muss mindestens ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von ECTS-Credits auf der Basis blosser Unterrichtspräsenz ist ausgeschlossen.
 
 ### Art. 7 <a id="art-7"></a>
 
 4
 
-Insbesondere a. verabschiedet sie oder er die Studienreglemente für die Bachelor- und Master- Studiengänge, b. genehmigt sie oder er Änderungen der bestehenden Studiengänge, c. entscheidet sie oder er über die Erteilung der Bachelor- und Master-Diplome und d. sorgt sie oder er für eine hochstehende Qualität der Ausbildungen, für die Festlegung des Anspruchsniveaus jeder Ausbildung, für die Koordination der Module innerhalb einer Ausbildung und die Koordination von departementsübergreifenden Angeboten.
+### Studienaufwand
 
-<sup>2</sup> Die Direktorin oder der Direktor legt im Studienreglement die operativen Zuständigkeiten innerhalb des Departementes entsprechend der jeweiligen Organisationsstruktur fest.
+#### Art. 8 <a id="art-8"></a>
 
-### Art. 8 <a id="art-8"></a>
+Der Studienaufwand gemäss dem ECTS wird wie folgt ausgewiesen: a. jedem Modul wird eine Anzahl ECTS-Credits zugeordnet, b. ein ECTS-Credit entspricht einem Studienaufwand von 30 Stunden, ein Vollzeit- Studienjahr entspricht einem Pensum von 1800 Stunden beziehungsweise 60 ECTS- Credits bestehend aus Kontakt- und/oder begleitetem oder nicht begleitetem Selbststudium, c. Studierende erhalten pro bestandenes Modul die im Voraus festgelegte Anzahl ECTS-Credits gemäss den Bestimmungen der Studienreglemente der Departemente, wobei entweder alle festgelegten ECTS-Credits oder gar keine vergeben werden.
 
-Leitung Ausbildung/Studiengangleitung Die Leitung Bachelor- bzw. Master-Ausbildung oder die Studiengangleitung sorgt für die Planung und Durchführung eines Studiengangs beziehungsweise der entsprechenden Module, soweit das übergeordnete Recht keine anderen Zuständigkeiten vorsieht. Insbesondere a. entscheidet sie über die Zulassung zur Ausbildung; gegebenenfalls unter Anrechnung bereits erbrachter Studienleistungen, b. ist sie verantwortlich für die Information der Studierenden bezüglich der zu absolvierenden Leistungsnachweise, c. ist sie verantwortlich für die Orientierung der Studierenden über die Bewertung und das Bestehen eines Moduls, d. ist sie zuständig für die Eröffnung des Beurteilungsergebnisses des Leistungsnachweises nach Abschluss eines Moduls sowie den Erlass einer anfechtbaren Verfügung gemäss Artikel 13 Absatz 4 betreffend das Nichtbestehen des Moduls. Der Beurteilung kann ein Bewertungsprotokoll beigelegt werden.
-
-### 5
+### Studienleistungen
 
 #### Art. 9 <a id="art-9"></a>
 
-Beurteilungsorgane Die Departemente können für die Beurteilung der Leistungsnachweise Experten bzw. Expertinnen beiziehen und/oder Beurteilungskommissionen bilden.
+Studienleistungen sind die während des Studiums in verschiedenen Bereichen zu erbringenden Leistungen wie Arbeiten, Prüfungen, Unterrichtspräsenz, Praxisübungen, Projekte und Praxiseinsätze. Die Departemente können solche Leistungen als Voraussetzung für das Erbringen eines Leistungsnachweises oder zum Nachweis einer Leistung bezeichnen.
 
-## III. Ausbildung
+### Leistungsnachweise
 
-## A. Allgemeines
+#### Art. 10 <a id="art-10"></a>
 
-### Art. 10 <a id="art-10"></a>
+<sup>1</sup> Die Leistungsnachweise bescheinigen den Kompetenzerwerb.
 
-Module
-
-<sup>1</sup> Die Ausbildung an der Hochschule Luzern ist in Module gegliedert. Ein Modul ist eine zeitlich abgeschlossene Lern- und Bewertungseinheit, die sich einem bestimmten thematischen oder inhaltlichen Schwerpunkt widmet und konkret umschriebene Kompetenzen vermittelt und überprüft. Jedem Modul wird eine bestimmte Anzahl ECTS-Credits zugeordnet, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht. Für das Bestehen eines Moduls muss mindestens ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von ECTS-Credits auf der Basis blosser Unterrichtspräsenz ist ausgeschlossen.
-
-<sup>2</sup> Die Departemente können die Module in Kurse unterteilen sowie nach Niveau und/oder Typen gliedern. Insbesondere wird unterschieden zwischen a. Pflichtmodulen, die für den Abschluss des Studiums obligatorisch sind, und b. Wahlmodulen, die frei wählbar sind. Die Departemente können zudem Wahlpflichtmodule, die aus einer Gruppe von Modulen ausgewählt werden müssen, einführen.
-
-<sup>3</sup> Die Departemente verfassen für jedes Modul eine Beschreibung, die mindestens Auskunft gibt über die Eingangsvoraussetzungen, die zu erreichenden Kompetenzen, den fachlichen Inhalt, die Lehr- und Lernformen, die Modalitäten der Leistungsnachweise (Inhalt, Form und Anspruchsniveau) sowie die zugeordneten ECTS-Credits.
-
-<sup>4</sup> Für die Teilnahme an einem Modul ist eine Anmeldung erforderlich. Wer ein Modul beginnt, ist verpflichtet, das ganze Modul zu absolvieren.
-
-### Art. 11 <a id="art-11"></a>
-
-Studienleistungen Studienleistungen sind die während des Studiums in verschiedenen Bereichen zu erbringenden Leistungen wie Arbeiten, Prüfungen, Unterrichtspräsenz, Praxisübungen, Projekte und Praxiseinsätze. Die Departemente können solche Leistungen als Voraussetzung für das Erbringen eines Leistungsnachweises oder zum Nachweis einer Leistung bezeichnen.
-
-### Art. 12 <a id="art-12"></a>
-
-6
-
-<sup>2</sup> Die Departemente können insbesondere folgende Leistungsnachweise verlangen: a. schriftliche oder mündliche Prüfungen, b. schriftliche (wissenschaftliche) Arbeiten, Projektarbeiten, Übungen und Berichte, c. Vorträge, Präsentationen, künstlerische Vorträge oder Konzerte, gestalterischkünstlerische Arbeiten oder d. Praktikumsberichte.
+<sup>2</sup> Die Departemente können insbesondere folgende Leistungsnachweise verlangen: a. schriftliche oder mündliche Prüfungen, b. schriftliche (wissenschaftliche) Arbeiten, Projektarbeiten, Übungen und Berichte, c. Vorträge, Präsentationen, künstlerische Performances oder Konzerte, gestalterischkünstlerische Arbeiten und Ausstellungen, d. Praktikumsberichte.
 
 <sup>3</sup> Studienleistungen können Bestandteile von Leistungsnachweisen sein.
 
-<sup>4</sup> Leistungsnachweise sind grundsätzlich in derjenigen Sprache zu erbringen, in der das betreffende Modul gelehrt wird. Die Verwendung anderer Sprachen ist mit Zustimmung der oder des für das Modul zuständigen Dozentin oder Dozenten zulässig.
+### Unterrichtssprache
 
-### Art. 13 <a id="art-13"></a>
+#### Art. 11 <a id="art-11"></a>
+
+Leistungsnachweise sind grundsätzlich in derjenigen Sprache zu erbringen, in der das betreffende Modul gelehrt wird. Die Verwendung anderer Sprachen ist mit Zustimmung der für das Modul zuständigen Dozentin oder des zuständigen Dozenten zulässig.
+
+#### Art. 12 <a id="art-12"></a>
+
+5
+
+Studierende, die nicht erfolgreich waren, erhalten entweder die Bewertung «FX» für «nicht bestanden (Verbesserung erforderlich)» oder die Bewertung «F» für «nicht bestanden» oder b. mit den absoluten ECTS-Bewertungen «A» (hervorragend), «B» (sehr gut), «C» (gut), «D» (befriedigend), «E» (ausreichend), «FX» (nicht bestanden, Verbesserung erforderlich) und «F» (nicht bestanden) oder c. mit den numerischen Noten, wobei «6» die beste und «1» die schlechteste Benotung darstellt und ein zu benotender Leistungsnachweis als bestanden gilt, wenn die Note «4» erreicht wird, d. mit ECTS-Bewertungen und numerischen Noten oder e.  mit der Qualifikation «bestanden» oder «nicht bestanden».
+
+<sup>2</sup> Bei Kooperations-Masterstudiengängen kann in begründeten Fällen von den Bewertungen gemäss Absatz 1 abgewichen werden.
+
+#### Art. 13 <a id="art-13"></a>
 
 Vergabe von ECTS-Punkten
 
-<sup>1</sup> Bei vollständigem und genügendem Erbringen der vorgesehenen Studienleistungen (ECTS-Bewertung «A» bis «E») werden die entsprechenden ECTS-Punkte pro Modul vergeben.
+<sup>1</sup> Bei vollständigem und genügendem Erbringen der vorgesehenen Studienleistungen werden die entsprechenden ECTS-Punkte pro Modul vergeben.
 
-<sup>2</sup> Bei nicht genügend erbrachten Studienleistungen (ECTS-Bewertung «FX») können Kompensationen oder Nachbesserungen verlangt werden. Wenn die Studienleistungen auch unter Berücksichtigung der Kompensationen oder Nachbesserungen nicht genügend sind, muss das entsprechende Modul wiederholt werden.
+<sup>2</sup> Die Departemente legen in der Modulbeschreibung die Kriterien fest, nach welchen die Modulbeurteilung, insbesondere die Gesamtbewertung und die Vergabe von ECTS- Punkten, erfolgt.
 
-<sup>3</sup> Sind die Studienleistungen als nicht genügend beurteilt und mit der ECTS-Bewertung «F» bewertet worden, muss das entsprechende Modul wiederholt werden.
+<sup>3</sup> Bei ungenügenden Studienleistungen (ECTS-Bewertung «FX») können Kompensationen oder Nachbesserungen verlangt werden. Wenn die Studienleistungen auch unter Berücksichtigung der Kompensationen oder Nachbesserungen nicht genügend sind, muss das entsprechende Modul wiederholt werden.
 
-<sup>4</sup> Studierende, deren Leistungsnachweise als nicht genügend beurteilt und mit der ECTS- Bewertung «F» bewertet werden, können bei der Studiengangleitung Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen. Besteht Uneinigkeit bezüglich der Bewertung, können die Studierenden innert einer Frist von zehn Tagen bei der Leitung Bachelor- bzw. Master-Ausbildung beziehungsweise bei der Studiengangleitung den Erlass einer anfechtbaren Verfügung verlangen.
-
-### Art. 14 <a id="art-14"></a>
+#### Art. 14 <a id="art-14"></a>
 
 Wiederholung von Modulen
 
 <sup>1</sup> Nicht bestandene Module können einmal wiederholt werden, sofern sie weiterhin im Lernangebot sind. Es besteht kein Anrecht auf die unmittelbare Wiederholung des Moduls.
 
-<sup>2</sup> Studierende, die ein Pflichtmodul auch im Rahmen der Wiederholung nicht bestehen, können das Studium nicht weiterführen und sind vom Besuch aller weiteren Module bzw. Modulwiederholungen per sofort ausgeschlossen. Absatz 3 bleibt vorbehalten.
+<sup>2</sup> Studierende, die ein Pflichtmodul auch im Rahmen der Wiederholung nicht bestehen, können das Studium nicht weiterführen und sind vom Besuch aller weiteren Module und Modulwiederholungen per sofort ausgeschlossen. Für den Ausschluss aus dem Studium aufgrund wiederholt ungenügender Leistung (Benotung «F» oder äquivalent) ist die Leitung Bachelor- bzw. Master-Ausbildung zuständig.
 
-<sup>3</sup> Studierende, die ein Pflichtmodul nicht bestehen, werden bis zur definitiven Erledigung eines allfälligen Rechtsmittelverfahrens zum Studium zugelassen. Für sämtliche Studienleistungen, die während dieser Zeit erbracht worden sind, werden ECTS-Credits nur im Falle einer erfolgreichen Beschwerde oder eines Vergleichs zugunsten der oder 7
+<sup>3</sup> Ist ein Modul bestanden, können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren ECTS-Credits erworben werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren solcher Module eine bessere Bewertung zu erreichen. 6
 
-des Studierenden vergeben. Im Übrigen werden sämtliche erbrachten Studienleistungen lediglich mit «Unterrichtspräsenz» bestätigt. Eine vorläufige Eröffnung der Beurteilungsergebnisse ist bis zur definitiven Erledigung des Beschwerdeverfahrens ausgeschlossen. Die Studiengebühr muss in jedem Fall bezahlt werden.
-
-<sup>4</sup> Ist ein Modul bestanden, können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren ECTS-Credits erworben werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren solcher Module eine bessere Bewertung zu erreichen.
-
-### Art. 15 <a id="art-15"></a>
+#### Art. 15 <a id="art-15"></a>
 
 Diplomurkunde, Diplomzeugnis und Diplomzusatz
 
-<sup>1</sup> Erfolgreiche Absolventinnen und Absolventen der Bachelor- oder der MasterAusbildung erhalten folgende Dokumente: a. Diplomurkunde, b. Diplomzeugnis und c. Diplomzusatz.
+<sup>1</sup> Erfolgreiche Absolventinnen und Absolventen der Bachelor- oder der Masterausbildung erhalten folgende Dokumente: a. Diplomurkunde, b. Diplomzeugnis, c. Diplomzusatz.
 
-<sup>2</sup> Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder Master- Studium und wird vom Fachhochschulrat ausgestellt sowie von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern und gegebenenfalls weiteren in den Studienreglementen bezeichneten Personen mitunterzeichnet. Bei Kooperations-Masterstudiengängen besteht die Möglichkeit, dass die beteiligten Hochschulen gemeinsame Diplomurkunden ausstellen. Der mit der Diplomurkunde verliehene Titel richtet sich nach der Verordnung über Aufbau und Führung von Fachhochschulen (Fachhochschulverordnung, FHSV)<sup>3</sup> des Bundes.<sup>4</sup>
+<sup>2</sup> Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder Masterstudium und wird vom Fachhochschulrat ausgestellt sowie von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern mitunterzeichnet. Der mit der Diplomurkunde verliehene Titel richtet sich nach den Vorschriften des Bundes. Vorbehalten bleibt Artikel 27.
 
-<sup>3</sup> Das Diplomzeugnis enthält die Ergebnisse sämtlicher für das Bachelor- oder das Master-Diplom anrechenbaren Module. Ferner werden mit entsprechender Kennzeichnung alle an der Hochschule Luzern bestandenen, aber nicht für das Bachelor- oder Master- Diplom angerechneten Module ausgewiesen.
+<sup>3</sup> Bei Kooperations-Masterstudiengängen werden gemeinsame Diplomurkunden ausgestellt.
 
-<sup>4</sup> Der Diplomzusatz gibt in standardisierter Form Auskunft über Studieninhalte und über akademische und berufliche Qualifikationen.
+<sup>4</sup> Das Diplomzeugnis enthält die Ergebnisse sämtlicher für das Bachelor- oder das Masterdiplom anrechenbaren Module. Ferner werden mit entsprechender Kennzeichnung alle an der Hochschule Luzern bestandenen, aber nicht für das Bachelor- oder Masterdiplom angerechneten Module ausgewiesen.
 
-<sup>5</sup> Die Bestimmungen betreffend das Diplom für die Lehrbefähigung an Maturitätsschulen bleiben vorbehalten.<sup>5</sup>
+<sup>5</sup> Der Diplomzusatz gibt in standardisierter Form Auskunft über Studieninhalte und über akademische und berufliche Qualifikationen.
 
-<sup>3</sup> <sup>SR 414.711</sup>
+## 2. Bachelorausbildung
 
-<sup>4</sup> <sup>Fassung gemäss Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).</sup>
+### 7
 
-<sup>5</sup> <sup>Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).</sup> 8
+#### Art. 16 <a id="art-16"></a>
 
-## B. Bachelor-Ausbildung
+#### Art. 17 <a id="art-17"></a>
 
-### Art. 16 <a id="art-16"></a>
+<sup>1</sup> Die Bachelorausbildung ist abgeschlossen, wenn alle Pflichtmodule bestanden und die erforderlichen 180 ECTS-Punkte erworben sind.
 
-Studium
+<sup>2</sup> Die Departemente können für den erfolgreichen Studienabschluss eine Bachelorarbeit verlangen, die mindestens mit der Bewertung «E» oder der Note «4» bewertet wurde.
 
-<sup>1</sup> Die Bachelor-Ausbildung umfasst Studienleistungen im Umfang von 180 ECTS- Credits. Bei einem Vollzeitstudium entspricht dies einer Regelstudienzeit von drei Jahren.
+#### Art. 18 <a id="art-18"></a>
 
-<sup>2</sup> Berufsbegleitenden Studierenden können einschlägige Berufstätigkeiten während des Studiums bis maximal 36 ECTS-Credits angerechnet werden. Die Departemente können festlegen, welche Leistungsnachweise im Rahmen der Berufstätigkeit zu erbringen sind. Praktika, Berufstätigkeit mit besonderer Begleitung oder Berufstätigkeit, in deren Rahmen besondere Leistungsnachweise erbracht werden müssen, sind nicht einschlägige Berufstätigkeiten im Sinne dieser Bestimmung.
+Titel Die verliehenen Titel lauten: a. «Bachelor of Science Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: BSc Hochschule Luzern/FHZ) oder b. «Bachelor of Arts Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: BA Hochschule Luzern/FHZ).
 
-<sup>3</sup> Die Struktur der Studiengänge wie auch die Möglichkeiten des berufsbegleitenden und/oder teilzeitlichen Studiums regeln die Departemente in ihren Studienreglementen.
+## 3. Masterausbildung
 
-### Art. 17 <a id="art-17"></a>
+### Art. 19 <a id="art-19"></a>
 
-Zulassung zum Studium
+Umfang
 
-<sup>1</sup> Die Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an einem Departement der Hochschule Luzern sind in den Anhängen zur vorliegenden Aufnahme- und Prüfungsordnung geregelt.
+<sup>1</sup> Die Masterausbildung an der Hochschule Luzern umfasst Studienleistungen im Umfang von mindestens 90 und maximal 120 ECTS-Credits.
 
-<sup>2</sup> Wer an einer anderen Fachhochschule wegen Nichterbringens von Leistungsnachweisen oder wegen Nichteinhaltens von Prüfungsreglementen endgültig abgewiesen worden ist, wird in einem gleichartigen Studiengang nicht zum Studium zugelassen.
+<sup>2</sup> Die Struktur der Studiengänge, die konkret erforderliche Anzahl ECTS-Credits wie auch die Möglichkeiten des teilzeitlichen Studiums und Details zur operativen Umsetzung der Ausbildung regeln die Departemente in ihren Studienreglementen.
 
-<sup>3</sup> Die Departemente können im Studienreglement Artikel 13 Absatz 4 bezüglich des Zulassungsentscheids als analog anwendbar erklären.
-
-### Art. 18 <a id="art-18"></a>
-
-Studienabschluss
-
-<sup>1</sup> Die Bachelor-Ausbildung ist abgeschlossen, wenn alle Pflichtmodule bestanden und die erforderlichen 180 ECTS-Punkte erworben sind.
-
-<sup>2</sup> Die Departemente können für den erfolgreichen Studienabschluss das Erarbeiten einer Bachelor-Diplomarbeit verlangen, die mindestens mit «genügend» bewertet werden muss.
-
-### 9
-
-#### Art. 19 <a id="art-19"></a>
-
-## C. Master-Ausbildung
+<sup>3</sup> Masterstudiengänge, die in Zusammenarbeit mit einer oder mehreren anderen Hochschulen durchgeführt werden (Kooperations-Masterstudiengänge), werden in separaten Studienreglementen geregelt.
 
 ### Art. 20 <a id="art-20"></a>
 
-Ausbildung
-
-<sup>1</sup> Die Master-Ausbildung an der Hochschule Luzern umfasst Studienleistungen im Umfang von mindestens 90 und maximal 120 ECTS-Credits.
-
-<sup>2</sup> Die Struktur der Studiengänge, die konkret erforderliche Anzahl ECTS-Credits wie auch die Möglichkeiten des teilzeitlichen Studiums regeln die Departemente in ihren Studienreglementen.
-
-<sup>3</sup> Master-Studiengänge, die in Zusammenarbeit mit einer oder mehreren anderen Hochschulen durchgeführt werden (Kooperations-Masterstudiengänge), werden in separaten Studienreglementen geregelt.
+Zulassung Voraussetzung für die Zulassung zur Masterausbildung an der Hochschule Luzern sind ein Bachelordiplom oder ein gleichwertiger Hochschulabschluss.
 
 ### Art. 21 <a id="art-21"></a>
 
-Zulassung
-
-<sup>1</sup> Voraussetzung für die Zulassung zur Master-Ausbildung an der Hochschule Luzern sind ein Bachelor-Diplom oder ein gleichwertiger Hochschulabschluss.
-
-<sup>2</sup> Die Departemente können in den Studienreglementen zusätzliche Aufnahmekriterien wie zum Beispiel eine Aufnahmeprüfung oder eine Eignungsabklärung festlegen.
+8
 
 ### Art. 22 <a id="art-22"></a>
 
-Studienabschluss Die Master-Ausbildung ist abgeschlossen, wenn a. die hierfür erforderlichen ECTS-Punkte erfolgreich erworben, b. die erforderlichen Pflichtmodule erfolgreich absolviert und c. die Master-Thesis angenommen bzw. mindestens mit dem Grade «E» bewertet wurden.
+Titel Die verliehenen Titel lauten a. «Master of Science Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MSc Hochschule Luzern/FHZ) oder b. «Master of Arts Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MA Hochschule Luzern/FHZ).
+
+## 4. Lehrdiplom für Maturitätsschulen
 
 ### Art. 23 <a id="art-23"></a>
 
-10
-
-## D. Lehrdiplom-Ausbildung für Maturitätsschulen[^d_lehrdiplom_ausbildung_für_maturitätssc-1]
-
-[^d_lehrdiplom_ausbildung_für_maturitätssc-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
-
-### Art. 23a[^art_23a-1] <a id="art-23a"></a>
-
 Ausbildung
 
-<sup>1</sup> Die Lehrdiplom-Ausbildung für Maturitätsschulen an der Hochschule Luzern umfasst fachdidaktische, erziehungswissenschaftliche und berufspraktische Ausbildungsinhalte im Umfang von 60 ECTS-Credits.
+<sup>1</sup> Die Ausbildung zur Lehrbefähigung an den Maturitätsschulen an der Hochschule Luzern umfasst fachdidaktische, erziehungswissenschaftliche und berufspraktische Ausbildungsinhalte im Umfang von 60 ECTS-Credits.
 
-<sup>2</sup> Die Inhalte, das heisst die Struktur der Studiengänge, die konkret erforderliche Anzahl ECTS-Credits pro Modul wie auch die Möglichkeiten des teilzeitlichen Studiums regeln die Departemente in ihren Studienreglementen und ihren Studienführern.
+<sup>2</sup> Die Studienziele, die Studieninhalte, die Struktur der Studiengänge, die Anzahl ECTS- Credits pro Ausbildungsbereich, die Qualifikation der Studierenden und der Praxislehrpersonen, die Verbindung von Theorie und Praxis sowie Lehre und Forschung wie auch die Möglichkeiten des teilzeitlichen Studiums regeln die Departemente in ihren Studienreglementen und ihren Studienführern.
 
 <sup>3</sup> Die Departemente regeln die Studiengänge, die in Zusammenarbeit mit einer oder mehreren anderen Hochschulen durchgeführt werden, in separaten Vereinbarungen.
 
-[^art_23a-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+### Art. 24 <a id="art-24"></a>
 
-### Art. 23b[^art_23b-1] <a id="art-23b"></a>
+Zulassung Voraussetzungen für die Zulassung zur Ausbildung zum Lehrdiplom für Maturitätsschulen an der Hochschule Luzern sind a. eine anerkannte gymnasiale Maturität oder ein Primarlehrdiplom, b. ein Bachelordiplom oder ein gleichwertiger Hochschulabschluss sowie c. das Bestehen einer Eignungsprüfung.
 
-Zulassung
+### 9
 
-<sup>1</sup> Voraussetzung für die Zulassung zur Lehrdiplom-Ausbildung für Maturitätsschulen an der Hochschule Luzern ist ein Bachelor-Diplom oder ein gleichwertiger Hochschulabschluss.
+#### Art. 25 <a id="art-25"></a>
 
-<sup>2</sup> Die Departemente können in den Studienreglementen zusätzliche Aufnahmekriterien, wie zum Beispiel eine Aufnahmeprüfung oder eine Eignungsabklärung, festlegen.
+#### Art. 26 <a id="art-26"></a>
 
-[^art_23b-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+Die Ausbildung zum Lehrdiplom für Maturitätsschulen ist abgeschlossen, wenn a. alle erforderlichen ECTS-Punkte erfolgreich erworben wurden, b. alle erforderlichen Pflichtmodule erfolgreich absolviert wurden und c. die fachwissenschaftliche Masterausbildung erfolgreich abgeschlossen wurde.
 
-### 11
+#### Art. 27 <a id="art-27"></a>
 
-#### Art. 23c[^art_23c-1] <a id="art-23c"></a>
+Titel und Lehrdiplom
 
-[^art_23c-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
-
-#### Art. 23e[^art_23e-1] Titel und Lehrdiplom <a id="art-23e"></a>
-
-<sup>1</sup> Die Diplomurkunde sowie der mit dem Diplom verliehene Titel richten sich nach dem Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998[^art_23e-2] der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+<sup>1</sup> Die Diplomurkunde sowie der mit dem Lehrdiplom verliehene Titel richten sich nach dem Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
 
 <sup>2</sup> Die Modalitäten für die Erteilung des Lehrdiploms werden in den Studienreglementen geregelt.
 
-[^art_23e-1]: Eingefügt durch Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
-[^art_23e-2]: Ziffer 4.2.2.1. der Erlasssammlung der EDK
+## V. Rechte und Pflichten der Studierenden
 
-## IV. Schlussbestimmungen
+### Art. 28 <a id="art-28"></a>
 
-### Art. 24 <a id="art-24"></a>
+Rechte Die Studierenden haben das Recht, während der Dauer ihrer Immatrikulation an der Hochschule Luzern zu studieren und insbesondere a. Lehrveranstaltungen wie Vorlesungen, Seminare, Übungen und Praktika zu besuchen sowie Leistungsnachweise zu erbringen, b. den Nachweis über ihre erworbenen Credits als kumulative Datenabschrift zu erhalten, c. die Bibliotheken, die Computeranlagen und die übrigen Einrichtungen sowie die IT- Infrastruktur zu Zwecken des Studiums zu benutzen, d. die speziellen Einrichtungen für die Hochschulangehörigen (z. B. Hochschulsport), die Beratungsmöglichkeiten und die Vergünstigungen der Hochschule Luzern in Anspruch zu nehmen.
+
+### Art. 29 <a id="art-29"></a>
+
+10
+
+### Art. 30 <a id="art-30"></a>
+
+Abbruch des Studiums
+
+<sup>1</sup> Das Studium kann vorzeitig abgebrochen werden.
+
+<sup>2</sup> Die Studierenden müssen einen Studienabbruch so bald wie möglich der Leitung Bachelor- oder der Leitung Masterausbildung oder der Studiengangleitung mitteilen.
+
+<sup>3</sup> Für vorzeitig abgebrochene Semester sind die vollen Semestergebühren geschuldet.
+
+### Art. 31 <a id="art-31"></a>
+
+Pflichten Die Studierenden sind insbesondere verpflichtet, a. die Studienordnung, die Studienreglemente, Modulbeschriebe, Richtlinien und Weisungen einzuhalten und sich regelmässig über Änderungen zu informieren, b. sich regelmässig über den Studienbetrieb zu informieren und ihre Erreichbarkeit sicherzustellen, c. die Gebühren gemäss der Gebührenverordnung HSLU vom 14. Dezember 2012[^art_31-1] sowie den Gebührenweisungen der Hochschule Luzern zu entrichten, d. die vorgeschriebenen Module zu belegen, um die entsprechenden Credits zu erwerben, e. die ihnen zur Verfügung gestellte Infrastruktur (z.B. Software, Werkstätten) ausschliesslich zu Studienzwecken und mit der gebotenen Sorgfalt zu nutzen.
+
+[^art_31-1]: SRL Nr. 520e
+
+## VI. Disziplinarordnung
+
+## 1. Disziplinartatbestände
+
+### 11
+
+#### Art. 32 <a id="art-32"></a>
+
+#### Art. 33 <a id="art-33"></a>
 
 Unredlichkeiten
 
 <sup>1</sup> Die für das Erbringen der Studienleistungen und der Leistungsnachweise vorgesehenen Hilfsmittel werden im Voraus schriftlich bekannt gegeben.
 
-<sup>2</sup> Werden anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmittel mitgenommen oder verwendet oder werden sonstige Unredlichkeiten begangen, wie namentlich unerlaubte Kommunikation mit Dritten während eines Leistungsnachweises, nicht selbständige Erarbeitung der Bachelor-Diplomarbeit oder Master-Thesis, Herstellung und Benutzung von Plagiaten oder Erschleichung der Zulassung gestützt auf unrichtige oder unvollständige Angaben, wird der betroffene Leistungsnachweis als «nicht bestanden» erklärt bzw. die Zulassung widerrufen.
+<sup>2</sup> Werden anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmittel mitgenommen oder verwendet oder werden sonstige Unredlichkeiten begangen, wie namentlich unerlaubte Kommunikation mit Dritten während eines Leistungsnachweises, nicht selbständige Erarbeitung der Bachelorarbeit oder der Master-Thesis, Plagiarismus oder Erschleichung der Zulassung gestützt auf unrichtige oder unvollständige Angaben, wird der betroffene Leistungsnachweis als «nicht bestanden» erklärt oder die Zulassung widerrufen.
 
-<sup>3</sup> Wird ein derartiges unlauteres Verhalten nachträglich aufgedeckt, können Departemente einen bereits verliehenen Titel entziehen bzw. die Zulassung rückwirkend aberkennen.
+<sup>3</sup> Wird ein derartiges unlauteres Verhalten nachträglich aufgedeckt, können Departemente einen bereits verliehenen Titel entziehen oder die Zulassung rückwirkend aberkennen.
 
-<sup>4</sup> Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
+<sup>4</sup> Die Verfügung weiterer Disziplinarmassnahmen bleibt vorbehalten.
 
-### Art. 25 <a id="art-25"></a>
+#### Art. 34 <a id="art-34"></a>
+
+Verhinderung oder Abmeldung bei Leistungsnachweisen
+
+<sup>1</sup> Von der Hochschule Luzern gesetzte Termine und Fristen sind verbindlich.
+
+<sup>2</sup> Wer zu einem Leistungsnachweis aus wichtigen Gründen nicht antreten oder ihn nicht vollenden kann, hat die für den Leistungsnachweis verantwortliche Person umgehend zu informieren und gegebenenfalls ein Arztzeugnis vorzulegen.
+
+<sup>3</sup> Die unentschuldigte Nichteinhaltung von Terminen und Fristen kann  Disziplinarmassnahmen zur Folge haben.
+
+<sup>4</sup> Das Nähere regeln die Departemente in den Studienreglementen.
+
+## 2. Disziplinarmassnahmen und Zuständigkeiten
+
+### Art. 35 <a id="art-35"></a>
 
 12
 
-### Abbruch des Studiums
+### Art. 36 <a id="art-36"></a>
 
-#### Art. 26 <a id="art-26"></a>
+Disziplinarkompetenzen, Ausschluss aus dem Studium
 
-<sup>1</sup> Das Studium kann vorzeitig abgebrochen werden.
+<sup>1</sup> Für die Anordnung von Disziplinarmassnahmen ist die Leitung Bachelor- oder die Leitung Masterausbildung zuständig.
 
-<sup>2</sup> Die Studierenden müssen einen Studienabbruch so bald wie möglich der Leitung Bachelor- bzw. Master-Ausbildung oder der Studiengangleitung mitteilen.
+<sup>2</sup> Die Direktorin oder der Direktor eines Departementes kann Studierende aus dem Bachelor- oder dem Masterstudium ausschliessen, bei denen sich im Rahmen des Studiums oder in der Praxisausbildung herausstellt, dass sie a. für das Studium oder für die Berufsausübung offensichtlich nicht geeignet sind, b. sich wissenschaftlich unkorrekt gemäss Artikel 34 verhalten haben, c. ihren Zahlungspflichten trotz Mahnung nicht nachgekommen sind, d. in schwerwiegender Weise gegen die Rechtsordnung oder das Ansehen der Hochschule Luzern verstossen haben.
 
-<sup>3</sup> Für nicht vollständig absolvierte Semester sind die vollen Semestergebühren geschuldet.
+## VII. Einspracheverfahren
 
-### Ausschluss
+### Art. 37 <a id="art-37"></a>
 
-#### Art. 27 <a id="art-27"></a>
+Begriff
 
-<sup>1</sup> Die Direktorin oder der Direktor eines Departementes kann Studierende aus dem Bachelor- oder Master-Studium ausschliessen, bei denen sich im Rahmen des Studiums oder in der Praxisausbildung herausstellt, dass a. die persönliche Eignung für das Studium oder für die Berufsausübung offensichtlich nicht genügt, b. sie ihren Zahlungspflichten trotz Mahnung nicht nachgekommen sind oder c. sie in schwerwiegender Weise gegen die Ordnung der Hochschule Luzern und ihrer Departemente verstossen haben.
+<sup>1</sup> Die Einsprache ist gegen einen Notenentscheid zulässig, sofern sie sich gegen eine ungenügende Bewertung richtet oder damit ein nicht wiedergutzumachender Nachteil abgewendet werden kann.
 
-<sup>2</sup> Der Ausschluss ist mündlich zu eröffnen und zu begründen und als Entscheid schriftlich zu bestätigen.
+<sup>2</sup> Die Einsprache im Sinn dieser Studienordnung verpflichtet die zuständige Instanz, den angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu entscheiden.
 
-### Verwaltungsbeschwerde
+### Art. 38 <a id="art-38"></a>
 
-#### Art. 28 <a id="art-28"></a>
+Einspracheinstanz
 
-<sup>1</sup> Gegen Entscheide, die gestützt auf diese Aufnahme- und Prüfungsordnung erlassen werden, kann beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^art_28-1] geführt werden.
+<sup>1</sup> Zuständig für den Einspracheentscheid ist die Leitung Bachelor- oder die Leitung Masterausbildung des Departementes, bei welchem der Entscheid ergangen ist.
 
-<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
+<sup>2</sup> Die Prüfungsbefugnis der Einspracheinstanz ist nicht beschränkt.
 
-[^art_28-1]: SRL Nr. 40
+### Art. 39 <a id="art-39"></a>
 
-#### Art. 29 <a id="art-29"></a>
+Form und Frist der Einsprache
 
-13
+<sup>1</sup> Die Einsprache ist innert 20 Tagen seit Zustellung des Notenentscheides schriftlich bei der Leitung Bachelor- oder der Leitung Masterausbildung einzureichen. Der angefochtene Entscheid und sämtliche Beweisurkunden sind beizulegen.
 
-#### Art. 30 <a id="art-30"></a>
+<sup>2</sup> Die Einsprache hat einen Antrag und eine Begründung zu enthalten.
 
-Aufhebung bisherigen Rechts
+### 13
 
-<sup>1</sup> Die Aufnahme- und Prüfungsordnung für das Studium an der Hochschule Luzern vom 24. Juni 2005<sup>15</sup> wird aufgehoben.
+#### Art. 40 <a id="art-40"></a>
 
-<sup>2</sup> Die Aufnahme- und Prüfungsordnung der Hochschule für Soziale Arbeit Luzern vom 2. November 2001<sup>16</sup> wird aufgehoben.
+### Wirkung der Einsprache
 
-### Anhang 1
+#### Art. 41 <a id="art-41"></a>
 
-### 15 Anhang 2
+<sup>1</sup> Der Einsprache kommt keine aufschiebende Wirkung zu.
+
+<sup>2</sup> Die Einspracheinstanz entscheidet über die Fortsetzung der Ausbildung nach freiem Ermessen und kann vorsorgliche Massnahmen anordnen.
+
+### Vernehmlassungen
+
+#### Art. 42 <a id="art-42"></a>
+
+Wenn sich die Einsprache nicht sofort als unzulässig oder unbegründet erweist, gibt die Einspracheinstanz involvierten Personen Gelegenheit zur Stellungnahme.
+
+### Instruktion
+
+#### Art. 43 <a id="art-43"></a>
+
+Die Einspracheinstanz kann den Rechtsdienst der Hochschule Luzern oder andere juristisch befähigte Personen mit der Instruktion beauftragen.
+
+### Einspracheentscheid
+
+#### Art. 44 <a id="art-44"></a>
+
+<sup>1</sup> Die Einspracheinstanz ist an die Anträge der oder des Studierenden nicht gebunden. Sie kann den angefochtenen Entscheid zugunsten oder zuungunsten der oder des Studierenden abändern.
+
+<sup>2</sup> Der Entscheid ist der oder dem Studierenden schriftlich zu eröffnen und zu begründen.
+
+<sup>3</sup> Der Einspracheentscheid tritt an die Stelle des angefochtenen Entscheids.
+
+### Rückzug der Einsprache und Wiedererwägung
+
+#### Art. 45 <a id="art-45"></a>
+
+Bis zum Einspracheentscheid kann die Einsprache zurückgezogen oder der angefochtene Entscheid in Wiedererwägung gezogen werden. In diesen Fällen wird das Einspracheverfahren gegenstandslos oder infolge Rückzugs abgeschrieben.
+
+#### Art. 46 <a id="art-46"></a>
+
+14
+
+## VIII. Schlussbestimmungen
+
+### Art. 47 <a id="art-47"></a>
+
+Aufhebung bisherigen Rechts Folgende Erlasse werden aufgehoben: a. Aufnahme- und Prüfungsordnung für die Ausbildung an der Hochschule Luzern (FH Zentralschweiz) vom 2. September 2011[^art_47-1], b. Aufnahme- und Prüfungsordnung der Hochschule für Wirtschaft Luzern vom 24. August 2001[^art_47-2], c.  Aufnahme- und Prüfungsordnung der Hochschule für Technik+Architektur Luzern vom 13. September 2002[^art_47-3], d. Aufnahme- und Prüfungsordnung der Hochschule für Soziale Arbeit Luzern vom 2. November 2001[^art_47-4], e. Aufnahme- und Prüfungsordnung der Hochschule für Gestaltung und Kunst Luzern vom 26. Mai 2003[^art_47-5], f. Aufnahme- und Prüfungsordnung der Musikhochschule Luzern vom 2. November 2001[^art_47-6].
+
+[^art_47-1]: G 2011 238 (SRL Nr. 521)
+[^art_47-2]: G 2001 273 (SRL Nr. 522)
+[^art_47-3]: G 2002 228 (SRL Nr. 525)
+[^art_47-4]: G 2001 337 (SRL Nr. 526)
+[^art_47-5]: G 2003 187 (SRL Nr. 527)
+[^art_47-6]: G 2001 351 (SRL Nr. 528)
+
+### 15 Anhang 1
+
+### Anhang 2
 
 ### Anhang 3
 
-### 17 Anhang 4
+### 19 Anhang 4
 
-### Anhang 5
+### 21 Anhang 5
 
-#### Art. 31 <a id="art-31"></a>
+#### Art. 48 <a id="art-48"></a>
 
-Inkrafttreten Die Aufnahme- und Prüfungsordnung tritt rückwirkend auf den 1. September 2011 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 2. September 2011
-
-Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Der Sekretär: Josef Baumann
-
-<sup>15</sup> <sup>G 2005 223 (SRL Nr. 521)</sup>
-
-<sup>16</sup> <sup>G 2001 337 (SRL Nr. 526)</sup> 14
-
-## Aufnahme- und Prüfungsordnung für die Bachelor-Ausbildung an der Hochschule Luzern – Technik & Architektur: Zulassungsvoraussetzungen 
-
-## Aufnahme- und Prüfungsordnung für das Bachelor-Studium an der Hochschule Luzern – Wirtschaft: Zulassungsvoraussetzungen 
+## Voraussetzungen für die Zulassung zur Bachelorausbildung an der Hochschule Luzern – Technik und Architektur 
 
 16
 
-## Aufnahme- und Prüfungsordnung für die Bachelor- Ausbildung an der Hochschule Luzern – Soziale Arbeit: Zulassungsvoraussetzungen[^aufnahme_und_prüfungsordnung_für_die_bac-1] 
+## Voraussetzungen für die Zulassung zur Bachelorausbildung an der Hochschule Luzern – Wirtschaft 
 
-[^aufnahme_und_prüfungsordnung_für_die_bac-1]: Fassung gemäss Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+17
 
-## I. Zulassungsvoraussetzungen
+b. eine eidgenössisch anerkannte Berufsmaturität ohne abgeschlossene kaufmännische oder technische Grundausbildung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, d. eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, e. ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule oder einer anerkannten höheren Fachprüfung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, oder f. eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf
 
-Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten: a. eine anerkannte Berufsmaturität, b. eine anerkannte gymnasiale Maturität, c. ein anerkannter Fachmaturitätsabschluss für das Berufsfeld Soziale Arbeit, d. ein Ausbildungsabschluss, der mit der Berufsmaturität oder mit der gymnasialen Maturität vergleichbar ist, oder e. das Bestehen eines Äquivalenzverfahrens, wodurch die Bewerberinnen und Bewerber nachweisen, dass sie fehlende formale Aufnahmequalifikationen durch materielle Leistungen kompensieren, und in jedem Fall f. das Bestehen einer schulinternen Eignungsabklärung.
+sowie
 
-Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/Soziales, anerkannte Fachmaturität für das Berufsfeld Soziale Arbeit oder Diplom einer Höheren Fachschule im Bereich Soziale Arbeit) muss in jedem Fall der Nachweis einer mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden. Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppengespräch und einer schriftlichen Einzelarbeit. Die Aufnahme ist bei Vorliegen der formalen Voraussetzungen insbesondere beschränkt durch die Anzahl der zur Verfügung stehenden Studienplätze und durch das relative Verhältnis des Ergebnisses der Eignungsabklärung zu den Ergebnissen anderer Bewerberinnen und Bewerber.
+g. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache. 18
 
-## II. ...[^ii_18-1]
+## Voraussetzungen für die Zulassung zur Bachelorausbildung an der Hochschule Luzern – Soziale Arbeit 
 
-[^ii_18-1]: Aufgehoben durch  Änderung vom 13. Juli 2012, in Kraft seit dem 13. Juli 2012 (G 2012 215).
+## Voraussetzungen für die Zulassung zur Bachelorausbildung an der Hochschule Luzern – Design und Kunst 
 
-## Aufnahme- und Prüfungsordnung für die Bachelor-Ausbildung an der Hochschule Luzern – Design & Kunst: Zulassungsvoraussetzungen 
+20
 
-Ziffer I Grundsatz
+III. Bachelorstudienrichtung Design Management International
 
-<sup>1</sup> Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten: a. eine abgeschlossene gestalterische Berufslehre mit anerkannter Berufsmaturität oder b. eine anerkannte gymnasiale Maturität, ein anerkannter Fachmaturitätsabschluss im gestalterisch-künstlerischen Berufsfeld oder eine andere gleichwertige allgemeinbildende Ausbildung auf Sekundarstufe II.
+1\. Ergänzend zu den Voraussetzungen gemäss Abschnitt II gelten für die Zulassung zur Bachelorstudienrichtung Design Management International folgende Voraussetzungen:
 
-<sup>2</sup> Zusätzlich zu den Zulassungsvoraussetzungen gemäss Absatz 1 ist entweder: a. der Nachweis einer mindestens einjährigen einschlägigen gestalterischen Arbeitspraxis zu erbringen oder b. der Besuch des einjährigen gestalterischen Vorkurses an der Hochschule Luzern – Design & Kunst oder einer gleichwertigen Vorbildung zu absolvieren.
+- a. ein einjähriges, der Studienrichtung verwandtes Praxisjahr sowie
+- b. dem Ausbildungsniveau entsprechende Englischkenntnisse. 2. Das vorgängige Absolvieren eines gestalterischen Vorkurses wird nicht vorausgesetzt.
 
-<sup>3</sup> In jedem Fall muss zusätzlich eine künstlerisch-gestalterische Eignungsprüfung an der Hochschule Luzern – Design & Kunst bestanden werden.
+IV. Eignungsprüfung
 
-Ziffer II Bachelor-Studienrichtung Design Management International Für diese Studienrichtung entfällt die Voraussetzung einer gestalterischen Vorbildung. Das Verständnis für Kunst und Design wird im Rahmen der Eignungsabklärung geprüft.
+1\. Die Zulassung zur Bachelorausbildung an der Hochschule Luzern – Design und Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerischgestalterischen Eignungsprüfung an der Hochschule Luzern – Design und Kunst voraus. 2. In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft. 3. Die Aufnahme in das Studium an der Hochschule Luzern – Design und Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt.
 
-## Ziffer III
+V. Besondere Begabung
 
-18
+In Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann.
 
-## Aufnahme- und Prüfungsordnung für die Bachelor-Ausbildung an der Hochschule Luzern – Musik: Zulassungsvoraussetzungen 
+## Voraussetzungen für die Zulassung zur Bachelorausbildung an der Hochschule Luzern – Musik 
