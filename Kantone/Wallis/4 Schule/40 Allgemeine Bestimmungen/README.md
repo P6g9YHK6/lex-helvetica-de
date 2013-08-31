@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [400.050](400.050%20Reglement%20betreffend%20den%20Spezialfinanzierungsfonds%20Kantonale%20Lehrmittelausgabestelle.md) | Reglement betreffend den Spezialfinanzierungsfonds Kantonale Lehrmittelausgabestelle |  | 2013-07-05 | 2013-07-05 |
-| [400.1](400.1%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Unterrichtswesen%20%28GUW%29.md) | Gesetz über das öffentliche Unterrichtswesen | GUW | 1997-07-01 | 2012-09-01 |
+| [400.1](400.1%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Unterrichtswesen%20%28GUW%29.md) | Gesetz über das öffentliche Unterrichtswesen | GUW | 1997-07-01 | 2013-09-01 |
 | [400.100](400.100%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20diversen%20Beitr%C3%A4gen%20aufgrund%20des%20Gesetzes%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Reglement über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen |  | 1988-01-01 | 2012-01-01 |
 | [400.102](400.102%20Reglement%20%C3%BCber%20Turnen%20und%20Sport%20in%20der%20Schule.md) | Reglement über Turnen und Sport in der Schule |  | 1977-04-27 | 2013-01-11 |
 | [400.103](400.103%20Beschluss%20betreffend%20den%20Verkehrsunterricht%20in%20der%20Schule.md) | Beschluss betreffend den Verkehrsunterricht in der Schule |  | 2000-07-07 | 2000-07-07 |
