@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -12,8 +12,3 @@
 | [131](131%20Verordnung%20%C3%BCber%20die%20Luzerner%20Pensionskasse%20%28VoLUPK%29.md) | Verordnung über die Luzerner Pensionskasse | VoLUPK | 2006-08-01 | 2013-06-01 |
 | [148](148%20Verordnung%20%C3%BCber%20die%20Versicherung%20des%20Staatspersonals%20bei%20Betriebsunfall.md) | Verordnung über die Versicherung des Staatspersonals bei Betriebsunfall |  | 1979-08-01 | 2009-03-01 |
 | [523](523%20Verordnung%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Tourismus%20an%20der%20Hochschule%20f%C3%BCr%20Wirtschaft%20Luzern.md) | Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern |  | 2004-10-01 | 2010-12-01 |
-| [525](525%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Hochschule%20f%C3%BCr%20Technik%2BArchitektur%20Luzern.md) | Aufnahme- und Prüfungsordnung der Hochschule für Technik+Architektur Luzern |  | 2004-10-01 | 2004-10-01 |
-| [526](526%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Hochschule%20f%C3%BCr%20Soziale%20Arbeit%20Luzern.md) | Aufnahme- und Prüfungsordnung der Hochschule für Soziale Arbeit Luzern |  | 2004-04-01 | 2004-04-01 |
-| [527](527%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Hochschule%20f%C3%BCr%20Gestaltung%20und%20Kunst%20Luzern.md) | Aufnahme- und Prüfungsordnung der Hochschule für Gestaltung und Kunst Luzern |  | 2004-10-01 | 2004-10-01 |
-| [528](528%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Musikhochschule%20Luzern.md) | Aufnahme- und Prüfungsordnung der Musikhochschule Luzern |  | 2001-10-01 | 2003-07-01 |
-| [521b](521b%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Hochschule%20Luzern%20%28FH%20Zentralschweiz%29.md) | Aufnahme- und Prüfungsordnung für die Weiterbildung an der Hochschule Luzern (FH Zentralschweiz) |  | 2006-01-01 | 2011-09-01 |
