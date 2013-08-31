@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [44.1](44.1%20Gesetz%20%C3%BCber%20die%20Stipendien%20und%20Studiendarlehen%20%28StiG%29.md) | Gesetz über die Stipendien und Studiendarlehen | StiG | 2003-01-01 | 2008-09-01 ([FR 2008_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/675/pdf_file)) |
-| [44.11](44.11%20Reglement%20%C3%BCber%20die%20Stipendien%20und%20Studiendarlehen%20%28StiR%29.md) | Reglement über die Stipendien und Studiendarlehen | StiR | 2004-09-01 | 2013-01-01 ([FR 2012_129](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3603/pdf_file)) |
+| [44.11](44.11%20Reglement%20%C3%BCber%20die%20Stipendien%20und%20Studiendarlehen%20%28StiR%29.md) | Reglement über die Stipendien und Studiendarlehen | StiR | 2004-09-01 | 2013-09-01 ([FR 2013_048](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3711/pdf_file)) |
 | [44.6](44.6%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen.md) | Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2013-03-01 | 2013-03-01 ([FR 2010_062](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/315/pdf_file)) |
