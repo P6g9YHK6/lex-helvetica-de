@@ -4,7 +4,7 @@ nr: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 short: "Gesundheitsgesetz, GesG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.1.1"
-version_date: "2013-01-01"
+version_date: "2013-09-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1997-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gesundheitsgesetz)
 
-Vom 06.05.2007 (Stand 01.01.2013)
+Vom 06.05.2007 (Stand 01.09.2013)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -54,7 +54,8 @@ Vom 06.05.2007 (Stand 01.01.2013)
 - c. die Aufsicht über Einrichtungen der Gesundheitsversorgung und über Berufstätigkeiten im Gesundheitswesen einschliesslich des Schutzes der Patientenrechte;
 - d. die Überwachung des Heil- und Betäubungsmittelwesens;
 - e. die Förderung der Weiter- und Fortbildung in Berufen des Gesundheitswesens;
-- f. die Gesundheitsförderung und Prävention.
+- f. die Gesundheitsförderung und Prävention;
+- g. die sanitätsdienstliche Versorgung bei ausserordentlichen und besonderen Ereignissen nach Massgabe der Bestimmungen des Gesetzes über den Bevölkerungsschutz.
 
 #### Art. 5 Aufgaben Gemeinden <a id="art-5"></a>
 
@@ -64,9 +65,7 @@ Vom 06.05.2007 (Stand 01.01.2013)
 - b. die Sicherstellung der stationären Langzeitpflege,
 - c. die Sicherstellung der öffentlichen spitalexternen Krankenpflege.
 
-#### Art. 6 Gemeinsame Aufgaben <a id="art-6"></a>
-
-<sup>1</sup> Der Kanton und die Gemeinden stellen gemeinsam die sanitätsdienstliche Versorgung bei ausserordentlichen und besonderen Ereignissen sicher.
+#### Art. 6 … <a id="art-6"></a>
 
 ### 2.2. Zuständigkeiten der Verwaltungsbehörden
 
