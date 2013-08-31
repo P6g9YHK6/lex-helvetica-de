@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [531.215.31](531.215.31%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20Arzneimitteln.md) | Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von Arzneimitteln |  | 1983-09-01 | 2004-04-01 ([AS 2004 1361](https://fedlex.data.admin.ch/eli/oc/2004/162)) |
+| [531.215.31](531.215.31%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20Arzneimitteln.md) | Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von Arzneimitteln |  | 1983-09-01 | 2013-09-01 ([AS 2013 1633](https://fedlex.data.admin.ch/eli/oc/2013/380)) |
