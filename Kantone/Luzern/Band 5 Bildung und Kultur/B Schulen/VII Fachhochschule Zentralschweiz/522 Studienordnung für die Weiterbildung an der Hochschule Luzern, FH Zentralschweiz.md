@@ -3,464 +3,287 @@ canton: "LU"
 nr: "522"
 title: "Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/522"
-version_date: "2003-07-01"
+version_date: "2013-09-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2013-09-04"
 in_force_since: "2001-10-01"
 source_format: "pdf"
 ---
 
-## Nr. 522 Aufnahme- und Prüfungsordnung der Hochschule für Wirtschaft Luzern 
+# Nr. 522 Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 24. August 2001 * (Stand 1. Juli 2003)
+## vom 4. September 2013* (Stand 1. September 2013)
 
-Der Fachhochschulrat der Fachhochschule Zentralschweiz,
+Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf Art. 11 Unterabs. e des Zentralschweizer Fachhochschul-Konkordats vom 2. Juli 1999[^vom_24_august_2001_stand_1_juli_2003-1] ,
+gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_4_september_2013_stand_1_september_2-1],
 
 beschliesst:
 
-[^vom_24_august_2001_stand_1_juli_2003-1]: SRL Nr. 520
+[^vom_4_september_2013_stand_1_september_2-1]: SRL Nr. 520
 
-## I. Allgemeine Bestimmungen
+## I. Allgemeines
 
 ### Art. 1 <a id="art-1"></a>
 
-Grundsatz
-
-<sup>1</sup> Die Hochschule für Wirtschaft Luzern (HSW Luzern) ist eine Teilschule der Fachhochschule Zentralschweiz (FHZ) für Lehre, anwendungsorientierte Forschung und Entwicklung sowie Dienstleistungen im Bereich Wirtschaft.
-
-<sup>2</sup> Im Bereich der Lehre gliedert sich das Ausbildungsangebot in a. die Diplomstudien, b. Nachdiplomstudien (NDS) und Nachdiplomkurse (NDK) sowie c. andere Weiterbildungsveranstaltungen.
-
-### Art. 2 <a id="art-2"></a>
-
 2
 
-### Zulassungsbeschränkungen
+### Struktur der Weiterbildung
 
-#### Art. 3 <a id="art-3"></a>
+#### Art. 2 <a id="art-2"></a>
 
-<sup>1</sup> Bei beschränkter Platzzahl kann der Konkordatsrat auf Antrag des Fachhochschulrates für Diplomstudien befristete Zulassungsbeschränkungen erlassen. In diesem Fall erfolgt die Aufnahme gestützt auf ein vom Konkordatsrat festgelegtes Verfahren nach Massgabe der Eignung der Bewerberinnen und Bewerber.
+<sup>1</sup> Die Weiterbildungsangebote an der Hochschule Luzern sind wie folgt gegliedert: a. Master of Advanced Studies (MAS)-Programme, b. Diploma of Advanced Studies (DAS)-Programme, c. Certificate of Advanced Studies (CAS)-Programme und d. Weiterbildungskurse.
 
-<sup>2</sup> Bei Nachdiplomstudien und -kursen entscheidet die jeweilige Leitung des Studiums oder des Kurses nach Massgabe der Eignung der Bewerberinnen und Bewerber abschliessend über die Aufnahme.
+<sup>2</sup> Die Weiterbildungsangebote sind in der Regel berufsbegleitende Bildungsangebote.
 
 ### Anerkennung von Studienleistungen und ausländischen Abschlüssen
 
+#### Art. 3 <a id="art-3"></a>
+
+Die Departemente regeln in Studienreglementen die Anerkennung und die Anrechnung bereits erbrachter Studienleistungen an in- und ausländischen Hochschulen und ausländischer Abschlüsse unter Berücksichtigung nationalen und internationalen Rechts sowie die Anerkennung und die Anrechnung von Modulen, die in anderen Departementen der Hochschule Luzern besucht wurden.
+
+### ECTS
+
 #### Art. 4 <a id="art-4"></a>
 
-Die jeweilige Leitung eines Diplomstudiengangs, eines Nachdiplomstudiums oder eines Nachdiplomkurses entscheidet über die Anerkennung von Studienleistungen an anderen in- und ausländischen Hochschulen unter Berücksichtigung internationalen und nationalen Rechts. In Zweifelsfällen können die Bewerberinnen und Bewerber einer Aufnahmeprüfung unterzogen werden.
+<sup>1</sup> Das «European Credit Transfer and Accumulation System» (ECTS) dient der Leistungsbewertung, der Erfassung und der Akkumulierung des an der Hochschule Luzern erbrachten Studienaufwands sowie dem Transfer und der Anerkennung von an anderen Hochschulen erbrachten Studienleistungen im Rahmen der Mobilität der Studierenden.
+
+<sup>2</sup> Das ECTS muss bei den Weiterbildungskursen nicht angewendet werden.
 
 ### 3
 
 #### Art. 5 <a id="art-5"></a>
 
-<sup>5</sup> Bei Nachdiplomstudien werden die Qualifikationsschritte, die Diplomarbeit und die Diplomprüfung mit Punkten bewertet. Sie sind bestanden, wenn jeweils 60 Prozent der festgelegten Maximalpunktzahl erreicht sind. Bestandene Leistungen werden mit den Prädikaten «sehr gut», «gut» und «genügend» bewertet. Ungenügende Leistungen werden mit «nicht bestanden» bewertet. Qualität und Umfang der erbrachten Leistungen können auch gemäss dem ECTS ausgewiesen werden.
+#### Art. 6 <a id="art-6"></a>
 
-<sup>6</sup> Die Qualifikationsschritte der Nachdiplomkurse werden mit «sehr gut», «gut», «genügend» oder «nicht bestanden» bewertet.
+Studienaufwand Der Studienaufwand gemäss ECTS wird wie folgt ausgewiesen: a. jedem Modul wird eine Anzahl ECTS-Credits zugeordnet, b. ein ECTS-Credit entspricht einem Studienaufwand von 30 Stunden, c. jede und jeder Studierende erhält pro bestandenes Modul eine im Voraus festgelegte Anzahl ECTS-Credits gemäss den departementsspezifischen Bestimmungen, wobei ECTS-Credits entweder vollständig oder gar nicht vergeben werden.
 
-## II. Organe
-
-### Art. 6 <a id="art-6"></a>
-
-Fachhochschulrat Der Fachhochschulrat genehmigt die Ausbildungskonzepte neuer Diplomstudiengänge, neuer Nachdiplomstudien und neuer Nachdiplomkurse.
+## II. Zuständigkeiten
 
 ### Art. 7 <a id="art-7"></a>
 
-Studiengang- und Kursleitungen Die Leitung eines Diplomstudiengangs, eines Nachdiplomstudiums oder eines Nachdiplomkurses ist für sämtliche Belange der jeweiligen Ausbildung zuständig, soweit das Fachhochschulrecht keine anderen Zuständigkeiten vorsieht.
+Fachhochschulrat Der Fachhochschulrat genehmigt die Konzepte neuer MAS-Programme sowie EMBA- Programme.
 
 ### Art. 8 <a id="art-8"></a>
 
-Dozentinnen und Dozenten
-
-<sup>1</sup> Der Lehrkörper besteht aus Dozentinnen und Dozenten.
-
-<sup>2</sup> Die Dozentinnen und Dozenten haben gemäss den internen Richtlinien der HSW Luzern zu unterrichten.
-
-<sup>3</sup> Sie haben im Rahmen ihrer Lehrtätigkeit die Studierenden fachlich zu betreuen.
-
-<sup>4</sup> Sie haben sich fachlich, methodisch und didaktisch auf dem neuesten Stand zu halten.
+Ressortkonferenz Weiterbildung Die Ressortkonferenz Weiterbildung setzt sich aus den Weiterbildungsverantwortlichen der Departemente der Hochschule Luzern zusammen. Sie wird geleitet von einem Mitglied der Hochschulleitung, welches für das Ressort Weiterbildung zuständig ist. Die Ressortkonferenz a. beurteilt die Konzepte für neue MAS-Programme zuhanden des Fachhochschulrates, b. kann departementsübergreifende Weiterbildungsangebote initiieren, c. setzt Qualitätsstandards fest und unterstützt deren Umsetzung.
 
 ### Art. 9 <a id="art-9"></a>
 
 4
 
-<sup>3</sup> In Prüfungssitzungen sind nur jene Dozentinnen und Dozenten stimmberechtigt, welche die betroffenen Studierenden unterrichtet und/oder geprüft haben.
-
 ### Art. 10 <a id="art-10"></a>
 
-Diplomkonferenzen der Nachdiplomstudien
+Beurteilungsorgane Die Departemente können für die Beurteilung der Leistungsnachweise Expertinnen und Experten beiziehen und/oder Beurteilungskommissionen bilden.
 
-<sup>1</sup> Die Diplomkonferenz besteht aus der Leitung eines Nachdiplomstudiums und den Prüfungsexpertinnen und -experten.
+## III. Weiterbildungsangebote
 
-<sup>2</sup> Die Diplomkonferenz entscheidet über das Bestehen eines Nachdiplomstudiums, die entsprechenden Leistungsbewertungen und die Diplomierung.
+## 1. Allgemeines
 
 ### Art. 11 <a id="art-11"></a>
 
-Examinierende
+Module
 
-<sup>1</sup> Die Dozierenden nehmen als Examinierende die Vorprüfung und die Diplomprüfungen ab.
+<sup>1</sup> Ein Modul ist eine zeitlich abgeschlossene Lern- und Bewertungseinheit, die sich einem bestimmten thematischen Schwerpunkt widmet und konkret umschriebene Kompetenzen vermittelt und überprüft. Jedem Modul wird eine bestimmte Anzahl ECTS- Credits zugeordnet, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
 
-<sup>2</sup> Sie setzen im  Einvernehmen mit den Expertinnen und Experten die Prüfungsnoten fest. Bei Uneinigkeit entscheiden die Examinierenden.
+<sup>2</sup> Für das Bestehen eines Moduls muss mindestens ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von ECTS-Credits auf der Basis blosser Unterrichtspräsenz ist ausgeschlossen.
+
+<sup>3</sup> Die Departemente können die Module in Kurse unterteilen sowie nach Typen gliedern. Insbesondere wird unterschieden zwischen a. Pflichtmodulen, die für den Abschluss einer Weiterbildung obligatorisch sind, und b. Wahlmodulen, die frei wählbar sind.
+
+<sup>4</sup> Die Departemente verfassen für jedes Modul eine Beschreibung, die mindestens Auskunft über die Eintrittsvoraussetzungen, die zu erreichenden Kompetenzen, den fachlichen Inhalt, die Lehr- und Lernformen, die Modalitäten der Leistungsnachweise (Inhalt und Form ) sowie die zugeordneten ECTS-Credits gibt.
 
 ### Art. 12 <a id="art-12"></a>
 
-Expertinnen und Experten
-
-<sup>1</sup> Die Expertinnen und Experten überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen und bewerten die Diplomarbeiten.
-
-<sup>2</sup> Sie überprüfen ungenügende schriftliche Prüfungen und Qualifikationsschritte.
-
-## III. Diplomstudien
-
-## 1. Allgemeine Bestimmungen
-
-### Art. 13 <a id="art-13"></a>
-
-Grundsatz Die Diplomstudien an der HSW Luzern befähigen die Studierenden durch die Vermittlung von Fach-, Methoden-, Sozial- und Selbstkompetenzen zur Berufsausübung in den entsprechenden Bereichen der Wirtschaft.
+Studienleistungen Studienleistungen sind die während der Weiterbildung in verschiedenen Bereichen zu erbringenden Leistungen wie Präsenz im Kontaktunterricht, Arbeiten, Praxisübungen, Publikationen, Projekte und Prüfungen. Die Departemente können solche Leistungen als Voraussetzung für das Erbringen eines Leistungsnachweises oder zum Nachweis einer Leistung bezeichnen.
 
 ### 5
 
+#### Art. 13 <a id="art-13"></a>
+
+<sup>2</sup> Die Departemente können insbesondere folgende Leistungsnachweise verlangen: a. schriftliche oder mündliche Prüfungen, b. schriftliche (wissenschaftliche) Arbeiten, Projektarbeiten, Übungen, Publikationen und Berichte, c. Vorträge, Präsentationen, künstlerische Performances oder Konzerte, gestalterischkünstlerische Arbeiten, Ausstellungen.
+
+<sup>3</sup> Bei ausserhalb des Weiterbildungsangebotes erworbenen Kompetenzen und Berufserfahrungen, welche ECTS-Credits erhalten sollen, muss der Kompetenzerwerb überprüft werden.
+
+### Unterrichtssprachen
+
 #### Art. 14 <a id="art-14"></a>
 
-### Zulassungsbedingungen
+<sup>1</sup> Unterrichtssprachen an der Hochschule Luzern sind Deutsch und teilweise Englisch.
+
+<sup>2</sup> Leistungsnachweise sind von allen Studierenden in derjenigen Sprache zu erbringen, in der das betreffende Modul gelehrt wird. Die Verwendung abweichender Sprachen im Einzelfall ist ausnahmsweise und mit Zustimmung der für das Modul zuständigen Studienleitung unter Wahrung des Gleichbehandlungsgrundsatzes unter den Studierenden zulässig.
+
+### Bewertung der Module
 
 #### Art. 15 <a id="art-15"></a>
 
-Voraussetzungen für die Aufnahme in einen Studiengang sind a. ein Berufsmaturitätsabschluss sowie eine mindestens einjährige praktische Tätigkeit auf dem Gebiet der gewählten Studienrichtung, sofern die Berufslehre nicht in einem einschlägigen Beruf abgeschlossen wurde, oder b. ein gymnasialer Maturitätsabschluss sowie auf dem Gebiet der gewählten Studienrichtung eine mindestens einjährige geregelte Berufserfahrung oder c. ein Ausbildungsabschluss, der mit einem Berufsmaturitätsabschluss oder mit einem gymnasialen Maturitätsabschluss vergleichbar ist, und eine mindestens einjährige geregelte Berufserfahrung auf dem Gebiet der gewählten Studienrichtung.
+<sup>1</sup> Bei vollständigem und genügendem Erbringen der vorgesehenen Studienleistungen und Leistungsnachweise werden die entsprechenden ECTS-Credits pro Modul vergeben.
 
-### Ausnahmeregelung Studiengang Betriebsökonomie
+<sup>2</sup> Die Departemente legen in der Modulbeschreibung die Kriterien fest, nach welchen die Modulbeurteilungen, insbesondere die Gesamtbewertung beziehungsweise die Vergabe von ECTS-Credits, erfolgt.
+
+<sup>3</sup> Bei ungenügenden Leistungsnachweisen (ECTS-Bewertung «FX») können Kompensationen oder Nachbesserungen verlangt werden. Wenn die Studienleistungen auch unter Berücksichtigung der Kompensationen oder Nachbesserungen nicht genügend sind, wird das entsprechende Modul mit der Note «F», einer Note zwischen 1 und 3,9 oder als «nicht bestanden» bewertet.
+
+<sup>4</sup> Studierende, deren Leistungsnachweise als ungenügend beurteilt werden, können bei der Leitung des jeweiligen Weiterbildungsprogrammes Einsicht in die Bewertungsunterlagen verlangen.
 
 #### Art. 16 <a id="art-16"></a>
 
-<sup>1</sup> Studierende, die über ein Diplom einer eidgenössisch anerkannten höheren Fachschule für Tourismus oder einer eidgenössisch anerkannten höheren gastgewerblichen Fachschule/Hotelfachschule verfügen, können mit dem «Zusatzstudium in Betriebsökonomie» nach Absolvieren eines Übergangssemesters in das fünfte Semester des Diplomstudiengangs Betriebsökonomie eintreten. Voraussetzung ist das Bestehen der regulären Diplomprüfung am Ende des Übergangssemesters.
+6
 
-<sup>2</sup> Die regulären Prüfungen am Ende eines Übergangssemesters sind bestanden, wenn keine Fachnote unter 3 liegt.
+<sup>2</sup> Studierende, die ein Pflichtmodul auch im Rahmen der Wiederholung nicht bestehen, können das Studium nicht weiterführen und sind vom Besuch aller weiteren Module und von Modulwiederholungen per sofort ausgeschlossen.
 
-<sup>3</sup> Studierende des Zusatzstudiums, welche die regulären Prüfungen am Ende des Übergangssemesters nicht bestehen, können das Übergangssemester einmal wiederholen oder in das dritte Semester des Studiengangs Betriebsökonomie einsteigen.
-
-### Studium
+<sup>3</sup> Ist ein Modul bestanden, können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren ECTS-Credits erworben werden. Zudem ist es nicht möglich, durch erneutes Absolvieren eines Moduls eine bessere Bewertung zu erreichen.
 
 #### Art. 17 <a id="art-17"></a>
 
-<sup>1</sup> Das Studium besteht aus obligatorischen Fächern und Wahlpflichtfächern.
+Verhinderung und Abmeldung Wer zu einem Leistungsnachweis aus wichtigen Gründen nicht antreten oder ihn nicht vollenden kann, hat die für den Leistungsnachweis verantwortliche Person umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Nähere regeln die Studienreglemente der Departemente.
 
-<sup>2</sup> Der Unterrichtsbesuch wird mit einem Testat bestätigt, das in der Regel an einen Leistungsnachweis gebunden ist.
+## 2. Programme und Weiterbildungskurse
 
-<sup>3</sup> Die Leistungsnachweise können auch durch fächerübergreifende Arbeiten erbracht werden.
+### Art. 18 <a id="art-18"></a>
 
-### Prüfungsfächer
+Struktur der Weiterbildungsangebote
 
-#### Art. 18 <a id="art-18"></a>
+<sup>1</sup> MAS-, DAS- und CAS-Programme sind in Module gegliedert. Für jedes dieser Weiterbildungsangebote besteht ein Modulkatalog mit entsprechenden Modulbeschrieben.
 
-Das Verzeichnis der Prüfungsfächer enthält die Fachgebiete, in denen mündliche und/oder schriftliche Vorprüfungen oder Diplomprüfungen zu absolvieren sind sowie die entsprechenden ECTS-Punkte.
+<sup>2</sup> Weiterbildungskurse bestehen aus einzelnen Kurstagen. Sie sind in Form, Umfang und Ausgestaltung unterschiedlich. Das ECTS kann hierfür angewendet werden. Eine Teilnahmebestätigung kann ausgestellt werden.
 
-#### Art. 19 <a id="art-19"></a>
+### Art. 19 <a id="art-19"></a>
 
-6
+Zulassungsvoraussetzungen
 
-<sup>2</sup> Die Leistungsnachweise im Fremdsprachenunterricht haben dem Leistungsstand der entsprechenden Gruppen zu genügen.
+<sup>1</sup> Die Aufnahme in ein MAS-Programm setzt einen Hochschulabschluss oder eine gleichwertige Qualifikation voraus.
 
-## 2. Vorprüfung
+<sup>2</sup> Die Aufnahme in ein DAS- oder ein CAS-Programm setzt einen Tertiärabschluss oder eine gleichwertige Qualifikation voraus.
 
-### Art. 20 <a id="art-20"></a>
-
-Zweck der Vorprüfung
-
-<sup>1</sup> Die Vorprüfung ist eine Selektionsprüfung, deren Bestehen Voraussetzung für die Fortsetzung des Studiums ist.
-
-<sup>2</sup> Sie umfasst eine Einführungsarbeit sowie Einzelprüfungen in den von der Studienleitung im Verzeichnis der Prüfungsfächer festgelegten Fächern.
-
-### Art. 21 <a id="art-21"></a>
-
-Einführungsarbeit
-
-<sup>1</sup> Mit der Einführungsarbeit sollen die Studierenden analytische, methodische und konzeptionelle Fähigkeiten erwerben und lernen, diese zur Lösung eines einfachen Problems einzusetzen.
-
-<sup>2</sup> Die Einführungsarbeit wird in Gruppen erstellt. Die Dauer der Bearbeitung beträgt maximal acht Monate.
-
-<sup>3</sup> Sie wird von den betreuenden Dozentinnen und Dozenten beurteilt. Wird sie mindestens mit «genügend» bewertet, ist sie angenommen.
-
-### Art. 22 <a id="art-22"></a>
-
-Zulassung zur Vorprüfung
-
-<sup>1</sup> Zur Vorprüfung wird zugelassen, wer die ersten zwei Semester eines Studiengangs besucht hat und die entsprechenden Testate vorlegen kann.
-
-<sup>2</sup> Studierende, denen Testate fehlen, müssen das erste Studienjahr wiederholen. Eine Wiederholung ist nur einmal möglich.
-
-<sup>3</sup> Die Leitung des Studiengangs kann gestatten, dass maximal zwei Testate im zweiten oder dritten Studienjahr nachgeholt werden.
+<sup>3</sup> Die Studienreglemente regeln das Nähere.
 
 ### 7
 
+#### Art. 20 <a id="art-20"></a>
+
+### DAS-Programm
+
+#### Art. 21 <a id="art-21"></a>
+
+Während eines DAS-Programms sind mindestens 30 ECTS-Credits zu erwerben. Berufstätigkeit und/oder informell erworbene Kompetenzen können bis zu maximal einem Sechstel der gesamten ECTS-Creditzahl angerechnet werden, sofern diese mit einem Leistungsnachweis belegt sind.
+
+### CAS-Programm
+
+#### Art. 22 <a id="art-22"></a>
+
+Während eines CAS-Programms sind mindestens 10 ECTS-Credits zu erwerben. Berufstätigkeit und/oder informell erworbene Kompetenzen können bis zu maximal einem Sechstel der gesamten ECTS-Creditzahl angerechnet werden, sofern diese mit einem Leistungsnachweis belegt sind.
+
+### Abschluss
+
 #### Art. 23 <a id="art-23"></a>
+
+<sup>1</sup> Ein MAS-, DAS- oder CAS-Programm ist abgeschlossen, wenn die hierfür erforderlichen ECTS-Credits erworben worden sind.
+
+<sup>2</sup> Beim MAS-Programm muss zusätzlich die Masterarbeit mit mindestens «genügend» bewertet worden sein.
 
 #### Art. 24 <a id="art-24"></a>
 
-Wiederholung der Vorprüfung
+8
 
-<sup>1</sup> Wer die Vorprüfung nicht besteht und sie wiederholen will, muss die Prüfungen in allen Fächern wiederholen, die mit einer ungenügenden Note bewertet worden sind.
+#### Art. 25 <a id="art-25"></a>
 
-<sup>2</sup> Eine ungenügende Einführungsarbeit kann von den betreuenden Dozentinnen und Dozenten einmal zur Überarbeitung zurückgewiesen werden.
+Titel Die verliehenen Titel lauten: a. für ein eidgenössisch anerkanntes MAS-Programm der geschützte Titel – «Master of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MAS Hochschule Luzern/FHZ) oder – «Executive Master of Business Administration Hochschule Luzern/FHZ» (Abkürzung: EMBA Hochschule Luzern/FHZ), b. für ein DAS-Programm «Diploma of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: DAS Hochschule Luzern/FHZ), c. für ein CAS-Programm «Certificate of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: CAS Hochschule Luzern/FHZ).
 
-<sup>3</sup> Eine zweite Wiederholung oder eine zweite Überarbeitung ist nicht möglich.
-
-## 3. Diplomprüfung
-
-### Art. 25 <a id="art-25"></a>
-
-Elemente der Diplomprüfung Die Diplomprüfung besteht aus a. je einer Prüfung in jedem Fach des zweiten und dritten Studienjahres, b. einer Projektarbeit, c. dem Abschluss eines allfälligen Berufspraktikums gemäss Art. 27, d. einer Abschlussprüfung nach dem sechsten Semester sowie e. einer Diplomarbeit.
+## IV. Rechte und Pflichten der Studierenden
 
 ### Art. 26 <a id="art-26"></a>
 
-Projektarbeit
+Unredlichkeiten
 
-<sup>1</sup> Mit der Projektarbeit sollen die Studierenden nachweisen, dass sie ihre analytischen, methodischen und konzeptionellen Fähigkeiten zur Lösung eines anspruchsvollen Problems aus der Praxis oder aus der angewandten Forschung einsetzen können.
+<sup>1</sup> Die für das Erbringen der Studienleistungen und Leistungsnachweise vorgesehenen Hilfsmittel werden im Voraus schriftlich bekannt gegeben.
 
-<sup>2</sup> Die Projektarbeit wird in Gruppen erstellt. Die Dauer der Bearbeitung beträgt maximal neun Monate.
+<sup>2</sup> Werden anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmittel mitgenommen oder verwendet oder werden sonstige Unredlichkeiten begangen, wie namentlich unerlaubte Kommunikation mit Dritten während eines Leistungsnachweises, nicht selbständige Erarbeitung und Verfassung von Arbeiten, Herstellung und Benutzung von Plagiaten oder Erschleichung der Zulassung gestützt auf unrichtige oder unvollständige Angaben, wird der betroffene Leistungsnachweis für «nicht bestanden» erklärt oder die Zulassung widerrufen.
 
-<sup>3</sup> Die Projektarbeit wird von den betreuenden Dozentinnen oder Dozenten bewertet. Wird sie mindestens mit der Note 4 bewertet, ist sie angenommen.
+<sup>3</sup> Wird ein derartiges unlauteres Verhalten nachträglich aufgedeckt, können Departemente einen bereits verliehenen Titel entziehen oder die Zulassung rückwirkend aberkennen.
 
-<sup>4</sup> Die Diplomarbeit einer eidgenössisch anerkannten höheren Fachschule für Tourismus oder einer eidgenössisch anerkannten höheren gastgewerblichen Fachschule/Hotelfachschule wird den Studierenden gemäss Art. 16 als angenommene Projektarbeit mit 12 ECTS-Punkten angerechnet.
-
-### Art. 27 <a id="art-27"></a>
-
-8
-
-### Abschlussprüfung
-
-#### Art. 28 <a id="art-28"></a>
-
-<sup>1</sup> Mit der Abschlussprüfung soll festgestellt werden, ob die Studierenden Probleme fächerverbindend lösen können.
-
-<sup>2</sup> Zur Abschlussprüfung wird zugelassen, wer alle Testate aus den drei Studienjahren vorlegen kann.
-
-<sup>3</sup> Die Leitung des Studiengangs bestimmt die Form und die Dauer der Abschlussprüfung.
-
-### Diplomarbeit
-
-#### Art. 29 <a id="art-29"></a>
-
-<sup>1</sup> Zur Diplomarbeit wird zugelassen, wer eine angenommene Projektarbeit vorweisen kann.
-
-<sup>2</sup> Die Leitung des Studiengangs bestimmt Zeitpunkt und Dauer der Diplomarbeit.
-
-<sup>3</sup> Sie wird von zwei Expertinnen und Experten mit einer Note bewertet.
-
-### Bestehen der Diplomprüfung
-
-#### Art. 30 <a id="art-30"></a>
-
-Die Diplomprüfung ist bestanden, wenn a. im zweiten und dritten Studienjahr ohne Diplomarbeit gemäss dem Verzeichnis der Prüfungsfächer mindestens 108 ECTS-Punkte erreicht werden und b. die Abschlussprüfung sowie die Diplomarbeit mindestens mit «genügend» bewertet sind.
-
-### Wiederholungen
-
-#### Art. 31 <a id="art-31"></a>
-
-<sup>1</sup> Fehlende ECTS-Punkte aus nicht bestandenen Fächern können spätestens ein Jahr nach Ende des Vertiefungsstudiums (fünftes/sechstes Studiensemester) erbracht werden. Für die Wiederholung von Prüfungen gelten die ordentlichen Prüfungstermine.
-
-<sup>2</sup> Eine ungenügende Projektarbeit und die Abschlussprüfung können einmal wiederholt werden.
-
-<sup>3</sup> Ist die Diplomarbeit ungenügend, kann innerhalb eines Jahres eine zweite Diplomarbeit eingereicht werden.
+<sup>4</sup> Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
 
 ### 9
 
-### .
+#### Art. 27 <a id="art-27"></a>
 
-#### Art. 32 <a id="art-32"></a>
+## V. Einspracheverfahren
 
-<sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach der Verordnung des Bundesrates über Aufbau und Führung von Fachhochschulen (Fachhochschulverordnung)[^art_32-1]
+### Art. 28 <a id="art-28"></a>
 
-<sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt: a. ein Diplomzeugnis, welches die Prüfungsleistungen der Diplomprüfung sowie das Thema und die Note der Diplomarbeit enthält; das Zeugnis wird von der Leitung des Diplomstudiengangs ausgestellt, b. ein Diplomzusatz, welcher Art, Niveau, Kontext, Inhalt und Status des absolvierten Studiengangs beschreibt.
+Begriff
 
-[^art_32-1]: SR 414.711
+<sup>1</sup> Die Einsprache ist gegen einen Notenentscheid zulässig, sofern sie sich gegen eine ungenügende Bewertung richtet oder damit ein nicht wiedergutzumachender Nachteil abgewendet werden kann.
 
-## IV. Nachdiplomstudien
+<sup>2</sup> Die Einsprache im Sinne dieser Ordnung verpflichtet die zuständige Instanz, den angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu entscheiden.
+
+### Art. 29 <a id="art-29"></a>
+
+Einspracheinstanz
+
+<sup>1</sup> Zuständig für den Einspracheentscheid ist die Leitung Weiterbildung des Departementes, bei welchem der Entscheid ergangen ist.
+
+<sup>2</sup> Die Prüfungsbefugnis der Einspracheinstanz ist nicht beschränkt.
+
+### Art. 30 <a id="art-30"></a>
+
+Form und Frist der Einsprache
+
+<sup>1</sup> Die Einsprache  ist innert 20 Tagen seit Zustellung des Notenentscheids schriftlich bei der Leitung Weiterbildung einzureichen. Der angefochtene Entscheid und sämtliche Beweisurkunden sind beizulegen.
+
+<sup>2</sup> Die Einsprache hat einen Antrag und eine Begründung zu enthalten.
+
+### Art. 31 <a id="art-31"></a>
+
+Einsicht Die zur Einsprache berechtigten Studierenden können Einsicht in die Bewertungsunterlagen nehmen.
+
+### Art. 32 <a id="art-32"></a>
+
+Wirkung der Einsprache
+
+<sup>1</sup> Der Einsprache kommt keine aufschiebende Wirkung zu.
+
+<sup>2</sup> Die Einspracheinstanz entscheidet über die Fortsetzung der Weiterbildung nach freiem Ermessen und kann vorsorgliche Massnahmen anordnen.
 
 ### Art. 33 <a id="art-33"></a>
 
-Grundsatz Die Nachdiplomstudien an der HSW Luzern ermöglichen es den Studierenden, ihre Fach-, Methoden- und Sozialkompetenz in einem Spezialgebiet zu vertiefen oder sich gezielt Wissen auf einem neuen Gebiet anzueignen, um anspruchsvolle Führungs- und Fachaufgaben wahrnehmen und Probleme lösen zu können.
+10
 
 ### Art. 34 <a id="art-34"></a>
 
-Organisation und Durchführung Nachdiplomstudien werden von den Instituten der HSW Luzern, von den von der HSW Luzern beauftragten Institutionen oder von der HSW Luzern in gemeinsamer Trägerschaft mit anderen Institutionen organisiert und durchgeführt.
+Instruktion Die Einspracheinstanz kann den Rechtsdienst der Hochschule Luzern oder andere juristisch befähigte Personen mit der Instruktion beauftragen.
 
 ### Art. 35 <a id="art-35"></a>
 
-Leitung eines Nachdiplomstudiums Die Leitung eines Nachdiplomstudiums hat insbesondere folgende Aufgaben: a. Sie ist für die Qualität der Ausbildung verantwortlich, b. sie bestimmt die Prüfungsexpertinnen und -experten und organisiert die Prüfungen, c. sie entscheidet auf Antrag der Dozentinnen und Dozenten über das Bestehen der Qualifikationsschritte und d. sie entscheidet über Zeitpunkt und Umfang der Wiederholung von Qualifikationsschritten, Diplomarbeit und Diplomprüfung.
+Einspracheentscheid
+
+<sup>1</sup> Die Einspracheinstanz ist an die Anträge der oder des Studierenden nicht gebunden. Sie kann den angefochtenen Entscheid zugunsten oder zuungunsten der oder des Studierenden abändern.
+
+<sup>2</sup> Der Entscheid ist der oder dem Studierenden schriftlich zu eröffnen und zu begründen.
+
+<sup>3</sup> Der Einspracheentscheid tritt an die Stelle des angefochtenen Entscheids.
 
 ### Art. 36 <a id="art-36"></a>
 
-10
+Rückzug der Einsprache und Wiedererwägung Bis zum Einspracheentscheid kann die Einsprache zurückgezogen oder der angefochtene Entscheid in Wiedererwägung gezogen werden. In diesen Fällen wird das Einspracheverfahren als gegenstandslos oder infolge Rückzugs abgeschrieben.
 
-### Zulassungsvoraussetzungen
+### Art. 37 <a id="art-37"></a>
 
-#### Art. 37 <a id="art-37"></a>
+Verfahrenskosten und Parteientschädigung
 
-Voraussetzungen für die Aufnahme in ein Nachdiplomstudium sind: a. der Abschluss einer Hochschule, einer höheren Fachprüfung oder eine gleichwertige Qualifikation und b. in der Regel zwei Jahre Berufspraxis im entsprechenden Fachbereich. Die Leitung des Nachdiplomstudiums entscheidet über das Erfordernis einer längeren Berufspraxis.
+<sup>1</sup> Für das Einspracheverfahren werden keine amtlichen Kosten (Spruch- bzw. Schreibgebühr) erhoben.
 
-### Diplomvoraussetzungen
+<sup>2</sup> Eine Parteientschädigung sowie ein unentgeltlicher Rechtsbeistand werden im Einspracheverfahren nicht zugesprochen.
 
-#### Art. 38 <a id="art-38"></a>
+## VI. Schlussbestimmungen
 
-Voraussetzungen zur Erlangung eines Diploms sind: a. der regelmässige Studienbesuch gemäss Art. 39, b. das Bestehen der Qualifikationsschritte gemäss Art. 40, c. eine bestandene Diplomarbeit gemäss Art. 41, d. eine bestandene Diplomprüfung gemäss Art. 42.
+### Art. 38 <a id="art-38"></a>
 
-### Studienbesuch
+11
 
-#### Art. 39 <a id="art-39"></a>
+### Art. 39 <a id="art-39"></a>
 
-<sup>1</sup> Der regelmässige Studienbesuch ist erfüllt, wenn mindestens 80 Prozent des Präsenzunterrichts besucht wurden.
+Inkrafttreten Die Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz, tritt rückwirkend auf den 1. September 2013 in Kraft. Sie ist zu veröffentlichen.
 
-<sup>2</sup> Die Leitung des Nachdiplomstudiums ist grundsätzlich im Voraus über Abwesenheiten zu informieren.
+Luzern, 4. September 2013
 
-<sup>3</sup> Abwesenheiten sind zu begründen.
-
-### Qualifikationsschritte
-
-#### Art. 40 <a id="art-40"></a>
-
-<sup>1</sup> Im Rahmen der Qualifikationsschritte weisen die Studierenden nach, dass sie den Unterrichtsstoff verstehen und in die Praxis umsetzen können. Qualifikationsschritte sind Prüfungen, Fallstudien, kleinere schriftliche Arbeiten oder andere Leistungsausweise.
-
-<sup>2</sup> Die Leitung eines Nachdiplomstudiums legt bei Studienbeginn die Art und die Zahl der Qualifikationsschritte fest, die bestanden werden müssen. Gleichzeitig legt sie fest, welche Qualifikationsschritte als Einzelarbeit und welche als Gruppenarbeit abzulegen sind.
-
-### 11
-
-#### Art. 41 <a id="art-41"></a>
-
-#### Art. 42 <a id="art-42"></a>
-
-Diplomprüfung
-
-<sup>1</sup> Im Rahmen der Diplomprüfung weisen die Studierenden anhand praktischer Problemstellungen nach, dass sie das erworbene Wissen umsetzen können.
-
-<sup>2</sup> Die Leitung des Nachdiplomstudiums entscheidet, ob die Diplomprüfung mündlich oder schriftlich durchgeführt wird. Sie legt die Dauer und den Zeitpunkt der Prüfung fest.
-
-#### Art. 43 <a id="art-43"></a>
-
-Wiederholung Die Qualifikationsschritte, die Diplomarbeit und die Diplomprüfung können je einmal wiederholt werden. Bei der Diplomarbeit kann anstelle der Wiederholung eine einmalige Nachbesserung angeordnet werden.
-
-#### Art. 44 <a id="art-44"></a>
-
-Diplom und Diplomzeugnis
-
-<sup>1</sup> Das Diplom bestätigt den erfolgreichen Abschluss eines Nachdiplomstudiums. Es wird vom Fachhochschulrat ausgestellt und von der Leitung des Nachdiplomstudiums mitunterzeichnet.
-
-<sup>2</sup> Wird ein Nachdiplomstudium in gemeinsamer Trägerschaft mit einer anderen anerkannten Hochschule durchgeführt, kann ein gemeinsames Diplom ausgestellt werden. Es wird gemeinsam vom Fachhochschulrat FHZ und dem zuständigen Organ der beteiligten Hochschule ausgestellt und von der Leitung des Nachdiplomstudiums mitunterzeichnet.
-
-<sup>3</sup> Das Diplom enthält die Bezeichnung «Nachdiplom FH in (Bezeichnung des NDS)» sowie die Ausbildungsziele und die Ausbildungsdauer oder einen entsprechenden Diplomzusatz, welcher Art, Niveau, Kontext, Inhalt und Status des absolvierten Nachdiplomstudiums beschreibt.
-
-<sup>4</sup> Zusätzlich zum Diplom wird ein Diplomzeugnis erstellt, welches die Bewertung der einzelnen Qualifikationsschritte, der Diplomarbeit, der Diplomprüfung sowie gegebenenfalls die erreichten ECTS-Punkte festhält. Es wird von der Leitung des Nachdiplomstudiums ausgestellt.
-
-## V. Nachdiplomkurse
-
-### Art. 45 <a id="art-45"></a>
-
-12
-
-### Organisation und Durchführung
-
-#### Art. 46 <a id="art-46"></a>
-
-Die Nachdiplomkurse werden von den Instituten der HSW Luzern oder den von der HSW Luzern beauftragten Institutionen organisiert und durchgeführt.
-
-### Leitung eines Nachdiplomkurses
-
-#### Art. 47 <a id="art-47"></a>
-
-Die Leitung eines Nachdiplomkurses hat insbesondere folgende Aufgaben: a. Sie ist für die Qualität der Ausbildung verantwortlich, b. sie bestimmt die Prüfungsexpertinnen und -experten und organisiert die Prüfungen, c. sie entscheidet über das Bestehen der Qualifikationsschritte, d. sie entscheidet über Zeitpunkt und Umfang der Wiederholung der Qualifikationsschritte und e. sie entscheidet über das Bestehen des Nachdiplomkurses und über die Erteilung des Zertifikats.
-
-### Kursdauer
-
-#### Art. 48 <a id="art-48"></a>
-
-Ein Nachdiplomkurs umfasst mindestens 100 Lektionen im Präsenz- oder im Fernunterricht.
-
-### Zulassungsvoraussetzungen
-
-#### Art. 49 <a id="art-49"></a>
-
-Voraussetzungen für die Aufnahme in einen Nachdiplomkurs sind: a. der Abschluss einer Hochschule, einer höheren Fachprüfung oder einer gleichwertigen Qualifikation und b. eine ausreichende Berufspraxis im entsprechenden Fachbereich.
-
-### Zertifikatsvoraussetzungen
-
-#### Art. 50 <a id="art-50"></a>
-
-Voraussetzungen zur Erlangung eines Zertifikats sind: a. der regelmässige Kursbesuch gemäss Art. 51 und b. das Bestehen der Qualifikationsschritte gemäss Art. 52.
-
-### 13
-
-#### Art. 51 <a id="art-51"></a>
-
-#### Art. 52 <a id="art-52"></a>
-
-Qualifikationsschritte
-
-<sup>1</sup> Im Rahmen der Qualifikationsschritte weisen die Studierenden nach, dass sie den Unterrichtsstoff verstehen und bezüglich konkreter Problemstellungen umsetzen können. Qualifikationsschritte sind Prüfungen, Fallstudien, kleinere schriftliche Arbeiten oder andere Leistungsausweise.
-
-<sup>2</sup> Die Leitung des Nachdiplomkurses legt bei Kursbeginn die Art und die Zahl der Qualifikationsschritte fest, die bestanden werden müssen. Gleichzeitig legt sie fest, welche Qualifikationsschritte in Einzelarbeit und welche in Gruppenarbeit abzulegen sind.
-
-<sup>3</sup> Sie entscheidet über das Bestehen der Qualifikationsschritte auf Antrag der Dozentinnen und Dozenten.
-
-#### Art. 53 <a id="art-53"></a>
-
-Wiederholung Ein Qualifikationsschritt kann einmal wiederholt werden.
-
-#### Art. 54 <a id="art-54"></a>
-
-Zertifikat
-
-<sup>1</sup> Das Zertifikat bestätigt den erfolgreichen Abschluss eines «Nachdiplomkurses FH in (Bezeichnung des NDK)». Es wird vom Fachhochschulrat ausgestellt und von der Leitung des Nachdiplomkurses mitunterzeichnet.
-
-<sup>2</sup> Wird ein Nachdiplomkurs in gemeinsamer Trägerschaft mit einer anderen anerkannten Hochschule durchgeführt, kann ein gemeinsames Zertifikat ausgestellt werden. Es wird gemeinsam vom Fachhochschulrat FHZ und dem zuständigen Organ der beteiligten Hochschule ausgestellt und von der Leitung des Nachdiplomkurses mitunterzeichnet.
-
-## VI. Andere Weiterbildungsveranstaltungen
-
-### Art. 55 <a id="art-55"></a>
-
-14
-
-## VII. Schlussbestimmungen
-
-### Art. 56 <a id="art-56"></a>
-
-Unredlichkeiten Bei Unredlichkeiten, insbesondere bei Gebrauch unerlaubter Hilfsmittel bei Qualifikationsschritten, Vorprüfungen und Diplomprüfungen sowie bei Diplom- und Projektarbeiten können Prüfungen, Qualifikationsschritte und Arbeiten ganz oder teilweise für «nicht bestanden» erklärt werden.
-
-### Art. 57 <a id="art-57"></a>
-
-Verhinderung Wer eine Prüfung aus wichtigen Gründen nicht antreten oder vollenden kann, hat die Leitung eines Diplomstudiengangs, eines Nachdiplomstudiums oder eines Nachdiplomkurses umgehend zu informieren und bei Krankheit oder Unfall ein Arztzeugnis beizulegen.
-
-### des Kantons Luzern schriftlich und be-
-
-#### Art. 58 <a id="art-58"></a>
-
-Rechtsmittel
-
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^art_58-1] beim Bildungs- und Kulturdepartement[^art_58-2] gründet Verwaltungsbeschwerde geführt werden.
-
-<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
-
-[^art_58-1]: SRL Nr. 40
-[^art_58-2]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
-
-#### Art. 59 <a id="art-59"></a>
-
-15
-
-e. Reglement über die Nachdiplomkurse «Integrierte Managementsysteme», «Total Quality Management» und «Business Excellence» an der HSW Luzern vom 5. Juni 2001<sup>9</sup> f. Reglement über den Nachdiplomkurs «Leadership – Business Ethics – Senior Management Development» an der HSW Luzern vom 5. Juni 2001 <sup>10</sup>
-
-#### Art. 60 <a id="art-60"></a>
-
-Übergangsbestimmungen Studierende, die ihre Diplomstudien, ihr Nachdiplomstudium oder ihren Nachdiplomkurs gestützt auf bisher geltende Ausbildungsreglemente des Kantons Luzern begonnen haben, beenden ihre Ausbildung gestützt auf diese Rechtsgrundlagen. Enthält das neue Recht mildere Regelungen, werden diese angewendet.
-
-#### Art. 61 <a id="art-61"></a>
-
-Inkrafttreten Die Aufnahme- und Prüfungsordnung tritt am 1. Oktober 2001 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 24. August 2001
-
-Im Namen des Fachhochschulrates Der Präsident: Dr. Andreas Lauterburg Der Sekretär: lic. phil. Joseph Baumann
-
-<sup>8</sup> <sup>Dieses Reglement wurde weder im Luzerner Kantonsblatt noch in der Systematischen Rechtssammlung</sup> des Kantons Luzern publiziert.
-
-<sup>9</sup> <sup>Dieses Reglement wurde weder im Luzerner Kantonsblatt noch in der Systematischen Rechtssammlung</sup> des Kantons Luzern publiziert.
-
-<sup>10</sup> <sup>Dieses Reglement wurde weder im Luzerner Kantonsblatt noch in der Systematischen Rechtssammlung</sup> des Kantons Luzern publiziert.
+Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Die Leiterin Rechtsdienst: Marija Bucher-Djordjevic
