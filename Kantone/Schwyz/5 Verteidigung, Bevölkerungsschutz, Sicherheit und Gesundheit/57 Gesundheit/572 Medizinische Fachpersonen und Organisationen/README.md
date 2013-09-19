@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [572.211](572.211%20Vollzugsverordnung%20zur%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%E2%80%A6%20%28H%C3%B6VV%29.md) | Vollzugsverordnung zur Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung | HöVV | 2006-01-13 | 2006-01-13 |
+| [572.211](572.211%20Vollzugsverordnung%20zur%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%E2%80%A6%20%28H%C3%B6VV%29.md) | Vollzugsverordnung zur Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung | HöVV | 2006-01-13 | 2013-09-20 |
