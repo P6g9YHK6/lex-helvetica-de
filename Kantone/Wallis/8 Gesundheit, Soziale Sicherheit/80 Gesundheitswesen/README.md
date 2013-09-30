@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [800.001](800.001%20Verordnung%20%C3%BCber%20das%20elektronische%20Informationsaustauschsystem%20im%20Gesundheitswesen.md) | Verordnung über das elektronische Informationsaustauschsystem im Gesundheitswesen |  | 2013-10-01 | 2013-10-01 |
 | [800.1](800.1%20Gesundheitsgesetz%20%28GG%29.md) | Gesundheitsgesetz | GG | 2004-01-01 | 2012-01-01 |
 | [800.10](800.10%20Gesetz%20%C3%BCber%20die%20Krankenanstalten%20und%20-institutionen%20%28GKAI%29.md) | Gesetz über die Krankenanstalten und -institutionen | GKAI | 2004-07-16 | 2012-01-01 |
 | [800.100](800.100%20Verordnung%20%C3%BCber%20das%20Spital%20Wallis.md) | Verordnung über das Spital Wallis |  | 2012-01-01 | 2012-01-01 |
