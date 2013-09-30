@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [951.1](951.1%20Gesetz%20%C3%BCber%20die%20Thurgauer%20Kantonalbank%20%28TKB-G%29.md) | Gesetz über die Thurgauer Kantonalbank | TKB-G | 1996-01-01 | 2011-10-01 |
+| [951.1](951.1%20Gesetz%20%C3%BCber%20die%20Thurgauer%20Kantonalbank%20%28TKB-G%29.md) | Gesetz über die Thurgauer Kantonalbank | TKB-G | 1996-01-01 | 2013-10-01 |
