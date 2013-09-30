@@ -4,98 +4,153 @@ nr: "541"
 title: "Reglement der Theologischen Fakultät der Universität Luzern"
 short: "Fakultätsreglement TF"
 link: "https://srl.lu.ch/app/de/texts_of_law/541"
-version_date: "2012-02-01"
+version_date: "2013-10-01"
 type: "Reglement"
 adopted: "2024-10-18"
 in_force_since: "2003-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 541 Reglement der Fakultät I für Römisch-katholische Theologie der Universität Luzern (Fakultätsreglement) 
+# Reglement der Fakultät I für Römisch-katholische Theologie der Universität Luzern
 
-## vom 12. Dezember 2011* (Stand 1. Februar 2012)
+(Fakultätsreglement)
+
+vom 25.06.2013 (Stand 01.10.2013)
 
 Die Fakultät I für Römisch-katholische Theologie der Universität Luzern,
 
-gestützt auf § 18 Absatz 2a des Statuts der Universität Luzern vom 12. Dezember 2001[^vom_12_dezember_2011_stand_1_februar_201-1]
+gestützt auf § 18 Absatz 2a des Statuts der Universität Luzern vom 12. Dezember 2001[^preamble-1],
 
 beschliesst:
 
-[^vom_12_dezember_2011_stand_1_februar_201-1]: SRL Nr. 539c
+[^preamble-1]: SRL Nr. [539c](https://srl.lu.ch/data/539c/de)
 
-## I. Allgemeines
+## 1 Allgemeines
 
-### ,
+### § 1 Zweck und Gegenstand <a id="art-1"></a>
 
-#### § 1 <a id="art-1"></a>
+<sup>1</sup> Dieses Reglement ordnet Aufgaben und Organisation der Fakultät I für Römisch-katholische Theologie der Universität Luzern (nachfolgend Fakultät).
 
-Zweck und Gegenstand Dieses Reglement ordnet Aufgaben und Organisation der Fakultät I für Römischkatholische Theologie der Universität Luzern (nachfolgend Fakultät).
+### § 2 Tätigkeit der Fakultät <a id="art-2"></a>
 
-#### § 2 <a id="art-2"></a>
+<sup>1</sup> Die Fakultät arbeitet in der Erfüllung ihrer Aufgaben insbesondere mit den anderen Fakultäten der Universität, mit den Fachhochschulen der Region sowie mit anderen Fakultäten des In- und Auslands zusammen und schliesst entsprechende Vereinbarungen ab.
 
-2
+<sup>2</sup> Sie kann sich zur Erfüllung ihrer Aufgaben in Lehre, Forschung, Weiterbildung, Nachwuchsförderung und Dienstleistung in Institute, Seminare und andere Organisationseinheiten gliedern; diese werden in besonderen Reglementen geordnet.
 
-## II. Organisation der Fakultät
+## 2 Organisation der Fakultät
 
-## 1. Gliederung
+### 2.1 Gliederung
 
-### § 3 <a id="art-3"></a>
+#### § 3 Angehörige der Fakultät <a id="art-3"></a>
 
-Angehörige der Fakultät Der Fakultät gehören an: a. Das Professorenkollegium, das sich aus ordentlichen, ausserordentlichen und emeritierten Professorinnen und Professoren sowie aus Gast- und Assistenzprofessorinnen und -professoren zusammensetzt, b. administrative Mitarbeitende, c. Privatdozentinnen, d. Oberassistierende und Assistierende, e. Lehrbeauftragte, f. Forschungsbeauftragte, g.  Forschungsmitarbeitende, h. freie Mitarbeiterinnen und Mitarbeiter, i. immatrikulierte Studierende der Universität Luzern, welche für ein Vollstudium oder für ein von der Fakultät angebotenes Hauptfach oder für einen Weiterbildungsstudiengang an der Universität immatrikuliert sind, j. Austauschstudierende, welche durch Universitätsrecht den Studierenden gemäss Unterabsatz i gleichgestellt sind.
+<sup>1</sup> Der Fakultät gehören an:
 
-### § 4 <a id="art-4"></a>
+- a. Das Professorenkollegium, das sich aus ordentlichen, ausserordentlichen und emeritierten Professorinnen und Professoren sowie aus Gast- und Assistenzprofessorinnen und -professoren zusammensetzt,
+- b. administrative Mitarbeitende,
+- c. Privatdozentinnen und Privatdozenten,
+- d. Oberassistierende und Assistierende,
+- e. Lehrbeauftragte,
+- f. Forschungsbeauftragte,
+- g. Forschungsmitarbeitende,
+- h. freie Mitarbeiterinnen und Mitarbeiter,
+- i. immatrikulierte Studierende der Universität Luzern, welche für ein Vollstudium oder für ein von der Fakultät angebotenes Hauptfach oder für einen Weiterbildungsstudiengang an der Universität immatrikuliert sind,
+- j. Austauschstudierende, welche durch Universitätsrecht den Studierenden gemäss Unterabsatz i gleichgestellt sind.
 
-Gliederung der Fakultät
+#### § 4 Gliederung der Fakultät <a id="art-4"></a>
 
-<sup>1</sup> Die Fakultät umfasst Professuren aus der Biblischen, der Historischen, der Systematischen und der Praktischen Theologie sowie aus der Philosophie.
+<sup>1</sup> Die Fakultät umfasst Professuren aus der Biblisch-historischen, der Systematischen und der Praktischen Theologie sowie aus der Philosophie.
 
-<sup>2</sup> Der Fakultät sind zugeordnet beziehungsweise angegliedert: a. das Institut für Jüdisch-Christliche Forschung, b. das Institut für Sozialethik, c. das Ökumenische Institut, d. das Religionspädagogische Institut, e. das Theologische Seminar Dritter Bildungsweg, f. das Institut für kirchliche Weiterbildung, g. weitere fakultäre, interfakultäre, disziplinäre und interdisziplinäre Organisationseinheiten.
+<sup>2</sup> Der Fakultät sind folgende Institute und Organisationseinheiten zugeordnet beziehungsweise angegliedert:
 
-### 3
+- a. das Institut für Jüdisch-Christliche Forschung,
+- b. das Institut für Sozialethik,
+- c. das Ökumenische Institut,
+- d. das Religionspädagogische Institut,
+- e. das Theologische Seminar Dritter Bildungsweg,
+- f. das Institut für kirchliche Weiterbildung,
+- g. weitere fakultäre, interfakultäre, disziplinäre und interdisziplinäre Organisationseinheiten.
 
-#### § 5 <a id="art-5"></a>
+<sup>3</sup> Die Fakultät kann zur Wahrnehmung ihrer Aufgaben Kommissionen bilden.
 
-## 2. Dekanin oder Dekan
+#### § 5 Organe <a id="art-5"></a>
 
-### § 6 <a id="art-6"></a>
+<sup>1</sup> Organe der Fakultät sind:
 
-Wahl und Amtsdauer
+- a. die Fakultätsversammlung,
+- b. die Dekanin oder der Dekan.
 
-<sup>1</sup> Die Dekanin oder der Dekan wird von der Fakultätsversammlung für eine Amtsdauer von zwei Jahren gewählt. Die Wiederwahl ist möglich.
+### 2.2 Dekanin oder Dekan
 
-<sup>2</sup> Die Fakultätsversammlung wählt auf Antrag der Dekanin oder des Dekans mindestens eine Prodekanin oder einen Prodekan.
+#### § 6 Wahl und Amtsdauer <a id="art-6"></a>
 
-### § 7 <a id="art-7"></a>
+<sup>1</sup> Die Dekanin oder der Dekan wird von der Fakultätsversammlung für eine Amtsdauer von zwei Jahren gewählt. Die Wiederwahl ist möglich. Wahl und Wiederwahl unterliegen der Genehmigung durch die Rektorin oder den Rektor.
 
-Aufgaben und Zuständigkeiten
+<sup>2</sup> Die Fakultätsversammlung wählt auf Antrag der Dekanin oder des Dekans eine Prodekanin oder einen Prodekan.
 
-<sup>1</sup> Die Dekanin oder der Dekan leitet die Fakultät. a. Sie oder er trägt die Verantwortung für die Umsetzung des Leitbildes, für die Personalführung, für die Finanzen und für die interne wie die externe Kommunikation. Sie trifft in diesen Bereichen die notwendigen Anordnungen und erlässt Weisungen, b. sie oder er vertritt die Fakultät in der Universität und nach aussen, c. sie oder er kann allen Angehörigen der Fakultät Aufträge erteilen, d. sie oder er betraut Angehörige der Fakultät mit der Wahrnehmung von Teilaufgaben, e. sie oder er beaufsichtigt die Verantwortlichen der Studiengänge (Lehre) und der Institute (Forschung), f.  sie oder er ist die oder der Vorsitzende der Fakultätsversammlung, g. sie oder er erlässt Sanktionen gegenüber Angehörigen der Fakultät, welche ihre Pflichten verletzen oder den Interessen der Fakultät zuwiderhandeln.
+#### § 7 Aufgaben und Zuständigkeiten <a id="art-7"></a>
+
+<sup>1</sup> Die Dekanin oder der Dekan leitet die Fakultät.
+
+- a. Sie oder er trägt die Verantwortung für die Umsetzung des Leitbildes und der Strategie, für die Personalführung, für die Finanzen und für die interne wie die externe Kommunikation. Sie oder er trifft in diesen Bereichen die notwendigen Anordnungen und erlässt Weisungen,
+- b. sie oder er vertritt die Fakultät in der Universität und nach aussen,
+- c. sie oder er kann allen Angehörigen der Fakultät Aufträge erteilen,
+- d. sie oder er betraut Angehörige der Fakultät mit der Wahrnehmung von Teilaufgaben,
+- e. sie oder er beaufsichtigt die Verantwortlichen der Studiengänge (Lehre) und der Institute (Forschung),
+- f. sie oder er ist die oder der Vorsitzende der Fakultätsversammlung,
+- g. sie oder er ist die oder der Vorsitzende des Fakultätsausschusses,
+- h. sie oder er erlässt Sanktionen gegenüber Angehörigen der Fakultät, welche ihre Pflichten verletzen oder den Interessen der Fakultät zuwiderhandeln.
 
 <sup>2</sup> Die Dekanin oder der Dekan ist von der Hälfte der Lehrverpflichtung entlastet.
 
-### § 8 <a id="art-8"></a>
+<sup>3</sup> Die Prodekanin oder der Prodekan nimmt folgende Aufgaben wahr:
 
-Administration
+- a. Vertretung der Dekanin oder des Dekans bei Anlässen und Veranstaltungen sowie in universitären Gremien,
+- b. Stellvertretung der Dekanin oder des Dekans bei Abwesenheit,
+- c. Ansprechperson für Medienschaffende zu generellen Fragen der Fakultät bei Abwesenheit der Dekanin oder des Dekans.
 
-<sup>1</sup> Zum Dekanat gehören die Verantwortlichen der Verwaltungsaufgaben, insbesondere die Fakultätsmanagerin oder der Fakultätsmanager und die Studiengangsverantwortlichen. Die Dekanin oder der Dekan ist zuständig für die interne Organisation dieser Dienste.
+#### § 8 Administration <a id="art-8"></a>
 
-<sup>2</sup> Die Fakultätsmanagerin oder der Fakultätsmanager unterstützt die Dekanin oder den Dekan in den Leitungsaufgaben der Fakultät. Näheres wird im Pflichtenheft geregelt.
+<sup>1</sup> Zum Dekanat gehören die Verantwortlichen der Verwaltungsaufgaben. Die Dekanin oder der Dekan legt die interne Organisation dieser Dienste fest.
 
-### § 9 <a id="art-9"></a>
+#### § 9 Fakultätsmanagerin oder Fakultätsmanager <a id="art-9"></a>
 
-4
+<sup>1</sup> Die Fakultätsmanagerin oder der Fakultätsmanager berät und unterstützt die Dekanin oder den Dekan in organisatorischen, personellen, strategischen und operativen Angelegenheiten.
 
-c.  die Organisation der Prüfungen, d.  die Überprüfung der Studienleistungen, e.  die Information von Studieninteressentinnen und -interessenten.
+<sup>2</sup> Sie oder er nimmt folgende Aufgaben wahr:
+
+- a. Vertretung der Fakultät in universitären Arbeitsgruppen,
+- b. Koordination der Öffentlichkeitsarbeit der Fakultät,
+- c. Koordination der Studierendenwerbung,
+- d. Leitung des administrativen Personals des Dekanats,
+- e. weitere Aufgaben gemäss Stellenbeschrieb.
+
+#### § 10 Studienleiterinnen oder Studienleiter <a id="art-10"></a>
+
+<sup>1</sup> Die Studienleiterinnen oder die Studienleiter entscheiden über Anträge der Studierenden im Bereich der jeweiligen Studien- und Prüfungsordnungen auf der Bachelor- und Masterstufe.
+
+<sup>2</sup> Ihnen obliegen insbesondere
+
+- a. die Information und Beratung der Studierenden,
+- b. die Organisation und Durchführung der Einführungstage,
+- c. die Organisation der Prüfungen,
+- d. die Überprüfung der Studienleistungen,
+- e. die Information von Studieninteressentinnen und -interessenten.
 
 <sup>3</sup> In ihrer Amtsführung sind die Studienleiterinnen oder die Studienleiter der Dekanin oder dem Dekan unterstellt.
 
-## 3. Fakultätsversammlung
+### 2.3 Fakultätsversammlung
 
-### § 10 <a id="art-10"></a>
+#### § 11 Zusammensetzung <a id="art-11"></a>
 
-Zusammensetzung
+<sup>1</sup> Der Fakultätsversammlung gehören als Mitglieder an:
 
-<sup>1</sup> Der Fakultätsversammlung gehören als Mitglieder an: a. alle ordentlichen und ausserordentlichen Professorinnen und Professoren, b. SNF-Förderprofessorinnen und -professoren, c. eine Vertreterin oder ein Vertreter der Assistenzprofessorinnen und -professoren, der Privatdozentinnen und -dozenten sowie der anderen Lehr- und Forschungsbeauftragten, d. zwei Vertreterinnen oder Vertreter der Oberassistentinnen und -assistenten sowie der Assistentinnen und Assistenten, e. zwei stimmberechtigte Vertreterinnen oder Vertreter der Studierenden, f. eine Vertreterin oder ein Vertreter des administrativen und technischen Personals, g. die Leiterin oder der Leiter des Theologischen Seminars Dritter Bildungsweg und des Instituts für kirchliche Weiterbildung.
+- a. alle ordentlichen und ausserordentlichen Professorinnen und Professoren,
+- b. SNF-Förderprofessorinnen und -professoren,
+- c. eine Vertreterin oder ein Vertreter der Assistenzprofessorinnen und -professoren, der Privatdozentinnen und -dozenten sowie der anderen Lehr- und Forschungsbeauftragten,
+- d. zwei Vertreterinnen oder Vertreter der Oberassistentinnen und -assistenten sowie der Assistentinnen und Assistenten,
+- e. zwei Vertreterinnen oder Vertreter der Studierenden,
+- f. eine Vertreterin oder ein Vertreter des administrativen und technischen Personals,
+- g. die Leiterin oder der Leiter des Theologischen Seminars Dritter Bildungsweg und des Instituts für kirchliche Weiterbildung.
 
 <sup>2</sup> Die Fakultätsmanagerin oder der Fakultätsmanager nimmt mit beratender Stimme an den Sitzungen teil.
 
@@ -103,15 +158,31 @@ Zusammensetzung
 
 <sup>4</sup> Soweit nicht anders geregelt, sind alle Mitglieder der Fakultätsversammlung in den behandelten Geschäften stimmberechtigt.
 
-### § 11 <a id="art-11"></a>
+<sup>5</sup> Professurvertreterinnen und Professurvertreter nehmen mit beratender Stimme an den Sitzungen teil.
 
-5
+<sup>6</sup> Die Fakultätsversammlung kann weitere Vertreterinnen oder Vertreter der Studierenden mit beratender Stimme zur Fakultätsversammlung zulassen.
 
-– befindet über die Erteilung oder den Entzug von veniae legendi und stellt Anträge an den Senat, – befindet über die Ernennung von Titularprofessuren und Honorarprofessuren und stellt entsprechende Anträge an den Senat, – wählt die Dekanin oder den Dekan und die Prodekaninnen und Prodekane, – beschliesst über Kooperationen, – kann mit einem Quorum von zwei Dritteln der stimmberechtigten Mitglieder Entscheidungen und Weisungen der Dekanin oder des Dekans aufheben.
+#### § 12 Aufgaben und Zuständigkeiten <a id="art-12"></a>
 
-### § 12 <a id="art-12"></a>
+<sup>1</sup> Die Fakultätsversammlung verfügt über eigenständige Rechte und Pflichten. Sie
 
-Sitzungen
+- a. erlässt das Leitbild und die Strategie der Fakultät,
+- b. wählt die Dekanin oder den Dekan,
+- c. wählt auf Antrag der Dekanin oder des Dekans den Prodekan oder die Prodekanin,
+- d. verleiht Doktorate und Ehrendoktorate,
+- e. nimmt das Recht der akademischen Selbstergänzung wahr,
+- f. führt Berufungsverfahren durch und stellt Anträge an den Senat,
+- g. wählt Mitglieder von Berufungskommissionen und, unter Vorbehalt von § 16 Absatz 2l des Universitätsstatuts, deren Vorsitzende,
+- h. wählt die Mitglieder der Kommission Lehre und Prüfung, Forschung sowie Weiterbildung,
+- i. befindet über Anträge zur Schaffung, Veränderung und Aufhebung von Studiengängen und Instituten,
+- j. verabschiedet Studien- und Prüfungsordnungen und stellt entsprechende Anträge an den Senat,
+- k. befindet über die Erteilung oder den Entzug von veniae legendi und stellt Anträge an den Senat,
+- l. befindet über die Ernennung von Titularprofessuren und Honorarprofessuren und stellt entsprechende Anträge an den Senat,
+- m. beschliesst über Kooperationen,
+- n. genehmigt Lehraufträge,
+- o. beschliesst über den Budgetentwurf zuhanden von Rektorin oder Rektor.
+
+#### § 13 Sitzungen <a id="art-13"></a>
 
 <sup>1</sup> Die Fakultät führt Sitzungen nach Bedarf durch.
 
@@ -121,13 +192,11 @@ Sitzungen
 
 <sup>4</sup> Die Sitzungen werden protokolliert. Zirkularbeschlüsse werden in der nächstfolgenden Sitzung bekannt gegeben und als solche im Protokoll vermerkt.
 
-### § 13 <a id="art-13"></a>
+#### § 14 Beschlussfassung <a id="art-14"></a>
 
-Beschlussfassung
+<sup>1</sup> Die Fakultätsversammlung ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder anwesend ist.
 
-<sup>1</sup> Die Fakultätsversammlung ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigen Mitglieder anwesend ist.
-
-<sup>2</sup> Die Fakultätsversammlung beschliesst mit  einfacher Mehrheit der abgegebenen Stimmen. Enthaltungen werden nicht mitgezählt.
+<sup>2</sup> Die Fakultätsversammlung beschliesst mit einfacher Mehrheit der abgegebenen Stimmen. Enthaltungen werden nicht mitgezählt.
 
 <sup>3</sup> Die Fakultätsversammlung kann in dringlichen Fällen Zirkulationsbeschlüsse fällen.
 
@@ -141,41 +210,111 @@ Beschlussfassung
 
 <sup>8</sup> Auf Verlangen eines Mitglieds der Fakultätsversammlung muss eine geheime Abstimmung durchgeführt werden.
 
-<sup>9</sup> Einer Mehrheit von zwei Dritteln der Stimmen bedürfen: a.  Verleihung von Ehrendoktoraten, b.  Aufhebung von Richtlinien und Weisungen der Dekanin oder des Dekans. 6
+<sup>9</sup> Einer Mehrheit von zwei Dritteln der Stimmen bedürfen:
 
-## III. Kommissionen und Delegationen
+- a. Verleihung von Ehrendoktoraten,
+- b. Aufhebung von Richtlinien und Weisungen der Dekanin oder des Dekans.
 
-### § 14 <a id="art-14"></a>
+### 2.4 Fakultätsausschuss
 
-Kommissionen
+#### § 15 <a id="art-15"></a>
 
-<sup>1</sup> Die Fakultätsversammlung kann zur Wahrnehmung besonderer Aufgaben ständige und nichtständige Kommissionen einsetzen, die durch Mitglieder der verschiedenen Gruppierungen in der Fakultätsversammlung zusammengesetzt werden.
+<sup>1</sup> Dem Fakultätsausschuss gehören an:
 
-<sup>2</sup> Die Fakultätsversammlung weist den Kommissionen Aufgaben zu und nimmt von ihnen Anträge und Tätigkeitsberichte entgegen.
+- a. die Dekanin oder der Dekan,
+- b. die Prodekanin oder der Prodekan,
+- c. die Fakultätsmanagerin oder der Fakultätsmanager.
 
-### § 15 <a id="art-15"></a>
+<sup>2</sup> Der Fakultätsausschuss unterstützt und berät die Dekanin oder den Dekan in der Leitung der Fakultät.
 
-Delegationen
+### 2.5 Ständige Kommissionen «Lehre und Prüfung», «Forschung» sowie «Weiterbildung»
 
-<sup>1</sup> Die Fakultätsversammlung kann im Einvernehmen mit der Dekanin oder dem Dekan zur Wahrnehmung der Interessen der Fakultät in ausserfakultären Gremien oder Institutionen Angehörige der Fakultät mit einer Delegation betrauen.
+#### § 16 Grundsatz <a id="art-16"></a>
+
+<sup>1</sup> Die Fakultät setzt entsprechend ihren Hauptaufgaben drei ständige Kommissionen ein:
+
+- a. Kommission «Lehre und Prüfung»,
+- b. Kommission «Forschung»,
+- c. Kommission «Weiterbildung».
+
+#### § 17 Kommission «Lehre und Prüfung» <a id="art-17"></a>
+
+<sup>1</sup> Die Kommission setzt sich aus drei bis fünf Mitgliedern zusammen. Es sind alle Gruppierungen vertreten (Professorinnen und Professoren, Mittelbau, Studierende).
+
+<sup>2</sup> Die Mehrheit der Kommissionsmitglieder gehört der Fakultätsversammlung an.
+
+<sup>3</sup> Die Kommission ernennt die Vorsitzende oder den Vorsitzenden.
+
+<sup>4</sup> Für die Behandlung von Wiedererwägungsgesuchen gegen Prüfungen wird eine Unterkommission ohne Beteiligung der Studierenden gebildet.
+
+<sup>5</sup> Die Kommission nimmt folgende Aufgaben wahr: Sie
+
+- a. ist zuständig für die Qualitätssicherung in der Lehre, inklusive der Weiterentwicklung der Evaluationsinstrumente für die Lehre.
+- b. wahrt die Gesamtübersicht über die Studiengänge, namentlich die Überprüfung der Studien- und Prüfungsordnungen der Fakultät sowie die Erarbeitung von Vorschlägen zu Neuregelungen der Studien- und Prüfungsordnungen, der Rahmenstudienordnungen oder der Wegleitungen zuhanden der Fakultätsversammlung,
+- c. koordiniert das Studienangebot,
+- d. evaluiert neue Studienangebote,
+- e. erarbeitet und überprüft die Prüfungsstandards und passt diese gegebenenfalls an,
+- f. beurteilt Wiedererwägungsgesuche gegen Prüfungen,
+- g. ist zuständig bei Verdacht auf Plagiate im Bereich der Lehre, leitet die notwendigen Überprüfungen ein und verfügt über allfällige Sanktionen.
+
+<sup>6</sup> Der oder die Vorsitzende informiert die Mitglieder der Fakultätsversammlung periodisch über die Tätigkeit der Kommission.
+
+#### § 18 Kommission «Forschung» <a id="art-18"></a>
+
+<sup>1</sup> Die Kommission setzt sich aus jenen drei Mitgliedern zusammen, die die Fakultät gleichzeitig in der universitären Forschungskommission (Foko) vertreten.
+
+<sup>2</sup> Sie ernennt die Vorsitzende oder den Vorsitzenden.
+
+<sup>3</sup> Die Kommission nimmt folgende Aufgaben wahr: Sie
+
+- a. koordiniert die Forschungsaktivitäten innerhalb der Fakultät,
+- b. stellt die Forschungsschwerpunkte und -resultate der Fakultät in geeigneter Art und Weise dar.
+
+<sup>4</sup> Der oder die Vorsitzende informiert die Mitglieder der Fakultätsversammlung periodisch über die Tätigkeit der Kommission.
+
+#### § 19 Kommission «Weiterbildung» <a id="art-19"></a>
+
+<sup>1</sup> Die Kommission setzt sich aus 3 bis 5 Mitgliedern zusammen.
+
+<sup>2</sup> Sie ernennt die Vorsitzende oder den Vorsitzenden.
+
+<sup>3</sup> Die Kommission nimmt folgende Aufgaben wahr: Sie
+
+- a. überprüft die Weiterbildungs- und Dienstleistungsangebote der Theologischen Fakultät und entwickelt diese weiter,
+- b. erarbeitet entsprechende Vorschläge und Konzepte zuhanden der Fakultätsversammlung,
+- c. koordiniert die Weiterbildungsangebote,
+- d. sorgt für eine adäquate Qualitätssicherung.
+
+<sup>4</sup> Der oder die Vorsitzende informiert die Mitglieder der Fakultätsversammlung periodisch über die Tätigkeit der Kommission.
+
+### 2.6 Weitere Arbeitsgruppen und Delegationen
+
+#### § 20 Arbeitsgruppen <a id="art-20"></a>
+
+<sup>1</sup> Der Fakultätsausschuss kann zur Wahrnehmung besonderer Aufgaben nichtständige Arbeitsgruppen einsetzen.
+
+<sup>2</sup> Der Fakultätsausschuss weist den Arbeitsgruppen Aufgaben zu und nimmt von ihnen Anträge und Tätigkeitsberichte entgegen.
+
+#### § 21 Delegationen <a id="art-21"></a>
+
+<sup>1</sup> Die Dekanin oder der Dekan kann einzelne Aufgaben zur Wahrnehmung der Interessen der Fakultät in ausserfakultären Gremien oder Institutionen an Angehörige der Fakultät delegieren.
 
 <sup>2</sup> Delegierte Personen sind verpflichtet, in den Gremien oder Institutionen, in die sie entsandt sind, die Interessen und Anliegen der Fakultät einzubringen und zu vertreten.
 
 <sup>3</sup> Sie erstatten der Dekanin oder dem Dekan regelmässig Bericht.
 
-### § 16 <a id="art-16"></a>
+## 3 Information und Vertraulichkeit
 
-7
-
-## IV. Information und Vertraulichkeit
-
-### § 17 <a id="art-17"></a>
+### § 22 <a id="art-22"></a>
 
 <sup>1</sup> Die Sitzungen der Organisationseinheiten der Fakultät sind nicht öffentlich.
 
-<sup>2</sup> Beschlüsse der Fakultätsversammlung und Nachrichten anderer fakultärer und universitärer Organe werden den Betroffenen, den Beteiligten und den Interessierten mitgeteilt. Die Verantwortung für die Information ist wie folgt zugewiesen: – Die Dekanin oder der Dekan sorgt für die Information von Antragstellenden, der Universitätsorgane, der Lehrbeauftragten und der Mitarbeitenden des Dekanats. Darüber hinaus ist sie oder er verantwortlich für die Information Dritter (Öffentlichkeit, kirchliche Kontaktpersonen, Drittmittelgeber usw.). – Institutsleiterinnen und -leiter, Professorinnen und Professoren, Gruppenvertreterinnen und -vertreter und Fachbereichsverantwortliche sind verpflichtet, alle Betroffenen ihrer Verantwortungsbereiche zu informieren.
+<sup>2</sup> Beschlüsse der Fakultätsversammlung und Nachrichten anderer fakultärer und universitärer Organe werden den Betroffenen, den Beteiligten und den Interessierten mitgeteilt. Die Verantwortung für die Information ist wie folgt zugewiesen:
 
-<sup>3</sup> Studiengangsverantwortliche sind zuständig für die Information der Studierenden, der Lehrbeauftragten und der zugeordneten Gremien.
+- a. Die Dekanin oder der Dekan sorgt für die Information von Antragstellenden, der Universitätsorgane, der Lehrbeauftragten und der Mitarbeitenden des Dekanats. Darüber hinaus ist sie oder er verantwortlich für die Information Dritter (Öffentlichkeit, kirchliche Kontaktpersonen, Drittmittelgeber usw.).
+- b. Institutsleiterinnen und -leiter, Professorinnen und Professoren, Gruppenvertreterinnen und -vertreter und Fachbereichsverantwortliche sind verpflichtet, alle Betroffenen ihrer Verantwortungsbereiche zu informieren.
+
+<sup>3</sup> Studiengangverantwortliche sind zuständig für die Information der Studierenden, der Lehrbeauftragten und der zugeordneten Gremien.
 
 <sup>4</sup> Liegen schützenswerte Interessen vor, so sind Mitglieder der Fakultätsversammlung wie auch alle anderen Mitarbeitenden und die Studierenden zu Stillschweigen verpflichtet. Beispiele sind Angelegenheiten von Studierenden, Personalangelegenheiten, Berufungen, Stellungnahmen und Meinungsäusserungen in der Fakultätsversammlung, Evaluationsergebnisse oder Vorgänge im Zusammenhang mit Konflikten.
 
@@ -183,16 +322,22 @@ Delegationen
 
 <sup>6</sup> Akten der Fakultätsversammlung, die schützenswerte Angaben enthalten, dürfen nicht an Dritte weitergegeben werden. Das Gleiche gilt für Akten zu Geschäften, über die noch kein Beschluss gefasst ist.
 
-<sup>7</sup> Nichterfüllen der Informationspflicht oder Missachtung der Vertraulichkeit gelten für Mitarbeitende der Universität als Verletzung einer Dienstpflicht im Sinne von § 13 des Personalgesetzes<sup>3</sup>  und können entsprechende Sanktionen nach sich ziehen. Stehen Urhebende von Indiskretionen nicht in einem Arbeitsverhältnis mit der Universität, so kann die Dekanin oder der Dekan sie befristet oder für immer aus der Fakultätsversammlung ausschliessen.
+<sup>7</sup> Nichterfüllen der Informationspflicht oder Missachtung der Vertraulichkeit gilt für Mitarbeitende der Universität als Verletzung einer Dienstpflicht im Sinne von § 13 des Personalgesetzes[^art_22-1] und kann entsprechende Sanktionen nach sich ziehen. Stehen Urhebende von Indiskretionen nicht in einem Arbeitsverhältnis mit der Universität, so kann die Dekanin oder der Dekan sie befristet oder unbefristet aus der Fakultätsversammlung ausschliessen.
 
-<sup>3</sup> <sup>SRL Nr. 51</sup> 8
+[^art_22-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
 
-## V. Schlussbestimmungen
+## 4 Schlussbestimmungen
 
-### § 18 <a id="art-18"></a>
+### § 23 Aufhebung bisherigen Rechts <a id="art-23"></a>
 
-Aufhebung bisherigen Rechts Das Reglement der Fakultät I für Römisch-katholische Theologie der Universität Luzern wird aufgehoben. vom 9. Dezember 2008[^art_18-1]
+<sup>1</sup> Das Reglement der Fakultät I für Römisch-katholische Theologie der Universität Luzern (Fakultätsreglement) vom 12. Dezember 2011[^art_23-1] wird aufgehoben.
 
-[^art_18-1]: G 2009 22 (SRL Nr. 541)
+[^art_23-1]: G 2012 37 (SRL Nr. [541](https://srl.lu.ch/data/541/de))
 
-### § 19 <a id="art-19"></a>
+### § 24 Inkrafttreten <a id="art-24"></a>
+
+<sup>1</sup> Das Reglement tritt am 1. Oktober 2013 in Kraft.[^art_24-1] Es ist zu veröffentlichen.
+
+[^art_24-1]: Vom Senat genehmigt am 2. September 2013.
+
+G 2013 427
