@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [162.410](162.410%20Verordnung%20betreffend%20Ferien%20und%20Urlaub%20der%20Mitarbeiterinnen%E2%80%A6%20%28Ferien-%20und%20Urlaubsverordnung%29.md) | Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | Ferien- und Urlaubsverordnung | 2005-01-01 | 2012-01-01 |
 | [162.420](162.420%20Verordnung%20%C3%BCber%20den%20Schwangerschafts-%20und%20Mutterschaftsurlaub%20%28SMUV%29.md) | Verordnung über den Schwangerschafts- und Mutterschaftsurlaub | SMUV | 2005-03-26 | 2011-07-10 |
 | [162.500](162.500%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20sexueller%20Bel%C3%A4stigung%20am%20Arbeitsplatz.md) | Verordnung über den Schutz vor sexueller Belästigung am Arbeitsplatz |  | 2000-07-01 | 2000-07-01 |
+| [162.600](162.600%20Verordnung%20betreffend%20Meldung%20von%20Missst%C3%A4nden%20%28Whistleblowing-Verordnung%29.md) | Verordnung betreffend Meldung von Missständen | Whistleblowing-Verordnung | 2013-10-01 | 2013-10-01 |
 | [162.800](162.800%20Verordnung%20betreffend%20die%20Anstellungsbedingungen%20der%20Hilfsassistentinnen%20bzw.%20Hilfsassistenten%20sowie%E2%80%A6.md) | Verordnung betreffend die Anstellungsbedingungen der Hilfsassistentinnen bzw. Hilfsassistenten sowie der Assistentinnen und Assistenten in der Kantonalen Verwaltung Basel-Stadt |  | 2004-01-01 | 2012-01-01 |
 | [162.820](162.820%20Verordnung%20betreffend%20die%20Anstellungsbedingungen%20der%20Assistenz%C3%A4rztinnen%20und%20Assistenz%C3%A4rzte%E2%80%A6.md) | Verordnung betreffend die Anstellungsbedingungen der Assistenzärztinnen und Assistenzärzte und der Oberärztinnen und Oberärzte an staatlichen Spitälern und in Dienststellen der kantonalen Verwaltung |  | 2004-01-01 | 2011-01-01 |
 | [162.840](162.840%20Verordnung%20betreffend%20Praktikumsstellen%20f%C3%BCr%20postgraduierte%20klinische%20Psychologinnen%20und%20Psychologen%E2%80%A6.md) | Verordnung betreffend Praktikumsstellen für postgraduierte klinische Psychologinnen und Psychologen an den Spitälern des Kantons Basel-Stadt |  | 2000-07-01 | 2009-01-01 |
