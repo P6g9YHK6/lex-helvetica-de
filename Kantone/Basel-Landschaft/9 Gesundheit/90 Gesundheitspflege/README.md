@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [901](901%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2003-01-01 | 2013-04-01 |
-| [901.1](901.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen.md) | Verordnung zum Gesetz über das Gesundheitswesen |  | 1983-01-01 | 1983-01-01 |
 | [901.11](901.11%20Verordnung%20%C3%BCber%20den%20amts%C3%A4rztlichen%20Tarif%20%28Amts%C3%A4rztetarif%29.md) | Verordnung über den amtsärztlichen Tarif | Amtsärztetarif | 1995-04-01 | 1995-04-01 |
 | [901.115](901.115%20Reglement%20%C3%BCber%20die%20Kontrolle%20der%20hygienischen%20Flusswasserqualit%C3%A4t%20bei%20gut%20frequentierten%20Badepl%C3%A4tzen.md) | Reglement über die Kontrolle der hygienischen Flusswasserqualität bei gut frequentierten Badeplätzen |  | 1990-06-15 | 1990-06-15 |
 | [901.12](901.12%20Regierungsratsbeschluss%20betreffend%20Ruhegehalt%20der%20Hebammen.md) | Regierungsratsbeschluss betreffend Ruhegehalt der Hebammen |  | 1959-04-07 | 1959-04-07 |
