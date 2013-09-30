@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [817.0](817.0%20Bundesgesetz%20%C3%BCber%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde%20%28Lebensmittelgesetz%2C%20LMG%29.md) | Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) | LMG | 1995-07-01 | 2012-01-01 ([AS 2011 5227](https://fedlex.data.admin.ch/eli/oc/2011/752)) |
+| [817.0](817.0%20Bundesgesetz%20%C3%BCber%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde%20%28Lebensmittelgesetz%2C%20LMG%29.md) | Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) | LMG | 1995-07-01 | 2013-10-01 ([AS 2004 3553](https://fedlex.data.admin.ch/eli/oc/2004/480)) |
 | [817.02](817.02%20Lebensmittel-%20und%20Gebrauchsgegenst%C3%A4ndeverordnung%20%28LGV%29.md) | Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005 (LGV) | LGV | 2006-01-01 | 2013-01-01 ([AS 2012 6809](https://fedlex.data.admin.ch/eli/oc/2012/824)) |
 | [817.021.23](817.021.23%20Verordnung%20des%20EDI%20%C3%BCber%20Fremd-%20und%20Inhaltsstoffe%E2%80%A6%20%28Fremd-%20und%20Inhaltsstoffverordnung%2C%20FIV%29.md) | Verordnung des EDI vom 26. Juni 1995 über Fremd- und Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV) | FIV | 1995-07-01 | 2012-05-07 ([AS 2012 2147](https://fedlex.data.admin.ch/eli/oc/2012/278)) |
 | [817.022.101](817.022.101%20Verordnung%20des%20EDI%20%C3%BCber%20Zuckerarten%2C%20s%C3%BCsse%20Lebensmittel%20und%20Kakaoerzeugnisse.md) | Verordnung des EDI vom 23. November 2005 über Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse |  | 2006-01-01 | 2010-04-01 ([AS 2010 885](https://fedlex.data.admin.ch/eli/oc/2010/140)) |
