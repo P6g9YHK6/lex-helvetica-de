@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [854](854%20Gesetz%20%C3%BCber%20die%20Betreuung%20und%20Pflege%20im%20Alter%20%28GeBPA%29.md) | Gesetz über die Betreuung und Pflege im Alter | GeBPA | 2006-01-01 | 2013-01-01 |
 | [854.11](854.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Betreuung%20und%20Pflege%20im%20Alter%20%28Investitionsverordnung%20APH%29.md) | Verordnung zum Gesetz über die Betreuung und Pflege im Alter | Investitionsverordnung APH | 1996-01-01 | 2008-01-01 |
-| [854.13](854.13%20Verordnung%20%C3%BCber%20die%20Pflegeheimliste.md) | Verordnung über die Pflegeheimliste |  | 2005-01-01 | 2011-10-01 |
+| [854.13](854.13%20Verordnung%20%C3%BCber%20die%20Pflegeheimliste.md) | Verordnung über die Pflegeheimliste |  | 2005-01-01 | 2013-10-01 |
 | [854.14](854.14%20Vertrag%20betreffend%20Leistungen%20und%20Tarife%20bei%20Aufenthalt%20im%20Pflegeheim%20im%20Rahmen%20der%20obligatorischen%E2%80%A6.md) | Vertrag betreffend Leistungen und Tarife bei Aufenthalt im Pflegeheim im Rahmen der obligatorischen Krankenpflegeversicherung KVG | Pflegeheimtarifvertrag des Kantons Basel-Landschaft | 2006-01-01 | 2008-01-01 |
