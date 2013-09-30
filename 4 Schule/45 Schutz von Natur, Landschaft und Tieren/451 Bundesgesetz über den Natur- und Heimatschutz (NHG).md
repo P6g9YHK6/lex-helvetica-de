@@ -3,8 +3,8 @@ sr: "451"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20120101/de"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20131001/de"
+version_date: "2013-10-01"
 type: "Bundesgesetz"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (NHG)[^nhg_1-1]
 
-vom 1. Juli 1966 (Stand am 1. Januar 2012)
+vom 1. Juli 1966 (Stand am 1. Oktober 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -187,7 +187,7 @@ Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4 des Militä
 
 <sup>5</sup> Die Organisationen können ihre rechtlich selbständigen kantonalen und überkantonalen Unterorganisationen für deren örtliches Tätigkeitsgebiet generell zur Erhebung von Einsprachen und im Einzelfall zur Erhebung von Beschwerden ermächtigen.
 
-[^art_12-1]: Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst.  b Ziff. 2 tritt am 1. Juli 2010 in Kraft (siehe Ziff. III Abs. 3 der genannten Änd.). 
+[^art_12-1]: Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst.  b Ziff. 2 tritt am 1. Juli 2010 in Kraft. 
 
 ### 2. Unzulässige Beschwerden gegen den Entscheid über die Gewährung
 
@@ -199,13 +199,13 @@ Die Beschwerde gegen den Entscheid über die Gewährung eines Bundesbeitrages is
 
 ### 3. Eröffnung der Verfügung
 
-#### Art. 12b[^art_12b-1] <a id="art-12b"></a>
+#### Art. 12b[^art_12bg-1]g <a id="art-12bg"></a>
 
 <sup>1</sup> Die Behörde eröffnet den Gemeinden und Organisationen ihre Verfügungen nach Artikel 12 Absatz 1 durch schriftliche Mitteilung oder durch Veröffentlichung im Bundesblatt oder im kantonalen Publikationsorgan. Die öffentliche Auflage dauert in der Regel 30 Tage.
 
 <sup>2</sup> Sieht das Bundesrecht oder das kantonale Recht ein Einspracheverfahren vor, so sind auch die Gesuche nach Absatz 1 zu veröffentlichen.
 
-[^art_12b-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121). Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391). 
+[^art_12bg-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121). Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391). 
 
 ### 4. Verlust der Beschwerdelegitimation
 
@@ -472,7 +472,7 @@ Das Sammeln wildwachsender Pflanzen und das Fangen frei lebender Tiere zu Erwerb
 <sup>3</sup> Begründet ein anderer Erlass die Zuständigkeit einer Bundesbehörde zum Entscheid über ein Vorhaben, so erteilt diese Behörde die Ausnahmebewilligung. ...[^art_22-2].[^art_22-3]
 
 [^art_22-1]: Fassung gemäss Art. 75 Ziff. 2 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft seit 1. Nov. 1992 (AS 1992 1860; BBl 1987 II 1061). 
-[^art_22-2]: Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). 
+[^art_22-2]: Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591). 
 [^art_22-3]: Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1). 
 
 ### Fremde Tier- und Pflanzenarten: Bewilligungspflicht
@@ -615,7 +615,8 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 <sup>1</sup> Der Bund verleiht der Trägerschaft eines Parks auf Antrag der Kantone ein Parklabel, wenn der Park:
 
-- a. mit zweckmässigen Massnahmen langfristig gesichert wird; b. die Anforderungen nach Artikel 23f, 23g oder 23h und nach den Artikeln 23e, 23i Absatz 2 und 23l Buchstaben a und b erfüllt.
+- a. mit zweckmässigen Massnahmen langfristig gesichert wird;
+- b. die Anforderungen nach Artikel 23f, 23g oder 23h und nach den Artikeln 23e, 23i Absatz 2 und 23l Buchstaben a und b erfüllt.
 
 <sup>2</sup> Die Trägerschaft eines Parks mit Parklabel verleiht den Personen und Betrieben, die im Park auf nachhaltige Weise Waren herstellen oder Dienstleistungen erbringen, auf Antrag ein Produktelabel zur Kennzeichnung dieser Waren und Dienstleistungen.
 
@@ -644,7 +645,7 @@ Der Bundesrat erlässt Vorschriften über:
 - c. den Abschluss von Programmvereinbarungen und die Kontrolle der Wirksamkeit der globalen Finanzhilfen des Bundes;
 - d. die Unterstützung der wissenschaftlichen Forschung über Pärke von nationaler Bedeutung.
 
-#### Bestehender Nationalpark
+#### Bestehender Nationalpark im Kanton Graubünden
 
 ##### Art. 23m <a id="art-23m"></a>
 
@@ -667,9 +668,9 @@ Der Bundesrat erlässt Vorschriften über:
 - a.[^art_24-3] ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte Naturlandschaft oder ein geschütztes Biotop zerstört oder schwer beschädigt;
 - b. Ufervegetation im Sinne von Artikel 21 rodet, überschüttet oder auf andere Weise zum Absterben bringt;
 - c.[^art_24-4] im Boden enthaltene Naturkörper oder Altertümer von wissenschaftlichem Wert[^art_24-5] (Art. 724 Abs. 1 ZGB[^art_24-6] zerstört oder schwer beschädigt;
-- d.[^art_24-7] Pflanzen oder pflanzliche Erzeugnisse nach den Anhängen I– III des Übereinkommens vom 3. März 1973[^art_24-8] über den inter-nationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen entgegen dem Abkommen ein- oder ausführt, durch das Land befördert oder in Besitz nimmt.
+- d. …[^art_24-7]
 
-<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 40 000 Franken.[^art_24-9]
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 40 000 Franken.[^art_24-8]
 
 [^art_24-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
 [^art_24-2]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
@@ -677,51 +678,49 @@ Der Bundesrat erlässt Vorschriften über:
 [^art_24-4]: Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121). Fassung gemäss Art. 32 Ziff. 4 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535). 
 [^art_24-5]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10). 
 [^art_24-6]: SR 210 
-[^art_24-7]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152; BBl 1995 IV 629). 
-[^art_24-8]: SR 0.453 
-[^art_24-9]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
+[^art_24-7]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 1152; BBl 1995 IV 629). Aufgehoben durch Anhang 1 Ziff. 1 des BG vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten, mit Wirkung seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985). 
+[^art_24-8]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
 
 ### Übertretungen
 
-#### Art. 24a<sup>84</sup> <a id="art-24a"></a>
+#### Art. 24a[^art_24a-1] <a id="art-24a"></a>
 
 Mit Busse bis zu 20 000 Franken wird bestraft, wer:
 
 - a. eine Bedingung oder eine Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmung an die Gewährung eines Bundesbeitrages geknüpft wurde;
-- b.<sup>85</sup> gegen eine Ausführungsvorschrift verstösst, die aufgrund der Artikel 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d und 25a erlassen und deren Übertretung als strafbar erklärt worden ist.
+- b.[^art_24a-2] gegen eine Ausführungsvorschrift verstösst, die aufgrund der Artikel 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d und 25a erlassen und deren Übertretung als strafbar erklärt worden ist.
 - c. unbefugt eine Handlung vornimmt, für die nach den Artikeln 19, 22 Absatz 1 oder 23 eine Bewilligung erforderlich ist.
+
+[^art_24a-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_24a-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152; BBl 1995 IV 629). 
 
 ### Anwendung auf juristische Personen und Handelsgesellschaften
 
-#### Art. 24b<sup>86</sup> <a id="art-24b"></a>
+#### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
-Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974<sup>87</sup> über das Verwaltungsstrafrecht sind anwendbar.
+Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^art_24b-2] über das Verwaltungsstrafrecht sind anwendbar.
+
+[^art_24b-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_24b-2]: SR 313.0 
 
 ### Einziehung
 
-#### Art. 24c<sup>88</sup> <a id="art-24c"></a>
+#### Art. 24c[^art_24c-1] <a id="art-24c"></a>
 
-Artikel 69 des Strafgesetzbuches<sup>89</sup> über die Einziehung unrechtmässig erlangter Gegenstände und Vermögensvorteile ist anwendbar.
+Artikel 69 des Strafgesetzbuches[^art_24c-2] über die Einziehung unrechtmässig erlangter Gegenstände und Vermögensvorteile ist anwendbar.
 
-### Strafverfolgung
+[^art_24c-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445). Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
+[^art_24c-2]: SR 311.0 
 
-### 84 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 85 Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152; BBl 1995 IV 629). 86 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 87 SR 313.0 88 Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445). Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-
-### 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 89 SR 311.0 90 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445).
-
-#### Art. 24d<sup>90</sup> <a id="art-24d"></a>
+#### Art. 24d[^art_24d-1] <a id="art-24d"></a>
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>2</sup> Strafbare Handlungen nach Artikel 24 Absatz 1 Buchstabe d verfolgt und beurteilt das Bundesamt für Veterinärwesen[^art_24d-1] nach dem Bundesgesetz vom 22. März 1974[^art_24d-2] über das Verwaltungsstrafrecht. Liegt gleichzeitig eine Zollwiderhandlung vor, so führt die Zollverwaltung die Untersuchung durch und erlässt auch den Strafbescheid im abgekürzten Verfahren.[^art_24d-3]
+[^art_24d-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
 
-[^art_24d-1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
-[^art_24d-2]: SR 313.0 
-[^art_24d-3]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152; BBl 1995 IV 629). 
+### Wiederherstellung des rechtmässigen Zustandes
 
-#### Wiederherstellung des rechtmässigen Zustandes
-
-##### Art. 24e[^art_24e-1] <a id="art-24e"></a>
+#### Art. 24e[^art_24e-1] <a id="art-24e"></a>
 
 Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte Naturlandschaft, ein geschütztes Biotop oder geschützte Ufervegetation beschädigt, kann unabhängig von einem Strafverfahren verpflichtet werden:
 
@@ -757,24 +756,23 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^art_25a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445). 
 
-## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen99-1]
+## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen96-1]
 
-[^6_abschnitt_schlussbestimmungen99-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^6_abschnitt_schlussbestimmungen96-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 ### Wiederherstellung von Mooren und Moorlandschaften
 
-#### Art. 25b[^art_25b-1] [^art_25b-2] <a id="art-25b"></a>
+#### Art. 25b[^art_25b-1] <a id="art-25b"></a>
 
-<sup>1</sup> Die Kantone bezeichnen die Anlagen, Bauten und Bodenveränderungen, die nach dem 1. Juni 1983 innerhalb von Mooren und Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung erstellt wurden, den Schutzzielen widersprechen und nicht gestützt auf Nutzungszonen, welche dem Raumplanungsgesetz[^art_25b-3] entsprechen, rechtskräftig bewilligt worden sind.
+<sup>1</sup> Die Kantone bezeichnen die Anlagen, Bauten und Bodenveränderungen, die nach dem 1. Juni 1983 innerhalb von Mooren und Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung erstellt wurden, den Schutzzielen widersprechen und nicht gestützt auf Nutzungszonen, welche dem Raumplanungsgesetz[^art_25b-2] entsprechen, rechtskräftig bewilligt worden sind.
 
-<sup>2</sup> In der Moorlandschaft von Rothenthurm bezeichnen die Kantone Schwyz und Zug die Anlagen, Bauten und Bodenveränderungen, welche nach dem 1. Juni 1983 erstellt wurden und unter die Übergangsbestimmung von Artikel 24<sup>sexies</sup> Absatz 5 der Bundesverfassung[^art_25b-4] fallen.
+<sup>2</sup> In der Moorlandschaft von Rothenthurm bezeichnen die Kantone Schwyz und Zug die Anlagen, Bauten und Bodenveränderungen, welche nach dem 1. Juni 1983 erstellt wurden und unter die Übergangsbestimmung von Artikel 24<sup>sexies</sup> Absatz 5 der Bundesverfassung[^art_25b-3] fallen.
 
 <sup>3</sup> Die Wiederherstellung des ursprünglichen Zustandes wird von derjenigen kantonalen oder eidgenössischen Behörde verfügt, die für den Entscheid über die Bewilligung oder die Ausführung entsprechender Vorhaben zuständig wäre. Bei der Wiederherstellung des ursprünglichen Zustandes ist das Prinzip der Verhältnismässigkeit zu beachten.
 
-[^art_25b-1]: Ursprünglich Art. 25a. 
-[^art_25b-2]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
-[^art_25b-3]: SR 700 
-[^art_25b-4]: [AS 1988 352]. Der genannten Bestimmung entspricht heute Art. 78 Abs. 5 der BV vom 18. April 1999 (SR 101). 
+[^art_25b-1]: Ursprünglich Art. 25a. Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^art_25b-2]: SR 700 
+[^art_25b-3]: [AS 1988 352]. Der genannten Bestimmung entspricht heute Art. 78 Abs. 5 der BV vom 18. April 1999 (SR 101). 
 
 #### Art. 25c[^art_25c-1] <a id="art-25c"></a>
 
@@ -788,6 +786,6 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die erforderlichen Ausführungsvorschriften.
 
-Datum des Inkrafttretens: 1. Januar 1967106
+Datum des Inkrafttretens: 1. Januar 1967102
 
-<sup>106</sup> BRB vom 27. Dez. 1966 
+<sup>102</sup> BRB vom 27. Dez. 1966 
