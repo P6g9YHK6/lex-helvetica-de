@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [414.132.3](414.132.3%20Verordnung%20der%20ETH%20Lausanne%20%C3%BCber%20das%20Bachelor-%20und%20das%20Masterstudium%20%28Ausbildungsverordnung%20ETHL%29.md) | Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL) |  | 2004-10-18 | 2011-09-01 ([AS 2011 3793](https://fedlex.data.admin.ch/eli/oc/2011/537)) |
 | [414.133.1](414.133.1%20Verordnung%20%C3%BCber%20das%20Doktorat%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Doktoratsverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung vom 1. Juli 2008 über das Doktorat an der Eidgenössischen Technischen Hochschule Zürich (Doktoratsverordnung ETH Zürich) |  | 2008-09-01 | 2008-09-01 ([AS 2008 6437](https://fedlex.data.admin.ch/eli/oc/2008/872)) |
 | [414.133.2](414.133.2%20Verordnung%20%C3%BCber%20das%20Doktorat%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%E2%80%A6%20%28Doktoratsverordnung%20ETHL%29.md) | Verordnung vom 26. Januar 1998 über das Doktorat an der Eidgenössischen Technischen Hochschule Lausanne (Doktoratsverordnung ETHL) |  | 1998-02-01 | 2008-09-01 ([AS 2008 3733](https://fedlex.data.admin.ch/eli/oc/2008/497)) |
+| [414.134.1](414.134.1%20Verordnung%20der%20ETH%20Z%C3%BCrich%20%C3%BCber%20die%20Weiterbildung%20an%20der%20ETH%E2%80%A6%20%28Weiterbildungsverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung der ETH Zürich vom 26. März 2013 über die Weiterbildung an der ETH Zürich (Weiterbildungsverordnung ETH Zürich) |  | 2013-10-01 | 2013-10-01 ([AS 2013 2679](https://fedlex.data.admin.ch/eli/oc/2013/546)) |
 | [414.134.2](414.134.2%20Verordnung%20der%20Schulleitung%20der%20ETHL%20%C3%BCber%20die%20Weiterbildung%E2%80%A6%20%28Weiterbildungsverordnung%20ETHL%29.md) | Verordnung der Schulleitung der ETHL vom 27. Juni 2005 über die Weiterbildung und die Fortbildung an der Eidgenössischen Technischen Hochschule Lausanne (Weiterbildungsverordnung ETHL) |  | 2005-09-01 | 2005-09-01 ([AS 2005 4229](https://fedlex.data.admin.ch/eli/oc/2005/553)) |
 | [414.135.1](414.135.1%20Verordnung%20der%20ETH%20Z%C3%BCrich%20%C3%BCber%20Lerneinheiten%E2%80%A6%20%28Leistungskontrollenverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung der ETH Zürich vom 22. Mai 2012 über Lerneinheiten und Leistungskontrollen an der ETH Zürich (Leistungskontrollenverordnung ETH Zürich) |  | 2012-08-01 | 2012-08-01 ([AS 2012 3821](https://fedlex.data.admin.ch/eli/oc/2012/446)) |
 | [414.138.1](414.138.1%20Disziplinarordnung%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich%20%28Disziplinarordnung%20ETH%20Z%C3%BCrich%29.md) | Disziplinarordnung vom 2. November 2004 der Eidgenössischen Technischen Hochschule Zürich (Disziplinarordnung ETH Zürich) |  | 2005-01-01 | 2005-01-01 ([AS 2004 5287](https://fedlex.data.admin.ch/eli/oc/2004/813)) |
