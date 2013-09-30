@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [191.0.11](191.0.11%20Statut%20der%20katholischen%20kirchlichen%20K%C3%B6rperschaften%20des%20Kantons%20Freiburg%20%28Katholisches%20Kirchenstatut%29.md) | Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg | Katholisches Kirchenstatut | 1998-01-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
+| [191.0.11](191.0.11%20Statut%20der%20katholischen%20kirchlichen%20K%C3%B6rperschaften%20des%20Kantons%20Freiburg%20%28Katholisches%20Kirchenstatut%29.md) | Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg | Katholisches Kirchenstatut | 1998-01-01 | 2013-10-01 ([FR 2014_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3977/pdf_file)) |
