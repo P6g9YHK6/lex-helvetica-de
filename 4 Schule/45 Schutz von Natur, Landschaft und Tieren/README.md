@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [451](451%20Bundesgesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHG%29.md) | Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG) | NHG | 1967-01-01 | 2012-01-01 ([AS 2011 6127](https://fedlex.data.admin.ch/eli/oc/2011/854)) |
+| [451](451%20Bundesgesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHG%29.md) | Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG) | NHG | 1967-01-01 | 2013-10-01 ([AS 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
 | [451.1](451.1%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHV%29.md) | Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV) | NHV | 1991-02-01 | 2011-03-01 ([AS 2011 649](https://fedlex.data.admin.ch/eli/oc/2011/103)) |
 | [451.11](451.11%20Verordnung%20%C3%BCber%20das%20Bundesinventar%20der%20Landschaften%20und%20Naturdenkm%C3%A4ler%20%28VBLN%29.md) | Verordnung vom 10. August 1977 über das Bundesinventar der Landschaften und Naturdenkmäler (VBLN) | VBLN | 1977-11-21 | 2010-07-01 ([AS 2010 1593](https://fedlex.data.admin.ch/eli/oc/2010/227)) |
 | [451.12](451.12%20Verordnung%20%C3%BCber%20das%20Bundesinventar%20der%20sch%C3%BCtzenswerten%20Ortsbilder%20der%20Schweiz%20%28VISOS%29.md) | Verordnung vom 9. September 1981 über das Bundesinventar der schützenswerten Ortsbilder der Schweiz (VISOS) | VISOS | 1981-10-01 | 2013-06-01 ([AS 2013 1339](https://fedlex.data.admin.ch/eli/oc/2013/312)) |
@@ -23,11 +23,12 @@
 | [451.41](451.41%20Bundesbeschluss%20%C3%BCber%20zwei%20%C3%9Cbereinkommen%20der%20UNESCO%20betreffend%20Schutz%20des%20Kultur-%20und%20Naturgutes%E2%80%A6.md) | Bundesbeschluss vom 19. Juni 1975 über zwei Übereinkommen der UNESCO betreffend Schutz des Kultur- und Naturgutes und Erhaltung der Feuchtgebiete |  | 1975-06-19 | 1975-06-19 ([AS 1975 2221](https://fedlex.data.admin.ch/eli/oc/1975/2221_2221_2221)) |
 | [451.46](451.46%20Bundesbeschluss%20betreffend%20das%20%C3%9Cbereinkommen%20zur%20Erhaltung%20der%20wandernden%20wildlebenden%20Tierarten.md) | Bundesbeschluss vom 14. Dezember 1994 betreffend das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten |  | 1995-07-01 | 1995-07-01 ([AS 1996 2353](https://fedlex.data.admin.ch/eli/oc/1996/2353_2353_2353)) |
 | [451.51](451.51%20Bundesbeschluss%20%C3%BCber%20Finanzhilfen%20zur%20Erhaltung%20und%20Pflege%20naturnaher%20Kulturlandschaften.md) | Bundesbeschluss über Finanzhilfen zur Erhaltung und Pflege naturnaher Kulturlandschaften |  | 1991-08-01 | 2011-08-01 ([AS 2010 4999](https://fedlex.data.admin.ch/eli/oc/2010/706)) |
-| [453](453%20Artenschutzverordnung%20%28ASchV%29.md) | Artenschutzverordnung vom 18. April 2007 (ASchV) | ASchV | 2007-07-01 | 2013-01-01 ([AS 2011 533](https://fedlex.data.admin.ch/eli/oc/2011/81)) |
+| [453](453%20Artenschutzverordnung%20%28ASchV%29%20%282007%29.md) | Artenschutzverordnung vom 18. April 2007 (ASchV) | ASchV | 2007-07-01 | - |
+| [453](453%20Bundesgesetz%20%C3%BCber%20den%20Verkehr%20mit%20Tieren%20und%20Pflanzen%20gesch%C3%BCtzter%20Arten%20%28BGCITES%29.md) | Bundesgesetz vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) | BGCITES | 2013-10-01 | 2013-10-01 ([AS 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
 | [453.1](453.1%20Verordnung%20des%20EDI%20%C3%BCber%20Kontrollen%20im%20Rahmen%E2%80%A6%20%28Artenschutz-Kontrollverordnung%29.md) | Verordnung des EDI vom 16. Mai 2007 über Kontrollen im Rahmen des Artenschutz-Übereinkommens (Artenschutz-Kontrollverordnung) |  | 2007-07-01 | 2013-09-01 ([AS 2013 2689](https://fedlex.data.admin.ch/eli/oc/2013/547)) |
 | [453.3](453.3%20Verordnung%20%C3%BCber%20die%20Anerkennung%20wissenschaftlicher%20Einrichtungen%20im%20Rahmen%E2%80%A6.md) | Verordnung vom 20. Oktober 1980 über die Anerkennung wissenschaftlicher Einrichtungen im Rahmen des Artenschutz-Übereinkommens |  | 1981-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [454](454%20Bundesgesetz%20%C3%BCber%20den%20Schweizerischen%20Nationalpark%20im%20Kanton%20Graub%C3%BCnden%20%28Nationalparkgesetz%29.md) | Bundesgesetz vom 19. Dezember 1980 über den Schweizerischen Nationalpark im Kanton Graubünden (Nationalparkgesetz) |  | 1981-04-15 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [455](455%20Tierschutzgesetz%20%28TSchG%29.md) | Tierschutzgesetz vom 16. Dezember 2005 (TSchG) | TSchG | 2008-09-01 | 2013-01-01 ([AS 2012 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)) |
+| [455](455%20Tierschutzgesetz%20%28TSchG%29.md) | Tierschutzgesetz vom 16. Dezember 2005 (TSchG) | TSchG | 2008-09-01 | 2013-10-01 ([AS 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
 | [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 23. April 2008 (TSchV) | TSchV | 2008-09-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [455.109.1](455.109.1%20Verordnung%20des%20EDI%20%C3%BCber%20Ausbildungen%20in%20der%20Tierhaltung%E2%80%A6%20%28Tierschutz-Ausbildungsverordnung%2C%20TSchAV%29.md) | Verordnung des EDI vom 5. September 2008 über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (Tierschutz-Ausbildungsverordnung, TSchAV) | TSchAV | 2008-10-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [455.110.1](455.110.1%20Verordnung%20des%20BVET%20%C3%BCber%20die%20Haltung%20von%20Nutztieren%20und%20Haustieren.md) | Verordnung des BVET über die Haltung von Nutztieren und Haustieren |  | 2008-10-01 | 2008-10-01 ([AS 2008 4325](https://fedlex.data.admin.ch/eli/oc/2008/610)) |
