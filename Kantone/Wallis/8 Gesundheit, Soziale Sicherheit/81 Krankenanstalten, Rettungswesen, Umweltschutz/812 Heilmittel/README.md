@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [812.10](812.10%20Verordnung%20%C3%BCber%20suchtbedingte%20Abh%C3%A4ngigkeiten.md) | Verordnung über suchtbedingte Abhängigkeiten |  | 1996-12-01 | 2012-06-29 |
+| [812.10](812.10%20Verordnung%20%C3%BCber%20suchtbedingte%20Abh%C3%A4ngigkeiten.md) | Verordnung über suchtbedingte Abhängigkeiten |  | 1996-12-01 | 2013-10-01 |
 | [812.200](812.200%20Heilmittelverordnung%20%28HMV%29.md) | Heilmittelverordnung | HMV | 2009-07-01 | 2009-07-01 |
