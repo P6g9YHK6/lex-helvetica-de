@@ -4,7 +4,7 @@ nr: "845"
 title: "Kantonale Tierseuchenverordnung"
 short: "Kantonale Tierseuchenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/845"
-version_date: "2012-01-01"
+version_date: "2013-10-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2004-04-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 845 Kantonale Tierseuchenverordnung 
 
-## vom 22. November 2011* (Stand 1. Januar 2012)
+## vom 22. November 2011* (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 59 Absatz 1 des Tierseuchengesetzes vom 1. Juli 1966[^vom_22_november_2011_stand_1_januar_2012-1], § 32 Absatz 1 des Viehhandelskonkordates vom 13. September 1943[^vom_22_november_2011_stand_1_januar_2012-2] und auf die §§ 4 und 6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_22_november_2011_stand_1_januar_2012-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 59 Absatz 1 des Tierseuchengesetzes vom 1. Juli 1966[^vom_22_november_2011_stand_1_oktober_201-1], § 32 Absatz 1 des Viehhandelskonkordates vom 13. September 1943[^vom_22_november_2011_stand_1_oktober_201-2] und auf die §§ 4 und 6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_22_november_2011_stand_1_oktober_201-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_22_november_2011_stand_1_januar_2012-1]: SR 916.40
-[^vom_22_november_2011_stand_1_januar_2012-2]: SRL Nr. 933
-[^vom_22_november_2011_stand_1_januar_2012-3]: SRL Nr. 847
+[^vom_22_november_2011_stand_1_oktober_201-1]: SR 916.40
+[^vom_22_november_2011_stand_1_oktober_201-2]: SRL Nr. 933
+[^vom_22_november_2011_stand_1_oktober_201-3]: SRL Nr. 847
 
 ## I. Organisation
 
@@ -109,11 +109,17 @@ Wasenmeisterinnen und -meister
 
 ### Kennzeichnung und Registrierung der Tiere
 
-#### § 12 <a id="art-12"></a>
+#### § 12[^art_12-1] <a id="art-12"></a>
 
-Wer Klauentiere, Equiden und Hunde hält, hat diese nach der Tierseuchengesetzgebung und den technischen Weisungen des Bundes zu kennzeichnen. Klauentiere und Equiden sind von den Tierhalterinnen und -haltern der Tierverkehrsdatenbank zu melden. Die Meldung und Registrierung von Hunden richtet sich nach den §§ 7c f. der Verordnung über das Halten von Hunden vom 10. Dezember 1973[^art_12-1].
+<sup>1</sup> Wer Klauentiere und Equiden hält, hat diese nach der Tierseuchengesetzgebung und den technischen Weisungen des Bundes zu kennzeichnen und der Tierverkehrsdatenbank zu melden.
 
-[^art_12-1]: SRL Nr. 849
+<sup>2</sup> Bienenstände sind mit den von der Dienststelle Lebensmittelkontrolle und Veterinärwesen zu beziehenden Plaketten nach deren Weisung zu kennzeichnen.
+
+<sup>3</sup> Die Kennzeichnung, Meldung und Registrierung von Hunden richtet sich nach dem Gesetz über das Halten von Hunden vom 23. Oktober 1973[^art_12-2] und der dazugehörigen Verordnung vom 10. Dezember 1973[^art_12-3].
+
+[^art_12-1]: Fassung gemäss Änderung vom 3. September 2013, in Kraft seit dem 1. Oktober 2013 (G 2013 393).
+[^art_12-2]: SRL Nr. 848
+[^art_12-3]: SRL Nr. 849
 
 ### Begleitdokument
 
@@ -173,7 +179,7 @@ Wasenplätze Wasenplätze zum Vergraben von Tierkörpern müssen den Anforderung
 
 8
 
-c. Beitrag für Tiere der Rindergattung, Fr.   4.– je Tier gemäss Durchschnittsinkl. Büffel, Yak, Bisons usw. bestand in den letzten 12 Monaten vor dem Stichtag bzw. für Bisons je Tier gemäss Bestand am Stichtag<sup>13</sup> d. Beitrag für Schweine
+c. Beitrag für Tiere der Rindergattung, Fr.   4.– je Tier gemäss Durchschnittsinkl. Büffel, Yak, Bisons usw. bestand in den letzten 12 Monaten vor dem Stichtag bzw. für Bisons je Tier gemäss Bestand am Stichtag<sup>15</sup> d. Beitrag für Schweine
 
 | – | Zuchtsauen und Zuchteber | Fr.   2.– je Tier gemäss Durchschnitts- |
 |---|---|---|
@@ -183,13 +189,9 @@ bestand in den letzten 12 Monaten vor dem Stichtag
 | – | Mastschweine und Remonten | Fr.   1.– je Tier gemäss Durchschnitts- |
 |---|---|---|
 
-bestand in den letzten 12 Monaten vor dem Stichtag<sup>14</sup> e. Beitrag für Ziegen ab 12 Monaten Fr.   2.– je Tier gemäss Bestand am Stichtag<sup>15</sup> f. Beitrag für Schafe ab 12 Monaten Fr.   1.– je Tier gemäss Bestand am Stichtag<sup>16</sup> g. Beitrag für Hirsche in Gehegen Fr.   1.– je Tier gemäss Bestand am Stichtag<sup>17</sup> h. Beitrag für Tiere der Equiden Fr. 10.– je Tier gemäss Bestand am Stichtag<sup>18</sup> i. Beitrag für Geflügel Fr.   –.05 je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag<sup>19</sup> j. Beitrag für Lamas und Alpakas Fr.   2.– je Tier gemäss Bestand am Stichtag<sup>20</sup>
+bestand in den letzten 12 Monaten vor dem Stichtag<sup>16</sup> e. Beitrag für Ziegen ab 12 Monaten Fr.   2.– je Tier gemäss Bestand am Stichtag<sup>17</sup> f. Beitrag für Schafe ab 12 Monaten Fr.   1.– je Tier gemäss Bestand am Stichtag<sup>18</sup> g. Beitrag für Hirsche in Gehegen Fr.   1.– je Tier gemäss Bestand am Stichtag<sup>19</sup> h. Beitrag für Tiere der Equiden Fr. 10.– je Tier gemäss Bestand am Stichtag<sup>20</sup> i. Beitrag für Geflügel Fr.   –.05 je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag<sup>21</sup> j. Beitrag für Lamas und Alpakas Fr.   2.– je Tier gemäss Bestand am Stichtag<sup>22</sup>
 
 <sup>2</sup> Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen Daten der Dienststelle Landwirtschaft und Wald festgesetzt. Beiträge unter 20 Franken werden nicht eingezogen.
-
-<sup>13</sup> <sup>Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 270).
-
-<sup>14</sup> <sup>Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 270).
 
 <sup>15</sup> <sup>Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 270).
 
@@ -202,6 +204,10 @@ bestand in den letzten 12 Monaten vor dem Stichtag<sup>14</sup> e. Beitrag für 
 <sup>19</sup> <sup>Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 270).
 
 <sup>20</sup> <sup>Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 270).
+
+<sup>21</sup> <sup>Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 270).
+
+<sup>22</sup> <sup>Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 270).
 
 <sup>3</sup> Die Beiträge sind am 30. Juni des laufenden Jahres zur Zahlung fällig. Die Dienststelle Lebensmittelkontrolle und Veterinärwesen sorgt für den Einzug der Beiträge.
 
@@ -257,7 +263,7 @@ Strafbarkeit Die Strafbarkeit richtet sich nach den Artikeln 47–52 des Tierseu
 
 ### § 28 <a id="art-28"></a>
 
-Aufhebung eines Erlasses Die Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale Tierseuchenverordnung) vom 14. Dezember 1999<sup>22</sup> wird aufgehoben.
+Aufhebung eines Erlasses Die Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale Tierseuchenverordnung) vom 14. Dezember 1999<sup>24</sup> wird aufgehoben.
 
 ### § 29 <a id="art-29"></a>
 
@@ -267,4 +273,4 @@ Luzern, 22. November 2011
 
 Im Namen des Regierungsrates Der Präsident: Marcel Schwerzmann Der Staatsschreiber: Markus Hodel
 
-<sup>22</sup> <sup>G 1999 354 (SRL Nr. 845)</sup>
+<sup>24</sup> <sup>G 1999 354 (SRL Nr. 845)</sup>
