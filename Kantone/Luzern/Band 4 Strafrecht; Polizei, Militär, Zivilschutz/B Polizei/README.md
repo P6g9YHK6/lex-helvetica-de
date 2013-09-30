@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [350](350%20Gesetz%20%C3%BCber%20die%20Luzerner%20Polizei%20%28PolG%29.md) | Gesetz über die Luzerner Polizei | PolG | 2005-07-01 | 2013-01-01 ([LU 2012-12](https://srl.lu.ch/api/de/change_documents/file_dictionaries/184/pdf_file)) |
+| [350](350%20Gesetz%20%C3%BCber%20die%20Luzerner%20Polizei%20%28PolG%29.md) | Gesetz über die Luzerner Polizei | PolG | 2005-07-01 | 2013-10-01 ([LU 2013-68](https://srl.lu.ch/api/de/change_documents/file_dictionaries/75/pdf_file)) |
 | [351](351%20Verordnung%20%C3%BCber%20die%20Luzerner%20Polizei%20%28PolV%29.md) | Verordnung über die Luzerner Polizei | PolV | 2006-01-01 | 2013-01-10 ([LU 2013-7](https://srl.lu.ch/api/de/change_documents/file_dictionaries/166/pdf_file)) |
 | [352](352%20Konkordat%20%C3%BCber%20die%20Grundlagen%20der%20Polizei-Zusammenarbeit%E2%80%A6%20%28Polizeikonkordat%20Zentralschweiz%29.md) | Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz | Polizeikonkordat Zentralschweiz | 2011-01-13 | 2011-01-13 ([LU 2011-2](https://srl.lu.ch/api/de/change_documents/file_dictionaries/301/pdf_file)) |
 | [353](353%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2013-01-10 ([LU 2013-1](https://srl.lu.ch/api/de/change_documents/file_dictionaries/160/pdf_file)) |
