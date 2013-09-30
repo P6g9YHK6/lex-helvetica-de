@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [422.1](422.1%20Filmgesetz.md) | Filmgesetz |  | 2004-01-01 | 2004-01-01 |
+| [422.1](422.1%20Filmgesetz.md) | Filmgesetz |  | 2004-01-01 | 2013-10-01 |
