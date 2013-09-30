@@ -3,8 +3,8 @@ sr: "455"
 title: "Tierschutzgesetz vom 16. Dezember 2005 (TSchG)"
 short: "TSchG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20130101/de"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20131001/de"
+version_date: "2013-10-01"
 type: "Bundesgesetz"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (TSchG)
 
-vom 16. Dezember 2005 (Stand am 1. Januar 2013)
+vom 16. Dezember 2005 (Stand am 1. Oktober 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -162,12 +162,13 @@ Der Bundesrat kann bestimmen, in welchen Bereichen ausserhalb der Landwirtschaft
 
 #### Art. 14 Bedingungen, Einschränkungen und Verbote[^art_14-1] <a id="art-14"></a>
 
-<sup>1</sup> Der Bundesrat kann aus Gründen des Tierschutzes und des Artenschutzes die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an Bedingungen knüpfen, einschränken oder verbieten. Vorbehalten bleibt die Einfuhr von Koscher- und von Halalfleisch, um eine ausreichende Versorgung der jüdischen und der islamischen Gemeinschaft mit solchem Fleisch sicherzustellen. Die Einfuhr- und die Bezugsberechtigung sind Angehörigen dieser Gemeinschaften und ihnen zugehörigen juristischen Personen und Personengesellschaften vorbehalten.
+<sup>1</sup> Der Bundesrat kann aus Gründen des Tierschutzes die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an Bedingungen knüpfen, einschränken oder verbieten.[^art_14-2] Vorbehalten bleibt die Einfuhr von Koscher- und von Halalfleisch, um eine ausreichende Versorgung der jüdischen und der islamischen Gemeinschaft mit solchem Fleisch sicherzustellen. Die Einfuhr- und die Bezugsberechtigung sind Angehörigen dieser Gemeinschaften und ihnen zugehörigen juristischen Personen und Personengesellschaften vorbehalten.
 
-<sup>2</sup> Die Ein-, Durch- und Ausfuhr von Katzen- und Hundefellen und daraus hergestellten Produkten sowie der Handel mit solchen Fellen und Produkten sind verboten.[^art_14-2]
+<sup>2</sup> Die Ein-, Durch- und Ausfuhr von Katzen- und Hundefellen und daraus hergestellten Produkten sowie der Handel mit solchen Fellen und Produkten sind verboten.[^art_14-3]
 
 [^art_14-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
-[^art_14-2]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
+[^art_14-2]: Fassung gemäss Anhang 1 Ziff. 2 des BG vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985). 
+[^art_14-3]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
 
 ### 4. Abschnitt: Tiertransporte
 
@@ -235,9 +236,9 @@ Tierversuche, die dem Tier Schmerzen, Leiden oder Schäden zufügen, es in Angst
 
 [^art_20a-1]: Noch nicht in Kraft. 
 
-### 6a. Abschnitt:[^6a_abschnitt_24-1]
+### 6a. Abschnitt:[^6a_abschnitt_25-1]
 
-[^6a_abschnitt_24-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
+[^6a_abschnitt_25-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
 
 #### Informationssystem im Bereich der Tierversuche
 
@@ -359,12 +360,12 @@ Der Bundesrat regelt:
 
 ### Art. 27[^art_27-1] Widerhandlungen im Verkehr mit Tieren und Tierprodukten <a id="art-27"></a>
 
-<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer Tiere oder Tierprodukte nach den Anhängen I–III des Übereinkommens vom 3. März 1973[^art_27-2] über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen entgegen dem Übereinkommen vorsätzlich ein-, durch- oder ausführt oder in Besitz nimmt. Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.
+<sup>1</sup> …[^art_27-2]
 
 <sup>2</sup> Mit Busse bis zu 20 000 Franken wird bestraft, wer im Verkehr mit Tieren und Tierprodukten Bedingungen, Einschränkungen oder Verbote nach Artikel 14 vorsätzlich missachtet. Versuch, Gehilfenschaft und Anstiftung sind strafbar. Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse.
 
 [^art_27-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
-[^art_27-2]: SR 0.453 
+[^art_27-2]: Siehe auch unter Art. 45a hiernach. 
 
 ### Art. 28 Übrige Widerhandlungen <a id="art-28"></a>
 
@@ -404,19 +405,20 @@ Artikel 6 des Bundesgesetzes vom 22. März 1974[^art_30-1] über das Verwaltungs
 
 <sup>1</sup> Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-<sup>2</sup> Das BVET verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 1. Es verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_31-2] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^art_31-3] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+<sup>2</sup> Das BVET verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_31-2] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^art_31-3] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
 
 <sup>3</sup> Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009 vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
 
-<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 9. Oktober 1992[^art_31-4], das Tierseuchengesetz vom 1. Juli 1966[^art_31-5], das Jagdgesetz vom 20. Juni 1986[^art_31-6] oder das Bundesgesetz vom 21. Juni 1991[^art_31-7] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.
+<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^art_31-4] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 9. Oktober 1992[^art_31-5], das Tierseuchengesetz vom 1. Juli 1966[^art_31-6], das Jagdgesetz vom 20. Juni 1986[^art_31-7] oder das Bundesgesetz vom 21. Juni 1991[^art_31-8] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.
 
-[^art_31-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
+[^art_31-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Okt. 2013 (AS 2012 6279; BBl 2011 7055). Siehe auch Art. 45a hiernach. 
 [^art_31-2]: SR 631.0 
 [^art_31-3]: SR 641.20 
-[^art_31-4]: SR 817.0 
-[^art_31-5]: SR 916.40 
-[^art_31-6]: SR 922.0 
-[^art_31-7]: SR 923.0 
+[^art_31-4]: BBl 2012 3465 
+[^art_31-5]: SR 817.0 
+[^art_31-6]: SR 916.40 
+[^art_31-7]: SR 922.0 
+[^art_31-8]: SR 923.0 
 
 ## 6. Kapitel: Schlussbestimmungen 1. Abschnitt: Vollzug 
 
@@ -432,13 +434,12 @@ Artikel 6 des Bundesgesetzes vom 22. März 1974[^art_30-1] über das Verwaltungs
 
 <sup>4</sup> Der Bundesrat regelt die Aus- und Weiterbildung der Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.[^art_32-3]
 
-<sup>5</sup> Die Durchführung des Bewilligungsverfahrens nach Artikel 7 Absatz 2, die Überwachung der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen sowie die Überwachung des Verkehrs mit Tieren und Pflanzen geschützter Arten nach dem Übereinkommen vom 3. März 1973[^art_32-4] über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen sind Sache des Bundes.[^art_32-5]
+<sup>5</sup> Die Durchführung des Bewilligungsverfahrens nach Artikel 7 Absatz 2 und die Überwachung der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen sind Sache des Bundes.[^art_32-4]
 
 [^art_32-1]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
 [^art_32-2]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
 [^art_32-3]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
-[^art_32-4]: SR 0.453 
-[^art_32-5]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
+[^art_32-4]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Okt. 2013 (AS 2012 6279; BBl 2011 7055). Siehe auch Art. 45a hiernach. 
 
 ### Art. 32a[^art_32a-1] Internationale Zusammenarbeit <a id="art-32a"></a>
 
@@ -519,7 +520,8 @@ Die Oberaufsicht des Bundes über den Vollzug dieses Gesetzes durch die Kantone 
 <sup>2</sup> Die Kantone sind ermächtigt, Gebühren zu erheben für:
 
 - a. Bewilligungen und Verfügungen;
-- b. Kontrollen, die zu Beanstandungen geführt haben; c. besondere Dienstleistungen, die einen Aufwand verursacht haben, der über die übliche Amtstätigkeit hinausgeht.
+- b. Kontrollen, die zu Beanstandungen geführt haben;
+- c. besondere Dienstleistungen, die einen Aufwand verursacht haben, der über die übliche Amtstätigkeit hinausgeht.
 
 <sup>3</sup> Der Bundesrat bestimmt den Rahmen für die kantonalen Gebühren.
 
@@ -549,33 +551,10 @@ Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^art_45-
 
 #### Art. 45a[^art_45a-1] Koordinationsbestimmung <a id="art-45a"></a>
 
-Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^art_45a-2] über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom 15. Juni 2012 des TSchG zuerst in Kraft tritt, werden die Artikel 27 Absatz 1, 31 sowie 32 Absatz 5 TSchG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt geändert: Art. 27 Abs. 1
-
-Aufgehoben
-
-Art. 31 Strafverfolgung
-
-<sup>1</sup> Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
-
-<sup>2</sup> Das BVET verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_45a-3] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^art_45a-4] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
-
-<sup>3</sup> Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009 vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
-
-<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^art_45a-5] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 9. Oktober 1992[^art_45a-6], das Tierseuchengesetz vom 1. Juli 1966[^art_45a-7], das Jagdgesetz vom 20. Juni 1986[^art_45a-8] oder das Bundesgesetz vom 21. Juni 1991[^art_45a-9] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.
-
-Art. 32 Abs. 5
-
-<sup>5</sup> Die Durchführung des Bewilligungsverfahrens nach Artikel 7 Absatz 2 und die Überwachung der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen sind Sache des Bundes.
+Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^art_45a-2] über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom 15. Juni 2012 des TSchG zuerst in Kraft tritt, werden die Artikel 27 Absatz 1, 31 sowie 32 Absatz 5 TSchG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt geändert:
 
 [^art_45a-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
 [^art_45a-2]: BBl 2012 3465 
-[^art_45a-3]: SR 631.0 
-[^art_45a-4]: SR 641.20 
-[^art_45a-5]: BBl 2012 3465 
-[^art_45a-6]: SR 817.0 
-[^art_45a-7]: SR 916.40 
-[^art_45a-8]: SR 922.0 
-[^art_45a-9]: SR 923.0 
 
 ### 3. Abschnitt: Referendum und Inkrafttreten
 
