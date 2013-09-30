@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2013-05-01 ([AS 2013 907](https://fedlex.data.admin.ch/eli/oc/2013/184)) |
+| [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2013-10-01 ([AS 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
 | [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2013-07-01 ([AS 2013 1467](https://fedlex.data.admin.ch/eli/oc/2013/339)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahr%202010.md) | Verordnung des BVET vom 13. Januar 2010 über Impfungen gegen die Blauzungenkrankheit im Jahr 2010 |  | 2010-02-01 | 2010-02-01 ([AS 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
 | [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rwesen.md) | Verordnung vom 16. November 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen |  | 2012-01-01 | 2012-06-01 ([AS 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
