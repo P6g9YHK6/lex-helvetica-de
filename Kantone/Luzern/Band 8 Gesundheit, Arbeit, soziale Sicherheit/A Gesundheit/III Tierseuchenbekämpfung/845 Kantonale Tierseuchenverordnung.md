@@ -4,7 +4,7 @@ nr: "845"
 title: "Kantonale Tierseuchenverordnung"
 short: "Kantonale Tierseuchenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/845"
-version_date: "2012-01-01"
+version_date: "2013-10-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2004-04-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 845 Kantonale Tierseuchenverordnung 
 
-## vom 22. November 2011* (Stand 1. Januar 2012)
+## vom 22. November 2011* (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 59 Absatz 1 des Tierseuchengesetzes vom 1. Juli 1966[^vom_22_november_2011_stand_1_januar_2012-1], § 32 Absatz 1 des Viehhandelskonkordates vom 13. September 1943[^vom_22_november_2011_stand_1_januar_2012-2] und auf die §§ 4 und 6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_22_november_2011_stand_1_januar_2012-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 59 Absatz 1 des Tierseuchengesetzes vom 1. Juli 1966[^vom_22_november_2011_stand_1_oktober_201-1], § 32 Absatz 1 des Viehhandelskonkordates vom 13. September 1943[^vom_22_november_2011_stand_1_oktober_201-2] und auf die §§ 4 und 6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968[^vom_22_november_2011_stand_1_oktober_201-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_22_november_2011_stand_1_januar_2012-1]: SR 916.40
-[^vom_22_november_2011_stand_1_januar_2012-2]: SRL Nr. 933
-[^vom_22_november_2011_stand_1_januar_2012-3]: SRL Nr. 847
+[^vom_22_november_2011_stand_1_oktober_201-1]: SR 916.40
+[^vom_22_november_2011_stand_1_oktober_201-2]: SRL Nr. 933
+[^vom_22_november_2011_stand_1_oktober_201-3]: SRL Nr. 847
 
 ## I. Organisation
 
@@ -95,11 +95,17 @@ Gemeinde Die Gemeinde a. wählt, beaufsichtigt und entschädigt die Wasenmeister
 
 Registrierung der Tierhaltungen Die Dienststelle Landwirtschaft und Wald registriert alle Tierhaltungen und Bestände, in denen Klauentiere, Equiden, Hausgeflügel, Fische oder Bienen gehalten werden, mit den gemäss der eidgenössischen Tierseuchengesetzgebung für die Seuchenbekämpfung notwendigen Daten und gibt sie dem Bundesamt für Landwirtschaft und der Dienststelle Lebensmittelkontrolle und Veterinärwesen bekannt. 5
 
-### § 12 <a id="art-12"></a>
+### § 12[^art_12-1] Kennzeichnung und Registrierung der Tiere <a id="art-12"></a>
 
-Kennzeichnung und Registrierung der Tiere Wer Klauentiere, Equiden und Hunde hält, hat diese nach der Tierseuchengesetzgebung und den technischen Weisungen des Bundes zu kennzeichnen. Klauentiere und Equiden sind von den Tierhalterinnen und -haltern der Tierverkehrsdatenbank zu melden. Die Meldung und Registrierung von Hunden richtet sich nach den §§ 7c f. der Verordnung über das Halten von Hunden vom 10. Dezember 1973[^art_12-1].
+<sup>1</sup> Wer Klauentiere und Equiden hält, hat diese nach der Tierseuchengesetzgebung und den technischen Weisungen des Bundes zu kennzeichnen und der Tierverkehrsdatenbank zu melden.
 
-[^art_12-1]: SRL Nr. 849
+<sup>2</sup> Bienenstände sind mit den von der Dienststelle Lebensmittelkontrolle und Veterinärwesen zu beziehenden Plaketten nach deren Weisung zu kennzeichnen.
+
+<sup>3</sup> Die Kennzeichnung, Meldung und Registrierung von Hunden richtet sich nach dem Gesetz über das Halten von Hunden vom 23. Oktober 1973[^art_12-2] und der dazugehörigen Verordnung vom 10. Dezember 1973[^art_12-3].
+
+[^art_12-1]: Fassung gemäss Änderung vom 3. September 2013, in Kraft seit dem 1. Oktober 2013 (G 2013 393).
+[^art_12-2]: SRL Nr. 848
+[^art_12-3]: SRL Nr. 849
 
 ### § 13 <a id="art-13"></a>
 
