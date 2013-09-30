@@ -4,45 +4,47 @@ nr: "542"
 title: "Reglement der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern"
 short: "Fakultätsreglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/542"
-version_date: "2011-02-01"
+version_date: "2013-10-01"
 type: "Reglement"
 adopted: "2024-06-26"
 in_force_since: "2002-11-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 542 Reglement der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (Fakultätsreglement) 
+# Reglement der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern
 
-## vom 19. März 2007 * (Stand 1. Februar 2011)
+(Fakultätsreglement)
 
-Die Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern[^vom_19_märz_2007_stand_1_februar_2011-1] ,
+vom 19.03.2007 (Stand 01.10.2013)
 
-gestützt auf § 18 Absatz 2a des Statuts der Universität Luzern vom 12. Dezember 2001[^vom_19_märz_2007_stand_1_februar_2011-2] ,
+Die Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern[^preamble-1],
+
+gestützt auf § 18 Absatz 2a des Statuts der Universität Luzern vom 12. Dezember 2001[^preamble-2],
 
 beschliesst:
 
-[^vom_19_märz_2007_stand_1_februar_2011-1]: Der Universitätsrat beschloss am 9. Mai 2007, die bisherige Fakultät II für Geisteswissenschaften in Fakultät II für Kultur- und Sozialwissenschaften umzubenennen. 
-[^vom_19_märz_2007_stand_1_februar_2011-2]: SRL Nr. 539c
+[^preamble-1]: Der Universitätsrat beschloss am 9. Mai 2007, die bisherige Fakultät II für Geisteswissenschaften in Fakultät II für Kultur- und Sozialwissenschaften umzubenennen.
+[^preamble-2]: SRL Nr. [539c](https://srl.lu.ch/data/539c/de)
 
-## I. Allgemeines
+## 1 Allgemeines
 
-### § 1 <a id="art-1"></a>
+### § 1 Grundsatz <a id="art-1"></a>
 
-Grundsatz Die Fakultät II für Kultur- und Sozialwissenschaften ist Teil der Universität Luzern.
+<sup>1</sup> Die Fakultät II für Kultur- und Sozialwissenschaften ist Teil der Universität Luzern.
 
 ### § 2 Zweck und Gegenstand <a id="art-2"></a>
 
 <sup>1</sup> Dieses Reglement ordnet Aufgaben und Organisation der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (nachfolgend Fakultät).
 
-<sup>2</sup> Die Fakultät verfolgt ihre Ziele im Rahmen der Vorgaben des Universitätsgesetzes vom 17. Januar 2003[^art_2-1] , des Leitbildes der Universität sowie des Leitbildes der Fakultät.
+<sup>2</sup> Die Fakultät verfolgt ihre Ziele im Rahmen der Vorgaben des Universitätsgesetzes vom 17. Januar 2003[^art_2-1], des Leitbildes der Universität sowie des Leitbildes der Fakultät.
 
-[^art_2-1]: SRL Nr. 539
+[^art_2-1]: SRL Nr. [539](https://srl.lu.ch/data/539/de)
 
 ### § 3 Aufgaben der Fakultät <a id="art-3"></a>
 
 <sup>1</sup> Die Fakultät fördert Forschung, Lehre und Dienstleistung der an ihr vertretenen kultur- und sozialwissenschaftlichen Disziplinen.
 
-<sup>2</sup> Sie bietet Studiengänge an. 2
+<sup>2</sup> Sie bietet Studiengänge an.
 
 <sup>3</sup> Sie führt Weiterbildungsveranstaltungen durch.
 
@@ -56,7 +58,7 @@ Grundsatz Die Fakultät II für Kultur- und Sozialwissenschaften ist Teil der Un
 
 <sup>8</sup> Sie arbeitet dabei insbesondere mit den anderen Fakultäten der Universität Luzern, mit den Fachhochschulen der Region sowie mit anderen Fakultäten des In- und Auslands zusammen.
 
-## II. Organisation der Fakultät
+## 2 Organisation der Fakultät
 
 ### § 4 Gliederung <a id="art-4"></a>
 
@@ -66,21 +68,36 @@ Grundsatz Die Fakultät II für Kultur- und Sozialwissenschaften ist Teil der Un
 
 <sup>3</sup> Der Fakultät ist das Institut für Jüdisch-Christliche Forschung als universitäre Institution zugeordnet.
 
-### § 5 <a id="art-5"></a>
+### § 5 Angehörige <a id="art-5"></a>
 
-Angehörige Der Fakultät gehören an: a. deren Professorinnen und Professoren, b. deren Privatdozentinnen und Privatdozenten, c. deren wissenschaftliche Mitarbeiterinnen und Mitarbeiter, d. deren Lehrbeauftragte, e. deren Studierende, f. deren administrative und technische Mitarbeiterinnen und Mitarbeiter.
+<sup>1</sup> Der Fakultät gehören an:
+
+- a. deren Professorinnen und Professoren,
+- b. deren Privatdozentinnen und Privatdozenten,
+- c. deren wissenschaftliche Mitarbeiterinnen und Mitarbeiter,
+- d. deren Lehrbeauftragte,
+- e. deren Studierende,
+- f. deren administrative und technische Mitarbeiterinnen und Mitarbeiter.
 
 ### § 6 Gruppierungen <a id="art-6"></a>
 
-<sup>1</sup> Im Hinblick auf Wahlen und Vertretungen in fakultären und universitären Organen gliedert sich die Fakultät in folgende Gruppierungen: a. ordentliche und ausserordentliche Professorinnen und Professoren, b. ständige Gastprofessorinnen und Gastprofessoren, Assistenzprofessorinnen und Assistenzprofessoren sowie SNF-Förderprofessorinnen und -professoren, 3
+<sup>1</sup> Im Hinblick auf Wahlen und Vertretungen in fakultären und universitären Organen gliedert sich die Fakultät in folgende Gruppierungen:
 
-c. Assistierende und Oberassistierende, d. die Studierenden der Fakultät, welche in der studentischen Körperschaft organisiert sind, e. administratives und technisches Personal.
+- a. ordentliche und ausserordentliche Professorinnen und Professoren,
+- b. ständige Gastprofessorinnen und Gastprofessoren, Assistenzprofessorinnen und Assistenzprofessoren sowie SNF-Förderprofessorinnen und -professoren,
+- c. Assistierende und Oberassistierende,
+- d. die Studierenden der Fakultät, welche in der studentischen Körperschaft organisiert sind,
+- e. administratives und technisches Personal.
 
 <sup>2</sup> Eine Doppelmitgliedschaft in den genannten Gruppierungen ist ausgeschlossen.
 
-### § 7 <a id="art-7"></a>
+### § 7 Organe <a id="art-7"></a>
 
-Organe Organe der Fakultät sind: a. die Fakultätsversammlung, b. die Dekanin oder der Dekan, c. ständige und nichtständige Kommissionen.
+<sup>1</sup> Organe der Fakultät sind:
+
+- a. die Fakultätsversammlung,
+- b. die Dekanin oder der Dekan,
+- c. ständige und nichtständige Kommissionen.
 
 ### § 8 Schweigepflicht <a id="art-8"></a>
 
@@ -98,36 +115,36 @@ Organe Organe der Fakultät sind: a. die Fakultätsversammlung, b. die Dekanin o
 
 <sup>2</sup> Mit Beschwerden über die Amtsführung der Dekanin oder des Dekans kann sich jedes Fakultätsmitglied an die Fakultätsversammlung wenden. Übergeordnete Beschwerdeinstanz ist in diesen Fällen die Rektorin oder der Rektor.
 
-## III. Fakultätsversammlung
+## 3 Fakultätsversammlung
 
 ### § 10 Aufgaben und Zuständigkeiten <a id="art-10"></a>
 
 <sup>1</sup> Die Fakultätsversammlung ist das oberste Organ der Fakultät.
 
-<sup>2</sup> Der Fakultätsversammlung obliegt die Antragstellung zuhanden der Universitätsleitung, insbesondere in folgenden Bereichen: 4
+<sup>2</sup> Der Fakultätsversammlung obliegt die Antragstellung zuhanden der Universitätsleitung, insbesondere in folgenden Bereichen:
 
-- Entwicklungs- und Finanzplanung der Fakultät,
-- Schaffung, Umwandlung, Aufhebung und Umbenennung von Instituten, Seminaren und anderen Organisationseinheiten,
-- Berufung, Beförderung und Entlassung von Professorinnen und Professoren,
-- Erteilung und Entzug der Lehrbefugnis (Venia Legendi),
-- Änderung dieses Reglements,
-- Erlass und Änderung der Studien- und Prüfungsordnung sowie der Promotionsordnung,
-- Verleihung von Honorar- und Titularprofessuren.
+- a. Entwicklungs- und Finanzplanung der Fakultät,
+- b. Schaffung, Umwandlung, Aufhebung und Umbenennung von Instituten, Seminaren und anderen Organisationseinheiten,
+- c. Berufung, Beförderung und Entlassung von Professorinnen und Professoren,
+- d. Erteilung und Entzug der Lehrbefugnis (Venia Legendi),
+- e. Änderung dieses Reglements,
+- f. Erlass und Änderung der Studien- und Prüfungsordnung sowie der Promotionsordnung,
+- g. Verleihung von Honorar- und Titularprofessuren.
 
 <sup>3</sup> Die Fakultätsversammlung ist abschliessend zuständig für:
 
-- Formulierung und Anpassung des Leitbilds der Fakultät,
-- Genehmigung des vom Dekan oder der Dekanin erstellten Budgets, der Jahresrechnung und des Tätigkeitsberichts,
-- Formulierung und Anpassung der Wegleitungen zur Studien- und Prüfungsordnung,
-- Regelung der universitären Weiterbildungsangebote der Fakultät,
-- Einsetzung von ständigen oder nichtständigen Kommissionen sowie Wahl ihrer Mitglieder und Festlegung ihrer Aufgaben,
-- Wahl der Mitglieder von Berufungskommissionen sowie deren Präsidentinnen und Präsidenten,
-- Wahl der Fakultätsvertretung in universitäre Kommissionen,
-- Wahl der Dekanin oder des Dekans sowie der Prodekaninnen und Prodekane,
-- Zuteilung der Aufgaben und Zuständigkeiten der Prodekaninnen und Prodekane,
-- Bestätigung der vom Dekan oder der Dekanin ernannten Delegierten und Beauftragten der Fakultät,
-- Durchführung von Promotions- und Habilitationsverfahren,
-- Verleihung von Ehrendoktoraten.
+- a. Formulierung und Anpassung des Leitbilds der Fakultät,
+- b. Genehmigung des vom Dekan oder der Dekanin erstellten Budgets, der Jahresrechnung und des Tätigkeitsberichts,
+- c. Formulierung und Anpassung der Wegleitungen zur Studien- und Prüfungsordnung,
+- d. Regelung der universitären Weiterbildungsangebote der Fakultät,
+- e. Einsetzung von ständigen oder nichtständigen Kommissionen sowie Wahl ihrer Mitglieder und Festlegung ihrer Aufgaben,
+- f. Wahl der Mitglieder von Berufungskommissionen sowie deren Präsidentinnen und Präsidenten,
+- g. Wahl der Fakultätsvertretung in universitäre Kommissionen,
+- h. Wahl der Dekanin oder des Dekans sowie der Prodekaninnen und Prodekane,
+- i. Zuteilung der Aufgaben und Zuständigkeiten der Prodekaninnen und Prodekane,
+- k. Bestätigung der vom Dekan oder der Dekanin ernannten Delegierten und Beauftragten der Fakultät,
+- l. Durchführung von Promotions- und Habilitationsverfahren,
+- m. Verleihung von Ehrendoktoraten.
 
 ### § 11 Sitzungen <a id="art-11"></a>
 
@@ -137,7 +154,7 @@ Organe Organe der Fakultät sind: a. die Fakultätsversammlung, b. die Dekanin o
 
 <sup>3</sup> Einladung und Traktandenliste für die Fakultätsversammlung sind in der Regel sieben Tage vor dem Sitzungsdatum zu versenden.
 
-<sup>4</sup> Die Sitzungen werden protokolliert. Das Protokoll enthält Angaben zur Anwesenheit, zu den behandelten Traktanden, den Beschlüssen und Empfehlungen sowie den Abstimmungsergebnissen und gegebenenfalls Sondervoten. Die Protokolle werden den Mitgliedern der Fakultätsversammlung zugesandt. 5
+<sup>4</sup> Die Sitzungen werden protokolliert. Das Protokoll enthält Angaben zur Anwesenheit, zu den behandelten Traktanden, den Beschlüssen und Empfehlungen sowie den Abstimmungsergebnissen und gegebenenfalls Sondervoten. Die Protokolle werden den Mitgliedern der Fakultätsversammlung zugesandt.
 
 ### § 12 Zusammensetzung <a id="art-12"></a>
 
@@ -147,23 +164,25 @@ Organe Organe der Fakultät sind: a. die Fakultätsversammlung, b. die Dekanin o
 
 ### § 13 Stimmrechte <a id="art-13"></a>
 
-<sup>1</sup> In der Fakultätsversammlung sind folgende Gruppierungen und Vertretungen stimmberechtigt: a. alle hauptamtlichen, das heisst ordentlichen und ausserordentlichen Professorinnen und Professoren, b. alle Assistenzprofessorinnen und -professoren sowie SNF-Förderprofessorinnen und -professoren,[^art_13-1] c. zwei Vertreterinnen oder Vertreter der Assistierenden und Oberassistierenden,[^art_13-2] d. zwei Vertreterinnen oder Vertreter der Studierenden,[^art_13-3] e. eine Vertreterin oder ein Vertreter des administrativen und des technischen Personals.
+<sup>1</sup> In der Fakultätsversammlung sind folgende Gruppierungen und Vertretungen stimmberechtigt:
+
+- a. alle hauptamtlichen, das heisst ordentlichen und ausserordentlichen Professorinnen und Professoren,
+- b. alle Assistenzprofessorinnen und -professoren sowie SNF-Förderprofessorinnen und -professoren,
+- c. zwei Vertreterinnen oder Vertreter der Assistierenden und Oberassistierenden,
+- d. zwei Vertreterinnen oder Vertreter der Studierenden,
+- e. eine Vertreterin oder ein Vertreter des administrativen und des technischen Personals.
 
 <sup>2</sup> Die Stimmen der in Absatz 1c bis e genannten Gruppierungen sowie weiterer Stimmberechtigter gemäss Absatz 6 dürfen die Stimmen der in Absatz 1a und b genannten Gruppierung nicht übersteigen.
 
 <sup>3</sup> Das Stimmrecht kann nur durch persönliche Teilnahme an der Abstimmung ausgeübt werden und ist nicht delegierbar. Für Verhinderungsfälle können die Gruppierungen Stellvertretungen wählen.
 
-<sup>4</sup> An der Fakultätsversammlung können mit beratender Stimme teilnehmen: die ständigen Gastprofessorinnen und -professoren, die Titular- und Honorarprofessorinnen und - professoren, Vertreterinnen und Vertreter einer Professur, die Fakultätsmanagerin oder der Fakultätsmanager sowie die Dekanatsassistentin oder der Dekanatsassistent.
+<sup>4</sup> An der Fakultätsversammlung können mit beratender Stimme teilnehmen: die ständigen Gastprofessorinnen und -professoren, die Titular- und Honorarprofessorinnen und -professoren, Vertreterinnen und Vertreter einer Professur, die Fakultätsmanagerin oder der Fakultätsmanager sowie die Dekanatsassistentin oder der Dekanatsassistent.
 
 <sup>5</sup> Die Gruppierungen organisieren sich selbst und führen die Wahlen in die Fakultätsversammlung durch. Die Wahlperiode beginnt jeweils zu Beginn des Herbstsemesters und dauert ein Jahr. Wiederwahl ist möglich.
 
 <sup>6</sup> Die Fakultätsversammlung kann weiteren Personen das Stimmrecht ad personam zuerkennen.
 
-<sup>7</sup> Die Fakultätsversammlung kann weitere Personen zu den Sitzungen oder zu einzelnen Traktanden beiziehen. Diese geniessen kein Stimmrecht. 6
-
-[^art_13-1]: Fassung gemäss Änderung vom 6. Dezember 2010, in Kraft seit dem 1. Februar 2011 (G 2010 469).
-[^art_13-2]: Fassung gemäss Änderung vom 19. April 2010, in Kraft seit dem 19. April 2010 (G 2010 123).
-[^art_13-3]: Fassung gemäss Änderung vom 19. April 2010, in Kraft seit dem 19. April 2010 (G 2010 123).
+<sup>7</sup> Die Fakultätsversammlung kann weitere Personen zu den Sitzungen oder zu einzelnen Traktanden beiziehen. Diese geniessen kein Stimmrecht.
 
 ### § 14 Beschlussfassung <a id="art-14"></a>
 
@@ -171,9 +190,11 @@ Organe Organe der Fakultät sind: a. die Fakultätsversammlung, b. die Dekanin o
 
 <sup>2</sup> Die Fakultätsversammlung beschliesst mit einfacher Mehrheit der abgegebenen Stimmen. Enthaltungen werden nicht mitgezählt.
 
+<sup>2<sup>bis</sup></sup> Auf Antrag eines stimmberechtigten Mitglieds im direkten Vorlauf einer Abstimmung bedarf ein Beschluss der Fakultätsversammlung, vorbehalten Beschlüsse gemäss Absatz 4, zusätzlich zur Mehrheit der abgegebenen Stimmen der Mehrheit der anwesenden Seminare und der Mehrheit ihrer anwesenden Vertreterinnen und Vertreter. Enthaltungen werden dabei mitgezählt. Berücksichtigt werden die anwesenden Stimmberechtigten gemäss § 13 Absatz 1a und b sowie die anwesenden stimmberechtigten Titularprofessorinnen und Titularprofessoren nach Seminarzugehörigkeit. Die Stimmberechtigten nach § 13 Absatz 1c–e bilden in entsprechenden Abstimmungen gemeinsam das Äquivalent zu einem Seminar.
+
 <sup>3</sup> Die Fakultätsversammlung kann in dringlichen Fällen Zirkulationsbeschlüsse fassen.
 
-<sup>4</sup> Für Anträge auf Berufung, Beförderung und Entlassung von Professorinnen und Pro-fessoren bedarf es zusätzlich zur Mehrheit aller abgegebenen Stimmen der einfachen Mehrheit der Stimmen aller stimmberechtigten ordentlichen und ausserordentlichen Pro-fessorinnen und Professoren.
+<sup>4</sup> Für Anträge auf Berufung, Beförderung und Entlassung von Professorinnen und Professoren bedarf es zusätzlich zur Mehrheit aller abgegebenen Stimmen der einfachen Mehrheit der Stimmen aller stimmberechtigten ordentlichen und ausserordentlichen Professorinnen und Professoren.
 
 <sup>5</sup> Bei Abstimmungen über Promotionen und Habilitationen dürfen nur diejenigen Stimmberechtigten mitwirken, die den entsprechenden akademischen Grad erreicht haben.
 
@@ -189,13 +210,13 @@ Organe Organe der Fakultät sind: a. die Fakultätsversammlung, b. die Dekanin o
 
 <sup>3</sup> Die Wahl der Dekanin oder des Dekans sowie der Prodekaninnen und Prodekane erfolgt geheim.
 
-## IV. Dekanat
+## 4 Dekanat
 
 ### § 16 Zusammensetzung <a id="art-16"></a>
 
 <sup>1</sup> Die Dekanin oder der Dekan, die Prodekaninnen und Prodekane, die Fakultätsmanagerin oder der Fakultätsmanager, die Dekanatsassistentin oder der Dekanatsassistent sowie das Dekanatssekretariat bilden das Dekanat.
 
-<sup>2</sup> Die Dekanin oder der Dekan leitet das Dekanat. 7
+<sup>2</sup> Die Dekanin oder der Dekan leitet das Dekanat.
 
 ### § 17 Dekanin oder Dekan <a id="art-17"></a>
 
@@ -205,9 +226,24 @@ Organe Organe der Fakultät sind: a. die Fakultätsversammlung, b. die Dekanin o
 
 <sup>3</sup> Die Dekanin oder der Dekan wird von der Fakultätsversammlung aus der Gruppe der ordentlichen und ausserordentlichen Professorinnen und Professoren in der Regel auf eine Amtsperiode von zwei Jahren gewählt. Eine Wiederwahl ist möglich. Die Gesamtamtsdauer beträgt maximal sechs Jahre.
 
-<sup>4</sup> In den Aufgaben- und Zuständigkeitsbereich der Dekanin oder des Dekans fallen insbesondere: a. Vorbereitung, Einberufung und Leitung von Sitzungen der Fakultätsversammlung, b. Anträge an die Fakultätsversammlung, c. Durchführung der Beschlüsse der Fakultätsversammlung, d. Ernennung von Delegierten und Beauftragten der Fakultät, e. Evaluation und Berichterstattung zuhanden universitärer und nichtuniversitärer Gremien und Organisationen, f. Nachwuchsförderung, g. Verhandlungsführung mit dem Rektorat und anderen universitären Gremien, h. Erlass von Richtlinien und Weisungen zur Umsetzung des Leitbilds sowie der Reglemente und Ordnungen der Fakultät sowie Übertragung dieser Rechte an Delegierte unter Vorbehalt des Selbsteintrittsrechtes, i. Erledigung aller Geschäfte der Fakultät, soweit kein anderes Organ zuständig ist.
+<sup>4</sup> In den Aufgaben- und Zuständigkeitsbereich der Dekanin oder des Dekans fallen insbesondere:
 
-<sup>5</sup> Die Dekanin oder der Dekan verfügt über einen Globalbetrag von drei bis fünf Prozent des Fakultätsbudgets für strategische und operative Bedürfnisse. Sie oder er verwendet den Globalbetrag insbesondere für: a. Auszeichnungen von Fakultätsmitgliedern für besondere Leistungen in Lehre und Forschung, b. Anreize für Innovationen im Interesse der Fakultät, c. Förderung des wissenschaftlichen Nachwuchses, d. Repräsentationsaufgaben.
+- a. Vorbereitung, Einberufung und Leitung von Sitzungen der Fakultätsversammlung,
+- b. Anträge an die Fakultätsversammlung,
+- c. Durchführung der Beschlüsse der Fakultätsversammlung,
+- d. Ernennung von Delegierten und Beauftragten der Fakultät,
+- e. Evaluation und Berichterstattung zuhanden universitärer und nichtuniversitärer Gremien und Organisationen,
+- f. Nachwuchsförderung,
+- g. Verhandlungsführung mit dem Rektorat und anderen universitären Gremien,
+- h. Erlass von Richtlinien und Weisungen zur Umsetzung des Leitbilds sowie der Reglemente und Ordnungen der Fakultät sowie Übertragung dieser Rechte an Delegierte unter Vorbehalt des Selbsteintrittsrechtes,
+- i. Erledigung aller Geschäfte der Fakultät, soweit kein anderes Organ zuständig ist.
+
+<sup>5</sup> Die Dekanin oder der Dekan verfügt über einen Globalbetrag von drei bis fünf Prozent des Fakultätsbudgets für strategische und operative Bedürfnisse. Sie oder er verwendet den Globalbetrag insbesondere für:
+
+- a. Auszeichnungen von Fakultätsmitgliedern für besondere Leistungen in Lehre und Forschung,
+- b. Anreize für Innovationen im Interesse der Fakultät,
+- c. Förderung des wissenschaftlichen Nachwuchses,
+- d. Repräsentationsaufgaben.
 
 <sup>6</sup> Die Dekanin oder der Dekan ist von der Lehre bis zur Hälfte entlastet.
 
@@ -215,19 +251,17 @@ Organe Organe der Fakultät sind: a. die Fakultätsversammlung, b. die Dekanin o
 
 <sup>1</sup> Die Fakultätsversammlung wählt auf Vorschlag der Dekanin oder des Dekans aus der Gruppe der ordentlichen und ausserordentlichen Professorinnen und Professoren Prodekaninnen und Prodekane. Die Amtsperiode beträgt in der Regel zwei Jahre. Wiederwahl ist möglich. Die Gesamtamtsdauer beträgt maximal sechs Jahre.
 
-<sup>2</sup> Prodekaninnen oder Prodekane können die Dekanin oder den Dekan im Falle einer Verhinderung oder in ihrem oder seinem Auftrag in allen Angelegenheiten vertreten. 8
+<sup>2</sup> Prodekaninnen oder Prodekane können die Dekanin oder den Dekan im Falle einer Verhinderung oder in ihrem oder seinem Auftrag in allen Angelegenheiten vertreten.
 
 <sup>3</sup> Den Prodekaninnen und Prodekanen können spezifische Zuständigkeiten zugewiesen werden.
 
-### § 19 <a id="art-19"></a>
-
-Fakultätsmanagerin oder -manager, Dekanatsassistentin oder -assistent so- wie Dekanatssekretariat
+### § 19 Fakultätsmanagerin oder -manager, Dekanatsassistentin oder -assistent sowie Dekanatssekretariat <a id="art-19"></a>
 
 <sup>1</sup> Die Fakultätsmanagerin oder der Fakultätsmanager ist der Dekanin oder dem Dekan direkt unterstellt. Die Dekanatsassistentin oder der Dekanatsassistent sowie weitere Mitarbeiterinnen und Mitarbeiter des Dekanats unterstehen der Fakultätsmanagerin oder dem Fakultätsmanager. Sie beraten und unterstützen die Dekanin oder den Dekan in organisatorischen, personellen, strategischen und operativen Angelegenheiten.
 
 <sup>2</sup> Die Aufgaben und Zuständigkeiten werden in eigenen Pflichtenheften geregelt.
 
-## V. Kommissionen
+## 5 Kommissionen
 
 ### § 20 Ständige und nichtständige Kommissionen <a id="art-20"></a>
 
@@ -245,30 +279,38 @@ Fakultätsmanagerin oder -manager, Dekanatsassistentin oder -assistent so- wie D
 
 <sup>2</sup> Er tagt unter dem Vorsitz einer Person, die von den Mitgliedern des Prüfungsausschusses aus ihrem Kreis zu wählen ist.
 
-<sup>3</sup> Er gibt sich ein Reglement, das der Genehmigung durch die Fakultätsversammlung unterliegt. 9
+<sup>3</sup> Er gibt sich ein Reglement, das der Genehmigung durch die Fakultätsversammlung unterliegt.
 
-## VI. Schlussbestimmungen
+## 6 Schlussbestimmungen
 
-### § 22 <a id="art-22"></a>
+### § 22 Wegleitung <a id="art-22"></a>
 
-Wegleitung Die Fakultätsversammlung kann eine Wegleitung zu diesem Reglement formulieren.
+<sup>1</sup> Die Fakultätsversammlung kann eine Wegleitung zu diesem Reglement formulieren.
 
-### § 23 <a id="art-23"></a>
+### § 23 Aufhebung bisherigen Rechts <a id="art-23"></a>
 
-Aufhebung bisherigen Rechts Das Reglement der Fakultät II für Geisteswissenschaften der Universität Luzern (Fakultätsreglement) vom 21. Oktober 2002[^art_23-1]  wird aufgehoben.
+<sup>1</sup> Das Reglement der Fakultät II für Geisteswissenschaften der Universität Luzern (Fakultätsreglement) vom 21. Oktober 2002[^art_23-1] wird aufgehoben.
 
-[^art_23-1]: G 2002 585 (SRL Nr. 542)
+[^art_23-1]: G 2002 585 (SRL Nr. [542](https://srl.lu.ch/data/542/de))
 
-### § 24 <a id="art-24"></a>
+### § 24 Übergangsbestimmungen <a id="art-24"></a>
 
-Übergangsbestimmungen Die bis zum Inkrafttreten dieses Reglements erteilten Stimmrechte bleiben bis zum Austritt der Personen erhalten.
+<sup>1</sup> Die bis zum Inkrafttreten dieses Reglements erteilten Stimmrechte bleiben bis zum Austritt der Personen erhalten.
 
-### § 25 <a id="art-25"></a>
+### § 25 Inkrafttreten <a id="art-25"></a>
 
-Inkrafttreten Das Reglement tritt am 1. September 2007 in Kraft. Es ist zu veröffentlichen.
+<sup>1</sup> Das Reglement tritt am 1. September 2007 in Kraft.[^art_25-1] Es ist zu veröffentlichen.
 
-Luzern, 19. März 2007
+[^art_25-1]: Vom Senat genehmigt am 2. April 2007.
 
-Im Namen der Fakultätsversammlung Der Dekan: Prof. Dr. Gaetano Romano Der Protokollführer: Rayk Meckel M.A.
+G 2007 237
 
-\* G 2007 237. Vom Senat genehmigt am 2. April 2007.
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 19.03.2007 | 01.09.2007 | Erlass | Erstfassung | G 2007 237 |
+| 19.04.2010 | 19.04.2010 | § 13 Abs. 1, c. | geändert | G 2010 123 |
+| 19.04.2010 | 19.04.2010 | § 13 Abs. 1, d. | geändert | G 2010 123 |
+| 06.12.2010 | 01.02.2011 | § 13 Abs. 1, b. | geändert | G 2010 469 |
+| 02.09.2013 | 01.10.2013 | § 14 Abs. 2<sup>bis</sup> | geändert | G 2013 437 |
