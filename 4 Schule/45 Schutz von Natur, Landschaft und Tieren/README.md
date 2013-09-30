@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -25,8 +25,7 @@
 | [451.51](451.51%20Bundesbeschluss%20%C3%BCber%20Finanzhilfen%20zur%20Erhaltung%20und%20Pflege%20naturnaher%20Kulturlandschaften.md) | Bundesbeschluss über Finanzhilfen zur Erhaltung und Pflege naturnaher Kulturlandschaften |  | 1991-08-01 | 2011-08-01 ([AS 2010 4999](https://fedlex.data.admin.ch/eli/oc/2010/706)) |
 | [453](453%20Bundesgesetz%20%C3%BCber%20den%20Verkehr%20mit%20Tieren%20und%20Pflanzen%20gesch%C3%BCtzter%20Arten%20%28BGCITES%29.md) | Bundesgesetz vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) | BGCITES | 2013-10-01 | 2013-10-01 ([AS 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
 | [453.0](453.0%20Verordnung%20%C3%BCber%20den%20Verkehr%20mit%20Tieren%20und%20Pflanzen%20gesch%C3%BCtzter%20Arten%20%28VCITES%29.md) | Verordnung vom 4. September 2013 über den Verkehr mit Tieren und Pflanzen geschützter Arten (VCITES) | VCITES | 2013-10-01 | 2013-10-01 ([AS 2013 3111](https://fedlex.data.admin.ch/eli/oc/2013/601)) |
-| [453.1](453.1%20Verordnung%20des%20EDI%20%C3%BCber%20Kontrollen%20im%20Rahmen%E2%80%A6%20%28Artenschutz-Kontrollverordnung%29.md) | Verordnung des EDI vom 16. Mai 2007 über Kontrollen im Rahmen des Artenschutz-Übereinkommens (Artenschutz-Kontrollverordnung) |  | 2007-07-01 | 2013-09-01 ([AS 2013 2689](https://fedlex.data.admin.ch/eli/oc/2013/547)) |
-| [453.3](453.3%20Verordnung%20%C3%BCber%20die%20Anerkennung%20wissenschaftlicher%20Einrichtungen%20im%20Rahmen%E2%80%A6.md) | Verordnung vom 20. Oktober 1980 über die Anerkennung wissenschaftlicher Einrichtungen im Rahmen des Artenschutz-Übereinkommens |  | 1981-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [453.1](453.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kontrolle%20des%20Verkehrs%20mit%20Tieren%20und%20Pflanzen%E2%80%A6%20%28CITES-Kontrollverordnung%29.md) | Verordnung des EDI vom 4. September 2013 über die Kontrolle des Verkehrs mit Tieren und Pflanzen geschützter Arten (CITES-Kontrollverordnung) |  | 2013-10-01 | 2013-10-01 ([AS 2013 3137](https://fedlex.data.admin.ch/eli/oc/2013/602)) |
 | [454](454%20Bundesgesetz%20%C3%BCber%20den%20Schweizerischen%20Nationalpark%20im%20Kanton%20Graub%C3%BCnden%20%28Nationalparkgesetz%29.md) | Bundesgesetz vom 19. Dezember 1980 über den Schweizerischen Nationalpark im Kanton Graubünden (Nationalparkgesetz) |  | 1981-04-15 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [455](455%20Tierschutzgesetz%20%28TSchG%29.md) | Tierschutzgesetz vom 16. Dezember 2005 (TSchG) | TSchG | 2008-09-01 | 2013-10-01 ([AS 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
 | [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 23. April 2008 (TSchV) | TSchV | 2008-09-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
