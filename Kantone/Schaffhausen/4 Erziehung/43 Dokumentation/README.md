@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [431.101](431.101%20Verordnung%20%C3%BCber%20das%20Einwohnerregister.md) | Verordnung über das Einwohnerregister |  | 2009-10-01 | 2009-10-01 |
+| [431.101](431.101%20Verordnung%20%C3%BCber%20das%20Einwohnerregister.md) | Verordnung über das Einwohnerregister |  | 2009-10-01 | 2013-10-01 |
