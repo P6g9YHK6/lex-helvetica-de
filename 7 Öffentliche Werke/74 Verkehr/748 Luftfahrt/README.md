@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2012-10-01 ([AS 2012 4993](https://fedlex.data.admin.ch/eli/oc/2012/585)) |
+| [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2013-10-15 ([AS 2013 3323](https://fedlex.data.admin.ch/eli/oc/2013/636)) |
 | [748.01](748.01%20Verordnung%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtverordnung%2C%20LFV%29.md) | Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) | LFV | 1974-01-01 | 2011-04-01 ([AS 2011 1139](https://fedlex.data.admin.ch/eli/oc/2011/166)) |
 | [748.111.1](748.111.1%20Verordnung%20%C3%BCber%20die%20Wahrung%20der%20Lufthoheit%20%28VWL%29.md) | Verordnung vom 23. März 2005 über die Wahrung der Lufthoheit (VWL) | VWL | 2005-05-01 | 2005-05-01 ([AS 2005 1757](https://fedlex.data.admin.ch/eli/oc/2005/284)) |
 | [748.111.2](748.111.2%20Verordnung%20%C3%BCber%20Testfl%C3%BCge%20im%20Rahmen%20des%20Projekts%20%C2%ABSolar%20Impulse%C2%BB.md) | Verordnung vom 17. Februar 2010 über Testflüge im Rahmen des Projekts «Solar Impulse» |  | 2010-04-01 | 2010-04-01 ([AS 2010 723](https://fedlex.data.admin.ch/eli/oc/2010/112)) |
