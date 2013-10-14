@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.632.20](0.632.20%20Abkommen%20zur%20Errichtung%20der%20Welthandelsorganisation%20%281994%29.md) | Abkommen vom 15. April 1994 zur Errichtung der Welthandelsorganisation (mit Anhängen) |  | 1995-07-01 | 2008-11-20 ([AS 2009 513](https://fedlex.data.admin.ch/eli/oc/2009/92)) |
+| [0.632.20](0.632.20%20Abkommen%20zur%20Errichtung%20der%20Welthandelsorganisation%20%281994%29.md) | Abkommen vom 15. April 1994 zur Errichtung der Welthandelsorganisation (mit Anhängen) |  | 1995-07-01 | 2013-10-15 ([AS 2013 3531](https://fedlex.data.admin.ch/eli/oc/2013/659)) |
 | [0.632.205](0.632.205%20F%C3%BCnftes%20Protokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20den%20Handel%20mit%20Dienstleistungen%20%281998%29.md) | Fünftes Protokoll vom 27. Februar 1998 zum Allgemeinen Abkommen über den Handel mit Dienstleistungen |  | 1999-03-01 | 1999-03-01 ([AS 1999 3457](https://fedlex.data.admin.ch/eli/oc/1999/484)) |
 | [0.632.209](0.632.209%20%C3%9Cbereinkommen%20zur%20Errichtung%20des%20Beratungszentrums%20f%C3%BCr%20WTO-Recht%20%281999%29.md) | Übereinkommen vom 30. November 1999 zur Errichtung des Beratungszentrums für WTO-Recht (mit Anhängen) |  | 2004-12-05 | 2011-04-18 ([AS 2011 2299](https://fedlex.data.admin.ch/eli/oc/2011/320)) |
 | [0.632.21](0.632.21%20Allgemeines%20Zoll-%20und%20Handelsabkommen%20%28GATT%29%20%28mit%20Anlagen%20und%20Prot.%29.md) | Allgemeines Zoll- und Handelsabkommen (GATT) vom 30. Oktober 1947 (mit  Anlagen und Prot.) | GATT | 1966-08-01 | 2003-08-12 ([AS 1959 1739](https://fedlex.data.admin.ch/eli/oc/1959/1739_1801_1805)) |
