@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [419.300](419.300%20Kursgeldverordnung%20f%C3%BCr%20kantonale%20Berufsfachschulen%20%28Geb%C3%BChrenverordnung%20Berufsbildung%29.md) | Kursgeldverordnung für kantonale Berufsfachschulen | Gebührenverordnung Berufsbildung | 2001-08-13 | 2013-01-01 |
 | [419.500](419.500%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen.md) | Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2010-05-02 | 2013-03-01 |
 | [419.510](419.510%20Beschluss%20des%20Regierungsrates%20betreffend%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Beitritt zur interkantonalen Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 2001-09-01 | 2001-09-01 |
-| [419.550](419.550%20Regierungsratsbeschluss%20betreffend%20Genehmigung%20des%20Regionalen%20Schulabkommens%20%C3%BCber%20die%20Finanzierung%E2%80%A6.md) | Regierungsratsbeschluss betreffend Genehmigung des Regionalen Schulabkommens über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe |  | 2001-01-01 | 2005-07-01 |
 | [419.600](419.600%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule%20%28HarmoS%29.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS | 2009-08-01 | 2009-08-01 |
 | [419.630](419.630%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2010-06-24 | 2011-01-01 |
 | [419.670](419.670%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Franz%C3%B6sischunterrichts%20ab%20dem%203.%E2%80%A6%20%28FEUV%29.md) | Interkantonale Vereinbarung über die Einführung des Französischunterrichts ab dem 3. und des Englischunterrichts ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des Fremdsprachenunterrichts | FEUV | 2006-11-02 | 2008-08-21 |
