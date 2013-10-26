@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
+![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
 
 ## Erlasse
 
@@ -79,5 +79,6 @@
 | [731.150.202](731.150.202%20Bebauungsplan%20202%20-%20Basel%20Vorderer%20Jakobsberg%20%28BP%20202%29.md) | Bebauungsplan 202: Basel Vorderer Jakobsberg | BP 202 | 2013-02-24 | 2013-02-24 |
 | [731.150.203](731.150.203%20Bebauungsplan%20203%20-%20Basel%20Hochschulareal%20St.%20Johann-Campus%E2%80%A6%20%28BP%20203%29.md) | Bebauungsplan 203: Basel Hochschulareal St. Johann / Campus Schällemätteli / Schanzenstrasse / Spitalstrasse / Pestalozzistrasse / Klingelbergstrasse | BP 203 | 2013-02-24 | 2013-02-24 |
 | [731.150.204](731.150.204%20Bebauungsplan%20204%20-%20Basel%20Picassoplatz-Dufourstrasse-St.%20Alban-Graben%20%28Parkhaus%20%C2%ABKunstmuseum%C2%BB%2C%20BP%20204%29.md) | Bebauungsplan 204: Basel Picassoplatz / Dufourstrasse / St. Alban-Graben (Parkhaus «Kunstmuseum») | BP 204 | 2013-05-02 | 2013-05-02 |
+| [731.150.206](731.150.206%20Bebauungsplan%20206%20-%20Basel%20Gellertstrasse-Magnolienpark%20%28BP%20206%29.md) | Bebauungsplan 206: Basel Gellertstrasse / Magnolienpark | BP 206 | 2013-10-27 | 2013-10-27 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
