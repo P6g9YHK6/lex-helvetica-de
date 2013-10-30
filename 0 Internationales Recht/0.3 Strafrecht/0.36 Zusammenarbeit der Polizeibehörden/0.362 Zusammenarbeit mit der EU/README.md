@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
+![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
 
 ## Erlasse
 
@@ -71,3 +71,4 @@
 | [0.362.380.054](0.362.380.054%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282012%29.md) | Notenaustausch vom 16. August 2012 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 977/2011 zur Änderung des Visakodex (Weiterentwicklung des Schengen-Besitzstands) |  | 2012-08-16 | 2012-08-16 ([AS 2012 4565](https://fedlex.data.admin.ch/eli/oc/2012/548)) |
 | [0.362.380.055](0.362.380.055%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20des%20Beschlusses%20Nr.%E2%80%A6%20%282013%29.md) | Notenaustausch vom 20. Juni 2013 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Beschlusses Nr. 259/2013/EU zur Änderung der Entscheidung Nr. 574/2007/EG zur Einrichtung des Aussengrenzenfonds zur Anhebung des Kofinanzierungssatzes für in ihrer Finanzstabilität beeinträchtige Mitgliedstaaten (Weiterentwicklung des Schengen-Besitzstands) |  | 2013-06-20 | 2013-06-20 ([AS 2013 2161](https://fedlex.data.admin.ch/eli/oc/2013/461)) |
 | [0.362.380.056](0.362.380.056%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282013%29.md) | Notenaustausch vom 21. August 2013 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 610/2013 zur Änderung des Schengener Grenzkodex (Verordnung [EG] Nr. 562/2006), des Schengener Durchführungsübereinkommens sowie der Verordnungen (EG) Nr. 1683/95, (EG) Nr. 539/2001, (EG) Nr. 767/2008 und (EG) Nr. 810/2009 (Weiterentwicklung des Schengen-Besitzstands) |  | 2013-08-21 | 2013-08-21 ([AS 2013 2827](https://fedlex.data.admin.ch/eli/oc/2013/582)) |
+| [0.362.380.057](0.362.380.057%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20des%20Durchf%C3%BChrungsbeschlusses%E2%80%A6%20%282013%29.md) | Notenaustausch vom 31. Oktober 2013 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Durchführungsbeschlusses 2013/493/EU zur Bestimmung der dritten und letzten Gruppe von Regionen, in denen das Visa-Informationssystem (VIS) in Betrieb genommen wird (Weiterentwicklung des Schengen-Besitzstands) |  | 2013-10-31 | 2013-10-31 ([AS 2013 4029](https://fedlex.data.admin.ch/eli/oc/2013/736)) |
