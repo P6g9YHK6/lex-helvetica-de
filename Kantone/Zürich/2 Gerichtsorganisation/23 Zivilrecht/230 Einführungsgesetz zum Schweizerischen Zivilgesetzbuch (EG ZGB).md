@@ -4,17 +4,15 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2013-01-01"
+version_date: "2013-11-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
 ---
 
-# Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB)<sup>73</sup>
+# Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB)[^n73]
 
-(vom 2. April 1911)[^preamble-1]
-
-[^preamble-1]: OS 29, 145 und GS II, 214. Vom Bundesrat genehmigt am 19. Mai 1911.
+(vom 2. April 1911)[^n1]
 
 ## Erster Titel: Zuständigkeit der Behörden und Verfahren
 
@@ -28,31 +26,31 @@ source_format: "pdf"
 
 ### C. Die Bezirksschätzungskommission
 
-§§ 22–24.<sup>64</sup>
+§§ 22–24.[^n64]
 
 ### D. Das Betreibungsamt
 
 #### § 25. <a id="art-25"></a>
 
-Die Betreibungsbeamten führen die Protokolle für die Viehverpfändung (Art. 885 ZGB<sup>20</sup>) und für den Eigentumsvorbehalt (Art. 715 ZGB<sup>20</sup>).
+Die Betreibungsbeamten führen die Protokolle für die Viehverpfändung (Art. 885 ZGB[^n20] und für den Eigentumsvorbehalt (Art. 715 ZGB[^n20].
 
 ### E. Verwaltungsbehörden
 
 ### I. Zivilstandsamt
 
-#### § 26.<sup>63</sup> <a id="art-26"></a>
+#### § 26.[^n63] <a id="art-26"></a>
 
 <sup>1</sup> Der Regierungsrat legt nach Anhörung der Gemeinden die Zivilstandskreise fest.
 
 <sup>2</sup> Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan zukommen. Die Verordnung regelt das Nähere.
 
-<sup>3</sup> Der Regierungsrat kann ein Sonderzivilstandsamt für das ganze Kantonsgebiet gemäss Art. 2 der eidgenössischen Zivilstandsverordnung vom 28. April 2004<sup>21</sup> einrichten.
+<sup>3</sup> Der Regierungsrat kann ein Sonderzivilstandsamt für das ganze Kantonsgebiet gemäss Art. 2 der eidgenössischen Zivilstandsverordnung vom 28. April 2004[^n21] einrichten.
 
-#### § 27.<sup>52</sup> <a id="art-27"></a>
+#### § 27.[^n52] <a id="art-27"></a>
 
 Jeder Zivilstandskreis hat einen Zivilstandsbeamten und mindestens einen Stellvertreter, die vom Gemeinderat ernannt werden. Die vom Regierungsrat bezeichnete Direktion kann einem Zivilstandskreis bewilligen, mehrere Zivilstandsbeamte mit gegenseitiger Stellvertretung zu ernennen.
 
-#### § 28.<sup>50</sup> <a id="art-28"></a>
+#### § 28.[^n50] <a id="art-28"></a>
 
 #### § 29. <a id="art-29"></a>
 
@@ -60,7 +58,7 @@ Die Zivilstandsbeamten werden von den Gemeinden entschädigt.
 
 #### § 30. <a id="art-30"></a>
 
-#### § 31.<sup>63</sup> <a id="art-31"></a>
+#### § 31.[^n63] <a id="art-31"></a>
 
 <sup>1</sup> Aufsichtsbehörden über die Zivilstandsämter sind
 
@@ -70,94 +68,87 @@ b. in organisatorischer und personeller Hinsicht der Gemeinderat.
 
 <sup>2</sup> Die Direktion prüft die Amtstätigkeit der Zivilstandsämter regelmässig.
 
-#### § 32.<sup>52</sup> <a id="art-32"></a>
+#### § 32.[^n52] <a id="art-32"></a>
 
-Der Regierungsrat erlässt zur Regelung des Zivilstandswesens die nötigen Ausführungsbestimmungen (Art. 49 Abs. 2 und 103 ZGB<sup>20</sup>).
+Der Regierungsrat erlässt zur Regelung des Zivilstandswesens die nötigen Ausführungsbestimmungen (Art. 49 Abs. 2 und 103 ZGB[^n20].
 
 ### II. Gemeinderat
 
-#### § 33.<sup>52</sup> <a id="art-33"></a>
+#### § 33.[^n52] <a id="art-33"></a>
 
-Der Präsident des Gemeinderates oder die durch Gemeindebeschluss bezeichnete Amtsstelle ist die zuständige Behörde für die Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung gefundener Sachen (Art. 720 und 721 ZGB<sup>20</sup>).
+Der Präsident des Gemeinderates oder die durch Gemeindebeschluss bezeichnete Amtsstelle ist die zuständige Behörde für die Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung gefundener Sachen (Art. 720 und 721 ZGB[^n20].
 
 #### § 34. <a id="art-34"></a>
 
 <sup>1</sup> Der Gemeinderat ist die zuständige Behörde:
 
-1.<sup>53</sup> 2.<sup>69</sup> für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören (Art. 84 ZGB<sup>20</sup>); §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011[^art_34-1] gelten sinngemäss,
+1.[^n53] 2.[^n69] für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören (Art. 84 ZGB[^n20]; §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011[^n14] gelten sinngemäss,
 
-3.<sup>53</sup>
+3.[^n53]
 
-4.<sup>53</sup> 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3, Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB<sup>20</sup>),
+4.[^n53] 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3, Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB[^n20],
 
-6\. für Begehren von Amtes wegen um Verschollenerklärung (Art. 550 ZGB<sup>20</sup>),
+6\. für Begehren von Amtes wegen um Verschollenerklärung (Art. 550 ZGB[^n20],
 
-7\. für das Begehren um Vollziehung einer vom Schenkgeber im Interesse der Gemeinde gemachten Auflage (Art. 246 Abs. 2 OR<sup>23</sup>).
+7\. für das Begehren um Vollziehung einer vom Schenkgeber im Interesse der Gemeinde gemachten Auflage (Art. 246 Abs. 2 OR[^n23].
 
-8.<sup>74</sup>
+8.[^n74]
 
-<sup>2</sup> Der Gemeinderat ist die zuständige Behörde, gegen welche sich im Falle von Art. 261 Abs. 2 a. E. ZGB<sup>20</sup> die Vaterschaftsklage zu richten hat.
+<sup>2</sup> Der Gemeinderat ist die zuständige Behörde, gegen welche sich im Falle von Art. 261 Abs. 2 a. E. ZGB[^n20] die Vaterschaftsklage zu richten hat.
 
-[^art_34-1]: LS 833.1.
-
-#### § 35.<sup>52</sup> <a id="art-35"></a>
+#### § 35.[^n52] <a id="art-35"></a>
 
 Im Fall von § 34 Ziff. 5 ist sowohl der Gemeinderat des Wohnsitzes als auch der Gemeinderat des Heimatortes zuständig.
 
-#### § 36.<sup>53</sup> <a id="art-36"></a>
+#### § 36.[^n53] <a id="art-36"></a>
 
 ### III. Bezirksrat
 
-#### § 37.<sup>52</sup> <a id="art-37"></a>
+#### § 37.[^n52] <a id="art-37"></a>
 
-<sup>1</sup> Stiftungen, die nach ihrer Bestimmung dem Bezirk oder mehreren Gemeinden desselben angehören, stehen unter Aufsicht des Bezirksrates (Art. 84 ZGB<sup>20</sup>).
+<sup>1</sup> Stiftungen, die nach ihrer Bestimmung dem Bezirk oder mehreren Gemeinden desselben angehören, stehen unter Aufsicht des Bezirksrates (Art. 84 ZGB[^n20].
 
-<sup>2</sup> §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011[^art_37-1] gelten sinngemäss.<sup>68</sup>
-
-[^art_37-1]: LS 833.1.
+<sup>2</sup> §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011[^n14] gelten sinngemäss.[^n68]
 
 #### § 38. <a id="art-38"></a>
 
-Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkgeber im Interesse des Bezirkes oder mehrerer Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR<sup>23</sup>).
+Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkgeber im Interesse des Bezirkes oder mehrerer Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR[^n23].
 
-§§ 39–40 a.<sup>74</sup>
+§§ 39–40 a.[^n74]
 
-#### § 40 b.<sup>53</sup> <a id="art-40b"></a>
+#### § 40 b.[^n53] <a id="art-40b"></a>
 
-#### § 41.<sup>74</sup> <a id="art-41"></a>
+#### § 41.[^n74] <a id="art-41"></a>
 
 ### IV. Handelsregisteramt
 
-#### § 42.<sup>39</sup> <a id="art-42"></a>
+#### § 42.[^n39] <a id="art-42"></a>
 
-<sup>1</sup> Das Handelsregisteramt führt das Handelsregister und das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen (Art. 9e und 10b Schlusstitel ZGB<sup>20</sup>).
+<sup>1</sup> Das Handelsregisteramt führt das Handelsregister und das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen (Art. 9e und 10b Schlusstitel ZGB[^n20].
 
 <sup>2</sup> Es verwahrt das geschlossene Güterrechtsregister.
 
-<sup>3</sup> Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates<sup>28</sup>.
+<sup>3</sup> Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates[^n28].
 
-### V. Polizei<sup>61</sup>
+### V. Polizei[^n61]
 
-#### § 42 a.<sup>61</sup> <a id="art-42a"></a>
+#### § 42 a.[^n61] <a id="art-42a"></a>
 
-<sup>1</sup> Die Polizei ist die zuständige Stelle im Sinne von Art. 28 b Abs. 4 ZGB<sup>20</sup>.
+<sup>1</sup> Die Polizei ist die zuständige Stelle im Sinne von Art. 28 b Abs. 4 ZGB[^n20].
 
-<sup>2</sup> Liegt ein Fall häuslicher Gewalt im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)[^art_42a-1] vor, richtet sich das Verfahren nach diesem Gesetz.
+<sup>2</sup> Liegt ein Fall häuslicher Gewalt im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)[^n8] vor, richtet sich das Verfahren nach diesem Gesetz.
 
-<sup>3</sup> In den übrigen Fällen sind die §§ 3 Abs. 3, 4, 5 und 7 Abs. 1 GSG[^art_42a-2] sinngemäss anwendbar.
+<sup>3</sup> In den übrigen Fällen sind die §§ 3 Abs. 3, 4, 5 und 7 Abs. 1 GSG[^n8] sinngemäss anwendbar.
 
-[^art_42a-1]: LS 351.
-[^art_42a-2]: LS 351.
+### VI. Staatsanwaltschaft[^n62]
 
-### VI. Staatsanwaltschaft<sup>62</sup>
+#### § 43.[^n73] <a id="art-43"></a>
 
-#### § 43.<sup>73</sup> <a id="art-43"></a>
+Die Oberstaatsanwaltschaft ist die zuständige Behörde: 1.[^n52] für Klagen auf Auflösung eines Vereins wegen widerrechtlicher oder unsittlicher Zwecke (Art. 78 ZGB[^n20],
 
-Die Oberstaatsanwaltschaft ist die zuständige Behörde: 1.<sup>52</sup> für Klagen auf Auflösung eines Vereins wegen widerrechtlicher oder unsittlicher Zwecke (Art. 78 ZGB<sup>20</sup>),
+2\. für Klagen auf Ungültigerklärung der Ehe (Art. 106 Abs. 1 ZGB[^n20] und auf Ungültigerklärung der eingetragenen Partnerschaft (Art. 9 des Partnerschaftsgesetzes vom 18. Juni 2004 [PartG][^n22].
 
-2\. für Klagen auf Ungültigerklärung der Ehe (Art. 106 Abs. 1 ZGB<sup>20</sup>) und auf Ungültigerklärung der eingetragenen Partnerschaft (Art. 9 des Partnerschaftsgesetzes vom 18. Juni 2004 [PartG]<sup>22</sup>).
-
-### VII. Regierungsrat<sup>62</sup>
+### VII. Regierungsrat[^n62]
 
 #### § 44. <a id="art-44"></a>
 
@@ -165,39 +156,37 @@ Die Oberstaatsanwaltschaft ist die zuständige Behörde: 1.<sup>52</sup> für Kl
 
 1.–3.
 
-<sup>4.</sup> für die Ermächtigung zum Geschäftsbetrieb im Sinne von Art. 885 ZGB<sup>20</sup> (Viehverpfändung),
+<sup>4.</sup> für die Ermächtigung zum Geschäftsbetrieb im Sinne von Art. 885 ZGB[^n20] (Viehverpfändung),
 
-5\. für die Bewilligung zum Betrieb des Pfandleihgewerbes (Art. 907 ZGB<sup>20</sup>),
+5\. für die Bewilligung zum Betrieb des Pfandleihgewerbes (Art. 907 ZGB[^n20],
 
 6\.
 
-<sup>7.</sup> für das Begehren um Vollziehung einer vom Schenkgeber im Interesse des Kantons oder mehrerer Bezirke gemachten Auflage (Art. 246 Abs. 2 OR<sup>23</sup>),
+<sup>7.</sup> für das Begehren um Vollziehung einer vom Schenkgeber im Interesse des Kantons oder mehrerer Bezirke gemachten Auflage (Art. 246 Abs. 2 OR[^n23],
 
 8\.
 
-<sup>2</sup> Die vom Regierungsrat bezeichnete Direktion ist zuständig: 9.<sup>73</sup> für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde (KESB) gemäss Art. 441 ZGB<sup>20</sup>,
+<sup>2</sup> Die vom Regierungsrat bezeichnete Direktion ist zuständig: 9.[^n73] für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde (KESB) gemäss Art. 441 ZGB[^n20],
 
-10.<sup>53</sup>
+10.[^n53]
 
-11.<sup>38</sup>
+11.[^n38]
 
-12.–14.<sup>70</sup> 15.<sup>39</sup> für zivilstandsrechtliche Angelegenheiten, einschliesslich Namensänderungen und durch das Zivilrecht bedingte Bürgerrechtssachen, soweit nichts anderes bestimmt ist,
+12.–14.[^n70] 15.[^n39] für zivilstandsrechtliche Angelegenheiten, einschliesslich Namensänderungen und durch das Zivilrecht bedingte Bürgerrechtssachen, soweit nichts anderes bestimmt ist,
 
-16\. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB<sup>20</sup>),
+16\. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB[^n20],
 
-17\. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR<sup>23</sup>).
+17\. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR[^n23].
 
-#### § 45.<sup>65</sup> <a id="art-45"></a>
+#### § 45.[^n65] <a id="art-45"></a>
 
-Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 198 GOG[^art_45-1].
+Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 198 GOG[^n2].
 
-[^art_45-1]: LS 211.1.
+#### § 45 a.[^n53] <a id="art-45a"></a>
 
-#### § 45 a.<sup>53</sup> <a id="art-45a"></a>
+#### § 46.[^n53] <a id="art-46"></a>
 
-#### § 46.<sup>53</sup> <a id="art-46"></a>
-
-### F. Öffentliche Bekanntmachungen<sup>52</sup>
+### F. Öffentliche Bekanntmachungen[^n52]
 
 #### § 47. <a id="art-47"></a>
 
@@ -215,7 +204,7 @@ Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 
 
 <sup>1</sup> Wald-, Flur-, Viehbesitzer-, Brunnen-, Meliorationsgenossenschaften und Genossenschaften zu ähnlichen Zwecken erhalten das Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und, soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu bestehen, aus den Statuten ersichtlich ist.
 
-<sup>2</sup> Die Art. 53–58 und 64–79 ZGB<sup>20</sup> finden entsprechende Anwendung, soweit sich nicht aus dem Bestehen von Teilrechten (Gerechtsamen) der Genossenschafter oder aus den besonderen Gesetzen oder den folgenden Bestimmungen Abweichungen ergeben.
+<sup>2</sup> Die Art. 53–58 und 64–79 ZGB[^n20] finden entsprechende Anwendung, soweit sich nicht aus dem Bestehen von Teilrechten (Gerechtsamen) der Genossenschafter oder aus den besonderen Gesetzen oder den folgenden Bestimmungen Abweichungen ergeben.
 
 #### § 50. <a id="art-50"></a>
 
@@ -241,12 +230,9 @@ Niemand darf bei einer Abstimmung in der Versammlung der Mitglieder mehr als ein
 
 <sup>2</sup> Die Teilrechte der Korporationsmitglieder sind in ein besonderes, beim Grundbuchamt des Sitzes der Korporation zu führendes Verzeichnis aufzunehmen. Sie sind in allen Beziehungen wie Grundstücke zu behandeln; die Übertragung und Verpfändung der Teilrechte erfolgt durch Eintragung in das genannte Verzeichnis.
 
-<sup>3</sup> Die näheren Vorschriften[^art_54-1] erlässt das Obergericht.
+<sup>3</sup> Die näheren Vorschriften[^n7] erlässt das Obergericht.
 
-<sup>4</sup> Die Gebühren für den Verkehr mit Teilrechten richten sich nach dem Notariatsgesetz[^art_54-2].<sup>40</sup>
-
-[^art_54-1]: LS 252.1.
-[^art_54-2]: LS 242.
+<sup>4</sup> Die Gebühren für den Verkehr mit Teilrechten richten sich nach dem Notariatsgesetz[^n4].[^n40]
 
 #### § 55. <a id="art-55"></a>
 
@@ -258,65 +244,61 @@ Bei der Auflösung wird das Vermögen der Korporation an die Mitglieder verteilt
 
 ### Zweiter Abschnitt: Familienrecht
 
-#### A. Allgemeine Bestimmungen<sup>51</sup>
+#### A. Allgemeine Bestimmungen[^n51]
 
-##### § 56 a.<sup>73</sup> <a id="art-56a"></a>
+##### § 56 a.[^n73] <a id="art-56a"></a>
 
-<sup>1</sup> Die KESB ist zuständige Behörde im Sinne von Art. 268 Abs. 1 und 333 Abs. 3 ZGB<sup>20</sup>.
+<sup>1</sup> Die KESB ist zuständige Behörde im Sinne von Art. 268 Abs. 1 und 333 Abs. 3 ZGB[^n20].
 
-<sup>2</sup> Das Adoptionsgesuch ist der KESB am Wohnsitz der Adoptiveltern einzureichen. Im Übrigen richtet sich das Verfahren nach dem Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (EG KESR)[^art_56a-1].
+<sup>2</sup> Das Adoptionsgesuch ist der KESB am Wohnsitz der Adoptiveltern einzureichen. Im Übrigen richtet sich das Verfahren nach dem Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (EG KESR)[^n3].
 
-[^art_56a-1]: LS 232.3.
+##### § 56 b.[^n74] <a id="art-56b"></a>
 
-##### § 56 b.<sup>74</sup> <a id="art-56b"></a>
-
-#### A<sup>bis</sup>. Eherecht<sup>51</sup>
+#### A<sup>bis</sup>. Eherecht[^n51]
 
 ##### § 57. <a id="art-57"></a>
 
-<sup>1</sup> Die für die Wohnsitzgemeinde der unterhaltsberechtigten Person zuständige Jugendhilfestelle ist zuständig für die Inkassohilfe gemäss Art. 131 Abs. 1 ZGB<sup>20</sup>. Sie wendet dabei sinngemäss die Gesetzgebung[^art_57-1] zur Inkassohilfe in der ambulanten Kinder- und Jugendhilfe an.<sup>72</sup>
+<sup>1</sup> Die für die Wohnsitzgemeinde der unterhaltsberechtigten Person zuständige Jugendhilfestelle ist zuständig für die Inkassohilfe gemäss Art. 131 Abs. 1 ZGB[^n20]. Sie wendet dabei sinngemäss die Gesetzgebung[^n15] zur Inkassohilfe in der ambulanten Kinder- und Jugendhilfe an.[^n72]
 
-<sup>2</sup> Die Inkassohilfe wird auch gewährleistet für Unterhaltsansprüche aus vorsorglichen Massnahmen, die im Rahmen von Scheidungs- oder Trennungsverfahren angeordnet wurden, sowie aus Eheschutzmassnahmen (Art. 173 und 176 ZGB<sup>20</sup>).
+<sup>2</sup> Die Inkassohilfe wird auch gewährleistet für Unterhaltsansprüche aus vorsorglichen Massnahmen, die im Rahmen von Scheidungs- oder Trennungsverfahren angeordnet wurden, sowie aus Eheschutzmassnahmen (Art. 173 und 176 ZGB[^n20].
 
-<sup>3</sup> Abs. 1 und 2 gelten sinngemäss für die Inkassohilfe im Zusammenhang mit der eingetragenen Partnerschaft (Art. 13 und 34 Abs. 4 PartG<sup>22</sup>).<sup>59</sup>
+<sup>3</sup> Abs. 1 und 2 gelten sinngemäss für die Inkassohilfe im Zusammenhang mit der eingetragenen Partnerschaft (Art. 13 und 34 Abs. 4 PartG[^n22].[^n59]
 
-§§ 58–63.<sup>74</sup>
-
-[^art_57-1]: LS 852.1.
+§§ 58–63.[^n74]
 
 ##### § 64. <a id="art-64"></a>
 
-##### § 65.<sup>74</sup> <a id="art-65"></a>
+##### § 65.[^n74] <a id="art-65"></a>
 
 §§ 66–69.
 
-##### § 70.<sup>74</sup> <a id="art-70"></a>
+##### § 70.[^n74] <a id="art-70"></a>
 
-##### § 71.<sup>53</sup> <a id="art-71"></a>
+##### § 71.[^n53] <a id="art-71"></a>
 
-##### § 72.<sup>53</sup> <a id="art-72"></a>
+##### § 72.[^n53] <a id="art-72"></a>
 
-§§ 73–75.<sup>74</sup> §§ 76–81.<sup>74</sup>
+§§ 73–75.[^n74] §§ 76–81.[^n74]
 
-##### § 82.<sup>74</sup> <a id="art-82"></a>
+##### § 82.[^n74] <a id="art-82"></a>
 
-§§ 83 und 84.<sup>74</sup>
+§§ 83 und 84.[^n74]
 
-§§ 85–87.<sup>53</sup>
+§§ 85–87.[^n53]
 
-§§ 88 und 89.<sup>74</sup>
+§§ 88 und 89.[^n74]
 
-§§ 90 und 91.<sup>53</sup>
+§§ 90 und 91.[^n53]
 
-§§ 92–101.<sup>74</sup>
+§§ 92–101.[^n74]
 
-§§ 102–107.<sup>74</sup>
+§§ 102–107.[^n74]
 
-§§ 108–116.<sup>74</sup>
+§§ 108–116.[^n74]
 
-##### § 117.<sup>74</sup> <a id="art-117"></a>
+##### § 117.[^n74] <a id="art-117"></a>
 
-##### § 117 a–117 m.<sup>74</sup> <a id="art-117-2"></a>
+##### § 117 a–117 m.[^n74] <a id="art-117-2"></a>
 
 #### C. Findelkinder
 
@@ -332,13 +314,13 @@ Der Staat bezahlt der Gemeinde, welche vier Jahre lang ein Findelkind versorgt h
 
 #### D. Betreibungsrechtliche Bestimmungen
 
-##### § 120.<sup>39</sup> <a id="art-120"></a>
+##### § 120.[^n39] <a id="art-120"></a>
 
 Wird ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betrieben und ist sein Anteil am Gesamtgut gepfändet worden, teilt dies der Betreibungsbeamte der unteren Aufsichtsbehörde in Betreibungssachen mit.
 
-##### § 121.<sup>38</sup> <a id="art-121"></a>
+##### § 121.[^n38] <a id="art-121"></a>
 
-##### § 122.<sup>73</sup> <a id="art-122"></a>
+##### § 122.[^n73] <a id="art-122"></a>
 
 <sup>1</sup> Der Konkurs- oder Betreibungsbeamte befragt den Schuldner in jedem Konkurs- oder Pfändungsfall, ob gegen ihn zugunsten folgender Personen Eigentums- oder Forderungsansprüche bestehen:
 
@@ -348,11 +330,11 @@ b. Kinder unter seiner Vormundschaft,
 
 c. Personen unter seiner Beistandschaft,
 
-d. urteilsunfähige Personen, deren Vorsorgebeauftragter gemäss Art. 360 Abs. 1 ZGB<sup>20</sup>, Beauftragter gemäss Art. 370 Abs. 2 ZGB<sup>20</sup> oder gesetzlicher Vertreter gemäss Art. 374 oder 378 ZGB<sup>20</sup> er ist.
+d. urteilsunfähige Personen, deren Vorsorgebeauftragter gemäss Art. 360 Abs. 1 ZGB[^n20], Beauftragter gemäss Art. 370 Abs. 2 ZGB[^n20] oder gesetzlicher Vertreter gemäss Art. 374 oder 378 ZGB[^n20] er ist.
 
 <sup>2</sup> Bestehen Ansprüche gemäss Abs. 1, macht der Konkurs- oder Betreibungsbeamte der zuständigen KESB Anzeige.
 
-<sup>3</sup> Die KESB trifft die erforderlichen Massnahmen (Art. 318 Abs. 3, 324, 325 und 423 ZGB<sup>20</sup>).
+<sup>3</sup> Die KESB trifft die erforderlichen Massnahmen (Art. 318 Abs. 3, 324, 325 und 423 ZGB[^n20].
 
 #### E. Konkubinat
 
@@ -364,37 +346,33 @@ d. urteilsunfähige Personen, deren Vorsorgebeauftragter gemäss Art. 360 Abs. 1
 
 ##### § 124. <a id="art-124"></a>
 
-Fällt eine Erbschaft aufgrund des Art. 466 ZGB<sup>20</sup> an den Staat, so hat er, wenn der Verstorbene Bürger einer Gemeinde des Kantons Zürich war, die Hälfte des Liquidationsergebnisses an diese Gemeinde abzugeben.
+Fällt eine Erbschaft aufgrund des Art. 466 ZGB[^n20] an den Staat, so hat er, wenn der Verstorbene Bürger einer Gemeinde des Kantons Zürich war, die Hälfte des Liquidationsergebnisses an diese Gemeinde abzugeben.
 
-A<sup>bis</sup>.<sup>38</sup>
+A<sup>bis</sup>.[^n38]
 
-##### § 124 a.<sup>38</sup> <a id="art-124a"></a>
+##### § 124 a.[^n38] <a id="art-124a"></a>
 
 #### B. Sicherung des Erbganges
 
-##### § 125.<sup>73</sup> <a id="art-125"></a>
+##### § 125.[^n73] <a id="art-125"></a>
 
-<sup>1</sup> Die Zuständigkeit für die Anordnung von Massregeln zur Sicherung des Erbganges (Art. 551 ZGB<sup>20</sup>) richtet sich nach § 137 lit. b GOG[^art_125-1].
+<sup>1</sup> Die Zuständigkeit für die Anordnung von Massregeln zur Sicherung des Erbganges (Art. 551 ZGB[^n20] richtet sich nach § 137 lit. b GOG[^n2].
 
-<sup>2</sup> Die KESB ordnet die Aufnahme eines Inventars in den Fällen von Art. 553 Abs. 1 Ziff. 1, 2 und 4 ZGB<sup>20</sup> an. Sie kann die Aufnahme eines Inventars in weiteren Fällen anordnen, insbesondere wenn es für die Führung einer Beistandschaft mit Vermögensverwaltung erforderlich ist.
+<sup>2</sup> Die KESB ordnet die Aufnahme eines Inventars in den Fällen von Art. 553 Abs. 1 Ziff. 1, 2 und 4 ZGB[^n20] an. Sie kann die Aufnahme eines Inventars in weiteren Fällen anordnen, insbesondere wenn es für die Führung einer Beistandschaft mit Vermögensverwaltung erforderlich ist.
 
 <sup>3</sup> In schwierigen Fällen kann sie die Aufnahme des Inventars beim Einzelgericht beantragen.
 
-[^art_125-1]: LS 211.1.
-
-##### § 126.<sup>73</sup> <a id="art-126"></a>
+##### § 126.[^n73] <a id="art-126"></a>
 
 <sup>1</sup> Das Erbschaftsinventar enthält ein Verzeichnis der Erbschaftsgegenstände, soweit nötig mit Schätzung, sowie der Verpflichtungen des Erblassers.
 
-<sup>2</sup> Im Übrigen richtet sich die Inventaraufnahme nach § 17 EG KESR[^art_126-1].
+<sup>2</sup> Im Übrigen richtet sich die Inventaraufnahme nach § 17 EG KESR[^n3].
 
-[^art_126-1]: LS 232.3.
+##### § 127.[^n73] <a id="art-127"></a>
 
-##### § 127.<sup>73</sup> <a id="art-127"></a>
+Die KESB oder der Beistand der betroffenen Person beantragt dem Einzelgericht andere zur Sicherung des Erbganges nötige Massnahmen gemäss Art. 551 ZGB[^n20].
 
-Die KESB oder der Beistand der betroffenen Person beantragt dem Einzelgericht andere zur Sicherung des Erbganges nötige Massnahmen gemäss Art. 551 ZGB<sup>20</sup>.
-
-##### § 128.<sup>73</sup> <a id="art-128"></a>
+##### § 128.[^n73] <a id="art-128"></a>
 
 <sup>1</sup> Das Einzelgericht ordnet die Siegelung des Nachlasses an, wenn die Inventaraufnahme zur Sicherung des Nachlasses nicht ausreicht. Es prüft eine Siegelung insbesondere wenn
 
@@ -417,21 +395,17 @@ c. Ungewissheit über die Erbberechtigten herrscht und ein gerichtlicher Aufruf 
 
 Der Rechnungsruf ist im Amtsblatt zu veröffentlichen und am Wohnsitz und in der Heimatgemeinde des Erblassers öffentlich bekannt zu machen; der Notar kann, wenn erforderlich, die Veröffentlichung auch in andern Blättern anordnen.
 
-##### § 131.<sup>65</sup> <a id="art-131"></a>
+##### § 131.[^n65] <a id="art-131"></a>
 
-<sup>1</sup> Der Notar übergibt das Inventar mit einem Schlussbericht dem Einzelgericht gemäss § 137 lit. b und e GOG[^art_131-1].
+<sup>1</sup> Der Notar übergibt das Inventar mit einem Schlussbericht dem Einzelgericht gemäss § 137 lit. b und e GOG[^n2].
 
-<sup>2</sup> Das Einzelgericht trifft die weiteren vom Gesetz vorgesehenen Verfügungen (Art. 587 ZGB<sup>20</sup>).
+<sup>2</sup> Das Einzelgericht trifft die weiteren vom Gesetz vorgesehenen Verfügungen (Art. 587 ZGB[^n20].
 
-[^art_131-1]: LS 211.1.
+##### § 132.[^n65] <a id="art-132"></a>
 
-##### § 132.<sup>65</sup> <a id="art-132"></a>
+Fällt eine Erbschaft an das Gemeinwesen, so beauftragt das Einzelgericht gemäss § 137 lit. e GOG[^n2] den Notar mit der Vornahme eines Rechnungsrufes und trifft die weiter erforderlichen Anordnungen (Art. 592 ZGB[^n20].
 
-Fällt eine Erbschaft an das Gemeinwesen, so beauftragt das Einzelgericht gemäss § 137 lit. e GOG[^art_132-1] den Notar mit der Vornahme eines Rechnungsrufes und trifft die weiter erforderlichen Anordnungen (Art. 592 ZGB<sup>20</sup>).
-
-[^art_132-1]: LS 211.1.
-
-#### D. Teilung der Erbschaft<sup>30</sup>
+#### D. Teilung der Erbschaft[^n30]
 
 ##### § 133. <a id="art-133"></a>
 
@@ -447,11 +421,9 @@ Fällt eine Erbschaft an das Gemeinwesen, so beauftragt das Einzelgericht gemäs
 
 Sind ausnahmsweise Gründe für weitere Teilung landwirtschaftlichen Bodens vorhanden, so kann der Richter sie ungeachtet der Einsprachen einzelner Erben anordnen.
 
-##### § 134 a.<sup>65</sup> <a id="art-134a"></a>
+##### § 134 a.[^n65] <a id="art-134a"></a>
 
-Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB<sup>20</sup> erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG[^art_134a-1].
-
-[^art_134a-1]: LS 211.1.
+Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB[^n20] erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG[^n2].
 
 ### Vierter Abschnitt: Sachenrecht
 
@@ -459,7 +431,7 @@ Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes
 
 ##### § 135. <a id="art-135"></a>
 
-Bestandteil einer unbeweglichen Sache ist alles, was zu ihrem Bestand gehört und ohne ihre Zerstörung, Beschädigung oder Veränderung nicht abgetrennt werden kann (Art. 642 ZGB<sup>20</sup>). Nach Ortsgebrauch sind namentlich Bestandteile:
+Bestandteil einer unbeweglichen Sache ist alles, was zu ihrem Bestand gehört und ohne ihre Zerstörung, Beschädigung oder Veränderung nicht abgetrennt werden kann (Art. 642 ZGB[^n20]. Nach Ortsgebrauch sind namentlich Bestandteile:
 
 die im Boden stehenden Mauern und Einfriedigungen,
 
@@ -473,7 +445,7 @@ die mit dem Gebäude baulich verbundenen Einrichtungen, wie Triebwerke (Wasserr�
 
 ##### § 136. <a id="art-136"></a>
 
-Zugehör von Liegenschaften sind unter den Voraussetzungen des Art. 644 ZGB<sup>20</sup> nach Ortsgebrauch:
+Zugehör von Liegenschaften sind unter den Voraussetzungen des Art. 644 ZGB[^n20] nach Ortsgebrauch:
 
 die zu einem Gebäude oder eine Einfriedigung gehörenden Schlüssel,
 
@@ -495,11 +467,11 @@ bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden Liegenschaft (F
 
 #### B. Öffentliche Sachen
 
-##### § 137.<sup>64</sup> <a id="art-137"></a>
+##### § 137.[^n64] <a id="art-137"></a>
 
 §§ 137<sup>bis</sup>–144.
 
-§§ 145–147.<sup>64</sup>
+§§ 145–147.[^n64]
 
 ##### § 148. <a id="art-148"></a>
 
@@ -521,9 +493,7 @@ bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden Liegenschaft (F
 
 <sup>1</sup> Der Grundeigentümer hat Anspruch auf Ersatz allen Schadens.
 
-<sup>2</sup> Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechts[^art_150-1].
-
-[^art_150-1]: LS 781.
+<sup>2</sup> Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechts[^n13].
 
 #### C. Inhalt und Beschränkungen des Grundeigentums
 
@@ -533,7 +503,7 @@ bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden Liegenschaft (F
 
 ##### § 168. <a id="art-168"></a>
 
-Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreitet (Art. 679 und 684 ZGB<sup>20</sup>), geschädigt oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
+Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreitet (Art. 679 und 684 ZGB[^n20], geschädigt oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
 
 #### II. Pflanzen von Bäumen
 
@@ -559,9 +529,9 @@ Besteht das angrenzende Land aus Waldboden, so dürfen Sträucher und Bäume jed
 
 <sup>2</sup> Der Grenze des Kulturlandes entlang darf die Nachzucht von Wald nicht näher als auf 2 m Abstand von der Grenze erfolgen, Flurwegen entlang nicht näher als auf 1 m.
 
-<sup>3</sup> Wird Kulturland in Wald umgewandelt, so ist von benachbartem Kulturland ein Abstand von 8 m, von einer Bauzone ein Abstand von 15 m zu beachten.<sup>48</sup>
+<sup>3</sup> Wird Kulturland in Wald umgewandelt, so ist von benachbartem Kulturland ein Abstand von 8 m, von einer Bauzone ein Abstand von 15 m zu beachten.[^n48]
 
-##### § 173.<sup>48</sup> <a id="art-173"></a>
+##### § 173.[^n48] <a id="art-173"></a>
 
 Die Klage auf Beseitigung von Bäumen und Sträuchern, welche näher an der Grenze stehen, als nach den vorstehenden Bestimmungen gestattet ist, steht nur dem Eigentümer des benachbarten Landes zu; sie verjährt
 
@@ -605,19 +575,13 @@ Für das Zuschneiden der Grünhecken und die Reparatur von Grenzmauern darf der 
 
 ##### § 180. <a id="art-180"></a>
 
-Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^art_180-1], das Strassengesetz[^art_180-2], das Wassergesetz[^art_180-3], das Forstgesetz[^art_180-4] und die Bestimmungen zur Förderung der Landwirtschaft[^art_180-5].
+Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^n10], das Strassengesetz[^n11], das Wassergesetz[^n12], das Forstgesetz[^n18] und die Bestimmungen zur Förderung der Landwirtschaft[^n17].
 
-[^art_180-1]: LS 700.1.
-[^art_180-2]: LS 722.1.
-[^art_180-3]: LS 724.11.
-[^art_180-4]: LS 921.1.
-[^art_180-5]: LS 910.1.
-
-##### § 181.<sup>37</sup> <a id="art-181"></a>
+##### § 181.[^n37] <a id="art-181"></a>
 
 ##### § 182. <a id="art-182"></a>
 
-##### § 183.<sup>71</sup> <a id="art-183"></a>
+##### § 183.[^n71] <a id="art-183"></a>
 
 #### VII. Enteignungsähnliche Beschränkungen
 
@@ -633,11 +597,9 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>1</sup> Der Betroffene hat seine Ansprüche innert zehn Jahren seit dem Inkrafttreten der Eigentumsbeschränkung dem Gemeinwesen schriftlich anzumelden.
 
-<sup>2</sup> Werden die Ansprüche ganz oder teilweise bestritten, so hat das Gemeinwesen das in den §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^art_183-1] vorgesehene Verfahren einzuleiten.
+<sup>2</sup> Werden die Ansprüche ganz oder teilweise bestritten, so hat das Gemeinwesen das in den §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^n14] vorgesehene Verfahren einzuleiten.
 
 <sup>3</sup> Das Gemeinwesen ist jederzeit berechtigt, das Nichtbestehen einer Entschädigungspflicht oder die Höhe der Entschädigung von sich aus feststellen zu lassen.
-
-[^art_183-1]: LS 833.1.
 
 ##### § 183<sup>quater</sup>. <a id="art-183quater"></a>
 
@@ -647,9 +609,7 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>3</sup> Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 
-<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^art_183-2] Anwendung.
-
-[^art_183-2]: LS 833.1.
+<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^n14] Anwendung.
 
 #### D. Inhalt der einzelnen Dienstbarkeiten
 
@@ -685,7 +645,7 @@ Erstreckt sich das Weiderecht über mehrere verbundene Grundstücke, die verschi
 
 <sup>1</sup> Ebenso sind Holzungsrechte von seiten des belasteten Waldeigentümers ablösbar.
 
-<sup>2</sup> Die forstgesetzlichen Bestimmungen<sup>27</sup> bleiben vorbehalten.
+<sup>2</sup> Die forstgesetzlichen Bestimmungen[^n27] bleiben vorbehalten.
 
 ##### § 192. <a id="art-192"></a>
 
@@ -701,28 +661,21 @@ Bei solchen Auseinandersetzungen ist der Wert des Eigentums, abgesehen von den d
 
 Von Gesetzes wegen bestehen folgende Pfandrechte:
 
-a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^art_194-1],
+a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^n16],
 
 b. für Forderungen der Gemeinde aus den im Interesse der Feuer
 
 |  | polizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes, |
 |---|---|
-| c.<sup>42</sup> | zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^art_194-2], |
+| c.[^n42] | zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^n12], |
 | d. |  |
-| e.<sup>47</sup> | zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz[^art_194-3], |
-| f.<sup>42</sup> | zugunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz[^art_194-4] und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz[^art_194-5], |
+| e.[^n47] | zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz[^n9], |
+| f.[^n42] | zugunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz[^n10] und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz[^n12], |
 | g. | zugunsten der öffentlichrechtlichen Genossenschaften und der |
 
-vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes[^art_194-6] durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten.
+vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes[^n17] durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten.
 
-[^art_194-1]: LS 862.1.
-[^art_194-2]: LS 724.11.
-[^art_194-3]: LS 631.1.
-[^art_194-4]: LS 700.1.
-[^art_194-5]: LS 724.11.
-[^art_194-6]: LS 910.1.
-
-##### § 195.<sup>47</sup> <a id="art-195"></a>
+##### § 195.[^n47] <a id="art-195"></a>
 
 Die gesetzlichen Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung. Die in § 194 lit. c und f genannten erlöschen jedoch, wenn sie nicht innerhalb von sechs Monaten nach der Fälligkeit der Forderung eingetragen werden, diejenigen nach § 194 lit. e, wenn sie nicht eingetragen werden innerhalb von drei Jahren nach der Handänderung oder bei einer solchen, die keine Eintragung im Grundbuch voraussetzt, seit der Wahrnehmung durch die für die Einschätzung zuständige Steuerbehörde. Die Pfandrechte gemäss § 194 lit. g erlöschen, wenn sie nicht innerhalb von zwei Jahren nach der Fälligkeit des Anspruchs eingetragen werden.
 
@@ -740,11 +693,11 @@ c. die Gemeinden für die Kosten des Vollzugs und der Ausführung von Quartierpl
 
 d. Staat, Gemeinden und andere Träger öffentlicher Werke für Gebühren aus der Inanspruchnahme öffentlichen Grundes.
 
-e.<sup>41</sup> der Staat für Staatsbeiträge an Investitionen, soweit nicht von Gesetzes wegen Pfandrechte gemäss § 194 lit. c und f bestehen und die Staatsbeiträge nicht Gemeinden oder Gemeindeverbindungen ausgerichtet werden.
+e.[^n41] der Staat für Staatsbeiträge an Investitionen, soweit nicht von Gesetzes wegen Pfandrechte gemäss § 194 lit. c und f bestehen und die Staatsbeiträge nicht Gemeinden oder Gemeindeverbindungen ausgerichtet werden.
 
 ##### § 198. <a id="art-198"></a>
 
-Auf Grundstücke, die zur Erfüllung der gemäss der Gesetzgebung unerlässlichen öffentlichen Aufgaben der Gemeinde bestimmt sind, darf ohne Zustimmung des Regierungsrates ein Grundpfand nicht errichtet werden.<sup>29</sup>
+Auf Grundstücke, die zur Erfüllung der gemäss der Gesetzgebung unerlässlichen öffentlichen Aufgaben der Gemeinde bestimmt sind, darf ohne Zustimmung des Regierungsrates ein Grundpfand nicht errichtet werden.[^n29]
 
 ##### § 199. <a id="art-199"></a>
 
@@ -752,19 +705,19 @@ Will der Eigentümer eines durch Brand zerstörten oder beschädigten Gebäudes 
 
 ##### § 200. <a id="art-200"></a>
 
-Als übliche Zinstage gelten der erste Mai und der erste November (Art. 844 Abs. 1 ZGB<sup>20</sup>).
+Als übliche Zinstage gelten der erste Mai und der erste November (Art. 844 Abs. 1 ZGB[^n20].
 
 ##### § 201. <a id="art-201"></a>
 
-Die Kündbarkeit der Schuldbriefe kann nicht weiter beschränkt werden als so, dass der Schuldner nicht vor Ablauf von sechs Jahren, der Gläubiger nicht vor Ablauf von 24 Jahren auf die gesetzlich zulässige Zeit künden darf (Art. 844 Abs. 2 ZGB<sup>20</sup>).
+Die Kündbarkeit der Schuldbriefe kann nicht weiter beschränkt werden als so, dass der Schuldner nicht vor Ablauf von sechs Jahren, der Gläubiger nicht vor Ablauf von 24 Jahren auf die gesetzlich zulässige Zeit künden darf (Art. 844 Abs. 2 ZGB[^n20].
 
-#### F. Vorschriften über das Pfandleihgewerbe und die Kreditgeber und -vermittler<sup>63</sup>
+#### F. Vorschriften über das Pfandleihgewerbe und die Kreditgeber und -vermittler[^n63]
 
 ##### § 202. <a id="art-202"></a>
 
 <sup>1</sup> Zur Betreibung des Pfandleihgewerbes bedarf es einer Bewilligung des Regierungsrates. Sie darf nur vertrauenswürdigen Personen erteilt werden.
 
-<sup>2</sup> Der Regierungsrat ist ermächtigt, solche Bewilligungen inskünftig nur noch an öffentliche Anstalten des Kantons oder der Gemeinden sowie an gemeinnützige Unternehmungen zu erteilen (Art. 907 ZGB<sup>20</sup>).
+<sup>2</sup> Der Regierungsrat ist ermächtigt, solche Bewilligungen inskünftig nur noch an öffentliche Anstalten des Kantons oder der Gemeinden sowie an gemeinnützige Unternehmungen zu erteilen (Art. 907 ZGB[^n20].
 
 ##### § 203. <a id="art-203"></a>
 
@@ -806,25 +759,23 @@ Gold- und Silbersachen dürfen nicht unter dem Metallwert, der durch Schätzung 
 
 Ist der Anspruch des Verpfänders auf den Überschuss des Pfanderlöses durch Verjährung erloschen, so fällt der hinterlegte Betrag in das Armengut der Gemeinde.
 
-##### § 211.<sup>64</sup> <a id="art-211"></a>
+##### § 211.[^n64] <a id="art-211"></a>
 
-##### § 212.<sup>56</sup><sup>,</sup><sup>63</sup> <a id="art-212"></a>
+##### § 212.[^n56][^n63] <a id="art-212"></a>
 
 <sup>1</sup> Pfandleiher sind zu ordnungsgemässer Führung von Geschäftsbüchern nach den Grundsätzen einer kaufmännischen Buchführung und zur Aufbewahrung der Geschäftspapiere verpflichtet.
 
-<sup>2</sup> Die Verordnung[^art_212-1] regelt die Einzelheiten über die Geschäftsführung und deren Kontrolle.
+<sup>2</sup> Die Verordnung[^n19] regelt die Einzelheiten über die Geschäftsführung und deren Kontrolle.
 
-[^art_212-1]: LS 954.2.
-
-##### § 213.<sup>56</sup><sup>,</sup><sup>63</sup> <a id="art-213"></a>
+##### § 213.[^n56][^n63] <a id="art-213"></a>
 
 Sind die für die Erteilung der Bewilligung als Pfandleiher notwendigen Voraussetzungen nicht mehr vorhanden oder wird den §§ 204 bis 211 dieses Gesetzes oder den gestützt darauf erlassenen Verordnungen wiederholt oder in grober Weise zuwidergehandelt, kann die Bewilligung entzogen werden.
 
-##### § 214.<sup>56</sup> <a id="art-214"></a>
+##### § 214.[^n56] <a id="art-214"></a>
 
-Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates, soweit das Bundesgesetz über den Konsumkredit<sup>24</sup> sie der Bewilligungspflicht unterstellt.
+Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates, soweit das Bundesgesetz über den Konsumkredit[^n24] sie der Bewilligungspflicht unterstellt.
 
-##### § 215.<sup>55</sup> <a id="art-215"></a>
+##### § 215.[^n55] <a id="art-215"></a>
 
 <sup>1</sup> Bei Kreditgeschäften, die nicht dem Bundesgesetz über den Konsumkredit unterstehen, dürfen die jährlichen Kreditkosten höchstens 18 Prozent betragen. Als Kreditkosten gelten die Beträge, die der Kreditnehmer zusätzlich zum beanspruchten Kredit schuldet. Bei Teilzahlungskrediten und Krediten mit periodisch sinkender Beanspruchungsgrenze sind die Kreditkosten in analoger Anwendung von Anhang 1 des Bundesgesetzes über den Konsumkredit in Jahresprozenten zu berechnen.
 
@@ -832,11 +783,11 @@ Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zus
 
 ##### § 216. <a id="art-216"></a>
 
-<sup>1</sup> Wer als Bewilligungspflichtiger das Gewerbe des Pfandleihers, Kreditgebers oder Kreditvermittlers ohne Bewilligung ausübt, oder wer als Pfandleiher die Vorschriften über die Geschäftsführung verletzt, wird mit Busse von 200 bis 100 000 Franken bestraft. Die Strafverfolgung ist Sache der Statthalterämter.<sup>58</sup><sup>,</sup><sup>63</sup>
+<sup>1</sup> Wer als Bewilligungspflichtiger das Gewerbe des Pfandleihers, Kreditgebers oder Kreditvermittlers ohne Bewilligung ausübt, oder wer als Pfandleiher die Vorschriften über die Geschäftsführung verletzt, wird mit Busse von 200 bis 100 000 Franken bestraft. Die Strafverfolgung ist Sache der Statthalterämter.[^n58][^n63]
 
 <sup>2</sup> Gesellschaften haften solidarisch für Bussen und Kosten, die den an ihrer Geschäftsführung beteiligten Personen auferlegt werden.
 
-#### G. Grundbuchwesen<sup>56</sup>
+#### G. Grundbuchwesen[^n56]
 
 ##### § 217. <a id="art-217"></a>
 
@@ -844,29 +795,23 @@ Die Anlage des Grundbuches erfolgt nach politischen Gemeinden. Das Obergericht k
 
 ##### § 218. <a id="art-218"></a>
 
-Die neben den Vorschriften des Bundes für die Grundbuchführung, insbesondere mit Rücksicht auf die bisherigen Einrichtungen und nach Massgabe des Bedürfnisses weiter erforderlichen Vorschriften werden durch eine Verordnung des Obergerichtes[^art_218-1] festgestellt.
-
-[^art_218-1]: LS 252.1.
+Die neben den Vorschriften des Bundes für die Grundbuchführung, insbesondere mit Rücksicht auf die bisherigen Einrichtungen und nach Massgabe des Bedürfnisses weiter erforderlichen Vorschriften werden durch eine Verordnung des Obergerichtes[^n7] festgestellt.
 
 ##### § 219. <a id="art-219"></a>
 
-Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Belege für die Grundbucheintragung ein Urkundenprotokoll treten soll, dessen Einschreibungen die öffentliche Beurkundung herstellen (Art. 948 ZGB<sup>20</sup>).
+Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Belege für die Grundbucheintragung ein Urkundenprotokoll treten soll, dessen Einschreibungen die öffentliche Beurkundung herstellen (Art. 948 ZGB[^n20].
 
-##### § 220.<sup>49</sup> <a id="art-220"></a>
+##### § 220.[^n49] <a id="art-220"></a>
 
-<sup>1</sup> Schuldbrief und Gült werden durch den Grundbuchverwalter unterzeichnet (Art. 857 ZGB<sup>20</sup>).
+<sup>1</sup> Schuldbrief und Gült werden durch den Grundbuchverwalter unterzeichnet (Art. 857 ZGB[^n20].
 
-<sup>2</sup> Das Obergericht erlässt die näheren Vorschriften über die Art der Ausstellung, Prüfung und Unterzeichnung der Pfandtitel[^art_220-1]. Es kann für die Kontrolle weitere Bestimmungen aufstellen.
+<sup>2</sup> Das Obergericht erlässt die näheren Vorschriften über die Art der Ausstellung, Prüfung und Unterzeichnung der Pfandtitel[^n6]. Es kann für die Kontrolle weitere Bestimmungen aufstellen.
 
-[^art_220-1]: LS 252.
+##### § 221.[^n40] <a id="art-221"></a>
 
-##### § 221.<sup>40</sup> <a id="art-221"></a>
+Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach dem Notariatsgesetz[^n4].
 
-Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach dem Notariatsgesetz[^art_221-1].
-
-[^art_221-1]: LS 242.
-
-##### § 222.<sup>71</sup> <a id="art-222"></a>
+##### § 222.[^n71] <a id="art-222"></a>
 
 ### Fünfter Abschnitt: Obligationenrecht
 
@@ -878,23 +823,27 @@ Freiwillige öffentliche Versteigerungen bedürfen der Mitwirkung des Gemeindeam
 
 §§ 224–229.
 
-#### B. Miete und Pacht<sup>67</sup>
+#### B. Miete und Pacht[^n67]
 
-##### § 229 a.<sup>67</sup> <a id="art-229a"></a>
+##### § 229 a.[^n67] <a id="art-229a"></a>
 
-<sup>1</sup> Der Mäkler (Art. 412ff. OR<sup>23</sup>) von Wohnräumen im Kanton, die den Bestimmungen des Obligationenrechts über den Schutz vor missbräuchlichen Mietzinsen unterstehen, darf vom Mietinteressenten einen Mäklerlohn von höchstens 75% des monatlichen Nettomietzinses verlangen. Der Mäklerlohn umfasst sämtliche Aufwendungen und darf nur verlangt werden, wenn der Mietvertrag infolge der Bemühungen des Mäklers zustande gekommen ist.
+<sup>1</sup> Der Mäkler (Art. 412ff. OR[^n23] von Wohnräumen im Kanton, die den Bestimmungen des Obligationenrechts über den Schutz vor missbräuchlichen Mietzinsen unterstehen, darf vom Mietinteressenten einen Mäklerlohn von höchstens 75% des monatlichen Nettomietzinses verlangen. Der Mäklerlohn umfasst sämtliche Aufwendungen und darf nur verlangt werden, wenn der Mietvertrag infolge der Bemühungen des Mäklers zustande gekommen ist.
 
 <sup>2</sup> Eine Sicherheitsleistung darf 50% des mutmasslichen Mäklerlohnes nicht übersteigen und ist bei Zustandekommen eines Mietvertrages an den Mäklerlohn anzurechnen. Kommt innert sechs Monaten nach Abschluss des Mäklervertrages kein Mietvertrag zustande, ist die Sicherheitsleistung dem Mietinteressenten zurückzuerstatten.
 
-##### § 229 b.<sup>54</sup> <a id="art-229b"></a>
+##### § 229 b.[^n54][^n75] <a id="art-229b"></a>
 
-#### C. Ehe- und Partnerschaftsvermittlung<sup>66</sup>
+<sup>1</sup> Beträgt der Leerwohnungsbestand im Kanton höchstens 1,5%, sind Vermieterinnen und Vermieter von Wohnräumen verpflichtet, beim Abschluss eines Mietvertrages das in Art. 270 Abs. 2 OR[^n23] vorgesehene Formular zu verwenden.
 
-##### § 229 c.<sup>51</sup> <a id="art-229c"></a>
+<sup>2</sup> Das kantonale statistische Amt ermittelt jeweils per 1. Juni den Leerwohnungsbestand im Kanton. Liegt der Leerwohnungsbestand gegenüber dem Vorjahr neu unter dem Wert von 1,5%, ordnet der Regierungsrat die Pflicht zur Verwendung des Formulars an. Liegt er neu über dem Wert von 1,5%, hebt der Regierungsrat diese Pflicht wieder auf. Eine entsprechende Änderung der Formularpflicht gilt ab 1. November des betreffenden Jahres.
 
-Die vom Regierungsrat bezeichnete Direktion erteilt die Bewilligung zur Ehe- und Partnerschaftsvermittlung und übt die Aufsicht aus (Art. 406 c Abs. 1 OR<sup>23</sup>).
+#### C. Ehe- und Partnerschaftsvermittlung[^n66]
 
-#### D. Vorlegung von beweglichen Sachen oder Urkunden<sup>67</sup>
+##### § 229 c.[^n51] <a id="art-229c"></a>
+
+Die vom Regierungsrat bezeichnete Direktion erteilt die Bewilligung zur Ehe- und Partnerschaftsvermittlung und übt die Aufsicht aus (Art. 406 c Abs. 1 OR[^n23].
+
+#### D. Vorlegung von beweglichen Sachen oder Urkunden[^n67]
 
 ##### § 230. <a id="art-230"></a>
 
@@ -930,9 +879,11 @@ Der Editionspflichtige haftet für allen Schaden, wenn er die Vorlegung ohne zur
 
 ##### § 235. <a id="art-235"></a>
 
-Vorbehalten bleiben die besonderen Bestimmungen über die Öffentlichkeit der im Schweizerischen Zivilgesetzbuch<sup>20</sup> vorgesehenen Register und über die Vorlegung der Geschäftsbücher von Kaufleuten. §§ 235<sup>bis</sup>–235<sup>quater</sup>.
+Vorbehalten bleiben die besonderen Bestimmungen über die Öffentlichkeit der im Schweizerischen Zivilgesetzbuch[^n20] vorgesehenen Register und über die Vorlegung der Geschäftsbücher von Kaufleuten.
 
-##### § 235 a.<sup>46</sup> <a id="art-235a"></a>
+§§ 235<sup>bis</sup>–235<sup>quater</sup>.
+
+##### § 235 a.[^n46] <a id="art-235a"></a>
 
 ### Sechster Abschnitt: Beurkundung und Beglaubigung
 
@@ -984,19 +935,17 @@ Die schriftliche Form genügt für den Vertrag, der zwischen dem Enteigner und d
 
 ##### § 245. <a id="art-245"></a>
 
-Das Obergericht erlässt durch Verordnung[^art_245-1] nähere Bestimmungen über das Beurkundungsverfahren, insbesondere bei Parteien, die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
-
-[^art_245-1]: LS 242.2.
+Das Obergericht erlässt durch Verordnung[^n5] nähere Bestimmungen über das Beurkundungsverfahren, insbesondere bei Parteien, die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
 #### B. Beglaubigungen
 
 ##### § 246. <a id="art-246"></a>
 
-<sup>1</sup> Jeder Gemeindeammann<sup>34</sup> und jeder Notar des Kantons ist zur Vornahme von Beglaubigungen ermächtigt.
+<sup>1</sup> Jeder Gemeindeammann[^n34] und jeder Notar des Kantons ist zur Vornahme von Beglaubigungen ermächtigt.
 
 <sup>2</sup> Die Beglaubigungsbefugnis, welche durch besondere Gesetze andern Stellen übertragen ist, bleibt vorbehalten.
 
-<sup>3</sup> Auf Verlangen beglaubigt die vom Regierungsrat bezeichnete Stelle die Unterschriften der in Abs. 1 und 2 aufgeführten Personen und bezeugt deren Befugnis, Beglaubigungen vorzunehmen.<sup>49</sup>
+<sup>3</sup> Auf Verlangen beglaubigt die vom Regierungsrat bezeichnete Stelle die Unterschriften der in Abs. 1 und 2 aufgeführten Personen und bezeugt deren Befugnis, Beglaubigungen vorzunehmen.[^n49]
 
 ##### § 247. <a id="art-247"></a>
 
@@ -1032,9 +981,9 @@ Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Beamten auf 
 
 ### I. Eheliches Güterrecht
 
-#### § 251.<sup>39</sup> <a id="art-251"></a>
+#### § 251.[^n39] <a id="art-251"></a>
 
-Erklärungen über die Beibehaltung des bisherigen ordentlichen Güterstandes sowie über die Unterstellung unter den neuen ordentlichen Güterstand können beim Handelsregisteramt abgegeben werden (Art. 9e und 10b Schlusstitel ZGB<sup>20</sup>).
+Erklärungen über die Beibehaltung des bisherigen ordentlichen Güterstandes sowie über die Unterstellung unter den neuen ordentlichen Güterstand können beim Handelsregisteramt abgegeben werden (Art. 9e und 10b Schlusstitel ZGB[^n20].
 
 ### II. Persönliches Eherecht
 
@@ -1084,11 +1033,11 @@ Ist der Erlös aus dem Grundstück eines Geschreiten ganz oder teilweise zur Bef
 
 #### § 266. <a id="art-266"></a>
 
-<sup>1</sup> Das Grundbuch wird aufgrund einer amtlichen Vermessung eingeführt. Ausnahmsweise kann das Obergericht da, wo ein Vermessungswerk noch nicht besteht, die Anlegung des Grundbuches gestützt auf Liegenschaftsverzeichnisse bewilligen (Art. 40 Schlusstitel ZGB<sup>20</sup>).
+<sup>1</sup> Das Grundbuch wird aufgrund einer amtlichen Vermessung eingeführt. Ausnahmsweise kann das Obergericht da, wo ein Vermessungswerk noch nicht besteht, die Anlegung des Grundbuches gestützt auf Liegenschaftsverzeichnisse bewilligen (Art. 40 Schlusstitel ZGB[^n20].
 
-<sup>2</sup> Der Zeitpunkt der Einführung für die einzelnen Gemeinden oder Gemeindeteile (§ 217) wird durch das Obergericht bestimmt<sup>32</sup>; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB<sup>20</sup>) und trifft die erforderlichen Anordnungen.
+<sup>2</sup> Der Zeitpunkt der Einführung für die einzelnen Gemeinden oder Gemeindeteile (§ 217) wird durch das Obergericht bestimmt[^n32]; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB[^n20] und trifft die erforderlichen Anordnungen.
 
-<sup>3</sup> . . .<sup>71</sup>
+<sup>3</sup> . . .[^n71]
 
 #### § 267. <a id="art-267"></a>
 
@@ -1100,7 +1049,7 @@ Aufprotokollierte Schuldbriefe sind bei der Anlegung des Grundbuches als Grundpf
 
 #### § 269. <a id="art-269"></a>
 
-<sup>1</sup> Pfandrechte, welche auf mehreren, verschiedenen Eigentümern gehörenden Grundstücken haften, sind bei der Anlegung des Grundbuches entweder abzulösen, oder es ist die Pfandhaft nach Massgabe der Vorschriften der Art. 798 Abs. 2 und 3 und 833 Abs. 2 ZGB<sup>20</sup> auf die mehreren Grundstücke zu verteilen.
+<sup>1</sup> Pfandrechte, welche auf mehreren, verschiedenen Eigentümern gehörenden Grundstücken haften, sind bei der Anlegung des Grundbuches entweder abzulösen, oder es ist die Pfandhaft nach Massgabe der Vorschriften der Art. 798 Abs. 2 und 3 und 833 Abs. 2 ZGB[^n20] auf die mehreren Grundstücke zu verteilen.
 
 <sup>2</sup> Ebenso ist zu verfahren mit Bezug auf Pfandrechte an mehreren Grundstücken, welche im Eigentum nicht solidarisch verpflichteter Schuldner stehen.
 
@@ -1108,41 +1057,39 @@ Aufprotokollierte Schuldbriefe sind bei der Anlegung des Grundbuches als Grundpf
 
 #### § 270. <a id="art-270"></a>
 
-Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird dies nach Anweisung des Obergerichtes öffentlich bekannt gemacht. Damit ist die Anzeige zu verbinden, dass alle nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel ZGB<sup>20</sup>).
+Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird dies nach Anweisung des Obergerichtes öffentlich bekannt gemacht. Damit ist die Anzeige zu verbinden, dass alle nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel ZGB[^n20].
 
-#### § 271.<sup>65</sup> <a id="art-271"></a>
+#### § 271.[^n65] <a id="art-271"></a>
 
 <sup>1</sup> Streitigkeiten, die sich bei der Anlegung des Grundbuches über die Eintragung dinglicher Rechte ergeben, werden vom Grundbuchverwalter, wenn ein von ihm anzustellender Sühnversuch erfolglos bleibt, ungeachtet des Streitwerts an das Einzelgericht gewiesen.
 
 <sup>2</sup> Das Gericht teilt den rechtskräftigen Entscheid dem Grundbuchverwalter mit.
 
-#### § 272.<sup>71</sup> <a id="art-272"></a>
+#### § 272.[^n71] <a id="art-272"></a>
 
 #### § 273. <a id="art-273"></a>
 
-Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden, soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des Obergerichts[^art_273-1] festgestellt.
-
-[^art_273-1]: LS 252.
+Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden, soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des Obergerichts[^n6] festgestellt.
 
 #### § 274. <a id="art-274"></a>
 
-<sup>1</sup> Bis zu dem Zeitpunkt, in welchem das Grundbuch angelegt ist (§ 270), kommt in Bezug auf Entstehung, Übertragung, Umänderung und Untergang der dinglichen Rechte der Eintragung in das bisherige Grundprotokoll die Grundbuchwirkung des neuen Rechtes zu, mit Ausnahme der Grundbuchwirkung zugunsten des gutgläubigen Dritten (Art. 48 Schlusstitel ZGB<sup>20</sup>).
+<sup>1</sup> Bis zu dem Zeitpunkt, in welchem das Grundbuch angelegt ist (§ 270), kommt in Bezug auf Entstehung, Übertragung, Umänderung und Untergang der dinglichen Rechte der Eintragung in das bisherige Grundprotokoll die Grundbuchwirkung des neuen Rechtes zu, mit Ausnahme der Grundbuchwirkung zugunsten des gutgläubigen Dritten (Art. 48 Schlusstitel ZGB[^n20].
 
 <sup>2</sup> Die Eintragung in das Grundprotokoll entspricht der Eintragung in das Hauptbuch des eidgenössischen Grundbuches; das bisherige Journal gilt als Tagebuch des neuen Rechts.
 
-<sup>3</sup> Das Obergericht kann weitere Einrichtungen bezeichnen oder schaffen, denen an Stelle oder neben dem bisherigen Grundprotokoll die in Art. 48 Abs. 2 Schlusstitel ZGB<sup>20</sup> vorgesehene Wirkung zukommen soll<sup>35</sup>.
+<sup>3</sup> Das Obergericht kann weitere Einrichtungen bezeichnen oder schaffen, denen an Stelle oder neben dem bisherigen Grundprotokoll die in Art. 48 Abs. 2 Schlusstitel ZGB[^n20] vorgesehene Wirkung zukommen soll[^n35].
 
 ### VII. Schlussbestimmungen
 
 #### § 275. <a id="art-275"></a>
 
-Für diejenigen zivilrechtlichen Verhältnisse, deren Ordnung dem kantonalen Recht überlassen ist, gilt das Schweizerische Zivilgesetzbuch<sup>20</sup> als ergänzendes Recht.
+Für diejenigen zivilrechtlichen Verhältnisse, deren Ordnung dem kantonalen Recht überlassen ist, gilt das Schweizerische Zivilgesetzbuch[^n20] als ergänzendes Recht.
 
 #### § 276. <a id="art-276"></a>
 
-<sup>1</sup> Das bisherige kantonale Privatrecht ist aufgehoben, es sei denn, dass sich aus dem Zivilgesetzbuch<sup>20</sup> oder dem Einführungsgesetz der Fortbestand desselben ergibt.
+<sup>1</sup> Das bisherige kantonale Privatrecht ist aufgehoben, es sei denn, dass sich aus dem Zivilgesetzbuch[^n20] oder dem Einführungsgesetz der Fortbestand desselben ergibt.
 
-<sup>2</sup> Das kantonale öffentliche Recht bleibt bestehen, soweit sich nicht aus dem Zivilgesetzbuch<sup>20</sup> oder dem Einführungsgesetz Abänderungen ergeben.
+<sup>2</sup> Das kantonale öffentliche Recht bleibt bestehen, soweit sich nicht aus dem Zivilgesetzbuch[^n20] oder dem Einführungsgesetz Abänderungen ergeben.
 
 <sup>3</sup> Insbesondere sind aufgehoben:
 
@@ -1162,7 +1109,7 @@ f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. Apr
 
 #### § 278. <a id="art-278"></a>
 
-Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch<sup>20</sup> (1. Januar 1912) in Kraft, soweit sich nicht aus seinem Inhalt die frühere Anwendung ergibt.
+Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch[^n20] (1. Januar 1912) in Kraft, soweit sich nicht aus seinem Inhalt die frühere Anwendung ergibt.
 
 ### Übergangsbestimmung zur Änderung vom 25. Juni 2012
 
@@ -1170,118 +1117,149 @@ Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch<sup>20<
 
 Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die der Sicherstellung des Vermögens einer Ehefrau gestützt auf Art. 205 Abs. 2 ZGB in der Fassung vom 10. Dezember 1907 dienen, fordert die KESB die Ehefrau unter Fristansetzung auf, eine Stelle zu bezeichnen, bei der die Wertpapiere hinterlegt werden können. Unterlässt die Ehefrau die Bezeichnung einer Hinterlegungsstelle, übergibt die KESB die Wertpapiere einer Filiale der Zürcher Kantonalbank zur Aufbewahrung auf Kosten der Ehefrau.
 
-<sup>20</sup> SR 210.
+[^n1]: OS 29, 145 und GS II, 214. Vom Bundesrat genehmigt am 19. Mai 1911.
+[^n2]: LS 211.1.
+[^n3]: LS 232.3.
+[^n4]: LS 242.
 
-<sup>21</sup> SR 211.112.2.
+[^n5]: LS 242.2.
 
-<sup>22</sup> SR 211.231.
+[^n6]: LS 252.
 
-<sup>23</sup> SR 220.
+[^n7]: LS 252.1.
 
-<sup>24</sup> SR 221.214.1.
+[^n8]: LS 351.
 
-<sup>25</sup> SR 311.0.
+[^n9]: LS 631.1.
 
-<sup>26</sup> SR 831.40.
+[^n10]: LS 700.1.
 
-<sup>27</sup> SR 921.0; 921.01.
+[^n11]: LS 722.1.
 
-<sup>28</sup> Direktion der Justiz und des Innern.
+[^n12]: LS 724.11.
 
-<sup>29</sup> Vgl. Art. 7–10 des BG über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts vom 4. Dezember 1947 (SR 282.11).
+[^n13]: LS 781.
 
-<sup>30</sup> Vgl. Art. 102 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
+[^n14]: LS 833.1.
 
-<sup>31</sup> Vgl. G betreffend die Ordnungsstrafen vom 30. Oktober 1866 (LS 312).
+[^n15]: LS 852.1.
 
-<sup>32</sup> Vgl. Kantonale Grundbuchverordnung (LS 252).
+[^n16]: LS 862.1.
 
-<sup>33</sup> Vgl. V über das Stiftungswesen (aufgehoben).
+[^n17]: LS 910.1.
 
-<sup>34</sup> Vgl. V über die Beglaubigungen durch die Gemeindeammänner (LS 131.3).
+[^n18]: LS 921.1.
 
-<sup>35</sup> Vgl. § 44 der Kantonalen Grundbuchverordnung vom 26. März 1958 (LS 252).
+[^n19]: LS 954.2.
 
-<sup>36</sup> Vgl. § 121 des Steuergesetzes vom 8. Juni 1997 (LS 631.1).
+[^n20]: SR 210.
 
-<sup>37</sup> Aufgehoben durch Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
+[^n21]: SR 211.112.2.
 
-<sup>38</sup> Aufgehoben durch RRB vom 9. September 1987 (OS 50, 210). In Kraft seit 1. Januar 1988.
+[^n22]: SR 211.231.
 
-<sup>39</sup> Fassung gemäss RRB vom 9. September 1987 (OS 50, 210). In Kraft seit 1. Januar 1988.
+[^n23]: SR 220.
 
-<sup>40</sup> Fassung gemäss Notariatsgesetz vom 9. Juni 1985 (OS 49, 423). In Kraft seit 1. Januar 1989 (OS 50, 530).
+[^n24]: SR 221.214.1.
 
-<sup>41</sup> Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^n25]: SR 311.0.
 
-<sup>42</sup> Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^n26]: SR 831.40.
 
-<sup>43</sup> Eingefügt durch G vom 20. Februar 1994 (OS 52, 817). In Kraft seit 1. November 1994 (OS 52, 819).
+[^n27]: SR 921.0; 921.01.
 
-<sup>44</sup> Eingefügt durch G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
+[^n28]: Direktion der Justiz und des Innern.
 
-<sup>45</sup> Fassung gemäss G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
+[^n29]: Vgl. Art. 7–10 des BG über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts vom 4. Dezember 1947 (SR 282.11).
 
-<sup>46</sup> Aufgehoben durch G vom 24. September 1995 (OS 53, 271). In Kraft seit 1. Januar 1996 (OS 53, 301).
+[^n30]: Vgl. Art. 102 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
 
-<sup>47</sup> Fassung gemäss G vom 8. Juni 1997 (OS 54, 193). In Kraft seit 1. Januar 1999.
+[^n31]: Vgl. G betreffend die Ordnungsstrafen vom 30. Oktober 1866 (LS 312).
 
-<sup>48</sup> Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999 (OS 55, 160).
+[^n32]: Vgl. Kantonale Grundbuchverordnung (LS 252).
 
-<sup>49</sup> Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^n33]: Vgl. V über das Stiftungswesen (aufgehoben).
 
-<sup>50</sup> Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^n34]: Vgl. V über die Beglaubigungen durch die Gemeindeammänner (LS 131.3).
 
-<sup>51</sup> Eingefügt durch G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
+[^n35]: Vgl. § 44 der Kantonalen Grundbuchverordnung vom 26. März 1958 (LS 252).
 
-<sup>52</sup> Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
+[^n36]: Vgl. § 121 des Steuergesetzes vom 8. Juni 1997 (LS 631.1).
 
-<sup>53</sup> Aufgehoben durch G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
+[^n37]: Aufgehoben durch Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
 
-<sup>54</sup> Aufgehoben durch G vom 29. April 2002 (OS 58, 95; ABl 2001, 1838). In Kraft seit 1. Januar 2004 (OS 58, 259).
+[^n38]: Aufgehoben durch RRB vom 9. September 1987 (OS 50, 210). In Kraft seit 1. Januar 1988.
 
-<sup>55</sup> Eingefügt durch G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
+[^n39]: Fassung gemäss RRB vom 9. September 1987 (OS 50, 210). In Kraft seit 1. Januar 1988.
 
-<sup>56</sup> Fassung gemäss G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
+[^n40]: Fassung gemäss Notariatsgesetz vom 9. Juni 1985 (OS 49, 423). In Kraft seit 1. Januar 1989 (OS 50, 530).
 
-<sup>57</sup> Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^n41]: Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
 
-<sup>58</sup> Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^n42]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
 
-<sup>59</sup> Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+[^n43]: Eingefügt durch G vom 20. Februar 1994 (OS 52, 817). In Kraft seit 1. November 1994 (OS 52, 819).
 
-<sup>60</sup> Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+[^n44]: Eingefügt durch G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
 
-<sup>61</sup> Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In Kraft seit 1. Januar 2008.
+[^n45]: Fassung gemäss G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
 
-<sup>62</sup> Fassung gemäss G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In Kraft seit 1. Januar 2008.
+[^n46]: Aufgehoben durch G vom 24. September 1995 (OS 53, 271). In Kraft seit 1. Januar 1996 (OS 53, 301).
 
-<sup>63</sup> Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+[^n47]: Fassung gemäss G vom 8. Juni 1997 (OS 54, 193). In Kraft seit 1. Januar 1999.
 
-- 2010.
+[^n48]: Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999 (OS 55, 160).
 
-<sup>64</sup> Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+[^n49]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 
-- 2010.
+[^n50]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 
-<sup>65</sup> Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 574; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^n51]: Eingefügt durch G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
 
-<sup>66</sup> Eingefügt durch G vom 30. Mai 2011 (OS 66, 643; ABl 2010, 1791). In Kraft seit 1. Januar 2012.
+[^n52]: Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
 
-<sup>67</sup> Fassung gemäss G vom 30. Mai 2011 (OS 66, 643; ABl 2010, 1791). In Kraft seit 1. Januar 2012.
+[^n53]: Aufgehoben durch G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
 
-<sup>68</sup> Eingefügt durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+[^n54]: Aufgehoben durch G vom 29. April 2002 (OS 58, 95; ABl 2001, 1838). In Kraft seit 1. Januar 2004 (OS 58, 259).
 
-<sup>69</sup> Fassung gemäss G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+[^n55]: Eingefügt durch G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
 
-<sup>70</sup> Aufgehoben durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+[^n56]: Fassung gemäss G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
 
-<sup>71</sup> Aufgehoben durch Kantonales Geoinformationsgesetz vom 24. Oktober 2011 (OS 67, 330; ABl 2010, 1280). In Kraft seit 1. November 2012.
+[^n57]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
 
-<sup>72</sup> Fassung gemäss Kinder- und Jugendhilfegesetz vom 14. März 2011 (OS 66, 991; ABl 2010, 17). In Kraft seit 1. Januar 2013 (OS 67, 642).
+[^n58]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 
-<sup>73</sup> Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^n59]: Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 
-<sup>74</sup> Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar
+[^n60]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 
-- 2013.
+[^n61]: Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In Kraft seit 1. Januar 2008.
+
+[^n62]: Fassung gemäss G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In Kraft seit 1. Januar 2008.
+
+[^n63]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+
+[^n64]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+
+[^n65]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 574; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+
+[^n66]: Eingefügt durch G vom 30. Mai 2011 (OS 66, 643; ABl 2010, 1791). In Kraft seit 1. Januar 2012.
+
+[^n67]: Fassung gemäss G vom 30. Mai 2011 (OS 66, 643; ABl 2010, 1791). In Kraft seit 1. Januar 2012.
+
+[^n68]: Eingefügt durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+
+[^n69]: Fassung gemäss G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+
+[^n70]: Aufgehoben durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+
+[^n71]: Aufgehoben durch Kantonales Geoinformationsgesetz vom 24. Oktober 2011 (OS 67, 330; ABl 2010, 1280). In Kraft seit 1. November 2012.
+
+[^n72]: Fassung gemäss Kinder- und Jugendhilfegesetz vom 14. März 2011 (OS 66, 991; ABl 2010, 17). In Kraft seit 1. Januar 2013 (OS 67, 642).
+
+[^n73]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+
+[^n74]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+
+[^n75]: Eingefügt durch G vom 25. November 2012 (OS 68, 311; ABl 2010, 2402). In Kraft seit 1. November 2013.
