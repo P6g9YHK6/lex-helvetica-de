@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [211.3](211.3%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%E2%80%A6%20%28Grundst%C3%BCckerwerbsgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland | Grundstückerwerbsgesetz | 1999-10-01 | 1999-10-01 |
 | [211.31](211.31%20Vollzugsverordnung%20zum%20Grundst%C3%BCckerwerbsgesetz%20%28Grundst%C3%BCckerwerbsverordnung%29.md) | Vollzugsverordnung zum Grundstückerwerbsgesetz | Grundstückerwerbsverordnung | 1999-10-01 | 1999-10-01 |
 | [211.4](211.4%20Gesetz%20%C3%BCber%20die%20Flurgenossenschaften%20%28Flurgenossenschaftsgesetz%2C%20FlurG%29.md) | Gesetz über die Flurgenossenschaften | Flurgenossenschaftsgesetz, FlurG | 2013-03-12 | 2013-03-12 |
+| [211.41](211.41%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Flurgenossenschaften%20%28Flurgenossenschaftsverordnung%2C%20FlurV%29.md) | Vollzugsverordnung zum Gesetz über die Flurgenossenschaften | Flurgenossenschaftsverordnung, FlurV | 2013-11-01 | 2013-11-01 |
