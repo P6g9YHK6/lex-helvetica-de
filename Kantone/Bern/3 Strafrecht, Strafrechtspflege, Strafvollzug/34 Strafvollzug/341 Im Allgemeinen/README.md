@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [341.1](341.1%20Gesetz%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20%28SMVG%29.md) | Gesetz über den Straf- und Massnahmenvollzug | SMVG | 2004-07-01 | 2013-01-01 |
+| [341.1](341.1%20Gesetz%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20%28SMVG%29.md) | Gesetz über den Straf- und Massnahmenvollzug | SMVG | 2004-07-01 | 2013-11-01 ([BE 18-074](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3263/pdf_file)) |
 | [341.11](341.11%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20%28SMVV%29.md) | Verordnung über den Straf- und Massnahmenvollzug | SMVV | 2004-07-01 | 2013-01-01 |
 | [341.12](341.12%20Verordnung%20%C3%BCber%20den%20Vollzug%20von%20Freiheitsstrafen%20in%20der%20Form%20des%20Electronic%20Monitoring%20%28EM-Verordnung%29%20%282005%29.md) | Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring | EM-Verordnung | 2005-09-01 | - |
 | [341.12](341.12%20Verordnung%20%C3%BCber%20den%20Vollzug%20von%20Freiheitsstrafen%20in%20der%20Form%20des%20Electronic%20Monitoring%20%28EM-Verordnung%29.md) | Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring | EM-Verordnung | 2011-01-01 | 2011-01-01 |
