@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 939](https://img.shields.io/badge/Erlasse-939-A3261F)
+![Erlasse: 940](https://img.shields.io/badge/Erlasse-940-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat – Volk – Behörden | <details><summary>130 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/10%20Verfassung/">10</a> Verfassung (1)<br>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (6)<br>📂 <a href="1%20Staat/13%20Gemeinden/">13</a> Gemeinden (11)<br>📂 <a href="1%20Staat/14%20B%C3%BCrgerrecht/">14</a> Bürgerrecht. Meldewesen. Niederlassung. Aufenthalt (6)<br>📂 <a href="1%20Staat/16%20Politische%20Rechte/">16</a> Politische Rechte (2)<br>📂 <a href="1%20Staat/17%20Beh%C3%B6rden%20und%20Verwaltung/">17</a> Behörden und Verwaltung (56)<br>📂 <a href="1%20Staat/18%20Kirche%20und%20Staat/">18</a> Kirche und Staat. Religionsgemeinschaften (48)</details> |
-| [2](2%20Gerichtsorganisation/) | Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch | <details><summary>83 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Gerichtsorganisation/21%20Gerichtsorganisation/">21</a> Gerichtsorganisation (47)<br>📂 <a href="2%20Gerichtsorganisation/23%20Zivilrecht/">23</a> Zivilrecht (14)<br>📂 <a href="2%20Gerichtsorganisation/24%20Notariatswesen/">24</a> Notariatswesen (10)<br>📂 <a href="2%20Gerichtsorganisation/25%20Grundbuch/">25</a> Grundbuch (5)<br>📂 <a href="2%20Gerichtsorganisation/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (7)</details> |
+| [2](2%20Gerichtsorganisation/) | Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch | <details><summary>84 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Gerichtsorganisation/21%20Gerichtsorganisation/">21</a> Gerichtsorganisation (47)<br>📂 <a href="2%20Gerichtsorganisation/23%20Zivilrecht/">23</a> Zivilrecht (15)<br>📂 <a href="2%20Gerichtsorganisation/24%20Notariatswesen/">24</a> Notariatswesen (10)<br>📂 <a href="2%20Gerichtsorganisation/25%20Grundbuch/">25</a> Grundbuch (5)<br>📂 <a href="2%20Gerichtsorganisation/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (7)</details> |
 | [3](3%20Strafrecht/) | Strafrecht – Strafvollzug – Opferhilfe | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/31%20Strafrecht/">31</a> Strafrecht (1)<br>📂 <a href="3%20Strafrecht/32%20Strafverfahren/">32</a> Strafverfahren (10)<br>📂 <a href="3%20Strafrecht/33%20Strafvollzug/">33</a> Strafvollzug (4)<br>📂 <a href="3%20Strafrecht/34%20Opferhilfe/">34</a> Opferhilfe (2)<br>📂 <a href="3%20Strafrecht/35%20Gewaltschutz/">35</a> Gewaltschutz (1)</details> |
 | [4](4%20Bildung/) | Bildung – Dokumentation – Kultur | <details><summary>319 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bildung/41%20Bildung/">41</a> Bildung (308)<br>📂 <a href="4%20Bildung/43%20Dokumentation/">43</a> Dokumentation (7)<br>📂 <a href="4%20Bildung/44%20Kultur/">44</a> Kultur (4)</details> |
 | [5](5%20Milit%C3%A4r/) | Militär – Bevölkerungsschutz – Polizei – Tierschutz | <details><summary>38 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Milit%C3%A4r/51%20Milit%C3%A4r/">51</a> Militär (2)<br>📂 <a href="5%20Milit%C3%A4r/52%20Bev%C3%B6lkerungsschutz/">52</a> Bevölkerungsschutz (6)<br>📂 <a href="5%20Milit%C3%A4r/55%20Polizei/">55</a> Polizei (30)</details> |
