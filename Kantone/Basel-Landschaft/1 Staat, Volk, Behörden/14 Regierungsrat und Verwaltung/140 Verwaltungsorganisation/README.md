@@ -18,7 +18,7 @@
 | [140.15](140.15%20Verordnung%20zum%20Projektmanagement%20%28VPPM%29.md) | Verordnung zum Projektmanagement | VPPM | 2012-11-01 | 2012-11-01 |
 | [140.21](140.21%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20die%20Unterzeichnung%20von%20Anweisungen.md) | Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen |  | 1997-01-01 | 2013-03-01 |
 | [140.25](140.25%20Verordnung%20%C3%BCber%20die%20Genehmigung%20der%20Gemeindereglemente.md) | Verordnung über die Genehmigung der Gemeindereglemente |  | 2003-10-15 | 2007-09-01 |
-| [140.31](140.31%20Verordnung%20%C3%BCber%20das%20Mitberichtsverfahren%20und%20das%20Vernehmlassungsverfahren.md) | Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren |  | 2006-07-01 | 2006-10-01 |
+| [140.31](140.31%20Verordnung%20%C3%BCber%20das%20Mitberichtsverfahren%20und%20das%20Vernehmlassungsverfahren.md) | Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren |  | 2006-07-01 | 2013-11-01 |
 | [140.32](140.32%20Verordnung%20%C3%BCber%20die%20Anh%C3%B6rung%20der%20Gemeinden.md) | Verordnung über die Anhörung der Gemeinden |  | 2006-07-01 | 2006-07-01 |
 | [140.51](140.51%20Verordnung%20%C3%BCber%20die%20Informatik%20%28Informatikverordnung%29.md) | Verordnung über die Informatik | Informatikverordnung | 2003-01-01 | 2003-01-01 |
 | [140.551](140.551%20Benutzungsreglement%20Informatik-Mittel.md) | Benutzungsreglement Informatik-Mittel |  | 2003-01-01 | 2006-09-01 |
