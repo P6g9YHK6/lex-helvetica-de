@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [RiE 724.100](RiE%20724.100%20Ordnung%20%C3%BCber%20die%20Inanspruchnahme%20der%20Allmend%20%28Allmendordnung%29.md) | Ordnung über die Inanspruchnahme der Allmend | Allmendordnung | 2004-05-01 | 2004-05-01 |
 | [RiE 724.150](RiE%20724.150%20Reglement%20%C3%BCber%20die%20Inanspruchnahme%20der%20Allmend%20%28Allmendreglement%29.md) | Reglement über die Inanspruchnahme der Allmend | Allmendreglement | 2004-05-01 | 2004-05-01 |
-| [RiE 727.200](RiE%20727.200%20Reglement%20%C3%BCber%20die%20Strassenreinigung%20in%20der%20Gemeinde%20Riehen.md) | Reglement über die Strassenreinigung in der Gemeinde Riehen |  | 1981-04-22 | 1981-06-03 |
+| [RiE 727.200](RiE%20727.200%20Reglement%20%C3%BCber%20die%20Strassenreinigung%20in%20der%20Gemeinde%20Riehen.md) | Reglement über die Strassenreinigung in der Gemeinde Riehen |  | 1981-04-22 | 2013-11-17 |
