@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,4 @@
 | [213.951](213.951%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staatsbeitr%C3%A4ge%20an%20private%20Sonderschulen%20%28Sonderschulverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Staatsbeiträge an private Sonderschulen | Sonderschulverordnung | 2000-01-01 | 2007-12-11 ([SG 2015-020](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1516/pdf_file)) |
 | [213.961](213.961%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20die%20Erweiterung%20des%20Schulgeb%C3%A4udes%20der%20Heilp%C3%A4dagogischen%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an die Erweiterung des Schulgebäudes der Heilpädagogischen Schule in Flawil |  | 1995-04-06 | 1995-04-06 |
 | [213.962](213.962%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Schulheims%20Kronb%C3%BChl.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Schulheims Kronbühl |  | 1995-06-22 | 1995-06-22 |
+| [213.963](213.963%20Kantonsratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20f%C3%BCr%20den%20Neubau%20des%20%C2%ABM%C3%A4dchenhauses%C2%BB%20der%20Sprachheilschule%E2%80%A6.md) | Kantonsratsbeschluss über den Staatsbeitrag für den Neubau des «Mädchenhauses» der Sprachheilschule St.Gallen |  | 2013-11-19 | 2013-11-19 |
