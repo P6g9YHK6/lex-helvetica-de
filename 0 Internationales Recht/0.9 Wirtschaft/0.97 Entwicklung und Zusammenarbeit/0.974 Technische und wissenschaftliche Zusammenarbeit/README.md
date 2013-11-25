@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Bereiche
 
@@ -35,6 +35,7 @@
 | [0.974.224.9](0.974.224.9%20Abkommen%20mit%20der%20Volksrepublik%20China%20%C3%BCber%20wissenschaftlich-technische%20Zusammenarbeit%20%281989%29.md) | Abkommen vom 24. Februar 1989 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China über wissenschaftlich-technische Zusammenarbeit |  | 1989-02-24 | 1989-02-24 ([AS 1989 637](https://fedlex.data.admin.ch/eli/oc/1989/637_637_637)) |
 | [0.974.226.3](0.974.226.3%20Abkommen%20%C3%BCber%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Kolumbien%20%281967%29.md) | Abkommen vom 1. Februar 1967 über technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1969-11-15 | 1969-11-15 ([AS 1970 238](https://fedlex.data.admin.ch/eli/oc/1970/238_242_242)) |
 | [0.974.228.5](0.974.228.5%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Costa%20Rica%20%281971%29.md) | Abkommen vom 17. November 1971 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Costa Rica |  | 1972-09-04 | 1972-09-04 ([AS 1972 3101](https://fedlex.data.admin.ch/eli/oc/1972/3101_3155_2937)) |
+| [0.974.232.1](0.974.232.1%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Arabischen%20Republik%20%C3%84gypten%20%C3%BCber%20technische%20und%20finanzielle%E2%80%A6%20%282013%29.md) | Rahmenabkommen vom 20. Januar 2013 zwischen dem Schweizerischen Bundesrat und der Regierung der Arabischen Republik Ägypten über technische und finanzielle Zusammenarbeit sowie humanitäre Hilfe |  | 2013-11-26 | 2013-11-26 ([AS 2014 147](https://fedlex.data.admin.ch/eli/oc/2014/18)) |
 | [0.974.232.3](0.974.232.3%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Republik%20El%20Salvador%20%281999%29.md) | Rahmenabkommen vom 23. Juli 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik El Salvador |  | 1999-10-14 | 1999-10-14 ([AS 2001 60](https://fedlex.data.admin.ch/eli/oc/2001/12)) |
 | [0.974.232.7](0.974.232.7%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Ekuador%20%281969%29.md) | Abkommen vom 4. Juli 1969 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Ekuador |  | 1970-01-02 | 1977-11-25 ([AS 1978 497](https://fedlex.data.admin.ch/eli/oc/1978/497_497_497)) |
 | [0.974.236.0](0.974.236.0%20Abkommen%20mit%20der%20Regierung%20Georgiens%20%C3%BCber%20die%20technische%2C%20finanzielle%20und%20humanit%C3%A4re%E2%80%A6%20%282005%29.md) | Abkommen vom 17. Januar 2005 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Georgiens über die technische, finanzielle und humanitäre Zusammenarbeit |  | 2006-05-10 | 2006-05-10 ([AS 2006 3907](https://fedlex.data.admin.ch/eli/oc/2006/584)) |
