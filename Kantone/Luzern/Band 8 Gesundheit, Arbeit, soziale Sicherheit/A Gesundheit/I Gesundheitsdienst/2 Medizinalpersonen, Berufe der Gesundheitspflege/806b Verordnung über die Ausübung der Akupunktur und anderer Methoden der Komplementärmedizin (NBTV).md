@@ -4,7 +4,7 @@ nr: "806b"
 title: "Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin"
 short: "NBTV"
 link: "https://srl.lu.ch/app/de/texts_of_law/806b"
-version_date: "2011-02-01"
+version_date: "2013-12-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2009-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 806b Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin 
 
-## vom 16. Dezember 2008 * (Stand 1. Februar 2011)
+## vom 16. Dezember 2008* (Stand 1. Dezember 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 16 Absätze 1c und 3 sowie 36 des Gesundheitsgesetzes vom 13. September 2005[^vom_16_dezember_2008_stand_1_februar_201-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 16 Absätze 1c und 3 sowie 36 des Gesundheitsgesetzes vom 13. September 2005[^vom_16_dezember_2008_stand_1_dezember_20-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_16_dezember_2008_stand_1_februar_201-1]: SRL Nr. 800
+[^vom_16_dezember_2008_stand_1_dezember_20-1]: SRL Nr. 800
 
 ## I. Allgemeines
 
@@ -33,9 +33,9 @@ Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung d
 
 ### § 2 Bewilligungspflicht <a id="art-2"></a>
 
-<sup>1</sup> Einer Berufsausübungsbewilligung (Bewilligung) der Dienststelle Gesundheit[^art_2-1]  bedarf, wer an Menschen den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will. 2
+<sup>1</sup> Einer Berufsausübungsbewilligung (Bewilligung) der Dienststelle Gesundheit[^art_2-1] bedarf, wer an Menschen den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will. 2
 
-<sup>2</sup> Einer Bewilligung der Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_2-2]  bedarf, wer an Tieren den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will.
+<sup>2</sup> Einer Bewilligung der Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_2-2] bedarf, wer an Tieren den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will.
 
 [^art_2-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurden in den §§ 2, 4, 11 und 13 die Bezeichnungen «Kantonsarzt oder Kantonsärztin» und «Kantonsapotheker oder Kantonsapothekerin» durch «Dienststelle Gesundheit» ersetzt. 
 [^art_2-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 2, 4, 11 und 13 die Bezeichnung «Kantonstierarzt oder Kantonstierärztin» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
@@ -61,6 +61,16 @@ Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung d
 
 <sup>4</sup> Liegt ein Abschluss in Pharmazie oder in einem andern Beruf im Gesundheitswesen vor, kann die Dienststelle Gesundheit beziehungsweise die Dienststelle Lebensmittelkontrolle und Veterinärwesen ihn ganz oder teilweise an die Ausbildung anrechnen. 3
 
+### § 4a[^art_4a-1] Dienstleistungserbringerinnen und -erbringer <a id="art-4a"></a>
+
+<sup>1</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr den Beruf als Akupunkteur an Menschen oder Tieren in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD) vom 14. Dezember 2012[^art_4a-2] festgelegt ist. Sie dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 2 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat.
+
+<sup>2</sup> Die nach § 2 zuständige Dienststelle ist die zuständige kantonale Stelle für die Nachprüfung der Berufsqualifikationen im Sinn von Artikel 3 Absatz 1 BGMD und für die Durchführung der Eignungsprüfung. Sie kann Private, insbesondere Berufsverbände oder Ausbildungsstätten, mit der Durchführung der Eignungsprüfung beauftragen. Für das Verfahren gelten die Artikel 10ff. der Verordnung über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 26. Juni 2013[^art_4a-3] sinngemäss.
+
+[^art_4a-1]: Eingefügt durch Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
+[^art_4a-2]: SR 935.01
+[^art_4a-3]: SR 935.011
+
 ### § 5 Tätigkeitsbereich <a id="art-5"></a>
 
 <sup>1</sup> Die Bewilligung berechtigt dazu, Menschen oder Tiere nach den anerkannten Regeln der Akupunktur zu behandeln.
@@ -73,7 +83,7 @@ Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung d
 
 <sup>1</sup> Keine Berufsausübungsbewilligung benötigt, wer unter eigener fachlicher Verantwortung und gewerbsmässig Krankheiten, Verletzungen oder sonstige Störungen der psychischen und physischen Gesundheit von Menschen und Tieren mit anderen Methoden der Komplementärmedizin als der Akupunktur feststellt und behandelt.
 
-<sup>2</sup> Weiter sind folgende Tätigkeiten im Sinn von § 16 Absatz 1c des Gesundheitsgesetzes vom 13. September 2005[^art_6-1]  nicht bewilligungspflichtig: a. Baunscheidtieren, b. Blutegeltherapie, c. blutiges Schröpfen.
+<sup>2</sup> Weiter sind folgende Tätigkeiten im Sinn von § 16 Absatz 1c des Gesundheitsgesetzes vom 13. September 2005[^art_6-1] nicht bewilligungspflichtig: a. Baunscheidtieren, b. Blutegeltherapie, c. blutiges Schröpfen. 4
 
 <sup>3</sup> Die Anwendung von Methoden, die das Wohlbefinden oder die Leistungsfähigkeit bei gesunden Personen oder Tieren steigern, ist nicht bewilligungspflichtig.
 
@@ -83,17 +93,17 @@ Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung d
 
 <sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin haben sich bei der Berufsausübung an die anerkannten Grundsätze der von ihnen angewandten Methoden zu halten.
 
-<sup>2</sup> Sie haben a. alles zu unterlassen, was den Eindruck erweckt, einen universitären Medizinalberuf oder einen andern bewilligungspflichtigen Beruf im Gesundheitswesen auszuüben, b. alles zu unterlassen, was Personen, die sie aufsuchen, davon abhalten könnte, die Hilfe von Angehörigen eines universitären Medizinalberufes oder eines anderen bewilligungspflichtigen Berufes im Gesundheitswesen in Anspruch zu nehmen, c. die Personen, die sie aufsuchen, zu informieren, dass kein Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung besteht, d. über die berufliche Tätigkeit Aufzeichnungen zu machen; diese müssen Angaben zur Person oder zum Tier sowie über den Zeitpunkt und die Art der Behandlung, inklusive der angewandten und abgegebenen Arzneimittel, enthalten. 4
+<sup>2</sup> Sie haben a. alles zu unterlassen, was den Eindruck erweckt, einen universitären Medizinalberuf oder einen andern bewilligungspflichtigen Beruf im Gesundheitswesen auszuüben, b. alles zu unterlassen, was Personen, die sie aufsuchen, davon abhalten könnte, die Hilfe von Angehörigen eines universitären Medizinalberufes oder eines anderen bewilligungspflichtigen Berufes im Gesundheitswesen in Anspruch zu nehmen, c. die Personen, die sie aufsuchen, zu informieren, dass kein Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung besteht, d. über die berufliche Tätigkeit Aufzeichnungen zu machen; diese müssen Angaben zur Person oder zum Tier sowie über den Zeitpunkt und die Art der Behandlung, inklusive der angewandten und abgegebenen Arzneimittel, enthalten.
 
-<sup>3</sup> Hinsichtlich der Hygiene gelten die Artikel 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 2005[^art_7-1]  als kantonales öffentliches Recht sinngemäss.
+<sup>3</sup> Hinsichtlich der Hygiene gelten die Artikel 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 2005[^art_7-1] als kantonales öffentliches Recht sinngemäss.
 
 [^art_7-1]: SR 817.024.1
 
 ### § 8 Melde- und Hinweispflicht <a id="art-8"></a>
 
-<sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin haben übertragbare Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970[^art_8-1] und Seuchen nach dem Tierseuchengesetz vom 1. Juli 1966[^art_8-2]  sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden.
+<sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin haben übertragbare Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970[^art_8-1] und Seuchen nach dem Tierseuchengesetz vom 1. Juli 1966[^art_8-2] sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden.
 
-<sup>2</sup> Sie haben Personen, die sie aufsuchen, bei anderen festgestellten Krankheiten, die einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, an einen Arzt oder eine Ärztin, an einen Zahnarzt oder eine Zahnärztin oder einen Tierarzt oder eine Tierärztin zu verweisen.
+<sup>2</sup> Sie haben Personen, die sie aufsuchen, bei anderen festgestellten Krankheiten, die einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, an einen Arzt oder eine Ärztin, an einen Zahnarzt oder eine Zahnärztin oder einen Tierarzt oder eine Tierärztin zu verweisen. 5
 
 [^art_8-1]: SR 818.101. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_8-2]: SR 916.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -106,7 +116,7 @@ Verbotene Tätigkeiten Therapeutinnen und Therapeuten der Komplementärmedizin d
 
 <sup>1</sup> Die Anwendung verschreibungspflichtiger Arzneimittel (Abgabekategorien A und B) ist verboten.
 
-<sup>2</sup> Die Anwendung von nicht verschreibungspflichtigen komplementärmedizinischen Arzneimitteln und von Arzneimitteln der Abgabekategorie E ist im Rahmen der Berufsausübung ohne spezielle Bewilligung erlaubt. 5
+<sup>2</sup> Die Anwendung von nicht verschreibungspflichtigen komplementärmedizinischen Arzneimitteln und von Arzneimitteln der Abgabekategorie E ist im Rahmen der Berufsausübung ohne spezielle Bewilligung erlaubt.
 
 ### § 11 Abgabe von Arzneimitteln <a id="art-11"></a>
 
@@ -114,9 +124,9 @@ Verbotene Tätigkeiten Therapeutinnen und Therapeuten der Komplementärmedizin d
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn a. der Gesuchsteller oder die Gesuchstellerin das Diplom einer eidgenössisch anerkannten Ausbildung in Komplementärmedizin oder eine Registrierung im Erfahrungsmedizinischen Register (EMR) in einer Methode besitzt, welche die Abgabe komplementärmedizinischer Arzneimittel beinhaltet, und b. die fachgerechte Lagerung, Überwachung und Abgabe der komplementärmedizinischen Arzneimittel gewährleistet ist.
 
-<sup>3</sup> Die Dienststelle Gesundheit legt fest, welche zugelassenen nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel durch Therapeutinnen und Therapeuten der Komplementärmedizin abgegeben werden dürfen.
+<sup>3</sup> Die Dienststelle Gesundheit legt fest, welche zugelassenen nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel durch Therapeutinnen und Therapeuten der Komplementärmedizin abgegeben werden dürfen. 6
 
-<sup>4</sup> Die Bewilligung berechtigt nur zur Abgabe derjenigen nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel aus der Liste gemäss Absatz 3, welche für die angewandte Methode üblich und nötig sind. Den Bewilligungsinhaberinnen und - inhabern ist die Abgabe lediglich für den eigenen Praxisbedarf gestattet. Die Abgabe hat unter der Aufsicht des Bewilligungsinhabers oder der Bewilligungsinhaberin zu erfolgen. Der Handverkauf und die Belieferung von Wiederverkäuferinnen und -verkäufern sind verboten. Die Abgabe verschreibungspflichtiger Arzneimittel (Abgabekategorien A und B) ist verboten.
+<sup>4</sup> Die Bewilligung berechtigt nur zur Abgabe derjenigen nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel aus der Liste gemäss Absatz 3, welche für die angewandte Methode üblich und nötig sind. Den Bewilligungsinhaberinnen und -inhabern ist die Abgabe lediglich für den eigenen Praxisbedarf gestattet. Die Abgabe hat unter der Aufsicht des Bewilligungsinhabers oder der Bewilligungsinhaberin zu erfolgen. Der Handverkauf und die Belieferung von Wiederverkäuferinnen und -verkäufern sind verboten. Die Abgabe verschreibungspflichtiger Arzneimittel (Abgabekategorien A und B) ist verboten.
 
 <sup>5</sup> Für den Bewilligungsentzug, das Erlöschen der Bewilligung und die Publikation gelten die §§ 19, 20 und 21 des Gesundheitsgesetzes sinngemäss.
 
@@ -126,7 +136,7 @@ Werbung Therapeutinnen und Therapeuten der Komplementärmedizin dürfen keine We
 
 ### § 13 <a id="art-13"></a>
 
-Berufsverbot Die Dienststelle Gesundheit beziehungsweise die Dienststelle Lebensmittelkontrolle und Veterinärwesen verbietet die Ausübung von nicht bewilligungspflichtigen Tätigkeiten, wenn diese Leib und Leben von Mensch oder Tier gefährden. 6
+Berufsverbot Die Dienststelle Gesundheit beziehungsweise die Dienststelle Lebensmittelkontrolle und Veterinärwesen verbietet die Ausübung von nicht bewilligungspflichtigen Tätigkeiten, wenn diese Leib und Leben von Mensch oder Tier gefährden.
 
 ## IV. Schlussbestimmungen
 
