@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [822.11](822.11%20Bundesgesetz%20%C3%BCber%20die%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel%20%28Arbeitsgesetz%2C%20ArG%29.md) | Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) | ArG | 1966-02-01 | 2013-01-01 ([AS 2011 725](https://fedlex.data.admin.ch/eli/oc/2011/114)) |
+| [822.11](822.11%20Bundesgesetz%20%C3%BCber%20die%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel%20%28Arbeitsgesetz%2C%20ArG%29.md) | Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) | ArG | 1966-02-01 | 2013-12-01 ([AS 2013 4081](https://fedlex.data.admin.ch/eli/oc/2013/746)) |
 | [822.111](822.111%20Verordnung%201%20zum%20Arbeitsgesetz%20%28ArGV%201%29.md) | Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1) | ArGV 1 | 2000-08-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [822.111.1](822.111.1%20Verf%C3%BCgung%20Nr.%201%20des%20WBF%20zum%20Arbeitsgesetz%20%28Internationale%20Organisationen%29.md) | Verfügung Nr. 1 des WBF vom 3. März 1967 zum Arbeitsgesetz (Internationale Organisationen) |  | 1967-03-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [822.111.52](822.111.52%20Verordnung%20des%20WBF%20%C3%BCber%20gef%C3%A4hrliche%20und%20beschwerliche%20Arbeiten%20bei%E2%80%A6%20%28Mutterschutzverordnung%29.md) | Verordnung des WBF vom 20. März 2001 über gefährliche und beschwerliche Arbeiten bei Schwangerschaft und Mutterschaft (Mutterschutzverordnung) |  | 2001-04-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
