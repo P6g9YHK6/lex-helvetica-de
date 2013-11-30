@@ -4,7 +4,7 @@ nr: "VII A/2/3"
 title: "Verordnung zum Einführungsgesetz zum Geoinformationsgesetz"
 short: "Kantonale Geoinformationsverordnung, kGeoIV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.3"
-version_date: "2013-06-01"
+version_date: "2013-12-01"
 type: "Verordnung"
 adopted: "2012-08-21"
 in_force_since: "2012-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Geoinformationsverordnung, kGeoIV)
 
-Vom 21.08.2012 (Stand 01.06.2013)
+Vom 21.08.2012 (Stand 01.12.2013)
 
 Der Regierungsrat,
 
@@ -256,11 +256,11 @@ beschliesst:
 
 ### Art. 28 Weitergabe an Dritte <a id="art-28"></a>
 
-<sup>1</sup> Werden Geodaten weitergegeben, so gelten die Pflichten der Nutzenden auch für die empfangenden Dritten.
+<sup>1</sup> Werden Geodaten weitergegeben, so gelten die Rechte und Pflichten der Nutzenden auch für die empfangenden Dritten.
 
-<sup>2</sup> Geodaten dürfen nur mit der Angabe der Quelle und des Urheberrechts sowie unter Beilage der Nutzungsbedingungen weitergegeben werden.
+<sup>2</sup> Geodaten dürfen nur mit der Angabe der Quelle und des Urheberrechts sowie unter Einhaltung und Überbindung der allgemeinen Nutzungsbedingungen weitergegeben werden.
 
-<sup>3</sup> Werden Geodaten durch Dritte veröffentlicht, so ist dafür bei der Fachstelle Geoinformation eine Bewilligung einzuholen. Die Reproduktionsbewilligung ist zeitlich beschränkt und gilt im Fall von Drucksachen für eine vorab bestimmte Auflage.
+<sup>3</sup> …
 
 ### Art. 29 Vertragliche Regelungen <a id="art-29"></a>
 
@@ -375,9 +375,9 @@ SBE XII/5
 
 ## Anhänge
 
-- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/74)
-- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/75)
-- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/76)
+- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/77)
+- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/78)
+- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/79)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -388,3 +388,6 @@ SBE XII/5
 | 14.05.2013 | 01.06.2013 | Anhang 1 | Inhalt geändert | SBE 2013 26 |
 | 14.05.2013 | 01.06.2013 | Anhang 2 | Inhalt geändert | SBE 2013 26 |
 | 14.05.2013 | 01.06.2013 | Anhang 3 | Inhalt geändert | SBE 2013 26 |
+| 12.11.2013 | 01.12.2013 | Art. 28 Abs. 1 | geändert | SBE 2013 41 |
+| 12.11.2013 | 01.12.2013 | Art. 28 Abs. 2 | geändert | SBE 2013 41 |
+| 12.11.2013 | 01.12.2013 | Art. 28 Abs. 3 | aufgehoben | SBE 2013 41 |
