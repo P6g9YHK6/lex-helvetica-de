@@ -4,7 +4,7 @@ nr: "522"
 title: "Zivilschutzgesetz"
 short: "ZSG"
 link: "https://www.lexfind.ch/fe/de/tol/22261"
-version_date: "2010-07-01"
+version_date: "2013-12-01"
 type: "Gesetz"
 in_force_since: "1998-08-01"
 source_format: "pdf"
@@ -147,19 +147,23 @@ b. für Instandstellungsarbeiten,
 
 c. für Einsätze zugunsten der Gemeinschaft.
 
-### Zuteilung der Schutzdienstpflichtigen
+### Einteilung der Schutzdienstpflichtigen
 
-#### § 11. <a id="art-11"></a>
+#### § 11.[^art_11-1] <a id="art-11"></a>
 
-Die für den Zivilschutz zuständige Stelle des Kantons ermittelt in Zusammenarbeit mit den Gemeinden den jährlichen Rekrutierungsbedarf nach Grundfunktionen. Sie teilt die rekrutierten Schutzdienstpflichtigen den Zivilschutzorganisationen zu.
+Die für den Zivilschutz zuständige Stelle des Kantons ermittelt in Zusammenarbeit mit den Gemeinden den jährlichen Rekrutierungsbedarf nach Grundfunktionen. Sie teilt die rekrutierten Schutzdienstpflichtigen in die Zivilschutzorganisationen ein.
+
+[^art_11-1]: Fassung gemäss G vom 15. April 2013 (OS 68, 365; ABl 2012-12-07). In Kraft seit 1. Dezember 2013.
 
 ### Personalreserve
 
-#### § 12. <a id="art-12"></a>
+#### § 12.[^art_12-1] <a id="art-12"></a>
 
-<sup>1</sup> Schutzdienstpflichtige ohne Einteilung in eine Zivilschutzorganisation werden der Personalreserve zugeteilt.
+<sup>1</sup> Schutzdienstpflichtige ohne Einteilung in eine Zivilschutzorganisation werden in die Personalreserve eingeteilt.
 
-<sup>2</sup> Die für den Zivilschutz zuständige Stelle des Kantons entscheidet über diese Zuteilung.
+<sup>2</sup> Die für den Zivilschutz zuständige Stelle des Kantons entscheidet über diese Einteilung.
+
+[^art_12-1]: Fassung gemäss G vom 15. April 2013 (OS 68, 365; ABl 2012-12-07). In Kraft seit 1. Dezember 2013.
 
 ### Vorzeitige Entlassung
 
@@ -289,9 +293,18 @@ g. den Unterhalt ihrer geschützten Anlagen sowie der öffentlichen Schutzräume
 
 ### Gebühren
 
+### Schutzraumfonds
+
 #### § 22. <a id="art-22"></a>
 
-Der Kanton kann für Dienstleistungen und Kontrollen im Bereich des baulichen Zivilschutzes Gebühren erheben.
+Der Kanton kann für Dienstleistungen und Kontrollen im Bereich des baulichen Zivilschutzes Gebühren erheben. § 22 a.[^art_22-1]    [^art_22-2] Die Ersatzbeiträge für nicht erstellte Schutzräume im Sinne von Art. 46 BZG[^art_22-3] fliessen in einen kantonalen Schutzraumfonds.
+
+<sup>2</sup> Die Mittel des Fonds werden gemäss Art. 47 Abs. 2 BZG[^art_22-4] verwendet.
+
+[^art_22-1]: Eingefügt durch G vom 15. April 2013 (OS 68, 365; ABl 2012-12-07). In Kraft seit 1. Dezember 2013.
+[^art_22-2]: OS 62, 219. Inkrafttreten: 1. August 2007.
+[^art_22-3]: SR 520.1.
+[^art_22-4]: SR 520.1.
 
 ## G. Schadenersatz- und Rückgriffsansprüche; Strafverfolgung[^g_schadenersatz_und_rückgriffsansprüche_-1]
 
@@ -324,4 +337,4 @@ Der Regierungsrat behandelt Schadenersatzansprüche und Rückgriffsforderungen i
 
 #### § 25. <a id="art-25"></a>
 
-Das Gesetz über den Zivilschutz vom 16. März 1986 wird aufgehoben.
+Das Gesetz über den Zivilschutz vom 16. März 1986 wird aufgehoben.
