@@ -4,7 +4,7 @@ nr: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 short: "MbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/805"
-version_date: "2012-05-01"
+version_date: "2013-12-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1995-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 805 Verordnung über die universitären Medizinalberufe 
 
-## vom 28. April 2009* (Stand 1. Mai 2012)
+## vom 28. April 2009* (Stand 1. Dezember 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 32 Absatz 4, 33–35, 42 Absatz 1 und 43 Absatz 3 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_mai_2012-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 32 Absatz 4, 33–35, 42 Absatz 1 und 43 Absatz 3 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_dezember_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_april_2009_stand_1_mai_2012-1]: SRL Nr. 800
+[^vom_28_april_2009_stand_1_dezember_2013-1]: SRL Nr. 800
 
 ## I. Allgemeine Bestimmungen
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung regelt a. die Einzelheiten der Berufsausübungsbewilligung (Bewilligung) bei den universitären Medizinalberufen, b. die besonderen Rechte und Pflichten der Personen, die einen universitären Medizinalberuf fachlich selbständig und gewerbsmässig ausüben, c. die Stellvertretung und die Assistenz, d. die Obduktion und die Organentnahme.
 
-<sup>2</sup> Die Einzelheiten der Betriebsbewilligung für öffentliche Apotheken, den Versandhandel mit Arzneimitteln, Privatapotheken, Spitalapotheken und Apotheken in Heimen, für Drogerien sowie für Betriebe, die Blut und Blutprodukte nur lagern, sind in der Heilmittelverordnung vom 28. April 2009[^art_1-1]  geregelt. 2
+<sup>2</sup> Die Einzelheiten der Betriebsbewilligung für öffentliche Apotheken, den Versandhandel mit Arzneimitteln, Privatapotheken, Spitalapotheken und Apotheken in Heimen, für Drogerien sowie für Betriebe, die Blut und Blutprodukte nur lagern, sind in der Heilmittelverordnung vom 28. April 2009[^art_1-1] geregelt. 2
 
 [^art_1-1]: SRL Nr. 830 (G 2009 113)
 
@@ -41,13 +41,13 @@ Universitäre Medizinalberufe Universitäre Medizinalberufe sind Arzt oder Ärzt
 
 <sup>1</sup> Für Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertreter- und der Assistentenbewilligung sowie der Führung einer Zweigpraxis sind zuständig a. die Dienststelle Gesundheit bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und Chiropraktoren, b. die Dienststelle Lebensmittelkontrolle und Veterinärwesen bei Tierärztinnen und -ärzten.[^art_3-1]
 
-<sup>2</sup> Die zuständige Dienststelle [^art_3-2] gemäss Absatz 1 ist zudem für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005[^art_3-3]  zuständig.
+<sup>2</sup> Die zuständige Dienststelle gemäss Absatz 1 ist zudem für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005[^art_3-2] zuständig. Sie meldet dem Eidgenössischen Departement des Innern die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur selbständigen Berufsausübung, insbesondere jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen.[^art_3-3]
 
-<sup>3</sup> Für die Befreiung von Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie von Chiropraktorinnen und Chiropraktoren vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches  [^art_3-4] ist die Dienststelle Gesundheit zuständig.[^art_3-5]
+<sup>3</sup> Für die Befreiung von Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie von Chiropraktorinnen und Chiropraktoren vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches [^art_3-4] ist die Dienststelle Gesundheit zuständig.[^art_3-5]
 
 [^art_3-1]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
-[^art_3-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 3 Absatz 2, 5 und 7 die Bezeichnung «zuständige Behörde» durch «zuständige Dienststelle» ersetzt. 
-[^art_3-3]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-2]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-3]: Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
 [^art_3-4]: SR 311.0
 [^art_3-5]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 
@@ -55,9 +55,11 @@ Universitäre Medizinalberufe Universitäre Medizinalberufe sind Arzt oder Ärzt
 
 <sup>1</sup> Das Bewilligungsgesuch ist einzureichen: a. der Dienststelle Gesundheit in den Berufen gemäss § 3 Absatz 1a, b. der Dienststelle Lebensmittelkontrolle und Veterinärwesen im Beruf gemäss § 3 Absatz 1b.[^art_4-1]
 
-<sup>2</sup> Dem Gesuch sind beizufügen: a. das entsprechende Diplom, bei Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren zudem die Weiterbildungstitel, b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates, c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten. Ausserdem ist die Praxis- oder Betriebsadresse anzugeben. 3
+<sup>2</sup> Dem Gesuch sind beizufügen: a. das entsprechende Diplom, bei Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren zudem die Weiterbildungstitel, b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates, 3
 
-<sup>3</sup> Bei ausländischen Diplomen oder ausländischen Weiterbildungstiteln ist zusätzlich die Anerkennung der Medizinalberufekommission gemäss dem Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz) vom 23. Juni 2006[^art_4-2]  einzureichen.
+c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten. Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
+
+<sup>3</sup> Bei ausländischen Diplomen oder ausländischen Weiterbildungstiteln ist zusätzlich die Anerkennung der Medizinalberufekommission gemäss dem Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz) vom 23. Juni 2006[^art_4-2] einzureichen.
 
 <sup>4</sup> Die zuständige Dienststelle gemäss Absatz 1 kann weitere Unterlagen verlangen.
 
@@ -66,11 +68,13 @@ Universitäre Medizinalberufe Universitäre Medizinalberufe sind Arzt oder Ärzt
 
 ### § 5 <a id="art-5"></a>
 
-Kantonale Aufsichtsbehörden Die zuständige Dienststelle gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich selbständig ausüben.
+Kantonale Aufsichtsbehörden Die zuständige Dienststelle[^art_5-1] gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich selbständig ausüben.
+
+[^art_5-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 5 und 7 die Bezeichnung «zuständige Behörde» durch «zuständige Dienststelle» ersetzt. 
 
 ### § 6 Berufsbezeichnungen und Titel[^art_6-1] <a id="art-6"></a>
 
-<sup>1</sup> Für die Berufsbezeichnungen gelten die Bestimmungen des eidgenössischen Medizinalberufegesetzes und der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni 2007[^art_6-2] .
+<sup>1</sup> Für die Berufsbezeichnungen gelten die Bestimmungen des eidgenössischen Medizinalberufegesetzes und der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni 2007[^art_6-2].
 
 <sup>2</sup> Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden.[^art_6-3]
 
@@ -78,17 +82,20 @@ Kantonale Aufsichtsbehörden Die zuständige Dienststelle gemäss § 3 Absatz 1 
 [^art_6-2]: SR 811.112.0. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 [^art_6-3]: Eingefügt durch Änderung vom 16. März 2012, in Kraft seit dem 1. Mai 2012 (G 2012 83).
 
-### § 7 Meldepflichten <a id="art-7"></a>
+### § 7[^art_7-1] Meldepflichten <a id="art-7"></a>
 
 <sup>1</sup> Eröffnung, Verlegung und Aufgabe der Praxis oder der Apotheke sind der zuständigen Dienststelle gemäss § 3 Absatz 1 rechtzeitig zu melden.
 
-<sup>2</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der Schweiz ohne Bewilligung selbständig ausüben dürfen, haben sich bei der zuständigen Dienststelle gemäss § 3 Absatz 1 schriftlich zu melden. Die Bescheinigungen gemäss der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen sind beizulegen.
+<sup>2</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, die ihren universitären Medizinalberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern selbständig ausüben wollen, haben dies bei der zuständigen Dienststelle gemäss § 3 Absatz 1 schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat.
 
-<sup>3</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, die ihren universitären Medizinalberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern selbständig ausüben wollen, haben dies bei der zuständigen Dienststelle gemäss § 3 Absatz 1 schriftlich zu melden. 4
+<sup>3</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der 4
 
-<sup>4</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 2 und 3 dürfen ihren Beruf erst selbständig ausüben, wenn die zuständige Dienststelle gemäss § 3 Absatz 1 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat und die Meldung im Register gemäss dem Medizinalberufegesetz eingetragen ist.
+Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^art_7-2] festgelegt ist.
 
-<sup>5</sup> Die zuständige Dienststelle gemäss § 3 Absatz 1 meldet dem Eidgenössischen Departement des Innern sofort die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur selbständigen Berufsausübung, insbesondere jede Einschränkung der Berufsausübung sowie Disziplinarmassnahmen.
+<sup>4</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 2 und 3 dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 3 Absatz 1 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. Die Dienststelle trägt die Meldung in das Register der universitären Medizinalberufe ein.
+
+[^art_7-1]: Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
+[^art_7-2]: SR 935.01
 
 ### § 8 Aufzeichnungspflicht <a id="art-8"></a>
 
@@ -126,7 +133,7 @@ Notfalldienst Der Notfalldienst gemäss § 32 Absatz 2 des Gesundheitsgesetzes i
 
 <sup>1</sup> Chiropraktorinnen und Chiropraktoren diagnostizieren und behandeln Krankheiten, Verletzungen und sonstige Störungen des Bewegungsapparates nach den anerkannten Grundsätzen der Chiropraktik.
 
-<sup>2</sup> Sie dürfen a. Röntgenbilder des Bewegungsapparates anfertigen, b. im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der Dienststelle Gesundheit bezeichnet werden[^art_13-1] .
+<sup>2</sup> Sie dürfen a. Röntgenbilder des Bewegungsapparates anfertigen, b. im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der Dienststelle Gesundheit bezeichnet werden[^art_13-1].
 
 <sup>3</sup> Sie dürfen keine Arzneimittel der Abgabekategorien A, B, C und D abgeben. Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen oder den Patienten oder die Patientin einem Arzt oder einer Ärztin zuzuweisen, wenn Krankheiten vorliegen, die nicht durch manipulative Massnahmen behandelt werden können.
 
@@ -170,7 +177,7 @@ Befristung Stellvertreter- und Assistentenbewilligungen sind zu befristen. Sie k
 
 ### § 19 Organentnahme <a id="art-19"></a>
 
-<sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den Bestimmungen des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^art_19-1] .
+<sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den Bestimmungen des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^art_19-1].
 
 <sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes für die Zustimmung zur Entnahme von Organen, Geweben oder Zellen ist die kantonale Ethikkommission. 8
 
@@ -188,7 +195,7 @@ Bisherige Bewilligungen Die vor dem Inkrafttreten dieser Verordnung erteilten Be
 
 ### § 22 <a id="art-22"></a>
 
-Aufhebung eines Erlasses Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985[^art_22-1]  wird aufgehoben.
+Aufhebung eines Erlasses Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985[^art_22-1] wird aufgehoben.
 
 [^art_22-1]: G 1985 192 (SRL Nr. 805)
 
