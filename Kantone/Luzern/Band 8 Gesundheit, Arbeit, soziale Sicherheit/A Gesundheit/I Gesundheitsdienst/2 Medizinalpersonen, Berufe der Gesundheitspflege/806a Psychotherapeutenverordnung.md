@@ -3,7 +3,7 @@ canton: "LU"
 nr: "806a"
 title: "Psychotherapeutenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/806a"
-version_date: "2013-04-01"
+version_date: "2013-12-01"
 type: "Verordnung"
 adopted: "2013-04-16"
 in_force_since: "2009-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 806a Psychotherapeutenverordnung 
 
-## vom 16. April 2013* (Stand 1. April 2013)
+## vom 16. April 2013* (Stand 1. Dezember 2013)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 des Gesundheitsgesetzes vom 13. September 2005[^vom_16_april_2013_stand_1_april_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf § 36 des Gesundheitsgesetzes vom 13. September 2005[^vom_16_april_2013_stand_1_dezember_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_16_april_2013_stand_1_april_2013-1]: SRL Nr. 800
+[^vom_16_april_2013_stand_1_dezember_2013-1]: SRL Nr. 800
 
 ## I. Allgemeine Bestimmungen
 
@@ -59,15 +59,16 @@ Bewilligungsvoraussetzungen Eine Bewilligung zur fachlich selbständigen und gew
 
 <sup>2</sup> Die Dienststelle Gesundheit kann weitere Unterlagen verlangen, namentlich Bewilligungen und Unbedenklichkeitsbescheinigungen anderer Kantone. 3
 
-### § 6 Dienstleistungserbringerinnen und -erbringer <a id="art-6"></a>
+### § 6[^art_6-1] Dienstleistungserbringerinnen und -erbringer <a id="art-6"></a>
 
-<sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, welche die psychologische Psychotherapie während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern selbständig ausüben wollen, haben dies bei der Dienststelle Gesundheit schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der diese ausstellenden Behörde einzureichen.
+<sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, welche die psychologische Psychotherapie während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern selbständig ausüben wollen, haben dies bei der Dienststelle Gesundheit schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat.
 
-<sup>2</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr die psychologische Psychotherapie in der Schweiz ohne Bewilligung selbständig ausüben dürfen, haben sich bei der Dienststelle Gesundheit schriftlich zu melden. Die Bescheinigungen gemäss der Verordnung über die Psychologieberufe (Psychologieberufeverordnung, PsyV) vom 15. März 2013[^art_6-1] sind beizulegen.
+<sup>2</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr die psychologische Psychotherapie in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^art_6-2] festgelegt ist.
 
-<sup>3</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 1 und 2 dürfen ihren Beruf erst ausüben, wenn die Dienststelle Gesundheit die Erfüllung der entsprechenden Voraussetzungen bestätigt hat.
+<sup>3</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 1 und 2 dürfen ihren Beruf erst ausüben, wenn die Dienststelle Gesundheit die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. Die Dienststelle trägt die Meldung in das Register der Psychologieberufe ein.
 
-[^art_6-1]: SR 935.811. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_6-1]: Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
+[^art_6-2]: SR 935.01
 
 ## III. Vorschriften über die Berufsausübung
 
