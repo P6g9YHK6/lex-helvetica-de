@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [922.171](922.171%20Verordnung%20%C3%BCber%20die%20Regulierung%20des%20Steinwildbestands%20im%20Jahr%202011.md) | Verordnung über die Regulierung des Steinwildbestands im Jahr 2011 |  | 2005-07-01 | 2011-07-05 |
 | [922.21](922.21%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Tier-%20und%20Pflanzenwelt%20und%20%C3%BCber%20die%20Jagd%E2%80%A6%20%28AufsV%29.md) | Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei | AufsV | 2004-01-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
 | [922.212](922.212%20Verordnung%20ILFD%20%C3%BCber%20die%20Aufsichtsregionen%20f%C3%BCr%20die%20Tier-%20und%20Pflanzenwelt%2C%20die%20Jagd%E2%80%A6.md) | Verordnung ILFD über die Aufsichtsregionen für die Tier- und Pflanzenwelt, die Jagd und die Fischerei |  | 2005-01-01 | 2009-07-01 ([FR 2009_033](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/215/pdf_file)) |
+| [922.31](922.31%20Verordnung%20%C3%BCber%20die%20Wildruhezonen%20%28WrzV%29.md) | Verordnung über die Wildruhezonen | WrzV | 2013-12-01 | 2013-12-01 ([FR 2013_101](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3819/pdf_file)) |
 | [922.4](922.4%20Konkordat%20%C3%BCber%20die%20Aus%C3%BCbung%20und%20die%20Beaufsichtigung%20der%20Jagd.md) | Konkordat über die Ausübung und die Beaufsichtigung der Jagd |  | 1996-07-01 | 2006-07-01 ([FR 2007_084a](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3083/pdf_file)) |
 | [922.5](922.5%20Konkordat%20%C3%BCber%20die%20Jagd%20auf%20dem%20Neuenburgersee.md) | Konkordat über die Jagd auf dem Neuenburgersee |  | 1998-03-01 | 1998-03-01 ([FR BL/AGS 1998 f 234 / d 234](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10017/pdf_file)) |
 | [922.6](922.6%20Konkordat%20%C3%BCber%20die%20Jagd%20auf%20dem%20Murtensee.md) | Konkordat über die Jagd auf dem Murtensee |  | 1998-03-01 | 1998-03-01 |
