@@ -4,7 +4,7 @@ nr: "II C/1/3"
 title: "Verordnung über die Entschädigung von Spesen und Inkonvenienzen"
 short: "Spesen- und Inkonvenienzenverordnung, SpesenV"
 link: "https://www.lexfind.ch/fe/de/tol/7245"
-version_date: "2013-04-01"
+version_date: "2013-12-01"
 type: "Verordnung"
 in_force_since: "2013-04-01"
 source_format: "pdf"
@@ -14,7 +14,7 @@ source_format: "pdf"
 
 ## Verordnung über die Entschädigung von Spesen und Inkonvenienzen
 
-Vom 19. März 2013 (Stand 1. April 2013)
+Vom 19. März 2013 (Stand 1. Dezember 2013)
 
 (Vom Regierungsrat erlassen am 19. März 2013)
 
@@ -186,8 +186,28 @@ b. Verpflegungspauschale für Mitarbeitende Strassenunterhaltsdienst und Wildhü
 
 Art.  A1-2 Inkonvenienzen
 
-<sup>1</sup> Pauschale Pikettentschädigung gemäss Artikel 13: a. Sozialdienst: 160 Fr./Woche b. Staatsanwaltschaft: 250 Fr./Monat c. Umwelt und Energie: 200 Fr./Monat d. Wildhüter: 200 Fr./Monat e. Winterpikett Strassenunterhalt: 21 Fr./Tag f. Gefängnisaufsicht: 21 Fr./Tag
+<sup>1</sup> Pauschale Pikett- und Inkonvenienzentschädigung gemäss Artikel 13: * a. Sozialdienst: 160 Fr./Woche b. Staatsanwaltschaft: 250 Fr./Monat c. Umwelt und Energie: 200 Fr./Monat d. Wildhüter: 200 Fr./Monat e. Winterpikett Strassenunterhalt: 21 Fr./Tag f. Gefängnisaufsicht: 21 Fr./Tag g. * unvorhersehbare Arbeitseinsätze (Naturereignisse, Unfälle) ausserhalb der üblichen Arbeitszeit Strassenunterhalt: 21 Fr./Einsatz
 
 <sup>2</sup> Lohnzuschläge gemäss Artikel 14: a. angeordnete Abend- und Nachtarbeit (zwischen 20 und 6 Uhr): 7 Fr./Stunde b. angeordnete Arbeit an Samstagen, Sonn- und Feiertagen: 7 Fr./Stunde
 
+## II C/1/3
+
 Inkrafttreten: 1. April 2013
+
+## II C/1/3
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 03.12.2013 | 01.12.2013 | Art. A1-2 Abs. 1 | geändert | SBE 2013 46 |
+| 03.12.2013 | 01.12.2013 | Art. A1-2 Abs. 1, g. | eingefügt | SBE 2013 46 |
+
+## II C/1/3
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Art. A1-2 Abs. 1 | 03.12.2013 | 01.12.2013 | geändert | SBE 2013 46 |
+| Art. A1-2 Abs. 1, g. | 03.12.2013 | 01.12.2013 | eingefügt | SBE 2013 46 |
