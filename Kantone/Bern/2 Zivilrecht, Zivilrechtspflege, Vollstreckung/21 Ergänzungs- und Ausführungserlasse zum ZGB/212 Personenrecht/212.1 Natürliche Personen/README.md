@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [212.121](212.121%20Kantonale%20Zivilstandsverordnung%20%28KZStV%29.md) | Kantonale Zivilstandsverordnung | KZStV | 2005-01-01 | 2013-01-01 |
+| [212.121](212.121%20Kantonale%20Zivilstandsverordnung%20%28KZStV%29.md) | Kantonale Zivilstandsverordnung | KZStV | 2005-01-01 | 2013-12-23 |
