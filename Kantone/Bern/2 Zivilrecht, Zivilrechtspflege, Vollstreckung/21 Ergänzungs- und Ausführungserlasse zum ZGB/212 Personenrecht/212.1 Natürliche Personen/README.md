@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [212.121](212.121%20Verordnung%20%C3%BCber%20das%20Zivilstandswesen%20%28ZV%29.md) | Verordnung über das Zivilstandswesen | ZV | 2005-01-01 | 2013-01-01 |
+| [212.121](212.121%20Verordnung%20%C3%BCber%20das%20Zivilstandswesen%20%28ZV%29.md) | Verordnung über das Zivilstandswesen | ZV | 2005-01-01 | 2013-12-23 |
