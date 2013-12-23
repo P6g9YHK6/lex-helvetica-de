@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,4 @@
 | [0.814.291.2](0.814.291.2%20Protokoll%20von%201992%20zur%20%C3%84nderung%20des%20Internationalen%20%C3%9Cbereinkommens%20von%201969%E2%80%A6%20%281992%29.md) | Protokoll von 1992 vom 27. November 1992 zur Änderung des Internationalen Übereinkommens von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden (mit Anlage) |  | 1997-07-04 | 2011-04-08 ([AS 2011 1607](https://fedlex.data.admin.ch/eli/oc/2011/240)) |
 | [0.814.292](0.814.292%20Internationales%20%C3%9Cbereinkommen%20von%201992%20%C3%BCber%20die%20Errichtung%20eines%E2%80%A6%20%28Fonds%C3%BCbereinkommen%20von%201992%29.md) | Internationales Übereinkommen von 1992 vom 27. November 1992 über die Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden (Fondsübereinkommen von 1992) |  | 2006-10-10 | 2012-09-27 ([AS 2012 5795](https://fedlex.data.admin.ch/eli/oc/2012/673)) |
 | [0.814.293](0.814.293%20%C3%9Cbereinkommen%20zum%20Schutz%20der%20Meeresumwelt%20des%20Nordostatlantiks%20%281992%29.md) | Übereinkommen vom 22. September 1992 zum Schutz der Meeresumwelt des Nordostatlantiks (mit Anlagen und Anhängen) |  | 1998-03-25 | 1998-03-25 ([AS 2005 193](https://fedlex.data.admin.ch/eli/oc/2005/35)) |
+| [0.814.294](0.814.294%20Internationales%20%C3%9Cbereinkommen%20von%202001%20%C3%BCber%20die%20zivilrechtliche%20Haftung%E2%80%A6%20%282001%29.md) | Internationales Übereinkommen von 2001 vom 23. März 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden (mit Anhang) |  | 2013-12-24 | 2013-12-24 ([AS 2013 5527](https://fedlex.data.admin.ch/eli/oc/2013/888)) |
