@@ -3,8 +3,8 @@ sr: "700"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20121101/de"
-version_date: "2012-11-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20140101/de"
+version_date: "2014-01-01"
 type: "Bundesgesetz"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Raumplanungsgesetz, RPG)[^raumplanungsgesetz_rpg_1-1]
 
-vom 22. Juni 1979 (Stand am 1. November 2012)
+vom 22. Juni 1979 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -511,12 +511,14 @@ Bundesrecht
 
 <sup>2</sup> Kantone und Gemeinden sind zur Beschwerde berechtigt gegen Entscheide letzter kantonaler Instanzen über:
 
-- a. Entschädigungen als Folge von Eigentumsbeschränkungen (Art. 5);
-- b. die Zonenkonformität von Bauten und Anlagen ausserhalb der Bauzonen;
+- a. Entschädigungen als Folge von Eigentumsbeschränkungen (Art. 5); b. die Zonenkonformität von Bauten und Anlagen ausserhalb der Bauzonen;
 - c. Bewilligungen im Sinne der Artikel 24–24d und 37a.[^art_34-2]
+
+<sup>3</sup> Das Bundesamt für Landwirtschaft ist zur Beschwerde berechtigt gegen Entscheide über Vorhaben, die Fruchtfolgeflächen beanspruchen.[^art_34-3]
 
 [^art_34-1]: Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 [^art_34-2]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097). 
+[^art_34-3]: Eingefügt durch Anhang Ziff. 5 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075). 
 
 ## 6. Titel: Schlussbestimmungen
 
