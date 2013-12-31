@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [511.11](511.11%20Gesetz%20%C3%BCber%20die%20Kantonspolizei.md) | Gesetz über die Kantonspolizei |  | 1991-01-01 | 2013-01-01 ([SO GS 2012, 8](https://bgs.so.ch/api/de/change_documents/file_dictionaries/841/pdf_file)) |
+| [511.11](511.11%20Gesetz%20%C3%BCber%20die%20Kantonspolizei.md) | Gesetz über die Kantonspolizei |  | 1991-01-01 | 2014-01-01 ([SO GS 2013, 36](https://bgs.so.ch/api/de/change_documents/file_dictionaries/956/pdf_file)) |
 | [511.12](511.12%20Dienstreglement%20f%C3%BCr%20die%20Kantonspolizei.md) | Dienstreglement für die Kantonspolizei |  | 1991-09-01 | 2007-09-01 ([SO GS 102, 143](https://bgs.so.ch/api/de/change_documents/file_dictionaries/498/pdf_file)) |
 | [511.121](511.121%20Verordnung%20%C3%BCber%20die%20Dienstaufsicht%20und%20Kontrolle%20der%20T%C3%A4tigkeiten%E2%80%A6%20%28Dienstaufsichtsverordnung%29.md) | Verordnung über die Dienstaufsicht und Kontrolle der Tätigkeiten der Polizei Kanton Solothurn zur Wahrung der inneren Sicherheit | Dienstaufsichtsverordnung | 2013-01-01 | 2013-01-01 ([SO GS 2012, 31](https://bgs.so.ch/api/de/change_documents/file_dictionaries/858/pdf_file)) |
 | [511.13](511.13%20Verordnung%20%C3%BCber%20die%20polizeiliche%20Datenerhebung%2C%20-bearbeitung%20und%20%E2%80%93speicherung%20%28PolDaVO%29.md) | Verordnung über die polizeiliche Datenerhebung, -bearbeitung und –speicherung | PolDaVO | 2003-08-01 | 2003-08-01 ([SO GS 98, 82](https://bgs.so.ch/api/de/change_documents/file_dictionaries/123/pdf_file)) |
