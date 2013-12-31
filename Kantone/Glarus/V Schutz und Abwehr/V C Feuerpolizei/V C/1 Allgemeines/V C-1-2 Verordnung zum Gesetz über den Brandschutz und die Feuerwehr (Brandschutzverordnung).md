@@ -4,112 +4,249 @@ nr: "V C/1/2"
 title: "Verordnung zum Gesetz über den Brandschutz und die Feuerwehr"
 short: "Brandschutzverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.2"
-version_date: "2004-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2013-11-05"
 in_force_since: "2004-01-01"
 source_format: "lexwork"
 ---
 
-# Verordnung zum Brandschutzgesetz
+# Verordnung zum Gesetz über den Brandschutz und die Feuerwehr
 
-Vom 26.11.2003 (Stand 01.01.2004)
+(Brandschutzverordnung)
 
-(Erlassen vom Landrat am 26. November 2003)
+Vom 05.11.2013 (Stand 01.01.2014)
 
-## 1. Befreiung von der Feuerwehrpflicht
+Der Regierungsrat,
 
-### Art. 1 Grundsatz <a id="art-1"></a>
+gestützt auf Artikel 99 Buchstabe b der Verfassung des Kantons Glarus[^preamble-1] sowie des Gesetzes über den Brandschutz und die Feuerwehr (Brandschutzgesetz)[^preamble-2],
 
-<sup>1</sup> Von der Feuerwehrpflicht befreite Personen und deren Ehegatten haben weder Feuerwehrdienst zu leisten noch die Feuerwehrersatzabgabe zu entrichten.
+verordnet:
 
-### Art. 2 Grundsätzliche Befreiung <a id="art-2"></a>
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-2]: GS [V C/1/1](https://gesetze.gl.ch/data/V-C.1.1/de)
 
-<sup>1</sup> Von der Feuerwehrpflicht, im Sinne von Artikel 27 des Brandschutzgesetzes[^art_2-1], sind folgende Personen befreit:
+## 1. Allgemeines
 
-- a. Ehegatten von Personen, welche die Feuerwehrpflicht erfüllen;
-- b. Alleinerziehende mit Kindern bis zum erfüllten 14. Altersjahr;
-- c. Mitglieder des Regierungsrates und der Ratsschreiber;
-- d. Mitglieder der Gemeinderäte und die Gemeindeschreiber.
+### Art. 1 Organisation <a id="art-1"></a>
 
-[^art_2-1]: GS [V C/1/1](https://gesetze.gl.ch/data/V-C.1.1/de)
+<sup>1</sup> Die Glarnersach führt eine Abteilung Schadenverhütung (Prävention) und eine Abteilung Schadenbekämpfung (Intervention/Feuerwehrinspektorat), die für die Erfüllung der Aufgaben gemäss Brandschutzgesetz zuständig sind.
 
-### Art. 3 Weitere Befreiungen <a id="art-3"></a>
+### Art. 2 Delegation von Regelungen an die Glarnersach <a id="art-2"></a>
 
-<sup>1</sup> Das Feuerwehrinspektorat befreit Personen in begründeten Ausnahmefällen von der Feuerwehrpflicht, namentlich Personen, welche bei Feuerwehreinsätzen eine amtliche Tätigkeit auszuführen haben oder behinderungsbedingt dienstuntauglich sind.
+<sup>1</sup> Dem Verwaltungsrat der Glarnersach wird die Regelung folgender fachtechnischer Bereiche übertragen:
 
-## 2. Feuerwehrersatzabgabe
+- a. Ausrichtung von Beiträgen zur freiwilligen Verbesserung des vorbeugenden Brandschutzes und Objektschutzes gegen Naturgefahren an Gebäuden sowie Verbesserung von Löschwasserversorgungen;
+- b. Kontrolle und Reinigung von wärmetechnischen Anlagen;
+- c. Voraussetzungen für die Zulassungserteilung an Kaminfeger;
+- d. Organisation, Ausrüstung und Ausbildung der Feuerwehren;
+- e. Verrechnung von Feuerwehreinsätzen.
 
-### Art. 4 Berechnung der Ersatzabgabe <a id="art-4"></a>
+<sup>2</sup> Er kann anerkannte technische Regelwerke und Richtlinien gemäss Artikel 8 Absatz 3 des Brandschutzgesetzes für verbindlich erklären.
 
-<sup>1</sup> Massgebend für die Berechnung der Ersatzabgabe ist das steuerbare Reineinkommen nach Abzug der steuerfreien Beträge gemäss Artikel 33 des Steuergesetzes[^art_4-1].
+<sup>3</sup> In die Zulassungsbestimmungen für Kaminfeger ist die Aufgabe zur Kontrolle von Holzfeuerungsanlagen im Auftrag der Gemeinde aufzunehmen (Art. 4 Abs. 1 Verordnung zum kantonalen Umweltschutzgesetz)[^art_2-1].
 
-[^art_4-1]: GS [VI C/1/1](https://gesetze.gl.ch/data/VI-C.1.1/de)
+[^art_2-1]: GS [VIII B/1/4](https://gesetze.gl.ch/data/VIII-B.1.4/de)
 
-### Art. 5 Höhe der Ersatzabgabe <a id="art-5"></a>
+### Art. 3 Mitwirkung von Verwaltungsstellen <a id="art-3"></a>
+
+<sup>1</sup> Alle kantonalen Verwaltungsstellen sowie die Gemeinden haben der Glarnersach die zur Ausübung ihrer Tätigkeit gemäss Brandschutzgesetz erforderlichen Auszüge und Informationen zu erteilen.
+
+### Art. 4 Funktionsbezeichnungen <a id="art-4"></a>
+
+<sup>1</sup> Die in diesen Ausführungsbestimmungen genannten Funktionen beziehen sich stets auf beide Geschlechter.
+
+## 2. Schadenverhütung und -bekämpfung
+
+### Art. 5 Schutzmassnahmen <a id="art-5"></a>
+
+<sup>1</sup> Werden Brandschutzvorschriften nicht eingehalten, kann die Glarnersach die Benützung von Gebäuden oder Anlagen einschränken oder untersagen.
+
+<sup>2</sup> Sie kann Brandschutzauflagen für die Erstellung oder Änderung von Feuerungsanlagen, die keiner Baubewilligung bedürfen, erlassen.
+
+<sup>3</sup> Sie bewilligt und überwacht den Verkauf sowie die Lagerung von pyrotechnischen Gegenständen zu Vergnügungszwecken im Sinne von Artikel 44 des Bundesgesetzes über explosionsgefährliche Stoffe und informiert die Gemeinden über die erteilten Bewilligungen.
+
+### Art. 6 Feuerwehrkoordination Schweiz <a id="art-6"></a>
+
+<sup>1</sup> Die Ausgestaltung des Feuerwehrwesens im Kanton Glarus orientiert sich sinngemäss an den Vorgaben der Feuerwehrkoordination Schweiz (FKS).
+
+### Art. 7 Organisation der Feuerwehren <a id="art-7"></a>
+
+<sup>1</sup> Die Einsatzbereitschaft der Feuerwehren muss jederzeit sichergestellt sein.
+
+<sup>2</sup> Die zuständige Gemeindebehörde erlässt für ihre Feuerwehr ein Feuerwehrreglement. Dieses ist dem Feuerwehrinspektorat zur Genehmigung vorzulegen.
+
+<sup>3</sup> Die Bildung von gemeinsamen Feuerwehren ist mit dem Feuerwehrinspektorat zu koordinieren.
+
+### Art. 8 Ausrüstungen, Geräte und Fahrzeuge der Feuerwehr <a id="art-8"></a>
+
+<sup>1</sup> Das Feuerwehrinspektorat führt nach Rücksprache mit den Feuerwehren koordinierte Beschaffungen durch, wenn daraus wesentliche betriebliche, technische oder finanzielle Vorteile zu erwarten sind. Die Feuerwehren schliessen sich diesen Beschaffungen an.
+
+<sup>2</sup> Ausrüstungen, Geräte, Fahrzeuge und Magazine dienen ausschliesslich der Aufgabenerfüllung der Feuerwehren und dürfen nicht anderweitig verwendet werden. Über Ausnahmen, welche die Einsatzbereitschaft der Feuerwehr nicht beeinträchtigen, entscheidet der Feuerwehrkommandant.
+
+### Art. 9 Versicherungspflicht für Feuerwehren <a id="art-9"></a>
+
+<sup>1</sup> Die Gemeinden sorgen für folgende Versicherungen:
+
+- a. Haftpflichtversicherung der Feuerwehr;
+- b. Fahrhabeversicherung der Feuerwehr;
+- c. Zusatztaggeldversicherung für selbstständig erwerbende Feuerwehrdienstleistende;
+- d. Unfallversicherung der Feuerwehrdienstleistenden;
+- e. Haftpflicht- und Kaskoversicherung für Feuerwehrfahrzeuge;
+- f. Transportversicherung.
+
+## 3. Disziplinarwesen
+
+### Art. 10 Dispensationen <a id="art-10"></a>
+
+<sup>1</sup> Angehörige der Feuerwehr können durch den Kommandanten in folgenden Fällen von der Teilnahme an Übungen oder Einsätzen dispensiert werden:
+
+- a. Krankheit oder Unfall (Arztzeugnis);
+- b. Militärdienst (Marschbefehl);
+- c. öffentliche Ämter (Sitzungseinladung);
+- d. Todesfall in der Familie;
+- e. Fälle höherer Gewalt;
+- f. Schichtarbeit;
+- g. Ferien;
+- h. begründete zwingende Kantonsabwesenheit.
+
+<sup>2</sup> Gesuche um Dispensationen sind in der Regel im Voraus, spätestens aber innert Wochenfrist nach dem Versäumnis, mit Begründung und Belegen versehen schriftlich zu stellen.
+
+### Art. 11 Sanktionen <a id="art-11"></a>
+
+<sup>1</sup> Unentschuldigtes Fernbleiben von Übungen und Kursen sowie anderweitige Versäumnisse oder Pflichtverletzungen werden durch die zuständige Gemeindebehörde mit schriftlichem Verweis oder Busse geahndet.
+
+<sup>2</sup> Die Bussen entsprechen dem doppelten Sold der versäumten Übung bzw. bei Pflichtverletzungen maximal dem doppelten Tagessold. Sie werden von der zuständigen Gemeindeverwaltung eingezogen und der Spezialfinanzierung Feuerwehr zugewiesen.
+
+<sup>3</sup> Im Wiederholungsfall oder bei groben Widerhandlungen kann nach vorangegangenem schriftlichem Verweis durch die zuständige Gemeindebehörde der Ausschluss aus dem Feuerwehrdienst verfügt werden.
+
+<sup>4</sup> Vorbehalten bleiben die Strafbestimmungen gemäss Artikel 48 des Brandschutzgesetzes.
+
+## 4. Finanzen
+
+### 4.1. Brandschutzabgabe
+
+#### Art. 12 <a id="art-12"></a>
+
+<sup>1</sup> Die Berechnung der Brandschutzabgabe basiert auf den Versicherungssummen der abgabepflichtigen Gebäude.
+
+<sup>2</sup> Die Glarnersach (Gebäudeversicherung im Monopol) stellt die Versicherungssummen der bei ihr versicherten Gebäude zur Verfügung.
+
+<sup>3</sup> Für Gebäude, die nicht unter die Versicherungspflicht der Gebäudeversicherung im Monopol fallen, haben die Gebäudeeigentümer der Glarnersach die Versicherungssummen bekanntzugeben.
+
+### 4.2. Feuerwehrersatzabgabe
+
+#### Art. 13 Berechnung <a id="art-13"></a>
+
+<sup>1</sup> Massgebend für die Berechnung der Ersatzabgabe ist das Reineinkommen nach Abzug der steuerfreien Beträge (Sozialabzüge) gemäss Artikel 33 des Steuergesetzes[^art_13-1].
+
+[^art_13-1]: GS [VI C/1/1](https://gesetze.gl.ch/data/VI-C.1.1/de)
+
+#### Art. 14 Höhe der Ersatzabgabe <a id="art-14"></a>
 
 <sup>1</sup> Die Feuerwehrersatzabgabe beträgt bei einem steuerbaren Einkommen
 
-- a. Franken 0–6 000 · Franken 65.–
-- b. Franken 6 001–12 000 · Franken 85.–
-- c. Franken 12 001–18 000 · Franken 105.–
-- d. Franken 18 001–24 000 · Franken 125.–
-- e. Franken 24 001–30 000 · Franken 145.–
-- f. Franken 30 001–36 000 · Franken 165.–
-- g. Franken 36 001–42 000 · Franken 190.–
-- h. Franken 42 001–48 000 · Franken 210.–
-- i. Franken 48 001–54 000 · Franken 230.–
-- j. Franken 54 001–60 000 · Franken 250.–
-- k. Franken 60 001–66 000 · Franken 270.–
-- l. Franken 66 001–72 000 · Franken 295.–
-- m. ab Franken 72 001 · Franken 315.–
+- a. 0 bis 6'000 Franken · 80 Franken
+- b. 6'001 bis 12'000 Franken · 100 Franken
+- c. 12'001 bis 18'000 Franken · 125 Franken
+- d. 18'001 bis 24'000 Franken · 150 Franken
+- e. 24'001 bis 30'000 Franken · 175 Franken
+- f. 30'001 bis 36'000 Franken · 200 Franken
+- g. 36'001 bis 42'000 Franken · 230 Franken
+- h. 42'001 bis 48'000 Franken · 250 Franken
+- i. 48'001 bis 54'000 Franken · 275 Franken
+- j. 54'001 bis 60'000 Franken · 300 Franken
+- k. 60'001 bis 66'000 Franken · 325 Franken
+- l. 66'001 bis 72'000 Franken · 355 Franken
+- m. ab 72'001 Franken · 380 Franken
 
-### Art. 6 Bezug <a id="art-6"></a>
+#### Art. 15 Bezug Feuerwehrersatzabgabe <a id="art-15"></a>
 
-<sup>1</sup> Die Feuerwehrersatzabgabe wird aufgrund der Veranlagung für die ordentlichen Staats- und Gemeindesteuern des laufenden Jahres erhoben.
+<sup>1</sup> Die Feuerwehrersatzabgabe wird aufgrund der Veranlagung für die ordentlichen Kantons- und Gemeindesteuern des laufenden Jahres erhoben.
 
 <sup>2</sup> Verlegt eine ersatzpflichtige Person ihren Wohnsitz innerhalb des Kantons, so ist sie für das ganze Jahr in der bisherigen Wohngemeinde ersatzpflichtig.
 
 <sup>3</sup> Für den Bezug der Feuerwehrersatzabgabe finden die Vorschriften des Steuergesetzes sinngemäss Anwendung.
 
-<sup>4</sup> Die Steuerverwaltung überweist die Feuerwehrersatzabgabe gemäss dem vom Regierungsrat nach Artikel 39 des Brandschutzgesetzes jährlich festgelegten Schlüssel den Gemeinden und der Fachstelle für Brandschutz und Feuerwehr.
+<sup>4</sup> Die Steuerverwaltung überweist die Feuerwehrersatzabgabe gemäss dem vom Regierungsrat nach Artikel 39 des Brandschutzgesetzes jährlich festgelegten Schlüssel den Gemeinden und der Glarnersach.
 
-## 3. Brandschutzabgabe
+### 4.3. Solidaritätsausgleich
 
-### Art. 7 Berechnung <a id="art-7"></a>
+#### Art. 16 <a id="art-16"></a>
 
-<sup>1</sup> Die Berechnung der Brandschutzabgabe basiert auf den Versicherungswerten der abgabepflichtigen Gebäude.
+<sup>1</sup> Mit dem Solidaritätsausgleich werden die für das Feuerwehrwesen zur Verfügung stehenden Mittel so ausgeglichen, dass die Gemeinden Feuerwehren betreiben können, welche die geforderten Sicherheitsstandards erfüllen. Der Ausgleich erfolgt über Beiträge an die Deckung des Defizites der Spezialfinanzierung Feuerwehr, sofern diese:
 
-<sup>2</sup> Die Glarner Gebäudeversicherung stellt die Versicherungswerte der bei ihr versicherten Gebäude zur Verfügung. Für Gebäude, die nicht unter die Versicherungspflicht der Glarner Gebäudeversicherung fallen, haben die Gebäudeeigentümer der Fachstelle für Brandschutz und Feuerwehr die Versicherungswerte bekanntzugeben.
+- a. das Defizit nicht über eine Reserve «Verpflichtung Spezialfinanzierung» decken kann;
+- b. die Vorgaben des Brandschutzgesetzes erfüllt;
+- c. die Weisungen des Feuerwehrinspektorates befolgt.
 
-### Art. 8 Höhe der Brandschutzabgabe <a id="art-8"></a>
+## 5. Besoldungen und Entschädigungen
 
-<sup>1</sup> Die Brandschutzabgabe beträgt:
+### Art. 17 Besoldungsgrundsatz <a id="art-17"></a>
 
-- a. 10 Rappen je 1000 Franken Versicherungssumme für Hotels und industrielle Gebäude;
-- b. 15 Rappen je 1000 Franken Versicherungssumme für alle übrigen Gebäude.
+<sup>1</sup> Feuerwehrdienstleistende haben entsprechend ihrer Verantwortung, Funktion bzw. der Erfüllung ihres Pflichtenheftes und der Dienstart Anspruch auf Sold oder Entschädigung.
 
-<sup>2</sup> Für Betriebe, welche eine Betriebsfeuerwehr oder eine Betriebslöschgruppe nach den geltenden Brandschutzvorschriften betreiben, gelten folgende Ermässigungen:
+<sup>2</sup> Für die Freistellung von Arbeitnehmern für Ernstfalleinsätze und Kurse während nachgewiesenen Arbeitszeiten wird dem Arbeitgeber auf Rechnungsstellung hin eine Arbeitgeberentschädigung ausgerichtet. Entsprechendes gilt für Selbstständigerwerbende, die eine eigene Betriebsrechnung führen.
 
-- a. 25 Prozent für Betriebslöschgruppen;
-- b. 50 Prozent für Betriebsfeuerwehren.
+<sup>3</sup> Entschädigungen und Sold unterliegen grundsätzlich der Steuer- und AHV-Pflicht sowie im Einzelfall der UVG- und BVG-Pflicht gemäss den einschlägigen Bestimmungen.
 
-<sup>3</sup> Als Hotels und industrielle Gebäude gelten Gebäude gemäss den Bestimmungen von Artikel 10 der Verordnung zum Sachversicherungsgesetz[^art_8-1].
+### Art. 18 Anstellungsart <a id="art-18"></a>
 
-[^art_8-1]: GS [V D/1/2](https://gesetze.gl.ch/data/V-D.1.2/de)
+<sup>1</sup> Für Feuerwehrkommandanten und Materialverwalter sind, in Absprache mit dem Feuerwehrinspektorat, Teilzeit- oder Vollzeitpensen möglich. Die Entschädigung dieser Funktionen dürfen die Maximalwerte der im Anhang erwähnten Lohnbänder der Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals (Lohnverordnung)[^art_18-1] nicht um mehr als 20 Prozent überschreiten. Bei höherer Abweichung wird der Differenzbetrag dem Solidaritätsausgleich in Abzug gebracht.
 
-## 4. Uebergangs- und Schlussbestimmungen
+<sup>2</sup> Im Stundenansatz werden Funktionsträger für alle Aufgaben entschädigt, welche nicht gemäss Artikel 19 abgegolten werden. Kommandanten und Vizekommandanten werden zur Abgeltung von Bereitschaftdienst, Führungsaufwand und Verantwortungsübernahme mit mindestens 50 Stunden pauschal entschädigt, auch wenn der rapportierte Aufwand 50 Stunden nicht erreicht. Die Auszahlung erfolgt pro rata. Sämtliche zeitlichen Aufwendungen in der Funktion als Angehöriger der Feuerwehr sind der vorgesetzten Stelle monatlich schriftlich zu rapportieren.
 
-### Art. 9 Funktionsbezeichnungen <a id="art-9"></a>
+[^art_18-1]: GS [II C/1/1](https://gesetze.gl.ch/data/II-C.1.1/de)
 
-<sup>1</sup> Die in dieser Verordnung genannten Funktionen beziehen sich stets auf beide Geschlechter.
+### Art. 19 Entschädigungsart <a id="art-19"></a>
 
-### Art. 10 Aufhebung bisherigen Rechts <a id="art-10"></a>
+<sup>1</sup> Mit jährlicher Funktionsentschädigung pauschal entschädigt werden die Funktionsträger für ihre Aufgaben, welche nicht gemäss den Absätzen 2–6 dieses Artikels abgegolten werden.
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 20. Dezember 1995 zum Brandschutzgesetz aufgehoben.
+<sup>2</sup> Mit Übungssold entschädigt wird die Teilnahme an Übungen und für Rottenfahrten.
 
-### Art. 11 Inkrafttreten <a id="art-11"></a>
+<sup>3</sup> Mit Kurssold entschädigt wird die Teilnahme an angeordneten kantonalen, regionalen und schweizerischen Feuerwehrkursen.
 
-<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
+<sup>4</sup> Mit Einsatzsold entschädigt wird die Teilnahme an Ernstfalleinsätzen (Interventionseinsätze inkl. Falsch- und Fehlalarme), unabhängig von der Tageszeit.
 
-SBE IX/1
+<sup>5</sup> Mit Pikettsold entschädigt wird angeordneter Bereitschaftsdienst während sensiblen Zeiten (Wochenende, Feiertag usw.).
+
+<sup>6</sup> Für die Teilnahme an angeordneten Feuerwehrsitzungen werden Kommandanten und Vizekommandanten zum Stundenansatz, alle übrigen Feuerwehrdienstleistenden mit Übungssold entschädigt.
+
+### Art. 20 Erhebung und Auszahlung <a id="art-20"></a>
+
+<sup>1</sup> Sämtliche geleisteten Dienste sind durch das Kommando detailliert zu erheben und zu dokumentieren. Angebrochene Viertelstunden gelten ganz. Die Auszahlung für Teil- und Vollzeitpensen erfolgt monatlich. Alle übrigen Entschädigungen sind mindestens einmal jährlich auszurichten. Die Auszahlung erfolgt über die Gemeinde.
+
+### Art. 21 Entschädigungsansätze <a id="art-21"></a>
+
+<sup>1</sup> Für Feuerwehrdienstleistende und Arbeitgeber gelten folgende Entschädigungsansätze (alle Beträge in Franken):
+
+- a. Teilzeit oder Vollzeitpensum (Art. 18 Abs. 1)
+  - 1. Kommandant · Lohnband 10[^art_21-1]
+  - 2. Materialverwalter · Lohnband 6[^art_21-2]
+- b. Stundenansatz (Art. 18 Abs. 2)
+  - 1. Kommandant · 42.–
+  - 2. Kompaniekommandant Stützpunkt · 38.–
+  - 3. Kompaniekommandant · 35.–
+  - 4. Vizekommandant Stützpunkt · 32.–
+  - 5. Vizekommandant Kompanie · 30.–
+  - 6. Materialverwalter · 32.–
+  - 7. Gerätewart · 25.–[^art_21-3]
+- c. Funktionsentschädigung pro Jahr (Art. 19 Abs. 1)
+  - 1. Zugführer · 1500.–
+  - 2. Fachoffizier · 1000.–
+  - 3. Adjutant Stützpunkt · 2000.–
+  - 4. Adjutant Kompanie · 1500.–
+  - 5. Gruppenführer · 400.–
+- d. Übungssold pro Stunde (Art. 19 Abs. 2) · 20.–
+- e. Kurssold ganzer Tag (Art. 19 Abs. 3) · 280.–
+- f. Kurssold halber Tag (Art. 19 Abs. 3) · 140.–
+- g. Einsatzsold pro Stunde (Art. 19 Abs. 4) · 40.–
+- h. Pikettsold pro Stunde (Art. 19 Abs. 5) · 3.–
+- i. Arbeitgeberentschädigung maximal pro Stunde (Art. 17 Abs. 2) · 40.–[^art_21-4]
+
+[^art_21-1]: Lohnband gemäss Lohnverordnung
+[^art_21-2]: Lohnband gemäss Lohnverordnung
+[^art_21-3]: Entschädigung für Wartungsarbeiten nach ordentlichen Übungszeiten bzw. Interventionseinsätzen
+[^art_21-4]: In diesem Betrag sind allfällige gesetzliche Abgaben wie Mehrwertsteuer usw. enthalten.
+
+SBE 2013 42
