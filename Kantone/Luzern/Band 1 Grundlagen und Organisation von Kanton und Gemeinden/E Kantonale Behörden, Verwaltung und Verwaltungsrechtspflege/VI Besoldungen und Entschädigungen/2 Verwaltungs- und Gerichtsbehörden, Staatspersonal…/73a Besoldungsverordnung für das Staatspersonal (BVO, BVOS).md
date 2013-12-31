@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO, BVOS"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2013-06-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,16 +13,18 @@ source_format: "pdf"
 
 # Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. Juni 2013)
+## vom 24. September 2002* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_juni_2013-1],[^vom_24_september_2002_stand_1_juni_2013-2] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_januar_201-1],[^vom_24_september_2002_stand_1_januar_201-2]
+
+auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_juni_2013-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_24_september_2002_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
+[^vom_24_september_2002_stand_1_januar_201-1]: SRL Nr. 51
+[^vom_24_september_2002_stand_1_januar_201-2]: Fassung des Ingresses gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014 (G 2013 254). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -38,13 +40,15 @@ beschliesst:
 
 2
 
-Lohnauszahlung und Abrechnungen
+[^art_2-1]: Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
+
+### § 3[^art_3-1] Lohnauszahlung und Abrechnungen <a id="art-3"></a>
 
 <sup>1</sup> Der Jahreslohn wird in 13 gleichen Teilbeträgen ausbezahlt, zwei davon im Monat November.
 
 <sup>2</sup> Werden der Lohn, die Vergütungen oder die Spesen aufgrund der tatsächlich entstandenen Aufwendungen berechnet, hat die oder der Angestellte die entsprechenden Abrechnungen und Belege nach den Weisungen der zuständigen Behörde spätestens ein Jahr nach der Aufwendung einzureichen.
 
-[^art_2-1]: Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319). 
+[^art_3-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
 ### § 4[^art_4-1] <a id="art-4"></a>
 
@@ -318,23 +322,30 @@ Mietwert der Dienstwohnung Die Dienststelle Personal legt nach Rücksprache mit 
 
 [^art_32-1]: Eingefügt durch Änderung vom 14. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 375).
 
-### § 33 <a id="art-33"></a>
+### § 33[^art_33-1] Dienstaltersgeschenk <a id="art-33"></a>
 
-Dienstaltersgeschenk Stellt die zuständige Behörde fest, dass der Bezug des Dienstaltersgeschenks nicht in Form von Urlaub möglich ist, ist [^art_33-1]⁄<sup>48</sup> der Jahresbesoldung pro fünf Tage Dauer eines Dienstaltersgeschenks auszurichten.
+<sup>1</sup> Bei Teilzeitbeschäftigung besteht ein anteilmässiger Anspruch auf das Dienstaltersgeschenk.
 
-[^art_33-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+<sup>2</sup> In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen ganz oder teilweise in Form von Geld ausgerichtet werden. In diesem Fall ist [^art_33-2]⁄<sup>24</sup> der Jahresbesoldung oder ein entsprechender Teilbetrag davon als Dienstaltersgeschenk auszurichten. 13
 
-### § 34 <a id="art-34"></a>
+[^art_33-1]: Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014 (G 2013 254).
+[^art_33-2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
-Dienstjahre Die bis zum 31. Dezember 1989 anrechenbaren Dienstjahre werden nach dem bis zu diesem Zeitpunkt gültigen Recht berechnet. 13
+### § 34[^art_34-1] Dienstjahre <a id="art-34"></a>
 
-Leistungen im Todesfall
+<sup>1</sup> Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
+
+<sup>2</sup> Die bis zum 31. Dezember 1989 anrechenbaren Dienstjahre werden nach dem bis zu diesem Zeitpunkt gültigen Recht berechnet.
+
+[^art_34-1]: Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014 (G 2013 254).
+
+### § 35 Leistungen im Todesfall <a id="art-35"></a>
 
 <sup>1</sup> Stirbt eine Angestellte oder ein Angestellter, wird die Besoldung mit den Sozialzulagen für den Sterbemonat, mindestens aber 5000 Franken ausgerichtet. Bei Angestellten im Teilpensum bemisst sich diese Leistung nach dem Beschäftigungsgrad.
 
-<sup>2</sup> Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten.[^art_34-1]
+<sup>2</sup> Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten.[^art_35-1]
 
-[^art_34-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+[^art_35-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
 ### § 36 <a id="art-36"></a>
 
@@ -346,9 +357,9 @@ Prämien für die Nichtberufsunfallversicherung Die Prämien für die Nichtberuf
 
 ### § 38 Abtretung und Verpfändung von Besoldungsforderungen <a id="art-38"></a>
 
-<sup>1</sup> Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^art_38-1] unpfändbaren Betrag fest.
+<sup>1</sup> Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^art_38-1] unpfändbaren Betrag fest. 14
 
-<sup>2</sup> Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung anderer Verbindlichkeiten sind nichtig. 14
+<sup>2</sup> Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung anderer Verbindlichkeiten sind nichtig.
 
 [^art_38-1]: SR 281.1
 
