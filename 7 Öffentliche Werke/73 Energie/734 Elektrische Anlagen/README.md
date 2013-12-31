@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [734.1](734.1%20Verordnung%20%C3%BCber%20elektrische%20Schwachstromanlagen%20%28Schwachstromverordnung%29.md) | Verordnung vom 30. März 1994 über elektrische Schwachstromanlagen (Schwachstromverordnung) |  | 1994-06-01 | 2012-07-01 ([AS 2011 6233](https://fedlex.data.admin.ch/eli/oc/2011/874)) |
 | [734.2](734.2%20Verordnung%20%C3%BCber%20elektrische%20Starkstromanlagen%20%28Starkstromverordnung%29.md) | Verordnung vom 30. März 1994 über elektrische Starkstromanlagen (Starkstromverordnung) |  | 1994-06-01 | 2012-07-01 ([AS 2011 6233](https://fedlex.data.admin.ch/eli/oc/2011/874)) |
 | [734.24](734.24%20Verordnung%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Starkstrominspektorat%20%28ESTI-Verordnung%29.md) | Verordnung vom 7. Dezember 1992 über das Eidgenössische Starkstrominspektorat (ESTI-Verordnung) |  | 1993-01-01 | 2013-12-01 ([AS 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
+| [734.241](734.241%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Untersuchungskompetenzen%20in%20Verwaltungsstrafverfahren%E2%80%A6.md) | Verordnung des UVEK vom 12. November 2013 über die Übertragung von Untersuchungskompetenzen in Verwaltungsstrafverfahren an das Eidgenössische Starkstrominspektorat |  | 2014-01-01 | 2014-01-01 ([AS 2013 4075](https://fedlex.data.admin.ch/eli/oc/2013/743)) |
 | [734.25](734.25%20Verordnung%20%C3%BCber%20das%20Plangenehmigungsverfahren%20f%C3%BCr%20elektrische%20Anlagen%20%28VPeA%29.md) | Verordnung vom 2. Februar 2000 über das Plangenehmigungsverfahren für elektrische Anlagen (VPeA) | VPeA | 2000-03-01 | 2013-12-01 ([AS 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
 | [734.26](734.26%20Verordnung%20%C3%BCber%20elektrische%20Niederspannungserzeugnisse%20%28NEV%29.md) | Verordnung vom 9. April 1997 über elektrische Niederspannungserzeugnisse (NEV) | NEV | 1997-05-01 | 2013-12-01 ([AS 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
 | [734.27](734.27%20Verordnung%20%C3%BCber%20elektrische%20Niederspannungsinstallationen%20%28Niederspannungs-Installationsverordnung%E2%80%A6.md) | Verordnung vom 7. November 2001 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV) | NIV | 2002-01-01 | 2013-12-01 ([AS 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
