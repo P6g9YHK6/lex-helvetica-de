@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [649.31](649.31%20Zusatzvertrag%20zum%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20das%20TSM%E2%80%A6.md) | Zusatzvertrag zum Vertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft vom 11./12. März 2002 über das TSM Schulzentrum für Kinder und Jugendliche mit Behinderungen in Münchenstein über die Abgeltung der Leistungen des TSM Schulzentrums |  | 2005-01-01 | 2005-01-01 |
 | [649.6](649.6%20Interregionale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20ausseruniversit%C3%A4re%E2%80%A6%20%28Fachschulvereinbarung%29.md) | Interregionale Vereinbarung über Beiträge an ausseruniversitäre Bildungsanstalten im tertiären Bereich | Fachschulvereinbarung | 1994-08-01 | 1994-08-01 |
 | [649.611](649.611%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
+| [649.612](649.612%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-01-01 | 2014-01-01 ([BL 2015.099](https://bl.clex.ch/api/de/change_documents/file_dictionaries/241/pdf_file)) |
 | [649.7](649.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen | Diplomanerkennungsvereinbarung | 1995-01-01 | 2013-01-01 |
 | [649.71](649.71%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) |  | 2009-05-14 | 2009-05-14 |
 | [649.711](649.711%20Anerkennungsreglemente%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29.md) | Anerkennungsreglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) |  | 2010-08-13 | 2012-09-01 |
