@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.210.10](172.210.10%20Organisationsverordnung%20f%C3%BCr%20die%20Bundeskanzlei%20%28OV-BK%29.md) | Organisationsverordnung vom 29. Oktober 2008 für die Bundeskanzlei (OV-BK) | OV-BK | 2009-01-01 | 2013-01-01 ([AS 2012 6457](https://fedlex.data.admin.ch/eli/oc/2012/771)) |
+| [172.210.10](172.210.10%20Organisationsverordnung%20f%C3%BCr%20die%20Bundeskanzlei%20%28OV-BK%29.md) | Organisationsverordnung vom 29. Oktober 2008 für die Bundeskanzlei (OV-BK) | OV-BK | 2009-01-01 | 2014-01-01 ([AS 2013 4553](https://fedlex.data.admin.ch/eli/oc/2013/811)) |
