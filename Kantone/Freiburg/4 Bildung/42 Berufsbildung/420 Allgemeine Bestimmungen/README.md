@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [420.1](420.1%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28BBiG%29.md) | Gesetz über die Berufsbildung | BBiG | 2005-01-01 | 2013-01-01 ([FR 2012_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3433/pdf_file)) |
 | [420.11](420.11%20Reglement%20%C3%BCber%20die%20Berufsbildung%20%28BBiR%29.md) | Reglement über die Berufsbildung | BBiR | 2004-01-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
 | [420.16](420.16%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20in%20der%20Berufsbildung%20%28GEBV%29.md) | Verordnung über die Gebühren und Entschädigungen in der Berufsbildung | GEBV | 2012-08-01 | 2012-08-01 ([FR 2012_057](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3457/pdf_file)) |
-| [420.18](420.18%20Reglement%20%C3%BCber%20eine%20Massnahme%20zur%20Unterst%C3%BCtzung%20von%20Jugendlichen%2C%20die%20noch%20keine%20L%C3%B6sung%20f%C3%BCr%20ihre%E2%80%A6.md) | Reglement über eine Massnahme zur Unterstützung von Jugendlichen, die noch keine Lösung für ihre Berufsbildung haben |  | 2011-07-01 | 2011-07-01 |
 | [420.24](420.24%20Reglement%20f%C3%BCr%20das%20Lehrpersonal%2C%20das%20der%20Volkswirtschafts-%20und%20Berufsbildungsdirektion%E2%80%A6%20%28LPR%20VWBD%29.md) | Reglement für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion untersteht | LPR VWBD | 1996-07-01 | 2011-09-01 ([FR 2011_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3207/pdf_file)) |
 | [420.8](420.8%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2002-08-01 | 2007-08-01 |
 | [420.81](420.81%20Statuten%20der%20Vereinigung%20des%20Kantonalen%20Berufsbildungszentrums.md) | Statuten der Vereinigung des Kantonalen Berufsbildungszentrums |  | 2010-08-17 | 2010-08-17 ([FR 2010_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/359/pdf_file)) |
