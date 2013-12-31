@@ -4,7 +4,7 @@ nr: "805"
 title: "Medizinalberufeverordnung"
 short: "MbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/805"
-version_date: "2013-12-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1995-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 805 Verordnung über die universitären Medizinalberufe 
 
-## vom 28. April 2009* (Stand 1. Dezember 2013)
+## vom 28. April 2009* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 32 Absatz 4, 33–35, 42 Absatz 1 und 43 Absatz 3 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_dezember_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23 Absatz 2, 32 Absatz 4, 33–35, 42 Absatz 1 und 43 Absatz 3 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_januar_2014-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_april_2009_stand_1_dezember_2013-1]: SRL Nr. 800
+[^vom_28_april_2009_stand_1_januar_2014-1]: SRL Nr. 800
 
 ## I. Allgemeine Bestimmungen
 
@@ -37,24 +37,24 @@ Universitäre Medizinalberufe sind Arzt oder Ärztin, Zahnarzt oder Zahnärztin,
 
 ### Zuständigkeiten
 
-### kern, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und Chiropraktoren, -ärzten.[^kern_zahnärztinnen_und_ärzten_sowie_chir-1]
-
-[^kern_zahnärztinnen_und_ärzten_sowie_chir-1]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+### kern, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und Chiropraktoren,
 
 #### § 3 <a id="art-3"></a>
 
 <sup>1</sup> Für Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertreter- und der Assistentenbewilligung sowie der Führung einer Zweigpraxis sind zuständig a. die Dienststelle Gesundheit bei Ärztinnen und Ärzten, Apothekerinnen und Apothe-
 
-b. die Dienststelle Lebensmittelkontrolle und Veterinärwesen bei Tierärztinnen und
+b. der Veterinärdienst[^art_3-1] bei Tierärztinnen und -ärzten.[^art_3-2]
 
-<sup>2</sup> Die zuständige Dienststelle gemäss Absatz 1 ist zudem für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005[^art_3-1] zuständig. Sie meldet dem Eidgenössischen Departement des Innern die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur selbständigen Berufsausübung, insbesondere jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen.[^art_3-2]
+<sup>2</sup> Die zuständige Dienststelle gemäss Absatz 1 ist zudem für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005[^art_3-3] zuständig. Sie meldet dem Eidgenössischen Departement des Innern die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur selbständigen Berufsausübung, insbesondere jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen.[^art_3-4]
 
-<sup>3</sup> Für die Befreiung von Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie von Chiropraktorinnen und Chiropraktoren vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches [^art_3-3] ist die Dienststelle Gesundheit zuständig.[^art_3-4]
+<sup>3</sup> Für die Befreiung von Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie von Chiropraktorinnen und Chiropraktoren vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches [^art_3-5] ist die Dienststelle Gesundheit zuständig.[^art_3-6]
 
-[^art_3-1]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_3-2]: Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
-[^art_3-3]: SR 311.0
-[^art_3-4]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+[^art_3-1]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 3 und 4 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt. 
+[^art_3-2]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+[^art_3-3]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-4]: Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
+[^art_3-5]: SR 311.0
+[^art_3-6]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 
 ### 3
 
