@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [322.110](322.110%20Kantonsratsbeschluss%20%C3%BCber%20den%20B%C3%BCrgschaftsfonds%20des%20Kantons%20Schwyz.md) | Kantonsratsbeschluss über den Bürgschaftsfonds des Kantons Schwyz |  | 1997-05-01 | 1997-05-01 |
+| [322.110](322.110%20Gesetz%20%C3%BCber%20den%20B%C3%BCrgschaftsfonds%20des%20Kantons%20Schwyz.md) | Gesetz über den Bürgschaftsfonds des Kantons Schwyz |  | 1997-05-01 | 2014-01-01 |
