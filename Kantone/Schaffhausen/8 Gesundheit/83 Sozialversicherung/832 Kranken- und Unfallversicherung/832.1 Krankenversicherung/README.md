@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [832.100](832.100%20Krankenversicherungsgesetz.md) | Krankenversicherungsgesetz |  | 1995-01-01 | 2008-01-01 |
-| [832.110](832.110%20Dekret%20%C3%BCber%20den%20Vollzug%20des%20Krankenversicherungsgesetzes.md) | Dekret über den Vollzug des Krankenversicherungsgesetzes |  | 2005-01-01 | 2012-01-01 |
-| [832.111](832.111%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Krankenversicherungsgesetzes.md) | Verordnung über den Vollzug des Krankenversicherungsgesetzes |  | 2006-01-01 | 2013-01-01 |
+| [832.110](832.110%20Dekret%20%C3%BCber%20den%20Vollzug%20des%20Krankenversicherungsgesetzes.md) | Dekret über den Vollzug des Krankenversicherungsgesetzes |  | 2005-01-01 | 2014-01-01 |
+| [832.111](832.111%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Krankenversicherungsgesetzes.md) | Verordnung über den Vollzug des Krankenversicherungsgesetzes |  | 2006-01-01 | 2014-01-01 |
