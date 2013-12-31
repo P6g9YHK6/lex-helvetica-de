@@ -4,7 +4,7 @@ nr: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 short: "AGG"
 link: "https://srl.lu.ch/app/de/texts_of_law/275"
-version_date: "2013-06-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2010-12-14"
 in_force_since: "2008-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 275 Verordnung über die Staatsanwaltschaft 
 
-## vom 14. Dezember 2010* (Stand 1. Juni 2013)
+## vom 14. Dezember 2010* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^vom_14_dezember_2010_stand_1_juni_2013-1], auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^vom_14_dezember_2010_stand_1_juni_2013-2] und auf Artikel 14 Absatz 2 der Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006[^vom_14_dezember_2010_stand_1_juni_2013-3], auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010 (JusG)[^vom_14_dezember_2010_stand_1_januar_2014-1], auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^vom_14_dezember_2010_stand_1_januar_2014-2] und auf Artikel 14 Absatz 2 der Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006[^vom_14_dezember_2010_stand_1_januar_2014-3], auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_14_dezember_2010_stand_1_juni_2013-1]: SRL Nr. 260 (G 2010 129)
-[^vom_14_dezember_2010_stand_1_juni_2013-2]: SR 311.0
-[^vom_14_dezember_2010_stand_1_juni_2013-3]: SR 331
+[^vom_14_dezember_2010_stand_1_januar_2014-1]: SRL Nr. 260 (G 2010 129). Gemäss Kantonaler Betäubungsmittelverordnung vom 3. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2013 624), wurden im Ingress sowie in den §§ 4, 5 und 7 der Titel und die Abkürzung «Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 (OGB)» in «Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010 (JusG)» abgeändert. 
+[^vom_14_dezember_2010_stand_1_januar_2014-2]: SR 311.0
+[^vom_14_dezember_2010_stand_1_januar_2014-3]: SR 331
 
 ## I. Gliederung und Leitung
 
@@ -61,7 +61,7 @@ Geschäftsleitung
 
 <sup>1</sup> Die Abteilung Spezialdelikte bearbeitet insbesondere Fälle aus dem Gebiet des kaufmännischen und wirtschaftlichen Verkehrs sowie der schweren Betäubungsmittel- und Vermögenskriminalität, die umfangreiche Untersuchungen erfordern oder in rechtlicher oder tatsächlicher Hinsicht komplex sind.
 
-<sup>2</sup> Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^art_5-1] zu erledigen sind (§ 71 OGB).[^art_5-2]
+<sup>2</sup> Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^art_5-1] zu erledigen sind (§ 71 JusG).[^art_5-2]
 
 <sup>3</sup> Die übrigen Abteilungen bearbeiten die Fälle ihres Gebietes, soweit sie nicht von der Abteilung Spezialdelikte und der Jugendanwaltschaft erledigt werden, und weitere von der Oberstaatsanwaltschaft zugewiesene Geschäfte.
 
@@ -116,8 +116,6 @@ Aufgaben der Zentralen Dienste
 
 #### § 11 <a id="art-11"></a>
 
-<sup>2</sup> Der Übertretungsstrafrichter oder die Übertretungsstrafrichterin bei den Zentralen Diensten verwaltet die Ordnungsbussenverfahren und entscheidet in klaren Fällen. Er oder sie übermittelt die Akten der zuständigen Abteilung der Staatsanwaltschaft, insbesondere wenn weiter gehende Untersuchungshandlungen erforderlich sind.
-
 #### § 12 <a id="art-12"></a>
 
 Strafregisterdaten
@@ -146,11 +144,11 @@ Luzerner Polizei
 
 6
 
-a. das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Verhaltens beschuldigt wird, welche ihre Lehrtätigkeit beeinträchtigen könnte, b. die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 2005<sup>9</sup> eines strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten, c. die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet, d. das Gesundheits- und Sozialdepartement, wenn eine Person, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989<sup>10</sup> betreut wird, eines strafbaren Verhaltens beschuldigt wird, welches den Betreuungsauftrag beeinträchtigen könnte<sup>11</sup>.
+bung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,<sup>11</sup> c. die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet, d. das Gesundheits- und Sozialdepartement, wenn eine Person, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989<sup>12</sup> betreut wird, eines strafbaren Verhaltens beschuldigt wird, welches den Betreuungsauftrag beeinträchtigen könnte<sup>13</sup>.
 
 <sup>2</sup> Der Luzerner Polizei ist in der Regel durch Entscheid mitzuteilen, wie das Strafverfahren erledigt wurde, wenn die Polizei a. Massnahmen zu vollziehen hat, b. in gewerblichen und anderen Angelegenheiten als Bewilligungs- und Kontrollbehörde Strafanzeige eingereicht hat oder gestützt auf Strafentscheide verwaltungsrechtliche Massnahmen anordnen kann. In den übrigen Fällen kann die Staatsanwaltschaft die Polizei auf Anfrage hin über die ergangenen Strafentscheide informieren.
 
-<sup>3</sup> Die Staatsanwaltschaft informiert die Luzerner Polizei über Fälle gemäss Artikel 13 Absatz 1e und f der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009<sup>12</sup>.<sup>13</sup>
+<sup>3</sup> Die Staatsanwaltschaft informiert die Luzerner Polizei über Fälle gemäss Artikel 13 Absatz 1e und f der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009<sup>14</sup>.<sup>15</sup>
 
 ## V. Aufsicht
 
@@ -162,17 +160,17 @@ Zusammenarbeit der Aufsichtsbehörden
 
 <sup>1</sup> Die Aufsichtsbehörden informieren sich gegenseitig über wichtige aufsichtsrechtliche Belange.
 
-<sup>9</sup> <sup>SRL Nr. 800</sup>
-
-<sup>10</sup> <sup>SRL Nr. 892</sup>
-
-<sup>11</sup> <sup>Eingefügt durch Änderung vom 27. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 319).</sup>
-
-<sup>12</sup> <sup>SRL Nr. 354</sup>
-
-<sup>13</sup> <sup>Eingefügt durch Änderung vom 21. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 47).</sup>
-
 <sup>2</sup> Das Justiz- und Sicherheitsdepartement ist insbesondere zu informieren, wenn Anhaltspunkte dafür bestehen, dass Angehörige der Strafverfolgungsbehörden in Ermittlungs- oder Untersuchungsverfahren dienstrechtliche Pflichten verletzt haben. Das Departement kann dem Regierungsrat die Einleitung einer Administrativuntersuchung beantragen.
+
+<sup>11</sup> <sup>Fassung gemäss Kantonaler Betäubungsmittelverordnung vom 3. Dezember 2013, in Kraft seit dem</sup> 1. Januar 2014 (G 2013 624).
+
+<sup>12</sup> <sup>SRL Nr. 892</sup>
+
+<sup>13</sup> <sup>Eingefügt durch Änderung vom 27. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 319).</sup>
+
+<sup>14</sup> <sup>SRL Nr. 354</sup>
+
+<sup>15</sup> <sup>Eingefügt durch Änderung vom 21. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 47).</sup>
 
 #### § 16 <a id="art-16"></a>
 
@@ -217,7 +215,7 @@ Aufhebung eines Erlasses Die Kantonale Verordnung zur eidgenössischen Verordnun
 
 9
 
-Anhang<sup>18</sup>
+Anhang<sup>20</sup>
 
 ## Zuteilung der Gemeinden zu den Abteilungen (§ 1 Abs. 2) 
 
@@ -255,4 +253,4 @@ Abteilung 3 (Sitz Sursee)
 | Escholzmatt-Marbach Menznau | Schüpfheim |
 | Ettiswil | Nebikon | Sempach |
 
-<sup>18</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup>
+<sup>20</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup>
