@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -26,4 +26,3 @@
 | [0.784.404](0.784.404%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20Verh%C3%BCtung%20von%20Rundfunksendungen%20von%20Stationen%20ausserhalb%E2%80%A6%20%281965%29.md) | Europäisches Übereinkommen vom 22. Januar 1965 zur Verhütung von Rundfunksendungen von Stationen ausserhalb nationaler Hoheitsgebiete |  | 1976-09-19 | 2005-10-07 ([AS 1976 1948](https://fedlex.data.admin.ch/eli/oc/1976/1948_1948_1948)) |
 | [0.784.405](0.784.405%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20das%20grenz%C3%BCberschreitende%20Fernsehen%20%281989%29.md) | Europäisches Übereinkommen vom 5. Mai 1989 über das grenzüberschreitende Fernsehen (mit Anhang) |  | 1989-05-05 | 2013-07-10 ([AS 1993 1076](https://fedlex.data.admin.ch/eli/oc/1993/1076_1076_1076)) |
 | [0.784.405.1](0.784.405.1%20Protokoll%20zur%20%C3%84nderung%20des%20%C3%9Cbereinkommens%20%C3%BCber%20das%20grenz%C3%BCberschreitende%20Fernsehen%20%281998%29.md) | Protokoll vom 1. Oktober 1998 zur Änderung des Übereinkommens über das grenzüberschreitende Fernsehen |  | 2002-03-01 | 2013-10-29 ([AS 2002 3129](https://fedlex.data.admin.ch/eli/oc/2002/463)) |
-| [0.784.405.226.8](0.784.405.226.8%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20im%20audiovisuellen%20Bereich%20zur%20Festlegung%E2%80%A6%20%282007%29.md) | Abkommen vom 11. Oktober 2007 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft im audiovisuellen Bereich zur Festlegung der Voraussetzungen und Bedingungen für die Beteiligung der Schweizerischen Eidgenossenschaft am Gemeinschaftsprogramm MEDIA 2007 (mit Anhängen und Schlussakte) |  | 2007-09-01 | 2011-01-22 ([AS 2010 3497](https://fedlex.data.admin.ch/eli/oc/2010/491)) |
