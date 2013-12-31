@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [151.11](151.11%20Gemeindegesetz.md) | Gemeindegesetz |  | 1998-06-07 | 2011-01-01 |
+| [151.11](151.11%20Gemeindegesetz.md) | Gemeindegesetz |  | 1998-06-07 | 2014-01-01 |
