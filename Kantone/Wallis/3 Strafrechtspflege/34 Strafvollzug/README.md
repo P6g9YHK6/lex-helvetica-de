@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [343.301](343.301%20Reglement%20%C3%BCber%20die%20Stiftung%20der%20lateinischen%20Schweiz%20Pilotprojekte%20-%20Sucht.md) | Reglement über die Stiftung der lateinischen Schweiz Pilotprojekte - Sucht |  | 1989-01-01 | 1989-01-01 |
 | [343.310](343.310%20Reglement%20%C3%BCber%20die%20Liste%20der%20Anstalten%20f%C3%BCr%20den%20Vollzug%20der%20strafrechtlichen%20Freiheitsentz%C3%BCge.md) | Reglement über die Liste der Anstalten für den Vollzug der strafrechtlichen Freiheitsentzüge |  | 2008-12-26 | 2011-01-01 |
 | [343.4](343.4%20Konkordat%20%C3%BCber%20den%20Vollzug%20der%20strafrechtlichen%20Einschliessung%E2%80%A6%20%28und%20teilweise%20aus%20dem%20Kanton%20Tessin%29.md) | Konkordat über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin) | Konkordat über die strafrechtliche Einschliessung Jugendlicher | 2007-01-01 | 2007-01-01 |
+| [343.400](343.400%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Ausgangsbewilligungen%20f%C3%BCr%20minderj%C3%A4hrige%20Verurteilte.md) | Reglement über die Gewährung von Ausgangsbewilligungen für minderjährige Verurteilte |  | 2014-01-01 | 2014-01-01 |
