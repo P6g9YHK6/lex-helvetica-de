@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -14,3 +14,4 @@
 | [554](554%20Unterhaltungsgewerbe/) | Unterhaltungsgewerbe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="554%20Unterhaltungsgewerbe/554.1%20Kinogesetz.md">554.1</a> Kinogesetz<br>📄 <a href="554%20Unterhaltungsgewerbe/554.3%20Gesetz%20%C3%BCber%20Spielger%C3%A4te%20und%20Spiellokale%20%28GSS%29.md">554.3</a> Gesetz über Spielgeräte und Spiellokale<br>📄 <a href="554%20Unterhaltungsgewerbe/554.31%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20Spielger%C3%A4te%20und%20Spiellokale.md">554.31</a> Vollzugsverordnung zum Gesetz über Spielgeräte und Spiellokale</details> |
 | [555](555%20Pfandleihgewerbe/) | Pfandleihgewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="555%20Pfandleihgewerbe/555.1%20Gesetz%20%C3%BCber%20das%20Pfandleihgewerbe.md">555.1</a> Gesetz über das Pfandleihgewerbe</details> |
 | [556](556%20Kreditwesen/) | Kreditwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="556%20Kreditwesen/556.11%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Konsumkredit.md">556.11</a> Verordnung zur Bundesgesetzgebung über den Konsumkredit</details> |
+| [559](559%20Weitere%20Gewerbe/) | Weitere Gewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="559%20Weitere%20Gewerbe/559.11%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Risikoaktivit%C3%A4ten.md">559.11</a> Verordnung zur Bundesgesetzgebung über Risikoaktivitäten</details> |
