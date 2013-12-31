@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,4 @@
 | [651.111](651.111%20Verordnung%20zum%20Steuergesetz%20%28StGV%29.md) | Verordnung zum Steuergesetz | StGV | 2005-09-01 | 2013-01-01 ([AG 2012/6-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/414/pdf_file)) |
 | [651.212](651.212%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke%20%28VBG%29.md) | Verordnung über die Bewertung der Grundstücke | VBG | 2003-01-01 | 2003-01-01 |
 | [651.271](651.271%20Verordnung%20%C3%BCber%20das%20Nachlassinventar.md) | Verordnung über das Nachlassinventar |  | 2005-09-01 | 2013-01-01 ([AG 2012/6-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/414/pdf_file)) |
-| [651.311](651.311%20Verordnung%20%C3%BCber%20Skonto%2C%20Verg%C3%BCtungs-%20und%20Verzugszinsen%20%28Zinsverordnung%29.md) | Verordnung über Skonto, Vergütungs- und Verzugszinsen | Zinsverordnung | 2006-01-01 | 2013-01-01 |
-| [651.711](651.711%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20%28QStV-AG%29.md) | Verordnung über die Quellensteuer | QStV-AG | 2006-01-01 | 2013-01-01 |
+| [651.711](651.711%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20%28QStV-AG%29.md) | Verordnung über die Quellensteuer | QStV-AG | 2006-01-01 | 2014-01-01 |
