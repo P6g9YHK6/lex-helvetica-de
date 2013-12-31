@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [562.300](562.300%20Gesetz%20%C3%BCber%20die%20Basler%20Herbstmesse.md) | Gesetz über die Basler Herbstmesse |  | 2012-05-30 | 2014-01-01 |
 | [562.320](562.320%20Verordnung%20betreffend%20Messen%20und%20M%C3%A4rkte%20in%20der%20Stadt%20Basel.md) | Verordnung betreffend Messen und Märkte in der Stadt Basel |  | 2003-06-22 | 2014-01-01 |
-| [562.350](562.350%20Geb%C3%BChrenverordnung%20betreffend%20Messen%20und%20M%C3%A4rkte%20in%20der%20Stadt%20Basel.md) | Gebührenverordnung betreffend Messen und Märkte in der Stadt Basel |  | 2000-04-02 | 2010-01-01 |
+| [562.350](562.350%20Geb%C3%BChrenverordnung%20betreffend%20Messen%20und%20M%C3%A4rkte%20in%20der%20Stadt%20Basel.md) | Gebührenverordnung betreffend Messen und Märkte in der Stadt Basel |  | 2000-04-02 | 2014-01-01 |
 | [562.360](562.360%20Reglement%20%C3%BCber%20die%20Stammbeschickung%20an%20der%20Basler%20Herbstmesse%20und%20am%20Weihnachtsmarkt.md) | Reglement über die Stammbeschickung an der Basler Herbstmesse und am Weihnachtsmarkt |  | 2007-04-22 | 2010-04-29 |
 | [562.400](562.400%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20das%20Gewerbe%20der%20Reisenden.md) | Verordnung über die Einführung des Bundesgesetzes über das Gewerbe der Reisenden |  | 2011-01-16 | 2011-01-16 |
 | [562.530](562.530%20Verordnung%20zum%20Tr%C3%B6del-%20und%20Pfandleihgewerbe%20%28Tr%C3%B6del-%20und%20Pfandleihverordnung%2C%20TPV%29.md) | Verordnung zum Trödel- und Pfandleihgewerbe | Trödel- und Pfandleihverordnung, TPV | 2002-09-01 | 2011-07-01 |
