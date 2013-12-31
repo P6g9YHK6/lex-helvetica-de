@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
 
 ## Erlasse
 
@@ -30,6 +30,7 @@
 | [540h](540h%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%C2%ABInternationales%20Logistik-%2C%20Transport-%20und%20Vertriebsrecht%E2%80%A6.md) | Reglement über den Zertifikatsstudiengang «Internationales Logistik-, Transport- und Vertriebsrecht (CAS Cargo)» |  | 2013-01-01 | 2013-01-01 |
 | [540i](540i%20Reglement%20%C3%BCber%20den%20Zertifikatsstudiengang%20%C2%ABArbitration%C2%BB.md) | Reglement über den Zertifikatsstudiengang «Arbitration» |  | 2013-01-01 | 2013-01-01 ([LU 2013-4](https://srl.lu.ch/api/de/change_documents/file_dictionaries/163/pdf_file)) |
 | [540k](540k%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABForensics%C2%BB%20an%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatslehrgang «Forensics» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics der Universität Luzern); CAS Forensics |  | 2014-01-01 | 2014-01-01 ([LU 2013-70](https://srl.lu.ch/api/de/change_documents/file_dictionaries/77/pdf_file)) |
+| [540l](540l%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABWirtschaftsstrafrecht%C2%BB%20an%20der%20Rechtswissenschaftlichen%E2%80%A6.md) | Reglement über den Zertifikatslehrgang «Wirtschaftsstrafrecht» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Wirtschaftsstrafrecht der Universität Luzern); CAS WISTRA |  | 2014-01-01 | 2014-01-01 ([LU 2013-71](https://srl.lu.ch/api/de/change_documents/file_dictionaries/78/pdf_file)) |
 | [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20Bachelor-%20und%20Masterstudiengang%20Theologie%20als%20Vollstudium%20der%20Fakult%C3%A4t%E2%80%A6.md) | Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Vollstudium der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2004-10-01 | 2013-08-01 ([LU 2013-43](https://srl.lu.ch/api/de/change_documents/file_dictionaries/94/pdf_file)) |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
