@@ -3,247 +3,241 @@ canton: "BL"
 nr: "341"
 title: "Gesetz über die Motorfahrzeugsteuer"
 link: "https://bl.clex.ch/app/de/texts_of_law/341"
-version_date: "2008-08-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "2013-10-17"
 in_force_since: "1992-09-28"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+# Gesetz über die Motorfahrzeugsteuer
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+Vom 17.10.2013 (Stand 01.01.2014)
 
-Erlasstitel Gesetz über die Verkehrsabgaben
+Der Landrat des Kantons Basel-Landschaft,
 
-SGS-Nr. 341
+gestützt auf § 131 Abs. 1 Bst. g der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
-GS-Nr. 27.762
+beschliesst:[^preamble-2]
 
-Erlassdatum 25. Juni 1981 (LRV 1979-078)
+[^preamble-1]: [SGS 100](https://bl.clex.ch/data/100/de/art131)
+[^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 19. Dezember 2013.
 
-In Kraft seit 1. Januar 1982
+## § 1 Gegenstand <a id="art-1"></a>
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+<sup>1</sup> Der Kanton erhebt eine Motorfahrzeugsteuer für Motorfahrzeuge und Anhänger, die im Kanton ihren Standort haben und nach Bundesrecht mit Fahrzeug- beziehungsweise Anhängerausweis versehen sein müssen.
 
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 24.01.2008 | 36.683 | 01.08.2008 | LRV 2007-153 |
-| 18.05.2006 | 35.1007 | 01.01.2006 | LRV 2006-034 |
-| 27.09.1992 | 31.131 | 28.09.1992 | Landratsprotokoll nicht elektronisch |
-| 13.06.1988 | 29.700 | 01.01.1989 | LRV 1986-119 |
-| 19.09.1985 | 29.148 | 01.01.1986 |
-| 1 | 2 |
+<sup>2</sup> Der Kanton erhebt Aufwandgebühren für:
 
-# Gesetz § 5 Fälligkeit und Steuerperiode
+- a. die Fahrzeugzulassungen, die Führerzulassungen, Kanzleitätigkeiten und den Erlass von Verfügungen;
+- b. Motorfahrräder und Motorhandwagen;
+- c. den Vollzug der bundesrechtlichen Bestimmungen über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern.
 
-<sup>1</sup> Die Steuerpflicht beginnt mit dem Ausgabetag und endet mit dem Rückgabetag
+<sup>3</sup> Die Motorfahrzeugprüfstation beider Basel erhebt Gebühren für die amtliche Motorfahrzeugprüfung und die amtliche Führerprüfung.
 
-## über die Verkehrsabgaben<sup>1</sup>
+## § 2 Steuer- und Gebührenpflicht <a id="art-2"></a>
 
-der Kontrollschilder.
+<sup>1</sup> Steuer- oder gebührenpflichtig ist:
 
-<sup>2</sup> Die Verkehrssteuer wird mit der Ausgabe der Kontrollschilder fällig.
+- a. der Fahrzeughalter beziehungsweise die Fahrzeughalterin;
+- b. die Unternehmung, die gefährliche Güter auf der Strasse, auf der Schiene oder auf Gewässern befördert.
 
-<sup>3</sup> Die Verkehrssteuer ist in der Regel für ein Kalenderjahr im voraus zu entrichten. Vom 25. Juni 1981<sup>2</sup>
+## § 3 Steuer- und Gebührenfreiheit <a id="art-3"></a>
 
-<sup>4</sup> Vorbehalten bleibt Artikel 105 Absatz 2 des Bundesgesetzes vom 19. Dezember 1958<sup>1</sup> über den Strassenverkehr.
+<sup>1</sup> Keine Motorfahrzeugsteuer und Aufwandgebühren werden für Fahrzeuge des Kantons erhoben.
 
-## GS 27.762 § 6 Bemessungsgrundlage
+<sup>2</sup> Der Regierungsrat kann Feuerwehr-, Instruktoren- und Zivilschutzfahrzeuge sowie Fahrzeuge des vom Bund konzessionierten öffentlichen Verkehrs und Fahrzeuge selbständiger öffentlich-rechtlicher Anstalten ganz oder teilweise von der Steuerpflicht befreien.
 
-<sup>1</sup> Die Verkehrssteuer eines Fahrzeuges wird nach seinem Gesamtgewicht in Kilogramm gemäss Fahrzeug- bzw. Anhängerausweis bemessen. Der Landrat des Kantons Basel-Landschaft beschliesst:
+## § 4 Steuer- und Gebührenrahmen <a id="art-4"></a>
 
-<sup>2</sup> Für Sattelschlepper einschliesslich einem Sattelanhänger gilt das Gewicht des Zuges als Bemessungsgrundlage.
+<sup>1</sup> Der Gesamtertrag der Motorfahrzeugsteuern zuzüglich weiterer anrechenbarer Erträge darf die über einen mehrjährigen Zeitraum gerechneten durchschnittlichen Aufwendungen des Kantons für Strassenbau, einschliesslich Zinsen und Abschreibungen, Strassenunterhalt, Verkehrspolizei und weitere, in Zusammenhang mit dem Motorfahrzeugverkehr stehende Dienste, nicht übersteigen.
 
-### § 1 Gegenstand <a id="art-1"></a>
-
-<sup>3</sup> Für besondere Fahrzeugarten bzw. Schilderkategorien werden Pauschalsteuern
-
-<sup>1</sup> Der Kanton erhebt eine Verkehrssteuer für Motorfahrzeuge und Anhänger, erhoben. welche im Kanton ihren Standort haben und nach Bundesrecht mit Fahrzeug- bzw. Anhängerausweis versehen sein müssen.
-
-### § 7 Steuersatz <a id="art-7"></a>
-
-<sup>2</sup> Der Kanton erhebt Gebühren für Fahrräder, Motorfahrräder und Motorhandwa-
-
-<sup>1</sup> Die jährlichen Verkehrssteuern betragen pro Kilogramm Gesamtgewicht: gen sowie für die amtliche Prüfung der Motorfahrzeuge, die Führerprüfung, die
-
-| a. | für Personenwagen, Taxis und Mietwagen | 26 Rappen |
-|---|---|---|
-
-Fahrzeug- und Führerausweise.
-
-| b. | für Lastwagen, Sattelschlepper und Gesellschaftswagen | 14 Rappen |
-|---|---|---|
-| c. | für Motorräder und Motorräder mit Seitenwagen | 30 Rappen |
-
-### § 2 Steuer- und Gebührenpflicht <a id="art-2"></a>
-
-| Steuer- bzw. gebührenpflichtig ist der Fahrzeughalter. | d. | für Wohn- und Sportgeräteanhänger | 12 Rappen |
-|---|---|---|---|
-
-<sup>2</sup> Für Sachentransportanhänger beträgt die jährliche Verkehrssteuer für die ersten 1000 Kilogramm Gesamtgewicht 120 Franken, für jedes weitere Kilogramm 6
-
-### § 3 Steuer- und Gebührenfreiheit <a id="art-3"></a>
-
-Rappen.
-
-<sup>1</sup> Keine Verkehrssteuern und Gebühren werden für Fahrzeuge des Kantons
-
-<sup>3</sup> Für Lieferwagen sowie Wohnmotorwagen mit Wechselschildern beträgt die erhoben. jährliche Verkehrssteuer für die ersten 1000 Kilogramm Gesamtgewicht 250
-
-<sup>2</sup> Der Regierungsrat kann Feuerwehr-, Instruktoren-, Zivilschutzfahrzeuge sowie Franken, für jedes weitere Kilogramm 12 Rappen.<sup>2</sup> vom Bund konzessionierte Fahrzeuge des öffentlichen Verkehrs ganz oder teil-
-
-<sup>4</sup> Für Fahrzeuge, die durch Batteriestrom angetrieben werden, werden 80% des weise von der Steuerpflicht befreien. Steuersatzes erhoben.
-
-### § 4 Steuer- und Gebührenrahmen <a id="art-4"></a>
-
-### § 8 Pauschalsteuer <a id="art-8"></a>
-
-<sup>1</sup> Der Gesamtertrag der Verkehrssteuern zuzüglich weiterer, anrechenbarer Er- Die jährliche Pauschalsteuer beträgt für: träge darf die über einen mehrjährigen Zeitraum gerechneten durchschnittlichen
-
-| Aufwendungen des Kantons für Strassenbau, einschliesslich Zinsen und Ab- | a. | Arbeitsanhänger bis 3,5 t Gesamtgewicht | 60 Fr. |
-|---|---|---|---|
-
-schreibungen, Strassenunterhalt, Verkehrspolizei und weitere, in Zusammenhang
-
-| b. | Arbeitsanhänger über 3,5 t Gesamtgewicht | 96 Fr. |
-|---|---|---|
-
-mit dem Motorfahrzeugverkehr stehende Dienste nicht übersteigen.
-
-| c. | Arbeitskarren bis 3,5 t Gesamtgewicht | 114 Fr. |
-|---|---|---|
-
-<sup>2</sup> Der Landrat gleicht allfällige Ertragsüberschüsse durch Herabsetzung der Ver-
-
-| d. | Arbeitskarren über 3,5 t Gesamtgewicht | 228 Fr. |
-|---|---|---|
-
-kehrssteuern einzelner oder aller Fahrzeugkategorien aus.
-
-| e. | Arbeitsmaschinen bis 3,5 t Gesamtgewicht | 192 Fr. |
-|---|---|---|
+<sup>2</sup> Der Landrat gleicht allfällige Ertragsüberschüsse durch Herabsetzung der Motorfahrzeugsteuer einzelner oder aller Fahrzeugkategorien aus.
 
 <sup>3</sup> Der Gesamtertrag der Gebühren darf den Aufwand nicht übersteigen.
 
-Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986. <sup>SR 741.01</sup> In der Volksabstimmung vom 27. September 1981 angenommen. <sup>Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986.</sup>
+## § 5 Fälligkeit und Steuerperiode <a id="art-5"></a>
 
-83 - 1.9.2009 3 4
+<sup>1</sup> Die Steuerpflicht beginnt mit dem Ausgabetag und endet mit dem Rückgabetag der Kontrollschilder.
 
-| f. | Arbeitsmaschinen über 3,5 t Gesamtgewicht | 384 Fr. | § 12 | Meldepflicht, Ermessensveranlagung, Busse |
-|---|---|---|---|---|
-| g. | Händlerschilder für Motor- und Kleinmotorräder, Anhänger, | 1 Der Fahrzeughalter hat die für den Eintritt der Steuerpflicht oder für eine Ände- |
+<sup>2</sup> Die Motorfahrzeugsteuer wird mit der Ausgabe der Kontrollschilder fällig.
 
-240 Fr.<sup>1</sup> Arbeitsmotorwagen und landwirtschaftliche Fahrzeuge rung der Veranlagung erheblichen Tatsachen der Motorfahrzeugkontrolle zu melden.
+<sup>3</sup> Sie ist in der Regel für ein Kalenderjahr im Voraus zu entrichten.
 
-| h. | Händlerschilder für Motorwagen | 744 Fr. |
-|---|---|---|
+## § 6 Bemessungsgrundlagen <a id="art-6"></a>
 
-<sup>2</sup> Unterlässt der Fahrzeughalter die vorgeschriebene Meldung, so wird die Ver-
+<sup>1</sup> Die Motorfahrzeugsteuer eines Fahrzeuges wird nach seinem Gesamtgewicht in Kilogramm (kg) gemäss Fahrzeug- beziehungsweise Anhängerausweis bemessen.
 
-| i. | Kleinmotorräder | 45 Fr. |
-|---|---|---|
+<sup>2</sup> Für besondere Motorfahrzeuge und motorlose Fahrzeuge wird eine Pauschalsteuer nach Fahrzeugart erhoben.
 
-kehrssteuer nach Ermessen verlangt.
+## § 7 Steuersätze <a id="art-7"></a>
 
-| k. | Landwirtschaftliche Einachser | 45 Fr. |
-|---|---|---|
+<sup>1</sup> Die jährliche Motorfahrzeugsteuer beträgt pro kg Gesamtgewicht für:
 
-<sup>3</sup> Bei vorsätzlichem oder grobfahrlässigem Unterlassen der Meldepflicht kann
+- a. Personenwagen CHF –.28018;
+- b. schwere Personenwagen CHF –.118;
+- c. leichte Motorwagen CHF –.28018;
+- d. Kleinbusse CHF –.28018;
+- e. Lastwagen, leichte und schwere Sattelmotorfahrzeuge, Gesellschaftswagen, schwere Motorwagen und Gelenkbusse CHF –.118;
+- f. Sattelschlepper CHF –.186;
+- g. Wohnanhänger und Sportgeräteanhänger CHF –.12931;
+- h. Motorräder, Motorräder mit Seitenwagen, Kleinmotorfahrzeuge, Motorschlitten; und 3-rädrige Motorräder CHF –.32328.
 
-| l. | Landwirtschaftliche Motorfahrzeuge | 114 Fr. |
-|---|---|---|
+<sup>2</sup> Für Anhänger, Sachentransportanhänger und Personentransportanhänger beträgt die jährliche Motorfahrzeugsteuer für die ersten 1'000 kg Gesamtgewicht CHF 129.312, für jedes weitere kg CHF –.06466.
 
-eine Busse durch die Motorfahrzeugkontrolle erhoben werden. Sie beträgt höchm. Landwirtschaftliche Ausnahmefahrzeuge 228 Fr. stens das Doppelte der Steuer, mindestens aber ein Steuerbetreffnis für 60 Tage.
+<sup>3</sup> Für Lieferwagen beträgt die jährliche Motorfahrzeugsteuer für die ersten 1'000 kg Gesamtgewicht CHF 269.40, für jedes weitere kg CHF –.12931.
 
-| n. | Motorkarren bis 3,5 t Gesamtgewicht | 192 Fr. |
-|---|---|---|
+## § 8 Pauschalsteuer <a id="art-8"></a>
 
-<sup>4</sup> Vorbehalten bleibt Artikel 99 Absatz 2 des Bundesgesetzes vom 19. Dezember
+<sup>1</sup> Die jährliche Pauschalsteuer beträgt für:
 
-| o. | Motorkarren über 3,5 t Gesamtgewicht | 384 Fr. |
-|---|---|---|
+- a. landwirtschaftliche Anhänger, landwirtschaftliche Arbeitsanhänger, Arbeitsanhänger und Sattel-Arbeitsanhänger bis 3,5 t Gesamtgewicht CHF 64.80;
+- b. landwirtschaftliche Anhänger, landwirtschaftliche Arbeitsanhänger, Arbeitsanhänger und Sattel-Arbeitsanhänger über 3,5 t Gesamtgewicht CHF 103.20;
+- c. Arbeitskarren bis 3,5 t Gesamtgewicht CHF 123.20;
+- d. Arbeitskarren über 3,5 t Gesamtgewicht CHF 245.60;
+- e. Arbeitsmaschinen bis 3,5 t Gesamtgewicht CHF 207.20;
+- f. Arbeitsmaschinen über 3,5 t Gesamtgewicht CHF 413.60;
+- g. Händlerschilder für Motor- und Kleinmotorräder, Anhänger, Arbeitsmotorwagen und landwirtschaftliche Fahrzeuge CHF 258.40;
+- h. Händlerschilder für Motorwagen CHF 801.60;
+- i. Kleinmotorräder, 3-rädrige Kleinmotorräder und Leichtmotorfahrzeuge CHF 48.80;
+- j. Motoreinachser und landwirtschaftliche Motoreinachser CHF 48.80;
+- k. landwirtschaftliche Traktoren, landwirtschaftliche Arbeitskarren, landwirtschaftliche Motorkarren und landwirtschaftliche Kombinationsfahrzeuge mit grünen Kontrollschildern CHF 123.20;
+- l. landwirtschaftliche Traktoren, landwirtschaftliche Motorkarren und landwirtschaftliche Arbeitskarren mit braunen Kontrollschildern (Ausnahmefahrzeuge) CHF 245.60;
+- m. Motorkarren bis 3,5 t Gesamtgewicht CHF 207.20;
+- n. Motorkarren über 3,5 t Gesamtgewicht CHF 413.60;
+- o. Motorradanhänger CHF 25.60;
+- p. Sattel-Sachentransportanhänger, Sattel-Wohnanhänger, Sattel-Anhänger, Sattel-Personentransportanhänger und Sattel-Sportgeräteanhänger CHF 500.–;
+- q. Arbeitsanhänger, Sachentransportanhänger, Personentransportanhänger, Wohnanhänger, Sportgeräteanhänger, Sattel-Sachentransportanhänger, Sattel-Personentransportanhänger, Sattel-Sportgeräteanhänger, Sattel-Arbeitsanhänger, Sattel-Wohnanhänger, Sattel-Anhänger und Anhänger mit Fahrzeugausweis-Eintrag der besonderen Verwendung «Schaustellerfahrzeug» CHF 52.–;
+- r. Traktoren CHF 592.80;
+- s. Motorfahrzeuge mit Fahrzeugausweis-Eintrag «Veteranenfahrzeug» CHF 180.–;
+- t. Motorräder mit Fahrzeugausweis-Eintrag «Veteranenfahrzeug» CHF 50.–.
 
-1958<sup>1</sup> über den Strassenverkehr.
+## § 9 Steuerermässigungen und Steuerzuschläge für Personenwagen <a id="art-9"></a>
 
-| p. | Motorrad- und Einachsanhänger | 24 Fr.2 |
-|---|---|---|
-| q. | Sattelschlepper (ab 2. Immatrikulation) | 120 Fr. |
+<sup>1</sup> Für Personenwagen mit 1. Inverkehrsetzung ab Inkraftsetzung des Gesetzes mit weniger als 120 g CO₂-Ausstoss je km wird für das Jahr der 1. Inverkehrsetzung und für die folgenden 3 Jahre eine Steuerermässigung gewährt.
 
-### § 13 Beschwerde <a id="art-13"></a>
+<sup>2</sup> Für Personenwagen mit 1. Inverkehrsetzung ab Inkraftsetzung des Gesetzes mit mehr als 139 g CO₂-Ausstoss je km wird ein Steuerzuschlag erhoben.
 
-| r. | Schaustelleranhänger | 48 Fr. |
-|---|---|---|
+<sup>3</sup> Die Steuerermässigungen betragen pro Steuerjahr bis CHF 300.–.
 
-Gegen Verfügungen der Motorfahrzeugkontrolle kann innert 10 Tagen beim Re-
+<sup>4</sup> Die Steuerzuschläge betragen pro Steuerjahr bis CHF 300.–.
 
-| s. | Industrietraktoren | 550 Fr. | gierungsrat Beschwerde erhoben werden.2 |
-|---|---|---|---|
-| t. | Gemischtwirtschaftstraktoren | 275 Fr. |
+<sup>5</sup> Der Regierungsrat regelt Höhe und Abstufung der Steuerermässigungen und Steuerzuschläge. Er kann die CO₂-Emissionsgrenzwerte gemäss den Abs. 1 und 2 aufgrund der technologischen Entwicklung senken.
 
-### § 14 Steuererlass <a id="art-14"></a>
+## § 10 Beweislast betreffend CO₂-Ausstoss <a id="art-10"></a>
 
-<sup>1</sup> Auf Gesuch kann die Verkehrssteuer ganz oder teilweise erlassen werden:
+<sup>1</sup> Ist die Menge an CO₂, welche ein Personenwagen je km ausstösst, nicht nachweisbar, wird der maximale Steuerzuschlag erhoben.
 
-### § 9 Wechselschilder <a id="art-9"></a>
+<sup>2</sup> Die Beweislast betreffend den CO₂-Ausstoss je km trägt der Fahrzeughalter beziehungsweise die Fahrzeughalterin.
 
-| Bei Wechselschildern wird die Verkehrssteuer für das Fahrzeug mit dem höch- | a. | wenn invalide Personen in bedrängten finanziellen Verhältnissen auf ein Mo- |
-|---|---|---|
+## § 11 Steuerermässigung für Lastwagen und Sattelschlepper <a id="art-11"></a>
 
-torfahrzeug angewiesen sind, sten Gesamtgewicht erhoben. Für jedes weitere Fahrzeug beträgt die Steuer pro Fall 50 Fr. b. wenn die Verkehrssteuer eine unzumutbare Härte für den Steuerpflichtigen bedeutet.
+<sup>1</sup> Für Lastwagen und Sattelschlepper, welche die Anforderungen an die Schadstoffemissionen nach dem neuesten obligatorisch anzuwendenden EURO- Emissionsgrenzwert oder nach einem strengeren EURO-Emissionsgrenzwert erfüllen, wird für das Jahr der 1. Inverkehrsetzung und für die folgenden 3 Jahre eine Steuerermässigung von bis zu 25 % gewährt.
 
-### § 10<sup>3</sup> <a id="art-103"></a>
+<sup>2</sup> Für Lastwagen und Sattelschlepper, die ausserhalb des Kantons Basel-Landschaft erstmals in Verkehr gesetzt wurden, wird die Steuerermässigung ab Beginn der Steuerpflicht im Kanton Basel-Landschaft für die restliche Zeitspanne nach Abs. 1 gewährt. Ist das Jahr der 1. Inverkehrsetzung nicht feststellbar, wird keine Ermässigung gewährt.
 
-Geldwertänderungen <sup>2</sup> Die Justiz-, Polizei- und Militärdirektion entscheidet über Gesuche um vollständigen oder teilweisen Steuererlass.<sup>3</sup> Die Verkehrssteuern werden der jährlichen Geldwertänderung angepasst. Diese wird nach dem Landesindex der Konsumentenpreise zur Hälfte ausgeglichen. Massgebend ist jeweils der Indexstand im September des Vorjahres.
+<sup>3</sup> Der Regierungsrat regelt die Höhe der Steuerermässigung.
 
-### § 15<sup>4</sup> Verordnungskompetenzen <a id="art-154"></a>
+## § 12 Steuerzuschlag für Lastwagen und Sattelschlepper <a id="art-12"></a>
 
-<sup>1</sup> Der Landrat kann:
+<sup>1</sup> Für Lastwagen und Sattelschlepper, welche die Anforderungen an die Schadstoffemissionen nach § 11 Abs. 1 nicht erfüllen, wird ein Steuerzuschlag von bis zu 25 % erhoben.
 
-### § 10a<sup>4</sup> Verkehrssteuer-Rabatt <a id="art-10a"></a>
+<sup>2</sup> Der Regierungsrat regelt die Höhe des Steuerzuschlages.
 
-- a. kantonale Abgasnormen als Grundlage für den teilweisen oder vollständigen
+## § 13 Wechselschilder <a id="art-13"></a>
 
-<sup>1</sup> Die Sätze der Verkehrssteuern gemäss den §§ 7–10 werden ab 1991 um 20% Erlass der Verkehrssteuern festlegen; gesenkt. b. einen befristeten Erlass der ganzen oder eines Teils der Verkehrssteuern be-
+<sup>1</sup> Bei Wechselschildern wird die Motorfahrzeugsteuer für das Fahrzeug mit der höchsten Besteuerung erhoben.
 
-<sup>2</sup> Sollte die Volksabstimmung<sup>5</sup> über das Initiativbegehren nach 1990 erfolgen, so schliessen, um die Einführung technischer Verfahren zu fördern, die den wird die Jahrzahl 1991 gemäss Absatz 1 durch die Jahrzahl 1992 ersetzt. Schadstoffausstoss der Motorfahrzeuge wesentlich vermindern; c. bei Schaffung neuer oder bei Untergliederung bestehender Fahrzeugkategorien durch den Bund die Verkehrssteuern in Anlehnung an vergleichbare
+<sup>2</sup> Für jedes weitere Fahrzeug beträgt die Motorfahrzeugsteuer pro Fall CHF 53.60.
 
-### § 11 Verjährung <a id="art-11"></a>
+<sup>3</sup> Die höchste Besteuerung im Sinne von Abs. 1 errechnet sich unter anteilsmässiger Berücksichtigung von 50 % der Steuerermässigungen beziehungsweise der Steuerzuschläge der beiden Fahrzeuge. Davon ausgenommen sind Veteranenfahrzeuge.
 
-Fahrzeugkategorien festlegen; Die Steuer verjährt 5 Jahre nach Ablauf des Kalenderjahres, in dem sie fällig geworden ist.
+## § 14 Teuerung <a id="art-14"></a>
 
-<sup>1</sup> <sup>Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986.</sup>
+<sup>1</sup> Die Motorfahrzeugsteuer wird der jährlichen Teuerung angepasst.
 
-| 2 | Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986. | 1 | SR 741.01 |
-|---|---|---|---|
-| 3 | Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986. | 2 | Fassung vom 13. Juni 1988 (GS 29.700), in Kraft seit 1. Januar 1989. |
-| Ergänzung vom 27. September 1992 (GS 31.131), in Kraft seit 28. September 1992. | Fassung vom 24. Januar 2008 (GS 36.683), in Kraft seit 1. August 2008. |
-| Die Volksabstimmung fand am 27. September 1992 statt. | Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986. |
+<sup>2</sup> Die Teuerung wird nach dem Landesindex der Konsumentenpreise zur Hälfte ausgeglichen.
 
-83 - 1.9.2009 5
+<sup>3</sup> Massgebend ist jeweils der Indexstand im August des Vorjahres.
 
-d. Zuschläge zur Verkehrssteuer für Fahrzeuge erheben, welche die Anforderungen der eidgenössischen Abgasverordnung 1986 nicht erfüllen; diese Zuschläge dürfen auf höchstens 50% der Verkehrssteuer ansteigen und nicht vor 1991 erhoben werden.
+## § 15 Verjährung <a id="art-15"></a>
 
-<sup>2</sup> Der Regierungsrat ist zuständig für: a. den Abschluss von Vereinbarungen mit dem Kanton Basel-Stadt über die Festsetzung der Gebühren für die amtliche Führerprüfung, die Motorfahrzeugprüfungen sowie die Fahrzeug-, Führer- und Lernfahrausweise; b. die Festsetzung der Gebühren für Fahrräder, Motorfahrräder und Motorhandwagen; c. den Erlass von Ausführungsbestimmungen.
+<sup>1</sup> Die Steuer verjährt 5 Jahre nach Ablauf des Kalenderjahres, in dem sie fällig geworden ist.
 
-### § 15a<sup>1</sup> Zeitlich befristete Aufhebung des Verkehrssteuer Rabattes <a id="art-15a"></a>
+## § 16 Meldepflicht, Ermessensveranlagung, Busse <a id="art-16"></a>
 
-<sup>1</sup> § 10a wird per 1. Januar 2007 für die Dauer von 5 Jahren ausser Kraft gesetzt.
+<sup>1</sup> Der Fahrzeughalter hat die für den Eintritt der Steuerpflicht oder für eine Änderung der Veranlagung erheblichen Tatsachen der Motorfahrzeugkontrolle zu melden.
 
-<sup>2</sup> Von der Ausser-Kraft-Setzung des Verkehrssteuer Rabattes gemäss Absatz 1 ausgenommen sind alle Motorfahrzeuge, die der leistungsabhängigen Schwerverkehrsabgabe des Bundes unterliegen.
+<sup>2</sup> Unterlässt der Fahrzeughalter die vorgeschriebene Meldung, so wird die Motorfahrzeugsteuer von der Motorfahrzeugkontrolle nach Ermessen veranlagt.
 
-<sup>3</sup> Reichen nach Ablauf der Frist gemäss Absatz 1 die Fondsmittel für die Fertigstellung der H2 Pratteln-Liestal gemäss § 1 des Gesetzes über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal nicht aus und kann zu diesem Zeitpunkt der Fehlbetrag nicht durch rechtskräftig zugesicherte Beiträge des Bundes gedeckt werden, so verlängert sich die befristete Ausser-Kraft-Setzung des Verkehrssteuer-Rabattes so lange, bis die Finanzierung gemäss § 2 dieses Gesetzes (Fonds zum Bau der H2 Pratteln-Liestal) gesichert ist, im Maximum jedoch um weitere 5 Jahre.
+<sup>3</sup> Bei vorsätzlichem oder grobfahrlässigem Unterlassen der Meldepflicht kann eine Busse durch die Motorfahrzeugkontrolle erhoben werden.
 
-### § 16 Aufhebung bisherigen Rechts <a id="art-16"></a>
+<sup>4</sup> Die Busse beträgt höchstens das Doppelte der Steuer, mindestens aber ein Steuerbetreffnis für 60 Tage.
 
-Es werden aufgehoben: das Gesetz vom 19. Mai 1910<sup>2</sup> betreffend den Motorwagen- und Fahrradvera. kehr, b. die §§ 26, 31, 32 und 34–36 der Verordnung vom 4. April 1968<sup>3</sup> zum Bundesgesetz über den Strassenverkehr.
+<sup>5</sup> Vorbehalten bleibt Art. 99 Ziff. 2 des Bundesgesetzes vom 19. Dezember 1958[^art_16-1] über den Strassenverkehr.
 
-### § 17 Inkrafttreten <a id="art-17"></a>
+[^art_16-1]: [SR 741.01](https://db.clex.ch/link/Bund/741.01/de)
 
-Der Regierungsrat beschliesst das Inkrafttreten<sup>4</sup> dieses Gesetzes.
+## § 17 Steuererlass <a id="art-17"></a>
 
-<sup>1</sup> <sup>Fassung vom 18. Mai 2006 (GS 35.1007), in Kraft seit 1. Januar 2007.</sup>
+<sup>1</sup> Menschen mit einer Behinderung, die auf ein Motorfahrzeug angewiesen sind, kann die Motorfahrzeugsteuer ganz oder teilweise erlassen werden, wenn sie in bedrängten finanziellen Verhältnissen sind und die Bezahlung der Motorfahrzeugsteuer eine unzumutbare Härte bedeuten würde.
 
-<sup>2</sup> <sup>GS 16.71</sup> SGS 481.1, GS 23.665 und 688, GS 26.60 und 586, GS 27.495 Durch RRB vom 13. Oktober 1981 auf den 1. Januar 1982 in Kraft gesetzt.
+<sup>2</sup> Die Sicherheitsdirektion entscheidet über Steuererlassgesuche.
 
-83 - 1.9.2009
+## § 18 Ausführungsbestimmungen <a id="art-18"></a>
+
+<sup>1</sup> Der Regierungsrat ist zuständig für:
+
+- a. den endgültigen Abschluss von Vereinbarungen mit dem Kanton Basel-Stadt über die Festsetzung der Gebühren für die amtliche Motorfahrzeugprüfung und die amtliche Führerprüfung;
+- b. die Festsetzung der Gebühren für die Fahrzeugzulassungen, die Führerzulassungen, die Kanzleitätigkeiten und den Erlass von Verfügungen;
+- c. die Festsetzung der Gebühren für Motorfahrräder und Motorhandwagen;
+- d. die Festsetzung der Gebühren für den Vollzug der bundesrechtlichen Bestimmungen über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern.
+
+## § 19 Zeitlich befristete Anhebung der Motorfahrzeugsteuer zur Finanzierung der H2 zwischen Pratteln und Liestal <a id="art-19"></a>
+
+<sup>1</sup> Die Sätze der Motorfahrzeugsteuer gemäss den §§ 7, 8 und 13 dieses Gesetzes können zur Äufnung des Fonds zur Finanzierung des Baus der H2 Pratteln-Liestal gemäss § 1 des Gesetzes vom 18. Mai 2006[^art_19-1] über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal bis Ende 2016 um 25 % angehoben werden.
+
+<sup>2</sup> Von der Anhebung der Motorfahrzeugsteuersätze gemäss Abs. 1 ausgenommen sind alle Motorfahrzeuge, die der leistungsabhängigen Schwerverkehrsabgabe des Bundes unterliegen.
+
+[^art_19-1]: [SGS 439](https://bl.clex.ch/data/439/de/art1)
+
+## § 20 Übergangsbestimmungen <a id="art-20"></a>
+
+<sup>1</sup> Für Lastwagen und Sattelschlepper, welche vor Inkrafttreten des vorliegenden Gesetzes im Kanton Basel-Landschaft eingelöst worden sind und die Anforderungen an die Schadstoffemissionen nach dem neuesten obligatorisch anzuwendenden EURO-Emissionsgrenzwert oder nach einem strengeren EURO-Emissionsgrenzwert erfüllen, wird die Steuerermässigung für 3 Jahre ab Inkrafttreten dieses Gesetzes gewährt.
+
+<sup>2</sup> Fahrzeugen, die gemäss dem Dekret vom 27. November 2008[^art_20-1] zum Gesetz über die Verkehrsabgaben teilsteuerbefreit waren, wird diese Verkehrssteuerbefreiung weiter, jedoch höchstens während 4 Jahren gewährt.
+
+<sup>3</sup> Die Frist gemäss Abs. 2 beginnt mit der 1. Inverkehrsetzung des teilsteuerbefreiten Fahrzeuges zu laufen.
+
+[^art_20-1]: GS 36.839
+
+## § 21 Änderung bestehenden Rechts <a id="art-21"></a>
+
+<sup>1</sup> Das Gesetz vom 18. Mai 2006[^art_21-1] über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal wird wie folgt geändert: ...[^art_21-2]
+
+[^art_21-1]: [SGS 439](https://bl.clex.ch/data/439/de)
+[^art_21-2]: GS 2014.003
+
+## § 22 Aufhebung bisherigen Rechts <a id="art-22"></a>
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a. das Gesetz vom 25. Juni 1981[^art_22-1] über die Verkehrsabgaben;
+- b. das Dekret vom 27. November 2008[^art_22-2] zum Gesetz über die Verkehrsabgaben;
+- c. die Verordnung vom 7. Dezember 1993[^art_22-3] zum Gesetz über die Verkehrsabgaben.
+
+[^art_22-1]: GS 27.762
+[^art_22-2]: GS 36.839
+[^art_22-3]: GS 31.495
+
+## § 23 Inkrafttreten <a id="art-23"></a>
+
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_23-1]
+
+[^art_23-1]: Vom Regierungsrat am 14. Januar 2014 rückwirkend auf den 1. Januar 2014 in Kraft gesetzt.
+
+GS 2014.003
+
+## Anhänge
+
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/7008)
