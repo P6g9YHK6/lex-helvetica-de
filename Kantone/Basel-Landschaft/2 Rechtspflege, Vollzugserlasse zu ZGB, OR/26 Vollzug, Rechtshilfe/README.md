@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [261](261%20Gesetz%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen%20%28Strafvollzugsgesetz%2C%20StVG%29.md) | Gesetz über den Vollzug von Strafen und Massnahmen | Strafvollzugsgesetz, StVG | 2007-01-01 | 2013-01-01 |
 | [261.2](261.2%20Konkordat%20der%20Kantone%20der%20Nordwest-%20und%20Innerschweiz%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen |  | 1959-03-04 | 2008-01-01 |
-| [261.31](261.31%20Verordnung%20%C3%BCber%20die%20Kosten%20des%20Straf-%20und%20Massnahmenvollzugs%20sowie%20von%20Untersuchungsgefangenen.md) | Verordnung über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen |  | 2003-07-01 | 2013-01-01 |
+| [261.31](261.31%20Verordnung%20%C3%BCber%20die%20Kosten%20des%20Straf-%20und%20Massnahmenvollzugs%20sowie%20von%20Untersuchungsgefangenen.md) | Verordnung über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen |  | 2003-07-01 | 2014-01-01 |
 | [261.41](261.41%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmevollzug.md) | Verordnung über den Straf- und Massnahmevollzug |  | 2002-02-01 | 2012-01-01 |
 | [261.42](261.42%20Verordnung%20%C3%BCber%20den%20Vollzug%20von%20Freiheitsstrafen%20in%20der%20Form%20des%20Electronic%20Monitoring.md) | Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring |  | 2002-10-01 | 2013-03-01 |
 | [261.51](261.51%20Verordnung%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe%20Basel-Landschaft.md) | Verordnung über die Bewährungshilfe Basel-Landschaft |  | 2013-04-01 | 2013-04-01 |
