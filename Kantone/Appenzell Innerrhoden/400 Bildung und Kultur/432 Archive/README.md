@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [432.101](432.101%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Landesarchiv%20%28StKB%20Archivierung%29.md) | Standeskommissionsbeschluss über das Landesarchiv | StKB Archivierung | 2003-07-01 | 2003-07-01 |
+| [432.101](432.101%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Umgang%20mit%20Schriftgut%20%28StKB%20Archivierung%29.md) | Standeskommissionsbeschluss über den Umgang mit Schriftgut | StKB Archivierung | 2003-07-01 | 2014-01-01 |
