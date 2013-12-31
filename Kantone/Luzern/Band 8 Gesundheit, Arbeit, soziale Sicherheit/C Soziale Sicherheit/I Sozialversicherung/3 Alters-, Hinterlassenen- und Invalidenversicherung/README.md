@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [880](880%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung.md) | Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung | Gesetz über das Sozialversicherungszentrum; SoVZG | 2003-01-01 | 2013-06-01 |
-| [881](881%20Gesetz%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Gesetz über die Ergänzungsleistungen zur AHV/IV |  | 2003-01-01 | 2011-01-01 ([LU 2010-65](https://srl.lu.ch/api/de/change_documents/file_dictionaries/456/pdf_file)) |
+| [881](881%20Gesetz%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Gesetz über die Ergänzungsleistungen zur AHV/IV |  | 2003-01-01 | 2014-01-01 ([LU 2013-42](https://srl.lu.ch/api/de/change_documents/file_dictionaries/93/pdf_file)) |
 | [881a](881a%20Verordnung%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Verordnung über die Ergänzungsleistungen zur AHV/IV |  | 2008-01-01 | 2011-01-01 ([LU 2010-77](https://srl.lu.ch/api/de/change_documents/file_dictionaries/468/pdf_file)) |
 | [881b](881b%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%20den%20Erg%C3%A4nzungsleistungen.md) | Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen |  | 2011-01-01 | 2011-01-01 ([LU 2010-78](https://srl.lu.ch/api/de/change_documents/file_dictionaries/469/pdf_file)) |
