@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 # Nr. 703 Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) 
 
-## vom 23. September 1997* (Stand 1. Januar 2013)
+## vom 23. September 1997* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -74,10 +74,10 @@ beschliesst:
 
 <sup>1</sup> Die kantonalen Behörden arbeiten in allen Fragen, die den Schutz und die Nutzung der Gewässer betreffen, zusammen.
 
-<sup>2</sup> Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für den Vollzug des Gewässerschutzrechtes braucht; insbesondere a. die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_6-2] die Untersuchungsergebnisse von Wasser- und Abwasserproben, b. die Gebäudeversicherung Luzern[^art_6-3] die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten, c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus dem landwirtschaftlichen Datenpool.
+<sup>2</sup> Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für den Vollzug des Gewässerschutzrechtes braucht; insbesondere a. die Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^art_6-2] die Untersuchungsergebnisse von Wasser- und Abwasserproben, b. die Gebäudeversicherung Luzern[^art_6-3] die für die Kontrolle der Tankanlagen erforderlichen Gebäudedaten, c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus dem landwirtschaftlichen Datenpool.
 
 [^art_6-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-[^art_6-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung « Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
+[^art_6-2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde die Bezeichnung « Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt. 
 [^art_6-3]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt. 
 
 ### § 7 Delegation von Aufgaben an die Gemeinden <a id="art-7"></a>
@@ -90,11 +90,9 @@ beschliesst:
 
 ### § 8 Inventare <a id="art-8"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie erstellt in Zusammenarbeit mit den kantonalen Behörden und den Gemeinden die folgenden Inventare nach Artikel 58 Absatz 2 und Artikel 82 Absatz 1 GSchG:[^art_8-1] a. Inventar der nutzbaren Grundwasservorkommen und Quellen, b. Inventar der Wasserversorgungsanlagen, c. Inventar der Wasserentnahmen.
+<sup>1</sup> Die Dienststelle Umwelt und Energie erstellt in Zusammenarbeit mit den kantonalen Behörden und den Gemeinden die folgenden Inventare nach Artikel 58 Absatz 2 und Artikel 82 Absatz 1 GSchG:[^art_8-1] a. Inventar der nutzbaren Grundwasservorkommen und Quellen, b. Inventar der Wasserversorgungsanlagen, c. Inventar der Wasserentnahmen. 4
 
-<sup>2</sup> Sie erstellt weitere Inventare, die für den Vollzug der Gewässerschutzvorschriften erforderlich sind, insbesondere[^art_8-2] 4
-
-a. das Inventar der Einleitungen von verschmutztem Abwasser in ein Gewässer, b. das Inventar der Abwasservorbehandlungsanlagen in Industrie- und Gewerbebetrieben, c. das Inventar der Grundwasserschutzzonen und -areale, d. das Inventar der Wassernutzungen aus ober- und unterirdischen Gewässern für Trinkwasser- und Brauchwasserzwecke, e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
+<sup>2</sup> Sie erstellt weitere Inventare, die für den Vollzug der Gewässerschutzvorschriften erforderlich sind, insbesondere[^art_8-2] a. das Inventar der Einleitungen von verschmutztem Abwasser in ein Gewässer, b. das Inventar der Abwasservorbehandlungsanlagen in Industrie- und Gewerbebetrieben, c. das Inventar der Grundwasserschutzzonen und -areale, d. das Inventar der Wassernutzungen aus ober- und unterirdischen Gewässern für Trinkwasser- und Brauchwasserzwecke, e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
 
 <sup>3</sup> Die Inventare sind laufend nachzuführen.
 
@@ -121,9 +119,9 @@ Information Die zuständige Behörde informiert die Öffentlichkeit über den St
 
 Erhaltung des naturnahen Wasserkreislaufes und Schutz der Wasserlebensräume
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie erarbeitet in Zusammenarbeit mit den kantonalen Behörden Grundlagen zur ökologischen Aufwertung beeinträchtigter Fliessgewässer und Seeufer.[^art_11-1]
+<sup>1</sup> Die Dienststelle Umwelt und Energie erarbeitet in Zusammenarbeit mit den kantonalen Behörden Grundlagen zur ökologischen Aufwertung beeinträchtigter Fliessgewässer und Seeufer.[^art_11-1] 5
 
-<sup>2</sup> Die Gemeinden fördern im Rahmen ihrer Nutzungs- und Entwässerungsplanung die Sicherstellung von Flächen für die Versickerung und den Wasserrückhalt. Sie sorgen dafür, dass der Anteil versiegelter Flächen möglichst gering gehalten wird. 5
+<sup>2</sup> Die Gemeinden fördern im Rahmen ihrer Nutzungs- und Entwässerungsplanung die Sicherstellung von Flächen für die Versickerung und den Wasserrückhalt. Sie sorgen dafür, dass der Anteil versiegelter Flächen möglichst gering gehalten wird.
 
 [^art_11-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
@@ -154,13 +152,12 @@ Erhaltung des naturnahen Wasserkreislaufes und Schutz der Wasserlebensräume
 
 ### § 11d[^art_11d-1] Bauten und Anlagen im Gewässerraum <a id="art-11d"></a>
 
-<sup>1</sup> Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation ist zuständig für die Erteilung von Ausnahmebewilligungen im Sinn von Artikel 41c Absatz 1 GSchV.
+<sup>1</sup> Die Dienststelle Raum und Wirtschaft[^art_11d-2] ist zuständig für die Erteilung von Ausnahmebewilligungen im Sinn von Artikel 41c Absatz 1 GSchV. 6
 
-<sup>2</sup> Soweit sie keiner Bewilligung nach den §§ 5 und 6 des Wasserbaugesetzes bedürfen, ist für Bauten und Anlagen nach Artikel 41c Absätze 1 und 2 GSchV die Stellungnahme 6
-
-der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation einzuholen.
+<sup>2</sup> Soweit sie keiner Bewilligung nach den §§ 5 und 6 des Wasserbaugesetzes bedürfen, ist für Bauten und Anlagen nach Artikel 41c Absätze 1 und 2 GSchV die Stellungnahme der Dienststelle Raum und Wirtschaft einzuholen.
 
 [^art_11d-1]: Eingefügt durch Änderung vom 6. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 267).
+[^art_11d-2]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in § 11d die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt. 
 
 ### § 12[^art_12-1] Einleitung von Abwasser <a id="art-12"></a>
 
@@ -179,16 +176,11 @@ der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation einzu
 - bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und Arbeit[^art_13-1],
 - in besonders gefährdeten Bereichen: die Dienststelle Umwelt und Energie.
 
-<sup>2</sup> Die Dienststelle Umwelt und Energie erlässt Richtlinien über die Versickerung von nicht verschmutztem Abwasser.
-
-…[^art_13-2]
+<sup>2</sup> Die Dienststelle Umwelt und Energie erlässt Richtlinien über die Versickerung von nicht verschmutztem Abwasser. 7
 
 [^art_13-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «kantonales Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt. 
-[^art_13-2]: Der Zwischentitel «IV. Wasserentnahmen und -ableitungen» wurde durch die Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 231), aufgehoben. 
 
 ### §§ 14–22[^art_14-1] <a id="art-14"></a> <a id="art-15"></a> <a id="art-16"></a> <a id="art-17"></a> <a id="art-18"></a> <a id="art-19"></a> <a id="art-20"></a> <a id="art-21"></a> <a id="art-22"></a>
-
-7
 
 [^art_14-1]: Die §§ 14–22 wurden durch die Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 231), aufgehoben. 
 
@@ -214,11 +206,11 @@ der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation einzu
 
 <sup>1</sup> Die Inhaber von öffentlichen Grundwasserfassungen sind verpflichtet, der Dienststelle Umwelt und Energie auf Verlangen über Wasserqualität, Wasserschwankungen, Nutzungsmengen und Verwendungsart des geförderten Wassers Auskunft zu geben.
 
-<sup>2</sup> Daten von überwiegendem öffentlichem Interesse dürfen von der Dienststelle Umwelt und Energie publiziert werden.
+<sup>2</sup> Daten von überwiegendem öffentlichem Interesse dürfen von der Dienststelle Umwelt und Energie publiziert werden. 8
 
 ### § 26[^art_26-1] Grundwasserschutzareale <a id="art-26"></a>
 
-<sup>1</sup> Die Pläne für Grundwasserschutzareale sind durch das Bau-, Umwelt- und Wirtschaftsdepartement zusammen mit den dazugehörigen Nutzungsbeschränkungen während 30 Tagen in den betroffenen Gemeinden öffentlich aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen. 8
+<sup>1</sup> Die Pläne für Grundwasserschutzareale sind durch das Bau-, Umwelt- und Wirtschaftsdepartement zusammen mit den dazugehörigen Nutzungsbeschränkungen während 30 Tagen in den betroffenen Gemeinden öffentlich aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
 
 <sup>2</sup> Den betroffenen Grundeigentümern und Bewirtschaftern sind der Plan des Schutzareals und die Nutzungsbeschränkungen mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist zuzustellen.
 
@@ -236,11 +228,7 @@ Nutzungsplanung Die Grundwasserschutzzonen und -areale sind im Zonenplan als ori
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie prüft in Grundwasserschutzzonen, in Grundwasserschutzarealen und in besonders gefährdeten Bereichen im Einzelfall die Zulässigkeit von Bauten und Anlagen sowie Grabungen, Erdbewegungen und ähnlichen Arbeiten, die sich direkt oder indirekt auf das Grundwasser auswirken können.
 
-<sup>2</sup> Sie erteilt die gewässerschutzrechtliche Bewilligung gemäss Artikel 19 GSchG, falls dem Gesuch entsprochen werden kann, und legt die erforderlichen Auflagen und Bedingungen fest.
-
-<sup>3</sup> …[^art_28-1]
-
-[^art_28-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+<sup>2</sup> Sie erteilt die gewässerschutzrechtliche Bewilligung gemäss Artikel 19 GSchG, falls dem Gesuch entsprochen werden kann, und legt die erforderlichen Auflagen und Bedingungen fest. 9
 
 ## VI. Siedlungsentwässerung und Abwasseranlagen
 
@@ -248,7 +236,7 @@ Nutzungsplanung Die Grundwasserschutzzonen und -areale sind im Zonenplan als ori
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie erlässt Richtlinien über die Erstellung und die Nachführung der generellen Entwässerungspläne (GEP).
 
-<sup>2</sup> Das Pflichtenheft zur Erstellung oder zur Nachführung des GEP, die Teilprojekte und der Massnahmenplan sind der Dienststelle Umwelt und Energie zur Genehmigung einzureichen. 9
+<sup>2</sup> Das Pflichtenheft zur Erstellung oder zur Nachführung des GEP, die Teilprojekte und der Massnahmenplan sind der Dienststelle Umwelt und Energie zur Genehmigung einzureichen.
 
 [^art_29-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. Mai 2011 (G 2011 148).
 
@@ -264,7 +252,7 @@ Nutzungsplanung Die Grundwasserschutzzonen und -areale sind im Zonenplan als ori
 
 <sup>2</sup> Die Gemeinde genehmigt Projekte für Hausanschlüsse.
 
-<sup>3</sup> Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig sind, ordnen bei Bedarf die Sanierung der Anlagen an.[^art_31-3]
+<sup>3</sup> Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig sind, ordnen bei Bedarf die Sanierung der Anlagen an.[^art_31-3] 10
 
 <sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5 des Planungs- und Baugesetzes vom 7. März 1989[^art_31-4] und § 64 Absatz 3 der Planungs- und Bauverordnung vom 27. November 2001[^art_31-5] finden in diesem Fall sinngemäss Anwendung.
 
@@ -276,9 +264,7 @@ Nutzungsplanung Die Grundwasserschutzzonen und -areale sind im Zonenplan als ori
 
 ### § 32 <a id="art-32"></a>
 
-Sonderfälle Die Dienststelle Umwelt und Energie a. kann die Vorbehandlung oder die Reinigung von Abwasser gemäss § 22 Absatz 3 EGGSchG verfügen, b. genehmigt Projekte für Abwasservorbehandlungs- und -reinigungsanlagen von Industrie und Gewerbe, c. prüft die fertigen Anlagen und kann die Behebung von Mängeln verfügen, d. erteilt nach erfolgreicher Abnahme die Betriebsbewilligung, 10
-
-e. überprüft periodisch die Wirkung der Anlagen zur Vorbehandlung und Reinigung von Abwasser aus Industrie und Gewerbe.
+Sonderfälle Die Dienststelle Umwelt und Energie a. kann die Vorbehandlung oder die Reinigung von Abwasser gemäss § 22 Absatz 3 EGGSchG verfügen, b. genehmigt Projekte für Abwasservorbehandlungs- und -reinigungsanlagen von Industrie und Gewerbe, c. prüft die fertigen Anlagen und kann die Behebung von Mängeln verfügen, d. erteilt nach erfolgreicher Abnahme die Betriebsbewilligung, e. überprüft periodisch die Wirkung der Anlagen zur Vorbehandlung und Reinigung von Abwasser aus Industrie und Gewerbe.
 
 ## VII. Gewässerschutz in der Landwirtschaft, Bodenschutz 
 
@@ -286,16 +272,14 @@ e. überprüft periodisch die Wirkung der Anlagen zur Vorbehandlung und Reinigun
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie a. nimmt zuhanden der Gemeinde Stellung zu Gesuchen um Ausnahmeregelungen für Anschlüsse an die Kanalisation,[^art_33-2] b. entscheidet über die Zulassung von Abfalldünger, c. stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
 
-<sup>2</sup> Sie erarbeitet in ihrem Aufgabenbereich die notwendigen Merkblätter für den Vollzug. Sie hört dabei die Dienststelle Landwirtschaft und Wald sowie weitere interessierte Kreise an.
+<sup>2</sup> Sie erarbeitet in ihrem Aufgabenbereich die notwendigen Merkblätter für den Vollzug. Sie hört dabei die Dienststelle Landwirtschaft und Wald sowie weitere interessierte Kreise an. 11
 
 [^art_33-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 [^art_33-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 ### § 34[^art_34-1] Aufgaben der Dienststelle Landwirtschaft und Wald <a id="art-34"></a>
 
-<sup>1</sup> Die Dienststelle Landwirtschaft und Wald a. führt die Düngerberatung zum Vollzug der Artikel 14 und 27 GSchG durch, b. kontrolliert die gemäss der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen vom 7. Dezember 1998[^art_34-2] anerkannten Landwirtschaftsbetriebe auf die Einhaltung der maximal zulässigen Anzahl Düngergrossvieheinheiten (DGVE) pro Hektare, c. setzt im Einzelfall die pro Hektare zulässigen DGVE herab, soweit Bodenbelastbarkeit, Höhenlage und topografische Verhältnisse dies erfordern, d. bewilligt Ausnahmen von den Anforderungen an die Nutzfläche im Sinn von Artikel 25 der Gewässerschutzverordnung vom 28. Oktober 1998, e. kontrolliert den Abfalldüngereinsatz, f. genehmigt die Hofdüngerabnahmeverträge und kontrolliert deren Einhaltung, g. schreibt die Kapazität der Lagereinrichtungen für Hofdünger vor und kontrolliert sie, h. berät die Landwirte beim Einsatz von phosphor- und stickstoffreduziertem Futter und kontrolliert die Einhaltung der Vereinbarungen, i. berät die Landwirte beim Einsatz der technischen Behandlungsverfahren und kontrolliert die Einhaltung der Vereinbarungen, 11
-
-j. berät die Landwirte über bodenschonende Anbauverfahren, k. kontrolliert die Funktionstüchtigkeit der Rauhfuttersilos, l. erlässt Sanierungsverfügungen, m. stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald a. führt die Düngerberatung zum Vollzug der Artikel 14 und 27 GSchG durch, b. kontrolliert die gemäss der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen vom 7. Dezember 1998[^art_34-2] anerkannten Landwirtschaftsbetriebe auf die Einhaltung der maximal zulässigen Anzahl Düngergrossvieheinheiten (DGVE) pro Hektare, c. setzt im Einzelfall die pro Hektare zulässigen DGVE herab, soweit Bodenbelastbarkeit, Höhenlage und topografische Verhältnisse dies erfordern, d. bewilligt Ausnahmen von den Anforderungen an die Nutzfläche im Sinn von Artikel 25 der Gewässerschutzverordnung vom 28. Oktober 1998, e. kontrolliert den Abfalldüngereinsatz, f. genehmigt die Hofdüngerabnahmeverträge und kontrolliert deren Einhaltung, g. schreibt die Kapazität der Lagereinrichtungen für Hofdünger vor und kontrolliert sie, h. berät die Landwirte beim Einsatz von phosphor- und stickstoffreduziertem Futter und kontrolliert die Einhaltung der Vereinbarungen, i. berät die Landwirte beim Einsatz der technischen Behandlungsverfahren und kontrolliert die Einhaltung der Vereinbarungen, j. berät die Landwirte über bodenschonende Anbauverfahren, k. kontrolliert die Funktionstüchtigkeit der Rauhfuttersilos, l. erlässt Sanierungsverfügungen, m. stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
 
 <sup>2</sup> Sie erarbeitet in ihrem Aufgabenbereich die notwendigen Merkblätter für den Vollzug. Sie hört dabei die Dienststelle Umwelt und Energie sowie weitere interessierte Kreise an.
 
@@ -306,7 +290,7 @@ j. berät die Landwirte über bodenschonende Anbauverfahren, k. kontrolliert die
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Vorschriften über die Bodenbewirtschaftung und den Bodenschutz gemäss § 24 EGGSchG.
 
-<sup>2</sup> Vorbehalten bleiben die Tätigkeiten der Dienststelle Landwirtschaft und Wald[^art_35-1] nach § 34.
+<sup>2</sup> Vorbehalten bleiben die Tätigkeiten der Dienststelle Landwirtschaft und Wald[^art_35-1] nach § 34. 12
 
 [^art_35-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Landwirtschaftsamt» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
 
@@ -325,7 +309,7 @@ j. berät die Landwirte über bodenschonende Anbauverfahren, k. kontrolliert die
 
 ### § 37[^art_37-1] <a id="art-37"></a>
 
-Gewässerschutzpolizei Die Dienststelle Umwelt und Energie organisiert die Gewässerschutzpolizei. 12
+Gewässerschutzpolizei Die Dienststelle Umwelt und Energie organisiert die Gewässerschutzpolizei.
 
 [^art_37-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
@@ -343,7 +327,7 @@ Die Dienststelle Umwelt und Energie ist die zuständige Behörde für die Aufgab
 
 <sup>1</sup> Die Gebühreneinnahmen müssen langfristig den Aufwand für die Siedlungsentwässerung decken.
 
-<sup>2</sup> Bei der Berechnung der Aufwendungen sind insbesondere zu berücksichtigen: a. die Art und die Menge des erzeugten Abwassers, b. die zur Substanzerhaltung der Anlagen erforderlichen Abschreibungen, c. die Zinsen, d. der geplante Investitionsbedarf für Unterhalt, Sanierung und Ersatz sowie für Anpassungen an gesetzliche Anforderungen oder für betriebliche Optimierungen.
+<sup>2</sup> Bei der Berechnung der Aufwendungen sind insbesondere zu berücksichtigen: a. die Art und die Menge des erzeugten Abwassers, b. die zur Substanzerhaltung der Anlagen erforderlichen Abschreibungen, c. die Zinsen, d. der geplante Investitionsbedarf für Unterhalt, Sanierung und Ersatz sowie für Anpassungen an gesetzliche Anforderungen oder für betriebliche Optimierungen. 13
 
 <sup>3</sup> Die Rückstellungen sind gemäss der vom Regierungsrat erlassenen Richtlinie zu bilden. Die Regierungsstatthalterinnen und -statthalter prüfen die Bildung der Rückstellungen periodisch.[^art_39-1]
 
@@ -353,7 +337,7 @@ Die Dienststelle Umwelt und Energie ist die zuständige Behörde für die Aufgab
 
 <sup>1</sup> Die Gemeinden erheben Anschlussgebühren und jährlich wiederkehrende Betriebsgebühren.
 
-<sup>2</sup> Gemeinden, die allgemeine Steuermittel für die Finanzierung der Siedlungsentwässerung beiziehen müssen, haben a. Anschlussgebühren zu beziehen, die mindestens 1000 Franken pro Einwohnergleichwert betragen; werden die Anschlussgebühren nach einem andern System ermittelt, müssen sie umgerechnet mindestens so hoch sein, wie wenn sie nach Einwohnergleichwerten ermittelt würden, b. pro Anschluss jährliche Mindestbetriebsgebühren zu beziehen, die einem Ansatz von 50 Kubikmetern Frischwasser entsprechen. 13
+<sup>2</sup> Gemeinden, die allgemeine Steuermittel für die Finanzierung der Siedlungsentwässerung beiziehen müssen, haben a. Anschlussgebühren zu beziehen, die mindestens 1000 Franken pro Einwohnergleichwert betragen; werden die Anschlussgebühren nach einem andern System ermittelt, müssen sie umgerechnet mindestens so hoch sein, wie wenn sie nach Einwohnergleichwerten ermittelt würden, b. pro Anschluss jährliche Mindestbetriebsgebühren zu beziehen, die einem Ansatz von 50 Kubikmetern Frischwasser entsprechen.
 
 <sup>3</sup> Für die Umrechnung der Entwässerungsobjekte in Einwohnergleichwerte ist die Tabelle im Anhang dieser Verordnung massgebend.
 
@@ -365,7 +349,7 @@ Die Dienststelle Umwelt und Energie ist die zuständige Behörde für die Aufgab
 
 <sup>3</sup> …[^art_41-3]
 
-<sup>4</sup> Übersteigen die Gebühren für die Finanzierung der Abwasserentsorgung den Maximalansatz nach Absatz 2, sind die Gemeinden berechtigt, allgemeine Steuermittel für die Finanzierung beizuziehen.
+<sup>4</sup> Übersteigen die Gebühren für die Finanzierung der Abwasserentsorgung den Maximalansatz nach Absatz 2, sind die Gemeinden berechtigt, allgemeine Steuermittel für die Finanzierung beizuziehen. 14
 
 [^art_41-1]: Fassung gemäss Änderung vom 16. September 2003, in Kraft seit dem 1. Januar 2004 (G 2003 301). 
 [^art_41-2]: Fassung gemäss Änderung vom 24. April 2007, in Kraft seit dem 1. Januar 2008 (G 2007 47).
@@ -385,7 +369,7 @@ Datenermittlung Die Dienststelle Landwirtschaft und Wald ermittelt aufgrund des 
 
 <sup>2</sup> Sie verfügt die Abgabe gemäss § 34 EGGSchG.
 
-<sup>3</sup> Ein weiteres Sanktionsverfahren kann erst nach Ablauf einer Frist von sechs Monaten eingeleitet werden. 14
+<sup>3</sup> Ein weiteres Sanktionsverfahren kann erst nach Ablauf einer Frist von sechs Monaten eingeleitet werden.
 
 [^art_43-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 
@@ -425,3 +409,5 @@ Tabelle für die Umrechnung der Entwässerungsobjekte in Einwohnergleichwerte zu
 | Saal und Garten von Restaurants | 20 Sitzplätze | 1 EGW |
 | Stark frequentierte Gaststätten, Au-tobahnraststätten, Berggasthäuser | 1 Sitzplatz | 1 EGW |
 | Spitäler, Alters- und Pflegeheime | 1 Bett | 2 EGW |
+
+<sup>27</sup> Der Zwischentitel «IV. Wasserentnahmen und -ableitungen» wurde durch die Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 231), aufgehoben. 
