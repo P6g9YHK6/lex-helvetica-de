@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [412.010](412.010%20Gymnasialverordnung%20%28GymV%29.md) | Gymnasialverordnung | GymV | 2004-06-21 | 2011-01-01 |
-| [412.011](412.011%20Standeskommissionsbeschluss%20zur%20Gymnasialverordnung.md) | Standeskommissionsbeschluss zur Gymnasialverordnung |  | 2006-08-14 | 2013-01-01 |
+| [412.011](412.011%20Standeskommissionsbeschluss%20zur%20Gymnasialverordnung.md) | Standeskommissionsbeschluss zur Gymnasialverordnung |  | 2006-08-14 | 2014-01-01 |
 | [412.012](412.012%20Landesschulkommissionsbeschluss%20zur%20Gymnasialverordnung.md) | Landesschulkommissionsbeschluss zur Gymnasialverordnung |  | 2007-08-01 | 2013-08-01 |
 | [412.013](412.013%20Weisung%20des%20Erziehungsdepartements%20betreffend%20die%20Aufnahme%20von%20Sch%C3%BClern%20an%20das%20Gymnasium%20Appenzell.md) | Weisung des Erziehungsdepartements betreffend die Aufnahme von Schülern an das Gymnasium Appenzell |  | 2010-01-01 | 2010-01-01 |
 | [412.014](412.014%20Weisung%20des%20Erziehungsdepartements%20betreffend%20die%20Nebenaufgaben%E2%80%A6%20%28Weisung%20Nebenaufgaben%29.md) | Weisung des Erziehungsdepartements betreffend die Nebenaufgaben des Lehrpersonals am Gymnasium Appenzell | Weisung Nebenaufgaben | 1999-08-01 | 1999-08-01 |
