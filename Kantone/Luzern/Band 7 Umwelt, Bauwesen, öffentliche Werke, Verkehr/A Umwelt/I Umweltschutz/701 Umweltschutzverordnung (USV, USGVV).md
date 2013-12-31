@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV, USGVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2011-02-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -13,21 +13,21 @@ source_format: "pdf"
 
 # Nr. 701 Umweltschutzverordnung 
 
-## vom 15. Dezember 1998* (Stand 1. Februar 2011)
+## vom 15. Dezember 1998* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_februar_201-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_januar_2014-1], auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_15_dezember_1998_stand_1_februar_201-1]: SRL Nr. 700
+[^vom_15_dezember_1998_stand_1_januar_2014-1]: SRL Nr. 700
 
 ## I. Allgemeine Zuständigkeitsordnung
 
 ### § 1 Kantonale Umweltschutzfachstelle <a id="art-1"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie[^art_1-1]  nimmt die Aufgaben der kantonalen Umweltschutzfachstelle gemäss Bundesrecht wahr und vollzieht den Umweltschutz, soweit nicht ausdrücklich etwas anderes geregelt ist.
+<sup>1</sup> Die Dienststelle Umwelt und Energie[^art_1-1] nimmt die Aufgaben der kantonalen Umweltschutzfachstelle gemäss Bundesrecht wahr und vollzieht den Umweltschutz, soweit nicht ausdrücklich etwas anderes geregelt ist.
 
 <sup>2</sup> Es nimmt die Aufgaben gemäss kantonalem Recht wahr, sofern der Regierungsrat keine andere Behörde bezeichnet.
 
@@ -53,7 +53,7 @@ Umweltschutzstelle der Gemeinde Die Umweltschutzstelle der Gemeinde koordiniert 
 
 ### § 5 Förderung <a id="art-5"></a>
 
-<sup>1</sup> Die Gesuche um Unterstützung gemäss § 7 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)[^art_5-1]  sind der Dienststelle Umwelt und Energie einzureichen.
+<sup>1</sup> Die Gesuche um Unterstützung gemäss § 7 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)[^art_5-1] sind der Dienststelle Umwelt und Energie einzureichen.
 
 <sup>2</sup> Die Höhe der Unterstützung bemisst sich nach dem Ausmass des öffentlichen Interesses und der mutmasslichen Reduktion der Umweltbelastung und beträgt maximal 30 Prozent der Kosten.
 
@@ -75,7 +75,7 @@ Umweltschutzstelle der Gemeinde Die Umweltschutzstelle der Gemeinde koordiniert 
 
 #### § 7 Anlagen mit erheblicher Luftverunreinigung <a id="art-7"></a>
 
-<sup>1</sup> Anlagen nach § 9 Absatz 4 EGUSG, die erhebliche Luftverunreinigungen verursachen, sind: a. Anlagen mit 100 bis 299 Parkplätzen, b. Anlagen mit Holzfeuerungen von mehr als 70 kW Feuerungswärmeleistung und handbeschickte Feuerungen für Restholz aus der holzverarbeitenden Industrie, c. Anlagen mit Öl- oder Gasfeuerungen von mehr als 350 kW Feuerungswärmeleistung, d. Industrie- und Gewerbeanlagen mit einem Schadstoffausstoss über der Mindestgrösse beim Massenstrom (Bagatellgrenze) nach der Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985[^art_7-1]  und e. Anlagen, von denen eine Geruchsbelästigung zu erwarten ist.
+<sup>1</sup> Anlagen nach § 9 Absatz 4 EGUSG, die erhebliche Luftverunreinigungen verursachen, sind: a. Anlagen mit 100 bis 299 Parkplätzen, b. Anlagen mit Holzfeuerungen von mehr als 70 kW Feuerungswärmeleistung und handbeschickte Feuerungen für Restholz aus der holzverarbeitenden Industrie, c. Anlagen mit Öl- oder Gasfeuerungen von mehr als 350 kW Feuerungswärmeleistung, d. Industrie- und Gewerbeanlagen mit einem Schadstoffausstoss über der Mindestgrösse beim Massenstrom (Bagatellgrenze) nach der Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985[^art_7-1] und e. Anlagen, von denen eine Geruchsbelästigung zu erwarten ist.
 
 <sup>2</sup> Die Dienststelle Umwelt und Energie ist die für die Stellungnahme zuständige Behörde.
 
@@ -147,7 +147,7 @@ b. überwacht die Einhaltung der Emissionsbegrenzungen und kann vom Inhaber eine
 
 #### § 17 <a id="art-17"></a>
 
-Lenkungsabgaben Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV) vom 12. November 1997[^art_17-1] .
+Lenkungsabgaben Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV) vom 12. November 1997[^art_17-1].
 
 [^art_17-1]: SR 814.018
 
@@ -163,9 +163,9 @@ Lenkungsabgaben Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen n
 
 ### § 18 Publikumsveranstaltungen mit Schall und Laser <a id="art-18"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 1996[^art_18-1] .
+<sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 1996[^art_18-1].
 
-<sup>2</sup> Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei[^art_18-2]  beiziehen.
+<sup>2</sup> Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei[^art_18-2] beiziehen.
 
 [^art_18-1]: SR 814.49
 [^art_18-2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 18, 39 und 45 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
@@ -199,21 +199,21 @@ Lärmsanierung der Eisenbahnen Die Dienststelle Verkehr und Infrastruktur vollzi
 
 #### § 21[^art_21-1] <a id="art-21"></a>
 
-Getränkeverpackungen Die Dienststelle Lebensmittelkontrolle und Veterinärwesen [^art_21-2] vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000[^art_21-3] .
+Getränkeverpackungen Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^art_21-2] vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000[^art_21-3].
 
 [^art_21-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-[^art_21-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung « Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
+[^art_21-2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 21, 25, 35, 38 und 41a die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt. 
 [^art_21-3]: SR 814.621
 
 #### § 22 <a id="art-22"></a>
 
-Elektrische und elektronische Geräte Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte vom 14. Januar 1998[^art_22-1] .
+Elektrische und elektronische Geräte Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte vom 14. Januar 1998[^art_22-1].
 
 [^art_22-1]: SR 814.620
 
 #### § 23[^art_23-1] Projektbewilligungsverfahren für Deponien und Abfallanlagen <a id="art-23"></a>
 
-<sup>1</sup> Die Vorschriften in den §§ 188 und 191–195 des Planungs- und Baugesetzes vom 7. März 1989[^art_23-2]  zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren für Deponien und Abfallanlagen sinngemäss Anwendung.
+<sup>1</sup> Die Vorschriften in den §§ 188 und 191–195 des Planungs- und Baugesetzes vom 7. März 1989[^art_23-2] zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren für Deponien und Abfallanlagen sinngemäss Anwendung.
 
 <sup>2</sup> Das Projektbewilligungsgesuch ist auch im Kantonsblatt öffentlich bekannt zu machen.
 
@@ -224,7 +224,7 @@ Elektrische und elektronische Geräte Die Dienststelle Umwelt und Energie vollzi
 
 #### § 24 <a id="art-24"></a>
 
-Deponienachsorge Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983[^art_24-1]  der Abschluss, die Nachsorge und die Sanierung der Deponie.
+Deponienachsorge Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983[^art_24-1] der Abschluss, die Nachsorge und die Sanierung der Deponie.
 
 [^art_24-1]: SR 814.01. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -236,9 +236,7 @@ Deponienachsorge Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetze
 
 <sup>2</sup> Es entsorgt insbesondere a. die Sonderabfälle, bei denen weder der Abgeber noch der Empfänger ermittelt werden kann, b. die Sonderabfälle, deren Abgeber oder Empfänger seine Entsorgungspflicht wegen Zahlungsunfähigkeit nicht erfüllen kann und seinen Wohn- oder Geschäftssitz im Kanton hat.
 
-<sup>3</sup> Die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_25-1]  bezeichnet Annahmestellen für Kleinmengen von Haushaltchemikalien und sammelt und entsorgt die übergebenen Abfälle.
-
-[^art_25-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 25, 35, 38 und 41a die Bezeichnung «Kantonsapotheker oder Kantonsapothekerin» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
+<sup>3</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bezeichnet Annahmestellen für Kleinmengen von Haushaltchemikalien und sammelt und entsorgt die übergebenen Abfälle.
 
 ### 3. Spezielle Abfallanlagen
 
@@ -248,7 +246,7 @@ Lagerung und Verschrottung ausgedienter Strassenfahrzeuge und Baumaschinen
 
 <sup>1</sup> Ausgediente Strassenfahrzeuge, Baumaschinen und dergleichen sowie Bestandteile davon dürfen im Freien nur auf bewilligten Sammelplätzen gelagert werden.
 
-<sup>2</sup> Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990[^art_26-1]  sinngemäss anzuwenden.
+<sup>2</sup> Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990[^art_26-1] sinngemäss anzuwenden.
 
 [^art_26-1]: SR 814.600
 
@@ -262,11 +260,11 @@ Gestaltung der Sammelplätze für ausgediente Strassenfahrzeuge und Baumaschinen
 
 <sup>3</sup> Die bautechnische Ausführung der Verkehrswege und des Betriebsareals ist den örtlichen Grund- und Quellwasserverhältnissen anzupassen.
 
-<sup>4</sup> Die zur weiteren Verwendung vorgesehenen Karosserien und Bestandteile sind in einem Gebäude zu lagern. 9
+<sup>4</sup> Die zur weiteren Verwendung vorgesehenen Karosserien und Bestandteile sind in einem Gebäude zu lagern.
 
 #### § 28 Metallhaltige Abfallsperrgüter <a id="art-28"></a>
 
-<sup>1</sup> Metallhaltige Abfallsperrgüter dürfen im Freien nur auf bewilligten Lagerplätzen, in Aufbereitungsanlagen des Altmetallhandels oder in den Sammelstellen der Gemeinden gelagert werden.
+<sup>1</sup> Metallhaltige Abfallsperrgüter dürfen im Freien nur auf bewilligten Lagerplätzen, in Aufbereitungsanlagen des Altmetallhandels oder in den Sammelstellen der Gemeinden gelagert werden. 9
 
 <sup>2</sup> Die Gemeinden richten Sammelstellen ein oder organisieren Sonderabfuhren für metallhaltige Abfallsperrgüter.
 
@@ -300,9 +298,9 @@ Untersuchungen, Sanierungsbedarf Die Dienststelle Umwelt und Energie ordnet die 
 
 <sup>3</sup> Der Bundesbeitrag wird vorgängig allfälliger Beitragsberechnungen abgezogen.
 
-<sup>4</sup> Die anrechenbaren Sanierungskosten werden nach Bundesrecht bestimmt. 10
+<sup>4</sup> Die anrechenbaren Sanierungskosten werden nach Bundesrecht bestimmt.
 
-<sup>5</sup> Deponien und Standorte müssen zur Ablagerung von Siedlungsabfällen geschaffen und betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG geleistet werden können. Diese betragen maximal 20 Prozent der anrechenbaren Sanierungskosten.
+<sup>5</sup> Deponien und Standorte müssen zur Ablagerung von Siedlungsabfällen geschaffen und betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG geleistet werden können. Diese betragen maximal 20 Prozent der anrechenbaren Sanierungskosten. 10
 
 ## VI. Bodenschutz
 
@@ -310,7 +308,7 @@ Untersuchungen, Sanierungsbedarf Die Dienststelle Umwelt und Energie ordnet die 
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Massnahmen gemäss Artikel 33 des Umweltschutzgesetzes, soweit keine anderen Zuständigkeiten festgelegt sind.
 
-<sup>2</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_33-1]  entscheidet über weiter gehende Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
+<sup>2</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_33-1] entscheidet über weiter gehende Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
 
 [^art_33-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 33, 36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt. 
 
@@ -326,13 +324,13 @@ Untersuchungen, Sanierungsbedarf Die Dienststelle Umwelt und Energie ordnet die 
 
 ### § 35 <a id="art-35"></a>
 
-Zuständigkeit der Dienststelle Lebensmittelkontrolle und Veterinärwesen
+Zuständigkeit der Dienststelle Lebensmittelkontrolle und Verbraucherschutz
 
-<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Veterinärwesen vollzieht die Bestimmungen nach der eidgenössischen Verordnung über umweltgefährdende Stoffe (Stoffverordnung) vom 9. Juni 1986[^art_35-1] . Sie führt den Kataster der in Betrieb stehenden schadstoffhaltigen Kondensatoren und Transformatoren (PCB-Kataster).
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht die Bestimmungen nach der eidgenössischen Verordnung über umweltgefährdende Stoffe (Stoffverordnung) vom 9. Juni 1986[^art_35-1]. Sie führt den Kataster der in Betrieb stehenden schadstoffhaltigen Kondensatoren und Transformatoren (PCB-Kataster).
 
-<sup>2</sup> Sie erteilt die Fachbewilligung Landwirtschaft für das Verwenden von Pflanzenbehandlungsmitteln. 11
+<sup>2</sup> Sie erteilt die Fachbewilligung Landwirtschaft für das Verwenden von Pflanzenbehandlungsmitteln.
 
-<sup>3</sup> Sie erteilt die Bewilligung zur Anwendung von Mitteln zum Schutz von Pflanzen vor Nagetieren (Rodentizide).
+<sup>3</sup> Sie erteilt die Bewilligung zur Anwendung von Mitteln zum Schutz von Pflanzen vor Nagetieren (Rodentizide). 11
 
 [^art_35-1]: SR 814.013. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
@@ -358,7 +356,7 @@ Zuständigkeit der Dienststelle Lebensmittelkontrolle und Veterinärwesen
 
 <sup>1</sup> Die Arbeitsgruppe Störfallverhütung koordiniert die Aufgaben des Katastrophenschutzes (Art. 10 USG), insbesondere die Vorsorge, unter den kantonalen Dienststellen und führt den Kataster für umweltgefährdende Stoffe (Risikokataster). 12
 
-<sup>2</sup> In der Arbeitsgruppe sind die Gebäudeversicherung, die Dienststelle Lebensmittelkontrolle und Veterinärwesen, die Dienststelle Wirtschaft und Arbeit[^art_38-1]  sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und Energie.
+<sup>2</sup> In der Arbeitsgruppe sind die Gebäudeversicherung, die Dienststelle Lebensmittelkontrolle und Verbraucherschutz, die Dienststelle Wirtschaft und Arbeit[^art_38-1] sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und Energie.
 
 [^art_38-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt. 
 
@@ -376,7 +374,7 @@ Alarmierung und Information der Bevölkerung Die Alarmierung und die Information
 
 #### § 41a[^art_41a-1] <a id="art-41a"></a>
 
-Gefahrengutbeauftragtenverordnung Die Dienststelle Lebensmittelkontrolle und Veterinärwesen vollzieht im Bereich der Strasse die Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) vom 15. Juni 2001[^art_41a-2] .
+Gefahrengutbeauftragtenverordnung Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht im Bereich der Strasse die Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) vom 15. Juni 2001[^art_41a-2].
 
 [^art_41a-1]: Fassung gemäss Änderung vom 28. Januar 2003, in Kraft seit dem 1. Februar 2003 (G 2003 8).
 [^art_41a-2]: SR 741.622
@@ -468,7 +466,7 @@ Gefahrengutbeauftragtenverordnung Die Dienststelle Lebensmittelkontrolle und Vet
 
 ### § 50 Übergangsbestimmung <a id="art-50"></a>
 
-<sup>1</sup> Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September 1989[^art_50-1]  werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung von Ausrüstungen für die Ölwehr weiterverwendet.
+<sup>1</sup> Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September 1989[^art_50-1] werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung von Ausrüstungen für die Ölwehr weiterverwendet.
 
 <sup>2</sup> Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbleibenden Stützpunkte aufgeteilt.
 
@@ -476,13 +474,13 @@ Gefahrengutbeauftragtenverordnung Die Dienststelle Lebensmittelkontrolle und Vet
 
 ### § 51 <a id="art-51"></a>
 
-Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_51-1]  wird aufgehoben.
+Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_51-1] wird aufgehoben.
 
 [^art_51-1]: K 1989 1865 und G 1990 1 (SRL Nr. 701)
 
 ### § 52 <a id="art-52"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. Januar 1999 in Kraft[^art_52-1] . Sie ist zu veröffentlichen.
+Inkrafttreten Die Verordnung tritt am 1. Januar 1999 in Kraft[^art_52-1]. Sie ist zu veröffentlichen.
 
 Luzern, 15. Dezember 1998
 
@@ -520,24 +518,28 @@ Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Vi
 
 ### 21 Erzeugung von Energie
 
-| 21.2 | **Anlagen zur thermischen Energieerzeugung mit einer Feuerungswärmeleistung oder einer pyrolytischen Leistung von - mehr als 100 MWth bei fossilen Energieträgern - mehr als 20 MWth bei erneuerbaren Energieträgern - mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) | Plangenehmigungsverfahren (Art. 7 BG über die Arbeit in Industrie, Gewerbe und Handel [Arbeitsgesetz] vom 13. März 1964[^21_erzeugung_von_energie-1]); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
+| 21.2[^21_erzeugung_von_energie-1] | **Anlagen zur thermischen Energieerzeugung mit einer Feuerungswärmeleistung oder einer pyrolytischen Leistung von - mehr als 100 MWth bei fossilen Energieträgern - mehr als 20 MWth bei erneuerbaren Energieträgern - mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) | Baubewilligungsverfahren (§ 196 PBG) |
 |---|---|---|
-| 21.2a | Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t Substrat (Frischsubstrat) pro Jahr |  |
 
-\*   Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011) ** Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
+\*   Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011) **  Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
 
 | Nr. | Anlagetyp* | massgebliches Verfahren |
 |---|---|---|
-| 21.3 | **Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit einer installierten Leistung von mehr als 3 MW | Mehrstufige UVP: 1. Stufe: in der Verordnung über die Umweltverträglichkeitsprüfung vom 19. Oktober 1988[^21_erzeugung_von_energie-2] geregelt 2. Stufe: Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
-| 21.4 | Anlagen zur Nutzung der Erdwärme (einschliesslich der Wärme von Grundwasser) mit mehr als 5 MWth | Konzessionsverfahren (§§ 10 ff. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003[^21_erzeugung_von_energie-3]) |
-| 21.6 | **Erdölraffinerien | Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
-| 21.7 | Anlagen zur Gewinnung von Erdöl, Erdgas oder Kohle | Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
+| 21.2a[^21_erzeugung_von_energie-2] | Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t Substrat (Frischsubstrat) pro Jahr | Baubewilligungsverfahren (§ 196 PBG) |
+| 21.3[^21_erzeugung_von_energie-3] | **Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit einer installierten Leistung von mehr als 3 MW | Mehrstufige UVP: 1. Stufe: in der Verordnung über die Umweltverträglichkeitsprüfung vom 19. Oktober 1988[^21_erzeugung_von_energie-4] geregelt 2. Stufe: Baubewilligungsverfahren (§ 196 PBG) |
+| 21.4 | Anlagen zur Nutzung der Erdwärme (einschliesslich der Wärme von Grundwasser) mit mehr als 5 MWth | Konzessionsverfahren (§§ 10 ff. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003[^21_erzeugung_von_energie-5]) |
+| 21.6[^21_erzeugung_von_energie-6] | **Erdölraffinerien | Baubewilligungsverfahren (§ 196 PBG) |
+| 21.7[^21_erzeugung_von_energie-7] | Anlagen zur Gewinnung von Erdöl, Erdgas oder Kohle |  |
 | 21.8 | Anlagen zur Nutzung der Windenergie mit einer installierten Leistung von mehr als 5 MW | Nutzungsplanungsverfahren (§§ 61 ff. PBG) |
 | 21.9 | Fotovoltaikanlagen mit einer installierten Leistung von mehr als 5 MW, die nicht an Gebäuden angebracht sind |  |
 
-[^21_erzeugung_von_energie-1]: SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^21_erzeugung_von_energie-2]: SR 814.011
-[^21_erzeugung_von_energie-3]: SRL Nr. 770
+[^21_erzeugung_von_energie-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^21_erzeugung_von_energie-2]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^21_erzeugung_von_energie-3]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^21_erzeugung_von_energie-4]: SR 814.011
+[^21_erzeugung_von_energie-5]: SRL Nr. 770
+[^21_erzeugung_von_energie-6]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^21_erzeugung_von_energie-7]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
 
 ### 22 Übertragung und Lagerung von Energie
 
@@ -545,7 +547,7 @@ Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Vi
 
 ### 50000 m<sup>3</sup> Gas bzw. 5000 m<sup>3</sup> Flüssigkeit enthalten 
 
-\*   Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011) ** Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
+\*   Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011) **  Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
 
 ## Wasserbau
 
@@ -570,7 +572,7 @@ Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Vi
 
 \*   Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011)
 
-[^4_entsorgung-1]: SRL Nr. 700
+[^4_entsorgung-1]: SRL Nr. 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^4_entsorgung-2]: SRL Nr. 702
 
 ## Sport, Tourismus und Freizeit
@@ -589,29 +591,43 @@ Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Vi
 
 ## Industrielle Betriebe
 
-| Nr. | Anlagetyp* | massgebliches Verfahren |
-|---|---|---|
-| 70.1 | ** Aluminiumhütten | Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
-| 70.2 | Stahlwerke |  |
-| 70.3 | Buntmetallwerke |  |
-| 70.4 | Anlagen zur Aufbereitung und Verhüttung von Schrott und Altmetallen | Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
-| 70.5 | Anlagen mit mehr als 5000 m<sup>2</sup> Betriebsfläche oder einer Produktionskapazität von mehr als 1000 t pro Jahr zur Synthese von chemischen Produkten |  |
-| 70.5a | Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen |  |
-| 70.6[^industrielle_betriebe-1] | Anlagen mit mehr als 5000 m<sup>2</sup> Betriebsfläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a |  |
-| 70.6a[^industrielle_betriebe-2] |  |  |
-| 70.7 | Chemikalienlager mit einer Lagerkapazität von mehr als 1000 t |  |
-| 70.8 | Sprengstoff- und Munitionsfabriken |  |
-| 70.9 | Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als 5000 t im Jahr |  |
-| 70.10 | Zementfabriken |  |
-| 70.10a | Belagswerke mit einer Produktionskapazität von mehr als 20000 t pro Jahr |  |
-| 70.11 | Glashütten mit einer Produktionskapazität von mehr als 30000 t im Jahr |  |
-| 70.12 | Zellstoff-(Zellulose-)Fabriken mit einer Produktionskapazität von mehr als 50000 t im Jahr |  |
-| 70.14 | Spanplattenwerke |  |
+| Nr. | Anlagetyp* massgebliches Verfahren |
+|---|---|
+| 70.1[^industrielle_betriebe-1] | ** Aluminiumhütten Baubewilligungsverfahren (§ 196 PBG) |
+| 70.2[^industrielle_betriebe-2] | Stahlwerke |
+| 70.3[^industrielle_betriebe-3] | Buntmetallwerke |
+| 70.4[^industrielle_betriebe-4] | Anlagen zur Aufbereitung und Verhüttung von Schrott und Altmetallen |
+| 70.5[^industrielle_betriebe-5] | Anlagen mit mehr als 5000 m<sup>2</sup> Betriebsfläche oder einer Produktionskapazität von mehr als 1000 t pro Jahr zur Synthese von chemischen Produkten |
+| 70.5a[^industrielle_betriebe-6] | Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen |
+| 70.6[^industrielle_betriebe-7] | Anlagen mit mehr als 5000 m<sup>2</sup> Betriebsfläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a |
+| 70.6a[^industrielle_betriebe-8] |  |
+| 70.7[^industrielle_betriebe-9] | Chemikalienlager mit einer Lagerkapazität von mehr als 1000 t |
+| 70.8[^industrielle_betriebe-10] | Sprengstoff- und Munitionsfabriken |
+| 70.9[^industrielle_betriebe-11] | Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als 5000 t im Jahr |
+| 70.10[^industrielle_betriebe-12] | Zementfabriken |
+| 70.10a[^industrielle_betriebe-13] | Belagswerke mit einer Produktionskapazität von mehr als 20000 t pro Jahr |
+| 70.11[^industrielle_betriebe-14] | Glashütten mit einer Produktionskapazität von mehr als 30000 t im Jahr |
+| 70.12[^industrielle_betriebe-15] | Zellstoff-(Zellulose-)Fabriken mit einer Produktionskapazität von mehr als 50000 t im Jahr |
+| 70.14[^industrielle_betriebe-16] | Spanplattenwerke |
 
-\*   Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011) ** Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
+\*   Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011) **  Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
 
-[^industrielle_betriebe-1]: Fassung gemäss Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
-[^industrielle_betriebe-2]: Aufgehoben durch Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
+[^industrielle_betriebe-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-2]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-3]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-4]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-5]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-6]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-7]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-8]: Aufgehoben durch Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
+[^industrielle_betriebe-9]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-10]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-11]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-12]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-13]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-14]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-15]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^industrielle_betriebe-16]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
 
 ## Andere Anlagen
 
@@ -624,12 +640,13 @@ Im Namen des Regierungsrates Der Schultheiss: Paul Huber Der Staatsschreiber: Vi
 | 80.5 | Einkaufszentren und Fachmärkte mit einer Verkaufsfläche von mehr als 7500 m<sup>2</sup> | Bebauungsplanverfahren (§ 170 PBG) |
 | 80.6 | Güterumschlagsplätze und Verteilzentren mit einer Lagerfläche von mehr als 20000 m<sup>2</sup> oder einem Lagervolumen von mehr als 120000 m<sup>3</sup> | Baubewilligungsverfahren (§ 196 PBG) |
 | 80.7 | Ortsfeste Funkanlagen (nur Sendereinrichtungen) mit 500 kW oder mehr Senderleistung |  |
-| 80.8 | Betriebe, in denen mit gentechnisch veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3 oder 4 nach der Einschliessungsverordnung vom 25. August 1999[^andere_anlagen-3] durchgeführt werden soll | Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) |
+| 80.8[^andere_anlagen-3] | Betriebe, in denen mit gentechnisch veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3 oder 4 nach der Einschliessungsverordnung vom 9. Mai 2012[^andere_anlagen-4] durchgeführt werden soll |  |
 
 \*   Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011)
 
 [^andere_anlagen-1]: SRL Nr. 903
 [^andere_anlagen-2]: SR 910.91
-[^andere_anlagen-3]: SR 814.912
+[^andere_anlagen-3]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+[^andere_anlagen-4]: SR 814.912
 
 \* G 1998 553; Abkürzung USV, USGVV
