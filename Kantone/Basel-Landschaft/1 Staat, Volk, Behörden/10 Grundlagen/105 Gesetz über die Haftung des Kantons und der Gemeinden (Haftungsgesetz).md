@@ -4,28 +4,29 @@ nr: "105"
 title: "Gesetz über die Haftung des Kantons und der Gemeinden"
 short: "Haftungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/105"
-version_date: "2011-01-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "2008-04-24"
 in_force_since: "1995-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1
+# Gesetz über die Haftung des Kantons und der Gemeinden
 
-# Gesetz über die Haftung des Kantons und der Gemeinden (Haftungsgesetz)
+(Haftungsgesetz)
 
-Vom 24. April 2008[^preamble-1]
+Vom 24.04.2008 (Stand 01.01.2014)
 
-GS 36.0732 – Vademekum dieses Erlasses
+Der Landrat des Kantons Basel-Landschaft,
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 13, § 60 und § 63
+gestützt auf § 13, § 60 und § 63 Absatz 1 der Kantonsverfassung[^preamble-1],
 
-<sup>2</sup> Absatz 1 der Kantonsverfassung , beschliesst:
+beschliesst:[^preamble-2]
 
-[^preamble-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.
 
-## A. Allgemeines
+## 1 Allgemeines
 
 ### § 1 Begriffe <a id="art-1"></a>
 
@@ -33,15 +34,12 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 13, § 60 und § 63
 
 <sup>2</sup> Als Mitarbeitende im Sinne dieses Gesetzes gelten, wer
 
-a. in einem Arbeitsverhältnis zum Staat steht;
-
-b. nebenamtliche Richterin oder nebenamtlicher Richter ist;
-
-c. Inhaberin oder Inhaber eines anderen Nebenamtes ist;
-
-d. Mitglied des Regierungsrates oder von exekutiven Organen und Behörden gemäss Gemeindegesetz ist;
-
-e. Ombudsman ist.
+- a. in einem Arbeitsverhältnis zum Staat steht;
+- b. nebenamtliche Richterin oder nebenamtlicher Richter ist;
+- c. Inhaberin oder Inhaber eines anderen Nebenamtes ist;
+- c<sup>bis</sup>. Angehörige oder Angehöriger der Feuerwehr ist;
+- d. Mitglied des Regierungsrates oder von exekutiven Organen und Behörden gemäss Gemeindegesetz ist;
+- e. Ombudsman ist.
 
 ### § 2 Anzuwendendes Recht <a id="art-2"></a>
 
@@ -53,7 +51,7 @@ e. Ombudsman ist.
 
 [^art_2-1]: SR 220
 
-## B. Haftung des Staates
+## 2 Haftung des Staates
 
 ### § 3 Grundsätze <a id="art-3"></a>
 
@@ -67,15 +65,14 @@ e. Ombudsman ist.
 
 ### § 4 Genugtuung <a id="art-4"></a>
 
-Die Bestimmungen des Schweizerischen Obligationenrechts über die Leistung von Genugtuung sind anzuwenden, wobei ein Verschulden nicht vorausgesetzt wird.
+<sup>1</sup> Die Bestimmungen des Schweizerischen Obligationenrechts über die Leistung von Genugtuung sind anzuwenden, wobei ein Verschulden nicht vorausgesetzt wird.
 
 ### § 5 Herabsetzungsgründe und Haftungsausschluss <a id="art-5"></a>
 
 <sup>1</sup> Die Haftung des Staates entfällt insbesondere, wenn
 
-a. der Schaden aufgrund höherer Gewalt, durch das Verhalten einer dritten oder der geschädigten Person eingetreten ist;
-
-b. die geschädigte Person es unterlässt, Rechtsmittel zu ergreifen, die ihr zur Verfügung standen, um sich dem schädigenden Verhalten zu widersetzen.
+- a. der Schaden aufgrund höherer Gewalt, durch das Verhalten einer dritten oder der geschädigten Person eingetreten ist;
+- b. die geschädigte Person es unterlässt, Rechtsmittel zu ergreifen, die ihr zur Verfügung standen, um sich dem schädigenden Verhalten zu widersetzen.
 
 <sup>2</sup> Erfolgt die Schädigung in Ausübung einer staatlichen Tätigkeit zum Schutze oder im Interesse der geschädigten Person, kann die Haftung angemessen herabgesetzt oder ausgeschlossen werden.
 
@@ -83,13 +80,14 @@ b. die geschädigte Person es unterlässt, Rechtsmittel zu ergreifen, die ihr zu
 
 ### § 6 Haftung für rechtmässiges Verhalten des Staates <a id="art-6"></a>
 
-<sup>1</sup> Der Staat haftet auch für den Schaden, den seine Mitarbeitenden rechtmässig verursacht haben, wenn einzelne unverhältnismässig schwer betroffen sind und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen (§ 13 Absatz 2 KV).
+<sup>1</sup> Der Staat haftet auch für den Schaden, den seine Mitarbeitenden rechtmässig verursacht haben, wenn einzelne unverhältnismässig schwer betroffen sind und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen (§ 13 Absatz 2 [KV](https://bl.clex.ch/data/100/de)).
 
 <sup>2</sup> Die Haftung des Staates für rechtmässiges Verhalten entfällt insbesondere, wenn:
 
-a. der Staat nicht hoheitlich gehandelt hat;
+- a. der Staat nicht hoheitlich gehandelt hat;
+- b. die geschädigte Person durch eigenes Handeln Anlass zur Schädigung gegeben hat.
 
-b. die geschädigte Person durch eigenes Handeln Anlass zur Schädigung gegeben hat. Im Übrigen sind die Herabsetzungs- und Ausschliessungsgründe gemäss § 5 dieses Gesetzes und den Bestimmungen des Schweizerischen Obligationenrechts sinngemäss anwendbar.
+<sup>3</sup> Im Übrigen sind die Herabsetzungs- und Ausschliessungsgründe gemäss § 5 dieses Gesetzes und den Bestimmungen des Schweizerischen Obligationenrechts sinngemäss anwendbar.
 
 ### § 7 Verfahren <a id="art-7"></a>
 
@@ -97,23 +95,16 @@ b. die geschädigte Person durch eigenes Handeln Anlass zur Schädigung gegeben 
 
 <sup>2</sup> Für Forderungen von Mitarbeitenden gegen den Staat aus dem Arbeitsverhältnis ist das Verfahren gemäss Personalgesetz[^art_7-1] anwendbar.
 
-<sup>3</sup> Forderungen gegen den Staat können für Einigungsverhandlungen bei der zuständigen Instanz angemeldet werden. Zuständig ist:[^art_7-2]
+<sup>3</sup> Forderungen gegen den Staat können für Einigungsverhandlungen bei der zuständigen Instanz angemeldet werden. Zuständig ist:
 
-a. die sachlich zuständige Direktion für die Kantonsverwaltung;
+- a. die sachlich zuständige Direktion für die Kantonsverwaltung;
+- b. die jeweilige Spitaldirektion für die Belange ihres Spitalbetriebs;
+- c. die Geschäftsleitung des Kantonsgerichts für die Gerichte;
+- d. der Ombudsman für die Ombudsstelle;
+- e. die jeweilige Gemeindeverwaltung für kommunale Angelegenheiten;
+- f. die jeweilige juristische Person des öffentlichen Rechts für ihre Angelegenheiten.
 
-b. die jeweilige Spitaldirektion für die Belange ihres Spitalbetriebs;
-
-c.[^art_7-3] die Geschäftsleitung des Kantonsgerichts für die Gerichte;
-
-d. der Ombudsman für die Ombudsstelle;
-
-e. die jeweilige Gemeindeverwaltung für kommunale Angelegenheiten;
-
-f. die jeweilige juristische Person des öffentlichen Rechts für ihre Angelegenheiten.
-
-[^art_7-1]: SGS 150
-[^art_7-2]: Fassung vom 12. März 2009 (GS 37.94), in Kraft seit 1. Januar 2011.
-[^art_7-3]: Fassung vom 12. März 2009 (GS 37.94), in Kraft seit 1. Januar 2011.
+[^art_7-1]: SGS [150](https://bl.clex.ch/data/150/de)
 
 ### § 8 Mehrere Gemeinwesen <a id="art-8"></a>
 
@@ -125,23 +116,23 @@ f. die jeweilige juristische Person des öffentlichen Rechts für ihre Angelegen
 
 ### § 9 Prüfungsbefugnis bei formeller Rechtskraft <a id="art-9"></a>
 
-Im Verfahren um Haftungsforderungen kann die Rechtmässigkeit formell rechtskräftiger Verfügungen, Entscheide und Urteile nicht überprüft werden; ausgenommen bei Nichtigkeit.
+<sup>1</sup> Im Verfahren um Haftungsforderungen kann die Rechtmässigkeit formell rechtskräftiger Verfügungen, Entscheide und Urteile nicht überprüft werden; ausgenommen bei Nichtigkeit.
 
 ### § 10 Verjährung <a id="art-10"></a>
 
-<sup>1</sup> Die Verjährung der Haftung des Staates richtet sich unter Vorbehalt dieses oder eines anderen Gesetzes nach den Bestimmungen des Schweizerischen Obligationenrechts. 4
+<sup>1</sup> Die Verjährung der Haftung des Staates richtet sich unter Vorbehalt dieses oder eines anderen Gesetzes nach den Bestimmungen des Schweizerischen Obligationenrechts.
 
-Mit der Forderungsanmeldung steht die Verjährung für die Dauer der Einigungsverhandlung still, bis eine Partei die Fortsetzung der Verhandlung verweigert, jedoch längstens sechs Monate.
+<sup>2</sup> Mit der Forderungsanmeldung steht die Verjährung für die Dauer der Einigungsverhandlung still, bis eine Partei die Fortsetzung der Verhandlung verweigert, jedoch längstens 6 Monate.
 
-## C. Haftung und Schadloshaltung der Mitarbeitenden
+## 3 Haftung und Schadloshaltung der Mitarbeitenden
 
 ### § 11 Direkter Schaden (Eigenschadenforderung) <a id="art-11"></a>
 
-Mitarbeitende haften dem Staat für den Schaden, den sie ihm rechtswidrig sowie vorsätzlich oder grobfahrlässig verursacht haben.
+<sup>1</sup> Mitarbeitende haften dem Staat für den Schaden, den sie ihm rechtswidrig sowie vorsätzlich oder grobfahrlässig verursacht haben.
 
 ### § 12 Rückgriff bei Schädigung Dritter (Rückgriffsforderung) <a id="art-12"></a>
 
-Der Staat kann auf Mitarbeitende Rückgriff nehmen, soweit diese Dritten rechtswidrig und vorsätzlich oder grobfahrlässig einen Schaden verursacht haben und soweit der Staat dafür Ersatz zu leisten hat.
+<sup>1</sup> Der Staat kann auf Mitarbeitende Rückgriff nehmen, soweit diese Dritten rechtswidrig und vorsätzlich oder grobfahrlässig einen Schaden verursacht haben und soweit der Staat dafür Ersatz zu leisten hat.
 
 ### § 13 Gemeinsame Schadensverursachung <a id="art-13"></a>
 
@@ -151,21 +142,21 @@ Der Staat kann auf Mitarbeitende Rückgriff nehmen, soweit diese Dritten rechtsw
 
 ### § 14 Haftungsausschluss bei Behördenbeschlüssen <a id="art-14"></a>
 
-Haben Behördenmitglieder nicht für einen Beschluss gestimmt, haften sie nicht für den daraus resultierenden Schaden.
+<sup>1</sup> Haben Behördenmitglieder nicht für einen Beschluss gestimmt, haften sie nicht für den daraus resultierenden Schaden.
 
 ### § 15 Schadloshaltung der persönlich haftenden Mitarbeitenden <a id="art-15"></a>
 
-Haften Mitarbeitende aus amtlicher Tätigkeit persönlich, werden sie vom Staat schadlos gehalten, sofern sie weder den Schaden vorsätzlich noch grobfahrlässig verursacht noch nachher durch eigenmächtiges Vorgehen die Stellung des Staates verschlechtert haben.
+<sup>1</sup> Haften Mitarbeitende aus amtlicher Tätigkeit persönlich, werden sie vom Staat schadlos gehalten, sofern sie weder den Schaden vorsätzlich noch grobfahrlässig verursacht noch nachher durch eigenmächtiges Vorgehen die Stellung des Staates verschlechtert haben.
 
 ### § 16 Haftung nach Ausscheiden aus dem Arbeitsverhältnis <a id="art-16"></a>
 
-Eigenschaden- und Rückgriffsforderungen gegen Mitarbeitende können auch nach Auflösung des Arbeitsverhältnisses, Amtes oder Nebenamtes geltend gemacht werden.
+<sup>1</sup> Eigenschaden- und Rückgriffsforderungen gegen Mitarbeitende können auch nach Auflösung des Arbeitsverhältnisses, Amtes oder Nebenamtes geltend gemacht werden.
 
 ### § 17 Verrechnung <a id="art-17"></a>
 
-<sup>1</sup> Eigenschaden- und Rückgriffsforderungen gegen Mitarbeitende können mit Besoldungs- und anderen Ansprüchen verrechnet werden, soweit diese pfändbar sind. 5
+<sup>1</sup> Eigenschaden- und Rückgriffsforderungen gegen Mitarbeitende können mit Besoldungs- und anderen Ansprüchen verrechnet werden, soweit diese pfändbar sind.
 
-Es können Zahlungsvereinbarungen abgeschlossen werden.
+<sup>2</sup> Es können Zahlungsvereinbarungen abgeschlossen werden.
 
 ### § 18 Verjährung <a id="art-18"></a>
 
@@ -179,93 +170,81 @@ Es können Zahlungsvereinbarungen abgeschlossen werden.
 
 <sup>2</sup> Abweichend von Absatz 1 ist zuständig:
 
-a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrates oder gegen den Ombudsman;
-
-b. die Geschäftsleitung des Kantonsgerichts bei Forderungen gegen Mitglieder der Gerichte der unteren Instanzen
-
-c. der Gemeinderat bei Forderungen gegen Mitarbeitende der Gemeinden und Mitglieder von Behörden der Gemeinden;
-
-d. der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderates.
+- a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrates oder gegen den Ombudsman;
+- b. die Geschäftsleitung des Kantonsgerichts bei Forderungen gegen Mitglieder der Gerichte der unteren Instanzen
+- c. der Gemeinderat bei Forderungen gegen Mitarbeitende der Gemeinden und Mitglieder von Behörden der Gemeinden;
+- d. der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderates.
 
 <sup>3</sup> Entscheide des Landrates und des Regierungsrates können mit Beschwerde an das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, weitergezogen werden.
 
 ### § 20 Prüfungsbefugnis bei Rückgriffsforderungen <a id="art-20"></a>
 
-Bei der Beurteilung von Rückgriffsforderungen ist die Entscheidinstanz an das Urteil über die Ansprüche der geschädigten Drittperson gegen den Staat nicht gebunden.
+<sup>1</sup> Bei der Beurteilung von Rückgriffsforderungen ist die Entscheidinstanz an das Urteil über die Ansprüche der geschädigten Drittperson gegen den Staat nicht gebunden.
 
-## D. Schluss- und Übergangsbestimmungen
+## 4 Schluss- und Übergangsbestimmungen
 
 ### § 21 Übergangsbestimmung <a id="art-21"></a>
 
-Vor dem Inkrafttreten verursachte Schäden werden nach bisherigem Recht beurteilt. 6
+<sup>1</sup> Vor dem Inkrafttreten verursachte Schäden werden nach bisherigem Recht beurteilt.
 
 ### § 22 Änderung des Personalgesetzes <a id="art-22"></a>
 
-Das Gesetz vom 25. September 1997[^art_22-1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^art_22-2]
+<sup>1</sup> Das Gesetz vom 25. September 1997[^art_22-1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^art_22-2]
 
-[^art_22-1]: GS 32.1008, SGS 150
+[^art_22-1]: GS 32.1008, SGS [150](https://bl.clex.ch/data/150/de)
 [^art_22-2]: GS 36.737
 
 ### § 23 Änderung des Gemeindegesetzes <a id="art-23"></a>
 
-Das Gesetz vom 28. Mai 1970[^art_23-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_23-2]
+<sup>1</sup> Das Gesetz vom 28. Mai 1970[^art_23-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_23-2]
 
-[^art_23-1]: GS 24.293, SGS 180
+[^art_23-1]: GS 24.293, SGS [180](https://bl.clex.ch/data/180/de)
 [^art_23-2]: GS 36.737
 
 ### § 24 Änderung der Verwaltungsprozessordnung <a id="art-24"></a>
 
-Das Gesetz vom 16. Dezember 1993[^art_24-1] über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung) wird wie folgt geändert: ...[^art_24-2]
+<sup>1</sup> Das Gesetz vom 16. Dezember 1993[^art_24-1] über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung) wird wie folgt geändert: ...[^art_24-2]
 
-[^art_24-1]: GS 31.847, SGS 271
+[^art_24-1]: GS 31.847, SGS [271](https://bl.clex.ch/data/271/de)
 [^art_24-2]: GS 36.738
 
 ### § 25 Änderung des EG ZGB <a id="art-25"></a>
 
-Das Gesetz vom 16. November 2006[^art_25-1]  über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^art_25-2]
+<sup>1</sup> Das Gesetz vom 16. November 2006[^art_25-1] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^art_25-2]
 
-[^art_25-1]: GS 36.153, SGS 211
+[^art_25-1]: GS 36.153, SGS [211](https://bl.clex.ch/data/211/de)
 [^art_25-2]: GS 36.738
 
 ### § 26 Änderung des Polizeigesetzes <a id="art-26"></a>
 
-Das Polizeigesetz (PolG) vom 28. November 1996[^art_26-1] wird wie folgt geändert: ...[^art_26-2]
+<sup>1</sup> Das Polizeigesetz (PolG) vom 28. November 1996[^art_26-1] wird wie folgt geändert: ...[^art_26-2]
 
-[^art_26-1]: GS 32.778, SGS 700
+[^art_26-1]: GS 32.778, SGS [700](https://bl.clex.ch/data/700/de)
 [^art_26-2]: GS 36.738
 
 ### § 27 Aufhebung bisherigen Rechts <a id="art-27"></a>
 
-<sup>11</sup> Das Gesetz vom 25. November 1851 für die Verantwortlichkeit der Behörden und Beamten wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 25. November 1851[^art_27-1] für die Verantwortlichkeit der Behörden und Beamten wird aufgehoben.
+
+[^art_27-1]: GS 5.194, SGS 105
 
 ### § 28 Inkrafttreten <a id="art-28"></a>
 
-<sup>12</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes . 7
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^art_28-1].
 
-## Vademekum
+[^art_28-1]: Vom Regierungsrat am 19. August 2008 auf den 1. September 2008 in Kraft gesetzt.
 
-## Erlasstitel Gesetz über die Haftung des Kantons und der Gemeinden (Haftungsgesetz)
+Fundstelle: GS 36.0732
 
-SGS-Nr. 105
+## Anhänge
 
-GS-Nr. 36.732
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/2118)
 
-Erlassdatum 24. April 2008 (Landratsgeschäft 2007-082)
+## Änderungstabelle - Nach Beschlussdatum
 
-In Kraft seit 1. September 2008
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
-
-<sup>2</sup> GS 29.276, SGS 100
-
-<sup>11</sup> GS 5.194, SGS 105
-
-<sup>12</sup> Vom Regierungsrat am 19. August 2008 auf den 1. September 2008 in Kraft gesetzt.
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 24.04.2008 | 01.09.2008 | Erlass | Erstfassung | GS 36.0732 |
+| 12.03.2009 | 01.01.2011 | § 7 Abs. 3 | geändert | GS 37.94 |
+| 12.03.2009 | 01.01.2011 | § 7 Abs. 3, Bst. c. | geändert | GS 37.94 |
+| 07.02.2013 | 01.01.2014 | § 1 Abs. 2, Bst. c<sup>bis</sup>. | geändert | GS 38.246 |
