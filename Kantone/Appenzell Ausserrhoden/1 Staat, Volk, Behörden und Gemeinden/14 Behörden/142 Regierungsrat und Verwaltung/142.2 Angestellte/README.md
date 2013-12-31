@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [142.211.4](142.211.4%20Weisungen%20%C3%BCber%20das%20Mitarbeitendengespr%C3%A4ch.md) | Weisungen über das Mitarbeitendengespräch |  | 2012-09-14 | 2012-09-14 |
 | [142.212](142.212%20Personalverordnung%20%28PGV%29.md) | Personalverordnung | PGV | 2008-01-01 | 2008-01-01 |
 | [142.213.1](142.213.1%20Reglement%20%C3%BCber%20die%20Teilliquidation%20der%20Pensionskasse%20von%20Appenzell%20Ausserrhoden.md) | Reglement über die Teilliquidation der Pensionskasse von Appenzell Ausserrhoden |  | 2008-01-01 | 2008-01-01 |
+| [142.22](142.22%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20AR%20%28PKG%29.md) | Gesetz über die Pensionskasse AR | PKG | 2014-01-01 | 2014-01-01 |
