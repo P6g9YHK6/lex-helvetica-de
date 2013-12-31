@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [70.1211](70.1211%20Reglement%20%C3%BCber%20das%20Messwesen.md) | Reglement über das Messwesen |  | 2003-01-01 | 2012-06-01 |
+| [70.1211](70.1211%20Reglement%20%C3%BCber%20das%20Messwesen.md) | Reglement über das Messwesen |  | 2003-01-01 | 2014-01-01 |
