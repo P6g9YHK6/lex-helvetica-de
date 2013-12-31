@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [235.1](235.1%20Bundesgesetz%20%C3%BCber%20den%20Datenschutz%20%28DSG%29.md) | Bundesgesetz vom 19. Juni 1992 über den Datenschutz (DSG) | DSG | 1993-07-01 | 2011-01-01 ([AS 2010 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)) |
+| [235.1](235.1%20Bundesgesetz%20%C3%BCber%20den%20Datenschutz%20%28DSG%29.md) | Bundesgesetz vom 19. Juni 1992 über den Datenschutz (DSG) | DSG | 1993-07-01 | 2014-01-01 ([AS 2013 3215](https://fedlex.data.admin.ch/eli/oc/2013/617)) |
 | [235.11](235.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Datenschutz%20%28VDSG%29.md) | Verordnung vom 14. Juni 1993 zum Bundesgesetz über den Datenschutz (VDSG) | VDSG | 1993-07-01 | 2012-10-16 ([AS 2012 5521](https://fedlex.data.admin.ch/eli/oc/2012/635)) |
 | [235.13](235.13%20Verordnung%20%C3%BCber%20die%20Datenschutzzertifizierungen%20%28VDSZ%29.md) | Verordnung vom 28. September 2007 über die Datenschutzzertifizierungen (VDSZ) | VDSZ | 2008-01-01 | 2010-04-01 ([AS 2010 949](https://fedlex.data.admin.ch/eli/oc/2010/151)) |
 | [235.2](235.2%20Bundesgesetz%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20im%20Eidgen%C3%B6ssischen%20Departement%20f%C3%BCr%20ausw%C3%A4rtige%E2%80%A6.md) | Bundesgesetz vom 24. März 2000 über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten |  | 2000-09-01 | 2008-08-01 ([AS 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
