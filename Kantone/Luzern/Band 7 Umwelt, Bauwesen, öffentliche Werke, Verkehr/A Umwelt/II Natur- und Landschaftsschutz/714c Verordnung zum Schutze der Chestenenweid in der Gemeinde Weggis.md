@@ -3,61 +3,66 @@ canton: "LU"
 nr: "714c"
 title: "Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis"
 link: "https://srl.lu.ch/app/de/texts_of_law/714c"
-version_date: "2010-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "1974-02-01"
 in_force_since: "2004-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-## Nr. 714c Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis 
+# Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis
 
-## vom 1. Februar 1974* (Stand 1. Januar 2010)
+vom 01.02.1974 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_1_februar_1974_stand_1_januar_2010-1],[^vom_1_februar_1974_stand_1_januar_2010-2]
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^preamble-1],
 
 beschliesst:
 
-[^vom_1_februar_1974_stand_1_januar_2010-1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_1_februar_1974_stand_1_januar_2010-2]: Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). 
+[^preamble-1]: SRL Nr. [709a](https://srl.lu.ch/data/709a/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## I. Geschütztes Gebiet
+## 1 Geschütztes Gebiet
 
-### § 1 <a id="art-1"></a>
+### § 1 Zweck <a id="art-1"></a>
 
-Zweck Die Chestenenweid wird zur Sicherung der Landschaft vor Verunstaltung sowie zur Erhaltung der Tier- und Pflanzenwelt unter Schutz gestellt.
+<sup>1</sup> Die Chestenenweid wird zur Sicherung der Landschaft vor Verunstaltung sowie zur Erhaltung der Tier- und Pflanzenwelt unter Schutz gestellt.
 
-### § 2 <a id="art-2"></a>
+### § 2 Geschütztes Gebiet <a id="art-2"></a>
 
-2
+<sup>1</sup> Das Naturschutzgebiet ist auf einem Plan im Massstab 1:5000 eingezeichnet, welcher Bestandteil dieser Verordnung ist.
 
-## II. Schutzvorschriften
+<sup>2</sup> Der Plan liegt in der Gemeinde Weggis und in der Dienststelle Landwirtschaft und Wald[^art_2-1] zur Einsicht auf.
 
-### § 3 <a id="art-3"></a>
+[^art_2-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 7 und 10 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
 
-Pflanzen- und Tierschutz Im ganzen Naturschutzgebiet sind untersagt: a. das Pflücken, Ausgraben, Ausreissen und Vernichten von Pflanzen jeder Art; b. jede Störung der Tierwelt durch Jagd oder auf andere Weise, insbesondere auch das Fangen von Insekten in allen ihren Entwicklungsstadien (Schmetterlinge usw.).
+## 2 Schutzvorschriften
 
-### § 4 <a id="art-4"></a>
+### § 3 Pflanzen- und Tierschutz <a id="art-3"></a>
 
-Schutz der Bodenfläche Jede Veränderung oder Schmälerung der Riedflächen und des Trockenrasens durch Ausgrabungen, Aufschüttungen, Entwässerungen, Bewässerungen oder sonstige Veränderungen des Wasserhaushaltes sowie die Düngung sind untersagt.
+<sup>1</sup> Im ganzen Naturschutzgebiet sind untersagt:
 
-### § 5 <a id="art-5"></a>
+- a. das Pflücken, Ausgraben, Ausreissen und Vernichten von Pflanzen jeder Art;
+- b. jede Störung der Tierwelt durch Jagd oder auf andere Weise, insbesondere auch das Fangen von Insekten in allen ihren Entwicklungsstadien (Schmetterlinge usw.).
 
-Verbot von baulichen Anlagen
+### § 4 Schutz der Bodenfläche <a id="art-4"></a>
+
+<sup>1</sup> Jede Veränderung oder Schmälerung der Riedflächen und des Trockenrasens durch Ausgrabungen, Aufschüttungen, Entwässerungen, Bewässerungen oder sonstige Veränderungen des Wasserhaushaltes sowie die Düngung sind untersagt.
+
+### § 5 Verbot von baulichen Anlagen <a id="art-5"></a>
 
 <sup>1</sup> Im ganzen Naturschutzgebiet dürfen keine Hoch- und Tiefbauten, keine Masten, Freileitungen, festen Einfriedungen und Reklamevorrichtungen errichtet werden.
 
 <sup>2</sup> Davon ausgenommen ist die schonende Errichtung einer mobilen Transportseilanlage zur forstwirtschaftlichen Nutzung der oberhalb und seitlich des Naturschutzgebietes liegenden Wälder.
 
-### § 6 <a id="art-6"></a>
+### § 6 Ablagerungen, Campieren <a id="art-6"></a>
 
-Ablagerungen, Campieren Im ganzen Naturschutzgebiet sind verboten: a. das Ablagern von Materialien jeder Art wie Schutt, Kehricht, Motorfahrzeuge und dergleichen; b. das Aufstellen von Zelten, Wohnwagen und dergleichen.
+<sup>1</sup> Im ganzen Naturschutzgebiet sind verboten:
 
-### § 7 <a id="art-7"></a>
+- a. das Ablagern von Materialien jeder Art wie Schutt, Kehricht, Motorfahrzeuge und dergleichen;
+- b. das Aufstellen von Zelten, Wohnwagen und dergleichen.
 
-Land- und forstwirtschaftliche Nutzung
+### § 7 Land- und forstwirtschaftliche Nutzung <a id="art-7"></a>
 
 <sup>1</sup> Die landwirtschaftliche Nutzung bleibt im bisherigen Ausmasse gewährleistet.
 
@@ -65,65 +70,54 @@ Land- und forstwirtschaftliche Nutzung
 
 <sup>3</sup> Um die intensive Überwachsung durch Jungholz und Buschwerk zu verhindern, kann die Dienststelle Landwirtschaft und Wald Ausforstungen verlangen.
 
-### 3
+### § 8 Ausnahmebewilligungen <a id="art-8"></a>
 
-#### § 8[^art_8-1] <a id="art-8"></a>
+<sup>1</sup> Ausnahmen von den Schutzvorschriften können bewilligt werden
 
-b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
+- a. im Interesse der Schutzziele oder
+- b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_8-2] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_8-3] .
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_8-1] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^art_8-2].
 
-[^art_8-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-[^art_8-2]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_8-3]: SRL Nr. 735
+[^art_8-1]: SR [700](https://db.clex.ch/link/Bund/700/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_8-2]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 
-#### § 9 <a id="art-9"></a>
+### § 9 Bedingungen und Auflagen <a id="art-9"></a>
 
-Bedingungen und Auflagen Die auf Grund dieser Verordnung erteilten Bewilligungen können mit Bedingungen oder Auflagen im Interesse des Schutzzweckes verbunden werden.
+<sup>1</sup> Die auf Grund dieser Verordnung erteilten Bewilligungen können mit Bedingungen oder Auflagen im Interesse des Schutzzweckes verbunden werden.
 
-## III. Verfahren
+## 3 Verfahren
 
-### ,
+### § 10 Zuständigkeit <a id="art-10"></a>
 
-### 11
+<sup>1</sup> Zuständig ist
 
-#### § 10[^art_10-1] <a id="art-10"></a>
+- a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raum und Wirtschaft[^art_10-1] gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_10-2],
+- b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_10-2] b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
+[^art_10-1]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
+[^art_10-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
 
-[^art_10-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-[^art_10-2]: SRL Nr. 736
+### § 11 … <a id="art-11"></a>
 
-## §§ 11–12[^11_1210-1]
+### § 12 … <a id="art-12"></a>
 
-[^11_1210-1]: Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+## 4 Straf- und Schlussbestimmungen
 
-## IV. Straf- und Schlussbestimmungen
+### § 13 Strafbestimmungen <a id="art-13"></a>
 
-### § 13 <a id="art-13"></a>
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.
 
-4
+<sup>2</sup> Wer gegen die Vorschriften in den §§ 3, 4, 5 Absatz 1, 6 und 7 Absatz 2 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
-bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.<sup>13</sup>
+### § 14 Änderung bisherigen Rechts <a id="art-14"></a>
 
-<sup>2</sup> Wer gegen die Vorschriften in den §§ 3, 4, 5 Absatz 1, 6 und 7 Absatz 2 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
+<sup>1</sup> Das Naturschutzgebiet im Sinn dieser Verordnung wird aus dem Schutz gemäss der Verordnung über den Pflanzenschutz im Rigigebiet vom 6. April 1970[^art_14-1] entlassen (Änderung von § 1).
 
-…<sup>14</sup>
+[^art_14-1]: SRL Nr. [716a](https://srl.lu.ch/data/716a/de)
 
-### § 14 <a id="art-14"></a>
+### § 15 Inkrafttreten <a id="art-15"></a>
 
-Änderung bisherigen Rechts Das Naturschutzgebiet im Sinne dieser Verordnung wird aus dem Schutz gemäss der Verordnung über den Pflanzenschutz im Rigigebiet vom 6. April 1970<sup>15</sup>  entlassen (Änderung von § 1).
+<sup>1</sup> Diese Verordnung tritt am 15. Februar 1974 in Kraft. Sie ist zu veröffentlichen.
 
-### § 15 <a id="art-15"></a>
-
-Inkrafttreten Diese Verordnung tritt am 15. Februar 1974 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 1. Februar 1974
-
-Im Namen des Regierungsrates Der Schultheiss: Mugglin Der Staatsschreiber: Schwegler
-
-<sup>13</sup> <sup>Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).</sup>
-
-<sup>14</sup> <sup>Der Zwischentitel «IV. Schlussbestimmung» wurde durch Änderung vom 23. März 2004, in Kraft seit</sup> dem 1. April 2004 (G 2004 176), aufgehoben.
-
-<sup>15</sup> <sup>SRL Nr. 716a</sup>
+V XVIII 835
