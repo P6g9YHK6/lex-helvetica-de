@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [295](295%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Greppen%20und%20Weggis%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Betreibungskreise Greppen und Weggis zu einem Betreibungskreis |  | 1991-06-30 | 1991-06-30 |
 | [298](298%20Beschluss%20%C3%BCber%20die%20Aufteilung%20des%20Betreibungskreises%20Gettnau-Ohmstal%20in%20die%20Betreibungskreise%E2%80%A6.md) | Beschluss über die Aufteilung des Betreibungskreises Gettnau-Ohmstal in die Betreibungskreise Gettnau und Ohmstal |  | 1997-09-23 | 2008-09-07 |
-| [670](670%20Gesetz%20betreffend%20das%20Berg-Regal.md) | Gesetz betreffend das Berg-Regal |  | 2002-01-01 | 2008-08-01 |
+| [670](670%20Gesetz%20%C3%BCber%20die%20Gewinnung%20von%20Bodensch%C3%A4tzen%20und%20die%20Nutzung%20des%20Untergrunds.md) | Gesetz über die Gewinnung von Bodenschätzen und die Nutzung des Untergrunds |  | 2002-01-01 | 2014-01-01 ([LU 2013-65](https://srl.lu.ch/api/de/change_documents/file_dictionaries/22/pdf_file)) |
 | [676](676%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md) | Interkantonale Vereinbarung über den Salzverkauf in der Schweiz |  | 1975-10-01 | 1975-10-01 |
 | [677](677%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Gesetz über das Salzregal |  | 1975-12-01 | 1975-12-01 |
 | [292d](292d%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Buttisholz%20und%20Nottwil%20zu%20einem%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Buttisholz und Nottwil zu einem Betreibungskreis |  | 2004-04-25 | 2004-04-25 |
