@@ -24,4 +24,4 @@
 | [211.71](211.71%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Zivilrecht%20%28GebV%29.md) | Verordnung über die Gebühren zum Zivilrecht | GebV | 2006-01-01 | 2013-01-01 |
 | [211.81](211.81%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20Wegweisungen.md) | Verordnung über die Zuständigkeit für Wegweisungen |  | 2007-07-01 | 2007-07-01 |
 | [211.91](211.91%20Verordnung%20%C3%BCber%20das%20Fundwesen%20und%20das%20Verwertungswesen%20%28Vo%20FuV%29.md) | Verordnung über das Fundwesen und das Verwertungswesen | Vo FuV | 2007-08-01 | 2013-10-01 |
-| [211.1A](211.1A%20Dekret%20%C3%BCber%20das%20Zivilstandswesen.md) | Dekret über das Zivilstandswesen |  | 2003-04-01 | 2007-08-01 |
+| [211.1A](211.1A%20Dekret%20%C3%BCber%20das%20Zivilstandswesen.md) | Dekret über das Zivilstandswesen |  | 2003-04-01 | 2014-01-01 |
