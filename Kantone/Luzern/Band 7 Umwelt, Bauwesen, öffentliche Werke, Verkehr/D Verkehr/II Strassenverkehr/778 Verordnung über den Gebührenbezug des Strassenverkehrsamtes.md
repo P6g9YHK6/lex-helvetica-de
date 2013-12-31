@@ -3,7 +3,7 @@ canton: "LU"
 nr: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 link: "https://srl.lu.ch/app/de/texts_of_law/778"
-version_date: "2012-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2001-10-30"
 in_force_since: "2006-05-01"
@@ -12,19 +12,19 @@ source_format: "pdf"
 
 # Nr. 778 Verordnung über den Gebührenbezug des Strassenverkehrsamtes 
 
-## vom 30. Oktober 2001* (Stand 1. Januar 2012)
+## vom 30. Oktober 2001* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 8 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^vom_30_oktober_2001_stand_1_januar_2012-1], Artikel 62 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^vom_30_oktober_2001_stand_1_januar_2012-2], § 10 des Gesetzes über die Schiffssteuer vom 1. Dezember 1997[^vom_30_oktober_2001_stand_1_januar_2012-3], § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_30_oktober_2001_stand_1_januar_2012-4] und § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_30_oktober_2001_stand_1_januar_2012-5] , auf Antrag des Sicherheitsdepartementes,
+gestützt auf § 8 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^vom_30_oktober_2001_stand_1_januar_2014-1], Artikel 62 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^vom_30_oktober_2001_stand_1_januar_2014-2], § 10 des Gesetzes über die Schiffssteuer vom 1. Dezember 1997[^vom_30_oktober_2001_stand_1_januar_2014-3], § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_30_oktober_2001_stand_1_januar_2014-4] und § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^vom_30_oktober_2001_stand_1_januar_2014-5], auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_30_oktober_2001_stand_1_januar_2012-1]: SRL Nr. 776
-[^vom_30_oktober_2001_stand_1_januar_2012-2]: SR 747.201
-[^vom_30_oktober_2001_stand_1_januar_2012-3]: SRL Nr. 788a
-[^vom_30_oktober_2001_stand_1_januar_2012-4]: SRL Nr. 680
-[^vom_30_oktober_2001_stand_1_januar_2012-5]: SRL Nr. 40
+[^vom_30_oktober_2001_stand_1_januar_2014-1]: SRL Nr. 776
+[^vom_30_oktober_2001_stand_1_januar_2014-2]: SR 747.201
+[^vom_30_oktober_2001_stand_1_januar_2014-3]: SRL Nr. 788a
+[^vom_30_oktober_2001_stand_1_januar_2014-4]: SRL Nr. 680
+[^vom_30_oktober_2001_stand_1_januar_2014-5]: SRL Nr. 40
 
 ## I. Allgemeine Bestimmungen
 
@@ -52,11 +52,9 @@ beschliesst:
 
 ### Übrige Kosten
 
-### in Rechnung gestellt.
-
 #### § 4 <a id="art-4"></a>
 
-Zu den Gebühren werden die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 sowie die Auslagen gemäss dem Gebührengesetz vom 14. September 1993[^art_4-1]
+Zu den Gebühren werden die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 sowie die Auslagen gemäss dem Gebührengesetz vom 14. September 1993[^art_4-1] in Rechnung gestellt.
 
 [^art_4-1]: SRL Nr. 680
 
@@ -204,12 +202,12 @@ c. das Ausstellen eines Schiffsführerausweises oder eines internationalen Führ
 
 Verlusts (Duplikat) oder Änderungen irgendwelcher Art
 
-| e. | das erstmalige Ausstellen eines Führerausweises im Kredit- | Fr.   50.–23 |
+| e. | das erstmalige Ausstellen eines Führerausweises im Kredit- | Fr.   45.–23 |
 |---|---|---|
 
 kartenformat (FAK)
 
-| f. | den Ersatz eines Führerausweises im Kreditkartenformat (FAK) | Fr.   30.–24 |
+| f. | den Ersatz eines Führerausweises im Kreditkartenformat (FAK) | Fr.   25.–24 |
 |---|---|---|
 
 infolge Verlusts oder Änderungen irgendwelcher Art
@@ -250,9 +248,9 @@ Motorfahrräder und Motorfahrräder mit elektrischer Tretunterstützung (E-Bikes
 
 <sup>3</sup> Vor Bezug des Tagesausweises kann zur Sicherstellung der Unkosten bei verspäteter Rückgabe der Kontrollschilder ein Depot bis 500 Franken verlangt werden.
 
-<sup>23</sup> <sup>Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).</sup>
+<sup>23</sup> <sup>Fassung gemäss Änderung vom 26. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 618).</sup>
 
-<sup>24</sup> <sup>Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 542).</sup>
+<sup>24</sup> <sup>Fassung gemäss Änderung vom 26. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 618).</sup>
 
 <sup>25</sup> <sup>Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).</sup>
 
@@ -292,13 +290,11 @@ Standortkanton
 
 <sup>3</sup> Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von § 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 1986<sup>33</sup> beträgt 70 Franken. Sie wird nicht erhoben bei der Übertragung von Kontrollschildern infolge Geschäftsübernahme beziehungsweise Namensänderung von Firmen bei gleichbleibender Kombination Fahrzeug–Kontrollschildnummer sowie infolge Erbgangs.<sup>34</sup>
 
-<sup>4</sup> Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und schwarzer Schrift für Motorwagen, Motorräder, Klein- und dreirädrige Motorfahrzeuge gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt eine Zusatzgebühr, welche sich an der Nachfrage orientiert. <sup>35</sup>
+<sup>4</sup> Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und schwarzer Schrift für Motorwagen, Motorräder, Klein- und dreirädrige Motorfahrzeuge gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt eine Zusatzgebühr, welche sich an der Nachfrage orientiert.<sup>35</sup>
 
-### § 20 <a id="art-20"></a>
+### § 20<sup>36</sup> <a id="art-2036"></a>
 
 Kollektivfahrzeugausweise und Kollektivschiffsausweise
-
-<sup>36</sup>
 
 <sup>1</sup> Nach Aufwand wird die Gebühr erhoben für a. die Bearbeitung eines Gesuchs um die erstmalige oder zusätzliche Erteilung eines Kollektivfahrzeugausweises oder eines Kollektivschiffsausweises in Verbindung mit Händlerschildern,
 
@@ -345,10 +341,7 @@ g. schriftliche Halterauskünfte gemäss Artikel 126 VZV<sup>40</sup> – pro An
 | m. die Verlängerung von ADR/SDR-Zulassungsbescheinigungen | Fr.   20.– |
 | n. das Aufgebot zur periodischen Kontrolluntersuchung für Perso- | Fr.   20.–41 |
 
-nen über 70 Jahre und Inhaberinnen und Inhaber von Ausweisen berufsmässiger Kategorien (medizinische Gruppen 1 und 2)
-
-| o. | das Ausstellen oder die Verlängerung einer Ärzteparkkarte | Fr.   50.–42 |
-|---|---|---|
+nen über 70 Jahre und Inhaberinnen und Inhaber von Ausweisen berufsmässiger Kategorien (medizinische Gruppen 1 und 2) o. das Ausstellen oder die Verlängerung einer Ärzteparkkarte Fr.   50.–<sup>42</sup>
 
 <sup>2</sup> …<sup>43</sup>
 
@@ -360,7 +353,7 @@ nen über 70 Jahre und Inhaberinnen und Inhaber von Ausweisen berufsmässiger Ka
 
 <sup>39</sup> <sup>Aufgehoben durch Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 464).</sup>
 
-<sup>40</sup> <sup>Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom</sup> 27. Oktober 1976 (SR 741.51). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+<sup>40</sup> <sup>Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom</sup> 27. Oktober 1976 (<sup>SR 741.51</sup><sup>). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.</sup>
 
 <sup>41</sup> <sup>Eingefügt durch Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 393).</sup>
 
@@ -394,9 +387,11 @@ Selbstabnahmebewilligung
 
 [^art_23-1]: Gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583), wurde der Absatz 1c eingefügt und der Absatz 2 neu gefasst. 
 
-#### § 24 <a id="art-24"></a>
+#### § 24[^art_24-1] <a id="art-24"></a>
 
 10
+
+[^art_24-1]: Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 425).
 
 #### § 25<sup>48</sup> <a id="art-2548"></a>
 
@@ -407,10 +402,10 @@ Nautische Bewilligungen Die Gebühren betragen für
 
 Sondertransporten, Landungen mit Wasserflugzeugen, zum Anbringen von Schifffahrtszeichen sowie von Ausnahmen nach Artikel 163 BSV<sup>49</sup>
 
-| b. | die Bewilligung für Zugschiffe zum Wasserskifah- | Fr.   50.– 51 |
+| b. | die Bewilligung für Zugschiffe zum Wasserskifah- | Fr.   50.–51 |
 |---|---|---|
 
-ren auf dem Sempachersee (§ 32 Verordnung über die Schifffahrt<sup>50</sup> ) c. ... <sup>52</sup>
+ren auf dem Sempachersee (§ 32 Verordnung über die Schifffahrt<sup>50</sup>) c. ...<sup>52</sup>
 
 | d. | die Bewilligung von Personentransporten auf | Fr. 100.– |
 |---|---|---|
@@ -463,7 +458,7 @@ an Motorfahrzeugen
 
 <sup>48</sup> <sup>Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).</sup>
 
-<sup>49</sup> <sup>Binnenschifffahrtsverordnung vom 8. November 1978 (SR 747.201.1)</sup>
+<sup>49</sup> <sup>Binnenschifffahrtsverordnung vom 8. November 1978 (</sup><sup>SR 747.201.1</sup><sup>)</sup>
 
 <sup>50</sup> <sup>SRL Nr. 787</sup>
 
@@ -498,11 +493,7 @@ Einbau von Fahrt- und Restwegschreibern sowie von Geschwindigkeitsbegrenzungsein
 und Organisationen, die gehbehinderte Personen befördern
 
 - l. ...<sup>56</sup>
-
-| m. | die Bescheinigung zur Befreiung von der Gurten- | Fr.   25.–57 |
-|---|---|---|
-
-tragpflicht
+- m. die Bescheinigung zur Befreiung von der Gurten- Fr.   25.–<sup>57</sup> tragpflicht
 
 ## V. Weitere Gebühren
 
@@ -514,9 +505,9 @@ tragpflicht
 
 <sup>3</sup> Die Gebühr für die Anordnung eines Entzugs oder einer Verweigerung des Fahrzeug- oder Schiffsausweises oder der Kontrollschilder beträgt pro Fahrzeug oder Schiff 150 Franken.<sup>59</sup>
 
-<sup>4</sup> Die Gebühr für den Auftrag zum polizeilichen Einzug von Ausweisen oder Kontrollschildern beträgt 200 Franken. <sup>60</sup>
+<sup>4</sup> Die Gebühr für den Auftrag zum polizeilichen Einzug von Ausweisen oder Kontrollschildern beträgt 200 Franken.<sup>60</sup>
 
-<sup>5</sup> Die Gebühr für die Gewährung von Zahlungsaufschüben und Ratenzahlungen beträgt 10 bis 50 Franken. <sup>61</sup>
+<sup>5</sup> Die Gebühr für die Gewährung von Zahlungsaufschüben und Ratenzahlungen beträgt 10 bis 50 Franken.<sup>61</sup>
 
 <sup>55</sup> <sup>Gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583), wurden</sup> die Unterabsätze h und i neu gefasst und der Unterabsatz j eingefügt.
 
@@ -538,12 +529,11 @@ tragpflicht
 
 Übergangsbestimmung Diese Verordnung ist auf alle Verfahren, die im Zeitpunkt des Inkrafttretens erstinstanzlich noch nicht abgeschlossen sind, anwendbar.
 
-### . 63
+### § 29 <a id="art-29"></a>
 
-#### § 29 <a id="art-29"></a>
-
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Gebühren im Strassenverkehrsrecht vom 21. November 1989[^art_29-1] , b. Verordnung über die Gebühren im Schifffahrtsrecht vom 21. November 1989
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung über die Gebühren im Strassenverkehrsrecht vom 21. November 1989[^art_29-1], b. Verordnung über die Gebühren im Schifffahrtsrecht vom 21. November 1989[^art_29-2].
 
 [^art_29-1]: G 1989 358 (SRL Nr. 778)
+[^art_29-2]: G 1989 367 (SRL Nr. 791)
 
-#### § 30 <a id="art-30"></a>
+### § 30 <a id="art-30"></a>
