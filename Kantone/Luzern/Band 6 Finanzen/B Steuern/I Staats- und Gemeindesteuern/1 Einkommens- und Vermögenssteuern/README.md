@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [620](620%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2013-06-01 |
 | [621](621%20Steuerverordnung%20%28StV%29.md) | Steuerverordnung | StV | 2005-01-01 | 2013-07-01 ([LU 2013-26](https://srl.lu.ch/api/de/change_documents/file_dictionaries/124/pdf_file)) |
-| [624](624%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20%28QStV%29.md) | Verordnung über die Quellensteuer | QStV | 2001-01-01 | 2008-08-01 ([LU 2008-84](https://srl.lu.ch/api/de/change_documents/file_dictionaries/688/pdf_file)) |
+| [624](624%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20%28QStV%29.md) | Verordnung über die Quellensteuer | QStV | 2001-01-01 | 2014-01-01 ([LU 2013-56](https://srl.lu.ch/api/de/change_documents/file_dictionaries/4/pdf_file)) |
