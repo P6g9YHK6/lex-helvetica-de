@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [922.1](922.1%20Gesetz%20%C3%BCber%20die%20Jagd%20sowie%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20und%20ihrer%20Lebensr%C3%A4ume.md) | Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume | JaG | 1997-07-01 | 2012-01-01 ([FR 2011_112](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3235/pdf_file)) |
+| [922.1](922.1%20Gesetz%20%C3%BCber%20die%20Jagd%20sowie%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20und%20ihrer%20Lebensr%C3%A4ume.md) | Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume | JaG | 1997-07-01 | 2014-01-01 ([FR 2012_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3511/pdf_file)) |
 | [922.11](922.11%20Jagdverordnung%20%28JaV%29.md) | Jagdverordnung | JaV | 2000-08-01 | 2012-07-01 ([FR 2012_046](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3421/pdf_file)) |
 | [922.112](922.112%20Verordnung%20ILFD%20%C3%BCber%20die%20Grenzen%20der%20Wildsektoren.md) | Verordnung ILFD über die Grenzen der Wildsektoren |  | 2004-01-01 | 2004-01-01 ([FR 2004_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2389/pdf_file)) |
 | [922.113](922.113%20Verordnung%20%C3%BCber%20die%20Vorbeugung%20und%20die%20Entsch%C3%A4digung%20von%20Wildschweinsch%C3%A4den.md) | Verordnung über die Vorbeugung und die Entschädigung von Wildschweinschäden |  | 2007-04-01 | 2007-04-01 |
