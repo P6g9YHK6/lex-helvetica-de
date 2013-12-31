@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [546.112](546.112%20Taxi-Tarifordnung.md) | Taxi-Tarifordnung |  | 2001-09-01 | 2009-01-01 |
 | [547](547%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20und%20den%20Sonntagsverkauf%20%28Ruhetagsgesetz%2C%20RTG%29.md) | Gesetz über die öffentlichen Ruhetage und den Sonntagsverkauf | Ruhetagsgesetz, RTG | 2005-01-31 | 2011-11-17 |
 | [547.11](547.11%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20und%20den%20Sonntagsverkauf%20%28Ruhetagsverordnung%2C%20RTV%29.md) | Verordnung über die öffentlichen Ruhetage und den Sonntagsverkauf | Ruhetagsverordnung, RTV | 2011-01-01 | 2012-03-01 |
+| [548](548%20Gesetz%20%C3%BCber%20die%20Erhebung%20einer%20Gasttaxe%20%28Gasttaxengesetz%29.md) | Gesetz über die Erhebung einer Gasttaxe | Gasttaxengesetz | 2014-01-01 | 2014-01-01 |
