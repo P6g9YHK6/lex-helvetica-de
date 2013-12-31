@@ -14,6 +14,6 @@
 | [180.13](180.13%20Verordnung%20%C3%BCber%20die%20Rechnungslegung%20der%20B%C3%BCrgergemeinden%E2%80%A6%20%28B%C3%BCrgergemeinderechnungsverordnung%29.md) | Verordnung über die Rechnungslegung der Bürgergemeinden und der Burgergemeinden | Bürgergemeinderechnungsverordnung | 2004-01-01 | 2014-01-01 |
 | [180.14](180.14%20Verordnung%20%C3%BCber%20das%20Mutations-%20und%20Meldewesen.md) | Verordnung über das Mutations- und Meldewesen |  | 2005-10-01 | 2007-01-01 |
 | [185](185%20Finanzausgleichsgesetz%20%28FAG%29.md) | Finanzausgleichsgesetz | FAG | 2003-08-01 | 2013-01-01 |
-| [185.11](185.11%20Finanzausgleichsverordnung%20%28FAV%29.md) | Finanzausgleichsverordnung | FAV | 2003-08-01 | 2012-01-01 |
+| [185.11](185.11%20Finanzausgleichsverordnung%20%28FAV%29.md) | Finanzausgleichsverordnung | FAV | 2003-08-01 | 2014-01-01 |
 | [189](189%20Gesetz%20%C3%BCber%20die%20Umsetzung%20NFA%20und%20die%20Lastenverteilung%20auf%20Kanton%20und%20Gemeinden.md) | Gesetz über die Umsetzung NFA und die Lastenverteilung auf Kanton und Gemeinden |  | 2008-01-01 | 2008-01-01 |
 | [189.1](189.1%20Dekret%20%C3%BCber%20die%20Umsetzung%20NFA%20und%20die%20Lastenverteilung%20auf%20Kanton%20und%20Gemeinden.md) | Dekret über die Umsetzung NFA und die Lastenverteilung auf Kanton und Gemeinden |  | 2008-01-01 | 2008-01-01 |
