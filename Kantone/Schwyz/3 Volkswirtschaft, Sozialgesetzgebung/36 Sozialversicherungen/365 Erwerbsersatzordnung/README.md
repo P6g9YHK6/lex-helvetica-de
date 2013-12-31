@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [365.110](365.110%20Einf%C3%BChrungsgesetz%20zum%20Erwerbsersatzgesetz.md) | Einführungsgesetz zum Erwerbsersatzgesetz |  | 1974-06-06 | 1974-06-06 |
+| [365.110](365.110%20Einf%C3%BChrungsgesetz%20zum%20Erwerbsersatzgesetz.md) | Einführungsgesetz zum Erwerbsersatzgesetz |  | 1974-06-06 | 2014-01-01 |
