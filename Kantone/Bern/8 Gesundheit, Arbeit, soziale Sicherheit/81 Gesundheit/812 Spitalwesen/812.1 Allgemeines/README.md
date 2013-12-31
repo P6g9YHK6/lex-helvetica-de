@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [812.11](812.11%20Spitalversorgungsgesetz%20%28SpVG%29.md) | Spitalversorgungsgesetz | SpVG | 2007-01-01 | 2009-01-01 |
+| [812.11](812.11%20Spitalversorgungsgesetz%20%28SpVG%29.md) | Spitalversorgungsgesetz | SpVG | 2007-01-01 | 2014-01-01 |
 | [812.112](812.112%20Spitalversorgungsverordnung%20%28SpVV%29.md) | Spitalversorgungsverordnung | SpVV | 2006-01-01 | 2012-01-01 |
