@@ -21,7 +21,7 @@
 | [709a](709a%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLG%29.md) | Gesetz über den Natur- und Landschaftsschutz | NLG | 2004-04-01 | 2013-06-01 |
 | [711b](711b%20Verordnung%20zum%20Schutze%20des%20Mauensees%20und%20seiner%20Ufer.md) | Verordnung zum Schutze des Mauensees und seiner Ufer |  | 2004-04-01 | 2014-01-01 ([LU 2013-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/59/pdf_file)) |
 | [711c](711c%20Verordnung%20zum%20Schutz%20des%20Sempachersees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Sempachersees und seiner Ufer |  | 2004-04-01 | 2014-01-01 |
-| [711d](711d%20Verordnung%20zum%20Schutz%20des%20Rotsees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Rotsees und seiner Ufer |  | 2004-04-01 | 2013-06-01 ([LU 2013-30](https://srl.lu.ch/api/de/change_documents/file_dictionaries/128/pdf_file)) |
+| [711d](711d%20Verordnung%20zum%20Schutz%20des%20Rotsees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Rotsees und seiner Ufer |  | 2004-04-01 | 2014-01-01 |
 | [711e](711e%20Verordnung%20zum%20Schutze%20des%20Soppensees%20und%20seiner%20Umgebung.md) | Verordnung zum Schutze des Soppensees und seiner Umgebung |  | 2004-04-01 | 2010-01-01 |
 | [711g](711g%20Verordnung%20zum%20Schutz%20des%20Tuetensees%20und%20seiner%20Umgebung.md) | Verordnung zum Schutz des Tuetensees und seiner Umgebung |  | 1970-12-01 | 2010-01-01 |
 | [712a](712a%20Verordnung%20zum%20Schutze%20des%20Breitenacherriedes%20in%20der%20Gemeinde%20Greppen.md) | Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen |  | 2004-04-01 | 2010-01-01 |
