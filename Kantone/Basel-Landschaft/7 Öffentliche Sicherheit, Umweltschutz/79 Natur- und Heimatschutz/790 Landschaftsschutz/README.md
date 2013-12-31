@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 123](https://img.shields.io/badge/Erlasse-123-A3261F)
+![Erlasse: 124](https://img.shields.io/badge/Erlasse-124-A3261F)
 
 ## Erlasse
 
@@ -129,5 +129,6 @@
 | [790.517](790.517%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%A4rel%C3%B6cher%C2%BB%2C%20Laufen%20und%20R%C3%B6schenz.md) | Verordnung über das Naturschutzgebiet «Bärelöcher», Laufen und Röschenz |  | 2013-01-01 | 2013-01-01 |
 | [790.518](790.518%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABStrickh%C3%BCbel%C2%BB%2C%20R%C3%B6schenz.md) | Verordnung über das Naturschutzgebiet «Strickhübel», Röschenz |  | 2013-01-01 | 2013-01-01 |
 | [790.519](790.519%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRoti%20Flue%20-%20D%C3%BCbach%C2%BB%2C%20Rothenfluh.md) | Verordnung über das Naturschutzgebiet «Roti Flue - Dübach», Rothenfluh |  | 2013-03-01 | 2013-03-01 |
+| [790.520](790.520%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABZigflue%C2%BB%2C%20Oltingen.md) | Verordnung über das Naturschutzgebiet «Zigflue», Oltingen |  | 2014-01-01 | 2014-01-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
