@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [861.211](861.211%20Vollzugsvorschriften%20f%C3%BCr%20das%20Feuerwehrwesen.md) | Vollzugsvorschriften für das Feuerwehrwesen |  | 1995-01-01 | 2011-01-01 |
 | [861.31](861.31%20Tarifordnung%20f%C3%BCr%20die%20Aufwendungen%20der%20ABC-Wehr.md) | Tarifordnung für die Aufwendungen der ABC-Wehr |  | 2006-03-01 | 2013-03-01 |
 | [861.32](861.32%20Tarifordnung%20f%C3%BCr%20die%20Aufwendungen%20von%20Feuerwehreins%C3%A4tzen%20bei%20Verkehrsunf%C3%A4llen%20und%20Fahrzeugbr%C3%A4nden.md) | Tarifordnung für die Aufwendungen von Feuerwehreinsätzen bei Verkehrsunfällen und Fahrzeugbränden |  | 2009-06-01 | 2013-03-01 |
+| [861.51](861.51%20Staatsvertrag%20zwischen%20dem%20Kanton%20Z%C3%BCrich%20und%20dem%20Kanton%20Thurgau%20%C3%BCber%20den%20Zweckverband%20Feuerwehr%E2%80%A6.md) | Staatsvertrag zwischen dem Kanton Zürich und dem Kanton Thurgau über den Zweckverband Feuerwehr Weinland |  | 2014-01-01 | 2014-01-01 |
