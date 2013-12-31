@@ -3,7 +3,7 @@ canton: "LU"
 nr: "204"
 title: "Verordnung über die Aufnahme von Pflegekindern"
 link: "https://srl.lu.ch/app/de/texts_of_law/204"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2004-10-01"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Nr. 204 Verordnung über die Aufnahme von Pflegekindern 
 
-## vom 25. September 2001* (Stand 1. Januar 2013)
+## vom 25. September 2001* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,9 +47,11 @@ beschliesst:
 [^art_2-1]: Fassung gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 428). 
 [^art_2-2]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 
-### § 3 <a id="art-3"></a>
+### § 3[^art_3-1] <a id="art-3"></a>
 
-Gesundheits- und Sozialdepartement Das Gesundheits- und Sozialdepartement ist zuständig für die Erteilung und den Widerruf der Bewilligungen zum Betrieb von Kinder- und Jugendheimen (Art. 13 Abs. 1a und 20 PAVO) und für die Aufsicht über diese Heime (Art. 19 PAVO).
+Gesundheits- und Sozialdepartement Das Gesundheits- und Sozialdepartement ist zuständig für a.  die Erteilung und den Widerruf der Bewilligungen zum Betrieb von Kinder- und Jugendheimen (Art. 13 Abs. 1a und 20 PAVO), b.  die Aufsicht über diese Heime (Art. 19 PAVO), c.  die Entgegennahme von Meldungen und die Aufsicht für Dienstleistungsangebote in der Familienpflege (Art. 2 Abs. 1b und 20a ff. PAVO).
+
+[^art_3-1]: Fassung gemäss Änderung vom 12. November 2013, in Kraft seit dem Januar 2014 (G 2013 587).
 
 ## II. Familienpflege
 
