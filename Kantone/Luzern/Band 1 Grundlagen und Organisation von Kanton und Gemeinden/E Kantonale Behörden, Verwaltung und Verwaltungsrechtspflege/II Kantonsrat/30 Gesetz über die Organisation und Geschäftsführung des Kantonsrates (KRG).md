@@ -4,7 +4,7 @@ nr: "30"
 title: "Gesetz über die Organisation und Geschäftsführung des Kantonsrates"
 short: "KRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/30"
-version_date: "2013-06-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "1976-06-28"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 30 Gesetz über die Organisation und Geschäftsführung des Kantonsrates (Kantonsratsgesetz) 
 
-## vom 28. Juni 1976* (Stand 1. Juni 2013)
+## vom 28. Juni 1976* (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975[^vom_28_juni_1976_stand_1_juni_2013-1],[^vom_28_juni_1976_stand_1_juni_2013-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975[^vom_28_juni_1976_stand_1_januar_2014-1],[^vom_28_juni_1976_stand_1_januar_2014-2]
 
 beschliesst:
 
-[^vom_28_juni_1976_stand_1_juni_2013-1]: GR 1975 323
-[^vom_28_juni_1976_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_28_juni_1976_stand_1_januar_2014-1]: GR 1975 323
+[^vom_28_juni_1976_stand_1_januar_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Wahl und Konstituierung[^i_wahl_und_konstituierung3-1]
 
@@ -429,11 +429,9 @@ Besondere Auskunftspflichten Mitglieder des Kantonsrates, des Regierungsrates un
 
 #### § 31e[^art_31e-1] Betroffene <a id="art-31e"></a>
 
-<sup>1</sup> Mitglieder des Kantonsrates, des Regierungsrates und des Kantonsgerichtes, Personen aus Verwaltung und Gerichten sowie Dritte, die durch die Untersuchung in ihren Interessen unmittelbar betroffen sind, haben das Recht, den Befragungen von Zeugen, Auskunftspersonen und Sachverständigen beizuwohnen und Ergänzungsfragen zu stellen, an Augenscheinen teilzunehmen und in die herausgegebenen Akten, Gutachten und Einvernahmeprotokolle der Untersuchungskommission Einsicht zu nehmen.
+<sup>1</sup> Mitglieder des Kantonsrates, des Regierungsrates und des Kantonsgerichtes, Personen aus Verwaltung und Gerichten sowie Dritte, die durch die Untersuchung in ihren Interessen unmittelbar betroffen sind, haben das Recht, den Befragungen von Zeugen, Auskunftspersonen und Sachverständigen beizuwohnen und Ergänzungsfragen zu stellen, an Augenscheinen teilzunehmen und in die herausgegebenen Akten, Gutachten und Einvernahmeprotokolle der Untersuchungskommission Einsicht zu nehmen. 16
 
-<sup>2</sup> Die Untersuchungskommission kann ihnen die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es im Interesse der laufenden Untersuchung unerlässlich ist und sich die Untersuchung nicht ausdrücklich gegen sie richtet. Auf die 16
-
-betreffenden Beweismittel kann nur dann abgestellt werden, wenn ihr wesentlicher Inhalt den betroffenen Personen eröffnet und ihnen Gelegenheit geboten worden ist, sich dazu zu äussern und Gegenbeweismittel zu bezeichnen.
+<sup>2</sup> Die Untersuchungskommission kann ihnen die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es im Interesse der laufenden Untersuchung unerlässlich ist und sich die Untersuchung nicht ausdrücklich gegen sie richtet. Auf die betreffenden Beweismittel kann nur dann abgestellt werden, wenn ihr wesentlicher Inhalt den betroffenen Personen eröffnet und ihnen Gelegenheit geboten worden ist, sich dazu zu äussern und Gegenbeweismittel zu bezeichnen.
 
 <sup>3</sup> Nach Abschluss der Ermittlungen und vor der Berichterstattung an den Kantonsrat ist den Personen, denen gegenüber Vorwürfe erhoben werden, Gelegenheit zu geben, sich dazu vor der Untersuchungskommission zu äussern. Die Vorwürfe und ihre Begründung sind ihnen in geeigneter Weise bekanntzugeben.
 
@@ -691,7 +689,7 @@ Freies Mandat Die Mitglieder stimmen ohne verbindliche Instruktion nach ihrem fr
 
 #### § 49a[^art_49a-1] Offenlegung von Interessenbindungen <a id="art-49a"></a>
 
-<sup>1</sup> Jedes Ratsmitglied unterrichtet das Büro zu Beginn der Amtsdauer, beim Neueintritt und zu Beginn jedes Kalenderjahres über. a. seine berufliche Tätigkeit und seine Arbeitgeberin oder seinen Arbeitgeber, b. seine Tätigkeiten in Führungs- und Aufsichtsorganen sowie Beiräten und ähnlichen Gremien von Unternehmungen, Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts, c. seine Leitungsfunktionen und seine dauernden Beratungs- oder Expertentätigkeiten für Interessengruppen und Verbände, d. seine Mitgliedschaften in Organen und Kommissionen des Bundes, des Kantons und der Gemeinden.
+<sup>1</sup> Jedes Ratsmitglied unterrichtet das Büro zu Beginn der Amtsdauer, beim Neueintritt und zu Beginn jedes Kalenderjahres über: a. seine berufliche Tätigkeit und seine Arbeitgeberin oder seinen Arbeitgeber, b. seine Tätigkeiten in Führungs- und Aufsichtsorganen sowie Beiräten und ähnlichen Gremien von Unternehmungen, Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts, c. seine Leitungsfunktionen und seine dauernden Beratungs- oder Expertentätigkeiten für Interessengruppen und Verbände, d. seine Mitgliedschaften in Organen und Kommissionen des Bundes, des Kantons und der Gemeinden.
 
 <sup>2</sup> Das Büro kann die Ratsmitglieder auffordern, Interessenbindungen bekanntzugeben. In streitigen Fällen entscheidet das Büro.
 
@@ -770,19 +768,22 @@ Geschäfte ohne Ausstandspflicht Bei Geschäften, die den ganzen Kanton, Kantons
 
 ### 5. Protokoll und Veröffentlichungen
 
-#### § 57 Protokoll und Ratsberichte <a id="art-57"></a>
+#### § 57 Protokoll[^art_57-1] <a id="art-57"></a>
 
 <sup>1</sup> Die Verhandlungen des Kantonsrates werden in einem Protokoll festgehalten, das namentlich die Anträge und die Beschlüsse wiedergibt. 26
 
-<sup>2</sup> Die Staatskanzlei veröffentlicht über die Verhandlungen des Kantonsrates gedruckte Berichte.
+<sup>2</sup> Die Staatskanzlei veröffentlicht das Protokoll über die Verhandlungen des Kantonsrates im Internet. Die Geschäftsordnung des Kantonsrates regelt das Nähere.[^art_57-2]
+
+[^art_57-1]: Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
+[^art_57-2]: Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 
 #### § 58 <a id="art-58"></a>
 
 Veröffentlichung der Beschlüsse Die Staatskanzlei veröffentlicht, soweit erforderlich, die Beschlüsse des Kantonsrates.
 
-### 6. Anfechtbarkeit der Beschlüsse[^6_anfechtbarkeit_der_beschlüsse102-1]
+### 6. Anfechtbarkeit der Beschlüsse[^6_anfechtbarkeit_der_beschlüsse104-1]
 
-[^6_anfechtbarkeit_der_beschlüsse102-1]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurden der Zwischentitel sowie § 58a eingefügt. 
+[^6_anfechtbarkeit_der_beschlüsse104-1]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurden der Zwischentitel sowie § 58a eingefügt. 
 
 #### § 58a[^art_58a-1] <a id="art-58a"></a>
 
@@ -1056,9 +1057,9 @@ b. die Hauptziele c. die strategischen Massnahmen und Projekte.[^art_78-4]
 
 [^art_80a-1]: Eingefügt durch Änderung vom 7. März 1983, in Kraft seit dem 1. Juni 1983 (G 1983 85).
 
-### 4. Voranschlag[^4_voranschlag140-1]
+### 4. Voranschlag[^4_voranschlag142-1]
 
-[^4_voranschlag140-1]: Eingefügt durch Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
+[^4_voranschlag142-1]: Eingefügt durch Änderung des Gesetzes über die Organisation von Regierung und Verwaltung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125). 
 
 #### § 80b[^art_80b-1] Beschluss des Kantonsrates <a id="art-80b"></a>
 
@@ -1111,9 +1112,9 @@ Frist zur Durchführung der Volksabstimmung Die Volksabstimmung ist beim obligat
 
 [^art_82a-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurden der Zwischentitel sowie § 82a eingefügt. Die bisherigen §§ 82a–j wurden zu den §§ 82 b–k. 
 
-### 7. Verfassungs- und Gesetzesinitiativen[^7_verfassungs_und_gesetzesinitiativen148-1]
+### 7. Verfassungs- und Gesetzesinitiativen[^7_verfassungs_und_gesetzesinitiativen150-1]
 
-[^7_verfassungs_und_gesetzesinitiativen148-1]: Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 
+[^7_verfassungs_und_gesetzesinitiativen150-1]: Eingefügt durch Stimmrechtsgesetz vom 25. Oktober 1988, in Kraft seit dem 1. Januar 1989 (G 1988 251). 
 
 #### § 82b[^art_82b-1] Aufgabe des Regierungsrates <a id="art-82b"></a>
 
@@ -1180,9 +1181,9 @@ Verlängerung der Fristen Lassen sich die Fristen der §§ 82b–82h nicht einha
 
 [^art_82i-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
-### 8. Totalrevision der Kantonsverfassung[^8_totalrevision_der_kantonsverfassung158-1]
+### 8. Totalrevision der Kantonsverfassung[^8_totalrevision_der_kantonsverfassung160-1]
 
-[^8_totalrevision_der_kantonsverfassung158-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+[^8_totalrevision_der_kantonsverfassung160-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
 #### § 82j[^art_82j-1] <a id="art-82j"></a>
 
@@ -1225,9 +1226,9 @@ Der Regierungsrat kann Volksabstimmungen über Grundsatzfragen mit oder ohne Var
 
 [^art_82o-1]: Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 
-### 9. Petition[^9_petition166-1]
+### 9. Petition[^9_petition168-1]
 
-[^9_petition166-1]: Fassung gemäss Stimmrechtsgesetz, Änderung vom 29. Juni 1993, in Kraft seit dem 1. Januar 1994 (G 1993 353). 
+[^9_petition168-1]: Fassung gemäss Stimmrechtsgesetz, Änderung vom 29. Juni 1993, in Kraft seit dem 1. Januar 1994 (G 1993 353). 
 
 #### § 83 <a id="art-83"></a>
 
@@ -1275,9 +1276,9 @@ Streitige Entschädigungsansprüche Bei streitigen Entschädigungsansprüchen is
 
 [^art_88-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
-## VI. Geschäftsordnung[^vi_geschäftsordnung171-1]
+## VI. Geschäftsordnung[^vi_geschäftsordnung173-1]
 
-[^vi_geschäftsordnung171-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurden der Zwischentitel sowie § 88a eingefügt. 
+[^vi_geschäftsordnung173-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurden der Zwischentitel sowie § 88a eingefügt. 
 
 ### § 88a[^art_88a-1] <a id="art-88a"></a>
 
@@ -1296,9 +1297,9 @@ Der Kantonsrat regelt das Nähere zum Beratungsverfahren und zu den anderen rats
 [^art_89-1]: G XVI 217
 [^art_89-2]: Die Gesetzesänderungen, die der Grosse Rat am 28. Juni 1976 zusammen mit dem Grossratsgesetz beschlossen hat, bilden gemäss § 89 Absatz 2 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. September 1976 in der Gesetzessammlung veröffentlicht wurde (G 1976 135). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet. 
 
-## §§ 90–92[^90_92175-1]
+## §§ 90–92[^90_92177-1]
 
-[^90_92175-1]: Aufgehoben durch Finanzhaushaltgesetz vom 13. September 1977, in Kraft seit dem 1. Januar 1978 (SRL Nr. 600). 
+[^90_92177-1]: Aufgehoben durch Finanzhaushaltgesetz vom 13. September 1977, in Kraft seit dem 1. Januar 1978 (SRL Nr. 600). 
 
 ### § 93 <a id="art-93"></a>
 
