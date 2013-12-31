@@ -14,4 +14,4 @@
 | [211.438](211.438%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Anmerkung%20%C3%B6ffentlich-rechtlicher%20Eigentumsbeschr%C3%A4nkungen%E2%80%A6.md) | Beschluss des Regierungsrates über die Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im Grundbuch |  | 1955-10-06 | 1955-10-06 |
 | [211.440](211.440%20Dekret%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Dekret über die amtliche Vermessung |  | 1999-04-01 | 2014-01-01 |
 | [211.441](211.441%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Verordnung über die amtliche Vermessung |  | 1999-04-01 | 2014-01-01 |
-| [211.443](211.443%20Tarife%20f%C3%BCr%20die%20Nachf%C3%BChrungsarbeiten%20und%20die%20Daten-%20und%20Planabgabe%20des%20Vermessungsamtes.md) | Tarife für die Nachführungsarbeiten und die Daten- und Planabgabe des Vermessungsamtes |  | 2007-10-01 | 2007-10-01 |
+| [211.443](211.443%20Tarife%20f%C3%BCr%20die%20Nachf%C3%BChrungsarbeiten%20und%20die%20Daten-%20und%20Planabgabe%20des%20Amtes%20f%C3%BCr%20Geoinformation.md) | Tarife für die Nachführungsarbeiten und die Daten- und Planabgabe des Amtes für Geoinformation |  | 2007-10-01 | 2014-01-01 |
