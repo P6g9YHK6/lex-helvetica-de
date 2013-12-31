@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [935.511](935.511%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%E2%80%A6.md) | Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2006-02-21 | 2006-02-21 |
 | [935.521](935.521%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20Mittel%20aus%E2%80%A6%20%28Lotteriegewinnfonds-Verordnung%2C%20LGV%29.md) | Verordnung über die Verwendung der Mittel aus dem Lotteriegewinnfonds | Lotteriegewinnfonds-Verordnung, LGV | 2007-01-01 | 2012-04-01 |
 | [935.530](935.530%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2006-07-01 | 2006-07-01 |
+| [935.901](935.901%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Bergf%C3%BChrerwesen%20und%20Anbieten%20weiterer%20Risikoaktivit%C3%A4ten.md) | Vollzugsverordnung zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten |  | 2014-01-01 | 2014-01-01 |
