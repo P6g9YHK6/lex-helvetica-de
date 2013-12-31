@@ -3,68 +3,90 @@ canton: "LU"
 nr: "711c"
 title: "Verordnung zum Schutz des Sempachersees und seiner Ufer"
 link: "https://srl.lu.ch/app/de/texts_of_law/711c"
-version_date: "2010-03-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2003-02-14"
 in_force_since: "2004-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 711c Verordnung zum Schutz des Sempachersees und seiner Ufer 
+# Verordnung zum Schutz des Sempachersees und seiner Ufer
 
-## vom 14. Februar 2003* (Stand 1. März 2010)
+vom 14.02.2003 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990<sup>1</sup> , auf Antrag des Wirtschaftsdepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^preamble-1],
+
+auf Antrag des Wirtschaftsdepartementes,
 
 beschliesst:
 
-## I. Allgemeine Bestimmungen
+[^preamble-1]: SRL Nr. [709a](https://srl.lu.ch/data/709a/de)
 
-### § 1 <a id="art-1"></a>
+## 1 Allgemeine Bestimmungen
 
-Zweck Die Verordnung bezweckt a. die See- und Uferlandschaft des Sempachersees als Lebensraum für Menschen, Tiere und Pflanzen zu erhalten, b. das Gebiet als Erholungsraum durch schonende Nutzung zu sichern, c. empfindliche Tier- und Pflanzenarten vor Störungen zu bewahren, d. beeinträchtigte Lebensräume so weit als möglich wiederherzustellen, vor allem die naturnahe Ufervegetation.
+### § 1 Zweck <a id="art-1"></a>
 
-### § 2 <a id="art-2"></a>
+<sup>1</sup> Die Verordnung bezweckt
 
-Schutzzonen Das geschützte Gebiet wird in folgende Zonen eingeteilt: a. Wasserzone, b. Ruhezonen A und B für Wasservögel, c. Reservatzone, d. Naturschutzzone, e. Uferschutzzone, f. Landschaftsschutzzone und 2
+- a. die See- und Uferlandschaft des Sempachersees als Lebensraum für Menschen, Tiere und Pflanzen zu erhalten,
+- b. das Gebiet als Erholungsraum durch schonende Nutzung zu sichern,
+- c. empfindliche Tier- und Pflanzenarten vor Störungen zu bewahren,
+- d. beeinträchtigte Lebensräume so weit als möglich wiederherzustellen, vor allem die naturnahe Ufervegetation.
 
-g. Erholungszone.
+### § 2 Schutzzonen <a id="art-2"></a>
+
+<sup>1</sup> Das geschützte Gebiet wird in folgende Zonen eingeteilt:
+
+- a. Wasserzone,
+- b. Ruhezonen A und B für Wasservögel,
+- c. Reservatzone,
+- d. Naturschutzzone,
+- e. Uferschutzzone,
+- f. Landschaftsschutzzone und
+- g. Erholungszone.
 
 ### § 3 Pläne <a id="art-3"></a>
 
-<sup>1</sup> Die Zonen sind im Schutzplan Nord 1:5000 vom 14. Februar 2003, mit Planänderung 1:2000 im Bereich Seehäusern vom 23. Februar 2010, und im Schutzplan Süd 1:5000 vom 14. Februar 2003 eingezeichnet. Die Schutzpläne sind Bestandteil dieser Verordnung.<sup>2</sup>
+<sup>1</sup> Die Zonen sind im Schutzplan Nord 1:5000 vom 14. Februar 2003, mit Planänderung 1:2000 im Bereich Seehäusern vom 23. Februar 2010, und im Schutzplan Süd 1:5000 vom 14. Februar 2003 eingezeichnet. Die Schutzpläne sind Bestandteil dieser Verordnung.
 
-<sup>2</sup> Die Pläne liegen in den Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon, Sempach und Sursee und in der Dienststelle Landwirtschaft und Wald <sup>3</sup> zur Einsicht auf.<sup>4</sup>
+<sup>2</sup> Die Pläne liegen in den Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon, Sempach und Sursee und in der Dienststelle Landwirtschaft und Wald[^art_3-1] zur Einsicht auf.
 
-### § 4 <a id="art-4"></a>
+[^art_3-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 3, 4, 14, 15, 17, 18 und 20 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
 
-Markierung Die Ruhezonen für Wasservögel und die Reservatzone werden durch die Dienststelle Landwirtschaft und Wald markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei nicht behindert wird.
+### § 4 Markierung <a id="art-4"></a>
 
-## II. Schutz- und Nutzungsbestimmungen
+<sup>1</sup> Die Ruhezonen für Wasservögel und die Reservatzone werden durch die Dienststelle Landwirtschaft und Wald markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei nicht behindert wird.
 
-### 1. Nutzungsbeschränkungen für die einzelnen Zonen
+## 2 Schutz- und Nutzungsbestimmungen
+
+### 2.1 Nutzungsbeschränkungen für die einzelnen Zonen
 
 #### § 5 Wasserzone <a id="art-5"></a>
 
 <sup>1</sup> Die Wasserzone umfasst die gesamte Wasserfläche des Sees.
 
-<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 30. Januar 1979<sup>5</sup> .
+<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 30. Januar 1979[^art_5-1].
 
 <sup>3</sup> Es ist verboten, Gebiete mit Wasservegetation, wie Schilf, Binsen und Seerosen, zu befahren, diese Vegetation zu entfernen oder sonst wie zu zerstören.
 
 <sup>4</sup> Die Zufahrt mit Schiffen zu den bewilligten Standplätzen ist jederzeit gestattet.
 
-#### § 6 <a id="art-6"></a>
+[^art_5-1]: SRL Nr. [760](https://srl.lu.ch/data/760/de)
 
-Ruhezonen für Wasservögel Die Ruhezone A und die Ruhezone B für Wasservögel sind Teile der Wasserzone. Sie sind Schutzzonen für das Brüten und Überwintern der Wasservögel. 3
+#### § 6 Ruhezonen für Wasservögel <a id="art-6"></a>
+
+<sup>1</sup> Die Ruhezone A und die Ruhezone B für Wasservögel sind Teile der Wasserzone. Sie sind Schutzzonen für das Brüten und Überwintern der Wasservögel.
 
 #### § 7 Ruhezone A <a id="art-7"></a>
 
 <sup>1</sup> In der Ruhezone A für Wasservögel sind sämtliche Erholungs- und Sportaktivitäten das ganze Jahr verboten.
 
-<sup>2</sup> Erlaubt sind Seeanstösserinnen und Seeanstössern a. die Durchfahrt mit Schiffen auf kürzester Strecke und b. das Schwimmen.
+<sup>2</sup> Erlaubt sind Seeanstösserinnen und Seeanstössern
+
+- a. die Durchfahrt mit Schiffen auf kürzester Strecke und
+- b. das Schwimmen.
 
 <sup>3</sup> Erlaubt ist zudem das Angeln vom ruhig liegenden Schiff aus vom 15. August bis 15. November.
 
@@ -72,7 +94,10 @@ Ruhezonen für Wasservögel Die Ruhezone A und die Ruhezone B für Wasservögel 
 
 <sup>1</sup> In der Ruhezone B für Wasservögel sind sämtliche Erholungs- und Sportaktivitäten während der Brutzeit vom 1. April bis 15. August verboten.
 
-<sup>2</sup> Erlaubt sind Seeanstösserinnen und Seeanstössern a. die Durchfahrt mit Schiffen auf kürzester Strecke und b. das Schwimmen.
+<sup>2</sup> Erlaubt sind Seeanstösserinnen und Seeanstössern
+
+- a. die Durchfahrt mit Schiffen auf kürzester Strecke und
+- b. das Schwimmen.
 
 #### § 9 Reservatzone <a id="art-9"></a>
 
@@ -92,7 +117,7 @@ Ruhezonen für Wasservögel Die Ruhezone A und die Ruhezone B für Wasservögel 
 
 #### § 11 Uferschutzzone <a id="art-11"></a>
 
-<sup>1</sup> Die Uferschutzzone umfasst die an den See grenzenden Privatgrundstücke, die in der Regel nicht landwirtschaftlich genutzt werden. 4
+<sup>1</sup> Die Uferschutzzone umfasst die an den See grenzenden Privatgrundstücke, die in der Regel nicht landwirtschaftlich genutzt werden.
 
 <sup>2</sup> In der Uferschutzzone soll die unmittelbare Uferlandschaft von Bauten und Anlagen freigehalten werden. Die bestehenden naturnahen Ufer sind zu erhalten; nachteilig veränderte Uferabschnitte sollen aufgewertet werden.
 
@@ -106,11 +131,15 @@ Ruhezonen für Wasservögel Die Ruhezone A und die Ruhezone B für Wasservögel 
 
 <sup>1</sup> Die Landschaftsschutzzone umfasst einen bis maximal 500 m breiten Grüngürtel um den See.
 
-<sup>2</sup> In der Landschaftsschutzzone ist der Gesamtcharakter der Seelandschaft zu wahren. Die ortstypischen Landschaftselemente wie Wiesen, Gräben, Hecken, Einzelbäume, Obstgärten, Bach- und Feldgehölze sollen in ihrer natürlichen Eigenart so weit wie möglich erhalten und gefördert werden. Die übrigen Funktionen der Landwirtschaftszone nach Artikel 16 des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979<sup>6</sup> bleiben erhalten.
+<sup>2</sup> In der Landschaftsschutzzone ist der Gesamtcharakter der Seelandschaft zu wahren. Die ortstypischen Landschaftselemente wie Wiesen, Gräben, Hecken, Einzelbäume, Obstgärten, Bach- und Feldgehölze sollen in ihrer natürlichen Eigenart so weit wie möglich erhalten und gefördert werden. Die übrigen Funktionen der Landwirtschaftszone nach Artikel 16 des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979[^art_12-1] bleiben erhalten.
 
-<sup>3</sup> Zulässig sind zonenkonforme Bauten und Anlagen im Sinn von Artikel 16a Absätze 1 und 2 RPG. Innere Aufstockungen im Bereich der Tierhaltung gemäss Artikel 36 der Raumplanungsverordnung vom 28. Juni 2000 <sup>7</sup> sind nur zulässig, wenn die Bewirtschaftungsvorschriften der Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft vom 24. September 2002<sup>8</sup>  eingehalten sind.
+<sup>3</sup> Zulässig sind zonenkonforme Bauten und Anlagen im Sinn von Artikel 16a Absätze 1 und 2 RPG. Innere Aufstockungen im Bereich der Tierhaltung gemäss Artikel 36 der Raumplanungsverordnung vom 28. Juni 2000[^art_12-2] sind nur zulässig, wenn die Bewirtschaftungsvorschriften der Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft vom 24. September 2002[^art_12-3] eingehalten sind.
 
-<sup>4</sup> Bauten und Anlagen haben sich gut in die bauliche und landschaftliche Umgebung einzugliedern. Sie sind verboten, wenn sie durch ihre Grösse, Proportion, Gestaltung, Form oder Farbe die See- oder Kulturlandschaft beeinträchtigen oder wenn sie erhebliche ökologische Störungen verursachen. Der Mindestabstand von Bauten und Anlagen zur Wasserzone beträgt 50 m, gemessen ab Grenze gemäss Grundbuchplan. 5
+<sup>4</sup> Bauten und Anlagen haben sich gut in die bauliche und landschaftliche Umgebung einzugliedern. Sie sind verboten, wenn sie durch ihre Grösse, Proportion, Gestaltung, Form oder Farbe die See- oder Kulturlandschaft beeinträchtigen oder wenn sie erhebliche ökologische Störungen verursachen. Der Mindestabstand von Bauten und Anlagen zur Wasserzone beträgt 50 m, gemessen ab Grenze gemäss Grundbuchplan.
+
+[^art_12-1]: SR [700](https://db.clex.ch/link/Bund/700/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_12-2]: SR [700.1](https://db.clex.ch/link/Bund/700.1/de)
+[^art_12-3]: SRL Nr. [703a](https://srl.lu.ch/data/703a/de)
 
 #### § 13 Erholungszone <a id="art-13"></a>
 
@@ -122,61 +151,40 @@ Ruhezonen für Wasservögel Die Ruhezone A und die Ruhezone B für Wasservögel 
 
 <sup>4</sup> Für die Pflanzung von Ufergehölzen, Hecken, Lebhägen oder Einzelbäumen sind einheimische, standortgerechte Baum- und Straucharten zu verwenden.
 
-### 2. Weitere Nutzungsbeschränkungen
+### 2.2 Weitere Nutzungsbeschränkungen
 
-#### Uferschutzzone x1)
-
-#### x4) x4) x5)
-
-#### x5)
-
-##### § 14 <a id="art-14"></a>
-
-Verbotene Nutzungen in der Reservat-, der Naturschutz- und der Uferschutzzone
+#### § 14 Verbotene Nutzungen in der Reservat-, der Naturschutz- und der Uferschutzzone <a id="art-14"></a>
 
 <sup>1</sup> In der Reservat-, in der Naturschutz- und in der Uferschutzzone sind Vorkehrungen und Nutzungen verboten, die den Schutzzielen entgegenstehen.
 
-<sup>2</sup> In diesen Zonen ist insbesondere Folgendes verboten:
+<sup>2</sup> In diesen Zonen ist insbesondere Folgendes verboten: (x: in der entsprechenden Zone verboten)
 
-Geltungsbereich
-
-Reservat- Naturzone schutzzone
-
-| a. | Bauten und Anlagen zu errichten* oder | x | x |
+| Nutzung | Reservatzone | Naturschutzzone | Uferschutzzone |
 |---|---|---|---|
+| Bauten und Anlagen zu errichten[^art_14-1] oder aufzustellen, namentlich auch Kleinbauten wie Gartenhäuschen, Materialkisten, provisorische Bauten und Einrichtungen, Bodenbefestigungen, naturferne Ufersicherungen, Mauern und feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune), Feuerstellen und Gartencheminées, Sport- und Freizeiteinrichtungen, Surfbrettständer | x | x | x[^art_14-2] |
+| die natürliche Ufer- oder Riedvegetation zu beeinträchtigen | x | x | x |
+| Terrainveränderungen jeder Art vorzunehmen, namentlich Ablagerungen, Aufschüttungen (einschliesslich landwirtschaftlicher Bodenverbesserungen), Abgrabungen, Entwässerungen und Ähnliches | x | x | x |
+| Dünger oder Pflanzenschutzmittel auszubringen | x | x | x |
+| Gebiete zu betreten oder zu befahren | x[^art_14-3][^art_14-4] |  |  |
+| Vieh weiden zu lassen | x[^art_14-5] | x[^art_14-6] | x[^art_14-7] |
+| Rasenschnitt, Gartenabraum, Asche und dergleichen abzulagern | x | x | x[^art_14-8] |
+| landwirtschaftliche Nutzflächen mit Hecken oder Lebhägen zum Zweck der Erholungsnutzung zu unterteilen | x | x | x |
+| abseits von Wegen zu reiten | x |  |  |
+| zu campieren oder zu zelten, d.h. Wohnwagen, Wohnmobile, Zelte oder dergleichen aufzustellen, einzurichten oder zu nutzen | x | x | x |
+| Feuer zu machen | x | x |  |
+| Boote und Schwimmkörper aller Art zu stationieren | x | x | x[^art_14-9] |
 
-aufzustellen, namentlich auch
+[^art_14-1]: Für bestehende Bauten und Anlagen gelten neben dieser Verordnung die bundesrechtlichen Bestimmungen zur Bestandesgarantie (Art. 24c Raumplanungsgesetz, SR [700](https://db.clex.ch/link/Bund/700/de); Art. 41–43 Raumplanungsverordnung, SR [700.1](https://db.clex.ch/link/Bund/700.1/de)). Wenn Bauten und Anlagen den Sempachersee in Anspruch nehmen, ist zudem das kantonale Wasserbaugesetz (SRL Nr. [760](https://srl.lu.ch/data/760/de)) zu beachten.
+[^art_14-2]: Zulässig sind Einrichtungen für den Privatgebrauch ausserhalb des Uferbereichs (§ 11 Absatz 4).
+[^art_14-3]: Erlaubt sind Ausnahmen für Pflegearbeiten und für die Aufsicht sowie das Betreten entlang des Zällmoosweges bei gefrorenem Boden oder Schnee.
+[^art_14-4]: Seeanstösserinnen und Seeanstössern ist der Zugang zu den eigenen Bauten und Anlagen jederzeit gestattet.
+[^art_14-5]: Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Landwirtschaft und Wald.
+[^art_14-6]: Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Landwirtschaft und Wald.
+[^art_14-7]: Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Landwirtschaft und Wald.
+[^art_14-8]: zulässig ausserhalb des unmittelbaren Uferbereichs
+[^art_14-9]: zulässig ausserhalb des unmittelbaren Uferbereichs
 
-- Kleinbauten wie Gartenhäuschen, Materialkisten,
-- provisorische Bauten und Einrichtungen,
-- Bodenbefestigungen, naturferne Ufersicherungen,
-- Mauern und feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune),
-- Feuerstellen und Gartencheminées,
-- Sport- und Freizeiteinrichtungen, Surfbrettständer 6
-
-| b.  die natürliche Ufer- oder Riedvegetation zu beeinträchtigen | x | x | x |
-|---|---|---|---|
-| c.  Terrainveränderungen jeder Art vorzunehmen, namentlich Ablagerungen, Aufschüttungen (einschliesslich landwirtschaftlicher Bodenverbesserungen), Abgrabungen, Entwässerungen und Ähnliches | x | x | x |
-| d.  Dünger oder Pflanzenschutzmittel auszubringen | x | x | x |
-
-x[^art_14-1] [^art_14-2] e. Gebiete zu betreten oder zu befahren
-
-| f.  Vieh weiden zu lassen | x[^art_14-3] |  |  |
-|---|---|---|---|
-| g.  Rasenschnitt, Gartenabraum, Asche und dergleichen abzulagern | x | x |  |
-| h.  landwirtschaftliche Nutzflächen mit Hecken oder Lebhägen zum Zweck der Erholungsnutzung zu unterteilen | x | x | x |
-| i.  abseits von Wegen zu reiten | x |  |  |
-| k.  zu campieren oder zu zelten, d.h. Wohnwagen, Wohnmobile, Zelte oder dergleichen aufzustellen, einzurichten oder zu nutzen | x | x | x |
-| l.  Feuer zu machen | x | x |  |
-| m.  Boote und Schwimmkörper aller Art zu stationieren | x | x |  |
-
-7
-
-[^art_14-1]: Erlaubt sind Ausnahmen für Pflegearbeiten und für die Aufsicht sowie das Betreten entlang des Zällmoosweges bei gefrorenem Boden oder Schnee. 
-[^art_14-2]: Seeanstösserinnen und Seeanstössern ist der Zugang zu den eigenen Bauten und Anlagen jederzeit gestattet. 
-[^art_14-3]: Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Landwirtschaft und Wald.
-
-##### § 15 Pflege und Bewirtschaftung der Reservat- und der Naturschutzzone <a id="art-15"></a>
+#### § 15 Pflege und Bewirtschaftung der Reservat- und der Naturschutzzone <a id="art-15"></a>
 
 <sup>1</sup> Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen der Reservat- und der Naturschutzzone. Die Dienststelle Landwirtschaft und Wald kann mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
 
@@ -186,7 +194,7 @@ x[^art_14-1] [^art_14-2] e. Gebiete zu betreten oder zu befahren
 
 <sup>4</sup> Wird die Pflege der Reservat- oder der Naturschutzzone vernachlässigt, kann der Kanton Ersatzmassnahmen treffen.
 
-##### § 16 Jagd <a id="art-16"></a>
+#### § 16 Jagd <a id="art-16"></a>
 
 <sup>1</sup> In den Ruhezonen, in der Reservat- und in der Naturschutzzone ist die Jagd auf Wasservögel an insgesamt drei Tagen vom 1. September bis 15. November erlaubt.
 
@@ -196,15 +204,18 @@ x[^art_14-1] [^art_14-2] e. Gebiete zu betreten oder zu befahren
 
 <sup>4</sup> Der Abschuss kranker oder verletzter Tiere ist jederzeit möglich.
 
-### 3. Vorschriften für alle Zonen
+### 2.3 Vorschriften für alle Zonen
 
 #### § 17 Gehölze <a id="art-17"></a>
 
-<sup>1</sup> Der Schutz, die Nutzung und die Pflege der Gehölze richten sich nach den Bestimmungen der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989<sup>9</sup> .
+<sup>1</sup> Der Schutz, die Nutzung und die Pflege der Gehölze richten sich nach den Bestimmungen der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^art_17-1].
 
-<sup>2</sup> Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt die Dienststelle Landwirtschaft und Wald. Im Wald ist die Revierförsterin oder der Revierförster zuständig<sup>10</sup> .
+<sup>2</sup> Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt die Dienststelle Landwirtschaft und Wald. Im Wald ist die Revierförsterin oder der Revierförster zuständig[^art_17-2].
 
-<sup>3</sup> Für Ufergehölze oder andere Pflanzungen sind einheimische, standortgerechte Baum- und Straucharten zu verwenden. 8
+<sup>3</sup> Für Ufergehölze oder andere Pflanzungen sind einheimische, standortgerechte Baum- und Straucharten zu verwenden.
+
+[^art_17-1]: SRL Nr. [717](https://srl.lu.ch/data/717/de)
+[^art_17-2]: § 21 Kantonales Waldgesetz (SRL Nr. [945](https://srl.lu.ch/data/945/de))
 
 #### § 18 Revitalisierung <a id="art-18"></a>
 
@@ -212,86 +223,61 @@ x[^art_14-1] [^art_14-2] e. Gebiete zu betreten oder zu befahren
 
 <sup>2</sup> Massnahmen, die über die Nutzungsbeschränkungen der §§ 9, 10 und 14 sowie über die ordentliche Pflege und Bewirtschaftung gemäss § 15 hinausgehen, sind über Vereinbarungen mit den Grundeigentümerinnen und -eigentümern oder mit den Bewirtschafterinnen und Bewirtschaftern zu verwirklichen.
 
-### 4. Ausnahmebewilligungen
+### 2.4 Ausnahmebewilligungen
 
 #### § 19 Voraussetzungen <a id="art-19"></a>
 
-<sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden, a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
+<sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden,
 
-<sup>2</sup> Vorbehalten bleiben Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999<sup>11</sup> und die Artikel 24 ff. RPG.
+- a. im Interesse der Schutzziele oder
+- b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
+
+<sup>2</sup> Vorbehalten bleiben Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999[^art_19-1] und die Artikel 24 ff. RPG.
+
+[^art_19-1]: SR [101](https://db.clex.ch/link/Bund/101/de)
 
 #### § 20 Zuständigkeit <a id="art-20"></a>
 
-<sup>1</sup> Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation<sup>12</sup> gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001<sup>13</sup> , b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
+<sup>1</sup> Zuständig ist
 
-<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966<sup>14</sup>  entscheidet die Dienststelle Landwirtschaft und Wald. 9
+- a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raum und Wirtschaft[^art_20-1] gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_20-2],
+- b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-## III. Widerhandlungen
+<sup>2</sup> Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_20-3] entscheidet die Dienststelle Landwirtschaft und Wald.
+
+[^art_20-1]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
+[^art_20-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
+[^art_20-3]: SR [451](https://db.clex.ch/link/Bund/451/de)
+
+## 3 Widerhandlungen
 
 ### § 21 Strafbestimmungen <a id="art-21"></a>
 
-<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz<sup>15</sup> mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40000 Franken.<sup>16</sup>
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz[^art_21-1] mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.
 
-<sup>2</sup> Wer die Vorschriften der §§ 5 Absatz 3, 7, 8, 10 Absatz 3, 14, 15 Absätze 2 und 3 und 16 Absätze 1 und 2 verletzt, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20000 Franken, in leichten Fällen bis 5000 Franken bestraft.
+<sup>2</sup> Wer die Vorschriften der §§ 5 Absatz 3, 7, 8, 10 Absatz 3, 14, 15 Absätze 2 und 3 und 16 Absätze 1 und 2 verletzt, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken bestraft.
 
-## IV. Schlussbestimmungen
+[^art_21-1]: SRL Nr. [709a](https://srl.lu.ch/data/709a/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### § 22 <a id="art-22"></a>
+## 4 Schlussbestimmungen
 
-Aufhebung eines Erlasses Die Verordnung zum Schutze des Sempachersees und seiner Ufer vom 20. Juli 1964<sup>17</sup> wird aufgehoben.
+### § 22 Aufhebung eines Erlasses <a id="art-22"></a>
 
-### § 23 <a id="art-23"></a>
+<sup>1</sup> Die Verordnung zum Schutze des Sempachersees und seiner Ufer vom 20. Juli 1964[^art_22-1] wird aufgehoben.
 
-Inkrafttreten Die Verordnung tritt am 1. April 2003 in Kraft. Sie ist zu veröffentlichen.
+[^art_22-1]: V XVI 860 (SRL Nr. 711c)
 
-Luzern, 14. Februar 2003
+### § 23 Inkrafttreten <a id="art-23"></a>
 
-Im Namen des Regierungsrates Schultheiss: Margrit Fischer-Willimann Staatsschreiber: Viktor Baumeler
+<sup>1</sup> Die Verordnung tritt am 1. April 2003 in Kraft. Sie ist zu veröffentlichen.
 
-<sup>1</sup> SRL Nr. 709a
+G 2003 13
 
-<sup>2</sup> Fassung gemäss Änderung vom 23. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 37).
+## Änderungstabelle - nach Beschlussdatum
 
-<sup>3</sup> Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 3, 4, 14, 15, 17, 18 und 20 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt. 
-
-<sup>4</sup> Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-
-<sup>5</sup> SRL Nr. 760
-
-<sup>6</sup> SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-<sup>7</sup> SR 700.1
-
-<sup>8</sup> SRL Nr. 703a
-
-x: in der entsprechenden Zone verboten
-
-\* Für bestehende Bauten und Anlagen gelten neben dieser Verordnung die bundesrechtlichen Bestim-
-
-mungen zur Bestandesgarantie (Art. 24c Raumplanungsgesetz, SR 700; Art. 41–43 Raumplanungs-
-
-verordnung, SR 700.1). Wenn Bauten und Anlagen den Sempachersee in Anspruch nehmen, ist zu-
-
-dem das kantonale Wasserbaugesetz (SRL Nr. 760) zu beachten.
-
-<sup>1</sup> Zulässig sind Einrichtungen für den Privatgebrauch ausserhalb des Uferbereichs (§ 11 Absatz 4).
-
-<sup>5</sup> zulässig ausserhalb des unmittelbaren Uferbereichs
-
-<sup>9</sup> SRL Nr. 717
-
-<sup>10</sup> § 21 Kantonales Waldgesetz (SRL Nr. 945)
-
-<sup>11</sup> SR 101
-
-<sup>12</sup> Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt. 
-
-<sup>13</sup> SRL Nr. 736
-
-<sup>14</sup> SR 451
-
-<sup>15</sup> SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-<sup>16</sup> Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-
-<sup>17</sup> V XVI 860 (SRL Nr. 711c)
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 14.02.2003 | 01.04.2003 | Erlass | Erstfassung | G 2003 13 |
+| 12.12.2006 | 01.01.2007 | § 21 Abs. 1 | geändert | G 2006 451 |
+| 11.12.2007 | 01.01.2008 | § 3 Abs. 2 | geändert | G 2007 445 |
+| 23.02.2010 | 01.03.2010 | § 3 Abs. 1 | geändert | G 2010 37 |
