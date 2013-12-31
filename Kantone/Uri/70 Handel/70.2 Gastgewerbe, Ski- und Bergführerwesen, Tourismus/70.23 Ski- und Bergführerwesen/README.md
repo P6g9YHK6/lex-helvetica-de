@@ -2,13 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [70.2321](70.2321%20VERORDNUNG%20%C3%BCber%20das%20Skilehrer-%20und%20Bergf%C3%BChrerwesen.md) | VERORDNUNG über das Skilehrer- und Bergführerwesen |  | 1983-01-01 | 1983-01-01 |
 | [70.2322](70.2322%20Einf%C3%BChrungsreglement%20zum%20Bundesgesetz%20%C3%BCber%20das%20Bergf%C3%BChrerwesen%E2%80%A6%20%28Risikoaktivit%C3%A4tenreglement%2C%20RiskR%29.md) | Einführungsreglement zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten | Risikoaktivitätenreglement, RiskR | 1982-07-19 | 1982-07-19 |
-| [70.2323](70.2323%20REGLEMENT%20f%C3%BCr%20Rettungs-%20und%20Bergungskolonnen%20im%20Kanton%20Uri.md) | REGLEMENT für Rettungs- und Bergungskolonnen im Kanton Uri |  | 1973-06-29 | 1973-06-29 |
-| [70.2325](70.2325%20Tarife%20f%C3%BCr%20Bergf%C3%BChrer%20und%20Bergf%C3%BChreranw%C3%A4rter%20im%20Kanton%20Uri.md) | Tarife für Bergführer und Bergführeranwärter im Kanton Uri |  | 1995-01-01 | 1995-01-01 |
