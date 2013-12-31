@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -31,3 +31,4 @@
 | [547](547%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20und%20den%20Sonntagsverkauf%20%28Ruhetagsgesetz%2C%20RTG%29.md) | Gesetz über die öffentlichen Ruhetage und den Sonntagsverkauf | Ruhetagsgesetz, RTG | 2005-01-31 | 2011-11-17 |
 | [547.11](547.11%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20und%20den%20Sonntagsverkauf%20%28Ruhetagsverordnung%2C%20RTV%29.md) | Verordnung über die öffentlichen Ruhetage und den Sonntagsverkauf | Ruhetagsverordnung, RTV | 2011-01-01 | 2012-03-01 |
 | [548](548%20Gesetz%20%C3%BCber%20die%20Erhebung%20einer%20Gasttaxe%20%28Gasttaxengesetz%29.md) | Gesetz über die Erhebung einer Gasttaxe | Gasttaxengesetz | 2014-01-01 | 2014-01-01 |
+| [548.11](548.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erhebung%20einer%20Gasttaxe%20%28Gasttaxenverordnung%29.md) | Verordnung zum Gesetz über die Erhebung einer Gasttaxe | Gasttaxenverordnung | 2014-01-01 | 2014-01-01 |
