@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -38,6 +38,7 @@
 | [153.752](153.752%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Befugnisse%20der%20Sicherheitsdirektion%20im%20Bereich%E2%80%A6%20%28VBD%29.md) | Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an den Vollzugs- und Bewährungsdienst (VBD) |  | 2007-01-01 | 2012-06-01 |
 | [153.753](153.753%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheid%E2%80%A6%20%28Delegationsverf%C3%BCgung%20SD%2C%20DelV%20SD%29.md) | Verfügung über die Delegation von Entscheid- und Unterzeichnungsbefugnissen in der Sicherheitsdirektion | Delegationsverfügung SD, DelV SD | 2008-01-01 | 2010-06-01 ([ZG 30/120](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/589/pdf_file)) |
 | [153.754](153.754%20Verf%C3%BCgung%20%C3%BCber%20die%20Regelung%20der%20Zust%C3%A4ndigkeit%20betreffend%20individuelle%20Personalgesch%C3%A4fte%20bei%E2%80%A6.md) | Verfügung über die Regelung der Zuständigkeit betreffend individuelle Personalgeschäfte bei der Sicherheitsdirektion |  | 2013-01-01 | 2013-01-01 ([ZG 2013/001](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1929/pdf_file)) |
+| [153.755](153.755%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Sicherheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Sicherheitsdirektion im Bereich der polizeilichen Unterstützungseinsätze an die Zuger Polizei |  | 2014-01-01 | 2014-01-01 ([ZG 2013/073](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2257/pdf_file)) |
 | [153.761](153.761%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich der obligatorischen Krankenpflegeversicherung an das Medizinalamt |  | 2003-07-28 | 2012-01-01 |
 | [153.762](153.762%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich Landwirtschaft an das Amt für Verbraucherschutz |  | 2001-04-30 | 2009-01-01 |
 | [153.763](153.763%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Gesundheitsdirektion im Bereich der Behandlung Betäubungsmittelabhängiger an das Medizinalamt |  | 2003-11-20 | 2010-01-01 |
