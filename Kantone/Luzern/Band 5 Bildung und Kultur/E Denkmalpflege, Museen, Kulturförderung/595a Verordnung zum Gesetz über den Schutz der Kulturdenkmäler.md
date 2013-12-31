@@ -3,51 +3,55 @@ canton: "LU"
 nr: "595a"
 title: "Verordnung zum Gesetz über den Schutz der Kulturdenkmäler"
 link: "https://srl.lu.ch/app/de/texts_of_law/595a"
-version_date: "2011-09-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2009-07-10"
 in_force_since: "2009-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 595a Verordnung zum Gesetz über den Schutz der Kulturdenkmäler 
+# Verordnung zum Gesetz über den Schutz der Kulturdenkmäler
 
-## vom 10. Juli 2009* (Stand 1. September 2011)
+vom 10.07.2009 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1a Absatz 5, 13a Absatz 5, 18 Unterabsatz a, 20 Absatz 2 und 21 des Gesetzes über den Schutz der Kulturdenkmäler vom 8. März 1960[^vom_10_juli_2009_stand_1_september_2011-1] , auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 1a Absatz 5, 13a Absatz 5, 18 Unterabsatz a, 20 Absatz 2 und 21 des Gesetzes über den Schutz der Kulturdenkmäler vom 8. März 1960[^preamble-1],
+
+auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_10_juli_2009_stand_1_september_2011-1]: SRL Nr. 595
+[^preamble-1]: SRL Nr. [595](https://srl.lu.ch/data/595/de)
 
-## I. Organisation
+## 1 Organisation
 
-### § 1 <a id="art-1"></a>
+### § 1 Dienststelle Hochschulbildung und Kultur[^1_organisation-1] <a id="art-1"></a>
 
-Dienststelle Hochschulbildung und Kultur[^art_1-1] Die Dienststelle Hochschulbildung und Kultur (Dienststelle) ist die zuständige Dienststelle gemäss § 21 des Gesetzes über den Schutz der Kulturdenkmäler[^art_1-2] .
+<sup>1</sup> Die Dienststelle Hochschulbildung und Kultur (Dienststelle) ist die zuständige Dienststelle gemäss § 21 des Gesetzes über den Schutz der Kulturdenkmäler[^art_1-1].
 
-[^art_1-1]: Gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235), wurde die Bezeichnung «Dienststelle Hochschulbildung, Kultur und Sport» durch «Dienststelle Hochschulbildung und Kultur» ersetzt. 
-[^art_1-2]: SRL Nr. 595
+[^1_organisation-1]: Gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235), wurde die Bezeichnung «Dienststelle Hochschulbildung, Kultur und Sport» durch «Dienststelle Hochschulbildung und Kultur» ersetzt.
+[^art_1-1]: SRL Nr. [595](https://srl.lu.ch/data/595/de)
 
 ### § 2 Denkmalkommission <a id="art-2"></a>
 
 <sup>1</sup> Der Regierungsrat wählt eine Denkmalkommission von fünf bis sieben Mitgliedern. Ein Mitglied vertritt die Interessen der Luzerner Hauseigentümer. Die übrigen Mitglieder müssen mehrheitlich Fachpersonen sein.
 
-<sup>2</sup> Die Denkmalkommission berät die Dienststelle, das Bildungs- und Kulturdepartement und den Regierungsrat in allen wichtigen Fragen der Denkmalpflege und der Archäologie. Sie wird insbesondere in folgenden Fragen angehört: 2
+<sup>2</sup> Die Denkmalkommission berät die Dienststelle, das Bildungs- und Kulturdepartement und den Regierungsrat in allen wichtigen Fragen der Denkmalpflege und der Archäologie. Sie wird insbesondere in folgenden Fragen angehört:
 
-a. Eintragung und Streichung im Denkmalverzeichnis und Festsetzung einer allfälligen Entschädigung, b. Gewährung von grösseren Staatsbeiträgen, c. Durchführung von grösseren wissenschaftlichen Ausgrabungen.
+- a. Eintragung und Streichung im Denkmalverzeichnis und Festsetzung einer allfälligen Entschädigung,
+- b. Gewährung von grösseren Staatsbeiträgen,
+- c. Durchführung von grösseren wissenschaftlichen Ausgrabungen.
 
-## II. Inventare
+## 2 Inventare
 
-### 1. Bauinventar
+### 2.1 Bauinventar
 
 #### § 3 Orientierung <a id="art-3"></a>
 
 <sup>1</sup> Die Dienststelle orientiert im Luzerner Kantonsblatt über die Durchführung der erstmaligen Inventarisierung der erhaltenswerten Objekte einer Gemeinde.
 
-<sup>2</sup> Die Eigentümerinnen und Eigentümer von Objekten, die im Inventar aufgenommen werden sollen, werden von der Dienststelle separat orientiert.
+<sup>2</sup> Die Eigentümerinnen und Eigentümer von Objekten, die im Inventar aufgenommen werden sollen, werden von der Dienststelle separat orientiert. Nicht orientiert werden Eigentümerinnen und Eigentümer von Objekten innerhalb einer Baugruppe, welche weder schützens- noch erhaltenswert sind.
 
 #### § 4 Zusammenarbeit mit den Gemeinden <a id="art-4"></a>
 
@@ -65,23 +69,23 @@ a. Eintragung und Streichung im Denkmalverzeichnis und Festsetzung einer allfäl
 
 <sup>3</sup> Schützenswert sind Objekte, wenn sie von erheblichem wissenschaftlichem, künstlerischem, historischem oder heimatkundlichem Wert sind.
 
-<sup>4</sup> Bemerkenswerte Objekte, die jünger als dreissig Jahre alt sind, werden dokumentiert, aber in der Regel nicht bewertet. 3
+<sup>4</sup> Bemerkenswerte Objekte, die wegen ihres geringen Alters nicht bewertet werden können, werden dokumentiert. Die Dienststelle legt das Baujahr fest, ab welchem Objekte bewertet werden. Sie kann das festgelegte Baujahr periodisch anheben.
 
 #### § 6 Publikation und Einsichtnahme <a id="art-6"></a>
 
 <sup>1</sup> Die Inkraftsetzung des Bauinventars ist im Luzerner Kantonsblatt zu veröffentlichen.
 
-<sup>2</sup> Die Dienststelle orientiert die Eigentümerinnen und Eigentümer über die Inkraftsetzung separat und stellt ihnen den vollständigen Eintrag über ihr Objekt zu. Veränderungen des Eintrags oder Neueinträge werden den Eigentümerinnen und Eigentümern mitgeteilt.
+<sup>2</sup> Die Dienststelle orientiert die Eigentümerinnen und Eigentümer über die Inkraftsetzung separat und stellt ihnen den vollständigen Eintrag über ihr Objekt zu. Veränderungen des Eintrags oder Neueinträge werden den Eigentümerinnen und Eigentümern mitgeteilt. Keine Orientierung und Mitteilung erhalten Eigentümerinnen und Eigentümer von Objekten innerhalb einer Baugruppe, welche weder schützens- noch erhaltenswert sind.
 
 <sup>3</sup> Das Bauinventar ist öffentlich und kann bei den Gemeinden und der Dienststelle eingesehen werden.
 
-<sup>4</sup> Die Bezeichnung eines im Bauinventar als erhaltenswert, schützenswert oder dokumentiert eingetragenen Objektes ist Bestandteil des kantonalen Datensatzes nach dem Geoinformationsgesetz vom 8. September 2003[^art_6-1] .
+<sup>4</sup> Die Bezeichnung eines im Bauinventar als erhaltenswert, schützenswert oder dokumentiert eingetragenen Objektes ist Bestandteil des kantonalen Datensatzes nach dem Geoinformationsgesetz vom 8. September 2003[^art_6-1].
 
-[^art_6-1]: SRL Nr. 29. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_6-1]: SRL Nr. [29](https://srl.lu.ch/data/29/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-#### § 7 <a id="art-7"></a>
+#### § 7 Form <a id="art-7"></a>
 
-Form Das Bauinventar liegt bei der Gemeinde und der Dienststelle in Papier- und in elektronischer Form auf. Bei Abweichungen geht das Papierexemplar der Dienststelle vor.
+<sup>1</sup> Das Bauinventar liegt bei der Gemeinde und der Dienststelle in Papier- und in elektronischer Form auf. Bei Abweichungen geht das Papierexemplar der Dienststelle vor.
 
 #### § 8 Anpassung <a id="art-8"></a>
 
@@ -89,11 +93,11 @@ Form Das Bauinventar liegt bei der Gemeinde und der Dienststelle in Papier- und 
 
 <sup>2</sup> Das Bauinventar wird in der Regel gemeindeweise alle zehn Jahre gesamthaft überprüft und nötigenfalls angepasst.
 
-### 2. Archäologisches Fundstelleninventar
+### 2.2 Archäologisches Fundstelleninventar
 
-#### § 9 <a id="art-9"></a>
+#### § 9 Zusammenarbeit mit den Eigentümerinnen und Eigentümern <a id="art-9"></a>
 
-Zusammenarbeit mit den Eigentümerinnen und Eigentümern Die Dienststelle orientiert die Eigentümerinnen und Eigentümer über die bevorstehende Erkundung und Erfassung ihres Grundstücks bezüglich archäologischer Fundstellen.
+<sup>1</sup> Die Dienststelle orientiert die Eigentümerinnen und Eigentümer über die bevorstehende Erkundung und Erfassung ihres Grundstücks bezüglich archäologischer Fundstellen.
 
 #### § 10 Zusammenarbeit mit den Gemeinden <a id="art-10"></a>
 
@@ -101,7 +105,7 @@ Zusammenarbeit mit den Eigentümerinnen und Eigentümern Die Dienststelle orient
 
 <sup>2</sup> Die Gemeinden stellen der Dienststelle alle Informationen zur Verfügung, die für die Inventarisierung von Interesse sind.
 
-<sup>3</sup> Die Fundstellen sind laufend in die Zonenpläne der Gemeinden zu übertragen. 4
+<sup>3</sup> Die Fundstellen sind laufend in die Zonenpläne der Gemeinden zu übertragen.
 
 #### § 11 Publikation <a id="art-11"></a>
 
@@ -125,12 +129,19 @@ Zusammenarbeit mit den Eigentümerinnen und Eigentümern Die Dienststelle orient
 
 <sup>2</sup> Es wird von der Dienststelle in Papier- und in elektronischer Form geführt. Bei Abweichungen geht das Papierexemplar vor.
 
-## III. Schlussbestimmungen
+## 3 Schlussbestimmungen
 
 ### § 14 <a id="art-14"></a>
 
-Die Verordnung tritt am 1. August 2009 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. August 2009 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 7. Juli 2009
+G 2009 216
 
-In Namen des Regierungsrates Der Regierungspräsident: Max Pfister Der Staatsschreiber: Markus Hodel
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 10.07.2009 | 01.08.2009 | Erlass | Erstfassung | G 2009 216 |
+| 26.11.2013 | 01.01.2014 | § 3 Abs. 2 | geändert | G 2013 607 |
+| 26.11.2013 | 01.01.2014 | § 5 Abs. 4 | geändert | G 2013 607 |
+| 26.11.2013 | 01.01.2014 | § 6 Abs. 2 | geändert | G 2013 607 |
