@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [641.420](641.420%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Steuerveranlagung.md) | Ausführungsbestimmungen über die Steuerveranlagung |  | 2006-01-01 | 2014-01-01 ([OW OGS 2013, 046 - ABl 2013, 1787](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3889/pdf_file)) |
 | [641.422](641.422%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Steuerstrategieausgleich%202012%20bis%202015.md) | Ausführungsbestimmungen über den Steuerstrategieausgleich 2012 bis 2015 |  | 2003-01-01 | 2012-01-01 ([OW OGS 2011, 069 - ABl 2011, 2023](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/108/pdf_file)) |
 | [641.423](641.423%20Ausf%C3%BChrungsbestimmungen%20zur%20%C3%BCbergangsrechtlichen%20Erg%C3%A4nzung%E2%80%A6%20%28Besteuerung%20von%20Mitarbeiterbeteiligungen%29.md) | Ausführungsbestimmungen zur übergangsrechtlichen Ergänzung des Steuergesetzes an das Steuerharmonisierungsgesetz (Besteuerung von Mitarbeiterbeteiligungen) |  | 2013-01-01 | 2013-01-01 |
+| [641.424](641.424%20Ausf%C3%BChrungsbestimmungen%20zur%20%C3%BCbergangsrechtlichen%20Erg%C3%A4nzung%20des%20Steuergesetzes%E2%80%A6.md) | Ausführungsbestimmungen zur übergangsrechtlichen Ergänzung des Steuergesetzes an das Steuerharmonisierungsgesetz (Vereinfachung bei der Besteuerung von Lotteriegewinnen) |  | 2014-01-01 | 2014-01-01 |
 | [641.51](641.51%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Konkordat über den Ausschluss von Steuerabkommen |  | 1959-06-22 | 1959-06-22 ([OW OGS 1962, 015 - LB X, 079](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2876/pdf_file)) |
 | [641.52](641.52%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Zug%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Obwalden und Zug über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1985-01-01 | 1985-01-01 ([OW OGS 1986, 096 - LB XIX, 284](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2055/pdf_file)) |
 | [641.53](641.53%20Gegenrechtsvereinbarung%20zwischen%20dem%20Kanton%20Z%C3%BCrich%20und%20dem%20Kanton%20Obwalden%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Kanton Zürich und dem Kanton Obwalden über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1987-08-25 | 1987-08-25 ([OW OGS 1989, 026 - LB XX, 055](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1840/pdf_file)) |
