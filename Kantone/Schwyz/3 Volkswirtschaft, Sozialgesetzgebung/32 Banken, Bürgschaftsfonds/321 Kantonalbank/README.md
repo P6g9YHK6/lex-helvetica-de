@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [321.100](321.100%20Gesetz%20%C3%BCber%20die%20Schwyzer%20Kantonalbank%20%28SZKBG%29.md) | Gesetz über die Schwyzer Kantonalbank | SZKBG | 1997-02-01 | 2011-01-01 |
+| [321.100](321.100%20Gesetz%20%C3%BCber%20die%20Schwyzer%20Kantonalbank%20%28SZKBG%29.md) | Gesetz über die Schwyzer Kantonalbank | SZKBG | 1997-02-01 | 2014-01-01 |
 | [321.120](321.120%20Kantonsratsbeschluss%20%C3%BCber%20eine%20Erh%C3%B6hung%20des%20Dotationskapitals%20der%20Kantonalbank%20Schwyz.md) | Kantonsratsbeschluss über eine Erhöhung des Dotationskapitals der Kantonalbank Schwyz |  | 1991-01-01 | 1991-01-01 |
