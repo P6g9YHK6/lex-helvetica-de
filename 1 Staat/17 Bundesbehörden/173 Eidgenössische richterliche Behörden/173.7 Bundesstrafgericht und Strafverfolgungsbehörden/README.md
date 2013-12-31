@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [173.712.23](173.712.23%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20und%20die%20Besoldung%20des%20Bundesanwalts%E2%80%A6.md) | Verordnung der Bundesversammlung vom 1. Oktober 2010 über das Arbeitsverhältnis und die Besoldung des Bundesanwalts oder der Bundesanwältin sowie der Stellvertretenden Bundesanwälte oder Bundesanwältinnen |  | 2011-01-01 | 2011-01-01 ([AS 2010 4545](https://fedlex.data.admin.ch/eli/oc/2010/651)) |
 | [173.712.24](173.712.24%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20Aufsichtsbeh%C3%B6rde%E2%80%A6.md) | Verordnung der Bundesversammlung vom 1. Oktober 2010 über die Organisation und die Aufgaben der Aufsichtsbehörde über die Bundesanwaltschaft |  | 2011-01-01 | 2011-01-01 ([AS 2010 4549](https://fedlex.data.admin.ch/eli/oc/2010/652)) |
 | [173.712.243](173.712.243%20Reglement%20der%20Aufsichtsbeh%C3%B6rde%20%C3%BCber%20die%20Bundesanwaltschaft.md) | Reglement vom 4. November 2010 der Aufsichtsbehörde über die Bundesanwaltschaft |  | 2011-01-01 | 2011-01-01 ([AS 2010 5801](https://fedlex.data.admin.ch/eli/oc/2010/823)) |
+| [173.713.150](173.713.150%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Richterstellen%20am%20Bundesstrafgericht.md) | Verordnung der Bundesversammlung vom 13. Dezember 2013 über die Richterstellen am Bundesstrafgericht |  | 2014-01-01 | 2014-01-01 ([AS 2013 5377](https://fedlex.data.admin.ch/eli/oc/2013/860)) |
 | [173.713.151](173.713.151%20Reglement%20des%20Bundesstrafgerichts%20%C3%BCber%20die%20Nebenbesch%C3%A4ftigungen%20und%20%C3%B6ffentlichen%20%C3%84mter%20seiner%E2%80%A6.md) | Reglement des Bundesstrafgerichts vom 28. September 2010 über die Nebenbeschäftigungen und öffentlichen Ämter seiner Mitglieder (Nebenbeschäftigungsreglement Bundesstrafgericht, BStGerNR) | BStGerNR | 2011-01-01 | 2011-01-01 ([AS 2010 5805](https://fedlex.data.admin.ch/eli/oc/2010/824)) |
 | [173.713.161](173.713.161%20Organisationsreglement%20f%C3%BCr%20das%20Bundesstrafgericht%20%28Organisationsreglement%20BStGer%2C%20BStGerOR%29.md) | Organisationsreglement vom 31. August 2010 für das Bundesstrafgericht (Organisationsreglement BStGer, BStGerOR) | BStGerOR | 2011-01-01 | 2012-01-01 ([AS 2011 4495](https://fedlex.data.admin.ch/eli/oc/2011/623)) |
 | [173.713.162](173.713.162%20Reglement%20des%20Bundesstrafgerichts%20%C3%BCber%20die%20Kosten%2C%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%E2%80%A6%20%28BStKR%29.md) | Reglement des Bundesstrafgerichts vom 31. August 2010 über die Kosten, Gebühren und Entschädigungen in Bundesstrafverfahren (BStKR) | BStKR | 2011-01-01 | 2011-01-01 ([AS 2010 5817](https://fedlex.data.admin.ch/eli/oc/2010/826)) |
