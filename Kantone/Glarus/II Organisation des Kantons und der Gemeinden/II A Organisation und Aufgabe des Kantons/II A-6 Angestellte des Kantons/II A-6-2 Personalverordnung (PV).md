@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2013-04-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Personalverordnung
 
-Vom 12.12.2006 (Stand 01.04.2013)
+Vom 12.12.2006 (Stand 01.01.2014)
 
 Der Regierungsrat,
 
@@ -333,6 +333,45 @@ beschliesst:
 
 <sup>3</sup> Nach Ablauf der Bewährungsfrist ist in einem neuerlichen Mitarbeitergespräch festzuhalten, ob der Arbeitsvertrag fortgesetzt oder eine Beendigung beantragt wird.
 
+## 7a. Konflikte am Arbeitsplatz und Missstände in der Verwaltung
+
+### Art. 36a Anlauf- und Meldestelle <a id="art-36a"></a>
+
+<sup>1</sup> Die interne und unabhängige Anlauf- und Meldestelle dient der Lösung von Konflikten am Arbeitsplatz und der Entgegennahme von Meldungen über Missstände in der Verwaltung.
+
+<sup>2</sup> Sie ist an keine Weisungen der Verwaltung gebunden. Administrativ ist sie dem Departement Finanzen und Gesundheit zugeordnet.
+
+<sup>3</sup> Sie erfüllt ihre Funktionen namentlich durch Beratung und Abgabe von Empfehlungen. Nicht in ihren Zuständigkeitsbereich fällt die Vornahme von tatsächlichen Abklärungen in der Verwaltung.
+
+<sup>4</sup> Die Aufgaben werden auf der Grundlage einer Leistungsvereinbarung von einer durch den Regierungsrat bezeichneten Person wahrgenommen, die nicht in einem Anstellungsverhältnis zum Kanton steht. Sie führt die Mandate persönlich; vorbehalten bleibt die vom Regierungsrat bezeichnete Stellvertretung. Sie untersteht dem Amtsgeheimnis gemäss Artikel 320 des Schweizerischen Strafgesetzbuches.
+
+<sup>5</sup> Die Anlauf- und Meldestelle erstattet dem Regierungsrat unter Berücksichtigung der Vertraulichkeit jährlich Bericht über ihre Tätigkeit.
+
+### Art. 36b Unterbreitung von Konflikten am Arbeitsplatz (Anlaufstelle) <a id="art-36b"></a>
+
+<sup>1</sup> Die Mitarbeitenden können sich bei Konflikten an die Arbeitgeberin oder den Arbeitgeber wenden und diese oder diesen um gütliche Erledigung ersuchen; erste Instanz ist die den Konfliktbetroffenen unmittelbar vorgesetzte Stelle. Sie können eine Vertrauensperson aus der Verwaltung beiziehen, die sie an die betreffenden Besprechungen begleitet.
+
+<sup>2</sup> Bei schwerwiegenden Konflikten, wie sexuelle Belästigung oder Mobbing, sowie bei Streitigkeiten aus dem Arbeitsverhältnis, in denen die Arbeitgeberin oder der Arbeitgeber weder eine personalrechtliche Massnahme angeordnet noch eine Kündigung ausgesprochen hat, können die Mitarbeitenden an die Anlaufstelle gelangen.
+
+<sup>3</sup> Die Anlauf-Stelle nimmt die Meldungen entgegen und berät die Mitarbeitenden bei der Wahl möglicher Schritte. Die Meldungen bleiben vertraulich. Vorbehalten bleibt die Weiterbehandlung einer Meldung gemäss dem nachfolgenden Absatz.
+
+<sup>4</sup> Bei kleineren Konflikten verweist die Anlaufstelle die Mitarbeitenden auf die Möglichkeit der Unterbreitung gemäss Absatz 1. In den übrigen Fällen würdigt sie auf Wunsch des oder der Mitarbeitenden die Meldung zuhanden der personalrechtlich zuständigen Stelle und begleitet sie oder ihn beim weiteren Vorgehen.
+
+### Art. 36c Meldung von Missständen in der Verwaltung (Meldestelle) <a id="art-36c"></a>
+
+<sup>1</sup> Die Mitarbeitenden können Missstände in der Verwaltung der Meldestelle melden, wenn
+
+- a. sie im Rahmen ihrer Amtstätigkeit von den Missständen Kenntnis erlangt oder begründeten diesbezüglichen Verdacht geschöpft haben und
+- b. die vorgesetzten Stellen als Ansprechstellen nicht zumutbar sind oder auf entsprechende Meldungen nicht angemessen reagiert haben.
+
+<sup>2</sup> Ein Missstand liegt namentlich vor, wenn im Rahmen der Amtsausübung gesetzliche Vorgaben systematisch missachtet, in unberechtigter Weise private Interessen verfolgt oder vorgeschriebene Sicherheits- oder Kontrollmechanismen nicht eingehalten werden.
+
+<sup>3</sup> Die Meldestelle behandelt die Meldungen vertraulich. Sie gibt den Namen der meldenden Person ohne deren Einverständnis nicht bekannt. Vorbehalten bleibt die Bekanntgabe zuhanden der vorgesetzten Stelle bei offensichtlich missbräuchlichen Meldungen.
+
+<sup>4</sup> Die Meldestelle würdigt die Meldung zuhanden der zuständigen Stellen, wenn ihr eine Abklärung als nötig erscheint. Auf Wunsch der zuständigen Stellen begleitet sie die weiteren Abklärungen beratend. Sie informiert Mitarbeitende, welche eine namentlich bezeichnete Meldung erstattet haben, darüber, ob sie diese zur Abklärung an die zuständigen Stellen weiter geleitet hat.
+
+<sup>5</sup> Meldungen ziehen auch dann keinerlei Sanktionen nach sich, wenn sich die gemeldeten Missstände nicht bestätigen. Vorbehalten bleiben offensichtlich missbräuchliche Meldungen.
+
 ## 8. Aus- und Weiterbildung, Personalentwicklung
 
 ### Art. 37 Förderung der Aus- und Weiterbildung <a id="art-37"></a>
@@ -441,3 +480,7 @@ SBE X/3 142
 | 19.03.2013 | 01.04.2013 | Art. 19 | aufgehoben | SBE 2013 10 |
 | 19.03.2013 | 01.04.2013 | Art. 20 | aufgehoben | SBE 2013 10 |
 | 19.03.2013 | 01.04.2013 | Art. 21 | aufgehoben | SBE 2013 10 |
+| 17.09.2013 | 01.01.2014 | Titel 7a. | eingefügt | SBE 2013 34 |
+| 17.09.2013 | 01.01.2014 | Art. 36a | eingefügt | SBE 2013 34 |
+| 17.09.2013 | 01.01.2014 | Art. 36b | eingefügt | SBE 2013 34 |
+| 17.09.2013 | 01.01.2014 | Art. 36c | eingefügt | SBE 2013 34 |
