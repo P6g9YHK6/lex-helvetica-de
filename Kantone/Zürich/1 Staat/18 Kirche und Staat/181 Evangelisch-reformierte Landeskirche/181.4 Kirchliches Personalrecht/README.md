@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [181.40](181.40%20Personalverordnung%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Personalverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 2012-01-01 | 2012-01-01 |
-| [181.401](181.401%20Vollzugsverordnung%20zur%20Personalverordnung.md) | Vollzugsverordnung zur Personalverordnung |  | 2012-01-01 | 2012-01-01 |
+| [181.401](181.401%20Vollzugsverordnung%20zur%20Personalverordnung.md) | Vollzugsverordnung zur Personalverordnung |  | 2012-01-01 | 2014-01-01 |
 | [181.41](181.41%20Konkordat%20betreffend%20die%20gemeinsame%20Ausbildung%20der%20evangelisch-reformierten%20Pfarrerinnen%20und%20Pfarrer%E2%80%A6.md) | Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst |  | 2004-01-01 | 2004-01-01 |
 | [181.417](181.417%20Satzungen%20f%C3%BCr%20Kolloquien.md) | Satzungen für Kolloquien |  | 1982-08-18 | 1982-08-18 |
 | [181.42](181.42%20Verordnung%20%C3%BCber%20die%20Neuwahlen%20von%20Pfarrern.md) | Verordnung über die Neuwahlen von Pfarrern |  | 1976-12-01 | 1976-12-01 |
