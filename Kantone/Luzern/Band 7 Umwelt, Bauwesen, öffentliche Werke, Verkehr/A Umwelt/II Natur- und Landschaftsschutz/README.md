@@ -12,7 +12,7 @@
 | [710](710%20Natur-%20und%20Landschaftsschutzverordnung%20%28NLV%29.md) | Natur- und Landschaftsschutzverordnung | NLV | 2004-04-01 | 2014-01-01 ([LU 2013-114](https://srl.lu.ch/api/de/change_documents/file_dictionaries/30/pdf_file)) |
 | [711](711%20Verordnung%20zum%20Schutz%20des%20Baldegger-%20und%20des%20Hallwilersees%20und%20ihrer%20Ufer.md) | Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer |  | 2005-05-23 | 2014-01-01 |
 | [712](712%20Verordnung%20zum%20Schutz%20des%20Steinibachriedes%20in%20der%20Gemeinde%20Horw.md) | Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw |  | 2002-01-01 | 2014-01-01 |
-| [713](713%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20Ostergau.md) | Verordnung zum Schutz der Weiherlandschaft Ostergau |  | 2004-04-01 | 2011-03-01 ([LU 2011-21](https://srl.lu.ch/api/de/change_documents/file_dictionaries/320/pdf_file)) |
+| [713](713%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20Ostergau.md) | Verordnung zum Schutz der Weiherlandschaft Ostergau |  | 2004-04-01 | 2014-01-01 |
 | [714](714%20Verordnung%20zum%20Schutze%20des%20Eigentals.md) | Verordnung zum Schutze des Eigentals |  | 2004-04-01 | 2014-01-01 |
 | [715](715%20Verordnung%20betreffend%20den%20Pflanzenschutz.md) | Verordnung betreffend den Pflanzenschutz |  | 2004-04-01 | 2010-01-01 |
 | [716](716%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Pilatusgebiet.md) | Verordnung über den Pflanzenschutz im Pilatusgebiet |  | 2004-04-01 | 2010-01-01 |
