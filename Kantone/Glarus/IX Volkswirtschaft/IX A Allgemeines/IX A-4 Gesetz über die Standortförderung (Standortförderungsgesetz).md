@@ -4,74 +4,111 @@ nr: "IX A/4"
 title: "Gesetz über die Standortförderung"
 short: "Standortförderungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-A.4"
-version_date: "2011-07-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "2013-05-05"
 in_force_since: "1995-07-01"
 source_format: "lexwork"
 ---
 
-# Gesetz über die Förderung der wirtschaftlichen Entwicklung
+# Gesetz über die Standortförderung
 
-(Wirtschaftsförderungsgesetz)
+(Standortförderungsgesetz)
 
-Vom 21.05.1978 (Stand 01.07.2011)
+Vom 05.05.2013 (Stand 01.01.2014)
 
-(Erlassen von der Landsgemeinde am 21. Mai 1978)
+(Erlassen von der Landsgemeinde am 5. Mai 2013)
 
-## Art. 1 Zweck <a id="art-1"></a>
+## 1. Allgemeine Bestimmungen
 
-<sup>1</sup> Der Kanton trifft Massnahmen zur Förderung einer regional und strukturell ausgewogenen Entwicklung seiner Wirtschaft.
+### Art. 1 Zweck <a id="art-1"></a>
 
-## Art. 2 Ziele <a id="art-2"></a>
+<sup>1</sup> Der Kanton trifft Massnahmen zur Standortförderung und unterstützt die Entwicklung einer hohen Standortqualität des Kantons Glarus und seiner Gemeinden.
 
-<sup>1</sup> Insbesondere werden zur Unterstützung der privaten Initiative angestrebt:
+### Art. 2 Ziele <a id="art-2"></a>
 
-- a. die Erhaltung bestehender, lebensfähiger Betriebe, deren Weiterbestand für den Kanton, eine Region oder eine Gemeinde wichtig ist;
-- b. die Niederlassung neuer Firmen des industriellen und gewerblichen Sektors sowie des Dienstleistungssektors, die für den Kanton auf die Dauer wirtschaftlich interessant sein können;
-- c. die Erhaltung bestehender und die Schaffung neuer, qualitativ guter Arbeitsplätze.
+<sup>1</sup> Ziele des Gesetzes zu Gunsten des Standortes Glarus sind nachhaltiges Wachstum der Volkswirtschaft, Erhöhung der Wettbewerbsfähigkeit und Förderung der Standortqualität.
 
-## Art. 3 Fonds <a id="art-3"></a>
+### Art. 3 Standortförderung <a id="art-3"></a>
 
-<sup>1</sup> Zur Erfüllung dieser Aufgaben wird ein Fonds von 6 Millionen Franken geschaffen.
+<sup>1</sup> Die Standortförderung umfasst Massnahmen der Standortentwicklung, der Bestandespflege und der Standortpromotion.
 
-<sup>2</sup> Dieser Fonds wird wie folgt geäufnet:
+### Art. 4 Standortentwicklung <a id="art-4"></a>
 
-3 Millionen Franken werden dem Fonds für Arbeitslosenfürsorge entnommen; 3 Millionen Franken werden seitens der Platzbanken von Glarus gegen Bürgschaft des Kantons zur Verfügung gestellt.
+<sup>1</sup> Der Kanton sorgt für attraktive Rahmenbedingungen für Unternehmen und Privatpersonen und verbessert diese laufend.
 
-## Art. 4 Verwendung der Mittel <a id="art-4"></a>
+<sup>2</sup> Er trifft und fördert entwicklungspolitische Massnahmen und betreibt und unterstützt institutionelle Zusammenarbeit.
 
-<sup>1</sup> Der Kanton setzt die Mittel dieses Fonds wie folgt ein:
+### Art. 5 Bestandespflege <a id="art-5"></a>
 
-- a. zur Verbürgung von Bankkrediten;
-- b. zur Gewährung zinsgünstiger, zu amortisierender Darlehen;
-- c. zur Mitfinanzierung von Forschungs-, Investitions- und Entwicklungsprojekten, wobei diese Darlehen zeitlich zu befristen und nach angemessener Dauer zurückzuzahlen sind;
-- d. zur Gewährung von Zinskostenbeiträgen.
+<sup>1</sup> Der Kanton trifft zur Förderung der Standortzufriedenheit und zur Entwicklung von ansässigen Unternehmen geeignete Massnahmen.
 
-<sup>2</sup> Bei allen Förderungsmassnahmen ist auf das Interesse des Kantons, der betreffenden Region oder Gemeinde Rücksicht zu nehmen. Den Belangen der Landwirtschaft sowie des Umweltschutzes ist im Rahmen des Möglichen Rechnung zu tragen.
+### Art. 6 Standortpromotion <a id="art-6"></a>
 
-## Art. 4a Weitergehende Massnahmen <a id="art-4a"></a>
+<sup>1</sup> Der Kanton trifft zur Gründung und Ansiedlung von Unternehmen sowie zur Förderung der Wohnsitznahme von Privatpersonen geeignete Massnahmen.
 
-<sup>1</sup> Der Kanton kann ferner in Anwendung des Bundesbeschlusses über Finanzierungsbeihilfen zugunsten wirtschaftlich bedrohter Regionen allfällige Bürgschaftsverluste bis zur Hälfte übernehmen oder sich mit gleichhohen Zinskostenbeiträgen wie der Bund beteiligen.
+### Art. 7 Zusammenarbeit <a id="art-7"></a>
 
-## Art. 5 Kommission <a id="art-5"></a>
+<sup>1</sup> Der Kanton arbeitet mit andern Gemeinwesen, Wirtschaftsverbänden und Sozialpartnern, Organisationen der regionalen und lokalen Standortförderung, Tourismusorganisationen und weiteren öffentlich-rechtlichen und privatrechtlichen Institutionen und Organisationen zusammen.
 
-<sup>1</sup> Zur Vorberatung der Gesuche gemäss Artikel 4 bestellt der Regierungsrat eine Kommission, der insbesondere Vertreter der Industrie, des Gewerbes, des Dienstleistungssektors und der Arbeitnehmer angehören.
+## 2. Umsetzungsmassnahmen
 
-<sup>2</sup> Den Vorsitz führt der Vorsteher oder die Vorsteherin des mit der Volkswirtschaft befassten Departements (Departement).
+### Art. 8 Instrumente der Umsetzung <a id="art-8"></a>
 
-<sup>3</sup> Das Departement holt für die einzelnen Gesuche zuhanden der Kommission und des Regierungsrates die Stellungnahme der zuständigen Organe der betroffenen Gemeinde oder Region ein.
+<sup>1</sup> Der Kanton kann zur Standortförderung namentlich
 
-## Art. 6 Entscheid <a id="art-6"></a>
+- a. Beiträge leisten an die Erarbeitung von Studien und Konzepten, an die Forschung und die Entwicklung von Produkten und Dienstleistungen;
+- b. Mitgliedschaften bei Institutionen eingehen;
+- c. überbetriebliche Kooperationsprojekte unterstützen;
+- d. Beratung und Dienstleistungen anbieten oder diese finanzieren;
+- e. Promotionsanlässe selbst durchführen oder sich daran beteiligen;
+- f. Kredite verbürgen sowie Darlehen und Zinskostenbeiträge gewähren.
 
-<sup>1</sup> Der Regierungsrat befindet über die Gesuche auf Antrag der vorberatenden Kommission nach freiem Ermessen. Seine Entscheide sind endgültig; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens sowie Verfügungen betreffend die Rückforderung gewährter Zuwendungen.
+<sup>2</sup> Er kann nach Massgabe des Bundesgesetzes über die Regionalpolitik Beiträge leisten, Investitionshilfedarlehen gewähren und Massnahmen zur Regionalentwicklung treffen.
 
-## Art. 7 Inkrafttreten, Vollzug <a id="art-7"></a>
+<sup>3</sup> Die Leistungen des Kantons sind zu befristen und können mit Bedingungen und Auflagen verbunden werden. Namentlich können sie von Eigenleistungen oder von Leistungen Dritter abhängig gemacht werden.
 
-<sup>1</sup> Dieses Gesetz tritt auf den 1. Juli 1978 in Kraft.
+### Art. 9 Auskunftspflicht <a id="art-9"></a>
 
-<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>1</sup> Wer um Leistungen nachsucht oder Leistungen erhalten hat, erteilt die notwendigen Auskünfte und reicht die erforderlichen Unterlagen und Berichte ein.
 
-<sup>3</sup> Er erstattet dem Landrat alljährlich im Amtsbericht Rechenschaft über die in Anwendung dieses Gesetzes getroffenen Massnahmen.
+### Art. 10 Rückforderung <a id="art-10"></a>
 
-SBE I/5 147
+<sup>1</sup> Finanzhilfen werden mit Zins rückgefordert, wenn
+
+- a. Bedingungen und Auflagen trotz Mahnung nicht erfüllt werden;
+- b. vereinbarte Verpflichtungen trotz Mahnung nicht eingehalten werden;
+- c. die Finanzhilfen aus einem nicht verwirklichten oder nachträglich wegfallenden Grund erfolgten;
+- d. der Begünstigte innerhalb von fünf Jahren nach Wegfall der Finanzhilfe den Kanton verlässt.
+
+<sup>2</sup> Im Härtefall kann auf die Rückforderung verzichtet werden.
+
+### Art. 11 Koordination <a id="art-11"></a>
+
+<sup>1</sup> Die Massnahmen nach diesem Gesetz sind auf die Ziele und Massnahmen der Richtplanung, der kommunalen Entwicklungskonzepte sowie die Zonenplanung auszurichten.
+
+## 3. Finanzierung und Zuständigkeiten
+
+### Art. 12 Finanzierung <a id="art-12"></a>
+
+<sup>1</sup> Die Mittel für Massnahmen nach Artikel 8 Absatz 1 Buchstaben a – e werden über einen Budgetkredit bereitgestellt.
+
+<sup>2</sup> Die Umsetzungsinstrumente nach Artikel 8 Absatz 1 Buchstabe f werden über den Standortförderungsfonds finanziert. Der Landrat setzt die Einlagen in diesen Fonds über das Budget fest.
+
+<sup>3</sup> Für die Investitionshilfedarlehen des Kantons wird ein unbefristeter Verpflichtungskredit von 6 Millionen Franken zur Verfügung gestellt. Alle andern Beiträge und Massnahmen nach Massgabe des Bundesgesetzes über die Regionalpolitik werden über einen Budgetkredit finanziert.
+
+### Art. 13 Standortförderungskommission <a id="art-13"></a>
+
+<sup>1</sup> Zur Vorberatung der Gesuche gemäss Artikel 8 Absatz 1 Buchstabe f bestellt der Regierungsrat eine Kommission, der insbesondere Vertreter der Industrie, des Gewerbes, des Dienstleistungssektors und der Arbeitnehmenden angehören.
+
+<sup>2</sup> Den Vorsitz führt der Vorsteher oder die Vorsteherin des mit der Volkswirtschaft befassten Departements.
+
+### Art. 14 Regierungsrat <a id="art-14"></a>
+
+<sup>1</sup> Der Regierungsrat entscheidet über Investitionshilfedarlehen und über die von der Standortförderungskommission vorberatenen Gesuche. Seine Entscheide sind endgültig; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens, Verfügungen nach Massgabe des Bundesgesetzes über Regionalpolitik sowie solche betreffend die Rückforderung gewährter Investitionshilfen.
+
+<sup>2</sup> Der Regierungsrat bezeichnet die zuständige Stelle für Standortförderung. Diese stellt die verwaltungsinterne und -externe Koordination sicher und holt für die einzelnen Gesuche zuhanden der Kommission und des Regierungsrates die Stellungnahme der betroffenen Gemeinde ein.
+
+<sup>3</sup> Der Regierungsrat regelt die weiteren Aufgaben und Kompetenzen.
+
+SBE 2013 24
