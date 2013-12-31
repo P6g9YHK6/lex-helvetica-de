@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [132.100](132.100%20Gesetz%20%C3%BCber%20Wahlen%20und%20Abstimmungen%20%28Wahlgesetz%29.md) | Gesetz über Wahlen und Abstimmungen | Wahlgesetz | 2001-10-28 | 2012-01-01 |
 | [132.110](132.110%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Wahlen%20und%20Abstimmungen%20%28Wahlverordnung%29.md) | Verordnung zum Gesetz über Wahlen und Abstimmungen | Wahlverordnung | 2002-03-03 | 2011-07-12 |
-| [132.150](132.150%20Verordnung%20%C3%BCber%20den%20Testbetrieb%20f%C3%BCr%20die%20elektronische%20Stimmabgabe%20von%20Auslandschweizer%E2%80%A6.md) | Verordnung über den Testbetrieb für die elektronische Stimmabgabe von Auslandschweizer Stimmberechtigten |  | 2009-06-21 | 2011-03-15 |
+| [132.150](132.150%20Verordnung%20%C3%BCber%20den%20Testbetrieb%20f%C3%BCr%20die%20elektronische%20Stimmabgabe%20von%20Auslandschweizer%E2%80%A6.md) | Verordnung über den Testbetrieb für die elektronische Stimmabgabe von Auslandschweizer Stimmberechtigten |  | 2009-06-21 | 2014-01-01 |
 | [132.200](132.200%20Grossratsbeschluss%20betreffend%20die%20Zahl%20der%20den%20Wahlkreisen%20der%20Stadt%20und%20den%20Gemeinden%20Bettingen%E2%80%A6.md) | Grossratsbeschluss betreffend die Zahl der den Wahlkreisen der Stadt und den Gemeinden Bettingen und Riehen im Grossen Rat zustehenden Sitze |  | 2003-12-03 | 2012-02-12 |
