@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [RiE 162.100](RiE%20162.100%20Personalordnung.md) | Personalordnung |  | 2009-01-01 | 2009-01-01 |
+| [RiE 162.100](RiE%20162.100%20Personalordnung.md) | Personalordnung |  | 2009-01-01 | 2014-01-01 |
 | [RiE 162.110](RiE%20162.110%20Personalreglement.md) | Personalreglement |  | 2009-01-01 | 2013-12-29 |
