@@ -4,7 +4,7 @@ nr: "903"
 title: "Kantonale Landwirtschaftsverordnung"
 short: "KLwV"
 link: "https://srl.lu.ch/app/de/texts_of_law/903"
-version_date: "2013-06-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "1998-11-03"
 in_force_since: "2006-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 903 Kantonale Landwirtschaftsverordnung 
 
-## vom 3. November 1998* (Stand 1. Juni 2013)
+## vom 3. November 1998* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 96 Absatz 1 des Kantonalen Landwirtschaftsgesetzes vom 12. September 1995[^vom_3_november_1998_stand_1_juni_2013-1], auf Antrag des Volkswirtschaftsdepartementes,
+gestützt auf § 96 Absatz 1 des Kantonalen Landwirtschaftsgesetzes vom 12. September 1995[^vom_3_november_1998_stand_1_januar_2014-1], auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_3_november_1998_stand_1_juni_2013-1]: SRL Nr. 902
+[^vom_3_november_1998_stand_1_januar_2014-1]: SRL Nr. 902
 
 ## I. Zuständigkeit[^i_zuständigkeit2-1]
 
@@ -46,10 +46,11 @@ beschliesst:
 
 <sup>2</sup> Die landwirtschaftlichen Betriebsdaten sind der Dienststelle Landwirtschaft und Wald nach deren Anordnungen mit dem vorgeschriebenen Datenerhebungsformular zu melden. Werden Datenerhebungsformulare verspätet oder sonst wie vorschriftswidrig eingereicht, braucht die Dienststelle Landwirtschaft und Wald auf Anträge, die mit dem Datenerhebungsformular ausdrücklich oder sinngemäss gestellt werden oder sich darauf beziehen, nicht einzutreten.
 
-<sup>3</sup> Bei der Erhebung flächenbezogener landwirtschaftlicher Betriebsdaten stellt die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation der Dienststelle Landwirtschaft und Wald auf Antrag jene Daten zur Verfügung, welche diese für den Vollzug des Landwirtschaftsrechtes braucht.
+<sup>3</sup> Bei der Erhebung flächenbezogener landwirtschaftlicher Betriebsdaten stellt die Dienststelle Raum und Wirtschaft[^art_1a-3] der Dienststelle Landwirtschaft und Wald auf Antrag jene Daten zur Verfügung, welche diese für den Vollzug des Landwirtschaftsrechtes braucht.
 
 [^art_1a-1]: Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 [^art_1a-2]: SR 919.117.71
+[^art_1a-3]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in den §§ 1a, 4 und 87 die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt. 
 
 ### § 2 Landwirtschaftsbeauftragte der Gemeinden <a id="art-2"></a>
 
@@ -67,14 +68,14 @@ Kontrolle und Korrektur der Daten Die Dienststelle Landwirtschaft und Wald kontr
 
 ### § 4[^art_4-1] Datenaustausch <a id="art-4"></a>
 
-<sup>1</sup> Die Dienststelle Landwirtschaft und Wald, die Dienststelle Umwelt und Energie, die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation, die Dienststelle Steuern des Kantons, die Lustat Statistik Luzern, die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_4-2], die Landwirtschaftliche Kreditkasse des Kantons Luzern und die landwirtschaftlichen Bildungs- und Beratungszentren haben Zugang zu den landwirtschaftlichen Betriebsdaten.[^art_4-3]
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald, die Dienststelle Umwelt und Energie, die Dienststelle Raum und Wirtschaft, die Dienststelle Steuern des Kantons, die Lustat Statistik Luzern, der Veterinärdienst[^art_4-2], die Landwirtschaftliche Kreditkasse des Kantons Luzern und die landwirtschaftlichen Bildungs- und Beratungszentren haben Zugang zu den landwirtschaftlichen Betriebsdaten.[^art_4-3]
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald darf die landwirtschaftlichen Betriebsdaten den in Absatz 1 genannten Stellen bekannt geben, wenn dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.[^art_4-4]
 
 <sup>3</sup> Der Datenaustausch richtet sich im Übrigen nach den massgebenden Vorschriften des Datenschutzes.
 
 [^art_4-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
-[^art_4-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung «Veterinärdienst» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
+[^art_4-2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt. 
 [^art_4-3]: Fassung gemäss Änderung vom 9. April 2009, in Kraft seit dem 1. Mai 2009 (G 2009 84).
 [^art_4-4]: Fassung gemäss Änderung vom 9. April 2009, in Kraft seit dem 1. Mai 2009 (G 2009 84).
 
@@ -100,23 +101,23 @@ Ziele und Aufgaben Ziele und Aufgaben der landwirtschaftlichen und der bäuerlic
 
 [^art_6-1]: Fassung gemäss Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
 
-## §§ 6a–11[^6a_1118-1]
+## §§ 6a–11[^6a_1119-1]
 
-…[^6a_1118-2]
+…[^6a_1119-2]
 
-[^6a_1118-1]: Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
-[^6a_1118-2]: Der Zwischentitel «2. Grundausbildung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben. 
+[^6a_1119-1]: Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+[^6a_1119-2]: Der Zwischentitel «2. Grundausbildung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben. 
 
-## §§ 12–16[^12_1620-1]
+## §§ 12–16[^12_1621-1]
 
-…[^12_1620-2]
+…[^12_1621-2]
 
-[^12_1620-1]: Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
-[^12_1620-2]: Der Zwischentitel «3. Weiterbildung und Zusatzausbildung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben. 
+[^12_1621-1]: Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+[^12_1621-2]: Der Zwischentitel «3. Weiterbildung und Zusatzausbildung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben. 
 
-## §§ 17–20[^17_2022-1]
+## §§ 17–20[^17_2023-1]
 
-[^17_2022-1]: Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+[^17_2023-1]: Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
 
 ### § 21 Nebenerwerbskurse <a id="art-21"></a>
 
@@ -140,12 +141,12 @@ Zusätzliche Weiterbildungsveranstaltungen und Zusatzausbildungen Die Bildungs- 
 [^art_23-1]: Der Zwischentitel «4. Prüfungen» und § 23 wurden durch Änderung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 240), aufgehoben. 
 [^art_23-2]: Der Zwischentitel «5. Disziplinarordnung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben. 
 
-## §§ 24–26[^24_2627-1]
+## §§ 24–26[^24_2628-1]
 
-…[^24_2627-2]
+…[^24_2628-2]
 
-[^24_2627-1]: Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
-[^24_2627-2]: Der Zwischentitel «6. Beratung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben. 
+[^24_2628-1]: Aufgehoben durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180).
+[^24_2628-2]: Der Zwischentitel «6. Beratung» wurde durch Änderung vom 7. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 180), aufgehoben. 
 
 ### § 27[^art_27-1] <a id="art-27"></a>
 
@@ -617,9 +618,7 @@ Zweck der Waldzusammenlegung Waldzusammenlegungen bezwecken die Stärkung der Wa
 
 <sup>3</sup> Nach der Genehmigung des generellen Erschliessungsnetzes durch den Regierungsrat lässt die Genossenschaft die projektierten, mit Lastwagen befahrbaren Strassen erstellen. Die erforderlichen Schneisen für die Strassen sind vom Forstdienst anzuzeichnen und im folgenden Winter durch die Waldeigentümerinnen und -eigentümer zu räumen. Bei Versäumnis stellt die Genossenschaft den Säumigen für die Räumung Rechnung.
 
-<sup>4</sup> Nach dem Bau der mit Lastwagen befahrbaren Strassen veranlasst die technische Leiterin oder der technische Leiter im Einvernehmen mit der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation[^art_87-1] die Aufnahme der Strassen und wenn nötig des unvermessenen Altbestandes.
-
-[^art_87-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Vermessungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt. 
+<sup>4</sup> Nach dem Bau der mit Lastwagen befahrbaren Strassen veranlasst die technische Leiterin oder der technische Leiter im Einvernehmen mit der Dienststelle Raum und Wirtschaft die Aufnahme der Strassen und wenn nötig des unvermessenen Altbestandes.
 
 #### § 88 Bonitierung des Waldbodens <a id="art-88"></a>
 
@@ -631,11 +630,13 @@ Zweck der Waldzusammenlegung Waldzusammenlegungen bezwecken die Stärkung der Wa
 
 #### § 89 <a id="art-89"></a>
 
-Planauflage über den alten Bestand Für Waldboden genügt die Auflage der Bonitätspläne anstelle der Bonitätswerte. Mit der Auflage der Bonitätspläne werden auch die Grundlagen zur Bestandesbewertung öffentlich aufgelegt. 23
+Planauflage über den alten Bestand Für Waldboden genügt die Auflage der Bonitätspläne anstelle der Bonitätswerte. Mit der Auflage der Bonitätspläne werden auch die Grundlagen zur Bestandesbewertung öffentlich aufgelegt.
 
 #### § 90 Bestandesbewertung bei Waldzusammenlegungen <a id="art-90"></a>
 
-<sup>1</sup> Nach dem Bau der mit Lastwagen befahrbaren Strassen wird der Bestand bewertet. Die Bewertung des Waldbestandes gliedert sich in a. Ermittlung des Holzwertes durch Vollkluppierung der Bäume, b. flächenweise Abschätzung des Jungbestandes.
+<sup>1</sup> Nach dem Bau der mit Lastwagen befahrbaren Strassen wird der Bestand bewertet. Die Bewertung des Waldbestandes gliedert sich in a. Ermittlung des Holzwertes durch Vollkluppierung der Bäume, 23
+
+b. flächenweise Abschätzung des Jungbestandes.
 
 <sup>2</sup> Der Holzwert kann bei ertragsarmem Wald pauschal ermittelt werden.
 
@@ -657,13 +658,13 @@ Mehr- und Minderzuteilungen Mehr- oder Minderzuteilungen von mehr als 5 Prozent 
 
 #### § 94 <a id="art-94"></a>
 
-Weitere bauliche Massnahmen Begehren für weitere bauliche Massnahmen, die für die Nutzung des Waldes erforderlich sind, sind während der Auflagefrist des Neuzuteilungsentwurfs bei der Dienststelle Landwirtschaft und Wald anzumelden. Soweit es sich um geringfügige Änderungen gegenüber den genehmigten Plänen handelt, entscheidet die Dienststelle Landwirtschaft und Wald. 24
+Weitere bauliche Massnahmen Begehren für weitere bauliche Massnahmen, die für die Nutzung des Waldes erforderlich sind, sind während der Auflagefrist des Neuzuteilungsentwurfs bei der Dienststelle Landwirtschaft und Wald anzumelden. Soweit es sich um geringfügige Änderungen gegenüber den genehmigten Plänen handelt, entscheidet die Dienststelle Landwirtschaft und Wald.
 
 ### 7. Freiwillige Arrondierungen
 
 #### § 95 <a id="art-95"></a>
 
-<sup>1</sup> Freiwillige Arrondierungen oder Güterzusammenlegungen gemäss Artikel 101 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^art_95-1] werden durch vertraglich zusammengeschlossene Grundeigentümerinnen und -eigentümer eines bestimmten Beizugsgebietes durchgeführt.[^art_95-2]
+<sup>1</sup> Freiwillige Arrondierungen oder Güterzusammenlegungen gemäss Artikel 101 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^art_95-1] werden durch vertraglich zusammengeschlossene Grundeigentümerinnen und -eigentümer eines bestimmten Beizugsgebietes durchgeführt.[^art_95-2] 24
 
 <sup>2</sup> Die beteiligten Grundeigentümerinnen und -eigentümer haben sich im Vertrag über folgende Punkte zu einigen: a. Grundstücke, die der Zusammenlegung unterworfen werden sollen, b. Mutationsplan der Nachführungsgeometerin oder des Nachführungsgeometers mit den alten und den neuen Eigentumsgrenzen, c. Bereinigung der dinglichen sowie der vorgemerkten und der angemerkten Rechte, d. Abgeltung allfälliger Mehr- und Minderzuteilungen, e. Verteilung der Kosten, f. Anmeldung des neuen Bestandes im Grundbuch.
 
@@ -678,7 +679,7 @@ Weitere bauliche Massnahmen Begehren für weitere bauliche Massnahmen, die für 
 
 #### § 96[^art_96-1] <a id="art-96"></a>
 
-Verwaltungsbeschwerde Unter Vorbehalt abweichender Regelungen richtet sich der Rechtsschutz gegen die Entscheide der Gemeinden, der Kommissionen und der Genossenschaften nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_96-2]. 25
+Verwaltungsbeschwerde Unter Vorbehalt abweichender Regelungen richtet sich der Rechtsschutz gegen die Entscheide der Gemeinden, der Kommissionen und der Genossenschaften nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_96-2].
 
 [^art_96-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 [^art_96-2]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -693,7 +694,7 @@ Verwaltungsbeschwerde Unter Vorbehalt abweichender Regelungen richtet sich der R
 
 <sup>2</sup> Für die Verbürgung von Darlehen unterbreitet die Landwirtschaftliche Kreditkasse die Gesuche der Luzerner Bäuerlichen Bürgschaftsstiftung.
 
-<sup>3</sup> Die Landwirtschaftliche Kreditkasse meldet dem Bundesamt für Landwirtschaft den voraussichtlichen Bedarf an Bundesmitteln für Investitionskredite und Betriebshilfedarlehen und stellt die entsprechenden Gesuche um Auszahlung dieser Mittel.
+<sup>3</sup> Die Landwirtschaftliche Kreditkasse meldet dem Bundesamt für Landwirtschaft den voraussichtlichen Bedarf an Bundesmitteln für Investitionskredite und Betriebshilfedarlehen und stellt die entsprechenden Gesuche um Auszahlung dieser Mittel. 25
 
 ### 2. Kantonaler Agrarfonds
 
@@ -705,7 +706,7 @@ Anteilscheine Für Einlagen von natürlichen oder juristischen Personen gibt die
 
 <sup>1</sup> Die eigenen Kreditmöglichkeiten gelten in der Regel als ausgeschöpft, wenn ein Betrieb im Verhältnis zu seinem Ertragswert mindestens folgende verzinsliche Fremdkapitalbelastung aufweist: 100 Prozent bei konventioneller Produktion, 75 Prozent bei Integrierter Produktion, 65 Prozent bei Biologischem Landbau, 75 Prozent bei Erfüllung der Normen für besonders tierfreundliche Stallhaltungssysteme.[^art_99-1]
 
-<sup>2</sup> Falls die voraussichtliche finanzielle Belastung zumutbar bleibt, ist eine höhere verzinsliche Fremdkapitalbelastung zu verlangen. 26
+<sup>2</sup> Falls die voraussichtliche finanzielle Belastung zumutbar bleibt, ist eine höhere verzinsliche Fremdkapitalbelastung zu verlangen.
 
 [^art_99-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 
@@ -721,7 +722,7 @@ Nicht beanspruchte Mittel Übersteigen die vorhandenen Mittel den Bedarf, erstat
 
 #### § 102[^art_102-1] <a id="art-102"></a>
 
-Zuständigkeit und Verfahren Entscheide des Vorstands der Landwirtschaftlichen Kreditkasse können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege angefochten werden.
+Zuständigkeit und Verfahren Entscheide des Vorstands der Landwirtschaftlichen Kreditkasse können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege angefochten werden. 26
 
 [^art_102-1]: Fassung gemäss Änderung vom 17. Dezember 2002, in Kraft seit dem 1. Januar 2003 (G 2002 667).
 
@@ -732,8 +733,6 @@ Zuständigkeit und Verfahren Entscheide des Vorstands der Landwirtschaftlichen K
 [^vi_bäuerliches_bodenrecht_und_landwirtsc-1]: Der Zwischentitel «1. Bodenrechtskommission» und die §§ 103–107 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254), aufgehoben. 
 
 ## §§ 103–107[^103_10776-1]
-
-27
 
 [^103_10776-1]: Der Zwischentitel «1. Bodenrechtskommission» und die §§ 103–107 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254), aufgehoben. 
 
@@ -757,7 +756,7 @@ Anmerkung im Grundbuch Erstreckt sich ein landwirtschaftliches Grundstück oder 
 
 #### § 110 <a id="art-110"></a>
 
-Schätzung des Ertragswertes Die Schätzung des Ertragswertes wird von der Abteilung Immobilienbewertung der Dienststelle Steuern durchgeführt oder genehmigt.
+Schätzung des Ertragswertes Die Schätzung des Ertragswertes wird von der Abteilung Immobilienbewertung der Dienststelle Steuern durchgeführt oder genehmigt. 27
 
 ### 3. Landwirtschaftliche Pacht
 
@@ -765,7 +764,7 @@ a. Pachtzinskontrolle
 
 #### § 111[^art_111-1] <a id="art-111"></a>
 
-Verfahren von Amtes wegen Die Dienststelle Landwirtschaft und Wald leitet von Amtes wegen ein Verfahren ein, wenn sie Kenntnis von einem nicht bewilligten Pachtzins erhält. 28
+Verfahren von Amtes wegen Die Dienststelle Landwirtschaft und Wald leitet von Amtes wegen ein Verfahren ein, wenn sie Kenntnis von einem nicht bewilligten Pachtzins erhält.
 
 b. Vorpachtrecht
 
@@ -789,13 +788,13 @@ b. Vorpachtrecht
 
 <sup>2</sup> Bestreitet die Verpächterin oder der Verpächter das Vorpachtrecht, kann der Nachkomme innert 30 Tagen beim Richter auf Feststellung klagen, dass er in den Pachtvertrag eingetreten sei.
 
-<sup>3</sup> Machen mehrere Nachkommen ihr Vorpachtrecht geltend, kann die Verpächterin oder der Verpächter bestimmen, welcher von ihnen in den Pachtvertrag eintreten soll.
+<sup>3</sup> Machen mehrere Nachkommen ihr Vorpachtrecht geltend, kann die Verpächterin oder der Verpächter bestimmen, welcher von ihnen in den Pachtvertrag eintreten soll. 28
 
 #### § 115 Folgen des Pachtantritts <a id="art-115"></a>
 
 <sup>1</sup> Eine Person, welche die Pacht angetreten hat, bevor die Nachkommen innerhalb der 30-tägigen Frist das Vorpachtrecht geltend machen konnten, muss das Gewerbe frühestens zwölf Monate nach dem Tag, an dem sie vom Eintritt des Nachkommen in den Pachtvertrag erfahren hat, auf den folgenden üblichen Frühjahrs- oder Herbsttermin verlassen.
 
-<sup>2</sup> Die Verpächterin oder der Verpächter haftet der Drittperson für den Schaden, der dieser aus der vorzeitigen Beendigung der Pacht erwächst, nach den Bestimmungen des Zivilrechts. 29
+<sup>2</sup> Die Verpächterin oder der Verpächter haftet der Drittperson für den Schaden, der dieser aus der vorzeitigen Beendigung der Pacht erwächst, nach den Bestimmungen des Zivilrechts.
 
 ## VII. Landwirtschaft und Umwelt
 
@@ -817,11 +816,11 @@ b. Vorpachtrecht
 
 <sup>3</sup> Für die Gewährung der Darlehen ist die Landwirtschaftliche Kreditkasse des Kantons Luzern zuständig.
 
-<sup>4</sup> Vorbehalten bleibt § 100 dieser Verordnung.
+<sup>4</sup> Vorbehalten bleibt § 100 dieser Verordnung. 29
 
 #### § 118 <a id="art-118"></a>
 
-Beiträge an Kontrollkosten Den beauftragten Kontrollorganisationen kann im Rahmen der verfügbaren Mittel eine Abgeltung gewährt werden für die Kontrolle der Betriebe, die nach den anerkannten Regeln der Integrierten Produktion, des Biologischen Landbaus, der kontrollierten Freilandhaltung oder der besonders tierfreundlichen Stallhaltungssysteme bewirtschaftet werden. 30
+Beiträge an Kontrollkosten Den beauftragten Kontrollorganisationen kann im Rahmen der verfügbaren Mittel eine Abgeltung gewährt werden für die Kontrolle der Betriebe, die nach den anerkannten Regeln der Integrierten Produktion, des Biologischen Landbaus, der kontrollierten Freilandhaltung oder der besonders tierfreundlichen Stallhaltungssysteme bewirtschaftet werden.
 
 #### § 119[^art_119-1] <a id="art-119"></a>
 
@@ -854,11 +853,13 @@ Rechtsschutz Entscheide des Vorstands der Landwirtschaftlichen Kreditkasse könn
 
 #### § 123[^art_123-1] <a id="art-123"></a>
 
+30
+
 [^art_123-1]: Aufgehoben durch Änderung vom 18. Juni 1999, in Kraft seit dem 1. Juli 1999 (G 1999 207).
 
 #### § 124 Zuchtgenossenschaften <a id="art-124"></a>
 
-<sup>1</sup> Die Züchterinnen und Züchter schliessen sich als Zuchtgenossenschaften zusammen. Die Zuchtgenossenschaften sind Genossenschaften des öffentlichen Rechts gemäss den §§ 17 ff. EGZGB.[^art_124-1] 31
+<sup>1</sup> Die Züchterinnen und Züchter schliessen sich als Zuchtgenossenschaften zusammen. Die Zuchtgenossenschaften sind Genossenschaften des öffentlichen Rechts gemäss den §§ 17 ff. EGZGB.[^art_124-1]
 
 <sup>2</sup> Die Genossenschaftsstatuten werden durch das Bau-, Umwelt- und Wirtschaftsdepartement genehmigt, wenn sie Gewähr bieten für die Erfüllung der den Zuchtgenossenschaften übertragenen Aufgaben und vorsehen, dass alle Tierhalterinnen und Tierhalter sowie Züchterinnen und Züchter, welche die statutarischen Voraussetzungen erfüllen, auf Gesuch hin als Mitglied der Zuchtgenossenschaften aufgenommen werden. Ein Ausschluss ist nur aus wichtigen Gründen zulässig.[^art_124-2]
 
@@ -881,7 +882,7 @@ Rechtsschutz Entscheide des Vorstands der Landwirtschaftlichen Kreditkasse könn
 
 #### § 128 <a id="art-128"></a>
 
-Rechtsverweis Für die Viehversicherung gelten die Bestimmungen des Gesetzes über die Viehversicherung vom 15. Mai 1946[^art_128-1] und der dazu erlassenen Vollziehungsverordnung vom 20. November 1946[^art_128-2]. 32
+Rechtsverweis Für die Viehversicherung gelten die Bestimmungen des Gesetzes über die Viehversicherung vom 15. Mai 1946[^art_128-1] und der dazu erlassenen Vollziehungsverordnung vom 20. November 1946[^art_128-2]. 31
 
 [^art_128-1]: SRL Nr. 938
 [^art_128-2]: SRL Nr. 938a
@@ -915,7 +916,7 @@ Weinbau Die Dienststelle Landwirtschaft und Wald a. legt jährlich die Mindestzu
 
 ### § 133[^art_133-1] <a id="art-133"></a>
 
-Wein mit kontrollierter Ursprungsbezeichnung Die Einführung kontrollierter Ursprungsbezeichnungen und die Bedingungen, welche ein Wein erfüllen muss, damit er diese Bezeichnung erhält, werden in einer besonderen Verordnung des Regierungsrates geregelt. 33
+Wein mit kontrollierter Ursprungsbezeichnung Die Einführung kontrollierter Ursprungsbezeichnungen und die Bedingungen, welche ein Wein erfüllen muss, damit er diese Bezeichnung erhält, werden in einer besonderen Verordnung des Regierungsrates geregelt. 32
 
 …[^art_133-2]
 
@@ -940,7 +941,7 @@ Pflanzenschutz Die Dienststelle Landwirtschaft und Wald a. überwacht laufend di
 
 ### § 138 Alpung und Sömmerung <a id="art-138"></a>
 
-<sup>1</sup> Der Kanton unterstützt die Alpung und Sömmerung von Vieh im Rahmen der verfügbaren Mittel durch Finanzhilfen und Weiterbildungsmassnahmen. 34
+<sup>1</sup> Der Kanton unterstützt die Alpung und Sömmerung von Vieh im Rahmen der verfügbaren Mittel durch Finanzhilfen und Weiterbildungsmassnahmen. 33
 
 ## X. Allgemeine und soziale Förderungsmassnahmen
 
@@ -966,7 +967,7 @@ Finanzhilfen Der Kanton unterstützt Massnahmen gemäss der Verordnung über den
 
 #### § 141 <a id="art-141"></a>
 
-Stellungnahme der Dienststelle Landwirtschaft und Wald In Bewilligungsverfahren über ergänzende Erwerbsmöglichkeiten und Wohnraum auf Landwirtschaftsbetrieben holen die zuständigen Behörden eine Stellungnahme der Dienststelle Landwirtschaft und Wald ein. 35
+Stellungnahme der Dienststelle Landwirtschaft und Wald In Bewilligungsverfahren über ergänzende Erwerbsmöglichkeiten und Wohnraum auf Landwirtschaftsbetrieben holen die zuständigen Behörden eine Stellungnahme der Dienststelle Landwirtschaft und Wald ein. 34
 
 ### 4. Betriebliche Zusammenarbeit
 
@@ -987,7 +988,7 @@ Finanzhilfen Der Kanton fördert im Rahmen der verfügbaren Mittel durch Finanzh
 
 ### § 144 <a id="art-144"></a>
 
-Grundbuch In den Gemeinden, in denen das Grundbuch noch nicht eingeführt ist, gelten in Bezug auf Vorschriften über die Eintragungen im Grundbuch die bisherigen Bestimmungen. 36
+Grundbuch In den Gemeinden, in denen das Grundbuch noch nicht eingeführt ist, gelten in Bezug auf Vorschriften über die Eintragungen im Grundbuch die bisherigen Bestimmungen. 35
 
 ### § 145 <a id="art-145"></a>
 
@@ -995,7 +996,7 @@ Aufhebung von Erlassen Folgende Erlasse werden aufgehoben a. Verordnung über di
 
 - 13. Oktober 1980[^art_145-11],
 
-m. Beschluss über die Beschaffung züchterisch wertvoller Zuchttiere für bergbäuerliche Klein- und Mittelbetriebe (Remontierung) vom 1. August 1963[^art_145-12], n. Beschluss über die Förderung des Absatzes von Zucht- und Nutzvieh, von Pferden und von Schafwolle vom 29. Oktober 1962[^art_145-13], o. Beschluss über die Förderung der Geflügelzucht und Geflügelhaltung vom 13. März 1964[^art_145-14], 37
+m. Beschluss über die Beschaffung züchterisch wertvoller Zuchttiere für bergbäuerliche Klein- und Mittelbetriebe (Remontierung) vom 1. August 1963[^art_145-12], n. Beschluss über die Förderung des Absatzes von Zucht- und Nutzvieh, von Pferden und von Schafwolle vom 29. Oktober 1962[^art_145-13], o. Beschluss über die Förderung der Geflügelzucht und Geflügelhaltung vom 13. März 1964[^art_145-14], 36
 
 p. Vollziehungsverordnung zum Bundesratsbeschluss über die Ausrichtung von Beiträgen an bäuerliche Kälbermäster vom 1. Mai 1972[^art_145-15], q. Beschluss über die Festsetzung der Bergzuschläge für die Viehversicherung vom 23. November 1959[^art_145-16], r. Beschluss über die Unterstützung der Pferdeversicherung vom 3. Januar 1963[^art_145-17], s. Verordnung über den Rebbau vom 19. September 1983[^art_145-18], t. Beschluss über die Förderung des freiwilligen Landdienstes vom 12. Januar 1967[^art_145-19].
 
