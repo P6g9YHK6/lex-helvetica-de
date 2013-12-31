@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [155](155%20Verordnung%20%C3%BCber%20die%20Schreibweise%20der%20Ortsnamen.md) | Verordnung über die Schreibweise der Ortsnamen |  | 2004-04-01 | 2008-01-01 ([LU 2007-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
+| [155](155%20Verordnung%20%C3%BCber%20die%20Schreibweise%20der%20Ortsnamen.md) | Verordnung über die Schreibweise der Ortsnamen |  | 2004-04-01 | 2014-01-01 |
