@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2013)
+Vom 21.03.2006 (Stand 01.01.2014)
 
 Der Regierungsrat,
 
@@ -353,7 +353,7 @@ verordnet:
 - r. Heilmittel-, Betäubungsmittel- und Giftkontrolle,
 - s. Lebensmittelkontrolle,
 - t. Vollzug Krankenversicherungsgesetz,
-- u. Veterinärdienst (ohne Tierschutz für Landwirtschaft und Heimtiere).
+- u. Veterinärwesen.
 
 ### Art. A1-3 Departement Bildung und Kultur
 
@@ -410,7 +410,7 @@ verordnet:
 - c. Regionalpolitik,
 - d. Europafragen,
 - e. Landwirtschaft einschliesslich Pflanzenschutz,
-- f. Tierschutz (Landwirtschaft und Heimtiere),
+- f. …
 - g. wirtschaftliche Landesversorgung,
 - h. Handelsregister,
 - i. Stiftungsaufsicht (klassische Stiftungen),
@@ -481,6 +481,7 @@ verordnet:
   - 1.1. Staatskasse
 - b. Hauptabteilung Personal und Organisation
   - 0.1. Lohnwesen und Personalsysteme
+  - 0.2. Anlauf- und Meldestelle (administrativ zugewiesen)
   - 1. Abteilung Informatik
 - c. Hauptabteilung Steuern
   - 1. Abteilung Einschätzung natürliche Personen
@@ -489,13 +490,14 @@ verordnet:
   - 4. Abteilung Spezialsteuern
   - 5. Abteilung Sekretariat und Steuerbezug
   - 5.1. Quellensteuer
+  - 5.2. Durchführungsstelle Prämienverbilligung
 - d. Hauptabteilung Gesundheit
   - 0.1. Gesundheitspolizei
   - 0.2. Gesundheitsversorgung
   - 0.3. Gesundheitsförderung
-  - 0.4. Prämienverbilligung
+  - 0.4. …
   - 0.5. Lebensmittelkontrolle
-  - 0.6. Veterinärdienst
+  - 0.6. Kantonstierärztlicher Dienst
 - e. Kantonsspital (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 
 ### Art. A2-3 Departement Bildung und Kultur
@@ -646,7 +648,7 @@ verordnet:
 - f. Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG administrativ zugewiesen)
   - 0.1. Gebäudeversicherung im Monopol
   - 0.2. Kulturschadenfonds
-  - 0.3. Sachversicherung
-  - 0.4. Brandschutz und Feuerwehr
+  - 0.3. Versicherung im Wettbewerb
+  - 0.4. Prävention und Intervention
 
 SBE IX/6 318
