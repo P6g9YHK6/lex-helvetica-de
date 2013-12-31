@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2013-08-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 432 Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung 
 
-## vom 6. Juni 2006* (Stand 1. August 2013)
+## vom 6. Juni 2006* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_6_juni_2006_stand_1_august_2013-1], auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_6_juni_2006_stand_1_januar_2014-1], auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_6_juni_2006_stand_1_august_2013-1]: SRL Nr. 430
+[^vom_6_juni_2006_stand_1_januar_2014-1]: SRL Nr. 430
 
 ## I. Allgemeines
 
@@ -675,9 +675,11 @@ Der Kanton nimmt seine Aufgaben bei den Qualifikationsverfahren in enger Zusamme
 
 <sup>5</sup> Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden so- wie anderen Institutionen im Bereich der beruflichen Integration ab.
 
-#### § 71 <a id="art-71"></a>
+#### § 71[^art_71-1] <a id="art-71"></a>
 
-Angebot Zur Berufs-, Studien- und Laufbahnberatung gehören Beratungsstellen sowie Bildungsinformationszentren in Luzern und Sursee.
+Angebot Zur Berufs-, Studien- und Laufbahnberatung gehören die Beratungsstelle und das Bildungsinformationszentrum in Luzern.
+
+[^art_71-1]: Fassung gemäss Änderung vom 5. Juli 2013, in Kraft seit dem 1. Januar 2014 (G 2013 305).
 
 #### § 72 Fachpersonen <a id="art-72"></a>
 
