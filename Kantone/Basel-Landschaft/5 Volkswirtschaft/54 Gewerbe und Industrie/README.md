@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [540](540%20Gastgewerbegesetz.md) | Gastgewerbegesetz |  | 2004-01-01 | 2011-01-01 |
+| [540](540%20Gastgewerbegesetz.md) | Gastgewerbegesetz |  | 2004-01-01 | 2014-01-01 |
 | [540.11](540.11%20Verordnung%20zum%20Gastgewerbegesetz.md) | Verordnung zum Gastgewerbegesetz |  | 2004-01-01 | 2013-03-01 |
 | [540.12](540.12%20Verordnung%20%C3%BCber%20den%20F%C3%A4higkeitsausweis%20und%20gleichwertige%20Nachweise%20zur%20F%C3%BChrung%20eines%E2%80%A6.md) | Verordnung über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes |  | 2006-05-01 | 2013-03-01 |
 | [541](541%20Gesetz%20%C3%BCber%20die%20Reduktion%20der%20Regelungsdichte%20und%20den%20Abbau%E2%80%A6%20%28KMU%2C%20KMU-Entlastungsgesetz%29.md) | Gesetz über die Reduktion der Regelungsdichte und den Abbau der administrativen Belastung für die kleinen und mittleren Unternehmen (KMU) | KMU-Entlastungsgesetz | 2005-06-06 | 2005-06-06 |
