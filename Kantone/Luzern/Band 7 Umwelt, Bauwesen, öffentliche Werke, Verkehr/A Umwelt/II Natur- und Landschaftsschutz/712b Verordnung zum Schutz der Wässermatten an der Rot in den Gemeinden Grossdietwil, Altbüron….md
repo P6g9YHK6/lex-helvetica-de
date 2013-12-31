@@ -3,7 +3,7 @@ canton: "LU"
 nr: "712b"
 title: "Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau"
 link: "https://srl.lu.ch/app/de/texts_of_law/712b"
-version_date: "2010-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "1996-06-11"
 in_force_since: "2002-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 712b Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau 
 
-## vom 11. Juni 1996* (Stand 1. Januar 2010)
+## vom 11. Juni 1996* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_11_juni_1996_stand_1_januar_2010-1] , auf Antrag des Justizdepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_11_juni_1996_stand_1_januar_2014-1], auf Antrag des Justizdepartementes,
 
 beschliesst:
 
-[^vom_11_juni_1996_stand_1_januar_2010-1]: SRL Nr. 709a
+[^vom_11_juni_1996_stand_1_januar_2014-1]: SRL Nr. 709a
 
 ## I. Allgemeine Bestimmungen
 
@@ -83,7 +83,7 @@ Erstellung und Änderung von Bauten und Anlagen Die Erstellung und Änderung von
 
 ### § 9 Gehölze <a id="art-9"></a>
 
-<sup>1</sup> Der Schutz und Unterhalt der Gehölze innerhalb des geschützten Gebietes richtet sich nach der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^art_9-1] .
+<sup>1</sup> Der Schutz und Unterhalt der Gehölze innerhalb des geschützten Gebietes richtet sich nach der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^art_9-1].
 
 <sup>2</sup> Für Ausnahmebewilligungen ist die Dienststelle Landwirtschaft und Wald zuständig. 4
 
@@ -95,14 +95,10 @@ Ausnahmen Ausnahmen von den Schutzvorschriften können bewilligt werden a. im In
 
 ### § 11 <a id="art-11"></a>
 
-Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_11-1] die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation[^art_11-2] gemäss § 58 der Planungs- und Bauverordnung vom
-
-- 27. November 2001[^art_11-3],[^art_11-4]
-
-b. für Baubewilligungen die Gemeinde,[^art_11-5] c. für andere Ausnahmebewilligungen, namentlich für Bewilligungsgesuche zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_11-6] , die Dienststelle Landwirtschaft und Wald.
+Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_11-1] die Dienststelle Raum und Wirtschaft[^art_11-2] gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_11-3],[^art_11-4] b. für Baubewilligungen die Gemeinde,[^art_11-5] c. für andere Ausnahmebewilligungen, namentlich für Bewilligungsgesuche zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_11-6], die Dienststelle Landwirtschaft und Wald.
 
 [^art_11-1]: SR 700
-[^art_11-2]: Gemäss Änderung vom 23. März 2004 der Verordnung zum Gesetz über den Natur- und Landschaftsschutz, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt. 
+[^art_11-2]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt. 
 [^art_11-3]: SRL Nr. 736
 [^art_11-4]: Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385). 
 [^art_11-5]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
@@ -118,7 +114,7 @@ b. für Baubewilligungen die Gemeinde,[^art_11-5] c. für andere Ausnahmebewilli
 
 ### § 13 <a id="art-13"></a>
 
-Strafbestimmungen Wer die Vorschriften nach den §§ 5, 7 und 8 verletzt, wird gemäss § 53 Absatz 2b des Gesetzes über den Natur- und Landschaftsschutz[^art_13-1]  mit Busse bis zu 20000 Franken bestraft. In leichten Fällen beträgt die Busse bis 5000 Franken. 5
+Strafbestimmungen Wer die Vorschriften nach den §§ 5, 7 und 8 verletzt, wird gemäss § 53 Absatz 2b des Gesetzes über den Natur- und Landschaftsschutz[^art_13-1] mit Busse bis zu 20000 Franken bestraft. In leichten Fällen beträgt die Busse bis 5000 Franken. 5
 
 [^art_13-1]: SRL Nr. 709a
 
