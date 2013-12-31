@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2013-06-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 620 Steuergesetz 
 
-## vom 22. November 1999* (Stand 1. Juni 2013)
+## vom 22. November 1999* (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_juni_2013-1],[^vom_22_november_1999_stand_1_juni_2013-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_januar_2014-1],[^vom_22_november_1999_stand_1_januar_2014-2]
 
 beschliesst:
 
-[^vom_22_november_1999_stand_1_juni_2013-1]: GR 1999 405
-[^vom_22_november_1999_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_22_november_1999_stand_1_januar_2014-1]: GR 1999 405
+[^vom_22_november_1999_stand_1_januar_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## A. Staatssteuern
 
@@ -2032,7 +2032,9 @@ d. Verfahren
 
 #### § 205 <a id="art-205"></a>
 
-Löschung im Handelsregister Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
+Löschung im Handelsregister Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Gemeinden, Handelsregister und Staatsarchiv[^art_205-1] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
+
+[^art_205-1]: Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde die Bezeichnung «Handelsregisteramt» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» ersetzt. 
 
 #### § 206 Gesetzliches Grundpfandrecht <a id="art-206"></a>
 
@@ -2426,9 +2428,9 @@ Gegen die Veranlagung der Liegenschaftssteuer kann die steuerpflichtige Person i
 
 <sup>2</sup> Für das Verfahren gelten die Bestimmungen über die Revision sinngemäss.
 
-### 6. Bezug[^6_bezug159-1]
+### 6. Bezug[^6_bezug160-1]
 
-[^6_bezug159-1]: Eingefügt durch Änderung vom 25. Januar 2010, in Kraft seit dem 1. Januar 2013 (G 2010 57).
+[^6_bezug160-1]: Eingefügt durch Änderung vom 25. Januar 2010, in Kraft seit dem 1. Januar 2013 (G 2010 57).
 
 #### § 246a[^art_246a-1] <a id="art-246a"></a>
 
@@ -2557,17 +2559,17 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 <sup>2</sup> Der Abzug der in den Jahren 1999 und 2000 angefallenen ausserordentlichen Aufwendungen erfolgt von den der Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
 
-## ...[^184-1]
+## ...[^185-1]
 
-[^184-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^185-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 261[^art_261-1] <a id="art-261"></a>
 
 [^art_261-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
-## ...[^186-1]
+## ...[^187-1]
 
-[^186-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^187-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 262[^art_262-1] <a id="art-262"></a>
 
