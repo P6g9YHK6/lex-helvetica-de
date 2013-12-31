@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 208](https://img.shields.io/badge/Erlasse-208-A3261F)
+![Erlasse: 207](https://img.shields.io/badge/Erlasse-207-A3261F)
 
 ## Erlasse
 
@@ -85,7 +85,6 @@
 | [412.101.220.79](412.101.220.79%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 12. Dezember 2007 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Spengler-Sanitärinstallateure und des Lehrplans für den beruflichen Unterricht |  | 2008-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.80](412.101.220.80%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Berufsfeld%20Verkehrswegbau%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 1. November 2013 über die berufliche Grundbildung Berufsfeld Verkehrswegbau mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2014-01-01 | 2014-01-01 ([AS 2013 5389](https://fedlex.data.admin.ch/eli/oc/2013/866)) |
 | [412.101.220.81](412.101.220.81%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Berufsfeld%20%C2%ABVerkehrswegbau%C2%BB%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 1. November 2013 über die berufliche Grundbildung Berufsfeld «Verkehrswegbau» mit eidgenössischem Berufsattest (EBA) |  | 2014-01-01 | 2014-01-01 ([AS 2013 5391](https://fedlex.data.admin.ch/eli/oc/2013/867)) |
-| [412.101.220.82](412.101.220.82%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 23. April 2008 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Luftverkehrsangestellten und des Lehrplans für den beruflichen Unterricht |  | 2009-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.83](412.101.220.83%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Berufsfeld%20Landwirtschaft%20und%20deren%20Berufe.md) | Verordnung des SBFI vom 8. Mai 2008 über die berufliche Grundbildung Berufsfeld Landwirtschaft und deren Berufe |  | 2009-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.84](412.101.220.84%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Orthop%C3%A4distin-Orthop%C3%A4dist%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 12. Juni 2008 über die berufliche Grundbildung Orthopädistin/Orthopädist mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.85](412.101.220.85%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Information%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 19. September 2008 über die berufliche Grundbildung Fachfrau Information und Dokumentation/Fachmann Information und Dokumentation mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2009-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
