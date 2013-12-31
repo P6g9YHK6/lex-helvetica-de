@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,7 @@
 | [800.10](800.10%20Gesetz%20%C3%BCber%20die%20Krankenanstalten%20und%20-institutionen%20%28GKAI%29.md) | Gesetz über die Krankenanstalten und -institutionen | GKAI | 2004-07-16 | 2012-01-01 |
 | [800.100](800.100%20Verordnung%20%C3%BCber%20das%20Spital%20Wallis.md) | Verordnung über das Spital Wallis |  | 2012-01-01 | 2012-01-01 |
 | [800.102](800.102%20Reglement%20%C3%BCber%20den%20Gesundheits-%20und%20Ethikrat.md) | Reglement über den Gesundheits- und Ethikrat |  | 1996-12-01 | 1996-12-01 |
-| [800.104](800.104%20Beschluss%20betreffend%20die%20beim%20Vollzug%20des%20Gesundheitsgesetzes%20anfallenden%20Kosten.md) | Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten |  | 2001-06-15 | 2001-06-15 |
+| [800.104](800.104%20Beschluss%20betreffend%20die%20beim%20Vollzug%20des%20Gesundheitsgesetzes%20anfallenden%20Kosten.md) | Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten |  | 2001-06-15 | 2014-01-01 |
 | [800.15](800.15%20Verordnung%20%C3%BCber%20die%20Lohn-%20und%20die%20Sozialbedingungen%20sowie%E2%80%A6%20%28kantonale%20Krankenanstalten%29.md) | Verordnung über die Lohn- und die Sozialbedingungen sowie über die berufliche Vorsorge des Personals der psychiatrischen Institutionen des französischsprachigen Wallis und des Walliser Zentrums für Pneumologie (kantonale Krankenanstalten) |  | 2007-02-01 | 2007-02-01 |
 | [800.16](800.16%20Verordnung%20zur%20%C3%9Cbertragung%20der%20Infrastrukturen%20der%20Spit%C3%A4ler.md) | Verordnung zur Übertragung der Infrastrukturen der Spitäler |  | 2004-01-01 | 2007-02-01 |
 | [800.19](800.19%20Dekret%20betreffend%20die%20Spitalfinanzierung.md) | Dekret betreffend die Spitalfinanzierung |  | 2012-01-01 | 2012-01-01 |
@@ -26,4 +26,3 @@
 | [805.1](805.1%20Gesetz%20%C3%BCber%20die%20Langzeitpflege%20%28GLP%29.md) | Gesetz über die Langzeitpflege | GLP | 2010-09-01 | 2010-09-01 |
 | [805.10](805.10%20Verordnung%20%C3%BCber%20die%20Planung%20und%20die%20Finanzierung%20der%20Langzeitpflege%20%28VPFL%29.md) | Verordnung über die Planung und die Finanzierung der Langzeitpflege | VPFL | 2011-01-01 | 2011-01-01 |
 | [805.100](805.100%20Beschluss%20betreffend%20die%20Festsetzung%20der%20fakturierbaren%20Kosten%20und%20der%20Restbeitr%C3%A4ge%20der%20%C3%B6ffentlichen%E2%80%A6.md) | Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern, die Tagespflegestrukturen, die selbständigen Pflegefachpersonen und die Organisationen für Krankenpflege zu Hause |  | 2012-01-01 | 2013-01-01 |
-| [805.101](805.101%20Beschluss%20betreffend%20die%20Festsetzung%20des%20Beitrages%20der%20obligatorischen%20Krankenpflegeversicherung%E2%80%A6.md) | Beschluss betreffend die Festsetzung des Beitrages der obligatorischen Krankenpflegeversicherung für die Einführung der Neuordnung der Pflegefinanzierung |  | 2011-01-01 | 2011-01-01 |
