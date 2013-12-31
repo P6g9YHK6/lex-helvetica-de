@@ -4,7 +4,7 @@ nr: "755"
 title: "Strassengesetz"
 short: "StrG"
 link: "https://srl.lu.ch/app/de/texts_of_law/755"
-version_date: "2013-06-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "1995-03-21"
 in_force_since: "2005-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 755 Strassengesetz 
 
-## vom 21. März 1995* (Stand 1. Juni 2013)
+## vom 21. März 1995* (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 12. April 1994[^vom_21_märz_1995_stand_1_juni_2013-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 12. April 1994[^vom_21_märz_1995_stand_1_januar_2014-1],
 
 beschliesst:
 
-[^vom_21_märz_1995_stand_1_juni_2013-1]: GR 1994 561
+[^vom_21_märz_1995_stand_1_januar_2014-1]: GR 1994 561
 
 ## I. Allgemeine Bestimmungen
 
@@ -422,11 +422,12 @@ Erstellung, Hoheit und Eigentum Die Kantonsstrassen werden vom Staat erstellt un
 
 <sup>3</sup> Im Besonderen stellt das Bauprogramm die Umsetzung der im kantonalen Radroutenkonzept 1994 aufgezeigten Massnahmen sicher, sodass die darin enthaltenen Radwege bis Ende 2013 zu 90 Prozent ihrer Gesamtlänge realisiert sind. Die Prioritäten richten sich nach den Kriterien des Konzeptes. Für die Radfahrerinnen und Radfahrer sind damit sichere, zusammenhängende, direkte und attraktive Pendlerverbindungen, Schul- und Arbeitswege zu gestalten.
 
-<sup>4</sup> Die betroffenen Gemeinden und die interessierten Regionalplanungsverbände können sich vernehmen lassen; dabei können weitere Interessierte über ihre Gemeinden Vorschläge und Anregungen einbringen. Diese Möglichkeit ist von der Gemeinde auf geeignete Weise bekanntzugeben.
+<sup>4</sup> Die betroffenen Gemeinden und die regionalen Entwicklungsträger können sich vernehmen lassen; dabei können weitere Interessierte über ihre Gemeinden Vorschläge und Anregungen einbringen. Diese Möglichkeit ist von der Gemeinde auf geeignete Weise bekannt zu geben.[^art_45-2]
 
 <sup>5</sup> Das Bauprogramm ist mindestens alle vier Jahre zu überarbeiten. Allfällige Änderungen oder Ergänzungen sind neu zu beschliessen.
 
 [^art_45-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+[^art_45-2]: Fassung gemäss Änderung des Planungs- und Baugesetzes vom 17. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 490). 
 
 #### § 46[^art_46-1] Baubeschluss <a id="art-46"></a>
 
@@ -460,9 +461,9 @@ Erstellung, Hoheit und Eigentum Die Kantonsstrassen werden vom Staat erstellt un
 
 #### § 49[^art_49-1] <a id="art-49"></a>
 
-Kommunaler Erschliessungsrichtplan Der kommunale Erschliessungsrichtplan gemäss § 40 des Planungs- und Baugesetzes enthält die bestehenden und die geplanten Gemeindestrassen.
+Kommunaler Erschliessungsrichtplan Der kommunale Erschliessungsrichtplan gemäss § 10a des Planungs- und Baugesetzes enthält die Gemeindestrassen, die zu ändern oder neu zu erstellen sind.
 
-[^art_49-1]: Fassung gemäss Änderung des Planungs- und Baugesetzes vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201). 
+[^art_49-1]: Fassung gemäss Änderung des Planungs- und Baugesetzes vom 17. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 490). 
 
 #### § 50[^art_50-1] Baubeschluss <a id="art-50"></a>
 
@@ -912,15 +913,16 @@ nanzierung der im Agglomerationsprogramm enthaltenen Gemeindestrassenbauvorhaben
 
 <sup>2</sup> Wo kein solcher Nutzungsplan besteht, haben neue oberirdische Bauten und Anlagen folgende Mindestabstände einzuhalten: a. zu Kantonsstrassen 6 m, b. zu Gemeindestrassen 5 m, c. zu Güterstrassen 4 m, d. zu Privatstrassen 4 m, e. zu Wegen 2 m.
 
-<sup>3</sup> Vorbauten, wie Dachvorsprünge, Treppen, Balkone und andere Anlagen, wie Container- und Veloplätze, dürfen bis maximal 1 m über die Mindestabstände gemäss den Absätzen 1 und 2 hinausragen.
+<sup>3</sup> Vorspringende Gebäudeteile im Sinne von § 112a Absatz 2h des Planungs- und Baugesetzes dürfen bis maximal 1,5 m, andere Anlagen, wie Container- und Veloplätze, bis maximal 1 m über die Mindestabstände gemäss den Absätzen 1 und 2 hinausragen.[^art_84-1]
 
 <sup>4</sup> Bei neuen unterirdischen Bauten und Anlagen beträgt der Mindestabstand zu Strassen 3 m und zu Wegen 2 m, sofern nicht ein Nutzungsplan gemäss Absatz 1 abweichende Abstände festlegt. 32
 
 <sup>5</sup> Die Gemeinden können in einem Reglement die Abstände gemäss Absatz 2 bei Gemeindestrassen auf höchstens 3 m, bei Güterstrassen und Privatstrassen auf höchstens 2 m herabsetzen. Sie können zudem im Reglement die Absätze 3 und 4 durch eine andere Regelung ersetzen und weitere Bestimmungen über die Bewilligung von Bauten und Anlagen zwischen Baulinie und Strassengrenze aufstellen.
 
-<sup>6</sup> Aus Gründen der Verkehrssicherheit oder zum Schutz der Strasse kann im Einzelfall bei Kantonsstrassen die zuständige Dienststelle, bei den übrigen Strassen die Gemeinde grössere Abstände verfügen.[^art_84-1]
+<sup>6</sup> Aus Gründen der Verkehrssicherheit oder zum Schutz der Strasse kann im Einzelfall bei Kantonsstrassen die zuständige Dienststelle, bei den übrigen Strassen die Gemeinde grössere Abstände verfügen.[^art_84-2]
 
-[^art_84-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_84-1]: Fassung gemäss Änderung des Planungs- und Baugesetzes vom 17. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 490). 
+[^art_84-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ### § 85 <a id="art-85"></a>
 
@@ -1006,28 +1008,29 @@ Abstände von Einfriedungen und Mauern Einfriedungen und Mauern haben zur Fahrba
 
 <sup>1</sup> Soweit durch Bauten und Anlagen oder Teile davon Verkehr verursacht oder vermehrt wird, hat der Bauherr bei ihrer Errichtung, Erweiterung oder bei neubauähnlichen Um- 35
 
-bauten in einzelnen Geschossen oder ganzen Gebäuden auf dem Baugrundstück Abstell- und Verkehrsflächen für Fahrzeuge der Bewohner, Beschäftigten, Besucher und Kunden zu erstellen, soweit die örtlichen Verhältnisse es zulassen und die Kosten zumutbar sind. Das gleiche gilt bei Zweckänderungen, die einen vermehrten Bedarf an Abstell- und Verkehrsflächen zur Folge haben. Vorbehalten bleibt § 94.
+bauten auf dem Baugrundstück Abstell- und Verkehrsflächen für Fahrzeuge der Bewohner, Beschäftigten, Besucher und Kunden zu erstellen, soweit die örtlichen Verhältnisse es zulassen und die Kosten zumutbar sind. Das gleiche gilt bei Zweckänderungen, die einen vermehrten Bedarf an Abstell- und Verkehrsflächen zur Folge haben. Vorbehalten bleibt § 94.[^art_93-1]
 
 <sup>2</sup> Bei Abstellflächen für mehr als 40 Fahrzeuge ist pro 40 Abstellplätze mindestens ein Abstellplatz für Behinderte in der Nähe der Baute zu reservieren und zu kennzeichnen. Erfordert es die Nutzungsart, namentlich bei Bauten mit Publikumsverkehr, können Abstellplätze für Behinderte auch bei kleineren Abstellflächen verlangt werden.
 
 <sup>3</sup> Für Zweiradfahrzeuge sind an geeigneter Stelle Abstellflächen bereitzustellen. Sie sind zu überdachen und ebenerdig anzulegen, soweit die örtlichen Verhältnisse es zulassen und die Kosten zumutbar sind.
 
-<sup>4</sup> Das Ausmass der erforderlichen Abstell- und Verkehrsflächen wird aufgrund der Gemeindevorschriften in der Baubewilligung festgesetzt. Darin kann vorgeschrieben werden, dass die Abstellplätze für bestimmte Benützer (Bewohner, Beschäftigte, Besucher und Kunden usw.) zu reservieren sind.[^art_93-1]
+<sup>4</sup> Das Ausmass der erforderlichen Abstell- und Verkehrsflächen wird aufgrund der Gemeindevorschriften in der Baubewilligung festgesetzt. Darin kann vorgeschrieben werden, dass die Abstellplätze für bestimmte Benützer (Bewohner, Beschäftigte, Besucher und Kunden usw.) zu reservieren sind.[^art_93-2]
 
 <sup>5</sup> Bei grösseren Überbauungen und bei Bauten mit grossem Verkehrsaufkommen kann vorgeschrieben werden, dass die Abstellflächen zu einem wesentlichen Teil in unterirdischen Sammelgaragen anzulegen sind, soweit es die örtlichen Verhältnisse erlauben.
 
 <sup>6</sup> Kann der Bauherr die erforderlichen Abstellflächen nicht auf dem Baugrundstück erstellen, darf er sie auf einem in angemessener Entfernung liegenden Grundstück bereitstellen, gegebenenfalls in einer Gemeinschaftsanlage. In diesem Fall hat er sich darüber auszuweisen, dass zugunsten des pflichtigen Grundstücks ein grundbuchlich sichergestelltes Recht zur dauernden und unbeschränkten Benützung der Abstellflächen besteht.
 
-<sup>7</sup> Bestehende Abstell- und Verkehrsflächen sind ihrer Zweckbestimmung zu erhalten, soweit und solange dafür ein Bedürfnis besteht. Die Beseitigung oder Zweckänderung bedarf der Bewilligung der Gemeinde.[^art_93-2]
+<sup>7</sup> Bestehende Abstell- und Verkehrsflächen sind ihrer Zweckbestimmung zu erhalten, soweit und solange dafür ein Bedürfnis besteht. Die Beseitigung oder Zweckänderung bedarf der Bewilligung der Gemeinde.[^art_93-3]
 
-[^art_93-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_93-1]: Fassung gemäss Änderung des Planungs- und Baugesetzes vom 17. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 490). 
 [^art_93-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+[^art_93-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 ### § 94 <a id="art-94"></a>
 
-Verbot der Erstellung von Abstellflächen Die Gemeinde kann aufgrund der Gemeindevorschriften in der Baubewilligung das Ausmass der Abstell- und Verkehrsflächen herabsetzen, sie auf mehrere Grundstücke aufteilen oder deren Erstellung ganz untersagen, wenn[^art_94-1] a. verkehrstechnische, feuerpolizeiliche, wohnhygienische oder andere raumplanerische Gesichtspunkte, insbesondere der Schutz der Wohnumgebung und des Ortsbilds, des Umwelt-, Natur- und Landschaftsschutzes, dies erfordern, oder b. bereits eine genügende Erschliessung durch den öffentlichen Verkehr besteht, oder 36
+Verbot der Erstellung von Abstellflächen Die Gemeinde kann aufgrund der Gemeindevorschriften in der Baubewilligung das Ausmass der Abstell- und Verkehrsflächen herabsetzen, sie auf mehrere Grundstücke aufteilen oder deren Erstellung ganz untersagen, wenn[^art_94-1] a. verkehrstechnische, feuerpolizeiliche, wohnhygienische oder andere raumplanerische Gesichtspunkte, insbesondere der Schutz der Wohnumgebung und des Ortsbilds, des Umwelt-, Natur- und Landschaftsschutzes, dies erfordern, oder 36
 
-c. die Leistungsfähigkeit des angrenzenden Strassennetzes es erfordert, oder d. für das Ortsbild wichtige Grün- und Freiflächen zweckentfremdet würden.
+b. bereits eine genügende Erschliessung durch den öffentlichen Verkehr besteht, oder c. die Leistungsfähigkeit des angrenzenden Strassennetzes es erfordert, oder d. für das Ortsbild wichtige Grün- und Freiflächen zweckentfremdet würden.
 
 [^art_94-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
@@ -1056,11 +1059,9 @@ c. die Leistungsfähigkeit des angrenzenden Strassennetzes es erfordert, oder d.
 
 ### § 97 Beiträge an die Kosten öffentlicher Abstellflächen <a id="art-97"></a>
 
-<sup>1</sup> Erfährt ein Grundstück durch die Erstellung oder den Ausbau einer öffentlichen Abstellfläche einen Sondervorteil, kann dessen Eigentümer von der Strassenverwaltungsbehörde zur Leistung eines Beitrags an die Kosten verpflichtet werden.
+<sup>1</sup> Erfährt ein Grundstück durch die Erstellung oder den Ausbau einer öffentlichen Abstellfläche einen Sondervorteil, kann dessen Eigentümer von der Strassenverwaltungsbehörde zur Leistung eines Beitrags an die Kosten verpflichtet werden. 37
 
-<sup>2</sup> Die Gesamtbelastung der beitragspflichtigen Grundstücke darf 50 Prozent der Kosten der Abstell- und Verkehrsflächen nicht übersteigen. Die Belastung der einzelnen 37
-
-Grundstücke ist entsprechend ihrem Bedarf nach Abstellflächen und unter Berücksichtigung der Aufwendungen des Grundeigentümers für Abstellflächen festzulegen.
+<sup>2</sup> Die Gesamtbelastung der beitragspflichtigen Grundstücke darf 50 Prozent der Kosten der Abstell- und Verkehrsflächen nicht übersteigen. Die Belastung der einzelnen Grundstücke ist entsprechend ihrem Bedarf nach Abstellflächen und unter Berücksichtigung der Aufwendungen des Grundeigentümers für Abstellflächen festzulegen.
 
 ## IX. Rechtsschutz
 
@@ -1076,7 +1077,9 @@ Grundstücke ist entsprechend ihrem Bedarf nach Abstellflächen und unter Berüc
 
 ### § 99[^art_99-1] Einsprache- und Beschwerdebefugnis <a id="art-99"></a>
 
-<sup>1</sup> Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt: a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben, b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört, c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen, d. andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes sowie des Verkehrs, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder Verkehrsfragen im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder des Verkehrs berührt werden, e. die Beratungsstelle für behindertengerechtes Bauen im Rahmen der §§ 37 und 93 Absatz 2, f. andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt. 38
+<sup>1</sup> Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt: a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben, b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört, c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen, d. andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes sowie des Verkehrs, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder Verkehrsfragen im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes oder des Verkehrs berührt werden, e. die Beratungsstelle für behindertengerechtes Bauen im Rahmen der §§ 37 und 93 Absatz 2, 38
+
+f. andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
 
 <sup>2</sup> Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben, a. wer sich am Einspracheverfahren als Partei beteiligt hat oder b. wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen Interessen betroffen ist.
 
@@ -1102,13 +1105,11 @@ Grundstücke ist entsprechend ihrem Bedarf nach Abstellflächen und unter Berüc
 
 <sup>1</sup> Wer einer gestützt auf dieses Gesetz erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
 
-<sup>2</sup> Die Strassenverwaltungsbehörde hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustands zu sorgen.
+<sup>2</sup> Die Strassenverwaltungsbehörde hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustands zu sorgen. 39
 
 ### § 102 <a id="art-102"></a>
 
-Bestehende Bauten, Anlagen und Pflanzen Müssen bei Inkrafttreten dieses Gesetzes aufgrund der neuen Vorschriften bestehende Bauten, Anlagen oder Pflanzen geändert oder entfernt werden, trägt der Strasseneigen- 39
-
-tümer die Kosten. Standen die Bauten, Anlagen und Pflanzen schon im Widerspruch zum früheren Recht, hat deren Eigentümer die Kosten zu übernehmen.
+Bestehende Bauten, Anlagen und Pflanzen Müssen bei Inkrafttreten dieses Gesetzes aufgrund der neuen Vorschriften bestehende Bauten, Anlagen oder Pflanzen geändert oder entfernt werden, trägt der Strasseneigentümer die Kosten. Standen die Bauten, Anlagen und Pflanzen schon im Widerspruch zum früheren Recht, hat deren Eigentümer die Kosten zu übernehmen.
 
 ### § 103 Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen <a id="art-103"></a>
 
@@ -1129,11 +1130,11 @@ Gesetzliche Grundpfandrechte Ein den übrigen Pfandbelastungen im Rang vorgehend
 
 <sup>1</sup> Der Regierungsrat legt auf den Zeitpunkt des Inkrafttretens dieses Gesetzes in einem Plan provisorisch die Kantonsstrassen fest.
 
-<sup>2</sup> Er unterbreitet dem Kantonsrat innerhalb eines Jahres seit Inkrafttreten dieses Gesetzes den Entwurf der Einreihung zum Entscheid.
+<sup>2</sup> Er unterbreitet dem Kantonsrat innerhalb eines Jahres seit Inkrafttreten dieses Gesetzes den Entwurf der Einreihung zum Entscheid. 40
 
 ### § 106 Gemeindestrassen <a id="art-106"></a>
 
-<sup>1</sup> Bis zur Einreihung gelten diejenigen öffentlichen Strassen als Gemeindestrassen, die nicht gemäss den §§ 105 und 107 Kantons- oder Güterstrassen sind. 40
+<sup>1</sup> Bis zur Einreihung gelten diejenigen öffentlichen Strassen als Gemeindestrassen, die nicht gemäss den §§ 105 und 107 Kantons- oder Güterstrassen sind.
 
 <sup>2</sup> Die Gemeinden erstellen das Strassenverzeichnis gemäss § 15 innerhalb von zwei Jahren seit Inkrafttreten dieses Gesetzes.[^art_106-1]
 
@@ -1161,15 +1162,13 @@ b. Enteignungsgesetz vom 29. Juni 1970[^art_108-2]:
 
 § 88 Absatz 2a
 
-- a. die §§ 13, 14 und 62 bis 76 des Strassengesetzes, ausgenommen die §§ 66 Absatz 3 und 71 Absatz 3,
+- a. die §§ 13, 14 und 62 bis 76 des Strassengesetzes, ausgenommen die §§ 66 Absatz 3 und 71 Absatz 3, 41
 
 c. Planungs- und Baugesetz (PBG) vom 7. März 1989[^art_108-3]:
 
 § 171
 
-- a. die für die Erschliessung erforderlichen Anlagen für den Verkehr (genügende verkehrsgerechte Zu- und Wegfahrten mit hinreichendem Stauraum, eine den §§ 93 und 94 des Strassengesetzes entsprechende Anzahl Abstellflächen für Fahrzeuge) sowie für die Wasser- und Energieversorgung und die Abwasser- 41
-
-und Abfallbeseitigung entweder bereits vorhanden sind oder gleichzeitig mit dem Einkaufszentrum nach den Weisungen der zuständigen Behörden erstellt werden,
+- a. die für die Erschliessung erforderlichen Anlagen für den Verkehr (genügende verkehrsgerechte Zu- und Wegfahrten mit hinreichendem Stauraum, eine den §§ 93 und 94 des Strassengesetzes entsprechende Anzahl Abstellflächen für Fahrzeuge) sowie für die Wasser- und Energieversorgung und die Abwasser- und Abfallbeseitigung entweder bereits vorhanden sind oder gleichzeitig mit dem Einkaufszentrum nach den Weisungen der zuständigen Behörden erstellt werden,
 
 d. Weggesetz vom 23. Oktober 1990[^art_108-4]:
 
@@ -1195,11 +1194,11 @@ Aufhebung von Erlassen Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben: 
 
 ### § 111 <a id="art-111"></a>
 
-Hängige Verfahren Die bei Inkrafttreten dieses Gesetzes beim Gemeinderat, einem Departement oder dem Regierungsrat hängigen Verfahren sind nach dem neuen Recht zu entscheiden. Hängige Verwaltungsgerichtsbeschwerden sind nach altem Recht zu beurteilen, ausgenommen in den Fällen, in denen dem Kantonsgericht die unbeschränkte Überprüfungsbefugnis zusteht.
+Hängige Verfahren Die bei Inkrafttreten dieses Gesetzes beim Gemeinderat, einem Departement oder dem Regierungsrat hängigen Verfahren sind nach dem neuen Recht zu entscheiden. Hängige Verwaltungsgerichtsbeschwerden sind nach altem Recht zu beurteilen, ausgenommen in den Fällen, in denen dem Kantonsgericht die unbeschränkte Überprüfungsbefugnis zusteht. 42
 
 ### § 112 <a id="art-112"></a>
 
-Beiträge Unter dem alten Recht von der zuständigen Behörde festgesetzte und zugesicherte Beiträge (§§ 34, 39–42, 46, 50, 54–56 des Strassengesetzes vom 15. September 1964) sind auch nach Inkrafttreten dieses Gesetzes auszurichten, sofern innert vier Jahren seit Rechtskraft des Beitragsentscheids mit dem Bau der Strasse begonnen wird. Der Regierungsrat kann diese Frist in begründeten Fällen erstrecken. 42
+Beiträge Unter dem alten Recht von der zuständigen Behörde festgesetzte und zugesicherte Beiträge (§§ 34, 39–42, 46, 50, 54–56 des Strassengesetzes vom 15. September 1964) sind auch nach Inkrafttreten dieses Gesetzes auszurichten, sofern innert vier Jahren seit Rechtskraft des Beitragsentscheids mit dem Bau der Strasse begonnen wird. Der Regierungsrat kann diese Frist in begründeten Fällen erstrecken.
 
 ### § 113 <a id="art-113"></a>
 
