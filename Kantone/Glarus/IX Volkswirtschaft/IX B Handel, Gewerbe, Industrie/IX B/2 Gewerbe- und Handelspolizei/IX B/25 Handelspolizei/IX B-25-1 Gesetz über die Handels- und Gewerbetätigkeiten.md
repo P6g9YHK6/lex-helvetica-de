@@ -3,289 +3,202 @@ canton: "GL"
 nr: "IX B/25/1"
 title: "Gesetz über die Handels- und Gewerbetätigkeiten"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.25.1"
-version_date: "2008-01-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "2013-05-05"
 in_force_since: "1987-10-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Gesetz über die Handels- und Gewerbetätigkeiten
 
-# IX B/25/1
+Vom 05.05.2013 (Stand 01.01.2014)
 
-1995
+(Erlassen von der Landsgemeinde am 5. Mai 2013)
 
-## Gesetz über die Handelspolizei
+## 1. Allgemeines
 
-(Erlassen von der Landsgemeinde am 7. Mai 1922)
+### Art. 1 Geltungsbereich <a id="art-1"></a>
 
-## A. Markt- und Hausierverkehr
+<sup>1</sup> Dieses Gesetz regelt Aufgaben und Befugnisse des Kantons und der Gemeinden im Zusammenhang mit der Ausübung von Handels- und Gewerbetätigkeiten.
 
-### Art. 1* 1 Jedermann ist befugt, an Märkten auf bestimmten Plätzen Waren jeder Art, soweit deren Verkauf nicht mit gesetzlichen Vorschriften in Widerspruch steht, gegen Lösung eines Patentes feilzubieten. Angehörigen fremder Staaten, welche kein Gegenrecht gewähren, wird kein Patent verabfolgt. 2 Ortsansässige Personen und Firmen haben kein Patent zu lösen. Alle andern Personen und Firmen bedürfen eines vom Departement für Sicherheit und Justiz (Departement) ausgestellten Marktpatentes, für welches folgende Tages-Taxen zu bezahlen sind: – die Grundtaxe von 5 Franken; – die Zusatztaxe von je 1–4 Franken pro Laufmeter, Platz oder Standlänge innert der bezeichneten Grenzen. 3 Die Höhe der Zusatztaxe richtet sich je nach Anlass, Platz- und Witterungsverhältnissen. 4 Kantonseinwohner haben die Hälfte der Taxen zu entrichten. 5 Der Marktverkehr ist der Aufsicht der Ortspolizei unterstellt. Die Warenverkäufer haben sich den Anordnungen der Ortspolizei zu unterziehen und die von den Ortsbehörden festgesetzten Stand- oder Platzgelder zu bezahlen. 6 Ausser den von der Landsgemeinde festgesetzten Markttagen gelten als Markttage der Kirchweihsonntag und -montag, ferner für Glarus der Landsgemeindetag und für Näfels der Fahrtstag und der Nachfahrtstag. <a id="art-1"></a>
+<sup>2</sup> Das Bundesrecht und besondere kantonale Erlasse über einzelne Gewerbe und Berufe, wie das Gastgewerbegesetz, das Ruhetagsgesetz und die Vollzugsverordnung zum Konsumkreditgesetz bleiben vorbehalten.
 
-### Art. 2 Unter den Begriff des Hausierverkehrs fallen: a. das Feilbieten von Waren durch Umherführen und Umhertragen in den Strassen und auf öffentlichen Plätzen oder von Haus zu Haus sowie das Kolportieren von Büchern, Zeitschriften und Bildern; b. der gewerbsmässige Kauf, Verkauf und Tausch im Umherziehen, von Knochen, Lumpen, Fellen, Bürsten, Haaren, altem Eisen und andern Metallen, alten Kleidern, Glas, Besen (letztere mit Vorbehalt der Bestimmungen von Art. 4 Bst. b) und dergleichen sowie das gewerbsmässige Einsammeln von Kleidern und Effekten zum Färben und Reinigen; c. der Betrieb eines Handwerkes im Umherziehen, wie Kessel- und Schirmflicken, Scherenschleifen, Sägenfeilen, Sieb- und Korbmachen, Glasen, Uhrmachen, Gravieren; d. die Ausübung künstlerischer Hausiergewerbe, wie Schauspieler, Sänger, Musikanten, Kunstreiter, Seiltänzer, Taschenspieler, Karussellhalter usw., und die gewerbsmässige Schaustellung von Naturgegenständen und <a id="art-2"></a>
+<sup>3</sup> Bewilligungen nach diesem Gesetz befreien nicht vom Einholen einer Bewilligung zur Benützung des privaten oder öffentlichen Grundes über den einfachen Gemeingebrauch hinaus.
 
-## IX B/25/1
+### Art. 2 Recht auf Zutritt und Auskunft <a id="art-2"></a>
 
-## Kunstwerken in Panoramen, Menagerien und dergleichen, sofern diese Ausübung und Schaustellung im Umherziehen ausserhalb der Wohngemeinde stattfindet und dabei kein höheres wissenschaftliches oder Kunstinteresse obwaltet.
+<sup>1</sup> Die zuständigen Behörden sind berechtigt, Handels- und Gewerbebetriebe nach diesem Gesetz zu betreten und Kontrollen bezüglich des Vorliegens der rechtlichen Voraussetzungen für die Ausübung der Tätigkeit durchzuführen.
 
-### Art. 3* 1 Dem Hausierverkehr wird gleichgestellt: a. der freiwillige Ausverkauf mit Inbegriff der Reklameverkäufe (Art. 17); b. die aussergerichtlichen Versteigerungen von Handelswaren aller Art. c. Wer Waren auf dem Kanton gehörenden öffentlichen Strassen und Plätzen in bedeutender Menge auf Fahrzeugen, insbesondere Motorfahrzeugen, herumführt und sie den Konsumenten anbietet, ist verplichtet, ein Patent zu lösen. Die Patenttaxe wird durch den Kanton erhoben; sie beträgt für jedes Fahrzeug für je einen Monat und Gemeinde nach Warenwert 5–100 Franken. Vom Ertrag der Patenttaxen fallen drei Viertel der betreffenden Gemeinde und ein Viertel dem Kanton zu. Bei der Festlegung der Haltestellen sind die betreffenden Gemeinden zur Vernehmlassung einzuladen. Beim Verkauf von Waren ab Motorfahrzeugen oder Fuhrwerken ist auf die Sicherheit des Strassenverkehrs Rücksicht zu nehmen. Insbesondere darf der Verkehr auf den Durchgangsstrassen durch fahrende Verkaufsläden nicht behindert werden. Die Benützung von Wagen oder Wagenzügen mit einem Leergewicht von über 2,5 Tonnen ist verboten. Bei Strassen und Plätzen, welche den Gemeinden gehören, bestimmt der betreffende Gemeinderat, ob und inwieweit dieselben von Inhabern des kantonalen Patentes, im Rahmen der vorstehenden Bestimmungen, benützt werden dürfen. Die Vorschriften der Gesetze über die öffentlichen Ruhetage[^art_3-1] und den <a id="art-3"></a>
+<sup>2</sup> Die Verantwortlichen der betreffenden Handels- und Gewerbetriebe sind verpflichtet, diesen über ihren Betrieb die erforderlichen Auskünfte zu geben und soweit sachlich begründet Einsicht in ihre Geschäftsbücher zu gewähren.
 
-[^art_3-1]: GS IX B/21/1
+### Art. 3 Gebühren <a id="art-3"></a>
 
-## Ladenschluss[^ladenschluss2_finden_anwendung-1] finden Anwendung.
+<sup>1</sup> Für die Erteilung, die Verweigerung oder den Entzug von Bewilligungen und für andere staatliche Dienstleistungen gemäss diesem Gesetz können die zuständigen Verwaltungsbehörden Gebühren erheben.
 
-[^ladenschluss2_finden_anwendung-1]: GS IX B/21/3; aufgehoben, LG 2000
+## 2. Marktwesen
 
-## d. der Verschleiss von Waren durch Automaten, welche ausserhalb des Geschäftslokales zu Erwerbszwecken aufgestellt werden. 2 Für Aufstellung von automatischen Austeilern von Postwertzeichen, Eisenbahnfahrkarten sowie von Automaten, welche dem Publikum unentgeltlich zur Verfügung gestellt werden, kann die Bezahlung der daherigen Gebühr erlassen werden.
+### Art. 4 Begriff <a id="art-4"></a>
 
-### Art. 4 Ohne kantonales Patent darf hausiert werden: a. mit Lebensmitteln, ausgenommen Südfrüchte, unter Beobachtung der Bestimmungen der eidgenössischen Lebensmittelgesetzgebung. Für Südfrüchte ist ein Patent 2. Klasse zu lösen. <a id="art-4"></a>
+<sup>1</sup> Ein Markt im Sinne dieses Gesetzes ist eine zeitlich und örtlich begrenzte, öffentliche Veranstaltung, an der Waren oder Dienstleistungen ausserhalb ständiger Verkaufsräume angeboten werden.
 
-## IX B/25/1
+<sup>2</sup> Ausstellungen und Messen gelten als Markt. Nicht als solcher gelten der Viehhandel, auf das Landwirtschaftsrecht gestützte viehwirtschaftliche Absatzmassnahmen und Viehschauen.
 
-## Wer mit Lebensmitteln, ausgenommen Fleischwaren, hausieren will, hat jedes Jahr vorher im kantonalen Laboratorium eine Bewilligung einzuholen, die gegen eine Schreibgebühr von 50 Rappen erteilt wird, jedoch nur an Personen, die das 16. Altersjahr erfüllt haben. b. mit Sand, Birkenbesen und Streichhölzern.
+### Art. 5 Zuständigkeit, Aufsicht und Marktreglement <a id="art-5"></a>
 
-### Art. 5 1 Vom Hausier- und Marktverkehr sind ausgeschlossen: a. Juwelen, Gold- und Silberwaren, Uhren und Brillen; b. Arzneistoffe und Gifte; c. gebrannte Wasser; d. Schriften und Bilder unsittlicher Natur; e. Wertpapiere aller Art; f. Waren auf Abschlagszahlung mit Eigentumsvorbehalt; g. Artikel, welche offenbar auf Täuschung des Publikums berechnet sind. 2 Tierführer, Drehorgelbesitzer und Inhaber von Hazardspielen dürfen sich im hiesigen Kanton nicht produzieren. 3 Gegen den Willen der Bewohner darf kein Hausierer ein Haus betreten. 4 An Sonn- und Feiertagen ist das Hausieren verboten. Das Hausieren an den Werktagen ist beschränkt von 07.00 Uhr bis 19.00 Uhr in den Monaten April bis September und von 08.00 Uhr bis 18.00 Uhr in den Monaten Oktober bis März. <a id="art-5"></a>
+<sup>1</sup> Die Gemeinden sind zuständig für das Marktwesen. Sie beaufsichtigen dieses und legen bei der Ansetzung von Märkten insbesondere fest:
 
-### Art. 6 1 Keine Patente werden erteilt: a. an Personen, die das 18. Altersjahr nicht erfüllt haben; b. an Personen mit schlechtem Leumund und an Personen, die wegen Übertretung dieses Gesetzes wiederholt bestraft worden sind; c. an epileptische und mit ekelhaften Krankheiten behaftete Personen; d. an Personen, die erfahrungsgemäss beim Hausieren das Publikum durch Bettel oder Zudringlichkeit belästigen. 2 Angehörigen fremder Staaten darf ein Patent nur verabfolgt werden, sofern und soweit in ihrem Heimatstaate den Schweizerbürgern Gegenrecht gehalten wird und sie im Kanton Glarus seit einem Jahr ununterbrochen niedergelassen sind. 3 Vorbehalten bleiben die Vorschriften von Artikel 1 betreffend den Marktverkehr. <a id="art-6"></a>
+- a. Art, Zeitpunkt, Dauer, Ort und Umfang des Marktes;
+- b. unter Bekanntgabe der Zulassungskriterien den Kreis der Personen, die am Markt anbieten können;
+- c. den Rechtsschutz im Rahmen der Bestimmungen des Verwaltungsrechtspflegegesetzes;
+- d. die Marktaufsichtsgebühren.
 
-### Art. 7 Wer sich um ein Patent bewirbt, hat sich hierfür beim Departement anzumelden und demselben vorzuweisen: a. ein von der Gemeindebehörde des Wohnortes ausgefertigtes Leumundszeugnis, das auch das Geburtsdatum des Bewerbers enthalten muss. <a id="art-7"></a>
+<sup>2</sup> In einem Marktreglement können die Gemeinden weitere Vorschriften erlassen.
 
-## IX B/25/1
+### Art. 6 Marktsperre und Wegweisung <a id="art-6"></a>
 
-## Personen, die unter Vormundschaft stehen, haben auch eine Erklärung der zuständigen Vormundschaftsbehörde vorzuweisen, wonach ihnen die Betreibung des Hausiergewerbes gestattet ist; b. sofern die Patentbewerber nicht im Kanton Glarus wohnen, ausser dem Leumundszeugnis einen Heimatschein, Pass oder andere gleichwertige Ausweisschrift; c. sofern die Patentbewerber unter die Kategorie des Artikels 2 Buchstaben c und d fallen, die Bewilligung des Polizeivorstehers oder dessen Stellvertreters.
+<sup>1</sup> Die Gemeinden sind befugt Anbieter, die den Bestimmungen dieses Gesetzes wiederholt zuwiderhandeln, auf unbestimmte Zeit vom Markt auszuschliessen.
 
-### Art. 8 Das Patent soll enthalten: a. Name, Heimat- und Wohnort; b. für Nichtkantonseinwohner die Fotografie (diese muss im Dopppel eingereicht werden); c. die genaue Bezeichnung der Ware, mit welcher hausiert werden will, eventuell die Bezeichnung des Gewerbes; d. die Dauer der Bewilligung, die bezahlte Patentgebühr und die Kontrollnummer; e. auf der Rückseite die über den Hausierverkehr geltenden Vorschriften. <a id="art-8"></a>
+<sup>2</sup> Wer sich den Anordnungen der zuständigen Verwaltungsbehörden nicht fügt, kann von diesen vom Markt weggewiesen werden.
 
-### Art. 9 Die Dauer der Hausierpatente beträgt drei Monate, sechs Monate oder ein Jahr. Alle Patente laufen mit 31. Dezember eines jeden Jahres ab. <a id="art-9"></a>
+## 3. Reisende, Schausteller, Zirkusbetreiber
 
-### Art. 10 1 Jedes Patent wird nur auf eine einzelne Person ausgestellt. Der Patentinhaber darf seine Berechtigung nur in eigener Person ausüben und kann sie nicht auf eine andere übertragen oder durch Stellvertreter ausüben lassen. Gehilfen jeder Art müssen im Patent aufgetragen sein. Für jeden Gehilfen ist der gewöhnlichen Patenttaxe die Hälfte derselben zuzuschlagen. 2 Von dieser Bestimmung sind jedoch solche Gewerbe ausgenommen, welche nur von mehreren Personen gemeinsam betrieben werden können (Schauspieler, Sänger, Kunstreiter, Seiltänzer usw.). Ein Patent hiefür wird auf den Namen des Gesellschafts- oder Familienvorstandes ausgestellt; doch sind darin auch Zahl und Heimat der Mitglieder vorzumerken. Der Gesellschafts- und Familienvorstand hat für jedes Mitglied genügende Ausweisschriften auf Verlangen vorzulegen und ist für das Verhalten des gesamten Personals verantwortlich. 3 Wenn der Inhaber eines Jahrespatentes im Jahreslaufe stirbt, so ist eine einmalige unentgeltliche Übertragung des betreffenden Patentes auf den Geschäftsnachfolger aus der gleichen Familie gestattet. <a id="art-10"></a>
+### Art. 7 <a id="art-7"></a>
 
-## IX B/25/1
+<sup>1</sup> Die Bewilligungserteilung für Reisende, Schausteller und Zirkusbetreiber gemäss Bundesgesetz über das Gewerbe der Reisenden obliegt der zuständigen kantonalen Behörde.
 
-### Art. 11 <a id="art-11"></a>
+<sup>2</sup> Die Gemeinden überwachen bei Schaustellern und Zirkussen neben der Einhaltung der baupolizeilichen Vorschriften beim Aufstellen der Anlagen insbesondere, ob die Betreiber im Besitze der notwendigen Betriebsbewilligungen sind und nur die von der Betriebsbewilligung erfassten Anlagen eingesetzt werden.
 
-Das Mitführen von Kindern unter 14 Jahren beim Hausieren sowie das Umherziehen von Kindern unter 16 Jahren mit Schaugegenständen ist gänzlich verboten.
+<sup>3</sup> Schausteller und Zirkusbetreiber sind vor der Aufnahme ihrer Tätigkeit bzw. Öffnung für das Publikum gegenüber den Gemeinden meldepflichtig.
 
-### Art. 12* <a id="art-12"></a>
+## 4. Öffentliche Sammlungen
 
-Das Departement kann mittellosen Gesuchstellern die Patenttaxen teilweise oder vollständig erlassen.
+### Art. 8 <a id="art-8"></a>
 
-### Art. 13* <a id="art-13"></a>
+<sup>1</sup> Sammlungen mit gemeinnützigem oder wohltätigem Zweck unterliegen keiner Bewilligungspflicht.
 
-<sup>1</sup> Die für die Patente zu leistenden Taxen sind im Gebührentarif zu diesem Gesetze enthalten.
+<sup>2</sup> Der Regierungsrat kann Sammlungen mit gemeinnützigem oder wohltätigem Zweck zeitlich einschränken.
 
-<sup>2</sup> Patenterwerber, welche nicht im Kanton Glarus wohnen, haben für den Hausierverkehr immer die doppelte Taxe gemäss Gebührentarif zu bezahlen.
+## 5. Preisbekanntgabe
 
-<sup>3</sup> Invaliden Kantonseinwohnern, die sich um ein Hausierpatent bewerben, kann das Departement auf schriftliches Gesuch hin die Patenttaxe teilweise oder ganz erlassen.
+### Art. 9 <a id="art-9"></a>
 
-### Art. 14 <a id="art-14"></a>
+<sup>1</sup> Die zuständige kantonale Behörde vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
 
-Gegenstände oder Gewerbe, die im Gesetz oder Tarif nicht ausdrücklich genannt sind, werden nach Weisung des Departements in die Gebührenklassen des Tarifs eingereiht.
+## 6. Bergführerwesen und gewerbsmässig angebotene Risikoaktivitäten
 
-### Art. 15 <a id="art-15"></a>
+### Art. 10 Zulassung <a id="art-10"></a>
 
-<sup>1</sup> Wer ohne Patent oder mit einem abgelaufenen oder nicht auf seinen Namen lautenden Patent betroffen wird, ist strafbar. Die Busse beträgt die doppelte Summe des Tarifsatzes, in den der fragliche Betrieb einzureihen ist. Der Fehlbare hat den Bussenbetrag der Polizei zu hinterlegen, eventuell soll Konfiskation der Ware erfolgen. In jedem Falle muss sofort Klage beim zuständigen Gericht eingereicht werden.
+<sup>1</sup> Die für die Erteilung von Bewilligungen für Bergführer, Schneesportlehrer, Wanderleiter, Kletterlehrer und Anbieter von Risikoaktivitäten (Canyoning, River-Rafting usw.) zu erfüllenden Voraussetzungen richten sich nach dem Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten (RiskG).
 
-<sup>2</sup> Eltern und andere Personen, die Kinder beim Hausieren mitführen und zum gewerbsmässigen Herumziehen mit Schaugegenständen veranlassen (Art. 11), sind mit Bussen von 5–100 Franken zu bestrafen.
+### Art. 11 Zuständigkeit <a id="art-11"></a>
 
-<sup>3</sup> Ungebührliches Lärmen mit Instrumenten ist verboten. In der Nähe von Krankenanstalten, Asylen und Schulhäusern ist das Ausrufen verboten.
+<sup>1</sup> Der Vollzug der Aufgaben im Bereich des Bergführerwesens und der gewerbsmässig angebotenen Risikoaktivitäten, insbesondere die Bewilligungserteilung obliegt der zuständigen kantonalen Behörde.
 
-<sup>4</sup> Personen, die beim Hausieren das Publikum durch Bettel oder Zudringlichkeit belästigen, kann das Patent entzogen werden.
+<sup>2</sup> Der Regierungsrat kann die Vollzugsaufgaben ganz oder teilweise einer kantonalen Fachkommission, einem Konkordat oder einem anderen Kanton übertragen.
 
-## B. Ausverkäufe
+<sup>3</sup> Die Gesuchstellenden sind selbst verantwortlich für die Beschaffung der Nachweise (Fachausweise, Ausbildungsabschlüsse, Versicherungs-, Weiterbildungs- und Zertifizierungsnachweise usw.) sowie die übrigen erforderlichen Unterlagen.
 
-### Art. 16* <a id="art-16"></a>
+### Art. 12 Meldepflichten <a id="art-12"></a>
 
-<sup>1</sup> Ausverkäufe und ähnliche Veranstaltungen im Sinne dieses Gesetzes sind Veranstaltungen des Detailverkaufs, bei denen dem Käufer durch öffentliche
+<sup>1</sup> Die Kantonspolizei meldet der zuständigen Vollzugsbehörde festgestellte erhebliche Vorfälle, insbesondere Unfälle, sowie andere Verstösse gegen das RiskG, die den Entzug der kantonalen Bewilligung oder andere verwaltungsrechtliche Massnahmen nach sich ziehen können.
 
-## IX B/25/1
+<sup>2</sup> Die Gerichte und die Staats- und Jugendanwaltschaft stellen der zuständigen kantonalen Vollzugsbehörde unaufgefordert die rechtskräftigen strafrechtlichen Urteile und Strafbefehle zu, die den Entzug der kantonalen Bewilligung oder andere verwaltungsrechtliche Massnahmen nach sich ziehen können.
 
-Ankündigung in Aussicht gestellt wird, dass ihm vorübergehend besondere, vom Verkäufer sonst nicht gewährte Vergünstigungen zukommen.
+## 7. Öffentliche Filmvorführungen
 
-<sup>2</sup> Als öffentliche Ankündigung gelten Bekanntmachungen durch die Presse, durch Flugblätter, Zirkulare, Massenbriefe oder -karten, Kundenzeitungen, Kataloge, Prospekte, Plakate, Schaufensterausstellungen und andere zweckdienliche Mittel.
+### Art. 13 Begriff <a id="art-13"></a>
 
-### Art. 17* <a id="art-17"></a>
+<sup>1</sup> Eine Filmvorführung gilt als öffentlich, wenn sie nicht nur einem bestimmten, eng begrenzten Personenkreis zugänglich ist.
 
-<sup>1</sup> Für die Durchführung von Ausverkäufen und ähnlichen Veranstaltungen gelten die Bestimmungen der bundesrätlichen Verordnung über Ausverkäufe und ähnliche Veranstaltungen (Ausverkaufsordnung) vom 16. April 1947.
+<sup>2</sup> Nicht öffentliche Filmvorführungen in Vereinen, Klubs und anderen geschlossenen Gesellschaften kann der Regierungsrat ebenfalls diesem Gesetz unterstellen.
 
-<sup>2</sup> Der Regierungsrat ist befugt, im Rahmen von Artikel 26 der eidgenössischen Verordnung über Ausverkäufe und ähnlichen Veranstaltungen vom 16. April 1947 abweichende Vorschriften aufzustellen.
+### Art. 14 Zuständigkeit und Aufsicht <a id="art-14"></a>
 
-### Art. 18* <a id="art-18"></a>
+<sup>1</sup> Die Aufsicht über die öffentlichen Filmvorführungen liegt beim Kanton. Vorbehalten bleiben die Zuständigkeiten der Gemeinden, insbesondere im Bereich des Baurechts und bei der Benützung des öffentlichen Grundes über den einfachen Gemeingebrauch hinaus.
 
-Die Bewilligung zur Durchführung eines Ausverkaufs oder einer ähnlichen Veranstaltung erfolgt aufgrund eines schriftlichen Gesuches, welches mindestens acht Tage vorher beim Departement einzureichen ist. Das Gesuch muss folgende Angaben enthalten: a. Name oder Firma des Veranstalters; b. Art des Ausverkaufs oder der Veranstaltung; c. Beginn und Dauer des Ausverkaufs oder der Veranstaltung; d. Bezeichnung der Warengattungen, die in den Ausverkauf oder in die Veranstaltung einbezogen werden sollen, und Angabe des Gesamtwertes derselben (Inventarwert); e. Ort der Geschäftsräume, in denen die Veranstaltung durchgeführt wird.
+### Art. 15 Vorführzeiten <a id="art-15"></a>
 
-### Art. 19* <a id="art-19"></a>
+<sup>1</sup> Öffentliche Filmvorführungen dürfen von 8 bis 24 Uhr dauern. Die Gemeinden können die Vorführzeiten befristet oder generell verkürzen beziehungsweise verlängern.
 
-<sup>1</sup> Das Departement hat das Recht, zur Überprüfung der Angaben des Gesuchstellers neutrale Sachverständige beizuziehen und das zum Verkauf kommende Warenlager durch Polizeiorgane kontrollieren zu lassen.
+### Art. 16 Jugendschutz <a id="art-16"></a>
 
-<sup>2</sup> . . . . . .**
+<sup>1</sup> Zu den öffentlichen Filmvorführungen haben grundsätzlich nur Personen Zutritt, die das 16. Altersjahr zurückgelegt haben.
 
-### Art. 20* <a id="art-20"></a>
+<sup>2</sup> Die Veranstalter von öffentlichen Filmvorführungen können das Zutrittsalter herabsetzen, wenn ein Film für Kinder und Jugendliche geeignet ist, wobei sie für ein einheitliches Zutrittsalter im Kanton zu sorgen haben.
 
-Die Ankündigung eines Ausverkaufes oder einer ähnlichen Veranstaltung darf erst erfolgen, wenn der Gesuchsteller im Besitze der Bewilligung ist.
+<sup>3</sup> Der Regierungsrat kann Empfehlungen von anerkannten Fachinstanzen und Selbstregulierungsmassnahmen der Branche betreffend den Jugendschutz bei Filmvorführungen für allgemeinverbindlich erklären und bei Bedarf weitere Einschränkungen vorsehen.
 
-## IX B/25/1
+### Art. 17 Veröffentlichung und Kontrolle des Zutrittsalters <a id="art-17"></a>
 
-### Art. 21* <a id="art-21"></a>
+<sup>1</sup> Der Kinobetreiber ist dafür verantwortlich, dass dem Publikum das Mindestzutrittsalter gut sichtbar bekannt gegeben und bei öffentlichen Ankündigungen genannt wird.
 
-Während der Dauer der Schweizerwoche sind Ausverkäufe und ähnliche Veranstaltungen, mit Ausnahme von Totalausverkäufen infolge Todesfalls oder Aufgabe des Geschäftes, untersagt.
+<sup>2</sup> Er oder ihre damit beauftragten Angestellten kontrollieren in Zweifelsfällen das Alter der Besucher. Können diese ihr Alter nicht nachweisen, sind sie von den Verantwortlichen wegzuweisen.
 
-### Art. 22* <a id="art-22"></a>
+### Art. 18 Meldepflicht <a id="art-18"></a>
 
-<sup>1</sup> Für Ausverkäufe und ähnliche Veranstaltungen werden folgende Gebühren erhoben: a. für Totalausverkäufe gemäss Artikel 2 Buchstabe a der Verordnung 1 Prozent vom Inventarwert des Warenlagers, mindestens aber 20 Franken; b. für Teilausverkäufe im Sinne von Artikel 2 Buchstabe b der Verordnung 1,5 Prozent des Inventarwertes der zu verkaufenden Waren, mindestens aber 25 Franken; c. für Saison- und Inventarausverkäufe gemäss Artikel 2 Buchstabe c der Verordnung 2 Prozent der zu verkaufenden Waren, mindestens aber 50 Franken; d. für Ausnahmeverkäufe gemäss Artikel 2 Absatz 2 der Verordnung 2,5 Prozent vom Inventarwert der zu verkaufenden Waren, mindestens aber 75 Franken.
+<sup>1</sup> Öffentliche Filmvorführungen im Freien unterstehen der Meldepflicht an den Kanton und die betreffende Gemeinde. Diese sorgt dafür, dass die Anwohner frühzeitig über die vorgesehene Durchführung informiert werden.
 
-<sup>2</sup> Die unter den Buchstaben a–d bestimmten Gebühren gelten für je einen Monat oder Bruchteile eines solchen.
+## 8. Handel mit Tabakwaren
 
-<sup>3</sup> Totalausverkäufe bei Aufgabe des Geschäftes infolge Todesfalls sind gebührenfrei. Es muss hierfür beim Departement eine Bewilligung eingeholt werden.
+### Art. 19 <a id="art-19"></a>
 
-### Art. 23* <a id="art-23"></a>
+<sup>1</sup> Der Verkauf von Tabakwaren ist nur an Jugendliche erlaubt, die das 16. Altersjahr zurückgelegt haben.
 
-Ein Geschäftsinhaber, welcher die Bewilligung für einen Totalausverkauf erhalten hat, darf während der Dauer von 1–5 Jahren von der Beendigung des Totalausverkaufs an gerechnet in der Schweiz kein gleichartiges Geschäft mehr eröffnen. Die Sperrfrist wird dem Geschäftsinhaber bei der Erteilung der Bewilligung des Ausverkaufes bekanntgegeben.
+<sup>2</sup> Das Verkaufspersonal überprüft im Zweifelsfall das Alter der Kundschaft.
 
-## C. Unlauterer Wettbewerb
+## 9. Eichwesen
 
-### Art. 24* <a id="art-24"></a>
+### Art. 20 Zuständigkeit und Aufsicht <a id="art-20"></a>
 
-<sup>1</sup> Es ist bei der Ausübung des Handels verboten, in der Anpreisung des eigenen Geschäftes oder in der Äusserung über Konkurrenten Mittel anzuwenden, die Treu und Glauben im Verkehr widersprechen oder einen schwindelhaften Charakter tragen. Insbesondere ist verboten, in öffent - lichen Bekanntmachungen über geschäftliche Verhältnisse unrichtige Angaben zu machen, die den Anschein eines besonders günstigen Angebotes hervorrufen, oder besondere Vorteile (Prämien, freie Fahrt, ausser gewöhn - liche Rabatte und dgl.) zuzusichern.
+<sup>1</sup> Der Regierungsrat bestimmt die Aufsichtsbehörde sowie die Zahl der Eichkreise und organisiert den weiteren Vollzug der Aufgaben im Messwesen gemäss Bundesrecht.
 
-## IX B/25/1
+<sup>2</sup> Er kann in Form von Verwaltungsvereinbarungen mit umliegenden Kantonen die Zusammenarbeit und die gegenseitige Stellvertretung im Messwesen regeln.
 
-<sup>2</sup> Übertretungen dieses Verbots werden mit einer Geldbusse von 100–500 Franken bestraft.[^ix_b_25_1-1]
+### Art. 21 Mandatierung <a id="art-21"></a>
 
-[^ix_b_25_1-1]: Vgl. dazu die Strafbestimmungen des Bundesrechtes über den unlauteren Wett - bewerb.
+<sup>1</sup> Das zuständige Departement kann eine natürliche Person ausserhalb der Verwaltung als Eichmeister mandatieren, sofern bei ihr die Voraussetzungen für die Ausübung der Tätigkeit gemäss Bundesgesetz vorhanden sind.
 
-## D. Versteigerungen, Wanderlager, Automaten[^d_versteigerungen_wanderlager_automaten2-1]
+<sup>2</sup> Statt eines festen Honorars kann die Einbehaltung des Ertrags der für die Eich- und Kontrolltätigkeit zu erhebenden Gebühren und Spesen vereinbart werden.
 
-[^d_versteigerungen_wanderlager_automaten2-1]: Der ganze Abschnitt D wurde neu eingefügt.
+<sup>3</sup> Die mandatierten Personen sind verpflichtet, der Aufsichtsbehörde jährlich Rechenschaft über ihre Tätigkeit abzulegen.
 
-### Art. 25* <a id="art-25"></a>
+### Art. 22 Mess- und Eichmittel <a id="art-22"></a>
 
-<sup>1</sup> Die Versteigerung von Handelswaren aller Art und das vorübergehende Feilbieten eines Warenlagers sind bewilligungspflichtig.
+<sup>1</sup> Das zuständige Departement sorgt dafür, dass den Eichmeistern die für die Erfüllung der gesetzlichen Aufgaben nötigen Mess- und Eichmittel sowie die Infrastruktur und Ausrüstung zur Verfügung stehen.
 
-<sup>2</sup> Gesuche um Durchführung einer solchen Veranstaltung sind unter Angabe des Veranstalters, des Zeitpunktes, der Dauer und des Ortes der Veranstaltung sowie des Wertes der zu versteigernden oder zu verkaufenden Waren mindestens eine Woche zum Voraus beim Departement einzureichen.
+### Art. 23 Massnahmen zur Wiederherstellung des rechtmässigen Zustandes <a id="art-23"></a>
 
-<sup>3</sup> Die Taxe beträgt 5 Prozent des Inventarwertes, mindestens aber 50 Franken je Tag und Ort.
+<sup>1</sup> Ist die unverzügliche Wiederherstellung des rechtmässigen Zustandes nicht möglich, kann vom Eichmeister durch Einzug, Plombierung oder eine andere verhältnismässige Massnahme die weitere Verwendung des Messmittels unterbunden werden.
 
-### Art. 25<sup>a</sup>* <a id="art-25a"></a>
+<sup>2</sup> Strafbare Handlungen sind der Aufsichtsbehörde zu melden, die über das Einreichen einer Strafanzeige entscheidet.
 
-<sup>1</sup> Veranstaltungen von Waren- und Modellausstellungen, Vorführungen, Modeschauen, die ausserhalb der gewohnten Geschäftslokale erfolgen, sind bewilligungspflichtig. Die Taxe beträgt 10–60 Franken pro Tag und pro Ausstellungslokal. Diese Veranstaltungen unterstehen den Bestimmungen des Gesetzes über die Sonntagsruhe und den Ladenschluss.
+### Art. 24 Gebühren und Auslagen <a id="art-24"></a>
 
-<sup>2</sup> Diesem Gesetz sind jedoch nicht unterstellt gemeinsame Ausstellungen mehrerer einheimischer Firmen und Gewerbetreibender, wie z.B. Weihnachts- und Gewerbeausstellungen, ebenso Warenverkäufe gemeinnütziger und kultureller Institutionen, ebenso Verkauf von Handarbeiten Kranker oder Invalider.
+<sup>1</sup> Die Erhebung von Gebühren und der Auslagenersatz richten sich nach der Eichgebührenverordnung des Bundes. Der Regierungsrat erlässt eine ergänzende Tarifordnung.
 
-### Art. 26* <a id="art-26"></a>
+## 10. Rechtsschutz
 
-<sup>1</sup> Patentfrei sind: a. die betreibungs- und konkursrechtlichen Versteigerungen; b. die öffentliche Versteigerung von Hausrätlichkeiten, Feldgerätschaften und Werkzeug aus dem Nachlass von Verstorbenen, bei Aufhebung eines Haushaltes sowie in Fällen des Wegzuges von Kantonseinwohnern; c. die öffentliche Versteigerung von Handelswaren aus dem Nachlass von Verstorbenen, sofern das betreffende Geschäft nicht weitergeführt wird.
+### Art. 25 <a id="art-25"></a>
 
-<sup>2</sup> In allen diesen Fällen muss auch keine Bewilligung eingeholt werden.
+<sup>1</sup> Der Rechtsschutz richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
 
-## IX B/25/1
+## 11. Strafbestimmungen
 
-### Art. 27* <a id="art-27"></a>
+### Art. 26 <a id="art-26"></a>
 
-Der Warenvertrieb durch Automaten ausserhalb des Geschäftslokales ist patentpflichtig. Es werden hierfür lediglich Jahrespatente zu einer Gebühr von 30–500 Franken je Automat erteilt.
+<sup>1</sup> Mit Busse wird bestraft, wer
 
-## E. Allgemeine Bestimmungen
+- a. die vorgeschriebene Schliessungszeit bei öffentlichen Filmvorführungen missachtet;
+- b. Jugendliche zu öffentlichen Filmvorführungen zulässt, obwohl sie das erforderliche Zutrittsalter noch nicht erreicht haben;
+- c. öffentliche Filmvorführungen im Freien ohne vorgängige Meldung an den Kanton und die Gemeinde durchführt;
+- d. befugten staatlichen Organen den freien Zutritt zur Kontrolle gewerblicher Tätigkeit verwehrt;
+- e. Tabakwaren an unter 16-Jährige verkauft.
 
-### Art. 28* <a id="art-28"></a>
+<sup>2</sup> Bei erstmaligen leichten Fällen kann anstelle einer Busse eine schriftliche Verwarnung ausgesprochen werden.
 
-Handwerker, die ihren Beruf oder ihr Gewerbe im Umherziehen im Sinne von Artikel 2 Buchstabe c dieses Gesetzes ausüben, haben folgende Patenttaxen zu entrichten: a. Kantonseinwohner die Hausierpatenttaxe III. Klasse; b. Nichtkantonseinwohner die 1<sup>1</sup>/<sup>2</sup>fache Hausierpatenttaxe III. Klasse.
+Datum des Inkrafttretens: 1. Januar 2014[^footer-1]
 
-### Art. 29* <a id="art-29"></a>
+SBE 2014 06
 
-<sup>1</sup> Herumziehende Besitzer von Kunstwerken sowie Musikanten, Artisten, Suggesteure, Vortragende usw., welche öffentlich auftreten und ein Eintrittsgeld verlangen, erhalten Tagespatente, die 4–10 Franken kosten; Nichtkantonseinwohner bezahlen die doppelte Taxe.
-
-<sup>2</sup> Vorträge, welche von Vereinen des Kantons veranstaltet werden, sind nicht patentpflichtig.
-
-<sup>3</sup> Die Besitzer von Wandermenagerien haben sich darüber auszuweisen, dass ihre Tiere und deren Käfige sich in gutem Zustande befinden.
-
-<sup>4</sup> Für jeden Tag, an dem eine Menagerie für das Publikum geöffnet ist, bezahlt der Besitzer oder Leiter eine Patenttaxe von 5–20 Franken.
-
-### Nicht- Kantons- Einwohner
-
-### Fr.
-
-#### Art. 30* <a id="art-30"></a>
-
-<sup>1</sup> Der Regierungsrat ist mit dem Vollzug des Gesetzes beauftragt.
-
-<sup>2</sup> Die vorher für längere Zeitdauer gelösten Patente gelten noch bis zum Ablauf derselben.
-
-<sup>3</sup> Mit Annahme dieses Gesetzes tritt das Gesetz vom 12. Mai 1912 betreffend Handelspolizei des Kantons Glarus[^art_30-1] ausser Kraft.
-
-<sup>4</sup> Für Vorstellungen von Wander-Lichtspielunternehmungen ist die Genehmigung der Ortspolizeibehörde (Gemeinderat) erforderlich; die Lichtspielvorführungen unterliegen der Aufsicht der Ortspolizei; es gelten hierfür die Bestimmungen der Verordnung über Einrichtung und Betrieb von Lichtspieltheatern.
-
-<sup>5</sup> Die Patenttaxe für Wander-Lichtspielvorführungen beträgt 5–20 Franken im Tag.
-
-[^art_30-1]: LB 2 33 7.5.2006–30/31
-
-## IX B/25/1
-
-## Tarif der Patentgebühren
-
-(Erlassen von der Lands-
-
-## Gegenstände
-
-1\. Klasse
-
-Seiden- und Bandwaren, Wolltuch und Kleider, fertige Hemden aller Art, Blusen, Arbeiterhosen, Hosenträger, Portemonnaies, Leinen-, ordinäre Woll- und Baumwollwaren, Bettdecken, Bettfedern, Barchent, Teppiche, Wachstuch, Fensterrouleaux, Broderien, Spitzen und Spitzeneinsätze, feine Fransen, Floretseide, Hanf, Flachs, Porzellan- und Kristallwaren, Glas, Fayence, Messer, Christofle- und Quincailleriewaren, Spielwaren, optische Instrumente, Schreinerarbeiten: Tische, Stühle und andere Möbelwaren, roh, furniert und poliert; ferner Schuhwaren aller Art, Pantoffeln mit Ledersohle, mit Stramin und andern farbigen Garnen brodiert oder mit Plüsch überzogen und garniert, Handschuhe, Pelz- und Kürschnerwaren, seidene Regen- und Sonnenschirme, Gewürz- und Spezereiwaren, Parfümerie, Toilettenseife, Hüte, Bein- und Holzschnitzwaren, Guttaperchawaren, Gipsfiguren, Muschelwaren
-
-2\. Klasse
-
-Glocken, Sensen, ordinäre gestrickte Woll- und Baumwollwaren, Kappen, Tabak und Zigarren, Bücher und Kupferstiche, Bilder, Photographien, Stahlfedern, Bleistifte, Siegellack, Couverts, Papier, Tinte, Stöcke, nichtseidene Regenschirme, Schwämme und Waschleder, Bürstenwaren, Ansichtskarten
-
-3\. Klasse
-
-Eisen- und Drahtstiften, Blechwaren, Sämereien, Geisselstöcke, Hahnen, Steingut- und gewöhnliche Töpferwaren, Nadeln, Wetzsteine, ordinäre Stroh-, Korb- und Holzwaren, Putzpulver, Fleckenseife, Gartenmöbel, Woll- und Baumwollgarne, Baumwollstoffresten, nicht mehr als 3 m messsend, Endenschuhe, Öl, gewöhnliche Seife, Kerzen, Amlung, Wagenschmiere und Pech, Pantoffeln mit Tuch- oder Ledersohle aus gewöhnlichen Tuchstoffen oder Tuchabfällen, frei von jeder Broderie
-
-## IX B/25/1
-
-## zum Gesetz betreffend die Handelspolizei
-
-gemeinde am 7. Mai 1922)
-
-## Taxen
-
-| per 1⁄4Jahr | per1⁄2Jahr | per Jahr |
-|---|---|---|
-| Nicht- | Nicht- |
-| Kantons- | Kantons- | Kantons- | Kantons- | Kantons- |
-| Einwohner | Einwohner | Einwohner | Einwohner | Einwohner |
-| Fr. | Fr. | Fr. | Fr. | Fr. |
-| 30.– | 60.– | 50.– | 100.– | 60.– | 120.– |
-| 15.– | 30.– | 25.– | 50.– | 30.– | 60.– |
-| 10.– | 20.– | 15.– | 30.– | 20.– | 40.– |
-
-## IX B/25/1
-
-### Art. 30<sup>a</sup> <a id="art-30a"></a>
-
-<sup>1</sup> Gegen Verfügungen von Gemeindebehörden kann binnen 30 Tagen beim Departement Beschwerde erhoben werden.
-
-<sup>2</sup> Gegen Verfügungen des Departements kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
-
-<sup>3</sup> Beschwerdeentscheide des Departements sowie des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^art_30-2] der Beschwerde an das Verwaltungsgericht.
-
-[^art_30-2]: GS III G/1
-
-### Art. 31* <a id="art-31"></a>
-
-Übertretungen dieses Gesetzes werden vom zuständigen Richter mit Geldbussen von 20–200 Franken bestraft, sofern für die Übertretungen einzelner Bestimmungen nicht besondere Bussenandrohungen bestehen[^art_31-1].
-
-[^art_31-1]: Vgl. dazu die Strafbestimmungen des Bundesrechtes über den unlauteren Wett - bewerb.
-
-### Art. 32[^art_32-1] <a id="art-32"></a>
-
-. . . . . .
-
-[^art_32-1]: Text wurde weggelassen wegen Ungenauigkeit und weil er in Hauptsache das Inkrafttreten der 1948 geänderten Artikel regelte (Inkrafttreten mit Annahme durch die LG).
-
-## IX B/25/1
-
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art.1 Abs. 2, 7, 13 Abs. 3, 14, 18, 19 Abs.1, 22 Abs. 3, 25 Abs. 2, 30<sup>a</sup> in Kraft ab LG 2006
-
-LG 6. Mai 2007 (SBE 10. Bd. Heft 5 S. 321) Art. 12 in Kraft ab 1. Januar 2008; s. auch Übergangsbestimmungen (Kantonalisierung Sozial- und Vormundschaftswesen)
-
-1.7.2007–32
+[^footer-1]: B RR vom 4. März 2014
