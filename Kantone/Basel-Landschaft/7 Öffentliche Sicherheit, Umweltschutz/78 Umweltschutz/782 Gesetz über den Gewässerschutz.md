@@ -3,46 +3,41 @@ canton: "BL"
 nr: "782"
 title: "Gesetz über den Gewässerschutz"
 link: "https://bl.clex.ch/app/de/texts_of_law/782"
-version_date: "2007-01-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "2003-06-05"
 in_force_since: "2006-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
-
-1
 
 # Gesetz über den Gewässerschutz
 
-Vom 5. Juni 2003[^preamble-1]
+Vom 05.06.2003 (Stand 01.01.2014)
 
-GS 35.0375 – Vademekum dieses Erlasses
+Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 112 und 113 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1], beschliesst:[^preamble-2]
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 112 und 113 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
+[^preamble-1]: GS 29.276, SGS 100
+[^preamble-2]: In der Volksabstimmung vom 30. November 2003 angenommen.
 
-[^preamble-1]: In der Volksabstimmung vom 30. November 2003 angenommen.
+## 1 Allgemeine Bestimmungen
 
-## A. Allgemeine Bestimmungen
+### § 1 Zweck <a id="art-1"></a>
 
-### 2
+<sup>1</sup> Dieses Gesetz bezweckt den Vollzug des Bundesrechts über den Gewässerschutz. Es regelt insbesondere die Aufgabenverteilung zwischen Kanton, Gemeinden und Kläranlagenbetreibern.
 
-#### § 1 Zweck <a id="art-1"></a>
+### § 2 Zusammenarbeit <a id="art-2"></a>
 
-Dieses Gesetz bezweckt den Vollzug des Bundesrechts über den Gewässerschutz. Es regelt insbesondere die Aufgabenverteilung zwischen Kanton, Gemeinden und Kläranlagenbetreibern.
+<sup>1</sup> Der Kanton arbeitet beim Gewässerschutz mit den Gemeinden, den Nachbarkantonen und dem angrenzenden Ausland zusammen. Er informiert die Gemeinden und die Nachbarn über sie betreffende Angelegenheiten und sorgt wenn nötig für die Koordination.
 
-#### § 2 Zusammenarbeit <a id="art-2"></a>
-
-Der Kanton arbeitet beim Gewässerschutz mit den Gemeinden, den Nachbarkantonen und dem angrenzenden Ausland zusammen. Er informiert die Gemeinden und die Nachbarn über sie betreffende Angelegenheiten und sorgt wenn nötig für die Koordination.
-
-## B. Abwasser
+## 2 Abwasser
 
 ### § 3 Entwässerungsplanung <a id="art-3"></a>
 
 <sup>1</sup> Der Kanton erstellt in Zusammenarbeit mit den Gemeinden soweit notwendig Regionale Entwässerungspläne (REP). Die REP dienen als Grundlage und Rahmen für die Generellen Entwässerungspläne (GEP) der Gemeinden sowie für die Abwasseranlagen der Kläranlagenbetreiber. Die REP sind behördenverbindlich.
 
-<sup>2</sup> Die Gemeinden erstellen - abgestimmt auf den REP - einen Generellen Entwässerungsplan (GEP) auf der Stufe eines Entwässerungskonzepts. Der Landrat regelt im Dekret die Anforderungen an den GEP. 2
+<sup>2</sup> Die Gemeinden erstellen - abgestimmt auf den REP - einen Generellen Entwässerungsplan (GEP) auf der Stufe eines Entwässerungskonzepts. Der Landrat regelt im Dekret die Anforderungen an den GEP.
 
-Für grössere Industrie- und Gewerbezonen können die Gemeinden ihre Kompetenz zur Erstellung des GEP den betroffenen Unternehmen übertragen. Dazu ist die Zustimmung des Kantons erforderlich.
+<sup>3</sup> Für grössere Industrie- und Gewerbezonen können die Gemeinden ihre Kompetenz zur Erstellung des GEP den betroffenen Unternehmen übertragen. Dazu ist die Zustimmung des Kantons erforderlich.
 
 <sup>4</sup> Der Generelle Entwässerungsplan bedarf der Genehmigung durch den Regierungsrat.
 
@@ -58,17 +53,15 @@ Für grössere Industrie- und Gewerbezonen können die Gemeinden ihre Kompetenz 
 
 <sup>3</sup> Die Gemeinden sind im Rahmen des GEP zuständig für die Erteilung von Bewilligungen:
 
-a. zur Einleitung von nicht verschmutztem Abwasser in ein oberirdisches Gewässer, soweit nicht die kantonale Fachstelle für Wasserbau zuständig ist;
-
-b. für Versickerungen;
-
-c. für die ausnahmsweise Zuleitung von stetig anfallendem, nicht verschmutztem Abwasser (Fremdwasser) in eine Abwasserreinigungsanlage gemäss
-
-<sup>1</sup> Artikel 12 Absatz 3 GSchG .
+- a. zur Einleitung von nicht verschmutztem Abwasser in ein oberirdisches Gewässer, soweit nicht die kantonale Fachstelle für Wasserbau zuständig ist;
+- b. für Versickerungen;
+- c. für die ausnahmsweise Zuleitung von stetig anfallendem, nicht verschmutztem Abwasser (Fremdwasser) in eine Abwasserreinigungsanlage gemäss Artikel 12 Absatz 3 GSchG[^art_4-1].
 
 <sup>4</sup> Der Regierungsrat legt in der Verordnung die Rahmenbedingungen für die Bewilligung von Versickerungen fest.
 
 <sup>5</sup> Die Gemeinden halten die Versickerungsanlagen in einem Kataster fest.
+
+[^art_4-1]: SR 814.20
 
 ### § 5 Verschmutztes Abwasser: Aufgaben der Gemeinden, der Grundeigentümer und -eigentümerinnen <a id="art-5"></a>
 
@@ -100,29 +93,25 @@ c. für die ausnahmsweise Zuleitung von stetig anfallendem, nicht verschmutztem 
 
 ### § 8 Betriebe mit Nutztierhaltung <a id="art-8"></a>
 
-Der Kanton überwacht die Betriebe mit Nutztierhaltung, insbesondere die Verwertung des Hofdüngers sowie Zustand und Funktionstüchtigkeit der Abwasseranlagen, der Lagereinrichtungen, der technischen Aufbereitungsanlagen für Hofdünger und der Raufuttersilos.
+<sup>1</sup> Der Kanton überwacht die Betriebe mit Nutztierhaltung, insbesondere die Verwertung des Hofdüngers sowie Zustand und Funktionstüchtigkeit der Abwasseranlagen, der Lagereinrichtungen, der technischen Aufbereitungsanlagen für Hofdünger und der Raufuttersilos.
 
 ### § 9 Kantonale Bewilligungen <a id="art-9"></a>
 
-Eine Abwasserbewilligung des Kantons ist nötig für:
+<sup>1</sup> Eine Abwasserbewilligung des Kantons ist nötig für:
 
-a. die Einleitung von Abwasser aus Abwasserreinigungsanlagen in ein Gewässer oder die Versickerung des gereinigten Abwassers; 4
+- a. die Einleitung von Abwasser aus Abwasserreinigungsanlagen in ein Gewässer oder die Versickerung des gereinigten Abwassers;
+- b. die Einleitung von Abwasser, das einer Vorbehandlung unterzogen werden muss, in die öffentliche Kanalisation;
+- c. die Ableitung von Abwasser in eine Kläranlage, wenn dieses nicht über die öffentliche Kanalisation zugeführt wird;
+- d. die direkte Einleitung von Abwasser in ein Gewässer;
+- e. Bauten und Einrichtungen zur Lagerung von Hofdünger und häuslichen Abwässern, sofern dafür keine Baubewilligung notwendig ist.
 
-b. die Einleitung von Abwasser, das einer Vorbehandlung unterzogen werden muss, in die öffentliche Kanalisation;
-
-c. die Ableitung von Abwasser in eine Kläranlage, wenn dieses nicht über die öffentliche Kanalisation zugeführt wird;
-
-d. die direkte Einleitung von Abwasser in ein Gewässer;
-
-e. Bauten und Einrichtungen zur Lagerung von Hofdünger und häuslichen Abwässern, sofern dafür keine Baubewilligung notwendig ist.
-
-## C. Schutz vor Gewässerverunreinigungen
+## 3 Schutz vor Gewässerverunreinigungen
 
 ### § 10 Schadendienst <a id="art-10"></a>
 
-<sup>1</sup> Der Kanton richtet in Zusammenarbeit mit einzelnen Gemeinden zentrale Stützpunkte für die Verhinderung und Bekämpfung von Gewässerverunreinigungen ein.
+<sup>1</sup> Der Kanton betreibt einen Pikett- und Fachdienst zum Schutze der Gewässer (kurz: Gewässerschutzpikett).
 
-<sup>2</sup> Er kann Betriebe, von denen eine erhebliche Gefährdung ausgeht, verpflichten, einen Schadendienst sicherzustellen.
+<sup>2</sup> Zusammen mit spezifischen Stützpunktfeuerwehren bildet das Gewässerschutzpikett den Schadendienst für die Verhinderung und Bekämpfung von Gewässerverunreinigungen.
 
 ### § 11 Alarmierung, Schadenbekämpfung <a id="art-11"></a>
 
@@ -132,22 +121,19 @@ e. Bauten und Einrichtungen zur Lagerung von Hofdünger und häuslichen Abwässe
 
 <sup>3</sup> Wenn nötig kann die kantonale Behörde die erforderlichen Massnahmen selber treffen oder von Dritten durchführen lassen. Sie überbindet die Kosten dem Verursacher oder der Verursacherin.
 
-## D. Kosten
+## 4 Kosten
 
 ### § 12 Kosten für Abwasserbeseitigung und Gewässerschutz (Kanton und Kläranlagenbetreiber) <a id="art-12"></a>
 
-<sup>1</sup> Der Kanton überbindet die Kosten für den Vollzug der Gewässerschutzgesetzgebung den Kläranlagenbetreibern.[^art_12-1]
+<sup>1</sup> Der Kanton überbindet die Kosten für den Vollzug der Gewässerschutzgesetzgebung den Kläranlagenbetreibern.
 
-<sup>2</sup> Die Kläranlagenbetreiber überbinden diese Kosten zusammen mit denjenigen für Bau, Betrieb, Unterhalt, Sanierung und Ersatz der Abwasseranlagen den Gemeinden.[^art_12-2] 5
+<sup>2</sup> Die Kläranlagenbetreiber überbinden diese Kosten zusammen mit denjenigen für Bau, Betrieb, Unterhalt, Sanierung und Ersatz der Abwasseranlagen den Gemeinden.
 
-Die Berechnung richtet sich nach der in die Schmutzwasserkanalisation abgeleiteten Wassermenge.
+<sup>3</sup> Die Berechnung richtet sich nach der in die Schmutzwasserkanalisation abgeleiteten Wassermenge.
 
 <sup>4</sup> Die Kläranlagenbetreiber überbinden einen Teil ihrer Kosten direkt den Industrie- und Gewerbebetrieben, welche Abwasser mit einer wesentlich höheren Schmutzstoffbelastung als jener des kommunalen Abwassers verursachen.
 
 <sup>5</sup> Der Regierungsrat regelt die Details der Absätze 3 und 4.
-
-[^art_12-1]: Fassung vom 23. Juni 2005 (GS 35.687), in Kraft seit 1. Januar 2006.
-[^art_12-2]: Fassung vom 23. Juni 2005 (GS 35.687), in Kraft seit 1. Januar 2006.
 
 ### § 13 Gebühren der Abwasserbeseitigung (Gemeinden) <a id="art-13"></a>
 
@@ -155,9 +141,8 @@ Die Berechnung richtet sich nach der in die Schmutzwasserkanalisation abgeleitet
 
 <sup>2</sup> Die Gebühren richten sich nach der Menge des in die Kanalisation eingeleiteten Abwassers. Diese richtet sich nach dem Wasserverbrauch. Regen- und Fremdwasser können dabei mitberücksichtigt werden. Weiter ist zu berücksichtigen,
 
-a. dass erhebliche Frischwassermengen, die nachweislich nicht in die Schmutzwasserkanalisation eingeleiteten werden, bei der Gebührenerhebung abgezogen werden müssen;
-
-b. das erhebliche Wassermengen, die nicht bezogen, aber nachweislich in die Schmutzwasserkanalisation eingeleitet werden, bei der Gebührenberechnung berücksichtigt werden müssen.
+- a. dass erhebliche Frischwassermengen, die nachweislich nicht in die Schmutzwasserkanalisation eingeleiteten werden, bei der Gebührenerhebung abgezogen werden müssen;
+- b. das erhebliche Wassermengen, die nicht bezogen, aber nachweislich in die Schmutzwasserkanalisation eingeleitet werden, bei der Gebührenberechnung berücksichtigt werden müssen.
 
 <sup>3</sup> Eine Grundgebühr zur Finanzierung der laufenden Infrastrukturkosten kann bei der Gebührengestaltung eingeführt werden.
 
@@ -169,52 +154,47 @@ b. das erhebliche Wassermengen, die nicht bezogen, aber nachweislich in die Schm
 
 <sup>2</sup> Im Kanton bestimmt der Regierungsrat, in den Gemeinden die nach kommunalem Recht zuständige Behörde die Gebührenansätze.
 
-## E. Beiträge an Abwasseranlagen ausserhalb der öffentlichen Kanalisation
+## 5 Beiträge an Abwasseranlagen ausserhalb der öffentlichen Kanalisation
 
 ### § 15 <a id="art-15"></a>
 
-<sup>1</sup> Der Kanton leistet Beiträge an die Erstellung der Abwasseranlagen von Bauten, die ausserhalb des Bereichs öffentlicher Kanalisationen liegen und beim Inkrafttreten dieses Gesetzes bereits bestehen.2 Umnutzungen von Bauten und An- 6
+<sup>1</sup> Der Kanton leistet Beiträge an die Erstellung der Abwasseranlagen von Bauten, die ausserhalb des Bereichs öffentlicher Kanalisationen liegen und beim Inkrafttreten dieses Gesetzes bereits bestehen.
 
-lagen, welche eine Bewilligung auslösen, sind von der Beitragsausrichtung ausgenommen.
+<sup>2</sup> Umnutzungen von Bauten und Anlagen, welche eine Bewilligung auslösen, sind von der Beitragsausrichtung ausgenommen.
 
 <sup>3</sup> Die Beiträge werden ausgerichtet für:
 
-a. die Behandlung des Abwassers an Ort, insbesondere in Kleinkläranlagen, oder
-
-b. die Ableitung des Abwassers in die öffentliche Kanalisation.
+- a. die Behandlung des Abwassers an Ort, insbesondere in Kleinkläranlagen, oder
+- b. die Ableitung des Abwassers in die öffentliche Kanalisation.
 
 <sup>4</sup> Die Beiträge werden ausgerichtet, wenn:
 
-a. eine landwirtschaftliche Verwertung des häuslichen Abwassers unter den gegebenen Umständen nicht zulässig oder nicht zweckmässig ist;
-
-b. das Vorhaben dem Stand der Technik entspricht;
-
-c. die Kosten wesentlich höher sind als die durchschnittlichen Kosten für den Kanalisationsanschluss im Baugebiet der betreffenden Gemeinde.
+- a. eine landwirtschaftliche Verwertung des häuslichen Abwassers unter den gegebenen Umständen nicht zulässig oder nicht zweckmässig ist;
+- b. das Vorhaben dem Stand der Technik entspricht;
+- c. die Kosten wesentlich höher sind als die durchschnittlichen Kosten für den Kanalisationsanschluss im Baugebiet der betreffenden Gemeinde.
 
 <sup>5</sup> Der Regierungsrat legt in der Verordnung die Berechnung und Höhe der Beiträge fest.
 
 <sup>6</sup> Die ausgerichteten Beiträge werden den Kläranlagenbetreibern belastet.
 
-## F. Strafbestimmungen
+## 6 Strafbestimmungen
 
 ### § 16 <a id="art-16"></a>
 
-<sup>1</sup> [^art_16-1] Mit Busse oder in schweren Fällen mit Busse bis 100'000 Fr. wird bestraft:
+<sup>1</sup> Mit Busse oder in schweren Fällen mit Busse bis 100'000 Fr. wird bestraft:
 
-a. wer Abwasser, das einer Vorbehandlung unterzogen werden muss, ohne Bewilligung in die öffentliche Kanalisation (§ 9 Buchstabe b), in eine Kläranlage (§ 9 Buchstabe c) oder in ein Gewässer (§ 9 Buchstabe d) einleitet oder versickern lässt;
+- a. wer Abwasser, das einer Vorbehandlung unterzogen werden muss, ohne Bewilligung in die öffentliche Kanalisation (§ 9 Buchstabe b), in eine Kläranlage (§ 9 Buchstabe c) oder in ein Gewässer (§ 9 Buchstabe d) einleitet oder versickern lässt;
+- b. wer gegen die Pflicht zur Alarmierung und Schadenbekämpfung verstösst (§ 11).
 
-b. wer gegen die Pflicht zur Alarmierung und Schadenbekämpfung verstösst (§ 11).
+<sup>2</sup> Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^art_16-1] gelten für strafbare Handlungen nach diesem Gesetz.
 
-<sup>2</sup> Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^art_16-2] gelten für strafbare Handlungen nach diesem Gesetz.
+[^art_16-1]: SR 313.0
 
-[^art_16-1]: Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.
-[^art_16-2]: SR 313.0
-
-## G. Schlussbestimmungen
+## 7 Schlussbestimmungen
 
 ### § 17 Änderungen des Gesetzes über den Wasserbau und die Nutzung der Gewässer <a id="art-17"></a>
 
-Das Gesetz über den Wasserbau und die Nutzung der Gewässer vom 2. September 1974[^art_17-1] wird wie folgt geändert: ...[^art_17-2] 7
+<sup>1</sup> Das Gesetz über den Wasserbau und die Nutzung der Gewässer vom 2. September 1974[^art_17-1] wird wie folgt geändert: ...[^art_17-2]
 
 [^art_17-1]: GS 25.653, SGS 445
 [^art_17-2]: GS 35.380
@@ -233,39 +213,28 @@ Das Gesetz über den Wasserbau und die Nutzung der Gewässer vom 2. September 19
 
 ### § 19 Aufhebung bisherigen Rechts <a id="art-19"></a>
 
-Das Gesetz über den Gewässerschutz vom 18. April 1994[^art_19-1] wird aufgehoben.
+<sup>1</sup> Das Gesetz über den Gewässerschutz vom 18. April 1994[^art_19-1] wird aufgehoben.
 
 [^art_19-1]: GS 31.770, SGS 782
 
 ### § 20 Inkrafttreten <a id="art-20"></a>
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes .
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^art_20-1].
 
-## Vademekum
+[^art_20-1]: Vom Regierungsrat am 14. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
-## Erlasstitel Gesetz über den Gewässerschutz
+Fundstelle: GS 35.0375
 
-SGS-Nr. 782
+## Anhänge
 
-GS-Nr. 35.375
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/198)
 
-Erlassdatum 5. Juni 2003 (Traktandum 6; LRV 2000-157)
+## Änderungstabelle - Nach Beschlussdatum
 
-In Kraft seit 1. Januar 2005
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 23.06.2005 | 35.687 | 01.01.2006 | LRV 2005-076 |
-| 21.04.2005 | 35.1089 | 01.01.2007 | Traktandum 5; LRV 2004-236 |
-
-<sup>2</sup> GS 29.276, SGS 100
-
-<sup>1</sup> SR 814.20
-
-<sup>2</sup> Vom Regierungsrat am 14. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 05.06.2003 | 01.01.2005 | Erlass | Erstfassung | GS 35.0375 |
+| 21.04.2005 | 01.01.2007 | § 16 Abs. 1 | geändert | GS 35.1089 |
+| 23.06.2005 | 01.01.2006 | § 12 Abs. 1 | geändert | GS 35.687 |
+| 23.06.2005 | 01.01.2006 | § 12 Abs. 2 | geändert | GS 35.687 |
+| 07.02.2013 | 01.01.2014 | § 10 | totalrevidiert | GS 38.247 |
