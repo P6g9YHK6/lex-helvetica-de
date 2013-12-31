@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [575.111](575.111%20Verordnung%20%C3%BCber%20das%20Bestattungs-%20und%20Friedhofwesen.md) | Verordnung über das Bestattungs- und Friedhofwesen |  | 2004-01-01 | 2011-01-01 |
+| [575.111](575.111%20Verordnung%20%C3%BCber%20das%20Bestattungs-%20und%20Friedhofwesen.md) | Verordnung über das Bestattungs- und Friedhofwesen |  | 2004-01-01 | 2014-01-01 |
