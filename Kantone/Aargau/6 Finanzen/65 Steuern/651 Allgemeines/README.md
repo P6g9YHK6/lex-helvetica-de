@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [651.100](651.100%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-08-01 | 2014-01-01 |
 | [651.110](651.110%20Dekret%20%C3%BCber%20die%20M%C3%B6glichkeit%20von%20Steuererleichterungen.md) | Dekret über die Möglichkeit von Steuererleichterungen |  | 2001-01-01 | 2009-01-01 |
-| [651.111](651.111%20Verordnung%20zum%20Steuergesetz%20%28StGV%29.md) | Verordnung zum Steuergesetz | StGV | 2005-09-01 | 2013-01-01 ([AG 2012/6-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/414/pdf_file)) |
+| [651.111](651.111%20Verordnung%20zum%20Steuergesetz%20%28StGV%29.md) | Verordnung zum Steuergesetz | StGV | 2005-09-01 | 2014-01-01 ([AG 2015/6-24](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/916/pdf_file)) |
 | [651.212](651.212%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke%20%28VBG%29.md) | Verordnung über die Bewertung der Grundstücke | VBG | 2003-01-01 | 2003-01-01 |
 | [651.271](651.271%20Verordnung%20%C3%BCber%20das%20Nachlassinventar.md) | Verordnung über das Nachlassinventar |  | 2005-09-01 | 2013-01-01 ([AG 2012/6-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/414/pdf_file)) |
 | [651.313](651.313%20Verordnung%20%C3%BCber%20Verg%C3%BCtungs-%2C%20Ausgleichs-%20und%20Verzugszinsen%20%28Zinsverordnung%29.md) | Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen | Zinsverordnung | 2014-01-01 | 2014-01-01 ([AG 2013/7-26](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/554/pdf_file)) |
