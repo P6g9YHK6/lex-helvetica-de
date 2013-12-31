@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [481.51](481.51%20Vereinbarung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Motorfahrzeugpr%C3%BCfstation%20beider%20Basel.md) | Vereinbarung über die Gebühren der Motorfahrzeugprüfstation beider Basel |  | 2005-01-01 | 2010-04-01 |
 | [481.52](481.52%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%2C%20Basel-Landschaft%20und%20Aargau%20%C3%BCber%20die%20Durchf%C3%BChrung%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau über die Durchführung der amtlichen Nachkontrollen von Fahrzeugen |  | 1997-07-01 | 1997-07-01 |
 | [483.1](483.1%20Dekret%20%C3%BCber%20das%20Angebot%20im%20%C3%B6ffentlichen%20Personennahverkehr%20%28Angebotsdekret%29.md) | Dekret über das Angebot im öffentlichen Personennahverkehr | Angebotsdekret | 1998-01-01 | 1998-01-01 |
-| [485](485%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md) | Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte |  | 1973-06-18 | 1973-06-18 |
 | [486.1](486.1%20Dekret%20betreffend%20die%20kantonale%20Zust%C3%A4ndigkeitsordnung%20zum%20Eidg.%20Luftfahrtgesetz.md) | Dekret betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtgesetz |  | 1952-11-20 | 2011-01-01 |
 | [486.21](486.21%20Vereinbarung%20betreffend%20Zusammenarbeit%20bei%20der%20Wahrung%E2%80%A6%20%28Zusammenarbeits-Vereinbarung%29.md) | Vereinbarung betreffend Zusammenarbeit bei der Wahrung der schweizerischen Interessen auf dem binationalen Flughafen Basel-Mülhausen | Zusammenarbeits-Vereinbarung | 1998-06-11 | 1998-06-11 |
 | [486.31](486.31%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Flugl%C3%A4rmkommission%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Fluglärmkommission und die Ombudsstelle für Fluglärmklagen |  | 2001-07-01 | 2011-07-01 |
