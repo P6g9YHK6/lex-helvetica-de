@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2013-06-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 620 Steuergesetz 
 
-## vom 22. November 1999* (Stand 1. Juni 2013)
+## vom 22. November 1999* (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_juni_2013-1],[^vom_22_november_1999_stand_1_juni_2013-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_januar_2014-1],[^vom_22_november_1999_stand_1_januar_2014-2]
 
 beschliesst:
 
-[^vom_22_november_1999_stand_1_juni_2013-1]: GR 1999 405
-[^vom_22_november_1999_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_22_november_1999_stand_1_januar_2014-1]: GR 1999 405
+[^vom_22_november_1999_stand_1_januar_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## A. Staatssteuern
 
@@ -2180,7 +2180,9 @@ Sicherstellung
 
 #### § 205 <a id="art-205"></a>
 
-Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
+Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Gemeinden, Handelsregister und Staatsarchiv[^art_205-1] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
+
+[^art_205-1]: Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde die Bezeichnung «Handelsregisteramt» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» ersetzt. 
 
 ### Gesetzliches Grundpfandrecht
 
@@ -2300,11 +2302,11 @@ Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe 
 
 84
 
-#### § 217a<sup>141</sup> Selbstanzeige bei juristischen Personen <a id="art-217a"></a>
+#### § 217a<sup>142</sup> Selbstanzeige bei juristischen Personen <a id="art-217a"></a>
 
 <sup>1</sup> Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Geschäftsbetrieb begangene Steuerhinterziehung selbst an, wird von einer Strafverfolgung abgesehen (straflose Selbstanzeige), wenn a. die Hinterziehung keiner Steuerbehörde bekannt ist, b. sie die Verwaltung bei der Festsetzung der Nachsteuer vorbehaltlos unterstützt und c. sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
 
-<sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden: a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz, b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)<sup>142</sup> durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen, c. nach einer Absorption (Art. 3 Abs. 1a FusG) oder Abspaltung (Art. 29 Unterabs. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
+<sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden: a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz, b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)<sup>143</sup> durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen, c. nach einer Absorption (Art. 3 Abs. 1a FusG) oder Abspaltung (Art. 29 Unterabs. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretungen der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertretungen wird abgesehen und ihre Solidarhaftung entfällt.
 
@@ -2326,9 +2328,9 @@ Zuständigkeit
 
 <sup>2</sup> Sie bestimmt, inwieweit die Durchführung des Verfahrens an die Veranlagungsbehörde delegiert wird.
 
-<sup>141</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
+<sup>142</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
 
-<sup>142</sup> <sup>SR 221.301</sup>
+<sup>143</sup> <sup>SR 221.301</sup>
 
 ### Einleitung des Verfahrens
 
@@ -2582,9 +2584,9 @@ Steuerbefreiung Von der Liegenschaftssteuer sind nur befreit a. die Grundstücke
 
 <sup>2</sup> Für das Verfahren gelten die Bestimmungen über die Revision sinngemäss.
 
-## 6. Bezug[^6_bezug159-1]
+## 6. Bezug[^6_bezug160-1]
 
-[^6_bezug159-1]: Eingefügt durch Änderung vom 25. Januar 2010, in Kraft seit dem 1. Januar 2013 (G 2010 57).
+[^6_bezug160-1]: Eingefügt durch Änderung vom 25. Januar 2010, in Kraft seit dem 1. Januar 2013 (G 2010 57).
 
 ### § 246a[^art_246a-1] <a id="art-246a"></a>
 
@@ -2610,35 +2612,35 @@ Der Regierungsrat erlässt eine Vollzugsverordnung.
 
 #### § 249 <a id="art-249"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang<sup>163</sup> geändert: a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911<sup>164</sup>, b. Übertretungsstrafgesetz vom 14. September 1976<sup>165</sup>, c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908<sup>166</sup>, d. Gesetz über die Handänderungssteuer vom 28. Juni 1983<sup>167</sup>, e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961<sup>168</sup>, f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988<sup>169</sup>, g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987<sup>170</sup>, h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996<sup>171</sup>, i. Gesetz über den Feuerschutz vom 5. November 1957<sup>172</sup>, k. Energiegesetz vom 7. März 1989<sup>173</sup>, l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995<sup>174</sup>, m. Gesetz über die Familienzulagen vom 10. März 1981<sup>175</sup>, n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961<sup>176</sup>.
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang<sup>164</sup> geändert: a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911<sup>165</sup>, b. Übertretungsstrafgesetz vom 14. September 1976<sup>166</sup>, c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908<sup>167</sup>, d. Gesetz über die Handänderungssteuer vom 28. Juni 1983<sup>168</sup>, e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961<sup>169</sup>, f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988<sup>170</sup>, g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987<sup>171</sup>, h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996<sup>172</sup>, i. Gesetz über den Feuerschutz vom 5. November 1957<sup>173</sup>, k. Energiegesetz vom 7. März 1989<sup>174</sup>, l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995<sup>175</sup>, m. Gesetz über die Familienzulagen vom 10. März 1981<sup>176</sup>, n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961<sup>177</sup>.
 
-<sup>163</sup> <sup>Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuerge-</sup> setz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
+<sup>164</sup> <sup>Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuerge-</sup> setz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
 
-<sup>164</sup> <sup>SRL Nr. 200</sup>
+<sup>165</sup> <sup>SRL Nr. 200</sup>
 
-<sup>165</sup> <sup>SRL Nr. 300</sup>
+<sup>166</sup> <sup>SRL Nr. 300</sup>
 
-<sup>166</sup> <sup>SRL Nr. 630</sup>
+<sup>167</sup> <sup>SRL Nr. 630</sup>
 
-<sup>167</sup> <sup>SRL Nr. 645</sup>
+<sup>168</sup> <sup>SRL Nr. 645</sup>
 
-<sup>168</sup> <sup>SRL Nr. 647</sup>
+<sup>169</sup> <sup>SRL Nr. 647</sup>
 
-<sup>169</sup> <sup>SRL Nr. 861</sup>
+<sup>170</sup> <sup>SRL Nr. 861</sup>
 
-<sup>170</sup> <sup>SRL Nr. 610</sup>
+<sup>171</sup> <sup>SRL Nr. 610</sup>
 
-<sup>171</sup> <sup>SRL Nr. 650</sup>
+<sup>172</sup> <sup>SRL Nr. 650</sup>
 
-<sup>172</sup> <sup>SRL Nr. 740</sup>
+<sup>173</sup> <sup>SRL Nr. 740</sup>
 
-<sup>173</sup> <sup>SRL Nr. 773</sup>
+<sup>174</sup> <sup>SRL Nr. 773</sup>
 
-<sup>174</sup> <sup>SRL Nr. 866</sup>
+<sup>175</sup> <sup>SRL Nr. 866</sup>
 
-<sup>175</sup> <sup>SRL Nr. 885</sup>
+<sup>176</sup> <sup>SRL Nr. 885</sup>
 
-<sup>176</sup> <sup>SRL Nr. 626</sup>
+<sup>177</sup> <sup>SRL Nr. 626</sup>
 
 ## III. Übergangsbestimmungen
 
@@ -2689,9 +2691,9 @@ Für Renten, die aufgrund einer vor dem 1. Januar 2001 ohne Besteuerung des Liqu
 
 97
 
-<sup>3</sup> Bussen von Erbinnen und Erben nach § 215 sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden. Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen Person gelöscht.<sup>182</sup>
+<sup>3</sup> Bussen von Erbinnen und Erben nach § 215 sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden. Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen Person gelöscht.<sup>183</sup>
 
-### § 258a<sup>183</sup> Nachsteuer bei Erbgängen <a id="art-258a"></a>
+### § 258a<sup>184</sup> Nachsteuer bei Erbgängen <a id="art-258a"></a>
 
 Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige vom 20. März 2008 eröffnet wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht anwendbar.
 
@@ -2705,9 +2707,9 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 <sup>3</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften, welche vor dem 1. Januar 1997 in ihrem Besitz war, auf eine ausländische Konzerngesellschaft, wird die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligung. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinn dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 
-<sup>182</sup> <sup>Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).</sup>
+<sup>183</sup> <sup>Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).</sup>
 
-<sup>183</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup> 98
+<sup>184</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup> 98
 
 <sup>4</sup> Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet, wird die Gewinnsteuer für dieses Geschäftsjahr nach neuem Recht festgesetzt.
 
@@ -2719,17 +2721,17 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 <sup>2</sup> Der Abzug der in den Jahren 1999 und 2000 angefallenen ausserordentlichen Aufwendungen erfolgt von den der Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
 
-## ...[^184-1]
+## ...[^185-1]
 
-[^184-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^185-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 261[^art_261-1] <a id="art-261"></a>
 
 [^art_261-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
-## ...[^186-1]
+## ...[^187-1]
 
-[^186-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^187-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 262[^art_262-1] <a id="art-262"></a>
 
@@ -2741,13 +2743,13 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 ### § 263 <a id="art-263"></a>
 
-Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum<sup>188</sup>.
+Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum<sup>189</sup>.
 
 Luzern, 22. November 1999
 
 Im Namen des Grossen Rates Der Präsident: Ruedi Lustenberger Der Staatsschreiber: Viktor Baumeler
 
-<sup>188</sup> <sup>Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).</sup> III. Berechnungstabelle zu § 57 des Steuergesetzes
+<sup>189</sup> <sup>Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).</sup> III. Berechnungstabelle zu § 57 des Steuergesetzes
 
 Einkommenssteuertarif für Alleinstehende
 
