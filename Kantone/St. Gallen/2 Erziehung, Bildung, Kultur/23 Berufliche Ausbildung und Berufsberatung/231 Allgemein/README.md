@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [231.51](231.51%20Reglement%20f%C3%BCr%20die%20Erteilung%20von%20Stipendien%20aus%20dem%20Otto-Weber-Fond.md) | Reglement für die Erteilung von Stipendien aus dem Otto-Weber-Fond |  | 1973-04-01 | 1973-04-01 |
 | [231.81](231.81%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen |  | 2013-08-06 | 2013-08-06 ([SG 2014-007](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1426/pdf_file)) |
 | [231.810](231.810%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20St.Gallen%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen |  | 2013-01-15 | 2013-01-15 ([SG 2014-008](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1427/pdf_file)) |
+| [231.811](231.811%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen |  | 2014-01-01 | 2014-01-01 ([SG 2014-009](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1428/pdf_file)) |
