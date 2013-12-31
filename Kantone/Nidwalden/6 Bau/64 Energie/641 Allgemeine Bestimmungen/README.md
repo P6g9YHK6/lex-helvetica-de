@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [641.1](641.1%20Gesetz%20%C3%BCber%20die%20sparsame%20Energienutzung%20und%20die%20F%C3%B6rderung%20erneuerbarer%E2%80%A6%20%28Kantonales%20Energiegesetz%2C%20kEnG%29.md) | Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien | Kantonales Energiegesetz, kEnG | 1997-01-01 | 2014-01-01 |
 | [641.11](641.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20sparsame%20Energienutzung%E2%80%A6%20%28Kantonale%20Energieverordnung%2C%20kEnV%29.md) | Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien | Kantonale Energieverordnung, kEnV | 2005-01-01 | 2010-05-01 |
+| [641.2](641.2%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Stromversorgung.md) | Einführungsgesetz zum Bundesgesetz über die Stromversorgung | Kantonales Stromversorgungsgesetz, kStromVG | 2014-01-01 | 2014-01-01 |
 | [641.11_Anhang_1](641.11_Anhang_1%20Vollzugsverordnung%20zum%20Gesetz%E2%80%A6%20%28Anhang%201%20-%20Stand%20der%20Technik%2C%20Kantonale%20Energieverordnung%2C%20kEnV%29.md) | Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Anhang 1: Stand der Technik) | Kantonale Energieverordnung, kEnV | 2010-05-01 | 2010-05-01 |
 | [641.11_Anhang_2](641.11_Anhang_2%20Vollzugsverordnung%20zum%20Gesetz%E2%80%A6%20%28Anhang%202%20-%20Winterlicher%20W%C3%A4rmeschutz%2C%20Kantonale%20Energieverordnung%2C%20kEnV%29.md) | Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Anhang 2: Winterlicher Wärmeschutz) | Kantonale Energieverordnung, kEnV | 2010-05-01 | 2010-05-01 |
 | [641.11_Anhang_3](641.11_Anhang_3%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20sparsame%20Energienutzung%E2%80%A6%20%28Kantonale%20Energieverordnung%2C%20kEnV%29.md) | Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Anhang 3: Minimale Dämmstärken bei Wassererwärmern sowie bei Warmwasser- und Wärmespeichern) | Kantonale Energieverordnung, kEnV | 2010-05-01 | 2010-05-01 |
