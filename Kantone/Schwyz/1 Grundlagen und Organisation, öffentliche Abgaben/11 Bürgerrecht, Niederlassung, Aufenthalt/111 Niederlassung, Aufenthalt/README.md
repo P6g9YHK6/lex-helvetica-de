@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [111.110](111.110%20Verordnung%20%C3%BCber%20das%20Einwohnermeldewesen%20%28EMG%29.md) | Verordnung über das Einwohnermeldewesen | EMG | 1999-01-01 | 2009-01-01 |
-| [111.200](111.200%20Kantonales%20Gesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder%E2%80%A6%20%28Migrationsgesetz%2C%20MigG%29.md) | Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz | Migrationsgesetz, MigG | 2011-01-01 | 2011-01-01 |
+| [111.110](111.110%20Verordnung%20%C3%BCber%20das%20Einwohnermeldewesen%20%28EMG%29.md) | Verordnung über das Einwohnermeldewesen | EMG | 1999-01-01 | 2014-01-01 |
+| [111.200](111.200%20Kantonales%20Gesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder%E2%80%A6%20%28Migrationsgesetz%2C%20MigG%29.md) | Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz | Migrationsgesetz, MigG | 2011-01-01 | 2014-01-01 |
 | [111.211](111.211%20Vollzugsverordnung%20zum%20Kantonalen%20Gesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder%E2%80%A6%20%28MigV%29.md) | Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz | MigV | 2004-04-16 | 2011-01-01 |
