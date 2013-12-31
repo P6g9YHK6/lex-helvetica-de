@@ -4,14 +4,12 @@ nr: "780"
 title: "Umweltschutzgesetz Basel-Landschaft"
 short: "USG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/780"
-version_date: "2012-02-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "1991-02-27"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
-
-1
 
 # Umweltschutzgesetz Basel-Landschaft (USG BL)
 
@@ -79,13 +77,18 @@ Der Regierungsrat kann Vorkehren zum Schutz des Menschen und seiner natürlichen
 
 <sup>4</sup> Die Liste der im Verzeichnis enthaltenen Anlagen und Lager steht jeder Person zur Einsicht offen.
 
-### § 6 Chemiewehr <a id="art-6"></a>
+## Kosten[^kosten2-1]
 
-<sup>1</sup> Der Kanton sorgt für eine Chemiewehr, die bei Störfällen die Menschen und ihre Umwelt vor Schäden durch umweltgefährdende Stoffe bestmöglich schützt.
+[^kosten2-1]: Fassung vom 7. Februar 2013 (GS 38.247), in Kraft seit 1. Januar 2014.
 
-<sup>2</sup> Der Kanton kann Unternehmen, von denen eine erhebliche Gefährdung ausgeht, verpflichten, eine eigene Chemiewehr zu organisieren und zu unterhalten.
+### § 6 <a id="art-6"></a>
 
-<sup>3</sup> Die Kosten für Massnahmen zur Verhinderung und Abwehr von Störfällen sowie zu deren Feststellung und Behebung werden dem Verursacher überbunden.
+<sup>1</sup> und[^art_6-1]  ...[^art_6-2]
+
+<sup>3</sup> Die Kosten für Massnahmen zur Verhinderung und Abwehr von Störfällen sowie zu deren Feststellung und Behebung werden dem Verursacher überbunden. 3
+
+[^art_6-1]: Fassung vom 7. Februar 2013 (GS 38.247), in Kraft seit 1. Januar 2014.
+[^art_6-2]: Aufgehoben am 7. Februar 2013 (GS 38.247), mit Wirkung ab 1. Januar 2014.
 
 ## C. Immissionsschutz
 
@@ -127,9 +130,11 @@ a. Heizöl "mittel" und "schwer",
 
 b. Kohle und Koks in Anlagen mit einer Feuerungswärmeleistung über 70 Kilowatt.
 
-Absatz 1 gilt nicht für Anlagen, deren Ausstoss an Schwefeldioxid und Stickoxiden nicht höher ist als beim Betrieb einer entsprechenden Anlage mit Heizöl "extra leicht". 4
+<sup>2</sup> Absatz 1 gilt nicht für Anlagen, deren Ausstoss an Schwefeldioxid und Stickoxiden nicht höher ist als beim Betrieb einer entsprechenden Anlage mit Heizöl "extra leicht".
 
-Steht fest oder ist zu erwarten, dass in den Kantonen Basel-Landschaft oder Basel-Stadt ein Immissionsgrenzwert für Schwefeldioxid oder Stickstoffdioxid überschritten wird, so ordnet die kantonale Behörde an, dass in Neubauten und beim Ersatz von bestehenden Anlagen schadstoffarme Heizungsanlagen eingebaut werden. Der Regierungsrat legt die Anforderungen an schadstoffarme Heizungsanlagen fest.
+<sup>3</sup> Steht fest oder ist zu erwarten, dass in den Kantonen Basel-Landschaft oder 4
+
+Basel-Stadt ein Immissionsgrenzwert für Schwefeldioxid oder Stickstoffdioxid überschritten wird, so ordnet die kantonale Behörde an, dass in Neubauten und beim Ersatz von bestehenden Anlagen schadstoffarme Heizungsanlagen eingebaut werden. Der Regierungsrat legt die Anforderungen an schadstoffarme Heizungsanlagen fest.
 
 ### § 10 Emissionsgutschriften <a id="art-10"></a>
 
@@ -155,7 +160,7 @@ b. der Einsatz nicht zu einer übermässigen lokalen Ballung von Emissionen füh
 
 <sup>2</sup> Beim Emissionsverbund werden nicht die Emissionen der einzelnen Anlagen beurteilt, sondern die Summe aller Emissionen aus dem Verbund.
 
-Die kantonale Behörde stimmt dem Verbund zu, wenn: 5
+<sup>3</sup> Die kantonale Behörde stimmt dem Verbund zu, wenn: 5
 
 a. der gesamte Ausstoss der betreffenden Schadstoffe mindestens 15 Prozent tiefer ist als die Summe der zulässigen Emissionen der einzelnen Emissionsquellen,
 
@@ -181,9 +186,9 @@ e. der Verbund nicht zu einer übermässigen lokalen Ballung von Emissionen füh
 
 <sup>2</sup> Sie berücksichtigen dabei eine bestehende Lärmvorbelastung nur in mehrheitlich überbauten Zonen. Das mit Lärm vorbelastete Gebiet soll möglichst klein gehalten werden; es darf in der Regel eine Bautiefe nicht übersteigen.
 
-<sup>3</sup> Das Verfahren für die Zuordnung richtet sich nach den Paragraphen 3–6 des
+<sup>3</sup> Das Verfahren für die Zuordnung richtet sich nach den Paragraphen 3–6 des Baugesetzes vom 15. Juni 1967 .
 
-<sup>1</sup> Baugesetzes vom 15. Juni 1967 .
+<sup>1</sup>
 
 ### § 13 Lärmschutzmassnahmen <a id="art-13"></a>
 
@@ -225,7 +230,7 @@ Die kantonale Behörde verfügt auf Kantonsstrassen reduzierte Höchstgeschwindi
 
 <sup>1</sup> Der Kanton und die Gemeinden sorgen dafür, dass an geeigneten Orten, insbesondere bei Verwaltungsgebäuden, Schulen und Haltestellen öffentlicher Verkehrsmittel, eine angemessene Anzahl gedeckter Veloabstellplätze eingerichtet werden.
 
-<sup>2</sup> Sie sorgen dafür, dass in der Nähe von dazu geeigneten Haltestellen öffentlicher Verkehrsmittel Parkplätze für das Park-and-ride-System erstellt werden. 7
+Sie sorgen dafür, dass in der Nähe von dazu geeigneten Haltestellen öffentlicher Verkehrsmittel Parkplätze für das Park-and-ride-System erstellt werden. 7
 
 ## D. Abfälle
 
@@ -293,11 +298,13 @@ Die Gemeinden sorgen für die Wiederverwertung der von ihnen gesammelten wiederv
 
 <sup>1</sup> Wer Baustellenabfälle produziert, muss sie sortieren und dafür sorgen, dass sie soweit als möglich wiederverwertet oder den vom Bundesrecht vorgesehenen Abfallanlagen zugeführt werden.
 
-<sup>2</sup> Wer ein ausgedientes Fahrzeug nicht mehr benutzen will, muss es einem Unternehmen zuführen, das für eine umweltverträgliche Verwertung und Beseitigung eingerichtet ist. 9
+<sup>2</sup> Wer ein ausgedientes Fahrzeug nicht mehr benutzen will, muss es einem Unternehmen zuführen, das für eine umweltverträgliche Verwertung und Beseitigung eingerichtet ist.
 
 ### § 26 Verbotene Beseitigungsarten <a id="art-26"></a>
 
-<sup>1</sup> Es ist verboten, Abfälle liegenzulassen, wegzuwerfen oder an Orten zu lagern, die dafür nicht zugelassen sind.
+9
+
+Es ist verboten, Abfälle liegenzulassen, wegzuwerfen oder an Orten zu lagern, die dafür nicht zugelassen sind.
 
 <sup>2</sup> An Abfallanlagen dürfen keine Abfälle abgegeben werden, die den Bestand, den Betrieb, die Leistungsfähigkeit oder die Umweltverträglichkeit dieser Anlagen beeinträchtigen.
 
@@ -333,11 +340,9 @@ b. die Kontrolle der Anlage und ihrer Schadstoffemissionen jederzeit gewährleis
 
 ### § 28 Zuweisung der Abfälle zu den Abfallanlagen <a id="art-28"></a>
 
-<sup>1</sup> Die kantonale Behörde legt das Einzugsgebiet einer Abfallanlage fest und bestimmt, welche Abfallsorten ihr mit welchen Transportmitteln zugeführt werden 10
+<sup>1</sup> Die kantonale Behörde legt das Einzugsgebiet einer Abfallanlage fest und bestimmt, welche Abfallsorten ihr mit welchen Transportmitteln zugeführt werden dürfen. Sie hört die betroffenen Gemeinden und Betreiberinnen bzw. Betreiber von Abfallanlagen vorher an. 10
 
-dürfen. Sie hört die betroffenen Gemeinden und Betreiberinnen bzw. Betreiber von Abfallanlagen vorher an.
-
-<sup>2</sup> Sie kann bestimmen, dass einer Abfallanlage auch Abfälle aus einem anderen Einzugsgebiet zugeführt werden, namentlich wenn:
+Sie kann bestimmen, dass einer Abfallanlage auch Abfälle aus einem anderen Einzugsgebiet zugeführt werden, namentlich wenn:
 
 a. eine andere Anlage überlastet oder ausgefallen ist,
 
@@ -411,7 +416,7 @@ e. Bodenerosion und Bodenschwund.
 
 ### § 35 Erhaltung der Bodenfruchtbarkeit <a id="art-35"></a>
 
-Der Kanton kann Massnahmen der landwirtschaftlichen Betriebe und der 12
+<sup>1</sup> Der Kanton kann Massnahmen der landwirtschaftlichen Betriebe und der 12
 
 gewerbsmässigen Gärtnereien, die der langfristigen Erhaltung der Bodenfruchtbarkeit dienen, aber eine Verschlechterung der Betriebsrechnung zur Folge haben, finanziell abgelten. Dazu gehören insbesondere Beiträge an die Einführung des biologischen Landbaus.
 
@@ -445,11 +450,13 @@ e. Indikatoren zur Beurteilung des Bodenlebens.
 
 ### § 38 Schneeräumung, Bekämpfung von Glatteis <a id="art-38"></a>
 
-Der Regierungsrat kann Gebiete bezeichnen, in denen die Verwendung von bestimmten Auftaumitteln zur Schneeräumung und zur Bekämpfung von Glatteis im Interesse der Erhaltung der Bodenfruchtbarkeit oder der Vegetation verboten ist. 13
+Der Regierungsrat kann Gebiete bezeichnen, in denen die Verwendung von bestimmten Auftaumitteln zur Schneeräumung und zur Bekämpfung von Glatteis im Interesse der Erhaltung der Bodenfruchtbarkeit oder der Vegetation verboten ist.
 
 ### § 39 Altlasten und Bodensanierung <a id="art-39"></a>
 
-<sup>1</sup> Die kantonale Behörde ordnet die Sanierung von Altlasten und Bodenverunreinigungen an, die eine Gefahr für Mensch oder Umwelt darstellen. Ist nach dem Stand der Technik keine Sanierung möglich, so ordnet die Behörde Massnahmen an, welche für die bestmögliche Zurückhaltung der Schadstoffe an Ort sorgen.
+<sup>1</sup> Die kantonale Behörde ordnet die Sanierung von Altlasten und Bodenverunreinigungen an, die eine Gefahr für Mensch oder Umwelt darstellen. Ist nach 13
+
+dem Stand der Technik keine Sanierung möglich, so ordnet die Behörde Massnahmen an, welche für die bestmögliche Zurückhaltung der Schadstoffe an Ort sorgen.
 
 <sup>2</sup> Die Sanierung ist Aufgabe der Verursacherinnen und Verursacher. Können diese nicht ermittelt werden oder sind sie zahlungsunfähig, so übernimmt der Kanton die Sanierung.
 
@@ -475,9 +482,9 @@ Der Regierungsrat kann Gebiete bezeichnen, in denen die Verwendung von bestimmte
 
 ### § 42 Forschung und Entwicklung <a id="art-42"></a>
 
-<sup>1</sup> Der Kanton fördert die Forschung im Bereich des Umweltschutzes mit Beiträgen oder mit anderen Massnahmen. Er kann von sich aus oder zusammen mit anderen öffentlichen oder privaten Institutionen Forschungsarbeiten in Auftrag geben. 14
+<sup>1</sup> Der Kanton fördert die Forschung im Bereich des Umweltschutzes mit Beiträgen oder mit anderen Massnahmen. Er kann von sich aus oder zusammen mit anderen öffentlichen oder privaten Institutionen Forschungsarbeiten in Auftrag geben.
 
-Der Kanton kann die Entwicklung und Einführung neuer Technologien, die zur Entlastung der Umwelt und insbesondere zur Abfallvermeidung führen, mit Beiträgen oder anderen Massnahmen unterstützen.
+<sup>2</sup> Der Kanton kann die Entwicklung und Einführung neuer Technologien, die zur Entlastung der Umwelt und insbesondere zur Abfallvermeidung führen, mit Beiträgen oder anderen Massnahmen unterstützen. 14
 
 ### § 43 Raumplanung <a id="art-43"></a>
 
@@ -513,11 +520,11 @@ a. übermässige Immissionen durch Geruch, Rauch, Lärm und Ähnliches;
 
 b. Schädigungen des Bodens;
 
-c. unsachgemässe Abfallbeseitigung. 15
+c. unsachgemässe Abfallbeseitigung.
 
-Sie führen Ermittlungen über den Sachverhalt durch, insbesondere über die Häufigkeit und Stärke der Immissionen, und stellen im Rahmen ihrer Möglichkeiten den Verursacher fest.
+<sup>2</sup> Sie führen Ermittlungen über den Sachverhalt durch, insbesondere über die Häufigkeit und Stärke der Immissionen, und stellen im Rahmen ihrer Möglichkeiten den Verursacher fest.
 
-<sup>3</sup> Soweit die Gemeinden zuständig sind, treffen sie die nötigen Massnahmen. In den übrigen Fällen leiten sie ihre Feststellungen und Beurteilungen an die zuständige kantonale Behörde weiter.
+<sup>3</sup> Soweit die Gemeinden zuständig sind, treffen sie die nötigen Massnahmen. In den übrigen Fällen leiten sie ihre Feststellungen und Beurteilungen an die zuständige kantonale Behörde weiter. 15
 
 ### § 49 Selbstverpflichtung des Kantons und der Gemeinden <a id="art-49"></a>
 
@@ -557,7 +564,7 @@ e. die mittel- und langfristigen Ziele der Umweltpolitik.
 
 ### § 51 <a id="art-51"></a>
 
-<sup>1</sup> [^art_51-1] Mit Busse wird bestraft : 16
+<sup>1</sup> [^art_51-1] Mit Busse wird bestraft :
 
 a. wer gegen die Auskunftspflicht über gefährliche Anlagen und Lager verstösst oder wesentliche Veränderungen dieser Anlagen und Lager nicht umgehend meldet (§ 5);
 
@@ -567,7 +574,7 @@ c. wer in einer Feuerungs- oder Verbrennungsanlage einen verbotenen Brennstoff e
 
 d. wer verwertbare Abfälle oder Sonderabfälle wiederholt oder in schwerwiegender Weise mit dem Siedlungsabfall vermischt (§§ 20 und 23);
 
-e. wer als Verkäuferin oder Verkäufer Sonderabfälle nicht zurücknimmt (§ 23);
+e. wer als Verkäuferin oder Verkäufer Sonderabfälle nicht zurücknimmt (§ 23); 16
 
 f. wer Siedlungs- oder Sonderabfälle aus Industrie oder Gewerbe nicht nach diesem Gesetz wiederverwertet oder beseitigt (§ 24);
 
@@ -603,9 +610,7 @@ p. wer vorschriftswidrig Auftaumittel verwendet (§ 38).
 
 ### § 52 Änderung des Steuer- und Finanzgesetzes <a id="art-52"></a>
 
-Das Gesetz vom 7. Februar 1974[^art_52-1] über die Staats- und Gemeindesteuern und 17
-
-den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_52-2]
+Das Gesetz vom 7. Februar 1974[^art_52-1] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_52-2]
 
 [^art_52-1]: GS 25.427, SGS 331
 [^art_52-2]: GS 30.802
@@ -620,7 +625,9 @@ Das Baugesetz vom 15. Juni 1967[^art_53-2] wird wie folgt geändert: ...[^art_53
 
 ### § 54 Änderung des Ergänzungsgesetzes zum Felderregulierungsgesetz <a id="art-54"></a>
 
-<sup>5</sup> Das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes vom 2. September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wie folgt geändert: ...[^art_54-1]
+<sup>8</sup> Das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes vom 2. 17
+
+September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wie folgt geändert: ...[^art_54-1]
 
 [^art_54-1]: GS 30.803
 
@@ -651,17 +658,19 @@ Die Gemeinden müssen innert zwei Jahren nach Inkrafttreten dieses Gesetzes Regl
 
 <sup>2</sup> Die bereits initialisierten Verhandlungen mit der Basler Chemisch-Pharmazeutischen Industrie sind beförderlich zum Abschluss zu bringen.
 
-<sup>3</sup> Verhandlungsziel muss eine Vereinbarung sein, in welcher - unter Wahrung des Bundesrechts - die Chemisch-Pharmazeutische Industrie 18
+<sup>3</sup> Verhandlungsziel muss eine Vereinbarung sein, in welcher - unter Wahrung des Bundesrechts - die Chemisch-Pharmazeutische Industrie
 
 a. ein klares Bekenntnis zum Trinkwasserschutz sowie zu einer möglichst hohen Beteiligung an der Finanzierung der notwendigen Untersuchungen und risikogerechten Sanierung bei den Muttenzer Deponien ablegt, und
 
 b. sich verpflichtet, einen Fonds für Härtefälle bereitzustellen zur Entlastung von Kleinen und Mittleren Unternehmen sowie von privaten Haus- und Grundeigentümern, für welche die Kosten einer notwendigen Untersuchung und einer risikogerechten Sanierung der Muttenzer Deponien zu einem Härtefall führen.
 
-### 1
+### 5
 
 #### § 57 Inkrafttreten <a id="art-57"></a>
 
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes , nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Artikel 37 des Bundesgesetzes vom 7. Oktober 1983[^art_57-1] über den Umweltschutz der Genehmigung unterliegen.[^art_57-2]
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes , nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Artikel 37 des Bun- 18
+
+desgesetzes vom 7. Oktober 1983[^art_57-1] über den Umweltschutz der Genehmigung unterliegen.[^art_57-2]
 
 [^art_57-1]: SR 814.01
 [^art_57-2]: Vom Bundesrat am 24. Oktober 1991 genehmigt.
@@ -686,6 +695,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 07.02.2013 | 38.237 | 01.01.2014 | wg. Feuerwehrgesetz |
 | 22.09.2011 | 37.801 | 01.02.2012 | wg. Deponien Muttenz |
 | 21.02.2008 | 36.832 | 01.01.2009 | LRV 2007-151 |
 | 13.12.2006 | 36.89 | 01.05.2007 |
@@ -695,6 +705,6 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 <sup>2</sup> GS 29.276, SGS 100
 
-<sup>5</sup> GS 19.363, SGS 515 B
+<sup>8</sup> GS 19.363, SGS 515 B
 
-<sup>1</sup> Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.
+<sup>5</sup> Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.

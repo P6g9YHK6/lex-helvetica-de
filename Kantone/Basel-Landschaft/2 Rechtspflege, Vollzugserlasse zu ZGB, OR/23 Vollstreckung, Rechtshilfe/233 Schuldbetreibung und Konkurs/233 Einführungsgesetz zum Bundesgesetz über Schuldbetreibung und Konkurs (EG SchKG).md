@@ -4,12 +4,14 @@ nr: "233"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EG SchKG"
 link: "https://bl.clex.ch/app/de/texts_of_law/233"
-version_date: "2011-01-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "1996-09-19"
 in_force_since: "2005-08-01"
 source_format: "pdf"
 ---
+
+1
 
 # Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)[^preamble-1]
 
@@ -24,33 +26,19 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ## A. Organisatorische Bestimmungen
 
-### § 1 Betreibungs- und Konkurskreise <a id="art-1"></a>
+### § 1[^art_1-1] Betreibungs- und Konkurskreis <a id="art-1"></a>
 
-<sup>1</sup> Der Kanton ist in die folgenden sechs Betreibungs- und Konkurskreise eingeteilt:
+Das Gebiet des Kantons Basel-Landschaft bildet einen Betreibungs- und Konkurskreis.
 
-a. Arlesheim
+[^art_1-1]: Fassung vom 22. März 2012 (GS 37.1079), in Kraft seit 1. Januar 2014.
 
-b. Binningen
+### § 2[^art_2-1] Betreibungs- und Konkursamt <a id="art-2"></a>
 
-c. Laufen
+<sup>1</sup> Das Betreibungs- und Konkursamt Basel-Landschaft ist eine Hauptabteilung der Zivilrechtsverwaltung.
 
-d. Liestal
+<sup>2</sup> Die Sicherheitsdirektion ist zuständig für die Verwahrung, Versteigerung und Verwertung von Fahrnisgegenständen aus Pfändungs- und Konkursmassen, soweit diese nicht durch das Betreibungs- und Konkursamt durchgeführt werden. Das Nähere regelt der Regierungsrat.
 
-e. Sissach
-
-f. Waldenburg
-
-<sup>2</sup> Die Betreibungs- und Konkurskreise entsprechen den Bezirksschreiberei- Bezirken.
-
-### § 2 Betreibungsamt, Konkursamt <a id="art-2"></a>
-
-<sup>1</sup> In jedem Kreis befinden sich ein Betreibungsamt und ein Konkursamt. Beide sind Abteilungen der Bezirksschreiberei.
-
-<sup>2</sup> Der Regierungsrat kann innerhalb des Bezirksschreiberei-Bezirkes das Betreibungs- und das Konkursamt zusammenlegen.
-
-<sup>3</sup> Die Justiz-, Polizei- und Militärdirektion ist zuständig für die Verwahrung, Versteigerung und Verwertung von Fahrnisgegenständen aus Pfändungs- und Konkursmassen, soweit diese nicht durch die Betreibungs- und Konkursämter durchgeführt werden. Das Nähere regelt der Regierungsrat.[^art_2-1]
-
-[^art_2-1]: Ergänzung vom 16. November 2006 (GS 36.213), in Kraft seit 1. August 2007.
+[^art_2-1]: Fassung vom 22. März 2012 (GS 37.1079), in Kraft seit 1. Januar 2014.
 
 ### § 2a[^art_2a-1] Elektronische Führung der Register und Zugriffe <a id="art-2a"></a>
 
@@ -62,17 +50,15 @@ f. Waldenburg
 
 [^art_2a-1]: Ergänzung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
 
-### § 3 Ausstand <a id="art-3"></a>
+### § 3[^art_3-1] Ausstand <a id="art-3"></a>
 
-<sup>1</sup> Befindet sich eine Person des Betreibungs- oder Konkursamtes im Ausstand, so weist die Leitung der Bezirksschreiberei dieses Verfahren einer anderen Person des gleichen Amtes zu.
+<sup>1</sup> Befindet sich eine Person des Betreibungs- oder Konkursamtes im Ausstand, so weist die Leitung der Zivilrechtsverwaltung dieses Verfahren einer anderen Person des Amtes zu. Über streitige Ausstandsbegehren entscheidet die Aufsichtsbehörde.
 
-<sup>2</sup> Wenn die Zuweisung an eine andere Person des gleichen Amtes nicht möglich ist, überträgt die administrative Aufsichtsbehörde die Behandlung dieses Verfahrens dem Amt eines anderen Kreises.
+[^art_3-1]: Fassung vom 22. März 2012 (GS 37.1079), in Kraft seit 1. Januar 2014.
 
-<sup>3</sup> Über streitige Ausstandsbegehren entscheidet die administrative Aufsichtsbehörde.
+### § 4 [^art_4-1] <a id="art-4"></a>
 
-### § 4 Konkursverfahren durch ein anderes Amt <a id="art-4"></a>
-
-Die administrative Aufsichtsbehörde kann auf Gesuch des örtlich zuständigen Amtes bei besonderen Umständen die Behandlung eines Konkursverfahrens dem Amt eines anderen Kreises übertragen.
+[^art_4-1]: Aufgehoben am 22. März 2012 (GS 37.1079), mit Wirkung ab 1. Januar 2014.
 
 ### § 5[^art_5-1] Bearbeitung durch Private, Regress bei Schäden <a id="art-5"></a>
 
@@ -84,47 +70,21 @@ Die administrative Aufsichtsbehörde kann auf Gesuch des örtlich zuständigen A
 
 <sup>4</sup> Wenn der Kanton für Schäden, welche Private verursacht haben, haftbar gemacht wird, kann er bei Vorliegen eines Verschuldens vollumfänglich auf diese Regress nehmen. Der Regressanspruch verjährt nach einem Jahr ab Kenntnis des Schadens, längstens nach zehn Jahren seit Schadenszufügung.
 
-<sup>5</sup> Regressklagen sind beim Bezirksgericht Liestal einzureichen. Im Übrigen gilt
+<sup>5</sup> Regressklagen sind beim Bezirksgericht Liestal einzureichen. Im Übrigen gilt die Zivilprozessordnung .
 
-<sup>3</sup> die Zivilprozessordnung . 3
+<sup>3</sup>
 
 [^art_5-1]: Fassung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
 
-### § 6 Aufsichtsbehörde <a id="art-6"></a>
+### 5
 
-<sup>1</sup> Die Aufsicht über die Betreibungs- und Konkursämter nach Artikel 13 SchKG[^art_6-1] üben aus:
+#### § 6[^art_6-1] Aufsichtsbehörde <a id="art-6"></a>
 
-a. der Regierungsrat als administrative Aufsichtsbehörde;
+Die Aufsicht über das Betreibungs- und Konkursamt nach Artikel 13 SchKG übt die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts aus.
 
-b.[^art_6-2] die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts als Rechtsmittelbehörde.
+[^art_6-1]: Fassung vom 22. März 2012 (GS 37.1079), in Kraft seit 1. Januar 2014.
 
-<sup>2</sup> Der Regierungsrat ist als administrative Aufsichtsbehörde zuständig für:
-
-a. Erstinstanzliche Entscheide, die das Bundesrecht der Aufsichtsbehörde überträgt;
-
-b. Entscheide über Zuweisung von Verfahren an ein anderes Amt (§ 3 Absatz 2 und § 4 dieses Gesetzes) und über streitige Ausstandsbegehren (§ 3 Absatz 3 dieses Gesetzes);
-
-c. Entscheide über aufsichtsrechtliche Anzeigen und über Disziplinarmassnahmen;
-
-d. Erlass von Weisungen;
-
-e. Durchführung von Inspektionen.
-
-<sup>3</sup> Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts ist als Rechtsmittelbehörde zuständig für:[^art_6-3]
-
-a. Beurteilung von Beschwerden nach Artikel 17 SchKG;
-
-b.[^art_6-4] Beurteilung von Beschwerden gegen Entscheide des Regierungsrates als administrative Aufsichtsbehörde gemäss § 6 Absatz 2 Buchstaben a und b dieses Gesetzes sowie gegen solche gemäss § 6 Buchstabe c dieses Gesetzes, die eine Disziplinarmassnahme aussprechen. Gegen die übrigen Entscheide des Regierungsrates gemäss § 6 Absatz 2 Buchstabe c ist die Beschwerde an das Kantonsgericht, Abteilung Zivilrecht, nicht zulässig.
-
-<sup>4</sup> Kantonsgericht und Regierungsrat übermitteln einander ihre Entscheide.[^art_6-5]
-
-[^art_6-1]: SR 281.1
-[^art_6-2]: Fassung vom 12. März 2009 (GS 37.104), in Kraft seit 1. Januar 2011.
-[^art_6-3]: Fassung vom 12. März 2009 (GS 37.104), in Kraft seit 1. Januar 2011.
-[^art_6-4]: Fassung vom 12. März 2009 (GS 37.104), in Kraft seit 1. Januar 2011.
-[^art_6-5]: Ergänzung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-
-### § 7[^art_7-1] Depositenanstalten <a id="art-7"></a>
+#### § 7[^art_7-1] Depositenanstalten <a id="art-7"></a>
 
 Depositenanstalt nach Artikel 24 SchKG[^art_7-2] ist jedes dem Bankengesetz[^art_7-3] unterstellte Institut sowie der Kanton.
 
@@ -136,9 +96,7 @@ Depositenanstalt nach Artikel 24 SchKG[^art_7-2] ist jedes dem Bankengesetz[^art
 
 ### § 8 Unvereinbarkeit <a id="art-8"></a>
 
-Leitung und Personal des Betreibungsamtes und des Konkursamtes dürfen nicht 4
-
-Mitglieder der Verwaltungsorgane von Kreditinstituten, Inkasso-Organisationen oder ähnlichen Institutionen sein.
+Leitung und Personal des Betreibungsamtes und des Konkursamtes dürfen nicht Mitglieder der Verwaltungsorgane von Kreditinstituten, Inkasso-Organisationen oder ähnlichen Institutionen sein. 3
 
 ### § 8a[^art_8a-1] Faksimileunterschrift <a id="art-8a"></a>
 
@@ -185,9 +143,9 @@ a. Verfügungen von kantonalen Behörden;
 
 b. Verfügungen von Gemeindebehörden;
 
-c. Verfügungen öffentlich-rechtlicher Körperschaften; 5
+c. Verfügungen öffentlich-rechtlicher Körperschaften;
 
-d. Verfügungen ausserkantonaler Behörden, soweit interkantonale Abkommen dies vorsehen.
+d. Verfügungen ausserkantonaler Behörden, soweit interkantonale Abkommen dies vorsehen. 4
 
 ### § 13 Gepfändete Liegenschaft in einer Katastergemeinde <a id="art-13"></a>
 
@@ -201,17 +159,17 @@ d. Verfügungen ausserkantonaler Behörden, soweit interkantonale Abkommen dies 
 
 ## Personen bei Konkurseinstellung
 
-<sup>1</sup> Zuständige Behörde nach Artikel 230a SchKG[^personen_bei_konkurseinstellung-1] ist für Liegenschaften die Bau- und Umweltschutzdirektion, ansonsten die Justiz-, Polizei- und Militärdirektion.
+<sup>1</sup> Zuständige Behörde nach Artikel 230a SchKG ist für Liegenschaften die Bau- und Umweltschutzdirektion, ansonsten die Sicherheitsdirektion.[^personen_bei_konkurseinstellung-1]
 
 <sup>2</sup> Dem Staat übertragene Vermögenswerte werden der laufenden Rechnung der Finanz- und Kirchendirektion gutgeschrieben.
 
-[^personen_bei_konkurseinstellung-1]: SR 281.1
+[^personen_bei_konkurseinstellung-1]: Fassung vom 22. März 2012 (GS 37.1079), in Kraft seit 1. Januar 2014.
 
 ### § 14[^art_14-1] Richterliche Zuständigkeiten und Verfahren <a id="art-14"></a>
 
-Für die richterlichen Zuständigkeiten und das Verfahren gelten das Einführungsgesetz zur Schweizerischen Zivilprozessordnung[^art_14-2] und die Schweizerische Zivilprozessordnung .
+Für die richterlichen Zuständigkeiten und das Verfahren gelten das Einführungsgesetz zur Schweizerischen Zivilprozessordnung[^art_14-2] und die Schweizerische
 
-<sup>5</sup>
+<sup>5</sup> Zivilprozessordnung .
 
 [^art_14-1]: Fassung vom 23. September 2010 (GS 37.263), in Kraft seit 1. Januar 2011.
 [^art_14-2]: GS 37.256, SGS 221
@@ -235,11 +193,11 @@ Das Gesetz vom 31. August 1891[^art_16-1] betreffend Einführung des Bundesgeset
 
 #### § 17 Inkrafttreten <a id="art-17"></a>
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes . 6
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
 
-Das Gesetz bedarf der Genehmigung des Bundes .
+<sup>2</sup> [^art_17-1] Das Gesetz bedarf der Genehmigung des Bundes .
 
-<sup>1</sup> Vom Bund genehmigt am 21. Januar 1997
+[^art_17-1]: Vom Bund genehmigt am 21. Januar 1997
 
 ## Vademekum
 
@@ -261,6 +219,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 22.03.2012 | 37.1079 | 01/01/2014 | wg. Entlastungspaket 12/15 |
 | 23.09.2010 | 37.256 | 01.01.2011 | mit EG ZPO |
 | 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
 | 16.11.2006 | 36.213 | 01.08.2007 | LRV 2005-052 |
