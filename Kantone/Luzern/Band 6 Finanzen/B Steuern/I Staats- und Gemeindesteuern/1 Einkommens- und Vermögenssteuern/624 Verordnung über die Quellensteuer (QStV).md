@@ -4,7 +4,7 @@ nr: "624"
 title: "Verordnung über die Quellensteuer"
 short: "QStV"
 link: "https://srl.lu.ch/app/de/texts_of_law/624"
-version_date: "2008-08-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2020-06-30"
 in_force_since: "2001-01-01"
@@ -13,40 +13,42 @@ source_format: "pdf"
 
 # Nr. 624 Verordnung über die Quellensteuer 
 
-## vom 8. November 1994* (Stand 1. August 2008)
+## vom 8. November 1994* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 103 Absatz 1, 108 Absatz 3, 114 Absatz 4, 121 Absatz 1, 122 Absatz 2, 123 und 137 Absatz 2 des Steuergesetzes (StG) vom 22. November 1999[^vom_8_november_1994_stand_1_august_2008-1],[^vom_8_november_1994_stand_1_august_2008-2] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 103 Absatz 1, 108 Absatz 3, 114 Absatz 4, 121 Absatz 1, 122 Absatz 2, 123 und 137 Absatz 2 des Steuergesetzes (StG) vom 22. November 1999[^vom_8_november_1994_stand_1_januar_2014-1],[^vom_8_november_1994_stand_1_januar_2014-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_8_november_1994_stand_1_august_2008-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_8_november_1994_stand_1_august_2008-2]: Fassung des Ingresses gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297). 
+[^vom_8_november_1994_stand_1_januar_2014-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_8_november_1994_stand_1_januar_2014-2]: Fassung des Ingresses gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297). 
 
 ## I. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton Luzern 
 
 ### § 1[^art_1-1] Tarifarten <a id="art-1"></a>
 
-<sup>1</sup> Der Steuerabzug wird vorgenommen für a. alleinstehende Steuerpflichtige (Tarif A), b. verheiratete, in rechtlich und tatsächlich ungetrennter Ehe oder eingetragener Partnerschaft lebende Personen und ihnen nach § 57 Absatz 2 StG gleichgestellte Steuerpflichtige (Tarif B),[^art_1-2] c. verheiratete, in rechtlich und tatsächlich ungetrennter Ehe oder eingetragener Partnerschaft lebende Personen, die beide hauptberuflich in der Schweiz erwerbstätig sind (Tarif C),[^art_1-3] d. Steuerpflichtige mit Nebenerwerbseinkünften gemäss § 103 Absatz 2 StG (Tarif D). 2
+<sup>1</sup> Für den Steuerabzug an der Quelle werden die folgenden Tarifcodes den nachstehend aufgeführten Arbeitnehmerinnen und Arbeitnehmern zugewiesen: a. Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben, b. Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist, c. Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen beide Ehegatten erwerbstätig sind, d. Tarifcode D: 1.  Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte, 2
 
-<sup>2</sup> Die Steuerabzüge gemäss Absatz 1a–c werden je nach den Verhältnissen entweder mit der Kirchensteuer oder ohne die Kirchensteuer vorgenommen.
+- 2.  Personen, die von Versicherungen Ersatzeinkünfte nach § 3 beziehen, für diese Einkünfte,
+
+e. Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren nach den §§ 22a–22e besteuert werden, f. Tarifcode F: Grenzgängerinnen und Grenzgängern nach der Vereinbarung vom 3. Oktober 1974[^art_1-2] zwischen der Schweiz und Italien über die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen Grenzgemeinde leben und deren Ehemann oder Ehefrau ausserhalb der Schweiz erwerbstätig ist, g. Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, h. Tarifcode L: Grenzgängerinnen und Grenzgängern nach dem Abkommen vom 11. August 1971[^art_1-3] zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen, i. Tarifcode M: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen, j. Tarifcode N: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen, k. Tarifcode O: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode D erfüllen, l. Tarifcode P: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen.[^art_1-4]
+
+<sup>2</sup> Die Steuerabzüge gemäss Absatz 1a–c sowie g werden je nach den Verhältnissen entweder mit der Kirchensteuer oder ohne die Kirchensteuer vorgenommen.[^art_1-5]
 
 <sup>3</sup> Für die Steuerabzüge gemäss Absatz 1 sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung massgebend.
 
 [^art_1-1]: Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
-[^art_1-2]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
-[^art_1-3]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+[^art_1-2]: SR 0.642.045.43
+[^art_1-3]: SR 0.672.913.62
+[^art_1-4]: Fassung gemäss Änderung vom 14. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 283).
+[^art_1-5]: Fassung gemäss Änderung vom 14. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 283).
 
-### § 2[^art_2-1] Tarifberechnung <a id="art-2"></a>
+### § 2[^art_2-1] <a id="art-2"></a>
 
-<sup>1</sup> Tarife gemäss § 1 Absatz 1a–c werden unter Berücksichtigung der Abzüge nach den §§ 33 Absatz 1a und c, 40 Absatz 1d, f und g sowie 42 Absatz 1a StG berechnet.
+Tarifberechnung Die Dienststelle Steuern des Kantons berechnet innerhalb der Tarifcodes die einzelnen Tarife entsprechend den für die Einkommenssteuer anwendbaren Abzügen und Tarifen. Für die Satzbestimmung werden die regelmässig fliessenden Einkünfte auf ein Jahr umgerechnet. 3
 
-<sup>2</sup> Beim Tarif gemäss § 1 Absatz 1b wird zusätzlich § 57 Absatz 2 StG berücksichtigt.
-
-<sup>3</sup> Beim Tarif gemäss § 1 Absatz 1c werden zusätzlich die Abzüge nach den §§ 40 Absatz 2 und 57 Absatz 2 StG berücksichtigt.
-
-[^art_2-1]: Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
+[^art_2-1]: Fassung gemäss Änderung vom 14. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 283).
 
 ### § 3 Ersatzeinkünfte <a id="art-3"></a>
 
@@ -61,17 +63,23 @@ beschliesst:
 
 ### § 4[^art_4-1] <a id="art-4"></a>
 
-Nebenerwerb Als Nebenerwerb im Sinn von § 103 Absatz 2 StG gilt eine Tätigkeit, bei der die wöchentliche Arbeitszeit weniger als 15 Stunden und das monatliche Bruttoeinkommen weniger als 2000 Franken beträgt.
+Nebenerwerb Als Nebenerwerb im Sinn von § 1 Absatz 1d gelten sämtliche Erwerbstätigkeiten, welche eine quellensteuerpflichtige Person neben ihrer Haupterwerbstätigkeit ausübt. Als Haupterwerb gilt die Tätigkeit, bei welcher das grösste Bruttoeinkommen erzielt wird.
 
-[^art_4-1]: Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
+[^art_4-1]: Fassung gemäss Änderung vom 14. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 283).
+
+### § 4a[^art_4a-1] <a id="art-4a"></a>
+
+Deutsche Grenzgängerinnen und Grenzgänger Die Quellensteuer für deutsche Grenzgängerinnen und Grenzgänger beträgt für die Tarifcodes L, M, N, O und P je 4,5 Prozent der steuerbaren Bruttoeinkünfte. Darin ist ein Bundessteueranteil von 0,5 Prozent, aber kein Kirchensteueranteil enthalten.
+
+[^art_4a-1]: Eingefügt durch Änderung vom 14. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 283).
 
 ### § 5 Nachträgliche ordentliche Veranlagung <a id="art-5"></a>
 
 <sup>1</sup> Betragen die an der Quelle besteuerten Bruttoeinkünfte einer steuerpflichtigen Person mehr als 120000 Franken im Kalenderjahr, wird eine nachträgliche ordentliche Veranlagung für das gesamte Einkommen und Vermögen gemäss § 122 Absatz 2 StG durchgeführt.[^art_5-1]
 
-<sup>2</sup> Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, sind die an der Quelle besteuerten, auf zwölf Monate umgerechneten Bruttoeinkünfte massgebend. 3
+<sup>2</sup> Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, sind die an der Quelle besteuerten, auf zwölf Monate umgerechneten Bruttoeinkünfte massgebend.
 
-<sup>3</sup> Auf die Erhebung der Quellensteuer nach Absatz 1 kann verzichtet werden, wenn der Schuldner der steuerbaren Leistung oder die quellensteuerpflichtige Person hinreichend Sicherheit leistet.[^art_5-2]
+<sup>3</sup> Auf die Erhebung der Quellensteuer nach Absatz 1 kann verzichtet werden, wenn der Schuldner der steuerbaren Leistung oder die quellensteuerpflichtige Person hinreichend Sicherheit leistet.[^art_5-2] 4
 
 [^art_5-1]: Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 [^art_5-2]: Eingefügt durch Änderung vom 28. September 1999, in Kraft seit dem 1. Januar 2000 (G 1999 289).
@@ -103,11 +111,11 @@ Vergütungen aus dem Ausland Erhält eine steuerpflichtige Person Vergütungen v
 
 <sup>1</sup> Anstelle der tatsächlichen Gewinnungskosten kann ein Pauschalabzug von 20 Prozent der Bruttoeinkünfte geltend gemacht werden. Der Nachweis höherer Kosten bleibt vorbehalten.
 
-<sup>2</sup> Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte insgesamt weniger als 300 Franken betragen. 4
+<sup>2</sup> Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte insgesamt weniger als 300 Franken betragen.
 
 ### § 10 <a id="art-10"></a>
 
-Organe juristischer Personen Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte im Kalenderjahr weniger als 300 Franken betragen.
+Organe juristischer Personen Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte im Kalenderjahr weniger als 300 Franken betragen. 5
 
 ### § 11 <a id="art-11"></a>
 
@@ -129,7 +137,7 @@ Hypothekargläubiger Die Steuer wird nicht erhoben, wenn die steuerbaren Einkün
 
 <sup>2</sup> Die Steuer wird nicht erhoben, wenn die Kapitalleistung weniger als 5000 Franken beträgt.
 
-<sup>3</sup> Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn die steuerpflichtige Person a. innerhalb von drei Jahren seit deren Fälligkeit bei der Veranlagungsbehörde einen entsprechenden Antrag stellt und b. dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat. 5
+<sup>3</sup> Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn die steuerpflichtige Person a. innerhalb von drei Jahren seit deren Fälligkeit bei der Veranlagungsbehörde einen entsprechenden Antrag stellt und b. dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat.
 
 [^art_13-1]: Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 
@@ -137,16 +145,21 @@ Hypothekargläubiger Die Steuer wird nicht erhoben, wenn die steuerbaren Einkün
 
 ### § 14 Meldepflichten <a id="art-14"></a>
 
-<sup>1</sup> Verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, die beide hauptberuflich in der Schweiz erwerbstätig sind, sind verpflichtet, ihren Arbeitgebern Kenntnis von der Erwerbstätigkeit ihres Ehegatten zu geben. Dies gilt sinngemäss auch für Personen, die in rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft leben.[^art_14-1]
+<sup>1</sup> Verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, die beide hauptberuflich in der Schweiz erwerbstätig sind, sind verpflichtet, ihren Arbeitgebern Kenntnis von der Erwerbstätigkeit ihres Ehegatten zu geben. Dies gilt sinngemäss auch 6
 
-<sup>2</sup> Das Amt für Migration hat der Dienststelle Steuern [^art_14-2] neu zugezogene erwerbstätige ausländische Personen zu melden.[^art_14-3]
+für Personen, die in rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft leben.[^art_14-1]
+
+<sup>2</sup> Das Amt für Migration hat der Dienststelle Steuern[^art_14-2] neu zugezogene erwerbstätige ausländische Personen zu melden.[^art_14-3]
 
 <sup>3</sup> Die Gemeinden haben der Steuerverwaltung An- und Abmeldung sowie Zivilstandsänderungen erwerbstätiger ausländischer Personen ohne Niederlassungsbewilligung zu melden.[^art_14-4]
+
+<sup>4</sup> Arbeitgeberinnen und Arbeitgeber müssen die Beschäftigung von Personen, die nach den §§ 101, 106 und 107 StG quellensteuerpflichtig sind, der zuständigen Steuerbehörde innert acht Tagen ab Stellenantritt auf dem dafür vorgesehenen Formular melden. Erfolgt die Übermittlung der Quellensteuerabrechnung mittels elektronischem Lohnmeldewesen ELM/QSt, kann die Meldung mit der monatlichen Abrechnung vorgenommen werden.[^art_14-5]
 
 [^art_14-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 [^art_14-2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 14–22 die Bezeichnungen «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt. 
 [^art_14-3]: Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 [^art_14-4]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_14-5]: Eingefügt durch Änderung vom 14. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 283).
 
 ### § 15 Veranlagungsbehörde <a id="art-15"></a>
 
@@ -163,7 +176,7 @@ Hypothekargläubiger Die Steuer wird nicht erhoben, wenn die steuerbaren Einkün
 
 <sup>1</sup> Die Dienststelle Steuern des Kantons bezieht die von ihr gemäss § 15 Absätze 1 und 3 veranlagten Steuern.
 
-<sup>2</sup> Die Bezugsbehörde gemäss § 189 StG bezieht die Quellensteuer gemäss § 110 StG.[^art_16-1] 6
+<sup>2</sup> Die Bezugsbehörde gemäss § 189 StG bezieht die Quellensteuer gemäss § 110 StG.[^art_16-1] 7
 
 [^art_16-1]: Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 
@@ -193,15 +206,13 @@ Erlass Die Dienststelle Steuern kann Schuldnern der steuerbaren Leistung, die de
 
 ### § 20[^art_20-1] <a id="art-20"></a>
 
-Ausserkantonale Steuerpflicht Die Dienststelle Steuern des Kantons kann dem Schuldner oder der Schuldnerin der steuerbaren Leistung im Einvernehmen mit dem gemäss § 116 StG berechtigten Kanton gestatten, für nicht im Kanton Luzern steuerpflichtige Personen die Steuer nach den Bestimmungen des berechtigten Kantons zu erheben und sie diesem direkt zu überweisen.
+Ausserkantonale Steuerpflicht Die Dienststelle Steuern des Kantons kann dem Schuldner oder der Schuldnerin der steuerbaren Leistung im Einvernehmen mit dem gemäss § 116 StG berechtigten Kanton gestatten, für nicht im Kanton Luzern steuerpflichtige Personen die Steuer nach den Bestimmungen des berechtigten Kantons zu erheben und sie diesem direkt zu überweisen. 8
 
 [^art_20-1]: Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 
 ### § 21 Ausserkantonale Steuerschuldner <a id="art-21"></a>
 
-<sup>1</sup> Erhebt ein ausserkantonaler Schuldner der steuerbaren Leistung die Steuer gemäss dieser Verordnung und überweist er die Steuer direkt der Dienststelle Steuern des Kantons, 7
-
-kann er eine Bezugsprovision gemäss dem Ansatz des betreffenden Kantons geltend machen.
+<sup>1</sup> Erhebt ein ausserkantonaler Schuldner der steuerbaren Leistung die Steuer gemäss dieser Verordnung und überweist er die Steuer direkt der Dienststelle Steuern des Kantons, kann er eine Bezugsprovision gemäss dem Ansatz des betreffenden Kantons geltend machen.
 
 <sup>2</sup> Verletzt er seine Verfahrenspflichten, kann die Dienststelle Steuern des Kantons die Bezugsprovision herabsetzen.
 
@@ -222,13 +233,13 @@ kann er eine Bezugsprovision gemäss dem Ansatz des betreffenden Kantons geltend
 [^art_22-1]: Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 [^art_22-2]: Fassung gemäss Änderung vom 19. August 2008, in Kraft seit dem 1. August 2008 (G 2008 356).
 
-## IV. Vereinfachtes Abrechnungsverfahren[^iv_vereinfachtes_abrechnungsverfahren29-1]
+## IV. Vereinfachtes Abrechnungsverfahren[^iv_vereinfachtes_abrechnungsverfahren33-1]
 
-[^iv_vereinfachtes_abrechnungsverfahren29-1]: Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+[^iv_vereinfachtes_abrechnungsverfahren33-1]: Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
 
 ### § 22a[^art_22a-1] <a id="art-22a"></a>
 
-Anwendbares Recht Sofern sich aus den §§ 59a und 101 Absatz 1 StG sowie aus den §§ 22a–22e dieser Verordnung nichts anderes ergibt, gelten die Bestimmungen des Steuergesetzes über die Quellensteuer und die Bestimmungen dieser Verordnung sinngemäss auch für das vereinfachte Abrechnungsverfahren. 8
+Anwendbares Recht Sofern sich aus den §§ 59a und 101 Absatz 1 StG sowie aus den §§ 22a–22e dieser Verordnung nichts anderes ergibt, gelten die Bestimmungen des Steuergesetzes über die Quellensteuer und die Bestimmungen dieser Verordnung sinngemäss auch für das vereinfachte Abrechnungsverfahren. 9
 
 [^art_22a-1]: Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
 
@@ -240,7 +251,7 @@ Besteuerungsgrundlage Die Steuer wird auf der Grundlage des vom Arbeitgeber der 
 
 ### § 22c[^art_22c-1] Ablieferung der Quellensteuer durch den Arbeitgeber <a id="art-22c"></a>
 
-<sup>1</sup> Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV- Ausgleichskasse gelten die Bestimmungen der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947[^art_22c-2]  über das vereinfachte Abrechnungsverfahren sinngemäss.
+<sup>1</sup> Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV- Ausgleichskasse gelten die Bestimmungen der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947[^art_22c-2] über das vereinfachte Abrechnungsverfahren sinngemäss.
 
 <sup>2</sup> Wird die Steuer auf die Mahnung der AHV-Ausgleichskasse hin nicht bezahlt, erstattet diese der Steuerbehörde des Kantons Meldung, in welchem der Arbeitgeber den Sitz oder Wohnsitz hat. Die Steuerbehörde bezieht die Steuer nach den Bestimmungen des Steuergesetzes.
 
@@ -261,7 +272,7 @@ Besteuerungsgrundlage Die Steuer wird auf der Grundlage des vom Arbeitgeber der 
 
 ### § 22e[^art_22e-1] <a id="art-22e"></a>
 
-Bezugsprovision der AHV-Ausgleichskassen Den AHV-Ausgleichskassen wird eine Bezugsprovision von 10 Prozent der abgelieferten Quellensteuern gewährt. 9
+Bezugsprovision der AHV-Ausgleichskassen Den AHV-Ausgleichskassen wird eine Bezugsprovision von 10 Prozent der abgelieferten Quellensteuern gewährt. 10
 
 [^art_22e-1]: Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
 
@@ -269,7 +280,7 @@ Bezugsprovision der AHV-Ausgleichskassen Den AHV-Ausgleichskassen wird eine Bezu
 
 ### § 23 <a id="art-23"></a>
 
-Aufhebung eines Erlasses Die Verordnung über das an der Quelle besteuerte Erwerbseinkommen ausländischer Aufenthalter (Quellensteuerverordnung) vom 29. Dezember 1956[^art_23-1]  wird aufgehoben.
+Aufhebung eines Erlasses Die Verordnung über das an der Quelle besteuerte Erwerbseinkommen ausländischer Aufenthalter (Quellensteuerverordnung) vom 29. Dezember 1956[^art_23-1] wird aufgehoben.
 
 [^art_23-1]: V XV 363 (SRL Nr. 624)
 
