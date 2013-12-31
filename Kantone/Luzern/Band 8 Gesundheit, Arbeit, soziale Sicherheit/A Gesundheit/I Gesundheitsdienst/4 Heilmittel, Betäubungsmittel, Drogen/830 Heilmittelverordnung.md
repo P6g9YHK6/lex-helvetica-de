@@ -3,7 +3,7 @@ canton: "LU"
 nr: "830"
 title: "Heilmittelverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/830"
-version_date: "2013-10-28"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1986-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 830 Heilmittelverordnung 
 
-## vom 28. April 2009* (Stand 28. Oktober 2013)
+## vom 28. April 2009* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 5, 16 Absatz 1d, 31, 35, 36, 37 Absatz 1b, c und e, 38 Absatz 3, 57 Absatz 1 und 58 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_28_oktober_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 5, 16 Absatz 1d, 31, 35, 36, 37 Absatz 1b, c und e, 38 Absatz 3, 57 Absatz 1 und 58 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_januar_2014-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_april_2009_stand_28_oktober_2013-1]: SRL Nr. 800
+[^vom_28_april_2009_stand_1_januar_2014-1]: SRL Nr. 800
 
 ## I. Allgemeine Bestimmungen
 
@@ -148,7 +148,7 @@ Apothekerinnen und Apotheker, die ein verschreibungspflichtiges Arzneimittel (Ab
 
 ### § 17 <a id="art-17"></a>
 
-Detailhandelsbewilligung Wer Arzneimittel der Abgabekategorien A bis D abgibt, benötigt im Sinn von Artikel 30 Absatz 1 des Heilmittelgesetzes eine Detailhandelsbewilligung der Dienststelle Gesundheit beziehungsweise der Dienststelle Lebensmittelkontrolle und Veterinärwesen.
+Detailhandelsbewilligung Wer Arzneimittel der Abgabekategorien A bis D abgibt, benötigt im Sinn von Artikel 30 Absatz 1 des Heilmittelgesetzes eine Detailhandelsbewilligung der Dienststelle Gesundheit beziehungsweise des Veterinärdienstes.
 
 ### § 18 <a id="art-18"></a>
 
@@ -232,7 +232,7 @@ Betriebsbewilligung
 
 <sup>1</sup> Die Dienststelle Gesundheit erteilt die Betriebsbewilligung für eine Privatapotheke, wenn die Führung durch einen Arzt oder eine Ärztin beziehungsweise durch einen Zahnarzt oder eine Zahnärztin mit einer Berufsausübungsbewilligung gewährleistet ist und durch Inspektion festgestellt worden ist, dass die Privatapotheke den Vorschriften von § 30 entspricht.
 
-<sup>2</sup> Tierärztinnen und -ärzte benötigen eine Betriebsbewilligung der Dienststelle Lebensmittelkontrolle und Veterinärwesen.
+<sup>2</sup> Tierärztinnen und -ärzte benötigen eine Betriebsbewilligung des Veterinärdienstes.
 
 <sup>3</sup> Die Betriebsbewilligung lautet auf den verantwortlichen Leiter oder die verantwortliche Leiterin der Privatapotheke. Sie ist nicht übertragbar und kann befristet werden.
 
@@ -240,13 +240,13 @@ Betriebsbewilligung
 
 ### § 29 <a id="art-29"></a>
 
-Pläne Pläne für den Neubau oder den Umbau einer Privatapotheke sind der Dienststelle Gesundheit beziehungsweise der Dienststelle Lebensmittelkontrolle und Veterinärwesen zur Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
+Pläne Pläne für den Neubau oder den Umbau einer Privatapotheke sind der Dienststelle Gesundheit beziehungsweise dem Veterinärdienst zur Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
 
 ### 9
 
 #### § 30 <a id="art-30"></a>
 
-<sup>2</sup> Eine Privatapotheke muss folgende Räume von zweckmässiger Grösse und Einrichtungen aufweisen: a. abschliessbare Räume oder Kästen zur Aufbewahrung von Arzneimitteln, zu denen Unbefugte keinen Zugang haben, b. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel, c. Einrichtungen, in denen Betäubungsmittel und betäubungsmittelähnliche Arzneimittel gesondert und unter Verschluss aufbewahrt werden können.
+a. abschliessbare Räume oder Kästen zur Aufbewahrung von Arzneimitteln, zu denen Unbefugte keinen Zugang haben, b. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel, c. Einrichtungen, in denen Betäubungsmittel und betäubungsmittelähnliche Arzneimittel gesondert und unter Verschluss aufbewahrt werden können.
 
 <sup>3</sup> Für grössere Mengen von Betäubungsmitteln und betäubungsmittelähnlichen Arzneimitteln muss ein Tresor vorhanden sein.
 
@@ -264,15 +264,13 @@ Wahlfreiheit beim Arzneimittelbezug
 
 ### § 32 <a id="art-32"></a>
 
-10
+Die Einzelheiten für Privatapotheken von Therapeutinnen und Therapeuten der Komplementärmedizin richten sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin.
 
 ## 5. Spitalapotheken und Apotheken in Heimen und anderen Institutionen 
 
 ### § 33 <a id="art-33"></a>
 
-<sup>1</sup> Die Dienststelle Gesundheit erteilt die Betriebsbewilligung für Spitalapotheken und Apotheken von Heimen und anderen Institutionen.
-
-<sup>2</sup> Im Übrigen gelten die §§ 20–22 und 25 sinngemäss.
+10
 
 ## 6. Drogerien
 
@@ -292,21 +290,17 @@ Pläne Pläne für den Neubau oder Umbau einer Drogerie sind der Dienststelle Ge
 
 #### § 36 <a id="art-36"></a>
 
-<sup>5</sup> Arzneimittel, Chemikalien und Gifte sind von der übrigen Ware getrennt aufzubewahren. Arzneimittel der Abgabekategorie D dürfen nicht in der Selbstbedienung angeboten werden.
-
-<sup>6</sup> Die zum Betrieb einer Drogerie erforderlichen Einrichtungsgegenstände, wie Apparate, Behälter und Geräte, müssen in genügender Zahl und zweckmässiger Form vorhanden sein.
-
-### Bezeichnung
-
 #### § 37 <a id="art-37"></a>
+
+Bezeichnung
 
 <sup>1</sup> Jede Drogerie muss als Drogerie bezeichnet werden. Bezeichnungen wie Drugstore oder Medizinaldrogerie sind verboten. Die Bezeichnung Drogerie darf insbesondere auf Briefköpfen und Drucksachen nicht fehlen.
 
 <sup>2</sup> Der Name des Bewilligungsinhabers oder der Bewilligungsinhaberin muss an der Drogerie gut sichtbar angebracht sein.
 
-### Anwesenheitspflicht
-
 #### § 38 <a id="art-38"></a>
+
+Anwesenheitspflicht
 
 <sup>1</sup> Der verantwortliche Leiter oder die verantwortliche Leiterin einer Drogerie muss in der Regel während der Öffnungszeiten des Betriebs anwesend sein.
 
@@ -314,30 +308,32 @@ Pläne Pläne für den Neubau oder Umbau einer Drogerie sind der Dienststelle Ge
 
 <sup>3</sup> Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
 
-### Tätigkeitsbereich
-
 #### § 39 <a id="art-39"></a>
 
-Der Tätigkeitsbereich der Drogistinnen und Drogisten, die eine Drogerie leiten, richtet sich nach § 19 der Verordnung über die anderen bewilligungspflichtige Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten.
+Tätigkeitsbereich Der Tätigkeitsbereich der Drogistinnen und Drogisten, die eine Drogerie leiten, richtet sich nach § 19 der Verordnung über die anderen bewilligungspflichtige Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten.
 
 #### § 40 <a id="art-40"></a>
 
-12
+Abgabe aller nicht verschreibungspflichtigen Arzneimittel Die Abgabe aller nicht verschreibungspflichtigen Arzneimittel durch eidgenössisch diplomierte Drogistinnen und Drogisten richtet sich nach § 58 Absätze 2a und 3 des Gesundheitsgesetzes.
 
 ## IV. Schlussbestimmungen
 
 ### § 41 <a id="art-41"></a>
 
-Strafbestimmungen Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6 Absatz 1, 7, 8 Absätze 1 und 2, 10–23, 25, 26, 27 Absatz 1, 28–31 und 33–38 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+12
 
-### § 42 <a id="art-42"></a>
+### Bisherige Bewilligungen
 
-Bisherige Bewilligungen Die vor dem Inkrafttreten dieser Verordnungen erteilten Bewilligungen bleiben in Kraft, soweit die Gesetzgebung nichts anderes vorsieht.
+#### § 42 <a id="art-42"></a>
 
-### § 43 <a id="art-43"></a>
+Die vor dem Inkrafttreten dieser Verordnungen erteilten Bewilligungen bleiben in Kraft, soweit die Gesetzgebung nichts anderes vorsieht.
 
-Aufhebung eines Erlasses Die Heilmittelverordnung vom 17. Dezember 1985[^art_43-1] wird aufgehoben.
+### Aufhebung eines Erlasses
+
+#### § 43 <a id="art-43"></a>
+
+Die Heilmittelverordnung vom 17. Dezember 1985[^art_43-1] wird aufgehoben.
 
 [^art_43-1]: G 1985 239 (SRL Nr. 830)
 
-### § 44 <a id="art-44"></a>
+#### § 44 <a id="art-44"></a>
