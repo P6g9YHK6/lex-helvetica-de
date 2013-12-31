@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [823.1](823.1%20Gesetz%20%C3%BCber%20die%20Hilfe%20und%20Pflege%20zu%20Hause%20%28HPflG%29.md) | Gesetz über die Hilfe und Pflege zu Hause | HPflG | 2006-01-01 | 2011-01-01 |
+| [823.1](823.1%20Gesetz%20%C3%BCber%20die%20Hilfe%20und%20Pflege%20zu%20Hause%20%28HPflG%29.md) | Gesetz über die Hilfe und Pflege zu Hause | HPflG | 2006-01-01 | 2014-01-01 |
 | [823.11](823.11%20Reglement%20%C3%BCber%20die%20Hilfe%20und%20Pflege%20zu%20Hause%20%28HPflR%29.md) | Reglement über die Hilfe und Pflege zu Hause | HPflR | 2006-01-01 | 2011-01-01 |
 | [823.112](823.112%20Verordnung%20GSD%20%C3%BCber%20die%20Einsatzzeiten%20der%20Dienste%20f%C3%BCr%20Hilfe%20und%20Pflege%20zu%20Hause.md) | Verordnung GSD über die Einsatzzeiten der Dienste für Hilfe und Pflege zu Hause |  | 2006-04-01 | 2006-04-01 ([FR 2006_013](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1205/pdf_file)) |
 | [823.12](823.12%20Verordnung%20%C3%BCber%20die%20Pauschalentsch%C3%A4digung%20f%C3%BCr%20die%20Hilfe%20und%20Pflege%20zu%20Hause.md) | Verordnung über die Pauschalentschädigung für die Hilfe und Pflege zu Hause |  | 2006-01-01 | 2008-01-01 ([FR 2008_108](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1245/pdf_file)) |
