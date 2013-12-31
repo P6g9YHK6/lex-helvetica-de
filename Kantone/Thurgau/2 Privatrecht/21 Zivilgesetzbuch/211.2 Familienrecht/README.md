@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.24](211.24%20Verordnung%20des%20Obergerichts%20zum%20Kindes-%20und%20Erwachsenenschutz.md) | Verordnung des Obergerichts zum Kindes- und Erwachsenenschutz | Kindes- und Erwachsenenschutzverordnung, KESV | 2013-01-01 | 2013-01-01 |
+| [211.24](211.24%20Verordnung%20des%20Obergerichts%20zum%20Kindes-%20und%20Erwachsenenschutz.md) | Verordnung des Obergerichts zum Kindes- und Erwachsenenschutz | Kindes- und Erwachsenenschutzverordnung, KESV | 2013-01-01 | 2014-01-01 |
