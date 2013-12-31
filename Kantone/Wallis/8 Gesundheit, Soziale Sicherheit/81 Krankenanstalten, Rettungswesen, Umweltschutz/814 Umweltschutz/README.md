@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [814.1](814.1%20Gesetz%20%C3%BCber%20den%20Umweltschutz%20%28kUSG%29.md) | Gesetz über den Umweltschutz | kUSG | 2006-03-31 | 2014-01-01 |
 | [814.100](814.100%20Reglement%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28RUVP%29.md) | Reglement über die Umweltverträglichkeitsprüfung | RUVP | 1997-01-01 | 2012-02-08 |
-| [814.101](814.101%20Beschluss%20%C3%BCber%20die%20Anwendung%20der%20Bundesverordnung%20%C3%BCber%20den%20Schutz%20vor%20St%C3%B6rf%C3%A4llen.md) | Beschluss über die Anwendung der Bundesverordnung über den Schutz vor Störfällen |  | 2005-09-09 | 2005-09-09 |
+| [814.101](814.101%20Beschluss%20betreffend%20die%20Anwendung%20der%20Bundesverordnung%20%C3%BCber%20den%20Schutz%20vor%20St%C3%B6rf%C3%A4llen.md) | Beschluss betreffend die Anwendung der Bundesverordnung über den Schutz vor Störfällen |  | 2005-09-09 | 2014-01-01 |
 | [814.102](814.102%20Beschluss%20%C3%BCber%20das%20Abfallverbrennen%20im%20Freien.md) | Beschluss über das Abfallverbrennen im Freien |  | 2007-07-06 | 2007-07-06 |
 | [814.103](814.103%20Beschluss%20%C3%BCber%20den%20Wintersmog.md) | Beschluss über den Wintersmog |  | 2006-12-22 | 2006-12-22 |
 | [814.104](814.104%20Beschluss%20%C3%BCber%20die%20Kosten%20und%20Geb%C3%BChren%20f%C3%BCr%20Verrichtungen%20im%20Umweltbereich.md) | Beschluss über die Kosten und Gebühren für Verrichtungen im Umweltbereich |  | 1991-04-01 | 1991-04-01 |
