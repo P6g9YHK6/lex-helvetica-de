@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [143.11](143.11%20Personalverordnung%20%28PersV%29.md) | Personalverordnung | PersV | 2013-01-01 | 2014-01-01 ([SG 2014-046](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1465/pdf_file)) |
 | [143.2](143.2%20Besoldungsverordnung%20%28BesV%29.md) | Besoldungsverordnung | BesV | 2005-07-01 | 2012-06-01 |
 | [143.21](143.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Besoldungsverordnung%20f%C3%BCr%20Magistratspersonen.md) | Kantonsratsbeschluss über die Genehmigung der Besoldungsverordnung für Magistratspersonen |  | 1989-01-01 | 2014-01-01 ([SG 2014-001](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1420/pdf_file)) |
+| [143.210](143.210%20Besoldungsverordnung%20f%C3%BCr%20Magistratspersonen%20%28BesVMP%29.md) | Besoldungsverordnung für Magistratspersonen | BesVMP | 2014-01-01 | 2014-01-01 ([SG 2014-002](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1421/pdf_file)) |
 | [143.23](143.23%20Verordnung%20%C3%BCber%20die%20Bemessung%20des%20Lohns%20des%20Staatspersonals%20im%20Jahr%202014.md) | Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2014 |  | 2006-01-01 | 2014-01-01 ([SG 2014-003](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1422/pdf_file)) |
 | [143.28](143.28%20Verordnung%20%C3%BCber%20die%20Beteiligung%20der%20Versicherten%20an%20der%20Ausfinanzierung%20der%20St.Galler%E2%80%A6%20%28AusfV%29.md) | Verordnung über die Beteiligung der Versicherten an der Ausfinanzierung der St.Galler Pensionskasse | AusfV | 2014-01-01 | 2014-01-01 ([SG 2014-004](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1423/pdf_file)) |
 | [143.4](143.4%20Erg%C3%A4nzende%20Verordnung%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Mittelschul-Lehrpersonen%20%28EVA-MS%29.md) | Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen | EVA-MS | 2005-08-01 | 2013-08-01 |
