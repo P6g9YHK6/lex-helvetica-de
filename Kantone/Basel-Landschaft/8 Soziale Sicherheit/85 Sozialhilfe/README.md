@@ -23,4 +23,4 @@
 | [850.14](850.14%20Verordnung%20%C3%BCber%20die%20Bewilligung%20und%20Beaufsichtigung%20von%20Heimen%20%28Heimverordnung%29.md) | Verordnung über die Bewilligung und Beaufsichtigung von Heimen | Heimverordnung | 2003-07-01 | 2013-01-01 |
 | [850.15](850.15%20Verordnung%20%C3%BCber%20die%20Kinder-%20und%20Jugendhilfe.md) | Verordnung über die Kinder- und Jugendhilfe |  | 2006-01-01 | 2014-01-01 |
 | [850.16](850.16%20Verordnung%20%C3%BCber%20die%20Behindertenhilfe.md) | Verordnung über die Behindertenhilfe |  | 2006-05-01 | 2013-01-01 |
-| [850.19](850.19%20Kantonale%20Asylverordnung%20%28kAV%29.md) | Kantonale Asylverordnung | kAV | 2006-04-01 | 2012-01-01 |
+| [850.19](850.19%20Kantonale%20Asylverordnung%20%28kAV%29.md) | Kantonale Asylverordnung | kAV | 2006-04-01 | 2014-01-01 |
