@@ -32,7 +32,7 @@
 | [172.431](172.431%20Spesenreglement.md) | Spesenreglement |  | 2005-08-01 | 2011-01-01 |
 | [172.432](172.432%20Reglement%20welches%20die%20verschiedenen%20Spesen-%20und%20Reiseentsch%C3%A4digungen%20f%C3%BCr%20die%20Arbeiter%E2%80%A6.md) | Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt |  | 2005-01-01 | 2011-01-01 |
 | [172.433](172.433%20Beschluss%20%C3%BCber%20die%20Kommissionsentsch%C3%A4digungen.md) | Beschluss über die Kommissionsentschädigungen |  | 1999-07-01 | 2008-01-01 |
-| [172.5](172.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Vorsorgeeinrichtungen.md) | Gesetz über die staatlichen Vorsorgeeinrichtungen |  | 2007-01-01 | 2012-01-01 |
+| [172.5](172.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Vorsorgeeinrichtungen.md) | Gesetz über die staatlichen Vorsorgeeinrichtungen |  | 2007-01-01 | 2014-01-01 |
 | [172.510](172.510%20Reglement%20%C3%BCber%20die%20Delegiertenversammlung%20der%20PKWAL.md) | Reglement über die Delegiertenversammlung der PKWAL |  | 2010-01-01 | 2010-01-01 |
 | [172.520](172.520%20Beschluss%20%C3%BCber%20die%20Bestimmung%20der%20Ausgangsdeckungsgrade%20der%20PKWAL%20und%20der%20Bildung%20einer%E2%80%A6.md) | Beschluss über die Bestimmung der Ausgangsdeckungsgrade der PKWAL und der Bildung einer Wertschwankungsreserve |  | 2013-12-31 | 2013-12-31 |
 | [172.6](172.6%20Gesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20und%20die%20Verwaltungsrechtspflege%20%28VVRG%29.md) | Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege | VVRG | 2001-01-01 | 2011-01-01 |
