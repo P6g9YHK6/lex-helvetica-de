@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [810.30](810.30%20Bundesgesetz%20%C3%BCber%20die%20Forschung%20am%20Menschen%20%28Humanforschungsgesetz%2C%20HFG%29.md) | Bundesgesetz vom 30. September 2011 über die Forschung am Menschen (Humanforschungsgesetz, HFG) | HFG | 2014-01-01 | 2014-01-01 ([AS 2013 3215](https://fedlex.data.admin.ch/eli/oc/2013/617)) |
 | [810.301](810.301%20Verordnung%20%C3%BCber%20die%20Humanforschung%20mit%20Ausnahme%20der%20klinischen%E2%80%A6%20%28Humanforschungsverordnung%2C%20HFV%29.md) | Verordnung vom 20. September 2013 über die Humanforschung mit Ausnahme der klinischen Versuche (Humanforschungsverordnung, HFV) | HFV | 2014-01-01 | 2014-01-01 ([AS 2013 3381](https://fedlex.data.admin.ch/eli/oc/2013/642)) |
+| [810.305](810.305%20Verordnung%20%C3%BCber%20klinische%20Versuche%20in%20der%20Humanforschung%20%28Verordnung%20%C3%BCber%20klinische%20Versuche%3B%20KlinV%29.md) | Verordnung über klinische Versuche in der Humanforschung (Verordnung über klinische Versuche; KlinV) |  | 2014-01-01 | 2014-01-01 ([AS 2013 3407](https://fedlex.data.admin.ch/eli/oc/2013/643)) |
 | [810.308](810.308%20Organisationsverordnung%20zum%20Humanforschungsgesetz%20%28Organisationsverordnung%20HFG%2C%20OV-HFG%29.md) | Organisationsverordnung vom 20. September 2013 zum Humanforschungsgesetz (Organisationsverordnung HFG, OV-HFG) | OV-HFG | 2014-01-01 | 2014-01-01 ([AS 2013 3455](https://fedlex.data.admin.ch/eli/oc/2013/644)) |
 | [810.31](810.31%20Bundesgesetz%20%C3%BCber%20die%20Forschung%20an%20embryonalen%20Stammzellen%20%28Stammzellenforschungsgesetz%2C%20StFG%29.md) | Bundesgesetz vom 19. Dezember 2003 über die Forschung an embryonalen Stammzellen (Stammzellenforschungsgesetz, StFG) | StFG | 2005-03-01 | 2014-01-01 ([AS 2013 3215](https://fedlex.data.admin.ch/eli/oc/2013/617)) |
 | [810.311](810.311%20Verordnung%20%C3%BCber%20die%20Forschung%20an%20embryonalen%20Stammzellen%20%28Stammzellenforschungsverordnung%2C%20VStFG%29.md) | Verordnung vom 2. Februar 2005 über die Forschung an embryonalen Stammzellen (Stammzellenforschungsverordnung, VStFG) | VStFG | 2005-03-01 | 2012-04-01 ([AS 2012 1201](https://fedlex.data.admin.ch/eli/oc/2012/178)) |
