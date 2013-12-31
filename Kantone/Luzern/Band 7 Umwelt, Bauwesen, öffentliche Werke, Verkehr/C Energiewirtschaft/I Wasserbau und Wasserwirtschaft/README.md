@@ -15,4 +15,4 @@
 | [768](768%20Beschluss%20%C3%BCber%20Sicherheitsmassnahmen%20auf%20zugefrorenen%20Seen.md) | Beschluss über Sicherheitsmassnahmen auf zugefrorenen Seen |  | 1977-01-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [770](770%20Wassernutzungs-%20und%20Wasserversorgungsgesetz%20%28WNVG%29.md) | Wassernutzungs- und Wasserversorgungsgesetz | WNVG | 2005-01-01 | 2013-07-01 ([LU 2013-40](https://srl.lu.ch/api/de/change_documents/file_dictionaries/91/pdf_file)) |
 | [771](771%20Wassernutzungs-%20und%20Wasserversorgungsverordnung%20%28WNVV%29.md) | Wassernutzungs- und Wasserversorgungsverordnung | WNVV | 2004-04-01 | 2013-07-01 ([LU 2013-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/100/pdf_file)) |
-| [760a](760a%20Wasserbauverordnung%20%28WBV%29.md) | Wasserbauverordnung | WBV | 2004-04-01 | 2008-01-01 ([LU 2007-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
+| [760a](760a%20Wasserbauverordnung%20%28WBV%29.md) | Wasserbauverordnung | WBV | 2004-04-01 | 2014-01-01 |
