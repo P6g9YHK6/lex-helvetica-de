@@ -3,38 +3,39 @@ canton: "LU"
 nr: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11690"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Reglement"
 in_force_since: "2008-02-01"
 source_format: "pdf"
 ---
 
-# Nr. 822d Tarifreglement für die Luzerner Psychiatrie 
+# Nr. 822d Tarifreglement für die Luzerner Psychiatrie
 
-## vom 18. Januar 2008* (Stand 1. Januar 2013)
+## vom 18. Januar 2008 (Stand 1. Januar 2014)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_januar_2013-1],[^vom_18_januar_2008_stand_1_januar_2013-2]
+gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_januar_2014-1], *
 
 beschliesst:
 
-[^vom_18_januar_2008_stand_1_januar_2013-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_18_januar_2008_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408). 
+[^vom_18_januar_2008_stand_1_januar_2014-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 64 
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### §
 
-Inhalt Das Reglement regelt die Tarife und Preise für die stationäre und die ambulante Behandlung von Patientinnen und Patienten in der Luzerner Psychiatrie.
+1 Inhalt
+
+<sup>1</sup> Das Reglement regelt die Tarife und Preise für die stationäre und die ambulante Behandlung von Patientinnen und Patienten in der Luzerner Psychiatrie.
 
 ### § 2 <a id="art-2"></a>
 
 2
 
-### § 3 <a id="art-3"></a>
+### §
 
-Arztwahl und Hospitalisation
+3 Arztwahl und Hospitalisation
 
 <sup>1</sup> Privat oder halbprivat versicherte Patientinnen und Patienten werden in der Regel durch den Chefarzt oder die Chefärztin, den Leitenden Arzt oder die Leitende Ärztin oder durch ihre Stellvertretung behandelt.
 
@@ -46,72 +47,115 @@ Arztwahl und Hospitalisation
 
 <sup>5</sup> Für die Arztwahl und Hospitalisation von Selbstzahlerinnen und Selbstzahlern gelten die Sonderregelungen der Direktion.
 
-### § 4 <a id="art-4"></a>
+### 3
 
-Versicherungsdeckung und Kostengutsprache
+#### §
+
+4 Versicherungsdeckung und Kostengutsprache
 
 <sup>1</sup> Jeder Patient und jede Patientin hat bei Klinikeintritt beziehungsweise beim Beginn der ambulanten Behandlung einen aktuellen Versicherungsausweis und einen gültigen persönlichen Ausweis mitzubringen. Als persönlicher Ausweis gilt die Identitätskarte, der Ausländerausweis oder die Aufenthaltsbewilligung.
 
-<sup>2</sup> Die Verwaltung der Luzerner Psychiatrie (im Folgenden Verwaltung genannt) meldet den Klinikeintritt beziehungsweise den Beginn der ambulanten Behandlung und die Behandlungsklasse umgehend dem Versicherer gemäss dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^art_4-1].
+<sup>2</sup> Die Verwaltung der Luzerner Psychiatrie (im Folgenden Verwaltung genannt) meldet den Klinikeintritt beziehungsweise den Beginn der ambulanten Behandlung und die Behandlungsklasse umgehend dem Versicherer gemäss dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^x-1].
 
-<sup>3</sup> Patientinnen und Patienten, für die ein anderer Kostenträger, wie zum Beispiel ein Versicherer gemäss dem Bundesgesetz über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG) vom 2. April 1908[^art_4-2], aufkommen muss, haben rechtzeitig vor dem Klinikeintritt beziehungsweise vor Beginn der ambulanten Behandlung eine entsprechende schriftliche Kostengutsprache einzuholen. Sie ist so bald als möglich, spätestens beim Klinikeintritt beziehungsweise beim Beginn der ambulanten Behandlung, der Verwaltung einzureichen.
-
-<sup>3</sup> <sup>SR 832.10</sup>
-
-<sup>4</sup> <sup>SR 221.229.1</sup> 3
+<sup>3</sup> Patientinnen und Patienten, für die ein anderer Kostenträger, wie zum Beispiel ein Versicherer gemäss dem Bundesgesetz über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG) vom 2. April 1908<sup>3</sup>, aufkommen muss, haben rechtzeitig vor dem Klinikeintritt beziehungsweise vor Beginn der ambulanten Behandlung eine entsprechende schriftliche Kostengutsprache einzuholen. Sie ist so bald als möglich, spätestens beim Klinikeintritt beziehungsweise beim Beginn der ambulanten Behandlung, der Verwaltung einzureichen.
 
 <sup>4</sup> Vorbehalten bleiben besondere vertragliche Vereinbarungen mit Versicherern, behördliche Einweisungen und Notfälle.
 
-[^art_4-1]: Bei einer spezialisierten psychiatrischen Langzeitbehandlung wird dem Patienten oder der Patientin der Tarif gemäss Absatz 1 abzüglich der von den Versicherern und der vom zuständigen Kanton bezahlten Beiträge in Rechnung gestellt. 8 
-[^art_4-2]: Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.  
+<sup>2</sup> <sup>SR</sup><sup>832.10</sup>
 
-### § 5 <a id="art-5"></a>
+<sup>3</sup> <sup>SR</sup><sup>221.229.1</sup>
 
-Depotleistung
+[^x-1]: Rechtskräftige Verfügungen sind gestützt auf § 207 Absatz 2 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19724 vollstreckbaren gerichtlichen Urteilen gleichgestellt.
+
+### Depotleistung
+
+### für die allgemeine Abteilung
+
+### 1. Patientinnen und Patienten mit Wohnsitz in der Schweiz:
+
+#### Fr. 6 000.–
+
+### 2. ausländische Patientinnen und Patienten:
+
+#### Fr. 10 000.– für die Privat- und Halbprivatabteilung
+
+### 1. Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat:
+
+#### Fr. 10 000.–
+
+### 2. Patientinnen und Patienten mit Wohnsitz in der Schweiz privat: Fr. 12 000.–
+
+### 3. ausländische Patientinnen und Patienten halbprivat:
+
+#### Fr. 18 000.–
+
+### 4. ausländische Patientinnen und Patienten privat:
+
+#### Fr. 25 000.– für die Privat- und Halbprivatabteilung und eine Kostengutsprache nur für die allgemeine Abteilung
+
+### 1. Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat:
+
+#### Fr. 5 000.–
+
+### 2. Patientinnen und Patienten mit Wohnsitz in der Schweiz privat:
+
+#### Fr. 6 000.–
+
+### 3. ausländische Patientinnen und Patienten halbprivat:
+
+#### Fr. 18 000.–
+
+### 4. ausländische Patientinnen und Patienten privat:
+
+#### Fr. 25 000.–
+
+##### § 5 <a id="art-5"></a>
 
 <sup>1</sup> Stationäre Patientinnen und Patienten, bei denen die Versicherungsdeckung bei Klinikeintritt unklar oder ungenügend ist, sowie stationäre Selbstzahler und Selbstzahlerinnen haben vorgängig ein Depot zu leisten.
 
-<sup>2</sup> Die Depotleistung beträgt a. für die allgemeine Abteilung Patientinnen und Patienten mit Wohnsitz in der Schweiz Fr.   6000.– ausländische Patientinnen und Patienten Fr. 10000.– b. für die Privat- und Halbprivatabteilung Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat Fr. 10000.– Patientinnen und Patienten mit Wohnsitz in der Schweiz privat Fr. 12000.– ausländische Patientinnen und Patienten halbprivat Fr. 18000.– ausländische Patientinnen und Patienten privat Fr. 25000.– c. für die Privat- und Halbprivatabteilung und eine Kostengutsprache nur für die allgemeine Abteilung Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat Fr.   5000.– Patientinnen und Patienten mit Wohnsitz in der Schweiz privat Fr.   6000.– ausländische Patientinnen und Patienten halbprivat Fr. 18000.– ausländische Patientinnen und Patienten privat Fr. 25000.–<sup>5</sup>
+<sup>2</sup> Die Depotleistung beträgt a.
+
+b.
+
+c.
 
 <sup>3</sup> Kann kein Depot geleistet werden und liegt keine dringende medizinische Indikation vor, kann die Behandlung abgebrochen oder auf einen späteren Zeitpunkt verschoben werden.
 
 <sup>4</sup> Vorbehalten bleiben besondere vertragliche Vereinbarungen mit Versicherern, behördliche Einweisungen und Notfälle.
 
-### § 6 <a id="art-6"></a>
+#### Ein- und Austritt
 
-Ein- und Austritt Für den Ein- und den Austrittstag wird die volle Tagespauschale verrechnet.
+##### § 6 <a id="art-6"></a>
 
-<sup>5</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408).</sup> 4
+<sup>1</sup> Für den Ein- und den Austrittstag wird die volle Tagespauschale verrechnet.
 
-### Urlaub
+#### Urlaub
 
-#### § 7 <a id="art-7"></a>
+##### § 7 <a id="art-7"></a>
 
 <sup>1</sup> Für den Tag, an dem der Patient oder die Patientin seinen oder ihren Urlaub antritt oder beendet, wird eine Tagespauschale verrechnet.
 
 <sup>2</sup> Nimmt der Patient oder die Patientin während des Klinikaufenthalts Urlaub, ohne dies zuvor mit der zuständigen Stelle abgeklärt zu haben, kann eine Pauschale in Rechnung gestellt werden.
 
-### Versäumte Behandlungen
+##### § 8 <a id="art-8"></a>
 
-#### § 8 <a id="art-8"></a>
+4
 
-Tritt der Patient oder die Patientin die Behandlung ohne ausreichenden Grund nicht oder nicht rechtzeitig an, kann eine Pauschale in Rechnung gestellt werden.
+#### Erhebung der Tarife und Preise
 
-### Erhebung der Tarife und Preise
+##### § 9 <a id="art-9"></a>
 
-#### § 9 <a id="art-9"></a>
+<sup>1</sup> Die Tarife und Preise werden von der Verwaltung erhoben.
 
-Die Tarife und Preise werden von der Verwaltung erhoben.
+#### Zahlungserleichterungen
 
-### Zahlungserleichterungen
+##### § 10 <a id="art-10"></a>
 
-#### § 10 <a id="art-10"></a>
+<sup>1</sup> In Härtefällen kann die Direktion auf begründetes Gesuch hin Zahlungserleichterungen gewähren oder die Forderung reduzieren.
 
-In Härtefällen kann die Direktion auf begründetes Gesuch hin Zahlungserleichterungen gewähren oder die Forderung reduzieren.
+#### Rechnungsstellung und Beanstandung
 
-### Rechnungsstellung und Beanstandung
-
-#### § 11 <a id="art-11"></a>
+##### § 11 <a id="art-11"></a>
 
 <sup>1</sup> Die Verwaltung stellt nach Austritt des Patienten oder der Patientin Rechnung.
 
@@ -119,9 +163,9 @@ In Härtefällen kann die Direktion auf begründetes Gesuch hin Zahlungserleicht
 
 <sup>3</sup> Rechnungen sind innert 30 Tagen zu beanstanden.
 
-### Fälligkeit und Betreibung
+#### Fälligkeit und Betreibung
 
-#### § 12 <a id="art-12"></a>
+##### § 12 <a id="art-12"></a>
 
 <sup>1</sup> Die Rechnung ist innert 30 Tagen ohne Abzug zu bezahlen. Wird sie nicht innert Frist bezahlt, mahnt die Verwaltung den Patienten oder die Patientin. Dafür ist eine Mahngebühr geschuldet.
 
@@ -129,139 +173,215 @@ In Härtefällen kann die Direktion auf begründetes Gesuch hin Zahlungserleicht
 
 <sup>3</sup> Nach der zweiten erfolglosen Mahnung leitet die Verwaltung die Betreibung ein.
 
-### 5
+#### 5
 
-#### § 13 <a id="art-13"></a>
+##### § 13 <a id="art-13"></a>
 
-<sup>2</sup> Rechtskräftige Verfügungen sind gestützt auf § 207 Absatz 2 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_13-1] vollstreckbaren gerichtlichen Urteilen gleichgestellt.
+## 2 Tarife und Preise der allgemeinen Abteilung
 
-[^art_13-1]: SRL Nr. 40
+## 2.1 Für Selbstzahler und Selbstzahlerinnen
 
-## II. Tarife und Preise der allgemeinen Abteilung
+### Fr. 680.–
 
-## 1. Für Selbstzahler und Selbstzahlerinnen
+### Fr. 510.–
 
-### § 14 <a id="art-14"></a>
+### Fr. 290.–
+
+### Fr. 900.–
+
+### Fr. 880.–
+
+### Fr. 590.–
+
+### Fr. 380.–
+
+### Fr. 1090.–
+
+#### §
+
+14 Tagespauschalen
+
+<sup>1</sup> Für Selbstzahler und Selbstzahlerinnen der allgemeinen Abteilung gelten folgende Tagespauschalen: * a. * Wohnsitz in der Schweiz 1. Akutpsychiatrie
+
+- 2. spezialisierte psychiatrische Langzeitbehandlung
+- 3. Übergangsheim Berghof
+- 4. Kinder- und Jugendpsychiatrie (ohne Schulgeld) b. Wohnsitz im Ausland 1. Akutpsychiatrie
+- 2. spezialisierte psychiatrische Langzeitbehandlung
+- 3. Übergangsheim Berghof
+- 4. Kinder- und Jugendpsychiatrie (ohne Schulgeld)
+
+<sup>2</sup> Mit den Tagespauschalen gemäss Absatz 1 sind die Kosten für Verpflegung und Unterkunft, Krankenpflege, ärztliche Behandlung sowie diagnostische und therapeutische Leistungen abgegolten.
+
+<sup>3</sup> Bei einer spezialisierten psychiatrischen Langzeitbehandlung wird dem Patienten oder der Patientin der Tarif gemäss Absatz 1 abzüglich der von den Versicherern und der vom zuständigen Kanton bezahlten Beiträge in Rechnung gestellt. *
+
+<sup>4</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
+
+#### § 15 <a id="art-15"></a>
 
 6
 
-### § 15 <a id="art-15"></a>
-
-<sup>1</sup> Zu den Tagespauschalen gemäss § 14 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen, d. Schulkosten.
+d. Schulkosten.
 
 <sup>2</sup> Die zusätzlichen Kosten werden von der Direktion im Einzelfall festgelegt.
 
 <sup>3</sup> Die Direktion kann zudem für bestimmte Leistungen, die nicht Pflichtleistungen im Sinn des KVG sind, Pauschalen festlegen. Bei der Festlegung sind insbesondere die aufgewendete Zeit und der Schwierigkeitsgrad der Leistung zu berücksichtigen.
 
-### § 16 <a id="art-16"></a>
+#### §
 
-Besondere Abmachungen Vorbehalten bleiben besondere Abmachungen zwischen der Luzerner Psychiatrie und Dritten.
+16 Besondere Abmachungen
 
-## 2. Für grundversicherte Patientinnen und Patienten
+<sup>1</sup> Vorbehalten bleiben besondere Abmachungen zwischen der Luzerner Psychiatrie und Dritten.
+
+## 2.2 Für grundversicherte Patientinnen und Patienten
+
+### §
+
+17 Anwendbare Taxen
+
+<sup>1</sup> Für grundversicherte Patientinnen und Patienten gelten die Tarife, die in den Tarifverträgen zwischen der Luzerner Psychiatrie und den Versicherern vereinbart wurden, sofern diese die Kosten übernehmen müssen. *
+
+<sup>2</sup> Kommt kein Tarifvertrag zustande, setzt der Regierungsrat die Tarife fest.
+
+<sup>3</sup> Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14 und 15.
+
+<sup>4</sup> Wird der grundversicherte Patient oder die grundversicherte Patientin auf eigenes Begehren auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in Rechnung gestellt.
+
+## 2.3 Für UV-, MV- und IV-Patientinnen und Patienten
 
 ### 7
 
-#### § 17 <a id="art-17"></a>
+#### § 18 <a id="art-18"></a>
 
-## 3. Für UV-, MV- und IV-Patientinnen und Patienten
+## 2.4 Für Bezüger und Bezügerinnen wirtschaftlicher Sozialhilfe
 
-### § 18 <a id="art-18"></a>
+### §
 
-Anwendbare Taxen
-
-<sup>1</sup> Für UV-, MV- und IV-Patientinnen und -Patienten gelten die Tarife, die zwischen der Luzerner Psychiatrie und den Versicherungsträgern vereinbart wurden.
-
-<sup>2</sup> Wird der Patient oder die Patientin auf eigenes Begehren auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten verrechnet.
-
-## 4. Für Bezüger und Bezügerinnen wirtschaftlicher Sozialhilfe
-
-### § 19 <a id="art-19"></a>
-
-Anwendbare Taxen
+19 Anwendbare Taxen
 
 <sup>1</sup> Bei Patientinnen und Patienten, für deren Spitalkosten die Sozialbehörde eines kantonalen Gemeinwesens aufkommt, wird nach den Bestimmungen für grundversicherte Patientinnen und Patienten abgerechnet.
 
 <sup>2</sup> Kommt eine ausserkantonale Sozialbehörde für die Spitalkosten auf, wird nach den Bestimmungen für Selbstzahlerinnen und Selbstzahlern abgerechnet.
 
-## III. Tarife und Preise der Halbprivat- und Privatabteilung 
+## 3 Tarife und Preise der Halbprivat- und Privatabteilung
 
-### § 20 <a id="art-20"></a>
+### §
 
-8
+20 Tagespauschalen
+
+<sup>1</sup> Für Patientinnen und Patienten der Halbprivat- und Privatabteilung gelten folgende Tagespauschalen: * a. Wohnsitz in der Schweiz 1. stationäre Patientinnen und Patienten: Fr. 810.– Halbprivatabteilung, Fr. 935.– Privatabteilung
+
+- 2. Tages- und Nachtpatientinnen und -patienten: Fr. 490.– Halbprivatabteilung, Fr. 560.– Privatabteilung b. Wohnsitz im Ausland: Fr. 1010.– Halbprivatabteilung, Fr. 1135.– Privatabteilung
+
+<sup>2</sup> Die ärztlichen Leistungen sind in den Tagespauschalen gemäss Absatz 1 enthalten.
+
+<sup>3</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
 
 ### § 21 <a id="art-21"></a>
 
-<sup>1</sup> Zu den Tagespauschalen gemäss § 20 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen.
+8
+
+b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen.
 
 <sup>2</sup> Die zusätzlichen Kosten werden nach den §§ 23 bis 25 festgelegt.
 
 <sup>3</sup> Die Direktion kann zudem für bestimmte Leistungen, die nicht Pflichtleistungen im Sinn des KVG sind, Pauschalen festlegen. Bei der Festlegung sind insbesondere die aufgewendete Zeit und der Schwierigkeitsgrad der Leistung zu berücksichtigen.
 
-### § 22 <a id="art-22"></a>
+### §
 
-Besondere Abmachungen Vorbehalten bleiben besondere Abmachungen zwischen der Luzerner Psychiatrie und Dritten.
+22 Besondere Abmachungen
 
-## IV. Tarife und Preise für die ambulanten Patientinnen und Patienten 
+<sup>1</sup> Vorbehalten bleiben besondere Abmachungen zwischen der Luzerner Psychiatrie und Dritten.
 
-## 1. Allgemeines
+## 4 Tarife und Preise für die ambulanten Patientinnen und Patienten
+
+## 4.1 Allgemeines
+
+### §
+
+23 Berechnungsgrundsätze
+
+<sup>1</sup> Die Gebühren für die medizin-technischen Leistungen und für die ärztlichen Leistungen, die im Zusammenhang mit einer ambulanten Behandlung im Rahmen oder ausserhalb der privaten Sprechstunde erbracht wurden, sind nach dem Tarmed, der Eidgenössischen Analysenliste, dem Physiotherapeutentarif, dem Ergotherapeutentarif und dem Tarif für Neuropsychologie zu berechnen.
 
 ### 9
 
-#### § 23 <a id="art-23"></a>
-
-### Fr. 1.80
-
-### Fr. 1.–
-
-### Fr. 1.05
-
-### Fr. 1.05
-
-### Fr. 1.–
-
-#### § 24[^art_24-1] <a id="art-24"></a>
-
-Taxpunktwerte
-
-<sup>1</sup> Sind die Kosten für eine Leistung nach Taxpunkten zu berechnen, gelten folgende Taxpunktwerte: Tarmed Eidgenössische Analysenliste Physiotherapeutentarif Ergotherapeutentarif Tarif für die Leistungen der Neuropsychologie
+#### § 24 * <a id="art-24"></a>
 
 <sup>2</sup> Vorbehalten bleiben besondere Vereinbarungen mit Versicherern und Dritten. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten anstelle der Einzelberechnung Fallpreispauschalen vereinbaren.
 
-[^art_24-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408).
+#### §
 
-#### § 25 <a id="art-25"></a>
-
-Festlegung der Kosten im Einzelfall
+25 Festlegung der Kosten im Einzelfall
 
 <sup>1</sup> Ist eine Leistung weder im anwendbaren Tarif noch im Tarifreglement enthalten und lässt der Tarif eine Lückenfüllung zu, legt die Direktion die Kosten nach Rücksprache mit dem behandelnden Arzt oder der behandelnden Ärztin im Einzelfall fest. Die Direktion kann Pauschalen festlegen.
 
 <sup>2</sup> Bei der Festlegung der Kosten sind insbesondere die aufgewendete Zeit und der Schwierigkeitsgrad der Leistung zu berücksichtigen.
 
-## 2. Besondere Bestimmungen
+## 4.2 Besondere Bestimmungen
 
-### § 26[^art_26-1] <a id="art-26"></a>
+### §
 
-Leistungen des Drop-in
+26 * Leistungen des Drop-in
 
-<sup>1</sup> Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 88.–. Darin eingeschlossen sind die Medikamente.[^art_26-2]
+<sup>1</sup> Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 88.–. Darin eingeschlossen sind die Medikamente. *
 
 <sup>2</sup> Für die methadongestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 26.–. Darin eingeschlossen sind die Medikamente.
 
-[^art_26-1]: Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 408 und G 2012 12). 
-[^art_26-2]: Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 404).
+### §
 
-### § 27[^art_27-1] <a id="art-27"></a>
+27 * Leistungen der Tageskliniken
 
-Leistungen der Tageskliniken 10
+<sup>1</sup> Für Leistungen der Tageskliniken gilt eine Tagespauschale von Fr. 385.–.
 
-[^art_27-1]: Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 404).
+### §
 
-### § 27a[^art_27a-1] <a id="art-27a"></a>
+27a * Leistungen der gemeindeintegrierten Akutpsychiatrie
 
-Leistungen der gemeindeintegrierten Akutpsychiatrie Für Leistungen der gemeindeintegrierten Akutpsychiatrie (GiA) gilt eine Tagespauschale von Fr. 578.–.
+<sup>1</sup> Für Leistungen der gemeindeintegrierten Akutpsychiatrie (GiA) gilt eine Tagespauschale von Fr. 578.–.
 
-[^art_27a-1]: Eingefügt durch Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 404).
-
-## V. Schlussbestimmungen
+## 5 Schlussbestimmungen
 
 ### § 28 <a id="art-28"></a>
+
+10
+
+Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 18.01.2008 | 01.02.2008 | Erstfassung | G 2008 64 |
+| Ingress | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
+| § 14 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
+| § 14 Abs. 1, a. | 21.11.2013 | 01.01.2014 | geändert | G 2014 595 |
+| § 14 Abs. 3 | 13.12.2012 | 01.01.2013 | eingefügt | G 2012 404 |
+| § 17 Abs. 1 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
+| § 20 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
+
+### § 24 <sup>15.12.2011</sup> <sup>01.01.2012</sup> <sup>geändert</sup> <sup>G 2011 408</sup> <a id="art-24"></a>
+
+### § 26 <sup>15.12.2011</sup> <sup>01.01.2012</sup> <sup>geändert</sup> <sup>G 2011 408 | G 2012 12</sup> <a id="art-26"></a>
+
+| § 26 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
+|---|---|---|---|---|
+
+### § 27 <sup>13.12.2012</sup> <sup>01.01.2013</sup> <sup>geändert</sup> <sup>G 2012 404</sup> <a id="art-27"></a>
+
+### § 27a <sup>13.12.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 404</sup> <a id="art-27a"></a>
+
+11
+
+Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 18.01.2008 | 01.02.2008 | Erlass | Erstfassung | G 2008 64 |
+| 15.12.2011 | 01.01.2012 | Ingress | geändert | G 2011 408 |
+| 15.12.2011 | 01.01.2012 | § 17 Abs. 1 | geändert | G 2011 408 |
+| 15.12.2011 | 01.01.2012 | § 24 | geändert | G 2011 408 |
+| 15.12.2011 | 01.01.2012 | § 26 | geändert | G 2011 408 \| G 2012 12 |
+| 13.12.2012 | 01.01.2013 | § 14 Abs. 1 | geändert | G 2012 404 |
+| 13.12.2012 | 01.01.2013 | § 14 Abs. 3 | eingefügt | G 2012 404 |
+| 13.12.2012 | 01.01.2013 | § 20 Abs. 1 | geändert | G 2012 404 |
+| 13.12.2012 | 01.01.2013 | § 26 Abs. 1 | geändert | G 2012 404 |
+| 13.12.2012 | 01.01.2013 | § 27 | geändert | G 2012 404 |
+| 13.12.2012 | 01.01.2013 | § 27a | eingefügt | G 2012 404 |
+| 21.11.2013 | 01.01.2014 | § 14 Abs. 1, a. | geändert | G 2014 595 |

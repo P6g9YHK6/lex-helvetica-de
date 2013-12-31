@@ -3,7 +3,7 @@ canton: "LU"
 nr: "154"
 title: "Verordnung über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten"
 link: "https://www.lexfind.ch/fe/de/tol/10759"
-version_date: "2008-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 in_force_since: "2002-10-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 154 Verordnung über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten 
 
-## vom 24. September 2002* (Stand 1. Januar 2008)
+## vom 24. September 2002* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Ziffer 3 des Dekrets über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten vom 7. Mai 2001[^vom_24_september_2002_stand_1_januar_200-1] , auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf Ziffer 3 des Dekrets über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten vom 7. Mai 2001[^vom_24_september_2002_stand_1_januar_201-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_januar_200-1]: K 2001 1264 und 1870
+[^vom_24_september_2002_stand_1_januar_201-1]: K 2001 1264 und 1870
 
 ## I. Allgemeines
 
@@ -65,7 +65,7 @@ Zuständige Behörde
 
 <sup>1</sup> Über Gesuche bis zu einem Betrag von 50000 Franken entscheidet das Justiz- und Sicherheitsdepartement.
 
-<sup>2</sup> Übersteigt der anbegehrte Betrag 50000 Franken oder ist gleichzeitig über Sonderbeiträge nach dem Gesetz über den Finanzausgleich[^art_7-1]  zu befinden, entscheidet der Regierungsrat.
+<sup>2</sup> Übersteigt der anbegehrte Betrag 50000 Franken oder ist gleichzeitig über Sonderbeiträge nach dem Gesetz über den Finanzausgleich[^art_7-1] zu befinden, entscheidet der Regierungsrat.
 
 [^art_7-1]: §§ 12, 13 (SRL Nr. 610)
 
@@ -123,7 +123,7 @@ Bei der Bemessung der Beiträge sind folgende Kriterien zu berücksichtigen: a. 
 
 ### § 14 <a id="art-14"></a>
 
-Aufhebung eines Erlasses Die Verordnung über die finanzielle Unterstützung der Zusammenarbeit von Gemeinden wird aufgehoben. vom 28. Juni 2002[^art_14-1]
+Aufhebung eines Erlasses Die Verordnung über die finanzielle Unterstützung der Zusammenarbeit von Gemeinden vom 28. Juni 2002[^art_14-1] wird aufgehoben.
 
 [^art_14-1]: G 2002 181 (SRL Nr. 154)
 

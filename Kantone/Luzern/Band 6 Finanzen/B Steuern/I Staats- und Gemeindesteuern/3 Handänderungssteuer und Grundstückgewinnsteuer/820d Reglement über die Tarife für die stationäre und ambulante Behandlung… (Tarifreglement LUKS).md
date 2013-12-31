@@ -4,7 +4,7 @@ nr: "820d"
 title: "Reglement über die Tarife für die stationäre und ambulante Behandlung von Patientinnen und Patienten im Luzerner Kantonsspital"
 short: "Tarifreglement LUKS"
 link: "https://www.lexfind.ch/fe/de/tol/11679"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 820d Reglement über die Tarife für die stationäre und ambulante Behandlung von Patientinnen und Patienten im Luzerner Kantonsspital (Tarifreglement LUKS) 
 
-## vom 27. Oktober 2011* (Stand 1. Januar 2013)
+## vom 27. Oktober 2011* (Stand 1. Januar 2014)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 
-gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_27_oktober_2011_stand_1_januar_2013-1],
+gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_27_oktober_2011_stand_1_januar_2014-1],
 
 beschliesst:
 
-[^vom_27_oktober_2011_stand_1_januar_2013-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_27_oktober_2011_stand_1_januar_2014-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Allgemeine Bestimmungen
 
@@ -32,14 +32,11 @@ Inhalt Das Reglement regelt die Tarife und Preise für die stationäre und die a
 
 2
 
-<sup>2</sup> Als Selbstzahlerinnen und Selbstzahler gelten Patientinnen und Patienten, für die keine Versicherungsdeckung besteht oder welche diese nicht geltend machen.[^art_2-1]
+<sup>2</sup> Als Selbstzahlerinnen und Selbstzahler gelten Patientinnen und Patienten, für die keine Versicherungsdeckung besteht oder welche diese nicht geltend machen.<sup>2</sup>
 
 <sup>3</sup> Als Aufenthalt gilt die Zeit vom Eintritt bis zur Entlassung.
 
-<sup>4</sup> Als Versicherungsklassen werden unterschieden: allgemein, halbprivat, privat und Selbstzahlende.[^art_2-2]
-
-[^art_2-1]: Kommt kein Tarifvertrag zustande, setzt der Regierungsrat die Tarife fest.
-[^art_2-2]: Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14–16. 
+<sup>4</sup> Als Versicherungsklassen werden unterschieden: allgemein, halbprivat, privat und Selbstzahlende.<sup>3</sup>
 
 ### § 3 <a id="art-3"></a>
 
@@ -47,15 +44,13 @@ Arztwahl und Hospitalisation
 
 <sup>1</sup> Privat oder halbprivat versicherte Patientinnen und Patienten werden in der Regel durch den Chefarzt oder die Chefärztin, den Leitenden Arzt oder die Leitende Ärztin oder durch ihre Stellvertretung behandelt.
 
-<sup>2</sup> Stationäre privat versicherte Patientinnen und Patienten werden in der Regel in einem Einbettzimmer; stationäre halbprivat versicherte Patientinnen und Patienten in der Regel in einem Zweibettzimmer hospitalisiert. Das Luzerner Kantonsspital kann aus betrieblichen Gründen, wie bei fehlender Bettenkapazität, davon abweichen.[^art_3-1]
+<sup>2</sup> Stationäre privat versicherte Patientinnen und Patienten werden in der Regel in einem Einbettzimmer; stationäre halbprivat versicherte Patientinnen und Patienten in der Regel in einem Zweibettzimmer hospitalisiert. Das Luzerner Kantonsspital kann aus betrieblichen Gründen, wie bei fehlender Bettenkapazität, davon abweichen.<sup>4</sup>
 
 <sup>3</sup> Grundversicherte Patientinnen und Patienten werden von Ärztinnen und Ärzten behandelt, die vom Chefarzt oder von der Chefärztin beziehungsweise vom Leitenden Arzt oder von der Leitenden Ärztin bezeichnet werden. Die freie Arztwahl ist ausgeschlossen.
 
 <sup>4</sup> Stationäre, grundversicherte Patientinnen und Patienten werden in der Regel in einem Zimmer mit zwei bis vier Betten hospitalisiert.
 
 <sup>5</sup> Für die Arztwahl und Hospitalisation von Selbstzahlerinnen und Selbstzahlern gelten die Sonderregelungen der Verwaltung.
-
-[^art_3-1]: Wird die grundversicherte Patientin oder der grundversicherte Patient auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in 
 
 ### 3
 
@@ -177,7 +172,7 @@ In Härtefällen kann die Verwaltung auf begründetes Gesuch hin Zahlungserleich
 
 Tagespauschalen
 
-<sup>1</sup> Für Selbstzahlerinnen und Selbstzahler der allgemeinen Abteilung, die nicht unter das Fallpreismodell DRG fallen, gelten folgende Tagespauschalen (inkl. Akutspitalrehabilitation): a. Wohnsitz Kanton Luzern Akutsomatik in Luzern, Sursee und Wolhusen Fr. 1200.– Luzerner Höhenklinik Montana Fr.   720.– b. Wohnsitz übrige Schweiz Akutsomatik Luzern, Sursee und Wolhusen Fr. 1700.– Luzerner Höhenklinik Montana Fr.   750.– c. Wohnsitz im Ausland Akutsomatik Luzern, Sursee und Wolhusen Fr. 1980.– Luzerner Höhenklinik Montana Fr.   800.– Für kranke Säuglinge gelten die Tagespauschalen gemäss den Buchstaben a bis c.[^art_14-1]
+<sup>1</sup> Für Selbstzahlerinnen und Selbstzahler der allgemeinen Abteilung, die nicht unter das Fallpreismodell DRG fallen, gelten folgende Tagespauschalen (inkl. Akutspitalrehabilitation): a. Wohnsitz Kanton Luzern Akutsomatik in Luzern, Sursee und Wolhusen Fr. 1500.– Luzerner Höhenklinik Montana Fr.   800.– b. Wohnsitz übrige Schweiz Akutsomatik Luzern, Sursee und Wolhusen Fr. 1700.– Luzerner Höhenklinik Montana Fr.   850.– c. Wohnsitz im Ausland Akutsomatik Luzern, Sursee und Wolhusen Fr. 2000.– Luzerner Höhenklinik Montana Fr.   900.– Für kranke Säuglinge gelten die Tagespauschalen gemäss den Buchstaben a bis c.[^art_14-1]
 
 <sup>2</sup> Mit den Tagespauschalen gemäss Absatz 1 sind die Kosten für Verpflegung und Unterkunft, Krankenpflege, ärztliche Behandlung sowie diagnostische und therapeutische Leistungen abgegolten.
 
@@ -185,20 +180,24 @@ Tagespauschalen
 
 <sup>4</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
 
-[^art_14-1]: Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 395).
+[^art_14-1]: Fassung gemäss Änderung vom 19. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2014 12).
 [^art_14-2]: Aufgehoben durch Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 395).
 
 ### § 15 <a id="art-15"></a>
 
 6
 
-c.  orthopädische Hilfsmittel, die Inanspruchnahme der Intensivpflege- und der Dialysestation, Aufwendungen bei ausserordentlicher Pflegebedürftigkeit, Vorsorgeuntersuchungen, Gutachten, Patiententransporte, Medikamente oder medizinisches Material, die bei der Entlassung oder in den Urlaub mitgegeben werden, sowie persönliche Bedürfnisse, Schulkosten, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins.
+c. orthopädische Hilfsmittel, die Inanspruchnahme der Intensivpflege- und der Dialysetation, Aufwendungen bei ausserordentlicher Pflegebedürftigkeit, Vorsorgeuntersuchungen, Gutachten, Medikamente oder medizinisches Material, die bei der Entlassung oder in den Urlaub mitgegeben werden, sowie persönliche Bedürfnisse, Schulkosten, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins,[^art_15-1] d. Material und Medikamente, die mit nach Hause gegeben werden,[^art_15-2] e. Patiententransporte gemäss separater Tarif-Richtlinie der Verwaltung,[^art_15-3] f. persönliche Auslagen[^art_15-4].
 
 <sup>2</sup> Die zusätzlichen Kosten werden von der Verwaltung festgelegt.
 
-<sup>3</sup> …[^art_15-1]
+<sup>3</sup> …[^art_15-5]
 
-[^art_15-1]: Aufgehoben durch Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 395).
+[^art_15-1]: Fassung gemäss Änderung vom 19. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2014 12).
+[^art_15-2]: Eingefügt durch Änderung vom 19. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2014 12).
+[^art_15-3]: Eingefügt durch Änderung vom 19. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2014 12).
+[^art_15-4]: Eingefügt durch Änderung vom 19. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2014 12).
+[^art_15-5]: Aufgehoben durch Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 395).
 
 ### Fr. 11500.–
 
@@ -220,7 +219,11 @@ Besondere Abmachungen Vorbehalten bleiben besondere Abmachungen zwischen dem Luz
 
 #### § 18 <a id="art-18"></a>
 
-Rechnung gestellt. Ein Klassenwechsel ist vor dem Spitaleintritt zu deklarieren und gilt für die gesamte Aufenthaltsdauer.
+<sup>2</sup> Kommt kein Tarifvertrag zustande, setzt der Regierungsrat die Tarife fest.
+
+<sup>3</sup> Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14–16.
+
+<sup>4</sup> Wird die grundversicherte Patientin oder der grundversicherte Patient auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in Rechnung gestellt. Ein Klassenwechsel ist vor dem Spitaleintritt zu deklarieren und gilt für die gesamte Aufenthaltsdauer.
 
 ## 3. Für UV-, MV- und IV-Patientinnen und -Patienten
 
@@ -244,14 +247,24 @@ Anwendbare Taxen Bei Patientinnen und Patienten, für deren Spitalkosten die Soz
 
 8
 
-Halbprivatabteilung <sup>Privatabteilung</sup> Luzerner Höhenklinik Montana a. Wohnsitz in der Schweiz
+Luzern, Sursee und Wolhusen <sup>Privatabteilung</sup> Halbprivatabteilung a. Wohnsitz in der Schweiz
+
+| Aufenthalt/Hotellerie | Fr. 350.– | Fr. 500.– |
+|---|---|---|
+
+b. Wohnsitz im Ausland
+
+| Aufenthalt/Hotellerie | Fr. 450.– | Fr. 650.– |
+|---|---|---|
+
+Luzerner Höhenklinik Montana a. Wohnsitz in der Schweiz
 
 | Tagespauschale | Fr. 350.– | Fr. 500.– |
 |---|---|---|
 
 b. Wohnsitz im Ausland
 
-| Tagespauschale | Fr. 450.– | Fr. 600.–11 |
+| Tagespauschale | Fr. 450.– | Fr. 600.–15 |
 |---|---|---|
 
 <sup>2</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
@@ -262,17 +275,17 @@ b. Wohnsitz im Ausland
 
 Zusätzliche Kosten
 
-<sup>1</sup> Zu den Tagespauschalen gemäss § 21 sind zusätzlich zu bezahlen:<sup>12</sup> a. in den Spitalbetrieben in Luzern (inklusive Akutspital-Rehabilitation), Sursee und Wolhusen die Kosten der Zusatzentgelte gemäss dem Reglement nach Swiss DRG, mitgegebene Medikamente und Materialien sowie ärztliche Leistungen gemäss § 22 Absatz 2, b. in der Luzerner Höhenklinik Montana allgemein die Kosten für extern erbrachte Leistungen wie Konsilien von klinikfremden Spezialisten, spezielle Untersuchungen, Laborarbeiten oder Behandlungen durch eine andere ärztlich geleitete Institution oder durch frei praktizierende Ärztinnen und Ärzte, sofern sie nicht in direktem Zusammenhang mit dem Einweisungsgrund stehen und nicht in der Klinik selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, Medikamente von durchschnittlich mehr als 50 Franken pro Aufenthaltstag, Hilfsmittel und Medikamente, die bei der Entlassung mitgegeben werden, c. in der Luzerner Höhenklinik Montana im Zusammenhang mit Leistungen der Akutpneumologie und des Schlaflabors die Kosten für medizinische Nebenleistungen, Medikamente, Blut und Blutersatz, Verbandsmaterial, medizinisches Material, ärztliche Leistungen, sowie die Kosten für Patiententransporte, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen, Gutachten, die Mahngebühren und der Verzugszins.
+<sup>1</sup> Zu den Tagespauschalen gemäss § 21 sind zusätzlich zu bezahlen:<sup>16</sup> a. in den Spitalbetrieben in Luzern (inklusive Akutspital-Rehabilitation), Sursee und Wolhusen die Kosten der Zusatzentgelte gemäss dem Reglement nach Swiss DRG, mitgegebene Medikamente und Materialien sowie ärztliche Leistungen gemäss § 22 Absatz 2, b. in der Luzerner Höhenklinik Montana allgemein die Kosten für extern erbrachte Leistungen wie Konsilien von klinikfremden Spezialisten, spezielle Untersuchungen, Laborarbeiten oder Behandlungen durch eine andere ärztlich geleitete Institution oder durch frei praktizierende Ärztinnen und Ärzte, sofern sie nicht in direktem Zusammenhang mit dem Einweisungsgrund stehen und nicht in der Klinik selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, Medikamente von durchschnittlich mehr als 50 Franken pro Aufenthaltstag, Hilfsmittel und Medikamente, die bei der Entlassung mitgegeben werden, c. in der Luzerner Höhenklinik Montana im Zusammenhang mit Leistungen der Akutpneumologie und des Schlaflabors die Kosten für medizinische Nebenleistungen, Medikamente, Blut und Blutersatz, Verbandsmaterial, medizinisches Material, ärztliche Leistungen, sowie die Kosten für Patiententransporte, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen, Gutachten, die Mahngebühren und der Verzugszins.
 
-<sup>2</sup> Die Verwaltung des Luzerner Kantonsspitals erstellt eine Honorarrichtlinie für die privatärztlichen Leistungen für halbprivat- und privatversicherte Patientinnen und Patienten (Standorte Luzern, Sursee und Wolhusen).<sup>13</sup>
+<sup>2</sup> Die Verwaltung des Luzerner Kantonsspitals erstellt eine Honorarrichtlinie für die privatärztlichen Leistungen für halbprivat- und privatversicherte Patientinnen und Patienten (Standorte Luzern, Sursee und Wolhusen).<sup>17</sup>
+
+<sup>15</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 395).</sup>
+
+<sup>16</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 395).</sup>
+
+<sup>17</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 395).</sup>
 
 <sup>3</sup> Die Verwaltung kann zudem bei Wunscheingriffen für bestimmte Leistungen, die nicht Pflichtleistungen im Sinn des KVG sind, Pauschalen festlegen. Bei der Festlegung sind insbesondere die aufgewendete Zeit und der Schwierigkeitsgrad der Leistung zu berücksichtigen.
-
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 395).</sup>
-
-<sup>12</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 395).</sup>
-
-<sup>13</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 395).</sup>
 
 #### § 23 <a id="art-23"></a>
 
@@ -284,19 +297,35 @@ Besondere Abmachungen Vorbehalten bleiben besondere Abmachungen zwischen dem Luz
 
 Berechnungsgrundsätze Die Gebühren für die medizin-technischen Leistungen und für die ärztlichen Leistungen, die im Zusammenhang mit einer ambulanten Behandlung im Rahmen oder ausserhalb der privaten Sprechstunde erbracht wurden, sind nach dem Tarmed, der Eidgenössischen Analysenliste, dem Physiotherapietarif, dem Ergotherapietarif, dem Logopädietarif, dem Tarif der Schweizerischen Zahnärztegesellschaft (SSO), dem Ernährungsberatungstarif, dem Diabetesberatungstarif, dem Stillberatungstarif, dem Tarif für Stoma-Beratung und -Behandlung durch nichtärztliches Personal in Spitälern, dem Tarif für die Behandlung im Zusammenhang mit Geburt, Geburtsvorbereitungen und Wochenbett durch Hebammen in Spitälern ohne Beisein des Arztes oder der Ärztin und dem Tarif für Neuropsychologie zu berechnen.
 
-### § 25 <a id="art-25"></a>
+### Fr. 1.–
+
+### Fr. 1.05
+
+### Fr. 1.–
+
+#### § 25[^art_25-1] <a id="art-25"></a>
 
 10
 
-<sup>2</sup> Vorbehalten bleiben besondere Vereinbarungen mit Versicherern. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten anstelle der Einzelberechnung Fallpreispauschalen vereinbaren.
+Tarif für nichtärztliche Stoma-Leistungen Tarif für Leistungen von Hebammen ohne Beisein des Arztes oder der Ärztin Tarif für die Leistungen der Neuropsychologie
 
-### § 26 <a id="art-26"></a>
+<sup>2</sup> Vorbehalten bleiben besondere Vereinbarungen mit Dritten. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten anstelle der Einzelberechnung Fallpreispauschalen vereinbaren.
+
+[^art_25-1]: Fassung gemäss Änderung vom 19. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2014 12).
+
+#### § 26 <a id="art-26"></a>
 
 Festlegung der Kosten im Einzelfall
 
 <sup>1</sup> Ist eine Leistung nicht im anwendbaren Tarif enthalten und lässt der Tarif eine Lückenfüllung zu, legt die Verwaltung die Kosten nach Rücksprache mit der behandelnden Ärztin oder dem behandelnden Arzt im Einzelfall fest. Die Verwaltung kann Pauschalen festlegen.
 
 <sup>2</sup> Bei der Festlegung der Kosten sind insbesondere die aufgewendete Zeit und der Schwierigkeitsgrad der Leistung zu berücksichtigen.
+
+#### § 26a[^art_26a-1] <a id="art-26a"></a>
+
+Kosten für administrativen Aufwand Die Verwaltung kann für von Dritten verursachten administrativen Aufwand pro Bearbeitung eine Aufwandpauschale von 75 Franken geltend machen.
+
+[^art_26a-1]: Eingefügt durch Änderung vom 19. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2014 12).
 
 ## V. Schlussbestimmungen
 
