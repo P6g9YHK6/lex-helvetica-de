@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [IX B/25/1](IX%20B-25-1%20Gesetz%20%C3%BCber%20die%20Handels-%20und%20Gewerbet%C3%A4tigkeiten.md) | Gesetz über die Handels- und Gewerbetätigkeiten |  | 1987-10-01 | 2014-01-01 |
-| [IX B/25/2](IX%20B-25-2%20Beschluss%20%C3%BCber%20Hausierpatente%20%28HGV%29%20%281926%29.md) | Beschluss über Hausierpatente | HGV | 1926-02-11 | - |
+| [IX B/25/2](IX%20B-25-2%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Handels-%20und%20Gewerbet%C3%A4tigkeiten%20%28HGV%29.md) | Verordnung zum Gesetz über die Handels- und Gewerbetätigkeiten | HGV | 1926-02-11 | 2014-01-01 ([GL SBE 2014 07](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/84/pdf_file)) |
 | [IX B/25/5](IX%20B-25-5%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%E2%80%A6%20%28Vollzugsverordnung%20zum%20Waffengesetz%29.md) | Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition | Vollzugsverordnung zum Waffengesetz | 1999-07-01 | 2011-01-01 |
 | [IX B/25/7](IX%20B-25-7%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20explosionsgef%C3%A4hrliche%20Stoffe.md) | Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe | Vollziehungsverordnung zum Sprengstoffgesetz | 1988-01-01 | 2006-05-07 |
 | [IX B/25/8](IX%20B-25-8%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20explosionsgef%C3%A4hrliche%20Stoffe.md) | Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe |  | 2006-05-07 | 2014-01-01 |
