@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [941.11](941.11%20Verordnung%20%C3%BCber%20das%20Mass-%20und%20Gewichtswesen%20%28MGV%29.md) | Verordnung über das Mass- und Gewichtswesen | MGV | 2003-05-01 | 2013-01-01 |
+| [941.11](941.11%20Verordnung%20%C3%BCber%20das%20Mass-%20und%20Gewichtswesen%20%28MGV%29.md) | Verordnung über das Mass- und Gewichtswesen | MGV | 2003-05-01 | 2014-01-01 |
