@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [31.1](31.1%20Einf%C3%BChrungsgesetz%20zum%20Strafgesetzbuch%20%28EGStGB%29.md) | Einführungsgesetz zum Strafgesetzbuch | EGStGB | 2003-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [31.1](31.1%20Einf%C3%BChrungsgesetz%20zum%20Strafgesetzbuch%20%28EGStGB%29.md) | Einführungsgesetz zum Strafgesetzbuch | EGStGB | 2003-01-01 | 2014-01-01 ([FR 2013_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3757/pdf_file)) |
