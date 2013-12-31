@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI C/4/1"
 title: "Gebührentarif für die Einwohnerkontrollen"
 link: "https://www.lexfind.ch/fe/de/tol/7303"
-version_date: "2008-11-25"
+version_date: "2014-01-01"
 type: "Anderes"
 in_force_since: "2004-07-01"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Gebührentarif für die Einwohnerkontrollen *
 
-Vom 2. März 2004 (Stand 25. November 2008)
+Vom 2. März 2004 (Stand 1. Januar 2014)
 
 Der Regierungsrat,
 
@@ -68,10 +68,7 @@ hinzuzurechnen.
 
 ### Art. 2 <a id="art-2"></a>
 
-<sup>1</sup> Die Einwohnerkontrollen dürfen für ihre Bemühungen folgende Provisionen verrechnen: * 1. * …… 2. für die Ausstellung von (Jugend-) Fischereipatenten, pro Patent 10 Pro-zent, höchstens 15 Franken
-
-| 3. | für den Einzug der Hundetaxen, pro Hundezeichen | 6.50 Franken |
-|---|---|---|
+<sup>1</sup> Die Einwohnerkontrollen dürfen für ihre Bemühungen folgende Provisionen verrechnen: * 1. * …… 2. für die Ausstellung von (Jugend-) Fischereipatenten, pro Patent 10 Pro-zent, höchstens 15 Franken 3. * ……
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -91,6 +88,7 @@ hinzuzurechnen.
 | 25.11.2008 | 25.11.2008 | Art. 1 Abs. 1, 6. | geändert | SBE XI/1 50 |
 | 25.11.2008 | 25.11.2008 | Art. 1 Abs. 1, 7. | eingefügt | SBE XI/1 50 |
 | 25.11.2008 | 25.11.2008 | Art. 2 Abs. 1 | geändert | SBE XI/1 50 |
+| 17.09.2013 | 01.01.2014 | Art. 2 Abs. 1, 3. | aufgehoben | SBE 2013 35 |
 
 ## VI C/4/1
 
@@ -106,3 +104,4 @@ hinzuzurechnen.
 | Art. 1 Abs. 1, 7. | 25.11.2008 | 25.11.2008 | eingefügt | SBE XI/1 50 |
 | Art. 2 Abs. 1 | 25.11.2008 | 25.11.2008 | geändert | SBE XI/1 50 |
 | Art. 2 Abs. 1, 1. | 21.03.2006 | 07.05.2006 | aufgehoben | SBE IX/7 366 |
+| Art. 2 Abs. 1, 3. | 17.09.2013 | 01.01.2014 | aufgehoben | SBE 2013 35 |
