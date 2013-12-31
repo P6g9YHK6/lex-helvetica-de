@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch Reformierte Landeskirche des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.1"
-version_date: "2011-11-17"
+version_date: "2014-01-01"
 type: "Anderes"
 adopted: "1991-01-24"
 in_force_since: "2002-05-30"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kirchenordnung für die Evangelisch Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 17.11.2011)
+Vom 24.01.1991 (Stand 01.01.2014)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -793,9 +793,9 @@ Vom 24.01.1991 (Stand 17.11.2011)
 
 ##### Art. 124 Jahresrechnung und Budget <a id="art-124"></a>
 
-<sup>1</sup> Der Kirchenrat legt alljährlich der Kirchgemeindeversammlung Jahresrechnung und Budget zur Genehmigung vor.
+<sup>1</sup> Der Kirchenrat legt alljährlich der Kirchgemeindeversammlung Jahresrechnung und Budget zur Genehmigung vor. Diese richten sich nach dem einheitlichen Kontoplan der Landeskirche gemäss Artikel 217 Absatz 3 Buchstabe e1.
 
-<sup>2</sup> Die Kirchgemeinden sind gehalten, auch Steuerbeträge für Werke der inneren und äusseren Mission und für die Entwicklungszusammenarbeit zur Verfügung zu stellen.
+<sup>2</sup> Die Kirchgemeinden sind gehalten, auch Steuerbeträge für Werke der Diakonie, Mission und für die Entwicklungszusammenarbeit zur Verfügung zu stellen.
 
 #### 1.5.2. Erstellung und Unterhalt der kircheneigenen Gebäude
 
@@ -1064,7 +1064,7 @@ Vom 24.01.1991 (Stand 17.11.2011)
 
 ##### Art. 159 Ferienanspruch <a id="art-159"></a>
 
-<sup>1</sup> Angestellte der Kirchgemeinde haben bis zum zurückgelegten 40. Altersjahr Anrecht auf vier Wochen, vom 41. Altersjahr an auf fünf und vom 61. Altersjahr an auf sechs Wochen Ferien pro Jahr. Die Ferien sind in der Regel während der Schulferien zu beziehen.
+<sup>1</sup> Angestellte der Kirchgemeinde haben bis zum zurückgelegten 60. Altersjahr Anrecht auf fünf Wochen und vom 61. Altersjahr an auf sechs Wochen Ferien pro Jahr. Die Ferien sind in der Regel während der Schulferien zu beziehen.
 
 ##### Art. 160 Entschädigung bei Krankheit oder Unfall <a id="art-160"></a>
 
@@ -1412,59 +1412,49 @@ Vom 24.01.1991 (Stand 17.11.2011)
 
 <sup>1</sup> Die Kasse der Evangelisch-Reformierten Landeskirche dient folgenden Zwecken:
 
-- a. Gewährleistung der gesamtkirchlichen Dienste;
+- a. Gewährleistung der gesamtkirchlichen Aufgaben, den regionalen Diensten und ständigen Aufträgen;
 - b. Unterstützung der Aufgaben der Kirchgemeinden durch einen Finanzausgleich unter den Kirchgemeinden;
 - c. …
+- c1. Verwaltung der Reformierten Landeskirche des Kantons Glarus;
 - d. Unterstützung der Weiterbildung von kirchlichen Mitarbeitern und Mitarbeiterinnen;
-- e. Leistung von Pflichtbeiträgen an
-  - 1. den Schweizerischen Evangelischen Kirchenbund, dessen Institutionen und Hilfswerke und die von der Kirchenbundsversammlung beschlossenen besonderen Ausgaben,
-  - 2. den Evangelischen Mediendienst,
-  - 3. den Verein zur Herausgabe des Gesangbuches der evangelisch-reformierten Kirchen der deutschsprachigen Schweiz,
-  - 4. das Konkordat betreffend gegenseitige Zulassung evangelisch-reformierter Pfarrer in den Kirchendienst;
-- f. Leistung von Beiträgen an
-  - 1. die von der Deutschschweizerischen Kirchenkonferenz empfohlenen Unterstützungen,
-  - 2. weitere Institutionen, denen die Landeskirche als Mitglied angehört;
+- e. Leistung von Pflichtbeiträgen gemäss den Beschlüssen der Synode;
+- f. Leistung von Beiträgen gemäss den Beschlüssen des kantonalen Kirchenrates;
 - g. Finanzierung weiterer von der Synode oder vom kantonalen Kirchenrat beschlossener einmaliger oder wiederkehrender Ausgaben.
 
 ##### Art. 204 Einnahmen <a id="art-204"></a>
 
 <sup>1</sup> Die Einnahmen der Kasse der Evangelisch-Reformierten Landeskirche bestehen aus
 
-- a. Abgaben der Kirchgemeinden zum Finanzausgleich gemäss dem Gesetz über das Steuerwesen des Kantons Glarus;
+- a. den von der Synode beschlossenen Abgaben;
 - b. den von der Synode beschlossenen Steuerbeiträgen der Kirchgemeinden;
 - c. den Zinsen des Vermögens der Evangelisch-Reformierten Landeskirche;
 - d. Schenkungen und Vermächtnissen.
 
 ##### Art. 205 Bezahlung der Gemeindebeiträge <a id="art-205"></a>
 
-<sup>1</sup> Die Steuerbeiträge der Kirchgemeinden gemäss vorgängigem Artikel Buchstabe b werden jeweils von der Synode in Prozenten der einfachen Steuer gemäss dem Gesetz über das Steuerwesen des Kantons Glarus beschlossen.
+<sup>1</sup> Die Steuerbeiträge der Kirchgemeinden gemäss Artikel 204 Buchstabe b werden jeweils von der Synode in Prozenten der einfachen Steuer gemäss der Steuergesetzgebung des Kantons Glarus beschlossen.
 
-<sup>2</sup> Die Beiträge gemäss Buchstaben a und b des vorgängigen Artikels sind bis spätestens Ende März der Kasse der Evangelisch-Reformierten Landeskirche zu überweisen.
+<sup>2</sup> Diese Beiträge sind bis spätestens Ende März der Kasse der Evangelisch-Reformierten Landeskirche zu überweisen.
 
-##### Art. 206 Verwendung der Abgaben zum Finanzausgleich <a id="art-206"></a>
+##### Art. 206–208 … <a id="art-206"></a> <a id="art-207"></a> <a id="art-208"></a>
 
-<sup>1</sup> Die Abgaben der Kirchgemeinden gemäss Artikel 204 Buchstabe a dienen dem Finanzausgleich unter den Kirchgemeinden. Darunter fallen:
+##### Art. 208a Sonderrechnung Finanzausgleich <a id="art-208a"></a>
 
-- a. Ausgleichszahlungen an Kirchgemeinden mit unterdurchschnittlicher Steuerkraft;
-- b. Finanzierung von Diensten im regionalen Bereich;
-- c. …
-- d. Mitfinanzierung der Weiterbildung der kirchlichen Angestellten und freiwilliger Mitarbeiter und Mitarbeiterinnen;
-- e. Äufnung eines Ausgleichsfonds zum Zweck der Subventionierung von Bauvorhaben der Kirchgemeinden.
-- f. Auszahlung eines Beitrags an die Kirchgemeinde Braunwald aufgrund der Weitläufigkeit und Autofreiheit von Braunwald.
+<sup>1</sup> Die Evangelisch-Reformierte Landeskirche unterhält eine Sonderrechnung Finanzausgleich für folgende Zwecke:
 
-<sup>2</sup> Die Berechnung der Ausgleichszahlungen gemäss Absatz 1 Buchstabe a wird in einer Verordnung von der Synode festgelegt.
+- a. Steuerkraftausgleich unter den Kirchgemeinden;
+- b. Beiträge an Gemeinde-Reorganisationen;
+- c. Beiträge für besondere Lasten der Kirchgemeinden.
 
-##### Art. 207 Verwendung der übrigen Einnahmen <a id="art-207"></a>
+<sup>2</sup> Diese Sonderrechnung Finanzausgleich wird gespiesen durch Steuerbeiträge der Kirchgemeinden gemäss Artikel 204 Buchstabe b.
 
-<sup>1</sup> Die übrigen Einnahmen der Landeskirche sind bestimmt für gesamtkirchliche Aufgaben und für die Verwaltung der Landeskirche.
-
-##### Art. 208 … <a id="art-208"></a>
+<sup>3</sup> Die Bedingungen für einen Anspruch aus der Sonderrechnung Finanzausgleich sind in einer Verordnung der Synode festgelegt.
 
 ##### Art. 209 Baufonds <a id="art-209"></a>
 
 <sup>1</sup> Die Evangelisch-Reformierte Landeskirche unterhält einen Fonds zum Zweck der Mitfinanzierung von Bauvorhaben der Kirchgemeinden und der Landeskirche.
 
-<sup>2</sup> Dieser Fonds wird gespiesen durch Beiträge aus dem Finanzausgleich gemäss Artikel 206 Absatz 1 Buchstabe e und nach Bedarf durch Steuerbeiträge der Kirchgemeinden gemäss Beschluss der Synode.
+<sup>2</sup> Dieser Fonds wird gespiesen durch Beiträge gemäss Artikel 204 Buchstabe b.
 
 <sup>3</sup> Die Bedingungen für Zahlungen aus dem Fonds sind in einer Verordnung festgelegt.
 
@@ -1534,6 +1524,7 @@ Vom 24.01.1991 (Stand 17.11.2011)
 - c. Aufstellung von Anstellungsverträgen, Stellenbeschreibungen und Pflichtenheften für die von ihm gewählten Amtsinhaber und Amtsinhaberinnen;
 - d. Anordnung und Empfehlung von Kollekten;
 - e. …
+- e1. Erlass eines einheitlichen Kontoplanes für die Kirchgemeinden und die Kantonalkirche mit entsprechenden Ausführungsbestimmungen;
 - f. periodische Besuche von Kirchgemeinden;
 - g. Empfehlung der Studierenden der Theologie an die Kirchlich-Theologische Schule und an die Theologische Konkordatsprüfungsbehörde;
 - h. Beauftragung von Pfarrerinnen und Pfarrern als Mentor/Mentorin für die Ausbildungszeit von Studierenden gemäss den Richtlinien des Konkordats;
@@ -1781,3 +1772,24 @@ SBE IV/6 415
 | 17.11.2011 | 17.11.2011 | Art. 72 Abs. 1 | geändert | SBE 2013 31 |
 | 17.11.2011 | 17.11.2011 | Art. 80 Abs. 1, b. | geändert | SBE 2013 31 |
 | 17.11.2011 | 17.11.2011 | Art. 80 Abs. 2 | geändert | SBE 2013 31 |
+| 30.05.2013 | 01.01.2014 | Art. 124 Abs. 1 | geändert | SBE 2014 59 |
+| 30.05.2013 | 01.01.2014 | Art. 124 Abs. 2 | geändert | SBE 2014 59 |
+| 30.05.2013 | 01.01.2014 | Art. 217 Abs. 3, e1. | eingefügt | SBE 2014 59 |
+| 14.11.2013 | 01.01.2014 | Art. 159 Abs. 1 | geändert | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 203 Abs. 1, a. | geändert | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 203 Abs. 1, c1. | eingefügt | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 203 Abs. 1, e. | geändert | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 203 Abs. 1, e., 1. | aufgehoben | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 203 Abs. 1, e., 2. | aufgehoben | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 203 Abs. 1, e., 3. | aufgehoben | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 203 Abs. 1, e., 4. | aufgehoben | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 203 Abs. 1, f. | geändert | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 203 Abs. 1, f., 1. | aufgehoben | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 203 Abs. 1, f., 2. | aufgehoben | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 204 Abs. 1, a. | geändert | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 205 Abs. 1 | geändert | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 205 Abs. 2 | geändert | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 206 | aufgehoben | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 207 | aufgehoben | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 208a | eingefügt | SBE 2014 60 |
+| 14.11.2013 | 01.01.2014 | Art. 209 Abs. 2 | geändert | SBE 2014 60 |
