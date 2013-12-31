@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [412.105](412.105%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [412.106](412.106%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%20des%20Unterrichtes%E2%80%A6.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 1998-09-01 | 1998-09-01 |
 | [412.107](412.107%20Beschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Beschluss über den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) |  | 2002-08-01 | 2007-08-28 |
+| [412.108](412.108%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-01-01 | 2014-01-01 |
 | [412.109](412.109%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%E2%80%A6%20%28HFSV%29.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) |  | 2014-01-01 | 2014-01-01 |
 | [412.110](412.110%20Beschluss%20betreffend%20die%20%C3%9Cbernahme%20der%20Tr%C3%A4gerschaft%20der%20Gewerblich-Industriellen%20Berufsschule%E2%80%A6.md) | Beschluss betreffend die Übernahme der Trägerschaft der Gewerblich-Industriellen Berufsschule Schaffhausen (GIBS) durch den Kanton Schaffhausen |  | 1985-01-01 | 1985-01-01 |
 | [412.120](412.120%20Beschluss%20betreffend%20die%20Eingliederung%20der%20Berufsschule%20%2BGF%2B%20in%20die%20Gewerblich-Industrielle%E2%80%A6.md) | Beschluss betreffend die Eingliederung der Berufsschule +GF+ in die Gewerblich-Industrielle Berufsschule Schaffhausen |  | 1988-01-01 | 1988-01-01 |
