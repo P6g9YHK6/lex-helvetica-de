@@ -4,16 +4,16 @@ nr: "VIII B/3/4"
 title: "Verordnung über die Erhebung einer Abgabe auf die Deponierung von Abfällen"
 short: "Deponieabgabeverordnung, DAV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.3.4"
-version_date: "2007-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2003-04-01"
 in_force_since: "2004-01-01"
 source_format: "lexwork"
 ---
 
-# Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und sauberem Aushub
+# Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und unverschmutztem Aushub
 
-Vom 01.04.2003 (Stand 01.01.2007)
+Vom 01.04.2003 (Stand 01.01.2014)
 
 Der Regierungsrat,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ## Art. 2 Abgabepflicht <a id="art-2"></a>
 
-<sup>1</sup> Die Abgabe ist vom Betreiber von Inertstoffdeponien geschuldet.
+<sup>1</sup> Die Abgabe ist vom Betreiber von Deponien und Rekultivierungen geschuldet, auf denen Inertstoffe und/oder unverschmutzter Aushub abgelagert werden.
 
 ## Art. 3 Abgabesatz <a id="art-3"></a>
 
