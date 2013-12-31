@@ -3,24 +3,24 @@ canton: "LU"
 nr: "712b"
 title: "Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau"
 link: "https://srl.lu.ch/app/de/texts_of_law/712b"
-version_date: "2010-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "1996-06-11"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-## Nr. 712b Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau 
+# Nr. 712b Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau 
 
-## vom 11. Juni 1996* (Stand 1. Januar 2010)
+## vom 11. Juni 1996* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_11_juni_1996_stand_1_januar_2010-1] , auf Antrag des Justizdepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^vom_11_juni_1996_stand_1_januar_2014-1], auf Antrag des Justizdepartementes,
 
 beschliesst:
 
-[^vom_11_juni_1996_stand_1_januar_2010-1]: SRL Nr. 709a
+[^vom_11_juni_1996_stand_1_januar_2014-1]: SRL Nr. 709a
 
 ## I. Allgemeine Bestimmungen
 
@@ -82,23 +82,18 @@ Erstellung und Änderung von Bauten und Anlagen Die Erstellung und Änderung von
 
 Ausnahmen Ausnahmen von den Schutzvorschriften können bewilligt werden a. im Interesse der Schutzziele oder b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist. Die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-### 9
+### § 11 <a id="art-11"></a>
 
-### , die Dienststelle Landwirtschaft und Wald.
-
-#### § 11 <a id="art-11"></a>
-
-Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_11-1] die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation[^art_11-2] gemäss § 58 der Planungs- und Bauverordnung vom
-
-- 27. November 2001[^art_11-3],[^art_11-4] b. für Baubewilligungen die Gemeinde, c. für andere Ausnahmebewilligungen, namentlich für Bewilligungsgesuche zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966 [^art_11-5]
+Zuständigkeit Zuständig ist a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_11-1] die Dienststelle Raum und Wirtschaft[^art_11-2] gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^art_11-3],[^art_11-4] b. für Baubewilligungen die Gemeinde,[^art_11-5] c. für andere Ausnahmebewilligungen, namentlich für Bewilligungsgesuche zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^art_11-6], die Dienststelle Landwirtschaft und Wald.
 
 [^art_11-1]: SR 700
-[^art_11-2]: Gemäss Änderung vom 23. März 2004 der Verordnung zum Gesetz über den Natur- und Landschaftsschutz, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt. 
+[^art_11-2]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt. 
 [^art_11-3]: SRL Nr. 736
 [^art_11-4]: Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385). 
-[^art_11-5]: SR 451
+[^art_11-5]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_11-6]: SR 451
 
-#### § 12 <a id="art-12"></a>
+### § 12 <a id="art-12"></a>
 
 Anhörung
 
