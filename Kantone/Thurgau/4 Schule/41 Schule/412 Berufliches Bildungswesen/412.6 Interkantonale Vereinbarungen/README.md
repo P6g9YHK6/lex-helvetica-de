@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [412.615](412.615%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2008-01-01 |
 | [412.618](412.618%20Interkantonale%20Fachhochschulvereinbarung%20ab%202005%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung ab 2005 | FHV | 2005-10-01 | 2005-10-01 |
 | [412.619](412.619%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
+| [412.620](412.620%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-01-01 | 2014-01-01 |
 | [412.631](412.631%20Vereinbarung%20%C3%BCber%20die%20Fachhochschule%20Ostschweiz.md) | Vereinbarung über die Fachhochschule Ostschweiz |  | 1999-09-20 | 1999-09-20 |
 | [412.632](412.632%20Vereinbarung%20%C3%BCber%20die%20Interkantonale%20Fachhochschule%20St.%20Gallen.md) | Vereinbarung über die Interkantonale Fachhochschule St. Gallen |  | 2000-01-01 | 2000-01-01 |
 | [412.636](412.636%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
