@@ -3,29 +3,30 @@ canton: "LU"
 nr: "739"
 title: "Reklameverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/739"
-version_date: "2013-06-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "1997-06-03"
 in_force_since: "2006-03-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 739 Reklameverordnung 
+# Reklameverordnung
 
-## vom 3. Juni 1997* (Stand 1. Juni 2013)
+vom 03.06.1997 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 106 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^vom_3_juni_1997_stand_1_juni_2013-1], die Artikel 99 und 100 der Signalisationsverordnung vom 5. September 1979[^vom_3_juni_1997_stand_1_juni_2013-2] sowie § 116 des Planungs- und Baugesetzes vom 7. März 1989[^vom_3_juni_1997_stand_1_juni_2013-3],[^vom_3_juni_1997_stand_1_juni_2013-4] auf Antrag des Baudepartementes,
+gestützt auf Artikel 106 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^preamble-1], die Artikel 99 und 100 der Signalisationsverordnung vom 5. September 1979[^preamble-2] sowie § 116 des Planungs- und Baugesetzes vom 7. März 1989[^preamble-3],
+
+auf Antrag des Baudepartementes,
 
 beschliesst:
 
-[^vom_3_juni_1997_stand_1_juni_2013-1]: SR 741.01
-[^vom_3_juni_1997_stand_1_juni_2013-2]: SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^vom_3_juni_1997_stand_1_juni_2013-3]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_3_juni_1997_stand_1_juni_2013-4]: Fassung des Ingresses gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34). 
+[^preamble-1]: SR [741.01](https://db.clex.ch/link/Bund/741.01/de)
+[^preamble-2]: SR [741.21](https://db.clex.ch/link/Bund/741.21/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^preamble-3]: SRL Nr. [735](https://srl.lu.ch/data/735/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
 ### § 1 Inhalt und Zweck <a id="art-1"></a>
 
@@ -37,15 +38,15 @@ beschliesst:
 
 <sup>1</sup> Die Vorschriften dieser Verordnung gelten für alle Reklamen im Freien.
 
-<sup>2</sup> Vorbehalten bleiben die Vorschriften der Signalisationsverordnung für Strassenreklamen und der Verordnung über die technischen Anforderungen an Strassenfahrzeuge vom 19. Juni 1995[^art_2-1] für Reklamen an Fahrzeugen. 2
+<sup>2</sup> Vorbehalten bleiben die Vorschriften der Signalisationsverordnung für Strassenreklamen und der Verordnung über die technischen Anforderungen an Strassenfahrzeuge vom 19. Juni 1995[^art_2-1] für Reklamen an Fahrzeugen.
 
-[^art_2-1]: SR 741.41
+[^art_2-1]: SR [741.41](https://db.clex.ch/link/Bund/741.41/de)
 
 ### § 3 Begriffe <a id="art-3"></a>
 
 <sup>1</sup> Reklamen sind Einrichtungen und Ankündigungen, die namentlich mittels Schrift, Form, Farbe, Ton und Licht der Werbung dienen.
 
-<sup>2</sup> Strassenreklamen sind Reklamen, die im Wahrnehmungsbereich der Fahrzeugführenden liegen, während diese ihre Aufmerksamkeit dem Verkehr zuwenden.[^art_3-1]
+<sup>2</sup> Strassenreklamen sind Reklamen, die im Wahrnehmungsbereich der Fahrzeugführenden liegen, während diese ihre Aufmerksamkeit dem Verkehr zuwenden.
 
 <sup>3</sup> Eigenreklamen werben für Firmen, Betriebe, Produkte, Dienstleistungen, Veranstaltungen, Ideen und dergleichen, die mit dem Standort der Reklame in einem örtlichen Zusammenhang stehen.
 
@@ -55,15 +56,13 @@ beschliesst:
 
 <sup>6</sup> Reklameanschlagstellen sind dauernde Einrichtungen wie Anschlagwände und -säulen zum wechselnden Anschlag von Fremdreklamen auf öffentlichem oder privatem Grund.
 
-[^art_3-1]: Fassung gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34).
+### § 4 Kommunale Vorschriften <a id="art-4"></a>
 
-### § 4 <a id="art-4"></a>
+<sup>1</sup> Die Gemeinden können in ihren Bau- und Zonenreglementen soweit notwendig ergänzende Vorschriften über Reklamen erlassen.
 
-Kommunale Vorschriften Die Gemeinden können in ihren Bau- und Zonenreglementen soweit notwendig ergänzende Vorschriften über Reklamen erlassen.
+## 2 Bewilligungspflicht und -verfahren
 
-## II. Bewilligungspflicht und -verfahren
-
-### 1. Bewilligungspflicht
+### 2.1 Bewilligungspflicht
 
 #### § 5 Grundsatz <a id="art-5"></a>
 
@@ -71,39 +70,40 @@ Kommunale Vorschriften Die Gemeinden können in ihren Bau- und Zonenreglementen 
 
 <sup>2</sup> Reklamen in Schaufenstern oder in Schaukästen bedürfen keiner Bewilligung, sofern diese nicht wie Reklameanschlagstellen benützt werden.
 
-#### § 6 <a id="art-6"></a>
+#### § 6 Ausnahmen <a id="art-6"></a>
 
-Ausnahmen Keiner Bewilligung bedürfen unter dem Vorbehalt der bundesrechtlichen Regelung für Strassenreklamen 3
+<sup>1</sup> Keiner Bewilligung bedürfen unter dem Vorbehalt der bundesrechtlichen Regelung für Strassenreklamen
 
-a. Fremdreklamen an Reklameanschlagstellen, b. unbeleuchtete, flach an der Fassade angebrachte Firmenanschriften von höchstens 0,5 m<sup>2</sup>, c. Reklamen für besondere Verkaufs- und Dienstleistungsangebote von höchstens 1,2 m<sup>2</sup>, d. Reklamen für örtliche Veranstaltungen wie gesellschaftliche oder sportliche Anlässe, Ausstellungen usw. von höchstens 1,2 m<sup>2</sup> während 6 Wochen vor und 5 Tagen nach der Veranstaltung,[^art_6-1] e. Reklamen für Wahlen und Abstimmungen von höchstens 3,5 m<sup>2</sup> während 6 Wochen vor und 5 Tagen nach dem Wahl- oder Abstimmungstag,[^art_6-2] f. Reklamen, die während der Bauzeit über den Bau, die Bauherrschaft, die am Bau beteiligten oder die vom Bau betroffenen Unternehmungen und Firmen orientieren.
+- a. Fremdreklamen an Reklameanschlagstellen,
+- b. unbeleuchtete, flach an der Fassade angebrachte Firmenanschriften von höchstens 0,5 m²,
+- c. Reklamen für besondere Verkaufs- und Dienstleistungsangebote von höchstens 1,2 m²,
+- d. Reklamen für örtliche Veranstaltungen wie gesellschaftliche oder sportliche Anlässe, Ausstellungen usw. von höchstens 1,2 m² während 6 Wochen vor und 5 Tagen nach der Veranstaltung,
+- e. Reklamen für Wahlen und Abstimmungen von höchstens 3,5 m² während 6 Wochen vor und 5 Tagen nach dem Wahl- oder Abstimmungstag,
+- f. Reklamen, die während der Bauzeit über den Bau, die Bauherrschaft, die am Bau beteiligten oder die vom Bau betroffenen Unternehmungen und Firmen orientieren.
 
-[^art_6-1]: Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 15. Februar 2011 (G 2011 74).
-[^art_6-2]: Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 15. Februar 2011 (G 2011 74). Der bisherige Unterabsatz e wurde zu Unterabsatz f. 
+### 2.2 Bewilligungsverfahren
 
-### 2. Bewilligungsverfahren
+#### § 7 Bewilligungsbehörde <a id="art-7"></a>
 
-#### § 7[^art_7-1] <a id="art-7"></a>
+<sup>1</sup> Die Dienststelle Raum und Wirtschaft[^art_7-1] erteilt die Bewilligungen für Reklamen, soweit der Regierungsrat diese Kompetenz nicht auf Gesuch hin der Gemeinde übertragen hat.
 
-Bewilligungsbehörde Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation erteilt die Bewilligungen für Reklamen, soweit der Regierungsrat diese Kompetenz nicht auf Gesuch hin der Gemeinde übertragen hat.
-
-[^art_7-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_7-1]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in den §§ 7 und 8 die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
 
 #### § 8 Reklamegesuch <a id="art-8"></a>
 
-<sup>1</sup> Das Reklamegesuch ist in mindestens dreifacher Ausfertigung bei der Gemeinde einzureichen.[^art_8-1]
+<sup>1</sup> Das Reklamegesuch ist in mindestens dreifacher Ausfertigung bei der Gemeinde einzureichen.
 
 <sup>2</sup> Es ist durch den Gesuchsteller oder die Gesuchstellerin und durch den Grundeigentümer oder die Grundeigentümerin zu unterzeichnen.
 
-<sup>3</sup> Soweit der Gemeinde die Kompetenz zur Bewilligung von Reklamen nicht übertragen worden ist, leitet sie das Gesuch mit ihrem Antrag an die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation weiter.[^art_8-2]
-
-[^art_8-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-[^art_8-2]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+<sup>3</sup> Soweit der Gemeinde die Kompetenz zur Bewilligung von Reklamen nicht übertragen worden ist, leitet sie das Gesuch mit ihrem Antrag an die Dienststelle Raum und Wirtschaft weiter.
 
 #### § 9 Beilagen zum Gesuch <a id="art-9"></a>
 
-<sup>1</sup> Dem Reklamegesuch sind beizulegen a. ein Situationsplan (Auszug aus dem nachgeführten Grundbuchplan) im Massstab 1:500 mit dem Standort der Reklame, 4
+<sup>1</sup> Dem Reklamegesuch sind beizulegen
 
-b. eine massstäbliche Skizze oder Fotomontage mit Angaben über Art, Ausführung, Grösse, Farbe und Text der Reklame, c. eine Bewilligung der zuständigen Behörde, wenn die Reklame öffentlichen Grund beansprucht.
+- a. ein Situationsplan (Auszug aus dem nachgeführten Grundbuchplan) im Massstab 1:500 mit dem Standort der Reklame,
+- b. eine massstäbliche Skizze oder Fotomontage mit Angaben über Art, Ausführung, Grösse, Farbe und Text der Reklame,
+- c. eine Bewilligung der zuständigen Behörde, wenn die Reklame öffentlichen Grund beansprucht.
 
 <sup>2</sup> Wenn es zur Prüfung des Gesuchs notwendig ist, können weitere Unterlagen einverlangt werden.
 
@@ -111,24 +111,20 @@ b. eine massstäbliche Skizze oder Fotomontage mit Angaben über Art, Ausführun
 
 <sup>1</sup> Die Bewilligungsbehörde prüft, ob das Gesuch den formellen Anforderungen genügt. Ist dies nicht der Fall, setzt sie eine Frist zur Behebung der Mängel mit der Androhung, auf das Gesuch werde sonst nicht eingetreten.
 
-<sup>2</sup> Die Bewilligungsbehörde hat den interessierten kantonalen Dienststellen Gelegenheit zu geben, zum Gesuch innert der gesetzten Frist Stellung zu nehmen.[^art_10-1]
+<sup>2</sup> Die Bewilligungsbehörde hat den interessierten kantonalen Dienststellen Gelegenheit zu geben, zum Gesuch innert der gesetzten Frist Stellung zu nehmen.
 
-[^art_10-1]: Fassung gemäss Änderung der Planungs- und Bauverordnung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 216). 
+#### § 11 Entscheid <a id="art-11"></a>
 
-#### § 11[^art_11-1] Entscheid <a id="art-11"></a>
-
-<sup>1</sup> Die Bewilligungsbehörde entscheidet über das Reklamegesuch, sobald die Stellungnahmen der interessierten kantonalen Dienststellen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist. Vorbehalten bleiben die Vorschriften zur Koordination bei Baubewilligungsverfahren nach dem Planungs- und Baugesetz und bei Projektbewilligungsverfahren nach dem Strassengesetz vom 21. März 1995[^art_11-2], nach dem Weggesetz vom 23. Oktober 1990[^art_11-3] und nach dem Wasserbaugesetz vom 30. Januar 1979[^art_11-4] sowie weitere Bewilligungen, insbesondere nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 (§ 29)[^art_11-5].
+<sup>1</sup> Die Bewilligungsbehörde entscheidet über das Reklamegesuch, sobald die Stellungnahmen der interessierten kantonalen Dienststellen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist. Vorbehalten bleiben die Vorschriften zur Koordination bei Baubewilligungsverfahren nach dem Planungs- und Baugesetz und bei Projektbewilligungsverfahren nach dem Strassengesetz vom 21. März 1995[^art_11-1], nach dem Weggesetz vom 23. Oktober 1990[^art_11-2] und nach dem Wasserbaugesetz vom 30. Januar 1979[^art_11-3] sowie weitere Bewilligungen, insbesondere nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 (§ 29)[^art_11-4].
 
 <sup>2</sup> Soweit die Bewilligungsbehörde in den ausdrücklich vorgesehenen Fällen Ausnahmen von den Vorschriften dieser Verordnung oder von den bundesrechtlichen Vorschriften bewilligen will, hat sie dies in der Bewilligung, nötigenfalls mit Bedingungen und Auflagen, ausdrücklich festzuhalten.
 
-<sup>3</sup> Der Entscheid ist dem Gesuchsteller oder der Gesuchstellerin, dem Grundeigentümer oder der Grundeigentümerin, der Gemeinde und den interessierten kantonalen Dienststellen zuzustellen.[^art_11-6] 5
+<sup>3</sup> Der Entscheid ist dem Gesuchsteller oder der Gesuchstellerin, dem Grundeigentümer oder der Grundeigentümerin, der Gemeinde und den interessierten kantonalen Dienststellen zuzustellen.
 
-[^art_11-1]: Fassung gemäss Änderung der Planungs- und Bauverordnung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 216). 
-[^art_11-2]: SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_11-3]: SRL Nr. 758a
-[^art_11-4]: SRL Nr. 760
-[^art_11-5]: SRL Nr. 709a
-[^art_11-6]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+[^art_11-1]: SRL Nr. [755](https://srl.lu.ch/data/755/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_11-2]: SRL Nr. [758a](https://srl.lu.ch/data/758a/de)
+[^art_11-3]: SRL Nr. [760](https://srl.lu.ch/data/760/de)
+[^art_11-4]: SRL Nr. [709a](https://srl.lu.ch/data/709a/de)
 
 #### § 12 Geltungsdauer <a id="art-12"></a>
 
@@ -136,7 +132,12 @@ b. eine massstäbliche Skizze oder Fotomontage mit Angaben über Art, Ausführun
 
 <sup>2</sup> Die Bewilligungsbehörde kann eine Verlängerung im Sinn von Absatz 1 in der Bewilligung ausschliessen, wenn eine Reklame – etwa für örtliche Veranstaltungen oder für besondere Verkaufsangebote – nur für einen bestimmten Zeitraum vorgesehen ist.
 
-<sup>3</sup> Die Bewilligung erlischt, a. wenn der Bewilligungsnehmer oder die Bewilligungsnehmerin darauf verzichtet, b. wenn die Bewilligungsbehörde dies innert der in Absatz 1 genannten Frist verfügt, c. wenn in den Fällen von Absatz 2 die Geltungsdauer der Reklamebewilligung ausläuft, d. wenn von der Bewilligung innert eines Jahres seit rechtskräftiger Erteilung kein Gebrauch gemacht wird; die Bewilligungsbehörde kann in diesem Fall die Bewilligung ausnahmsweise um ein Jahr verlängern.
+<sup>3</sup> Die Bewilligung erlischt,
+
+- a. wenn der Bewilligungsnehmer oder die Bewilligungsnehmerin darauf verzichtet,
+- b. wenn die Bewilligungsbehörde dies innert der in Absatz 1 genannten Frist verfügt,
+- c. wenn in den Fällen von Absatz 2 die Geltungsdauer der Reklamebewilligung ausläuft,
+- d. wenn von der Bewilligung innert eines Jahres seit rechtskräftiger Erteilung kein Gebrauch gemacht wird; die Bewilligungsbehörde kann in diesem Fall die Bewilligung ausnahmsweise um ein Jahr verlängern.
 
 #### § 13 Gebühren <a id="art-13"></a>
 
@@ -146,85 +147,73 @@ b. eine massstäbliche Skizze oder Fotomontage mit Angaben über Art, Ausführun
 
 <sup>3</sup> Vorbehalten bleiben die Gebühren für die Beanspruchung von öffentlichem Grund durch Reklamen nach Massgabe des Strassengesetzes vom 21. März 1995 (§ 25).
 
-### 3. Rechtsschutz
+### 2.3 Rechtsschutz
 
 #### § 14 <a id="art-14"></a>
 
-Gegen alle in Anwendung dieser Verordnung getroffenen Entscheide kann innert 20 Tagen seit Zustellung beim Kantonsgericht[^art_14-1] Verwaltungsgerichtsbeschwerde eingereicht werden. 6
+<sup>1</sup> Gegen alle in Anwendung dieser Verordnung getroffenen Entscheide kann innert 20 Tagen seit Zustellung beim Kantonsgericht[^art_14-1] Verwaltungsgerichtsbeschwerde eingereicht werden.
 
-[^art_14-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt. 
+[^art_14-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 
-## III. Zulässigkeit und Ausgestaltung der Reklamen
+## 3 Zulässigkeit und Ausgestaltung der Reklamen
 
-### 1. Bestimmungen für alle Reklamearten
+### 3.1 Bestimmungen für alle Reklamearten
 
 #### § 15 Unzulässige Reklamen <a id="art-15"></a>
 
-<sup>1</sup> Reklamen sind verboten, a. wenn sie die Verkehrssicherheit beeinträchtigen, mit Signalen oder Markierungen verwechselt werden oder durch ihre Ausgestaltung deren Wirkung herabsetzen könnten, b. wenn sie durch ihre Ausgestaltung oder Häufung das Orts- oder Landschaftsbild beeinträchtigen, c. an einzelnen Schutzobjekten wie Natur- und Kulturdenkmälern oder Aussichtspunkten, d. …[^art_15-1] e. wenn sie gegen Sitte und Anstand verstossen, insbesondere die menschliche Würde und Integrität verletzen.
+<sup>1</sup> Reklamen sind verboten,
 
-<sup>2</sup> In den Fällen von Absatz 1a ist die Signalisationsverordnung (Art. 96 f.) massgebend.[^art_15-2]
+- a. wenn sie die Verkehrssicherheit beeinträchtigen, mit Signalen oder Markierungen verwechselt werden oder durch ihre Ausgestaltung deren Wirkung herabsetzen könnten,
+- b. wenn sie durch ihre Ausgestaltung oder Häufung das Orts- oder Landschaftsbild beeinträchtigen ,
+- c. an einzelnen Schutzobjekten wie Natur- und Kulturdenkmälern oder Aussichtspunkten,
+- d . …
+- e. wenn sie gegen Sitte und Anstand verstossen, insbesondere die menschliche Würde und Integrität verletzen.
+
+<sup>2</sup> In den Fällen von Absatz 1a ist die Signalisationsverordnung (Art. 96 f.) massgebend.
 
 <sup>3</sup> Weitere bau- oder planungsrechtliche Vorschriften des kantonalen und kommunalen Rechts bleiben vorbehalten.
 
-[^art_15-1]: Gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34), wurde Unterabsatz d aufgehoben und Absatz 2 neu gefasst. 
-[^art_15-2]: Gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34), wurde Unterabsatz d aufgehoben und Absatz 2 neu gefasst. 
-
 #### § 16 Abstände und Ausladung <a id="art-16"></a>
 
-<sup>1</sup> Für freistehende Reklamen gelten die Vorschriften des Strassengesetzes über Strassenabstände von Bauten und Anlagen.[^art_16-1]
+<sup>1</sup> Für freistehende Reklamen gelten die Vorschriften des Strassengesetzes über Strassenabstände von Bauten und Anlagen.
 
 <sup>2</sup> Sofern das kommunale Recht keine weitergehende Einschränkung vorsieht, dürfen Reklamen höchstens 1,3 m von der Fassade abstehen. Der untere Rand solcher Reklamen muss sich mindestens 3 m über dem Boden befinden, wobei die Bewilligungsbehörde, insbesondere zum Schutz des Ortsbildes, Ausnahmen gestatten kann.
 
-[^art_16-1]: Fassung gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34).
-
 #### § 17 Grösse und Form <a id="art-17"></a>
 
-<sup>1</sup> Die Reklamen und die Reklameanschlagstellen dürfen weder übermässig gross noch sonst aussergewöhnlich auffallend sein. Insbesondere muss die Grösse von Reklamen und Reklameanschlagstellen an oder auf Gebäuden oder Anlagen in einem ausgewoge- 7
+<sup>1</sup> Die Reklamen und die Reklameanschlagstellen dürfen weder übermässig gross noch sonst aussergewöhnlich auffallend sein. Insbesondere muss die Grösse von Reklamen und Reklameanschlagstellen an oder auf Gebäuden oder Anlagen in einem ausgewogenen Verhältnis zur Grösse und zur architektonischen Gestaltung der Fassade oder Anlage sowie zur Wirkungsdistanz stehen.
 
-nen Verhältnis zur Grösse und zur architektonischen Gestaltung der Fassade oder Anlage sowie zur Wirkungsdistanz stehen.
-
-<sup>2</sup> …[^art_17-1]
+<sup>2</sup> …
 
 <sup>3</sup> Bei Einkaufszentren, Hochhäusern und dergleichen, in denen sich eine Vielzahl von Betrieben befindet, sind die Reklamen in geeigneter Form zusammenzufassen und in ihrer Grösse unter Wahrung der Gleichbehandlung der Betriebe zu beschränken.
 
-[^art_17-1]: Aufgehoben durch Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34).
+### 3.2 Bestimmungen für einzelne Reklamearten
 
-### 2. Bestimmungen für einzelne Reklamearten
+#### § 18 Eigenreklamen <a id="art-18"></a>
 
-#### § 18[^art_18-1] <a id="art-18"></a>
+<sup>1</sup> Pro Betrieb oder Firma ist eine Eigenreklame je Fassade zulässig. An der strassenseitigen Fassade sind weitere Eigenreklamen gestattet, wenn sie parallel zur Strasse angebracht werden.
 
-Eigenreklamen Pro Betrieb oder Firma ist eine Eigenreklame je Fassade zulässig. An der strassenseitigen Fassade sind weitere Eigenreklamen gestattet, wenn sie parallel zur Strasse angebracht werden.
-
-[^art_18-1]: Fassung gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34).
-
-#### § 19[^art_19-1] Fremdreklamen <a id="art-19"></a>
+#### § 19 Fremdreklamen <a id="art-19"></a>
 
 <sup>1</sup> Fremdreklamen dürfen grundsätzlich nur an bewilligten Reklameanschlagstellen gemäss § 3 Absatz 6 angebracht werden.
 
 <sup>2</sup> Darüber hinaus können Fremdreklamen in unmittelbarer Nähe von Stationsgebäuden der Bahnen und Verkehrsbetriebe, auf Sportplätzen, auf Bauabschrankungen sowie in Fussgängerunterführungen bewilligt werden. Die Gemeinden können in ihren Bau- und Zonenreglementen weitere Ausnahmefälle vorsehen.
 
-[^art_19-1]: Fassung gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34).
+#### § 20 Firmenanschriften <a id="art-20"></a>
 
-#### § 20[^art_20-1] <a id="art-20"></a>
+<sup>1</sup> Pro Betrieb oder Firma sind abhängig von der Grösse der Fassade höchstens zwei Firmenanschriften je Fassade zulässig. An der strassenseitigen Fassade sind weitere Firmenanschriften gestattet, wenn sie parallel zur Strasse angebracht werden.
 
-Firmenanschriften Pro Betrieb oder Firma sind abhängig von der Grösse der Fassade höchstens zwei Firmenanschriften je Fassade zulässig. An der strassenseitigen Fassade sind weitere Firmenanschriften gestattet, wenn sie parallel zur Strasse angebracht werden.
+#### § 21 Reklamen an Autobahnen und Autostrassen <a id="art-21"></a>
 
-[^art_20-1]: Fassung gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34).
+<sup>1</sup> Für Reklamen im Bereich von Autobahnen und Autostrassen ist die Signalisationsverordnung (Art. 98) massgebend.
 
-#### § 21[^art_21-1] <a id="art-21"></a>
+## 4 Aufsicht, Vollzug, Strafen
 
-Reklamen an Autobahnen und Autostrassen Für Reklamen im Bereich von Autobahnen und Autostrassen ist die Signalisationsverordnung (Art. 98) massgebend. 8
+### § 22 Aufsicht <a id="art-22"></a>
 
-[^art_21-1]: Fassung gemäss Änderung vom 10. Februar 2006, in Kraft seit dem 1. März 2006 (G 2006 34).
+<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_22-1] übt die Aufsicht über das Reklamewesen aus.
 
-## IV. Aufsicht, Vollzug, Strafen
-
-### § 22[^art_22-1] <a id="art-22"></a>
-
-Aufsicht Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_22-2] übt die Aufsicht über das Reklamewesen aus.
-
-[^art_22-1]: Fassung gemäss Änderung der Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 
-[^art_22-2]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt. 
+[^art_22-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
 
 ### § 23 Unterhalt <a id="art-23"></a>
 
@@ -238,15 +227,15 @@ Aufsicht Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_22-2] übt die Aufsic
 
 <sup>2</sup> Die Bewilligungsbehörde hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_24-1] für die Wiederherstellung des rechtmässigen Zustands zu sorgen.
 
-[^art_24-1]: SRL Nr. 40
+[^art_24-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
 ### § 25 Strafbestimmungen <a id="art-25"></a>
 
 <sup>1</sup> Wer ohne Bewilligung oder abweichend von den Bedingungen und Auflagen der Bewilligung Reklamen aufstellt, anbringt, aufstellen oder anbringen lässt, wird mit Busse bestraft.
 
-<sup>2</sup> Vorbehalten bleiben die Strafbestimmungen der Signalisationsverordnung (Art. 114). 9
+<sup>2</sup> Vorbehalten bleiben die Strafbestimmungen der Signalisationsverordnung (Art. 114).
 
-## V. Übergangs- und Schlussbestimmungen
+## 5 Übergangs- und Schlussbestimmungen
 
 ### § 26 Bewilligungen nach bisherigem Recht <a id="art-26"></a>
 
@@ -256,16 +245,38 @@ Aufsicht Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_22-2] übt die Aufsic
 
 <sup>3</sup> Für das Erlöschen der Bewilligung gelten sinngemäss die Vorschriften von § 12 Absatz 3.
 
-### § 27 <a id="art-27"></a>
+### § 27 Aufhebung bisherigen Rechts <a id="art-27"></a>
 
-Aufhebung bisherigen Rechts Die Reklameverordnung des Kantons Luzern vom 8. September 1975[^art_27-1] wird aufgehoben.
+<sup>1</sup> Die Reklameverordnung des Kantons Luzern vom 8. September 1975[^art_27-1] wird aufgehoben.
 
 [^art_27-1]: G 1975 165 (SRL Nr. 739)
 
-### § 28 <a id="art-28"></a>
+### § 28 Inkrafttreten <a id="art-28"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. Juli 1997 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. Juli 1997 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 3. Juni 1997
+G 1997 149
 
-Im Namen des Regierungsrates Schultheiss: Brigitte Mürner Staatsschreiber: Viktor Baumeler
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 03.06.1997 | 01.07.1997 | Erlass | Erstfassung | G 1997 149 |
+| 07.12.1999 | 01.01.2000 | § 22 | geändert | G 1999 338 |
+| 23.03.2004 | 01.04.2004 | § 10 Abs. 2 | geändert | G 2004 216 |
+| 23.03.2004 | 01.04.2004 | § 11 | geändert | G 2004 216 |
+| 10.02.2006 | 01.03.2006 | Ingress | geändert | G 2006 34 |
+| 10.02.2006 | 01.03.2006 | § 3 Abs. 2 | geändert | G 2006 34 |
+| 10.02.2006 | 01.03.2006 | § 15 Abs. 1, d . | aufgehoben | G 2006 34 |
+| 10.02.2006 | 01.03.2006 | § 15 Abs. 2 | geändert | G 2006 34 |
+| 10.02.2006 | 01.03.2006 | § 16 Abs. 1 | geändert | G 2006 34 |
+| 10.02.2006 | 01.03.2006 | § 17 Abs. 2 | aufgehoben | G 2006 34 |
+| 10.02.2006 | 01.03.2006 | § 18 | geändert | G 2006 34 |
+| 10.02.2006 | 01.03.2006 | § 19 | geändert | G 2006 34 |
+| 10.02.2006 | 01.03.2006 | § 20 | geändert | G 2006 34 |
+| 10.02.2006 | 01.03.2006 | § 21 | aufgehoben | G 2006 34 |
+| 11.12.2007 | 01.01.2008 | § 7 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 8 Abs. 1 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 8 Abs. 3 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 11 Abs. 3 | geändert | G 2007 445 |
+| 01.02.2011 | 15.02.2011 | § 6 | geändert | G 2011 74 |
