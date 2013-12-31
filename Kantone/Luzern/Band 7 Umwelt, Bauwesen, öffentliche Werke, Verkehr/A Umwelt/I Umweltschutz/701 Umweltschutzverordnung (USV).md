@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2011-02-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 701 Umweltschutzverordnung 
 
-## vom 15. Dezember 1998* (Stand 1. Februar 2011)
+## vom 15. Dezember 1998* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_februar_201-1] , auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^vom_15_dezember_1998_stand_1_januar_2014-1], auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-[^vom_15_dezember_1998_stand_1_februar_201-1]: SRL Nr. 700
+[^vom_15_dezember_1998_stand_1_januar_2014-1]: SRL Nr. 700
 
 ## I. Allgemeine Zuständigkeitsordnung
 
@@ -29,7 +29,7 @@ beschliesst:
 
 Kantonale Umweltschutzfachstelle
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie[^art_1-1]  nimmt die Aufgaben der kantonalen Umweltschutzfachstelle gemäss Bundesrecht wahr und vollzieht den Umweltschutz, soweit nicht ausdrücklich etwas anderes geregelt ist.
+<sup>1</sup> Die Dienststelle Umwelt und Energie[^art_1-1] nimmt die Aufgaben der kantonalen Umweltschutzfachstelle gemäss Bundesrecht wahr und vollzieht den Umweltschutz, soweit nicht ausdrücklich etwas anderes geregelt ist.
 
 <sup>2</sup> Es nimmt die Aufgaben gemäss kantonalem Recht wahr, sofern der Regierungsrat keine andere Behörde bezeichnet.
 
@@ -55,13 +55,11 @@ Umweltbeobachtung
 
 <sup>3</sup> Die Ergebnisse der Beobachtungen sind öffentlich.
 
-### sind der Dienststelle Um-
-
-#### § 5 <a id="art-5"></a>
+### § 5 <a id="art-5"></a>
 
 Förderung
 
-<sup>1</sup> Die Gesuche um Unterstützung gemäss § 7 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)[^art_5-1] welt und Energie einzureichen.
+<sup>1</sup> Die Gesuche um Unterstützung gemäss § 7 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)[^art_5-1] sind der Dienststelle Umwelt und Energie einzureichen.
 
 <sup>2</sup> Die Höhe der Unterstützung bemisst sich nach dem Ausmass des öffentlichen Interesses und der mutmasslichen Reduktion der Umweltbelastung und beträgt maximal 30 Prozent der Kosten.
 
@@ -69,7 +67,7 @@ Förderung
 
 [^art_5-1]: SRL Nr. 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-#### § 6 <a id="art-6"></a>
+### § 6 <a id="art-6"></a>
 
 ## III. Luftreinhaltung
 
@@ -79,7 +77,7 @@ Förderung
 
 Anlagen mit erheblicher Luftverunreinigung
 
-<sup>1</sup> Anlagen nach § 9 Absatz 4 EGUSG, die erhebliche Luftverunreinigungen verursachen, sind: a. Anlagen mit 100 bis 299 Parkplätzen, b. Anlagen mit Holzfeuerungen von mehr als 70 kW Feuerungswärmeleistung und handbeschickte Feuerungen für Restholz aus der holzverarbeitenden Industrie, c. Anlagen mit Öl- oder Gasfeuerungen von mehr als 350 kW Feuerungswärmeleistung, d. Industrie- und Gewerbeanlagen mit einem Schadstoffausstoss über der Mindestgrösse beim Massenstrom (Bagatellgrenze) nach der Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985[^art_7-1]  und e. Anlagen, von denen eine Geruchsbelästigung zu erwarten ist.
+<sup>1</sup> Anlagen nach § 9 Absatz 4 EGUSG, die erhebliche Luftverunreinigungen verursachen, sind: a. Anlagen mit 100 bis 299 Parkplätzen, b. Anlagen mit Holzfeuerungen von mehr als 70 kW Feuerungswärmeleistung und handbeschickte Feuerungen für Restholz aus der holzverarbeitenden Industrie, c. Anlagen mit Öl- oder Gasfeuerungen von mehr als 350 kW Feuerungswärmeleistung, d. Industrie- und Gewerbeanlagen mit einem Schadstoffausstoss über der Mindestgrösse beim Massenstrom (Bagatellgrenze) nach der Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985[^art_7-1] und e. Anlagen, von denen eine Geruchsbelästigung zu erwarten ist.
 
 <sup>2</sup> Die Dienststelle Umwelt und Energie ist die für die Stellungnahme zuständige Behörde.
 
@@ -155,31 +153,30 @@ b. überwacht die Einhaltung der Emissionsbegrenzungen und kann vom Inhaber eine
 
 ### Lenkungsabgaben
 
-### .
-
 #### § 17 <a id="art-17"></a>
 
-Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV) vom 12. November 1997[^art_17-1]
+Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV) vom 12. November 1997[^art_17-1].
 
 [^art_17-1]: SR 814.018
 
-#### § 17a <a id="art-17a"></a>
+#### § 17a[^art_17a-1] <a id="art-17a"></a>
+
+[^art_17a-1]: Eingefügt durch Änderung vom 3. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 42).
 
 ## IV. Lärmschutz
 
-### . beiziehen. 12
-
-#### § 18 <a id="art-18"></a>
+### § 18 <a id="art-18"></a>
 
 Publikumsveranstaltungen mit Schall und Laser
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 1996[^art_18-1]
+<sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 1996[^art_18-1].
 
-<sup>2</sup> Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei
+<sup>2</sup> Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei[^art_18-2] beiziehen.
 
 [^art_18-1]: SR 814.49
+[^art_18-2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 18, 39 und 45 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
 
-#### § 19 [^art_19-1] <a id="art-19"></a>
+### § 19[^art_19-1] <a id="art-19"></a>
 
 Mehrjahrespläne für den Lärmschutz an Strassen[^art_19-2]
 
@@ -190,7 +187,7 @@ Mehrjahrespläne für den Lärmschutz an Strassen[^art_19-2]
 [^art_19-1]: Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 411).
 [^art_19-2]: Fassung gemäss Änderung vom 17. November 2009, in Kraft seit dem 1. Dezember 2009 (G 2009 380). 
 
-#### § 19a[^art_19a-1] <a id="art-19a"></a>
+### § 19a[^art_19a-1] <a id="art-19a"></a>
 
 Lärmsanierung der Eisenbahnen Die Dienststelle Verkehr und Infrastruktur vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden im Rahmen der Lärmsanierung der Eisenbahnen.
 
@@ -202,30 +199,25 @@ Lärmsanierung der Eisenbahnen Die Dienststelle Verkehr und Infrastruktur vollzi
 
 ### § 20 <a id="art-20"></a>
 
-### [^vollzieht_die_bestimmun-1] vollzieht die Bestimmun-
+### § 21[^art_21-1] <a id="art-21"></a>
 
-[^vollzieht_die_bestimmun-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung « Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
-
-#### § 21[^art_21-1] <a id="art-21"></a>
-
-Getränkeverpackungen Die Dienststelle Lebensmittelkontrolle und Veterinärwesen gen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000[^art_21-2] .
+Getränkeverpackungen Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^art_21-2] vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli 2000[^art_21-3].
 
 [^art_21-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-[^art_21-2]: SR 814.621
+[^art_21-2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 21, 25, 35, 38 und 41a die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt. 
+[^art_21-3]: SR 814.621
 
-### .
+### § 22 <a id="art-22"></a>
 
-#### § 22 <a id="art-22"></a>
-
-Elektrische und elektronische Geräte Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte vom 14. Januar 1998[^art_22-1]
+Elektrische und elektronische Geräte Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte vom 14. Januar 1998[^art_22-1].
 
 [^art_22-1]: SR 814.620
 
-#### § 23 [^art_23-1] <a id="art-23"></a>
+### § 23[^art_23-1] <a id="art-23"></a>
 
 Projektbewilligungsverfahren für Deponien und Abfallanlagen
 
-<sup>1</sup> Die Vorschriften in den §§ 188 und 191–195 des Planungs- und Baugesetzes vom 7. März 1989 [^art_23-2]  zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren für Deponien und Abfallanlagen sinngemäss Anwendung.
+<sup>1</sup> Die Vorschriften in den §§ 188 und 191–195 des Planungs- und Baugesetzes vom 7. März 1989[^art_23-2] zum Baubewilligungsverfahren finden auf Projektbewilligungsverfahren für Deponien und Abfallanlagen sinngemäss Anwendung.
 
 <sup>2</sup> Das Projektbewilligungsgesuch ist auch im Kantonsblatt öffentlich bekannt zu machen.
 
@@ -234,49 +226,47 @@ Projektbewilligungsverfahren für Deponien und Abfallanlagen
 [^art_23-1]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 [^art_23-2]: SRL Nr. 735
 
-### der Abschluss, die Nachsor-
+### § 24 <a id="art-24"></a>
 
-#### § 24 <a id="art-24"></a>
-
-Deponienachsorge Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983[^art_24-1] ge und die Sanierung der Deponie.
+Deponienachsorge Als Deponienachsorge gilt gemäss Artikel 32b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983[^art_24-1] der Abschluss, die Nachsorge und die Sanierung der Deponie.
 
 [^art_24-1]: SR 814.01. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## 2. Sonderabfälle
 
-### bezeichnet Annahmestel-
-
-#### § 25 <a id="art-25"></a>
+### § 25 <a id="art-25"></a>
 
 <sup>2</sup> Es entsorgt insbesondere a. die Sonderabfälle, bei denen weder der Abgeber noch der Empfänger ermittelt werden kann, b. die Sonderabfälle, deren Abgeber oder Empfänger seine Entsorgungspflicht wegen Zahlungsunfähigkeit nicht erfüllen kann und seinen Wohn- oder Geschäftssitz im Kanton hat.
 
-<sup>3</sup> Die Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_25-1] len für Kleinmengen von Haushaltchemikalien und sammelt und entsorgt die übergebenen Abfälle.
-
-[^art_25-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 25, 35, 38 und 41a die Bezeichnung «Kantonsapotheker oder Kantonsapothekerin» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
+<sup>3</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bezeichnet Annahmestellen für Kleinmengen von Haushaltchemikalien und sammelt und entsorgt die übergebenen Abfälle.
 
 ## 3. Spezielle Abfallanlagen
 
-### sinngemäss anzuwenden.
-
-#### § 26 <a id="art-26"></a>
+### § 26 <a id="art-26"></a>
 
 Lagerung und Verschrottung ausgedienter Strassenfahrzeuge und Baumaschinen
 
 <sup>1</sup> Ausgediente Strassenfahrzeuge, Baumaschinen und dergleichen sowie Bestandteile davon dürfen im Freien nur auf bewilligten Sammelplätzen gelagert werden.
 
-<sup>2</sup> Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990[^art_26-1]
+<sup>2</sup> Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990[^art_26-1] sinngemäss anzuwenden.
 
 [^art_26-1]: SR 814.600
 
+### § 27 <a id="art-27"></a>
+
+Gestaltung der Sammelplätze für ausgediente Strassenfahrzeuge und Baumaschinen
+
+<sup>1</sup> Der Annahme- und der Verladeplatz für ausgediente Strassenfahrzeuge und Baumaschinen sind mit einem dichten und widerstandsfähigen Belag zu versehen und über einen Schlammsammler und Mineralölabscheider zu entwässern.
+
+<sup>2</sup> Die Vorbereitungs- und Demontagearbeiten sind auf einem dichten, abflusslosen und überdeckten Platz durchzuführen, der für die gefahrlose Entnahme von Treibstoff, Schmierölen, Säuren und dergleichen eingerichtet ist.
+
+<sup>3</sup> Die bautechnische Ausführung der Verkehrswege und des Betriebsareals ist den örtlichen Grund- und Quellwasserverhältnissen anzupassen.
+
+<sup>4</sup> Die zur weiteren Verwendung vorgesehenen Karosserien und Bestandteile sind in einem Gebäude zu lagern.
+
 ### 9
 
-#### § 27 <a id="art-27"></a>
-
 #### § 28 <a id="art-28"></a>
-
-Metallhaltige Abfallsperrgüter
-
-<sup>1</sup> Metallhaltige Abfallsperrgüter dürfen im Freien nur auf bewilligten Lagerplätzen, in Aufbereitungsanlagen des Altmetallhandels oder in den Sammelstellen der Gemeinden gelagert werden.
 
 <sup>2</sup> Die Gemeinden richten Sammelstellen ein oder organisieren Sonderabfuhren für metallhaltige Abfallsperrgüter.
 
@@ -308,23 +298,19 @@ Sanierungsprojekt
 
 10
 
-<sup>5</sup> Deponien und Standorte müssen zur Ablagerung von Siedlungsabfällen geschaffen und betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG geleistet werden können. Diese betragen maximal 20 Prozent der anrechenbaren Sanierungskosten.
-
 ## VI. Bodenschutz
 
-### entscheidet über weiter gehende
-
-#### § 33 <a id="art-33"></a>
+### § 33 <a id="art-33"></a>
 
 Bodenbelastungen, Nutzungseinschränkungen und Bodensanierungen
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Massnahmen gemäss Artikel 33 des Umweltschutzgesetzes, soweit keine anderen Zuständigkeiten festgelegt sind.
 
-<sup>2</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_33-1] Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
+<sup>2</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_33-1] entscheidet über weiter gehende Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
 
 [^art_33-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 33, 36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt. 
 
-#### § 34 <a id="art-34"></a>
+### § 34 <a id="art-34"></a>
 
 Umgang mit dem Boden
 
@@ -339,8 +325,6 @@ Umgang mit dem Boden
 ### 11
 
 #### § 35 <a id="art-35"></a>
-
-<sup>3</sup> Sie erteilt die Bewilligung zur Anwendung von Mitteln zum Schutz von Pflanzen vor Nagetieren (Rodentizide).
 
 #### § 36 <a id="art-36"></a>
 
@@ -364,35 +348,32 @@ Aufgaben der Dienststelle Umwelt und Energie
 
 <sup>2</sup> Es unterhält einen Pikettdienst für Öl- und Chemieunfälle.
 
-### sowie die Dienststel-
-
-#### § 38 <a id="art-38"></a>
+### § 38 <a id="art-38"></a>
 
 12
 
-<sup>2</sup> In der Arbeitsgruppe sind die Gebäudeversicherung, die Dienststelle Lebensmittelkontrolle und Veterinärwesen, die Dienststelle Wirtschaft und Arbeit[^art_38-1] le Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und Energie.
+<sup>2</sup> In der Arbeitsgruppe sind die Gebäudeversicherung, die Dienststelle Lebensmittelkontrolle und Verbraucherschutz, die Dienststelle Wirtschaft und Arbeit[^art_38-1] sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und Energie.
 
 [^art_38-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt. 
 
-#### § 39 <a id="art-39"></a>
+### § 39 <a id="art-39"></a>
 
 Meldestelle Die Einsatzzentrale der Luzerner Polizei ist die Meldestelle gemäss Bundesrecht.
 
-#### § 40 <a id="art-40"></a>
+### § 40 <a id="art-40"></a>
 
 Aufgebot und Koordination der Dienste für den Katastrophenschutz Die Einsatzzentrale bietet die Dienste gemäss den Alarmplänen auf, die Einsatzleitzentrale ergreift die nötigen Sofortmassnahmen und koordiniert den Einsatz.
 
-#### § 41 <a id="art-41"></a>
+### § 41 <a id="art-41"></a>
 
 Alarmierung und Information der Bevölkerung Die Alarmierung und die Information der Bevölkerung werden in einer Weisung des Bau-, Umwelt- und Wirtschaftsdepartementes geregelt.
 
-#### § 41a[^art_41a-1] <a id="art-41a"></a>
+### § 41a[^art_41a-1] <a id="art-41a"></a>
 
-Gefahrengutbeauftragtenverordnung Die Dienststelle Lebensmittelkontrolle und Veterinärwesen vollzieht im Bereich der Strasse die Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) vom 15. Juni 2001 .
-
-<sup>30</sup>
+Gefahrengutbeauftragtenverordnung Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht im Bereich der Strasse die Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) vom 15. Juni 2001[^art_41a-2].
 
 [^art_41a-1]: Fassung gemäss Änderung vom 28. Januar 2003, in Kraft seit dem 1. Februar 2003 (G 2003 8).
+[^art_41a-2]: SR 741.622
 
 ## 2. Öl-, Chemie- und Strahlenwehr
 
@@ -459,7 +440,7 @@ Verfahrensvorschriften
 
 <sup>2</sup> Die Umweltschutzfachstelle nimmt zu Voruntersuchung und Pflichtenheft innert einem Monat Stellung.[^art_48-1]
 
-<sup>3</sup> Sie beurteilt den Umweltverträglichkeitsbericht nach dem Eingang der Auflageergebnisse in der Regel innert zwei Monaten und nach dem Eingang der Stellungnahmen des Bundes, der betroffenen kantonalen Dienststellen und der betroffenen Gemeinde in der Regel innert einem Monat. [^art_48-2]
+<sup>3</sup> Sie beurteilt den Umweltverträglichkeitsbericht nach dem Eingang der Auflageergebnisse in der Regel innert zwei Monaten und nach dem Eingang der Stellungnahmen des Bundes, der betroffenen kantonalen Dienststellen und der betroffenen Gemeinde in der Regel innert einem Monat.[^art_48-2]
 
 [^art_48-1]: Fassung gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Dezember 2008 (G 2008 411). 
 [^art_48-2]: Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
@@ -480,7 +461,7 @@ Verfahrensvorschriften
 
 Übergangsbestimmung
 
-<sup>1</sup> Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September 1989[^art_50-1]  werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung von Ausrüstungen für die Ölwehr weiterverwendet.
+<sup>1</sup> Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September 1989[^art_50-1] werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung von Ausrüstungen für die Ölwehr weiterverwendet.
 
 <sup>2</sup> Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbleibenden Stützpunkte aufgeteilt.
 
@@ -488,15 +469,15 @@ Verfahrensvorschriften
 
 ### § 51 <a id="art-51"></a>
 
-Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_51-1]  wird aufgehoben.
+Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_51-1] wird aufgehoben.
 
 [^art_51-1]: K 1989 1865 und G 1990 1 (SRL Nr. 701)
 
-### 1
+### § 52 <a id="art-52"></a>
 
-#### § 52 <a id="art-52"></a>
+## Anhang[^anhang1-1]
 
-## Anhang
+[^anhang1-1]: Fassung gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Dezember 2008 (G 2008 411).
 
 ## Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren
 
@@ -510,9 +491,9 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 [^11_2_hauptstrassen_die_mit_bundeshilfe_p-1]: SRL Nr. 755
 
-## ausgebaut werden (Art. 12 Treibstoffzollgesetz vom 22. März 1985[^ausgebaut_werden_art_12_treibstoff-1]) 
+## ausgebaut werden (Art. 12 Treibstoffzollgesetz vom 22. März 1985[^ausgebaut_werden_art_12_treib-1]) 
 
-[^ausgebaut_werden_art_12_treibstoff-1]: SR 725.116.2
+[^ausgebaut_werden_art_12_treib-1]: SR 725.116.2
 
 ## 11.3 Andere Hochleistungs- und Hauptverkehrsstrassen (HLS und HVS) 11.4 Parkhäuser und -plätze für mehr als Baubewilligungsverfahren (§ 196 Pla- 500 Motorwagen nungs- und Baugesetz vom 7. März 1989 [PBG][^11_3_andere_hochleistungs_und_hauptver-1]) 
 
@@ -526,23 +507,39 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ## 21 Erzeugung von Energie
 
-## 21.2 **Anlagen zur thermischen Energieer- Plangenehmigungsverfahren (Art. 7 BG zeugung mit einer Feuerungswärme- über die Arbeit in Industrie, Gewerbe leistung oder einer pyrolytischen Leis- und Handel [Arbeitsgesetz] vom 13. März 1964[^21_2_anlagen_zur_thermischen_energieer_p-1]); falls kein Plangeneh-
+## 21.2[^21_25_anlagen_zur_thermischen_energieer_-1] **Anlagen zur thermischen Energieer- Baubewilligungsverfahren (§ 196 PBG)
 
-[^21_2_anlagen_zur_thermischen_energieer_p-1]: SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^21_25_anlagen_zur_thermischen_energieer_-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
 
-## tung von - mehr als 100 MWth bei fossilen migungsverfahren durchgeführt werden Energieträgern muss: Baubewilligungsverfahren (§ 196 - mehr als 20 MWth bei erneuerbaren PBG) Energieträgern - mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) 21.2a Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t Substrat (Frischsubstrat) pro Jahr 
+## zeugung mit einer Feuerungswärmeleistung oder einer pyrolytischen Leistung von - mehr als 100 MWth bei fossilen Energieträgern - mehr als 20 MWth bei erneuerbaren Energieträgern - mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) 
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
-## 21.3 **Speicher- und Laufkraftwerke sowie Mehrstufige UVP: Pumpspeicherwerke mit einer installier- 1. Stufe: ten Leistung von mehr als 3 MW in der Verordnung über die Umweltverträglichkeitsprüfung vom 19. Oktober 1988[^21_3_speicher_und_laufkraftwerke_sowie_m-1] geregelt 
+## 21.2a[^21_2a6_vergärungsanlagen_mit_einer_behan-1] Vergärungsanlagen mit einer Behand- Baubewilligungsverfahren (§ 196 PBG)
 
-[^21_3_speicher_und_laufkraftwerke_sowie_m-1]: SR 814.011
+[^21_2a6_vergärungsanlagen_mit_einer_behan-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
 
-## 2. Stufe: Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 21.4 Anlagen zur Nutzung der Erdwärme Konzessionsverfahren (§§ 10 ff. Was- (einschliesslich der Wärme von Grund- sernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003[^2_stufe-1]) 
+## lungskapazität von mehr als 5000 t Substrat (Frischsubstrat) pro Jahr 21.3[^lungskapazität_von_mehr_als_5000_t-1] **Speicher- und Laufkraftwerke sowie Mehrstufige UVP: 
+
+[^lungskapazität_von_mehr_als_5000_t-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## Pumpspeicherwerke mit einer installier- 1. Stufe: ten Leistung von mehr als 3 MW in der Verordnung über die Umweltverträglichkeitsprüfung vom 19. Oktober 1988[^pumpspeicherwerke_mit_einer_installier_1-1] geregelt 
+
+[^pumpspeicherwerke_mit_einer_installier_1-1]: SR 814.011
+
+## 2. Stufe: Baubewilligungsverfahren (§ 196 PBG) 21.4 Anlagen zur Nutzung der Erdwärme Konzessionsverfahren (§§ 10 ff. Was- (einschliesslich der Wärme von Grund- sernutzungs- und Wasserversorgungswasser) mit mehr als 5 MWth gesetz vom 20. Januar 2003[^2_stufe-1]) 
 
 [^2_stufe-1]: SRL Nr. 770
 
-## wasser) mit mehr als 5 MWth 21.6 **Erdölraffinerien Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 21.7 Anlagen zur Gewinnung von Erdöl, Erd- Plangenehmigungsverfahren (Art. 7 gas oder Kohle Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 21.8 Anlagen zur Nutzung der Windenergie Nutzungsplanungsverfahren (§§ 61 ff. mit einer installierten Leistung von mehr PBG) als 5 MW 21.9 Fotovoltaikanlagen mit einer installierten Leistung von mehr als 5 MW, die nicht an Gebäuden angebracht sind 
+## 21.6[^21_610_erdölraffinerien_baubewilligungsv-1] **Erdölraffinerien Baubewilligungsverfahren (§ 196 PBG)
+
+[^21_610_erdölraffinerien_baubewilligungsv-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## 21.7[^21_711_anlagen_zur_gewinnung_von_erdöl_e-1] Anlagen zur Gewinnung von Erdöl, Erd-
+
+[^21_711_anlagen_zur_gewinnung_von_erdöl_e-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## gas oder Kohle 21.8 Anlagen zur Nutzung der Windenergie Nutzungsplanungsverfahren (§§ 61 ff. mit einer installierten Leistung von mehr PBG) als 5 MW 21.9 Fotovoltaikanlagen mit einer installierten Leistung von mehr als 5 MW, die nicht an Gebäuden angebracht sind 
 
 ## 22 Übertragung und Lagerung von Energie
 
@@ -560,9 +557,9 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ## 4 Entsorgung
 
-## 40.4 Inertstoffdeponien mit einem Deponie- Projektbewilligungsverfahren (§ 25 Einvolumen von mehr als 500000 m<sup>3</sup> führungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998 [EGUSG][^40_4_inertstoffdeponien_mit_einem_deponi-1]) 
+## 40.4 Inertstoffdeponien mit einem Depo- Projektbewilligungsverfahren (§ 25 Einnievolumen von mehr als 500000 m<sup>3</sup> führungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998 [EGUSG][^40_4_inertstoffdeponien_mit_einem_depo_p-1]) 
 
-[^40_4_inertstoffdeponien_mit_einem_deponi-1]: SRL Nr. 700
+[^40_4_inertstoffdeponien_mit_einem_depo_p-1]: SRL Nr. 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## 40.5 Reaktordeponien 40.6 Reststoffdeponien 40.7 Abfallanlagen: Projektbewilligungsverfahren (§ 25 a. Anlagen für die Trennung oder EGUSG) mechanische Behandlung von mehr als 10000 t Abfällen pro Jahr b. Anlagen für die biologische Behandlung von mehr als 5000 t Abfällen pro Jahr c. Anlagen für die thermische oder chemische Behandlung von mehr als 1000 t Abfällen pro Jahr 40.8 Zwischenlager für mehr als 5000 t Sonderabfälle 40.9 Abwasserreinigungsanlagen für eine Projektgenehmigungsverfahren (§ 20 Kapazität von mehr als 20000 Einwoh- Einführungsgesetz zum Bundesgesetz nergleichwerten über den Schutz der Gewässer vom 27. Januar 1997[^40_5_reaktordeponien-1]) 
 
@@ -572,21 +569,75 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
-## 60.2 Skilifte zur Erschliessung neuer Gelän- Baubewilligungsverfahren (§ 196 PBG) dekammern oder für den Zusammenschluss von Schneesportgebieten 60.3 Terrainveränderungen von mehr als 5000 m<sup>2</sup> für Schneesportanlagen 60.4 Beschneiungsanlagen, sofern die Nutzungsplanungsverfahren (§§ 61 ff. beschneibare Fläche über 50000 m<sup>2</sup> PBG) beträgt 60.5 Sportstadien mit ortsfesten Tribünenanlagen für mehr als 20000 Zuschauer 60.6 Vergnügungsparks mit einer Fläche von mehr als 75000 m<sup>2</sup> oder für eine Kapazität von mehr als 4000 Besuchern pro Tag 60.7 Golfplätze mit neun und mehr Löchern 60.8 Pistenanlagen für motorsportliche Ver- Baubewilligungsverfahren (§ 196 PBG) anstaltungen 
+## 60.2 Skilifte zur Erschliessung neuer Gelän- Baubewilligungsverfahren (§ 196 PBG) dekammern oder für den Zusammenschluss von Schneesportgebieten 60.3 Terrainveränderungen von mehr als 5000 m<sup>2</sup> für Schneesportanlagen 60.4 Beschneiungsanlagen, sofern die be- Nutzungsplanungsverfahren (§§ 61 ff. schneibare Fläche über 50000 m<sup>2</sup> be- PBG) trägt 60.5 Sportstadien mit ortsfesten Tribünenanlagen für mehr als 20000 Zuschauer 60.6 Vergnügungsparks mit einer Fläche von mehr als 75000 m<sup>2</sup> oder für eine Kapazität von mehr als 4000 Besuchern pro Tag 60.7 Golfplätze mit neun und mehr Löchern 60.8 Pistenanlagen für motorsportliche Ver- Baubewilligungsverfahren (§ 196 PBG) anstaltungen 
 
 ## Industrielle Betriebe
 
 ## Nr. Anlagetyp* massgebliches Verfahren
 
-## 70.1 ** Aluminiumhütten Plangenehmigungsverfahren (Art. 7 Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) 70.2 Stahlwerke 70.3 Buntmetallwerke 70.4 Anlagen zur Aufbereitung und Verhüt- Plangenehmigungsverfahren (Art. 7 tung von Schrott und Altmetallen Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren (§ 196 PBG) Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs- 70.5 fläche oder einer Produktionskapazität von mehr als 1000 t pro Jahr zur Synthese von chemischen Produkten 70.5a Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen 70.6[^70_1_aluminiumhütten_plangenehmigungsver-1] Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs-
+## 70.1[^70_115_aluminiumhütten_baubewilligungsve-1] ** Aluminiumhütten Baubewilligungsverfahren (§ 196 PBG)
 
-[^70_1_aluminiumhütten_plangenehmigungsver-1]: Fassung gemäss Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
+[^70_115_aluminiumhütten_baubewilligungsve-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
 
-## fläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a 70.6a[^fläche_oder_einer_produktionskapazität-1] 
+## 70.2[^70_216_stahlwerke-1] Stahlwerke
 
-[^fläche_oder_einer_produktionskapazität-1]: Aufgehoben durch Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
+[^70_216_stahlwerke-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
 
-## 70.7 Chemikalienlager mit einer Lagerkapazität von mehr als 1000 t 70.8 Sprengstoff- und Munitionsfabriken 70.9 Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als 5000 t im Jahr 70.10 Zementfabriken 70.10a Belagswerke mit einer Produktionskapazität von mehr als 20000 t pro Jahr 70.11 Glashütten mit einer Produktionskapazität von mehr als 30000 t im Jahr 70.12 Zellstoff-(Zellulose-)Fabriken mit einer Produktionskapazität von mehr als 50000 t im Jahr 70.14 Spanplattenwerke 
+## 70.3[^70_317_buntmetallwerke-1] Buntmetallwerke
+
+[^70_317_buntmetallwerke-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## 70.4[^70_418_anlagen_zur_aufbereitung_und_verh-1] Anlagen zur Aufbereitung und Verhüt-
+
+[^70_418_anlagen_zur_aufbereitung_und_verh-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## tung von Schrott und Altmetallen 70.5[^tung_von_schrott_und_altmetallen-1] Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs-
+
+[^tung_von_schrott_und_altmetallen-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## fläche oder einer Produktionskapazität von mehr als 1000 t pro Jahr zur Synthese von chemischen Produkten 70.5a[^fläche_oder_einer_produktionskapazität-1] Anlagen mit einer Produktionskapazität 
+
+[^fläche_oder_einer_produktionskapazität-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## von mehr als 100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen 70.6[^von_mehr_als_100_t_pro_jahr_zur_synthe-1] Anlagen mit mehr als 5000 m<sup>2</sup> Betriebs-
+
+[^von_mehr_als_100_t_pro_jahr_zur_synthe-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## fläche oder einer Produktionskapazität von mehr als 10000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a 70.6a[^fläche_oder_einer_produktionskapazität-2] 
+
+[^fläche_oder_einer_produktionskapazität-2]: Aufgehoben durch Änderung vom 8. September 2009, in Kraft seit dem 1. Juli 2009 (G 2009 276).
+
+## 70.7[^70_723_chemikalienlager_mit_einer_lagerk-1] Chemikalienlager mit einer Lagerkapazi-
+
+[^70_723_chemikalienlager_mit_einer_lagerk-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## tät von mehr als 1000 t 70.8[^tät_von_mehr_als_1000_t-1] Sprengstoff- und Munitionsfabriken 
+
+[^tät_von_mehr_als_1000_t-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## 70.9[^70_925_schlächtereien_und_fleischverarbe-1] Schlächtereien und fleischverarbeitende
+
+[^70_925_schlächtereien_und_fleischverarbe-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## Betriebe mit einer Produktionskapazität von mehr als 5000 t im Jahr 70.10[^betriebe_mit_einer_produktionskapazität-1] Zementfabriken 
+
+[^betriebe_mit_einer_produktionskapazität-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## 70.10a[^70_10a27_belagswerke_mit_einer_produktio-1] Belagswerke mit einer Produktionska-
+
+[^70_10a27_belagswerke_mit_einer_produktio-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## pazität von mehr als 20000 t pro Jahr 70.11[^pazität_von_mehr_als_20000_t_pro_jahr-1] Glashütten mit einer Produktionskapazi-
+
+[^pazität_von_mehr_als_20000_t_pro_jahr-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## tät von mehr als 30000 t im Jahr 70.12[^tät_von_mehr_als_30000_t_im_jahr-1] Zellstoff-(Zellulose-)Fabriken mit einer 
+
+[^tät_von_mehr_als_30000_t_im_jahr-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
+
+## Produktionskapazität von mehr als 50000 t im Jahr 70.14[^produktionskapazität_von_mehr_als-1] Spanplattenwerke 
+
+[^produktionskapazität_von_mehr_als-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
 
 ## Andere Anlagen
 
@@ -600,8 +651,12 @@ Aufhebung eines Erlasses Die Umweltschutzverordnung vom 29. September 1989[^art_
 
 [^b_gesamtmeliorationen_mit_bewäs-1]: SR 910.91
 
-## 80.5 Einkaufszentren und Fachmärkte mit Bebauungsplanverfahren (§ 170 PBG) einer Verkaufsfläche von mehr als 7500 m<sup>2</sup> 80.6 Güterumschlagsplätze und Verteilzent- Baubewilligungsverfahren (§ 196 PBG) ren mit einer Lagerfläche von mehr als 20000 m<sup>2</sup> oder einem Lagervolumen von mehr als 120000 m<sup>3</sup> 80.7 Ortsfeste Funkanlagen (nur Sendereinrichtungen) mit 500 kW oder mehr Senderleistung 80.8 Betriebe, in denen mit gentechnisch Plangenehmigungsverfahren (Art. 7 veränderten oder pathogenen Organis- Arbeitsgesetz); falls kein Plangenehmimen eine Tätigkeit der Klasse 3 oder 4 gungsverfahren durchgeführt werden nach der Einschliessungsverordnung muss: Baubewilligungsverfahren (§ 196 vom 25. August 1999[^80_5_einkaufszentren_und_fachmärkte_mit_-1] durchgeführt PBG) 
+## 80.5 Einkaufszentren und Fachmärkte mit Bebauungsplanverfahren (§ 170 PBG) einer Verkaufsfläche von mehr als 7500 m<sup>2</sup> 80.6 Güterumschlagsplätze und Verteilzen- Baubewilligungsverfahren (§ 196 PBG) tren mit einer Lagerfläche von mehr als 20000 m<sup>2</sup> oder einem Lagervolumen von mehr als 120000 m<sup>3</sup> 80.7 Ortsfeste Funkanlagen (nur Sendereinrichtungen) mit 500 kW oder mehr Senderleistung 80.8[^80_5_einkaufszentren_und_fachmärkte_mit_-1] Betriebe, in denen mit gentechnisch 
 
-[^80_5_einkaufszentren_und_fachmärkte_mit_-1]: SR 814.912
+[^80_5_einkaufszentren_und_fachmärkte_mit_-1]: Fassung gemäss Planungs- und Bauverordnung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 523).
 
-## werden soll
+## veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3 oder 4 nach der Einschliessungsverordnung vom 9. Mai 2012[^veränderten_oder_pathogenen_organis-1] durchgeführt werden 
+
+[^veränderten_oder_pathogenen_organis-1]: SR 814.912
+
+## soll
