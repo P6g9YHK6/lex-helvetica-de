@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [420](420%20Bibliotheksgesetz.md) | Bibliotheksgesetz |  | 2008-01-01 | 2008-01-01 ([LU 2007-65](https://srl.lu.ch/api/de/change_documents/file_dictionaries/839/pdf_file)) |
+| [420](420%20Bibliotheksgesetz.md) | Bibliotheksgesetz |  | 2008-01-01 | 2014-01-01 ([LU 2013-113](https://srl.lu.ch/api/de/change_documents/file_dictionaries/29/pdf_file)) |
 | [421](421%20Verordnung%20%C3%BCber%20das%20kantonale%20Bibliotheksangebot.md) | Verordnung über das kantonale Bibliotheksangebot |  | 2008-01-01 | 2013-08-01 ([LU 2013-50](https://srl.lu.ch/api/de/change_documents/file_dictionaries/101/pdf_file)) |
