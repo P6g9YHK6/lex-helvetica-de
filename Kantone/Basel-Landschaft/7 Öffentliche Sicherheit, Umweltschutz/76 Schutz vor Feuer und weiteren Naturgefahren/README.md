@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [760](760%20Gesetz%20%C3%BCber%20die%20Feuerwehr%20%28FWG%29.md) | Gesetz über die Feuerwehr | FWG | 2014-01-01 | 2014-01-01 |
 | [760.11](760.11%20Verordnung%20%C3%BCber%20die%20Feuerwehr%20%28FWV%29.md) | Verordnung über die Feuerwehr | FWV | 2014-01-01 | 2014-01-01 |
-| [761](761%20Gesetz%20%C3%BCber%20den%20Feuerschutz.md) | Gesetz über den Feuerschutz | Brand- und Naturgefahrenpräventionsgesetz, BNPG | 2001-01-01 | 2007-01-01 |
+| [761](761%20Gesetz%20%C3%BCber%20den%20Feuerschutz.md) | Gesetz über den Feuerschutz | Brand- und Naturgefahrenpräventionsgesetz, BNPG | 2001-01-01 | 2014-01-01 |
 | [761.11](761.11%20Verordnung%20%C3%BCber%20den%20Feuerschutz.md) | Verordnung über den Feuerschutz | Brand- und Naturgefahrenpräventionsverordnung, BNPV | 2005-01-01 | 2005-01-01 |
 | [761.111](761.111%20Reglement%20%C3%BCber%20den%20Kaminfegedienst%20%28Beitragsreglement%2C%20BR%29.md) | Reglement über den Kaminfegedienst | Beitragsreglement, BR | 2003-01-01 | 2003-01-01 |
 | [761.17](761.17%20Verordnung%20%C3%BCber%20den%20Kaminfegetarif.md) | Verordnung über den Kaminfegetarif |  | 2006-01-01 | 2011-01-01 |
