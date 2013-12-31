@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [642.106](642.106%20Beschluss%20%C3%BCber%20den%20ratenweisen%20Bezug%20der%20Kantons-%20und%20Gemeindesteuern.md) | Beschluss über den ratenweisen Bezug der Kantons- und Gemeindesteuern |  | 2003-01-01 | 2009-01-01 |
 | [642.107](642.107%20Beschluss%20betreffend%20den%20vom%20Schuldner%20im%20Rahmen%20des%20Bezugsverfahrens%20zu%20tragenden%20Anteil%E2%80%A6.md) | Beschluss betreffend den vom Schuldner im Rahmen des Bezugsverfahrens zu tragenden Anteil an den Verwaltungskosten |  | 1991-07-12 | 1991-07-12 |
 | [642.108](642.108%20Verordnung%20%C3%BCber%20die%20Mitteilung%20des%20Grundst%C3%BCckerwerbs%20an%20die%20Steuerbeh%C3%B6rden.md) | Verordnung über die Mitteilung des Grundstückerwerbs an die Steuerbehörden |  | 2001-01-01 | 2001-01-01 |
+| [642.109](642.109%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Kommission%E2%80%A6%20%28Industrieanlagen%29.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Kommission für Katasterschatzungen und der kantonalen Expertenkommission | Industrieanlagen | 2014-01-01 | 2014-01-01 |
 | [642.110](642.110%20Beschluss%20%C3%BCber%20den%20Abzug%20der%20Kosten%20von%20Privatliegenschaften%20und%20energiesparenden%E2%80%A6.md) | Beschluss über den Abzug der Kosten von Privatliegenschaften und energiesparenden und dem Umweltschutz dienenden Investitionen |  | 1997-01-01 | 1997-01-01 |
 | [642.200](642.200%20Ausf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer%20und%20der%20eidgen%C3%B6ssischen%E2%80%A6%20%28AusVVStG%29.md) | Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern | AusVVStG | 2003-01-01 | 2012-07-20 |
 | [643.1](643.1%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HG%29.md) | Gesetz über die Handänderungssteuer | HG | 1999-01-01 | 2013-01-01 |
