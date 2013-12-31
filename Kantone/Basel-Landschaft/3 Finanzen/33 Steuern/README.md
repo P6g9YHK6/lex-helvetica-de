@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [331.15](331.15%20Regierungsratsbeschluss%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Regierungsratsbeschluss über die pauschale Steueranrechnung |  | 2005-01-01 | 2005-01-01 |
 | [331.16](331.16%20Verordnung%20zur%20Quellensteuer.md) | Verordnung zur Quellensteuer |  | 2003-01-01 | 2014-01-01 |
 | [331.17](331.17%20Verordnung%20%C3%BCber%20die%20Besteuerung%20der%20Liquidationsgewinne%20bei%20definitiver%20Aufgabe%20der%20selbst%C3%A4ndigen%E2%80%A6.md) | Verordnung über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbständigen Erwerbstätigkeit |  | 2011-01-01 | 2011-01-01 |
+| [331.18](331.18%20Verordnung%20%C3%BCber%20die%20Erteilung%20von%20Steuerausk%C3%BCnften%20mittels%20elektronischem%20Abrufverfahren.md) | Verordnung über die Erteilung von Steuerauskünften mittels elektronischem Abrufverfahren |  | 2014-01-01 | 2014-01-01 ([BL 2014.006](https://bl.clex.ch/api/de/change_documents/file_dictionaries/12/pdf_file)) |
 | [331.19](331.19%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-12-18 | 1986-12-18 |
 | [332](332%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20zweistufigen%20Instanzenzugs%E2%80%A6%20%28Staats-%20und%20direkte%20Bundessteuer%29.md) | Gesetz über die Einführung eines zweistufigen Instanzenzugs in Steuersachen (Staats- und direkte Bundessteuer) |  | 2006-03-01 | 2006-03-01 |
 | [334](334%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Gesetz über die Erbschafts- und die Schenkungssteuer |  | 2003-08-01 | 2013-01-01 |
