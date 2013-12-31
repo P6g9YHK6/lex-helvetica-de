@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -14,7 +14,7 @@ source_format: "pdf"
 
 Vom 17. Mai 1984[^preamble-1]
 
-GS 29.276 – Vademekum dieses Erlasses
+GS 29.276 – Vademekum dieses Erlasses – Vademekum dieses Erlasses
 
 Das Baselbieter Volk,
 
@@ -26,7 +26,7 @@ gewiss, dass die Stärke des Volkes sich misst am Wohle der Schwachen, in der Ab
 
 entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festigen und ihn in seiner Vielfalt zu erhalten, gibt sich folgende Verfassung:
 
-[^preamble-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
+[^preamble-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 22. September 2011 (GS 38.111), in Kraft seit 1. Januar 2012. Ergänzung vom 22. September 2011 (GS 38.111), in Kraft seit 1. Januar 2012.
 
 ## Erster Abschnitt: Allgemeine Bestimmungen
 
@@ -38,7 +38,7 @@ entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festi
 
 <sup>3</sup> Seine Behörden wirken darauf hin, dass er zu einem Vollkanton mit einer ganzen Standesstimme und mit zwei Mitgliedern des Ständerates wird.[^art_1-1]
 
-[^art_1-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
+[^art_1-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 
 ### § 2 Demokratische Staatsform <a id="art-2"></a>
 
@@ -52,7 +52,7 @@ entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festi
 
 <sup>1</sup> <sup>In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, §</sup> 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24 <sup>quinquies</sup> <sup>der Bundesverfassung und der darauf beruhenden</sup> Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987. Ergänzung vom 21. März 1988 (GS 30.92), in Kraft seit 1. November 1989.
 
-90 - 1.1.2013 Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
+92 - 1.1.2014 Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
 
 <sup>3</sup> Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen.
 
@@ -130,7 +130,7 @@ b. [^art_9-1] auf rechtliches Gehör vor einer gesetzlich bestimmten Instanz inn
 
 c. auf Überprüfung des Freiheitsentzuges durch ein Gericht.
 
-[^art_9-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
+[^art_9-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 22. September 2011 (GS 38.111), in Kraft seit 1. Januar 2012. Ergänzung vom 22. September 2011 (GS 38.111), in Kraft seit 1. Januar 2012.
 
 #### § 10 Eingaben an Behörden <a id="art-10"></a>
 
@@ -144,7 +144,7 @@ Die Rückwirkung von Erlassen ist unzulässig, wenn sie zeitlich übermässig zu
 
 Fassung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
 
-90 - 1.1.2013 4
+92 - 1.1.2014
 
 #### § 12 Inkrafttreten von Erlassen <a id="art-12"></a>
 
@@ -218,7 +218,7 @@ Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts werden durch das G
 
 Jeder hat die Pflichten zu erfüllen, die ihm die Rechtsordnung des Bundes, des Kantons und der Gemeinde auferlegt.
 
-90 - 1.1.2013 6
+92 - 1.1.2014 6
 
 ## Dritter Abschnitt: Volksrechte
 
@@ -292,7 +292,7 @@ c. den Gemeindepräsidenten.
 
 <sup>3</sup> Die Gemeinden können in der Gemeindeordnung vorsehen, dass Mitglieder ihrer Behörden nach Ablauf einer bestimmten Amtszeit für die nächstfolgende Amtsperiode nicht wiederwählbar sind.[^art_26-1]
 
-[^art_26-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
+[^art_26-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 22. September 2011 (GS 38.111), in Kraft seit 1. Januar 2012. Ergänzung vom 22. September 2011 (GS 38.111), in Kraft seit 1. Januar 2012.
 
 #### § 27 Wahlverfahren <a id="art-27"></a>
 
@@ -316,7 +316,7 @@ c. den Gemeindepräsidenten.
 
 Fassung vom 12. November 1998 (GS 33.1308), in Kraft seit 1. September 2000.
 
-90 - 1.1.2013 8
+92 - 1.1.2014 8
 
 #### § 29 Verfahren <a id="art-29"></a>
 
@@ -328,7 +328,7 @@ Fassung vom 12. November 1998 (GS 33.1308), in Kraft seit 1. September 2000.
 
 <sup>4</sup> Der Landrat kann jedem Begehren einen Gegenvorschlag gegenüberstellen.
 
-[^art_29-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
+[^art_29-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 22. September 2011 (GS 38.111), in Kraft seit 1. Januar 2012. Ergänzung vom 22. September 2011 (GS 38.111), in Kraft seit 1. Januar 2012.
 
 ### 4. Volksabstimmungen
 
@@ -356,7 +356,7 @@ a. durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte ve
 
 b. Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als 500'000 Franken oder über neue jährlich wiederkehrende Ausgaben von mehr als 50'000 Franken. 9
 
-c. Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der obligatorischen Volksabstimmung unterliegen.
+Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der obligatorischen Volksabstimmung unterliegen.
 
 <sup>2</sup> Das Begehren ist innert acht Wochen nach der Veröffentlichung zu stellen.
 
@@ -394,7 +394,7 @@ b. Mit der Stimmabgabe soll der Stimmberechtigte zum Ausdruck bringen können, w
 
 Ergänzung vom 12. März 1998 (GS 33.749), in Kraft seit 1. Januar 2000.
 
-90 - 1.1.2013 10
+92 - 1.1.2014 10
 
 #### § 35 Politische Parteien und Organisationen <a id="art-35"></a>
 
@@ -452,15 +452,15 @@ Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung der Vol
 
 ### 2. Bezirke und Kreise
 
-#### § 41 Verwaltungsbezirke <a id="art-41"></a>
+<sup>2</sup>
 
-<sup>1</sup> Verwaltungsbezirke sind dezentralisierte Gebietsorganisationen für die Erfüllung von Aufgaben der kantonalen Verwaltung.
+#### § 41 Bezirke <a id="art-41"></a>
 
-<sup>2</sup> Der Kanton ist in die Verwaltungsbezirke Arlesheim, Laufen, Liestal, Sissach und Waldenburg eingeteilt.[^art_41-1]
+<sup>1</sup> Die Bezirke sind Gebietsorganisationen für die regionalisierte Erfüllung von öffentlichen Aufgaben.
 
-<sup>3</sup> Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Verwaltungsbezirken. Gemeinden dürfen nur mit ihrer Zustimmung einem anderen Bezirk zugeteilt werden.
+<sup>2</sup> Der Kanton ist in die Bezirke Arlesheim, Laufen, Liestal, Sissach und Waldenburg eingeteilt.
 
-[^art_41-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
+<sup>3</sup> Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Bezirken. Gemeinden dürfen nur mit ihrer Zustimmung einem anderen Bezirk zugeteilt werden.
 
 #### § 42 Gerichtsbezirke <a id="art-42"></a>
 
@@ -470,19 +470,19 @@ Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung der Vol
 
 <sup>3</sup> Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Gerichtsbezirken. Gemeinden dürfen nur mit ihrer Zustimmung einem anderen Bezirk zugeteilt werden.
 
-[^art_42-1]: Fassung vom 2. November 2006 (GS 36.107), in Kraft seit 1. Juni 2007. Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 5. Dezember 1988 (GS 30.102), in Kraft seit 1. Juli 1989.
+[^art_42-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 2. November 2006 (GS 36.107), in Kraft seit 1. Juni 2007. Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
 
 #### § 43 Wahlkreise <a id="art-43"></a>
 
 <sup>1</sup> Kantons- und Bezirkswahlen sowie kantonale Abstimmungen werden in Wahlkreisen innerhalb der Bezirksgrenzen durchgeführt.
 
-<sup>2</sup> Das Gesetz regelt Bestand, Aufgaben und Organisation der Wahlkreise.
-
 <sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.</sup>
 
-<sup>2</sup> <sup>Fassung vom 19. Oktober 1989 (GS 31.488), in Kraft seit 1. Januar 1994.</sup> Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Fassung vom 19. Oktober 1989 (GS 31.488), in Kraft seit 1. Januar 1994.
+<sup>2</sup> <sup>Fassung vom 22. März 2012 (GS 37.1056), in Kraft seit 1. Januar 2014.</sup> Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Fassung vom 19. Oktober 1989 (GS 31.488), in Kraft seit 1. Januar 1994.
 
-90 - 1.1.2013 12
+92 - 1.1.2014 12
+
+Das Gesetz regelt Bestand, Aufgaben und Organisation der Wahlkreise.
 
 ### 3. Gemeinden
 
@@ -504,25 +504,30 @@ Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung der Vol
 
 <sup>3</sup> Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
-[^art_45-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
+[^art_45-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 22. September 2011 (GS 38.111), in Kraft seit 1. Januar 2012. Ergänzung vom 22. September 2011 (GS 38.111), in Kraft seit 1. Januar 2012.
 
 #### § 46 Bestand <a id="art-46"></a>
 
-<sup>1</sup> Für den Zusammenschluss und die Aufteilung von Einwohnergemeinden sowie für Grenzänderungen sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden und allenfalls der betroffenen Gemeindeteile sowie die Genehmigung des Landrates erforderlich.
+<sup>1</sup> Für den Zusammenschluss oder die Aufteilung von Einwohnergemeinden sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden beziehungsweise der betroffenen Gemeindeteile sowie die Regelung durch das Gesetz erforderlich.[^art_46-1]
+
+<sup>1bis</sup> Für Grenzänderungen sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden sowie die Genehmigung des Landrates erforderlich.[^art_46-2]
 
 <sup>2</sup> Für Grenzbereinigungen zwischen Einwohnergemeinden ist die Genehmigung des Regierungsrates erforderlich.
 
 <sup>3</sup> Eine Bürgergemeinde kann sich mit der Einwohnergemeinde vereinigen, wenn beide es an der Urne beschliessen. Der Beschluss der Bürgergemeinde bedarf der Mehrheit von zwei Dritteln der Stimmenden.
 
-<sup>4</sup> Besteht keine Bürgergemeinde, so kann durch Urnenabstimmung eine solche gegründet werden, wenn dies die Einwohnergemeinde und zwei Drittel der an der Abstimmung teilnehmenden Bürger beschliessen.
+<sup>4</sup> Besteht keine Bürgergemeinde, so kann durch Urnenabstimmung eine solche gegründet werden, wenn dies die Einwohnergemeinde und zwei Drittel der an der Abstimmung teilnehmenden Bürger beschliessen. 13
+
+[^art_46-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
+[^art_46-2]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 2. November 2006 (GS 36.107), in Kraft seit 1. Juni 2007. Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
 
 #### § 47 Organisation <a id="art-47"></a>
 
 <sup>1</sup> Die Einwohnergemeinden legen im Rahmen von Verfassung und Gesetz ihre Organisation in einer Gemeindeordnung fest.
 
-<sup>2</sup> In der ordentlichen Gemeindeorganisation werden die Volksrechte an der Urne und in der Gemeindeversammlung, in der ausserordentlichen Gemeindeorganisation an der Urne und durch den Einwohnerrat ausgeübt. 13
+<sup>2</sup> In der ordentlichen Gemeindeorganisation werden die Volksrechte an der Urne und in der Gemeindeversammlung, in der ausserordentlichen Gemeindeorganisation an der Urne und durch den Einwohnerrat ausgeübt.
 
-Der Gemeinderat ist die oberste vollziehende Behörde. Er leitet die Verwaltung.
+<sup>3</sup> Der Gemeinderat ist die oberste vollziehende Behörde. Er leitet die Verwaltung.
 
 #### § 48 Zusammenarbeit <a id="art-48"></a>
 
@@ -558,17 +563,15 @@ b. auf Durchführung einer fakultativen Volksabstimmung.
 
 <sup>2</sup> Mitarbeiterinnen und Mitarbeiter des Kantons werden in der Regel durch öffentlich-rechtlichen Vertrag angestellt, soweit nicht Verfassung oder Gesetz die Wahl auf Amtsperiode vorsehen.
 
-<sup>2</sup>
+Ergänzung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
+
+92 - 1.1.2014 14
 
 #### § 50 Voraussetzungen der Wahl oder Anstellung <a id="art-50"></a>
 
 <sup>1</sup> Für die Wahl in den Landrat, in den Regierungsrat und in die Gerichte ist die Stimmberechtigung erforderlich.
 
-Ergänzung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
-
-90 - 1.1.2013 14
-
-Das Gesetz kann die Stimmberechtigung für weitere Ämter als Wahlvoraussetzung bestimmen.
+<sup>2</sup> Das Gesetz kann die Stimmberechtigung für weitere Ämter als Wahlvoraussetzung bestimmen.
 
 <sup>3</sup> Es kann für die Wahl oder Anstellung weitere Voraussetzungen verlangen.
 
@@ -580,10 +583,10 @@ Das Gesetz kann die Stimmberechtigung für weitere Ämter als Wahlvoraussetzung 
 
 <sup>3</sup> Das Nähere bestimmt das Gesetz. Es kann weitere Unvereinbarkeiten für andere Behörden festlegen.
 
-<sup>3</sup>
+<sup>4</sup>
 
 [^art_51-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
-[^art_51-2]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
+[^art_51-2]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 2. November 2006 (GS 36.107), in Kraft seit 1. Juni 2007. Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
 
 #### § 52 Verwandtenausschluss <a id="art-52"></a>
 
@@ -609,33 +612,35 @@ i. Eltern von Personen in eingetragener Partnerschaft und die Partnerin oder der
 
 k. Personen in eingetragener Partnerschaft und Kinder der Partnerin oder des Partners dieser Personen.
 
-<sup>4</sup>
+<sup>5</sup>
 
 #### § 53 Amtsperiode <a id="art-53"></a>
 
-Die Amtsperiode der Behördenmitglieder sowie der gewählten Mitarbeiterinnen und Mitarbeiter beträgt vier Jahre.
+Die Amtsperiode der Behördenmitglieder sowie der gewählten Mitarbeiterinnen und Mitarbeiter beträgt vier Jahre. 15
 
 #### § 54 Amtszeitbeschränkung <a id="art-54"></a>
 
-<sup>1</sup> Wer dem Landrat ununterbrochen während vier Amtsperioden angehört hat, ist für die nächstfolgende Amtsperiode nicht wählbar.<sup>5</sup> 15
+<sup>1</sup> Wer dem Landrat ununterbrochen während vier Amtsperioden angehört hat, ist für die nächstfolgende Amtsperiode nicht wählbar.[^art_54-1]
 
-Angebrochene Amtsperioden sind ganzen gleichgestellt.
+<sup>2</sup> Angebrochene Amtsperioden sind ganzen gleichgestellt.
 
-<sup>1</sup>
+<sup>2</sup>
+
+[^art_54-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Ergänzung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 
 #### § 55 Öffentlichkeit von Verhandlungen <a id="art-55"></a>
 
 Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Ausnahmen bestimmt das Gesetz.
 
-#### § 56 [^art_56-1] Information <a id="art-56"></a>
+<sup>3</sup>
+
+#### § 56 Information <a id="art-56"></a>
 
 <sup>1</sup> Die Behörden informieren die Öffentlichkeit über ihre Tätigkeit.
 
 <sup>2</sup> Jede Person hat Anspruch auf Zugang zu den bei den Behörden vorhandenen Informationen.
 
 <sup>3</sup> Das Nähere regelt das Gesetz, insbesondere den Schutz öffentlicher und privater Interessen.
-
-[^art_56-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Ergänzung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 
 #### § 57 Amtssprache <a id="art-57"></a>
 
@@ -645,7 +650,7 @@ Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Ausnahmen bes
 
 #### § 58 Ausstand <a id="art-58"></a>
 
-<sup>1</sup> Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter treten bei Geschäften, die sie unmittelbar betreffen, in den Ausstand.<sup>3</sup>
+<sup>1</sup> Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter treten bei Geschäften, die sie unmittelbar betreffen, in den Ausstand.<sup>4</sup>
 
 <sup>2</sup> Die Ausstandspflicht gilt für Vorbereitung, Beratung und Beschlussfassung.
 
@@ -655,15 +660,17 @@ Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und Gese
 
 #### § 60 Verantwortlichkeiten <a id="art-60"></a>
 
-<sup>1</sup> Das Gesetz regelt die Verantwortlichkeit der Behördenmitglieder sowie der Mitarbeiterinnen und Mitarbeiter gegenüber Kanton und Gemeinden.<sup>4</sup>
+<sup>1</sup> Das Gesetz regelt die Verantwortlichkeit der Behördenmitglieder sowie der Mitarbeiterinnen und Mitarbeiter gegenüber Kanton und Gemeinden.<sup>5</sup>
 
 <sup>2</sup> Für Äusserungen im Landrat und in seinen Kommissionen können die Mitglieder des Landrates rechtlich nicht belangt werden. Der Landrat ist jedoch befugt, mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder die Straffreiheit aufzuheben, wenn diese offensichtlich missbraucht wird.
 
-<sup>1</sup> <sup>Fassung vom 10. Februar 2011 (GS 37.1183), in Kraft seit 1. Januar 2013.</sup>
+<sup>1</sup> <sup>Fassung vom 5. Dezember 1988 (GS 30.102), in Kraft seit 1. Juli 1989.</sup>
 
-<sup>2</sup> <sup>Fassung vom 10. Februar 2011 (GS 37.1183), in Kraft seit 1. Januar 2013.</sup> Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
+<sup>2</sup> <sup>Fassung vom 10. Februar 2011 (GS 37.1183), in Kraft seit 1. Januar 2013.</sup>
 
-90 - 1.1.2013 16
+<sup>3</sup> <sup>Fassung vom 10. Februar 2011 (GS 37.1183), in Kraft seit 1. Januar 2013.</sup> Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
+
+92 - 1.1.2014 16
 
 ### 2. Landrat
 
@@ -673,7 +680,7 @@ Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und Gese
 
 <sup>2</sup> [^art_61-1] Er besteht aus 90 Mitgliedern.
 
-[^art_61-1]: Fassung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
+[^art_61-1]: Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998. Ergänzung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 
 #### § 62 Unabhängigkeit <a id="art-62"></a>
 
@@ -753,7 +760,7 @@ Der Landrat wählt aus seiner Mitte den Präsidenten und den Vizepräsidenten f�
 
 <sup>3</sup> Die Mitglieder des Landrates können Fraktionen bilden. An Fraktionen sowie an Gruppierungen, die nicht Fraktionsstärke erreichen, können Beiträge ausgerichtet werden.
 
-90 - 1.1.2013 18
+92 - 1.1.2014 18
 
 #### § 70 Organisation und Verfahren <a id="art-70"></a>
 
@@ -837,21 +844,23 @@ f. verleiht das Kantonsbürgerrecht an Schweizer.
 
 <sup>3</sup> Durch Gesetz können bestimmte Entscheidungsbefugnisse des Regierungsrates dem Regierungspräsidenten übertragen werden.
 
-90 - 1.1.2013 20
+#### 1
 
-#### § 79 Kantonale Verwaltung <a id="art-79"></a>
+##### § 79 Kantonale Verwaltung <a id="art-79"></a>
 
-<sup>1</sup> Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei. Bezirksorgane sind die Bezirksschreibereien.[^art_79-1]
+<sup>1</sup> Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei.
 
 <sup>2</sup> Jedes Mitglied des Regierungsrates steht einer Direktion vor.
 
-<sup>3</sup> Die Landeskanzlei steht dem Landrat und dem Regierungsrat als allgemeine Stabsstelle zur Verfügung. Sie wird vom Landschreiber geleitet.
+Fassung vom 22. März 2012 (GS 37.1056), in Kraft seit 1. Januar 2014.
+
+92 - 1.1.2014 20
+
+Die Landeskanzlei steht dem Landrat und dem Regierungsrat als allgemeine Stabsstelle zur Verfügung. Sie wird vom Landschreiber geleitet.
 
 <sup>4</sup> Das Gesetz bezeichnet diejenigen Verwaltungsorgane, in welche alle Stimmberechtigten im Nebenamt wählbar sind.
 
-[^art_79-1]: Fassung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
-
-#### § 80 Andere Träger öffentlicher Aufgaben <a id="art-80"></a>
+##### § 80 Andere Träger öffentlicher Aufgaben <a id="art-80"></a>
 
 <sup>1</sup> Durch Gesetz können selbständige Verwaltungsbetriebe gebildet werden.
 
@@ -861,7 +870,7 @@ f. verleiht das Kantonsbürgerrecht an Schweizer.
 
 <sup>4</sup> Der Rechtsschutz der Bürger und die Aufsicht durch Landrat und Regierungsrat müssen in jedem Fall sichergestellt sein.
 
-#### § 81 Organisation und Verfahren <a id="art-81"></a>
+##### § 81 Organisation und Verfahren <a id="art-81"></a>
 
 <sup>1</sup> Das Gesetz regelt:
 
@@ -877,7 +886,7 @@ c. das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
 ### 4. Gerichte
 
-#### 4
+#### 3
 
 ##### § 82 Stellung und Unabhängigkeit <a id="art-82"></a>
 
@@ -885,9 +894,9 @@ c. das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
 <sup>2</sup> Sie leiten die Justizverwaltung. Durch Gesetz können sie zum Erlass von
 
-<sup>3</sup> Ausführungsbestimmungen ermächtigt werden .
+<sup>2</sup> Ausführungsbestimmungen ermächtigt werden .
 
-<sup>3</sup> Das Kantonsgericht vertritt die Gerichte im Verkehr mit anderen Behörden. 21
+<sup>3</sup> Das Kantonsgericht vertritt die Gerichte im Verkehr mit anderen Behörden.
 
 ##### § 83 Zivilgerichtsbarkeit <a id="art-83"></a>
 
@@ -895,15 +904,13 @@ c. das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
 a. die Friedensrichter,
 
-b. die Bezirksgerichte,
+b. die Bezirksgerichte, 21
 
-c. [^art_83-1] das Kantonsgericht.
+das Kantonsgericht.
 
 <sup>2</sup> Das Gesetz kann bestimmte Streitigkeiten besonderen Gerichten zuweisen.
 
 <sup>3</sup> Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt. Schiedsgerichtsurteile können nach Massgabe des Gesetzes an kantonale Gerichte weitergezogen werden.
-
-[^art_83-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 
 ##### § 84 [^art_84-1] Strafrechtspflege <a id="art-84"></a>
 
@@ -921,7 +928,7 @@ d. das Kantonsgericht.
 
 <sup>3</sup> Das Gesetz regelt die Befugnis von Verwaltungsstellen und Gemeindebehörden, Bussen auszusprechen.
 
-[^art_84-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Ergänzung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
+[^art_84-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Ergänzung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
 
 ##### § 85 Verwaltungsgerichtsbarkeit <a id="art-85"></a>
 
@@ -929,7 +936,7 @@ d. das Kantonsgericht.
 
 <sup>3</sup> a. das Steuer- und Enteignungsgericht,
 
-b. ...<sup>4</sup>
+...<sup>4</sup> b.
 
 ...<sup>5</sup> c.
 
@@ -945,6 +952,12 @@ b. ...<sup>4</sup>
 
 <sup>1</sup> Die Verfassungsgerichtsbarkeit wird durch das Kantonsgericht ausgeübt.
 
+<sup>2</sup> <sup>10</sup> Das Kantonsgericht beurteilt als Verfassungsgericht:
+
+a. Beschwerden wegen Verletzung von verfassungsmässigen Rechten, namentlich von Grundrechten und Volksrechten,
+
+b. Kompetenzstreitigkeiten zwischen Kanton und Gemeinden oder zwischen Gemeinden,
+
 <sup>1</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.</sup>
 
 <sup>2</sup> <sup>Fassung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.</sup>
@@ -957,17 +970,15 @@ b. ...<sup>4</sup>
 
 <sup>6</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.</sup>
 
-<sup>7</sup> <sup>Ergänzung vom 23. September 2010 (GS 37.278), in Kraft seit 1. Januar 2011.</sup> Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
+<sup>7</sup> <sup>Ergänzung vom 23. September 2010 (GS 37.278), in Kraft seit 1. Januar 2011.</sup>
 
-90 - 1.1.2013 22
+<sup>8</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.</sup> Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 
-Das Kantonsgericht beurteilt als Verfassungsgericht:
+<sup>10</sup> <sup>Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.</sup>
 
-a. Beschwerden wegen Verletzung von verfassungsmässigen Rechten, namentlich von Grundrechten und Volksrechten,
+92 - 1.1.2014 22
 
-b. Kompetenzstreitigkeiten zwischen Kanton und Gemeinden oder zwischen Gemeinden,
-
-c. Beschwerden wegen Verletzung der Gemeindeautonomie.
+Beschwerden wegen Verletzung der Gemeindeautonomie.
 
 <sup>3</sup> Beim Verfassungsgericht können nicht angefochten werden:
 
@@ -979,15 +990,19 @@ c. die Dringlicherklärung eines Gesetzes.
 
 ##### § 87 Organisation und Verfahren <a id="art-87"></a>
 
-<sup>1</sup> Das Gesetz regelt die Grundzüge der Organisation sowie Zuständigkeit und
+<sup>1</sup> Das Gesetz regelt die Grundzüge der Organisation sowie Zuständigkeit und Verfahren der Gerichte. Die zuverlässige und rasche Abwicklung der Verfahren
 
-<sup>2</sup> Verfahren der Gerichte. Die zuverlässige und rasche Abwicklung der Verfahren muss gewährleistet sein.
+<sup>1</sup>
+
+muss gewährleistet sein.
 
 <sup>2</sup> Ein Gericht kann in mehrere Kammern gegliedert und für mehrere Gerichtsbarkeiten eingesetzt werden.
 
-<sup>3</sup> Das Kantonsgericht übt die Aufsicht über die Gerichte im Kanton aus und erstattet dem Landrat jährlich Bericht.<sup>3</sup>
+<sup>3</sup> Das Kantonsgericht übt die Aufsicht über die Gerichte im Kanton aus und erstattet dem Landrat jährlich Bericht.[^art_87-1]
 
-<sup>4</sup> Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausserordentlichen Mitgliedern der Gerichte.<sup>4</sup>
+<sup>4</sup> Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausserordentlichen Mitgliedern der Gerichte.<sup>3</sup>
+
+[^art_87-1]: Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Ergänzung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002. Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
 
 ### 5. Ombudsman
 
@@ -1003,15 +1018,11 @@ c. die Dringlicherklärung eines Gesetzes.
 
 <sup>1</sup> Der Ombudsman gibt seine Ansicht über die von ihm untersuchten Angelegenheiten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin.
 
-<sup>2</sup> Er kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinwei- 23
+<sup>2</sup> Er kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen und Empfehlungen abgeben. Rechtsakte kann er weder ändern noch aufheben.
 
-sen und Empfehlungen abgeben. Rechtsakte kann er weder ändern noch aufheben.
+<sup>3</sup> Er ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Er unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden oder Mitarbeiterinnen und Mitarbeiter.<sup>4</sup> 23
 
-<sup>3</sup> Er ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Er unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden oder Mitarbeiterinnen und Mitarbeiter.[^art_89-1]
-
-<sup>4</sup> Er erstattet dem Landrat mindestens jährlich Bericht.
-
-[^art_89-1]: Fassung vom 11. Juni 1998 (GS 33.498), in Kraft seit 1. Januar 1999. Ergänzung vom 30. März 1992 (GS 31.322); in der Volksabstimmung vom 6. Dezember 1992 angenommen; mit Bundesbeschluss vom 14. Dezember 1993 gewährleistet (GS 31.539). In Kraft seit 1. August 1993.
+Er erstattet dem Landrat mindestens jährlich Bericht.
 
 ## Sechster Abschnitt: Öffentliche Aufgaben
 
@@ -1041,11 +1052,7 @@ Kanton und Gemeinden treffen Massnahmen zur Katastrophenvorsorge und zur Aufrech
 
 <sup>1</sup> Die Schule sorgt in Verbindung mit den Eltern für eine den Anlagen und den Fähigkeiten der Schüler entsprechende Erziehung und Bildung. Das Unterrichtsangebot ist für Schülerinnen und Schüler gleich.
 
-Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
-
-90 - 1.1.2013 24
-
-Die Beziehungen zwischen den Schulbehörden, Lehrern, Schülern und Eltern sind von gegenseitiger Achtung der Rechte und der Persönlichkeit getragen.
+<sup>2</sup> Die Beziehungen zwischen den Schulbehörden, Lehrern, Schülern und Eltern sind von gegenseitiger Achtung der Rechte und der Persönlichkeit getragen.
 
 <sup>3</sup> Das Gesetz regelt die Mitwirkungsrechte von Eltern, Lehrern und Schülern.
 
@@ -1055,7 +1062,9 @@ Die Beziehungen zwischen den Schulbehörden, Lehrern, Schülern und Eltern sind 
 
 <sup>1</sup> Der Schulbesuch ist innerhalb der gesetzlich festgelegten Altersgrenzen obligatorisch.
 
-<sup>2</sup> Der Unterricht an den öffentlichen Schulen ist für Kantonseinwohner unentgeltlich. Ausnahmen bestimmt das Gesetz.
+92 - 1.1.2014 24
+
+Der Unterricht an den öffentlichen Schulen ist für Kantonseinwohner unentgeltlich. Ausnahmen bestimmt das Gesetz.
 
 <sup>3</sup> Der Besuch der öffentlichen Schulen soll ohne Beeinträchtigung der Glaubens- und Gewissensfreiheit möglich sein.
 
@@ -1089,7 +1098,7 @@ Die Beziehungen zwischen den Schulbehörden, Lehrern, Schülern und Eltern sind 
 
 <sup>1</sup> Nichtstaatliche Schulen unterstehen der Aufsicht des Kantons.
 
-<sup>2</sup> Dieser kann nichtstaatliche Schulen inner- und ausserhalb des Kantons unterstützen. 25
+<sup>2</sup> Dieser kann nichtstaatliche Schulen inner- und ausserhalb des Kantons unterstützen.
 
 #### § 100 Ausgleichende Massnahmen <a id="art-100"></a>
 
@@ -1099,9 +1108,9 @@ Die Beziehungen zwischen den Schulbehörden, Lehrern, Schülern und Eltern sind 
 
 #### § 101 Kultur <a id="art-101"></a>
 
-<sup>1</sup> Kanton und Gemeinden fördern das künstlerische und wissenschaftliche Schaffen sowie kulturelle Bestrebungen und Tätigkeiten.
+<sup>1</sup> Kanton und Gemeinden fördern das künstlerische und wissenschaftliche Schaffen sowie kulturelle Bestrebungen und Tätigkeiten. 25
 
-<sup>2</sup> Sie bemühen sich, Erkenntnisse und Leistungen.aus Kunst und Wissenschaft allen zugänglich zu machen.
+Sie bemühen sich, Erkenntnisse und Leistungen.aus Kunst und Wissenschaft allen zugänglich zu machen.
 
 <sup>3</sup> Sie können Einrichtungen der Kulturpflege unterhalten und Bestrebungen zur Gestaltung der Freizeit unterstützen.
 
@@ -1135,8 +1144,6 @@ Die Beziehungen zwischen den Schulbehörden, Lehrern, Schülern und Eltern sind 
 
 Kanton und Gemeinden fördern in Zusammenarbeit mit den Organisationen der Invalidenhilfe die berufliche und soziale Eingliederung der Behinderten.
 
-90 - 1.1.2013 26
-
 #### 1
 
 ##### § 106 Wohnung <a id="art-106"></a>
@@ -1147,7 +1154,11 @@ Kanton und Gemeinden fördern in Zusammenarbeit mit den Organisationen der Inval
 
 <sup>3</sup> Der Kanton unterhält eine Schlichtungsstelle für Mietstreitigkeiten.
 
-##### § 106a <sup>2</sup> Förderung des Wohneigentums <a id="art-106a"></a>
+Fassung vom 22. Mai 2003 (GS 34.1237), in Kraft seit 1. November 2003.
+
+92 - 1.1.2014 26
+
+##### § 106a Förderung des Wohneigentums <a id="art-106a"></a>
 
 <sup>1</sup> Der Kanton fördert den Wohnungsbau sowie den Erwerb von Wohnungs- und Hauseigentum, das dem Eigenbedarf Privater dient (selbst genutztes Wohneigentum), sowie die Tätigkeit von Trägern und Organisationen des gemeinnützigen Wohnungsbaus.
 
@@ -1175,13 +1186,13 @@ Kanton und Gemeinden helfen Fahrenden bei der Suche nach Standplätzen.
 
 #### § 110 Grundsätze <a id="art-110"></a>
 
-<sup>1</sup> Jeder ist für die Erhaltung seiner Gesundheit in erster Linie selbst verantwortlich. 27
+<sup>1</sup> Jeder ist für die Erhaltung seiner Gesundheit in erster Linie selbst verantwortlich.
 
-Die Krankenversicherung ist in dem vom Gesetz bestimmten Rahmen obligatorisch.
+<sup>2</sup> Die Krankenversicherung ist in dem vom Gesetz bestimmten Rahmen obligatorisch.
 
 <sup>3</sup> Der Kanton schafft Voraussetzungen für die medizinische Versorgung der Bevölkerung und sorgt für die öffentliche Hygiene.
 
-<sup>4</sup> Er überwacht und koordiniert das Gesundheitswesen.
+<sup>4</sup> Er überwacht und koordiniert das Gesundheitswesen. 27
 
 #### § 111 Aufgaben <a id="art-111"></a>
 
@@ -1219,13 +1230,15 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 
 <sup>1</sup> Der Kanton sorgt für die Beschaffung von Trink- und Brauchwasser zur Sicherstellung des regionalen Wasserbedarfs. Er kann diese Aufgabe Dritten übertragen.
 
-90 - 1.1.2013 28
-
-Den Gemeinden obliegt die Wasserversorgung in ihrem Gebiet. Sie sind insbesondere für die Wasserverteilung verantwortlich.
+<sup>2</sup> Den Gemeinden obliegt die Wasserversorgung in ihrem Gebiet. Sie sind insbesondere für die Wasserverteilung verantwortlich.
 
 #### § 115 Energieversorgung <a id="art-115"></a>
 
-<sup>1</sup> Kanton und Gemeinden fördern eine sichere, volkswirtschaftlich optimale und umweltgerechte Versorgung mit Energie sowie deren sparsame und wirtschaftliche Verwendung.
+<sup>1</sup> Kanton und Gemeinden fördern eine sichere, volkswirtschaftlich optimale und
+
+92 - 1.1.2014 28
+
+umweltgerechte Versorgung mit Energie sowie deren sparsame und wirtschaftliche Verwendung.
 
 <sup>2</sup> Der Kanton erlässt ein Konzept, das die Grundsätze der kantonalen Energiepolitik enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.[^art_115-1]
 
@@ -1255,15 +1268,15 @@ Den Gemeinden obliegt die Wasserversorgung in ihrem Gebiet. Sie sind insbesonder
 
 #### § 118 Öffentliche Sachen <a id="art-118"></a>
 
-<sup>1</sup> Der Kanton stellt Vorschriften über die öffentlichen Sachen auf. 29
+<sup>1</sup> Der Kanton stellt Vorschriften über die öffentlichen Sachen auf.
 
-Er übt die Hoheit über Gewässer und Kantonsstrassen aus.
+<sup>2</sup> Er übt die Hoheit über Gewässer und Kantonsstrassen aus.
 
 #### § 119 Bau- und Vermessungswesen <a id="art-119"></a>
 
-<sup>1</sup> Der Kanton ordnet das Bauwesen sowie das Vermessungs- und Katasterwesen.
+<sup>1</sup> Der Kanton ordnet das Bauwesen sowie das Vermessungs- und Katasterwesen. 29
 
-<sup>2</sup> Er regelt Landumlegungen und Grenzbereinigungen.
+Er regelt Landumlegungen und Grenzbereinigungen.
 
 #### § 120 Verkehrswesen <a id="art-120"></a>
 
@@ -1297,10 +1310,6 @@ Kanton und Gemeinden fördern den dezentralisierten Detailhandel. Insbesondere s
 
 <sup>2</sup> Er fördert und unterstützt insbesondere:
 
-Ergänzung vom 5. Juni 2005 (GS 35.892), in Kraft seit 6. Juni 2005.
-
-90 - 1.1.2013 30
-
 a. das bäuerliche Bildungs-, Beratungs- und Versuchswesen,
 
 b. Familien- und Nebenerwerbsbetriebe,
@@ -1310,6 +1319,10 @@ c. die Erhaltung des bäuerlichen Grundbesitzes,
 d. landwirtschaftliche Strukturverbesserungen, Güterzusammenlegungen und Meliorationen,
 
 e. die Zusammenarbeit auf der Basis genossenschaftlicher Selbsthilfe,
+
+Ergänzung vom 5. Juni 2005 (GS 35.892), in Kraft seit 6. Juni 2005.
+
+92 - 1.1.2014 30
 
 f. die Kreditbeschaffung und das Versicherungswesen.
 
@@ -1339,17 +1352,17 @@ Kanton und Gemeinden erlassen Vorschriften für eine geordnete Ausübung der wir
 
 Der Kanton unterhält eine Kantonalbank, die namentlich der Mittelbeschaffung und der Förderung der wirtschaftlichen und sozialen Entwicklung dient.
 
-<sup>2</sup>
+#### § 127a [^art_127a-1] Rheinhäfen <a id="art-127a"></a>
 
-#### § 127a Rheinhäfen <a id="art-127a"></a>
+Der Kanton unterhält Rheinhäfen. Das Gesetz bestimmt das Hafengebiet und dessen Nutzung.
 
-Der Kanton unterhält Rheinhäfen. Das Gesetz bestimmt das Hafengebiet und dessen Nutzung. 31
+[^art_127a-1]: Ergänzung vom 19. Oktober 1989 (GS 31.488), in Kraft seit 1. Januar 1994. Ergänzung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011. Ergänzung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
 
 #### § 128 Versicherungswesen <a id="art-128"></a>
 
 <sup>1</sup> Gebäude, Land und Kulturen sind gegen Schäden in dem vom Gesetz bestimmten Rahmen bei einer Anstalt des Kantons zu versichern.
 
-<sup>2</sup> Der Kanton kann durch Gesetz weitere Sachversicherungen obligatorisch erklären.
+<sup>2</sup> Der Kanton kann durch Gesetz weitere Sachversicherungen obligatorisch erklären. 31
 
 ## Siebter Abschnitt: Finanzordnung
 
@@ -1381,23 +1394,23 @@ d. Anleihen und Darlehen.
 
 <sup>1</sup> Der Kanton erhebt:
 
-a. Einkommens- und Vermögenssteuern von den natürlichen Personen,
+a. Einkommens- und Vermögenssteuern von den natürlichen Personen;
 
-b. Ertrags- und Kapitalsteuern von den juristischen Personen,
+b. Ertrags- und Kapitalsteuern von den juristischen Personen;
 
-c. Grundstückgewinnsteuern,
+c. Grundstückgewinnsteuern;
 
-d. Handänderungssteuern,
+d. Handänderungssteuern;
 
-e. Erbschafts- und Schenkungssteuern,
+e. Erbschafts- und Schenkungssteuern;
 
-f. Kirchensteuern von den juristischen Personen,
+f. Kirchensteuern von den juristischen Personen;
 
-g. Motorfahrzeugsteuern,
+g. Motorfahrzeugsteuern;
 
-90 - 1.1.2013 32
+<sup>1</sup> h. Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
 
-h. Abgaben auf Spielautomaten, Spiellokale und Spielbanken.
+<sup>2</sup> i. Gasttaxen.
 
 <sup>2</sup> Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung. Diese ist gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
 
@@ -1405,7 +1418,11 @@ h. Abgaben auf Spielautomaten, Spiellokale und Spielbanken.
 
 <sup>1</sup> Die Gemeinden erheben:
 
-a. Einkommens- und Vermögenssteuern von den natürlichen Personen,
+Ergänzung vom 18. Mai 2000 (GS 33.1371), in Kraft seit 1. Januar 2001. Fassung vom 29. November 2012 (GS 38.137), in Kraft seit 1. Januar 2014.
+
+92 - 1.1.2014 32
+
+Einkommens- und Vermögenssteuern von den natürlichen Personen,
 
 b. Ertrags- und Kapitalsteuern von den juristischen Personen.
 
@@ -1439,23 +1456,27 @@ c. das selbstgenutzte Wohnungseigentum.
 
 <sup>3</sup> Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämpfen.
 
-<sup>2</sup>
+### § 133a [^art_133a-1] Einfaches, leicht verständliches und nachvollziehbares <a id="art-133a"></a>
 
-### § 133a Einfaches, leicht verständliches und nachvollziehbares Steuergesetz <a id="art-133a"></a>
+[^art_133a-1]: GS 21.470, SGS 271
+
+### Steuergesetz
 
 <sup>1</sup> Das Steuergesetz ist einfach, leicht verständlich und nachvollziehbar auszugestalten. Das Ausfüllen der Steuererklärung soll wenig Zeit und ihre Überprüfung wenig Kontrollaufwand erfordern.
 
-<sup>2</sup> Die Kantonsbehörden setzen sich für eine Vereinfachung der Bundesgesetzgebung im Sinne von Absatz 1 ein. 33
+<sup>2</sup> Die Kantonsbehörden setzen sich für eine Vereinfachung der Bundesgesetzgebung im Sinne von Absatz 1 ein.
 
-### § 134 Finanzausgleich und Steueranteile der Gemeinden <a id="art-134"></a>
+#### § 134 Finanzausgleich und Steueranteile der Gemeinden <a id="art-134"></a>
 
 <sup>1</sup> Der Kanton stellt den Finanzausgleich sicher.
 
 <sup>2</sup> Durch den Finanzausgleich sollen ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Gemeinden erreicht werden.
 
-### § 135 Gesetzesgrundlage <a id="art-135"></a>
+#### § 135 Gesetzesgrundlage <a id="art-135"></a>
 
-Das Gesetz regelt die Grundzüge des Finanzhaushaltes, der Abgabenerhebung und des Finanzausgleichs. Es legt die Anteile der Gemeinden am Ertrag der kantonalen Steuern fest.
+Das Gesetz regelt die Grundzüge des Finanzhaushaltes, der Abgabenerhebung 33
+
+und des Finanzausgleichs. Es legt die Anteile der Gemeinden am Ertrag der kantonalen Steuern fest.
 
 ## Achter Abschnitt: Staat und Kirchen
 
@@ -1489,13 +1510,15 @@ Das Gesetz regelt die Grundzüge des Finanzhaushaltes, der Abgabenerhebung und d
 
 <sup>3</sup> Die Kirchenverfassungen bestimmen Stellung und Organisation der Kirchgemeinden. Sie ordnen das Verfahren bei Vereinigung und Teilung.
 
-90 - 1.1.2013 34
-
 ### § 140 Finanzwesen <a id="art-140"></a>
 
 <sup>1</sup> Die Kirchgemeinden erheben von den Angehörigen ihrer Konfession für die Erfüllung ihrer Aufgaben Kirchensteuern nach den Bestimmungen des Gesetzes und der Kirchenverfassung. Die Landeskirchen regeln den Finanzausgleich zwischen ihren Kirchgemeinden.
 
-<sup>2</sup> Der Ertrag der von den juristischen Personen erhobenen kantonalen Kirchensteuern wird an die Landeskirchen entsprechend der Zahl ihrer Kirchenglieder verteilt.
+Der Ertrag der von den juristischen Personen erhobenen kantonalen Kirchen-
+
+92 - 1.1.2014 34
+
+steuern wird an die Landeskirchen entsprechend der Zahl ihrer Kirchenglieder verteilt.
 
 <sup>3</sup> Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Gesetzes.
 
@@ -1525,11 +1548,11 @@ Die römisch-katholische Bevölkerung des Kantons gehört dem Bistum Basel an. D
 
 <sup>1</sup> In jedem Fall entscheidet das Volk, ob eine Totalrevision durchgeführt werden soll.
 
-<sup>2</sup> Die Totalrevision wird von einem Verfassungsrat vorgenommen, der vom Volk nach den Bestimmungen über die Landratswahlen gewählt wird. Die Vorschriften über die Unvereinbarkeit und die Amtsdauer finden keine Anwendung. 35
+<sup>2</sup> Die Totalrevision wird von einem Verfassungsrat vorgenommen, der vom Volk nach den Bestimmungen über die Landratswahlen gewählt wird. Die Vorschriften über die Unvereinbarkeit und die Amtsdauer finden keine Anwendung.
 
-Die total revidierte Verfassung kann als Ganzes oder in Teilen, gleichzeitig oder zeitlich gestaffelt, vorgelegt werden.
+<sup>3</sup> Die total revidierte Verfassung kann als Ganzes oder in Teilen, gleichzeitig oder zeitlich gestaffelt, vorgelegt werden.
 
-<sup>4</sup> Wird ein Entwurf vom Volk abgelehnt, so hat der Verfassungsrat einen zweiten Entwurf vorzulegen. Wird auch dieser abgelehnt, so gilt die Totalrevision als gescheitert.
+<sup>4</sup> Wird ein Entwurf vom Volk abgelehnt, so hat der Verfassungsrat einen zweiten Entwurf vorzulegen. Wird auch dieser abgelehnt, so gilt die Totalrevision als gescheitert. 35
 
 ### § 145 Teilrevision <a id="art-145"></a>
 
@@ -1567,7 +1590,11 @@ Ist neues Recht zu erlassen, so hat dies ohne Verzug zu geschehen.
 
 #### § 150 Fakultatives Referendum <a id="art-150"></a>
 
-Wird ein Begehren auf Volksabstimmung nach altem Recht gestellt, so beträgt
+Wird ein Begehren auf Volksabstimmung nach altem Recht gestellt, so beträgt die Frist acht Wochen, auch wenn sie vor dem Inkrafttreten der neuen Verfassung zu laufen begonnen hat.
+
+#### § 151 Mitwirkung der Gemeinden <a id="art-151"></a>
+
+Bis zum Erlass gesetzlicher Bestimmungen gilt folgende Regelung:
 
 <sup>1</sup> <sup>In der Volksabstimmung vom 4. November 1984 angenommen.</sup>
 
@@ -1575,15 +1602,9 @@ Wird ein Begehren auf Volksabstimmung nach altem Recht gestellt, so beträgt
 
 <sup>24</sup> <sup>der Bundesverfassung und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681).</sup> In Kraft seit 1. Januar 1987. GS 14.177
 
-90 - 1.1.2013 36
+92 - 1.1.2014 36
 
-die Frist acht Wochen, auch wenn sie vor dem Inkrafttreten der neuen Verfassung zu laufen begonnen hat.
-
-#### § 151 Mitwirkung der Gemeinden <a id="art-151"></a>
-
-Bis zum Erlass gesetzlicher Bestimmungen gilt folgende Regelung:
-
-a. Gemeindebegehren gemäss § 49 Absatz 1 werden durch die Gemeindeversammlung bzw. durch den Einwohnerrat gestellt. Diese Beschlüsse unterstehen dem Referendum nicht.
+Gemeindebegehren gemäss § 49 Absatz 1 werden durch die Gemeindeversammlung bzw. durch den Einwohnerrat gestellt. Diese Beschlüsse unterstehen dem Referendum nicht.
 
 b. Das Recht der Gemeinden, gemäss § 49 Absatz 3 angehört zu werden, nimmt der Gemeinderat wahr.
 
@@ -1615,21 +1636,23 @@ Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit dem Kan
 
 #### § 156 Verkürzung der Amtsperiode infolge Umstellung auf das Staatsanwaltschaftsmodell <a id="art-156"></a>
 
-Die Amtsperiode 2010-2014 folgender Behördenmitglieder endet am 31. Dezember 2010: 37
+Die Amtsperiode 2010-2014 folgender Behördenmitglieder endet am 31. Dezember 2010:
 
 a. Leiterinnen und Leiter der Statthalterämter;
 
 b. Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
 
-#### § 157 <sup>1</sup> Amtsperiode des Verfahrensgerichts in Strafsachen <a id="art-157"></a>
+<sup>4</sup>
 
-Die Amtsperiode 2010-2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung<sup>2</sup> abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
+#### § 157 Amtsperiode des Verfahrensgerichts in Strafsachen <a id="art-157"></a>
 
-Ergänzung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011. SR 312.0
+Die Amtsperiode 2010-2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren 37
 
-90 - 1.1.2013
+im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung<sup>1</sup> abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
-### Vademekum
+SR 312.0
+
+92 - 1.1.2014
 
 ### Erlasstitel Verfassung des Kantons Basel-Landschaft
 
@@ -1649,6 +1672,9 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 22.03.2012 | 37.1056 | 01.01.2014 | wg. Entlastungspaket (Amtsnotariate) |
+| 22.03.2012 | 38.109 | 01.01.2014 | wg. Entlastungspaket |
+| 22.09.2011 | 38.111 | 01.01.2012 | wg. Gemeindefusionen |
 | 10.02.2011 | 37.1165 | 01.01.2013 | wg. G Informations- und Datenschutz |
 | 27.01.2011 | 37.720 | 28.11.2011 | wg. einfaches Steuergesetz |
 | 23.09.2010 | 37.278 | 01.01.2011 | wg. G Polizei (Gewalt und Sport) |
@@ -1663,15 +1689,64 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 | 12.11.1998 | 33.1308 | 01.09.2000 | LRV 1998-103 |
 | 11.06.1998 | 33.498 | 01.01.1999 | LRV 1997-045 |
 | 02.04.1998 | 33.681 | 15.06.1999 | LRV 1997-223 |
-| 12.03.1998 | 33.749 | 01.01.2000 | LRV 1997-088 |
-| 25.09.1997 | 32.1032 | 01.04.1998 | LRV 1997-078 |
-| 30.03.1992 | 31.322 | 06.12.1992 | wg. Rheinhafengesetz |
 
 39
 
-| 19.10.1989 | 31.488 | 01.01.1994 | LRV 1989-039 |
+| 12.03.1998 | 33.749 | 01.01.2000 | LRV 1997-088 |
 |---|---|---|---|
+| 25.09.1997 | 32.1032 | 01.04.1998 | LRV 1997-078 |
+| 30.03.1992 | 31.322 | 06.12.1992 | wg. Rheinhafengesetz |
+| 19.10.1989 | 31.488 | 01.01.1994 | LRV 1989-039 |
 | 05.12.1988 | 30.102 | 01.07.1989 | LRV 1988-156 |
 | 21.03.1988 | 30.92 | 01.11.1989 |
 
-90 - 1.1.2013
+92 - 1.1.2014
+
+### Erlasstitel Verfassung des Kantons Basel-Landschaft
+
+SGS-Nr. 100
+
+GS-Nr. 29.276
+
+Erlassdatum 17. Mai 1984
+
+In Kraft seit 1. Januar 1987
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 29.11.2012 | 38.137 | 01.01.2014 | wg. Gasttaxen |
+| 22.03.2012 | 37.1056 | 01.01.2014 | wg. Entlastungspaket (Amtsnotariate) |
+| 22.03.2012 | 38.109 | 01.01.2014 | wg. Entlastungspaket |
+| 22.09.2011 | 38.111 | 01.01.2012 | wg. Gemeindefusionen |
+| 10.02.2011 | 37.1165 | 01.01.2013 | wg. G Informations- und Datenschutz |
+| 27.01.2011 | 37.720 | 28.11.2011 | wg. einfaches Steuergesetz |
+| 23.09.2010 | 37.278 | 01.01.2011 | wg. G Polizei (Gewalt und Sport) |
+| 12.03.2009 | 37.112 | 01.01.2011 | wg. EG StPO |
+| 02.11.2006 | 36.107 | 01.06.2007 |
+| 05.06.2005 | 35.892 | 06.06.2005 | LRV 2004-178 (Verfassungsinitiative) |
+| 22.05.2003 | 34.1237 | 01.11.2003 | LRV 2003-075 |
+| 21.06.2001 | 34.404 | 01.01.2002 | LRV 2000-194 |
+| 22.02.2001 | 34.158 | 01.04.2002 | LRV 2000-090 |
+| 18.05.2000 | 33.1371 | 01.01.2001 | LRV 2000-017 |
+| 03.06.1999 | 33.898 | 01.01.2000 | LRV 1998-143 |
+| 12.11.1998 | 33.1308 | 01.09.2000 | LRV 1998-103 |
+| 11.06.1998 | 33.498 | 01.01.1999 | LRV 1997-045 |
+
+41
+
+| 02.04.1998 | 33.681 | 15.06.1999 | LRV 1997-223 |
+|---|---|---|---|
+| 12.03.1998 | 33.749 | 01.01.2000 | LRV 1997-088 |
+| 25.09.1997 | 32.1032 | 01.04.1998 | LRV 1997-078 |
+| 30.03.1992 | 31.322 | 06.12.1992 | wg. Rheinhafengesetz |
+| 19.10.1989 | 31.488 | 01.01.1994 | LRV 1989-039 |
+| 05.12.1988 | 30.102 | 01.07.1989 | LRV 1988-156 |
+| 21.03.1988 | 30.92 | 01.11.1989 |
+
+92 - 1.1.2014
