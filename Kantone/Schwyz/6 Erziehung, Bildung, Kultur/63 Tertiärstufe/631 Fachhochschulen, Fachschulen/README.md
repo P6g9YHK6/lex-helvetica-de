@@ -19,7 +19,7 @@
 | [631.230](631.230%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-09-01 | 2001-09-01 |
 | [631.230.1](631.230.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [631.311.1](631.311.1%20Interkantonale%20Fachschulvereinbarung%20%28IFVS%29.md) | Interkantonale Fachschulvereinbarung | IFVS | 2000-08-01 | 2000-08-01 |
-| [631.410](631.410%20Verordnung%20%C3%BCber%20die%20Hochschulen%20%28HSG%29.md) | Verordnung über die Hochschulen | HSG | 2013-08-01 | 2013-08-01 |
+| [631.410](631.410%20Hochschulgesetz%20%28HSG%29.md) | Hochschulgesetz | HSG | 2013-08-01 | 2014-01-01 |
 | [631.411](631.411%20Verordnung%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Schwyz.md) | Verordnung über die Pädagogische Hochschule Schwyz |  | 2013-08-01 | 2013-08-01 |
-| [631.412](631.412%20Personalreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Schwyz.md) | Personalreglement der Pädagogischen Hochschule Schwyz |  | 2013-08-01 | 2013-08-01 |
-| [631.413](631.413%20Studien-%20und%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Schwyz.md) | Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz |  | 2013-08-01 | 2013-08-01 |
+| [631.412](631.412%20Personalreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Schwyz.md) | Personalreglement der Pädagogischen Hochschule Schwyz |  | 2013-08-01 | 2014-01-01 |
+| [631.413](631.413%20Studien-%20und%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Schwyz.md) | Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz |  | 2013-08-01 | 2014-01-01 |
