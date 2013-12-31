@@ -13,5 +13,5 @@
 | [494.350](494.350%20Verordnung%20f%C3%BCr%20die%20Verleihung%20des%20Kulturpreises%20des%20Kantons%20Basel-Stadt.md) | Verordnung für die Verleihung des Kulturpreises des Kantons Basel-Stadt |  | 2010-07-01 | 2010-07-01 |
 | [494.400](494.400%20Ordnung%20f%C3%BCr%20den%20Preis%20der%20Universit%C3%A4t%20Basel%20%28Amerbach-Preis%29.md) | Ordnung für den Preis der Universität Basel | Amerbach-Preis | 1961-04-01 | 1961-04-01 |
 | [494.500](494.500%20Ordnung%20f%C3%BCr%20die%20Verleihung%20des%20Wissenschaftspreises%20der%20Stadt%20Basel.md) | Ordnung für die Verleihung des Wissenschaftspreises der Stadt Basel |  | 1998-09-20 | 2007-05-27 |
-| [494.800](494.800%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Kunstkredits.md) | Verordnung über die Verwendung des Kunstkredits |  | 1991-10-01 | 2009-12-03 |
+| [494.800](494.800%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Kunstkredits.md) | Verordnung über die Verwendung des Kunstkredits |  | 1991-10-01 | 2014-01-01 |
 | [494.830](494.830%20Vereinbarung%20%C3%BCber%20die%20gemeinsamen%20Fachaussch%C3%BCsse%20in%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%E2%80%A6.md) | Vereinbarung über die gemeinsamen Fachausschüsse in den Kantonen Basel-Stadt und Basel-Landschaft für die projektorientierte Kunst- und Kulturförderung |  | 1992-01-01 | 2008-08-19 |
