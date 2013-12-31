@@ -4,7 +4,7 @@ nr: "31"
 title: "Geschäftsordnung für den Kantonsrat"
 short: "GOKR"
 link: "https://srl.lu.ch/app/de/texts_of_law/31"
-version_date: "2013-06-01"
+version_date: "2014-01-01"
 type: "Dekret"
 adopted: "2015-03-16"
 in_force_since: "2006-01-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 31 Geschäftsordnung für den Kantonsrat 
 
-## vom 28. Juni 1976* (Stand 1. Juni 2013)
+## vom 28. Juni 1976* (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 11 Absatz 2 und 88a des Kantonsratsgesetzes vom 28. Juni 1976[^vom_28_juni_1976_stand_1_juni_2013-1],[^vom_28_juni_1976_stand_1_juni_2013-2] nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975[^vom_28_juni_1976_stand_1_juni_2013-3],
+gestützt auf die §§ 11 Absatz 2 und 88a des Kantonsratsgesetzes vom 28. Juni 1976[^vom_28_juni_1976_stand_1_januar_2014-1],[^vom_28_juni_1976_stand_1_januar_2014-2] nach Einsicht in die Botschaft des Regierungsrates vom 18. Juli 1975[^vom_28_juni_1976_stand_1_januar_2014-3],
 
 beschliesst:
 
-[^vom_28_juni_1976_stand_1_juni_2013-1]: SRL Nr. 30
-[^vom_28_juni_1976_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264). 
-[^vom_28_juni_1976_stand_1_juni_2013-3]: GR 1975 323
+[^vom_28_juni_1976_stand_1_januar_2014-1]: SRL Nr. 30
+[^vom_28_juni_1976_stand_1_januar_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 264). 
+[^vom_28_juni_1976_stand_1_januar_2014-3]: GR 1975 323
 
 ## I. Vereidigungen
 
@@ -511,7 +511,9 @@ Offene Wahlen Für offene Wahlen gelten sinngemäss die Vorschriften über das A
 
 <sup>3</sup> Ist die Ausstandspflicht streitig, entscheidet an Ratssitzungen der Kantonsrat und an Kommissionssitzungen die Kommission.
 
-### 5. Protokolle und Ratsberichte
+### 5. Protokolle[^5_protokolle51-1]
+
+[^5_protokolle51-1]: Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 221).
 
 #### § 55 Gliederung des Ratsprotokolls, Sachregister <a id="art-55"></a>
 
@@ -554,11 +556,13 @@ bei geheimen Abstimmungen: die Zahl der ausgeteilten, eingegangenen, leeren, ung
 
 <sup>3</sup> Eine Protokollausfertigung geht an das Staatsarchiv.
 
-#### § 59 Ratsberichte <a id="art-59"></a>
+#### § 59[^art_59-1] Veröffentlichung der Ratsprotokolle <a id="art-59"></a>
 
-<sup>1</sup> Die Staatskanzlei veröffentlicht unter dem Titel «Verhandlungen des Kantonsrates des Kantons Luzern» gedruckte Ratsberichte.
+<sup>1</sup> Die Staatskanzlei veröffentlicht die Ratsprotokolle unter dem Titel «Verhandlungen des Kantonsrates des Kantons Luzern» im Internet.
 
-<sup>2</sup> Die Ratsberichte enthalten den Inhalt des Ratsprotokolls, ausgenommen die Angaben über Absenzen, Entschuldigungen und Begnadigungsgesuche.
+<sup>2</sup> Nicht veröffentlicht werden die Angaben des Ratsprotokolls über Absenzen, Entschuldigungen und Begnadigungsgesuche.
+
+[^art_59-1]: Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 221).
 
 #### § 60 Kommissionsprotokolle <a id="art-60"></a>
 
