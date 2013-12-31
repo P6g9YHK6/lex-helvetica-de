@@ -4,7 +4,7 @@ nr: "25a"
 title: "Verordnung zum Registergesetz"
 short: "Registerverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/25a"
-version_date: "2013-06-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "2010-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 25a Verordnung zum Registergesetz (Registerverordnung) 
 
-## vom 27. November 2009* (Stand 1. Juni 2013)
+## vom 27. November 2009* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes vom 25. Mai 2009[^vom_27_november_2009_stand_1_juni_2013-1], auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes vom 25. Mai 2009[^vom_27_november_2009_stand_1_januar_2014-1], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_27_november_2009_stand_1_juni_2013-1]: SRL Nr. 25
+[^vom_27_november_2009_stand_1_januar_2014-1]: SRL Nr. 25
 
 ### § 1 <a id="art-1"></a>
 
@@ -89,7 +89,7 @@ Die Gemeinden übermitteln der Schweizerischen Post nach den Weisungen der zentr
 
 #### § 8 <a id="art-8"></a>
 
-4 5
+5
 
 Anhang 1<sup>1</sup>
 
@@ -113,27 +113,27 @@ Merkmale (ohne Identifikatoren) <sup>Merkmalsgruppen</sup>
 | Geschlecht | X | X | X | X | X | X | X |
 | Todesdatum | X | X | X | X | X | X | X |
 | Zivilstand | X | X | X | X | X | X | X |
-| Datum Zivilstandsereignis | X | X | – | X | – | – | – |
+| Datum Zivilstandsereignis | X | X |  | X |  |  |  |
 | Haushaltsart (Privathaushalt/Kollektivhaushalt) | X | X | X | X | X | X | X |
 | Staatsangehörigkeit | X | X | X | X | X | X | X |
-| Art des Ausweises bei Ausländern/innen | X | X | X | X | X | – | – |
+| Art des Ausweises bei Ausländern/innen | X | X | X | X | X |  |  |
 | Wohnadresse und Zustelladresse | X | X | X | X | X | X | X |
-| Niederlassungsgemeinde oder Aufenthaltsgemeinde | X | X | – | X | X | – | – |
-| Niederlassung oder Aufenthalt in der Gemeinde | X | X | – | X | X | – | – |
-| Bei Zuzug: Datum und Herkunftsgemeinde/-staat | X | X | X | X | X | X | – |
-| Bei Wegzug: Datum und Zielgemeinde/-staat | X | X | X | X | X | X | – |
-| Name/Vorname der Eltern bei Geburt des Kindes | X | X | X | – | – | – | – |
-| Name/Vorname des Ehegatten oder eingetragenen Partners | X | X | X | – | – | – | – |
-| Geburtsort | X | X | – | – | X | – | – |
-| Heimatort(e) bei Schweizern/innen | X | X | – | – | – | – | – |
-| Sorgerecht und zivilrechtliche Handlungsfähigkeit | X | X | – | X | – | X | – |
-| Zugehörigkeit zu einer anerkannten Religionsgemeinschaft | X | – | – | – | – | – | – |
-| Stimm-/Wahlrecht auf Bundes-, Kantons-, Gemeindeebene | X | – | – | – | – | – | – |
-| Feuerwehrpflicht | X | – | – | – | – | – | – |
+| Niederlassungsgemeinde oder Aufenthaltsgemeinde | X | X |  | X | X |  |  |
+| Niederlassung oder Aufenthalt in der Gemeinde | X | X |  | X | X |  |  |
+| Bei Zuzug: Datum und Herkunftsgemeinde/-staat | X | X | X | X | X | X |  |
+| Bei Wegzug: Datum und Zielgemeinde/-staat | X | X | X | X | X | X |  |
+| Name/Vorname der Eltern bei Geburt des Kindes | X | X | X |  |  |  |  |
+| Name/Vorname des Ehegatten oder eingetragenen Partners | X | X | X |  |  |  |  |
+| Geburtsort | X | X |  |  | X |  |  |
+| Heimatort(e) bei Schweizern/innen | X | X |  |  | X |  |  |
+| Sorgerecht und zivilrechtliche Handlungsfähigkeit | X | X |  | X |  | X |  |
+| Zugehörigkeit zu einer anerkannten Religionsgemeinschaft | X |  |  |  |  |  |  |
+| Stimm-/Wahlrecht auf Bundes-, Kantons-, Gemeindeebene | X |  |  |  |  |  |  |
+| Feuerwehrpflicht | X |  |  |  |  |  |  |
 
-– = keine Berechtigung    X = Berechtigung
+ = keine Berechtigung    X = Berechtigung
 
-<sup>1</sup> <sup>Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).</sup> 6
+<sup>1</sup> <sup>Fassung gemäss Änderung vom 26. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 597).</sup> 6
 
 A1-2 Ereignisgruppen
 
@@ -210,10 +210,10 @@ Wechsel Massnahme Kindes- und Erwachsenenschutz
 
 A1-3 Zugriffsberechtigung Stellen
 
-| Merkmals- | Identifikatoren | Ereignis- | Raum Historie Export | Abo |
-|---|---|---|---|---|
+| Merkmals- Identifikatoren | Ereignis- | Raum Historie Export | Abo |
+|---|---|---|---|
 | gruppe | gruppen |
-| Stellen | AHVN EGID  EWID |
+| Stellen | AHVN EGID EWID |
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) |
 
 Lustat Statistik Luzern
@@ -230,48 +230,55 @@ Gemeinden
 
 Einwohnerkontrolle
 
-| M2 | – | – | – | – | KT | – | X | X |
+| M2 |  | X | X | A bis F | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 Kindes- und Erwachsenenschutzbehörden
+
+|  |  |  | B, E | KT | X |  |  |
+|---|---|---|---|---|---|---|---|
+
+M2 Betreibungsämter
 
 Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 
 Bau-, Umwelt- und Wirtschaftsdepartement
 
-| M4 | – | X | – | B, E | KT | X | X | X |
+| M4 |  | X |  | B, E | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 DS Landwirtschaft und Wald
 
-| DS Raumentwicklung, Wirtschaftsförderung und | M7 | – | X | X | B | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|---|
+DS Raum und Wirtschaft: Bewilligungs- und
 
-Geoinformation: Bewilligungs- und Koordinationszentrale
+| M7 |  | X | X | B | KT | X |  |  |
+|---|---|---|---|---|---|---|---|---|
+
+Koordinationszentrale
 
 Bildungs- und Kulturdepartement
 
-| M2 | X | – | – | – | KT | X | X | X |
+| M2 | X |  |  |  | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 DS Volksschulbildung A, B, D,
 
-| M2 | X | – | – | KT | X | X | X |
+| M2 | X |  |  | KT | X | X | X |
 |---|---|---|---|---|---|---|---|
 | DS Gymnasialbildung | E, F |
 
 A, B, D,
 
-| M2 | X | – | – | KT | X | X | X |
+| M2 | X |  |  | KT | X | X | X |
 |---|---|---|---|---|---|---|---|
 | DS Berufs- und Weiterbildung | E, F |
-| M2 | X | – | – | B bis F | KT | X | X | X |
+| M2 | X |  |  | B bis F | KT | X | X | X |
 
 DS Berufs- und Weiterbildung: Fachstelle Stipendien
 
 Finanzdepartement
 
-| M7 | – | – | – | A, B | KT | – | – | – |
+| M7 |  |  |  | A, B | KT |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 DS Finanzen
@@ -283,52 +290,44 @@ DS Steuern
 
 Gesundheits- und Sozialdepartement
 
-| M5 | X | – | – | B, E | KT | X | X | X |
+| M5 | X |  |  | B, E | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
-DS Gesundheit DS Lebensmittelkontrolle und Veterinärwesen:
+DS Gesundheit
 
-| M7 | X | X | X | A, B, D, E | KT | X | X | – |
+| M7 | X | X | X | A, B, D, E | KT | X | X |  |
 |---|---|---|---|---|---|---|---|---|
 
-Veterinärwesen
+Veterinärdienst
 
-| M6 | – | – | – | B | KT | – | – | – |
-|---|---|---|---|---|---|---|---|---|
-
-DS Soziales und Gesellschaft
-
-| M6 | – | – | – | B, E | KT | – | – | – |
-|---|---|---|---|---|---|---|---|---|
+| DS Soziales und Gesellschaft | M4 |  |  |  | B | KT |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|
+| M6 |  |  |  | B, E | KT |  |  |  |
 
 DS Soziales und Gesellschaft: Opferhilfe
 
-| M4 | X | – | – | B | KT | – | – | – |
+| M4 | X |  |  | B | KT |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 DS Wirtschaft und Arbeit (wira): Arbeitsämter (RAV)
 
-| M4 | X | – | – | B, E | KT | X | – | – |
+| M4 | X |  |  | B, E | KT | X |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 DS wira: Stab Recht
 
-| M3 | X | – | – | B, E | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-DS wira: Arbeitslosenkasse
-
-| M2 | X | – | – | A, B, D, E | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|
+| DS wira: Arbeitslosenkasse | M3 | X |  |  | B, E | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|---|
+| M2 | X |  |  | A, B, D, E | KT | X | X | X |
 
 Luzerner Kantonsspital: Krebsregister
 
-| M5 | X | – | – | A, E | KT | – | X | X |
+| M5 | X |  |  | A, E | KT |  | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 Luzerner Kantonsspital: Patientenanmeldung
 
-| M5 | X | – | – | A, E | KT | – | – | – |
+| M5 | X |  |  | A, E | KT |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 Luzerner Psychiatrie
@@ -338,10 +337,8 @@ Luzerner Psychiatrie
 
 Ausgleichskasse Luzern
 
-| M3 | X | – | – | B, E | KT | X | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-IV-Stelle Luzern
+| IV-Stelle Luzern | M2 | X | X | X | B, E | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|---|
 
 Justiz- und Sicherheitsdepartement
 
@@ -355,74 +352,68 @@ Luzerner Polizei
 
 Luzerner Polizei: Kantonales Passbüro
 
-| M2 | X | X | X | B bis E | KT | X | – | – |
+| M2 | X | X | X | B bis E | KT | X |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 Amt für Migration
 
-| M5 | X | – | – | A, B, E | KT | X | X | X |
+| M5 | X |  |  | A, B, E | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 Strassenverkehrsamt
 
-| M2 | X | – | – | A, B, D, E | KT | – | X | X |
+| M2 | X |  |  | A, B, D, E | KT |  | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 DS Militär, Zivilschutz und Justizvollzug: Militär
 
-| DS Militär, Zivilschutz und Justizvollzug: Zivilschutz | M7 | X | X | X | B, D, E | KT | – | X | X |
-|---|---|---|---|---|---|---|---|---|---|
-
-DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
-
-| M2 | – | – | – | A bis F | KT | X | X | – |
+| M7 | X | X | X | B, D, E | KT |  | X | X |
 |---|---|---|---|---|---|---|---|---|
 
-Bewährungsdienste
+DS Militär, Zivilschutz und Justizvollzug: Zivilschutz DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
 
-| M4 | – | – | – | B | KT | X | – | – |
+| M2 |  |  |  | A bis F | KT | X | X |  |
 |---|---|---|---|---|---|---|---|---|
 
-Handelsregisteramt
+Bewährungsdienste DS Gemeinden, Handelsregister und Staatsarchiv (GHS):
 
-| M2 | X | X | – | A, B, E | KT | X | X | X |
+| M4 |  |  |  | B | KT | X |  |  |
+|---|---|---|---|---|---|---|---|---|
+
+Handelsregister
+
+| M2 | X | X |  | A, B, E | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 Staatsanwaltschaft
 
-| M7 | – | X | X | B, E | KT | – | – | – |
+| M7 |  | X | X | B, E | KT |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 Gebäudeversicherung Luzern
 
 Gerichte
 
-| M2 | X | X | X | B, E | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|
-
-Kantonsgericht
-
-| M2 | X | – | – | B, E | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|
+| Kantonsgericht | M2 | X | X | X | B, E | KT | X |  |  |
+|---|---|---|---|---|---|---|---|---|---|
+| M2 | X |  |  | B, E | KT | X |  |  |
 
 Bezirksgerichte, Arbeitsgericht, Kriminalgericht
 
-| M2 | X | X | X | A, B, E | KT | – | X | X |
+| M2 | X | X | X | A, B, E | KT |  | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 Grundbuchämter, Leitung Gruppe Grundbuch
 
-| M2 | X | – | – | B, E | KT | X | – | – |
+| M2 |  |  |  | B, E | KT | X |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 Konkursämter
 
-| M7 | X | X | X | B | KT | – | – | – |
-|---|---|---|---|---|---|---|---|---|
+| Schlichtungsbehörde für Miete und Pacht | M7 | X | X | X | B | KT |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|
 
-Schlichtungsbehörde für Miete und Pacht
-
-– = keine Berechtigung    X = Berechtigung
+ = keine Berechtigung    X = Berechtigung
 
 (1) Merkmalsgruppe gemäss Anhang A1-1
 
@@ -442,7 +433,7 @@ Schlichtungsbehörde für Miete und Pacht
 
 (9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement 8
 
-Anhang 2<sup>2</sup>
+Anhang 2 <sup>1</sup>
 
 Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)
 
@@ -463,69 +454,69 @@ Gebäude
 | Name des Gebäudes | X | X | X | X | X | X |
 | Angaben zu den Gebäudeeingängen | X | X | X | X | X | X |
 | Grundbuchkreis und Parzellennummer | X | X | X | X | X | X |
-| Statistische Zone, Quartiere (infrakommunale Einheiten) | X | X | – | – | – | – |
+| Statistische Zone, Quartiere (infrakommunale Einheiten) | X | X |  |  |  |  |
 | Gebäudestatus | X | X | X | X | X | X |
 | Gebäudekategorie | X | X | X | X | X | X |
 | Baujahr/Bauperiode | X | X | X | X | X | X |
 | Renovationsjahr/Renovationsperiode | X | X | X | X | X | X |
 | Abbruchjahr | X | X | X | X | X | X |
-| Gebäudefläche | X | X | X | X | X | – |
-| Anzahl Geschosse | X | X | X | X | X | – |
-| Anzahl Wohnungen | X | X | X | X | X | – |
+| Gebäudefläche | X | X | X | X | X |  |
+| Anzahl Geschosse | X | X | X | X | X |  |
+| Anzahl Wohnungen | X | X | X | X | X |  |
 
 X
 
-| Anzahl separate Räume | X | X | – | X | – |
+| Anzahl separate Räume | X | X |  | X |  |
 |---|---|---|---|---|---|
 
 X
 
-| Heizungsart | X | X | – | – | – |
+| Heizungsart | X | X |  |  |  |
 |---|---|---|---|---|---|
 
 X
 
-| Energieträger der Heizung | X | X | – | – | – |
+| Energieträger der Heizung | X | X |  |  |  |
 |---|---|---|---|---|---|
 
 X
 
-| Warmwasserversorgung | X | X | – | – | – |
+| Warmwasserversorgung | X | X |  |  |  |
 |---|---|---|---|---|---|
 
 X
 
-| Energieträger für Warmwasser | X | X | – | – | – |
+| Energieträger für Warmwasser | X | X |  |  |  |
 |---|---|---|---|---|---|
-| Kontaktpersonen mit Adresse | X | X | – | X | – | X |
-| Anzahl Bewohner/innen im Gebäude | X | X | X | X | X | – |
-| Anzahl Beschäftigte im Gebäude (Grössenklasse) | X | X | X | X | X | – |
+| Kontaktpersonen mit Adresse | X | X |  | X |  | X |
+| Anzahl Bewohner/innen im Gebäude | X | X | X | X | X |  |
+| Anzahl Beschäftigte im Gebäude (Grössenklasse) | X | X | X | X | X |  |
 
 Wohnungen
 
-| Kantonale, kommunale Wohnungsnummer | X | X | X | X | – | – |
+| Kantonale, kommunale Wohnungsnummer | X | X | X | X |  |  |
 |---|---|---|---|---|---|---|
-| Verbindung zum Gebäudeeingang | X | X | X | X | – | – |
-| Stockwerk | X | X | X | X | – | – |
-| Lage auf dem Stockwerk | X | X | X | X | – | – |
-| Wohnungsstatus | X | X | X | X | – | – |
-| Baujahr | X | X | X | X | – | – |
-| Abbruchjahr | X | X | X | X | – | – |
-| Nutzungsart der Wohnung (dauernd/zeitweise bewohnt) | X | X | X | X | – | – |
-| Anzahl Zimmer | X | X | X | X | – | – |
-| Fläche | X | X | X | X | – | – |
-| Fixe Kocheinrichtung in der Wohnung | X | X | X | X | – | – |
-| Anzahl Bewohner/innen in der Wohnung | X | X | X | X | – | – |
-
-<sup>2</sup> <sup>Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).</sup> 9
+| Verbindung zum Gebäudeeingang | X | X | X | X |  |  |
+| Stockwerk | X | X | X | X |  |  |
+| Lage auf dem Stockwerk | X | X | X | X |  |  |
+| Wohnungsstatus | X | X | X | X |  |  |
+| Baujahr | X | X | X | X |  |  |
+| Abbruchjahr | X | X | X | X |  |  |
+| Nutzungsart der Wohnung (dauernd/zeitweise bewohnt) | X | X | X | X |  |  |
+| Anzahl Zimmer | X | X | X | X |  |  |
+| Fläche | X | X | X | X |  |  |
+| Fixe Kocheinrichtung in der Wohnung | X | X | X | X |  |  |
+| Anzahl Bewohner/innen in der Wohnung | X | X | X | X |  |  |
 
 Bauprojekte und Baustatistik
 
-| Angaben zu Bauprojekten | X | – | – | – | – | – |
+| Angaben zu Bauprojekten | X |  |  |  |  |  |
 |---|---|---|---|---|---|---|
-| Angaben zur Baustatistik | X | – | – | – | – | – |
+| Angaben zur Baustatistik | X |  |  |  |  |  |
 
-– = keine Berechtigung    X = Berechtigung
+ = keine Berechtigung    X = Berechtigung
+
+<sup>1</sup> <sup>Fassung gemäss Änderung vom 26. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 597).</sup> 9
 
 A2-2 Ereignisgruppen
 
@@ -574,10 +565,11 @@ Nutzungsänderung einer Wohnung
 
 A2-3 Zugriffsberechtigung Stellen
 
-| Merkmals- | Ereignis- | Raum Historie Export | Abo |
+| Merkmals- | IdentifikatorenEreignis- | Raum Historie Export | Abo |
 |---|---|---|---|
+| gruppe | gruppen |
 
-Identifikatoren gruppe <sup>gruppen</sup> EGID   <sup>EWID</sup> Stellen
+EGID   <sup>EWID</sup> Stellen
 
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) |
 |---|---|---|---|---|---|---|---|
@@ -601,42 +593,32 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 
 | DS Landwirtschaft und Wald | M2 | X | X | A, B | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
-
-DS Raumentwicklung, Wirtschaftsförderung und
-
-| M2 | X | X | – | KT | X | X | – |
-|---|---|---|---|---|---|---|---|
-
-Geoinformation (rawi): Raumplanung
-
-| DS rawi: Bewilligungs- und Koordinationszentrale | M1 | X | X | A, B, C | KT | X | X | – |
-|---|---|---|---|---|---|---|---|---|
-| DS rawi: Geoinformation und Vermessung | M3 | X | X | A, B | KT | – | X | X |
-| DS Umwelt und Energie | M2 | X | X | – | KT | X | X | – |
+| DS Raum und Wirtschaft (rawi): Raumplanung | M2 | X | X |  | KT | X | X |  |
+| DS rawi: Bewilligungs- und Koordinationszentrale | M1 | X | X | A, B, C | KT | X | X |  |
+| DS rawi: Geoinformation und Vermessung | M3 | X | X | A, B | KT |  | X | X |
+| DS Umwelt und Energie | M2 | X | X |  | KT | X | X |  |
 
 DS Verkehr und Infrastruktur (vif): Planung Strassen,
 
-| M5 | X | – | – | KT | – | X | – |
+| M5 | X |  |  | KT |  | X |  |
 |---|---|---|---|---|---|---|---|
 
 Lärmschutz
 
-| DS vif: Naturgefahren | M5 | X | – | – | KT | – | X | – |
+| DS vif: Naturgefahren | M3 | X | X |  | KT |  | X |  |
 |---|---|---|---|---|---|---|---|---|
 
 Bildungs- und Kulturdepartement
 
-| M6 | X | – | A | KT | X | X | X |
+| M6 | X |  | A | KT | X | X | X |
 |---|---|---|---|---|---|---|---|
 
 DS Hochschulbildung und Kultur: Denkmalpflege
 
 Finanzdepartement
 
-| M2 | X | X | A, B | KT | X | X | X |
-|---|---|---|---|---|---|---|---|
-
-DS Steuern
+| DS Steuern | M2 | X | X | A, B | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|
 
 Gesundheits- und Sozialdepartement
 
@@ -645,61 +627,51 @@ Gesundheits- und Sozialdepartement
 
 Ausgleichskasse Luzern
 
-| M4 | X | X | – | KT | – | – | – |
+| M4 | X | X |  | KT |  |  |  |
 |---|---|---|---|---|---|---|---|
 
-IV-Stelle Luzern DS Lebensmittelkontrolle und Veterinärwesen:
+IV-Stelle Luzern
 
-| M6 | X | X | A | KT | X | X | – |
-|---|---|---|---|---|---|---|---|
-
-Veterinärwesen
+| Veterinärdienst | M6 | X | X | A | KT | X | X |  |
+|---|---|---|---|---|---|---|---|---|
 
 Justiz- und Sicherheitsdepartement
 
-| M4 | X | X | – | KT | – | – | – |
+| M4 | X | X |  | KT |  |  |  |
 |---|---|---|---|---|---|---|---|
 
 Luzerner Polizei
 
-| M4 | X | X | – | KT | – | – | – |
+| M4 | X | X |  | KT |  |  |  |
 |---|---|---|---|---|---|---|---|
 
 Amt für Migration
 
-| M4 | X | – | A | KT | – | X | X |
-|---|---|---|---|---|---|---|---|
-
-DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
-
+| DS Militär, Zivilschutz und Justizvollzug: Zivilschutz | M4 | X |  | A | KT |  | X | X |
+|---|---|---|---|---|---|---|---|---|
 | M2 | X | X | A, B | KT | X | X | X |
-|---|---|---|---|---|---|---|---|
 
 Gebäudeversicherung Luzern
 
 Gerichte
 
-| M4 | X | X | – | KT | X | – | – |
+| M4 | X | X |  | KT | X |  |  |
 |---|---|---|---|---|---|---|---|
 
 Kantonsgericht
 
-| M4 | X | X | A, B | KT | – | X | X |
+| M4 | X | X | A, B | KT |  | X | X |
 |---|---|---|---|---|---|---|---|
 
 Grundbuchämter, Leitung Gruppe Grundbuch
 
-| M4 | X | X | A, B | KT | X | – | – |
-|---|---|---|---|---|---|---|---|
-
-Konkursämter
-
-| M4 | X | X | A, B | KT | – | – | – |
-|---|---|---|---|---|---|---|---|
+| Konkursämter | M4 | X | X | A, B | KT | X |  |  |
+|---|---|---|---|---|---|---|---|---|
+| M4 | X | X | A, B | KT |  |  |  |
 
 Schlichtungsbehörde für Miete und Pacht
 
-– = keine Berechtigung    X = Berechtigung
+ = keine Berechtigung    X = Berechtigung
 
 (1) Merkmalsgruppe gemäss Anhang A2-1
 
@@ -717,9 +689,9 @@ Schlichtungsbehörde für Miete und Pacht
 
 (8) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement 11
 
-Anhang 3<sup>3</sup>
+Anhang 3 <sup>1</sup>
 
-Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz; § 4 Registerverordnung)
+Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung)
 
 A3-1   Merkmalsgruppen
 
@@ -731,61 +703,61 @@ Merkmale (ohne Identifikatoren) <sup>Merkmalsgruppen</sup>
 
 Unternehmen
 
-| Name des Unternehmens | X | X | X | X | – |
+| Name des Unternehmens | X | X | X | X |  |
 |---|---|---|---|---|---|
-| Name der rechtlichen Einheit | X | X | X | X | – |
+| Name der rechtlichen Einheit | X | X | X | X |  |
 | Standort- und Zustelladresse | X | X | X | X | X |
-| Kontaktadresse, Internetadresse | X | X | X | – | – |
-| Rechtsform | X | X | X | X | – |
+| Kontaktadresse, Internetadresse | X | X | X |  |  |
+| Rechtsform | X | X | X | X |  |
 | Art der wirtschaftlichen Tätigkeit (Branche) | X | X | X | X | X |
 | Betriebsart | X | X | X | X | X |
-| Betriebstyp | X | X | – | – | – |
+| Betriebstyp | X | X |  |  |  |
 | Wirtschaftlicher Status | X | X | X | X | X |
-| Anzahl aktive örtliche Einheiten (Arbeitsstätten) | X | X | X | – | – |
-| Anzahl örtliche Einheiten (Arbeitsstätten) im Kanton Luzern | X | X | X | – | – |
-| Institutioneller Sektor | X | – | – | – | – |
-| Datum der Aufnahme in das Betriebs- und Unternehmensregisters | X | X | X | – | – |
-| Datum des Eintrags / der Löschung im Handelsregister | X | X | X | X | – |
-| Datum des Bekanntwerdens der Schliessung | X | X | X | X | – |
-| Beschäftigtengrössenklasse | X | X | X | – | X |
-| Grundkapital bei Aktiengesellschaften | X | X | X | – | – |
+| Anzahl aktive örtliche Einheiten (Arbeitsstätten) | X | X | X |  |  |
+| Anzahl örtliche Einheiten (Arbeitsstätten) im Kanton Luzern | X | X | X |  |  |
+| Institutioneller Sektor | X |  |  |  |  |
+| Datum der Aufnahme in das Betriebs- und Unternehmensregisters | X | X | X |  |  |
+| Datum des Eintrags / der Löschung im Handelsregister | X | X | X | X |  |
+| Datum des Bekanntwerdens der Schliessung | X | X | X | X |  |
+| Beschäftigtengrössenklasse | X | X | X |  | X |
+| Grundkapital bei Aktiengesellschaften | X | X | X |  |  |
 
 Örtliche Einheiten (Arbeitsstätten)
 
-| Name des Betriebs | X | X | X | X | – |
+| Name des Betriebs | X | X | X | X |  |
 |---|---|---|---|---|---|
-| Name der rechtlichen Einheit | X | X | X | X | – |
+| Name der rechtlichen Einheit | X | X | X | X |  |
 | Standort- und Zustelladresse | X | X | X | X | X |
-| Kontaktadresse, Telefonnummer | X | X | X | X | – |
-| Rechtsform | X | X | X | X | – |
-| Administrativer Hauptsitz | X | X | X | – | – |
+| Kontaktadresse, Telefonnummer | X | X | X | X |  |
+| Rechtsform | X | X | X | X |  |
+| Administrativer Hauptsitz | X | X | X |  |  |
 | Betriebsart | X | X | X | X | X |
-| – | – |
-| Betriebstyp | X | X | – |
+|  |  |
+| Betriebstyp | X | X |  |
 | Wirtschaftlicher Status | X | X | X | X | X |
 | Art der wirtschaftlichen Tätigkeit (Branche) | X | X | X | X | X |
 
-–
+
 
-| Saisonale Tätigkeit | X | X | X | – |
+| Saisonale Tätigkeit | X | X | X |  |
 |---|---|---|---|---|
 | Beschäftigtengrössenklasse | X | X | X | X | X |
 
-<sup>3</sup> <sup>Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).</sup> 12
-
 Statistische Informationen
 
-| – | – | – | – |
+|  |  |  |  |
 |---|---|---|---|
 | Anzahl Beschäftigte | X |
-| – | – | – | – |
+|  |  |  |  |
 | Anzahl Lehrlinge | X |
-| – | – | – |
+|  |  |  |
 | Angaben zu den Landwirtschafts- und Forstbetrieben | X | X |
-| – | – | – | – |
+|  |  |  |  |
 | Andere | X |
 
-– = keine Berechtigung    X = Berechtigung
+ = keine Berechtigung    X = Berechtigung
+
+<sup>1</sup> <sup>Fassung gemäss Änderung vom 26. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 597).</sup> 12
 
 A3-2     Ereignisgruppen
 
@@ -824,7 +796,7 @@ Namensänderung
 
 A3-3    Zugriffsberechtigung Stellen
 
-Identifikatoren Merkmals- <sup>Ereignis-</sup> Raum Historie Export  <sup>Abo</sup> gruppe <sup>gruppen</sup> Stellen <sup>ENTID BURID EGID</sup>
+Identifikatoren Merkmals- <sup>Ereignis-</sup> Raum Historie <sup>Export</sup> <sup>Abo</sup> gruppe <sup>gruppen</sup> Stellen <sup>ENTID</sup> <sup>BURID</sup> <sup>EGID</sup>
 
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) |
 |---|---|---|---|---|---|---|---|---|
@@ -838,10 +810,8 @@ Zentrale Statistikstelle und registerführende Stelle
 
 Gemeinden
 
-| M3 | X | X | X | A, B | GD | X | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-Einwohnerkontrolle, Steueramt
+| Einwohnerkontrolle, Steueramt | M3 | X | X | X | A, B | GD | X | X | X |
+|---|---|---|---|---|---|---|---|---|---|
 
 Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 
@@ -850,139 +820,121 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 | M2 | X | X | X | A, B, C | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
-DS Landwirtschaft und Wald A, B
+DS Landwirtschaft und Wald
 
-| DS Raumentwicklung, Wirtschaftsförderung | M5 | X | X | X | KT | X | X | X |
+| DS Raum und Wirtschaft (rawi): Raumplanung | M5 | X | X | X | A, B | KT | X | X | X |
+|---|---|---|---|---|---|---|---|---|---|
+| DS rawi: Bewilligungs- und Koordinationszentrale | M3 | X | X | X |  | KT |  |  |  |
+| M3 | X | X | X | A, B | KT | X | X |  |
+
+DS rawi: Volkswirtschaft und Regionalentwicklung
+
+| M5 | X | X | X | A, B | KT |  | X | X |
 |---|---|---|---|---|---|---|---|---|
-
-und Geoinformation (rawi): Raumplanung –
-
-| M3 | X | X | X | KT | – | – | – |
-|---|---|---|---|---|---|---|---|
-
-DS rawi: Bewilligungs- und Koordinationszentrale A, B
-
-| M3 | X | X | X | KT | X | X | – |
-|---|---|---|---|---|---|---|---|
-
-DS rawi: Volkswirtschaft und Regionalentwicklung A, B
-
-| M5 | X | X | X | KT | – | X | X |
-|---|---|---|---|---|---|---|---|
 
 DS rawi: Geoinformation und Vermessung
 
-| X | X | X | A, B | KT | X | X | – |
-|---|---|---|---|---|---|---|---|
+| M3 | X | X | X | A, B | KT | X | X |  |
+|---|---|---|---|---|---|---|---|---|
 
-M3 DS Umwelt und Energie
+DS Umwelt und Energie
 
-| X | X | X | – | KT | – | X | – |
+| X | X | X |  | KT |  | X |  |
 |---|---|---|---|---|---|---|---|
 
 M4 DS Verkehr und Infrastruktur (vif): Naturgefahren
 
 Bildungs- und Kulturdepartement
 
-| M4 | X | X | – | A, B | KT | – | X | X |
+| M4 | X | X |  | A, B | KT |  | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 DS Berufs- und Weiterbildung
 
 Finanzdepartement
 
-| M3 | X | X | – | A, B | KT | – | X | X |
+| M3 | X | X |  | A, B | KT |  | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 DS Steuern
 
 Gesundheits- und Sozialdepartement
 
-| M4 | X | X | – | A, B | KT | – | X | X |
+| M4 | X | X |  | A, B | KT |  | X | X |
 |---|---|---|---|---|---|---|---|---|
 
-DS Gesundheit DS Lebensmittelkontrolle und Veterinärwesen:
+DS Gesundheit
 
-| M4 | X | X | – | A, B | KT | – | X | X |
-|---|---|---|---|---|---|---|---|---|
+| DS Lebensmittelkontrolle und Verbraucherschutz | M4 | X | X |  | A, B | KT |  | X | X |
+|---|---|---|---|---|---|---|---|---|---|
+| M3 | X | X | X | A, B | KT |  | X | X |
 
-Lebensmittelkontrolle DS Lebensmittelkontrolle und Veterinärwesen:
+Veterinärdienst
 
-| M3 | X | X | X | A, B | KT | – | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-Veterinärwesen
-
-| M3 | X | X | – | A, B | KT | – | X | – |
+| M3 | X | X |  | A, B | KT |  | X |  |
 |---|---|---|---|---|---|---|---|---|
 
 DS Wirtschaft und Arbeit (wira): Arbeitsämter, RAV
 
-| M3 | X | X | – | A, B | KT | X | – | – |
-|---|---|---|---|---|---|---|---|---|
+| DS wira: Stab Recht | M3 | X | X |  | A, B | KT | X |  |  |
+|---|---|---|---|---|---|---|---|---|---|
+| M3 | X | X |  | A, B | KT |  | X | X |
 
-DS wira: Stab Recht
+DS wira: Stab Support 
 
-| M3 | X | X | – | A, B | KT | – | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-DS wira: Stab Support –
-
-| M3 | X | X | A, B | KT | – | – | – |
+| M3 | X | X | A, B | KT |  |  |  |
 |---|---|---|---|---|---|---|---|
 
-DS wira: Arbeitslosenkasse –
+DS wira: Arbeitslosenkasse 
 
-| M3 | X | X | – | KT | X | – | – |
-|---|---|---|---|---|---|---|---|
+| DS wira: Industrie- und Gewerbeaufsicht | M3 | X | X |  | KT | X | X |  |
+|---|---|---|---|---|---|---|---|---|
 
-DS wira: Industrie- und Gewerbeaufsicht –
+
 
-| M3 | X | X | A, B | KT | – | X | X |
+| M3 | X | X | A, B | KT |  | X | X |
 |---|---|---|---|---|---|---|---|
 
 Ausgleichskasse Luzern
 
-| M3 | X | X | – | – | KT | – | X | – |
+| M3 | X | X |  |  | KT |  | X |  |
 |---|---|---|---|---|---|---|---|---|
 
 IV-Stelle Luzern
 
 Justiz- und Sicherheitsdepartement
 
-| M3 | X | X | X | A, B | KT | – | – | – |
+| M3 | X | X | X | A, B | KT |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 Luzerner Polizei
 
-| M4 | X | X | – | A, B | KT | – | – | – |
+| M4 | X | X |  | A, B | KT |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 Amt für Migration
 
-| M3 | X | X | X | A, B | KT | – | X | X |
-|---|---|---|---|---|---|---|---|---|
-
-Strassenverkehrsamt
+| Strassenverkehrsamt | M3 | X | X | X | A, B | KT |  | X | X |
+|---|---|---|---|---|---|---|---|---|---|
 
 Gerichte
 
-| M4 | X | X | – | – | KT | X | – | – |
+| M4 | X | X |  |  | KT | X |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 Kantonsgericht
 
-| M4 | X | X | – | A, B | KT | X | X | X |
+| M4 | X | X |  | A, B | KT | X | X | X |
 |---|---|---|---|---|---|---|---|---|
 
 Grundbuchämter, Leitung Gruppe Grundbuch
 
-| M4 | X | X | – | A, B | KT | X | – | – |
+| M4 | X | X |  | A, B | KT | X |  |  |
 |---|---|---|---|---|---|---|---|---|
 
 Konkursämter
 
-– = keine Berechtigung    X = Berechtigung
+ = keine Berechtigung    X = Berechtigung
 
 (1) Merkmalsgruppe gemäss Anhang A3-1
 
