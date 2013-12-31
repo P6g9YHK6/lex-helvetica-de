@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [643.1](643.1%20Veterin%C3%A4rgesetz%20%28VetG%29.md) | Veterinärgesetz | VetG | 2001-01-01 | 2009-07-28 |
-| [643.101](643.101%20Regierungsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20j%C3%A4hrlichen%20Beitr%C3%A4ge%20der%20Nutztierhalter%E2%80%A6%20%28RRB-TSK%29.md) | Regierungsbeschluss über die Festlegung der jährlichen Beiträge der Nutztierhalter in die Tierseuchen- und Fleischhygienekasse | RRB-TSK | 2003-01-01 | 2009-01-01 |
+| [643.101](643.101%20Regierungsbeschluss%20%C3%BCber%20die%20j%C3%A4hrlichen%20Beitr%C3%A4ge%20der%20Nutztierhalter%20in%20die%20Tierseuchenkasse%20%28RRB-TSK%29.md) | Regierungsbeschluss über die jährlichen Beiträge der Nutztierhalter in die Tierseuchenkasse | RRB-TSK | 2003-01-01 | 2014-01-01 ([SG 2014-034](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1453/pdf_file)) |
 | [643.11](643.11%20Fleischhygieneverordnung.md) | Fleischhygieneverordnung |  | 1996-07-01 | 1996-07-01 |
 | [643.12](643.12%20Verordnung%20%C3%BCber%20die%20Tiergesundheit%20%28VTG%29.md) | Verordnung über die Tiergesundheit | VTG | 2001-05-01 | 2011-06-21 |
 | [643.71](643.71%20Verordnung%20%C3%BCber%20den%20Tarif%20des%20Instituts%20f%C3%BCr%20klinische%20Mikrobiologie%20und%20Immunologie%E2%80%A6.md) | Verordnung über den Tarif des Instituts für klinische Mikrobiologie und Immunologie für veterinär-medizinische Untersuchungen |  | 1993-03-01 | 1993-03-01 |
