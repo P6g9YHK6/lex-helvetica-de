@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [215.341.1](215.341.1%20Kantonale%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28KVAV%29.md) | Kantonale Verordnung über die amtliche Vermessung | KVAV | 2005-04-01 | 2013-01-01 |
 | [215.341.2](215.341.2%20Geodatenverordnung%20%28GeoV%29.md) | Geodatenverordnung | GeoV | 2005-07-01 | 2011-01-01 |
 | [215.341.3](215.341.3%20Verordnung%20%C3%BCber%20die%20Nomenklaturkommission%20%28NKV%29.md) | Verordnung über die Nomenklaturkommission | NKV | 2011-01-01 | 2011-01-01 |
+| [215.341.4](215.341.4%20Einf%C3%BChrungsverordnung%20zur%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20den%20Kataster%E2%80%A6%20%28EV%20%C3%96REBKV%29.md) | Einführungsverordnung zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen | EV ÖREBKV | 2014-01-01 | 2014-01-01 |
