@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.1](721.1%20Gesetz%20%C3%BCber%20die%20Naturgefahren%20und%20den%20Wasserbau%20%28GNGWB%29.md) | Gesetz über die Naturgefahren und den Wasserbau | GNGWB | 1996-05-01 | 2012-01-01 |
+| [721.1](721.1%20Gesetz%20%C3%BCber%20die%20Naturgefahren%20und%20den%20Wasserbau%20%28GNGWB%29.md) | Gesetz über die Naturgefahren und den Wasserbau | GNGWB | 1996-05-01 | 2014-01-01 |
 | [721.100](721.100%20Verordnung%20%C3%BCber%20den%20Wasserbau%20%28VNGWB%29.md) | Verordnung über den Wasserbau | VNGWB | 2008-01-01 | 2011-07-01 |
 | [721.8](721.8%20Gesetz%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte%20%28kWRG%29.md) | Gesetz über die Nutzbarmachung der Wasserkräfte | kWRG | 2005-06-01 | 2012-01-01 |
 | [721.80](721.80%20Dekret%20betreffend%20die%20Genehmigung%20bestimmter%20kommunaler%20Verf%C3%BCgungen%20und%20Vereinbarungen%E2%80%A6.md) | Dekret betreffend die Genehmigung bestimmter kommunaler Verfügungen und Vereinbarungen über die Nutzbarmachung der Wasserkräfte öffentlicher Gewässer |  | 2012-09-28 | 2012-09-28 |
