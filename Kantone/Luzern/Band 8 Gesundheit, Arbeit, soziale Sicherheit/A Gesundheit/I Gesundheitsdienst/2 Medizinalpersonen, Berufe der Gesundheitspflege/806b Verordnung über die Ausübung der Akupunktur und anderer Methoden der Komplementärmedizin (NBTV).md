@@ -4,7 +4,7 @@ nr: "806b"
 title: "Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin"
 short: "NBTV"
 link: "https://srl.lu.ch/app/de/texts_of_law/806b"
-version_date: "2013-12-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2009-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 806b Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin 
 
-## vom 16. Dezember 2008* (Stand 1. Dezember 2013)
+## vom 16. Dezember 2008* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 16 Absätze 1c und 3 sowie 36 des Gesundheitsgesetzes vom 13. September 2005[^vom_16_dezember_2008_stand_1_dezember_20-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 16 Absätze 1c und 3 sowie 36 des Gesundheitsgesetzes vom 13. September 2005[^vom_16_dezember_2008_stand_1_januar_2014-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_16_dezember_2008_stand_1_dezember_20-1]: SRL Nr. 800
+[^vom_16_dezember_2008_stand_1_januar_2014-1]: SRL Nr. 800
 
 ## I. Allgemeines
 
@@ -35,18 +35,18 @@ Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung d
 
 <sup>1</sup> Einer Berufsausübungsbewilligung (Bewilligung) der Dienststelle Gesundheit[^art_2-1] bedarf, wer an Menschen den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will. 2
 
-<sup>2</sup> Einer Bewilligung der Dienststelle Lebensmittelkontrolle und Veterinärwesen[^art_2-2] bedarf, wer an Tieren den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will.
+<sup>2</sup> Einer Bewilligung des Veterinärdienstes[^art_2-2] bedarf, wer an Tieren den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will.
 
 [^art_2-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurden in den §§ 2, 4, 11 und 13 die Bezeichnungen «Kantonsarzt oder Kantonsärztin» und «Kantonsapotheker oder Kantonsapothekerin» durch «Dienststelle Gesundheit» ersetzt. 
-[^art_2-2]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 2, 4, 11 und 13 die Bezeichnung «Kantonstierarzt oder Kantonstierärztin» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt. 
+[^art_2-2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 2–4, 11 und 13 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt. 
 
 ### § 3 Bewilligungsgesuch <a id="art-3"></a>
 
-<sup>1</sup> Das Bewilligungsgesuch ist bei der Dienststelle Gesundheit beziehungsweise bei der Dienststelle Lebensmittelkontrolle und Veterinärwesen einzureichen.[^art_3-1]
+<sup>1</sup> Das Bewilligungsgesuch ist bei der Dienststelle Gesundheit beziehungsweise beim Veterinärdienst einzureichen.[^art_3-1]
 
 <sup>2</sup> Dem Gesuch sind beizufügen: a. die erforderlichen Fähigkeitszeugnisse und gegebenenfalls die Bescheinigung der zuständigen Stelle über die Anerkennung eines ausländischen Fähigkeitsausweises, b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates, c. die Unterlagen über eine genügende Berufshaftpflichtversicherung. Ausserdem ist die Praxisadresse anzugeben.
 
-<sup>3</sup> Die Dienststelle Gesundheit beziehungsweise die Dienststelle Lebensmittelkontrolle und Veterinärwesen können weitere Unterlagen verlangen.[^art_3-2]
+<sup>3</sup> Die Dienststelle Gesundheit beziehungsweise der Veterinärdienst können weitere Unterlagen verlangen.[^art_3-2]
 
 [^art_3-1]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 [^art_3-2]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
@@ -59,7 +59,7 @@ Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung d
 
 <sup>3</sup> Die Ausbildung muss mindestens 1500 Stunden direkten Unterricht in Theorie und Praxis umfassen. Davon müssen für die Fächer Anatomie, Physiologie, Krankheitslehre und Hygiene mindestens 560 Stunden eingesetzt worden sein. Der Anteil der Akupunktur-Ausbildung muss mindestens 500 Stunden betragen. Die Mindestausbildung darf gesamthaft an höchstens drei Schulen erworben worden sein.
 
-<sup>4</sup> Liegt ein Abschluss in Pharmazie oder in einem andern Beruf im Gesundheitswesen vor, kann die Dienststelle Gesundheit beziehungsweise die Dienststelle Lebensmittelkontrolle und Veterinärwesen ihn ganz oder teilweise an die Ausbildung anrechnen. 3
+<sup>4</sup> Liegt ein Abschluss in Pharmazie oder in einem andern Beruf im Gesundheitswesen vor, kann die Dienststelle Gesundheit beziehungsweise der Veterinärdienst ihn ganz oder teilweise an die Ausbildung anrechnen. 3
 
 ### § 4a[^art_4a-1] Dienstleistungserbringerinnen und -erbringer <a id="art-4a"></a>
 
@@ -120,7 +120,7 @@ Verbotene Tätigkeiten Therapeutinnen und Therapeuten der Komplementärmedizin d
 
 ### § 11 Abgabe von Arzneimitteln <a id="art-11"></a>
 
-<sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin dürfen nicht verschreibungspflichtige komplementärmedizinische Arzneimittel nur mit einer Bewilligung zur Führung einer Privatapotheke der Dienststelle Gesundheit beziehungsweise der Dienststelle Lebensmittelkontrolle und Veterinärwesen abgeben. Nicht unter die Bewilligungspflicht fällt die Abgabe in Notfällen, die nicht einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, und bei Hausbesuchen.
+<sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin dürfen nicht verschreibungspflichtige komplementärmedizinische Arzneimittel nur mit einer Bewilligung zur Führung einer Privatapotheke der Dienststelle Gesundheit beziehungsweise des Veterinärdienstes abgeben. Nicht unter die Bewilligungspflicht fällt die Abgabe in Notfällen, die nicht einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, und bei Hausbesuchen.
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn a. der Gesuchsteller oder die Gesuchstellerin das Diplom einer eidgenössisch anerkannten Ausbildung in Komplementärmedizin oder eine Registrierung im Erfahrungsmedizinischen Register (EMR) in einer Methode besitzt, welche die Abgabe komplementärmedizinischer Arzneimittel beinhaltet, und b. die fachgerechte Lagerung, Überwachung und Abgabe der komplementärmedizinischen Arzneimittel gewährleistet ist.
 
@@ -136,7 +136,7 @@ Werbung Therapeutinnen und Therapeuten der Komplementärmedizin dürfen keine We
 
 ### § 13 <a id="art-13"></a>
 
-Berufsverbot Die Dienststelle Gesundheit beziehungsweise die Dienststelle Lebensmittelkontrolle und Veterinärwesen verbietet die Ausübung von nicht bewilligungspflichtigen Tätigkeiten, wenn diese Leib und Leben von Mensch oder Tier gefährden.
+Berufsverbot Die Dienststelle Gesundheit beziehungsweise der Veterinärdienst verbietet die Ausübung von nicht bewilligungspflichtigen Tätigkeiten, wenn diese Leib und Leben von Mensch oder Tier gefährden.
 
 ## IV. Schlussbestimmungen
 
