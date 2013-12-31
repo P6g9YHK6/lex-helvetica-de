@@ -4,7 +4,7 @@ nr: "VI C/1/1"
 title: "Steuergesetz"
 short: "StG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.1"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2005-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Steuergesetz
 
-Vom 07.05.2000 (Stand 01.01.2013)
+Vom 07.05.2000 (Stand 01.01.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -466,7 +466,7 @@ Vom 07.05.2000 (Stand 01.01.2013)
 
 <sup>2</sup> Für in ungetrennter Ehe lebende Steuerpflichtige sowie für getrennt lebende, geschiedene, verwitwete und ledige Steuerpflichtige, die mit Kindern im Sinne von Artikel 33 dieses Gesetzes zusammenleben, ist für die Ermittlung des satzbestimmenden Einkommens das steuerbare Gesamteinkommen durch den Divisor 1,6 zu teilen.
 
-<sup>3</sup> Bei Dividenden, Gewinnanteilen, Liquidationsüberschüssen und geldwerten Vorteilen aus Beteiligungen aller Art wird die Steuer mit 20 Prozent des Satzes des steuerbaren Gesamteinkommens berechnet, wenn diese Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft ausmachen.
+<sup>3</sup> Bei Dividenden, Gewinnanteilen, Liquidationsüberschüssen und geldwerten Vorteilen aus Beteiligungen aller Art wird die Steuer mit 35 Prozent des Satzes des steuerbaren Gesamteinkommens berechnet, wenn diese Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft ausmachen.
 
 ###### Art. 35 Kapitalabfindungen für wiederkehrende Leistungen <a id="art-35"></a>
 
@@ -827,7 +827,7 @@ Vom 07.05.2000 (Stand 01.01.2013)
 
 ###### Art. 70 Kapitalgesellschaften und Genossenschaften <a id="art-70"></a>
 
-<sup>1</sup> Die einfache Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 9,0 Prozent des steuerbaren Gewinnes.
+<sup>1</sup> Die einfache Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 8 Prozent des steuerbaren Gewinnes.
 
 ###### Art. 71 Gemischte Beteiligungsgesellschaften; Grundsatz <a id="art-71"></a>
 
@@ -919,9 +919,7 @@ Vom 07.05.2000 (Stand 01.01.2013)
 
 <sup>2</sup> Eigenkapital der Vereine, Stiftungen und übrigen juristischen Personen, einschliesslich der Anlagefonds, unter 50 000 Franken wird nicht besteuert.
 
-##### Art. 81a <a id="art-81a"></a>
-
-<sup>1</sup> Die Gewinnsteuer wird an die Kapitalsteuer (Art. 81 Abs. 1) angerechnet.
+##### Art. 81a … <a id="art-81a"></a>
 
 #### 1.3.4. Zeitliche Bemessung
 
@@ -2625,12 +2623,15 @@ SBE VII/6 197
 | 05.05.2013 | 01.01.2013 | Art. 17c | eingefügt | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 17d | eingefügt | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 24 Abs. 1, 9a. | eingefügt | SBE 2013 17 |
+| 05.05.2013 | 01.01.2014 | Art. 34 Abs. 3 | geändert | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 38a | eingefügt | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 60 Abs. 1, 9. | geändert | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 60 Abs. 1, 10. | eingefügt | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 60 Abs. 2 | aufgehoben | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 61 Abs. 1 | geändert | SBE 2013 17 |
+| 05.05.2013 | 01.01.2014 | Art. 70 Abs. 1 | geändert | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 81a | Sachüberschrift geänd. | SBE 2013 17 |
+| 05.05.2013 | 01.01.2014 | Art. 81a | aufgehoben | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 87 Abs. 2 | geändert | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 91 Abs. 1, 3. | geändert | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 91 Abs. 1, 4. | eingefügt | SBE 2013 17 |
