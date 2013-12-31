@@ -4,7 +4,7 @@ nr: "VIII B/1/4"
 title: "Verordnung zum kantonalen Umweltschutzgesetz"
 short: "Umweltschutzverordnung, USV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.4"
-version_date: "2011-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "1991-06-26"
 in_force_since: "1999-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung zum kantonalen Umweltschutzgesetz
 
-Vom 26.06.1991 (Stand 01.01.2011)
+Vom 26.06.1991 (Stand 01.01.2014)
 
 Der Landrat,
 
@@ -70,7 +70,7 @@ verordnet:
 - f. die Anordnung der notwendigen Massnahmen bei Sanierungen im Zuständigkeitsbereich des Kantons;
 - g. der Entscheid über die Gewährung von Erleichterungen bei Sanierungen.
 
-<sup>2</sup> Die kantonale Fachstelle für Brandschutz und Feuerwehr kontrolliert im Rahmen der brandschutztechnischen Beurteilung von Feuerungsanlagen, dass nur typengeprüfte bzw. zugelassene Brenner und Kessel eingebaut werden.
+<sup>2</sup> Die Glarnersach kontrolliert im Rahmen der brandschutztechnischen Beurteilung von Feuerungsanlagen, dass nur typengeprüfte bzw. zugelassene Brenner und Kessel eingebaut werden.
 
 ## 3. Schutz vor Lärm
 
@@ -229,3 +229,4 @@ SBE V/1 34
 | 15.02.2006 | 07.05.2006 | Art. 18 Abs. 2 | geändert | SBE IX/6 311 |
 | 24.11.2010 | 01.01.2011 | Art. 13 | totalrevidiert | SBE XI/7 491 |
 | 24.11.2010 | 01.01.2011 | Art. 17 | totalrevidiert | SBE XI/7 491 |
+| 05.11.2013 | 01.01.2014 | Art. 6 Abs. 2 | geändert | SBE 2013 42 |
