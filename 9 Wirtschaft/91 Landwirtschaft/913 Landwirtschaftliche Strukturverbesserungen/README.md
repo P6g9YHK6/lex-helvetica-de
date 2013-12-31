@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [913.1](913.1%20Verordnung%20%C3%BCber%20die%20Strukturverbesserungen%20in%20der%20Landwirtschaft%20%28Strukturverbesserungsverordnung%2C%20SVV%29.md) | Verordnung vom 7. Dezember 1998 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV) | SVV | 1999-01-01 | 2011-07-01 ([AS 2011 2385](https://fedlex.data.admin.ch/eli/oc/2011/342)) |
+| [913.1](913.1%20Verordnung%20%C3%BCber%20die%20Strukturverbesserungen%20in%20der%20Landwirtschaft%20%28Strukturverbesserungsverordnung%2C%20SVV%29.md) | Verordnung vom 7. Dezember 1998 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV) | SVV | 1999-01-01 | 2014-01-01 ([AS 2013 3909](https://fedlex.data.admin.ch/eli/oc/2013/716)) |
 | [913.211](913.211%20Verordnung%20des%20BLW%20%C3%BCber%20Investitionshilfen%20und%20soziale%20Begleitmassnahmen%20in%20der%20Landwirtschaft%20%28IBLV%29.md) | Verordnung des BLW vom 26. November 2003 über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV) | IBLV | 2004-01-01 | 2014-01-01 ([AS 2013 3919](https://fedlex.data.admin.ch/eli/oc/2013/717)) |
