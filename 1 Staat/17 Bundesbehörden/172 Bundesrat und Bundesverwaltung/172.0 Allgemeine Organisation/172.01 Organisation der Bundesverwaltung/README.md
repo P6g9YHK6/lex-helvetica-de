@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [172.010.441](172.010.441%20Verordnung%20%C3%BCber%20die%20elektronische%20Gesch%C3%A4ftsverwaltung%20in%20der%20Bundesverwaltung%20%28GEVER-Verordnung%29.md) | Verordnung vom 30. November 2012 über die elektronische Geschäftsverwaltung in der Bundesverwaltung (GEVER-Verordnung) |  | 2013-01-01 | 2013-01-01 ([AS 2012 6669](https://fedlex.data.admin.ch/eli/oc/2012/808)) |
 | [172.010.442](172.010.442%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%2C%20die%20bei%20der%20Nutzung%20der%20elektronischen%E2%80%A6.md) | Verordnung über die Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes anfallen |  | 2012-04-01 | 2012-04-01 ([AS 2012 947](https://fedlex.data.admin.ch/eli/oc/2012/160)) |
 | [172.010.58](172.010.58%20Verordnung%20%C3%BCber%20die%20Informatik%20und%20Telekommunikation%E2%80%A6%20%28Bundesinformatikverordnung%2C%20BinfV%29.md) | Verordnung vom 9. Dezember 2011 über die Informatik und Telekommunikation in der Bundesverwaltung (Bundesinformatikverordnung, BinfV) | BinfV | 2012-01-01 | 2012-01-01 ([AS 2011 6093](https://fedlex.data.admin.ch/eli/oc/2011/844)) |
+| [172.010.59](172.010.59%20Verordnung%20%C3%BCber%20die%20vom%20BIT%20betriebenen%20Verzeichnisdienste%20des%20Bundes%20%28VBVB%29.md) | Verordnung vom 6. Dezember 2013 über die vom BIT betriebenen Verzeichnisdienste des Bundes (VBVB) | VBVB | 2014-01-01 | 2014-01-01 ([AS 2013 4553](https://fedlex.data.admin.ch/eli/oc/2013/811)) |
 | [172.018](172.018%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Umweltprogrammen%20und%20-projekten%20von%20globaler%20Bedeutung%E2%80%A6.md) | Verordnung vom 14. August 1991 über die Durchführung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern |  | 1991-08-15 | 1999-07-01 ([AS 2000 187](https://fedlex.data.admin.ch/eli/oc/2000/34)) |
