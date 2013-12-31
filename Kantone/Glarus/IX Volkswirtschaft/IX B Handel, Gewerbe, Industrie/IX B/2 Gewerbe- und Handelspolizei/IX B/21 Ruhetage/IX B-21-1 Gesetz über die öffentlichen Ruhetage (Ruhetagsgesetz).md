@@ -4,7 +4,7 @@ nr: "IX B/21/1"
 title: "Gesetz über die öffentlichen Ruhetage"
 short: "Ruhetagsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.21.1"
-version_date: "2012-05-06"
+version_date: "2014-01-01"
 type: "Gesetz"
 adopted: "2012-05-06"
 in_force_since: "2000-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Ruhetagsgesetz)
 
-Vom 06.05.2012 (Stand 06.05.2012)
+Vom 06.05.2012 (Stand 01.01.2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -98,7 +98,7 @@ Vom 06.05.2012 (Stand 06.05.2012)
 - a. Betriebe die gemäss Arbeitsgesetz vom Verbot der Sonntagsarbeit ausgenommen sind;
 - b. die Ausübung von Jagd und Fischerei im Rahmen der bundesrechtlichen und kantonalen Vorschriften;
 - c. die täglichen Arbeiten in Haus, Hof und Garten, sofern sie nicht Lärm oder Störung im Übermass verursachen;
-- d. Veranstaltungen und Ausstellungen nach Artikel 25a des Gesetzes über die Handelspolizei;
+- d. Waren- und Modellausstellungen, Vorführungen und Modeschauen, die ausserhalb der Geschäftslokale erfolgen (z.B. Weihnachts- und Gewerbeausstellungen);
 - e. Nothilfearbeiten.
 
 <sup>3</sup> Verkaufsgeschäfte, welche hauptsächlich Waren des täglichen Bedarfs anbieten, dürfen offen gehalten werden.
