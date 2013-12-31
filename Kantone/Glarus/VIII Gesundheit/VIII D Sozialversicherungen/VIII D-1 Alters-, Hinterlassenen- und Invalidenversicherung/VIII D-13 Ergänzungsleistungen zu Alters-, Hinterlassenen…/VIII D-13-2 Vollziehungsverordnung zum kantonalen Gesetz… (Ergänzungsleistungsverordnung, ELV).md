@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Ergänzungsleistungsverordnung, ELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-Vom 27.11.2007 (Stand 01.01.2013)
+Vom 27.11.2007 (Stand 01.01.2014)
 
 Der Regierungsrat,
 
@@ -32,6 +32,8 @@ verordnet:
 ### Art. 2 Persönliche Auslagen für Heimbewohner <a id="art-2"></a>
 
 <sup>1</sup> Bei Aufenthalt in einem Alters-, Pflege- oder Invalidenheim werden als Beiträge pro Jahr für persönliche Auslagen 5448 Franken anerkannt.
+
+<sup>2</sup> Für Kinder und Jugendliche werden die persönlichen Auslagen bis maximal 5448 Franken pro Jahr bedarfsgerecht festgesetzt (Nebenkostenbudget).
 
 ## 2. Krankheits- und Behinderungskosten
 
@@ -139,24 +141,22 @@ verordnet:
 
 <sup>6</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss den Absätzen 1–5 vor.
 
-#### Art. 14 Kosten für direkt angestelltes Pflegepersonal <a id="art-14"></a>
+#### Art. 14 Kosten für direkt angestelltes Pflegepersonal und von Leistungen Familienangehöriger <a id="art-14"></a>
 
-<sup>1</sup> Zu Hause wohnenden Bezügern mit einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit werden die Kosten für direkt angestelltes Pflegepersonal nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation im Sinne von Artikel 51 KVV erbracht werden kann.
+<sup>1</sup> Zu Hause wohnenden Bezügern mit einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit werden die Kosten nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation im Sinne von Artikel 51 KVV erbracht werden kann.
 
-<sup>2</sup> Der Spitex-Kantonalverband Glarus legt die Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann, und das Anforderungsprofil der anzustellenden Person fest. Wird der Spitex-Kantonalverband Glarus nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet.
+<sup>1a</sup> Erbringen Familienangehörige derartige Pflege- und Betreuungsleistungen, werden diese nur vergütet, wenn die betreffenden Familienangehörigen:
 
-<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss den Absätzen 1 und 2 vor.
-
-#### Art. 15 Kosten für Pflege und Betreuung durch Familienangehörige <a id="art-15"></a>
-
-<sup>1</sup> Kosten für Pflege und Betreuung, die durch Familienangehörige erbracht wird, werden nur vergütet, wenn die betreffenden Familienangehörigen:
-
-- a. nicht in der EL-Berechnung eingeschlossen sind und
+- a. nicht in der EL-Berechnung eingeschlossen sind; und
 - b. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
 
-<sup>2</sup> Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet.
+<sup>2</sup> Der Spitex-Kantonalverband Glarus legt den Umfang der Pflege und Betreuung sowie das Anforderungsprofil der Betreuungsperson im konkreten Fall fest. Wird dieser Verband nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, werden die Kosten nicht vergütet.
 
-<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss den Absätzen 1 und 2 vor.
+<sup>2a</sup> Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet.
+
+<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss diesem Artikel vor.
+
+#### Art. 15 … <a id="art-15"></a>
 
 #### Art. 16 Kosten für Hilfe, Pflege und Betreuung von behinderten Personen in Tagesstrukturen <a id="art-16"></a>
 
@@ -172,7 +172,7 @@ verordnet:
 - a. bei Beschäftigung mit einer Entlöhnung in Geld von über 50 Franken pro Monat;
 - b. bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 ELG.
 
-<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss den Absätzen 1-3 vor.
+<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag oder auf eine Hilflosenentschädigung der IV geht den Ansprüchen gemäss den Absätzen 1–3 vor.
 
 #### Art. 17 Transportkosten <a id="art-17"></a>
 
@@ -334,3 +334,12 @@ SBE X/6 414
 | 23.10.2012 | 01.01.2013 | Art. 2 Abs. 1, a. | aufgehoben | SBE XII/5 |
 | 23.10.2012 | 01.01.2013 | Art. 2 Abs. 1, b. | aufgehoben | SBE XII/5 |
 | 23.10.2012 | 01.01.2013 | Art. A1-1 | totalrevidiert | SBE XII/5 |
+| 29.10.2013 | 01.01.2014 | Art. 2 Abs. 2 | eingefügt | SBE 2013 39 |
+| 29.10.2013 | 01.01.2014 | Art. 14 | Sachüberschrift geänd. | SBE 2013 39 |
+| 29.10.2013 | 01.01.2014 | Art. 14 Abs. 1 | geändert | SBE 2013 39 |
+| 29.10.2013 | 01.01.2014 | Art. 14 Abs. 1a | eingefügt | SBE 2013 39 |
+| 29.10.2013 | 01.01.2014 | Art. 14 Abs. 2 | geändert | SBE 2013 39 |
+| 29.10.2013 | 01.01.2014 | Art. 14 Abs. 2a | eingefügt | SBE 2013 39 |
+| 29.10.2013 | 01.01.2014 | Art. 14 Abs. 3 | geändert | SBE 2013 39 |
+| 29.10.2013 | 01.01.2014 | Art. 15 | aufgehoben | SBE 2013 39 |
+| 03.07.2014 | 01.01.2014 | Art. 16 Abs. 4 | geändert | SBE 2014 32 |
