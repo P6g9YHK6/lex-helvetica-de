@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -20,8 +20,6 @@
 | [151.306](151.306%20Kantonsratsbeschluss%20%C3%BCber%20die%20F%C3%B6rderbeitr%C3%A4ge%20an%20die%20Vereinigung%20der%20Gemeinden%20Wattwil%20und%20Krinau.md) | Kantonsratsbeschluss über die Förderbeiträge an die Vereinigung der Gemeinden Wattwil und Krinau |  | 2012-04-24 | 2012-04-24 |
 | [151.307](151.307%20Kantonsratsbeschluss%20%C3%BCber%20die%20F%C3%B6rderbeitr%C3%A4ge%20an%20die%20Vereinigung%20der%20Gemeinden%20B%C3%BCtschwil%E2%80%A6.md) | Kantonsratsbeschluss über die Förderbeiträge an die Vereinigung der Gemeinden Bütschwil und Ganterschwil |  | 2012-04-24 | 2012-04-24 |
 | [151.308](151.308%20Kantonsratsbeschluss%20%C3%BCber%20die%20F%C3%B6rderbeitr%C3%A4ge%20an%20die%20Vereinigung%20der%20Gemeinden%20Nesslau-Krummenau%E2%80%A6.md) | Kantonsratsbeschluss über die Förderbeiträge an die Vereinigung der Gemeinden Nesslau-Krummenau und Stein |  | 2012-08-07 | 2012-08-07 |
-| [151.31](151.31%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20politischen%20Gemeinden%20Nesslau%20und%20Krummenau.md) | Gesetz über die Vereinigung der politischen Gemeinden Nesslau und Krummenau |  | 2004-06-29 | 2004-06-29 |
-| [151.32](151.32%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20politischen%20Gemeinden%20Rapperswil%20und%20Jona.md) | Gesetz über die Vereinigung der politischen Gemeinden Rapperswil und Jona |  | 2006-01-24 | 2006-01-24 |
 | [151.51](151.51%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung%20und%20die%20Beglaubigung.md) | Verordnung über die öffentliche Beurkundung und die Beglaubigung |  | 2006-01-01 | 2006-01-01 |
 | [151.53](151.53%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden%20%28FHGV%29.md) | Verordnung über den Finanzhaushalt der Gemeinden | FHGV | 2004-01-01 | 2013-01-01 |
 | [151.57](151.57%20Verordnung%20%C3%BCber%20die%20Gemeindearchive.md) | Verordnung über die Gemeindearchive |  | 1985-01-01 | 1985-01-01 |
