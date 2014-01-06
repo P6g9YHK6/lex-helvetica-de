@@ -3,7 +3,7 @@ canton: "LU"
 nr: "353"
 title: "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/353"
-version_date: "2013-01-10"
+version_date: "2014-01-07"
 type: "Interkantonale Vereinbarung"
 adopted: "2007-11-15"
 in_force_since: "2010-01-01"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Nr. 353 Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen 
 
-## vom 15. November 2007/2. Februar 2012* (Stand 10. Januar 2013) 
+## vom 15. November 2007/2. Februar 2012* (Stand 7. Januar 2014) 
 
 Die Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren verabschiedet folgenden Konkordatstext:
 
@@ -74,24 +74,24 @@ Zweck Die Kantone treffen in Zusammenarbeit mit dem Bund zur Verhinderung gewalt
 
 <sup>1</sup> Einer Person, die sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in einem genau umschriebenen Gebiet im Umfeld von Sportveranstaltungen (Rayon) zu bestimmten Zeiten verboten werden. Die zuständige Behörde bestimmt, für welche Rayons das Verbot gilt.[^art_4-1]
 
-<sup>2</sup> Das Rayonverbot wird für eine Dauer von einem bis zu drei Jahren verfügt. Es kann Rayons in der ganzen Schweiz umfassen.[^art_4-2]
+<sup>2</sup> Das Rayonverbot wird für eine Dauer bis zu drei Jahren verfügt. Es kann Rayons in der ganzen Schweiz umfassen.[^art_4-2]
 
 <sup>3</sup> Das Verbot kann von den folgenden Behörden verfügt werden: a. von der zuständigen Behörde im Kanton, in dem die Gewalttätigkeit erfolgte; b. von der zuständigen Behörde im Kanton, in dem die betroffene Person wohnt; c. von der zuständigen Behörde im Kanton, in dem der Klub seinen Sitz hat, zu dem die betroffene Person in Beziehung steht. Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge der Aufzählung in diesem Absatz.[^art_4-3]
 
 <sup>4</sup> Die Schweizerische Zentralstelle Hooliganismus (Zentralstelle) und das Bundesamt für Polizei (fedpol) können den Erlass von Rayonverboten beantragen.[^art_4-4]
 
 [^art_4-1]: Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).
-[^art_4-2]: Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).
+[^art_4-2]: Fassung gemäss Urteil des Bundesgerichtes vom 7. Januar 2014 im Rahmen eines Normenkontrollverfahrens (1C_176/2013 und G 2014 23). 
 [^art_4-3]: Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).
 [^art_4-4]: Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).
 
 ### Art. 5 Verfügung über ein Rayonverbot <a id="art-5"></a>
 
-<sup>1</sup> In der Verfügung über ein Rayonverbot sind die Geltungsdauer und der räumliche Geltungsbereich festzulegen. Der Verfügung sind Angaben beizufügen, die es der betroffenen Person erlauben, genaue Kenntnis über die vom Verbot erfassten Rayons zu erhalten.[^art_5-1]
+<sup>1</sup> In der Verfügung über ein Rayonverbot sind die Geltungsdauer und der räumliche Geltungsbereich festzulegen. Der Verfügung sind Angaben beizufügen, die es der betroffenen Person erlauben, genaue Kenntnis über die vom Verbot erfassten Rayons zu erhalten.[^art_5-1] 5
 
 <sup>2</sup> Die verfügende Behörde informiert umgehend die übrigen in Artikel 4 Absätze 3 und 4 erwähnten Behörden.[^art_5-2]
 
-<sup>3</sup> Für den Nachweis der Beteiligung an Gewalttätigkeiten gilt Artikel 3. 5
+<sup>3</sup> Für den Nachweis der Beteiligung an Gewalttätigkeiten gilt Artikel 3.
 
 [^art_5-1]: Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).
 [^art_5-2]: Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).
@@ -102,7 +102,7 @@ Zweck Die Kantone treffen in Zusammenarbeit mit dem Bund zur Verhinderung gewalt
 
 <sup>2</sup> Die betroffene Person hat sich bei der in der Verfügung genannten Amtsstelle zu den bezeichneten Zeiten zu melden. Nach Möglichkeit ist dies eine Amtsstelle am Wohnort der betroffenen Person. Die verfügende Behörde berücksichtigt bei der Bestimmung von Meldeort und Meldezeiten die persönlichen Umstände der betroffenen Person.[^art_6-7]
 
-<sup>3</sup> Die für den Wohnort der betroffenen Person zuständige Behörde verfügt die Meldeauflage. Die Zentralstelle und fedpol können den Erlass von Meldeauflagen beantragen.[^art_6-8]
+<sup>3</sup> Die für den Wohnort der betroffenen Person zuständige Behörde verfügt die Meldeauflage. Die Zentralstelle und fedpol können den Erlass von Meldeauflagen beantragen.[^art_6-8] 6
 
 [^art_6-1]: Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).
 [^art_6-2]: Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).
@@ -115,18 +115,16 @@ Zweck Die Kantone treffen in Zusammenarbeit mit dem Bund zur Verhinderung gewalt
 
 ### Art. 7 Handhabung der Meldeauflage <a id="art-7"></a>
 
-<sup>1</sup> Dass eine Person sich durch andere Massnahmen als eine Meldeauflage nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt (Art. 6 Abs. 1 Bst. e), ist namentlich anzunehmen, wenn:[^art_7-1] a. aufgrund von aktuellen Aussagen oder Handlungen der betreffenden Person behördlich bekannt ist, dass sie mildere Massnahmen umgehen würde; oder 6
-
-b. die betreffende Person aufgrund ihrer persönlichen Verhältnisse, wie Wohnlage oder Arbeitsplatz in unmittelbarer Umgebung eines Stadions, durch mildere Massnahmen nicht von künftigen Gewalttaten abgehalten werden kann.
+<sup>1</sup> Dass eine Person sich durch andere Massnahmen als eine Meldeauflage nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt (Art. 6 Abs. 1 Bst. e), ist namentlich anzunehmen, wenn:[^art_7-1] a. aufgrund von aktuellen Aussagen oder Handlungen der betreffenden Person behördlich bekannt ist, dass sie mildere Massnahmen umgehen würde; oder b. die betreffende Person aufgrund ihrer persönlichen Verhältnisse, wie Wohnlage oder Arbeitsplatz in unmittelbarer Umgebung eines Stadions, durch mildere Massnahmen nicht von künftigen Gewalttaten abgehalten werden kann.
 
 <sup>2</sup> Kann sich die meldepflichtige Person aus wichtigen und belegbaren Gründen nicht nach Artikel 6 Absatz 2 bei der zuständigen Stelle (Meldestelle) melden, so hat sie die Meldestelle unverzüglich und unter Bekanntgabe des Aufenthaltsortes zu informieren. Die zuständige Polizeibehörde überprüft den Aufenthaltsort und die Angaben der betreffenden Person.
 
 <sup>3</sup> Die Meldestelle informiert die Behörde, die die Meldeauflage verfügt hat, unverzüglich über erfolgte oder ausgebliebene Meldungen.
 
-<sup>4</sup> Wird eine Meldeauflage ohne entschuldbare Gründe nach Absatz 2 verletzt, wird ihre Dauer verdoppelt.[^art_7-2]
+<sup>4</sup> …[^art_7-2]
 
 [^art_7-1]: Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).
-[^art_7-2]: Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).
+[^art_7-2]: Aufgehoben gemäss Urteil des Bundesgerichtes vom 7. Januar 2014 im Rahmen eines Normenkontrollverfahrens (1C_176/2013 und G 2014 23). 
 
 ### Art. 8 Polizeigewahrsam <a id="art-8"></a>
 
@@ -138,9 +136,9 @@ b. die betreffende Person aufgrund ihrer persönlichen Verhältnisse, wie Wohnla
 
 <sup>4</sup> Erscheint die betreffende Person nicht bei der bezeichneten Polizeistelle, so kann sie polizeilich zugeführt werden.
 
-<sup>5</sup> Die Rechtmässigkeit des Freiheitsentzuges ist auf Antrag der betroffenen Person richterlich zu überprüfen.
+<sup>5</sup> Die Rechtmässigkeit des Freiheitsentzuges ist auf Antrag der betroffenen Person richterlich zu überprüfen. 7
 
-<sup>6</sup> Der Polizeigewahrsam kann von den Behörden des Kantons verfügt werden, in dem die betroffene Person wohnt, oder von den Behörden des Kantons, in dem die Gewalttätigkeit befürchtet wird. Die Behörde des Kantons, in dem die Gewalttätigkeit befürchtet wird, hat dabei Vorrang. 7
+<sup>6</sup> Der Polizeigewahrsam kann von den Behörden des Kantons verfügt werden, in dem die betroffene Person wohnt, oder von den Behörden des Kantons, in dem die Gewalttätigkeit befürchtet wird. Die Behörde des Kantons, in dem die Gewalttätigkeit befürchtet wird, hat dabei Vorrang.
 
 ### Art. 9 Handhabung des Polizeigewahrsams <a id="art-9"></a>
 
