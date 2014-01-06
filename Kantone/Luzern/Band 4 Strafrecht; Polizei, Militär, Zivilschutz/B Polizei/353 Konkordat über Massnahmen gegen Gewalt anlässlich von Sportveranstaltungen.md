@@ -3,7 +3,7 @@ canton: "LU"
 nr: "353"
 title: "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/353"
-version_date: "2013-01-10"
+version_date: "2014-01-07"
 type: "Interkantonale Vereinbarung"
 adopted: "2007-11-15"
 in_force_since: "2010-01-01"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Nr. 353 Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen 
 
-## vom 15. November 2007/2. Februar 2012* (Stand 10. Januar 2013) 
+## vom 15. November 2007/2. Februar 2012* (Stand 7. Januar 2014) 
 
 Die Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren verabschiedet folgenden Konkordatstext:
 
@@ -84,7 +84,7 @@ Rayonverbot
 
 <sup>1</sup> Einer Person, die sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in einem genau umschriebenen Gebiet im Umfeld von Sportveranstaltungen (Rayon) zu bestimmten Zeiten verboten werden. Die zuständige Behörde bestimmt, für welche Rayons das Verbot gilt.<sup>10</sup>
 
-<sup>2</sup> Das Rayonverbot wird für eine Dauer von einem bis zu drei Jahren verfügt. Es kann Rayons in der ganzen Schweiz umfassen.<sup>11</sup>
+<sup>2</sup> Das Rayonverbot wird für eine Dauer bis zu drei Jahren verfügt. Es kann Rayons in der ganzen Schweiz umfassen.<sup>11</sup>
 
 <sup>3</sup> Das Verbot kann von den folgenden Behörden verfügt werden: a. von der zuständigen Behörde im Kanton, in dem die Gewalttätigkeit erfolgte; b. von der zuständigen Behörde im Kanton, in dem die betroffene Person wohnt; c. von der zuständigen Behörde im Kanton, in dem der Klub seinen Sitz hat, zu dem die betroffene Person in Beziehung steht. Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge der Aufzählung in diesem Absatz.<sup>12</sup>
 
@@ -96,21 +96,19 @@ Verfügung über ein Rayonverbot
 
 <sup>1</sup> In der Verfügung über ein Rayonverbot sind die Geltungsdauer und der räumliche Geltungsbereich festzulegen. Der Verfügung sind Angaben beizufügen, die es der betroffenen Person erlauben, genaue Kenntnis über die vom Verbot erfassten Rayons zu erhalten.<sup>14</sup>
 
-<sup>2</sup> Die verfügende Behörde informiert umgehend die übrigen in Artikel 4 Absätze 3 und 4 erwähnten Behörden.<sup>15</sup>
-
-<sup>3</sup> Für den Nachweis der Beteiligung an Gewalttätigkeiten gilt Artikel 3.
-
 <sup>10</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
 
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
+<sup>11</sup> <sup>Fassung gemäss Urteil des Bundesgerichtes vom 7. Januar 2014 im Rahmen eines Normenkontroll-</sup> verfahrens (1C_176/2013 und G 2014 23).
 
 <sup>12</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
 
 <sup>13</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
 
-<sup>14</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
+<sup>14</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup> 5
 
-<sup>15</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup> 5
+<sup>2</sup> Die verfügende Behörde informiert umgehend die übrigen in Artikel 4 Absätze 3 und 4 erwähnten Behörden.<sup>15</sup>
+
+<sup>3</sup> Für den Nachweis der Beteiligung an Gewalttätigkeiten gilt Artikel 3.
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -122,11 +120,7 @@ Meldeauflage
 
 <sup>3</sup> Die für den Wohnort der betroffenen Person zuständige Behörde verfügt die Meldeauflage. Die Zentralstelle und fedpol können den Erlass von Meldeauflagen beantragen.<sup>23</sup>
 
-### Art. 7 <a id="art-7"></a>
-
-Handhabung der Meldeauflage
-
-<sup>1</sup> Dass eine Person sich durch andere Massnahmen als eine Meldeauflage nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt (Art. 6 Abs. 1 Bst. e), ist namentlich anzunehmen, wenn:<sup>24</sup> a. aufgrund von aktuellen Aussagen oder Handlungen der betreffenden Person behördlich bekannt ist, dass sie mildere Massnahmen umgehen würde; oder
+<sup>15</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
 
 <sup>16</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
 
@@ -142,17 +136,19 @@ Handhabung der Meldeauflage
 
 <sup>22</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
 
-<sup>23</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
+<sup>23</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup> 6
 
-<sup>24</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup> 6
+### Art. 7 <a id="art-7"></a>
 
-b. die betreffende Person aufgrund ihrer persönlichen Verhältnisse, wie Wohnlage oder Arbeitsplatz in unmittelbarer Umgebung eines Stadions, durch mildere Massnahmen nicht von künftigen Gewalttaten abgehalten werden kann.
+Handhabung der Meldeauflage
+
+<sup>1</sup> Dass eine Person sich durch andere Massnahmen als eine Meldeauflage nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt (Art. 6 Abs. 1 Bst. e), ist namentlich anzunehmen, wenn:<sup>24</sup> a. aufgrund von aktuellen Aussagen oder Handlungen der betreffenden Person behördlich bekannt ist, dass sie mildere Massnahmen umgehen würde; oder b. die betreffende Person aufgrund ihrer persönlichen Verhältnisse, wie Wohnlage oder Arbeitsplatz in unmittelbarer Umgebung eines Stadions, durch mildere Massnahmen nicht von künftigen Gewalttaten abgehalten werden kann.
 
 <sup>2</sup> Kann sich die meldepflichtige Person aus wichtigen und belegbaren Gründen nicht nach Artikel 6 Absatz 2 bei der zuständigen Stelle (Meldestelle) melden, so hat sie die Meldestelle unverzüglich und unter Bekanntgabe des Aufenthaltsortes zu informieren. Die zuständige Polizeibehörde überprüft den Aufenthaltsort und die Angaben der betreffenden Person.
 
 <sup>3</sup> Die Meldestelle informiert die Behörde, die die Meldeauflage verfügt hat, unverzüglich über erfolgte oder ausgebliebene Meldungen.
 
-<sup>4</sup> Wird eine Meldeauflage ohne entschuldbare Gründe nach Absatz 2 verletzt, wird ihre Dauer verdoppelt.<sup>25</sup>
+<sup>4</sup> …<sup>25</sup>
 
 ### 7
 
@@ -170,9 +166,11 @@ Polizeigewahrsam
 
 <sup>5</sup> Die Rechtmässigkeit des Freiheitsentzuges ist auf Antrag der betroffenen Person richterlich zu überprüfen.
 
-<sup>6</sup> Der Polizeigewahrsam kann von den Behörden des Kantons verfügt werden, in dem die betroffene Person wohnt, oder von den Behörden des Kantons, in dem die Gewalttätigkeit befürchtet wird. Die Behörde des Kantons, in dem die Gewalttätigkeit befürchtet wird, hat dabei Vorrang.
+<sup>24</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
 
-<sup>25</sup> <sup>Fassung gemäss Änderung vom 2. Februar 2012, in Kraft seit dem 10. Januar 2013 (G 2013 1).</sup>
+<sup>25</sup> <sup>Aufgehoben gemäss Urteil des Bundesgerichtes vom 7. Januar 2014 im Rahmen eines Normenkon-</sup> trollverfahrens (1C_176/2013 und G 2014 23).
+
+<sup>6</sup> Der Polizeigewahrsam kann von den Behörden des Kantons verfügt werden, in dem die betroffene Person wohnt, oder von den Behörden des Kantons, in dem die Gewalttätigkeit befürchtet wird. Die Behörde des Kantons, in dem die Gewalttätigkeit befürchtet wird, hat dabei Vorrang.
 
 ### Handhabung des Polizeigewahrsams
 
