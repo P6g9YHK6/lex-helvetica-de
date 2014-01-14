@@ -11,7 +11,7 @@
 | [813.11](813.11%20Verordnung%20%C3%BCber%20die%20kantonalen%20psychiatrischen%20Spit%C3%A4ler%20%28VPS%29.md) | Verordnung über die kantonalen psychiatrischen Spitäler | VPS | 2004-01-01 | 2010-01-01 |
 | [813.111](813.111%20Verordnung%20%C3%BCber%20Leistungen%20und%20Geb%C3%BChren%20der%20kantonalen%20Spit%C3%A4ler%20%28Taxordnung%29.md) | Verordnung über Leistungen und Gebühren der kantonalen Spitäler | Taxordnung | 2005-01-01 | 2008-01-01 |
 | [813.111.1](813.111.1%20Verordnung%20der%20Gesundheitsdirektion%20%C3%BCber%20den%20Vollzug%20der%20Taxordnung%20der%20kantonalen%20Spit%C3%A4ler%20%28VVo%20TaxO%29.md) | Verordnung der Gesundheitsdirektion über den Vollzug der Taxordnung der kantonalen Spitäler | VVo TaxO | 2006-01-01 | 2013-01-01 |
-| [813.13](813.13%20Patientinnen-%20und%20Patientengesetz.md) | Patientinnen- und Patientengesetz |  | 2005-01-01 | 2013-01-01 |
+| [813.13](813.13%20Patientinnen-%20und%20Patientengesetz.md) | Patientinnen- und Patientengesetz |  | 2005-01-01 | 2014-01-15 |
 | [813.14](813.14%20Gesetz%20%C3%BCber%20die%20%C3%A4rztlichen%20Zusatzhonorare.md) | Gesetz über die ärztlichen Zusatzhonorare |  | 2008-01-01 | 2012-01-01 |
 | [813.15](813.15%20Gesetz%20%C3%BCber%20das%20Universit%C3%A4tsspital%20Z%C3%BCrich%20%28USZG%29.md) | Gesetz über das Universitätsspital Zürich | USZG | 2007-01-01 | 2012-01-01 |
 | [813.151](813.151%20Statut%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich%20%28USZ-Statut%29.md) | Statut des Universitätsspitals Zürich | USZ-Statut | 2010-04-01 | 2010-04-01 |
