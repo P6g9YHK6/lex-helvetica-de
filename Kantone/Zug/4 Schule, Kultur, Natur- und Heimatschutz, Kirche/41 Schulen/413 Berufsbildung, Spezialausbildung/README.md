@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [413.121](413.121%20Verordnung%20%C3%BCber%20die%20Lohneinreihungen%20von%20Lehrpersonen%20an%20den%20Berufsbildungszentren%20des%20Kantons%20Zug.md) | Verordnung über die Lohneinreihungen von Lehrpersonen an den Berufsbildungszentren des Kantons Zug |  | 2008-08-01 | 2008-11-22 |
 | [413.122](413.122%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Teilnahme%20an%20Kursen%20f%C3%BCr%20Lehrabschlusspr%C3%BCfungs-Expertinnen%20und%20-Experten.md) | Entschädigung für die Teilnahme an Kursen für Lehrabschlussprüfungs-Expertinnen und -Experten |  | 2005-08-01 | 2005-08-01 |
 | [413.123](413.123%20Entsch%C3%A4digung%20f%C3%BCr%20Experten-%20und%20Referentent%C3%A4tigkeit%20in%20der%20Berufsbildung.md) | Entschädigung für Experten- und Referententätigkeit in der Berufsbildung |  | 2007-01-01 | 2007-01-01 ([ZG 28/213](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/218/pdf_file)) |
+| [413.124](413.124%20Reglement%20f%C3%BCr%20den%20%C2%ABFonds%20Keiser%20und%20Beby%20zur%20F%C3%B6rderung%20von%20Lernprojekten%20am%20GIBZ%C2%BB.md) | Reglement für den «Fonds Keiser und Beby zur Förderung von Lernprojekten am GIBZ» |  | 2014-01-25 | 2014-01-25 ([ZG 2014/003](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2270/pdf_file)) |
 | [413.13](413.13%20Schulordnung%20des%20Gewerblich-industriellen%20Bildungszentrums%E2%80%A6%20%28Schulordnung%20Bildungszentren%29.md) | Schulordnung des Gewerblich-industriellen Bildungszentrums, des Kaufmännischen Bildungszentrums und des Landwirtschaftlichen Bildungs- und Beratungszentrums | Schulordnung Bildungszentren | 2002-08-01 | 2008-12-20 ([ZG 29/223](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/465/pdf_file)) |
 | [413.14](413.14%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Wirtschaft%20%28Reglement%20HFW%29.md) | Reglement über die Höhere Fachschule für Wirtschaft | Reglement HFW | 2002-01-01 | 2011-10-15 ([ZG 31/71](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/771/pdf_file)) |
 | [413.16](413.16%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Technik%20und%20Gestaltung%20%28HFTG%2C%20Reglement%20STZ%29.md) | Reglement über die Höhere Fachschule für Technik und Gestaltung (HFTG) | Reglement STZ | 2002-01-01 | 2007-09-01 ([ZG 29/64](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/306/pdf_file)) |
