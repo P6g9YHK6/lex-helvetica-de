@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [780.100](780.100%20Umweltschutzgesetz%20Basel-Stadt%20%28USG%20BS%29.md) | Umweltschutzgesetz Basel-Stadt | USG BS | 2005-01-30 | 2014-01-01 |
+| [780.100](780.100%20Umweltschutzgesetz%20Basel-Stadt%20%28USG%20BS%29.md) | Umweltschutzgesetz Basel-Stadt | USG BS | 2005-01-30 | 2014-01-26 |
 | [780.200](780.200%20Verordnung%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20im%20Kanton%20Basel-Stadt%20%28UVPV%20BS%29.md) | Verordnung über die Umweltverträglichkeitsprüfung im Kanton Basel-Stadt | UVPV BS | 2001-01-01 | 2001-01-01 |
 | [780.300](780.300%20Verordnung%20%C3%BCber%20den%20Pendlerfonds%20%28Pendlerfondsverordnung%29.md) | Verordnung über den Pendlerfonds | Pendlerfondsverordnung | 2012-12-23 | 2012-12-23 |
 | [780.350](780.350%20Verordnung%20zur%20Verkehrsleistungsmessung%20%28VuV%29.md) | Verordnung zur Verkehrsleistungsmessung | VuV | 2013-11-10 | 2013-11-10 |
