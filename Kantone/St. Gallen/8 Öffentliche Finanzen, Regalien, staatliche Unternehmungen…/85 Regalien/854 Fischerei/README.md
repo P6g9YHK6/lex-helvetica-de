@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [854.351.2](854.351.2%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei%20im%20Linthkanal.md) | Ausführungsbestimmungen über die Fischerei im Linthkanal |  | 1995-01-01 | 2011-01-01 |
 | [854.351.3](854.351.3%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei%20im%20Z%C3%BCrichsee%20und%20Obersee.md) | Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee |  | 1995-01-01 | 2008-01-01 |
 | [854.352](854.352%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Fischzuchtanstalt%20Weesen.md) | Grossratsbeschluss über den Neubau der Fischzuchtanstalt Weesen |  | 1993-06-17 | 1993-06-17 |
+| [854.353](854.353%20Kantonsratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20kantonalen%20Fischereizentrums%20in%20Steinach.md) | Kantonsratsbeschluss über den Neubau des kantonalen Fischereizentrums in Steinach |  | 2014-01-28 | 2014-01-28 ([SG 2014-039](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1458/pdf_file)) |
 | [854.371](854.371%20Vertrag%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20%C3%BCber%20die%20Schwebnetzfischerei%20im%20Z%C3%BCrich-Obersee.md) | Vertrag zwischen den Kantonen Schwyz und St.Gallen über die Schwebnetzfischerei im Zürich-Obersee |  | 1961-12-08 | 1961-12-08 |
 | [854.373](854.373%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich und St.Gallen über die Fischerei in den zürcherisch-st.gallischen Grenzgewässern |  | 1998-08-25 | 1998-08-25 |
 | [854.374](854.374%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20St.Gallen%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über die fischereiliche Zuständigkeit in den Grenzgewässern |  | 1981-03-12 | 1981-03-12 |
