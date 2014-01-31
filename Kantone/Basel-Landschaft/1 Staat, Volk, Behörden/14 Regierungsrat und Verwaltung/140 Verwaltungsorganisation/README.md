@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [140.13](140.13%20Verordnung%20%C3%BCber%20die%20Aktenf%C3%BChrung%20%28GEVER-Verordnung%29.md) | Verordnung über die Aktenführung | GEVER-Verordnung | 2003-01-01 | 2003-01-01 |
 | [140.14](140.14%20Verordnung%20betreffend%20Pflichtenheft%20des%20Planungs-%20und%20Strategieausschusses.md) | Verordnung betreffend Pflichtenheft des Planungs- und Strategieausschusses |  | 2011-01-01 | 2013-07-01 |
 | [140.15](140.15%20Verordnung%20zum%20Projektmanagement%20%28VPPM%29.md) | Verordnung zum Projektmanagement | VPPM | 2012-11-01 | 2012-11-01 |
+| [140.16](140.16%20Verordnung%20%C3%BCber%20das%20Risikomanagement.md) | Verordnung über das Risikomanagement |  | 2014-02-01 | 2014-02-01 |
 | [140.21](140.21%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20die%20Unterzeichnung%20von%20Anweisungen.md) | Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen |  | 1997-01-01 | 2013-03-01 |
 | [140.25](140.25%20Verordnung%20%C3%BCber%20die%20Genehmigung%20der%20Gemeindereglemente.md) | Verordnung über die Genehmigung der Gemeindereglemente |  | 2003-10-15 | 2007-09-01 |
 | [140.31](140.31%20Verordnung%20%C3%BCber%20das%20Mitberichtsverfahren%20und%20das%20Vernehmlassungsverfahren.md) | Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren |  | 2006-07-01 | 2013-11-01 |
