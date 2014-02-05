@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Bereiche
 
@@ -43,6 +43,7 @@
 | [0.974.242.3](0.974.242.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20Indiens%20%281966%29.md) | Abkommen vom 27. September 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Regierung Indiens |  | 1966-09-27 | 1966-09-27 ([AS 1966 1517](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.242.31](0.974.242.31%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Indien%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282003%29.md) | Abkommen vom 10. November 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indien über die wissenschaftliche und technologische Zusammenarbeit |  | 2004-09-08 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.974.242.7](0.974.242.7%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20zwischen%20der%20Republik%20Indonesien%E2%80%A6%20%281971%29.md) | Abkommen vom 21. Januar 1971 über die technische Zusammenarbeit zwischen der Republik Indonesien und der Schweizerischen Eidgenossenschaft |  | 1972-07-22 | 1972-07-22 ([AS 1972 3106](https://fedlex.data.admin.ch/eli/oc/1972/3106_3159_2941)) |
+| [0.974.246.7](0.974.246.7%20Rahmenabkommen%20mit%20der%20Regierung%20des%20Haschemitischen%20K%C3%B6nigreichs%20Jordanien%20%C3%BCber%20humanit%C3%A4re%E2%80%A6%20%282013%29.md) | Rahmenabkommen vom 9. Juli 2013 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung des Haschemitischen Königreichs Jordanien über humanitäre Hilfe, technische und finanzielle Zusammenarbeit |  | 2014-02-06 | 2014-02-06 ([AS 2014 685](https://fedlex.data.admin.ch/eli/oc/2014/143)) |
 | [0.974.247.2](0.974.247.2%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Kenia%20%281970%29.md) | Abkommen vom 5. Mai 1970 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kenia |  | 1970-05-05 | 1970-05-05 ([AS 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.247.4](0.974.247.4%20Abkommen%20mit%20der%20Regierung%20der%20Kirgisischen%20Republik%20%C3%BCber%20technische%20und%20finanzielle%E2%80%A6%20%282002%29.md) | Abkommen vom 23. Oktober 2002 zwischen dem Schweizerischen Bundesrat und der Regierung der Kirgisischen Republik über technische und finanzielle Zusammenarbeit sowie humanitäre Hilfe |  | 2003-08-05 | 2003-08-05 ([AS 2004 1349](https://fedlex.data.admin.ch/eli/oc/2004/160)) |
 | [0.974.247.5](0.974.247.5%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kosovo%20%C3%BCber%20technische%20und%20finanzielle%20Zusammenarbeit%E2%80%A6%20%282010%29.md) | Abkommen vom 6. Oktober 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kosovo über technische und finanzielle Zusammenarbeit sowie humanitäre Hilfe |  | 2010-12-16 | 2010-12-16 ([AS 2011 625](https://fedlex.data.admin.ch/eli/oc/2011/95)) |
