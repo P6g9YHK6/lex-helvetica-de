@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [661.11](661.11%20Verordnung%20des%20Regierungsrates%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung des Regierungsrates zum Bundesgesetz über die Wehrpflichtersatzabgabe |  | 2008-01-11 | 2008-01-12 |
+| [661.11](661.11%20Verordnung%20des%20Regierungsrates%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung des Regierungsrates zum Bundesgesetz über die Wehrpflichtersatzabgabe |  | 2008-01-11 | 2014-02-08 |
