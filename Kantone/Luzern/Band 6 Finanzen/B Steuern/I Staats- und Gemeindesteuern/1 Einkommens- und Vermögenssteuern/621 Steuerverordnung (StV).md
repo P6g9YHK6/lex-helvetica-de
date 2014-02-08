@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2013-07-01"
+version_date: "2014-02-09"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 621 Steuerverordnung 
 
-## vom 12. Dezember 2000* (Stand 1. Juli 2013)
+## vom 12. Dezember 2000* (Stand 9. Februar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_1_juli_2013-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_1_juli_2013-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_1_juli_2013-3],[^vom_12_dezember_2000_stand_1_juli_2013-4] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_9_februar_201-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_9_februar_201-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_9_februar_201-3],[^vom_12_dezember_2000_stand_9_februar_201-4] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2000_stand_1_juli_2013-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_dezember_2000_stand_1_juli_2013-2]: SRL Nr. 645
-[^vom_12_dezember_2000_stand_1_juli_2013-3]: SRL Nr. 647
-[^vom_12_dezember_2000_stand_1_juli_2013-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
+[^vom_12_dezember_2000_stand_9_februar_201-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_dezember_2000_stand_9_februar_201-2]: SRL Nr. 645
+[^vom_12_dezember_2000_stand_9_februar_201-3]: SRL Nr. 647
+[^vom_12_dezember_2000_stand_9_februar_201-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
 
 ## A. Staatssteuern
 
@@ -491,76 +491,63 @@ Eröffnung
 
 <sup>2</sup> Eine Einsprache ist den übrigen Einspracheberechtigten unter Ansetzung einer Frist von 30 Tagen zur Vernehmlassung zuzustellen.
 
+…[^art_50-2]
+
 [^art_50-1]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juli 2013 (G 2013 169).
+[^art_50-2]: Gemäss Änderung vom 6. Mai 2014, rückwirkend in Kraft seit dem 9. Februar 2014 (G 2014 249), wurde der Zwischentitel «II. Liegenschaftssteuer» aufgehoben. 
 
-## II. Liegenschaftssteuer
+### § 51[^art_51-1] <a id="art-51"></a>
 
-### § 51 <a id="art-51"></a>
-
-<sup>1</sup> Die Liegenschaftssteuer ist für das ganze Jahr geschuldet. Änderungen in den Eigentums- oder Nutzniessungsverhältnissen am Grundstück, die nach dem 1. Januar eintreten, sind für Personen, die bis Ende Jahr aufgrund persönlicher Zugehörigkeit im Kanton steuerpflichtig sind, ohne Einfluss auf die Steuerpflicht.
-
-<sup>2</sup> Für Grundstücke, die mit einer Nutzniessung belastet sind, hat die Nutzniesserin oder der Nutzniesser die Liegenschaftssteuer zu entrichten.
-
-<sup>3</sup> Für Personengesamtheiten ohne juristische Persönlichkeit, die das Eigentum oder die Nutzniessung an einem Grundstück haben, ist eine Gesamtveranlagung der Liegenschaftssteuer zulässig. Personengesamtheiten haben auf Verlangen der Veranlagungsbehörde eine Vertretung zu bezeichnen. Unterlassen sie dies, gelten amtliche Mitteilungen an Personengesamtheiten als rechtsgültig eröffnet, wenn sie einem handlungsfähigen Mitglied der Personengesamtheit zugestellt wurden.
-
-<sup>4</sup> Als wesentliche Änderung des Steuerwertes gemäss § 246 Absatz 1 StG gilt eine Änderung um mehr als 400000 Franken.
+[^art_51-1]: Aufgehoben durch Änderung vom 6. Mai 2014, rückwirkend in Kraft seit dem 9. Februar 2014 (G 2014 249). 
 
 ## C. Schlussbestimmungen
 
 ## I. Aufhebung und Änderung von Erlassen
 
-### § 52 <a id="art-52"></a>
+### 17
 
-17
+#### § 52 <a id="art-52"></a>
 
-b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990<sup>39</sup>, c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992<sup>40</sup>, d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975<sup>41</sup>, e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961<sup>42</sup>, f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
+f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
 
-- 9. September 1986<sup>43</sup>, g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953<sup>44</sup>.
+- 9. September 1986[^art_52-1], g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953[^art_52-2].
 
-### § 53 <a id="art-53"></a>
+[^art_52-1]: G 1986 154 (SRL Nr. 647a)
+[^art_52-2]: V XIV 900 (SRL Nr. 661)
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang<sup>45</sup> geändert: a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965<sup>46</sup>, b. Verordnung zum Stipendiengesetz vom 4. September 1992<sup>47</sup>, c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967<sup>48</sup>, d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908<sup>49</sup>, e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994<sup>50</sup>, f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995<sup>51</sup>, g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995<sup>52</sup>, h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996<sup>53</sup>, i. Sozialhilfeverordnung vom 13. Juli 1990[^art_53-1].
+### Änderung von Erlassen
 
-<sup>39</sup> <sup>G 1990 508 (SRL Nr. 620b)</sup>
+#### § 53 <a id="art-53"></a>
 
-<sup>40</sup> <sup>G 1992 298 (SRL Nr. 620c)</sup>
+Folgende Erlasse werden gemäss Anhang[^art_53-1] geändert: a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965[^art_53-2], b. Verordnung zum Stipendiengesetz vom 4. September 1992[^art_53-3], c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967[^art_53-4], d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908[^art_53-5], e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994[^art_53-6], f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995[^art_53-7], g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995[^art_53-8], h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996[^art_53-9], i. Sozialhilfeverordnung vom 13. Juli 1990[^art_53-10].
 
-<sup>41</sup> <sup>G 1975 58 (SRL Nr. 621)</sup>
+[^art_53-1]: Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet. 
+[^art_53-2]: SRL Nr. 210
+[^art_53-3]: SRL Nr. 575a
+[^art_53-4]: SRL Nr. 627
+[^art_53-5]: SRL Nr. 631
+[^art_53-6]: SRL Nr. 665
+[^art_53-7]: SRL Nr. 688
+[^art_53-8]: SRL Nr. 866a
+[^art_53-9]: SRL Nr. 875
+[^art_53-10]: SRL Nr. 892a
 
-<sup>42</sup> <sup>V XVI 140 (SRL Nr. 623)</sup>
+## ...[^57-1]
 
-<sup>43</sup> <sup>G 1986 154 (SRL Nr. 647a)</sup>
+[^57-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
 
-<sup>44</sup> <sup>V XIV 900 (SRL Nr. 661)</sup>
+### § 54<sup>58</sup> <a id="art-5458"></a>
 
-<sup>45</sup> <sup>Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerver-</sup> ordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
-
-<sup>46</sup> <sup>SRL Nr. 210</sup>
-
-<sup>47</sup> <sup>SRL Nr. 575a</sup>
-
-<sup>48</sup> <sup>SRL Nr. 627</sup>
-
-<sup>49</sup> <sup>SRL Nr. 631</sup>
-
-<sup>50</sup> <sup>SRL Nr. 665</sup>
-
-<sup>51</sup> <sup>SRL Nr. 688</sup>
-
-<sup>52</sup> <sup>SRL Nr. 866a</sup>
-
-<sup>53</sup> <sup>SRL Nr. 875</sup> 18
-
-[^art_53-1]: SRL Nr. 892a
-
-## ...[^55-1]
-
-[^55-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
-
-### § 54[^art_54-1] <a id="art-54"></a>
-
-[^art_54-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
+18
 
 ## III. Inkrafttreten
 
 ### § 55 <a id="art-55"></a>
+
+Die Verordnung tritt am 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 12. Dezember 2000
+
+Im Namen des Regierungsrates Der Schultheiss: Max Pfister Der Staatsschreiber: Viktor Baumeler
+
+<sup>58</sup> <sup>Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in</sup> Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben.
