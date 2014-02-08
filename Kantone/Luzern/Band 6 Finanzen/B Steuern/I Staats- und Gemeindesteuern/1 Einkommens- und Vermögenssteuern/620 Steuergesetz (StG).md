@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2014-01-01"
+version_date: "2014-02-09"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 620 Steuergesetz 
 
-## vom 22. November 1999* (Stand 1. Januar 2014)
+## vom 22. November 1999* (Stand 9. Februar 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_januar_2014-1],[^vom_22_november_1999_stand_1_januar_2014-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_9_februar_201-1],[^vom_22_november_1999_stand_9_februar_201-2]
 
 beschliesst:
 
-[^vom_22_november_1999_stand_1_januar_2014-1]: GR 1999 405
-[^vom_22_november_1999_stand_1_januar_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_22_november_1999_stand_9_februar_201-1]: GR 1999 405
+[^vom_22_november_1999_stand_9_februar_201-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## A. Staatssteuern
 
@@ -1032,11 +1032,11 @@ Kapital- und Aufwertungsgewinne auf Beteiligungen
 
 <sup>1</sup> Zum Ertrag aus Beteiligungen gehören unter Vorbehalt von Absatz 2 und 3 auch die Kapitalgewinne auf diesen Beteiligungen, die Erlöse aus den dazugehörigen Bezugsrechten sowie die Buchgewinne infolge Aufwertung gemäss Artikel 670 OR.
 
-<sup>2</sup> Kapitalgewinne und Buchgewinne infolge Aufwertung gemäss Artikel 670 OR werden bei der Berechnung der Ermässigung gemäss § 82 nur berücksichtigt, a. soweit der Erlös oder die Aufwertung die Gestehungskosten übersteigt, b. wenn die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf mindestens 10 Prozent des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz der veräussernden Kapitalgesellschaft oder Genossenschaft war; fällt die Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, kann die Ermässigung für jeden folgenden Veräusserungsgewinn nur bean-
+<sup>2</sup> Kapitalgewinne und Buchgewinne infolge Aufwertung gemäss Artikel 670 OR werden bei der Berechnung der Ermässigung gemäss § 82 nur berücksichtigt, a. soweit der Erlös oder die Aufwertung die Gestehungskosten übersteigt, b. wenn die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf mindestens 10 Prozent des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz der veräussernden Kapitalgesellschaft oder Genossenschaft war; fällt die Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, kann die Ermässigung für jeden folgenden Veräusserungsgewinn nur
 
 <sup>89</sup> <sup>Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2011 (G 2009 321).</sup> 40
 
-sprucht werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem Verkauf einen Verkehrswert von mindestens 1 Million Franken hatten<sup>90</sup>.
+beansprucht werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem Verkauf einen Verkehrswert von mindestens 1 Million Franken hatten<sup>90</sup>.
 
 <sup>3</sup> Die Gestehungskosten werden um die vorgenommenen Abschreibungen herabgesetzt, soweit diese eine Kürzung der Ermässigung gemäss § 82 Absatz 4 zur Folge hatten. Nach einer Aufwertung gemäss Artikel 670 OR werden die Gestehungskosten entsprechend erhöht. Bei Beteiligungen, die bei einer erfolgsneutralen Umstrukturierung zu Buchwerten übertragen worden sind, wird auf die ursprünglichen Gestehungskosten abgestellt.
 
@@ -2536,63 +2536,13 @@ Kirchensteuer
 
 <sup>4</sup> Bestehen in einer Einwohnergemeinde mehrere Kirchgemeinden verschiedener Konfessionen, sind die von den juristischen Personen zu entrichtenden Kirchensteuern unter die beteiligten Kirchgemeinden im Verhältnis der Konfessionsangehörigen aufzuteilen. Die juristischen Personen mit konfessionellem Zweck können nur von der Kirchgemeinde ihrer Konfession besteuert werden.
 
-## III. Liegenschaftssteuer
+…[^art_240-1]
 
-## 1. Steuerhoheit
+[^art_240-1]: Der Abschnitt «III. Liegenschaftssteuer» mit den dazugehörigen §§ 241–246a und Zwischentiteln wurde durch die Volksabstimmung vom 9. Februar 2014 aufgehoben. Die Aufhebung trat am 9. Februar 2014 in Kraft (G 2014 38). 
 
-### § 241 <a id="art-241"></a>
+## §§ 241–246a[^241_246a159-1]
 
-Die Einwohnergemeinden erheben ausser den in Spezialgesetzen vorgesehenen Steuern und Abgaben auf den in ihrem Gebiet gelegenen Grundstücken eine Liegenschaftssteuer.
-
-## 2. Bestand und Umfang der Steuerpflicht
-
-### § 242 <a id="art-242"></a>
-
-92
-
-vor dem Vertragsabschluss liegenden Zeitpunkt vereinbart, ist für die Zurechnung der Zeitpunkt des Vertragsabschlusses massgebend.
-
-<sup>3</sup> Bei Personengesamtheiten ohne juristische Persönlichkeit sind die einzelnen Teilhaberinnen und Teilhaber im Verhältnis ihrer Anteilsberechtigung am Grundstück steuerpflichtig. Die Kollektiv- und Kommanditgesellschaften sowie die Erbengemeinschaften im Sinn von § 17 Absatz 2 haften neben den Teilhaberinnen und Teilhabern solidarisch für die Liegenschaftssteuer.
-
-### § 243 <a id="art-243"></a>
-
-Steuerbefreiung Von der Liegenschaftssteuer sind nur befreit a. die Grundstücke des Bundes, soweit das Bundesrecht die Besteuerung ausschliesst, b. die Grundstücke des Kantons und seiner Anstalten, soweit sie zu dem gemäss § 70 Absatz 1b steuerbefreiten Vermögen gehören, c. die Grundstücke der Einwohner- und der Kirchgemeinden sowie der Gemeindeverbände, soweit sie zu deren gemäss § 70 Absatz 1c und d steuerbefreiten Vermögen gehören,[^art_243-1] d. die Grundstücke der gemäss § 70 Absatz 1h und i von der Steuerpflicht befreiten juristischen Personen, soweit sie ausschliesslich den steuerbefreiten Zwecken gewidmet sind.
-
-[^art_243-1]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
-
-## 3. Steuerberechnung
-
-### § 244 <a id="art-244"></a>
-
-<sup>1</sup> Die Liegenschaftssteuer beträgt 0,5 Promille des Steuerwerts gemäss § 48.
-
-<sup>2</sup> Der Ertrag fällt zur einen Hälfte der Einwohnergemeinde und zur andern dem Staat zu.[^art_244-1]
-
-[^art_244-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
-
-## 4. Einsprache
-
-### 93
-
-#### § 245 <a id="art-245"></a>
-
-## 5. Revision
-
-### § 246 <a id="art-246"></a>
-
-<sup>1</sup> Ändert sich der Steuerwert gemäss § 48 nach Rechtskraft der Veranlagung infolge rückwirkender Inkraftsetzung des Katasterwertes wesentlich, ist die Veranlagung auf Antrag oder von Amtes wegen zu revidieren.
-
-<sup>2</sup> Für das Verfahren gelten die Bestimmungen über die Revision sinngemäss.
-
-## 6. Bezug[^6_bezug160-1]
-
-[^6_bezug160-1]: Eingefügt durch Änderung vom 25. Januar 2010, in Kraft seit dem 1. Januar 2013 (G 2010 57).
-
-### § 246a[^art_246a-1] <a id="art-246a"></a>
-
-Die Liegenschaftssteuer wird durch die Einwohnergemeinde bezogen, auf deren Gebiet das Grundstück liegt.
-
-[^art_246a-1]: Eingefügt durch Änderung vom 25. Januar 2010, in Kraft seit dem 1. Januar 2013 (G 2010 57).
+[^241_246a159-1]: Der Abschnitt «III. Liegenschaftssteuer» mit den dazugehörigen §§ 241–246a und Zwischentiteln wurde durch die Volksabstimmung vom 9. Februar 2014 aufgehoben. Die Aufhebung trat am 9. Februar 2014 in Kraft (G 2014 38). 
 
 ## D. Schlussbestimmungen
 
@@ -2600,47 +2550,24 @@ Die Liegenschaftssteuer wird durch die Einwohnergemeinde bezogen, auf deren Gebi
 
 ### § 247 <a id="art-247"></a>
 
-Der Regierungsrat erlässt eine Vollzugsverordnung.
+92
 
 ## II. Aufhebung und Änderung von Erlassen
 
 ### § 248 <a id="art-248"></a>
 
-94
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Steuergesetz vom 27. Mai 1946[^art_248-1], b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928[^art_248-2].
 
-### 95
+[^art_248-1]: G XIII 243 (SRL Nr. 620)
+[^art_248-2]: G XI 117 (SRL Nr. 186)
+
+### 93
 
 #### § 249 <a id="art-249"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang<sup>164</sup> geändert: a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911<sup>165</sup>, b. Übertretungsstrafgesetz vom 14. September 1976<sup>166</sup>, c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908<sup>167</sup>, d. Gesetz über die Handänderungssteuer vom 28. Juni 1983<sup>168</sup>, e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961<sup>169</sup>, f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988<sup>170</sup>, g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987<sup>171</sup>, h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996<sup>172</sup>, i. Gesetz über den Feuerschutz vom 5. November 1957<sup>173</sup>, k. Energiegesetz vom 7. März 1989<sup>174</sup>, l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995<sup>175</sup>, m. Gesetz über die Familienzulagen vom 10. März 1981<sup>176</sup>, n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961<sup>177</sup>.
+n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961[^art_249-1].
 
-<sup>164</sup> <sup>Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuerge-</sup> setz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
-
-<sup>165</sup> <sup>SRL Nr. 200</sup>
-
-<sup>166</sup> <sup>SRL Nr. 300</sup>
-
-<sup>167</sup> <sup>SRL Nr. 630</sup>
-
-<sup>168</sup> <sup>SRL Nr. 645</sup>
-
-<sup>169</sup> <sup>SRL Nr. 647</sup>
-
-<sup>170</sup> <sup>SRL Nr. 861</sup>
-
-<sup>171</sup> <sup>SRL Nr. 610</sup>
-
-<sup>172</sup> <sup>SRL Nr. 650</sup>
-
-<sup>173</sup> <sup>SRL Nr. 740</sup>
-
-<sup>174</sup> <sup>SRL Nr. 773</sup>
-
-<sup>175</sup> <sup>SRL Nr. 866</sup>
-
-<sup>176</sup> <sup>SRL Nr. 885</sup>
-
-<sup>177</sup> <sup>SRL Nr. 626</sup>
+[^art_249-1]: SRL Nr. 626
 
 ## III. Übergangsbestimmungen
 
@@ -2661,7 +2588,9 @@ Das neue Recht findet erstmals Anwendung auf die im Kalenderjahr 2001 zu Ende ge
 
 ### § 253 <a id="art-253"></a>
 
-96
+94
+
+<sup>2</sup> Den Leistungen der steuerpflichtigen Person im Sinn von Absatz 1 Ziffern 1 und 2 sind die Leistungen von Angehörigen gleichgestellt; dasselbe gilt für die Leistungen von Dritten, wenn die steuerpflichtige Person den Versicherungsanspruch durch Erbgang, Vermächtnis oder Schenkung erworben hat.
 
 ### § 254[^art_254-1] <a id="art-254"></a>
 
@@ -2689,11 +2618,13 @@ Für Renten, die aufgrund einer vor dem 1. Januar 2001 ohne Besteuerung des Liqu
 
 ### § 258 <a id="art-258"></a>
 
-97
+95
 
-<sup>3</sup> Bussen von Erbinnen und Erben nach § 215 sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden. Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen Person gelöscht.<sup>183</sup>
+<sup>2</sup> Bussen wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung werden für Steuerperioden, die vor dem 1. Januar 2001 enden, nach altem Recht festgesetzt, sofern das neue Recht für die betroffene Person nicht milder ist. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach altem Recht noch nicht eingetreten ist.
 
-### § 258a<sup>184</sup> Nachsteuer bei Erbgängen <a id="art-258a"></a>
+<sup>3</sup> Bussen von Erbinnen und Erben nach § 215 sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden. Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen Person gelöscht.<sup>181</sup>
+
+### § 258a<sup>182</sup> Nachsteuer bei Erbgängen <a id="art-258a"></a>
 
 Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige vom 20. März 2008 eröffnet wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht anwendbar.
 
@@ -2705,11 +2636,13 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 <sup>2</sup> Für Beteiligungen, die vor dem 1. Januar 1997 im Besitz der Kapitalgesellschaft oder der Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten (§ 76 Abs. 4 und § 83).
 
-<sup>3</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften, welche vor dem 1. Januar 1997 in ihrem Besitz war, auf eine ausländische Konzerngesellschaft, wird die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligung. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinn dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
+<sup>3</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften, welche vor dem 1. Januar 1997 in ihrem Besitz war, auf eine ausländische Konzerngesellschaft, wird die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligung. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräus-
 
-<sup>183</sup> <sup>Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).</sup>
+<sup>181</sup> <sup>Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).</sup>
 
-<sup>184</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup> 98
+<sup>182</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup> 96
+
+sert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinn dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 
 <sup>4</sup> Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet, wird die Gewinnsteuer für dieses Geschäftsjahr nach neuem Recht festgesetzt.
 
@@ -2721,21 +2654,21 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 <sup>2</sup> Der Abzug der in den Jahren 1999 und 2000 angefallenen ausserordentlichen Aufwendungen erfolgt von den der Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
 
-## ...[^185-1]
+## ...[^183-1]
 
-[^185-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^183-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 261[^art_261-1] <a id="art-261"></a>
 
 [^art_261-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
-## ...[^187-1]
+## ...[^185-1]
 
-[^187-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^185-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 262[^art_262-1] <a id="art-262"></a>
 
-99
+97
 
 [^art_262-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
@@ -2743,13 +2676,13 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 ### § 263 <a id="art-263"></a>
 
-Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum<sup>189</sup>.
+Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum<sup>187</sup>.
 
 Luzern, 22. November 1999
 
 Im Namen des Grossen Rates Der Präsident: Ruedi Lustenberger Der Staatsschreiber: Viktor Baumeler
 
-<sup>189</sup> <sup>Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).</sup> III. Berechnungstabelle zu § 57 des Steuergesetzes
+<sup>187</sup> <sup>Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).</sup> III. Berechnungstabelle zu § 57 des Steuergesetzes
 
 Einkommenssteuertarif für Alleinstehende
 
