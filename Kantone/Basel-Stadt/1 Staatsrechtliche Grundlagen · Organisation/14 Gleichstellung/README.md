@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [140.100](140.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann%20%28EG%20GIG%29.md) | Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann | EG GIG | 1999-10-31 | 2011-01-01 |
+| [140.100](140.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann%20%28EG%20GIG%29.md) | Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann | EG GIG | 1999-10-31 | 2014-02-10 |
