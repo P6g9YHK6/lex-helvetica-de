@@ -4,7 +4,7 @@ nr: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 short: "Veterinärverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.2"
-version_date: "2014-01-01"
+version_date: "2014-02-11"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "1997-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Veterinärverordnung)
 
-Vom 17.09.2013 (Stand 01.01.2014)
+Vom 17.09.2013 (Stand 11.02.2014)
 
 Der Regierungsrat,
 
@@ -227,6 +227,15 @@ verordnet:
 
 <sup>1</sup> Der Hund muss die Prüfung spätestens am Ende des zweiten Lebensjahres bestanden haben. Ist dies nicht der Fall, prüft der Kantonstierarzt oder die Kantonstierärztin, ob die Haltung des Hundes unter Auflagen zum Schutz der Allgemeinheit bewilligt werden kann. Andernfalls wird die Bewilligung verweigert.
 
+### Art. 25a Geltungsbereich der Leinen- und Maulkorbpflicht für Hunde auswärtiger Halter <a id="art-25a"></a>
+
+<sup>1</sup> Die Leinen- und Maulkorbpflicht gemäss Artikel 31 Absatz 2 des Gesetzes entfällt, wenn die auswärtigen Halter oder Halterinnen:
+
+- a. von Hunden gemäss Artikel 19 Buchstaben a–f sowie Mischlingen mit Anteilen der betreffenden Rassen über eine Erlaubnis des kantonstierärztlichen Dienstes zum freien Ausführen verfügen; eine solche Erlaubnis wird Haltern und Halterinnen erteilt, welche die persönlichen Voraussetzungen gemäss Artikel 21 Absatz 2 erfüllen und eine Prüfung gemäss Artikel 24 bestanden haben oder über eine Halterbewilligung eines andern Kantons verfügen; zur Gesuchstellung sind die Unterlagen gemäss Artikel 23 einzureichen;
+- b. von Hunden gemäss Artikel 19 Buchstaben g–l und deren Mischlingen eine Prüfung gemäss Artikel 24 bestanden haben oder über eine Halterbewilligung eines anderen Kantons verfügen.
+
+<sup>2</sup> Die entsprechenden Nachweise sind stets mitzuführen und auf Verlangen den zur Kontrolle befugten Personen vorzuweisen.
+
 ### Art. 26 Melde- und Registrierstelle; Vereinbarung <a id="art-26"></a>
 
 <sup>1</sup> Als Melde- und Registrierstelle für Hunde wird die Animal Identity Service AG (ANIS), Bern, bezeichnet.
@@ -395,6 +404,7 @@ SBE 2013 35
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 17.09.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 35 |
+| 11.02.2014 | 11.02.2014 | Art. 25a | eingefügt | SBE 2014 04 |
 | 22.04.2014 | 01.01.2014 | Art. 13 Abs. 1, a. | geändert | SBE 2014 11 |
 | 22.04.2014 | 01.01.2014 | Art. 13 Abs. 1, b. | geändert | SBE 2014 11 |
 | 22.04.2014 | 01.01.2014 | Art. 13 Abs. 1, c. | geändert | SBE 2014 11 |
