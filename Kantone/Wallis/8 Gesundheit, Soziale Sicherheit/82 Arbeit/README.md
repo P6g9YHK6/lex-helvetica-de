@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,5 @@
 | [823.1](823.1%20Ausf%C3%BChrungsgesetz%20zum%20Entsendegesetz%20und%20zum%20Bundesgesetz%20gegen%20die%20Schwarzarbeit%20%28AGEntsGBGSA%29.md) | Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit | AGEntsGBGSA | 2005-05-01 | 2007-04-01 |
 | [823.100](823.100%20Verordnung%20zum%20Ausf%C3%BChrungsgesetz%20zum%20Entsendegesetz%20und%20zum%20Bundesgesetz%20gegen%20die%20Schwarzarbeit.md) | Verordnung zum Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit |  | 2008-01-01 | 2008-01-01 |
 | [823.150](823.150%20Beschluss%20%C3%BCber%20die%20Kontrollkosten%20und%20Geb%C3%BChren%20betreffend%20die%20entsandten%20Arbeitnehmer%E2%80%A6.md) | Beschluss über die Kontrollkosten und Gebühren betreffend die entsandten Arbeitnehmer und die Schwarzarbeit |  | 2010-11-03 | 2010-11-03 |
-| [823.210](823.210%20Beschluss%20betreffend%20Zuteilung%20ausl%C3%A4ndischer%20Arbeitskr%C3%A4fte.md) | Beschluss betreffend Zuteilung ausländischer Arbeitskräfte |  | 1982-11-01 | 1982-11-01 |
 | [823.33](823.33%20Gesetz%20%C3%BCber%20die%20Bildung%20steuerbeg%C3%BCnstigter%20Arbeitsbeschaffungsreserven.md) | Gesetz über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven |  | 1989-01-01 | 1989-01-01 |
 | [823.330](823.330%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Bildung%20steuerbeg%C3%BCnstigter%20Arbeitsbeschaffungsreserven.md) | Ausführungsreglement zum Gesetz über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven |  | 1989-11-29 | 1989-11-29 |
