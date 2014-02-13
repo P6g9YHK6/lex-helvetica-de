@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [813](813%20Gesetz%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 1989-01-01 | 2010-01-01 |
-| [814](814%20Gesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schwarzarbeit%20%28GSA%29.md) | Gesetz über die Bekämpfung der Schwarzarbeit | GSA | 2008-01-01 | 2011-01-01 |
+| [814](814%20Gesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schwarzarbeit%20%28GSA%29.md) | Gesetz über die Bekämpfung der Schwarzarbeit | GSA | 2008-01-01 | 2014-02-14 ([BL 2014.015](https://bl.clex.ch/api/de/change_documents/file_dictionaries/19/pdf_file)) |
 | [814.11](814.11%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schwarzarbeit%20%28VSA%29.md) | Verordnung über die Bekämpfung der Schwarzarbeit | VSA | 2004-02-01 | 2009-01-01 |
 | [815.11](815.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20in%20die%20Schweiz%20entsandten%20Arbeitnehmerinnen%E2%80%A6%20%28VEntsG%29.md) | Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer | VEntsG | 2004-02-01 | 2009-01-01 |
