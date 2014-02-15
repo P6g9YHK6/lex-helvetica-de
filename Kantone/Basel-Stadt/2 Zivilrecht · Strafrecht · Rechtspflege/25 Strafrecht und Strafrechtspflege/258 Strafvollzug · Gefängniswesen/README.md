@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [258.100](258.100%20Gesetz%20%C3%BCber%20die%20Begnadigung%20%28Begnadigungsgesetz%29.md) | Gesetz über die Begnadigung | Begnadigungsgesetz | 2005-01-01 | 2013-05-26 |
 | [258.200](258.200%20Gesetz%20%C3%BCber%20den%20Vollzug%20der%20Strafurteile%20%28Strafvollzugsgesetz%29.md) | Gesetz über den Vollzug der Strafurteile | Strafvollzugsgesetz | 2008-03-01 | 2011-01-01 |
-| [258.210](258.210%20Verordnung%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen%20%28Strafvollzugsverordnung%2C%20StVV%29.md) | Verordnung über den Vollzug von Strafen und Massnahmen | Strafvollzugsverordnung, StVV | 2010-01-24 | 2010-01-24 |
+| [258.210](258.210%20Verordnung%20%C3%BCber%20den%20Justizvollzug%20%28Justizvollzugsverordnung%2C%20JVV%29.md) | Verordnung über den Justizvollzug | Justizvollzugsverordnung, JVV | 2010-01-24 | 2014-02-16 |
 | [258.300](258.300%20Konkordat%20der%20Kantone%20der%20Nordwest-%20und%20Innerschweiz%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen |  | 1960-07-01 | 2008-01-01 |
 | [258.400](258.400%20Gesetz%20%C3%BCber%20den%20Vollzug%20von%20jugendstrafrechtlichen%20Sanktionen%20%28Jugendstrafvollzugsgesetz%2C%20JStVG%29.md) | Gesetz über den Vollzug von jugendstrafrechtlichen Sanktionen | Jugendstrafvollzugsgesetz, JStVG | 2011-01-01 | 2011-01-01 |
 | [258.450](258.450%20Verordnung%20%C3%BCber%20die%20finanzielle%20Beteiligung%20von%20verurteilten%20Personen%20und%20Eltern%E2%80%A6.md) | Verordnung über die finanzielle Beteiligung von verurteilten Personen und Eltern an jugendstrafrechtlichen Sanktionen |  | 2011-01-01 | 2011-01-01 |
