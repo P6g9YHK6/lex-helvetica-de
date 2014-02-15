@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,3 @@
 | [258.450](258.450%20Verordnung%20%C3%BCber%20die%20finanzielle%20Beteiligung%20von%20verurteilten%20Personen%20und%20Eltern%E2%80%A6.md) | Verordnung über die finanzielle Beteiligung von verurteilten Personen und Eltern an jugendstrafrechtlichen Sanktionen |  | 2011-01-01 | 2011-01-01 |
 | [258.500](258.500%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Zug%20zur%20Errichtung%20und%20zum%20Betrieb%20einer%E2%80%A6%20%28Kanton%20Zug%29.md) | Vertrag zwischen den Kantonen Basel-Stadt und Zug zur Errichtung und zum Betrieb einer gemeinsamen Strafanstalt im Bostadel (Kanton Zug) |  | 1990-12-01 | 1990-12-01 |
 | [258.600](258.600%20Konvention%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20der%20Stiftung%20Schweizerisches%20Ausbildungszentrum%E2%80%A6.md) | Konvention zwischen dem Kanton Basel-Stadt und der Stiftung Schweizerisches Ausbildungszentrum für das Strafvollzugspersonal betreffend Regelung der Kantonsbeiträge an die Kosten des Schweizerischen Ausbildungszentrums |  | 1980-01-03 | 1980-01-03 |
-| [258.800](258.800%20Verordnung%20%C3%BCber%20das%20Ausschaffungsgef%C3%A4ngnis.md) | Verordnung über das Ausschaffungsgefängnis |  | 2000-11-23 | 2012-01-01 |
-| [258.900](258.900%20Verordnung%20%C3%BCber%20das%20Untersuchungsgef%C3%A4ngnis.md) | Verordnung über das Untersuchungsgefängnis |  | 2000-11-23 | 2013-01-01 |
