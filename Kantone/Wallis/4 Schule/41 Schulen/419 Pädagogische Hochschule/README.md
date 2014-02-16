@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [419.106](419.106%20Allgemeines%20Reglement%20%C3%BCber%20die%20Zusatzausbildungen.md) | Allgemeines Reglement über die Zusatzausbildungen |  | 2004-08-02 | 2004-08-02 |
 | [419.107](419.107%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20der%20Lehrpersonen%20an%20den%20Schulen%20der%20Sekundarstufe%E2%80%A6%20%28VBBLK%29.md) | Verordnung über die Berufsbildung der Lehrpersonen an den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II | VBBLK | 2008-03-01 | 2013-08-01 |
 | [419.108](419.108%20Studienreglement%20der%20nebenberuflichen%20Studieng%C3%A4nge%20f%C3%BCr%20die%20Lehrt%C3%A4tigkeit%20an%20den%20Schulen%E2%80%A6.md) | Studienreglement der nebenberuflichen Studiengänge für die Lehrtätigkeit an den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II (Maturitätsschulen) der Pädagogischen Hochschule Wallis |  | 2009-08-01 | 2013-08-01 |
+| [419.109](419.109%20Reglement%20%C3%BCber%20die%20Besoldung%20der%20externen%20Auftragnehmer%20durch%20die%20P%C3%A4dagogische%20Hochschule%20Wallis.md) | Reglement über die Besoldung der externen Auftragnehmer durch die Pädagogische Hochschule Wallis |  | 2014-02-17 | 2014-02-17 |
 | [419.20](419.20%20Gesetz%20zur%20Schaffung%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%20und%20Soziale%20Arbeit%20%28FHW-GS%29.md) | Gesetz zur Schaffung der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) |  | 2002-10-01 | 2002-10-01 |
 | [419.200](419.200%20Studienreglement%20f%C3%BCr%20die%20Studieng%C3%A4nge%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%20und%20Soziale%20Arbeit.md) | Studienreglement für die Studiengänge der Fachhochschule Wallis für Gesundheit und Soziale Arbeit |  | 2006-08-01 | 2013-09-16 |
 | [419.201](419.201%20Reglement%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20des%20Personals%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%E2%80%A6%20%28FHW-GS%29.md) | Reglement über das Dienstverhältnis des Personals der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) |  | 2004-10-01 | 2004-10-01 |
