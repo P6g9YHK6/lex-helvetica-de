@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -27,4 +27,5 @@
 | [154.28](154.28%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20elektronischen%20Ger%C3%A4ten%20und%20elektronischen%20Kommunikationsmitteln%E2%80%A6.md) | Verordnung über die Benutzung von elektronischen Geräten und elektronischen Kommunikationsmitteln im Arbeitsverhältnis |  | 2003-05-24 | 2010-07-01 ([ZG 30/125](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/594/pdf_file)) |
 | [154.29](154.29%20Reglement%20%C3%BCber%20die%20Nutzung%20von%20Telefonger%C3%A4ten%20in%20der%20kantonalen%E2%80%A6%20%28Telefonnutzungsverordnung%2C%20TNV%29.md) | Reglement über die Nutzung von Telefongeräten in der kantonalen Verwaltung | Telefonnutzungsverordnung, TNV | 2010-07-01 | 2010-07-01 ([ZG 30/128](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/597/pdf_file)) |
 | [154.31](154.31%20Gesetz%20%C3%BCber%20die%20Zuger%20Pensionskasse%20%28Pensionskassengesetz%2C%20PKG%29.md) | Gesetz über die Zuger Pensionskasse | Pensionskassengesetz, PKG | 1998-04-01 | 2014-01-01 ([ZG 2013/065](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2256/pdf_file)) |
+| [154.312](154.312%20Anforderungsprofil%20f%C3%BCr%20die%20vom%20Regierungsrat%20gew%C3%A4hlten%20Mitglieder%20des%20Vorstands%20der%20Zuger%E2%80%A6.md) | Anforderungsprofil für die vom Regierungsrat gewählten Mitglieder des Vorstands der Zuger Pensionskasse |  | 2014-02-22 | 2014-02-22 ([ZG 2014/006](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2273/pdf_file)) |
 | [154.51](154.51%20Kantonsratsbeschluss%20betreffend%20Gew%C3%A4hrleistung%20der%20Sicherheit%20der%20kantonalen%20Beh%C3%B6rden%E2%80%A6.md) | Kantonsratsbeschluss betreffend Gewährleistung der Sicherheit der kantonalen Behörden, der kantonalen Verwaltung und der Gerichte |  | 2003-06-28 | 2007-09-08 ([ZG 29/61](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/303/pdf_file)) |
