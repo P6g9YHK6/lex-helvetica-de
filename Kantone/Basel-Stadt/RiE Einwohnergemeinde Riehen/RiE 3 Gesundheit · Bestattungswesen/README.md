@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [RiE 332.400](RiE%20332.400%20Ordnung%20f%C3%BCr%20das%20Gesundheitszentrum%20Riehen.md) | Ordnung für das Gesundheitszentrum Riehen |  | 2010-01-01 | 2010-01-01 |
 | [RiE 350.100](RiE%20350.100%20Reglement%20betreffend%20die%20Vergabe%20von%20Beitr%C3%A4gen%20im%20Bereich%20Gesundheit%20und%20Soziales.md) | Reglement betreffend die Vergabe von Beiträgen im Bereich Gesundheit und Soziales |  | 2013-01-01 | 2013-01-01 |
 | [RiE 365.100](RiE%20365.100%20Beschluss%20des%20Einwohnerrates%20betreffend%20Festsetzung%20der%20Hundesteuer.md) | Beschluss des Einwohnerrates betreffend Festsetzung der Hundesteuer |  | 1998-04-01 | 1998-04-01 |
+| [RiE 370.700](RiE%20370.700%20Reglement%20f%C3%BCr%20die%20Ben%C3%BCtzung%20des%20Naturbads%20der%20Gemeinde%20Riehen%20%28Naturbadreglement%29.md) | Reglement für die Benützung des Naturbads der Gemeinde Riehen | Naturbadreglement | 2014-02-23 | 2014-02-23 |
 | [RiE 390.880](RiE%20390.880%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20einerseits%20und%20der%20Einwohnergemeinde%20Riehen%20anderseits%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt einerseits und der Einwohnergemeinde Riehen anderseits betreffend den Gottesacker Riehen |  | 1982-07-01 | 1982-07-01 |
 | [RiE 390.890](RiE%20390.890%20Reglement%20%C3%BCber%20die%20Bestattungen%20%28Bestattungsreglement%29.md) | Reglement über die Bestattungen. | Bestattungsreglement | 1997-05-18 | 1997-05-18 |
