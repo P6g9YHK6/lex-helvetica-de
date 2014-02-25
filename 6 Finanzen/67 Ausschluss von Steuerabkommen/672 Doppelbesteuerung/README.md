@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
@@ -44,6 +44,7 @@
 | [672.937.2](672.937.2%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Griechenland |  | 2011-12-27 | 2011-12-27 ([AS 2012 635](https://fedlex.data.admin.ch/eli/oc/2012/97)) |
 | [672.942.3](672.942.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Indien |  | 2011-10-07 | 2011-10-07 ([AS 2011 4615](https://fedlex.data.admin.ch/eli/oc/2011/660)) |
 | [672.946.3](672.946.3%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Japan |  | 2011-12-30 | 2011-12-30 ([AS 2011 6379](https://fedlex.data.admin.ch/eli/oc/2011/890)) |
+| [672.947.0](672.947.0%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Kasachstan |  | 2014-02-26 | 2014-02-26 ([AS 2014 639](https://fedlex.data.admin.ch/eli/oc/2014/140)) |
 | [672.951.8](672.951.8%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Zusatzabkommens%20zur%20%C3%84nderung%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Zusatzabkommens zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Luxemburg |  | 2010-11-19 | 2010-11-19 ([AS 2010 5691](https://fedlex.data.admin.ch/eli/oc/2010/806)) |
 | [672.951.80](672.951.80%20Bundesbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20des%20Doppelbesteuerungsabkommens%20mit%20Luxemburg.md) | Bundesbeschluss vom 23. Dezember 2011 über eine Ergänzung des Doppelbesteuerungsabkommens zwischen der Schweiz und Luxemburg |  | 2013-07-11 | 2013-07-11 ([AS 2013 2467](https://fedlex.data.admin.ch/eli/oc/2013/519)) |
 | [672.954.5](672.954.5%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Doppelbesteuerungsabkommens%20mit%20Malta.md) | Bundesbeschluss vom 16. März 2012 über die Genehmigung eines Doppelbesteuerungsabkommens zwischen der Schweiz und Malta |  | 2012-07-06 | 2012-07-06 ([AS 2012 4107](https://fedlex.data.admin.ch/eli/oc/2012/480)) |
