@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [481](481%20Strassenverkehrsgesetz%20Basel-Landschaft%20%28SVG%20BL%29.md) | Strassenverkehrsgesetz Basel-Landschaft | SVG BL | 2012-09-01 | 2012-09-01 |
 | [481.11](481.11%20Verordnung%20zum%20Strassenverkehrsgesetz%20Basel-Landschaft.md) | Verordnung zum Strassenverkehrsgesetz Basel-Landschaft |  | 2012-09-01 | 2012-09-01 |
 | [481.12](481.12%20Verordnung%20%C3%BCber%20Reklamen.md) | Verordnung über Reklamen |  | 1997-01-01 | 1997-01-01 |
+| [481.13](481.13%20Verordnung%20%C3%BCber%20den%20Online-Zugriff%20auf%20die%20Fahrzeugzulassungsdaten%20der%20Motorfahrzeugkontrolle.md) | Verordnung über den Online-Zugriff auf die Fahrzeugzulassungsdaten der Motorfahrzeugkontrolle |  | 2014-03-01 | 2014-03-01 ([BL 2014.014](https://bl.clex.ch/api/de/change_documents/file_dictionaries/10/pdf_file)) |
 | [481.15](481.15%20Regierungsratsverordnung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Regierungsratsverordnung über Ordnungsbussen im Strassenverkehr |  | 1980-10-01 | 2012-01-01 |
 | [481.16](481.16%20Verordnung%20%C3%BCber%20Betriebswegweiser%2C%20andere%20besondere%20Wegweiser%20und%20Hinweissignale.md) | Verordnung über Betriebswegweiser, andere besondere Wegweiser und Hinweissignale |  | 1997-01-01 | 2013-03-01 |
 | [481.5](481.5%20Vereinbarung%20betreffend%20die%20Motorfahrzeugpr%C3%BCfstation%20beider%20Basel.md) | Vereinbarung betreffend die Motorfahrzeugprüfstation beider Basel |  | 1979-01-09 | 1979-01-09 |
