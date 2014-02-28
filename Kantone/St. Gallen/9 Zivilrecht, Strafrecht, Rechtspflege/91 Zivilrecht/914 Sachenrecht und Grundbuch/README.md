@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [914.1](914.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 2003-07-01 | 2010-06-15 |
 | [914.11](914.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%E2%80%A6.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 2005-12-20 | 2005-12-20 |
+| [914.13](914.13%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28VGB%29.md) | Verordnung über das Grundbuch | VGB | 2014-03-01 | 2014-03-01 |
 | [914.31](914.31%20Grundbuchbereinigungsverordnung%20%28GBBV%29.md) | Grundbuchbereinigungsverordnung | GBBV | 1978-11-01 | 2007-10-30 |
 | [914.371](914.371%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20St.Gallen%20und%20Thurgau%20betreffend%20die%20Beurkundung%E2%80%A6.md) | Übereinkommen zwischen den Regierungen der Kantone St.Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen |  | 1938-11-29 | 1938-11-29 |
 | [914.372](914.372%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.Rh.%20und%20St.Gallen%20betreffend%E2%80%A6.md) | Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen |  | 1940-09-17 | 1941-03-24 |
