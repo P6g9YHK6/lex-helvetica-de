@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [821.0.1](821.0.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2001-01-01 | 2013-01-01 ([FR 2012_052](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3437/pdf_file)) |
+| [821.0.1](821.0.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2001-01-01 | 2014-03-01 ([FR 2013_106](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3829/pdf_file)) |
 | [821.0.11](821.0.11%20Reglement%20%C3%BCber%20Gesundheitsf%C3%B6rderung%20und%20Pr%C3%A4vention%20%28GPR%29.md) | Reglement über Gesundheitsförderung und Prävention | GPR | 2004-06-01 | 2012-01-01 ([FR 2010_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/511/pdf_file)) |
 | [821.0.12](821.0.12%20Verordnung%20%C3%BCber%20die%20Pflegeleistungserbringer%20%28PLV%29.md) | Verordnung über die Pflegeleistungserbringer | PLV | 2004-01-01 | 2010-04-01 ([FR 2010_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/149/pdf_file)) |
 | [821.0.121](821.0.121%20Reglement%20der%20%C3%84rztegesellschaft%20des%20Kantons%20Freiburg%20f%C3%BCr%20den%20%C3%A4rztlichen%20Bereitschaftsdienst%E2%80%A6.md) | Reglement der Ärztegesellschaft des Kantons Freiburg für den ärztlichen Bereitschaftsdienst im Kanton Freiburg |  | 2003-03-01 | 2008-02-01 |
