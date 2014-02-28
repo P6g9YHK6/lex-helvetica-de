@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [822.0.1](822.0.1%20Gesetz%20%C3%BCber%20das%20freiburger%20spital%20%28HFRG%29.md) | Gesetz über das freiburger spital | HFRG | 2003-01-01 | 2014-01-01 ([FR 2013_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3803/pdf_file)) |
+| [822.0.1](822.0.1%20Gesetz%20%C3%BCber%20das%20freiburger%20spital%20%28HFRG%29.md) | Gesetz über das freiburger spital | HFRG | 2003-01-01 | 2014-03-01 ([FR 2013_106](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3829/pdf_file)) |
 | [822.0.11](822.0.11%20Ausf%C3%BChrungsverordnung%20zum%20Spitalgesetz.md) | Ausführungsverordnung zum Spitalgesetz |  | 2005-01-01 | 2005-01-01 |
 | [822.0.13](822.0.13%20Verordnung%20%C3%BCber%20eine%20Entsch%C3%A4digung%20f%C3%BCr%20die%20%C3%9Cbernahme%20der%20Spitalverm%C3%B6gen%20durch%20das%20Freiburger%E2%80%A6.md) | Verordnung über eine Entschädigung für die Übernahme der Spitalvermögen durch das Freiburger Spitalnetz |  | 2007-11-01 | 2007-11-01 |
 | [822.0.21](822.0.21%20Verordnung%20%C3%BCber%20die%20Liste%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user.md) | Verordnung über die Liste der Spitäler und Geburtshäuser |  | 2005-08-01 | 2012-02-01 ([FR 2012_005](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3333/pdf_file)) |
