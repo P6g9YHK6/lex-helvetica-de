@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [941.1](941.1%20Verordnung%20%C3%BCber%20das%20Messwesen.md) | Verordnung über das Messwesen |  | 2006-05-01 | 2009-01-01 |
+| [941.1](941.1%20Verordnung%20%C3%BCber%20das%20Messwesen.md) | Verordnung über das Messwesen |  | 2006-05-01 | 2014-03-01 |
