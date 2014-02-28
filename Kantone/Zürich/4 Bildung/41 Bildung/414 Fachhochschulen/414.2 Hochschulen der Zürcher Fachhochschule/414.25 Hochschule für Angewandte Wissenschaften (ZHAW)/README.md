@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -22,7 +22,7 @@
 | [414.253.411](414.253.411%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20%C3%9Cbersetzen%20und%20Kommunikation%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge Übersetzen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2009-08-01 | 2011-01-01 |
 | [414.253.415](414.253.415%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Angewandte%20Linguistik%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2009-08-01 | 2014-02-01 |
 | [414.253.511](414.253.511%20Studienordnung%20f%C3%BCr%20den%20Bachelorstudiengang%20in%20Angewandter%20Psychologie%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Bachelorstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2009-08-01 | 2009-08-01 |
-| [414.253.515](414.253.515%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20in%20Angewandter%20Psychologie%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-10-01 | 2008-10-01 |
+| [414.253.515](414.253.515%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20in%20Angewandter%20Psychologie%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-10-01 | 2014-03-01 |
 | [414.253.611](414.253.611%20Studienordnung%20f%C3%BCr%20den%20Bachelorstudiengang%20Soziale%20Arbeit%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2011-08-01 | 2011-08-01 |
 | [414.253.615](414.253.615%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20in%20Sozialer%20Arbeit%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-10-01 | 2008-10-01 |
 | [414.253.711](414.253.711%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20des%20Departements%20Technik%20und%20Informatik%20%28School%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2009-08-01 | 2013-09-01 |
@@ -31,3 +31,4 @@
 | [414.253.815](414.253.815%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Business%20Administration%20%28Marketing%20und%20Public%20and%20Nonprofit%E2%80%A6.md) | Studienordnung für den Masterstudiengang Business Administration (Marketing und Public and Nonprofit Management) an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-11-01 | 2012-01-01 |
 | [414.253.825](414.253.825%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Banking%20and%20Finance%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-11-01 | 2012-02-01 |
 | [414.253.835](414.253.835%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Wirtschaftsinformatik%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2012-09-01 | 2012-09-01 |
+| [414.253.845](414.253.845%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Management%20and%20Law%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2014-03-01 | 2014-03-01 |
