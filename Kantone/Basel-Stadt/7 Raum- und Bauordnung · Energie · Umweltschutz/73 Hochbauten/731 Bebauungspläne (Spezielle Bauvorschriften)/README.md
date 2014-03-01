@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
+![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
 
 ## Erlasse
 
@@ -82,5 +82,6 @@
 | [731.150.205](731.150.205%20Bebauungsplan%20205%20-%20Basel%20Clarastrasse-Riehenring-Drahtzugstrasse%20%28Areal%20Claraturm%2C%20BP%20205%29.md) | Bebauungsplan 205: Basel Clarastrasse / Riehenring / Drahtzugstrasse (Areal Claraturm) | BP 205 | 2013-11-25 | 2013-11-25 |
 | [731.150.206](731.150.206%20Bebauungsplan%20206%20-%20Basel%20Gellertstrasse-Magnolienpark%20%28BP%20206%29.md) | Bebauungsplan 206: Basel Gellertstrasse / Magnolienpark | BP 206 | 2013-10-27 | 2013-10-27 |
 | [731.150.207](731.150.207%20Bebauungsplan%20207%20-%20Basel%20Gesamtrevision%20des%20Zonenplans%20der%20Stadt%20Basel%20%28BP%20207%29.md) | Bebauungsplan 207: Basel Gesamtrevision des Zonenplans der Stadt Basel | BP 207 | 2014-03-02 | 2014-03-02 |
+| [731.150.207.1](731.150.207.1%20Bebauungsplan%20207.1%20-%20Basel%20Stadtrandentwicklung%E2%80%A6%20%28Gebiet%20%C3%B6stlich%20der%20Burgfelderstrasse%2C%20BP%20207.1%29.md) | Bebauungsplan 207.1: Basel Stadtrandentwicklung Nordwest (Gebiet östlich der Burgfelderstrasse) | BP 207.1 | 2014-03-02 | 2014-03-02 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
