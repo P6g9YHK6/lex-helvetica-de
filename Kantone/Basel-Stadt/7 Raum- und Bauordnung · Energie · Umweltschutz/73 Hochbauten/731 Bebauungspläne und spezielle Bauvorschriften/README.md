@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
+![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
 
 ## Erlasse
 
@@ -85,5 +85,6 @@
 | [731.150.207.1](731.150.207.1%20Bebauungsplan%20207.1%20-%20Basel%20Stadtrandentwicklung%E2%80%A6%20%28Gebiet%20%C3%B6stlich%20der%20Burgfelderstrasse%2C%20BP%20207.1%29.md) | Bebauungsplan 207.1: Basel Stadtrandentwicklung Nordwest (Gebiet östlich der Burgfelderstrasse) | BP 207.1 | 2014-03-02 | 2014-03-02 |
 | [731.150.207.3](731.150.207.3%20Bebauungsplan%20207.3%20-%20Basel%20Siedlung%20Belforterstrasse%20%28Gebiet%20Hegenheimerstrasse%2C%20Theodor%E2%80%A6%20%28BP%20207.3%29.md) | Bebauungsplan 207.3: Basel Siedlung Belforterstrasse (Gebiet Hegenheimerstrasse, Theodor Herzl-Strasse, Michelbacherstrasse, Oltingerstrasse) | BP 207.3 | 2014-03-02 | 2014-03-02 |
 | [731.150.207.4](731.150.207.4%20Bebauungsplan%20207.4%20-%20Basel%20Siedlung%20Im%20langen%20Loh%20%28Gebiet%20Morgartenring%2C%20Wanderstrasse%E2%80%A6%20%28BP%20207.4%29.md) | Bebauungsplan 207.4: Basel Siedlung Im langen Loh (Gebiet Morgartenring, Wanderstrasse, Rigistrasse, Gottfried Keller-Strasse) | BP 207.4 | 2014-03-02 | 2014-03-02 |
+| [731.150.207.5](731.150.207.5%20Bebauungsplan%20207.5%20-%20Basel%20Spezielle%20Nutzungsvorschriften%20Freizeitgartenareale%20%28BP%20207.5%29.md) | Bebauungsplan 207.5: Basel Spezielle Nutzungsvorschriften Freizeitgartenareale | BP 207.5 | 2014-03-02 | 2014-03-02 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
