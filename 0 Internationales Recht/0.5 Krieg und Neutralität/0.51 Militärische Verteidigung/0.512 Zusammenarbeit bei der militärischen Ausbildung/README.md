@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -24,4 +24,5 @@
 | [0.512.163.62](0.512.163.62%20Abkommen%20mit%20der%20Regierung%20des%20Vereinigten%20K%C3%B6nigreichs%20der%20Niederlande%20betreffend%20milit%C3%A4rische%E2%80%A6%20%282007%29.md) | Abkommen vom 12. April 2007 zwischen dem Schweizerischen Bundesrat und der Regierung des Vereinigten Königreichs der Niederlande betreffend militärische Übungen, Ausbildung und Schulung |  | 2008-06-03 | 2008-06-03 ([AS 2008 3199](https://fedlex.data.admin.ch/eli/oc/2008/427)) |
 | [0.512.164.91](0.512.164.91%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Polen%20%C3%BCber%20die%20bilaterale%20Zusammenarbeit%20auf%20dem%20Gebiet%E2%80%A6%20%282012%29.md) | Abkommen vom 9. Juni 2012 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Polen über die bilaterale Zusammenarbeit auf dem Gebiet der militärischen Ausbildung |  | 2012-11-28 | 2012-11-28 ([AS 2012 6637](https://fedlex.data.admin.ch/eli/oc/2012/800)) |
 | [0.512.166.51](0.512.166.51%20Abkommen%20mit%20der%20Regierung%20der%20Russischen%20F%C3%B6deration%20%C3%BCber%20die%20bilaterale%20Zusammenarbeit%20auf%E2%80%A6%20%282011%29.md) | Abkommen vom 11. April 2011 zwischen dem Schweizerischen Bundesrat und der Regierung der Russischen Föderation über die bilaterale Zusammenarbeit auf dem Gebiet der militärischen Ausbildung |  | 2011-04-11 | 2011-04-11 ([AS 2011 3753](https://fedlex.data.admin.ch/eli/oc/2011/528)) |
+| [0.512.171.41](0.512.171.41%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Schweden%20%C3%BCber%20die%20bilaterale%20Zusammenarbeit%20auf%E2%80%A6%20%282014%29.md) | Abkommen vom 14. März 2014 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Schweden über die bilaterale Zusammenarbeit auf dem Gebiet der militärischen Ausbildung |  | 2014-03-14 | 2014-03-14 ([AS 2014 941](https://fedlex.data.admin.ch/eli/oc/2014/207)) |
 | [0.512.176.71](0.512.176.71%20Zusammenarbeitsabkommen%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Departement%20f%C3%BCr%20Verteidigung%E2%80%A6%20%282002%29.md) | Zusammenarbeitsabkommen vom 2. September 2002 zwischen dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Verteidigungsministerium der Ukraine |  | 2002-09-02 | 2002-09-02 ([AS 2003 2681](https://fedlex.data.admin.ch/eli/oc/2003/414)) |
