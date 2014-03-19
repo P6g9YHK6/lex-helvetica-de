@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [651.113](651.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Hegegemeinschaft.md) | Ausführungsbestimmungen über die Hegegemeinschaft |  | 1994-02-01 | 2007-08-01 ([OW OGS 2007, 026 - ABl 2007, 810](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/959/pdf_file)) |
 | [651.114](651.114%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20jagdlichen%20Schiessnachweis.md) | Ausführungsbestimmungen über den jagdlichen Schiessnachweis |  | 2005-04-01 | 2013-03-01 ([OW OGS 2013, 008 - ABl 2013, 374](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3851/pdf_file)) |
 | [651.115](651.115%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Hegejagd%20auf%20Steinwild.md) | Ausführungsbestimmungen über die Hegejagd auf Steinwild |  | 1991-05-21 | 1991-05-21 |
+| [651.150](651.150%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonalen%20Wildruhezonen.md) | Regierungsratsbeschluss über die kantonalen Wildruhezonen |  | 2014-03-20 | 2014-03-20 ([OW OGS 2014, 010 - ABl 2014, 571](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3905/pdf_file)) |
 | [651.2](651.2%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 1998-01-01 | 2011-01-01 ([OW OGS 2010, 002 - ABl 2010, 178](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/496/pdf_file)) |
 | [651.21](651.21%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2005-07-01 | 2011-01-01 ([OW OGS 2008, 070 - ABl 2008, 1498](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1098/pdf_file)) |
 | [651.211](651.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei.md) | Ausführungsbestimmungen über die Fischerei |  | 2003-01-01 | 2013-01-01 ([OW OGS 2012, 062 - ABl 2012, 1998](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3819/pdf_file)) |
