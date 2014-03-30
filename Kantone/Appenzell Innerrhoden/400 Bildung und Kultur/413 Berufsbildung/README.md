@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [413.910](413.910%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [413.911](413.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Fachschulvereinbarung.md) | Grossratsbeschluss betreffend den Beitritt zur interkantonalen Fachschulvereinbarung |  | 1999-06-14 | 1999-06-14 |
 | [413.920](413.920%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-01-01 | 2014-01-01 |
+| [413.921](413.921%20Grossratsbeschluss%20f%C3%BCr%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%E2%80%A6%20%28HFSV%29.md) | Grossratsbeschluss für den Beitritt zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-03-31 | 2014-03-31 |
