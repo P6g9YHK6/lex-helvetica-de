@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [632.421.0](632.421.0%20Verordnung%20%C3%BCber%20die%20Zollans%C3%A4tze%20f%C3%BCr%20Waren%20im%20Verkehr%20mit%20EU%E2%80%A6%20%28Freihandelsverordnung%201%29.md) | Verordnung vom 18. Juni 2008 über die Zollansätze für Waren im Verkehr mit EU- und EFTA-Mitgliedstaaten (Freihandelsverordnung 1) |  | 2008-08-01 | 2013-07-01 ([AS 2013 1879](https://fedlex.data.admin.ch/eli/oc/2013/410)) |
+| [632.421.0](632.421.0%20Verordnung%20%C3%BCber%20die%20Zollans%C3%A4tze%20f%C3%BCr%20Waren%20im%20Verkehr%20mit%20EU%E2%80%A6%20%28Freihandelsverordnung%201%29.md) | Verordnung vom 18. Juni 2008 über die Zollansätze für Waren im Verkehr mit EU- und EFTA-Mitgliedstaaten (Freihandelsverordnung 1) |  | 2008-08-01 | 2014-04-01 ([AS 2014 607](https://fedlex.data.admin.ch/eli/oc/2014/134)) |
