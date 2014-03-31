@@ -3,47 +3,27 @@ canton: "BL"
 nr: "311"
 title: "Finanzkontrollgesetz Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/311"
-version_date: "2009-07-01"
+version_date: "2014-04-01"
 type: "Gesetz"
 adopted: "2008-12-10"
 in_force_since: "2009-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Erlasstitel Finanzkontrollgesetz Basel-Landschaft
+# Finanzkontrollgesetz Basel-Landschaft
 
-SGS-Nr.
+Vom 10.12.2008 (Stand 01.04.2014)
 
-GS-Nr. 36.1117
+Der Landrat des Kantons Basel-Landschaft,
 
-Erlassdatum 10. Dezember 2008 (LRV 2008-052)
+gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
-In Kraft seit 1. Juli 2009
+beschliesst[^preamble-2]
 
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
+[^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 12. Februar 2009.
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-
-1
-
-## Finanzkontrollgesetz Basel-Landschaft
-
-Vom 10. Dezember 2008[^finanzkontrollgesetz_basel_landschaft-1]
-
-GS 36.1117
-
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
-
-<sup>2</sup> Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst
-
-[^finanzkontrollgesetz_basel_landschaft-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 12. Februar 2009.
-
-## A. Zweck, Stellung und Organisation
+## 1 Zweck, Stellung und Organisation
 
 ### § 1 Zweck <a id="art-1"></a>
 
@@ -65,9 +45,9 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
 
 <sup>1</sup> Die Finanzkontrolle ist organisatorisch dem Landrat, vertreten durch den Begleitausschuss Finanzkontrolle, zugeordnet.
 
-<sup>2</sup> Der Begleitausschuss besteht aus drei bis fünf Mitgliedern. 2
+<sup>2</sup> Der Begleitausschuss besteht aus 3 bis 5 Mitgliedern.
 
-Die Finanzkommission wählt zwei bis vier Mitglieder aus ihrer Mitte. Zudem gehört die Vorsteherin oder der Vorsteher der Finanz- und Kirchendirektion dem Begleitausschuss an.
+<sup>3</sup> Die Finanzkommission wählt 2 bis 4 Mitglieder aus ihrer Mitte. Zudem gehört die Vorsteherin oder der Vorsteher der Finanz- und Kirchendirektion dem Begleitausschuss an.
 
 <sup>4</sup> Die Finanzkommission erlässt ein Pflichtenheft für den Begleitausschuss.
 
@@ -115,7 +95,7 @@ Die Finanzkommission wählt zwei bis vier Mitglieder aus ihrer Mitte. Zudem geh�
 
 ### § 10 Revisionsstelle der Finanzkontrolle <a id="art-10"></a>
 
-Die Finanzkommission beauftragt eine externe Revisionsstelle mit der jährlichen Prüfung der Rechnung der Finanzkontrolle sowie mit einer periodischen Beurteilung ihrer Arbeitsqualität und -leistung.
+<sup>1</sup> Die Finanzkommission beauftragt eine externe Revisionsstelle mit der jährlichen Prüfung der Rechnung der Finanzkontrolle sowie mit einer periodischen Beurteilung ihrer Arbeitsqualität und -leistung.
 
 ### § 11 Geschäftsverkehr <a id="art-11"></a>
 
@@ -127,19 +107,28 @@ Die Finanzkommission beauftragt eine externe Revisionsstelle mit der jährlichen
 
 <sup>1</sup> Einsicht in die Revisionsberichte der Finanzkontrolle erhalten:
 
-a. die Finanz- und Geschäftsprüfungskommission des Landrates;
-
-b. die jeweils zuständigen landrätlichen Kommissionen;
-
-c. weitere landrätliche Kommissionen, falls der Bericht ihre Geschäftsbereiche betrifft;
-
-d. die kantonalen Mitglieder der interparlamentarischen Kommissionen, falls der Bericht ihre Geschäftsbereiche betrifft.
+- a. die Finanz- und Geschäftsprüfungskommission des Landrates;
+- b. die jeweils zuständigen landrätlichen Kommissionen;
+- c. weitere landrätliche Kommissionen, falls der Bericht ihre Geschäftsbereiche betrifft;
+- d. die kantonalen Mitglieder der interparlamentarischen Kommissionen, falls der Bericht ihre Geschäftsbereiche betrifft.
 
 <sup>2</sup> Die landrätlichen Kommissionen orientieren die Finanzkommission, das Büro des Landrates und den Regierungsrat resp. das Kantonsgericht über die der Finanzkontrolle erteilten Aufträge und die behandelten Geschäfte.
 
-<sup>3</sup> Die Finanzkontrolle orientiert die Finanzkommission über die wesentlichen Erkenntnisse aus den durchgeführten Prüfungen sowie über unzureichende Bemühungen um die Behebung von beanstandeten wesentlichen Mängeln. 4
+<sup>3</sup> Die Finanzkontrolle orientiert die Finanzkommission über die wesentlichen Erkenntnisse aus den durchgeführten Prüfungen sowie über unzureichende Bemühungen um die Behebung von beanstandeten wesentlichen Mängeln.
 
-## B. Aufgaben
+<sup>4</sup> Die Einsichtsrechte gemäss Absatz 1 und die Orientierungspflicht gemäss Absatz 3 gelten nicht für Revisionsberichte, die auf einem Mandat bei einer verwaltungsexternen Organisation beruhen.
+
+<sup>5</sup> Ist eine landrätliche Kommission Auftraggeberin, kann sie verlangen, dass die Einsicht gemäss Absatz 1 und die Orientierung gemäss Absatz 3 erst erfolgt, nachdem sie den Revisionsbericht beraten hat, längstens jedoch 3 Monate nach dem Zeitpunkt des Berichtsversands.
+
+### § 12a Einschränkung der Einsicht in Berichte und der Orientierungspflicht <a id="art-12a"></a>
+
+<sup>1</sup> Die Vorsteherin oder der Vorsteher der Finanzkontrolle kann, sofern überwiegende öffentliche Interessen bestehen, die Einsichtsrechte in Berichte und Orientierungspflichten der Finanzkontrolle einschränken.
+
+<sup>2</sup> In solchen Fällen konsultiert die Vorsteherin oder der Vorsteher der Finanzkontrolle vor seinem Entscheid den Begleitausschuss.
+
+<sup>3</sup> Nicht eingeschränkt werden dürfen die Einsichtsrechte der Präsidentinnen oder Präsidenten der Finanz- und der Geschäftsprüfungskommission sowie der Mitglieder des Regierungsrates.
+
+## 2 Aufgaben
 
 ### § 13 Inhalt der Finanzaufsicht <a id="art-13"></a>
 
@@ -153,21 +142,14 @@ d. die kantonalen Mitglieder der interparlamentarischen Kommissionen, falls der 
 
 <sup>1</sup> Der Finanzaufsicht durch die Finanzkontrolle unterliegen vorbehältlich Spezialbestimmungen in anderen Gesetzen:
 
-a. das Rechnungswesen des Landrates;
-
-b. der Ombudsman;
-
-c. die Datenschutz-Aufsichtsstelle;
-
-d. die Landeskanzlei;
-
-e. die Direktionen und deren Dienststellen;
-
-f. die richterlichen Behörden und die Strafverfolgungsbehörden;
-
-g. die Organisationen jeglicher Rechtsform und Personen ausserhalb der Kantonsverwaltung, denen der Kanton öffentliche Aufgaben überträgt, an denen er sich massgeblich beteiligt oder für welche er eine Staatsgarantie abgibt;
-
-h. die Empfänger von Abgeltungen und Finanzhilfen.
+- a. das Rechnungswesen des Landrates;
+- b. der Ombudsman;
+- c. die Datenschutz-Aufsichtsstelle;
+- d. die Landeskanzlei;
+- e. die Direktionen und deren Dienststellen;
+- f. die richterlichen Behörden und die Strafverfolgungsbehörden;
+- g. die Organisationen jeglicher Rechtsform und Personen ausserhalb der Kantonsverwaltung, denen der Kanton öffentliche Aufgaben überträgt, an denen er sich massgeblich beteiligt oder für welche er eine Staatsgarantie abgibt;
+- h. die Empfänger von Abgeltungen und Finanzhilfen.
 
 <sup>2</sup> Die Sozialversicherungsanstalt Basel-Landschaft, soweit sie Bundesaufgaben erfüllt, und die Basellandschaftliche Kantonalbank unterliegen nicht der Finanzaufsicht der Finanzkontrolle. Vorbehalten sind Aufträge, die kantonale Organe in Ausübung ihrer Oberaufsicht erteilen.
 
@@ -175,25 +157,19 @@ h. die Empfänger von Abgeltungen und Finanzhilfen.
 
 ### § 15 Allgemeine Aufgaben <a id="art-15"></a>
 
-<sup>1</sup> Die Finanzkontrolle unterstützt
+<sup>1</sup> Die Finanzkontrolle unterstützt:
 
-a. den Landrat und seine Kommissionen bei der Ausübung der Oberaufsicht über die Verwaltung, die Rechtspflege und die verwaltungsexternen Organisationen;
+- a. den Landrat und seine Kommissionen bei der Ausübung der Oberaufsicht über die Verwaltung, die Rechtspflege und die verwaltungsexternen Organisationen;
+- b. den Regierungsrat, die Direktionen, die Landeskanzlei und das Kantonsgericht bei der Ausübung bei der Dienstaufsicht.
 
-b. den Regierungsrat, die Direktionen, die Landeskanzlei und das Kantonsgericht bei der Ausübung bei der Dienstaufsicht.
+<sup>2</sup> Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushaltes insbesondere für:
 
-<sup>2</sup> Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushaltes insbesondere für 5
-
-a. die Prüfung der Staatsrechnung, der Fonds und Stiftungen (Zweckvermögen) und der unselbständigen öffentlich-rechtlichen Anstalten des Kantons;
-
-b. die Prüfung des internen Kontrollsystems;
-
-c. Managementprüfungen und Projektprüfungen;
-
-d. Prüfungen der Wirtschaftlichkeitsrechnungen und der Methode bei Wirkungsrechnungen;
-
-e. Prüfungen im Auftrage des Bundes;
-
-f. Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches Interesse besteht.
+- a. die Prüfung der Staatsrechnung, der Fonds und Stiftungen (Zweckvermögen) und der unselbständigen öffentlich-rechtlichen Anstalten des Kantons;
+- b. die Prüfung des internen Kontrollsystems;
+- c. Managementprüfungen und Projektprüfungen;
+- d. Prüfungen der Wirtschaftlichkeitsrechnungen und der Methode bei Wirkungsrechnungen;
+- e. Prüfungen im Auftrage des Bundes;
+- f. Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches Interesse besteht.
 
 <sup>3</sup> Die Finanzkontrolle ist befugt, sämtliche Beschlüsse und Verfügungen der richterlichen Behörden und der Strafverfolgungsbehörden, die den Finanzhaushalt des Kantons betreffen, zu überprüfen. Sie hat dabei die verfassungsmässige richterliche Unabhängigkeit zu beachten.
 
@@ -217,7 +193,7 @@ f. Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches I
 
 <sup>1</sup> Die Finanzkontrolle ist bei der Vergabe von Revisionsmandaten für verwaltungsexterne Organisationen beratend beizuziehen. Die Basellandschaftliche Kantonalbank und die Sozialversicherungsanstalt vergeben ihre Revisionsmandate ohne Konsultation der Finanzkontrolle.
 
-<sup>2</sup> Sie kann Revisionsmandate verwaltungsexterner Organisationen selbst übernehmen, an denen ein kantonales öffentliches Interesse besteht. 6
+<sup>2</sup> Sie kann Revisionsmandate verwaltungsexterner Organisationen selbst übernehmen, an denen ein kantonales öffentliches Interesse besteht.
 
 ### § 19 Prüfungsprogramm und Geschäftsbericht <a id="art-19"></a>
 
@@ -225,21 +201,20 @@ f. Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches I
 
 <sup>2</sup> Die Finanzkontrolle erstattet dem Landrat, dem Regierungsrat und dem Kantonsgericht jährlich einen Geschäftsbericht, in dem sie über den Umfang und die Schwerpunkte ihrer Prüfungstätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert.
 
-## C. Prüfungsverfahren und Berichterstattung
+## 3 Prüfungsverfahren und Berichterstattung
 
 ### § 20 Prüfungsverfahren <a id="art-20"></a>
 
-<sup>1</sup> Bevor die Finanzkontrolle einen Prüfungsbefund verabschiedet,
+<sup>1</sup> Bevor die Finanzkontrolle einen Prüfungsbefund verabschiedet:
 
-a. gibt sie der geprüften Einheit die Möglichkeit zur Stellungnahme;
-
-b. findet in der Regel eine Schlussbesprechung statt, zu welcher die geprüfte Einheit, die vorgesetzte Stelle sowie die zuständige Direktion, das Kantonsgericht oder die operative Gesamtleitung der verwaltungsexternen Organisation eingeladen wird.
+- a. gibt sie der geprüften Einheit die Möglichkeit zur Stellungnahme;
+- b. findet in der Regel eine Schlussbesprechung statt, zu welcher die geprüfte Einheit, die vorgesetzte Stelle sowie die zuständige Direktion, das Kantonsgericht oder die operative Gesamtleitung der verwaltungsexternen Organisation eingeladen wird.
 
 <sup>2</sup> Die Finanzkontrolle teilt ihren Prüfungsbefund der geprüften Einheit, deren vorgesetzter Stelle, der Auftrag gebenden Stelle, den Regierungsratmitgliedern oder dem Kantonsgericht schriftlich mit.
 
 ### § 21 Andere Beanstandungen <a id="art-21"></a>
 
-Nimmt die Finanzkontrolle grundsätzliche Probleme im Finanzgebaren oder generelle Mängel in der Organisation, der Verwaltungsführung, in der Aufgabenerfüllung, im Gesetzesvollzug oder in der Gesetzgebung wahr, bringt sie ihre Feststellungen der geprüften Einheit und der zuständigen Direktion, der Landeskanzlei, dem Kantonsgericht oder der operativen Gesamtleitung der verwaltungsexternen Organisation zur Kenntnis.
+<sup>1</sup> Nimmt die Finanzkontrolle grundsätzliche Probleme im Finanzgebaren oder generelle Mängel in der Organisation, der Verwaltungsführung, in der Aufgabenerfüllung, im Gesetzesvollzug oder in der Gesetzgebung wahr, bringt sie ihre Feststellungen der geprüften Einheit und der zuständigen Direktion, der Landeskanzlei, dem Kantonsgericht oder der operativen Gesamtleitung der verwaltungsexternen Organisation zur Kenntnis.
 
 ### § 22 Berichterstattung <a id="art-22"></a>
 
@@ -249,11 +224,9 @@ Nimmt die Finanzkontrolle grundsätzliche Probleme im Finanzgebaren oder generel
 
 <sup>3</sup> Werden keine, unzureichende oder bei wesentlichen Mängeln nicht fristgerechte Massnahmen eingeleitet, informiert die Finanzkontrolle den Regierungsrat beziehungsweise das Kantonsgericht, die Landeskanzlei oder die operative Gesamtleitung der verwaltungsexternen Organisation.
 
-<sup>4</sup> Stellt die Finanzkontrolle besondere Vorkommnisse oder Mängel von erheblicher finanzieller Bedeutung fest, orientiert sie umgehend die zuständige Direk- 7
+<sup>4</sup> Stellt die Finanzkontrolle besondere Vorkommnisse oder Mängel von erheblicher finanzieller Bedeutung fest, orientiert sie umgehend die zuständige Direktionsvorsteherin oder den zuständigen Direktionsvorsteher beziehungsweise die Landschreiberin oder den Landschreiber, das Kantonsgerichtspräsidium oder die operative Gesamtleitung der verwaltungsexternen Organisation sowie zusätzlich die Vorsteherin oder den Vorsteher der Finanz- und Kirchendirektion.
 
-tionsvorsteherin oder den zuständigen Direktionsvorsteher beziehungsweise die Landschreiberin oder den Landschreiber, das Kantonsgerichtspräsidium oder die operative Gesamtleitung der verwaltungsexternen Organisation sowie zusätzlich die Vorsteherin oder den Vorsteher der Finanz- und Kirchendirektion.
-
-## D. Weitere Verfahrensbestimmungen
+## 4 Weitere Verfahrensbestimmungen
 
 ### § 23 Strafbare Handlungen <a id="art-23"></a>
 
@@ -263,7 +236,7 @@ tionsvorsteherin oder den zuständigen Direktionsvorsteher beziehungsweise die L
 
 ### § 24 Laufende Verfahren <a id="art-24"></a>
 
-Bis zur endgültigen Erledigung einer Beanstandung und solange eine Prüfung der Finanzkontrolle nicht abgeschlossen ist, dürfen ohne Zustimmung des Regierungsrates resp. des Kantonsgerichts weder neue Verpflichtungen eingegangen noch Zahlungen geleistet werden, welche Gegenstand des Verfahrens bilden.
+<sup>1</sup> Bis zur endgültigen Erledigung einer Beanstandung und solange eine Prüfung der Finanzkontrolle nicht abgeschlossen ist, dürfen ohne Zustimmung des Regierungsrates resp. des Kantonsgerichts weder neue Verpflichtungen eingegangen noch Zahlungen geleistet werden, welche Gegenstand des Verfahrens bilden.
 
 ### § 25 Dokumentation <a id="art-25"></a>
 
@@ -277,9 +250,7 @@ Bis zur endgültigen Erledigung einer Beanstandung und solange eine Prüfung der
 
 <sup>1</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich der Personendaten aus den Datensammlungen der Direktionen und der Landeskanzlei abzurufen.
 
-<sup>2</sup> Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, 8
-
-erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten.
+<sup>2</sup> Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten.
 
 <sup>3</sup> Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern.
 
@@ -293,34 +264,45 @@ erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendate
 
 ### § 28 Meldung besonderer Vorkommnisse und Mängel <a id="art-28"></a>
 
-Besondere Vorkommnisse und Mängel von wesentlicher finanzieller Bedeutung sind auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
+<sup>1</sup> Besondere Vorkommnisse und Mängel von wesentlicher finanzieller Bedeutung sind auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
 
 ### § 29 Öffentlichkeit der Akten <a id="art-29"></a>
 
-Von den Akten der Finanzkontrolle sind einzig der Bestätigungsbericht zur Staatsrechnung und der Geschäftsbericht der Finanzkontrolle öffentlich.
+<sup>1</sup> Von den Akten der Finanzkontrolle sind einzig der Bestätigungsbericht zur Staatsrechnung und der Geschäftsbericht der Finanzkontrolle öffentlich.
 
-## E. Schlussbestimmungen
+## 5 Schlussbestimmungen
 
 ### § 30 Änderung des Finanzhaushaltsgesetzes <a id="art-30"></a>
 
-Das Finanzhaushaltsgesetz vom 18. Juni 1987[^art_30-1] wird wie folgt geändert: ...[^art_30-2]
+<sup>1</sup> Das Finanzhaushaltsgesetz vom 18. Juni 1987[^art_30-1] wird wie folgt geändert: ...[^art_30-2]
 
-[^art_30-1]: GS 29.492, SGS 310
+[^art_30-1]: GS 29.492, SGS [310](https://bl.clex.ch/data/310/de)
 [^art_30-2]: GS 36.1124
 
 ### § 31 Änderung des Landratsgesetzes <a id="art-31"></a>
 
-Das Gesetz vom 21. November 1994[^art_31-1] über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie folgt geändert: ...[^art_31-2]
+<sup>1</sup> Das Gesetz vom 21. November 1994[^art_31-1] über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie folgt geändert: ...[^art_31-2]
 
-[^art_31-1]: GS 32.58, SGS 131
+[^art_31-1]: GS 32.58, SGS [131](https://bl.clex.ch/data/131/de)
 [^art_31-2]: GS 36.1124
 
 ### § 32 Inkrafttreten <a id="art-32"></a>
 
-<sup>5</sup> Der Regierungsrat bestimmt das Inkrafttreten des Gesetzes . 9
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten des Gesetzes[^art_32-1].
 
-www.bl.ch/lex
+[^art_32-1]: Vom Regierungsrat am 9. Juni 2009 auf den 1. Juli 2009 in Kraft gesetzt.
 
-<sup>2</sup> GS 29.276, SGS 100
+Fundstelle: GS 36.1117
 
-<sup>5</sup> Vom Regierungsrat am 9. Juni 2009 auf den 1. Juli 2009 in Kraft gesetzt.
+## Anhänge
+
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2711)
+
+## Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 10.12.2008 | 01.07.2009 | Erlass | Erstfassung | GS 36.1117 |
+| 11.12.2013 | 01.04.2014 | § 12 Abs. 4 | eingefügt | GS 2014.024 |
+| 11.12.2013 | 01.04.2014 | § 12 Abs. 5 | eingefügt | GS 2014.024 |
+| 11.12.2013 | 01.04.2014 | § 12a | eingefügt | GS 2014.024 |
