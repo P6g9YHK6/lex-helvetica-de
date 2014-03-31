@@ -3,200 +3,155 @@ canton: "BL"
 nr: "223"
 title: "Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen"
 link: "https://bl.clex.ch/app/de/texts_of_law/223"
-version_date: "2011-01-01"
+version_date: "2014-04-01"
 type: "Gesetz"
 adopted: "1995-03-22"
 in_force_since: "2002-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1 2
+# Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen
 
-# Gesetz – die Veröffentlichung über die Zusammensetzung der Schlichtungsbehörde
+Vom 22.03.1995 (Stand 01.04.2014)
 
-und deren Zuständigkeit in Anwendung von Artikel 22 Absatz 2 VMWG .
+Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1 und 106 Absatz 3 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1] in Verbindung mit Artikel 3 der Schweizerischen Zivilprozessordnung[^preamble-2], beschliesst:[^preamble-3]
 
-## über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen
+[^preamble-1]: GS 29.276, SGS 100
+[^preamble-2]: SR 272
+[^preamble-3]: In der Volksabstimmung vom 25. Juni 1995 angenommen.
 
-### 1
-
-#### § 2 Vertretung der Interessensorganisationen in der Schlichtungskommission <a id="art-2"></a>
-
-Die Interessensorganisationen unterbreiten dem Regierungsrat Wahlvorschläge Vom 22. März 1995<sup>1</sup> für Mitglieder in die Schlichtungskommission. Der Regierungsrat nimmt aus dem Kreis der Vorgeschlagenen die Wahl vor.
-
-GS 32.210 – Vademekum dieses Erlasses
-
-<sup>2</sup>
-
-### 3
-
-#### § 3 Ausstand von Mitgliedern der Schlichtungskommission <a id="art-3"></a>
-
-Für den Ausstand von Kommissionsmitgliedern gelten die Vorschriften der Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1 und Schweizerischen Zivilprozessordnung .
-
-<sup>4</sup> <sup>5</sup>
-
-106 Absatz 3 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984<sup>2</sup>
-
-<sup>3</sup> in Verbindung mit Artikel 3 der Schweizerischen Zivilprozessordnung , be-
-
-#### § 4 Aufgaben der Schlichtungsstelle <a id="art-4"></a>
-
-schliesst:<sup>4</sup>
-
-<sup>1</sup> Die Schlichtungsstelle nimmt die gemäss Bundesrecht der Schlichtungsbehörde übertragenen Aufgaben wahr.
-
-## A. Zuständigkeit und Aufgaben der kantonalen Schlichtungsstelle
-
-<sup>2</sup> <sup>6</sup> ...
-
-<sup>3</sup> Der Regierungsrat kann der Schlichtungsstelle weitere Aufgaben zuweisen.
+## 1 Zuständigkeit und Aufgaben der kantonalen Schlichtungsstelle
 
 ### § 1 Zuständige Behörde <a id="art-1"></a>
 
-<sup>1</sup> Die kantonale Schlichtungsstelle für Mietangelegenheiten (Schlichtungsstelle) ist die Schlichtungsbehörde bei Streitigkeiten aus Miete und Pacht von unbe-
+<sup>1</sup> Die kantonale Schlichtungsstelle für Mietangelegenheiten (Schlichtungsstelle) ist die Schlichtungsbehörde bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen.
 
-## weglichen Sachen.<sup>5</sup> B. Das Verfahren vor der Schlichtungskommission
+<sup>2</sup> Alle Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen sind der Schlichtungsstelle zu unterbreiten.
 
-<sup>2</sup> Alle Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen sind der
-
-| Schlichtungsstelle zu unterbreiten.6 | § 5 7 | Anwendbares Recht |
-|---|---|---|
-| 3  Die Schlichtungsstelle besteht aus der Schlichtungskommission und dem | Für das Verfahren vor der Schlichtungskommission gelten die Vorschriften der |
-
-<sup>8</sup> Sekretariat. Organisation, personelle Besetzung sowie Einzelheiten regelt der Schweizerischen Zivilprozessordnung . Regierungsrat. Er bestimmt auch den Vorsitz und regelt die Stellvertretung.
+<sup>3</sup> Die Schlichtungsstelle besteht aus der Schlichtungskommission und dem Sekretariat. Organisation, personelle Besetzung sowie Einzelheiten regelt der Regierungsrat. Er bestimmt auch den Vorsitz und regelt die Stellvertretung.
 
 <sup>4</sup> Der Regierungsrat regelt auf dem Verordnungsweg:
 
-### § 6<sup>9</sup> <a id="art-69"></a>
+- 1. die Genehmigung der in Artikel 266l, 269d und 298 des Obligationenrechts (OR)[^art_1-1] genannten Formulare;
+- 2. allfällige Gebühren unter Beachtung von § 24 Absätze 3 und 4 des Verwaltungsverfahrensgesetzes[^art_1-2];
+- 3. die Berichterstattung gemäss Artikel 23 der Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG)[^art_1-3];
+- 4. die Veröffentlichung über die Zusammensetzung der Schlichtungsbehörde und deren Zuständigkeit in Anwendung von Artikel 22 Absatz 2 VMWG[^art_1-4].
 
-- die Genehmigung der in Artikel 266l, 269d und 298 des Obligationenrechts Die von mehreren Parteien oder gegen mehrere Parteien angehobenenen
+[^art_1-1]: SR 220
+[^art_1-2]: GS 29.677, SGS 175
+[^art_1-3]: SR 221.213.11
+[^art_1-4]: SR 221.213.11
 
-<sup>7</sup> (OR) genannten Formulare; Verfahren können mit ihrer Zustimmung zusammengelegt werden, wenn die
+### § 2 Vertretung der Interessensorganisationen in der Schlichtungskommission <a id="art-2"></a>
 
-- allfällige Gebühren unter Beachtung von § 24 Absätze 3 und 4 des Ver- strittigen Fragen gleichartig sind und Mietobjekte der gleichen Liegenschaft waltungsverfahrensgesetzes ;
+<sup>1</sup> Die Interessensorganisationen unterbreiten dem Regierungsrat Wahlvorschläge für Mitglieder in die Schlichtungskommission. Der Regierungsrat nimmt aus dem Kreis der Vorgeschlagenen die Wahl vor.
 
-<sup>8</sup> betreffen. Unter den gleichen Voraussetzungen können mehrere Parteien auch einen gemeinsamen Vertreter bestimmen.
+### § 3 Ausstand von Mitgliedern der Schlichtungskommission[^art_2-1] <a id="art-3"></a>
 
-- die Berichterstattung gemäss Artikel 23 der Verordnung über die Miete und
+<sup>1</sup> Für den Ausstand von Kommissionsmitgliedern gelten die Vorschriften der Schweizerischen Zivilprozessordnung[^art_3-1].
 
-<sup>9</sup> Pacht von Wohn- und Geschäftsräumen (VMWG) ;
+[^art_2-1]: Ersetzt Fassung vom 12. März 2009 (GS 37.85).
+[^art_3-1]: SR 272
 
-| 1 | In der Volksabstimmung vom 25. Juni 1995 angenommen. | 1 | SR 221.213.11 |
-|---|---|---|---|
-| 2 | GS 29.276, SGS 100 | 2 | Fassung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011. |
-| 3 | SR 272 | 3 | Ersetzt Fassung vom 12. März 2009 (GS 37.85). |
-| 4 | Fassung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011. | 4 | SR 272 |
-| 5 | Fassung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011. | 5 | Fassung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011. |
-| 6 | Fassung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011. | 6 | Aufgehoben am 23. September 2010 (GS 37.256), mit Wirkung ab 1. Januar 2011. |
-| 7 | SR 220 | 7 | Fassung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011. |
-| GS 29.677, SGS 175 | SR 272 |
-| SR 221.213.11 | Aufgehoben am 23. September 2010 (GS 37.256), mit Wirkung ab 1. Januar 2011. |
+### § 4 Aufgaben der Schlichtungsstelle <a id="art-4"></a>
 
-86 - 1.1.2011 3 4
+<sup>1</sup> Die Schlichtungsstelle nimmt die gemäss Bundesrecht der Schlichtungsbehörde übertragenen Aufgaben wahr.
 
-bis <sup>1</sup>
+<sup>2</sup> …
 
-### 1
+<sup>3</sup> Der Regierungsrat kann der Schlichtungsstelle weitere Aufgaben zuweisen.
 
-#### § 6 Instruktion § 19 Zuständige Amtsstelle für die Geltendmachung des Retentionsrechtes <a id="art-6"></a>
+## 2 Das Verfahren vor der Schlichtungskommission
 
-Die vorsitzende Person oder ihre Stellvertretung instruiert das Verfahren. Zuständige Amtsstelle für die Geltendmachung des Retentionsrechtes gemäss Artikel 268b Absatz 1 und Artikel 299c OR ist die Bezirksschreiberei (Betrei-
+### § 5 Anwendbares Recht <a id="art-5"></a>
 
-<sup>2</sup>
+<sup>1</sup> Für das Verfahren vor der Schlichtungskommission gelten die Vorschriften der Schweizerischen Zivilprozessordnung[^art_5-1].
 
-#### § 7 Zusammensetzung <a id="art-7"></a>
+[^art_5-1]: SR 272
 
-bungs- und Konkursamt) am Ort der gelegenen Sache. Die Schlichtungskommission tagt unter dem Vorsitz einer unabhängigen Person, in der Regel mit zwei, ausnahmsweise mit vier Schlichtungskommissionsmit-
+### § 6 … <a id="art-6"></a>
 
-#### § 20 Beweisaufnahmen über Wohn- und Geschäftsräume <a id="art-20"></a>
+### § 6<sup>bis</sup> Instruktion <a id="art-6bis"></a>
 
-gliedern.
+<sup>1</sup> Die vorsitzende Person oder ihre Stellvertretung instruiert das Verfahren.
 
-<sup>1</sup> Jede Gemeinde bestimmt mindestens eine Person für die Durchführung von Beweisaufnahmen über den Zustand von Wohn- und Geschäftsräumen (Woh-
+### § 7 Zusammensetzung <a id="art-7"></a>
 
-## §§ 8 - 15<sup>3</sup>
+<sup>1</sup> Die Schlichtungskommission tagt unter dem Vorsitz einer unabhängigen Person, in der Regel mit zwei, ausnahmsweise mit vier Schlichtungskommissionsmitgliedern.
 
-nungsexperte bzw. -expertin). Zwei oder mehrere Gemeinden bis zu je 1000 Einwohnern bzw. Einwohnerinnen können ein und dieselbe Person mit der Durchführung dieser Beweisaufnahmen betrauen.
+### § 8 … <a id="art-8"></a>
 
-## C. Zuständigkeit der Gerichte <sup>2</sup>
+### § 9 … <a id="art-9"></a>
 
-Sie nimmt auf Verlangen von Mietern und Mieterinnen sowie von Vermietern und Vermieterinnen ein Protokoll über den Zustand des Mietobjektes auf. Sie
+### § 10 … <a id="art-10"></a>
 
-### § 16 <sup>4</sup> <a id="art-16"></a>
+### § 11 … <a id="art-11"></a>
 
-Gerichtliche Beurteilung kann von der Schlichtungsstelle zur Abklärung und Auskunftserteilung beigezogen werden. Für die gerichtliche Beurteilung gelten die Vorschriften der Schweizerischen
+### § 12 … <a id="art-12"></a>
 
-<sup>5</sup> <sup>3</sup>  Die Gemeinde kann für die Inanspruchnahme für Beweisaufnahmen ein Gebüh- Zivilprozessordnung . renreglement erlassen.
+### § 13 … <a id="art-13"></a>
 
-### § 21 Formularverwendung bei neuem Mietverhältnis D. Weitere Bestimmungen <a id="art-21"></a>
+### § 14 … <a id="art-14"></a>
 
-Zuständig, die Verwendung des Formulars gemäss Artikel 270 Absatz 2 OR<sup>2</sup> beim Abschluss eines neuen Mietverhältnisses obligatorisch zu erklären, ist der
+### § 15 … <a id="art-15"></a>
 
-### § 17<sup>6</sup> <a id="art-176"></a>
+## 3 Zuständigkeit der Gerichte
 
-Regierungsrat.
+### § 16 Gerichtliche Beurteilung <a id="art-16"></a>
+
+<sup>1</sup> Für die gerichtliche Beurteilung gelten die Vorschriften der Schweizerischen Zivilprozessordnung[^art_16-1].
+
+[^art_16-1]: SR 272
+
+## 4 Weitere Bestimmungen
+
+### § 17 … <a id="art-17"></a>
 
 ### § 18 Hinterlegung <a id="art-18"></a>
 
-### § 22 <sup>3</sup> Bekanntgabe richterlicher Urteile <a id="art-22"></a>
+<sup>1</sup> Hinterlegungsstelle für Miet- und Pachtzinsen gemäss Artikel 259g Absatz 2 und Artikel 288 Absatz 1 OR[^art_18-1] ist die Kantonalbank. Erfordern es die Umstände, kann der Regierungsrat eine andere Hinterlegungsstelle bestimmen.
 
-<sup>1</sup> Hinterlegungsstelle für Miet- und Pachtzinsen gemäss Artikel 259g Absatz 2 Die Bezirksgerichte und das Kantonsgericht (Abteilung Zivilrecht) stellen gemäss
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten zur Hinterlegung mit der Hinterlegungsstelle mit einer Vereinbarung. Dabei strebt er an, dass die hinterlegten Miet- und Pachtzinse entsprechend dem für Mietzinskonti geltenden Satz verzinst werden.[^art_18-2]
 
-<sup>7</sup> und Artikel 288 Absatz 1 OR ist die Kantonalbank. Erfordern es die Umstände, Artikel 23 der Verordnung über die Miete und Pacht von Wohn- und Geschäftskann der Regierungsrat eine andere Hinterlegungsstelle bestimmen. räumen (VMWG) ein Doppel der Entscheide über angefochtene Mietzinse und
+<sup>3</sup> Hat die Schlichtungskommission über eine Hinterlegung entschieden und wird darüber die gerichtliche Beurteilung verlangt, geht auch die Kompetenz, über den hinterlegten Betrag zu verfügen, auf das angerufene Gericht über.
 
-<sup>4</sup>
+[^art_18-1]: SR 220
+[^art_18-2]: § 18 Absatz 2 in Kraft seit 1. August 1995 (das ganze Gesetz in Kraft seit 1. Januar 1996)
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten zur Hinterlegung mit der Hinterleandere Forderungen aus Mietverhältnissen der Schlichtungsstelle zur Weiterleigungsstelle mit einer Vereinbarung. Dabei strebt er an, dass die hinterlegten tung an das Eidgenössische Volkswirtschaftsdepartement (EVD) zu. Miet- und Pachtzinse entsprechend dem für Mietzinskonti geltenden Satz verzinst werden.<sup>8</sup>
+### § 19 Zuständige Amtsstelle für die Geltendmachung des Retentionsrechtes <a id="art-19"></a>
 
-<sup>3</sup> Hat die Schlichtungskommission über eine Hinterlegung entschieden und wird
+<sup>1</sup> Zuständige Amtsstelle für die Geltendmachung des Retentionsrechtes gemäss Artikel 268b Absatz 1 und Artikel 299c OR[^art_19-1] ist die Bezirksschreiberei (Betreibungs- und Konkursamt) am Ort der gelegenen Sache.
 
-| darüber die gerichtliche Beurteilung verlangt, geht auch die Kompetenz, über den | E. | Schlussbestimmungen |
-|---|---|---|
+[^art_19-1]: SR 220
 
-hinterlegten Betrag zu verfügen, auf das angerufene Gericht über.
+### § 20 Beweisaufnahmen über Wohn- und Geschäftsräume <a id="art-20"></a>
 
-### 5
+<sup>1</sup> Jede Gemeinde bestimmt mindestens eine Person für die Durchführung von Beweisaufnahmen über den Zustand von Wohn- und Geschäftsräumen (Wohnungsexperte bzw. -expertin). Zwei oder mehrere Gemeinden bis zu je 1000 Einwohnern bzw. Einwohnerinnen können ein und dieselbe Person mit der Durchführung dieser Beweisaufnahmen betrauen.
 
-#### § 23 Inkrafttreten <a id="art-23"></a>
+<sup>2</sup> Sie nimmt auf Verlangen von Mietern und Mieterinnen sowie von Vermietern und Vermieterinnen ein Protokoll über den Zustand des Mietobjektes auf. Sie kann von der Schlichtungsstelle zur Abklärung und Auskunftserteilung beigezogen werden.
 
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
+<sup>3</sup> Die Gemeinde kann für die Inanspruchnahme für Beweisaufnahmen ein Gebührenreglement erlassen.
 
-<sup>1</sup> <sup>Ergänzung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011.</sup>
+### § 21 Formularverwendung bei neuem Mietverhältnis <a id="art-21"></a>
 
-<sup>2</sup> <sup>Fassung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011.</sup>
+<sup>1</sup> Zuständig, die Verwendung des Formulars gemäss Artikel 270 Absatz 2 OR[^art_21-1] beim Abschluss eines neuen Mietverhältnisses obligatorisch zu erklären, ist der Regierungsrat.
 
-<sup>3</sup> <sup>Aufgehoben am 23. September 2010 (GS 37.256), mit Wirkung ab 1. Januar 2011.</sup>
+[^art_21-1]: SR 220
 
-| 4 | Fassung vom 23. September 2010 (GS 37.256), in Kraft seit 1. Januar 2011. | 1 | SR 220 |
-|---|---|---|---|
-| 5 | SR 272 | 2 | SR 220 |
-| 6 | Aufgehoben am 23. September 2010 (GS 37.256), mit Wirkung ab 1. Januar 2011. | 3 | Fassung vom 12. März 2009 (GS 37.85), in Kraft seit 1. Januar 2011. |
-| SR 220 | SR 221.213.11 |
-| § 18 Absatz 2 in Kraft seit 1. August 1995 (das ganze Gesetz in Kraft seit 1. Januar 1996) | Vom Regierungsrat am 27. Juli 1995 auf den 1. Januar 1996 in Kraft gesetzt (§ 18 Absatz 2 in Kraft seit 1. August 1995) |
+### § 22 Bekanntgabe richterlicher Urteile <a id="art-22"></a>
 
-86 - 1.1.2011
+<sup>1</sup> Die Zivilkreisgerichte und das Kantonsgericht (Abteilung Zivilrecht) stellen gemäss Artikel 23 der Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG) ein Doppel der Entscheide über angefochtene Mietzinse und andere Forderungen aus Mietverhältnissen der Schlichtungsstelle zur Weiterleitung an das Eidgenössische Volkswirtschaftsdepartement (EVD) zu.
 
-## Vademekum
+## 5 Schlussbestimmungen
 
-## Erlasstitel Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen
+### § 23 Inkrafttreten <a id="art-23"></a>
 
-SGS-Nr. 223
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^art_23-1].
 
-GS-Nr. 32.210
+[^art_23-1]: Vom Regierungsrat am 27. Juli 1995 auf den 1. Januar 1996 in Kraft gesetzt (§ 18 Absatz 2 in Kraft seit 1. August 1995)
 
-Erlassdatum 22. März 1995 (Traktandum 4)
+GS 32.210
 
-In Kraft seit 1. Januar 1996 (§ 18 Absatz 2 seit 1. August 1995)
+## Anhänge
 
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 23.09.2010 | 37.256 | 01.01.2011 | mit EG ZPO |
-| 12.03.2009 | 37.85 | 01.01.2011 | mit EG StPO |
-| 22.02.2001 | 34.193 | 01.04.2002 | LRV 2000-090 |
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/72)
