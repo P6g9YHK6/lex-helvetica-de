@@ -3,7 +3,7 @@ canton: "LU"
 nr: "726"
 title: "Reglement über die Jagdprüfung"
 link: "https://srl.lu.ch/app/de/texts_of_law/726"
-version_date: "2011-08-01"
+version_date: "2014-04-01"
 type: "Reglement"
 adopted: "2011-07-05"
 in_force_since: "2004-04-01"
@@ -12,21 +12,19 @@ source_format: "pdf"
 
 # Nr. 726 Reglement über die Jagdprüfung 
 
-## vom 5. Juli 2011* (Stand 1. August 2011)
+## vom 5. Juli 2011* (Stand 1. April 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 16 Absatz 2 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^vom_5_juli_2011_stand_1_august_2011-1] auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+gestützt auf § 16 Absatz 2 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^vom_5_juli_2011_stand_1_april_2014-1], auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_5_juli_2011_stand_1_august_2011-1]: SRL Nr. 725
+[^vom_5_juli_2011_stand_1_april_2014-1]: SRL Nr. 725
 
 ## I. Jagdprüfungskommission
 
-### ,
-
-#### § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
 Wahl und Aufgaben
 
@@ -36,19 +34,17 @@ Wahl und Aufgaben
 
 <sup>3</sup> Der Präsident oder die Präsidentin erledigt die laufenden Geschäfte der Jagdprüfungskommission.
 
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
 2
 
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
 Einberufung Die Prüfungskommission wird vom Präsidenten oder von der Präsidentin nach Bedarf einberufen.
 
-### .
+### § 4 <a id="art-4"></a>
 
-#### § 4 <a id="art-4"></a>
-
-Entschädigung Die Entschädigung für die Mitglieder der Jagdprüfungskommission richtet sich nach Anhang 6 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_4-1]
+Entschädigung Die Entschädigung für die Mitglieder der Jagdprüfungskommission richtet sich nach Anhang 6 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_4-1].
 
 [^art_4-1]: SRL Nr. 73a
 
@@ -94,23 +90,21 @@ Gegenstand der Prüfung
 
 <sup>3</sup> Der Prüfungsstoff des theoretischen Teils orientiert sich an den Lerninhalten der Ausbildungsgrundlage der Schweizerischen Jagd- und Fischereiverwalterkonferenz.
 
-### von der Jagd
-
-#### § 10 <a id="art-10"></a>
+### § 10 <a id="art-10"></a>
 
 Zulassungsvoraussetzungen
 
-<sup>1</sup> Zur Jagdprüfung wird zugelassen, wer a. volljährig ist, b. nicht nach § 17 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^art_10-1] ausgeschlossen ist.
+<sup>1</sup> Zur Jagdprüfung wird zugelassen, wer a. volljährig ist, b. nicht nach § 17 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^art_10-1] von der Jagd ausgeschlossen ist.
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald entscheidet über die Zulassung zur Jagdprüfung.
 
 [^art_10-1]: SRL Nr. 725
 
-#### § 11 <a id="art-11"></a>
+### § 11 <a id="art-11"></a>
 
 4
 
-#### § 12 <a id="art-12"></a>
+### § 12 <a id="art-12"></a>
 
 Prüfungsgebühr
 
@@ -120,7 +114,7 @@ Prüfungsgebühr
 
 <sup>3</sup> Für die Wiederholung eines Teils der Jagdprüfung wird die Hälfte der Gebühr verlangt.
 
-#### § 13 <a id="art-13"></a>
+### § 13 <a id="art-13"></a>
 
 Durchführung
 
@@ -150,7 +144,7 @@ b. Schrotschiessen nach Anordnung der Prüfungskommission auf die laufende Hasen
 
 <sup>3</sup> Werden die Mindestanforderungen nicht erfüllt, kann das Schiessprogramm am selben Tag einmal wiederholt werden.
 
-<sup>4</sup> Der Kandidat oder die Kandidatin muss die Waffe selber mitbringen. Zugelassen sind alle nach der eidgenössischen Jagdverordnung vom 29. Februar 1988<sup>6</sup>  erlaubten Waffen. Diese dürfen keine im Jagdgebrauch unüblichen Schiesshilfen aufweisen. Waffen für Ordonnanzmunition sind zugelassen, wenn sie für den jagdlichen Gebrauch umgearbeitet sind. Im Zweifelsfall entscheidet die Jagdprüfungskommission über die Zulassung von Waffen und Schiesshilfen.
+<sup>4</sup> Der Kandidat oder die Kandidatin muss die Waffe selber mitbringen. Zugelassen sind alle nach der eidgenössischen Jagdverordnung vom 29. Februar 1988<sup>7</sup> erlaubten Waffen. Diese dürfen keine im Jagdgebrauch unüblichen Schiesshilfen aufweisen. Waffen für Ordonnanzmunition sind zugelassen, wenn sie für den jagdlichen Gebrauch umgearbeitet sind. Im Zweifelsfall entscheidet die Jagdprüfungskommission über die Zulassung von Waffen und Schiesshilfen.
 
 <sup>5</sup> Über das Ergebnis der Schiessprüfung ist ein Standblatt auszufertigen, das von den Expertinnen und Experten zu unterzeichnen und an die Jagdprüfungskommission weiterzuleiten ist.
 
@@ -168,7 +162,7 @@ Zulassung und Prüfungsmodule
 
 <sup>2</sup> Das Prüfungsmodul «Waffenkunde, Ballistik und Jagdoptik» gemäss Absatz 1f wird im Rahmen der praktischen Jagdprüfung geprüft.
 
-<sup>6</sup> <sup>SR 922.01</sup> 6
+<sup>7</sup> <sup>SR 922.01</sup> 6
 
 <sup>3</sup> Zur theoretischen Jagdprüfung in den Prüfungsmodulen gemäss Absatz 1a–e wird zugelassen, wer vor höchstens fünf Jahren sowohl die Handhabung der Jagdwaffen als auch die Schiessprüfung bestanden hat, im Prüfungsmodul «Waffenkunde, Ballistik und Jagdoptik» mindestens die Note 4 erreicht und den Jagdlehrgang durchlaufen hat.
 
@@ -212,27 +206,23 @@ Fähigkeitsausweis
 
 ## IV. Schlussbestimmungen
 
-### angefochten wer-
+### § 20 <a id="art-20"></a>
 
-#### § 20 <a id="art-20"></a>
-
-Rechtsmittel Verfügungen und Entscheide im Zusammenhang mit diesem Reglement können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_20-1] den.
+Rechtsmittel Verfügungen und Entscheide im Zusammenhang mit diesem Reglement können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_20-1] angefochten werden.
 
 [^art_20-1]: SRL Nr. 40
 
-### wird aufgehoben.
+### § 21 <a id="art-21"></a>
 
-#### § 21 <a id="art-21"></a>
-
-Aufhebung eines Erlasses Das Reglement über die Jägerprüfung vom 15. Juni 1993[^art_21-1]
+Aufhebung eines Erlasses Das Reglement über die Jägerprüfung vom 15. Juni 1993[^art_21-1] wird aufgehoben.
 
 [^art_21-1]: G 1993 257 (SRL Nr. 726)
 
-#### § 22 <a id="art-22"></a>
+### § 22 <a id="art-22"></a>
 
 8
 
-#### § 23 <a id="art-23"></a>
+### § 23 <a id="art-23"></a>
 
 Inkrafttreten Das Reglement tritt am 1. August 2011 in Kraft. Es ist zu veröffentlichen.
 
