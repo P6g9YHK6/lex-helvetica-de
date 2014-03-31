@@ -4,7 +4,7 @@ nr: "VII A/2/5"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 short: "kVAV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.5"
-version_date: "2012-09-01"
+version_date: "2014-04-01"
 type: "Verordnung"
 adopted: "2012-08-21"
 in_force_since: "2012-09-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Kantonale Verordnung über die amtliche Vermessung
 
-Vom 21.08.2012 (Stand 01.09.2012)
+Vom 21.08.2012 (Stand 01.04.2014)
 
 Der Regierungsrat,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ### Art. 5 Fachstelle Vermessung <a id="art-5"></a>
 
-<sup>1</sup> Die Abteilung Tiefbau führt die Fachstelle Vermessung (Fachstelle).
+<sup>1</sup> Die Abteilung Raumentwicklung und Geoinformation führt die Fachstelle Vermessung (Fachstelle).
 
 <sup>2</sup> Diese ist zuständig für die amtliche Vermessung. Sie hat insbesondere folgende Aufgaben:
 
@@ -281,3 +281,4 @@ SBE XII/5
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.08.2012 | 01.09.2012 | Erlass | Erstfassung | SBE XII/5 |
+| 11.03.2014 | 01.04.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 08 |
