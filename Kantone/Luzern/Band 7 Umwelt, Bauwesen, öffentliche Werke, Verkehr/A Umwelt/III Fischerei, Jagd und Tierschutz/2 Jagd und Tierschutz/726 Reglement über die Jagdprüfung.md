@@ -3,7 +3,7 @@ canton: "LU"
 nr: "726"
 title: "Reglement über die Jagdprüfung"
 link: "https://srl.lu.ch/app/de/texts_of_law/726"
-version_date: "2011-08-01"
+version_date: "2014-04-01"
 type: "Reglement"
 adopted: "2011-07-05"
 in_force_since: "2004-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 726 Reglement über die Jagdprüfung 
 
-## vom 5. Juli 2011* (Stand 1. August 2011)
+## vom 5. Juli 2011* (Stand 1. April 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 16 Absatz 2 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^vom_5_juli_2011_stand_1_august_2011-1] , auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+gestützt auf § 16 Absatz 2 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^vom_5_juli_2011_stand_1_april_2014-1], auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_5_juli_2011_stand_1_august_2011-1]: SRL Nr. 725
+[^vom_5_juli_2011_stand_1_april_2014-1]: SRL Nr. 725
 
 ## I. Jagdprüfungskommission
 
@@ -36,7 +36,7 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder der Jagdprüfungskommission haben die Prüfungen sachlich und ohne persönliche Rücksicht gegenüber den Kandidatinnen und Kandidaten abzunehmen.
 
-<sup>2</sup> Für die Mitglieder der Prüfungskommission gelten sinngemäss die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-1] . 2
+<sup>2</sup> Für die Mitglieder der Prüfungskommission gelten sinngemäss die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-1]. 2
 
 [^art_2-1]: SRL Nr. 40
 
@@ -46,7 +46,7 @@ Einberufung Die Prüfungskommission wird vom Präsidenten oder von der Präsiden
 
 ### § 4 <a id="art-4"></a>
 
-Entschädigung Die Entschädigung für die Mitglieder der Jagdprüfungskommission richtet sich nach Anhang 6 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_4-1] .
+Entschädigung Die Entschädigung für die Mitglieder der Jagdprüfungskommission richtet sich nach Anhang 6 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_4-1].
 
 [^art_4-1]: SRL Nr. 73a
 
@@ -66,7 +66,7 @@ Absolvierung Die Kandidatinnen und Kandidaten für die Jagdprüfung haben vor de
 
 ### § 7 Inhalt und Umfang des Jagdlehrgangs <a id="art-7"></a>
 
-<sup>1</sup> Der Jagdlehrgang umfasst die Mitarbeit bei der Hege und der Reviergestaltung, die Mitwirkung im Jagdbetrieb sowie die Teilnahme an Kursen über Themen gemäss der Ausbildungsgrundlage der Schweizerischen Jagd- und Fischereiverwalterkonferenz und an Kursen zur Erlangung des Sachkundenachweises über Kenntnisse betreffend die Haltung von Hunden und den Umgang mit ihnen nach den Bestimmungen der eidgenössischen Tierschutzverordnung vom 23. April 2008[^art_7-1] .
+<sup>1</sup> Der Jagdlehrgang umfasst die Mitarbeit bei der Hege und der Reviergestaltung, die Mitwirkung im Jagdbetrieb sowie die Teilnahme an Kursen über Themen gemäss der Ausbildungsgrundlage der Schweizerischen Jagd- und Fischereiverwalterkonferenz und an Kursen zur Erlangung des Sachkundenachweises über Kenntnisse betreffend die Haltung von Hunden und den Umgang mit ihnen nach den Bestimmungen der eidgenössischen Tierschutzverordnung vom 23. April 2008[^art_7-1].
 
 <sup>2</sup> Der Jagdlehrgang umfasst mindestens 100 Stunden. 3
 
@@ -92,7 +92,7 @@ Absolvierung Die Kandidatinnen und Kandidaten für die Jagdprüfung haben vor de
 
 #### § 10 Zulassungsvoraussetzungen <a id="art-10"></a>
 
-<sup>1</sup> Zur Jagdprüfung wird zugelassen, wer a. volljährig ist, b. nicht nach § 17 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^art_10-1]  von der Jagd ausgeschlossen ist.
+<sup>1</sup> Zur Jagdprüfung wird zugelassen, wer a. volljährig ist, b. nicht nach § 17 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^art_10-1] von der Jagd ausgeschlossen ist.
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald entscheidet über die Zulassung zur Jagdprüfung.
 
@@ -102,7 +102,11 @@ Absolvierung Die Kandidatinnen und Kandidaten für die Jagdprüfung haben vor de
 
 <sup>1</sup> Wer die Jagdprüfung ablegen will, meldet sich bei der Dienststelle Landwirtschaft und Wald schriftlich an.
 
-<sup>2</sup> Der Anmeldetermin wird von der Dienststelle Landwirtschaft und Wald im Luzerner Kantonsblatt bekannt gegeben. 4
+<sup>2</sup> Der Anmeldetermin wird von der Dienststelle Landwirtschaft und Wald im Luzerner Kantonsblatt bekannt gegeben.
+
+<sup>3</sup> Der Anmeldung ist ein Auszug aus dem schweizerischen Zentralstrafregister beizulegen. Dieser darf nicht älter als ein Jahr sein.[^art_11-1] 4
+
+[^art_11-1]: Eingefügt durch Änderung vom 26. November 2013, in Kraft seit dem 1. April 2014 (G 2013 615).
 
 #### § 12 Prüfungsgebühr <a id="art-12"></a>
 
@@ -151,7 +155,7 @@ In beiden Teilen des Schiessprogramms sind Probeschüsse nicht erlaubt.
 
 <sup>3</sup> Werden die Mindestanforderungen nicht erfüllt, kann das Schiessprogramm am selben Tag einmal wiederholt werden.
 
-<sup>4</sup> Der Kandidat oder die Kandidatin muss die Waffe selber mitbringen. Zugelassen sind alle nach der eidgenössischen Jagdverordnung vom 29. Februar 1988[^art_15-1]  erlaubten Waffen. Diese dürfen keine im Jagdgebrauch unüblichen Schiesshilfen aufweisen. Waffen für Ordonnanzmunition sind zugelassen, wenn sie für den jagdlichen Gebrauch umgearbeitet sind. Im Zweifelsfall entscheidet die Jagdprüfungskommission über die Zulassung von Waffen und Schiesshilfen.
+<sup>4</sup> Der Kandidat oder die Kandidatin muss die Waffe selber mitbringen. Zugelassen sind alle nach der eidgenössischen Jagdverordnung vom 29. Februar 1988[^art_15-1] erlaubten Waffen. Diese dürfen keine im Jagdgebrauch unüblichen Schiesshilfen aufweisen. Waffen für Ordonnanzmunition sind zugelassen, wenn sie für den jagdlichen Gebrauch umgearbeitet sind. Im Zweifelsfall entscheidet die Jagdprüfungskommission über die Zulassung von Waffen und Schiesshilfen.
 
 <sup>5</sup> Über das Ergebnis der Schiessprüfung ist ein Standblatt auszufertigen, das von den Ex-pertinnen und Experten zu unterzeichnen und an die Jagdprüfungskommission weiterzuleiten ist.
 
@@ -205,13 +209,13 @@ In beiden Teilen des Schiessprogramms sind Probeschüsse nicht erlaubt.
 
 ### § 20 <a id="art-20"></a>
 
-Rechtsmittel Verfügungen und Entscheide im Zusammenhang mit diesem Reglement können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_20-1]  angefochten werden.
+Rechtsmittel Verfügungen und Entscheide im Zusammenhang mit diesem Reglement können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_20-1] angefochten werden.
 
 [^art_20-1]: SRL Nr. 40
 
 ### § 21 <a id="art-21"></a>
 
-Aufhebung eines Erlasses wird aufgehoben. Das Reglement über die Jägerprüfung vom 15. Juni 1993[^art_21-1]
+Aufhebung eines Erlasses Das Reglement über die Jägerprüfung vom 15. Juni 1993[^art_21-1] wird aufgehoben.
 
 [^art_21-1]: G 1993 257 (SRL Nr. 726)
 
