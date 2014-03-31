@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [551.1](551.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 1992-01-01 | 2014-01-01 ([FR 2013_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3757/pdf_file)) |
+| [551.1](551.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 1992-01-01 | 2014-04-01 ([FR 2013_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3879/pdf_file)) |
 | [551.12](551.12%20Verordnung%20%C3%BCber%20den%20kantonalen%20Rat%20f%C3%BCr%20Pr%C3%A4vention%20und%20Sicherheit.md) | Verordnung über den kantonalen Rat für Prävention und Sicherheit |  | 2009-07-01 | 2012-01-01 ([FR 2010_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/511/pdf_file)) |
 | [551.13](551.13%20Verordnung%20%C3%BCber%20das%20Vorr%C3%BCcken%20und%20die%20Bef%C3%B6rderung%20der%20Beamtinnen%20und%20Beamten%20der%20Kantonspolizei.md) | Verordnung über das Vorrücken und die Beförderung der Beamtinnen und Beamten der Kantonspolizei |  | 2003-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [551.17](551.17%20Verordnung%20%C3%BCber%20die%20DNA-Profile.md) | Verordnung über die DNA-Profile |  | 2005-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
