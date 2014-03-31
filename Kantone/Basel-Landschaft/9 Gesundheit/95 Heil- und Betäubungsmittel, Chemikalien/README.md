@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,4 @@
 |---|---|---|---|---|
 | [951.5](951.5%20Vereinbarung%20der%20nordwestschweizerischen%20Kantone%20%C3%BCber%20die%20F%C3%BChrung%20eines%20regionalen%E2%80%A6.md) | Vereinbarung der nordwestschweizerischen Kantone über die Führung eines regionalen Heilmittelinspektorates |  | 2003-07-16 | 2003-07-16 |
 | [953.1](953.1%20Dekret%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel.md) | Dekret über die Betäubungsmittel |  | 1998-01-01 | 2013-01-01 |
-| [953.111](953.111%20Reglement%20%C3%BCber%20die%20Vernichtung%20von%20Bet%C3%A4ubungsmitteln.md) | Reglement über die Vernichtung von Betäubungsmitteln |  | 1995-10-01 | 1995-10-01 |
 | [955.51](955.51%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20eidgen%C3%B6ssischen%20Chemikaliengesetzgebung.md) | Verordnung über den Vollzug der eidgenössischen Chemikaliengesetzgebung |  | 1997-01-01 | 2009-02-01 |
