@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -38,3 +38,4 @@
 | [851.733](851.733%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Tarifvertrag%20betreffend%20Verg%C3%BCtung%20ambulanter%E2%80%A6%20%28TARMED%29.md) | Regierungsratsbeschluss über den kantonalen Tarifvertrag betreffend Vergütung ambulanter Leistungen in der Arztpraxis (TARMED) |  | 2014-01-01 | 2014-01-01 |
 | [851.734](851.734%20Regierungsratsbeschluss%20zum%20Anschlussvertrag%20zum%20Administrativvertrag%20Curaviva%20Schweiz%20und%20HSK.md) | Regierungsratsbeschluss zum Anschlussvertrag zum Administrativvertrag Curaviva Schweiz und HSK |  | 2014-01-01 | 2014-01-01 |
 | [851.735](851.735%20Regierungsratsbeschluss%20zum%20Vertrag%20betreffend%20die%20Behandlung%20und%20Pflege%20von%20Patienten%20in%20Tages%E2%80%A6%20%28KVG%29.md) | Regierungsratsbeschluss zum Vertrag betreffend die Behandlung und Pflege von Patienten in Tages- oder Nachtstrukturen gemäss dem Bundesgesetz über die Krankenversicherung (KVG) |  | 2014-01-01 | 2014-01-01 |
+| [851.736](851.736%20Regierungsratsbeschluss%20zum%20kantonalen%20Anschlussvertrag%20Physiotherapie.md) | Regierungsratsbeschluss zum kantonalen Anschlussvertrag Physiotherapie |  | 2014-04-01 | 2014-04-01 |
