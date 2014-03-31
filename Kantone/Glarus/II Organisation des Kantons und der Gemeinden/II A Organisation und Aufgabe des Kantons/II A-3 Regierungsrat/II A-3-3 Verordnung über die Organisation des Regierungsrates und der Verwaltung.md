@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2014-01-01"
+version_date: "2014-04-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2014)
+Vom 21.03.2006 (Stand 01.04.2014)
 
 Der Regierungsrat,
 
@@ -547,7 +547,7 @@ verordnet:
 - b. Hauptabteilung Tiefbau
   - 0.1. Tiefbauten
   - 0.2. Wasserbau
-  - 0.3. Vermessung
+  - 0.3. …
   - 0.4. Öffentlicher Verkehr
   - 0.5. Wanderwege
   - 1. Abteilung Strassenunterhaltsdienst
@@ -558,6 +558,7 @@ verordnet:
   - 2. Abteilung Raumentwicklung und Geoinformation
   - 2.1. Raumentwicklung
   - 2.2. Geoinformation
+  - 2.3. Vermessung
 - d. Hauptabteilung Umwelt, Wald und Energie
   - 1. Abteilung Umweltschutz und Energie
   - 1.1. Umweltschutz
@@ -682,3 +683,5 @@ SBE IX/6 318
 | 05.11.2013 | 01.01.2014 | Art. A2-6 Abs. 1, f., 0.4. | geändert | SBE 2013 42 |
 | 23.12.2013 | 01.01.2014 | Art. A2-2 Abs. 1, c., 5.2. | eingefügt | SBE 2014 01 |
 | 23.12.2013 | 01.01.2014 | Art. A2-2 Abs. 1, d., 0.4. | aufgehoben | SBE 2014 01 |
+| 11.03.2014 | 01.04.2014 | Art. A2-4 Abs. 1, b., 0.3. | aufgehoben | SBE 2014 08 |
+| 11.03.2014 | 01.04.2014 | Art. A2-4 Abs. 1, c., 2.3. | eingefügt | SBE 2014 08 |
