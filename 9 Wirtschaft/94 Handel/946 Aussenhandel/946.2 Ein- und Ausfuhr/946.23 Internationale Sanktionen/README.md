@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -29,4 +29,5 @@
 | [946.231.172.7](946.231.172.7%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Syrien.md) | Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien |  | 2012-06-09 | 2013-11-06 ([AS 2013 3675](https://fedlex.data.admin.ch/eli/oc/2013/685)) |
 | [946.231.175.8](946.231.175.8%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20gewisse%20Personen%20aus%20Tunesien.md) | Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Tunesien |  | 2011-01-19 | 2014-01-19 ([AS 2013 5503](https://fedlex.data.admin.ch/eli/oc/2013/881)) |
 | [946.231.176.7](946.231.176.7%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20gewisse%20Personen%20aus%20der%20Ukraine.md) | Verordnung vom 26. Februar 2014 über Massnahmen gegen gewisse Personen aus der Ukraine |  | 2014-02-28 | 2014-03-10 ([AS 2014 635](https://fedlex.data.admin.ch/eli/oc/2014/138)) |
+| [946.231.176.72](946.231.176.72%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Vermeidung%20der%20Umgehung%20internationaler%20Sanktionen%20im%20Zusammenhang%E2%80%A6.md) | Verordnung vom 2. April 2014 über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine |  | 2014-04-02 | 2014-04-02 ([AS 2014 877](https://fedlex.data.admin.ch/eli/oc/2014/187)) |
 | [946.231.18](946.231.18%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20dem%20Sudan.md) | Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan |  | 2005-05-26 | 2013-10-10 ([AS 2013 3289](https://fedlex.data.admin.ch/eli/oc/2013/634)) |
