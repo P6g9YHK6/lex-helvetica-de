@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -31,7 +31,6 @@
 | [851.724](851.724%20Regierungsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20betreffend%20Taxpunktwert%20f%C3%BCr%20die%20Logop%C3%A4die.md) | Regierungsratsbeschluss über die Vereinbarung betreffend Taxpunktwert für die Logopädie |  | 1998-01-01 | 1998-01-01 |
 | [851.725](851.725%20Regierungsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20%C3%BCber%20den%20f%C3%BCr%20den%20Schweizer%20Berufsverband%E2%80%A6.md) | Regierungsratsbeschluss über die Vereinbarung über den für den Schweizer Berufsverband der Krankenschwestern und Krankenpfleger in der spitalexternen Kranken- und Gesundheitspflege anwendbaren Taxpunktwert |  | 1998-01-01 | 1998-01-01 |
 | [851.726](851.726%20Regierungsratsbeschluss%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Hebammen.md) | Regierungsratsbeschluss über die Entschädigung der Hebammen |  | 2000-01-01 | 2007-08-01 |
-| [851.727](851.727%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vertrag%20betreffend%20Pflegeleistungen%E2%80%A6%20%28Pflegeheimvertrag-tarifsuisse%29.md) | Regierungsratsbeschluss über den Vertrag betreffend Pflegeleistungen gemäss dem Bundesgesetz über die Krankenversicherung (Pflegeheimvertrag-tarifsuisse) |  | 2005-01-01 | 2013-01-01 |
 | [851.729](851.729%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarifvertr%C3%A4ge%20gem%C3%A4ss%20KVG%20%28station%C3%A4re%20Psychiatrie%29.md) | Regierungsratsbeschluss über die Tarifverträge gemäss KVG (stationäre Psychiatrie) |  | 2008-01-01 | 2012-01-01 |
 | [851.730](851.730%20Regierungsratsbeschluss%20%C3%BCber%20den%20Taxpunktwert%20f%C3%BCr%20ambulante%20Paramedizin%20im%20Spital.md) | Regierungsratsbeschluss über den Taxpunktwert für ambulante Paramedizin im Spital |  | 2008-08-01 | 2008-08-01 |
 | [851.731](851.731%20Regierungsratsbeschluss%20zu%20den%20Vertr%C3%A4gen%20betreffend%20die%20Verg%C3%BCtung%20der%20Behandlung%20und%20Pflege%E2%80%A6.md) | Regierungsratsbeschluss zu den Verträgen betreffend die Vergütung der Behandlung und Pflege von Patienten in der Akut- und Übergangspflege in Pflegeheimen |  | 2011-01-01 | 2014-01-01 |
