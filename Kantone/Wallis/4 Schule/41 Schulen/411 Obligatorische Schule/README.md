@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -18,5 +18,6 @@
 | [411.3](411.3%20Gesetz%20%C3%BCber%20die%20Sonderschulung%20%28GSS%29.md) | Gesetz über die Sonderschulung | GSS | 2001-06-01 | 2011-01-01 |
 | [411.300](411.300%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Hilfs-%20und%20Sonderschulen%20%28VGSS%29.md) | Ausführungsreglement zum Gesetz über die Hilfs- und Sonderschulen | VGSS | 2001-06-01 | 2008-11-07 |
 | [411.35](411.35%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2009-04-01 | 2009-04-01 |
+| [411.350](411.350%20Beschluss%20betreffend%20die%20provisorische%20Beschr%C3%A4nkung%20der%20Anerkennung%20durch%20die%20kantonale%20Dienststelle%E2%80%A6.md) | Beschluss betreffend die provisorische Beschränkung der Anerkennung durch die kantonale Dienststelle für die Jugend vom neuen Dienstleistungserbringern von pädagogisch-therapeutischen Massnahmen (Logopädie) zu Gunsten von Kindern und Jugendlichen von der Geburt an bis zum vollendetem 20. Lebensjahr |  | 2014-04-11 | 2014-04-11 |
 | [411.4](411.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule%20%28HarmoS-Konkordat%29.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS-Konkordat | 2008-10-01 | 2008-10-01 |
 | [411.5](411.5%20Westschweizer%20Schulvereinbarung.md) | Westschweizer Schulvereinbarung |  | 2008-10-01 | 2009-08-01 |
