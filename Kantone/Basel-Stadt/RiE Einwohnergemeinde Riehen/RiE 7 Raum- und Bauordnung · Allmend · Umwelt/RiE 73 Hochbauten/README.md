@@ -15,4 +15,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [RiE 730.150](RiE%20730.150%20Spezielle%20Bauvorschriften-Bebauungspl%C3%A4ne.md) | Spezielle Bauvorschriften / Bebauungspläne |  | 2007-09-24 | 2013-04-05 |
+| [RiE 730.150](RiE%20730.150%20Spezielle%20Bauvorschriften-Bebauungspl%C3%A4ne.md) | Spezielle Bauvorschriften / Bebauungspläne |  | 2007-09-24 | 2014-04-15 |
