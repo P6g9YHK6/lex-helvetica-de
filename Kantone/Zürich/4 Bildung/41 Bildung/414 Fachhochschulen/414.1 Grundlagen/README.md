@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -18,5 +18,6 @@
 | [414.114](414.114%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Rekurserledigung%20im%20Fachhochschulbereich.md) | Beschluss des Regierungsrates über die Rekurserledigung im Fachhochschulbereich |  | 2004-01-01 | 2004-01-01 |
 | [414.12](414.12%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20ab%E2%80%A6%20%28FHV%29.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Fachhochschulvereinbarung ab 2005 (FHV) |  | 2005-10-01 | 2005-10-01 |
 | [414.15](414.15%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachschulvereinbarung.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Fachschulvereinbarung |  | 1999-04-28 | 1999-04-28 |
+| [414.153](414.153%20Gesetz%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%E2%80%A6%20%28HFSV%29.md) | Gesetzüber den Beitritt zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) |  | 2014-05-01 | 2014-05-01 |
 | [414.16](414.16%20Gesetz%20%C3%BCber%20den%20Beitritt%20zum%20Regionalen%20Schulabkommen%20%C3%BCber%20die%20gegenseitige%20Aufnahme%E2%80%A6%20%28RSA%202009%29.md) | Gesetz über den Beitritt zum Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) | RSA 2009 | 2005-08-01 | 2009-08-01 |
 | [414.17](414.17%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-16 | 2013-05-01 |
