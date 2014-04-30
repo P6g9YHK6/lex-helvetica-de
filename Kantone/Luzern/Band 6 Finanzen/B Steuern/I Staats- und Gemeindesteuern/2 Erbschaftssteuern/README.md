@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,11 +10,6 @@
 |---|---|---|---|---|
 | [630](630%20Gesetz%20betreffend%20die%20Erbschaftssteuern%20%28EStG%29.md) | Gesetz betreffend die Erbschaftssteuern | EStG | 2002-01-01 | 2013-06-01 |
 | [632](632%20Verordnung%20betreffend%20Mitteilung%20von%20Erbschaftsf%C3%A4llen.md) | Verordnung betreffend Mitteilung von Erbschaftsfällen |  | 1910-01-01 | 2008-01-01 |
-| [807](807%20Verordnung%20f%C3%BCr%20das%20Ausbildungszentrum%20f%C3%BCr%20Gesundheitsberufe%20des%20Kantons%20Luzern.md) | Verordnung für das Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2005-10-01 | 2009-03-01 |
-| [811](811%20Reglement%20%C3%BCber%20Pr%C3%BCfungen%20und%20Promotion%20an%20der%20Schule%20f%C3%BCr%20Pflegeassistenz%20am%20Ausbildungszentrum%E2%80%A6.md) | Reglement über Prüfungen und Promotion an der Schule für Pflegeassistenz am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2001-01-01 | 2009-03-01 |
 | [933](933%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1967-09-18 | 1967-09-19 |
 | [726a](726a%20Reglement%20%C3%BCber%20die%20Zulassung%20und%20den%20Einsatz%20von%20Jagdhunden.md) | Reglement über die Zulassung und den Einsatz von Jagdhunden |  | 1993-07-01 | 2014-04-01 |
-| [808a](808a%20Reglement%20%C3%BCber%20Ausbildung%2C%20Pr%C3%BCfungen%20und%20Promotion%20an%20den%20Schulen%20in%20Luzern%20f%C3%BCr%20Gesundheits%E2%80%A6.md) | Reglement über Ausbildung, Prüfungen und Promotion an den Schulen in Luzern für Gesundheits- und Krankenpflege Diplomniveau II E und II K am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2006-10-01 | 2009-03-01 |
-| [808b](808b%20Reglement%20%C3%BCber%20Ausbildung%2C%20Pr%C3%BCfungen%20und%20Promotion%20an%20der%20Schule%20in%20Sursee%20f%C3%BCr%20Gesundheits%E2%80%A6.md) | Reglement über Ausbildung, Prüfungen und Promotion an der Schule in Sursee für Gesundheits- und Krankenpflege Diplomniveau II am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2006-10-01 | 2009-03-01 |
-| [809b](809b%20Reglement%20%C3%BCber%20Ausbildung%20und%20Diplomierung%20an%20der%20Schule%20f%C3%BCr%20Physiotherapie%20am%20Ausbildungszentrum%E2%80%A6.md) | Reglement über Ausbildung und Diplomierung an der Schule für Physiotherapie am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2006-04-15 | 2009-03-01 |
 | [853a](853a%20Beschluss%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%20des%20Gesamtarbeitsvertrages%20f%C3%BCr%20die%20Tankstellenshops%E2%80%A6.md) | Beschluss über die Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages für die Tankstellenshops des Kantons Luzern |  | 2007-06-01 | 2012-08-01 |
