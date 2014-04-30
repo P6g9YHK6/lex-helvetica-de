@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [821.30.1](821.30.1%20Gesetz%20%C3%BCber%20die%20Lebensmittelsicherheit%20%28LMSG%29.md) | Gesetz über die Lebensmittelsicherheit | LMSG | 2003-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [821.30.11](821.30.11%20Reglement%20%C3%BCber%20die%20Lebensmittelsicherheit%20%28LMSR%29.md) | Reglement über die Lebensmittelsicherheit | LMSR | 2014-05-01 | 2014-05-01 ([FR 2014_038](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3965/pdf_file)) |
 | [821.30.16](821.30.16%20Verordnung%20%C3%BCber%20den%20Tarif%20der%20Kosten%20des%20Amts%20f%C3%BCr%20Lebensmittelsicherheit%20und%20Veterin%C3%A4rwesen%20%28KLSVWV%29.md) | Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen | KLSVWV | 1996-01-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
