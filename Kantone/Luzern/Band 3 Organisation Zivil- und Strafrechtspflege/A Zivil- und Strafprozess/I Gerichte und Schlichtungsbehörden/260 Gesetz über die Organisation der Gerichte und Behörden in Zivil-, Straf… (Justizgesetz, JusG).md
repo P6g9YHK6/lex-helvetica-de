@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2013-06-01"
+version_date: "2014-05-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 260 Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) 
 
-## vom 10. Mai 2010* (Stand 1. Juni 2013)
+## vom 10. Mai 2010* (Stand 1. Mai 2014)
 
 Der Kantonsrat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009[^vom_10_mai_2010_stand_1_juni_2013-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009[^vom_10_mai_2010_stand_1_mai_2014-1],
 
 beschliesst:
 
-[^vom_10_mai_2010_stand_1_juni_2013-1]: KR 2010 534
+[^vom_10_mai_2010_stand_1_mai_2014-1]: KR 2010 534
 
 ## I. Allgemeine Bestimmungen
 
@@ -851,11 +851,15 @@ a. Allgemeines
 
 <sup>2</sup> Sie können andere Behörden von Bund, Kantonen und Gemeinden über die eingeleiteten Strafverfahren und die Strafentscheide bei Verbrechen und Vergehen informieren, soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind und das Interesse an der Information die schutzwürdigen Interessen der betroffenen Personen überwiegt.
 
+<sup>2</sup> <sup>bis</sup> Sind Personen betroffen, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989[^art_87-2] betreut werden, informieren sie das Gesundheits- und Sozialdepartement im Sinn von Absatz 2.[^art_87-3]
+
 <sup>3</sup> Hat eine Behörde, die dazu berechtigt ist, Strafanzeige eingereicht, ist ihr mitzuteilen, wie das Verfahren erledigt wurde, wenn die Behörde zur Erfüllung ihrer gesetzlichen Aufgabe darauf angewiesen ist.
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere in einer Verordnung. Vorbehalten bleiben Mitteilungsrechte und -pflichten aufgrund anderer Gesetze.
 
 [^art_87-1]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
+[^art_87-2]: SRL Nr. 892
+[^art_87-3]: Eingefügt durch Änderung vom 27. Januar 2014, in Kraft seit dem 1. Mai 2014 (G 2014 166).
 
 #### Überweisungen
 
@@ -1001,94 +1005,94 @@ Die bei den Jugendgerichten im Zeitpunkt des Inkrafttretens der Schweizerischen 
 
 35
 
-p. Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Escholzmatt und Marbach zu einem Friedensrichterkreis vom 22. November 1999<sup>75</sup>, q. Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Pfaffnau und Roggliswil zu einem Friedensrichterkreis vom 9. Mai 2000<sup>76</sup>, r. Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Rickenbach und Pfeffikon zu einem Friedensrichterkreis vom 19. Januar 2004<sup>77</sup>, s. Kantonsratsbeschluss über die Aufteilung der Friedensrichterkreise Aesch und Römerswil und über die Vereinigung der Gemeinden Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum Friedensrichterkreis Hitzkirch vom 4. März 2008<sup>78</sup>, t. Kantonsratsbeschluss über die Zahl und die Zusammensetzung der Berufsgruppen des Arbeitsgerichtes zur Bestellung der Fachrichterinnen und -richter vom 9. März 2009<sup>79</sup>, u. Grossratsbeschluss über die Zahl der Amtsstatthalter und Amtsstatthalterinnen vom 8. Mai 2001<sup>80</sup>, v. Grossratsbeschluss über die Errichtung eines kantonalen Untersuchungsrichteramtes vom 23. Juni 1998<sup>81</sup>, w. Grossratsbeschluss über die Zahl der kantonalen Untersuchungsrichterinnen und - richter vom 29. November 2004<sup>82</sup>.
+p. Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Escholzmatt und Marbach zu einem Friedensrichterkreis vom 22. November 1999<sup>77</sup>, q. Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Pfaffnau und Roggliswil zu einem Friedensrichterkreis vom 9. Mai 2000<sup>78</sup>, r. Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Rickenbach und Pfeffikon zu einem Friedensrichterkreis vom 19. Januar 2004<sup>79</sup>, s. Kantonsratsbeschluss über die Aufteilung der Friedensrichterkreise Aesch und Römerswil und über die Vereinigung der Gemeinden Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum Friedensrichterkreis Hitzkirch vom 4. März 2008<sup>80</sup>, t. Kantonsratsbeschluss über die Zahl und die Zusammensetzung der Berufsgruppen des Arbeitsgerichtes zur Bestellung der Fachrichterinnen und -richter vom 9. März 2009<sup>81</sup>, u. Grossratsbeschluss über die Zahl der Amtsstatthalter und Amtsstatthalterinnen vom 8. Mai 2001<sup>82</sup>, v. Grossratsbeschluss über die Errichtung eines kantonalen Untersuchungsrichteramtes vom 23. Juni 1998<sup>83</sup>, w. Grossratsbeschluss über die Zahl der kantonalen Untersuchungsrichterinnen und - richter vom 29. November 2004<sup>84</sup>.
 
 ### § 107 <a id="art-107"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang<sup>83</sup> geändert: a. Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer vom 14. September 2009<sup>84</sup>, b. Stimmrechtsgesetz vom 25. Oktober 1988<sup>85</sup>, c. Organisationsgesetz vom 13. März 1995<sup>86</sup>,
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang<sup>85</sup> geändert: a. Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer vom 14. September 2009<sup>86</sup>, b. Stimmrechtsgesetz vom 25. Oktober 1988<sup>87</sup>, c. Organisationsgesetz vom 13. März 1995<sup>88</sup>,
 
-<sup>74</sup> <sup>G 1996 350 (SRL Nr. 268f)</sup>
+<sup>76</sup> <sup>G 1996 350 (SRL Nr. 268f)</sup>
 
-<sup>75</sup> <sup>G 2000 141 (SRL Nr. 270)</sup>
+<sup>77</sup> <sup>G 2000 141 (SRL Nr. 270)</sup>
 
-<sup>76</sup> <sup>G 2000 201 (SRL Nr. 270a)</sup>
+<sup>78</sup> <sup>G 2000 201 (SRL Nr. 270a)</sup>
 
-<sup>77</sup> <sup>G 2004 26 (SRL Nr. 271a)</sup>
+<sup>79</sup> <sup>G 2004 26 (SRL Nr. 271a)</sup>
 
-<sup>78</sup> <sup>G 2008 121 (SRL Nr. 271d)</sup>
+<sup>80</sup> <sup>G 2008 121 (SRL Nr. 271d)</sup>
 
-<sup>79</sup> <sup>G 2009 75 (SRL Nr. 277)</sup>
+<sup>81</sup> <sup>G 2009 75 (SRL Nr. 277)</sup>
 
-<sup>80</sup> <sup>G 2001 121 (SRL Nr. 309)</sup>
+<sup>82</sup> <sup>G 2001 121 (SRL Nr. 309)</sup>
 
-<sup>81</sup> <sup>G 1998 181 (SRL Nr. 318)</sup>
+<sup>83</sup> <sup>G 1998 181 (SRL Nr. 318)</sup>
 
-<sup>82</sup> <sup>G 2004 552 (SRL Nr. 319)</sup>
+<sup>84</sup> <sup>G 2004 552 (SRL Nr. 319)</sup>
 
-<sup>83</sup> <sup>Die Erlassänderungen, die der Kantonsrat am 10. Mai 2010 zusammen mit dem Gesetz über die Or-</sup> ganisation der Gerichte und Behörden in Zivil- und Strafverfahren beschlossen hat, bilden gemäss § 107 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Juli 2010 in der Gesetzessammlung veröffentlicht wurde (G 2010 161). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+<sup>85</sup> <sup>Die Erlassänderungen, die der Kantonsrat am 10. Mai 2010 zusammen mit dem Gesetz über die Or-</sup> ganisation der Gerichte und Behörden in Zivil- und Strafverfahren beschlossen hat, bilden gemäss § 107 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Juli 2010 in der Gesetzessammlung veröffentlicht wurde (G 2010 161). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
 
-<sup>84</sup> <sup>SRL Nr. 7</sup>
+<sup>86</sup> <sup>SRL Nr. 7</sup>
 
-<sup>85</sup> <sup>SRL Nr. 10</sup>
+<sup>87</sup> <sup>SRL Nr. 10</sup>
 
-<sup>86</sup> <sup>SRL Nr. 20</sup> 36
+<sup>88</sup> <sup>SRL Nr. 20</sup> 36
 
-d. Kantonsratsgesetz vom 28. Juni 1976<sup>87</sup>, e. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972<sup>88</sup>, f. Gesetz über die Organisation des Verwaltungsgerichts vom 3. Juli 1972<sup>89</sup>, g. Behördengesetz vom 17. November 1970<sup>90</sup>, h. Personalgesetz vom 26. Juni 2001<sup>91</sup>, i. Gemeindegesetz vom 4. Mai 2004<sup>92</sup>, j. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000<sup>93</sup>, k. Grundbuch-Gesetz vom 14. Juli 1930<sup>94</sup>, l. Beurkundungsgesetz vom 18. September 1973<sup>95</sup>, m. Anwaltsgesetz vom 4. März 2002<sup>96</sup>, n. Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996<sup>97</sup>, o. Gesetz über die Strafprozessordnung vom 3. Juni 1957<sup>98</sup>, p. Gesetz über die Luzerner Polizei vom 27. Januar 1998<sup>99</sup>, q. Finanzhaushaltgesetz vom 13. September 1977<sup>100</sup>, r. Finanzkontrollgesetz vom 8. März 2004<sup>101</sup>, s. Steuergesetz vom 22. November 1999<sup>102</sup>, t. Fischereigesetz vom 30. Juni 1997<sup>103</sup>, u. Kantonales Jagdgesetz vom 5. Dezember 1989<sup>104</sup>, v. Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt) vom 29. November 1926<sup>105</sup>, w. Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 23. März 1998<sup>106</sup>, x. Sozialhilfegesetz vom 24. Oktober 1989<sup>107</sup>,
+d. Kantonsratsgesetz vom 28. Juni 1976<sup>89</sup>, e. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972<sup>90</sup>, f. Gesetz über die Organisation des Verwaltungsgerichts vom 3. Juli 1972<sup>91</sup>, g. Behördengesetz vom 17. November 1970<sup>92</sup>, h. Personalgesetz vom 26. Juni 2001<sup>93</sup>, i. Gemeindegesetz vom 4. Mai 2004<sup>94</sup>, j. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000<sup>95</sup>, k. Grundbuch-Gesetz vom 14. Juli 1930<sup>96</sup>, l. Beurkundungsgesetz vom 18. September 1973<sup>97</sup>, m. Anwaltsgesetz vom 4. März 2002<sup>98</sup>, n. Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996<sup>99</sup>, o. Gesetz über die Strafprozessordnung vom 3. Juni 1957<sup>100</sup>, p. Gesetz über die Luzerner Polizei vom 27. Januar 1998<sup>101</sup>, q. Finanzhaushaltgesetz vom 13. September 1977<sup>102</sup>, r. Finanzkontrollgesetz vom 8. März 2004<sup>103</sup>, s. Steuergesetz vom 22. November 1999<sup>104</sup>, t. Fischereigesetz vom 30. Juni 1997<sup>105</sup>, u. Kantonales Jagdgesetz vom 5. Dezember 1989<sup>106</sup>, v. Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt) vom 29. November 1926<sup>107</sup>, w. Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 23. März 1998<sup>108</sup>, x. Sozialhilfegesetz vom 24. Oktober 1989<sup>109</sup>,
 
-<sup>87</sup> <sup>SRL Nr. 30</sup>
+<sup>89</sup> <sup>SRL Nr. 30</sup>
 
-<sup>88</sup> <sup>SRL Nr. 40</sup>
+<sup>90</sup> <sup>SRL Nr. 40</sup>
 
-<sup>89</sup> <sup>SRL Nr. 41</sup>
+<sup>91</sup> <sup>SRL Nr. 41</sup>
 
-<sup>90</sup> <sup>SRL Nr. 50</sup>
+<sup>92</sup> <sup>SRL Nr. 50</sup>
 
-<sup>91</sup> <sup>SRL Nr. 51</sup>
+<sup>93</sup> <sup>SRL Nr. 51</sup>
 
-<sup>92</sup> <sup>SRL Nr. 150</sup>
+<sup>94</sup> <sup>SRL Nr. 150</sup>
 
-<sup>93</sup> <sup>SRL Nr. 200</sup>
+<sup>95</sup> <sup>SRL Nr. 200</sup>
 
-<sup>94</sup> <sup>SRL Nr. 225</sup>
+<sup>96</sup> <sup>SRL Nr. 225</sup>
 
-<sup>95</sup> <sup>SRL Nr. 255</sup>
+<sup>97</sup> <sup>SRL Nr. 255</sup>
 
-<sup>96</sup> <sup>SRL Nr. 280</sup>
+<sup>98</sup> <sup>SRL Nr. 280</sup>
 
-<sup>97</sup> <sup>SRL Nr. 290</sup>
+<sup>99</sup> <sup>SRL Nr. 290</sup>
 
-<sup>98</sup> <sup>SRL Nr. 305</sup>
+<sup>100</sup> <sup>SRL Nr. 305</sup>
 
-<sup>99</sup> <sup>SRL Nr. 350</sup>
+<sup>101</sup> <sup>SRL Nr. 350</sup>
 
-<sup>100</sup> <sup>SRL Nr. 600</sup>
+<sup>102</sup> <sup>SRL Nr. 600</sup>
 
-<sup>101</sup> <sup>SRL Nr. 615</sup>
+<sup>103</sup> <sup>SRL Nr. 615</sup>
 
-<sup>102</sup> <sup>SRL Nr. 620</sup>
+<sup>104</sup> <sup>SRL Nr. 620</sup>
 
-<sup>103</sup> <sup>SRL Nr. 720</sup>
+<sup>105</sup> <sup>SRL Nr. 720</sup>
 
-<sup>104</sup> <sup>SRL Nr. 725</sup>
+<sup>106</sup> <sup>SRL Nr. 725</sup>
 
-<sup>105</sup> <sup>SRL Nr. 851</sup>
+<sup>107</sup> <sup>SRL Nr. 851</sup>
 
-<sup>106</sup> <sup>SRL Nr. 865</sup>
+<sup>108</sup> <sup>SRL Nr. 865</sup>
 
-<sup>107</sup> <sup>SRL Nr. 892</sup> 37
+<sup>109</sup> <sup>SRL Nr. 892</sup> 37
 
-y. Kantonales Waldgesetz vom 1. Februar 1999<sup>108</sup>, z. Gewerbepolizeigesetz vom 23. Januar 1995<sup>109</sup>.
+y. Kantonales Waldgesetz vom 1. Februar 1999<sup>110</sup>, z. Gewerbepolizeigesetz vom 23. Januar 1995<sup>111</sup>.
 
 ### § 108 <a id="art-108"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum<sup>110</sup>.
+Inkrafttreten Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum<sup>112</sup>.
 
 Luzern, 10. Mai 2010
 
 Im Namen des Kantonsrates Der Präsident: Hans Luternauer Der Staatsschreiber: Markus Hodel
 
-<sup>108</sup> <sup>SRL Nr. 945</sup>
+<sup>110</sup> <sup>SRL Nr. 945</sup>
 
-<sup>109</sup> <sup>SRL Nr. 955</sup>
+<sup>111</sup> <sup>SRL Nr. 955</sup>
 
-<sup>110</sup> <sup>Die Referendumsfrist lief am 21. Juli 2010 unbenützt ab (K 2010 2109).</sup>
+<sup>112</sup> <sup>Die Referendumsfrist lief am 21. Juli 2010 unbenützt ab (K 2010 2109).</sup>
