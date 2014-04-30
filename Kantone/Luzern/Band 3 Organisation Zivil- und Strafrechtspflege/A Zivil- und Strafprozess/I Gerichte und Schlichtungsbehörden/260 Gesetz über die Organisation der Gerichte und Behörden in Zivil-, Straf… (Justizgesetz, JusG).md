@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2013-06-01"
+version_date: "2014-05-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 260 Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) 
 
-## vom 10. Mai 2010* (Stand 1. Juni 2013)
+## vom 10. Mai 2010* (Stand 1. Mai 2014)
 
 Der Kantonsrat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009[^vom_10_mai_2010_stand_1_juni_2013-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009[^vom_10_mai_2010_stand_1_mai_2014-1],
 
 beschliesst:
 
-[^vom_10_mai_2010_stand_1_juni_2013-1]: KR 2010 534
+[^vom_10_mai_2010_stand_1_mai_2014-1]: KR 2010 534
 
 ## I. Allgemeine Bestimmungen
 
@@ -801,11 +801,15 @@ a. Allgemeines
 
 <sup>2</sup> Sie können andere Behörden von Bund, Kantonen und Gemeinden über die eingeleiteten Strafverfahren und die Strafentscheide bei Verbrechen und Vergehen informieren, soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind und das Interesse an der Information die schutzwürdigen Interessen der betroffenen Personen überwiegt.
 
+<sup>2</sup> <sup>bis</sup> Sind Personen betroffen, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989[^art_87-2] betreut werden, informieren sie das Gesundheits- und Sozialdepartement im Sinn von Absatz 2.[^art_87-3]
+
 <sup>3</sup> Hat eine Behörde, die dazu berechtigt ist, Strafanzeige eingereicht, ist ihr mitzuteilen, wie das Verfahren erledigt wurde, wenn die Behörde zur Erfüllung ihrer gesetzlichen Aufgabe darauf angewiesen ist.
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere in einer Verordnung. Vorbehalten bleiben Mitteilungsrechte und -pflichten aufgrund anderer Gesetze.
 
 [^art_87-1]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
+[^art_87-2]: SRL Nr. 892
+[^art_87-3]: Eingefügt durch Änderung vom 27. Januar 2014, in Kraft seit dem 1. Mai 2014 (G 2014 166).
 
 #### § 88 Überweisungen <a id="art-88"></a>
 
