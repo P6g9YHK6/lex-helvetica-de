@@ -1,0 +1,65 @@
+---
+canton: "GL"
+nr: "IX D/633/5"
+title: "Verordnung über die Viehsteuer"
+short: "Viehsteuerverordnung"
+link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.5"
+version_date: "2014-05-01"
+type: "Verordnung"
+adopted: "2014-04-22"
+in_force_since: "2010-04-01"
+source_format: "lexwork"
+---
+
+# Verordnung über die Viehsteuer
+
+(Viehsteuerverordnung)
+
+Vom 22.04.2014 (Stand 01.05.2014)
+
+Der Regierungsrat,
+
+gestützt auf Artikel 25 des Einführungsgesetzes zum Tierschutzgesetz und zum Tierseuchengesetz[^preamble-1],
+
+verordnet:
+
+[^preamble-1]: GS [IV G/3/2](https://gesetze.gl.ch/data/IV-G.3.2/de)
+
+## Art. 1 Viehsteuer <a id="art-1"></a>
+
+<sup>1</sup> Der Tierhalter oder die Tierhalterin respektive der Alpbewirtschafter oder die Alpbewirtschafterin (nachfolgend: Tierhalter) haben pro Tier zu entrichten:
+
+- a. Pferd, Maulesel, Maultier · 5.00 Franken;
+- b. Pony, Kleinpferde, Esel · 2.50 Franken;
+- c. Rindvieh älter als 120 Tage · 2.50 Franken;
+- d. Schwein (ohne Saugferkel) · 1.00 Franken;
+- e. Schaf und Ziegen älter als sechs Monate · 0.60 Franken;
+- f. Hirsch, Lama, Alpaka · 1.80 Franken;
+- g. Kaninchen (jeden Alters) für Bestände mit mehr als 50 Zuchttieren · 0.10 Franken;
+- h. Geflügel für Bestände mit mehr als 250 Lege- oder Zuchttieren · 0.10 Franken.
+
+<sup>2</sup> Je Bienenvolk beträgt die Steuer 0.50 Franken.
+
+## Art. 2 Einzug <a id="art-2"></a>
+
+<sup>1</sup> Die Viehsteuern werden gleichzeitig mit den Entsorgungsbeiträgen (Art. 13 Abs. 3 Veterinärverordnung[^art_2-1]) vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung im Mai und für ausserkantonale Alptiere der Tag der Alpfahrt.
+
+[^art_2-1]: GS [IX D/633/2](https://gesetze.gl.ch/data/IX-D.633.2/de)
+
+## Art. 3 Kostentragung im Schadenfall <a id="art-3"></a>
+
+<sup>1</sup> Im Schadenfall werden nur Tiere entschädigt, für welche die Viehsteuer bezahlt worden ist.
+
+## Art. 4 Rechtsschutz <a id="art-4"></a>
+
+<sup>1</sup> Zur Erhebung der Viehsteuer werden die Rechnungen als Verfügungen ausgestaltet.
+
+<sup>2</sup> Gegen diese kann binnen 30 Tagen beim Kantonstierarzt oder bei der Kantonstierärztin Einsprache erhoben werden.
+
+SBE 2014 10
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.04.2014 | 01.05.2014 | Erlass | Erstfassung | SBE 2014 10 |
