@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.61](811.61%20Verordnung%20%C3%BCber%20die%20nicht%C3%A4rztlichen%20Psychotherapeutinnen%20und%20Psychotherapeuten%20%28PsyV%29.md) | Verordnung über die nichtärztlichen Psychotherapeutinnen und Psychotherapeuten | PsyV | 2005-06-01 | 2011-03-01 |
+| [811.61](811.61%20Verordnung%20%C3%BCber%20die%20psychologischen%20Psychotherapeutinnen%20und%20-therapeuten%20%28PPsyV%29.md) | Verordnung über die psychologischen Psychotherapeutinnen und -therapeuten | PPsyV | 2005-06-01 | 2014-05-01 |
