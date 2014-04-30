@@ -18,5 +18,5 @@
 | [421.15](421.15%20Verordnung%20%C3%BCber%20den%20Zust%C3%A4ndigkeitsbereich%20der%20Hafenpolizei%20im%20Ordnungsbussenverfahren%E2%80%A6.md) | Verordnung über den Zuständigkeitsbereich der Hafenpolizei im Ordnungsbussenverfahren im Strassenverkehr |  | 1995-02-01 | 1995-02-01 |
 | [421.16](421.16%20Verordnung%20%C3%BCber%20Entw%C3%A4sserungs-%20und%20Abwasseranlagen%20des%20Rheinhafens%20Au%2C%20Muttenz.md) | Verordnung über Entwässerungs- und Abwasseranlagen des Rheinhafens Au, Muttenz |  | 2003-01-15 | 2003-01-22 |
 | [421.17](421.17%20Geb%C3%BChrentarif%20der%20Schweizerischen%20Rheinh%C3%A4fen.md) | Gebührentarif der Schweizerischen Rheinhäfen |  | 2007-12-31 | 2011-01-01 |
-| [425.11](425.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Baubewilligungen.md) | Verordnung über die Gebühren für Baubewilligungen |  | 2004-10-01 | 2011-07-01 |
+| [425.11](425.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Baubewilligungsbeh%C3%B6rden.md) | Verordnung über die Gebühren der Baubewilligungsbehörden |  | 2004-10-01 | 2014-05-01 ([BL 2014.026](https://bl.clex.ch/api/de/change_documents/file_dictionaries/30/pdf_file)) |
 | [427.11](427.11%20Verordnung%20%C3%BCber%20Bewilligungs-%20und%20Kontrollgeb%C3%BChren%20im%20Abfallwesen.md) | Verordnung über Bewilligungs- und Kontrollgebühren im Abfallwesen |  | 1997-01-01 | 2007-07-01 |
