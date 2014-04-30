@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
+![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
 
 ## Bereiche
 
@@ -17,4 +17,3 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [329](329%20Verordnung%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20%C3%9Cberstellung%20verurteilter%20Personen.md) | Verordnung zum Übereinkommen über die Überstellung verurteilter Personen |  | 2005-01-01 | 2011-01-01 |
-| [404](404%20Verordnung%20%C3%BCber%20die%20Kommission%20f%C3%BCr%20Jugendfragen%20%282002%29.md) | Verordnung über die Kommission für Jugendfragen |  | 2002-01-01 | - |
