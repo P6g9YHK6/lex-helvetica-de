@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 125](https://img.shields.io/badge/Erlasse-125-A3261F)
+![Erlasse: 126](https://img.shields.io/badge/Erlasse-126-A3261F)
 
 ## Erlasse
 
@@ -132,4 +132,5 @@
 | [790.519](790.519%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRoti%20Flue%20-%20D%C3%BCbach%C2%BB%2C%20Rothenfluh.md) | Verordnung über das Naturschutzgebiet «Roti Flue - Dübach», Rothenfluh |  | 2013-03-01 | 2013-03-01 |
 | [790.520](790.520%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABZigflue%C2%BB%2C%20Oltingen.md) | Verordnung über das Naturschutzgebiet «Zigflue», Oltingen |  | 2014-01-01 | 2014-01-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2014-02-01 |
+| [790.522](790.522%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRoter%20Herd%C2%BB%2C%20Bennwil.md) | Verordnung über das Naturschutzgebiet «Roter Herd», Bennwil |  | 2014-05-01 | 2014-05-01 |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
