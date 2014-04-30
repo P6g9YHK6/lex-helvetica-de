@@ -4,79 +4,56 @@ nr: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 short: "Viehsteuerverordnung, ViehStV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.5"
-version_date: "2011-02-01"
+version_date: "2014-05-01"
 type: "Verordnung"
 adopted: "2014-04-22"
 in_force_since: "2010-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung über die Viehsteuer
 
-# IX D/633/5
+(Viehsteuerverordnung)
 
-1995
-
-## Beschluss über die Viehsteuer
-
-(Erlassen vom Regierungsrat am 25. Januar 2011)
+Vom 22.04.2014 (Stand 01.05.2014)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 40 und 41 der kantonalen Verordnung vom 25. September 1996 zum eidgenössischen Tierseuchengesetz,[^beschluss_über_die_viehsteuer-1]
+gestützt auf Artikel 25 des Einführungsgesetzes zum Tierschutzgesetz und zum Tierseuchengesetz[^preamble-1],
 
-beschliesst:
+verordnet:
 
-[^beschluss_über_die_viehsteuer-1]: GS IX D/633/2 1.5.2011–35
+[^preamble-1]: GS [IV G/3/2](https://gesetze.gl.ch/data/IV-G.3.2/de)
 
-### Art. 1 <a id="art-1"></a>
+## Art. 1 Viehsteuer <a id="art-1"></a>
 
-Beiträge der Tierhalter
+<sup>1</sup> Der Tierhalter oder die Tierhalterin respektive der Alpbewirtschafter oder die Alpbewirtschafterin (nachfolgend: Tierhalter) haben pro Tier zu entrichten:
 
-<sup>1</sup> Die Halter haben zu Gunsten des Tierseuchenfonds folgende Beiträge je Tier zu entrichten:
+- a. Pferd, Maulesel, Maultier · 5.00 Franken;
+- b. Pony, Kleinpferde, Esel · 2.50 Franken;
+- c. Rindvieh älter als 120 Tage · 2.50 Franken;
+- d. Schwein (ohne Saugferkel) · 1.00 Franken;
+- e. Schaf und Ziegen älter als sechs Monate · 0.60 Franken;
+- f. Hirsch, Lama, Alpaka · 1.80 Franken;
+- g. Kaninchen (jeden Alters) für Bestände mit mehr als 50 Zuchttieren · 0.10 Franken;
+- h. Geflügel für Bestände mit mehr als 250 Lege- oder Zuchttieren · 0.10 Franken.
 
-| – | Pferde, Maulesel, Maultiere | Fr. 10.00 |
-|---|---|---|
-| – | Ponies, Kleinpferde, Esel | Fr.   5.00 |
-| – | Rindvieh älter als 120 Tage | Fr.   5.00 |
-| – | Schweine (ohne Saugferkel) | Fr.   2.00 |
-| – | Schafe und Ziegen älter als 6 Monate | Fr.   1.20 |
-| – | Geflügel für Bestände mit mehr als |
-| 250 Lege- oder Zuchttieren | Fr.   0.10 |
-| – | Kaninchen (jeden Alters) für Bestände |
-| mit mehr als 50 Zuchttieren | Fr.   0.20 |
-| – | Hirsche, Lamas, Alpakas | Fr.   3.60 |
+<sup>2</sup> Je Bienenvolk beträgt die Steuer 0.50 Franken.
 
-<sup>2</sup> Je Bienenvolk beträgt der Beitrag 50 Rappen.
+## Art. 2 Einzug <a id="art-2"></a>
 
-### Art. 2 <a id="art-2"></a>
+<sup>1</sup> Die Viehsteuern werden gleichzeitig mit den Entsorgungsbeiträgen (Art. 13 Abs. 3 Veterinärverordnung[^art_2-1]) vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung im Mai und für ausserkantonale Alptiere der Tag der Alpfahrt.
 
-Einzug
+[^art_2-1]: GS [IX D/633/2](https://gesetze.gl.ch/data/IX-D.633.2/de)
 
-Die Viehsteuer wird durch die Hauptabteilung Gesundheit den Tierhaltern resp. den Alpbetreibern in Rechnung gestellt. Für die Berechnung der Viehsteuer gelten als Stichtage die Viehzählung im Mai und für ausserkantonale Alptiere der Tag der Alpfahrt.
-
-### Viehsteuer – B
-
-#### Art. 3 <a id="art-3"></a>
-
-Kostentragung im Schadenfall
+## Art. 3 Kostentragung im Schadenfall <a id="art-3"></a>
 
 <sup>1</sup> Im Schadenfall werden nur Tiere entschädigt, für welche die Viehsteuer bezahlt worden ist.
 
-<sup>2</sup> Die Entsorgungskosten für Tierkadaver werden bei Nichtbezahlen der Viehsteuer dem Tierhalter vollumfänglich verrechnet.
+## Art. 4 Rechtsschutz <a id="art-4"></a>
 
-## IX D/633/5
+<sup>1</sup> Zur Erhebung der Viehsteuer werden die Rechnungen als Verfügungen ausgestaltet.
 
-### Art. 4 <a id="art-4"></a>
+<sup>2</sup> Gegen diese kann binnen 30 Tagen beim Kantonstierarzt oder bei der Kantonstierärztin Einsprache erhoben werden.
 
-Rechtsschutz
-
-Der Rechtsschutz richtet sich unter Vorbehalt von Artikel 46 der kantonalen Verordnung zum eidgenössischen Tierseuchengesetz nach dem Verwaltungsrechtspflegegesetz[^art_4-1].
-
-[^art_4-1]: GS III G/1
-
-### Art. 5 <a id="art-5"></a>
-
-Inkrafttreten
-
-Dieser Beschluss tritt am 1. Februar 2011 in Kraft und ersetzt denjenigen vom 26. Januar 2010.
+SBE 2014 10
