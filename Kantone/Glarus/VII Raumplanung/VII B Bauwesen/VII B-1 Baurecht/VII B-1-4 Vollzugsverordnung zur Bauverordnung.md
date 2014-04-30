@@ -4,7 +4,7 @@ nr: "VII B/1/4"
 title: "Vollzugsverordnung zur Bauverordnung"
 short: "Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.4"
-version_date: "2011-07-01"
+version_date: "2014-05-01"
 type: "Verordnung"
 adopted: "2011-06-07"
 in_force_since: "1989-10-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zur Bauverordnung
 
-Vom 07.06.2011 (Stand 01.07.2011)
+Vom 07.06.2011 (Stand 01.05.2014)
 
 Der Regierungsrat,
 
@@ -112,6 +112,8 @@ verordnet:
 - c. mündliche Meldung an die Brandschutzbehörde:
   - 1. Erstellung der Kamine und Feuerstätten.
 
+<sup>2</sup> Die Erstellung bewilligungsfreier Solaranlagen ist 30 Tage vor dem tatsächlichen Baubeginn der zuständigen Gemeindebaubehörde schriftlich und unter Einreichung des Projektbeschriebs, des Dachaufsichts- und -ansichtsplans und des Schnittplans zu melden.
+
 ## 4. Verbindliche Normen von Fachorganisationen
 
 ### Art. 13 Angemessene Erschliessung durch den öffentlichen Verkehr (Baureife) <a id="art-13"></a>
@@ -149,3 +151,4 @@ SBE XII/2 140
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 07.06.2011 | 01.07.2011 | Erlass | Erstfassung | SBE XII/2 140 |
+| 29.04.2014 | 01.05.2014 | Art. 12 Abs. 2 | eingefügt | SBE 2014 14 |
