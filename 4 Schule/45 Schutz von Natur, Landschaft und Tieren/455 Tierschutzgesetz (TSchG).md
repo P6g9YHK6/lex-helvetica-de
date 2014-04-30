@@ -3,8 +3,8 @@ sr: "455"
 title: "Tierschutzgesetz vom 16. Dezember 2005 (TSchG)"
 short: "TSchG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20131001/de"
-version_date: "2013-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20140501/de"
+version_date: "2014-05-01"
 type: "Bundesgesetz"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (TSchG)
 
-vom 16. Dezember 2005 (Stand am 1. Oktober 2013)
+vom 16. Dezember 2005 (Stand am 1. Mai 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -240,11 +240,31 @@ Tierversuche, die dem Tier Schmerzen, Leiden oder Schäden zufügen, es in Angst
 
 #### Art. 20a[^art_20a-1] <a id="art-20a"></a>
 
-[^art_20a-1]: Noch nicht in Kraft. 
+Information der Öffentlichkeit
 
-### 6a. Abschnitt:[^6a_abschnitt_25-1]
+<sup>1</sup> Nach Beendigung eines Tierversuchs veröffentlicht das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^art_20a-2] folgende Angaben:
 
-[^6a_abschnitt_25-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
+- a. den Titel und das Fachgebiet des Tierversuchs;
+- b. den Versuchszweck;
+- c. die Anzahl der eingesetzten Tiere pro Tierart;
+- d. den Schweregrad der Belastung der Tiere.
+
+<sup>2</sup> Der Bundesrat kann vorsehen, dass weitere Angaben veröffentlicht werden, sofern
+
+keine überwiegenden schutzwürdigen privaten oder öffentlichen Interessen entgegenstehen.
+
+<sup>3</sup> Er regelt die Einzelheiten, insbesondere den Detailliertheitsgrad der Angaben, die
+
+die für einen Tierversuch verantwortlichen Personen liefern müssen. Er beachtet
+
+dabei die überwiegenden schutzwürdigen privaten oder öffentlichen Interessen.
+
+[^art_20a-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2012 6279, 2013 3707; BBl 2011 7055). 
+[^art_20a-2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen. 
+
+### 6a. Abschnitt:[^6a_abschnitt_26-1]
+
+[^6a_abschnitt_26-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
 
 #### Informationssystem im Bereich der Tierversuche
 
@@ -254,8 +274,7 @@ Tierversuche, die dem Tier Schmerzen, Leiden oder Schäden zufügen, es in Angst
 
 <sup>2</sup> Das Informationssystem enthält die folgenden Personendaten:
 
-- a. Daten zu administrativen und strafrechtlichen Verfolgungen und Sanktionen;
-- b. Daten zu Bewilligungen und zur Überwachung von Tierversuchen;
+- a. Daten zu administrativen und strafrechtlichen Verfolgungen und Sanktionen; b. Daten zu Bewilligungen und zur Überwachung von Tierversuchen;
 - c. Daten zu Bewilligungen und zur Überwachung von Versuchstierhaltungen, -zuchten und -handlungen;
 - d. Daten zu Meldungen von belasteten Tierlinien oder -stämmen;
 - e. Daten zur Aus-, Weiter- und Fortbildung;
@@ -266,7 +285,8 @@ Tierversuche, die dem Tier Schmerzen, Leiden oder Schäden zufügen, es in Angst
 
 <sup>1</sup> Die folgenden Personen dürfen im Rahmen ihrer gesetzlichen Aufgaben Personendaten, insbesondere besonders schützenswerte Personendaten sowie Persönlichkeitsprofile, bearbeiten und im Abrufverfahren auf diese Daten zugreifen:
 
-- a. die Mitarbeiterinnen und Mitarbeiter des Bundesamtes für Veterinärwesen (BVET), die Aufgaben im Zusammenhang mit der Oberaufsicht wahrnehmen; b. die Mitarbeiterinnen und Mitarbeiter der kantonalen Bewilligungsbehörden in ihrem Zuständigkeitsbereich;
+- a. die Mitarbeiterinnen und Mitarbeiter des BLV, die Aufgaben im Zusammenhang mit der Oberaufsicht wahrnehmen;
+- b. die Mitarbeiterinnen und Mitarbeiter der kantonalen Bewilligungsbehörden in ihrem Zuständigkeitsbereich;
 - c. die Mitglieder der kantonalen Kommissionen für Tierversuche in ihrem Zuständigkeitsbereich;
 - d. die Mitarbeiterinnen und Mitarbeiter der Institute, Laboratorien sowie Versuchstierhaltungen, -zuchten und -handlungen in ihrem Zuständigkeitsbereich.
 
@@ -319,7 +339,7 @@ Der Bundesrat regelt:
 
 <sup>2</sup> Ein solches von einem Kanton ausgesprochenes Verbot ist in der ganzen Schweiz gültig.
 
-<sup>3</sup> Das BVET führt ein Verzeichnis der ausgesprochenen Verbote. Dieses kann von den kantonalen Fachstellen nach Artikel 33 zur Erfüllung ihrer gesetzlichen Aufgaben eingesehen werden.[^art_23-1]
+<sup>3</sup> Das BLV führt ein Verzeichnis der ausgesprochenen Verbote. Dieses kann von den kantonalen Fachstellen nach Artikel 33 zur Erfüllung ihrer gesetzlichen Aufgaben eingesehen werden.[^art_23-1]
 
 <sup>4</sup> Der Bundesrat kann völkerrechtliche Verträge über den gegenseitigen Austausch von Informationen über ausgesprochene Verbote abschliessen. Er kann vorsehen, dass im Ausland ausgesprochene Verbote in der Schweiz anwendbar sind.[^art_23-2]
 
@@ -343,9 +363,9 @@ Der Bundesrat regelt:
 
 Behördenbeschwerde
 
-<sup>1</sup> Gegen Verfügungen der kantonalen Behörden betreffend Tierversuche stehen dem BVET die Rechtsmittel des kantonalen und des eidgenössischen Rechts zu.
+<sup>1</sup> Gegen Verfügungen der kantonalen Behörden betreffend Tierversuche stehen dem BLV die Rechtsmittel des kantonalen und des eidgenössischen Rechts zu.
 
-<sup>2</sup> Die kantonalen Behörden eröffnen ihre Entscheide sofort dem BVET.
+<sup>2</sup> Die kantonalen Behörden eröffnen ihre Entscheide sofort dem BLV.
 
 [^art_25-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
 
@@ -387,8 +407,7 @@ Widerhandlungen im Verkehr mit Tieren und Tierprodukten
 - d. Tiere vorschriftswidrig befördert;
 - e. vorschriftswidrig Eingriffe am Tier oder Tierversuche vornimmt;
 - f. Tiere vorschriftswidrig schlachtet;
-- g. andere durch das Gesetz oder die Verordnung verbotene Handlungen an Tieren vornimmt;
-- h.[^art_28-2] vorschriftswidrig gewerbsmässig mit Tieren handelt;
+- g. andere durch das Gesetz oder die Verordnung verbotene Handlungen an Tieren vornimmt; h.[^art_28-2] vorschriftswidrig gewerbsmässig mit Tieren handelt;
 - i.[^art_28-3] vorschriftswidrig lebende Tiere zur Werbung verwendet.
 
 <sup>2</sup> Versuch, Gehilfenschaft und Anstiftung sind strafbar. Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse.[^art_28-4]
@@ -417,7 +436,7 @@ Strafverfolgung
 
 <sup>1</sup> Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-<sup>2</sup> Das BVET verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_31-2] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^art_31-3] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+<sup>2</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_31-2] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^art_31-3] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
 
 <sup>3</sup> Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009 vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
 
@@ -438,7 +457,7 @@ Strafverfolgung
 
 #### Art. 32 Vollzug durch Bund und Kantone <a id="art-32"></a>
 
-<sup>1</sup> Der Bundesrat erlässt die Vollzugsvorschriften. Er kann das BVET ermächtigen, Ausführungsvorschriften technischer Art zu erlassen.[^art_32-1]
+<sup>1</sup> Der Bundesrat erlässt die Vollzugsvorschriften. Er kann das BLV ermächtigen, Ausführungsvorschriften technischer Art zu erlassen.[^art_32-1]
 
 <sup>2</sup> Der Vollzug obliegt den Kantonen, sofern das Gesetz nichts anderes vorsieht. Sie können den Vollzug regionalisieren.
 
@@ -467,7 +486,7 @@ Der Bundesrat kann völkerrechtliche Verträge abschliessen über die Ausbildung
 
 Einsprache
 
-<sup>1</sup> Verfügungen des BVET können mit Einsprache angefochten werden.
+<sup>1</sup> Verfügungen des BLV können mit Einsprache angefochten werden.
 
 <sup>2</sup> Der Einsprache kann die aufschiebende Wirkung entzogen werden.
 
@@ -487,7 +506,7 @@ Die Kantone errichten je eine Fachstelle unter der Verantwortung der Kantonstier
 
 #### Art. 35 Eidgenössische Kommission für Tierversuche <a id="art-35"></a>
 
-<sup>1</sup> Der Bundesrat bestellt eine aus Fachleuten zusammengesetzte Kommission für Tierversuche. Diese berät das BVET und steht den Kantonen für Grundsatzfragen und für umstrittene Fälle zur Verfügung.[^art_35-1]
+<sup>1</sup> Der Bundesrat bestellt eine aus Fachleuten zusammengesetzte Kommission für Tierversuche. Diese berät das BLV und steht den Kantonen für Grundsatzfragen und für umstrittene Fälle zur Verfügung.[^art_35-1]
 
 <sup>2</sup> Die Eidgenössische Kommission für Tierversuche arbeitet mit der Eidgenössischen Ethikkommission für die Biotechnologie im Ausserhumanbereich zusammen.
 
@@ -507,7 +526,7 @@ Prüfungskommissionen
 
 #### Art. 36 Tierversuchsstatistik <a id="art-36"></a>
 
-Das BVET veröffentlicht jährlich eine Statistik über sämtliche in der Schweiz durchgeführten Tierversuche.[^art_36-1] Sie informiert die Öffentlichkeit über Fragen betreffend Tierversuche und über gentechnische Veränderungen an Tieren.
+Das BLV veröffentlicht jährlich eine Statistik über sämtliche in der Schweiz durchgeführten Tierversuche.[^art_36-1] Sie informiert die Öffentlichkeit über Fragen betreffend Tierversuche und über gentechnische Veränderungen an Tieren.
 
 [^art_36-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
 
@@ -537,9 +556,8 @@ Die Oberaufsicht des Bundes über den Vollzug dieses Gesetzes durch die Kantone 
 
 <sup>1</sup> Sofern das Gesetz nichts anderes bestimmt, ist sein Vollzug gebührenfrei.
 
-<sup>2</sup> Die Kantone sind ermächtigt, Gebühren zu erheben für:
+<sup>2</sup> Die Kantone sind ermächtigt, Gebühren zu erheben für: a. Bewilligungen und Verfügungen;
 
-- a. Bewilligungen und Verfügungen;
 - b. Kontrollen, die zu Beanstandungen geführt haben;
 - c. besondere Dienstleistungen, die einen Aufwand verursacht haben, der über die übliche Amtstätigkeit hinausgeht.
 
@@ -565,7 +583,7 @@ Die chirurgische Kastration von Ferkeln ohne Schmerzausschaltung ist ab 1. Janua
 
 #### Art. 45 Übergangsbestimmung zum Rechtsschutz <a id="art-45"></a>
 
-Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^art_45-1] wird der Rechtsschutz in Ergänzung zu den allgemeinen Bestimmungen über die Bundesrechtspflege wie folgt geregelt: Die Rekurskommission EVD beurteilt Beschwerden gegen Verfügungen des BVET.
+Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^art_45-1] wird der Rechtsschutz in Ergänzung zu den allgemeinen Bestimmungen über die Bundesrechtspflege wie folgt geregelt: Die Rekurskommission EVD beurteilt Beschwerden gegen Verfügungen des BLV.
 
 [^art_45-1]: SR 173.32. Dieses Gesetz ist am 1. Jan. 2007 in Kraft getreten. 
 
@@ -575,8 +593,11 @@ Koordinationsbestimmung
 
 Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^art_45a-2] über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom 15. Juni 2012 des TSchG zuerst in Kraft tritt, werden die Artikel 27 Absatz 1, 31 sowie 32 Absatz 5 TSchG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt geändert:
 
+…[^art_45a-3]
+
 [^art_45a-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055). 
 [^art_45a-2]: BBl 2012 3465 
+[^art_45a-3]: Die Änd. können unter AS 2012 6279 konsultiert werden. 
 
 ### 3. Abschnitt: Referendum und Inkrafttreten
 
@@ -590,8 +611,6 @@ Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^art_45a-2] über den 
 
 [^art_46-1]: Die Volksinitiative wurde zurückgezogen (siehe BBl 2006 355). 
 
-<sup>63</sup> Die Änd. können unter AS 2012 6279 konsultiert werden. 
+Datum des Inkrafttretens: 1. September 200866
 
-Datum des Inkrafttretens: 1. September 200865
-
-<sup>65</sup> BRB vom 23. April 2008 
+<sup>66</sup> BRB vom 23. April 2008 
