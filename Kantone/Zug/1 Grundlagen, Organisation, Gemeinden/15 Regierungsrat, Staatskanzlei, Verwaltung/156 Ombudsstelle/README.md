@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [156.1](156.1%20Gesetz%20%C3%BCber%20die%20Ombudsstelle%20%28Ombudsgesetz%29.md) | Gesetz über die Ombudsstelle | Ombudsgesetz | 2010-08-04 | 2010-08-04 ([ZG 30/142](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/611/pdf_file)) |
+| [156.1](156.1%20Gesetz%20%C3%BCber%20die%20Ombudsstelle%20%28Ombudsgesetz%29.md) | Gesetz über die Ombudsstelle | Ombudsgesetz | 2010-08-04 | 2014-05-03 ([ZG 2014/015](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2283/pdf_file)) |
