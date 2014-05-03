@@ -4,7 +4,7 @@ nr: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 short: "Einführungsgesetz zum Zivilgesetzbuch; EG ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.1"
-version_date: "2013-01-01"
+version_date: "2014-05-04"
 type: "Gesetz"
 adopted: "1911-05-07"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 01.01.2013)
+Vom 07.05.1911 (Stand 04.05.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -1230,6 +1230,8 @@ Vom 07.05.1911 (Stand 01.01.2013)
 <sup>1</sup> Wenn die nach den Artikeln 189, 196 und 197 erforderlichen Wuhrungen, Verbauungen und Ausräumungen der Wasserläufe nicht ohne weiteres von den Verpflichteten oder von den Gemeinden ausgeführt werden und wenn das öffentliche Interesse es erheischt, oder wo es der Natur der Sache nach wünschbar erscheint, haben alle Verpflichteten eine Korporation zu bilden.
 
 <sup>2</sup> Die Beteiligungspflicht richtet sich nach der Grösse und nach dem Werte der Liegenschaften und Bauwerke sowie nach der ihnen voraussichtlich drohenden Gefahr, wobei ähnliche, bereits auf einzelnen Grundstücken haftende Lasten oder Dienstbarkeiten angemessen zu berücksichtigen sind.
+
+<sup>3</sup> Veranlassen die Gemeinden das Erforderliche, so ziehen sie die dadurch entlasteten Grundeigentümer in angemessenem Umfang zur Kostentragung heran. Die Bemessung der Grundeigentümerbeiträge richtet sich nach der Grösse und dem Wert der Liegenschaften und Bauwerke, wobei ähnliche bereits auf einzelnen Grundstücken haftende Lasten und Dienstbarkeiten angemessen zu berücksichtigen sind. Diese dürfen nur für die Verhinderung oder Bewältigung von Schadenereignissen durch Gewässer verwendet werden.
 
 ##### Art. 201 <a id="art-201"></a>
 
