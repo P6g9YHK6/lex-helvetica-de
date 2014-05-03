@@ -4,7 +4,7 @@ nr: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 short: "Einführungsgesetz zum Zivilgesetzbuch; EG ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.1"
-version_date: "2013-01-01"
+version_date: "2014-05-04"
 type: "Gesetz"
 adopted: "1911-05-07"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 01.01.2013)
+Vom 07.05.1911 (Stand 04.05.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -1231,6 +1231,8 @@ Vom 07.05.1911 (Stand 01.01.2013)
 
 <sup>2</sup> Die Beteiligungspflicht richtet sich nach der Grösse und nach dem Werte der Liegenschaften und Bauwerke sowie nach der ihnen voraussichtlich drohenden Gefahr, wobei ähnliche, bereits auf einzelnen Grundstücken haftende Lasten oder Dienstbarkeiten angemessen zu berücksichtigen sind.
 
+<sup>3</sup> Veranlassen die Gemeinden das Erforderliche, so ziehen sie die dadurch entlasteten Grundeigentümer in angemessenem Umfang zur Kostentragung heran. Die Bemessung der Grundeigentümerbeiträge richtet sich nach der Grösse und dem Wert der Liegenschaften und Bauwerke, wobei ähnliche bereits auf einzelnen Grundstücken haftende Lasten und Dienstbarkeiten angemessen zu berücksichtigen sind. Diese dürfen nur für die Verhinderung oder Bewältigung von Schadenereignissen durch Gewässer verwendet werden.
+
 ##### Art. 201 <a id="art-201"></a>
 
 <sup>1</sup> Der grundsätzliche Entscheid über die Korporationsbildung steht dem Regierungsrat unter Vorbehalt des Beschwerderechts an das Verwaltungsgericht zu.
@@ -2367,3 +2369,4 @@ LB 4 1
 | 23.10.2012 | 01.01.2013 | Art. 44 Abs. 1 | geändert | SBE XII/5 |
 | 23.10.2012 | 01.01.2013 | Art. 63b Abs. 3 | geändert | SBE XII/5 |
 | 23.10.2012 | 01.01.2013 | Art. 63c | totalrevidiert | SBE XII/5 |
+| 04.05.2014 | 04.05.2014 | Art. 200 Abs. 3 | eingefügt | SBE 2014 17 |
