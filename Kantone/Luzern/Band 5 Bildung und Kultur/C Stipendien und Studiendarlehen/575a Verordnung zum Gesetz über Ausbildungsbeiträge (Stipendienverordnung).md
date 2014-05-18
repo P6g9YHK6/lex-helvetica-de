@@ -4,371 +4,388 @@ nr: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 short: "Stipendienverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/575a"
-version_date: "2008-08-01"
+version_date: "2014-05-19"
 type: "Verordnung"
 adopted: "2014-05-20"
 in_force_since: "2003-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-## Nr. 575a Verordnung zum Stipendiengesetz 
+# Verordnung zum Gesetz über Ausbildungsbeiträge
 
-## vom 25. März 2003 * (Stand 1. August 2008)
+(Stipendienverordnung)
+
+vom 20.05.2014 (Stand 19.05.2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 5 Absatz 3, 6 Absatz 2, 11, 14, 20 Absatz 2 und 21 Absatz 5 des Stipendiengesetzes vom 9. September 2002[^vom_25_märz_2003_stand_1_august_2008-1] , auf Antrag des Bildungsdepartementes,
+gestützt auf die §§ 4 Absatz 1, 9 Absatz 1, 10 Absatz 4, 13 Absatz 2, 14 Absatz 5, 17 Absatz 4, 19 Absatz 2, 20 Absatz 5, 21 und 22 Absatz 2 des Gesetzes über Ausbildungsbeiträge vom 4. November 2013[^preamble-1],
+
+auf Antrag des Bildungs-und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_25_märz_2003_stand_1_august_2008-1]: G 2002 501 (SRL Nr. 575)
+[^preamble-1]: SRL Nr. [575](https://srl.lu.ch/data/575/de) (G 2014 217)
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeines
 
-### § 1 <a id="art-1"></a>
+### § 1 Vollzug <a id="art-1"></a>
 
-2
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung vollzieht das Stipendiengesetz. Insbesondere informiert sie die Öffentlichkeit über das Stipendienwesen, berät Personen in Ausbildung, bearbeitet die Beitragsgesuche und erlässt die Beitragsverfügungen.
 
-<sup>3</sup> Brückenangebote zwischen der Sekundarstufe I und der Sekundarstufe II werden nicht an die zwei beitragsberechtigten Ausbildungen auf der Sekundarstufe II angerechnet.[^art_1-1]
+## 2 Beitragsberechtigung
 
-<sup>4</sup> Eine dritte Ausbildung auf der Tertiärstufe ist beitragsberechtigt, wenn die vorher absolvierte zweite Ausbildung auf dieser Stufe eine Zulassungsvoraussetzung ist.
+### § 2 Beitragsberechtigte vorbereitende und ergänzende Bildungsangebote <a id="art-2"></a>
 
-[^art_1-1]: Fassung gemäss Änderung vom 6. Mai 2008, in Kraft seit dem 1. August 2008 (G 2008 179).
+<sup>1</sup> Als beitragsberechtigte vorbereitende und ergänzende Bildungsangebote für Ausbildungen auf der Sekundarstufe II und der Tertiärstufe gelten kantonale oder vom Kanton unterstützte Brückenangebote, Passerellen-Lehrgänge und Mobilitätsprogramme.
 
-### § 2 <a id="art-2"></a>
+### § 3 Anerkannte Weiterbildungen <a id="art-3"></a>
 
-Private Bildungsinstitutionen
+<sup>1</sup> Eine Weiterbildung gilt als anerkannt, wenn sie mindestens 300 Lernstunden umfasst, wenn sie die Arbeitsmarktfähigkeit wesentlich erhöht und wenn die Weiterbildungsinstitution allgemein anerkannte Qualitätskriterien erfüllt.
 
-<sup>1</sup> Als ausreichendes Qualitätssicherungssystem, welches private Bildungsinstitutionen vorweisen müssen, gilt das Eduqua-Zertifikat oder eine gleichwertige Zertifizierung.
+<sup>2</sup> Die Qualität muss insbesondere bei der Information über die Angebote, in den Lernprogrammen, bei der Qualifikation der Ausbildnerinnen und Ausbildner sowie in den Qualifikationsverfahren sichergestellt sein.
 
-<sup>2</sup> In Ausnahmefällen ist der anderweitige Nachweis ausreichender Qualität zulässig.
+### § 4 Anerkannte Aus- und Weiterbildungen im Ausland <a id="art-4"></a>
 
-### § 3 <a id="art-3"></a>
+<sup>1</sup> Die Gleichwertigkeit einer Aus- oder Weiterbildung im Ausland mit einer Aus- oder Weiterbildung in der Schweiz ist in der Regel durch die zuständige Anerkennungsstelle in der Schweiz feststellen und ausweisen zu lassen.
 
-Voraussetzungen für die Ausbildung
+<sup>2</sup> Der Nachweis der Gleichwertigkeit obliegt der gesuchstellenden Person.
 
-<sup>1</sup> Die Voraussetzung für die beitragsberechtigte Ausbildung erfüllt, wer a. die Aufnahmebedingungen des Ausbildungsganges erfüllt und b. sich über den ordentlichen Verlauf der Ausbildung ausweisen kann.
+<sup>3</sup> Bei Aus- und Weiterbildungen im Ausland wird vorausgesetzt, dass die Person in Ausbildung die Aufnahmebedingungen für eine gleichwertige Ausbildung in der Schweiz erfüllt.
 
-<sup>2</sup> Bei Ausbildungen im Ausland wird vorausgesetzt, dass die gesuchstellende Person die Aufnahmebedingungen für eine gleichwertige Ausbildung in der Schweiz grundsätzlich auch erfüllen würde.
+## 3 Ausbildungsbeiträge
 
-### 6 . Sie erlässt
+### 3.1 Stipendien und Darlehen
 
-#### § 4[^art_4-1] <a id="art-4"></a>
+#### § 5 Besondere Dauer der Beitragsberechtigung <a id="art-5"></a>
 
-Dienststelle Berufs- und Weiterbildung Die Dienststelle Berufs- und Weiterbildung vollzieht das Stipendiengesetz insbesondere Verfügungen, berät gesuchstellende Personen und informiert die Öffentlichkeit über das Stipendienwesen.
+<sup>1</sup> Bei zeitlich und inhaltlich besonders ausgestalteten Studiengängen bemisst sich die Dauer der Beitragsberechtigung nach diesen besonderen Umständen.
 
-[^art_4-1]: Fassung gemäss Änderung vom 6. Mai 2008, in Kraft seit dem 1. August 2008 (G 2008 179).
+<sup>2</sup> Kann die Ausbildung aus familiären, anderen sozialen oder gesundheitlichen Gründen nicht vollzeitig absolviert werden, ist die Dauer der Beitragsberechtigung angemessen zu verlängern.
 
-## II. Ausbildungsbeiträge
+#### § 6 Erstausbildung <a id="art-6"></a>
 
-### § 5 <a id="art-5"></a>
+<sup>1</sup> Als Erstausbildung gilt die für das angestrebte Berufsziel verlangte Ausbildung auf der Sekundarstufe II und auf der Tertiärstufe.
 
-3
+<sup>2</sup> Die Erstausbildung endet:
 
-### § 6 <a id="art-6"></a>
+- a. auf der Tertiärstufe A mit dem Abschluss eines Bachelor- oder eines Masterstudiums,
+- b. auf der Tertiärstufe B mit der eidgenössischen Berufsprüfung, der eidgenössischen höheren Fachprüfung oder mit dem Diplom einer höheren Fachschule oder mit dem daran anschliessenden Abschluss gemäss Absatz 2a oder
+- c. wenn sie nach einem Abschluss auf der Tertiärstufe für mehr als drei Jahre unterbrochen wird.
 
-Beitragssätze
+#### § 7 Form der Gewährung <a id="art-7"></a>
 
-<sup>1</sup> Die jährlichen Höchstansätze der Stipendien betragen für
+<sup>1</sup> Für die Erstausbildung auf der Tertiärstufe werden bis zu einem Fehlbetrag von 3000 Franken Stipendien gewährt. Ist der Fehlbetrag höher, werden für den 3000 Franken übersteigenden Teil je zur Hälfte Stipendien und Darlehen gewährt. Absatz 2 und § 28 bleiben vorbehalten.
 
-| a. | minderjährige Personen | Fr. 10 000.– |
-|---|---|---|
-| b. | volljährige Personen | Fr. 13 000.– |
-| c. | verheiratete oder in eingetragener Partnerschaft lebende Perso- | Fr. 18 000.–7 |
+<sup>2</sup> Für die Erstausbildung auf der Tertiärstufe beträgt der Stipendienanteil bis zu einem Fehlbetrag von 16 000 Franken mindestens zwei Drittel.
 
-nen
+<sup>3</sup> Für vorbereitende und ergänzende Bildungsangebote richtet sich die Form der Gewährung der Ausbildungsbeiträge nach der angestrebten Ausbildung.
 
-| d. | verheiratete oder in eingetragener Partnerschaft lebende Perso- | Fr. 13 000.–8 |
-|---|---|---|
+### 3.2 Private Ausbildungsdarlehen
 
-nen, wenn beide Ehegatten oder Partner Ausbildungsbeiträge beziehen
+#### § 8 Kriterien und Umfang der kantonalen Beteiligung <a id="art-8"></a>
 
-<sup>2</sup> Die jährlichen Höchstansätze erhöhen sich bei gesuchstellenden Personen, die gegenüber Kindern unterhaltspflichtig sind, um 3000 Franken pro Kind.
+<sup>1</sup> Der Kanton Luzern kann sich an privaten Ausbildungsdarlehen beteiligen, wenn
 
-<sup>3</sup> Die Höchstansätze für Stipendien können erhöht werden bei
+- a. die Person in Ausbildung gesuchsberechtigt ist,
+- b. sie stipendienrechtlichen Wohnsitz im Kanton Luzern hat und
+- c. zwischen dem privaten Darlehensgeber oder -vermittler und dem Kanton eine Zusammenarbeitsvereinbarung besteht.
 
-| a. | besonders hohen Schulgeldern | um höchstens | Fr.   5 000.– |
-|---|---|---|---|
-| b. | einem Studium im Ausland | um höchstens | Fr.   5 000.– |
-| c. | Weiterbildungen sowie Umschulungen | um höchstens | Fr.   8 000.– |
+<sup>2</sup> Die Zusammenarbeitsvereinbarung setzt voraus, dass die Vermittlungs- oder Darlehensleistung nach sorgfältiger Prüfung erfolgt, dem Kanton ein Geschäftsbericht mit Jahresrechnung und Revisionsbericht eingereicht wird und der Darlehensgeber oder ‑vermittler einen Bezug zum Kanton Luzern hat.
 
-<sup>4</sup> Der Höchstansatz für Darlehen soll in der Regel 20000 Franken pro Jahr nicht überschreiten. Für die gesamte Ausbildung können höchstens Darlehen im Betrag von 100000 Franken gewährt werden.
+<sup>3</sup> Der Umfang der kantonalen Beteiligung beträgt höchstens ein Fünftel des privaten Ausbildungsdarlehens.
 
-<sup>5</sup> Ausbildungsbeiträge werden nur gewährt, wenn der zu deckende Fehlbetrag pro Jahr mindestens 500 Franken beträgt. Resultiert bei der Berechnung eines Darlehens ein Betrag unter 1000 Franken pro Jahr, wird er als Stipendium ausbezahlt.
+## 4 Bemessung von Stipendien und Darlehen
 
-<sup>6</sup> Vorbehalten bleiben abweichende Bestimmungen in anderen Erlassen im Sinn von § 4 Absatz 3 des Stipendiengesetzes vom 9. September 2002.
+### § 9 Berechnungsmodell <a id="art-9"></a>
 
-<sup>7</sup> In begründeten Fällen können die Höchstansätze gemäss den Absätzen 1, 2 und 4 um höchstens ein Drittel überschritten werden.
+<sup>1</sup> Für die Berechnung des Fehlbetrags der Person in Ausbildung wird ein Budget erstellt. Ist die Person in Ausbildung verheiratet, lebt sie in eingetragener Partnerschaft oder in einem eheähnlichen Verhältnis mit gemeinsamem Haushalt und mit gemeinsamen Kindern, wird ein Familienbudget der Person in Ausbildung erstellt, in welchem die zumutbare Ehegatten- oder Partnerleistung mitberücksichtigt wird.
 
-### § 7 <a id="art-7"></a>
+<sup>2</sup> Im Budget der Person in Ausbildung wird die zumutbare Elternleistung als Einnahme angerechnet. Zur Berechnung der zumutbaren Elternleistung wird ein Familienbudget der Eltern erstellt.
 
-Ordentliche Ausbildungsdauer
+<sup>3</sup> Wohnt die Person in Ausbildung im elterlichen Haushalt, werden ihre Lebenshaltungskosten im Familienbudget der Eltern mitberücksichtigt.
 
-<sup>1</sup> Die ordentliche Ausbildungsdauer umfasst die um ein Jahr verlängerte Mindestausbildungsdauer.
+### 4.1 Berechnung der zumutbaren Elternleistung
 
-<sup>2</sup> Bei modularisierten Ausbildungen ist die Gesamtdauer des ganzen Bildungsgangs massgebend.
+#### § 10 Familienbudget der Eltern <a id="art-10"></a>
 
-<sup>3</sup> In begründeten Fällen können die Ausbildungsbeiträge länger gewährt werden.
+<sup>1</sup> Mit dem Familienbudget der Eltern der Person in Ausbildung werden die finanziellen Verhältnisse der Eltern und ihrer im gleichen Haushalt lebenden unterhaltsberechtigten Kinder erfasst.
 
-<sup>7</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).</sup>
+<sup>2</sup> Leben die Eltern im gleichen Haushalt wie die Person in Ausbildung, wird ein gemeinsames Familienbudget erstellt.
 
-<sup>8</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).</sup> 4
+<sup>3</sup> Leben die Eltern nicht im gleichen Haushalt, werden zwei getrennte Familienbudgets erstellt. Leistet ein Elternteil amtlich festgelegte Unterhaltsbeiträge an die Person in Ausbildung, wird für diesen Elternteil kein Familienbudget erstellt.
 
-## III. Bemessung der Ausbildungsbeiträge
+<sup>4</sup> Die finanziellen Verhältnisse eines Stiefelternteils können angemessen berücksichtigt werden.
 
-### Fr. 9 000.–
+#### 4.1.1 Finanzielle Mittel
 
-### Fr. 2 500.–
+##### § 11 Einkommen und Vermögen <a id="art-11"></a>
 
-#### § 8 <a id="art-8"></a>
+<sup>1</sup> Als Einkommen werden im Familienbudget das Total der für die Steuerveranlagung massgeblichen Einkünfte sowie Ergänzungsleistungen angerechnet. Die steuerrechtlichen Abzüge für den Unterhalt selbst genutzten Wohneigentums werden nicht gewährt.
 
-Anerkannte Ausbildungskosten
+<sup>2</sup> Vom Einkommen werden in Abzug gebracht:
 
-<sup>1</sup> Pro Jahr werden als Ausbildungskosten anerkannt
+- a. Beiträge an die Alters- und Invalidenversicherung (AHV/IV) und an die Erwerbsersatzversicherung (EO), soweit diese nicht schon im Total der Einkünfte berücksichtigt wurden,
+- b. Einkäufe in die berufliche Vorsorge und die Arbeitnehmeranteile der ordentlichen Beiträge von Selbständigerwerbenden an die berufliche Vorsorge bis zu einem Maximalbetrag von 20 000 Franken, soweit diese nicht schon im Total der Einkünfte berücksichtigt wurden,
+- c. Unterhaltsbeiträge,
+- d. Rentenleistungen und dauernde Lasten,
+- e. Wohnrechte.
 
-| a. | die effektiven Schulgelder und Gebühren | bis höchstens |
-|---|---|---|
-| b. | die durchschnittlichen Kosten für Schul- |
-| material und Lehrmittel, Exkursionen usw. | bis höchstens |
-| c. | die Kosten für den günstigsten Fahrausweis |
+<sup>3</sup> Als Vermögensverzehr werden 10 Prozent des Reinvermögens gemäss Steuerveranlagung angerechnet.
 
-für die Benützung eines öffentlichen Verkehrsmittels zwischen Wohn- und Ausbildungsort.
+#### 4.1.2 Anerkannte Ausgaben
 
-<sup>2</sup> Bei freiwilligem Besuch einer ausserkantonalen oder privaten Ausbildungsstätte werden höchstens die Ausbildungskosten anerkannt, die an einer gleichwertigen innerkantonalen oder öffentlichen Ausbildungsstätte gewährt würden. Die Regelung gilt nicht für Universitäten, Fachhochschulen und höhere Fachschulen, die aufgrund von interkantonalen Vereinbarungen Studierende aus dem Kanton Luzern aufnehmen.
+##### § 12 Lebenshaltungskosten <a id="art-12"></a>
 
-<sup>3</sup> Bei Ausbildungen im Ausland werden die Ausbildungskosten angerechnet, die bei einer Ausbildung im Kanton Luzern oder in der Schweiz erwachsen würden, sofern diese nicht höher sind. Höhere Ausbildungskosten einer Ausbildung im Ausland können berücksichtigt werden, wenn das angestrebte Ausbildungsziel nur im Ausland erreicht werden kann. In diesem Fall werden die Kosten für höchstens eine Hin- und Rückreise pro Jahr anerkannt.
+<sup>1</sup> Als Lebenshaltungskosten werden ein Grundbedarf für den Lebensunterhalt, die Wohnkosten, die Kosten der medizinischen Grundversorgung sowie die Steuern und die Berufsunkosten anerkannt.
 
-<sup>4</sup> Bei besonders hohen ausbildungsbedingten Anschaffungen kann vom Höchstsatz gemäss Absatz 1b abgewichen werden.
+##### § 13 Grundbedarf <a id="art-13"></a>
 
-#### § 9 <a id="art-9"></a>
+<sup>1</sup> Der Grundbedarf für den Lebensunterhalt richtet sich nach der Haushaltsgrösse (Anzahl Personen) gemäss den Pauschalen im Anhang.
 
-5
+##### § 14 Wohnkosten <a id="art-14"></a>
 
-unterhaltspflichtig ist
+<sup>1</sup> Als Wohnkosten werden die mittleren Wohnungsmietkosten einschliesslich Nebenkosten angerechnet. Sie richten sich nach der Haushaltsgrösse (Anzahl Personen) und der Region gemäss den Pauschalen im Anhang.
 
-| h. | den Unterhalt des nicht gesuchstellenden Ehegatten oder einge- | Fr.   8 300.–9 |
-|---|---|---|
+##### § 15 Gesundheitskosten <a id="art-15"></a>
 
-tragenen Partners
+<sup>1</sup> Als Kosten der medizinischen Grundversorgung werden die kantonalen Richtprämien der obligatorischen Krankenversicherung gemäss Anhang, abzüglich der individuellen Prämienverbilligung sowie der zusätzlichen steuerrechtlich abzugsfähigen Gesundheitskosten gemäss Steuerveranlagung, angerechnet.
 
-| i. | den alleinerziehenden Elternteil, solange die ordentliche Unter- | Fr.   7 000.– |
-|---|---|---|
+##### § 16 Berufsunkosten und Steuern <a id="art-16"></a>
 
-stützungspflicht andauert
+<sup>1</sup> Als Berufsunkosten werden die steuerrechtlich anerkannten Berufsauslagen gemäss Steuerveranlagung angerechnet.
 
-<sup>2</sup> Lebt die gesuchstellende Person bei einem alleinerziehenden Elternteil, wird der Betrag gemäss Absatz 1a im Rahmen der ersten Ausbildung auch auf der Sekundarstufe II anerkannt.
+<sup>2</sup> Die gemäss Steuerveranlagung ausgewiesene Steuerschuld wird angerechnet.
 
-<sup>3</sup> Stellen beide Eltern ein Stipendiengesuch, werden als Beitrag für Kinder, für die sie gemeinsam unterhaltspflichtig sind, je 3100 Franken pro Kind anerkannt.
+#### 4.1.3 Zumutbare Elternleistung
 
-<sup>4</sup> Erhält der gesuchstellende Elternteil Alimente für die Kinder, werden diese an die Unterhaltsbeiträge gemäss Absatz 1g angerechnet und nur noch eine allfällige Differenz anerkannt. Ist der gesuchstellende Elternteil zu Alimentenzahlungen für die Kinder verpflichtet, werden als Unterhaltsbeitrag gemäss Absatz 1g die effektiv geleisteten Alimente, höchstens jedoch 6200 Franken pro Kind anerkannt.
+##### § 17 Freibeträge <a id="art-17"></a>
 
-<sup>5</sup> Bei freiwilligem Besuch einer ausserkantonalen oder privaten Ausbildungsstätte werden höchstens die Lebenshaltungskosten anerkannt, die an einer gleichwertigen innerkantonalen oder öffentlichen Ausbildungsstätte gewährt würden. Die Regelung gilt nicht für Universitäten, Fachhochschulen und höhere Fachschulen, die aufgrund von interkantonalen Vereinbarungen Studierende aus dem Kanton Luzern aufnehmen.
+<sup>1</sup> Vom Differenzbetrag zwischen den finanziellen Mitteln und den anerkannten Ausgaben werden zur Berechnung der zumutbaren Elternleistung ein pauschaler und ein prozentualer Freibetrag abgezogen.
 
-<sup>6</sup> Bei Ausbildungen im Ausland werden die Lebenshaltungskosten angerechnet, die bei einer Ausbildung im Kanton Luzern oder in der Schweiz erwachsen würden, sofern diese nicht höher sind. Höhere Lebenshaltungskosten im Ausland können berücksichtigt werden, wenn das angestrebte Ausbildungsziel nur im Ausland erreicht werden kann.
+<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 12500 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet.
 
-#### § 10 <a id="art-10"></a>
+<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 25 Prozent reduziert.
 
-Auswärtige Unterkunft und Verpflegung Kosten für auswärtige Unterkunft und Verpflegung werden bei den Lebenshaltungskosten berücksichtigt, wenn a. der Ausbildungsort vom Wohnort der Eltern der gesuchstellenden Person mit dem öffentlichen Verkehrsmittel (Haltestelle zu Haltestelle) in der Regel nicht innerhalb von 45 Minuten erreicht werden kann, b. die gesuchstellende Person nach Abschluss der ersten Ausbildung während mindestens zwei Jahren durch eigene Erwerbstätigkeit finanziell elternunabhängig war, c. die gesuchstellende Person verheiratet ist oder in eingetragener Partnerschaft lebt,<sup>10</sup> d. gesundheitliche oder familiäre Gründe die Unterkunft bei den Eltern unzumutbar machen, e. die gesuchstellende Person das 25. Altersjahr erreicht hat oder
+##### § 18 Zumutbare Elternleistung <a id="art-18"></a>
 
-<sup>9</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).</sup>
+<sup>1</sup> Ergibt sich aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anerkannten Ausgaben nach Abzug der Freibeträge ein Einnahmenüberschuss, entspricht dieser der zumutbaren Elternleistung.
 
-<sup>10</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).</sup> 6
+<sup>2</sup> Die zumutbare Elternleistung wird auf die Kinder aufgeteilt, die sich in der nachobligatorischen Erstausbildung befinden.
 
-f. die gesuchstellende Person eine Ausbildung mit obligatorischem Internatsaufenthalt absolviert.
+<sup>3</sup> Die zumutbare Elternleistung wird im Budget der Person in Ausbildung als Einnahme angerechnet.
 
-### Anrechenbarer Eigenerwerb
+##### § 19 Fehlbetrag <a id="art-19"></a>
 
-### während der ersten Ausbildung auf der Sekundarstufe II
+<sup>1</sup> Ergibt sich aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anerkannten Ausgaben nach Abzug der Freibeträge ein Fehlbetrag, wird im Budget der Person in Ausbildung keine Elternleistung angerechnet.
 
-### Fr. 600.– während der übrigen Ausbildungen
+<sup>2</sup> Lebt die Person in Ausbildung mit den Eltern oder einem Elternteil im gleichen Haushalt, wird der Fehlbetrag des Familienbudgets der Eltern oder dieses Elternteils im Budget der Person in Ausbildung als Aufwand für Lebenshaltungskosten angerechnet, jedoch höchstens bis zu dem Betrag gemäss Anhang.
 
-### Fr. 3 500.–
+<sup>3</sup> Der Fehlbetrag des Familienbudgets der Eltern wird auf die Kinder aufgeteilt, die sich in der nachobligatorischen Erstausbildung befinden.
 
-#### § 11 <a id="art-11"></a>
+### 4.2 Berechnung des Ausbildungsbeitrags
 
-<sup>1</sup> Der gesuchstellenden Person werden 50 Prozent ihres Erwerbs- oder Ersatzeinkommens, mindestens aber ein Einkommen gemäss Absatz 4 als Eigenleistung angerechnet.
+#### § 20 Budget der Person in Ausbildung <a id="art-20"></a>
 
-<sup>2</sup> Bei einer Teilzeitausbildung wird vorausgesetzt, dass die gesuchstellende Person einer zeitlich angemessenen Erwerbstätigkeit nachgeht. Trifft dies nicht zu, wird ein theoretisch erzielbares Einkommen angerechnet.
+<sup>1</sup> Mit dem Budget der Person in Ausbildung werden deren finanzielle Verhältnisse erfasst.
 
-<sup>3</sup> Alle weiteren Einkünfte wie Alimente, Unterhaltsbeiträge oder eine Waisenrente, auf welche die gesuchstellende Person einen eigenen Anspruch hat, werden zu 50 Prozent als Eigenleistung angerechnet.
+<sup>2</sup> Lebt die Person in Ausbildung zusammen mit eigenen Kindern, ist sie verheiratet oder lebt sie in eingetragener Partnerschaft und besteht ein gemeinsamer Haushalt oder lebt sie in einem eheähnlichen Verhältnis mit gemeinsamem Haushalt und mit gemeinsamen Kindern, wird ein Familienbudget erstellt.
 
-<sup>4</sup> Gesuchstellende Personen, die während der Ausbildung ohne Erwerbseinkommen sind, müssen sich folgenden jährlichen Eigenerwerb anrechnen lassen: a.
+#### 4.2.1 Finanzielle Mittel
 
-- b.
+##### § 21 Einkommen <a id="art-21"></a>
 
-<sup>5</sup> Aus besonderen Gründen, die ein Erwerbseinkommen verhindern, kann auf die Anrechnung eines Eigenerwerbs ganz oder teilweise verzichtet werden.[^art_11-1]
+<sup>1</sup> Der Person in Ausbildung wird das während des Ausbildungsjahres erzielte Erwerbseinkommen zu 50 Prozent angerechnet. Alle übrigen Einkünfte wie Ersatzeinkommen, Unterhaltsbeiträge oder Renten, auf welche ein eigener Anspruch besteht, sowie Unterhaltsbeiträge für eigene Kinder werden vollständig angerechnet. In Abzug gebracht werden Unterhaltsbeiträge, welche die Person in Ausbildung zu bezahlen hat.
 
-[^art_11-1]: Fassung gemäss Änderung vom 6. Mai 2008, in Kraft seit dem 1. August 2008 (G 2008 179).
+<sup>2</sup> Bei einer Teilzeitausbildung wird vorausgesetzt, dass die Person in Ausbildung einer angemessenen Erwerbstätigkeit nachgeht. Trifft dies nicht zu, wird ein hypothetisches Einkommen angerechnet, es sei denn, eine Erwerbstätigkeit sei wegen Kinderbetreuung oder aus anderen wichtigen Gründen unzumutbar.
 
-### Anrechenbares Eigenvermögen
+<sup>3</sup> Der Person in Ausbildung wird in jedem Fall ein jährlicher Mindesterwerb angerechnet:
 
-#### § 12 <a id="art-12"></a>
+- a. für die Erstausbildung auf Sekundarstufe II · Fr. 650.–
+- b. für alle übrigen Ausbildungen · Fr. 4000.–
 
-<sup>1</sup> Das steuerbare Vermögen der gesuchstellenden Person wird unter Vorbehalt von Absatz 2 sowie § 14 als Eigenleistung angerechnet.
+<sup>4</sup> Für die Einkommensanrechnung einer Ehegattin oder eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners sowie einer Konkubinatspartnerin oder eines Konkubinatspartners bei gemeinsamem Haushalt und gemeinsamen Kindern gelten die Absätze 1 und 2 sinngemäss.
 
-<sup>2</sup> Die gesuchstellende Person hat sich pro Jahr möglicher Erwerbstätigkeit vor Beginn der Ausbildung mindestens ein Eigenvermögen von 3500 Franken als Eigenleistung anrechnen zu lassen, insgesamt jedoch höchstens 35000 Franken.
+##### § 22 Vermögen <a id="art-22"></a>
 
-<sup>3</sup> Das anrechenbare Eigenvermögen ist auf die ordentliche Ausbildungsdauer anteilsmässig zu verteilen.
+<sup>1</sup> Im Budget der Person in Ausbildung wird das Reinvermögen gemäss Steuerveranlagung als Vermögensverzehr angerechnet, abzüglich eines Freibetrags von 20 000 Franken, zuzüglich 10 000 Franken für jedes weitere Familienmitglied, maximal jedoch 50 000 Franken.
 
-<sup>4</sup> In begründeten Fällen kann auf die Anrechnung eines Eigenvermögens ganz oder teilweise verzichtet werden.
+<sup>2</sup> Die Vermögensanrechnung beinhaltet auch das Vermögen einer Ehegattin oder eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners sowie einer Konkubinatspartnerin oder eines Konkubinatspartners bei gemeinsamem Haushalt und gemeinsamen Kindern.
 
-#### § 13 <a id="art-13"></a>
+<sup>3</sup> Das Vermögen wird während der ordentlichen Ausbildungsdauer grundsätzlich anteilmässig angerechnet.
 
-7
+#### 4.2.2 Anerkannte Ausgaben
 
-pflichtig sind, zuzüglich 10 Prozent des steuerbaren Vermögens sowie die Bestimmung von § 14.<sup>12</sup>
+##### § 23 Ausbildungskosten <a id="art-23"></a>
 
-<sup>2</sup> Die Kinder- oder die Ausbildungszulage für die gesuchstellende Person wird zusätzlich zum Elternbeitrag voll angerechnet.
+<sup>1</sup> Als Ausbildungskosten für Ausbildungen in der Schweiz gelten insbesondere Schul- und Studiengebühren, Prüfungsgebühren, Diplomgebühren sowie Auslagen für Schulmaterial und obligatorische Lehrmittel.
 
-<sup>3</sup> Bei geschiedenen oder gerichtlich getrennt lebenden Eltern sind in der Regel das steuerbare Einkommen und das steuerbare Vermögen des Inhabers oder der Inhaberin der elterlichen Sorge für die Berechnung des Elternbeitrags massgebend. Ist die Leistungspflicht für Kinderalimente beendet, ergeben 60 Prozent des zusammengerechneten steuerbaren Einkommens zuzüglich 10 Prozent des zusammengerechneten steuerbaren Vermögens beider Elternteile die Berechnungsgrundlage für den Elternbeitrag im Sinn von Absatz 1. In Ausnahmefällen kann auf das steuerbare Einkommen und das steuerbare Vermögen eines einzigen Elternteils abgestellt werden.
+<sup>2</sup> Anrechenbar sind für Brückenangebote, die Sekundarstufe II und die Tertiärstufe A die Pauschalbeträge gemäss Anhang. Für die Tertiärstufe B und Weiterbildungen werden die effektiven Kosten angerechnet.
 
-<sup>4</sup> Beim Stiefelternteil können das Einkommen und das Vermögen angemessen berücksichtigt werden.
+<sup>3</sup> Als Ausbildungskosten werden ausserdem die Fahrkosten für das günstigste Verkehrsmittel zwischen Wohn- und Ausbildungsort angerechnet.
 
-<sup>5</sup> Stehen mehrere Kinder, welche die obligatorische Schulpflicht erfüllt haben, gleichzeitig in Ausbildung, wird der zumutbare Elternbeitrag angemessen auf diese Kinder verteilt.<sup>13</sup>
+<sup>4</sup> Für ausserordentliche ausbildungsbedingte Kosten kann ein Pauschalbetrag gemäss Anhang gewährt werden.
 
-<sup>6</sup> Hat die gesuchstellende Person das 25. Altersjahr vollendet und eine Erstausbildung abgeschlossen oder war sie während vier Jahren vollzeitlich berufstätig, werden nur 50 Prozent der zumutbaren jährlichen Beitragsleistungen der Eltern angerechnet. Als Berufstätigkeit gilt auch die Führung eines Familienhaushalts.
+<sup>5</sup> Für Ausbildungen im Ausland werden die Ausbildungskosten angerechnet, die bei einer Ausbildung im Kanton Luzern oder in der Schweiz erwachsen würden, sofern diese nicht höher sind. Höhere Ausbildungskosten einer Ausbildung im Ausland können berücksichtigt werden, wenn das angestrebte Ausbildungsziel nur im Ausland erreicht werden kann.
 
-#### § 14 <a id="art-14"></a>
+##### § 24 Lebenshaltungskosten im elterlichen Haushalt <a id="art-24"></a>
 
-Ausgleichung von Steuervorteilen Die steuerrechtlich bedingten Vorteile beim Vermögen, die sich für Eigentümerinnen und Eigentümer von dauernd selbst bewohnten Liegenschaften ergeben, werden ausgeglichen. Als massgebender Vermögenswert gilt bei Liegenschaften im Kanton der Katasterwert, bei Liegenschaften ausserhalb des Kantons der für die interkantonale Steuerausscheidung massgebende Repartitionswert.
+<sup>1</sup> Wohnt die Person in Ausbildung im elterlichen Haushalt, sind ihre Lebenshaltungskosten in der Berechnung der zumutbaren Elternleistung bereits enthalten. Ergibt die Berechnung der zumutbaren Elternleistung einen Fehlbetrag, wird dieser der Person in Ausbildung als Lebenshaltungskosten gemäss § 19 Absatz 2 angerechnet.
 
-#### § 15<sup>14</sup> <a id="art-1514"></a>
+<sup>2</sup> Zusätzlich werden Mehrkosten für auswärtige Verpflegung gemäss Anhang angerechnet.
 
-Anrechenbarer Ehegatten- oder Partnerbeitrag
+##### § 25 Lebenshaltungskosten bei eigenem Haushalt <a id="art-25"></a>
 
-<sup>1</sup> Ist die gesuchstellende Person verheiratet oder lebt sie in eingetragener Partnerschaft, werden 50 Prozent des Erwerbs- oder Ersatzeinkommens des Ehegatten oder des Partners als Ehegattenbeitrag angerechnet.
+<sup>1</sup> Lebenshaltungskosten für einen eigenen Haushalt werden nur berücksichtigt, wenn
 
-<sup>2</sup> Geht der Ehegatte oder der eingetragene Partner keiner oder ungenügender Erwerbstätigkeit nach, wird als Ehegattenbeitrag ein theoretisch erzielbares Einkommen berech-
+- a. die Person in Ausbildung das 20. Lebensjahr vollendet hat oder
+- b. eine Reisezeit von mehr als 45 Minuten zwischen elterlichem Wohnort und Ausbildungsort liegt oder
+- c. die Person in Ausbildung in einem gemeinsamen Haushalt mit eigenen Kindern, mit der Ehegattin oder dem Ehegatten, der eingetragenen Partnerin oder dem eingetragenen Partner oder in einem eheähnlichen Verhältnis mit gemeinsamen Kindern lebt.
 
-<sup>12</sup> <sup>Fassung gemäss Änderung vom 6. Mai 2008, in Kraft seit dem 1. August 2008 (G 2008 179).</sup>
+<sup>2</sup> Lebt die Person in Ausbildung ohne eigene Familie in einem eigenen Haushalt, richtet sich die Anrechnung der Lebenshaltungskosten nach den im Anhang aufgeführten Pauschalen.
 
-<sup>13</sup> <sup>Fassung gemäss Änderung vom 6. Mai 2008, in Kraft seit dem 1. August 2008 (G 2008 179).</sup>
+<sup>3</sup> Lebt die Person in Ausbildung mit eigener Familie in einem gemeinsamen Haushalt, richtet sich die Anrechnung der Lebenshaltungskosten nach den §§ 13–15.
 
-<sup>14</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).</sup> 8
+<sup>4</sup> Ist die Person in Ausbildung alleinerziehend, können die Kosten für die Betreuung der Kinder gemäss Anhang angerechnet werden.
 
-net, ausser die Erwerbstätigkeit sei wegen Kinderbetreuung oder aus andern wichtigen Gründen unzumutbar.
+##### § 26 Einnahmenüberschuss <a id="art-26"></a>
 
-## IV. Verfahren
+<sup>1</sup> Ergibt sich im Budget der Person in Ausbildung aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anrechenbaren Ausgaben ein Einnahmenüberschuss, so besteht kein Anspruch auf Ausbildungsbeiträge.
 
-### § 16 <a id="art-16"></a>
+##### § 27 Fehlbetrag <a id="art-27"></a>
 
-Gesuchseingabe
+<sup>1</sup> Ergibt sich im Budget der Person in Ausbildung aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anerkannten Ausgaben ein Fehlbetrag, wird in dieser Höhe ein Ausbildungsbeitrag gewährt. § 28 bleibt vorbehalten.
 
-<sup>1</sup> Das Gesuch um Ausbildungsbeiträge ist auf einem amtlichen Formular zusammen mit den verlangten Angaben und Unterlagen der Dienststelle Berufs- und Weiterbildung einzureichen.[^art_16-1]
+##### § 28 Höchst- und Mindestansätze für Ausbildungsbeiträge <a id="art-28"></a>
 
-<sup>2</sup> Das Gesuch ist bei Ausbildungen von weniger als einem Jahr Dauer spätestens drei Monate, bei den übrigen Ausbildungen spätestens sechs Monate nach Beginn einzureichen.
+<sup>1</sup> Der jährliche Höchstansatz für Stipendien beträgt auf der Sekundarstufe II und der Tertiärstufe 13 000 Franken.
 
-<sup>3</sup> Bei mehrjährigen Ausbildungen ist das Gesuch für jedes Ausbildungsjahr zu erneuern.[^art_16-2]
+<sup>2</sup> Der jährliche Höchstansatz gemäss Absatz 1 wird bei Personen in Ausbildung, die gegenüber Kindern unterhaltspflichtig sind, um 4000 Franken pro Kind erhöht.
 
-[^art_16-1]: Fassung gemäss Änderung vom 6. Mai 2008, in Kraft seit dem 1. August 2008 (G 2008 179).
-[^art_16-2]: Fassung gemäss Änderung vom 6. Mai 2008, in Kraft seit dem 1. August 2008 (G 2008 179).
+<sup>3</sup> Der jährliche Höchstansatz gemäss Absatz 1 kann für Ausbildungen auf der Sekundarstufe II in begründeten Fällen überschritten werden. Ein begründeter Fall liegt vor, wenn ein eigener Haushalt besteht, wenn die Person in Ausbildung eigene Kinder hat oder sie in einem Haushalt mit alleinerziehendem Elternteil lebt.
 
-### § 17 <a id="art-17"></a>
+<sup>4</sup> Der jährliche Höchstansatz für kantonale Darlehen beträgt 10 000 Franken.
 
-Beitragsgewährung und Beitragsauszahlung
+<sup>5</sup> Der jährliche Höchstansatz gemäss Absatz 4 kann in begründeten Fällen überschritten werden. Ein begründeter Fall liegt vor, wenn ein eigener Haushalt besteht, wenn die Person in Ausbildung eigene Kinder hat, in einem Haushalt mit alleinerziehendem Elternteil lebt oder hohe effektive Ausbildungskosten anfallen.
 
-<sup>1</sup> Ausbildungsbeiträge werden in der Regel nur für das laufende Ausbildungsjahr gewährt.
+<sup>6</sup> Ausbildungsbeiträge werden nur gewährt, wenn der zu deckende Fehlbetrag pro Jahr mindestens 500 Franken beträgt.
 
-<sup>2</sup> Die Beiträge werden der gesuchstellenden Person in der Regel jährlich und nur in der Schweiz ausbezahlt. Wird bei mehrjährigen Ausbildungen ein Erneuerungsgesuch erst nach Ablauf von sechs Monaten seit Beginn des neuen Ausbildungsjahres eingereicht, werden die Beiträge nur für die verbleibende Dauer ausbezahlt.[^art_17-1]
+## 5 Verfahren
 
-<sup>3</sup> Für Ausbildungen, die im Zeitpunkt der Gesuchseinreichung bereits abgeschlossen sind, werden keine Ausbildungsbeiträge gewährt.
+### § 29 Gesuchseingabe <a id="art-29"></a>
 
-[^art_17-1]: Fassung gemäss Änderung vom 6. Mai 2008, in Kraft seit dem 1. August 2008 (G 2008 179).
+<sup>1</sup> Das Gesuch um Ausbildungsbeiträge ist der Dienststelle Berufs und Weiterbildung zusammen mit den verlangten Unterlagen auf einem amtlichen Formular einzureichen. Für Ausbildungen auf der Tertiärstufe und Weiterbildungen hat das Gesuch zusätzlich einen Laufbahnentwurf zu enthalten.
 
-## V. Schlussbestimmungen
+<sup>2</sup> Das Gesuch ist spätestens einen Monat nach Beginn des Ausbildungsjahres einzureichen. Bei mehrjährigen Erstausbildungen ist das Gesuch für jedes Ausbildungsjahr zu erneuern. Für alle übrigen Ausbildungen und für Weiterbildungen ist keine Erneuerung notwendig.
 
-### § 18 <a id="art-18"></a>
+### § 30 Persönliches Gespräch <a id="art-30"></a>
 
-9
+<sup>1</sup> Ergibt die Beitragsberechnung ein kantonales Darlehen von über 10 000 Franken pro Ausbildungsjahr, bespricht die Dienststelle Berufs- und Weiterbildung mit der Person in Ausbildung ihren Laufbahnentwurf und die Rückzahlung des Darlehens.
 
-### § 19 <a id="art-19"></a>
+### § 31 Beitragsgewährung und Beitragsauszahlung <a id="art-31"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Bei Erstausbildungen werden nur für das laufende Ausbildungsjahr Ausbildungsbeiträge gewährt. Bei allen übrigen Ausbildungen und bei Weiterbildungen wird der Ausbildungsbeitrag für die gesamte Dauer gewährt.
 
-Luzern, 25. März 2003
+<sup>2</sup> Wird das Gesuch verspätet eingereicht, werden für das laufende Ausbildungsjahr keine Ausbildungsbeiträge gewährt.
 
-Im Namen des Regierungsrates Schultheiss: Margrit Fischer-Willimann Staatsschreiber: Viktor Baumeler
+<sup>3</sup> Wird das Gesuch nach Abschluss der Aus- oder Weiterbildung eingereicht, werden keine Ausbildungsbeiträge gewährt.
 
-<sup>19</sup> <sup>G 1994 217 (SRL Nr. 575b)</sup> 10
+<sup>4</sup> Ausbildungsbeiträge werden in der Regel jährlich und nur in der Schweiz ausbezahlt.
 
-Anhang
+## 6 Schlussbestimmungen
 
-## Tabelle des Elternbeitrags gemäss § 13 Absatz 1
+### § 32 Aufhebung eines Erlasses <a id="art-32"></a>
 
-| anrechen- | anrechen- | anrechen- | anrechen- | anrechen- | anrechen- |
-|---|---|---|---|---|---|
-| bares | barer | bares | barer | bares | barer |
-| Einkommen  Elternbeitrag | Einkommen  Elternbeitrag | Einkommen  Elternbeitrag |
-| und Vermö- | und Vermö- | und Vermö- |
-| gen | gen | gen |
-| 30 000 | 297 | 60 000 | 8 007 | 90 000 | 25 257 |
-| 31 000 | 400 | 61 000 | 8 428 | 91 000 | 25 996 |
-| 32 000 | 514 | 62 000 | 8 860 | 92 000 | 26 746 |
-| 33 000 | 639 | 63 000 | 9 303 | 93 000 | 27 507 |
-| 34 000 | 774 | 64 000 | 9 756 | 94 000 | 28 278 |
-| 35 000 | 920 | 65 000 | 10 220 | 95 000 | 29 060 |
-| 36 000 | 1 076 | 66 000 | 10 694 | 96 000 | 29 852 |
-| 37 000 | 1 243 | 67 000 | 11 179 | 97 000 | 30 655 |
-| 38 000 | 1 420 | 68 000 | 11 674 | 98 000 | 31 468 |
-| 39 000 | 1 608 | 69 000 | 12 180 | 99 000 | 32 292 |
-| 40 000 | 1 807 | 70 000 | 12 697 | 100 000 | 33 127 |
-| 41 000 | 2 016 | 71 000 | 13 224 | 101 000 | 33 972 |
-| 42 000 | 2 236 | 72 000 | 13 762 | 102 000 | 34 828 |
-| 43 000 | 2 467 | 73 000 | 14 311 | 103 000 | 35 695 |
-| 44 000 | 2 708 | 74 000 | 14 870 | 104 000 | 36 572 |
-| 45 000 | 2 960 | 75 000 | 15 440 | 105 000 | 37 460 |
-| 46 000 | 3 222 | 76 000 | 16 020 | 106 000 | 38 358 |
-| 47 000 | 3 495 | 77 000 | 16 611 | 107 000 | 39 267 |
-| 48 000 | 3 778 | 78 000 | 17 212 | 108 000 | 40 186 |
-| 49 000 | 4 072 | 79 000 | 17 824 | 109 000 | 41 116 |
-| 50 000 | 4 377 | 80 000 | 18 447 | 110 000 | 42 057 |
-| 51 000 | 4 692 | 81 000 | 19 080 | 111 000 | 43 008 |
-| 52 000 | 5 018 | 82 000 | 19 724 | 112 000 | 43 970 |
-| 53 000 | 5 355 | 83 000 | 20 379 | 113 000 | 44 943 |
-| 54 000 | 5 702 | 84 000 | 21 044 | 114 000 | 45 926 |
-| 55 000 | 6 060 | 85 000 | 21 720 | 115 000 | 46 920 |
-| 56 000 | 6 428 | 86 000 | 22 406 | 116 000 | 47 924 |
-| 57 000 | 6 807 | 87 000 | 23 103 | 117 000 | 48 939 |
-| 58 000 | 7 196 | 88 000 | 23 810 | 118 000 | 49 964 |
-| 59 000 | 7 596 | 89 000 | 24 528 | 119 000 | 51 000 |
+<sup>1</sup> Die Verordnung zum Stipendiengesetz vom 25. März 2003[^art_32-1] wird aufgehoben.
 
-11
+[^art_32-1]: G 2003 46 (SRL Nr. 575a)
 
-| anrechen- | anrechen- | anrechen- | anrechen- | anrechen- | anrechen- |
-|---|---|---|---|---|---|
-| bares | barer | bares | barer | bares | barer |
-| Einkommen  Elternbeitrag | Einkommen  Elternbeitrag | Einkommen  Elternbeitrag |
-| und Vermö- | und Vermö- | und Vermö- |
-| gen | gen | gen |
-| 120 000 | 52 047 | 150 000 | 82 440 | 180 000 | 112 440 |
-| 121 000 | 53 104 | 151 000 | 83 440 | 181 000 | 113 440 |
-| 122 000 | 54 172 | 152 000 | 84 440 | 182 000 | 114 440 |
-| 123 000 | 55 251 | 153 000 | 85 440 | 183 000 | 115 440 |
-| 124 000 | 56 340 | 154 000 | 86 440 | 184 000 | 116 440 |
-| 125 000 | 57 440 | 155 000 | 87 440 | 185 000 | 117 440 |
-| 126 000 | 58 440 | 156 000 | 88 440 | 186 000 | 118 440 |
-| 127 000 | 59 440 | 157 000 | 89 440 | 187 000 | 119 440 |
-| 128 000 | 60 440 | 158 000 | 90 440 | 188 000 | 120 440 |
-| 129 000 | 61 440 | 159 000 | 91 440 | 189 000 | 121 440 |
-| 130 000 | 62 440 | 160 000 | 92 440 | 190 000 | 122 440 |
-| 131 000 | 63 440 | 161 000 | 93 440 | 191 000 | 123 440 |
-| 132 000 | 64 440 | 162 000 | 94 440 | 192 000 | 124 440 |
-| 133 000 | 65 440 | 163 000 | 95 440 | 193 000 | 125 440 |
-| 134 000 | 66 440 | 164 000 | 96 440 | 194 000 | 126 440 |
-| 135 000 | 67 440 | 165 000 | 97 440 | 195 000 | 127 440 |
-| 136 000 | 68 440 | 166 000 | 98 440 | 196 000 | 128 440 |
-| 137 000 | 69 440 | 167 000 | 99 440 | 197 000 | 129 440 |
-| 138 000 | 70 440 | 168 000 | 100 440 | 198 000 | 130 440 |
-| 139 000 | 71 440 | 169 000 | 101 440 | 199 000 | 131 440 |
-| 140 000 | 72 440 | 170 000 | 102 440 | 200 000 | 132 440 |
-| 141 000 | 73 440 | 171 000 | 103 440 |
-| 142 000 | 74 440 | 172 000 | 104 440 |
-| 143 000 | 75 440 | 173 000 | 105 440 |
-| 144 000 | 76 440 | 174 000 | 106 440 |
-| 145 000 | 77 440 | 175 000 | 107 440 |
-| 146 000 | 78 440 | 176 000 | 108 440 |
-| 147 000 | 79 440 | 177 000 | 109 440 |
-| 148 000 | 80 440 | 178 000 | 110 440 |
-| 149 000 | 81 440 | 179 000 | 111 440 |
+### § 33 Inkrafttreten <a id="art-33"></a>
 
-Der Elternbeitrag wird angemessen auf die Kinder in der nachobligatorischen Ausbildung verteilt (§ 13 Abs. 5).
+<sup>1</sup> Die Verordnung tritt rückwirkend auf den 19. Mai 2014 in Kraft. Sie ist zu veröffentlichen.
+
+## Anhang 1: Pauschalen
+
+### A1.1 Pauschalen im Familien-/Elternbudget (§§ 10–19)
+
+#### § A1-1 Grundbedarf nach Haushaltsgrösse (§ 13)
+
+<sup>1</sup>
+
+- a. 1 Person · Fr. 11 832.– pro Jahr
+- b. 2 Personen · Fr. 18 108.– pro Jahr
+- c. 3 Personen · Fr. 22 008.– pro Jahr
+- d. 4 Personen · Fr. 25 320.– pro Jahr
+- e. jede weitere Person · + Fr. 3 312.– pro Jahr
+
+#### § A1-2 Wohnkosten nach Haushaltsgrösse (§ 14)
+
+<sup>1</sup> Region 1:
+
+- a. 1 Person · Fr. 15 000.– pro Jahr
+- b. 2 Personen · Fr. 19 800.– pro Jahr
+- c. 3 Personen · Fr. 21 000.– pro Jahr
+- d. jede weitere Person · + Fr. 600.– pro Jahr
+
+<sup>2</sup> Region 2:
+
+- a. 1 Person · Fr. 15 600.– pro Jahr
+- b. 2 Personen · Fr. 21 000.– pro Jahr
+- c. 3 Personen · Fr. 22 200.– pro Jahr
+- d. jede weitere Person · + Fr. 600.– pro Jahr
+
+<sup>3</sup> Region 3:
+
+- a. 1 Person · Fr. 13 800.– pro Jahr
+- b. 2 Personen · Fr. 19 200.– pro Jahr
+- c. 3 Personen · Fr. 20 400.– pro Jahr
+- d. jede weitere Person · + Fr. 600.– pro Jahr
+
+#### § A1-3 Gesundheitskosten (§ 15)
+
+<sup>1</sup> Es werden die aktuellen, gestützt auf die Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^a1_3_gesundheitskosten_15-1] erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
+
+[^a1_3_gesundheitskosten_15-1]: SRL Nr. [866a](https://srl.lu.ch/data/866a/de)
+
+### A1.2 Pauschalen im Budget der Person in Ausbildung (§§ 20–28)
+
+#### § A1-4 Ausbildungskosten (§ 23)
+
+<sup>1</sup>
+
+- a. Brückenangebote · Fr. 1000.– pro Jahr
+- b. Sekundarstufe II: Berufslehren · Fr. 500.– pro Jahr
+- c. Sekundarstufe II: Berufslehren mit Berufsmatura lehrbegleitend · Fr. 1100.– pro Jahr
+- d. Sekundarstufe II: vollschulische Angebote · Fr. 2000.– pro Jahr
+- e. Tertiärstufe A · Fr. 3500.– pro Jahr
+- f. Tertiärstufe B und Weiterbildungen · effektive Kosten
+- g. ausserordentliche Ausbildungskosten (§ 23 Abs. 4) · maximal Fr. 1000.– pro Jahr
+
+#### § A1-5 Lebenshaltungskosten im elterlichen Haushalt (§ 24)
+
+<sup>1</sup> Maximal anrechenbarer Fehlbetrag im Budget der Person in Ausbildung (§ 19 Abs. 2):
+
+- a. gemeinsamer Elternhaushalt · Fr. 6 000.– pro Jahr
+- b. Alleinerziehende · Fr. 12 000.– pro Jahr
+
+<sup>2</sup> Mehrkosten für auswärtige Verpflegung Fr. 480.– pro Wochentag im Jahr.
+
+#### § A1-6 Lebenshaltungskosten bei eigenem Haushalt ohne eigene Familie (§ 25 Abs. 1 und 2)
+
+<sup>1</sup>
+
+- a. Grundbedarf · Fr. 9054.– pro Jahr
+- b. Wohnkosten · Fr. 7800.– pro Jahr
+
+<sup>2</sup> Gesundheitskosten: Aktuelle Richtprämie des Kantons Luzern nach Altersgruppe und Prämienregion. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
+
+#### § A1-7 Lebenshaltungskosten bei eigenem Haushalt mit eigener Familie (§§ 20 Abs. 2 und 25 Abs. 3 und 4)
+
+<sup>1</sup> Alleinerziehende, Betreuung der Kinder bis zum Erreichen des 15. Altersjahres (§ 25 Abs. 4):
+
+- a. 1 Kind · Fr. 6700.– pro Jahr
+- b. jedes weitere Kind · Fr. 2000.– pro Jahr
+
+<sup>2</sup> Für Grundbedarf, Wohnkosten und Gesundheitskosten gelten die Pauschalen im Familien-/Elternbudget gemäss Abschnitt A1.1.
+
+G 2014 227
