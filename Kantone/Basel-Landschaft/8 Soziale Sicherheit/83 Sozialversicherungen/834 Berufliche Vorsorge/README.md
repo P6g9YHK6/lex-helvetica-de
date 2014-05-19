@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [834](834%20Gesetz%20%C3%BCber%20die%20Staatsgarantie%20f%C3%BCr%20die%20Basellandschaftliche%20Pensionskasse%20%28Pensionskassengesetz%29.md) | Gesetz über die Staatsgarantie für die Basellandschaftliche Pensionskasse | Pensionskassengesetz | 2004-03-01 | 2004-03-01 |
+| [834.11](834.11%20Verordnung%20%C3%BCber%20die%20Kantonsgarantie%20zugunsten%20der%20Pensionskasse%20f%C3%BCr%20deren%E2%80%A6%20%28Garantieverordnung%29.md) | Verordnung über die Kantonsgarantie zugunsten der Pensionskasse für deren Ausfinanzierungsforderungen gegenüber Arbeitgebenden | Garantieverordnung | 2014-05-20 | 2014-05-20 |
 | [834.2](834.2%20Dekret%20%C3%BCber%20die%20berufliche%20Vorsorge%20durch%20die%20Basellandschaftliche%20Pensionskasse%20%28BLPK%20Dekret%29.md) | Dekret über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse | BLPK Dekret | 2005-01-01 | 2008-01-01 |
 | [834.21](834.21%20Verordnung%20%C3%BCber%20die%20Risikoversicherung.md) | Verordnung über die Risikoversicherung |  | 1990-01-01 | 1990-01-01 |
 | [834.22](834.22%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Beamtenversicherungskasse%20bei%20unbezahltem%20Urlaub.md) | Verordnung über Beiträge an die Beamtenversicherungskasse bei unbezahltem Urlaub |  | 1990-01-01 | 1990-01-01 |
