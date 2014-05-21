@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [414.110](414.110%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 2005-02-15 |
 | [414.120](414.120%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung | FHV | 2005-09-01 | 2005-09-01 |
 | [414.121](414.121%20Beschluss%20des%20Regierungsrates%20des%20Kantons%20Schaffhausen%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%E2%80%A6.md) | Beschluss des Regierungsrates des Kantons Schaffhausen über den Beitritt zur Interkantonalen Fachhochschulvereinbarung ab 2005 |  | 2003-09-02 | 2003-09-02 |
+| [414.140](414.140%20Beschluss%20%C3%BCber%20die%20Genehmigung%20des%20Beitritts%20zur%20interkantonalen%20Vereinbarung%E2%80%A6%20%28Hochschulkonkordat%29.md) | Beschluss über die Genehmigung des Beitritts zur interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2014-05-22 | 2014-05-22 |
