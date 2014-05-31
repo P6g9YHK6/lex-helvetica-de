@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [520b](520b%20Statut%20der%20Fachhochschule%20Zentralschweiz%20-%20Hochschule%20Luzern%20%28FHZ-Statut%29.md) | Statut der Fachhochschule Zentralschweiz - Hochschule Luzern | FHZ-Statut | 2001-01-01 | 2013-09-01 ([LU 2013-69](https://srl.lu.ch/api/de/change_documents/file_dictionaries/76/pdf_file)) |
 | [520c](520c%20Personalverordnung%20der%20Hochschule%20Luzern%2C%20FH%20Zentralschweiz%20%28PVo-HSLU%29.md) | Personalverordnung der Hochschule Luzern, FH Zentralschweiz | PVo-HSLU | 2002-05-01 | 2013-01-01 ([LU 2012-120](https://srl.lu.ch/api/de/change_documents/file_dictionaries/292/pdf_file)) |
 | [520e](520e%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20Hochschule%20Luzern%2C%20FH%E2%80%A6%20%28Geb%C3%BChrenverordnung%20HSLU%2C%20GebVo-HSLU%29.md) | Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz | Gebührenverordnung HSLU, GebVo-HSLU | 2013-03-01 | 2013-09-01 ([LU 2013-73](https://srl.lu.ch/api/de/change_documents/file_dictionaries/80/pdf_file)) |
+| [520f](520f%20Reglement%20zum%20Fundraising%20der%20Hochschule%20Luzern%2C%20FH%20Zentralschweiz.md) | Reglement zum Fundraising der Hochschule Luzern, FH Zentralschweiz |  | 2014-06-01 | 2014-06-01 ([LU 2014-41](https://srl.lu.ch/api/de/change_documents/file_dictionaries/630/pdf_file)) |
