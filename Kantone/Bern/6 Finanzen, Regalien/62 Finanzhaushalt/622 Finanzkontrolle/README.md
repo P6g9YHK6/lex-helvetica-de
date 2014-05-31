@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [622.1](622.1%20Gesetz%20%C3%BCber%20die%20Finanzkontrolle%20%28Kantonales%20Finanzkontrollgesetz%2C%20KFKG%29.md) | Gesetz über die Finanzkontrolle | Kantonales Finanzkontrollgesetz, KFKG | 2004-09-01 | 2010-06-01 |
+| [622.1](622.1%20Gesetz%20%C3%BCber%20die%20Finanzkontrolle%20%28Kantonales%20Finanzkontrollgesetz%2C%20KFKG%29.md) | Gesetz über die Finanzkontrolle | Kantonales Finanzkontrollgesetz, KFKG | 2004-09-01 | 2014-06-01 |
