@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [270.1](270.1%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Zivilprozessordnung%20%28EGZPO%29.md) | Einführungsgesetz zur Schweizerischen Zivilprozessordnung | EGZPO | 2002-06-01 | 2011-01-01 |
+| [270.1](270.1%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Zivilprozessordnung%20%28EGZPO%29.md) | Einführungsgesetz zur Schweizerischen Zivilprozessordnung | EGZPO | 2002-06-01 | 2014-06-01 |
