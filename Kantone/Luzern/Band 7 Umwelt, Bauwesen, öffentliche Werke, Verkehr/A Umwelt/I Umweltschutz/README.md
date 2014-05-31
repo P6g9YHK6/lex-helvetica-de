@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [28](28%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20den%20Regierungsrat%E2%80%A6%20%28Informationsrichtlinien%29.md) | Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 2004-01-01 | 2010-06-01 |
-| [154](154%20Verordnung%20%C3%BCber%20die%20finanzielle%20Unterst%C3%BCtzung%20von%20Gemeindeentwicklungsprojekten.md) | Verordnung über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten |  | 2002-10-01 | 2014-01-01 |
 | [360](360%20Beschluss%20%C3%BCber%20die%20Neuumschreibung%20der%20Rekrutierungskreise%20des%20Kantons%20Luzern.md) | Beschluss über die Neuumschreibung der Rekrutierungskreise des Kantons Luzern |  | 1952-07-01 | 1952-07-01 |
 | [416](416%20Verordnung%20%C3%BCber%20die%20kantonale%20Sportf%C3%B6rderung.md) | Verordnung über die kantonale Sportförderung |  | 2006-01-01 | 2012-05-01 |
 | [602](602%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden.md) | Verordnung über den Finanzhaushalt der Gemeinden |  | 2005-01-01 | 2011-01-01 |
