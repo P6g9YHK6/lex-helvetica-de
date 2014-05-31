@@ -4,76 +4,68 @@ nr: "111"
 title: "Anmeldungs- und Registergesetz"
 short: "ARG"
 link: "https://bl.clex.ch/app/de/texts_of_law/111"
-version_date: "2013-01-01"
+version_date: "2014-06-01"
 type: "Gesetz"
 adopted: "2008-06-19"
 in_force_since: "1972-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1
+# Anmeldungs- und Registergesetz
 
-# Anmeldungs- und Registergesetz (ARG)
+(ARG)
 
-Vom 19. Juni 2008[^preamble-1]
+Vom 19.06.2008 (Stand 01.06.2014)
 
-GS 36.0752 – Vademekum dieses Erlasses
+Der Landrat des Kantons Basel-Landschaft,
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
+gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
-<sup>2</sup> Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
+beschliesst:[^preamble-2]
 
-[^preamble-1]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. August 2008.
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. August 2008.
 
-## A. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
 ### § 1 Regelungsbereich <a id="art-1"></a>
 
-Dieses Gesetz regelt
+<sup>1</sup> Dieses Gesetz regelt
 
-a. den Vollzug des Bundesgesetzes vom 23. Juni 2006[^art_1-1] über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) sowie der darauf beruhenden Bundeserlasse;
+- a. den Vollzug des Bundesgesetzes vom 23. Juni 2006[^art_1-1] über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) sowie der darauf beruhenden Bundeserlasse;
+- b. die An-, Um- und Abmeldungspflicht natürlicher Personen bei Niederlassung oder Aufenthalt in der Einwohnergemeinde;
+- c. die Führung eines kantonalen Personenregisters.
 
-b. die An-, Um- und Abmeldungspflicht natürlicher Personen bei Niederlassung oder Aufenthalt in der Einwohnergemeinde;
-
-c. die Führung eines kantonalen Personenregisters.
-
-[^art_1-1]: SR 431.02
+[^art_1-1]: SR [431.02](https://db.clex.ch/link/Bund/431.02/de)
 
 ### § 2 Einwohnerregister <a id="art-2"></a>
 
 <sup>1</sup> Die Einwohnergemeinden führen Register über die Personen, die sich bei ihnen niedergelassen haben oder sich aufhalten (kurz: Einwohnerregister).
 
-<sup>2</sup> Das Einwohnerregister enthält die Daten zu den Merkmalen gemäss dem
-
-<sup>4</sup> Registerharmonisierungsgesetz .
+<sup>2</sup> Das Einwohnerregister enthält die Daten zu den Merkmalen gemäss dem Registerharmonisierungsgesetz[^art_2-1].
 
 <sup>3</sup> Zusätzlich enthält es von jeder niedergelassenen Person die Daten zu folgenden Merkmalen:
 
-a. ...[^art_2-1]
+- a. ...
+- b. familienrechtliche Beziehungen zu den Personen im selben Haushalt.
+- c. Eltern mit jeweils amtlichem Namen und Vornamen,
 
-b. familienrechtliche Beziehungen zu den Personen im selben Haushalt.
+<sup>4</sup> Auf Wunsch der verzeichneten Person enthält es zudem die Daten zu folgenden Merkmalen:
 
-<sup>4</sup> Auf Wunsch der verzeichneten Person enthält es zudem die Daten zu folgenden Merkmalen: 2
+- a. Anrede und Titel;
+- b. Name und Adresse derjenigen Person, die im Ereignisfall benachrichtigt werden soll.
 
-a. Anrede und Titel;
-
-b. Name und Adresse derjenigen Person, die im Ereignisfall benachrichtigt werden soll.
-
-[^art_2-1]: Aufgehoben am 10. Februar 2011 (wg. GS 37.1165), mit Wirkung ab 1. Januar 2013.
+[^art_2-1]: SR [431.02](https://db.clex.ch/link/Bund/431.02/de)
 
 ### § 3 Bekanntgabe von Einwohnerregisterdaten an Private <a id="art-3"></a>
 
 <sup>1</sup> Die Gemeindeverwaltung gibt Privaten auf Gesuch hin folgende Daten einer einzelnen Person, die im Einwohnerregister verzeichnet ist, bekannt:
 
-a. amtlicher Name,
-
-b. Vorname,
-
-c. Geschlecht,
-
-d. Geburtsdatum,
-
-e. Wohnadresse und Zustelladresse.
+- a. amtlicher Name,
+- b. Vorname,
+- c. Geschlecht,
+- d. Geburtsdatum,
+- e. Wohnadresse und Zustelladresse.
 
 <sup>2</sup> Sie gibt weitere Daten der verzeichneten Person bekannt, sofern die gesuchstellende Person an deren Identifizierung oder für Nachforschungen ein berechtigtes Interesse glaubhaft macht.
 
@@ -81,11 +73,9 @@ e. Wohnadresse und Zustelladresse.
 
 <sup>4</sup> Sie macht die im Einwohnerregister verzeichneten Personen namentlich bei deren An- oder Ummeldung auf die Möglichkeit der Datensperrung gemäss der kantonalen Gesetzgebung über den Datenschutz aufmerksam.
 
-<sup>5</sup> Für mündliche Auskünfte sowie persönlich ausgehändigte einfache Computerausdrucke aus dem Einwohnerregister werden keine Gebühren erhoben.[^art_3-1]
+<sup>5</sup> Für mündliche Auskünfte sowie persönlich ausgehändigte einfache Computerausdrucke aus dem Einwohnerregister werden keine Gebühren erhoben.
 
-[^art_3-1]: Ergänzung vom 10. Februar 2011 (wg. GS 37.1165), in Kraft seit 1. Januar 2013.
-
-## B. Meldungen
+## 2 Meldungen
 
 ### § 4 Anmeldungs-, Ummeldungs- und Abmeldungspflicht <a id="art-4"></a>
 
@@ -99,7 +89,7 @@ e. Wohnadresse und Zustelladresse.
 
 <sup>2</sup> Sie geben allfällig fehlende Daten bekannt, die für das Einwohnerregister benötigt werden, und belegen sie nötigenfalls.
 
-<sup>3</sup> An-, Um- und Abmeldung sind gebührenfrei. 3
+<sup>3</sup> An-, Um- und Abmeldung sind gebührenfrei.
 
 ### § 6 Unterlassung der Meldung <a id="art-6"></a>
 
@@ -115,13 +105,13 @@ e. Wohnadresse und Zustelladresse.
 
 <sup>2</sup> Personen gemäss Absatz 1 sowie Arbeitgebende, die meldepflichtige Personen beschäftigen, geben der Gemeindeverwaltung auf Anfrage hin unentgeltlich Auskunft über meldepflichtige Personen, wenn diese ihren Meldepflichten nicht nachkommen.
 
-<sup>3</sup> Inner- und ausserkantonale Personen des privaten und öffentlichen Rechts, die für ihre Tä-tigkeit Verzeichnisse über Gebäude und Wohnungen führen, geben der Gemeindeverwaltung auf Anfrage hin unentgeltlich Auskunft zur Bestimmung und Nachführung des Wohnungsidentifikators einer meldepflichtigen Person.
+<sup>3</sup> Inner- und ausserkantonale Personen des privaten und öffentlichen Rechts, die für ihre Tätigkeit Verzeichnisse über Gebäude und Wohnungen führen, geben der Gemeindeverwaltung auf Anfrage hin unentgeltlich Auskunft zur Bestimmung und Nachführung des Wohnungsidentifikators einer meldepflichtigen Person.
 
 ### § 8 Adressnachtragsmeldungen <a id="art-8"></a>
 
-Bei der An-, Um- und Abmeldung bietet die Gemeindeverwaltung den Personen Adressnachtragsmeldungen an kantonale Verwaltungsstellen an und leitet diese unentgeltlich weiter.
+<sup>1</sup> Bei der An-, Um- und Abmeldung bietet die Gemeindeverwaltung den Personen Adressnachtragsmeldungen an kantonale Verwaltungsstellen an und leitet diese unentgeltlich weiter.
 
-## C. Kantonales Personenregister
+## 3 Kantonales Personenregister
 
 ### § 9 Register, Zweck <a id="art-9"></a>
 
@@ -131,11 +121,9 @@ Bei der An-, Um- und Abmeldung bietet die Gemeindeverwaltung den Personen Adress
 
 <sup>3</sup> Es hat zum Zweck,
 
-a. den Einwohnerinnen und Einwohnern sowie den Grundeigentümerinnen und Grundeigentümern Personen- und Adressangaben an staatliche Stellen zu vereinfachen, 4
-
-b. den eidgenössischen, kantonalen und kommunalen Stellen die zur Erfüllung ihrer gesetzlichen Aufgaben erforderlichen Personendaten aktualisiert bereit zu stellen,
-
-c. im Ereignisfall aktuelle Personendaten abfragen zu können.
+- a. den Einwohnerinnen und Einwohnern sowie den Grundeigentümerinnen und Grundeigentümern Personen- und Adressangaben an staatliche Stellen zu vereinfachen,
+- b. den eidgenössischen, kantonalen und kommunalen Stellen die zur Erfüllung ihrer gesetzlichen Aufgaben erforderlichen Personendaten aktualisiert bereit zu stellen,
+- c. im Ereignisfall aktuelle Personendaten abfragen zu können.
 
 ### § 10 Inhalt <a id="art-10"></a>
 
@@ -143,29 +131,21 @@ c. im Ereignisfall aktuelle Personendaten abfragen zu können.
 
 <sup>2</sup> Es enthält von den natürlichen Personen, die im Kanton Grundeigentum und keine Niederlassung oder Aufenthalt haben, die aktuellen Daten zu folgenden Merkmalen:
 
-a. Versichertennummer gemäss Artikel 50c des Bundesgesetzes vom 20. Dezember 1946[^art_10-1] über die Alters- und Hinterlassenenversicherung (kurz: Versichertennummer),sofern vorhanden;
-
-b. amtlicher Name und die anderen in den Zivilstandsregistern beurkundeten Namen einer Person;
-
-c. alle Vornamen in der richtigen Reihenfolge;
-
-d. Wohnadresse und Zustelladresse einschliesslich Postleitzahl, Ort und gegebenenfalls Land;
-
-e. Geburtsdatum;
-
-f. Geschlecht;
-
-g. Anrede und Titel.
+- a. Versichertennummer gemäss Artikel 50c des Bundesgesetzes vom 20. Dezember 1946[^art_10-1] über die Alters- und Hinterlassenenversicherung (kurz: Versichertennummer),sofern vorhanden;
+- b. amtlicher Name und die anderen in den Zivilstandsregistern beurkundeten Namen einer Person;
+- c. alle Vornamen in der richtigen Reihenfolge;
+- d. Wohnadresse und Zustelladresse einschliesslich Postleitzahl, Ort und gegebenenfalls Land;
+- e. Geburtsdatum;
+- f. Geschlecht;
+- g. Anrede und Titel.
 
 <sup>3</sup> Es enthält von den juristischen Personen mit Grundeigentum im Kanton die aktuellen Daten zu folgenden Merkmalen:
 
-a. Name;
+- a. Name;
+- b. Sitzadresse und Zustelladresse einschliesslich Postleitzahl, Ort und gegebenenfalls Land;
+- c. Handelsregisternummer, sofern vorhanden.
 
-b. Sitzadresse und Zustelladresse einschliesslich Postleitzahl, Ort und gegebenenfalls Land;
-
-c. Handelsregisternummer, sofern vorhanden.
-
-[^art_10-1]: SR 831.10
+[^art_10-1]: SR [831.10](https://db.clex.ch/link/Bund/831.10/de)
 
 ### § 11 Datenmeldungen ans Personenregister <a id="art-11"></a>
 
@@ -177,9 +157,7 @@ c. Handelsregisternummer, sofern vorhanden.
 
 ### § 12 Datenmeldungen des Personenregisters <a id="art-12"></a>
 
-<sup>1</sup> Das kantonale Personenregister meldet den einwohnerregisterführenden 5
-
-Stellen innerhalb und ausserhalb des Kantons die Einwohnerregisterdaten zu- und wegziehender Personen.
+<sup>1</sup> Das kantonale Personenregister meldet den einwohnerregisterführenden Stellen innerhalb und ausserhalb des Kantons die Einwohnerregisterdaten zu- und wegziehender Personen.
 
 <sup>2</sup> Es meldet den Bundesstellen die bundesrechtlich verlangten Daten.
 
@@ -191,44 +169,31 @@ Stellen innerhalb und ausserhalb des Kantons die Einwohnerregisterdaten zu- und 
 
 ### § 14 Abfrage <a id="art-14"></a>
 
-<sup>1</sup> Kantonale und kommunale Stellen dürfen diejenigen Daten im kantonalen Personenregister abfragen oder sich systematisch melden lassen, für deren Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes[^art_14-1] erfüllt sind.[^art_14-2]
+<sup>1</sup> Kantonale und kommunale Stellen dürfen diejenigen Daten im kantonalen Personenregister abfragen oder sich systematisch melden lassen, für deren Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes[^art_14-1] erfüllt sind.
 
 <sup>2</sup> Als kantonale und kommunale Stellen gelten:
 
-a. die Direktionen und ihre Dienststellen,
-
-b. die Landeskanzlei,
-
-c. die Gerichte,
-
-d. die Basellandschaftliche Gebäudeversicherung,
-
-e. die Sozialversicherungsanstalt Basel-Landschaft,
-
-f. die Basellandschaftliche Pensionskasse,
-
-g. die Geschäftsstelle des Tarifverbundes Nordwestschweiz,
-
-h. die Verwaltungen der Einwohnergemeinden,
-
-bis [^art_14-3] h . die Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckverbände der Einwohnergemeinden,
-
-i. die Verwaltungen der Bürgergemeinden,
-
-i <sup>bis</sup> . [^art_14-4] die Verwaltungen der Zweckverbände der Bürgergemeinden,
-
-j. die Verwaltungen der Kirchgemeinden der Landeskirchen.
+- a. die Direktionen und ihre Dienststellen,
+- b. die Landeskanzlei,
+- c. die Gerichte,
+- d. die Basellandschaftliche Gebäudeversicherung,
+- e. die Sozialversicherungsanstalt Basel-Landschaft,
+- f. die Basellandschaftliche Pensionskasse,
+- f<sup>bis</sup>. die Leitung des Krebsregisters beider Basel,
+- g. die Geschäftsstelle des Tarifverbundes Nordwestschweiz,
+- h. die Verwaltungen der Einwohnergemeinden,
+- h<sup>bis</sup>. die Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckverbände der Einwohnergemeinden,
+- i. die Verwaltungen der Bürgergemeinden,
+- i<sup>bis</sup>. die Verwaltungen der Zweckverbände der Bürgergemeinden,
+- j. die Verwaltungen der Kirchgemeinden der Landeskirchen.
 
 <sup>3</sup> Der Regierungsrat legt in der Verordnung die Abfrageberechtigungen im Einzelnen fest.
 
-[^art_14-1]: GS 37.1165, SGS 162
-[^art_14-2]: Fassung vom 10. Februar 2011 (wg. GS 37.1165), in Kraft seit 1. Januar 2013.
-[^art_14-3]: Ergänzung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
-[^art_14-4]: Ergänzung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
+[^art_14-1]: GS 37.1165, SGS [162](https://bl.clex.ch/data/162/de)
 
 ### § 15 Systematische Verwendung der Identifikatoren <a id="art-15"></a>
 
-Abfrageberechtigte Stellen dürfen zur Erfüllung ihrer gesetzlichen Aufgaben den kantonalen Personenidentifikator sowie die Versichertennummer systematisch verwenden, wenn zu dieser die Bedingungen des Bundesrechts erfüllt sind. 6
+<sup>1</sup> Abfrageberechtigte Stellen dürfen zur Erfüllung ihrer gesetzlichen Aufgaben den kantonalen Personenidentifikator sowie die Versichertennummer systematisch verwenden, wenn zu dieser die Bedingungen des Bundesrechts erfüllt sind.
 
 ### § 16 Datenschutz <a id="art-16"></a>
 
@@ -244,79 +209,70 @@ Abfrageberechtigte Stellen dürfen zur Erfüllung ihrer gesetzlichen Aufgaben de
 
 <sup>3</sup> Die Abfrage von Daten des kantonalen Personenregisters ist unentgeltlich.
 
-## D. Schlussbestimmungen
+## 4 Schlussbestimmungen
 
-### 1
+### § 18 Strafbestimmung <a id="art-18"></a>
 
-#### § 18 Strafbestimmung <a id="art-18"></a>
+<sup>1</sup> Wer die fristgerechte An-, Um- oder Abmeldung unterlässt, wer die Mitteilung gemäss § 7 Absatz 1 unterlässt, wer die Auskunft gemäss § 7 Absätze 2 oder 3 trotz schriftlicher Mahnung verweigert oder wer bei den Meldungen, Mitteilungen oder Auskünften vorsätzlich falsche Angaben macht, wird mit Busse bis CHF 5'000 bestraft. Versuch und Gehilfenschaft sind strafbar.
 
-<sup>1</sup> Wer die fristgerechte An-, Um- oder Abmeldung unterlässt, wer die Mitteilung gemäss § 7 Absatz 1 unterlässt, wer die Auskunft gemäss § 7 Absätze 2 oder 3 trotz schriftlicher Mahnung verweigert oder wer bei den Meldungen, Mitteilungen oder Auskünften vorsätzlich falsche Angaben macht, wird mit Busse bis 5'000 Fr. bestraft. Versuch und Gehilfenschaft sind strafbar.
+<sup>2</sup> Zuständigkeit und Verfahren richten sich nach dem Gemeindegesetz[^art_18-1].
 
-<sup>2</sup> Zuständigkeit und Verfahren richten sich nach dem Gemeindegesetz .
+[^art_18-1]: GS 24.293, SGS [180](https://bl.clex.ch/data/180/de)
 
-#### § 19 Änderung des Gesetzes über die politischen Rechte <a id="art-19"></a>
+### § 19 Änderung des Gesetzes über die politischen Rechte <a id="art-19"></a>
 
-Das Gesetz vom 7. September 1981[^art_19-1] über die politischen Rechte wird wie folgt geändert: ...[^art_19-2]
+<sup>1</sup> Das Gesetz vom 7. September 1981[^art_19-1] über die politischen Rechte wird wie folgt geändert: ...[^art_19-2]
 
-[^art_19-1]: GS 27.820, SGS 120
+[^art_19-1]: GS 27.820, SGS [120](https://bl.clex.ch/data/120/de)
 [^art_19-2]: GS 36.757
 
-#### § 20 Änderung des Datenschutzgesetzes <a id="art-20"></a>
+### § 20 Änderung des Datenschutzgesetzes <a id="art-20"></a>
 
-Das Gesetz vom 7. März 1991[^art_20-1] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^art_20-2]
+<sup>1</sup> Das Gesetz vom 7. März 1991[^art_20-1] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^art_20-2]
 
 [^art_20-1]: GS 30.625, SGS 162
 [^art_20-2]: GS 36.757
 
-#### § 21 Änderung des Begräbnisgesetzes <a id="art-21"></a>
+### § 21 Änderung des Begräbnisgesetzes <a id="art-21"></a>
 
-<sup>6</sup> Das Gesetz vom 19. Oktober 1931 über das Begräbniswesen wird wie folgt geändert: ...[^art_21-1] 7
+<sup>1</sup> Das Gesetz vom 19. Oktober 1931[^art_21-1] über das Begräbniswesen wird wie folgt geändert: ...[^art_21-2]
 
-[^art_21-1]: GS 36.758
+[^art_21-1]: GS 17.532, SGS 904
+[^art_21-2]: GS 36.758
 
-#### § 22 Aufhebung bisherigen Rechts <a id="art-22"></a>
+### § 22 Aufhebung bisherigen Rechts <a id="art-22"></a>
 
-Das Gesetz vom 20. März 1972[^art_22-1] über Niederlassung und Aufenthalt wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 20. März 1972[^art_22-1] über Niederlassung und Aufenthalt wird aufgehoben.
 
 [^art_22-1]: GS 24.744, SGS 111
 
-#### § 23 Übergangsregelungen <a id="art-23"></a>
+### § 23 Übergangsregelungen <a id="art-23"></a>
 
 <sup>1</sup> Die Einwohnergemeinden erstellen die Einwohnerregister spätestens bis zum 15. Januar 2010.
 
 <sup>2</sup> Die erstmaligen Datenmeldungen an das kantonale Personenregister erfolgen spätestens bis zum 15. April 2010.
 
-#### § 24 Inkrafttreten, Kenntnisgabe <a id="art-24"></a>
+### § 24 Inkrafttreten, Kenntnisgabe <a id="art-24"></a>
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Januar 2009 in Kraft.
 
 <sup>2</sup> Es ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
 
-## Vademekum
+Fundstelle: GS 36.0752
 
-## Erlasstitel Anmeldungs- und Registergesetz (ARG)
+## Anhänge
 
-SGS-Nr. 111
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/2051)
 
-GS-Nr. 36.0752
+## Änderungstabelle - Nach Beschlussdatum
 
-Erlassdatum 19. Juni 2008
-
-In Kraft seit 1. Januar 2009
-
-\> Übersicht Systematische Gesetzessammlung des Kantons BL
-
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 08.03.2012 | 37.893 | 01.01.2013 | wg. Kindesschutz; EG ZGB |
-| 10.02.2011 | 37.1165 | 01.01.2013 | wg. G Informations- und Datenschutz |
-
-<sup>2</sup> GS 29.276, SGS 100
-
-<sup>1</sup> GS 24.293, SGS 180
-
-<sup>6</sup> GS 17.532, SGS 904
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 19.06.2008 | 01.01.2009 | Erlass | Erstfassung | GS 36.0752 |
+| 10.02.2011 | 01.01.2013 | § 2 Abs. 3, Bst. a. | aufgehoben | wg. GS 37.1165 |
+| 10.02.2011 | 01.01.2013 | § 3 Abs. 5 | eingefügt | wg. GS 37.1165 |
+| 10.02.2011 | 01.01.2013 | § 14 Abs. 1 | geändert | wg. GS 37.1165 |
+| 08.03.2012 | 01.01.2013 | § 14 Abs. 2, Bst. h<sup>bis</sup>. | eingefügt | wg. GS 37.893 |
+| 08.03.2012 | 01.01.2013 | § 14 Abs. 2, Bst. i<sup>bis</sup>. | eingefügt | wg. GS 37.893 |
+| 20.02.2014 | 01.06.2014 | § 2 Abs. 3, Bst. c. | eingefügt | GS 2014.042 |
+| 20.02.2014 | 01.06.2014 | § 14 Abs. 2, Bst. f<sup>bis</sup>. | eingefügt | GS 2014.042 |
