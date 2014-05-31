@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [108.1](108.1%20Archivierungsgesetz%20%28ArchG%29.md) | Archivierungsgesetz | ArchG | 2010-01-01 | 2010-01-01 |
-| [108.111](108.111%20Archivierungsverordnung%20%28ArchV%29.md) | Archivierungsverordnung | ArchV | 2010-01-01 | 2010-01-01 |
+| [108.111](108.111%20Archivierungsverordnung%20%28ArchV%29.md) | Archivierungsverordnung | ArchV | 2010-01-01 | 2014-06-01 |
