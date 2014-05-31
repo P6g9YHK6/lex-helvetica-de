@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [107.1](107.1%20Gesetz%20%C3%BCber%20die%20Information%20der%20Bev%C3%B6lkerung%20%28Informationsgesetz%2C%20IG%29.md) | Gesetz über die Information der Bevölkerung | Informationsgesetz, IG | 1999-01-01 | 2013-06-01 |
+| [107.1](107.1%20Gesetz%20%C3%BCber%20die%20Information%20der%20Bev%C3%B6lkerung%20%28Informationsgesetz%3B%20IG%29.md) | Gesetz über die Information der Bevölkerung | Informationsgesetz; IG | 1999-01-01 | 2014-06-01 |
 | [107.111](107.111%20Verordnung%20%C3%BCber%20die%20Information%20der%20Bev%C3%B6lkerung%20%28Informationsverordnung%3B%20IV%29.md) | Verordnung über die Information der Bevölkerung | Informationsverordnung; IV | 2005-01-01 | 2010-06-01 |
