@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2013-01-01"
+version_date: "2014-06-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -13,28 +13,28 @@ source_format: "pdf"
 
 # Nr. 611 Verordnung über den Finanzausgleich 
 
-## vom 3. Dezember 2002* (Stand 1. Januar 2013)
+## vom 3. Dezember 2002* (Stand 1. Juni 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz 1, 12 Absatz 3, 13, 16 Absatz 3, 23 Absatz 6 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002[^vom_3_dezember_2002_stand_1_januar_2013-1],[^vom_3_dezember_2002_stand_1_januar_2013-2] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz 1, 12 Absatz 2, 12a, 13, 13f Absatz 2, 16 Absatz 3, 23 Absatz 6 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002[^vom_3_dezember_2002_stand_1_juni_2014-1],[^vom_3_dezember_2002_stand_1_juni_2014-2] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_3_dezember_2002_stand_1_januar_2013-1]: SRL Nr. 610
-[^vom_3_dezember_2002_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17). 
+[^vom_3_dezember_2002_stand_1_juni_2014-1]: SRL Nr. 610
+[^vom_3_dezember_2002_stand_1_juni_2014-2]: Fassung des Ingresses gemäss Änderung vom 23. Mai 2014, in Kraft seit dem 1. Juni 2014 (G 2014 265). 
 
 ## I. Grundlagen
 
 ### § 1[^art_1-1] Zuständigkeit <a id="art-1"></a>
 
-<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März 2002[^art_1-2]  (Gesetz).
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März 2002[^art_1-2] (Gesetz).
 
-<sup>2</sup> Die Lustat Statistik Luzern berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau und den Lastenausgleich, zuhanden des Justiz- und Sicherheitsdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an.[^art_1-3] 2
+<sup>2</sup> Die Lustat Statistik Luzern berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau, den Lastenausgleich und den Pro-Kopf-Beitrag an Gemeindefusionen zuhanden des Justiz- und Sicherheitsdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an.[^art_1-3] 2
 
 [^art_1-1]: Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012 (G 2011 380). 
 [^art_1-2]: SRL Nr. 610. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_1-3]: Fassung gemäss Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17).
+[^art_1-3]: Fassung gemäss Änderung vom 23. Mai 2014, in Kraft seit dem 1. Juni 2014 (G 2014 265).
 
 ### § 2 Wirkungsbericht <a id="art-2"></a>
 
@@ -75,7 +75,7 @@ beschliesst:
 
 #### § 5[^art_5-1] Berechnung und Verteilung <a id="art-5"></a>
 
-<sup>1</sup> Für die Berechnung des topografischen Lastenausgleichs werden die Bevölkerungszahl (mittlere Wohnbevölkerung) gemäss Verordnung über die Bevölkerungsstatistik vom 22. November 2011[^art_5-2] , die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet) gemäss dem landwirtschaftlichen Produktionskataster des Bundesamtes für Landwirtschaft, die Länge der Güter- und Gemeindestrassen und die Länge der Fliessgewässer nach den Statistiken der zuständigen kantonalen Dienststellen berücksichtigt.
+<sup>1</sup> Für die Berechnung des topografischen Lastenausgleichs werden die Bevölkerungszahl (mittlere Wohnbevölkerung) gemäss Verordnung über die Bevölkerungsstatistik vom 22. November 2011[^art_5-2], die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet) gemäss dem landwirtschaftlichen Produktionskataster des Bundesamtes für Landwirtschaft, die Länge der Güter- und Gemeindestrassen und die Länge der Fliessgewässer nach den Statistiken der zuständigen kantonalen Dienststellen berücksichtigt.
 
 <sup>2</sup> Die für den topografischen Lastenausgleich zur Verfügung stehenden Mittel werden ausgerichtet: a. zu 50 Prozent für die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet), b. zu 40 Prozent für die Güter- und Gemeindestrassen, c. zu 10 Prozent für die Fliessgewässer ohne Seen.
 
@@ -126,11 +126,9 @@ Die Summe der gemäss Absatz 4a–f nach Strassenklassen gewichteten Längen der
 
 <sup>2</sup> Für die Berechnung der Anteile sind folgende Grundlagen massgebend: a. die Wohngebäude mit mehr als drei Geschossen gemäss eidgenössischer Gebäude- und Wohnungsstatistik, b. die Beschäftigten der Wirtschaftssektoren 2 und 3 nach eidgenössischer Betriebszählung, c. die mittlere Wohnbevölkerung gemäss Verordnung über die Bevölkerungsstatistik.[^art_8-2]
 
-<sup>3</sup> Es wird für die beiden Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als Basis verwendet und gleich 100 gesetzt.[^art_8-3]
+<sup>3</sup> Es wird für die beiden Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als Basis verwendet und gleich 100 gesetzt.[^art_8-3] 6
 
-<sup>4</sup> Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 100 Punkten übersteigen. Die Anteile der einzelnen Gemeinden nach Absatz 1 bemessen 6
-
-sich nach der positiven Differenz zwischen der mit dem jeweiligen Index gewichteten Bevölkerungszahl und der ungewichteten Bevölkerungszahl.[^art_8-4]
+<sup>4</sup> Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 100 Punkten übersteigen. Die Anteile der einzelnen Gemeinden nach Absatz 1 bemessen sich nach der positiven Differenz zwischen der mit dem jeweiligen Index gewichteten Bevölkerungszahl und der ungewichteten Bevölkerungszahl.[^art_8-4]
 
 [^art_8-1]: Fassung gemäss Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17).
 [^art_8-2]: Fassung gemäss Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17).
@@ -143,40 +141,61 @@ sich nach der positiven Differenz zwischen der mit dem jeweiligen Index gewichte
 
 Teuerungsbedingte Anpassung Für die teuerungsbedingte Anpassung der Mittel für den topografischen und den soziodemografischen Lastenausgleich nach § 11 des Gesetzes gilt jeweils der Stand des Landesindexes der Konsumentenpreise vom November des zweiten Jahres vor dem Bezugsjahr verglichen mit jenem vom November des dritten Jahres vor dem Bezugsjahr.
 
-## IV. Sonderbeiträge
+## IV. Besondere Beiträge[^iv_besondere_beiträge20-1]
+
+[^iv_besondere_beiträge20-1]: Fassung gemäss Änderung vom 23. Mai 2014, in Kraft seit dem 1. Juni 2014 (G 2014 265).
 
 ### 1. Fonds
 
-#### § 10 <a id="art-10"></a>
+#### § 10[^art_10-1] <a id="art-10"></a>
 
-Verzinsung Der Fonds nach § 12 des Gesetzes wird nicht verzinst.
+Verzinsung Der Fonds nach § 12a des Gesetzes wird nicht verzinst.
 
-### 2. Voraussetzungen
+[^art_10-1]: Fassung gemäss Änderung vom 23. Mai 2014, in Kraft seit dem 1. Juni 2014 (G 2014 265).
 
-#### § 11 <a id="art-11"></a>
+### 2. Gesuche[^2_gesuche22-1]
 
-Grundsatz Sonderbeiträge sind so einzusetzen, dass die gesuchstellenden Gemeinden dadurch auf Dauer wirksam und nachhaltig gestärkt werden. Sie können in der Regel nur als einmalige Beiträge ausgerichtet werden.
+[^2_gesuche22-1]: Fassung gemäss Änderung vom 23. Mai 2014, in Kraft seit dem 1. Juni 2014 (G 2014 265).
 
-#### § 12[^art_12-1] Gesuche <a id="art-12"></a>
+#### § 11[^art_11-1] Zuständigkeit <a id="art-11"></a>
 
-<sup>1</sup> Die Gesuche der Gemeinden sind beim Justiz- und Sicherheitsdepartement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten.[^art_12-2] 7
+<sup>1</sup> Gesuche um besondere Beiträge sind beim Justiz- und Sicherheitsdepartement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten.
 
-<sup>2</sup> Das Departement prüft unter Mitwirkung der Regierungsstatthalterin oder des Regierungsstatthalters des entsprechenden Amtes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
+<sup>2</sup> Das Justiz- und Sicherheitsdepartement prüft unter Mitwirkung des Finanzdepartementes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid. 7
 
-[^art_12-1]: Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
-[^art_12-2]: Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012 (G 2011 380). 
+[^art_11-1]: Fassung gemäss Änderung vom 23. Mai 2014, in Kraft seit dem 1. Juni 2014 (G 2014 265).
+
+#### § 12[^art_12-1] <a id="art-12"></a>
+
+Sonderbeiträge an einzelne Gemeinden Sonderbeiträge sind so einzusetzen, dass die gesuchstellenden Gemeinden dadurch auf Dauer wirksam und nachhaltig gestärkt werden. In der Regel soll an eine Gemeinde nur einmal ein Sonderbeitrag ausgerichtet werden.
+
+[^art_12-1]: Fassung gemäss Änderung vom 23. Mai 2014, in Kraft seit dem 1. Juni 2014 (G 2014 265).
 
 #### § 13[^art_13-1] <a id="art-13"></a>
 
-Prüfung der Wirkung Nach spätestens vier Jahren überprüft das Justiz- und Sicherheitsdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
+Beiträge an Gemeindefusionen Gesuchen um Ausrichtung eines Pro-Kopf-Beitrags und um Zusprechung eines Zusatzbeitrags sind insbesondere der Entwurf des Fusionsvertrages sowie ein Finanzplan der neuen Gemeinde über einen Zeitraum von vier Jahren beizulegen. Das Justiz- und Sicherheitsdepartement kann weitere Unterlagen einfordern.
 
-[^art_13-1]: Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012 (G 2011 380). 
+[^art_13-1]: Fassung gemäss Änderung vom 23. Mai 2014, in Kraft seit dem 1. Juni 2014 (G 2014 265).
+
+#### § 13a[^art_13a-1] Beiträge für die Zusammenarbeit von Gemeinden <a id="art-13a"></a>
+
+<sup>1</sup> Gesuche um Beiträge für die Zusammenarbeit von Gemeinden haben einen Projektbeschrieb, die Projektziele, das Vorgehen, den Zeitplan, das Konzept für die Information der Bevölkerung und die voraussichtlichen Projektkosten zu enthalten. Die anrechenbaren Kosten und die zu erwartenden Einsparungen sind besonders zu begründen.
+
+<sup>2</sup> Die anrechenbaren Kosten eines beitragsberechtigten Projekts nach § 13e des Gesetzes sind auf den effektiven Zusatzaufwand begrenzt.
+
+<sup>3</sup> Anrechenbar sind die direkten Kosten, die den Gemeinden durch die Planung und die Umsetzung des beitragsberechtigten Projekts entstehen. Nicht anrechenbar sind insbesondere Betriebskosten, Kosten, die auch ohne das Projekt auf Dauer anfallen würden, sowie Projektkosten, die das unbedingt notwendige Mass überschreiten.
+
+<sup>4</sup> Bei der Prüfung von Gesuchen ist der Verband Luzerner Gemeinden anzuhören.
+
+[^art_13a-1]: Eingefügt durch Änderung vom 23. Mai 2014, in Kraft seit dem 1. Juni 2014 (G 2014 265).
 
 ## V. Mitwirkung der Gemeinden
 
 ### § 14 <a id="art-14"></a>
 
-Bereiche der Mitwirkung Die Gemeinden wirken insbesondere in folgenden Bereichen mit: a. Erlass von Weisungen nach § 3 Absatz 3 dieser Verordnung, b. Ausarbeitung des Wirkungsberichtes nach § 1 Absatz 2 des Gesetzes, c. Festlegung der Mindestausstattung nach § 5 Absatz 4 des Gesetzes, d. Verteilung der Mittel für den topografischen Lastenausgleich nach § 9 Absatz 3 des Gesetzes, e. Verteilung der Mittel für den soziodemografischen Lastenausgleich nach § 10 Absatz 4 des Gesetzes, f. Festlegung der Gesamtsumme der für den Lastenausgleich einzusetzenden Mittel nach § 11 Absatz 1 des Gesetzes, g. Aufteilung der Mittel auf den topografischen Lastenausgleich sowie den soziodemografischen Lastenausgleich und dessen drei Teilbereiche nach § 11 Absatz 2 des Gesetzes, h. ...[^art_14-1] i. Änderung dieser Verordnung durch den Regierungsrat.
+Bereiche der Mitwirkung Die Gemeinden wirken insbesondere in folgenden Bereichen mit: a. Erlass von Weisungen nach § 3 Absatz 3 dieser Verordnung, b. Ausarbeitung des Wirkungsberichtes nach § 1 Absatz 2 des Gesetzes, c. Festlegung der Mindestausstattung nach § 5 Absatz 4 des Gesetzes, d. Verteilung der Mittel für den topografischen Lastenausgleich nach § 9 Absatz 3 des Gesetzes, 8
+
+e. Verteilung der Mittel für den soziodemografischen Lastenausgleich nach § 10 Absatz 4 des Gesetzes, f. Festlegung der Gesamtsumme der für den Lastenausgleich einzusetzenden Mittel nach § 11 Absatz 1 des Gesetzes, g. Aufteilung der Mittel auf den topografischen Lastenausgleich sowie den soziodemografischen Lastenausgleich und dessen drei Teilbereiche nach § 11 Absatz 2 des Gesetzes, h. ...[^art_14-1] i. Änderung dieser Verordnung durch den Regierungsrat.
 
 [^art_14-1]: Aufgehoben durch Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17).
 
@@ -188,14 +207,14 @@ Bereiche der Mitwirkung Die Gemeinden wirken insbesondere in folgenden Bereichen
 
 <sup>3</sup> Der Verband Luzerner Gemeinden sorgt dafür, dass alle wichtigen Gemeindegruppen, insbesondere auch jene, die an den Disparitätenabbau bezahlt, angemessen berücksichtigt werden.
 
-<sup>4</sup> Der Regierungsrat kann einzelne Gemeinden oder Gemeindegruppen separat anhören. 8
+<sup>4</sup> Der Regierungsrat kann einzelne Gemeinden oder Gemeindegruppen separat anhören.
 
-## ...[^24-1]
+## ...[^28-1]
 
-…[^24-2]
+…[^28-2]
 
-[^24-1]: Der Zwischentitel «VI. Übergangs- und Schlussbestimmungen» wurde durch Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17), aufgehoben. 
-[^24-2]: Der Zwischentitel «1. Abbau von Schulden in den Gemeinden» wurde durch Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17), aufgehoben. 
+[^28-1]: Der Zwischentitel «VI. Übergangs- und Schlussbestimmungen» wurde durch Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17), aufgehoben. 
+[^28-2]: Der Zwischentitel «1. Abbau von Schulden in den Gemeinden» wurde durch Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17), aufgehoben. 
 
 ### § 16[^art_16-1] <a id="art-16"></a>
 
@@ -205,6 +224,8 @@ Bereiche der Mitwirkung Die Gemeinden wirken insbesondere in folgenden Bereichen
 [^art_16-2]: Der Zwischentitel «2. Ausgleich des Mittelverlustes» wurde durch Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17), aufgehoben. 
 
 ### § 17[^art_17-1] <a id="art-17"></a>
+
+9
 
 [^art_17-1]: Aufgehoben durch Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17).
 
@@ -220,13 +241,11 @@ Bereiche der Mitwirkung Die Gemeinden wirken insbesondere in folgenden Bereichen
 
 <sup>3</sup> Resultiert aus einem Methodenwechsel im Finanzausgleich für eine fusionierte Gemeinde ein Verlust, wird der bestehende Besitzstand um den Verlust erhöht.
 
-<sup>4</sup> Resultiert aus einem Methodenwechsel im Finanzausgleich für eine fusionierte Gemeinde ein Gewinn, wird er vom bestehenden Besitzstand abgezogen, soweit der 9
-
-Besitzstand des einzelnen Ausgleichsgefässes dadurch nicht negativ wird. Ein Abzug entfällt, wenn der bestehende Besitzstand negativ ist.
+<sup>4</sup> Resultiert aus einem Methodenwechsel im Finanzausgleich für eine fusionierte Gemeinde ein Gewinn, wird er vom bestehenden Besitzstand abgezogen, soweit der Besitzstand des einzelnen Ausgleichsgefässes dadurch nicht negativ wird. Ein Abzug entfällt, wenn der bestehende Besitzstand negativ ist.
 
 <sup>5</sup> Als Methodenwechsel gelten Änderungen im Finanzausgleichssystem des Kantons, die mit Änderungen des Gesetzes oder des zugehörigen Verordnungsrechtes beschlossen werden.
 
-<sup>6</sup> Geht eine Gemeinde aus mehr als einer Fusion hervor, werden die Verluste und Gewinne aus Methodenwechseln nach den Absätzen 4 und 5 auf die gemäss § 23 Absatz 2 des Gesetzes separat verwaltete Besitzstanddauer jeder Fusion verteilt. Die Verteilung erfolgt für jedes Ausgleichsgefäss im Verhältnis der Beiträge der einzelnen Fusionen zum Besitzstand.
+<sup>6</sup> Geht eine Gemeinde aus mehr als einer Fusion hervor, werden die Verluste und Gewinne aus Methodenwechseln nach den Absätzen 4 und 5 auf die gemäss § 23 Absatz 2 des Gesetzes separat verwaltete Besitzstanddauer jeder Fusion verteilt. Die Verteilung erfolgt für jedes Ausgleichsgefäss im Verhältnis der Beiträge der einzelnen Fusionen zum Besitzstand. 10
 
 [^art_18-1]: Fassung gemäss Änderung vom 7. Februar 2012, in Kraft seit dem 1. Januar 2013 (G 2012 17).
 
@@ -254,7 +273,7 @@ Inkrafttreten Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröf
 
 Luzern, 3. Dezember 2002
 
-Im Namen des Regierungsrates Der Schultheiss: Ulrich Fässler Der Staatsschreiber: Viktor Baumeler 10 11
+Im Namen des Regierungsrates Der Schultheiss: Ulrich Fässler Der Staatsschreiber: Viktor Baumeler 11
 
 Anhang 1[^art_19-1]
 
