@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -44,3 +44,4 @@
 | [0.822.727.3](0.822.727.3%20%C3%9Cbereinkommen%20Nr.%20173%20%C3%BCber%20den%20Schutz%20der%20Forderungen%20der%20Arbeitnehmer%20bei%20Zahlungsunf%C3%A4higkeit%E2%80%A6%20%281992%29.md) | Übereinkommen Nr. 173 vom 25. Juni 1992 über den Schutz der Forderungen der Arbeitnehmer bei Zahlungsunfähigkeit ihres Arbeitgebers |  | 1996-06-16 | 2012-10-24 ([AS 1996 2223](https://fedlex.data.admin.ch/eli/oc/1996/2223_2223_2223)) |
 | [0.822.728.2](0.822.728.2%20%C3%9Cbereinkommen%20Nr.%20182%20%C3%BCber%20das%20Verbot%20und%20unverz%C3%BCgliche%20Massnahmen%20zur%20Beseitigung%E2%80%A6%20%281999%29.md) | Übereinkommen Nr. 182 vom 17. Juni 1999 über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit |  | 2001-06-28 | 2013-01-10 ([AS 2013 413](https://fedlex.data.admin.ch/eli/oc/2013/77)) |
 | [0.822.81](0.822.81%20Seearbeits%C3%BCbereinkommen%2C%202006%20%28mit%20Regeln%20und%20Code%20sowie%20Anh%C3%A4ngen%29.md) | Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen) |  | 2013-08-20 | 2014-05-13 ([AS 2014 1227](https://fedlex.data.admin.ch/eli/oc/2014/266)) |
+| [0.822.924.9](0.822.924.9%20Abkommen%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Departement%20f%C3%BCr%20Wirtschaft%2C%20Bildung%20und%20Forschung%E2%80%A6%20%282013%29.md) | Abkommen vom 6. Juli 2013 zwischen dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung der Schweizerischen Eidgenossenschaft und dem Ministerium für Humanressourcen und Soziale Sicherheit der Volksrepublik China über die Zusammenarbeit in Arbeits- und Beschäftigungsfragen |  | 2014-06-09 | 2014-06-09 ([AS 2014 1315](https://fedlex.data.admin.ch/eli/oc/2014/277)) |
