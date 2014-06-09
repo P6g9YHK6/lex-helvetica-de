@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
@@ -30,3 +30,4 @@
 | [700.011](700.011%20Standeskommissionsbeschluss%20%C3%BCber%20Aussenreklamen%20und%20Anschlagstellen.md) | Standeskommissionsbeschluss über Aussenreklamen und Anschlagstellen |  | 2004-08-31 | 2006-10-10 |
 | [700.012](700.012%20Standeskommissionsbeschluss%20%C3%BCber%20Schatzung%20von%20Pistensch%C3%A4den.md) | Standeskommissionsbeschluss über Schatzung von Pistenschäden |  | 2004-08-16 | 2004-08-16 |
 | [700.014](700.014%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Anzahl%20Abstellpl%C3%A4tze%E2%80%A6%20%28StKB%20Abstellpl%C3%A4tze%29.md) | Standeskommissionsbeschluss über die Festlegung der Anzahl Abstellplätze für Motorfahrzeuge bei Bauten mit besonderem Publikumsandrang | StKB Abstellplätze | 2009-12-15 | 2009-12-15 |
+| [700.015](700.015%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Baubewilligungspflicht%20von%20Solaranlagen.md) | Standeskommissionsbeschluss über die Baubewilligungspflicht von Solaranlagen |  | 2014-06-10 | 2014-06-10 |
