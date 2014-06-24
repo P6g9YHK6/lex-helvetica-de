@@ -4,7 +4,7 @@ nr: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 short: "Personalgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.1"
-version_date: "2011-01-01"
+version_date: "2014-06-25"
 type: "Gesetz"
 adopted: "2002-05-05"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz)
 
-Vom 05.05.2002 (Stand 01.01.2011)
+Vom 05.05.2002 (Stand 25.06.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -194,12 +194,16 @@ Vom 05.05.2002 (Stand 01.01.2011)
 
 ### Art. 28 Unvereinbarkeit mit dem Landratsamt <a id="art-28"></a>
 
-<sup>1</sup> Dem Landrat dürfen keine Angestellten angehören,
+<sup>1</sup> Dem Landrat dürfen nicht angehören:
 
-- a. die aufgrund ihrer Kaderfunktion direkt einer Departementsvorsteherin oder einem Departementsvorsteher bzw. der Ratsschreiberin oder dem Ratsschreiber unterstellt sind oder
-- b. deren Funktion gemäss Besoldungsverordnung[^art_28-1] in Grundlohnklasse 25 und höher eingereiht ist.
-
-[^art_28-1]: ab 2008 Lohnverordnung, GS [II C/1/1](https://gesetze.gl.ch/data/II-C.1.1/de); ab Lohnband 12
+- a. die Ratsschreiberin oder der Ratsschreiber, die sie oder ihn stellvertretende Person sowie die weiteren, vom Regierungsrat zu bezeichnenden Angestellten der Staatskanzlei und weiterer Stabsstellen, welche Aufgabenerfüllungen durch den Regierungsrat oder den Landrat massgeblich beeinflussen können;
+- b. der Leiter oder die Leiterin der Finanzkontrolle;
+- c. Angestellte, die direkt einer Departementsvorsteherin oder einem Departementsvorsteher unterstellt sind;
+- d. Angestellte, die direkt einer Person gemäss Buchstabe c unterstellt sind und eine Verwaltungseinheit leiten;
+- e. die Mitglieder der Leitungen von ausgegliederten Verwaltungseinheiten und von selbstständigen Aufgabenträgern des kantonalen öffentlichen Rechts;
+- f. die Mitglieder der Schulleitungen kantonaler Schulen;
+- g. die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
+- h. die ordentlichen Gerichtsschreiberinnen und -schreiber.
 
 ### Art. 29 Arbeitszeit <a id="art-29"></a>
 
@@ -459,3 +463,12 @@ SBE VIII/4 238
 | 02.05.2010 | 01.01.2011 | Art. 11* Abs. 2 | geändert | SBE XI/6 399 |
 | 02.05.2010 | 01.01.2011 | Art. 12 Abs. 2 | geändert | SBE XI/6 399 |
 | 02.05.2010 | 01.01.2011 | Art. 14 Abs. 2 | geändert | SBE XI/6 399 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1 | geändert | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, a. | geändert | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, b. | geändert | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, c. | eingefügt | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, d. | eingefügt | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, e. | eingefügt | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, f. | eingefügt | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, g. | eingefügt | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, h. | eingefügt | SBE 2013 19 |
