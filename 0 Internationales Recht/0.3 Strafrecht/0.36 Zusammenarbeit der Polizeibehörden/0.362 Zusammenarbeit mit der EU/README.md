@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
+![Erlasse: 68](https://img.shields.io/badge/Erlasse-68-A3261F)
 
 ## Erlasse
 
@@ -75,3 +75,4 @@
 | [0.362.380.058](0.362.380.058%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282014%29.md) | Notenaustausch vom 19. Februar 2014 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 1289/2013 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2014-02-19 | 2014-02-19 ([AS 2014 585](https://fedlex.data.admin.ch/eli/oc/2014/125)) |
 | [0.362.380.059](0.362.380.059%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282014%29.md) | Notenaustausch vom 24. April 2014 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 259/2014 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2014-04-24 | 2014-04-24 ([AS 2014 991](https://fedlex.data.admin.ch/eli/oc/2014/223)) |
 | [0.362.380.060](0.362.380.060%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282014%29.md) | Notenaustausch vom 6. Juni 2014 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 509/2014 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2014-06-06 | 2014-06-06 ([AS 2014 1715](https://fedlex.data.admin.ch/eli/oc/2014/328)) |
+| [0.362.380.061](0.362.380.061%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282014%29.md) | Notenaustausch vom 25. Juni 2014 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 656/2014 zur Festlegung von Regelungen für die Überwachung der Seeaussengrenzen im Rahmen der von FRONTEX koordinierten operativen Zusammenarbeit (Weiterentwicklung des Schengen-Besitzstands) |  | 2014-06-25 | 2014-06-25 ([AS 2014 2347](https://fedlex.data.admin.ch/eli/oc/2014/395)) |
