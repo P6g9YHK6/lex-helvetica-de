@@ -4,7 +4,7 @@ nr: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 short: "Bildungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.3"
-version_date: "2013-01-01"
+version_date: "2014-06-25"
 type: "Gesetz"
 adopted: "2001-05-06"
 in_force_since: "2004-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Bildungsgesetz)
 
-Vom 06.05.2001 (Stand 01.01.2013)
+Vom 06.05.2001 (Stand 25.06.2014)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -402,6 +402,8 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 ### Art. 58 Lehrpersonen <a id="art-58"></a>
 
 <sup>1</sup> Sofern das Gesetz nicht ausdrücklich etwas anderes bestimmt, sind unter dem Begriff Lehrpersonen alle Lehrkräfte der Volks- und Sonderschule zu verstehen. Für die Lehrpersonen des Freiwilligen Schulischen Zusatzangebotes, der Kantonsschule und der Berufsfachschulen gelten die Bestimmungen dieses Gesetzes, soweit nicht spezielle Vorschriften anwendbar sind.
+
+<sup>2</sup> Personen, die an kantonalen Schulen Funktionen der Schulleitung ausüben, unterstehen bezüglich der Unvereinbarkeiten den Bestimmungen für die Kantonsangestellten.
 
 ### Art. 59 Rechte der Lehrpersonen <a id="art-59"></a>
 
@@ -878,3 +880,4 @@ SBE VII/9 448
 | 06.05.2012 | 01.08.2012 | Art. 40 | aufgehoben | SBE XII/4 236 |
 | 06.05.2012 | 01.01.2013 | Art. 45 Abs. 4 | geändert | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 53 Abs. 2 | geändert | SBE XII/4 282 |
+| 05.05.2013 | 25.06.2014 | Art. 58 Abs. 2 | eingefügt | SBE 2013 20 |
