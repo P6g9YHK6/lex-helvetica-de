@@ -3,7 +3,7 @@ canton: "GL"
 nr: "I E/1/2"
 title: "Verordnung zum kantonalen Gleichstellungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-E.1.2"
-version_date: "2005-09-28"
+version_date: "2014-06-25"
 type: "Dekret"
 adopted: "1996-06-26"
 in_force_since: "1996-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum kantonalen Gleichstellungsgesetz
 
-Vom 26.06.1996 (Stand 28.09.2005)
+Vom 26.06.1996 (Stand 25.06.2014)
 
 Der Landrat,
 
@@ -62,7 +62,7 @@ verordnet:
 
 ### Art. 5 Vorläufige Befristung der Tätigkeit <a id="art-5"></a>
 
-<sup>1</sup> Die Tätigkeit der Gleichstellungskommission wird bis auf das Ende der Amtsdauer 2014 befristet.
+<sup>1</sup> Die Tätigkeit der Gleichstellungskommission wird bis auf das Ende der Amtsdauer 2018–2022 befristet.
 
 <sup>2</sup> Als Grundlage für den Entscheid über den Fortbestand der Gleichstellungskommission erstattet diese einen Bericht über ihre Tätigkeiten und Erfahrungen sowie über die Entwicklung der tatsächlichen Gleichstellung von Frau und Mann. Sie unterbreitet gegebenenfalls Vorschläge zur Änderung der sie betreffenden Vorschriften.
 
