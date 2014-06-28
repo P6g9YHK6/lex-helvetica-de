@@ -12,7 +12,7 @@
 | [730.110](730.110%20Bau-%20und%20Planungsverordnung%20%28BPV%29.md) | Bau- und Planungsverordnung | BPV | 2005-07-01 | 2014-04-25 |
 | [730.115](730.115%20Ausf%C3%BChrungsbestimmungen%20zur%20Bau-%20und%20Planungsverordnung%20%28ABPV%29.md) | Ausführungsbestimmungen zur Bau- und Planungsverordnung | ABPV | 2004-01-01 | 2014-05-01 |
 | [730.120](730.120%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Baubewilligungsbeh%C3%B6rden%20%28Baugeb%C3%BChrenverordnung%3B%20BauGebV%29.md) | Verordnung über die Gebühren der Baubewilligungsbehörden | Baugebührenverordnung; BauGebV | 2003-01-01 | 2006-12-14 |
-| [730.150](730.150%20Spezielle%20Bauvorschriften-Bebauungspl%C3%A4ne.md) | Spezielle Bauvorschriften / Bebauungspläne |  | 2005-06-26 | 2014-05-04 |
+| [730.150](730.150%20Spezielle%20Bauvorschriften-Bebauungspl%C3%A4ne.md) | Spezielle Bauvorschriften / Bebauungspläne |  | 2005-06-26 | 2014-06-29 |
 | [730.150.007](730.150.007%20Test%20-%20Riehen%20Gottesacker%20am%20H%C3%B6rnli%20-%20Vorplatz.md) | Test - Riehen Gottesacker am Hörnli: Vorplatz |  | 1990-08-30 | 1990-08-30 |
 | [730.150.031](730.150.031%20Basel%20Elisabethenstrasse-Klosterberg.md) | Basel Elisabethenstrasse / Klosterberg |  | 1990-08-30 | 1990-08-30 |
 | [730.150.132](730.150.132%20Basel%20Breite-Zentrum%20%28Areal%29-Areal%20zwischen%20Z%C3%BCrcherstrasse-Farnsburgerstrasse-St.%E2%80%A6.md) | Basel Breite-Zentrum (Areal) / Areal zwischen Zürcherstrasse / Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) / Schwarzwaldbrücke |  | 1988-04-20 | 1988-04-20 |
