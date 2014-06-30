@@ -3,202 +3,179 @@ canton: "LU"
 nr: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/950"
-version_date: "2011-03-01"
+version_date: "2014-07-01"
 type: "Verordnung"
 adopted: "2001-12-11"
 in_force_since: "2004-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 950 Verordnung zum Bundesgesetz über das Messwesen 
+# Verordnung zum Bundesgesetz über das Messwesen
 
-## vom 11. Dezember 2001* (Stand 1. März 2011)
+vom 11.12.2001 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^vom_11_dezember_2001_stand_1_märz_2011-1], auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006[^vom_11_dezember_2001_stand_1_märz_2011-2] und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005 [^vom_11_dezember_2001_stand_1_märz_2011-3],[^vom_11_dezember_2001_stand_1_märz_2011-4] auf Antrag des Sicherheitsdepartementes,
+gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^preamble-1], auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006[^preamble-2] und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005[^preamble-3],
+
+auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2001_stand_1_märz_2011-1]: SR 941.20
-[^vom_11_dezember_2001_stand_1_märz_2011-2]: SR 941.292
-[^vom_11_dezember_2001_stand_1_märz_2011-3]: SR 941.298.1
-[^vom_11_dezember_2001_stand_1_märz_2011-4]: Fassung des Ingresses gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472). 
+[^preamble-1]: SR [941.20](https://db.clex.ch/link/Bund/941.20/de)
+[^preamble-2]: SR [941.292](https://db.clex.ch/link/Bund/941.292/de)
+[^preamble-3]: SR [941.298.1](https://db.clex.ch/link/Bund/941.298.1/de)
 
-## I. Organisation
+## 1 Organisation
 
 ### § 1 Eichkreise <a id="art-1"></a>
 
-<sup>1</sup> Das Kantonsgebiet wird in die vier Eichkreise LU+1, LU+2, LU+3 und LU+4 aufgeteilt.[^art_1-1]
+<sup>1</sup> Das Kantonsgebiet wird in die vier Eichkreise LU+1, LU+2, LU+3 und LU+4 aufgeteilt.
 
-<sup>2</sup> Die Gebietsaufteilung ist im Anhang dieser Verordnung festgelegt.
-
-[^art_1-1]: Fassung gemäss Änderung vom 14. Januar 2003, in Kraft seit dem 1. Januar 2003 (G 2003 1).
+<sup>2</sup> Die Gebietsaufteilung ist im Anhang 1 dieser Verordnung festgelegt.
 
 ### § 2 Eichmeisterinnen und Eichmeister <a id="art-2"></a>
 
-<sup>1</sup> Für jeden Eichkreis wird eine Eichmeisterin oder ein Eichmeister gewählt. Sie oder er ist der Luzerner Polizei[^art_2-1] angegliedert. 2
+<sup>1</sup> Für jeden Eichkreis wird eine Eichmeisterin oder ein Eichmeister gewählt. Sie oder er ist der Luzerner Polizei[^art_2-1] angegliedert.
 
 <sup>2</sup> Die Eichmeisterinnen und -meister erfüllen alle sich aus dem Bundesrecht ergebenden Aufgaben.
 
 <sup>3</sup> Die Eichmeisterinnen und -meister vertreten sich gegenseitig.
 
-[^art_2-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 2 und 3 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt. 
+[^art_2-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 2 und 3 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
-### § 3 <a id="art-3"></a>
+### § 3 Aufsicht <a id="art-3"></a>
 
-Aufsicht Die Luzerner Polizei übt die Aufsicht und die Kontrolle über das Messwesen aus.
+<sup>1</sup> Die Luzerner Polizei übt die Aufsicht und die Kontrolle über das Messwesen aus.
 
-## II. Öffentliche Wiegegeräte
+## 2
 
-### § 4[^art_4-1] <a id="art-4"></a>
+### § 4 … <a id="art-4"></a>
 
-[^art_4-1]: Aufgehoben durch Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).
+### § 5 … <a id="art-5"></a>
 
-### § 5 Betrieb <a id="art-5"></a>
+### § 6 … <a id="art-6"></a>
 
-<sup>1</sup> Die öffentlichen Wiegegeräte sind an Werktagen während mindestens acht Stunden offen zu halten. Die Wägezeiten sind an gut sichtbarer Stelle bekannt zu machen.
+## 3 Auslagenentschädigungen
 
-<sup>2</sup> Für jede Wägung ist unentgeltlich ein Waagschein auszustellen.
+### § 7 <a id="art-7"></a>
 
-### § 6 Benützungsgebühren <a id="art-6"></a>
+<sup>1</sup> Die Eichmeisterinnen und -meister erheben zuhanden der Staatskasse zusätzlich zu den Eichgebühren folgende Auslagenentschädigungen:
 
-<sup>1</sup> Besitzerinnen und Besitzer öffentlicher Wiegegeräte können Benützungsgebühren erheben.[^art_6-1]
-
-<sup>2</sup> Die Benützungsgebühren sind an gut sichtbarer Stelle bekannt zu machen.
-
-[^art_6-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).
-
-## III. Auslagenentschädigungen
-
-### § 7[^art_7-1] <a id="art-7"></a>
-
-<sup>1</sup> Die Eichmeisterinnen und -meister erheben zuhanden der Staatskasse zusätzlich zu den Eichgebühren folgende Auslagenentschädigungen: 3
-
-a. Transport der Messmittel zur Eichung von Wiegegeräten
-
-| bis | 20 kg | Fr. | 11.– | | |
-|---|---|---|---|---|---|
-| über | 20 kg | bis | 50 kg | Fr. | 19.– |
-| über | 50 kg | bis | 100 kg | Fr. | 25.– |
-| über | 100 kg | bis | 200 kg | Fr. | 35.– |
-| über | 200 kg | bis | 500 kg | Fr. | 40.– |
-| über | 500 kg | bis | 1000 kg | Fr. | 51.– |
-| über | 1000 kg | bis | 1500 kg | Fr. | 62.– |
-| über | 1500 kg | bis | 3000 kg | Fr. | 85.– |
-| b. | Eichlastenzug |
-| bis | 3000 kg | Fr. | 110.– |
-| über | 3000 kg | bis | 5000 kg | Fr. | 145.– |
-| über | 5000 kg | bis | 7500 kg | Fr. | 190.– |
-| über | 7500 kg | bis | 10000 kg | Fr. | 240.– |
-| über | 10000 kg | bis | 15000 kg | Fr. | 310.– |
-| über | 15000 kg | bis | 20000 kg | Fr. | 380.– |
-| über | 20000 kg | bis | 25000 kg | Fr. | 440.– |
-| über | 25000 kg | bis | 30000 kg | Fr. | 480.– |
-| über | 30000 kg | bis | 40000 kg | Fr. | 525.– |
-| über | 40000 kg | bis | 50000 kg | Fr. | 600.– |
-| über | 50000 kg | bis | 60000 kg | Fr. | 680.– |
-| zusätzlich Eichmeister-Fahrspesen pro Kunde | Fr. | 35.–[^art_7-2] |
-| c. | Eichung von Durchlaufzählern bei Tanksäulen |
-| – Transport der Messmittel | Fr. | 35.– |
-| – Messmittel pro Hahn | Fr. | 5.– |
-| d. | Eichung von Zweitaktsäulen |
-| – Transport von Messmitteln | Fr. | 15.– |
-| – Messmittel pro Hahn | Fr. | 5.– |
-| e. | Eichung von anderen Durchlaufzählern |
-| – für die Gefässbenützung 500 l, je Zähler | Fr. | 70.– |
-| – für die Gefässbenützung 1500 l, je Zähler | Fr. | 150.– |
-| – für den Prüfmitteltransport je Zähler | Fr. | 100.– |
-
-- Für den Prüfmitteltransport bei Sammeleichungen,
-
-| je Zähler | Fr. | 50.– | |
-|---|---|---|---|
-| f. | Eichung von Abgasprüfgeräten |
-| – Mitführen der Messmittel | Fr. | 35.– |
-| – Prüfgase | Fr. | 25.–[^art_7-3] |
-| – Graufiltermessgerät | Fr. | 25.–[^art_7-4] |
-| g. | Messmittelbenützung zur Eichung von Kehrichtwaagen | Fr. | 100.– |
-
-4
-
-h. Eichungen nach Aufwand
-
-| – Einsatz von Motorfahrzeugen, pro km | Fr. | 2.– | |
-|---|---|---|---|
-| – Einsatz von Fahrzeugen und Anhänger, pro km | Fr. | 2.50 |
-| – Zeitaufwand, pro Stunde | Fr. | 112.– |
-| i. | Eichbestätigungen an Drittkantone | Fr. | 15.– |
-| j. | Eich- und Prüfzertifikate, je Seite | Fr. | 30.– |
-| k. | Erledigung von Mängeln ohne Nachkontrolle | Fr. | 20.– |
-| l. | Fremdvermietung von Messmitteln |
-| – Eichgefäss 40 l, je Zähler | Fr. | 40.– |
-| – Eichgefäss 500 l, je Zähler | Fr. | 70.– |
-| – Eichgefäss 500 l, pro Tag | Fr. | 400.– |
-| – Eichgefäss 500 l, jeder weitere Tag | Fr. | 300.– |
-| – Eichgefäss 1500 l, je Zähler | Fr. | 150.– |
-| – Eichgefäss 1500 l, pro Tag | Fr. | 500.– |
-| – Eichgefäss 1500 l, jeder weitere Tag | Fr. | 300.– |
-
-- Gewichtstücke
-
-| – je Auftrag bis 100 kg | Fr. | 50.– |
-|---|---|---|
-| – je weitere 100 kg zusätzlich | Fr. | 20.– |
-| – 500-kg-Gewichtstücke, pro Stück | Fr. | 50.– |
-
-- Lieferung von Messmitteln nach Aufwand gemäss Absatz 1h
-
-| m. | Messvorschriften für Lebensmittelzähler | Fr. | 30.– |
-|---|---|---|---|
+- a. Transport der Messmittel zur Eichung von Wiegegeräten
+  - 1. bis 20 kg · Fr. 11.–
+  - 2. über 20 kg bis 50 kg · Fr. 19.–
+  - 3. über 50 kg bis 100 kg · Fr. 25.–
+  - 4. über 100 kg bis 200 kg · Fr. 35.–
+  - 5. über 200 kg bis 500 kg · Fr. 40.–
+  - 6. über 500 kg bis 1 000 kg · Fr. 51.–
+  - 7. über 1 000 kg bis 1 500 kg · Fr. 62.–
+  - 8. über 1 500 kg bis 3 000 kg · Fr. 85.–
+- b. Eichlastenzug
+  - 1. bis 3 000 kg · Fr. 110.–
+  - 2. über 3 000 kg bis 5 000 kg · Fr. 145.–
+  - 3. über 5 000 kg bis 7 500 kg · Fr. 190.–
+  - 4. über 7 500 kg bis 10 000 kg · Fr. 240.–
+  - 5. über 10 000 kg bis 15 000 kg · Fr. 310.–
+  - 6. über 15 000 kg bis 20 000 kg · Fr. 380.–
+  - 7. über 20 000 kg bis 25 000 kg · Fr. 440.–
+  - 8. über 25 000 kg bis 30 000 kg · Fr. 480.–
+  - 9. über 30 000 kg bis 40 000 kg · Fr. 525.–
+  - 10. über 40 000 kg bis 50 000 kg · Fr. 600.–
+  - 11. über 50 000 kg bis 60 000 kg · Fr. 680.–
+  - 12. zusätzlich Eichmeister-Fahrspesen pro Kunde · Fr. 35.–
+- c. Eichung von Durchlaufzählern bei Tanksäulen
+  - 1. Transport der Messmittel · Fr. 35.–
+  - 2. Messmittel pro Hahn · Fr. 5.–
+- d. Eichung von Zweitaktsäulen
+  - 1. Transport von Messmitteln · Fr. 15.–
+  - 2. Messmittel pro Hahn · Fr. 5.–
+- e. Eichung von anderen Durchlaufzählern
+  - 1. für die Gefässbenützung 500 l, je Zähler · Fr. 70.–
+  - 2. für die Gefässbenützung 1 500 l, je Zähler · Fr. 150.–
+  - 3. für den Prüfmitteltransport je Zähler · Fr. 100.–
+  - 4. Für den Prüfmitteltransport bei Sammeleichungen, je Zähler · Fr. 50.–
+- f. Eichung von Abgasprüfgeräten
+  - 1. Mitführen der Messmittel · Fr. 35.–
+  - 2. Prüfgase · Fr. 25.–
+  - 3. Graufiltermessgerät · Fr. 25.–
+- g. Messmittelbenützung zur Eichung von Kehrichtwaagen · Fr. 100.–
+- h. Eichungen nach Aufwand
+  - 1. Einsatz von Motorfahrzeugen, pro km · Fr. 2.–
+  - 2. Einsatz von Fahrzeugen und Anhänger, pro km · Fr. 2.50
+  - 3. Zeitaufwand, pro Stunde · Fr. 112.–
+- i. Eichbestätigungen an Drittkantone · Fr. 15.–
+- j. Eich- und Prüfzertifikate, je Seite · Fr. 30.–
+- k. Erledigung von Mängeln ohne Nachkontrolle · Fr. 20.–
+- l. Fremdvermietung von Messmitteln
+  - 1. Eichgefäss 40 l, je Zähler · Fr. 40.–
+  - 2. Eichgefäss 500 l, je Zähler · Fr. 70.–
+  - 3. Eichgefäss 500 l, pro Tag · Fr. 400.–
+  - 4. Eichgefäss 500 l, jeder weitere Tag · Fr. 300.–
+  - 5. Eichgefäss 1 500 l, je Zähler · Fr. 150.–
+  - 6. Eichgefäss 1 500 l, pro Tag · Fr. 500.–
+  - 7. Eichgefäss 1 500 l, jeder weitere Tag · Fr. 300.–
+  - 8. Gewichtstücke
+  - 8.1 je Auftrag bis 100 kg · Fr. 50.–
+  - 8.2 je weitere 100 kg zusätzlich · Fr. 20.–
+  - 8.3 500-kg-Gewichtstücke, pro Stück · Fr. 50.–
+  - 9. Lieferung von Messmitteln nach Aufwand gemäss Absatz 1h
+- m. Messvorschriften für Lebensmittelzähler · Fr. 30.–
 
 <sup>2</sup> Mit Messmittelherstellern, bei denen Ersteichungen gemacht werden und die regelmässig die Eichmeisterinnen und -meister in Anspruch nehmen, kann eine Pauschale für die Auslagenentschädigungen nach Absatz 1h vereinbart werden.
 
-[^art_7-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).
-[^art_7-2]: Fassung gemäss Änderung vom 30. März 2010, in Kraft seit dem 1. April 2010 (G 2010 63).
-[^art_7-3]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. März 2011 (G 2011 45).
-[^art_7-4]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. März 2011 (G 2011 45).
+## 4 Schlussbestimmungen
 
-## IV. Schlussbestimmungen
+### § 8 Aufhebung bisherigen Rechts <a id="art-8"></a>
 
-### § 8 <a id="art-8"></a>
-
-Aufhebung bisherigen Rechts Die Verordnung zum Bundesgesetz über das Messwesen vom 4. Dezember 1987[^art_8-1] wird aufgehoben. 5
+<sup>1</sup> Die Verordnung zum Bundesgesetz über das Messwesen vom 4. Dezember 1987[^art_8-1] wird aufgehoben.
 
 [^art_8-1]: G 1987 304 (SRL Nr. 950)
 
-### § 9 <a id="art-9"></a>
+### § 9 Inkrafttreten <a id="art-9"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 11. Dezember 2001
+## Anhang 1: Gebiete der vier Eichkreise
 
-Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler 6
+### § A1-1 Eichkreis LU+1
 
-Anhang[^art_9-1]
+<sup>1</sup> Gemeinden Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Ebersecken, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil, Grosswangen, Hergiswil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Pfaffnau, Reiden, Roggliswil, Ruswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Wolhusen und Zell
 
-Die vier Eichkreise umfassen folgende Gebiete:
+### § A1-2 Eichkreis LU+2
 
-Eichkreis LU+1:
+<sup>1</sup> Gemeinden Beromünster, Büron, Eich, Geuensee, Hildisrieden, Knutwil, Oberkirch, Rickenbach, Schenkon, Schlierbach, Sempach, Sursee und Triengen
 
-Amt Sursee: Gemeinden Buttisholz, Grosswangen, Mauensee, Neuenkirch, Nottwil, Ruswil und Wolhusen Amt Willisau: alle Gemeinden
+<sup>2</sup> Eichung der Durchlaufzähler für Lebensmittel im ganzen Kanton
 
-Eichkreis LU+2:
+### § A1-3 Eichkreis LU+3
 
-Amt Sursee: ohne die Gemeinden Buttisholz, Grosswangen, Mauensee, Neuenkirch, Nottwil, Ruswil und Wolhusen
+<sup>1</sup> Gemeinden Doppleschwand, Emmen, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Horw, Kriens, Malters, Romoos, Schüpfheim, Schwarzenberg, Werthenstein und Ortsteil Littau der Gemeinde Luzern
 
-Eichung der Durchlaufzähler für Lebensmittel im ganzen Kanton
+### § A1-4 Eichkreis LU+4
 
-Eichkreis LU+3:[^art_9-2]
+<sup>1</sup> Gemeinden Adligenswil, Aesch, Altwis, Ballwil, Buchrain, Dierikon, Ebikon, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Luzern (ohne Ortsteil Littau), Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau und Weggis
 
-Amt Entlebuch: alle Gemeinden Amt Luzern: Gemeinden Horw, Kriens, Malters und Schwarzenberg sowie Ortsteil Littau der Gemeinde Luzern Amt Hochdorf: Gemeinde Emmen
+<sup>2</sup> Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
 
-Eichkreis LU+4:[^art_9-3]
+G 2001 481
 
-Amt Hochdorf: ohne die Gemeinde Emmen Amt Luzern: ohne die Gemeinden Horw, Kriens, Malters und Schwarzenberg und ohne den Ortsteil Littau der Gemeinde Luzern
+## Änderungstabelle - nach Beschlussdatum
 
-Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
-
-[^art_9-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).
-[^art_9-2]: Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
-[^art_9-3]: Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 11.12.2001 | 01.01.2002 | Erlass | Erstfassung | G 2001 481 |
+| 14.01.2003 | 01.01.2003 | § 1 Abs. 1 | geändert | G 2003 1 |
+| 09.12.2008 | 01.01.2009 | Ingress | geändert | G 2008 472 |
+| 09.12.2008 | 01.01.2009 | § 4 | aufgehoben | G 2008 472 |
+| 09.12.2008 | 01.01.2009 | § 7 | geändert | G 2008 472 |
+| 30.03.2010 | 01.04.2010 | § 7 Abs. 1, b. | geändert | G 2010 63 |
+| 18.01.2011 | 01.03.2011 | § 7 Abs. 1, f., 2. | geändert | G 2011 45 |
+| 18.01.2011 | 01.03.2011 | § 7 Abs. 1, f., 3. | geändert | G 2011 45 |
+| 18.03.2014 | 01.07.2014 | Titel 2 | aufgehoben | G 2014 179 |
+| 18.03.2014 | 01.07.2014 | § 5 | aufgehoben | G 2014 179 |
+| 18.03.2014 | 01.07.2014 | § 6 | aufgehoben | G 2014 179 |
+| 18.03.2014 | 01.07.2014 | § A1-1 | geändert | G 2014 179 |
+| 18.03.2014 | 01.07.2014 | § A1-2 | geändert | G 2014 179 |
+| 18.03.2014 | 01.07.2014 | § A1-3 | geändert | G 2014 179 |
+| 18.03.2014 | 01.07.2014 | § A1-4 | geändert | G 2014 179 |
