@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2013-08-01"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 400a Gesetz über die Volksschulbildung 
 
-## vom 22. März 1999* (Stand 1. August 2013)
+## vom 22. März 1999* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_august_2013-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_juli_2014-1],
 
 beschliesst:
 
-[^vom_22_märz_1999_stand_1_august_2013-1]: GR 1997 1383
+[^vom_22_märz_1999_stand_1_juli_2014-1]: GR 1997 1383
 
 ## I. Allgemeines
 
@@ -30,6 +30,8 @@ beschliesst:
 Geltungsbereich Dieses Gesetz regelt die Kindergartenstufe, die Primarstufe, die Sekundarstufe I der Volksschule, die Sonderschule, die Förderangebote und die schulischen Dienste sowie die Zusatzangebote zur Volksschule in diesem Bereich.
 
 ### § 2 <a id="art-2"></a>
+
+2
 
 ### § 3 <a id="art-3"></a>
 
@@ -50,6 +52,8 @@ Allgemeines Bildungsziel
 [^art_4-1]: Fassung gemäss PH-Gesetz vom 10. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2013 133).
 
 ### § 5 <a id="art-5"></a>
+
+3
 
 b. richtet sich – ausgehend von der christlichen, abendländischen und demokratischen Überlieferung – nach Grundsätzen und Werten wie Freiheit, Gerechtigkeit, Toleranz, Solidarität und Chancengleichheit und führt zu ihnen hin, c. fördert die Achtung und Verantwortung gegenüber sich selbst, den Mitmenschen und der Mitwelt sowie die Gleichstellung von Frau und Mann und das Verständnis für Religionen und Kulturen und weckt die Bereitschaft und die Fähigkeit, Konflikte gewaltfrei auszutragen und zu lösen, d. vermittelt den Lernenden jene Kenntnisse und Fertigkeiten, die es ihnen ermöglichen, ihre Lebenssituationen zu gestalten und zu bewältigen sowie die Grundlage für die spätere berufliche Ausbildung, für den Besuch weiterführender Schulen und die persönliche Lebensgestaltung zu schaffen, e. fördert die Fähigkeit zu selbständigem, lebenslangem Lernen, indem sie die Neugier und die Freude am Lernen wachhält, die Eigeninitiative begünstigt und das kritische Urteilsvermögen schärft, f. weckt das Interesse und den Willen, sich auf allen Ebenen an der Gestaltung eines dem Gemeinwohl dienenden Staates zu beteiligen.
 
@@ -602,15 +606,12 @@ Förderung der Zusatzangebote Der Kanton kann Zusatzangebote zur Volksschule, di
 
 [^art_56-1]: Fassung gemäss Änderung vom 26. Januar 2009, in Kraft seit dem 1. August 2010 (G 2010 65).
 
-### § 57 <a id="art-57"></a>
+### § 57[^art_57-1] <a id="art-57"></a>
 
-Ausserschulischer Jugendsport
+Freiwilliger Schulsport Der freiwillige Schulsport richtet sich nach dem Gesetz über die Förderung von Sport und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013[^art_57-2].
 
-<sup>1</sup> Der ausserschulische Jugendsport ergänzt den Turnunterricht der Schule und dient der weiter gehenden sportlichen Betätigung der Lernenden.
-
-<sup>2</sup> Der Kanton kann Beiträge an den ausserschulischen Jugendsport leisten.
-
-<sup>3</sup> Der Regierungsrat regelt die Förderung des ausserschulischen Jugendsports in einer Verordnung.
+[^art_57-1]: Fassung gemäss Kantonalem Sportförderungsgesetz vom 9. Dezember 2013, in Kraft seit dem 1. Juli 2014 (G 2014 25). 
+[^art_57-2]: SRL Nr. 804a
 
 ### § 58 <a id="art-58"></a>
 
@@ -638,9 +639,9 @@ Kostentragung
 
 <sup>2</sup> Die Benützung der schulischen Dienste ist grundsätzlich unentgeltlich.
 
-<sup>3</sup> Der Kanton und die Gemeinden legen in ihrem Bereich die Kostenbeteiligung der Erziehungsberechtigten für die schul- und familienergänzenden Tagesstrukturen, für die weiteren fakultativen Schulangebote, für die Materialien, für besondere Schulveranstaltungen und Dienstleistungen sowie für die Benützung von Infrastrukturen fest. Bei der Beteiligung an den eigentlichen Betreuungskosten der schul- und familienergänzenden Tagesstrukturen sind die finanziellen Verhältnisse der Erziehungsberechtigten zu berücksichtigen.<sup>43</sup>
+<sup>3</sup> Der Kanton und die Gemeinden legen in ihrem Bereich die Kostenbeteiligung der Erziehungsberechtigten für die schul- und familienergänzenden Tagesstrukturen, für die weiteren fakultativen Schulangebote, für die Materialien, für besondere Schulveranstaltungen und Dienstleistungen sowie für die Benützung von Infrastrukturen fest. Bei der Beteiligung an den eigentlichen Betreuungskosten der schul- und familienergänzenden Tagesstrukturen sind die finanziellen Verhältnisse der Erziehungsberechtigten zu berücksichtigen.<sup>45</sup>
 
-<sup>4</sup> Der Regierungsrat und die Gemeinderäte erlassen die Gebührentarife in ihren Zuständigkeitsbereichen.<sup>44</sup>
+<sup>4</sup> Der Regierungsrat und die Gemeinderäte erlassen die Gebührentarife in ihren Zuständigkeitsbereichen.<sup>46</sup>
 
 ### § 61 <a id="art-61"></a>
 
@@ -648,29 +649,29 @@ Abgeltung zwischen Gemeinden
 
 <sup>1</sup> Für Lernende, die das kommunale Volksschulangebot (Kindergarten- und Primarstufe) ausserhalb des Primarschulkreises besuchen, entrichten die Wohnortsgemeinden den Standortgemeinden Beiträge, die untereinander vereinbart werden.
 
-<sup>2</sup> Für den Besuch von regionalen Schulzentren der Sekundarstufe I, von Förderangeboten und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern Beiträge, die untereinander vereinbart werden.<sup>45</sup>
+<sup>2</sup> Für den Besuch von regionalen Schulzentren der Sekundarstufe I, von Förderangeboten und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern Beiträge, die untereinander vereinbart werden.<sup>47</sup>
 
 <sup>3</sup> Der Regierungsrat legt die Höhe der Abgeltung fest, sofern sich die Wohnortsgemeinde und die Standortgemeinde oder die Träger der Förderangebote und der schulischen Dienste nicht einigen können.
 
-<sup>4</sup> An die Kosten der Sonderschulung gemäss § 7 entrichten die Gemeinden Beiträge im Umfang von 50 Prozent der Betriebskosten. Die Beiträge werden von der Gesamtheit der Gemeinden nach Massgabe der Einwohnerzahl getragen.<sup>46</sup>
+<sup>4</sup> An die Kosten der Sonderschulung gemäss § 7 entrichten die Gemeinden Beiträge im Umfang von 50 Prozent der Betriebskosten. Die Beiträge werden von der Gesamtheit der Gemeinden nach Massgabe der Einwohnerzahl getragen.<sup>48</sup>
 
-### § 62<sup>47</sup> <a id="art-6247"></a>
+### § 62<sup>49</sup> <a id="art-6249"></a>
 
 Kantonsbeiträge
 
-<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 25 Prozent der gesamten im Kanton entstehenden Betriebskosten.<sup>48</sup>
+<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 25 Prozent der gesamten im Kanton entstehenden Betriebskosten.<sup>50</sup>
 
-<sup>43</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup>
+<sup>45</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup>
 
-<sup>44</sup> <sup>Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar</sup> 2003 (G 2002 257).
+<sup>46</sup> <sup>Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar</sup> 2003 (G 2002 257).
 
-<sup>45</sup> <sup>Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde</sup> Absatz 2 neu gefasst und Absatz 4 eingefügt.
+<sup>47</sup> <sup>Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde</sup> Absatz 2 neu gefasst und Absatz 4 eingefügt.
 
-<sup>46</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup>
+<sup>48</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup>
 
-<sup>47</sup> <sup>Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar</sup> 2003 (G 2002 257).
+<sup>49</sup> <sup>Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar</sup> 2003 (G 2002 257).
 
-<sup>48</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup> 22
+<sup>50</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup> 22
 
 <sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-Kopf- Beiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule und der Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen.[^art_62-1]
 
