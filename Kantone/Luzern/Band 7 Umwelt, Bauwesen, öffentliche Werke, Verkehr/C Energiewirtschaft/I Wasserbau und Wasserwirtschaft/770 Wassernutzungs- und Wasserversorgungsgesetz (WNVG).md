@@ -4,7 +4,7 @@ nr: "770"
 title: "Wassernutzungs- und Wasserversorgungsgesetz"
 short: "WNVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/770"
-version_date: "2013-07-01"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "2003-01-20"
 in_force_since: "2005-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 770 Wassernutzungs- und Wasserversorgungsgesetz 
 
-## vom 20. Januar 2003* (Stand 1. Juli 2013)
+## vom 20. Januar 2003* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 18. Juni 2002[^vom_20_januar_2003_stand_1_juli_2013-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 18. Juni 2002[^vom_20_januar_2003_stand_1_juli_2014-1],
 
 beschliesst:
 
-[^vom_20_januar_2003_stand_1_juli_2013-1]: GR 2002 1732
+[^vom_20_januar_2003_stand_1_juli_2014-1]: GR 2002 1732
 
 ## I. Allgemeine Bestimmungen
 
@@ -288,7 +288,7 @@ Wasserzins für die Ausnützung der Wasserkraft Für die Ausnützung der Wasserk
 
 #### § 34 Bezugspflicht <a id="art-34"></a>
 
-<sup>1</sup> Wo keine abweichende Regelung besteht, sind die Grundeigentümer und - eigentümerinnen verpflichtet, Trinkwasser aus den Wasserversorgungsanlagen der Gemeinde oder ihres Versorgungsträgers zu beziehen.
+<sup>1</sup> Wo keine abweichende Regelung besteht, sind die Grundeigentümer und -eigentümerinnen verpflichtet, Trinkwasser aus den Wasserversorgungsanlagen der Gemeinde oder ihres Versorgungsträgers zu beziehen.
 
 <sup>2</sup> Vorbehalten bleibt die Versorgung mit Wasser aus bestehenden Anlagen und aus eigener Quelle.
 
@@ -346,13 +346,13 @@ Wasserzins für die Ausnützung der Wasserkraft Für die Ausnützung der Wasserk
 
 <sup>5</sup> Bestehen in einer Gemeinde mehrere Versorgungsträger, obliegt ihr die Koordination. Wo es das öffentliche Interesse erfordert, sorgt sie dafür, dass gemeinsame Anlagen erstellt und betrieben werden. Der Regierungsrat kann das Enteignungsrecht erteilen.[^art_40-3]
 
-<sup>6</sup> Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004[^art_40-4] und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962[^art_40-5] .[^art_40-6]
+<sup>6</sup> Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004[^art_40-4] und dem Gesetz über die Korporationen vom 9. Dezember 2013[^art_40-5] .[^art_40-6]
 
 [^art_40-1]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 [^art_40-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 [^art_40-3]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 [^art_40-4]: G 2004 381 (SRL Nr. 150)
-[^art_40-5]: G XVI 273 (SRL Nr. 150 bzw. 177)
+[^art_40-5]: G 2014 53 (SRL Nr. 170)
 [^art_40-6]: Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
 
 ### 3. Aufgaben des Kantons
