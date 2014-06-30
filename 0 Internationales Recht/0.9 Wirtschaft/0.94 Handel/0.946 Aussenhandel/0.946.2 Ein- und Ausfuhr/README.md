@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 116](https://img.shields.io/badge/Erlasse-116-A3261F)
+![Erlasse: 117](https://img.shields.io/badge/Erlasse-117-A3261F)
 
 ## Erlasse
 
@@ -39,6 +39,7 @@
 | [0.946.292.451.1](0.946.292.451.1%20Zusatz-Handelsabkommen%20mit%20Chile%20%28mit%20Briefwechsel%29.md) | Zusatz-Handelsabkommen vom 17. Juni 1955 zwischen der Schweiz und Chile (mit Briefwechsel) |  | 1955-07-01 | 1955-07-01 ([AS 1955 687](https://fedlex.data.admin.ch/eli/oc/1955/687_705_713)) |
 | [0.946.292.491](0.946.292.491%20Handelsabkommen%20mit%20der%20Volksrepublik%20China%20%281974%29.md) | Handelsabkommen vom 20. Dezember 1974 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China |  | 1975-04-30 | 1975-04-30 ([AS 1975 1202](https://fedlex.data.admin.ch/eli/oc/1975/1202_1202_1202)) |
 | [0.946.292.492](0.946.292.492%20Freihandelsabkommen%20mit%20der%20Volksrepublik%20China%20%282013%29.md) | Freihandelsabkommen vom 6. Juli 2013 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China (mit Anhängen und Verständigungsvereinbarung) |  | 2014-07-01 | 2014-07-01 ([AS 2014 1315](https://fedlex.data.admin.ch/eli/oc/2014/277)) |
+| [0.946.292.492.2](0.946.292.492.2%20Abkommen%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20gesundheitspolizeilicher%E2%80%A6%20%282013%29.md) | Abkommen vom 5. Juli 2013 über die Zusammenarbeit im Bereich gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen zwischen dem Bundesamt für Veterinärwesen (BVET) der Schweizerischen Eidgenossenschaft und dem Zentralamt für Qualitätsüberwachung, Inspektion und Quarantäne (AQSIQ) der Volksrepublik China |  | 2014-07-01 | 2014-07-01 ([AS 2014 2023](https://fedlex.data.admin.ch/eli/oc/2014/348)) |
 | [0.946.292.721](0.946.292.721%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 18. Oktober 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kongo-Brazzaville |  | 1964-07-11 | 1964-08-06 ([AS 1964 633](https://fedlex.data.admin.ch/eli/oc/1964/633_633_639)) |
 | [0.946.292.891](0.946.292.891%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 26. Juni 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Elfenbeinküste |  | 1962-12-18 | 1962-12-18 ([AS 1963 270](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
 | [0.946.292.941](0.946.292.941%20Handelsabkommen%20mit%20der%20Republik%20Kuba%20%281954%29.md) | Handelsabkommen vom 30. März 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba |  | 1954-04-14 | 2014-01-01 ([AS 2014 4069](https://fedlex.data.admin.ch/eli/oc/2014/683)) |
