@@ -4,7 +4,7 @@ nr: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 short: "Organisationsgesetz, OG"
 link: "https://srl.lu.ch/app/de/texts_of_law/20"
-version_date: "2013-01-01"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "1995-03-13"
 in_force_since: "2003-07-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 20 Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) 
 
-## vom 13. März 1995* (Stand 1. Januar 2013)
+## vom 13. März 1995* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994[^vom_13_märz_1995_stand_1_januar_2013-1],[^vom_13_märz_1995_stand_1_januar_2013-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994[^vom_13_märz_1995_stand_1_juli_2014-1],[^vom_13_märz_1995_stand_1_juli_2014-2]
 
 beschliesst:
 
-[^vom_13_märz_1995_stand_1_januar_2013-1]: GR 1994 855
-[^vom_13_märz_1995_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_13_märz_1995_stand_1_juli_2014-1]: GR 1994 855
+[^vom_13_märz_1995_stand_1_juli_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Regierung
 
@@ -354,6 +354,14 @@ Mitberichtsverfahren Das federführende Departement holt vor dem Entscheid oder 
 
 #### § 38 <a id="art-38"></a>
 
+Interdepartementale Projektorganisationen
+
+<sup>1</sup> Der Regierungsrat kann für die Vorbereitung und Koordination interdepartementaler Aufgaben Arbeitsgruppen, Koordinationsstellen oder Projektleitungen einsetzen.
+
+<sup>2</sup> Im Einsetzungsbeschluss werden insbesondere die Kompetenzen der Projektorganisationen festgelegt.
+
+<sup>3</sup> Es können Sachverständige in Projektorganisationen berufen werden, die der Verwaltung nicht angehören.
+
 …[^art_38-1]
 
 [^art_38-1]: Gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 252), wurde der Zwischentitel «6. Leistungsauftrag, Controlling und Beteiligung am Abschluss» aufgehoben. 
@@ -370,56 +378,26 @@ Mitberichtsverfahren Das federführende Departement holt vor dem Entscheid oder 
 
 <sup>2</sup> Soweit von geltenden Gesetzesbestimmungen abgewichen werden soll, hat der Kantonsrat die versuchsweise Einführung neuer Formen der Verwaltungsführung mit Kantonsratsbeschluss[^art_41-1] zu genehmigen.
 
+…[^art_41-2]
+
 [^art_41-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 41, 46, 52, 57 und 62 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt. 
+[^art_41-2]: Gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41), wurde der Zwischentitel «III. Regierungsstatthalter und Regierungsstatthalterinnen» aufgehoben. 
 
-## III. Regierungsstatthalter und Regierungsstatthalterinnen 
+## §§ 42–44[^42_4423-1]
 
-### § 42 <a id="art-42"></a>
+[^42_4423-1]: Aufgehoben durch Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
-Bestand und Wahl Der Regierungsrat wählt für jedes Amt einen Regierungsstatthalter oder eine Regierungsstatthalterin.
+## IV. Übertragung kantonaler Aufgaben[^iv_übertragung_kantonaler_aufgaben_24-1]
 
-### § 43 <a id="art-43"></a>
+[^iv_übertragung_kantonaler_aufgaben_24-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+
+### § 45[^art_45-1] <a id="art-45"></a>
 
 12
 
-d. sie sind Aufsichtsbehörde über die Teilungsbehörde und die kommunalen öffentlichen Alters- und Pflegeheime,[^art_43-1] e. ...[^art_43-2] f. sie entscheiden über Adoptionen sowie über Gesuche betreffend den Grundstückerwerb durch Personen im Ausland,[^art_43-3] g. sie beurteilen Aufsichtsbeschwerden gegen die Mitglieder der Gemeindebehörden,[^art_43-4] h. ...[^art_43-5] i. sie sorgen für die Vollstreckung in Verwaltungssachen durch unmittelbaren Zwang und Ersatzvornahme und leisten nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege (VRG)[^art_43-6] Rechtshilfe, j. …[^art_43-7] k. sie sind Anlaufstelle für die Gemeinden und die Bevölkerung bei Fragen in allgemeinen Verwaltungsangelegenheiten.
-
-[^art_43-1]: Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1). 
-[^art_43-2]: Aufgehoben durch  Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
-[^art_43-3]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
-[^art_43-4]: Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1). 
-[^art_43-5]: Aufgehoben durch  Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
-[^art_43-6]: SRL Nr. 40
-[^art_43-7]: Aufgehoben durch Änderung des Stimmrechtsgesetzes vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193). 
-
-### § 44 <a id="art-44"></a>
-
-Unterstellung
-
-<sup>1</sup> Der Regierungsstatthalter oder die Regierungsstatthalterin untersteht der Fachaufsicht des Departements, in dessen Aufgabenbereich er oder sie tätig ist.
-
-<sup>2</sup> Die Dienstaufsicht führt das Justiz- und Sicherheitsdepartement[^art_44-1].[^art_44-2]
-
-<sup>3</sup> Das Departement, dem die Fachaufsicht zukommt, ist auch für die Behandlung von Aufsichtsbeschwerden zuständig.
-
-[^art_44-1]: Gemäss Änderung vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
-[^art_44-2]: Fassung gemäss Änderung vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
-
-## IV. Übertragung kantonaler Aufgaben[^iv_übertragung_kantonaler_aufgaben_31-1]
-
-[^iv_übertragung_kantonaler_aufgaben_31-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
-
-### 13
-
-#### § 45[^art_45-1] <a id="art-45"></a>
-
-hat er insbesondere die Art der Aufgabe, das marktwirtschaftliche Umfeld, die voraussichtliche Effektivität und Effizienz der Aufgabenerfüllung ausserhalb der Verwaltung sowie den Bedarf nach politischer Steuerung zu berücksichtigen.
-
-<sup>2</sup> Der Regierungsrat überprüft die Übertragung kantonaler Aufgaben periodisch.
-
 [^art_45-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
-#### § 46[^art_46-1] <a id="art-46"></a>
+### § 46[^art_46-1] <a id="art-46"></a>
 
 Beteiligungen
 
@@ -430,25 +408,30 @@ Beteiligungen
 [^art_46-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 [^art_46-2]: SRL Nr. 1
 
-## V. Rechtlich selbständige Organisationen[^v_rechtlich_selbständige_organisationen3-1]
+## V. Rechtlich selbständige Organisationen[^v_rechtlich_selbständige_organisationen2-1]
 
-[^v_rechtlich_selbständige_organisationen3-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^v_rechtlich_selbständige_organisationen2-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
-## 1. Allgemeines[^1_allgemeines36-1]
+## 1. Allgemeines[^1_allgemeines29-1]
 
-[^1_allgemeines36-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^1_allgemeines29-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
 ### § 47[^art_47-1] <a id="art-47"></a>
 
-14
+Wahl der Rechtsform
+
+<sup>1</sup> Schafft der Kanton zur Erfüllung kantonaler Aufgaben rechtlich selbständige Organisationen, kann er dafür eine Rechtsform des öffentlichen oder des privaten Rechts vorsehen.
+
+<sup>2</sup> Die Wahl der Rechtsform bestimmt sich insbesondere nach a. der Art der zu erbringenden Leistung, b. der Konkurrenzsituation, c. der Beteiligung Dritter, d. dem Bedarf an politischer Steuerung, e. finanzpolitischen Gesichtspunkten.
+
+<sup>3</sup> Beabsichtigt der Regierungsrat, neue rechtlich selbständige Organisationen zu schaffen, unterbreitet er dem Kantonsrat in der Regel einen besonderen Planungsbericht gemäss § 77 Absatz 1c des Kantonsratsgesetzes vom 28. Juni 1976[^art_47-2].
 
 [^art_47-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^art_47-2]: SRL Nr. 30
 
-### § 48[^art_48-1] <a id="art-48"></a>
+### 13
 
-Einsitz in strategischen Leitungsorganen
-
-<sup>1</sup> Ein Mitglied des Regierungsrates oder der Staatsschreiber oder die Staatsschreiberin kann im strategischen Leitungsorgan von rechtlich selbständigen Organisationen des öffentlichen Rechts Einsitz nehmen.
+#### § 48[^art_48-1] <a id="art-48"></a>
 
 <sup>2</sup> Im strategischen Leitungsorgan von Organisationen des privaten Rechts können sie nur Einsitz nehmen, wenn es Organisationen in der Form der Stiftung, des Vereins, der Genossenschaft oder der gemischtwirtschaftlichen Aktiengesellschaft nach Artikel 762 des Obligationenrechts[^art_48-2] sind.
 
@@ -457,30 +440,26 @@ Einsitz in strategischen Leitungsorganen
 [^art_48-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 [^art_48-2]: SR 220
 
-### § 49[^art_49-1] <a id="art-49"></a>
+#### § 49[^art_49-1] <a id="art-49"></a>
 
 Unvereinbarkeiten Die Mitglieder des Kantonsrates und der Gerichte dürfen nicht angehören: a. den strategischen und den operativen Leitungsorganen von rechtlich selbständigen Organisationen des öffentlichen Rechts, an denen der Kanton eine Mehrheitsbeteiligung hält, b. der Revisionsstelle von rechtlich selbständigen Organisationen des öffentlichen Rechts, an denen der Kanton beteiligt ist.
 
 [^art_49-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
-### § 50[^art_50-1] <a id="art-50"></a>
+#### § 50[^art_50-1] <a id="art-50"></a>
 
 Steuerung Der Regierungsrat sorgt für eine zweckmässige Steuerung der rechtlich selbständigen Organisationen, an denen der Kanton beteiligt ist. Das Nähere regelt das Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^art_50-2].
 
 [^art_50-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 [^art_50-2]: SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## 2. Öffentlich-rechtliche Anstalten[^2_öffentlich_rechtliche_anstalten44-1]
+## 2. Öffentlich-rechtliche Anstalten[^2_öffentlich_rechtliche_anstalten37-1]
 
-[^2_öffentlich_rechtliche_anstalten44-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+[^2_öffentlich_rechtliche_anstalten37-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
-### 15
+### § 51[^art_51-1] <a id="art-51"></a>
 
-#### § 51[^art_51-1] <a id="art-51"></a>
-
-d. ihre Autonomie, namentlich im Hinblick auf die Regelung der Rechte und Pflichten der Nutzerinnen und Nutzer der Anstalt und auf die Zusammenarbeit mit Dritten, e. die Finanzierung.
-
-<sup>2</sup> Vorbehalten bleiben interkantonale Verträge.
+14
 
 [^art_51-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
@@ -508,15 +487,17 @@ d. ihre Autonomie, namentlich im Hinblick auf die Regelung der Rechte und Pflich
 
 [^art_53-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
+### Entschädigung
+
 #### § 54[^art_54-1] <a id="art-54"></a>
 
-16
+Der Regierungsrat bestimmt die Entschädigung für die Mitglieder des strategischen Leitungsorgans der Anstalt oder genehmigt diese.
 
 [^art_54-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
-#### § 55[^art_55-1] <a id="art-55"></a>
+### 15
 
-Beteiligung an weiteren Organisationen Soweit keine besonderen Vorschriften bestehen, können sich Anstalten im Rahmen ihres Zwecks und mit Genehmigung des Regierungsrates an weiteren rechtlich selbständigen Organisationen beteiligen.
+#### § 55[^art_55-1] <a id="art-55"></a>
 
 [^art_55-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
@@ -532,9 +513,9 @@ Zuordnung Der Regierungsrat teilt durch Verordnung jede Anstalt einem Departemen
 
 [^art_57-1]: Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
 
-## §§ 58–68[^58_6852-1]
+## §§ 58–68[^58_6845-1]
 
-[^58_6852-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^58_6845-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ## VI. Übergangs- und Schlussbestimmungen
 
@@ -544,9 +525,9 @@ Organisationsverordnung Der Regierungsrat regelt die Einzelheiten der Organisati
 
 [^art_69-1]: Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 
-### 17
+### § 70[^art_70-1] <a id="art-70"></a>
 
-#### § 70[^art_70-1] <a id="art-70"></a>
+16
 
 <sup>2</sup> Daneben werden ersetzt: – in den Kulturgüterschutz- und Kulturförderungserlassen, ausgenommen die Erlasse über das Archivwesen, sowie in den Erlassen über das Jugendförderungswesen die Bezeichnung Justiz-, Gemeinde- und Kulturdepartement durch Bildungs- und Kulturdepartement, – in den Erlassen über das Vermessungswesen die Bezeichnung Justiz-, Gemeinde- und Kulturdepartement durch Bau-, Umwelt- und Wirtschaftsdepartement, – in den Erlassen über die Niederlassung und den Aufenthalt sowie die Zwangsmassnahmen im Ausländerrecht, über das Handelsregisterwesen und das Gastgewerbewesen die Bezeichnung Wirtschaftsdepartement durch Justiz- und Sicherheitsdepartement.
 
@@ -577,22 +558,22 @@ Das Organisations-Gesetz des Kantons Luzern vom 8. März 1899[^art_72-1] wird au
 
 #### § 73 <a id="art-73"></a>
 
-18
+17
 
 #### § 74 <a id="art-74"></a>
 
 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der Neuorganisation des Regierungsrates und der kantonalen Verwaltung<sup>64</sup>, frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum<sup>65</sup>.
+<sup>1</sup> Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der Neuorganisation des Regierungsrates und der kantonalen Verwaltung<sup>57</sup>, frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum<sup>58</sup>.
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten<sup>66</sup>.
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten<sup>59</sup>.
 
 Luzern, 13. März 1995
 
 Im Namen des Grossen Rates Der Präsident: Rolf Friedrich Der Staatsschreiber: Viktor Baumeler
 
-<sup>64</sup> <sup>Die Verfassungsänderungen wurden in der Volksabstimmung vom 25. Juni 1995 angenommen</sup> (K 1995 1913).
+<sup>57</sup> <sup>Die Verfassungsänderungen wurden in der Volksabstimmung vom 25. Juni 1995 angenommen</sup> (K 1995 1913).
 
-<sup>65</sup> <sup>Die Referendumsfrist lief am 19. Mai 1995 unbenützt ab (K 1995 1565).</sup>
+<sup>58</sup> <sup>Die Referendumsfrist lief am 19. Mai 1995 unbenützt ab (K 1995 1565).</sup>
 
-<sup>66</sup> <sup>Der Regierungsrat setzte das Gesetz über die Organisation von Regierung und Verwaltung (Organisa-</sup> tionsgesetz) auf den 1. Juli 1995 in Kraft (K 1995 1895).
+<sup>59</sup> <sup>Der Regierungsrat setzte das Gesetz über die Organisation von Regierung und Verwaltung (Organisa-</sup> tionsgesetz) auf den 1. Juli 1995 in Kraft (K 1995 1895).

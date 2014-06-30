@@ -4,7 +4,7 @@ nr: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "VRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/40"
-version_date: "2013-06-01"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "1972-07-03"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 40 Gesetz über die Verwaltungsrechtspflege 
 
-## vom 3. Juli 1972* (Stand 1. Juni 2013)
+## vom 3. Juli 1972* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971[^vom_3_juli_1972_stand_1_juni_2013-1],[^vom_3_juli_1972_stand_1_juni_2013-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971[^vom_3_juli_1972_stand_1_juli_2014-1],[^vom_3_juli_1972_stand_1_juli_2014-2]
 
 beschliesst:
 
-[^vom_3_juli_1972_stand_1_juni_2013-1]: GR 1972 179
-[^vom_3_juli_1972_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_3_juli_1972_stand_1_juli_2014-1]: GR 1972 179
+[^vom_3_juli_1972_stand_1_juli_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## Erster Abschnitt: Begriffsbestimmungen und Geltungsbereich 
 
@@ -215,13 +215,17 @@ d. die Instanzen privatrechtlicher Organisationen, soweit sie in Erfüllung öff
 
 <sup>2</sup> Die Behörde entscheidet auch, ob Amtshandlungen des Ausstandspflichtigen zu wiederholen sind, und bezeichnet nötigenfalls einen ausserordentlichen Stellvertreter.
 
-<sup>3</sup> Sollten so viele Mitglieder und Ersatzleute in Ausstand kommen, dass die Kollegialbehörde nicht mehr beschlussfähig ist, so entscheidet über den streitigen Ausstand: a. an Stelle von Gemeindebehörden der Regierungsstatthalter; b. an Stelle des Regierungsrates das Kantonsgericht;<sup>26</sup>
+<sup>3</sup> Sollten sich so viele Mitglieder und Ersatzleute im Ausstand befinden, dass die Kollegialbehörde nicht mehr beschlussfähig ist, so entscheidet über den streitigen Ausstand:<sup>26</sup> a. an Stelle von Gemeindebehörden das Justiz- und Sicherheitsdepartement;<sup>27</sup> b. an Stelle des Regierungsrates das Kantonsgericht;<sup>28</sup>
 
 <sup>24</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007</sup> (G 2006 316).
 
 <sup>25</sup> <sup>Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).</sup>
 
-<sup>26</sup> <sup>Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem</sup> 1. Juni 2013 (G 2012 189). 8
+<sup>26</sup> <sup>Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014</sup> (G 2014 41).
+
+<sup>27</sup> <sup>Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014</sup> (G 2014 41).
+
+<sup>28</sup> <sup>Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem</sup> 1. Juni 2013 (G 2012 189). 8
 
 c. an Stelle des Kantonsgerichtes die von dessen Präsidenten durch das Los aus den Abteilungspräsidenten der erstinstanzlichen Gerichte bestellten ausserordentlichen Richter;[^art_16-1] d. im übrigen die vorgesetzte Behörde.
 
@@ -599,7 +603,11 @@ Wenn die Behörde ein Aktenstück geheimhält, darf sie es als Beweismittel zum 
 
 #### 19
 
-##### § 57 <a id="art-57"></a>
+##### § 57[^art_57-1] <a id="art-57"></a>
+
+- 5. Rechtshilfe
+
+[^art_57-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 ##### § 58 <a id="art-58"></a>
 
@@ -945,7 +953,9 @@ Die Behörde belehrt den Sachverständigen über seine Pflichten und die Straffo
 
 <sup>1</sup> Wenn Parteien oder Dritte den Augenschein unberechtigt verhindern, kann die Behörde Ordnungsbussen bis Fr. 500.– verhängen (§ 51), Strafe wegen Ungehorsams nach Artikel 292 des Strafgesetzbuches androhen oder den Augenschein mit polizeilicher Hilfe durchführen.
 
-<sup>2</sup> Die Verwaltungsinstanzen der Gemeinden und anderer nichtkantonaler Gemeinwesen haben die polizeiliche Hilfe beim Regierungsstatthalter anzufordern.
+<sup>2</sup> …[^art_105-1]
+
+[^art_105-1]: Aufgehoben durch Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 ### V. Entscheid
 
@@ -993,11 +1003,11 @@ Wenn im Verlaufe des Verfahrens das rechtserhebliche Interesse an einem Sachents
 
 30
 
-<sup>2</sup> In klaren Fällen ist den Parteien mitzuteilen, dass sie innert 10 Tagen seit Zustellung des Rechtsspruchs schriftlich einen begründeten Entscheid verlangen können.<sup>66</sup>
+<sup>2</sup> In klaren Fällen ist den Parteien mitzuteilen, dass sie innert 10 Tagen seit Zustellung des Rechtsspruchs schriftlich einen begründeten Entscheid verlangen können.<sup>70</sup>
 
-<sup>3</sup> Das Kantonsgericht kann seine Entscheide ohne Begründung eröffnen. Den Parteien, den Vorinstanzen und den beschwerdeberechtigten Behörden ist mitzuteilen, dass sie innert 30 Tagen seit Zustellung des Rechtsspruchs einen begründeten Entscheid verlangen können.<sup>67</sup>
+<sup>3</sup> Das Kantonsgericht kann seine Entscheide ohne Begründung eröffnen. Den Parteien, den Vorinstanzen und den beschwerdeberechtigten Behörden ist mitzuteilen, dass sie innert 30 Tagen seit Zustellung des Rechtsspruchs einen begründeten Entscheid verlangen können.<sup>71</sup>
 
-<sup>4</sup> Wird innert Frist keine Begründung verlangt, erwächst der Entscheid in Rechtskraft. Wird eine Begründung verlangt, beginnt die Rechtsmittelfrist mit der Zustellung des begründeten Entscheids zu laufen.<sup>68</sup>
+<sup>4</sup> Wird innert Frist keine Begründung verlangt, erwächst der Entscheid in Rechtskraft. Wird eine Begründung verlangt, beginnt die Rechtsmittelfrist mit der Zustellung des begründeten Entscheids zu laufen.<sup>72</sup>
 
 ##### § 112 <a id="art-112"></a>
 
@@ -1010,7 +1020,7 @@ Wenn im Verlaufe des Verfahrens das rechtserhebliche Interesse an einem Sachents
 
 <sup>3</sup> Wenn es eine Partei bis zum Schluss der Verhandlung verlangt, bestätigt ihr die Behörde schriftlich den mündlich eröffneten Zwischenentscheid. In diesem Falle beginnt eine allfällige Rechtsmittelfrist mit der Zustellung zu laufen.
 
-<sup>4</sup> Das Kantonsgericht stellt seine Entscheide der Vorinstanz und, soweit ihm die Fachaufsicht zukommt, auch dem Regierungsrat zu.<sup>69</sup>
+<sup>4</sup> Das Kantonsgericht stellt seine Entscheide der Vorinstanz und, soweit ihm die Fachaufsicht zukommt, auch dem Regierungsrat zu.<sup>73</sup>
 
 ##### 31
 
@@ -1022,13 +1032,13 @@ Wenn im Verlaufe des Verfahrens das rechtserhebliche Interesse an einem Sachents
 
 <sup>2</sup> Die Mitteilung im Kantonsblatt enthält folgende Angaben: a. entscheidende Behörde; b. Empfänger und Gegenstand des Verfahrens; c. Ort, Frist und Wirkung der Auflage; d. Rechtsmittelbelehrung.
 
-<sup>66</sup> <sup>Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem</sup> 1. Juni 2013 (G 2012 189).
+<sup>70</sup> <sup>Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem</sup> 1. Juni 2013 (G 2012 189).
 
-<sup>67</sup> <sup>Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem</sup> 1. Juni 2013 (G 2012 189).
+<sup>71</sup> <sup>Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem</sup> 1. Juni 2013 (G 2012 189).
 
-<sup>68</sup> <sup>Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem</sup> 1. Juni 2013 (G 2012 189).
+<sup>72</sup> <sup>Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem</sup> 1. Juni 2013 (G 2012 189).
 
-<sup>69</sup> <sup>Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).</sup>
+<sup>73</sup> <sup>Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).</sup>
 
 <sup>3</sup> Der Entscheid gilt als eröffnet, wenn die Ausfertigung von der Partei eingesehen oder ihr ausgehändigt wird, spätestens jedoch mit Ablauf der angesetzten Frist.
 
@@ -1350,9 +1360,9 @@ Soweit das kantonale oder eidgenössische Recht nichts anderes vorschreibt, betr
 
 - 2. Abgaberecht In Streitsachen wegen Veranlagung oder Rückerstattung öffentlich-rechtlicher Abgaben steht dem Kantonsgericht auch die Ermessenskontrolle zu.
 
-### §§ 158 und 159[^158_und_15986-1]
+### §§ 158 und 159[^158_und_15990-1]
 
-[^158_und_15986-1]: Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 163). 
+[^158_und_15990-1]: Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 163). 
 
 #### § 160 <a id="art-160"></a>
 
@@ -1529,6 +1539,10 @@ Die Revisionsinstanz kann den Vollzug des angefochtenen Entscheides einstellen o
 
 46
 
+<sup>2</sup> Vorbehalten bleiben Vorschriften, die eine andere Behörde als Beschwerdeinstanz bezeichnen.[^art_183-1]
+
+[^art_183-1]: Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1). 
+
 #### 5. Beschwerdefrist
 
 ##### § 184 <a id="art-184"></a>
@@ -1559,6 +1573,12 @@ Die Aufsichtsbeschwerde ist schriftlich einzureichen. Die Vorschriften über die
 
 ###### § 187 <a id="art-187"></a>
 
+###### § 187a[^art_187a-1] 9. Aufsichtsrechtliche Anzeige <a id="art-187a"></a>
+
+Eine aufsichtsrechtliche Anzeige, welche die Voraussetzungen der §§ 180 ff. nicht erfüllt, kann formlos erledigt werden.
+
+[^art_187a-1]: Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+
 ### VII. Verwaltungsgerichtliche Prüfung von Erlassen
 
 #### § 188 <a id="art-188"></a>
@@ -1581,11 +1601,15 @@ Die Aufsichtsbeschwerde ist schriftlich einzureichen. Die Vorschriften über die
 
 #### § 191 <a id="art-191"></a>
 
-- 4. Verfahren Die Vorschriften über das Rechtsmittelverfahren (§§ 132–141) sind sinngemäss anwendbar.
+48
 
 #### § 192 <a id="art-192"></a>
 
-48
+- 5. Urteil
+
+<sup>1</sup> Wenn ein angefochtener Rechtssatz verfassungs- oder gesetzwidrig ist oder sonstwie einem übergeordneten Rechtssatz widerspricht, hebt ihn das Kantonsgericht auf; es veröffentlicht die Aufhebung im Kantonsblatt.
+
+<sup>2</sup> Die Aufhebung eines Rechtssatzes wird mit der Veröffentlichung des Urteils allgemein verbindlich.
 
 ## Vierter Abschnitt: Verfahrenskosten
 
@@ -1609,18 +1633,17 @@ Die Aufsichtsbeschwerde ist schriftlich einzureichen. Die Vorschriften über die
 
 [^art_194-1]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
-### § 195 <a id="art-195"></a>
-
-- 3. Kostenvorschüsse
-- a. für amtliche Kosten
-
-<sup>1</sup> Die Behörde kann von der Partei, die ein Verfahren einleitet und kostenpflichtig werden kann, einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen.
-
-<sup>2</sup> Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet und das Verfahren nicht von Amtes wegen durchzuführen ist, braucht die Behörde auf die Rechtsvorkehr nicht einzutreten.
-
 ### 49
 
+#### § 195 <a id="art-195"></a>
+
+### b. für Beweiskosten
+
 #### § 196 <a id="art-196"></a>
+
+<sup>1</sup> Die Behörde kann von der interessierten Partei, die im Falle eines ihr ungünstigen Entscheides voraussichtlich kostenpflichtig würde, für kostspielige Beweisvorkehren, namentlich Gutachten, einen angemessenen Kostenvorschuss verlangen.
+
+<sup>2</sup> Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet, ist die Beweisvorkehr nur durchzuführen, soweit das öffentliche Interesse es erfordert.
 
 ### 4. Kostenentscheid
 
@@ -1642,19 +1665,17 @@ Die Aufsichtsbeschwerde ist schriftlich einzureichen. Die Vorschriften über die
 
 <sup>3</sup> Kosten, die eine Partei durch pflichtwidriges Verhalten im Verfahren oder verspätetes Vorbringen von Tatsachen und Beweismitteln verursacht, gehen zu ihren Lasten, auch wenn sie obsiegt.
 
-#### b. Kostenpflicht der Gemeinwesen
-
 ##### § 199 <a id="art-199"></a>
 
-<sup>1</sup> Die kantonalen Instanzen belasten den Kanton und seine Behörden mit keinen amtlichen Kosten.
+50
 
-<sup>2</sup> Den Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen werden von kantonalen Instanzen nach § 198 amtliche Kosten auferlegt, wenn sie unter eigenem Namen oder durch eine Behörde in einem Rechtsmittelverfahren als Partei beteiligt und am Rechtsstreit wirtschaftlich interessiert sind.
-
-<sup>3</sup> Im übrigen können die kantonalen Rechtsmittelinstanzen den Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen amtliche Kosten auferlegen, wenn ihren Behörden grobe Verfahrensmängel oder offenbare Rechtsverletzungen zur Last fallen.
+#### c. Kostenfreiheit und -ermässigung
 
 ##### § 200 <a id="art-200"></a>
 
-50
+<sup>1</sup> Die Behörde kann, abweichend von den §§ 198 und 199, die amtlichen Kosten ermässigen oder auf die Kostenauflage verzichten, wenn die Parteien an der Streitsache nicht wirtschaftlich interessiert sind oder wenn besondere Gründe, insbesondere das öffentliche Interesse an einer Abklärung der Streitfrage, dies rechtfertigen.
+
+<sup>2</sup> Wenn eine kostenpflichtige Partei nur teilweise unterliegt, werden die amtlichen Kosten angemessen herabgesetzt.
 
 ### 6. Parteientschädigung
 
@@ -1684,6 +1705,11 @@ Mehrere Parteien tragen die ihnen gemeinsam auferlegten Verfahrenskosten, sofern
 
 ##### § 204 <a id="art-204"></a>
 
+<sup>3</sup> Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse dafür Ersatz zu leisten. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel 30 Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007[^art_204-1].[^art_204-2]
+
+[^art_204-1]: SR 312.5
+[^art_204-2]: Fassung gemäss EG zum Opferhilfegesetz des Bundes vom 14. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 362). 
+
 ##### § 205 <a id="art-205"></a>
 
 - 10. Kostenerlass
@@ -1706,17 +1732,13 @@ Mehrere Parteien tragen die ihnen gemeinsam auferlegten Verfahrenskosten, sofern
 
 #### § 206 <a id="art-206"></a>
 
-- 1. Vollstreckbarkeit
-
-<sup>1</sup> Entscheide, die sich durch Einsprache oder ein Rechtsmittel mit aufschiebender Wirkung anfechten lassen, werden rechtskräftig und vollstreckbar: a. wenn die Einsprache- oder Rechtsmittelfrist unbenutzt abgelaufen ist; b. wenn die eingereichte Einsprache oder das eingereichte Rechtsmittel ohne Sachentscheid erledigt erklärt (§ 109) oder nicht darauf eingetreten wird (§ 107).
-
-<sup>2</sup> Entscheide, gegen die kein Rechtsmittel mit aufschiebender Wirkung zulässig ist, werden mit der Eröffnung rechtskräftig und vollstreckbar.
-
-<sup>3</sup> Vorbehalten bleiben Entscheide, welche die aufschiebende Wirkung eines Rechtsmittels ausschliessen oder ihm diese erteilen.
+52
 
 #### § 207 <a id="art-207"></a>
 
-52
+- 2. Schuldbetreibung
+
+<sup>1</sup> Die berechtigten Gemeinwesen und Privaten lassen Entscheide, die den Pflichtigen zu Zahlungen oder Sicherheitsleistungen verpflichten, durch Schuldbetreibung vollstrecken.
 
 <sup>2</sup> Rechtskräftige Entscheide nach den Vorschriften dieses Gesetzes sind vollstreckbaren gerichtlichen Urteilen nach Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_207-1] gleichgestellt.
 
@@ -1736,45 +1758,67 @@ Mehrere Parteien tragen die ihnen gemeinsam auferlegten Verfahrenskosten, sofern
 
 <sup>2</sup> Die vorgesetzte Verwaltungsbehörde kann ihre Rechtsmittelentscheide selber vollstrecken oder eine untergeordnete Verwaltungsbehörde damit beauftragen.
 
-<sup>3</sup> Der Regierungsstatthalter vollstreckt auf Ersuchen des Berechtigten verwaltungsgerichtliche Urteile in Klagefällen, soweit keine andere Verwaltungsinstanz dafür zuständig ist.
+<sup>3</sup> Das sachlich zuständige Departement vollstreckt auf Ersuchen des Berechtigten verwaltungsgerichtliche Urteile in Klagefällen, soweit keine andere Verwaltungsinstanz dafür zuständig ist.[^art_209-1]
+
+[^art_209-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 #### § 210 <a id="art-210"></a>
 
 - 3. Verhältnismässigkeit Die Behörde verwendet die gesetzlichen Zwangsmittel, die den Umständen angemessen sind.
 
-#### 53
+#### § 211 <a id="art-211"></a>
 
-##### § 211 <a id="art-211"></a>
+53
 
-#### 5. Ersatzvornahme, unmittelbarer Zwang
+gehorsams nach Artikel 292 des Schweizerischen Strafgesetzbuches Busse<sup>115</sup> androhen. Die gleiche Befugnis steht der Vollstreckungsbehörde zu.
 
-##### a. Zuständigkeit
+<sup>2</sup> Vorbehalten bleiben andere Strafbestimmungen, welche die Widerhandlung gegen den Entscheid mit Strafe bedrohen.
 
-###### § 212 <a id="art-212"></a>
+<sup>3</sup> Die Vollstreckungsbehörde stellt nötigenfalls Strafanzeige oder Strafklage.
 
-Soweit Ersatzvornahme oder unmittelbarer Zwang in Frage kommt, besorgt der Regierungsstatthalter auf Ersuchen der in § 209 bezeichneten Behörde oder eines berechtigten Privaten die Vollstreckung. Vorbehalten bleibt § 216.
+#### § 212<sup>116</sup> 5. Ersatzvornahme, unmittelbarer Zwang <a id="art-212116"></a>
 
-##### b. Vorgehen
+- a. Einleitung Die in § 209 bezeichnete Behörde leitet die Ersatzvornahme oder den unmittelbaren Zwang ein und besorgt, auch auf Ersuchen einer anderen Behörde oder eines berechtigten Privaten, die Vollstreckung.
 
-###### § 213 <a id="art-213"></a>
+#### § 213<sup>117</sup> b. Vorgehen <a id="art-213117"></a>
 
-<sup>1</sup> Der Regierungsstatthalter prüft, ob der Entscheid richtig eröffnet wurde und vollstreckbar ist.
+<sup>1</sup> Die Behörde prüft, ob der Entscheid richtig eröffnet wurde und vollstreckbar ist.
 
-<sup>2</sup> Bevor der Regierungsstatthalter eine Ersatzvornahme oder unmittelbaren Zwang anordnet, droht er dem Pflichtigen die Zwangsmassnahme an und setzt ihm eine angemessene Frist zur Erfüllung; er kann damit die Strafandrohung nach Artikel 292 des Schweizerischen Strafgesetzbuches verbinden.
+<sup>2</sup> Bevor die Behörde eine Ersatzvornahme oder unmittelbaren Zwang anordnet, droht sie dem Pflichtigen die Zwangsmassnahme an und setzt ihm eine angemessene Frist zur Erfüllung; sie kann damit die Strafandrohung nach Artikel 292 des Schweizerischen Strafgesetzbuches verbinden.
 
-<sup>3</sup> Der Regierungsstatthalter kann ohne Androhung die Ersatzvornahme oder unmittelbaren Zwang anordnen, wenn die Umstände es erfordern oder wenn der Entscheid das Zwangsmittel selbst androht und die eingeräumte Erfüllungsfrist abgelaufen ist.
+<sup>3</sup> Die Behörde kann ohne Androhung die Ersatzvornahme oder unmittelbaren Zwang anordnen, wenn die Umstände es erfordern oder wenn der Entscheid das Zwangsmittel selbst androht und die eingeräumte Erfüllungsfrist abgelaufen ist.
 
-##### c. Polizeiliche Hilfe
+#### § 214<sup>118</sup> c. Polizeiliche Hilfe <a id="art-214118"></a>
 
-###### § 214 <a id="art-214"></a>
+Die Behörde kann beim Polizeikommando die erforderliche polizeiliche Hilfe anfordern.
 
-Der Regierungsstatthalter kann beim kantonalen Polizeikommando die erforderliche polizeiliche Hilfe anfordern.
+#### § 215<sup>119</sup> d. Kosten <a id="art-215119"></a>
 
-###### § 215 <a id="art-215"></a>
+<sup>1</sup> Die Behörde setzt die vom Pflichtigen für die Vollstreckung zu vergütenden amtlichen Kosten (§ 193 Abs. 2) fest.
 
-54
+<sup>2</sup> Gegen den Kostenentscheid kann der Pflichtige beim Kantonsgericht Beschwerde führen.
 
-###### § 217 <a id="art-217"></a>
+<sup>115</sup> <sup>Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit</sup> dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+<sup>116</sup> <sup>Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014</sup> (G 2014 41).
+
+<sup>117</sup> <sup>Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014</sup> (G 2014 41).
+
+<sup>118</sup> <sup>Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014</sup> (G 2014 41).
+
+<sup>119</sup> <sup>Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014</sup> (G 2014 41). 54
+
+<sup>3</sup> Mit Ausnahme von Kanton und Gemeinden haben die Gemeinwesen sowie Private die Vollstreckungskosten zu vergüten unter Vorbehalt des Rückgriffs auf den Pflichtigen.
+
+<sup>4</sup> Von Privaten kann die Behörde einen Kostenvorschuss verlangen.
+
+#### § 216[^art_216-1] e. Befugnis der kantonalen Aufsichtsbehörden <a id="art-216"></a>
+
+Die in den Spezialgesetzen vorgesehene kantonale Aufsichtsbehörde kann bei der zuständigen Verwaltungsbehörde der Gemeinde die Einleitung des Vollstreckungsverfahrens verlangen und, falls erforderlich, die notwendigen Massnahmen selbst treffen.
+
+[^art_216-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
+
+#### § 217 <a id="art-217"></a>
 
 - 6. Interkantonale und internationale Rechtshilfe
 
@@ -1782,34 +1826,34 @@ Der Regierungsstatthalter kann beim kantonalen Polizeikommando die erforderliche
 
 <sup>2</sup> Das Departement kann die Vollstreckung von einer Gegenrechtserklärung abhängig machen und einen angemessenen Kostenvorschuss verlangen.
 
-<sup>3</sup> Mit der Vollstreckung beauftragt das Departement den Regierungsstatthalter oder eine andere kantonale Verwaltungsinstanz.
+<sup>3</sup> Mit der Vollstreckung beauftragt das Departement die zuständige Verwaltungsinstanz.[^art_217-1]
 
-###### § 218 <a id="art-218"></a>
+[^art_217-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
+
+#### § 218 <a id="art-218"></a>
 
 - 7. Rechtsschutz Gegen Amtshandlungen im Vollstreckungsverfahren ist, unter Vorbehalt von § 215 Absatz 2, nur die Aufsichtsbeschwerde zulässig.
 
 ## Sechster Abschnitt: Schlussbestimmungen
 
-### § 219 <a id="art-219"></a>
+### 55
 
-- 1. Gesetzesänderungen, Anhang Geltende Gesetze werden gemäss Anhang[^art_219-1], der Bestandteil dieses Gesetzes bildet, abgeändert.
+#### § 219 <a id="art-219"></a>
 
-[^art_219-1]: Die Gesetzesänderungen, die der Grosse Rat am 3. Juli 1972 zusammen mit dem Gesetz über die Verwaltungsrechtspflege beschlossen hat, bilden gemäss § 219 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 22. Juli 1972 im Luzerner Kantonsblatt (S. 1173– 1214) und in der Gesetzessammlung des Kantons Luzern 1972 (G XVIII 251–292) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet. 
+### 2. Übergangsrecht
 
-### § 220 <a id="art-220"></a>
+#### a. Hängige Verfahren
 
-55
+##### § 220 <a id="art-220"></a>
 
-### § 221 <a id="art-221"></a>
+<sup>1</sup> Verfahren, die am 1. Juni 1973 bei einer Behörde hängig sind, die aufgehoben und durch das Verwaltungsgericht ersetzt werden, sind vom Verwaltungsgericht nach den Vorschriften dieses Gesetzes zu beenden.
 
-- b. Frühere Entscheide Die Vorschriften dieses Gesetzes über die Revision gelten auch für Entscheide, die vor dessen Inkrafttreten eröffnet wurden. Im übrigen richtet sich die Anfechtung solcher Entscheide nach den zur Zeit ihrer Eröffnung geltenden Vorschriften.
+<sup>2</sup> Im übrigen beenden die Behörden die Verfahren, die am 1. Januar 1973 bei ihnen hängig sind, nach den bisher geltenden Vorschriften. Die Vorschriften dieses Gesetzes über die Ausfertigung und die Eröffnung (§§ 110–114) gelten jedoch auch für diese Entscheide.
 
-### § 222 <a id="art-222"></a>
+#### b. Frühere Entscheide
 
-Inkrafttreten Die Bestimmungen des Gesetzes, die ein Verfahren vor dem Verwaltungsgericht betreffen oder voraussetzen, treten am 1. Juni 1973 in Kraft<sup>111</sup>, die übrigen Bestimmungen am 1. Januar 1973.
+##### § 221 <a id="art-221"></a>
 
-Luzern, 3. Juli 1972
+Die Vorschriften dieses Gesetzes über die Revision gelten auch für Entscheide, die vor dessen Inkrafttreten eröffnet wurden. Im übrigen richtet sich die Anfechtung solcher Entscheide nach den zur Zeit ihrer Eröffnung geltenden Vorschriften.
 
-Im Namen des Grossen Rates Der Präsident: Dr. Hans Frei Die Sekretäre: Peter Emmenegger, Kurt Stalder
-
-<sup>111</sup> <sup>Das Gesetz wurde am 22. Juli 1972 im Kantonsblatt veröffentlicht (K 1972 1115). Die Referendums-</sup> frist lief am 20. September 1972 unbenützt ab (K 1972 1110, 1592 und 1656).
+##### § 222 <a id="art-222"></a>
