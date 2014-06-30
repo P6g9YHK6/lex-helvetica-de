@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [0.632.311.231](0.632.311.231%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Republik%20Albanien%20%282009%29.md) | Freihandelsabkommen vom 17. Dezember 2009 zwischen den EFTA-Staaten und der Republik Albanien (mit Anhängen und Prot.) |  | 2010-11-01 | 2011-10-04 ([AS 2011 4561](https://fedlex.data.admin.ch/eli/oc/2011/642)) |
 | [0.632.311.231.1](0.632.311.231.1%20Landwirtschaftsabkommen%20mit%20der%20Republik%20Albanien%20%282009%29.md) | Landwirtschaftsabkommen vom 17. Dezember 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Albanien (mit Anhängen) |  | 2010-11-01 | 2010-11-01 ([AS 2010 4827](https://fedlex.data.admin.ch/eli/oc/2010/686)) |
 | [0.632.311.491](0.632.311.491%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20den%20Mitgliedstaaten%20des%20Kooperationsrates%E2%80%A6%20%282009%29.md) | Freihandelsabkommen vom 22. Juni 2009 zwischen den EFTA-Staaten und den Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten (mit Anhängen, Verständigungsprotokoll und Briefwechsel) |  | 2014-07-01 | 2014-07-01 ([AS 2014 1899](https://fedlex.data.admin.ch/eli/oc/2014/343)) |
+| [0.632.311.491.1](0.632.311.491.1%20Landwirtschaftsabkommen%20mit%20den%20GCC-Mitgliedstaaten%20%282009%29.md) | Landwirtschaftsabkommen vom 22. Juni 2009 zwischen der Schweiz und den GCC-Mitgliedstaaten (mit Anhängen) |  | 2014-07-01 | 2014-07-01 ([AS 2014 1899](https://fedlex.data.admin.ch/eli/oc/2014/343)) |
 | [0.632.312.32](0.632.312.32%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Kanada%20%28mit%20Verst%C3%A4ndigungsprotokoll%20und%20Anh%C3%A4ngen%29.md) | Freihandelsabkommen vom 26. Januar 2008 zwischen den EFTA-Staaten und Kanada (mit Verständigungsprotokoll und Anhängen) |  | 2009-07-01 | 2009-07-01 ([AS 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
 | [0.632.312.321](0.632.312.321%20Landwirtschaftsabkommen%20mit%20Kanada%20%282008%29.md) | Landwirtschaftsabkommen vom 26. Januar 2008 zwischen der Schweiz und Kanada (mit Anhängen) |  | 2009-07-01 | 2009-07-01 ([AS 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
 | [0.632.312.451](0.632.312.451%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Republik%20Chile%20%282003%29.md) | Freihandelsabkommen vom 26. Juni 2003 zwischen den EFTA-Staaten und der Republik Chile (mit Anhängen) |  | 2004-12-01 | 2010-11-30 ([AS 2010 5433](https://fedlex.data.admin.ch/eli/oc/2010/771)) |
