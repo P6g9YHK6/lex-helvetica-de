@@ -4,7 +4,7 @@ nr: "892a"
 title: "Sozialhilfeverordnung"
 short: "SHV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892a"
-version_date: "2013-01-01"
+version_date: "2014-07-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2005-07-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 892a Sozialhilfeverordnung 
 
-## vom 13. Juli 1990* (Stand 1. Januar 2013)
+## vom 13. Juli 1990* (Stand 1. Juli 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 30 Absatz 3, 46 Unterabsatz d, 56 Absatz 2 und 70 des Sozialhilfegesetzes vom 24. Oktober 1989[^vom_13_juli_1990_stand_1_januar_2013-1],[^vom_13_juli_1990_stand_1_januar_2013-2] auf Antrag des Gesundheits- und Sozialdepartementes,[^vom_13_juli_1990_stand_1_januar_2013-3]
+gestützt auf die §§ 30 Absatz 3, 46 Unterabsatz d, 56 Absatz 2 und 70 des Sozialhilfegesetzes vom 24. Oktober 1989[^vom_13_juli_1990_stand_1_juli_2014-1],[^vom_13_juli_1990_stand_1_juli_2014-2] auf Antrag des Gesundheits- und Sozialdepartementes,[^vom_13_juli_1990_stand_1_juli_2014-3]
 
 beschliesst:
 
-[^vom_13_juli_1990_stand_1_januar_2013-1]: SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_13_juli_1990_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210). 
-[^vom_13_juli_1990_stand_1_januar_2013-3]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2, 11, 21, 40, 42, 45, 54, 60 und 61 die Bezeichnung «Sozialdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt. 
+[^vom_13_juli_1990_stand_1_juli_2014-1]: SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_13_juli_1990_stand_1_juli_2014-2]: Fassung des Ingresses gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210). 
+[^vom_13_juli_1990_stand_1_juli_2014-3]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2, 11, 21, 40, 42, 45, 54, 60 und 61 die Bezeichnung «Sozialdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt. 
 
 ## I. Allgemeine Bestimmungen
 
@@ -482,11 +482,13 @@ Aufnahmeverbot Die bewilligungsfreie Aufnahme von Personen in Privathaushalte, H
 
 ### § 58[^art_58-1] <a id="art-58"></a>
 
-<sup>1</sup> Die Regierungsstatthalter besuchen periodisch mindestens alle vier Jahre die Alters- und Pflegeheime der Gemeinden und der Gemeindeverbände. Das Gesundheits- und Sozialdepartement kann die Regierungsstatthalter zusätzlich mit der Aufsicht über die übrigen Alters- und Pflegeheime sowie die Pflegewohnungen beauftragen. 17
+<sup>1</sup> Das Gesundheits- und Sozialdepartement übt die Aufsicht über die Alters- und Pflegeheime sowie die Pflegewohnungen aus. Diese Einrichtungen sind periodisch, mindestens alle vier Jahre, zu besuchen.
 
-<sup>2</sup> Die Regierungsstatthalter prüfen, ob die Heime und die Pflegewohnungen über eine Qualitätssicherung verfügen und sie wirksam anwenden. Sie überprüfen insbesondere die Anwendung von Zwangsmassnahmen und den Umgang mit vollständig oder teilweise urteilsunfähigen Personen. Die §§ 54 Absätze 1 und 2 sowie 57 Absätze 2–4 der Verordnung gelten sinngemäss.
+<sup>2</sup> Das Gesundheits- und Sozialdepartement prüft, ob die Heime und die Pflegewohnungen über eine Qualitätssicherung verfügen und sie wirksam anwenden. Es überprüft insbesondere die Anwendung von Zwangsmassnahmen und den Umgang mit vollständig 17
 
-[^art_58-1]: Fassung gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
+oder teilweise urteilsunfähigen Personen. Die §§ 54 Absätze 1–3 und 57 Absätze 2–4 der Verordnung gelten sinngemäss.
+
+[^art_58-1]: Fassung gemäss Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem 1. Juli 2014 (G 2014 181). 
 
 ## ...[^76-1]
 
