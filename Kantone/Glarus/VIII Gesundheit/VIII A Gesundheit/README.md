@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,3 @@
 | [VIII A/4](VIII%20A-4%20Heil-%20und%20Bet%C3%A4ubungsmittel/) | Heil- und Betäubungsmittel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VIII%20A-4%20Heil-%20und%20Bet%C3%A4ubungsmittel/VIII%20A-4-1%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Heil%E2%80%A6%20%28Vollzugsverordnung%20zu%20HMG%20und%20BetmG%29.md">VIII A/4/1</a> Vollzugsverordnung zur eidgenössischen Heil- und Betäubungsmittelgesetzgebung</details> |
 | [VIII A/5](VIII%20A-5%20Lebensmittelpolizei/) | Lebensmittelpolizei – Verkehr mit Gebrauchsgegenständen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A-5%20Lebensmittelpolizei/VIII%20A-51%20Allgemeines/">VIII A/51</a> Allgemeines (3)<br>📂 <a href="VIII%20A-5%20Lebensmittelpolizei/VIII%20A-52%20Fleisch/">VIII A/52</a> Fleisch (2)</details> |
 | [VIII A/6](VIII%20A-6%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A-6%20Krankheitsbek%C3%A4mpfung/VIII%20A-61%20Epidemien/">VIII A/61</a> Epidemien (1)<br>📂 <a href="VIII%20A-6%20Krankheitsbek%C3%A4mpfung/VIII%20A-62%20Tuberkulose/">VIII A/62</a> Tuberkulose (1)<br>📂 <a href="VIII%20A-6%20Krankheitsbek%C3%A4mpfung/VIII%20A-63%20Seuchenpolizei/">VIII A/63</a> Seuchenpolizei (1)<br>📂 <a href="VIII%20A-6%20Krankheitsbek%C3%A4mpfung/VIII%20A-64%20B%C3%A4der/">VIII A/64</a> Bäder (1)</details> |
-| [VIII A/7](VIII%20A-7%20Bestattungswesen/) | Bestattungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VIII%20A-7%20Bestattungswesen/VIII%20A-7-1%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md">VIII A/7/1</a> Verordnung über das Bestattungswesen</details> |
