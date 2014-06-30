@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2014-01-01"
+version_date: "2014-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 73a Besoldungsverordnung für das Staatspersonal 
 
-## vom 24. September 2002* (Stand 1. Januar 2014)
+## vom 24. September 2002* (Stand 1. Juli 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_januar_201-1],[^vom_24_september_2002_stand_1_januar_201-2]
+gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_juli_2014-1],[^vom_24_september_2002_stand_1_juli_2014-2]
 
 auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_januar_201-1]: SRL Nr. 51
-[^vom_24_september_2002_stand_1_januar_201-2]: Fassung des Ingresses gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014 (G 2013 254). 
+[^vom_24_september_2002_stand_1_juli_2014-1]: SRL Nr. 51
+[^vom_24_september_2002_stand_1_juli_2014-2]: Fassung des Ingresses gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014 (G 2013 254). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -76,21 +76,25 @@ Anteilmässiger Besoldungsanspruch
 
 <sup>5</sup> Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren berufliche Tätigkeit gemäss § 3 der Besoldungsordnung<sup>8</sup> nicht einer Lohnklasse zugeordnet ist.
 
-<sup>6</sup> Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal<sup>9</sup> erlässt Weisungen dazu.
+<sup>5</sup> <sup>bis</sup> Anhang 2a zu dieser Verordnung nennt die beruflichen Tätigkeiten der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons.<sup>9</sup>
 
-### § 7<sup>10</sup> <a id="art-710"></a>
+<sup>6</sup> Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal<sup>10</sup> erlässt Weisungen dazu.
 
-Lohnband Für jede Lohnklasse besteht ein Lohnband, welches sich aus den folgenden drei Lohnanteilen ergibt: a. Der Funktionsanteil berücksichtigt die Grundanforderungen der Funktion. Er entspricht dem Mindestlohn der Lohnklasse. b. Der Erfahrungsanteil berücksichtigt die nutzbare Erfahrung der Angestellten. Er beträgt maximal 22,5 Prozent des Funktionsanteils. Es bestehen 15 degressiv zunehmende Erfahrungsstufen. In der Regel erhöht sich die nutzbare Erfahrung jedes Jahr um eine Stufe. Die Erhöhung erfolgt auf denselben Zeitpunkt wie die generelle und die individuelle Lohnanpassung. Funktionsanteil und Erfahrungsanteil ergeben addiert den unteren Rand des Lohnbandes. c. Der Leistungsanteil berücksichtigt die Leistung der Angestellten und ist wie folgt definiert: Der untere Rand des Lohnbandes gemäss Unterabsatz b entspricht dem 90-Prozent-Wert des Leistungsanteils, woraus sich der 100-Prozent-Wert als mittlerer Verlauf und der obere Rand des Lohnbandes bei 110 Prozent ergeben. Die Abweichung vom mittleren Verlauf beträgt höchstens +/–10 Prozent. Die Leistung der Angestellten wird gemäss den §§ 62 ff. der Personalverordnung<sup>11</sup> beurteilt.
+### § 7<sup>11</sup> <a id="art-711"></a>
+
+Lohnband Für jede Lohnklasse besteht ein Lohnband, welches sich aus den folgenden drei Lohnanteilen ergibt: a. Der Funktionsanteil berücksichtigt die Grundanforderungen der Funktion. Er entspricht dem Mindestlohn der Lohnklasse. b. Der Erfahrungsanteil berücksichtigt die nutzbare Erfahrung der Angestellten. Er beträgt maximal 22,5 Prozent des Funktionsanteils. Es bestehen 15 degressiv zunehmende Erfahrungsstufen. In der Regel erhöht sich die nutzbare Erfahrung jedes Jahr um eine Stufe. Die Erhöhung erfolgt auf denselben Zeitpunkt wie die generelle und die individuelle Lohnanpassung. Funktionsanteil und Erfahrungsanteil ergeben addiert den unteren Rand des Lohnbandes. c. Der Leistungsanteil berücksichtigt die Leistung der Angestellten und ist wie folgt definiert: Der untere Rand des Lohnbandes gemäss Unterabsatz b entspricht dem 90-Prozent-Wert des Leistungsanteils, woraus sich der 100-Prozent-Wert als mittlerer Verlauf und der obere Rand des Lohnbandes bei 110 Prozent ergeben. Die Abweichung vom mittleren Verlauf beträgt höchstens +/–10 Prozent. Die Leistung der Angestellten wird gemäss den §§ 62 ff. der Personalverordnung<sup>12</sup> beurteilt.
 
 <sup>7</sup> <sup>Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).</sup>
 
 <sup>8</sup> <sup>SRL Nr. 73</sup><sup>. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.</sup>
 
-<sup>9</sup> <sup>Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der</sup> Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
+<sup>9</sup> <sup>Eingefügt durch Änderung vom 18. Februar 2014, in Kraft seit dem 1. Juli 2014 (G 2014 81).</sup>
 
-<sup>10</sup> <sup>Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).</sup>
+<sup>10</sup> <sup>Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der</sup> Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
 
-<sup>11</sup> <sup>SRL Nr. 52</sup><sup>. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.</sup> 4
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).</sup>
+
+<sup>12</sup> <sup>SRL Nr. 52</sup><sup>. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.</sup> 4
 
 ### Lohnfestlegung
 
@@ -406,9 +410,13 @@ Aufhebung eines Erlasses Die Besoldungsverordnung für das Staatspersonal vom 11
 
 [^art_40-1]: K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
 
-### Anhang 1
+### 15
 
-### 97
+### Anhang 1[^anhang_1-1]
+
+[^anhang_1-1]: Fassung gemäss Änderung vom 18. Februar 2014, in Kraft seit dem 1. Juli 2014 (G 2014 81).
+
+### 89
 
 ### Anhang 2[^anhang_2-1]
 
@@ -418,43 +426,23 @@ Aufhebung eines Erlasses Die Besoldungsverordnung für das Staatspersonal vom 11
 
 #### § 41 <a id="art-41"></a>
 
-15 16
-
 ## Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen
 
 ### 1. Funktionskategorien
 
-a. Allgemeine und Führungsfunktionen b. Betreuung und Beratung c. Gesundheit d. Infrastruktur, Handwerk und Technik e. Öffentliche Sicherheit
+a. Allgemeine und Führungsfunktionen b. Betreuung und Beratung c. Gesundheit d. Betrieb e. Öffentliche Sicherheit
 
 ### 2. Umschreibung der Funktionen
 
-17
+16
 
-Seite
+c. Gesundheit 45 Funktionsraster 46 Pflege- und Betreuungsassistenz 48 Pflege und Betreuung mit Fähigkeitszeugnis 50 Pflege, Betreuung und Entbindung mit Diplom 52 Pflegefachvertiefung (Pflegeexpertin/Pflegeexperte) 54 Praktische Lehrtätigkeit in der Pflege und Betreuung 56 Rettungssanität 58 Medizinische Therapie und Beratung 62 Medizinische Technik 64 Führung Sachbereich Gesundheit
 
-c. Gesundheit Funktionsraster 47 Pflege- und Betreuungsassistenz 48 Pflege und Betreuung mit Fähigkeitszeugnis 50 Pflege und Betreuung mit Diplom 52 Spezialisierte Pflege und Betreuung 54 Leitung eines Pflege- und Betreuungsbereichs 56 Praktische Lehrtätigkeit in der Pflege und Betreuung 58 Medizinische Therapie und Beratung 60 Spezialisierte medizinische Therapie und Beratung 62 Medizinische Technik 64 Gruppenleitung medizinische Therapie,Technik und Beratung 66
+d. Betrieb 67 Funktionsraster 68 Grundfunktionen Betrieb 70 Hauswirtschaft und Restauration 72 Handwerk und Technik 74 Spezialisierte handwerklich-technische Funktionen 76 Führung Betrieb
 
-d. Infrastruktur, Handwerk und Technik Funktionsraster 69 Assistenzfunktionen Hauswirtschaft und Restauration 70 Hauswirtschaft und Restauration 72 Gruppenleitung Hauswirtschaft 74 Leitung Hauswirtschaft und Küche 76 Assistenzfunktionen Handwerk und Technik 78 Handwerk und Technik 80 Leitung Handwerk und Technik 82 Technische Sachbearbeitung 84
+e. Öffentliche Sicherheit 79 Funktionsraster 80 Allgemeiner Polizeidienst 82 Spezialisierter Polizeidienst 84 Führung Einsatzgruppe Polizei 86 Führung Teilbereich Polizei 17
 
-e. Öffentliche Sicherheit Funktionsraster 87 Allgemeiner Polizeidienst 88 Leitung Dienst- oder Fachgruppe Polizei 90 Spezialisierter Polizeidienst 92 Leitung Teilbereich Polizei 94
-
-<sup>18</sup>
-
-<sup>17</sup>
-
-<sup>16</sup>
-
-<sup>15</sup>
-
-<sup>14</sup>
-
-<sup>13</sup>
-
-<sup>12</sup>
-
-<sup>11</sup>
-
-<sup>10</sup>
+10 11 12 13 14 15 16 17  18
 
 <sup>9</sup>
 
@@ -468,52 +456,33 @@ e. Öffentliche Sicherheit Funktionsraster 87 Allgemeiner Polizeidienst 88 Leitu
 
 <sup>4</sup>
 
-Funktionsgruppe
-
 <sup>3</sup>
 
 <sup>2</sup>
 
-<sup>1</sup>
+Klassen [^2_umschreibung_der_funktionen-1] 10-13   <sup>10-13</sup> <sup>13-15</sup> <sup>13-16</sup> 10-13
 
-Klassen Legende 10-13 <sup>10-13</sup> <sup>10-13</sup> <sup>13-16</sup> <sup>13-16</sup> <sup>15-18</sup> 7-10 <sup>7-10</sup> <sup>7-10</sup> <sup>7-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> <sup>8-10</sup> 1-4 <sup>1-4</sup> <sup>2-4</sup> <sup>2-5</sup> <sup>4-5</sup> <sup>4-7</sup> <sup>4-7</sup> <sup>4-7</sup> <sup>5-6</sup> <sup>5-8</sup> <sup>5-8</sup> <sup>5-8</sup> <sup>5-8</sup> <sup>5-8</sup> <sup>6-8</sup>
+| 7-10 | 7-10 | 8-10 8-10 | 8-11 |
+|---|---|---|---|
+| 7-10 | 8-10 |
+| 7-10  7-10 | 8-10 8-10 |
+| 1-4   2-5 | 4-5 4-7 4-7 | 5-8 5-8 5-8 |
+| 2-5 | 5-7 | 5-8 6-8 5-9 7-9 |
 
-FG Funktionsraster: alle Funktionskategorien Gruppenleitung medizinische Therapie, Technik und Beratung Funktionsraster: <sup>alle Funktionskategorien</sup> Führungsfunktionen mit spezialisierter Fachbearbeitung Assistenzfunktionen Hauswirtschaft und Restauration Praktische Lehrtätigkeit in der Pflege und Betreuung Spezialisierte medizinische Therapie und Beratung Führungsfunktionen mit mehreren Fachbereichen Leitung eines Pflege- und Betreuungsbereichs Assistenzfunktionen Handwerk und Technik <sup>Pflege und Betreuung mit Fähigkeitszeugnis</sup> Leitung Dienst- oder Fachgruppe Polizei Medizinische Therapie und Beratung Spezialisierte Pflege und Betreuung Leitung spezialisierter Fachbereich Leitung Hauswirtschaft und Küche Mitarbeit Betreuung und Beratung Pflege- und Betreuungsassistenz <sup>Pflege und Betreuung mit Diplom</sup> Hauswirtschaft und Restauration
+Funktionsraster: alle Funktionskategorien Praktische Lehrtätigkeit in der Pflege und Betreuung <sup>Pflegefachvertiefung (Pflegeexpertin/Pflegeexperte)</sup> Spezialisierte handwerklich-technische Funktionen Pflege, Betreuung und Entbindung mit Diplom Pflege und Betreuung mit Fähigkeitszeugnis Medizinische Therapie und Beratung Hochspezialisierte Fachbearbeitung   <sup>Führung spezialisierter Fachbereich</sup> Mitarbeit Betreuung und Beratung Pflege- und Betreuungsassistenz <sup>Führung Sachbereich Gesundheit</sup> Hauswirtschaft und Restauration Spezialisierte Fachbearbeitung Führung Einsatzgruppe Polizei III/II  Spezialisierter Polizeidienst <sup>Führung Teilbereich Polizei</sup> Allgemeiner Polizeidienst Grundfunktionen Betrieb Administrative Mitarbeit <sup>Handwerk und Technik</sup>
 
-| Gruppenleitung Hauswirtschaft | Leitung Handwerk und Technik | Spezialisierte Fachbearbeitung |
+| Medizinische Technik | Führung Sachbereich | Führung Fachbereich |
 |---|---|---|
 
-Technische Sachbearbeitung Spezialisierter Polizeidienst Leitung Teilbereich Polizei Allgemeiner Polizeidienst Handwerk und Technik Medizinische Technik
+Betreuungsassistenz Sachbearbeitung <sup>Fachbearbeitung</sup> <sup>Sozialpädagogik</sup> Führung Betrieb Rettungssanität Sozialarbeit Funktion
 
-| Betreuungsassistenz | Leitung Sachbereich | Leitung Fachbereich |
-|---|---|---|
-| Sachbearbeitung | Sozialpädagogik | Fachbearbeitung |
+FG III   <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> II   <sup>II</sup> <sup>II</sup> II  <sup>II</sup> 18 19
 
-Büroassistenz Sozialarbeit Funktion FG I
-
-FG <sup>I/(II)</sup> III <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>II</sup> <sup>II</sup> <sup>II</sup> <sup>II</sup> <sup>I</sup> 19
-
-<sup>18</sup>
-
-<sup>17</sup>
-
-<sup>16</sup>
-
-<sup>15</sup>
-
-<sup>14</sup>
-
-<sup>13</sup>
-
-<sup>12</sup>
-
-<sup>11</sup>
-
-<sup>10</sup>
+10 11 12 13 14 15 16 17  18
 
 <sup>9</sup>
 
-<sup>8</sup>
+<sup>8</sup> Funktionsraster: a. Allgemeine Funktionen und Führungsfunktionen
 
 <sup>7</sup>
 
@@ -523,672 +492,672 @@ FG <sup>I/(II)</sup> III <sup>III</sup> <sup>III</sup> <sup>III</sup> <sup>III</
 
 <sup>4</sup>
 
-Funktionsraster: a. Allgemeine und Führungsfunktionen
-
 <sup>3</sup>
 
 <sup>2</sup>
 
-<sup>1</sup>
+Klassen [^2_umschreibung_der_funktionen-2]
 
-Funktionsraster: <sup>a. Allgemeine und Führungsfunktionen</sup> Klassen
-
-| 10-13 | 10-13 | 13-16 | 13-16 | 15-18 |
-|---|---|---|---|---|
+| 10-13 | 13-15 | 10-13 | 13-16 |
+|---|---|---|---|
 | 8-10 | 7-10 |
 | 2-5 | 5-8 |
+| Hochspezialisierte Fachbearbeitung | Führung spezialisierter Fachbereich |
 
-Führungsfunktionen mit spezialisierter Fachbearbeitung Führungsfunktionen mit mehreren Fachbereichen Leitung spezialisierter Fachbereich Spezialisierte Fachbearbeitung Leitung Sachbereich <sup>Leitung Fachbereich</sup> Sachbearbeitung <sup>Fachbearbeitung</sup> Büroassistenz Funktion
-
-I/(II) FG
-
-| III | III | III | II | III | II | II | I |
-|---|---|---|---|---|---|---|---|
-
-20
-
-Funktionskette Büroassistenz
-
-Lohnklasse 2 Lohnklasse 3
-
-Aufgaben: Aufgaben:
-
-Ausführung einfacher administrativer Wie LK 2, jedoch zusätzlich: Routinearbeiten nach konkreten – Erledigung von einfacher Korres- Anweisungen wie: pondenz nach Vorlage
-
-- Ablage von Dokumenten – Erledigung von einfachen Anfragen
-- Kopieren von Dokumenten – Erteilung von einfachen Auskünften
-- Erledigung von einfachen Sortier-, – Erfassen von Daten Zusammentrag- und Versandarbeiten
-- Holen und Bringen von Postsendungen
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Ausbildung und Einarbeitung, Wie LK 2, jedoch zusätzlich:
-
-<sup>1</sup> ⁄<sup>2</sup> Jahr – Ausbildung und Einarbeitung,
-
-- gewisse Praxiskenntnisse 1[^2_umschreibung_der_funktionen-1]⁄<sup>2</sup> Jahre
-- gewisse Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Abteilung
-
-Besonderes: Besonderes:
-
-- gewisse psychische Beanspruchung Wie LK 2, jedoch zusätzlich:
-- gewisse physische Beanspruchung – gewisse Beanspruchung der Sinnes-
-- teilweise leicht erschwerende organe Umgebungseinflüsse 21
-
-Lohnklasse 4 Lohnklasse 5
-
-Aufgaben: Aufgaben:
-
-Ausführung unterschiedlicher admini- Wie LK 4, jedoch zusätzlich: strativer Tätigkeiten nach konkreten – Erledigung von Korrespondenz Anweisungen: nach Kurzangaben
-
-- Erledigung von Korrespondenz – Ausfertigung von Berichten nach Vorlage und einfachen – Wahrnehmung organisatorischer Anfragen und/oder Schreiben von Tätigkeiten gleichartigen Schriftstücken – Erteilung unterschiedlichster Aus- (z.B. Bewilligungen) künfte und teilweise Beratung
-- Erteilung von Auskünften (telefonisch/am Schalter) sowie
-- Verwaltung von Dokumenten, Erledigung der dazugehörenden Ablagen, Registraturen, Dateien, administrativen Tätigkeiten Büromaterial usw.
-- Wahrnehmung einfacher organisatorischer Tätigkeiten
-- Postöffnung und -verteilung
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Kaufmann oder Kauffrau Basisaus- Wie LK 4, jedoch zusätzlich: bildung (Profil B) oder gleichwertige – erhebliche Praxiskenntnisse Ausbildung (z.B. Handelsschule) – gute Kenntnisse der Prozesse und
-- erweiterte Praxiskenntnisse Abläufe vorwiegend innerhalb der
-- erhebliche Kenntnisse der Prozesse Abteilung und Abläufe vorwiegend innerhalb der Abteilung
-
-Besonderes: Besonderes:
-
-- gewisse Beanspruchung der Sinnes- wie LK 4 organe 22
-
-Funktionskette Sachbearbeitung
-
-Lohnklasse 5 Lohnklasse 6
-
-Aufgaben: Aufgaben:
-
-Wahrnehmung ausführender Aufgaben Wie LK 5, jedoch zusätzlich: unter Vorgabe eines engen Rahmens in Wahrnehmung teilweise dispositiver einem kleinen Sachbereich: Aufgaben unter Vorgabe eines engen
-
-- Erledigung von Korrespondenz Rahmens in einem Sachbereich:
-- Wahrnehmung organisatorischer – Erledigung anspruchsvoller Korres- und administrativer Tätigkeiten pondenz (z.B. auch Protokolle,
-- Erledigung von einfachen Aufgaben anspruchsvolle Aktennotizen usw.) in Spezialbereichen (z.B. Rech- – Erledigung von Aufgaben in nungswesen, Personalwesen, Spezialbereichen (z.B. Rechnungs- Informatik usw.) wesen, Personalwesen, Informatik
-- Erteilung unterschiedlicher usw.) Auskünfte und teilweise Beratung – anspruchsvolle Layouts von (telefonisch/am Schalter) Dokumenten
-- fachliche Weisungsbefugnis
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Kaufmann oder Kauffrau erweiterte Wie LK 5, jedoch zusätzlich: Ausbildung (Typ E), Informatik- – erweiterte Praxiskenntnisse lehre, Berufsmatura oder vergleich- – erhebliche Kenntnisse der Prozesse bares Handelsdiplom und Abläufe innerhalb der Dienst-
-- gewisse Praxiskenntnisse stelle
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle
-- gewisse Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes:
-
-- gewisse Beanspruchung der Sinnes- wie LK 5 organe 23
-
-Lohnklasse 7 Lohnklasse 8
-
-Aufgaben: Aufgaben:
-
-Wahrnehmung ausführender und Wie LK 7, jedoch zusätzlich: teilweise dispositiver Aufgaben unter Wahrnehmung vorwiegend dispositiver Vorgabe von klaren Richtlinien in Aufgaben unter Vorgabe von klaren einem grossen Sachbereich: Richtlinien in einem grossen Sach-
-
-- Bearbeitung eines Sachbereichs mit bereich: entsprechender Beratung mit – Erteilung umfassender Auskünfte anspruchsvolleren und unterschied- – Beratung im Sachbereich mit lichen Fragestellungen anspruchsvollen Fragestellungen
-- selbständige Erledigung anspruchs- – Mitarbeit in einfachen Projekten voller Korrespondenz und/oder Aufgaben in Spezialbereichen (z.B. Rechnungswesen, Personalwesen, Informatik usw.)
-- sehr anspruchsvolle Layouts von Dokumenten
-- Wahrnehmung umfassender organisatorischer Tätigkeiten
-- fachliche Weisungsbefugnis
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Kaufmann oder Kauffrau erweiterte Wie LK 7, jedoch zusätzlich: Kenntnisse (Typ E) oder vergleich- – hohe Praxiskenntnisse bares Handelsdiplom
-- Zusatzausbildung im Spezialbereich (z.B. Finanz-/Rechnungswesen, Personalwesen, Marketing, Informatik usw.)
-- erhebliche Praxiskenntnisse
-- gute Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle
-- erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes: 24
-
-Funktionskette Fachbearbeitung
-
-Lohnklasse 8 Lohnklasse 9
-
-Aufgaben: Aufgaben:
-
-Wahrnehmung dispositiver Aufgaben Wie LK 8, jedoch: unter Vorgabe von unter Vorgabe von klaren Richtlinien in vorwiegend generellen Richtlinien in einem Fachbereich mit mehreren Sach- einem Fachbereich: bereichen: – Führen von Verhandlungen
-
-- Bearbeitung eines Fachbereichs mit – Erteilung sehr anspruchsvoller entsprechender Beratung mit Auskünfte anspruchsvollen Fragestellungen – Ermessensentscheide
-- Erteilung anspruchsvoller Auskünfte und Erledigung schwieriger Abklärungen in einem Fachbereich
-- Abfassen von Berichten und Bereitstellen von entsprechenden Entscheidungsgrundlagen
-- Mitarbeit in Projekten
-- gewisse Führungsunterstützung (Assistenzfunktion) für die Leitung einer Abteilung oder Dienststelle
-- fachliche Weisungsbefugnis
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Kaufmann oder Kauffrau erweiterte Wie LK 8, jedoch zusätzlich: Ausbildung (Profil E), Informatik- – erhebliche Praxiskenntnisse lehre, Berufsmatura oder vergleich- – sehr gute Kenntnisse der Prozesse bares Handelsdiplom und Abläufe vorwiegend innerhalb
-- vertiefte Zusatzausbildung im der Dienststelle Spezialbereich (wie z.B. Finanz-/ Rechnungswesen, Personalwesen, Marketing, Informatik usw.)
-- erweiterte Praxiskenntnisse
-- gute Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Dienststelle
-- erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes: 25
-
-Lohnklasse 10
-
-Aufgaben:
-
-Wahrnehmung dispositiver und teilweise konzeptioneller Aufgaben unter Vorgabe von klar definierten Zielen:
-
-- Erstellen von anspruchsvollen Vorlagen für Beschlüsse und Botschaften oder erledigen anspruchsvoller Aufgaben im Spezialbereich
-- erhebliche Führungsunterstützung (Assistenzfunktion) für die Leitung einer Abteilung oder Dienststelle (z.B. Controlling)
-- Führen von Verhandlungen
-- Ermessensentscheide
-- Mitarbeit bei der Erarbeitung von Konzepten im Fachbereich
-- fachliche Weisungsbefugnis
-
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
-
-- Kaufmann oder Kauffrau erweiterte Ausbildung (Profil E), Informatiklehre, Berufsmatura oder vergleichbares Handelsdiplom
-- vertiefte Zusatzausbildung im Spezialbereich (wie z.B. Finanz-/ Rechnungswesen, Personalwesen, Marketing, Informatik usw.)
-- hohe Praxiskenntnisse
-- sehr gute Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Dienststelle
-- erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: 26
-
-Funktionskette Spezialisierte Fachbearbeitung
-
-Lohnklasse 10 Lohnklasse 11
-
-Aufgaben: Aufgaben:
-
-Wahrnehmung dispositiver und teil- Wie LK 10, jedoch zusätzlich: weise konzeptioneller Aufgaben unter – Erarbeitung anspruchsvoller Vorgabe von generellen Richtlinien Berichte oder Grundlagen (z.B. im bzw. klar definierten Zielen in einem Rechtsetzungsbereich) Fachbereich mit mehreren Sach- – anspruchsvolle Beratung,Ausbereichen: kunftserteilung und Verhandlung im
-
-- Bearbeitung eines Fachbereichs mit Fachbereich mit komplexen Frageanspruchsvoller Beratung,Aus- stellungen kunftserteilung und Verhandlungen – Mitarbeit bei Expertisen mit sehr anspruchsvollen Frage- – Mitarbeit in komplexen Fachstellungen projekten
-- Erstellen von anspruchsvollen Berichten (z.B. Mitberichte, Vernehmlassungen, Stellungnahmen,Analysen,Weisungen)
-- Erstellen von Sachvorlagen (Regierungsrat, Grosser Rat)
-- Mitarbeit in Fachprojekten
-- hohe Führungsunterstützung für die Leitung einer Abteilung oder Dienststelle
-- fachliche Weisungsbefugnis
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Hochschul-, Fachhochschulaus- Wie LK 10, jedoch zusätzlich: bildung oder Höherer Fach- – erhebliche Praxiskenntnisse prüfungsabschluss mit Zusatzwissen – erhebliche Kenntnisse der Prozesse
-- erweiterte Praxiskenntnisse und Abläufe innerhalb des Departe-
-- gewisse Kenntnisse der Prozesse ments und Abläufe innerhalb des Departe- – erhebliche Wissensaktualisierung ments (für Informatikfunktionen)
-- erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes: 27
-
-Lohnklasse 12 Lohnklasse 13
-
-Aufgaben: Aufgaben:
-
-Wahrnehmung mehrheitlich konzep- Wie LK 12, jedoch zusätzlich: tioneller Aufgaben unter Vorgabe – Mitarbeit in komplexen, departebereits generell definierter Ziele in mentsübergreifenden Projekten einem bzw. mehreren Fachbereichen: – Bearbeitung von komplexen
-
-- Bearbeitung von sehr anspruchs- departementsübergreifenden vollen, teilweise fachübergreifenden Aufgaben Aufgaben – Führen von schwierigen Verhand-
-- anspruchsvolle Beratung,Aus- lungen kunftserteilung und Verhandlung im – Erstellen von komplexen Entschei- Fachbereich mit komplexen Frage- dungsgrundlagen von grosser Tragstellungen weite
-- Erarbeitung von Expertisen
-- Mitarbeit in komplexen, z.T. departementsübergreifenden Projekten
-- sehr hohe Führungsunterstützung für die Leitung einer Abteilung oder Dienststelle
-- fachliche Weisungsbefugnis
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Hochschul-, Fachhochschulaus- Wie LK 12, jedoch zusätzlich: bildung oder Höherer Fach- – sehr hohe Praxiskenntnisse prüfungsabschluss mit Zusatzwissen – sehr gute Kenntnisse der Prozesse
-- hohe Praxiskenntnisse und Abläufe innerhalb des Departe-
-- gute Kenntnisse der Prozesse und ments sowie z.T. verwaltungsweit Abläufe innerhalb des Departements
-- hohe Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes: 28
-
-Funktionskette Leitung Sachbereich
-
-Lohnklasse 7 Lohnklasse 8
-
-Aufgaben: Aufgaben:
-
-Leitung eines kleinen Sachbereichs mit Wie LK 7, jedoch zusätzlich: vorwiegend ausführenden, jedoch – Leitung eines kleinen Sachbereichs teilweise dispositiven Aufgaben unter mit ausführenden, jedoch vor- Angabe von klaren Richtlinien: wiegend dispositiven Aufgaben
-
-- Wahrnehmung von Aufgaben aus – Erledigung von Aufgaben in dem Bereich der Sachbearbeitung Spezialbereichen
-- Wahrnehmung organisatorischer – gewisse Führungsunterstützung für und administrativer Tätigkeiten die Leitung einer Abteilung oder
-- Erledigung von einfacheren Dienststelle Aufgaben in Spezialbereichen – Mitarbeit in einfachen Projekten (z.B. Rechnungswesen, Personalwesen, Informatik usw.)
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Kaufmann oder Kauffrau erweiterte Wie LK 7, jedoch zusätzlich: Ausbildung (Profil E), Informatik- – hohe Praxiskenntnisse lehre, Berufsmatura oder vergleich- – gute Kenntnisse der Prozesse und bares Handelsdiplom Abläufe innerhalb der Dienststelle
-- Zusatzausbildung im Sachbereich und in Führung
-- erhebliche Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle
-- gewisse Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes: 29
-
-Lohnklasse 9 Lohnklasse 10
-
-Aufgaben: Aufgaben:
-
-Leitung eines grossen Sachbereichs mit Wie LK 9, jedoch zusätzlich: vorwiegend dispositiven Aufgaben Leitung eines grossen Sachbereichs mit unter Angabe von klaren Richtlinien: dispositiven und teilweise konzeptio-
-
-- Wahrnehmung von anspruchsvollen nellen Aufgaben unter Angabe von Aufgaben aus dem Bereich der generellen Richtlinien: Sachbearbeitung – Erledigung von anspruchsvollen
-- Leitung von Teilprojekten organisatorischen Tätigkeiten
-- gewisse Führungsunterstützung für – Leitung von Teilprojekten oder die Leitung einer Abteilung oder kleinen Projekten Dienststelle – erhebliche Führungsunterstützung für die Leitung einer Abteilung oder Dienststelle
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Kaufmann oder Kauffrau erweiterte Wie LK 9, jedoch zusätzlich: Ausbildung (Profil E), Informatik- – sehr hohe Praxiskenntnisse lehre, Berufsmatura oder vergleich- – sehr gute Kenntnisse der Prozesse bares Handelsdiplom und Abläufe innerhalb der
-- Zusatzausbildung im Spezialbereich Dienststelle (z.B. Finanz-/Rechnungswesen, Personalwesen, Marketing usw.)
-- Führungsausbildung
-- hohe Praxiskenntnisse
-- gute Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle
-- erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes: 30
-
-Funktionskette Leitung Fachbereich
-
-Lohnklasse 10 Lohnklasse 11
-
-Aufgaben: Aufgaben:
-
-Leitung eines Fachbereichs mit mehre- Wie LK 10, jedoch: ren Sachbereichen mit vorwiegend – Leitung eines Fachbereichs mit dispositiven Aufgaben unter Vorgabe dispositiven und teilweise konzepgenereller Richtlinien bzw. klar tionellen Aufgaben definierten Zielen: – Wahrnehmung von anspruchsvollen
-
-- Wahrnehmung von Aufgaben aus Aufgaben aus dem Bereich der dem Bereich der Fachbearbeitung Fachbearbeitung
-- Leitung von kleinen Projekten oder – Leitung von Projekten Leitung von Teilprojekten – erhebliche Führungsunterstützung
-- gewisse Führungsunterstützung für für die Leitung einer Abteilung oder die Leitung einer Abteilung oder Dienststelle Dienststelle
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Fachhochschulausbildung oder Wie LK 10, jedoch zusätzlich: Höherer Fachprüfungsabschluss mit – erhebliche Praxiskenntnisse entsprechenden Kenntnissen – gute Kenntnisse der Prozesse und
-- Führungskenntnisse Abläufe innerhalb des Departe-
-- erweiterte Praxiskenntnisse ments
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb des Departements
-- erhebliche Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes: 31
-
-Lohnklasse 12 Lohnklasse 13
-
-Aufgaben: Aufgaben:
-
-Leitung eines Fachbereichs mit dispo- Wie LK 12, jedoch: sitiven und konzeptionellen Aufgaben – Leitung eines Fachbereichs mit unter Vorgabe genereller Richtlinien dispositiven, jedoch vor allem kon- bzw. klar definierten Zielen: zeptionellen Aufgaben
-
-- Wahrnehmung von Aufgaben aus – Leitung von komplexen Projekten der spezialisierten Fachbearbeitung – hohe Führungsunterstützung für die
-- Leitung von Projekten Leitung einer Dienststelle
-- erhebliche Führungsunterstützung für die Leitung einer Dienststelle
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Hochschul-, Fachhochschulausbil- Wie LK 12, jedoch zusätzlich: dung oder Höherer Fachprüfungs- – sehr hohe Praxiskenntnisse abschluss mit entsprechenden – sehr gute Kenntnisse der Prozesse Kenntnissen und Abläufe innerhalb des Departe-
-- Führungs- und Projektmanagement- ments sowie z.T. verwaltungsweit kenntnisse
-- hohe Praxiskenntnisse
-- gute Kenntnisse der Prozesse und Abläufe innerhalb des Departements
-- hohe Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes: 32
-
-Funktionskette Leitung spezialisierter Fachbereich
-
-Lohnklasse 13 Lohnklasse 14
-
-Aufgaben: Aufgaben:
-
-Leitung eines anspruchsvollen Fach- Wie LK 13, jedoch: bereichs mit mehreren Sachbereichen Leitung eines anspruchsvollen Fachmit dispositiven, jedoch vorwiegend bereichs mit vorwiegend konzeptiokonzeptionellen Aufgaben unter Vor- nellen Aufgaben unter Vorgabe von gabe von klar definierten Zielen: generell definierten Zielen:
-
-- Wahrnehmung von Aufgaben vor- – Leitung von komplexen, wiegend aus dem Bereich der z.T. departementsübergreifenden spezialisierten Fachbearbeitung Projekten
-- Übernahme der Verantwortung für – Wahrnehmung von Koordinationsdie Zielerreichung im übertragenen und Controllingaufgaben bei Exper- Bereich tisen
-- Vertretung des Fachbereichs in der Öffentlichkeit
-- Leitung von komplexen Projekten
-- hohe Führungsunterstützung für die Leitung einer Dienststelle oder eines Departements
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Hochschul-, Fachhochschulausbil- Wie LK 13, jedoch zusätzlich: dung oder Höherer Fachprüfungs- – gute Kenntnisse der Prozesse und abschluss mit entsprechenden Abläufe verwaltungsweit Kenntnissen
-- Führungs- und/oder Projektmanagementkenntnisse
-- hohe Praxiskenntnisse
-- gute Kenntnisse der Prozesse und Abläufe innerhalb des Departements
-- hohe Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes: 33
-
-Lohnklasse 15 Lohnklasse 16
-
-Aufgaben: Aufgaben:
-
-Leitung eines komplexen Fachbereichs Wie LK 15, jedoch: mit konzeptionellen Aufgaben unter – Leitung von departementsüber- Vorgabe von generell definierten greifenden und z.T. überkantonalen Zielen: Projekten
-
-- Leitung von departementsüber- – Übernahme von konzeptionellen greifenden Projekten Aufgaben unter Vorgabe von bereits
-- Mitwirkung bei der Strategie- qualitativ formulierten Zielen planung
-- sehr hohe Führungsunterstützung für die Leitung eines Departements
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Hochschul-, Fachhochschulausbil- Wie LK 15, jedoch zusätzlich: dung oder Höherer Fachprüfungs- – sehr hohe Praxiskenntnisse abschluss mit entsprechenden – sehr gute Kenntnisse der Prozesse Kenntnissen und Abläufe z.T. über die kantonale
-- Zusatzausbildung (z.B. Nachdiplom- Verwaltung hinaus studium Führung, Projektmanagement)
-- hohe Praxiskenntnisse
-- gute Kenntnisse der Prozesse und Abläufe verwaltungsweit
-- sehr hohe Wissensaktualisierung notwendig (Informatikfunktionen)
-
-Besonderes: Besonderes: 34
-
-Funktionskette Führungsfunktionen mit spezialisierter Fachbearbeitung
-
-Lohnklasse 13 Lohnklasse 14
-
-Aufgaben: Aufgaben:
-
-Leitung eines Fachbereichs mit vorwie- Wie LK 13, jedoch: gend konzeptionellen Aufgaben unter – Übernahme von konzeptionellen Vorgabe von klar definierten Zielen: Aufgaben unter Vorgabe von gene-
-
-- Erstellen von komplexen Ent- rell definierten Zielen scheidungsgrundlagen von grosser – Koordination und Controlling bei Tragweite Expertisen
-- Erarbeitung von Expertisen – Leitung von komplexen,
-- Mitarbeit in komplexen, z.T. departementsübergreifenden z.T. departementsübergreifenden Projekten Projekten – hohe Führungsunterstützung für die
-- Leitung von komplexen Projekten Leitung einer Dienststelle oder den
-- hohe Führungsunterstützung für die Regierungsrat Leitung einer Dienststelle
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Hochschul-, Fachhochschulausbil- Wie LK 13, jedoch zusätzlich: dung oder Höherer Fachprüfungs- – hohe Praxiskenntnisse abschluss mit Zusatzwissen bzw. entsprechenden Kenntnissen (Projektmanagement)
-- erhebliche Praxiskenntnisse
-- gute Kenntnisse der Prozesse und Abläufe innerhalb des Departements
-
-Besonderes: Besonderes: 35
-
-Lohnklasse 15 Lohnklasse 16
-
-Aufgaben: Aufgaben:
-
-Leitung eines komplexen Fachbereichs Wie LK 15, jedoch: mit konzeptionellen Aufgaben unter – Übernahme von Aufgaben unter Vorgabe von generell definierten Vorgabe von qualitativ formulierten Zielen, teilweise qualitativ formulierten Zielen Zielen: – Leitung von departementsüber-
-
-- Leitung von departementsüber- greifenden Projekten, z.T. übergreifenden Projekten kantonalen Projekten
-- hohe Führungsunterstützung für – sehr hohe Führungsunterstützung den Regierungsrat für den Regierungsrat
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Hochschul-, Fachhochschulausbil- Wie LK 15, jedoch zusätzlich: dung oder Höherer Fachprüfungs- – sehr hohe Praxiskenntnisse abschluss mit Zusatzwissen bzw. ent- – sehr gute Kenntnisse der Prozesse sprechenden Kenntnissen und Abläufe verwaltungsweit,
-- vertiefte Zusatzausbildung (NDS) z.T. über die kantonale Verwaltung
-- hohe Praxiskenntnisse hinaus
-- sehr gute Kenntnisse der Prozesse und Abläufe verwaltungsweit
-
-Besonderes: Besonderes: 36
-
-Funktionskette Führungsfunktionen mit mehreren Fachbereichen
-
-Lohnklasse 15 Lohnklasse 16
-
-Aufgaben: Aufgaben:
-
-Leitung mehrerer Fachbereiche mit Wie LK 15, jedoch: konzeptionellen Aufgaben unter Vor- – Übernahme von Aufgaben unter gabe von Zielen und teilweise strate- Vorgabe von vorwiegend strategischen Vorgaben: gischen Zielen
-
-- Übernahme der Verantwortung für – Leitung grösserer Fachbereiche die Zielerreichung im übertragenen – Leitung von grossen Projekten oder Bereich Programmen
-- Leitung von Projekten – Mitarbeit in Projekten von regio-
-- Mitarbeit in fachübergreifenden naler und evtl. überregionaler Projekten Bedeutung
-- Mithilfe bei der Strategieplanung
-- teilweise Unterstützung der Exekutive
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Hochschul-, Fachhochschulausbil- Wie LK 15, jedoch zusätzlich: dung oder Höherer Fachprüfungs- – erhebliche Praxiskenntnisse in abschluss mit Zusatzwissen bzw. ent- mehreren Fachbereichen sprechenden Kenntnissen – sehr gute Kenntnisse der Prozesse
-- Ausbildung in Führung und und Abläufe innerhalb des Departe- Projektmanagement ments
-- erweiterte Praxiskenntnisse in mehreren Fachbereichen
-- gute Kenntnisse der Prozesse und Abläufe innerhalb des Departements
-
-Besonderes: Besonderes: 37
-
-Lohnklasse 17 Lohnklasse 18
-
-Aufgaben: Aufgaben:
-
-Leitung mehrerer Fachbereiche mit Wie LK 17, jedoch: konzeptionellen Aufgaben unter Vor- – Übernahme von Aufgaben unter gabe von strategischen, teilweise nur Vorgabe von qualitativen Zielen noch qualitativen Zielen: – Mitarbeit in Programmen von
-
-- Übernahme der Verantwortung für nationaler und evtl. internationaler die Zielerreichung im übertragenen Bedeutung Bereich
-- Leitung von Programmen
-- Strategie- und Zukunftsplanung
-- Unterstützung der Exekutive
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Hochschul-, Fachhochschulaus- Wie LK 17, jedoch zusätzlich: bildung oder Höherer Fach- – sehr hohe Praxiskenntnisse in prüfungsabschluss mit Zusatzwissen mehreren Fachbereichen bzw. entsprechenden Kenntnissen – sehr gute Kenntnisse der Prozesse
-- Ausbildung in Führung, Projekt- und Abläufe verwaltungsweit, management sowie Unternehmens- z.T. über die kantonale Verwaltung und Verwaltungsführung hinaus
-- hohe Praxiskenntnisse in mehreren Fachbereichen
-- sehr gute Kenntnisse der Prozesse und Abläufe verwaltungsweit
-
-Besonderes: Besonderes: 38
-
-<sup>18</sup>
-
-<sup>17</sup>
-
-<sup>16</sup>
-
-<sup>15</sup>
-
-<sup>14</sup>
-
-<sup>13</sup>
-
-<sup>12</sup>
-
-<sup>11</sup>
-
-<sup>10</sup>
-
-<sup>9</sup>
-
-<sup>8</sup>
-
-<sup>7</sup>
-
-<sup>6</sup>
-
-<sup>5</sup>
-
-<sup>4</sup>
-
-<sup>3</sup>
-
-<sup>2</sup>
-
-<sup>1</sup>
-
-Klassen
-
-| Funktionsraster: b. Betreuung und Beratung | 8-10 | 8-10 |
-|---|---|---|
-| 4-5 | 5-8 |
-
-Funktionsraster: <sup>b. Betreuung und Beratung</sup> Mitarbeit Betreuung und Beratung Betreuungsassistenz Sozialpädagogik Sozialarbeit Funktion
+Spezialisierte Fachbearbeitung Administrative Mitarbeit Führung Sachbereich <sup>Führung Fachbereich</sup> Sachbearbeitung <sup>Fachbearbeitung</sup> Funktion
 
 FG
 
 | III | III | III | III |
 |---|---|---|---|
+| II | II | II |
 
-39
+II 20
+
+Funktionskette Administrative Mitarbeit
+
+Lohnklasse 2 Lohnklasse 3
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Einfache, operative und gleichartige Tätigkeiten in <sup>Wie LK 2, jedoch zusätzlich:</sup> einem eng begrenzten Aufgabengebiet. Lösungs - <sup>–</sup><sup>Erledigung einfacher Korrespondenz nach</sup> wege für Aufgaben weitgehend standardisiert vor- <sup>Vorlage</sup> gegeben. Vorgabe klarer Einzelanweisungen. <sup>–</sup><sup>Erstellen einfacher Tabellen, Statis tiken und</sup> Kaum Wechsel von Aufgaben/Themen (Routine): <sup>Ausfüllen von Formularen</sup>
+
+- <sup>Ausführen von Versandarbeiten, Botengängen,</sup> <sup>–</sup><sup>Führen von Registern, Karteien, Listen, Erfas-</sup> z.B. Holen und Bringen von Postsendungen <sup>sen von Daten</sup>
+- <sup>Erledigen von einfachen Sortier-, Zusammen-</sup> <sup>–</sup><sup>Anrufe entgegennehmen, Gesprä che an zu-</sup> trag-, Ablage-, Kopier- und Heftarbeiten <sup>ständige Stellen vermitteln</sup>
+- <sup>Erledigung einfacher Anfragen</sup>
+- <sup>Kundinnen und Besucher empfangen und</sup> anmelden
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+- <sup>Instruktion/Einführung, weniger als 1 Jahr</sup> <sup>Wie LK 2, jedoch zusätzlich:</sup>
+- <sup>berufliche Grundbildung mit eidg. Berufs-</sup> attest (EBA, 2 Jahre), z.B. Büroassistent/in EBA
+
+oder
+
+- <sup>ohne Ausbildung: mehrere Jahre Praxiserfah-</sup> rung im Fachbereich und Kenntnisse der Prozesse und Abläufe im Aufgabenbereich 21
+
+Lohnklasse 4 Lohnklasse 5
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Eher einfache, operative und weitgehend gleich- <sup>Wie LK 4, jedoch zusätzlich:</sup> artige Tätigkeiten in einem eng begrenzten Auf- <sup>–</sup><sup>Erledigung von Korrespondenz nach Kurz-</sup> gaben gebiet. Lösungswege für Aufgaben weitge- <sup>angaben</sup> hend standardisiert vorgegeben. Klar umrissener <sup>–</sup><sup>formelle Bearbeitung von Dokumenten</sup> Handlungsrahmen. Vorgabe klarer Richtlinien <sup>–</sup><sup>Ausführung organisatorischer Tätigkeiten</sup> sowie zum Teil von Einzelanweisungen. Flexibili- <sup>–</sup><sup>Erteilung unterschiedlicher Auskünfte und</sup> sierte Aufgabenerledigung bei Anfall neuer oder <sup>teilweise Beratung (telefonisch/am Schalter)</sup> zusätzlicher Aufgaben: <sup>sowie Erledigung der dazugehörenden admi-</sup>
+
+- <sup>Erledigung von Korrespondenz nach Vorlage</sup> <sup>nistrativen Tätigkeiten</sup> und einfachen Anfragen und/oder Schreiben von gleichartigen Schriftstücken (z.B. Bewilligungen)
+- <sup>Erteilung von Auskünften</sup>
+- <sup>Verwaltung von Dokumenten, Ablagen,</sup> Registraturen, Dateien, Büromaterial usw.
+- <sup>Ausführung einfacher organisatorischer Tätig-</sup> keiten
+- <sup>Postöffnung und -verteilung</sup>
+- <sup>Anrufe entgegennehmen, zuständige Stellen</sup> abklären und weiterleiten
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+- <sup>berufliche Grundbildung mit eidg. Fähigkeits-</sup> <sup>Wie LK 4, jedoch zusätzlich:</sup> zeugnis (EFZ, 3 Jahre), z.B. Kauffrau/Kauf- <sup>–</sup><sup>mehrere Jahre Praxiserfahrung nach der Aus-</sup> mann B-Profil oder gleichwertige Ausbildung <sup>bildung</sup> (z.B. Handelsschule) und mindes tens 1 Jahr <sup>–</sup><sup>sehr gute Kenntnisse der Prozesse und Abläu-</sup> Praxiserfahrung <sup>fe im Aufgabenbereich und der Schnittstellen</sup> oder ohne Ausbildung: langjährige Praxiserfahrung
+- <sup>gute Kenntnisse der Prozesse und Abläufe im</sup> Aufgabenbereich und der Schnittstellen 22
+
+Funktionskette Sachbearbeitung
+
+Lohnklasse 5 Lohnklasse 6
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Eher anspruchsvolle, verschiedenartige, operative <sup>Wie LK 5, jedoch zusätzlich:</sup> Tätigkeiten in einem überschaubaren Aufgaben- <sup>–</sup><sup>Erledigung anspruchsvoller Korres pondenz</sup> gebiet. Aufgabenstellungen eindeutig vorgegeben <sup>(z.B. anspruchsvollere Protokolle, Aktennoti-</sup> und Auswahl an Lösungswegen vorhanden. Klar <sup>zen)</sup> umrissener Handlungsrahmen. Vorgabe klarer <sup>–</sup><sup>Erledigung von Aufgaben in Spezial bereichen</sup> Richtlinien sowie zum Teil von Einzelanweisungen. <sup>(z.B. Rechnungswesen, Personalwesen, Infor-</sup> Flexibilisierte Aufgabenerledigung bei Anfall <sup>matik)</sup> neuer oder zusätzlicher Aufgaben: <sup>–</sup><sup>fachliches Anweisen betreffend einzelne</sup>
+
+- <sup>Erledigung von Korrespondenz</sup> <sup>Aufgabengebiete möglich, z.B. Anleiten von</sup>
+- <sup>Ausführung organisatorischer und administra-</sup> <sup>Lernenden</sup> tiver Tätigkeiten
+- <sup>Erledigung von einfachen Aufgaben in Spezi-</sup> albereichen (z.B. Rechnungswesen, Personalwesen, Informatik)
+- <sup>Erteilung unterschiedlicher Auskünfte und</sup> teilweise Beratung (telefonisch/am Schalter)
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+- <sup>berufliche Grundbildung (eidg. Fähig keits-</sup> <sup>Wie LK 5, jedoch zusätzlich:</sup> zeugnis EFZ, 3 Jahre, z.B. Kauffrau/Kaufmann <sup>–</sup><sup>mehrere Jahre Praxiserfahrung</sup> M-Profil oder E-Profil) und mindes tens 1 Jahr <sup>–</sup><sup>gute Kenntnisse der Prozesse und Abläufe im</sup> Praxiserfahrung und Kenntnisse der Prozesse <sup>Sachbereich und der Schnittstellen</sup> und Abläufe im Sachbereich und der Schnittstellen
+
+oder
+
+- <sup>berufliche Grundbildung (eidg. Fähigkeits-</sup> zeugnis EFZ, 4 Jahre, z.B. Informatik/Mediamatik) ohne Praxiserfahrung 23
+
+Lohnklasse 7 Lohnklasse 8
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Eher anspruchsvolle, verschiedenartige, operative <sup>Wie LK 7, jedoch Übernahme von Aufgaben, die</sup> und teilweise vernetzte Tätigkeiten in einem brei- <sup>nur wenigen übertragen sind, wie beispielsweise:</sup> teren Aufgabengebiet. Aufgabenstellungen mehr- <sup>–</sup><sup>selbständiges Disponieren und Erledigen von</sup> heitlich vorgegeben und Auswahl an Lösungs- <sup>anspruchsvolleren Aufgaben in Spezialberei-</sup> wegen in der Regel vorhanden. Klar umrissener <sup>chen im Vergleich zu LK 7 (z.B. Rechnungs-</sup> Handlungsrahmen. Vorgabe klarer Richtlinien so- <sup>wesen, Personalwesen, Informatik)</sup> wie zum Teil von Einzelanweisungen. Flexibilisier- <sup>–</sup><sup>Erteilung umfassender Auskünfte</sup> te Aufgabenerledigung bei Anfall neuer oder zu- <sup>–</sup><sup>Beratung mit anspruchsvollen und unter-</sup> sätzlicher Aufgaben: <sup>schiedlichen Fragestellungen</sup>
+
+- <sup>selbständiges Disponieren und Erledigen von</sup> <sup>–</sup><sup>fachliches Anweisen von Mitarbeitenden im</sup> Aufgaben in Spezialbereichen (z.B. Rech- <sup>zugeteilten Aufgabengebiet</sup> nungswesen, Personalwesen, Informatik)
+- <sup>Beratung mit unterschiedlichen Fragestellun-</sup> gen
+- <sup>anspruchsvolle organisatorische Tätigkeiten</sup> (z.B. Sitzungen mit verschiedenen externen Teilnehmenden, grössere Anlässe organisieren, Aufbau von internen Ablagesystemen)
+- <sup>gegebenenfalls fachliches Anweisen von Mit-</sup> arbeitenden im zugeteilten Aufgabengebiet
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+- <sup>berufliche Grundbildung (eidg. Fähigkeits-</sup> <sup>Wie LK 7, jedoch zusätzlich:</sup> zeugnis EFZ, 4 Jahre, z.B. Informatik) oder er- <sup>–</sup><sup>langjährige Praxiserfahrung</sup> weiterte/komplexere berufliche Grundbildung (eidg. Fähigkeitszeugnis EFZ, 3 Jahre, z.B. Kauffrau/Kaufmann, M-Profil oder E-Profil)
+- <sup>Zusatzausbildung im Spezialbereich, z.B.</sup> Sachbearbeiter/in Rechnungswesen, Personal
+- <sup>mehrere Jahre Praxiserfahrung</sup>
+- <sup>sehr gute Kenntnisse der Prozesse und Abläu-</sup> fe im Sachbereich und der Schnittstellen 24
+
+Funktionskette Fachbearbeitung
+
+Lohnklasse 8 Lohnklasse 9
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Anspruchsvolle, verschiedenartige, operative und <sup>Wie LK 8, jedoch zusätzlich:</sup> teilweise vernetzte Tätigkeiten in einem breiteren <sup>–</sup><sup>ganzheitliche und selbstverantwortliche Bear-</sup> Aufgabengebiet. Aufgabenstellungen mehrheitlich <sup>beitung des zugewiesenen Aufgabengebiets</sup> vor-gegeben und Auswahl an Lösungswegen in der <sup>mit anspruchsvolleren Fragestellungen als in</sup> Regel vorhanden. Erheblicher Handlungsrahmen <sup>LK 8, mit entsprechenden Beratungen und</sup> begrenzt durch Vorgabe konkreter Ziele und/oder <sup>Abklärungen</sup> genereller Richtlinien. Kaum Einzelanweisungen. <sup>–</sup><sup>Ermessensentscheide in Einzelfällen</sup> Regelmässiger Wechsel von Aufgaben/Themen <sup>(z.B. Bewilligungen)</sup> und Prioritätensetzung:
+
+- <sup>ganzheitliche und selbstverantwortliche Bear-</sup> beitung des zugewiesenen Aufgabengebiets mit anspruchsvollen Fragestellungen, Beratungen und Abklärungen.
+- <sup>Aufbereiten von Berichten und Entschei-</sup> dungsgrundlagen
+- <sup>fachliches Anweisen von Mitarbeiten den im</sup> zugeteilten Aufgabengebiet
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+- <sup>berufliche Grundbildung (eidg. Fähigkeits-</sup> <sup>Wie LK 8, jedoch zusätzlich:</sup> zeugnis EFZ, 4 Jahre, z.B. Informatik) oder er- <sup>–</sup><sup>mehrere Jahre zusätzliche Praxiserfahrung</sup> weiterte/komplexere berufliche Grundbildung <sup>–</sup><sup>gute Kenntnisse der Prozesse und Abläufe im</sup> (eidg. Fähigkeitszeugnis EFZ, 3 Jahre, z.B. <sup>Fachbereich und der Schnittstellen</sup> Kauffrau/Kaufmann M-Profil oder E-Profil)
+- <sup>Zusatzausbildung im Spezialbereich, z.B. dipl.</sup> Betriebswirtschafter/in höhere Fachschule HF, Berufsprüfung Finanz- u. Rechnungswesen
+- <sup>mehrjährige Praxiserfahrung nach der Grund-</sup> ausbildung
+- <sup>Kenntnisse der Prozesse und Abläufe im Fach-</sup> bereich und der Schnittstellen
+
+oder
+
+- <sup>Bachelor</sup> 25
+
+Lohnklasse 10
+
+Aufgaben:
+
+Anspruchsvolle, verschiedenartige, teilweise konzeptionelle sowie vernetzte Aufgaben in einem vielfältigen Aufgabengebiet, welches ein systematisches Vorgehen und eine Methodenvielfalt voraussetzt. Aufgabenstellungen mehrheitlich vorgegeben. Lösungswege sind auszuwählen, zu ergänzen oder in Analogieschlüssen herzuleiten. Erheblicher Handlungsrahmen begrenzt durch Vorgabe konkreter Ziele und/oder genereller Richtlinien. Kaum Einzelanweisungen. Regelmässiger Wechsel von Aufgaben/Themen und Prioritätensetzung:
+
+- <sup>Vorbereitung anspruchsvoller Dokumente</sup> (z.B. Beschlüsse, Entscheidungsgrundlagen)
+- <sup>Ermessensentscheide, welche hohe Fach-</sup> kenntnisse und die Berücksichtigung von divergierenden Stellungnahmen voraussetzen und Fälle beinhalten, die sich auf künftige Entscheide auswirken können
+- <sup>Vertragsverhandlungen</sup>
+- <sup>Beratung und Auskunftserteilung in fachlich</sup> sehr anspruchsvollen Fragestellungen, welche ein hohes Praxiswissen voraussetzen
+- <sup>Mitarbeit bei der Erarbeitung von Konzepten</sup> im Fachbereich
+- <sup>fachliche Weisungsbefugnis im zugeteilten</sup> Aufgabengebiet
+
+Ausbildung und Praxiserfahrung:
+
+- <sup>berufliche Grundbildung (eidg. Fähigkeits-</sup> zeugnis EFZ, 4 Jahre, z.B. Informatik) oder erweiterte/komplexere berufliche Grundbildung (eidg. Fähigkeitszeugnis EFZ, 3 Jahre, z.B. Kauffrau/Kaufmann M-Profil oder E-Profil) und vertiefte Zusatzausbildung im Spezialbereich, z.B. komplexere Berufsprüfung (z.B. Treuhänder/in) oder vergleichbare höhere Fachprüfungen in Finanz- und Rechnungswesen, Steuern
+
+oder
+
+- <sup>Bachelor mit Zusatzwissen</sup>
+
+sowie in beiden Fällen
+
+- <sup>langjährige Praxiserfahrung</sup>
+- <sup>sehr gute Kenntnisse der Prozesse und Abläu-</sup> fe im Fachbereich und der Schnittstellen 26
+
+Funktionskette Spezialisierte Fachbearbeitung
+
+Lohnklasse 10 Lohnklasse 11
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Anspruchsvolle, verschiedenartige, teilweise kon- <sup>Wie LK 10, jedoch zusätzlich:</sup> zeptionelle sowie vernetzte Aufgaben in einem <sup>–</sup><sup>Dokumente oder Grundlagen (z.B. im Recht-</sup> vielfältigen Aufgabengebiet, welches wissenschaft- <sup>setzungs-, Untersuchungs- und Rechtspre-</sup> lich-methodische Kenntnisse voraussetzt. Aufga- <sup>chungsbereich)</sup> benstellungen mehrheitlich vorgegeben. Lösungs- <sup>–</sup><sup>Mitarbeit bei Sachvorlagen und Vernehmlas-</sup> wege sind auszuwählen, zu ergänzen oder in Ana- <sup>sungen (Regierungsrat, Kantonsrat)</sup> logieschlüssen herzuleiten. Erheblicher Hand- <sup>–</sup><sup>Mitarbeit bei Expertisen und Mitberichten</sup> lungsspielraum, Handlungsrahmen begrenzt durch <sup>–</sup><sup>diagnostische, therapeutische oder beratende</sup> Vorgabe konkreter Ziele und/oder genereller <sup>Tätigkeiten auf der Basis eines anspruchsvol-</sup> Richtlinien. Regelmässiger Wechsel von Aufgaben/ <sup>len wissenschaftlichen Konzepts und gewisse</sup> Themen und Prioritätensetzung: <sup>Methodenvielfalt</sup>
+
+- <sup>Durchführen von fachlich anspruchsvollen</sup> <sup>–</sup><sup>Leitung von Fachprojekten mit erheblicher</sup> Arbeiten im Rahmen von Stellungnahmen, <sup>Komplexität und Auswirkung oder Übernah-</sup> Beurteilungen, Weisungen, wissenschaftlichen <sup>me einer Teilverantwortung in Fachprojekten</sup> Analysen und Studien usw. <sup>mit grosser Komplexität und Auswirkung</sup>
+- <sup>Beratung, Auskunftserteilung und Verhand-</sup> lungen in fachlich vielfältigen, sehr anspruchsvollen Fragestellungen, welche breite und tiefe Grundlagenkenntnisse im Fachgebiet voraussetzen
+- <sup>Übernahme einer Teilverantwortung in Fach-</sup> projekten mit erheblicher Komplexität und Auswirkung
+- <sup>fachliche Weisungsbefugnis im zugeteilten</sup> Aufgabengebiet
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+- <sup>Master (Primärmaster/konsekutiver Master)</sup> <sup>Wie LK 10, jedoch zusätzlich:</sup>
+
+oder <sup>–</sup><sup>mehrere Jahre Praxiserfahrung</sup>
+
+- <sup>gleichwertige Kombination aus Grundausbil-</sup> <sup>–</sup><sup>Kenntnisse der Prozesse und Abläufe im Fach-</sup> dung und Zusatzausbildungen mit vergleich- <sup>bereich und der übergeordneten Zusammen-</sup> barem Ausbildungsumfang und Praxiserfah- <sup>hänge</sup> rung während und/oder zwischen den Ausbil- <sup>oder</sup> dungen <sup>–</sup><sup>Master (Primärmaster/konsekutiver Master)</sup> sowie anspruchsvolle und umfangreiche Zusatzausbildung (z.B. MAS, Rechtsanwalt/ -anwältin) 27
+
+Lohnklasse 12 Lohnklasse 13
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Schwierige, verschiedenartige, konzeptionelle, teil- <sup>Wie LK 12, jedoch zusätzlich:</sup> weise strategisch relevante und stark vernetzte <sup>–</sup><sup>zusätzlicher Schwierigkeitsgrad der Aufgaben</sup> Aufgaben in einem fachlich anspruchsvollen Auf- <sup>bedingt Einsatz noch vielfältigerer Methoden</sup> gabengebiet, welches wissenschaftlich-methodi- <sup>–</sup><sup>stärkere Einbindung in für die Organisations-</sup> sche Kenntnisse voraussetzt. Aufgabenstellungen <sup>einheit strategisch relevante Aufgaben</sup> teilweise nicht eindeutig vorgegeben und Lösungs- <sup>–</sup><sup>zusätzlich erhöhte Eigenverantwortlichkeit</sup> wege sind zu ergänzen resp. in Analogieschlüssen <sup>–</sup><sup>Leitung von Fachprojekten mit grosser Kom-</sup> herzuleiten. Erheblicher Handlungsspielraum, <sup>plexität und Auswirkung oder Übernahme</sup> Handlungsrahmen begrenzt durch Vorgabe kon- <sup>einer Teilverantwortung in Fachprojekten mit</sup> kreter Ziele und/oder genereller Richtlinien. <sup>sehr grosser Komplexität und Auswirkung</sup> Regelmässiger Wechsel von Aufgaben/Themen und Prioritätensetzung:
+
+- <sup>Durchführen von fachlich anspruchsvollen</sup> Arbeiten im Rahmen von Stellungnahmen, Beurteilungen, fachlichen Entwicklungskonzepten, Weisungen, wissenschaftlichen Analysen und Studien usw.
+- <sup>diagnostische, therapeutische oder beratende</sup> Tätigkeiten auf der Basis von anspruchsvollen wissenschaftlichen Konzepten und Einsatz vielfältiger Methoden
+- <sup>Beratung, Auskunftserteilung und Verhand-</sup> lungen in komplexen Fragestellungen, welche breite und tiefe Grundlagenkenntnisse im Fachgebiet voraussetzen
+- <sup>Erarbeitung sehr anspruchsvoller Dokumente</sup> oder Grundlagen (z.B. im Rechtsetzungs-, Untersuchungs- und Rechtsprechungsbereich)
+- <sup>Erarbeitung von Expertisen und Mitberichten</sup>
+- <sup>Erstellen von Sachvorlagen (Regierungsrat,</sup> teilweise Kantonsrat) im eigenen Aufgabengebiet
+- <sup>Leitung von Fachprojekten mit erheblicher</sup> Komplexität und Auswirkung oder Übernahme einer Teilverantwortung in Fachprojekten mit grosser Komplexität und Auswirkung
+- <sup>fachliche Weisungsbefugnis im zugeteilten</sup> Aufgabengebiet
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+- <sup>Master (Primärmaster/konsekutiver Master)</sup> <sup>Wie LK 12, jedoch zusätzlich:</sup>
+
+| oder gleichwertige Kombination aus Grund- | − | weitere Zusatzausbildungen im Spezialbereich |
+|---|---|---|
+| ausbildung und Zusatzausbildungen mit ver- | − | langjährige Praxiserfahrung |
+| gleichbarem Ausbildungsumfang | − | sehr gute Kenntnisse der Prozesse und Ab- |
+
+läufe<sup>im Fachbereich und der übergeordneten</sup>
+
+- <sup>anspruchsvolle und umfangreiche Zusatzaus-</sup> bildung (z.B. MAS, Rechtsanwalt/-anwältin) <sup>Zusammenhänge</sup>
+- <sup>mehrere Jahre zusätzliche Praxiserfahrung</sup>
+- <sup>gute Kenntnisse der Prozesse und Abläufe im</sup> Fachbereich und der übergeordneten Zusammenhänge 28
+
+Funktionskette Hochspezialisierte Fachbearbeitung
+
+Lohnklasse 13 Lohnklasse 14
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Schwierige, verschiedenartige, konzeptionelle, teil- <sup>Wie LK 13, jedoch zusätzlich:</sup>
+
+| weise strategisch relevante und stark vernetzte | − | Erstellen von sehr anspruchsvollen Berichten |
+|---|---|---|
+| Aufgaben in einem fachlich anspruchsvollen Auf- | im eigenen Fachbereich (z.B. Mitberichte, Ver- |
+| gabengebiet. Aufgabenstellungen nur teilweise ein- | nehmlassungen, Stellungnahmen, Analysen, |
+| deutig vorgegeben und Lösungswege sind zu er- | Weisungen, Entscheidungsgrundlagen) in für |
+| gänzen resp. in Analogieschlüssen herzuleiten. | das Departement oder die Gesamtverwaltung |
+| Grosser Handlungsrahmen begrenzt durch Vor- | in der Regel strategisch relevanten Geschäf- |
+| gabe lediglich genereller Ziele. Hohe Flexibilität | ten |
+| durch häufigen Wechsel von Aufgaben/Themen | − | Erstellen von anspruchsvollen Sachvorlagen |
+| und Prioritätensetzung: | (Regierungsrat, Kantonsrat) von sehr grosser |
+| − | Erstellen von sehr anspruchsvollen Berichten | Tragweite |
+
+im eigenen Fachbereich (z.B. Mitberichte, Vernehmlassungen, Stellungnahmen, Analysen, Weisungen, Entscheidungsgrundlagen) von hoher Tragweite wie beispielsweise in für das Departement oder die Gesamtverwaltung teilweise strategisch relevanten Geschäften − <sup>Erstellen von anspruchsvollen Sachvorlagen</sup> im eigenen Fachbereich (Regierungsrat, Kantonsrat) − <sup>Aufgaben in vernetzten wissenschaftlichen,</sup> technischen und/oder betriebswirtschaftlichen Disziplinen mit übergeordneter Auswirkung − <sup>fachliche Weisungsbefugnis für andere wissen-</sup> schaftliche Mitarbeitende im eigenen Fachbereich aufgrund eines hohen, nicht bei vielen Personen vorhandenen Expertenwissens − <sup>Leitung von Fachprojekten mit grosser Kom-</sup> plexität und Auswirkung oder Übernahme einer Teilverantwortung in Fachprojekten mit sehr grosser Komplexität und Auswirkung
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | Master (Primärmaster/konsekutiver Master) | Wie LK 13, jedoch zusätzlich: |
+|---|---|---|
+| oder in Ausnahmefällen gleichwertige Kombi- | − | zusätzliche Praxiserfahrung auf hohem fach- |
+| nation aus Grundausbildung und Zusatzaus- | lichem Anspruchsniveau |
+| bildungen mit vergleichbarem Ausbildungs- | − | gute Kenntnisse der komplexen Prozesse und |
+| umfang | Abläufe im eigenen und den übergeordneten |
+| − | Kombination von verschiedenen anspruchs- | Fachbereichen |
+
+vollen und umfangreichen Zusatzausbildungen − <sup>langjährige Praxiserfahrung</sup> − <sup>Kenntnisse der komplexen Prozesse und</sup> Abläufe im eigenen und den übergeordneten Fachbereichen 29
+
+Lohnklasse 15
+
+Aufgaben:
+
+Einzigartige Expertenfunktion in kantonaler Verwaltung oder grosser selbständiger Organisation mit Wirkung auf die zukünftige Situation (Politik, Finanzen, Umwelt oder immaterielle Aspekte, z.B. Image). Komplexe, in erster Linie strategische, stark vernetzte und interdisziplinäre Aufgaben. Komplexe Informationsaufnahme und -verarbeitung bei der Definition der zu bearbeitenden Aufgaben sowie Erarbeitung neuer und innovativer Lösungswege. Sehr grosser Handlungsrahmen, begrenzt durch Vorgabe lediglich qualitativer Ziele. Sehr hohe Flexibilität durch unvorhersehbaren Anfall von Aufgaben, Themen und Prioritäten: − <sup>Bearbeitung eines hochspezialisierten Fach-</sup> bereichs mit äusserst anspruchsvoller Beratung und entsprechenden Verhandlungen − <sup>Erstellen von komplexen Berichten und Ex-</sup> pertisen (z.B. Stellungnahmen, Analysen, umfassende Konzepte) in für die gesamte Verwaltung strategisch relevanten Geschäften − <sup>Erarbeitung komplexer Entscheidungsgrund-</sup> lagen für den Gesamtregierungsrat oder den Kantonsrat − <sup>Erlassen von Verfügungen und Fällen von</sup> Entscheiden in komplexen Aufgabenbereichen, die oft von grosser Tragweite sind − <sup>fachliche Weisungsbefugnis aufgrund des ein-</sup> zigartigen, sonst in der Verwaltung resp. in den Organisationen nicht vorhandenen Expertenwissens (z.B. betreffend Schwerpunkte, Vorgehensweisen, Methodenwahl) − <sup>Leitung von Fachprojekten mit sehr grosser</sup> Komplexität und Auswirkung
+
+Ausbildung und Praxiserfahrung:
+
+− <sup>Master (Primärmaster/konsekutiver Master)</sup> oder in Ausnahmefällen gleichwertige Kombination aus Grundausbildung und Zusatzausbildungen mit vergleichbarem Ausbildungsumfang − <sup>Kombination von verschiedenen anspruchs-</sup> vollen und umfangreichen Zusatzausbildungen − <sup>langjährige Praxiserfahrung auf hohem fach-</sup> lichem Anspruchsniveau − <sup>sehr gute Kenntnisse der komplexen Prozesse</sup> und Abläufe im eigenen und den übergeordneten Fachbereichen 30
+
+Funktionskette Führung Sachbereich
+
+Lohnklasse 7 Lohnklasse 8
+
+Führungsumfang: <sup>Führungsumfang:</sup>
+
+Organisatorische Steuerung und personelle Füh- <sup>Wie LK 7 mit mehrheitlich eigenem Arbeitsanteil,</sup> rung einer Organisationseinheit (Arbeitsgruppe/ <sup>jedoch vermehrt Organisations- und Führungs -</sup> Team) mit hohem Arbeitsanteil an eigener Sach- <sup>tätigkeit aufgrund der anspruchsvolleren Aufgaben</sup> bearbeitung. <sup>der Teammitglieder.</sup>
+
+Aufgaben der unterstellten Mitarbeitenden: <sup>Aufgaben der unterstellten Mitarbeitenden:</sup>
+
+Wie in den unteren Lohnklassen der Funktions- <sup>Wie in der Funktionskette «Sachbearbeitung»</sup> kette «Sachbearbeitung» beschrieben. <sup>beschrieben.</sup>
+
+Aufgaben im Rahmen eigener Sachbearbeitung: <sup>Aufgaben im Rahmen eigener Sachbearbeitung:</sup>
+
+| − | Erledigen von Aufgaben in Spezialbereichen | − | Erledigen von anspruchsvolleren Aufgaben |
+|---|---|---|---|
+| (z.B. Rechnungswesen, Personalwesen, Infor- | in Spezialbereichen (z.B. Rechnungswesen, |
+| matik) | Personalwesen, Informatik) |
+| Ausbildung und Praxiserfahrung: | Ausbildung und Praxiserfahrung: |
+| − | berufliche Grundbildung (eidg. Fähigkeits- | Wie LK 7, jedoch zusätzlich: |
+| zeugnis EFZ, 4 Jahre, z.B. Informatik) oder er- | − | langjährige Praxiserfahrung in der Sachbear- |
+| weiterte/komplexere berufliche Grundbildung | beitung oder Führungserfahrung |
+| (eidg. Fähigkeitszeugnis EFZ, 3 Jahre, z.B. | − | gute Kenntnisse der Prozesse und Abläufe im |
+| Kauffrau/Kaufmann M-Profil oder E-Profil) | Sachbereich und in der eigenen Organisations- |
+| − | Zusatzausbildung im Spezialbereich, z.B. | einheit |
+
+Sachbearbeiter/in Rechnungswesen, Personal − <sup>grundlegende Führungskompetenzen</sup> − <sup>mehrjährige Praxiserfahrung in der Sachbear-</sup> beitung − <sup>Kenntnisse der Prozesse und Abläufe im</sup> Sachbereich und in der eigenen Organisationseinheit 31
+
+Lohnklasse 9 Lohnklasse 10
+
+Führungsumfang: <sup>Führungsumfang:</sup>
+
+Vorwiegend organisatorische Steuerung und per- <sup>Wie LK 9, jedoch erhöhte Führungsanforderungen</sup> sonelle Führung einer Organisationseinheit <sup>aufgrund der Anzahl resp. Heterogenität der</sup> (Arbeitsgruppe/Team) mit geringerem Arbeits- <sup>Unterstellten und/oder Komplexität der Aufgaben.</sup> anteil an eigener Sachbearbeitung.
+
+Aufgaben der unterstellten Mitarbeitenden: <sup>Aufgaben der unterstellten Mitarbeitenden:</sup>
+
+Wie in der Funktionskette «Sachbearbeitung» <sup>Wie in den oberen Lohnklassen der Funktions-</sup> beschrieben. <sup>kette «Sachbearbeitung» beschrieben.</sup>
+
+Aufgaben im Rahmen eigener Sachbearbeitung: <sup>Aufgaben im Rahmen eigener Sachbearbeitung:</sup>
+
+| − | Erledigen von sehr anspruchsvollen Aufgaben | wie LK 9 |
+|---|---|---|
+
+in Spezialbereichen (z.B. Rechnungswesen, Personalwesen, Informatik)
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | berufliche Grundbildung (eidg. Fähigkeits- | Wie LK 9, jedoch zusätzlich: |
+|---|---|---|
+| zeugnis EFZ, 4 Jahre, z.B. Informatik) oder | − | breitere Führungskompetenzen |
+| erweiterte/komplexere berufliche Grundbil- | − | langjährige Praxiserfahrung in anspruchsvol- |
+| dung (eidg. Fähigkeitszeugnis EFZ, 3 Jahre, | ler Sachbearbeitung und mehrjährige |
+| z.B. Kauffrau/Kaufmann M-Profil oder E-Pro- | Führungserfahrung |
+| fil mit Zusatzwissen) | − | sehr gute Kenntnisse der Prozesse und Abläufe |
+| − | Zusatzausbildung im Spezialbereich, z.B. | im Sachbereich und in der eigenen Organisa- |
+| Sachbearbeiter/in Rechnungswesen, Personal | tionseinheit |
+| − | Führungskompetenzen |
+| − | mehrjährige Praxiserfahrung in anspruchsvol- |
+
+ler Sachbearbeitung − <sup>gute Kenntnisse der Prozesse und Abläufe im</sup> Sachbereich und in der eigenen Organisationseinheit 32
+
+Funktionskette Führung Fachbereich
+
+Lohnklasse 10 Lohnklasse 11
+
+Führungsumfang: <sup>Führungsumfang:</sup>
+
+Organisatorische Steuerung und personelle Füh- <sup>Wie LK 10, jedoch erhöhte Führungsanforderun-</sup> rung einer Organisationseinheit (Team/Bereich) <sup>gen aufgrund der Anzahl resp. Heterogenität der</sup> mit einem hohen Arbeitsanteil an eigener Fach- <sup>Unterstellten und/oder Komplexität der Aufgaben.</sup> bearbeitung.
+
+Aufgaben der unterstellten Mitarbeitenden: <sup>Aufgaben der unterstellten Mitarbeitenden:</sup>
+
+Wie in den unteren Lohnklassen der Funktions- <sup>Wie in der Funktionskette «Fachbearbeitung» be-</sup> kette «Fachbearbeitung» beschrieben. <sup>schrieben.</sup>
+
+Aufgaben im Rahmen eigener Fachbearbeitung: <sup>Aufgaben im Rahmen eigener Fachbearbeitung:</sup>
+
+| − | Aufgaben aus dem Bereich der Fachbearbei- | wie LK 10 |
+|---|---|---|
+
+tung − <sup>Leiten von Organisationsprojekten mit Be-</sup> deutung für die geführte organisatorische Einheit unter Berücksichtigung darüber hinausgehender Schnittstellen
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | Bachelor | Wie LK 10, jedoch zusätzlich: |
+|---|---|---|
+| oder | − | langjährige Praxiserfahrung in der Fachbear- |
+| − | berufliche Grundbildung und betreffend An- | beitung oder mehrjährige Führungserfahrung |
+| spruchsniveau und Dauer einem Bachelor | − | Kenntnisse der Prozesse und Abläufe im Fach- |
+| entsprechende Zusatzausbildung (z.B. kom- | bereich und über die eigene Organisations- |
+| plexere Berufsprüfung wie Treuhänder/in | einheit hinaus |
+
+oder vergleichbare höhere Fachprüfungen in Finanz- und Rechnungswesen, Steuern) sowie in beiden Fällen − <sup>grundlegende Führungskompetenzen in fach-</sup> licher und personeller Hinsicht − <sup>mehrjährige Praxiserfahrung in der Fachbear-</sup> beitung − <sup>Kenntnisse der Prozesse und Abläufe im Fach-</sup> bereich und teilweise über die eigene Organisationseinheit hinaus 33
+
+Lohnklasse 12 Lohnklasse 13
+
+Führungsumfang: <sup>Führungsumfang:</sup>
+
+Vorwiegend organisatorische Steuerung und per- <sup>Wie LK 12, jedoch in der Regel erhöhte Führungs-</sup> sonelle Führung einer Organisationseinheit (Team/ <sup>anforderungen aufgrund der Anzahl resp. Hetero-</sup> Bereich) mit geringerem Arbeitsanteil an eigener <sup>genität der Unterstellten und/oder Komplexität</sup> Fachbearbeitung. <sup>der Aufgaben.</sup>
+
+Aufgaben der unterstellten Mitarbeitenden: <sup>Aufgaben der unterstellten Mitarbeitenden:</sup>
+
+Wie in der Funktionskette «Fachbearbeitung», teil- <sup>Wie in den oberen Lohnklassen der Funktions-</sup> weise auch wie in den unteren Lohnklassen der <sup>kette «Fachbearbeitung», teilweise auch wie in den</sup> Funktionskette «Spezialisierte Fachbearbeitung» <sup>unteren Lohnklassen der Funktionskette «Spezia-</sup> beschrieben. <sup>lisierte Fachbearbeitung» beschrieben.</sup>
+
+Aufgaben im Rahmen eigener Fachbearbeitung: <sup>Aufgaben im Rahmen eigener Fachbearbeitung:</sup>
+
+| − | Aufgaben aus dem Bereich der Fachbearbei- | Wie LK 12, jedoch häufiger Aufgaben der Funk- |
+|---|---|---|
+| tung oder gelegentlich der spezialisierten | tionskette «Spezialisierte Fachbearbeitung». |
+
+Fachbearbeitung − <sup>Leiten von Organisationsprojekten mit über</sup> die geführte organisatorische Einheit hinausgehender Bedeutung
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | Bachelor mit Zusatzwissen | Wie LK 12, jedoch zusätzlich: |
+|---|---|---|
+| oder | − | sehr gute Kenntnisse der Prozesse und Abläu- |
+| − | berufliche Grundbildung und betreffend An- | fe im Fachbereich und über die eigene Orga- |
+| spruchsniveau und Dauer einem Bachelor | nisationseinheit hinaus |
+| entsprechende Zusatzausbildung (z.B. kom- | − | langjährige Praxiserfahrung in anspruchsvol- |
+| plexere Berufsprüfung wie Treuhänder/in | ler Fachbearbeitung und mehrjährige Füh- |
+| oder vergleichbare höhere Fachprüfungen in | rungserfahrung |
+
+Finanz- und Rechnungswesen, Steuern) sowie in beiden Fällen − <sup>Führungskompetenzen in fachlicher und per-</sup> soneller Hinsicht − <sup>mehrjährige Praxiserfahrung in anspruchsvol-</sup> ler Fachbearbeitung − <sup>gute Kenntnisse der Prozesse und Abläufe</sup> im Fachbereich und über die eigene Organisationseinheit hinaus 34
+
+Funktionskette Führung spezialisierter Fachbereich
+
+Lohnklasse 13 Lohnklasse 14
+
+Führungsumfang: <sup>Führungsumfang:</sup>
+
+Führung einer Organisationseinheit (Abteilung, in <sup>Wie LK 13, jedoch in der Regel erhöhte Führungs-</sup> der Regel zweite Führungsebene einer Dienststel- <sup>anforderungen aufgrund der Anzahl resp. Hetero-</sup> le) mit personeller Führungsverantwortung. Ein <sup>genität der Unterstellten und/oder Komplexität</sup> Schwergewicht der Tätigkeit liegt auf organisato- <sup>der Aufgaben.</sup> risch-personellen Führungsaspekten einer grossen Organisationseinheit oder auf der Führung eines fachlich anspruchsvollen Bereichs.
+
+Aufgaben der unterstellten Mitarbeitenden: <sup>Aufgaben der unterstellten Mitarbeitenden:</sup>
+
+Wie in den LK 10 und 11 der Funktionskette <sup>Wie in den LK 11 und 12 der Funktionskette</sup> «Spezialisierte Fachbearbeitung» beschrieben. <sup>«Spezialisierte Fachbearbeitung» beschrieben.</sup>
+
+Eigene Bearbeitung von Aufgaben: <sup>Eigene Bearbeitung von Aufgaben:</sup>
+
+| − | Bearbeiten von Aufgaben vorwiegend aus | wie LK 13 |
+|---|---|---|
+
+dem Bereich der spezialisierten Fachbearbeitung − <sup>Leiten von Organisationsprojekten mit in der</sup> Regel abteilungsübergreifender Bedeutung oder Leitung von Fachprojekten mit grosser Komplexität und Auswirkung
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | Master (Primärmaster/konsekutiver Master) | Wie LK 13, jedoch zusätzlich: |
+|---|---|---|
+| oder gleichwertige Kombination aus Grund- | − | anspruchsvolle und umfangreiche Zusatzaus- |
+| ausbildung und Zusatzwissen | bildung (z.B. MAS, Rechtsanwalt/-anwältin, |
+| − | Führungskompetenzen in fachlicher und per- | EMBA) |
+
+soneller Hinsicht − <sup>mehrjährige Praxiserfahrung in der speziali-</sup> sierten Fachbearbeitung − <sup>gute Kenntnisse der Prozesse und Abläufe im</sup> Fachbereich und der übergeordneten Zusammenhänge 35
+
+Lohnklasse 15 Lohnklasse 16
+
+Führungsumfang: <sup>Führungsumfang:</sup>
+
+Leiten einer Organisationseinheit (Abteilung, in <sup>Wie LK 15, jedoch in der Regel erhöhte Führungs-</sup> der Regel zweite Führungsebene einer Dienststelle) <sup>anforderungen aufgrund der Anzahl, Qualifikation</sup> mit personeller Führungsverantwortung. Ein <sup>resp. Heterogenität der Unterstellten und/oder</sup> Schwergewicht der Tätigkeit liegt auf organisato- <sup>Komplexität der Aufgaben.</sup> risch-personellen Führungsaspekten einer sehr grossen Organisationseinheit oder auf der Führung eines fachlich komplexen Bereichs.
+
+Aufgaben der unterstellten Mitarbeitenden: <sup>Aufgaben der unterstellten Mitarbeitenden:</sup>
+
+Wie in den LK 12 und 13 der Funktionskette <sup>Wie in LK13 Funktionskette «Spezialisierte Fach-</sup> «Spezialisierte Fachbearbeitung» beschrieben. <sup>bearbeitung» beschrieben.</sup>
+
+Eigene Bearbeitung von Aufgaben: <sup>Eigene Bearbeitung von Aufgaben:</sup>
+
+| − | Bearbeiten von Aufgaben vorwiegend aus | Wie LK 15, jedoch häufigere Bearbeitung von Auf- |
+|---|---|---|
+| dem Bereich der spezialisierten Fachbearbei- | gaben aus dem Bereich der hochspezialisierten |
+| tung sowie gelegentlich aus dem Bereich der | Fachbearbeitung. |
+
+hochspezialisierten Fachbearbeitung − <sup>Leitung von Fach- oder Organisationsprojek-</sup> ten mit sehr grosser Komplexität und Auswirkung
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | Master (Primärmaster/konsekutiver Master) | Wie LK 15, jedoch zusätzlich: |
+|---|---|---|
+| oder gleichwertige Kombination aus Grund- | − | Kombination von verschiedenen anspruchs- |
+| ausbildung und Zusatzwissen | vollen und umfangreichen Zusatzausbildun- |
+| − | anspruchsvolle und umfangreiche Zusatzaus- | gen |
+| bildung (z.B. MAS, Rechtsanwalt/-anwältin, | − | hohe Führungskompetenzen in fachlicher, |
+| EMBA) | betriebswirtschaftlicher und personeller Hin- |
+| − | Führungskompetenzen in fachlicher, betriebs- | sicht |
+
+wirtschaftlicher und personeller Hinsicht − <sup>langjährige Praxiserfahrung</sup> − <sup>sehr gute Kenntnisse der komplexen Prozesse</sup> und Abläufe im Fachbereich und der übergeordneten Zusammenhänge 36
+
+10 11 12 13 14 15 16 17  18
+
+<sup>9</sup>
+
+<sup>8</sup>
+
+<sup>7</sup>
+
+<sup>6</sup>
+
+<sup>5</sup>
+
+<sup>4</sup>
+
+<sup>3</sup>
+
+<sup>2</sup>
+
+Klassen [^2_umschreibung_der_funktionen-3] 8-10 <sup>8-10</sup> 4-5 <sup>5-8</sup> Funktionsraster: b. Betreuung und Beratung III  Mitarbeit Betreuung und Beratung III  Betreuungsassistenz III  Sozialpädagogik III  Sozialarbeit FG  <sup>Funktion</sup> 37
 
 Funktionskette Betreuungsassistenz
 
 Lohnklasse 4 Lohnklasse 5
 
-Ziele,Aufgaben: Ziele,Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Mithilfe bei der Begleitung, Betreuung Wie LK 4, jedoch zusätzlich: und Pflege von Personen mit sozialen – Aufgabenerfüllung in einem Indikationen im stationären und schwierigen Umfeld (mit relativ teilstationären Bereich nach konkreten schwierigen Klienten) Anweisungen:
+Mithilfe bei der Begleitung, Betreuung und Pflege <sup>Wie LK 4, jedoch zusätzlich:</sup>
 
-- bei Alltagsangelegenheiten und in der Freizeitgestaltung
+| von Personen mit sozialen Indikationen im statio - | − | Aufgabenerfüllung in einem schwierigen |
+|---|---|---|
+| nären und teilstationären Bereich nach konkreten | Umfeld (Personen mit komplexeren Indika- |
+| Anweisungen bei Alltagsangelegenheiten und in | tionen) |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+der Freizeitgestaltung.
 
-- Ausbildung und Einarbeitung, Wie LK 4, jedoch zusätzlich: 2 Jahre – erweiterte Praxiskenntnisse
-- gewisse Praxiskenntnisse
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Besonderes: Besonderes:
+| − | berufliche Grundbildung mit eidg. Berufs- | Wie LK 4, jedoch zusätzlich: |
+|---|---|---|
+| attest (EBA, 2 Jahre), z.B. als Assistentinnen | − | mehrere Jahre Praxiserfahrung im Fachbereich |
 
-- gewisse physische und erhebliche Wie LK 4, jedoch zusätzlich: psychische Beanspruchung – hohe psychische Beanspruchung
-- teilweise erschwerende Umgebungseinflüsse
-- recht häufig unregelmässige Arbeitszeit 40
+und Assistenten Gesundheit und Soziales oder entsprechende Ausbildung in einem anderen Beruf plus entsprechende Einarbeitung − <sup>Praxiserfahrung im oder ausserhalb des Fach-</sup> bereichs oder zusätzliche schulische Ausbildung
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | psychische und physische Beanspruchung | Wie LK 4, jedoch höhere Beanspruchung. |
+|---|---|---|
+| − | je nach Aufgabe unregelmässige Arbeitszeit |
+
+38
 
 Funktionskette Mitarbeit Betreuung und Beratung
 
 Lohnklasse 5 Lohnklasse 6
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Mithilfe bei der Begleitung, Betreuung Wie LK 5, jedoch zusätzlich: und Pflege von Personen mit sozialen – differenzierteres Erfassen und Indikationen im stationären und teil- Fördern der Klienten stationären Bereich: – Durchführung von Gesprächen mit
+Mithilfe bei der Begleitung, Betreuung und Pflege <sup>Wie LK 5, jedoch zusätzlich:</sup>
 
-- Wahrnehmung von pädagogischen Eltern und externen Fachpersonen Aufgaben
-- Anleitung und Unterstützung bei Alltagsangelegenheiten und in der Freizeitgestaltung
-- Übernahme administrativer Tätigkeiten
-- Kontakte mit Eltern und externen Fachpersonen
+| von Personen mit sozialen Indikationen im statio - | − | differenzierteres Erfassen und Fördern der |
+|---|---|---|
+| nären und teilstationären Bereich: | Klientinnen und Klienten |
+| − | Wahrnehmung von pädagogischen Aufgaben | − | Durchführung von Gesprächen mit Eltern |
+| − | Anleitung und Unterstützung bei Alltags- | und externen Fachpersonen |
+| angelegenheiten und in der Freizeitgestaltung | − | Sicherheitsfunktion sowie Betreuen und Be- |
+| − | Übernahme administrativer Tätigkeiten | gleiten von Insassen in einem Untersuchungs- |
+| − | Kontakte mit Eltern und externen Fachperso- | gefängnis, einer Institution des stationären |
+| nen | Straf- oder Massnahmenvollzugs |
+| Ausbildung und Praxiserfahrung: | Ausbildung und Praxiserfahrung: |
+| − | berufliche Grundbildung (eidg. Fähigkeits- | Wie LK 5, jedoch: |
+| zeugnis EFZ, 3 Jahre) in einem sozialen Beruf | − | mehrjährige Praxiserfahrung im Fachbereich |
+| (z.B. Fachfrau/-mann Betreuung Fabe, Kinder- | oder |
+| oder Behindertenbetreuung) für die Tätigkeit | − | sozial- oder gesundheitsberufliche Ausbildung |
+| in einer sozialen Institution | HF in verwandten Berufen der Sozialpädago- |
+| − | Praxiserfahrung im oder ausserhalb des Fach- | gik (z.B. Diplom Kindererziehung HF oder |
+| bereichs oder zusätzliche schulische Ausbil- | Diplom Pflege HF) ohne mehrjährige Praxis - |
+| dung | erfahrung |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+oder − <sup>für die Tätigkeit im Justizvollzug: berufliche</sup> Grundbildung (mit eidg. Fähigkeitszeugnis EFZ, 3 oder 4 Jahre) in einem handwerklichtechnischen oder kaufmännischen Beruf und mehrere Jahre Praxiserfahrung
 
-- Ausbildung im Sekundärbereich der Wie LK 5, jedoch: sozialen Arbeit (z.B. soziale Lehre, – mindestens 3-jährige Ausbildung im Sozialbegleitung), 2 Jahre Sekundärbereich der sozialen
-- gewisse Praxiskenntnisse Arbeit (z.B. Kleinkindererzieher/in,
-- gewisse Hand- und Fingerfertigkeit Behindertenbetreuer/in)
-- erweiterte Praxiskenntnisse
+Besonderes: <sup>Besonderes:</sup>
 
-Besonderes: Besonderes:
+| − | psychische und physische Beanspruchung | wie LK 5 |
+|---|---|---|
+| − | je nach Aufgabe unregelmässige Arbeitszeit |
 
-- hohe psychische und erhebliche wie LK 5 physische Beanspruchung
-- teilweise unregelmässige Arbeitszeit
-- teilweise leicht erschwerende Umgebungseinflüsse 41
+39
 
 Lohnklasse 7 Lohnklasse 8
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Begleitung, Betreuung und Pflege von Wie LK 7, jedoch zusätzlich: Personen mit sozialen Indikationen im – teilweise selbständiges Leiten von stationären und teilstationären Bereich: Klientengruppen oder Beratungen
+Begleitung, Betreuung und Pflege von Personen <sup>Wie LK 7, jedoch zusätzlich:</sup>
 
-- Mitarbeit bei der Führung und von Personen im ambulanten Organisation einer Klientengruppe Bereich
-- Schaffung einer für den Entwick- – Anleiten von Praktikantinnen und lungsprozess förderlichen Atmo- Praktikanten inkl. Beurteilung sphäre – Mitarbeit in Projekten
-- Gestaltung der Freizeit, Strukturie- – Verfassen von Berichten rung des Tagesablaufs
-- Durchführung von Gesprächen mit Eltern und externen Fachpersonen
+| mit sozialen Indikationen im stationären und teil- | − | Mitverantwortung oder Verantwortung für |
+|---|---|---|
+| stationären Bereich oder im Justizvollzug: | die Leitung einer Klientengruppe mit entspre- |
+| − | Mitarbeit bei der Leitung einer Klientengrup- | chenden administrativen Aufgaben |
+| pe, teilweise mit entsprechenden administra- | − | Beratung von Personen im ambulanten Be- |
+| tiven Aufgaben | reich |
+| − | Schaffung einer für den Entwicklungsprozess | − | Anleiten von Praktikantinnen und Praktikan- |
+| förderlichen Atmosphäre | ten inkl. Beurteilung |
+| − | Gestaltung der Freizeit, Strukturierung des | − | Erledigung von anspruchsvolleren administra- |
+| Tagesablaufs | tiv-organisatorischen Aufgaben (z.B. Verfas- |
+| − | Durchführung von Gesprächen mit Eltern | sen von Berichten) |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+und externen Fachpersonen − <sup>selbständiges Betreuen und Begleiten von</sup> Insassen im Justizvollzug und Sicherstellen sowie Fördern eines selbstverantwortlichen und gesetzeskonformen Lebens während und nach der Vollzugszeit
 
-- mindestens 3-jährige Ausbildung im Wie LK 7, jedoch: Sekundärbereich der sozialen – vertiefte Zusatzausbildung Arbeit (z.B. Kleinkindererzieher/in, (Sozialpädagogik oder Sozialarbeit) Behindertenbetreuer/in) – hohe Praxiskenntnisse
-- erhebliche Praxiskenntnisse – erhebliche Kenntnisse der Prozesse
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs und Abläufe innerhalb des Betriebs
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Besonderes: Besonderes:
+| − | berufliche Grundbildung wie in LK 5 | Wie LK 7, jedoch: |
+|---|---|---|
+| − | Weiterbildungen im sozialberuflichen Umfeld | − | Zusatzausbildung im sozialberuflichen Um- |
+| − | zusätzliche Praxiserfahrung gegenüber der | feld mit anerkanntem Abschluss |
+| LK 6 | − | langjährige Praxiserfahrung |
+| − | Kenntnisse der Prozesse und Abläufe im | − | gute Kenntnisse der Prozesse und Abläufe im |
+| Fachbereich | Fachbereich |
 
-- hohe psychische und erhebliche wie LK 7 physische Beanspruchung
-- teilweise unregelmässige Arbeitszeit
-- teilweise leicht erschwerende Umgebungseinflüsse 42
+oder − <sup>sozial- oder gesundheitsberufliche Ausbildung</sup> HF in verwandten Berufen der Sozialpädagogik (z.B. Diplom Kindererziehung HF, Diplom Pflege HF) − <sup>mehrjährige Praxiserfahrung</sup> − <sup>Kenntnisse der Prozesse und Abläufe inner-</sup> halb des Betriebs oder − <sup>für die Tätigkeit im Justizvollzug: Zusatzaus-</sup> bildung mit Abschluss (Fachmann/-frau des Justizvollzugs)
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | psychische und physische Beanspruchung | wie LK 7 |
+|---|---|---|
+| − | je nach Aufgabe unregelmässige Arbeitszeit |
+
+40
 
 Funktionskette Sozialpädagogik
 
 Lohnklasse 8 Lohnklasse 9
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Beratung, Begleitung, Betreuung und Wie LK 8, jedoch zusätzlich: Pflege von Personen mit sozialen – sehr anspruchsvolle Betreuungs- Indikationen im stationären und teil- tätigkeit stationären Bereich: – Verantwortung bei der Führung und
+Beratung, Begleitung, Betreuung und Pflege von <sup>Wie LK 8, jedoch zusätzlich:</sup>
 
-- Mitverantwortung bei der Führung Organisation einer Klientengruppe und Organisation einer Klienten- (z.B. Ko-Leitung) gruppe – Mitarbeit beim Erstellen von Kon-
-- zielgerichtetes und differenziertes zepten, in Arbeitsgruppen und bei Fördern in Zusammenarbeit mit Projekten innerhalb der Institution anderen Fachkräften und ihres Umfelds
-- Schaffung einer für den Entwick- – qualifizierte Eltern- und Bezugslungsprozess förderlichen Atmo- personenarbeit sphäre – Verfassen von anspruchsvollen Ent-
-- vereinzelt Eltern- und Bezugs- wicklungsberichten personenarbeit
-- Übernahme administrativer Tätigkeiten
-- Anleiten von Praktikantinnen und Praktikanten inkl. Beurteilung
+| Personen mit sozialen Indikationen im stationären | − | sehr anspruchsvolle Betreuungstätigkeit |
+|---|---|---|
+| und teilstationären Bereich: | − | Mitarbeit beim Erstellen von Konzepten, in |
+| − | zielgerichtetes und differenziertes Fördern in | Arbeitsgruppen und bei Projekten innerhalb |
+| Zusammenarbeit mit anderen Fachkräften | der Institution und ihres Umfelds |
+| − | Schaffung einer für den Entwicklungsprozess | − | Verfassen von anspruchsvollen Entwicklungs- |
+| förderlichen Atmosphäre | berichten |
+| − | Eltern- und Bezugspersonenarbeit | − | Mitverantwortung bei der Führung und Orga- |
+| − | Übernahme administrativer Tätigkeiten | nisation einer Klientengruppe (z.B. Co-Lei- |
+| − | Anleiten von Praktikantinnen und Praktikan- | tung) oder Übernahme von besonderen Auf- |
+| ten inkl. Beurteilung | gaben |
+| Ausbildung und Praxiserfahrung: | Ausbildung und Praxiserfahrung: |
+| − | Bachelor in Sozialpädagogik oder vergleich- | Wie LK 8, jedoch zusätzlich: |
+| bare Ausbildung | − | mehrjährige Praxiserfahrung im Fachbereich |
+| − | Kenntnisse der Prozesse und Abläufe im | − | gute Kenntnisse der Prozesse und Abläufe im |
+| Fachbereich | Fachbereich |
+| − | bei Führungsaufgabe: grundlegende |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+Führungskompetenzen
 
-- Fachhochschule (FH) oder Diplom Wie LK 8, jedoch zusätzlich: in Sozialpädagogik (HFS) – erhebliche Kenntnisse der Prozesse
-- erweiterte Praxiskenntnisse und Abläufe innerhalb des Betriebs
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb der Institution
+Besonderes: <sup>Besonderes:</sup>
 
-Besonderes: Besonderes:
+| − | psychische und physische Beanspruchung | wie LK 8 |
+|---|---|---|
+| − | je nach Aufgabe unregelmässige Arbeitszeit |
 
-- grosse psychische und erhebliche wie LK 8 physische Beanspruchung
-- erschwerende Umgebungseinflüsse
-- teilweise unregelmässige Arbeitszeit 43
+41
 
 Lohnklasse 10
 
 Aufgaben:
 
-Alleinverantwortung für eine grössere Klientengruppe und ein Betreuungsteam im stationären oder teilstationären Bereich:
+Hauptverantwortung für die Leitung einer grösseren Klientengruppe und die Führung und Organisation eines Betreuungsteams im stationären oder teilstationären Bereich: − <sup>entsprechend anspruchsvolle administrative</sup> Tätigkeiten − <sup>selbständiges Erarbeiten und Umsetzen von</sup> Konzepten − <sup>Leitung von Arbeitsgruppen und Projekten</sup> − <sup>teilweise Supportaufgaben für die Abteilungs-</sup> leitung
 
-- gewisse Führungsunterstützung für die Leitung der Abteilung
-- selbständiges Erarbeiten von Konzepten
-- Leitung von Arbeitsgruppen und Projekten
+Ausbildung und Praxiserfahrung:
 
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
-
-- Fachhochschule (FH) oder Diplom in Sozialpädagogik (HFS)
-- Zusatzausbildung im Spezialbereich
-- Führungsausbildung
-- erhebliche Praxiskenntnisse
-- gute Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
+− <sup>Bachelor in Sozialpädagogik oder vergleich-</sup> bare Ausbildung − <sup>Zusatzausbildung im Spezialbereich</sup> − <sup>grundlegende Führungskompetenzen in fach-</sup> licher und personeller Hinsicht − <sup>mehrjährige Praxiserfahrung im Fachbereich</sup> − <sup>sehr gute Kenntnisse der Prozesse und Abläu-</sup> fe im Fachbereich
 
 Besonderes:
 
-- grosse psychische und erhebliche physische Beanspruchung
-- erschwerende Umgebungseinflüsse
-- teilweise unregelmässige Arbeitszeit 44
+− <sup>psychische und physische Beanspruchung</sup> − <sup>je nach Aufgabe unregelmässige Arbeitszeit</sup> 42
 
 Funktionskette Sozialarbeit
 
 Lohnklasse 8 Lohnklasse 9
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Beratung, Betreuung und Begleitung Wie LK 8, jedoch zusätzlich: von Einzelpersonen, Familien und – anspruchsvolle Beratungs- und Gruppen mit sozialen, persönlichen Betreuungstätigkeit oder finanziellen Problemen: – selbständiges Abklären und Beurtei-
+Beratung, Betreuung und Begleitung von Einzel- <sup>Wie LK 8, jedoch zusätzlich:</sup>
 
-- Abklären und Beurteilen von len von sozialen Problemstellungen sozialen Problemstellungen – Planen und Durchführen von
-- Durchführen von geeigneten geeigneten sozialen Interventionen sozialen Interventionen (Case Management)
-- Führen von Gesprächen mit – Führen von Gesprächen verschiedenen Beteiligten aus dem – Verhandeln mit Behörden und sozialen Beziehungsnetz der Institutionen Klienten – Erstellen von Berichten und
-- Vermitteln von Sachhilfe Anträgen an Behörden
-- interdisziplinäre Zusammenarbeit – Mitarbeit bei der Planung und
-- fallbezogene Korrespondenz, Durchführung von sozialen Pro- Berichterstattung und administra- jekten tive Arbeiten – Anleitung von Praktikantinnen und Praktikanten
+| personen, Familien und Gruppen mit sozialen, per- | − | anspruchsvolle Beratungs- und Betreuungs- |
+|---|---|---|
+| sönlichen oder finanziellen Problemen: | tätigkeit |
+| − | Abklären und Beurteilen von sozialen Pro- | − | selbständiges Abklären und Beurteilen von |
+| blemstellungen | sozialen Problemstellungen |
+| − | Durchführen von geeigneten sozialen Inter- | − | Planen und Durchführen von geeigneten |
+| ventionen | sozialen Interventionen (Case Management) |
+| − | Führen von Gesprächen mit verschiedenen | − | Lösungen mit Behörden und Institutionen |
+| Beteiligten aus dem sozialen Beziehungsnetz | finden |
+| der Klientinnen und Klienten | − | Erstellen von Berichten und Anträgen an |
+| − | Vermitteln von Sachhilfe | Behörden |
+| − | interdisziplinäre Zusammenarbeit | − | Mitarbeit bei der Planung und Durchführung |
+| − | fallbezogene Korrespondenz, Berichterstat- | von sozialen Projekten |
+| tung und administrative Arbeiten | − | Anleitung von Praktikantinnen und Prakti- |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+kanten
 
-- Fachhochschule (FH) oder Diplom Wie LK 8, jedoch zusätzlich: in Sozialarbeit (HFS) – erweiterte Kenntnisse der Prozesse
-- erweiterte Praxiskenntnisse und Abläufe innerhalb des Betriebs
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Besonderes: Besonderes:
+| − | Bachelor in Sozialarbeit oder vergleichbare | Wie LK 8, jedoch zusätzlich: |
+|---|---|---|
+| Ausbildung | − | Zusatzausbildung im Spezialbereich |
+| − | Kenntnisse der Prozesse und Abläufe im | (z.B. Case Management) |
+| Fachbereich | − | mehrjährige Praxiserfahrung im Fachbereich |
+| − | gute Kenntnisse der Prozesse und Abläufe im |
 
-- erhebliche psychische Beanspru- Wie LK 8, jedoch zusätzlich: chung – hohe psychische Beanspruchung
-- teilweise unregelmässige Arbeitszeiten
-- teilweise leicht erschwerende Umgebungseinflüsse 45
+Fachbereich
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | erhebliche psychische Beanspruchung | Wie LK 8, jedoch zusätzlich: |
+|---|---|---|
+| − | je nach Aufgabe unregelmässige Arbeitszeit | − | hohe psychische Beanspruchung |
+
+43
 
 Lohnklasse 10
 
 Aufgaben:
 
-Beratung, Betreuung und Begleitung von Einzelpersonen, Familien und Gruppen mit sozialen, persönlichen oder finanziellen Problemen:
+Beratung, Betreuung und Begleitung von Einzelpersonen, Familien und Gruppen mit sozialen, persönlichen oder finanziellen Problemen: − <sup>Übernahme der Verantwortung für ein Res-</sup> sort − <sup>sehr anspruchsvolle Beratungs- und Betreu-</sup> ungstätigkeit − <sup>selbständiges Abklären und Beurteilen von</sup> schwierigen sozialen Problemstellungen − <sup>Planen und Durchführen von geeigneten</sup> sozialen Interventionen (Case Management) in schwierigen Situationen − <sup>Lösungen mit Behörden und Institutionen bei</sup> schwieriger Ausgangslage finden − <sup>Erstellen von anspruchsvollen Berichten und</sup> Anträgen an Behörden − <sup>Planung und Durchführung von sozialen Pro-</sup> jekten (konzeptionelle Arbeit) − <sup>Mitarbeit in kantonalen Kommissionen</sup> − <sup>teilweise Supportaufgaben für die Abteilungs-</sup> leitung (z.B. Anleiten von Mitarbeitenden), evtl. Stellvertretungsfunktion
 
-- Übernahme der Verantwortung für ein Ressort
-- Planung und Durchführung von kleineren sozialen Projekten (konzeptionelle Arbeit)
-- Mitarbeit in kantonalen Kommissionen
-- gewisse Führungsunterstützung für die Leitung einer Abteilung
+Ausbildung und Praxiserfahrung:
 
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
-
-- Fachhochschule (FH) oder Diplom in Sozialarbeit (HFS)
-- vertiefte Zusatzausbildung
-- erhebliche Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
+− <sup>Bachelor in Sozialarbeit oder vergleichbare</sup> Ausbildung − <sup>vertiefte Zusatzausbildung</sup> − <sup>langjährige Praxiserfahrung</sup> − <sup>sehr gute Kenntnisse der Prozesse und Abläu-</sup> fe im Fachbereich
 
 Besonderes:
 
-- hohe psychische Beanspruchung
-- teilweise unregelmässige Arbeitszeiten
-- teilweise leicht erschwerende Umgebungseinflüsse 46 47
+− <sup>hohe psychische Beanspruchung</sup> − <sup>je nach Aufgabe unregelmässige Arbeitszeit</sup> 44 45
 
-<sup>18</sup>
-
-<sup>17</sup>
-
-<sup>16</sup>
-
-<sup>15</sup>
-
-<sup>14</sup>
-
-<sup>13</sup>
-
-<sup>12</sup>
-
-<sup>11</sup>
-
-<sup>10</sup>
+10 11 12 13 14 15 16 17  18
 
 <sup>9</sup>
 
@@ -1206,931 +1175,573 @@ Besonderes:
 
 <sup>2</sup>
 
-<sup>1</sup>
+Klassen [^2_umschreibung_der_funktionen-4]
 
-Klassen
+| 8-10 | 7-10 | 5-8 | 7-10 |
+|---|---|---|---|
+| 2-5 | 5-7 | 6-8 | 7-9 | 5-9 |
 
-| 8-10 | 8-10 | 8-10 | 8-10 | 8-10 |
-|---|---|---|---|---|
-| 2-4 | 5-6 | 6-8 | 5-8 | 5-8 |
-
-Gruppenleitung medizinische Therapie, Technik und Beratung Praktische Lehrtätigkeit in der Pflege und Betreuung Spezialisierte medizinische Therapie und Beratung Funktionsraster: c. Gesundheit <sup>Leitung eines Pflege- und Betreuungsbereichs</sup> Pflege und Betreuung mit Fähigkeitszeugnis Funktionsraster: <sup>c. Gesundheit</sup> Medizinische Therapie und Beratung Spezialisierte Pflege und Betreuung Pflege- und Betreuungsassistenz <sup>Pflege und Betreuung mit Diplom</sup> Medizinische Technik Funktion
-
-| FG | III | III | III | III | III | III | III | III | III | III |
-|---|---|---|---|---|---|---|---|---|---|---|
-
-48
+III  Praktische Lehrtätigkeit in der Pflege und Betreuung III  Pflegefachvertiefung (Pflegeexpertin/Pflegeexperte) III  Pflege, Betreuung und Entbindung mit Diplom III  Pflege und Betreuung mit Fähigkeitszeugnis Funktionsraster: c. Gesundheit III  Medizinische Therapie und Beratung III  Pflege- und Betreuungsassistenz <sup>III  Führung Sachbereich Gesundheit</sup> III  Medizinische Technik III  Rettungssanität FG  <sup>Funktion</sup> 46
 
 Funktionskette Pflege- und Betreuungsassistenz
 
 Lohnklasse 2 Lohnklasse 3
 
-Ziele,Aufgaben: Ziele,Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Erledigung einfacher Tätigkeiten im Mithilfe bei der Pflege und Betreuung Bereich Hauswirtschaft und Pflege: der Patienten und Bewohnerinnen
+Erledigung einfacher Tätigkeiten in den Bereichen <sup>Erledigung vielseitiger Aufgaben in den Bereichen</sup> Pflege und Hauswirtschaft: <sup>Pflege und Hauswirtschaft:</sup>
 
-- Ausführung von Reinigungsarbeiten unter Anleitung unter Berücksichtigung der Erledigung vielseitiger einfacher Tätig- Hygienevorschriften keiten im Bereich Hauswirtschaft und
-- Begleitung von Patienten und Sterilisation Bewohnerinnen – Erledigung spezieller Reinigungsarbeiten
+| − | Mithilfe bei der Pflege und Betreuung der | − | Mithilfe bei der Pflege und Betreuung der |
+|---|---|---|---|
+| Patientinnen und Bewohner unter Anleitung | Patientinnen und Bewohner unter Anleitung |
+| − | Erledigung einfacher Tätigkeiten im Bereich | − | Erledigung vielseitiger Tätigkeiten im Bereich |
+| Hauswirtschaft, Administration, Logistik und | Hauswirtschaft, Administration, Logistik und |
+| Sterilisation | Sterilisation |
+| − | einfache Reinigungsarbeiten unter Berück- | − | Erledigung von Reinigungsarbeiten unter |
+| sichtigung der Hygienevorschriften | Berücksichtigung der Hygienevorschriften |
+| Ausbildung und Praxiserfahrung: | Ausbildung und Praxiserfahrung: |
+| − | Instruktion/Einführung | − | 1-jährige Ausbildung Pflegeassistenz und min- |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+destens 1 Jahr Praxiserfahrung oder − <sup>berufliche Grundbildung 2 Jahre (eidg. Berufs -</sup> attest EBA), z.B. Assistent/in Gesundheit und Soziales) oder − <sup>ohne Ausbildung: mehrjährige Praxiserfah-</sup> rung
 
-- Einführung am Arbeitsplatz, [^2_umschreibung_der_funktionen-2]⁄<sup>2</sup> Jahr – Grundkurs Pflege
-- gewisse Praxiskenntnisse – erweiterte Praxiskenntnisse
-- gewisse Körpergewandtheit und – erhebliche Körpergewandtheit und Handfertigkeit Handfertigkeit
+Besonderes: <sup>Besonderes:</sup>
 
-Besonderes: Besonderes:
+| − | gewisse Körpergewandtheit und Handfertig- | Wie LK 2, jedoch zusätzlich: |
+|---|---|---|
+| keit | − | erhebliche Körpergewandtheit und Hand- |
+| − | gewisse psychische und physische Beanspru- | fertigkeit |
 
-- gewisse physische Beanspruchung – gewisse psychische Beanspruchung
-- teilweise erschwerende Umgebungs- – erhebliche physische Beansprueinflüsse chung
-- häufig unregelmässige Arbeitszeit – teilweise leicht erschwerende Umgebungseinflüsse
-- häufig unregelmässige Arbeitszeit 49
+chung − <sup>teilweise erschwerte Umgebungseinflüsse</sup> − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 47
 
-Lohnklasse 4
+Lohnklasse 4 Lohnklasse 5
 
-Ziele,Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Mithilfe bei der Pflege und Betreuung der Patienten und Bewohnerinnen Erledigung vielseitiger, relativ anspruchsvoller Aufgaben im Bereich Hauswirtschaft oder Sterilisation
+Erledigung vielseitiger, anspruchsvoller Aufgaben <sup>Wie LK 4, jedoch zusätzlich und hauptsächlich</sup> in den Bereichen Pflege und Hauswirtschaft: <sup>vielfältige unterstützende Tätigkeiten in speziali-</sup>
 
-- Sterilisation mit direktem Patienten-/Bewohnerkontakt
+| − | Mithilfe bei der Pflege und Betreuung der | sierten Bereichen: |
+|---|---|---|
+| Patientinnen und Bewohner | − | Zudienen im nicht-sterilen OP-Bereich |
+| − | Erledigung anspruchsvoller Tätigkeiten in den | − | einfache Gerätebedienung unter Anleitung |
+| Bereichen Hauswirtschaft, Administration, | oder selbständig |
+| Logistik und Sterilisation | − | administrative Tätigkeiten wie z.B. Material- |
+| − | Erledigung von anspruchsvollen Reinigungs- | bewirtschaftung |
 
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
+arbeiten unter Berücksichtigung der Hygienevorschriften − <sup>unterstützende Tätigkeiten in spezialisierten</sup> Bereichen (wie z.B. Lagerung von Patienten, administrative Tätigkeiten wie Leistungserfassung)
 
-Wie LK 3, jedoch zusätzlich:
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-- erhebliche Praxiskenntnisse
+Wie LK 3, jedoch zusätzlich: <sup>Wie LK 4, jedoch zusätzlich:</sup>
 
-Besonderes:
+| − | Zusatzkenntnisse/-ausbildung (z.B. Lage- | − | Zusatzkenntnisse/-ausbildung |
+|---|---|---|---|
+| rungskurs) und mehrjährige Praxiserfahrung | − | langjährige Praxiserfahrung |
 
-Wie LK 3, jedoch zusätzlich:
+oder − <sup>langjährige Praxiserfahrung</sup>
 
-- erhebliche psychische Beanspruchung
-- unregelmässige und teilweise beschränkt planbare Arbeitszeit 50
+Besonderes: <sup>Besonderes:</sup>
+
+| − | erhebliche Körpergewandtheit und Hand- | wie LK 4 |
+|---|---|---|
+
+fertigkeit − <sup>gewisse psychische und physische Beanspru-</sup> chung − <sup>teilweise erschwerte Umgebungseinflüsse</sup> − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 48
 
 Funktionskette Pflege und Betreuung mit Fähigkeitszeugnis
 
 Lohnklasse 5 Lohnklasse 6
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Direkte und indirekte Pflege und Wie LK 5, jedoch zusätzlich: Betreuung der Patienten und Bewohne- – Einführung und Instruktion von rinnen: Fachangestellten Gesundheit und
+Direkte und indirekte Pflege und Betreuung der <sup>Wie LK 5, jedoch selbständigere Ausführung von</sup> Patientinnen und Bewohner: <sup>anspruchsvolleren Aufgaben und zusätzlich:</sup>
 
-- Lebensumfeld- und Alltags- von Hilfspersonal gestaltung
-- Administration und Logistik
-- Medizinaltechnik
+| − | Erledigen von delegierten Massnahmen in | − | Einführung und Instruktion von Mitarbeiten- |
+|---|---|---|---|
+| Pflege, Therapie, Rehabilitation und im medi- | den dieser Funktionskette der LK 5 |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+zintechnischen Bereich, Führen der Dokumentation − <sup>Beraten, Begleiten und Unterstützen von</sup> Patientinnen und Bewohnern bei alltäglichen Verrichtungen − <sup>Erkennen von Notfallsituationen und Anfor-</sup> dern von Hilfe resp. Anwenden von erster Hilfe − <sup>Führen der Leistungserfassung für die aus-</sup> geführte Pflege − <sup>selbständiges Erledigen administrativer</sup> Arbeiten, wie z.B. Berichte schreiben, Karteien und Statistiken (nach)führen, Korrespondenz, Bestellungen − <sup>Lebensumfeld- und Alltagsgestaltung</sup> − <sup>Erledigung anspruchsvoller Tätigkeiten in den</sup> Bereichen Sterilisation, Medizinaltechnik, Administration, Logistik und Hauswirtschaft
 
-- Ausbildung Fachangestellter oder Wie LK 5, jedoch zusätzlich Fachangestellte Gesundheit, 3 Jahre – erhebliche Praxiskenntnisse
-- erweiterte Praxiskenntnisse
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- erhebliche Körpergewandtheit und Handfertigkeit
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Besonderes: Besonderes:
+| − | berufliche Grundbildung (eidg. Fähigkeits- | Wie LK 5, jedoch zusätzlich: |
+|---|---|---|
+| zeugnis EFZ, 3 Jahre, z.B. Fachfrau/mann | − | langjährige Praxiserfahrung |
+| Gesundheit, Fachfrau/mann Betreuung, Med. | − | gute Kenntnisse der Prozesse und Abläufe |
+| Praxisassistent/in) | innerhalb der Abteilung |
+| − | mehrjährige Praxiserfahrung |
+| − | Kenntnisse der Prozesse und Abläufe inner- |
 
-- erhebliche physische und psychische wie LK 5 Beanspruchung
-- teilweise leicht erschwerende Umgebungseinflüsse
-- unregelmässige und beschränkt planbare Arbeitszeit 51 52
+halb der Abteilung
 
-Funktionskette Pflege und Betreuung mit Diplom
+Besonderes: <sup>Besonderes:</sup>
+
+| − | gewisse psychische und physische Beanspru- | wie LK 5 |
+|---|---|---|
+
+chung − <sup>teilweise erschwerte Umgebungseinflüsse</sup> − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 49
+
+Lohnklasse 7
+
+Aufgaben:
+
+Wie LK 6, jedoch zusätzlich: − <sup>Einsatz in einer spezialisierten Abteilung mit</sup> weniger voraussehbarem Verlauf und hoher Komplexität
+
+Ausbildung und Praxiserfahrung:
+
+− <sup>berufliche Grundbildung mit eidg. Fähigkeits-</sup> zeugnis (EFZ, 3 Jahre, z.B. Fachfrau/mann Gesundheit) − <sup>qualifizierte Zusatzausbildung (Berufsprü-</sup> fung) im Fachgebiet − <sup>zusätzliche Praxiserfahrung</sup> − <sup>sehr gute Kenntnisse der Prozesse und Abläu-</sup> fe innerhalb der Abteilung
+
+Besonderes:
+
+− <sup>hohe psychische und physische Beanspru-</sup> chung − <sup>erschwerte Umgebungseinflüsse</sup> − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 50
+
+Funktionskette Pflege, Betreuung und Entbindung mit Diplom
 
 Lohnklasse 6 Lohnklasse 7
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Betreuung und Pflege in Situationen Betreuung und Pflege in Situationen mit in der Regel erwartungsgemässer mit weniger vorausschaubarer Entwick- Entwicklung und kontinuierlicher lung und wenig kontinuierlicher Genesis oder kontinuierlichem Krank- Genesis oder wenig kontinuierlichem heitsverlauf inkl. direkte und indirekte Krankheitsverlauf: Pflegeleistungen: – Durchführung der praktischen
+Betreuung und Pflege in Situationen mit in der <sup>Wie LK 6, jedoch zusätzlich:</sup>
 
-- Durchführung von Gesprächen mit Ausbildung von Praktikantinnen Angehörigen und Praktikanten und von Auszubildenden
+| Regel erwartungsgemässer Entwicklung und kon- | − | Betreuung und Pflege in Situationen mit in der |
+|---|---|---|
+| tinuierlicher Genesis oder kontinuierlichem Krank- | Regel wenig vorausschaubarer Entwicklung |
+| heitsverlauf inkl. direkter und indirekter Pflege- | − | Anleiten und Überwachen von Studierenden |
+| leis tungen. Selbständiges Ausführen aller Aufga- | und Lernenden |
+| ben des Pflegeprozesses: | − | Übernahme von Schichtverantwortung |
+| − | Durchführung von Gesprächen mit Angehöri- | − | Anleiten von neu diplomierten Pflegefachper- |
+| gen | sonen |
+| − | Ausführen von diagnostischen Massnahmen | Entbindung: |
+| und Behandlungspflege nach ärztlicher An- | Betreuen, Begleiten und Beraten von werdenden |
+| ordnung und Verantwortung für deren fach- | Müttern und ihren Familien vor, während und |
+| und termingerechte Umsetzung | nach der Geburt. Überwachen der Gesundheit von |
+| − | Mitwirken bei präventiven, diagnostischen | Mutter und Kind. |
+| und therapeutischen Massnahmen | − | Führen von normal verlaufenden Entbindun- |
+| − | korrektes Erfassen von Pflegedienstleistun- | gen, selbständig mit ärztlichem Einbezug nach |
+| gen sowie der zu verrechnenden Medikamen- | der Geburt |
+| te und Verbrauchsmaterialien | − | Durchführung regelmässiger Kontrollen |
+| − | unterstützende und stellvertretende Übernah- | sowie Förderung der Gesundheit von Mutter |
+| me und Begleitung von Aktivitäten des tägli- | und Kind |
+| chen Lebens | − | Beantworten von Fragen zur pränatalen |
+| − | Zusammenarbeit in interdisziplinärem Team | Diagnostik und zur Geburtsvorbereitung |
+| − | Überwachen des Geburtsverlaufs und Kon- |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+trolle der Herztöne des Kindes − <sup>Risikosituationen erkennen und beurteilen</sup> sowie Einleiten der erforderlichen Massnahmen, Notfallsituationen erkennen und folgerichtig handeln, Einleiten der Sofortmassnahmen mit ärztlichem Einbezug
 
-- Krankenpflege mit Diplom – Krankenpflege mit Diplom und
-- erweiterte Praxiskenntnisse entsprechenden Kenntnissen
-- gewisse Kenntnisse der Prozesse – erhebliche Praxiskenntnisse und Abläufe innerhalb des Betriebs – gewisse Kenntnisse der Prozesse
-- erhebliche Körpergewandtheit und und Abläufe innerhalb des Betriebs Handfertigkeit – erhebliche Körpergewandtheit und Handfertigkeit
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Besonderes: Besonderes:
+| − | Diplom Pflege HF | Wie LK 6, jedoch zusätzlich: |
+|---|---|---|
+| − | mehrjährige Praxiserfahrung |
+| − | Kenntnisse der Prozesse und Abläufe inner- |
 
-- erhebliche psychische und physische wie LK 6 Beanspruchung
-- teilweise erschwerende Umgebungseinflüsse
-- unregelmässige und beschränkt planbare Arbeitszeit 53
+halb des Betriebs Entbindung: − <sup>Diplom Hebamme/Entbindungspfleger FH</sup> (BSc) oder vergleichbare Ausbildung
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | erhebliche Körpergewandtheit und Hand- | wie LK 6 |
+|---|---|---|
+
+fertigkeit − <sup>erhebliche psychische und physische Bean-</sup> spruchung − <sup>teilweise erschwerende Umgebungseinflüsse</sup> − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 51
 
 Lohnklasse 8
 
 Aufgaben:
 
-Wie LK 7, jedoch zusätzlich:
+Wie LK 7, jedoch zusätzlich: − <sup>Übernahme von Spezialaufgaben (z.B. Inter-</sup> mediate Care) − <sup>Aufgaben in komplexen und anspruchsvollen</sup> Pflegesituationen − <sup>Betreuung von instabilen, intensivpflichtigen</sup> Patientinnen und Patienten − <sup>fachliche Weisungsbefugnis</sup>
 
-- Übernahme von Spezialaufgaben (z.B. Pflegeentwicklung, Qualitätssicherung, Praktikumsverantwortung)
-- fachliche Weisungsbefugnis
+Ausbildung und Praxiserfahrung:
 
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
-
-Wie LK 7, jedoch zusätzlich:
-
-- hohe Praxiskenntnisse
-- Zusatzausbildung im Spezialgebiet
+− <sup>Zusatzausbildung im Spezialgebiet (z.B. Inter-</sup> mediate Care) − <sup>zusätzliche Praxiserfahrung im Fachgebiet</sup> oder − <sup>langjährige Praxiserfahrung im Bereich</sup> «Pflegefachvertiefung» (z.B. Notfall/IPS) ohne Nachdiplomstudium/spezifische Zusatzausbildungen − <sup>gute Kenntnisse der Prozesse und Abläufe</sup> innerhalb des Betriebs
 
 Besonderes:
 
-- erhebliche psychische und physische Beanspruchung
-- teilweise erschwerende Umgebungseinflüsse
-- unregelmässige und beschränkt planbare Arbeitszeit 54
+− <sup>erhebliche Körpergewandtheit und Handfer-</sup> tigkeit − <sup>erhebliche psychische und physische Bean-</sup> spruchung − <sup>teilweise erschwerende Umgebungseinflüsse</sup> − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 52
 
-Funktionskette Spezialisierte Pflege und Betreuung
+Funktionskette Pflegefachvertiefung (Pflegeexpertin/Pflegeexperte)
 
 Lohnklasse 8 Lohnklasse 9
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Betreuung und Pflege in Situationen Wie LK 8, jedoch zusätzlich: mit wenig voraussehbarem und stark – Mithilfe bei der Ausbildung zur veränderlichem Verlauf: spezialisierten Pflege
+Fachlich anspruchsvolle Betreuung und Pflege in <sup>Wie LK 8, jedoch fachlich anspruchsvolle Betreu-</sup> allgemeiner oder spezialisierter Pflege mit wenig <sup>ung und Pflege in allgemeiner Pflege mit wenig</sup> vorausschaubarem und stark veränderlichem Ver- <sup>vorausschaubarem und stark veränderlichem Ver-</sup> lauf: <sup>lauf sowie zusätzlich:</sup>
 
-- Spezialaufgaben – Wahrnehmung von übergreifenden
-- spezialisierte Pflege und Betreuung Planungsaufgaben
-- Beratung und Begleitung von – fachliche Weisungsbefugnis Patientinnen und Patienten und deren Bezugspersonen
+| − | Verantwortung für den Pflegeprozess | − | Beratung von Patientinnen und Patienten und |
+|---|---|---|---|
+| − | Beratung von Patientinnen und Patienten | deren Bezugspersonen sowie Pflegenden in |
+| sowie deren Bezugspersonen | schwierigen fachspezifischen Fragen |
+| − | Ausführung von anspruchsvollen diagnosti- | − | Verantwortung für komplexe Pflegeprozesse |
+| schen Massnahmen und spezialisierter Be- | − | Mitverantwortung für die Förderung und Ent- |
+| handlungspflege nach ärztlicher Anordnung | wicklung der Pflege sowie der Qualitätssiche- |
+| − | interdisziplinäre Zusammenarbeit mit ande- | rung in der Pflege |
+| ren Berufsgruppen | − | Einführen von neuen Pflegemethoden und |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+-konzepten − <sup>Mitarbeit in der Weiterbildung von Pflegen-</sup> den − <sup>Mitarbeit in pflegespezifischen und interdiszi-</sup> plinären Projekten
 
-Krankenpflege mit Diplom und ent- Wie LK 8, jedoch zusätzlich: sprechenden Kenntnissen – hohe Praxiskenntnisse
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-- berufsbegleitende Zusatzausbildung – erhebliche Kenntnisse der Prozesse im Fachgebiet (2 Jahre) oder ver- und Abläufe innerhalb des Betriebs gleichbare Ausbildung wie HöFa I – hohe Körpergewandtheit und Hand-
-- erhebliche Praxiskenntnisse fertigkeit
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- erhebliche Körpergewandtheit und Handfertigkeit
+| − | Diplom Pflege HF mit spezialisiertem Zusatz- | − | Diplom Pflege HF mit vertieftem spezialisier- |
+|---|---|---|---|
+| wissen im Fachbereich (Umfang: DAS/NDS) | tem Fachwissen in allgemeiner Pflege |
+| und mehrjährige Praxiserfahrung | (Umfang: MAS) |
+| oder | − | langjährige Praxiserfahrung |
+| generalistisches, pflegewissenschaftliches Zu- | oder |
+| satzwissen in allgemeiner Pflege (BSc) | − | generalistisches, pflegewissenschaftliches |
+| − | gute Kenntnisse der Prozesse und Abläufe | Zusatzwissen in allgemeiner Pflege (BSc) |
+| innerhalb des Betriebs | − | mehrjährige Praxiserfahrung |
 
-Besonderes: Besonderes:
+sowie in beiden Fällen − <sup>sehr gute Kenntnisse der Prozesse und Abläu-</sup> fe innerhalb des Betriebs
 
-- erhebliche physische und psychische wie LK 8 Beanspruchung
-- teilweise erschwerende Umgebungseinflüsse
-- unregelmässige und beschränkt planbare Arbeitszeit 55
+Besonderes: <sup>Besonderes:</sup>
+
+| − | erhebliche psychische und physische Bean- | wie LK 8 |
+|---|---|---|
+
+spruchung − <sup>teilweise erschwerende Umgebungseinflüsse</sup> − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 53
 
 Lohnklasse 10
 
 Aufgaben:
 
-Beratung und Betreuung in Situationen mit vermehrt unvoraussehbarem und sehr stark veränderlichem Verlauf:
+Fachlich anspruchsvolle Betreuung und Pflege in spezialisierter Pflege mit wenig vorausschaubarem und stark veränderlichem Verlauf: − <sup>Beratung von Patientinnen und Patienten und</sup> deren Bezugspersonen sowie Pflegenden in sehr schwierigen fachspezifischen Fragen − <sup>Ausführung von anspruchsvollen diagnosti-</sup> schen Massnahmen und spezialisierter Behandlungspflege nach ärztlicher Anordnung − <sup>Verantwortung für komplexe Pflegeprozesse</sup> − <sup>Verantwortung für die Förderung und Ent-</sup> wicklung der Pflege sowie der Qualitätssicherung in der Pflege − <sup>Entwicklung und Einführung von neuen Pfle-</sup> ge methoden und -konzepten − <sup>Mitarbeit in der Weiterbildung von Pflegenden</sup> − <sup>Mitarbeit in pflegespezifischen und interdiszi-</sup> plinären Projekten und/oder in Forschungsprojekten
 
-- bereichsübergreifende Fachverantwortung
-- Entwicklung von Konzepten
-- gewisse Führungsunterstützung für die Leitung einer Abteilung
-- fachliche Weisungsbefugnis
+Ausbildung und Praxiserfahrung:
 
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
-
-Wie LK 9, jedoch zusätzlich:
-
-- sehr hohe Praxiskenntnisse
-
-oder
-
-- HöFa II, Fachhochschule oder vergleichbare Ausbildung
-- gewisse Praxiskenntnisse
+− <sup>Diplom Pflege HF mit vertieftem spezialisier-</sup> tem Fachwissen in spezialisierter Pflege (Umfang: DAS/NDS plus MAS) oder − <sup>Diplom Pflege FH (BSc) mit generalistischem,</sup> pflegewissenschaftlichem Zusatzwissen in spezialisierter Pflege (Umfang: DAS/NDS) sowie in beiden Fällen − <sup>zusätzliche Praxiserfahrung</sup> − <sup>sehr gute Kenntnisse der Prozesse und Abläu-</sup> fe innerhalb des Betriebs
 
 Besonderes:
 
-- erhebliche physische und psychische Beanspruchung
-- teilweise erschwerende Umgebungseinflüsse
-- unregelmässige und beschränkt planbare Arbeitszeit 56
-
-Funktionskette Leitung eines Pflege- und Betreuungsbereichs
-
-Lohnklasse 8 Lohnklasse 9
-
-Aufgaben: Aufgaben:
-
-Leitung einer Station bzw. eines Teil- Wie LK 8, jedoch zusätzlich: bereichs mit in der Regel vorausseh- Leitung einer Station bzw. eines barem Verlauf: Bereichs mit in der Regel weniger vor-
-
-- Leitung kleinerer stationsinterner aussehbarem Verlauf und schwierigen bzw. bereichsinterner Teilprojekte Situationen
-- Koordination der internen Ausbildung
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Krankenpflege mit Diplom Wie LK 8, jedoch zusätzlich:
-- Führungsausbildung – erhebliche Praxiskenntnisse
-- erweiterte Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-
-Besonderes: Besonderes:
-
-- gewisse psychische Beanspruchung wie LK 8
-- teilweise unregelmässige Arbeitszeit 57
-
-Lohnklasse 10
-
-Aufgaben:
-
-Leitung einer Station bzw. eines Bereichs mit weniger voraussehbarem Verlauf und unterschiedlicher Komplexität:
-
-- Leitung grösserer Projekte
-- Koordination der internen Ausbildung
-
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
-
-- Krankenpflege mit Diplom
-- Zusatzausbildung
-- hohe Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-
-Besonderes:
-
-- gewisse psychische Beanspruchung
-- teilweise unregelmässige Arbeitszeit 58
+− <sup>erhebliche psychische und physische Bean-</sup> spruchung − <sup>teilweise erschwerende Umgebungseinflüsse</sup> − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 54
 
 Funktionskette Praktische Lehrtätigkeit in der Pflege und Betreuung
 
-Lohnklasse 8 Lohnklasse 9
+Lohnklasse 7 Lohnklasse 8
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Durchführung der praktischen Ausbil- Wie LK 8, jedoch zusätzlich: dung auf einer Station: – Planung, Organisation und Durch-
+Praktische Ausbildung auf einer Station: <sup>Praktische Ausbildung auf einer Station:</sup>
 
-- Planung, Organisation, Durch- führung der praktischen Ausbildung führung und Evaluation der prak- auf mehreren Stationen tischen Ausbildung – Fachunterstützung von Praktikums-
-- Theorie-Praxis-Transfer verantwortlichen
-- Lernerfolgskontrollen – Verantwortung für den Kontakt zwischen Schule und Station
+| − | Planung, Organisation, Durchführung und | − | Planung, Organisation, Durchführung und |
+|---|---|---|---|
+| Evaluation der praktischen Ausbildung von | Evaluation der praktischen Ausbildung von |
+| Lernenden EFZ (Fachfrau/-mann Gesund- | Studierenden Pflege HF |
+| heit) | − | Theorie-Praxis-Transfer sicherstellen |
+| − | Theorie-Praxis-Transfer sicherstellen | − | Lernerfolgskontrollen durchführen |
+| − | Lernerfolgskontrollen durchführen | − | Fachunterstützung für Berufsbildner/innen |
+| − | Fachunterstützung für Berufsbildner/innen |
+| Ausbildung und Praxiserfahrung: | Ausbildung und Praxiserfahrung: |
+| − | berufliche Grundbildung mit eidg. Fähigkeits- | − | Diplom Pflege HF |
+| zeugnis (EFZ, 3 Jahre, z.B. Fachfrau/-mann | − | Zusatzausbildung Methodik/Didaktik |
+| Gesundheit) | (z.B. SVEB 2) |
+| − | Zusatzausbildung Methodik/Didaktik | − | mehrjährige Praxiserfahrung |
+| (z.B. SVEB 2) | − | gute Kenntnisse der Prozesse und Abläufe |
+| − | mehrjährige Praxiserfahrung | innerhalb des Betriebs |
+| − | Kenntnisse der Prozesse und Abläufe inner- |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+halb des Betriebs
 
-- Krankenpflege mit Diplom Wie LK 8, jedoch zusätzlich:
-- Zusatzausbildung (Pädagogik, – hohe Praxiskenntnisse Unterrichtsassistenz) – erhebliche Kenntnisse der Prozesse
-- erhebliche Praxiskenntnisse und Abläufe des Betriebs
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
+Besonderes: <sup>Besonderes:</sup>
 
-Besonderes: Besonderes:
+| − | gewisse psychische Beanspruchung | wie LK 7 |
+|---|---|---|
 
-- gewisse psychische Beanspruchung wie LK 8 59
+55
 
-Lohnklasse 10
+Lohnklasse 9 Lohnklasse 10
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Praktische Ausbildung auf mehreren Stationen: <sup>Wie LK 9, jedoch zusätzlich:</sup>
+
+| − | Planung, Organisation, Durchführung und | − | Planung, Organisation, Durchführung und |
+|---|---|---|---|
+| Evaluation der praktischen Ausbildung von | Evaluation von Spezialausbildungen |
+| Studierenden Pflege HF | − | Erarbeiten von pädagogischen Konzepten |
+| − | Theorie-Praxis-Transfer sicherstellen | − | Durchführung von Spezialaufgaben |
+| − | Lernerfolgskontrollen durchführen | − | Betreuung und Beratung von Praxislehrperso- |
+| − | Fachunterstützung für Berufsbildner/innen | nen |
+| Ausbildung und Praxiserfahrung: | Ausbildung und Praxiserfahrung: |
+| − | Diplom Pflege HF | Wie LK 9, jedoch zusätzlich: |
+| − | Zusatzausbildung Pflege (z.B. NDS) und | − | vertiefte Zusatzausbildung Methodik/Didaktik |
+| Methodik/Didaktik (z.B. SVEB 2) | (z.B. MAS) |
+| − | langjährige Praxiserfahrung |
+| − | sehr gute Kenntnisse der Prozesse und Abläu- |
+
+fe innerhalb des Betriebs
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | gewisse psychische Beanspruchung | wie LK 9 |
+|---|---|---|
+
+56
+
+Funktionskette Rettungssanität
+
+Lohnklasse 7 Lohnklasse 8
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Einsatztaktisches Leiten und Führen von rettungs- <sup>Wie LK 7, jedoch zusätzlich:</sup>
+
+| dienstlichen Einsätzen: | − | Anleiten und Überwachen von Studierenden |
+|---|---|---|
+| − | selbständige Beurteilung und Versorgung von | Rettungssanität HF |
+| Notfallpatienten inkl. Bergung und Transport | − | Mitarbeit in Arbeits-, Fach- und/oder Projekt- |
+| − | Delegation medizinischer Handlungen an | gruppen |
+| Laienhelfer und deren Anleitung | − | Anleiten von neuen Mitarbeitenden |
+| − | fachspezifische Unterstützung des Notarztes | − | Übernahme von Zusatzaufgaben als Dispo- |
+| oder der Notärztin | nent oder Disponentin |
+| − | psychische Betreuung, Information und Krisen - | − | Zusatzkompetenz Anästhesie |
+
+intervention vor Ort − <sup>Sicherstellung der rettungsdienstlichen Ein-</sup> satzbereitschaft − <sup>Einsatzdokumentation und Leistungserfas-</sup> sung − <sup>Zusammenarbeit mit Partnerorganisationen</sup>
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | Diplom Rettungssanität HF oder äquivalente | Wie LK 7, jedoch zusätzlich: |
+|---|---|---|
+| Ausbildung mit Bereitschaft zur Absolvierung | − | interne Ausbildung als Disponent oder Dispo- |
+| der schweizerischen Anerkennung | nentin |
+| − | Fahrausweis Kategorie C1/D1 BPT | − | Zusatzausbildung als Experte oder Expertin |
+| − | mehrjährige Praxiserfahrung | Anästhesie |
+| − | Kenntnisse der Prozesse und Abläufe inner- | − | langjährige Praxiserfahrung |
+| halb des Betriebs | − | gute Kenntnisse der Prozesse und Abläufe |
+
+innerhalb des Betriebs
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | erhebliche physische und psychische Bean- | wie LK 7 |
+|---|---|---|
+
+spruchung − <sup>teilweise erschwerende Umgebungseinflüsse</sup> − <sup>erhöhtes Gefahrenpotenzial bei der Arbeits-</sup> ausübung − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 57
+
+Lohnklasse 9
 
 Aufgaben:
 
-Durchführung der praktischen Ausbildung inklusive Spezialausbildungen:
+Wie LK 8, jedoch zusätzlich: − <sup>Leitung eines Fachbereichs</sup> − <sup>fachliche Weisungsbefugnis</sup>
 
-- Erarbeiten von pädagogischen Konzepten
-- Durchführung von Spezialaufgaben
-- Leitung von kleinen Projekten
-- Betreuung und Beratung von Praxislehrpersonen
-- gewisse Führungsunterstützung für die Leitung einer Abteilung
+Ausbildung und Praxiserfahrung:
 
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
-
-Wie LK 9, jedoch zusätzlich:
-
-- vertiefte Zusatzausbildung (Fachgebiet, Pädagogik)
-- hohe Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe des Betriebs
-
-Besonderes:
-
-- gewisse psychische Beanspruchung 60
+Wie LK 8, jedoch zusätzlich: − <sup>Zusatzausbildung im Fachgebiet (z.B. SVEB 1</sup> und 2, Qualitätsmanagement) − <sup>langjährige Praxiserfahrung</sup> − <sup>sehr gute Kenntnisse der Prozesse und Abläu-</sup> fe innerhalb des Betriebs 58
 
 Funktionskette Medizinische Therapie und Beratung
 
 Lohnklasse 5 Lohnklasse 6
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Ausführung einfacher zugewiesener Wie LK 5, jedoch zusätzlich: Aufgaben im Therapiebereich: – Durchführung von Therapien und
+Ausführung einfacher delegierter Aufgaben im <sup>Selbständige Durchführung von Therapien und</sup> Therapiebereich bei Einzelpersonen oder Grup- <sup>Beratungen von Einzelpersonen oder Gruppen</sup> pen. <sup>nach ärztlicher Verordnung:</sup> − <sup>Beratung und Begleitung von Patienten und</sup> deren Bezugspersonen aus sozialem und beruflichem Umfeld − <sup>interdisziplinäre Zusammenarbeit mit anderen</sup> Berufsgruppen
 
-- Durchführung einfacher Behand- Behandlungen nach Verordnung bei lungen und Therapien nach Verord- Einzelpersonen oder Gruppen nung bei Einzelpersonen oder – Festlegung von Therapie-Ziel und Gruppen -Plan
-- Vornahme von Absprachen mit anderen Berufsgruppen
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+| − | Berufsprüfung in einem therapeutischen | − | Diplom Therapie HF, z.B. in Aktivierungs- |
+|---|---|---|---|
+| Gebiet (z.B. med. Masseur/in) | therapie, oder vergleichbare Ausbildung |
+| − | mehrjährige Praxiserfahrung |
+| Besonderes: | Besonderes: |
+| − | sehr hohe Körpergewandtheit, Hand- und | wie LK 5 |
 
-- Ausbildung zum Therapeuten mit Wie LK 6, jedoch zusätzlich: Fachausweis – erweiterte Praxiskenntnisse
-- gewisse Praxiskenntnisse – Zusatzausbildung im Fachgebiet
-- sehr hohe Körpergewandtheit, – gewisse Kenntnisse der Prozesse Hand- und Fingerfertigkeit und Abläufe innerhalb des Betriebs
-
-Besonderes: Besonderes:
-
-- erhebliche psychische und hohe wie LK 5 physische Beanspruchung
-- teilweise leicht erschwerende Umgebungseinflüsse
-- teilweise unregelmässige Arbeitszeit 61
+Fingerfertigkeit − <sup>erhebliche psychische und hohe physische</sup> Beanspruchung − <sup>teilweise leicht erschwerende Umgebungsein-</sup> flüsse − <sup>teilweise unregelmässige Arbeitszeit</sup> 59
 
 Lohnklasse 7 Lohnklasse 8
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Selbständige Durchführung von Wie LK 7, jedoch zusätzlich: Therapien/Behandlungen (Zuweisung – Mitarbeit in Projekten durch Arzt): – Übernahme Spezialaufgaben
+Selbständige Durchführung von Therapien und <sup>Wie LK 7, jedoch zusätzlich Übernahme fachlicher</sup> Beratungen von Einzelpersonen oder Gruppen <sup>Verantwortung im Rahmen besonderer Aufgaben</sup> nach ärztlicher Verordnung: <sup>wie:</sup>
 
-- fachspezifische Befundaufnahme
-- Festlegung von Therapie-Ziel, -Plan und -Organisation
-- Beratung und Begleitung von Patientinnen und Patienten und deren Bezugspersonen aus sozialem und beruflichem Umfeld
-- Verfassen von Berichten zuhanden von Sozialversicherern
-- Anleitung von Auszubildenden und Mithilfe in deren Beurteilung
+| − | fachspezifische Befundaufnahme | − | Unterstützung von medizinisch-therapeuti- |
+|---|---|---|---|
+| − | Festlegung von Therapieziel, -plan und -orga- | schen Diensten bei konzeptionellen Fragen |
+| nisation | − | fachliche Ressortverantwortung |
+| − | Beratung und Begleitung von Patienten und | − | Erarbeiten von speziellen Konzepten und |
+| deren Bezugspersonen aus sozialem und | Grundlagen |
+| beruflichem Umfeld | − | Mitarbeit in Fach- und Organisationsprojekten |
+| − | interdisziplinäre Zusammenarbeit mit anderen | mit Bedeutung für den gesamten Therapie- |
+| Berufsgruppen | bereich unter Berücksichtigung darüber hin- |
+| − | Verfassen von Berichten | ausgehender Schnittstellen |
+| − | Anleitung von Studierenden und Mithilfe in | − | Referententätigkeit |
+| deren Beurteilung | − | Ausbildungsverantwortung für eine Organi- |
+| − | Mitarbeit in berufs- und fachspezifischen | sationseinheit |
+| Arbeitsgruppen und Projekten | − | Durchführung von Konzilien mit dem ärzt- |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+lichen Dienst und/oder anderen Fachdisziplinen
 
-- Grund- und Spezialausbildung mit Wie LK 7, jedoch zusätzlich: Diplom im Fachgebiet (z.B. Fach- – erhebliche Praxiskenntnisse diplom in Ergotherapie) – erhebliche Kenntnisse der Prozesse
-- erweiterte Praxiskenntnisse und Abläufe innerhalb des Betriebs
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- sehr hohe Körpergewandtheit, Hand- und Fingerfertigkeit
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Besonderes: Besonderes:
+| − | Diplom Therapie HF, z.B. in Aktivierungs- | Wie LK 7, jedoch zusätzlich: |
+|---|---|---|
+| therapie, oder vergleichbare Ausbildung | − | Spezialausbildung im Fachgebiet |
+| − | langjährige Praxiserfahrung | − | mehrjährige Praxiserfahrung |
+| oder | − | gute Kenntnisse der Prozesse und Abläufe |
+| − | Diplom Therapie FH (BSc), z.B. in Physio- | innerhalb des Betriebs |
 
-- erhebliche psychische und hohe wie LK 7 physische Beanspruchung
-- teilweise leicht erschwerende Umgebungseinflüsse
-- teilweise unregelmässige Arbeitszeit 62
+oder Ergotherapie, Ernährungsberatung
 
-Funktionskette Spezialisierte medizinische Therapie und Beratung
+Besonderes: <sup>Besonderes:</sup>
 
-Lohnklasse 8 Lohnklasse 9
+| − | sehr hohe Körpergewandtheit, Hand- und | wie LK 7 |
+|---|---|---|
 
-Aufgaben: Aufgaben:
+Fingerfertigkeit − <sup>erhebliche psychische und hohe physische</sup> Beanspruchung − <sup>teilweise leicht erschwerende Umgebungsein-</sup> flüsse − <sup>teilweise unregelmässige Arbeitszeit</sup> 60
 
-Beratung und Therapie in Situationen Wie LK 8, jedoch zusätzlich: mit wenig voraussehbarem und stark – Mithilfe bei der Ausbildung zur veränderlichem Verlauf: spezialisierten Therapie und
-
-- spezialisierte Beratung und Beratung Therapie – Leitung oder Mitarbeit über-
-- Durchführung von komplexen Bera- greifender Projekte tungen und Instruktionen anderer – Planungsaufgaben Fachbereiche und Dienste – fachliche Weisungsbefugnis
-- Spezialaufgaben
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Diplomausbildung in medizinischer wie LK 8 Therapie oder Beratung
-- Zusatzausbildung
-- erhebliche Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- erhebliche Körpergewandtheit und Handfertigkeit
-
-Besonderes: Besonderes:
-
-- hohe physische und erhebliche Wie LK 8, jedoch: psychische Beanspruchung – erhebliche physische und psychische
-- teilweise erschwerende Umgebungs- Beanspruchung einflüsse
-- teilweise unregelmässige Arbeitszeit 63
-
-Lohnklasse 10
+Lohnklasse 9
 
 Aufgaben:
 
-Beratung und Therapie in Situationen mit vermehrt unvorhersehbarem Verlauf und komplexen Situationen:
+Wie LK 8, jedoch zusätzlich: − <sup>Fachverantwortung für einen Bereich</sup> (Mitarbeitende schulen, Supervision, ständige Aktualisierung der Behandlungsschemata) − <sup>Leitung fachübergreifender Projekte</sup> − <sup>Coaching und Führungsaufgabe im speziali-</sup> sierten Bereich mit fachlicher Weisungsbefugnis
 
-- Einsatz differenzierter Therapieformen mit ständiger Nachevaluation
-- Durchführung der Ausbildung zur spezialisierten Therapie und Beratung
-- gewisse Führungsunterstützung für die Leitung einer Abteilung
+Ausbildung und Praxiserfahrung:
 
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
-
-- Diplomausbildung in medizinischer Therapie oder Beratung
-- vertiefte Zusatzausbildung
-- hohe Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- erhebliche Körpergewandtheit und Handfertigkeit
-
-Besonderes:
-
-- gewisse physische und erhebliche psychische Beanspruchung
-- teilweise erschwerende Umgebungseinflüsse
-- teilweise unregelmässige Arbeitszeit 64
+− <sup>langjährige Praxiserfahrung</sup> 61 62
 
 Funktionskette Medizinische Technik
 
 Lohnklasse 5 Lohnklasse 6
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Ausführung von einfachen medizinisch- Wie LK 5, jedoch zusätzlich: technischen Routinearbeiten wie: Selbständige Ausführung von
+Ausführung von medizinisch-technischen Routine- <sup>Selbständige Ausführung von anspruchsvollen</sup> arbeiten wie: <sup>medizinisch-technischen Arbeiten in einem zuge-</sup>
 
-- Durchführung von Analysen anspruchsvollen medizinisch-techni-
-- Anwendung spezieller Techniken schen Arbeiten in einem zugewiesenen
-- Durchführung von Röntgenaufnah- Aufgabengebiet: men und Entwicklung derselben – Durchführung schwieriger Analysen
-- Aufbereiten und Bereitstellen von bzw. Untersuchungen Instrumenten und Zureichung der – Anleitung von Auszubildenden Instrumente während der Operation
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Ausbildung in medizinisch-techni- Wie LK 5, jedoch zusätzlich: scher Assistenz oder Pharma- – Grund- und Spezialausbildung im assistenz mit Fachausweis Fachgebiet (z.B. Fachdiplom in
-- gewisse Praxiskenntnisse MTRA)
-- gewisse Hand- und Fingerfertigkeit – erweiterte Praxiskenntnisse
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- gewisse Hand- und Fingerfertigkeit
-
-Besonderes: Besonderes:
-
-- gewisse psychische und physische wie LK 5 Beanspruchung
-- teilweise sehr erschwerende Umgebungseinflüsse
-- recht häufig unregelmässige Arbeitszeit 65
-
-Lohnklasse 7 Lohnklasse 8
-
-Aufgaben: Aufgaben:
-
-Ausführung von sehr anspruchsvollen Wie LK 7, jedoch zusätzlich: medizinisch-technischen Arbeiten in Spezielle Untersuchungen bzw. Facheinem zugewiesenen Aufgabengebiet: verantwortung im Spezialgebiet
-
-- Durchführung sehr schwieriger (z.B. Elektronische Mikroskopie, Analysen Immunhämatologie)
-- Mitarbeit in Arbeitsgruppen und/oder Projekten
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Grund- und Spezialausbildung im – vertiefte Zusatzausbildung im Fachgebiet (z.B. Fachdiplom in Fachgebiet MTRA) – hohe Praxiskenntnisse
-- erhebliche Praxiskenntnisse – erweiterte Kenntnisse der Prozesse
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs und Abläufe innerhalb des Betriebs
-- gewisse Hand- und Fingerfertigkeit
-
-Besonderes: Besonderes:
-
-- gewisse psychische und physische wie LK 7 Beanspruchung
-- teilweise sehr erschwerende Umgebungseinflüsse
-- recht häufig unregelmässige Arbeitszeit 66
-
-Funktionskette Gruppenleitung medizinische Therapie, Technik und Beratung
-
-Lohnklasse 8 Lohnklasse 9
-
-Aufgaben: Aufgaben:
-
-Leitung einer kleineren Gruppe von Leitung einer grösseren Gruppe bzw. Beraterinnen oder Therapeuten bzw. eines Fachbereichs unter Angabe von Führungsunterstützung der Leitung des klaren Richtlinien: Sachbereichs: – Bearbeitung teilweise konzeptio-
-
-- Planung der Einsätze, Überwachung neller Aufgabenstellungen und Evaluation der Arbeit – Leitung von Arbeitsgruppen oder
-- Mitarbeit in Arbeitsgruppen kleineren Projekten und/oder Projekten
-- Erledigung administrativer Arbeiten
-- Anleitung von Auszubildenden
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Grund- und Spezialausbildung im – Grund- und Spezialausbildung im Fachgebiet (z.B. Physiotherapie) Fachgebiet
-- erweiterte Praxiskenntnisse – Zusatzausbildung im Fachbereich
-- erweiterte Kenntnisse der Prozesse – Führungsausbildung und Abläufe innerhalb des Betriebs – erhebliche Praxiskenntnisse
-- erhebliche Körpergewandtheit und – erhebliche Kenntnisse der Prozesse Handfertigkeit und Abläufe innerhalb des Betriebs
-- erhebliche Körpergewandtheit und Handfertigkeit
-
-Besonderes: Besonderes:
-
-- erhebliche psychische und physische wie LK 8 Beanspruchung 67
-
-Lohnklasse 10
-
-Aufgaben:
-
-Wie LK 9, jedoch zusätzlich:
-
-- Leitung einer grossen Gruppe von Beraterinnen oder Therapeuten
-- Leitung von Projekten
-
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
-
-Wie LK 9, jedoch zusätzlich:
-
-- hohe Praxiskenntnisse
-
-Besonderes:
-
-- erhebliche psychische und physische Beanspruchung 68 69
-
-<sup>18</sup>
-
-<sup>17</sup>
-
-<sup>16</sup>
-
-<sup>15</sup>
-
-<sup>14</sup>
-
-<sup>13</sup>
-
-<sup>12</sup>
-
-<sup>11</sup>
-
-<sup>10</sup>
-
-<sup>9</sup>
-
-<sup>8</sup>
-
-<sup>7</sup>
-
-<sup>6</sup>
-
-<sup>5</sup>
-
-<sup>4</sup> Funktionsraster: d. Infrastruktur, Handwerk und Technik
-
-<sup>3</sup>
-
-<sup>2</sup>
-
-<sup>1</sup> Funktionsraster: <sup>d. Infrastruktur, Handwerk und Technik</sup> Klassen
-
-| 7-10 | 7-10 | 7-10 |
+| − | Durchführen von einfacheren Analysen | wiesenen Aufgabengebiet: |
 |---|---|---|
-| 1-4 | 4-7 | 4-7 | 1-4 | 4-7 |
+| − | Durchführen von Foto- resp. Röntgenaufnah- | − | Bedienen von komplexen technischen Ein- |
+| men im Kompetenzbereich und Entwicklung | richtungen |
+| derselben | − | Durchführung anspruchsvoller Analysen bzw. |
+| − | Aufbereiten und Bereitstellen von Instrumen- | Untersuchungen |
+| ten und Zureichen der Instrumente während | − | Durchführen von Qualitätssicherungsmass - |
+| der Operation | nahmen |
+| − | administrative Aufgaben und Lagerbewirt- | − | Anleiten von Lernenden |
+| schaftung | − | Verantwortung für reibungslosen Ablauf und |
+| − | Verkauf von Medikamenten, Heilmitteln usw. | fachliche und pflegerische Betreuung der |
+| nach Rücksprache mit pharmazeutischer | Patientinnen und Patienten während deren |
+| Fachperson | Aufenthalt im OP-Bereich |
+| − | Herstellung von einfachen pharmazeutischen | − | selbständige Instrumentiertätigkeit im OP |
+| Produkten nach Anleitung | − | Berücksichtigung der Hygienerichtlinien und |
 
-Assistenzfunktionen Hauswirtschaft und Restauration Assistenzfunktionen Handwerk und Technik Leitung Hauswirtschaft und Küche Hauswirtschaft und Restauration Gruppenleitung Hauswirtschaft <sup>Leitung Handwerk und Technik</sup> Technische Sachbearbeitung Handwerk und Technik Funktion
+Sterilität
 
-FG
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-| III | III | III | III | III | III | III | III |
-|---|---|---|---|---|---|---|---|
+| − | berufliche Grundbildung mit eidg. Fähigkeits- | − | berufliche Grundbildung wie LK 5 |
+|---|---|---|---|
+| zeugnis (EFZ, 3 Jahre, z.B. Med. Praxisassis - | − | mehrjährige Praxiserfahrung |
+| tent/in, Dental-/Pharma-Assistent/in) | oder |
+| − | mehrjährige Praxiserfahrung | − | Diplom medizin-technischer Beruf HF |
+| − | Kenntnisse der Prozesse und Abläufe inner- |
 
-70
+halb des Betriebs
 
-Funktionskette Assistenzfunktionen Hauswirtschaft und Restauration
+Besonderes: <sup>Besonderes:</sup>
 
-Lohnklasse 1 Lohnklasse 2
+| − | gewisse Hand- und Fingerfertigkeit | wie LK 5 |
+|---|---|---|
+| − | gewisse psychische und physische Beanspru- |
 
-Aufgaben: Aufgaben:
-
-Ausführung einfacher, ablaufmässig Wie LK 1, jedoch zusätzlich: genau vorgeschriebener Tätigkeiten im Ausführung verschiedener einfacher Bereich Hausdienst (Reinigung), Tätigkeiten nach konkreten Anwei- Textilpflege, Restauration: sungen:
-
-- Reinigungsarbeiten aller Art – Erledigung spezieller Reinigungs-
-- Bedienung von Maschinen wie arbeiten z.B. in Operationsräumen, Geschirrspüler,Waschmaschine Intensivstationen
-- Erledigung von einfachen Küchen- – Ausführung einfacher Textilpflegearbeiten wie Rüsten, Mithilfe bei arbeiten wie Bügeln, Flickarbeiten der Essensausgabe – Mitwirkung in der Küche beim Anrichten von Tellern
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Ausbildung und Einarbeitung, Wie LK 1, jedoch zusätzlich:
-
-<sup>1</sup> ⁄<sup>4</sup> Jahr – Ausbildung und Einarbeitung,
-
-- gewisse Praxiskenntnisse [^2_umschreibung_der_funktionen-3]⁄<sup>2</sup> Jahr
-- gewisse Körpergewandtheit, – erweiterte Praxiskenntnisse Hand- und Fingerfertigkeit
-
-Besonderes: Besonderes:
-
-- erhebliche physische Beanspru- wie LK 1 chung
-- teilweise erschwerende Umgebungseinflüsse
-- recht häufig unregelmässige Arbeitszeit (Hausdienst, Restauration) 71
-
-Lohnklasse 3 Lohnklasse 4
-
-Aufgaben: Aufgaben:
-
-Ausführung vielseitiger einfacher Tätig- Wie LK 3, jedoch zusätzlich: keiten im Bereich Textilpflege, Restau- Erledigung vielseitiger, relativ schwieriration nach konkreten Anweisungen: ger Tätigkeiten im Bereich Textilpflege,
-
-- Erledigung vielseitiger Textilpflege- wie Koordination der Tätigkeiten, arbeiten wie Näharbeiten, spezielle schwierige Näharbeiten Reinigung – Zubereitung der warmen Mahl-
-- Zubereitung von Menübestand- zeiten teilen – Erledigung von verschiedenen ein-
-- Erledigung von anspruchsvollen fachen administrativen Tätigkeiten Serviceaufgaben (Bankette, Gäste usw.), Bedienung und Abrechnung der Kasse
-- Erledigung von einfachen administrativen Tätigkeiten
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Ausbildung und Einarbeitung, 1 Jahr Wie LK 3, jedoch zusätzlich:
-- erweiterte Praxiskenntnisse – Ausbildung und Einarbeitung,
-- gewisse bzw. erhebliche (Bereich 1[^2_umschreibung_der_funktionen-4]⁄<sup>2</sup> Jahre Textilpflege) Hand- und Finger- – erhebliche Praxiskenntnisse fertigkeit
-
-Besonderes: Besonderes:
-
-- erhebliche physische Beanspru- wie LK 3 chung
-- teilweise erschwerende Umgebungseinflüsse
-- gewisse Beanspruchung der Sinnesorgane (Restauration)
-- recht häufig unregelmässige Arbeitszeit (Restauration) 72
-
-Funktionskette Hauswirtschaft und Restauration
-
-Lohnklasse 4 Lohnklasse 5
-
-Aufgaben: Aufgaben:
-
-Ausführung vielseitiger Tätigkeiten im Wie LK 4, jedoch zusätzlich: Bereich Hauswirtschaft und Restaura- – Mitwirkung bei der Zusammensteltion nach konkreten Anweisungen: lung von Menüplänen
-
-- Zubereitung von Menübestand- – fachliche Weisungsbefugnis gegenteilen und warmen Mahlzeiten auf- über Assistenzfunktionen im grund eines Menüplans Bereich Restauration oder Textil-
-- Erledigung der schwierigen und pflege heiklen Tätigkeiten im Bereich – Wahrnehmung organisatorischer Textilpflege und administrativer Tätigkeiten
-- Ausführen einfacher wiederkehren- – Ausführen von Bestellungen der Bestellungen
-- Erledigung von verschiedenen einfachen administrativen Aufgaben
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Berufslehre, 3 Jahre, oder vergleich- Wie LK 4, jedoch zusätzlich: bare Ausbildung – erweiterte Praxiskenntnisse
-- gewisse Praxiskenntnisse
-- gewisse Hand- und Fingerfertigkeit
-
-Besonderes: Besonderes:
-
-- gewisse physische Beanspruchung wie LK 4
-- teilweise erschwerende Umgebungseinflüsse
-- gewisse Beanspruchung der Sinnesorgane (Restauration)
-- recht häufig unregelmässige Arbeitszeit (Restauration) 73
-
-Lohnklasse 6 Lohnklasse 7
-
-Aufgaben: Aufgaben:
-
-Ausführung vielseitiger Tätigkeiten im Wie LK 6, jedoch zusätzlich: Bereich Restauration unter Vorgabe – Zubereitung sämtlicher Mahlzeiten von klaren Richtlinien: einer vielseitigen Küche (inkl. Diät-
-
-- Zubereitung von vielseitigen küche) warmen Mahlzeiten – Selbständige Erarbeitung von
-- Abänderung der Menüs für ver- Menüvorschlägen schiedene Diätkostformen (Umset- – Erledigung von Aufgaben für die zung von ärztlichen Verordnungen) Küchenchefin/den Küchenchef
-- Zusammenstellung von Menü- (z.B. bei besonderen Anlässen) plänen – Verantwortung für die Erledigung
-- fachliche Weisungsbefugnis gegen- von administrativen Tätigkeiten über Assistenzfunktionen im Bereich Restaurationen
-- Erledigen von administrativen Aufgaben
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Berufslehre, 3 Jahre, oder vergleich- Wie LK 6, jedoch zusätzlich: bare Ausbildung – hohe Praxiskenntnisse
-- Zusatzausbildung (Spezialkurse)
-- erhebliche Praxiskenntnisse
-- gewisse Hand- und Fingerfertigkeit
-
-Besonderes: Besonderes:
-
-- gewisse physische Beanspruchung wie LK 6
-- teilweise erschwerende Umgebungseinflüsse
-- gewisse Beanspruchung der Sinnesorgane (Restauration)
-- recht häufig unregelmässige Arbeitszeit (Restauration) 74
-
-Funktionskette Gruppenleitung Hauswirtschaft
-
-Lohnklasse 4 Lohnklasse 5
-
-Aufgaben: Aufgaben:
-
-Leitung einer sehr kleinen Gruppe im Wie LK 4, jedoch zusätzlich: Bereich Hausdienst oder Textilpflege Leitung einer kleinen Gruppe mit ausmit ausführenden Tätigkeiten unter führenden Tätigkeiten unter Vorgabe Vorgabe eines engen Rahmens: eines vorwiegend engen Rahmens:
-
-- Planung und Disposition der – Erledigung der mit der Führung ver- Mitarbeitenden bundenen administrativen Aufgaben
-- Mitwirkung bei der Zielverein- – Ausführen von Bestellungen barung und der Leistungsbeurteilung
-- Erledigung der schwierigen und heiklen Tätigkeiten im Bereich Hausdienst oder Textilpflege
-- Ausführung einfacher wiederkehrender Bestellungen
-- Führen von einfachen Gesprächen und Abklärungen mit Kundinnen und Kunden
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Ausbildung, 2 Jahre Wie LK 4, jedoch zusätzlich:
-- erweiterte Praxiskenntnisse – erhebliche Praxiskenntnisse
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- gewisse Körpergewandtheit, Hand- und Fingerfertigkeit
-
-Besonderes: Besonderes:
-
-- erhebliche physische Beanspru- wie LK 4 chung
-- teilweise erschwerende Umgebungseinflüsse 75
-
-Lohnklasse 6 Lohnklasse 7
-
-Aufgaben: Aufgaben:
-
-Leitung einer relativ grossen Gruppe im Wie LK 6, jedoch zusätzlich: Bereich Hausdienst,Textilpflege mit Personelle und fachliche Führung einer ausführenden und z.T. dispositiven sehr grossen Gruppe im Bereich Haus- Tätigkeiten unter Vorgabe von klaren dienst oder Textilpflege Richtlinien (z.B. in einer sehr grossen Lingerie wie der des Kantonsspitals):
-
-- Erledigung der mit der Führung verbundenen administrativen Aufgaben
-- Führen von schwierigeren Gesprächen und Abklärungen
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Ausbildung und Führungskurse, Wie LK 6, jedoch zusätzlich: 3 Jahre – hohe Praxiskenntnisse
-- erhebliche Praxiskenntnisse
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- gewisse Körpergewandtheit, Hand- und Fingerfertigkeit
-
-Besonderes: Besonderes:
-
-- gewisse physische Beanspruchung wie LK 6
-- teilweise erschwerende Umgebungseinflüsse 76
-
-Funktionskette Leitung Hauswirtschaft und Küche
+chung − <sup>teilweise sehr erschwerende Umgebungsein-</sup> flüsse − <sup>oft unregelmässige Arbeitszeit</sup> 63
 
 Lohnklasse 7 Lohnklasse 8
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Leitung eines kleinen hauswirtschaft- Wie LK 07, jedoch zusätzlich: lichen Bereichs (kleines Heim) oder Leitung eines hauswirtschaftlichen eines kleinen Küchenbetriebs mit aus- Bereichs oder eines mittelgrossen führenden, z.T. dispositiven Aufgaben Küchenbetriebs mit dispositiven nach klaren Richtlinien: Aufgaben:
+Selbständige Ausführung von sehr anspruchsvollen <sup>Wie LK 7, jedoch zusätzlich:</sup>
 
-- Koordination der Versorgung und – Gestaltung der Arbeitsabläufe Einkauf für Küche,Textilpflege und – Erstellung der Budgets, Über- Hausdienst wachung der Kosten
-- Zubereitung von Mahlzeiten einer – Erarbeitung und Umsetzung von vielseitigen Küche einfacheren Konzepten
-- Erledigung der mit der Führung verbundenen administrativen Aufgaben
+| medizinisch-technischen Arbeiten in einem breiten | − | Fach-, Organisations- und teilweise gewisse |
+|---|---|---|
+| zugewiesenen Aufgabengebiet: | Führungsverantwortung, z.B. als Stellvertre- |
+| − | Durchführung schwieriger Analysen bzw. | tung eines Team-/Gruppenleiters |
+| Untersuchungen | − | Fachverantwortung für Durchführung bzw. |
+| − | Mitarbeit in Fach- und/oder Organisations- | Überwachung von Spezialuntersuchungen |
+| projekten | − | Mitarbeit bei der Überwachung und Umset- |
+| − | Planungsaufgaben | zung der Qualitätsstandards |
+| − | Übernahme von Spezialaufgaben (z.B. Verant- | − | Mitarbeit bei wissenschaftlichen Tätigkeiten |
+| wortung für Spezialgebiet) | − | Leitung von Organisationsprojekten oder |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+Mitarbeit in Fachprojekten
 
-- Berufslehre, 4 Jahre (Hauswirt- Wie LK 7, jedoch zusätzlich: schaftliche/r Betriebsleiter/in) oder – betriebswirtschaftliche Grunddreijährige Lehre (Koch) mit kenntnisse Zusatz- und Führungsausbildung – erhebliche Praxiskenntnisse
-- erweiterte Praxiskenntnisse – erhebliche Kenntnisse der Prozesse
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs und Abläufe innerhalb des Betriebs (Hauswirtschaft)
-- gewisse Hand- und Fingerfertigkeit (Restauration)
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Besonderes: Besonderes:
+| − | Diplom medizin-technischer Beruf HF | Wie LK 7, jedoch zusätzlich: |
+|---|---|---|
+| − | mehrjährige Praxiserfahrung | − | vertiefte Zusatzausbildung im Fachgebiet |
+| − | Kenntnisse der Prozesse und Abläufe inner- | − | langjährige Praxiserfahrung |
+| halb des Betriebs | − | gute Kenntnisse der Prozesse und Abläufe |
 
-- teilweise unregelmässige Arbeitszeit wie LK 7
-- gewisse Beanspruchung der Sinnesorgane und gelegentlich erschwerende Umgebungseinflüsse (Restauration) 77
+innerhalb des Betriebs
 
-Lohnklasse 9 Lohnklasse 10
+Besonderes: <sup>Besonderes:</sup>
 
-Aufgaben: Aufgaben:
+| − | gewisse psychische und physische Beanspru- | wie LK 7 |
+|---|---|---|
 
-Leitung eines grossen hauswirtschaft- Wie LK 9, jedoch zusätzlich: lichen Bereichs oder einer grossen Leitung eines sehr grossen hauswirt- Küche mit vorwiegend dispositiven Auf- schaftlichen Bereichs oder einer Grossgaben unter Angabe von teilweise nur küche mit dispositiven und z.T. konzep- noch generellen Richtlinien: tionellen Aufgaben unter Vorgabe von
+chung − <sup>teilweise sehr erschwerende Umgebungsein-</sup> flüsse − <sup>ziemlich oft unregelmässige Arbeitszeit</sup> 64
 
-- gewisse Führungsunterstützung für generellen Richtlinien: die Leitung einer Dienststelle – Wahrnehmung von z.T. konzep- (Hauswirtschaft) tionellen Aufgaben für die Leitung
-- Erarbeitung und Umsetzung von Ökonomie (Hauswirtschaft) einfacheren Konzepten – Leitung von einfacheren
-- Erstellung der Budgets, Über- Teilprojekten wachung der Kosten, Koordination der Mittel
-- Erledigung von administrativen und organisatorischen Aufgaben
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Berufslehre, 4 Jahre (Hauswirt- Wie LK 9, jedoch zusätzlich: schaftliche/r Betriebsleiter/in) oder – Zusatzausbildung in Führung und dreijährige Lehre (Koch) mit Betriebswirtschaft (Bereich Haus- Weiterbildung zum/zur Küchen- wirtschaft) chef/in) – hohe Kenntnisse der Prozesse und
-- betriebswirtschaftliche Grund- Abläufe innerhalb des Betriebs kenntnisse (Bereich Hauswirtschaft)
-- erhebliche Praxiskenntnisse – hohe Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-
-Besonderes: Besonderes:
-
-- teilweise unregelmässige Arbeitszeit wie LK 9
-- gewisse Beanspruchung der Sinnesorgane und gelegentlich leicht erschwerende Umgebungseinflüsse (Restauration) 78
-
-Funktionskette Assistenzfunktionen Handwerk und Technik
-
-Lohnklasse 1 Lohnklasse 2
-
-Aufgaben: Aufgaben:
-
-Ausführung von sehr einfachen manu- Wie LK 1, jedoch zusätzlich: ellen Tätigkeiten im Bereich Garten- – sehr schmutzige Reinigungsarbeiten bau, Landwirtschaft,Tiefbau,Wald- – Ausführung von einfachen manuelbewirtschaftung,Werkstätten usw. nach len Tätigkeiten konkreten Anweisungen: – Erledigung einfacher Unterhalts-
-
-- Reinigungsarbeiten aller Art arbeiten an Fahrzeugen, Maschinen,
-- Erledigung einfacher Unterhalts- Geräten usw. und Pflegearbeiten an Geräten, – Erledigung einfacher Lager- und Anlagen, Kulturen und im Wald Speditionsaufgaben
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Ausbildung und Einarbeitung, Wie LK 1, jedoch zusätzlich:
-
-<sup>1</sup> ⁄<sup>4</sup> Jahr – Ausbildung und Einarbeitung,
-
-- erhebliche Körpergewandtheit und [^2_umschreibung_der_funktionen-5]⁄<sup>2</sup> Jahr Handfertigkeit – gewisse Praxiskenntnisse
-
-Besonderes: Besonderes:
-
-- hohe physische Beanspruchung wie LK 1
-- oft erschwerende Umgebungs- (Bei technischen Aufgaben sind die einflüsse Beanspruchungen und die Umgebungs-
-- teilweise unregelmässige Arbeitszeit einflüsse weniger ausgeprägt.) 79
-
-Lohnklasse 3 Lohnklasse 4
-
-Aufgaben: Aufgaben:
-
-Ausführung von vielseitigen einfachen Wie LK 3, jedoch zusätzlich: manuellen Tätigkeiten im Bereich – Ausführung vielseitiger, relativ Gartenbau, Landwirtschaft,Tiefbau, schwieriger Tätigkeiten Waldbewirtschaftung,Werkstätten usw. – Lenkung eines LKW-Fahrzeuges oder von vielseitigen technischen Tätig- mit spezieller Ladung, Hebevorrichkeiten im Bereich Labor usw. nach tung oder Anhänger konkreten Anweisungen: – fachliche Anleitung einer sehr
-
-- Erledigung vielseitiger Unterhalts- kleinen Gruppe von Mitarbeitenden und Pflegearbeiten z.B. aus dem Unterhaltsdienst
-- Lenkung eines LKW-Fahrzeuges
-- Ausführung einfacher Laborarbeiten
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Ausbildung und Einführung am Wie LK 3, jedoch zusätzlich: Arbeitsplatz, 1 Jahr – Ausbildung und Einführung am
-- erweiterte Praxiskenntnisse Arbeitsplatz, 1[^2_umschreibung_der_funktionen-6]⁄<sup>2</sup> Jahre
-- erhebliche Körpergewandtheit und – erhebliche Praxiskenntnisse Handfertigkeit bzw. Fingerfertigkeit (Bereich Labor)
-
-Besonderes: Besonderes:
-
-- hohe physische Beanspruchung wie LK 3
-- oft erschwerende Umgebungseinflüsse
-- teilweise unregelmässige Arbeitszeit
-
-(Bei technischen Aufgaben sind die Beanspruchungen und die Umgebungseinflüsse weniger ausgeprägt.) 80
-
-Funktionskette Handwerk und Technik
-
-Lohnklasse 4 Lohnklasse 5
-
-Aufgaben: Aufgaben:
-
-Ausführung vielseitiger handwerklicher Wie LK 4, jedoch zusätzlich: oder technischer Tätigkeiten im Bereich – Erledigung von Reparaturen an Gartenbau, Landwirtschaft, Labor,Tief- Fahrzeugen, Geräten oder Unterbau,Waldbewirtschaftung,Werkstätten, haltsaufgaben an technischen Gebäudeunterhalt usw. nach konkreten Anlagen Anweisungen: – Bedienung und Wartung von
-
-- Erledigung verschiedener Arbeiten Spezialfahrzeugen und -maschinen an oder in Anlagen, Gebäuden, – Ausführen des Unterhaltsdienstes Kulturen, im Wald und auf den an Gebäuden und Liegenschaften Strassen – Durchführung vielseitiger Labor-
-- Erledigung einfacher Reparaturen arbeiten an Fahrzeugen oder Maschinen
-- Bedienung verschiedener Holz- oder Metallbearbeitungsmaschinen
-- selbständige Durchführung von Routineanalysen
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- handwerkliche Berufslehre, 3 Jahre Wie LK 4, jedoch zusätzlich:
-- gewisse Praxiskenntnisse – technische oder handwerkliche
-- erhebliche Körpergewandtheit, Berufslehre (4 Jahre) oder drei- Hand- und Fingerfertigkeit jährige Lehre mit entsprechenden Kenntnissen
-- erweiterte Praxiskenntnisse
-
-Besonderes: Besonderes:
-
-- hohe physische Beanspruchung wie LK 4
-- teilweise sehr erschwerende Umgebungseinflüsse
-
-(Bei technischen Aufgaben sind die Beanspruchung und die Umgebungseinflüsse weniger ausgeprägt.) 81
-
-Lohnklasse 6 Lohnklasse 7
-
-Aufgaben: Aufgaben:
-
-Ausführung vielseitiger handwerklicher Wie LK 6, jedoch zusätzlich: oder technischer Tätigkeiten im Bereich – Erledigung sehr schwieriger Repa- Gartenbau, Landwirtschaft, Labor,Tief- raturen bzw.Wartung technisch sehr bau,Waldbewirtschaftung,Werkstätten, komplizierter Anlagen Gebäudeunterhalt usw. aufgrund von – Verantwortung für einen spezialiklaren Richtlinien: sierten technischen Ablauf
-
-- Erledigung schwieriger Arbeiten an oder in Anlagen, Gebäuden, Kulturen, im Wald und auf Strassen
-- Ausführung schwieriger Reparaturen
-- Überwachung und Wartung von technischen Betriebsanlagen
-- Durchführung relativ schwieriger Laborarbeiten
-- Ausführung einfacher Konstruktionsarbeiten
-- fachliche Weisungsbefugnis
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- technische oder handwerkliche Wie LK 6, jedoch zusätzlich: Berufslehre (4 Jahre) oder drei- – Zusatzausbildung (Spezialkurse) jährige Lehre mit entsprechenden – erhebliche Praxiskenntnisse Kenntnissen
-- erweiterte Praxiskenntnisse
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- erhebliche Körpergewandtheit, Hand- und Fingerfertigkeit
-
-Besonderes: Besonderes:
-
-- erhebliche physische Beanspru- wie LK 6 chung
-- teilweise erschwerende Umgebungseinflüsse
-
-(Bei technischen Aufgaben sind die Beanspruchung und die Umgebungseinflüsse weniger ausgeprägt.) 82
-
-Funktionskette Leitung Handwerk und Technik
+Funktionskette Führung Sachbereich Gesundheit
 
 Lohnklasse 7 Lohnklasse 8
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Leitung einer kleinen Gruppe mit aus- Wie LK 7, jedoch zusätzlich: führenden, dispositiven und plane- Leitung einer Gruppe mit dispositiven rischen Aufgaben unter Vorgabe von und planerischen Aufgaben: klaren Richtlinien: – Mitarbeit in technischen Projekten
+Personelle und organisatorische Führung eines <sup>Wie LK 7, jedoch personelle und organisatorische</sup> Teils einer Organisationseinheit (Team) mit in der <sup>Führung eines Teils einer Organisationseinheit</sup> Regel voraussehbarem Verlauf: <sup>(Team) von Pflegefachpersonen oder von Fachper-</sup>
 
-- Wahrnehmung von vielseitigen – Erledigung schwieriger Abkläruntechnischen oder handwerklichen gen und Auskünfte Tätigkeiten
-- Erledigung der mit der Führung verbundenen administrativen Aufgaben
+| − | Übernahme von Fachaufgaben | sonen in der medizinischen Technik: |
+|---|---|---|
+| − | Mitarbeit bei der Erstellung von Entschei- | − | Übernahme von fachlich anspruchsvolleren |
+| dungsgrundlagen für die Abteilungsleitung | Aufgaben im Fachgebiet |
+| − | Leitung kleinerer abteilungs- bzw. bereichs- | − | Mitarbeit bei der Erstellung von Entschei- |
+| interner Teilprojekte | dungsgrundlagen für die Abteilungsleitung |
+| − | Leitung kleinerer abteilungs- bzw. bereichs- |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+interner Teilprojekte
 
-- technische oder handwerkliche Wie LK 7, jedoch zusätzlich: Berufslehre, 4 Jahre – erhebliche Praxiskenntnisse
-- Zusatz- und Führungsausbildung
-- erweiterte Praxiskenntnisse
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- gewisse Hand- und Fingerfertigkeit
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Besonderes: Besonderes:
+| − | berufliche Grundbildung mit eidg. Fähigkeits- | Wie LK 7, jedoch Diplom Pflege HF oder Diplom |
+|---|---|---|
+| zeugnis (EFZ, 3 Jahre, z.B. EFZ | HF in medizinischer Technik (z.B. BMA, MTR): |
+| Fachfrau/mann Gesundheit oder EFZ Med. | − | Führungskompetenzen |
+| Praxisassistent/in) | − | zusätzliche Praxiserfahrung |
+| − | grundlegende Führungskompetenzen | − | gute Kenntnisse der Prozesse und Abläufe |
+| − | mehrjährige Praxiserfahrung | innerhalb des Betriebs |
+| − | Kenntnisse der Prozesse und Abläufe inner- |
 
-- teilweise leicht erschwerende wie LK 7 Umgebungseinflüsse 83
+halb des Betriebs
 
-Lohnklasse 9 Lohnklasse 10
+Besonderes: <sup>Besonderes:</sup>
 
-Aufgaben: Aufgaben:
+| − | gewisse psychische Beanspruchung | wie LK 7 |
+|---|---|---|
+| − | teilweise unregelmässige Arbeitszeit |
 
-Leitung einer Gruppe mit vorwiegend Wie LK 9, jedoch zusätzlich: dispositiven, planerischen Aufgaben Leitung einer grösseren Gruppe mit unter Vorgabe klarer, teilweise aber dispositiven und teilweise konzeptioauch genereller Richtlinien: nellen Aufgaben nach generellen
-
-- Leitung von Teilprojekten Richtlinien:
-- Mitarbeit beim Erstellen von – Leitung von Teilprojekten oder einfachen Konzepten in einem Sach- kleinen Projekten bereich
-- Erstellung des Budgets,Überwachen der Kosten
-- Wahrnehmung von anspruchsvollen Aufgaben aus dem Bereich der technischen Sachbearbeitung
-- gewisse Führungsunterstützung für die Leitung einer Abteilung
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- technische oder handwerkliche Wie LK 9, jedoch zusätzlich: Berufslehre, 4 Jahre – hohe Praxiskenntnisse
-- vertiefte Zusatzausbildung (Technikerschule TS oder Höhere Fachprüfung) und Führungsausbildung oder Zusatzausbildung in Projektmanagement bei Projektverantwortung
-- erhebliche Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-
-Besonderes: Besonderes: 84
-
-Funktionskette Technische Sachbearbeitung
-
-Lohnklasse 7 Lohnklasse 8
-
-Aufgaben: Aufgaben:
-
-Ausführung relativ anspruchsvoller Wie LK 7, jedoch zusätzlich: technischer oder handwerklicher Auf- Ausführung relativ anspruchsvoller gaben nach klaren, teilweise nur noch technischer Fachaufgaben (Planung, generellen Richtlinien: Realisierung grösserer Standard-
-
-- Überwachung und Wartung schwie- Projekte): rigerer technischer Einrichtungen – Erteilung schwieriger Auskünfte wie z. B.Anlagen im Kantonsspital – Durchführung anspruchsvoller
-- Ausarbeitung relativ einfacher chemisch-technischer Laborunter- Projektentwürfe (z.B. Bereich Bau, suchungen Landschaft) nach Vorgaben – Vermittlung vielfältiger theoreti-
-- Erledigung relativ schwieriger scher, jedoch vor allem praktischer Abklärungen und Auskünfte Grundlagen (in unterschiedlichen
-- Durchführung relativ anspruchs- Sachbereichen) voller technischer Laborunter- – Wahrnehmung von Aufsichts- und suchungen Kontrollaufgaben
-- fachliche Weisungsbefugnis – gewisse Führungsunterstützung für die Leitung einer Abteilung
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- handwerkliche oder technische Wie LK 7, jedoch zusätzlich: Berufslehre, 4 Jahre – vertiefte Zusatzausbildung
-- Zusatzausbildung (Technikerschule)
-- erweiterte Praxiskenntnisse
-- gewisse Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
-- gewisse Hand- und Fingerfertigkeit
-
-Besonderes: Besonderes:
-
-- gewisse physische Beanspruchung wie LK 7
-- teilweise leicht erschwerende Umgebungseinflüsse
-- teilweise unregelmässige Arbeitszeit 85
+65
 
 Lohnklasse 9 Lohnklasse 10
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Ausführung anspruchsvoller technischer Wie LK 9, jedoch zusätzlich: und teilweise konzeptioneller Aufgaben Ausführung sehr anspruchsvoller nach vorwiegend generellen Richt- technischer Fachaufgaben mit neuen linien: Problemstellungen unter Vorgabe von
+Personelle und organisatorische Führung eines <sup>Personelle und organisatorische Führung einer</sup> Teils einer Organisationseinheit (Team) mit in der <sup>Organisationseinheit (Abteilung) mit mittlerer bis</sup> Regel wenig voraussehbarem Verlauf und schwie- <sup>hoher Führungsspanne und in der Regel weniger</sup> rigen Situationen: <sup>voraussehbarem Verlauf:</sup>
 
-- Bearbeitung anspruchsvoller tech- klar definierten Zielen: nischer Fachaufgaben, vereinzelt mit – Erarbeitung von Konzepten neuen Problemstellungen (Planung, inklusive Wirtschaftlichkeitsbetrach- Realisierung grosser Standard- tungen Projekte oder kleinerer individuel- – Durchführung schwieriger ler Projekte) technischer Untersuchungen
-- Erarbeitung von einfacheren – Führung anspruchsvoller Verhand- Konzepten lungen
-- Erteilung sehr schwieriger Aus- – erhebliche Führungsunterstützung künfte für die Leitung einer Abteilung
-- Durchführung schwieriger technischer Untersuchungen
-- Konzeption und Vermittlung von vielfältigen theoretischen und praktischen Grundlagen
-- gewisse Führungsunterstützung für die Leitung einer Abteilung
-- fachliche Weisungsbefugnis
+| − | Übernahme von fachlich sehr anspruchsvollen | − | Übernahme sehr anspruchsvoller fachlicher |
+|---|---|---|---|
+| Aufgaben im Fachgebiet | Aufgaben |
+| − | Erstellen von Entscheidungsgrundlagen für | − | Erstellen von anspruchsvollen Entscheidungs- |
+| die Abteilungsleitung | grundlagen für die Führung des Fachbereichs |
+| − | Leitung von abteilungs- bzw. bereichsinternen | − | Leiten von Fach- und Organisationsprojekten |
+| fachlichen und organisatorischen (Teil-)Pro- | mit Bedeutung für die geführte organisatori- |
+| jekten | sche Einheit unter Berücksichtigung darüber |
+| oder | hinausgehender Schnittstellen |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+Personelle und organisatorische Führung einer Organisationseinheit (Abteilung) mit geringer bis mittlerer Führungsspanne und in der Regel voraussehbarem Verlauf: − <sup>Übernahme fachlich anspruchsvoller Auf-</sup> gaben − <sup>Mitarbeit bei der Erstellung von Entschei-</sup> dungsgrundlagen für die Führung eines Fachbereichs − <sup>Leitung von abteilungs- bzw. bereichsinternen</sup> fachlichen und organisatorischen Projekten
 
-- Fachhochschulausbildung oder Wie LK 9, jedoch zusätzlich: Technikerschule TS/Höhere Fach- – hohe Praxiskenntnisse prüfung mit entsprechenden Kenntnissen
-- erhebliche Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Besonderes: Besonderes: 86 87
+| − | Diplom Pflege HF und fachlich spezialisierte | Wie LK 9, jedoch zusätzlich: |
+|---|---|---|
+| Zusatzausbildung (Umfang: NDS/DAS) oder | − | umfassendere Führungskompetenzen |
+| Diplom FH (BSc), z.B. in medizinischer The- | − | langjährige Praxiserfahrung |
 
-<sup>17</sup>
+rapie − <sup>Führungskompetenzen</sup> − <sup>mehrjährige Praxiserfahrung</sup> − <sup>gute Kenntnisse der Prozesse und Abläufe</sup> innerhalb des Betriebs oder − <sup>Diplom Pflege HF</sup> − <sup>erhebliche Führungskompetenzen</sup> − <sup>langjährige Praxiserfahrung</sup> − <sup>gute Kenntnisse der Prozesse und Abläufe</sup> innerhalb des Betriebs 66 67
 
-<sup>16</sup>
-
-<sup>15</sup>
-
-<sup>14</sup>
-
-<sup>13</sup>
-
-<sup>12</sup>
-
-<sup>11</sup>
-
-<sup>10</sup>
+10 11 12 13 14 15 16 17  18
 
 <sup>9</sup>
 
@@ -2148,220 +1759,676 @@ Besonderes: Besonderes: 86 87
 
 <sup>2</sup>
 
-<sup>1</sup>
+Klassen [^2_umschreibung_der_funktionen-5] 7-10 <sup>7-10</sup>
 
-Klassen 10-13 8-10 <sup>8-10</sup> 5-8
+| 1-4 | 4-7 | 4-7 |
+|---|---|---|
 
-Funktionsraster: e. Öffentliche Sicherheit Funktionsraster: <sup>e. Öffentliche Sicherheit</sup> Leitung Dienst- oder Fachgruppe Polizei Spezialisierter Polizeidienst Leitung Teilbereich Polizei Allgemeiner Polizeidienst Funktion
+III  Spezialisierte handwerklich-technische Funktionen Funktionsraster: d. Betrieb <sup>III  Hauswirtschaft und Restauration</sup> III  Grundfunktionen Betrieb III  Handwerk und Technik III  Führung Betrieb FG  <sup>Funktion</sup> 68
 
-FG
+Funktionskette Grundfunktionen Betrieb
 
-| III | III | III | II |
+Lohnklasse 1 Lohnklasse 2
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Ausführung einfacher manueller, ablaufmässig <sup>Ausführung verschiedener einfacher manueller</sup> genau vorgeschriebener Tätigkeiten in den Berei- <sup>Tätigkeiten in den Bereichen Gartenbau, Land-</sup> chen Gartenbau, Landwirtschaft, Tiefbau, Wald- <sup>wirtschaft, Tiefbau, Waldbewirtschaftung, Werk-</sup> bewirtschaftung, Werkstätten, Hauswirtschaft, Res - <sup>stätten, Hauswirtschaft, Restauration usw. nach</sup> tauration usw. nach konkreten Anweisungen: <sup>konkreten Anweisungen:</sup>
+
+| − | Reinigungsarbeiten aller Art | − | sehr schmutzige oder speziellere (z.B. in |
 |---|---|---|---|
+| − | Erledigung sehr einfacher Unterhalts- und | Spitälern) Reinigungsarbeiten |
+| Pflegearbeiten an Geräten, Anlagen, Kulturen | − | Erledigung einfacher Unterhaltsarbeiten an |
+| und im Wald | Fahrzeugen, Maschinen, Geräten usw. |
+| − | Bedienung von hauswirtschaftlichen Maschi- | − | Erledigung einfacher Lager- und Speditions- |
+| nen | aufgaben |
+| − | Mitwirkung in der Küche, z.B. Rüsten und |
 
-88
+Schneiden, Mithilfe bei der Essensausgabe und Anrichten − <sup>Ausführung einfacher Textilpflegearbeiten,</sup> z.B. Bügeln
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | Instruktion/Einführung | Wie LK 1, jedoch zusätzlich: |
+|---|---|---|
+| − | mehrjährige Praxiserfahrung |
+| Besonderes: | Besonderes: |
+| − | je nach Aufgabe erhebliche physische Bean- | wie LK 1 |
+
+spruchung und/oder erschwerende Umgebungseinflüsse − <sup>je nach Aufgabe unregelmässige Arbeitszeit</sup> 69
+
+Lohnklasse 3 Lohnklasse 4
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Ausführung vielseitiger einfacherer Tätigkeiten in <sup>Wie LK 3, jedoch zusätzlich:</sup>
+
+| den Bereichen Gartenbau, Landwirtschaft, Tief- | − | Erledigung vielseitiger, schwierigerer Tätig- |
+|---|---|---|
+| bau, Waldbewirtschaftung, Werkstätten, Textilpfle- | keiten, wie z.B. Kunden- resp. Gästebetreuung, |
+| ge, Reinigung, Restauration usw. nach konkreten | selbständige Zubereitung von warmen Mahl- |
+| Anweisungen: | zeiten, Erledigung von verschiedenen adminis - |
+| − | spezielle Reinigungsarbeiten, z.B. mit schwe- | trativen Tätigkeiten |
+| ren Geräten und unter erschwerten Bedin- | − | Koordination von Tätigkeiten |
+| gungen | − | Anleiten von Mitarbeitenden im zugewiese- |
+| − | Erledigung vielseitiger Tätigkeiten bei Unter- | nen Aufgabengebiet |
+
+halt und Pflege von Geräten, Anlagen, Kulturen und im Wald − <sup>Lenkung eines Fahrzeugs (z.B. Kleinbus)</sup> − <sup>Ausführung einfacher Laborarbeiten</sup> − <sup>Zubereitung von Menübestandteilen</sup> − <sup>Serviceaufgaben, Abrechnung der Kasse</sup> − <sup>Erledigung vielseitiger Textilpflegearbeiten</sup> − <sup>Erledigung von einfachen administrativen</sup> Tätigkeiten
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | Kurzausbildung (1 Jahr) und/oder Instruktion/ | Wie LK 3, jedoch zusätzliche Praxiserfahrung |
+|---|---|---|
+
+Einführung und mehrjährige Praxiserfahrung oder − <sup>berufliche Grundbildung 2 Jahre mit eidg.</sup> Berufsattest (EBA, z.B. Gebäudereiniger/in EBA, Küchenangestellte/r EBA) ohne Praxis - erfahrung
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | je nach Aufgabe erhebliche physische Bean- | wie LK 3 |
+|---|---|---|
+
+spruchung und/oder erschwerende Umgebungseinflüsse − <sup>je nach Aufgabe unregelmässige Arbeitszeit</sup> 70
+
+Funktionskette Hauswirtschaft und Restauration
+
+Lohnklasse 4 Lohnklasse 5
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Ausführung vielseitiger Tätigkeiten in den Berei- <sup>Wie LK 4, jedoch zusätzlich:</sup>
+
+| chen Hauswirtschaft und Restauration nach kon- | − | Mitwirkung bei der Zusammenstellung von |
+|---|---|---|
+| kreten Anweisungen: | Menüplänen |
+| − | Zubereitung von Menübestandteilen und war- | − | fachliche Weisungsbefugnis gegenüber |
+| men Mahlzeiten aufgrund eines Menüplans | Grundfunktionen in den Bereichen Restaura- |
+| − | anspruchsvolle Kunden- resp. Gästebetreuung | tion, Textilpflege oder Hauswirtschaft |
+| − | Erledigung von spezialisierten Tätigkeiten im | − | Erledigen organisatorischer und administra- |
+| Bereich Textilpflege | tiver Tätigkeiten |
+| − | Ausführung einfacher wiederkehrender | − | Ausführung von Bestellungen |
+| Bestellungen | oder Gruppenleitung: |
+| − | Erledigung von verschiedenen administrativen | − | Führung einer kleinen Gruppe inkl. admini- |
+| Aufgaben | strative und praktische Leitungsaufgaben |
+
+oder Gruppenleitung: − <sup>Planung und Disposition der Mitarbeitenden</sup> − <sup>Ausführung einfacher wiederkehrender</sup> Bestellungen − <sup>einfachere Abklärungen mit Kunden</sup>
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | berufliche Grundbildung mit eidg. Fähigkeits- | Wie LK 4, jedoch zusätzlich: |
+|---|---|---|
+| zeugnis (EFZ, 3 Jahre, z.B. Fachfrau/Fachmann | − | mehrjährige Praxiserfahrung |
+| Hauswirtschaft EFZ, Koch/Köchin EFZ) | oder |
+| oder Gruppenleitung: | − | Zusatzgrundbildung 1 Jahr (z.B. Diätkoch/ |
+| − | wie Funktionskette «Grundfunktionen | -köchin) |
+
+Betrieb» LK 3 − <sup>mehrjährige Praxiserfahrung</sup>
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | je nach Aufgabe physische Beanspruchung | wie LK 4 |
+|---|---|---|
+| − | je nach Aufgabe unregelmässige Arbeitszeit |
+
+71
+
+Lohnklasse 6 Lohnklasse 7
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Ausführung vielseitiger Tätigkeiten im Bereich <sup>Wie LK 6, jedoch zusätzlich:</sup>
+
+| Restauration unter Vorgabe von klaren Richtlinien: | − | Zubereitung sämtlicher Mahlzeiten einer viel- |
+|---|---|---|
+| − | Zubereitung von vielseitigen warmen Mahl- | seitigen Küche (inkl. Diätküche) |
+| zeiten | − | selbständige Erarbeitung von Menüvorschlä- |
+| − | Abänderung der Menüs für verschiedene | gen |
+| Diätkostformen (Umsetzung von ärztlichen | − | Erledigung von Aufgaben für den Küchenchef |
+| Verordnungen) | oder die Küchenchefin (z.B. bei besonderen |
+| − | Zusammenstellung von Menüplänen | Anlässen) |
+| − | fachliche Weisungsbefugnis gegenüber | − | Verantwortung für die Erledigung von admi- |
+| Grundfunktionen im Bereich Restaurationen | nis trativen Tätigkeiten |
+| − | Erledigen von administrativen Aufgaben | oder Gruppenleitung: |
+| oder Gruppenleitung: | − | fachliche und personelle Führung einer sehr |
+| − | Führung einer grossen Gruppe (z.B. Lingerie- | grossen Gruppe |
+
+betrieb) inkl. administrativer und praktischer Leitungsaufgaben
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | berufliche Grundbildung mit eidg. Fähigkeits- | Wie LK 6, jedoch zusätzlich: |
+|---|---|---|
+| zeugnis (EFZ, 3 Jahre, z.B. Fachfrau/Fachmann | − | langjährige Praxiserfahrung |
+
+Hauswirtschaft EFZ, Koch/Köchin EFZ) − <sup>Zusatzausbildung (Spezialkurse) oder Zusatz-</sup> grundbildung 1 Jahr (z.B. Diätkoch/-köchin) − <sup>mehrjährige Praxiserfahrung</sup> oder Gruppenleitung: − <sup>wie LK 4</sup> − <sup>mehrjährige Praxiserfahrung</sup>
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | je nach Aufgabe physische Beanspruchung | wie LK 6 |
+|---|---|---|
+| − | je nach Aufgabe unregelmässige Arbeitszeit |
+
+72
+
+Funktionskette Handwerk und Technik
+
+Lohnklasse 4 Lohnklasse 5
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Ausführung vielseitiger handwerklicher oder tech- <sup>Wie LK 4, jedoch zusätzlich:</sup>
+
+| nischer Tätigkeiten in den Bereichen Gartenbau, | − | Erledigung von Reparaturen an Fahrzeugen, |
+|---|---|---|
+| Landwirtschaft, Labor, Strassenunterhalt, Wald- | Geräten oder Unterhaltsaufgaben an techni- |
+| bewirtschaftung, Werkstätten, Gebäudeunterhalt, | schen Anlagen |
+| Logistik usw. nach konkreten Anweisungen: | − | Bedienung und Wartung von Spezialfahrzeu- |
+| − | Erledigung verschiedener Arbeiten an oder in | gen und -maschinen |
+| Anlagen, Gebäuden, Kulturen, im Wald und | − | Ausführen des Unterhaltsdienstes an Gebäu- |
+| auf den Strassen | den und Liegenschaften |
+| − | Erledigung einfacher Reparaturen an Fahr- | − | Durchführung vielseitiger Laborarbeiten |
+| zeugen oder Maschinen | − | anspruchsvolle Lagerbewirtschaftung mit |
+| − | Bedienung verschiedener Holz- oder Metall- | administrativen Tätigkeiten |
+
+bearbeitungsmaschinen − <sup>selbständige Durchführung von Routineana-</sup> lysen − <sup>Lagerbewirtschaftung mit administrativen</sup> Tätigkeiten
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | berufliche Grundbildung mit eidg. Fähigkeits- | Wie LK 4, jedoch zusätzlich: |
+|---|---|---|
+| zeugnis (EFZ, 3 Jahre, z.B. Logistiker/in EFZ, | − | berufliche Grundbildung mit eidg. Fähigkeits- |
+| Fachmann/-frau Betriebsunterhalt EFZ, | zeugnis (EFZ, 4 Jahre, z.B. technische oder |
+| Forstwart/in EFZ, Laborant/in EFZ) | handwerkliche Lehre) ohne Praxiserfahrung |
+
+oder − <sup>berufliche Grundbildung (EFZ, 3 Jahre) mit</sup> entsprechenden Kenntnissen und mehrjährige Praxiserfahrung
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | je nach Aufgabe physische Beanspruchung | wie LK 4 |
+|---|---|---|
+
+und erschwerende Umgebungseinflüsse 73
+
+Lohnklasse 6 Lohnklasse 7
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Ausführung vielseitiger handwerklicher oder tech- <sup>Wie LK 6, jedoch zusätzlich:</sup>
+
+| nischer Tätigkeiten in den Bereichen Gartenbau, | − | Ausführung schwieriger Reparaturen bzw. |
+|---|---|---|
+| Landwirtschaft, Labor, Strassenunterhalt, Wald- | Wartung technisch komplexerer Anlagen |
+| bewirtschaftung, Werkstätten, Gebäudeunterhalt | − | selbständige Erledigung anspruchsvoller fach- |
+| usw. aufgrund von klaren Richtlinien: | licher Aufgaben |
+| − | Erledigung schwierigerer Arbeiten an oder in | − | Ausführung anspruchsvoller Konstruktions- |
+| Anlagen, Gebäuden, Kulturen, im Wald und | arbeiten |
+| auf Strassen | − | Durchführung schwierigerer Laborarbeiten |
+| − | Ausführung anspruchsvoller Reparaturen | − | fachliche Anleitung von Mitarbeitenden im |
+| − | Überwachung und Wartung von technischen | zugewiesenen Aufgabengebiet |
+| Betriebsanlagen | oder |
+| − | Durchführung qualifizierter Laborarbeiten | Hauswartung: |
+| − | Ausführung einfacher Konstruktionsarbeiten | − | anspruchsvollere Unterhalts- und Reparatur- |
+| oder | arbeiten |
+| Hauswartung in grossem Betrieb (Heim, Schule): | − | schwierigere Spezialaufgaben |
+| − | Verantwortung für den Zustand der Räum- | − | höhere fachliche Verantwortung |
+| lichkeiten, Anlagen und Einrichtungen | − | anspruchsvollere Führungsaufgabe |
+| − | Unterhaltsarbeiten und Ausführung von |
+
+Reparaturen − <sup>Überwachung und Bedienung der Haustech-</sup> nik − <sup>Verantwortung für die Reinigung (Gruppen-</sup> leitung) inkl. Instruktion, Einsatzpläne, administrative und praktische Leitungsaufgaben
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | berufliche Grundbildung mit eidg. Fähigkeits- | Wie LK 6, jedoch zusätzlich: |
+|---|---|---|
+| zeugnis (EFZ, 4 Jahre, z.B. technische oder | − | Zusatzausbildung (Spezialkurse) |
+| handwerkliche Lehre) | − | langjährige Praxiserfahrung |
+
+oder berufliche Grundbildung (EFZ, 3 Jahre) mit entsprechenden Kenntnissen oder Zusatzausbildung, z.B. Hauswartung FA − <sup>zusätzliche Praxiserfahrung gegenüber LK 5</sup> − <sup>Kenntnisse der Prozesse und Abläufe im</sup> Betrieb
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | je nach Aufgabe physische Beanspruchung | wie LK 6 |
+|---|---|---|
+
+und erschwerende Umgebungseinflüsse 74
+
+Funktionskette Spezialisierte handwerklich-technische Funktionen
+
+Lohnklasse 7 Lohnklasse 8
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Ausführung qualifizierter technischer oder hand- <sup>Wie LK 7, jedoch Ausführung anspruchsvollerer</sup> werklicher Spezialistenaufgaben. Aufgabenstellun- <sup>technischer Spezialistenaufgaben:</sup>
+
+| gen mehrheitlich vorgegeben und Auswahl an | − | Erledigung schwieriger Reparaturen bzw. |
+|---|---|---|
+| Lösungswegen in der Regel vorhanden. Klar um- | Wartung technisch komplizierter Anlagen |
+| rissener Handlungsrahmen. Vorgabe klarer Richt- | − | Beratung und Erteilung anspruchsvoller Aus- |
+| linien sowie zum Teil von Einzelanweisungen. | künfte |
+| Flexibilisierte Aufgabenerledigung bei Anfall neu- | − | Durchführung anspruchsvoller chemisch-tech- |
+| er oder zusätzlicher Aufgaben: | nischer Laboruntersuchungen |
+| − | Überwachung und Wartung schwierigerer | − | Vermittlung vielfältiger theoretischer, jedoch |
+| technischer Einrichtungen | vor allem praktischer Grundlagen (in unter- |
+| − | Ausarbeitung von Projektentwürfen (z.B. Be- | schiedlichen Sachbereichen, z.B. Zivilschutz) |
+| reiche Bau, Landschaft, Wald) nach Vorgaben | − | Übernahme von Aufsichts- und Kontrollauf- |
+| − | Erledigung qualifizierter Abklärungen und | gaben |
+| Auskünfte | − | Mitarbeit bei der Beschaffung von techni- |
+| − | Durchführung qualifizierter technischer Labor- | schen Anlagen |
+| untersuchungen | − | anspruchsvolle technisch-administrative Auf- |
+| − | fachliche Anleitung von Mitarbeitenden im | gaben |
+
+zugewiesenen Spezialgebiet
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | berufliche Grundbildung mit eidg. Fähigkeits- | Wie LK 7, jedoch zusätzlich: |
+|---|---|---|
+| zeugnis (EFZ, 4 Jahre) im handwerklichen | − | vertiefte Zusatzausbildung (z.B. Techniker/in |
+| oder technischen Bereich | höhere Fachschule HF) |
+| − | Zusatzausbildungen | − | gute Kenntnisse der Prozesse und Abläufe im |
+| − | langjährige Praxiserfahrung | Betrieb |
+| − | Kenntnisse der Prozesse und Abläufe im |
+
+Betrieb
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | je nach Aufgabe physische Beanspruchung | wie LK 7 |
+|---|---|---|
+
+und erschwerende Umgebungseinflüsse 75
+
+Lohnklasse 9 Lohnklasse 10
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Ausführung anspruchsvoller und teilweise schwie- <sup>Wie LK 9, jedoch zusätzlich Ausführung sehr</sup> riger technischer Spezialistenaufgaben. Aufgaben <sup>anspruchsvoller technischer Spezialistenaufgaben</sup> mehrheitlich vorgegeben, d.h. vereinzelt neue Auf- <sup>und mit regelmässigeren neuen Aufgabenstellun-</sup> gabenstellungen und Auswahl an Lösungswegen in <sup>gen:</sup>
+
+| der Regel vorhanden. Erheblicher Handlungsrah- | − | Erarbeitung von anspruchsvolleren techni- |
+|---|---|---|
+| men begrenzt durch Vorgabe konkreter Ziele | schen Konzepten |
+| und/oder genereller Richtlinien. Kaum Einzel- | − | Erteilung sehr schwieriger Auskünfte |
+| anweisungen. Regelmässiger Wechsel von Aufga- | − | Durchführung schwieriger technischer Unter- |
+| ben/Themen und Prioritätensetzung: | suchungen mit allenfalls Bewilligungs-/Zertifi- |
+| − | Erarbeitung von einfacheren technischen | zierungstätigkeit |
+| Konzepten | − | Erarbeitung von anspruchsvolleren Berichten |
+| − | Erteilung schwieriger Auskünfte | oder Entscheidungsgrundlagen zuhanden der |
+| − | Durchführung schwieriger technischer Unter- | Abteilungsleitung |
+| suchungen | − | Planung, Realisierung grosser Standardpro- |
+| − | Erarbeitung von Berichten oder Entschei- | jekte oder mittlerer individueller Projekte |
+
+dungsgrundlagen zuhanden der Abteilungsleitung − <sup>Planung, Realisierung grösserer Standardpro-</sup> jekte oder kleinerer individueller Projekte − <sup>Konzeption und Vermittlung von vielfältigen</sup> theoretischen und praktischen Grundlagen (in unterschiedlichen Sachbereichen, z.B. Zivilschutz) − <sup>fachliche Weisungsbefugnis im zugeteilten</sup> Aufgabengebiet
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | Technische Fachhochschule (FH) | Wie LK 9, jedoch zusätzlich: |
+|---|---|---|
+| oder | − | langjährige Praxiserfahrung |
+| − | Höhere Fachschule (HF, z.B. Technikerschule | − | sehr gute Kenntnisse der Prozesse und Abläu- |
+| TS) | fe im Betrieb |
+
+oder − <sup>Höhere Fachprüfung und Zusatzkenntnisse</sup> oder − <sup>vergleichbare Ausbildung</sup> und in allen Fällen − <sup>mehrjährige Praxiserfahrung nach der Ausbil-</sup> dung − <sup>gute Kenntnisse der Prozesse und Abläufe im</sup> Betrieb 76
+
+Funktionskette Führung Betrieb
+
+Lohnklasse 7 Lohnklasse 8
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Organisatorische Steuerung und personelle Füh - <sup>Wie LK 7, jedoch tendenziell geringerer Arbeits-</sup> rung einer Organisationseinheit im handwerklich- <sup>anteil eigener Sachbearbeitung und mehr organi-</sup> technischen oder hauswirtschaftlichen Umfeld <sup>satorische Aufgaben sowie anspruchsvollere Füh -</sup> oder in einem Restaurationsbetrieb mit hohem <sup>rungs tätigkeiten aufgrund der Anzahl resp. Hetero-</sup> Arbeitsanteil an eigenen Sachaufgaben: <sup>genität der Unterstellten oder der Komplexität der</sup>
+
+| − | Gestaltung der Arbeitsabläufe und Einsatz- | Aufgaben: |
+|---|---|---|
+| planung | − | Erstellung des Budgets, Überwachung der |
+| − | Koordination von vielseitigen qualifizierten | Kosten |
+| technischen oder handwerklichen Tätigkeiten | − | Erarbeitung und Umsetzung von einfacheren |
+| − | Führung eines kleinen hauswirtschaftlichen | Konzepten |
+| Bereichs oder einer Küche | − | Mitarbeit in technischen oder grösseren orga- |
+| − | Koordination des Einkaufs für Küche, der | nisatorischen Projekten |
+| Zubereitung von Mahlzeiten oder von Textil- | − | Erledigung schwieriger Abklärungen und |
+| pflege und Hausdienst | Auskünfte |
+| − | Erledigung der mit der Führung verbundenen | − | Führung eines mittelgrossen hauswirtschaft- |
+| administrativ-organisatorischen Aufgaben | lichen Bereichs oder einer Küche |
+| Ausbildung und Praxiserfahrung: | Ausbildung und Praxiserfahrung: |
+| − | berufliche Grundbildung mit eidg. Fähigkeits- | Wie LK 7, jedoch zusätzlich: |
+| zeugnis (EFZ, 4 Jahre, z.B. technische oder | − | Zusatzausbildung (z.B. betriebswirtschaftliche |
+| handwerkliche Ausbildung) | Grundkenntnisse) |
+| oder | − | Führungskompetenzen |
+| berufliche Grundbildung mit eidg. Fähigkeits- | − | mehrjährige Praxiserfahrung |
+| zeugnis (EFZ, 3 Jahre, z.B. Koch/Köchin oder | − | gute Kenntnisse der Prozesse und Abläufe im |
+| Fachmann/-frau Hauswirtschaft EFZ) mit | Betrieb |
+
+Zusatzausbildung (Chefköchin/Chefkoch mit eidg. Fachausweis, Hauswirtschaftliche/r Betriebsleiter/in höhere Fachschule HF) − <sup>Praxiserfahrung im Fachbereich</sup> − <sup>grundlegende Führungskompetenzen</sup> − <sup>Kenntnisse der Prozesse und Abläufe im</sup> Betrieb
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | je nach Aufgabe unregelmässige Arbeitszeit | wie LK 7 |
+|---|---|---|
+
+77
+
+Lohnklasse 9 Lohnklasse 10
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Vorwiegend Führung einer grösseren oder an- <sup>Wie LK 9, jedoch erhöhte Führungsanforderungen</sup> spruchsvolleren Organisationseinheit im handwerk- <sup>aufgrund der Anzahl resp. der Heterogenität der</sup> lich-technischen oder hauswirtschaftlichen Umfeld <sup>Unterstellten oder der Komplexität der Aufgaben:</sup>
+
+| oder in einem Restaurationsbetrieb mit personel- | − | teilweise konzeptionelle Aufgaben |
+|---|---|---|
+| ler Führungsverantwortung und geringerem | − | anspruchsvolle technische Aufgaben, die ein |
+| Arbeitsanteil an eigenen Sachaufgaben: | projektmässiges Vorgehen zu ihrer Bearbei- |
+| − | Erstellung der Budgets, Überwachung der | tung erfordern |
+| Kosten, Koordination der Mittel | − | Erledigung schwieriger technischer Abklärun- |
+| − | Erarbeitung und Umsetzung von einfacheren | gen und Auskünfte |
+| Konzepten im Aufgabenbereich (z.B. Ange- | − | Leiten von Organisationsprojekten mit Be- |
+| botsplanung) | deutung für die geführte organisatorische Ein- |
+| − | Leiten von Organisationsprojekten mit Be- | heit unter Berücksichtigung darüber hinaus- |
+| deutung für die geführte organisatorische Ein- | gehender Schnittstellen (z.B. Auswirkungen |
+| heit | auf gesamte Ökonomie in einem Spital) |
+| − | Erledigung von fachlich anspruchsvollen Auf- | − | Führung eines sehr grossen hauswirtschaftli- |
+| gaben | chen Bereichs oder einer Grossküche |
+| − | Erledigung von administrativen und organisa- |
+
+torischen Aufgaben − <sup>Führung eines grossen hauswirtschaftlichen</sup> Bereichs oder einer Küche
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | berufliche Grundbildung mit eidg. Fähigkeits- | Wie LK 9, jedoch zusätzlich: |
+|---|---|---|
+| zeugnis (EFZ, 4 Jahre, z.B. technische oder | − | hohe Führungskompetenzen |
+| handwerkliche Lehre) | − | sehr gute Kenntnisse der Prozesse und Abläu- |
+| oder | fe im Betrieb |
+
+berufliche Grundbildung mit eidg. Fähigkeitszeugnis (EFZ, 3 Jahre, z.B. Koch/Köchin oder Fachmann/-frau Hauswirtschaft EFZ) mit Zusatzausbildung (Küchenchef/in höhere Fachprüfung, Hauswirtschaftliche/r Betriebsleiter/in höhere Fachschule HF) − <sup>vertiefte Zusatzausbildung (insbes. im hand-</sup> werklich-technischen Umfeld) − <sup>ausreichende Führungskompetenzen entspre-</sup> chend der Anzahl der unterstellten Mitarbeitenden − <sup>langjährige Praxiserfahrung</sup> − <sup>gute Kenntnisse der Prozesse und Abläufe im</sup> Betrieb 78 79
+
+10 11 12 13 14 15 16 17  18 <sup>Die Voraussetzungen für die Übernahme einer Funktion und die Entwicklung innerhalb der Funktionsketten wird in Weisungen der Luzerner</sup>
+
+<sup>9</sup>
+
+<sup>8</sup>
+
+<sup>7</sup>
+
+<sup>6</sup>
+
+<sup>5</sup>
+
+<sup>4</sup>
+
+<sup>3</sup>
+
+<sup>2</sup>
+
+Klassen [^2_umschreibung_der_funktionen-6] 8-11 <sup>10-13</sup> 8-10 5-8
+
+Funktionsraster: e. Öffentliche Sicherheit III  Führung Einsatzgruppe Polizei III/II Spezialisierter Polizeidienst <sup>Führung Teilbereich Polizei</sup> III  Allgemeiner Polizeidienst Polizei geregelt. FG  <sup>Funktion</sup> II 80
 
 Funktionskette Allgemeiner Polizeidienst
 
 Lohnklasse 5 Lohnklasse 6
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Absolvieren einer einjährigen theore- Erstinterventionen in einfacheren tischen und praktischen Polizeiaus- Situationen mit Vor- und Nachbildung in den Bereichen Sicherheits-, bereitung: Verkehrs- und Kriminalpolizei an der – Bearbeitung von strafbaren Hand- Zentralschweizer Polizeischule (ZSPS) lungen gemäss Lehrplan – Informationsbeschaffung, Rapportierung,Verzeigung (Ermittlung und Erhebung)
+Erstinterventionen gemäss polizeilichem Auftrag <sup>Erstinterventionen gemäss polizeilichem Auftrag</sup> in einfacheren, alltäglichen Situationen unter An- <sup>in einfacheren, alltäglichen Situationen mit Vor-</sup> leitung und ohne eigenverantwortliche polizeiliche <sup>und Nachbereitung:</sup>
 
-- Mithilfe bei Erstinterventionen in schwierigen Situationen
-- Betreuung und Beratung der Bevölkerung in polizeilichen Belangen (Patrouillendienst, Schalterdienst)
+| Befugnisse (Polizeiassistenz): | − | Kontrolltätigkeit und Aufrechterhaltung der |
+|---|---|---|
+| − | Kontrolltätigkeit und Aufrechterhaltung der | Sicherheit (Patrouillendienst im ununterbro- |
+| Sicherheit (Patrouillendienst im ununterbro- | chenen Betrieb) |
+| chenen Betrieb) | − | Bearbeitung von strafbaren Handlungen |
+| − | Assistenz bei der Bearbeitung von strafbaren | (Informationsbeschaffung, Rapportierung und |
+| Handlungen (Informationsbeschaffung, Rap- | Verzeigung) |
+| portierung und Verzeigung) | − | Unterstützung bei schwierigen Interventionen |
+| − | Unterstützung bei schwierigen Interventionen | − | Beratung und Auskunftserteilung für die Be- |
+| − | Beratung und Auskunftserteilung für die Be- | völkerung in polizeilichen Belangen (Schalter- |
+| völkerung in polizeilichen Belangen (Schalter- | dienst) |
+| dienst) | − | Ordnungsdiensteinsätze |
+| − | Ordnungsdiensteinsätze |
+| Ausbildung und Praxiserfahrung: | Ausbildung und Praxiserfahrung: |
+| − | berufliche Grundbildung mit eidgenössischem | − | berufliche Grundbildung mit eidgenössischem |
+| Fähigkeitszeugnis oder gleichwertige Ausbil- | Fähigkeitszeugnis oder gleichwertige Ausbil- |
+| dung | dung |
+| − | absolvierte Polizeiausbildung ohne Abschluss | − | Polizeiausbildung mit Abschluss als |
+| «Polizist/Polizistin mit eidgenössischem Fach- | «Polizist/Polizistin mit eidgenössischem Fach- |
+| ausweis» | ausweis» |
+| Besonderes: | Besonderes: |
+| − | hohe psychische und häufig physische Bean- | wie LK 5 |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- abgeschlossene Berufslehre als – Berufslehre und abgeschlossene Vorbildung oder gleichwertige Polizeiausbildung Ausbildung – erweiterte Praxiskenntnisse
-
-(Aufnahmebedingungen gemäss Richt- – gewisse Kenntnisse der Prozesse linien der Luzerner Polizei[^2_umschreibung_der_funktionen-7]) und Abläufe innerhalb der Dienststelle
-
-- erhebliche Körpergewandtheit und Handfertigkeit
-
-Besonderes: Besonderes:
-
-- erhebliche psychische Beanspruchung
-- gewisse physische Beanspruchung
-- teilweise sehr erschwerende Umgebungseinflüsse
-- unregelmässige und beschränkt planbare Arbeitszeit
-
-<sup>1</sup> <sup>Gemäss</sup> <sup>Änderung</sup> <sup>vom</sup> <sup>10.</sup> <sup>November</sup> <sup>2009,</sup> <sup>in</sup> <sup>Kraft</sup> <sup>seit</sup> <sup>dem</sup> <sup>1.</sup> <sup>Januar</sup> <sup>2010</sup> <sup>(G</sup> <sup>2009</sup> <sup>369),</sup> <sup>wurde</sup> der <sup>Begriff</sup> <sup>«Kantonspolizei»</sup> <sup>durch</sup> <sup>«Luzerner</sup> <sup>Polizei»</sup> <sup>ersetzt.</sup> 89
+spruchung − <sup>teilweise sehr erschwerende Umgebungsein-</sup> flüsse, insbesondere Gefährdungspotenzial − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 81
 
 Lohnklasse 7 Lohnklasse 8
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Wie LK 6, jedoch zusätzlich: Erstintervention in schwierigeren Erstintervention in schwierigeren Situationen mit Vor- und Nachberei- Situationen mitVor- und Nachbereitung: tung:
+Wie LK 6, jedoch zusätzlich: <sup>Wie LK 7, jedoch zusätzlich:</sup>
 
-- Leitung des Patrouilleneinsatzes – Leiten von kleineren Polizei- (2er-Team) einsätzen
-- Ermittlung in einfacheren Straf- – Ermittlung in schwierigen Straffällen mit Vor- und Nachbearbei- fällen mit Vor- und Nachbearbeitung tung
-- Erstellen von Berichten – Analyse des Kriminalitätsgeschehens im Verantwortungsbereich
-- Erstellen von Berichten
+| − | eigenverantwortliche Erledigung von schwie- | − | eigenverantwortliche Erledigung von komple- |
+|---|---|---|---|
+| rigeren Aufträgen | xeren Aufträgen |
+| − | fachliche Verantwortung bei Erstinterventio- | − | teilweise vernetzte, koordinationsintensive |
+| nen | Aufgaben |
+| − | Wissenstransfer an dienstjüngere Mitarbei- | − | fachliches Anweisen von Mitarbeitenden im |
+| tende | zugeteilten Aufgabengebiet |
+| Ausbildung und Praxiserfahrung: | Ausbildung und Praxiserfahrung: |
+| Wie LK 6, jedoch zusätzlich: | Wie LK 7, jedoch zusätzlich: |
+| − | Praxiserfahrung gemäss den Weisungen der | − | weitere Praxiserfahrung gemäss den Weisun- |
+| Luzerner Polizei | gen der Luzerner Polizei |
+| − | Kenntnisse der Prozesse und Abläufe inner- | − | hohe Kenntnisse der Prozesse und Abläufe |
+| halb der Luzerner Polizei | innerhalb der Luzerner Polizei |
+| Besonderes: | Besonderes: |
+| − | hohe psychische und häufig physische Bean- | wie LK 7 |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-Wie LK 6, jedoch zusätzlich: – Berufslehre und abgeschlossene
-
-- erhebliche Praxiskenntnisse Polizeiausbildung
-- erhebliche Kenntnisse der Prozesse – hohe Praxiskenntnisse und Abläufe innerhalb der – erhebliche Kenntnisse der Prozesse Dienststelle und Abläufe innerhalb der Dienststelle
-- erhebliche Körpergewandtheit und Handfertigkeit
-
-Besonderes: Besonderes:
-
-wie LK 6 – erhebliche psychische Beanspruchung
-
-- gewisse physische Beanspruchung
-- teilweise sehr erschwerende Umgebungseinflüsse
-- unregelmässige und beschränkt planbare Arbeitszeit 90
-
-Funktionskette Leitung Dienst- oder Fachgruppe Polizei
-
-Lohnklasse 8 Lohnklasse 9
-
-Aufgaben: Aufgaben:
-
-Leitung einer kleineren Dienst- oder Wie LK 8, jedoch zusätzlich: einer kleineren Fachgruppe: Leitung einer grösseren Dienst- bzw.
-
-- Sicherstellung der personellen und einer Fachgruppe: materiellen Einsatzbereitschaft – Planung, Organisation und Leitung
-- Personaleinsatzplanung von teilweise standardisierten und
-- Planung, Organisation und Leitung fachübergreifenden Polizeiaktionen von hauptsächlich standardisierten Polizeiaktionen
-- Mitwirkung bei der Zielvereinbarung und Leistungsbeurteilung
-
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
-
-- Berufslehre und abgeschlossene Wie LK 8, jedoch zusätzlich: Polizeiausbildung – erhebliche Praxiskenntnisse
-- Zusatzausbildung in Führung (Führungskurs)
-- erweiterte Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle
-
-Besonderes: Besonderes:
-
-- gewisse physische und psychische wie LK 8 Beanspruchung
-- teilweise erschwerende Umgebungseinflüsse
-- unregelmässige und beschränkt planbare Arbeitszeit 91
-
-Lohnklasse 10
-
-Aufgaben:
-
-Leitung einer grösseren Dienst- oder Fachgruppe mit dispositiven und teilweise konzeptionellen Aufgaben unter Angabe von generellen Richtlinien:
-
-- Sicherstellung der personellen und materiellen Einsatzbereitschaft
-- Personaleinsatzplanung
-- Planung, Organisation und Leitung von teilweise standardisierten, fachübergreifenden Polizeiaktionen bei grösseren Ereignissen und Veranstaltungen
-- Koordination bei grösseren Ermittlungsverfahren
-- Mitwirkung bei der Zielvereinbarung und Leistungsbeurteilung
-
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
-
-- Berufslehre und abgeschlossene Polizeiausbildung
-- Zusatzausbildung in Führung
-- hohe Praxiskenntnisse
-- gute Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Dienststelle
-
-Besonderes:
-
-- gewisse psychische Beanspruchung
-- unregelmässige und beschränkt planbare Arbeitszeit 92
+spruchung − <sup>teilweise sehr erschwerende Umgebungsein-</sup> flüsse, insbesondere Gefährdungspotenzial − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 82
 
 Funktionskette Spezialisierter Polizeidienst
 
 Lohnklasse 8 Lohnklasse 9
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Ausführung dispositiver und z.T. Wie LK 8, jedoch zusätzlich: konzeptioneller Aufgaben unter – Ausführung anspruchsvoller Nach- Vorgabe von klaren Richtlinien: forschungen und Abklärungen bei
+Tätigkeit als Spezialist/in in einem polizeilichen <sup>Wie LK 8, jedoch zusätzlich:</sup>
 
-- Ausführung relativ anspruchsvoller polizeilichen Fahndungstätigkeiten Nachforschungen und Abklärungen – Mitarbeit bei der Erstellung in einem grösseren Sachbereich zur schwieriger Berichte Unterstützung von polizeilichen – Fachverantwortung im Einsatz Ermittlungstätigkeiten (z.B. bei Verkehrsereignissen,
-- Betreuung und Beratung von Interventionen, Einsatz von Behörden und Interessengruppen Diensthunden usw.) (z.B. im Bereich Sicherheits- – Mitarbeit in Projekten (z.B. im marketing) Sicherheitsmarketing)
+| Fachbereich: | − | Ausführung anspruchsvoller Nachforschun- |
+|---|---|---|
+| − | Ausführung relativ anspruchsvoller Nachfor- | gen und Abklärungen bei polizeilichen Fahn- |
+| schungen und Abklärungen in einem grösse- | dungs- und Ermittlungstätigkeiten |
+| ren Sachbereich zur Unterstützung von poli- | − | Mitarbeit bei der Erstellung schwieriger |
+| zeilichen Fahndungs- und Ermittlungstätig- | Berichte |
+| keiten | − | Fachverantwortung im Einsatz |
+| − | Erstellen von Berichten und Entscheidungs- | − | Mitarbeit in Projekten |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+grundlagen − <sup>Mitarbeit bei der Erarbeitung von organisato-</sup> rischen Massnahmen im Fachbereich − <sup>fachliche Weisungsbefugnis im zugeteilten</sup> Aufgabengebiet − <sup>Koordination mit und Beratung von Behör-</sup> den und Interessengruppen
 
-- Berufslehre und abgeschlossene Wie LK 8, jedoch zusätzlich: Polizeiausbildung – Zusatzausbildung (z.B.Verkehr,
-- erweiterte Praxiskenntnisse Intervention, Diensthunde, Krimi-
-- erhebliche Kenntnisse der Prozesse naltaktik und -technik) und Abläufe innerhalb der Dienst- – erhebliche Praxiskenntnisse stelle
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
 
-Besonderes: Besonderes:
+| − | berufliche Grundbildung mit eidgenössischem | Wie LK 8, jedoch zusätzlich: |
+|---|---|---|
+| Fähigkeitszeugnis oder gleichwertige Ausbil- | − | weitere Praxiserfahrung gemäss den Weisun- |
+| dung | gen der Luzerner Polizei |
+| − | Polizeiausbildung mit Abschluss als | − | Zusatzausbildung (z.B. Verkehr, Intervention, |
+| «Polizist/Polizistin mit eidgenössischem Fach- | Diensthunde, Kriminaltaktik und -technik) |
 
-- erhebliche psychische Beanspru- wie LK 8 chung
-- teilweise leicht erschwerende Umgebungseinflüsse
-- recht häufig unregelmässige Arbeitszeit 93
+ausweis» − <sup>interne Eignungsabklärung und Zusatzausbil-</sup> dung − <sup>Führungslehrgang I des Schweizerischen Poli-</sup> zeiinstituts − <sup>Praxiserfahrung gemäss den Weisungen der</sup> Luzerner Polizei − <sup>Kenntnisse der Prozesse und Abläufe inner-</sup> halb der Luzerner Polizei
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | hohe psychische und teilweise physische | wie LK 8 |
+|---|---|---|
+
+Beanspruchung − <sup>teilweise erschwerende Umgebungseinflüsse,</sup> insbesondere Gefährdungspotenzial − <sup>teilweise unregelmässige und beschränkt</sup> planbare Arbeitszeit 83
+
+Lohnklasse 10 Lohnklasse 11
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Wie LK 9, jedoch zusätzlich: <sup>Wie LK 10, jedoch zusätzlich:</sup>
+
+| − | Durchführung anspruchsvoller Ermittlungen | − | Durchführung sehr anspruchsvoller Ermitt- |
+|---|---|---|---|
+| in einem komplexen Sachbereich | lungen in verschiedenartigen komplexen |
+| − | Abfassen anspruchsvoller Berichte | Sachbereichen, welche ein breites Spezialwis- |
+| − | Teilverantwortung in Projekten | sen voraussetzen und die selbständige Weiter- |
+| − | teilweise Instruktionstätigkeit | entwicklung der Ermittlungsmethodik bedin- |
+| − | Führungsunterstützung für die Leitung einer | gen |
+| Abteilung | − | interne Ansprechperson mit komplexen Fra- |
+
+gestellungen − <sup>Instruktionstätigkeit</sup> − <sup>grosse Führungsunterstützung für die Leitung</sup> einer Abteilung
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+Wie LK 9, jedoch zusätzlich: <sup>Wie LK 10, jedoch zusätzlich:</sup>
+
+| − | vertiefte fachliche Zusatzausbildung | − | erhebliche Wissensaktualisierung |
+|---|---|---|---|
+| − | weitere Praxiserfahrung gemäss den Weisun- | − | weitere Praxiserfahrung gemäss den Weisun- |
+| gen der Luzerner Polizei | gen der Luzerner Polizei |
+| − | hohe Kenntnisse der Prozesse und Abläufe |
+
+vorwiegend innerhalb der Luzerner Polizei
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | hohe psychische und teilweise physische | wie LK 10 |
+|---|---|---|
+
+Beanspruchung − <sup>teilweise erschwerende Umgebungseinflüsse,</sup> insbesondere Gefährdungspotenzial − <sup>teilweise unregelmässige und beschränkt</sup> planbare Arbeitszeit 84
+
+Funktionskette Führung Einsatzgruppe Polizei
+
+Lohnklasse 8 Lohnklasse 9
+
+Aufgaben: <sup>Aufgaben:</sup>
+
+Führung einer kleineren Einsatzgruppe: <sup>Wie LK 8, jedoch zusätzlich</sup>
+
+| − | Sicherstellung der personellen und materiel- | − | Aufgaben, welche zusätzliche Führungskom- |
+|---|---|---|---|
+| len Einsatzbereitschaft | petenzen verlangen |
+| − | teilweise Personaleinsatzplanung | − | Planung, Organisation und Leitung von teil- |
+| − | Planung, Organisation und Leitung von | weise standardisierten und fachübergreifen- |
+| hauptsächlich standardisierten Polizeiaktio- | den Polizeiaktionen |
+
+nen − <sup>Betreuung und Ausbildung von Berufsanfän-</sup> ger/innen und − <sup>Aufgaben wie in LK 8 der Funktionskette</sup> «Allgemeiner Polizeidienst» beschrieben, teilweise noch mit gesteigerten Anforderungen
+
+Aufgaben der unterstellten Mitarbeitenden: <sup>Aufgaben der unterstellten Mitarbeitenden:</sup>
+
+Wie in den LK 5 bis 8 der Funktionskette «Allge- <sup>Wie in den LK 5 bis 8 der Funktionskette «Allge-</sup> meiner Polizeidienst» beschrieben. <sup>meiner Polizeidienst» beschrieben.</sup>
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | berufliche Grundbildung mit eidgenössischem | Wie LK 8, jedoch zusätzlich |
+|---|---|---|
+| Fähigkeitszeugnis oder gleichwertige Ausbil- | − | weitere Praxiserfahrung gemäss den Weisun- |
+| dung | gen der Luzerner Polizei |
+| − | Polizeiausbildung mit Abschluss als |
+
+«Polizist/Polizistin mit eidgenössischem Fachausweis» − <sup>interne Eignungsabklärung und Zusatzausbil-</sup> dung − <sup>Führungslehrgang I des Schweizerischen Poli-</sup> zeiinstituts − <sup>Praxiserfahrung gemäss den Weisungen der</sup> Luzerner Polizei − <sup>Kenntnisse der Prozesse und Abläufe inner-</sup> halb der Luzerner Polizei
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | hohe psychische und häufig physische Bean- | wie LK 8 |
+|---|---|---|
+
+spruchung − <sup>teilweise sehr erschwerende Umgebungsein-</sup> flüsse, insbesondere Gefährdungspotenzial − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 85
 
 Lohnklasse 10
 
 Aufgaben:
 
-Ausführung dispositiver und konzeptioneller Aufgaben unter Vorgabe von vorwiegend generellen Richtlinien bzw. klar definierten Zielen in einem Fachbereich:
+Wie LK 9, jedoch zusätzlich − <sup>Aufgaben, welche erhebliche Führungskom-</sup> petenzen verlangen − <sup>Planung, Organisation und Leitung von teil-</sup> weise standardisierten, fachübergreifenden Polizeiaktionen bei grösseren Ereignissen und Veranstaltungen − <sup>Übernahme von Entlastungsaufgaben für die</sup> vorgesetzte Stelle
 
-- Erarbeitung von Konzepten vorwiegend im Bereich polizeitechnischer Entwicklungen (inkl.Wirtschaftlichkeitsbetrachtungen)
-- Abfassen von Gutachten
-- Leitung von Teilprojekten
-- fachliche Weisungsbefugnis im Einsatz
-- gewisse Führungsunterstützung für die Leitung einer Abteilung
-- Durchführung anspruchsvoller Ermittlungen in einem komplexen Sachbereich
+Aufgaben der unterstellten Mitarbeitenden:
 
-Ausbildung, Praxiskenntnisse, Fertigkeiten:
+Wie in den LK 5 bis 8 der Funktionskette «Allgemeiner Polizeidienst» beschrieben.
 
-- Berufslehre und abgeschlossene Polizeiausbildung
-- vertiefte Zusatzausbildung (Niveau Höhere Fachprüfung)
-- hohe Praxiskenntnisse
-- gute Kenntnisse der Prozesse und Abläufe vorwiegend innerhalb der Dienststelle
+Ausbildung und Praxiserfahrung:
+
+Wie LK 8, jedoch zusätzlich: − <sup>weitere Praxiserfahrung gemäss den Weisun-</sup> gen der Luzerner Polizei − <sup>hohe Kenntnisse der Prozesse und Abläufe</sup> vorwiegend innerhalb der Luzerner Polizei
 
 Besonderes:
 
-- teilweise leicht erschwerende Umgebungseinflüsse
-- teilweise unregelmässige Arbeitszeit 94
+− <sup>hohe psychische und häufig physische Bean-</sup> spruchung − <sup>teilweise sehr erschwerende Umgebungsein-</sup> flüsse, insbesondere Gefährdungspotenzial − <sup>unregelmässige und beschränkt planbare</sup> Arbeitszeit 86
 
-Funktionskette Leitung Teilbereich Polizei
+Funktionskette Führung Teilbereich Polizei
 
 Lohnklasse 10 Lohnklasse 11
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Leitung eines kleineren, homogenen Wie LK 10, jedoch zusätzlich: Teilbereichs: Leitung eines grösseren, homogenen
+Führung eines kleineren, homogenen Teilbereichs: <sup>Wie LK 10, jedoch zusätzlich:</sup>
 
-- Planung, Organisation und Leitung bzw. kleineren, heterogenen Teilvon Polizeiaktionen und Kontrollen bereichs:
-- Einsatz als Zugführer/in im Ord- – Planung, Organisation und Leitung nungsdienst, bei Hausräumungen, von relativ anspruchsvollen, kaum Grossveranstaltungen usw. standardisierten Polizeiaktionen
-- Instruktionstätigkeit und Kontrollen
-- gewisse Führungsunterstützung für die Leitung einer Abteilung
+| − | Planung, Organisation und Leitung von Poli- | − | Übernahme von Stellvertretungsfunktionen |
+|---|---|---|---|
+| zei aktionen inkl. Personaleinsatzplanung | in der nächsthöheren Führungsstufe im un- |
+| − | Einsatz im Ordnungsdienst, teilweise als Zug- | unterbrochenen Betrieb |
+| führer/in | − | Planung, Organisation und Leitung von relativ |
+| − | interne und/oder externe Instruktionstätigkeit | anspruchsvollen, kaum standardisierten Poli- |
+| in Spezialgebieten | zeiaktionen |
+| − | Verfassen von anspruchsvollen Berichten und |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+Stellungnahmen − <sup>Übernahme von Entlastungsaufgaben für die</sup> vorgesetzte Stelle
 
-- Berufslehre und abgeschlossene Wie LK 10, jedoch zusätzlich: Polizeiausbildung – hohe Praxiskenntnisse
-- Zusatzausbildung im Fachbereich und in Führung
-- erhebliche Praxiskenntnisse
-- erhebliche Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle
+Aufgaben der unterstellten Mitarbeitenden: <sup>Aufgaben der unterstellten Mitarbeitenden:</sup>
 
-Besonderes: Besonderes:
+Wie in den Funktionsketten «Allgemeiner Polizei- <sup>wie LK 10</sup> dienst», «Spezialisierter Polizeidienst» sowie «Führung Einsatzgruppe Polizei» beschrieben.
 
-- teilweise leicht erschwerende wie LK 10 Umgebungseinflüsse
-- teilweise unregelmässige Arbeitszeit 95
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | berufliche Grundbildung mit eidgenössischem | Wie LK 10, jedoch zusätzlich: |
+|---|---|---|
+| Fähigkeitszeugnis oder gleichwertige Ausbil- | − | weitere Praxiserfahrung gemäss den Weisun- |
+| dung | gen der Luzerner Polizei |
+| − | Polizeiausbildung mit Abschluss als | − | hohe Kenntnisse der Prozesse und Abläufe |
+| «Polizist/Polizistin mit eidgenössischem Fach- | über die Luzerner Polizei hinaus |
+
+ausweis» − <sup>Grundausbildung Personalführung und</sup> Führungslehrgang II des Schweizerischen Polizeiinstituts − <sup>Praxiserfahrung gemäss den Weisungen der</sup> Luzerner Polizei − <sup>hohe Kenntnisse der Prozesse und Abläufe</sup> vorwiegend innerhalb der Luzerner Polizei
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | hohe psychische und teilweise physische | wie LK 10 |
+|---|---|---|
+
+Beanspruchung − <sup>teilweise erschwerende Umgebungseinflüsse,</sup> insbesondere Gefährdungspotenzial − <sup>teilweise unregelmässige und beschränkt</sup> planbare Arbeitszeit 87
 
 Lohnklasse 12 Lohnklasse 13
 
-Aufgaben: Aufgaben:
+Aufgaben: <sup>Aufgaben:</sup>
 
-Leitung eines grossen, homogenen bzw. Wie LK 12, jedoch zusätzlich: grösseren, heterogenen Teilbereichs: Leitung eines grossen, heterogenen
+Führung eines grossen, homogenen bzw. grösseren, <sup>Wie LK 12, jedoch zusätzlich Führung eines gros-</sup> heterogenen Teilbereichs: <sup>sen, heterogenen Teilbereichs:</sup>
 
-- Planung, Organisation und Leitung Teilbereichs: von anspruchsvollen Polizeiaktionen – Planung, Organisation und Leitung und Kontrollen von sehr anspruchsvollen Polizei-
-- Einsatzleitung bei grösseren Ereig- aktionen und Kontrollen nissen – Einsatzleitung bei grossen
-- Erstellung anspruchsvoller Berichte Ereignissen und Anträge – Einsatz als Pikettoffizier
-- Erstellen von Medienmitteilungen und Abgabe von Statements einfacher Sachverhalte
-- Instruktionstätigkeit
-- erhebliche Führungsunterstützung für die Leitung einer Abteilung
+| − | Planung, Organisation und Leitung von an- | − | Planung, Organisation und Leitung von sehr |
+|---|---|---|---|
+| spruchsvollen Polizeiaktionen | anspruchsvollen Polizeiaktionen |
+| − | Einsatzleitung bei grösseren Ereignissen | − | Einsatzleitung bei grossen Ereignissen |
+| − | personelle Führungsverantwortung | − | Einsatz als Pikettoffizier |
+| − | Erstellung anspruchsvoller Berichte und | − | Erstellen von Medienmitteilungen |
 
-Ausbildung, Praxiskenntnisse, Ausbildung, Praxiskenntnisse, Fertigkeiten: Fertigkeiten:
+Anträge − <sup>Abgabe von Statements aus dem Verantwor-</sup> tungsbereich (polizeiintern und -extern) − <sup>teilweise Instruktionstätigkeit</sup> − <sup>Führungsunterstützung für die vorgesetzte</sup> Stelle
 
-- Berufslehre und abgeschlossene Wie LK 12, jedoch zusätzlich: Polizeiausbildung – sehr hohe Praxiskenntnisse
-- vertiefte Zusatzausbildung im – sehr gute Kenntnisse der Prozesse Fachbereich und in Führung und Abläufe innerhalb der
-- hohe Praxiskenntnisse Dienststelle
-- gute Kenntnisse der Prozesse und Abläufe innerhalb der Dienststelle
+Aufgaben der unterstellten Mitarbeitenden: <sup>Aufgaben der unterstellten Mitarbeitenden:</sup>
 
-Besonderes: Besonderes:
+Wie <sup>Wie</sup>
 
-- teilweise unregelmässige Arbeitszeit wie LK 12 96
+| − | in den Funktionsketten «Allgemeiner Polizei- | − | in den Funktionsketten «Allgemeiner Polizei- |
+|---|---|---|---|
+| dienst», «Spezialisierter Polizeidienst» sowie | dienst», «Spezialisierter Polizeidienst» sowie |
+| «Führung Einsatzgruppe Polizei» beschrieben | «Führung Einsatzgruppe Polizei» beschrieben |
+| − | in den LK 10 und 11 | − | in den LK 10 bis 12 |
+| Ausbildung und Praxiserfahrung: | Ausbildung und Praxiserfahrung: |
+| − | berufliche Grundbildung mit eidgenössischem | Wie LK 12, jedoch zusätzlich: |
+| Fähigkeitszeugnis oder gleichwertige Ausbil- | − | polizeispezifischer Führungslehrgang |
+| dung | «CAS Führung im Polizeieinsatz» |
+| − | Polizeiausbildung mit Abschluss als | − | vertiefte Ausbildung in der Personalführung |
+| «Polizist/Polizistin mit eidgenössischem Fach- | − | weitere Praxiserfahrung gemäss den Weisun- |
+| ausweis» | gen der Luzerner Polizei |
+| − | Ausbildung in der Personalführung |
+| − | Höhere Fachprüfung «Polizist/Polizistin mit |
+
+eidgenössischem Diplom» − <sup>Praxiserfahrung gemäss den Weisungen der</sup> Luzerner Polizei − <sup>hohe Kenntnisse der Prozesse und Abläufe in</sup> der gesamten Strafverfolgung
+
+Besonderes: <sup>Besonderes:</sup>
+
+| − | hohe psychische und teilweise physische | − | wie LK 12 |
+|---|---|---|---|
+
+Beanspruchung − <sup>teilweise erschwerende Umgebungseinflüsse,</sup> insbesondere Gefährdungspotenzial − <sup>teilweise unregelmässige und beschränkt</sup> planbare Arbeitszeit 88
 
 [^2_umschreibung_der_funktionen-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 [^2_umschreibung_der_funktionen-2]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
@@ -2369,7 +2436,6 @@ Besonderes: Besonderes:
 [^2_umschreibung_der_funktionen-4]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 [^2_umschreibung_der_funktionen-5]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 [^2_umschreibung_der_funktionen-6]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-[^2_umschreibung_der_funktionen-7]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
 
 ## Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen 
 
@@ -2385,7 +2451,11 @@ Besonderes: Besonderes:
 
 ### 2. Berufliche Tätigkeiten der Funktionsgruppe Ib (oberes Fach- und Führungskader der Gerichte und der Strafverfolgungsbehörden, Sonderfunktionen gemäss 
 
-#### 99
+#### Anhang 2a [^anhang_2a-1]
+
+[^anhang_2a-1]: Eingefügt durch Änderung vom 18. Februar 2014, in Kraft seit dem 1. Juli 2014 (G 2014 81).
+
+#### 97
 
 #### Anhang 3[^anhang_3-1]
 
@@ -2401,7 +2471,7 @@ Besonderes: Besonderes:
 
 ##### § 2 der Besoldungsordnung für das Staatspersonal vom 12. September 2011)  <a id="art-2"></a>
 
-98
+90
 
 ### 3. Bewertungskriterien für die Einreihung in Lohnklassen
 
@@ -2424,7 +2494,61 @@ c. Sozialkompetenz:
 d. Führungs- und Beratungskompetenz:
 
 - Führungskompetenz: Führungsspanne und Personalstruktur des Führungsbereichs
-- Beratungskompetenz: Beratungslevel, Schwierigkeitsgrad der Inhalte
+- Beratungskompetenz: Beratungslevel, Schwierigkeitsgrad der Inhalte 91 92
+
+## Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons
+
+93
+
+Lohnklasse 18
+
+Führungsumfang und Aufgaben:
+
+Gesamtleitung einer grossen und komplexen selbständigen Organisation mit einer Vielzahl von Fachbereichen (erste Führungsebene) nach allgemein umschriebenen strategischen und operativen Zielen. Höchst anspruchsvolle und heterogene Aufgabenstellungen. Verfügt im Rahmen des vorgegebenen Leistungsauftrages und gewisser Leitplanken über alle Entscheidungskompetenzen für die Gesamtorganisation mit weitreichenden Konsequenzen auf die Leistungserstellung, die Ressourcen, die Positionierung im Umfeld und die wirtschaftliche, organisatorische und personelle Situation der Gesamtorganisation und der unterstellten Bereiche: − <sup>Strategieplanung auf der Basis eines allge-</sup> mein umschriebenen Leistungsauftrages − <sup>Ergebnisverantwortung für die gesamte Orga-</sup> nisation − <sup>fachliche und personelle Führungsverantwor-</sup> tung auf oberster Ebene, Gesamtbudgetverantwortung − <sup>Vertretung der Gesamtorganisation nach aus-</sup> sen (Öffentlichkeit, Politik)
+
+Ausbildung und Praxiserfahrung:
+
+− <sup>Master (Primärmaster/konsekutiver Master)</sup> oder gleichwertige Kombination aus Grundausbildung und Zusatzwissen − <sup>sehr gute Führungskompetenzen</sup> − <sup>vertiefte Kenntnisse in Unternehmensführung</sup> und Betriebswirtschaft − <sup>langjährige Praxiserfahrung in den für die</sup> Steuerung und Führung der Organisation relevanten Aufgaben − <sup>sehr gute Kenntnisse der für die Gesamtorga-</sup> nisation relevanten Prozesse und Abläufe 94
+
+2\. Mittelgrosse und kleine Organisationen
+
+Lohnklasse 15 Lohnklasse 16
+
+Führungsumfang und Aufgaben: <sup>Führungsumfang und Aufgaben:</sup>
+
+Führung einer kleinen selbständigen Organisation <sup>Führung einer mittelgrossen oder komplexeren</sup> auf der ersten Führungsebene mit weitgehend vor- <sup>kleinen selbständigen Institution auf der ersten</sup> gegebenen strategischen und operativen Zielen. <sup>Führungsebene mit teilweise vorgegebenen strate-</sup> Anspruchsvolle Aufgaben im Fachgebiet. Verfügt <sup>gischen und operativen Zielen. Sehr anspruchsvol-</sup> über definierte Entscheidungskompetenzen mit <sup>le Aufgaben in verschiedenartigen Fachgebieten.</sup> Auswirkungen auf die Leistungserstellung und die <sup>Hohe Selbständigkeit mit Entscheidungskompe-</sup> wirtschaftliche und personelle Situation der Orga- <sup>tenzen und Auswirkungen auf die Leistungserstel-</sup> nisation. Aussenwirkung auf politisch resp. recht- <sup>lung und die wirtschaftliche und personelle Situa-</sup> lich wichtige Ziele des Kantons und/oder gewisse <sup>tion der Organisation. Aussenwirkung auf politisch</sup> finanzielle Auswirkung: <sup>resp. rechtlich wichtige strategische Ziele des Kan-</sup>
+
+| − | Mitsprache bei der Strategieplanung und | tons und/oder grosse finanzielle Auswirkungen. |
+|---|---|---|
+| deren Umsetzung | − | Mitwirkung bei der Strategieplanung |
+| − | Verantwortung für das Erreichen der opera- | − | Konkretisierung der strategischen und opera- |
+| tiven Ziele der Organisation | tiven Ziele |
+| − | fachliche und personelle Führung | − | Mitverantwortung für das Erreichen der stra- |
+| − | Budgetverantwortung | tegischen Ziele und Verantwortung für das |
+
+Erreichen der operativen Ziele der Organisation − <sup>fachliche und personelle Führung</sup> − <sup>Budgetverantwortung</sup>
+
+Ausbildung und Praxiserfahrung: <sup>Ausbildung und Praxiserfahrung:</sup>
+
+| − | Master (Primärmaster/konsekutiver Master) | Wie LK 15, jedoch zusätzlich: |
+|---|---|---|
+| oder gleichwertige Kombination aus Grund- | − | langjährige Praxiserfahrung in den für die |
+| ausbildung und Zusatzwissen | Führung der Organisation relevanten Auf- |
+| − | Führungskompetenzen | gaben |
+| − | mehrjährige Praxiserfahrung in den für die | − | sehr gute Kenntnisse der für die Organisation |
+| Führung der Organisation relevanten Auf- | relevanten politischen Prozesse und Abläufe |
+
+gaben − <sup>gute Kenntnisse der für die Organisation rele-</sup> vanten Prozesse und Abläufe 95
+
+Lohnklasse 17
+
+Führungsumfang und Aufgaben:
+
+Führung einer mittelgrossen und komplexen selb - ständigen Organisation auf der ersten Füh rungsebene nach allgemein umschriebenen strategischen und operativen Zielen. Sehr anspruchsvolle Aufgaben in sehr verschiedenartigen Fachgebieten. Sehr hohe Selbständigkeit mit weitreichenden Entscheidungskompetenzen und Auswirkungen auf die Leistungserstellung und die wirtschaftliche und personelle Situation der Organisation. Aussenwirkung auf politisch resp. rechtlich sehr wichtige strategische Ziele des Kantons und sehr grosse finanzielle Auswirkungen: − <sup>Mitwirkung bei der Strategieplanung</sup> − <sup>Ausgestaltung der Strategieplanung und Um-</sup> setzung in operative Ziele − <sup>Verantwortung für die strategische und opera-</sup> tive Zielerreichung der Organisation
+
+Ausbildung und Praxiserfahrung:
+
+− <sup>Master (Primärmaster/konsekutiver Master)</sup> oder gleichwertige Kombination aus Grundausbildung und Zusatzwissen − <sup>hohe Führungskompetenzen, in der Regel</sup> Zusatzausbildung in Unternehmens- und Verwaltungsführung − <sup>langjährige Praxiserfahrung in den für die</sup> Führung der Organisation relevanten Aufgaben − <sup>sehr gute Kenntnisse der für die Organisation</sup> relevanten politischen Prozesse und Abläufe 96
 
 ## Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung 
 
@@ -2438,7 +2562,7 @@ Die Höhe des Stundenansatzes richtet sich nach der Art der Kommissionstätigkei
 
 ### 2. Besondere Regelungen
 
-100
+98
 
 Justiz- und Sicherheitsdepartement
 
@@ -2453,22 +2577,22 @@ Gesundheits- und Sozialdepartement
 - Schatzungsexperte oder -expertin in der Tierseuchenbekämpfung Fr.   53.–/Std.
 - Präsident oder Präsidentin der Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen Fr.   84.–/Std.
 - Mitglieder der Schlichtungsstelle nach dem Gesetz über soziale Einrichtungen Fr.   63.–/Std.
-- ...<sup>2</sup>
+- ...<sup>1</sup>
 - Bieneninspektor oder -inspektorin für amtliche Tätigkeiten inklusive Sitzungen mit Ausnahme des Ausstellens von Verkehrsscheinen Fr.   53.–/Std.
-- Hilfskräfte des Bieneninspektors oder der Bieneninspektorin für Tätigkeiten nach der Kantonalen Tierseuchenverordnung<sup>3</sup> Fr.   42.–/Std.
+- Hilfskräfte des Bieneninspektors oder der Bieneninspektorin für Tätigkeiten nach der Kantonalen Tierseuchenverordnung<sup>2</sup> Fr.   42.–/Std.
 - Fürsorgearzt oder -ärztin der Sozialberatungszentren gemäss geltendem Krankenkassentarif
-- Präsident oder Präsidentin der Beschwerdestelle Fr. 100.–/Std.<sup>4</sup> zur Spitalaufnahme
-- Mitglieder der Beschwerdestelle zur Spitalaufnahme Fr.   80.–/Std.<sup>5</sup>
+- Präsident oder Präsidentin der Beschwerdestelle Fr. 100.–/Std.<sup>3</sup> zur Spitalaufnahme
+- Mitglieder der Beschwerdestelle zur Spitalaufnahme Fr.   80.–/Std.<sup>4</sup>
 
-<sup>2</sup> <sup>Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013</sup> (G 2013 164).
+<sup>1</sup> <sup>Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013</sup> (G 2013 164).
 
-<sup>3</sup> <sup>SRL Nr. 845</sup>
+<sup>2</sup> <sup>SRL Nr. 845</sup>
 
-<sup>4</sup> <sup>Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar</sup> 2012 (G 2011 340).
+<sup>3</sup> <sup>Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar</sup> 2012 (G 2011 340).
 
-<sup>5</sup> <sup>Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar</sup> 2012 (G 2011 340). 101
+<sup>4</sup> <sup>Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar</sup> 2012 (G 2011 340). 99
 
-- Mitglieder der Kinderschutzgruppe, die nebst dieser nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) Fr.   74.–/Std.<sup>6</sup>
+- Mitglieder der Kinderschutzgruppe, die nebst dieser nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen) Fr.   74.–/Std.<sup>1</sup>
 
 Bau-, Umwelt- und Wirtschaftsdepartement
 
@@ -2476,7 +2600,7 @@ Bau-, Umwelt- und Wirtschaftsdepartement
 - Sekretär oder Sekretärin der Kostenverteilerkommission für Landzusammenlegungen Fr.   58.–/Std.
 - Sekretär oder Sekretärin der Schätzungskommission für die Zusammenlegung von Land und Wald Fr.   58.–/Std.
 
-Gerichte<sup>7</sup>
+Gerichte<sup>2</sup>
 
 - Ersatzrichterinnen und -richter des Kantonsgerichtes Fr. 105.–/Std.
 - Fachrichterinnen und -richter des Kantonsgerichtes Fr. 105.–/Std.
@@ -2494,13 +2618,13 @@ Gerichte<sup>7</sup>
 
 Die Stundenansätze entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen der gewährten generellen Lohnanpassungen.
 
-<sup>6</sup> <sup>Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 318).
+<sup>1</sup> <sup>Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012</sup> (G 2012 318).
 
-<sup>7</sup> <sup>Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).</sup> 102 103
+<sup>2</sup> <sup>Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).</sup> 100
 
 Anhang 4<sup>1</sup>
 
-<sup>1</sup> <sup>Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012</sup> (G 2011 319). 104 105
+<sup>1</sup> <sup>Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012</sup> (G 2011 319). 101
 
 Anhang 5<sup>1</sup>
 
@@ -2510,13 +2634,15 @@ Funktionszulagen für die Geschäftsleitung Die folgenden Angestellten haben Ans
 
 - Gerichtspräsidentinnen und -präsidenten der Bezirksgerichte, wobei der Präsident oder die Präsidentin der Gruppe erstinstanzliche Gerichte keine Funktionszulage erhält Fr. 6238.–/Jahr
 - Gerichtspräsident oder -präsidentin des Kriminalgerichts Fr. 3119.–/Jahr
-- Obmann oder Obfrau der Regierungsstatthalterinnen und -statthalter Fr. 2184.–/Jahr
+- …<sup>2</sup>
 
 Die Funktionszulagen entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen der gewährten generellen Lohnanpassungen.
 
 Die mit diesen Arbeiten allenfalls verbundenen Mehr- und Überstunden sind mit der Funktionszulage abgegolten.
 
-<sup>1</sup> <sup>Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).</sup> 106 107
+<sup>1</sup> <sup>Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).</sup>
+
+<sup>2</sup> <sup>Aufgehoben durch Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem</sup> 1. Juli 2014 (G 2014 181). 102
 
 Anhang 6<sup>1</sup>
 
