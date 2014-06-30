@@ -3,8 +3,8 @@ sr: "272"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20130501/de"
-version_date: "2013-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20140701/de"
+version_date: "2014-07-01"
 type: "Bundesgesetz"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. Mai 2013)
+vom 19. Dezember 2008 (Stand am 1. Juli 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2603,7 +2603,7 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 - 4. Verkauf zu einem Gesamtübernahmepreis und Art der Veräusserung von Grundstücken (Art. 585 Abs. 3 und 619 OR),
 - 5. Bezeichnung der sachverständigen Person zur Prüfung der Gewinn- und Verlustrechnung und der Bilanz der Kommanditgesellschaft (Art. 600 Abs. 3 OR),
 - 6. Ansetzung einer Frist bei ungenügender Anzahl von Mitgliedern oder bei Fehlen von notwendigen Organen (Art. 731b, 819 und 908 OR),
-- 7. Anordnung der Auskunftserteilung an Aktionäre und Gläubiger einer Aktiengesellschaft, an Mitglieder einer Gesellschaft mit beschränkter Haftung und an Genossenschafter (Art. 697 Abs. 4, 697h Abs. 2, 802 Abs. 4 und 857 Abs. 3 OR),
+- 7. Anordnung der Auskunftserteilung an Aktionäre und Gläubiger einer Aktiengesellschaft, an Mitglieder einer Gesellschaft mit beschränkter Haftung und an Genossenschafter (Art. 697 Abs. 4, 697h Abs. 2[^art_250-3], 802 Abs. 4 und 857 Abs. 3 OR),
 - 8. Sonderprüfung bei der Aktiengesellschaft (Art. 697a–697g OR),
 - 9. Einberufung der Generalversammlung einer Aktiengesellschaft oder einer Genossenschaft, Traktandierung eines Verhandlungsgegenstandes und Einberufung der Gesellschafterversammlung einer Gesellschaft mit beschränkter Haftung (Art. 699 Abs. 4, 805 Abs. 5 Ziff. 2 und 881 Abs. 3 OR),
 - 10. Bezeichnung einer Vertretung der Gesellschaft oder der Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706a Abs. 2, 808c und 891 Abs. 1 OR),
@@ -2617,6 +2617,7 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 
 [^art_250-1]: SR 220 
 [^art_250-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10). 
+[^art_250-3]: Dieser Art. ist aufgehoben. Siehe heute: Art. 958e Abs. 2 OR. 
 
 #### Art. 251 <a id="art-251"></a>
 
@@ -3121,15 +3122,16 @@ Anordnung einer Vertretung des Kindes
 
 <sup>2</sup> Es prüft die Anordnung der Vertretung insbesondere, wenn:
 
-- a. die Eltern bezüglich der Zuteilung der elterlichen Obhut oder Sorge oder bezüglich wichtiger Fragen des persönlichen Verkehrs unterschiedliche Anträge stellen;
-- b.[^art_299-1] die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
-- c. das Gericht aufgrund der Anhörung der Eltern oder des Kindes oder aus anderen Gründen:
-- 1. erhebliche Zweifel an der Angemessenheit der gemeinsamen Anträge der Eltern über die Zuteilung der elterlichen Obhut oder Sorge oder über den persönlichen Verkehr hat, oder
+- a.[^art_299-1] die Eltern bezüglich der Zuteilung der elterlichen Obhut oder Sorge oder bezüglich wichtiger Fragen des persönlichen Verkehrs unterschiedliche Anträge stellen;
+- b.[^art_299-2] die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
+- c. das Gericht aufgrund der Anhörung der Eltern oder des Kindes oder aus anderen Gründen: 1.[^art_299-3] erhebliche Zweifel an der Angemessenheit der gemeinsamen Anträge der Eltern über die Zuteilung der elterlichen Obhut oder Sorge oder über den persönlichen Verkehr hat, oder
 - 2. den Erlass von Kindesschutzmassnahmen erwägt.
 
 <sup>3</sup> Stellt das urteilsfähige Kind Antrag auf eine Vertretung, so ist diese anzuordnen. Das Kind kann die Nichtanordnung mit Beschwerde anfechten.
 
-[^art_299-1]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_299-1]: Die Änd. vom 21. Juni 2013, in Kraft seit 1. Juli 2014 betrifft nur den französischen Text (AS 2014 357). 
+[^art_299-2]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_299-3]: Die Änd. vom 21. Juni 2013, in Kraft seit 1. Juli 2014 betrifft nur den französischen Text (AS 2014 357). 
 
 ##### Art. 300 <a id="art-300"></a>
 
@@ -3137,9 +3139,11 @@ Kompetenzen der Vertretung
 
 Die Vertretung des Kindes kann Anträge stellen und Rechtsmittel einlegen, soweit es um folgende Angelegenheiten geht:
 
-- a. die Zuteilung der elterlichen Obhut oder Sorge;
+- a.[^art_300-1] die Zuteilung der elterlichen Obhut oder Sorge;
 - b. wichtige Fragen des persönlichen Verkehrs;
 - c. Kindesschutzmassnahmen.
+
+[^art_300-1]: Die Änd. vom 21. Juni 2013, in Kraft seit 1. Juli 2014 betrifft nur den französischen Text (AS 2014 357). 
 
 ##### Art. 301 <a id="art-301"></a>
 
@@ -3149,7 +3153,9 @@ Ein Entscheid wird eröffnet:
 
 - a. den Eltern;
 - b. dem Kind, welches das 14. Altersjahr vollendet hat;
-- c. gegebenenfalls der Beiständin oder dem Beistand, soweit es um die Zuteilung der elterlichen Obhut oder Sorge, um wichtige Fragen des persönlichen Verkehrs oder um Kindesschutzmassnahmen geht.
+- c.[^art_301-1] gegebenenfalls der Beiständin oder dem Beistand, soweit es um die Zuteilung der elterlichen Obhut oder Sorge, um wichtige Fragen des persönlichen Verkehrs oder um Kindesschutzmassnahmen geht.
+
+[^art_301-1]: Die Änd. vom 21. Juni 2013, in Kraft seit 1. Juli 2014 betrifft nur den französischen Text (AS 2014 357). 
 
 #### 3. Kapitel: Angelegenheiten des summarischen Verfahrens
 
@@ -3197,11 +3203,11 @@ Geltungsbereich
 
 Das summarische Verfahren ist anwendbar für:
 
-- a. die Festsetzung von Geldbeiträgen an den Unterhalt und Anweisung an die Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 2004[^art_305-1], PartG);
-- b. die Ermächtigung einer Partnerin oder eines Partners zur Verfügung über die gemeinsame Wohnung (Art. 14 Abs. 2 PartG);
+- a. die Festsetzung von Geldbeiträgen an den Unterhalt und Anweisung an die Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 2004[^art_305-1], PartG); b. die Ermächtigung einer Partnerin oder eines Partners zur Verfügung über die gemeinsame Wohnung (Art. 14 Abs. 2 PartG);
 - c. die Ausdehnung oder den Entzug der Vertretungsbefugnis einer Partnerin oder eines Partners für die Gemeinschaft (Art. 15 Abs. 2 Bst. a und 4 PartG);
 - d. die Auskunftspflicht der Partnerin oder des Partners über Einkommen, Vermögen und Schulden (Art. 16 Abs. 2 PartG);
-- e. die Festlegung, Anpassung oder Aufhebung der Geldbeiträge und die Regelung der Benützung der Wohnung und des Hausrats (Art. 17 Abs. 2 und 4 PartG); f. die Verpflichtung einer Partnerin oder eines Partners zur Mitwirkung bei der Aufnahme eines Inventars (Art. 20 Abs. 1 PartG);
+- e. die Festlegung, Anpassung oder Aufhebung der Geldbeiträge und die Regelung der Benützung der Wohnung und des Hausrats (Art. 17 Abs. 2 und 4 PartG);
+- f. die Verpflichtung einer Partnerin oder eines Partners zur Mitwirkung bei der Aufnahme eines Inventars (Art. 20 Abs. 1 PartG);
 - g. die Beschränkung der Verfügungsbefugnis einer Partnerin oder eines Partners über bestimmte Vermögenswerte (Art. 22 Abs. 1 PartG);
 - h. die Einräumung von Fristen zur Begleichung von Schulden zwischen den Partnerinnen oder Partnern (Art. 23 Abs. 1 PartG).
 
@@ -3575,7 +3581,8 @@ Zuständigkeit und Verfahren
 
 <sup>1</sup> Zwingend zuständig für die Anordnung von Vollstreckungsmassnahmen und die Einstellung der Vollstreckung ist das Gericht:
 
-- a. am Wohnsitz oder Sitz der unterlegenen Partei; b. am Ort, wo die Massnahmen zu treffen sind; oder
+- a. am Wohnsitz oder Sitz der unterlegenen Partei;
+- b. am Ort, wo die Massnahmen zu treffen sind; oder
 - c. am Ort, wo der zu vollstreckende Entscheid gefällt worden ist.
 
 <sup>2</sup> Das Gericht entscheidet im summarischen Verfahren.
@@ -3620,7 +3627,7 @@ Verpflichtung zu einem Tun, Unterlassen oder Dulden
 
 <sup>3</sup> Die mit der Vollstreckung betraute Person kann die Hilfe der zuständigen Behörde in Anspruch nehmen.
 
-[^art_343-1]: SR 311.0 
+[^art_343-1]: SR 311.0
 
 #### Art. 344 <a id="art-344"></a>
 
@@ -3673,9 +3680,9 @@ Nicht direkt vollstreckbar sind Urkunden über Leistungen:
 - d. aus dem Arbeitsverhältnis und nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^art_348-3];
 - e. aus Konsumentenverträgen (Art. 32).
 
-[^art_348-1]: SR 151.1 
-[^art_348-2]: SR 822.14 
-[^art_348-3]: SR 823.11 
+[^art_348-1]: SR 151.1
+[^art_348-2]: SR 822.14
+[^art_348-3]: SR 823.11
 
 ##### Art. 349 <a id="art-349"></a>
 
@@ -3748,7 +3755,8 @@ Zuständige staatliche Gerichte
 
 <sup>2</sup> Ein vom Sitzkanton bezeichnetes anderes oder anders zusammengesetztes Gericht ist als einzige Instanz zuständig für:
 
-- a. die Ernennung, Ablehnung, Abberufung und Ersetzung der Schiedsrichterinnen und Schiedsrichter; b. die Verlängerung der Amtsdauer des Schiedsgerichts;
+- a. die Ernennung, Ablehnung, Abberufung und Ersetzung der Schiedsrichterinnen und Schiedsrichter;
+- b. die Verlängerung der Amtsdauer des Schiedsgerichts;
 - c. die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen.
 
 ### 2. Titel: Schiedsvereinbarung
@@ -3841,8 +3849,9 @@ Amtsdauer
 
 <sup>1</sup> In der Schiedsvereinbarung oder in einer späteren Vereinbarung können die Parteien die Amtsdauer des Schiedsgerichts befristen.
 
-<sup>2</sup> Die Amtsdauer, innert der das Schiedsgericht den Schiedsspruch zu fällen hat, kann verlängert werden: a. durch Vereinbarung der Parteien;
+<sup>2</sup> Die Amtsdauer, innert der das Schiedsgericht den Schiedsspruch zu fällen hat, kann verlängert werden:
 
+- a. durch Vereinbarung der Parteien;
 - b. auf Antrag einer Partei oder des Schiedsgerichts durch Entscheid des nach Artikel 356 Absatz 2 zuständigen staatlichen Gerichts.
 
 ### 4. Titel: Ablehnung, Abberufung und Ersetzung der Mitglieder des Schiedsgerichts 
@@ -4078,8 +4087,7 @@ Berichtigung, Erläuterung und Ergänzung des Schiedsspruchs
 
 <sup>1</sup> Jede Partei kann beim Schiedsgericht beantragen, dass dieses:
 
-- a. Redaktions- und Rechnungsfehler im Schiedsspruch berichtigt;
-- b. bestimmte Teile des Schiedsspruchs erläutert;
+- a. Redaktions- und Rechnungsfehler im Schiedsspruch berichtigt; b. bestimmte Teile des Schiedsspruchs erläutert;
 - c. einen ergänzenden Schiedsspruch über Ansprüche fällt, die im Schiedsverfahren zwar geltend gemacht, im Schiedsspruch aber nicht behandelt worden sind.
 
 <sup>2</sup> Der Antrag ist innert 30 Tagen seit Entdecken des Fehlers oder der erläuterungs- und ergänzungsbedürftigen Teile des Schiedsspruches zu stellen, spätestens aber innert eines Jahres seit Zustellung des Schiedsspruches.
@@ -4158,9 +4166,8 @@ Entscheid
 
 Revisionsgründe
 
-<sup>1</sup> Eine Partei kann beim nach Artikel 356 Absatz 1 zuständigen staatlichen Gericht die Revision eines Schiedsspruchs verlangen, wenn:
+<sup>1</sup> Eine Partei kann beim nach Artikel 356 Absatz 1 zuständigen staatlichen Gericht die Revision eines Schiedsspruchs verlangen, wenn: a. sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Schiedsspruch entstanden sind;
 
-- a. sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Schiedsspruch entstanden sind;
 - b. wenn ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder ein Vergehen zum Nachteil der betreffenden Partei auf den Schiedsspruch eingewirkt wurde; eine Verurteilung durch das Strafgericht ist nicht erforderlich; ist das Strafverfahren nicht durchführbar, so kann der Beweis auf andere Weise erbracht werden;
 - c. geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder der schiedsgerichtliche Vergleich unwirksam ist.
 
@@ -4266,9 +4273,9 @@ Schiedsgerichtsbarkeit
 
 <sup>4</sup> Für Verfahren vor den nach Artikel 356 zuständigen staatlichen Gerichten, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, gilt das bisherige Recht.
 
-#### 2. Kapitel:[^2_kapitel_105-1]
+#### 2. Kapitel:[^2_kapitel_110-1]
 
-[^2_kapitel_105-1]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^2_kapitel_110-1]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719). 
 
 ##### Übergangsbestimmung zur Änderung vom 28. September 2012
 
