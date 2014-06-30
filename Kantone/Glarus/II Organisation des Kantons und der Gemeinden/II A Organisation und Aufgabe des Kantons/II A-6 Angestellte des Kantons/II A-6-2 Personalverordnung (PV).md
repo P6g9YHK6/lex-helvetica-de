@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2014-01-01"
+version_date: "2014-07-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Personalverordnung
 
-Vom 12.12.2006 (Stand 01.01.2014)
+Vom 12.12.2006 (Stand 01.07.2014)
 
 Der Regierungsrat,
 
@@ -181,6 +181,34 @@ beschliesst:
 <sup>5</sup> Soweit die Vorschriften des Arbeitszeitreglements zu beachten sind, werden geleistete Mehrstunden dem Gleitzeitsaldo angerechnet.
 
 [^art_15-1]: GS II C/2/1, ab 1. Januar 2008 Lohnverordnung, GS [II C/1/1](https://gesetze.gl.ch/data/II-C.1.1/de)
+
+## 3a. Nebenberuf, Nebenbeschäftigung und öffentliches Amt
+
+### Art. 15a Nebenberuf von Teilzeitangestellten <a id="art-15a"></a>
+
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter mit Teilzeitanstellung dürfen einen anderen Beruf oder ein Gewerbe im Rahmen des Pensums ausüben, welches nicht durch die Tätigkeit in der Anstellung beansprucht wird. Solche Betätigungen dürfen die Aufgabenerfüllung der Anstellung nicht beeinträchtigen.
+
+<sup>2</sup> Betätigungen gemäss Absatz 1 sind vorgängig dem oder der Vorgesetzten zu melden.
+
+### Art. 15b Bezahlte Nebenbeschäftigung und öffentliches Amt <a id="art-15b"></a>
+
+<sup>1</sup> Nebenbeschäftigungen sind mit einer gewissen Beanspruchung verbundene Betätigungen, die auf die Ausübung in der Freizeit ausgelegt sind. Sie unterliegen als bezahlte Nebenbeschäftigung der Bewilligungspflicht gemäss Artikel 27 Absatz 2 des Personalgesetzes, wenn die Entschädigung dafür mehr als 5000 Franken pro Jahr beträgt.
+
+<sup>2</sup> Bewilligungsgesuche für eine bezahlte Nebenbeschäftigung oder die Ausübung eines öffentlichen Amtes sind vorgängig dem oder der Vorgesetzten zu Handen der für die personalrechtlichen Entscheide zuständigen Behörde einzureichen.
+
+<sup>3</sup> Die Bewilligung kann verweigert oder nur unter Auflagen erteilt werden, wenn eine Beeinträchtigung der Aufgabenerfüllung als möglich erscheint, namentlich wenn im Zusammenhang mit der fraglichen Betätigung
+
+- a. die Gefahr eines Interessenkonfliktes besteht;
+- b. bei der Ausübung der Dienstpflicht der Anschein der Befangenheit entstehen kann;
+- c. Kenntnisse verwertet werden können, die der Geheimhaltungspflicht gemäss Artikel 26 des Personalgesetzes unterliegen;
+- d. die Vertrauenswürdigkeit der Mitarbeiterin oder des Mitarbeiters hinsichtlich der dienstlichen Tätigkeit in Frage gestellt werden kann;
+- e. die Leistungsfähigkeit der Mitarbeiterin oder des Mitarbeiters für die Anstellung beeinträchtigt werden kann.
+
+### Art. 15c Unbezahlte Nebenbeschäftigung <a id="art-15c"></a>
+
+<sup>1</sup> Nebenbeschäftigungen, die nicht der Bewilligungspflicht gemäss Artikel 27 Absatz 2 des Personalgesetzes unterstehen, dürfen die Aufgabenerfüllung der Anstellung nicht beeinträchtigen.
+
+<sup>2</sup> Über solche Nebenbeschäftigungen haben die Mitarbeiterinnen und Mitarbeiter dem oder der Vorgesetzten auf Nachfrage aus begründetem Anlass insoweit Auskunft zu geben, als es um eine mögliche Beeinträchtigung der Aufgabenerfüllung geht.
 
 ## 4. Zusätzliche Entschädigungen, Spesen
 
@@ -484,3 +512,7 @@ SBE X/3 142
 | 17.09.2013 | 01.01.2014 | Art. 36a | eingefügt | SBE 2013 34 |
 | 17.09.2013 | 01.01.2014 | Art. 36b | eingefügt | SBE 2013 34 |
 | 17.09.2013 | 01.01.2014 | Art. 36c | eingefügt | SBE 2013 34 |
+| 20.05.2014 | 01.07.2014 | Titel 3a. | eingefügt | SBE 2014 19 |
+| 20.05.2014 | 01.07.2014 | Art. 15a | eingefügt | SBE 2014 19 |
+| 20.05.2014 | 01.07.2014 | Art. 15b | eingefügt | SBE 2014 19 |
+| 20.05.2014 | 01.07.2014 | Art. 15c | eingefügt | SBE 2014 19 |
