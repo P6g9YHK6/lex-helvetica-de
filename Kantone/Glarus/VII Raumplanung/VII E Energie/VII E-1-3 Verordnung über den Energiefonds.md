@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII E/1/3"
 title: "Verordnung über den Energiefonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3"
-version_date: "2011-01-01"
+version_date: "2014-07-01"
 type: "Dekret"
 adopted: "2010-09-22"
 in_force_since: "2001-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Energiefonds
 
-Vom 22.09.2010 (Stand 01.01.2011)
+Vom 22.09.2010 (Stand 01.07.2014)
 
 Der Landrat,
 
@@ -81,6 +81,7 @@ beschliesst:
 - b. energetische Teil- und Gesamtsanierungen von Gebäuden;
 - c. Minergiebauten;
 - d. wegweisende Projekte für den Kanton zur Energienutzung im Gebäudebereich.
+- e. Ersatzneubauten, welche mindestens die Anforderungen des Minergie-Standards erfüllen und denen keine wichtigen Gründe des Denkmalschutzes entgegenstehen. Bei Inventarobjekten wird zusätzlich eine Stellungnahme der Fachstelle Ortsbildschutz und Denkmalpflege vorausgesetzt.
 
 <sup>2</sup> Der Regierungsrat regelt die Beitragssätze für Wohngebäude und die Mindestanforderungen in einer Verordnung.
 
@@ -104,7 +105,11 @@ beschliesst:
 
 ## Art. 10 Regionale Abstufung <a id="art-10"></a>
 
-<sup>1</sup> Die Beitragssätze für Vorhaben gemäss Artikel 7 Absatz 1 Buchstaben b–d werden auf dem Gemeindegebiet Glarus Süd um 25 Prozent erhöht.
+<sup>1</sup> Die Beitragssätze für im Gemeindegebiet Glarus Süd gelegene Vorhaben gemäss Artikel 7 Absatz 1 Buchstabe b werden um 25 Prozent erhöht.
+
+<sup>2</sup> Die Beitragssätze für im Gemeindegebiet Glarus Süd gelegene Vorhaben gemäss Artikel 7 Absatz 1 Buchstabe d können im Einzelfall um 25 Prozent erhöht werden.
+
+<sup>3</sup> Beiträge gemäss Artikel 7 Absatz 1 Buchstabe e werden nur für im Gemeindegebiet Glarus Süd gelegene Vorhaben gewährt.
 
 ## Art. 11 Maximale Beitragssätze <a id="art-11"></a>
 
@@ -123,3 +128,7 @@ SBE XI/7 470
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 22.09.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/7 470 |
+| 23.04.2014 | 01.07.2014 | Art. 7 Abs. 1, e. | eingefügt | SBE 2014 15 |
+| 23.04.2014 | 01.07.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 15 |
+| 23.04.2014 | 01.07.2014 | Art. 10 Abs. 2 | eingefügt | SBE 2014 15 |
+| 23.04.2014 | 01.07.2014 | Art. 10 Abs. 3 | eingefügt | SBE 2014 15 |
