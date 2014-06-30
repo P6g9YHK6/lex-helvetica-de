@@ -17,7 +17,7 @@
 | [27](27%20Gesetz%20%C3%BCber%20die%20amtlichen%20Ver%C3%B6ffentlichungen%20%28Publikationsgesetz%2C%20PubG%29.md) | Gesetz über die amtlichen Veröffentlichungen | Publikationsgesetz, PubG | 2003-07-01 | 2014-01-01 ([LU 2013-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/86/pdf_file)) |
 | [29](29%20Gesetz%20%C3%BCber%20die%20Geoinformation%20und%20die%20amtliche%20Vermessung%20%28Geoinformationsgesetz%2C%20GIG%29.md) | Gesetz über die Geoinformation und die amtliche Vermessung | Geoinformationsgesetz, GIG | 2006-07-01 | 2013-06-01 |
 | [25a](25a%20Verordnung%20zum%20Registergesetz%20%28Registerverordnung%29.md) | Verordnung zum Registergesetz | Registerverordnung | 2010-01-01 | 2014-01-01 ([LU 2013-102](https://srl.lu.ch/api/de/change_documents/file_dictionaries/42/pdf_file)) |
-| [26a](26a%20Informatikverordnung.md) | Informatikverordnung |  | 2008-08-01 | 2013-08-01 ([LU 2013-50](https://srl.lu.ch/api/de/change_documents/file_dictionaries/101/pdf_file)) |
+| [26a](26a%20Informatikverordnung.md) | Informatikverordnung |  | 2008-08-01 | 2014-07-01 ([LU 2014-45](https://srl.lu.ch/api/de/change_documents/file_dictionaries/634/pdf_file)) |
 | [26b](26b%20Verordnung%20%C3%BCber%20die%20Informatiksicherheit%20%28Informatiksicherheitsverordnung%29.md) | Verordnung über die Informatiksicherheit | Informatiksicherheitsverordnung | 2010-03-01 | 2013-08-01 ([LU 2013-50](https://srl.lu.ch/api/de/change_documents/file_dictionaries/101/pdf_file)) |
 | [28a](28a%20Statistikgesetz.md) | Statistikgesetz |  | 2006-07-01 | 2009-08-01 ([LU 2009-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/547/pdf_file)) |
 | [28b](28b%20Statistikverordnung.md) | Statistikverordnung |  | 2008-01-01 | 2013-01-01 |
