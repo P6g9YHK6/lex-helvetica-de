@@ -3,44 +3,51 @@ canton: "LU"
 nr: "205"
 title: "Verordnung über die Zuständigkeiten gemäss dem Bundesgesetz über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen"
 link: "https://srl.lu.ch/app/de/texts_of_law/205"
-version_date: "2013-06-01"
+version_date: "2014-07-01"
 type: "Verordnung"
 adopted: "2009-06-16"
 in_force_since: "2009-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 205 Verordnung über die Zuständigkeiten gemäss dem Bundesgesetz über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen 
+# Verordnung über die Zuständigkeiten gemäss dem Bundesgesetz über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen
 
-## vom 16. Juni 2009* (Stand 1. Juni 2013)
+vom 16.06.2009 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 2 Absatz 1, 7 Absatz 1 und 12 Absatz 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember 2007[^vom_16_juni_2009_stand_1_juni_2013-1] sowie § 56 Absatz 2 der Verfassung des Kantons Luzern vom 17. Juni 2007[^vom_16_juni_2009_stand_1_juni_2013-2], auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die Artikel 2 Absatz 1, 7 Absatz 1 und 12 Absatz 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember 2007[^preamble-1] sowie § 56 Absatz 2 der Verfassung des Kantons Luzern vom 17. Juni 2007[^preamble-2],
+
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_16_juni_2009_stand_1_juni_2013-1]: BBl 2008 33 (SR 211.222.32)
-[^vom_16_juni_2009_stand_1_juni_2013-2]: SRL Nr. 1
+[^preamble-1]: BBl 2008 33 (SR [211.222.32](https://db.clex.ch/link/Bund/211.222.32/de))
+[^preamble-2]: SRL Nr. [1](https://srl.lu.ch/data/1/de)
 
-### § 1 <a id="art-1"></a>
+## § 1 Zweck <a id="art-1"></a>
 
-Zweck Die Verordnung regelt die Zuständigkeiten nach dem Bundesgesetz über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^art_1-1].
+<sup>1</sup> Die Verordnung regelt die Zuständigkeiten nach dem Bundesgesetz über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^art_1-1].
 
-[^art_1-1]: BBl 2008 33 (SR 211.222.32)
+[^art_1-1]: BBl 2008 33 (SR [211.222.32](https://db.clex.ch/link/Bund/211.222.32/de)). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### § 2 Zuständigkeiten <a id="art-2"></a>
+## § 2 Zuständigkeiten <a id="art-2"></a>
 
-<sup>1</sup> Zentrale Behörde des Kantons Luzern gemäss BG-KKE ist der Regierungsstatthalter des Amtes Luzern.
+<sup>1</sup> Zentrale Behörde des Kantons Luzern gemäss BG-KKE ist die Dienststelle Gemeinden, Handelsregister und Staatsarchiv.
 
-<sup>2</sup> Zuständiges Gericht und Vollstreckungsbehörde gemäss BG-KKE ist das Kantonsgericht[^art_2-1]. 2
+<sup>2</sup> Zuständiges Gericht und Vollstreckungsbehörde gemäss BG-KKE ist das Kantonsgericht[^art_2-1].
 
-[^art_2-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.  
+[^art_2-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 
-### § 3 <a id="art-3"></a>
+## § 3 Inkrafttreten <a id="art-3"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. Juli 2009 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. Juli 2009 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 16. Juni 2009
+G 2009 186
 
-Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 16.06.2009 | 01.07.2009 | Erlass | Erstfassung | G 2009 186 |
+| 07.04.2014 | 01.07.2014 | § 2 Abs. 1 | geändert | G 2014 181 |
