@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [28](28%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20den%20Regierungsrat%E2%80%A6%20%28Informationsrichtlinien%29.md) | Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 2004-01-01 | 2010-06-01 |
 | [360](360%20Beschluss%20%C3%BCber%20die%20Neuumschreibung%20der%20Rekrutierungskreise%20des%20Kantons%20Luzern.md) | Beschluss über die Neuumschreibung der Rekrutierungskreise des Kantons Luzern |  | 1952-07-01 | 1952-07-01 |
-| [416](416%20Verordnung%20%C3%BCber%20die%20kantonale%20Sportf%C3%B6rderung.md) | Verordnung über die kantonale Sportförderung |  | 2006-01-01 | 2012-05-01 |
 | [602](602%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden.md) | Verordnung über den Finanzhaushalt der Gemeinden |  | 2005-01-01 | 2011-01-01 |
 | [700](700%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28EGUSG%29.md) | Einführungsgesetz zum Bundesgesetz über den Umweltschutz | EGUSG | 2002-01-01 | 2013-06-01 |
 | [701](701%20Umweltschutzverordnung%20%28USV%2C%20USGVV%29.md) | Umweltschutzverordnung | USV, USGVV | 2006-01-01 | 2014-01-01 ([LU 2013-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/59/pdf_file)) |

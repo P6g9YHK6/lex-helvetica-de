@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11662"
-version_date: "2014-01-01"
+version_date: "2014-07-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822a Personalreglement für die Luzerner Psychiatrie 
 
-## vom 22. November 2007* (Stand 1. Januar 2014)
+## vom 22. November 2007* (Stand 1. Juli 2014)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_januar_2014-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_juli_2014-1],
 
 beschliesst:
 
-[^vom_22_november_2007_stand_1_januar_2014-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_22_november_2007_stand_1_juli_2014-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Allgemeine Bestimmung
 
@@ -269,13 +269,13 @@ Die Chefärztinnen und -ärzte erhalten keine zusätzlichen Vergütungen für ge
 
 2.19[^2_chefärztinnen_und_ärzte-1]
 
-2.20 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+2.20[^2_chefärztinnen_und_ärzte-2] Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chefärztinnen und -ärzte gelten § 63 des Personalgesetzes und die Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999[^2_chefärztinnen_und_ärzte-2].
+Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chefärztinnen und -ärzte gelten § 63 des Personalgesetzes[^2_chefärztinnen_und_ärzte-3] und das Reglement über die Luzerner Pensionskasse vom 12. Dezember 2013[^2_chefärztinnen_und_ärzte-4].
 
 2.21 Ferien
 
-<sup>1</sup> Die Chefärztinnen und -ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr.[^2_chefärztinnen_und_ärzte-3]
+<sup>1</sup> Die Chefärztinnen und -ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr.[^2_chefärztinnen_und_ärzte-5]
 
 <sup>2</sup> Sie haben den Ferienbezug der Direktorin oder dem Direktor rechtzeitig mitzuteilen.
 
@@ -284,8 +284,10 @@ Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chef�
 Die Luzerner Psychiatrie schliesst für die Tätigkeit der Chefärztinnen und -ärzte und ihrer Mitarbeiterinnen und Mitarbeiter eine Haftpflichtversicherung ab. Darin eingeschlossen ist die Haftpflicht für rechtswidrige Schädigungen aus privatärztlicher Tätigkeit. 12
 
 [^2_chefärztinnen_und_ärzte-1]: Aufgehoben durch Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
-[^2_chefärztinnen_und_ärzte-2]: SRL Nr. 131
-[^2_chefärztinnen_und_ärzte-3]: Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
+[^2_chefärztinnen_und_ärzte-2]: Fassung gemäss Änderung vom 10. April 2014, in Kraft seit dem 1. Juli 2014 (G 2014 196).
+[^2_chefärztinnen_und_ärzte-3]: SRL Nr. 51
+[^2_chefärztinnen_und_ärzte-4]: SRL Nr. 135
+[^2_chefärztinnen_und_ärzte-5]: Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
 
 ### 3 Co-Chefärztinnen und -ärzte sowie Leitende Ärztinnen und Ärzte 
 
