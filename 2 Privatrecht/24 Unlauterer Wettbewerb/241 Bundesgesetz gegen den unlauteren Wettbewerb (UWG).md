@@ -3,8 +3,8 @@ sr: "241"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/de"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/de"
+version_date: "2014-07-01"
 type: "Bundesgesetz"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (UWG)
 
-vom 19. Dezember 1986 (Stand am 1. Januar 2013)
+vom 19. Dezember 1986 (Stand am 1. Juli 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -69,7 +69,7 @@ i. die Beschaffenheit, die Menge, den Verwendungszweck, den Nutzen oder die Gef�
 
 k.[^art_3-2] es bei öffentlichen Auskündigungen über einen Konsumkredit unterlässt, seine Firma eindeutig zu bezeichnen oder den Nettobetrag des Kredits, die Gesamtkosten des Kredits und den effektiven Jahreszins deutlich anzugeben;
 
-l.[^art_3-3] es bei öffentlichen Auskündigungen über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen unterlässt, seine Firma eindeutig zu bezeichnen oder den Barzahlungspreis, den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist, und den effektiven Jahreszins deutlich anzugeben; m.[^art_3-4] im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag oder einen Vorauszahlungskauf anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der Restschuld enthalten;
+l.[^art_3-3] es bei öffentlichen Auskündigungen über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen unterlässt, seine Firma eindeutig zu bezeichnen oder den Barzahlungspreis, den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist, und den effektiven Jahreszins deutlich anzugeben; m.[^art_3-4] im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der Restschuld enthalten;
 
 n.[^art_3-5] es bei öffentlichen Auskündigungen über einen Konsumkredit (Bst. k) oder über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen (Bst. l) unterlässt, darauf hinzuweisen, dass die Kreditvergabe verboten ist, falls sie zur Überschuldung der Konsumentin oder des Konsumenten führt;
 
@@ -84,8 +84,7 @@ p.[^art_3-7] mittels Offertformularen, Korrekturangeboten oder Ähnlichem für E
 
 q.[^art_3-8] für Eintragungen in Verzeichnisse jeglicher Art oder für Anzeigenaufträge Rechnungen verschickt, ohne vorgängig einen entsprechenden Auftrag erhalten zu haben;
 
-r.[^art_3-9] jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder andere Leistungen zu Bedingungen in Aussicht stellt, die für diesen hauptsächlich durch die Anwerbung weiterer Personen einen Vorteil bedeuten und weniger durch den Verkauf oder Verbrauch von Waren oder Leistungen (Schneeball-, Lawinen- oder Pyramidensystem);
-
+- r.[^art_3-9] jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder andere Leistungen zu Bedingungen in Aussicht stellt, die für diesen hauptsächlich durch die Anwerbung weiterer Personen einen Vorteil bedeuten und weniger durch den Verkauf oder Verbrauch von Waren oder Leistungen (Schneeball-, Lawinen- oder Pyramidensystem);
 - s.[^art_3-10] Waren, Werke oder Leistungen im elektronischen Geschäftsverkehr anbietet und es dabei unterlässt:
 - 1. klare und vollständige Angaben über seine Identität und seine Kontaktadresse einschliesslich derjenigen der elektronischen Post zu machen,
 - 2. auf die einzelnen technischen Schritte, die zu einem Vertragsabschluss führen, hinzuweisen,
@@ -99,7 +98,7 @@ r.[^art_3-9] jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder
 [^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Nov. 1995 (AS 1995 4086; BBl 1994 III 442). 
 [^art_3-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
 [^art_3-3]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
-[^art_3-4]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
+[^art_3-4]: Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793). 
 [^art_3-5]: Eingefügt durch Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
 [^art_3-6]: Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951). 
 [^art_3-7]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
@@ -115,11 +114,11 @@ r.[^art_3-9] jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder
 Unlauter handelt insbesondere, wer:
 
 - a. Abnehmer zum Vertragsbruch verleitet, um selber mit ihnen einen Vertrag abschliessen zu können;
-- b. …[^art_4-1] c. Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
-- d.[^art_4-2] einen Käufer oder Kreditnehmer, der einen Vorauszahlungskauf oder einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, oder wer einen Käufer, der einen Vorauszahlungskauf abgeschlossen hat, veranlasst, diesen zu kündigen, um selber mit ihm einen solchen Vertrag abzuschliessen.
+- b.[^art_4-1] … c. Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
+- d.[^art_4-2] einen Konsumenten, der einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, um selber mit ihm einen solchen Vertrag abzuschliessen.
 
 [^art_4-1]: Aufgehoben durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, mit Wirkung seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983). 
-[^art_4-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155). 
+[^art_4-2]: Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793). 
 
 #### Art. 4a[^art_4a-1] <a id="art-4a"></a>
 
@@ -187,7 +186,7 @@ Klageberechtigung von Kunden und Organisationen sowie des Bundes[^art_10-1]
 
 - a. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind;
 - b. Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen;
-- c. …[^art_10-2]
+- c.[^art_10-2] …
 
 <sup>3</sup> Nach Artikel 9 Absätze 1 und 2 kann auch der Bund klagen, wenn er es zum Schutz des öffentlichen Interesses als nötig erachtet, namentlich wenn:
 
