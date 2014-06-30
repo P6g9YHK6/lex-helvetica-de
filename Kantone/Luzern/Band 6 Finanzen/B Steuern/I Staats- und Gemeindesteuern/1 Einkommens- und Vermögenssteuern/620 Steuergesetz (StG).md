@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2014-02-09"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 620 Steuergesetz 
 
-## vom 22. November 1999* (Stand 9. Februar 2014)
+## vom 22. November 1999* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_9_februar_201-1],[^vom_22_november_1999_stand_9_februar_201-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_juli_2014-1],[^vom_22_november_1999_stand_1_juli_2014-2]
 
 beschliesst:
 
-[^vom_22_november_1999_stand_9_februar_201-1]: GR 1999 405
-[^vom_22_november_1999_stand_9_februar_201-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_22_november_1999_stand_1_juli_2014-1]: GR 1999 405
+[^vom_22_november_1999_stand_1_juli_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## A. Staatssteuern
 
@@ -46,7 +46,7 @@ Steuerarten Der Kanton erhebt als Staatssteuern nach diesem Gesetz a. eine Einko
 
 [^art_2-1]: Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz haben für Geschäftsbetriebe, Betriebsstätten und Grundstücke im Kanton mindestens das im Kanton erzielte Einkommen und das im Kanton gelegene Vermögen zu versteuern. 
 [^art_2-2]: Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, wird die Steuer auf den in diesem Zeitraum erzielten Einkünften erhoben. Dabei bestimmt sich der Steuersatz für regelmässig fliessende Einkünfte nach dem auf zwölf Monate berechneten Einkommen; nicht regelmässig fliessende Einkünfte werden für die Satzbestimmung nicht umgerechnet. § 58 bleibt vorbehalten. 
-[^art_2-3]: Gegen Erlassentscheide kann innert 30 Tagen seit Zustellung schriftlich bei der Behörde, die den Entscheid gefällt hat, Einsprache erhoben werden.130 
+[^art_2-3]: Gegen Erlassentscheide kann innert 30 Tagen seit Zustellung schriftlich bei der Behörde, die den Entscheid gefällt hat, Einsprache erhoben werden.131 
 
 ### § 3 <a id="art-3"></a>
 
@@ -64,15 +64,15 @@ Betriebsstätten
 
 <sup>3</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den</sup> §§ 2, 40 und 70 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 
-<sup>4</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Be-</sup> zeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
+<sup>4</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die</sup> Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
 
 <sup>5</sup> <sup>SRL Nr. 1</sup><sup>. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.</sup>
 
 <sup>6</sup> <sup>Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 285).</sup>
 
-<sup>7</sup> <sup>Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde Ab-</sup> satz 3 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
+<sup>7</sup> <sup>Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde</sup> Absatz 3 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
 
-<sup>8</sup> <sup>Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde Ab-</sup> satz 3 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5. f. Bergwerke und andere Stätten der Ausbeutung von Bodenschätzen, g. Bau- oder Montagestellen von mindestens zwölf Monaten Dauer.
+<sup>8</sup> <sup>Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde</sup> Absatz 3 neu gefasst und ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5. f. Bergwerke und andere Stätten der Ausbeutung von Bodenschätzen, g. Bau- oder Montagestellen von mindestens zwölf Monaten Dauer.
 
 ### Steuererleichterungen
 
@@ -1175,7 +1175,9 @@ Bemessung des Eigenkapitals
 
 Steuereinheiten Anwendbar sind die am Ende der Steuerperiode geltenden Steuereinheiten.
 
-## 6. Höchstbelastung von Korporationsgemeinden
+## 6. Höchstbelastung von Korporationen[^6_höchstbelastung_von_korporationen99-1]
+
+[^6_höchstbelastung_von_korporationen99-1]: Gemäss Gesetz über die Korporationen vom 9. Dezember 2013, in Kraft seit dem 1. Juli 2014 (G 2014 53), wurde im Titel sowie in § 100 die Bezeichnung «Korporationsgemeinden» durch «Korporationen» ersetzt. 
 
 ### 45
 
@@ -1621,7 +1623,7 @@ Steuererklärung
 
 <sup>2</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen der Steuerperiode oder, wenn sie nach dem Obligationenrecht nicht zur Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
 
-<sup>3</sup> Zudem haben Kapitalgesellschaften und Genossenschaften das ihrer Veranlagung zur Gewinnsteuer dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Einlagen, Aufgeldern und Zuschüssen im Sinn von § 27 Absatz 4, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.<sup>108</sup>
+<sup>3</sup> Zudem haben Kapitalgesellschaften und Genossenschaften das ihrer Veranlagung zur Gewinnsteuer dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Einlagen, Aufgeldern und Zuschüssen im Sinn von § 27 Absatz 4, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.<sup>109</sup>
 
 ### § 147 <a id="art-147"></a>
 
@@ -1643,7 +1645,7 @@ Bescheinigungspflicht Dritter
 
 <sup>1</sup> Gegenüber der steuerpflichtigen Person sind zur Ausstellung schriftlicher Bescheinigungen verpflichtet: a. Arbeitgeberinnen und Arbeitgeber über ihre Leistungen an Arbeitnehmerinnen und Arbeitnehmer sowie über die vom Lohn abgezogenen Beiträge an Einrichtungen der beruflichen Vorsorge, b. juristische Personen über ihre Leistungen an Mitglieder der Verwaltung oder anderer Organe, c. Gläubigerinnen und Gläubiger, Schuldnerinnen und Schuldner über Bestand, Höhe, Verzinsung und Sicherstellung von Forderungen,
 
-<sup>108</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2011 (G 2009 321).</sup> 61
+<sup>109</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2011 (G 2009 321).</sup> 61
 
 d. Versicherer über den Rückkaufswert von Versicherungen und über die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen, e. Stiftungen über ihre Leistungen an Begünstigte, f. Treuhänderinnen und Treuhänder, Vermögensverwalterinnen und -verwalter, Pfandgläubigerinnen und -gläubiger, Beauftragte und andere Personen, die Vermögen der steuerpflichtigen Person im Besitz oder in Verwaltung haben oder hatten, über dieses Vermögen und seine Erträge, g. Personen, die mit der steuerpflichtigen Person Geschäfte tätigen oder getätigt haben, über die beidseitigen Ansprüche und Leistungen, h. Einrichtungen der beruflichen Vorsorge, Versicherungseinrichtungen und Bankstiftungen über Einlagen, Prämien und Beiträge sowie über Leistungen aufgrund von Vorsorgeverhältnissen oder anerkannten Vorsorgeformen.
 
@@ -1971,7 +1973,7 @@ c. Behörden
 
 <sup>2</sup> Für die Aufnahme des Inventars hat die Teilungsbehörde die gleichen Befugnisse wie die Veranlagungsbehörde im Verfahren der ordentlichen Veranlagung.
 
-<sup>3</sup> Ordnet die Kindes- und Erwachsenenschutzbehörde oder das Gericht eine Inventaraufnahme an, ist eine Ausfertigung des Inventars der Teilungsbehörde zuzustellen. Diese kann es übernehmen oder nötigenfalls ergänzen.<sup>122</sup>
+<sup>3</sup> Ordnet die Kindes- und Erwachsenenschutzbehörde oder das Gericht eine Inventaraufnahme an, ist eine Ausfertigung des Inventars der Teilungsbehörde zuzustellen. Diese kann es übernehmen oder nötigenfalls ergänzen.<sup>123</sup>
 
 <sup>4</sup> Die Zivilstandsämter informieren bei einem Todesfall unverzüglich die Teilungsbehörde und das Steueramt am letzten steuerrechtlichen Wohnsitz oder Aufenthalt der verstorbenen Person.
 
@@ -1997,7 +1999,7 @@ Mitwirkungspflichten
 
 <sup>3</sup> Erhalten Erbinnen und Erben sowie Personen, die mit deren gesetzlicher Vertretung, der Erbschaftsverwaltung oder der Willensvollstreckung betraut sind, nach Aufnahme des Inventars Kenntnis von Gegenständen des Nachlasses, die nicht im Inventar verzeichnet sind, haben sie diese innert zehn Tagen der Inventarbehörde bekannt zu geben.
 
-<sup>122</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).</sup>
+<sup>123</sup> <sup>Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).</sup>
 
 <sup>4</sup> Der Inventaraufnahme müssen mindestens eine handlungsfähige Erbin oder ein handlungsfähiger Erbe und die gesetzliche Vertretung minderjähriger oder unter umfassender Beistandschaft stehender Erbinnen und Erben beiwohnen.[^art_186-1]
 
@@ -2302,11 +2304,11 @@ Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe 
 
 84
 
-#### § 217a<sup>142</sup> Selbstanzeige bei juristischen Personen <a id="art-217a"></a>
+#### § 217a<sup>143</sup> Selbstanzeige bei juristischen Personen <a id="art-217a"></a>
 
 <sup>1</sup> Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Geschäftsbetrieb begangene Steuerhinterziehung selbst an, wird von einer Strafverfolgung abgesehen (straflose Selbstanzeige), wenn a. die Hinterziehung keiner Steuerbehörde bekannt ist, b. sie die Verwaltung bei der Festsetzung der Nachsteuer vorbehaltlos unterstützt und c. sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
 
-<sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden: a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz, b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)<sup>143</sup> durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen, c. nach einer Absorption (Art. 3 Abs. 1a FusG) oder Abspaltung (Art. 29 Unterabs. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
+<sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden: a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz, b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)<sup>144</sup> durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen, c. nach einer Absorption (Art. 3 Abs. 1a FusG) oder Abspaltung (Art. 29 Unterabs. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretungen der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertretungen wird abgesehen und ihre Solidarhaftung entfällt.
 
@@ -2328,9 +2330,9 @@ Zuständigkeit
 
 <sup>2</sup> Sie bestimmt, inwieweit die Durchführung des Verfahrens an die Veranlagungsbehörde delegiert wird.
 
-<sup>142</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
+<sup>143</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup>
 
-<sup>143</sup> <sup>SR 221.301</sup>
+<sup>144</sup> <sup>SR 221.301</sup>
 
 ### Einleitung des Verfahrens
 
@@ -2540,9 +2542,9 @@ Kirchensteuer
 
 [^art_240-1]: Der Abschnitt «III. Liegenschaftssteuer» mit den dazugehörigen §§ 241–246a und Zwischentiteln wurde durch die Volksabstimmung vom 9. Februar 2014 aufgehoben. Die Aufhebung trat am 9. Februar 2014 in Kraft (G 2014 38). 
 
-## §§ 241–246a[^241_246a159-1]
+## §§ 241–246a[^241_246a160-1]
 
-[^241_246a159-1]: Der Abschnitt «III. Liegenschaftssteuer» mit den dazugehörigen §§ 241–246a und Zwischentiteln wurde durch die Volksabstimmung vom 9. Februar 2014 aufgehoben. Die Aufhebung trat am 9. Februar 2014 in Kraft (G 2014 38). 
+[^241_246a160-1]: Der Abschnitt «III. Liegenschaftssteuer» mit den dazugehörigen §§ 241–246a und Zwischentiteln wurde durch die Volksabstimmung vom 9. Februar 2014 aufgehoben. Die Aufhebung trat am 9. Februar 2014 in Kraft (G 2014 38). 
 
 ## D. Schlussbestimmungen
 
@@ -2622,9 +2624,9 @@ Für Renten, die aufgrund einer vor dem 1. Januar 2001 ohne Besteuerung des Liqu
 
 <sup>2</sup> Bussen wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung werden für Steuerperioden, die vor dem 1. Januar 2001 enden, nach altem Recht festgesetzt, sofern das neue Recht für die betroffene Person nicht milder ist. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach altem Recht noch nicht eingetreten ist.
 
-<sup>3</sup> Bussen von Erbinnen und Erben nach § 215 sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden. Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen Person gelöscht.<sup>181</sup>
+<sup>3</sup> Bussen von Erbinnen und Erben nach § 215 sind nicht mehr vollstreckbar und können von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden. Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen Person gelöscht.<sup>182</sup>
 
-### § 258a<sup>182</sup> Nachsteuer bei Erbgängen <a id="art-258a"></a>
+### § 258a<sup>183</sup> Nachsteuer bei Erbgängen <a id="art-258a"></a>
 
 Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige vom 20. März 2008 eröffnet wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht anwendbar.
 
@@ -2638,9 +2640,9 @@ Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung
 
 <sup>3</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften, welche vor dem 1. Januar 1997 in ihrem Besitz war, auf eine ausländische Konzerngesellschaft, wird die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligung. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräus-
 
-<sup>181</sup> <sup>Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).</sup>
+<sup>182</sup> <sup>Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).</sup>
 
-<sup>182</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup> 96
+<sup>183</sup> <sup>Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).</sup> 96
 
 sert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinn dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 
@@ -2654,17 +2656,17 @@ sert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, i
 
 <sup>2</sup> Der Abzug der in den Jahren 1999 und 2000 angefallenen ausserordentlichen Aufwendungen erfolgt von den der Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
 
-## ...[^183-1]
+## ...[^184-1]
 
-[^183-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^184-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 261[^art_261-1] <a id="art-261"></a>
 
 [^art_261-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
-## ...[^185-1]
+## ...[^186-1]
 
-[^185-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^186-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 262[^art_262-1] <a id="art-262"></a>
 
@@ -2676,13 +2678,13 @@ sert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, i
 
 ### § 263 <a id="art-263"></a>
 
-Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum<sup>187</sup>.
+Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum<sup>188</sup>.
 
 Luzern, 22. November 1999
 
 Im Namen des Grossen Rates Der Präsident: Ruedi Lustenberger Der Staatsschreiber: Viktor Baumeler
 
-<sup>187</sup> <sup>Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).</sup> III. Berechnungstabelle zu § 57 des Steuergesetzes
+<sup>188</sup> <sup>Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).</sup> III. Berechnungstabelle zu § 57 des Steuergesetzes
 
 Einkommenssteuertarif für Alleinstehende
 
