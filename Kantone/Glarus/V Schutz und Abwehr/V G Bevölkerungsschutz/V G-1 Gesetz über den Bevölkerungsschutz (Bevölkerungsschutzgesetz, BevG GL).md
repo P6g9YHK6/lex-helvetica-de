@@ -4,7 +4,7 @@ nr: "V G/1"
 title: "Gesetz über den Bevölkerungsschutz"
 short: "Bevölkerungsschutzgesetz, BevG GL"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-G.1"
-version_date: "2013-09-01"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "2012-05-06"
 in_force_since: "2013-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Bevölkerungsschutzgesetz, BevG GL)
 
-Vom 06.05.2012 (Stand 01.09.2013)
+Vom 06.05.2012 (Stand 01.07.2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -91,7 +91,7 @@ Vom 06.05.2012 (Stand 01.09.2013)
 
 <sup>2</sup> Die Feuerwehr ist für die Rettung und die allgemeine Schadenwehr inkl. Brandbekämpfung und Elementarschadenbewältigung zuständig.
 
-<sup>3</sup> Das Gesundheitswesen inkl. des Rettungswesens ist insbesondere für die medizinische und psychologische Versorgung der Bevölkerung zuständig.
+<sup>3</sup> Das Gesundheitswesen inkl. des Rettungswesens und des Koordinierten Sanitätsdienstes ist insbesondere für die medizinische und psychologische Versorgung der Bevölkerung zuständig.
 
 <sup>4</sup> Die technischen Betriebe bzw. technischen Dienste sind zuständig für das Funktionieren der Infrastruktur, insbesondere der Elektrizitäts-, Wasser- und Gasversorgung, der Entsorgung sowie der Verkehrsverbindungen und der Telematik.
 
@@ -99,11 +99,7 @@ Vom 06.05.2012 (Stand 01.09.2013)
 
 <sup>6</sup> Die Aufgabenerfüllung der Partnerorganisationen richtet sich im Einzelnen grundsätzlich nach der jeweiligen Spezialgesetzgebung; der Regierungsrat bzw. der Gemeinderat kann soweit erforderlich für seinen Bereich zusätzliche Regelungen treffen.
 
-### Art. 9 Koordinierter Sanitätsdienst <a id="art-9"></a>
-
-<sup>1</sup> Im Bereich des Gesundheitswesens sorgt das hierfür zuständige Departement für einen koordinierten Sanitätsdienst.
-
-<sup>2</sup> Dieser überprüft die Vorbereitungen im Gesundheitswesen für den Ereignisfall, erstellt ein Einsatzkonzept und koordiniert bzw. ordnet die notwendigen Massnahmen an.
+### Art. 9 … <a id="art-9"></a>
 
 ### Art. 10 Unterstützungspflicht <a id="art-10"></a>
 
@@ -214,3 +210,5 @@ SBE XII/4 243
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 06.05.2012 | 01.09.2013 | Erlass | Erstfassung | SBE XII/4 243 |
+| 04.05.2014 | 01.07.2014 | Art. 8 Abs. 3 | geändert | SBE 2014 28 |
+| 04.05.2014 | 01.07.2014 | Art. 9 | aufgehoben | SBE 2014 28 |
