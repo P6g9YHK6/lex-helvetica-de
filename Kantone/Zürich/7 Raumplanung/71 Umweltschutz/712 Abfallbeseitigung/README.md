@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [712.1](712.1%20Abfallgesetz%20%28AbfG%29.md) | Abfallgesetz | AbfG | 2004-05-01 | 2010-07-01 |
+| [712.1](712.1%20Abfallgesetz%20%28AbfG%29.md) | Abfallgesetz | AbfG | 2004-05-01 | 2014-07-01 |
 | [712.11](712.11%20Abfallverordnung%20%28AbfV%29.md) | Abfallverordnung | AbfV | 2001-01-01 | 2014-01-25 |
 | [712.12](712.12%20Verordnung%20%C3%BCber%20die%20Nachsorge%20und%20die%20Sanierung%20von%20Deponien%20%28DeNaV%29.md) | Verordnung über die Nachsorge und die Sanierung von Deponien | DeNaV | 2001-01-01 | 2011-11-01 |
 | [712.41](712.41%20Sonderabfall-Abgabeverordnung%20%28Sonderabfallabgabeverordnung%29.md) | Sonderabfall-Abgabeverordnung | Sonderabfallabgabeverordnung | 2003-07-01 | 2011-11-01 |

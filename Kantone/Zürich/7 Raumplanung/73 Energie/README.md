@@ -14,5 +14,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [730.1](730.1%20Energiegesetz.md) | Energiegesetz | EnerG | 2005-04-01 | 2013-06-01 |
+| [730.1](730.1%20Energiegesetz.md) | Energiegesetz | EnerG | 2005-04-01 | 2014-07-01 |
 | [730.11](730.11%20Energieverordnung%20%28EnerV%29.md) | Energieverordnung | EnerV | 2003-10-01 | 2013-06-01 |
