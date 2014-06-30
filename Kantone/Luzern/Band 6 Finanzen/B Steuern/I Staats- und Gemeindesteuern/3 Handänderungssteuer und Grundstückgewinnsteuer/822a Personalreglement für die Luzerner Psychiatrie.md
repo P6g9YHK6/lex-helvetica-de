@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11662"
-version_date: "2014-01-01"
+version_date: "2014-07-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822a Personalreglement für die Luzerner Psychiatrie 
 
-## vom 22. November 2007* (Stand 1. Januar 2014)
+## vom 22. November 2007* (Stand 1. Juli 2014)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_januar_2014-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_juli_2014-1],
 
 beschliesst:
 
-[^vom_22_november_2007_stand_1_januar_2014-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_22_november_2007_stand_1_juli_2014-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## I. Allgemeine Bestimmung
 
@@ -277,13 +277,13 @@ Die Chefärztinnen und -ärzte erhalten keine zusätzlichen Vergütungen für ge
 
 2.19<sup>6</sup>
 
-2.20 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+2.20<sup>7</sup> Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chefärztinnen und -ärzte gelten § 63 des Personalgesetzes und die Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999<sup>7</sup>.
+Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chefärztinnen und -ärzte gelten § 63 des Personalgesetzes<sup>8</sup> und das Reglement über die Luzerner Pensionskasse vom 12. Dezember 2013<sup>9</sup>.
 
 2.21 Ferien
 
-<sup>1</sup> Die Chefärztinnen und -ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr.<sup>8</sup>
+<sup>1</sup> Die Chefärztinnen und -ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr.<sup>10</sup>
 
 <sup>2</sup> Sie haben den Ferienbezug der Direktorin oder dem Direktor rechtzeitig mitzuteilen.
 
@@ -293,9 +293,13 @@ Die Luzerner Psychiatrie schliesst für die Tätigkeit der Chefärztinnen und -�
 
 <sup>6</sup> <sup>Aufgehoben durch Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).</sup>
 
-<sup>7</sup> <sup>SRL Nr. 131</sup>
+<sup>7</sup> <sup>Fassung gemäss Änderung vom 10. April 2014, in Kraft seit dem 1. Juli 2014 (G 2014 196).</sup>
 
-<sup>8</sup> <sup>Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).</sup> 12
+<sup>8</sup> <sup>SRL Nr. 51</sup>
+
+<sup>9</sup> <sup>SRL Nr. 135</sup>
+
+<sup>10</sup> <sup>Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).</sup> 12
 
 ### 3 Co-Chefärztinnen und -ärzte sowie Leitende Ärztinnen und Ärzte 
 
@@ -351,15 +355,15 @@ Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind i
 
 3.9 Ferien
 
-<sup>1</sup> Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr.<sup>9</sup>
+<sup>1</sup> Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr.<sup>11</sup>
 
 <sup>2</sup> Sie haben den Ferienbezug mit der Chefärztin oder dem Chefarzt abzusprechen.
 
-3.10<sup>10</sup> Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+3.10<sup>12</sup> Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind bei der Vorsorgestiftung des Verbandes der Schweizerischen Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert.
 
-3.11<sup>11</sup> Rechtsverweis
+3.11<sup>13</sup> Rechtsverweis
 
 Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte die allgemeinen Rechte und Pflichten für Chefärztinnen und -ärzte gemäss den Ziffern 2.5, 2.8–2.10, 2.13, 2.17–2.18 und 2.22 des Abschnitts A dieses Anhangs.
 
@@ -371,11 +375,11 @@ Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärz
 
 <sup>2</sup> Der Spitalrat erteilt die Bewilligung zur privatärztlichen Tätigkeit. Damit erhalten die Bewilligungsinhaberinnen und -inhaber die Befugnis, im Namen und auf Rechnung der
 
-<sup>9</sup> <sup>Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).</sup>
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).</sup>
 
-<sup>10</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).</sup>
+<sup>12</sup> <sup>Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).</sup>
 
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).</sup> 15
+<sup>13</sup> <sup>Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).</sup> 15
 
 Luzerner Psychiatrie privatärztliche Leistungen zu erbringen. Die Bewilligung kann sachlich und zeitlich eingeschränkt werden.
 
@@ -409,7 +413,7 @@ Die Chefärztin oder der Chefarzt erstellen eine Stellenbeschreibung für ihre O
 
 2.2 Besoldung
 
-Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002<sup>12</sup> sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002<sup>13</sup>, sofern in diesem Reglement nichts anderes geregelt ist.
+Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002<sup>14</sup> sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002<sup>15</sup>, sofern in diesem Reglement nichts anderes geregelt ist.
 
 2.3 Einreihung und Lohnfestlegung
 
@@ -423,9 +427,9 @@ Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vo
 
 Auf den gemäss 2.3 festgelegten Lohn wird aufgrund der längeren Arbeitszeit eine Funktionszulage von in der Regel 20 Prozent gewährt.
 
-<sup>12</sup> <sup>SRL Nr. 73</sup><sup>. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.</sup>
+<sup>14</sup> <sup>SRL Nr. 73</sup><sup>. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.</sup>
 
-<sup>13</sup> <sup>SRL Nr. 73a</sup><sup>. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.</sup> 17
+<sup>15</sup> <sup>SRL Nr. 73a</sup><sup>. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.</sup> 17
 
 2.5 Lohnveränderung
 
@@ -439,7 +443,7 @@ Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Aus
 
 2.7 Arbeitszeit
 
-<sup>1</sup> Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002<sup>14</sup> und der Besoldungsverordnung für das Staatspersonal, sofern nichts anderes geregelt ist.
+<sup>1</sup> Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002<sup>16</sup> und der Besoldungsverordnung für das Staatspersonal, sofern nichts anderes geregelt ist.
 
 <sup>2</sup> Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 50 Stunden. Ende Kalenderjahr wird ein Arbeitszeitsaldo in dem Ausmass geschuldet beziehungsweise gutgeschrieben, um das die durchschnittliche Jahresarbeitszeit von 45 Stunden pro Woche unterschritten beziehungsweise von 55 Stunden pro Woche übertroffen wird. Die Direktorin oder der Direktor kann bezüglich Arbeitszeit Sonderbestimmungen erlassen.
 
@@ -455,7 +459,7 @@ Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Aus
 
 Interne und externe Weiter- und Fortbildungen, die zur Erlangung oder Erhaltung eines Facharzttitels notwendig sind, gelten als Arbeitszeit.
 
-<sup>14</sup> <sup>SRL Nr. 52</sup> 18
+<sup>16</sup> <sup>SRL Nr. 52</sup> 18
 
 2.9 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
