@@ -4,7 +4,7 @@ nr: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 short: "Sozialhilfegesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3"
-version_date: "2013-08-01"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfegesetz)
 
-Vom 07.05.1995 (Stand 01.08.2013)
+Vom 07.05.1995 (Stand 01.07.2014)
 
 Die Landsgemeinde,
 
@@ -405,6 +405,12 @@ beschliesst:
 
 <sup>2</sup> Er kann die Voraussetzungen für den Abschluss solcher Verträge regeln und namentlich Vorschriften über die Rechnungslegung erlassen.
 
+#### Art. 39d Haftung <a id="art-39d"></a>
+
+<sup>1</sup> Von Kanton oder Gemeinde mit stationärer Betagten- oder Behindertenhilfe beauftragte Organisationen des Privatrechts haften wie das Gemeinwesen. Für jeden Leistungserbringer ist eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz) bei der medizinischen Untersuchung, Behandlung und Pflege ausgeschlossen.
+
+<sup>2</sup> Der Regierungsrat regelt das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts.
+
 ### 4.3. Suchthilfe
 
 #### Art. 40 Wirtschaftliche Hilfe <a id="art-40"></a>
@@ -664,3 +670,4 @@ SBE VI/1 59
 | 06.05.2012 | 01.08.2013 | Art. 37 | Sachüberschrift geänd. | SBE XII/4 287 |
 | 06.05.2012 | 01.08.2013 | Art. 37 Abs. 1 | geändert | SBE XII/4 287 |
 | 06.05.2012 | 01.08.2013 | Art. 37 Abs. 2 | aufgehoben | SBE XII/4 287 |
+| 04.05.2014 | 01.07.2014 | Art. 39d | eingefügt | SBE 2014 29 |
