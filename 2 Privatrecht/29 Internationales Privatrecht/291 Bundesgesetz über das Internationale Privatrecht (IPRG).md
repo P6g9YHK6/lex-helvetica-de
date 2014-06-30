@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130701/de"
-version_date: "2013-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20140701/de"
+version_date: "2014-07-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Juli 2013)
+vom 18. Dezember 1987 (Stand am 1. Juli 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -689,11 +689,13 @@ Haben die Ehegatten keinen Wohnsitz in der Schweiz und ist einer von ihnen Schwe
 
 ##### Art. 63 <a id="art-63"></a>
 
-<sup>1</sup> Die für Klagen auf Scheidung oder Trennung zuständigen schweizerischen Gerichte sind auch für die Regelung der Nebenfolgen zuständig.
+<sup>1</sup> Die für Klagen auf Scheidung oder Trennung zuständigen schweizerischen Gerichte sind auch für die Regelung der Nebenfolgen zuständig. Die Bestimmungen dieses Gesetzes über den Minderjährigenschutz (Art. 85) bleiben vorbehalten.[^art_63-1]
 
 <sup>2</sup> Die Nebenfolgen der Scheidung oder Trennung unterstehen dem auf die Scheidung anzuwendenden Recht. Die Bestimmungen dieses Gesetzes über den Namen (Art. 37–40), die Unterhaltspflicht der Ehegatten (Art. 49), das eheliche Güterrecht (Art. 52–57), die Wirkungen des Kindesverhältnisses (Art. 82 und 83) und den Minderjährigenschutz (Art. 85) sind vorbehalten.
 
-#### V. Ergänzung oder Abänderung einer Entscheidung
+[^art_63-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077). 
+
+#### V. Ergänzung oder Abänderung
 
 ##### Art. 64 <a id="art-64"></a>
 
@@ -713,10 +715,10 @@ Haben die Ehegatten keinen Wohnsitz in der Schweiz und ist einer von ihnen Schwe
 - b. wenn der beklagte Ehegatte sich der Zuständigkeit des ausländischen Gerichts vorbehaltlos unterworfen hat, oder
 - c. wenn der beklagte Ehegatte mit der Anerkennung der Entscheidung in der Schweiz einverstanden ist.
 
-## 3a. Kapitel:[^3a_kapitel_28_eingetragene_partnerschaft-1] Eingetragene Partnerschaft[^3a_kapitel_28_eingetragene_partnerschaft-2]
+## 3a. Kapitel:[^3a_kapitel_29_eingetragene_partnerschaft-1] Eingetragene Partnerschaft[^3a_kapitel_29_eingetragene_partnerschaft-2]
 
-[^3a_kapitel_28_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004 (AS 
-[^3a_kapitel_28_eingetragene_partnerschaft-2]: Fassung gemäss Ziff. I 5 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185). 
+[^3a_kapitel_29_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004 (AS 
+[^3a_kapitel_29_eingetragene_partnerschaft-2]: Fassung gemäss Ziff. I 5 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185). 
 
 ### I. Anwendung des dritten
 
@@ -1159,9 +1161,9 @@ Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeu
 
 [^art_108-1]: Aufgehoben durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, mit Wirkung seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). 
 
-## 7a. Kapitel:[^7a_kapitel_41_intermediärverwahrte_wertp-1] Intermediärverwahrte Wertpapiere
+## 7a. Kapitel:[^7a_kapitel_42_intermediärverwahrte_wertp-1] Intermediärverwahrte Wertpapiere
 
-[^7a_kapitel_41_intermediärverwahrte_wertp-1]: Eingefügt durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, in Kraft seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). Seit Inkrafttreten der 108a‒108d gilt das «Haager Übereinkommen vom 5. Juli 2006 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung» bis zum völkerrechtlichen Inkrafttreten als autonomes schweizerisches Recht (AS 2011 1771). Siehe den Text des Übereink. in Anhang 2 hiernach. 
+[^7a_kapitel_42_intermediärverwahrte_wertp-1]: Eingefügt durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, in Kraft seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). Seit Inkrafttreten der 108a‒108d gilt das «Haager Übereinkommen vom 5. Juli 2006 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung» bis zum völkerrechtlichen Inkrafttreten als autonomes schweizerisches Recht (AS 2011 1771). Siehe den Text des Übereink. in Anhang 2 hiernach. 
 
 ### I. Begriff
 
@@ -1639,9 +1641,9 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 [^art_149-1]: Fassung gemäss Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
 
-## 9a. Kapitel:[^9a_kapitel_58_trusts-1] Trusts
+## 9a. Kapitel:[^9a_kapitel_59_trusts-1] Trusts
 
-[^9a_kapitel_58_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551). 
+[^9a_kapitel_59_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551). 
 
 ### I. Begriff
 
@@ -1981,7 +1983,7 @@ Die Unterstellung einer ausländischen Gesellschaft unter eine andere ausländis
 
 ##### Art. 168 <a id="art-168"></a>
 
-Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die sichernden Massnahmen nach den Artikeln 162–165 und 170 des Bundesgesetzes vom 11. April 1889[^art_168-1] über Schuldbetreibung- und Konkurs anordnen.
+Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die sichernden Massnahmen nach den Artikeln 162–165 und 170 des Bundesgesetzes vom 11. April 1889[^art_168-1] über Schuldbetreibung und Konkurs anordnen.
 
 [^art_168-1]: SR 281.1 
 
@@ -2011,7 +2013,7 @@ Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das
 
 ##### Art. 171 <a id="art-171"></a>
 
-Die Anfechtungsklage untersteht den Artikeln 285–292 des Bundesgesetzes vom 11. April 1889[^art_171-1] über Schuldbetreibung- und Konkurs. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten Konkursgläubiger erhoben werden.
+Die Anfechtungsklage untersteht den Artikeln 285–292 des Bundesgesetzes vom 11. April 1889[^art_171-1] über Schuldbetreibung und Konkurs. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten Konkursgläubiger erhoben werden.
 
 [^art_171-1]: SR 281.1 
 
@@ -2021,7 +2023,7 @@ Die Anfechtungsklage untersteht den Artikeln 285–292 des Bundesgesetzes vom 11
 
 <sup>1</sup> In den Kollokationsplan werden nur aufgenommen:
 
-- a. die pfandversicherten Forderungen nach Artikel 219 des Bundesgesetzes vom 11. April 1889[^art_172-1] über Schuldbetreibung- und Konkurs, und
+- a. die pfandversicherten Forderungen nach Artikel 219 des Bundesgesetzes vom 11. April 1889[^art_172-1] über Schuldbetreibung und Konkurs; und
 - b.[^art_172-2] die nicht pfandgesicherten, aber privilegierten Forderungen von Gläubigern mit Wohnsitz in der Schweiz.
 
 <sup>2</sup> Zur Kollokationsklage nach Artikel 250 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs sind nur Gläubiger nach Absatz 1 berechtigt.
@@ -2635,10 +2637,10 @@ Geschehen in Den Haag am 5. Juli 2006 in englischer und französischer Sprache, 
 
 Sachen, die aus-
 
-<sup>61</sup> Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008 (AS 2010 1739; BBl 2006 7221). Aufgehoben durch Ziff. II 2 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873). 
+<sup>62</sup> Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008 (AS 2010 1739; BBl 2006 7221). Aufgehoben durch Ziff. II 2 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873). 
 
-Datum des Inkrafttretens: 1. Januar 198999
+Datum des Inkrafttretens: 1. Januar 1989100
 
-<sup>99</sup> BRB vom 27. Okt. 1988 
+<sup>100</sup> BRB vom 27. Okt. 1988 
 
-<sup>106</sup> Die Änderungen können unter AS 1988 1776 konsultiert werden.
+<sup>107</sup> Die Änderungen können unter AS 1988 1776 konsultiert werden.
