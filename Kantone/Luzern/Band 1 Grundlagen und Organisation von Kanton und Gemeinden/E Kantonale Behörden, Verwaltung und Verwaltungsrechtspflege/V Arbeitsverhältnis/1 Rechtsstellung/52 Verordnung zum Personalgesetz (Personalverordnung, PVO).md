@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2013-08-01"
+version_date: "2014-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 52 Verordnung zum Personalgesetz (Personalverordnung) 
 
-## vom 24. September 2002* (Stand 1. August 2013)
+## vom 24. September 2002* (Stand 1. Juli 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_august_201-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_august_201-2],[^vom_24_september_2002_stand_1_august_201-3] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_juli_2014-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_juli_2014-2],[^vom_24_september_2002_stand_1_juli_2014-3] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_august_201-1]: SRL Nr. 51
-[^vom_24_september_2002_stand_1_august_201-2]: SRL Nr. 38
-[^vom_24_september_2002_stand_1_august_201-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316). 
+[^vom_24_september_2002_stand_1_juli_2014-1]: SRL Nr. 51
+[^vom_24_september_2002_stand_1_juli_2014-2]: SRL Nr. 38
+[^vom_24_september_2002_stand_1_juli_2014-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -169,7 +169,7 @@ Rechtsnatur der Anstellung Die Dienstverhältnisse für besondere Funktionen sin
 
 <sup>2</sup> Die Vergütung eines positiven Arbeitszeitsaldos muss von der zuständigen Behörde bewilligt werden; vorbehalten bleiben die Absätze 3–5. Ein negativer Arbeitszeitsaldo führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung.[^art_15-1]
 
-<sup>3</sup> Angestellte der Funktionsgruppe I gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002[^art_15-2] haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos.[^art_15-3] 7
+<sup>3</sup> Angestellte der Funktionsgruppen Ia und Ib gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 12. September 2011[^art_15-2] und Angestellte gemäss Anhang 2a der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos.[^art_15-3] 7
 
 <sup>4</sup> Angestellten der Funktionsgruppe II, die eine Fachleitungs- oder Leitungsfunktion gemäss Anhang 1 der Besoldungsverordnung für das Staatspersonal ausüben, darf die Vergütung eines positiven Arbeitszeitsaldos nur in den folgenden Fällen bewilligt werden: a. bei Beendigung des Arbeitsverhältnisses, b. bei ausserordentlichem Arbeitsanfall infolge umfangreicher Projekte und Aufgaben, c. bei Übernahme von Stellvertretungsaufgaben infolge vorübergehender Vakanzen.[^art_15-4]
 
@@ -177,7 +177,7 @@ Rechtsnatur der Anstellung Die Dienstverhältnisse für besondere Funktionen sin
 
 [^art_15-1]: Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3–5 wurden eingefügt. 
 [^art_15-2]: SRL Nr. 73
-[^art_15-3]: Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3–5 wurden eingefügt. 
+[^art_15-3]: Fassung gemäss Änderung vom 18. Februar 2014, in Kraft seit dem 1. Juli 2014 (G 2014 80)
 [^art_15-4]: Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3–5 wurden eingefügt. 
 [^art_15-5]: Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3–5 wurden eingefügt. 
 
