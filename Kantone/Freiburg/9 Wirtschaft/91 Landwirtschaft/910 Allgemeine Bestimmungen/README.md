@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [910.1](910.1%20Landwirtschaftsgesetz%20%28LandwG%29.md) | Landwirtschaftsgesetz | LandwG | 2007-03-01 | 2012-07-01 ([FR 2012_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3379/pdf_file)) |
-| [910.11](910.11%20Landwirtschaftsreglement%20%28LandwR%29.md) | Landwirtschaftsreglement | LandwR | 2007-03-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
+| [910.11](910.11%20Landwirtschaftsreglement%20%28LandwR%29.md) | Landwirtschaftsreglement | LandwR | 2007-03-01 | 2014-07-01 ([FR 2014_052](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3995/pdf_file)) |
 | [910.311](910.311%20Verordnung%20ILFD%20%C3%BCber%20die%20%C3%B6rtlichen%20Landwirtschaftsverantwortlichen.md) | Verordnung ILFD über die örtlichen Landwirtschaftsverantwortlichen |  | 2011-01-01 | 2011-01-01 ([FR 2010_100](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/391/pdf_file)) |
 | [910.61](910.61%20Ausf%C3%BChrungsbeschluss%20zur%20Bundesverordnung%20%C3%BCber%20die%20Deklaration%20f%C3%BCr%20landwirtschaftliche%20Erzeugnisse%E2%80%A6.md) | Ausführungsbeschluss zur Bundesverordnung über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion |  | 2000-10-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
