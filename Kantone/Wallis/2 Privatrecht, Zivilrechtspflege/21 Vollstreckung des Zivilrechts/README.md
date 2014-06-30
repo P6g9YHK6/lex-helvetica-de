@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.1](211.1%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EGZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EGZGB | 2003-09-01 | 2012-01-01 |
+| [211.1](211.1%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EGZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EGZGB | 2003-09-01 | 2014-07-01 |
 | [211.100](211.100%20Ausf%C3%BChrungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28AVEGZGB%29.md) | Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | AVEGZGB | 2006-01-01 | 2013-01-01 |
 | [211.130](211.130%20Zivilstandsverordnung.md) | Zivilstandsverordnung |  | 2008-01-01 | 2008-01-01 |
 | [211.15](211.15%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20eingetragene%20Partnerschaft%20gleichgeschlechtlicher%E2%80%A6%20%28EGPartG%29.md) | Einführungsgesetz zum Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare | EGPartG | 2007-01-01 | 2007-01-01 |
