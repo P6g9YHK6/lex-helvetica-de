@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [150](150%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2005-01-01 | 2014-07-01 ([LU 2014-12](https://srl.lu.ch/api/de/change_documents/file_dictionaries/601/pdf_file)) |
 | [151](151%20Verordnung%20%C3%BCber%20die%20Gemeinden%20im%20Kanton%20Luzern%20%28GV%29.md) | Verordnung über die Gemeinden im Kanton Luzern | GV | 2009-03-01 | 2013-01-01 ([LU 2012-99](https://srl.lu.ch/api/de/change_documents/file_dictionaries/271/pdf_file)) |
+| [152](152%20Verordnung%20%C3%BCber%20die%20Gemeindeaufsicht.md) | Verordnung über die Gemeindeaufsicht |  | 2014-07-01 | 2014-07-01 ([LU 2014-22](https://srl.lu.ch/api/de/change_documents/file_dictionaries/611/pdf_file)) |
