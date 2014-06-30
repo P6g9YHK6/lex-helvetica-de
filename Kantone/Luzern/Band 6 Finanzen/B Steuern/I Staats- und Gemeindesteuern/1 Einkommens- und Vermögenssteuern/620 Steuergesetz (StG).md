@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2014-02-09"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 620 Steuergesetz 
 
-## vom 22. November 1999* (Stand 9. Februar 2014)
+## vom 22. November 1999* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_9_februar_201-1],[^vom_22_november_1999_stand_9_februar_201-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999[^vom_22_november_1999_stand_1_juli_2014-1],[^vom_22_november_1999_stand_1_juli_2014-2]
 
 beschliesst:
 
-[^vom_22_november_1999_stand_9_februar_201-1]: GR 1999 405
-[^vom_22_november_1999_stand_9_februar_201-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_22_november_1999_stand_1_juli_2014-1]: GR 1999 405
+[^vom_22_november_1999_stand_1_juli_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## A. Staatssteuern
 
@@ -1082,11 +1082,13 @@ Holding-, Domizil- und Verwaltungsgesellschaften Holding-, Domizil- und Verwaltu
 
 Steuereinheiten Anwendbar sind die am Ende der Steuerperiode geltenden Steuereinheiten.
 
-### 6. Höchstbelastung von Korporationsgemeinden
+### 6. Höchstbelastung von Korporationen[^6_höchstbelastung_von_korporationen99-1]
+
+[^6_höchstbelastung_von_korporationen99-1]: Gemäss Gesetz über die Korporationen vom 9. Dezember 2013, in Kraft seit dem 1. Juli 2014 (G 2014 53), wurde im Titel sowie in § 100 die Bezeichnung «Korporationsgemeinden» durch «Korporationen» ersetzt. 
 
 #### § 100[^art_100-1] <a id="art-100"></a>
 
-Die Gesamtbelastung der Korporationsgemeinden durch die Staats- und Gemeindesteuern (Reingewinn- und Kapitalsteuer) darf 12 Prozent des steuerbaren Reingewinns nicht übersteigen, muss aber mindestens 1 Promille des steuerbaren Eigenkapitals betragen. 45
+Die Gesamtbelastung der Korporationen durch die Staats- und Gemeindesteuern (Reingewinn- und Kapitalsteuer) darf 12 Prozent des steuerbaren Reingewinns nicht übersteigen, muss aber mindestens 1 Promille des steuerbaren Eigenkapitals betragen. 45
 
 [^art_100-1]: Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2011 (G 2009 321).
 
@@ -2382,9 +2384,9 @@ Grundsatz Die Gemeindesteuern werden aufgrund der für die Staatssteuern geltend
 
 [^art_240-1]: Der Abschnitt «III. Liegenschaftssteuer» mit den dazugehörigen §§ 241–246a und Zwischentiteln wurde durch die Volksabstimmung vom 9. Februar 2014 aufgehoben. Die Aufhebung trat am 9. Februar 2014 in Kraft (G 2014 38). 
 
-## §§ 241–246a[^241_246a159-1]
+## §§ 241–246a[^241_246a160-1]
 
-[^241_246a159-1]: Der Abschnitt «III. Liegenschaftssteuer» mit den dazugehörigen §§ 241–246a und Zwischentiteln wurde durch die Volksabstimmung vom 9. Februar 2014 aufgehoben. Die Aufhebung trat am 9. Februar 2014 in Kraft (G 2014 38). 
+[^241_246a160-1]: Der Abschnitt «III. Liegenschaftssteuer» mit den dazugehörigen §§ 241–246a und Zwischentiteln wurde durch die Volksabstimmung vom 9. Februar 2014 aufgehoben. Die Aufhebung trat am 9. Februar 2014 in Kraft (G 2014 38). 
 
 ## D. Schlussbestimmungen
 
@@ -2509,17 +2511,17 @@ sert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, i
 
 <sup>2</sup> Der Abzug der in den Jahren 1999 und 2000 angefallenen ausserordentlichen Aufwendungen erfolgt von den der Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
 
-## ...[^183-1]
+## ...[^184-1]
 
-[^183-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^184-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 261[^art_261-1] <a id="art-261"></a>
 
 [^art_261-1]: Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
-## ...[^185-1]
+## ...[^186-1]
 
-[^185-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
+[^186-1]: Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben. 
 
 ### § 262[^art_262-1] <a id="art-262"></a>
 
@@ -2771,6 +2773,6 @@ Tabelle Familien
 
 \* K 1999 3078 und G 2000 1; Abkürzung StG
 
-<sup>106</sup> SRL Nr. 40
+<sup>107</sup> SRL Nr. 40
 
-<sup>107</sup> Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+<sup>108</sup> Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
