@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [40](40%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 2006-01-01 | 2013-06-01 ([LU 2012-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/232/pdf_file)) |
+| [40](40%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 2006-01-01 | 2014-07-01 ([LU 2014-12](https://srl.lu.ch/api/de/change_documents/file_dictionaries/601/pdf_file)) |
