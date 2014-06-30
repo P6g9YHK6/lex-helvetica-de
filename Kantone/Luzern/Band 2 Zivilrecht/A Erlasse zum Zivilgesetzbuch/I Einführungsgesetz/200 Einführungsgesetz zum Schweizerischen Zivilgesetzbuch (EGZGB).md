@@ -4,7 +4,7 @@ nr: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EGZGB"
 link: "https://srl.lu.ch/app/de/texts_of_law/200"
-version_date: "2014-01-01"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "2000-11-20"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 200 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 
 
-## vom 20. November 2000* (Stand 1. Januar 2014)
+## vom 20. November 2000* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000[^vom_20_november_2000_stand_1_januar_2014-1],[^vom_20_november_2000_stand_1_januar_2014-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000[^vom_20_november_2000_stand_1_juli_2014-1],[^vom_20_november_2000_stand_1_juli_2014-2]
 
 beschliesst:
 
-[^vom_20_november_2000_stand_1_januar_2014-1]: GR 2000 1179
-[^vom_20_november_2000_stand_1_januar_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_20_november_2000_stand_1_juli_2014-1]: GR 2000 1179
+[^vom_20_november_2000_stand_1_juli_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Zweck und Geltungsbereich
 
@@ -70,12 +70,12 @@ d. Bewilligung zur berufsmässigen Ehe- oder Partnerschaftsvermittlung von Perso
 
 #### § 5 <a id="art-5"></a>
 
-Justiz- und Sicherheitsdepartement[^art_5-1] Das Justiz- und Sicherheitsdepartement ist in folgenden Fällen zuständig: a. Bewilligung der Namensänderung (Art. 30 Abs. 1 und 2 ZGB), b. Klage auf Auflösung eines Vereins, wenn dessen Zweck widerrechtlich oder unsittlich ist (Art. 78 ZGB), c. Klage auf Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft (Art. 106 ZGB und Art. 9 PartG[^art_5-2],[^art_5-3] d. ...[^art_5-4] e. Bewilligung der Eheschliessung von Ausländerinnen und Ausländern ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 Bundesgesetz über das Internationale Privatrecht[^art_5-5] und Art. 163[^art_5-6] Zivilstandsverordnung[^art_5-7].
+Justiz- und Sicherheitsdepartement[^art_5-1] Das Justiz- und Sicherheitsdepartement ist in folgenden Fällen zuständig: a. Bewilligung der Namensänderung (Art. 30 Abs. 1 und 2 ZGB), b. Klage auf Auflösung eines Vereins, wenn dessen Zweck widerrechtlich oder unsittlich ist (Art. 78 ZGB), c. Klage auf Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft (Art. 106 ZGB und Art. 9 PartG[^art_5-2],[^art_5-3] d. Entscheid über die Adoption (Art. 268 Abs. 1 ZGB),[^art_5-4] e. Bewilligung der Eheschliessung von Ausländerinnen und Ausländern ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 Bundesgesetz über das Internationale Privatrecht[^art_5-5] und Art. 163[^art_5-6] Zivilstandsverordnung[^art_5-7].
 
 [^art_5-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 5, 16 und 41 die Bezeichnung «Justiz-, Gemeinde und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt. 
 [^art_5-2]: SR 211.231
 [^art_5-3]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316). 
-[^art_5-4]: Aufgehoben durch Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
+[^art_5-4]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 [^art_5-5]: SR 291
 [^art_5-6]: Heute Art. 73 Zivilstandsverordnung vom 28. April 2004.
 [^art_5-7]: SR 211.112.2
@@ -87,23 +87,17 @@ Zentralschweizer BVG- und Stiftungsaufsicht[^art_6-1] Die Zentralschweizer BVG- 
 [^art_6-1]: Fassung gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 390).
 [^art_6-2]: Fassung gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 390).
 
-#### § 7 Regierungsstatthalterinnen und Regierungsstatthalter <a id="art-7"></a>
+#### § 7[^art_7-1] <a id="art-7"></a>
 
-<sup>1</sup> Die Regierungsstatthalterin oder der Regierungsstatthalter ist in folgenden Fällen zuständig: a. Entscheid über die Adoption (Art. 268 Abs. 1 ZGB), b. Überwachung der Auslosung von Anleihensgülten und der Tilgung abbezahlter Titel (Art. 882 Abs. 2 ZGB).
-
-<sup>2</sup> …[^art_7-1]
-
-[^art_7-1]: Aufgehoben durch Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
+[^art_7-1]: Aufgehoben durch Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 #### § 8 Gemeinderat <a id="art-8"></a>
 
-<sup>1</sup> Der Gemeinderat oder die von ihm bezeichnete Dienststelle der Gemeindeverwaltung ist in folgenden Fällen zuständig: a. Aufsicht über Stiftungen, die ihrer Bestimmung nach der Gemeinde angehören (Art. 84 Abs. 1 ZGB), b. Anfechtung der Anerkennung der Vaterschaft für die Wohnsitz- oder die Heimatgemeinde des Ehemannes (Art. 259 Abs. 2 Ziff. 3 und Art. 260a Abs. 1 ZGB), c. Übernahme der Beklagtenrolle bei Vaterschaftsklagen gemäss Artikel 261 Absatz 2 ZGB, d. Anfechtung der Adoption für die Wohnsitz- oder die Heimatgemeinde (Art. 269a Abs. 1 ZGB), e. Entgegennahme der Mitteilung betreffend Freiheitsstrafen (Art. 371 Abs. 2 ZGB), f. Begehren der Heimatgemeinde um Verschollenerklärung (Art. 550 Abs. 1 ZGB), g. Verbot des Betretens von Wald und Weide und der Aneignung wild wachsender Beeren, Pilze usw. (Art. 699 Abs. 1 ZGB), h. Genehmigung der Versteigerung gefundener Sachen (Art. 721 Abs. 2 ZGB), i. Hinterlegung von Zahlungen bei Schuldbrief und Gült (Art. 861 Abs. 2 ZGB), k. Begehren um Vollzug von Schenkungsauflagen, die im Interesse der Gemeinde liegen (Art. 246 Abs. 2 OR). l. Erteilung und Widerruf der Bewilligungen für Pflegekinder in Familienpflege (Art. 316 ZGB und Art. 4 und 11 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977, PAVO[^art_8-1],[^art_8-2] m. Entgegennahme der Meldungen über die Aufnahme von Pflegekindern in Tagespflege (Art. 12 PAVO),[^art_8-3] n. Erteilung und Widerruf der Bewilligungen zur Führung von Kinderkrippen, Kinderhorten und dergleichen (Art. 13 Abs. 1b PAVO),[^art_8-4] 5
-
-o. Bezeichnung der Aufsichtsperson (Art. 10 PAVO),[^art_8-5] p. Aufsicht über die Familien- und die Tagespflege, die Kinderkrippen, Kinderhorte und dergleichen (Art. 10, 12 Abs. 2 und 19 PAVO)[^art_8-6].
+<sup>1</sup> Der Gemeinderat oder die von ihm bezeichnete Dienststelle der Gemeindeverwaltung ist in folgenden Fällen zuständig: a. Aufsicht über Stiftungen, die ihrer Bestimmung nach der Gemeinde angehören (Art. 84 Abs. 1 ZGB), b. Anfechtung der Anerkennung der Vaterschaft für die Wohnsitz- oder die Heimatgemeinde des Ehemannes (Art. 259 Abs. 2 Ziff. 3 und Art. 260a Abs. 1 ZGB), c. Übernahme der Beklagtenrolle bei Vaterschaftsklagen gemäss Artikel 261 Absatz 2 ZGB, d. Anfechtung der Adoption für die Wohnsitz- oder die Heimatgemeinde (Art. 269a Abs. 1 ZGB), e. Entgegennahme der Mitteilung betreffend Freiheitsstrafen (Art. 371 Abs. 2 ZGB), f. Begehren der Heimatgemeinde um Verschollenerklärung (Art. 550 Abs. 1 ZGB), g. Verbot des Betretens von Wald und Weide und der Aneignung wild wachsender Beeren, Pilze usw. (Art. 699 Abs. 1 ZGB), h. Genehmigung der Versteigerung gefundener Sachen (Art. 721 Abs. 2 ZGB), i. Hinterlegung von Zahlungen bei Schuldbrief und Gült (Art. 861 Abs. 2 ZGB), k. Begehren um Vollzug von Schenkungsauflagen, die im Interesse der Gemeinde liegen (Art. 246 Abs. 2 OR). l. Erteilung und Widerruf der Bewilligungen für Pflegekinder in Familienpflege (Art. 316 ZGB und Art. 4 und 11 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977, PAVO[^art_8-1],[^art_8-2] m. Entgegennahme der Meldungen über die Aufnahme von Pflegekindern in Tagespflege (Art. 12 PAVO),[^art_8-3] n. Erteilung und Widerruf der Bewilligungen zur Führung von Kinderkrippen, Kinderhorten und dergleichen (Art. 13 Abs. 1b PAVO),[^art_8-4] o. Bezeichnung der Aufsichtsperson (Art. 10 PAVO),[^art_8-5] p. Aufsicht über die Familien- und die Tagespflege, die Kinderkrippen, Kinderhorte und dergleichen (Art. 10, 12 Abs. 2 und 19 PAVO)[^art_8-6].
 
 <sup>2</sup> Der Gemeinderat kann die Erfüllung der Aufgaben gemäss Absatz 1l–p auch einer geeigneten Stelle ausserhalb der Gemeindeverwaltung übertragen.[^art_8-7]
 
-<sup>3</sup> …[^art_8-8]
+<sup>3</sup> ...[^art_8-8] 5
 
 [^art_8-1]: SR 211.222.338. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 [^art_8-2]: Eingefügt durch Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
@@ -120,13 +114,13 @@ o. Bezeichnung der Aufsichtsperson (Art. 10 PAVO),[^art_8-5] p. Aufsicht über d
 
 <sup>2</sup> Die Teilungsbehörde ist in folgenden Fällen zuständig: a. Anordnung und Aufnahme des Inventars bei Nacherbeneinsetzungen sowie Anordnung der Erbschaftsverwaltung (Art. 490 Abs. 1 und 3 ZGB), b. Aufbewahrung der Verfügungen von Todes wegen (Art. 504 und 505 ZGB), c. Mitteilung der Ernennung zur Willensvollstreckerin oder zum Willensvollstrecker (Art. 517 Abs. 2 ZGB), d. Aufsicht über Willensvollstreckerinnen und -vollstrecker (Art. 518 ZGB), e. Anordnung und Durchführung der Sicherung des Erbgangs, Eröffnung der letztwilligen Verfügung, Ausstellung der Erbenbescheinigung (Art. 551–559 ZGB), f. Entgegennahme der Erklärung über Erbschaftsausschlagungen und Anordnung weiterer Massnahmen (Art. 570, 574–576 ZGB), g. Anordnung und Aufnahme des öffentlichen Inventars (Art. 580–585 ZGB, §§ 74 ff.), h. Aufforderung zur Erklärung über den Erwerb der Erbschaft sowie Einräumung einer weiteren Frist (Art. 587 ZGB), i. Anordnung und Durchführung der amtlichen Liquidation (Art. 593–596 ZGB), k. Bestellung einer Vertretung für die Erbengemeinschaft (Art. 602 Abs. 3 ZGB), l. Mitwirkung bei der Erbteilung (Art. 609 ZGB, § 77), m. Mitwirkung bei der Losbildung (Art. 611 Abs. 2 ZGB), n. Anordnung der Versteigerung von Erbschaftssachen (Art. 612 Abs. 3 ZGB), o. Entscheid über die Veräusserung oder die Zuweisung besonderer Gegenstände (Art. 613 Abs. 3 ZGB).
 
-<sup>3</sup> Der Gemeinderat kann die Erfüllung der Aufgaben gemäss Absatz 2 einer Dienststelle der Gemeindeverwaltung übertragen. 6
+<sup>3</sup> Der Gemeinderat kann die Erfüllung der Aufgaben gemäss Absatz 2 einer Dienststelle der Gemeindeverwaltung übertragen.
 
 b. Verfahren
 
 #### § 10 <a id="art-10"></a>
 
-Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren vor den Verwaltungsbehörden nach dem VRG.
+Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren vor den Verwaltungsbehörden nach dem VRG. 6
 
 c. Rechtsschutz
 
@@ -152,7 +146,7 @@ c. Rechtsschutz
 
 <sup>3</sup> Beschwerdeinstanz ist die ordentliche Rechtsmittelinstanz.
 
-<sup>4</sup> Für das Verfahren gelten im Übrigen die Bestimmungen der §§ 180 ff. VRG. 7
+<sup>4</sup> Für das Verfahren gelten im Übrigen die Bestimmungen der §§ 180 ff. VRG.
 
 [^art_12-1]: Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -164,7 +158,7 @@ c. Rechtsschutz
 
 <sup>2</sup> Die zuständige Behörde bestimmt, wie oft die Veröffentlichung zu erfolgen hat und ob auch andere Publikationsorgane miteinzubeziehen sind.
 
-<sup>3</sup> Besondere Bestimmungen im ZGB oder im OR bleiben vorbehalten.
+<sup>3</sup> Besondere Bestimmungen im ZGB oder im OR bleiben vorbehalten. 7
 
 ## IV. Personenrecht
 
@@ -186,9 +180,7 @@ c. Rechtsschutz
 
 <sup>2</sup> Die Verfügung tritt sofort in Kraft und bestimmt, a. auf welche Orte sich die Wegweisung und das Betretungsverbot beziehen, b. bis wann das Betretungsverbot gilt.
 
-<sup>3</sup> Die Verfügung weist darauf hin, a. welches die Folgen der Missachtung der Verfügung sind, b. dass sich das Betretungsverbot nach § 13i verlängern kann, c. welche Beratungs- und Therapieangebote zur Verfügung stehen, 8
-
-d. dass diese an Beratungsstellen weitergegeben wird, e. dass diese nach § 13d angefochten werden kann.
+<sup>3</sup> Die Verfügung weist darauf hin, a. welches die Folgen der Missachtung der Verfügung sind, b. dass sich das Betretungsverbot nach § 13i verlängern kann, c. welche Beratungs- und Therapieangebote zur Verfügung stehen, d. dass diese an Beratungsstellen weitergegeben wird, e. dass diese nach § 13d angefochten werden kann.
 
 <sup>4</sup> Die weggewiesene Person gibt der Polizei eine Zustelladresse bekannt.
 
@@ -196,7 +188,7 @@ d. dass diese an Beratungsstellen weitergegeben wird, e. dass diese nach § 13d 
 
 #### § 13c[^art_13c-1] Mitteilungen der Polizei <a id="art-13c"></a>
 
-<sup>1</sup> Die Polizei informiert die gefährdete Person a. über den Inhalt der Verfügung, b. über geeignete Beratungsstellen, c. über ihre rechtlichen Möglichkeiten, insbesondere über die Anrufung des Zivilgerichtes nach § 13i.
+<sup>1</sup> Die Polizei informiert die gefährdete Person a. über den Inhalt der Verfügung, b. über geeignete Beratungsstellen, c. über ihre rechtlichen Möglichkeiten, insbesondere über die Anrufung des Zivilgerichtes nach § 13i. 8
 
 <sup>2</sup> Erscheinen Massnahmen des Erwachsenenschutzes angezeigt, meldet die Polizei die Wegweisung und das Betretungsverbot der am Wohnort der weggewiesenen Person zuständigen Kindes- und Erwachsenenschutzbehörde und bei Dringlichkeit der am Aufenthaltsort zuständigen Kindes- und Erwachsenenschutzbehörde.[^art_13c-2]
 
@@ -222,7 +214,7 @@ d. dass diese an Beratungsstellen weitergegeben wird, e. dass diese nach § 13d 
 
 <sup>1</sup> Der zuständige Staatsanwalt oder die zuständige Staatsanwältin kann die weggewiesene Person mit Verfügung anweisen, eine bestimmte Anzahl Beratungsstunden über den Umgang mit Gewalt zu absolvieren. Die Polizei ist antragsberechtigt.
 
-<sup>2</sup> Die weggewiesene Person kann gegen die Verfügung des zuständigen Staatsanwalts oder der zuständigen Staatsanwältin das Zwangsmassnahmengericht anrufen. 9
+<sup>2</sup> Die weggewiesene Person kann gegen die Verfügung des zuständigen Staatsanwalts oder der zuständigen Staatsanwältin das Zwangsmassnahmengericht anrufen.
 
 [^art_13e-1]: Eingefügt durch Änderung vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 178).
 
@@ -232,7 +224,7 @@ d. dass diese an Beratungsstellen weitergegeben wird, e. dass diese nach § 13d 
 
 <sup>2</sup> Die Beratungsstellen nehmen nach Eingang der Verfügung der Polizei umgehend mit der weggewiesenen und der gefährdeten Person Kontakt auf.
 
-<sup>3</sup> Wünscht eine Person keine Beratung, vernichtet die Beratungsstelle die Verfügung der Polizei.
+<sup>3</sup> Wünscht eine Person keine Beratung, vernichtet die Beratungsstelle die Verfügung der Polizei. 9
 
 [^art_13f-1]: Eingefügt durch Änderung vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 178).
 
@@ -258,7 +250,7 @@ d. dass diese an Beratungsstellen weitergegeben wird, e. dass diese nach § 13d 
 
 <sup>2</sup> Die Wegweisung und das Betretungsverbot verlängern sich mit der Einreichung des Gesuches bis zum Entscheid des Zivilgerichts, längstens um zehn Tage. Sie fallen dahin, wenn das Zivilgericht zivilrechtliche Massnahmen rechtskräftig angeordnet hat.
 
-<sup>3</sup> Das Zivilgericht teilt den Eingang des Gesuchs und seine Entscheidungen der Polizei, der Staatsanwaltschaft und soweit erforderlich dem Zwangsmassnahmengericht mit. 10
+<sup>3</sup> Das Zivilgericht teilt den Eingang des Gesuchs und seine Entscheidungen der Polizei, der Staatsanwaltschaft und soweit erforderlich dem Zwangsmassnahmengericht mit.
 
 [^art_13i-1]: Eingefügt durch Änderung vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 178).
 [^art_13i-2]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
@@ -271,7 +263,7 @@ d. dass diese an Beratungsstellen weitergegeben wird, e. dass diese nach § 13d 
 
 <sup>2</sup> Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem Zivilstandskreis zusammenschliessen.
 
-<sup>3</sup> Der Regierungsrat kann zur Erfüllung der vom Bundesrecht vorgeschriebenen Anforderungen an den Beschäftigungsgrad der im Zivilstandswesen tätigen Personen die Zusammenlegung von Zivilstandskreisen verfügen.
+<sup>3</sup> Der Regierungsrat kann zur Erfüllung der vom Bundesrecht vorgeschriebenen Anforderungen an den Beschäftigungsgrad der im Zivilstandswesen tätigen Personen die Zusammenlegung von Zivilstandskreisen verfügen. 10
 
 #### § 15 Leitung des Zivilstandsamtes <a id="art-15"></a>
 
@@ -285,11 +277,14 @@ d. dass diese an Beratungsstellen weitergegeben wird, e. dass diese nach § 13d 
 
 #### § 16 Aufsicht und Rechtsschutz <a id="art-16"></a>
 
-<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist kantonale Aufsichtsbehörde im Zivilstandswesen. Vorbehalten bleiben besondere Bestimmungen über die Übertragung von einzelnen Aufgaben der Aufsicht auf die Regierungsstatthalterinnen und -statthalter.
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist kantonale Aufsichtsbehörde im Zivilstandswesen.[^art_16-1]
 
-<sup>2</sup> Das Justiz- und Sicherheitsdepartement entscheidet über Beschwerden gegen Zivilstandsämter.
+<sup>2</sup> Es entscheidet über Beschwerden gegen Zivilstandsämter.[^art_16-2]
 
 <sup>3</sup> Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Kantonsgericht zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
+
+[^art_16-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
+[^art_16-2]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 ### 3. Juristische Personen des kantonalen Rechts
 
@@ -297,13 +292,15 @@ a. Öffentlich-rechtliche Genossenschaften
 
 #### § 17 Aufgaben, Rechtspersönlichkeit <a id="art-17"></a>
 
-<sup>1</sup> Öffentlich-rechtliche Genossenschaften erfüllen öffentliche Aufgaben nach Massgabe der Rechtsordnung. 11
+<sup>1</sup> Öffentlich-rechtliche Genossenschaften erfüllen öffentliche Aufgaben nach Massgabe der Rechtsordnung.
 
 <sup>2</sup> Sie erlangen das Recht der Persönlichkeit mit der Genehmigung der Statuten durch das zuständige Departement.
 
 #### § 18 Statuten <a id="art-18"></a>
 
-<sup>1</sup> Die Statuten müssen mindestens Bestimmungen enthalten über: a. Name und Sitz, b. Zweck, c. Mitgliedschaft, d. Organisation, e. Mittel und Haftung, f. Statutenänderung, g. Auflösung.
+<sup>1</sup> Die Statuten müssen mindestens Bestimmungen enthalten über: a. Name und Sitz, b. Zweck, c. Mitgliedschaft, d. Organisation, e. Mittel und Haftung, 11
+
+f. Statutenänderung, g. Auflösung.
 
 <sup>2</sup> Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung des zuständigen Departements.
 
@@ -325,11 +322,11 @@ Entscheide und Verwaltungszwang Mit der Erlangung der Rechtspersönlichkeit erha
 
 #### § 22 Rechtsschutz <a id="art-22"></a>
 
-<sup>1</sup> Gegen Entscheide der öffentlich-rechtlichen Genossenschaften ist die Verwaltungsbeschwerde an das zuständige Departement zulässig. 12
+<sup>1</sup> Gegen Entscheide der öffentlich-rechtlichen Genossenschaften ist die Verwaltungsbeschwerde an das zuständige Departement zulässig.
 
 <sup>2</sup> Der Rechtsschutz gegen Entscheide des Departements richtet sich nach den Rechtsmittelvorschriften des VRG.
 
-<sup>3</sup> Vorbehalten bleiben besondere Vorschriften über den Rechtsschutz.
+<sup>3</sup> Vorbehalten bleiben besondere Vorschriften über den Rechtsschutz. 12
 
 b. Privatrechtliche Genossenschaften
 
@@ -361,9 +358,9 @@ Rechtsschutz Der Rechtsschutz gegen Entscheide des Departements richtet sich nac
 
 ## V. Familienrecht
 
-### 1. Eherecht und Partnerschaftsrecht[^1_eherecht_und_partnerschaftsrecht46-1]
+### 1. Eherecht und Partnerschaftsrecht[^1_eherecht_und_partnerschaftsrecht48-1]
 
-[^1_eherecht_und_partnerschaftsrecht46-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316). 
+[^1_eherecht_und_partnerschaftsrecht48-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316). 
 
 #### § 27[^art_27-1] <a id="art-27"></a>
 
@@ -383,12 +380,12 @@ Güterrechtsregister Die Dienststelle Gemeinden, Handelsregister und Staatsarchi
 
 [^art_29-1]: Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde in den §§ 29, 96 und 97 die Bezeichnung «Handelsregisteramt» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» ersetzt. 
 
-### 2. Kindes- und Erwachsenenschutz[^2_kindes_und_erwachsenenschutz49-1]
+### 2. Kindes- und Erwachsenenschutz[^2_kindes_und_erwachsenenschutz51-1]
 
-a. Organisation[^2_kindes_und_erwachsenenschutz49-2]
+a. Organisation[^2_kindes_und_erwachsenenschutz51-2]
 
-[^2_kindes_und_erwachsenenschutz49-1]: Gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45), wurden die bisherigen Abschnitte «2. Kindesrecht», «3. Vormundschaft» und «4. Fürsorgerische Freiheitsentziehung» durch den neuen Abschnitt «2. Kindes- und Erwachsenenschutz» mit den §§ 30 – 60 ersetzt. 
-[^2_kindes_und_erwachsenenschutz49-2]: Unterabschnitt eingefügt durch Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45). 
+[^2_kindes_und_erwachsenenschutz51-1]: Gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45), wurden die bisherigen Abschnitte «2. Kindesrecht», «3. Vormundschaft» und «4. Fürsorgerische Freiheitsentziehung» durch den neuen Abschnitt «2. Kindes- und Erwachsenenschutz» mit den §§ 30 – 60 ersetzt. 
+[^2_kindes_und_erwachsenenschutz51-2]: Unterabschnitt eingefügt durch Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45). 
 
 #### § 30 <a id="art-30"></a>
 
@@ -629,9 +626,9 @@ Zuständigkeitskonflikte Das Kantonsgericht entscheidet bei Meinungsverschiedenh
 
 Zusammenarbeit in der Jugendhilfe Der Regierungsrat bezeichnet die Stellen, welche die Anliegen der Jugend und die Sicherung einer zweckmässigen Zusammenarbeit der Behörden und Institutionen auf dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts und der übrigen Jugendhilfe im Sinn von Artikel 317 ZGB wahrnehmen. 23
 
-## §§ 61–70[^61_7064-1]
+## §§ 61–70[^61_7066-1]
 
-[^61_7064-1]: Gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45), wurden die §§ 61–70 sowie die Zwischentitel «c. Verfahren», «d. Rechtsschutz» und «e. Kosten der Massnahme» aufgehoben. 
+[^61_7066-1]: Gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45), wurden die §§ 61–70 sowie die Zwischentitel «c. Verfahren», «d. Rechtsschutz» und «e. Kosten der Massnahme» aufgehoben. 
 
 ## VI. Erbrecht
 
@@ -684,11 +681,11 @@ Die Teilungsbehörde hat zusätzlich zu den in Artikel 609 Absatz 1 ZGB erwähnt
 [^art_77-1]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
 [^art_77-2]: Der Zwischentitel «5. Bäuerliches Erbrecht» wurde durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129), aufgehoben. 
 
-## §§ 78–80[^78_8067-1]
+## §§ 78–80[^78_8069-1]
 
 25
 
-[^78_8067-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+[^78_8069-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
 
 ### 6. Schatzungen
 
@@ -702,21 +699,26 @@ Die in Artikel 618 ZGB und in den Artikeln 17, 18 und 21 BGBB vorgesehenen Schat
 
 #### § 82 <a id="art-82"></a>
 
-<sup>1</sup> Die Regierungsstatthalterin oder der Regierungsstatthalter ist Aufsichtsbehörde über die Teilungsbehörde.
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist Aufsichtsbehörde über die Teilungsbehörde.[^art_82-1]
 
 <sup>2</sup> Die Teilungsbehörde ist Aufsichtsbehörde über a. die Willensvollstreckerinnen und -vollstrecker, b. die Erbschaftsverwalterinnen und -verwalter, c. die Erbenvertreterinnen und -vertreter.
 
 <sup>3</sup> Zu den Aufgaben der Aufsichtsbehörde gehört insbesondere die Beurteilung von Beschwerden gegen das formelle Vorgehen und die Geschäftstätigkeit der in den Absätzen 1 und 2 genannten Behörden und Organe.
 
-<sup>4</sup> Beschwerdeentscheide der Teilungsbehörde sind bei der Regierungsstatthalterin oder beim Regierungsstatthalter anfechtbar. Diese entscheiden endgültig.
+<sup>4</sup> Beschwerdeentscheide der Teilungsbehörde sind beim Justiz- und Sicherheitsdepartement anfechtbar. Dessen Entscheid ist endgültig.[^art_82-2]
+
+[^art_82-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
+[^art_82-2]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 ### 8. Rechtsschutz
 
-#### § 83 <a id="art-83"></a>
+#### § 83[^art_83-1] <a id="art-83"></a>
 
-<sup>1</sup> Gegen Entscheide der Teilungsbehörde ist die Verwaltungsbeschwerde an die Regierungsstatthalterin oder den Regierungsstatthalter zulässig.
+<sup>1</sup> Gegen Entscheide der Teilungsbehörde ist die Verwaltungsbeschwerde an das Justiz- und Sicherheitsdepartement zulässig.
 
-<sup>2</sup> Gegen Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Kantonsgericht zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu. 26
+<sup>2</sup> Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Kantonsgericht zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu. 26
+
+[^art_83-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 ## VII. Sachenrecht
 
@@ -830,9 +832,9 @@ Ordnungsbussen Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv ist 
 
 <sup>1</sup> Der Regierungsrat erlässt die Vollzugsbestimmungen.
 
-<sup>2</sup> Er regelt durch Verordnung insbesondere das Nähere über a. das Zivilstandswesen und die Eheschliessung, b. die Aufsicht über die Stiftungen und die Personalvorsorgeeinrichtungen, c. die Zuständigkeit und das Verfahren bei Adoptionen, d. die Bewilligung zur Aufnahme von Pflegekindern und die Beaufsichtigung der Pflegeverhältnisse, e. ...[^art_98-1] f. das Kindes- und Erwachsenenschutzrecht, namentlich die Aufsicht, die Aufnahme des Inventars, die Rechnungsführung, die Rechnungsablage und die Berichterstattung,[^art_98-2] g. ...[^art_98-3] h. das Verfahren in Erbschaftsfällen, 30
+<sup>2</sup> Er regelt durch Verordnung insbesondere das Nähere über a. das Zivilstandswesen und die Eheschliessung, b. die Aufsicht über die Stiftungen und die Personalvorsorgeeinrichtungen, c. die Zuständigkeit und das Verfahren bei Adoptionen, d. die Bewilligung zur Aufnahme von Pflegekindern und die Beaufsichtigung der Pflegeverhältnisse, e. ...[^art_98-1] f. das Kindes- und Erwachsenenschutzrecht, namentlich die Aufsicht, die Aufnahme des Inventars, die Rechnungsführung, die Rechnungsablage und die Berichterstattung,[^art_98-2] g. ...[^art_98-3] 30
 
-i. das Verfahren bei freiwilligen öffentlichen Versteigerungen.
+h. das Verfahren in Erbschaftsfällen, i. das Verfahren bei freiwilligen öffentlichen Versteigerungen.
 
 [^art_98-1]: Aufgehoben durch Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
 [^art_98-2]: Fassung gemäss Änderung vom 13. Dezember 2011, in Kraft seit dem 1. Januar 2013 (G 2012 45).
@@ -851,9 +853,9 @@ Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Gesetz betreffend 
 
 ### § 100 <a id="art-100"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_100-1] geändert: a. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995[^art_100-2], b. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_100-3], c. Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981[^art_100-4], d. Dekret über die Grundbuchvermessung vom 18. Februar 1930[^art_100-5], e. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^art_100-6], f. Gesetz über die Zivilprozessordnung vom 27. Juni 1994[^art_100-7], g. Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960[^art_100-8], h. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908[^art_100-9], i. Gesetz betreffend das Berg-Regal vom 6. März 1918[^art_100-10], 31
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_100-1] geändert: a. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995[^art_100-2], b. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_100-3], c. Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981[^art_100-4], d. Dekret über die Grundbuchvermessung vom 18. Februar 1930[^art_100-5], e. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^art_100-6], f. Gesetz über die Zivilprozessordnung vom 27. Juni 1994[^art_100-7], g. Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960[^art_100-8], h. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908[^art_100-9], 31
 
-k. Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^art_100-11], l. Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^art_100-12], m. Planungs- und Baugesetz vom 7. März 1989[^art_100-13], n. Gesetz über den Feuerschutz vom 5. November 1957[^art_100-14], o. Gebäudeversicherungsgesetz vom 29. Juni 1976[^art_100-15], p. Strassengesetz vom 21. März 1995[^art_100-16], q. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979[^art_100-17], r. Gesetz über die Nutzung des Grundwassers vom 14. September 1965[^art_100-18], s. Wasserversorgungsgesetz vom 20. September 1971[^art_100-19], t. Kantonales Landwirtschaftsgesetz vom 12. September 1995[^art_100-20], u. Kantonales Waldgesetz vom 1. Februar 1999[^art_100-21].
+i. Gesetz betreffend das Berg-Regal vom 6. März 1918[^art_100-10], k. Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998[^art_100-11], l. Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997[^art_100-12], m. Planungs- und Baugesetz vom 7. März 1989[^art_100-13], n. Gesetz über den Feuerschutz vom 5. November 1957[^art_100-14], o. Gebäudeversicherungsgesetz vom 29. Juni 1976[^art_100-15], p. Strassengesetz vom 21. März 1995[^art_100-16], q. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979[^art_100-17], r. Gesetz über die Nutzung des Grundwassers vom 14. September 1965[^art_100-18], s. Wasserversorgungsgesetz vom 20. September 1971[^art_100-19], t. Kantonales Landwirtschaftsgesetz vom 12. September 1995[^art_100-20], u. Kantonales Waldgesetz vom 1. Februar 1999[^art_100-21].
 
 [^art_100-1]: Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
 [^art_100-2]: SRL Nr. 20
