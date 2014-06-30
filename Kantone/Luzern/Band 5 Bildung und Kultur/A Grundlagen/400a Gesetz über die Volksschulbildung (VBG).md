@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2013-08-01"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 400a Gesetz über die Volksschulbildung 
 
-## vom 22. März 1999* (Stand 1. August 2013)
+## vom 22. März 1999* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_august_2013-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_juli_2014-1],
 
 beschliesst:
 
-[^vom_22_märz_1999_stand_1_august_2013-1]: GR 1997 1383
+[^vom_22_märz_1999_stand_1_juli_2014-1]: GR 1997 1383
 
 ## I. Allgemeines
 
@@ -31,7 +31,7 @@ Geltungsbereich Dieses Gesetz regelt die Kindergartenstufe, die Primarstufe, die
 
 ### § 2 <a id="art-2"></a>
 
-Einbettung der Volksschulbildung Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet:[^art_2-1]
+Einbettung der Volksschulbildung Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet:[^art_2-1] 2
 
 [^art_2-1]: Fassung der Grafik gemäss Beschluss über die Änderung des Gesetzes über die Gymnasialbildung sowie des Gesetzes über die Berufsbildung und die Weiterbildung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3). 
 
@@ -55,7 +55,9 @@ Grundsatz Die öffentliche Volksschule ist politisch und konfessionell neutral.
 
 <sup>1</sup> Die Volksschule vermittelt den Lernenden Grundwissen, Grundfertigkeiten und Grundhaltungen und fördert die Entwicklung vielseitiger Interessen.
 
-<sup>2</sup> Die Volksschule a. trägt durch die Förderung geistiger, seelischer und körperlicher Kräfte zur ganzheitlichen Entwicklung der Persönlichkeit bei, b. richtet sich – ausgehend von der christlichen, abendländischen und demokratischen Überlieferung – nach Grundsätzen und Werten wie Freiheit, Gerechtigkeit, Toleranz, Solidarität und Chancengleichheit und führt zu ihnen hin, c. fördert die Achtung und Verantwortung gegenüber sich selbst, den Mitmenschen und der Mitwelt sowie die Gleichstellung von Frau und Mann und das Verständnis für Religionen und Kulturen und weckt die Bereitschaft und die Fähigkeit, Konflikte gewaltfrei auszutragen und zu lösen, d. vermittelt den Lernenden jene Kenntnisse und Fertigkeiten, die es ihnen ermöglichen, ihre Lebenssituationen zu gestalten und zu bewältigen sowie die Grundlage für die spätere berufliche Ausbildung, für den Besuch weiterführender Schulen und die persönliche Lebensgestaltung zu schaffen, e. fördert die Fähigkeit zu selbständigem, lebenslangem Lernen, indem sie die Neugier und die Freude am Lernen wachhält, die Eigeninitiative begünstigt und das kritische Urteilsvermögen schärft, f. weckt das Interesse und den Willen, sich auf allen Ebenen an der Gestaltung eines dem Gemeinwohl dienenden Staates zu beteiligen.
+<sup>2</sup> Die Volksschule a. trägt durch die Förderung geistiger, seelischer und körperlicher Kräfte zur ganzheitlichen Entwicklung der Persönlichkeit bei, 3
+
+b. richtet sich – ausgehend von der christlichen, abendländischen und demokratischen Überlieferung – nach Grundsätzen und Werten wie Freiheit, Gerechtigkeit, Toleranz, Solidarität und Chancengleichheit und führt zu ihnen hin, c. fördert die Achtung und Verantwortung gegenüber sich selbst, den Mitmenschen und der Mitwelt sowie die Gleichstellung von Frau und Mann und das Verständnis für Religionen und Kulturen und weckt die Bereitschaft und die Fähigkeit, Konflikte gewaltfrei auszutragen und zu lösen, d. vermittelt den Lernenden jene Kenntnisse und Fertigkeiten, die es ihnen ermöglichen, ihre Lebenssituationen zu gestalten und zu bewältigen sowie die Grundlage für die spätere berufliche Ausbildung, für den Besuch weiterführender Schulen und die persönliche Lebensgestaltung zu schaffen, e. fördert die Fähigkeit zu selbständigem, lebenslangem Lernen, indem sie die Neugier und die Freude am Lernen wachhält, die Eigeninitiative begünstigt und das kritische Urteilsvermögen schärft, f. weckt das Interesse und den Willen, sich auf allen Ebenen an der Gestaltung eines dem Gemeinwohl dienenden Staates zu beteiligen.
 
 <sup>3</sup> Die Volksschule nimmt ergänzend zu Familie und Erziehungsberechtigten auf partnerschaftliche Weise den gemeinsamen Erziehungsauftrag wahr und berücksichtigt dabei die gesellschaftlichen Einflüsse.
 
@@ -536,13 +538,12 @@ Förderung der Zusatzangebote Der Kanton kann Zusatzangebote zur Volksschule, di
 
 [^art_56-1]: Fassung gemäss Änderung vom 26. Januar 2009, in Kraft seit dem 1. August 2010 (G 2010 65).
 
-### § 57 Ausserschulischer Jugendsport <a id="art-57"></a>
+### § 57[^art_57-1] <a id="art-57"></a>
 
-<sup>1</sup> Der ausserschulische Jugendsport ergänzt den Turnunterricht der Schule und dient der weiter gehenden sportlichen Betätigung der Lernenden.
+Freiwilliger Schulsport Der freiwillige Schulsport richtet sich nach dem Gesetz über die Förderung von Sport und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013[^art_57-2].
 
-<sup>2</sup> Der Kanton kann Beiträge an den ausserschulischen Jugendsport leisten.
-
-<sup>3</sup> Der Regierungsrat regelt die Förderung des ausserschulischen Jugendsports in einer Verordnung.
+[^art_57-1]: Fassung gemäss Kantonalem Sportförderungsgesetz vom 9. Dezember 2013, in Kraft seit dem 1. Juli 2014 (G 2014 25). 
+[^art_57-2]: SRL Nr. 804a
 
 ### § 58 Ausserschulische musische Erziehung <a id="art-58"></a>
 
