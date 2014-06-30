@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [200](200%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EGZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EGZGB | 2006-01-01 | 2014-01-01 |
+| [200](200%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EGZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EGZGB | 2006-01-01 | 2014-07-01 ([LU 2014-12](https://srl.lu.ch/api/de/change_documents/file_dictionaries/601/pdf_file)) |

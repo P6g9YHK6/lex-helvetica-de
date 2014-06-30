@@ -4,7 +4,7 @@ nr: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "VRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/40"
-version_date: "2013-06-01"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "1972-07-03"
 in_force_since: "2006-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 40 Gesetz über die Verwaltungsrechtspflege 
 
-## vom 3. Juli 1972* (Stand 1. Juni 2013)
+## vom 3. Juli 1972* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971[^vom_3_juli_1972_stand_1_juni_2013-1],[^vom_3_juli_1972_stand_1_juni_2013-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971[^vom_3_juli_1972_stand_1_juli_2014-1],[^vom_3_juli_1972_stand_1_juli_2014-2]
 
 beschliesst:
 
-[^vom_3_juli_1972_stand_1_juni_2013-1]: GR 1972 179
-[^vom_3_juli_1972_stand_1_juni_2013-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_3_juli_1972_stand_1_juli_2014-1]: GR 1972 179
+[^vom_3_juli_1972_stand_1_juli_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## Erster Abschnitt: Begriffsbestimmungen und Geltungsbereich 
 
@@ -72,13 +72,13 @@ Rechtsvorkehren im Sinne dieses Gesetzes sind Gesuche, die durch Entscheid zu er
 
 - 2. Unterstellte Behörden
 
-<sup>1</sup> Diesem Gesetz sind folgende Behörden unterstellt: a. der Regierungsrat und die unteren Instanzen der kantonalen Verwaltung wie Departemente, Dienststellen, Verwaltungen der unselbständigen Anstalten und Regierungsstatthalter;[^art_6-1] b. die Gemeindebehörden (Gemeinderäte, Kirchenräte unter Vorbehalt von § 10, Korporationsräte) und die andern Instanzen der Gemeindeverwaltungen;[^art_6-2] c. die Verwaltungs- und Rechtspflegeinstanzen der vermögensfähigen Verwaltungseinheiten des Kantons und der Gemeinden; 3
+<sup>1</sup> Diesem Gesetz sind folgende Behörden unterstellt: a. der Regierungsrat und die unteren Instanzen der kantonalen Verwaltung wie Departemente, Dienststellen und Verwaltungen der unselbständigen Anstalten;[^art_6-1] b. die Gemeindebehörden (Gemeinderäte, Kirchenräte unter Vorbehalt von § 10, Korporationsräte) und die andern Instanzen der Gemeindeverwaltungen;[^art_6-2] c. die Verwaltungs- und Rechtspflegeinstanzen der vermögensfähigen Verwaltungseinheiten des Kantons und der Gemeinden; 3
 
 d. die Instanzen privatrechtlicher Organisationen, soweit sie in Erfüllung öffentlichrechtlicher Aufgaben Entscheide zu treffen haben, die sich unmittelbar bei einer kantonalen Behörde anfechten lassen; e. das Kantonsgericht;[^art_6-3] f. die Schätzungskommission nach Enteignungsgesetz[^art_6-4] und die andern verwaltungsgerichtlichen Instanzen des Kantons und der Gemeinden. g. die übrigen Gerichte und weitere Behörden und Instanzen, soweit andere kantonale Erlasse die Vorschriften dieses Gesetzes als anwendbar erklären[^art_6-5].
 
 <sup>2</sup> …[^art_6-6]
 
-[^art_6-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+[^art_6-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 [^art_6-2]: Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 [^art_6-3]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 [^art_6-4]: SRL Nr. 730
@@ -220,13 +220,15 @@ g. wenn er aus einem andern sachlich vertretbaren Grund als befangen erscheint. 
 
 <sup>2</sup> Die Behörde entscheidet auch, ob Amtshandlungen des Ausstandspflichtigen zu wiederholen sind, und bezeichnet nötigenfalls einen ausserordentlichen Stellvertreter.
 
-<sup>3</sup> Sollten so viele Mitglieder und Ersatzleute in Ausstand kommen, dass die Kollegialbehörde nicht mehr beschlussfähig ist, so entscheidet über den streitigen Ausstand: a. an Stelle von Gemeindebehörden der Regierungsstatthalter; b. an Stelle des Regierungsrates das Kantonsgericht;[^art_16-2] 8
+<sup>3</sup> Sollten sich so viele Mitglieder und Ersatzleute im Ausstand befinden, dass die Kollegialbehörde nicht mehr beschlussfähig ist, so entscheidet über den streitigen Ausstand:[^art_16-2] a. an Stelle von Gemeindebehörden das Justiz- und Sicherheitsdepartement;[^art_16-3] b. an Stelle des Regierungsrates das Kantonsgericht;[^art_16-4] 8
 
-c. an Stelle des Kantonsgerichtes die von dessen Präsidenten durch das Los aus den Abteilungspräsidenten der erstinstanzlichen Gerichte bestellten ausserordentlichen Richter;[^art_16-3] d. im übrigen die vorgesetzte Behörde.
+c. an Stelle des Kantonsgerichtes die von dessen Präsidenten durch das Los aus den Abteilungspräsidenten der erstinstanzlichen Gerichte bestellten ausserordentlichen Richter;[^art_16-5] d. im übrigen die vorgesetzte Behörde.
 
 [^art_16-1]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-[^art_16-2]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
-[^art_16-3]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
+[^art_16-2]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
+[^art_16-3]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
+[^art_16-4]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
+[^art_16-5]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
 ### II. Parteien
 
@@ -662,13 +664,13 @@ Die Behörde stellt den Sachverhalt von Amtes wegen fest.
 
 Die Behörde entscheidet nach pflichtgemässem Ermessen, ob und wieweit eine Tatsache, die von einer Partei zugestanden wurde, noch beweisbedürftig ist.
 
-#### § 57 <a id="art-57"></a>
+#### § 57[^art_57-1] <a id="art-57"></a>
 
-- 5. Rechtshilfe des Regierungsstatthalters
+- 5. Rechtshilfe
 
-<sup>1</sup> Die Departemente können im Rahmen ihrer Instruktionsaufgaben dem Regierungsstatthalter bestimmte Abklärungen übertragen.
+Das sachlich zuständige Departement besorgt Abklärungen auf Ersuchen von ausserkantonalen und ausländischen Verwaltungs- und Verwaltungsgerichtsbehörden. Vorbehalten bleiben besondere prozessuale Bestimmungen über die Rechtshilfe. 19
 
-<sup>2</sup> Der Regierungsstatthalter besorgt Abklärungen auf Ersuchen von ausserkantonalen und ausländischen Verwaltungs- und Verwaltungsgerichtsbehörden. § 209 ist sinngemäss anwendbar. 19
+[^art_57-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 #### § 58 <a id="art-58"></a>
 
@@ -1067,7 +1069,9 @@ Die Behörde lässt die wesentlichen Beweisergebnisse des Augenscheins in einem 
 
 <sup>1</sup> Wenn Parteien oder Dritte den Augenschein unberechtigt verhindern, kann die Behörde Ordnungsbussen bis Fr. 500.– verhängen (§ 51), Strafe wegen Ungehorsams nach Artikel 292 des Strafgesetzbuches androhen oder den Augenschein mit polizeilicher Hilfe durchführen.
 
-<sup>2</sup> Die Verwaltungsinstanzen der Gemeinden und anderer nichtkantonaler Gemeinwesen haben die polizeiliche Hilfe beim Regierungsstatthalter anzufordern.
+<sup>2</sup> …[^art_105-1]
+
+[^art_105-1]: Aufgehoben durch Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 ### V. Entscheid
 
@@ -1538,9 +1542,9 @@ Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die B
 
 In Streitsachen wegen Veranlagung oder Rückerstattung öffentlich-rechtlicher Abgaben steht dem Kantonsgericht auch die Ermessenskontrolle zu.
 
-### §§ 158 und 159[^158_und_15986-1]
+### §§ 158 und 159[^158_und_15990-1]
 
-[^158_und_15986-1]: Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 163). 
+[^158_und_15990-1]: Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 163). 
 
 #### § 160 <a id="art-160"></a>
 
@@ -1746,11 +1750,13 @@ Zur Aufsichtsbeschwerde ist berechtigt, wer dartut, dass das gerügte Verhalten 
 
 - 4. Beschwerdeinstanzen
 
-<sup>1</sup> Beschwerdeinstanzen sind: a. der Regierungsstatthalter bei Aufsichtsbeschwerden gegen die Gemeindebehörden und ihre Mitglieder; b. die Kollegialbehörden, unter Vorbehalt von a, bei Aufsichtsbeschwerden gegen ihre Mitglieder; c. die entscheidende Behörde bei Aufsichtsbeschwerden gegen ihre instruierende Instanz; d. in den übrigen Fällen die vorgesetzte Behörde.
+<sup>1</sup> Beschwerdeinstanzen sind: a. das Departement, dessen Aufgabenbereich die Sache zugeordnet ist, bei Aufsichtsbeschwerden gegen die Gemeindebehörden, unter Vorbehalt von Unterabsatz b;[^art_183-1] b. die Kollegialbehörden bei Aufsichtsbeschwerden gegen ihre Mitglieder;[^art_183-2] c. die entscheidende Behörde bei Aufsichtsbeschwerden gegen ihre instruierende Instanz; d. in den übrigen Fällen die vorgesetzte Behörde. 46
 
-<sup>2</sup> Vorbehalten bleiben Vorschriften, die eine andere Behörde als Beschwerdeinstanz bezeichnen.[^art_183-1] 46
+<sup>2</sup> Vorbehalten bleiben Vorschriften, die eine andere Behörde als Beschwerdeinstanz bezeichnen.[^art_183-3]
 
-[^art_183-1]: Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1). 
+[^art_183-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
+[^art_183-2]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
+[^art_183-3]: Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1). 
 
 #### § 184 <a id="art-184"></a>
 
@@ -1784,13 +1790,13 @@ Die Aufsichtsbeschwerde ist schriftlich einzureichen. Die Vorschriften über die
 
 <sup>1</sup> Wenn dem Beschwerdebeklagten ein grobes Verschulden zur Last fällt, kann ihm die Beschwerdeinstanz die Verfahrenskosten und eine Ordnungsbusse bis zu Fr. 500.– auferlegen.
 
-<sup>2</sup> …[^art_187-1]
+<sup>2</sup> ...[^art_187-1] 47
 
 [^art_187-1]: Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
 #### § 187a[^art_187a-1] 9. Aufsichtsrechtliche Anzeige <a id="art-187a"></a>
 
-Eine aufsichtsrechtliche Anzeige, welche die Voraussetzungen der §§ 180 ff. nicht erfüllt, kann formlos erledigt werden. 47
+Eine aufsichtsrechtliche Anzeige, welche die Voraussetzungen der §§ 180 ff. nicht erfüllt, kann formlos erledigt werden.
 
 [^art_187a-1]: Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -1822,7 +1828,7 @@ Der Prüfungsantrag kann innert 30 Tagen seit Veröffentlichung des Erlasses ges
 
 - 4. Verfahren
 
-Die Vorschriften über das Rechtsmittelverfahren (§§ 132–141) sind sinngemäss anwendbar.
+Die Vorschriften über das Rechtsmittelverfahren (§§ 132–141) sind sinngemäss anwendbar. 48
 
 #### § 192 <a id="art-192"></a>
 
@@ -1830,7 +1836,7 @@ Die Vorschriften über das Rechtsmittelverfahren (§§ 132–141) sind sinngemä
 
 <sup>1</sup> Wenn ein angefochtener Rechtssatz verfassungs- oder gesetzwidrig ist oder sonstwie einem übergeordneten Rechtssatz widerspricht, hebt ihn das Kantonsgericht auf; es veröffentlicht die Aufhebung im Kantonsblatt.
 
-<sup>2</sup> Die Aufhebung eines Rechtssatzes wird mit der Veröffentlichung des Urteils allgemein verbindlich. 48
+<sup>2</sup> Die Aufhebung eines Rechtssatzes wird mit der Veröffentlichung des Urteils allgemein verbindlich.
 
 ## Vierter Abschnitt: Verfahrenskosten
 
@@ -1861,7 +1867,7 @@ Die Vorschriften über das Rechtsmittelverfahren (§§ 132–141) sind sinngemä
 
 <sup>1</sup> Die Behörde kann von der Partei, die ein Verfahren einleitet und kostenpflichtig werden kann, einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen.
 
-<sup>2</sup> Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet und das Verfahren nicht von Amtes wegen durchzuführen ist, braucht die Behörde auf die Rechtsvorkehr nicht einzutreten.
+<sup>2</sup> Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet und das Verfahren nicht von Amtes wegen durchzuführen ist, braucht die Behörde auf die Rechtsvorkehr nicht einzutreten. 49
 
 ### § 196 <a id="art-196"></a>
 
@@ -1869,7 +1875,7 @@ Die Vorschriften über das Rechtsmittelverfahren (§§ 132–141) sind sinngemä
 
 <sup>1</sup> Die Behörde kann von der interessierten Partei, die im Falle eines ihr ungünstigen Entscheides voraussichtlich kostenpflichtig würde, für kostspielige Beweisvorkehren, namentlich Gutachten, einen angemessenen Kostenvorschuss verlangen.
 
-<sup>2</sup> Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet, ist die Beweisvorkehr nur durchzuführen, soweit das öffentliche Interesse es erfordert. 49
+<sup>2</sup> Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet, ist die Beweisvorkehr nur durchzuführen, soweit das öffentliche Interesse es erfordert.
 
 ### § 197 <a id="art-197"></a>
 
@@ -1898,7 +1904,7 @@ Die Vorschriften über das Rechtsmittelverfahren (§§ 132–141) sind sinngemä
 
 <sup>2</sup> Den Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen werden von kantonalen Instanzen nach § 198 amtliche Kosten auferlegt, wenn sie unter eigenem Namen oder durch eine Behörde in einem Rechtsmittelverfahren als Partei beteiligt und am Rechtsstreit wirtschaftlich interessiert sind.
 
-<sup>3</sup> Im übrigen können die kantonalen Rechtsmittelinstanzen den Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen amtliche Kosten auferlegen, wenn ihren Behörden grobe Verfahrensmängel oder offenbare Rechtsverletzungen zur Last fallen.
+<sup>3</sup> Im übrigen können die kantonalen Rechtsmittelinstanzen den Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen amtliche Kosten auferlegen, wenn ihren Behörden grobe Verfahrensmängel oder offenbare Rechtsverletzungen zur Last fallen. 50
 
 ### § 200 <a id="art-200"></a>
 
@@ -1906,7 +1912,7 @@ Die Vorschriften über das Rechtsmittelverfahren (§§ 132–141) sind sinngemä
 
 <sup>1</sup> Die Behörde kann, abweichend von den §§ 198 und 199, die amtlichen Kosten ermässigen oder auf die Kostenauflage verzichten, wenn die Parteien an der Streitsache nicht wirtschaftlich interessiert sind oder wenn besondere Gründe, insbesondere das öffentliche Interesse an einer Abklärung der Streitfrage, dies rechtfertigen.
 
-<sup>2</sup> Wenn eine kostenpflichtige Partei nur teilweise unterliegt, werden die amtlichen Kosten angemessen herabgesetzt. 50
+<sup>2</sup> Wenn eine kostenpflichtige Partei nur teilweise unterliegt, werden die amtlichen Kosten angemessen herabgesetzt.
 
 ### § 201 <a id="art-201"></a>
 
@@ -1938,9 +1944,9 @@ Mehrere Parteien tragen die ihnen gemeinsam auferlegten Verfahrenskosten, sofern
 
 <sup>1</sup> Die Behörde befreit eine bedürftige Partei auf ihr begründetes Gesuch ganz oder teilweise von der Kosten- und Vorschusspflicht.
 
-<sup>2</sup> Wenn die Art der Streitsache es rechtfertigt, weist die Behörde einer bedürftigen Partei auf begründetes Gesuch hin einen nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt zu.[^art_204-1]
+<sup>2</sup> Wenn die Art der Streitsache es rechtfertigt, weist die Behörde einer bedürftigen Partei auf begründetes Gesuch hin einen nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt zu.[^art_204-1] 51
 
-<sup>3</sup> Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse dafür Ersatz zu leisten. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel 30 Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007[^art_204-2].[^art_204-3] 51
+<sup>3</sup> Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse dafür Ersatz zu leisten. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel 30 Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007[^art_204-2].[^art_204-3]
 
 [^art_204-1]: Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
 [^art_204-2]: SR 312.5
@@ -1974,13 +1980,13 @@ Mehrere Parteien tragen die ihnen gemeinsam auferlegten Verfahrenskosten, sofern
 
 <sup>2</sup> Entscheide, gegen die kein Rechtsmittel mit aufschiebender Wirkung zulässig ist, werden mit der Eröffnung rechtskräftig und vollstreckbar.
 
-<sup>3</sup> Vorbehalten bleiben Entscheide, welche die aufschiebende Wirkung eines Rechtsmittels ausschliessen oder ihm diese erteilen.
+<sup>3</sup> Vorbehalten bleiben Entscheide, welche die aufschiebende Wirkung eines Rechtsmittels ausschliessen oder ihm diese erteilen. 52
 
 #### § 207 <a id="art-207"></a>
 
 - 2. Schuldbetreibung
 
-<sup>1</sup> Die berechtigten Gemeinwesen und Privaten lassen Entscheide, die den Pflichtigen zu Zahlungen oder Sicherheitsleistungen verpflichten, durch Schuldbetreibung vollstrecken. 52
+<sup>1</sup> Die berechtigten Gemeinwesen und Privaten lassen Entscheide, die den Pflichtigen zu Zahlungen oder Sicherheitsleistungen verpflichten, durch Schuldbetreibung vollstrecken.
 
 <sup>2</sup> Rechtskräftige Entscheide nach den Vorschriften dieses Gesetzes sind vollstreckbaren gerichtlichen Urteilen nach Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_207-1] gleichgestellt.
 
@@ -2002,7 +2008,9 @@ Im Vollstreckungsverfahren nach den §§ 209–218 werden Entscheide vollstreckt
 
 <sup>2</sup> Die vorgesetzte Verwaltungsbehörde kann ihre Rechtsmittelentscheide selber vollstrecken oder eine untergeordnete Verwaltungsbehörde damit beauftragen.
 
-<sup>3</sup> Der Regierungsstatthalter vollstreckt auf Ersuchen des Berechtigten verwaltungsgerichtliche Urteile in Klagefällen, soweit keine andere Verwaltungsinstanz dafür zuständig ist.
+<sup>3</sup> Das sachlich zuständige Departement vollstreckt auf Ersuchen des Berechtigten verwaltungsgerichtliche Urteile in Klagefällen, soweit keine andere Verwaltungsinstanz dafür zuständig ist.[^art_209-1]
+
+[^art_209-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 #### § 210 <a id="art-210"></a>
 
@@ -2014,54 +2022,57 @@ Die Behörde verwendet die gesetzlichen Zwangsmittel, die den Umständen angemes
 
 - 4. Strafverfolgung
 
-<sup>1</sup> Wird jemand durch einen Entscheid zu einem bestimmten Verhalten (Handeln, Dulden, Unterlassen) verpflichtet, so kann ihm die entscheidende Behörde für den Fall des Ungehorsams nach Artikel 292 des Schweizerischen Strafgesetzbuches Busse[^art_211-1] androhen. Die gleiche Befugnis steht der Vollstreckungsbehörde zu.
+<sup>1</sup> Wird jemand durch einen Entscheid zu einem bestimmten Verhalten (Handeln, Dulden, Unterlassen) verpflichtet, so kann ihm die entscheidende Behörde für den Fall des Un- 53
+
+gehorsams nach Artikel 292 des Schweizerischen Strafgesetzbuches Busse[^art_211-1] androhen. Die gleiche Befugnis steht der Vollstreckungsbehörde zu.
 
 <sup>2</sup> Vorbehalten bleiben andere Strafbestimmungen, welche die Widerhandlung gegen den Entscheid mit Strafe bedrohen.
 
-<sup>3</sup> Die Vollstreckungsbehörde stellt nötigenfalls Strafanzeige oder Strafklage. 53
+<sup>3</sup> Die Vollstreckungsbehörde stellt nötigenfalls Strafanzeige oder Strafklage.
 
 [^art_211-1]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt. 
 
-#### § 212 <a id="art-212"></a>
+#### § 212[^art_212-1] 5. Ersatzvornahme, unmittelbarer Zwang <a id="art-212"></a>
 
-- 5. Ersatzvornahme, unmittelbarer Zwang
-- a. Zuständigkeit
+- a. Einleitung
 
-Soweit Ersatzvornahme oder unmittelbarer Zwang in Frage kommt, besorgt der Regierungsstatthalter auf Ersuchen der in § 209 bezeichneten Behörde oder eines berechtigten Privaten die Vollstreckung. Vorbehalten bleibt § 216.
+Die in § 209 bezeichnete Behörde leitet die Ersatzvornahme oder den unmittelbaren Zwang ein und besorgt, auch auf Ersuchen einer anderen Behörde oder eines berechtigten Privaten, die Vollstreckung.
 
-#### § 213 <a id="art-213"></a>
+[^art_212-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
-- b. Vorgehen
+#### § 213[^art_213b-1] b. Vorgehen <a id="art-213b"></a>
 
-<sup>1</sup> Der Regierungsstatthalter prüft, ob der Entscheid richtig eröffnet wurde und vollstreckbar ist.
+<sup>1</sup> Die Behörde prüft, ob der Entscheid richtig eröffnet wurde und vollstreckbar ist.
 
-<sup>2</sup> Bevor der Regierungsstatthalter eine Ersatzvornahme oder unmittelbaren Zwang anordnet, droht er dem Pflichtigen die Zwangsmassnahme an und setzt ihm eine angemessene Frist zur Erfüllung; er kann damit die Strafandrohung nach Artikel 292 des Schweizerischen Strafgesetzbuches verbinden.
+<sup>2</sup> Bevor die Behörde eine Ersatzvornahme oder unmittelbaren Zwang anordnet, droht sie dem Pflichtigen die Zwangsmassnahme an und setzt ihm eine angemessene Frist zur Erfüllung; sie kann damit die Strafandrohung nach Artikel 292 des Schweizerischen Strafgesetzbuches verbinden.
 
-<sup>3</sup> Der Regierungsstatthalter kann ohne Androhung die Ersatzvornahme oder unmittelbaren Zwang anordnen, wenn die Umstände es erfordern oder wenn der Entscheid das Zwangsmittel selbst androht und die eingeräumte Erfüllungsfrist abgelaufen ist.
+<sup>3</sup> Die Behörde kann ohne Androhung die Ersatzvornahme oder unmittelbaren Zwang anordnen, wenn die Umstände es erfordern oder wenn der Entscheid das Zwangsmittel selbst androht und die eingeräumte Erfüllungsfrist abgelaufen ist.
 
-#### § 214 <a id="art-214"></a>
+[^art_213b-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
-- c. Polizeiliche Hilfe
+#### § 214[^art_214c-1] c. Polizeiliche Hilfe <a id="art-214c"></a>
 
-Der Regierungsstatthalter kann beim kantonalen Polizeikommando die erforderliche polizeiliche Hilfe anfordern.
+Die Behörde kann beim Polizeikommando die erforderliche polizeiliche Hilfe anfordern.
 
-#### § 215 <a id="art-215"></a>
+[^art_214c-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
-- d. Kosten
+#### § 215[^art_215d-1] d. Kosten <a id="art-215d"></a>
 
-<sup>1</sup> Der Regierungsstatthalter setzt die vom Pflichtigen für die Vollstreckung zu vergütenden amtlichen Kosten (§ 193 Abs. 2) fest.
+<sup>1</sup> Die Behörde setzt die vom Pflichtigen für die Vollstreckung zu vergütenden amtlichen Kosten (§ 193 Abs. 2) fest.
 
-<sup>2</sup> Gegen den Kostenentscheid kann der Pflichtige beim Kantonsgericht Beschwerde führen.
+<sup>2</sup> Gegen den Kostenentscheid kann der Pflichtige beim Kantonsgericht Beschwerde führen. 54
 
-<sup>3</sup> Gemeinden, andere Gemeinwesen und Private haben dem Staat die Vollstreckungskosten zu vergüten unter Vorbehalt des Rückgriffs auf den Pflichtigen.
+<sup>3</sup> Mit Ausnahme von Kanton und Gemeinden haben die Gemeinwesen sowie Private die Vollstreckungskosten zu vergüten unter Vorbehalt des Rückgriffs auf den Pflichtigen.
 
-<sup>4</sup> Von Privaten kann der Regierungsstatthalter einen Kostenvorschuss verlangen.
+<sup>4</sup> Von Privaten kann die Behörde einen Kostenvorschuss verlangen.
 
-#### § 216[^art_216e-1] e. Andere Instanzen <a id="art-216e"></a>
+[^art_215d-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
-Die Instanzen der kantonalen Verwaltung können die Vollstreckung durch Ersatzvornahme und unmittelbaren Zwang selbst vornehmen. Die §§ 213–215 sind sinngemäss anwendbar. 54
+#### § 216[^art_216e-1] e. Befugnis der kantonalen Aufsichtsbehörden <a id="art-216e"></a>
 
-[^art_216e-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+Die in den Spezialgesetzen vorgesehene kantonale Aufsichtsbehörde kann bei der zuständigen Verwaltungsbehörde der Gemeinde die Einleitung des Vollstreckungsverfahrens verlangen und, falls erforderlich, die notwendigen Massnahmen selbst treffen.
+
+[^art_216e-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 #### § 217 <a id="art-217"></a>
 
@@ -2071,7 +2082,9 @@ Die Instanzen der kantonalen Verwaltung können die Vollstreckung durch Ersatzvo
 
 <sup>2</sup> Das Departement kann die Vollstreckung von einer Gegenrechtserklärung abhängig machen und einen angemessenen Kostenvorschuss verlangen.
 
-<sup>3</sup> Mit der Vollstreckung beauftragt das Departement den Regierungsstatthalter oder eine andere kantonale Verwaltungsinstanz.
+<sup>3</sup> Mit der Vollstreckung beauftragt das Departement die zuständige Verwaltungsinstanz.[^art_217-1]
+
+[^art_217-1]: Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014 (G 2014 41). 
 
 #### § 218 <a id="art-218"></a>
 
@@ -2085,7 +2098,7 @@ Gegen Amtshandlungen im Vollstreckungsverfahren ist, unter Vorbehalt von § 215 
 
 - 1. Gesetzesänderungen, Anhang
 
-Geltende Gesetze werden gemäss Anhang[^art_219-1], der Bestandteil dieses Gesetzes bildet, abgeändert.
+Geltende Gesetze werden gemäss Anhang[^art_219-1], der Bestandteil dieses Gesetzes bildet, abgeändert. 55
 
 [^art_219-1]: Die Gesetzesänderungen, die der Grosse Rat am 3. Juli 1972 zusammen mit dem Gesetz über die Verwaltungsrechtspflege beschlossen hat, bilden gemäss § 219 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 22. Juli 1972 im Luzerner Kantonsblatt (S. 1173– 1214) und in der Gesetzessammlung des Kantons Luzern 1972 (G XVIII 251–292) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet. 
 
@@ -2096,7 +2109,7 @@ Geltende Gesetze werden gemäss Anhang[^art_219-1], der Bestandteil dieses Geset
 
 <sup>1</sup> Verfahren, die am 1. Juni 1973 bei einer Behörde hängig sind, die aufgehoben und durch das Verwaltungsgericht ersetzt werden, sind vom Verwaltungsgericht nach den Vorschriften dieses Gesetzes zu beenden.
 
-<sup>2</sup> Im übrigen beenden die Behörden die Verfahren, die am 1. Januar 1973 bei ihnen hängig sind, nach den bisher geltenden Vorschriften. Die Vorschriften dieses Gesetzes über die Ausfertigung und die Eröffnung (§§ 110–114) gelten jedoch auch für diese Entscheide. 55
+<sup>2</sup> Im übrigen beenden die Behörden die Verfahren, die am 1. Januar 1973 bei ihnen hängig sind, nach den bisher geltenden Vorschriften. Die Vorschriften dieses Gesetzes über die Ausfertigung und die Eröffnung (§§ 110–114) gelten jedoch auch für diese Entscheide.
 
 ### § 221 <a id="art-221"></a>
 
