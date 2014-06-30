@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [20](20%20Gesetz%20%C3%BCber%20die%20Organisation%20von%20Regierung%20und%20Verwaltung%20%28Organisationsgesetz%2C%20OG%2C%20OrgG%29.md) | Gesetz über die Organisation von Regierung und Verwaltung | Organisationsgesetz, OG, OrgG | 2003-07-01 | 2013-01-01 ([LU 2012-12](https://srl.lu.ch/api/de/change_documents/file_dictionaries/184/pdf_file)) |
+| [20](20%20Gesetz%20%C3%BCber%20die%20Organisation%20von%20Regierung%20und%20Verwaltung%20%28Organisationsgesetz%2C%20OG%2C%20OrgG%29.md) | Gesetz über die Organisation von Regierung und Verwaltung | Organisationsgesetz, OG, OrgG | 2003-07-01 | 2014-07-01 ([LU 2014-12](https://srl.lu.ch/api/de/change_documents/file_dictionaries/601/pdf_file)) |
 | [21](21%20Gesetz%20%C3%BCber%20Konflikte%20zwischen%20den%20administrativen%20und%20richterlichen%20Beh%C3%B6rden.md) | Gesetz über Konflikte zwischen den administrativen und richterlichen Behörden |  | 1842-07-06 | 2013-06-01 |
 | [23](23%20Haftungsgesetz%20%28HG%29.md) | Haftungsgesetz | HG | 2003-01-01 | 2013-06-01 |
 | [24](24%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Gleichstellung%20von%20Frau%20und%20Mann.md) | Gesetz über die Förderung der Gleichstellung von Frau und Mann |  | 1995-01-01 | 2007-07-01 |
