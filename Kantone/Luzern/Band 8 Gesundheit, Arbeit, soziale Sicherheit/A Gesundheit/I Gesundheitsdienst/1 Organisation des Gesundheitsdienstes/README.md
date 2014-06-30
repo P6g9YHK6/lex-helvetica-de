@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [800b](800b%20Verordnung%20zum%20Spitalgesetz.md) | Verordnung zum Spitalgesetz |  | 2007-07-01 | 2012-01-01 ([LU 2011-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/366/pdf_file)) |
 | [801a](801a%20Vollzugsverordnung%20zur%20Durchf%C3%BChrung%20des%20straflosen%20Schwangerschaftsabbruchs.md) | Vollzugsverordnung zur Durchführung des straflosen Schwangerschaftsabbruchs |  | 2002-10-01 | 2011-02-01 ([LU 2011-9](https://srl.lu.ch/api/de/change_documents/file_dictionaries/308/pdf_file)) |
 | [804a](804a%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Sport%20und%20Bewegung%20%28Kantonales%20Sportf%C3%B6rderungsgesetz%29.md) | Gesetz über die Förderung von Sport und Bewegung | Kantonales Sportförderungsgesetz | 2014-07-01 | 2014-07-01 ([LU 2014-7](https://srl.lu.ch/api/de/change_documents/file_dictionaries/596/pdf_file)) |
+| [804b](804b%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Sport%20und%20Bewegung%20%28Kantonale%20Sportf%C3%B6rderungsverordnung%29.md) | Verordnung zum Gesetz über die Förderung von Sport und Bewegung | Kantonale Sportförderungsverordnung | 2014-07-01 | 2014-07-01 ([LU 2014-44](https://srl.lu.ch/api/de/change_documents/file_dictionaries/633/pdf_file)) |
