@@ -4,7 +4,7 @@ nr: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.1"
-version_date: "2013-01-01"
+version_date: "2014-07-01"
 type: "Gesetz"
 adopted: "2015-05-03"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG KVG)
 
-Vom 07.05.2006 (Stand 01.01.2013)
+Vom 07.05.2006 (Stand 01.07.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2006)
 
@@ -301,11 +301,13 @@ Vom 07.05.2006 (Stand 01.01.2013)
 
 ### 4.2. Pflegeleistungen der Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 KVG
 
-#### Art. 33d Kostenanteil Kanton, Verfahren und Kostenermittlung <a id="art-33d"></a>
+#### Art. 33d Kostenanteil Kanton, Leistungserbringer <a id="art-33d"></a>
 
 <sup>1</sup> Der Anteil des Kantons an die anrechenbaren Kosten der Pflegeleistungen der Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 KVG beträgt 55 Prozent.
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten des Verfahrens der Vergütung, der Ermittlung von Kosten und Leistungen und erteilt gestützt auf Artikel 2 Absatz 2 Buchstabe b Leistungsaufträge an ambulante und stationäre Leistungserbringer, die er von einem nachgewiesenen Bedarf abhängig macht.
+<sup>2</sup> Der Regierungsrat erteilt Leistungsaufträge für die Akut- und Übergangspflege an ambulante oder stationäre Leistungserbringer, die er von einem nachgewiesenen Bedarf abhängig macht. Beauftragte Organisationen des Privatrechts haften wie das Gemeinwesen. Für jeden Leistungserbringer ist eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz) bei der medizinischen Untersuchung, Behandlung und Pflege ausgeschlossen.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten, namentlich die Ermittlung von Kosten und Leistungen, das Vergütungsverfahren und das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts.
 
 ## 5. Spitalplanung und -finanzierung
 
@@ -472,3 +474,6 @@ SBE X/1 8
 | 06.05.2012 | 01.01.2013 | Art. 13 Abs. 2, a. | geändert | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 29 Abs. 1 | geändert | SBE XII/4 289 |
 | 06.05.2012 | 01.01.2013 | Art. 30 Abs. 2 | geändert | SBE XII/4 289 |
+| 04.05.2014 | 01.07.2014 | Art. 33d | Sachüberschrift geänd. | SBE 2014 29 |
+| 04.05.2014 | 01.07.2014 | Art. 33d Abs. 2 | geändert | SBE 2014 29 |
+| 04.05.2014 | 01.07.2014 | Art. 33d Abs. 3 | eingefügt | SBE 2014 29 |
