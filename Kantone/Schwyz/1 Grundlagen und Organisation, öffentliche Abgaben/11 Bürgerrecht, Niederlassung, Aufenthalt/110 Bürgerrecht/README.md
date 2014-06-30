@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [110.100](110.100%20B%C3%BCrgerrechtsgesetz%20%28KB%C3%BCG%29.md) | Bürgerrechtsgesetz | KBüG | 1996-01-01 | 2014-01-01 |
-| [110.111](110.111%20B%C3%BCrgerrechtsverordnung%20%28KB%C3%BCV%29.md) | Bürgerrechtsverordnung | KBüV | 1971-01-01 | 2014-01-01 |
+| [110.111](110.111%20B%C3%BCrgerrechtsverordnung%20%28KB%C3%BCV%29.md) | Bürgerrechtsverordnung | KBüV | 1971-01-01 | 2014-07-01 |
