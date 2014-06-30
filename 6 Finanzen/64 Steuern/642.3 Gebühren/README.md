@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [642.31](642.31%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20f%C3%BCr%20Dienstleistungen%20der%20Eidgen%C3%B6ssischen%20Steuerverwaltung.md) | Verordnung vom 23. August 1989 über Gebühren für Dienstleistungen der Eidgenössischen Steuerverwaltung |  | 1989-10-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
+| [642.31](642.31%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20f%C3%BCr%20Verf%C3%BCgungen%20und%20Dienstleistungen%E2%80%A6%20%28Geb%C3%BChrenverordnung%20ESTV%2C%20GebV%20ESTV%29.md) | Verordnung vom 21. Mai 2014 über Gebühren für Verfügungen und Dienstleistungen der Eidgenössischen Steuerverwaltung (Gebührenverordnung ESTV, GebV ESTV) | GebV ESTV | 2014-07-01 | 2014-07-01 ([AS 2014 1333](https://fedlex.data.admin.ch/eli/oc/2014/284)) |
