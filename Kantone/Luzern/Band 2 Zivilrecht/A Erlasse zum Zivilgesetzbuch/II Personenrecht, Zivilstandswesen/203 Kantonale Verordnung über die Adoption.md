@@ -3,48 +3,47 @@ canton: "LU"
 nr: "203"
 title: "Kantonale Verordnung über die Adoption"
 link: "https://srl.lu.ch/app/de/texts_of_law/203"
-version_date: "2013-01-01"
+version_date: "2014-07-01"
 type: "Verordnung"
 adopted: "2014-03-18"
 in_force_since: "2004-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 203 Verordnung über die Adoption 
+# Kantonale Verordnung über die Adoption
 
-## vom 25. September 2001* (Stand 1. Januar 2013)
+vom 18.03.2014 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 8 Absatz 3 und 98 Absatz 2c des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 [^vom_25_september_2001_stand_1_januar_201-1], auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf die §§ 5 Unterabsatz d und 98 Absatz 2c des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^preamble-1],
+
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_25_september_2001_stand_1_januar_201-1]: SRL Nr. 200
+[^preamble-1]: SRL Nr. [200](https://srl.lu.ch/data/200/de)
 
-## I. Adoption
+## § 1 Zuständigkeit <a id="art-1"></a>
 
-### § 1[^art_1-1] <a id="art-1"></a>
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständig für Entscheide über Adoptionen und für Auskünfte über die Personalien der leiblichen Eltern gemäss Artikel 268c des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^art_1-1].
 
-Örtliche Zuständigkeit Die Regierungsstatthalterin oder der Regierungsstatthalter am Wohnsitz der gesuchstellenden Personen ist zuständig für Entscheide über Adoptionen und für Auskünfte über die Personalien der leiblichen Eltern gemäss Artikel 268c des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^art_1-2].
+[^art_1-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
 
-[^art_1-1]: Fassung gemäss Änderung vom 2. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 377).
-[^art_1-2]: SR 210
+## § 2 Abklärung des Sachverhalts <a id="art-2"></a>
 
-### § 2[^art_2-1] <a id="art-2"></a>
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement zieht für die Abklärungen die Gemeinde, in welcher die gesuchstellenden Personen Wohnsitz haben, oder geeignete Fachpersonen bei.
 
-2
+<sup>2</sup> Die Gemeinde erstattet über das Ergebnis der Abklärungen Bericht und stellt einen Antrag zuhanden des Departementes. Sie wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
 
-<sup>2</sup> Die Gemeinde erstattet über das Ergebnis der Abklärungen Bericht und stellt einen Antrag zuhanden der Regierungsstatthalterin oder des Regierungsstatthalters. Sie wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
+## § 3 Aufhebung eines Erlasses <a id="art-3"></a>
 
-[^art_2-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
+<sup>1</sup> Die Verordnung über die Adoption vom 25. September 2001[^art_3-1] wird aufgehoben.
 
-## II. Schlussbestimmungen
+[^art_3-1]: G 2001 446 (SRL Nr. 203)
 
-### § 3 <a id="art-3"></a>
+## § 4 Inkrafttreten <a id="art-4"></a>
 
-Aufhebung eines Erlasses Die Verordnung über die Adoption vom 15. Januar 1973[^art_3-1] wird aufgehoben.
+<sup>1</sup> Die Verordnung tritt am 1. Juli 2014 in Kraft. Sie ist zu veröffentlichen.
 
-[^art_3-1]: V XVIII 599 (SRL Nr. 201)
-
-### § 4 <a id="art-4"></a>
+G 2014 176
