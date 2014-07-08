@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [916.443.105](916.443.105%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20infekti%C3%B6sen%20An%C3%A4mie%20der%20Einhufer%20bei%20Equiden%E2%80%A6.md) | Verordnung des BLV vom 13. September 2010 über Massnahmen zur Bekämpfung der infektiösen Anämie der Einhufer bei Equiden aus Rumänien |  | 2010-10-01 | 2013-07-01 ([AS 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.106](916.443.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kontrolle%20der%20Ein-%20und%20Durchfuhr%20von%20Tieren%E2%80%A6%20%28EDAV-Kontrollverordnung%29.md) | Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung) |  | 2007-07-01 | 2014-06-21 ([AS 2014 1887](https://fedlex.data.admin.ch/eli/oc/2014/338)) |
 | [916.443.107](916.443.107%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Afrikanischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 9. April 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2014-04-10 | 2014-04-10 ([AS 2014 927](https://fedlex.data.admin.ch/eli/oc/2014/202)) |
+| [916.443.108](916.443.108%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 8. Juli 2014 über Massnahmen zur Verhinderung der Einschleppung der Klassischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2014-07-09 | 2014-07-09 ([AS 2014 2259](https://fedlex.data.admin.ch/eli/oc/2014/377)) |
 | [916.443.12](916.443.12%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Durchfuhr%20von%20Tieren%20aus%20Drittstaaten%20im%20Luftverkehr%20%28EDTV%29.md) | Verordnung vom 18. April 2007 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr (EDTV) | EDTV | 2007-07-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [916.443.13](916.443.13%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Durchfuhr%20von%20Tierprodukten%20aus%20Drittstaaten%20im%20Luftverkehr%20%28EDTpV%29.md) | Verordnung vom 27. August 2008 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (EDTpV) | EDTpV | 2008-10-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [916.443.14](916.443.14%20Verordnung%20%C3%BCber%20die%20Einfuhr%20von%20Heimtieren%20%28EHtV%29.md) | Verordnung vom 18. April 2007 über die Einfuhr von Heimtieren (EHtV) | EHtV | 2007-07-01 | 2013-10-01 ([AS 2013 3111](https://fedlex.data.admin.ch/eli/oc/2013/601)) |
