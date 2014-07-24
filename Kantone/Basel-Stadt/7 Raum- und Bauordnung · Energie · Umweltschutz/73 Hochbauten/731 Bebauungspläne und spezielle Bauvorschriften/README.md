@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
+![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
 
 ## Erlasse
 
@@ -90,5 +90,6 @@
 | [731.150.207.6](731.150.207.6%20Bebauungsplan%20207.6%20-%20Basel%20spezielle%20Nutzungsvorschriften%20Tierpark%20Lange%20Erlen%20%28BP%20207.6%29.md) | Bebauungsplan 207.6: Basel spezielle Nutzungsvorschriften Tierpark Lange Erlen | BP 207.6 | 2014-03-02 | 2014-03-02 |
 | [731.150.207.7](731.150.207.7%20Bebauungsplan%20207.7%20-%20Basel%20spezielle%20Nutzungsvorschriften%20Sportanlagen%20Schorenmatte%20%28BP%20207.7%29.md) | Bebauungsplan 207.7: Basel spezielle Nutzungsvorschriften Sportanlagen Schorenmatte | BP 207.7 | 2014-03-02 | 2014-03-02 |
 | [731.150.210](731.150.210%20Bebauungsplan%20210%20-%20Basel%20Aeschengraben%20%28Areal%29-Nauenstrasse-Parkweg%20%28BP%20210%29.md) | Bebauungsplan 210: Basel Aeschengraben (Areal) / Nauenstrasse / Parkweg | BP 210 | 2014-05-04 | 2014-05-04 |
+| [731.150.211](731.150.211%20Bebauungsplan%20211%20-%20Basel%20Dreispitz%20%28Depot%29-M%C3%BCnchensteinerstrasse-Walkeweg-Ir%C3%A8ne%E2%80%A6%20%28BP%20211%29.md) | Bebauungsplan 211: Basel Dreispitz (Depot) / Münchensteinerstrasse / Walkeweg / Irène Zurkinden-Platz | BP 211 | 2014-07-25 | 2014-07-25 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
