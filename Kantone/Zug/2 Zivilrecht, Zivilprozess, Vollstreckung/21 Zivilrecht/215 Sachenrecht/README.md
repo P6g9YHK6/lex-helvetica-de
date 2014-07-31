@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [215.11](215.11%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 1999-01-01 | 2011-01-01 ([ZG 30/162](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/631/pdf_file)) |
-| [215.14](215.14%20Verordnung%20%C3%BCber%20die%20amtliche%20Sch%C3%A4tzung.md) | Verordnung über die amtliche Schätzung |  | 2003-01-01 | 2007-01-01 ([ZG 28/201](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/206/pdf_file)) |
+| [215.14](215.14%20Verordnung%20%C3%BCber%20die%20amtliche%20Sch%C3%A4tzung.md) | Verordnung über die amtliche Schätzung |  | 2003-01-01 | 2014-08-01 ([ZG 2014/030](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2298/pdf_file)) |
 | [215.142](215.142%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Liegenschaftssch%C3%A4tzungen.md) | Verordnung über die Gebühren und die Entschädigung für Liegenschaftsschätzungen |  | 2003-01-01 | 2014-01-01 ([ZG 2013/080](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2263/pdf_file)) |
 | [215.23](215.23%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Verordnung betreffend die Viehverpfändung |  | 1912-01-03 | 1912-01-03 |
 | [215.313](215.313%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Grundbuchs%20mit%20elektronischer%20Datenverarbeitung%20%28EDV-Grundbuch%29.md) | Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung | EDV-Grundbuch | 1999-01-01 | 2008-01-01 |
