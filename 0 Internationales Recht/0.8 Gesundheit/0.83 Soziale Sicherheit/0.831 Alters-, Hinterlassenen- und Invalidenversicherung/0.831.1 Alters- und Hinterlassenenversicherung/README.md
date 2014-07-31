@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 102](https://img.shields.io/badge/Erlasse-102-A3261F)
+![Erlasse: 103](https://img.shields.io/badge/Erlasse-103-A3261F)
 
 ## Erlasse
 
@@ -49,6 +49,7 @@
 | [0.831.109.332.2](0.831.109.332.2%20Abkommen%20mit%20Spanien%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 13. Oktober 1969 zwischen der Schweizerischen Eidgenossenschaft und Spanien über Soziale Sicherheit (mit Schlussprotokoll) |  | 1970-09-01 | 1983-11-01 ([AS 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.332.21](0.831.109.332.21%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20%C3%BCber%20Soziale%20Sicherheit%20in%20seiner%20durch%E2%80%A6%20%281990%29.md) | Verwaltungsvereinbarung vom 19. April 1990 zur Durchführung des Abkommens über Soziale Sicherheit vom 13. Oktober 1969 in seiner durch das Zusatzabkommen vom 11. Juni 1982 geänderten Fassung zwischen der Schweiz und Spanien |  | 1990-08-01 | 1990-08-01 ([AS 1990 1273](https://fedlex.data.admin.ch/eli/oc/1990/1273_1273_1273)) |
 | [0.831.109.336.1](0.831.109.336.1%20Abkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20soziale%20Sicherheit%20%282012%29.md) | Abkommen vom 3. Dezember 2012 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über soziale Sicherheit |  | 2014-08-01 | 2014-08-01 ([AS 2014 2267](https://fedlex.data.admin.ch/eli/oc/2014/380)) |
+| [0.831.109.336.11](0.831.109.336.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%E2%80%A6%20%282012%29.md) | Verwaltungsvereinbarung vom 3. Dezember 2012 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über Soziale Sicherheit |  | 2014-08-01 | 2014-08-01 ([AS 2014 2285](https://fedlex.data.admin.ch/eli/oc/2014/382)) |
 | [0.831.109.345.1](0.831.109.345.1%20Abkommen%20mit%20der%20Republik%20Finnland%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 28. Juni 1985 zwischen der Schweizerischen Eidgenossenschaft und der Republik Finnland über Soziale Sicherheit (mit Schlussprotokoll) |  | 1986-10-01 | 1986-10-01 ([AS 1986 1537](https://fedlex.data.admin.ch/eli/oc/1986/1537_1537_1537)) |
 | [0.831.109.345.11](0.831.109.345.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Finnland%20%C3%BCber%20Soziale%E2%80%A6%20%281985%29.md) | Verwaltungsvereinbarung vom 28. Juni 1985 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Republik Finnland über Soziale Sicherheit vom 28. Juni 1985 |  | 1986-10-01 | 1986-10-01 ([AS 1986 1556](https://fedlex.data.admin.ch/eli/oc/1986/1556_1556_1556)) |
 | [0.831.109.349.1](0.831.109.349.1%20Abkommen%20mit%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 3. Juli 1975 zwischen der Schweizerischen Eidgenossenschaft und der Französischen Republik über Soziale Sicherheit (mit Schlussprotokoll) |  | 1976-11-01 | 1976-11-01 ([AS 1976 2060](https://fedlex.data.admin.ch/eli/oc/1976/2060_2060_2060)) |
