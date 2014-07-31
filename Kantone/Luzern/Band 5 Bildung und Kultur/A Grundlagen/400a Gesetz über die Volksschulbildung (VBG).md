@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2014-07-01"
+version_date: "2014-08-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 400a Gesetz über die Volksschulbildung 
 
-## vom 22. März 1999* (Stand 1. Juli 2014)
+## vom 22. März 1999* (Stand 1. August 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_juli_2014-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_august_2014-1],
 
 beschliesst:
 
-[^vom_22_märz_1999_stand_1_juli_2014-1]: GR 1997 1383
+[^vom_22_märz_1999_stand_1_august_2014-1]: GR 1997 1383
 
 ## I. Allgemeines
 
@@ -342,6 +342,10 @@ Kommunales Volksschulangebot der Gemeinde Die Gemeinden legen das zum Erreichen 
 <sup>2</sup> Der Unterricht umfasst obligatorische und fakultative Angebote.
 
 <sup>3</sup> Der Religionsunterricht wird auch als Bekenntnisunterricht in der Regel im Rahmen der Unterrichtszeiten erteilt, wofür die Schulleitung nach Möglichkeit Zeit und Räume zur Verfügung stellt.
+
+<sup>4</sup> Im Kindergarten werden Mundart und Hochdeutsch gleichwertig gefördert.[^art_34-1]
+
+[^art_34-1]: Eingefügt durch Änderung vom 11. März 2013, in Kraft seit dem 1. August 2014 (G 2013 641).
 
 ### § 35 Schulkreise und Schulorte <a id="art-35"></a>
 
@@ -707,4 +711,4 @@ schulische Dienste (Besuch nach Bedarf)
 
 schul- und familienergänzende Tagesstrukturen (Besuch nach Bedarf)
 
-<sup>33</sup> Aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
+<sup>34</sup> Aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
