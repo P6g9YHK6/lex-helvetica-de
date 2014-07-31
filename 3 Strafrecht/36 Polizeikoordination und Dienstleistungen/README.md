@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [360](360%20Bundesgesetz%20%C3%BCber%20kriminalpolizeiliche%20Zentralstellen%20des%20Bundes%20%28ZentG%29.md) | Bundesgesetz über kriminalpolizeiliche Zentralstellen des Bundes (ZentG) | ZentG | 1995-03-15 | 2011-01-01 ([AS 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
 | [360.1](360.1%20Verordnung%20%C3%BCber%20die%20Wahrnehmung%20kriminalpolizeilicher%20Aufgaben%20im%20Bundesamt%20f%C3%BCr%20Polizei.md) | Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei |  | 2002-01-01 | 2009-01-01 ([AS 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [360.2](360.2%20Verordnung%20%C3%BCber%20das%20Informationssystem%20der%20Bundeskriminalpolizei%20%28JANUS-Verordnung%29.md) | Verordnung über das Informationssystem der Bundeskriminalpolizei (JANUS-Verordnung) | JANUS-Verordnung | 2008-12-05 | 2013-01-01 ([AS 2012 6731](https://fedlex.data.admin.ch/eli/oc/2012/815)) |
+| [360.4](360.4%20Vereinbarung%20%C3%BCber%20den%20nationalen%20Betrieb%20gemeinsamer%20Polizei-%20und%20Zollkooperationszentren%20%28CCPD%29%E2%80%A6.md) | Vereinbarung vom 2. April 2014 über den nationalen Betrieb gemeinsamer Polizei- und Zollkooperationszentren (CCPD) in Genf und Chiasso |  | 2014-08-01 | 2014-08-01 ([AS 2014 1863](https://fedlex.data.admin.ch/eli/oc/2014/333)) |
 | [361](361%20Bundesgesetz%20%C3%BCber%20die%20polizeilichen%20Informationssysteme%20des%20Bundes%20%28BPI%29.md) | Bundesgesetz vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes (BPI) | BPI | 2008-12-05 | 2013-01-01 ([AS 2012 7501](https://fedlex.data.admin.ch/eli/oc/2012/901)) |
 | [361.0](361.0%20Verordnung%20%C3%BCber%20das%20automatisierte%20Polizeifahndungssystem%20%28RIPOL-Verordnung%29.md) | Verordnung vom 15. Oktober 2008 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung) |  | 2008-12-05 | 2011-04-01 ([AS 2011 1031](https://fedlex.data.admin.ch/eli/oc/2011/155)) |
 | [361.2](361.2%20Verordnung%20%C3%BCber%20das%20informatisierte%20Personennachweis%2C%20Aktennachweis%E2%80%A6%20%28IPAS-Verordnung%29.md) | Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung) |  | 2008-12-05 | 2013-01-01 ([AS 2012 6731](https://fedlex.data.admin.ch/eli/oc/2012/815)) |
