@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [131.1](131.1%20Gesetz%20%C3%BCber%20die%20Gemeinden%20%28GemG%29.md) | Gesetz über die Gemeinden | GemG | 2006-01-01 | 2011-01-01 |
+| [131.1](131.1%20Gesetz%20%C3%BCber%20die%20Gemeinden%20%28GemG%29.md) | Gesetz über die Gemeinden | GemG | 2006-01-01 | 2014-08-01 |
 | [131.2](131.2%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20das%20Rechnungswesen%20der%20Gemeinden.md) | Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden |  | 2000-06-01 | 2014-01-01 |
 | [131.21](131.21%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20das%20Rechnungswesen%20der%20Gemeinden.md) | Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden |  | 2013-06-01 | 2013-06-01 |
 | [131.4](131.4%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Gemeindearchive.md) | Verordnung des Regierungsrates über die Gemeindearchive |  | 1992-05-12 | 1992-06-01 |
