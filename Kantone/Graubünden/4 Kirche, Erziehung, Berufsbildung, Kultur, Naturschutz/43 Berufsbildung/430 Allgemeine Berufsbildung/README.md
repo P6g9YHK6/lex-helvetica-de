@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [430.000](430.000%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20und%20weiterf%C3%BChrende%20Bildungsangebote%20%28BwBG%29.md) | Gesetz über die Berufsbildung und weiterführende Bildungsangebote | BwBG | 2004-08-15 | 2012-12-01 ([GR 2012-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2608/pdf_file)) |
+| [430.000](430.000%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20und%20weiterf%C3%BChrende%20Bildungsangebote%20%28BwBG%29.md) | Gesetz über die Berufsbildung und weiterführende Bildungsangebote | BwBG | 2004-08-15 | 2014-08-01 ([GR 2014-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2878/pdf_file)) |
 | [430.100](430.100%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20und%20weiterf%C3%BChrende%20Bildungsangebote%20%28BwBGV%29.md) | Verordnung über die Berufsbildung und weiterführende Bildungsangebote | BwBGV | 2005-01-01 | 2009-01-01 |
 | [430.150](430.150%20Verordnung%20%C3%BCber%20die%20Subventionierung%20von%20Bauten%20in%20der%20Berufsbildung%E2%80%A6%20%28Bauverordnung%20BwBG%29.md) | Verordnung über die Subventionierung von Bauten in der Berufsbildung, in weiterführenden Bildungsangeboten und an Hochschulen | Bauverordnung BwBG | 2012-08-01 | 2012-08-01 ([GR 2012-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2566/pdf_file)) |
 | [430.180](430.180%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Amt%20f%C3%BCr%20Berufsbildung%20%28GebVAFB%29.md) | Gebührenverordnung für das Amt für Berufsbildung | GebVAFB | 2008-01-01 | 2008-01-01 ([GR 2008-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1753/pdf_file)) |
