@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2014-07-01"
+version_date: "2014-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 52 Verordnung zum Personalgesetz (Personalverordnung) 
 
-## vom 24. September 2002* (Stand 1. Juli 2014)
+## vom 24. September 2002* (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_juli_2014-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_juli_2014-2],[^vom_24_september_2002_stand_1_juli_2014-3] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_august_201-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_august_201-2],[^vom_24_september_2002_stand_1_august_201-3] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_juli_2014-1]: SRL Nr. 51
-[^vom_24_september_2002_stand_1_juli_2014-2]: SRL Nr. 38
-[^vom_24_september_2002_stand_1_juli_2014-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316). 
+[^vom_24_september_2002_stand_1_august_201-1]: SRL Nr. 51
+[^vom_24_september_2002_stand_1_august_201-2]: SRL Nr. 38
+[^vom_24_september_2002_stand_1_august_201-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316). 
 
 ## I. Allgemeine Bestimmungen
 
@@ -255,7 +255,7 @@ Arbeitsunfähigkeit Ganz oder teilweise arbeitsunfähig ist, wer infolge Krankhe
 
 <sup>3</sup> In der Probezeit wird die Besoldung während eines Monats fortbezahlt.
 
-<sup>4</sup> Für die Berechnung der Besoldung ist die tägliche Soll-Arbeitszeit und bei wiederholt wechselndem Beschäftigungsgrad die durchschnittliche Besoldung während der letzten zwölf Monaten massgebend. 10
+<sup>4</sup> Für die Berechnung der Besoldung ist die tägliche Soll-Arbeitszeit und bei wiederholt wechselndem Beschäftigungsgrad die durchschnittliche Besoldung während der letzten zwölf Monate massgebend. 10
 
 #### § 24 Entschädigung bei dauernder Arbeitsunfähigkeit <a id="art-24"></a>
 
@@ -865,33 +865,33 @@ Anhang 1[^art_89-1]
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
 - Lehrpersonen für den Kindergarten 29 Lektionen zu 45 Minuten
-- Lehrpersonen für die Primarstufe (inkl. 29 Lektionen zu 45 Minuten Lehrpersonen für die Kleinklassen und Sonderschulen)
-- Lehrpersonen für die Sekundarstufe I (inkl. 28 Lektionen zu 45 Minuten Lehrpersonen für die Werk- und Sonderschulen)
-- Lehrpersonen für die Fächer Technisches 29 Lektionen zu 45 Minuten[^a_volksschulen-1] Gestalten, Hauswirtschaft und Sport
-- ...[^a_volksschulen-2]
-- Lehrpersonen in Gruppen- und Einzelunterricht 29 Lektionen zu 45 Minuten[^a_volksschulen-3]
-- Lehrpersonen für Integrative Förderung auf 29 Lektionen zu 45 Minuten[^a_volksschulen-4] Primar- und Kindergartenstufe
-- Lehrpersonen für Integrative Förderung auf 28 Lektionen zu 45 Minuten[^a_volksschulen-5] Sekundarstufe I
-- Lehrpersonen für die Musikschule 28 Lektionen zu 60 Minuten[^a_volksschulen-6]
-- Lehrpersonen für Musik und Bewegung 29 Lektionen zu 45 Minuten[^a_volksschulen-7]
-- Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.[^a_volksschulen-8]
+- Lehrpersonen für die Primarschule 29 Lektionen zu 45 Minuten[^a_volksschulen-1] (inkl. Lehrpersonen für die Sonderschulen)
+- Lehrpersonen für die Sekundarschule 28 Lektionen zu 45 Minuten[^a_volksschulen-2] (inkl. Lehrpersonen für die Sonderschulen)
+- Lehrpersonen für die Fächer Technisches 29 Lektionen zu 45 Minuten[^a_volksschulen-3] Gestalten, Hauswirtschaft und Sport
+- ...[^a_volksschulen-4]
+- Lehrpersonen in Gruppen- und Einzelunterricht 29 Lektionen zu 45 Minuten[^a_volksschulen-5]
+- Lehrpersonen für Integrative Förderung 29 Lektionen zu 45 Minuten[^a_volksschulen-6] im Kindergarten und in der Primarschule
+- Lehrpersonen für Integrative Förderung 28 Lektionen zu 45 Minuten[^a_volksschulen-7] in der Sekundarschule
+- Lehrpersonen für die Musikschule 28 Lektionen zu 60 Minuten[^a_volksschulen-8]
+- Lehrpersonen für Musik und Bewegung 29 Lektionen zu 45 Minuten[^a_volksschulen-9]
+- Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.[^a_volksschulen-10] 34
 
-Entlastung für Klassenlehrpersonen der 5. und der 6. 2 Lektionen pro Woche[^a_volksschulen-9] Primarklassen und der Sekundarklassen des Niveaus C 34
-
-Entlastung für die übrigen Klassenlehrpersonen 1 Lektion pro Woche[^a_volksschulen-10]
+Entlastung für Klassenlehrpersonen des Kindergartens, 2 Lektionen pro Woche[^a_volksschulen-11] der 5. und 6. Primarklasse sowie der Sekundarschule 1 Lektion pro Woche[^a_volksschulen-12] Entlastung für die übrigen Klassenlehrpersonen
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-[^a_volksschulen-1]: Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).
-[^a_volksschulen-2]: Aufgehoben durch Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).
-[^a_volksschulen-3]: Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
-[^a_volksschulen-4]: Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
-[^a_volksschulen-5]: Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
-[^a_volksschulen-6]: Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
-[^a_volksschulen-7]: Eingefügt durch Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
-[^a_volksschulen-8]: Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bisherige 8. Strich zum 10. Strich. 
-[^a_volksschulen-9]: Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
-[^a_volksschulen-10]: Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
+[^a_volksschulen-1]: Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
+[^a_volksschulen-2]: Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
+[^a_volksschulen-3]: Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).
+[^a_volksschulen-4]: Aufgehoben durch Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).
+[^a_volksschulen-5]: Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
+[^a_volksschulen-6]: Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
+[^a_volksschulen-7]: Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
+[^a_volksschulen-8]: Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+[^a_volksschulen-9]: Eingefügt durch Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
+[^a_volksschulen-10]: Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bisherige 8. Strich zum 10. Strich. 
+[^a_volksschulen-11]: Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
+[^a_volksschulen-12]: Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
 
 ## B. Kantonale Schulen der Sekundarstufe I[^b_kantonale_schulen_der_sekundarstufe_i_-1]
 
@@ -911,19 +911,19 @@ Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhal
 
 [^b_kantonale_schulen_der_sekundarstufe_i_-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
-## C. Brückenangebote[^c_brückenangebote_69-1]
+## C. Brückenangebote[^c_brückenangebote_71-1]
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 
-- Lehrpersonen für den Unterricht in 28 Lektionen zu 45 Minuten Brückenangeboten
+- Lehrpersonen für den Unterricht in 28 Lektionen zu 45 Minuten Brückenangeboten 35
 
 Entlastung für
 
-- Klassenlehrpersonen an Brückenangeboten – kombinierte Angebote <sup>1</sup>/<sup>4</sup> Lektion pro Woche und Klasse – schulische Angebote 1 Lektion pro Woche und Klasse 35
+- Klassenlehrpersonen an Brückenangeboten – kombinierte Angebote <sup>1</sup>/<sup>4</sup> Lektion pro Woche und Klasse – schulische Angebote 1 Lektion pro Woche und Klasse
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-[^c_brückenangebote_69-1]: Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
+[^c_brückenangebote_71-1]: Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
 ## D. Kantonale Schulen der Sekundarstufe II[^d_kantonale_schulen_der_sekundarstufe_ii-1]
 
@@ -944,9 +944,9 @@ Entlastung für
 - Klassenlehrpersonen an Fachmittelschulen <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse
 - Klassenlehrpersonen an Obergymnasien 1 Lektion pro Woche und Klasse (3. Klasse)
 - Klassenlehrpersonen an Obergymnasien <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse (4. bis 6. Klasse)
-- Klassenlehrpersonen an Kurzzeitgymnasien <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse[^d_kantonale_schulen_der_sekundarstufe_ii-2] (2. bis 4. Klasse)
+- Klassenlehrpersonen an Kurzzeitgymnasien <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse[^d_kantonale_schulen_der_sekundarstufe_ii-2] (2. bis 4. Klasse) 36
 
-Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest. 36
+Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
 [^d_kantonale_schulen_der_sekundarstufe_ii-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 [^d_kantonale_schulen_der_sekundarstufe_ii-2]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2012 377).
@@ -965,7 +965,7 @@ Anhang 2
 
 ## Entlastungen an kantonalen Schulen (§ 80)
 
-## A. Kantonsschulen[^a_kantonsschulen_72-1]
+## A. Kantonsschulen[^a_kantonsschulen_74-1]
 
 Schulleitungen an Kantonsschulen:
 
@@ -1008,31 +1008,34 @@ Abteilungsleiterinnen und -leiter, Fachvorstände:
 
 Die Entlastung wird im Einzelfall von der Schulleitung festgelegt. 38
 
-[^a_kantonsschulen_72-1]: Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 
+[^a_kantonsschulen_74-1]: Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 
 
-## B. Berufsschulen
+## B.[^b_75_berufsschulen-1] Berufsschulen
 
 Entlastungspool an Berufsschulen:
 
 Die Basisentlastung beträgt pro Vollzeitpensum
 
-| – an der Berufsschule mit bis zu 10 Vollzeitpensen | 2 | Lektionen |
+| – an der Berufsschule mit bis zu 10 Vollzeitpensen | 1,8 | Lektionen |
 |---|---|---|
-| – an der Berufsschule mit 11 bis 20 Vollzeitpensen | 1,8 | Lektionen |
-| – an der Berufsschule mit 21 bis 30 Vollzeitpensen | 1,6 | Lektionen |
-| – an der Berufsschule mit 31 bis 40 Vollzeitpensen | 1,5 | Lektionen |
-| – an der Berufsschule mit 41 bis 50 Vollzeitpensen | 1,4 | Lektionen |
-| – an der Berufsschule mit über 50 Vollzeitpensen | 1,3 | Lektionen |
+| – an der Berufsschule mit 11 bis 20 Vollzeitpensen | 1,6 | Lektionen |
+| – an der Berufsschule mit 21 bis 30 Vollzeitpensen | 1,5 | Lektionen |
+| – an der Berufsschule mit 31 bis 40 Vollzeitpensen | 1,4 | Lektionen |
+| – an der Berufsschule mit 41 bis 50 Vollzeitpensen | 1,3 | Lektionen |
+| – an der Berufsschule mit über 50 Vollzeitpensen | 1,2 | Lektionen |
 
 Die Zusatzentlastung beträgt pro Lehrperson
 
-| – an der Berufsschule mit bis zu 30 Lehrpersonen | 0,3 | Lektionen |
+- an der Berufsschule mit bis zu 30 Lehrpersonen 0,25 Lektionen
+
+| – an der Berufsschule mit über 30 Lehrpersonen | 0,2 | Lektionen |
 |---|---|---|
-| – an der Berufsschule mit über 30 Lehrpersonen | 0,25 Lektionen |
 
 Bei der Berechnung der Basisentlastung entspricht ein Vollzeitpensum 25 Pflichtlektionen.
 
 Die Schulleitung ist für die Verwendung des Entlastungspools verantwortlich.
+
+[^b_75_berufsschulen-1]: Fassung von Abschnitt B gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2014 (G 2012 377). 
 
 ## Entlastungen an Volksschulen (§ 80)
 
