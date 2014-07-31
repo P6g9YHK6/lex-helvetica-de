@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [IV B/4/10](IV%20B-4-10%20Promotionsreglement%20f%C3%BCr%20die%20Unter-%2C%20Mittel-%20und%20Oberstufe%20des%20Gymnasiums%20der%20Kantonsschule.md) | Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule |  | 2002-08-01 | 2013-08-01 |
-| [IV B/4/11](IV%20B-4-11%20Reglement%20f%C3%BCr%20die%20Abschlusspr%C3%BCfung%20an%20der%20Fachmittelschule%20Glarus.md) | Reglement für die Abschlussprüfung an der Fachmittelschule Glarus |  | 2004-08-01 | 2004-08-01 |
+| [IV B/4/11](IV%20B-4-11%20Reglement%20f%C3%BCr%20die%20Abschlusspr%C3%BCfung%20an%20der%20Fachmittelschule%20Glarus.md) | Reglement für die Abschlussprüfung an der Fachmittelschule Glarus |  | 2004-08-01 | 2014-08-01 |
 | [IV B/4/2](IV%20B-4-2%20Schulordnung%20der%20Kantonsschule%20%282002%29.md) | Schulordnung der Kantonsschule |  | 2002-08-01 | - |
 | [IV B/4/2](IV%20B-4-2%20Schulordnung%20der%20Kantonsschule%20%28Reglement%20Gymnasium%2C%20RGym%29.md) | Schulordnung der Kantonsschule | Reglement Gymnasium, RGym | 2006-04-01 | 2006-04-01 ([GL SBE 2019 26](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/363/pdf_file)) |
 | [IV B/4/4](IV%20B-4-4%20Aufnahmereglement%20der%20Kantonsschule.md) | Aufnahmereglement der Kantonsschule |  | 2005-01-01 | 2013-08-01 |
