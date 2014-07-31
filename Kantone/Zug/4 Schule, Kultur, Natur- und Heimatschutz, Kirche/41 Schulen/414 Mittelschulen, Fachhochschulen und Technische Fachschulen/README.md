@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [414.161](414.161%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Menzingen.md) | Disziplinarordnung für die Kantonsschule Menzingen |  | 2005-01-21 | 2014-08-01 |
 | [414.162](414.162%20Absenzenordnung%20f%C3%BCr%20die%20Kantonsschule%20Menzingen.md) | Absenzenordnung für die Kantonsschule Menzingen |  | 2013-08-01 | 2014-08-01 |
 | [414.163](414.163%20Absenzenordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Absenzenordnung für die Kantonsschule Zug |  | 2010-08-01 | 2010-08-01 |
+| [414.17](414.17%20Disziplinarordnung%20f%C3%BCr%20die%20kantonalen%20Gymnasien%2C%20die%20Fachmittelschule%E2%80%A6.md) | Disziplinarordnung für die kantonalen Gymnasien, die Fachmittelschule und die Wirtschaftsmittelschule |  | 2014-08-01 | 2014-08-01 ([ZG 2014/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2309/pdf_file)) |
 | [414.185](414.185%20Reglement%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Reglement über die Brückenangebote |  | 2010-05-01 | 2012-08-01 ([ZG 31/149](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/694/pdf_file)) |
 | [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2010-10-30 |
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2013-08-01 ([ZG 2013/054](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2236/pdf_file)) |
