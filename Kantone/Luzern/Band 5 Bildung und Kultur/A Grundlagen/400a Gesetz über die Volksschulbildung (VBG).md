@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2014-07-01"
+version_date: "2014-08-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 400a Gesetz über die Volksschulbildung 
 
-## vom 22. März 1999* (Stand 1. Juli 2014)
+## vom 22. März 1999* (Stand 1. August 2014)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_juli_2014-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^vom_22_märz_1999_stand_1_august_2014-1],
 
 beschliesst:
 
-[^vom_22_märz_1999_stand_1_juli_2014-1]: GR 1997 1383
+[^vom_22_märz_1999_stand_1_august_2014-1]: GR 1997 1383
 
 ## I. Allgemeines
 
@@ -397,6 +397,10 @@ Trägerschaft
 
 <sup>3</sup> Der Religionsunterricht wird auch als Bekenntnisunterricht in der Regel im Rahmen der Unterrichtszeiten erteilt, wofür die Schulleitung nach Möglichkeit Zeit und Räume zur Verfügung stellt.
 
+<sup>4</sup> Im Kindergarten werden Mundart und Hochdeutsch gleichwertig gefördert.[^art_34-1]
+
+[^art_34-1]: Eingefügt durch Änderung vom 11. März 2013, in Kraft seit dem 1. August 2014 (G 2013 641).
+
 ### 13
 
 #### § 35 <a id="art-35"></a>
@@ -472,9 +476,9 @@ Zuständige Dienststelle
 
 [^art_39-1]: Fassung gemäss Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
 
-## §§ 40–42[^40_4231-1]
+## §§ 40–42[^40_4232-1]
 
-[^40_4231-1]: Aufgehoben durch Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
+[^40_4232-1]: Aufgehoben durch Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
 
 ### § 43[^art_43-1] <a id="art-43"></a>
 
@@ -508,21 +512,19 @@ Der Gemeinderat und die Schulpflege arbeiten eng zusammen.
 
 17
 
-g. überprüft die Tätigkeit der Schulleitung, die Qualität der Aufgabenerfüllung und die Zusammenarbeit an der Schule, h. verfügt über die von den Stimmberechtigten bewilligten Betriebsmittel der laufenden Rechnung und teilt diese auf Antrag der Schulleitung auf die Schulen auf, i. sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde aufhalten, die Schule besuchen, k. nimmt weitere von der Gemeinde übertragene Aufgaben wahr, l. sorgt für ihre Aus- und Weiterbildung.<sup>36</sup>
+g. überprüft die Tätigkeit der Schulleitung, die Qualität der Aufgabenerfüllung und die Zusammenarbeit an der Schule, h. verfügt über die von den Stimmberechtigten bewilligten Betriebsmittel der laufenden Rechnung und teilt diese auf Antrag der Schulleitung auf die Schulen auf, i. sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde aufhalten, die Schule besuchen, k. nimmt weitere von der Gemeinde übertragene Aufgaben wahr, l. sorgt für ihre Aus- und Weiterbildung.<sup>37</sup>
 
-<sup>3</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in Reglementen oder Verordnungen geregelt.<sup>37</sup>
+<sup>3</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in Reglementen oder Verordnungen geregelt.<sup>38</sup>
 
 #### § 48 <a id="art-48"></a>
 
 Schulleitung
 
-<sup>1</sup> Die Schulleitung ist für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule verantwortlich.<sup>38</sup>
+<sup>1</sup> Die Schulleitung ist für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule verantwortlich.<sup>39</sup>
 
-<sup>2</sup> Die Schulleitung a. plant und gestaltet die Angebote der Schule und fördert deren Entwicklung, b. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit, c. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen, d. ist verantwortlich für die Beurteilung der Lehrpersonen, e. vertritt die Schule gegen aussen und sucht die Zusammenarbeit mit Institutionen ausserhalb der Schule und mit den Erziehungsberechtigten, f. nimmt weitere von der Schulpflege übertragene Aufgaben wahr, g. bildet sich aus und weiter.<sup>39</sup>
+<sup>2</sup> Die Schulleitung a. plant und gestaltet die Angebote der Schule und fördert deren Entwicklung, b. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit, c. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen, d. ist verantwortlich für die Beurteilung der Lehrpersonen, e. vertritt die Schule gegen aussen und sucht die Zusammenarbeit mit Institutionen ausserhalb der Schule und mit den Erziehungsberechtigten, f. nimmt weitere von der Schulpflege übertragene Aufgaben wahr, g. bildet sich aus und weiter.<sup>40</sup>
 
-<sup>3</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen geregelt.<sup>40</sup>
-
-<sup>36</sup> <sup>Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde</sup> ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
+<sup>3</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen geregelt.<sup>41</sup>
 
 <sup>37</sup> <sup>Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde</sup> ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
 
@@ -530,7 +532,9 @@ Schulleitung
 
 <sup>39</sup> <sup>Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde</sup> ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
 
-<sup>40</sup> <sup>Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde</sup> ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3. 18
+<sup>40</sup> <sup>Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde</sup> ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
+
+<sup>41</sup> <sup>Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde</sup> ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3. 18
 
 ## X. Zusammenarbeit zwischen Kanton und Gemeinden 
 
@@ -639,9 +643,9 @@ Kostentragung
 
 <sup>2</sup> Die Benützung der schulischen Dienste ist grundsätzlich unentgeltlich.
 
-<sup>3</sup> Der Kanton und die Gemeinden legen in ihrem Bereich die Kostenbeteiligung der Erziehungsberechtigten für die schul- und familienergänzenden Tagesstrukturen, für die weiteren fakultativen Schulangebote, für die Materialien, für besondere Schulveranstaltungen und Dienstleistungen sowie für die Benützung von Infrastrukturen fest. Bei der Beteiligung an den eigentlichen Betreuungskosten der schul- und familienergänzenden Tagesstrukturen sind die finanziellen Verhältnisse der Erziehungsberechtigten zu berücksichtigen.<sup>45</sup>
+<sup>3</sup> Der Kanton und die Gemeinden legen in ihrem Bereich die Kostenbeteiligung der Erziehungsberechtigten für die schul- und familienergänzenden Tagesstrukturen, für die weiteren fakultativen Schulangebote, für die Materialien, für besondere Schulveranstaltungen und Dienstleistungen sowie für die Benützung von Infrastrukturen fest. Bei der Beteiligung an den eigentlichen Betreuungskosten der schul- und familienergänzenden Tagesstrukturen sind die finanziellen Verhältnisse der Erziehungsberechtigten zu berücksichtigen.<sup>46</sup>
 
-<sup>4</sup> Der Regierungsrat und die Gemeinderäte erlassen die Gebührentarife in ihren Zuständigkeitsbereichen.<sup>46</sup>
+<sup>4</sup> Der Regierungsrat und die Gemeinderäte erlassen die Gebührentarife in ihren Zuständigkeitsbereichen.<sup>47</sup>
 
 ### § 61 <a id="art-61"></a>
 
@@ -649,29 +653,29 @@ Abgeltung zwischen Gemeinden
 
 <sup>1</sup> Für Lernende, die das kommunale Volksschulangebot (Kindergarten- und Primarstufe) ausserhalb des Primarschulkreises besuchen, entrichten die Wohnortsgemeinden den Standortgemeinden Beiträge, die untereinander vereinbart werden.
 
-<sup>2</sup> Für den Besuch von regionalen Schulzentren der Sekundarstufe I, von Förderangeboten und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern Beiträge, die untereinander vereinbart werden.<sup>47</sup>
+<sup>2</sup> Für den Besuch von regionalen Schulzentren der Sekundarstufe I, von Förderangeboten und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern Beiträge, die untereinander vereinbart werden.<sup>48</sup>
 
 <sup>3</sup> Der Regierungsrat legt die Höhe der Abgeltung fest, sofern sich die Wohnortsgemeinde und die Standortgemeinde oder die Träger der Förderangebote und der schulischen Dienste nicht einigen können.
 
-<sup>4</sup> An die Kosten der Sonderschulung gemäss § 7 entrichten die Gemeinden Beiträge im Umfang von 50 Prozent der Betriebskosten. Die Beiträge werden von der Gesamtheit der Gemeinden nach Massgabe der Einwohnerzahl getragen.<sup>48</sup>
+<sup>4</sup> An die Kosten der Sonderschulung gemäss § 7 entrichten die Gemeinden Beiträge im Umfang von 50 Prozent der Betriebskosten. Die Beiträge werden von der Gesamtheit der Gemeinden nach Massgabe der Einwohnerzahl getragen.<sup>49</sup>
 
-### § 62<sup>49</sup> <a id="art-6249"></a>
+### § 62<sup>50</sup> <a id="art-6250"></a>
 
 Kantonsbeiträge
 
-<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 25 Prozent der gesamten im Kanton entstehenden Betriebskosten.<sup>50</sup>
+<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 25 Prozent der gesamten im Kanton entstehenden Betriebskosten.<sup>51</sup>
 
-<sup>45</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup>
+<sup>46</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup>
 
-<sup>46</sup> <sup>Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar</sup> 2003 (G 2002 257).
+<sup>47</sup> <sup>Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar</sup> 2003 (G 2002 257).
 
-<sup>47</sup> <sup>Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde</sup> Absatz 2 neu gefasst und Absatz 4 eingefügt.
+<sup>48</sup> <sup>Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde</sup> Absatz 2 neu gefasst und Absatz 4 eingefügt.
 
-<sup>48</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup>
+<sup>49</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup>
 
-<sup>49</sup> <sup>Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar</sup> 2003 (G 2002 257).
+<sup>50</sup> <sup>Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar</sup> 2003 (G 2002 257).
 
-<sup>50</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup> 22
+<sup>51</sup> <sup>Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).</sup> 22
 
 <sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-Kopf- Beiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule und der Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen.[^art_62-1]
 
