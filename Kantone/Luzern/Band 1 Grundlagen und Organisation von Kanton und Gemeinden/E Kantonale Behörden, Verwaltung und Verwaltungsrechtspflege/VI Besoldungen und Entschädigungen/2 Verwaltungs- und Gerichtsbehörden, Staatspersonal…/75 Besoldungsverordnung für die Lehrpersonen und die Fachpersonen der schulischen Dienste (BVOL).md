@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2014-01-01"
+version_date: "2014-08-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 75 Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste 
 
-## vom 17. Juni 2005* (Stand 1. Januar 2014)
+## vom 17. Juni 2005* (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_17_juni_2005_stand_1_januar_2014-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^vom_17_juni_2005_stand_1_januar_2014-2],[^vom_17_juni_2005_stand_1_januar_2014-3] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_17_juni_2005_stand_1_august_2014-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^vom_17_juni_2005_stand_1_august_2014-2],[^vom_17_juni_2005_stand_1_august_2014-3] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_17_juni_2005_stand_1_januar_2014-1]: SRL Nr. 51
-[^vom_17_juni_2005_stand_1_januar_2014-2]: SRL Nr. 74
-[^vom_17_juni_2005_stand_1_januar_2014-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
+[^vom_17_juni_2005_stand_1_august_2014-1]: SRL Nr. 51
+[^vom_17_juni_2005_stand_1_august_2014-2]: SRL Nr. 74
+[^vom_17_juni_2005_stand_1_august_2014-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
 
 ## I. Allgemeines
 
@@ -949,7 +949,7 @@ Die Funktionszulagen betragen für:
 
 | Sonderfunktionen an Kantonsschulen | pro Klasse und Jahr | Fr. 1410.– |
 |---|---|---|
-| Sonderfunktionen an Berufsfachschulen | pro Klasse und Jahr | Fr.   705.– |
+| Sonderfunktionen an Berufsfachschulen | pro Klasse und Jahr | Fr.   635.–[^b_kantonale_schulen72-2] |
 
 Die Schulleitung ist für die Verwendung dieser Mittel verantwortlich. Es sind darin alle schulbezogenen Funktionszulagen für Sonderfunktionen enthalten.
 
@@ -957,10 +957,11 @@ Der Wert dieser Funktionszulagen entspricht dem Stand im Jahr 2011. Sie erhöhen
 
 Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter: Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht zugemutet werden kann. Die Dienststelle Personal erlässt Weisungen.
 
-Kurzzeit-Stellvertretungen: Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.[^b_kantonale_schulen72-2] 29
+Kurzzeit-Stellvertretungen: Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.[^b_kantonale_schulen72-3] 29
 
-Stütz- und Freikurse Sekundarstufe II: Für Stütz- und Freikurse auf der Sekundarstufe II beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.[^b_kantonale_schulen72-3]
+Stütz- und Freikurse Sekundarstufe II: Für Stütz- und Freikurse auf der Sekundarstufe II beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.[^b_kantonale_schulen72-4]
 
 [^b_kantonale_schulen72-1]: Fassung von Abschnitt B gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
-[^b_kantonale_schulen72-2]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
+[^b_kantonale_schulen72-2]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2014 (G 2012 382).
 [^b_kantonale_schulen72-3]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
+[^b_kantonale_schulen72-4]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
