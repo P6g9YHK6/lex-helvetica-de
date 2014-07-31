@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
+![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
 
 ## Erlasse
 
@@ -32,6 +32,7 @@
 | [540k](540k%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABForensics%C2%BB%20an%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatslehrgang «Forensics» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics der Universität Luzern); CAS Forensics |  | 2014-01-01 | 2014-01-01 ([LU 2013-70](https://srl.lu.ch/api/de/change_documents/file_dictionaries/77/pdf_file)) |
 | [540l](540l%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABWirtschaftsstrafrecht%C2%BB%20an%20der%20Rechtswissenschaftlichen%E2%80%A6.md) | Reglement über den Zertifikatslehrgang «Wirtschaftsstrafrecht» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Wirtschaftsstrafrecht der Universität Luzern); CAS WISTRA |  | 2014-01-01 | 2014-01-01 ([LU 2013-71](https://srl.lu.ch/api/de/change_documents/file_dictionaries/78/pdf_file)) |
 | [540m](540m%20Reglement%20%C3%BCber%20das%20Programm%20Master%20of%20Advanced%20Studies%20%C2%ABForensics%C2%BB%20an%20der%20Rechtswissenschaftlichen%E2%80%A6.md) | Reglement über das Programm Master of Advanced Studies «Forensics» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Master of Advanced Studies [MAS] in Forensics der Universität Luzern); MAS Forensics |  | 2014-01-01 | 2014-01-01 ([LU 2013-72](https://srl.lu.ch/api/de/change_documents/file_dictionaries/79/pdf_file)) |
+| [540n](540n%20Reglement%20%C3%BCber%20den%20CAS-Zertifikatslehrgang%20%C2%ABRecht%2C%20Unternehmensf%C3%BChrung%20und%20Leadership%E2%80%A6.md) | Reglement über den CAS-Zertifikatslehrgang «Recht, Unternehmensführung und Leadership im Gesundheitswesen» |  | 2014-08-01 | 2014-08-01 |
 | [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20Bachelor-%20und%20Masterstudiengang%20Theologie%20als%20Vollstudium%20der%20Fakult%C3%A4t%E2%80%A6.md) | Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Vollstudium der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2004-10-01 | 2013-08-01 ([LU 2013-43](https://srl.lu.ch/api/de/change_documents/file_dictionaries/94/pdf_file)) |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
