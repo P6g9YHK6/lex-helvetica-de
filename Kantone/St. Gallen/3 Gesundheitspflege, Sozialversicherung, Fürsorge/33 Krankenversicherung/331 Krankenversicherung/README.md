@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [331.21](331.21%20Verordnung%20%C3%BCber%20die%20Pflegefinanzierung.md) | Verordnung über die Pflegefinanzierung |  | 2011-01-01 | 2014-01-01 ([SG 2014-029](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1448/pdf_file)) |
 | [331.22](331.22%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Tages-%20und%20Nachtstrukturen.md) | Verordnung über die Zulassung von Tages- und Nachtstrukturen |  | 2011-01-01 | 2011-01-01 |
 | [331.30](331.30%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20%C3%B6ffentlichen%20Krankenkassen%20durch%20private%20Krankenkassen.md) | Grossratsbeschluss über die Übernahme der öffentlichen Krankenkassen durch private Krankenkassen |  | 1989-01-01 | 1989-01-01 |
+| [331.41](331.41%20Regierungsbeschluss%20%C3%BCber%20die%20Spitalliste%20Akutsomatik.md) | Regierungsbeschluss über die Spitalliste Akutsomatik |  | 2014-08-01 | 2014-08-01 ([SG 2016-062](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1648/pdf_file)) |
 | [331.42](331.42%20Regierungsbeschluss%20%C3%BCber%20die%20Spitalliste%20f%C3%BCr%20Kinder-%20und%20Jugendpsychiatrie.md) | Regierungsbeschluss über die Spitalliste für Kinder- und Jugendpsychiatrie |  | 2003-01-01 | 2003-01-01 |
 | [331.538](331.538%20Regierungsbeschluss%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%202014%20f%C3%BCr%20Personen%20im%20Kanton%20St.Gallen.md) | Regierungsbeschluss über die Prämienverbilligung 2014 für Personen im Kanton St.Gallen |  | 2006-01-01 | 2014-01-01 ([SG 2014-030](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1449/pdf_file)) |
 | [331.538.1](331.538.1%20Regierungsbeschluss%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%202014%20f%C3%BCr%20in%20der%20Schweiz%20obligatorisch%20versicherte%E2%80%A6.md) | Regierungsbeschluss über die Prämienverbilligung 2014 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat |  | 2006-01-01 | 2014-01-01 ([SG 2014-031](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1450/pdf_file)) |
