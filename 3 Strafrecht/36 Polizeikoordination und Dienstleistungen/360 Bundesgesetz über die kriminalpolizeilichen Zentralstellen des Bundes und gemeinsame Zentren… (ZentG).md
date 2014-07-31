@@ -1,40 +1,44 @@
 ---
 sr: "360"
-title: "Bundesgesetz über kriminalpolizeiliche Zentralstellen des Bundes (ZentG)"
+title: "Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG)"
 short: "ZentG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20110101/de"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20140801/de"
+version_date: "2014-08-01"
 type: "Bundesgesetz"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
 source_format: "pdf-a"
 ---
 
-# Bundesgesetz über kriminalpolizeiliche Zentralstellen des Bundes 
+# Bundesgesetz über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten[^preamble-1] 
 
-## (ZentG)[^zentg_1-1]
+[^preamble-1]: Fassung gemäss Art. 3 des BB vom 21. März 2014 über die Genehmigung des Vertrags zwischen der Schweiz, Österreich und Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit, in Kraft seit 1. Aug. 2014 (AS 2014 2297; BBl 2013 7555). 
 
-vom 7. Oktober 1994 (Stand am 1. Januar 2011)
+## (ZentG)[^zentg_2-1]
+
+vom 7. Oktober 1994 (Stand am 1. August 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 64<sup>bis</sup> und 85 Ziffer 7 der Bundesverfassung[^zentg_1-2],[^zentg_1-3] nach Einsicht in die Botschaft des Bundesrates vom 12. Januar 1994[^zentg_1-4],
+gestützt auf die Artikel 57 Absatz 2, 123 Absatz 1 und 173 Absatz 2 der Bundesverfassung[^zentg_2-2],[^zentg_2-3] nach Einsicht in die Botschaft des Bundesrates vom 12. Januar 1994[^zentg_2-4],
 
 beschliesst:
 
-[^zentg_1-1]: Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 15. Juni 2000 (AS 2000 1367; BBl 1997 IV 1293). 
-[^zentg_1-2]: [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 123 und 173 Abs. 1 Bst. b der BV vom 18. April 1999 (SR 101).   
-[^zentg_1-3]: Fassung gemäss Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071; BBl 1998 1529). 
-[^zentg_1-4]: BBl 1994 I 1145 
+[^zentg_2-1]: Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 15. Juni 2000 (AS 2000 1367; BBl 1997 IV 1293). 
+[^zentg_2-2]: SR 101 
+[^zentg_2-3]: Fassung gemäss Art. 3 des BB vom 21. März 2014 über die Genehmigung des Vertrags zwischen der Schweiz, Österreich und Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit, in Kraft seit 1. Aug. 2014 (AS 2014 2297; BBl 2013 7555). 
+[^zentg_2-4]: BBl 1994 I 1145 
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-### Art. 1 Grundsatz <a id="art-1"></a>
+### Art. 1 Zentralstellen[^art_1-1] <a id="art-1"></a>
 
 <sup>1</sup> Der Bund führt Zentralstellen zur Bekämpfung des organisierten und international tätigen Verbrechens.
 
 <sup>2</sup> Die Zentralstellen arbeiten mit den Strafverfolgungs- und Polizeibehörden der Kantone und des Auslandes zusammen.
+
+[^art_1-1]: Fassung gemäss Art. 3 des BB vom 21. März 2014 über die Genehmigung des Vertrags zwischen der Schweiz, Österreich und Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit, in Kraft seit 1. Aug. 2014 (AS 2014 2297; BBl 2013 7555). 
 
 ### Art. 2 Aufgaben <a id="art-2"></a>
 
@@ -87,6 +91,18 @@ Die Zentralstellen beschaffen die Informationen, die zur Erfüllung der Aufgaben
 <sup>1</sup> Für Zentralstellen, die aufgrund eines Staatsvertrags oder eines andern Bundesgesetzes geschaffen werden, gelten der erste und vierte Abschnitt dieses Gesetzes sinngemäss.
 
 <sup>2</sup> Der Bundesrat kann auf dem Verordnungsweg die Einzelheiten der sinngemässen Gesetzesanwendung regeln.
+
+### Art. 6a[^art_6a-1] <a id="art-6a"></a>
+
+Gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten
+
+<sup>1</sup> Der Bund kann sich an der Errichtung gemeinsamer Zentren für Polizei- und Zollzusammenarbeit beteiligen, die in der Nähe der gemeinsamen Grenze auf dem Gebiet einer der Vertragsparteien errichtet werden.
+
+<sup>2</sup> Er koordiniert die Führung und Betreibung des schweizerischen Teils dieser Zentren.
+
+<sup>3</sup> Der Bundesrat kann mit den Kantonen die gemeinsame Organisation, die Aufgabenwahrnehmung und die Einzelheiten der Finanzierung vereinbaren.
+
+[^art_6a-1]: Eingefügt durch Art. 3 des BB vom 21. März 2014 über die Genehmigung des Vertrags zwischen der Schweiz, Österreich und Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit, in Kraft seit 1. Aug. 2014 (AS 2014 2297; BBl 2013 7555). 
 
 ## 2. Abschnitt: Zentralstelle für die Bekämpfung des organisierten Verbrechens 
 
@@ -162,7 +178,7 @@ Der Bundesrat regelt durch Verordnung:
 
 - a. die Einzelheiten der Datenverarbeitung durch die Zentralstellen und die Koordination der Systeme;
 - b. das Zugriffsrecht und den Umfang des Zugriffs durch Stellen des Bundes und der kantonalen Behörden;
-- c. die Aufbewahrungsdauer der Daten, Kontrollen und Schutzbestimmungen.
+- c. die Aufbewahrungsdauer der Daten, Kontrollen und Schutzbestimmunge
 
 ### Art. 16 Referendum und Inkrafttreten <a id="art-16"></a>
 
@@ -170,6 +186,6 @@ Der Bundesrat regelt durch Verordnung:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 15. März 199520
+Datum des Inkrafttretens: 15. März 199523
 
-<sup>20</sup> BRB vom 22. Febr. 1995 
+<sup>23</sup> BRB vom 22. Febr. 1995 
