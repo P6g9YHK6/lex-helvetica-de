@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [427.110](427.110%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-05-05 | 2005-09-01 |
 | [427.200](427.200%20Gesetz%20%C3%BCber%20Hochschulen%20und%20Forschung%20%28GHF%29.md) | Gesetz über Hochschulen und Forschung | GHF | 2005-11-01 | 2014-08-01 ([GR 2014-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2878/pdf_file)) |
 | [427.205](427.205%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Verordnung zum Gesetz über die Pädagogische Hochschule |  | 2006-01-01 | 2012-12-01 |
+| [427.210](427.210%20Verordnung%20%C3%BCber%20Hochschulen%20mit%20kantonaler%20Tr%C3%A4gerschaft%20%28VH%29.md) | Verordnung über Hochschulen mit kantonaler Trägerschaft | VH | 2014-08-01 | 2014-08-01 ([GR 2014-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2884/pdf_file)) |
 | [427.220](427.220%20Verordnung%20%C3%BCber%20Hochschulen%20ohne%20kantonale%20Tr%C3%A4gerschaft%20und%20%C3%BCber%20Forschung%20%28VHF%29.md) | Verordnung über Hochschulen ohne kantonale Trägerschaft und über Forschung | VHF | 2014-08-01 | 2014-08-01 ([GR 2014-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2881/pdf_file)) |
 | [427.230](427.230%20Verordnung%20%C3%BCber%20den%20Fachhochschulrat%20der%20P%C3%A4dagogischen%20Fachhochschule.md) | Verordnung über den Fachhochschulrat der Pädagogischen Fachhochschule |  | 2003-08-01 | 2014-01-01 |
 | [427.240](427.240%20Verordnung%20%C3%BCber%20Ausbildungen%20und%20Pr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20%28AusbildungsVO%29.md) | Verordnung über Ausbildungen und Prüfungen an der Pädagogischen Hochschule | AusbildungsVO | 2004-06-01 | 2007-09-01 |
