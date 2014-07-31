@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
+![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
 
 ## Bereiche
 
@@ -18,7 +18,7 @@
 | [439.12](439.12%20Regierungsratsbeschluss%20betreffend%20Abschluss%20eines%20Vertrages%20mit%20dem%20Kanton%20Jura%E2%80%A6.md) | Regierungsratsbeschluss betreffend Abschluss eines Vertrages mit dem Kanton Jura über die Sekundarschule La Courtine in Bellelay |  | 1996-01-01 | 1996-01-01 |
 | [439.13](439.13%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Grossratsbeschluss über den Beitritt des Kantons Bern zum Konkordat vom 29. Oktober 1970 über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
 | [439.14](439.14%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Regionalen%20Schulabkommen%E2%80%A6%20%28RSA%202009%29.md) | Grossratsbeschluss betreffend den Beitritt zum Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) |  | 2005-09-01 | 2009-08-01 |
-| [439.15](439.15%20Regierungsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%2C%20Jura%E2%80%A6%20%28BEJUNE-Vereinbarung%29.md) | Regierungsratsbeschluss über die Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten | BEJUNE-Vereinbarung | 2001-08-01 | 2013-08-01 |
+| [439.15](439.15%20Regierungsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%2C%20Jura%E2%80%A6%20%28BEJUNE-Vereinbarung%29.md) | Regierungsratsbeschluss über die Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten | BEJUNE-Vereinbarung | 2001-08-01 | 2014-08-01 |
 | [439.16](439.16%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) | Berufsfachschulvereinbarung, BFSV | 2002-08-01 | 2007-08-01 |
 | [439.17](439.17%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Fachschulvereinbarung%20%28FSV%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Fachschulvereinbarung (FSV) |  | 2000-09-01 | 2014-01-01 |
 | [439.179](439.179%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28HFTM-AG%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zwischen dem Kanton Bern und dem Kanton Solothurn betreffend Höhere Fachschule für Technik Mittelland (HFTM-AG) |  | 2012-08-01 | 2012-08-01 |
@@ -76,3 +76,4 @@
 | [439.36-1](439.36-1%20Vereinbarung%20%C3%BCber%20die%20Vetsuisse-Fakult%C3%A4t%20der%20Universit%C3%A4ten%20Bern%20und%20Z%C3%BCrich.md) | Vereinbarung über die Vetsuisse-Fakultät der Universitäten Bern und Zürich |  | 2006-09-01 | 2006-09-01 |
 | [439.51-1](439.51-1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20zur%20Errichtung%20der%20interjurassischen%E2%80%A6%20%28IKOLAB%29.md) | Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für die land- und hauswirtschaftliche Berufsbildung (IKOLAB) |  | 2007-01-01 | 2007-01-01 |
 | [439.52-1](439.52-1%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20%C3%BCber%20das%20interjurassische%20MIKT-Zentrum.md) | Vertrag zwischen den Kantonen Bern und Jura über das interjurassische MIKT-Zentrum |  | 2007-03-01 | 2007-03-01 |
+| [439.53-1](439.53-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Franz%C3%B6sischunterrichts%20ab%20dem%203.%E2%80%A6%20%28FEUV%29.md) | Interkantonale Vereinbarung über die Einführung des Französischunterrichts ab dem 3. und des Englischunterrichts ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des Fremdsprachenunterrichts | FEUV | 2014-08-01 | 2014-08-01 |
