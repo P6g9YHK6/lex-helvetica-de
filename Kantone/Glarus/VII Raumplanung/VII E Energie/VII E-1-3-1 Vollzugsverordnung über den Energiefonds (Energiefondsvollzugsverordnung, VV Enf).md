@@ -4,7 +4,7 @@ nr: "VII E/1/3/1"
 title: "Vollzugsverordnung über den Energiefonds"
 short: "Energiefondsvollzugsverordnung, VV Enf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3.1"
-version_date: "2014-01-01"
+version_date: "2014-08-01"
 type: "Verordnung"
 adopted: "2018-03-06"
 in_force_since: "2011-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung über den Energiefonds
 
-Vom 21.12.2010 (Stand 01.01.2014)
+Vom 21.12.2010 (Stand 01.08.2014)
 
 Der Regierungsrat,
 
@@ -30,6 +30,10 @@ verordnet:
 <sup>1</sup> Die Beiträge des nationalen Gebäudeprogramms der Kantone werden für Vorhaben in den Gemeinden Glarus Nord und Glarus um 40 Prozent und in der Gemeinde Glarus Süd um 50 Prozent erhöht. Voraussetzung ist, dass die Anforderungen des nationalen Gebäudeprogramms eingehalten werden.
 
 <sup>2</sup> Als Gesamtsanierungsbonus wird ein Pauschalbeitrag von 10'000 Franken für Ein- und Zweifamilienhäuser bzw. 15'000 Franken für Mehrfamilienhäuser ausbezahlt, falls 80 Prozent der Aussenhülle (Dach, Wand, Fenster) gleichzeitig saniert werden. Beiträge nach Absatz 1 entfallen. Der Förderbetrag ist in Glarus Süd um 25 Prozent erhöht. Voraussetzung ist die Einhaltung der Anforderungen des nationalen Gebäudeprogramms.
+
+### Art. 1a Ersatzneubauten <a id="art-1a"></a>
+
+<sup>1</sup> Für Ersatzneubauten, welche die Anforderungen von Artikel 7 und 10 der Verordnung über den Energiefonds erfüllen, wird ein Pauschalbetrag von 10‘000 Franken und ein Flächenbeitrag von 100 Franken pro Quadratmeter Energiebezugsfläche, maximal 30‘000 Franken, gewährt.
 
 ### Art. 2 Minergiebauten, Neubauten <a id="art-2"></a>
 
@@ -183,3 +187,4 @@ SBE XI/8 527
 | 23.12.2013 | 01.01.2014 | Art. 3b * | eingefügt | SBE 2014 02 |
 | 23.12.2013 | 01.01.2014 | Art. 6 Abs. 2 | eingefügt | SBE 2014 02 |
 | 23.12.2013 | 01.01.2014 | Art. 7b * | eingefügt | SBE 2014 02 |
+| 03.07.2014 | 01.08.2014 | Art. 1a | eingefügt | SBE 2014 31 |
