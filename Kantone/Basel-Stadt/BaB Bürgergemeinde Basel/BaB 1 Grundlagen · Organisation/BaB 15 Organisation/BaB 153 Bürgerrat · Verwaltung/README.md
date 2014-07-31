@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [BaB 153.100](BaB%20153.100%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgerrates%20der%20Stadt%20Basel.md) | Geschäftsordnung des Bürgerrates der Stadt Basel |  | 2005-09-06 | 2005-09-06 |
+| [BaB 153.100](BaB%20153.100%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgerrates%20der%20Stadt%20Basel.md) | Geschäftsordnung des Bürgerrates der Stadt Basel |  | 2005-09-06 | 2014-08-01 |
 | [BaB 153.110](BaB%20153.110%20Ausf%C3%BChrungsbestimmungen%20zur%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgerrates%20der%20Stadt%20Basel.md) | Ausführungsbestimmungen zur Geschäftsordnung des Bürgerrates der Stadt Basel |  | 1986-11-01 | 2011-09-06 |
 | [BaB 153.200](BaB%20153.200%20Reglement%20f%C3%BCr%20die%20Institutionen%20und%20die%20Zentralen%20Dienste.md) | Reglement für die Institutionen und die Zentralen Dienste |  | 2007-03-11 | 2014-06-13 |
 | [BaB 153.840](BaB%20153.840%20Geb%C3%BChrenreglement%20der%20Zentralen%20Dienste.md) | Gebührenreglement der Zentralen Dienste |  | 2011-01-01 | 2014-04-25 |
