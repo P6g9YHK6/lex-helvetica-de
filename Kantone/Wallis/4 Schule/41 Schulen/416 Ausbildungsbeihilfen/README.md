@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.1](416.1%20Gesetz%20%C3%BCber%20die%20Ausbildungsbeitr%C3%A4ge%20%28GAB%29.md) | Gesetz über die Ausbildungsbeiträge | GAB | 1996-05-01 | 2011-06-08 |
-| [416.100](416.100%20Verordnung%20%C3%BCber%20Stipendien%20und%20Studiendarlehen%20%28VSSD%29.md) | Verordnung über Stipendien und Studiendarlehen | VSSD | 2005-09-01 | 2013-09-01 |
+| [416.100](416.100%20Verordnung%20%C3%BCber%20Stipendien%20und%20Studiendarlehen%20%28VSSD%29.md) | Verordnung über Stipendien und Studiendarlehen | VSSD | 2005-09-01 | 2014-08-01 |
