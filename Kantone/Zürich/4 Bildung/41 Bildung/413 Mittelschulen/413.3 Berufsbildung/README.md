@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2005-05-01 | 2012-01-01 |
+| [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2005-05-01 | 2014-08-01 |
 | [413.311](413.311%20Verordnung%20zum%20EG%20BBG%20%28VEG%20BBG%29.md) | Verordnung zum EG BBG | VEG BBG | 1988-01-01 | 2014-03-01 |
 | [413.311.1](413.311.1%20Verordnung%20%C3%BCber%20die%20Zulassungsvoraussetzungen%20und%20die%20Abschlussbeurteilung%E2%80%A6%20%28ZABV%29.md) | Verordnung über die Zulassungsvoraussetzungen und die Abschlussbeurteilung der Berufsvorbereitungsjahre | ZABV | 2014-02-01 | 2014-02-01 |
 | [413.311.9](413.311.9%20Verordnung%20%C3%BCber%20die%20Berufsvorbereitungsjahre%202009-2010%20bis%202013-2014.md) | Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014 |  | 2009-04-01 | 2013-08-19 |
