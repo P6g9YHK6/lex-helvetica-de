@@ -22,4 +22,4 @@
 | [631.410](631.410%20Hochschulgesetz%20%28HSG%29.md) | Hochschulgesetz | HSG | 2013-08-01 | 2014-01-01 |
 | [631.411](631.411%20Verordnung%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Schwyz.md) | Verordnung über die Pädagogische Hochschule Schwyz |  | 2013-08-01 | 2013-08-01 |
 | [631.412](631.412%20Personalreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Schwyz.md) | Personalreglement der Pädagogischen Hochschule Schwyz |  | 2013-08-01 | 2014-01-01 |
-| [631.413](631.413%20Studien-%20und%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Schwyz.md) | Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz |  | 2013-08-01 | 2014-01-01 |
+| [631.413](631.413%20Studien-%20und%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Schwyz.md) | Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz |  | 2013-08-01 | 2014-08-01 |
