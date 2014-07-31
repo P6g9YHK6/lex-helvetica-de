@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,4 @@
 | [413.621](413.621%20Reglement%20%C3%BCber%20die%20Lektionspl%C3%A4ne%20f%C3%BCr%20die%20Volksschule.md) | Reglement über die Lektionspläne für die Volksschule |  | 2006-08-01 | 2012-08-01 |
 | [413.631](413.631%20Reglement%20%C3%BCber%20die%20Richtzahlen%20f%C3%BCr%20die%20Klassenbest%C3%A4nde%20der%20einzelnen%20Schularten%E2%80%A6.md) | Reglement über die Richtzahlen für die Klassenbestände der einzelnen Schularten und Unterrichtszweige |  | 2006-08-01 | 2011-08-01 |
 | [413.632](413.632%20Reglement%20%C3%BCber%20Assistenzlektionen%20an%20der%20Volksschule.md) | Reglement über Assistenzlektionen an der Volksschule |  | 2011-08-01 | 2012-08-01 |
-| [413.665](413.665%20Verordnung%20%C3%BCber%20den%20Unterricht%20zur%20Behandlung%20von%20Sprachst%C3%B6rungen%20und%20Lese--Rechtschreibschw%C3%A4chen.md) | Verordnung über den Unterricht zur Behandlung von Sprachstörungen und Lese-/Rechtschreibschwächen |  | 2001-08-01 | 2007-09-01 |
-| [413.666](413.666%20Verordnung%20%C3%BCber%20den%20Unterricht%20zur%20Behandlung%20von%20tempor%C3%A4ren%20Lernst%C3%B6rungen%20im%20schriftsprachlichen%E2%80%A6.md) | Verordnung über den Unterricht zur Behandlung von temporären Lernstörungen im schriftsprachlichen und mathematischen Bereich |  | 2001-08-01 | 2007-09-01 |
 | [413.671](413.671%20Verordnung%20%C3%BCber%20die%20Integration%20fremdsprachiger%20Kinder%20und%20Jugendlicher.md) | Verordnung über die Integration fremdsprachiger Kinder und Jugendlicher |  | 1999-02-01 | 2007-09-01 |
