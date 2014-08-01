@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Erlasse
 
@@ -18,7 +18,6 @@
 | [414.151.1](414.151.1%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20der%20Kantonsschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule der Kantonsschule Zug |  | 2005-08-01 | 2009-08-01 |
 | [414.153](414.153%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2011-08-01 |
 | [414.153.1](414.153.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2009-01-01 |
-| [414.161](414.161%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Menzingen.md) | Disziplinarordnung für die Kantonsschule Menzingen |  | 2005-01-21 | 2014-08-01 |
 | [414.162](414.162%20Absenzenordnung%20f%C3%BCr%20die%20Kantonsschule%20Menzingen.md) | Absenzenordnung für die Kantonsschule Menzingen |  | 2013-08-01 | 2014-08-01 |
 | [414.163](414.163%20Absenzenordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Absenzenordnung für die Kantonsschule Zug |  | 2010-08-01 | 2010-08-01 |
 | [414.17](414.17%20Disziplinarordnung%20f%C3%BCr%20die%20kantonalen%20Gymnasien%2C%20die%20Fachmittelschule%E2%80%A6.md) | Disziplinarordnung für die kantonalen Gymnasien, die Fachmittelschule und die Wirtschaftsmittelschule |  | 2014-08-01 | 2014-08-01 ([ZG 2014/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2309/pdf_file)) |
