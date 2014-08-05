@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -24,7 +24,6 @@
 | [188.252](188.252%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Zentralsteuer%20und%20den%20Finanzausgleich%20der%20Katholischen%E2%80%A6%20%282002%29.md) | Verordnung der Katholischen Synode über die Zentralsteuer und den Finanzausgleich der Katholischen Synode |  | 2002-12-12 | 2013-01-01 |
 | [188.252](188.252%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Zentralsteuer%20und%20den%20Finanzausgleich%E2%80%A6%20%28AVFA%29.md) | Verordnung der Katholischen Synode über die Zentralsteuer und den Finanzausgleich der Katholischen Synode | AVFA | 2010-08-14 | 2013-01-01 |
 | [188.26](188.26%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Pensionskasse%20der%20Katholischen%E2%80%A6%20%28PKL%29.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche (PKL) |  | 1985-01-01 | 2013-07-01 |
-| [188.261](188.261%20Reglement%20der%20Pensionskasse%20der%20Katholischen%20Landeskirche%20des%20Kantons%20Thurgau%20%28PKL%29%20in%20Frauenfeld.md) | Reglement der Pensionskasse der Katholischen Landeskirche des Kantons Thurgau (PKL) in Frauenfeld |  | 2005-01-01 | 2011-01-01 |
 | [188.27](188.27%20Stipendienreglement%20der%20Katholischen%20Landeskirche.md) | Stipendienreglement der Katholischen Landeskirche |  | 1979-01-01 | 2010-01-01 |
 | [188.271](188.271%20Weisung%20des%20Katholischen%20Kirchenrates%20betreffend%20Verwendung%20der%20katholischen%20Armenfonds.md) | Weisung des Katholischen Kirchenrates betreffend Verwendung der katholischen Armenfonds |  | 1966-11-19 | 1966-11-26 |
 | [188.272](188.272%20Verordnung%20des%20Katholischen%20Kirchenrates%20des%20Kantons%20Thurgau%20betreffend%20die%20Stiftungsaufsicht.md) | Verordnung des Katholischen Kirchenrates des Kantons Thurgau betreffend die Stiftungsaufsicht |  | 1982-12-30 | 1983-01-29 |
