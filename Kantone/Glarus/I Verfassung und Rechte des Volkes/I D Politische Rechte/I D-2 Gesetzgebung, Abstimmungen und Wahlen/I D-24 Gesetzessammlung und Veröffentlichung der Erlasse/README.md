@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,3 @@
 |---|---|---|---|---|
 | [I D/24/1](I%20D-24-1%20Publikationsgesetz%20%28Gesetzessammlung%29.md) | Publikationsgesetz | Gesetzessammlung | 1973-05-06 | 2014-08-15 |
 | [I D/24/2](I%20D-24-2%20Beschluss%20%C3%BCber%20die%20Herausgabe%20der%20Gesetzessammlung%20%28PubV%29.md) | Beschluss über die Herausgabe der Gesetzessammlung | PubV | 1974-09-25 | 1974-09-25 |
-| [I D/24/3](I%20D-24-3%20Verordnung%20%C3%BCber%20die%20amtlichen%20Bekanntmachungen%20und%20den%20Inhalt%E2%80%A6%20%28Publikationsverordnung%29.md) | Verordnung über die amtlichen Bekanntmachungen und den Inhalt der Gesetzessammlung | Publikationsverordnung | 1996-07-01 | 1996-07-01 |
-| [I D/24/4](I%20D-24-4%20Beschluss%20%C3%BCber%20den%20Verkaufspreis%20f%C3%BCr%20die%20Gesetzessammlung%20und%20die%20Abonnementspreise%E2%80%A6.md) | Beschluss über den Verkaufspreis für die Gesetzessammlung und die Abonnementspreise für das Amtsblatt und die Gesetzessammlung |  | 2003-04-01 | 2003-04-01 |
-| [I D/24/5](I%20D-24-5%20Beschluss%20%C3%BCber%20das%20Inkrafttreten%20der%20Gesetzessammlung%20und%20der%20Artikel%205-10%E2%80%A6.md) | Beschluss über das Inkrafttreten der Gesetzessammlung und der Artikel 5-10 der Publikationsverordnung |  | 1976-07-01 | 1976-07-01 |
