@@ -4,50 +4,78 @@ nr: "I D/24/1"
 title: "Publikationsgesetz"
 short: "PubG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-D.24.1"
-version_date: "1973-05-06"
+version_date: "2014-08-15"
 type: "Gesetz"
 adopted: "2014-05-04"
 in_force_since: "1973-05-06"
 source_format: "lexwork"
 ---
 
-# Gesetz über die Neuherausgabe einer Sammlung des glarnerischen Rechtes
+# Publikationsgesetz
 
-(Gesetzessammlung)
+Vom 04.05.2014 (Stand 15.08.2014)
 
-Vom 06.05.1973 (Stand 06.05.1973)
+(Erlassen von der Landsgemeinde am 4. Mai 2014)
 
-(Erlassen von der Landsgemeinde am 6. Mai 1973)
+## Art. 1 Gegenstand <a id="art-1"></a>
 
-## Art. 1 <a id="art-1"></a>
+<sup>1</sup> Dieses Gesetz regelt die Veröffentlichung des kantonalen Rechtsstoffes sowie die Funktionen des Amtsblattes des Kantons Glarus (Amtsblatt).
 
-<sup>1</sup> Der kantonale Rechtsstoff ist nach Materien geordnet in einer «Sammlung des glarnerischen Rechtes» (Gesetzessammlung) neu herauszugeben.
+## Art. 2 Bestandteile der Gesetzessammlung; Erscheinungsform <a id="art-2"></a>
 
-## Art. 2 <a id="art-2"></a>
+<sup>1</sup> Die Gesetzessammlung besteht aus einer nach Datum der Veröffentlichung geordneten Sammlung der behördlichen Erlasse (SBE) und einer nach Sachgebiet geordneten Sammlung des geltenden glarnerischen Rechts (GS).
 
-<sup>1</sup> Der Landrat erlässt eine Verordnung über den Inhalt der Gesetzessammlung, worin festgelegt wird, welche Erlasse in der Sammlung aufzunehmen sind. Ferner erlässt er eine Verordnung über die amtlichen Bekanntmachungen.[^art_2-1]
+<sup>2</sup> Die Gesetzessammlung wird im Internet veröffentlicht; der Zugang ist unentgeltlich. Sie ist zudem in der Staatskanzlei einsehbar.
 
-<sup>2</sup> Über die Form, in welcher die Gesetzessammlung erscheinen soll, entscheidet der Landrat[^art_2-2].
+## Art. 3 Inhalt der Gesetzessammlung <a id="art-3"></a>
 
-[^art_2-1]: GS [I D/24/3](https://gesetze.gl.ch/data/I-D.24.3/de)
-[^art_2-2]: Der LR hat am 25. September 1974 die Herausgabe der Gesetzessammlung in Loseblattform beschlossen (GS [I D/24/2](https://gesetze.gl.ch/data/I-D.24.2/de)).
+<sup>1</sup> In der Gesetzessammlung werden veröffentlicht:
 
-## Art. 3 <a id="art-3"></a>
+- a. die Kantonsverfassung, die Gesetze und die übrigen allgemeinverbindlichen Erlasse der Landsgemeinde;
+- b. die allgemeinverbindlichen Erlasse des Landrates, des Regierungsrates und der Gerichtsbehörden, der Departemente und anderer Verwaltungseinheiten sowie der juristischen Personen des kantonalen öffentlichen Rechts;
+- c. die Konkordate und die weiteren Vereinbarungen des Kantons, die allgemeinverbindliche Bestimmungen enthalten, sowie die rechtssetzenden Erlasse interkantonaler Organe;
+- d. die Beschlüsse der Landsgemeinde über frei bestimmbare Ausgaben und über Beteiligungen des Kantons.
 
-<sup>1</sup> Die für die Herausgabe der Gesetzessammlung erforderlichen Kredite sind jeweils vom Landrat in den Voranschlag aufzunehmen.
+<sup>2</sup> Der Regierungsrat kann Ausnahmen zu Absatz 1 sowie die Veröffentlichung weiterer Rechtsakte in der Gesetzessammlung vorsehen.
 
-## Art. 4 <a id="art-4"></a>
+## Art. 4 Ausserordentliche Veröffentlichung des Rechtsstoffes <a id="art-4"></a>
 
-<sup>1</sup> Der Regierungsrat legt den Verkaufs- und Abonnementspreis für die Gesetzessammlung und die Nachträge fest[^art_4-1]; er bestimmt, an welche Amtsstellen die Gesetzessammlung unentgeltlich abgegeben wird.
+<sup>1</sup> Bei Vorliegen besonderer Umstände kann die Veröffentlichung des in die Gesetzessammlung gehörenden Rechtsstoffes auf andere Weise erfolgen.
 
-[^art_4-1]: GS [I D/24/4](https://gesetze.gl.ch/data/I-D.24.4/de)
+<sup>2</sup> Die Veröffentlichung in der Gesetzessammlung wird so bald als möglich nachgeholt.
 
-## Art. 5 <a id="art-5"></a>
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
-<sup>1</sup> Der Regierungsrat wird mit der Herausgabe und periodischen Nachführung der Gesetzessammlung beauftragt.
+## Art. 5 Wiedergabesicherheit und Rückverfolgbarkeit; Berichtigung <a id="art-5"></a>
 
-## Art. 6 <a id="art-6"></a>
+<sup>1</sup> Der Regierungsrat sorgt für die Wiedergabesicherheit und Rückverfolgbarkeit des Rechtsstoffes. Er regelt die Berichtigung von fehlerhaften Veröffentlichungen.
 
-<sup>1</sup> Dieses Gesetz tritt sofort in Kraft.
+## Art. 6 Wirksamkeit; massgebliche Veröffentlichung in der Gesetzessammlung <a id="art-6"></a>
 
-N 37 2694
+<sup>1</sup> Erlasse und allgemeinverbindliche Bestimmungen von Vereinbarungen verpflichten Personen nur, wenn sie gemäss diesem Gesetz und seinen Ausführungsbestimmungen veröffentlicht worden sind.
+
+<sup>2</sup> Bei dem in die Gesetzessammlung gehörenden Rechtsstoff ist bezüglich Veröffentlichungsdatum und Inhalt die SBE massgebend.
+
+## Art. 7 Weitere Informationsquellen zum Rechtsstoff <a id="art-7"></a>
+
+<sup>1</sup> Der Regierungsrat kann eine ergänzende Information zur Entwicklung des kantonalen Rechts im Amtsblatt vorsehen. Er kann zudem die Vollzugsbehörde ermächtigen, Separatdrucke bestimmter Erlasse oder Vereinbarungen zum Selbstkostenpreis abzugeben.
+
+## Art. 8 Inhalt des Amtsblattes; Erscheinungsform <a id="art-8"></a>
+
+<sup>1</sup> Das Amtsblatt enthält die rechtlich vorgeschriebenen behördlichen Bekanntmachungen für das ganze Kantonsgebiet, soweit sie nicht Gegenstand der Gesetzessammlung sind.
+
+<sup>2</sup> Es enthält zudem weitere Bekanntmachungen des Kantons, der Gemeinden und der übrigen juristischen Personen des öffentlichen Rechts zur Erfüllung ihrer Aufgaben sowie Bekanntmachungen von Organisationen des Privatrechts, die im Interesse der Allgemeinheit tätig sind.
+
+<sup>3</sup> Das Amtsblatt wird im Internet veröffentlicht; der Zugang ist unentgeltlich. Es erscheint zudem in gedruckter Form und kann in der Staatskanzlei eingesehen werden.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
+
+## Art. 9 Kostenbezug <a id="art-9"></a>
+
+<sup>1</sup> Für die Bekanntmachungen der Gemeinden, der übrigen juristischen Personen des öffentlichen Rechts und der Organisationen des Privatrechts im Amtsblatt werden Kosten nach Aufwand erhoben. Derselbe Kostenbezug erfolgt für Bekanntmachungen von kantonalen Behörden, zu denen bestimmte Personen Anlass geben.
+
+<sup>2</sup> Für das Abonnement der gedruckten Ausgabe des Amtsblattes werden Kosten nach Aufwand erhoben.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+
+SBE 2014 34
