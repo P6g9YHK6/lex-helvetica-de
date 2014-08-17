@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2014-08-18 |
 | [410.101](410.101%20Regierungsratsbeschluss%20betreffend%20Stichtag%20f%C3%BCr%20die%20Einschulung%E2%80%A6%20%28%C2%A7%2056%20Abs.%201%20Schulgesetz%29.md) | Regierungsratsbeschluss betreffend Stichtag für die Einschulung für die Schuljahre 2011/12 bis 2015/16 (§ 56 Abs. 1 Schulgesetz) |  | 2010-08-08 | 2010-08-08 |
-| [410.110](410.110%20Schulordnung.md) | Schulordnung |  | 2005-08-15 | 2009-08-10 |
 | [410.150](410.150%20%C3%9Cbergangsverordnung%20betreffend%20den%20%C3%9Cbergang%E2%80%A6%20%28%C3%9Cbergangsverordnung%20Schulharmonisierung%29.md) | Übergangsverordnung betreffend den Übergang von der bisherigen Schullaufbahn zur neuen harmonisierten Schullaufbahn | Übergangsverordnung Schulharmonisierung | 2012-02-05 | 2013-04-14 |
 | [410.180](410.180%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1987-04-23 | 1987-04-23 |
 | [410.200](410.200%20Ordnung%20f%C3%BCr%20die%20Festlegung%20und%20Ver%C3%A4nderung%20der%20Anzahl%20Unterrichtslektionen%20f%C3%BCr%20die%20vom%20Kanton%E2%80%A6.md) | Ordnung für die Festlegung und Veränderung der Anzahl Unterrichtslektionen für die vom Kanton geführten Schulen |  | 2006-04-02 | 2009-08-10 |
