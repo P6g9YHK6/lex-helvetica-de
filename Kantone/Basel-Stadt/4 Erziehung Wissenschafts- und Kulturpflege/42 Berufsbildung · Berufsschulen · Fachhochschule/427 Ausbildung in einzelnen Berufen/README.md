@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [427.920](427.920%20Verordnung%20%C3%BCber%20den%20Bildungsgang%20Pflege%20HF%20am%20Bildungszentrum%20Gesundheit%20Basel-Stadt.md) | Verordnung über den Bildungsgang Pflege HF am Bildungszentrum Gesundheit Basel-Stadt |  | 2008-09-01 | 2013-08-12 |
 | [427.930](427.930%20Verordnung%20%C3%BCber%20den%20Bildungsgang%20zur%20diplomierten%20Fachfrau%20f%C3%BCr%20medizinisch%20technische%20Radiologie%E2%80%A6.md) | Verordnung über den Bildungsgang zur diplomierten Fachfrau für medizinisch technische Radiologie HF / zum diplomierten Fachmann für medizinisch technische Radiologie HF |  | 2008-09-01 | 2008-09-01 |
 | [427.940](427.940%20Verordnung%20%C3%BCber%20den%20Bildungsgang%20zur%20diplomierten%20Biomedizinischen%20Analytikerin%20HF-zum%20diplomierten%E2%80%A6.md) | Verordnung über den Bildungsgang zur diplomierten Biomedizinischen Analytikerin HF / zum diplomierten Biomedizinischen Analytiker HF |  | 2008-09-01 | 2008-09-01 |
+| [427.950](427.950%20Verordnung%20%C3%BCber%20den%20Bildungsgang%20Kindererziehung%20HF%20zur%20diplomierten%20Kindererzieherin%20HF-zum%E2%80%A6.md) | Verordnung über den Bildungsgang Kindererziehung HF zur diplomierten Kindererzieherin HF / zum diplomierten Kindererzieher HF |  | 2014-08-18 | 2014-08-18 |
 | [427.960](427.960%20Verordnung%20%C3%BCber%20den%20Bildungsgang%20Textildesign%20HF%20zur%20diplomierten%20Gestalterin%20HF%20Produktdesign-zum%E2%80%A6.md) | Verordnung über den Bildungsgang Textildesign HF zur diplomierten Gestalterin HF Produktdesign / zum diplomierten Gestalter HF Produktdesign |  | 2014-08-18 | 2014-08-18 |
