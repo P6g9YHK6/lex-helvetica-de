@@ -1,19 +1,19 @@
 ---
 canton: "GL"
 nr: "VII D/12/3"
-title: "Gebührentarif für den Strassenverkehr und die Schifffahrt"
+title: "Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt"
 short: "Strassen- und Schifffahrtsgebührenverordnung, StrGebV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.12.3"
-version_date: "2008-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2015-11-17"
 in_force_since: "2004-07-01"
 source_format: "lexwork"
 ---
 
-# Gebührentarif für den Strassenverkehr und die Schifffahrt
+# Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt
 
-Vom 08.07.2004 (Stand 01.01.2008)
+Vom 08.07.2004 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 8. Juli 2004)
 
@@ -531,7 +531,7 @@ Vom 08.07.2004 (Stand 01.01.2008)
 
 ### Art. 24 Inkrafttreten <a id="art-24"></a>
 
-<sup>1</sup> Dieser Gebührentarif tritt am 1. Juli 2004 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 
 SBE IX/3 150
 
@@ -548,3 +548,5 @@ SBE IX/3 150
 | 18.12.2007 | 01.01.2008 | Art. 15 | totalrevidiert | SBE X/6 432 |
 | 18.12.2007 | 01.01.2008 | Art. 20 | totalrevidiert | SBE X/6 432 |
 | 18.12.2007 | 01.01.2008 | Art. 21 | totalrevidiert | SBE X/6 432 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 24 Abs. 1 | geändert | SBE 2014 27 |

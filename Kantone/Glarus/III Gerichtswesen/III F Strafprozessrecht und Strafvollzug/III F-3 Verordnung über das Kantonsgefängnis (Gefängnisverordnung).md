@@ -1,25 +1,27 @@
 ---
 canton: "GL"
 nr: "III F/3"
-title: "Gefängnisreglement"
+title: "Verordnung über das Kantonsgefängnis vom 14. Mai 1996"
 short: "Gefängnisverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.3"
-version_date: "2011-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1996-05-14"
 in_force_since: "1997-07-01"
 source_format: "lexwork"
 ---
 
-# Gefängnisreglement
+# Verordnung über das Kantonsgefängnis vom 14. Mai 1996
 
-Vom 14.05.1996 (Stand 01.01.2011)
+(Gefängnisverordnung)
+
+Vom 14.05.1996 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 18 und 26 ff. des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 2. Mai 1965 (EG StGB)[^preamble-1]
+gestützt auf die Artikel 18 und 26 ff. des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 2. Mai 1965 (EG StGB)[^preamble-1],
 
-erlässt nachstehendes Reglement:
+verordnet:
 
 [^preamble-1]: GS [III E/1](https://gesetze.gl.ch/data/III-E.1/de)
 
@@ -33,32 +35,32 @@ erlässt nachstehendes Reglement:
 
 #### Art. 2 Aufnahme <a id="art-2"></a>
 
-<sup>1</sup> In die Gefangenenzellen des Kantonsgefängnisses werden aufgenommen:
+<sup>1</sup> In das Kantonsgefängnis werden insbesondere aufgenommen:
 
 - a. Untersuchungs- und Sicherheitsgefangene;
-- b. Auslieferungs-, Vorbereitungs- und Ausschaffungshäftlinge;
-- c. Gefangene, die eine Strafe im Sinne von Artikel 29 Absatz 2 EG StGB zu erstehen haben;
+- b. Auslieferungs-, Vorbereitungs-, Ausschaffungs- und Durchsetzungshäftlinge;
+- c. Gefangene, die eine Freiheitsstrafe von längstens sechs Monaten zu erstehen haben;
 - d. mit Freiheitsentzügen bestrafte Jugendliche;
 - e. in polizeilichen Gewahrsam genommene Personen;
-- f. administrativ festgenommene Personen bis zur Überführung in die zuständige Vollzugseinrichtung;
+- f. Personen im vorzeitigen Strafvollzug;
 - g. zu Freiheitsstrafe verurteilte oder strafrechtlich in eine Massnahmeanstalt eingewiesene Personen bis zu ihrer Überführung in die zuständige Vollzugseinrichtung.
 
 #### Art. 2a Vollzug <a id="art-2a"></a>
 
-<sup>1</sup> Der Vollzug der Freiheitsstrafen erfolgt nach den Bestimmungen dieses Reglements, der Hausordnung und von Weisungen.
+<sup>1</sup> Der Vollzug der Freiheitsstrafen erfolgt insbesondere nach den Regeln dieser und weiterer Verordnungen des Regierungsrates, der Hausordnung und von Weisungen der zuständigen Behörden.
 
 <sup>2</sup> Vorbehalten bleiben:
 
 - a. die Artikel 74–92 StGB;
 - b. besondere Bestimmungen der Bundesgesetzgebung über Ausländer und Asylsuchende;
-- c. Anordnungen der Verfahrensleitung bei der Untersuchungs- und Sicherheitshaft;
+- c. Anordnungen der Verfahrensleitung bei der Administrativ-, Untersuchungs- und Sicherheitshaft;
 - d. Anordnungen der Strafvollzugsbehörden.
 
 #### Art. 3 Empfang, Einweisung durch die Polizei <a id="art-3"></a>
 
-<sup>1</sup> Die direkt durch das Verhöramt eingewiesenen und die sich zum Strafvollzug meldenden Personen werden vom Gefangenenwart in Empfang genommen und eingeschlossen.
+<sup>1</sup> Die direkt durch die Staats- und Jugendanwaltschaft eingewiesenen und die sich zum Strafvollzug meldenden Personen werden von den Gefangenenbetreuern in Empfang genommen und eingeschlossen.
 
-<sup>2</sup> Erfolgt die Einweisung durch die Polizei, so hat diese die Einschliessung vorsorglich vorzunehmen und den Verhaftsrapport dem Gefangenenwart bzw. gegebenenfalls der Staats- und Jugendanwaltschaft zu übergeben. Aus dem Verhaftsrapport muss ersichtlich sein, wer die Verhaftung vorgenommen hat.
+<sup>2</sup> Erfolgt die Einweisung durch die Polizei, so hat diese die Einschliessung vorsorglich vorzunehmen und den Verhaftsrapport den Gefangenenbetreuern bzw. gegebenenfalls der Staats- und Jugendanwaltschaft zu übergeben. Aus dem Verhaftsrapport muss ersichtlich sein, wer die Verhaftung vorgenommen hat.
 
 <sup>3</sup> Zu Nachtzeiten erfolgen Einweisungen durch die Polizei nur in dringenden Fällen.
 
@@ -68,31 +70,31 @@ erlässt nachstehendes Reglement:
 
 #### Art. 5 Durchsuchung, Leibesvisitation <a id="art-5"></a>
 
-<sup>1</sup> Die Durchführung von Leibesvisitationen bei neu Eingewiesenen und Gefangenen, die im Verdacht stehen, auf sich oder in ihrem Körper unerlaubte Gegenstände zu verbergen, richtet sich nach Artikel 85 StGB. Die abgenommenen Gegenstände sind aufzulisten und die Fachstelle Justizvollzug bzw. nötigenfalls die Staats- und Jugendanwaltschaft zu informieren.
+<sup>1</sup> Die Durchführung von Leibesvisitationen bei neu Eingewiesenen oder Gefangenen, die im Verdacht stehen, auf sich oder in ihrem Körper unerlaubte Gegenstände zu verbergen, richtet sich nach Artikel 85 StGB. Die Leibesvisitation ist wenn möglich in zwei Phasen abzuwickeln. Die abgenommenen Gegenstände sind aufzulisten, und in Fällen von erheblicher Bedeutung ist die Fachstelle Justizvollzug bzw. nötigenfalls die Staats- und Jugendanwaltschaft zu informieren.
 
-<sup>2</sup> Bei männlichen Gefangenen erfolgt die Durchsuchung und Leibesvisitation durch den Gefangenenwart.
+<sup>2</sup> Bei männlichen Gefangenen erfolgt die Durchsuchung und Leibesvisitation durch einen männlichen Gefangenenbetreuer.
 
 <sup>3</sup> Die Durchsuchung und Leibesvisitation von weiblichen Gefangenen erfolgt durch eine Frau oder durch einen Arzt, welcher auch für eine allfällige erweiterte Leibesvisitation bei männlichen Gefangenen beizuziehen ist.
 
 #### Art. 6 Effektenverzeichnis <a id="art-6"></a>
 
-<sup>1</sup> Der Gefangenenwart hat über die abgenommenen Gegenstände ein Effektenverzeichnis zu erstellen; dieses ist vom Gefangenen unterschreiben zu lassen.
+<sup>1</sup> Die Gefangenenbetreuer haben über die abgenommenen Gegenstände ein Effektenverzeichnis zu erstellen; dieses ist vom Gefangenen unterschreiben zu lassen.
 
 #### Art. 7 Durchsuchung bei Einweisung durch die Polizei <a id="art-7"></a>
 
-<sup>1</sup> Bei Einweisung durch die Polizei ist die Durchsuchung und Leibesvisitation durch diese vorzunehmen und braucht nicht wiederholt zu werden. Das Effektenverzeichnis ist in diesem Fall durch die Polizei zu erstellen, unterschreiben zu lassen und an die Staats- und Jugendanwaltschaft bzw. den Gefangenenwart weiterzuleiten.
+<sup>1</sup> Bei Einweisung durch die Polizei ist die Durchsuchung und Leibesvisitation durch diese vorzunehmen und braucht nicht wiederholt zu werden. Das Effektenverzeichnis ist in diesem Fall durch die Polizei zu erstellen, unterschreiben zu lassen und an die Staats- und Jugendanwaltschaft bzw. die Gefangenenbetreuer weiterzuleiten.
 
 #### Art. 8 Zellenzuteilung <a id="art-8"></a>
 
-<sup>1</sup> Die Gefangenenwarte bestimmen, in welcher Zelle die Gefangenen untergebracht werden. Sie melden der Fachstelle Justizvollzug regelmässig die Belegung der Zellen.
+<sup>1</sup> Die Gefangenenbetreuer bestimmen, in welcher Zelle die Gefangenen untergebracht werden. Sie melden der Fachstelle Justizvollzug regelmässig die Belegung der Zellen.
 
-<sup>2</sup> Weibliche Gefangene sind in der speziell dafür vorgesehenen Zelle unterzubringen.
+<sup>2</sup> Weibliche Gefangene sind wenn möglich in der speziell dafür vorgesehenen Zelle unterzubringen.
 
 <sup>3</sup> Jugendliche sind in der speziell dafür vorgesehenen Zelle unterzubringen.
 
 #### Art. 9 Sicherheitsmassnahmen <a id="art-9"></a>
 
-<sup>1</sup> Für Eingewiesene, bei denen in erhöhtem Masse Fluchtgefahr oder die Gefahr der Gewaltanwendung gegen sich selbst, gegen Dritte oder gegen Sachen besteht, können die Gefangenenwarte im Einvernehmen mit der einweisenden Instanz besondere Sicherheitsmassnahmen anordnen.
+<sup>1</sup> Gegenüber Eingewiesenen, bei denen erhöhte Fluchtgefahr oder Gefahr der Gewaltanwendung gegen sich selbst oder gegen Dritte besteht, kann die Fachstelle Justizvollzug (bei Dringlichkeit vorsorglich die Gefangenenbetreuer) in Absprache mit der einweisenden Stelle zur Gewährleistung der Sicherheit angemessene zusätzliche Massnahmen anordnen, solange die erhöhte Gefahr besteht.
 
 <sup>2</sup> Als Sicherheitsmassnahmen kommen insbesondere in Betracht:
 
@@ -102,9 +104,9 @@ erlässt nachstehendes Reglement:
 
 #### Art. 10 Einzelhaft <a id="art-10"></a>
 
-<sup>1</sup> Die Gefangenenwarte ordnen im Einvernehmen mit der Fachstelle Justizvollzug die Einzelhaft gemäss Artikel 78 StGB an.
+<sup>1</sup> Die Fachstelle Justizvollzug ordnet nötigenfalls Einzelhaft gemäss Artikel 78 StGB an.
 
-<sup>2</sup> Im Übrigen soll die Freiheitsbeschränkung im Gemeinschaftsarrest durchgeführt werden, soweit dies aus betrieblichen Gründen möglich ist.
+<sup>2</sup> Im Übrigen wird die Freiheitsstrafe im Gemeinschaftshaft durchgeführt, soweit dies aus betrieblichen Gründen möglich ist.
 
 #### Art. 11 Zuständigkeit der Staats- und Jugendanwaltschaft <a id="art-11"></a>
 
@@ -112,17 +114,17 @@ erlässt nachstehendes Reglement:
 
 <sup>2</sup> Die Zuständigkeit der Staats- und Jugendanwaltschaft ist insbesondere auch bei Krankheit (Art. 31 und 32) oder Tod (Art. 33) und in Bezug auf die Gewährung von Besuchen (Art. 35) zu beachten.
 
-### 1.2. Pflichten des Gefangenenwartes
+### 1.2. Pflichten der Gefangenenbetreuer
 
-#### Art. 12 Gefangenenwarte <a id="art-12"></a>
+#### Art. 12 Gefangenenbetreuer <a id="art-12"></a>
 
-<sup>1</sup> Die Gefangenenwarte sind der Fachstelle Justizvollzug unterstellt.
+<sup>1</sup> Die Gefangenenbetreuer sind der Fachstelle Justizvollzug unterstellt.
 
-<sup>2</sup> Die Gefangenenwarte bringen den von ihnen erstellten Einsatzplan der Fachstelle Justizvollzug im Voraus zur Kenntnis.
+<sup>2</sup> Die Gefangenenbetreuer unterbreiten der Fachstelle Justizvollzug rechtzeitig im Voraus den Vorschlag des Einsatzplanes für den Folgemonat zur Genehmigung.
 
 #### Art. 13 Orientierung der Gefangenen, Kontrollpflicht <a id="art-13"></a>
 
-<sup>1</sup> Der Gefangenenwart übergibt den Gefangenen gleich nach der Einweisung ein Exemplar der Hausordnung, orientiert sie darüber und erteilt ihnen die nötigen Weisungen. Er führt eine Kontrolle über alle eingewiesenen Gefangenen. Diese soll enthalten:
+<sup>1</sup> Die Gefangenenbetreuer übergeben den Gefangenen gleich nach der Einweisung ein Exemplar der Hausordnung, orientieren sie darüber und erteilen ihnen die nötigen Anweisungen. Sie führen eine Kontrolle über alle eingewiesenen Gefangenen. Diese soll enthalten:
 
 - a. Geschlechts- und Vornamen, Geburtsdatum, Beruf, Heimatort und Wohnort des Gefangenen;
 - b. Tag und Stunde der Inhaftierung und der Entlassung;
@@ -131,11 +133,11 @@ erlässt nachstehendes Reglement:
 
 #### Art. 14 Meldung der Entlassung <a id="art-14"></a>
 
-<sup>1</sup> Die Gefangenenwarte erheben die vorgeschriebenen statistischen Daten und melden sie den zuständigen Stellen.
+<sup>1</sup> Die Gefangenenbetreuer erheben die vorgeschriebenen statistischen Daten und melden sie den zuständigen Stellen.
 
 #### Art. 15 Allgemeine Aufgaben der Gefangenenwarte <a id="art-15"></a>
 
-<sup>1</sup> Den Gefangenenwarten obliegen alle ihnen durch dieses Reglement übertragenen Aufgaben. Sie haben für die Durchführung der Bestimmungen dieses Reglements zu sorgen, soweit sie in ihrer Kompetenz stehen.
+<sup>1</sup> Den Gefangenbetreuern obliegen alle ihnen durch diese Verordnung übertragenen Aufgaben. Sie haben für die Durchführung der Bestimmungen dieser Verodnung zu sorgen, soweit sie in ihrer Kompetenz stehen.
 
 <sup>2</sup> Insbesondere sind die Gefangenenwarte verantwortlich:
 
@@ -145,35 +147,31 @@ erlässt nachstehendes Reglement:
 - d. für das Spazierenführen der Gefangenen;
 - e. für die Sicherstellung der ärztlichen, sozialen und seelsorgerischen Betreuung der Eingewiesenen;
 - f. für die Aufrechterhaltung von Sicherheit, Ruhe und Ordnung;
-- g. für die administrative und betriebliche Führung des Kantonsgefängnisses.
+- g. für eine angemessene und zweckmässige Beschäftigung der Insassen.
 
-<sup>3</sup> Für den Umgang mit gemein- oder fluchtgefährlichen Gefangenen können die Gefangenenwarte die Polizei beiziehen.
+<sup>3</sup> Für den Umgang mit gemein- oder fluchtgefährlichen Gefangenen können die Gefangenenbetreuer die Polizei beiziehen.
 
-#### Art. 15a Vollzugsplan <a id="art-15a"></a>
+#### Art. 15a … <a id="art-15a"></a>
 
-<sup>1</sup> Die Gefangenenwarte erarbeiten zusammen mit der eingewiesenen Person nach Massgabe der Vollzugsplanung der Einweisungsbehörden sowie der anwendbaren Vorschriften (Art. 75 Abs. 3 StGB) und Richtlinien den Vollzugsplan.
+#### Art. 16 Zellenkontrolle <a id="art-16"></a>
 
-<sup>2</sup> Dafür können bei Bedarf der Bewährungsdienst oder weitere Fachstellen beigezogen werden.
-
-#### Art. 16 Zellenbesichtigung <a id="art-16"></a>
-
-<sup>1</sup> Der Gefangenenwart hat in der Regel täglich die Zellen zu besichtigen und bei besonderen Vorkommnissen der Fachstelle Justizvollzug (in Bezug auf Untersuchungsgefangene der Staats- und Jugendanwaltschaft) Meldung zu erstatten.
+<sup>1</sup> Die Gefangenenbetreuer besichtigen und kontrollieren in unregelmässigen Abständen, mindestens aber einmal pro Woche, die Zellen der Insassen und erstatten der Fachstelle Justizvollzug bzw. der Staats- und Jugendanwaltschaft bei besonderen Vorkommnissen Meldung.
 
 #### Art. 17 Meldepflicht <a id="art-17"></a>
 
-<sup>1</sup> Wünscht ein Gefangener vor die Fachstelle zu treten, so hat der Gefangenenwart dies unverzüglich der Fachstelle oder deren Stellvertretung zu melden.
+<sup>1</sup> Wünscht ein Gefangener vor die Fachstelle zu treten, so haben die Gefangenenbetreuer dies unverzüglich der Fachstelle oder deren Stellvertretung zu melden.
 
 <sup>2</sup> Wünscht ein Untersuchungsgefangener mit der Staats- und Jugendanwaltschaft in Kontakt zu treten, so ist diese unverzüglich zu benachrichtigen.
 
 #### Art. 17a Gefängnishaushalt <a id="art-17a"></a>
 
-<sup>1</sup> Die Gefangenenwarte führen die monatliche Gefangenschaftsrechnung und rechnen mit der Staatskasse ab, namentlich auch bezüglich des Kostgeldes und des Arbeitsentgelts.
+<sup>1</sup> Die Gefangenenbetreuer führen die monatliche Gefangenschaftsrechnung und rechnen mit der Staatskasse ab, namentlich auch bezüglich des Kostgeldes und des Arbeitsentgelts.
 
 <sup>2</sup> Das Departement setzt nach Massgabe des übergeordneten Rechts und unter Vorbehalt von Vorgaben des Konkordates die Kostgeldansätze fest.
 
-#### Art. 18 Unterhaltung mit Gefangenen <a id="art-18"></a>
+#### Art. 18 Persönlicher Umgang mit den Gefangenen <a id="art-18"></a>
 
-<sup>1</sup> Die Gefangenenwarte beschränken Gespräche mit den Gefangenen auf das Nötige.
+<sup>1</sup> Die Gefangenenbetreuer beachten im persönlichen Umgang mit den Gefangenen die bewährten Grundsätze von Nähe und Distanz.
 
 <sup>2</sup> Bei Kollusionsgefahr kann die Staats- und Jugendanwaltschaft anordnen, dass einzelne Gefangene nicht untereinander Kontakt haben.
 
@@ -183,17 +181,15 @@ erlässt nachstehendes Reglement:
 
 <sup>1</sup> Der Fachstelle Justizvollzug obliegt die Aufsicht über das Gefangenenwesen und das Überwachen der Einhaltung der einschlägigen Vorschriften.
 
-<sup>2</sup> Das Departement für Sicherheit und Justiz bestimmt eine Stellvertretung.
-
-<sup>3</sup> …
+<sup>2–3</sup> …
 
 #### Art. 20 … <a id="art-20"></a>
 
 #### Art. 21 Inspektion, Kontrollen <a id="art-21"></a>
 
-<sup>1</sup> Die Fachstelle Justizvollzug nimmt regelmässig Zelleninspektionen vor und befragt die Gefangenen in Abwesenheit des Gefangenenwarts über die Wartung und Verpflegung. Bei Missständen schafft sie umgehend Abhilfe und informiert nötigenfalls die vorgesetzte Stelle.
+<sup>1</sup> Die Fachstelle Justizvollzug nimmt regelmässig Zelleninspektionen vor und befragt die Gefangenen in Abwesenheit der Gefangenenbetreuer über die Wartung und Verpflegung. Bei Missständen schafft sie umgehend Abhilfe und informiert nötigenfalls die vorgesetzte Stelle.
 
-<sup>2</sup> Der Gefangenenwart nimmt Urinkontrollen ab bzw. lässt solche vornehmen, wenn der Gefangene aus dem Urlaub zurückkehrt oder der Verdacht auf Konsum illegaler oder im Strafvollzug verbotener Substanzen (insbesondere von Alkohol) besteht.
+<sup>2</sup> Die Gefangenenbetreuer veranlassen Urinkontrollen, insbesondere nach der Rückkehr von Gefangenen aus Urlauben sowie bei Verdacht auf Konsum illegaler oder im Strafvollzug verbotener Substanzen.
 
 <sup>3</sup> Zur Durchführung weiterer Kontrollen leistet die Kantonspolizei auf Gesuch hin Fach- und Amtshilfe.
 
@@ -207,13 +203,13 @@ erlässt nachstehendes Reglement:
 
 #### Art. 23 Allgemeine Verhaltenspflichten <a id="art-23"></a>
 
-<sup>1</sup> Die Eingewiesenen haben sich ruhig und anständig zu verhalten und die Anweisungen der Gefangenenwarte zu befolgen.
+<sup>1</sup> Die Eingewiesenen haben sich ruhig und anständig zu verhalten und die Anweisungen der Gefangenenbetreuer zu befolgen.
 
 <sup>2</sup> Sie halten ihre Zellen sauber und in Ordnung und behandeln die Einrichtungen des Gefängnisses mit Sorgfalt.
 
 #### Art. 24 Verbot des Verkehrs mit Personen ausserhalb des Gefängnisses <a id="art-24"></a>
 
-<sup>1</sup> Die Gefangenen dürfen sich nicht mit Personen ausserhalb des Gefängnisses unterhalten und von diesen weder etwas empfangen noch ihnen etwas übergeben. Vorbehalten bleiben die Vorschriften unter 2.3. dieses Reglementes.
+<sup>1</sup> Die Gefangenen dürfen sich nicht mit Personen ausserhalb des Gefängnisses unterhalten und von diesen weder etwas empfangen noch ihnen etwas übergeben. Vorbehalten bleiben die Bestimmungen unter dem Titel 2.3 dieser Verordnung.
 
 #### Art. 25 Zelleneinrichtung, Schadenersatz <a id="art-25"></a>
 
@@ -225,23 +221,23 @@ erlässt nachstehendes Reglement:
 
 #### Art. 26 Arbeit der Gefangenen, Arbeitsentgelt <a id="art-26"></a>
 
-<sup>1</sup> Strafgefangene sind zur Arbeit verpflichtet. Die Arbeit hat soweit als möglich ihren Fähigkeiten, ihrer Ausbildung und ihren Neigungen sowie dem Arbeitsangebot zu entsprechen.
+<sup>1</sup> Die Gefangenen sind verpflichtet, die ihnen zugewiesenen Arbeiten zu verrichten. Die Arbeit und Beschäftigung hat soweit als möglich ihren Fähigkeiten, ihrer Ausbildung und ihren Neigungen sowie dem Arbeitsangebot zu entsprechen.
 
 <sup>2</sup> Strafgefangene können im Falle der Bewährung mit ihrer Zustimmung ausserhalb des Gefängnisses beschäftigt werden.
 
 <sup>3</sup> Die Strafgefangenen können mit dem Einverständnis der Fachstelle Justizvollzug eigene Arbeiten verrichten, soweit es die Verhältnisse im Gefängnis zulassen.
 
-<sup>4</sup> Der Gefangenenwart setzt das Arbeitsentgelt nach Massgabe von Artikel 12–17 Vollzugsverordnung zum Strafprozess, zum Straf- und Massnahmenvollzug und zur Opferhilfe (VSSMO)[^art_26-1] und der anwendbaren Konkordatsrichtlinien fest. Die Entschädigung geht zulasten der Staatskasse.
+<sup>4</sup> Die Gefangenenbetreuer setzen das Arbeitsentgelt nach Massgabe von Artikel 12 der Verordnung zum Straf- und Massnahmenvollzug und zur Opferhilfe (VSMO)[^art_26-1] und der anwendbaren Konkordatsrichtlinien fest. Die Entschädigung geht zulasten der Staatskasse.
 
 [^art_26-1]: GS [III F/7](https://gesetze.gl.ch/data/III-F.7/de)
 
 #### Art. 27 Spaziergänge <a id="art-27"></a>
 
-<sup>1</sup> Gefangenen, die nicht im Freien arbeiten, ist der Spaziergang von einer Stunde pro Tag spätestens nach einer Woche unter Aufsicht zu gestatten.
+<sup>1</sup> Gefangenen, die nicht im Freien arbeiten, ist der Spaziergang von einer Stunde pro Tag unter Aufsicht zu gestatten.
 
-<sup>2</sup> Wenn die Umstände es zwingend erfordern, kann diese Zeit höchstens während der ersten 30 Hafttage auf eine halbe Stunde reduziert werden.
+<sup>2</sup> …
 
-<sup>3</sup> Vorbehalten bleibt eine Beschränkung aus disziplinarischen Gründen oder bei gefährlichen Gefangenen.
+<sup>3</sup> Vorbehalten bleibt eine Beschränkung aus disziplinarischen sowie zwingenden betrieblichen Gründen oder bei gefährlichen Gefangenen.
 
 #### Art. 28 Verpflegung <a id="art-28"></a>
 
@@ -251,23 +247,23 @@ erlässt nachstehendes Reglement:
 
 #### Art. 29 Kleider, Wäsche <a id="art-29"></a>
 
-<sup>1</sup> Für Kleidung und Wäsche haben die Gefangenen bzw. deren Angehörige, Kindes- und Erwachsenenschutzbehörde usw. selber aufzukommen. Kann auf diese Weise das Notwendige nicht beschafft werden, so wird es vom Kanton zur Verfügung gestellt und kann bei der Entlassung wieder abgenommen werden.
+<sup>1</sup> Für Kleidung und Wäsche haben grundsätzlich die Gefangenen selber bzw. deren Angehörige oder die Sozial- bzw. Erwachsenenschutzbehörde zu sorgen bzw. aufzukommen. Notwendige fehlende Bekleidung wird vom Gefängnis zur Verfügung gestellt und den Gefangenen bei der Entlassung wieder abgenommen.
 
-<sup>2</sup> Die Kleidung soll nach Bedarf, die Leibwäsche mindestens wöchentlich gewechselt werden.
+<sup>2</sup> Die Kleidung und Leibwäsche soll nach Bedarf gewechselt und gewaschen werden.
 
 #### Art. 30 Körperpflege <a id="art-30"></a>
 
 <sup>1</sup> Die Eingewiesenen sind zur Körperpflege verpflichtet. Es werden ihnen dafür folgende Möglichkeiten gewährt:
 
 - a. tägliches Waschen und Rasieren;
-- b. wöchentlich eine Bade- oder Duschgelegenheit;
+- b. mindestens zwei Duschgelegenheiten pro Woche;
 - c. bei Bedarf Gelegenheit zum Haareschneiden.
 
-<sup>2</sup> Zur erkennungsdienstlichen Behandlung durch die Polizei haben die Gefangenen gewaschen, gekämmt und rasiert zu erscheinen. Die Polizei hat dem Gefangenenwart darüber genügend frühzeitig Mitteilung zu machen.
+<sup>2</sup> Zur erkennungsdienstlichen Behandlung durch die Polizei haben die Gefangenen gewaschen, gekämmt und rasiert zu erscheinen. Die Polizei hat die Gefangenenbetreuer darüber genügend frühzeitig zu informieren.
 
 #### Art. 31 Krankheit <a id="art-31"></a>
 
-<sup>1</sup> Meldet sich ein Gefangener krank oder besteht Verdacht auf eine Erkrankung, so hat der Gefangenenwart direkt den Gefängnisarzt und die Fachstelle Justizvollzug zu benachrichtigen.
+<sup>1</sup> Meldet sich ein Gefangener krank oder besteht Verdacht auf eine Erkrankung, so haben die Gefangenenbetreuer umgehend den Gefängnisarzt und die Fachstelle Justizvollzug zu benachrichtigen.
 
 #### Art. 32 Ärztliche Behandlung <a id="art-32"></a>
 
@@ -275,19 +271,19 @@ erlässt nachstehendes Reglement:
 
 <sup>2</sup> Zahnärztliche Behandlungen erfolgen nur, soweit sie unaufschiebbar sind.
 
-<sup>3</sup> Behandlungskosten werden vom Gefangenen bzw. von der für ihn zahlungspflichtigen Stelle bezogen.
+<sup>3</sup> Die Kosten ärztlicher Behandlung gehen grundsätzlich zulasten der gefangenen Person bzw. von deren Krankenkasse; subsidiär haften dafür bei Fürsorgeabhängigkeit die Sozialhilfe und schliesslich die Fachstelle Justizvollzug.
 
 #### Art. 32a Abgabe von Arzneimitteln <a id="art-32a"></a>
 
-<sup>1</sup> Arzneimittel dürfen vom Gefangenenwart grundsätzlich nur auf Anordnungen des Gefängnisarztes abgegeben werden.
+<sup>1</sup> Arzneimittel dürfen von den Gefangenenbetreuern grundsätzlich nur auf Anordnungen des Gefängnisarztes abgegeben werden.
 
 #### Art. 33 Tod eines Gefangenen <a id="art-33"></a>
 
-<sup>1</sup> Stirbt ein Gefangener, so hält der Gefängnisarzt die Totenschau und stellt den Totenschein aus. Der Gefangenenwart verständigt umgehend die Fachstelle Justizvollzug sowie das Verhöramt und macht Mitteilung an das Zivilstandsamt.
+<sup>1</sup> Stirbt ein Gefangener, so verständigen die Gefangenenbetreuer sofort die Kantonspolizei und die Fachstelle Justizvollzug. Der Gefängnisarzt nimmt die Totenschau vor und stellt den Totenschein aus. Die Fachstelle Justizvollzug macht die Mitteilung an das Zivilstandsamt.
 
 #### Art. 34 Gefängnisarzt <a id="art-34"></a>
 
-<sup>1</sup> Als Gefängnisarzt amtiert der Bezirksarzt für das Glarner Mittelland.
+<sup>1</sup> Als Gefängnisarzt amtet der Bezirksarzt für das Glarner Mittelland, bei Verhinderung ein anderer Bezirksarzt.
 
 ### 2.3. Verkehr der Gefangenen mit Dritten; Seelsorge und Vergünstigungen
 
@@ -295,13 +291,15 @@ erlässt nachstehendes Reglement:
 
 <sup>1</sup> Die eingewiesenen Personen dürfen im Rahmen der Hausordnung Besuch empfangen.
 
-<sup>2</sup> Die Besuche bedürfen einer Bewilligung des Gefangenenwarts bzw. des verfahrensleitenden Organs der Staats- und Jugendanwaltschaft.
+<sup>2</sup> Die Besuche bedürfen einer Bewilligung der Gefangenenbetreuer bzw. des verfahrensleitenden Organs der Staats- und Jugendanwaltschaft.
 
 <sup>3</sup> Die entsprechenden Gesuche sind frühzeitig zu stellen. Sie werden bewilligt, wenn der Besuch weder die Anstaltsordnung noch den Untersuchungszweck gefährdet.
 
-<sup>4</sup> Besuche von maximal zwei Personen sind in der Regel nur während der Besuchszeiten des Gefängnisses erlaubt.
+<sup>4</sup> Besuche sind nur während der Besuchszeiten des Gefängnisses erlaubt.
 
-<sup>5</sup> Die Besuche dauern längstens eine Stunde. Sie finden in dafür vorgesehenen Besuchszimmern statt.
+<sup>5</sup> Die Besuche pro Insasse sind grundsätzlich auf eine Stunde beschränkt; in besonderen Fällen kann eine längere Besuchszeit oder ein Besuch ausserhalb der ordentlichen Besuchszeiten bewilligt werden, soweit es der Gefängnisbetrieb zulässt.
+
+<sup>6</sup> Die Besuche finden in dafür vorgesehenen Besuchszimmern statt.
 
 #### Art. 35a Durchführung des Besuchsrechts <a id="art-35a"></a>
 
@@ -313,19 +311,13 @@ erlässt nachstehendes Reglement:
 
 <sup>4</sup> Die Überwachung des Besuchs ist ohne Wissen der Beteiligten nicht zulässig. Vorbehalten bleiben strafprozessuale Massnahmen.
 
-#### Art. 36 Besuchsrecht des Verteidigers <a id="art-36"></a>
-
-<sup>1</sup> Die Besuche des Verteidigers dürfen beaufsichtigt, nicht aber mitgehört werden.
-
-<sup>2</sup> Artikel 35a Absatz 2 ist sinngemäss anwendbar.
-
-<sup>3</sup> Die Fachstelle Justizvollzug bzw. die Staats- und Jugendanwaltschaft kann den anwaltlichen Kontakt bei erfolgtem Missbrauch für die Zukunft einschränken.
+#### Art. 36 … <a id="art-36"></a>
 
 #### Art. 37 Briefe, Pakete <a id="art-37"></a>
 
 <sup>1</sup> Die Eingewiesenen haben das Recht, Briefe abzusenden sowie Briefe und Pakete zu empfangen.
 
-<sup>2</sup> Ein- und ausgehende Briefe und andere Sendungen unterliegen im Untersuchungsverfahren der Kontrolle der Staats- und Jugendanwaltschaft, im Vollzug der Kontrolle der Gefangenenwarte. Im Strafvollzug kann bei begründeter Annahme, dass der Haftzweck und die Sicherheit nicht gefährdet werden, die Kontrolle auf Stichproben beschränkt werden. Vorbehalten bleiben abweichende Vorschriften bei besonderen Vollzugsformen.
+<sup>2</sup> Ein- und ausgehende Briefe und andere Sendungen unterliegen im Untersuchungsverfahren der Kontrolle der Staats- und Jugendanwaltschaft, im Vollzug der Kontrolle der Gefangenenbetreuer. Im Strafvollzug kann bei begründeter Annahme, dass der Haftzweck und die Sicherheit nicht gefährdet werden, die Kontrolle auf Stichproben beschränkt werden. Vorbehalten bleiben abweichende Vorschriften bei besonderen Vollzugsformen.
 
 <sup>3</sup> Briefe mit ungebührlichem Inhalt oder Mitteilungen, die sich auf das hängige Strafverfahren beziehen oder anderweitig gegen den Zweck der Haft verstossen, werden nicht weitergeleitet. Die eingewiesene Person ist darüber zu informieren, wenn ein Brief nicht weitergeleitet oder ausgehändigt, sondern zu den Akten gelegt wird.
 
@@ -339,11 +331,11 @@ erlässt nachstehendes Reglement:
 
 <sup>1</sup> Es besteht kein Anspruch auf Alkoholkonsum.
 
-<sup>2</sup> Die Gefangenenwarte können das Rauchen an dafür geeigneten Örtlichkeiten erlauben.
+<sup>2</sup> Die Gefangenenbetreuer können das Rauchen an dafür geeigneten Örtlichkeiten erlauben.
 
 #### Art. 40 Telefongespräche <a id="art-40"></a>
 
-<sup>1</sup> Die Eingewiesenen dürfen im Rahmen der entsprechenden Benutzungsordnung des Gefängnisses das Telefon auf eigene Kosten benutzen.
+<sup>1</sup> Die Insassen dürfen im Rahmen der Hausordnung des Gefängnisses das Telefon auf eigene Kosten benutzen. Den verschiedenen Haftarten ist Rechnung zu tragen.
 
 <sup>2</sup> Telefonisch eingegangene Mitteilungen werden nur in begründeten Fällen weitergeleitet.
 
@@ -351,25 +343,25 @@ erlässt nachstehendes Reglement:
 
 #### Art. 41 Seelsorge <a id="art-41"></a>
 
-<sup>1</sup> Gefangene dürfen auf Wunsch und im Einverständnis der Gefangenenwarte von Geistlichen, Seelsorgern oder Predigern betreut werden.
+<sup>1</sup> Gefangene dürfen auf Wunsch und im Einverständnis der Gefangenenbetreuer von Geistlichen, Seelsorgern oder Predigern betreut werden.
 
 <sup>2</sup> Diese Besuche werden, unter Vorbehalt des Missbrauchs, in der Regel nicht beaufsichtigt. Sie haben nach Möglichkeit zu den üblichen Besuchszeiten zu erfolgen.
 
-<sup>3</sup> Als Gefängnisgeistliche amtieren, falls nicht andere Geistliche gewünscht werden, die Ortspfarrer von Glarus.
+<sup>3</sup> …
 
 #### Art. 42 Soziale Betreuung <a id="art-42"></a>
 
-<sup>1</sup> Für die soziale Betreuung von Gefangenen im Strafvollzug und in der Untersuchungshaft ist der Bewährungsdienst zuständig. Die Eingewiesenen sind von den Gefangenenwarten auf dieses soziale Betreuungsangebot aufmerksam zu machen.
+<sup>1</sup> Für die soziale Betreuung von Gefangenen im Strafvollzug und in der Untersuchungshaft ist der Bewährungsdienst zuständig. Die Eingewiesenen sind von den Gefangenenbetreuern auf dieses soziale Betreuungsangebot aufmerksam zu machen.
 
 <sup>2</sup> Im Einverständnis mit der Fachstelle Justizvollzug können auch andere Fachpersonen beigezogen werden.
 
 #### Art. 43 Vergünstigungen <a id="art-43"></a>
 
-<sup>1</sup> Gefangene können mit Bewilligung der Gefangenenwarte wöchentlich bis zu drei Bücher aus der Bibliothek beziehen.
+<sup>1</sup> Gefangene dürfen bis zu drei Bücher auf einmal aus der Gefängnisbibliothek beziehen.
 
-<sup>2</sup> Nach einer Haftdauer von einer Woche können sie auf eigene Kosten bis zu zwei Zeitungen oder Zeitschriften abonnieren. Diese sind ihnen vom Verlag oder einer Zeitungsagentur zuzustellen. Sie werden nach Haftende nicht nachgeschickt.
+<sup>2</sup> Sie können auf eigene Kosten bis zu zwei Zeitungen oder Zeitschriften abonnieren; diese werden den Entlassenen nach Haftende nicht nachgeschickt.
 
-<sup>3</sup> Den Gefangenen kann die Benutzung eines Fernsehgerätes auf eigene Kosten erlaubt werden. Die notwendigen Weisungen über die Benutzung erteilt der Gefangenenwart. Werden Dritte durch den Betrieb gestört oder wird das Gerät auf irgendeine Art missbraucht, wird dieses sofort eingezogen.
+<sup>3</sup> Den Gefangenen kann die Benutzung eines Fernsehgerätes auf eigene Kosten erlaubt werden. Die notwendigen Anweisungen über die Benutzung erteilen die Gefangenenbetreuer. Werden Dritte durch den Betrieb gestört oder wird das Gerät auf irgendeine Art missbraucht, wird dieses sofort eingezogen.
 
 <sup>4</sup> Gefährdet der Bezug von Büchern, Zeitungen, Zeitschriften oder die Benutzung eines Radio- oder Fernsehgerätes den Haftzweck oder die Sicherheit oder verursachen diese Vergünstigungen erhebliche Umtriebe, sind sie von der Fachstelle Justizvollzug zu beschränken oder zu verbieten.
 
@@ -379,7 +371,7 @@ erlässt nachstehendes Reglement:
 
 <sup>1</sup> Es besteht kein Rechtsanspruch auf Urlaub.
 
-<sup>2</sup> Die Gewährung von Urlauben richtet sich nach Artikel 11 VSSMO und der Richtlinie der Ostschweizer Strafvollzugskommission[^art_44-1].
+<sup>2</sup> Die Gewährung von Urlauben richtet sich nach Artikel 11 VSMO und der Richtlinie der Ostschweizer Strafvollzugskommission[^art_44-1].
 
 [^art_44-1]: Einsehbar bei der Fachstelle Justizvollzug oder www.justizvollzug.ch oder www.prison.ch
 
@@ -397,19 +389,15 @@ erlässt nachstehendes Reglement:
 
 <sup>1</sup> Die Entlassung aus dem Strafvollzug erfolgt ohne Weiteres nach Ablauf der Strafdauer oder auf Anweisung der zuständigen Behörden.
 
-#### Art. 51 Administrativ Eingewiesene und Polizeigefangene <a id="art-51"></a>
-
-<sup>1</sup> Können administrativ eingewiesene Personen nicht in eine Anstalt überführt werden, erfolgt die Entlassung auf Verfügung der zuständigen Behörde.
-
-<sup>2</sup> Die Entlassung der Polizeihäftlinge erfolgt auf Verfügung des Polizeikommandos.
+#### Art. 51 … <a id="art-51"></a>
 
 #### Art. 52 Austritt, Kontrolle der Zelle <a id="art-52"></a>
 
-<sup>1</sup> Vor der Entlassung sind die Zelle und das Inventar vom Gefangenenwart auf allfällige Schäden zu kontrollieren.
+<sup>1</sup> Vor der Entlassung sind die Zelle und das Inventar von den Gefangenenbetreuern auf allfällige Schäden zu kontrollieren.
 
 <sup>2</sup> Die Eingewiesenen haften für den von ihnen schuldhaft verursachten Schaden. Dieser kann mit dem verwalteten Bargeld verrechnet werden.
 
-<sup>3</sup> Die abgenommenen Effekten, Schriften und das Bargeld sind gegen unterschriftliche Bestätigung auszuhändigen. Das Arbeitsentgelt wird in der Regel gemäss den Anweisungen der Fachstelle Justizvollzug und in allfälliger Absprache mit dem Bewährungsdienst auf ein Konto des Eingewiesenen überwiesen (Art. 15 VSSMO).
+<sup>3</sup> Die abgenommenen Effekten, Schriften und das Bargeld sind den Gefangenen gegen unterschriftliche Bestätigung auszuhändigen. Grössere Beträge aus Arbeitsentgelt werden in der Regel auf ein Konto des Gefangenen überwiesen; kleine Beträge können in bar ausbezahlt werden.
 
 ### 2.6.
 
@@ -419,7 +407,7 @@ erlässt nachstehendes Reglement:
 
 ### Art. 55 Inkraftsetzung <a id="art-55"></a>
 
-<sup>1</sup> Dieses Reglement tritt am 1. Juli 1997 in Kraft und ersetzt das Gefängnisreglement vom 25. September 1978.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 1997 in Kraft und ersetzt das Gefängnisreglement vom 25. September 1978.
 
 SBE VI/3 256
 
@@ -502,3 +490,76 @@ SBE VI/3 256
 | 30.11.2010 | 01.01.2011 | Art. 43 Abs. 3 | geändert | SBE XI/8 516 |
 | 30.11.2010 | 01.01.2011 | Art. 43 Abs. 5 | eingefügt | SBE XI/8 516 |
 | 30.11.2010 | 01.01.2011 | Art. 49 | totalrevidiert | SBE XI/8 516 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1, b. | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1, c. | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1, f. | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 2a Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 2a Abs. 2, c. | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Titel 1.2. | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 12 | Sachüberschrift geänd. | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 12 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 12 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 13 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 15 Abs. 2, g. | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 15 Abs. 3 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 15a | aufgehoben | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 16 | Sachüberschrift geänd. | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 17 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 17a Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 18 | Sachüberschrift geänd. | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 18 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 19 Abs. 2 | aufgehoben | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 21 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 21 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 23 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 24 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 26 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 26 Abs. 4 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 27 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 27 Abs. 2 | aufgehoben | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 27 Abs. 3 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 29 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 29 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 30 Abs. 1, b. | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 30 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 31 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 32 Abs. 3 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 32a Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 33 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 34 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 35 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 35 Abs. 4 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 35 Abs. 5 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 35 Abs. 6 | eingefügt | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 36 | aufgehoben | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 37 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 39 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 40 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 41 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 41 Abs. 3 | aufgehoben | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 42 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 43 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 43 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 43 Abs. 3 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 44 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 51 | aufgehoben | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 52 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 52 Abs. 3 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 55 Abs. 1 | geändert | SBE 2014 27 |
