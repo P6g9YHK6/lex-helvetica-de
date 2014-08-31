@@ -4,7 +4,7 @@ nr: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 short: "Personalgesetz, PG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.1"
-version_date: "2014-06-25"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2002-05-05"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz)
 
-Vom 05.05.2002 (Stand 25.06.2014)
+Vom 05.05.2002 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -181,6 +181,8 @@ Vom 05.05.2002 (Stand 25.06.2014)
 ### Art. 26 Amtsgeheimnis <a id="art-26"></a>
 
 <sup>1</sup> Wer im Staatsdienst steht, unterliegt dem Amtsgeheimnis. Artikel 27 des Regierungs- und Verwaltungsorganisationsgesetzes[^art_26-1] bzw. Artikel 3b des Gerichtsorganisationsgesetzes gilt sinngemäss
+
+<sup>2</sup> Der Regierungsrat kann die Entbindung der zur Verwaltung gehörenden Angestellten vom Amtsgeheimnis im Sinne von Artikel 320 Absatz 2 StGB an eine andere als die für personalrechtliche Entscheide zuständige Behörde übertragen.
 
 [^art_26-1]: GS [II A/3/2](https://gesetze.gl.ch/data/II-A.3.2/de)
 
