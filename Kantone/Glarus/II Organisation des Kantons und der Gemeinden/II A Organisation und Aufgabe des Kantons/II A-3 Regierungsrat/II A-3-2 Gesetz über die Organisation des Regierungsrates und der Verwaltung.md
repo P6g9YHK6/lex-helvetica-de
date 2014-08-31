@@ -4,7 +4,7 @@ nr: "II A/3/2"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsgesetz; RVOG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.2"
-version_date: "2013-09-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2004-05-02"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsgesetz; RVOG)
 
-Vom 02.05.2004 (Stand 01.09.2013)
+Vom 02.05.2004 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2004)
 
@@ -39,15 +39,13 @@ Vom 02.05.2004 (Stand 01.09.2013)
 
 <sup>2</sup> Die Planungen nennen die Ziele und deren Prioritäten. Der Regierungsrat sorgt für die Abstimmung mit der Finanzplanung gemäss dem Finanzhaushaltgesetz.[^art_3-1]
 
-<sup>3</sup> Der Regierungsrat legt dem Landrat spätestens bis zur ordentlichen Beratung des Voranschlags sein Legislaturprogramm, welches auf den Planungen gemäss dieser Bestimmung beruht, zur Genehmigung vor; er erstattet zugleich Bericht über die Verwirklichung des für die vorangehende Legislatur erstellten Programmes.
+<sup>3</sup> Der Regierungsrat legt dem Landrat spätestens bis zur ordentlichen Beratung des Budgets sein Legislaturprogramm, welches auf den Planungen gemäss dieser Bestimmung beruht, zur Genehmigung vor; er erstattet zugleich Bericht über die Verwirklichung des für die vorangehende Legislatur erstellten Programmes.
 
 [^art_3-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
 
 ### Art. 4 Information der Öffentlichkeit <a id="art-4"></a>
 
-<sup>1</sup> Regierungsrat und Verwaltung sorgen für die sach- und zeitgerechte Information der Öffentlichkeit über laufende Sachgeschäfte, Probleme und Vorhaben von allgemeinem Interesse. Vorbehalten bleibt das Amtsgeheimnis (Art. 27). Die Information der Stimmberechtigten über die Landsgemeindegeschäfte richtet sich nach Artikel 62 der Kantonsverfassung.[^art_4-1]
-
-[^art_4-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+<sup>1</sup> Regierungsrat und Verwaltung sorgen für die sach- und zeitgerechte Information der Öffentlichkeit über laufende Sachgeschäfte, Probleme und Vorhaben von allgemeinem Interesse. Vorbehalten bleibt das Amtsgeheimnis (Art. 27).
 
 ## 2. Organisation des Regierungsrates
 
@@ -220,7 +218,7 @@ Vom 02.05.2004 (Stand 01.09.2013)
 
 <sup>1</sup> Die Regierungsmitglieder und die Mitglieder der übrigen Verwaltungsbehörden sowie die mit Verwaltungsaufgaben betrauten privaten Personen sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind.
 
-<sup>2</sup> Ihrer Natur nach geheim zu halten sind insbesondere Angaben über das Privatleben von Personen, über Geschäftsgeheimnisse von Unternehmen, über Angelegenheiten der Fürsorge und der Gesundheitspflege sowie über administrative oder strafrechtliche Verfolgungen und Sanktionen.
+<sup>2</sup> Ihrer Natur nach geheim zu halten sind insbesondere Angaben über das Privatleben von Personen, über Geschäftsgeheimnisse von Unternehmen, über Angelegenheiten der Sozialhilfe und der Gesundheitspflege sowie über administrative oder strafrechtliche Verfolgungen und Sanktionen.
 
 <sup>3</sup> Die Pflicht zur Amtsverschwiegenheit bleibt auch nach dem Ausscheiden aus der Behörde bestehen.
 
@@ -234,7 +232,7 @@ Vom 02.05.2004 (Stand 01.09.2013)
 
 <sup>1</sup> Die Regierungsmitglieder dürfen keinen Beruf ausüben und kein Gewerbe betreiben.
 
-<sup>2</sup> Sie dürfen nicht bei Gesellschaften, die einen Erwerb bezwecken, als Mitglied der Verwaltung oder der Revisions- bzw. Kontrollstelle tätig sein. Vorbehalten bleibt die Wahrnehmung solcher Funktionen in Ausübung des Regierungsamtes oder zur Unterstützung von Gesellschaften, welche für die Entwicklung des Kantons oder einer Region von erheblicher Bedeutung sind.
+<sup>2</sup> Sie dürfen nicht in Gesellschaften, die einen Erwerb bezwecken, als Mitglied der Verwaltung oder bei der Revision tätig sein. Vorbehalten bleibt die Wahrnehmung solcher Funktionen in Ausübung des Regierungsamtes oder zur Unterstützung von Gesellschaften, welche für die Entwicklung des Kantons oder einer Region von erheblicher Bedeutung sind.
 
 <sup>3</sup> Sie dürfen im Übrigen ihnen von der Kantonsverfassung erlaubte öffentliche Ämter sowie Tätigkeiten in politischen, gemeinnützigen oder kulturellen Organisationen nur ausüben, wenn diese mit ihrem Vollamt und mit ihrer Unabhängigkeit vereinbar sind.
 
@@ -292,3 +290,7 @@ SBE IX/2 113
 | 07.05.2006 | 07.05.2006 | Art. 35 Abs. 1 | geändert | SBE X/1 22 |
 | 01.05.2011 | 01.01.2012 | Art. 3 Abs. 3 | geändert | SBE XII/2 88 |
 | 06.05.2012 | 01.09.2013 | Art. 10 Abs. 3 | eingefügt | SBE XII/4 243 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 3 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 27 Abs. 2 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 29 Abs. 2 | geändert | SBE 2014 36 |
