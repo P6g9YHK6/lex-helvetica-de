@@ -4,7 +4,7 @@ nr: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 short: "Bildungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.3"
-version_date: "2014-06-25"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2001-05-06"
 in_force_since: "2004-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Bildungsgesetz)
 
-Vom 06.05.2001 (Stand 25.06.2014)
+Vom 06.05.2001 (Stand 01.09.2014)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -218,26 +218,11 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>1</sup> Zur Vermittlung einer umfassenden Allgemeinbildung und als Vorbereitung auf das Studium an einer Hochschule, Universität oder einer Fachhochschule führt der Kanton eine Kantonsschule. Die Kantonsschule ist unterteilt in eine Fachmittelschule und in ein Gymnasium.
 
-<sup>2</sup> Der Landrat erlässt eine Schulordnung der Kantonsschule[^art_32-1]. Er regelt insbesondere die Organisation der Kantonsschule und ihre Beaufsichtigung, die Anforderungen an die Lehrpersonen und deren Wahl sowie die Rechte und Pflichten der Lernenden, der Lehrpersonen und der Erziehungsberechtigten.
+<sup>2</sup> Die Kantonsschule wird von der Schulleitung geführt und steht unter der Aufsicht des Kantonsschulrats. Der Landrat regelt die Grundzüge der Organisation sowie der Aufsicht.
 
-<sup>3</sup> Der Regierungsrat regelt die Aufnahme in die Fachmittelschule und in den nachobligatorischen Teil des Gymnasiums.[^art_32-2]
+<sup>3</sup> …
 
-[^art_32-1]: GS [IV B/4/2](https://gesetze.gl.ch/data/IV-B.4.2/de)
-[^art_32-2]: GS [IV B/4/4](https://gesetze.gl.ch/data/IV-B.4.4/de)
-
-### Art. 33 Fachmittelschule <a id="art-33"></a>
-
-<sup>1</sup> Der Unterricht an der Fachmittelschule umfasst einen dreijährigen Kurs (zwölftes bis vierzehntes Schuljahr). Er ermöglicht den Zugang zu Berufen, welche eine über die obligatorische Schulzeit hinausreichende Vorbildung erfordern. Er genügt den Anforderungen des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen.
-
-### Art. 34 Zweiter Teil Mittelstufe und Oberstufe Gymnasium <a id="art-34"></a>
-
-<sup>1</sup> Der Unterricht am Gymnasium umfasst in der Sekundarstufe II ein Jahr in der Mittelstufe (zwölftes Schuljahr) und zwei Jahre in der Oberstufe (dreizehntes und vierzehntes Schuljahr).
-
-<sup>2</sup> Das Gymnasium genügt den Anforderungen der Verordnung des Bundesrates bzw. des Reglements der EDK über die Anerkennung von gymnasialen Maturitätsausweisen[^art_34-1].
-
-[^art_34-1]: GS [IV B/4/5/1](https://gesetze.gl.ch/data/IV-B.4.5.1/de)
-
-### Art. 35 … <a id="art-35"></a>
+### Art. 33–35 … <a id="art-33"></a> <a id="art-34"></a> <a id="art-35"></a>
 
 ### Art. 36 Auswärtige Bildungsgänge <a id="art-36"></a>
 
@@ -367,9 +352,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 ## 4. Erziehungsberechtigte
 
-### Art. 55 Erziehungsberechtigte <a id="art-55"></a>
-
-<sup>1</sup> Die in diesem Gesetz den Erziehungsberechtigten übertragenen Rechte und Pflichten werden durch die im Schweizerischen Zivilgesetzbuch bezeichneten Personen und nach dessen Bestimmungen ausgeübt.
+### Art. 55 … <a id="art-55"></a>
 
 ### Art. 56 Rechte der Erziehungsberechtigten <a id="art-56"></a>
 
@@ -405,6 +388,10 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>2</sup> Personen, die an kantonalen Schulen Funktionen der Schulleitung ausüben, unterstehen bezüglich der Unvereinbarkeiten den Bestimmungen für die Kantonsangestellten.
 
+### Art. 58a Anwendbares Recht <a id="art-58a"></a>
+
+<sup>1</sup> Soweit die Bildungsgesetzgebung keine eigene Regelung enthält, gelten für die Rechtsstellung der Lehrpersonen die Bestimmungen der kantonalen Personalgesetzgebung sinngemäss.
+
 ### Art. 59 Rechte der Lehrpersonen <a id="art-59"></a>
 
 <sup>1</sup> Die Lehrpersonen haben das Recht:
@@ -419,7 +406,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>2</sup> Sie haben die seelische, geistige und körperliche Integrität der ihnen anvertrauten Lernenden zu respektieren.
 
-<sup>3</sup> Bezüglich der Wahrung des Berufsgeheimnisses und des Verbotes der Annahme von Geschenken gelten für die Lehrpersonen die entsprechenden Bestimmungen des Gemeindegesetzes sinngemäss.
+<sup>3</sup> …
 
 ### Art. 61 Berufsauftrag <a id="art-61"></a>
 
@@ -439,7 +426,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>2</sup> …
 
-<sup>3</sup> Die Anstellungsinstanz erlässt eine Anstellungsverfügung, die jeder Lehrperson in schriftlicher Form eröffnet wird.
+<sup>3</sup> Das Anstellungsverhältnis wird durch einen schriftlichen Vertrag begründet.
 
 ### Art. 64 Anstellungsinstanzen <a id="art-64"></a>
 
@@ -459,37 +446,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>3</sup> Teilen Lehrpersonen ein Vollpensum, hat die Kündigung auf Ende eines Semesters bis 28. Februar bzw. bis 30. September zu erfolgen. Kündigt eine der beiden Lehrkräfte, so kann die Anstellungsinstanz das Dienstverhältnis der anderen Lehrkraft ebenfalls auflösen. Für diese Kündigungen gelten die Fristen gemäss Absatz 2.
 
-### Art. 67 Disziplinarmassnahmen gegenüber Lehrpersonen <a id="art-67"></a>
-
-<sup>1</sup> Die schuldhafte Verletzung oder Vernachlässigung der Berufspflicht kann disziplinarisch geahndet werden.
-
-<sup>2</sup> Die Schulleitung kann einen Verweis aussprechen.
-
-<sup>3</sup> Als weitere Disziplinarmassnahmen fallen Lohnreduktion, Einstellung im Dienst und Entlassung in Betracht; darüber entscheidet die Anstellungsinstanz auf Antrag der Schulleitung.
-
-<sup>4</sup> Die einzelnen Disziplinarmassnahmen können miteinander verbunden werden.
-
-### Art. 68 Vorzeitige Auflösung des Anstellungsverhältnisses aus wichtigen Gründen <a id="art-68"></a>
-
-<sup>1</sup> Jedes Anstellungsverhältnis kann durch die Anstellungsinstanz aus wichtigen Gründen vorzeitig aufgelöst werden.
-
-<sup>2</sup> Als wichtiger Grund gilt insbesondere jeder Umstand, bei dessen Vorhandensein der Anstellungsinstanz die Fortsetzung des Anstellungsverhältnisses nach Treu und Glauben nicht mehr zugemutet werden kann.
-
-### Art. 69 Altersrücktritt <a id="art-69"></a>
-
-<sup>1</sup> Der Altersrücktritt kann zwischen dem vollendeten 60. und dem vollendeten 65. Altersjahr auf Ende des Semesters erklärt werden.
-
-<sup>2</sup> Der Rücktritt ist in gleicher Weise wie eine Kündigung mitzuteilen (Art. 66 Abs. 2 und 3).
-
-<sup>3</sup> Die finanziellen Folgen des Rücktrittes richten sich nach den Statuten der Vorsorgeeinrichtung.
-
-### Art. 70 Nebenberuf, anderweitige Tätigkeiten <a id="art-70"></a>
-
-<sup>1</sup> Lehrpersonen mit vollzeitlicher Anstellung dürfen weder einen anderen Beruf ausüben noch ein Gewerbe betreiben.
-
-<sup>2</sup> Die Ausübung einer besoldeten Nebenbeschäftigung und die Annahme eines öffentlichen Amtes durch Lehrpersonen mit vollzeitlicher Anstellung bedürfen der Bewilligung der Anstellungsinstanz. Die Bewilligung wird verweigert, wenn durch die Nebenbeschäftigung oder die Annahme des öffentlichen Amtes die Berufsausübung voraussichtlich nachteilig beeinflusst wird.
-
-<sup>3</sup> Erteilte Bewilligungen können in begründeten Fällen wieder entzogen werden.
+### Art. 67–70 … <a id="art-67"></a> <a id="art-68"></a> <a id="art-69"></a> <a id="art-70"></a>
 
 ### Art. 71 Mutterschaftsurlaub <a id="art-71"></a>
 
@@ -881,3 +838,15 @@ SBE VII/9 448
 | 06.05.2012 | 01.01.2013 | Art. 45 Abs. 4 | geändert | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 53 Abs. 2 | geändert | SBE XII/4 282 |
 | 05.05.2013 | 25.06.2014 | Art. 58 Abs. 2 | eingefügt | SBE 2013 20 |
+| 04.05.2014 | 01.09.2014 | Art. 32 Abs. 2 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 32 Abs. 3 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 33 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 34 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 55 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 58a | eingefügt | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 60 Abs. 3 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 63 Abs. 3 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 67 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 68 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 69 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 70 | aufgehoben | SBE 2014 38 |
