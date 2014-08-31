@@ -4,7 +4,7 @@ nr: "V A/11/1"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.1"
-version_date: "2013-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1988-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Polizeigesetz des Kantons Glarus
 
-Vom 06.05.2007 (Stand 01.01.2013)
+Vom 06.05.2007 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -61,9 +61,9 @@ Vom 06.05.2007 (Stand 01.01.2013)
 
 <sup>2</sup> Die Genehmigung von mit dem Bund, den Kantonen oder dem Ausland ausgehandelten Konkordaten und Verträgen über die polizeiliche Zusammenarbeit und den grenzüberschreitenden Polizeieinsatz erfolgt nach Massgabe der Kantonsverfassung.
 
-<sup>3</sup> Der Regierungsrat kann in besonderen Lagen andere Kantone, den Bund oder das Ausland um Unterstützung ersuchen oder den Einsatz der Kantonspolizei in anderen Kantonen, dem Bund oder dem Ausland anordnen.
+<sup>3</sup> Der Regierungsrat kann in besonderen Lagen andere Kantone, den Bund oder das Ausland um Unterstützung ersuchen oder dort den Einsatz der Kantonspolizei anordnen. Wiederkehrende Einsätze für Sport- oder Kulturveranstaltungen oder für internationale Anlässe und dergleichen können vom Regierungsrat über einen längeren Zeitraum bewilligt werden.
 
-<sup>4</sup> Bei hoher zeitlicher und sachlicher Dringlichkeit kann das Polizeikommando die notwendigen Anordnungen treffen; davon ausgenommen ist die Anordnung eines Einsatzes in das Ausland. Es hat das zuständige Departement hiervon sofort in Kenntnis zu setzen.
+<sup>4</sup> In dringenden Fällen entscheidet das Polizeikommando. Das Departement ist sobald als möglich in Kenntnis zu setzen.
 
 ## 2. Grundsätze polizeilichen Handelns
 
@@ -263,9 +263,22 @@ Vom 06.05.2007 (Stand 01.01.2013)
 
 <sup>5</sup> Werden die sichergestellten Gegenstände trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt darauf niemand Anspruch, sind die Gegenstände schneller Wertverminderung ausgesetzt oder ist ihre Aufbewahrung mit erheblichen Kosten oder Schwierigkeiten verbunden, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet werden.
 
-### Art. 25 Überwachung <a id="art-25"></a>
+### Art. 25 Überwachung im Allgemeinen <a id="art-25"></a>
 
-<sup>1</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben allgemein zugängliche Orte mit technischen Geräten offen oder verdeckt überwachen und soweit notwendig Bild- und Tonaufnahmen machen.
+<sup>1</sup> Zur Erfüllung ihres Auftrages darf die Kantonspolizei den öffentlich zugänglichen Raum in der Weise mit Audio- und Videogeräten überwachen, dass Personen nicht identifiziert werden können.
+
+<sup>2</sup> Die weitergehende Auswertung von Aufzeichnungen durch die Staatsanwaltschaft zur Verfolgung von Verbrechen und Vergehen bleibt vorbehalten.
+
+### Art. 25a Überwachung mit der Möglichkeit zur Personenidentifikation <a id="art-25a"></a>
+
+<sup>1</sup> Zur Wahrung der öffentlichen Sicherheit und Ordnung sowie zur Verhinderung und Erkennung strafbarer Handlungen, insbesondere zum Schutz von Personen, darf die Polizei den öffentlich zugänglichen Raum in der Weise mit Audio- und Videogeräten überwachen, dass Personen identifiziert werden können.
+
+<sup>2</sup> Die Überwachung muss vom Polizeikommandanten angeordnet sowie örtlich und zeitlich begrenzt werden. Sie setzt voraus, dass:
+
+- a. am überwachten Ort Straftaten bereits begangen worden sind oder mit solchen zu rechnen ist und
+- b. keine weniger eingreifenden Mittel zur Verfügung stehen.
+
+<sup>3</sup> Die Öffentlichkeit ist durch Hinweistafeln, Anzeigen auf Bildschirmen oder in anderer geeigneter Weise auf den Einsatz der Audio- und Videogeräte aufmerksam zu machen.
 
 ### Art. 26 Polizeiliche Berichte <a id="art-26"></a>
 
@@ -446,40 +459,49 @@ Vom 06.05.2007 (Stand 01.01.2013)
 
 [^art_39-1]: GS [II F/2](https://gesetze.gl.ch/data/II-F.2/de)
 
-## 9. Private Ordnungs-, Sicherheits-, Detekteidienste
+## 9. Private Sicherheitsdienstleistungen
 
 ### Art. 40 Pflichten <a id="art-40"></a>
 
-<sup>1</sup> Private Ordnungs-, Sicherheits- und Detekteidienste oder in diesem Bereich gewerbsmässig tätige Privatpersonen haben
+<sup>1</sup> Private Erbringer von Sicherheitsdienstleistungen beachten das staatliche Gewaltmonopol und stehen im Kontakt mit der Polizei. Insbesondere haben sie:
 
-- a. der Kantonspolizei Auskunft über getroffene und geplante Massnahmen zu erteilen und alle besonderen Vorkommnisse zu melden, sofern dies für die polizeiliche Aufgabenerfüllung relevant ist;
-- b. über ihre Wahrnehmungen aus dem Bereich der Tätigkeit der Polizei Stillschweigen zu bewahren;
-- c. alles zu unterlassen, was zu ihrer Verwechslung mit Polizeiorganen führen oder die Erfüllung der Aufgabe der Kantonspolizei beeinträchtigen könnte.
+- a. der Polizei die Gefährdung oder Verletzung bedeutsamer Rechtsgüter zu melden, sofern dies ein Einschreiten der Polizei erfordert;
+- b. der Polizei auf Verlangen Auskunft über getroffene und geplante Einsatzmassnahmen zu erteilen;
+- c. über ihre Wahrnehmungen aus den Tätigkeitsbereichen der Polizei Stillschweigen zu bewahren;
+- d. Handlungen der Polizei und anderer Behörden nicht zu behindern und bei gemeinsamen Einsätzen mit ihnen zusammenzuarbeiten.
 
-<sup>2</sup> Wer die Verhaltenspflichten gemäss Absatz 1 verletzt, wird mit Busse bestraft.
+<sup>2</sup> Die Erscheinung der privaten Sicherheitsdienstleister in der Öffentlichkeit darf zu keiner Verwechslung mit staatlichen Behörden und Institutionen Anlass geben. Das Sicherheitsgefühl der Bevölkerung beeinträchtigende Werbung ist untersagt.
 
 ### Art. 41 Bewilligung <a id="art-41"></a>
 
-<sup>1</sup> Der Regierungsrat kann die Tätigkeiten von privaten Ordnungs-, Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig tätigen Privatpersonen einer Bewilligungspflicht unterstellen und für diese spezielle Regelungen erlassen.
+<sup>1</sup> Der Regierungsrat kann die Tätigkeit privater Erbringer von Sicherheitsdienstleistungen einer Bewilligungspflicht unterstellen und hierfür besondere zusätzliche Regelungen erlassen.
 
-### Art. 42 Verbot <a id="art-42"></a>
+### Art. 42 Sanktionen <a id="art-42"></a>
 
-<sup>1</sup> Das zuständige Departement kann die Tätigkeiten von privaten Ordnungs-, Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig tätigen Privatpersonen verbieten bzw. eine erteilte Bewilligung entziehen, wenn
+<sup>1</sup> Die zuständige Verwaltungsbehörde sistiert oder verbietet die Tätigkeit eines privaten Sicherheitsdienstleisters, insbesondere wenn dieser:
 
-- a. sie wiederholt gegen die Verhaltenspflichten gemäss Artikel 40 verstossen;
-- b. sie wegen eines Verbrechens oder Vergehens verurteilt worden sind;
-- c. die öffentliche Sicherheit und Ordnung dies erfordert;
-- d. sie Auflagen und Bedingungen der Bewilligung wiederholt verletzt haben.
+- a. in schwerwiegender Weise gegen die Pflichten gemäss Artikel 40 verstossen hat;
+- b. wegen eines Verbrechens oder Vergehens im Strafregister verzeichnet ist.
+- c.–d. …
 
-<sup>2</sup> Vor dem Entzug der Bewilligung ergeht in der Regel eine Verwarnung.
+<sup>2</sup> Eine Bewilligung wird durch die zuständige Verwaltungsbehörde entzogen, insbesondere wenn:
 
-<sup>3</sup> Gerichts- und Verwaltungsbehörden melden dem zuständigen Departement den Eintritt von Verbotsgründen.
+- a. die Voraussetzungen für die Erteilung einer Bewilligung nicht mehr gegeben sind;
+- b. gegen die mit einer Bewilligung verbundenen Pflichten verstossen wird.
 
-### Art. 43 Verhältnis zur Kantonspolizei <a id="art-43"></a>
+<sup>2a</sup> In leichteren Fällen kann ein Verweis ausgesprochen werden.
 
-<sup>1</sup> Die privaten Ordnungs-, Sicherheits- und Detekteidienste oder die in diesem Bereich gewerbsmässig tätigen Privatpersonen unterliegen der Aufsicht der Kantonspolizei.
+<sup>3</sup> Gerichts- und Verwaltungsbehörden melden der zuständigen Verwaltungsbehörde den Eintritt von Verbotsgründen.
 
-<sup>2</sup> Sie verfügen über keine hoheitlichen Befugnisse und sind bei gemeinsamen Einsätzen im Rahmen des Zumutbaren zur Zusammenarbeit mit der Kantonspolizei verpflichtet.
+### Art. 43 Aufsicht <a id="art-43"></a>
+
+<sup>1</sup> Die privaten Erbringer von Sicherheitsdienstleistungen unterliegen der Aufsicht der Kantonspolizei. Sie kann in Räumlichkeiten des privaten Sicherheitsdienstleisters oder an den Einsatzorten Kontrollen durchführen oder durchführen lassen.
+
+<sup>2</sup> …
+
+### Art. 43a Strafbestimmung <a id="art-43a"></a>
+
+<sup>1</sup> Wer in schwerwiegender Weise gegen die Pflichten gemäss Artikel 40 oder die mit einer Bewilligung verbundenen Pflichten verstösst, wird mit Busse bestraft. Fahrlässigkeit, Versuch und Gehilfenschaft sind strafbar.
 
 ## 10. Rechtsschutz
 
@@ -499,9 +521,7 @@ Vom 06.05.2007 (Stand 01.01.2013)
 
 ## 11. Schlussbestimmungen
 
-### Art. 45 Vollzugsbestimmungen <a id="art-45"></a>
-
-<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Verordnungen.
+### Art. 45 … <a id="art-45"></a>
 
 ### Art. 46 Änderung bisherigen Rechts[^art_45-1] <a id="art-46"></a>
 
