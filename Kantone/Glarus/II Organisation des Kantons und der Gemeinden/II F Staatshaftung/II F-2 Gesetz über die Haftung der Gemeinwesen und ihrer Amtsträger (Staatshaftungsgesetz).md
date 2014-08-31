@@ -4,7 +4,7 @@ nr: "II F/2"
 title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
 short: "Staatshaftungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-F.2"
-version_date: "2014-07-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1991-05-05"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Staatshaftungsgesetz)
 
-Vom 05.05.1991 (Stand 01.07.2014)
+Vom 05.05.1991 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Vorbehalten bleiben im Weiteren andere Gesetze, die bei Erfüllung öffentlicher Aufgaben durch beauftragte Organisationen des Privatrechts vorsehen, dass diese oder das beauftragende Gemeinwesen nach dem Staatshaftungsgesetz haften.
 
-<sup>3</sup> Der Landrat kann in interkantonalen Vereinbarungen die Haftung der Gemeinwesen und ihrer Amtsträger für Schäden aus amtlichen Tätigkeiten im Rahmen der Grundsätze von Artikel 18 Kantonsverfassung abweichend regeln.
+<sup>3</sup> Der Landrat kann in interkantonalen Vereinbarungen die Haftung der Gemeinwesen und ihrer Amtsträger für Schäden aus amtlichen Tätigkeiten abweichend regeln, wobei die Grundsätze dieses Gesetzes eingehalten sein müssen.
 
 ## 2. Haftung des Gemeinwesens gegenüber einem geschädigten Dritten
 
@@ -117,9 +117,9 @@ beschliesst:
 - c. bei der zuständigen Vorsteherschaft, wenn es um Ansprüche gegen eine Gemeinde, einen Zweckverband von Gemeinden oder eine andere öffentlich-rechtliche Körperschaft geht;
 - d. beim leitenden Organ einer juristischen Person des öffentlichen Rechts, wenn es um Ansprüche gegen diese geht.
 
-<sup>2</sup> Die angegangene Behörde muss binnen sechs Monaten durch Verfügung über die Begehren des Geschädigten entscheiden. Diese Frist kann durch eine schriftliche Vereinbarung zwischen der Behörde und dem Geschädigten verlängert oder verkürzt werden.
+<sup>2</sup> Die angegangene Behörde muss binnen sechs Monaten durch Verfügung über die Begehren des Geschädigten entscheiden. Diese Frist kann im Einverständnis mit dem Geschädigten verlängert werden.
 
-#### Art. 12 Beschwerde an das Verwaltungsgericht und an das Bundesgericht <a id="art-12"></a>
+#### Art. 12 Gerichtliche Beschwerde <a id="art-12"></a>
 
 <sup>1</sup> Der Geschädigte kann innert 30 Tagen beim Verwaltungsgericht Beschwerde führen, namentlich wenn die Behörde seinen Anspruch ganz oder teilweise bestritten oder nicht innert Frist (Art. 11 Abs. 2) entschieden hat.
 
@@ -127,11 +127,15 @@ beschliesst:
 
 <sup>3</sup> Beschwerden betreffend Verfügungen über Ansprüche, die sich gegen den Kanton wegen des Verhaltens von Mitgliedern des Verwaltungsgerichts richten, sind beim Obergericht zu erheben.
 
+<sup>4</sup> Mit der Beschwerde können alle Mängel des Verfahrens und des strittigen Entscheides einschliesslich der Unangemessenheit überprüft werden.
+
 #### Art. 13 Benachrichtigung und Beiladung von Amtsträgern <a id="art-13"></a>
 
 <sup>1</sup> Sobald ein geschädigter Dritter einen Anspruch gegen das Gemeinwesen geltend gemacht hat, benachrichtigt die zuständige Behörde die Amtsträger, gegen die ein Rückgriff in Frage kommen kann (Art. 17). Dasselbe gilt, wenn der Geschädigte Verwaltungsgerichtsbeschwerde erhoben hat.
 
 <sup>2</sup> Die Amtsträger sind zum Verfahren des geschädigten Dritten gegen das Gemeinwesen beizuladen.
+
+<sup>3</sup> Im erstinstanzlichen Verfahren kann mit der Benachrichtung und Beiladung der Amsträger längstens bis nach Einreichung der Stellungnahme der betroffenen Behörde zugewartet werden, wenn diesen daraus keinerlei Nachteil erwächst und sie die Beiladung nicht von sich aus verlangen.
 
 #### Art. 14 Begrenzte Überprüfung der Rechtmässigkeit von Entscheiden <a id="art-14"></a>
 
@@ -180,13 +184,13 @@ beschliesst:
 
 <sup>2</sup> Obliegt der Entscheid dem Landrat, so klärt eine Kommission vorgängig die Angelegenheit ab und erstattet über das Ergebnis Bericht. Der Landrat entscheidet über die Forderung in geheimer Abstimmung.
 
-#### Art. 21 Beschwerde an das Verwaltungs- oder an das Bundesgericht <a id="art-21"></a>
+#### Art. 21 Gerichtliche Beschwerde <a id="art-21"></a>
 
 <sup>1</sup> Den Entscheid über eine Schadenersatz- oder Rückgriffforderung können die betroffenen Amtsträger innert 30 Tagen nach den Artikeln 105ff. des Verwaltungsrechtspflegegesetzes[^art_21-1] beim Verwaltungsgericht anfechten.
 
-<sup>2</sup> Hat der Landrat über die Forderung gegen ein Mitglied des Landrates, des Regierungsrates, des Kantons-, Ober- oder Verwaltungsgerichts entschieden, so kann es den Entscheid innert 30 Tagen direkt beim Bundesgericht nach Artikel 121 des Bundesgesetzes über die Organisation der Bundesrechtspflege mit Verwaltungsgerichtsbeschwerde anfechten.
+<sup>2</sup> Beschwerden betreffend Entscheide über Forderungen gegen Mitglieder des Verwaltungsgerichts sind beim Obergericht zu erheben.
 
-<sup>3</sup> Mit der Verwaltungsgerichtsbeschwerde können alle Mängel des Verfahrens und des strittigen Entscheides einschliesslich der Unangemessenheit gerügt werden. Die Beschwerdeinstanz darf weder zugunsten noch zu ungunsten einer Partei über deren Begehren hinausgehen.
+<sup>3</sup> Mit der Beschwerde können alle Mängel des Verfahrens und des strittigen Entscheides einschliesslich der Unangemessenheit gerügt werden.
 
 [^art_21-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
 
@@ -196,7 +200,7 @@ beschliesst:
 
 <sup>2</sup> Der Anspruch des Gemeinwesens auf Ersatz des Drittschadens (Art. 17) erlischt mit Ablauf eines Jahres seit dem Tag, an dem das Gemeinwesen seine Entschädigungspflicht dem Dritten gegenüber anerkannt oder an dem es rechtskräftig zur Entschädigung verurteilt worden ist, spätestens aber mit Ablauf von zehn Jahren seit dem Tag des schädigenden Verhaltens der Amtsträger.
 
-<sup>3</sup> Diese Fristen über die Verwirkung der Forderung des Gemeinwesens stehen während der Dauer eines Straf- oder eines Disziplinarverfahrens, das aufgrund desselben Sachverhalts durchgeführt wird, still.
+<sup>3</sup> Diese Fristen über die Verwirkung der Forderung des Gemeinwesens stehen während der Dauer eines Straf-, Disziplinar- oder Administrativverfahrens, das aufgrund desselben Sachverhalts durchgeführt wird, still.
 
 ## 4. Schadloshaltung von Amtsträgern
 
@@ -282,3 +286,12 @@ SBE V/1 1
 | 04.05.2014 | 01.07.2014 | Art. 5 Abs. 2<sup>bis</sup> | eingefügt | SBE 2014 29 |
 | 04.05.2014 | 01.07.2014 | Art. 11 Abs. 1, d. | geändert | SBE 2014 29 |
 | 04.05.2014 | 01.07.2014 | Art. 20 Abs. 1, e. | geändert | SBE 2014 29 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 11 Abs. 2 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 12 | Sachüberschrift geänd. | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 4 | eingefügt | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 13 Abs. 3 | eingefügt | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 21 | Sachüberschrift geänd. | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 21 Abs. 2 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 21 Abs. 3 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 22 Abs. 3 | geändert | SBE 2014 36 |
