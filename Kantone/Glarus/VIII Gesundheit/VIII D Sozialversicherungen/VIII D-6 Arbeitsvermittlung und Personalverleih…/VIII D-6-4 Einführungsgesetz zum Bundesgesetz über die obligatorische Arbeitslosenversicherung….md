@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/6/4"
 title: "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.6.4"
-version_date: "2009-05-03"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1984-05-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
 
-Vom 06.05.1984 (Stand 03.05.2009)
+Vom 06.05.1984 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -44,7 +44,7 @@ beschliesst:
 
 ### Art. 3b Tripartite Kommission <a id="art-3b"></a>
 
-<sup>1</sup> Die tripartite Kommission berät das regionale Arbeitsvermittlungszentrum im Sinne von Artikel 85c des Arbeitslosenversicherungsgesetzes. Ihre Tätigkeit hat insbesondere zum Ziel, das Arbeitsvermittlungszentrum in seiner Tätigkeit zu unterstützen.
+<sup>1</sup> Die tripartite Kommission berät das regionale Arbeitsvermittlungszentrum im Sinne von Artikel 85d des Arbeitslosenversicherungsgesetzes. Ihre Tätigkeit hat insbesondere zum Ziel, das Arbeitsvermittlungszentrum in seiner Tätigkeit zu unterstützen.
 
 <sup>2</sup> Die tripartite Kommission setzt sich aus gleich vielen Vertretern der Arbeitgeber, der Arbeitnehmer und der kantonalen Amtsstelle zusammen. Ihr können auch Personen angehören, die nicht im Kanton stimmberechtigt sind.
 
@@ -168,3 +168,4 @@ SBE II/7 323
 | 07.05.2006 | 07.05.2006 | Art. 10 Abs. 2 | geändert | SBE X/1 78 |
 | 07.05.2006 | 07.05.2006 | Art. 12 | totalrevidiert | SBE X/1 78 |
 | 03.05.2009 | 03.05.2009 | Art. 12 Abs. 2 | geändert | SBE XI/3 184 |
+| 04.05.2014 | 01.09.2014 | Art. 3b Abs. 1 | geändert | SBE 2014 40 |
