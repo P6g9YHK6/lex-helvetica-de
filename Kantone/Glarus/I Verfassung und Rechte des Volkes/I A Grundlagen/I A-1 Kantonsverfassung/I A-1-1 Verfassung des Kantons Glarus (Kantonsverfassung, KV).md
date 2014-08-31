@@ -4,7 +4,7 @@ nr: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 short: "Kantonsverfassung, KV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-A.1.1"
-version_date: "2013-01-01"
+version_date: "2014-09-01"
 type: "Verfassung"
 adopted: "1988-05-01"
 in_force_since: "2003-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 01.01.2013)
+Vom 01.05.1988 (Stand 01.09.2014)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -127,11 +127,9 @@ Verfassung:
 
 #### Art. 18 Staatshaftung <a id="art-18"></a>
 
-<sup>1</sup> Kanton, Gemeinden und andere öffentlich-rechtliche Körperschaften haften für den Schaden, den ihre Behördenmitglieder, Angestellten und Lehrpersonen oder andere im öffentlichen Auftrag tätige Personen durch eine Amtshandlung rechtswidrig verursacht haben.
+<sup>1</sup> Kanton, Gemeinden und weitere Träger öffentlicher Aufgaben haften für den Schaden, den die für sie tätigen Personen durch eine Amtshandlung rechtswidrig verursacht haben. Das Gesetz regelt die Einzelheiten, namentlich die Ausdehnung der Haftpflicht, die Anwendbarkeit anderweitiger Haftungsnormen und den Rückgriff auf die Haftungsverursacher.
 
-<sup>2</sup> Sie können auf die Verantwortlichen nach Gesetz Rückgriff nehmen.
-
-<sup>3</sup> Die Gesetzgebung kann die Haftung des Staates auf weitere Fälle ausdehnen. Sie kann für bestimmte Tätigkeiten im öffentlichen Auftrag die persönliche Haftung nach Bundeszivilrecht vorsehen.
+<sup>2–3</sup> …
 
 #### Art. 19 Rückwirkungsverbot <a id="art-19"></a>
 
@@ -235,7 +233,7 @@ Verfassung:
 
 <sup>3</sup> Der Kanton ordnet das Medizinalwesen und die Gesundheitspolizei.
 
-<sup>4</sup> Er gewährt den im Kanton tätigen, vom Bund anerkannten Krankenversicherungen Beiträge.
+<sup>4</sup> …
 
 #### Art. 33 Spitäler und Heime <a id="art-33"></a>
 
@@ -385,11 +383,11 @@ Verfassung:
 
 <sup>4</sup> Der Kanton und die Gemeinden erstellen Finanzplanungen.
 
-#### Art. 53 Voranschlag und Rechnung <a id="art-53"></a>
+#### Art. 53 Budget und Rechnung <a id="art-53"></a>
 
-<sup>1</sup> Der Voranschlag enthält die voraussichtlichen Einnahmen und die bewilligten Ausgaben der Rechnungsperiode.
+<sup>1</sup> Das Budget enthält die voraussichtlichen Erträge und Einnahmen sowie die bewilligten Aufwände und Ausgaben der Rechnungsperiode.
 
-<sup>2</sup> Die Rechnung enthält sämtliche Einnahmen und Ausgaben und gibt den Stand des Vermögens auf Ende der Rechnungsperiode an.
+<sup>2</sup> Die Rechnung enthält sämtliche Erträge und Einnahmen sowie Aufwände und Ausgaben und gibt die Vermögenslage auf Ende der Rechnungsperiode an.
 
 <sup>3</sup> Im Rechnungswesen gilt der Grundsatz der Öffentlichkeit.
 
@@ -478,7 +476,7 @@ Verfassung:
 
 <sup>2</sup> Die vom Landrat unerheblich erklärten Memorialsanträge werden ohne Stellungnahme gesondert aufgeführt.
 
-<sup>3</sup> Mit dem Memorial werden der Landsgemeinde die Staatsrechnung, der Finanzbericht sowie der Voranschlag zur Kenntnis gebracht.
+<sup>3</sup> Mit dem Memorial werden der Landsgemeinde die Jahresrechnung, der Finanzbericht sowie das Budget zur Kenntnis gebracht.
 
 <sup>4</sup> Das Landsgemeindememorial wird in einer ausreichenden Anzahl spätestens vier Wochen vor der Landsgemeinde an die Stimmberechtigten verteilt; für eine ausserordentliche Landsgemeinde kann der Landrat diese Frist verkürzen.
 
@@ -708,7 +706,7 @@ Verfassung:
 
 <sup>1</sup> Dem Landrat stehen zu:
 
-- a. die Festsetzung des Voranschlags, die Prüfung und Abnahme der Staatsrechnung und die Genehmigung des Finanzplans;
+- a. die Festsetzung des Budgets, die Prüfung und Abnahme der Jahresrechnung und die Genehmigung des Finanzplans;
 - b. Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr nicht übersteigen;
 - c. der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge im Betrag von mehr als 600 000 Franken bis zu 5 Millionen Franken;
 - d. Beschlüsse über die Aufnahme und Erneuerung langfristiger Anleihen.
@@ -793,7 +791,7 @@ Verfassung:
 
 <sup>1</sup> Dem Regierungsrat stehen zu:
 
-- a. der Entwurf des Voranschlags, die Führung der Staatsrechnung sowie die Aufstellung des Finanzplans;
+- a. der Entwurf des Budgets, die Führung der Jahresrechnung sowie die Aufstellung des Finanzplans;
 - b. Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 200 000 Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 40 000 Franken im Jahr nicht übersteigen;
 - c. der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge bis zum Betrag von 600 000 Franken;
 - d. die Verwaltung des Kantonsvermögens, besonders die Anlage von Staatsgeldern sowie der ordentliche Unterhalt der kantonalen Gebäude und Einrichtungen;
@@ -940,7 +938,7 @@ Verfassung:
 
 #### Art. 119 Gemeindeautonomie <a id="art-119"></a>
 
-<sup>1</sup> Die Gemeinden besorgen alle örtlichen Angelegenheiten, für die weder der Bund noch der Kanton zuständig sind.
+<sup>1</sup> Die Gemeinden besorgen alle örtlichen Angelegenheiten, für die weder der Bund noch der Kanton ausschliesslich zuständig sind.
 
 <sup>2</sup> Sie bestimmen, soweit Verfassung und Gesetz nichts anderes vorsehen, ihre Organisation durch Erlass einer Gemeindeordnung selbst, wählen ihre Behörden, Angestellten und Lehrpersonen und erfüllen ihre Aufgaben nach eigenem Ermessen.
 
@@ -964,7 +962,7 @@ Verfassung:
 
 #### Art. 122 <a id="art-122"></a>
 
-<sup>1</sup> Die Gemeinde nimmt alle öffentlichen Aufgaben wahr, für die weder Bund noch Kanton noch die Kirchgemeinden zuständig sind (Einheitsgemeinden).
+<sup>1</sup> Die Gemeinde nimmt alle öffentlichen Aufgaben wahr, für die weder der Bund noch der Kanton ausschliesslich zuständig sind (Einheitsgemeinden).
 
 <sup>2</sup> Jede Gemeinde umfasst die in ihrem Gebiet wohnhaften Personen.
 
@@ -979,6 +977,8 @@ Verfassung:
 <sup>2</sup> Die Kirchgemeinde regelt im Rahmen des staatlichen Rechts und nach den Vorschriften ihrer Kirche die Angelegenheiten ihrer Konfession für das Kirchgemeindegebiet.
 
 <sup>3</sup> Die Organisation und Verwaltung der Kirchgemeinde müssen den Grundsätzen der Kantonsverfassung und der Gemeindegesetzgebung entsprechen.
+
+<sup>4</sup> Für die kommunalen Organisationen anderer Religionsgemeinschaften, die als öffentlich-rechtliche Körperschaften anerkannt sind, gelten die Vorschriften über die Kirchgemeinden sinngemäss.
 
 ### 6.3. Organisation der Gemeinden
 
@@ -1023,7 +1023,7 @@ Verfassung:
 - c. die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten, soweit diese nicht der Vorsteherschaft übertragen ist;
 - d. den Erlass der Gemeindeordnung;
 - e. den Erlass der übrigen Gemeindevorschriften, soweit dieser nicht in bestimmten Angelegenheiten der Vorsteherschaft übertragen ist;
-- f. die Festsetzung des Voranschlags;
+- f. die Festsetzung des Budgets;
 - g. die Genehmigung der Gemeinderechnungen und der zugehörigen Berichte der Geschäftsprüfungskommission respektive des Rechnungsprüfungsorgans;
 - h. Ausgabenbeschlüsse und Beschlüsse über Erwerb, Veräusserung und Belastung von Grundstücken, soweit nach der Gemeindeordnung nicht die Vorsteherschaft zuständig ist;
 - i. die Festsetzung des Gemeindesteuerfusses im Rahmen der kantonalen Steuergesetzgebung;
@@ -1384,3 +1384,17 @@ SBE III/5 372
 | 06.05.2012 | 01.01.2013 | Art. 29 | Sachüberschrift geänd. | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 29 Abs. 1 | geändert | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 56 Abs. 2 | geändert | SBE XII/4 282 |
+| 04.05.2014 | 01.09.2014 | Art. 18 Abs. 1 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 18 Abs. 2 | aufgehoben | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 18 Abs. 3 | aufgehoben | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 32 Abs. 4 | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 53 | Sachüberschrift geänd. | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 53 Abs. 1 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 53 Abs. 2 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 62 Abs. 3 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 90 Abs. 1, a. | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 100 Abs. 1, a. | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 131 Abs. 1, f. | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 119 Abs. 1 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 122 Abs. 1 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 127 Abs. 4 | eingefügt | SBE 2014 40 |
