@@ -4,16 +4,18 @@ nr: "IV B/31/2"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Volksschule"
 short: "Volksschulvollzugsverordnung, VSVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.31.2"
-version_date: "2011-08-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2010-02-09"
 in_force_since: "2011-08-01"
 source_format: "lexwork"
 ---
 
-# Volksschulvollzugsverordnung
+# Verordnung über den Vollzug der Gesetzgebung zur Volksschule
 
-Vom 09.02.2010 (Stand 01.08.2011)
+(Volksschulvollzugsverordnung)
+
+Vom 09.02.2010 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
