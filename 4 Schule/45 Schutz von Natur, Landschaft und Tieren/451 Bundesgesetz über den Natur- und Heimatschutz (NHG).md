@@ -3,8 +3,8 @@ sr: "451"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20131001/de"
-version_date: "2013-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20140901/de"
+version_date: "2014-09-01"
 type: "Bundesgesetz"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (NHG)[^nhg_1-1]
 
-vom 1. Juli 1966 (Stand am 1. Oktober 2013)
+vom 1. Juli 1966 (Stand am 1. September 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -63,11 +63,13 @@ Zweck Dieses Gesetz hat zum Zweck, im Rahmen der Zuständigkeit des Bundes nach 
 [^art_2-3]: Fassung gemäss Anhang Ziff. 7 des Telekommunikationsunternehmungsgesetzes vom 30. April 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2480; BBl 1996 III 1306). 
 [^art_2-4]: Eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591). 
 
-### Pflichten von Bund und Kantonen13
+### Pflichten von Bund und Kantonen[^pflichten_von_bund_und_kantonen-1]
+
+[^pflichten_von_bund_und_kantonen-1]: Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591). 
 
 #### Art. 3 <a id="art-3"></a>
 
-<sup>1</sup> Der Bund, seine Anstalten und Betriebe sowie die Kantone sorgen bei der Erfüllung der Bundesaufgaben dafür, dass das heimatliche Landschafts- und Ortsbild, geschichtliche Stätten sowie Natur- und Kulturdenkmäler geschont werden und, wo das allgemeine Interesse an ihnen überwiegt, ungeschmälert erhalten bleiben.<sup>14</sup>
+<sup>1</sup> Der Bund, seine Anstalten und Betriebe sowie die Kantone sorgen bei der Erfüllung der Bundesaufgaben dafür, dass das heimatliche Landschafts- und Ortsbild, geschichtliche Stätten sowie Natur- und Kulturdenkmäler geschont werden und, wo das allgemeine Interesse an ihnen überwiegt, ungeschmälert erhalten bleiben.[^art_3-1]
 
 <sup>2</sup> Sie erfüllen diese Pflicht, indem sie
 
@@ -77,15 +79,12 @@ Zweck Dieses Gesetz hat zum Zweck, im Rahmen der Zuständigkeit des Bundes nach 
 
 <sup>3</sup> Diese Pflicht gilt unabhängig von der Bedeutung des Objektes im Sinne von Artikel 4. Eine Massnahme darf nicht weitergehen, als es der Schutz des Objektes und seiner Umgebung erfordert.
 
-<sup>4</sup> Die Bundesbehörden hören vor ihrem Entscheid die betroffenen Kantone an. Das Bundesamt für Umwelt (BAFU)<sup>15</sup>, das Bundesamt für Kultur (BAK), das Bundesamt für Strassen (ASTRA)[^art_3-1] und die übrigen betroffenen Bundesstellen wirken beim Vollzug dieses Gesetzes nach den Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^art_3-2] mit.[^art_3-3]
+<sup>4</sup> …[^art_3-2]
 
-[^art_3-1]: Die Bezeichnung der betroffenen Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen. 
-[^art_3-2]: SR 172.010 
-[^art_3-3]: Eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).  
+[^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^art_3-2]: Eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Aufgehoben durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), mit Wirkung seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 ### Einreihung der Objekte
-
-### 13 Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591). 14 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 15 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 #### Art. 4 <a id="art-4"></a>
 
@@ -127,11 +126,12 @@ Beim heimatlichen Landschafts- und Ortsbild, den geschichtlichen Stätten sowie 
 
 #### Art. 7[^art_7-1] <a id="art-7"></a>
 
-<sup>1</sup> Ist für die Erfüllung einer Bundesaufgabe der Bund zuständig, so beurteilt je nach Zuständigkeit das BAFU, das BAK oder das ASTRA, ob ein Gutachten durch eine Kommission nach Artikel 25 Absatz 1 erforderlich ist. Ist der Kanton zuständig, so obliegt diese Beurteilung der kantonalen Fachstelle nach Artikel 25 Absatz 2.
+<sup>1</sup> Ist für die Erfüllung einer Bundesaufgabe der Bund zuständig, so beurteilt je nach Zuständigkeit das Bundesamt für Umwelt (BAFU), das Bundesamt für Kultur oder das Bundesamt für Strassen, ob ein Gutachten durch eine Kommission nach Artikel 25 Absatz 1 erforderlich ist. Ist der Kanton zuständig, so obliegt diese Beurteilung der kantonalen Fachstelle nach Artikel 25 Absatz 2.[^art_7-2]
 
 <sup>2</sup> Kann bei der Erfüllung der Bundesaufgabe ein Objekt, das in einem Inventar des Bundes nach Artikel 5 aufgeführt ist, erheblich beeinträchtigt werden oder stellen sich in diesem Zusammenhang grundsätzliche Fragen, so verfasst die Kommission zuhanden der Entscheidbehörde ein Gutachten. Die Kommission gibt darin an, ob das Objekt ungeschmälert zu erhalten oder wie es zu schonen ist.
 
 [^art_7-1]: Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591). 
+[^art_7-2]: Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 ### Fakultative Begutachtung
 
@@ -168,8 +168,6 @@ Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4 des Militä
 
 ### Beschwerderecht der Gemeinden und der Organisationen
 
-### 1. Beschwerdeberechtigung
-
 #### Art. 12[^art_12-1] <a id="art-12"></a>
 
 <sup>1</sup> Gegen Verfügungen der kantonalen Behörden oder der Bundesbehörden steht das Beschwerderecht zu:
@@ -189,7 +187,7 @@ Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4 des Militä
 
 [^art_12-1]: Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst.  b Ziff. 2 tritt am 1. Juli 2010 in Kraft. 
 
-### 2. Unzulässige Beschwerden gegen den Entscheid über die Gewährung
+### 2. Unzulässige Beschwerden gegen den Entscheid über die Gewährung eines Bundesbeitrages
 
 #### Art. 12a[^art_12a-1] <a id="art-12a"></a>
 
@@ -199,13 +197,13 @@ Die Beschwerde gegen den Entscheid über die Gewährung eines Bundesbeitrages is
 
 ### 3. Eröffnung der Verfügung
 
-#### Art. 12b[^art_12bg-1]g <a id="art-12bg"></a>
+#### Art. 12b[^art_12b-1] <a id="art-12b"></a>
 
 <sup>1</sup> Die Behörde eröffnet den Gemeinden und Organisationen ihre Verfügungen nach Artikel 12 Absatz 1 durch schriftliche Mitteilung oder durch Veröffentlichung im Bundesblatt oder im kantonalen Publikationsorgan. Die öffentliche Auflage dauert in der Regel 30 Tage.
 
 <sup>2</sup> Sieht das Bundesrecht oder das kantonale Recht ein Einspracheverfahren vor, so sind auch die Gesuche nach Absatz 1 zu veröffentlichen.
 
-[^art_12bg-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121). Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391). 
+[^art_12b-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121). Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391). 
 
 ### 4. Verlust der Beschwerdelegitimation
 
@@ -469,7 +467,7 @@ Das Sammeln wildwachsender Pflanzen und das Fangen frei lebender Tiere zu Erwerb
 
 <sup>2</sup> Sie kann die Beseitigung der Ufervegetation in den durch die Wasserbaupolizei- oder Gewässerschutzgesetzgebung erlaubten Fällen für standortgebundene Vorhaben bewilligen.[^art_22-1]
 
-<sup>3</sup> Begründet ein anderer Erlass die Zuständigkeit einer Bundesbehörde zum Entscheid über ein Vorhaben, so erteilt diese Behörde die Ausnahmebewilligung. ...[^art_22-2].[^art_22-3]
+<sup>3</sup> Begründet ein anderer Erlass die Zuständigkeit einer Bundesbehörde zum Entscheid über ein Vorhaben, so erteilt diese Behörde die Ausnahmebewilligung. …[^art_22-2].[^art_22-3]
 
 [^art_22-1]: Fassung gemäss Art. 75 Ziff. 2 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft seit 1. Nov. 1992 (AS 1992 1860; BBl 1987 II 1061). 
 [^art_22-2]: Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591). 
@@ -483,9 +481,9 @@ Das Ansiedeln von Tieren und Pflanzen landes- oder standortfremder Arten, Untera
 
 [^art_23-1]: Fassung gemäss Art. 27 Ziff. 2 des Jagdgesetzes vom 20. Juni 1986, in Kraft seit 1. April 1988 (AS 1988 506; BBl 1983 II 1197). 
 
-### Abschnitt 3a:[^abschnitt_3a_68-1]
+### Abschnitt 3a:[^abschnitt_3a_66-1]
 
-[^abschnitt_3a_68-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^abschnitt_3a_66-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 ### Moore und Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung 
 
@@ -518,7 +516,7 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 <sup>2</sup> Die Kantone sorgen für die Konkretisierung und Durchsetzung der Schutzziele. Sie treffen rechtzeitig die zweckmässigen Schutz- und Unterhaltsmassnahmen. Die Artikel 18a Absatz 3 und 18c sind sinngemäss anwendbar.
 
-<sup>3</sup> Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite und auf der Grundlage von Programmvereinbarungen globale Abgeltungen für die Schutz- und Unterhaltsmassnahmen.[^art_23c-1]
+<sup>3</sup> Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite und auf der Grundlage von Programmvereinbarungen globale Abgel tungen für die Schutz- und Unterhaltsmassnahmen.[^art_23c-1]
 
 <sup>4</sup> Ausnahmsweise kann er für Projekte, die eine Beurteilung durch den  Bund im Einzelfall erfordern, Abgeltungen durch Verfügung gewähren.[^art_23c-2]
 
@@ -544,9 +542,9 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 - c. Massnahmen zum Schutz von Menschen vor Naturereignissen;
 - d. die für die Anwendung der Buchstaben a–c notwendigen Infrastrukturanlagen.
 
-### Abschnitt 3b:[^abschnitt_3b_73_pärke_von_nationaler_bed-1] Pärke von nationaler Bedeutung
+### Abschnitt 3b:[^abschnitt_3b_71_pärke_von_nationaler_bed-1] Pärke von nationaler Bedeutung
 
-[^abschnitt_3b_73_pärke_von_nationaler_bed-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007 (AS 2007 5237; BBl 2005 2151). 
+[^abschnitt_3b_71_pärke_von_nationaler_bed-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007 (AS 2007 5237; BBl 2005 2151). 
 
 #### Begriff und Kategorien
 
@@ -556,8 +554,7 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 <sup>2</sup> Sie gliedern sich in die Kategorien:
 
-- a. Nationalpark;
-- b. Regionaler Naturpark;
+- a. Nationalpark; b. Regionaler Naturpark;
 - c. Naturerlebnispark.
 
 #### Nationalpark
@@ -634,13 +631,10 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 <sup>2</sup> Die Höhe der Finanzhilfen richtet sich nach der Wirksamkeit der Massnahmen.
 
-#### Vorschriften des Bundesrates
-
 ##### Art. 23l <a id="art-23l"></a>
 
-Der Bundesrat erlässt Vorschriften über:
+Der Bundesrat erlässt Vorschriften über: a. die Anforderungen für die Erteilung von Park- und Produktelabels an Pärke von nationaler Bedeutung, insbesondere über die Grösse des Gebiets, die zulässigen Nutzungen, die Schutzmassnahmen und die langfristige Sicherung der Pärke;
 
-- a. die Anforderungen für die Erteilung von Park- und Produktelabels an Pärke von nationaler Bedeutung, insbesondere über die Grösse des Gebiets, die zulässigen Nutzungen, die Schutzmassnahmen und die langfristige Sicherung der Pärke;
 - b. die Verleihung und Verwendung der Park- und Produktelabel;
 - c. den Abschluss von Programmvereinbarungen und die Kontrolle der Wirksamkeit der globalen Finanzhilfen des Bundes;
 - d. die Unterstützung der wissenschaftlichen Forschung über Pärke von nationaler Bedeutung.
@@ -694,7 +688,7 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer:
 [^art_24a-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
 [^art_24a-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152; BBl 1995 IV 629). 
 
-### Anwendung auf juristische Personen und Handelsgesellschaften
+### Anwendung auf juristische
 
 #### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
@@ -712,11 +706,16 @@ Artikel 69 des Strafgesetzbuches[^art_24c-2] über die Einziehung unrechtmässig
 [^art_24c-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445). Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
 [^art_24c-2]: SR 311.0 
 
+### Strafverfolgung
+
 #### Art. 24d[^art_24d-1] <a id="art-24d"></a>
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
+<sup>2</sup> …[^art_24d-2]
+
 [^art_24d-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_24d-2]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 1152; BBl 1995 IV 629). Aufgehoben durch Anhang 1 Ziff. 1 des BG vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten, mit Wirkung seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985). 
 
 ### Wiederherstellung des rechtmässigen Zustandes
 
@@ -730,9 +729,43 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^art_24e-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445). Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
-## 5. Abschnitt: Organisation und Information[^5_abschnitt_organisation_und_information-1]
+## 5. Abschnitt: Vollzug, Organisation und Information[^5_abschnitt_vollzug_organisation_und_inf-1]
 
-[^5_abschnitt_organisation_und_information-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445). 
+[^5_abschnitt_vollzug_organisation_und_inf-1]: Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
+
+### Vollzugskompetenzen
+
+#### Art. 24f[^art_24f-1] <a id="art-24f"></a>
+
+Die Kantone vollziehen dieses Gesetz, soweit es den Vollzug nicht dem Bund überträgt. Sie erlassen die erforderlichen Vorschriften.
+
+[^art_24f-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
+
+### Aufsicht und Koordination durch den Bund
+
+#### Art. 24g[^art_24g-1] <a id="art-24g"></a>
+
+<sup>1</sup> Der Bund beaufsichtigt den Vollzug dieses Gesetzes.
+
+<sup>2</sup> Er koordiniert die Vollzugsmassnahmen der Kantone und der betroffenen Bundesstellen.
+
+[^art_24g-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
+
+### Vollzugskompetenzen des Bundes
+
+#### Art. 24h[^art_24h-1] <a id="art-24h"></a>
+
+<sup>1</sup> Die Bundesbehörde, die ein anderes Bundesgesetz oder einen Staatsvertrag vollzieht, ist bei der Erfüllung dieser Aufgabe auch für den Vollzug des vorliegenden Gesetzes zuständig. Sie hört vor ihrem Entscheid die betroffenen Kantone an. Das BAFU, das Bundesamt für Kultur, das Bundesamt für Strassen und die übrigen betroffenen Bundesstellen wirken nach den Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^art_24h-2] beim Vollzug mit.
+
+<sup>2</sup> Eignet sich das Verfahren nach Absatz 1 für bestimmte Aufgaben nicht, so regelt der Bundesrat den Vollzug durch die betroffenen Bundesstellen.
+
+<sup>3</sup> …[^art_24h-3]
+
+<sup>4</sup> Die Vollzugsbehörden des Bundes berücksichtigen die Natur- und Heimatschutzmassnahmen der Kantone.
+
+[^art_24h-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^art_24h-2]: SR 172.010 
+[^art_24h-3]: In Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 ### Organisation[^organisation-1]
 
@@ -756,9 +789,9 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^art_25a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445). 
 
-## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen96-1]
+## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen99-1]
 
-[^6_abschnitt_schlussbestimmungen96-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^6_abschnitt_schlussbestimmungen99-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 ### Wiederherstellung von Mooren und Moorlandschaften
 
@@ -786,6 +819,6 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die erforderlichen Ausführungsvorschriften.
 
-Datum des Inkrafttretens: 1. Januar 1967102
+Datum des Inkrafttretens: 1. Januar 1967105
 
-<sup>102</sup> BRB vom 27. Dez. 1966 
+<sup>105</sup> BRB vom 27. Dez. 1966 
