@@ -3,7 +3,7 @@ canton: "GL"
 nr: "I C/23/2"
 title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-C.23.2"
-version_date: "2009-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2008-05-04"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz
 
-Vom 04.05.2008 (Stand 01.01.2009)
+Vom 04.05.2008 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -94,7 +94,7 @@ beschliesst:
 
 ### Art. 12 Anmeldewesen <a id="art-12"></a>
 
-<sup>1</sup> Die Anmeldefrist bei Orts- oder Wohnungswechsel innerhalb des Kantons oder der Ortsgemeinde beträgt 14 Tage.
+<sup>1</sup> …
 
 <sup>2</sup> Die Arbeitgeberin oder der Arbeitgeber meldet der Migrationsbehörde unverzüglich, wenn eine ausländische Person, welche zulasten eines Kontingents zugelassen wurde, nicht einreist oder auf die Stelle verzichtet.
 
@@ -112,16 +112,13 @@ beschliesst:
 
 ### Art. 15 Gebühren <a id="art-15"></a>
 
-<sup>1</sup> Die Migrationsbehörde bezieht Gebühren gemäss der Gebührenverordnung zum Ausländergesetz, dem kantonalen Gebührentarif zum Ausländergesetz[^art_15-1] und nach der Kostenverordnung im Verwaltungsverfahren[^art_15-2].
+<sup>1</sup> Die Migrationsbehörde bezieht Gebühren gemäss der Gebührenverordnung zum Ausländergesetz, der kantonalen Verordnung zum EG zum AuG und nach der Kostenverordnung im Verwaltungsverfahren.
 
-<sup>2</sup> In Härtefällen kann auf die Erhebung von Gebühren verzichtet werden.
+<sup>2</sup> …
 
 <sup>3</sup> Rechtmässig einverlangte Gebühren werden nicht zurückerstattet, auch wenn von einer Bewilligung nicht Gebrauch gemacht wird, die Aufenthaltsdauer abgekürzt oder die Bewilligung widerrufen oder entzogen wird.
 
 <sup>4</sup> Die Migrationsbehörde kann von Ausländern ohne anerkannte und gültige heimatliche Ausweispapiere für alle öffentlich-rechtlichen Ansprüche und für die Erfüllung der auferlegten Bedingungen Sicherheit verlangen.
-
-[^art_15-1]: GS [I C/23/3](https://gesetze.gl.ch/data/I-C.23.3/de)
-[^art_15-2]: GS [III G/2](https://gesetze.gl.ch/data/III-G.2/de)
 
 ### Art. 16 Rechtsschutz <a id="art-16"></a>
 
@@ -131,9 +128,7 @@ beschliesst:
 
 ## 4. Schlussbestimmungen
 
-### Art. 17 Vollzugsvorschriften; Gebührenverordnung <a id="art-17"></a>
-
-<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsvorschriften, insbesondere über die Erhebung von Gebühren für Dienstleistungen der kantonalen Behörden.
+### Art. 17 … <a id="art-17"></a>
 
 ### Art. 18 Änderung bisherigen Rechts <a id="art-18"></a>
 
@@ -156,3 +151,7 @@ SBE X/7 474
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 04.05.2008 | 01.07.2008 | Erlass | Erstfassung | SBE X/7 474 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 1 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 15 Abs. 2 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 17 | aufgehoben | SBE 2014 41 |
