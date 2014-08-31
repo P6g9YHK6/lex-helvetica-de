@@ -1,24 +1,24 @@
 ---
 canton: "GL"
 nr: "VI E/211/6"
-title: "Vollzugsverordnung zur Regulierung von Steinwildbeständen"
+title: "Verordnung über den Vollzug der Gesetzgebung zur Regulierung von Steinwildbeständen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.211.6"
-version_date: "2011-04-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1992-03-09"
 in_force_since: "2006-05-07"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zur Regulierung von Steinwildbeständen
+# Verordnung über den Vollzug der Gesetzgebung zur Regulierung von Steinwildbeständen
 
-Vom 09.03.1992 (Stand 01.04.2011)
+Vom 09.03.1992 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 7 Absatz 3 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG), Artikel 5 der Verordnung vom 30. April 1990 über die Regulierung von Steinbockbeständen (VRS), Artikel 3 und 4 des Kantonalen Jagdgesetzes[^preamble-1] vom 6. Mai 1979 sowie Artikel 14 der Jagdverordnung[^preamble-2] vom 27. Juni 1990,
+gestützt auf Artikel 7 Absatz 3 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG), Artikel 5 der Verordnung vom 30. April 1990 über die Regulierung von Steinbockbeständen (VRS), Artikel 3 und 4 des Kantonalen Jagdgesetzes vom 6. Mai 1979[^preamble-1] sowie Artikel 14 der Jagdverordnung vom 27. Juni 1990[^preamble-2],
 
-beschliesst:
+verordnet:
 
 [^preamble-1]: GS [VI E/211/1](https://gesetze.gl.ch/data/VI-E.211.1/de)
 [^preamble-2]: GS [VI E/211/2](https://gesetze.gl.ch/data/VI-E.211.2/de)
@@ -263,3 +263,5 @@ SBE V/3 109
 | 22.03.2011 | 01.04.2011 | Art. 23 | Sachüberschrift geänd. | SBE XII/1 76 |
 | 22.03.2011 | 01.04.2011 | Art. 23 Abs. 1 | geändert | SBE XII/1 76 |
 | 22.03.2011 | 01.04.2011 | Art. 23 Abs. 2 | geändert | SBE XII/1 76 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 25 |
