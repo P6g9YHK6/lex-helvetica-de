@@ -1,9 +1,9 @@
 ---
 canton: "GL"
 nr: "IV B/4/10"
-title: "Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule"
+title: "Verordnung über die Promotion am Gymnasium der Kantonsschule"
 link: "https://www.lexfind.ch/fe/de/tol/7046"
-version_date: "2013-08-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "2002-08-01"
 source_format: "pdf"
@@ -11,17 +11,17 @@ source_format: "pdf"
 
 # IV B/4/10
 
-## Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule
+## Verordnung über die Promotion am Gymnasium der Kantonsschule *
 
-Vom 16. September 1996 (Stand 1. August 2013)
+Vom 16. September 1996 (Stand 1. September 2014)
 
 Der Regierungsrat,
 
-gestützt auf die Schulordnung der Kantonsschule[^promotionsreglement_für_die_unter_mittel-1],
+gestützt auf die Schulordnung der Kantonsschule[^verordnung_über_die_promotion_am_gymnasi-1],
 
-erlässt folgendes Reglement:
+verordnet:
 
-[^promotionsreglement_für_die_unter_mittel-1]: GS IV B/4/2 SBE VI/4 303
+[^verordnung_über_die_promotion_am_gymnasi-1]: GS IV B/4/2 SBE VI/4 303
 
 ### 1. Allgemeines
 
@@ -157,21 +157,19 @@ Repetition
 
 ### 4. Schlussbestimmungen
 
-#### Art. 13 Rechtsschutz <a id="art-13"></a>
+#### Art. 13 * <a id="art-13"></a>
 
-<sup>1</sup> Der Rechtsschutz gegen Entscheide, die gestützt auf dieses Reglement gefällt wurden, richtet sich nach der Schulordnung der Kantonsschule.
+……
 
 #### Art. 14 Inkrafttreten; Aufhebung bisherigen Rechts <a id="art-14"></a>
 
-<sup>1</sup> Dieses Reglement tritt auf den 12. August 1996 in Kraft und ersetzt alle bisher gültigen Vorschriften, insbesondere das Promotionsreglement vom 14. November 1989 für die Maturitätsabteilungen der Kantonsschule.
+<sup>1</sup> Diese Verordnung tritt auf den 12. August 1996 in Kraft und ersetzt alle bisher gültigen Vorschriften, insbesondere das Promotionsreglement vom 14. November 1989 für die Maturitätsabteilungen der Kantonsschule. *
 
-## IV B/4/10
-
-### Art. 15 * <a id="art-15"></a>
+#### Art. 15 * <a id="art-15"></a>
 
 Übergangsbestimmung zur Änderung vom 28. Juni 2011
 
-<sup>1</sup> Die Änderung von Artikel 4, 7 und 9 gilt nicht für Lernende, welche im Schuljahr 2011/12 die 4. oder 5. Klasse besuchen. Für Lernende, die in eine andere Klasse wechseln, gilt das für diese Stufe massgebende Reglement. Über die Modalitäten entscheidet die Schulleitung.
+<sup>1</sup> Die Änderung von Artikel 4, 7 und 9 gilt nicht für Lernende, welche im Schuljahr 2011/12 die 4. oder 5. Klasse besuchen. Für Lernende, die in eine andere Klasse wechseln, gelten die für diese Stufe massgebenden Vorschiften. Über die Modalitäten entscheidet die Schulleitung. *
 
 ## IV B/4/10
 
@@ -197,8 +195,8 @@ Repetition
 | 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 8. | geändert | SBE VIII/5 273 |
 | 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 9. | geändert | SBE VIII/5 273 |
 | 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 10. | geändert | SBE VIII/5 273 |
-| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 11. | geändert | SBE VIII/5 273 |
 | 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 11. | eingefügt | SBE VIII/5 273 |
+| 21.05.2002 | 01.08.2002 | Art. 4 Abs. 1, a., 11. | geändert | SBE VIII/5 273 |
 | 06.07.2006 | 01.08.2006 | Art. 2 Abs. 2 | geändert | SBE X/3 128 |
 | 06.07.2006 | 01.08.2006 | Art. 4 Abs. 1, b., 12. | geändert | SBE X/3 128 |
 | 06.07.2006 | 01.08.2006 | Art. 4 Abs. 1, b., 13. | geändert | SBE X/3 128 |
@@ -233,6 +231,10 @@ Repetition
 | 28.06.2011 | 01.08.2011 | Art. 7 Abs. 4 | geändert | SBE XII/2 146 |
 | 28.06.2011 | 01.08.2011 | Art. 15 | totalrevidiert | SBE XII/2 146 |
 | 04.07.2013 | 01.08.2013 | Art. 7 Abs. 2 | geändert | SBE 2013 38 |
+| 03.07.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 13 | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 55 |
 
 ## IV B/4/10
 
@@ -240,6 +242,7 @@ Repetition
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+| Erlasstitel | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
 | Art. 2 Abs. 1 | 15.05.2001 | 14.08.2001 | geändert | SBE VIII/2 87 |
 | Art. 2 Abs. 2 | 15.05.2001 | 14.08.2001 | geändert | SBE VIII/2 87 |
 | Art. 2 Abs. 2 | 06.07.2006 | 01.08.2006 | geändert | SBE X/3 128 |
@@ -277,12 +280,12 @@ Repetition
 | Art. 4 Abs. 1, b., 15. | 28.06.2011 | 01.08.2011 | eingefügt | SBE XII/2 146 |
 | Art. 4 Abs. 2 | 03.07.2008 | 11.08.2008 | aufgehoben | SBE XI/1 1 |
 
-### Art. 5 <sup>15.05.2001</sup> <sup>14.08.2001</sup> <sup>totalrevidiert</sup> <sup>SBE VIII/2 87</sup> <a id="art-5-2"></a>
-
 ## IV B/4/10
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+
+### Art. 5 <sup>15.05.2001</sup> <sup>14.08.2001</sup> <sup>totalrevidiert</sup> <sup>SBE VIII/2 87</sup> <a id="art-5-2"></a>
 
 ### Art. 5 <sup>03.07.2008</sup> <sup>11.08.2008</sup> <sup>totalrevidiert</sup> <sup>SBE XI/1 1</sup> <a id="art-5-3"></a>
 
@@ -299,8 +302,16 @@ Repetition
 | Art. 7 Abs. 2 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 38 |
 | Art. 7 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
 
+### Art. 13 <sup>03.07.2014</sup> <sup>01.09.2014</sup> <sup>aufgehoben</sup> <sup>SBE 2014 55</sup> <a id="art-13-2"></a>
+
+| Art. 14 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
+|---|---|---|---|---|
+
 ### Art. 15 <sup>15.05.2001</sup> <sup>14.08.2011</sup> <sup>aufgehoben</sup> <sup>SBE VIII/2 87</sup> <a id="art-15-2"></a>
 
 ### Art. 15 <sup>03.07.2008</sup> <sup>11.08.2008</sup> <sup>eingefügt</sup> <sup>SBE XI/1 1</sup> <a id="art-15-3"></a>
 
 ### Art. 15 <sup>28.06.2011</sup> <sup>01.08.2011</sup> <sup>totalrevidiert</sup> <sup>SBE XII/2 146</sup> <a id="art-15-4"></a>
+
+| Art. 15 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
+|---|---|---|---|---|

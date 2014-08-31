@@ -3,7 +3,7 @@ canton: "GL"
 nr: "I D/21/3"
 title: "Verordnung über den Stimmberechtigungsausweis für die Landsgemeinde"
 link: "https://www.lexfind.ch/fe/de/tol/6848"
-version_date: "2005-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "1989-03-28"
 source_format: "pdf"
@@ -11,9 +11,9 @@ source_format: "pdf"
 
 # I D/21/3
 
-## Reglement über den Stimmberechtigungsausweis für die Landsgemeinde
+## Verordnung über den Stimmberechtigungsausweis für die Landsgemeinde *
 
-Vom 21. Dezember 2004 (Stand 1. Januar 2005)
+Vom 21. Dezember 2004 (Stand 1. September 2014)
 
 (Erlassen vom Regierungsrat am 21. Dezember 2004)
 
@@ -66,6 +66,26 @@ Vom 21. Dezember 2004 (Stand 1. Januar 2005)
 
 ### Art. 9 Inkrafttreten; Aufhebung bisherigen Rechts <a id="art-9"></a>
 
-<sup>1</sup> Dieses Reglement tritt per 1. Januar 2005 in Kraft.
+<sup>1</sup> Diese Verordnung tritt per 1. Januar 2005 in Kraft. *
 
-<sup>2</sup> Das gleichlautende Reglement vom 22. März 1922 wird aufgehoben.
+<sup>2</sup> Das  Reglement betreffend den Stimmberechtigungsausweis für die Landsgemeinde vom 22. März 1922 wird aufgehoben. *
+
+## I D/21/3
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 2 | geändert | SBE 2014 22 |
+
+## I D/21/3
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. 9 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
