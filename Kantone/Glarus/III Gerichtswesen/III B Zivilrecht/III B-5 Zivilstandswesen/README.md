@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [III B/5/2](III%20B-5-2%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Zivilstandsverordnung%20%28Kantonale%20Zivilstandsverordnung%29.md) | Vollzugsverordnung zur eidgenössischen Zivilstandsverordnung | Kantonale Zivilstandsverordnung | 1988-02-19 | 2006-05-07 |
+| [III B/5/2](III%20B-5-2%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20eidgen%C3%B6ssischen%20Zivilstandsverordnung%20%28Kantonale%20Zivilstandsverordnung%29.md) | Verordnung über den Vollzug der eidgenössischen Zivilstandsverordnung | Kantonale Zivilstandsverordnung | 1988-02-19 | 2014-09-01 ([GL SBE 2014 57](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/136/pdf_file)) |
