@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII E/21/10/1"
 title: "Verordnung über die Gebührenerhebung bei der Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 link: "https://www.lexfind.ch/fe/de/tol/7060"
-version_date: "2003-04-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "2003-04-01"
 source_format: "pdf"
@@ -11,23 +11,23 @@ source_format: "pdf"
 
 # VIII E/21/10/1
 
-## Beschluss über die Gebührenerhebung bei der Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen
+## Verordnung über die Gebührenerhebung bei der Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen *
 
-Vom 1. April 2003 (Stand 1. April 2003)
+Vom 1. April 2003 (Stand 1. September 2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 26 der Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen[^beschluss_über_die_gebührenerhebung_bei_-1],
+gestützt auf Artikel 26 der Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen[^verordnung_über_die_gebührenerhebung_bei-1],
 
-beschliesst:
+verordnet:
 
-[^beschluss_über_die_gebührenerhebung_bei_-1]: GS VIII E/21/10 SBE VIII/7 398
+[^verordnung_über_die_gebührenerhebung_bei-1]: GS VIII E/21/10 SBE VIII/7 398
 
 ### Art. 1 <a id="art-1"></a>
 
 <sup>1</sup> Der kantonale Sozialdienst erhebt beim Schuldner angemessene und kostendeckende Gebühren für den Aufwand der Inkassohilfe von Ehegattenunterhaltsbeiträgen.
 
-<sup>2</sup> Ausnahmsweise können die Gebühren unter der Voraussetzung von Artikel 26 Absatz 3 der Verordnung auch der Gesuch stellenden Person auferlegt werden.
+<sup>2</sup> Ausnahmsweise können die Gebühren unter der Voraussetzung von Artikel 26 Absatz 3 der Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen auch der Gesuch stellenden Person auferlegt werden. *
 
 ### Art. 2 <a id="art-2"></a>
 
@@ -43,4 +43,44 @@ beschliesst:
 
 ### Art. 4 <a id="art-4"></a>
 
-<sup>1</sup> Dieser Beschluss tritt am 1. April 2003 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. April 2003 in Kraft. *
+
+## VIII E/21/10/1
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | Dieses Reglement tritt |
+
+sofort in Kraft.
+
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 2 | geändert | Dieses Reglement tritt |
+|---|---|---|---|---|
+
+sofort in Kraft.
+
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | Dieses Reglement tritt |
+|---|---|---|---|---|
+
+sofort in Kraft.
+
+## VIII E/21/10/1
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | Dieses Reglement tritt |
+
+sofort in Kraft.
+
+| Art. 1 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | Dieses Reglement tritt |
+|---|---|---|---|---|
+
+sofort in Kraft.
+
+| Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | Dieses Reglement tritt |
+|---|---|---|---|---|
+
+sofort in Kraft.

@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII D](VII%20D/) | Erlasse ohne SR-Nummer | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20D/41%20Binnenschifffahrt/">VII D/41</a> Binnenschifffahrt (3)<br>📂 <a href="VII%20D/42%20Kantonale%20Gew%C3%A4sser/">VII D/42</a> Kantonale Gewässer (1)<br>📂 <a href="VII%20D/43%20Steuern/">VII D/43</a> Steuern (2)</details> |
+| [VII D](VII%20D/) | Erlasse ohne SR-Nummer | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20D/41%20Binnenschifffahrt/">VII D/41</a> Binnenschifffahrt (3)<br>📂 <a href="VII%20D/43%20Steuern/">VII D/43</a> Steuern (2)</details> |
 
 ## Erlasse
 
