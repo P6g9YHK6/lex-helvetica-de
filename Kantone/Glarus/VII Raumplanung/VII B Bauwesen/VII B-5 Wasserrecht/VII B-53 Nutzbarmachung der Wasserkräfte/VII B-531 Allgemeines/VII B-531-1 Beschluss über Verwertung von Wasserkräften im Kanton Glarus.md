@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII B/531/1"
 title: "Beschluss über Verwertung von Wasserkräften im Kanton Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.531.1"
-version_date: "2009-01-01"
+version_date: "2014-09-01"
 type: "Anderes"
 adopted: "1918-05-05"
 in_force_since: "1918-05-05"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über Verwertung von Wasserkräften im Kanton Glarus
 
-Vom 05.05.1918 (Stand 01.01.2009)
+Vom 05.05.1918 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1918)
 
@@ -36,9 +36,7 @@ Vom 05.05.1918 (Stand 01.01.2009)
 
 <sup>1</sup> Dieser Beschluss tritt sofort mit seiner Annahme durch die Landsgemeinde in Kraft.
 
-## Art. 4a <a id="art-4a"></a>
-
-<sup>1</sup> Die Entscheide des Landrates nach diesem Beschluss sind endgültig.
+## Art. 4a … <a id="art-4a"></a>
 
 ## Art. 5 <a id="art-5"></a>
 
@@ -52,3 +50,4 @@ LB 2 202
 |---|---|---|---|---|
 | 05.05.1918 | 05.05.1918 | Erlass | Erstfassung | LB 2 202 |
 | 04.05.2008 | 01.01.2009 | Art. 4a | eingefügt | SBE X/7 518 |
+| 04.05.2014 | 01.09.2014 | Art. 4a | aufgehoben | SBE 2014 39 |

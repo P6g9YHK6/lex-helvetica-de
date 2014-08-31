@@ -4,7 +4,7 @@ nr: "VII B/1/1"
 title: "Raumentwicklungs- und Baugesetz"
 short: "RBG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.1"
-version_date: "2011-07-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2004-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Raumentwicklungs- und Baugesetz
 
-Vom 02.05.2010 (Stand 01.07.2011)
+Vom 02.05.2010 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -475,7 +475,7 @@ Vom 02.05.2010 (Stand 01.07.2011)
 
 <sup>2</sup> Müssen bei bestehenden Bauten im Rahmen von Umbauten oder Renovationen die Aussenisolationen verstärkt werden, können die Abstandsvorschriften gegenüber Grundstücksgrenzen, Gebäuden, Wäldern und Gewässern entsprechend unterschritten werden.
 
-<sup>3</sup> Solaranlagen in Bau- und Landwirtschaftszonen sind zu bewilligen, sofern keine überwiegenden öffentlichen Interessen entgegen stehen. Näheres regelt die Bauverordnung.
+<sup>3</sup> …
 
 [^art_49-1]: GS [VII/E](https://gesetze.gl.ch/data/VII.E/de)
 
@@ -517,14 +517,16 @@ Vom 02.05.2010 (Stand 01.07.2011)
 
 <sup>1</sup> Für Bauten und Anlagen ist grundsätzlich ein so grosser Gewässerabstand einzuhalten, dass bei Eingriffen in das Gewässer dessen natürlicher Verlauf beibehalten oder wiederhergestellt werden kann.
 
-<sup>2</sup> Ist die Lage von Bauten und Anlagen nicht durch besondere gesetzliche Vorschriften bestimmt, so gelten folgende Abstände:
+<sup>1a</sup> Die Gemeinden scheiden den erforderlichen Gewässerraum im Zonenplan aus.
+
+<sup>2</sup> Ist die Lage von Bauten und Anlagen nicht durch besondere gesetzliche Vorschriften bestimmt und muss kein Gewässerraum festgelegt werden, so gelten folgende Abstände:
 
 - a. zum oberen Böschungsrand stehender oder fliessender, künstlicher und natürlicher Gewässer innerhalb der Bauzonen mindestens 5 m;
-- b. ausserhalb der Bauzonen bei Seen, Linth und Sernf 30 m und ausserhalb der Bauzonen bei den übrigen Gewässern mindestens 10 m. Die Gemeinde kann aus besonderen Gründen mit einer Baulinie andere Abstände vorsehen.
+- b. ausserhalb der Bauzonen bei Seen, Linth und Sernf 30 m und ausserhalb der Bauzonen bei den übrigen Gewässern mindestens 10 m.
 
-<sup>3</sup> Baulinien gemäss Absatz 2 bedürfen der Genehmigung durch die zuständige kantonale Verwaltungsbehörde.
+<sup>3</sup> Die Gemeinden können aus besonderen Gründen mit einer Baulinie andere als die in Absatz 2 aufgeführten Abstände vorsehen. Solche Baulinien bedürfen der Genehmigung durch die zuständige kantonale Verwaltungsbehörde.
 
-<sup>4</sup> Der Regierungsrat erlässt Richtlinien zur Ausscheidung des Gewässerraums ausserhalb der Bauzonen.
+<sup>4</sup> Der Regierungsrat erlässt Richtlinien zur Ausscheidung des Gewässerraums.
 
 ##### Art. 55 Gebäudemasse <a id="art-55"></a>
 
@@ -667,7 +669,7 @@ Vom 02.05.2010 (Stand 01.07.2011)
 
 <sup>2</sup> Die Auflage ist im kantonalen Amtsblatt auszuschreiben.
 
-<sup>3</sup> Den Anstössern wird die Auflage mit eingeschriebenem Brief mitgeteilt. Anstösser im Sinne dieser Vorschrift sind Grundeigentümer, deren Grundstück nicht mehr als 30 m von der geplanten Baute oder Anlage entfernt ist.
+<sup>3</sup> Den Anstössern wird die Auflage schriftlich mitgeteilt. Anstösser im Sinne dieser Vorschrift sind Grundeigentümer, deren Grundstück nicht mehr als 30 m von der geplanten Baute oder Anlage entfernt ist.
 
 ##### Art. 72 Meldeverfahren <a id="art-72"></a>
 
@@ -735,9 +737,15 @@ Vom 02.05.2010 (Stand 01.07.2011)
 
 ### Art. 80 Strafbestimmungen <a id="art-80"></a>
 
-<sup>1</sup> Die Strafbestimmungen richten sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung[^art_80-1].
+<sup>1</sup> Wer Bauten oder Anlagen ohne Bewilligung oder unter Verletzung einer solchen erstellt, wer geschützte Naturobjekte und Heimatschutzobjekte ohne Bewilligung oder unter Verletzung von Vorschriften beseitigt, wer sonst wie diesem Gesetz, den gestützt darauf erlassenen Vorschriften, Verfügungen und Entscheiden zuwiderhandelt, wird mit einer Busse bis zu 30'000 Franken bestraft.
 
-[^art_80-1]: GS [III F/1](https://gesetze.gl.ch/data/III-F.1/de)
+<sup>2</sup> Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen durch Bauherren, Eigentümer, sonstige Berechtigte, Projektverfasser, Unternehmer und Bauleiter.
+
+<sup>3</sup> Erfolgt die Widerhandlung aus Gewinnsucht, so ist das Gericht an den Höchstbetrag der Busse nicht gebunden.
+
+<sup>4</sup> An Stelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
+
+<sup>5</sup> Die Verfolgungsverjährung beträgt 5 Jahre.
 
 ### Art. 81 Einstellung von Bauarbeiten <a id="art-81"></a>
 
@@ -814,3 +822,15 @@ SBE XI/5 353
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 02.05.2010 | 01.07.2011 | Erlass | Erstfassung | SBE XI/5 353 |
+| 04.05.2014 | 01.09.2014 | Art. 49 Abs. 3 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 54 Abs. 1a | eingefügt | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 54 Abs. 2 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 54 Abs. 2, b. | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 54 Abs. 3 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 54 Abs. 4 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 71 Abs. 3 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 80 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 80 Abs. 2 | eingefügt | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 80 Abs. 3 | eingefügt | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 80 Abs. 4 | eingefügt | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 80 Abs. 5 | eingefügt | SBE 2014 39 |
