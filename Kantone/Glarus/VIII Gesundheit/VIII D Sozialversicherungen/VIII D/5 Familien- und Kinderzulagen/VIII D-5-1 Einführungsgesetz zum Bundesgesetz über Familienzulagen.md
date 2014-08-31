@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/5/1"
 title: "Einführungsgesetz zum Bundesgesetz über Familienzulagen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.5.1"
-version_date: "2013-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2008-05-04"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über Familienzulagen
 
-Vom 04.05.2008 (Stand 01.01.2013)
+Vom 04.05.2008 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 4. Mai 2008)
 
@@ -58,11 +58,7 @@ Vom 04.05.2008 (Stand 01.01.2013)
 
 <sup>6</sup> Bietet der Arbeitgeber keine Gewähr für die Auszahlung der Familienzulagen oder ist ein solcher nicht vorhanden, so kann die Familienausgleichskasse Glarus die Zulagen direkt jener Person, Behörde oder Institution, die für das Kind sorgt, ausrichten.
 
-### Art. 7 Weitere Aufgabe <a id="art-7"></a>
-
-<sup>1</sup> Die Familienausgleichskasse Glarus ist für die Durchführung des Gesetzes über Erwerbsersatzleistungen für einkommensschwache Eltern)[^art_7-1] zuständig.
-
-[^art_7-1]: GS VIII D/7/1
+### Art. 7 … <a id="art-7"></a>
 
 ### Art. 8 Andere Familienausgleichskassen <a id="art-8"></a>
 
@@ -129,11 +125,7 @@ Vom 04.05.2008 (Stand 01.01.2013)
 
 <sup>1</sup> Die Beiträge sowie die Erträge aus Anlagen dürfen nur zur Finanzierung der Familienzulagen, zur Deckung der daraus entstehenden Verwaltungskosten und zur Äufnung von Schwankungsreserven verwendet werden.
 
-### Art. 16 … <a id="art-16"></a>
-
-### Art. 17 Mitwirkungspflicht <a id="art-17"></a>
-
-<sup>1</sup> Die Mitwirkungspflicht richtet sich nach dem Bundesgesetz über die Familienzulagen.
+### Art. 16–17 … <a id="art-16"></a>
 
 ### Art. 18 Rechtspflege und Strafbestimmungen <a id="art-18"></a>
 
