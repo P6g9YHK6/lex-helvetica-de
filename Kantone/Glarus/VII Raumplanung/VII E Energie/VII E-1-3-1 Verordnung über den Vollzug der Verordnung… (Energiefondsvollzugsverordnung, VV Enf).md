@@ -1,19 +1,19 @@
 ---
 canton: "GL"
 nr: "VII E/1/3/1"
-title: "Vollzugsverordnung über den Energiefonds"
+title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 short: "Energiefondsvollzugsverordnung, VV Enf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3.1"
-version_date: "2014-08-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2018-03-06"
 in_force_since: "2011-01-01"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung über den Energiefonds
+# Verordnung über den Vollzug der Verordnung über den Energiefonds
 
-Vom 21.12.2010 (Stand 01.08.2014)
+Vom 21.12.2010 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -187,4 +187,5 @@ SBE XI/8 527
 | 23.12.2013 | 01.01.2014 | Art. 3b * | eingefügt | SBE 2014 02 |
 | 23.12.2013 | 01.01.2014 | Art. 6 Abs. 2 | eingefügt | SBE 2014 02 |
 | 23.12.2013 | 01.01.2014 | Art. 7b * | eingefügt | SBE 2014 02 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
 | 03.07.2014 | 01.08.2014 | Art. 1a | eingefügt | SBE 2014 31 |
