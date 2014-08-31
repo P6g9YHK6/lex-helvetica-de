@@ -4,7 +4,7 @@ nr: "II A/7/1"
 title: "Gesetz über das Archivwesen"
 short: "Archivgesetz"
 link: "https://www.lexfind.ch/fe/de/tol/7035"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Gesetz"
 in_force_since: "2003-07-01"
 source_format: "pdf"
@@ -16,13 +16,13 @@ source_format: "pdf"
 
 ## (Archivgesetz)
 
-Vom 4. Mai 2003 (Stand 7. Mai 2006)
+Vom 4. Mai 2003 (Stand 1. September 2014)
 
-(Erlassen von der Landsgemeinde am 4. Mai 2003)
+(Erlassen von der Landsgemeinde am 4. Mai 2003)
 
 ### Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt die Übergabe von Akten der kantonalen öffentlichen Organe an die Archive des Kantons und der Gemeinden an die Gemeindearchive, die Archivierung, den Datenschutz im Archivbereich sowie die Organisation des Landesarchivs.
+<sup>1</sup> Dieses Gesetz regelt die Übergabe von Akten der kantonalen öffentlichen Organe an das Landesarchiv und der Gemeinden an die Gemeindearchive, die Archivierung sowie den Datenschutz im Archivbereich. *
 
 ### Art. 2 Ziele <a id="art-2"></a>
 
@@ -34,11 +34,11 @@ Vom 4. Mai 2003 (Stand 7. Mai 2006)
 
 ### Art. 3 Geltungsbereich <a id="art-3"></a>
 
-<sup>1</sup> Das Gesetz ist auf die archivierende Tätigkeit folgender anbietepflichtiger Organe anzuwenden: a. des Kantons; der öffentlich-rechtlichen Körperschaften sowie privater Personen und b. Organisationen, denen vom Kanton öffentliche Aufgaben übertragen sind; c. der interkantonalen Institutionen, an denen der Kanton partizipiert, soweit nach deren Statut glarnerisches Recht anwendbar ist; d. natürliche oder juristische Personen, welche mit dem Landesarchiv eine entsprechende Vereinbarung getroffen haben.
+<sup>1</sup> Das Gesetz ist auf die archivierende Tätigkeit folgender anbietepflichtiger Organe anzuwenden: a. des Kantons; b. der öffentlich-rechtlichen Körperschaften sowie privater Personen und Organisationen, denen vom Kanton öffentliche Aufgaben übertragen sind; c. der interkantonalen Institutionen, an denen der Kanton partizipiert, soweit nach deren Statut glarnerisches Recht anwendbar ist; natürliche oder juristische Personen, welche mit dem Landesard. chiv eine entsprechende Vereinbarung getroffen haben.
 
 <sup>2</sup> Das Gesetz gilt für die Gemeinden sinngemäss, soweit ihre Archivierung nicht im Gemeindegesetz[^art_3-1] geregelt ist.
 
-[^art_3-1]: GS II E/2 SBE VIII/8 409
+[^art_3-1]: GS II E/2 SBE VIII/8 409
 
 ### Art. 4 Begriffe <a id="art-4"></a>
 
@@ -62,49 +62,43 @@ Vom 4. Mai 2003 (Stand 7. Mai 2006)
 
 <sup>2</sup> Es archiviert insbesondere die Akten: a. der Landsgemeinde, des Landrates, des Regierungsrates und der Gerichte; der kantonalen Kommissionen; b. c. der kantonalen Verwaltung und der kantonalen öffentlich-rechtlichen Anstalten mit Ausnahme der Glarner Kantonalbank; d. von weiteren Personen des öffentlichen und privaten Rechts, soweit diese öffentliche Aufgaben des Kantons erfüllen; e. der interkantonalen Institutionen, an denen der Kanton partizipiert, soweit für diese glarnerisches Recht anwendbar ist.
 
-<sup>3</sup> Das Landesarchiv versieht namentlich folgende Aufgaben: es erhält, verwaltet und bewahrt das Archivgut auf Dauer, sichert und a. erschliesst es für die Benutzung; b. es unterstützt die kantonalen öffentlichen Organe bei der Organisation ihrer Aktenablage; es berät die anbietepflichtigen Stellen in Bezug auf die Archivwürdigc. keit der Akten und deren Ablieferung; d. es begleitet Projekte der elektronischen Aktenverwaltung der kantonalen öffentlichen Organe; es berät die Gemeinden auf Anfrage in Archivfragen; e. f. es kann Archivgut Dritter übernehmen, soweit es von erheblichem öffentlichem lnteresse ist oder zur Ergänzung bestehender Dokumentationen dient; es beteiligt sich an der Erforschung und der Veröffentlichung von g. staatlichem Archivgut; h. es betreut die Bildersammlung des Kantons.
-
-## II A/7/1
+<sup>3</sup> Das Landesarchiv erschliesst das Archivgut  für die Benutzung. Es kann Archivgut Dritter übernehmen und sich an der Erforschung und der Veröffentlichung von staatlichem Archivgut beteiligen. Die weiteren Aufgaben richten sich nach der Verordnung. *
 
 ### Art. 6 * <a id="art-6"></a>
 
-Zuweisung, Organisation und Aufsicht
+Aufsicht *
 
-<sup>1</sup> Der Regierungsrat bestimmt das für das Landesarchiv zuständige Departement und regelt die Organisation des Landesarchivs.
+<sup>1</sup> …… *
 
 <sup>2</sup> Die Archivleitung überwacht die Einhaltung der Vorschriften dieses Gesetzes und meldet Verstösse und Missstände an die jeweils Aufsicht führende Stelle.
 
-### Art. 7 Genealogiewerk des Landes Glarus <a id="art-7"></a>
+### Art. 7 * <a id="art-7"></a>
 
-<sup>1</sup> Das Genealogiewerk ist ein Bestandteil des Landesarchivs.
-
-<sup>2</sup> Das kantonale Zivilstandsamt liefert dem Landesarchiv zu dessen Nachführung die notwendigen zivilstandsamtlichen Daten gemäss den einschlägigen Vorschriften.
-
-<sup>3</sup> Die Einsichtnahme in das Genealogiewerk richtet sich nach den Artikeln 11ff. dieses Gesetzes.
+……
 
 ### Art. 8 Sicherung des Archivgutes <a id="art-8"></a>
 
 <sup>1</sup> Das Landesarchiv sorgt für die dauerhafte Erhaltung sowie Benutzbarkeit des Archivgutes und schützt es vor unbefugter Kenntnisnahme oder Vernichtung.
 
+## II A/7/1
+
 <sup>2</sup> Das Archivgut des Kantons ist unveräusserlich; der Regierungsrat kann Ausnahmen vorsehen.
 
 <sup>3</sup> Dritte können Archivgut durch Ersitzung nicht erwerben.
 
-<sup>4</sup> Archivgut kann nach Massgabe von Vereinbarungen mit dem Landesarchiv ausnahmsweise für eine bestimmte Zeitdauer bei einer anderen kantonalen Stelle verwahrt werden, wenn die dauerhafte Erhaltung sowie die Benutzbarkeit und der Schutz vor unbefugter Einsichtnahme im Sinne dieses Gesetzes gewährleistet sind. Die Verwahrung des Archivgutes steht jedoch unter der Aufsicht des Landesarchivs.
+<sup>4</sup> …… *
 
 <sup>5</sup> Archivgut darf nicht verändert werden.
 
-<sup>6</sup> Über Akten, welche das Landesarchiv nicht übernimmt, verfügen die öffentlichen Organe gemäss den für sie geltenden Vorschriften.
+<sup>6</sup> …… *
 
 ### Art. 9 Anbietepflicht und Registraturen <a id="art-9"></a>
 
-<sup>1</sup> Die kantonalen öffentlichen Organe im Sinne von Artikel 3 sind verpflichtet, diejenigen Akten, welche sie zur Erfüllung ihrer gesetzlichen Aufgaben nicht mehr benötigen, dem Landesarchiv periodisch zur Übernahme anzubieten.
+<sup>1</sup> Die kantonalen öffentlichen Organe im Sinne von Artikel 3 sind verpflichtet, diejenigen Akten, welche sie zur Erfüllung ihrer gesetzlichen Aufgaben nicht mehr benötigen, dem Landesarchiv periodisch zur Übernahme anzubieten.
 
 <sup>2</sup> Bis zu diesem Zeitpunkt haben die anbietepflichtigen Stellen die Unterlagen in geordneten Registraturen und Zwischenarchiven auf der Grundlage eines Registraturplanes aufzubewahren. Das Landesarchiv erstellt die entsprechenden Richtlinien.
 
 <sup>3</sup> Das Landesarchiv ist befugt, Registraturen oder Zwischenarchive der kantonalen öffentlichen Organe einzusehen.
-
-## II A/7/1
 
 <sup>4</sup> Der Regierungsrat kann für die anbietepflichtigen Stellen diesbezügliche Weisungen erlassen.
 
@@ -118,29 +112,27 @@ Zuweisung, Organisation und Aufsicht
 
 ### Art. 11 Zugänglichkeit und Benutzung des Archivgutes <a id="art-11"></a>
 
-<sup>1</sup> Archivgut darf im Rahmen der geltenden Vorschriften zugänglich gemacht werden.
+<sup>1</sup> Nach Ablauf der Schutzfristen können die Akten grundsätzlich von der Öffentlichkeit eingesehen werden. Die anbietepflichtigen Stellen können auch während den Schutzfristen in die eigenen Akten Einsicht nehmen, die Einsichtnahme durch Dritte bedarf deren Einwilligung. *
 
-<sup>2</sup> Die Benutzung von Archivgut wird von den Archiven eingeschränkt, wenn: a. Grund zur Annahme besteht, dass schutzwürdige Interessen privater Personen beeinträchtigt oder verletzt werden; b. Vereinbarungen einer Einsichtnahme entgegenstehen; c. ein unverhältnismässiger Verwaltungsaufwand entstünde, der vom Benutzer nicht entschädigt werden will; d. der Zustand des Archivgutes dies erfordert.
+<sup>2</sup> Die Benutzung von Archivgut wird vom Landesarchiv eingeschränkt, wenn: * a. Grund zur Annahme besteht, dass schutzwürdige Interessen privater Personen beeinträchtigt oder verletzt werden; b. Vereinbarungen einer Einsichtnahme entgegenstehen;
+
+## II A/7/1
+
+c. ein unverhältnismässiger Verwaltungsaufwand entstünde, der vom Benutzer nicht entschädigt werden will; d. der Zustand des Archivgutes dies erfordert.
 
 <sup>3</sup> Die Benutzung von Archivgut ist in der Regel unentgeltlich. Für aufwändige Leistungen kann das Landesarchiv kostendeckende Gebühren erheben.
 
 <sup>4</sup> Von allen Arbeiten und Publikationen, die ganz oder teilweise aus der Benutzung des Archivgutes hervorgehen, ist dem Landesarchiv unentgeltlich ein Belegexemplar auszuhändigen.
 
-<sup>5</sup> Die Nutzung von Archivgut zu rein gewerblichen Zwecken bedarf einer Bewilligung des zuständigen Departements; die Erteilung der Bewilligung kann namentlich von der Einhaltung von Bedingungen und Auflagen sowie der Bezahlung einer Gebühr abhängig gemacht werden. *
+<sup>5</sup> …… *
 
 ### Art. 12 Schutzfristen <a id="art-12"></a>
 
-<sup>1</sup> Für archivierte Akten gilt eine allgemeine Schutzfrist wie im Bundesrecht von 30 Jahren von ihrer Anlage an gerechnet, sofern keine besonderen Schutzfristen vorgehen. Für Akten mit Personendaten beträgt die Schutzfrist 30 Jahre seit dem Tod der betroffenen Person und, falls der Tod ungewiss ist, 100 Jahre seit ihrer Geburt.
-
-<sup>2</sup> Eine Einsichtnahme Dritter während der Schutzfristen bedarf der Einwilligung der abliefernden Stelle.
-
-## II A/7/1
-
-<sup>3</sup> Nach Ablauf der Schutzfristen können die Akten im Rahmen der Benutzungsbestimmungen der Archive von der Öffentlichkeit eingesehen werden.
+<sup>1</sup> Für archivierte Akten gilt eine allgemeine Schutzfrist wie im Bundesrecht von 30 Jahren von ihrer Anlage an gerechnet, sofern keine besonderen Schutzfristen vorgehen. Für Akten mit Personendaten beträgt die Schutzfrist 30 Jahre seit dem Tod der betroffenen Person und, falls der Tod ungewiss ist, 100 Jahre seit ihrer Geburt. Sind weder Todes- noch Geburtsdatum einer Person feststellbar, endet die Schutzfrist 80 Jahre nach der Anlage. * 2–3 …… *
 
 <sup>4</sup> Akten, die schon bei ihrer Entstehung oder im Laufe ihrer Verwendung veröffentlicht wurden oder der Öffentlichkeit zugänglich waren, unterliegen keiner Schutzfrist.
 
-<sup>5</sup> Die anbietepflichtigen Stellen können auch während der Schutzfristen in die von ihnen abgelieferten Akten Einsicht nehmen oder die Zustimmung zur Einsichtnahme oder Ausleihung an Dritte erteilen.
+<sup>5</sup> …… *
 
 ### Art. 13 Rechtsstreitigkeiten und Rechtshilfe <a id="art-13"></a>
 
@@ -158,33 +150,31 @@ Zuweisung, Organisation und Aufsicht
 
 <sup>1</sup> Bestreitet eine betroffene Person die Richtigkeit von archivierten Daten, die sie betreffen, so kann sie verlangen, dass den Akten ein kurzer Vermerk zur Bestreitung beigegeben wird. Nach dem Tod der betroffenen Person steht dieses Recht den nächsten Angehörigen zu, soweit diese ein schutzwürdiges Interesse glaubhaft machen können.
 
+## II A/7/1
+
 ### Art. 16 Gemeindearchive <a id="art-16"></a>
 
 <sup>1</sup> Die Gemeinden führen Archive nach Massgabe des Gemeindegesetzes und der kommunalen Vorschriften.
+
+<sup>2</sup> Der Kanton kann sich bestimmte Aufgaben gegen Erstattung der vollen Kosten durch die Gemeinden zur Ausführung übertragen lassen. *
 
 ### Art. 17 Strafbestimmungen <a id="art-17"></a>
 
 <sup>1</sup> Wer vorsätzlich Informationen aus Archivgut, das der Schutzfrist unterliegt oder auf andere Weise ausdrücklich der Veröffentlichung entzogen ist, rechtswidrig offenbart, wird mit Haft oder Busse bestraft, sofern nicht ein schwererer Straftatbestand erfüllt ist.
 
-## II A/7/1
-
 ### Art. 18 Ausführungsbestimmungen und Vollzug <a id="art-18"></a>
 
 <sup>1</sup> Der Regierungsrat kann die notwendigen Ausführungs- und Vollzugsbestimmungen zu diesem Gesetz erlassen, namentlich über die Anbietepflicht, die Gebühren, die Bedingungen einer vorzeitigen Einsichtnahme, die Benutzung und die Reproduktion von staatlichem Archivgut.
 
-<sup>2</sup> Das Landesarchiv wird mit dem Vollzug beauftragt.
+<sup>2</sup> …… *
 
-### Art. 19 Rechtsschutz <a id="art-19"></a>
+### Art. 19 * <a id="art-19"></a>
 
-<sup>1</sup> Entscheide von Gerichtsbehörden über die Verweigerung des vorzeitigen Zuganges zu archivierten Akten während der laufenden Schutzfristen sind nach Massgabe des für sie geltenden Organisationsrechts anfechtbar.
-
-<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen aufgrund dieses Gesetzes nach dem Verwaltungsrechtspflegegesetz[^art_19-1].
-
-[^art_19-1]: GS III G/1
+……
 
 ### Art. 20 Inkrafttreten <a id="art-20"></a>
 
-<sup>1</sup> Dieses Gesetz tritt auf den 1. Juli 2003 in Kraft.
+<sup>1</sup> Dieses Gesetz tritt auf den 1. Juli 2003 in Kraft.
 
 ## II A/7/1
 
@@ -194,6 +184,31 @@ Zuweisung, Organisation und Aufsicht
 |---|---|---|---|---|
 | 07.05.2006 | 07.05.2006 | Art. 6 | totalrevidiert | SBE X/1 22 |
 | 07.05.2006 | 07.05.2006 | Art. 11 Abs. 5 | geändert | SBE X/1 22 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3, a. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3, b. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3, c. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3, d. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3, e. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3, f. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3, g. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3, h. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 6 | Sachüberschrift geänd. | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 1 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 7 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 8 Abs. 4 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 8 Abs. 6 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 11 Abs. 1 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 11 Abs. 2 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 11 Abs. 5 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 1 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 2 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 3 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 5 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 16 Abs. 2 | eingefügt | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 18 Abs. 2 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 19 | aufgehoben | SBE 2014 38 |
 
 ## II A/7/1
 
@@ -201,8 +216,38 @@ Zuweisung, Organisation und Aufsicht
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+| Art. 1 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 38 |
+| Art. 5 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 38 |
+| Art. 5 Abs. 3, a. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 5 Abs. 3, b. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 5 Abs. 3, c. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 5 Abs. 3, d. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 5 Abs. 3, e. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 5 Abs. 3, f. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 5 Abs. 3, g. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 5 Abs. 3, h. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
 
 ### Art. 6 <sup>07.05.2006</sup> <sup>07.05.2006</sup> <sup>totalrevidiert</sup> <sup>SBE X/1 22</sup> <a id="art-6-2"></a>
 
-| Art. 11 Abs. 5 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 22 |
+### Art. 6 <sup>04.05.2014</sup> <sup>01.09.2014</sup> <sup>Sachüberschrift geänd.</sup> <sup>SBE 2014 38</sup> <a id="art-6-3"></a>
+
+| Art. 6 Abs. 1 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
 |---|---|---|---|---|
+
+### Art. 7 <sup>04.05.2014</sup> <sup>01.09.2014</sup> <sup>aufgehoben</sup> <sup>SBE 2014 38</sup> <a id="art-7-2"></a>
+
+| Art. 8 Abs. 4 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+|---|---|---|---|---|
+| Art. 8 Abs. 6 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 11 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 38 |
+| Art. 11 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 38 |
+| Art. 11 Abs. 5 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 22 |
+| Art. 11 Abs. 5 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 12 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 38 |
+| Art. 12 Abs. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 12 Abs. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 12 Abs. 5 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+| Art. 16 Abs. 2 | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 38 |
+| Art. 18 Abs. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
+
+### Art. 19 <sup>04.05.2014</sup> <sup>01.09.2014</sup> <sup>aufgehoben</sup> <sup>SBE 2014 38</sup> <a id="art-19-2"></a>

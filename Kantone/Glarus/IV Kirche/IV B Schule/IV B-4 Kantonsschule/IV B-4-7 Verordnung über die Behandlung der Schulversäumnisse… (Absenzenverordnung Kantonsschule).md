@@ -1,10 +1,10 @@
 ---
 canton: "GL"
 nr: "IV B/4/7"
-title: "Reglement über die Behandlung der Schulversäumnisse an der Kantonsschule"
+title: "Verordnung über die Behandlung der Schulversäumnisse an der Kantonsschule"
 short: "Absenzenverordnung Kantonsschule"
 link: "https://www.lexfind.ch/fe/de/tol/7396"
-version_date: "2003-08-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # IV B/4/7
 
-## Reglement über die Behandlung der Schulversäumnisse an der Kantonsschule
+## Verordnung über die Behandlung der Schulversäumnisse an der Kantonsschule *
 
-Vom 6. Juni 2000 (Stand 1. August 2003)
+Vom 6. Juni 2000 (Stand 1. September 2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 93 Absatz 2 des Bildungsgesetzes vom 6. Mai 2001[^reglement_über_die_behandlung_der_schulv-1], *
+gestützt auf Artikel 93 Absatz 2 des Bildungsgesetzes vom 6. Mai 2001[^verordnung_über_die_behandlung_der-1], *
 
-beschliesst:
+verordnet:
 
-[^reglement_über_die_behandlung_der_schulv-1]: GS IV B/1/3 SBE VII/5 188
+[^verordnung_über_die_behandlung_der-1]: GS IV B/1/3 SBE VII/5 188
 
 ### 1. Grundsätze
 
@@ -112,7 +112,7 @@ Arztzeugnis
 
 #### Art. 10 <a id="art-10"></a>
 
-<sup>1</sup> Dieses Reglement tritt auf Beginn des Schuljahres 2000/2001 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2000/2001 in Kraft. *
 
 <sup>2</sup> Das Reglement vom 19. Mai 1998 über die Behandlung der Schulversäumnisse an der Kantonsschule wird damit aufgehoben.
 
@@ -136,6 +136,8 @@ Arztzeugnis
 | 17.06.2003 | 01.08.2003 | Art. 7 | totalrevidiert | SBE VIII/8 478 |
 | 17.06.2003 | 01.08.2003 | Art. 8 | totalrevidiert | SBE VIII/8 478 |
 | 17.06.2003 | 01.08.2003 | Art. 9 | totalrevidiert | SBE VIII/8 478 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 24 |
 
 ## IV B/4/7
 
@@ -143,6 +145,7 @@ Arztzeugnis
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
 | Ingress | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
 | Art. 2 Abs. 1 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
 | Art. 2 Abs. 2 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
@@ -162,3 +165,6 @@ Arztzeugnis
 ### Art. 8 <sup>17.06.2003</sup> <sup>01.08.2003</sup> <sup>totalrevidiert</sup> <sup>SBE VIII/8 478</sup> <a id="art-8-2"></a>
 
 ### Art. 9 <sup>17.06.2003</sup> <sup>01.08.2003</sup> <sup>totalrevidiert</sup> <sup>SBE VIII/8 478</sup> <a id="art-9-2"></a>
+
+| Art. 10 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
+|---|---|---|---|---|
