@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/1/2"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.2"
-version_date: "2011-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1991-10-02"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonale Natur- und Heimatschutzverordnung
 
-Vom 02.10.1991 (Stand 01.01.2011)
+Vom 02.10.1991 (Stand 01.09.2014)
 
 Der Landrat,
 
@@ -234,7 +234,7 @@ beschliesst:
 
 <sup>1</sup> Ausgrabungen von bzw. Untersuchungen an geschichtlichen Stätten oder naturwissenschaftlich besonders bedeutsamen Objekten bedürfen der Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
 
-<sup>2</sup> Funde von herrenlosen Naturkörpern oder von Altertümern, die von erheblichem wissenschaftlichem Wert sein könnten (Art. 724 ZGB), sind der zuständigen kantonalen Verwaltungsbehörde sofort anzuzeigen.
+<sup>2</sup> Funde von herrenlosen Naturkörpern oder von Altertümern, die von wissenschaftlichem Wert sein könnten (Art. 724 ZGB), sind der zuständigen kantonalen Verwaltungsbehörde sofort anzuzeigen.
 
 ## 5. Beiträge und Abgeltungen
 
@@ -414,3 +414,4 @@ SBE V/2 59
 | 23.01.2008 | 01.01.2008 | Art. 36 Abs. 4 | geändert | SBE X/7 440 |
 | 24.11.2010 | 01.01.2011 | Art. 31 Abs. 2 | geändert | SBE XI/7 490 |
 | 24.11.2010 | 01.01.2011 | Art. 34 Abs. 2 | geändert | SBE XI/7 490 |
+| 25.06.2014 | 01.09.2014 | Art. 25 Abs. 2 | geändert | SBE 2014 49 |
