@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/3/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Militärversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.3.1"
-version_date: "2005-05-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2005-05-01"
 in_force_since: "1987-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die Militärversicherung
 
-Vom 01.05.2005 (Stand 01.05.2005)
+Vom 01.05.2005 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 1. Mai 2005)
 
@@ -24,9 +24,7 @@ Vom 01.05.2005 (Stand 01.05.2005)
 
 <sup>1</sup> Das Schiedsgericht gemäss Artikel 27 des Bundesgesetzes über die Militärversicherung (MVG) besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzendem und je zwei Vertretern der Parteien als Schiedsrichter, die im Kanton nicht stimmberechtigt sein müssen. Es führt vorgängig auch das Vermittlungsverfahren gemäss Artikel 27 Absatz 3 MVG durch.
 
-<sup>2</sup> Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder[^art_2-1].
-
-[^art_2-1]: GS [II C/1/2](https://gesetze.gl.ch/data/II-C.1.2/de), per 1. Januar 2008 aufgehoben; nun GS II C/1/1
+<sup>2</sup> Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach der Lohnverordnung.
 
 ## Art. 3 Verfahren <a id="art-3"></a>
 
@@ -47,3 +45,4 @@ SBE IX/4 221
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 01.05.2005 | 01.05.2005 | Erlass | Erstfassung | SBE IX/4 221 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 2 | geändert | SBE 2014 40 |
