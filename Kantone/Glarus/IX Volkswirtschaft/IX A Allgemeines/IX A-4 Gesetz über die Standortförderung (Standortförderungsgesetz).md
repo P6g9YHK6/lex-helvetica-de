@@ -4,7 +4,7 @@ nr: "IX A/4"
 title: "Gesetz über die Standortförderung"
 short: "Standortförderungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-A.4"
-version_date: "2014-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2013-05-05"
 in_force_since: "1995-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Standortförderungsgesetz)
 
-Vom 05.05.2013 (Stand 01.01.2014)
+Vom 05.05.2013 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2013)
 
@@ -69,8 +69,6 @@ Vom 05.05.2013 (Stand 01.01.2014)
 <sup>3</sup> Die Leistungen des Kantons sind zu befristen und können mit Bedingungen und Auflagen verbunden werden. Namentlich können sie von Eigenleistungen oder von Leistungen Dritter abhängig gemacht werden.
 
 ### Art. 9 Auskunftspflicht <a id="art-9"></a>
-
-<sup>1</sup> Wer um Leistungen nachsucht oder Leistungen erhalten hat, erteilt die notwendigen Auskünfte und reicht die erforderlichen Unterlagen und Berichte ein.
 
 ### Art. 10 Rückforderung <a id="art-10"></a>
 
