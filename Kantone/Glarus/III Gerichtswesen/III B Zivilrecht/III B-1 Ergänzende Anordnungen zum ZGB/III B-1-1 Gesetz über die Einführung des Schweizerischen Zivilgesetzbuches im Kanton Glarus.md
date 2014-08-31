@@ -4,7 +4,7 @@ nr: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 short: "Einführungsgesetz zum Zivilgesetzbuch; EG ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.1"
-version_date: "2014-05-04"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1911-05-07"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 04.05.2014)
+Vom 07.05.1911 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -41,16 +41,13 @@ Vom 07.05.1911 (Stand 04.05.2014)
 
 #### Art. 9a <a id="art-9a"></a>
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist für alle Aufgaben zuständig, die durch das Schweizerische Zivilgesetzbuch oder ein anderes Gesetz der Kindes- und Erwachsenenschutzbehörde übertragen werden.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist für alle Aufgaben zuständig, die ihr durch Bundesrecht übertragen werden.
 
-<sup>2</sup> Sie ist auch in all jenen Fällen zuständige Behörde, in denen in den Bereichen Kindesrecht (7. und 8. Titel Art. 252 ff. ZGB) und Erwachsenenschutz (3. Abteilung Art. 360 ff. ZGB) eine kantonale Behörde als zuständig erklärt wird und keine abweichende Regelung im Bundesrecht oder im kantonalen Recht besteht.
+<sup>2</sup> Sie ist auch in all jenen Fällen zuständig, in denen in den Bereichen Kindesrecht (7. und 8. Titel Art. 252 ff. ZGB), Familiengemeinschaft (9. Titel Art. 328 ff. ZGB) und Erwachsenenschutz (3. Abteilung Art. 360 ff. ZGB) vom Kanton eine zuständige Behörde zu bezeichnen ist und keine abweichende Regelung im Bundesrecht oder im kantonalen Recht besteht.
 
-<sup>3</sup> Ferner obliegen der Kindesschutzbehörde folgende Verrichtungen:
+<sup>3</sup> …
 
-- 1. Bewilligung zur Aufnahme eines Pflegekindes zum Zwecke einer späteren Adoption und Beaufsichtigung (Art. 316 Abs. 1 und 1<sup>bis</sup> ZGB);
-- 2. Vorkehrungen wegen geistig behinderter oder an einer psychischen Störung leidender Hausgenossen (Art. 333 Abs. 3 ZGB).
-
-<sup>4</sup> Soweit nichts anders vorgesehen ist, nimmt die Kindes- und Erwachsenenschutzbehörde die erbrechtlichen Aufgaben wahr, die das Bundesrecht der zuständigen Behörde zuweist.
+<sup>4</sup> Die Kindes- und Erwachsenenschutzbehörde nimmt die erbrechtlichen Aufgaben wahr, die das Bundesrecht der zuständigen Behörde zuweist.
 
 #### Art. 9b <a id="art-9b"></a>
 
@@ -120,7 +117,7 @@ Vom 07.05.1911 (Stand 04.05.2014)
 
 <sup>1</sup> Der Regierungsrat bezeichnet die für die Bewilligung von Namensänderungen (Art. 30 Abs. 1 und 2 ZGB) zuständige kantonale Verwaltungsbehörde.
 
-<sup>2</sup> Das Gesuch der Brautleute, von der Trauung an den Namen der Ehefrau als Familiennamen zu führen, ist beim kantonalen Zivilstandsamt anzubringen. Solche Gesuche sind unverzüglich an die zuständige kantonale Verwaltungsbehörde weiterzuleiten.
+<sup>2</sup> …
 
 <sup>3</sup> Der Regierungsrat bezeichnet die kantonale Verwaltungsbehörde, die für die Einreichung der Eheungültigkeitsklage sowie der Klage auf Ungültigkeit der eingetragenen Partnerschaft von Amtes wegen zuständig ist.
 
@@ -136,7 +133,7 @@ Vom 07.05.1911 (Stand 04.05.2014)
 
 <sup>5</sup> Die in den Absätzen 1 und 3 genannten Funktionen und Tätigkeiten können vom Landrat im Rahmen einer interkantonalen Vereinbarung auch einer Aufsichtsbehörde eines anderen Kantons oder einer gemeinsamen Einrichtung des öffentlichen Rechts übertragen werden.
 
-[^art_15c-1]: GS [III B/4](https://gesetze.gl.ch/data/III-B.4/de)
+[^art_15c-1]: GS [III B/4/2/1](https://gesetze.gl.ch/data/III-B.4.2.1/de)
 
 #### Art. 16 … <a id="art-16"></a>
 
@@ -201,9 +198,7 @@ Vom 07.05.1911 (Stand 04.05.2014)
 
 <sup>2</sup> Der Kanton führt das Zivilstandsamt.
 
-<sup>3</sup> Der Regierungsrat erlässt eine Verordnung über die Organisation des Zivilstandsamtes und dessen Beaufsichtigung sowie weitere Ausführungsbestimmungen im Rahmen des Bundesrechts.[^art_29-1]
-
-[^art_29-1]: GS [III B/5](https://gesetze.gl.ch/data/III-B.5/de)
+<sup>3</sup> …
 
 ##### Art. 30–31 … <a id="art-30"></a> <a id="art-31"></a>
 
@@ -215,9 +210,9 @@ Vom 07.05.1911 (Stand 04.05.2014)
 
 ##### Art. 32a <a id="art-32a"></a>
 
-<sup>1</sup> Der Rechtsschutz gegenüber Amtshandlungen der Zivilstandsbeamten richtet sich nach der eidgenössischen Zivilstandsverordnung. Erste Beschwerdeinstanz ist das zuständige Departement (Aufsichtsbehörde), zweite und letzte kantonale Instanz das Verwaltungsgericht. Die Beschwerde frist beträgt jeweils 30 Tage.
+<sup>1</sup> Der Rechtsschutz gegenüber Amtshandlungen der Zivilstandsamtes bzw. der Zivilstandsbeamten richtet sich nach der eidgenössischen Zivilstandsverordnung. Erste Beschwerdeinstanz ist das zuständige Departement (Aufsichtsbehörde), zweite Instanz das Verwaltungsgericht.
 
-<sup>2</sup> Der Rechtsschutz gegenüber erstinstanzlichen Entscheiden des zuständigen Departements richtet sich nach dem Verwaltungsrechtspflegegesetz.
+<sup>2</sup> …
 
 ##### Art. 33 … <a id="art-33"></a>
 
@@ -359,6 +354,8 @@ Vom 07.05.1911 (Stand 04.05.2014)
 ###### Art. 63c <a id="art-63c"></a>
 
 <sup>1</sup> Die Mitglieder und Ersatzmitglieder der Kindes- und Erwachsenenschutzbehörde können nicht zugleich Mitglied oder Mitarbeitende des Verwaltungsgerichts, der Aufsichtsbehörde oder bei den Vollzugsorganen der Sozialhilfe sein.
+
+<sup>2</sup> Die ständigen Mitglieder dürfen einzig im Rahmen jenes Pensums, welches nicht durch die Behördentätigkeit beansprucht wird, andere berufliche Tätigkeiten ausüben.
 
 ###### Art. 63d <a id="art-63d"></a>
 
@@ -2370,3 +2367,17 @@ LB 4 1
 | 23.10.2012 | 01.01.2013 | Art. 63b Abs. 3 | geändert | SBE XII/5 |
 | 23.10.2012 | 01.01.2013 | Art. 63c | totalrevidiert | SBE XII/5 |
 | 04.05.2014 | 04.05.2014 | Art. 200 Abs. 3 | eingefügt | SBE 2014 17 |
+| 04.05.2014 | 01.09.2014 | Art. 9a Abs. 1 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 9a Abs. 2 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 9a Abs. 3 | aufgehoben | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 9a Abs. 4 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 63c Abs. 2 | eingefügt | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 15b Abs. 2 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 15b Abs. 2 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 15c Abs. 4 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 29 Abs. 3 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 29 Abs. 3 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 32a Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 32a Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 32a Abs. 2 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 32a Abs. 2 | aufgehoben | SBE 2014 41 |
