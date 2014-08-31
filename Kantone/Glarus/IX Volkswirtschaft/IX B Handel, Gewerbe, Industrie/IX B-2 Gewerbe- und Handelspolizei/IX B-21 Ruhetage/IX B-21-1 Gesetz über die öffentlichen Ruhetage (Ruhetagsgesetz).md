@@ -4,7 +4,7 @@ nr: "IX B/21/1"
 title: "Gesetz über die öffentlichen Ruhetage"
 short: "Ruhetagsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.21.1"
-version_date: "2014-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2012-05-06"
 in_force_since: "2000-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Ruhetagsgesetz)
 
-Vom 06.05.2012 (Stand 01.01.2014)
+Vom 06.05.2012 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -129,9 +129,7 @@ Vom 06.05.2012 (Stand 01.01.2014)
 
 <sup>1</sup> Wer die Vorschriften dieses Gesetzes oder die Ausführungsbestimmungen verletzt, wird mit Busse bestraft.
 
-### Art. 11 Rechtsschutz <a id="art-11"></a>
-
-<sup>2</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz.
+### Art. 11 … <a id="art-11"></a>
 
 ## 4. Schluss- und Übergangsbestimmung
 
@@ -149,3 +147,4 @@ SBE XII/4 254
 |---|---|---|---|---|
 | 06.05.2012 | 06.05.2012 | Erlass | Erstfassung | SBE XII/4 254 |
 | 04.03.2014 | 01.01.2014 | Art. 6 Abs. 2, d. | geändert | SBE 2014 06 |
+| 04.05.2014 | 01.09.2014 | Art. 11 | aufgehoben | SBE 2014 40 |
