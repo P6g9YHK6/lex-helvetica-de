@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/4/1"
 title: "Verordnung über Ausgrabungen und Funde"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.4.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1986-11-17"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über Ausgrabungen und Funde
 
-Vom 17.11.1986 (Stand 07.05.2006)
+Vom 17.11.1986 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -52,7 +52,7 @@ verordnet:
 
 ## Art. 4 Funde <a id="art-4"></a>
 
-<sup>1</sup> Werden herrenlose Naturkörper oder Altertümer aufgefunden, so sind diese unverzüglich der Hauptabteilung anzuzeigen. Diese orientiert hierüber den Landesarchivar. Falls es sich um Funde von erheblichem wissenschaftlichem oder historischem Wert handelt, so gelangen diese in das Eigentum des Kantons.
+<sup>1</sup> Werden herrenlose Naturkörper oder Altertümer aufgefunden, so sind diese unverzüglich der Hauptabteilung anzuzeigen.
 
 ## Art. 5 Kantonsbeiträge <a id="art-5"></a>
 
@@ -62,11 +62,7 @@ verordnet:
 
 <sup>1</sup> Wird der Kanton gemäss Artikel 724 des Schweizerischen Zivilgesetzbuches entschädigungspflichtig, so wird die Entschädigung durch das Departement festgelegt. Dieses kann Fachgutachten einholen. Solche Entschädigungen werden dem Natur- und Heimatschutzfonds gemäss Artikel 16 des Gesetzes über den Natur- und Heimatschutz belastet.
 
-## Art. 7 Rechtsschutz <a id="art-7"></a>
-
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_7-1].
-
-[^art_7-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+## Art. 7 … <a id="art-7"></a>
 
 ## Art. 8 Strafbestimmung <a id="art-8"></a>
 
@@ -102,3 +98,5 @@ SBE III/2 109
 | 21.03.2006 | 07.05.2006 | Art. 7 | totalrevidiert | SBE IX/7 355 |
 | 21.03.2006 | 07.05.2006 | Art. 8 | totalrevidiert | SBE IX/7 355 |
 | 21.03.2006 | 07.05.2006 | Art. 10 | totalrevidiert | SBE IX/7 355 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 7 | aufgehoben | SBE 2014 24 |
