@@ -1,18 +1,18 @@
 ---
 canton: "GL"
 nr: "VIII E/25/1"
-title: "Reglement über den Rosa-Hefti-Fonds"
+title: "Verordnung über den Rosa-Hefti-Fonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.25.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1991-11-05"
 in_force_since: "1991-11-05"
 source_format: "lexwork"
 ---
 
-# Reglement über den Rosa-Hefti-Fonds
+# Verordnung über den Rosa-Hefti-Fonds
 
-Vom 05.11.1991 (Stand 07.05.2006)
+Vom 05.11.1991 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 5. November 1991)
 
@@ -38,7 +38,7 @@ Vom 05.11.1991 (Stand 07.05.2006)
 
 ## Art. 6 Inkrafttreten <a id="art-6"></a>
 
-<sup>1</sup> Dieses Reglement tritt sofort in Kraft.
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
 SBE V/2 78
 
@@ -50,3 +50,5 @@ SBE V/2 78
 | 21.03.2006 | 07.05.2006 | Art. 1 | totalrevidiert | SBE IX/7 400 |
 | 21.03.2006 | 07.05.2006 | Art. 4 Abs. 1 | geändert | SBE IX/7 400 |
 | 21.03.2006 | 07.05.2006 | Art. 5 | aufgehoben | SBE IX/7 400 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 23 |
