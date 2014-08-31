@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [V F/1](V%20F-1%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28Kantonales%20Zivilschutzgesetz%29.md) | Gesetz über den Zivilschutz | Kantonales Zivilschutzgesetz | 2005-01-01 | 2014-01-01 ([GL 2013 23](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/48/pdf_file)) |
+| [V F/1](V%20F-1%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28Kantonales%20Zivilschutzgesetz%29.md) | Gesetz über den Zivilschutz | Kantonales Zivilschutzgesetz | 2005-01-01 | 2014-09-01 ([GL SBE 2014 41](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/121/pdf_file)) |
 | [V F/2](V%20F-2%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28Zivilschutzverordnung%2C%20ZSVO%29.md) | Verordnung zum Gesetz über den Zivilschutz | Zivilschutzverordnung, ZSVO | 2014-04-01 | 2014-04-01 ([GL SBE 2014 09](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/86/pdf_file)) |
