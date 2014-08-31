@@ -3,123 +3,84 @@ canton: "GL"
 nr: "IV D/1/2"
 title: "Sportverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-D.1.2"
-version_date: "1990-03-01"
+version_date: "2014-09-01"
 type: "Dekret"
 adopted: "2014-07-03"
 in_force_since: "1990-03-01"
 source_format: "lexwork"
 ---
 
-# Verordnung zum Gesetz über die Förderung von Turnen und Sport
+# Sportverordnung
 
-Vom 06.03.1974 (Stand 01.03.1990)
+Vom 03.07.2014 (Stand 01.09.2014)
 
-Der Landrat,
+Der Regierungsrat,
 
-gestützt auf Artikel 14 des Gesetzes vom 6. Mai 1973 über die Förderung von Turnen und Sport,[^preamble-1]
+gestützt auf Artikel 3 Absatz 3 des Gesetzes über die Förderung von Turnen und Sport (Sportgesetz)[^preamble-1],
 
-beschliesst:
+verordnet:
 
 [^preamble-1]: GS [IV D/1/1](https://gesetze.gl.ch/data/IV-D.1.1/de)
 
-## 1. Kompetenzen
+## Art. 1 Zweck <a id="art-1"></a>
 
-### Art. 1 Regierungsrat und Departement Bildung und Kultur <a id="art-1"></a>
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Sportgesetzes.
 
-<sup>1</sup> Die Kompetenzen des Regierungsrates und des Departements Bildung und Kultur (Departement) sind in den Artikeln 3 und 4 des Gesetzes über die Förderung von Turnen und Sport genannt.
+## Art. 2 Aufgaben der Fachstelle Sport <a id="art-2"></a>
 
-### Art. 2 Vorschlagsrecht: Kommission «Turnen und Sport in der Schule» <a id="art-2"></a>
+<sup>1</sup> Die Fachstelle fördert den Sport durch:
 
-<sup>1</sup> Für die Besetzung der Kommission «Turnen und Sport in der Schule» haben das Vorschlagsrecht: die Schulpräsidentenkonferenz für zwei Vertreter, der Lehrerinnen und Lehrer Glarus für zwei Vertreter, die Aufsichtskommissionen der gewerblichen und kaufmännischen Berufsfachschule für je einen Vertreter.
+- a. Organisation und Administration von Kursen und Leistungsprüfungen;
+- b. technische und organisatorische Beratung;
+- c. Organisation und Überwachung der Leiterausbildung;
+- d. Förderung der von Bund anerkannten Sportarten in Zusammenarbeit mit den zuständigen kantonalen Sportverbänden.
 
-### Art. 3 Vorschlagsrecht: Kommission «Jugend und Sport» <a id="art-3"></a>
+<sup>2</sup> Sie ist zuständig für die Beratung der Gesuchsteller für Beiträge gemäss Artikel 9 des Sportgesetzes sowie für die Administration dieser Verfahren.
 
-<sup>1</sup> Für die Besetzung der Kommission «Jugend und Sport» haben die Sportverbände für fünf Vertreter das Vorschlagsrecht. Ferner gehört der Kommission neben dem Präsidenten noch ein Vertreter des Departements an.
+<sup>3</sup> Sie amtet als kantonale Behörde für die Durchführung von „Jugend und Sport“ im Sinne des Bundesgesetzes.
 
-### Art. 4 Kommission «Turnen und Sport in der Schule» <a id="art-4"></a>
+## Art. 3 Aufgaben der Sportkommission <a id="art-3"></a>
 
-<sup>1</sup> Die Kommission «Turnen und Sport in der Schule» befasst sich mit den grundsätzlichen Belangen von Turnen und Sport in der Schule.
+<sup>1</sup> Die Sportkommission prüft die Beitragsgesuche gemäss Artikel 9 des Sportgesetzes zuhanden des Departements.
 
-<sup>2</sup> Sie ist insbesondere zuständig für die
+<sup>2</sup> Sie beurteilt Gesuche an den Sportfonds gemäss der entsprechenden Verordnung zum Lotteriegesetz.
 
-- a. Überwachung des gesamten Turn- und Sportunterrichts an sämtlichen Schulen;
-- b. Anordnung von Fortbildungskursen für die Lehrerschaft gemäss Artikel 5 Absatz 3 des Bundesgesetzes über die Förderung von Turnen und Sport (Bundesgesetz);
-- c. …
-- d. Berichterstattung gemäss Artikel 6 Absatz 3 des Bundesgesetzes;
-- e. Entgegennahme der Inspektionsberichte;
-- f. Anordnung und Durchführung der Leistungsprüfungen;
-- g. Anordnung und Durchführung kantonaler Schulsportanlässe;
-- h. Betreuung und Überwachung des freiwilligen Schulsportes in Zusammenarbeit mit der Kommission «Jugend und Sport».
+<sup>3</sup> Im Auftrag des Departements macht sie Beurteilungen und gibt Stellungnahmen zu allgemeinen Fragen des Sports ab.
 
-### Art. 5 Kommission «Jugend und Sport» <a id="art-5"></a>
+## Art. 4 Beiträge an Sportanlagen, Vorgaben für die Gesuchstellung <a id="art-4"></a>
 
-<sup>1</sup> Die Kommission «Jugend und Sport» befasst sich mit den grundsätzlichen Belangen von Jugend und Sport ausserhalb der Schule.
+<sup>1</sup> Gesuche um Baubeiträge an Sportanlagen gemäss Artikel 9 des Sportgesetzes sind mindestens 3 Monate vor Beginn der Ausführung, spätestens aber im Zeitpunkt der Baueingabe bei der Fachstelle, einzureichen.
 
-<sup>2</sup> Sie ist insbesondere zuständig für die
+<sup>2</sup> Das Gesuch ist ausreichend zu dokumentieren und namentlich mit Plänen, Baubeschrieb und Kostenvoranschlag sowie einer Aufstellung über die Abdeckung der voraussichtlichen Betriebs- und Unterhaltskosten zu versehen.
 
-- a. …
-- b. Betreuung, Förderung und Überwachung aller vom Bund anerkannten Sportarten;
-- c. Prüfung von Beitragsgesuchen für kantonale und regionale Sportanlagen zuhanden des Departements;
-- d. Betreuung und Überwachung des freiwilligen Schulsportes in Zusammenarbeit mit der Kommission «Turnen und Sport in der Schule»;
-- e. Antragstellung an den Regierungsrat über die Verteilung der Sport-Toto-Gelder.
+## Art. 5 Anrechenbare Kosten <a id="art-5"></a>
 
-### Art. 6 Fachstelle Jugend und Sport <a id="art-6"></a>
+<sup>1</sup> Als anrechenbar gelten die Kosten gemäss Baukostenplan 2, BKP 2. Namentlich die Kosten für Betrieb, Unterhalt und Instandhaltung sind nicht beitragsberechtigt.
 
-<sup>1</sup> Die Fachstelle Jugend und Sport hat sämtliche Geschäfte vorzubereiten, die in die Zuständigkeit der beiden Kommissionen fallen. Sie vollzieht deren Beschlüsse und besorgt die ganze Administration der Bereiche «Turnen und Sport in der Schule» und «Jugend und Sport».
+## Art. 6 Subventionsbedingungen <a id="art-6"></a>
 
-<sup>2</sup> Insbesondere sind folgende Aufgaben zu erfüllen:
+<sup>1</sup> Die Gewährung von Subventionen kann mit Auflagen und Bedingungen insbesondere zur Koordination mit anderen Anlagen und zur Sicherung der Nachhaltigkeit verbunden werden.
 
-- a. Inspektion des Turn- und Sportunterrichts an sämtlichen Schulen;
-- b. Organisation von Kursen gemäss Weisungen der Kommission «Turnen und Sport in der Schule»;
-- c. Organisation der Leistungsprüfungen gemäss Weisungen der Kommission «Turnen und Sport in der Schule»;
-- d. Beratung von Schulbehörden und Lehrerschaft in technischen und organisatorischen Fragen des Schulturnens und des Schulsportes sowie des freiwilligen Schulsportes;
-- e. Kursorganisation und -administration aller vom Bund anerkannten Sportarten;
-- f. Förderung dieser Sportarten in Zusammenarbeit mit den zuständigen kantonalen Sportverbänden;
-- g. Organisation und Überwachung der Leiterausbildung;
-- h. Anerkennung von Leitern und Entzug der Anerkennung gemäss der eidgenössischen Verordnung über die Förderung von Turnen und Sport;
-- i. Durchführung des Programmes «Glarner Jugendsport» (Abschnitt 2a dieser Verordnung);
-- k. Beratung der Behörden und Architekten in Fragen des Baues von Turn- und Sportanlagen.
+<sup>2</sup> Sie kann zusätzlich von der Mitwirkung einer Kantonsvertretung in einer Wettbewerbsjury oder Baukommission abhängig gemacht werden.
 
-<sup>3</sup> …
+## Art. 7 Auszahlung der Subventionen <a id="art-7"></a>
 
-## 2a. Glarner Jugendsport
+<sup>1</sup> Die Beitragsgutsprache ist zeitlich zu befristen.
 
-### Art. 6a Grundsatz <a id="art-6a"></a>
+<sup>2</sup> Die Auszahlung untersteht dem Vorbehalt eines ausreichenden Kreditrahmens des Landrates.
 
-<sup>1</sup> Der Kanton ermöglicht im Rahmen des Programmes «Glarner Jugendsport» Jugendlichen im Alter von 12 bis 13 Jahren die Teilnahme an J+S-Sportfachkursen und an J+S-Ausdauerprüfungen. Er erbringt dabei die gleichen finanziellen Leistungen wie bei J+S-Veranstaltungen (Sportfachkursen und Ausdauerprüfungen) mit 14- bis 20-Jährigen.
+<sup>3</sup> Sie erfolgt nach Vorlage der Schlussabrechnung; Teilzahlungen im Umfang des Baufortschrittes sind auf Gesuch hin möglich.
 
-### Art. 6b Versicherung <a id="art-6b"></a>
+## Art. 8 Koordination <a id="art-8"></a>
 
-<sup>1</sup> Der Kanton ist dafür besorgt, dass die Teilnehmer an Veranstaltungen des Programmes «Glarner Jugendsport» gegen Unfall versichert sind. Er kann bei fehlender oder ungenügender Versicherung selber entsprechende Versicherungsverträge abschliessen.
+<sup>1</sup> Die Subventionierung von Sportanlagen richtet sich nach einem Konzept mit mehrjähriger Planung über die Anlagen von kantonaler Bedeutung.
 
-### Art. 6c Ausführungsbestimmungen <a id="art-6c"></a>
+<sup>2</sup> Das Konzept gibt Auskunft über:
 
-<sup>1</sup> Der Regierungsrat ist befugt, weitere Vorschriften zum Programm «Glarner Jugendsport» zu erlassen[^art_6c-1].
+- a. den längerfristigen Mittelbedarf;
+- b. die Bedeutung der Anlagen;
+- c. den anwendbaren Subventionssatz für die einzelne Anlage.
 
-[^art_6c-1]: GS [IV D/1/4](https://gesetze.gl.ch/data/IV-D.1.4/de)
+<sup>3</sup> Es ist periodisch nachzuführen, vom Regierungsrat zu verabschieden und dem Landrat zur Genehmigung zu unterbreiten.
 
-## 2. Subventionierung von Anlagen für sportliche Ausbildung
-
-### Art. 7 <a id="art-7"></a>
-
-<sup>1</sup> Die Subventionierung von Anlagen für sportliche Ausbildung richtet sich nach den Artikeln 9 ff. des Gesetzes.
-
-## 3. Rechtsschutz
-
-### Art. 7a <a id="art-7a"></a>
-
-<sup>1</sup> Der Rechtsschutz richtet sich nach den einschlägigen Bestimmungen des Bundesrechts und im übrigen nach dem Verwaltungsrechtspflegegesetz[^art_7a-1].
-
-[^art_7a-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
-
-## 4. Schlussbestimmungen
-
-### Art. 8 Vollzug <a id="art-8"></a>
-
-<sup>1</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
-
-### Art. 9 Inkrafttreten <a id="art-9"></a>
-
-<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1974 in Kraft; die Bestimmungen über Subventionierung von Anlagen für sportliche Ausbildung gelten ab 1. Januar 1973.
-
-N 38 2853
+SBE 2014 55
