@@ -1,24 +1,24 @@
 ---
 canton: "GL"
 nr: "VI E/31/4"
-title: "Beschluss über die Patenttaxen für die Fischerei im Walensee"
+title: "Verordnung über die Patenttaxen für die Fischerei im Walensee"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.4"
-version_date: "2011-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2010-11-30"
 in_force_since: "1992-01-01"
 source_format: "lexwork"
 ---
 
-# Beschluss über die Patenttaxen für die Fischerei im Walensee
+# Verordnung über die Patenttaxen für die Fischerei im Walensee
 
-Vom 30.11.2010 (Stand 01.01.2011)
+Vom 30.11.2010 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 3 Absatz 1 der Verordnung vom 12. November 1997 über die Fischerei,[^preamble-1]
+gestützt auf Artikel 3 Absatz 1 der Verordnung vom 12. November 1997 über die Fischerei[^preamble-1],
 
-beschliesst:
+verordnet:
 
 [^preamble-1]: GS [VI E/31/2](https://gesetze.gl.ch/data/VI-E.31.2/de)
 
@@ -50,9 +50,9 @@ beschliesst:
 
 ## Art. 4 <a id="art-4"></a>
 
-<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2011 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-<sup>2</sup> Der gleichlautende Beschluss vom 10. Januar 1984 wird damit aufgehoben.
+<sup>2</sup> Der Beschluss über die Patenttaxen für die Fischerei im Walensee vom 10. Januar 1984 wird damit aufgehoben.
 
 SBE XI/8 510
 
@@ -61,3 +61,7 @@ SBE XI/8 510
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 30.11.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/8 510 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 2 | geändert | SBE 2014 25 |
