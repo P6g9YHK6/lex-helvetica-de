@@ -4,7 +4,7 @@ nr: "II A/6/7"
 title: "Verordnung über die Arbeitszeit der Kantonsangestellten"
 short: "Arbeitszeitverordnung, AZV"
 link: "https://www.lexfind.ch/fe/de/tol/6853"
-version_date: "2005-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "1999-01-01"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # II A/6/7
 
-## Arbeitszeitreglement
+## Verordnung über die Arbeitszeit der Kantonsangestellten *
 
-Vom 28. September 2004 (Stand 1. Januar 2005)
+Vom 28. September 2004 (Stand 1. September 2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 29 des Gesetzes über das Personalwesen[^arbeitszeitreglement-1],
+gestützt auf Artikel 29 des Gesetzes über das Personalwesen[^verordnung_über_die_arbeitszeit_der-1],
 
-beschliesst:
+verordnet:
 
-[^arbeitszeitreglement-1]: GS II A/6/1 SBE IX/3 160
+[^verordnung_über_die_arbeitszeit_der-1]: GS II A/6/1 SBE IX/3 160
 
 ## 1. Allgemeine Bestimmungen
 
@@ -30,7 +30,7 @@ beschliesst:
 
 1 Grundsatz
 
-<sup>1</sup> Im Rahmen dieses Arbeitszeitreglements können die Angestellten den Beginn und das Ende ihrer Arbeitszeit selbst bestimmen.
+<sup>1</sup> Im Rahmen dieser Verordnung können die Angestellten den Beginn und das Ende ihrer Arbeitszeit selbst bestimmen. *
 
 <sup>2</sup> Bei der Einteilung der Arbeitszeiten ist auf die betrieblichen Bedürfnisse Rücksicht zu nehmen.
 
@@ -38,7 +38,7 @@ beschliesst:
 
 2 Geltungsbereich
 
-<sup>1</sup> Dieses Reglement gilt für alle Angestellten der kantonalen Verwaltung, sofern nicht feste Arbeitszeiten vereinbart sind oder aus betrieblichen Gründen Sonderregelungen getroffen werden müssen.
+<sup>1</sup> Diese Verordnung gilt für alle Angestellten der kantonalen Verwaltung, sofern nicht feste Arbeitszeiten vereinbart sind oder aus betrieblichen Gründen Sonderregelungen getroffen werden müssen. *
 
 <sup>2</sup> Sonderregelungen hat das zuständige Departement dem Regierungsrat zur Genehmigung zu unterbreiten.
 
@@ -128,7 +128,7 @@ beschliesst:
 
 ### Art. 14 <a id="art-14"></a>
 
-<sup>1</sup> Sofern es die betriebliche Situation erlaubt, können mit Zustimmung des Departements die Normalarbeitszeit, die Lohnzahlung sowie die zusätzlichen Ausgleichs- bzw. Ferientage im Rahmen dieses Reglements gemäss den nachstehenden Varianten vereinbart werden:
+<sup>1</sup> Sofern es die betriebliche Situation erlaubt, können mit Zustimmung des Departements die Normalarbeitszeit, die Lohnzahlung sowie die zusätzlichen Ausgleichs- bzw. Ferientage im Rahmen dieser Verordnung gemäss den nachstehenden Varianten vereinbart werden: *
 
 | Variante | Wochenstun- | Tagesstunden | Lohn in Prozent Ausgleichstage |
 |---|---|---|---|
@@ -199,7 +199,7 @@ Fünf Ausgleichstage = 2,0 Prozent Lohnreduktion; eine Wochenarbeitsstunde = 2,4
 
 19 Sanktionen
 
-<sup>1</sup> Die Nichteinhaltung der Bestimmungen dieses Reglements kann mit dem Entzug des Rechts auf eines der flexiblen Arbeitszeitmodelle geahndet werden, wobei die Zeiterfassung in jedem Fall weiterhin gemäss Artikel 17 zu erfolgen hat.
+<sup>1</sup> Die Nichteinhaltung der Bestimmungen dieser Verordnung kann mit dem Entzug des Rechts auf eines der flexiblen Arbeitszeitmodelle geahndet werden, wobei die Zeiterfassung in jedem Fall weiterhin gemäss Artikel 17 zu erfolgen hat. *
 
 ## II A/6/7
 
@@ -209,10 +209,38 @@ Fünf Ausgleichstage = 2,0 Prozent Lohnreduktion; eine Wochenarbeitsstunde = 2,4
 
 20 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit Inkrafttreten dieses Reglements wird das Reglement vom 11. Januar 1999 über die gleitende Arbeitszeit aufgehoben.
+<sup>1</sup> Mit Inkrafttreten dieser Verordnung wird das Reglement vom 11. Januar 1999 über die gleitende Arbeitszeit aufgehoben. *
 
 ### Art.
 
 21 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt auf den 1. Januar 2005 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2005 in Kraft. *
+
+## II A/6/7
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 19 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 20 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 21 Abs. 1 | geändert | SBE 2014 23 |
+
+## II A/6/7
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 14 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 19 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 20 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 21 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
