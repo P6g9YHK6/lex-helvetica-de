@@ -3,16 +3,16 @@ canton: "GL"
 nr: "V E/3"
 title: "Verordnung über den Militärunterstützungsfonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-E.3"
-version_date: "2008-04-08"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1994-02-15"
 in_force_since: "1994-02-15"
 source_format: "lexwork"
 ---
 
-# Reglement über den Militärunterstützungsfonds
+# Verordnung über den Militärunterstützungsfonds
 
-Vom 15.02.1994 (Stand 08.04.2008)
+Vom 15.02.1994 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 15. Februar 1994)
 
@@ -46,6 +46,6 @@ Vom 15.02.1994 (Stand 08.04.2008)
 
 ## Art. 6 Inkrafttreten <a id="art-6"></a>
 
-<sup>1</sup> Dieses Reglement tritt sofort in Kraft.
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
 SBE V/7 347
