@@ -1,24 +1,24 @@
 ---
 canton: "GL"
 nr: "VIII C/22/1"
-title: "Vollzugsverordnung zum Bundesgesetz über die Heimarbeit"
+title: "Verordnung über den Vollzug des Bundesgesetzes über die Heimarbeit"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-C.22.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1983-03-14"
 in_force_since: "1989-03-28"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zum Bundesgesetz über die Heimarbeit
+# Verordnung über den Vollzug des Bundesgesetzes über die Heimarbeit
 
-Vom 14.03.1983 (Stand 07.05.2006)
+Vom 14.03.1983 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
 gestützt auf Artikel 15 des Bundesgesetzes vom 20. März 1981 über die Heimarbeit und Artikel 11 Absatz 2 der bundesrätlichen Vollzugsverordnung vom 20. Dezember 1982,
 
-beschliesst:
+verordnet:
 
 ## Art. 1 <a id="art-1"></a>
 
@@ -50,7 +50,7 @@ beschliesst:
 
 ## Art. 5 <a id="art-5"></a>
 
-<sup>1</sup> Widerhandlungen gegen das Bundesgesetz und die sich darauf stützenden Verordnungen werden vom zuständigen Richter bestraft.
+<sup>1</sup> Widerhandlungen gegen das Bundesgesetz und die sich darauf stützenden Verordnungen werden vom zuständigen Gericht bestraft.
 
 ## Art. 6 <a id="art-6"></a>
 
@@ -73,3 +73,5 @@ SBE II/5 189
 | 21.03.2006 | 07.05.2006 | Art. 2 | aufgehoben | SBE IX/7 394 |
 | 21.03.2006 | 07.05.2006 | Art. 3 | totalrevidiert | SBE IX/7 394 |
 | 21.03.2006 | 07.05.2006 | Art. 4 Abs. 2 | geändert | SBE IX/7 394 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
