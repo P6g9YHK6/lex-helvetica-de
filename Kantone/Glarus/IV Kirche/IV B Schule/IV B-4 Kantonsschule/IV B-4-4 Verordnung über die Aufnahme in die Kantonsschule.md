@@ -1,9 +1,9 @@
 ---
 canton: "GL"
 nr: "IV B/4/4"
-title: "Aufnahmereglement der Kantonsschule"
+title: "Verordnung über die Aufnahme in die Kantonsschule"
 link: "https://www.lexfind.ch/fe/de/tol/6932"
-version_date: "2013-08-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -11,17 +11,17 @@ source_format: "pdf"
 
 # IV B/4/4
 
-## Aufnahmereglement der Kantonsschule
+## Verordnung über die Aufnahme in die Kantonsschule *
 
-Vom 6. Juni 1995 (Stand 1. August 2013)
+Vom 6. Juni 1995 (Stand 1. September 2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule[^aufnahmereglement_der_kantonsschule-1],
+gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule[^verordnung_über_die_aufnahme_in_die_kant-1],
 
-erlässt folgendes Reglement:
+verordnet:
 
-[^aufnahmereglement_der_kantonsschule-1]: GS IV B/4/2 SBE VI/1 98
+[^verordnung_über_die_aufnahme_in_die_kant-1]: GS IV B/4/2 SBE VI/1 98
 
 ### 1. Allgemeine Bestimmungen
 
@@ -31,11 +31,11 @@ erlässt folgendes Reglement:
 
 #### Art. 2 Aufnahmeberechtigung <a id="art-2"></a>
 
-<sup>1</sup> Anspruch auf Aufnahme in die Kantonsschule haben Schülerinnen und Schüler mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen gemäss diesem Reglement erfüllen.
+<sup>1</sup> Anspruch auf Aufnahme in die Kantonsschule haben Schülerinnen und Schüler mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen gemäss dieser Verordnung erfüllen. *
 
 <sup>2</sup> Auswärtige Schülerinnen und Schüler, welche die Aufnahmebedingungen erfüllen, können aufgenommen werden, soweit dies die Klassengrössen erlauben. Sind weniger Plätze als auswärtige Bewerberinnen und Bewerber vorhanden, erfolgt die Auswahl aufgrund der Eignung.
 
-<sup>3</sup> Vorbehalten bleiben anderslautende kantonale Vereinbarungen.
+<sup>3</sup> Vorbehalten bleiben anderslautende interkantonale Vereinbarungen. *
 
 ### 2. Aufnahmebedingungen und Aufnahmeverfahren
 
@@ -155,21 +155,17 @@ Beurteilung der abgebenden Schule für die 3. Klasse des Gymnasiums und die Fach
 
 ### 4. Schlussbestimmungen
 
-#### Art. 14 Ausführungsvorschriften <a id="art-14"></a>
+#### Art. 14 * <a id="art-14"></a>
 
-<sup>1</sup> Der Kantonsschulrat erlässt die zum Vollzug dieses Reglements notwendigen Vorschriften, insbesondere betreffend die Durchführung der Aufnahmeprüfung.
+……
 
-#### Art. 15 Rechtsschutz <a id="art-15"></a>
+#### Art. 15 * <a id="art-15"></a>
 
-<sup>1</sup> Gegen Aufnahmeentscheide, gestützt auf dieses Reglement, kann binnen zehn Tagen beim Kantonsschulrat Beschwerde erhoben werden.
-
-<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz nach der Schulordnung und dem Verwaltungsrechtspflegegesetz[^art_15-1].
-
-[^art_15-1]: GS III G/1
+……
 
 #### Art. 16 Inkrafttreten; Aufhebung bisherigen Rechts <a id="art-16"></a>
 
-<sup>1</sup> Das vorliegende Reglement tritt am 1. August 1995 in Kraft. Es ersetzt alle bisher gültigen Vorschriften, insbesondere das Aufnahmereglement der Kantonsschule vom 21. November 1989.
+<sup>1</sup> Die vorliegende Verordung tritt am 1. August 1995 in Kraft. Sie ersetzt alle bisher gültigen Vorschriften, insbesondere das Aufnahmereglement der Kantonsschule vom 21. November 1989. *
 
 ## IV B/4/4
 
@@ -204,6 +200,12 @@ Beurteilung der abgebenden Schule für die 3. Klasse des Gymnasiums und die Fach
 | 04.07.2013 | 01.08.2013 | Art. 10 Abs. 2 | geändert | SBE 2013 30 |
 | 04.07.2013 | 01.08.2013 | Art. 10 Abs. 3 | aufgehoben | SBE 2013 30 |
 | 04.07.2013 | 01.08.2013 | Art. 11 | aufgehoben | SBE 2013 30 |
+| 03.07.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 2 Abs. 3 | geändert | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 14 | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 15 | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 55 |
 
 ## IV B/4/4
 
@@ -211,6 +213,9 @@ Beurteilung der abgebenden Schule für die 3. Klasse des Gymnasiums und die Fach
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+| Erlasstitel | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
+| Art. 2 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
+| Art. 2 Abs. 3 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
 | Art. 3 Abs. 1 | 18.10.2005 | 01.01.2006 | geändert | SBE IX/5 260 |
 | Art. 3 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
 | Art. 3 Abs. 3 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
@@ -256,3 +261,10 @@ Beurteilung der abgebenden Schule für die 3. Klasse des Gymnasiums und die Fach
 ### Art. 11 <sup>04.07.2013</sup> <sup>01.08.2013</sup> aufgehoben <sup>SBE 2013 30</sup> <a id="art-11-2"></a>
 
 ### Art. 13 <sup>22.06.2004</sup> <sup>01.08.2004</sup> totalrevidiert <sup>SBE IX/2 133</sup> <a id="art-13-2"></a>
+
+### Art. 14 <sup>03.07.2014</sup> <sup>01.09.2014</sup> aufgehoben <sup>SBE 2014 55</sup> <a id="art-14-2"></a>
+
+### Art. 15 <sup>03.07.2014</sup> <sup>01.09.2014</sup> aufgehoben <sup>SBE 2014 55</sup> <a id="art-15-2"></a>
+
+| Art. 16 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
+|---|---|---|---|---|
