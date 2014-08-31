@@ -4,7 +4,7 @@ nr: "VI E/31/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Fischerei"
 short: "Kantonales Fischereigesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.1"
-version_date: "2010-07-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1997-05-04"
 in_force_since: "1998-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Fischereigesetz)
 
-Vom 04.05.1997 (Stand 01.07.2010)
+Vom 04.05.1997 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1997)
 
@@ -27,28 +27,15 @@ Vom 04.05.1997 (Stand 01.07.2010)
 
 ### Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Fischerei und der dazugehörenden Verordnung und bezweckt:
+<sup>1</sup> Dieses Gesetz regelt den Vollzug der Fischereigesetzgebung des Bundes und die Bewirtschaftung der kantonalen Fischgewässer.
 
-- a. die natürliche Artenvielfalt und den Bestand einheimischer Fische, Krebse und Fischnährtiere sowie deren Lebensräume zu erhalten, zu verbessern oder nach Möglichkeit wiederherzustellen;
-- b. bedrohte Arten und Rassen von Fischen und Krebsen zu schützen;
-- c. eine nachhaltige Nutzung der Fisch- und Krebsbestände zu gewährleisten;
-- d. die Fischereiforschung zu fördern;
-- e. die Bewirtschaftung der kantonalen Fischgewässer zu regeln.
+### Art. 2 Rechtsgrundlagen und Geltungsbereich <a id="art-2"></a>
 
-### Art. 2 Rechtsgrundlagen <a id="art-2"></a>
-
-<sup>1</sup> Die Fischerei im Kanton Glarus ist ein Regal des Staates.
+<sup>1</sup> …
 
 <sup>2</sup> Dieses Gesetz gilt für öffentliche und private Gewässer.
 
-<sup>3</sup> Für die Ausübung der Fischerei gelten im Weiteren:
-
-- a. die vom Landrat erlassene Verordnung[^art_2-1]
-- b. die vom Regierungsrat erlassenen Vorschriften[^art_2-2]; Beschlüsse und Verfügungen;
-- c. Übereinkünfte, Vereinbarungen und Verträge im Sinne dieses Gesetzes.
-
-[^art_2-1]: GS [VI E/31/2](https://gesetze.gl.ch/data/VI-E.31.2/de)
-[^art_2-2]: GS [VI E/31/3](https://gesetze.gl.ch/data/VI-E.31.3/de)
+<sup>3</sup> …
 
 ### Art. 3 Funktionsbezeichnung <a id="art-3"></a>
 
@@ -62,7 +49,7 @@ Vom 04.05.1997 (Stand 01.07.2010)
 
 - a. Patenttaxen und Patentarten sowie deren Gültigkeit, Dauer und Bezug;
 - b. die Voraussetzungen für die Erteilung, die Verweigerung und den Entzug der Patente;
-- c. die Fischereiausbildung.
+- c. …
 
 ### Art. 5 Zuständigkeit des Regierungsrates <a id="art-5"></a>
 
@@ -87,7 +74,9 @@ Vom 04.05.1997 (Stand 01.07.2010)
 - a. die Aufsicht über den Vollzug der Fischereigesetzgebung;
 - b. die Ernennung von gutbeleumdeten, zuverlässigen Fischern zu freiwilligen Fischereiaufsehern auf Vorschlag der Fischereikommission und der Erlass der nötigen Bestimmungen über deren Aufgaben und Rechte;
 - c. die Anordnung von speziellen Massnahmen, insbesondere nach Fischsterben, Hochwasserkatastrophen oder Abtrocknung;
-- d. die Anordnung zur Grundlagenbeschaffung über die Zusammensetzung der Fisch- und Krebsbestände.
+- d. die Anordnung zur Grundlagenbeschaffung über die Zusammensetzung der Fisch- und Krebsbestände;
+- e. die Regelung von Besatzmassnahmen;
+- f. die Fischereiausbildung.
 
 ### Art. 6a Kantonale Fischereibehörde <a id="art-6a"></a>
 
@@ -95,11 +84,9 @@ Vom 04.05.1997 (Stand 01.07.2010)
 
 - a. die Prüfung von Vorhaben und die Erteilung von Bewilligungen für technische Eingriffe im Sinne von Artikel 8 des Bundesgesetzes;
 - b. die Anordnung von Massnahmen für technische Anlagen im Sinne der Artikel 9 und 10 des Bundesgesetzes;
-- c. die Information der Bevölkerung über Pflanzen- und Tierwelt in Gewässern.
+- c. die Information der Bevölkerung über Fische und Krebse sowie ihrer Lebensräume.
 
-### Art. 7 Zuständigkeit des Gemeinderates <a id="art-7"></a>
-
-<sup>1</sup> Dem Gemeinderat obliegt der Vollzug von baulichen Auflagen gemäss Artikel 22 Absatz 2.
+### Art. 7 … <a id="art-7"></a>
 
 ### Art. 8 Fischereikommission <a id="art-8"></a>
 
@@ -128,7 +115,7 @@ Vom 04.05.1997 (Stand 01.07.2010)
 
 ### Art. 12 Patentpflicht <a id="art-12"></a>
 
-<sup>1</sup> Das Recht zur Ausübung der Fischerei in allen übrigen öffentlichen Gewässern wird mit dem Bezug eines Fischereipatentes erworben. Die landrätliche Verordnung über die Fischerei legt die Voraussetzungen fest.
+<sup>1</sup> Das Recht zur Ausübung der Fischerei in allen übrigen öffentlichen Gewässern wird mit dem Bezug eines Fischereipatentes erworben.
 
 ### Art. 13 Uferbegehungsrecht <a id="art-13"></a>
 
@@ -148,17 +135,15 @@ Vom 04.05.1997 (Stand 01.07.2010)
 
 <sup>1</sup> Die Bewirtschaftung der Fischgewässer ist auf einen nachhaltigen Ertrag unter Berücksichtigung von Tierschutz und ökologischen Interessen auszurichten.
 
-### Art. 16 Freilaufende Enten und Gänse <a id="art-16"></a>
-
-<sup>1</sup> Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern ist jeweils vom 1. Oktober bis 31. März verboten. Ausgenommen hievon sind Gehege, die von der Fischereiverwaltung als zweckmässig beurteilt und entsprechend bewilligt wurden.
+### Art. 16 … <a id="art-16"></a>
 
 ### Art. 17 Grundlagenbeschaffung <a id="art-17"></a>
 
-<sup>1</sup> Wer den Fisch- oder Krebsfang ausübt, hat seine Fangergebnisse nach den Angaben der Fischereiverwaltung festzuhalten; ausgenommen hievon ist lediglich die Freiangelfischerei.
+<sup>1</sup> Wer den Fisch- oder Krebsfang ausübt, hat seine Fangergebnisse nach den Angaben der Fischereibehörde festzuhalten; ausgenommen hievon ist lediglich die Freiangelfischerei.
 
 <sup>2</sup> Das zuständige Departement kann das Markieren von Fischen und Krebsen anordnen oder bewilligen.
 
-<sup>3</sup> Der Fang markierter Fische und Krebse ist der Fischereiverwaltung umgehend zu melden.
+<sup>3</sup> …
 
 ### Art. 18 Fischzucht <a id="art-18"></a>
 
@@ -168,15 +153,15 @@ Vom 04.05.1997 (Stand 01.07.2010)
 
 ### Art. 19 Besatzmassnahmen <a id="art-19"></a>
 
-<sup>1</sup> Besatzmassnahmen dürfen im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere nur mit der Einwilligung der Fischereiverwaltung vorgenommen werden. Vorbehalten bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse.
+<sup>1</sup> Besatzmassnahmen dürfen im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere nur mit der Einwilligung der Fischereibehörde vorgenommen werden. Vorbehalten bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse.
 
 <sup>2</sup> Standortfremde Fisch- und Krebsarten und -rassen dürfen nicht lebend mitgeführt oder in die Gewässer eingesetzt werden.
 
 ### Art. 20 Sonderfänge <a id="art-20"></a>
 
-<sup>1</sup> Die kantonale Fischereibehörde ist ermächtigt, Sonderfänge in öffentlichen Gewässern auch ohne Einhaltung von Schonbestimmungen anzuordnen oder zu bewilligen, insbesondere für die Laichgewinnung zur Förderung der künstlichen Fischzucht, zum Abfischen von Aufzuchtsgewässern, zum Abfischen vor technischen Eingriffen, zur Bestandesregulierung, zur Bekämpfung von Krankheiten, zur Grundlagenbeschaffung, für fischereibiologische Untersuchungen und Expertisen sowie für Ausbildungs- oder für wissenschaftliche Zwecke.
+<sup>1</sup> Die kantonale Fischereibehörde ist ermächtigt, Sonderfänge in öffentlichen Gewässern auch ohne Einhaltung von Schonbestimmungen anzuordnen oder zu bewilligen.
 
-<sup>2</sup> Sie bestimmt die im einzelnen Falle geeigneten Fanggeräte.
+<sup>2</sup> …
 
 ### Art. 21 Technische Eingriffe <a id="art-21"></a>
 
@@ -214,9 +199,9 @@ Vom 04.05.1997 (Stand 01.07.2010)
 
 ### Art. 26 Strafbestimmungen <a id="art-26"></a>
 
-<sup>1</sup> Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Verordnung, Vorschriften, Beschlüsse und Verfügungen werden, soweit nicht die Strafbestimmungen des Bundes zur Anwendung kommen, mit Haft oder Busse bestraft.
+<sup>1</sup> Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Verordnung, Vorschriften, Beschlüsse und Verfügungen werden, soweit nicht die Strafbestimmungen des Bundes zur Anwendung kommen, mit Busse bestraft.
 
-<sup>2</sup> Jede Verurteilung wegen Verletzung fischereirechtlicher Vorschriften ist der Fischereiverwaltung zu melden.
+<sup>2</sup> Jede Verurteilung wegen Verletzung fischereirechtlicher Vorschriften ist der Fischereibehörde zu melden.
 
 ### Art. 27 Rechtsschutz <a id="art-27"></a>
 
@@ -265,3 +250,27 @@ SBE VI/5 422
 | 07.05.2006 | 07.05.2006 | Art. 27 | totalrevidiert | SBE X/1 51 |
 | 02.05.2010 | 01.07.2010 | Art. 22 | totalrevidiert | SBE XI/5 379 |
 | 02.05.2010 | 01.07.2010 | Art. 27 | totalrevidiert | SBE XI/5 379 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1, a. | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1, b. | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1, c. | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1, d. | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1, e. | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 2 | Sachüberschrift geänd. | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 3 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 4 Abs. 2, c. | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 1, d. | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 1, e. | eingefügt | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 1, f. | eingefügt | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 6a Abs. 1, c. | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 7 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 16 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 17 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 17 Abs. 3 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 19 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 20 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 20 Abs. 2 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 26 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 26 Abs. 2 | geändert | SBE 2014 39 |
