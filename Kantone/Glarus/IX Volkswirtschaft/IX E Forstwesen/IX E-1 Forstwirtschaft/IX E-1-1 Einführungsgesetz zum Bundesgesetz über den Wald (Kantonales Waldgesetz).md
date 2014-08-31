@@ -4,7 +4,7 @@ nr: "IX E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 short: "Kantonales Waldgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-E.1.1"
-version_date: "2011-07-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "1995-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über den Wald
 
-Vom 07.05.1995 (Stand 01.07.2011)
+Vom 07.05.1995 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ### Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes vom 4. Oktober 1991 über den Wald (WaG), der eidgenössischen Verordnung vom 30. November 1992 über den Wald (WaV) und der eidgenössischen Verordnung vom 28. Februar 2001 über Pflanzenschutz im Zusammenhang mit dem grenzüberschreitenden Warenverkehr.
+<sup>1</sup> Dieses Gesetz ergänzt die Waldgesetzgebung des Bundes und regelt deren Vollzug.
 
 ### Art. 2 Vollzugsorgane <a id="art-2"></a>
 
@@ -65,29 +65,29 @@ beschliesst:
 
 #### Art. 7 Waldfeststellung (Art. 10 WaG) <a id="art-7"></a>
 
-<sup>1</sup> Wer ein schutzwürdiges Interesse nachweist, kann von der zuständigen kantonalen Verwaltungsbehörde feststellen lassen, ob eine Fläche Wald ist.
+<sup>1</sup> …
 
 <sup>2</sup> Besteht an der Waldfeststellung ein öffentliches Interesse, ist sie von Amtes wegen vorzunehmen.
 
 <sup>3</sup> Die zuständige kantonale Verwaltungsbehörde erlässt eine Waldfeststellungsverfügung. Sie wird während 30 Tagen öffentlich aufgelegt und die Auflage im Amtsblatt ausgeschrieben.
 
-<sup>4</sup> Wer ein schutzwürdiges Interesse nachweist, kann innerhalb der Auflagefrist bei der zuständigen kantonalen Verwaltungsbehörde Einsprache erheben, welche darüber entscheidet. Das Beschwerdeverfahren gemäss Artikel 39 bleibt vorbehalten.
+<sup>4</sup> Wer ein schutzwürdiges Interesse nachweist, kann innerhalb der Auflagefrist bei der zuständigen kantonalen Verwaltungsbehörde Einsprache erheben, welche darüber entscheidet.
 
 ### 2.2. Wald und Raumplanung
 
 #### Art. 8 Bauten und Anlagen im Wald (Art. 11 WaG) <a id="art-8"></a>
 
-<sup>1</sup> Für die Erteilung der Baubewilligung für Bauten und Anlagen im Wald ist die Zustimmung des zuständigen Departements im Rahmen des Baubewilligungsverfahrens bzw. des Leitverfahrens gemäss der Raumentwicklungs- und Baugesetzgebung erforderlich.
+<sup>1</sup> Für die Erteilung der Baubewilligung für Bauten und Anlagen im Wald ist die Bewilligung der zuständigen Verwaltungsbehörde erforderlich.
 
 #### Art. 9 Wald und Bauzone (Art. 13 WaG) <a id="art-9"></a>
 
-<sup>1</sup> Bei der Revision von Nutzungsplänen gemäss kantonalem Raumplanungs- und Baugesetz[^art_9-1] ist ein Waldfeststellungsverfahren durchzuführen, wo Bauzonen an den Wald grenzen oder in Zukunft daran grenzen sollen.
+<sup>1</sup> Bei der Revision von Nutzungsplänen gemäss kantonalem Raumentwicklungs- und Baugesetz[^art_9-1] ist ein Waldfeststellungsverfahren durchzuführen, wo Bauzonen an den Wald grenzen oder in Zukunft daran grenzen sollen.
 
 <sup>2</sup> Die festgestellten Waldgrenzen sind planerisch festzuhalten und zusammen mit dem Nutzungsplan in der Gemeinde während 30 Tagen öffentlich aufzulegen.
 
 <sup>3</sup> Für das Einspracheverfahren gilt Artikel 7 Absatz 4 sinngemäss.
 
-[^art_9-1]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de); nun Raumentwicklungs- und Baugesetz
+[^art_9-1]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de)
 
 ### 2.3. Betreten und Befahren des Waldes
 
@@ -203,6 +203,10 @@ beschliesst:
 <sup>2</sup> Die Gewinnung von forstlichem Vermehrungsgut wie Saatgut, Wildlinge, Stecklinge und dergleichen zu gewerblichen Zwecken bedarf des Einverständnisses der Waldeigentümer und der Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
 
 <sup>3</sup> Die zuständige kantonale Verwaltungsbehörde kontrolliert die gewerbliche Gewinnung von Saatgut und Pflanzenteilen und stellt Herkunftszeugnisse aus.
+
+#### Art. 23a Veräusserung und Teilung von Wald <a id="art-23a"></a>
+
+<sup>1</sup> Die Veräusserung von Wald im Eigentum von Gemeinden und Korporationen und die Teilung von Wald bedürfen der Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
 
 ### 4.2. Verhütung und Behebung von Waldschäden
 
@@ -330,7 +334,7 @@ beschliesst:
 
 ### Art. 37 Strafbestimmung (Art. 43 WaG) <a id="art-37"></a>
 
-<sup>1</sup> Mit Haft oder Busse wird bestraft, wer vorsätzlich:
+<sup>1</sup> Mit Busse bis zu 20'000 Franken wird bestraft, wer vorsätzlich:
 
 - a. ohne die erforderliche Grundausbildung im Wald gewerbsmässig Holzernte- und Motorsägearbeiten ausführt oder ausführen lässt (Art. 27);
 - b. unrechtmässig im Wald Feuer entfacht (Art. 26);
@@ -363,7 +367,7 @@ beschliesst:
 - a. dem Kantonsoberförster oder der Kantonsoberförsterin;
 - b. Kreisforstingenieuren oder Kreisforstingenieurinnen.
 
-<sup>2</sup> Der Regierungsrat ordnet das Waldgebiet geographisch zusammenhängenden Forstkreisen zu. Dem Kantonsoberförster oder der Kantonsoberförsterin kann ebenfalls ein Forstkreis zugeteilt werden.
+<sup>2</sup> Der Regierungsrat ordnet das Waldgebiet geographisch zusammenhängenden Forstkreisen zu; er kann auch für das gesamte Waldgebiet einen einzigen Forstkreis vorsehen.
 
 <sup>3</sup> Der Regierungsrat unterteilt im Einvernehmen mit den Gemeinden die Forstkreise in Forstreviere nach Massgabe der Waldfläche, der Eigentumsstruktur und der forstlichen Verhältnisse.
 
@@ -463,3 +467,11 @@ SBE VI/1 84
 | 02.05.2010 | 01.07.2011 | Art. 16 Abs. 3 | geändert | SBE XI/5 383 |
 | 02.05.2010 | 01.07.2011 | Art. 38a | eingefügt | SBE XI/5 383 |
 | 02.05.2010 | 01.07.2011 | Art. 39 Abs. 2 | eingefügt | SBE XI/5 383 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 1 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 4 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 23a | eingefügt | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 37 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 40 Abs. 2 | geändert | SBE 2014 39 |
