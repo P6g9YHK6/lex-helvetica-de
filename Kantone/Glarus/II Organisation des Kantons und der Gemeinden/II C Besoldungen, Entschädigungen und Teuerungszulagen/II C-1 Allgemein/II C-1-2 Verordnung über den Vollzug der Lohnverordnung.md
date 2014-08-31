@@ -3,7 +3,7 @@ canton: "GL"
 nr: "II C/1/2"
 title: "Verordnung über den Vollzug der Lohnverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/7203"
-version_date: "2013-03-19"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -11,17 +11,17 @@ source_format: "pdf"
 
 # II C/1/2
 
-## Vollzugsverordnung zur Lohnverordnung
+## Verordnung über den Vollzug der Lohnverordnung *
 
-Vom 2. Juli 2009 (Stand 19. März 2013)
+Vom 2. Juli 2009 (Stand 1. September 2014)
 
 Der Regierungsrat,
 
-gestützt auf die Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals[^vollzugsverordnung_zur_lohnverordnung-1],
+gestützt auf die Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals[^verordnung_über_den_vollzug_der_lohnvero-1],
 
-beschliesst:
+verordnet:
 
-[^vollzugsverordnung_zur_lohnverordnung-1]: GS II C/1/1 SBE XI/4 259
+[^verordnung_über_den_vollzug_der_lohnvero-1]: GS II C/1/1 SBE XI/4 259
 
 ### Art. 1 * <a id="art-1"></a>
 
@@ -91,7 +91,7 @@ Abrechnungskreise
 
 ### Art. 8 Inkrafttreten <a id="art-8"></a>
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 2010 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2010 in Kraft. *
 
 ## II C/1/2
 
@@ -109,6 +109,8 @@ Abrechnungskreise
 | 19.03.2013 | 19.03.2013 | Art. 3 Abs. 5 | geändert | SBE 2013 11 |
 | 19.03.2013 | 19.03.2013 | Art. 3 Abs. 6 | eingefügt | SBE 2013 11 |
 | 19.03.2013 | 19.03.2013 | Art. 3 Abs. 7 | eingefügt | SBE 2013 11 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 23 |
 
 ## II C/1/2
 
@@ -116,6 +118,7 @@ Abrechnungskreise
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 
 ### Art. 1 <sup>10.05.2011</sup> <sup>01.06.2011</sup> <sup>totalrevidiert</sup> <sup>SBE XII/2 122</sup> <a id="art-1-2"></a>
 
@@ -129,3 +132,4 @@ Abrechnungskreise
 | Art. 4 Abs. 3 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
 | Art. 5 Abs. 3 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
 | Art. 6 Abs. 2 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
+| Art. 8 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
