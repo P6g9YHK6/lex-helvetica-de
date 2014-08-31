@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII E/3"
 title: "Verordnung über Rohrleitungsanlagen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.3"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1998-08-11"
 in_force_since: "2006-05-07"
@@ -12,15 +12,13 @@ source_format: "lexwork"
 
 # Verordnung über Rohrleitungsanlagen
 
-Vom 11.08.1998 (Stand 07.05.2006)
+Vom 11.08.1998 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 52 Absatz 3 des Bundesgesetzes vom 14. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz) und Artikel 28 der eidgenössischen Rohrleitungsverordnung vom 2. Februar 2000 sowie Artikel 3 der kantonalen Verordnung vom 2. März 1988 zum Energiegesetz[^preamble-1],
+gestützt auf Artikel 52 Absatz 3 des Bundesgesetzes vom 14. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz) und Artikel 28 der eidgenössischen Rohrleitungsverordnung vom 2. Februar 2000,
 
 verordnet:
-
-[^preamble-1]: GS [VII E/1/2](https://gesetze.gl.ch/data/VII-E.1.2/de)
 
 ## Art. 1 Allgemeines, Zuständigkeit <a id="art-1"></a>
 
@@ -38,7 +36,7 @@ verordnet:
 
 <sup>1</sup> Das Departement ist zuständig für die Bewilligung von Bau und Betrieb von Rohrleitungsanlagen, die unter der Aufsicht des Kantons stehen.
 
-<sup>2</sup> Die Verfahren für die Bau- bzw. die Betriebsbewilligung richten sich sinngemäss nach dem Plangenehmigungsverfahren (Art. 24 ff.) bzw. nach den Vorschriften über die Betriebsbewilligung (Art. 45 ff.) der Rohrleitungsverordnung.
+<sup>2</sup> Die Verfahren für die Bau- bzw. die Betriebsbewilligung richten sich sinngemäss nach dem Plangenehmigungsverfahren (Art. 5 ff.) bzw. nach den Vorschriften über die Betriebsbewilligung (Art. 19 ff.) der eidgenössischen Rohrleitungsverordnung.
 
 ## Art. 4 Delegation <a id="art-4"></a>
 
@@ -71,3 +69,5 @@ SBE VII/2 65
 | 21.03.2006 | 07.05.2006 | Art. 3 Abs. 1 | geändert | SBE IX/7 381 |
 | 21.03.2006 | 07.05.2006 | Art. 4 Abs. 1 | geändert | SBE IX/7 381 |
 | 21.03.2006 | 07.05.2006 | Art. 6 | totalrevidiert | SBE IX/7 381 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 2 | geändert | SBE 2014 25 |
