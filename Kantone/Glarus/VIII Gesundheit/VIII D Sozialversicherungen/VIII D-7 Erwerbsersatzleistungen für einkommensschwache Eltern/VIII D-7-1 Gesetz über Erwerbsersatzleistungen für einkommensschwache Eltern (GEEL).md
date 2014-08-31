@@ -4,7 +4,7 @@ nr: "VIII D/7/1"
 title: "Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern"
 short: "GEEL"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.7.1"
-version_date: "2012-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2014-05-04"
 in_force_since: "1991-09-01"
@@ -13,68 +13,104 @@ source_format: "lexwork"
 
 # Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern
 
-Vom 05.05.1991 (Stand 01.01.2012)
+(GEEL)
 
-(Erlassen von der Landsgemeinde am 5. Mai 1991)
+Vom 04.05.2014 (Stand 01.09.2014)
 
-## Art. 1 Grundsatz <a id="art-1"></a>
+(Erlassen von der Landsgemeinde am 4. Mai 2014)
+
+## 1. Allgemeine Bestimmungen
+
+### Art. 1 Grundsatz <a id="art-1"></a>
 
 <sup>1</sup> Der Kanton Glarus gewährt einem erziehenden Elternteil bei der Geburt eines Kindes während einer bestimmten Zeit Erwerbsersatzleistungen, sofern dieser einer solchen Hilfe bedarf.
 
-## Art. 2 Anspruchsberechtigung <a id="art-2"></a>
+### Art. 2 Anspruchsberechtigung <a id="art-2"></a>
 
 <sup>1</sup> Ein im Kanton Glarus seit mindestens einem Jahr wohnhafter Elternteil, der sein Kind nach der Geburt betreut, hat Anspruch auf Erwerbsersatzleistungen im Sinne dieses Gesetzes, sofern
 
 - a. er nach der Geburt des Kindes aus wirtschaftlichen Gründen gezwungen wäre, einer Erwerbstätigkeit nachzugehen und
-- b. das Einkommen das 1,5fache des Grenzbetrages für Alleinstehende oder für Ehepaare oder für Personen in eingetragener Partnerschaft bzw. zusammenlebende Eltern gemäss Artikel 3 Absatz 1 des Gesetzes über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^art_2-1] nicht überschreitet.
+- b. das Einkommen das 1,5fache des allgemeinen Lebensbedarfs für Alleinstehende oder für Ehepaare oder für Personen in eingetragener Partnerschaft bzw. zusammenlebende Eltern gemäss Artikel 10 Absatz 1 Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung nicht überschreitet.
 
-<sup>2</sup> Diese Grenzen erhöhen sich vom zweiten Kind an um 1/8 des 1,5fachen Grenzbetrages für Alleinstehende.
+<sup>2</sup> Diese Grenzen erhöhen sich vom zweiten Kind an um 1/8 des 1,5fachen allgemeinen Lebensbedarfs für Alleinstehende.
 
-[^art_2-1]: GS [VIII D/13/1](https://gesetze.gl.ch/data/VIII-D.13.1/de)
+<sup>3</sup> Es besteht kein Anspruch, wenn das gesamte Reinvermögen eines Elternteils 40'000 Franken oder der Eltern 60'000 Franken übersteigt.
 
-## Art. 3 Beginn und Dauer des Anspruchs <a id="art-3"></a>
+## 2. Anspruch auf Erwerbsersatzleistungen für einkommensschwache Eltern
+
+### Art. 3 Beginn und Dauer des Anspruchs <a id="art-3"></a>
 
 <sup>1</sup> Der Anspruch beginnt bei der Geburt des Kindes und dauert ein Jahr.
 
-<sup>2</sup> Er erlischt sofort, wenn der Elternteil, der das Kind betreut, innerhalb dieses Jahres eine Erwerbstätigkeit aufnimmt, welche die Hälfte eines vollen Arbeitspensums übersteigt. Er erlischt ebenfalls, wenn der betreffende Elternteil das Kind länger als halbtägig in andere Obhut gibt.
-
-## Art. 4 Berechnung des Anspruchs <a id="art-4"></a>
+### Art. 4 Berechnung des Anspruchs <a id="art-4"></a>
 
 <sup>1</sup> Die Erwerbsersatzleistungen entsprechen der Differenz zwischen dem anrechenbaren Einkommen und der Einkommensgrenze gemäss Artikel 2 Absatz 1 Buchstabe b.
 
 <sup>2</sup> Vom Vermögen wird ein angemessener Teil dem Einkommen zugerechnet.
 
-## Art. 5 Anrechenbares Einkommen <a id="art-5"></a>
+### Art. 5 Anrechenbares Einkommen <a id="art-5"></a>
 
-<sup>1</sup> Als Einkommen werden angerechnet das Nettoeinkommen aus Erwerb (Bar- und Naturalleistungen), Einkünfte aus beweglichem oder unbeweglichem Vermögen (Kapitalerträge), Kinder-, Geburts- und andere Zulagen, Unterhaltsbeiträge, Stipendien, Leistungen von Versicherungen, Erträge aus Kindsvermögen nach Artikel 319 ZGB und alle übrigen Einkommensteile.
+<sup>1</sup> Als Einkommen werden angerechnet das Nettoeinkommen aus Erwerb (Bar-und Naturalleistungen), Einkünfte aus beweglichem oder unbeweglichem Vermögen (Kapitalerträge), Kinder-, Geburts- und andere Zulagen, Unterhaltsbeiträge, Stipendien, Leistungen von Versicherungen, Erträge aus Kindsvermögen und alle übrigen Einkommensteile.
 
-## Art. 6 Anrechenbares Vermögen, Vermögensgrenze <a id="art-6"></a>
-
-<sup>1</sup> Von dem 20 000 Franken bei alleinstehenden oder 30 000 Franken bei verheirateten oder zusammenlebenden Elternteilen oder Personen in eingetragener Partnerschaft übersteigenden Bruttovermögen wird 1/15 des nach Abzug der Schulden verbleibenden Vermögens zum anrechenbaren Einkommen hinzugerechnet.
-
-<sup>2</sup> Es besteht kein Anspruch, wenn das gesamte Reinvermögen eines Elternteils 40 000 Franken oder der Eltern 60 000 Franken übersteigt.
-
-## Art. 7 Abzug vom anrechenbaren Einkommen <a id="art-7"></a>
+### Art. 6 Abzug vom anrechenbaren Einkommen <a id="art-6"></a>
 
 <sup>1</sup> Vom anrechenbaren Einkommen können nachweislich geleistete familienrechtliche Unterhaltsbeiträge an Kinder abgezogen werden.
 
-## Art. 8 Teilzeitarbeit der Eltern <a id="art-8"></a>
+### Art. 7 Teilzeitarbeit der Eltern <a id="art-7"></a>
 
-<sup>1</sup> Teilzeitarbeit beider Eltern wird nur dann berücksichtigt, wenn beide daneben und nicht gleichzeitig das Kind betreuen. Betreuen beide Eltern das Kind, muss ihr gesamtes Arbeitspensum mindestens 100 Prozent betragen; andernfalls wird das höhere Einkommen entsprechend aufgerechnet. Üben beide Eltern ein Teilpensum aus, gilt als betreuender Elternteil, wer das kleinere branchenübliche Arbeitspensum ausweist.
+<sup>1</sup> Teilzeitarbeit beider Elternteile wird nur dann berücksichtigt, wenn beide daneben und nicht gleichzeitig das Kind betreuen. Betreuen beide Elternteile das Kind, muss ihr gesamtes Arbeitspensum mindestens 100 Prozent betragen; andernfalls wird das höhere Einkommen entsprechend aufgerechnet. Üben beide Elternteile ein Teilpensum aus, gilt als betreuender Elternteil, wer das kleinere branchenübliche Arbeitspensum ausweist.
 
 <sup>2</sup> Verzichtet ein nicht mit der Pflege des Kindes betrauter Elternteil ohne zwingende Gründe auf ein ganzes Arbeitspensum, wird das Erwerbseinkommen auf ein ganzes Pensum aufgerechnet.
 
-## Art. 9 Erlöschen des Anspruchs <a id="art-9"></a>
+### Art. 8 Anrechenbares Vermögen, Vermögensgrenze <a id="art-8"></a>
 
-<sup>1</sup> Der Anspruch erlischt ganz, wenn die Voraussetzungen nach diesem Gesetz nicht mehr erfüllt sind.
+<sup>1</sup> Von dem 20'000 Franken bei alleinstehenden oder 30'000 Franken bei verheirateten oder zusammenlebenden Elternteilen oder Personen in eingetragener Partnerschaft übersteigenden Bruttovermögen wird 1/15 des nach Abzug der Schulden verbleibenden Vermögens zum anrechenbaren Einkommen hinzugerechnet.
 
-<sup>2</sup> Der Anspruch erlischt ebenfalls, wenn der berechtigte Elternteil eine Erwerbstätigkeit aufnimmt, die die Hälfte eines branchenüblichen Arbeitspensums übersteigt.
+## 3. Gemeinsame Bestimmungen
 
-## Art. 10 Zuständigkeit <a id="art-10"></a>
+### Art. 9 Erlöschen des Anspruchs <a id="art-9"></a>
 
-<sup>1</sup> Der Anspruch auf Erwerbsersatzleistungen ist bei der kantonalen Familienausgleichskasse Glarus geltend zu machen. Diese ist für den Erlass der Verfügungen und die Auszahlung der Erwerbsersatzleistungen zuständig.
+<sup>1</sup> Der Anspruch erlischt, wenn der Elternteil, der das Kind betreut, innerhalb dieses Jahres eine Erwerbstätigkeit aufnimmt, welche die Hälfte eines vollen Arbeitspensums übersteigt.
 
-## Art. 11 Finanzierung <a id="art-11"></a>
+### Art. 10 Anpassung an veränderte Verhältnisse <a id="art-10"></a>
+
+<sup>1</sup> Ändern sich die Verhältnisse des berechtigten Elternteils während der Bezugsdauer, sind die Berechnungsgrundlagen den Leistungen entsprechend anzupassen.
+
+<sup>2</sup> Der berechtigte Elternteil hat wesentliche Veränderungen der Verhältnisse, insbesondere des Einkommens und Vermögens, bei der Ausgleichskasse Glarus sofort zu melden.
+
+### Art. 11 Auszahlungsmodus <a id="art-11"></a>
+
+<sup>1</sup> Die Erwerbsersatzleistungen werden in der Regel einmal monatlich ausbezahlt.
+
+### Art. 12 Nachforderung <a id="art-12"></a>
+
+<sup>1</sup> Die nicht bezogenen Erwerbsersatzleistungen können innerhalb von sechs Monaten nach der Geburt geltend gemacht bzw. nachgefordert werden.
+
+### Art. 13 Rückerstattung zu Unrecht bezogener Erwerbsersatzleistungen <a id="art-13"></a>
+
+<sup>1</sup> Wer Erwerbsersatzleistungen bezogen hat, auf die kein oder nur ein geringerer Anspruch bestand, hat den zu Unrecht bezogenen Betrag zurückzuerstatten.
+
+<sup>2</sup> Wer Leistungen in gutem Glauben bezogen hat, muss sie nicht zurückerstatten, wenn eine grosse Härte vorliegt.
+
+### Art. 14 Verjährung des Rückforderungsanspruchs <a id="art-14"></a>
+
+<sup>1</sup> Der Rückforderungsanspruch verjährt nach einem Jahr seit Kenntnis, spätestens aber fünf Jahre nach der einzelnen Auszahlung.
+
+<sup>2</sup> Bei nachgewiesenen strafbaren Handlungen gelten die allenfalls im Strafrecht vorgesehenen längeren Verjährungsfristen.
+
+## 4. Organisation
+
+### Art. 15 Zuständigkeit <a id="art-15"></a>
+
+<sup>1</sup> Der Anspruch auf Erwerbsersatzleistungen ist bei der Ausgleichskasse Glarus geltend zu machen. Diese ist für den Erlass der Verfügungen und die Auszahlung der Erwerbsersatzleistungen zuständig.
+
+### Art. 16 Aufsicht <a id="art-16"></a>
+
+<sup>1</sup> Die Aufsicht obliegt der Aufsichtskommission der Ausgleichskasse Glarus, die Oberaufsicht dem Regierungsrat.
+
+## 5. Finanzierung
+
+### Art. 17 Finanzierung <a id="art-17"></a>
 
 <sup>1</sup> Die Finanzierung der Erwerbsersatzleistungen erfolgt durch den kantonalen Fonds der Arbeitslosenfürsorge sowie dessen Zinsen und, wenn notwendig, durch einen jährlichen paritätischen Arbeitnehmer- und Arbeitgeberbeitrag aller im Kanton Glarus tätigen Arbeitnehmer und Arbeitgeber von gesamthaft mindestens 0,3 Promille und höchstens 2 Promille der AHV-beitragsberechtigten Lohnsumme.
 
@@ -82,71 +118,24 @@ Vom 05.05.1991 (Stand 01.01.2012)
 
 <sup>3</sup> Die Höhe des Beitrages wird vom Regierungsrat festgesetzt.
 
-## Art. 12 Anpassung an veränderte Verhältnisse <a id="art-12"></a>
+## 6. Rechtsschutzbestimmungen
 
-<sup>1</sup> Aendern sich die Verhältnisse des Bezügers während der Bezugsdauer, sind die Berechnungsgrundlagen den Leistungen entsprechend anzupassen.
+### Art. 18 Rechtsmittel <a id="art-18"></a>
 
-<sup>2</sup> Der berechtigte Elternteil hat wesentliche Veränderungen der Verhältnisse, insbesondere des Einkommens und Vermögens, bei der kantonalen Familienausgleichskasse Glarus sofort zu melden.
+<sup>1</sup> Gegen Verfügungen der Ausgleichskasse Glarus kann innert 30 Tagen bei der Ausgleichskasse Glarus schriftlich Einsprache erhoben werden.
 
-## Art. 13 Auszahlungsmodus <a id="art-13"></a>
+<sup>2</sup> Soweit die Bundesvorschriften keine abweichende Bestimmung enthalten, ist das Gesetz über die Verwaltungsrechtspflege anwendbar.
 
-<sup>1</sup> Die Erwerbsersatzleistungen werden in der Regel einmal monatlich ausbezahlt.
+## 7. Übrige Bestimmungen
 
-## Art. 14 Schweigepflicht <a id="art-14"></a>
+### Art. 19 Ergänzendes Recht und Verfaren <a id="art-19"></a>
 
-<sup>1</sup> Personen, die das Gesetz vollziehen, haben über die Wahrnehmungen gegenüber Drittpersonen Verschwiegenheit zu beachten.
+<sup>1</sup> Soweit dieses Gesetz, andere kantonale Gesetze und Vollzugsvorschriften des Regierungsrates keine Regelung enthalten, finden die Bestimmungen des Bundesgesetzes über Ergänzungsleistungen zur Alters- und Hinterlassenenversicherung, des Bundesgesetzes über die Alters- und Hinterlassenenversicherung sowie des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts als ergänzendes Recht entsprechend Anwendung.
 
-## Art. 15 Nachforderung <a id="art-15"></a>
-
-<sup>1</sup> Die nicht bezogenen Erwerbsersatzleistungen können innerhalb von sechs Monaten nach der Geburt geltend gemacht bzw. nachgefordert werden.
-
-## Art. 16 Rückerstattung zu Unrecht bezogener Erwerbsersatzleistungen <a id="art-16"></a>
-
-<sup>1</sup> Wer Erwerbsersatzleistungen bezogen hat, auf die kein oder nur ein geringerer Anspruch bestand, hat den zu Unrecht bezogenen Betrag zurückzuerstatten.
-
-<sup>2</sup> Bei gutem Glauben kann in Härtefällen von der Rückforderung abgesehen werden.
-
-## Art. 17 Verjährung des Rückforderungsanspruchs <a id="art-17"></a>
-
-<sup>1</sup> Der Rückforderungsanspruch verjährt nach einem Jahr seit Kenntnis, spätestens aber fünf Jahre nach der einzelnen Auszahlung.
-
-<sup>2</sup> Bei nachgewiesenen strafbaren Handlungen gelten die allenfalls im Strafrecht vorgesehenen längeren Verjährungsfristen.
-
-## Art. 18 Rechtsmittel <a id="art-18"></a>
-
-<sup>1</sup> Gegen Verfügungen der kantonalen Familienausgleichskasse Glarus kann innert 30 Tagen beim Verwaltungsgericht des Kantons Glarus schriftlich Beschwerde erhoben werden.
-
-<sup>2</sup> Auf das Verfahren finden die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHV) betreffend die Rechtspflege sinngemäss Anwendung.
-
-## Art. 18a Aufsicht <a id="art-18a"></a>
-
-<sup>1</sup> Die Aufsicht obliegt der Aufsichtskommission der Ausgleichskasse Glarus, die Oberaufsicht dem Regierungsrat.
-
-## Art. 19 Ergänzendes Recht <a id="art-19"></a>
-
-<sup>1</sup> Soweit dieses Gesetz, andere kantonale Gesetze und Vollzugsvorschriften des Regierungsrates keine Regelung enthalten, finden die Bestimmungen des Einführungsgesetzes zum Bundesgesetz über Familienzulagen und des Bundesgesetzes über die Alters- und Hinterlassenenversicherung als ergänzendes Recht entsprechende Anwendung.
-
-## Art. 20 Vollzug <a id="art-20"></a>
-
-<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsvorschriften.
-
-## Art. 21 Inkrafttreten <a id="art-21"></a>
-
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
-
-Datum des Inkrafttretens: 1. September 1991[^footer-1]
-
-SBE V/1 16
-
-[^footer-1]: B des RR vom 20. August 1991
+SBE 2014 35
 
 ## Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 05.05.1991 | 01.09.1991 | Erlass | Erstfassung | SBE V/1 16 |
-| 07.05.2006 | 01.01.2007 | Art. 2 Abs. 1, b. | geändert | SBE X/1 6 |
-| 07.05.2006 | 01.01.2007 | Art. 6 Abs. 1 | geändert | SBE X/1 6 |
-| 01.05.2011 | 01.01.2012 | Art. 10 Abs. 1 | geändert | SBE XII/2 119 |
-| 01.05.2011 | 01.01.2012 | Art. 18a | eingefügt | SBE XII/2 119 |
-| 01.05.2011 | 01.01.2012 | Art. 19 Abs. 1 | geändert | SBE XII/2 119 |
+| 04.05.2014 | 01.09.2014 | Erlass | Erstfassung | SBE 2014 35 |
