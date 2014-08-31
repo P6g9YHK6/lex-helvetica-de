@@ -1,25 +1,25 @@
 ---
 canton: "GL"
 nr: "VIII C/32/2"
-title: "Vollzugsverordnung zur Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer"
+title: "Verordnung über den Vollzug der Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer"
 short: "VOAA"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-C.32.2"
-version_date: "1990-07-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1990-06-26"
 in_force_since: "1990-07-01"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zur Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer
+# Verordnung über den Vollzug der Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer
 
-Vom 26.06.1990 (Stand 01.07.1990)
+Vom 26.06.1990 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
 gestützt auf die Verordnung des Bundesrates vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO),
 
-beschliesst:
+verordnet:
 
 ## 1. Allgemeine Bestimmungen
 
@@ -149,11 +149,11 @@ beschliesst:
 
 ### Art. 16 Aufhebung bisherigen Rechts <a id="art-16"></a>
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung werden die Richtlinien vom 14. Juni 1971 für die Begutachtung der Gesuche um Erteilung von Bewilligungen für ausländische Jahresaufenthalter gemäss Bundesratsbeschluss vom 21. April 1971 über die Begrenzung der Zahl der erwerbstätigen Ausländer aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Richtlinien vom 14. Juni 1971 für die Begutachtung der Gesuche um Erteilung von Bewilligungen für ausländische Jahresaufenthalter gemäss Bundesratsbeschluss vom 21. April 1971 über die Begrenzung der Zahl der erwerbstätigen Ausländer aufgehoben.
 
 ### Art. 17 Inkrafttreten <a id="art-17"></a>
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Juli 1990 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 1990 in Kraft.
 
 SBE IV/4 290
 
@@ -162,3 +162,6 @@ SBE IV/4 290
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 26.06.1990 | 01.07.1990 | Erlass | Erstfassung | SBE IV/4 290 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 17 Abs. 1 | geändert | SBE 2014 26 |
