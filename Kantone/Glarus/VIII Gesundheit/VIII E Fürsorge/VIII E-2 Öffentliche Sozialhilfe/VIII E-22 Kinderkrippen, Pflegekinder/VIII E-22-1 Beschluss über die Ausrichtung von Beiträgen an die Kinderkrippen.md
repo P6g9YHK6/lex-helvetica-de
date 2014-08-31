@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII E/22/1"
 title: "Beschluss über die Ausrichtung von Beiträgen an die Kinderkrippen"
 link: "https://www.lexfind.ch/fe/de/tol/7049"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Anderes"
 in_force_since: "1994-01-01"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Beschluss über die Ausrichtung von Beiträgen an die Kinderkrippen
 
-Vom 5. Mai 1946 (Stand 7. Mai 2006)
+Vom 5. Mai 1946 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1946)
 
@@ -27,13 +27,13 @@ Vom 5. Mai 1946 (Stand 7. Mai 2006)
 
 ### Art. 3 * <a id="art-3"></a>
 
-<sup>1</sup> Der Kanton gewährt pro ausgebildete Pflegekraft einen Kantonsbeitrag von 10 Prozent der Besoldungskosten des Vorjahres.
+<sup>1</sup> Der Kanton gewährt pro ausgebildete Betreuungsperson einen Kantonsbeitrag von 10 Prozent der Besoldungskosten des Vorjahres. *
 
-<sup>2</sup> Der Beitrag wird ausgerichtet, wenn die Finanzierung der Krippe durch den Kantonsbeitrag und die in Artikel 2 erwähnten anderen Subventienten gesichert sowie durch die Zahl der Pflegekinder begründet ist.
+<sup>2</sup> Der Beitrag wird ausgerichtet, wenn die Finanzierung der Krippe durch den Kantonsbeitrag und die in Artikel 2 erwähnten anderen Subventienten gesichert sowie durch die Zahl der betreuten Kinder begründet ist. *
 
 ### Art. 4 * <a id="art-4"></a>
 
-<sup>1</sup> Der Beitrag kann davon abhängig gemacht werden, ob die Krippen nach den Richtlinien des Schweizerischen Krippenverbandes geführt werden.
+<sup>1</sup> Der Beitrag kann davon abhängig gemacht werden, ob die Krippen nach den Richtlinien des Verbandes Kindertagesstätten der Schweiz (KiTaS) geführt werden. *
 
 ### Art. 4a * <a id="art-4a"></a>
 
@@ -44,6 +44,8 @@ Vom 5. Mai 1946 (Stand 7. Mai 2006)
 ### Art. 5 <a id="art-5"></a>
 
 <sup>1</sup> Das Gesetz tritt sofort in Kraft.
+
+## VIII E/22/1
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -58,6 +60,9 @@ Vom 5. Mai 1946 (Stand 7. Mai 2006)
 | 02.05.1993 | 01.01.1994 | Art. 3 | totalrevidiert | SBE V/5 294 |
 | 02.05.1993 | 01.01.1994 | Art. 4 | totalrevidiert | SBE V/5 294 |
 | 07.05.2006 | 07.05.2006 | Art. 4a | eingefügt | SBE X/1 79 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 2 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 40 |
 
 ## VIII E/22/1
 
@@ -68,6 +73,13 @@ Vom 5. Mai 1946 (Stand 7. Mai 2006)
 
 ### Art. 3 <sup>02.05.1993</sup> <sup>01.01.1994</sup> <sup>totalrevidiert</sup> <sup>SBE V/5 294</sup> <a id="art-3-2"></a>
 
+| Art. 3 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
+|---|---|---|---|---|
+| Art. 3 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
+
 ### Art. 4 <sup>02.05.1993</sup> <sup>01.01.1994</sup> <sup>totalrevidiert</sup> <sup>SBE V/5 294</sup> <a id="art-4-2"></a>
+
+| Art. 4 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
+|---|---|---|---|---|
 
 ### Art. 4a <sup>07.05.2006</sup> <sup>07.05.2006</sup> <sup>eingefügt</sup> <sup>SBE X/1 79</sup> <a id="art-4a-2"></a>
