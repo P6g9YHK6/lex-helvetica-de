@@ -1,27 +1,27 @@
 ---
 canton: "LU"
 nr: "520b"
-title: "Statut der Fachhochschule Zentralschweiz - Hochschule Luzern"
+title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 short: "FHZ-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/520b"
-version_date: "2013-09-01"
+version_date: "2014-09-01"
 type: "Anderes"
 adopted: "2021-08-26"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 520b Statut der Fachhochschule Zentralschweiz – Hochschule Luzern (FHZ-Statut) 
+# Nr. 520b Statut der Hochschule Luzern, FH Zentralschweiz (FHZ-Statut) 
 
-## vom 7. Juni 2013* (Stand 1. September 2013)
+## vom 7. Juni 2013* (Stand 1. September 2014)
 
 Der Fachhochschulrat,
 
-gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_1_september_2013-1],
+gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_1_september_2014-1],
 
 beschliesst:
 
-[^vom_7_juni_2013_stand_1_september_2013-1]: SRL Nr. 520
+[^vom_7_juni_2013_stand_1_september_2014-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -37,7 +37,9 @@ Mission, Vision, Strategie und Werterahmen Der Fachhochschulrat genehmigt auf An
 
 <sup>1</sup> Alle Angehörigen der Hochschule Luzern achten bei der Weiterentwicklung und beim Austausch von Wissen auf Offenheit, Selbstdisziplin, selbstkritisches Urteil und ethische Reflexion. 2
 
-<sup>2</sup> Forschende an der Hochschule Luzern wahren die wissenschaftliche Integrität und halten sich an die Regeln der guten wissenschaftlichen Praxis.
+<sup>2</sup> Angehörige der Hochschule Luzern, welche in der Lehre und Forschung tätig sind, wahren die wissenschaftliche Integrität und halten sich an die Regeln der guten wissenschaftlichen Praxis.[^art_3-1]
+
+[^art_3-1]: Fassung gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September 2014 (G 2014 287).
 
 ### Art. 4 <a id="art-4"></a>
 
@@ -291,7 +293,9 @@ Rechte und Pflichten Der Fachhochschulrat regelt im Statut die Information und d
 
 <sup>1</sup> Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Wirtschaft, Technik und Architektur, Design und Kunst, Soziale Arbeit und Musik ein.
 
-<sup>2</sup> Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens fünf Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber. 13
+<sup>2</sup> Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens drei Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber.[^art_40-1] 13
+
+[^art_40-1]: Fassung gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September 2014 (G 2014 287).
 
 ### Art. 41 <a id="art-41"></a>
 
@@ -313,14 +317,57 @@ Das Statut der Hochschule Luzern tritt am 1. September 2013 in Kraft. Es ist zu 
 
 Luzern, 7. Juni 2013
 
-Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Die Leiterin des Rechtsdienstes: Marija Bucher-Djordjevic 14 15
+Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Die Leiterin des Rechtsdienstes: Marija Bucher-Djordjevic Anhang 1
 
-Anhang 1
+Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern
 
-Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern 16
+A = Antrag KR = Konkordatsrat
+
+E = Erlass oder Entscheid FHR = Fachhochschulrat
+
+E* = Entscheid mit Genehmigungsvorbehalt HSL = Hochschulleitung G = Genehmigung Leiter/in M&K = Leiter/in Marketing & Kommunikation
+
+K = Kenntnisnahme Supportdienste = F&S, M&K M = Mitsprache R-/GHSA-Leiter/in = Leiter/in Ressort / gesamthochschulische Aufgabe
+
+M 1 = Mitsprache per Delegation
 
 | Aufgabe | KR | FHR | Rektor/in | HSL | R-/GSA-Leiter/in | Direktor/in | Verwaltungsdirektor/in | Leiter/in M&K |
 |---|---|---|---|---|---|---|---|---|
+
+<sup>1.</sup> Rechtsetzung / normative Entscheide
+
+| Änderungen des Konkordats, Abschluss FHZ-Vereinbarung | E | M | M | |
+|---|---|---|---|---|
+| Erlass der Fachhochschulverordnung | E | M | M |
+| Erlass Personalverordnung | E | A | A | M |
+| Erlass Ausführungsbestimmungen zur Personalverordnung | M | E |
+| Erlass von Zulassungsbeschränkungen (numerus clausus) | E | A | A | M |
+| Regelung der Organisation der Hochschule durch Statut (inkl. Mitwirkung der Angehörigen) | E | A | M |
+| Erlass von Reglementen | E | A | M |
+| Erlass Gebührenverordnung | E | A | A | M |
+| Erlass übrige Gebühren | E | M | A | A |
+| Festlegung Vergütung Fachhochschulrat | E | A |
+| Unterschriftsreglement | E | A | A |
+
+<sup>2.</sup> Strategische Steuerungsprozesse
+
+2.1 Werterahmen
+
+| Beschluss/Anpassung Werterahmen der HSLU | E | A | M |
+|---|---|---|---|
+
+2.2 Vision/Mission
+
+| Beschluss/Anpassung Vision/Mission der HSLU | K | E | A | M |
+|---|---|---|---|---|
+
+2.3 Strategien (inkl. Indikatoren, Zielwerte und Controllinginstrumente)
+
+| Strategie HSLU | K | E | A | M | | | | |
+|---|---|---|---|---|---|---|---|---|
+| Teilstrategien Departemente | G | E* | A |
+| Teilstrategien (Ressorts, Finanzen, Controlling, HR, Marketing, QM usw.) | G | E* | A | A | A |
+| Aufgabe | KR | FHR | Rektor/in | HSL | R-/GSA-Leiter/in | Direktor/in | Verwaltungsdirektor/in | Leiter/in M&K |
 
 2.4 Entwicklungs- und Finanzplan / Leistungsauftrag
 
@@ -331,7 +378,7 @@ Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern 16
 | Jahresziele Departemente, F&S, M&K | G | E* | E* | E* | E* |
 | Jahresziele Ressorts, gesamthochschulische Aufgaben | E | M | A |
 
-- 3. Organisation
+<sup>3.</sup> Organisation
 
 | Organisation  HSLU | E | A | M | |
 |---|---|---|---|---|
@@ -344,7 +391,7 @@ Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern 16
 | Prozesse Ressorts / gesamthochschulische Aufgaben (Bereiche) | E | A |
 | Prozesse innerhalb Organisationseinheiten | E | E | E | E |
 
-- 4. Leistungserbringung
+<sup>4.</sup> Leistungserbringung
 
 | Neuer Bachelor- oder Masterstudiengang | G | E* | A | M | M | A |
 |---|---|---|---|---|---|---|
@@ -356,24 +403,20 @@ Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern 16
 | Zusprache Förderbeiträge | M | E |
 | Festlegung interdisziplinäre Schwerpunkte | E | A | M |
 
-- 5. Berichterstattung
+<sup>5.</sup> Berichterstattung
 
 | Berichterstattung zum mehrjährigen Leistungsauftrag | E | A | A | M |
 |---|---|---|---|---|
 | Genehmigung der Jahresrechnung | E | A | A | K |
 | Jährlicher Tätigkeitsbericht der HSLU | G | E* | A | M |
 
-- 6. Finanzen
+<sup>6.</sup> Finanzen
 
 6.1 Finanzplanung
 
-| Rollende 4-jährige Finanzplanung | K | E | A | M |
-|---|---|---|---|---|
-
-17
-
-| Aufgabe | KR | FHR | Rektor/in | HSL | R-/GSA-Leiter/in | Direktor/in | Verwaltungsdirektor/in | Leiter/in M&K |
+| Rollende 4-jährige Finanzplanung | K | E | A | M | | | | |
 |---|---|---|---|---|---|---|---|---|
+| Aufgabe | KR | FHR | Rektor/in | HSL | R-/GSA-Leiter/in | Direktor/in | Verwaltungsdirektor/in | Leiter/in M&K |
 
 6.2 Budget und Rechnung HSLU
 
@@ -423,16 +466,12 @@ Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern 16
 
 8.2 I+K-Technologien
 
-| IT-Konzept inkl. Service-Level-Agreements und Datenschutz | E | A | |
-|---|---|---|---|
-| IT-Richtlinien | K | K | E |
-
-18
-
-| Aufgabe | KR | FHR | Rektor/in | HSL | R-/GSA-Leiter/in | Direktor/in | Verwaltungsdirektor/in | Leiter/in M&K |
+| IT-Konzept inkl. Service-Level-Agreements und Datenschutz | E | A | | | | | | |
 |---|---|---|---|---|---|---|---|---|
+| IT-Richtlinien | K | K | E |
+| Aufgabe | KR | FHR | Rektor/in | HSL | R-/GSA-Leiter/in | Direktor/in | Verwaltungsdirektor/in | Leiter/in M&K |
 
-- 9. Controlling, Qualitätsmanagement und Risk Management
+<sup>9.</sup> Controlling, Qualitätsmanagement und Risk Management
 
 9.1 Controlling
 
@@ -452,7 +491,7 @@ Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern 16
 | Risk-Management-Richtlinien | E | K |
 | IKS-Richtlinien | K | K | E |
 
-- 10. Marketing und Kommunikation
+<sup>10.</sup> Marketing und Kommunikation
 
 | Neukonzept Corporate Design und Wording | E | A | M | A |
 |---|---|---|---|---|
@@ -465,12 +504,12 @@ Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern 16
 | Produkt-Marketing | E | M |
 | Krisenkommunikation | K | E | K | A |
 
-- 11. Operative Reglemente HSLU
+<sup>11.</sup> Operative Reglemente HSLU
 
 | Operative Reglemente, Ordnungen und Weisungen HSLU | E | M |
 |---|---|---|
 
-- 12. Kompetenzenregelung
+<sup>12.</sup> Kompetenzenregelung
 
 | Kompetenzenregelung | E | A | M |
 |---|---|---|---|
@@ -479,9 +518,7 @@ Die Abgrenzung Entscheid - Genehmigung bedeutet Folgendes:
 
 Ein Entscheid ist im Normalfall der Akt, mit dem das Organ oder die Behörde, die dafür zuständig ist bzw. die entsprechende Kompetenz hat, eine ganz bestimmte Angelegenheit mit rechtsverbindlicher Wirkung “entscheidet” bzw. zum Abschluss bringt. Muss dieser Entscheid aber noch von einem anderen Organ genehmigt werden, dann ist der rechtsverbindliche Akt die Genehmigung und nicht der Entscheid. Mit anderen Worten bedarf es für die Rechtsverbindlichkeit eines “normalen” Entscheides manchmal zusätzlich der Entscheids-Genehmigung.
 
-Führungsgrundsatz: Entscheidet der Rektor/die Rektorin gegen die Mehrheit der Hochschulleitung, so begründet er/sie den Entscheid schriftlich und informiert den Fachhochschulrat. Dieser Grundsatz gilt analog auch auf Stufe Departementsleitung. 19
-
-Anhang 2
+Führungsgrundsatz: Entscheidet der Rektor/die Rektorin gegen die Mehrheit der Hochschulleitung, so begründet er/sie den Entscheid schriftlich und informiert den Fachhochschulrat. Dieser Grundsatz gilt analog auch auf Stufe Departementsleitung. Anhang 2
 
 Rechte und Pflichten sowie Formen der Mitwirkung der Mitarbeitenden
 
@@ -516,7 +553,7 @@ Rechte und Pflichten sowie Formen der Mitwirkung der Mitarbeitenden
 | Angebote/Projekte |  |  |  |  |  |  |  |  | E | M | A | A |
 | AB/WB/aF+E |  |  |  |  |  |  |  |  |  |  |  |  |
 
-20 Legende:
+Durch die Hochschulleitung werden die strukturellen Rahmenbedingungen festgelegt, innerhalb deren sich die Abteilungen/Einheiten der HSLU selbständig organisieren können. Legende:
 
 | Mitwirkungsform | Abk. | Beschreibung der Mitwirkungsform <sup>2</sup> |
 |---|---|---|
@@ -527,8 +564,6 @@ Rechte und Pflichten sowie Formen der Mitwirkung der Mitarbeitenden
 | Entscheid genehmigungspflichtiger | E e* | Entscheidungsrecht bei Sachgeschäften gemäss den Entscheidungsregeln im jeweiligen Entscheidungsgremium Entscheidungsrecht bei Sachgeschäften mit Genehmigungsvorbehalt durch die übergeordnete Instanz |
 | Entscheid |  |  |
 | Genehmigung | G | Recht auf Genehmigung eines Entscheides einer unterstellten Instanz |
-
-21
 
 Anhang 3
 
@@ -554,7 +589,7 @@ Rechte und Pflichten sowie Formen der Mitwirkung der Studierenden
 | Gebührenverordnung 4 Wahl Rektorin/Rektor Wahl Direktorin/Direktor Wahl von Dozierenden | E | A E E | A A | M 5 M 7 M | M | K 6 M | E | M | K 8 M | I 9 K |
 | Ausbildungskonzepte | Gemäss Kompetenzenregelung im Anhang 1 |  |  |  |  |  |  |  | K |  |
 
-22 Legende:
+Legende:
 
 | Mitwirkungsform | Abk. | Beschreibung der Mitwirkungsform |
 |---|---|---|
@@ -565,3 +600,5 @@ Rechte und Pflichten sowie Formen der Mitwirkung der Studierenden
 | Entscheid genehmigungspflichtiger | E e* | Entscheidungskompetenz/Erlasskompetenz Entscheid unter Genehmigungsvorbehalt des übergeordneten Organs |
 | Entscheid |  |  |
 | Genehmigung | G | Recht auf Genehmigung eines Entscheides einer unterstellten Instanz |
+
+\* G 2013 344. Fassung des Titels gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September
