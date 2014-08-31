@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2014-08-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -13,21 +13,21 @@ source_format: "pdf"
 
 # Nr. 544 Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern (Schulgeldverordnung) 
 
-## vom 11. Dezember 2007* (Stand 1. August 2014)
+## vom 11. Dezember 2007* (Stand 1. September 2014)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_11_dezember_2007_stand_1_august_2014-1], auf die §§ 7 und 60 des Gesetzes über die Volksschulbildung vom 22. März 1999 (VBG)[^vom_11_dezember_2007_stand_1_august_2014-2], auf die §§ 48 und 49 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_11_dezember_2007_stand_1_august_2014-3], auf die §§ 34 und 35 des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_11_dezember_2007_stand_1_august_2014-4], auf § 30 Absatz 4 des Universitätsgesetzes vom 17. Januar 2000[^vom_11_dezember_2007_stand_1_august_2014-5] sowie auf § 31 Absatz 4 des PH-Gesetzes vom 10. Dezember 2012[^vom_11_dezember_2007_stand_1_august_2014-6],[^vom_11_dezember_2007_stand_1_august_2014-7] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_11_dezember_2007_stand_1_september_2-1], auf die §§ 7 und 60 des Gesetzes über die Volksschulbildung vom 22. März 1999 (VBG)[^vom_11_dezember_2007_stand_1_september_2-2], auf die §§ 48 und 49 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_11_dezember_2007_stand_1_september_2-3], auf die §§ 34 und 35 des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_11_dezember_2007_stand_1_september_2-4], auf § 30 Absatz 4 des Universitätsgesetzes vom 17. Januar 2000[^vom_11_dezember_2007_stand_1_september_2-5] sowie auf § 31 Absatz 4 des PH-Gesetzes vom 10. Dezember 2012[^vom_11_dezember_2007_stand_1_september_2-6],[^vom_11_dezember_2007_stand_1_september_2-7] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_august_2014-1]: SRL Nr. 680
-[^vom_11_dezember_2007_stand_1_august_2014-2]: SRL Nr. 400a
-[^vom_11_dezember_2007_stand_1_august_2014-3]: SRL Nr. 430
-[^vom_11_dezember_2007_stand_1_august_2014-4]: SRL Nr. 501
-[^vom_11_dezember_2007_stand_1_august_2014-5]: SRL Nr. 539
-[^vom_11_dezember_2007_stand_1_august_2014-6]: SRL Nr. 515 (G 2013 133)
-[^vom_11_dezember_2007_stand_1_august_2014-7]: Fassung des Ingresses gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 258). 
+[^vom_11_dezember_2007_stand_1_september_2-1]: SRL Nr. 680
+[^vom_11_dezember_2007_stand_1_september_2-2]: SRL Nr. 400a
+[^vom_11_dezember_2007_stand_1_september_2-3]: SRL Nr. 430
+[^vom_11_dezember_2007_stand_1_september_2-4]: SRL Nr. 501
+[^vom_11_dezember_2007_stand_1_september_2-5]: SRL Nr. 539
+[^vom_11_dezember_2007_stand_1_september_2-6]: SRL Nr. 515 (G 2013 133)
+[^vom_11_dezember_2007_stand_1_september_2-7]: Fassung des Ingresses gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 258). 
 
 ## I. Schul- und Studiengelder sowie Gebühren
 
@@ -263,18 +263,14 @@ Der Kostgeld- und Betreuungsbeitrag der Eltern für Lernende, die in kantonalen,
 
 ### 10. [^10_42_höhere_berufsbildung_und_weiterbil-1] Höhere Berufsbildung und Weiterbildung
 
-- a. Höhere Fachschule für Tourismus:
-- Gebühr für das gesamte Aufnahmeverfahren Fr.     515.–
-- Gebühr für die Aufnahmeprüfung in einem einzelnen Fr.     125.– Fach
-- Studiengebühren: pro Semester
-- Studierende mit Wohnsitz im Kanton Luzern oder in  Fr.     800.– einem Vereinbarungskanton
-- Den übrigen Studierenden wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-- b.[^10_42_höhere_berufsbildung_und_weiterbil-2] Weiterbildungszentrum Kanton Luzern: Die Gebühren für die Weiterbildung und die übrigen Angebote der höheren Berufsbildung werden je nach Dauer und Umfang von der Schulleitung im Rahmen von 300 bis 45000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
+- a. …[^10_42_höhere_berufsbildung_und_weiterbil-2]
+- b.[^10_42_höhere_berufsbildung_und_weiterbil-3] Weiterbildungszentrum Kanton Luzern: Die Gebühren für die Weiterbildung und die übrigen Angebote der höheren Berufsbildung werden je nach Dauer und Umfang von der Schulleitung im Rahmen von 300 bis 45000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
 
 [^10_42_höhere_berufsbildung_und_weiterbil-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 371).
-[^10_42_höhere_berufsbildung_und_weiterbil-2]: Fassung gemäss Änderung vom 17. Juni 2014, in Kraft seit dem 1. August 2014 (G 2014 280).
+[^10_42_höhere_berufsbildung_und_weiterbil-2]: Aufgehoben durch Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern, Aufhebung vom 2. September 2014, rückwirkend in Kraft seit dem 1. September 2014 (G 2014 347). 
+[^10_42_höhere_berufsbildung_und_weiterbil-3]: Fassung gemäss Änderung vom 17. Juni 2014, in Kraft seit dem 1. August 2014 (G 2014 280).
 
-#### 11.[^11_44_brückenangebote-1] Brückenangebote
+#### 11.[^11_45_brückenangebote-1] Brückenangebote
 
 Das Schulgeld für Lernende in Brückenangeboten beträgt pro Schuljahr:
 
@@ -282,7 +278,7 @@ Das Schulgeld für Lernende in Brückenangeboten beträgt pro Schuljahr:
 - bei einem Unterrichtsanteil von 50 Prozent und mehr Fr.     350.–
 - bei einem Unterrichtsanteil von weniger als 50 Prozent Fr.     175.– 11
 
-[^11_44_brückenangebote-1]: Eingefügt durch Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 262).
+[^11_45_brückenangebote-1]: Eingefügt durch Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 262).
 
 ## II. Prüfungs-, Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren 
 
