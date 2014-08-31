@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IX D/7/1](IX%20D-7-1%20Normalarbeitsvertrag%20f%C3%BCr%20m%C3%A4nnliche%20und%20weibliche%20Arbeitnehmer%20in%20der%20Landwirtschaft.md) | Normalarbeitsvertrag für männliche und weibliche Arbeitnehmer in der Landwirtschaft |  | 1980-01-01 | 2011-01-01 |
+| [IX D/7/1](IX%20D-7-1%20Normalarbeitsvertrag%20Landwirtschaft.md) | Normalarbeitsvertrag Landwirtschaft |  | 1980-01-01 | 2014-09-01 ([GL SBE 2014 26](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/106/pdf_file)) |
