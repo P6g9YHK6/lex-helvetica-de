@@ -4,7 +4,7 @@ nr: "I D/22/2"
 title: "Gesetz über die Wahlen und Abstimmungen an der Urne"
 short: "Abstimmungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-D.22.2"
-version_date: "2011-05-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2017-05-07"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Abstimmungsgesetz)
 
-Vom 07.05.1989 (Stand 01.05.2011)
+Vom 07.05.1989 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1989)
 
@@ -307,11 +307,11 @@ Vom 07.05.1989 (Stand 01.05.2011)
 
 ### Art. 25 Verteilung der Mandate auf die Wahlkreise <a id="art-25"></a>
 
-<sup>1</sup> Für die Verteilung der Landratsmandate ist der amtlich veröffentlichte aktuellste Stand der mittleren Wohnbevölkerung des Kantons massgebend.
+<sup>1</sup> Für die Verteilung der Landratsmandate auf die Wahlkreise ist der amtlich veröffentlichte aktuellste Stand der ständigen Wohnbevölkerung im Kanton massgebend.
 
 <sup>2</sup> Die 60 Sitze des Landrates werden nach folgendem Verfahren auf die Wahlkreise verteilt:
 
-- a. Erste Verteilung: Die Wohnbevölkerung des Kantons wird durch 60 geteilt; das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die erste Verteilung massgebend. Jeder Wahlkreis erhält so viele Sitze, als die Verteilungszahl in seiner Bevölkerungszahl enthalten ist.
+- a. Erste Verteilung: Die ständige Wohnbevölkerung des Kantons wird durch 60 geteilt; das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die erste Verteilung massgebend. Jeder Wahlkreis erhält so viele Sitze, als die Verteilungszahl in seiner Bevölkerungszahl enthalten ist.
 - b. Restverteilung: Die restlichen Sitze werden auf die Wahlkreise mit den grössten Restzahlen verteilt. Erreichen zwei oder mehrere Wahlkreise die gleiche Restzahl, so wird der letzte Sitz dem Wahlkreis zugeteilt, der die grössere Bevölkerungszahl aufweist.
 
 <sup>3</sup> Der Regierungsrat stellt vor jeder Gesamterneuerungswahl fest, wie viele Sitze den einzelnen Wahlkreisen zukommen. Er veröffentlicht das Ergebnis im Amtsblatt.
@@ -457,7 +457,7 @@ Vom 07.05.1989 (Stand 01.05.2011)
 
 ### Art. 45 Nachrücken, Ergänzungswahlen <a id="art-45"></a>
 
-<sup>1</sup> Die Wiederbesetzung von Sitzen bei mehrfacher Wahl oder bei Freiwerden eines Sitzes während der Amtsdauer erfolgt, indem die zuständige Wahlbehörde von der Liste, auf der das ausscheidende Mitglied gewählt wurde, denjenigen der nichtgewählten Kandidaten als gewählt erklärt, der am meisten Stimmen erhalten hat. Bei gleicher Stimmenzahl entscheidet die Reihenfolge auf der Liste. Kann oder will der so gewählte Kandidat das Amt nicht antreten, so wird der Nachfolgende als gewählt erklärt.
+<sup>1</sup> Die Wiederbesetzung von Sitzen bei mehrfacher Wahl oder bei Freiwerden eines Sitzes während der Amtsdauer erfolgt, indem die zuständige Wahlbehörde von der Liste, auf der das ausscheidende Mitglied gewählt wurde, denjenigen der nichtgewählten Kandidaten als gewählt erklärt, der am meisten Stimmen erhalten hat. Bei gleicher Stimmenzahl entscheidet die Reihenfolge auf der Liste. Kann oder will der so gewählte Kandidat das Amt nicht antreten, so wird der Nachfolgende als gewählt erklärt; der Verzicht auf das Nachrücken gilt für die ganze Amtsdauer.
 
 <sup>2</sup> Ist auf der betreffenden Liste oder bei verbundenen Listen auf der betreffenden Einzelliste keine Ersatzperson vorhanden, so findet eine Ergänzungswahl nach dem Mehrheitswahlverfahren (Art. 19) statt.
 
@@ -656,3 +656,6 @@ SBE IV/1 39
 | 01.05.2011 | 01.05.2011 | Art. 17 Abs. 2, f. | geändert | SBE XII/2 101 |
 | 01.05.2011 | 01.05.2011 | Art. 17 Abs. 2, g. | eingefügt | SBE XII/2 101 |
 | 01.05.2011 | 01.05.2011 | Art. 17 Abs. 2, h. | eingefügt | SBE XII/2 101 |
+| 04.05.2014 | 01.09.2014 | Art. 25 Abs. 1 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 25 Abs. 2, a. | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 45 Abs. 1 | geändert | SBE 2014 36 |
