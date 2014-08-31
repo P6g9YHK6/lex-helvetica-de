@@ -4,7 +4,7 @@ nr: "IX B/24/1"
 title: "Kantonales Geldspielgesetz"
 short: "KGG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.24.1"
-version_date: "2014-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2021-09-05"
 in_force_since: "1971-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Lotteriegesetz, KLG)
 
-Vom 06.05.2012 (Stand 01.01.2014)
+Vom 06.05.2012 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -222,7 +222,7 @@ Vom 06.05.2012 (Stand 01.01.2014)
 
 ### Art. 28 Sportfonds <a id="art-28"></a>
 
-<sup>1</sup> Der Sportfonds wird von der Kommission Jugend und Sport betreut; diese stellt dem Regierungsrat Antrag über die Verwendung der Fondsmittel.
+<sup>1</sup> Der Sportfonds wird von der Sportkommission betreut; diese stellt dem Regierungsrat Antrag über die Verwendung der Fondsmittel.
 
 <sup>2</sup> Er wird verwendet für sportliche Zwecke, insbesondere:
 
@@ -232,7 +232,7 @@ Vom 06.05.2012 (Stand 01.01.2014)
 - d. Veranstaltungen und Wettkämpfe;
 - e. besondere Massnahmen zur Förderung des Sports.
 
-<sup>3</sup> Für das Verfahren der Beitragsgewährung und die Beitragsverwendung kommen die Bestimmungen im Gesetz über die Förderung von Turnen und Sport zur Anwendung.
+<sup>3</sup> Für das Verfahren der Beitragsgewährung und die Beitragsverwendung kommen die Bestimmungen im Gesetz über die Förderung von Turnen und Sport ergänzend zur Anwendung.
 
 ### Art. 29 Sozialfonds <a id="art-29"></a>
 
