@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [914.10.11](914.10.11%20Tierseuchenverordnung%20%28TiersV%29.md) | Tierseuchenverordnung | TiersV | 1971-01-01 | 2014-05-01 ([FR 2014_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3967/pdf_file)) |
+| [914.10.11](914.10.11%20Tierseuchenverordnung%20%28TiersV%29.md) | Tierseuchenverordnung | TiersV | 1971-01-01 | 2014-09-01 ([FR 2014_064](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4019/pdf_file)) |
 | [914.10.17](914.10.17%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Tier%C3%A4rzte%20f%C3%BCr%20die%20Bek%C3%A4mpfung%20von%20Tierseuchen%E2%80%A6.md) | Verordnung über die Entschädigungen der Tierärzte für die Bekämpfung von Tierseuchen und die amtlichen Verrichtungen für die Sanima |  | 2003-01-01 | 2014-05-01 ([FR 2014_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3967/pdf_file)) |
 | [914.10.41](914.10.41%20Verordnung%20%C3%BCber%20die%20S%C3%B6mmerungsbedingungen.md) | Verordnung über die Sömmerungsbedingungen |  | 2006-04-01 | 2014-04-01 |
 | [914.10.6](914.10.6%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Entsorgung%20tierischer%20Abf%C3%A4lle.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Entsorgung tierischer Abfälle |  | 1998-01-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
