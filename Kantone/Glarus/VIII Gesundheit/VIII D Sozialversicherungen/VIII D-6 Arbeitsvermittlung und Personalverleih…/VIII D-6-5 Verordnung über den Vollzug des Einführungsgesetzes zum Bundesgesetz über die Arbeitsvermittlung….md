@@ -1,18 +1,18 @@
 ---
 canton: "GL"
 nr: "VIII D/6/5"
-title: "Vollzugsverordnung zur Arbeitsvermittlung und zum Personalverleih sowie zur obligatorischen Arbeitslosenversicherung und zur Insolvenzentschädigung"
+title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih sowie des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.6.5"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zur Arbeitsvermittlung und zum Personalverleih sowie zur obligatorischen Arbeitslosenversicherung und zur Insolvenzentschädigung
+# Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih sowie des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -57,3 +57,4 @@ SBE IX/7 398
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 398 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |

@@ -1,18 +1,18 @@
 ---
 canton: "GL"
 nr: "VIII C/23/1"
-title: "Vollzugsverordnung zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit"
+title: "Verordnung über den Vollzug des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-C.23.1"
-version_date: "2008-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2007-10-09"
 in_force_since: "2008-01-01"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit
+# Verordnung über den Vollzug des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit
 
-Vom 09.10.2007 (Stand 01.01.2008)
+Vom 09.10.2007 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -22,7 +22,7 @@ verordnet:
 
 ## Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Die Vollzugsverordnung regelt den Vollzug des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit sowie der Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit.
+<sup>1</sup> Diese Verordnung regelt den Vollzug des BGSA sowie der VOSA.
 
 ## Art. 2 Kontrollorgan <a id="art-2"></a>
 
@@ -36,9 +36,9 @@ verordnet:
 
 <sup>1</sup> Die Abteilung kann die vom Bundesrecht zugewiesenen Kontrollaufgaben an Dritte übertragen.
 
-<sup>2</sup> In einer Leistungsvereinbarung ist der Delegationsumfang, die Dichte der Kontrolltätigkeit in Bezug auf das BGSA und die Entschädigung zu bezeichnen.
+<sup>2</sup> Umfang des Kontrollauftrages, insbesondere das Ausmass der Kontrolltätigkeit sowie die Entschädigung, sind in einer Leistungsvereinbarung zu regeln.
 
-<sup>3</sup> Ein paritätisches Organ, an das Kontrolltätigkeiten delegiert werden, kann lediglich Betriebe kontrollieren, die dem betreffenden Gesamtarbeitsvertrag unterstehen.
+<sup>3</sup> Ein paritätisches Organ eines Gesamtarbeitsvertrages kann ausschliesslich Betriebe kontrollieren, welche dem betreffenden Gesamtarbeitsvertrag unterstehen.
 
 <sup>4</sup> Personen, die in einem kantonalen Kontrollorgan oder für ein solches Organ oder als Fachleute tätig sind, dürfen auf keinen Fall in einem direkten wirtschaftlichen Konkurrenzverhältnis zu den kontrollierten Personen stehen.
 
@@ -46,11 +46,11 @@ verordnet:
 
 <sup>1</sup> Die Abteilung verfügt Sanktionen gemäss Artikel 13 Absatz 1 BGSA.
 
-<sup>2</sup> Sie stellt dem seco eine Kopie des Entscheides zu, nachdem dieser in Rechtskraft erwachsen ist.
+<sup>2</sup> Sie stellt dem SECO eine Kopie des Entscheides zu, nachdem dieser in Rechtskraft erwachsen ist.
 
 ## Art. 6 Mitteilungspflicht <a id="art-6"></a>
 
-<sup>1</sup> Die mit Kontrollaufgaben nach Artikel 6 BGSA betrauten Organe melden der Abteilung die Höhe der entstandenen Kontrollkosten wie auch die erhobenen Gebühren für aufgedeckte Verstösse.
+<sup>1</sup> Die Organe im Sinne von Artikel 4 BGSA melden der Abteilung die Höhe der entstandenen Kontrollkosten wie auch die erhobenen Gebühren für aufgedeckte Verstösse.
 
 <sup>2</sup> Verwaltungs- und Gerichtsbehörden melden der Abteilung die Höhe der im Rahmen von Artikel 10 Absatz 1 BGSA rechtskräftig verfügten Bussen und erhobenen Gebühren.
 
@@ -69,3 +69,9 @@ SBE X/6 364
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 09.10.2007 | 01.01.2008 | Erlass | Erstfassung | SBE X/6 364 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 3 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 26 |
