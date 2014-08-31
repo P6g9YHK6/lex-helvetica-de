@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/4/8"
 title: "Verordnung über die Promotion an der Fachmittelschule"
 link: "https://www.lexfind.ch/fe/de/tol/6965"
-version_date: "2004-08-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "2004-08-01"
 source_format: "pdf"
@@ -11,17 +11,17 @@ source_format: "pdf"
 
 # IV B/4/8
 
-## Promotionsreglement für die Fachmittelschule Glarus *
+## Verordnung über die Promotion an der Fachmittelschule *
 
-Vom 7. Mai 2002 (Stand 1. August 2004)
+Vom 7. Mai 2002 (Stand 1. September 2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule,[^promotionsreglement_für_die_fachmittelsc-1]
+gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule[^verordnung_über_die_promotion_an_der-1], *
 
-erlässt folgendes Reglement:
+verordnet:
 
-[^promotionsreglement_für_die_fachmittelsc-1]: GS IV B/4/2 SBE VIII/5 265
+[^verordnung_über_die_promotion_an_der-1]: GS IV B/4/2 SBE VIII/5 265
 
 ### 1. Allgemeines
 
@@ -111,17 +111,17 @@ Abwesenheit
 
 ### 4. Schlussbestimmungen
 
-#### Art. 13 Berichterstattung <a id="art-13"></a>
+#### Art. 13 * <a id="art-13"></a>
 
-<sup>1</sup> Dem Kantonsschulrat ist über die Promotionsentscheide und über die Wechsel der Berufsfelder schriftlich Bericht zu erstatten.
+……
 
-#### Art. 14 Beschwerderecht <a id="art-14"></a>
+#### Art. 14 * <a id="art-14"></a>
 
-<sup>1</sup> Gegen Promotionsentscheide kann innerhalb von zehn Tagen gemäss Artikel 32 der Schulordnung beim Kantonsschulrat Beschwerde geführt werden.
+……
 
 #### Art. 15 Inkrafttreten <a id="art-15"></a>
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2002 in Kraft und ersetzt dasjenige vom 14. November 1989.
+<sup>1</sup> Diese Verordnungt tritt am 1. August 2002 in Kraft und ersetzt das Promotionsreglement für die Diplommittelschule vom 14. November 1989. *
 
 <sup>2</sup> Die Klasse 5u (Schuljahr 2002/03) wird noch nach dem früheren Reglement promoviert.
 
@@ -136,6 +136,11 @@ Abwesenheit
 | 22.06.2004 | 01.08.2004 | Art. 4 | totalrevidiert | SBE IX/2 134 |
 | 22.06.2004 | 01.08.2004 | Art. 7 Abs. 3 | geändert | SBE IX/2 134 |
 | 22.06.2004 | 01.08.2004 | Art. 11 | totalrevidiert | SBE IX/2 134 |
+| 03.07.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 13 | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 14 | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 55 |
 
 ## IV B/4/8
 
@@ -144,6 +149,8 @@ Abwesenheit
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlasstitel | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 134 |
+| Erlasstitel | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
+| Ingress | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
 
 ### Art. 1 <sup>22.06.2004</sup> <sup>01.08.2004</sup> <sup>totalrevidiert</sup> <sup>SBE IX/2 134</sup> <a id="art-1-2"></a>
 
@@ -153,3 +160,10 @@ Abwesenheit
 |---|---|---|---|---|
 
 ### Art. 11 <sup>22.06.2004</sup> <sup>01.08.2004</sup> <sup>totalrevidiert</sup> <sup>SBE IX/2 134</sup> <a id="art-11-2"></a>
+
+### Art. 13 <sup>03.07.2014</sup> <sup>01.09.2014</sup> <sup>aufgehoben</sup> <sup>SBE 2014 55</sup> <a id="art-13-2"></a>
+
+### Art. 14 <sup>03.07.2014</sup> <sup>01.09.2014</sup> <sup>aufgehoben</sup> <sup>SBE 2014 55</sup> <a id="art-14-2"></a>
+
+| Art. 15 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
+|---|---|---|---|---|
