@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/6/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.6.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih
 
-Vom 07.05.1995 (Stand 07.05.2006)
+Vom 07.05.1995 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
@@ -94,9 +94,9 @@ Vom 07.05.1995 (Stand 07.05.2006)
 
 ### Art. 14 Kaution <a id="art-14"></a>
 
-<sup>1</sup> Die Kaution für die Bewilligung zum Personalverleih ist bei der Staatskasse zu hinterlegen.
+<sup>1</sup> Die Kaution für die Bewilligung zum Personalverleih ist bei einer Bank oder Versicherung zu hinterlegen.
 
-<sup>2</sup> Die Staatskasse darf die Kaution nur mit Zustimmung des Arbeitsamtes herausgeben.
+<sup>2</sup> Die Bank oder Versicherung darf die Kaution nur mit Zustimmung des Arbeitsamtes herausgeben.
 
 <sup>3</sup> Die Zustimmung für die Herausgabe der Kaution wird vom Arbeitsamt erteilt, sofern keine Einsprachen erhoben werden und die Voraussetzungen nach Artikel 38 AVV erfüllt sind.
 
@@ -161,3 +161,5 @@ SBE VI/1 38
 | 07.05.2006 | 07.05.2006 | Art. 2 Abs. 3 | aufgehoben | SBE X/1 77 |
 | 07.05.2006 | 07.05.2006 | Art. 13 | totalrevidiert | SBE X/1 77 |
 | 07.05.2006 | 07.05.2006 | Art. 15 | totalrevidiert | SBE X/1 77 |
+| 04.05.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 14 Abs. 2 | geändert | SBE 2014 40 |
