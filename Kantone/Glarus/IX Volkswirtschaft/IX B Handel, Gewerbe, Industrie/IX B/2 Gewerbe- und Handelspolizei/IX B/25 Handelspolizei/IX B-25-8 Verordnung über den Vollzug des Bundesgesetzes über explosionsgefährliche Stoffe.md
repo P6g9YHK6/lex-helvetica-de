@@ -3,16 +3,16 @@ canton: "GL"
 nr: "IX B/25/8"
 title: "Verordnung über den Vollzug des Bundesgesetzes über explosionsgefährliche Stoffe"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.25.8"
-version_date: "2014-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe
+# Verordnung über den Vollzug des Bundesgesetzes über explosionsgefährliche Stoffe
 
-Vom 21.03.2006 (Stand 01.01.2014)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -54,11 +54,9 @@ verordnet:
 
 <sup>3</sup> Gesuche um Abgabe einer Zuverlässigkeitsbescheinigung für den Besuch von Sprengkursen und -prüfungen sind frühzeitig mittels amtlichen Formulars an die Kantonspolizei zu richten, bei der die Formulare bezogen werden können.
 
-## Art. 5 Fachstelle für Brandschutz und Feuerwehr <a id="art-5"></a>
+## Art. 5 Glarnersach <a id="art-5"></a>
 
-<sup>1</sup> Die Glarnersach ist nach Massgabe der Verordnung zum Gesetz über den Brandschutz und die Feuerwehr[^art_5-1] zuständig zur Bewilligung und Überwachung von Verkauf und Lagerung von pyrotechnischen Gegenständen zu Vergnügungszwecken im Sinne von Artikel 44 des Bundesgesetzes über explosionsgefährliche Stoffe. Sie informiert über die erteilten Bewilligungen die betroffenen Gemeinden.
-
-[^art_5-1]: GS [V C/1/3](https://gesetze.gl.ch/data/V-C.1.3/de)
+<sup>1</sup> Die Glarnersach ist zuständig zur Bewilligung und Überwachung von Verkauf und Lagerung von pyrotechnischen Gegenständen zu Vergnügungszwecken im Sinne von Artikel 44 des Sprengstoffgesetzes. Sie informiert über die erteilten Bewilligungen die betroffenen Gemeinden.
 
 ## Art. 6 Inkrafttreten <a id="art-6"></a>
 
