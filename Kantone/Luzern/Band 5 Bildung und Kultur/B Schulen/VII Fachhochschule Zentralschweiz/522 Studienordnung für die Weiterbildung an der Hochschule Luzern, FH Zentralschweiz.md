@@ -3,7 +3,7 @@ canton: "LU"
 nr: "522"
 title: "Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/522"
-version_date: "2013-09-01"
+version_date: "2014-09-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2013-09-04"
 in_force_since: "2001-10-01"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Nr. 522 Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 4. September 2013* (Stand 1. September 2013)
+## vom 4. September 2013* (Stand 1. September 2014)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
@@ -36,11 +36,13 @@ beschliesst:
 
 <sup>2</sup> Die Weiterbildungsangebote sind in der Regel berufsbegleitende Bildungsangebote.
 
-### Anerkennung von Studienleistungen und ausländischen Abschlüssen
+### Anerkennung von Leistungen und ausländischen Abschlüssen
 
-#### Art. 3 <a id="art-3"></a>
+#### Art. 3[^art_3-1] <a id="art-3"></a>
 
-Die Departemente regeln in Studienreglementen die Anerkennung und die Anrechnung bereits erbrachter Studienleistungen an in- und ausländischen Hochschulen und ausländischer Abschlüsse unter Berücksichtigung nationalen und internationalen Rechts sowie die Anerkennung und die Anrechnung von Modulen, die in anderen Departementen der Hochschule Luzern besucht wurden.
+Die Departemente regeln in den Studienreglementen die Anerkennung und die Anrechnung bereits erbrachter Leistungen an in- und ausländischen Hochschulen und ausländischer Abschlüsse unter Berücksichtigung nationalen und internationalen Rechts sowie die Anerkennung und die Anrechnung von Modulen, die in anderen Departementen der Hochschule Luzern besucht wurden.
+
+[^art_3-1]: Fassung gemäss Änderung vom 4. April 2014, in Kraft seit dem 1. September 2014 (G 2014 285).
 
 ### ECTS
 
@@ -221,6 +223,10 @@ Begriff
 
 <sup>2</sup> Die Einsprache im Sinne dieser Ordnung verpflichtet die zuständige Instanz, den angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu entscheiden.
 
+<sup>3</sup> Das Einspracheverfahren findet auf Weiterbildungskurse keine Anwendung.[^art_28-1]
+
+[^art_28-1]: Eingefügt durch Änderung vom 4. April 2014, in Kraft seit dem 1. September 2014 (G 2014 285).
+
 ### Art. 29 <a id="art-29"></a>
 
 Einspracheinstanz
@@ -277,7 +283,9 @@ Verfahrenskosten und Parteientschädigung
 
 <sup>1</sup> Für das Einspracheverfahren werden keine amtlichen Kosten (Spruch- bzw. Schreibgebühr) erhoben.
 
-<sup>2</sup> Eine Parteientschädigung sowie ein unentgeltlicher Rechtsbeistand werden im Einspracheverfahren nicht zugesprochen.
+<sup>2</sup> Eine Parteientschädigung wird im Einspracheverfahren nicht zugesprochen.[^art_37-1]
+
+[^art_37-1]: Fassung gemäss Änderung vom 4. April 2014, in Kraft seit dem 1. September 2014 (G 2014 285).
 
 ## VI. Schlussbestimmungen
 
