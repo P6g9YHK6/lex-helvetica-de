@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII B/1/2"
 title: "Bauverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.2"
-version_date: "2011-07-01"
+version_date: "2014-09-01"
 type: "Dekret"
 adopted: "2011-02-23"
 in_force_since: "2000-09-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bauverordnung
 
-Vom 23.02.2011 (Stand 01.07.2011)
+Vom 23.02.2011 (Stand 01.09.2014)
 
 Der Landrat,
 
@@ -451,7 +451,7 @@ beschliesst:
 
 <sup>2</sup> Die Kommission unterbreitet ihre Beurteilungen der für das Bewilligungsverfahren zuständigen Gemeindebehörde.
 
-<sup>3</sup> Für die Beurteilung von Vorhaben nach Artikel 47 Absatz 2 RBG ist die kantonale Natur- und Heimatschutzkommission zuständig.
+<sup>3</sup> Für die Beurteilung von Gestaltung und Einordnung im Anwendungsbereich von Artikel 47 Absatz 2 RBG ist die kantonale Natur- und Heimatschutzkommission (KNHK) zuständig. Stellungnahmen der KNHK werden nach Massgabe der Natur- und Heimatschutzgesetzgebung durch die zuständige kantonale Fachstelle eingeholt.
 
 #### Art. 69 Energetische Massnahmen <a id="art-69"></a>
 
@@ -652,10 +652,11 @@ SBE XII/1 31
 
 ## Anhänge
 
-- [Anhang 1: Anhang: Erläuterungen und Skizzen zu den Begriffsbestimmungen (Art. 31–63)](https://gesetze.gl.ch/api/annex_document_dictionaries/52)
+- [Anhang 1: Anhang: Erläuterungen und Skizzen zu den Begriffsbestimmungen (Art. 31–63)](https://gesetze.gl.ch/api/annex_document_dictionaries/119)
 
 ## Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 23.02.2011 | 01.07.2011 | Erlass | Erstfassung | SBE XII/1 31 |
+| 25.06.2014 | 01.09.2014 | Art. 68 Abs. 3 | geändert | SBE 2014 51 |
