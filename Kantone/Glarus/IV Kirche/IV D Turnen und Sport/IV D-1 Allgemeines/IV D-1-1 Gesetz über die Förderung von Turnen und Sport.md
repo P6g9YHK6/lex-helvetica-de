@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV D/1/1"
 title: "Gesetz über die Förderung von Turnen und Sport"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-D.1.1"
-version_date: "2011-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1973-05-06"
 in_force_since: "1986-05-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Förderung von Turnen und Sport
 
-Vom 06.05.1973 (Stand 01.01.2011)
+Vom 06.05.1973 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1973)
 
@@ -20,98 +20,69 @@ Vom 06.05.1973 (Stand 01.01.2011)
 
 ### Art. 1 <a id="art-1"></a>
 
-<sup>1</sup> Das Gesetz über die Förderung von Turnen und Sport regelt einerseits den Vollzug des Bundesgesetzes vom 17. März 1972 über die Förderung von Turnen und Sport und anderseits die Beiträge des Kantons an Anlagen für sportliche Ausbildung.
+<sup>1</sup> Dieses Gesetz regelt die Aufgaben von Kanton und Gemeinden sowie den Vollzug des Bundesrechts im Bereich Sport.
 
 ## 2. Organisation
 
-### Art. 2 Organe <a id="art-2"></a>
-
-<sup>1</sup> Der Vollzug wird folgenden Organen übertragen:
-
-- a. dem Regierungsrat;
-- b. dem Departement Bildung und Kultur (Departement);
-- c. der Kommission «Turnen und Sport in der Schule»;
-- d. der Kommission «Jugend und Sport»;
-- e. der Fachstelle Jugend und Sport (Fachstelle).
+### Art. 2 … <a id="art-2"></a>
 
 ### Art. 3 Regierungsrat <a id="art-3"></a>
 
-<sup>1</sup> Dem Regierungsrat steht die Oberaufsicht zu. In seine Befugnis fallen alle daraus erwachsenden Aufgaben.
+<sup>1</sup> Der Regierungsrat entscheidet über Beiträge gemäss Artikel 10 dieses Gesetzes.
 
-<sup>2</sup> Er hat insbesondere folgende Kompetenzen:
+<sup>2</sup> Er wählt die Sportkommission.
 
-- a. Wahl der Kommission «Turnen und Sport in der Schule»;
-- b. Wahl der Kommission «Jugend und Sport»;
-- c. Wahl der Funktionäre der Fachstelle[^art_3-1]
-- d. Festsetzung der Beiträge gemäss Artikel 10.
+<sup>3</sup> Er regelt das Weitere, namentlich die Aufgaben der Fachstelle in einer Verordnung.
 
-[^art_3-1]: Wahlkompetenz s. Personalgesetz (GS [II A/6/1](https://gesetze.gl.ch/data/II-A.6.1/de))
+### Art. 4–5 … <a id="art-4"></a> <a id="art-5"></a>
 
-### Art. 4 Departement Bildung und Kultur <a id="art-4"></a>
+### Art. 6 Sportkommission <a id="art-6"></a>
 
-<sup>1</sup> Den Turnen und Sport beschlagenden Geschäftskreis leitet das Departement. Es überwacht die Tätigkeit der Kommissionen und der Fachstelle.
+<sup>1</sup> Die Sportkommission besteht aus dem Inhaber oder der Inhaberin der zuständigen Fachstelle, einer weiteren Vertretung des Kantons und fünf Vertretungen der Sportverbände.
 
-### Art. 5 Kommission «Turnen und Sport in der Schule» <a id="art-5"></a>
+### Art. 7 Aufgabe der Kommission <a id="art-7"></a>
 
-<sup>1</sup> Die Kommission «Turnen und Sport in der Schule» besteht aus dem Inhaber der Fachstelle als Präsident, zwei Vertretern der Schulgemeinden, zwei Vertretern der Lehrerschaft und je einem Vertreter der gewerblichen und kaufmännischen Berufsfachschule.
+<sup>1</sup> Die Kommission steht dem zuständigen Departement für die Beratung grundsätzlicher Fragen des Sports zur Verfügung.
 
-### Art. 6 Kommission «Jugend und Sport» <a id="art-6"></a>
-
-<sup>1</sup> Die Kommission «Jugend und Sport» besteht aus dem Inhaber der Fachstelle als Präsident, einem weitern Vertreter des Kantons und fünf Vertretern der Sportverbände.
-
-### Art. 7 Aufgabe der beiden Kommissionen <a id="art-7"></a>
-
-<sup>1</sup> Die beiden Kommissionen «Turnen und Sport in der Schule» und «Jugend und Sport» stehen dem Departement für die Beratung grundsätzlicher Fragen von Turnen und Sport zur Verfügung.
-
-<sup>2</sup> Die Kommission «Jugend und Sport» stellt dem Regierungsrat Antrag für die Aufteilung der Sport-Toto-Gelder.
+<sup>2</sup> Sie stellt dem Regierungsrat Antrag über die Verwendung der Gelder des Lotteriefonds.
 
 ### Art. 8 Fachstelle <a id="art-8"></a>
 
-<sup>1</sup> Die Fachstelle ist dem Departement unterstellt. Sie ist für alle Massnahmen auf dem Gebiet von Turnen und Sport zuständig, soweit diese nicht andern Organen übertragen sind.
+<sup>1</sup> Die Fachstelle im zuständigen Departement ist für den Vollzug des Bundesrechts sowie für alle weiteren Massnahmen auf dem Gebiet des Sports zuständig, soweit diese nicht anderen Organen übertragen sind.
 
-<sup>2</sup> Der Leiter amtet auch als Inspektor für «Turnen und Sport in der Schule».
+<sup>2</sup> …
 
 ## 3. Subventionierung von Anlagen für sportliche Ausbildung
 
 ### Art. 9 Beiträge des Kantons <a id="art-9"></a>
 
-<sup>1</sup> Der Kanton leistet Beiträge an die Errichtung und Erweiterung von Anlagen für sportliche Ausbildung, sofern diese Anlagen einem kantonalen oder regionalen Bedürfnis entsprechen und die interessierten Gemeinden und/oder Dritte sich ihrerseits mit angemessenen Beiträgen beteiligen.
+<sup>1</sup> Der Kanton leistet Beiträge an die Errichtung und Erweiterung von Sportanlagen, sofern diese mindestens einem kantonalen Bedürfnis entsprechen und die Gemeinden und/oder Dritte sich mit angemessenen Beiträgen beteiligen.
 
 <sup>2</sup> Der Regierungsrat koordiniert die verschiedenen Bauvorhaben.
 
-<sup>3</sup> Für Bauten, die unter Artikel 137 des Schulgesetzes[^art_9-1] fallen, gelten die diesbezüglichen Bestimmungen.
+<sup>3</sup> …
 
-[^art_9-1]: GS [IV B/1/3](https://gesetze.gl.ch/data/IV-B.1.3/de); Bildungsgesetz vom 6. Mai 2001
+### Art. 10 Höhe der Beiträge <a id="art-10"></a>
 
-### Art. 10 Gesamtkredit; Höhe der Beiträge <a id="art-10"></a>
+<sup>1</sup> …
 
-<sup>1</sup> Der Landrat legt alljährlich im Rahmen des Voranschlages einen der langfristigen Finanzplanung sowie der jeweiligen Finanzlage des Kantons angepassten Gesamtkredit für die vom Kanton zu tätigenden Aufwendungen und Beiträge fest.
+<sup>2</sup> Der Kantonsanteil beträgt je nach der Bedeutung der Anlage und der finanziellen Leistungsfähigkeit privater Empfänger 20–40 Prozent der anerkannten Gesamtkosten; die Kosten für den Landerwerb werden nicht subventioniert.
 
-<sup>2</sup> Die einzelnen Kantonsbeiträge werden vom Regierungsrat festgesetzt. Sie betragen je nach der Bedeutung der Anlage und der finanziellen Leistungsfähigkeit privater Empfänger 20-40 Prozent der anerkannten Gesamtkosten; die Kosten für den Landerwerb werden nicht subventioniert.
+### Art. 11 … <a id="art-11"></a>
 
-### Art. 11 Unterlagen <a id="art-11"></a>
+### Art. 12 Rückerstattung von Beiträgen <a id="art-12"></a>
 
-<sup>1</sup> Mit den Beitragsgesuchen gemäss Artikel 10 sind dem Departement Pläne, Baubeschriebe und Kostenvoranschläge zur Prüfung und Genehmigung durch den Regierungsrat einzureichen.
+<sup>1</sup> Werden subventionierte Turn- und Sportanlagen nicht fachgemäss unterhalten oder vor Ablauf von 20 Jahren seit Beitragsausrichtung teilweise oder ganz ihrem Zwecke entfremdet, so kann der Regierungsrat die ganze oder teilweise Rückerstattung der Beiträge verlangen.
 
-### Art. 12 Rückerstattung der Beiträge <a id="art-12"></a>
-
-<sup>1</sup> Werden subventionierte Turn- und Sportanlagen nicht fachgemäss unterhalten oder vor Ablauf von 20 Jahren seit Ausrichtung der Subvention teilweise oder ganz ihrem Zwecke entfremdet, so kann der Regierungsrat die ganze oder teilweise Rückerstattung der Subventionsbeiträge verlangen.
-
-### Art. 13 Vorschriften des Bundes <a id="art-13"></a>
-
-<sup>1</sup> Im Übrigen gelten die entsprechenden Vorschriften des Bundes.
+### Art. 13 … <a id="art-13"></a>
 
 ## 4. Schlussbestimmungen
 
-### Art. 14 Verordnung des Landrates <a id="art-14"></a>
-
-<sup>1</sup> Der Landrat erlässt auf dem Verordnungswege weitere Bestimmungen über Turnen und Sport[^art_14-1], insbesondere über die Kompetenzen der einzelnen Organe.
-
-[^art_14-1]: GS [IV D/1/2](https://gesetze.gl.ch/data/IV-D.1.2/de)
+### Art. 14 … <a id="art-14"></a>
 
 ### Art. 15 Vollzug; Inkrafttreten <a id="art-15"></a>
 
-<sup>1</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>1</sup> …
 
 <sup>2</sup> Das Gesetz tritt auf den 1. Januar 1974 in Kraft; die Bestimmungen über Subventionierung von Anlagen für sportliche Ausbildung gelten ab 1. Januar 1973.
 
@@ -126,3 +97,32 @@ N 37 2757
 | 04.05.1986 | 04.05.1986 | Art. 9 Abs. 3 | geändert | SBE III/1 28 |
 | 04.05.1986 | 04.05.1986 | Art. 10 Abs. 2 | geändert | SBE III/1 28 |
 | 02.05.2010 | 01.01.2011 | Art. 10 Abs. 2 | geändert | SBE XI/5 339 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 2 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 2 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 2, a. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 2, b. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 2, c. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 2, d. | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 3 | eingefügt | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 4 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 5 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 6 | Sachüberschrift geänd. | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 7 | Sachüberschrift geänd. | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 2 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 8 Abs. 2 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 3 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 10 | Sachüberschrift geänd. | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 10 Abs. 1 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 10 Abs. 2 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 11 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 12 | Sachüberschrift geänd. | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 1 | geändert | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 13 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 14 | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 15 Abs. 1 | aufgehoben | SBE 2014 38 |
