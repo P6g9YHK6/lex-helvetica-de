@@ -4,7 +4,7 @@ nr: "II E/2"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-E.2"
-version_date: "2013-05-05"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2025-05-04"
 in_force_since: "2002-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gemeindegesetz
 
-Vom 03.05.1992 (Stand 05.05.2013)
+Vom 03.05.1992 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -50,7 +50,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden und die Zweckverbände erfüllen die Aufgaben, die ihnen durch Verfassung und Gesetz übertragen werden, sowie die Aufgaben, die sie von sich aus im öffentlichen Interesse wahrnehmen.
 
-<sup>2</sup> Sie besorgen namentlich alle örtlichen Angelegenheiten, für die weder der Bund noch der Kanton zuständig sind.
+<sup>2</sup> Sie besorgen namentlich alle örtlichen Angelegenheiten, für die weder der Bund noch der Kanton ausschliesslich zuständig sind.
 
 ### Art. 6 Zusammenarbeit <a id="art-6"></a>
 
@@ -91,7 +91,7 @@ beschliesst:
 
 ### Art. 10 Wirkung einer Vereinigung oder Aufteilung <a id="art-10"></a>
 
-<sup>1</sup> Die durch Vereinigung entstehende Gemeinde tritt in die Rechtsverhältnisse der bisherigen Gemeinden ein; sie erwirbt insbesondere deren Vermögen und Verbindlichkeiten. Die Vereinbarung über die Vereinigung bestimmt den Namen und das Wappen der neuen Gemeinde.
+<sup>1</sup> Die durch Vereinigung entstehende Gemeinde tritt in die Rechtsverhältnisse der bisherigen Gemeinden ein. Die Vereinbarung über die Vereinigung bestimmt den Namen und das Wappen der neuen Gemeinde.
 
 <sup>2</sup> …
 
@@ -109,7 +109,7 @@ beschliesst:
 
 ### Art. 12 Gemeindegrenzen <a id="art-12"></a>
 
-<sup>1</sup> Benachbarte Gemeinden können mit Zustimmung ihrer Stimmberechtigten eine Grenzbereinigung oder andere Grenzänderung vereinbaren. Diese bedarf der Genehmigung des Landrates.
+<sup>1</sup> Benachbarte Gemeinden können mit Zustimmung ihrer Stimmberechtigten eine Grenzbereinigung oder eine Grenzänderung vereinbaren. Die Grenzbereinigung bedarf der Genehmigung des Regierungsrates, die Grenzänderung der Genehmigung des Landrates.
 
 <sup>2</sup> Die Grenzänderung ist für Kirchgemeinden verbindlich, soweit deren Gebiet durch das Gebiet der Gemeinde bestimmt ist.
 
@@ -137,21 +137,7 @@ beschliesst:
 
 ## 2. Gemeindearten
 
-### Art. 15 Ortsgemeinde <a id="art-15"></a>
-
-<sup>1</sup> Die Gemeinde umfasst alle im Gemeindegebiet wohnhaften Personen.
-
-<sup>2</sup> Sie besorgt sämtliche örtlichen Angelegenheiten, für die weder der Bund noch der Kanton noch eine andere Gemeindeart zuständig ist.
-
-### Art. 16–18 … <a id="art-16"></a> <a id="art-17"></a> <a id="art-18"></a>
-
-### Art. 19 Kirchgemeinde <a id="art-19"></a>
-
-<sup>1</sup> Die Kirchgemeinde umfasst die im Kirchgemeindegebiet wohnhaften Angehörigen der betreffenden Landeskirche.
-
-<sup>2</sup> Sie besorgt in den Schranken des staatlichen Rechts nach der Verfassung und den anderen Bestimmungen ihrer Kirche die Angelegenheiten ihrer Konfession für das Kirchgemeindegebiet.
-
-<sup>3</sup> Für die kommunalen Organisationen anderer Religionsgemeinschaften, die als öffentlich-rechtliche Körperschaften anerkannt sind, gelten die Vorschriften über die Kirchgemeinden sinngemäss.
+### Art. 15–19 … <a id="art-15"></a> <a id="art-16"></a> <a id="art-17"></a> <a id="art-18"></a> <a id="art-19"></a>
 
 ### Art. 20 Geltung des Gesetzes für die Kirchgemeinden <a id="art-20"></a>
 
@@ -171,17 +157,7 @@ beschliesst:
 
 ### 3.1. Grundlagen
 
-#### Art. 21 Allgemeine Voraussetzungen <a id="art-21"></a>
-
-<sup>1</sup> In Gemeindeangelegenheiten sind alle Schweizer und Schweizerinnen stimmberechtigt, die in der Gemeinde wohnhaft sind und das 16. Altersjahr zurückgelegt haben. Der Inhalt des Stimmrechts richtet sich nach Artikel 57 Absatz 2 der Kantonsverfassung.
-
-<sup>2</sup> Ausgeschlossen vom Stimmrecht ist, wer wegen geistiger Behinderung oder psychischer Störung unter umfassender Beistandschaft steht.
-
-#### Art. 22 … <a id="art-22"></a>
-
-#### Art. 23 Stimmrecht in der Kirchgemeinde <a id="art-23"></a>
-
-<sup>1</sup> Das Stimmrecht in kirchlichen Angelegenheiten richtet sich nach der Kirchenverfassung.
+#### Art. 21–23 … <a id="art-21"></a> <a id="art-22"></a> <a id="art-23"></a>
 
 #### Art. 24 Stimmregister <a id="art-24"></a>
 
@@ -660,11 +636,9 @@ beschliesst:
 
 <sup>1</sup> Behördenmitglieder, öffentliche Bedienstete sowie mit öffentlichen Aufgaben beauftragte private Personen sind zu gewissenhafter Amtsführung verpflichtet.
 
-#### Art. 74 Amtsdauer; Rücktritt und Kündigung <a id="art-74"></a>
+#### Art. 74 Rücktritt vom Behördenamt <a id="art-74"></a>
 
-<sup>1</sup> Die Amtsdauer für die Behördenmitglieder beträgt vier Jahre.
-
-<sup>2</sup> Sie nimmt ihren Anfang jeweils am 1. Juli.
+<sup>1–2</sup> …
 
 <sup>3</sup> Ein Behördenmitglied soll während der Amtsdauer nur mit einer Ankündigung von mindestens drei Monaten zurücktreten, es sei denn, dass ihm die weitere Tätigkeit im Amt nicht mehr zugemutet werden kann.
 
@@ -801,7 +775,7 @@ beschliesst:
 
 <sup>1</sup> Der Vorsteherschaft obliegt im Weiteren:
 
-- a. Erlasse, Beschlüsse, Verträge oder Urteile durch Anordnungen oder durch Weisungen an die Verwaltung zu vollziehen;
+- a. Erlasse, Beschlüsse, Verträge oder Urteile durch Anordnungen oder durch Weisungen an die Verwaltung zu vollziehen, soweit dafür nicht andere Organe zuständig sind;
 - b. die Verwaltung, die Anstalten und Betriebe der Gemeinde oder des Zweckverbandes zu organisieren, zu führen und zu beaufsichtigen;
 - c. die Angestellten oder Lehrpersonen der Körperschaft anzustellen, soweit nicht nach der kantonalen Gesetzgebung oder der Gemeindeordnung eine andere Instanz zuständig ist, und alle Stellenbeschriebe zu erlassen;
 - d. für bestimmte Verwaltungsbereiche oder einzelne Geschäfte Kommissionen zu bestellen;
@@ -823,7 +797,9 @@ beschliesst:
 
 <sup>1</sup> Die Vorsteherschaft kann, um die Entscheide der Stimmberechtigten und ihre eigenen Entscheide durchzusetzen, nach den Artikeln 127-131 Verwaltungsrechtspflegegesetz Zwangsmittel einsetzen.
 
-<sup>2</sup> Wo kantonale Gesetze oder Gemeindeerlasse der Stimmberechtigten für Übertretungen des Gemeinderechts Bussen vorsehen, kann die Vorsteherschaft selbst eine Ordnungsbusse bis 1000 Franken ausfällen oder ihre Kontrollorgane ermächtigen, bei bestimmten geringfügigen Übertretungen eine Ordnungsbusse bis 1000 Franken aufzuerlegen. Anerkennt die betroffene Person die strafbare Handlung nicht oder ist sie mit dem Ordnungsbussenverfahren nicht einverstanden, erstattet die Vorsteherschaft eine Anzeige bei den Strafverfolgungsbehörden.
+<sup>2</sup> Der Gemeinderat kann die kommunalen Kontrollorgane hinsichtlich der Übertretungstatbestände des Gemeinderechts ermächtigen, im Einverständnis mit der fehlbaren Person auf der Stelle eine Ordnungsbusse zu erheben. Er bestimmt die Übertretungen, die durch Ordnungsbussen zu ahnden sind, legt den Bussenbetrag fest und regelt das Verfahren.
+
+<sup>3</sup> Anerkennt die betroffene Person die Widerhandlung nicht oder ist sie mit dem Ordnungsbussenverfahren nicht einverstanden, erfolgt Anzeige bei den Strafverfolgungsbehörden. Die Höchstgrenze der Ordnungsbussen beträgt 1000 Franken.
 
 #### Art. 90 Präsident oder Präsidentin <a id="art-90"></a>
 
@@ -862,9 +838,11 @@ beschliesst:
 
 ### 5.3. Ausschüsse und Kommissionen
 
-#### Art. 93 Ausschüsse und Kommissionen der Vorsteherschaft <a id="art-93"></a>
+#### Art. 93 Delegationen <a id="art-93"></a>
 
 <sup>1</sup> Die Vorsteherschaft kann aufgrund eines kantonalen Gesetzes oder aufgrund der Gemeindeordnung oder des Organisationsstatuts des Zweckverbands in einzelnen Aufgabenbereichen Entscheidungsbefugnisse oder Befugnisse zur Leitung und Aufsicht über die Verwaltung einem Ausschuss oder einer ständigen Kommission übertragen. Einer solchen Kommission muss mindestens ein Mitglied der Vorsteherschaft angehören.
+
+<sup>2</sup> Die Vorsteherschaft kann auf dieser Grundlage in einzelnen Aufgabenbereichen auch Entscheidungsbefugnisse auf eine Verwaltungseinheit übertragen.
 
 #### Art. 94 Schulkommission <a id="art-94"></a>
 
@@ -1248,7 +1226,7 @@ beschliesst:
 
 <sup>1</sup> Der Aufsicht des Kantons unterliegen die Beschlüsse der Stimmberechtigten und die gesamte Tätigkeit der Behörden und der Verwaltung der kommunalen Körperschaften, Anstalten und Betriebe.
 
-<sup>2</sup> Der Regierungsrat und die ihm unterstellten kantonalen Behörden prüfen nur die Rechtmässigkeit von Verfügungen, Beschlüssen und Erlassen, soweit die Gesetzgebung nichts anderes bestimmt.
+<sup>2</sup> …
 
 ### Art. 140 Aufsichtsmassnahmen <a id="art-140"></a>
 
@@ -1516,3 +1494,20 @@ SBE V/3 134
 | 06.05.2012 | 01.01.2013 | Art. 21 Abs. 2 | geändert | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 77 Abs. 2 | geändert | SBE XII/4 282 |
 | 05.05.2013 | 05.05.2013 | Art. 34 Abs. 2 | geändert | SBE 2013 21 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 2 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 15 | aufgehoben | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 19 | aufgehoben | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 21 | aufgehoben | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 23 | aufgehoben | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 74 | Sachüberschrift geänd. | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 74 Abs. 1 | aufgehoben | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 74 Abs. 2 | aufgehoben | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 88 Abs. 1, a. | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 93 | Sachüberschrift geänd. | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 93 Abs. 1 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 93 Abs. 2 | eingefügt | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 139 Abs. 2 | aufgehoben | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 89 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 89 Abs. 3 | eingefügt | SBE 2014 41 |
