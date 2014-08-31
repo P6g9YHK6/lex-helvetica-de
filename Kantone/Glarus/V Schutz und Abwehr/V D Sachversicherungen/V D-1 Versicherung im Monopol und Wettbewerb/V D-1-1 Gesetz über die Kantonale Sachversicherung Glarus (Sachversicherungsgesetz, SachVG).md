@@ -4,7 +4,7 @@ nr: "V D/1/1"
 title: "Gesetz über die Kantonale Sachversicherung Glarus"
 short: "Sachversicherungsgesetz, SachVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-D.1.1"
-version_date: "2011-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sachversicherungsgesetz, SachVG)
 
-Vom 02.05.2010 (Stand 01.01.2011)
+Vom 02.05.2010 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -38,14 +38,12 @@ beschliesst:
 - a. Versicherung von Gebäuden im Monopol gegen Feuer- und Elementarschäden nach den Vorschriften dieses Gesetzes;
 - b. Versicherung von Sachen und nicht vom Monopol erfassten Gebäuden im Wettbewerb gegen Feuer- und Elementarschäden sowie andere Gefahren nach den Vorschriften dieses Gesetzes;
 - c. Führung des Kulturschadenfonds nach den Vorschriften dieses Gesetzes;
-- d. Führung der Fachstelle für Brandschutz und Feuerwehr nach den Vorschriften des Brandschutzgesetzes[^art_2-1] sowie Einzug der Brandschutzabgabe;
+- d. Führung des Bereichs Prävention (Schadenverhütung) und Intervention (Schadenbekämpfung);
 - e. Förderung und Unterstützung von präventiven Massnahmen gegen Feuer- und Elementarschäden sowie andere Gefahren.
 
 <sup>2</sup> Die Versicherungsbereiche erfüllen ihre Aufgaben jeweils selbsttragend und beachten die anerkannten versicherungstechnischen Grundsätze und Regeln des Risikomanagements; sie betreiben eine der Grösse angepasste Risikopolitik.
 
 <sup>3</sup> Die Glarnersach haftet für ihre Verbindlichkeiten ausschliesslich mit ihrem Vermögen.
-
-[^art_2-1]: GS [V C/1/1](https://gesetze.gl.ch/data/V-C.1.1/de)
 
 ### Art. 3 Beteiligungen und Zusammenarbeit <a id="art-3"></a>
 
@@ -634,3 +632,4 @@ SBE XI/7 441
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 02.05.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/7 441 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1, d. | geändert | SBE 2014 41 |

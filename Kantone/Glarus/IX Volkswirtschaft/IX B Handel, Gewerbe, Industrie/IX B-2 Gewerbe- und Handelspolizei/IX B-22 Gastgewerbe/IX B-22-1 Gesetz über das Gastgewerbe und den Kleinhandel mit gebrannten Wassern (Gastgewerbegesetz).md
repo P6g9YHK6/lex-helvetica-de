@@ -4,7 +4,7 @@ nr: "IX B/22/1"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 short: "Gastgewerbegesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.22.1"
-version_date: "2013-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2022-05-01"
 in_force_since: "1999-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gastgewerbegesetz)
 
-Vom 03.05.1998 (Stand 01.01.2013)
+Vom 03.05.1998 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 3. Mai 1998)
 
@@ -72,7 +72,7 @@ Vom 03.05.1998 (Stand 01.01.2013)
 
 <sup>1</sup> Der Gemeinderat ist für die Erteilung und den Entzug der Bewilligung zuständig.
 
-<sup>2</sup> Er holt vor der Erteilung die Stellungnahmen der glarnerischen Fachstelle für Brandschutz und Feuerwehr (KSV) sowie der für die Lebensmittelkontrolle und der für Gesundheitsförderung und Prävention zuständigen Verwaltungsbehörde ein.
+<sup>2</sup> Er holt vor der Erteilung die Stellungnahmen der Glarnersach sowie der für die Lebensmittelkontrolle und der Gesundheitsförderung und Prävention zuständigen Verwaltungsbehörde ein.
 
 #### Art. 8 Bewilligung <a id="art-8"></a>
 
@@ -268,3 +268,4 @@ SBE VII/1 42
 | 02.05.2010 | 02.05.2010 | Art. 10 Abs. 1, a. | geändert | SBE XI/5 324 |
 | 02.05.2010 | 01.07.2011 | Art. 25 Abs. 3 | eingefügt | SBE XI/5 382 |
 | 06.05.2012 | 01.01.2013 | Art. 9 Abs. 1, a. | geändert | SBE XII/4 282 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 2 | geändert | SBE 2014 41 |

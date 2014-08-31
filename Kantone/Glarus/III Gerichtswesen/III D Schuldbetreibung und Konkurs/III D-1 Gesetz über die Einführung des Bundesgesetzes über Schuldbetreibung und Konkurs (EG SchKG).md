@@ -4,7 +4,7 @@ nr: "III D/1"
 title: "Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 short: "EG SchKG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-D.1"
-version_date: "2011-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1997-05-04"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG SchKG)
 
-Vom 04.05.1997 (Stand 01.01.2011)
+Vom 04.05.1997 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1997)
 
@@ -45,7 +45,7 @@ Vom 04.05.1997 (Stand 01.01.2011)
 
 <sup>1</sup> Das Betreibungs- und Konkursamt bildet einen Teil der kantonalen Verwaltung und ist in das vom Regierungsrat bezeichnete Departement eingegliedert.
 
-<sup>2</sup> Der Regierungsrat erlässt über die Organisation und die Geschäftsführung des Betreibungs- und Konkursamtes eine Verordnung, in welcher namentlich auch die Unterschriftsberechtigung geregelt ist.
+<sup>2</sup> …
 
 ### Art. 5 Bearbeitung durch Private <a id="art-5"></a>
 
@@ -55,15 +55,9 @@ Vom 04.05.1997 (Stand 01.01.2011)
 
 <sup>3</sup> Das ernennende Organ hat in der Regel den Nachweis einer Berufshaftpflichtversicherung mit genügender Deckung zu verlangen.
 
-<sup>4</sup> Wird der Kanton für Schäden, welche Private oder private Firmen verursacht haben, haftbar gemacht, so kann er nach Massgabe des Staatshaftungsgesetzes[^art_5-1] auf jene Rückgriff nehmen.
+<sup>4</sup> …
 
-[^art_5-1]: GS [II F/2](https://gesetze.gl.ch/data/II-F.2/de)
-
-### Art. 6 Rechnungswesen <a id="art-6"></a>
-
-<sup>1</sup> Die nach Massgabe des Bundesrechtes zu beziehenden Gebühren fallen an den Kanton.
-
-<sup>2–3</sup> …
+### Art. 6 … <a id="art-6"></a>
 
 ### Art. 7 Depositenanstalt <a id="art-7"></a>
 
@@ -79,7 +73,7 @@ Vom 04.05.1997 (Stand 01.01.2011)
 
 ### Art. 9 Aufsichtsbehörde <a id="art-9"></a>
 
-<sup>1</sup> Einzige kantonale Aufsichtsbehörde ist das zuständige Departement. Es hat die administrative, fachliche und organisatorische Aufsicht über das Betreibungs- und Konkursamt und führt die Disziplinarverfahren.
+<sup>1</sup> Der Regierungsrat bezeichnet das für das Betreibungs- und Konkurswesen zuständige Departement. Er kann die administrative, fachliche und organisatorische Aufsicht auf eine dem Departement nachgeordneten Verwaltungsbehörde übertragen.
 
 <sup>2</sup> Über Beschwerden im Sinne von Artikel 17 SchKG entscheidet in erster Instanz das Kantonsgerichtspräsidium. Über Beschwerden gemäss Artikel 18 SchKG entscheidet in zweiter Instanz das Obergericht.
 
@@ -159,3 +153,7 @@ SBE VI/5 413
 | 02.05.2010 | 01.01.2011 | Art. 10 Abs. 2 | geändert | SBE XI/6 420 |
 | 02.05.2010 | 01.01.2011 | Titel 4. | aufgehoben | SBE XI/6 420 |
 | 02.05.2010 | 01.01.2011 | Art. 13 | aufgehoben | SBE XI/6 420 |
+| 04.05.2014 | 01.09.2014 | Art. 4 Abs. 2 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 4 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 6 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 41 |

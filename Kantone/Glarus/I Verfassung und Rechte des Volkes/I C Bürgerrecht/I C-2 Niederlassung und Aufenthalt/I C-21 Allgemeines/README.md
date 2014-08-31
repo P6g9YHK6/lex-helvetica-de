@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [I C/21/2](I%20C-21-2%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Harmonisierung%20der%20Einwohnerregister%20und%20anderer%E2%80%A6.md) | Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister | Einführungsgesetz zum Registerharmonisierungsgesetz, EG RHG | 1994-07-01 | 2009-05-03 |
+| [I C/21/2](I%20C-21-2%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Harmonisierung%20der%20Einwohnerregister%20und%20anderer%E2%80%A6.md) | Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister | Einführungsgesetz zum Registerharmonisierungsgesetz, EG RHG | 1994-07-01 | 2014-09-01 ([GL SBE 2014 41](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/121/pdf_file)) |
