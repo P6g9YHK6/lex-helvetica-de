@@ -22,7 +22,7 @@
 | [211.501](211.501%20Standeskommissionsbeschluss%20%C3%BCber%20Geb%C3%BChren%20beim%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Standeskommissionsbeschluss über Gebühren beim Erwerb von Grundstücken durch Personen im Ausland |  | 2003-07-01 | 2003-07-01 |
 | [211.600](211.600%20Geodatengesetz%20%28GeoDG%29.md) | Geodatengesetz | GeoDG | 2003-03-27 | 2011-07-01 |
 | [211.601](211.601%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Geodaten%20und%20Geodienste.md) | Standeskommissionsbeschluss über die Gebühren für Geodaten und Geodienste |  | 2011-07-01 | 2011-07-01 |
-| [211.620](211.620%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28VGB%29.md) | Verordnung über das Grundbuch | VGB | 2005-10-31 | 2007-01-01 |
+| [211.620](211.620%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28VGB%29.md) | Verordnung über das Grundbuch | VGB | 2005-10-31 | 2014-09-01 |
 | [211.640](211.640%20Verordnung%20%C3%BCber%20das%20Alpregister%20im%20Grundbuch.md) | Verordnung über das Alpregister im Grundbuch |  | 2004-11-22 | 2004-11-22 |
 | [211.701](211.701%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Stiftungsaufsicht%20%28StKB%20Stiftungsaufsicht%29.md) | Standeskommissionsbeschluss über die Stiftungsaufsicht | StKB Stiftungsaufsicht | 2003-07-01 | 2003-07-01 |
 | [211.901](211.901%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20betreffend%E2%80%A6.md) | Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen |  | 1941-03-24 | 1941-03-24 |
