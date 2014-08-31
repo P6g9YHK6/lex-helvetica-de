@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V A/11/2"
 title: "Polizeiverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.2"
-version_date: "2012-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2008-04-29"
 in_force_since: "2002-10-29"
@@ -12,13 +12,13 @@ source_format: "lexwork"
 
 # Polizeiverordnung
 
-Vom 29.04.2008 (Stand 01.01.2012)
+Vom 29.04.2008 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 45 des Polizeigesetzes vom 7. Mai 2007,[^preamble-1]
+gestützt auf Artikel 45 des Polizeigesetzes vom 7. Mai 2007[^preamble-1],
 
-beschliesst:
+verordnet:
 
 [^preamble-1]: GS [V A/11/1](https://gesetze.gl.ch/data/V-A.11.1/de)
 
@@ -163,7 +163,7 @@ beschliesst:
 
 ### Art. 19 Rückererstattung von Ausbildungskosten <a id="art-19"></a>
 
-<sup>1</sup> Polizeiaspiranten haben sich für vier Jahre bei der Kantonspolizei zu verpflichten. Bei einem vorzeitigen Austritt aus dem Polizeikorps sind die Ausbildungskosten anteilsmässig zurückzuerstatten. Vor Beginn der Polizeischule sind entsprechende Vereinbarungen abzuschliessen.
+<sup>1</sup> Polizeiaspiranten verpflichten sich nach erfolgreichem Abschluss der Polizeiausbildung für drei Jahre bei der Kantonspolizei. Bei Abbruch oder Nichtbestehen der Polizeiausbildung oder einem vorzeitigen Austritt aus dem Polizeikorps sind die Ausbildungskosten anteilsmässig zurückzuerstatten. Vor Beginn der Polizeischule sind entsprechende Vereinbarungen abzuschliessen.
 
 <sup>2</sup> Kommt es zu keiner definitiven Anstellung des Polizeiaspiranten, insbesondere weil die Ausbildung abgebrochen oder nicht erfolgreich abgeschlossen wurde, werden die entstandenen Ausbildungskosten zurückgefordert.
 
@@ -241,13 +241,27 @@ beschliesst:
 
 <sup>1</sup> Zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gestützt auf das Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs ist die Kantonspolizei zuständig.
 
-<sup>2</sup> Die Überwachungsanordnung ist dem Kantonsgerichtspräsidenten innert 24 Stunden zur Genehmigung zu unterbreiten.
+<sup>2</sup> Die Überwachungsanordnung ist dem Zwangsmassnahmengericht innert 24 Stunden zur Genehmigung zu unterbreiten.
 
 ### Art. 31 Auflagen <a id="art-31"></a>
 
 <sup>1</sup> Die Kantonspolizei kann im Rahmen der Erfüllung ihrer gesetzlichen Aufgaben, für die Durchführung von Veranstaltungen sowie die Erteilung von Bewilligungen Auflagen machen.
 
-## 7. Zusammenarbeit mit Ortsgemeinden
+### Art. 31a Amtsgeheimnis <a id="art-31a"></a>
+
+<sup>1</sup> Zuständig für die Entbindung vom Amtsgeheimnis im Sinne von Artikel 320 Absatz 2 StGB ist der Polizeikommandant.
+
+### Art. 31b Interkantonale Hilfeleistung <a id="art-31b"></a>
+
+<sup>1</sup> Zuständige Behörde gemäss Artikel 2 der interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit ist der Regierungsrat.
+
+<sup>2</sup> Bei gemeinsamen Kontrollen verkehrs- und kriminalpolizeilicher Art entscheidet der Polizeikommandant über die gegenseitige Hilfeleistung. Dieser ist auch zuständig für die dringliche Hilfeleistung nach Absatz 1.
+
+### Art. 31c Private Sicherheitsdienstleister <a id="art-31c"></a>
+
+<sup>1</sup> Die Kantonspolizei ist die zuständige Verwaltungsbehörde gemäss Artikel 42 des Polizeigesetzes.
+
+## 7. Zusammenarbeit mit Gemeinden
 
 ### Art. 32 <a id="art-32"></a>
 
@@ -336,3 +350,10 @@ SBE X/7 458
 | 29.04.2008 | 01.05.2008 | Erlass | Erstfassung | SBE X/7 458 |
 | 07.07.2011 | 01.07.2011 | Art. 35a | eingefügt | SBE XII/3 164 |
 | 29.11.2011 | 01.01.2012 | Art. 8 Abs. 3 | geändert | SBE XII/3 218 |
+| 03.07.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 19 Abs. 1 | geändert | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 30 Abs. 2 | geändert | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 31a | eingefügt | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 31b | eingefügt | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 31c | eingefügt | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Titel 7. | geändert | SBE 2014 57 |
