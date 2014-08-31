@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2014-04-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.04.2014)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -50,7 +50,7 @@ verordnet:
 
 #### Art. 4 Berechtigung zur Antragstellung <a id="art-4"></a>
 
-<sup>1</sup> Antragsberechtigt sind die Mitglieder des Regierungsrates sowie, für die Geschäfte der Staatskanzlei, der Ratsschreiber oder die Ratsschreiberin.
+<sup>1</sup> Antragsberechtigt sind die Mitglieder des Regierungsrates, der Ratsschreiber oder die Ratsschreiberin für die Geschäfte der Staatskanzlei und die Finanzkontrolle nach Massgabe des Finanzhaushaltgesetzes.
 
 <sup>2</sup> Der Regierungsrat kann weitere Antragsberechtigungen erteilen. Er kann namentlich interdepartementale Arbeitsgruppen beauftragen, Anträge direkt zu Handen des Regierungsrates einzureichen.
 
@@ -60,7 +60,7 @@ verordnet:
 
 <sup>2</sup> Bei Geschäften von grösserer finanzieller Tragweite und bei Wahlgeschäften reichen das Departement Finanzen und Gesundheit bzw. der Personaldienst Mitberichte ein. Die antragstellende Verwaltungseinheit stellt der mitberichterstattenden Verwaltungseinheit den Antrag rechtzeitig vor der Regierungssitzung, an welcher das Geschäft behandelt werden soll, zur Erstellung des Mitberichtes zu. Der Regierungsrat kann das Mitberichtverfahren auf weitere Geschäfte ausdehnen.
 
-<sup>3</sup> Der Regierungsrat entscheidet über die Durchführung von externen Vernehmlassungen und deren Modalitäten.
+<sup>3</sup> Der Regierungsrat entscheidet über die Durchführung von externen Vernehmlassungen und deren Modalitäten. Er kann anordnen, dass die verwaltungsinterne Konsultation und die externe Vernehmlassung miteinander verbunden werden.
 
 #### Art. 6 Vorprüfung von Erlassen; Gesetzgebungstechnik <a id="art-6"></a>
 
@@ -211,6 +211,10 @@ verordnet:
 
 <sup>2</sup> Die den Departementen und der Staatskanzlei zugehörigen Verwaltungseinheiten sind im Anhang II aufgeführt, welcher integrierender Bestandteil dieser Verordnung ist. Er nennt auch die den Departementen und der Staatskanzlei administrativ zugewiesenen Verwaltungseinheiten, Verwaltungskommissionen und Aufgabenträger ausserhalb der Verwaltung mit juristischer Persönlichkeit des öffentlichen Rechts.
 
+### Art. 24a Anpassung der Anhänge <a id="art-24a"></a>
+
+<sup>1</sup> Werden dem Regierungsrat Rechtsänderungen unterbreitet, welche die Zuordnung von Aufgabenbereichen oder die Detailorganisation der Verwaltung unmittelbar betreffen, muss die Vorlage auch die entsprechenden Anpassungen der Anhänge zu dieser Verordnung beinhalten.
+
 ### Art. 25 Zuständigkeiten der Verwaltungseinheiten <a id="art-25"></a>
 
 <sup>1</sup> Die einzelnen Zuständigkeiten der Verwaltungseinheiten zur abschliessenden Erledigung von Geschäften ergeben sich aus der Spezialgesetzgebung.
@@ -326,8 +330,8 @@ verordnet:
 - m. Beglaubigungen und Apostillen,
 - n. …
 - o. Nutzung des Rathauses und des Rathausplatzes zu privaten Zwecken,
-- p. Weibeldienst und Postdienst,
-- q. Telefonie, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte,
+- p. Weibeldienst, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte, Postdienst,
+- q. Telefonie (Budget/Rechnung), Telefonzentrale,
 - r. Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps.
 
 ### Art. A1-2 Departement Finanzen und Gesundheit
@@ -344,6 +348,7 @@ verordnet:
 - h. Finanzausgleich,
 - i. Personalwesen,
 - k. Informatik,
+- k1. Telefonie (Beschaffung und technischer Support),
 - l. Steuerwesen (ohne Motorfahrzeug- und Wasserfahrzeugsteuer),
 - m. Gesundheitsförderung und Prävention,
 - n. Gesundheitsversorgung einschliesslich Spitalwesen und Spitex,
@@ -434,7 +439,7 @@ verordnet:
 - b. Strassenverkehr und Motorfahrzeugsteuer,
 - c. Binnenschifffahrt und Besteuerung Wasserfahrzeuge,
 - d. Militärverwaltung,
-- e. Bevölkerungs- und Zivilschutz,
+- e. Aufsicht Bevölkerungsschutz, Zivilschutz,
 - f. Brandschutz und Feuerwehr,
 - g. Gewerbepolizei (ohne Konsumkredit),
 - h. Messwesen,
@@ -468,7 +473,7 @@ verordnet:
   - 0.7. Gesetzessammlung
   - 0.8. Weibeldienst
   - 0.9. Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-  - 0.10. Gleichstellungskommission und Schlichtungsstelle gemäss Gleichstellungsgesetz (administrativ zugewiesen)
+  - 0.10. Gleichstellungskommission und Schlichtungsstelle gemäss Gleichstellungsgesetz (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
   - 0.11. Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 
 ### Art. A2-2 Departement Finanzen und Gesundheit
@@ -484,13 +489,13 @@ verordnet:
   - 0.2. Anlauf- und Meldestelle (administrativ zugewiesen)
   - 1. Abteilung Informatik
 - c. Hauptabteilung Steuern
-  - 1. Abteilung Einschätzung natürliche Personen
-  - 2. Abteilung Einschätzung juristische Personen
+  - 1. Abteilung natürliche Personen
+  - 2. Abteilung juristische Personen
   - 3. Abteilung Verrechnungssteuer
   - 4. Abteilung Spezialsteuern
-  - 5. Abteilung Sekretariat und Steuerbezug
+  - 5. Abteilung Zentrale Dienste
   - 5.1. Quellensteuer
-  - 5.2. Durchführungsstelle Prämienverbilligung
+  - 5.2. Prämienverbilligung
 - d. Hauptabteilung Gesundheit
   - 0.1. Gesundheitspolizei
   - 0.2. Gesundheitsversorgung
@@ -498,7 +503,7 @@ verordnet:
   - 0.4. …
   - 0.5. Lebensmittelkontrolle
   - 0.6. Kantonstierärztlicher Dienst
-- e. Kantonsspital (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+- e. …
 
 ### Art. A2-3 Departement Bildung und Kultur
 
@@ -525,7 +530,7 @@ verordnet:
   - 0.3. Fach-/Fachhochschulen, Universitäten
   - 1. Kantonsschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
   - 2. Berufsmaturitätskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-  - 3. Gewerbliche Berufsschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  - 3. Gewerblich-industrielle Berufsfachschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
   - 4. Pflegeschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
   - 5. Schulisches Zusatzangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 - d. Hauptabteilung Kultur
@@ -599,7 +604,7 @@ verordnet:
   - 3.4. Kantonale Alpkommission
   - 4. Abteilung Grundbuchamt
 - c. Hauptabteilung Soziales
-  - 0.1. Kantonales Sozialamt
+  - 0.1. Zentrale Dienste
   - 0.2. Heimfragen
   - 0.3. Asylwesen
   - 0.4. Kommission für Behindertenbauten
@@ -613,11 +618,11 @@ verordnet:
   - 2.4. strafrechtliche Mandate
   - 2.5. zivilrechtliche Mandate
   - 2.6. Pflegekinder
-- d. Ausgleichkasse (administrativ zugewiesen)
-  - 1. Abteilung Invalidenversicherung
-  - 2. Abteilung Beiträge/FAK
-  - 3. Abteilung Leistungen
-  - 4. Abteilung zentrale Dienste
+- d. Sozialversicherungen Glarus (gemäss Art. 25 Abs. 3 RVOG administrativ zugewiesen)
+  - 1. Ausgleichskasse/Familienausgleichskasse
+  - 2. IV-Stelle
+  - 3. …
+  - 4. Zentrale Dienste
 
 ### Art. A2-6 Departement Sicherheit und Justiz
 
@@ -685,3 +690,23 @@ SBE IX/6 318
 | 23.12.2013 | 01.01.2014 | Art. A2-2 Abs. 1, d., 0.4. | aufgehoben | SBE 2014 01 |
 | 11.03.2014 | 01.04.2014 | Art. A2-4 Abs. 1, b., 0.3. | aufgehoben | SBE 2014 08 |
 | 11.03.2014 | 01.04.2014 | Art. A2-4 Abs. 1, c., 2.3. | eingefügt | SBE 2014 08 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 3 | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. 24a | eingefügt | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A1-1 Abs. 1, p. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A1-1 Abs. 1, q. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A1-2 Abs. 1, k1. | eingefügt | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A1-6 Abs. 1, e. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-1 Abs. 1, a., 0.10. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-2 Abs. 1, c., 1. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-2 Abs. 1, c., 2. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-2 Abs. 1, c., 5. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-2 Abs. 1, c., 5.2. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-2 Abs. 1, e. | aufgehoben | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-3 Abs. 1, c., 3. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, c., 0.1. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, d. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, d., 1. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, d., 2. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, d., 3. | aufgehoben | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, d., 4. | geändert | SBE 2014 22 |
