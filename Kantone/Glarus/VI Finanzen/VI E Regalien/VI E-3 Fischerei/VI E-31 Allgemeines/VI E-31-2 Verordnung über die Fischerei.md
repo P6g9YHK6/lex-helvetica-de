@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/31/2"
 title: "Verordnung über die Fischerei"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.2"
-version_date: "2011-01-01"
+version_date: "2014-09-01"
 type: "Dekret"
 adopted: "1997-11-12"
 in_force_since: "2003-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Fischerei
 
-Vom 12.11.1997 (Stand 01.01.2011)
+Vom 12.11.1997 (Stand 01.09.2014)
 
 Der Landrat,
 
@@ -24,9 +24,9 @@ beschliesst:
 
 ## Art. 1 Freiangelrecht <a id="art-1"></a>
 
-<sup>1</sup> Das Freiangelrecht im Walensee und im Klöntalersee darf vom Ufer aus durch jedermann ohne Patent ausgeübt werden.
+<sup>1</sup> …
 
-<sup>2</sup> Die Ausübung ist gestattet mit einer Angelrute und einer einfachen Angel ohne Widerhaken mit natürlichem Köder oder einer künstlichen Fliege. Die Verwendung von Köderfischen ist nicht gestattet.
+<sup>2</sup> Die Ausübung des Freiangelrechts ist gestattet mit einer Angelrute und einer einfachen Angel ohne Widerhaken mit natürlichem Köder oder einer künstlichen Fliege. Die Verwendung von Köderfischen ist nicht gestattet.
 
 ## Art. 2 Patentfischerei und Patenttaxen <a id="art-2"></a>
 
@@ -38,7 +38,7 @@ beschliesst:
   - a. Tageskarte 30 Franken;
   - b. Wochenkarte 120 Franken;
   - c. Monatskarte 200 Franken;
-- 4. Motorkraft: Die Taxe beträgt 35 Franken pro Boot; sie berechtigt zur Ausübung der Fischerei mit einem motorisierten Boot.
+- 4. Zusatzpatent Schleppangelfischerei: Die Taxe beträgt 35 Franken; das Zusatzpatent berechtigt zur Schleppangelfischerei auf dem Klöntalersee.
 
 ## Art. 3 Walensee <a id="art-3"></a>
 
@@ -56,7 +56,7 @@ beschliesst:
 
 <sup>1</sup> Alle Patente laufen jeweils am 31. Dezember ab. Für ein im Laufe des Jahres gelöstes Patent ist die volle Taxe zu bezahlen.
 
-<sup>2</sup> Die Patente gelten nur für diejenige Person, auf welche sie ausgestellt sind; vorbehalten bleibt das Zusatzpatent für die Motorkraft gemäss Artikel 2 Ziffer 4.
+<sup>2</sup> Die Patente gelten nur für diejenige Person, auf welche sie ausgestellt sind.
 
 ## Art. 6 Patentvoraussetzungen <a id="art-6"></a>
 
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>2</sup> Bewerber für eine Monatskarte oder eines Jugend- oder Jahrespatents müssen nachweisen, dass sie einen Fischereikurs besucht und sich die nötigen Kenntnisse über Fische und Krebse und den tierschutzgerechten Umgang mit diesen Tieren erworben haben (Sachkundenachweis). Im Ausland wohnhafte Personen müssen eine vergleichbare Ausbildung nachweisen.
 
-<sup>3</sup> Fischereiberechtigte, die einen Sachkundenachweis besitzen oder eine vergleichbare Ausbildung nachweisen, können Kinder und Jugendliche bis zum vollendeten 12. Altersjahr (Kalenderjahr) an ihrer Stelle mit ihren Gerätschaften und unter ihrer Aufsicht fischen lassen. Gefangene Fische werden der Fangzahl der fischereiberechtigten Person zugerechnet und müssen in deren Fangstatistik eingetragen werden.
+<sup>3</sup> Fischereiberechtigte, die einen Sachkundenachweis besitzen oder eine vergleichbare Ausbildung nachweisen, können zusammen mit Kindern und Jugendlichen bis zum vollendeten 12. Altersjahr (Kalenderjahr) ohne eigenes Patent fischen. Gefangene Fische werden der Fangzahl der fischereiberechtigten Person zugerechnet und müssen in deren Fangstatistik eingetragen werden.
 
 ## Art. 7 Verweigerungsgründe <a id="art-7"></a>
 
@@ -76,9 +76,7 @@ beschliesst:
 
 <sup>2</sup> Tritt ein Verweigerungsgrund erst nach der Patenterteilung ein oder wird er erst nachträglich bekannt oder ist ein Verfahren hängig, das zum Entzug oder zu einer Verweigerung führen könnte, ist das Patent vor der richterlichen Erledigung der Strafsache zu verweigern oder sofort zu entziehen.
 
-## Art. 8 Ausbildung <a id="art-8"></a>
-
-<sup>1</sup> Die Aufsicht über die Ausbildung der Bewerber für den Sachkundenachweis obliegt dem zuständigen Departement. Es bestimmt die ausbildenden Organe.
+## Art. 8 … <a id="art-8"></a>
 
 ## Art. 9 Bezug der Patente <a id="art-9"></a>
 
@@ -92,7 +90,7 @@ beschliesst:
 
 <sup>1</sup> Die Fischer haben die Patente beim Fischen stets auf sich zu tragen und den mit der Aufsicht über die Fischerei betrauten Personen und den Eigentümern der betretenen Grundstücke auf Verlangen vorzuweisen.
 
-<sup>2</sup> Jedem Fischer werden Gesetze und Vorschriften beim erstmaligen Patentbezug abgegeben.
+<sup>2</sup> …
 
 ## Art. 11 Fangstatistik <a id="art-11"></a>
 
@@ -165,3 +163,10 @@ SBE VI/6 471
 | 26.11.2008 | 01.01.2009 | Art. 14a | eingefügt | SBE XI/1 60 |
 | 08.12.2010 | 01.01.2011 | Art. 6 Abs. 3 | eingefügt | SBE XI/8 527 |
 | 08.12.2010 | 01.01.2011 | Art. 9 Abs. 1 | aufgehoben | SBE XI/8 527 |
+| 25.06.2014 | 01.09.2014 | Art. 1 Abs. 1 | aufgehoben | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 1 Abs. 2 | geändert | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 2 Abs. 1, 4. | geändert | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 5 Abs. 2 | geändert | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 6 Abs. 3 | geändert | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 8 | aufgehoben | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 10 Abs. 2 | aufgehoben | SBE 2014 50 |
