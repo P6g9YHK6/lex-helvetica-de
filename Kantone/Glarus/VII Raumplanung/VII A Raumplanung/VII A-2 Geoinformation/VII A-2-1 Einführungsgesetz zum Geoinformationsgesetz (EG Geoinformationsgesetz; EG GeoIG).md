@@ -4,7 +4,7 @@ nr: "VII A/2/1"
 title: "Einführungsgesetz zum Geoinformationsgesetz"
 short: "EG Geoinformationsgesetz; EG GeoIG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.1"
-version_date: "2012-09-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2011-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG Geoinformationsgesetz; EG GeoIG)
 
-Vom 02.05.2010 (Stand 01.09.2012)
+Vom 02.05.2010 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -164,7 +164,7 @@ Vom 02.05.2010 (Stand 01.09.2012)
 
 - a. die Festlegung der mehrjährigen Programmvereinbarungen;
 - b. die Genehmigung und Rechtskräftigerklärung der Bestandteile der amtlichen Vermessung;
-- c. die Genehmigung von Bereinigung und Festlegung von Kantons- und Gemeindegrenzen;
+- c. die Genehmigung von Bereinigung und technischen Festlegung von Kantons- und Gemeindegrenzen;
 - d. die Wahl der Nomenklaturkommission und die Festlegung ihrer Aufgaben;
 - e. das Abschliessen von öffentlich-rechtlichen Verträgen auf dem Gebiet der amtlichen Vermessung mit dem Bund, anderen Kantonen und Dritten sowie von Werk- und Nachführungsverträgen;
 - f. die Bezeichnung der kantonalen Fachstelle für Vermessung und ihrer Aufgaben;
@@ -304,3 +304,4 @@ SBE XI/5 342
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 02.05.2010 | 01.09.2012 | Erlass | Erstfassung | SBE XI/5 342 |
+| 04.05.2014 | 01.09.2014 | Art. 16 Abs. 1, c. | geändert | SBE 2014 39 |
