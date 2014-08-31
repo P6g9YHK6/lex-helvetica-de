@@ -4,7 +4,7 @@ nr: "VIII D/22/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Unfallversicherung"
 short: "EG UVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.22.1"
-version_date: "2009-05-03"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2009-05-03"
 in_force_since: "1996-05-05"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG UVG)
 
-Vom 03.05.2009 (Stand 03.05.2009)
+Vom 03.05.2009 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 3. Mai 2009)
 
@@ -27,7 +27,7 @@ Vom 03.05.2009 (Stand 03.05.2009)
 
 <sup>1</sup> Das Schiedsgericht gemäss Artikel 57 des Bundesgesetzes über die Unfallversicherung (UVG) besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzendem und je zwei Vertretern der Parteien als Schiedsrichter, die im Kanton nicht stimmberechtigt sein müssen. Es führt vorgängig auch das Vermittlungsverfahren gemäss Artikel 57 Absatz 3 UVG durch.
 
-<sup>2</sup> Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär.
+<sup>2</sup> Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach der Lohnverordnung.
 
 ## Art. 3 Verfahren <a id="art-3"></a>
 
@@ -64,3 +64,4 @@ SBE XI/3 182
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 03.05.2009 | 03.05.2009 | Erlass | Erstfassung | SBE XI/3 182 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 2 | geändert | SBE 2014 40 |
