@@ -1,18 +1,18 @@
 ---
 canton: "GL"
 nr: "VI E/31/3"
-title: "Vollzugsverordnung zur Fischereigesetzgebung"
+title: "Verordnung über den Vollzug der Fischereigesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.3"
-version_date: "2012-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2014-11-25"
 in_force_since: "2006-05-07"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zur Fischereigesetzgebung
+# Verordnung über den Vollzug der Fischereigesetzgebung
 
-Vom 09.12.1997 (Stand 01.01.2012)
+Vom 09.12.1997 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 9. Dezember 1997)
 
@@ -335,3 +335,4 @@ SBE VI/6 479
 | 25.10.2011 | 01.01.2012 | Art. 19 Abs. 6 | geändert | SBE XII/3 187 |
 | 25.11.2011 | 01.01.2012 | Art. 14 Abs. 1, e. | eingefügt | SBE XII/3 187 |
 | 25.11.2011 | 01.01.2012 | Art. 14 Abs. 1, f. | eingefügt | SBE XII/3 187 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |

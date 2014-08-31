@@ -1,18 +1,18 @@
 ---
 canton: "GL"
 nr: "VII E/1/2/1"
-title: "Vollzugsverordnung zur Energiegesetzgebung"
+title: "Verordnung über den Vollzug der Energiegesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.2.1"
-version_date: "2010-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2001-09-04"
 in_force_since: "2010-01-01"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zur Energiegesetzgebung
+# Verordnung über den Vollzug der Energiegesetzgebung
 
-Vom 04.09.2001 (Stand 01.01.2010)
+Vom 04.09.2001 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -252,13 +252,13 @@ SBE VIII/3 131
 
 ## Anhänge
 
-- [Anhang 1: Daten der Klimastation Glarus](https://gesetze.gl.ch/api/annex_document_dictionaries/54)
-- [Anhang 2: U-Wert-Grenzwerte bei Neubauten](https://gesetze.gl.ch/api/annex_document_dictionaries/55)
-- [Anhang 3: U-Wert-Grenzwerte bei Umbauten und Umnutzungen](https://gesetze.gl.ch/api/annex_document_dictionaries/56)
-- [Anhang 4: Grenzwerte für den Heizwärmebedarf pro Jahr von Neubauten, Umbauten und Umnutzungen (bei 8,5°C Jahresmitteltemperatur)](https://gesetze.gl.ch/api/annex_document_dictionaries/57)
-- [Anhang 5: Minimale Dämmstärken gemäss Artikel 7 Absatz 3 bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen](https://gesetze.gl.ch/api/annex_document_dictionaries/58)
-- [Anhang 6: Minimale UR-Werte gemäss Artikel 7 Absatz 5 für erdverlegte Leitungen](https://gesetze.gl.ch/api/annex_document_dictionaries/59)
-- [Anhang 7: Minimale Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanlagen](https://gesetze.gl.ch/api/annex_document_dictionaries/60)
+- [Anhang 1: Daten der Klimastation Glarus](https://gesetze.gl.ch/api/annex_document_dictionaries/91)
+- [Anhang 2: U-Wert-Grenzwerte bei Neubauten](https://gesetze.gl.ch/api/annex_document_dictionaries/92)
+- [Anhang 3: U-Wert-Grenzwerte bei Umbauten und Umnutzungen](https://gesetze.gl.ch/api/annex_document_dictionaries/93)
+- [Anhang 4: Grenzwerte für den Heizwärmebedarf pro Jahr von Neubauten, Umbauten und Umnutzungen (bei 8,5°C Jahresmitteltemperatur)](https://gesetze.gl.ch/api/annex_document_dictionaries/94)
+- [Anhang 5: Minimale Dämmstärken gemäss Artikel 7 Absatz 3 bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen](https://gesetze.gl.ch/api/annex_document_dictionaries/95)
+- [Anhang 6: Minimale UR-Werte gemäss Artikel 7 Absatz 5 für erdverlegte Leitungen](https://gesetze.gl.ch/api/annex_document_dictionaries/96)
+- [Anhang 7: Minimale Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanlagen](https://gesetze.gl.ch/api/annex_document_dictionaries/97)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -309,3 +309,4 @@ SBE VIII/3 131
 | 17.11.2009 | 01.01.2010 | Art. 11b | eingefügt | SBE XI/4 278 |
 | 17.11.2009 | 01.01.2010 | Art. 11c | eingefügt | SBE XI/4 278 |
 | 17.11.2009 | 01.01.2010 | Titel 6 | geändert | SBE XI/4 278 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
