@@ -17,4 +17,4 @@
 | [VII C/11/5](VII%20C-11-5%20Mehrjahres-Strassenbauprogramm%3B%20Gew%C3%A4hrung%20von%20Krediten%20f%C3%BCr%20die%20Jahre%202010%20bis%202019.md) | Mehrjahres-Strassenbauprogramm; Gewährung von Krediten für die Jahre 2010 bis 2019 |  | 1999-05-02 | 2010-05-02 |
 | [VII C/11/8](VII%20C-11-8%20Radroutengesetz%20%28KVWG%29.md) | Radroutengesetz | KVWG | 1999-05-02 | 2011-07-01 |
 | [VII C/11/9](VII%20C-11-9%20Verordnung%20%C3%BCber%20die%20Fuss-%20und%20Wanderwege.md) | Verordnung über die Fuss- und Wanderwege |  | 1989-07-01 | 2006-05-07 |
-| [VII C/11/9/1](VII%20C-11-9-1%20Vollzugsverordnung%20zur%20Verordnung%20%C3%BCber%20Fuss-%20und%20Wanderwege.md) | Vollzugsverordnung zur Verordnung über Fuss- und Wanderwege |  | 2006-05-07 | 2009-03-24 |
+| [VII C/11/9/1](VII%20C-11-9-1%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Verordnung%20%C3%BCber%20Fuss-%20und%20Wanderwege.md) | Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege |  | 2006-05-07 | 2014-09-01 ([GL SBE 2014 25](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/105/pdf_file)) |
