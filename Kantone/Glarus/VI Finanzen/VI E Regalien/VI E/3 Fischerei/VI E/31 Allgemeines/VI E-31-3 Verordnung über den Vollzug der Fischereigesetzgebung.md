@@ -3,16 +3,16 @@ canton: "GL"
 nr: "VI E/31/3"
 title: "Verordnung über den Vollzug der Fischereigesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.3"
-version_date: "2012-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2014-11-25"
 in_force_since: "2006-05-07"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zur Fischereigesetzgebung
+# Verordnung über den Vollzug der Fischereigesetzgebung
 
-Vom 09.12.1997 (Stand 01.01.2012)
+Vom 09.12.1997 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 9. Dezember 1997)
 
