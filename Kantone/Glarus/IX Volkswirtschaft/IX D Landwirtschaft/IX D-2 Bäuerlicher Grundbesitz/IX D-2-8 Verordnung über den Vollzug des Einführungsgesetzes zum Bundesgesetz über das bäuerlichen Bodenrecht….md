@@ -1,9 +1,9 @@
 ---
 canton: "GL"
 nr: "IX D/2/8"
-title: "Vollzugsverordnung zum bäuerlichen Bodenrecht und zur landwirtschaftlichen Pacht"
+title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über das bäuerlichen Bodenrecht und des Einführungsgesetzes zum Bundesgesetz über die landwirtschaftlichen Pacht"
 link: "https://www.lexfind.ch/fe/de/tol/7469"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "2006-05-07"
 source_format: "pdf"
@@ -11,19 +11,19 @@ source_format: "pdf"
 
 # IX D/2/8
 
-## Vollzugsverordnung zum bäuerlichen Bodenrecht und zur landwirtschaftlichen Pacht
+## Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über das bäuerlichen Bodenrecht und des Einführungsgesetzes zum Bundesgesetz über die landwirtschaftlichen Pacht *
 
-Vom 21. März 2006 (Stand 7. Mai 2006)
+Vom 21. März 2006 (Stand 1. September 2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^vollzugsverordnung_zum_bäuerlichen_boden-1]sowie das Einführungsgesetz vom 1. Mai 1994 zum Bundesgesetz über das bäuerliche Bodenrecht (EG BGBB)[^vollzugsverordnung_zum_bäuerlichen_boden-2] und das Einführungsgesetz vom 3. Mai 1987 zum Bundesgesetz über die landwirtschaftliche Pacht (EG LPG)[^vollzugsverordnung_zum_bäuerlichen_boden-3],
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^verordnung_über_den_vollzug_des_einführu-1]sowie das Einführungsgesetz vom 1. Mai 1994 zum Bundesgesetz über das bäuerliche Bodenrecht (EG BGBB)[^verordnung_über_den_vollzug_des_einführu-2] und das Einführungsgesetz vom 3. Mai 1987 zum Bundesgesetz über die landwirtschaftliche Pacht (EG LPG)[^verordnung_über_den_vollzug_des_einführu-3],
 
 verordnet:
 
-[^vollzugsverordnung_zum_bäuerlichen_boden-1]: GS I A/1/1
-[^vollzugsverordnung_zum_bäuerlichen_boden-2]: GS IX D/2/1
-[^vollzugsverordnung_zum_bäuerlichen_boden-3]: GS IX D/2/7 SBE IX/7 411
+[^verordnung_über_den_vollzug_des_einführu-1]: GS I A/1/1
+[^verordnung_über_den_vollzug_des_einführu-2]: GS IX D/2/1
+[^verordnung_über_den_vollzug_des_einführu-3]: GS IX D/2/7 SBE IX/7 411
 
 ### Art. 1 Departement Volkswirtschaft und Inneres <a id="art-1"></a>
 
@@ -52,3 +52,19 @@ verordnet:
 ### Art. 6 Inkrafttreten <a id="art-6"></a>
 
 <sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
+
+## IX D/2/8
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+
+## IX D/2/8
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |

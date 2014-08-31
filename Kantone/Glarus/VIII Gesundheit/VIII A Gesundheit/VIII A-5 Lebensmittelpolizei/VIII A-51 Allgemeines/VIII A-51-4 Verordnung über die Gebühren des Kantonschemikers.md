@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII A/51/4"
 title: "Verordnung über die Gebühren des Kantonschemikers"
 link: "https://www.lexfind.ch/fe/de/tol/7378"
-version_date: "1997-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -11,17 +11,17 @@ source_format: "pdf"
 
 # VIII A/51/4
 
-## Gebührentarif des Kantonschemikers
+## Verordnung über die Gebühren des Kantonschemikers *
 
-Vom 21. Oktober 1996 (Stand 1. Januar 1997)
+Vom 21. Oktober 1996 (Stand 1. September 2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 45 des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (LMG), auf Artikel 15 der Verordnung vom 1. März 1995 über die Gebühren für die Lebensmittelkontrolle (VGLek) und auf Artikel 9 der kantonalen Verordnung vom 20. Dezember 1995 zum Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den Verkehr mit Giften[^gebührentarif_des_kantonschemikers-1],
+gestützt auf Artikel 45 des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (LMG), auf Artikel 15 der Verordnung vom 1. März 1995 über die Gebühren für die Lebensmittelkontrolle (VGLek) und auf Artikel 9 der kantonalen Verordnung vom 20. Dezember 1995 zum Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den Verkehr mit Giften[^verordnung_über_die_gebühren_des_kantons-1],
 
-beschliesst:
+verordnet:
 
-[^gebührentarif_des_kantonschemikers-1]: GS VIII A/51/1 SBE VI/4 342
+[^verordnung_über_die_gebühren_des_kantons-1]: GS VIII A/51/1 SBE VI/4 342
 
 ### Art. 1 <a id="art-1"></a>
 
@@ -59,7 +59,7 @@ j. Sekretariat: pro Stunde: 40 AP
 
 ### Art. 5 <a id="art-5"></a>
 
-<sup>1</sup> Für Aufwendungen auf dem Gebiet des Vollzugs der Giftgesetzgebung gilt dieser Tarif sinngemäss.
+<sup>1</sup> Für Aufwendungen auf dem Gebiet des Vollzugs der Giftgesetzgebung gilt diese Verordnung sinngemäss. *
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -67,4 +67,24 @@ j. Sekretariat: pro Stunde: 40 AP
 
 ### Art. 7 <a id="art-7"></a>
 
-<sup>1</sup> Dieser Gebührentarif tritt am 1. Januar 1997 in Kraft. Er ersetzt den Gebührentarif vom 20. August 1990 für Untersuchungen des kantonalen Lebensmittelinspektorates.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1997 in Kraft. Sie ersetzt den Gebührentarif vom 20. August 1990 für Untersuchungen des kantonalen Lebensmittelinspektorates. *
+
+## VIII A/51/4
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 23 |
+
+## VIII A/51/4
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 7 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
