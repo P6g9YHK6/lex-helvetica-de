@@ -4,7 +4,7 @@ nr: "I C/23/3"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz"
 short: "VO EG AuG/AsylG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-C.23.3"
-version_date: "2011-02-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2008-07-03"
 in_force_since: "2006-05-07"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz
 
-Vom 03.07.2008 (Stand 01.02.2011)
+Vom 03.07.2008 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -36,7 +36,11 @@ verordnet:
 
 ### Art. 3 Fachstelle Migration <a id="art-3"></a>
 
-<sup>1</sup> Die Fachstelle Migration ist zuständige kantonale Ausländerbehörde (Fremdenpolizei) im Sinne des kantonalen Ausländergesetzes.
+<sup>1</sup> Die Abteilung Migration ist die zuständige kantonale Ausländerbehörde im Sinne des kantonalen Ausländergesetzes.
+
+### Art. 3a Anmeldefrist <a id="art-3a"></a>
+
+<sup>1</sup> Die Anmeldefrist bei Orts- oder Wohnungswechsel innerhalb des Kantons oder der Gemeinde beträgt 14 Tage.
 
 ### Art. 4 Arbeitsmarktbehörde <a id="art-4"></a>
 
@@ -132,3 +136,5 @@ SBE XI/1 7
 | 08.02.2011 | 01.02.2011 | Art. 6 Abs. 4 | geändert | SBE XII/1 16 |
 | 08.02.2011 | 01.02.2011 | Art. 6 Abs. 5 | geändert | SBE XII/1 16 |
 | 08.02.2011 | 01.02.2011 | Art. 6 Abs. 6 | eingefügt | SBE XII/1 16 |
+| 03.07.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 3a | eingefügt | SBE 2014 57 |
