@@ -4,7 +4,7 @@ nr: "I E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann"
 short: "Kantonales Gleichstellungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-E.1.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1996-05-05"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Gleichstellungsgesetz)
 
-Vom 05.05.1996 (Stand 07.05.2006)
+Vom 05.05.1996 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1996)
 
@@ -39,7 +39,7 @@ Vom 05.05.1996 (Stand 07.05.2006)
 
 <sup>2</sup> Die Gleichstellungskommission berät den Regierungsrat und die kantonale Verwaltung in allen Gleichstellungsfragen. Der Regierungsrat kann sie von Fall zu Fall mit weiteren Aufgaben betrauen, wie die Durchführung bestimmter Gleichstellungsmassnahmen oder die Leistung von Öffentlichkeitsarbeit.
 
-<sup>3</sup> Der Landrat kann die Tätigkeit der Kommission zunächst auf eine bestimmte Zeit befristen und sie hernach für beendet erklären oder die Weiterführung beschliessen.
+<sup>3</sup> Der Landrat kann die Tätigkeit der Kommission befristen.
 
 [^art_3-1]: Das Sekretariat ist der Staatskanzlei angegliedert (Regierungs- und Verwaltungsorganisationsverordnung, GS [II A/3/3](https://gesetze.gl.ch/data/II-A.3.3/de), Anhang I Ziff. 1 Bst. k)
 
@@ -55,12 +55,11 @@ Vom 05.05.1996 (Stand 07.05.2006)
 
 ### Art. 6 Streitigkeiten über privatrechtliche Arbeitsverhältnisse <a id="art-6"></a>
 
-<sup>1</sup> Der Regierungsrat bestellt auf die verfassungsmässige Amtsdauer die Schlichtungsstelle gemäss Artikel 11 GlG, bestehend aus dem Präsidium, zwei Mitgliedern und zwei Ersatzmitgliedern, wobei beide Geschlechter sowie die Arbeitgeber- und Arbeitnehmerseite vertreten sein müssen. Er kann mit der Aufgabe der Schlichtungsstelle einen Ausschuss der Gleichstellungskommission (Art. 3) betrauen. Der Regierungsrat bestimmt, wo in der Verwaltung das Sekretariat angegliedert wird.[^art_6-1]
+<sup>1</sup> Der Regierungsrat bestellt auf die verfassungsmässige Amtsdauer und nach Massgabe der eidgenössischen Zivilprozessordnung die Schlichtungsbehörde für Streitigkeiten nach dem eidgenössischen Gleichstellungsgesetz, bestehend aus dem Präsidium, zwei Mitgliedern und zwei Ersatzmitgliedern. Er kann mit der Aufgabe der Schlichtungsbehörde einen Ausschuss der Gleichstellungskommission (Art. 3) betrauen. Der Regierungsrat bestimmt, wo in der Verwaltung das Sekretariat angegliedert wird.[^art_6-1]
 
-<sup>2</sup> Das Verfahren richtet sich nach der Zivilprozessordnung[^art_6-2].
+<sup>2</sup> …
 
 [^art_6-1]: s. Fussnote zu Art. 3 Abs. 1
-[^art_6-2]: nun EG ZPO GS III C/1
 
 ### Art. 7 Streitigkeiten über öffentlich-rechtliche Arbeitsverhältnisse <a id="art-7"></a>
 
@@ -78,7 +77,7 @@ Vom 05.05.1996 (Stand 07.05.2006)
 
 <sup>1</sup> Der Landrat erlässt die Ausführungsbestimmungen[^art_8-1].
 
-<sup>2</sup> Er regelt namentlich die Befugnisse der Gleichstellungskommission gegenüber der kantonalen Verwaltung, die allfällige Befristung der Tätigkeit der Gleichstellungskommission sowie die Entschädigung der Gleichstellungskommission und der Schlichtungsstelle.
+<sup>2</sup> Er regelt namentlich die Befugnisse der Gleichstellungskommission gegenüber der kantonalen Verwaltung, die allfällige Befristung der Tätigkeit der Gleichstellungskommission sowie die Entschädigung der Gleichstellungskommission und der Schlichtungsbehörde.
 
 [^art_8-1]: GS [I E/1/2](https://gesetze.gl.ch/data/I-E.1.2/de)
 
@@ -107,3 +106,7 @@ SBE VI/3 248
 | 07.05.2006 | 07.05.2006 | Art. 3 Abs. 1 | geändert | SBE X/1 21 |
 | 07.05.2006 | 07.05.2006 | Art. 6 Abs. 1 | geändert | SBE X/1 21 |
 | 07.05.2006 | 07.05.2006 | Art. 7 Abs. 1 | geändert | SBE X/1 21 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 3 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 2 | aufgehoben | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 8 Abs. 2 | geändert | SBE 2014 36 |
