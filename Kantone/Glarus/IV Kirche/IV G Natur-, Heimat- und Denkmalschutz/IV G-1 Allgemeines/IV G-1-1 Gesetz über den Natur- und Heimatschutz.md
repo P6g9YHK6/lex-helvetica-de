@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/1/1"
 title: "Gesetz über den Natur- und Heimatschutz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.1"
-version_date: "2011-07-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1971-05-02"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über den Natur- und Heimatschutz
 
-Vom 02.05.1971 (Stand 01.07.2011)
+Vom 02.05.1971 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1971)
 
@@ -22,9 +22,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Im Sinne des Umweltschutzes sind die Landschaft des Kantons Glarus, die Ortsbilder, geschichtlichen Stätten, Natur- und Kulturdenkmäler und Erholungsgebiete sowie die freilebenden Tiere und wildwachsenden Pflanzen zu schützen. Zur Erhaltung des ökologischen Gleichgewichtes ist dem gemeinsamen Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen.
 
-### Art. 2 Vorbehalt von Bundes- und kantonalem Recht <a id="art-2"></a>
-
-<sup>1</sup> Weitergehende Vorschriften in Gesetzen und Verordnungen des Bundes und des Kantons, insbesondere des Bundesgesetzes über den Natur- und Heimatschutz, bleiben vorbehalten.
+### Art. 2 … <a id="art-2"></a>
 
 ### Art. 3 Ausführung der Natur- und Heimatschutzgesetzgebung <a id="art-3"></a>
 
@@ -130,7 +128,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Zur Finanzierung der Massnahmen des Natur- und Heimatschutzes unterhält der Kanton einen Fonds für Ortsbildschutz und Denkmalpflege sowie einen Fonds für Natur- und Landschaftsschutz. Die Fonds werden gebildet:
 
-- a. aus jährlichen, im Voranschlag festzusetzenden Zuwendungen zu Lasten der Laufenden Rechnung;
+- a. aus jährlichen, im Budget festzusetzenden Zuwendungen zu Lasten der Erfolgsrechnung;
 - b. aus dem Erlös von Veräusserungen gemäss Artikel 11 Absatz 3;
 - c. aus den vom Bund gewährten globalen Abgeltungen und Finanzhilfen;
 - d. aus allfälligen Zuwendungen Dritter;
@@ -188,9 +186,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>3</sup> Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz.
 
-### Art. 25a Sparmassnahme zu Artikel 13 <a id="art-25a"></a>
-
-<sup>1</sup> Bis Ende des Jahres 2007 werden keine Gesuche für Beiträge an Ortsbildschutz und Denkmalpflege gemäss Artikel 13 behandelt, die nach dem 31. Dezember 2004 eingereicht worden sind. Bis am 31. Dezember 2004 eingereichte Gesuche werden behandelt, wenn sie die formellen Anforderungen erfüllen.
+### Art. 25a … <a id="art-25a"></a>
 
 ### Art. 26 <a id="art-26"></a>
 
@@ -243,3 +239,6 @@ N 35 2504
 | 02.05.2010 | 01.01.2011 | Art. 14 Abs. 2 | geändert | SBE XI/5 340 |
 | 02.05.2010 | 01.07.2011 | Art. 24 | totalrevidiert | SBE XI/5 378 |
 | 02.05.2010 | 01.07.2011 | Art. 25 | totalrevidiert | SBE XI/5 378 |
+| 04.05.2014 | 01.09.2014 | Art. 25a | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 2 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 16 Abs. 1, a. | geändert | SBE 2014 39 |
