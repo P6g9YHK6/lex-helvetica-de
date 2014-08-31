@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IX B/25/1"
 title: "Gesetz über die Handels- und Gewerbetätigkeiten"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.25.1"
-version_date: "2014-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2013-05-05"
 in_force_since: "1987-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Handels- und Gewerbetätigkeiten
 
-Vom 05.05.2013 (Stand 01.01.2014)
+Vom 05.05.2013 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2013)
 
@@ -50,7 +50,7 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 - a. Art, Zeitpunkt, Dauer, Ort und Umfang des Marktes;
 - b. unter Bekanntgabe der Zulassungskriterien den Kreis der Personen, die am Markt anbieten können;
-- c. den Rechtsschutz im Rahmen der Bestimmungen des Verwaltungsrechtspflegegesetzes;
+- c. …
 - d. die Marktaufsichtsgebühren.
 
 <sup>2</sup> In einem Marktreglement können die Gemeinden weitere Vorschriften erlassen.
@@ -65,11 +65,11 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 ### Art. 7 <a id="art-7"></a>
 
-<sup>1</sup> Die Bewilligungserteilung für Reisende, Schausteller und Zirkusbetreiber gemäss Bundesgesetz über das Gewerbe der Reisenden obliegt der zuständigen kantonalen Behörde.
+<sup>1</sup> Die zuständige kantonale Behörde entscheidet über die Bewilligungen für Reisende sowie für Schausteller- und Zirkusbetriebe.
 
-<sup>2</sup> Die Gemeinden überwachen bei Schaustellern und Zirkussen neben der Einhaltung der baupolizeilichen Vorschriften beim Aufstellen der Anlagen insbesondere, ob die Betreiber im Besitze der notwendigen Betriebsbewilligungen sind und nur die von der Betriebsbewilligung erfassten Anlagen eingesetzt werden.
+<sup>2</sup> Die Gemeinden überwachen bei Schausteller- und Zirkusbetrieben neben der Einhaltung der baupolizeilichen Vorschriften beim Aufstellen der Anlagen insbesondere, ob die Betriebe im Besitz der notwendigen Betriebsbewilligungen sind und nur die von der Betriebsbewilligung erfassten Anlagen eingesetzt werden.
 
-<sup>3</sup> Schausteller und Zirkusbetreiber sind vor der Aufnahme ihrer Tätigkeit bzw. Öffnung für das Publikum gegenüber den Gemeinden meldepflichtig.
+<sup>3</sup> Die Schausteller- und Zirkusbetriebe sind verpflichtet, die Aufnahme ihrer Tätigkeit bzw. die Öffnung für das Publikum vorgängig den Gemeinden zu melden.
 
 ## 4. Öffentliche Sammlungen
 
@@ -95,7 +95,7 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 <sup>1</sup> Der Vollzug der Aufgaben im Bereich des Bergführerwesens und der gewerbsmässig angebotenen Risikoaktivitäten, insbesondere die Bewilligungserteilung obliegt der zuständigen kantonalen Behörde.
 
-<sup>2</sup> Der Regierungsrat kann die Vollzugsaufgaben ganz oder teilweise einer kantonalen Fachkommission, einem Konkordat oder einem anderen Kanton übertragen.
+<sup>2</sup> Der Regierungsrat kann die Vollzugsaufgaben ganz oder teilweise einer kantonalen Fachkommission, einem interkantonalen Organ oder einem anderen Kanton übertragen.
 
 <sup>3</sup> Die Gesuchstellenden sind selbst verantwortlich für die Beschaffung der Nachweise (Fachausweise, Ausbildungsabschlüsse, Versicherungs-, Weiterbildungs- und Zertifizierungsnachweise usw.) sowie die übrigen erforderlichen Unterlagen.
 
@@ -127,13 +127,9 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 <sup>2</sup> Die Veranstalter von öffentlichen Filmvorführungen können das Zutrittsalter herabsetzen, wenn ein Film für Kinder und Jugendliche geeignet ist, wobei sie für ein einheitliches Zutrittsalter im Kanton zu sorgen haben.
 
-<sup>3</sup> Der Regierungsrat kann Empfehlungen von anerkannten Fachinstanzen und Selbstregulierungsmassnahmen der Branche betreffend den Jugendschutz bei Filmvorführungen für allgemeinverbindlich erklären und bei Bedarf weitere Einschränkungen vorsehen.
+<sup>3</sup> Der Regierungsrat kann Empfehlungen von anerkannten Fachinstanzen und Selbstregulierungsmassnahmen der Branche betreffend den Jugendschutz bei Filmvorführungen für allgemeinverbindlich erklären und bei Bedarf weitere Einschränkungen vorsehen. Er regelt die Veröffentlichung und Kontrolle des Zutrittsalters.
 
-### Art. 17 Veröffentlichung und Kontrolle des Zutrittsalters <a id="art-17"></a>
-
-<sup>1</sup> Der Kinobetreiber ist dafür verantwortlich, dass dem Publikum das Mindestzutrittsalter gut sichtbar bekannt gegeben und bei öffentlichen Ankündigungen genannt wird.
-
-<sup>2</sup> Er oder ihre damit beauftragten Angestellten kontrollieren in Zweifelsfällen das Alter der Besucher. Können diese ihr Alter nicht nachweisen, sind sie von den Verantwortlichen wegzuweisen.
+### Art. 17 … <a id="art-17"></a>
 
 ### Art. 18 Meldepflicht <a id="art-18"></a>
 
@@ -163,15 +159,7 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 <sup>3</sup> Die mandatierten Personen sind verpflichtet, der Aufsichtsbehörde jährlich Rechenschaft über ihre Tätigkeit abzulegen.
 
-### Art. 22 Mess- und Eichmittel <a id="art-22"></a>
-
-<sup>1</sup> Das zuständige Departement sorgt dafür, dass den Eichmeistern die für die Erfüllung der gesetzlichen Aufgaben nötigen Mess- und Eichmittel sowie die Infrastruktur und Ausrüstung zur Verfügung stehen.
-
-### Art. 23 Massnahmen zur Wiederherstellung des rechtmässigen Zustandes <a id="art-23"></a>
-
-<sup>1</sup> Ist die unverzügliche Wiederherstellung des rechtmässigen Zustandes nicht möglich, kann vom Eichmeister durch Einzug, Plombierung oder eine andere verhältnismässige Massnahme die weitere Verwendung des Messmittels unterbunden werden.
-
-<sup>2</sup> Strafbare Handlungen sind der Aufsichtsbehörde zu melden, die über das Einreichen einer Strafanzeige entscheidet.
+### Art. 22–23 … <a id="art-22"></a> <a id="art-23"></a>
 
 ### Art. 24 Gebühren und Auslagen <a id="art-24"></a>
 
@@ -180,8 +168,6 @@ Vom 05.05.2013 (Stand 01.01.2014)
 ## 10. Rechtsschutz
 
 ### Art. 25 <a id="art-25"></a>
-
-<sup>1</sup> Der Rechtsschutz richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
 
 ## 11. Strafbestimmungen
 
@@ -208,3 +194,13 @@ SBE 2014 06
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.05.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2014 06 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 1, c. | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 11 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 16 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 17 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 22 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 23 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 25 Abs. 1 | aufgehoben | SBE 2014 41 |
