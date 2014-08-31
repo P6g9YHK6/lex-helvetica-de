@@ -1,18 +1,18 @@
 ---
 canton: "GL"
 nr: "VIII B/1/4/1"
-title: "Vollzugsverordnung zur Umweltschutz- und zur Gewässerschutzgesetzgebung"
+title: "Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.4.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zur Umweltschutz- und zur Gewässerschutzgesetzgebung
+# Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -96,3 +96,4 @@ SBE IX/7 383
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 383 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
