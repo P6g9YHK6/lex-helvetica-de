@@ -4,18 +4,27 @@ nr: "VIII D/5/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen"
 short: "VVO EG FamZG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.5.2"
-version_date: "2013-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2008-11-11"
 in_force_since: "2004-01-01"
 source_format: "lexwork"
 ---
 
-# Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über Familienzulagen
+# Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen
 
-Vom 11.11.2008 (Stand 01.01.2013)
+(VVO EG FamZG)
 
-(Vom Regierungsrat erlassen am 11. November 2008)
+Vom 11.11.2008 (Stand 01.09.2014)
+
+Der Regierungsrat,
+
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^preamble-1] und Artikel 20 des Einführungsgesetzes zum Bundesgesetz über Familienzulagen (EG FamZG)[^preamble-2],
+
+verordnet:
+
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-2]: GS [VIII D/5/1](https://gesetze.gl.ch/data/VIII-D.5.1/de)
 
 ## Art. 1 Unterstellte Arbeitgeber <a id="art-1"></a>
 
@@ -23,15 +32,15 @@ Vom 11.11.2008 (Stand 01.01.2013)
 
 ## Art. 2 Geltendmachung des Anspruchs <a id="art-2"></a>
 
-<sup>1</sup> Der Arbeitnehmer hat den Anspruch auf Familienzulagen durch Einreichen eines ausgefüllten Anmeldeformulars beim Arbeitgeber geltend zu machen.
+<sup>1</sup> Arbeitnehmende haben den Anspruch auf Familienzulagen durch Einreichen eines ausgefüllten Anmeldeformulars beim Arbeitgeber geltend zu machen.
 
-<sup>2</sup> Selbstständigerwerbende, Arbeitnehmer eines nicht beitragspflichtigen Arbeitgebers und Nichterwerbstätige haben den Anspruch auf Familienzulagen durch Einreichen eines ausgefüllten Anmeldeformulars bei der Familienausgleichskasse geltend zu machen.
+<sup>2</sup> Selbstständigerwerbende, Arbeitnehmende eines nicht beitragspflichtigen Arbeitgebers und Nichterwerbstätige haben den Anspruch auf Familienzulagen durch Einreichen eines ausgefüllten Anmeldeformulars bei der Familienausgleichskasse geltend zu machen.
 
-<sup>3</sup> Macht der Anspruchsberechtigte seinen Anspruch nicht selbst geltend, so kann die Anmeldung durch den andern Elternteil, den gesetzlichen Vertreter sowie die Person oder Amtsstelle, die für das Kind sorgt, erfolgen.
+<sup>3</sup> Machen Anspruchsberechtigte ihren Anspruch nicht selbst geltend, so kann die Anmeldung durch den andern Elternteil, die gesetzliche Vertretung sowie die Person oder Amtsstelle, die für das Kind sorgt, erfolgen.
 
 ## Art. 3 Auszahlung der Familienzulagen <a id="art-3"></a>
 
-<sup>1</sup> Die Familienzulagen sind in der Regel durch den Arbeitgeber auszuzahlen. Werden die Familienzulagen gleichzeitig mit dem Lohn bezahlt, so sind sie ziffernmässig auszuscheiden und als solche zu bezeichnen.
+<sup>1</sup> Die Familienzulagen sind in der Regel durch den Arbeitgeber auszuzahlen. Werden sie gleichzeitig mit dem Lohn bezahlt, sind die Beträge genau beziffert separat aufzuführen und als Familienzulagen zu bezeichnen.
 
 <sup>2</sup> Der Arbeitgeber hat über die ausbezahlten Familienzulagen periodisch mit der Familienausgleichskasse abzurechnen.
 
@@ -43,13 +52,17 @@ Vom 11.11.2008 (Stand 01.01.2013)
 
 <sup>1</sup> Familienausgleichskassen im Sinne des Bundesgesetzes über die Familienzulagen können jeweils mit Wirkung auf den 1. Januar anerkannt werden. Das Gesuch um Anerkennung ist bis zum 31. August des vorangehenden Jahres dem Departement Volkswirtschaft und Inneres (Departement) einzureichen.
 
-<sup>2</sup> Aus dem Anerkennungsgesuch müssen Organisation und Sitz der Kasse ersichtlich sein. Dem Gesuch sind die Statuten und Reglemente sowie die Liste der im Kanton Glarus tätigen Mitglieder im Doppel beizulegen.
+<sup>2</sup> Im Anerkennungsgesuch müssen Organisation und Sitz der Kasse bezeichnet werden. Dem Gesuch sind die Statuten und Reglemente sowie die Liste der im Kanton Glarus tätigen Mitglieder im Doppel beizulegen.
 
-<sup>3</sup> Die Anerkennung wird vom Departement ausgesprochen.
+<sup>3</sup> Über das Gesuch entscheidet das Departement.
+
+## Art. 5a Anmeldung von Familienausgleichskassen, die von den AHV-Ausgleichskassen geführt werden <a id="art-5a"></a>
+
+<sup>1</sup> Anmeldungen im Sinne von Artikel 9a EG FamZG haben beim Departement zu erfolgen.
 
 ## Art. 6 Zusammenschluss <a id="art-6"></a>
 
-<sup>1</sup> Die Bewilligung um Zusammenschluss von Familienausgleichskassen wird vom Departement erteilt, wenn die zusammengeschlossene Familienausgleichskasse die Voraussetzungen für die Anerkennung gemäss Einführungsgesetz erfüllt.
+<sup>1</sup> Die Bewilligung zum Zusammenschluss von Familienausgleichskassen wird vom Departement erteilt, wenn die dabei entstehende Familienausgleichskasse die Voraussetzungen für die Anerkennung gemäss EG FamZG erfüllt.
 
 ## Art. 7 Jahresrechnung und Berichterstattung <a id="art-7"></a>
 
@@ -65,17 +78,17 @@ Vom 11.11.2008 (Stand 01.01.2013)
 
 <sup>1</sup> Die Familienausgleichskassen haben Änderungen ihrer Statuten und Reglemente unverzüglich dem Departement anzuzeigen.
 
-<sup>2</sup> Änderungen im Mitgliederregister sind jeweils der Familienausgleichskasse Glarus unverzüglich im Doppel zu melden.
+<sup>2</sup> Änderungen im Mitgliederregister sind der Familienausgleichskasse Glarus unverzüglich zu melden.
 
 ## Art. 10 Auflösung <a id="art-10"></a>
 
-<sup>1</sup> Die Kasse hat im Falle ihrer Auflösung der Familienausgleichskasse Glarus eine Liste ihrer Mitglieder zuzustellen und zuhanden des Departements eine Schlussabrechnung mit Revisions- und Kassenbericht spätestens binnen sechs Monaten nach Rechnungsabschluss einzureichen.
+<sup>1</sup> Die Familienausgleichskassen haben im Falle ihrer Auflösung der Familienausgleichskasse Glarus eine Liste ihrer Mitglieder zuzustellen und zuhanden des Departements binnen sechs Monaten nach Rechnungsabschluss eine Schlussabrechnung mit Revisions- und Kassenbericht einzureichen.
 
 ## Art. 11 … <a id="art-11"></a>
 
 ## Art. 12 Verwaltungskosten <a id="art-12"></a>
 
-<sup>1</sup> Die Familienausgleichskasse Glarus leistet der Ausgleichskasse Glarus eine Vergütung nach Massgabe der Beanspruchung für die Besorgung ihrer Geschäfte.
+<sup>1</sup> Die Familienausgleichskasse Glarus vergütet der Ausgleichskasse Glarus die Besorgung ihrer Geschäfte entsprechend dem Arbeitsaufwand.
 
 ## Art. 13 Steuerfreiheit <a id="art-13"></a>
 

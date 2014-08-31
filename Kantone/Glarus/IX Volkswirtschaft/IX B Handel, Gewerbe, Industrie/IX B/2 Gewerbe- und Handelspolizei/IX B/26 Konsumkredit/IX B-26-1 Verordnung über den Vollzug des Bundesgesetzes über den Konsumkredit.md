@@ -3,16 +3,16 @@ canton: "GL"
 nr: "IX B/26/1"
 title: "Verordnung über den Vollzug des Bundesgesetzes über den Konsumkredit"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.26.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2003-06-10"
 in_force_since: "2004-01-01"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zum Bundesgesetz über den Konsumkredit
+# Verordnung über den Vollzug des Bundesgesetzes über den Konsumkredit
 
-Vom 10.06.2003 (Stand 07.05.2006)
+Vom 10.06.2003 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -63,7 +63,7 @@ verordnet:
 
 <sup>1</sup> Die Bewilligung ist auf fünf Jahre befristet.
 
-<sup>2</sup> Vor Ablauf der Bewilligungsdauer kann das Gesuch um Erneuerung gestellt werden. Das Gesuch hat die gleichen Angaben und Beweismittel zu enthalten wie das Erstgesuch.
+<sup>2</sup> Vor Ablauf der Bewilligungsdauer kann ein Gesuch um Erneuerung gestellt werden. Das Gesuch hat die gleichen Angaben und Unterlagen zu enthalten wie das Erstgesuch.
 
 <sup>3</sup> Die Abteilung Arbeit entzieht die Bewilligung, wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind oder die Bewilligung mit falschen Angaben erschlichen wurde sowie bei schweren Verstössen gegen die Konsumkreditvorschriften. In leichteren Fällen kann anstelle des Entzugs die Bewilligung mit Auflagen verbunden werden.
 
@@ -87,10 +87,10 @@ verordnet:
 
 ## Art. 9 Strafbestimmung <a id="art-9"></a>
 
-<sup>1</sup> Widerhandlungen gegen das KKG, die VKKG und diese Vollziehungsverordnung werden durch den zuständigen Richter mit Busse oder Haft bestraft, soweit nicht andere Strafbestimmungen anwendbar sind.
+<sup>1</sup> Widerhandlungen gegen das KKG, die VKKG und diese Verordnung werden durch das zuständige Gericht mit Busse oder Haft bestraft, soweit nicht andere Strafbestimmungen anwendbar sind.
 
 ## Art. 10 Inkrafttreten <a id="art-10"></a>
 
-<sup>1</sup> Diese Vollzugsverordnung tritt auf den 1. Januar 2004 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
 
 SBE VIII/8 472

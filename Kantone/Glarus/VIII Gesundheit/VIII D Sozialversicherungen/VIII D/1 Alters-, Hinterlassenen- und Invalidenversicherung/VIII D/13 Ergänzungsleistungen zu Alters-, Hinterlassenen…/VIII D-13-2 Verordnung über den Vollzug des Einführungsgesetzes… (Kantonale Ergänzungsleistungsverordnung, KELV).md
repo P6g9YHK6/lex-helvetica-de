@@ -4,16 +4,16 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Kantonale Ergänzungsleistungsverordnung, KELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2014-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
 source_format: "lexwork"
 ---
 
-# Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+# Verordnung über den Vollzug des kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-Vom 27.11.2007 (Stand 01.01.2014)
+Vom 27.11.2007 (Stand 01.09.2014)
 
 Der Regierungsrat,
 

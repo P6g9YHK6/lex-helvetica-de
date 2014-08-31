@@ -3,18 +3,24 @@ canton: "GL"
 nr: "VIII E/25/2"
 title: "Verordnung über den A.-Bremicker-Fonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.25.2"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1991-11-05"
 in_force_since: "1991-11-05"
 source_format: "lexwork"
 ---
 
-# Reglement über den A.-Bremicker-Fonds
+# Verordnung über den A.-Bremicker-Fonds
 
-Vom 05.11.1991 (Stand 07.05.2006)
+Vom 05.11.1991 (Stand 01.09.2014)
 
-(Erlassen vom Regierungsrat am 5. November 1991)
+Der Regierungsrat,
+
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^preamble-1],
+
+verordnet:
+
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
 
 ## Art. 1 Grundlage <a id="art-1"></a>
 
@@ -38,6 +44,6 @@ Vom 05.11.1991 (Stand 07.05.2006)
 
 ## Art. 5 Inkrafttreten <a id="art-5"></a>
 
-<sup>1</sup> Dieses Reglement tritt sofort in Kraft.
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
 SBE V/2 83
