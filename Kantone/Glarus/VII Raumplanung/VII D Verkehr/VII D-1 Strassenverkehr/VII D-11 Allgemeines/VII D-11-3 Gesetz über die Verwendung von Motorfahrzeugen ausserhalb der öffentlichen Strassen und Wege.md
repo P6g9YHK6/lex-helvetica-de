@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/11/3"
 title: "Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.11.3"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1974-05-12"
 in_force_since: "1987-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege
 
-Vom 12.05.1974 (Stand 07.05.2006)
+Vom 12.05.1974 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 12. Mai 1974)
 
@@ -62,15 +62,11 @@ Vom 12.05.1974 (Stand 07.05.2006)
 
 <sup>1</sup> Die Bestimmungen des Bundes über Haftpflicht und Versicherungen im Strassenverkehr gelten auch für die Fahrzeuge, die im Sinne der Artikel 3 und 4 zugelassen sind.
 
-## Art. 8 Rechtsschutz <a id="art-8"></a>
-
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_8-1].
-
-[^art_8-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+## Art. 8 … <a id="art-8"></a>
 
 ## Art. 9 Strafbestimmungen <a id="art-9"></a>
 
-<sup>1</sup> Widerhandlungen gegen die Bestimmungen dieses Gesetzes oder gegen die in einer Bewilligung enthaltenen Auflagen werden durch den zuständigen Richter mit Haft oder mit Busse bestraft, sofern nicht der Tatbestand einer mit höherer Strafe bedrohten Handlung vorliegt. Vorbehalten bleiben ferner die Strafbestimmungen des Bundes.
+<sup>1</sup> Widerhandlungen gegen die Bestimmungen dieses Gesetzes oder gegen die in einer Bewilligung enthaltenen Auflagen werden mit Busse bestraft, sofern nicht der Tatbestand einer mit höherer Strafe bedrohten Handlung vorliegt. Vorbehalten bleiben ferner die Strafbestimmungen des Bundes.
 
 ## Art. 10 Inkrafttreten <a id="art-10"></a>
 
@@ -86,3 +82,5 @@ N 38 2832
 | 03.05.1987 | 01.10.1987 | Art. 8 | totalrevidiert | SBE III/3 220 |
 | 07.05.2006 | 07.05.2006 | Art. 4 | totalrevidiert | SBE X/1 60 |
 | 07.05.2006 | 07.05.2006 | Art. 8 | totalrevidiert | SBE X/1 60 |
+| 04.05.2014 | 01.09.2014 | Art. 8 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 41 |
